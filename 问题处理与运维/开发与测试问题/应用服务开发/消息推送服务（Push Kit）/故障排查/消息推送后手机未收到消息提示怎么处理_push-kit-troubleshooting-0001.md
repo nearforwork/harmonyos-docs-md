@@ -37,9 +37,9 @@
 
 ## 修改建议
 
-* 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Rej4mUmRRKyNRpFW1UD5Iw/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB53640B74388B3E3E354E4AB721CDACD98AB522E65B2B68181D0B9DA1122BF "点击放大")
+* 当收到资讯营销类消息时，由于静默通知仅在通知中心展示，并不会弹框提示，需要去通知中心查看。通知中心如下图，可以查看对应消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Rej4mUmRRKyNRpFW1UD5Iw/zh-cn_image_0000002794653837.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E1C5B534F558DA130ACC7F35B99D53EAD33ED08035872917761F197B99AFC1 "点击放大")
 
-* 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WwC8lWV4RGa_vMvjBam5Tw/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C0D3DEDCE25686357ADF053ACC9AA3C89F71D43D70A3F70E88594794850AE83 "点击放大")
+* 若终端上的app手动关闭了消息提醒方式，终端收到消息不会有提醒，需要打开所需的提醒方式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WwC8lWV4RGa_vMvjBam5Tw/zh-cn_image_0000002794653841.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9DB4ADC2B2967C5CDE67560631C8D8630B2C3EBC5D96C0241780B4986A67901 "点击放大")
 
 * 检查应用的"通知渠道（通知类别）开关"是否被关闭。进入设置>通知和状态栏>找到该应用，除确认顶部"允许通知"总开关外，展开下方"通知类别"列表，逐一确认各类别（尤其服务与通讯/Push相关渠道）开关均处于开启状态。"通知类别"属于独立的子开关，此前确认的应用级总开关不包含子开关。
 * 检查应用或三方SDK是否调用过pushService.turnOffPush()方法，该方法会设置不显示通知栏消息，端侧同样上报"通知栏开关关闭"回执。若存在调用记录，执行pushService.turnOnPush()恢复后重推验证。
@@ -47,7 +47,7 @@
 
   也可能是Push token不是有效的token，建议您在应用启动时调用getToken()接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token，以防由于Push Token失效导致收不到消息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Ghc84-jyRTK37CjgiD4jLg/zh-cn_image_0000002794573613.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3212EF935C6BC8163FDE685E8E1B186FC45F1F79DCF8A55B1B9A09033B6A5787 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Ghc84-jyRTK37CjgiD4jLg/zh-cn_image_0000002794573613.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B96B92CA6C825B49E92FD6B27C2AE4EE526AADD5146A3D982D74A1F040DD4B "点击放大")
 * 检查服务端发送请求时是否正确携带Authorization请求头，value为JWT格式字符串，是基于服务账号生成鉴权令牌。可参考：[请求体结构说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-struct)。
 * [推送后台消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-background)用于内容不频繁更新的场景，不会显示通知、播放铃声或改变应用角标。终端设备接收到后台消息后，如果应用进程在前台则将消息内容传给应用；如果应用进程不在前台则缓存消息，等待应用启动后再传给应用。
 * 如果设备离线，Push Kit会缓存消息，待设备上线后，再将消息推送给设备。

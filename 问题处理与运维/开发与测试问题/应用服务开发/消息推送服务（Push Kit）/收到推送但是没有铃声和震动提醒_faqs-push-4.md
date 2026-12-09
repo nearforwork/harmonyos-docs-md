@@ -46,7 +46,7 @@
 ## 问题定位
 
 1. category是MARKETING，该消息分类为资讯营销类，消息提醒方式为静默通知，仅在通知栏展示。当category =IM （非MARKETING）时，按照[通知消息分类标准和提醒方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-apply-right#通知消息分类标准与提醒方式)，是有震动和铃声的，但是依然没有。
-2. 确认是否申请了自分类权益。登录HarmonyOS 开发者中心网站，点击"我的项目"。在项目列表中找到您的项目，通过"推送服务>配置"，在"配置"页签下选择需要申请自分类权益的应用，查看自分类权益是否已申请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/6tubh-9QQXi4Dx1sEAgSzw/zh-cn_image_0000002655996468.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5B5F8E472E670291358766922BF691DA2D180255D2850FF354AFF51D89BC8B6 "点击放大")
+2. 确认是否申请了自分类权益。登录HarmonyOS 开发者中心网站，点击"我的项目"。在项目列表中找到您的项目，通过"推送服务>配置"，在"配置"页签下选择需要申请自分类权益的应用，查看自分类权益是否已申请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/6tubh-9QQXi4Dx1sEAgSzw/zh-cn_image_0000002655996468.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=740796E989A53B4215FF7FFAC891F3CD21DE0DD9C0914E6F00CDD5146EC428C8 "点击放大")
 
 ## 分析结论
 

@@ -4,7 +4,7 @@
 
 应用对图片进行"图片转格式"操作后，图片预览空白，没有展示图片信息。等待比较长的一段时间后图片才展现。点击"下载"无响应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/jBWFguPcTF-XZEhvyId9jQ/zh-cn_image_0000002628392598.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4669CEE27C719182A04F92E6792D9BED624D2F57C93CA2381022F26F63F032 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/jBWFguPcTF-XZEhvyId9jQ/zh-cn_image_0000002628392598.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7979F22CAC56F26193DCF7CB1874BB1A307A31F5BC88CFC79AB5242AF2E2E2D4 "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
 复现场景发现，应用的图片转换，整个转换过程在服务端执行，需要上传和下载。等待一段时间下载到图片之后，是可以获取到图片的预览图，图片通过Image组件展现，点击"下载"无响应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8W6NJHfkQ_KLrR1ly4zlsw/zh-cn_image_0000002658791865.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0045D4514AC774980312F87A03649C5BFED85682985B86861E07CB538C35F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/8W6NJHfkQ_KLrR1ly4zlsw/zh-cn_image_0000002658791865.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAB163F3C6123599A94329398B2496928A9938CEE15A2FFDAA2A94D7EFEC9FA "点击放大")
 
 通过分析hilog日志，得到如下关键信息，可知图片通过http请求获取，返回数据超过最大限制或curl返回码错误。
 

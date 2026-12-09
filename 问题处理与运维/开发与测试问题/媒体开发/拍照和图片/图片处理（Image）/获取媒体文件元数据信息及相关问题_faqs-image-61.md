@@ -364,7 +364,7 @@ struct GetImageInfo {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xrUjiJV7S9enWflRfSuADg/zh-cn_image_0000002658911827.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=01243B36B2325D6AEE441F95F8E8F2B44BE4BA1BD065938C25D6CA40C71134AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xrUjiJV7S9enWflRfSuADg/zh-cn_image_0000002658911827.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D199964E780468D0E48C1E41420CBAD77DA7030036C7EED23C27981519D8B749 "点击放大")
 
 ## 常见FAQ
 

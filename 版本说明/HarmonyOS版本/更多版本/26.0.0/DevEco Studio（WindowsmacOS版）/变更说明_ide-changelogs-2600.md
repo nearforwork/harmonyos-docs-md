@@ -34,7 +34,7 @@ DevEco Studio适配IntelliJ 2026.1.1底座升级后，默认启用新UI，界面
 
 如果ArkUI-X工程是使用DevEco Studio 26.0.0 Beta2以下版本创建的，升级到Beta2及以上版本，编译会失败，并提示Could not open settings generic class cache for settings file。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WRBpfE0mQR-_3gkhzsHo_A/zh-cn_image_0000002659368057.png?HW-CC-KV=V1&HW-CC-Date=20261203T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBAF9B8D93E602F112930CADD3CD32DA4DED57FC310BDEBCAAD5520B45B6B489)**适配指导**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WRBpfE0mQR-_3gkhzsHo_A/zh-cn_image_0000002659368057.png?HW-CC-KV=V1&HW-CC-Date=20261209T015634Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BCD964E9C866FE5FFD2A7793440CC31832CCDC22BACC5D792A13A81027A720B)**适配指导**
 
 * **方式一：适配升级gradle**
 
@@ -48,7 +48,7 @@ DevEco Studio适配IntelliJ 2026.1.1底座升级后，默认启用新UI，界面
 
   如果本地有jdk21，可以在gradle.properties中通过org.gradle.java.home变量指定使用jdk21。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/YsYghThETw6rz8XcHA-4nw/zh-cn_image_0000002662851951.png?HW-CC-KV=V1&HW-CC-Date=20261203T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=9595F77962ED7CDD539CFBD08F77E643984F4C0439F44CD37D2E75EFD14BDBCA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/YsYghThETw6rz8XcHA-4nw/zh-cn_image_0000002662851951.png?HW-CC-KV=V1&HW-CC-Date=20261209T015634Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80BFF811C70C73965CC6A9A21F45EC16163ECA443A5F0F2B691071702D7D03C)
 
 ## DevEco Studio 26.0.0 Beta1引入的变更
 

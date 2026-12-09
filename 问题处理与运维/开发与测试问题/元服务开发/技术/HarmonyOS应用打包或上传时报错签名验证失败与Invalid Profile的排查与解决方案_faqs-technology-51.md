@@ -40,7 +40,7 @@
 * 检查证书文件和调试Profile文件是否配套使用。
 * 检查调试证书和调试Profile文件的文件名是否包含中文。 参考内容：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-Hbzg8-2QxOYACNxxRNauA/zh-cn_image_0000002692995165.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED56E22D93A258177D881392BFB712F2BE4B11E16E573595E43D57726512187 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-Hbzg8-2QxOYACNxxRNauA/zh-cn_image_0000002692995165.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=427CB8492A96FC5E4DE9E0FA9465DF38BA8EFDFD11D9F3987A4C51AAFB672481 "点击放大")
 
 场景二的定位过程：
 

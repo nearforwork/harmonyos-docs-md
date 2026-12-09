@@ -8,7 +8,7 @@
 
 ### 定位过程
 
-1. 视频播放花屏排查流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/0dqQ2PGCSpGqY6FifdXW2w/zh-cn_image_0000002765034374.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F96AC7CEFB7CA4DC7E161C604ED663461B0C4DD9C0CF06D9F1F3A57BCF7DAEA "点击放大")
+1. 视频播放花屏排查流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/0dqQ2PGCSpGqY6FifdXW2w/zh-cn_image_0000002765034374.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2786600C66C9E0AA5F5947B255D0F99738EC8D32CD2E2CE4F6E76D64F6849397 "点击放大")
 
 2. 检查网络状况是否正常，hilog日志中搜索WifiFrameWork: SignalPoll，主要定位以下关键字。
 

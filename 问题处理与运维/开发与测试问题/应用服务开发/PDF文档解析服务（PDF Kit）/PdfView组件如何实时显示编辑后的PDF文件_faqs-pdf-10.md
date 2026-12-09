@@ -6,7 +6,7 @@ PdfView组件加载一个PDF文件，对这个文件做编辑操作，如何使�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gHSyigdAQwWDjrlAxhXhNA/zh-cn_image_0000002658793615.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4DEDCB9C7B04A6D85F5C82044DF69FE656D23CBA511BDDC58BF0BE588A68287 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gHSyigdAQwWDjrlAxhXhNA/zh-cn_image_0000002658793615.gif?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9A31E76CA199BAD0982A6BD3E6024924F9A04420EF195F33152C5C19688CAF "点击放大")
 
 ## 背景知识
 

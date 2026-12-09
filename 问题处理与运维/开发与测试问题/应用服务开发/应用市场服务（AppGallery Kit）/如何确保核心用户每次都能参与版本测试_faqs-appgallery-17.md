@@ -27,7 +27,7 @@
    * 发布方式：
      * 创建测试用户/用户组。
      * 添加测试用户，可以选择测试账号添加或者邀请码添加。
-     * 创建邀请测试版本，勾选测试用户，默认发布到测试专区，建议勾选生成分享链接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WCstHY8aSoi8vl1KwsJFnA/zh-cn_image_0000002658913795.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E6DC9BC640D348EC67D7E369794A5448B6C2F0787B09F725B1FBEBC6A6FF95 "点击放大")
+     * 创建邀请测试版本，勾选测试用户，默认发布到测试专区，建议勾选生成分享链接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WCstHY8aSoi8vl1KwsJFnA/zh-cn_image_0000002658913795.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B2A32C3D460D44C02F1BE731908D72EEB8522E329AAD207999188292A784E3E "点击放大")
 
      * 提交邀请测试版本，等待审核通过。
    * 参与方式：
@@ -42,7 +42,7 @@
 
 
    * 发布方式：
-     * 创建公开测试版本，设置下载安装次数足够大（当前最多支持1000万）。**务必勾选发布到测试专区** 。建议勾选生成分享链接。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IczYfA26RIuxsjFkGrYqNQ/zh-cn_image_0000002658793851.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C04B89F87456D365EA3CE71625D3D083EE647166888CA694117FB1453D56A2 "点击放大")
+     * 创建公开测试版本，设置下载安装次数足够大（当前最多支持1000万）。**务必勾选发布到测试专区** 。建议勾选生成分享链接。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IczYfA26RIuxsjFkGrYqNQ/zh-cn_image_0000002658793851.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC602E7D8BA09DAE79460BE5A9374456F9C61883DA0529F97188EB352E165DAC "点击放大")
      * 提交公开测试版本，等待审核通过。
    * 参与方式：
      * 测试专区参与：用户可以直接进入应用市场尝鲜专区找到应用下载安装，因为数量足够大，用户一定能参与测试。
@@ -53,7 +53,7 @@
    * 发布方式：
      * 创建公开测试版本，按需设置下载安装次数。**不勾选发布到测试专区。务必勾选生成分享链接。**
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/IwWdVkpqTJeNmyRxAvlahQ/zh-cn_image_0000002628394582.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FAFEEFE87C42CF3BCA86F6B8A6087ED0816AD90659F190D553EC7A091AA3BD "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/IwWdVkpqTJeNmyRxAvlahQ/zh-cn_image_0000002628394582.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F16A3455972D364702F0950AB82B1F33A28189928AC6C448AF1EFD088D10742 "点击放大")
      * 提交公开测试版本，等待审核通过。
    * 参与方式：
      * 邀请链接参与：通过分享"邀请链接"方式发送给需要参与测试的核心用户提前体验。

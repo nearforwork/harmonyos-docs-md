@@ -12,7 +12,7 @@
 
 1. 首先观察应用无法打开的现象，可以看出是出现了"闪退"的情况。
 2. 应用闪退后会存在FaultLog日志，可以在DevEco Studio[查看设备历史抛出的FaultLog日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-fault-log#section4692114071018)。
-3. 观察到出现了JS Crash日志： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/u7rLpUEKTxCh4WDOjjbg8w/zh-cn_image_0000002658913823.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=424122BAB68906C548C937D56893CD23939C9F28CD3F60EA410019D2C4DE5A4C "点击放大")
+3. 观察到出现了JS Crash日志： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/u7rLpUEKTxCh4WDOjjbg8w/zh-cn_image_0000002658913823.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1403E218017B5F2F1A836C63EC5ACCE1979DC79101CB6E7278882E0E805DDFFB "点击放大")
 
 4. 根据JS Crash日志可以定位到错误的代码行，然后根据报错修改。
 

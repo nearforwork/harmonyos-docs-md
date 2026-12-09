@@ -74,7 +74,7 @@
 
 **A**：报错是由于applinking.json文件中类型不对导致的，比如HarmonyOS应用在applinking.json文件中类型为atomicServices，或者元服务应用在applinking.json文件中类型为apps。需要改为对应的正确类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/rDDjjisFRRGdxhDmi3sTEA/zh-cn_image_0000002786368354.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B9A0062271FEC6C4A7E7DA31B0301B850C3102FFE33CB19A222CB056921EAC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/rDDjjisFRRGdxhDmi3sTEA/zh-cn_image_0000002786368354.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=704611CD9301BAF8EC6BBE89906A6C8F86542B6947CF52D8EEEBAF3C2A45AEAB "点击放大")
 
 **Q：应用链接发布失败后，在域名服务器上重新完成了applinking.json配置文件放置，为何HarmonyOS 开发者中心显示的状态仍然是"失败"？**
 

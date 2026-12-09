@@ -12,7 +12,7 @@
 
 **图1** Image加载网络图片两种方式对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zePL58XnTMOYklHqR6pBRA/zh-cn_image_0000002829303395.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=433D55F8D7885D434C11073CC25B7BCEA866F29F0AAC629D206E42F621DBF46B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zePL58XnTMOYklHqR6pBRA/zh-cn_image_0000002829303395.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=776503352B8CEAD3EAB13B122D5BB2577C5627619F896EFCE0862ECA635F29C6)
 > 说明
 >
 > 1. 开发者在使用Image加载较大的网络图片时，网络下载推荐使用HTTP工具提前预下载，参考链接：[使用HTTP访问网络](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request)。
@@ -74,7 +74,7 @@ export struct PageOne {
 
 **图2** 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/UIlmUKNHSqirEdiQkEIt8A/zh-cn_image_0000002800943514.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4414200BBDE337659D74C7AA969F96BD51E511D1FAFEF41FAC6C450E050791CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/UIlmUKNHSqirEdiQkEIt8A/zh-cn_image_0000002800943514.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8569067316943C636CBAF87758E7C3C23E4C24BBBA0726EA5ED9B3F79192DE)
 
 1. 在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
 
@@ -262,7 +262,7 @@ export struct PageOne {
 
 **图3** 直接使用Image加载网络数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/6IQi-O3vQjCfSnDrYcdYuA/zh-cn_image_0000002800783586.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6C2CE86BD0F213AA6EDF512FCA43AA1A3537F64AAB4911B8D545E43D253CFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/6IQi-O3vQjCfSnDrYcdYuA/zh-cn_image_0000002800783586.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A1678B59204EB7935CE9B1E48FAB9B40923D3B14466E70600BA000182072BC)
 
 【优化后】
 
@@ -270,7 +270,7 @@ export struct PageOne {
 
 **图4** 使用预下载的方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2y4Fw5C_ShaYvdjqEv_3DQ/zh-cn_image_0000002829343445.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA2EDF4386A9E9891C603CF77D551B25F5B648825EC59AF5446E6C9482A7AD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2y4Fw5C_ShaYvdjqEv_3DQ/zh-cn_image_0000002829343445.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF5AEED5199AFF800CAD022FE08E74CB47733406E9F2007FE26993AEDEC7C7A)
 > 说明
 >
 > 网络下载耗时实际受到网络波动影响，优化前后的网络下载耗时数据总体差异在1s内，提供的性能数值仅供参考。
@@ -279,7 +279,7 @@ export struct PageOne {
 
 |（优化前）直接使用Image加载网络数据，未使用预下载|（优化后）使用预下载|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nfimmYgnR3K-ZaebcHs4Xg/zh-cn_image_0000002829303397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=54759E1310F19380D2227B3E718157BF02FB169003F7936D17ECE4791EDE97B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9hc89U8CTpC-ZHehvpp_yg/zh-cn_image_0000002800943516.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFEC70F4003152E3458904F5D91B1F0CD6367C1D05E9BBA198E4DD3566940FB)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nfimmYgnR3K-ZaebcHs4Xg/zh-cn_image_0000002829303397.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B8AF9DC9CBFF42376048F83CD7487BE416115F2CC903C977F02FDC7914493B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9hc89U8CTpC-ZHehvpp_yg/zh-cn_image_0000002800943516.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32B6B1A0FBF577447F5FE63D5C1F26672952C3D945E3505A14E7C8E4F5F5EED)|
 
 ## 性能对比
 

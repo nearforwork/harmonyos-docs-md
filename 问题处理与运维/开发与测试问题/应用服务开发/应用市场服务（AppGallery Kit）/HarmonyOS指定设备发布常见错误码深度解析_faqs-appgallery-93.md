@@ -36,7 +36,7 @@
    * 搜索关键词"device-ids"，检查对应的UDID值是否包含设备的UDID，只有在device-ids中的设备才允许安装应用，参考[UDID获取方法](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-device-0000002283189937#section67331926102911)。
    * 搜索关键词"type""，指定设备分发的类型为release，若是其他值（如debug），需要重新打包。 示例如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HJR3yx50RhyZTJd6X-6GhQ/zh-cn_image_0000002640108094.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=93ED968ADE7BEF1580CC5ED8DA4E806108B8C9D501163474FEBC617CAA5A687E "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HJR3yx50RhyZTJd6X-6GhQ/zh-cn_image_0000002640108094.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CABFCA5F5C4CD32F5558BAD3379C1401039B899BD39511B676FE236C94CCDBE "点击放大")
 3. **错误码10000：DeepLink格式错误；**
 
    解决方案：

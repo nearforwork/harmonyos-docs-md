@@ -14,7 +14,7 @@ UX规范变更
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/z3qI1oLiSFWCdI_wHA0mug/zh-cn_image_0000001987311621.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC9E75A99EFD4156DF499DB5A7504F76360A010ADCEE52763DC10FB7820C0D4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Tud_saybT7GIPWY_Vuigsw/zh-cn_image_0000001987151773.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA36F73ED1A9BBC66D0AAF12E3F29B3635E190C24A65AA70FBAEAE8698B5BBB)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/z3qI1oLiSFWCdI_wHA0mug/zh-cn_image_0000001987311621.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA31784BC50E771C43BAD259D41AE38E1136FD04B2E2490E2A9DD5F62419E0A6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Tud_saybT7GIPWY_Vuigsw/zh-cn_image_0000001987151773.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=5738ED2CA7782C60C2C5921F9DFB58009CAB5EE4E37BFBE9C2F71D2F05BC0BBE)|
 
 **适配指导**
 
@@ -56,11 +56,11 @@ API version 12及以后，半模态面板嵌套滚动组件，且在滚动组件
 
 |多档位变更前|多档位变更后|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|无法通过上下滑动切换档位，在最低档下滑无法关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Bbhavp6LQAiHJ8uP9qQ_sg/zh-cn_image_0000001953232354.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30D0C775110115ABBC8F595306E974270B29B330ED00669E8767CCDFDBB2AAB)|可以通过上下滑动切换档位，在最低档下滑可以关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/MIdtYoYIRPabE_RH5R0qMA/zh-cn_image_0000001987311625.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FACFC954D0A6DDCA82B0D7DC8A78A4241DA45C9E8D2AFD1CB68188B1C7413E0D)|
+|无法通过上下滑动切换档位，在最低档下滑无法关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Bbhavp6LQAiHJ8uP9qQ_sg/zh-cn_image_0000001953232354.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B802A343032D2AD590240CB7714C5A7B3CA73D46FF02BE08979634AAD24248)|可以通过上下滑动切换档位，在最低档下滑可以关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/MIdtYoYIRPabE_RH5R0qMA/zh-cn_image_0000001987311625.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4B961F6E3549A530E9BE21578302D6091F967E0BC479CC2846DADC76B94606)|
 
 |单档位变更前|单档位变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|无法通过下滑关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/g828FgpvSG22a82BjciLhg/zh-cn_image_0000001987151777.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=95AD82AC218A943164EB8FC3851BC4C1D492797CF8673107D2359E2E43954355)|可以通过下滑关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/X4Ha350BS02ERqhkPTwIgQ/zh-cn_image_0000001953232358.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2787FC2C37AFB01A3B7FBA348727DE3A6E556D652C599E9882E994DE384534A)|
+|无法通过下滑关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/g828FgpvSG22a82BjciLhg/zh-cn_image_0000001987151777.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3FA89AE45C86ADC06ECCFD735BA084157F6E873692031DF945DE76C89A6F59)|可以通过下滑关闭半模态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/X4Ha350BS02ERqhkPTwIgQ/zh-cn_image_0000001953232358.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A66863413215893F15BBAEB14C479C9498372D200A55218B70C21A55F6AD5F)|
 
 **变更的接口/组件**
 
@@ -153,11 +153,11 @@ ListItem横滑动态跟手比按新实现后，手指滑动相同距离，组件
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xOTmdtSiSTW8V8OnMc9t1g/zh-cn_image_0000001987311629.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4316B7D074F66DBFF8CF756C2D92509AF8C419D91652D6D2FCB122E6940C55)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/txaaxGXMSpuac7JEKhPnmw/zh-cn_image_0000001987151781.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC16E45E9F16E6F600F5788E969AA62CCA4D675B12707D438AB84EA1077E2EB)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xOTmdtSiSTW8V8OnMc9t1g/zh-cn_image_0000001987311629.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6CB903474238B25ECF9CEFB02DCF32A8118A08F9001727F14A138089C5B5EE0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/txaaxGXMSpuac7JEKhPnmw/zh-cn_image_0000001987151781.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B037CDE16B3E0EFF7670D1A45B84B32A0A84F37FE447D89C6AA66C77737F42)|
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/AvndVpF3Sbq5D4yCwoFI8g/zh-cn_image_0000001953232362.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FAFF836EE58120E96B958C9F6CB5426CA3938F2F2FA99E76D6F979F9EDB2A6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gk2rRhxdSxeuA1XwlYjfxA/zh-cn_image_0000001987311637.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D305B1D8F901A89A186E1C3340C0E8B5E141F4C6BC06008357372168C9F498)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/AvndVpF3Sbq5D4yCwoFI8g/zh-cn_image_0000001953232362.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C5726A8C8CD64DCC419F6AA5AC1C72700B5A4F581A1E025CFCBF4918C48B5D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/gk2rRhxdSxeuA1XwlYjfxA/zh-cn_image_0000001987311637.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A3C33617D7135398E3781445041769AF0E4E7B3525097360C2735F14577C03)|
 
 **适配指导**
 
@@ -175,11 +175,11 @@ popupPosition属性设置为undefined时应该重置为默认值，但当前实�
 
 API version 12之前，popupPosition属性设置为undefined时会保持现有状态，提示弹窗位置不发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/6ibI8cMnTPOrMH5iOWXoxQ/zh-cn_image_0000001987151785.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69FC23672ECF2F4295D9907438EB7D5DB88138CC538E57D77C9401F176617FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/6ibI8cMnTPOrMH5iOWXoxQ/zh-cn_image_0000001987151785.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=026836FF5DFE2229436BF65CD8888311ED58ACC37F5ED6ED1D69657F9D78E63E)
 
 API version 12及以后，popupPosition属性设置为undefined时会重置为默认值，提示弹窗位置会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/u5gTZT-QQh-oR637hXd6nQ/zh-cn_image_0000001953232366.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A7561485232ADC41C51E18ADF28DF66C8C5FE803263B0F031D9A7FAE6233EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/u5gTZT-QQh-oR637hXd6nQ/zh-cn_image_0000001953232366.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=A426739762199DA08A61746273E4643683D331065476F52A4BABFCE817D12A9E)
 
 **变更的接口/组件**
 
@@ -223,7 +223,7 @@ bindContentCover组件
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/u3RNT04_Q0uNxs92vK52bA/zh-cn_image_0000001987311641.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D915CCD85DBEB9F737B1FC6B65C9A854AFB71DCAE7E2B0BFDB63DA0E34317A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/eygqj02lRBmbXkYRclL91w/zh-cn_image_0000001987151789.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC80D2DA0F4B780615D64822FE2167A729E48A31BAF54824767B24176014688)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/u3RNT04_Q0uNxs92vK52bA/zh-cn_image_0000001987311641.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4B25B6312E3D3810A0F2254C127F671A10B198727E991C5D40BC53EA2D0560)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/eygqj02lRBmbXkYRclL91w/zh-cn_image_0000001987151789.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C591A25C03D54466F0F8F98953961D0C15FC26D2FA3BCB669F6D1DA031F5743F)|
 
 **变更的接口/组件**
 
@@ -393,7 +393,7 @@ struct Index {
 
 |变更前效果|变更后效果|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/KKWB5YX-RwOogYa7b6niEQ/zh-cn_image_0000001953232370.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEAF284AB0CCF1C8CD1AF5D57DDF751ACEF3528A9B38D72E6FECC0389836DF6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VR6kMjbTRzCTdGWFkycoQQ/zh-cn_image_0000001987311645.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=092EC022B33FDDDB0BAD4DDA9FCF173833B4ECDA1C0CD1B98ECA93BD8B792143)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/KKWB5YX-RwOogYa7b6niEQ/zh-cn_image_0000001953232370.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC38D13DBDB43011E56A5CBA746C9EC7EB67AA8500F538A383FEF131C749E3E3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VR6kMjbTRzCTdGWFkycoQQ/zh-cn_image_0000001987311645.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F4FB01E1FA7DABBCF4A53E15B0BEF8D2EAB7477D3536BF50A9DDBE9949EDD7)|
 
 **变更的接口/组件**
 
@@ -478,7 +478,7 @@ struct ListExample {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8A0AVECvQsOXsIYaj_qT7A/zh-cn_image_0000001987151793.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50E3C1778F18948093C7ECD735AF2EA9CB34B57B7EB215991B5B1498F6CAE31)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/OixwZDMZRiuNybdZfoBZTA/zh-cn_image_0000001953232374.jpg?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E97924B804E0DDC9B4A8F2D87AB56748FF646F1A456BE46BE58F479600FBD20)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8A0AVECvQsOXsIYaj_qT7A/zh-cn_image_0000001987151793.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA99FE7064E369381274DF042DBE79EB9A01D66E3063370858582AA2209E267)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/OixwZDMZRiuNybdZfoBZTA/zh-cn_image_0000001953232374.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79C4B19133B355ABE17357FA61E62A58F9160AAF3EE66C0A162599EC48E8C51)|
 
 **变更的接口/组件**
 
@@ -546,11 +546,11 @@ struct ListExample {
 
 API version 12之前：autoCollapse属性默认值为false，当AlphabetIndexer组件高度不足时，不会折叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Xk56SivQQ525zu1jlUi8Zg/zh-cn_image_0000001987311653.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07C1960B528480FD765BBC1C396CA27487667AFFA272E8DDD9BFE9748D8B882)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Xk56SivQQ525zu1jlUi8Zg/zh-cn_image_0000001987311653.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C381C3F2C6FB365DC903AF4903BCE831BBE1C3A7C57CA987867FB667F9115504)
 
 API version 12及之后：autoCollapse属性默认值为true，当AlphabetIndexer组件高度不足时，会折叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZlDymlDuQjiIIrmXAPNslg/zh-cn_image_0000001987151797.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8121AC668DB318C1A324C51C60CE9B32A30FB5E1E8CD9C34211C83D26C8BF68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/ZlDymlDuQjiIIrmXAPNslg/zh-cn_image_0000001987151797.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D89FCAB6542C2BF2E8DA9F80DA9DF1F336568B6AC30B3DE8E5D7E2BF8A9C08)
 
 **变更的接口/组件**
 
@@ -578,7 +578,7 @@ AlphabetIndexer组件
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/B9USrl59RCenrq0AeP5bXw/zh-cn_image_0000001953232378.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE59DEC4EE9A855AE359B84006BEB73A122EAE8E503D6C7B817FD8254AFABE4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Nz6JyAbASfi-jF3E-hX6Uw/zh-cn_image_0000001987311657.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD9F60DEBBEE424AC245CA1C33568707F94C286B543B65CF9B1705A38F5E5C1)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/B9USrl59RCenrq0AeP5bXw/zh-cn_image_0000001953232378.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ACF9027B1F0CA7992FAF082048E2BAE5BEE31A0E04800110DC06FAE5ACCD045)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Nz6JyAbASfi-jF3E-hX6Uw/zh-cn_image_0000001987311657.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=1938B6E9B688E21509668D4A60339025BBA58FD0CF1F84B7207535D7B7BC10E5)|
 
 **变更的接口/组件**
 
@@ -606,7 +606,7 @@ AlphabetIndexer组件
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/7Bkw-40gTBqoYeU0ogKqUw/zh-cn_image_0000001987151801.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=86899F7636B2EB218BAA966C0B695F44D1D8788790B721FE2326BD884765FA96)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jLZsOU9SQFa3kpW_Y4ZPjw/zh-cn_image_0000001953232382.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6768F14BBC1C6B3DA9EC220DAC62D9613D480A6329E405EC3D82CF2AAA1DD6E)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/7Bkw-40gTBqoYeU0ogKqUw/zh-cn_image_0000001987151801.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F00B9DE138259C44A91871275F3B14D43E12C89CA811F91C0B394F3E24C529A6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jLZsOU9SQFa3kpW_Y4ZPjw/zh-cn_image_0000001953232382.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B6611C7A1610E3CC5121869B247CD0583064BCBB6568581C03E054D80A52A35)|
 
 **变更的接口/组件**
 
@@ -643,7 +643,7 @@ AlphabetIndexer组件
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |绘制内容超出根节点视窗区域会显示|绘制内容超出根节点视窗区域不显示|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Sm-fY6kqRemRCUGFQsrgGQ/zh-cn_image_0000001987311661.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0BB8C03E6B4F95796BAA476BC42ABDA20027B1D4EC507C1A266952809F81F8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/lT3XmenSRfCeTUlaFGgUvQ/zh-cn_image_0000001987151805.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DC1E3C926F785AF44828FA3A6678D513DF4A82F8A19BF1BD7F21C3BD0A9B9A)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Sm-fY6kqRemRCUGFQsrgGQ/zh-cn_image_0000001987311661.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD5335D278DF99FE6D0FA3CB5F82A4362282E87D8235758A2FF12165B9BD46A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/lT3XmenSRfCeTUlaFGgUvQ/zh-cn_image_0000001987151805.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=A178D7AA6AFF2219E978363135B0CCFC6A509FBF8A06D1F12587D40F100243F8)|
 
 **变更的接口/组件**
 
@@ -696,7 +696,7 @@ struct Index {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u_JwYzOSTXGpcHFgKSl6Rg/zh-cn_image_0000001953232386.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1770BA08761AD162CA1C59576DB5E8D74CD9121B5358035DEB7EEDC248E681CD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gikIqiIbQvmnx_HzWn8Icg/zh-cn_image_0000001987311665.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0BB90F5E9BE950C0C9024D58D6D86EF2F33B98851C48C83039AA67195C8A83F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u_JwYzOSTXGpcHFgKSl6Rg/zh-cn_image_0000001953232386.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A376466AC7C3ABAB7CACF7C8D1BE2F6FB973BD5CEBE2004AC6E0E44142F356)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gikIqiIbQvmnx_HzWn8Icg/zh-cn_image_0000001987311665.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D7F1023807EE06C0F655881DCACD96B2B80B1AD20AC889B94E6677C9572E83D)|
 
 **变更的接口/组件**
 

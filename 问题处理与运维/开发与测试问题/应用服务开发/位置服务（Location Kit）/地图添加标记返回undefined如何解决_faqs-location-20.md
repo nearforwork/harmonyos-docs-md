@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1cATFEIPTemdjr7oYqfyjg/zh-cn_image_0000002658913755.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=183DA09F790F7AA714219A75482DF82462848B9DBEB8CC7DD67AFAC04AA5F447 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1cATFEIPTemdjr7oYqfyjg/zh-cn_image_0000002658913755.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F2B9722A6A581553FB8B05C6BFE0F719658E80A8CCE8C9545EDC03CA33ACBF7 "点击放大")
 
 问题代码示例如下：
 
@@ -65,7 +65,7 @@ struct MarkerPage {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/60lk_DwASF-brPpyozK5ww/zh-cn_image_0000002658793809.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C87AF8A9DA60F863C7187A7AE7388761D1FC456296AB74E53EA7E104F4F6E4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/60lk_DwASF-brPpyozK5ww/zh-cn_image_0000002658793809.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5CA646D1656119DC9B71990FB296A684157994CD77D4B8ABD64404B1EF84F5 "点击放大")
 
 ## 背景知识
 

@@ -18,8 +18,8 @@ YUV编码采用了明亮度和色度表示每个像素的颜色。其中Y表示�
 
 |存储格式|存储顺序简介|存储顺序图例|
 |:---|:-----------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|NV16|NV16是YUV422Semi-Planar的一种，Y分量单独存放，UV分量交错存放。UV在排列的时候，从U开始，总长度为w＊h＊2。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lE7Oz9AoTFG_-lszMsat9Q/zh-cn_image_0000002628392614.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=57003575B5890A0DF1F4EBD951143D571F9FCDBE20631F4918D4D39121D2FA91)|
-|YUYV|YUYV属于YUV422Interleaved的一种。事实上，Interleaved是属于Packed的，但是在422中，用Interleaved更加形象一些。在Packed内部，YUV的排列顺序是YUVY，两个Y共用一组UV。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3UdOU_iLT2iNrg5i5P8FRg/zh-cn_image_0000002658791879.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=2049325953C609BB236FFA661F0729A4B5828204726A7AEBBD679F2590949412)|
+|NV16|NV16是YUV422Semi-Planar的一种，Y分量单独存放，UV分量交错存放。UV在排列的时候，从U开始，总长度为w＊h＊2。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lE7Oz9AoTFG_-lszMsat9Q/zh-cn_image_0000002628392614.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E90F29A1E53403432F84AC93A0B5D54E7941F37AC871157D3D69AA8A8DAF056)|
+|YUYV|YUYV属于YUV422Interleaved的一种。事实上，Interleaved是属于Packed的，但是在422中，用Interleaved更加形象一些。在Packed内部，YUV的排列顺序是YUVY，两个Y共用一组UV。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3UdOU_iLT2iNrg5i5P8FRg/zh-cn_image_0000002658791879.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CEB288BB408048EA3CC8B1B053645359660D669E60D5F0807411352E26896CF)|
 
 **三、YUV与RGB之间的转换。**
 

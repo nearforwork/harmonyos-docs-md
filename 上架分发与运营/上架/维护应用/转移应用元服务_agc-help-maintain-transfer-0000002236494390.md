@@ -37,7 +37,7 @@
 
 ## 操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nCMYD9YvSmusRsIZgLvfYQ/zh-cn_image_0000002820994273.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=42830F71618101CBE0289A9FA1F97AFEE9126013A0EB1884A7ADE40684414D0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/X6-u5KRvR9yYyaq_Xu2mbw/zh-cn_image_0000002820994273.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C012EF0D33122767A8339873DFB6D9C1647A4996FE38CFCB804DFCBC71CE8FD)
 
 ## 提交应用转移申请
 
@@ -49,7 +49,7 @@
    >
    > 如果您的应用在转移流程中，则不能再申请应用转移。点击"应用转移"仅用于申请操作，若您想要查看审核情况，请参见"[查看应用转移进度](#section897674113113)"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/1Bu5V0imRoegb3q40iqalg/zh-cn_image_0000002820262673.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4107A97E084815A753317245B303C4340083AB7FBB7B1EBD7EC8A7936654224)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0ssNitbASP20abv5wnCIPA/zh-cn_image_0000002820262673.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9A53B67AED532020BBB558CC1A3DA76FFC56F246F7CB426D1140C5C3BB1359E)
 4. 若应用不符合转移条件，需根据提示进行处理，可参考[前提条件](#section1511853114505)排查原因。
 5. 若应用符合转移条件，则进入"应用（含游戏）转移申请"页面，填写完成后点击"提交"。
    * 转入者ID：接收应用的开发者账号。
@@ -59,17 +59,17 @@
    * 转移原因：申请应用转移的原因（最多200字）。
    * 附件：补充应用转移原因的附件（大小在100MB以内的zip格式文件）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/z79W25ASTPmT39HJFS8Y5g/zh-cn_image_0000002818836237.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11B320D587547D6A9C6641AFAA961705C44692D68934325C280B6068FC6AEBA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/aEuPyYDxRG-bnwaG592ouw/zh-cn_image_0000002818836237.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20AEFCDC9B3EEDDBC175A5589FBFD4FD905BA116D56CDA941FEE18FE06850F5)
 6. （可选）如果转出方需要撤回应用转移申请。在转入方尚未接收应用前，转出方可进入"[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)"的"应用审核"模块，在应用转移的对话框中点击"取消转移"即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/8Yse6zihTW66wKB3qTW43A/zh-cn_image_0000002791895216.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B94804A3CED938472A5FC346E10C01F38637EC3675D9B3DC63A11C36D80F252)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/08GjWz9pR-yPjPiG9LQitw/zh-cn_image_0000002791895216.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF8B2EAAF877FC4B379B313A7C42493DBDC1D6096D5A6A3E2436CDD10417ED9)
 
 ### 转入方确认接收应用
 
 当转出方已确认转出应用，转入方即可收到应用转移申请。
 
 1. 转入方进入"[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)"页面。
-2. 选择"应用审核"，点击"应用转移接受确认"，在对话界面，您可以点击"同意"或者"拒绝"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/AdeGp30GSJykbPOqDdvnyA/zh-cn_image_0000002792055678.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFE35EA3D39B8D78DD810D6BD1F081A45964EE4E98068F8F6DC64BD87731B0B)
+2. 选择"应用审核"，点击"应用转移接受确认"，在对话界面，您可以点击"同意"或者"拒绝"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/YrpjC23WTTK3MSwiDre1YA/zh-cn_image_0000002792055678.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=33C8FAFE23E108EBB5EEBDBA4E57BD9F152BDEFC3EA63F7BEEF9C63535A7B476)
 
    * 如果您同意接收应用：
      1. 在弹框的"版权资质文件"处上传版权和版号资质文件（大小在100MB以内的zip格式）。具体请参见《[资质审核要求](https://developer.huawei.com/consumer/cn/doc/app/80301)》。 说明
@@ -78,22 +78,22 @@
      2. 勾选"我已阅读并同意《应用（含游戏）转移声明》"。
      3. 点击"提交"，应用转移提交华为方审核。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/_KxjGkugR-6L91Em11PdqA/zh-cn_image_0000002789796788.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=60575F33C424F0809931FD3F830317091E079E68BEE6AFFA2594E696714AF00A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/0DlDCzO-QdWx0_vGfH3d2w/zh-cn_image_0000002789796788.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5B1D77D05ED205E33B18ABBE1178FC89E1144EE9CAAA46EE7B21732F81CC72)
    * 如果您拒绝接收应用：
      1. 在"拒绝转移原因"处输入拒绝接收应用的原因（最多512字）。
      2. 点击"提交"，应用转移流程结束。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LcVLtzCMRYa0VIcRRJxnGA/zh-cn_image_0000002789796774.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD8A3B91E14489E8665D274F3AA1538A80A098F1320E998A9486BEAD2BE8F21)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/yiAGktB5TAqOyaXBphtoBg/zh-cn_image_0000002789796774.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4AE898FAB9035BC6E0C87601F264CA8B00CC8B67DA238E351E0A13B59C82A6)
 
 ### 查看应用转移进度
 
 进入"[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)"的"应用审核"模块，即可查看应用转移的全流程明细。您可以在此进行[取消转移](#ZH-CN_TOPIC_0000002789795000__li252310582117)、[接收应用](#section178699152820)等操作，同时了解转移情况，包括转入方确认状态、应用审核进度以及最终转移结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/QOBdZqnKSX-PeTU5qLS1YA/zh-cn_image_0000002820981969.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=74901E7BEF5631B12D6DD3BC1D27C65FBBF2A3420264C65BA6C81EEA710E854F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/tNLWAseTQn-vQdSJ_2ceDQ/zh-cn_image_0000002820981969.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=806257000F1257FEC6364B9C3C103B5E9E41295868ACAFDC9C2AF2B3CBE508BA)
 
 "[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)"的"系统通知"模块也会同步反馈应用转移各节点的处理结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5KRNX9smSNmGDcW386g58w/zh-cn_image_0000002818836243.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=768181E0B7020FDBAC37F776647EFE5C9B263BCE504D99A5FAA17871411F568A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Rz9LFKqGRXiJApkLpFbMQQ/zh-cn_image_0000002818836243.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A858A2C4E12F9F04D848655E459D82928DD6566D000C1F607D94495C036394)
 
 ## 提交审核
 
@@ -104,7 +104,7 @@
 >
 > 如果转入方提交的资质审核被驳回，可查看[资质审核驳回申诉](#section220042035513)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/BWA0OSGCQauCxlEb8xgwmg/zh-cn_image_0000002789636838.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDB54F9F4EDBCF7AD3DB014E1998DA6C23C087A1E36066EA586C90E92CCBFC7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/B7A24y6jRSWQM_EjnlGGNw/zh-cn_image_0000002789636838.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3142C1DFBE69771702667A684C9DD775E99DC63901FC1D333A7563130351BE08)
 
 ## FAQ
 
@@ -112,11 +112,11 @@
 
 **现象描述：**使用Mac电脑进行应用转移，点击"应用转移"按钮时，Safari浏览器会阻止打开应用转移页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oJWNIuxDTPqsAGTWhv5XRA/zh-cn_image_0000002818956145.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35E6AC9D65A3A4291424DEA19AF25C74947603C7A9495AB9D3E25FD8F124BAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Ooi0reEyR2W3hnILbT0-nA/zh-cn_image_0000002818956145.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BF97DC423710EB29E4093F43EDE719933D0D2D68D87DF4D93CBC36587619131)
 
 取消阻止后，打开的应用转移页面没有展示应用相关信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Tts11W_NSiCYe2bVHa4bmQ/zh-cn_image_0000002818836249.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=06825C4FF2B09E59956DF94EDCDDD4544A67799C1001DE1683985AC6632EB6E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/-aZVokbRRmmUmGJo2tTlGw/zh-cn_image_0000002818836249.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4753EFA316CE5B77690418D583A9EB6EE326DC2789A5F2A808E5E93C685336F3)
 
 **解决方案：**请重新点击"应用转移"按钮，进入应用转移页面；或者更换为Chrome浏览器进行应用转移操作。
 
@@ -140,8 +140,6 @@
 |开放能力配置|企业来电显示|否，需要重新配置/接入/集成|
 |开放能力配置|游戏服务|否，游戏相关服务的转移细节请发邮件咨询game.business@huawei.com|
 |开放能力配置|联机对战服务|是|
-|开放能力配置|游戏多媒体|是|
-|开放能力配置|高光时刻|是|
 |质量和运维|云测试|否，需要重新配置/接入/集成|
 |质量和运维|云调试|否，需要重新配置/接入/集成|
 |质量和运维|APMS|是|
@@ -195,8 +193,8 @@
 
 若转入方提交的资质审核文件被驳回，系统将在应用转移的对话界面发送反馈渠道，您可点击"申诉"链接进行申诉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mBKW9O_GShurh0uBP2D3Rw/zh-cn_image_0000002789636854.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34D54E5DAFED3E922F70E290EB1BFBA20A94FCBE5DB17B68D8448F126FAB39E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/nzdNuycaTsm9fhjy4RDDig/zh-cn_image_0000002789636854.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8FA632557E5A591DCAF5AACEEDFCB7877CC784B4E0538B0C5D536A0F526DC6)
 
 在新建申诉页面，根据页面引导填写信息后，点击"提交"即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Nywx5Yc6Tbu8vkIVgeKO0g/zh-cn_image_0000002789636846.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=89806B16B4536EA4733CD4530D89BED9F852A0FDFE157421A99C21405701EDE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EXoiRmoDQASTjb1gswlQig/zh-cn_image_0000002789636846.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B43C749B907E45C33F23DAE1CCC8FB86CFE876D1A01FD8ADA349960DCAB946C)

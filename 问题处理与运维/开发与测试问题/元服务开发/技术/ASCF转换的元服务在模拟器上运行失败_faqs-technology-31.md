@@ -14,8 +14,8 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
 
 1. 低版本模拟器中缺少ASCF运行时： 执行命令hdc shell bm dump-shared -n com.huawei.hms.ascfruntime，缺少ASCF运行时导致查询失败，需要创建API 19及以上版本的模拟器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/xuEgvB0XQRCQHGcMidMFaA/zh-cn_image_0000002658797733.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B4D681ACD3ED56E0A1578EA0A73933FE9B2EF99A92D989D3A42FE4B50192DC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/xuEgvB0XQRCQHGcMidMFaA/zh-cn_image_0000002658797733.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=93736BFF698F53DB814E7D128F2BEC6F0BB70BA5151BE1B7ADA71C023055752F "点击放大")
 2. 元服务依赖的ASCF运行时版本与模拟器中运行时版本不匹配： 模拟器中的ASCF运行时，是不能安装和升级的，所以元服务依赖的运行时版本号不能高于模拟器中预置的版本号。执行命令hdc shell bm dump-shared -n com.huawei.hms.ascfruntime查询模拟器ASCF运行时版本，例如本次查询的版本号为"1.0.15.300"，则需要将entry/oh-package.json5配置文件中"@atomicservice/ascfapi"的版本号改为"1.0.15"，注意版本号前面不要加"^"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Q2Ih7MPcSxGWFKcIpfaQtA/zh-cn_image_0000002628558364.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A69DD81873D68BD534FF6275821786F98F87D5AACB9211DF44BF4D02689C60EF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Q2Ih7MPcSxGWFKcIpfaQtA/zh-cn_image_0000002628558364.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B324F33A1A64B83330EC98A5CA1F7D586E7DD80FC5D0100C7ABA0F6AE36B44 "点击放大")
 

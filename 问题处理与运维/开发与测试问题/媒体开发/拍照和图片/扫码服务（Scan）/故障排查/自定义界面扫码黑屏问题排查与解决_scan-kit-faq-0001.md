@@ -6,7 +6,7 @@
 
 ## 定位过程
 
-1. 检查是否有相机权限ohos.permission.CAMERA。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TfbmQHr3T6O4XCxyqvvtRQ/zh-cn_image_0000002773902926.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=559DCB9BEB24B3288AC5B302ADBBD216646717FD2CDF6A3EE2073A780D792F37 "点击放大")
+1. 检查是否有相机权限ohos.permission.CAMERA。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/TfbmQHr3T6O4XCxyqvvtRQ/zh-cn_image_0000002773902926.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A7BC4F406A359D5AB5BCD8ACE24FB6F6FC1F5C5579CC9B9AC047C50DC243B5 "点击放大")
 
    检查日志，如果出现以下日志，则代表调用[customScan.init](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscaninit)方法时已获得相机权限：
 
@@ -63,7 +63,7 @@
 
    错误流程示意图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/OftxJuL8RIOwR8tkFC9jQg/zh-cn_image_0000002774068432.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6A886E22443965D503148F60A52C9873D8FC26C41230835B937BECB8CED7EC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/OftxJuL8RIOwR8tkFC9jQg/zh-cn_image_0000002774068432.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBFFDC839F40D6107A5DB32A6A531CC476244443C271679C135EC7DCD3F61C1 "点击放大")
 
    出现该问题可能得原因有：
    * 封装异步函数，异步函数和同步方法一起执行，实际执行顺序可能是start先于init执行。
@@ -101,11 +101,11 @@
 
      排查流程图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OyTI3gnCTqusgwltxTKQ5w/zh-cn_image_0000002803228499.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8AA3D141CF1BC26E6CFAB8885D1865F2DD8F78637C23B387D2B17B1974F7E6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OyTI3gnCTqusgwltxTKQ5w/zh-cn_image_0000002803228499.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B7979A4A5380A82C8A929E8E370E239CD287C133FAEBA9DDD6AA064BE0894E "点击放大")
      > 说明
      >
      > 流程图中置绿色背景部分是较新版本中宽高比不匹配时也能正常扫码，不会黑屏。在2025年5月之前的版本中，宽高比不匹配会有报错日志Internal error. The width and height of viewControl do not match the width and height supported by the camera.，并且扫码区域显示黑屏。后续版本已移除相关报错，可以正常显示画面，但会出现画面拉伸问题影响预览流体验，建议宽高比保持在16:9、4:3、1:1范围内。
-4. 排查在应用退至后台/手机设备锁屏/退出页面等场景下，是否释放扫码相机流。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6bkUlwY3Q0elcC5zwLFflg/zh-cn_image_0000002773909858.png?HW-CC-KV=V1&HW-CC-Date=20261201T073118Z&HW-CC-Expire=31536000000&HW-CC-Sign=752F3534D1918C8CB5CF08E375DCAC4594E7CB02C58DC75A3E01CC35BC2B7177 "点击放大")
+4. 排查在应用退至后台/手机设备锁屏/退出页面等场景下，是否释放扫码相机流。流程图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/6bkUlwY3Q0elcC5zwLFflg/zh-cn_image_0000002773909858.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB7AF688CC9FE83C718F62AF2A3EE6EBC7E727C8134660A6DBD8A95A85326D8 "点击放大")
 
    如果在返回扫码页面时出现以下日志，则代表相机重启失败，执行start方法前没有调用[customScan.stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanstop)、[customScan.release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanrelease)接口释放扫码相机流：
 

@@ -27,7 +27,7 @@
 3. 沙盒环境下订单退款不支持退款申请事件通知，用户提交退款请求后，IAP会跳过退款审核流程，直接完成退款，同时给开发者服务器发送[NotificationSubtype](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-key-event-notifications#notificationsubtype)对应字段是REFUND_TRANSACTION的退款成功事件通知。
 4. IAP提供了两种方式让开发者来查询到用户退款相关信息：
    * 服务端API查询：用户申请退款后，IAP服务器会向开发者服务器发起请求，请求中会携带[RefundRequestData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-server-refund-receive-notify#refundrequestdata)结构体，该结构体中的applyAmount字段就说明了用户申请的退款金额（单位：分），除此外还有refundReason（用户申请退款理由）和refundOrders（退款申请工单下的订单号）等参数。
-   * HarmonyOS 开发者中心管理台查询退款信息：开发者登录HarmonyOS 开发者中心，选择"App与元服务"，在"运营"页签下，点击"产品运营>退款管理"，查看用户提交的退款申请，处理退款订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3JWunVkmRfS-Z3OEA9GRkA/zh-cn_image_0000002654410216.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBEB3AD95BB5FF36D1C28A3E5CC86ED8B50E6C21DBC4303C19A242EA066108B "点击放大")
+   * HarmonyOS 开发者中心管理台查询退款信息：开发者登录HarmonyOS 开发者中心，选择"App与元服务"，在"运营"页签下，点击"产品运营>退款管理"，查看用户提交的退款申请，处理退款订单。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3JWunVkmRfS-Z3OEA9GRkA/zh-cn_image_0000002654410216.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D28285FC3E9C7B62865E72CE4CB8E1F8B6B7E3E21A2E25C33D57ACB0974E3CD "点击放大")
 
 
 5. 检查开发者在HarmonyOS 开发者中心配置的通知版本是否设置为v3，配置的接收退款申请事件通知服务器地址是否有修改、变更等情形，有变动可以通过[测试服务通知](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-server-notifications-test)验证是否可以调用成功，除此外https证书失效或者不符合要求也会出现该问题。

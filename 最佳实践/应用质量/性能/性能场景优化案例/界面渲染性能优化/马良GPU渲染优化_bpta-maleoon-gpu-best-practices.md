@@ -10,7 +10,7 @@
 
 图形渲染的基本流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/n_xUNzQiSNu_Vb7fBnxacw/zh-cn_image_0000002829343407.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84DA94EADAADBAB41A5930D453234F2A3894A18DF221C43C3954B7329FF3373)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/n_xUNzQiSNu_Vb7fBnxacw/zh-cn_image_0000002829343407.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BB5DEA10D279B18418B82151AAE05C0EE8A5F5F0C1803D553466F3DEE589CB6)
 > 说明
 >
 > 本文档主要适用于以下开发者：
@@ -32,7 +32,7 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5TOzdGcCRwOODF2R5d93DQ/zh-cn_image_0000002829303359.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=074295735EE9D42F414DD5BA50DB04B9887F1B648A7AC3AD2A344D7EEEE3A3D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5TOzdGcCRwOODF2R5d93DQ/zh-cn_image_0000002829303359.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E4E9864484EE515CA5454B81405C1253B82687D40E31875EE8485BCAEB0E65)
 
 * vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
 
@@ -1012,7 +1012,7 @@ vkCmdEndRenderPass()；
 
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ZC05PwyHRCuzrDiRkNnRKQ/zh-cn_image_0000002800943478.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE49E1B86AA7BCDD6091992C8CAC190DC6A23F4BF90AD8B47CEFD8326D90E625)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ZC05PwyHRCuzrDiRkNnRKQ/zh-cn_image_0000002800943478.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D0547F3BB30C26C161E957266E92896672B9729664B26487C19281C39DBEED)
 
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
 
@@ -1033,7 +1033,7 @@ vkCmdEndRenderPass();
 
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zbSPtejAS0yUIvfzLWR41w/zh-cn_image_0000002800783550.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF10B6D93DAA460392760552254E8038F07A5FBF72CFEECAAC0218E25D0F5A9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zbSPtejAS0yUIvfzLWR41w/zh-cn_image_0000002800783550.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8F216735D07A96E2E0A3AA3EAD060B11AD4CBB5F078D138237A5BDE950F24CF)
 
 **【不推荐】**
 

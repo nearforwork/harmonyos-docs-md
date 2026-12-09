@@ -107,11 +107,11 @@ struct locationTest {
 
 打印卫星附加信息，信息会不断刷新，举例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1OFFXSb4R4OBjlh2DPsKUg/zh-cn_image_0000002628394534.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=124B2E101F6208A9440C0E5342FEA873AF558AF281DA1279BB8EC5AABE1786A7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1OFFXSb4R4OBjlh2DPsKUg/zh-cn_image_0000002628394534.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D68075148FC53CD15FA7F224A0997EC0CBBC19165EDF7987EDFBB5FF00A8A0 "点击放大")
 
 SatelliteAdditionalInfo每一项表示一个卫星的附加信息，返回的是十进制数字"15,15,14,15,15,15..."，需要先转换为二进制数字再判断各个比特位，对应比特位上为1表示有对应的信息，每个比特位的含义见下图。比如返回卫星附加信息为15，转换成二进制是1111，表示使用了本卫星，且具有星历数据、年历数据和载波频率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oAONX5ITRpG3AFxJb9i5KQ/zh-cn_image_0000002628554428.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=8667753C298D7CDBA44067C2B8C620D777EF51883002343E2ACCDB54AB9AF787 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oAONX5ITRpG3AFxJb9i5KQ/zh-cn_image_0000002628554428.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=585A87400CBE2EFA8DECE24A38BA24DCE502591885C41D851AF29FAA622F8139 "点击放大")
 
 要判断这些卫星是否参与定位，只需要判断转换后的二进制数字从右向左数第三位是否为1，上述十进制数字中"15、14、13"满足要求，这些数字对应的卫星参与了定位。
 

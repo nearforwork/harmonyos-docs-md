@@ -15,7 +15,7 @@
    * ftyp：用于说明当前媒体文件的类型、版本号及兼容的协议类型。它是mp4文件的第一个盒子，且只能有一个。
    * moov：用于存储文件的元数据，包括创建时间、修改时间、整体播放时长等全局信息，以及音视频流的具体信息（如轨道信息、编码格式等）。它也是一个容器盒子，可以包含多个子盒子。
    * mdat：用于存储实际的音视频数据。一个mp4文件可以有一个或多个mdat盒子，也可以没有（当媒体数据全部引用其他文件时）。媒体数据的结构由metadata进行描述。
-2. 对无法播放的视频文件进行结构解析，发现moov信息排在最后面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-yTEe_E1QBWjvL5AZTEqJw/zh-cn_image_0000002658911571.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=0250B2B6BC3EF733ED602F0807C0ACAB47B3E3BD2AD80BFA541E7CDC93BFD54D "点击放大")
+2. 对无法播放的视频文件进行结构解析，发现moov信息排在最后面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-yTEe_E1QBWjvL5AZTEqJw/zh-cn_image_0000002658911571.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA60686E191EA2F25D65DEF3A604B4B14853CD32DAD3D13C73452C1A348B4A1 "点击放大")
 
 ## 分析结论
 

@@ -4,7 +4,7 @@
 
 A：业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MZth-GJEQdyPRYZduTrJHg/zh-cn_image_0000002792076741.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=75030E024DE05CBD36EEF8E1C5FE283C48316E0C2B20CAAB4918673A343944DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MZth-GJEQdyPRYZduTrJHg/zh-cn_image_0000002792076741.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF3B092FEA70084B1F9AF90C36FDB6EE2A1D5CCCA2E49413170248868749A0C "点击放大")
 
 1. 应用调用检查更新接口。
 2. 升级服务API返回是否有新版本。

@@ -52,7 +52,7 @@
      ```
 
    上述日志说明在视频列表切换时更新视频播放状态错误，视频在错误状态下停止或启动播放失败。
-2. 视频播放状态示意如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oxAqSt2USaSsYb2A1Au7jw/zh-cn_image_0000002658792019.png?HW-CC-KV=V1&HW-CC-Date=20261201T073117Z&HW-CC-Expire=31536000000&HW-CC-Sign=06374ED0F7180D313FA4D146DCB27CDEA176620CA6D2714A0323DCAE38B5B417 "点击放大")
+2. 视频播放状态示意如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oxAqSt2USaSsYb2A1Au7jw/zh-cn_image_0000002658792019.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E432672DF56161ECF8B184A447C57635AAC0F0A56F95DA1F3F84103F194A516 "点击放大")
 
    * 当视频状态为stopped时，若需要重新播放视频，则需要将视频状态置为prepared后再播放。
    * 当视频出现error状态时，无法进行继续播放或停止播放，需要调用reset()重置视频状态或调用release()销毁重建。

@@ -24,7 +24,7 @@ DevEco Studio新增主线程序列化和反序列化检测能力，支持配置�
 
 **图1** 主线程序列化/反序列化开销检测流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/l0rLxzZrTC2IWab5QwHTuQ/zh-cn_image_0000002829303235.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B844B78AD8B705A77CC8E47A4C88784F9F8D3461071015E9D7A8399CA00C1AB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/l0rLxzZrTC2IWab5QwHTuQ/zh-cn_image_0000002829303235.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC04D68E045F4448848C396A809A918DE18077232F5DDBD34D944526878D9DC)
 
 超时检测的使能和关闭通过方舟Profiler提供的CDP协议控制，默认关闭。使用DevEco Profiler录制时会自动开启：
 
@@ -60,17 +60,17 @@ DevEco Studio新增主线程序列化和反序列化检测能力，支持配置�
 
    **图2** 录制Frame insight场景数据
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/JE7SC0jWSES8saj2J8mgDg/zh-cn_image_0000002800943354.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=310067AE0D64012A7C63945DB8D8783773DC93074199F17B1AF80AA5B2C8582C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/JE7SC0jWSES8saj2J8mgDg/zh-cn_image_0000002800943354.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F992EFC18B7062149A1A48AA8930542D10DE98F1531635029A19B70F50FF7DA8)
 3. 停止录制，待录制结果显示后，如有检测到主线程序列化和反序列化超时的情况，Anomaly泳道会显示序列化和反序列化耗时打点检测结果，提示信息包含线程id、startTime、duration、操作类型等。
 
    **图3** 主线程序列化/反序列化超时情况
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/fzMhsfmOQbuVrDTMzcCTcA/zh-cn_image_0000002800783426.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C280823B366D060C7A6E84ADE0EF171EB7836E732DF276443A79062D69150075)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/fzMhsfmOQbuVrDTMzcCTcA/zh-cn_image_0000002800783426.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=22918B903218F15C46560E49BF71AF128038B58790B6043EFFF81AD2BED67C47)
 4. 框选这段序列化和反序列化超时时间段，点击ArkTS Callstack，会显示这段时间内的调用栈信息，通过查看其中的Symbol Name信息可以定位到当前耗时的调用栈，双击对应调用栈即可跳转到对应源码。
 
    **图4** 序列化/反序列化耗时阶段调用栈
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lX4O0XRJQGiiPpelJj4dXw/zh-cn_image_0000002829343285.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E803F710D385DAE91B7969DB03656AC1954262D2826C46BA0AD8569C89AB7C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lX4O0XRJQGiiPpelJj4dXw/zh-cn_image_0000002829343285.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CDE8644B1CD93F277EF0F521870FD484649B7B2E441996A953A4F2E72CACAE7)
 5. 开发者通过上述第4步的方式可以更快定位序列化/反序列化耗时长的源代码，并参照Sendable改造或通信数据改造的方式进行优化，从而提升应用性能。
 
 **序列化/反序列化阈值配置**
@@ -81,7 +81,7 @@ DevEco Studio新增主线程序列化和反序列化检测能力，支持配置�
 
    **图5** 序列化、反序列化阈值配置
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NK0_QiRpTDibF7jHLtEs_w/zh-cn_image_0000002829303237.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F673D368B212F68F4C164960B8AD3A75D339951912A87F4DD2A62A81BC607FF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NK0_QiRpTDibF7jHLtEs_w/zh-cn_image_0000002829303237.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=25FCC5CF22768543FE8B8550918738BD4891CEDF94A7F0CA06088E78379F9002)
 3. 参照上述序列化/反序列化性能检测步骤开始录制，此时新设置的超时阈值已经被成功设置和使用。
 
 ## 案例分析
@@ -145,13 +145,13 @@ function doDBOperations(info : BookDBInfo) {
 
 **图6** 未使用Sendable时序列化耗时结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TMsvEoASQz-oWBjPbD41Tg/zh-cn_image_0000002800943356.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E386566753A9AC9241CA841D1CE4C1A641974BAE141E792E65D8F7B936E723B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TMsvEoASQz-oWBjPbD41Tg/zh-cn_image_0000002800943356.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFC824E4A1166AEF08BC512B3FA91B8441BE0C80C51C2A1447C8D66B88B8B29)
 
 通过点击下方ArkTS Callstack泳道，选取这个序列化和反序列化超时发生的时间段后，可以通过下方的Callstack信息定位到此时正在执行Index.ts文件中的prepareBooksInfo()方法，由上方伪代码可知该方法内调用了taskpool.execute()方法，向子线程中传递对象dbInfo，触发了主线程序列化和反序列化过程。
 
 **图7** 未使用Sendable时序列化超时阶段ArkTS Callstack调用栈
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/m4_ZrIS4SxOCPJghiZJFjw/zh-cn_image_0000002800783428.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F0CDFAFA92D5660A0DE0AC49CDB53118F5E9A7E6165DDB199B547DEFC7A7FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/m4_ZrIS4SxOCPJghiZJFjw/zh-cn_image_0000002800783428.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C474F4BAB19CF24FD5E8D4C6230E04EAE3735A8FB805F3E4B08EEBCF9BC699)
 
 为了解决该场景的序列化超时问题，将上述示例中dbInfo相关的class进行[Sendable对象简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable)，将单个书本信息的类型定义为Sendable类型，并改造内部成员属性类型为Sendable类型。
 
@@ -159,7 +159,7 @@ function doDBOperations(info : BookDBInfo) {
 
 **图8** 使用Sendable方式优化后序列化耗时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/h8xEw9TCSkGFIuwvCiVf8w/zh-cn_image_0000002829343287.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF2B8405E25C8061A7467F5AFDF6A8FA9F8839DFCF828134561282108FAE6E9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/h8xEw9TCSkGFIuwvCiVf8w/zh-cn_image_0000002829343287.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6820D5B6A10C52F1FF559F9DA0EB7C12F290BA217B46A198B484118F045ECB)
 
 **表3 **序列化耗时对比
 

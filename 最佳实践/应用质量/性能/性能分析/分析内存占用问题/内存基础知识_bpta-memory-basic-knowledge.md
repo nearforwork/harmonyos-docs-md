@@ -4,7 +4,7 @@
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FLfn-MMtS1GbO8CPILeBLw/zh-cn_image_0000002829343331.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B03BD2BBC5352539B5925E4089808E7BFA94F724DBD318A018E7740ADE35BA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FLfn-MMtS1GbO8CPILeBLw/zh-cn_image_0000002829343331.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B483E033646A1ABEB0380BFF706B12681BC60A855091EE8FDFBB9EEEE7F745)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -39,7 +39,7 @@
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/7KjMX37lT8O5Bx2dkaBhAw/zh-cn_image_0000002829303283.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0278987FF4C1B7AB83331B868E23C95C12B73923B8224FCB79A693646C4B6BA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/7KjMX37lT8O5Bx2dkaBhAw/zh-cn_image_0000002829303283.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A219DBF28E2320F1E32CC1884B705AC60629C5FBD96DA9DD8F1B0642E36134)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 

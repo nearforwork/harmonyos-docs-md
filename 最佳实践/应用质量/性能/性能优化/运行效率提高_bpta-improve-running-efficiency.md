@@ -141,7 +141,7 @@ oh-package.json如下增加模块依赖library包：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bKHFsw_yR1GQw3mKHmUf2A/zh-cn_image_0000002829303291.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96F635AB14FB581CE494D266D64A2DE8182FFABB28A13647F4CAD3E0B49A902)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bKHFsw_yR1GQw3mKHmUf2A/zh-cn_image_0000002829303291.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABBE7E4A1DE1457CBEB4E9AA7C0A2442316C2B1FDCA3D033B2EF66872B527B9)
 
 **使用路径展开**
 
@@ -180,5 +180,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HtrPtLVTTWqYAzyuBs0LNw/zh-cn_image_0000002800943410.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C034A239BF402DFA06A1419BA7EC1FF3AC571E512258CEE670C5FDCE5BC6EF17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HtrPtLVTTWqYAzyuBs0LNw/zh-cn_image_0000002800943410.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D56DAD31BAAA1C722F97273B7A86356D2808521199B43064F3ED4AE0BEE50EE)
 

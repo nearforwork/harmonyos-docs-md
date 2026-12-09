@@ -122,7 +122,7 @@ struct PdfPreview {
 
 可使用[Device File Browser](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer#section165192211111)查看重命名效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/xe_e6WpdS5ySb2uUK6h8YA/zh-cn_image_0000002658793613.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD11C5FD4D5040B6B446C74599918B788520303E1F5635D23B0361C97889C758 "点击放大") 说明
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/xe_e6WpdS5ySb2uUK6h8YA/zh-cn_image_0000002658793613.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC869E8EA3C8C987E5E83F9D985844D4ED3E7C54BC90CDE129CEEE56A16E3FA5 "点击放大") 说明
 >
 > * convertToImage将PDF文档转换成图片是耗时任务，若PDF文件过大，需要放到子线程里执行。
 > * 若有多个PDF文件需要转图片，由于convertToImage生成的图片以数字顺序命名，若放在同一个目录下会存在图片文件覆盖问题，可以按PDF文件名新建目录存放生成的图片，重命名后再移动到同一个目录下。

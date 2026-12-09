@@ -18,7 +18,7 @@ HarmonyOS应用程序包支持多模块开发，生成的应用程序包可以�
 
 根据日志报错显示module phone及其依赖大小超过了2MB，可以在DevEco Studio中直接打开元服务app文件，查看HAP和HSP包的整体大小及不同类型的文件大小占比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FrdXYyHQRquPgu1MuA70pA/zh-cn_image_0000002689176330.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=81C1C5DCC1FCE9C7F59A63320ADCB55D4F347AFB1A5E4071546F9AC698A433EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FrdXYyHQRquPgu1MuA70pA/zh-cn_image_0000002689176330.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68402D1740AD3D410EC15456DCC830CD2BCC1D3A0479C599A8D981FE92392C7 "点击放大")
 
 ## 分析结论
 

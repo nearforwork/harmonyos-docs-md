@@ -8,7 +8,7 @@
 
 1. [生成密钥和证书请求文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual#section1245916381106)时需要填写证书的有效期（Validity字段），一般默认25年，覆盖应用/元服务的完整生命周期。密钥文件格式为.p12，如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/z4PoNOSJT8WRUxOEBBI3TQ/zh-cn_image_0000002658913857.png?HW-CC-KV=V1&HW-CC-Date=20261204T072920Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C205CBDA74F5F2FDD62B98A0655FBE6B5BFC679706A3DF0DBABADE7998FEA5D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/z4PoNOSJT8WRUxOEBBI3TQ/zh-cn_image_0000002658913857.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E4F0046078DD9D02700854958B9E08BA4101555AAB82433B29BE706150FB31 "点击放大")
 2. 在HarmonyOS 开发者中心[申请发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)成功后实名认证开发者的发布证书有效期为3年。[申请调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-cert-0000002283256797)成功后实名认证开发者的调试证书有效期为180天，未实名开发者的调试证书有效期为14天。证书文件格式为.cer。
 
 ## 问题定位

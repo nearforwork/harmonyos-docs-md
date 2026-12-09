@@ -8,7 +8,7 @@
 
 ## Web滑动渲染流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RMBNDPoSS2iKvkdfCRQSpw/zh-cn_image_0000002829343303.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5CD251CC522AC83E79F32BC16B0AC8DE24369CFE250F7BD6008017D45390CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RMBNDPoSS2iKvkdfCRQSpw/zh-cn_image_0000002829343303.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88653E987103929744AE7C58496E1A1D1DDBCC0509457D2D46DBAD92CC34A0E)
 
 ArkWeb（HarmonyOS的Web引擎，负责Web页面的渲染、JS执行与交互处理）子泳道聚合了Web相关线程的trace信息，通过分析Web渲染过程关键函数的trace点，可以分析出每一帧的执行流程，图为[异步渲染模式（默认）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-render-mode#异步渲染模式默认)下ArkWeb滑动过程中的渲染流程图，其聚合的Web线程信息如下：
 
@@ -32,7 +32,7 @@ ArkWeb（HarmonyOS的Web引擎，负责Web页面的渲染、JS执行与交互处
 
 ## Web滑动丢帧分析方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_VzYUV8HQLWorY_BdiN-HQ/zh-cn_image_0000002829303255.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89F15199A81F88898754E3A92CAFDAB7A771C35B6BAE54D3FD77E8380E2981F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_VzYUV8HQLWorY_BdiN-HQ/zh-cn_image_0000002829303255.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=535BBCD62C2F98663B5C620DB4F649617AA9F55A7AD786C0E68EC27646712F62)
 
 1. 确定是否存在丢帧问题：使用DevEco Profiler或录屏工具辅助分析，确认Web组件是否存在丢帧问题。若存在问题，则执行后续分析逻辑。
 
@@ -58,13 +58,13 @@ InputRouterImpl::FilterAndSendWebInputEvent | type=GestureScrollEnd代表终点�
 
 RenderWidgetHostInputEventRouter::DispatchTouchscreenGestureEvent | type=GestureFlingStart代表抛滑起始点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GTY7pCkESZm9Yj6KAcHZmA/zh-cn_image_0000002800943374.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFB65D563F597A92541A4EF65C942AA659C00F144191D236E10EA5EA3E94516A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/GTY7pCkESZm9Yj6KAcHZmA/zh-cn_image_0000002800943374.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAF20D971C1C8000F4A5D2DD76BE74794B525EC99649DD1E14A4AD4D2A9EE58)
 
 ### 从最终结果倒推，找到丢帧时间点
 
 Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当VSyncGenerator生成RS信号时，若RosenWeb泳道标识的buffer个数为0，则说明发生丢帧；有缓存时则不视为丢帧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Ts3jp_rqSmWnRrDFRw3rrQ/zh-cn_image_0000002800783446.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C15B983D0AFF35C5477911DAC35353156E5318AA04E6C960A8F3484E3919B11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Ts3jp_rqSmWnRrDFRw3rrQ/zh-cn_image_0000002800783446.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=675C04295497A439B31EE33426DA378396C6E95B62CE7F3CFAD5236A716E8787)
 
 ### 寻找丢帧原因
 
@@ -88,7 +88,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/qihu-lS0R2-YU-jqibPAsw/zh-cn_image_0000002829343305.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80EC8E698D8F8BE045303CCE61520898325F5B96D6CD7B7634CA1A04800E1CD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/qihu-lS0R2-YU-jqibPAsw/zh-cn_image_0000002829343305.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C27466AFA849D34EA4ECD2BC86B56114EE58F7EA63E7258641BDC257E7BF6F9A)
 
    **根因分析**
 
@@ -111,7 +111,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/43wEJYNAQ0aGEcy51p2-DA/zh-cn_image_0000002829303257.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D7D5D52ABB357BC6A87F699B977846EEF09407D0A7EE5C6C9828BCC3D8C9306)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/43wEJYNAQ0aGEcy51p2-DA/zh-cn_image_0000002829303257.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCDDB81F3C0DAA5A262EB18FF43E4FC5A3039F40D1F3B567D4455FD4234760E)
 
    **根因分析**
 
@@ -136,7 +136,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UZ2hMssWQvKx83jo2lNQsw/zh-cn_image_0000002800943376.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8160E35EF21B95AC66198D415A194FCE2136825694768D89DC4C835DBFC34248)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UZ2hMssWQvKx83jo2lNQsw/zh-cn_image_0000002800943376.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC30132F025C8684910DDC09C2DF3C83FE35BAEA3AA7EC1BCA43B9531D7816C)
 
    **根因分析**
 
@@ -163,7 +163,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/EZrP58kYTtiX9YIVyeXhLw/zh-cn_image_0000002800783448.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADD3419AA79E91CA718FE09F3B6B1A2E39F9EFDE33D3AD4EC20F941A9462FC09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/EZrP58kYTtiX9YIVyeXhLw/zh-cn_image_0000002800783448.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF091C91B2CE24744EB50A6663BE396E40041C7ED074A223191F0F60326B8F4)
 
    **根因分析：**
 
@@ -186,7 +186,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/DOeAn2liRayTtoc0yBCOfw/zh-cn_image_0000002829343307.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9846780C77EDFA7B9F33BDC957E79C68954EC6899256AC050FC16251C9E14C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/DOeAn2liRayTtoc0yBCOfw/zh-cn_image_0000002829343307.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35659BA748BF4654A9890D49D2445B1AD4A5C3B7076E20871CDF7536D0D11A7)
 
    **根因分析：**
 
@@ -210,11 +210,11 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **图1**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/j6Fkc7lJTcCbIq3SgIXRuw/zh-cn_image_0000002829303259.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3BCB4C073BFAFA1243C80DCFDD40D85284477D05DD121659BD9B6DDC16ABC3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/j6Fkc7lJTcCbIq3SgIXRuw/zh-cn_image_0000002829303259.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=78B45AE843A66091224739DFEFF1DA7B1C08BA26DDFE44BA5DB6C325ECBBC7AD)
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/g8egA-d_QNKD3jjOOBehVA/zh-cn_image_0000002800943378.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D889908E13BD5F92A452047A30B539FFE8791CE1EFC741202FE6A4582620D287)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/g8egA-d_QNKD3jjOOBehVA/zh-cn_image_0000002800943378.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=026C396F896BC3E3FEE647D564CB83DD84B513C5EE08D2832E2346EC2BFE9045)
 
    **根因分析**
 
@@ -237,7 +237,7 @@ Web为自渲染模式，丢帧判定需基于RosenWeb的buffer缓存状态：当
 
    **问题trace**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/N7csZP03Qw21UKe_Wu5zJQ/zh-cn_image_0000002800783450.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F5CB84F18FD1D76774730F2ED3D4D29C14832037DA3C69D412BCF5690EAFC3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/N7csZP03Qw21UKe_Wu5zJQ/zh-cn_image_0000002800783450.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA64CE4085C07574313258E1FAA4D24C59AB6B9F5704CBC33FC4616777C844A9)
 
    **根因分析**
 

@@ -27,7 +27,7 @@
    }
    ```
 
-3. 如果本地版本确实低于在架版本，则需要抓取hilog进行分析，搜索"app invalid"查看报错信息，如下报错，显示本地调试应用的appid和在架版本不一致，这就是问题原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wGE8VXl9Q4mKen0wBhYZXA/zh-cn_image_0000002705154589.png?HW-CC-KV=V1&HW-CC-Date=20261204T072919Z&HW-CC-Expire=31536000000&HW-CC-Sign=62BB6ED960E1BF0A375B0CB2D2E77723228FEE11798175C19C306807E46FD5F7 "点击放大")
+3. 如果本地版本确实低于在架版本，则需要抓取hilog进行分析，搜索"app invalid"查看报错信息，如下报错，显示本地调试应用的appid和在架版本不一致，这就是问题原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wGE8VXl9Q4mKen0wBhYZXA/zh-cn_image_0000002705154589.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=92027AD5F316F594BEE19386461FA9C80CED3DE8DC7A5CCC9FF6A6C92C4541AE "点击放大")
 
 ## 分析结论
 
