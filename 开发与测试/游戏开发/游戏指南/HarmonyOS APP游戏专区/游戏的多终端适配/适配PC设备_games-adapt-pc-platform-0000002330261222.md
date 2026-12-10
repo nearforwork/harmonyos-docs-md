@@ -14,7 +14,7 @@
 ],
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/wPClOQ5GSIe4HDKrydMtLg/zh-cn_image_0000002383314953.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F599EA90E3B723DB5344874670A33B3E600354E13D4E954C5DF55A6C69FC32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/wPClOQ5GSIe4HDKrydMtLg/zh-cn_image_0000002383314953.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBA39F2BFC349CEC9D71ACC8F6A62A021136B3A1634DA877935D690B42EED9B6)
 
 ## 适配窗口模式
 
@@ -27,7 +27,7 @@
 "supportWindowMode": ["floating", "fullscreen"]
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EazLZeMMR5eGFOlwbkRTSA/zh-cn_image_0000002383474649.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AF9F00EE1AF3C3063E8DBD463CC644DF1EF249C91BFB17EDB42C074CC8C2D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EazLZeMMR5eGFOlwbkRTSA/zh-cn_image_0000002383474649.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E303245983AF445D32D95282D82646E3E916152938287094144685127A634665)
 
 ### 设置窗口大小
 
@@ -41,7 +41,7 @@
   "minWindowWidth": 800
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dm-tiqJtT1yBMNTMIhPifQ/zh-cn_image_0000002349634522.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FC5FBD86D0C464E1FF0B6E8C256BFFC076D1787B5CB5681A5993364C147883)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dm-tiqJtT1yBMNTMIhPifQ/zh-cn_image_0000002349634522.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=766CC0C51489A70845CBB03C54C13565CFF4533CF432E86BF30056298F7F161E)
 * 固定窗口的最大最小宽高。示例如下：
 
   ```screen
@@ -51,7 +51,7 @@
   "maxWindowHeight": 720
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/GYzcnNngRpmTWp7oBB1PfA/zh-cn_image_0000002349794278.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9ACC3BE102DC84CE08A2D7216616CB58E22DB72D4E7C3111F22E4D58C3F91E3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/GYzcnNngRpmTWp7oBB1PfA/zh-cn_image_0000002349794278.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD1552A9A5ABC71A46BC67B2283D6289F3FA9DE7EA702BB00AF5022BB8B913E)
 
 ### 最大化时隐藏标题栏和dock栏
 

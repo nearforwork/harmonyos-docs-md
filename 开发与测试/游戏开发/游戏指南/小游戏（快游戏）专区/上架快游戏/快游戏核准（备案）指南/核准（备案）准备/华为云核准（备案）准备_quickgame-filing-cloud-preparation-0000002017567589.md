@@ -8,7 +8,7 @@
 
 1. 注册账号。个人或企业注册华为云账号的操作指导请参见[注册华为云账号并开通华为云服务](https://support.huaweicloud.com/usermanual-account/account_id_001.html)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/dgfP58a-Ssa67rLo2I5WVg/zh-cn_image_0000001981087482.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F61A212B42EB4B2B71820F8840C32078FA3648D4BD261DEC2DC089C7969987)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/dgfP58a-Ssa67rLo2I5WVg/zh-cn_image_0000001981087482.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA6B5042EEBEF16AFD773FE35529B909B1803FAF229F11DE9774E140E831772)
 2. 实名认证。个人或企业实名认证华为云账号的操作指导请参见[实名认证](https://support.huaweicloud.com/usermanual-account/account_auth_00001.html)。
 
 ## 获取APP ID

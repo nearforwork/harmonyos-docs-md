@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ba_3Xpe1Sm6XSSer6dXTjw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E3B854B9AE51E33F17243AD53F535A18992B6320C013629B0E10EDB8B56B50)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mHA097pKTLeBuA5bwSg8gQ/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=738CF2E624000D54BD4834293E025A9F257C8A47A7CC62CC61369340E638564C)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E6W85jAzSSGeRWXanzU9aw/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C067579B78C95D07C5E64051E62B821772F6D796A0DECF6816097A86844C07B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vS7wcLmRQo2B8vt-vK2W9Q/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B0DEBFF5FC98C5D21DB737E38FA34D5CA01B9DBAB1E3A774DB514636FDA6F)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/st_jhQxcSUGRIm0hJSg9fQ/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3F86A61295FEA1710799867E086429A11FD2580B3A3CA1095A9E0F799535A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UzKwUBYoT5yW3J-k-Fdniw/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EAB5435F61DEB8702B930FF8361562C3642C1970127C7C2D4B2646DC7E944A8)
 

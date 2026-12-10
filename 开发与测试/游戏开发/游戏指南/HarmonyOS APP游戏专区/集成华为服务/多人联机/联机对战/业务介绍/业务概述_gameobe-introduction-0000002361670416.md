@@ -17,7 +17,7 @@
 
 集成联机对战服务SDK的客户端，将各类动作指令发送到联机对战服务器。服务器接收并汇总，然后直接帧广播给房间内的所有客户端，客户端根据收到的游戏动作来做运算和显示。您只需要将联机对战服务SDK集成到游戏中，并在HarmonyOS 开发者中心进行简单配置，即可为您的游戏快速构建对战能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OWaPNG14TYOR0HY5p8zxxg/zh-cn_image_0000002361510832.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=3373DFD85F0DE91BED733EFDCF0810C396BA982F0E1929BB5B03729D597A1CA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OWaPNG14TYOR0HY5p8zxxg/zh-cn_image_0000002361510832.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BE2FB9F885A2BAE9EFEF8698D66742C820E1664069437BCE4ACF39B069BB6F)
 
 ## 平台支持说明
 

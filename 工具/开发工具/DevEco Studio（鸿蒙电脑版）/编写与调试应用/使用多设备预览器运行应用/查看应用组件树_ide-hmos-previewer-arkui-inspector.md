@@ -14,13 +14,13 @@
 
 ## 操作步骤
 
-1. 点击多设备预览器界面下方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/m9Z3kwhtQ7mUdJaJmAE3OA/zh-cn_image_0000002827190973.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=3448639A5741C890F2B4A6665E1CF8E73331CAF375708A2171CE548410BB9224)图标进入预览模式。
+1. 点击多设备预览器界面下方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Y4FP7hMiRDOFppHuBcThqQ/zh-cn_image_0000002827190973.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C52169C488D1DBAA2F5BA874015604C4EE59EC015DF2932A74456E54AC6DD89)图标进入预览模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/TmURbs_PSr6D3uYRkrJnvQ/zh-cn_image_0000002827190975.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD9036B50786D4351E6CF0336FC1BEF5DF2D6BFC8B7D74BAC3922E61DD5B6A5)
-2. 在预览界面中可以查看当前页面的组件树和各个属性，支持组件搜索，展开和折叠组件树。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/bzYFKYhNQ1O3OlaW30iJMQ/zh-cn_image_0000002798751046.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D4C502164B607FA2A4DE7BED17E3CB213C6E7E4E3242ECC37181ABDDAF90D2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/1e9dNgf1Q3WW4eP0sLrK8A/zh-cn_image_0000002827190975.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=4368A3F9BDCB0DD035CA96002A10378A61DF88757FC63B2C4C672E2C4186F069)
+2. 在预览界面中可以查看当前页面的组件树和各个属性，支持组件搜索，展开和折叠组件树。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/q-Y4E0UuSj2NZdnFmCVqEg/zh-cn_image_0000002798751046.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BB460DE8A81E49D9230B1342AA657B8FEBFAEBB590BEF107A3547A4325E11A6 "单击放大")
 
-3. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/uuS38uSjQamxX9OwAXsNpg/zh-cn_image_0000002798751048.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D096DD72255738A3AED70DB1C5B3B9E5A1D7D0ADD88FB4D8A475429F09356F6)图标，勾选**显示统计数据** ，可显示组件树节点信息。
+3. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/xPMTgZ_0Sa-KUBhvTAfyOw/zh-cn_image_0000002798751048.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD633479829F7B7092BA75724E5DA6107885379EC9DEC3E1D5E49E15954ECB5)图标，勾选**显示统计数据** ，可显示组件树节点信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/5Mootmz4RQCVJWrCba_7WA/zh-cn_image_0000002798751044.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7154308AF0613DADFEC37766B35733C17CDDA2EEB2E3736822BDC0CF4B3C077A "单击放大")
-4. 选择要进行源码跳转的UI组件，在组件属性详情面板显示源码跳转链接，点击链接即可跳转到UI组件源码位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qMRE_rYHQj-3tnljIY1XWQ/zh-cn_image_0000002827190969.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F19A6C50217016D3BA28D333FC311F3D62784758FF3855E5B77A2AE534407B3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/UV5ISELlRmubiGXNNVMtHA/zh-cn_image_0000002798751044.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3B2DE24E10944B3B59FB232B999EEEF04A74E5CB204AEC04D4397A8FBA6ED1 "单击放大")
+4. 选择要进行源码跳转的UI组件，在组件属性详情面板显示源码跳转链接，点击链接即可跳转到UI组件源码位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ZNhs0U7VTAC6SylbtzB6CQ/zh-cn_image_0000002827190969.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8AFC6CE9500BE1A4AEFCB2F6CA9659810D0807E92C8FF490ADF87F2B3D2CC0 "单击放大")
 

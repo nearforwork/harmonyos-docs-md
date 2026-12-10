@@ -10,9 +10,9 @@
 ## 数据查看
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"。
-2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5BBTC3MdQ_qtgHPeJlLNQQ/zh-cn_image_0000002794598997.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C89DA11BE85AA9CAEE710FE32E6B45A08F6ACFE4B7DE7DA95C3E84E99E600D7)，在列表中选择您的游戏应用。
+2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5BBTC3MdQ_qtgHPeJlLNQQ/zh-cn_image_0000002794598997.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=287E8FE2AA729E5248F920C73A361DD697A5C19AB8F05754C8E7ED8012119BCE)，在列表中选择您的游戏应用。
 
-3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WBXJo2FlRNi2wpLWw27ECw/zh-cn_image_0000002794679219.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=4121822D9B713D5A4FE8CE1406533A65CFF7AC66FA67CDEC6B177A36515AE3E5)搜索"联机对战服务"，进入联机对战服务页面。
+3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WBXJo2FlRNi2wpLWw27ECw/zh-cn_image_0000002794679219.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=11CB8B36F079AC1807D099FD5F73FA3D6239B7B82F2FDCA3613C1C66095428D0)搜索"联机对战服务"，进入联机对战服务页面。
 
 4. 选择"统计分析"，您可根据使用需要，前往"[业务分析](#section34990115459)"或"[质量分析](#section9998151171610)"页面查看相关数据统计报表。
 
@@ -20,7 +20,7 @@
 
 在"业务分析"页面，您可以看到DAU、房间数和用户停留时长数据统计图。通过左上角的时间筛选框，您可以选择查看当前日期（不含）前最长30天跨度的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/sV9OBsxHQ4iiooPFC_usQw/zh-cn_image_0000002511119666.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=30BCE08379C5FB4981D292E6BD87AA240F5C070EF7DC6104FD6139E0CE1D04F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/sV9OBsxHQ4iiooPFC_usQw/zh-cn_image_0000002511119666.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=717C198704A7546FE3B389281258EA5BD10DE27BDF15C239D645D65C80600529)
 
 |数据|说明|
 |:-----|:-----------------------|
@@ -32,7 +32,7 @@
 
 在"质量分析"页面，您可以看到匹配结果、错误码、登录成功率、时延趋势数据统计图。通过左上角的时间筛选框，您可以选择查看当前日期（不含）前最长30天跨度的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/WzibVjSfTwC-ocA6xkZdMQ/zh-cn_image_0000002542719629.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=3221F808947DD8C2B022D28F100F940DE025D3EE2CE8BFBB428333EC90EC4163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/WzibVjSfTwC-ocA6xkZdMQ/zh-cn_image_0000002542719629.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC897BC323FC71E514D8BB5DB5B8720FCECCCC1A68019A1F895D0400CC98511)
 
 |数据|说明|
 |:-----|:------------------------------------------------------------------------------------------------------------|
@@ -48,5 +48,5 @@
 >
 > 当前，下载表格中的统计结果，为已指定"时间范围"内所有SDK版本打点上报的指标及其统计数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qcQJxJBtSia9uo1esPce3g/zh-cn_image_0000002542599615.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=297A09B35BA42D7A208398D8923363AAD6699A6652D6F0323591040E11CA0A66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qcQJxJBtSia9uo1esPce3g/zh-cn_image_0000002542599615.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F1C384325B4886D772A222F92EA0CB12493E0986151DFAA3220A16EB4C6699)
 

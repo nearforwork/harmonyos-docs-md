@@ -2,7 +2,7 @@
 
 在资源拦截场景下，建议生成JavaScript字节码缓存，可以降低Web页面非首次的加载时间。
 
-[Web完成时延](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section1495115588211)场景下，建议优先修改。
+[Web完成时延](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换的javascript生成字节码缓存code-cache)场景下，建议优先修改。
 
 ## 规则配置
 

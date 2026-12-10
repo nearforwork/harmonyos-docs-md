@@ -9,5 +9,5 @@
 
   从DevEco Studio 6.1.0 Beta2版本开始，使用API 21及以上的镜像时，上传的图片类文件将保存在图库中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/DZv-GG9pRb6ApMWLYMoQAw/zh-cn_image_0000002793021994.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=C81036B7D2B523C9D5F44E6019A8A3914EA99F19299BB17F41B0DA5046F1CC76 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/o9QeqJFuSfKDCN4PeccbZA/zh-cn_image_0000002793021994.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=604D4ADA8375F212441EA9E618085CA41DAB80200B6B7FC7ABAF323548D05AA5 "单击放大")
 

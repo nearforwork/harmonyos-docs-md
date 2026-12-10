@@ -14,7 +14,7 @@
    * 若上传的游戏软件包用于全网正式发布，请选择"测试和正式上架"。
    * 若上传的游戏软件包仅用于测试发布，请选择"仅测试"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ttOoHOtwQZehU0IAnltmeA/zh-cn_image_0000002748609857.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E280F3B364881FD2BAB114EBA4D386AB0AF289CD70AE30777E2BBF7ED1CA949A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ttOoHOtwQZehU0IAnltmeA/zh-cn_image_0000002748609857.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE72FA2282154EE9B4ACDE91F4E5D1291B82C59F4F7B5645ECDA85A78919168)
 
 ## 检测软件包的合法性
 
@@ -30,11 +30,11 @@ HarmonyOS 开发者中心会对每个上传的软件包进行合法性检测，�
 
 您可以点击"报告"查看详细的检测指标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BzQud3XBTQ6QrnTkbB4DQQ/zh-cn_image_0000002718929946.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C1C72CB24B997CEDFC9288DB0B89DF587F65340454D43176098EC83E0ADEE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BzQud3XBTQ6QrnTkbB4DQQ/zh-cn_image_0000002718929946.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=8669A8FFC34B4EA858F83D9EC5F162744252E54855C668466080AD1D22C13A3B)
 
 如下图示例，已达标的软件包各个检查项结果均为"通过"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/UVm7bAugQdSUyjZeAWGcSw/zh-cn_image_0000002719089856.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7C2F135ADDFE930D1EA7C2B40D7257088AC0C2636D6027BAE08C9F1925E8C8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/UVm7bAugQdSUyjZeAWGcSw/zh-cn_image_0000002719089856.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F394C0659C444FD0CDC35ACDE7387DE06E43E1B63DFE1AEF8425CA0FE2E805A)
 
 ### 待优化
 
@@ -42,27 +42,27 @@ HarmonyOS 开发者中心会对每个上传的软件包进行合法性检测，�
 
 建议点击"报告"查看详细的检测报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/RU1I4aR7R7qv8S1ZIsIR9g/zh-cn_image_0000002748529771.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1FB5FEA281E8E57D37A4DF93FC43B175179709405DEDB5D202F874FA96BCA20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/RU1I4aR7R7qv8S1ZIsIR9g/zh-cn_image_0000002748529771.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88EA5108C8975CBBF0951A7B65074BC6503029F608C7E2CA35728CA20AFCA17)
 
 如下图所例，"结果"列显示"告警"的检查项即为可优化项，"修改意见"列提供了解决措施。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/a8WAQS1ZQLS1PHBv4nXVxg/zh-cn_image_0000002719089860.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCF063B9B5E1F0F1084B632D0020DB921D1A05E6421A9596EF378375FB793E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/a8WAQS1ZQLS1PHBv4nXVxg/zh-cn_image_0000002719089860.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=F20AC4C856795B1A79BF9EA27D3BE42F43F5A4728FDDCB14610EC9FB1FBFE3FF)
 
 以"鸿蒙生态规则检测"项为例，按"修改意见"列提示，点击"详情"链接，打开错误详情报告页，根据建议修改即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YGiZJFWcRuCy9h4HNg4N0g/zh-cn_image_0000002748529773.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F20C1B120BCA5CE58200B92D25B75B4DB7084985D7170CE37A2F7BE9C3BF846)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YGiZJFWcRuCy9h4HNg4N0g/zh-cn_image_0000002748529773.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=D435F94E0DC6476575DB3F3207219131198FC0646DAE39DBE0DC2B2E886E1B01)
 
 ### 不通过
 
 表示游戏软件包不满足上架要求，不允许用于正式上架。
 
-* 情况一："不通过"后展示错误码，请点击错误码查看对应FAQ，并根据FAQ提供的原因与建议进行修改。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/fURaBVFcS0mL2JWIQQroIA/zh-cn_image_0000002718929944.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28401DB5F0D9E84C751E46B83ECD4384D67F4F973BAE3F9DDB9F3F22077F87E)
+* 情况一："不通过"后展示错误码，请点击错误码查看对应FAQ，并根据FAQ提供的原因与建议进行修改。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/fURaBVFcS0mL2JWIQQroIA/zh-cn_image_0000002718929944.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE8EF2C6DA647FB14FE997AE4F0E1AB60949D33886ACC62E8AB927B2AA332D29)
 
-* 情况二："不通过"后展示"报告"，请点击"报告"查看详细的检测报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/y_P3iGfWSimjCNrVEz2mhA/zh-cn_image_0000002748609837.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=82533975A7F59EBD48FDD1533AA84AEC311B9A1D2BB02FEA244A5A2BD16077C5)
+* 情况二："不通过"后展示"报告"，请点击"报告"查看详细的检测报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/y_P3iGfWSimjCNrVEz2mhA/zh-cn_image_0000002748609837.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D5805E58EF2428C550B6F8A8B86DEF505BEBFD0C6191A965C70C5DAA67296A)
 
   如下图所示，根据检测报告进一步修改游戏软件包，并在修改后重新上传游戏软件包。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7rZoMN2aTByS8Xcn6beoIQ/zh-cn_image_0000002719089862.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2D4FB0DC139332A9E62D1077ACE5CEEFD7A28B660E46ED410F3E54662BB3AC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7rZoMN2aTByS8Xcn6beoIQ/zh-cn_image_0000002719089862.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF01A39962A28A9FB2BB48781AA6DA86F695772167F962639738158D3A42F37)
 
 ## （推荐）使用上架自检功能
 
@@ -70,21 +70,21 @@ HarmonyOS 开发者中心会对每个上传的软件包进行合法性检测，�
 >
 > 每个游戏同时只能进行1个自检任务。若您在启动自检后删除了软件包，该自检任务依旧计入次数额度，直至自检任务结束。
 
-1. 点击"操作"列的"启动自检"，执行"上架自检"检测功能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/w_liN3lIRgOBavCGUR3hPg/zh-cn_image_0000002748529785.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA544D51D9A1363B5D3C2A4851DA2EBC925C82766617B052E6C01CF018A4D54)
+1. 点击"操作"列的"启动自检"，执行"上架自检"检测功能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/w_liN3lIRgOBavCGUR3hPg/zh-cn_image_0000002748529785.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D74DDCEB07B5FBC8C38F9231124EDF6AE70B30D6125B9E8E24A1A1B47894AE7)
 
 2. 启动检测后，可在"上架自检"列查看检测进度与结果。
    * **检测中**
 
      表示正在检测游戏软件包。检测时长可能受终端设备数量和排队情况影响，请耐心等待。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/haYRDQi2RZyudtUXRaYSDg/zh-cn_image_0000002719089876.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D208DAA073F3B2D1D5DBE2950450840CC9F4F34B6082CAD999EBA3B4B988CFFE)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/haYRDQi2RZyudtUXRaYSDg/zh-cn_image_0000002719089876.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C6F95D6AA7BC7FA147532F6155A92AF4BC3F0352A24CDA9E976FB271F9735D)
    * **通过**
 
      表示游戏软件包检测通过，可以用于正式上架。
 
      您可以点击"报告"查看详细的检测报告。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fHyt1ugoT9SHxn433kDx3A/zh-cn_image_0000002718929952.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3ADC043A3E80F11186055B79EE91367DAF67479B9641F4C9A2A9DB0EA960B78)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fHyt1ugoT9SHxn433kDx3A/zh-cn_image_0000002718929952.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC43116DD257C09C35CACFD7799BD927CD6798DFA93BB53005CF1FC685B0C178)
    * **待优化**
 
      表示检测未通过。
@@ -93,12 +93,12 @@ HarmonyOS 开发者中心会对每个上传的软件包进行合法性检测，�
 
      建议点击"报告"查看详细的检测报告，进一步优化游戏软件包，并在优化后重新上传软件包。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/VCKruoYlQ-qecXM8MVKc-g/zh-cn_image_0000002719089858.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CF148BE89640D1DCF185FD4EC7DADA8EBD2903134DB71C96B2DBA3D43333EA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/VCKruoYlQ-qecXM8MVKc-g/zh-cn_image_0000002719089858.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=10961D4ADFB2EAE00E778D1C769F166728323FF34DDC5E890A1A73D9B57298A1)
    * **系统异常**
 
      表示系统发生错误。
 
      您可以点击"报告"查看详细原因。若不展示"报告"，请点击"启动自检"重试。若还有疑问请[联系客服](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive/feedback/1/)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/z-qbkwctTdeui0CEUyShbg/zh-cn_image_0000002748609839.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1ECFEE5037BA7082616E6D7ED0ED4A1CA5976C0BE3BC089CD25D63D9955393F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/z-qbkwctTdeui0CEUyShbg/zh-cn_image_0000002748609839.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7BD0E7B9747C7E8F7ECC8369C31F8D04C9A67FDF7FD394E762D2C2567922F0)
 

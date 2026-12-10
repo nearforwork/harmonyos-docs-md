@@ -2,7 +2,7 @@
 
 实时服务器支持本地调试模式，建议您先在本地完成代码调试，再部署到现网生产环境。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XB78SLBNQim9sM_ikhlhJg/zh-cn_image_0000002395190961.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=30973CF69E24C9343173D85D40C95E14E17E32E4166A44065B380EE6B49E658D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XB78SLBNQim9sM_ikhlhJg/zh-cn_image_0000002395190961.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D61D5F6001D6AA12D33A8F31298743FAFDF39470D8500DC834E69ED0E7A9A204)
 
 ## 前提条件
 

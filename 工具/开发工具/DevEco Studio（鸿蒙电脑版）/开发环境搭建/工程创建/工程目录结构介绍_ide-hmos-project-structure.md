@@ -4,7 +4,7 @@
 
 工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/rD7i-1RCRumRBx5p2HOiuw/zh-cn_image_0000002798751076.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0484AC369BCF5AE6DB853E648767A8D306DC5CF2BB14D3EBC492B3DC5F491C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/2alfjKweTkOpHGk3rtAt_A/zh-cn_image_0000002798751076.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=109BE645449A22D89D498BBB003D42C1DCE3EEA83DE106FF663FA54B60380CC1)
 
 * **AppScope > app.json5**：应用/元服务的全局配置信息。
 * **entry：** 应用/元服务模块，编译构建生成一个HAP。
@@ -32,7 +32,7 @@
 
 工程目录结构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/RAdFgXXhSMeoFtMP1_XR4g/zh-cn_image_0000002798591160.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23402019367B89A0C27956A92C974F22B0CDC77B062CB4E25A0B1C40022ED5B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iFnDybbeTi2OrjZNc_uppA/zh-cn_image_0000002798591160.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D9DC795D2FD5BFB959E0F6A110263ADDDD697A7CC95E9D3370E3A9879B2516 "单击放大")
 
 * **entry** ：应用/元服务模块，编译构建生成一个HAP。
   * **src > main > cpp > types**：用于存放C++的API接口描述文件。

@@ -12,7 +12,7 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"可本地化基础信息"区域，按照提示上传提前准备好的素材。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/sVj9VdEyTWWPIewLCbfsDw/zh-cn_image_0000002718930546.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B227AE87240AA8D60608710FD7A37150A268228BDDDB81A6AD220EE4C5F0229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/sVj9VdEyTWWPIewLCbfsDw/zh-cn_image_0000002718930546.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A76A45C8D76E6633533DD62F5FBAEF1D4CAEB25B736D98EE2AD60A8F1B3FF60)
 
 |配置项|必填/选填|说明|
 |:------------|:----|:--------------------------------------------------------------------------|

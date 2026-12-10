@@ -8,7 +8,7 @@ DevEco Studio开发环境依赖于网络环境，需要连接上网络才能确�
 
 为了您开发应用/元服务的良好体验，DevEco Studio提供了开发环境诊断的功能，帮助您识别开发环境是否完备。您可以在欢迎页面单击**Diagnose** 进行诊断。如果您已经打开了工程开发界面，也可以在菜单栏单击**Help > Diagnostic Tools > Diagnose Development Environment**进行诊断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Tthls46OSma85vUxez1efg/zh-cn_image_0000002793022782.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE5FAF57FD7D3F08439411760C0396C82ABB3F0F458927B1837A5F7271AB98B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/MvD3K30UTXKRbd5ikCEuPg/zh-cn_image_0000002793022782.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCA113DAD5B724258329E54899A5A0D65FE49AB24AC1E154032A193ABD9F480)
 
 DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况等。如果检测结果为未通过，请根据检查项的描述和修复建议进行处理。
 
@@ -25,7 +25,7 @@ DevEco Studio开发环境诊断项包括电脑的配置、网络的连通情况�
      * **Password**：访问代理服务器的密码。
      * **Remember**：勾选，记住密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/fdT2LzKsSjmhCCaQf2_qxw/zh-cn_image_0000002821822729.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D19430D34B5CC4A3A75E66EDCC94520D1528DC960D1B6869A409813E27FDF00)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/giMgXQ_mT3eoJNU6rxGtUg/zh-cn_image_0000002821822729.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A996287877182227DF30E34CD556CF60526708F71D5906F3344A8F25637CFB)
 
 2. 配置完成后，单击**Check connection** ，输入网络地址（如：https://developer.huawei.com），检查网络连通性。提示"Connection successful"表示代理设置成功。
 
@@ -35,7 +35,7 @@ Hvigor、ohpm在初始化时需要从npm仓库下载依赖，如果需要代理�
 
 1. 进入*C:\Users\用户名* 目录，打开**.npmrc** 文件。如果该目录下没有**.npmrc**文件，请新建一个。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/YSU4Zw0DTSGNDATCjVXk1A/zh-cn_image_0000002793022786.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=9503D27775CA45F3179B3F8C8D5E70A495A0590166D4450ABF5CED809B1570F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Bqsh3309TTSkIUcCdam1Uw/zh-cn_image_0000002793022786.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF251B15DBE8AD56E75934EB87064F5C925D37086D02C11F950EA8413E86473E)
 
 2. 修改npm仓库信息，示例如下所示：
 
@@ -82,7 +82,7 @@ Hvigor、ohpm在初始化时需要从npm仓库下载依赖，如果需要代理�
 
    执行结果如下图所示，则说明代理设置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/IeahNfUXRkOTZnKacUtrVQ/zh-cn_image_0000002821822727.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=55DEBD8CDE090EB004E3A993C9EDE54440791A477CEE1BCDEC6DF06B4DFE3F2F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/gizDtOXaRMyQXf1xSug3Lw/zh-cn_image_0000002821822727.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B7554FA8EE94AF0BFA9AF5B3FD419684FA1DBCE8427BAE1BBC3B9CD226B0F7)
 
 ## 配置OHPM代理
 
@@ -110,7 +110,7 @@ Hvigor、ohpm在初始化时需要从npm仓库下载依赖，如果需要代理�
 
 **填写** 并**勾选** 以上信息后，点击**OK**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3uubOXMKTi-UOPK67-uiZg/zh-cn_image_0000002821822733.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE9FBA9B8606B45071B8E804788FEE5F871207EF8C6E272BEF7C6CA3AA144F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/R2_453I5RX6_6JKrkt6pQg/zh-cn_image_0000002821822733.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EE18CD05869E67A799DC9C8211EEC90392036019E790BBA5F6F1CF74339AC5)
 
 说明：ohpm默认校验registry仓库地址证书。如果环境检查中ohpm registry access出现'SELF_SIGNED_CERT_IN_CHAIN'或'UNABLE_TO_VERIFY_LEAF_SIGNATURE'等证书校验错误时，请查看[FAQ](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0005)解决证书校验错误问题。
 
@@ -161,5 +161,5 @@ Hvigor、ohpm在初始化时需要从npm仓库下载依赖，如果需要代理�
 
    执行结果如下图所示，则说明代理设置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/3PSVOATOT5OJ5f01g8a_Ww/zh-cn_image_0000002793022790.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=84430CA9CB3F83A6599EC30DFE3E650966F258EC62E3E4638693FA307578205D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Zvd3HtWYTYKc1HLDpQd9FQ/zh-cn_image_0000002793022790.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=F146447BE0EE7C64816D9BA5005EABF0698C66BFA3B75740CF2A855EF90A425E)
 

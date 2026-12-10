@@ -6,7 +6,7 @@
 
 支持连接手机后在快游戏开发者工具中运行快游戏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9Xg8IF1kSSyNf49q72YoXg/zh-cn_image_0000002787190651.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=83FDD9BEE9EECFCCE406505E620C0FC8F0F775AA25A9283E955CA462EB1A8BD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/9Xg8IF1kSSyNf49q72YoXg/zh-cn_image_0000002787190651.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D31D4CAEEB7F3967C45A474BAD4BCE0B9CA3B5D90B81EB5F634FA90DE5F9B2)
 
 ### 方式二：adb命令
 
@@ -26,7 +26,7 @@
 
 3. 在手机中打开**快应用加载器** ，点击右上角"+"，从文件路径中选择RPK文件，即可在手机上打开并运行快游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/eAMsWguVSBqzHgw8OL3Kcw/zh-cn_image_0000002787310463.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B97D2D0832C5FDCD48881268320CD77C5A855381AA9CFA742B2DEF6C0EA7A44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/eAMsWguVSBqzHgw8OL3Kcw/zh-cn_image_0000002787310463.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17FD717A737E390ADA2A627DB1E96B5E0572D88A263AE1D18A93D6334CA0413)
 
 ## 功能测试
 

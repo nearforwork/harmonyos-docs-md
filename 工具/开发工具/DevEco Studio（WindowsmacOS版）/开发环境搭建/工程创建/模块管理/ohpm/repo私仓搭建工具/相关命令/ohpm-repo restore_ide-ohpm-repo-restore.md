@@ -43,5 +43,5 @@ ohpm-repo restore "D:\pack_1702625827995.zip"
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/K0S__MP0RjGbOAuTgE01Tg/zh-cn_image_0000002792863638.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2DA4D7C73BEF9F258A7F742D41C41B0AF37185C3B8E101E7FD721E6423B19A8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/LjlL8_CkS_OuS8phlVHuHg/zh-cn_image_0000002792863638.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=5362BC305E589C11A3287470DC22768E2F95987BA3E0250EEBA35DD357F8917A "单击放大")
 

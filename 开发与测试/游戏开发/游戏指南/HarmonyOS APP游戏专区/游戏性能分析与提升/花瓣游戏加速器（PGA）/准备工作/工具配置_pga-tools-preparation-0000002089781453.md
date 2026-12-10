@@ -7,18 +7,18 @@
 1. 通过团结Hub打开项目工程。 说明
    >
    > 当您打开已导入PGA的项目工程时，若使用的引擎版本较导入PGA时的版本更高，则需要重新导入PGA；若使用的引擎版本较导入PGA时的版本更低，则不需要重新导入PGA。如果在需要重新导入PGA时未导入PGA直接导出工程，会提示IL2cpp不存在。
-2. 点击"Window > Package Manager"，打开Package Manager，点击左上角"Add Package From Disk"，选择PGA文件导入Unity工程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/G_8NSZ_ZTGODU6gTWm2Gfw/zh-cn_image_0000002111972245.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FC569DE75DBDE9B73B7DED7F8BC169479F54FF2A5DA4E3F43D8ABEEAC8E07A)
+2. 点击"Window > Package Manager"，打开Package Manager，点击左上角"Add Package From Disk"，选择PGA文件导入Unity工程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/G_8NSZ_ZTGODU6gTWm2Gfw/zh-cn_image_0000002111972245.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B35BB75EB42A9084A6E6DDBD075B6AD8A0A7F54498B9D360D4B40C5A976C52A)
 
-3. 导入成功后可在"Window > Package Manager"中查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/MaBUlmrEQnCXC38GUBnUAQ/zh-cn_image_0000002063229782.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=7740CF2EA1B0F628BFA8519994A52D7F52FDF90C70E06E15272DC4818B7ADB91)
+3. 导入成功后可在"Window > Package Manager"中查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/MaBUlmrEQnCXC38GUBnUAQ/zh-cn_image_0000002063229782.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FDE21C5894A8A6F77AE9F641B54576ACD994EBF99AACEC020C758955BD809D)
 
 ### 团结引擎编辑器配置软件许可
 
-1. 点击"Jobs > PGA > PGA Settings"，进入"PGA AOT Settings"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3lAJ8SZ6RJ-KVT5q0bizmA/zh-cn_image_0000002099306737.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6473B507211E5606012A852951F2EC131AD0C764D866B17B92653EF7904B021)
+1. 点击"Jobs > PGA > PGA Settings"，进入"PGA AOT Settings"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3lAJ8SZ6RJ-KVT5q0bizmA/zh-cn_image_0000002099306737.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D8696D50416ACC0B56315EA412E82AA2323907179DD3729E5878978FA659C82)
 
 2. 点击"Activate"，在"Activate Window"中输入从HarmonyOS 开发者中心获取的**APP ID** 、**Client ID** 、**Client Secret** ，具体获取方式请参见[获取游戏信息](https://developer.huawei.com/consumer/cn/doc/games-guides/pga-agc-preparation-0000002053782502#section95331129879)。点击"Activate"鉴权。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/HF36q3vUTF24j4WLi2KK4Q/zh-cn_image_0000002099428261.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=90FA114AF69691DBBD9969AD2DF95A030546B2BA3FDFD8FDCD6E418B2A33E24A)
-3. 鉴权成功后会出现"PGA is enabled."和当前license有效期的提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PAn0bXw-T7qtvNexf8FFMw/zh-cn_image_0000002063388078.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA516A7FEA2386C13AAAC7ABA818ACC5FD69557F14F21EA8D74FB71970AB7810)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/HF36q3vUTF24j4WLi2KK4Q/zh-cn_image_0000002099428261.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D07629624089D242F2BE6E1AF1F8F57BE7FB98046E38E43764352A7ED77E3E8F)
+3. 鉴权成功后会出现"PGA is enabled."和当前license有效期的提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PAn0bXw-T7qtvNexf8FFMw/zh-cn_image_0000002063388078.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DB2DB42E67FE37781AC5FC9A472720CD62206F803389E723B648B757754DC3B)
 
 ## 流水线工具配置
 
@@ -29,8 +29,8 @@
    >
    > "com.huawei.pga"的值可以为绝对路径或相对路径，请根据需要自行决定。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/vO7ICucuQxKcTPo2C5tCxA/zh-cn_image_0000002063229786.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0B42B6F3BF09257E8821301FDE3D02F85D11200A727B75307605C60CBA2F81)
-3. 提交至远程流水线仓库后，再进行工程构建即可使用PGA。此时会将"com.huawei.pga > .Runtime"下的settings.json文件复制到游戏项目的"ProjectSettings"文件夹下，得到PgaAotSettings_OpenHarmony.json文件，即PGA配置文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oy4yHYBUS_KPBjQnca7eww/zh-cn_image_0000002488729449.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=57534962C0528E3571C50668D680B6ABAAD466CA8120C45B19359DE237DD405F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/vO7ICucuQxKcTPo2C5tCxA/zh-cn_image_0000002063229786.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=301477F55B73902E7C3BC946BB5FD4A9B744C473CCAA50D58A54F197FAAE7239)
+3. 提交至远程流水线仓库后，再进行工程构建即可使用PGA。此时会将"com.huawei.pga > .Runtime"下的settings.json文件复制到游戏项目的"ProjectSettings"文件夹下，得到PgaAotSettings_OpenHarmony.json文件，即PGA配置文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oy4yHYBUS_KPBjQnca7eww/zh-cn_image_0000002488729449.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0E6A748D40569D5C840FE8B510BDF8AD282C12273CED4DC72329DB7E7C1467)
 
 ### 流水线配置软件许可
 

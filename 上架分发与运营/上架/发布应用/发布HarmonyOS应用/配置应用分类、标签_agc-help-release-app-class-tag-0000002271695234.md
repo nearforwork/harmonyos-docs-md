@@ -7,7 +7,7 @@
 3. 左侧导航选择"应用上架 > 应用信息"。
 4. 进入"应用分类标签"区域，参考华为应用市场[应用分类规则](https://developer.huawei.com/consumer/cn/doc/app/classify-0000001960172909)，选择应用分类。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/HUNdgqbcSUC-2cypFzKnbQ/zh-cn_image_0000002748530031.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=281D028BED245DF9E4BEE8B9C63522A5AB71FD3DF1A53B608306B9C94A87D3F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/HUNdgqbcSUC-2cypFzKnbQ/zh-cn_image_0000002748530031.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF3419DBEC2B72DC71994D943E59942AE56E050FC8CA07B7E7156A5D509903A)
 
 5. 点击"管理标签"，选择应用的标签。 最多可以选择5个标签，且必须设置其中一个为主标签，主标签必须与您设置的二级分类相关联。选择标签时，可以根据二级分类进行筛选。
 
@@ -15,5 +15,5 @@
    >
    > 运动手表设备只需设置分类，暂不支持设置标签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/lhV317oxQlOXCzgGWgMJTw/zh-cn_image_0000002727480580.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BAF65460B0B01AA7CEA6DA116054087889FBCA42B46F64D50E4B3B0DB67121A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/lhV317oxQlOXCzgGWgMJTw/zh-cn_image_0000002727480580.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB8E2780145A1BCD2A727AD35574B8F2B0CE8F61A08D430167B5A754376AB95)
 

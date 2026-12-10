@@ -8,5 +8,5 @@ DevEco Profiler工具的首页分为两大区域：
 
 ②[数据区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-profiler-data)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/oZ2q64nATmm91CZJ1CnItA/zh-cn_image_0000002827031081.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7A32CFE2D3B7D36210072EA3F02FD55E03A386FE81CC5AD9CE83F64AD70936 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VkiuKC13Qy2pvI1NlphHWA/zh-cn_image_0000002827031081.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E077AC099D23A7C6E5F25E38FAE6A80E8BDC2E7CEA1290A667271418AD53442 "单击放大")
 

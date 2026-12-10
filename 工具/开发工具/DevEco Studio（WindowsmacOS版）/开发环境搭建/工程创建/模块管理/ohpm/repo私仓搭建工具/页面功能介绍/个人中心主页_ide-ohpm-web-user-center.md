@@ -2,7 +2,7 @@
 
 个人中心主页是ohpm-repo私仓的核心管理页面，整个系统在此进行集中管理和操作，页面效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bW-w3YRHSX-FTUL0R97M5A/zh-cn_image_0000002821823649.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB5CB43F11792E9C02A147733642A5CC7A0060AB9D814C957116FC824F119AC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/B7R9lDQqRiCyhOQMU4jxWA/zh-cn_image_0000002821823649.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=835DA0D06ECDE95F0B8251435DEB43F356F8BD906AF554EFB94113DF0071CEEE "单击放大")
 
 **区域1** ：个人信息区域，显示登录用户的信息。其中有编辑、复制发布码和修改密码三个功能。
 
@@ -22,9 +22,9 @@
 
 * 管理员菜单：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/GKWkSx4ET0OSk-ikkqLZZQ/zh-cn_image_0000002792863736.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=3757CE0F34EA9E9BCDEDB1DE8274883AABBE736521C0BFA6FA525C9D19277E52 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/DHNDqLAqQXuZ3pIkbG8IsQ/zh-cn_image_0000002792863736.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD9A029AECEB4B5F10EDA7B6166AB64C80B31A5211C425131CE7A58AB4C889D "单击放大")
 
 * 普通用户菜单：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/dqB_1q7KS5a6xumxI61shA/zh-cn_image_0000002821743645.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=390C9F47EFB754B23391DE46127FD04E3D10D14600229CACB6E0551384032505 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-gkMyR9pQDSQBtzjTCvDrQ/zh-cn_image_0000002821743645.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8295FAFBD202F176F298792AF215B207C91A1B7A561AC33C82E4847CEA6CEE2 "单击放大")
 

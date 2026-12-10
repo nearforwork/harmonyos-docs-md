@@ -9,9 +9,9 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
 ## 操作步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入开发者管理页面。
-2. 在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WPeLuag8TraJ2UIc2DG3dw/zh-cn_image_0000002723832184.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E13E0B9094C110BC24148A05568BD1C8ED0D01AD87B7249988D201558BB335)
+2. 在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WPeLuag8TraJ2UIc2DG3dw/zh-cn_image_0000002723832184.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0D71AF81F716A6D08ADCCFD32A83516317263B66C89F38B754C918A3E9CBD8)
 
-3. 进入"新建APP ID"页面，填写小游戏信息，完成后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/9D6si_mXSdSf1vQo0TnPug/zh-cn_image_0000002753431947.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1516942F6C76610F3E084A45F22D429436A1549A0C3B5861ECAF361E1A2EB226)
+3. 进入"新建APP ID"页面，填写小游戏信息，完成后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/9D6si_mXSdSf1vQo0TnPug/zh-cn_image_0000002753431947.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD1CB43F4E93C40CD74878579D69F371BC2461D55C50DEA8085B1E3DCC62589)
 
    |参数|说明|
    |:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -23,12 +23,12 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
    |应用所属项目|为小游戏选择所属的项目。 * 如需将小游戏添加到已有项目，点击下拉框进行选择。 * 如需将小游戏添加到新项目，直接在框中填写新项目名称。|
 
 4. 小游戏APP ID创建成功后进入应用详情页。
-   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/wnn3cDcnQxys0Uu1Hg8B0Q/zh-cn_image_0000002723673542.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0321C6878C62C3F01AC8DA93529014E72AC964A01ACC6F8E1FFA8AF1CDF567)
+   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/wnn3cDcnQxys0Uu1Hg8B0Q/zh-cn_image_0000002723673542.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EAF526B64E50C265E4DC40E18C2BA0F5A4D263A39BF24D60C32D033DA156A7)
 
    * 您可以在此查看小游戏的APP ID等详细信息，或者修改小游戏的名称、支持设备、默认语言等。小游戏创建成功后，HarmonyOS 开发者中心会为您自动生成包名，格式为"com.atomicservice.*[appid]* "，不支持手动修改。 注意
      > * 小游戏必须申请"存储空间管理"服务，若未申请该服务会导致小游戏运行出现问题，申请方式请参见[存储空间管理服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-minigame-acl-and-ability-0000002425276004#section17374114165216)。如需使用其他华为开放能力，具体操作请参考[管理接入的华为开放能力](https://developer.huawei.com/consumer/cn/doc/app/agc-help-open-capability-0000002465058093)。
      > * 小游戏必须申请JSVM权限，若未申请该权限会导致小游戏运行出现问题，申请方式请参见[申请JSVM权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-minigame-acl-and-ability-0000002425276004#section93665432464)。如需使用其他ACL权限，具体操作请参考[管理ACL权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/1cKhkx0eS-W3tGfw-CaIpw/zh-cn_image_0000002753273317.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8332A4619AFFA2F2571A6E9C96B15AC269D26EE5D7FF0EB3C8AE122BBC3721)
-5. 返回APP ID列表，创建的小游戏会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/rAF4v9pUTU-pNruXR2czhQ/zh-cn_image_0000002753433225.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C28F9A27574EA43A9481C74078CC572FEFAD65843CCDC4EF8867D683DD2D195)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/1cKhkx0eS-W3tGfw-CaIpw/zh-cn_image_0000002753273317.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3295EF4676EF9A99E47D6E168B6F8B93516037AF8B76D17D4A89219DD9F1A735)
+5. 返回APP ID列表，创建的小游戏会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/rAF4v9pUTU-pNruXR2czhQ/zh-cn_image_0000002753433225.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F987778407F27F9B242B9023A7ED195E7961CDBC08FC66D8726246512E8ED551)
 

@@ -6,7 +6,7 @@
 
 用户在客户端（展示位置包括应用助手弹窗/应用助手下拉菜单/负一屏复访卡片/花瓣轻游客户端）完成领取动作后，开发者在游戏内直接为该用户账号的角色发放礼包内容，不需要用户先领取礼包串码再复制使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/31zbzhZURDCaYhf2xpCdBA/zh-cn_image_0000002399803989.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC43C7981A7E354F64A8A002740B1E7883AE5824D2B09209499AFDE7CBB55B71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/31zbzhZURDCaYhf2xpCdBA/zh-cn_image_0000002399803989.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0422856F899920B105721884BB41C544E317EEAF6B1C97DBB1FE5DB5EE9555A0)
 
 ## 直达礼包限制
 
@@ -16,7 +16,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/JR8vVWcBQFerKA_cPdtW9w/zh-cn_image_0000002366004280.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCBCA50AA1D21665647CE323C2586E7FCB307E19B602295E29E163FBEC5083A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/JR8vVWcBQFerKA_cPdtW9w/zh-cn_image_0000002366004280.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=580879D24972AD2F7A546E4116394167F8EF62E541E6186A882E3A514F81921B)
 
 1. 玩家在花瓣轻游点击"领取"，向华为服务器发起领取请求，华为服务器封装玩家的各类参数向开发者提供的[直达礼包兑换接口](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-server-redeem-direct-gift-0000002366156972)发起直达礼包兑换的请求。
 2. 开发者接受请求，对接收到的[请求参数](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-server-redeem-direct-gift-0000002366156972#section158484244262)进行处理[生成签名字符串](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-server-redeem-direct-gift-0000002366156972#section15458102542611)，并[校验签名](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-server-redeem-direct-gift-0000002366156972#section1217516466268)。

@@ -34,26 +34,26 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
 ## 环境准备
 
 1. hstack工具在Command Line Tools的bin目录下，需要[将bin目录配置到PATH变量中](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandline-get#section17776863449)。
-2. 如果需要对C++文件产生的异常进行解析，则需要将SDK中的native\llvm\bin目录配置到环境变量中，变量名设置为"ADDR2LINE_PATH"，示例如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/e5Ajm8YdRpG8lp_eGTWIqQ/zh-cn_image_0000002821822831.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7D03E68DD5F48713716A7800A9C98E104AFD474161250952B64FAEF30E6200)
+2. 如果需要对C++文件产生的异常进行解析，则需要将SDK中的native\llvm\bin目录配置到环境变量中，变量名设置为"ADDR2LINE_PATH"，示例如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GHkjld0mSdSs9cAxTbi9pQ/zh-cn_image_0000002821822831.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=4200E0F2D9AFAF184FFB2937FA2715BBB1EED2542D78E6496BCA7FEC9359AD90)
 
 ## 使用示例
 
 1. 将应用产生的crash文件归档到crashDir目录下（或者-c指定一条crash堆栈），关于堆栈的获取方式请参考[崩溃检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fault-detection-overview)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JV7NI-UnTUWD--jGvCTo8g/zh-cn_image_0000002821742827.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7CC0EE9039357F51A2E194FEA44755D9B36308E6AB81E207ECD9D76A76D055)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/G35XCYJiTKSl1ofKDOHxBw/zh-cn_image_0000002821742827.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA897C93D3F2DAC8ECBB96E355B339D27FD5630A44A089F22545C993427ADD9)
 
 2. 使用-o指定输出目录，当不指定时，会输出至-i指定的crashDir目录下（通过-c输入为crash堆栈时，可以使用-o指定一个输出文件，或不指定，直接将结果输出至控制台）。
 3. 使用-s指定工程对应sourceMap文件归档目录（可选，与shared object文件归档目录至少提供一项）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/2Nl5M1ILQ4SLdxyKI3exvw/zh-cn_image_0000002821742835.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C722AFE6C3196DC27FB00C3E19B0EB68853C7985CE2ED5B08627E2E46BD0FD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/52090jodTE24m5OJZdNjgQ/zh-cn_image_0000002821742835.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C13A5F72877715FA08209506F220B6658825BF36107D6A3239F5517128D0A5D)
 
 4. 使用--so指定shared object文件归档目录（可选，与sourceMap归档目录至少提供一项）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/mkD4jRkMRvWjR8PWyvL6Ag/zh-cn_image_0000002793022888.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A4DDA48CE6F10C10DBBF72622A0E1B31F13766CED569ACFE8BA743C7368559)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ao8iYHPhRD-5ovWqNfxm5g/zh-cn_image_0000002793022888.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=367E6D71138BDA74342CF265195A30B9576D77C286E32D9BF19A748F6113219E)
 
 5. 使用-n指定nameCache文件归档目录（可选）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Rd4j5cncT3i0sqwbijNIUQ/zh-cn_image_0000002821822841.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=82696A1DB542837FD84E0A4CB10A43FFC33C3198B9B36C2F74A0C1A1878E7D42)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xMuUVTQaQUGGkOpmrVVomQ/zh-cn_image_0000002821822841.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED345FA4D6CD7529F487CBF6B0E5C43B90485290B4BFC127397D425A2500F922)
 
 6. 执行以下命令，可将release应用crash堆栈解析为源码对应堆栈。
 
@@ -64,11 +64,11 @@ options: 可选配置，请参考[表hstack命令行配置](#table25697717185)�
    hstack -c "at anonymous (entry|entry|1.0.0|src/main/ets/pages/Index.ts:401:1)" -o D:\outputDir\out.txt -s D:\sourcemapDir --so D:\soDir -n D:\nameCacheDir
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NdSWZnzKSUCK8ioNpAhMYg/zh-cn_image_0000002793022898.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=45ABB95A0434F79390E503684A09A5D47B5D777857D334E625E6717793322262)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/S1VFrxlnTIeWoLWvsfQaFQ/zh-cn_image_0000002821822835.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B429672EBF4AB7D9E9170E4EA6B0E6D5A2EEAD3FD31A8DC90247419E7D3C96A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/yMjmSEG7RJiHGd486SuioQ/zh-cn_image_0000002793022898.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDCD8B12601476C1A70EF8A5C71DCD41A811CC1D777C88FFE7524420F091AE09)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rOTG-XPhQTaPUYgQgYSU0g/zh-cn_image_0000002821822835.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=9699245C19B768AD6C5CBD4825BDA360A6C3FB4A1B936EF714773FB74931082E "单击放大")
 
    如果是指定crash文件归档目录，解析完成后，outputDir目录下会生成对应的解析结果，文件以原始crash文件名加"_"前缀进行命名。crash堆栈中的C++日志以及ArkTS日志均已解析为源码对应的文件路径以及行列号，结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/DanFUY5yReCxBjuuMH4t5g/zh-cn_image_0000002793022892.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EAB9E798792CF4D9252BC4E6EB6C575214EDA8795D0C995E20DD640394A0E46)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/XC15TJbSQjqAi95mqHwPYQ/zh-cn_image_0000002793022892.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=3767B01EB5D5C5D7E2EAEBB569A5084CD0AA84F399AEF0970CEAC0601A3ED83A)
 
    在构建Release应用时，so文件是默认不包含符号表信息的，如果需要在构建Release应用时生成包含符号表的so文件，需要在工程的模块级build-profile.json5文件的buildOption属性中，配置如下信息：
 

@@ -11,11 +11,11 @@ CodeGenie提供代码修改能力，在**对话框内**输入需求描述，生�
 **操作步骤**
 
 1. 选择HarmonyOS Act智能体，在对话框输入**@** 符号选择**Files** ，或点击**@** **Add Context** > **Files**，或在对话框输入文件路径，指定需要分析的代码文件。未指定代码文件时，分析当前代码文件。
-2. 在对话框输入描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/v1JkpDdjRWiRM3RE4P3ECA/zh-cn_image_0000002793023314.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=F99F3106F0EAB5DFFCEB22BA6035CAEC618F0289A7E49A71281C88E183B7CD1B)发送。
-3. 在问答区域的**Changed Files** 可以查看被修改的文件；点击**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/f_sOLIzWTiqm-4T3xDcJyg/zh-cn_image_0000002821743257.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3659712077C19D692270137FDD012F615734015CE7E7E1305B22FCEFE14AFA5)可接受或拒绝该文件的修改。
+2. 在对话框输入描述，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/TE27u1ZPTlSc2yJAgiUcGA/zh-cn_image_0000002793023314.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C3929B3960FF7BFFFF256C21980EAC3D0EF787891D44D0DEF108FB1DD687C4)发送。
+3. 在问答区域的**Changed Files** 可以查看被修改的文件；点击**Accept All** **/Reject All** 按钮，接受或拒绝所有文件的修改；将鼠标悬浮在文件路径上，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Px1csjqKQDqcyr0i7wC_Gg/zh-cn_image_0000002821743257.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0561DEFA3263513EA0E15541FFC87368016A504BBF853DD318302CCF42DC950A)可接受或拒绝该文件的修改。
 4. 点击问答区域中**Run** ，可以编译验证；开启**Auto Run** 开关，可以进行自动编译验证。Auto Run更多描述可参考[Agent配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-use#section2075893021715)。
 
 **示例**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/iX0q74qnSLOfYMX77HZvzA/zh-cn_image_0000002821823255.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE232A7E3907592AC948F493EB2FDFD8DE1B17213921387A40E4CE01190F2D29 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/CU5JM_LKTkSr8hht5SOO3g/zh-cn_image_0000002821823255.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=675957B5E993F9200B959EB449D6D052571A6A7371B85DE709D83DD605841237 "单击放大")
 

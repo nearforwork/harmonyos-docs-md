@@ -9,7 +9,7 @@
 1. 执行hdc shell。
 2. 执行hidumper --cpuusage <进程pid>命令，获取总的CPU使用率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jP2Qa2fNS7GZr_fIdzZl4w/zh-cn_image_0000002793023214.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA02D2E1597D9A091B6C850B01D058ACDDFDBC867E11AED3B47D7C43C5EFF55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/FVcvkxZpSNC778UOfWzARQ/zh-cn_image_0000002793023214.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=891068D170FA6419D81F769BE72C22C9245599834EDE700F7F385CBBD69440DB)
 
 ## 计算逻辑
 

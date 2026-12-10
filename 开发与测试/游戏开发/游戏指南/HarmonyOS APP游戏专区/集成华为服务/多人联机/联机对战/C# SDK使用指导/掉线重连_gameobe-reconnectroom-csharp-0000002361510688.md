@@ -8,7 +8,7 @@
 
 ## 主动关闭客户端导致掉线的场景
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9mW84u40RTC1CVea8n1koA/zh-cn_image_0000002361510992.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=B76F09094D6430CE040574FCEF790CDC9A7038FBDB3F7C95B67A37753DD1AA3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9mW84u40RTC1CVea8n1koA/zh-cn_image_0000002361510992.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC7110FE5E73438B077BF2F07C1BDCE589C1558CA796D69CA9CAB5A039CCCE2)
 
 玩家进入房间/队伍后，因主动关闭客户端而导致的掉线，需重新登录游戏并重连联机对战服务器。
 
@@ -148,7 +148,7 @@
 
 ### 进入房间后掉线重连
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nnp6LdgCRAepvESER4_8KA/zh-cn_image_0000002395190937.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A89B6E2329BDEE81D96E819CCB04160C82573F1BB9946E4771D36DF062CC5E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nnp6LdgCRAepvESER4_8KA/zh-cn_image_0000002395190937.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA249292A2622475865141A759D7E733CC6692B28B28813D3B25C6DE228E60E)
 
 玩家进入房间后，因网络连接异常导致掉线，在游戏客户端未关闭的情况下，当网络恢复正常后，可重连联机对战服务器。
 

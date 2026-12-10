@@ -2,7 +2,7 @@
 
 "范围语音"指在一个范围语音房间内，玩家通过设置语音接收范围和不断上报更新自身和其他玩家位置信息，与一定距离内的其他玩家进行实时语音通话。为了保证范围语音房间内语音清晰，玩家最多只能听到离自己最近的14个其他玩家的声音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/SrosFBoeTKKZw1--CV0dYA/zh-cn_image_0000002393621861.png?HW-CC-KV=V1&HW-CC-Date=20261112T012633Z&HW-CC-Expire=31536000000&HW-CC-Sign=6175D201537C5AE5EF2EBEE64888DD785A7E47F54C5E6180CEFF8503E8F242B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/SrosFBoeTKKZw1--CV0dYA/zh-cn_image_0000002393621861.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08B8838619C38C4A1BC0A4F16F2FC838B29198F6E6CCA13ED593B2BF417D818)
 > 说明
 >
 > 在语音接收范围内，声音可达，超出则无法接收到。

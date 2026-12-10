@@ -14,5 +14,5 @@
      * 客服QQ：请使用正确的QQ。
      * App内问题反馈路径：请填写元服务内用户反馈问题的路径，如"华为应用市场 > 我的 > 帮助与客服"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6wMmUqxsS2ezQGmj6kw5zw/zh-cn_image_0000002748528939.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEACF36B426054FDB7444E48D11B3E8409CC88A1EB1FADE0CE4934C48BFF6304)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6wMmUqxsS2ezQGmj6kw5zw/zh-cn_image_0000002748528939.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E83415AB91FE9126E4827CD77667362B0FD0BACBEC48B972A93E5D728DA8C4)
 

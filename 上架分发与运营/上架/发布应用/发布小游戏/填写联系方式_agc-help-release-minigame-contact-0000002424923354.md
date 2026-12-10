@@ -3,7 +3,7 @@
 若账号归属地为中国大陆，请填写小游戏负责人的联系方式，方便华为审核人员与您沟通小游戏上架的审核问题。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。
-2. 左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"联系方式"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/2N2CpyJ1QT-U3kNHYbevSQ/zh-cn_image_0000002748529041.png?HW-CC-KV=V1&HW-CC-Date=20261207T073832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5BB306C0DB1A6852F69341E447CEEBC43E7EAB9A40463DB8A8D243A56F064D)
+2. 左侧导航栏选择"元服务上架 > 版本信息"，右侧页面进入"联系方式"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/2N2CpyJ1QT-U3kNHYbevSQ/zh-cn_image_0000002748529041.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=0976679BB1D3B6611609D08796A08CDB661281A35EBDD6A0FE083414ABEF8873)
 
    |配置项|必填/选填|说明|
    |:--------|:----|:-------------------------------|

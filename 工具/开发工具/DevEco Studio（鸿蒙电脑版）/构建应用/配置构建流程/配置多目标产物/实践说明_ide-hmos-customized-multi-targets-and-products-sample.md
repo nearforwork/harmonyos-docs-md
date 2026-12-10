@@ -8,7 +8,7 @@
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/0uFVJrtRReqX3Oy-89BOkA/zh-cn_image_0000002827030965.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB835FA193FCF74C74474D2D958D9F87CC1509B0488C670287D398A65985A326)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/uqemiaVdRs2Gz5zK0CyvtA/zh-cn_image_0000002827030965.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=137BDB29BCDF2B114FBD2E1AAE48455338AF0480C08764A1C3998248F2DA63DD)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -160,5 +160,5 @@
    * target：free被应用至product：default、Community中。
 4. 在实际构建中，可通过可视化窗口灵活选择product-target的关联关系以构建出需要的APP/HAP包。 例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，构建后查看产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eBe23DfpRiKgQGuSzAIoiQ/zh-cn_image_0000002798750994.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B026AFDCF8C04E9713309CF9F093FCFCC2C5F0543511A84E21CB3E4315E085)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/eO7_S3ccQfucLKsiDAGXGw/zh-cn_image_0000002798750994.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2244A27801F38554BA0E61D41CCB1E0B9F33635CD798280E5995ABE977A28DF)
 

@@ -11,12 +11,12 @@
 可通过以下方式开启方舟多线程检测。
 
 * **方式一**
-  1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/kJbIOlI-Toe5CwfUXkAozA/zh-cn_image_0000002827031249.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=C31939B9F6EFD7B1B6AA210BEEF80AD3EA84C01C687B7BAB76E12514622CF71D)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/WGxnomTTT2GRDM4qGHlMvA/zh-cn_image_0000002827031251.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C2CC5C32CA5A80E33B1E0AE9783C53961EB1E7325B0D944D8D318E920A6CE3 "单击放大")按钮打开配置界面。
+  1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/FUc5DO3tSzmILcbRR2eL8A/zh-cn_image_0000002827031249.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B548BD473FD1BB98D574D95985ED985EEF02610632BA026BEA832CE9A23FB6)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-_LqVEX-TpCs3RM_tiDBaA/zh-cn_image_0000002827031251.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EEFAD2F163A247EF3F0039E2B37D0ABC823BBEE94B4E4355CCEFCACA2D298D6 "单击放大")按钮打开配置界面。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/2FLw4tRfSf6Le3vA6lqDDA/zh-cn_image_0000002798591362.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=6143F25391032ACBCC6E08AF34C326B2E3C360F8981CAF510EC67B689F5EC092)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/jBW0yH7JSRm86PmQa7jP0w/zh-cn_image_0000002798591362.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=05AD504ED7AE08B5304190784AB698C5131B4A3B93274848ED80753FED7A8AA1)
   2. 在配置界面点击**故障分析** ，勾选**多线程检测** 。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JsSQ1fTTSY6W7qAvtZfqpg/zh-cn_image_0000002827191201.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A1930A1B4A9C4611795E36E49B8DDF94CF1A0213A81280A53BD124F2AE38F2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/PMcLz_e8QJSQxdLZUHi7Bg/zh-cn_image_0000002827191201.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE81F7815258ED4068C7758356FCFF45CE632F9774C242155C64FA94C485193)
 
 
 * **方式二**
@@ -32,7 +32,7 @@
 1. 运行或调试当前应用。
 2. 当程序出现多线程安全问题时，会弹出Crash log信息，点击信息中的链接即可跳转至引起多线程安全问题的代码处。关于多线程安全问题的分析方法请参考[使用Node-API接口产生的异常日志/崩溃分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-about-crash)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/uXD1DX5KS_u5iPOjIgjyaA/zh-cn_image_0000002798751276.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D86E6B2EF942C8292703EB3513DFA38F85F002218D6D51B31E6E880561B931)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/hgbPBUV3QbKDTSZVP-nZuQ/zh-cn_image_0000002798751276.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA892CF09275A0B370863B75B04FD4948FA033356E69923F90E3920783DC5D94)
 
 ## 方舟native模块加载异常信息增强
 
@@ -43,12 +43,12 @@
 可以通过以下两种方式开启方舟native模块加载异常信息增强。
 
 * 方式一
-  1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ZjXYa6KIRQWjCy5i_R0X5A/zh-cn_image_0000002798751278.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=A001AC6A692F0AC44433BBB751AD72D715918A2FEB39B488DDEAA1C7D026C16E)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/onLnzhOWSO2GuHcpGdDKJg/zh-cn_image_0000002798751274.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=07524BA080B5BC5E342D98C72EA8D7469A2C813B6AC2790027C5291F2AE661E2 "单击放大")按钮打开配置界面。
+  1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/T5bVAq1uRcO1bwUGH17lzw/zh-cn_image_0000002798751278.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEFB6BF3D8F31F7B23AC6DC21CFD68FB1A60A8287E3A4E8754778A274E64932C)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ULVYbXgIQfK3WKq3c5U5uw/zh-cn_image_0000002798751274.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=98BC07B3C7281421FA35D8F5504E3050C90A89978128D8E88C04340F18F5CFA2 "单击放大")按钮打开配置界面。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PlZJiyW1SiK5aMCaJHwrog/zh-cn_image_0000002827191203.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1D4CA82B51149C8EC7E0D2732C090761E6FA5633FA5984867B1D93DD020611)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/gWIMZRPyTqGNa81xofgtpQ/zh-cn_image_0000002827191203.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB0240FE170555D80EF15A956FD25A5BD090F8E2AC3E20EB5349B421DAF69B9)
   2. 在配置界面点击**故障分析** ，勾选**增强错误信息** 。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/URi3kqAnRw2ZtXy46UdLkw/zh-cn_image_0000002827191199.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B1953D3E52BB40BFA4F2A1E3BFCB356B7A18771EBD245FB8C0F9053BB888A8)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/41iACl5eTA-8a4yeobl2Dw/zh-cn_image_0000002827191199.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F34E690A3146975FEE3FFF73B9BC10E1F01DF75C59DA5B4F1A48EA7AB8F1B549)
 
 
 * 方式二 通过命令行开启。
@@ -60,5 +60,5 @@
 ### 使用方舟native模块加载异常信息增强
 
 1. 运行或调试当前应用。
-2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DavYIX2tSEa1LW760xpGeA/zh-cn_image_0000002798591360.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=9977D6087720CD153C56BE9ECDBBDB99A0211C889E831CFBCA54B79521BB66D4)
+2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/6kn-qFukRGCqR9y9_7Hq_A/zh-cn_image_0000002798591360.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC4961728B5783E9F8EC194F30BDF78946ED537131ED155D6FE0691D7E2AB25C)
 

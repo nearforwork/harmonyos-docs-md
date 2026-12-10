@@ -11,20 +11,20 @@
 
 在**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ） **> Build, Execution, Deployment > Debugger > C++ Debugger** 中，勾选**Keep LLDB client alive**开启Native调试启动加速功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PPudqnELSC-jt5nqmU0Xxw/zh-cn_image_0000002793215788.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B400731A8F30F50DC3EA7E9234CF1444F79D24A91D98523A7D4C9AEEC8E681)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/f34iQrqST7KM7eSEa3b_sg/zh-cn_image_0000002793215788.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE2FF591B50125B6D7799012D02889B09D0C0423B223FB9D11CB12833DE19A5)
 
 也可以通过调试窗口控制台的超链接跳转到设置中开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/yLkdn54QQvG5dLzk7-Ysvg/zh-cn_image_0000002793023190.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BCC5A9D447C537CE04CCE3C3A6E2515AFCCEBC4C190373AF6CC68067A1C79D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/A8m0t-L5TZ657zAWK2p6kw/zh-cn_image_0000002793023190.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C2BD9BD51A81DCFF59EAB08B51EC7A1ADEBF167B134ADBF67BCD790BEF43B9)
 
 开启开关并启动调试后，DevEco Studio底部会有调试服务器图标，调试过程中不能关闭服务器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ojltemYeQBqNbadu2Sr2xQ/zh-cn_image_0000002793023192.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D3D47ACD0C12972D2E6DC5BC33FFE1B2A4B509F244B738508EFF2DCEBC3AA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/JeKQzml0TF2rx_-MjrMsug/zh-cn_image_0000002793023192.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC693D5BABC3B0DA9412B1F1BD393160494F7B9EA6746F85FCDDBFBADDFD450F)
 
 同时，开启开关后会占用内存和磁盘空间，在不调试时，可手动释放资源。
 
 * 释放内存：点击DevEco Studio底部的调试服务器图标，关闭调试服务器释放内存。
 * 释放磁盘空间：点击**File >** **Invalidate Caches** ，勾选**Clear LLDB caches** ，点击**Invalidate and Restart** 重启DevEco Studio以清理缓存数据。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/hMC38ROHTWWspImHuLarCw/zh-cn_image_0000002793023194.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=E05091BBE384F2E84C451D1708F5D15E07604942B37E446F9107EBEA201174B2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/chb3xJbiSMaklmB4sIfugQ/zh-cn_image_0000002793023194.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC4987DA4FF733BC658728DEE24C160DB0B3B97A3831C176514A09066923EAD8)
 

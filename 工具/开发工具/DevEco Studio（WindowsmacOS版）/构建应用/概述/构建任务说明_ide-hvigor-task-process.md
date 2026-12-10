@@ -6,15 +6,15 @@
 
 ### HAP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/a1ffHoxjRcKea72TVBlS2w/zh-cn_image_0000002792863216.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E2D3615CA7D504EA657E0EFD65529B67DD482ACBD5C668514494440F3DBEEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/r7rCfm-SQKSuXK5Bfw7hLA/zh-cn_image_0000002792863216.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC264E9FFD0F6692CD193A21D2E777E0F5F9758DFC3DBD81BCDC383CAFB02307)
 
 ### HSP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/IoqjC6m8Qamc-poA8XsbAQ/zh-cn_image_0000002821823133.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F50E7376513D33283C0354305DD7281D392E47AC362CCABD3D4B082D56CEC74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kzU4MiycSom6gM6esnUQ5w/zh-cn_image_0000002821823133.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C50896B695DED57A7BE6A86690C4B842E1D62B9B53699404BBA6A539776FD3)
 
 ### HAR基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/LjaRnb7GQxSiMfQWX0-BtQ/zh-cn_image_0000002793023184.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=756F587711E2EA2CB1C41648F4EA865768841FA68CD92BE45EAB8964A200B97A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/v09rRz93TwekIjbXsJmJ-Q/zh-cn_image_0000002793023184.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C5280CD198D1921A1C2CCE68DD5802C5749BA43CE24F21EB7A956495F76AEE)
 
 ## 使用命令查看任务
 
@@ -26,7 +26,7 @@ hvigorw taskTree
 
 获取任务树时会根据工程中的模块，将模块中注册的任务以下图形式输出：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Sv02bm6NTJycxW8CUI-Hig/zh-cn_image_0000002821823129.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95C1B45F2D594BEEEF342A31ED6D493EA4BB490553233CDB051FB6FCFD2538C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/VWThhcfjR8O2BAbIf6Gf2A/zh-cn_image_0000002821823129.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DC2B5A7F8948B48881F82AA6F4D4CCCC628F92D8EDFEBC61C37B73622FA657)
 
 执行顺序举例说明：如图所示，assembleHap依赖CollectDebugSymbol，CollectDebugSymbol依赖于PackageHap；则任务执行顺序为PackageHap->CollectDebugSymbol->assembleHap。
 

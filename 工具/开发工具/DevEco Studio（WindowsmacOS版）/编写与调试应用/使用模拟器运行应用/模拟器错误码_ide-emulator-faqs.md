@@ -7,7 +7,7 @@
 * 在日志文件内容中，可以查看收集的日志内容。
 * 在界面右下方勾选同意用户协议后，点击**保存并发送**按钮，即可将问题和Bug日志传递给我们。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/runSOYu9TFC2esG42ZPHiQ/zh-cn_image_0000002821741987.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=547377BB21BE66A59C106E92954C589E597BE21FEA19B270560391AB9949E864)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/KJEyRmKKSWOYnlALg7K7BA/zh-cn_image_0000002821741987.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A40F31981539B8FADC2B321B5ABFE4DE7C7D2B7E1B9051EFDBFCDC13A41C26)
 
 ## 00801001 未开启Hyper-V
 
@@ -32,7 +32,7 @@ Hyper-V Not Enabled.
    * 如果不存在，说明系统未预装Hyper-V，请根据系统版本先安装Hyper-V。
    * 如果存在，勾选这三个功能，点击确定并重启电脑。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/827yNFgdRB-KGggVbU9EvQ/zh-cn_image_0000002821821969.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6E82BEFBD12A74DD1294E9B42985331B734ADB01482D8E879D929149A36953F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/oWc3JVBNTROY2PtMXFAo0Q/zh-cn_image_0000002821821969.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A6D13AD8B17A6C9542B35AA1137C6A6DA5C362603AF9E519F4FFD32ADF29F9)
 
 3. 若勾选后启动模拟器仍然提示该错误，需要以管理员权限打开命令行窗口执行以下命令，并重启电脑。
 
@@ -42,7 +42,7 @@ Hyper-V Not Enabled.
 
 4. 如果按照上述步骤无法解决，打开**任务管理器->性能**，若显示虚拟化已禁用或未开启，则是BIOS中虚拟化没有开启，请根据计算机的主板型号，进入BIOS设置界面，并开启虚拟化功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/jpaeS5beRfO3iES3-P_O-g/zh-cn_image_0000002821821997.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=70418BEC5A06A13CDC6ADBAD5C4BFCADAEBD3608414C65FB573282902FC7601C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/f5h6U34vTRmK4BRfKyjsjQ/zh-cn_image_0000002821821997.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E2F307D0B1DD572BEFB4051BF7E0798A422700653309497B8CAD26CE2F6B69)
 
 更多关于Hyper-V安装请参考[在 Windows 上安装 Hyper-V](https://learn.microsoft.com/zh-cn/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?f=255&MSPPError=-2147217396)和[Hyper-V 系统要求](https://learn.microsoft.com/zh-cn/windows-server/virtualization/hyper-v/host-hardware-requirements)。
 
@@ -119,11 +119,11 @@ Emulator failed to start due to insufficient memory.
 
 1. 首先打开**任务管理器>详细信息** ，在列表表头右键**>选择列** ，找到并勾选"**提交大小** "，点击"**提交大小** "列进行排序，关闭部分提交大小占用高的进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9kPTnuExRgOTAEgplM_zbA/zh-cn_image_0000002792862078.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=3634901CAEEA455DA225F7CD3693921F9511068430226F91BBADE09F194F6603)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/uowSMP6wRmOp2aUoqBZb2g/zh-cn_image_0000002792862078.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=3395CBC63A4BF8A31CEB51323BC0EEB3A41B4C6DBB9FC8FE728A7DCEB22B359B)
 
 2. 打开**任务管理器>性能>内存** 页面，确保已提交内存的剩余量大于模拟器设置的RAM大小。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HSefsvgLS2Sgo_hZDuQRkw/zh-cn_image_0000002793022034.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=659FBFCD7A2B6BE8F171E86DC596473FA06166C3416BB5D933CE6253B0022099)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/oSmlLWnzR7WJMn8Uk0TSEQ/zh-cn_image_0000002793022034.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B290ED6ABB26D0D93124842EDDD9C82846F7F63428F477B38D042EBFBFFE09)
 
 ## 00801006 Windows系统版本过低
 

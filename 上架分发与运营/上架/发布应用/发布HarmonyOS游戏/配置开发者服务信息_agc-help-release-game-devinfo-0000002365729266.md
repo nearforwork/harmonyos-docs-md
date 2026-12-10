@@ -4,7 +4,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选待发布的游戏。
 2. 左侧导航栏选择"分发 > 应用上架 > 应用信息"。
-3. 进入右侧页面的"开发者服务信息"区域，请根据提示配置开发者服务信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/81IG50D3S4ehn-Yg_ULw1Q/zh-cn_image_0000002748529619.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6E2129853D20B353FA31EB0D8C0B42F5FE6D5FF11081AF006ED0E14A582C16)
+3. 进入右侧页面的"开发者服务信息"区域，请根据提示配置开发者服务信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/81IG50D3S4ehn-Yg_ULw1Q/zh-cn_image_0000002748529619.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A766EA063866473EB0032B12829611C7FFC249FAD1AC51071CB78C4A7676C03)
 
    |配置项|说明|
    |:---------|:-------------------------------------------------------------------------------------------------|

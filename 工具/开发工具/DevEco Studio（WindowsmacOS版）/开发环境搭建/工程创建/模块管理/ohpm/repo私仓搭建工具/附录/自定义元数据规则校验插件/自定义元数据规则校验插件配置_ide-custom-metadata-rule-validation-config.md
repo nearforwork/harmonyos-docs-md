@@ -11,9 +11,9 @@ ohpm-repo 5.1.3版本开始支持自定义元数据规则校验，允许通过�
 2. 根据[模板文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file)中的操作指示，创建三个必要模板文件：[checkField.ts](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section14072085013)，[CustomExtensionValidationConfig.json](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section1076523392)和[tsconfig.json](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section1613602518915)。
 3. 将文件[tsconfig.json](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section1613602518915)文件移动到ohpm-repo解压根目录内；建议将文件[checkField.ts](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section14072085013)和[CustomExtensionValidationConfig.json](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-rule-verification-template-file#section1076523392)文件移动到ohpm-repo解压根目录的plugins/fieldCheckPlugin文件夹内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/o71YOLJaQBq4mQqsGWZdHA/zh-cn_image_0000002821823427.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=120C8A8FA6950456787B17B271C4D23154AD130E4796FF2F144487D0CCD7394A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/i6dF7EmjTye8cXjXvxsE8Q/zh-cn_image_0000002821823427.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC098620FD140A836A74935812CFAF9808CAF6BD429D9E4B41C3A6716F6B1511)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/cRfTaU-LQFO_Jq6gdlmYCg/zh-cn_image_0000002821823433.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB92B74CC2B814020DBE7AE75C21902265C680D5031D29C240C418C0501371E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/7Cs8Pli5R2OCGeqYFPbnpA/zh-cn_image_0000002821823433.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2303AE195745DD259B8B8B98D5931492014FA0862476BB5812EB021427D05F6 "单击放大")
 
 ## 编写自定义规则校验函数文件checkField.ts
 

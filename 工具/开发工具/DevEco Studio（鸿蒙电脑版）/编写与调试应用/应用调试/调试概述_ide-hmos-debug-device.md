@@ -4,7 +4,7 @@
 
 HarmonyOS应用/元服务调试支持使用本机、真机设备、多设备预览器调试。接下来以使用真机设备为例进行说明，详细的调试流程如下图所示。关于本机和多设备预览器的调试请参考[使用本地真机运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-device)和[使用多设备预览器运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-previewer)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oqQpBGjATFW0GiKL40Ideg/zh-cn_image_0000002827191079.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=507CC0D50DB3CA0CD88C420128D288A12B86E34AFC823796F27DCC9445961009)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/MqIZaMX9QhCMcOofZrXGag/zh-cn_image_0000002827191079.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F71DAAADB316B4BD87D670BD3888727DC9F1626232FC85E1639E2375DFF42B)
 
 1. [配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-signing)：使用真机设备进行调试前需要对HAP进行签名。
 2. [设置调试代码类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-debug-configurations#section1170735241213)：调试类型默认为Detect Automatically**。**

@@ -15,21 +15,21 @@
 * 本地无源码。
 * 应用包名不匹配，将出现提示"**所选进程与当前项目的包名不匹配！** "，但不阻塞调试过程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wr5fFwu9SKSI2uO442RCow/zh-cn_image_0000002798751006.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E77CCB4324A4668D18CDEDABEF737BA14558140DF2B0A66A6EB8AB12CE7758D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2Zd2hiZLTCSa8PVVhB5zMQ/zh-cn_image_0000002798751006.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D44A5D9D68FDE40B4027E7898369744F58B223D820B9F35B6E6B142312FAE8)
 
 ## 操作步骤
 
-1. 在工具栏中，选择调试的设备，并单击附加调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ZvOGVxIiRdSyx09lcam27A/zh-cn_image_0000002827190935.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=25FB6FC73AE61EDB63DEABFF867BE96D30909BAB902262FC5F669D10280B5BF8)
+1. 在工具栏中，选择调试的设备，并单击附加调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Ocdxecy2SX2eCLnDaKvfyA/zh-cn_image_0000002827190935.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=838078303DEDBA09C4EB0441C29A0B9D489A152B647A7935D2485DE76EF7B035)
 
 2. 选择要调试的应用进程，若应用包名与当前工程不一致，则需勾选**显示所有进程** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/LMobOsRZRtGmlO0VJHT5Eg/zh-cn_image_0000002827190937.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A005C7D524ECE7F656B88E6C3CF2E7DD0B953EC0EAFDB54F30FA5F2B0AC86EE)
-3. 选择需要使用的调试配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/neG9QgahSWuelY8-H7CurA/zh-cn_image_0000002798591088.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E35A9A626C053957380E273C3C54D3F973D331C318C8C50724E5ED45A4C8EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4v2Z5fw4TWmXVOobns0fCQ/zh-cn_image_0000002827190937.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC1EA97FE9DD835DF53E9229CDF6527DC3A8F46F0ADF7A713597D4077A34B4A)
+3. 选择需要使用的调试配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/dWyC2LzuQOqPU50Pq7044w/zh-cn_image_0000002798591088.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7083403377DE39F854A65023A68FE88A9A486A46140D5EB80110DBD61F5B43B7)
 
 4. 选择好调试配置进行附加调试后，**调试类型** 不可改变，只可在**运行/调试配置** 界面修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/7zE_oa7STcOpwawtmwaaTA/zh-cn_image_0000002798751010.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3C456E7B3AD380B1543A9BF1CA66FF4C4B1077B9DCD670FFA84ABD9AAC655D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/MiW_Kh-fQEqpne-dJZxz4Q/zh-cn_image_0000002798751010.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=192974BA3819016B9ED14E50378004182120D93A3426D3247F6A9EFBF78189F0)
 5. 点击**确定** 开始附加调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/YXqz6KPJTgqFMfXeevHlfg/zh-cn_image_0000002798751008.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE642709D6ED3FE7B7758F8FBC155AB956BA268FFFE22C92C45DBF3D873E90DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/pGm19rwnSi-7hO9dqv9IHw/zh-cn_image_0000002798751008.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADDF3150BD0A5BFE79A44DAE16B4C23BA2412F81906EDF0AEBCE1ED6392C36BC)
 

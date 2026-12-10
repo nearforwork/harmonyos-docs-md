@@ -10,7 +10,7 @@ ECS Converter是将项目中ECS C#脚本辅助转换为PGD对应功能的工具�
 
 ECS Converter窗口自上而下分为如下区域：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/A4e7Bo7mSVSjSLf76Rkykg/zh-cn_image_0000002497442088.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=97EA1E14184A9D2E749DF58BFC4C4A3772C6964A37F3BB9761A0EF7542F317E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/A4e7Bo7mSVSjSLf76Rkykg/zh-cn_image_0000002497442088.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8921F0A09DD974AFF8844B637E58F9D7851D2D8B6C1112829DFF647F3BBF22)
 
 |区域|说明|
 |:------------------------------|:--------------------------------------------------|

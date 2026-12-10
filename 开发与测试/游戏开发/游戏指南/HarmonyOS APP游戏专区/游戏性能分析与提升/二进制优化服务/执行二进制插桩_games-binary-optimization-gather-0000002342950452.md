@@ -16,5 +16,5 @@
 4. 调用[获取插桩结果](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-binary-optimization-get-pile-result-0000002408001433)接口返回插桩so文件。
 5. 将插桩so文件替换手机上安装后的原始so文件，替换后还需要重新打包和签名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7Rc_aD3sTuuQxX5QD4Y5dg/zh-cn_image_0000002374979038.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=759426B1A208BBD1FB30E387DBFB6B75214F530E8D5D2C0ABF454879CECA5355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7Rc_aD3sTuuQxX5QD4Y5dg/zh-cn_image_0000002374979038.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C32A01FA22990BF43794414DD763888C5546BA505F4B8F7C881AD7E8C653D740)
 

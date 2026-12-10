@@ -25,15 +25,15 @@ Energy模板支持的泳道包括：Energy Anomaly、Temperature、Energy、Fram
 
 * 将鼠标悬浮于泳道上，可以查看空跑的渲染帧数（RS Empty Run）、不能正常调用动态系统合成器（DSS）合成而直接使用GPU进行渲染导致能耗恶化的帧的次数（GPU Consumption）、UI空跑次数（UI Empty Run）、CPU高负载异常次数（High CPU Load）。下方**Details** 区域，可以看到所选范围内的能耗异常类型、开始时间、结束时间、能耗异常信息、能耗异常原因、能耗异常数量。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7sQYKKaxS1CncsZHoNPKlA/zh-cn_image_0000002821742755.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EB4C23193BE2ADD7FB63F72AEAC65229C221D4B437F4932DD91797959C408C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ziszev2TTD2AQu_2TNSdpA/zh-cn_image_0000002821742755.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A62528F7060A9F2BF7DB16C8E6B221C301DFB12C334FB8382354B76D61552D "单击放大")
 
 
 * 点击对应的异常类型数据（**RS Empty Run** 、**UI Empty Run** 、**GPU Consumption** ），右侧**More** 区域展示该异常帧信息，包括VSyncId、帧持续时间。点击异常类型数据为RS Empty Run和GPU Consumption中的跳转按钮可以跳转到Frame泳道中对应的具体帧，可以参考[Frame页面布局信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame#section1784351123920)查看页面组件的布局情况，和识别存在能耗问题的组件。点击类型为UI Empty Run中的跳转按钮可以跳转到Callstack泳道。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/5NN6GSw6TYGwt3gcOxUM2Q/zh-cn_image_0000002792862852.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8E585133AFA530226DB19C0FD25C4669A6825403B286BF34CC64736D0F2B1A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WUqgHEM_QXWAU2uCl_02QQ/zh-cn_image_0000002792862852.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=99670E1125AA0CF9DB8D45EA826249CE7E29FF01232307897ABA6200A4B510F8 "单击放大")
 * 点击**CPU高负载** 异常数据，右侧**More** 区域展示该异常帧信息，包括进程ID、线程ID、负载值，点击跳转按钮可以跳转到对应线程调用栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/IcAQZ12YRR-kMBd3psOpzQ/zh-cn_image_0000002821822755.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9DBE217FB74E4FC5C5D3174AD07BF5CC57A4C924D4BC083DDF8264F49EEBB9 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/fw4f508RS_WGavCPd14_aw/zh-cn_image_0000002821822755.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=D810AD8E5A0E831421E57C4EC95F3C9251525D63C5FFF236E5FEBFAE45D4A4B2 "单击放大")
 
 **Temperature泳道**
 
@@ -41,7 +41,7 @@ Energy模板支持的泳道包括：Energy Anomaly、Temperature、Energy、Fram
 
 * 将鼠标悬浮于泳道上可以查看对应时间范围的温度、温度等级，帮助用户明确温度是否有明显上升，从而进行进一步的能耗定位。下方**Detail** **s** 区域，可以看到所选范围内的最大温度、最小温度、平均温度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jm57UI4-QRyyG4cmregrEw/zh-cn_image_0000002793022814.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A435835320CF288830AF05891A78C5B08EC75746C2EF2BF80958ACA9ACFB3E1 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/kSp1diKfREaOVeT5hri7xw/zh-cn_image_0000002793022814.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=C847EBA1B31689646E2C9C16E6429B97A3A044F7967EFF07C6347D6F42A0510F "单击放大")
 
 **Energy泳道**
 
@@ -50,5 +50,5 @@ Energy模板支持的泳道包括：Energy Anomaly、Temperature、Energy、Fram
 * 可在Energy泳道中查看录制范围内具体器件消耗的电量，器件包含：CPU、*Display（屏幕显示耗电量）、GPU、Location（定位模块耗电量）、Camera（相机耗电量）、Bluetooth（蓝牙功能耗电量）、Flashlight（闪光灯功能耗电量）、Audio（声音模块耗电量）、Wifi（无线功能耗电量）、Modem（信号模块耗电量）。*Device表示整机电流消耗情况。
 * 框选Energy泳道数据，**Energy Detail** 中呈现框选时间段内的详情信息，根据不同器件的消耗可结合Callstack泳道的调用栈信息进行进一步分析。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AbUd1hoDTviwDWtT6k4kaA/zh-cn_image_0000002793022810.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E963B4191BEBE78CD22B4CF1B7E64C76EF6686EE1C458E22597FCBCD22C4FFB4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/jt25LnNjQFeMnnGy0UR6zw/zh-cn_image_0000002793022810.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDBC04F7D2DEDA9B8CD8E39336351CD5C9E7EEB91C81331107E66B3F7BB3110 "单击放大")
 

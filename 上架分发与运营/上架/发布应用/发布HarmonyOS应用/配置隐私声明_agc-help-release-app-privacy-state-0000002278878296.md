@@ -10,9 +10,9 @@
      * 隐私政策网址：用户可以访问该网站，了解应用如何处理敏感的用户数据和设备数据。
      * 隐私权利：用户可以访问该网站，了解可以实施的权利和方式。例如：删除、修改、导出个人数据的入口。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JTmhmRLeT86VMOpERgz7Pw/zh-cn_image_0000002718930128.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=715D0478DD157FFEB60F322A88FE084571386F570B4C52F12D7ED7717A761733)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/JTmhmRLeT86VMOpERgz7Pw/zh-cn_image_0000002718930128.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=E074E5943AB8FFAAC67226BB4640BDEB159C18509980E172E0A4571DA7486A12)
 
    * 如果还没有描述隐私政策的网站，可以采用"隐私托管"方式。仅发布地区包含中国大陆区域、且分发设备为手机、平板或PC/2in1的HarmonyOS应用支持使用隐私托管。 使用HarmonyOS 开发者中心的隐私声明托管服务，先基于标准化模板生成自己的隐私政策和用户协议，然后在此选择创建的内容。详细内容参见[配置隐私政策（HarmonyOS应用）](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-policy-app-0000002282162168)和[配置用户协议](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-user-agreement-0000002282265450)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ui8zWdF1RZK6tDeF6B9bNQ/zh-cn_image_0000002748529949.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E970E41E4A30F4420DC1F653AC3E4DE7D8495743B755EDF89471E14B92FFA686)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ui8zWdF1RZK6tDeF6B9bNQ/zh-cn_image_0000002748529949.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=26068A5EB9D6D2861F5EEEED5568FE3024A4B4F36076EEDB3E3B906B9F911C2F)
 

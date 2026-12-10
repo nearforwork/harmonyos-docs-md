@@ -7,7 +7,7 @@
 用户点击快游戏界面的APK游戏图标后，弹出mini详情页：
 
 * 若手机未安装此APK游戏，用户可在mini详情页手动点击"安装"确认下载、安装APK游戏。安装完成后可在mini详情页点击"打开"进入APK游戏，或点击"关闭"留在当前快游戏。
-* 若手机已安装此APK游戏，用户可在mini详情页点击"打开"直接进入APK游戏，或点击"关闭"留在当前快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pp3_XE6FTbir21-uW9QTKg/zh-cn_image_0000002366164164.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE99CEC7297C9F37AA2D6504B8E383897FB7D1290278DB40B1D645845C66C8B9)
+* 若手机已安装此APK游戏，用户可在mini详情页点击"打开"直接进入APK游戏，或点击"关闭"留在当前快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pp3_XE6FTbir21-uW9QTKg/zh-cn_image_0000002366164164.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCBF05FC92FC0D8724A0C8E540B7BA4912FD7CFE65B7275611D47BE63CF014C)
 
 ## 前提条件
 
@@ -18,7 +18,7 @@
 
 ## 开发指导
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Cf_0Zy7sSTW5O9Sl-WeHSw/zh-cn_image_0000002399804001.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=436EE3BA9F252317483605A8CC9FD9348790BEC465B59922E93AFE365BB3EB3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Cf_0Zy7sSTW5O9Sl-WeHSw/zh-cn_image_0000002399804001.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0D5AF781882C57A4CFE3D58A667894083E22CA49C7AC40ABDC03FC295E6D2B)
 
 1. 在快游戏点击相关联的APK游戏图标，调用[qg.downloadApp](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-collection-0000002366156888#section18269112115377)弹出华为应用市场的游戏mini详情页。 说明
    >

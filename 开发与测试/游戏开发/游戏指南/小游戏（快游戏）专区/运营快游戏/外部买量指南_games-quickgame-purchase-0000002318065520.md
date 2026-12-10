@@ -4,7 +4,7 @@
 
 ## 买量流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cD1_rRd_R1GvLWa20sz4IA/zh-cn_image_0000002399817589.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=4958C608E5F89459F8E41221FB9DC9E34D9ABC40334CEB62753744080394B4C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cD1_rRd_R1GvLWa20sz4IA/zh-cn_image_0000002399817589.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF6942211C24312AAAE9B786DE0985CD107799334177AD9CF74D0F80086C621)
 
 ## 接入快游戏接口
 
@@ -19,11 +19,11 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，为已上架的华为快游戏创建平台广告的统一投放链接。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XapPtJTdTQifEXqkvYi2Ng/zh-cn_image_0000002366337786.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=41B895C3379350E1C2711192DFC52FEECF71C37724437E0A765F365B7CA18B06)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XapPtJTdTQifEXqkvYi2Ng/zh-cn_image_0000002366337786.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4948E191A7A37A1853AF8358C1CC52174BF4B74DBA899BCD386DE28AA6B29F0)
    > 说明
    >
    > 统一投放链接生成失败请联系QQ：2853051205或QQ：2851508950。
-2. 链接成功生成后，在列表右侧复制统一投放链接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CtEFT4QRQJmuxj2IypfikQ/zh-cn_image_0000002399697721.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=2414902B80698C4C3CBED365CA21D3E91655161E1E3B87EE649CAD4E7F0C69B7)
+2. 链接成功生成后，在列表右侧复制统一投放链接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CtEFT4QRQJmuxj2IypfikQ/zh-cn_image_0000002399697721.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15C7B96B7A03F60E972F29F023FC0E13C6A303F6F75D49A7751F7556FADEE5E)
 
    > 说明
    >
@@ -39,7 +39,7 @@
 
 在买量平台投放华为快游戏后，广告数据的转化归因流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Qp4S5P-MQ-ui-MLnszjEPw/zh-cn_image_0000002366177962.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=24BE2CC34042B0C65629AF7407F625FB63F1215DBBAAA15E04CE14E48CC93BFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Qp4S5P-MQ-ui-MLnszjEPw/zh-cn_image_0000002366177962.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EB8A609914DB7CEB7AFA18BB67B39463021AC2AE6F2769C21ED2B6706C15C47)
 
 ### 广告主自主归因
 
@@ -53,7 +53,7 @@
 
 快游戏的投放数据关联用户的打开、登录、注册、支付等行为，登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，查看买量数据，分析买量效果，及时调整买量策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2b4aOIV1TpKHN9G9G4MLNg/zh-cn_image_0000002399817625.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=6660BA64E46544E54EF0B2C4301B4C66C20F1CEECB4D6B35343813E837260426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2b4aOIV1TpKHN9G9G4MLNg/zh-cn_image_0000002399817625.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9242F165ABC57F8FE6E5A993A4EDC505DD0C7AE0FC9F872F5AD302D2ACB4C7E)
 
 |数据指标|单位|说明|
 |:---------|:-|:----------------------|

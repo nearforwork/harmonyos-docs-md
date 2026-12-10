@@ -11,16 +11,16 @@
 
 1. 点击菜单栏**Tools >** **AppAnalyzer** ，打开AppAnalyzer页面，点击底部**History** 打开历史报告页面，点击右上角的**Import** **> Release Check Report** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Db6wcLbRSLqpgEh_2NPJbA/zh-cn_image_0000002793022900.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5400FC28EE5F8082896C515E53BD577B68458098A2021D66572AA400AF4C2C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/3FUCD7XzSBqipujGaS7h3A/zh-cn_image_0000002793022900.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD1CC179CD98FFCD4F8B5EA2A19EAF988FB0FAC14C631ABA83C810F485D6086 "单击放大")
 2. 确认需要导入的上架检测报告，点击**Import** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/FgRHtsyWRYGxX_G31EJd2w/zh-cn_image_0000002821822839.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCFBD64AE9574B7B6EE9951A24EB39BB6546A9DCCE15440FDF6B1EAD4F0E0269)
-3. 根据界面提示，确保即将导入的上架报告满足相关要求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/M_qLfONSSoqN8SBqt3Y1EA/zh-cn_image_0000002821822845.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=394AA8E434C480B9D8D5E7EA9E3F4CA7A6AD4768A793EE50B8B19E7AB54061C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/PIAQo_q8RKa7pwtKqgisrQ/zh-cn_image_0000002821822839.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F70E910E0A7760F3832DB6FE48541B5493765256341594C14E3FB2DEB1B10257)
+3. 根据界面提示，确保即将导入的上架报告满足相关要求。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/n7oHhl85RcO4RRg2qOmetQ/zh-cn_image_0000002821822845.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F4E6B756FACD013B7FE9A578094D7321D48EC77128A61573CB5EA650F5D851)
 
    选择是否授权AppAnalyzer获取应用上架驳回问题关联的hiperf数据，用于诊断问题的可能故障原因。在**AppAnalyzer** 首页，点击底部**Settings** 也支持进行堆栈授权**。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VO89w7gcSnqhC1UvGhCelQ/zh-cn_image_0000002821822849.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=744AB7EEFA86D1BC713E18CDB1BF39E6866E524E9EB3B77F15E049AF00343628)
-4. 诊断完成后，会提示生成的体检报告的数量，请在当前的历史报告页面中查看对应的报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eEPROuKlR86MSv20m9CsxQ/zh-cn_image_0000002792862932.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1520FC4E61B7DFFF1155B428F053F06F727C766BBC5FD5E648CD98873AC1B39C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/fBiT2-86R9KTGLf2FV9E5g/zh-cn_image_0000002821822849.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=6381FE0C2D5975E5EA1E439CF2B0C7E140C17230DD5D176762CD91EC4D468594)
+4. 诊断完成后，会提示生成的体检报告的数量，请在当前的历史报告页面中查看对应的报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/5gmsG7oQRDWT59_i3vQWjw/zh-cn_image_0000002792862932.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A2029F1614C2D51F4367C8D2A97F682013C0E81F7FED3EB88355F917048D3B)
 
 5. 查看体检报告。
    * **源文件、调优文件（包含trace文件和调用栈文件）或snapshot文件、时间戳等**：点击源文件可跳转到问题源码，点击调优文件或snapshot文件支持直接拉起性能分析工具Profiler并导入性能检测的问题数据进行调优分析，点击时间戳可以打开Profiler并定位到问题发生的时间范围。
@@ -29,5 +29,5 @@
 
    如果在体检中遇到问题，可点击报告右上角的**User Feedback**向我们反馈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/XnPXIqP-QEWE9t_qNyeieA/zh-cn_image_0000002821742837.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=F47627159D02283475A37BE76E8935EC9751D79909B601A6C122E838853199C2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/pvS2sRZYR0CZrxiaxNSbiQ/zh-cn_image_0000002821742837.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDD5F7E6AC32A5813D36F9E3ADADB022DD56ACC239023B7476621C1E5A94EBB)
 

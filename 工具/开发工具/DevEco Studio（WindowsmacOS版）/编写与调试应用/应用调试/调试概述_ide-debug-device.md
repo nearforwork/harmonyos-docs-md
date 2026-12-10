@@ -4,7 +4,7 @@ DevEco Studio提供了丰富的HarmonyOS应用/元服务调试能力，支持JS�
 
 HarmonyOS应用/元服务调试支持使用真机设备、模拟器、预览器调试。接下来以使用真机设备为例进行说明，详细的调试流程如下图所示。关于模拟器和预览器的调试请参考[使用模拟器运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-emulator)和[使用预览器调试应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-previewer-debug)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0CD-dKf2SIezHrMBefYNvA/zh-cn_image_0000002792863092.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01BBA248FA50DD6BF93D6B05A16E4DE9FA13C947F126F4B689B5AAAEFA2FBA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/iiXx5BvjTlS9DkFCXmDbRg/zh-cn_image_0000002792863092.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C5F03513BC5BA98719D32B1CF136ADB6BA9959CB954261280AF0B4A97176AC6)
 
 1. [配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)：使用真机设备进行调试前需要对HAP进行签名。
 2. [设置调试代码类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug-configurations#section1170735241213)：调试类型默认为Detect Automatically**。**

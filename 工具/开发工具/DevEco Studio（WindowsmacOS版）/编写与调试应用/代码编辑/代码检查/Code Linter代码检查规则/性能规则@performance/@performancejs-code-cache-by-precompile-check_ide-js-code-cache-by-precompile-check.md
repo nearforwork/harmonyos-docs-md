@@ -2,7 +2,7 @@
 
 建议通过预编译生成JavaScript字节码缓存，可以降低Web页面第一次和第二次的加载时间。
 
-[Web完成时延](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section563844632917)场景下，建议优先修改。
+[Web完成时延](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预编译javascript生成字节码缓存code-cache)场景下，建议优先修改。
 
 ## 规则配置
 

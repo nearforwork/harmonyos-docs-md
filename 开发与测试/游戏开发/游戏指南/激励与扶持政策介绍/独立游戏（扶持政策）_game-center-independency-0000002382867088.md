@@ -4,12 +4,12 @@
 
 ## 扶持政策
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/CDCzZxnES8GmhmkObnN70w/zh-cn_image_0000002464929449.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=7934D3D8BAC89463E4E133F40F68A51D5C410AEB5232419FFA4EE4D0E5554D0F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/CDCzZxnES8GmhmkObnN70w/zh-cn_image_0000002464929449.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3CBE742412F34DBDAFA99D053C8CD24FF5C0909487D691B3FADD339A6A060F "点击放大")
 
 若您有任何问题，都可以扫描下方二维码加群联系华为游戏中心独立游戏团队。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ksOgzolMQm6VZL3J6YbA0Q/zh-cn_image_0000002465049565.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=4254CE58CD52EA51914820B91B65E5B7EBAF377367FEB63DAAE6F62D98A05D27 "点击放大")|  |  |  |
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ksOgzolMQm6VZL3J6YbA0Q/zh-cn_image_0000002465049565.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5332D52986FCD41AC073A86D7824F19AA46D605180B791394E46BD694B469084 "点击放大")|  |  |  |
 
 ### 测试期
 
@@ -35,7 +35,7 @@
 
 独立游戏除了产品本身的美术、玩法、叙事上有着与众不同的话题点之外，其背后的开发团队往往也极具故事性，在独立游戏产品的全生命周期中，华为游戏中心将持续挖掘可发酵的内容，通过编辑室和社区品鉴团持续输出专访、评测等不同类型的PGC和PUGC内容。同时会定期通过平台创作活动向玩家征集评论、评测、攻略类型等UGC内容，致力于构建一个"各美其美，美美与共"百花齐放的开发内容生态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uQR0zOWkRe6yAuDvvYYYVg/zh-cn_image_0000002431291020.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=99776AC85A640D82ED0F653D7D8BBB777BF7137305098463A69B6497F24FF916)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uQR0zOWkRe6yAuDvvYYYVg/zh-cn_image_0000002431291020.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=36AC779C9D797DB7FF743401B6A736A8F90BFB1B4A8351D6914C0BAFC2EC1626)
 
 ### 产品孵化
 
@@ -45,9 +45,9 @@
 
 独立游戏新游在HarmonyOS 4.X系统和HarmonyOS 5系统同步首发案例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/DleWMC8oQtyiYcpKp351Pg/zh-cn_image_0000002464929457.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A9F2C405DA06B33831CCE36F9C0C54084F43FE44A0F8750E02FE4F4774B5B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/DleWMC8oQtyiYcpKp351Pg/zh-cn_image_0000002464929457.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=64AAF711C042FB7F952D99AE7A992B27FECA5CC8457BB57F23CAD27D7C2CDCD4 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lzam-5psQA20jVuX0AcDDg/zh-cn_image_0000002465049573.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED1EC13BEAEEF27C945002A231443E9147ECCB24DC3C10C11E4E296C05452C3A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lzam-5psQA20jVuX0AcDDg/zh-cn_image_0000002465049573.png?HW-CC-KV=V1&HW-CC-Date=20261210T113230Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D55FE8D58BEA8ABCD9E1F6D95719745627B508A2BF03AA17537338AABD2AFB "点击放大")
 
 ## 名词解释
 

@@ -123,7 +123,7 @@ Error running entry : Ability not specified.
 
 打开运行/调试配置面板，在Specified Ability下设置Ability。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5hi3w1OqRbW6qQkRca-I_g/zh-cn_image_0000002821822423.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=813089BD3DA3BFCDD779B7CB170AA12C4250C80305F7BBCDF70926AEC4C6ED00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/QY7tDEWqRZSj29wyPrk2aQ/zh-cn_image_0000002821822423.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3882DCF1524EBF7765E2EC03C3C304FBF0EF2ACE93BAEE781DF25547B20BBC)
 
 ## 00401006 预览器不支持以release构建模式进行调试
 
@@ -385,9 +385,9 @@ compatibleSdkVersion and releaseType of the app do not match the apiVersion and 
 
 方法一：请升级设备系统版本以匹配当前工程版本。在系统设置界面升级设备系统。
 
-方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PSZcwKh1Rra6if1A5YANrg/zh-cn_image_0000002792862518.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EDACBC2F8DBA84EE358BDF3F0488237FDB74F3FE30753154DB9FD50B2E3F85B)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
+方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1L5plsHTTNCBCCtI0cbEJA/zh-cn_image_0000002792862518.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A358972AFA32623151C92B726F26A91C814E5FCA80F2009E209435D5A9C6EBBB)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/bvOahm_7Rtu-HzmtmrvNLw/zh-cn_image_0000002821742429.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BA344005B37282FDE123DEFAC60D6C46C72B1DC4E59631EA0BC770F11E5DD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UhojQYUJTw6w3dpRVc8_5w/zh-cn_image_0000002821742429.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A885246BA6EAB1AA5CD72D92D924E0BE9690B2FFB3AEC9948F80FE399C48A7)
 
 ## 00401020 没有可用的端口号
 
@@ -445,7 +445,7 @@ The local package does not exist.
 **处理步骤**
 
 1. 点击菜单栏**Build > Clean Project**清理缓存，再重新运行。
-2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/M7q_Tbd8SRW_yrCMmDWyUA/zh-cn_image_0000002793022486.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF9B5E26E886B99499DCA475C06FED0C745A587B67F7904D457FF209F43DE77)
+2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FhDHuKWwRCyhzS4V0E4fXA/zh-cn_image_0000002793022486.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1F97D2A174F1D7787EDFD3F30C4C35D031AD391BFC2DFD7F21928470C0922E)
 
 3. 点击菜单栏**File > Sync and Refresh Project**重新同步工程，等待同步成功后再运行。
 

@@ -6,21 +6,21 @@ DevEco Studio支持查看汇编代码并进行调试，此外，当程序中断�
 
 在某一个堆栈处右键，在弹出菜单中选择"**Disassemble Frame**"，可以查看该栈帧对应的汇编代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/v-APpOhVQGmWMBXUJMeN8A/zh-cn_image_0000002792863772.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2E6F53AB65372B3DFC93768C4AD1BF581503E1E793FD07C63F1B27CF225DCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/f5yv5v-MSi65AtMckGB_dw/zh-cn_image_0000002792863772.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5D57849F22C0F8E2B8937B2AC2FA1B36CDA7268774B28E67D4686B177085BF)
 
 支持在汇编视图中展示源码、函数名，可以跳转到对应源代码，汇编视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/afQhF4SqS7SmtbJtYQ4gJg/zh-cn_image_0000002821743677.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BCD221D9BE7ADF89D69A783F98440417D35C77FDA16D049EB7FA5F93452A74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/t6GS_yJiRmaey9Or_fnUvQ/zh-cn_image_0000002821743677.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECC1EF8A92359BF4A157C43888D3E346892355604C5EF8A559D5BDE4DAE0E6D)
 
 ## 汇编断点
 
 可以在汇编视图设置断点，程序运行到对应地址时中断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/nb79R33qSMCqZI3S6Zq-tQ/zh-cn_image_0000002792863774.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=764D002AC6EE0785FB172F4D0E1A9BBC9FB4CD2967AAD4D0CEE66C650AD7D490)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rmrb72ZiQ2S4TBrNrkFxCQ/zh-cn_image_0000002792863774.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBA111C2462A70BDC2C36CE0C8A3458D8B59FA4CE273C111BBE69561B6D32E9)
 
 ## 单步调试
 
 汇编视图下，单步按钮默认以汇编指令级别进行单步调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/fXe1sd93Sbmd9GfF5xFFxw/zh-cn_image_0000002793023732.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6985B99AC6B9D90225425B9D9C2279F9FFE7AE3D9904E350376151DFD099B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/KYLblRg3T0iU6VgOleaSgA/zh-cn_image_0000002793023732.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DDEF94D66A6327D09B7B8A64DD90F62144B9E68811EB842F6BA46A3C2A6604)
 

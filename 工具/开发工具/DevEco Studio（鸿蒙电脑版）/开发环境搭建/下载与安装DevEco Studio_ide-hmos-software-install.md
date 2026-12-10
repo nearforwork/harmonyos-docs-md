@@ -14,8 +14,8 @@
 
 1. 打开**应用市场** ，点击**我的** **>** **应用尝鲜** ，查找DevEco Studio点击**安装** 按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/anwXAsBOQZ6sqk3piGga0w/zh-cn_image_0000002798591074.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD2FD050C1E0013EAA93A6B920F93D7DFC3498E9E8CB8C82442E26724420033 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/cGlIYo5HRqaPrM_yLdqkLA/zh-cn_image_0000002798591074.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DADE9788D1874C9353B3D5971B0692EB4633A42A4B6997C445F0A1D6AE6998C "单击放大")
 2. 点击鸿蒙电脑左下角**应用中心** ，出现如下图标即为安装成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ddu3qzjnSuKtVxe0on58EQ/zh-cn_image_0000002827190919.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=F141110221E0BCB830FAD5B8EC1A208EC4F341849AB9F78E0545AB7B5B0A5414 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Vse6JLn-T5ecnH1aNV-80w/zh-cn_image_0000002827190919.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A388C35511E4BA67613B3736069AD5975CB60E56EDFAD9F32FCF6595A7EF857 "单击放大")
 

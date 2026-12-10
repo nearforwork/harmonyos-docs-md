@@ -4,15 +4,15 @@
 
 1. 右击云开发工程（"CloudProgram"），选择"Deploy Cloud Program"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/weK_4VH6SPWXubjP5ejeVA/zh-cn_image_0000002214858797.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=0113C2636857918FA40BC8D7553EE3F1046B082F700CAB03174D5185CE2A4884)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/3xlEdyOqS4C5udQ4yfxCNQ/zh-cn_image_0000002214858797.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=61887EFA46E42C1D2770B0EEAED2767BA6DBC21110B4AFE01E68DAC025646431)
 2. 您可在底部状态栏右侧查看云工程打包与部署进度。 请您耐心等待，直至出现"Deploy successfully"消息，表示云工程已成功部署。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/tUiQvjL9RbSNGte54V6oyg/zh-cn_image_0000002179338472.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEC466296F64DCD11CC4A65141FF354A0A25102A5A80BA29820421D01CAB4AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HbCbLyWPS2SbCm7w67p6uQ/zh-cn_image_0000002179338472.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C2328A219E0FBF937276C5F5C9F8B6710458F2C02D890F9F1F0AF5BA62E002)
 3. 在菜单栏选择"Tools > CloudDev"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/joOW3oUyQUekQjr0OJK9zg/zh-cn_image_0000002214858789.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=8144ACB6C42B92BC3C3CC73F0356C68D61D1FD12EB84AA41FD047A1C7306DEF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/aSpfBNijTF2cKW9ydaQhAw/zh-cn_image_0000002214858789.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=165B5573E4BE05178C8F4E7EFE06D3B48675CCA677AE829E83270A01210CB2DC)
 
-4. 在打开的CloudDev面板中，点击"Go to console"，打开当前项目的HarmonyOS 开发者中心云开发子控制台。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/N2Dm7MLLSueBM8yUMtefag/zh-cn_image_0000002179498156.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1BAC74483834A649179BB4F854B1F4CDA681B285056554CD113DED0C38F1E7)
+4. 在打开的CloudDev面板中，点击"Go to console"，打开当前项目的HarmonyOS 开发者中心云开发子控制台。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vyIMIiTkRzyJSstDW0cqGw/zh-cn_image_0000002179498156.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=90467CD1365AB81DBECFA1FD1A3C6F087495D47F726F5815056078830E76D076)
 
-5. 分别进入云函数与云数据库服务菜单，可查看到您刚刚部署的云函数与云数据库资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/y4rWCI3zRQa_fa4-iZMaFw/zh-cn_image_0000002467759440.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=6414BA526FDA209A033B1EAE532009521B936796925647B9D6C9BEE754E45912)
+5. 分别进入云函数与云数据库服务菜单，可查看到您刚刚部署的云函数与云数据库资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/FkbBIo3TT0iiBP9PbIc3Vg/zh-cn_image_0000002467759440.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=98EE88BAB5B1C2F0BF953EB6B30A62ED8B416BE76AF08FB50987631AFCD2F312)
 

@@ -9,17 +9,17 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
 
 1. 在菜单栏单击**File > New > Import... > Import Module。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/aIBcn_pqSjy6_v5uEGvPww/zh-cn_image_0000002821822977.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E25260E9CAF68B35111EAE6EEAF7A02B20D56B772F43E633EEE7DD51E84CAEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/s4ZDRmN4ROSb5ZqmTkFq-w/zh-cn_image_0000002821822977.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F381BC5FB41F5B8343191C2A9A44D7803B404055506F2784D8B93CF2C25CE59)
 
 2. 选择导入的模块。
 
    在指定路径下，选择导入的模块，单击**OK**。导入的模块可以为文件夹，也可以为zip格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c-j_NLRGQuKLcCdL7zZKtw/zh-cn_image_0000002793023030.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B69AC0D00A15F168FCAE7EB885B56355898072564C11C251DB6E6994C3335E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/OwNQOuZbRragXhTff8CA_w/zh-cn_image_0000002793023030.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A21FF0E0C7C49A3034C891E8312AE07B59BC903D067BF74823C967830B085A)
 
 ## 引用模块
 
 在工程级build-profile.json5文件中，如下图所示在modules > srcPath字段下配置工程外模块的相对路径，即可引用模块相关信息，不会将模块代码完全复制至本工程中。当前支持引用其他工程下的HAR和HSP模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Xsao30-jRrOayEB1ZyMesQ/zh-cn_image_0000002793023026.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F58B36607B169EF723A4D562F841436C84CA046A0F4822778FF29C7F99E18A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/BBq90OWfTPWzuKrzP_418w/zh-cn_image_0000002793023026.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=57926B4F91A16971852551AC17F0AEDFE0E9BA620C61C37740BBFFECB4CC65FB)
 

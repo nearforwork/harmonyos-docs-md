@@ -25,7 +25,7 @@ HarmonyOS 5.0及以上的游戏如需实现实时语音、实时信令、语音�
 
 3. 在Module的**oh-package.json5** 中引用游戏多媒体SDK包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gbRUt0lHTEG6lYpd7M7nGw/zh-cn_image_0000002394424121.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4FC35AE6604EB929FE76F090BD96F38D949042EC7A313DADE6B2C4F6CFED7F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/gbRUt0lHTEG6lYpd7M7nGw/zh-cn_image_0000002394424121.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA16C361FA1ABF12887AD9A2A98A90956BFCC09E706BD7DCB218FBCFFD065F4)
 
    ```screen
    "dependencies": {
@@ -40,7 +40,7 @@ HarmonyOS 5.0及以上的游戏如需实现实时语音、实时信令、语音�
 
 4. 在项目工程根目录下的**oh-package.json5** 文件中添加overrides配置，强制指定游戏多媒体服务基础SDK依赖。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/de3ECR2ER--8lpDkqj95Ww/zh-cn_image_0000002360944052.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8E3CF67E08A9B9249457D84BBE0660D43DB90204CD2A992F5FC86EB499D459)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/de3ECR2ER--8lpDkqj95Ww/zh-cn_image_0000002360944052.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=978C31793501D671AB49BFA3126DE32B20DE79A026D959F647D697A316D7D54F)
 
    ```screen
    // 强制指定游戏多媒体服务基础SDK依赖
@@ -53,7 +53,7 @@ HarmonyOS 5.0及以上的游戏如需实现实时语音、实时信令、语音�
 
 在实现游戏多媒体SDK语音消息功能前，您还需要在module.json5文件中申请如下权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-sbONqnAT_mCTkLX3Z9hTw/zh-cn_image_0000002394543993.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62FA83D3F487E283372609C54EDC8195ED4E911FC0A8285F424F895CBFFFDEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-sbONqnAT_mCTkLX3Z9hTw/zh-cn_image_0000002394543993.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB16D6BC12410C1B8541FE2D9E2DC9E92C90C4B80463FCBD10F417121D94D31)
 
 ```screen
 "requestPermissions": [

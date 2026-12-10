@@ -20,5 +20,5 @@
      * 在应用提交上架前，您可随时修改设备，支持由单设备改为多设备，或多设备改为单设备。但是应用一旦发布，升级版本只支持增加设备，无法删除已选择的设备。
      * 请确保您软件包里声明的设备（即module.json5配置文件中["deviceTypes"标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#devicetypes标签)的枚举值）范围大于等于HarmonyOS 开发者中心最终勾选的支持设备范围。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/evOKZK-fRJ-fPulf10Ttkw/zh-cn_image_0000002719090104.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=25EA287FD602688BD135CE7AFC8B8599834B389503813117155842D2EA97DD4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/evOKZK-fRJ-fPulf10Ttkw/zh-cn_image_0000002719090104.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB70018288DC7DAEC51E40544574D72E2AA6A97BA1A9C0F07E4804629D53D102)
 

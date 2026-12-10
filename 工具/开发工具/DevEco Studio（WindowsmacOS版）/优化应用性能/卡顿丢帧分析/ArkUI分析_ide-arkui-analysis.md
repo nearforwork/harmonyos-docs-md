@@ -21,15 +21,15 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 1. 在时间轴上拖拽鼠标选定要查看的时间段。
 2. **Summary**区域展示录制时段内自定义组件以及系统组件的绘制统计情况，包括绘制次数、总耗时、最小耗时、平均耗时、最大耗时、耗时标准差。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2UbsTWBSTFGoVHhtHpgr5A/zh-cn_image_0000002821742519.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=B664CEFF72F5546D3E410A28ECB704C53D923AD13F02E336AECAE553558FFD19 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ImKEXDXdTa2dcQs9w0OiBQ/zh-cn_image_0000002821742519.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D8664E45462D0FD1B069A14BAC280C892368C8A054A5D2A254E39A50824EAB6 "单击放大")
 
 3. **Details** 详情区域可以查看按照时间线排序的组件详情，同时**More**区域展示以该组件为根节点的组件树信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/D1Lr9gmHRm-PisyUPXfGIg/zh-cn_image_0000002792862602.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3F46565B9A4EFC6D221779B55A5B26F95AF9445C12B53DD116D236C516A1CD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/nfIQVw8FTZu_3sCdtcWCEg/zh-cn_image_0000002792862602.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3FEF1DBD4550972CA623AEA24BA989B37B86848E61517A69EDE9DEC9B5C9E2 "单击放大")
 
 4. 点选ArkUI Component泳道中的条块，会打开**Slice Detail** 区域，点击Slice Detail中的Name支持跳转至对应Process子泳道并选中trace信息，**More**区域展示以该组件为根节点的组件树信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/SD_zhtuAS3KmhGlzw2aJ5A/zh-cn_image_0000002792862604.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=33DEB919B577B8CDB1F18786E95C49880B49F2A037F94F2883DA5ACB0F9CEAC3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/PZZelE6zTyKJcnCeilkhXw/zh-cn_image_0000002792862604.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=16473094C0F581B1DA1325942E84D84A620EA231CAB4B5D9C1D40013EB5DC36D "单击放大")
    > 说明
    >
    > 由于隐私安全政策，已上架应用市场的应用不支持录制ArkUI Component泳道。
@@ -40,14 +40,14 @@ ArkUI模板支持的泳道包括：APP Frame、ArkUI Component、ArkUI State、A
 
    * **Summary** 区域可查看状态变量名称、变化次数、状态变量类型、所属组件和所属类。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/q0Hue-NrRUOCVOyxiS1kmg/zh-cn_image_0000002793022574.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F8710637723B7B2DFCDC1F03DE0FB1379CEEAFB673C1CF8FDB0F140392340C "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FE4vUy6LQYSYYyR4ZcQmNA/zh-cn_image_0000002793022574.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=848868EEB1657DEB21AD4D95E49D987EBC407114BD6E9D7812B9CBA5BB38B57A "单击放大")
    * **Current Value** 区域以时间顺序展示状态变量变化，**Current Values** 列展示变化后的值。选择**Current Value** 中某一个数据，泳道区域将以虚线展示其时间位置，右侧**More** 区域展示该状态变量影响的组件关联关系。打开页面下方的**Delivery Chain** 开关，该状态变量影响的组件关联关系将以图形展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MW1LEBXETSCpwbE4Id1FnQ/zh-cn_image_0000002793022580.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=F389BA123C37466F2BE787506BEF7B02CE4D74C09112C105B322B0F7FD548E16 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/AAMdESCiSQyLuEnh0n4iUA/zh-cn_image_0000002793022580.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBB9FEC162A7618D90D2590C39C58F9E00F2AD656E18564A1640ED65F2B6F6C "单击放大")
 
 2. 定位到可能造成卡顿的状态变量变化时间点，框选对应时间段，选择**ArkUI Component**泳道查看对应组件刷新时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7c595PdtQwap7Ao1LFsBlA/zh-cn_image_0000002821822515.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC65D2E7818D2CD497DD04CFD5108E2337BA564DDB0E2DD5D046C794FEFFDE6 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DSnJ1jD-SgWIKjucfvOS3w/zh-cn_image_0000002821822515.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=114D12C2073887860856CBF7E23EDF70B0AEE41266C550D7C9B59907B03F1AAF "单击放大")
 
 > 说明
 >

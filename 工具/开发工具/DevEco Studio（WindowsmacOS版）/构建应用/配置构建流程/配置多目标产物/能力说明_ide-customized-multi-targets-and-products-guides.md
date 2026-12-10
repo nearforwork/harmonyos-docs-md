@@ -992,7 +992,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 通常情况下，您首先需要在签名配置界面或工程的build-profile.json5文件中配置签名信息。例如在**File > Project Structure > Project > Signing Configs**界面，分别配置default、productA和productB的签名信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2XrYSs5hQ-2zVK6QO7kVEA/zh-cn_image_0000002821823271.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4FB7DA9F7C6DEC21E0C263C4E8B1B4D24C38B81D22B4762FA939E3692A82B8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/PX86n40rQwuLZDpXkgy4Yg/zh-cn_image_0000002821823271.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2340F663D4DC36DEAF850C74F3FBF07A3308B9970207D50415C7A004D8C60D4)
 
 签名信息配置完成后，再添加各个product对应的签名文件，示例如下所示：
 
@@ -1149,14 +1149,14 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 每个target对应一个HAP，每个product对应一个APP包，在编译构建时，如果存在多product或多target时，您可以指定编译具体的包。
 
-单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oEIFMYWnQwmxkyWl6pFUIw/zh-cn_image_0000002821743265.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=C884600DBAC46D0844D2541DDB484FCF0BC090E3245CBBA65254251F296C0035)图标，指定需要打包的**Product** 及**Target** ，然后单击**Apply**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
+单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/d-PRa1ZKT_Wzc01P6vaXIw/zh-cn_image_0000002821743265.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE3D1160BF14EC1CFF9BEA22451F9CA7B65ED1331B6FC4CCD505B6B5208529B)图标，指定需要打包的**Product** 及**Target** ，然后单击**Apply**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
 
 * **Product**：选择需要构建的APP包。
 * **Build Mode** ：选择[编译模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
 * **Product Info**：该APP包的BundleName和SigningConfig信息。
 * **Target Select**：选择各个模块的Target，该Target需要包含在定义的Product中才能选择，如果未包含则显示"No Target to apply"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/35e7tr5wSq6sugq9Pmvg6Q/zh-cn_image_0000002792863352.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=962F7C3CF60FD2A60307098CE9FC2995FDED2AB81E5A1DC67933E738B6A819F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/JMIifsKxREGO-qwbEmOoVw/zh-cn_image_0000002792863352.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=381598E7016421B6E64BDB89736BFEA70EF65FCD1FFF576A269546E9FF12BD11)
 
 然后执行编译构建APP/HAP的任务：
 
@@ -1165,16 +1165,16 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 如果您想将某个模块下的指定target打包生成HAP，可以在工程目录中，单击模块名，然后再单击**Build > Make Module** **'模块名** **'**，此时DevEco Studio将构建生成模块下指定target对应的包。例如，按照上述配置，此时DevEco Studio将构建生成entry模块下free的HAP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/NWnDquvEQf64p_gPqNbKHw/zh-cn_image_0000002821823261.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=94706FA3BBCB4520CB388607D679BDF61D7D48E75F4731F45D02C939643D637D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/vpn5g18mQ_mH-r7mXnRrAw/zh-cn_image_0000002821823261.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8154A52C15511ED5D28A452471976B2B74F77B214BD2C0514F8FD4C035DDD2)
 
 ## 调试和运行指定的Target
 
-使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-6_EC4N9QVam6maJ6sVMJw/zh-cn_image_0000002793023326.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D411CCDEAA8058065DD0A81D1651B10F08668A337E9E63A4EB23A73A241FB4)图标，指定需要调试或运行的**Product** 下对应的**Module Target** ，然后单击**Apply**保存。
+使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/rnHQJumhTz69dz_CeMtSMw/zh-cn_image_0000002793023326.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E23557A163CDBFB77A0DFEBC85D56EB61C7D9106B59DBE7F782CBC39687C436)图标，指定需要调试或运行的**Product** 下对应的**Module Target** ，然后单击**Apply**保存。
 > 说明
 >
 > 在选择需要调试或运行的target时，需要注意选择该target所属的Product，否则将找不到可调试和运行的target。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/DwXXv1suRoujO554Hkrw0g/zh-cn_image_0000002821823265.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3580038BC89E13628137BE94AC5D22EEB059ADB1475AD871469E50BA5191A36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/aeugIpfZTPi5hRtY9g1Tuw/zh-cn_image_0000002821823265.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9F8059842D78660D95D8949AF71C903A1FB0973417F4DD1FAFDDF47788DF52)
 
 ## 多产物构建target
 
@@ -1222,7 +1222,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 多个target的优先级顺序为：align target > 命令行指定模块target > 父级模块target > fallback target > default。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wq1aGEOnT6GgzXfbfSVPQQ/zh-cn_image_0000002793023328.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91F49AB349410E2B1CDC4705B0D66911A37C30D23071F9EBE82DE0A3C1264DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/FIwDlg8vQIq9qosXWHdn4g/zh-cn_image_0000002793023328.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=912FBF55685231F866B10D43354F7C8343E65D26060E92776DC49C21EF8CACD5)
 
 举例说明：
 
@@ -1280,7 +1280,7 @@ hvigorw --mode module -p module=entry -c properties.ohos.align.target=A -c prope
    }
    ```
 
-5. 再次执行Sync即可导入插件。导入成功后，可在Hvigor任务树中看到以Seq结尾的新增任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/BAlTUnmbRV-tKkHCcaZU5g/zh-cn_image_0000002821743269.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A735A75B83C08E38D197DFE9DEE8A81440E5AC99E4411ED48412E9CB321FB54)
+5. 再次执行Sync即可导入插件。导入成功后，可在Hvigor任务树中看到以Seq结尾的新增任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cNEFyqXFRaCUdNlS8xME-Q/zh-cn_image_0000002821743269.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4FD587A4443056918E857B593A1466D1380DDDE1CB01E8A0D5A8371E2C0E2F6)
 
 ### 配置依赖
 

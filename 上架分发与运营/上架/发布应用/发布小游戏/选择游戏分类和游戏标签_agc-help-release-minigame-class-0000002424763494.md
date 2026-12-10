@@ -7,7 +7,7 @@
 请选择正确的游戏分类、游戏标签，玩家可以通过应用市场的分类搜索小游戏。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。
-2. 左侧导航栏选择"元服务上架 > 应用信息"，右侧页面进入"应用分类标签"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/yJBA70cTR0eIEWMTGDOUZg/zh-cn_image_0000002719090412.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D3DF9FB5ACA05D3CF8456AB7F217E1AF334E44BB9890448F18CAA2C4194F6C6)
+2. 左侧导航栏选择"元服务上架 > 应用信息"，右侧页面进入"应用分类标签"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/yJBA70cTR0eIEWMTGDOUZg/zh-cn_image_0000002719090412.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=4819C1396AE23B1FAE11A0A6CE8A7B49E81CEA49BBF8FEF2A25EACE246C5906F)
 
    |配置项|说明|
    |:---|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

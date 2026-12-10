@@ -17,14 +17,14 @@ HarmonyOS是一款面向万物互联时代的、全新的分布式操作系统�
 
 元服务上线后可在服务中心搜索并长按后，您可在快捷菜单选择不同的功能：
 
-* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F2FBE326F8721AE1FBD13ECB40A94EBCEA8786C61B8B56456A2737004C4C02E)
+* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=883B00F5017D1DEAD9D398C2BA96B3976F20883243DD9EA5D8C32F8A834D05BE)
 
 
-* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=75FAF4BCF8CDEAA1222411948BC71F9E2A56DCA520206BD983AF2A38317AFF00)
+* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A26243B752ED7C5EC677060A8FEED451851D830DB7524B46C223E7D68562ECF3)
 
 ## 服务卡片资源位
 
 服务卡片可以常驻在手机负一屏、手机桌面、小艺建议等流量阵地，为您的快游戏拉新促活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3E4999D835804A844E80D52EC92620194A3A4EA4D9ABDE643D8488A00168D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A977E03F20BB66C23B99D4F607A971E2DD3BFAC54C14E81B8ECA985941944C)
 

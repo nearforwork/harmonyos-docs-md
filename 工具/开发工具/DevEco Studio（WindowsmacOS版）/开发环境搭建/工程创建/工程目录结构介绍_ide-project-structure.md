@@ -4,7 +4,7 @@
 
 ArkTS Stage模型支持API Version 10及以上版本，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PJqK5o8wQ8aktfuoc0r8vA/zh-cn_image_0000002793022800.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB04D4D8D598F19C92F1E2F6A621F81E8AEA1724A55ED8B6BF140E242E742822)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PDewXPHoT1GJSNI-JXSxZA/zh-cn_image_0000002793022800.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5799E274F48C141A9C7ED558B9B9B42D3E022C26D198EEBD73FAA7279E021BD)
 
 * **AppScope > app.json5**：应用的全局配置信息。
 * **entry：** 应用/元服务模块，编译构建生成一个HAP。
@@ -39,7 +39,7 @@ ArkTS Stage模型支持API Version 10及以上版本，其工程目录结构如�
 
 C++ Stage模型支持API Version 10以上版本，支持使用ArkTS和C++进行开发，其工程目录结构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/SUBNc-1qQkC3LO_EXwpkpA/zh-cn_image_0000002792862828.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D3D93A104575D62CE2ED2C28CFB1516918E006D3547CCD4256986C51CCBAAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/AfRgf2B7SIGr9Skwgcp4kQ/zh-cn_image_0000002792862828.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=19FA7E0BAB3DEACADA5B6E0F05C911C1D609FE8AAF3B6052AABD9A5D8F84F5C7)
 
 * **entry** ：应用模块，编译构建生成一个HAP。
   * **libs > {abi}**：用于存放.so文件，此目录下.so文件默认打包到产物包中。其中，{abi}为设备CPU架构类型（如arm64-v8a）。
@@ -74,7 +74,7 @@ C++ Stage模型支持API Version 10以上版本，支持使用ArkTS和C++进行�
 
 JS工程只支持FA模型，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/8Sfe_qgHSmSdKWWUAZ2spg/zh-cn_image_0000002793022798.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB719900FDCEE41DAAEA86D9D24257DB1C33EE8417FFEB4703CC7BE928ED2528)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/W5NDu26ZSdiEyFV-0NmbKw/zh-cn_image_0000002793022798.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=46175E8CD26969B2376B11E822D3A6781EA8D385A76A77821D7F742ACF667B83)
 
 * **entry：** 应用/元服务模块，编译构建生成一个HAP。
   * **src > main > js**：用于存放js源码。
@@ -101,7 +101,7 @@ JS工程只支持FA模型，其工程目录结构如下图所示：
 
 从26.0.1版本开始，支持创建C++工程FA模型，其工程目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lfqbZHrsRs6cOkbqdoh3rA/zh-cn_image_0000002821742735.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=B98B4DE3C72654FCFEE173C0E4CCC93AD0F5CB13A47496F9045150B7B40C965B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/VCEIfNolT9mBf9eWUSIUDQ/zh-cn_image_0000002821742735.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=5546A37B8BD1D6A16605705BC1F414C1F68A9C981020622E4CD804C25E1C1537)
 
 * **entry：** 应用/元服务模块，编译构建生成一个HAP。
   * **src > main > cpp**：应用so的代码存放目录，应用逻辑实现位置。

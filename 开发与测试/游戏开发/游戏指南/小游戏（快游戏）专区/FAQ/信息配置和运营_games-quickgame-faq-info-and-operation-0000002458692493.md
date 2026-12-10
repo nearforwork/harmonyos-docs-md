@@ -12,7 +12,7 @@
 
 在申请应用内支付服务时获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mCYfnYDtSYyZeyq8-2ef9g/zh-cn_image_0000002458773917.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2660B3EA0A5DC4E255C79C997B507F4BA80FAF7D5EA6C3BA94182003F18A4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mCYfnYDtSYyZeyq8-2ef9g/zh-cn_image_0000002458773917.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3AB0CB44270DB1B8C7ED24DAA79FE116B377A2E78415F94A454B375231CB0E)
 
 ## 游戏公钥、私钥和支付的公钥、私钥是一个东西吗？
 
@@ -41,7 +41,7 @@
 ## 如何删除多余的产品？
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要删除的快游戏。
-2. 选择"分发 > 应用上架 > 应用信息"，点击"额外功能"区域的"删除应用" 。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rHEugcr_QASzo9rlpU-XQQ/zh-cn_image_0000002425135206.png?HW-CC-KV=V1&HW-CC-Date=20261112T012632Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9A4C8B44AE877AC472CAB36C51A9BF8847641A1E1AC95DCC40BAF19F448183)
+2. 选择"分发 > 应用上架 > 应用信息"，点击"额外功能"区域的"删除应用" 。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/rHEugcr_QASzo9rlpU-XQQ/zh-cn_image_0000002425135206.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B133AB0BC7432DCAE2E09289E145FDDB5BD7C3070A68C5311D4C8CAB1A8CAA)
 
 ## 如何停运下架快游戏？
 

@@ -10,5 +10,5 @@
 
 打开DevEco Studio，无需其他操作，在顶部设备选择框中显示**此电脑**，说明已自动连接本机。连接后可将应用推送到本机运行或调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/WwvGAYtkREGdbD-MGEpGnw/zh-cn_image_0000002827030951.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D9C5454A5083B5070429991C2BFA13C75FC26DB27EF48D4AC4BBAD17FEBEA4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ip1YLRP0QmSvH2oC59i7nQ/zh-cn_image_0000002827030951.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=18548986CA9D7AE714B15D0E5D0C4458BDF4B027ED35D5BC5071F5EBEE23562B "单击放大")
 

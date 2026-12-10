@@ -25,7 +25,7 @@
 
 本地文件是指快游戏加载后，会有一块独立的文件存储区域，以华为账号用户维度隔离。即同一台手机，每个华为账号不能访问到其他登录的华为账号的文件，同一个用户不同游戏之间的文件也不能互相访问。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gEh09y2tSzezO-mt25mCtw/zh-cn_image_0000002399684017.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=F560C83877A5AF7ECA286A13FAA0F6B89796C96A9D1C295619142C290DAA3E89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gEh09y2tSzezO-mt25mCtw/zh-cn_image_0000002399684017.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7D1E5E661D1996ED4677F76340F79454D749F34951A5F0AEDDEEC71370F8D59)
 
 ### 本地临时文件
 

@@ -13,7 +13,7 @@
    * 选择"所有国家或地区"：表示游戏发布在所有国家或地区。未来新增其他国家或地区，游戏将自动发布到新增的国家或地区。
    * 选择"特定国家或地区"：表示游戏仅发布在所选的国家或地区。若勾选"新国家或区域"，游戏将自动发布到未来新增的国家或地区。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/roRIKe2XSDmeUOujnWNGnw/zh-cn_image_0000002718930098.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6244366824B9A7CF71341E3FBB51A6427E80AF1B7692F38F5660EC25A2574A1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/roRIKe2XSDmeUOujnWNGnw/zh-cn_image_0000002718930098.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F83BC4E75CFEF9B35E2428D9A40BB73204EA561A38608ECBD4F509B87F12571)
 
 4. 若您选择了"所有国家或地区"，或者"特定国家或地区"中包含非中国大陆的国家或地区，则要求同意"个人信息出境授权声明"，否则可能导致您的游戏无法提交审核。个人信息出境授权声明的详情请参见[个人信息出境授权声明](https://developer.huawei.com/consumer/cn/doc/app/20250303)。
 

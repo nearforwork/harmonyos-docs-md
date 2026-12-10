@@ -7,7 +7,7 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目配额"页签。
-3. 在"项目"下拉框选择您的项目，查看当前项目下已订阅服务的免费配额使用情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/iOQwiJ_pQRq6f1D54JICWQ/zh-cn_image_0000002723733944.png?HW-CC-KV=V1&HW-CC-Date=20261207T073830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8B7A1C90798C7E6F71FD2F76D46FC6D93B9FB666A5579DF7E0D7E72019E4BD)
+3. 在"项目"下拉框选择您的项目，查看当前项目下已订阅服务的免费配额使用情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/iOQwiJ_pQRq6f1D54JICWQ/zh-cn_image_0000002723733944.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA1C09F00C320347EDD7E850D26EF0A06E46EBD6104B33FAF36732547FE7C01B)
 
 > 注意
 >

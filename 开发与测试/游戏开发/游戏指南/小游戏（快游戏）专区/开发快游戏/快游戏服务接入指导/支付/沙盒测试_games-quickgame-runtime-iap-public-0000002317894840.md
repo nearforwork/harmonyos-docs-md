@@ -36,7 +36,7 @@ qg.isSandboxActivated({
 
 沙盒测试跳转至IAP收银台时会弹出沙盒环境标志的弹框，收银台和成功页也均有沙盒环境的标志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7t__ToRuTyiS0oCpU7HhYQ/zh-cn_image_0000002366004256.png?HW-CC-KV=V1&HW-CC-Date=20261112T012631Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF0DADDA62D9DA59772AF2ADCEB26C152A8A59A91C4099BA50356F06BA50F3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7t__ToRuTyiS0oCpU7HhYQ/zh-cn_image_0000002366004256.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23CDF18C9DD366565E22A9581359A21ECF78DC599C335D204FC8032BF7EAC9D)
 
 ## 相关链接
 

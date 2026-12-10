@@ -115,7 +115,7 @@ ohpm run testSuc
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_DhbJSmOToSh_ur8DtSVug/zh-cn_image_0000002827191161.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9AA2D8681311CD4CEAC4B5A6A6549E0FCE32411A801E54A377A4CF18CB027B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lR37ISd-STWKFry9BqXjow/zh-cn_image_0000002827191161.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B157EFC186A6E6F85F2AF4624E7F70A6A1CC6808C8637F613B5D15A4317FA9E "单击放大")
 
 ### 失败示例
 

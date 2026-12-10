@@ -6,15 +6,15 @@
 
 点击报错信息后方**Quick Fix**，DevEco Code将自动引用构建报错信息，自动修复代码源文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vp7NXmnKQwe-HCeI52Dr4Q/zh-cn_image_0000002792863110.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7371C47EE1C6C2FD91D0E2139457785B1FB32F513731A113BA30BE4644FE5D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/CftyDKhVSkmFg9MPZPyk1g/zh-cn_image_0000002792863110.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=469699D47F1DEE6090DC1E88A93D43E55F9F037822234C6C4F5979865C5EF79B "单击放大")
 
 如需关闭编译报错智能分析和自动修复，进入**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> AI** **> General** 页面，取消勾选**Enable AI auto-fix for build errors**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/UmdKTEhYTTG0Wi_cLHcLog/zh-cn_image_0000002821823021.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=6869592E7CF69D4D6E6EC1F5617E33C29866E11CBD1E802157715255037CA582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vdfMoOjUSd2I-nZTpwQxhg/zh-cn_image_0000002821823021.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5F10F1793313F521EBC7170BB1F14900B50CC503530EE3A01309A6883C851A)
 
 **鸿蒙电脑版**
 
 选中需要分析的报错日志，鼠标右键选择**Add to DevEco Code** 后，直接点击发，或鼠标右键选择**Add to DevEco Code**，并在对话框中补充需求描述后，点击发送，DevEco Code将分析构建报错信息，修复代码源文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/nwNyh-yBSVG53Ncgl6C2hg/zh-cn_image_0000002793023070.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40B8E9673F861C7BE66A979B0FBED78C8E6FB3E0C345E18DF4007AA83A5D691 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/OW1ErhC-Tce-LDiGZ5EsDg/zh-cn_image_0000002793023070.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E543C6CAC26513BC09655A46E3AEB11AC756728B4A0F51EA73ACF78E478ACF24 "单击放大")
 

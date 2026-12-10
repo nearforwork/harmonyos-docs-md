@@ -8,7 +8,7 @@
 
 **使用方式：** 在编辑器内选中需要删除的标识符对象，右键单击**重构** ，选择**安全删除** ，单击**确认** 后将自动检查当前对象在代码中被引用的情况，点击**查看引用** 可查看具体使用的代码内容，点击**删除**将直接删除该对象的定义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/LAsl02MhTMe0PjoZOfJJwQ/zh-cn_image_0000002798591280.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F851A71610065D066720C31B376F718159FD6FF3E1CE5EDDB113D259BAAAA09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Z99eFlvpQk2WerBZObqIuA/zh-cn_image_0000002798591280.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF29A41BBE42D1E5DCC32714C44D2ABB1273E7E46245924B507CA71952CB6196)
 
 ### 代码重命名
 
@@ -16,7 +16,7 @@
 
 **使用方式：** 选中需要重新命名的标识符（变量、类、接口、函数等），右键单击**重构 > 重命名** （或快捷键**Shift+F6** ），在弹框中输入新的标识符名称，点击**重命名**完成变量重命名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KKo5DROeT7yUbTfZciiznQ/zh-cn_image_0000002827191127.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E69ED6AC247A5B92C81C684A663C3AE244BCF00C6CF7F184A7EFC7C7B7ADAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/9UPN_fi5T-yExEl9L0xo9g/zh-cn_image_0000002827191127.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=041AAA7E46DB6E09E14490C37283F86E75343F318F6F316527898F4FBFD75140)
 
 代码重命名支持预览功能。在**重命名** 弹窗中点击**预览**，编辑器左侧的预览列表中查看变量被引用的位置。
 > 说明
@@ -27,18 +27,18 @@
 
 在编辑器中支持将函数内、类方法内等区域代码块或表达式，提取为新变量（Variable）、方法/函数（Method）、常量（Constant）、接口（Interface）、变量（Variable）或类型别名（Type Alias）。准确便捷地将所选区域代码从当前作用域内进行提取，提升编码效率。选中所需要提取的代码块，右键单击**重构**，选择需要提取的类型。
 
-* 将选中的表达式提取为变量（Variable）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/tveniqdCRWuhpWYCLJefYg/zh-cn_image_0000002798591288.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=A499A824EC36500C579CC8B7D7129000F2D38A80E7A7F221EC52ABF37176DF40)
+* 将选中的表达式提取为变量（Variable）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/NlduyGZSR5K5uX6TLnohOA/zh-cn_image_0000002798591288.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E915ECE849A3D92E1F32A3968381A2C9CF809F9B732507796D4530C259F774F)
 
-* 将选中的单行表达式提取为常量（Constant）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ClWS8AEcSo6G8WYT1WAWDA/zh-cn_image_0000002827031169.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8B6FE14678B19768C4756D79DC8DDA9237F17CD966539DE0915838F55734E5)
+* 将选中的单行表达式提取为常量（Constant）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/UwnbsVU4R-KV5NDrrzPHmQ/zh-cn_image_0000002827031169.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=55FAED744F204188B3215EDCFAC42739E256EADD7E51819377FF3E4DF43DCECF)
 
-* 将选中颜色、字体、间距和图标提取为资源（Resource）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Yurv--lVQP67jj7CHP0gbw/zh-cn_image_0000002827031171.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72C18A5E44879B21DD981AC89D86494FE002275104B9585B4B65C4A18256D26)
+* 将选中颜色、字体、间距和图标提取为资源（Resource）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/vWn_OxIUQIy0DJc6zliJvQ/zh-cn_image_0000002827031171.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=241F61FAD20CF2103103431A28F1A6D6C731662863C95188DA548B2FFD5EAD24)
 
-* 将选中的代码块或完整语句提取为方法/函数（Method）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fyWFD-ABQ5OLyXLYhFAL3Q/zh-cn_image_0000002798591286.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD8F840F9C3434C91CAAA3D9A3E2D388A1C1FA1FF66CE6E31BE0E3EE736F0D0)
+* 将选中的代码块或完整语句提取为方法/函数（Method）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/09_5MDkFS9-qvLpWHrVYaA/zh-cn_image_0000002798591286.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D28E6FDD37A98BBFDDBE6CA91EE4D402EB3ADF4D82B7A540A4DFA3FCFC5723A)
 
   在ArkTS语言中，也支持将组件调用代码块提取为@Builder装饰器装饰方法，组件属性调用表达式则可提取为@Styles或@Extend装饰器装饰方法。选中需要提取的组件或属性，右键单击**重构** ，选择**提取函数**，组件私有属性可提取为@Extend装饰的方法，通用属性可提取为@Styles或@Extend装饰的方法。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/WkZzPLwTSTi0xVnrNBGK8Q/zh-cn_image_0000002798591282.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=697F31254D7BE76A23169D62071B106AA83345D9A2AB31C37301E06DE64D6C8F)
-* 将选中的对象自变量提取为接口（Interface）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/9RegXfsDRVibt6iBGprNZQ/zh-cn_image_0000002798591284.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7676F98D05A036B7EF3932FD120581CD15E2FD6CB0F6413FD03CFE3EAD7A4415)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/leR9-idtTYqaFnfDofwZMg/zh-cn_image_0000002798591282.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D20D3ED3AE7A914B2C247CE1B7CF761FF770AEB620B37988C5BE9F3CA2C2F73)
+* 将选中的对象自变量提取为接口（Interface）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/zJ_dKJiLTuKumb7BWLdSng/zh-cn_image_0000002798591284.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E34BF5ACB7AA7D662CD2F7D831F9A7112112AA5422800291E9C83C472D97EC)
 
 ### 代码转换
 
@@ -76,7 +76,7 @@
 
 编辑器内选择需要转换的代码区域，右键单击**重构** > **代码操作** ，选择**Swap if branches**，对原有if条件取反，并交换if-else原代码块顺序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/YTVwGQ9-SeyzZELU5N1TDA/zh-cn_image_0000002827031177.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=9603A59D37A93BFEFDFBA2717AC08D7C2666136692EF8723FB7754D32A2A8123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/p8FJVp3xR1e8bloJUuQMoA/zh-cn_image_0000002827031177.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=613459ACD3B2EC9FE714D8B414D6E32DB76A419C74D61B006DAA37A9A454C772)
 
 ### 将语句转为原始字符串
 
@@ -84,7 +84,7 @@
 
 在编辑器内选择字符串代码区域，右键单击**重构 > 代码操作** ，选择**Convert to raw string**，将语句转换为原始字符串。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/2eY2_xq0TaKoqYbUa57IEg/zh-cn_image_0000002798751202.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7168E308513D684506699423A5B8109B17951FC08298E19B20AC7267709E064)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/kOPAUDqdTbG5e8iAX4Tlyw/zh-cn_image_0000002798751202.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D5F2561DF0942D74ABCEB335A7C0C0B44A1C03CB700262A28B28B91955E517)
 
 ### 定义构造函数
 
@@ -98,33 +98,33 @@
 
 **使用方法：** 在类的定义的类名处，右键单击**重构** > **代码操作** ，选择**Define constructor**，为成员变量定义一个构造函数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/iDTYcxwXSMmQQi7_rXiLwA/zh-cn_image_0000002827191131.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=B143A1974EA384A16B4DE56F4439C82B64F02564C204F6660FDBD254BF25677C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/JaW78mVOSmOTjk7lb47C7A/zh-cn_image_0000002827191131.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=890DB73A656CF62BE0C1145435062CC4EDA54766F497C099706331F43C70A0DF)
 
 ### 提取表达式到变量
 
 在编辑器内，选中需要提取的表达式范围，右键单击**重构 > 代码操作** ，选择**Extract subexpression to variable**，支持提取表达式到变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5uaIo06xQFy9JTMMvzcg0w/zh-cn_image_0000002827191129.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F8EA35CA3F8B9AD15ACA12DBA605C057A925425CFFF4C55B9B64E755A563C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5HAZWCWyT5KBm-gqsEpFuw/zh-cn_image_0000002827191129.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B601C51C05465DC95359309573B349729DE8ED37E92940CDC770D4DCFDF4A5)
 
 ### 移除namespace
 
-光标停留在需要移除的namespace处，右键单击**重构 > 代码操作** ，选择**Remove using namespace, re-qualify names instead** 进行移除，可以避免命名冲突，提高代码可读性。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/62C_HSquQxa7QVbfR-su3g/zh-cn_image_0000002827031175.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=615E2209F82189A707A0C90E72CF6F19967586A9A6A04A4E68603B8191539769)
+光标停留在需要移除的namespace处，右键单击**重构 > 代码操作** ，选择**Remove using namespace, re-qualify names instead** 进行移除，可以避免命名冲突，提高代码可读性。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/fXGEI2AaQfaPmKECeDcZqw/zh-cn_image_0000002827031175.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A732E8AAE7A8C03D87DF4B18D55AE9EE17DE15C587D4727A68F05538B7724F5)
 
 ### 添加using声明
 
 编辑器内，光标停留在需要添加using声明处，右键单击**重构 > 代码操作** ，选择**Add using-declaration for ff and remove qualifier**完成使用using定义类型别名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Hy0DAX53QDq3jcOlKbJEQw/zh-cn_image_0000002798751204.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=1115466E7C2BAF005729868E41F9330C6DFF32917AFD908E40A586B89A63FF85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/aPBdujHlS7KW63r0l_8veQ/zh-cn_image_0000002798751204.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA72909C11F489CA7C534D83FE2FF67E2C13B305FCB0EC54CBF24EDF303B1ED)
 
 ### auto自动展开
 
 在auto关键字处右键单击**重构 > 代码操作** ，选择**Replace with deduced type**，可以使用推断类型替换auto类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fI_wlzE0TmueXCMxaB3Kvw/zh-cn_image_0000002798751206.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C9CBEC16FA2FA60CA0755DBA5CFDF01C8E795156EFD1370E66886AF3FF86155)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/egl0ePd3RbOQDyYSwPw9Ig/zh-cn_image_0000002798751206.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E0B10EE09F7DFE51C04F231C0A5825CC17007128B9E3F0A3308405ED69BB53)
 
 ### 声明隐式成员
 
 编辑器支持在类中声明隐式复制/移动成员。光标停留在需要生成的类处，右键单击**重构 > 代码操作** , 选择**Declare implicit copy/move members**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/m1H-mb0ySzCaEUeIB_vN1w/zh-cn_image_0000002827031173.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB2DE92D5CFD89A52252C3025E1352D078EB9BBF2CB4FDDCAF5BBC3471D6C31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/34LiFggTTSWrY__pBlUF4w/zh-cn_image_0000002827031173.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D19D334686344196C6BA26E2E07774FE0DED679D24FF4ADD78AB838558B6B23)
 

@@ -17,7 +17,7 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3dQlbXo6QT-xMJVk2e3pjg/zh-cn_image_0000002821823921.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA746116DB3D228299C16C92F428B773BF682E6618DD1F0CF65F40B88E57CBF6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/BhUrPAFtQbCLZ3W_xai8uw/zh-cn_image_0000002821823921.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F501A0ECA87117F0F518EC12F9F9CF8C94E7A50C01FF5E70F4FE636C187DD08 "单击放大")
 
 ### 示例
 
@@ -34,7 +34,7 @@ DevEco Code支持四种Agent模式，分别为Build模式、Plan模式、Goal模
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/kj3I8kVHTUKQkLtoQGMiAw/zh-cn_image_0000002793023976.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C70D0577BCBA5DF571C2A2CA144A4CF2C2171A92ACC15C5771FC42A8305CA73 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-wRb_jbARTmtTvZpWlCpAw/zh-cn_image_0000002793023976.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA01AFEFC1887985AB8487E3B906841AEB1C3B795EDF9DB388D92D7103A43EB8 "单击放大")
 
 Plan + Build模式实现流程分为三大阶段：
 
@@ -58,7 +58,7 @@ Plan + Build模式实现流程分为三大阶段：
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/RaJgEmczRmuCDjzlv57YQA/zh-cn_image_0000002792864016.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=23FC3F065FD86582890F831AFFB345BFFFB88E4524E2E0011F253A94457FA63C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gi1b6lftTZi_jBkiR8nkxg/zh-cn_image_0000002792864016.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2766F8115BB292AE54FFBE214AE7704B135624E9D85456F1C75653D9846FCE6 "单击放大")
 
 Goal模式实现流程分为两大阶段：
 
@@ -77,7 +77,7 @@ Goal模式实现流程分为两大阶段：
 
 ### 实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/J0xHFIjHRxiX_MHMk-tmyw/zh-cn_image_0000002821743919.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA81D4FD73022C015ED3E1F0406F6D2AC97DE4E0C1F087DDEC330C329B855230 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8mv14c3eSeuFqUsbkCbBOw/zh-cn_image_0000002821743919.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80CC9C5E194EEDD331A3EB183DD63FFA702D7290FAAEF713836F7C469EC861D "单击放大")
 
 Ask模式实现流程分为两大阶段：
 

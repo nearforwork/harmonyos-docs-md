@@ -7,11 +7,11 @@
 
 |平台|是否已支持|
 |:-------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|HarmonyOS 5.0及以上|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/mYeQSSsxQcWh_RkXQi5SZA/zh-cn_image_0000002382054597.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BAA930D3B07EF2848BD9304CA4CDE7B47CF8DDA88E96B8DC827F88DD809E636)|
-|HarmonyOS 3.1/4.0及以下|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ehz33EcNThiy8mMa4umvmw/zh-cn_image_0000002382054593.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E310D3A48900079F7EC65EEC368EA062457FABC044444E046EF1C73D430AE5)|
-|Android|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/NDGF0b4uSRa33ZFa_LU4jA/zh-cn_image_0000002348294104.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=720D5DC6A0C7C5FE7E7A569D513AEAB5457A50F9ABD3F371671B40DE6BDE064C)|
-|iOS|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/w78V78XXSbeP-NjFUPKEDQ/zh-cn_image_0000002382174297.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=78FF163D98F257DFE5961E81050F22EF0C3303137A4136C96E07C07590AC50BD)|
-|快游戏/微信小游戏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/D4fjQwvsSJKRj7YN6chUGA/zh-cn_image_0000002348294108.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85DE434C831B518F2853DE5EC68A052F5B569A1B4C6A6FF225F07507E955B66)|
+|HarmonyOS 5.0及以上|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/mYeQSSsxQcWh_RkXQi5SZA/zh-cn_image_0000002382054597.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=34FF72B06096E038641471EBA507B61DE88A01A93570C09C3C7753C6F01670BC)|
+|HarmonyOS 3.1/4.0及以下|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ehz33EcNThiy8mMa4umvmw/zh-cn_image_0000002382054593.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BAF04F51554C567CFD01A9868310EA7616B94F500E352E12F68A2FF523F9F53)|
+|Android|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/NDGF0b4uSRa33ZFa_LU4jA/zh-cn_image_0000002348294104.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F713B0AD6B0D98A446F1748AE1AFF676671EEC8321109835D92867D6AA360811)|
+|iOS|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/w78V78XXSbeP-NjFUPKEDQ/zh-cn_image_0000002382174297.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D84EF44A07C8E55F969A0A339614EAB98C767CA8B1841237A3FC1ACB68A35F8)|
+|快游戏/微信小游戏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/D4fjQwvsSJKRj7YN6chUGA/zh-cn_image_0000002348294108.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14A55987A9A081B075706B7F683A06FB1F656472FD47BB3E688E35CD22C1515)|
 
 ## 主要功能
 
@@ -24,7 +24,7 @@
 
 ### Editor
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/whBjW3xWQIqHB4aOCZL-6A/zh-cn_image_0000002348453888.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A564E468D331FAC8D3E3B62D630D51E8E54AC083A391CDD751C5EAAF92C69AAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/whBjW3xWQIqHB4aOCZL-6A/zh-cn_image_0000002348453888.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6CD3C9930120FFFA9C822CDBD6FC261E2B3B2C95F8FAF7259DB0DF20917391E)
 
 |操作步骤|说明|
 |:----------------------------------------------------------------------------------------------------------------|:--------------------------|
@@ -35,7 +35,7 @@
 
 ### Device
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nCTXRyYrQOyOeEzLTOICgQ/zh-cn_image_0000002348453884.png?HW-CC-KV=V1&HW-CC-Date=20261112T012630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2FA2DDBDC65AA280A9AE00378E9690CAA4AE82F3EDD935405EF188FFD9EBDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nCTXRyYrQOyOeEzLTOICgQ/zh-cn_image_0000002348453884.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3DEFDCA66E9D9C5BA464880503E82EAC6B8C36B1443160F996A621D76A6E09)
 
 |操作步骤|说明|
 |:-----|:--------------------------|

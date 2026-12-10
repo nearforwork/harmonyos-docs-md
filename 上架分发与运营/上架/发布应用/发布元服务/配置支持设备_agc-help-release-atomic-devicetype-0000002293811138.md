@@ -11,5 +11,5 @@
    > * 手机和平板元服务经过测试后会默认发布到PC/2in1，为了提供更好的用户体验，请了解PC/2in1设备相对其他设备的[差异](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide)。如有疑问，请联系华为接口人或者[客服](https://developer.huawei.com/consumer/cn/support/feedback/#/)。
    > * 智慧屏设备还支持选择遥控器作为操作设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/H7tRBcNnTIGkr4JaqMAbyQ/zh-cn_image_0000002719089224.png?HW-CC-KV=V1&HW-CC-Date=20261207T073831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64319B07C94341906D2B0C625F03F1E73369A3C62CE6DC4ABF9CB49CDE5DD97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/H7tRBcNnTIGkr4JaqMAbyQ/zh-cn_image_0000002719089224.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA52EF78AE49DAA5CF315834B6F1D8D595F55B702A8FF1A67239CCFAB6102B22)
 
