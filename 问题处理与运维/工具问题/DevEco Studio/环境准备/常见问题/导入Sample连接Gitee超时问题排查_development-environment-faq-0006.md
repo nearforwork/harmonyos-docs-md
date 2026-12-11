@@ -2,7 +2,7 @@
 
 **Q：导入Sample时，如果连接gitee.com的443端口超时，会提示"Failed to connect to gitee.com port 443: Time out"，如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0bm77pupTDiy3VunqSCPcA/zh-cn_image_0000002802286003.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E6FDF50E975465CB648DDA03B1CE0915909192A067CA452969EBEDE774351B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0bm77pupTDiy3VunqSCPcA/zh-cn_image_0000002802286003.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=126A78E4703FE6258BC7809AE5A144B5638A09CFF40CD957AF04DF239B76718E)
 
 A：该问题可能是由于网络受限导致的，请检查网络连接状态。如果确实受限，需要通过代理服务器访问网络，请按照以下步骤配置git代理信息。
 

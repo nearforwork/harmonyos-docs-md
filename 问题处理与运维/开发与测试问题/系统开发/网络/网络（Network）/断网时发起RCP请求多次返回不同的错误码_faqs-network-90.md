@@ -4,7 +4,7 @@
 
 问题一：测试机A开启热点，测试机B连接后，测试机A断网，然后测试机B在同一个时间段对同一个地址进行访问时，会分别返回三种不同的错误码，是什么原因？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/qXevcjBPQ4-_4JpttNSQXA/zh-cn_image_0000002661423817.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9E195C4D0884BA95D55C8E5F3ECC6B4C90E4AC8A5D1AC1C3919AF9856B19BB9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/qXevcjBPQ4-_4JpttNSQXA/zh-cn_image_0000002661423817.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEEEE6634061E850C23AB77DBD838F5413D7B5A290B03291BC9CBB02635011EE "点击放大")
 
 问题二：错误码1007900056要怎么排查？
 

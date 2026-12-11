@@ -31,7 +31,7 @@ this.avPlayer.setVolume(this.playerModel.volume);
 
 应用在播放过程中，若播放的媒体数据涉及音频，存在会被其他应用打断后，该应用内与播控中心的播放状态显示异常的现象，以下图为例，播放视频时被语音助手小艺打断后，需连续点击2次后才继续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TRHAEO1tQC2Ll8Row-GNxA/zh-cn_image_0000002793692187.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=741DA49599F06FDDE270F93468EE6B00ED518194954757B17C79B53C0B7E7883 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TRHAEO1tQC2Ll8Row-GNxA/zh-cn_image_0000002793692187.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3045AE77B56FA848F3B483B13C34C3F0EB8F8762A7F21E411B5DE79DFB02474 "点击放大")
 
 ### 定位过程
 

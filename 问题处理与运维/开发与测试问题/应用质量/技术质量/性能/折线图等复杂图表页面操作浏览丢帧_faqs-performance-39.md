@@ -39,17 +39,17 @@
 
 ## 问题定位
 
-1. 通过ArkUI Inspector获取图表页面布局信息，可以看到是一个FlutterPage。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zSwYtnaJQUaeqLQLRNGF8w/zh-cn_image_0000002628395270.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=390ED888449DE54CFC6B63240B94984D8E3DD07652F30C779E479340FF00C808 "点击放大")
+1. 通过ArkUI Inspector获取图表页面布局信息，可以看到是一个FlutterPage。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zSwYtnaJQUaeqLQLRNGF8w/zh-cn_image_0000002628395270.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DA76A69A9C04844EC2B09306A5927C9EF01997824DC912FD9CE066C93BB1333 "点击放大")
 
-2. 使用DevEco Profiler中的Frame模板抓取连续拖动准星显示坐标详情这一过程的Trace。在render_service主泳道找到H:PreferredFrameRate子泳道，光标悬停在绿色区域可以看到当前屏幕刷新率为120Hz，根据背景知识中的换算结果可以得出单帧绘制时间超过8.3ms时就会出现掉帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PXAMEoLJQSGBvn_NdEzfxw/zh-cn_image_0000002658794545.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C436F5690AFE971AD0DBB12E9C087153D3E145461AEDE3E4F47D771706B904D "点击放大")
+2. 使用DevEco Profiler中的Frame模板抓取连续拖动准星显示坐标详情这一过程的Trace。在render_service主泳道找到H:PreferredFrameRate子泳道，光标悬停在绿色区域可以看到当前屏幕刷新率为120Hz，根据背景知识中的换算结果可以得出单帧绘制时间超过8.3ms时就会出现掉帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PXAMEoLJQSGBvn_NdEzfxw/zh-cn_image_0000002658794545.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=506733476289796CCCD3BFEEB778685AD5391DDA854479055C9FF7AE696F73DF "点击放大")
 
-3. 由于是Flutter页面，在应用包名主泳道中找到1.ui和1.raster线程，根据ui线程中H:flutter::Animator::BeginFrame frame_number:5931Trace点的frame_number，在raster线程中找到对应的H:flutter::Rasterizer::DoDraw frame_number:5931，可以看到从接收处理Vsync信号（flutter::VsyncProcessCallback）到提交GPU绘制（flutter::SurfaceFrame::Submit），单帧处理耗时26.7ms，远超当前屏幕刷新率下单帧绘制时间上限8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/XlGN0er6SZ2wHCZq0LurmQ/zh-cn_image_0000002628555184.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5466F3AC8C530F879697FA390D88201E215C935483FC2C549A0E8927CCCEB8 "点击放大")
+3. 由于是Flutter页面，在应用包名主泳道中找到1.ui和1.raster线程，根据ui线程中H:flutter::Animator::BeginFrame frame_number:5931Trace点的frame_number，在raster线程中找到对应的H:flutter::Rasterizer::DoDraw frame_number:5931，可以看到从接收处理Vsync信号（flutter::VsyncProcessCallback）到提交GPU绘制（flutter::SurfaceFrame::Submit），单帧处理耗时26.7ms，远超当前屏幕刷新率下单帧绘制时间上限8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/XlGN0er6SZ2wHCZq0LurmQ/zh-cn_image_0000002628555184.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCDEDE908FED5A50277743B0962C87B1DBEF529CC92F4DED435E03A529F5228 "点击放大")
 
-4. 对于单帧的ui线程耗时情况，可以看到flutter::PlatformConfiguration::draw_frame_Trace点耗时15.3ms占比99%，这部分是在进行flutter的"drawFrame"的任务，是应用侧业务内容。因此是页面结构、业务逻辑复杂导致单帧绘制耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Bdkwuu2HSAupOF2FFW2AdA/zh-cn_image_0000002658914507.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE0AD0EACE85E8422042C3EA69108EE73E7D62FBE64F3D0E1926DEAE725C089D "点击放大")
+4. 对于单帧的ui线程耗时情况，可以看到flutter::PlatformConfiguration::draw_frame_Trace点耗时15.3ms占比99%，这部分是在进行flutter的"drawFrame"的任务，是应用侧业务内容。因此是页面结构、业务逻辑复杂导致单帧绘制耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Bdkwuu2HSAupOF2FFW2AdA/zh-cn_image_0000002658914507.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=81291BFF58820480EE6F958606CFE66D18F6D696C59E83421ED346865D0FC423 "点击放大")
 
    对于单帧的raster线程耗时情况，可以看到flutter::LayerTree::PaintTrace点耗时8.5ms占比75%，这部分是在遍历所有子图层，执行图层的绘制操作。结合实际页面，折线图大量数据展示的组件多层嵌套且跟随坐标变化而更新，因此Paint过程耗时也是由于页面结构、业务逻辑复杂导致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-udtQ1pTShiUuNg27e-jKw/zh-cn_image_0000002628395276.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0934B18854BAD265DE9DBF8202FD99A7C7E6654D576C9ECB6465FE737F13886F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-udtQ1pTShiUuNg27e-jKw/zh-cn_image_0000002628395276.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C146F86A9A088D8A7422881369BE5DBEF0F1F7D5C6FBE1F4E7D2315EDB1EF5A "点击放大")
 
 ## 分析结论
 

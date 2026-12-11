@@ -4,7 +4,7 @@
 
 手机升级系统后，原先安装在手机上的应用白屏/卡在启动页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u7DjzZjWQ0etO3v3ffjqFQ/zh-cn_image_0000002658928627.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D65B2A95AE2A86D28AC5746398B871877D7078F69985D0B1B883E7E45257FD "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jlZMrx4OSL6d90lt234Jag/zh-cn_image_0000002628409406.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B3B164F0D5952E19428EEC7C494CAB5D6D4978ABA9137EF4BA56A578170B97 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/u7DjzZjWQ0etO3v3ffjqFQ/zh-cn_image_0000002658928627.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E5881026B95649751FBBECFD2BF411004D7EEF4ABC9D75BEBB30975606DF56 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jlZMrx4OSL6d90lt234Jag/zh-cn_image_0000002628409406.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E457188F9767EF4930F7606EB62163E5F2E8B3EEDD4C001DF46D58BC8E6417 "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
   定位问题时抓取日志，开启[开发者选项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-developer-mode)后，应用正常打开，问题修复。原因是Debug证书编译打包的应用，仅适用于调试应用，需要真机开启开发者选项。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/H26__pZ_TIWrLGTHSSpN0A/zh-cn_image_0000002658808675.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=15622E4F8AC0319675E11511F1E30F5C61D255D18545AA5CACEDB1616B51ED3A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/H26__pZ_TIWrLGTHSSpN0A/zh-cn_image_0000002658808675.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC38FB556B5A6D5B3A9CBF03F9D1975191C69ECB8BDCA95545F5BB3B391A3C17 "点击放大")
 * **方案二** ：邀请测试。
 
   问题定位期间，推荐开发者使用[邀请测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-invite-test-0000002270829393)来测试应用效果，邀请测试需要上传Release模式编译的APP包。

@@ -2,13 +2,13 @@
 
 **Q：编译构建时，出现报错"JS heap out of memory"。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/yaASzJtNTey87vhWyStRPA/zh-cn_image_0000002773076174.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E5C0C3B2B581CBDEF6D61B28E5AAB386C8E280C92FB621D7CF094C88E99532 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/yaASzJtNTey87vhWyStRPA/zh-cn_image_0000002773076174.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2810D0E3EF25B80C574639FE20CCD42DC18D0620EAA004D71BE6D38E913025E "点击放大")
 
 **A**：出现该报错的原因是hvigor运行时内存不足。在使用Deveco Studio 5.0.0 Release及以上版本是时，可通过以下方式修改hvigor运行时内存的最大值。
 
 勾选 Enable the Daemon for tasks：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/g1kj2heiQ_u3f9KeqBIMuQ/zh-cn_image_0000002802275937.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=547CD218822BDE3425DD7F21B3DBE531001B9519CAC5A86E3525D0C19913B28B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/g1kj2heiQ_u3f9KeqBIMuQ/zh-cn_image_0000002802275937.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=4465CB9593C1F98725B3238155B09A03E1716EFEF9D01D7D8D07145071C06FFB "点击放大")
 
 在hvigor-config.json5中修改maxOldSpaceSize字段，根据工程大小适当增大，例如设置为 8192。
 

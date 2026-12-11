@@ -40,7 +40,7 @@
    });
    ```
 
-2. 应用中搜索AudioConcurrencyMode并发模式，查看应用有无使用音频会话，自定义音频中断策略。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/yHX9SsrpQ7C-eA2B77-DNQ/zh-cn_image_0000002658911833.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D43386E5D2EC9540CEA8784AE0A62FFC1DBDEBE9E5DCE3E1D78762C66FC3BC8)
+2. 应用中搜索AudioConcurrencyMode并发模式，查看应用有无使用音频会话，自定义音频中断策略。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/yHX9SsrpQ7C-eA2B77-DNQ/zh-cn_image_0000002658911833.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFAAD7C67FB333C96F33C6543C7A7CF9C7360E26F8679BCF5C33D4DEEABF6A47)
 
 ## 分析结论
 

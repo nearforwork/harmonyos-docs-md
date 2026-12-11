@@ -128,7 +128,7 @@ Tid:42378, Name:m.example.application
        libnet.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=9d075a569e007bc6e4ea25f2f96be548724b4aef, with debug_info, not stripped
        ```
 
-     * 在windows中可使用llvm-objdump --headers libnet.so（llvm-objdump工具在DevEco Studio安装的时候会自带），查看是否有debug字段，有则说明带上了符号表，没有则说明无符号表： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Guy2wOPfSLOPy_DR1W1edw/zh-cn_image_0000002628554888.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E998874E6D8351CDC90D912379FDD85E3271C98108127C5C8CBC3D4ED17F0CAC "点击放大")
+     * 在windows中可使用llvm-objdump --headers libnet.so（llvm-objdump工具在DevEco Studio安装的时候会自带），查看是否有debug字段，有则说明带上了符号表，没有则说明无符号表： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Guy2wOPfSLOPy_DR1W1edw/zh-cn_image_0000002628554888.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0812A571AE062DF371273A105AF5E34DC56A63E6FAD54E1F1C89DCA91844920C "点击放大")
 
 
    * 使用编译出来的带符号表的libnet.so使用llvm-addr2line进行崩溃行号定位：

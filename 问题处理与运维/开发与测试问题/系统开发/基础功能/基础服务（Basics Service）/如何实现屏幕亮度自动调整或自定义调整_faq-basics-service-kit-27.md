@@ -136,7 +136,7 @@
     }
     ```
 
-  * 效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FzEO_UZbQqGqpiqm7NbRKQ/zh-cn_image_0000002717627987.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBB03775E39C2867AB75F123168FADFD0E8F1C18EF30949DD0E46AF86C46516 "点击放大")
+  * 效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FzEO_UZbQqGqpiqm7NbRKQ/zh-cn_image_0000002717627987.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5EE14FAC1D1E7F655B06ABAEC61B43691CDE5CDBF03B97A9B0DB0A1A0A6094 "点击放大")
 
 * 场景二：小说软件自定义调整阅读界面的亮度，并且在退出阅读界面后恢复系统设置的亮度。 具体实现为滑动条控制屏幕亮度，并获取当前屏幕亮度。
 
@@ -184,7 +184,7 @@
     }
     ```
 
-  * 效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2YMOQmSITKaR82yhTapTIg/zh-cn_image_0000002717788201.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FCF0A0FF5563F65084607278C4057FD770BC3CED7386ED638874F3AFAF605D "点击放大")
+  * 效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/2YMOQmSITKaR82yhTapTIg/zh-cn_image_0000002717788201.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14AC7587401FAEA97A689FE9596172D4FB4D60C2E6677BD2559D653A83FA773 "点击放大")
 
 ## 常见FAQ
 

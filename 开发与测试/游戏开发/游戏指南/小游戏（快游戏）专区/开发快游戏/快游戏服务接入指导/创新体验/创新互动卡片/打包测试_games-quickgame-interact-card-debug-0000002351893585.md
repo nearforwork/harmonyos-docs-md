@@ -11,41 +11,41 @@
 快游戏开发者工具支持运行创新互动卡片，具体步骤如下：
 
 1. 请使用登录手机设备相同的华为账号登录快游戏开发者工具。
-2. 在工具界面左侧点击"打开项目"，选择工程项目后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/maEnaX4LS12I1P3iPidwDg/zh-cn_image_0000002399696033.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4987B77E1F30F285E90F3876398CD665152B0121F5C39DF79545A93C5EDAA6)
+2. 在工具界面左侧点击"打开项目"，选择工程项目后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/maEnaX4LS12I1P3iPidwDg/zh-cn_image_0000002399696033.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAEC9FA0279AF3261758B7CBC978AC7E57AA9C182B700D46EFF9CBD4217F318)
 
-3. 快游戏开发者工具连接手机后，点击"开始运行"，工具将编译快游戏，并向手机推送快游戏rpk包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/wU3hxu8WS2ey6Te1Vqq5Pw/zh-cn_image_0000002366336098.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67CB127A5B4DC32F3465A49E05F723190CA9B545786DD1F36F4EDA1DAC57BB4)
+3. 快游戏开发者工具连接手机后，点击"开始运行"，工具将编译快游戏，并向手机推送快游戏rpk包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/wU3hxu8WS2ey6Te1Vqq5Pw/zh-cn_image_0000002366336098.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA598D9899757CE8F967BD960FF268C8E11D83D0C8B11AF940573A3557CA40E0)
 
 4. 完成推送后，手机弹出文件管理界面，选择rpk包后点击"完成"。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hT1UDl8PRMO_dDRdLxoNuw/zh-cn_image_0000002399815913.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F5D3FBAF57BE1A54DE5467E3534F02675949CD613AA1604B81FDB437039533 "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hT1UDl8PRMO_dDRdLxoNuw/zh-cn_image_0000002399815913.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B72FB068F4F4A5FF808AB5D5993C6FC6C740617F41B38602DE78FE8F89BBBEA "点击放大")|  |  |  |
 
 5. 在手机桌面长按HarmonyOS 5.0及以上游戏的图标，在弹出的提示框中选择"卡片"。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_zYATqsVQ9GDvsqxisWhJg/zh-cn_image_0000002366176234.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C462BFDC858FAC66223DE38239DFB9BBB963CCBC4F945D7FD94CF55ABB2826AA "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/_zYATqsVQ9GDvsqxisWhJg/zh-cn_image_0000002366176234.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D98192D9B890F5A6531A1D38870D696E9C33C13B89E1BABC8123D56567CFA8 "点击放大")|  |  |  |
 
 6. 在弹出的窗口中点击"添加至桌面"，创新互动卡片添加至桌面。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/zmnewyaOTpKjB2z58EXsBg/zh-cn_image_0000002399696037.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C7F0064E1655C368FED0A3801BD9B42CC412464C286BC53C2978ADCE457DD1D "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/zmnewyaOTpKjB2z58EXsBg/zh-cn_image_0000002399696037.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EF4D076EB884DC41377850679271AB2B9FF6D675DF57A4415831EE89F11D706 "点击放大")|  |  |  |
 
 7. 在桌面上点击互动卡片。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/a1-06vjXSLuObnwblTXjLg/zh-cn_image_0000002366336102.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D09C928A2B7F15093BE1FD2DB573BABBE6521D24EF8F5C9D27631B8D28210459 "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/a1-06vjXSLuObnwblTXjLg/zh-cn_image_0000002366336102.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F8C7288421073094131FE1139D4F70D3127855FBBD15A4C281DAEE523B8322 "点击放大")|  |  |  |
 
 8. 首次打开创新互动卡片将弹出隐私协议授权窗口，点击"同意"。 说明
    >
    > 若当前华为账号同意过该隐私协议，后续使用该华为账号登录的游戏将不会再弹出隐私协议窗口。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/7LBIKjLWQLqk6mh-zn14wQ/zh-cn_image_0000002399815917.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAD84357DC2265FDBAD7F629240AF02187B044E1A285F5A7D5CCBC7B5C389A1 "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/7LBIKjLWQLqk6mh-zn14wQ/zh-cn_image_0000002399815917.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D989E14DF31D6E7084FBC33E36CA4323E2755E3DC7467C00D691C5F8A750296 "点击放大")|  |  |  |
 
 9. 在卡片上完成游戏内容的交互。若玩家关闭卡片后再想重新打开卡片，需从快游戏开发者工具中重新推送rpk包至手机端。
 
    |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/a8p_QHVARtOTStHURlG-pw/zh-cn_image_0000002366176238.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=49A589A8D8477D0D755795CACADC3BF4EA5229D82B1C6E7DF25DA1BDD5FBF457 "点击放大")|  |  |  |
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/a8p_QHVARtOTStHURlG-pw/zh-cn_image_0000002366176238.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17BD61D1DB0F75313F1BBD25E98AA1310040975DD0C6341436CC5D88791023B "点击放大")|  |  |  |
 
 10. 确保运行效果符合预期后，在顶部菜单栏点击"构建 > 打包正式包"生成用于上架华为应用市场的RPK包，具作打包步骤请参见[打包正式版本](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-tool-build-formal-0000002317894976)。
 

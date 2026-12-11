@@ -4,7 +4,7 @@
 
 应用侧保存分辨率40320x25200大图到系统相册无法正常加载，且无法正常使用图片解码，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iDOAhEZ3S9qtB_fxiPk-Yg/zh-cn_image_0000002789316857.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C909A46EC3F59DF160406627007317E1216C4900A56AE1112C2D8B48943719EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iDOAhEZ3S9qtB_fxiPk-Yg/zh-cn_image_0000002789316857.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD608706CE3602FA74E12B6E1728D533272AB3DC0E5412324A2550453A7C39E9 "点击放大")
 
 ## 定位过程
 
@@ -45,11 +45,11 @@ async createPixel() {
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/yFXl5XlVT3iZiFMyizkPcQ/zh-cn_image_0000002759918096.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39946FA18421F20DE75A4F9C9817A4F4A9B7A6B09DAFA4C6B42FDAC052876AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/yFXl5XlVT3iZiFMyizkPcQ/zh-cn_image_0000002759918096.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC75F2C453B1ECD02CC9D60B0800D1768C989E10A49DE2160EF9A2B813A070E0 "点击放大")
 
 可以看到使用超大图解码后，Heap存在明显上涨且长时间无回落。查询日志相关信息，通过日志发现尽管图片解码实例创建成功，但后续创建PixelMap以后的程序并未顺利执行，日志打印如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7OPdo9UBTLebH7qsNjsUqA/zh-cn_image_0000002759918110.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5220812314BA522E37215C4E7E322272707E8DFBF6E419E38E3C0C4BAD8519 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7OPdo9UBTLebH7qsNjsUqA/zh-cn_image_0000002759918110.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B366F4D7D6A94243339B78EDBF8AD31ACE7D4F9E3E54ECC17005BFD676FB8AD9 "点击放大")
 
 ## 分析结论
 
@@ -59,7 +59,7 @@ async createPixel() {
 
 HarmonyOS的图片解码对图片分辨率及文件占用的空间有限制，单张图片的文件占用空间大小不能超过2G，单个应用运行内存占用达到4G会触发整机性能问题。建议在图片解码前将图片压缩到指定大小，既可展示图片，又可以保证系统的稳定运行。正常日志打印效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/f_Lgm9EARl6lna0WDSE8dA/zh-cn_image_0000002789316945.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0912EAD84D205A1CE4D94B03D36F192CBAC6932FAA271AD534C44863B5A15E37 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/f_Lgm9EARl6lna0WDSE8dA/zh-cn_image_0000002789316945.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=798279F083A7441C4BB2759EB4D4E9FE1B30B520D8F6F5A060332DE842E242DB "点击放大")
 
 针对大图加载、图片编辑及长图预览场景，参考[图片区域解码与下采样指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-region-and-downsampling)和[图片解码内存优化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-allocator-type)。
 

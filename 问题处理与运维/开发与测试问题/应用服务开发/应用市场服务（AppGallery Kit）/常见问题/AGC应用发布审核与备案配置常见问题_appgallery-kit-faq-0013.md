@@ -4,9 +4,9 @@
 
 **A** ：应用上架时，需根据软件包中声明的设备（即module.json5配置文件中"[deviceTypes](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#devicetypes标签)"标签的枚举值）勾选对应的支持设备，确保软件包中声明的设备范围大于等于HarmonyOS 开发者中心上勾选的支持设备范围。提交审核时会进行校验，如果HarmonyOS 开发者中心上勾选的支持设备范围大于软件包内声明时，会提示上传的软件包与声明支持设备不一致，将无法提交审核。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Satm5I62T76iBgYtoeW-jA/zh-cn_image_0000002774048294.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04D199A376444302F2DAFE0F9D94CF66D9474BD29B296319BBC7ECC6A8E7DB9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Satm5I62T76iBgYtoeW-jA/zh-cn_image_0000002774048294.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E4EE485989F3C952E1A5FBA53310AE462A7726337777E6C64068C044B44E5F "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wxlqq-L3Rl-SrINv6A5SRg/zh-cn_image_0000002803088111.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A71A0B65F78DC8BEE4B2A703667968964DC83C59D082B7FF08849187E5D9289 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wxlqq-L3Rl-SrINv6A5SRg/zh-cn_image_0000002803088111.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A9C5CAEFA3A86B3A91E36A467A6FD56C7294A38697B3C2C4BFBF609057575A "点击放大")
 
 **Q：HarmonyOS 开发者中心应用信息中的支持设备勾选分发的规则有哪些需要注意？**
 

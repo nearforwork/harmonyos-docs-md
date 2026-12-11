@@ -14,15 +14,15 @@
 
 1. 通过UIViewer工具获取到发生问题页面的组件结构是Scroll组件中嵌套Web页面，并且Web组件同一层级还有两个Column容器。此时应用可滑动区域是由**三个容器组成** 的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Jo3GZwR1QPW8BSZI62HZyQ/zh-cn_image_0000002658794529.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C46520A7356FA28001F80E8199C43A32EBE49389489550427664383238EC15 "点击放大")
-2. 使用DevTools工具抓取加载的Web页面，可以看到页面右侧有滚动条，且支持上下滑动。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SlcHpU9XRISFCCDqgfGnBw/zh-cn_image_0000002628555164.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC847F4177BA2B7510BF90A6D1216656DEA0BBD814ABD58DF523259D59922188)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Jo3GZwR1QPW8BSZI62HZyQ/zh-cn_image_0000002658794529.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B43CF1F18A2DEE368B4195F4B4D00AB277B003CC63861C31585C31280147A15 "点击放大")
+2. 使用DevTools工具抓取加载的Web页面，可以看到页面右侧有滚动条，且支持上下滑动。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SlcHpU9XRISFCCDqgfGnBw/zh-cn_image_0000002628555164.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=715BD1CCA161DEFB7BA810B01B93D723384CEDD8D9CFED10A108B8E5DC4088F0)
 
 3. 通过滚轮将Web页面滑动至顶部，此时再次在手机上尝试滑动，发现无卡顿现象，使用UIViewer根据抓取此时的组件结构。此时应用可滑动区域是由Web组件**单独** 构成的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/TJmJeNISQuW7ljJzbVfr4w/zh-cn_image_0000002658914487.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23C5DC3905291A41241241E7CBEA39F9F1F49A6AAD76CC4E960D8B26582CA3D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/TJmJeNISQuW7ljJzbVfr4w/zh-cn_image_0000002658914487.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CCEF62A32BDCD67929F6DFB0554A7B5CE83BD5BE9FECA9082D67D6B32CBA02 "点击放大")
 4. 使用DevEco Profiler Frame模板抓取滑动过程的Trace信息，搜索关键字**User events** 、**H:WEB_LIST_FLING** 、**H:TRAILING_ANIMATION** 。结合应用包名泳道中与浏览器内核相关的线程情况，可以看到前六次滑动手势操作的均为Scroll组件，后两次滑动手势才真正滑动了Web页面，此时浏览器内核相关线程才开始处理渲染Web页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ec2xvzL0RGmrlIRdATMC7w/zh-cn_image_0000002628395256.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BAE2FB34C5317254CB7C300EBD0C59C3030BC32BA12F7AB345FB773C3AA4978 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ec2xvzL0RGmrlIRdATMC7w/zh-cn_image_0000002628395256.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AF77E73A4F98536F5E3CC8465A611FD8B4CCC70289BD370B1883895C21B75C "点击放大")
 
    在代码中搜索关键字**NestedScrollMode**，发现设置滚动方式为PARENT_FIRST，父组件优先滚动到边缘后自身滚动。以下是相关代码：
 

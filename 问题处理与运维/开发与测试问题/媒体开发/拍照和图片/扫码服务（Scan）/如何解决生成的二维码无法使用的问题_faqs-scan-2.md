@@ -29,7 +29,7 @@
 
 按照以上代码生成后的二维码如下图，需要通过二维码读取字符串的**二进制字节**信息，扫码后得到的是字符串信息。最终导致扫码设备无法识别，说明二维码生成失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-8Q6R_d9QN-L37ob1pxcsg/zh-cn_image_0000002628392618.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=454C87BAAAC881C4C69BCEA7640FCB8A648BBBBB7838FAFBB7F00B0DF34CC20D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-8Q6R_d9QN-L37ob1pxcsg/zh-cn_image_0000002628392618.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E645ACC060474028183C688F771EE95DDA3374E645BE31C50CB63D50296BAA80 "点击放大")
 
 ## 背景知识
 

@@ -4,7 +4,7 @@
 
 使用RCP接口下载文件，onDownloadProgress会重复回调同一个进度，导致业务逻辑重复执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/9K-QbyeHSp2avwPUut7iZA/zh-cn_image_0000002628612488.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=783051E2B7202B365BC2539394FF48D40334EC05F6EA6AF9970DBE18ACB40B96 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/9K-QbyeHSp2avwPUut7iZA/zh-cn_image_0000002628612488.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3923E7448543C239B85A009227EDCC70837A27C4CA57DD4F05FC455ACD9DF68 "点击放大")
 
 ## 背景知识
 

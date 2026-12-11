@@ -4,7 +4,7 @@
 
 运行DevEco Studio的build编译构建功能后，产物中不会生成get/set方法的代码逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zdgMZ9qoTd2waL4jMRkrQg/zh-cn_image_0000002654837825.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=803E9D93154EA4EC3BEE6DBA5D2BED8321974442D136EA102D09CBABD268B5BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zdgMZ9qoTd2waL4jMRkrQg/zh-cn_image_0000002654837825.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=28742FF2C868ECDE2C2792BDEE203DE93F278DE7D1CCE9B7F44F9040C205CFF4)
 
 错误示例如下：
 

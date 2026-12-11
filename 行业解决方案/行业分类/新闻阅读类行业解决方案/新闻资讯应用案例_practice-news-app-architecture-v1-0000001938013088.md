@@ -2,7 +2,7 @@
 
 ## 简介
 
-本文档为新闻阅读类HarmonyOS应用的架构设计实践，提供常见的新闻资讯展示、新闻视频播放、用户评论互动等功能，帮助开发者快速构建一款新闻阅读类应用。
+本文档为新闻阅读类HarmonyOS应用的架构设计实践，提供新闻阅读类应用常见的新闻资讯展示、新闻视频播放、用户评论互动等功能，帮助开发者快速构建一款新闻阅读类应用。
 
 * Stage开发模型+声明式UI开发范式。
 * 按照应用设备形态，规划一个手机设备Entry类型HAP包。
@@ -15,13 +15,13 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下方是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/9tJSVCsfRvOtNdFLVTdByA/zh-cn_image_0000002661389911.gif?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE47D2944A519AF38E0323A348484A56230C8316157EDA1913FCA0956BD5BD0 "点击放大")|
+|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下面是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SxK1_qVfSR2GURgEkaQoVA/zh-cn_image_0000002832333961.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C885D952A2326708A8FCD88409A9F2E504EE883142CB9E5BD10A3D078EDD35BC "单击放大")|
 
 ## 应用架构设计
 
 ### 模块划分
 
-根据行业应用的功能，按照高内聚，低耦合的原则，常见新闻日报类应用功能以及职责划分模块如下，开发者在实际设计过程中，可以根据模块的复杂程度实际情况再进一步细分：
+根据行业应用的功能，按照高内聚、低耦合的原则，常见新闻日报类应用功能以及职责划分模块如下，开发者在实际设计过程中，可以根据模块的复杂程度实际情况再进一步细分：
 
 |模块名称|功能点|
 |:---|:---------------------|
@@ -37,24 +37,25 @@
 
 产品定制层：本实践只涉及手机端，设计为一个HAP，包含页面框架、导航、手机独有资源等。
 
-基础特性层："新闻"、"视频"、"直播"、"我的" 等功能模块设计为HAR包，被上层引用。
+基础特性层："新闻"、"视频"、"直播"、"我的"等功能模块设计为HAR包，被上层引用。
 
 公共能力层：本实践将"账号"、"网络交互"、"DFX"等基础公共模块打包为HAR包被上层业务组件引用。
 
 **图1**软件视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/R-1FBAxiS-a3Gv7s3EiQ8g/zh-cn_image_0000002631150716.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1468742DDF41FFA9F142E1F593A3CC8745E11FD284E2C011EBD494E3B8F927 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-Dn3lu_-Sa-R08fj9-CkFw/zh-cn_image_0000002832336433.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE38BE57E0391E84DC6B3CEA9445C97E0C610ABF623F2CE26174F7CB4C0F241 "单击放大")
 
-## 逻辑视图设计
+### 逻辑视图设计
 
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
 
-**图2**逻辑视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/B_mQNR8IQayI3jOfQZ1UPA/zh-cn_image_0000002631150712.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CB2BA1CFF4235DCA88D5B8A4047A0152BA02C88F7EFE97BB43CBED9E7D3628 "点击放大")
+**图2**逻辑视图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSX00Ac7RA-e0qERweuW1Q/zh-cn_image_0000002832256741.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5250F8A8895B929035D405F32334074357672070D0A39445F6AEC6B718EA31 "单击放大")
 
 ## 公共关键技术方案
 
-介绍行业应用通用的公共关键技术，详见[公共关键技术方案](https://developer.huawei.com/consumer/cn/doc/architecture-guides/practice-common-app-architecture-v1_1-0000002317481234)。
+介绍行业应用通用的公共关键技术，详见[公共关键技术方案](https://developer.huawei.com/consumer/cn/doc/architecture-guides/practice-common-app-architecture-v1-0000001944207793)。
 
 ## 行业关键技术方案
 
@@ -64,8 +65,9 @@
 
 通过组件pullToRefresh实现下拉刷新页面，上拉加载更多数据效果。效果如图所示：
 
-**图3**上拉加载下拉刷新效果示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/PJ1_xAEaTL2lEMBN3yuh4w/zh-cn_image_0000002661389907.gif?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F5E3DFB41098895716C10BD5895D09A81A5B1B6DEFD9A19398EB897FA988B7 "点击放大")
+**图3**上拉加载下拉刷新效果示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/iNFnyNn3SVCunwbL7gYc6Q/zh-cn_image_0000002832259253.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C80631608D28745E712DF93A3E471D5DFDC18BAA9712D2E01D3EC177175D7F0 "单击放大")
 
 **方案设计**
 
@@ -82,8 +84,9 @@
 
 通过懒加载实现首页feed流快速渲染与流畅滑动。效果如图所示：
 
-**图4**首页feed流效果示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/WHnbkz-gQJqzn3igxTX-yg/zh-cn_image_0000002661509849.gif?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32D59FD8E0C53876322535AC6CA7799A60B199C9E0CF9185CD6AF86CAD8919E "点击放大")
+**图4**首页feed流效果示意
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4o9hmuOSa-0JFvfR7TaMQ/zh-cn_image_0000002804101814.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A4D09C236AC9240689E1B0F77F73A3C1EFB20DE1351A6030E674434678850D "单击放大")
 
 **方案设计**
 
@@ -97,7 +100,7 @@
 
 > 说明
 >
-> 结合HarmonyOS，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
+> 结合HarmonyOS生态，针对行业的创新场景设计，开发者可以参考行业创新设计方案，实现创新场景代码。
 
 ### 新闻资讯语音播报
 
@@ -109,8 +112,9 @@
 
 通过集成小艺智慧语音Speech Kit，在用户不方便或者无法查看屏幕文字的时候，为用户朗读新闻，提供资讯。
 
-**图5**新闻资讯语音播报示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dPpK5g26Q5-UetOKcWTHoA/zh-cn_image_0000002631150714.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3D9277B11A0CD7C0334307DFD2C67B95012508C6679B9EBB4F12AA240CD68A "点击放大")
+**图5**新闻资讯语音播报示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PgZvnMZOT96a4B7k-EU2sQ/zh-cn_image_0000002803943628.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E57F1CC38DE6080F89B6B231C65B514E8FE4DAFAA057F74A785ACE1D51F34D0 "单击放大")
 
 **代码参考**
 
@@ -124,16 +128,17 @@
 >
 > **框架代码中登录验证，只是UI能力，手机号输入满11位，任意密码可登录，开发者自行补齐相关鉴权认证**。
 
-## 代码运行环境
+### 代码运行环境
 
 环境准备
 
-* 本示例基于DevEco Studio 6.1.1 Release版本进行编译运行。
-* 本示例基于API Version 24 Release版本进行开发与验证。
+* 本示例基于DevEco Studio 7.0.0 Release版本进行编译运行。
+* 本示例基于API Version 26 Release版本进行开发与验证。
+* 本示例基于HarmonyOS 7.0.0 Release版本进行开发。
 
 环境搭建
 
-* 安装DevEco Studio，详情请参考[工具概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-tools-overview)。
+* 安装DevEco Studio，详情请参考[使用指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-tools-overview)。
 
 ### 代码结构解读
 
@@ -144,114 +149,111 @@
 整个框架代码结构分为多HAR，所有的HAR在同一个IDE工程中维护开发。
 
 ```ts
-├── common/src/main/ets/
-│   ├── components                                 // 基础组件
-│   │   ├── CommonWeb.ets                          // 通用web
-│   │   └── LocalList.ets                          // 本地生活列表组件
-│   ├── constants                                  // 通用常量
-│   │   ├── BreakpointConstants.ets                // 断点
-│   │   ├── CommonConstants.ets                    // 通用样式
-│   │   └── StyleConstants.ets                     // 通用样式
-│   ├── preferences                                // 首选项
-│   │   └── Preferences.ets                        // 首选项
-│   ├── utils                                      // 通用工具类
-│   │   ├── BreakpointSystem.ets                   //断点系统管理
-│   │   ├── BreakpointType.ets                     // 断点类型
-│   │   ├── CommonDataSource.ets                   // 通用数据管理
-│   │   ├── HttpUtil.ets                           // http请求
-│   │   └── Logger.ets                             // 日志
-│   └── viewmodel                                  // 数据模型
-│       ├── LocalDataModel.ets                     // 本地生活model
-│       ├── NewsData.ets                           // 新闻model
-│       ├── NewsDataSource.ets                     // 新闻数据model
-│       ├── VideoModel.ets                         // 视频model
-│       └── ViewData.ets                           // 视频model
-├── feature:
-│   ├── live/src/main/ets/
-│   │   └── components                     
-│   │       └── Live.ets                           // 直播页
-│   ├── news/src/main/ets/
-│   │   ├── components               
-│   │   │   ├── AllClass.ets                       // 所有分类
-│   │   │   ├── Comment.ets                        //新闻评论
-│   │   │   ├── PullToRefreshNews.ets              // 上拉加载下拉刷新
-│   │   │   └── NewsContent.ets                    // 新闻详情
-│   │   └── viewmodel 
-│   │       └── NewsModel.ets                      // 新闻model  
-│   ├── personal/src/main/ets/
-│   │   ├── components  
-│   │   │   ├── MyComment.ets                      // 我的评论
-│   │   │   └── Personal.ets                       // 个人中心
-│   │   └── viewmodel                     
-│   │       └── QuitLoginDialog.ets                // 退出登录弹窗
-│   └── video/src/main/ets/
-│       └── components  
-│           ├── VideoPage.ets                      // 视频页
-│           └── VideoPlayer.ets
-└── product/phone/src/main/ets/
-    ├── constants                     
-    │   ├── CommonConstants.ets                    // 页面常量
-    │   └── PageConstants.ets                      // 页面常量
-    ├── database                     
-    │   ├── tables                                 // 主页model
-    │   │   └── AccountTable.ets                   // 工具类
-    │   └── Rdb.ets                                // rdb数据库
-    ├── entryability
-    │   └── EntryAbility.ets                       // 程序入口
-    ├── entrybackupability
-    │   └── EntryBackupAbility.ets
-    ├── pages
-    │   ├── LoginPage.ets                          // 登录页面
-    │   ├── MainPage.ets                           //首页
-    │   ├── SplashPage.ets                         // 开屏页面
-    │   └── VerifyPage.ets                         // 注册页面
-    └── viewmodel                     
-        ├── AccountInfo.ets                        // 页面常量
-        ├── ConstantsInterface.ets                 // 页面常量
-        └── MainPageData.ets                       // 主页model
+├── AppScope/                              // 应用全局配置与资源
+├── common/                                // 公共HAR模块
+│   ├── Index.ets                          // 模块导出入口
+│   └── src/main/ets/
+│       ├── constants/                     // 常量定义
+│       │   ├── BreakpointConstants.ets    // 断点常量
+│       │   ├── CommonConstants.ets        // 公共常量
+│       │   └── StyleConstants.ets         //样式常量
+│       ├── utils/                         //工具类
+│       │   ├── BreakpointSystem.ets       // 断点监听
+│       │   ├── BreakpointType.ets         //断点类型
+│       │   ├── CommonDataSource.ets       // 列表数据源封装
+│       │   ├── Logger.ets                 // 日志封装
+│       │   └── SystemBarUtils.ets         // 状态栏字色设置
+│       └── viewmodel/                     // 公共数据模型
+│           ├── NewsDataSource.ets         // 新闻列表数据源
+│           ├── VideoModel.ets             // 视频数据模型
+│           └── ViewData.ets               // 视图数据模型
+├── features/                              //业务HAR模块
+│   ├── live/                              // 直播模块
+│   │   ├── Index.ets                      // 模块导出入口
+│   │   └── src/main/ets/components/
+│   │       └── Live.ets                   // 直播页面
+│   ├── news/                              // 新闻模块
+│   │   ├── Index.ets                      // 模块导出入口
+│   │   └── src/main/ets/components/
+│   │       ├── AllClass.ets               // 分类编辑页
+│   │       ├── Comment.ets                // 评论页
+│   │       ├── NewsContent.ets            // 新闻详情页
+│   │       └── PullToRefreshNews.ets      //新闻列表页
+│   ├── personal/                          //个人中心模块
+│   │   ├── Index.ets                      // 模块导出入口
+│   │   └── src/main/ets/
+│   │       ├── components/
+│   │       │   ├── MyComment.ets          // 我的评论页
+│   │       │   └── Personal.ets           // 个人中心页
+│   │       └── viewmodel/
+│   │           └── QuitLoginDialog.ets    // 退出登录弹窗
+│   ├── service/                           //服务模块（未接入构建）
+│   │   ├── Index.ets                      // 模块导出入口
+│   │   └── src/main/ets/components/
+│   │       └── Service.ets                // 服务页面
+│   └── video/                             // 视频模块
+│       ├── Index.ets                      // 模块导出入口
+│       └── src/main/ets/components/
+│           ├── VideoPage.ets              // 视频页
+│           └── VideoPlayer.ets            // 视频播放器
+└── product/phone/src/main/ets/            // 手机入口模块代码区
+    ├── constants/
+    │   ├── CommonConstants.ets            // 公共常量
+    │   └── PageConstants.ets              // 页面常量
+    ├── database/
+    │   ├── tables/
+    │   │   └── AccountTable.ets           // 账号表
+    │   └── Rdb.ets                        // 关系型数据库封装
+    ├── entryability/
+    │   └── EntryAbility.ets               // 应用入口
+    ├── entrybackupability/
+    │   └── EntryBackupAbility.ets         // 备份恢复入口
+    ├── pages/
+    │   ├── LoginPage.ets                  // 登录页
+    │   ├── MainPage.ets                   // 主页面
+    │   ├── SplashPage.ets                 // 启动页
+    │   └── VerifyPage.ets                 // 验证码页
+    └── viewmodel/
+        ├── AccountInfo.ets                // 账号信息
+        ├── ConstantsInterface.ets         // 常量接口
+        └── MainPageData.ets               // 主页数据
 ```
 
 ### 上拉加载下拉刷新实现
 
 ```ts
-// features/news/src/main/ets/components/PullToRefreshNews.ets
 PullToRefresh({
-  data: $newsData,
-  scroller: this.scroller,
-  customList: () => {
-    this.getListView();
-  },
-  onRefresh: () => {
-    return new Promise<string>((resolve, reject) => {
-      setTimeout(() => {
-        this.newsData.clear();
-        let newsModelMockData: ViewData[] = [];
-        if (this.mockFlag) {
-          newsModelMockData = getNews(MOCK_DATA_FILE_TWO_DIR);
-        } else {
-          newsModelMockData = getNews(MOCK_DATA_FILE_ONE_DIR);
-        }
-        this.mockFlag = !this.mockFlag;
-        for (let j = CommonConstants.ZERO; j < NEWS_MOCK_DATA_COUNT; j++) {
-          this.newsData.pushData(newsModelMockData[j]);
-        }
-        resolve(NEWS_RESOLVE_SUCCESS);
-      }, NEWS_REFRESH_TIME);
-    });
-  },
-  onLoadMore: () => {
-    return new Promise<string>((resolve, reject) => {
-      setTimeout(() => {
-        let newsModelMockData: ViewData[] = getNews(MOCK_DATA_FILE_ONE_DIR);
-        for (let j = CommonConstants.ZERO; j < NEWS_MOCK_DATA_COUNT; j++) {
-          this.newsData.pushData(newsModelMockData[j]);
-        }
-        resolve(NEWS_RESOLVE_SUCCESS);
-      }, NEWS_REFRESH_TIME);
-    });
-  },
-  customLoad: null,
-  customRefresh: null,
+data: $newsData,
+scroller: this.scroller,
+customList: () => {
+  this.getListView();
+},
+onRefresh: () => {
+  return new Promise<string>((resolve) => {
+    setTimeout(() => {
+      const mockDataRes: Resource = this.mockFlag ? MOCK_DATA_TWO_RES : MOCK_DATA_ONE_RES;
+      this.replaceNewsData(mockDataRes);
+      this.mockFlag = !this.mockFlag;
+      resolve((this.getUIContext().getHostContext() as Context)
+        .resourceManager.getStringSync(NEWS_RESOLVE_SUCCESS.id));
+    }, NEWS_REFRESH_TIME);
+  });
+},
+onLoadMore: () => {
+  return new Promise<string>((resolve) => {
+    setTimeout(() => {
+      let newsModelMockData: ViewData[] =
+        getNews(this.getUIContext().getHostContext() as Context, MOCK_DATA_ONE_RES);
+      for (let j = CommonConstants.ZERO; j < Math.min(NEWS_MOCK_DATA_COUNT, newsModelMockData.length); j++) {
+        this.newsData.pushData(newsModelMockData[j]);
+      }
+      resolve((this.getUIContext().getHostContext() as Context)
+        .resourceManager.getStringSync(NEWS_RESOLVE_SUCCESS.id));
+    }, NEWS_REFRESH_TIME);
+  });
+},
+customLoad: null,
+customRefresh: null
 })
 ```
 
@@ -260,109 +262,125 @@ PullToRefresh({
 使用LazyForEach对子组件进行渲染：
 
 ```ts
-// features/news/src/main/ets/components/PullToRefreshNews.ets
 List({ space: CommonConstants.LIST_SPACE, scroller: this.scroller }) {
-  this.CustomSwiper()
-  this.FastNews()
-  LazyForEach(this.newsData, (item: ViewData) => {
+  this.CustomSwiper();
+  this.FastNews();
+  LazyForEach(this.newsData, (item: ViewData, index: number) => {
     ListItem() {
-      newsItem({
+      NewsItem({
         newsTitle: item.newsTitle,
         newsContent: item.newsContent,
         newsTime: item.newsTime,
         newsImage: item.newsImage
-      })
-        .onClick(() => {
-          this.pageStack.pushPathByName("NewsContent", null)
-        })
+      }).reuseId(this.getReuseIdByIndex(index))
+        .accessibilityRole(AccessibilityRoleType.BUTTON)
+          .accessibilityText($r('app.string.news'))
+          .onClick(() => {
+          this.pageStack.pushPathByName('NewsContent', null);
+        });
     }
-    .backgroundColor($r('app.color.listViewColor'))
+    .backgroundColor($r('app.color.list_view_color'))
     .margin({
-      bottom: $r('app.string.news_list_margin_bottom'),
       left: new BreakpointType($r('app.float.page_col_padding_sm'), $r('app.float.page_col_padding_md'),
         $r('app.float.page_col_padding_lg')).getValue(this.currentBreakpoint),
       right: new BreakpointType($r('app.float.page_col_padding_sm'), $r('app.float.page_col_padding_md'),
-        $r('app.float.page_col_padding_lg')).getValue(this.currentBreakpoint),
+        $r('app.float.page_col_padding_lg')).getValue(this.currentBreakpoint)
     })
-    .borderRadius($r('app.integer.news_list_border_radius'))
-  }, (item: ViewData, index?: number) => JSON.stringify(item) + index);
+    .borderRadius($r('app.integer.news_list_border_radius'));
+  }, (item: ViewData) => `${item.newsId}_${this.systemLanguage}`);
 }
+.cachedCount(4)
 .onScrollIndex((first: number) => {
   this.firstIndex = first;
 })
+.width($r('app.string.news_list_width'))
+.height('100%')
+.backgroundColor(Color.White)
+.edgeEffect(EdgeEffect.None);
 ```
 
 ### 新闻资讯语音播报实现
 
 ```ts
-// features/news/src/main/ets/components/NewsContent.ets
 private speak() {
+  const requestGeneration: number = ++speechGeneration;
   let extraParam1: Record<string, Object> =
-    { "style": 'interaction-broadcast', "locate": 'CN', "name": 'EngineName' };
+    { 'style': 'interaction-broadcast', 'locate': 'CN', 'name': 'EngineName' };
   let initParamsInfo: textToSpeech.CreateEngineParams = {
-    language: 'zh-CN',
-    person: 0,
-    online: 1,
+    language: getSpeechLanguage(this.systemLanguage),
+    person: getSpeechPerson(this.systemLanguage),
+    online: TTS_ONLINE_ENGINE,
     extraParams: extraParam1
   };
 
-  // 设置创建引擎参数
+  // Set the engine creation parameters
   let speakListener: textToSpeech.SpeakListener = {
-    // 开始播报回调
+    // Callback when broadcast starts
     onStart(requestId: string, response: textToSpeech.StartResponse) {
-      Logger.info(`onStart, requestId: ${requestId} response: ${JSON.stringify(response)}`);
+      // ...
     },
-    // 完成播报回调
+    // Callback when broadcast completes
     onComplete(requestId: string, response: textToSpeech.CompleteResponse) {
-      Logger.info(`onComplete, requestId: ${requestId} response: ${JSON.stringify(response)}`);
+      // ...
     },
-    // 停止播报完成回调，调用stop方法并完成时会触发此回调
+    // Callback when stop completes, triggered after the stop method is called and finished
     onStop(requestId: string, response: textToSpeech.StopResponse) {
-      Logger.info(`onStop, requestId: ${requestId} response: ${JSON.stringify(response)}`);
+      // ...
     },
-    // 返回音频流
+    // Return the audio stream
     onData(requestId: string, audio: ArrayBuffer, response: textToSpeech.SynthesisResponse) {
-      Logger.info(`onData, requestId: ${requestId} sequence: ${JSON.stringify(response)} audio: ${JSON.stringify(audio)}`);
+      // ...
     },
-    // 错误回调，播报过程发生错误时触发此回调
-    // 未创建引擎时调用speak方法时返回错误码1003400007，合成及播报失败
-    // 连续调用两次speak，第二次speak会返回错误码1003400006，服务正忙碌
+    // Report speech synthesis and playback errors
     onError(requestId: string, errorCode: number, errorMessage: string) {
-      Logger.error(`onError, requestId: ${requestId} errorCode: ${errorCode} errorMessage: ${errorMessage}`);
+      // ...
     }
   };
 
-  // 调用createEngine方法
-  textToSpeech.createEngine(initParamsInfo,
-    (err: BusinessError, textToSpeechEngine: textToSpeech.TextToSpeechEngine) => {
-      if (!err) {
-        Logger.info('Succeeded in creating engine.');
-        // 接收创建引擎的实例
-        ttsEngine = textToSpeechEngine;
-        // 设置回调
-        ttsEngine.setListener(speakListener);
-        // 设置播报相关参数
-        let extraParam: Record<string, Object> = {
-          "queueMode": 0,
-          "speed": 1,
-          "volume": 2,
-          "pitch": 1,
-          "languageContext": 'zh-CN',
-          "audioType": "pcm",
-          "soundChannel": 3,
-          "playType": 1
+  // Call the createEngine method
+  createSpeechEngine(initParamsInfo,
+    (errorCode: number, errorMessage: string, engine: textToSpeech.TextToSpeechEngine | null) => {
+      if (requestGeneration !== speechGeneration) {
+        if (engine) {
+          releaseSpeechEngine(engine);
         }
+        return;
+      }
+      if (engine) {
+        // ...
+        // Receive the created engine instance
+        ttsEngine = engine;
+        // Set the listener
+        ttsEngine.setListener(speakListener);
+        // Set broadcast related parameters
+        let extraParam: Record<string, Object> = {
+          'queueMode': TTS_QUEUE_MODE,
+          'speed': TTS_SPEED_DEFAULT,
+          'volume': TTS_VOLUME_DEFAULT,
+          'pitch': TTS_PITCH_DEFAULT,
+          'languageContext': getSpeechLanguage(this.systemLanguage),
+          'audioType': 'pcm',
+          'soundChannel': TTS_SOUND_CHANNEL,
+          'playType': TTS_PLAY_TYPE
+        };
         let speakParams: textToSpeech.SpeakParams = {
-          requestId: '123456789-b', // requestId在同一实例内仅能用一次，请勿重复设置
+          requestId: '123456789-b',
           extraParams: extraParam
         };
-        // 调用speak播报方法
+        // Call the speak method to start broadcast
         ttsEngine.speak(this.webResult, speakParams);
       } else {
-        // 创建引擎失败时返回错误码1003400005，可能原因：引擎不存在、资源不存在、创建引擎超时
-        Logger.error(`Failed to create engine. Code: ${err.code}, message: ${err.message}.`);
+        // Engine creation can fail when resources are unavailable
+        // ...
+        if (isSpeechNetworkError(errorCode, errorMessage)) {
+          this.getUIContext().getPromptAction().showToast({
+            message: $r('app.string.news_tts_network_unavailable')
+          });
+        }
+        this.speechDialogController.close();
       }
     });
+
 };
 ```
 

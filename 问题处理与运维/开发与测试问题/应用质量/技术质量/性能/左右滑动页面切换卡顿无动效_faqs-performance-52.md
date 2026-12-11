@@ -21,7 +21,7 @@
 
 左右滑动页面切换时卡顿无过渡动效，可先确认采用了什么组件显示页面内容。使用ArkUI Inspector抓取页面布局，如下图可看到Swiper组件，可在右侧属性栏中查看curve和duration属性值确定页面切换的动画曲线和时长，可看到动画曲线为线性动画，而动画时长为50毫秒，可知动画时长过短，造成了卡顿、无动效的现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/DXJ_GpmOQnOvzR06FFI4Yg/zh-cn_image_0000002628395296.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=861690FAA70C3D75479579F8CAD7F68D8B68663B39653B17BD9B3DD7361DCA04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/DXJ_GpmOQnOvzR06FFI4Yg/zh-cn_image_0000002628395296.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCD9885B762B6E3B3B2DD6D24D47FE5A6F8A05ED4A6EB7CA6DDD5EAAFCBB20E "点击放大")
 
 除了使用ArkUI Inspector工具，可以在日志中搜索Swiper start property animation with|Swiper finish property animation with，查看两个日志打印的时间间隔来确定Swiper组件的切换动画时长。
 

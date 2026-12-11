@@ -21,10 +21,10 @@
 
 分析hilog日志，从日志发现在重新连接流程时，有方法调用不合理的情况：
 
-1. setCharacteristicChangeNotification和getServices一直在循环调用，且getServices在setCharacteristicChangeNotification之后调用，而正常流程是先调用getServices之后才能调用setCharacteristicChangeNotification。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/pY7AFfqCSgK-_RwzTTcG_g/zh-cn_image_0000002658972619.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8877F0B7D82FD0CA6413FDB38B749AD7F9630B640C0A69B3AB9D219C019808A "点击放大")
+1. setCharacteristicChangeNotification和getServices一直在循环调用，且getServices在setCharacteristicChangeNotification之后调用，而正常流程是先调用getServices之后才能调用setCharacteristicChangeNotification。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/pY7AFfqCSgK-_RwzTTcG_g/zh-cn_image_0000002658972619.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3376E325DB6D60D447E2EBC48F3C4484585E2915EBAFB6BEB286B3DEB65D7AF7 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0hE-bHwaTKCGY9txLvqm_Q/zh-cn_image_0000002628613410.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=874078E6A469EA2429B28B147B40C72CD3BB5EB7900A979530E755175FA7F5AA "点击放大")
-2. writeCharacteristicValue没有在setCharacteristicChangeNotification异步回调回来之后再调用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/S7MUt8cFQC6tE3YGjmSoXw/zh-cn_image_0000002658852667.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=229F9DB6923DCAF8BB6698D05499017F53DB82431E58BF13E5E574FE597CC9CC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0hE-bHwaTKCGY9txLvqm_Q/zh-cn_image_0000002628613410.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA6E5C5582A0800E2DF22FB07680EC9F7E7181D753EE6DCAD4D3EA0934977A4 "点击放大")
+2. writeCharacteristicValue没有在setCharacteristicChangeNotification异步回调回来之后再调用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/S7MUt8cFQC6tE3YGjmSoXw/zh-cn_image_0000002658852667.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C4F2C304C2C71A93A1393AA66FFF3A879C2837BC87BEB3042F8D6977A8F5ECB "点击放大")
 
 ## 分析结论
 

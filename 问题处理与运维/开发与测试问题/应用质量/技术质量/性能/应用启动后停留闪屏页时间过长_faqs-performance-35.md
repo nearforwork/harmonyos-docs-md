@@ -12,9 +12,9 @@
 
 ## 问题定位
 
-1. 使用ArkUI Inspector分别抓取引导页和登录页的布局，得知两个页面分别是SplashPage和LoginPage。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/G5D8Jq1YSbikhuJh2Lp6_A/zh-cn_image_0000002658794533.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E1FB7AA523480B3B1AB163C6644A75C367A6B6C84ECC3A23CF945FA5266E241)
+1. 使用ArkUI Inspector分别抓取引导页和登录页的布局，得知两个页面分别是SplashPage和LoginPage。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/G5D8Jq1YSbikhuJh2Lp6_A/zh-cn_image_0000002658794533.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D05014212563B79CD6B607B00665428CB54EEFB2C5A827A29334C6E7DF09E2)
 
-2. 使用DevEco Profiler中的Launch模板抓取应用启动时的Trace，分别搜索SplashPage和LoginPage的创建时间，搜索关键字H:Create[XXXPage]。发现两个页面创建时间间隔10s左右，期间应用包名主线程长时间Sleeping，基本没有进行任何处理，且多次复现后发现SplashPage和LoginPage两个页面创建时间稳定在10s左右。因此推测是应用侧设置了固定的跳转时间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IRwEd6_dRiSG_rZNcABG_w/zh-cn_image_0000002628555170.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F0F84500AAAFD362B188F7C05FD5079275898B92399CC31C2A03D9D1110CB0F "点击放大")
+2. 使用DevEco Profiler中的Launch模板抓取应用启动时的Trace，分别搜索SplashPage和LoginPage的创建时间，搜索关键字H:Create[XXXPage]。发现两个页面创建时间间隔10s左右，期间应用包名主线程长时间Sleeping，基本没有进行任何处理，且多次复现后发现SplashPage和LoginPage两个页面创建时间稳定在10s左右。因此推测是应用侧设置了固定的跳转时间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IRwEd6_dRiSG_rZNcABG_w/zh-cn_image_0000002628555170.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1B9BCF5613A8CFCD8B26EEA8D784EB881037879F2749282640BDDF16E5290F4 "点击放大")
 
 3. 如以下示例代码，由于设置了闪屏页10s延迟跳转登录页，造成启动后停留引导页过久的问题。
 

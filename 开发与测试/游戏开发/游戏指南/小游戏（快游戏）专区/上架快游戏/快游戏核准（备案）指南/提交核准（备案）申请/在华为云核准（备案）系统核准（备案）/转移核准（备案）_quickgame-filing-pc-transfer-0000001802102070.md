@@ -8,8 +8,8 @@
 
 1. 登录[华为云核准（备案）系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，左侧菜单栏点击"我的备案"，右侧页面点击"转移备案"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/UESOIhDzT0Cbbw3QszZuYQ/zh-cn_image_0000001935645274.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=185349F0702A7CACC10D09095D45742B538C6B08F1168D0D925D2309CD4E50DB)
-2. 在"转移备案"填写目标账号后，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/SH-y2RQEQx65GufNsVjJ2w/zh-cn_image_0000001962844129.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99506B6C417029511332E20624FFF54F0B2D0676E74A689341491E743882616)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/UESOIhDzT0Cbbw3QszZuYQ/zh-cn_image_0000001935645274.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BB0B64B690627A87B8FF82C47E76B0569331783663A9BA77BE08552BC0634F2)
+2. 在"转移备案"填写目标账号后，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/SH-y2RQEQx65GufNsVjJ2w/zh-cn_image_0000001962844129.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A548EFD3C223E178DAC1054D8213ADB91C97334C503CF42D019986F0B7551511)
 
 3. 提交转移申请后需要几分钟才能转移成功，请耐心等待。
 

@@ -4,7 +4,7 @@
 
 hdc.log 中的报错信息为"Daemon Session Handshake failed"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bSTwWw8DSDegMmFysamQJg/zh-cn_image_0000002624476472.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B756F29AC6128517BE213C8B934C8E3394A1CC51591867B6B01B03757F46A38F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bSTwWw8DSDegMmFysamQJg/zh-cn_image_0000002624476472.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5431B2E98E499213BC3C62FD21FC776FDE6A6A80F16AAD782FA67FB5C1A8BB "点击放大")
 
 **解决措施**
 

@@ -14,9 +14,9 @@ env: node: No such file or directory
 
 报错截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/D8Jpm4FeRF227c1yHmYtfQ/zh-cn_image_0000002658917781.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B786B3944A710A93A9D06E9466D6D5E939D9FC8FEC353327052D0C0713D6689 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/D8Jpm4FeRF227c1yHmYtfQ/zh-cn_image_0000002658917781.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B362095B47AF15E9B7E5F078418FF104B359442CD39D912E86ABE1AC1AE1A45 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RMStaDcwR0-FIJng9kBIFg/zh-cn_image_0000002658797843.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF8F69F9795977F25B07FDA462CE7B4BE6529ED9227339E01AE752DC0448CA75 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RMStaDcwR0-FIJng9kBIFg/zh-cn_image_0000002658797843.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FE4E5C32BCB8C61FEB3021E92F4ED2FAB1DF22FEF213F41B681BEC4DC426F1 "点击放大")
 
 ## 背景知识
 

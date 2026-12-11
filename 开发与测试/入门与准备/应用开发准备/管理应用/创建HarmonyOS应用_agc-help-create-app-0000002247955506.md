@@ -12,9 +12,9 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID列表"页签。
-3. 左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UThHx5Q3SuuNTnnilMTk7g/zh-cn_image_0000002722959430.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0640E830AD23982562399E5C45F7ED10C894E1DF5F7B48B84A96A84DF089DE4B "点击放大")
+3. 左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UThHx5Q3SuuNTnnilMTk7g/zh-cn_image_0000002722959430.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=66ED934F560CBFBAD5ACE9C4B0B1652D8B333E155950F2951B130B3638F7BD98 "点击放大")
 
-4. 在打开的"新建APP ID"页面，填写应用基础信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Qhm1slUOQWad3j_sZMrOYg/zh-cn_image_0000002722805210.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB8C8699C7D1673CCF6DB6B6974FE4E1C79C3D854B825E6B061B15396B85288E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/W1XVBJQqSJmroT6ev4E55w/zh-cn_image_0000002752485071.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=096A8ED11C03C75FFA18FCB1753A1CD2BCAC5951BA7E3E80E993966F875473CC)
+4. 在打开的"新建APP ID"页面，填写应用基础信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Qhm1slUOQWad3j_sZMrOYg/zh-cn_image_0000002722805210.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0B1377FD8752439DBFBA24263A816D1E7201EAFD0A7125B9DD02CFFA2EF46D)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/W1XVBJQqSJmroT6ev4E55w/zh-cn_image_0000002752485071.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5040C8BF12010337B2A0A1181B20E8434CF3DE50F2AF328BA29F3A416CBFBD)
 
    |参数|说明|
    |:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -27,10 +27,10 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
    |应用所属项目|为应用选择所属的项目。 * 如需将应用添加到已有项目，点击下拉框进行选择。 * 如需将应用添加到新项目，直接在框中填写新项目名称。|
 
 5. 点击"确认"，应用APP ID创建成功，进入应用详情页。
-   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/iltsXUYPQzKTnofinBPrFQ/zh-cn_image_0000002722805294.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1405D5DFD7D0EA92FC555818C3ECCABAD4A2B2C933E8A798006EC89C0D8DB06E)
+   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/iltsXUYPQzKTnofinBPrFQ/zh-cn_image_0000002722805294.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB566602E0CB839347FFB34FF642168570E7DB8A8D03C757D71B18DC77155A3)
 
    * 您可以在此查看应用的APP ID等详细信息，或者修改应用的名称、支持设备、默认语言等。 如果您的应用需要集成的华为开放能力（如华为账号服务）依赖公钥指纹，您还需要在应用调试或上架前[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-fingerprint-0000002278002933)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/RjHr1U_WRm-60eFIPW--nQ/zh-cn_image_0000002722965216.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69E14FEC2467BBE060268FC69DB9C4C71BC99F2E6859EA995DF496F128CB441)
-6. 返回APP ID列表，创建的应用会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/JDIDhXgoSzS3CsI6lJta0w/zh-cn_image_0000002752817331.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C04B78034FCB825ABF9DEC44B61468EEFFF300B1A581191271A746F1FD6032D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/RjHr1U_WRm-60eFIPW--nQ/zh-cn_image_0000002722965216.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B563EC1ACEAD2BD37156C46EB5DFE9CC1D51A28A5B102A133E14B2556CACA35)
+6. 返回APP ID列表，创建的应用会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/JDIDhXgoSzS3CsI6lJta0w/zh-cn_image_0000002752817331.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=03504D908E225ADED4A08C703EDF59DC43469947EBCF389DCE227B32B617F6D8)
 

@@ -8,10 +8,10 @@
 
 **onReceiveMessage未收到回调原因排查：**
 
-* 检查点一、确认用户已通过手机中的穿戴应用程序与穿戴设备配对。可以在设置-星闪和蓝牙-已配对设备中查看穿戴设备配对状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/MwqN4SyHT3Cigs_HiuLnlg/zh-cn_image_0000002628554622.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72FE76C40359F5D244C2D4A03871031117C34E6D0038678EE56B357384684E1 "点击放大")
+* 检查点一、确认用户已通过手机中的穿戴应用程序与穿戴设备配对。可以在设置-星闪和蓝牙-已配对设备中查看穿戴设备配对状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/MwqN4SyHT3Cigs_HiuLnlg/zh-cn_image_0000002628554622.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=159CFC6F6A0663B8585AE92ABE4B8A465C63DA2C6C3038D78E266CFCA6F395ED "点击放大")
 
   手机与穿戴设备配对有两种方式：
-  1. 星闪和蓝牙-其他设备列表中选择设备，手动完成配对操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FEgtxdwORqWKLPEm6Gxczg/zh-cn_image_0000002658913945.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7955D19C3F7DE6001DE7E647E313850742FAD1A205BBECBFD2BBCDF473CB78E7 "点击放大")
+  1. 星闪和蓝牙-其他设备列表中选择设备，手动完成配对操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FEgtxdwORqWKLPEm6Gxczg/zh-cn_image_0000002658913945.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BB2ADBCE13D793A87B75521258D62B8822EEE91758D2812F41FE1EDFCCB2A2 "点击放大")
 
   2. 应用内使用[connection.pairDevice](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-connection#connectionpairdevice)接口主动发起配对。 说明
      >

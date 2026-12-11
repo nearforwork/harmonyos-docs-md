@@ -28,13 +28,13 @@ DevEco Studio提供开箱即用的开发体验，将HarmonyOS SDK、Node.js、Hv
     * MacOS环境：终端输入echo $SHELL。
 * **场景二** ：新建项目时，出现npm报错，如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zU3WCmjFTwGmfDvEIF6O0w/zh-cn_image_0000002628565012.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=55591B7B477B58258E51B502E3F59FF70BA8B608E9A77849D5CBDDF86C7DAD83 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zU3WCmjFTwGmfDvEIF6O0w/zh-cn_image_0000002628565012.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12EDDF87F4067BECA9BA0C9875626ACC30D516290B91DF8DBFC0AE33FAA5AC9 "点击放大")
 * **场景三** ：新建项目窗口无任何内容，如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9afe662LST-wlxHSuEqVuw/zh-cn_image_0000002628405106.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A0AE41661B524D725C69B0E7C5D5602AA66C4C7ABFEABB22D3C60F55F999CA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9afe662LST-wlxHSuEqVuw/zh-cn_image_0000002628405106.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A779471691536455B3F83E075A00952A8DB1C5D25FDF6B2B5F8350BC35455A "点击放大")
 * **场景四** ：新建项目时，出现Cannot detect a launch configuration，如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/pA6c2YCJRfaGyovNyDJ-mw/zh-cn_image_0000002658924327.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91EC2BCCDA4273211262C179AF36A11DEDB8A76ECAE88FBFAEF363D4F73F966 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/pA6c2YCJRfaGyovNyDJ-mw/zh-cn_image_0000002658924327.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4A782F4E91635214DD6DCC3BCA9B435FEDED158409CD0932E8160F76A2A650 "点击放大")
 
 ## 分析结论
 

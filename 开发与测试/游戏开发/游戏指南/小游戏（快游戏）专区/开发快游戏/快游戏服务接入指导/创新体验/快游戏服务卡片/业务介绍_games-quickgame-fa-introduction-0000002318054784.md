@@ -17,14 +17,14 @@ HarmonyOS是一款面向万物互联时代的、全新的分布式操作系统�
 
 元服务上线后可在服务中心搜索并长按后，您可在快捷菜单选择不同的功能：
 
-* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=883B00F5017D1DEAD9D398C2BA96B3976F20883243DD9EA5D8C32F8A834D05BE)
+* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C6E83D2F75BD730A0467FB94AA10537E1F6A442F92CF14578488E76C535A51)
 
 
-* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A26243B752ED7C5EC677060A8FEED451851D830DB7524B46C223E7D68562ECF3)
+* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6434087C103A252D2915EF95841490C4969D98C256A65236FC0B22B23CA3E6A5)
 
 ## 服务卡片资源位
 
 服务卡片可以常驻在手机负一屏、手机桌面、小艺建议等流量阵地，为您的快游戏拉新促活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A977E03F20BB66C23B99D4F607A971E2DD3BFAC54C14E81B8ECA985941944C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=559568E9720948BA0A2CF12158119AD8766DA7B523B3120B4864DCB37E7B4FC2)
 

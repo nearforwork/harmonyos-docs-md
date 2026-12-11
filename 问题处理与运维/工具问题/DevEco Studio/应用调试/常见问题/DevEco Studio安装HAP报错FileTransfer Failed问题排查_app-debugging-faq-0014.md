@@ -2,7 +2,7 @@
 
 **Q：DevEco Studio安装HAP时报错"FileTransfer Failed: Error while Deploy Hap"如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/tKgLBagZQzaYeqOsFWTfwA/zh-cn_image_0000002803181263.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFC903E4D76B180F6E223B1770EEAE3A553A68679EB96C3085EE4DEFBB0301E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/tKgLBagZQzaYeqOsFWTfwA/zh-cn_image_0000002803181263.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9778B2A36BDE74D3817DA376C35B1BFA6F4CE969CC174062420E5954890482B "点击放大")
 
 **A**：
 

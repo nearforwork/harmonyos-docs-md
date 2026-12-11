@@ -17,11 +17,11 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > Profile"，进入"Profile"页面，点击右上角"添加"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/nAE_UUWiRvWpOWdUUjA_GA/zh-cn_image_0000002725439384.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=36BB9916DED9284B25F924FFFB60D9B4DFC9BDA3D9D6DC172C1098FB0FFDC9CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/nAE_UUWiRvWpOWdUUjA_GA/zh-cn_image_0000002725439384.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C9CB4F502C25954AD59BA6503943554BE3E1D6758FBE31CD792894D6810009)
 
 3. 在"添加Profile"页面，填写应用名称、Profile名称等必填信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/xnL15dc_Sa2Au2WOKPEQUA/zh-cn_image_0000002748609445.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=16086BD9349312556EC1CBBD69DDA79680733EB656C6B1EE0D1F3E44EFE9B2D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/xnL15dc_Sa2Au2WOKPEQUA/zh-cn_image_0000002748609445.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BDBE4CABEED65B480B6208717C545030EE6F80460C6024312ADB3520E75B718)
 
    |参数|说明|
    |:--------|:-----------------------------------|
@@ -33,17 +33,17 @@
 
 4. （可选）如果您之前为应用/元服务申请并获取了ACL权限，还需将权限添加至Profile内，才能真正使用权限。若不涉及使用ACL权限，可忽略此步骤。 选择应用名称后，"添加Profile"页面下方将显示"申请权限"栏。选中"受限ACL权限（HarmonyOS API9及以上）"选项，应用/元服务获取的所有ACL权限都将被添加至Profile内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7-d0-fd1TUecQsyEp5Ad7A/zh-cn_image_0000002718929546.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DB7421836A973B52675F4E2DABB48810FEEA70672751EFA443F2B4C62920286)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/7-d0-fd1TUecQsyEp5Ad7A/zh-cn_image_0000002718929546.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E1E0F2586539173DD73EA835BA463C839637AEAB63DFA91FD2DAC4796BBA49)
 
    点击"查看"，可在弹出的"选择受限ACL权限"窗口查看当前应用/元服务已获取的ACL权限。 说明
    >
    > 若应用/元服务尚未获取任何ACL权限、或者您想增加更多ACL权限，可点击界面下方的"去申请"，前往"ACL权限"页面申请获取，具体操作请参见[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138#section156171230179)。获取ACL权限后，再参考本文档添加最新权限到Profile内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zS6X6DQRQy-4ouappzB_DQ/zh-cn_image_0000002718929542.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F57F9A035F783E32BEA7D1F05EAD5000E9CDAD4B8D30C041AF1BDBFEB04425 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/zS6X6DQRQy-4ouappzB_DQ/zh-cn_image_0000002718929542.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A14E1230439D7B16271190B2C38AD297F46020BB71DB0FB364D66EA1D912D7 "点击放大")
 
 5. 点击右上角"添加"，企业应用发布Profile申请成功，"Profile"页面展示Profile名称、类型等信息。点击"下载"，将生成的Profile保存至本地，供后续发布签名使用。 说明
    >
    > Profile申请成功即为"生效"状态。若Profile状态变为"失效"或"已吊销"，表示当前Profile已不可用，您需要重新申请Profile。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aEWqqHGSRSqBkbZhqeSnCA/zh-cn_image_0000002727616028.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C24F47FFBCFC2BB57F86E6CA6270559554286A7954492DADA13675420999727)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aEWqqHGSRSqBkbZhqeSnCA/zh-cn_image_0000002727616028.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C1EB5D1DA3F3BDE1286B6D24D3E9424F7F6A0AFD2C7772F70F76BB6DF233AF)
 

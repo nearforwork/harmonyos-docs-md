@@ -7,7 +7,7 @@ AES加密无法在CBC模式下用ISO7816-4PADDING进行填充，CBC模式下填�
 ## 背景知识
 
 * AES为分组加密算法，分组长度为128位。在实际应用中，最后一组明文可能不足128位（16字节），此时可以通过不同的[填充模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sym-encrypt-decrypt-spec#填充模式)进行数据填充。
-* 不同分组模式支持的填充模式如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1O6nJKVWQ3u7BoxCQH-0ug/zh-cn_image_0000002628609218.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5066FD0D7A409BD27EF2A4C16FAFF05C1DA53433586451773C66C2997C481A "点击放大")
+* 不同分组模式支持的填充模式如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/1O6nJKVWQ3u7BoxCQH-0ug/zh-cn_image_0000002628609218.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C659C155085D8409D8DF98C691744066CE98DF6D8ACE8511094616BC92A116BC "点击放大")
 
 * 使用算法库CBC的NoPadding填充，依据业务自行对数据进行ISO7816-4PADDING填充和校验。
 * ISO 7816-4是智能卡通信的国际标准，其中定义了一种特殊的数据填充（Padding）机制，用于将数据块扩展到特定长度；这种填充方案确保数据在传输或加密时符合块大小要求，同时保持数据完整性。

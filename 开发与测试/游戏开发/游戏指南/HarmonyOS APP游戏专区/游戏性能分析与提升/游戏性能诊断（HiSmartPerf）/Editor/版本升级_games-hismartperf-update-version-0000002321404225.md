@@ -6,6 +6,6 @@
    >
    > 若页面出现如下告警信息，建议您立即升级工具版本，否则可能影响您使用工具。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Bn92q_s9RgKVMGZnvHUq_A/zh-cn_image_0000002766537994.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D07BF22FF4AAE345014E5AD3B28D733B44881166315D13DCFE94F5D9E61853)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Bn92q_s9RgKVMGZnvHUq_A/zh-cn_image_0000002766537994.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B91B71307E61F66418E950D412381457548D51450C3A7A4CCE6C800F051B1B58)
 2. 请耐心等待最新版本的下载。工具成功下载后，您可以根据提示安装工具。
 

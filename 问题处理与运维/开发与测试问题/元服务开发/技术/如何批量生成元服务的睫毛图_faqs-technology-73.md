@@ -173,10 +173,10 @@
    ```
 
 4. **执行与输出：**
-   1. 运行npm run dev启动服务，在浏览器打开localhost:5173（具体端口请参考执行命令后的Local地址）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZCxz_ulnRjO5VKMtV44qeg/zh-cn_image_0000002658917779.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=506A7018E01287631E0693F9CAFA4203607A15D731448FD86BC26FC446BB320C "点击放大")
+   1. 运行npm run dev启动服务，在浏览器打开localhost:5173（具体端口请参考执行命令后的Local地址）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZCxz_ulnRjO5VKMtV44qeg/zh-cn_image_0000002658917779.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC7446A62CC11B7AF60E95A82AF3B6867CA33FF8BF086E620FEA9B0326983DA "点击放大")
 
    2. 4.2 点击**选择文件** 框选所有待处理的图片文件：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/w3B8bthwQQGlqnCbbU9QZA/zh-cn_image_0000002658797841.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8565B7A379337F0B6927CA3B953E7FAEB84B30D0F3497C10FE8D2BF04ACF7328 "点击放大")
-   3. 脚本自动执行分析与生成，最终自动下载batch_eyelash_icons.zip： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/npR-GBvcSVWfEdgqVEb3-w/zh-cn_image_0000002628558476.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3588936FE6FF8F4951AE08E1BE8A79F2DF36830DB93F74D062BB68FD5D5807 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/w3B8bthwQQGlqnCbbU9QZA/zh-cn_image_0000002658797841.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2095581BFA1536E679C11D6337E4C886FB25B785CCF994F6EA845E820DF8FD2C "点击放大")
+   3. 脚本自动执行分析与生成，最终自动下载batch_eyelash_icons.zip： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/npR-GBvcSVWfEdgqVEb3-w/zh-cn_image_0000002628558476.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AEF7634EF138AEF5D3148A521DC2C7DCAEDCC175DA4B74F75FF38F91BD7924 "点击放大")
 

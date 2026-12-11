@@ -2,7 +2,7 @@
 
 **Q：在Windows环境下使用应用UI生成插件时，选择完配置项信息（Install Package Path、SDK Path、Git Bash Path），点击Next按钮后，在应用UI生成插件的执行终端中提示"tar.exe: Tool-small extra data: Need at least 4 bytes, but only found 1 bytes"，如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/skSIPHs0TZCLyN05QdgAPQ/zh-cn_image_0000002766030242.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB0ABCDCD2FDCF2E061DDFA44FF70273204214D0246A53DC4B27386906E6F8F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/skSIPHs0TZCLyN05QdgAPQ/zh-cn_image_0000002766030242.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78F5366E9B60BFA2D5671A374EF848B834766DEC0B0269D24C0383F11B46CAE "点击放大")
 
 **A**：可能原因：Windows内置的C:/Windows/System32/tar.exe不支持解压apk文件。
 

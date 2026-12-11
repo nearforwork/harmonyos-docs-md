@@ -10,11 +10,11 @@ hdc shell aa start -b com.huawei.hmos.hipreview -a MainAbility -U file://storage
 
 其中文件路径是通过Device File Browser获取的文件真实路径，也叫物理路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/2bEPDkqxQIuI-9ctbFQ9FQ/zh-cn_image_0000002628554892.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A3F868AAA820E528E0538FB4AE46152C790A2BC2DE8382E8FB9626EBD121197 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/2bEPDkqxQIuI-9ctbFQ9FQ/zh-cn_image_0000002628554892.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0262C8213C5DA34F6217594C50999358B655FACA1D605C6B44E03A0AC3CC7A "点击放大")
 
 命令行执行效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/zZexp6NaSqiGm_29ds1xcQ/zh-cn_image_0000002628394990.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=483226381DAB3C6360EB008D260FC62F6FB128EE5B2CF45833350170050E51E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/zZexp6NaSqiGm_29ds1xcQ/zh-cn_image_0000002628394990.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0E990D7775C71C7FFB28531C5157C0DD1291D80E86B3EE1C1E2900F16F5DE6 "点击放大")
 
 ## 背景知识
 
@@ -29,7 +29,7 @@ hdc shell aa start -b com.huawei.hmos.hipreview -a MainAbility -U file://storage
 hdc shell aa start -b com.huawei.hmos.hipreview -a MainAbility -U file://docs/storage/Users/currentUser/Documents/1.pdf
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/fH7yhiLgSK-UeBbp23G21Q/zh-cn_image_0000002658914209.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AEBAD7FFCE260193A42A757E807996CF73DEA8AF263A872C6A48B8A9EDE1A6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/fH7yhiLgSK-UeBbp23G21Q/zh-cn_image_0000002658914209.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0BCCD4FFE59D7B51037286C9EE8B0B31B8CDDAFFF5DE67F4D6A759FD0AB160 "点击放大")
 
 ## 常见FAQ
 

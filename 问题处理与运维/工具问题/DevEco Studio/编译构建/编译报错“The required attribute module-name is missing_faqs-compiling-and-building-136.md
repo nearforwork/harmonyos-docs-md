@@ -6,11 +6,11 @@
 
 **可能原因**
 
-1. build-profile.json5 文件中缺少模块名称。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PQQ5vkrkQwCrymkB6FgySA/zh-cn_image_0000002624478618.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A87155C08DDD5F1F1B15CEB86C9FA5B526926A4BB7D13FF7F3B5E28E01ABEBF)
+1. build-profile.json5 文件中缺少模块名称。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PQQ5vkrkQwCrymkB6FgySA/zh-cn_image_0000002624478618.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D940FF1E90C864F9180CE3E2DECA469E7C13C0B09EC06A53A7DEA35B3D77654)
 
 2. 在hvigorconfig.ts中动态添加模块时未设置模块名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/txWWzQ8ATsG-6zeXuTxUxg/zh-cn_image_0000002654797977.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD1401A9D5FD7679FB5225480C8F9E09108AF94C15AD26A0408FCFE2EC20AB62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/txWWzQ8ATsG-6zeXuTxUxg/zh-cn_image_0000002654797977.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C90985C220D4534795731C4FB6624C574D560B91EBCFBFD01F7FFFB33453BF27)
 
 **解决措施**
 

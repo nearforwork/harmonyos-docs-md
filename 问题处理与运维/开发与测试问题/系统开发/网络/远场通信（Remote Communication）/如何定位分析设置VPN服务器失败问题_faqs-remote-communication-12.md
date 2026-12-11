@@ -4,7 +4,7 @@
 
 设置VPN服务器时，出现"Timeout was reached"的提示信息，问题现象和错误日志如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gGNA5kOBRl-_fIDWhN14nw/zh-cn_image_0000002658851745.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E984344FCCFC96740874AF50A08B1B815F3F649146A7F59CB438AB074EAE7E51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/gGNA5kOBRl-_fIDWhN14nw/zh-cn_image_0000002658851745.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=24045ECB5D00696296064F8ED30CA3D2C289CC9BDCFD7FE70229943CE60BC92E "点击放大")
 
 ```shell
 NETSTACK:  id=50, httpVer:2, errCode:1007900006, httpPhase:111110, dnsDur:197.44, tcpDur:89.70, tlsDur:78.84, sndDur:0.97, rcvDur:69.27, totDur:517.63, redDur:436.31, osErrno:11, sptIP6:0, proxyType:none, srcAddr:192.168.*.**, srcPort:36940, dstAddr:121.37.**.***, dstPort:443, sock:119, dnsRecvE:11, tryDns:2.0.*.**,2.0.*.***,2.0.*.**,2.0.*.**,2.0.*.**, connDns:1,1,1,1,1, recvDns:2.0.*.**,2.0.*.**,2.0.*.**,2.0.*.**, tcpConnE:115, tryConnV4:1, tryConnV6:0, dlSpeed:0, ulSpeed:0, dlSz:0, ulSz:0, reused:false, sockType:IpConnection, connectMs:60000, transferMs:60000, reqLen:0, respLen:no header recv, lastRcpIn:9:15:46.117, lastOsIn:9:15:46.117, lastRcpOut:9:15:45.983, lastOsOut:9:15:45.983, lastSslRecvSz:-1, lastSslSendSz:1660, totalSslRecvSz:761, totalSslSendSz:1733, lastEpollAct:5, headerOutSz:537, headerInSz:997, tstGlbUsr:0, tstCurUsr:0, selfCaPath:0, selfCaFile:1, selfCaBlob:0, 
@@ -15,9 +15,9 @@ NK_CPP: [ERROR][OnLogMessage] SetSockOpt failed, errno:92, strerror:Protocol not
 
 ## 背景知识
 
-* VPN客户端与VPN服务端初次连接，主要包括6个阶段准备与初始化，建立传输层连接、协议握手与认证、安全隧道建立、网络配置、连接维护，如下图所示。准备与初始化包括客户端配置加载和DNS解析。传输层连接时基于TCP/UDP连接实现三次握手。协议握手与认证包括协议版本协商、身份验证。安全隧道建立包括密钥交换、加密通道建立。网络配置包括IP地址分配、路由配置、隧道接口创建。连接维护包括心跳与保活、连接就绪。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8H-z5C4NQmaOXsA3jSzjCQ/zh-cn_image_0000002628772380.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF0C3001D9FA5D0A904F55406CCC10B8EF901AA69CADA8F5F9C882CCB74A7E2 "点击放大")
+* VPN客户端与VPN服务端初次连接，主要包括6个阶段准备与初始化，建立传输层连接、协议握手与认证、安全隧道建立、网络配置、连接维护，如下图所示。准备与初始化包括客户端配置加载和DNS解析。传输层连接时基于TCP/UDP连接实现三次握手。协议握手与认证包括协议版本协商、身份验证。安全隧道建立包括密钥交换、加密通道建立。网络配置包括IP地址分配、路由配置、隧道接口创建。连接维护包括心跳与保活、连接就绪。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8H-z5C4NQmaOXsA3jSzjCQ/zh-cn_image_0000002628772380.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B221852C106942167338D2E200BEB22B05440D827ED112C5C2653388E8C54FB "点击放大")
 
-* DNS解析通用过程如下图所示，第一优先级为使用本地缓存解析域名，其次是使用客户端配置本地DNS解析服务器查询，进一步依次查询根DNS服务器、NameServer服务器等。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wJpImcoiR86Bv_TgqQQt-w/zh-cn_image_0000002658971701.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F254BE4027C825D988508D24FA5C662E5C3E447237FD87D2FD04BFEA1EEB93 "点击放大")
+* DNS解析通用过程如下图所示，第一优先级为使用本地缓存解析域名，其次是使用客户端配置本地DNS解析服务器查询，进一步依次查询根DNS服务器、NameServer服务器等。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wJpImcoiR86Bv_TgqQQt-w/zh-cn_image_0000002658971701.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=664160ED923CF6B534F134690FBFF32409BCE6AABC4459193EFCAA08837C4E3E "点击放大")
 
 ## 问题定位
 

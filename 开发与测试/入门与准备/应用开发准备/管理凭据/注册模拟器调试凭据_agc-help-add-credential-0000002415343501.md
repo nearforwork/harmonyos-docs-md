@@ -14,9 +14,9 @@
 ## 操作步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 模拟器调试凭据"，进入"模拟器调试凭据"页面，点击右上角"注册凭据"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/JeaLecX-TN26SVJswAHqBQ/zh-cn_image_0000002727464732.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3A022CEAB02910DA1C1DDB4B7B9049F403C7BE019FF07B5FC52F4E16E91370)
+2. 左侧导航栏选择"ID、证书和Profile > 模拟器调试凭据"，进入"模拟器调试凭据"页面，点击右上角"注册凭据"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/JeaLecX-TN26SVJswAHqBQ/zh-cn_image_0000002727464732.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F9ACBB85EB3990A5E40EC2412013B96C9F1E12C9448D34E8708003A2718BB8)
 
-3. 在"注册凭据"页面，填写凭据信息后，点击"注册"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mh5J3HIZTiy1uLKvGmFlww/zh-cn_image_0000002718929930.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD36DFD5221B0480F8B421F9A45248D1B3D6E1555270CFC5BA52203CDFB30FD)
+3. 在"注册凭据"页面，填写凭据信息后，点击"注册"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mh5J3HIZTiy1uLKvGmFlww/zh-cn_image_0000002718929930.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71198368C605E34EA6D97FDFC6422F8A4C15FD26FA859D552DAF491782217B8)
 
    |参数|说明|
    |:---|:-----------------------------------------------------------------------------------------------|
@@ -31,5 +31,5 @@
      >
      > 凭据删除后无法再用于模拟器中调试应用/元服务，请谨慎操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/U9ecEEfpQROFIvhNdb2NeA/zh-cn_image_0000002727624902.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C57048432FA1A29F325C2C2CEDE1F6C5A89FFC6F679C0728A81392967A23EAE3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/U9ecEEfpQROFIvhNdb2NeA/zh-cn_image_0000002727624902.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED09931215D325681E2A191BB92C21F0983128E31DD886F63AE0189477A19A9)
 

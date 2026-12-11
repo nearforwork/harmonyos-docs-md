@@ -4,7 +4,7 @@
 
 升级DevEco Studio至3.1 Beta2 Release版本后，API 9的Stage工程编译时出现告警，提示"The re-export name 'T' need to be marked as type, please use 'export type'"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/f0To1FZ2Q16oiK86YrC2Aw/zh-cn_image_0000002624638368.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE59765C9BE68A777EB30E646C942A3FB0B1732832553BC5C60362F145570B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/f0To1FZ2Q16oiK86YrC2Aw/zh-cn_image_0000002624638368.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8064B46D7DE39EBEFFEED8FA234B811F06FE7ADF4A781CB87217F381BF2D44)
 
 **解决措施**
 

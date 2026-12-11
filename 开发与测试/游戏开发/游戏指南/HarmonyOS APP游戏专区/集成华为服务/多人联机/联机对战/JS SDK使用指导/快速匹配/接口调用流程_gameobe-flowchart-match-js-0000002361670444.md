@@ -4,9 +4,9 @@
 
 ## 房间/在线匹配
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/laMTfr9aRCaTTiLoblGCWg/zh-cn_image_0000002361510976.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=618F53DE6286229127686B30EF8A6AEA2778AFDA90E76F1F36B4EEA2FBD51FEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/laMTfr9aRCaTTiLoblGCWg/zh-cn_image_0000002361510976.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=58631D39A95A5A4C572E913ABD5955ADF305893027F6334ECF8657E011E0C926)
 
 ## 组队匹配
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AHvg-Kp4Q-i_z1li-gPMCg/zh-cn_image_0000002395190925.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8857329E3DEA422E1BF44A359FE02523C3C2F9F4F4B5C8CB260762431C16D0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AHvg-Kp4Q-i_z1li-gPMCg/zh-cn_image_0000002395190925.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=929454C57CD903630A7B79D3E1557623F91482505F47FA40A10956A3D952F8ED)
 

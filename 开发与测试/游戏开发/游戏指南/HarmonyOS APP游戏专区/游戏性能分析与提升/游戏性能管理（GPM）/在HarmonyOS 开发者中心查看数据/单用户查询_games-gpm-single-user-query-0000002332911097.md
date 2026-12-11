@@ -7,14 +7,14 @@
 
 ## 查询单用户数据
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/DGJ32zEJSy-EM8piuT-njQ/zh-cn_image_0000002751445280.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=225BB5CA85B9D48A0BF437E3B2751A3BFE30F2939A54D1E0AA3B54678685FE12)，在筛选列表选择需要查询单用户数据的游戏。
-2. 点击"质量和运维 > 游戏性能调优 > 游戏性能管理 > 单用户查询"，按条件查询数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/CHFa3foYRjee31mnbb6z2w/zh-cn_image_0000002781004195.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E180AB8278112B993FF0E327D7436DE449BBA921D4243F9C2E0B6320B8139890)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/DGJ32zEJSy-EM8piuT-njQ/zh-cn_image_0000002751445280.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5892911978F94439D574BA9DBD4ED6D11556C6F014B09053B5C69A3D89D586A5)，在筛选列表选择需要查询单用户数据的游戏。
+2. 点击"质量和运维 > 游戏性能调优 > 游戏性能管理 > 单用户查询"，按条件查询数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/CHFa3foYRjee31mnbb6z2w/zh-cn_image_0000002781004195.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=34154C8E16F4F852D5172B5224970788289D79ED8ABEA4CD08266F742DFE8AA0)
 
 ## 查看详情
 
 在单用户查询列表点击"操作"列"查看详情"，可进入详情页查看该条记录更详细性能统计数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/X2e4rqwMTcykNHUKRhOpJQ/zh-cn_image_0000002792080571.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB3BDC512EE26F4C4507162E32390010D467073B1FD77003EF18FD8F0E7EB818)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/X2e4rqwMTcykNHUKRhOpJQ/zh-cn_image_0000002792080571.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D2B67DE08A31523F16059FC0C783465E16EEFF00A777100708C3C524E6CA253)
 
 详情页包括对局性能总览，基础信息，FPS数据，CPU数据，内存数据，功耗数据六个模块。各模块页面展示及指标说明见下文。
 > 说明
@@ -25,7 +25,7 @@
 
 当前对局数据速览，详细数据可在下面每个模块中查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/THt-oerWTDKdJ8AGy3Ea6w/zh-cn_image_0000002052332661.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8DB172FFEE5412F70265019EBD01C2E254AD71069C107466119DC726B55450)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/THt-oerWTDKdJ8AGy3Ea6w/zh-cn_image_0000002052332661.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=692A59C61FDF264EF067DCA019D28D2BD706379778113D8F596AE7B77E48E32F)
 
 |数据项|说明|
 |:--------------------|:-------------------------------------------------------|
@@ -38,11 +38,11 @@
 
 本次对局数据的基本信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Fx6uMA0QSRyAnH-CveaPPA/zh-cn_image_0000002095771609.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=63137F27D895FA6E4C26538C46F53BD2E13D5E537C989A56144C20B21FB1A48F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Fx6uMA0QSRyAnH-CveaPPA/zh-cn_image_0000002095771609.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=37481CDC5C6072DD901F6D4252CB0051478CCAA01D8FA0033209FE9EC48F4D02)
 
 ### FPS数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/gyxCl1fZSH6jgpQrncua8Q/zh-cn_image_0000002515796239.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88C1B2B6453C7B5357042CEEC8539C3D209B11588600390523A0C203FA4EDCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/gyxCl1fZSH6jgpQrncua8Q/zh-cn_image_0000002515796239.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAACF282ABFAC02CF891291493F4E9C58C2A6E63B6D5DA0EDBE8E906D305D81)
 > 说明
 >
 > * "屏幕展示状态"为"全屏无小窗无下拉框"时不展示阴影。
@@ -63,11 +63,11 @@
 
 ### CPU数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/YA9UBryMTSGZrOABOoPnFw/zh-cn_image_0000002037461141.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10CD7C1976CC4A4B68208F37C2844245DD0E679A9ECA134763129DD582DF8E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/YA9UBryMTSGZrOABOoPnFw/zh-cn_image_0000002037461141.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=266033FE59F948F6E2B429000DCF7916023560793AB98EED10B5B29E164AD94C)
 
 ### 内存数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/GAKN4AVvTyOXuhfMbFR_aw/zh-cn_image_0000002037461829.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=143C6815B09D7E76EEECBE5329237E6D9BDF6D6E8D95D6D7F3834D38CB61B358)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/GAKN4AVvTyOXuhfMbFR_aw/zh-cn_image_0000002037461829.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=750F3EB6A5D3B92B1B1DDC290514990D3D59DE676FA518A9E81D4CE03CDA235E)
 
 |数据项|说明|
 |:----------|:-------------------------------|
@@ -85,7 +85,7 @@
 >
 > 充电时电流、功耗不会采集计算。
 
-* 功耗 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/wp6IguzYS_OF52Xy-1fLQQ/zh-cn_image_0000002113955817.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB561ECF6D9C2EF85657842FAFFB1C780403710D34B3CBB5B8C1AC20C8DEF61)
+* 功耗 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/wp6IguzYS_OF52Xy-1fLQQ/zh-cn_image_0000002113955817.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=0012086BB3386EC03726C46C461F11CDB85D52B0D59932D999D871C4D090B282)
 
   |数据项|说明|
   |:---------|:------------------------------|
@@ -96,9 +96,9 @@
   |对局耗电量（mAh）|每10分钟耗电量（mAh）=平均电流 *（600/3600）。|
 
 
-* 电池状态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6KtyaeURTCWJpwOsc8cxOQ/zh-cn_image_0000002113882097.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4302FC639C4A0E7E8138BC219CAC6836497B9B6DA745BB66A9875F535E5067AD)
+* 电池状态 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/6KtyaeURTCWJpwOsc8cxOQ/zh-cn_image_0000002113882097.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E27AD65337FB07D5F5AED52D5741C2B4D3B7AF94922F850CA96B1258723E50D8)
 
-* 温度 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pJyVoLgtRdefYX-fa7P7LA/zh-cn_image_0000002113957821.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D983F64EAC86BA5FA5771E7FCEAEBBD73725708886F3EA9D5718824BCE2A83)
+* 温度 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pJyVoLgtRdefYX-fa7P7LA/zh-cn_image_0000002113957821.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=178A9E82E0ED4746AD4819F52DE89C004ABE7D0C14080B30638CF840B23610AF)
 
   |数据项|说明|
   |:-----------------------------------------------------|:-----------------------------|

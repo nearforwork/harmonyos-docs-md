@@ -6,7 +6,7 @@
 
 可以参见如下现象演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PKDdLNSFR-qqcjK84ObLMQ/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=872106E9EF2A328E8DB487D499D71395537B3FBCB19E6048AE7C5B39ED8E81AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PKDdLNSFR-qqcjK84ObLMQ/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7E1270133CEFF599056159D49AD0022003E6FF67CD49FBE7CA0F184C3EB195 "点击放大")
 
 ## 背景知识
 

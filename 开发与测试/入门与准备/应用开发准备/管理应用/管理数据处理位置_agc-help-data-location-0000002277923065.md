@@ -47,27 +47,27 @@ HarmonyOS 开发者中心在全球范围内提供了四个数据处理位置供�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目管理"页签。
-3. 在页面顶部的"项目"下拉框中选择您的项目，然后在"数据处理位置及策略"区域点击"数据处理位置"后的"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1A1noooQRuKUqEgXCenUVw/zh-cn_image_0000002728992000.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2F9320DDA2120C135CF8E9BCD40E66CD3D2FCEF67BA2CF75502D4B231B714A "点击放大")
+3. 在页面顶部的"项目"下拉框中选择您的项目，然后在"数据处理位置及策略"区域点击"数据处理位置"后的"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1A1noooQRuKUqEgXCenUVw/zh-cn_image_0000002728992000.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D297B40F99CB60458DCE4FA081F035235B0B7138EF59F760309FB8922FBD92FA "点击放大")
 
 4. 阅读上方提示信息后，在"启用"栏为您的项目勾选一个或多个数据处理位置，并在"设为默认"栏将其中一个设置为默认数据处理位置。 说明
    > * 仅支持将已启用的数据处理位置设置为默认数据处理位置。
    > * 当您只启用一处数据处理位置时，您必须将其设置为默认数据处理位置。
    > * 当您设置多个数据处理位置后，您即可在多个位置处理您的应用及用户的数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hV_wZ52XR92MaJYq4hRKaw/zh-cn_image_0000002728832152.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C849809859CA984FDB95987C146AC146525680997D98D3EA390B0DD25DFDCC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hV_wZ52XR92MaJYq4hRKaw/zh-cn_image_0000002728832152.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F26A7504836B2196F23F8E168A0636A1FCDED9B2DE0865C32D109CE97262F88)
 5. 设置完成后，点击"保存"。
 
 场景二：
 
 在首次开通服务时设置数据处理位置。您可以设置一个或多个数据处理位置，设置步骤如下（此处以开通云数据库服务为例）：
 
-1. 在云数据库服务界面，点击"立即开通"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/n4cE_KaUR0OJ1e-x3Dlc4g/zh-cn_image_0000002758391771.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=30CC41872628BF91F55CFFDD8A2B9B4FB8E8719FDC11D9335C62D06379A9DC3B "点击放大")
+1. 在云数据库服务界面，点击"立即开通"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/n4cE_KaUR0OJ1e-x3Dlc4g/zh-cn_image_0000002758391771.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FBB9B4AFD1446558259A2B0BD4235BCEBF40C5D9EA3FC8FD1220235AEAE9BA "点击放大")
 
 2. 仔细阅读弹出提示框的文字说明后，在"启用"栏为您的项目勾选一个或多个数据处理位置，并在"设为默认"栏将其中一个设置为默认数据处理位置。 说明
    > * 仅支持将已启用的数据处理位置设置为默认数据处理位置。
    > * 当您只启用一处数据处理位置时，您必须将其设置为默认数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/2PbF5foUS1WkqJA7krskvw/zh-cn_image_0000002719090328.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9E634FEDF473927CA372705ABE2994544E762E49A790D05CC335F8C722C687)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/2PbF5foUS1WkqJA7krskvw/zh-cn_image_0000002719090328.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC512806A198DF3093A76D42DD7BE4A544656A3F0E321B2746D12C4E9B72EA70)
 
 3. 设置完成后，点击"确定"。
 
@@ -77,7 +77,7 @@ HarmonyOS 开发者中心在全球范围内提供了四个数据处理位置供�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目管理"页签。
-3. 在页面顶部的"项目"下拉框中选择您的项目，然后在"数据处理位置及策略"区域点击"数据处理位置"后的"管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/UqFzS_BUR26sA288NupylQ/zh-cn_image_0000002758511677.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=072D04A324AF81580FE36F9E74402F385EED9990988205AFACF9E6E9FFC50948 "点击放大")
+3. 在页面顶部的"项目"下拉框中选择您的项目，然后在"数据处理位置及策略"区域点击"数据处理位置"后的"管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/UqFzS_BUR26sA288NupylQ/zh-cn_image_0000002758511677.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5667481F8F4E224EB2225E3049ACC0F6B1CB8A12BDFC85B77623CFE7B88650CB "点击放大")
 
 4. 在"数据处理位置"页面，您可：
    * 启用新数据处理位置：在想要启用的数据处理位置对应的"启用"栏进行勾选，完成后点击"确定"。
@@ -85,13 +85,13 @@ HarmonyOS 开发者中心在全球范围内提供了四个数据处理位置供�
      > * 默认数据处理位置不支持直接取消启用，如果您想取消该数据处理位置，您必须先修改默认数据处理位置。
      > * 取消已启用的数据处理位置后，该数据处理位置上的部分服务的数据将被清除且无法恢复，该项目下各应用将无法访问该数据处理位置上的相关服务。相关服务的数据清理策略请参考文中[对照表](#ZH-CN_TOPIC_0000002748528897__table12660104611327)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/2BKuOdUsRDmcSeSFMi_bSg/zh-cn_image_0000002718930418.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A7744AA66A339D9DE414A16454A80818F3736A890EC3F1ECF366AC09F022F75)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/2BKuOdUsRDmcSeSFMi_bSg/zh-cn_image_0000002718930418.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2BC9CB06E30156C8E7E28EE112996E3C637D3246DBDFA4E7101A2E45F69C0E)
 
    * 修改默认数据处理位置：在"设为默认"栏勾选新的默认数据处理位置，完成后点击"确定"。 注意
      > * 在"是否设为默认"栏勾选新的默认数据处理位置前，请先启用该数据处理位置。
      > * 默认数据处理位置修改时间间隔不得低于1小时。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/M3PdXmqOQO6J0M0dguKDNQ/zh-cn_image_0000002728992004.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5443B3716A8C11A4BC44E8E916BAB833D1383D456805353E7141D800C57236)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/M3PdXmqOQO6J0M0dguKDNQ/zh-cn_image_0000002728992004.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F0F6A9A64BF892E078850AE7C4F310C777416D80D83785ACABDE20643A676B)
 
 
 5. （可选）如果您修改了默认数据处理处理位置，界面会弹出提示框。请阅读弹框内容，确认并勾选操作提示项，点击"同意并继续"。若放弃修改，点击"取消"。 注意
@@ -101,13 +101,13 @@ HarmonyOS 开发者中心在全球范围内提供了四个数据处理位置供�
    > * 项目下各应用的已发布版本将可能无法访问数据处理位置相关服务。
    > * 修改默认数据处理位置后，仅在默认数据处理位置上提供服务的相关服务需要您重新开通。支持多数据处理位置的服务修改默认数据处理位置时，不需要重新开通服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6q8OCgEMRsG0176sstAsnw/zh-cn_image_0000002718930406.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAFABEF9C3FC13D0D6EF4BCB34132A389D38292120E41509E72D8D380EB10226)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6q8OCgEMRsG0176sstAsnw/zh-cn_image_0000002718930406.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B370151F723B438CD1F7EB200182F105E8FD28F7DE7717FD6FDB91F5CAE0CF7)
 
 ## 查看已设置的数据处理位置
 
 设置完项目的数据处理位置后，您可以在"ID、证书和Profile > APP ID > 项目管理"页面的"数据处理位置及策略"区域查看已设置的数据处理位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yzb9FQmARNSgS7ID4EuMMQ/zh-cn_image_0000002728832154.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB568F54338ABEBF4D956BCCBF61969EA5372518530825E015C132C026F69B5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yzb9FQmARNSgS7ID4EuMMQ/zh-cn_image_0000002728832154.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=479B00E428176E63CE0BDA7E6E90CB6014788A303559315E451BFD644BC865AF "点击放大")
 
 ## 管理数据处理位置策略
 
@@ -119,5 +119,5 @@ HarmonyOS 开发者中心的不同服务提供了不同的数据处理位置策�
 
 您可以在"ID、证书和Profile > APP ID > 项目管理"页面的"数据处理位置及策略"区域查看您所开通服务的对应数据处理位置策略，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/_GkgUJ0QR9mJ7pbFAm_dOw/zh-cn_image_0000002758511265.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=55CEA9D37AC9360D3FB775076B2D092B3F07686EC7D9C37658353CC018EF5A6D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/_GkgUJ0QR9mJ7pbFAm_dOw/zh-cn_image_0000002758511265.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D548BEF468E3F90B3EF924EE108E12B67267549055AB8A0AD23A0B2A8B22424 "点击放大")
 

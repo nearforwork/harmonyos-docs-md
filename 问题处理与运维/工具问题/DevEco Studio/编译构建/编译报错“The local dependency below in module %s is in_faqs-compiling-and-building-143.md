@@ -8,7 +8,7 @@
 
 当设置"harLocalDependencyCheck": true时，若har模块添加模块外依赖，将触发该编译报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/W7YA_eJlQ7yZzBfYe8efjA/zh-cn_image_0000002624478628.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D5C2011EB5AD3D1F779956CD93902D7B69AC322A14C61F0611B33A762F32BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/W7YA_eJlQ7yZzBfYe8efjA/zh-cn_image_0000002624478628.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC289ED68C0C048D7ABF3EB55DBCCC734199210BC95441D723092F74FF667465)
 
 **解决措施**
 

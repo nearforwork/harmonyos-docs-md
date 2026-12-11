@@ -4,7 +4,7 @@
 
 DevEco Studio编译失败，提示"The reason and usedScene attributes are mandatory for user_grant permissions"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nafZzBx9TM-GYIZLAukLGg/zh-cn_image_0000002654797867.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=0559EF63991AA91008F5F37830206FC8A6B988B273E7DC017DDB3E2298BC4D4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nafZzBx9TM-GYIZLAukLGg/zh-cn_image_0000002654797867.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=716D9F47761A3796C3DE550B7BB646BB2345C48A43994AE38062BBB055C0A426 "点击放大")
 
 **问题原因**
 

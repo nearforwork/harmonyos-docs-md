@@ -7,7 +7,7 @@
 1. 环境变量因素的解决方法参考如下：
    1. 点击屏幕左上角的苹果图标，转到系统设置中的"用户与群组"。
    2. 按住Ctrl键，点击左侧窗格中的用户账户名称，然后选择"高级选项"。
-   3. 点击"Login Shell"下拉框，然后选择"/bin/bash"以将Bash作为默认shell。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Btamwm3OStmtCavru4pNxQ/zh-cn_image_0000002801603103.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=50020B4F9671CB90FACA9288A1E5326CC1898217231156162CC19FA8644CC15E "点击放大")
+   3. 点击"Login Shell"下拉框，然后选择"/bin/bash"以将Bash作为默认shell。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Btamwm3OStmtCavru4pNxQ/zh-cn_image_0000002801603103.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=67BA0F6324D76191771C64EDF63872C7D76FBE9CCDBA7B9E5F71FB89A992C0C0 "点击放大")
 
 2. 非环境变量因素的解决方法参见：
    1. 打开终端，输入 cd ~。

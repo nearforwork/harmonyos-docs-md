@@ -53,7 +53,7 @@
 
   运行日志如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/1n6QEzNnRdqQ_I9eP9bdiA/zh-cn_image_0000002658851751.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=82306CA9020C07BFE6BCC5D98596007DCF6363F3ED1B440F0BAA4A21DD13F2CE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/1n6QEzNnRdqQ_I9eP9bdiA/zh-cn_image_0000002658851751.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A696AC3F9D5B3184860593C66AF65B57B1021E0F2DCB3A835A481A99B171D307)
 * **方案2：使用rcp模块中的Form类型数据传输表单数据。**
   1. 使用参数新建Form类。
 
@@ -83,7 +83,7 @@
 
   运行日志如下，如果用户不在请求头设置数据大小，rcp模块会自动计算：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Afpc5wO_QcWkks6l9B-mTQ/zh-cn_image_0000002628772386.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=416EC0BFAE07CF5282A6BB037CA0E84801D2243B928CEA0A3182E62DEBB12DE1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Afpc5wO_QcWkks6l9B-mTQ/zh-cn_image_0000002628772386.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=10CC4CCD445C47B2CF5AD44A1AB75786F2D38CF69EBAE336807EC7C83E7B879C "点击放大")
 
 **场景二：复杂混合表单数据传输**
 
@@ -123,7 +123,7 @@
 
 运行日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AYg2UodGQEi4Mea-gYhX6A/zh-cn_image_0000002658971707.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E32692C2932842EEF195AD9FC29314EABDEECDF5DB6EA8A3727B7D7B276B79 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AYg2UodGQEi4Mea-gYhX6A/zh-cn_image_0000002658971707.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=8317A023BD3FA39A7772E1571BF09B5CE63F4F90E2C71BF9D8B0934FE6645CD7 "点击放大")
 
 完整示例代码如下：
 

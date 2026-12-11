@@ -22,7 +22,7 @@
 
    开启并授权后，HarmonyOS设备才能连接到计算机进行调试，可用于在计算机和设备之间复制数据、在设备上安装或卸载调试应用、以及读取日志数据等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KcS3yVkPRYORVMeoBJ2paQ/zh-cn_image_0000002628394988.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=535EA2D2BF0A3F5B66CA26809E6D17484ACBA1D73F8B87BD4D0CDA0DE3A84239 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/KcS3yVkPRYORVMeoBJ2paQ/zh-cn_image_0000002628394988.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=38349100F0666E7F4E3A6E241F25AE789E81ECD160B5A0533389124259E2B286 "点击放大")
 3. 根据背景知识中的hdc命令工具链接，检查hdc命令是否正确。
 4. 查看是否存在报错返回，根据报错信息分析，可借助背景知识中的hdc命令工具中hdc错误码进行初步解决。
 

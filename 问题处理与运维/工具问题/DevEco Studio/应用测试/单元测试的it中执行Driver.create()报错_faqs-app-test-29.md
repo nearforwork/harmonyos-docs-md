@@ -6,7 +6,7 @@
 
 ## 解决方案
 
-1. it中不能放driver = Driver.create()，原因是：在执行测试套时，会自动进行设备的连接，也就是设备已处于连接状态。如果再次在it中执行连接会抛出异常，所以建议放在beforeAll中。如果it继续使用Driver.create()初始化的对象，需要把"let driver: Driver"定义在测试套中： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/XY4cJKhVTsG30srs5OJ1mQ/zh-cn_image_0000002658808883.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4E3B4A12E65D47BEC39F893298895D02447F62024975B67A315C069C6BD181)
+1. it中不能放driver = Driver.create()，原因是：在执行测试套时，会自动进行设备的连接，也就是设备已处于连接状态。如果再次在it中执行连接会抛出异常，所以建议放在beforeAll中。如果it继续使用Driver.create()初始化的对象，需要把"let driver: Driver"定义在测试套中： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/XY4cJKhVTsG30srs5OJ1mQ/zh-cn_image_0000002658808883.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C38546F62FAA8E0DBCCDFB566A4379245D96F87FE957C88F2A8B3732DB9EA6C)
 
 2. 如果放在beforeAll中也报同样的错误，说明uitest进程已被占用，可以先kill掉uitest进程后再次尝试，具体操作步骤为：打开cmd，进入hdc shell模式，执行ps -ef |grep "uitest"命令查看被占用的进程号，然后执行"kill -9 进程号"。
 

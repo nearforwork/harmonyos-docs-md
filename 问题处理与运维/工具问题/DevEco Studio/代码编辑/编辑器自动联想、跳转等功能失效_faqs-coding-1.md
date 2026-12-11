@@ -8,5 +8,5 @@ DevEco Studio上代码自动联想、跳转等功能失效。
 
 可能是启用了省电模式，需要将其关闭。开发者可通过取消File > Power Save Mode选项的勾选以关闭省电模式。取消勾选后如下图所示，表示省电模式已关闭。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HzLsVFdjQhuyomk8yzr8pQ/zh-cn_image_0000002654797807.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4EC00189ABAFA7718FD146A1EF529BA508E3373F256E1832F167E850AD8BFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HzLsVFdjQhuyomk8yzr8pQ/zh-cn_image_0000002654797807.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B71070882601CCD4F885EC5EC81E27CA8DF65B1F989212DFD4B4AF4BFA96280)
 

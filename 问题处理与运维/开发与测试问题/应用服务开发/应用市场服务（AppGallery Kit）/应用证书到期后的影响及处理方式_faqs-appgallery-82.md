@@ -22,6 +22,6 @@
 2. 若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，且通过此证书申请的Profile也会全部失效或吊销。您需要重新申请证书与Profile。
 3. 证书到期是否有通知？ 可以在HarmonyOS 开发者中心平台的用户与访问->个人信息->通知中，开启证书即将过期通知项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NrCC4pLNSyOWHgfeKN-0dA/zh-cn_image_0000002670430911.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5EBFC5BC7490B2FCEA04C6055085694E5ED8AAAF9A05B45DE59285D0851796 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NrCC4pLNSyOWHgfeKN-0dA/zh-cn_image_0000002670430911.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=545FB82AD40397D4C0BC7AEABE9D043190039078A082C1B9144734ED78E1A293 "点击放大")
 4. 如何查看证书指纹的有效期？ 可以在HarmonyOS 开发者中心网站首页，点击"证书、APPID和Profile"查看证书失效日期。
 

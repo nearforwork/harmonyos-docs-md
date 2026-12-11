@@ -36,10 +36,10 @@ Performance Analysis Kit、APMS和智能分析平台三种崩溃信息收集方�
    * 这两种方案都能快速开通一键使用，快速具备应用质量检测能力。而两者的差异在于，APMS侧重正式版本的质量问题检测以及异常数据采集上报多视角展示，智能分析平台则是倾向于应用异常分析。
    * 开通[APMS开通服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apms-faq-0000002271373129)后，APMS可以采集性能指标，帮助快速界定问题范围：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2oHvg8-BTAC873Sn1H4SFg/zh-cn_image_0000002680658384.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=976281B082FB46F7DD0E9FD323E3A6987A7368C477FC1A81B38BD7ED290ACCDD "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2oHvg8-BTAC873Sn1H4SFg/zh-cn_image_0000002680658384.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=33086730F388291E94590AFD72E405176C987658164F120166FBBA3A9D36F9C6 "点击放大")
    * [智能分析平台启动即接入](https://devecoservice.harmonyos.com/activateservice)，数据来源于系统侧上报，无需接入SDK，即可分析查看应用异常：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iWDCL7BGSxaiFAfD0zKWWA/zh-cn_image_0000002680498518.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE5893020D7DCAD824851654F157361DC4C4E3C17F1B14009B6E06C5EB0AB59 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iWDCL7BGSxaiFAfD0zKWWA/zh-cn_image_0000002680498518.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9B70668BD74E3872FDF810D7DC50EE5F7A8C8C94CE00CB94BC3B29CF9256FB "点击放大")
 
 ## 常见FAQ
 

@@ -14,7 +14,7 @@
 
 1. 通过DevEco Studio自带的布局分析能力[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector)查看页面布局，可见页面通过XComponent组件渲染。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/PM1QDnrbQR6Gm-yyaLpG3A/zh-cn_image_0000002628392586.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2F5C13F7D32AE9967FC5F5A9DA2AC0BB15274FF995FCC852250296DCB306CD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/PM1QDnrbQR6Gm-yyaLpG3A/zh-cn_image_0000002628392586.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE458861CEDF5836DD48F9BD79688D3EBBCEBEA251B3286C93FB8D866507FDF "点击放大")
 2. 由于现象是拍照区域大小异常，查询XComponent官方文档中跟大小，宽高，显示区域相关的API，发现通用属性中Width和Height属性以及setXComponentSurfaceRect方法都会影响XComponent的渲染显示区域。
 3. 因此建议检查代码中XComponent的宽高属性及setXComponentSurfaceRect方法中surfaceWidth和surfaceHeight的值设置的是否与设备屏幕宽高一致，如果这些值设置不一致，则会导致拍摄显示区域出现尺寸异常的现象。
 

@@ -4,7 +4,7 @@
 
 应用上架提示应用含有beta版的API，使用的是beta版本的开发工具，但是已经把所有的SDK改成release版本了，而且检查了一遍没有调用beta版API的地方，应该如何检查？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Jh90IZRbS92syY0y3RO1SA/zh-cn_image_0000002628394628.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0004E80EC15ED1FD51016539BAF414B288083CEEBBB840EB3EB0608874CDF06B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Jh90IZRbS92syY0y3RO1SA/zh-cn_image_0000002628394628.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68172CED246D7D233C5A31DE6F2960CC3F9E644F03B7E7B014FC7E956E145BE "点击放大")
 
 ## 解决方案
 

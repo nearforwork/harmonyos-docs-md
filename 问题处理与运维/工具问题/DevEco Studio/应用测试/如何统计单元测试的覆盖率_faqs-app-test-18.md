@@ -10,9 +10,9 @@
 
 ## 解决方案
 
-在执行![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/D4Bm55xWQOWJgSGOXD0TQA/zh-cn_image_0000002658808811.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C76C62743F52AEC8AE95F3C27894E72E8C16E9631CEB65DD54911404CB2C9EE)run with coverage之后，会在对应模块的".test/default/intermediates/test"文件夹路径下生成js_coverage.json和init_coverage.json文件，供后续生成覆盖率报告使用。
+在执行![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/D4Bm55xWQOWJgSGOXD0TQA/zh-cn_image_0000002658808811.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=552C8423BEA8F2BBC2C5A34437B288356ECD3AEFE5A60B6CABE13C98EA788DC6)run with coverage之后，会在对应模块的".test/default/intermediates/test"文件夹路径下生成js_coverage.json和init_coverage.json文件，供后续生成覆盖率报告使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dJtCED-SSqOWRGs2c_XTxw/zh-cn_image_0000002628409546.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FEF67792BB704685B34400B2755D94988A8B6C1919F59C8E999491D00932C25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dJtCED-SSqOWRGs2c_XTxw/zh-cn_image_0000002628409546.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D239E32CBFFDF2E14D45A7456ED36CBA0FD907128C348F4F4F3FE29334E884 "点击放大")
 
 想要整合多个模块的覆盖率报告，可以使用如下命令，将各模块的json文件在命令后使用#拼接。
 
@@ -29,7 +29,7 @@ hvigorw collectCoverage -p projectPath={projectPath} -p reportPath={reportPath} 
 hvigorw collectCoverage -p projectPath=D:/HarmonyProject/CoverageTest -p reportPath=D:/HarmonyProject/CoverageTest/coverage_report -p coverageFile=D:/HarmonyProject/CoverageTest/harModule1/.test/default/intermediates/test/init_coverage.json#D:/HarmonyProject/CoverageTest/harModule1/.test/default/intermediates/test/coverage_data/js_coverage.json#D:/HarmonyProject/CoverageTest/harModule2/.test/default/intermediates/test/init_coverage.json#D:/HarmonyProject/CoverageTest/harModule2/.test/default/intermediates/test/coverage_data/js_coverage.json
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/3VzRLMvuQN-mveUs8pIJkA/zh-cn_image_0000002628569444.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD73405DEB3EBE20F04C9A62FDCCC1E98B2BFB11FE7A3EFF63C1A1689C9500E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/3VzRLMvuQN-mveUs8pIJkA/zh-cn_image_0000002628569444.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE4E01AF015E8AFF33431F1BD7A1F0D930900A52A6B8F5EEBBC98B8C1B24DFFC "点击放大")
 
 ## 常见FAQ
 
@@ -45,7 +45,7 @@ init_coverage.json#bjc_cov_1742528669171.json#bjc_cov_1742528671121.json
 
 Q：Instrument Test如何执行全部测试用例来统计覆盖率？
 
-A：右击ohosTest目录下的test文件夹，选择![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jF0_mJkfQ6O-rdbSyZtRJw/zh-cn_image_0000002658928761.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B6031A0112E972DEC204C6B5FC51CAD11C87664753FD2F4D7FFD08445ED31CC)，可以统计全部测试用例的覆盖率。
+A：右击ohosTest目录下的test文件夹，选择![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jF0_mJkfQ6O-rdbSyZtRJw/zh-cn_image_0000002658928761.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=4782E54006A2AE7CCA81601AAFDB680EA30FB1A142121FEEBA4F8986B980855D)，可以统计全部测试用例的覆盖率。
 
 Q：Local Test用例如何获取单元测试通过率？
 

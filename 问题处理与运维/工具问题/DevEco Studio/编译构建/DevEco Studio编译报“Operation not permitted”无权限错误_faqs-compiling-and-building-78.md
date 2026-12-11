@@ -4,7 +4,7 @@
 
 DevEco Studio安装完成后一直报Operation not permitted无权限，具体报错如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Ah_lnK6jSiGt0JQKarja8Q/zh-cn_image_0000002654797899.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E147960078A5BB6E71FD7976ACD4B5B1D75C88DDA973F2C0F9877AB02254FC57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Ah_lnK6jSiGt0JQKarja8Q/zh-cn_image_0000002654797899.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=90D3ECAEE1C7C5B1897C41EE0D7ED53EEBBAF7B60D726A1D3C46C9B662A7A4B8)
 
 **解决方案**
 

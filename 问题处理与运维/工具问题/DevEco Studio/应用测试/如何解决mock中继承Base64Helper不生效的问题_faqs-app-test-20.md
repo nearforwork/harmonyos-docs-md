@@ -48,7 +48,7 @@ export default function localUnitTest() {
 
 运行报错如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZMqVk2n6QdOuQx48g4hKSg/zh-cn_image_0000002658808815.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=586720C2D023A00D905D2908ECB6FD96C9A9072282293BD127EB7375213771DB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZMqVk2n6QdOuQx48g4hKSg/zh-cn_image_0000002658808815.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4E7394F3BF8872723DDF3061D22E37E5F91F7508AA9EBD2A882682DDB3910F "点击放大")
 
 ## 背景知识
 
@@ -60,11 +60,11 @@ export default function localUnitTest() {
 
 1. 确认mock文件的导出方式和被mock接口的导出方式一致。 查看被mock接口的导出方式，可以用Ctrl+鼠标左键点击被mock的接口。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jL3Zamw2SAiM1ZrOAxM7Qw/zh-cn_image_0000002628409548.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=466FBB1DB50EF3319F6072AB696B90BEED962A002BBD4C2E74568E484DE02550 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jL3Zamw2SAiM1ZrOAxM7Qw/zh-cn_image_0000002628409548.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDCCAE1058CCB0FE8021E72AD532472E61DF2C8D4AF35B19EC0D5995F9048683 "点击放大")
 
    查看mock文件的导出方式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/zJpZTZNxREGJIJxOsu3PVQ/zh-cn_image_0000002628569446.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE341D9CCF99D9F38157F40100408D46E56EF6C3D8D39CE876E9A990F0DE618 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/zJpZTZNxREGJIJxOsu3PVQ/zh-cn_image_0000002628569446.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A38B28F02EAEB9F2501D6A1A66CEC1B968415F037679598FDA6DB98ECE506BC "点击放大")
 
 ## 分析结论
 

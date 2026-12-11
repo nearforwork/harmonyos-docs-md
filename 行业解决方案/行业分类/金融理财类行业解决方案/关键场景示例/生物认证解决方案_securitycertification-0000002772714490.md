@@ -15,7 +15,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Lb3oKagZTiChfZ5BtuKiFg/zh-cn_image_0000002772895664.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0B7CB24C15B026C5531689A2914D2D35F7117E5A10D900605EC3F895DCF02A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Lb3oKagZTiChfZ5BtuKiFg/zh-cn_image_0000002772895664.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEF59ADC42D11FD09062652B75B08C6CB14CFEC85461BF37A4F41485F908CB0 "点击放大")
 
 ## 实现思路
 

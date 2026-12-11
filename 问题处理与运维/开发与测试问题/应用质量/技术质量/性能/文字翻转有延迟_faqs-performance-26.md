@@ -4,7 +4,7 @@
 
 文字翻转有延迟，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MEmSIzjzRs20Eu4YBmfEVw/zh-cn_image_0000002658914391.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E049A26653BB591515E543B941A1F7A765F79E652BF10C55C5FBC5D0B376553B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/MEmSIzjzRs20Eu4YBmfEVw/zh-cn_image_0000002658914391.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=98FAEAFDAAC3E5EC485A9B20B983198F74F744C8910D1B00C765C1CFC99DC7D6 "点击放大")
 
 ## 背景知识
 

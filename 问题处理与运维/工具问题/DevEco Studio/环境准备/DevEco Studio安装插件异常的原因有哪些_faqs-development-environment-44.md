@@ -3,11 +3,11 @@
 ## 问题现象
 
 * 仓库插件地址问题：
-  * 场景一：在DevEco Studio插件市场，通过管理插件存储库添加JetBrains插件市场地址，连接失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2Dpv6-4KRuCjnL_DMdR6rA/zh-cn_image_0000002628405438.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=54449729C58B7226BA6D365B64265FC330B0F4D581056DD1E38B275788A9221F "点击放大")
+  * 场景一：在DevEco Studio插件市场，通过管理插件存储库添加JetBrains插件市场地址，连接失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2Dpv6-4KRuCjnL_DMdR6rA/zh-cn_image_0000002628405438.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D7E66300B96C75AF0625795ACC830B4D9B99B9EED82EC61D8122BE1CB6ACA9 "点击放大")
 
 * 账号登录问题：
   * 场景二：正常安装插件后，在DevEco Studio找不到插件图标，无法使用。
-  * 场景三：DevEco Studio插件市场为空，无法安装插件。问题现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/5aw2PlbLRs6A7zchHqoKvg/zh-cn_image_0000002658924645.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=86727133C1A214A75873661A4296FB7BED03D41ED4C8B87FBF32BF2EDDBCEC4B "点击放大")
+  * 场景三：DevEco Studio插件市场为空，无法安装插件。问题现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/5aw2PlbLRs6A7zchHqoKvg/zh-cn_image_0000002658924645.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA7D3EFB4C66EDDF29E86937E68BA2074CC6A1D2DBB61AF823B094D77016971 "点击放大")
 
 * 兼容性问题：
   * 场景四：从JetBrains插件市场下载插件，通过本地导入插件包的方式安装报错：

@@ -2,14 +2,14 @@
 
 您可切换机型、版本、场景为展示依据，查看各性能指标的统计图表。通过配置具体数据粒度，可查看各指标时间趋势、周同比趋势及日同比趋势折线图，同时支持按机型、版本等条件筛选过滤数据。
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lNejPkF3TYmOnQ8XJ7e7-g/zh-cn_image_0000002751399214.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1A645CAD185B4376EA07847A4AD3BACE958FCD9CF34F0FCBF45F01983DA4A9)，在筛选列表选择需要查看性能数据的游戏。
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/lNejPkF3TYmOnQ8XJ7e7-g/zh-cn_image_0000002751399214.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4ED5AB2F29DCAB417D3278748C275B599E07E565CA5AE906B18895931863D88)，在筛选列表选择需要查看性能数据的游戏。
 2. 点击"质量和运维 > 游戏性能调优 > 游戏性能管理 > 游戏性能分析"，进入游戏性能分析界面，按条件筛选查看性能数据图表，页面展示及指标说明如下。
 
 > 说明
 >
 > HarmonyOS 5.0及以上平台若想查看大厅、团战等不同游戏场景下的性能数据，需要提前集成[游戏场景感知功能](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/gpm-gameperformance-0000001805743909#ZH-CN_TOPIC_0000001805743909__li1820790174814)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zseEAPCwSWGqrx-RQWGwGA/zh-cn_image_0000002518664972.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B3BD1DEB8F273C8BFBBD463582DB0DA5C8ED2FDCB4AEB7EBF15C67EFD01E07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zseEAPCwSWGqrx-RQWGwGA/zh-cn_image_0000002518664972.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC01FAEF2FE8EEE4254A4DD3F51A5A2DDE8F4B1764B06FA8C086C87197E8B63)
 
 |分类|数据项|说明|
 |:-----|:-------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

@@ -25,7 +25,7 @@
 
 通过抓取TCPDump日志进行分析，关键日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/n5WkWa28RbaqG56EArXsWg/zh-cn_image_0000002706380593.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=8118DE3EC996191E8FB83AFE8FC02D42D58001249BE5D6FF65507D24E60D9798 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/n5WkWa28RbaqG56EArXsWg/zh-cn_image_0000002706380593.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FF4A4802A564D3DD8E57BE7153A3AEA396F49E3719622D6B41CF76AD8A5134 "点击放大")
 
 结论如下：
 

@@ -6,9 +6,9 @@
 
 RS树可视化展示功能，可以帮助您直观地了解渲染树结构以及各节点属性，方便您进行问题定位与应用调试。
 
-1. 在主界面左侧选择"整机测试 > RS树可视化展示"，进入RS树可视化展示页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/g5TQqVXNTaW-A5sVtIKE6g/zh-cn_image_0000002780675870.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=635BAB49BC1E91A34667D0775236C3E6735DCEC63BDB20D39D65DF1D738D43D8)
+1. 在主界面左侧选择"整机测试 > RS树可视化展示"，进入RS树可视化展示页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/g5TQqVXNTaW-A5sVtIKE6g/zh-cn_image_0000002780675870.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C575F1D27F26A660726928E19D51CE089BD76C409C47D37317D400F752B50E60)
 
-2. 根据可视化展示需要，执行对应操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XTNh1da3S923kFjkIS9Nsw/zh-cn_image_0000002348294376.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F32BC3734C5D7602DBDA1BC0B1EDC657E8B3B1393FCE616C9035EFC68C0D198)
+2. 根据可视化展示需要，执行对应操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XTNh1da3S923kFjkIS9Nsw/zh-cn_image_0000002348294376.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38DA24A5C027E67D7D0B4295C5FC3810267EDAF41DBD6C9A329A390FB25CBCD)
 
 ## 采集多应用内存数据
 
@@ -20,8 +20,8 @@ RS树可视化展示功能，可以帮助您直观地了解渲染树结构以及
    >
    > 建议内存测试时间不超过**30分钟**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xf-kTunFT5W4YKcULWUoIg/zh-cn_image_0000002810115459.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=403381A9E7589996AF81ED6C732CFBC13E8BFE18022C1A44F4DF5E1A1BCD97F9)
-4. 停止测试后，您可在右侧框中查看应用内存的使用概况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/YGsXjNODTr-yas4E_Fxc1w/zh-cn_image_0000002348294392.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D8862A99879271B8ABCE37C411DAB67C6E4C95AEC2B230EC5DAAFAEEA96CE18)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/xf-kTunFT5W4YKcULWUoIg/zh-cn_image_0000002810115459.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=34BD1DCF22694DB116E6D40705C3307902A0298A1D3517D61058320A0FB95F40)
+4. 停止测试后，您可在右侧框中查看应用内存的使用概况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/YGsXjNODTr-yas4E_Fxc1w/zh-cn_image_0000002348294392.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FD5EA6CCAFC8F2516F05A354F6636FD84E127341FCDCF0146CD36AD22C38993)
 
 ## 查看设备日志
 
@@ -29,6 +29,6 @@ RS树可视化展示功能，可以帮助您直观地了解渲染树结构以及
 
 1. 在主界面左侧选择"整机测试 > 设备日志"进入日志列表页面，点击右上角"获取最新日志"，获取设备最新日志数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/s0GP6Vx-Q46ecXzkw5xz7g/zh-cn_image_0000002780835836.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=11684E1F0F05E3017BBA1831905F53CA908B38369A43D161C4770EF1720A22C3)
-2. 在左侧列表中，您可查看已获取的"系统日志"、"Crash日志"及"Anr信息"相关文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BAiH_TJzSyeaWOBdTBS9Hw/zh-cn_image_0000002348294380.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=234F0791FDE75412866A52F00CD364C47153722447A0A25D0113BDCC0BC25DC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/s0GP6Vx-Q46ecXzkw5xz7g/zh-cn_image_0000002780835836.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C0FDC49BF690EAD49A5B9E73A5DFDC6393863737B745EE5D29034B880BDFF0E)
+2. 在左侧列表中，您可查看已获取的"系统日志"、"Crash日志"及"Anr信息"相关文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BAiH_TJzSyeaWOBdTBS9Hw/zh-cn_image_0000002348294380.png?HW-CC-KV=V1&HW-CC-Date=20261211T004030Z&HW-CC-Expire=31536000000&HW-CC-Sign=845E6FA498E5D94B1F80AEB36E83C5C73473D109CDEA94BAD0F64C36E25EA6C9)
 

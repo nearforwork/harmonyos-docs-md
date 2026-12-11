@@ -6,11 +6,11 @@ Native工程编译时出现以下告警和报错信息。
 
 出现工程目录长度超过250字符的告警，示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/WZ6clvpBRCiewl8jKgBT0Q/zh-cn_image_0000002624638402.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4D8E9B14750E753285E0E2440213938441A219263D69D2438CC4CF1BF15CBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/WZ6clvpBRCiewl8jKgBT0Q/zh-cn_image_0000002624638402.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CD61A7B8693C33210449D2795BF7726E5EF25C7430C0F75C25513E4DF1CB19 "点击放大")
 
 出现编译错误"ninja: error: mkdir(xxx): No such file or directory"。示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Zprcemf5Qs2tbaWmeQHtog/zh-cn_image_0000002654837811.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0402EC0EC7A6D14BE8D18BF14543EF69AE1A8D412AA099FD650076989E01196 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Zprcemf5Qs2tbaWmeQHtog/zh-cn_image_0000002654837811.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=62251720511BBF40F3699818F5659F3193AC90050718C6C3272013A33E8F9E47 "点击放大")
 
 **解决措施**
 
@@ -22,7 +22,7 @@ CMAKE_OBJECT_PATH_MAX默认值为250，如果工程中object file的实际路径
 
 * 方法二：根据对象文件的实际路径长度计算CMAKE_OBJECT_PATH_MAX的大小。 计算公式：CMAKE_OBJECT_PATH_MAX = 总路径长度 - object file目录长度 + 32（CMake哈希值字符数）
 
-  * 总路径长度为 object file directory 长度与 object file 长度之和。object file directory 和 object file 如下图所示，两个长度之和为 297 个字符，具体以实际为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/5ITiGGlURZKs_7ReMsSh3w/zh-cn_image_0000002624478500.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A61F1D0B557A626E5F9A8089635E67C79C96A9FC67E74C1EF661A30AC27D67 "点击放大")
+  * 总路径长度为 object file directory 长度与 object file 长度之和。object file directory 和 object file 如下图所示，两个长度之和为 297 个字符，具体以实际为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/5ITiGGlURZKs_7ReMsSh3w/zh-cn_image_0000002624478500.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC62B1F0FABF7E43C45670154BA8DB9942907DE4B2BE017D99547C927876FE6 "点击放大")
 
   * object file中目录部分长度：示例中"__/__/__/__/__/third-party/rn/ReactCommon/react/renderer/textlayoutmanager"长度为74字符，具体以实际为准。
   * CMake哈希值字符数：CMake将长路径转换为哈希值时，哈希值的长度固定为32。

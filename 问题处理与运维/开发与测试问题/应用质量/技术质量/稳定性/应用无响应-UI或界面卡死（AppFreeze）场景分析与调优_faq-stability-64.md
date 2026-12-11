@@ -12,13 +12,13 @@ AppFreeze主要包含以下两种核心检测机制：
 
 1. [THREAD_BLOCK_6S 应用主线程卡死超时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。
    * 检测原理：系统会周期性地检测应用主线程的任务执行情况。watchdog（看门狗）线程向主线程发送检测任务或检查时间戳。如果主线程正在执行的任务耗时过长，导致在**6秒**内无法处理完当前任务或无法响应看门狗的检测，系统判定主线程卡死。
-   * 触发流程：通常在主线程卡顿达到3秒时，系统会抓取一次瞬时日志（Warning）；若卡顿持续达到6秒，则触发AppFreeze（Event），杀死进程并生成最终故障日志。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1gP2Jq8aRH2jfQLikWJT3A/zh-cn_image_0000002658914221.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCA277F849108D9DB7CB43B285A48CD53F48B1467959D4B588A131A0C4FF995 "点击放大")
+   * 触发流程：通常在主线程卡顿达到3秒时，系统会抓取一次瞬时日志（Warning）；若卡顿持续达到6秒，则触发AppFreeze（Event），杀死进程并生成最终故障日志。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1gP2Jq8aRH2jfQLikWJT3A/zh-cn_image_0000002658914221.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E567F679620E7DE26CD610F362CC0B5D29E674020FC47CA5FC49C6954AD5A2 "点击放大")
 
 2. [APP_INPUT_BLOCK 用户输入响应超时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#日志差异性信息)。
 
    **检测原理** ：当用户对设备进行操作（如点击屏幕、按键）时，多模输入服务（Multimodal Input Service）会将事件派发给应用。如果应用的主线程在收到输入事件后，超过**5秒**仍未反馈处理结果（即未完成事件分发回调），系统认为该应用无法响应用户输入，触发输入阻塞故障。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/YuMkQfSRTkqXv8c_9SYyoA/zh-cn_image_0000002658794265.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2B5A48811EBC912A41075F690237053B8F8719EA9D90CA1AEFCC2BCD91AE55 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/YuMkQfSRTkqXv8c_9SYyoA/zh-cn_image_0000002658794265.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF8060A7D385121C440EB7C4DC066074BBC44941C75F63B43C19E8EB9310260 "点击放大")
 
 ## 问题定位
 

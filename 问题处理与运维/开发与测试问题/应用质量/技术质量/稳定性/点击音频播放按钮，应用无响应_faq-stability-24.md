@@ -7,7 +7,7 @@
 ## 背景知识
 
 * [AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/media-kit-intro#avplayer)主要工作是将Audio/Video媒体资源（比如mp4/mp3/mkv/mpeg-ts等）转码为可供渲染的图像和可听的音频模拟信号，并通过输出设备进行播放。
-* AVPlayer播放状态变化示意图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/634gN2n1RvuhqBdNTZpVdA/zh-cn_image_0000002628554884.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EFED22C071D770CC1F32BDFF93C0B10DAB30C40067A9CD415649833BEFEF8A5 "点击放大")
+* AVPlayer播放状态变化示意图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/634gN2n1RvuhqBdNTZpVdA/zh-cn_image_0000002628554884.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A1E341EF821459ED59DA217F26D634EAB51681D25434DC7B3B52BABD41014AF "点击放大")
 
 * 每个状态的状态码如下：
 

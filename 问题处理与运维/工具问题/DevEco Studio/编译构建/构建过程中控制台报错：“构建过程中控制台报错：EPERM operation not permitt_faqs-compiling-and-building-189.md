@@ -4,7 +4,7 @@
 
 在windows系统使用DevEco Studio在编译构建工程或module时，编译构建报错，控制台显示错误信息：EPERM: operation not permitted, symlink 'xxxxxxxx' -> 'xxxxxxx'......，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ibQ6-cJ1Qbub1JippyTJ8g/zh-cn_image_0000002654838017.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8221D8FB0D3772783F82842BED60B8A2E42DF65FCF5FC819F1EA04B54FA783C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ibQ6-cJ1Qbub1JippyTJ8g/zh-cn_image_0000002654838017.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=335B3D70DFCEF5696363A1FD95577F09C1D127A59DF88B2D1334D7566EE98A99)
 
 **可能原因**
 

@@ -297,7 +297,7 @@
 
 通过签订本协议，您同意接受以下自行开票的发票样本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/A9L1anXQSXGyAw5OcJeqcA/zh-cn_image_0000002794449493.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3F99190A09475599A2941D944D0D5B6635173D59B2BAA6FFCB87382F77238D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/A9L1anXQSXGyAw5OcJeqcA/zh-cn_image_0000002794449493.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC8AC48834DBEF731B1B4AE213A87FFC590CF32B06AF97F874120C29342BEFA)
 
 ## 附件F 华为代扣代缴税金
 

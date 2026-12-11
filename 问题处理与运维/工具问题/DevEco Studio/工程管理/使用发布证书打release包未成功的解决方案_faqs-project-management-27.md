@@ -36,5 +36,5 @@ Q：上架时报错：当前软件包存在有调试信息，不允许上架发�
 
 A：通过DevEco Studio界面配置Build Mode选项，点击右上角运行/调试配置旁的圆点图标选择构建模式，检查Build Mode是否设置为release模式，若非release模式请尝试选择release模式后重新编译生成app包。因为Build Mode默认情况下为<Default>选项，选择此项，构建APP包使用release构建模式；构建HAP/HSP/HAR包使用debug构建模式，当应用中存在HAR模块依赖时会导致出现此问题现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c88DZD2DSjK9J2rHl6iu8g/zh-cn_image_0000002628408060.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=D09CA249F86DDECCA7C1E6EE0D01D8784BC5940FF702FC73B231A52CD7172BEB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c88DZD2DSjK9J2rHl6iu8g/zh-cn_image_0000002628408060.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCAA927D50FCB996BC8846EBF701BF33A8AF8A0DAC5189529265AFCAF8B25B48 "点击放大")
 

@@ -4,7 +4,7 @@
 
 应用元服务在设备上打开时，右上角胶囊（menuBar）与应用组件重叠遮挡。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QFbKWLAbT7aftlK_soa4WQ/zh-cn_image_0000002658797757.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E304D0912321788DEDC9FA6194469C1DF301D2EE449B1E9056AB5F0937ECBA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QFbKWLAbT7aftlK_soa4WQ/zh-cn_image_0000002658797757.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B81A9A75C698E59A6C56109982B3174EF2F64436B99F607663F1E6A95F19968 "点击放大")
 
 ## 背景知识
 

@@ -8,7 +8,7 @@ srcPath字段配置值必须为相对路径。
 
 开发者在hvigorconfig.ts文件中使用includeNode方法时，srcPath必须是相对路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZXwhFZB4TF-qRynNdb5wOQ/zh-cn_image_0000002654837933.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF42EA1BA6BB28D5451A174DC83C53569F4E03AADC30B27E9BCA183B2ADA10A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZXwhFZB4TF-qRynNdb5wOQ/zh-cn_image_0000002654837933.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5A5A864B2B05551C558C11F30B7B558A6C4A8CA64400F6B5AECCB507178543)
 
 **解决措施**
 

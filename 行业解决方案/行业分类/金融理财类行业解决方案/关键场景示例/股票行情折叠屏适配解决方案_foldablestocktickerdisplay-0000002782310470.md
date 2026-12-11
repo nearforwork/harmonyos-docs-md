@@ -1,38 +1,111 @@
 # 股票行情折叠屏适配解决方案
 
-## 场景介绍
+## 概述
 
-折叠屏、平板等宽屏设备展开后，屏幕宽度远大于手机竖屏，股票行情应用若仍按单栏布局呈现，会出现信息密度不足、K线可读区域过大而详情信息远离视线、多只股票对比需要来回切换等问题。本方案面向宽屏设备的股票行情展示，提供以下能力：
+折叠屏、平板等宽屏设备展开后，屏幕宽度远大于手机竖屏，股票行情应用若仍按单栏布局呈现，会出现K线可读区域过大、详情信息远离视线、多只股票对比需要来回切换的问题。本方案围绕三类高频场景，提供随窗口宽度自适应的行情浏览能力：
 
-* **侧边栏选股浏览**：自选股列表以侧边栏承载，宽窗下推挤让位（Embed），窄窗（如系统分屏下的主窗）自动切换为浮层叠加（Overlay），收起后K线铺满整个内容区。
-* **平行视界双股分栏对比**：基于平行视界购物模式（navigationSplit），在右栏个股页的详情栏内发起横向对比，两栏分别渲染两只股票的完整个股页；点击侧边栏列表按"左点右出"切换右栏股票，逐层返回至铺满浏览态。
-* **独立窗口**：AI分析以独立UIAbility（multiton多实例）拉起，通过StartOptions指定分屏比例进入右半屏，与主窗互不挤压；重复拉起先广播关闭存量实例再创建新实例。
+* **宽窄窗自适应选股与行情浏览**：自选股列表以侧边栏承载，宽窗推挤让位（Embed），窄窗浮层叠加（Overlay），收起后K线铺满内容区。
+* **宽屏双股对比**：基于平行视界购物模式，在右栏个股页的详情栏内发起横向对比，两栏分别渲染两只股票的完整个股页；点击侧边栏按"左点右出"切换右栏股票，逐层返回至铺满浏览态。
+* **AI分析窗口并行**：AI分析以独立UIAbility（multiton多实例）拉起，通过StartOptions进入系统分屏右半屏，与主窗并行查看且互不挤压。
 
-本文提供的是宽屏金融行情展示的框架，不是一款完整的行情产品。示例中的股票数据、AI应答均为本地模拟，仅用于演示交互，不涉及真实行情接口、账号体系或交易链路。
+示例中的股票数据与AI应答均为本地模拟，仅用于演示交互，不涉及真实行情接口、账号体系或交易链路。侧边栏可替换为持仓、条件单列表，对比页可替换为基金、债券等可对比标的，独立窗口也可承载资讯、下单确认等需要与主窗并行查看的内容。
 
-框架里的每个位置都可以替换成开发者自己的业务：侧边栏可以放自选、持仓或条件单列表；右栏对比页可以换成基金、债券或其他可对比标的内容；独立窗口也不限定为AI助手，如果应用里没有AI功能，这个窗口可以承载资讯、下单确认、客服会话等其他需要与主窗并行查看的内容。开发者按自己的业务场景配置数据源与页面内容即可。
+## 宽窄窗自适应选股与行情浏览
 
-## 效果预览
+### 场景描述
 
-单屏效果：
+直板机竖屏下侧边栏默认收起，自选股列表从左滑出为浮层，选中股票后K线与详情占满屏幕；折叠屏展开或平板横屏时侧边栏常驻左侧推挤让位，K线、成交量与近120日涨跌分布按剩余宽度重新排版；系统分屏把主窗压到半屏时自动退回浮层，K线不因侧边栏展开被压缩。宽屏下指针移到K线上时，十字游标线跟随并高亮对应交易日。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/zVChty5_R1WeZDzRuHDZzA/zh-cn_image_0000002782310934.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01E9011AA386A4070ABB913BC9AA70A610E58721956526D43779FB1D31D6E69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-aBIfvzlSaaSFQRkn466KA/zh-cn_image_0000002834354367.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9995A8935EC17B7A136B1004AAB7C7E8C4852BD522CAA03B67ECC37A89AB7B2 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/awCbmgSGTGqu2N7Onwg5WQ/zh-cn_image_0000002834354369.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF27DD8DD815B0EE85E34936C03310A910FFB8013FEC9EA95EC587B850A901D1 "单击放大")
 
-折叠屏效果：
+### 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/_xS_apDEQz61ThMHhsRygg/zh-cn_image_0000002782471118.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E51ED3FE15B8547530B7A9C2936BE9A843523589DBC82646D86D42C876A2E2 "点击放大")
+侧边栏由SideBarContainer承载，根容器通过onAreaChange实时跟踪窗口宽度，以700vp为界在Embed与Overlay之间切换类型；显隐状态统一收敛到应用级状态，顶栏开关、内容区点击与左滑手势都改写同一个状态。K线由Canvas按当前画布宽高全量计算布局，可见蜡烛数、价格区间、成交量与日期轴分区全部由宽度推导，栏宽变化时只重绘不重建组件。
 
-三折叠效果：
+游标按横坐标反算可见蜡烛索引，绘制十字线与高亮蜡烛，指针离开画布即清除；索引回调给详情与AI解读复用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vDBDFneMSxmcfAy47VWQMg/zh-cn_image_0000002811750675.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD47B5349802A03DE95079DDD68FC103A41DCD35C822360ADA7DEEEE0355917 "点击放大")
+### 开发步骤
 
-## 实现思路
+1. 侧边栏容器根据窗口宽度切换类型，浮层模式需要不透明底色，避免K线从侧边栏下方透出。
 
-1. **平行视界购物模式。**
+   ```ts
+   SideBarContainer(this.overlaySidebar ? SideBarContainerType.Overlay : SideBarContainerType.Embed) {
+     // Sidebar: watchlist panel
+     Column() {
+       StockListPanel({
+         onPickStock: (id: string): void => {
+           this.tapOpenStock(id);
+         },
+         onCompare: (id: string): void => {
+           this.compareFromNav(id);
+         },
+         onAskAi: (id: string): void => {
+           this.askFromPalette(id);
+         }
+       })
+     }
+     .width('100%')
+     .height('100%')
+     // Overlay float needs opaque background to stay readable above the chart
+     .backgroundColor(Theme.BG_PAGE)
+   ```
 
-   在module.json5的easyGo字段声明easy_go配置文件（$profile:easy_go，文件位于resources/base/profile），宽窗与方窗都使用navigationSplit购物模式（mode: 0）：栈顶页面渲染在右栏，次栈顶渲染在左栏，右栏内容变化推动左栏让位，形成连续的对比体验。enableInSplitScreen保证AI窗口以系统分屏拉起后平行视界仍然生效。
+2. 关闭内置控制按钮与autoHide，侧边栏显隐完全由应用状态驱动，避免内置交互与业务状态不同步。
 
-   ```screen
+   ```ts
+   .sideBarWidth(Breakpoint.SIDEBAR_WIDTH)
+   .showSideBar(appStore.sidebarShow)
+   .minContentWidth(320)
+   // No built-in divider drag (autoHide off): Embed opens/closes only via the top-bar toggle;
+   // the overlay drawer also dismisses via tap-outside (content onClick) and swipe-left (panel pan)
+   .autoHide(false)
+   // Hide built-in control button, sidebar toggles only from top bar
+   .showControlButton(false)
+   ```
+
+3. 根容器跟踪窗口宽度，作为Overlay与Embed的判定依据。
+
+   ```ts
+   .onAreaChange((_oldArea: Area, newArea: Area) => {
+     this.winW = newArea.width as number;
+   })
+   ```
+
+4. K线按画布宽高推导可见区域，栏宽变化后直接按新尺寸重绘。
+
+   ```ts
+   const visibleCount: number = Math.min(Math.max(Math.floor((w - LEFT_PAD - RIGHT_PAD) / 10), 30), all.length);
+   const startIdx: number = all.length - visibleCount;
+   const plotW: number = w - LEFT_PAD - RIGHT_PAD;
+   const step: number = plotW / visibleCount;
+   const bodyW: number = Math.max(step * 0.6, 1.5);
+   const candleH: number = h * CANDLE_AREA_RATIO;
+   const volTop: number = h * (CANDLE_AREA_RATIO + 0.02);
+   const volH: number = h * VOLUME_AREA_RATIO;
+   const dateTop: number = h - h * DATE_AREA_RATIO;
+   ```
+
+## 宽屏双股对比
+
+### 场景描述
+
+三折叠完全展开后，左栏为浏览股、右栏为对比股，两栏各自渲染K线、指标与详情，双击任一栏可收起该栏详情让K线占满整栏。点击侧边栏按"左点右出"切换右栏股票，右栏发起对比后原股票留在左栏，逐层返回至栈空时回到铺满的浏览态。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9kjRV4q8TZKaKo1vHR6fYQ/zh-cn_image_0000002806114966.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164DCB5834FA498B2FC46157280BD5640177BAE04D3025A7B9783EC7DDADE43 "单击放大")
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/nUNF4CQIRDOabvcyvTK2dw/zh-cn_image_0000002805955048.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39F51DAD63120717FBB859E1229051E98D1F120DEDAADB68E4BCE39E67EAE9C "单击放大")
+
+### 实现原理
+
+平行视界由easyGo配置的navigationSplit购物模式（mode: 0）提供：栈顶页面渲染在右栏，次栈顶渲染在左栏，右栏内容变化推动左栏让位。Navigation不常驻，由对比状态决定是否挂载，避免空栈时也分出一个占位右栏。
+
+左右栏显示哪只股票不引入额外业务状态，按栈深度推导：栈空为铺满浏览态，深度1为对比初始态（左栏镜像浏览股），深度2及以上取栈顶两只股票。
+
+### 开发步骤
+
+1. 在easyGo配置文件中声明宽窗与方窗都使用购物模式，并允许在系统分屏下继续生效。
+
+   ```json
    {
      "common": {
        "displayModeOptions": {
@@ -55,11 +128,9 @@
    }
    ```
 
-2. **条件挂载Navigation。**
+2. 按对比状态条件挂载Navigation：无对比股票时个股页直接铺满内容区，进入对比后才挂载并分栏。
 
-   navigationSplit下Navigation一旦挂载，宽窗中必然分栏（空栈也会分出一个占位右栏），所以分栏开关不能依赖配置，而由业务状态控制组件挂载：没有对比股票时直接渲染个股页铺满内容区；进入对比后挂载Navigation，navBar渲染浏览股作为左栏，栈顶对比页渲染在右栏。
-
-   ```screen
+   ```ts
    Stack() {
      // Browse mode: no Navigation mounted, stock page fills the content area
      if (appStore.compareStockId === '') {
@@ -68,7 +139,8 @@
          showBack: false,
          onCompare: (id: string): void => {
            this.compareFromNav(id);
-         }
+         },
+         onAnalyzeDay: analyzeDay
        })
      }
      // Compare mode: Navigation mounted, parallel view splits into two columns
@@ -81,16 +153,17 @@
            stockId: appStore.navStockId,
            showBack: false,
            showCompare: false,
-           backPlaceholder: true
+           backPlaceholder: true,
+           onAnalyzeDay: analyzeDay
          })
        }
        .hideTitleBar(true)
        .navDestination(pageMap)
        // Layout mode is centralized in compareNavMode (AI-docked narrow window goes Stack single column);
-       // drag range clamped to [120, 560] to avoid degenerate navBar widths
+       // the navBar keeps half of the content column so both compare columns stay equal width
        .mode(this.compareNavMode)
-       .navBarWidth(this.overlaySidebar ? '50%' : 240)
-       .navBarWidthRange([120, 560])
+       .navBarWidth(this.compareNavWidth)
+       .navBarWidthRange([120, this.compareNavWidth])
        .layoutWeight(1)
        .backgroundColor(Theme.BG_PAGE)
      }
@@ -113,61 +186,56 @@
      }))
    ```
 
-   左右栏各自显示哪只股票不需要额外的业务状态，按栈结构推导即可：
-   * 栈空：浏览态，个股页铺满内容区；
-   * 栈深为1：浏览股镜像在左栏，栈顶在右栏；
-   * 栈深大于等于2：次栈顶在左栏，栈顶在右栏。
+3. 栈操作与系统返回手势后统一按栈深度推导左右栏股票，浏览态只切浏览股不产生路由跳转。
 
-   每次push、replace、pop以及系统返回手势后统一刷新一次这个推导结果。列表在浏览态只切浏览股（不产生路由跳转），在对比态用replacePathByName替换右栏股票，表现为"左点右出"。返回键只在右栏栈顶页显示，避免左栏出现一个实际会弹掉右栏的返回键。
-3. **侧边栏宽窄窗自适应。**
-
-   侧边栏用SideBarContainer承载。宽窗用Embed推挤让位，不遮挡K线；窗口窄于700vp（AI分屏后的半屏主窗、折叠屏半展开等形态）切换为Overlay浮层叠加，K线不因侧边栏展开而被压缩。浮层模式下侧边栏需要不透明底色，避免K线从侧边栏下方透出：
-
-   ```screen
-   SideBarContainer(this.overlaySidebar ? SideBarContainerType.Overlay : SideBarContainerType.Embed) {
-     // Sidebar: watchlist panel
-     Column() {
-       StockListPanel({
-         onPickStock: (id: string): void => {
-           this.tapOpenStock(id);
+   ```ts
+   public syncViewFromStack(stack: NavPathStack): void {
+     const names: string[] = stack.getAllPathName();
+     const ids: string[] = [];
+     // Collect at most two stock ids from stack top
+     for (let i: number = names.length - 1; i >= 0 && ids.length < 2; i--) {
+       if (names[i].startsWith('stock_')) {
+         const p: string = stack.getParamByIndex(i) as string;
+         if (typeof p === 'string' && p !== '') {
+           ids.push(p);
          }
-       })
+       }
      }
-     .width('100%')
-     .height('100%')
-     // Overlay float needs opaque background to stay readable above the chart
-     .backgroundColor(Theme.BG_PAGE)
+     const right: string = ids.length > 0 ? ids[0] : '';
+     const left: string = ids.length > 1 ? ids[1] : '';
+     if (right === '') {
+       // Stack empty: browse mode, page fills the area
+       this.compareStockId = '';
+       this.mainStockId = this.navStockId;
+     } else if (left === '') {
+       // Depth 1: compare initial state, browse stock mirrors as left column
+       this.compareStockId = right;
+       this.mainStockId = this.navStockId;
+     } else {
+       // Depth >= 2: push state, second top is left column
+       this.compareStockId = right;
+       this.mainStockId = left;
+     }
+   }
    ```
 
-   侧边栏显隐统一收敛到appStore.sidebarShow，窄窗启动与AI拉起前都能直接收起。内置控制按钮与autoHide关闭后，收起由内容区的点击和左滑显式接管：
+## AI分析窗口并行
 
-   ```screen
-   .sideBarWidth(Breakpoint.SIDEBAR_WIDTH)
-   .showSideBar(appStore.sidebarShow)
-   .minContentWidth(320)
-   // No built-in divider drag (autoHide off): Embed opens/closes only via the top-bar toggle;
-   // the overlay drawer also dismisses via tap-outside (content onClick) and swipe-left (panel pan)
-   .autoHide(false)
-   // Hide built-in control button, sidebar toggles only from top bar
-   .showControlButton(false)
-   ```
+### 场景描述
 
-   窗口宽度由根容器onAreaChange实时跟踪，作为Overlay/Embed的判定依据：
+在个股页点击顶栏"唤起AI"，分析窗口以系统分屏右半屏拉起，主窗保持在左侧继续看盘，AI窗口读取当前股票上下文完成问答；重复唤起时先关闭存量实例再创建新实例，不叠加多个分析窗口。设备不支持分屏参数时，窗口退化为贴右的窄条浮动窗。
 
-   ```screen
-   .onAreaChange((_oldArea: Area, newArea: Area) => {
-     this.winW = newArea.width as number;
-   })
-   ```
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/68L9YZvaQRKxTevmoK9vGw/zh-cn_image_0000002805954834.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6370131606A3C8113CAA9D51E7C9D896C848D5BA2CB93B8830CDE72C0E9959 "单击放大")
 
-   顶栏放在点击区之外，点它不会误收起；浮层里选中股票后主动收起，让K线立即可见。
-4. **独立窗口分屏。**
+### 实现原理
 
-   应用中部分业务可以通过独立UIAbility承载，launchType配置为multiton，module.json5开启removeMissionAfterTerminate，窗口终止后自动移除任务栈。拉起时先广播事件让存量实例自关闭（multiton不会复用已有实例），再用StartOptions声明WINDOW_MODE_SPLIT_SECONDARY与等分比例进入右半屏；占去半屏后主窗放不下侧边栏，拉起前先收起侧边栏。
+AI窗口由独立UIAbility承载，launchType配置为multiton保证每次拉起都是新实例；拉起前先广播强制关闭事件清理存量窗口，再用StartOptions声明分屏模式与等分比例。分屏参数不被支持时回退为普通拉起，由窗口几何计算把窗口压成贴右窄条。主窗与AI窗各自设置全屏布局并各自读取避让高度，避让值按窗口隔离。
 
-   本示例以AI分析窗口进行举例，AI对话回复基于关键词路由生成，用于演示交互链路。
+### 开发步骤
 
-   ```screen
+1. 拉起AI窗口前先广播关闭存量实例，再用StartOptions声明分屏模式与等分比例，失败时回退为普通拉起。
+
+   ```ts
    /** Launch a standalone AI instance (multiton), preferably presented as the right half of a split screen. */
    public static async startAiPanel(): Promise<boolean> {
      const now: number = Date.now();
@@ -179,6 +247,20 @@
      if (ctx === undefined) {
        hilog.error(DOMAIN, TAG, 'mainUiContext not found');
        return false;
+     }
+     // Snapshot the main window before the split pair forms: once split, the system may resize or dock the main window
+     // and not put it back when the AI window closes
+     const mainWin: window.Window | undefined = AppStorage.get<window.Window>('mainWindowRef');
+     if (mainWin !== undefined) {
+       try {
+         const status: window.WindowStatusType = mainWin.getWindowStatus();
+         if (status !== window.WindowStatusType.SPLIT_SCREEN && status !== window.WindowStatusType.MINIMIZE) {
+           AppStorage.setOrCreate<window.Rect>('mainRectBeforeSplit', mainWin.getWindowProperties().windowRect);
+           AppStorage.setOrCreate<window.WindowStatusType>('mainStatusBeforeSplit', status);
+         }
+       } catch (e) {
+         hilog.warn(DOMAIN, TAG, 'snapshot main window failed: %{public}s', JSON.stringify(e));
+       }
      }
      // Close existing AI instance first, multiton never reuses
      emitAppEvent(AppEventId.AI_FORCE_CLOSE, { reason: 'relaunch' });
@@ -213,86 +295,50 @@
    }
    ```
 
-5. **其他能力。**
-   * **双击专注**：双击任意一栏的K线收起该栏详情，K线连同标题行占满整栏，再双击恢复；双栏对比时左右栏各自独立。布局切换由宿主个股页持有，Canvas只上抛双击事件，切换时实例不销毁、靠约束变化重绘，同一只股票始终只有一份绘制逻辑。
-   * **K线自适应重绘**：Canvas按当前画布宽高全量计算布局，可见蜡烛数、价格区间、成交量与日期轴分区都随宽度推导，栏宽变化（侧边栏展开收起、分栏推挤、专注切换）直接重绘，不需要多套绘制代码。
-   * **沉浸式底色穿透**：主窗与独立窗各自设置全屏布局，底色穿透状态栏与导航条，内容按避让高度留白；避让值按窗口隔离，避免分屏时两个窗口互相覆盖。
+2. 主窗与AI窗各自设置全屏布局，按避让高度留白，避让值按窗口隔离避免分屏时互相覆盖。
+
+   ```ts
+   /**
+    * Immersive layout: the window draws full screen (background extends under the status bar and navigation bar),
+    * with content inset by the UI layer according to the avoid heights. Avoid heights (vp) are written to appStore
+    * and updated dynamically via avoidAreaChange (split screen / foldable state changes).
+    */
+   private async setupImmersive(): Promise<void> {
+     try {
+       const w: window.Window = await window.getLastWindow(this.context);
+       this.mainWindow = w;
+       // Shared with AiAbilityLauncher so it can snapshot the main window before a split pair forms
+       AppStorage.setOrCreate<window.Window>('mainWindowRef', w);
+       w.setWindowLayoutFullScreen(true);
+       w.setWindowSystemBarProperties({ statusBarContentColor: '#182431' });
+       this.refreshAvoidArea(w);
+       this.avoidAreaCb = (): void => {
+         this.refreshAvoidArea(w);
+       };
+       w.on('avoidAreaChange', this.avoidAreaCb);
+     } catch (err) {
+       // ...
+     }
+   }
+
+   private refreshAvoidArea(w: window.Window): void {
+     try {
+       const density: number = display.getDefaultDisplaySync().densityPixels;
+       const sys: window.AvoidArea = w.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM);
+       const nav: window.AvoidArea = w.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR);
+       appStore.topAvoidVp = Math.ceil(sys.topRect.height / density);
+       appStore.bottomAvoidVp = Math.ceil(nav.bottomRect.height / density);
+     } catch (err) {
+       // ...
+     }
+   }
+   ```
 
 ## 环境准备
 
-* 本示例基于DevEco Studio 7.0.0 Release版本进行编译运行。
-* 本示例基于API Version 26 Release版本进行开发与验证。
-
-## 工程目录
-
-```ts
-├──entry/src/main/ets                             // 代码区
-│  ├──aiability
-│  │  └──AiAbility.ets                            // AI独立窗口Ability（multiton）
-│  ├──common
-│  │  ├──Breakpoint.ets                           //断点与尺寸常量
-│  │  ├──Lang.ets                                 // 系统语言判断与字符串资源解析
-│  │  └──Theme.ets                                //亮色主题色值
-│  ├──components
-│  │  ├──AiPanelView.ets                          //AI对话面板（气泡+输入）
-│  │  ├──KLineChart.ets                           // Canvas自适应K线（双击专注）
-│  │  ├──StockDetailPanel.ets                     // 个股详情（价格/分布/对比入口）
-│  │  ├──StockListPanel.ets                       // 自选股列表
-│  │  └──TopBar.ets                               // 顶栏（侧边栏开关/AI入口）
-│  ├──data
-│  │  └──MockStockData.ets                        // 模拟行情数据
-│  ├──entryability
-│  │  └──EntryAbility.ets                         // 主窗Ability（沉浸式避让）
-│  ├──entrybackupability
-│  │  └──EntryBackupAbility.ets                   // 备份框架Ability（模板默认）
-│  ├──event
-│  │  └──AppEvents.ets                            // 进程内事件（AI_FORCE_CLOSE等）
-│  ├──model
-│  │  ├──AiTaskModel.ets                          // AI会话模型
-│  │  └──StockTypes.ets                           //股票实体与K线数据类型
-│  ├──pages
-│  │  ├──AiPanelPage.ets                          // AI窗口页面（独立避让）
-│  │  └──Index.ets                                // 主页面（侧边栏+条件挂载Navigation）
-│  ├──service
-│  │  ├──AiAbilityLauncher.ets                    //AI窗口拉起封装
-│  │  ├──MockAiService.ets                        // 模拟AI应答（文案取自字符串资源）
-│  │  └──WindowGeometry.ets                       // 浮动窗贴右布局
-│  └──store
-│     └──AppStore.ets                             // 进程级业务状态（栈同步）
-├──entry/src/main/module.json5                    //Ability配置
-└──entry/src/main/resources                       // 应用资源目录
-   ├──base
-   │  ├──element
-   │  │  ├──color.json                            //颜色资源（主窗与AI窗启动背景）
-   │  │  └──string.json                           // 默认文案
-   │  ├──media                                    // 应用图标与侧边栏图标
-   │  └──profile
-   │     ├──backup_config.json                    // 备份配置
-   │     ├──easy_go.json                          //平行视界购物模式配置
-   │     └──main_pages.json                       //页面路由清单
-   ├──dark/element
-   │  └──color.json                               // 深色启动窗背景
-   ├──en_US/element
-   │  ├──color.json                               // 启动窗背景色（英文目录）
-   │  └──string.json                              // 英文文案
-   └──zh_CN/element
-      ├──color.json                               // 启动窗背景色（中文目录）
-      └──string.json                              //中文文案
-```
-
-## 参考文档
-
-[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-sidebarcontainer)
-
-[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)
-
-[Canvas](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-canvas)
-
-[window（窗口管理）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-window)
-
-[UIAbility内组件启动模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-launch-type)
-
-[平行视界](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-easygo-parallel)
+* 本方案基于DevEco Studio 26.0.0 Release版本进行编译运行。
+* 本方案基于API Version 26 Release版本进行开发与验证。
+* 支持设备类型：直板机/平板/折叠屏/PC。
 
 ## 示例代码
 

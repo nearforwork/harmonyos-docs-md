@@ -4,7 +4,7 @@
 
 本地模拟器启动后，运行工程到模拟器，提示"Failed to get the device apiVersion"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BwR9O1NtT32WIrTO4GL7iQ/zh-cn_image_0000002654798111.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=68856B96DEC2E1F229EF1ADB42E39D1A67D6F755BA464DDECE11345846F8AC0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BwR9O1NtT32WIrTO4GL7iQ/zh-cn_image_0000002654798111.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FA989CCE406411A31628F262CA3AA96A26F077AAB61E56D5C9FFBC5B3F2112)
 
 **解决措施**
 
@@ -17,5 +17,5 @@
   ./hdc kill -r
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BLdV_VsDQ7exSsHT_e2pDA/zh-cn_image_0000002624638658.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F15257E8D963819E59F60BC72D2141D6F2DDDE9102F8A339359E141D29D216)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BLdV_VsDQ7exSsHT_e2pDA/zh-cn_image_0000002624638658.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=21012EBA7F65E05C5F57984895F9C7FD1C5D96E4A32C610A01E5FE49E820DA91)
 

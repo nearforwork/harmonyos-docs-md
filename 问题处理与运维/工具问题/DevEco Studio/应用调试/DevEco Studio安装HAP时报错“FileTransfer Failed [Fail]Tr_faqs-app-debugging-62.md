@@ -4,7 +4,7 @@
 
 DevEco Studio安装HAP时报错"FileTransfer Failed: [Fail]Transfer Stop at:XXX, Reason: no space left on device"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/kI9TGqMaQ22aSE6ug16WMw/zh-cn_image_0000002624478802.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5281BFF95668274CAFD6F10A3CA95C1086382959EA8A1CA7EC19258EAD63FC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/kI9TGqMaQ22aSE6ug16WMw/zh-cn_image_0000002624478802.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=AABFE7CE272258C35E0A3DE62A023C5D6244C6A40E2DA06BA22C31DD1B61711A)
 
 **解决措施**
 

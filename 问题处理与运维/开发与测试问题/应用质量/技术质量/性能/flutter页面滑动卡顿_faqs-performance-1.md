@@ -44,22 +44,22 @@
 * **场景一** ：
 
   以某应用Flutter页面滑动卡顿为例，定位过程如下：
-  1. 使用Profiler Frame分析能力抓取该过程的Trace信息，根据H:touchEventDispatch泳道的Trace点找到页面滑动的过程，并点击Frame泳道下的子泳道Display Vsync可看到该过程的屏幕刷新率为119，Flutter页面各线程的单帧处理时间需控制在8.3ms以内，否则会出现滑动卡顿的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/xWE2ocz9SkeKnNqLY7pXXA/zh-cn_image_0000002658914251.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=6364AA5403D2464F59005BEB4EBEC42D300A5D6FB4BCCB9AFF72AA70EE3C1A6C "点击放大")
+  1. 使用Profiler Frame分析能力抓取该过程的Trace信息，根据H:touchEventDispatch泳道的Trace点找到页面滑动的过程，并点击Frame泳道下的子泳道Display Vsync可看到该过程的屏幕刷新率为119，Flutter页面各线程的单帧处理时间需控制在8.3ms以内，否则会出现滑动卡顿的问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/xWE2ocz9SkeKnNqLY7pXXA/zh-cn_image_0000002658914251.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E4C3D290D9E0C44997DD7032043225F543AFDC3152ECC2198EE0816764CBFE "点击放大")
 
-  2. 查看页面滑动附近ui线程的Trace信息，发现ui线程在进行绘制时耗时较长，平均一帧绘制耗时达到39ms左右，远远超出了8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6tF9kdL8RJWM96v5FGMGsg/zh-cn_image_0000002658794299.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=266DBDF8A16EFA968B970CCF736DF082949C76D690D23785616B60E34162B156 "点击放大")
+  2. 查看页面滑动附近ui线程的Trace信息，发现ui线程在进行绘制时耗时较长，平均一帧绘制耗时达到39ms左右，远远超出了8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/6tF9kdL8RJWM96v5FGMGsg/zh-cn_image_0000002658794299.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DADF2CD99238142FE5A614AD41207A417F7290058D51077D8D0CF353657C31 "点击放大")
 
-  3. 在Callstack泳道的ui[65405]子泳道中查看ui线程单帧绘制时的调用栈，发现耗时主要集中在libapp.so文件，该文件是由应用Dart业务代码打包生成的，因此此处耗时与应用业务逻辑有关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hqI95i2ORFCGboEX1rzyuQ/zh-cn_image_0000002628554936.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D25CA57C351D20C4260120EDBFC33A5D0E8AE18E4CD6B3308F5AE4CA45F3AFB "点击放大")
+  3. 在Callstack泳道的ui[65405]子泳道中查看ui线程单帧绘制时的调用栈，发现耗时主要集中在libapp.so文件，该文件是由应用Dart业务代码打包生成的，因此此处耗时与应用业务逻辑有关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hqI95i2ORFCGboEX1rzyuQ/zh-cn_image_0000002628554936.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D01E744BD15D2B7EBBD8830782789897CA66EB8378A8BBB0393BA1D6F20B3D "点击放大")
 
 * **场景二** ：
 
   以某应用Flutter页面滑动丢帧为例，定位过程如下：
-  1. 使用Profiler Frame分析能力抓取该过程的Trace信息，根据H:oh_flutter_1Surface和VSyncGenerator泳道找到页面滑动丢帧的具体位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/atwRz1-2REyaCp48hxvRtw/zh-cn_image_0000002628395036.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF4C64A0619A52F089F89F18D9907837AE7AD23BC29196ADFF2ADBC0FC3FB24C "点击放大")
+  1. 使用Profiler Frame分析能力抓取该过程的Trace信息，根据H:oh_flutter_1Surface和VSyncGenerator泳道找到页面滑动丢帧的具体位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/atwRz1-2REyaCp48hxvRtw/zh-cn_image_0000002628395036.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=94777595BAB31036CA57015D5527FCDCB5C13A54A12760E1F3B52880E2E70792 "点击放大")
 
-  2. 在应用包名泳道中找到ui、raster线程，在render_service泳道中找到render_service、RSUniRenderThre子泳道。依次排列后可以看到信号传递过程，发现中间存在丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/SDhIi2DnQo-H-D9TCu_93w/zh-cn_image_0000002658914253.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E318057BCE2412A1868D832F848D7742914E0DBD4BE2C8F24AA93CF9108A569 "点击放大")
+  2. 在应用包名泳道中找到ui、raster线程，在render_service泳道中找到render_service、RSUniRenderThre子泳道。依次排列后可以看到信号传递过程，发现中间存在丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/SDhIi2DnQo-H-D9TCu_93w/zh-cn_image_0000002658914253.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E7FA0A83B21BA7A71F304029DA0DCB9698F83597716A31BD934FE20E159BC3C "点击放大")
 
-  3. 向下继续找到ui、raster对应的泳道，可以看到由位置1到位置2，ui线程和raster线程总计耗时超过10ms，120Hz情况下两帧间隔8.33ms，因此导致在位置2处没有发送信号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pNEfavhXQamYxIM1mYP8Tg/zh-cn_image_0000002658794301.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD6A5951C42893CF8DC7470AD211E68861DEC944D992A34EBD355CD2DBB66DE "点击放大")
+  3. 向下继续找到ui、raster对应的泳道，可以看到由位置1到位置2，ui线程和raster线程总计耗时超过10ms，120Hz情况下两帧间隔8.33ms，因此导致在位置2处没有发送信号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pNEfavhXQamYxIM1mYP8Tg/zh-cn_image_0000002658794301.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32EAE69174A8883A1F53368A59CECBA579D14080A628F7A79FCEEBF0162B2F2 "点击放大")
 
-  4. 在Callstack泳道的ui[47556]以及raster[47557]子泳道中查看ui和raster线程单帧绘制时的调用栈，发现耗时主要集中在libflutter.so文件中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/LhbQDXKYSFW-CvT2qPLjug/zh-cn_image_0000002628554938.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5F281031212B236852C3A7814C13543D8D6560CC210B918811B77F2A4F0095 "点击放大")
+  4. 在Callstack泳道的ui[47556]以及raster[47557]子泳道中查看ui和raster线程单帧绘制时的调用栈，发现耗时主要集中在libflutter.so文件中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/LhbQDXKYSFW-CvT2qPLjug/zh-cn_image_0000002628554938.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=96321907DFB503A7500AB4BBACBCA96D5EF11AD7BC3F2AB69C6BAAEA703484A3 "点击放大")
 
 ## 分析结论
 

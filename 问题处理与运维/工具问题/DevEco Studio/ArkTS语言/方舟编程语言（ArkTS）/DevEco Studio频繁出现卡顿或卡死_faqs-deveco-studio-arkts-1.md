@@ -52,7 +52,7 @@
 1. 在DevEco Studio的配置文件中[手动修改虚拟机可使用的最大内存](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-profiler-3)。
 2. 禁用metal渲染框架，禁用该框架会提升IDE的响应速度和整体性能，点击"help->Edit Custom VM Options..."，在打开的文件中新增以下配置：-Dsun.java2d.metal=false。
 3. 关闭JavaScript相关的设置，可以减少不必要的计算和内存消耗，提高IDE工具的性能和响应速度：
-   * Settings(设置)-(Editor)编辑器-(Intentions)意图下的JavaScript相关的设置取消勾选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7VbrbzQ3Tp2rp5bZbh9SRg/zh-cn_image_0000002658928955.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CDE2861AEC4525BDE9E3E88520916768268B5B8DC074D7AACC238BBF7A02BA5 "点击放大")
+   * Settings(设置)-(Editor)编辑器-(Intentions)意图下的JavaScript相关的设置取消勾选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7VbrbzQ3Tp2rp5bZbh9SRg/zh-cn_image_0000002658928955.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C40CE79CC44B2234B29FA9E2B80DA1A3B2E47DF4190BB8A385698ED1306F75D "点击放大")
 
    * 关闭native相关设置，通过File--->Settings--->Editor--->Inspection--->JavaScript TypeScript ArkTS--->Unregister function in native declaration file，取消Unregister function in native declaration file勾选，保存。
 4. 关闭并行模式： 打开菜单栏：File->Settings->Build, Execution, Deployment->Build Tools->Hvigor，取消勾选Execute tasks in parallel mode。
@@ -62,7 +62,7 @@
 1. Git端处理方法：提交代码阶段避免提交.idea资源上库；
 2. 本地清理非必要的调试断点方法：可以通过[断点管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-arkts-breakpoint#section168791742202819)工具删除不必要的断点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/wXzzJWMyQdGMNuV_4T88KA/zh-cn_image_0000002658808999.png?HW-CC-KV=V1&HW-CC-Date=20261204T072906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B7361000C6DA74B4AA2CAF8001A5011D1C057A1AE4BBF4764D951A09978046 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/wXzzJWMyQdGMNuV_4T88KA/zh-cn_image_0000002658808999.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C497C8A198C10233A9CF69CF6F12F6445C7CBD59BC9FA309E5A553FC252FB84 "点击放大")
 
 ## 常见FAQ
 

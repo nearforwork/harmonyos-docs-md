@@ -25,7 +25,7 @@
 
 **Q：配置前景图背景图后，应用图标出现细微的栅格点，是什么原因？如下图所示：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rju7RAl-RmOdA-_vcY77SQ/zh-cn_image_0000002771925300.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDC4ED2E3E5189E924F6215CC006D34F8AEB4D4857C491FE8A5E2D9DA6738CB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rju7RAl-RmOdA-_vcY77SQ/zh-cn_image_0000002771925300.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A735795806BD681333A7F9768FD13F75EB8449F6B00AC9827EE22E772D8CFA8 "点击放大")
 
 **A**：查看前景图后发现透明区域都是栅格点，且图片不是PNG格式，导致透明区域的栅格点都显现出来，整改图片确保透明区域100%透明度，图片格式为PNG后，可解决问题。
 

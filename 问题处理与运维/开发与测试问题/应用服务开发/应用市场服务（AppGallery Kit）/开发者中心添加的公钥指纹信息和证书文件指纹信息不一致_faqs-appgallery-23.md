@@ -6,15 +6,15 @@
 
 HarmonyOS 开发者中心添加公钥指纹：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/OK2T6672RQiuSm9-iq_kBQ/zh-cn_image_0000002658793855.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=810217873610C30E31E3E8B2668C07594CFAB3CAB307EBDCBE4A24AFD0B5F83C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/OK2T6672RQiuSm9-iq_kBQ/zh-cn_image_0000002658793855.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21AB8403023079CE080A2A3EE13AEA1CF3988DEAB0EB5A7F6FBCE156DB148DD "点击放大")
 
 证书管理页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/29EJsImAS6eliGEl8OKt7g/zh-cn_image_0000002628394584.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B933F6882D7DF1684C21EF36D56B8C9F8F48DDF56C0F1C5E1DAF7686FAE36A9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/29EJsImAS6eliGEl8OKt7g/zh-cn_image_0000002628394584.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=E570B3E81BCAAF35FC9B08D197DB0A0883FC3C5F0039204A80221B0DBE37A71A "点击放大")
 
 证书里的指纹信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/UFkHqXe9R0mGKyKYSwbDcQ/zh-cn_image_0000002628554474.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA94B5A64FEDFAD29E8744757BD24308B3AC02AE0A852640716548359EC6DC4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/UFkHqXe9R0mGKyKYSwbDcQ/zh-cn_image_0000002628554474.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=765CCC775C405C49C4531EEB4BFFDE01FD6DC3AB2AC6B59C7BB5BEEFC19CB8C4 "点击放大")
 
 在HarmonyOS 开发者中心中通过添加"公钥指纹(HarmonyOS API 9及以上)"入口添加的指纹信息为什么和下载下来的.cer文件指纹信息不一致？
 

@@ -334,5 +334,5 @@ Q：对于不同路径获取到的ArrayBuffer数据，如何判断是否为空�
 
 A：可以将文件存入沙箱中，将文件拖进notepad中，查看其二进制数据，除去头尾之外，如果大部分均为0数据，说明该ArrayBuffer为一个空Buffer。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Ow6vXJ1ESpqv0r6ws7fUcw/zh-cn_image_0000002628552488.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8571F2077BA2B20441337AD56D467DA98C86763BE8FA04F67772A6F07ABCACEF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Ow6vXJ1ESpqv0r6ws7fUcw/zh-cn_image_0000002628552488.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=115C057C0D6BCE114F3D80DDC045969314682114EAF79AFA44B4BB5A57BBF4EF "点击放大")
 

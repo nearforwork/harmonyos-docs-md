@@ -6,7 +6,7 @@ PGD Spawner组件用于对工程中的Prefab资产进行管理。
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/irMC7GE4SEm4PP3nkFGFjg/zh-cn_image_0000002529176935.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=996F644B66203075F6181A99FD6BF577A3B7EC19B1266CF706A6759A26EC6006)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/irMC7GE4SEm4PP3nkFGFjg/zh-cn_image_0000002529176935.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F5D79EBA144278D5961B100404D4F5DA70521DAB7DEE6B95983BA91558B82B)
 
 |界面|说明|
 |:------------|:---------------------------------------------------------|
@@ -21,14 +21,14 @@ PGD Spawner组件用于对工程中的Prefab资产进行管理。
 2. 选择"Add Component > PGD > PGD Spawner"，添加组件。
 3. 选中并挂载当前场景中已经存在的PGD World组件后，下方会出现Prefab List列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BYCsxdsLTvO7DtFYWMQHBQ/zh-cn_image_0000002497337716.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3DA0BE1388BC38D3A421E7925C9FD59C1408704E19650CF7781E321A90AE49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BYCsxdsLTvO7DtFYWMQHBQ/zh-cn_image_0000002497337716.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE8BBD47FB917DBE4AA885915432A31FA827DFABA80957D420F1CE7950F9033 "点击放大")
 
 ## 配置Prefab和PGD Entity组件映射
 
 1. 选中当前工程中Prefab资产，并匹配对应的PGD Entity组件。
 2. 在编辑态对PGD Entity组件进行Component&Tag配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tnwTl13WRN-g9j2ncdX3BQ/zh-cn_image_0000002497178722.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DCC16918DA0ACAF2060B5A1C68575F14320D55B84D239E664694A64AB735AB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tnwTl13WRN-g9j2ncdX3BQ/zh-cn_image_0000002497178722.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=408B807BAEBCC7D81A320ED985021C166BCA2A43945AE2BFB9F3BFD376110B1E "点击放大")
 
 ## 运行时派生GameObject
 
@@ -96,5 +96,5 @@ PGD Spawner组件提供API用于GameObject派生。
    }
    ```
 
-2. 将脚本挂载至场景中的GameObject中，挂载Prefab和PGD Spawner组件，并配置PGD Systems组件后，即可实现在运行时GameObject派生、移动和回收。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cuKMM46yQFmRMml2ZJ7LaA/zh-cn_image_0000002497179744.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=E656EC1D93EF00033E5FAB783C587455BC70DE51A0E193644F3F5A86E0E54F1C "点击放大")
+2. 将脚本挂载至场景中的GameObject中，挂载Prefab和PGD Spawner组件，并配置PGD Systems组件后，即可实现在运行时GameObject派生、移动和回收。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cuKMM46yQFmRMml2ZJ7LaA/zh-cn_image_0000002497179744.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD0986F2F63DAFF118B7B0BC4CCD02D0DDA695C7CE561ADC817CE19D847A389 "点击放大")
 

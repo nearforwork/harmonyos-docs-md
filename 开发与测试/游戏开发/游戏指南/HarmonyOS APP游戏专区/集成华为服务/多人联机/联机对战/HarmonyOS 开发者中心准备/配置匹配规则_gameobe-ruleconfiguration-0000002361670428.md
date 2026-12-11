@@ -22,17 +22,17 @@
 ### 配置步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"开发与服务"。
-2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MbTE8CMRRcy4aQZ8ek-DBg/zh-cn_image_0000002765387748.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5802472877FCFE4CAC9D547792ADDE7DEE15A281FAE2F385F073FDF157D934E7)，在列表中选择您的游戏应用。
+2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MbTE8CMRRcy4aQZ8ek-DBg/zh-cn_image_0000002765387748.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A53F6FE2450654DE8CDC55A7392B004A15512AF0500AD124C011C09E163756)，在列表中选择您的游戏应用。
 
-3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ORyHfZlPQKy1tZFpDdj4rg/zh-cn_image_0000002765227822.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=2417981DA6880DB49D521328A05DB45D1B30110D9AAC29F1B1701F7F5451C47F)搜索"联机对战服务"，进入联机对战服务页面。
+3. 在左侧导航栏中选择"开放能力配置 > 联机对战服务"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ORyHfZlPQKy1tZFpDdj4rg/zh-cn_image_0000002765227822.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=77D96AA8400CD87CBFD992DBC61C80E4867795D1439842DC5256F435B46F3652)搜索"联机对战服务"，进入联机对战服务页面。
 
-4. 选择"匹配管理 > 匹配规则"，点击"新建匹配规则"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/OyMXgXgKTcOnpTyUZdi8Vg/zh-cn_image_0000002510959660.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=878AC81ED7130936EFF0EEC67F076D397C183C07AF35BDE2A2D3F99CAAD14F3F)
+4. 选择"匹配管理 > 匹配规则"，点击"新建匹配规则"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/OyMXgXgKTcOnpTyUZdi8Vg/zh-cn_image_0000002510959660.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=78EB3B345CB6900905C3BE03055F4976CA2D7E2BC4A4894CDD72919A32875AD9)
 
 5. 配置匹配规则整体信息。 说明
    >
    > 系统预置了"1vs1"、"2vs2"、"1vs3"和"2人闯关"几种模式下的部分配置信息，如需使用上述几种模式，可选择对应模式进行快速配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4apji78yQjyzrxDeyS3nDA/zh-cn_image_0000002395190889.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1933E43D81804D095EDB1F5B9E698BFFC8EC123BAE3ECE1A75007CD30641A36)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/4apji78yQjyzrxDeyS3nDA/zh-cn_image_0000002395190889.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=109D6CBF77EA5A7B061F886ACB23CA00FB0EE816471929D366B616AFD41E7B78)
 
    |参数|必填/选填|说明|
    |:--------|:----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -44,7 +44,7 @@
 6. 选择对应的匹配规则类型及配置模式，并配置队伍信息。此处以"普通模式"配置匹配规则为例展开说明，如需了解"脚本模式"内容，请参见[脚本模式详解](https://developer.huawei.com/consumer/cn/doc/games-guides/script-mode-0000002395190665)。 注意
    >
    > 当"普通模式"切换成"脚本模式"时，控制台会自动将已配置内容生成为脚本。如果相关配置信息在"脚本模式"中被编辑，当您需切换回"普通模式"时，配置信息将会丢失，请谨慎操作。
-   * 对称匹配 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/sP2zcP1iT7ynEHeA6M-Vpw/zh-cn_image_0000002361670812.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=55191488F89140891B4085E73DE662ED63E5433D38711D9D1DCCD898B9246B24)
+   * 对称匹配 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/sP2zcP1iT7ynEHeA6M-Vpw/zh-cn_image_0000002361670812.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDF3CD2883E8C92C0E4A8530C206A0DE36E11E580C836ADDAD9A1672B6C31C1)
 
      |参数|必填/选填|说明|
      |:-----|:----|:---------------------------------------------------|
@@ -56,7 +56,7 @@
      >
      > 在非对称匹配规则中，至少要配置两种不同类型队伍的队伍信息，最多可配置十种不同类型队伍的队伍信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/j1WHykyuTca4hTr9d6pvUQ/zh-cn_image_0000002511119662.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E202CD3B76F32D178FF24E41303DC79019181B4D187D2799785B8C91DA7DD3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/j1WHykyuTca4hTr9d6pvUQ/zh-cn_image_0000002511119662.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3267A3510B9DACE744C25144F92EBE14D187A6FD5A2179BA0F0A9D3E6A6546AE)
 
      |参数|必填/选填|说明|
      |:-----|:----|:----------------------------------------------------|
@@ -66,7 +66,7 @@
      |每队玩家人数|必填|每个队伍的玩家人数，总人数之和最多不可超过100人。|
      |队伍编号值|必填|用于区分不同类型队伍的编号值，取值范围为[1, 100000]。|
 
-7. 配置玩家组队规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/5ZFb_MtXT2eLel-ye0wJQg/zh-cn_image_0000002542719625.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F9AB6070B120F692F4EF5118B677436396C8CF15DFDF6172DA6E8B7690A220)
+7. 配置玩家组队规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/5ZFb_MtXT2eLel-ye0wJQg/zh-cn_image_0000002542719625.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FA13FBC6DD405669A786631A079C32BE412298E08FCB778A37DDBEC804D80E)
 
    |参数||必填/选填|说明|
    |:-|------|:----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -79,7 +79,7 @@
    |值差|值差|必填|玩家属性值的差值，取值范围为[0, 100000]。|
    |值差|放宽后值差|必填|超过[放宽条件的待生效时间](#ZH-CN_TOPIC_0000002361670428__p121193153914)后，用于玩家继续组队匹配的属性值差值。取值范围为[0, 100000]，此值应大于"[值差](#ZH-CN_TOPIC_0000002361670428__p13446624113917)"，且最多设置1组放宽条件。|
 
-8. 配置队伍组房间规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/pH7MR4CXSeWfBZS_Ha-A_A/zh-cn_image_0000002542599611.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE7248583CFEECE8489CFC7C58C82F783A4361CAE6458332B77E45387FF60C8)
+8. 配置队伍组房间规则。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/pH7MR4CXSeWfBZS_Ha-A_A/zh-cn_image_0000002542599611.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AAAA7FDEFC16B26C71512C8E9A334C1245645DE965FDA115B6BD2E1884A8798)
 
    |参数||必填/选填|说明|
    |:-|-------|:----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -95,7 +95,7 @@
    >
    > 已保存的匹配规则默认为"运行中"状态，提交后5分钟内生效。如需使用该条匹配规则，可记录下对应的"规则code"，用于在线匹配或组队匹配。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OgtNW2oiTrev4i9dJHTVpA/zh-cn_image_0000002361670816.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A30A1B7986B0C323F955F8391F1F4B5EDFB1CC67974F9022DA600CDA1F7A24)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OgtNW2oiTrev4i9dJHTVpA/zh-cn_image_0000002361670816.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=136B9EB732CD1A7278223B9D690E4517E3956B2FFDAFACC828DF3EC22AE5BB10)
 10. 如需管理规则列表中的匹配规则，可通过点击"操作"列的按钮进行相关操作。
     * 编辑：可修改已配置的匹配规则。
     * 删除：可立即删除"停止"状态的匹配规则，但"运行中"状态的匹配规则无法删除。

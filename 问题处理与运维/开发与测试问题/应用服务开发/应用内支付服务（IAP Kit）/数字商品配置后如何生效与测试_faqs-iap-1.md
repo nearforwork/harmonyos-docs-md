@@ -15,9 +15,9 @@
 ## 解决方案
 
 1. 数字商品审核分为两种类型[首次提交数字商品或新增数字商品类型](https://developer.huawei.com/consumer/cn/doc/app/first-digital-products-for-review-0000002071877226)和[提交已生效类型的数字商品](https://developer.huawei.com/consumer/cn/doc/app/effective-digital-products-for-review-0000002107756845)：
-   * 首次提交数字商品或新增数字商品类型：如果一个应用首次提交数字商品审核应跟随应用版本一起提交或者该应用版本新增数字商品类型（如已有消耗型商品，新增非消耗型商品），新增的非消耗型的数字商品应跟随应用版本一起提交，商品添加路径可以参考如下图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/k09pILKORqKU8hGAIw1f_g/zh-cn_image_0000002658913787.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC810B9F6E53FFB6323CACCD7525670C9249186E4BA356B7E70E7DD14A20E00 "点击放大")
+   * 首次提交数字商品或新增数字商品类型：如果一个应用首次提交数字商品审核应跟随应用版本一起提交或者该应用版本新增数字商品类型（如已有消耗型商品，新增非消耗型商品），新增的非消耗型的数字商品应跟随应用版本一起提交，商品添加路径可以参考如下图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/k09pILKORqKU8hGAIw1f_g/zh-cn_image_0000002658913787.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9A64586B3EAA0B2BDE43A36A19867863832B3C80F6F2A424E58BD62FDF6BC5 "点击放大")
 
-   * 提交已生效类型的数字商品：应用已有某类型的一个或多个数字商品通过审核，后续该类型的数字商品可以直接提交，无需随新的应用版本一同提交，可以在商品列表页面直接提交审核或者编辑商品信息后再提交审核，具体可以参考如下图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/l3blm_GdQ4KwliyjofwodQ/zh-cn_image_0000002658793843.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=77ACCEB1109012857A9DA55239CAC0244B716EB513FAAE8E569637C99384D0AE "点击放大")
+   * 提交已生效类型的数字商品：应用已有某类型的一个或多个数字商品通过审核，后续该类型的数字商品可以直接提交，无需随新的应用版本一同提交，可以在商品列表页面直接提交审核或者编辑商品信息后再提交审核，具体可以参考如下图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/l3blm_GdQ4KwliyjofwodQ/zh-cn_image_0000002658793843.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F08627C3CCFFEE02601F7C126EC78A299C1ED726EABAC42F4DA9B0CFC5F319C "点击放大")
 
 2. 不会的，审核侧在审核应用版本的时候会关注该版本是否有关联数字商品，有关联数字商品的话，会先将应用版本审核通过，然后再进行数字商品测试审核的，不会因无测试条件而将该版本驳回，仍被驳回可能是商品类型配置之类错误（如永久类的商品配置为非续期类的商品），该类问题请参考审核意见进行修改后再重新提交审核。
 3. 不能的，数字商品正式环境测试，必须要跟随应用版本审核通过后才能使用，前期测试商品服务建议使用应用内支付服务提供的[沙盒测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-sandbox)来调测。

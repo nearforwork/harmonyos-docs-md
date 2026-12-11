@@ -8,8 +8,8 @@
 
 1. 本地尝试复现问题，使用DevEco Profiler中[Frame分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)工具抓取点击切换tab页面时的Trace信息。选取User Events泳道以及应用包名泳道。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/3R0CfWdaTYSKGVN1VsEFVw/zh-cn_image_0000002762686164.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD251CB58490E787C4520F8D49887676C002FEA9600467C9AD87BDF0854ADD9E "点击放大")
-2. 点击User Events泳道，对照每组手势，计算在下方Details中的duration可以发现在每次点击tab页签后，都需要等待300ms以上时间应用才会开始处理页面切换，因此使用时有不流畅、响应慢的现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/LY0YuOPmQ6uirUd253Kv6g/zh-cn_image_0000002762686380.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B8D02E81E6FBD581905A8DB7597AE404EA7BAB4EC003F412DF933DA4B5102A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/3R0CfWdaTYSKGVN1VsEFVw/zh-cn_image_0000002762686164.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD263B252C317927563EE064609EBCDED9ED1E5B4665F8D921F4A142CCA28B19 "点击放大")
+2. 点击User Events泳道，对照每组手势，计算在下方Details中的duration可以发现在每次点击tab页签后，都需要等待300ms以上时间应用才会开始处理页面切换，因此使用时有不流畅、响应慢的现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/LY0YuOPmQ6uirUd253Kv6g/zh-cn_image_0000002762686380.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB90E570113F00A70D286AD542A2B0C29F30716F88A325DCC2F126BD9D9C3FD5 "点击放大")
 
 3. 搜索关键词**GestureMode.Exclusive** ，应用组合手势使用的是互斥识别，且双击识别在前，单击识别在后，这导致用户每次单击切换时需要等待300ms，超过双击手势两次点击间隔的阈值后才会被判定为单击手势，触发单击切换后续操作。
 

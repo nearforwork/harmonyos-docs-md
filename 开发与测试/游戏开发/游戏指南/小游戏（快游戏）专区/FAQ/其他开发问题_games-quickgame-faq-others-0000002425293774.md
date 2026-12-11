@@ -50,7 +50,7 @@
 
 建议修改js代码。除了protobuf，如下三方库也存在类似代码，如果引入需要一起修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Nve0vOsSRKa0p_RLYZkL1A/zh-cn_image_0000002757636268.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED7517611391127093CE2DB901D6B0DB36986549B1E1A6B05136C2FEB9AE8FF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Nve0vOsSRKa0p_RLYZkL1A/zh-cn_image_0000002757636268.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BC3E509C11E3D9C548FEFC7F6AC0CCD2294C8887420E6DD4264B16E51E2A3A)
 
 ## 快游戏加载资源场景，运行时卡屏报错
 
@@ -94,7 +94,7 @@ initWithImageFile:/storage/emulated/0/Android/data/com.huawei.fastapp.dev/files/
 
    如下是在拉起快游戏，进入游戏的过程中出现的版本更新提示框，玩家必须选择新版本才可以进入游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-PRGNAsIRhKU7cv1qt_eUA/zh-cn_image_0000002757796156.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F5ECAD7D46F4E101751D54827C55B91B486DF25518B3A4912B18869314738B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-PRGNAsIRhKU7cv1qt_eUA/zh-cn_image_0000002757796156.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC13A46C63415DE47A561FA9852FEF182D5013DBFF75FF775FD438D84558F2D)
 
 > 说明
 >

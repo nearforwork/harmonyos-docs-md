@@ -36,7 +36,7 @@ async function decryptMessagePromise(symKey: cryptoFramework.SymKey, cipherText:
 
 报错信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/EcDQSOL5Q1yQid1r31PlDg/zh-cn_image_0000002658968435.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA35D3334F47E7E23A1332D89FF6EF505421469876EEF986BEE6A52E54087D61 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/EcDQSOL5Q1yQid1r31PlDg/zh-cn_image_0000002658968435.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DF17485263356BB6C2BC0E1D6ABC7EEA9F3B2DDE74CDB7FC1867CE2254B5F0B "点击放大")
 
 ## 背景知识
 

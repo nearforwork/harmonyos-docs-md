@@ -12,10 +12,10 @@
 
 2. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要新增核准的快游戏，点击"推广运营 > 内容运营 > 国产游戏小程序核准 > 新建核准"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3D8A38CA0B76C39703F2AB1360785B710E910A22214D5A3126F8DE1D65527E)
-3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC9461922CF751D5EF53149B055D32D5C656BDCFA7273B2CCE5264318D14F8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=753A4BD35C77BB300D3AE985F8D4B8C94B844B4FD0C6E212A04F5FD99DCC3FEE)
+3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=C107D51C32A0EF6200B2BE8F05C96AEC7D7C59195B9C5FA54A9BBD21B50C42DA)
 
-4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=885D67573ADE7E0C7B3FCD68FFA49F07931DF3151393B98912464F13C5E10845)
+4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2656553C1B5FC9A053B4A4E577E5E8AF70B6B1132DC7623531FC74520AA794)
 
    > 说明
    >

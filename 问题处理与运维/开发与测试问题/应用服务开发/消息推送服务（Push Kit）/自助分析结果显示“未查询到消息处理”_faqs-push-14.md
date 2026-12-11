@@ -4,7 +4,7 @@
 
 在HarmonyOS 开发者中心平台，按查询路径："应用管理 -> 推广运营 -> 增长运营 -> 推送服务 -> 自助分析（Beta）"，在自助分析里面输入requestId和token，分析结果显示"未查询到消息处理"，可能是什么原因造成的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/hHRG8sftR0yoO6qWxITwWw/zh-cn_image_0000002628394546.png?HW-CC-KV=V1&HW-CC-Date=20261209T083833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B99A3CBB09F86F670A0D50F21387E1CAA7DEA1498EEF8C5066374812B97969B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/hHRG8sftR0yoO6qWxITwWw/zh-cn_image_0000002628394546.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=031DFA873DF9DA84E255A3835356C22648FD0508197DF76A989967842B61B02C "点击放大")
 
 ## 解决方案
 

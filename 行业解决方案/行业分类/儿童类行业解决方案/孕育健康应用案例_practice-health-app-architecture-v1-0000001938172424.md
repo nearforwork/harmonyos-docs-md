@@ -7,7 +7,7 @@
 ## 应用布局
 
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|应用采用[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)构建单栈路由：入口页分发启动闪屏页与各子页面，主页由[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)承载四个标签页，底部导航依次为"主页"、"记录"、"社圈"、"我的"，与四个功能模块一一对应。 * **主页** ：上部为站内信、搜索框与发帖按钮，下方依次为卡片、状态按钮和社圈帖子信息流，帖子流通过[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-lazyforeach)懒加载；进入发帖页后用[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)编辑内容，并通过[Media Library Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshelper-overview)、[Camera Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-overview)调用系统相册与系统相机添加图片。 * **记录** ：以[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)定制的健康日历为核心，记录经期、孕期、育儿中的经期、产检日、体重身高、宝宝疫苗等信息，日历下方为可跳转的记录列表。 * **社圈** ：以Tabs嵌入广场、问答、经验、活动四个模块，提供帖子信息流及评、赞、收藏能力，问答模块使用[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)瀑布流展示专家问答卡片。 * **我的**：提供设置与个人信息入口，包含用户信息页、应用设置页等子页面。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Tsom2k6ZQvGndh0Bjg90Dg/zh-cn_image_0000002784839686.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C849010618794BA3BF280245833C34E2CF0D91A30A4DEF19B849281978704EC "点击放大")|
+|应用采用[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)构建单栈路由：入口页分发启动闪屏页与各子页面，主页由[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)承载四个标签页，底部导航依次为"主页"、"记录"、"社圈"、"我的"，与四个功能模块一一对应。 * **主页** ：上部为站内信、搜索框与发帖按钮，下方依次为卡片、状态按钮和社圈帖子信息流，帖子流通过[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-lazyforeach)懒加载；进入发帖页后用[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)编辑内容，并通过[Media Library Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshelper-overview)、[Camera Kit](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-overview)调用系统相册与系统相机添加图片。 * **记录** ：以[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)定制的健康日历为核心，记录经期、孕期、育儿中的经期、产检日、体重身高、宝宝疫苗等信息，日历下方为可跳转的记录列表。 * **社圈** ：以Tabs嵌入广场、问答、经验、活动四个模块，提供帖子信息流及评、赞、收藏能力，问答模块使用[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)瀑布流展示专家问答卡片。 * **我的**：提供设置与个人信息入口，包含用户信息页、应用设置页等子页面。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/qJnE6lLxQTymuzN4R6N_vA/zh-cn_image_0000002784839686.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C846E9D8A16BDCFE184457A48F2AA23BAC6EDBF8D32D0C9E6834E1AECF26390 "单击放大")|
 
 ## 应用架构设计
 
@@ -31,14 +31,14 @@
 * 公共能力层：本实践将"应用路由"、"DFX"等基础公共模块打包为HAR包被上层业务特性引用。
 
 **图1**软件视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fMaxfhTkSZ6UUNtuHYw_cA/zh-cn_image_0000002814119485.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=67668A490B9F1BCB155A35A77C1FE851779E5AF47EAA900781FEA0416D7EA55F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/gOlMjzFbR16YWzg2r1o3hA/zh-cn_image_0000002814119485.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C949DEF35AB987DA6A293CB20C61DF7B508BDC508D9667DAF5C7F45EE63B2E "单击放大")
 
 ### 逻辑视图设计
 
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
 
 **图2**逻辑视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/tuKiL-D_T-6QorE1iyKewg/zh-cn_image_0000002785000312.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D7BCC89DC386283D7A7FE7A384723C44009BEA172FAFB912ABD9D3E665E6B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/wPYJiq-9SierD8QED6-R1w/zh-cn_image_0000002785000312.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D9E9144B035DCF6A71D2550DE14116C3DA22214E9D0D8AD0EA502BFD8740089 "单击放大")
 
 ## 公共关键技术方案
 
@@ -59,7 +59,7 @@
 
 **代码参考**
 
-代码详情参见[图文帖子信息流代码实现](#section16402455175717)。
+代码详情参见图文帖子信息流代码实现。
 
 ### 健康记录日历技术方案
 
@@ -74,7 +74,7 @@
 
 **代码参考**
 
-代码详情参见[健康记录日历代码实现](#section13137143955811)。
+代码详情参见健康记录日历代码实现。
 
 ### 图文发帖技术方案
 
@@ -89,7 +89,7 @@
 
 **代码参考**
 
-代码详情参见[图文发帖代码实现](#section9874164185915)。
+代码详情参见图文发帖代码实现。
 
 ## 应用框架代码
 
@@ -125,7 +125,7 @@
 │   │   ├── ModelItem.ets                     // 模式卡片数据模型
 │   │   ├── NavItem.ets                        // 可跳转列表项
 │   │   ├── PageHeaderComp.ets                  // 子页面标题栏
-│   │   ├── SerachInputComp.ets                // 搜索框组件
+│   │   ├── SearchInputComp.ets                // 搜索框组件
 │   │   ├── ToggleComp.ets                    // 是否切换开关
 │   │   ├── TopicLabelComp.ets                 // 话题标签组件
 │   │   └── TopicListItem.ets                  // 帖子列表项

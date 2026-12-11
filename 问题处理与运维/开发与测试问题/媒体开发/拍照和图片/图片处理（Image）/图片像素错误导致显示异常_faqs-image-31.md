@@ -20,7 +20,7 @@
 
   问题现象：图像正常显示但图像中颜色显示错误。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9BFMeUYOSheRGEc3PRed2g/zh-cn_image_0000002658911809.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D56A33549242D7B82A67EC3360DA6BA7A504E229E40B727E2D6ED1A0093195C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9BFMeUYOSheRGEc3PRed2g/zh-cn_image_0000002658911809.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A77F2E74BEAFF25BF6752678213E897C6E201D406558ED9435F5C74C4EA2EB)
   1. 在Native侧创建PixelMap传递给ArkTS的Image组件进行展示时，报出colorspace的错误，图片颜色显示错误。
   2. 在使用createPixelMap创建PixelMap发现图片变黄了。
   3. 使用readPixelsToBuffer和readPixels读取像素的排列格式不同，图片显示的颜色不同。
@@ -29,11 +29,11 @@
 
   图一：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/L11593XvSaSv6_DJRdVRAA/zh-cn_image_0000002628392600.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E354D50332A06788CD5090FE09978E097404C336D9D0B1BC6212E2F87102914 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/L11593XvSaSv6_DJRdVRAA/zh-cn_image_0000002628392600.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3569D22C8CF85336A11A4296E454DF85593995F9E8AC1F1EC763460F15A6F1C7 "点击放大")
 
   图二：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5LNSto4SReq1rht-wVnazA/zh-cn_image_0000002658791867.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2252B4E587705464DCEB89684C24DCD5A3F3ACA8FE7C68B5F3F911B7280E00FA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5LNSto4SReq1rht-wVnazA/zh-cn_image_0000002658791867.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA0853F59C03A33559D27BE5A88CEC95085FBC558423FA46333A69E73825107 "点击放大")
 
   原因分析：颜色显示错误如RGB用BGR的像素格式去解析渲染，会导致原本R红色通道的值变为B蓝色通道的值，B蓝色通道的值变为R红色通道的值，导致最终颜色错误。
 
@@ -48,11 +48,11 @@
 
   图三：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ZyhqlsqMR1adCo5mP53dgg/zh-cn_image_0000002628552492.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98E864B440DF0583EC3132D8A3636CF40A9C8BD4C6A114F4A511125B47E919E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ZyhqlsqMR1adCo5mP53dgg/zh-cn_image_0000002628552492.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F57196F7FA76D9D8A115EBF8710D494317954CDDB513CBAE880D742F5B5AAD1 "点击放大")
 
   图四：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2NK9iRFIRryVKZdXwhShwQ/zh-cn_image_0000002658911811.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3130F39F378BB579D15C32E7D454B7A8C7B54A626FE82C04B0A8CD15A4B81D38 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2NK9iRFIRryVKZdXwhShwQ/zh-cn_image_0000002658911811.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60A05FF4C7098194A562B46F817D851E48D0896E894862C4C7C18EF620D819B "点击放大")
 
   原因分析：如果图像中有多种颜色，颜色显示错误错乱，无法正常显示可见图片，并有清晰可见且规则排列的点，则需要确认色彩空间的表示是否错误。
   * 解析图片使用的色彩空间表示错误，RGB（RGBA）与YUV通道错误表示，导致颜色错误杂乱，像素点明显，假设以RGB888像素格式的图片的其中3个像素点的数据现在以YUV格式或者BGRA8888等打乱像素点数据的方式渲染解析，会导致图片无法识别，像素点错乱。
@@ -184,7 +184,7 @@
 
   问题现象：图片呈明显的斜条纹撕裂：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Sw7_RykGT42opd37M0FV1Q/zh-cn_image_0000002628392604.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4986414548048B743B6FEC1314F2013804468C525371C01ABE3294DC94152EEB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Sw7_RykGT42opd37M0FV1Q/zh-cn_image_0000002628392604.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6DFC12703DFAFB278EB376B717785DE5492FB460A67DFF9AB3CC7553583D69)
 
   常见跨距花屏场景：
   * 相机预览中发生跨距异常。
@@ -194,13 +194,13 @@
 
   假设图片对齐为8，宽为6，跨距为8，填充为2，正常显示如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/j7p_OOBxSCKYwLkdt6z25g/zh-cn_image_0000002658791869.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43544FF37F05D94F6EB31C758F491EF1239DD8A321DEB645C3AB211B5FDA69F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/j7p_OOBxSCKYwLkdt6z25g/zh-cn_image_0000002658791869.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA3410A21011F9564600F82B97AAA6D030174420791934B3D5A3A26D867AA0D)
 
   当跨距设置错误时会出现下面两种情况：
-  * 当padding填充不够时（假设为1），因为对齐为8此时会读取8个像素数据，现在只有1个padding，此时就会把第二行的像素数据多读取一个如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YICI_GAPR-Krez1s4CpwTg/zh-cn_image_0000002628552496.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F393584418B640B760529EF3F0C95BBA5D2244F14286BB09E3CAA08D0F76BFF)
+  * 当padding填充不够时（假设为1），因为对齐为8此时会读取8个像素数据，现在只有1个padding，此时就会把第二行的像素数据多读取一个如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YICI_GAPR-Krez1s4CpwTg/zh-cn_image_0000002628552496.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC014BC93C86CEF83BB961693E1736ECACFAAE56DAFDF11D04D5614AEFE7A7B8)
 
   此时画面因为像素的错位显示呈现出左下往右上的撕裂斜条纹。
-  * 同理此时跨距过大，即padding填充过多时（假设为3）会导致多的一个填充被下一行像素数据读取如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Z70vXcHwQiWDjOyzeEHJhg/zh-cn_image_0000002658911813.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A9D00F8A10309AE885F35D39387114DA907ECB391020E51997E987581391E8)
+  * 同理此时跨距过大，即padding填充过多时（假设为3）会导致多的一个填充被下一行像素数据读取如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Z70vXcHwQiWDjOyzeEHJhg/zh-cn_image_0000002658911813.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B3A99858B1F747CA2A2B04DABD3D84803E525F4FB2CBFAAF0FB6D3A9A9CA71)
 
   此时画面因为像素的错位显示呈现出左上往右下的撕裂斜条纹。
 

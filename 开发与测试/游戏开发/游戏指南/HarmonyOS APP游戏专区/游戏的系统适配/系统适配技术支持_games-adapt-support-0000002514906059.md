@@ -4,7 +4,7 @@
 
 1. 通过[AI助手](https://developer.huawei.com/consumer/cn/customerService/#/)查找问题解决方案。
 2. 登录[华为开发者论坛](https://developer.huawei.com/consumer/cn/forum/block/gaming-hub)和[Stack Overflow社区](https://stackoverflow.com/questions/tagged/appgallery-connect)参与问题讨论。
-3. 扫码加入社群，与其他游戏开发者共同讨论适配问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UE9Es8W2S8W6QD5iUt60zg/zh-cn_image_0000002514908053.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EB7FBA8C14D33C33B9D2A87535ECC505F35C5735ECD732BE0A2000148C91C7B "点击放大")
+3. 扫码加入社群，与其他游戏开发者共同讨论适配问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UE9Es8W2S8W6QD5iUt60zg/zh-cn_image_0000002514908053.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6877847326FA2F9B409E024741875805E7AA111D6D0E5472E06D8A50358FFF2F "点击放大")
 
 4. 若以上方法仍未解决您的问题，可以通过[在线工单系统](https://developer.huawei.com/consumer/cn/support/feedback/#/ticketCard)与我们进行联系。提交后的工单可在"我的工单"查看工单处理进展。
 

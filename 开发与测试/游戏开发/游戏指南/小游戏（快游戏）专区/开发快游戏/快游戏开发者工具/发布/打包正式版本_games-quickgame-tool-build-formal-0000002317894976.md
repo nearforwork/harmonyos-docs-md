@@ -14,9 +14,9 @@
 在快游戏开发者工具中构建正式包的步骤如下：
 
 1. 在快游戏开发者工具中打开快游戏项目。
-2. 在工具主界面的菜单栏选择"构建 > 打包正式版本"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/lCkdEyVfRUmXJTSlhg1Q0Q/zh-cn_image_0000002399816629.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A8835C00C70CC0322FF5127749655E63BEE7C4F81A830C099E07EF3C2AF1CF)
+2. 在工具主界面的菜单栏选择"构建 > 打包正式版本"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/lCkdEyVfRUmXJTSlhg1Q0Q/zh-cn_image_0000002399816629.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=756DF198EBDB200C7DA37A82379BC7D0BC002A16F18CD5ECC2509028849CFC5E)
 
-3. 在弹出的窗口中填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/U5ZuwZxDRj6uMW9QxgcNiA/zh-cn_image_0000002366336830.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE696C6D2B10444854E6DFBEE1FB1BC2729D70221FF5A228C941586AF5001E0)
+3. 在弹出的窗口中填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/U5ZuwZxDRj6uMW9QxgcNiA/zh-cn_image_0000002366336830.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB12D46230DC82834C994F4B1D86D04A622A9D158AB82F1401C95ADAD5E3965)
 
    |分类|填写项|必填(M)/选填(O)|说明|
    |:-----|:--------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,8 +37,8 @@
 4. 请耐心等待打包过程：
    * 若出现如下提示，表示**打包成功** ，请前往导出路径查看RPK包。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/SDsBZlyJSFeI4rUd07IhkA/zh-cn_image_0000002399696761.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B5802CEF1064CF47DC77586F01EDF91D59DE9318CDEA2FC833D7B683419EBF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/SDsBZlyJSFeI4rUd07IhkA/zh-cn_image_0000002399696761.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=7034B2051916018913C41718235E15F2CB9248AF3D317AD5DFAAD833AAE1887B)
    * 若出现如下提示，表示**打包失败** ，请前往C盘用户AppData\Roaming\QuickGameAssistant\logs路径下查看日志，并根据错误的字段进行定位并解决问题。若还是未解决您的问题，请联系minigame@huawei.com。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zdwYC0ppTXOPTJxgVBu6XA/zh-cn_image_0000002366176958.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0841D35641AF7A20B6E6677430388B41DC6D3ACE88F8D72DCDC22C624E0B8502)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zdwYC0ppTXOPTJxgVBu6XA/zh-cn_image_0000002366176958.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DFB8041A1EE35D518FC8BB3DF32D084091C571D79C1DC2C74B4AD0289B8E596)
 

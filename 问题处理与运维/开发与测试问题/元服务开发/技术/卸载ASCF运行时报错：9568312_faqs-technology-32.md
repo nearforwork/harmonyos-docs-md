@@ -20,7 +20,7 @@ error: The version of the shared bundle is dependent on other applications.
 
 报错截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Up_B6o72TKC9ZAZqidI4MQ/zh-cn_image_0000002628398452.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6678B52333A90BE4ED257C75265BFB7D3CCE73D06F78320F9FC7A02EB8104E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Up_B6o72TKC9ZAZqidI4MQ/zh-cn_image_0000002628398452.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=84889A3B5A237029931B44CAB760FBEBF151ED959C3EF397327C737344C88EFF "点击放大")
 
 ## 背景知识
 
@@ -40,8 +40,8 @@ ASCF运行时为设备上的各类元服务提供底层的运行环境与公共�
 
 1. **批量卸载依赖应用：** 在终端中执行以下命令，该命令会遍历设备中的元服务包，检查其是否依赖ASCF运行时，并在确认依赖后自动执行卸载：hdc shell bm dump -a | grep com.atomicservice | while IFS= read -r line; do grep_result=$(bm dump -n $line | grep com.huawei.hms.ascfruntime); if [ ! -z "$grep_result" ]; then bm uninstall -n $line; fi; done所有依赖ASCF运行时的包卸载成功：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/CPQeK2kxTR6BxqR4LHQYew/zh-cn_image_0000002658917675.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C10E1260644A5FE779111A2869FC69C858AA1D55CAB9BB0592C684FC5CC2CF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/CPQeK2kxTR6BxqR4LHQYew/zh-cn_image_0000002658917675.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FAA1125F7071373F81D3AD56D815F3D04C3E52CB50AF2862F605BCB2E63BA54 "点击放大")
 2. **卸载ASCF运行时：** 依赖项清理完毕后，再次执行针对ASCF运行时的卸载命令：bm uninstall -s -n com.huawei.hms.ascfruntime提示"uninstall bundle successfully."，表示ASCF运行时卸载成功：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/uN1c-_L-S6SU3YtL-ppuiw/zh-cn_image_0000002658797735.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A2867A73B2BB3FB17BDDC3A0386466AA45AF9943F46E92F376F21B04AB854F8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/uN1c-_L-S6SU3YtL-ppuiw/zh-cn_image_0000002658797735.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C2B4B6AE3E6E365DAABF30A65C88F2AC7122B3D6299E6371D3E5A54F34D4E6)
 

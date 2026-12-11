@@ -2,7 +2,7 @@
 
 独立分包是一种特殊类型的分包，可以独立于主包和其他分包运行。以独立分包路径启动快游戏时，仅会下载独立分包并启动快游戏，而不会下载主包，以实现部分场景下快游戏的快速启动。您可以根据需求将某些玩法片段或有一定功能独立性的页面配置到独立分包中，达到快速打开的效果。当前独立分包能力主要用于[快游戏试玩分包](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-playable-subpackage-0000002351893469)的制作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/rNTrT2QNTPGaBnJOVpZIgA/zh-cn_image_0000002366164124.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=9197DB690C710519B7912556D7CE682C636B8520D37E6F5780093CC06F3EEA3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/rNTrT2QNTPGaBnJOVpZIgA/zh-cn_image_0000002366164124.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C74596836C478E602B8D697679F1380E6A420B830E6BF3314FB6758FB8C06C5)
 
 ## 注意事项
 

@@ -19,13 +19,13 @@ OH_HiTrace_StartTraceEx用于标记一个同步跟踪耗时任务的开始。同
 
 OH_HiTrace_StartAsyncTraceEx标记一个异步跟踪耗时任务的开始。用于在异步操作前调用进行开始打点，异步跟踪开始和结束数据由于不是顺序发生的，所以解析时需要通过一个唯一的taskId进行识别。必须和OH_HiTrace_FinishAsyncTraceEx配对使用，参数name和taskId相同的开始与结束打点相匹配，构成一个异步跟踪耗时任务。
 
-* OH_HiTrace_StartTraceEx和OH_HiTrace_FinishTraceEx配套使用，要用cpu insight才能看到trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2X-Qyp1zTP2lP_PSmEu6Kg/zh-cn_image_0000002677871739.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4471599CB6B8B8B93C25D00325B87B5FA049CA3805F4083E37264BA19497F95 "点击放大")
+* OH_HiTrace_StartTraceEx和OH_HiTrace_FinishTraceEx配套使用，要用cpu insight才能看到trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2X-Qyp1zTP2lP_PSmEu6Kg/zh-cn_image_0000002677871739.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9843B7FB119DB088C1952759B9DB73E54E3A73AA2DCBB8D64313706331046935 "点击放大")
 
-* OH_HiTrace_StartAsyncTraceEx和OH_HiTrace_FinishAsyncTraceEx配套使用，Time insight和cpu insight都可以看到trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/y9iCQ5-7StivPmm4_D8zZw/zh-cn_image_0000002677872197.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1FA2178581E91033D6C977EF32C06D740D12FE15D6997FCEAA73E20E1911150 "点击放大")
+* OH_HiTrace_StartAsyncTraceEx和OH_HiTrace_FinishAsyncTraceEx配套使用，Time insight和cpu insight都可以看到trace信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/y9iCQ5-7StivPmm4_D8zZw/zh-cn_image_0000002677872197.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FDBD70DCE66098B49D943F8FE3E339F489D72F5900BD5F0587F9BB10B46D749 "点击放大")
 
-* 如果是配合ArkTS/HarmonyOS排查函数耗时，用OH_HiTrace_StartAsyncTraceEx和OH_HiTrace_FinishAsyncTraceEx进行打点，然后使用Profiler的Time insight模板就可以看到。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wkG7qkhKRfuEiK3SjyFz5g/zh-cn_image_0000002647792546.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15E89A712B28BC9BD3DCBA2B9F038A516993E425D724C91E169A2832FBA7E42 "点击放大")
+* 如果是配合ArkTS/HarmonyOS排查函数耗时，用OH_HiTrace_StartAsyncTraceEx和OH_HiTrace_FinishAsyncTraceEx进行打点，然后使用Profiler的Time insight模板就可以看到。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wkG7qkhKRfuEiK3SjyFz5g/zh-cn_image_0000002647792546.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A85EC82C937D9D212ECFCC99AEC03315FE565E03770F2EC02F8E98EAE11C0E "点击放大")
 
-* 运行hitrace打点，要在这里添加libhitrace_ndk.z.so。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZD6vf8NYTzekAobz2Dqfcw/zh-cn_image_0000002647792624.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE712D33CBCE3415F5AE48B87840D5A49EB362F3B928C6742389ECACDB66CED "点击放大")
+* 运行hitrace打点，要在这里添加libhitrace_ndk.z.so。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZD6vf8NYTzekAobz2Dqfcw/zh-cn_image_0000002647792624.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E1C5D2436A467117C0CDD46C91B4ECA74AF2258468BCF5C614CF2D6AF8452B "点击放大")
 
 ## 常见FAQ
 

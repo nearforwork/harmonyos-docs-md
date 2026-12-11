@@ -98,15 +98,15 @@
    * 证书文件名：myapp.cer
    * Profile文件名：myappRelease.p7b，关联的证书为myapp.cer
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/l8BalaTnQfmARMlL456O7A/zh-cn_image_0000002821539843.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=684C2ED0D879945A06299C34D5229C6C1FECAF8E222C90CCB71D274DF00F5EE3)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/HIXReGkmTOCcNSJmDHlz2g/zh-cn_image_0000002821459839.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FCC161AC22C5D3DE6BFF4BED8F723247ACC1AEDEE04824A62A735E2FDA10FF)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dxgZV6e7QGOFDyRdebj0Xw/zh-cn_image_0000002792539928.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A4D9A89184FC921D39DA83B0CB52F6B66BA8B12FB2D7C8CE52007650C6AFB6B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/l8BalaTnQfmARMlL456O7A/zh-cn_image_0000002821539843.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D21AF19A811CAF4846E006E7B0ECB0AAEA6339786E11CDC396321F2640952BFA)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/HIXReGkmTOCcNSJmDHlz2g/zh-cn_image_0000002821459839.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=775F40B9EDBC0DE3A6D78F1D2507288A74E9C1BEFB847208A8F5114B5F8C011F)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dxgZV6e7QGOFDyRdebj0Xw/zh-cn_image_0000002792539928.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D6D56F754E176AC1AC7A797DB45D59F7C1D5EB445673FA6512A2198B4E30AA2)
 
    在DevEco Studio中配置签名信息如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3Hvv53gET-KTWmjGAIb2Sg/zh-cn_image_0000002792699906.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63E21E4EB988D4D6A6083085B3A82FF945FBAA0282AF33A3DD15BCC7AF6CFCC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/3Hvv53gET-KTWmjGAIb2Sg/zh-cn_image_0000002792699906.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08BC9CC5514DDAE1AF44AFADC462ACE1842C85C5022FE12F394062ED8CE63BF)
 
    那么当需要发布新的应用myservice时，只需要申请新的Profile文件。申请新的Profile时，关联证书选择已有的证书即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Cj36ujcxQgCLptUQxHsRpw/zh-cn_image_0000002821539845.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=976D49C1F7088348A149D096BCC552281693160B9718EF43429C0BF4AA6A7334)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Cj36ujcxQgCLptUQxHsRpw/zh-cn_image_0000002821539845.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C79D8E23AC70B43A6DF95B584BAEEB85F45E9E147A767F6AFCB7F77AE3D0CF)
 
    应用信息如下：
    * 应用包名：com.huawei.demo.hmservice
@@ -114,7 +114,7 @@
    * 证书文件名：myapp.cer
    * 新的Profile文件名：myserviceRelease.p7b，关联的证书为myapp.cer
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/yc3kLS39RzWHdyWHa1pPXA/zh-cn_image_0000002821459841.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=173C7513E359916A6FE5896C6501056001F3AEC590651AA5A05E75F5D4392753)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/yc3kLS39RzWHdyWHa1pPXA/zh-cn_image_0000002821459841.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=172F89FF59720FB11BC19A6B75ED96686432F0E059EB6856A21109028618EE96)
 
    综上，如果需要发布多个应用，可以使用同一个证书，仅需要为每个应用申请新的Profile文件，其他文件均可以复用。
 3. 申请调整配额：如以上方法均无满足需求，可按账号及所需证书类型，向HarmonyOS 开发者中心公邮agconnect@huawei.com发送证书配额调整申请，申请格式如下：
@@ -203,11 +203,11 @@
 
    旧版本的jar包需要将app包要改成hap不然无法成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fdSf8qzGQwyFkTUxFfYNpA/zh-cn_image_0000002821395261.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A09D295E8E78477A8B1BCC0401332D85627F444802F51C22294D5F9A755E7EEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fdSf8qzGQwyFkTUxFfYNpA/zh-cn_image_0000002821395261.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7657FCAE97E303DFD2DBA3C3EF22FBF5F05583AB2D21F4CE595862B1B16E5113)
 
    导出以后会出现一个cer和一个p7b文件：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xTkqxQfsRYKzqTjgCHHeYA/zh-cn_image_0000002821187753.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70B05C9EEF80FE1DCD42283C4794526EE7DC1DF49F25E63749F9128F6AD163D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xTkqxQfsRYKzqTjgCHHeYA/zh-cn_image_0000002821187753.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6118ECA5F8FAA0B65F639BFEB7C98E170DD449875A04980E9968887247C25B16)
 2. 证书和profile的验证。
    * 登陆[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/) ，进入"开发者管理"页面。
    * 左侧导航栏选择"ID、证书和Profile > APP ID"。
@@ -220,9 +220,9 @@
 
    如果证书和证书的文本内容一致，profile和profile的sha256一致，说明是一致的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/WveZyEZwRr2fEgrew3IPPw/zh-cn_image_0000002821355375.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8A2C4937C453CA1E253A3F423068D78CDA8A554C2B540AFD91DA98213F78F06 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/WveZyEZwRr2fEgrew3IPPw/zh-cn_image_0000002821355375.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E108311351B3035F873DE7B6910962739A506050B06D66F105BF26A2EAB64F70 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6pf8P8mMRyqDYKKpp9DDwg/zh-cn_image_0000002792516062.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF51BC82178AFB43947E1B505F5E10A88789CF61324108D674EC17761EE9D4AF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/6pf8P8mMRyqDYKKpp9DDwg/zh-cn_image_0000002792516062.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE6A6B8C1ADD0EF8297516E670C4C6A64EB98B1AFC5C4BC3E760E6E444AC052 "点击放大")
 
 ## 真机调试安装报【签名不一致】、【签名校验失败】等错误如何排查？
 
@@ -250,7 +250,7 @@
      >
      > 证书到期前3个月，HarmonyOS 开发者中心也会给您发送邮件提醒。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TSND0tOiQiS2L6j93PISVg/zh-cn_image_0000002818836123.png?HW-CC-KV=V1&HW-CC-Date=20261210T030630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55B87A7F03A79E040FF2B6E61C3A08F61A9A6A4510D05FCBDCF650BEAD00D9D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/TSND0tOiQiS2L6j93PISVg/zh-cn_image_0000002818836123.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9A66E34C3F1A4150BAFB655CB1BF319C2BE2ADCF3DA2DF34009C42D214CD93)
 * 更换证书
   1. 点击"废除"，删除当前证书。
   2. 申请[新的发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)和[新的发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。

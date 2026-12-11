@@ -70,7 +70,7 @@
 
   从日志中二三两行可以发现，报错的主要原因是设置的帧率超过了OutPut可设置帧率的范围。于是通过Debug查看当前PreviewOutput支持的帧率范围，结果如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7IQesMRITwGrGB-OjmMggw/zh-cn_image_0000002658911799.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EAE22F7AFC43F83ADF1E5C80E92469AC3A10E1802D3AC083586A834EFC780E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7IQesMRITwGrGB-OjmMggw/zh-cn_image_0000002658911799.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC82F7F077272CFD237897F1015AC3C6D8CB32CC43F96ADA352F9912016FA339 "点击放大")
 
   从图中可知，在当前视频拍摄模式下，Preview支持的帧率列表为[1,30]的非固定帧率和[60,60]的固定帧率，但是代码中设置的帧率为[30,30]的固定帧率，该帧率并不在当前Preview支持的帧率列表之中，因此报错7400110。
 

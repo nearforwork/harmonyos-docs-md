@@ -71,7 +71,7 @@ context: common.UIAbilityContext = this.getUIContext().getHostContext() as commo
        });
        ```
 
-    3. 实现效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yOkseyRxR56qUiRflXuTNA/zh-cn_image_0000002792063557.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB40D83EB54DFD1FF2A0B3509C30759FA0B7993C90CEC14D70D8D68848E8864 "点击放大")
+    3. 实现效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yOkseyRxR56qUiRflXuTNA/zh-cn_image_0000002792063557.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA5233288E528861665555CF806BE71F33A298B66E0D0AF9882C43A3F3DA078 "点击放大")
 
   * 更多实现示例代码可以参考实现华为分享功能。
 * 针对场景二：将[SelectionMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#selectionmode)设置为BATCH可支持批量模式，分享全部数据记录，可实现分享多张图片。示例代码如下：

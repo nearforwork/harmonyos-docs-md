@@ -13,12 +13,12 @@
 ## 问题定位
 
 1. 使用ArkUI Inspector抓取加载过程页面，发现加载动效的组件为LoadingProgress。
-2. 使用DevEco Profiler Frame模板抓取加载动效从显示到消失过程的Trace信息，在Profiler页面上方搜索框中搜索H:FrameNode[LoadingProgress]找到加载动效首次渲染和最后一次渲染的Trace点。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/h361wjaFSPe4LyN96iLCOQ/zh-cn_image_0000002658914375.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=08B9D65D5EB30BFD98CE9AF279DC4235216ABFDB9E94E65F1F6C8B9DCB828DA5 "点击放大")
-3. 视频录屏完成后加载过程通常是在处理视频数据，但无法确认数据处理线程是什么线程，可以通过查看CPU Core泳道中应用线程在CPU上的运行占比来确定，从下图中可看到运行占比最多的两个线程为应用主线程和OS_FFRT_2_13线程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/vrFiQEFKQau8BGArhZChLw/zh-cn_image_0000002658794419.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=86946726907695FB2EE3639397B7E13A707D65E3A06DA7DFEC9E1B59F8BB1812 "点击放大")
+2. 使用DevEco Profiler Frame模板抓取加载动效从显示到消失过程的Trace信息，在Profiler页面上方搜索框中搜索H:FrameNode[LoadingProgress]找到加载动效首次渲染和最后一次渲染的Trace点。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/h361wjaFSPe4LyN96iLCOQ/zh-cn_image_0000002658914375.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F5431ADAA73139347EEF1880EE39DAB39BB02D1C839DE641B3F319952283058 "点击放大")
+3. 视频录屏完成后加载过程通常是在处理视频数据，但无法确认数据处理线程是什么线程，可以通过查看CPU Core泳道中应用线程在CPU上的运行占比来确定，从下图中可看到运行占比最多的两个线程为应用主线程和OS_FFRT_2_13线程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/vrFiQEFKQau8BGArhZChLw/zh-cn_image_0000002658794419.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3C834DECBCA44BBD8AA59C0528CCC4913E9EAB3C6A92BF8A7E8046F76A9388 "点击放大")
 
-4. 处理视频数据耗时通常较多，如果在主线程中处理视频会导致主线程卡顿，而在该过程中加载动效流畅运行，因此推测视频数据处理是由OS_FFRT_2_13线程完成。分析OS_FFRT_2_13线程的Trace信息，发现该线程调用napi接口ffmpeg时耗时较多。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dOdBtF2_Tcy0Mul4OvzkZQ/zh-cn_image_0000002628555056.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF0FAE129BF4240D510DB4319D6FC9F6C9CD129A5065A678845CDDBBDBEA8B1 "点击放大")
+4. 处理视频数据耗时通常较多，如果在主线程中处理视频会导致主线程卡顿，而在该过程中加载动效流畅运行，因此推测视频数据处理是由OS_FFRT_2_13线程完成。分析OS_FFRT_2_13线程的Trace信息，发现该线程调用napi接口ffmpeg时耗时较多。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dOdBtF2_Tcy0Mul4OvzkZQ/zh-cn_image_0000002628555056.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D352D13AE6D800CC1438F854470B43C6195C717E70C8EAFC283AA16E43AC65 "点击放大")
 
-5. 查看Callstack泳道中OS_FFRT_2_13子泳道的调用堆栈，可看到视频数据处理逻辑在libffmpeg.so文件中。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/AB80OJ_UQcWzpy2pdH9urA/zh-cn_image_0000002628395152.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13597C7DDEBE4D83DF96778260140F1BFA7ECAA8A2D7ABB8793D1A3796A7F72 "点击放大")
+5. 查看Callstack泳道中OS_FFRT_2_13子泳道的调用堆栈，可看到视频数据处理逻辑在libffmpeg.so文件中。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/AB80OJ_UQcWzpy2pdH9urA/zh-cn_image_0000002628395152.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88969CD5862532D5E8DC3C540EBD7AC728CD0D31ACBC54718A44C9DEFFD1993 "点击放大")
 
 ## 分析结论
 

@@ -4,7 +4,7 @@
 
 您可以在顶部菜单栏选择"Window > PGD > Relationship > 所有关系窗口"，同时打开System、Component、Entity三个窗口，并按左中右的顺序自动完成布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nkma_V8cQmSRxdU9_94JMA/zh-cn_image_0000002497371212.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C5EC7FCD92522D5D8F32EF165D2FF7A95D2D752DEDB407EE1CEB2E275A7409)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nkma_V8cQmSRxdU9_94JMA/zh-cn_image_0000002497371212.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED61974B64DBFFC1611F98F617E00C0A261543146ED4CEC8D07D2F978771905D)
 
 若仅打开一个关系窗口，您可以在顶部菜单栏选择"Window > PGD > Relationship > System窗口/Component窗口/Entity窗口"，打开对应关系窗口。
 
@@ -12,7 +12,7 @@
 
 每个窗口可切换World维度进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/POlOtQ7uTS6oeLljpEHd5A/zh-cn_image_0000002529090565.png?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F53C2B4DFFE762A10FF4C7F6F161AAC3D20BD5DF370E575A5E8BACDD3829A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/POlOtQ7uTS6oeLljpEHd5A/zh-cn_image_0000002529090565.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC41629F278342C89754EFF6E0C09113244ACB8D826832D2ED42D40F84762E9)
 
 ## 跳转代码
 
@@ -20,13 +20,13 @@
 
 当前项目已定义的C#脚本均能进行正常跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_ipdC4I3SMCg2bQ8zAktwA/zh-cn_image_0000002529439411.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=792FD2542F9A45EA44AB0322A6ABA3C0DDAA9DF530B78A03CF04377A75CD213B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_ipdC4I3SMCg2bQ8zAktwA/zh-cn_image_0000002529439411.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6572894DB85F62876D7545634B1E28726E0F6E13EE5934434C2280B226B1AFF0 "点击放大")
 
 ## 折叠/展开
 
 所有详情面板均采用折叠式设计，点击具体行可展开查看深层数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/xHso5Mb3RbyTKDgbEylvUQ/zh-cn_image_0000002529091787.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF3428CFCC0EFA45E97E0DB0C61667308A516C1D6CC9622060191D0B4A1C3AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/xHso5Mb3RbyTKDgbEylvUQ/zh-cn_image_0000002529091787.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A4AACA1387BEC3F63F5AB6347A0539A6079C163D84607D311C73C50D1F99759 "点击放大")
 
 ## 自动刷新
 
@@ -34,7 +34,7 @@
 
 该频率可在窗口右上角"刷新间隔"处进行设置，最小可设置为0.1秒，窗口间的设置互不影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MlG_-xlSS1SEuI-mJXbGsw/zh-cn_image_0000002497212434.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1EF64E817CC14478308F90236AAA02808C10B10B2D47657F65C4DA23161D0E2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MlG_-xlSS1SEuI-mJXbGsw/zh-cn_image_0000002497212434.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87826E68AD69DBE257A0D77589DCB2AB13A624E32EF4A4D6C0CC8430363AAF7 "点击放大")
 
 ## 查看Entity详情
 
@@ -42,5 +42,5 @@
 
 当前属性的值展示只支持格式为值类型或字符串类型的变量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/piKvH568SxuZyMOn9eDZNg/zh-cn_image_0000002497212534.gif?HW-CC-KV=V1&HW-CC-Date=20261210T113232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F9AF5DD65DE98C1EE6E24149766ECF09F98E3CA56DC07095A2B698EFA16DE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/piKvH568SxuZyMOn9eDZNg/zh-cn_image_0000002497212534.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD13EED5B6A1C72463A7EE43B0DE3786E81B5FF9CC450E329D73968B01672C5E "点击放大")
 

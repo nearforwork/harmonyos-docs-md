@@ -7,7 +7,7 @@
 
 ## 录制语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/6AD-EOL2T-qafrWzn-CYuw/zh-cn_image_0000002360491192.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B90161F5CEE55A15EE3DC525DF49410B759EFE9221D5FD4C203C0EF270EADC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/6AD-EOL2T-qafrWzn-CYuw/zh-cn_image_0000002360491192.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=95197269F78E10F969AE1304DC7A7F5ECDDDB019BF70671420C79C384364A0AB)
 
 1. 调用[GameMediaEngineForMiniGames.StartRecordAudioMsg](https://developer.huawei.com/consumer/cn/doc/games-references/gamemediaengineforminigames-csharp-minigame-0000002358963772#section18293153123)方法开始录制语音信息。
 
@@ -82,7 +82,7 @@
 
 ## 播放语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/K3Y7wvgbQAGYijPPqsxigg/zh-cn_image_0000002394171173.png?HW-CC-KV=V1&HW-CC-Date=20261210T113233Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43697E2302ACCC4013C02F50EAAC91329F76F7DFAD43E68E562194BE69ABD1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/K3Y7wvgbQAGYijPPqsxigg/zh-cn_image_0000002394171173.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D6CF71DCDB6EC1B3C34283639CA8E9C21354EBF0B9AB6BFB68A09166C173B0)
 
 1. 可通过调用[GameMediaEngineForMiniGames.PlayAudioMsg](https://developer.huawei.com/consumer/cn/doc/games-references/gamemediaengineforminigames-csharp-minigame-0000002358963772#section9331558101320)方法播放该文件中的语音消息内容。
 

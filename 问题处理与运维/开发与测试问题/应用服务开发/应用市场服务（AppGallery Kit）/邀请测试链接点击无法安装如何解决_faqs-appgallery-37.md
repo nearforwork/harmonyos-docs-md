@@ -44,7 +44,7 @@ A：
 
 Q：邀请测试，点击开始测试-打开，报：测试版本已过期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0TGHk6q_QYC5ORSalI5DnA/zh-cn_image_0000002658793879.png?HW-CC-KV=V1&HW-CC-Date=20261209T083834Z&HW-CC-Expire=31536000000&HW-CC-Sign=73DB0318F9EE27B51CD9F22CED54C720BB3A4530DD71B1B99F6A141BB38E621A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0TGHk6q_QYC5ORSalI5DnA/zh-cn_image_0000002658793879.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D9FF2DC695342AB8DF62DCD0CD97DB031AD9035FE96E0DC395779DA0F051C4 "点击放大")
 
 A：显示的是"打开"不是"安装"说明手机上已经安装了同版本的应用，并且该版本已经过期，卸载后用新的邀请链接重新安装即可。
 

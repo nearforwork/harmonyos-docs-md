@@ -21,11 +21,11 @@
 ## 问题定位
 
 1. 使用ArkUI Inspector抓取应用布局组件树，查看图片列表和上方文字相应的组件，发现图片列表是采用Swiper组件实现，而上方的文字则是Text组件，两者均为Stack组件的子组件，Text组件覆盖在Swiper组件上。
-2. 使用DevEco Profiler Frame分析工具抓取该过程的Trace信息，搜索H:APP_SWIPER_SCROLL和H:APP_SWIPER_FLING确定图片滑动切换阶段如下所示。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LcHz_4wkRSCiWO2-8IllNA/zh-cn_image_0000002628555176.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA986B75694CD47166757FC78293016B911B8D76559DEECB4F3C5B3AD639095 "点击放大")
+2. 使用DevEco Profiler Frame分析工具抓取该过程的Trace信息，搜索H:APP_SWIPER_SCROLL和H:APP_SWIPER_FLING确定图片滑动切换阶段如下所示。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/LcHz_4wkRSCiWO2-8IllNA/zh-cn_image_0000002628555176.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D24CD55D833A1C6A06DE6CC25DC7D4559D4BED31589302E85AFFF7471CE7B944 "点击放大")
 
    在上方搜索框中搜索文本组件渲染任务执行的Trace点H:FrameNode[Text][id:3147]::RenderTask，发现是在图片滑动切换完成之后，可知是在图片切换完成后才更新文字，导致文字更新有延迟。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4XGoVdvgSLmAnxHz4q6ROQ/zh-cn_image_0000002658914499.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=94BBBA3D576C3BA0C6303C77985E1536AD147F2881C8FE1AC680BEBB16CD4802 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4XGoVdvgSLmAnxHz4q6ROQ/zh-cn_image_0000002658914499.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9062ED5F8BA531BD91597869B1290EE4A352644808375D42FBA2FE8BEE0FE2AE "点击放大")
 
 ## 分析结论
 

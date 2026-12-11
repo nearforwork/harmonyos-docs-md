@@ -6,20 +6,20 @@
 >
 > 此处以**LayaAir 2.2.0** 版本打包**2D示例项目**为例，对LayaAir 1.7.18~2.7.0 Beta版本均适用。
 
-1. 在LayaAir IDE菜单栏选择"项目 > 发布"，在"发布项目"界面采用默认设置，点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QvxG9N7PQEGtDG4_Vjs_0Q/zh-cn_image_0000002366338130.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DAE7E522ECEDF7636435167BB1370226E3D83AAC241A706720214D678947BD5)
+1. 在LayaAir IDE菜单栏选择"项目 > 发布"，在"发布项目"界面采用默认设置，点击"发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/QvxG9N7PQEGtDG4_Vjs_0Q/zh-cn_image_0000002366338130.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF13820014DFB01CCA0C1D9EA717B35F8F9262C81BB8117956891460F41FD66E)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lNaLKHjhS9ah10SSXzg0Fg/zh-cn_image_0000002399698037.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A97623CAEE4EFBA2FDE3E08EE084531666AD668DB014E0B8DABF25A1F97B927)
-2. 快游戏打包成功后，文件目录如下图所示，不同版本发布内容略有差异。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ylwjdG23Qt-IcykuaM0mhw/zh-cn_image_0000002366178238.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CF4DF9835A27BAF733BCFA8ECE814D0380A94F75B3DDC085BFEADB9F9E7FC9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lNaLKHjhS9ah10SSXzg0Fg/zh-cn_image_0000002399698037.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2463799D7CC2E84606D97B0274260D9A31A13965949712E457C6D472E826F8B5)
+2. 快游戏打包成功后，文件目录如下图所示，不同版本发布内容略有差异。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ylwjdG23Qt-IcykuaM0mhw/zh-cn_image_0000002366178238.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A71F1B74D1719EF14A93010BB02DA2717FEB0C5284A637448576FE8661FE1BA)
 
 3. 新建自定义的内容。 注意
    >
    > Windows创建的文件保存时，请使用utf-8格式保存。
    1. 新建game.js和manifest.json文件，这两个文件是必须的。
-   2. 新建Common文件夹，存放游戏的logo图片，此目录对应manifest.json文件中的icon配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_KUbRKpdTHWQ-gaF3JyOeQ/zh-cn_image_0000002399817905.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA0B8140F4B4C753E317867518D25A0EBAAC0998E42FBC2130C671B79FE011E)
+   2. 新建Common文件夹，存放游戏的logo图片，此目录对应manifest.json文件中的icon配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_KUbRKpdTHWQ-gaF3JyOeQ/zh-cn_image_0000002399817905.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB9285D543ECAD50A1BD330317925475F6FA886F8EDF8B588D150D3809B3AEB)
 
       最终发布的包结构如下：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KyCqlOtPQa6d_YRIcVjDGA/zh-cn_image_0000002366338134.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9324A7E064D88CE0A8A3AB5EA2F18B3F00EBA4A67D277EAAA0C55B8242B64E8F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KyCqlOtPQa6d_YRIcVjDGA/zh-cn_image_0000002366338134.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D26A459772D3FAE329C2B9A2E6E7B2871E236E32032873B231320BD22921040)
 4. 由于快游戏平台实现的XMLHttpRequest不支持读取本地文件，因此需要添加适配来读取本地文件。以下是对不同 Laya 版本的适配。
    * 在 Laya 1.x 版本修改 src 目录下的 code.js，修改 load 方法，用于截获读取本地文件的请求进行处理（需要进行两处适配）。
 
@@ -400,11 +400,11 @@
 
 当EgretLauncher版本大于等于1.2.1且引擎版本大于等于5.3.9 ，支持一键发布华为快游戏，否则按如下步骤开发（以下操作以EgretLauncher 5.2.20版本为例）。
 
-1. 打开 EgretLauncher，新建JS空项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IgXaXwmoRP6feBQG7isvVA/zh-cn_image_0000002366178242.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=278B7CEDD39DAFEBEF9E5BCF9FF1FF1AE89EA70D9E0B240203F0B628F3C6D92B)
+1. 打开 EgretLauncher，新建JS空项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IgXaXwmoRP6feBQG7isvVA/zh-cn_image_0000002366178242.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=787D77FD6EB5728302EF14344BF7FA78AC0E784838BF05BF607FB949F97180F6)
 
-2. 点击"发布"图标，在弹出的界面中选择HTML5，版本号填写"build"，方便打包使用。点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/q6WPuOSBS0a9uu1bwB4M9Q/zh-cn_image_0000002399817909.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C836E2FB4AD1ABA21F250191A6E6AFD5FE45F4CFA37AB021FE6F3DCD355630)
+2. 点击"发布"图标，在弹出的界面中选择HTML5，版本号填写"build"，方便打包使用。点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/q6WPuOSBS0a9uu1bwB4M9Q/zh-cn_image_0000002399817909.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D9E499AE82A9D74BB0B6186794291889FC10137B464AABBF57434D22087B7D)
 
-3. 发布成功后，在工程bin-release > web目录下生成build目录，build目录结构如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ag6xQvcDRsWxP-8Hh8GNKw/zh-cn_image_0000002366338138.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3D0D1540808E4BCD8026BA87B2BA12374A007EB9AC4BDDD85BA5E0E9D6D816)
+3. 发布成功后，在工程bin-release > web目录下生成build目录，build目录结构如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ag6xQvcDRsWxP-8Hh8GNKw/zh-cn_image_0000002366338138.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=771A6A87235AB44850818AB6B57819A5DC9D8BC516149426B2CDA2CA7F17631D)
 
 4. 将项目中libs > modules > egret目录下的 egret.js、egret.web.js 文件复制到发布目录build下的js文件夹中，并且重命名egret.js名称为egret.min.js、重命名egret.web.js名称为egret.web.min.js。 说明
    >
@@ -412,11 +412,11 @@
 
    重命名前文件结构：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hIk8jbM2RMKgKNVDQeg47A/zh-cn_image_0000002399698045.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26AE5B028A3FDACD8D55B3975F1B35B0D39BA3BA39851B4ECEFD9700FC195D2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hIk8jbM2RMKgKNVDQeg47A/zh-cn_image_0000002399698045.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0F27A35AF97F0FD3B692189B7543044F11EDC1E8F467A9CDF88CFF52BFB65B)
 
    重命名后文件结构：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/HeZsgYTxSxid0HKWoq6ypg/zh-cn_image_0000002366178246.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B432979B665FE96D8FCB8EB4B3DE81227CB88F74DF5E8ED3D1D1D6E55AFA697)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/HeZsgYTxSxid0HKWoq6ypg/zh-cn_image_0000002366178246.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=943D277C237486C62EBCB48CBF05D4801A26D056CEA70E48BA787EF5F0061F9D)
 5. 增加本地资源加载逻辑。
    1. 在egret.web.min.js搜索WebHttpRequest.prototype.open，添加如下适配代码，判断资源文件是否为本地资源，如果是则不执行ajax获取资源。本地资源接口参见[文件系统](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-file-system-0000002351933641)。
 
@@ -613,11 +613,11 @@
    > Windows创建的文件保存时，请使用utf-8格式保存。
    1. 备份原先HTML5的manifest.json（后续适配需要参考，请必须做好备份）。
    2. 新建game.js和manifest.json文件，该两个文件必须存在。
-   3. 新建Common文件夹，存放快游戏的logo图片，此目录对应manifest.json文件中icon的配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/AtIXpM5RRIW4QNDArGebpg/zh-cn_image_0000002399817913.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC5D01204E450BE5FEBA28272BE942DCA8FEAB662D0B0B84EE65222677403EA5)
+   3. 新建Common文件夹，存放快游戏的logo图片，此目录对应manifest.json文件中icon的配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/AtIXpM5RRIW4QNDArGebpg/zh-cn_image_0000002399817913.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE8A46F03A07A8B4199D56D89495E251DBF098CCA99A174DEC73C075AAAC39B)
 
       最终发布的包结构如下：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/z35XoivrR3-3G0t7OBi7uw/zh-cn_image_0000002366338142.png?HW-CC-KV=V1&HW-CC-Date=20261210T113231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8D990016D3B72044F69B13AB930A26C728818E2E2315B77AA8D6970C01B7192)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/z35XoivrR3-3G0t7OBi7uw/zh-cn_image_0000002366338142.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=69AF0FBEB6B92307506BD621E23AF62BA347882C3572B646CDB7D27BE0E3E289)
 8. 打开game.js，添加如下的适配代码。
 
    ```screen

@@ -6,9 +6,9 @@
 
 1. **引导用户进行账号登录的典型场景及优化建议**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/mt2aTknkRMKxXDdB6gssuQ/zh-cn_image_0000002625212926.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0081690184143B7C87E4308384CE0A86EED04BF13B11BDCDBC8482A51692E90B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/mt2aTknkRMKxXDdB6gssuQ/zh-cn_image_0000002625212926.jpg?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56AF1F5888EC20C1FB09B9929795457831E572DBCE9413EA2A366D1ACBA95DD "点击放大")
 
 2. **常见的toast提示及优化建议**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/HffhiWDQRfKPXDE5CpxHpw/zh-cn_image_0000002625372822.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=943A5F6D5002A30FFA5AD3C7F808237E1CDDDD8BC33BF9A21FEDFB53FF366540 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/HffhiWDQRfKPXDE5CpxHpw/zh-cn_image_0000002625372822.jpg?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=B009A58379FA121301B886C0D488F7721D9DCEE23058B2C45D33020726203252 "点击放大")
 

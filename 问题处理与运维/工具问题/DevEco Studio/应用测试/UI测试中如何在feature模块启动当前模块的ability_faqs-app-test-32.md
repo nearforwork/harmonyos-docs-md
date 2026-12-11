@@ -10,7 +10,7 @@ UI测试框架（UITest）为开发者提供UI界面查找和模拟操作能力�
 
 ## 解决方案
 
-1. 在项目工程中新建feature模块： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/cS3L8R2NThavWhTucBUJ3g/zh-cn_image_0000002658808887.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=443E66FB92E8B4B554CC2852401E933C30889ED1394BD6A1D944B2B7D8688680 "点击放大")
+1. 在项目工程中新建feature模块： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/cS3L8R2NThavWhTucBUJ3g/zh-cn_image_0000002658808887.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9EB98B474B5A6B3329267D2DA35317DDE07257228B6DDB9781C5B86ECA8DC85 "点击放大")
 
 2. 打开feature\src\main\module.json5，查看abilities标签的name属性值，确认需要启动的abilityName：
 

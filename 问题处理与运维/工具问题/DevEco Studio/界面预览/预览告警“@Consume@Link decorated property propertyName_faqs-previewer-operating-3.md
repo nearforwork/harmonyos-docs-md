@@ -4,11 +4,11 @@
 
 启动预览后，预览窗口显示白屏，上方出现错误信息："Preview failed. View details in the PreviewerLog window."
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/RjOb227tTpiOQoB7nP8R2g/zh-cn_image_0000002654797821.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDB7BA6391A355F72C7BED935288753958B6A0BFD2F39F8BEA2D601895AD829 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/RjOb227tTpiOQoB7nP8R2g/zh-cn_image_0000002654797821.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=695074283ACCDD0F2E2EEA2CC2FD498D75E396A9ABDF90DC5C7EF9330B8C3B87 "点击放大")
 
 此时，PreviewerLog 窗口显示如下告警信息："@Consume/@Link 装饰的属性 _<propertyName>_未初始化。"
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XiJjJqTaTgaVngukZIuh9Q/zh-cn_image_0000002624638362.png?HW-CC-KV=V1&HW-CC-Date=20261204T072904Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E39FD264385C4D9D9AE7DBCEECBDCE8E23BA6D199E58C3D414C01878FB214D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/XiJjJqTaTgaVngukZIuh9Q/zh-cn_image_0000002624638362.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CDC9F19E203874E5AFF029E95D140BEB019AEDF2A30CC4BB94F3EC2673F6705)
 
 **解决措施**
 

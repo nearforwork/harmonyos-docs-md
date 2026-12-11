@@ -26,13 +26,13 @@ ASCF框架运行时分为视图层（Webview），逻辑层（V8引擎），V8�
 
 ## 解决方案
 
-1. 获取内存快照：在需要保存内存快照的地方添加takeSnapShot()方法，每次调用该方法都会在应用沙箱路径下保存一次当前堆信息，文件名为heap-snapshot-<index>.heapsnapshot，其中index为每次调用后自增的序号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/G_cesCsHS7KroquC0dQCgQ/zh-cn_image_0000002658797839.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C6F8E90AD9A7DB1B289542E9FD6A265E9FD90BF6C9C205D936941EADAD6037 "点击放大")
+1. 获取内存快照：在需要保存内存快照的地方添加takeSnapShot()方法，每次调用该方法都会在应用沙箱路径下保存一次当前堆信息，文件名为heap-snapshot-<index>.heapsnapshot，其中index为每次调用后自增的序号。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/G_cesCsHS7KroquC0dQCgQ/zh-cn_image_0000002658797839.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E63B9475FFB25846CD19733D354323A8256F4814F9A2101250A5BE78269A484 "点击放大")
 
 2. 内存快照对比：利用浏览器的开发者工具对比前后的内存快照，分析内存增长并且长时间未释放的泄露点。 首先通过'Load profile'功能上传步骤一获取到的内存快照。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/XBWCukNhRHiYQx78nY3Iww/zh-cn_image_0000002628558474.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C0801250EDFD4CA079D553338F6EA3CFC9A7B97496060E99AA035E01F4884CE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/XBWCukNhRHiYQx78nY3Iww/zh-cn_image_0000002628558474.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C6803B6E766BDB52465074DDBB73B69085516C2923707404D558C7A4222219 "点击放大")
 
    利用'Comparison'功能对比运行前后内存快照，结合代码分析内存泄漏点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Vu8i8VOQQJS1lMKXjjb6Wg/zh-cn_image_0000002628398560.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B04F2DBEDB807239C3261E8F393716FE1CC3B0DDA03F3D15DDD4919F1D2343B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Vu8i8VOQQJS1lMKXjjb6Wg/zh-cn_image_0000002628398560.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9966D3CF35EA9FE8C9949DC46E7F9C05085C26129D3C087BD0C39FA0970D52 "点击放大")
 

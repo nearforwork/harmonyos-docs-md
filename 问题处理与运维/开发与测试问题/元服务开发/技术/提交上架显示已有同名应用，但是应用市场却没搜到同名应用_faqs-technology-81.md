@@ -4,7 +4,7 @@
 
 通过三方管理台接口提交上架审核任务时，接口报错提示Error Message为[AppGalleryConnectAppMetaInfoService]app name is the same with other app. detail:[zh-CN]，但是搜索应用市场却不存在同名应用。报错截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wUq82XcXR1OzejzT46WiZw/zh-cn_image_0000002628398562.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E0EC909F5A598945E974CA9350548A9404D9A2BB4547C45CFFADAF097D0FB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wUq82XcXR1OzejzT46WiZw/zh-cn_image_0000002628398562.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ABD1C79D67FE5C16DB370E53B3E1F5C7B5C4DF325A69720062E323CC5551E6B)
 
 ## 解决方案
 

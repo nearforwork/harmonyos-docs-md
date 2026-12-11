@@ -15,7 +15,7 @@
 * 相机在拍摄前，必须完成输入输出流的配置。使用[beginConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#beginconfig11)方法开始配置会话，[commitConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#commitconfig11)方法提交配置信息，[start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#start11)方法启动会话。
 * [canAddInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#canaddinput11)可判断当前cameraInput是否可以添加到session中。[canAddOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session#canaddoutput11)可判断当前cameraOutput是否可以添加到session中。
 * 相机切换后台之后，相机资源全部回收，需要重新初始化。
-* 按照相机生命周期顺序排查黑屏问题的大致流程如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CySi_nl8Q0SaBoZYqoGHwA/zh-cn_image_0000002658791861.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B4795E18E39DDA8A44F4F43FA97E72E06F69145735A109CBF779DE2311ADF4 "点击放大")
+* 按照相机生命周期顺序排查黑屏问题的大致流程如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CySi_nl8Q0SaBoZYqoGHwA/zh-cn_image_0000002658791861.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=76917C9FBDC3EF445D2AB33718EE5E0D72C5054CFCFAC67F228575D09963462A "点击放大")
 
 * 常见黑屏场景：
 
@@ -33,7 +33,7 @@
 
 ## 问题定位
 
-1. 检查应用是否有相机权限ohos.permission.CAMERA。查看日志，如果出现以下日志，说明应用缺少相机权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/u1Mp7aZNQ-qDc31bc0MCpQ/zh-cn_image_0000002628552482.png?HW-CC-KV=V1&HW-CC-Date=20261209T083832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A216763F8C21EC1A8BA93D31584EFDCD5E7A6057B1AE99D7A52DAB799CBACA6 "点击放大")
+1. 检查应用是否有相机权限ohos.permission.CAMERA。查看日志，如果出现以下日志，说明应用缺少相机权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/u1Mp7aZNQ-qDc31bc0MCpQ/zh-cn_image_0000002628552482.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3DCE0A58738ABDFBD20038ECDE7391F294DA5049A90F6B49CC63AE5D2DB6C4 "点击放大")
 
    ```txt
    I     [CreateBusinessError:30] CreateBusinessError errCode: 201 errMsg: Permission denied.

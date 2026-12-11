@@ -21,7 +21,7 @@
 
 默认界面扫码效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/XHSp0_t4SsWPkChP_xdTwA/zh-cn_image_0000002628552516.png?HW-CC-KV=V1&HW-CC-Date=20261209T083831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2ECF004E3FFB79D363C5E6B631078C9435A16FAAD893A8E540FF907AB4BFB1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/XHSp0_t4SsWPkChP_xdTwA/zh-cn_image_0000002628552516.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=83D472D041FBCBA8984BACAAB8C46CC19D87669E62F2BCE1A399D213BAA8E8F4 "点击放大")
 
 ## 背景知识
 

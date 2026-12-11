@@ -21,5 +21,5 @@ Attach调试是一种在应用运行时连接到应用的调试方法，主要�
 1. 如果出现Native调试器和ArkTS调试器两个窗口，需要等待两个窗口都加载完成，才能进行调试。
 2. 可以在调试之前编辑调试配置，在Debugger页签中设置Debug type为ArkTS/JS或Native，只启动自己需要的调试器。可参考文档：[自定义运行/调试配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug-configurations)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/noinDXyWRxWaqjMWew7g_g/zh-cn_image_0000002658794255.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=77753C7C8A20336F426DCB8D93441411B4C71AF743E492443E2EE65BBF11FFDB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/noinDXyWRxWaqjMWew7g_g/zh-cn_image_0000002658794255.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9848D07B745E29EAAE620C421CE024AF1AD2B620BAE66137375E85269B024337 "点击放大")
 

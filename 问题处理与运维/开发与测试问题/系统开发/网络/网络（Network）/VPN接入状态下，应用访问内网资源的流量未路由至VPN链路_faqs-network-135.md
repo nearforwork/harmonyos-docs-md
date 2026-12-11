@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-* 路由的概念：路由起到请求转发的作用，将应用的请求转发至VPN虚拟网卡转发或者物理网卡。路由在VPN中的位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/7CgU3JhcQauwCZhCTxvpow/zh-cn_image_0000002709508215.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECE3C23F0427211005D276471E3B27994F7B7BCA3F1532CBBD2E3B6A38F3667 "点击放大")
+* 路由的概念：路由起到请求转发的作用，将应用的请求转发至VPN虚拟网卡转发或者物理网卡。路由在VPN中的位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/7CgU3JhcQauwCZhCTxvpow/zh-cn_image_0000002709508215.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB031A35134B0B47A177919BE6DD6A102422953B3EA0FDECC6D19242648B157 "点击放大")
 
 * 默认路由: 所有未匹配到其它路由流量的兜底出口；在VPN网络未配置路由时，所有的流程都会走VPN隧道。IPv4默认路由为0.0.0.0/0；IPv6默认路由为::/0。
 * VPN路由的分类：全隧道模式和分流路由。
@@ -32,11 +32,11 @@
 
 2.WireShark条件搜索ip.src == 182.xx.xxx.108 && ip.dst == 10.x.x.5，表示搜索从182.xx.xxx.108路由到10.x.x.5网卡的流量，说明应用的外网请求通过VPN网络转发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/hK3gxYspRi2FAJ37KSztmA/zh-cn_image_0000002679948954.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3526E41AD35BFD223F5573A07DB82679E3B9FEF88882D45C596C76F6D1C7E63B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/hK3gxYspRi2FAJ37KSztmA/zh-cn_image_0000002679948954.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE0A874865DFF6170F4E0F8FAC4699F4CB0ACF65AF592F92A5D57D4D81A221D0 "点击放大")
 
 3.WireShark条件搜索ip.src == 192.xxx.x.10 && ip.dst == 10.x.x.5，表示搜索从192.xxx.x.10路由到10.x.x.5网卡的流量，说明应用的内网请求不通过VPN网络转发，直接走内网的路由规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RvaEI6b2SjOxJE-5uN0z9Q/zh-cn_image_0000002709628759.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F3667854B03262274C0BFF4FABF5843B1A6478175780B41D19BEED6F381135 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/RvaEI6b2SjOxJE-5uN0z9Q/zh-cn_image_0000002709628759.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CB2EADC0B613B77329399EEB88327272717EB8B817C1CE68FA74D0D63E2DD3 "点击放大")
 
 ## 分析结论
 
@@ -60,7 +60,7 @@ Q：HarmonyOS系统如何查看设备路由规则？
 
 A：连接设备后，执行hdc shell netstat -r；其中Destination表示下一跳路由。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/LXNsoIYySh6BkSiSxNNxWw/zh-cn_image_0000002679949968.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D6308B06C47AA0B39318C411D095C29CE9B24A94E82B8E726874F1834E73CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/LXNsoIYySh6BkSiSxNNxWw/zh-cn_image_0000002679949968.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F88C2D4AB1D5D43B66F7FD4F051E149547DCBAE68A6DBF040DA2FCA49D59B83 "点击放大")
 
 ## 总结
 
