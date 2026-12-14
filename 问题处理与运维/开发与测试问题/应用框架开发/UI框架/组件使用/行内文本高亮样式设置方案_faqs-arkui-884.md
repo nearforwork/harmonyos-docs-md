@@ -319,7 +319,7 @@
 
     效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zPfopPTwSzKPpbqetaicZg/zh-cn_image_0000002635436952.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5600D9AC50D84FEBBE57EB51012777BF13411EAD0F5BD281063ECD5D51AFB6 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zPfopPTwSzKPpbqetaicZg/zh-cn_image_0000002635436952.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B67401F8949961A0E2DC8B5FAC3C3A13D08281C0F4026C5449E1416507F02A6 "点击放大")
 * 场景二:使用Stack层叠布局，TextArea区域显示文本，当弹出弹窗时，冻结高亮选项，TextArea 文本颜色变透明，上方覆盖一层 Text + Span 模拟选区高亮。关闭弹窗后恢复TextArea的选择能力。
 
   ```ts

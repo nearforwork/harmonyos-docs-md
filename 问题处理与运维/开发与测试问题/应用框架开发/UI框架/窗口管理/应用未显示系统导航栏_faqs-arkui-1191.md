@@ -6,11 +6,11 @@
 
 期望效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/VqF2AlErRq2Cu9ZAQVeUHw/zh-cn_image_0000002628752866.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA71BACE589C9E08A72820B30CF553EEEB09E67682D938392182C9F7938B67D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/VqF2AlErRq2Cu9ZAQVeUHw/zh-cn_image_0000002628752866.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C104D142CFE443BFD5120336FB1414E7B8692A19A8FDD76D00F1540F9CDEC61A "点击放大")
 
 实际效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/AytyJQ3kSAeXyM2GzjDCzQ/zh-cn_image_0000002658952185.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F75E472CFF37560C2E40075A3FA54CBEEC2C987A9DA8FD5A4DAB14F75203374 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/AytyJQ3kSAeXyM2GzjDCzQ/zh-cn_image_0000002658952185.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B22E69705F2E328EFC9CBA4121C8AA733780C9BD798A430B350C4550E059978 "点击放大")
 
 ## 背景知识
 
@@ -89,7 +89,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bA5cQvAtTMO9jwLj2srNng/zh-cn_image_0000002628592972.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6160AC1CD2D4BBFF45D79C40A1B08933EA1B56B1B8FF448C20A12F04FF7BB2F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/bA5cQvAtTMO9jwLj2srNng/zh-cn_image_0000002628592972.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5315CC3A8143CF97F083874D6AF291D75EDF63EEEF5679649073CF3634A66CA "点击放大")
 * 场景二：使用setSpecificSystemBarEnabled方法设置导航条显示。
 
   ```ts
@@ -128,5 +128,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/hQoTIFcoT-m8XUxeS7G7cw/zh-cn_image_0000002658832227.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3336291EF5EBB845E4235DB35213F8E3F657CDD4919E0785BD77DE27432D7FC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/hQoTIFcoT-m8XUxeS7G7cw/zh-cn_image_0000002658832227.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C4FE27978E7D5EDFF7CA329CC08B350EE4503802BF8C4DD1731DE050123073 "点击放大")
 

@@ -89,7 +89,7 @@
 
   示例实现效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Y_Ve49jRQ1yD-J74lIiu4A/zh-cn_image_0000002628392494.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9995910548DD51665A47E80F3B7697D9D8AFD3A4F65BC2B752D4B1EB3CE343B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Y_Ve49jRQ1yD-J74lIiu4A/zh-cn_image_0000002628392494.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CE11C544B912A6E47DF8A6EDFAA28FF31673DC32315754C3115CFDB20944F9 "点击放大")
 
 
 * 方案二：通过inspector.createComponentObserver绑定指定组件，返回对应的监听句柄，结合getRectangleById中返回参数获取目标组件相对父元素和相对于屏幕的信息。
@@ -157,7 +157,7 @@
 
   示例实现效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NOwE41AQSU6wO_AFT5ciEg/zh-cn_image_0000002658911711.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=406EB52C9CE15D8C35CF22F4FC31FD58D24566F446E8F0B8B7A8E6459EC4CC86 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NOwE41AQSU6wO_AFT5ciEg/zh-cn_image_0000002658911711.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B0D489F20BA4641FB3559E8C6751161F6B0A451BBD533045DA8F8938055C9A2 "点击放大")
 
 ## 总结
 

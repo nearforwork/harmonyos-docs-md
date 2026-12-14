@@ -59,7 +59,7 @@ struct MainPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/qg9MPTn9RsmJi0uEQBqZ0g/zh-cn_image_0000002628391164.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=951BE3D49A33B4A799505EC3EF54146C8C1DCBC5196FE6B23CE49B3CF5E265A5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/qg9MPTn9RsmJi0uEQBqZ0g/zh-cn_image_0000002628391164.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8243459C734DECCC283A03BC8D3AF95B3C1C4D69CD93210A313C4D913A239143 "点击放大")
 
 ## 背景知识
 
@@ -136,7 +136,7 @@ struct TouchDownCustom {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/TnNhfZo9THq61BCh65QuOQ/zh-cn_image_0000002658790415.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=7890E0B577B0F0315D9AE76243DD43A65AF368B1E9CF1C44A2901032B13B9A3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/TnNhfZo9THq61BCh65QuOQ/zh-cn_image_0000002658790415.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8815FCCCD4D26BFECBCD44468871A223ED9C7A02192BC91DA0AA98253664B9A6 "点击放大")
 
 ## 常见FAQ
 

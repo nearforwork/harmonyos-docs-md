@@ -10,7 +10,7 @@
 
 ## 问题定位
 
-通过UIViewer查看页面布局，手机号输入框采用TextInput组件，最多可以输入15位长度，而不是手机号的标准长度11位，还可以输入"+"、"-"符号，说明没有对输入框做长度限制。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/toH4DOnnQRybd_1QGRiOfg/zh-cn_image_0000002628601516.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E381563661B735B5556619DB6D6B4EB29FCEA634A4EF2835B8F2E689C389334D "点击放大")
+通过UIViewer查看页面布局，手机号输入框采用TextInput组件，最多可以输入15位长度，而不是手机号的标准长度11位，还可以输入"+"、"-"符号，说明没有对输入框做长度限制。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/toH4DOnnQRybd_1QGRiOfg/zh-cn_image_0000002628601516.png?HW-CC-KV=V1&HW-CC-Date=20261214T021114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D042BFA1465F8153CE7BD8EB247A5C40C9D20E4BFEF02A38B79D5185FDD9480B "点击放大")
 
 ## 分析结论
 

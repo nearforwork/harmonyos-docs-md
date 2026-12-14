@@ -41,7 +41,7 @@ struct TextExample {
 
 问题效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Rfg8h5DFQRC5f0nSribgrA/zh-cn_image_0000002658958229.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E50F981F7CC62B2E329F27C6FF41DD32138990CE512298514751FBE7D449DDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Rfg8h5DFQRC5f0nSribgrA/zh-cn_image_0000002658958229.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=315EDC3EFA00234D518E742CF77E369FFA5AEB1E16FB60AE3F906555494DC998 "点击放大")
 
 ## 背景知识
 

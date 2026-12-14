@@ -4,7 +4,7 @@
 
 应用当前页面需要用户输入验证码，该验证码为纯数字。当用户点击页面上验证码输入框时，拉起软键盘的当前输入模式为字符，用户需要点击软键盘的切换按钮，将输入模式转换为数字才能输入相应的验证码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1PNFuuWkR_aJ6v1g7_v5iA/zh-cn_image_0000002658918121.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAA65B5612D19B7A03627D8BC11F154621D88E88FA5B308D42EBC9C76CAD61EA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/1PNFuuWkR_aJ6v1g7_v5iA/zh-cn_image_0000002658918121.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A2FE6A191AEFABB3AB48725280F726467ECE29D598929C18CDE8FA926C9A4C "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
 使用DevEco Testing工具查看页面的元素组成：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-oE1DzXAQ0SwlBWcINkabg/zh-cn_image_0000002628398908.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8257B8AC00A466D7ADEA00B3F9103F31560DC95FB6CC4628B1A8CB1D4DB1DD8F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/-oE1DzXAQ0SwlBWcINkabg/zh-cn_image_0000002628398908.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=57425041188D2A845A65E532A5A3DFBF969A3B31B57EF86EF1A94437FF907CB9 "点击放大")
 
 发现此处为TextInput组件，用于接收输入的验证码。
 

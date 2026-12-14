@@ -59,7 +59,7 @@
      });
      ```
 
-  4. 在进行权限申请之前，需要在module.json5中按需声明ohos.permission.READ_PASTEBOARD权限以访问剪贴板。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section1816918297167)。
+  4. 在进行权限申请之前，需要在module.json5中按需声明ohos.permission.READ_PASTEBOARD权限以访问剪贴板。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#向用户申请授权)。
   5. 当权限被授予时，尝试从系统剪贴板获取数据，如果成功则从pasteData中获取主要文本数据。如果权限未被授予，则根据this.permission_state的状态来决定是否向用户请求权限或者进行其他处理。
 
      ```ts

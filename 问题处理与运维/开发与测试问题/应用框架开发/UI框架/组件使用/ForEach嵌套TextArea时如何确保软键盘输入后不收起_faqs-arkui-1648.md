@@ -34,7 +34,7 @@ struct TextAreaPage {
 
 问题效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/y080CSavTbKfZRDIkt4Wcw/zh-cn_image_0000002628820884.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBECF0F1FB865D7498FEACF020F9665215B5B36EDDB12DBF74F65732D143EB73 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/y080CSavTbKfZRDIkt4Wcw/zh-cn_image_0000002628820884.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B85379BE1AAF752E7ACD83C6E66F7A1A09E8014D6BAE1B1240241513C955EE71 "点击放大")
 
 ## 背景知识
 
@@ -75,5 +75,5 @@ struct TextAreaPage {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/T4dBwutkTqmHucCTAQ0Rtg/zh-cn_image_0000002659020189.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DDA0F4B91D7F2C4EB5CBFF4A99BB9D5C67A006AA5FDF8605DE710F91112CAF3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/T4dBwutkTqmHucCTAQ0Rtg/zh-cn_image_0000002659020189.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CEAF026A084472158C6A7ED9E6F20840ABC959F8BB6B3AC3DBFD84594E13494 "点击放大")
 

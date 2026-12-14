@@ -138,9 +138,9 @@ export struct ListTest {
   ```
 
 * 开动效直接跳到目标位置和先关动效跳到附近位置再开启动效跳转到目标位置对比，通过DevEco Studio的Profiler抓取launch数据可以得到如下，可以明显看出实现了性能优化。
-  * 直接跳转： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HCTDB0nsSiyIYyyA7h0NuA/zh-cn_image_0000002658793543.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=3168405E2B31B4C2F0F10C27574E4AA7EDC2FDDCD35A0CDA2FAAA073BBEAF11E "点击放大")
+  * 直接跳转： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/HCTDB0nsSiyIYyyA7h0NuA/zh-cn_image_0000002658793543.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=549867833A3D9167E55E175CDC6D4820FBB2DD80FAFCCC2CC84B52E3B3CC36B5 "点击放大")
 
-  * 间接跳转： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wGxKuxomQJ25RM18Jqj9yA/zh-cn_image_0000002628554176.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B005047B1025E1AB9E7872643CD1C037404AB6C2A2B253F48F5DA44022A8C31 "点击放大")
+  * 间接跳转： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/wGxKuxomQJ25RM18Jqj9yA/zh-cn_image_0000002628554176.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8308253AD51A3BD4D053EF84F3DF9C28F1A2D9FB4DF1F75F23EEF0D4B59521 "点击放大")
 
   * 数据对比：
 
@@ -153,5 +153,5 @@ export struct ListTest {
 
     |优化前|优化后|
     |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bxXV1MHcTXmdmnJBR8DGDg/zh-cn_image_0000002628394278.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3C0E3DBE3BB9CBE1B128604DC0BF141299A5C02A2D6A8EB3B02A8C54EA15AC "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uWVzeoVYQqKim81UakMH2Q/zh-cn_image_0000002658913493.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE279A9D8157B2CD45C329DCA7D42EF0B098A07BEC09615A49D2D0686B9654CB "点击放大")|
+    |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bxXV1MHcTXmdmnJBR8DGDg/zh-cn_image_0000002628394278.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=596F377AE3D2E53A3464232D37FE4DA7CCD125D2B6A4ACF8A13E0ACE831DC2BD "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uWVzeoVYQqKim81UakMH2Q/zh-cn_image_0000002658913493.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FB795CD9F86960E3AFD9105DF7E88297E8ED76DDFDB6CD1F7DC107617105D1 "点击放大")|
 

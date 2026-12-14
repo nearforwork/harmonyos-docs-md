@@ -8,7 +8,7 @@ HarmonyOS 5.0及以上的HAP包需要通过DevEco工程构建，因此您需要�
 
 在DevEco Studio顶部菜单栏选择"构建 > 编译 Hap(s)/APP(s) > 编译Hap(s)"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cxfIJceuSdKBbkcPdZryjA/zh-cn_image_0000002555692104.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CD0507FD7D4997DE47E6612AE858473074FA93FEF88CCE2A1F4B0E923459B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cxfIJceuSdKBbkcPdZryjA/zh-cn_image_0000002555692104.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3554A54AE492BD96C631A72EF13CEC3462A534006FE78F2AB70E2D0AEC67FB)
 
 将在如下路径下生成两种HAP包。
 
@@ -34,7 +34,7 @@ HarmonyOS 5.0及以上的HAP包需要通过DevEco工程构建，因此您需要�
    > 该工程构建工具暂不支持Mac。
 2. 将工具包中的**build.bat** 、**gulpfile.js** 、**package.json** 放至游戏工程同级目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/LAcIELEzSQqNHk2WvvOJzQ/zh-cn_image_0000002586251673.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64C2364A4CA8927EC53707EDCE3E408F7AE1EE6397011A14242AA18023432B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/LAcIELEzSQqNHk2WvvOJzQ/zh-cn_image_0000002586251673.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=31EB06611C94AE3AAFBE99B8DEC5397912D1A8C7793CC3D628021D364C39CB11)
 3. 以文本方式打开**build.bat** ，修改如下参数的值。
 
    ```screen
@@ -55,7 +55,7 @@ HarmonyOS 5.0及以上的HAP包需要通过DevEco工程构建，因此您需要�
 
 4. 根据游戏的实际情况，手动修改**.\proj.ohos\entry\src\main\cpp\CMakeLists.txt** 游戏相关配置。如添加游戏相关三方库的链接、特殊的编译选项配置等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ESOaZ-ryTJ61_TXSdYsvog/zh-cn_image_0000002555851712.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=D94B6406F9CE8DBD229B5D1E3D89564D7F3237C5B72FE66683F35BAEF3DB5B67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ESOaZ-ryTJ61_TXSdYsvog/zh-cn_image_0000002555851712.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BE3D865B7801D1C52C3881A4D72ABD91A590F487AB00F988E818C79B13D0197)
 5. 手动修改**.\proj.ohos\local.properties** 中SDK路径配置。
    * **nodejs.dir**：Node.js的本地安装路径，可在DevEco工程的"File > Settings > Build, Execution, Deployment > Node.js and npm"页面查看。
    * **hwsdk.dir**：HarmonyOS SDK的本地安装路径，可在"File > Settings > SDK"页面查看。
@@ -78,5 +78,5 @@ HarmonyOS 5.0及以上的HAP包需要通过DevEco工程构建，因此您需要�
 
 在DevEco Studio中打开HarmonyOS 5.0及以上的工程，工程目录结构说明如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/BhOnO7j8SeyYrhmkmsf7_w/zh-cn_image_0000002684349021.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=818F868BAEAF743EBB4384811AA810FBD689B44C5073C0CA7DC8A149FA2F1EE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/BhOnO7j8SeyYrhmkmsf7_w/zh-cn_image_0000002684349021.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=095370B0270F1AF7E242894E1756DC1FA9AEAB524695603B4E7F4058A782A94F)
 

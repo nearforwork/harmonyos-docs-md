@@ -104,7 +104,7 @@ struct WindowProp {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gSaLFAHUS3iwXQIR69oDEg/zh-cn_image_0000002658804079.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=3578F044D6E125F044B3487E3EA81645F64C7B593268F4B2A77119A8B87931F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gSaLFAHUS3iwXQIR69oDEg/zh-cn_image_0000002658804079.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA7083EB5C4844DC624DE8A7300A6FE12041D6C2A26A97387E636A971588C2F "点击放大")
 
 方案二：通过OH_WindowManager_GetWindowProperties接口在Native侧获取窗口属性。
 

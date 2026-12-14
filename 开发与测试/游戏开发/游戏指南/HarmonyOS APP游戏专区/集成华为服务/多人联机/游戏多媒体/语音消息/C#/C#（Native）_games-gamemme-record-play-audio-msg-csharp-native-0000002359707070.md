@@ -11,7 +11,7 @@
 
 ## 录制语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/I8wW4PShRr-WoB64Qs4T7Q/zh-cn_image_0000002360651112.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B97B8A8709AA91E09F0B1A0F75F3B7679FFB88444D79E21DDFE41022DEE7A14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/I8wW4PShRr-WoB64Qs4T7Q/zh-cn_image_0000002360651112.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6E85B03F07030E1A01DBAB772988B8108949EEC4DA35CBECBFA7F0A7676860)
 
 1. 当玩家录制语音消息时，需先初始化音频存储路径。 说明
    >
@@ -105,7 +105,7 @@
 
 ## 播放语音消息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/PN2d--K2TmWxlkr5LVM7sw/zh-cn_image_0000002394131037.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=674BBACEBDC4686ACCF7D16BBED6D34E0B1CB9DEAD2E8461F4365767736ED9C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/PN2d--K2TmWxlkr5LVM7sw/zh-cn_image_0000002394131037.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACE087D4583BACE9F415504C2E1FDEF86F8F492AADCAAAB6757A9624F7CC90F)
 
 1. 当玩家通过IM通道获取到其他玩家传递过来的语音消息文件ID后，可通过调用[GameMediaEngine.DownloadAudioMsgFile](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-gamemediaengine-csharp-native-0000002392723521#section11348125741317)方法下载该文件。
 

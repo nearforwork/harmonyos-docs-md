@@ -143,7 +143,7 @@ struct MyTheme {
 
 效果图为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/YSosxCjGQ8CfOEvK_V2hJA/zh-cn_image_0000002802119563.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2108A0316F972BCCC95556B44F77FCCF2174D30D25971AB377E71DCFC7263F3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/YSosxCjGQ8CfOEvK_V2hJA/zh-cn_image_0000002802119563.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=B787DE8297080FDABBD423CF9BF47479276F98D36EDDC815ECFCDB968CAE731B "点击放大")
 
 **Q：使用scrollBarColor设置滚动条滑块的颜色不生效，可能什么原因导致？**
 

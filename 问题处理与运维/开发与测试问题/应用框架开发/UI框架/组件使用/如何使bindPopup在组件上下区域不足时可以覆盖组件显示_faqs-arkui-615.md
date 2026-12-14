@@ -6,7 +6,7 @@
 
 未实现时的效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/FdqQfSvzRrWLVUs9_-FS6g/zh-cn_image_0000002658911943.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C2B8FF3825E9DFD81E95E5595FB12AEAC50092DD80036AB0014BE613771ECC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/FdqQfSvzRrWLVUs9_-FS6g/zh-cn_image_0000002658911943.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7782E3328DD6BF7AEA8E0FB120A985A4B6994C4AC3010F8E4C389A53509002C "点击放大")
 
 ## 背景知识
 
@@ -19,7 +19,7 @@ bindPopup可以使用offset参数实现偏离，当给x轴设置正数偏移量�
 
 偏移量示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Unm5bkZCRTy6jArgKuvaTw/zh-cn_image_0000002628392734.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9971CB1DDB7205CEAF4A8A95F5064D693064E56EF864FBF944F6954267BD7B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Unm5bkZCRTy6jArgKuvaTw/zh-cn_image_0000002628392734.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2128D0E66E4C62449430909880766FD8EA0F39A036F202E23EF0E2A5F0753A46 "点击放大")
 
 其中，nodeWidth为文本框宽度，popupWidth为气泡弹窗宽度，如果需要位移后的气泡弹窗能够在文本框中X方向居中，则X轴需要的偏移量为一半的气泡弹窗宽度+一半的文本框宽度；需要Y轴上出现在点击位置处，则Y轴需要的偏移量为点击处的Y坐标-气泡弹窗的Y坐标。
 

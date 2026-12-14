@@ -132,5 +132,5 @@ struct ListSwipe {
 
 实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SBSFE54tR3-QuuQ_bubZSg/zh-cn_image_0000002628769134.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=783BF8B69ECBB888C3C6FDE5A0839E9ADA49AB253E353F28857AAC1ADDD4366C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SBSFE54tR3-QuuQ_bubZSg/zh-cn_image_0000002628769134.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C8E41D486DF4A355BAD70857E6FD193A6A4361E31FCFBBE0D731AFFEB267C5 "点击放大")
 

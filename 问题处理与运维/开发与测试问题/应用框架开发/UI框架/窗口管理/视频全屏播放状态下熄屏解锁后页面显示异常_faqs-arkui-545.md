@@ -6,7 +6,7 @@
 
 问题现象：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/o-nlcIbfRLW4JcMDaDv9Kw/zh-cn_image_0000002658790885.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B18A280C08D312B0D82CC30DF61F0060EC5132309C7256634BA1479A5F3B238 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/o-nlcIbfRLW4JcMDaDv9Kw/zh-cn_image_0000002658790885.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E0C0743C314C65D4779F8BBE8CA2FE1185F368F94EF2E6E018681C4DBD3138 "点击放大")
 
 ## 背景知识
 
@@ -16,11 +16,11 @@
 
 1. 应用在视频页设置了两种显示状态------全屏状态和小屏状态。查看熄屏后重新进入的页面，发现使用侧边返回会直接回到上一页，与正常全屏状态下的返回表现不一致，判断重新亮屏后实际已经退出全屏状态了。
 2. 使用DevEco Testing中的UIViewer工具，查看全屏状态下熄屏前后以及小屏状态下的页面布局，发现重新亮屏后的页面布局小屏状态一致。
-   * 小屏时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AQuoTbzKQ2iVlNI23NKhTQ/zh-cn_image_0000002628551520.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=802E94A8707887FAE362F0184B19B437100D335DDC20249D5E660E58E06EB58A "点击放大")
+   * 小屏时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AQuoTbzKQ2iVlNI23NKhTQ/zh-cn_image_0000002628551520.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC00E5775BAD326E90415E52451EACCDFBBBA0BA13629AB8C00E5DFED40C189 "点击放大")
 
-   * 全屏时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YcDUonUCQ2WyGyBb452UZw/zh-cn_image_0000002628391624.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=973F7D9946F512D67F4B06DE47B2A606AD63EA56A22EF153B1F7D79E6C0A33CD "点击放大")
+   * 全屏时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YcDUonUCQ2WyGyBb452UZw/zh-cn_image_0000002628391624.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6421B4B6243B7CF8530C73D5D0EFD0030B0A6D86ADCDE1700712E733FF08FFAF "点击放大")
 
-   * 熄屏后重新亮起时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/45bddEoGTXmOKfVQ9BHkKg/zh-cn_image_0000002658910839.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F780B451DE7E1AB324F17C4E2A561D886CF24918D5F5C704A3825FC3D475F8B "点击放大")
+   * 熄屏后重新亮起时页面布局： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/45bddEoGTXmOKfVQ9BHkKg/zh-cn_image_0000002658910839.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF1603D6A5F0D44D5890D3C4F3AE7151C78D81BDD1962984F5E7B6F88176DF44 "点击放大")
 
 3. 排查代码，变量isFull用于控制页面在全屏与小屏状态间切换，其初始化操作被放在了onPageShow()方法内：
 
@@ -248,5 +248,5 @@
 
    运行效果图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/7NYiHllHT9O6KCGvsVf6fw/zh-cn_image_0000002658790887.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB3D4144574CCD52986B205DDE4354323F5ED5C8BBA65E3397FD9435C97A03B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/7NYiHllHT9O6KCGvsVf6fw/zh-cn_image_0000002658790887.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E48AB8473D8B6AAE35C9DBD694C9E936587134CA39EAF8E852F6100A26EBB34 "点击放大")
 

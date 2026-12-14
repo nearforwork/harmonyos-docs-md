@@ -4,7 +4,7 @@
 
 H5触发应用端自定义弹窗时，如何将参数从H5侧传递至应用弹窗，并实现[WebViewController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller)与[CustomDialogController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box#customdialogcontroller)的逻辑分离，使其各自独立于不同文件？项目文件结构大致如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/zS7wTAo5QIieJBQBlsU7-A/zh-cn_image_0000002628899166.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=8271C609263D18AD7726CA90CC9F69FA6C8952BEB5A6C1D8379C0A88A73E1317 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/zS7wTAo5QIieJBQBlsU7-A/zh-cn_image_0000002628899166.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2E1167D7E6CCFA60FCD56E24E9AED295E3E0B7D00E693E509936CF3223BF95 "点击放大")
 
 ## 背景知识
 

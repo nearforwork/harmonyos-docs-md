@@ -4,7 +4,7 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VqzVqRcgQKGg7WVvJBm5jQ/zh-cn_image_0000002529468791.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D2B84139EE72344DD100C18B1924E63918BF415EAF60617132C3D99D48A7A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VqzVqRcgQKGg7WVvJBm5jQ/zh-cn_image_0000002529468791.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D78852392323ED241956D4FE63382E2292414F105BEC2A93B631AC45B7E8173)
 
 |界面|说明|
 |:--------------------|:-----------------------------------------------------------------------------------------------------------|
@@ -26,7 +26,7 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
 1. 在场景中新建GameObject，或选中已创建好的GameObject，进入Inspector。
 2. 选择"Add Component > PGD > PGD Entity"，添加PGD Entity组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/k0Og0q2BT9ubm6H-X0MaJA/zh-cn_image_0000002529098933.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB5859DB972C072C4CC463EF3014881392AB373BC49900D0AEE8B17F5C17A15 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/k0Og0q2BT9ubm6H-X0MaJA/zh-cn_image_0000002529098933.gif?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DB510063D1CEE7A676D6173C2E48DDDF231390E89A166E326BC7255084A7CE2 "点击放大")
 
 ## 管理Tag
 
@@ -36,7 +36,7 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
 
 2. 点击鼠标右键，选中已添加的Tag，您可以删除或跳转至Tag源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EAgI_MNuTLudAo77xZe-0g/zh-cn_image_0000002529219017.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F80E605C5FAD6E8CEADAF4BFA70BE60362B76EE5E302EEEB3ADA9E643C33C59D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EAgI_MNuTLudAo77xZe-0g/zh-cn_image_0000002529219017.gif?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2AF3953BC819B4E9B50FCFA61D3F5137B72F96D2F71A67928FDA6EDD46AF96 "点击放大")
 
 ### 添加自定义Tag
 
@@ -50,7 +50,7 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
    public struct CustomTag: ITag { }
    ```
 
-2. 完成定义之后，点击Tags[x]右侧的"+"按钮，新增已定义好的Tag。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/IanDMZP9S4GCTbt0iVeikA/zh-cn_image_0000002497539062.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE778A4FD13F9BEA151E6B000C83FC09437BD1FB8C9DBCA8E794D7D79925E9B3)
+2. 完成定义之后，点击Tags[x]右侧的"+"按钮，新增已定义好的Tag。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/IanDMZP9S4GCTbt0iVeikA/zh-cn_image_0000002497539062.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=995A8870304E2E490B729491C17F064B1CE47D90A3E969707C566CCE7F642AE3)
 
 ## 管理Component
 
@@ -61,7 +61,7 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
 ### 添加/删除预定义Component
 
 1. 点击Components[x]右侧的"+"按钮，新增一个PGD预定义的Component。
-2. 对每个Component中对应变量进行赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/njx4BM-UQ7iwpewZF5aSJA/zh-cn_image_0000002529219133.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=821304C64105A9434D024430D5F8F7B30ABCD15BE9A99D702FB3B9BEBCF518E5 "点击放大")
+2. 对每个Component中对应变量进行赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/njx4BM-UQ7iwpewZF5aSJA/zh-cn_image_0000002529219133.gif?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72AE1A44E00A4A27889C89784E432FAB6B785566DD4B9F0B7A58627AABC6DA4 "点击放大")
 
    |指标|说明|
    |:------------|:-----------------------------------------------------------------------------|
@@ -92,9 +92,9 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
    }
    ```
 
-2. 点击Components[x]右侧的"+"按钮，选择新增的自定义Component。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Alfu66FXQquzAh9Y15l56Q/zh-cn_image_0000002497539192.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D3EAC3A6F0656DCEC00D8D468FC6E6A00C4C57C24ACA6B9C6E513FCEB1C54B6)
+2. 点击Components[x]右侧的"+"按钮，选择新增的自定义Component。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Alfu66FXQquzAh9Y15l56Q/zh-cn_image_0000002497539192.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99BAB8EED1801D931A89EEDC40693A0635562DB070941B2D2477EA296AF0ED8)
 
-3. 选中新增之后，会展示具体字段，可以给其赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/r_FlUb8_TyqjQskOZ-LqTw/zh-cn_image_0000002529099215.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=365F4746ED1D464F8B043D58F91366EFB8498BE8C8EA772EAAAEDC9B65A43DE1)
+3. 选中新增之后，会展示具体字段，可以给其赋值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/r_FlUb8_TyqjQskOZ-LqTw/zh-cn_image_0000002529099215.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18C994470D1C6B4FE52AF861408D5712EDA4D53FD95BA5CAAA3B2A1962BD2F6)
 
 ## 查看运行数据
 
@@ -102,5 +102,5 @@ PGD Entity为实体操作模块，开发者可以通过可视化方式操作实�
 
 运行时，Inspector会额外展示Match Systems，用于展示处理当前Entity的System集合，开发者可以通过System禁用功能和System提供的变量控制运行时行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/i3cMiArTRSWTMH2c-OVqTA/zh-cn_image_0000002529219277.gif?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F032F04586E37ADE4E4D7F61CFEE2F14B54DF76243743EFC0DCABCE0D9B83C79 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/i3cMiArTRSWTMH2c-OVqTA/zh-cn_image_0000002529219277.gif?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60CF7692005E7C292D16CAC6EEF22A033583486FC7E7124CDBB94F4F8808D6D "点击放大")
 

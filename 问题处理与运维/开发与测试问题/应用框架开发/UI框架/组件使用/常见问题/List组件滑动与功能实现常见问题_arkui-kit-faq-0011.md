@@ -475,7 +475,7 @@
 
    效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAB45ECC81043A36E15E72F6D8E15245FE0060E82C4FC8E56253A27FBA783FD8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/jPzetgCsRta4olHxP37-LA/zh-cn_image_0000002795262643.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63A0652DD772768C915E3CF2FF3EB6540CC35A4DC0DEFD7B197BF5EE42CD4B4 "点击放大")
 
 **Q：在List组件中使用ListItemGroup的情况下，如何获取其中ListItem的索引值？**
 
@@ -505,7 +505,7 @@
 
   控制offsetRemain，滑动速度很缓慢，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F30BD0725795EA91A7975E2C7E4B91F64EC6889C14B459D655CCFBF0ADBC263 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/806ASPPuTuuVh2LbgZ9IWQ/zh-cn_image_0000002766024018.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B1EB28FDF05733571CEE98528D51C6CC43CA2DC63B0F9BA33814646F007E68 "点击放大")
 * onScrollIndex的入参firstIndex超过预期值时，表示已经滑动出了预期范围，用this.scroller.scrollToIndex()把滑动强制拉回到预期值。核心代码如下：
 
   ```ts
@@ -518,7 +518,7 @@
 
   下滑超过10之后继续滑动，会强制跳回10，效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4865BE6B36096CEBF178A74836C23F2F1F517290495EB14EF79C043A92516DEE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/aziTbMY2TD2I4En6usFyBg/zh-cn_image_0000002795262887.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2510C42BAE72B8CF461225567E755246CA3E9A7D6B3039244133399BE82E1B04 "点击放大")
 
   全量代码如下：
 
@@ -652,7 +652,7 @@
   }
   ```
 
-* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB09CF6798CB948735F2CF18959FA6F1809730D5C3CB9E2AC2B4DB9BAED4C3E "点击放大")
+* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F0un30zAQcmNwIgffwtFIg/zh-cn_image_0000002795423231.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=B421CD892A2743BAE0CA46C7539F218B2E7E58A909CDC94DFBD7DFE1980F9C56 "点击放大")
 
 场景二：消息列表从底部开始加载，点击按钮回到最新位置。
 
@@ -717,7 +717,7 @@
   }
   ```
 
-* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC53079165A4174B5CCE64C0E90455A8DACABB8C8310F7FB270479856D6A76D "点击放大")
+* 效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/RvkE4MarQX-JtC-bGg8Jcw/zh-cn_image_0000002765865230.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25A6538BA92EB9EC903BD5EB18F7C3A7019DA2D44E0E5DDE886242688175E63 "点击放大")
 
 场景三：图片异步加载完成后列表以顶部为锚点拉伸，最新消息被推出可视区域。
 
@@ -950,7 +950,7 @@ struct BindSheetTwoPage {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A1C640AE51574EB96A00C5922768FDF3C1A73C91B051B936539D560BB063CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MTl8gb8pSwqWJtjYEX8VJg/zh-cn_image_0000002795424595.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD06C3349A6EDA4096428158ECBB5EE058FD3896C65748300032BF2D0D84BF33 "点击放大")
 
 **Q：如何通过List组件实现多标签页切换功能的界面？**
 

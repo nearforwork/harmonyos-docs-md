@@ -6,7 +6,7 @@
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/49HpE5SrQHS_tP8hanQ3-w/zh-cn_image_0000002628757878.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6205C6444F143163916FD188A73655AB92B09B33427449C3A5C149CECFD2AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/49HpE5SrQHS_tP8hanQ3-w/zh-cn_image_0000002628757878.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=417B7E84F410FE78E6C8FD6A9914680159868573FAD6849A86E18CD96D27FC46 "点击放大")
 
 ## 背景知识
 
@@ -67,7 +67,7 @@ struct SheetTransitionExample {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/e2Clmf4LSvuO_SZ9nEVWtA/zh-cn_image_0000002658957195.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9475893EFFDF4C9F78883102487A32BBA9CBD9C5BD73E451891B426EECF1B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/e2Clmf4LSvuO_SZ9nEVWtA/zh-cn_image_0000002658957195.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=41FDF32A3F5DA5000C5401B52501F086B6184952A63679E12C9D7D87EAFD757C "点击放大")
 
 ## 常见FAQ
 

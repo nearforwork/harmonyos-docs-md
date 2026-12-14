@@ -23,14 +23,14 @@
 运行hdc shell param set persist.ace.debug.enabled 1命令、重启应用，使用ArkUI Inspector抓取问题场景下的页面布局，确认当前页面是什么页面，然后进一步分析。
 
 * 应用页面是ArkUI页面：
-  1. 使用ArkUI Inspector抓取页面组件树，发现该页面为ArkUI页面，应用采用Text组件来显示页面文字，因此可以分析Trace中Text组件创建时机来确认加载慢的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/p-LzAFMlS2ygO4FCBDs2vg/zh-cn_image_0000002628555046.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C3A07725FDA1DC49AB4F93AAECF2F5F922A59C06749291083957106C6BF1C44 "点击放大")
+  1. 使用ArkUI Inspector抓取页面组件树，发现该页面为ArkUI页面，应用采用Text组件来显示页面文字，因此可以分析Trace中Text组件创建时机来确认加载慢的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/O2bNiEPiRmKpiFUEpZSx9g/zh-cn_image_0000002628555046.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=787A55A66BCC83091C7016A47E5A7DFEA39B16638AC3E788BA0089135212D7CF "单击放大")
 
   2. 使用DevEco Profiler ArkUI模板工具抓取加载过程的Trace信息，在上方搜索H:ABILITY_OR_PAGE_SWITCH确认页面切换完成的时间、搜索H:Create[Text][self:组件id]确认该文本组件创建的时间，对比两者的时间点进一步分析，可能的情况有：
-     * 组件创建在页面切换完成之后，如下图可看到两者时间间隔2.4s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/PNqaJwu7TRCq-KoLygTC9w/zh-cn_image_0000002628395142.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=8226583CBA923E5D1BDA99C88A1AC2CD20E2811D4404D64337AF437B87A7A1CE "点击放大")
+     * 组件创建在页面切换完成之后，如下图可看到两者时间间隔2.4s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/tF_oQzwuSAm6tXqmCrmCLw/zh-cn_image_0000002628395142.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6A6269928A6A9DC01534DD698E8124444750D4A59D9B816FC8335C410ADD4B "单击放大")
 
        排查文本组件创建前Trace信息，有发现状态变量更新，推测该状态变量包含文本组件构建时传入的文本内容参数。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/4L2fK2HQRMW2rdmmOd1RSw/zh-cn_image_0000002658914367.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F245F5EEDA1279C018B4ACF8CD8F85A738DC99218963D7A8402FB8229B2EFFB "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tTNQDi6ZSUymd7cAWesrhg/zh-cn_image_0000002658914367.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD61947293AD4C80357AD954BD7C3AB8BC3480D96A161274A0310EC83BE54FA4 "单击放大")
 
        在代码中检索状态变量ChildItem，确认该变量为Text文本组件的文本内容参数，同时在进入该应用页面时延迟3秒才更新该状态变量（参考以下代码为例），文本内容参数设置较慢，导致文本加载慢的问题。
 
@@ -62,27 +62,27 @@
        }
        ```
 
-     * 组件创建在页面开始切换后、页面切换完成之前，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RQajyP_XQ2OhkFiK8YYQeQ/zh-cn_image_0000002658794411.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1C589D5AB5107BEB7DF66F96E3D5B81636411BFE29AAC8D16555FC86151CAD "点击放大")
+     * 组件创建在页面开始切换后、页面切换完成之前，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/CJT-b71uSym1yJCr0uhwFA/zh-cn_image_0000002658794411.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E673C0176E4DEF4982CD795235ABC17AA3575617AD7FD605BDB6C3B5171CE6 "单击放大")
 
        找到组件创建后首次提交渲染数据的Trace点H:MarshRSTransactionData，可看到在页面切换完成之后，组件创建到开始渲染的时间间隔为680ms。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/FO_yeVRhTjyFym4OLlNgcQ/zh-cn_image_0000002628555048.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0C45BE31D89424B14D4716BA2C3F8CF774259DBEFB13C47012EC71FB9CB55B "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/roJk3LePSY-sC8VTARc3XQ/zh-cn_image_0000002628555048.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF5529179A6410792EAE3F519F393C7198681C015BB8CC646A9984B70A638E63 "单击放大")
 
        分析该过程Trace信息，耗时主要集中在Image组件创建，组件创建时下载网络图片，可知应用设置了同步加载图片（[syncLoad](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#syncload8)为true）。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/oziAB_fMQMWOqzTRUHOLwA/zh-cn_image_0000002628395144.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8AC905EAE80FEB9DE10404DDBB3A940BF93F817C973E12938A8577AD5AEDF8 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hETAoUebSIWRFbuPGjbqVg/zh-cn_image_0000002628395144.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD3DB33DDBBDB45D7C5524545AC45C2BCCEC11BD8E944776A4957B8454FE490C "单击放大")
 
        网络图片下载耗时，同步加载会等待图片下载完成，导致Image组件创建耗时多，影响到Text组件渲染绘制，引起加载慢问题。
 
 
 * 应用页面是Web页面：
-  1. 使用ArkUI Inspector抓取页面组件树，发现页面内容通过Web组件显示，则可以在右侧输入框中输入content获取网页地址，用电脑端浏览器打开该地址，如果能复现同样现象，则判定为网页问题，可以使用DevTools进一步分析。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/OKxfNHwwT2mSlRZe7hAu8A/zh-cn_image_0000002658914369.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ADC584466E3437309349304A2E13F33D25A48E635B253FE924D3928F48A6A6C "点击放大")
+  1. 使用ArkUI Inspector抓取页面组件树，发现页面内容通过Web组件显示，则可以在右侧输入框中输入content获取网页地址，用电脑端浏览器打开该地址，如果能复现同样现象，则判定为网页问题，可以使用DevTools进一步分析。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mSHzMmAlTRGGN-il3NtZ0Q/zh-cn_image_0000002658914369.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6168834A153BCC28D0568054D80CCE231E9211B916431B3B70A03412EDE93188 "单击放大")
 
-  2. 使用DevTools性能工具录制页面加载过程，首先排查文字、按钮加载慢是否由网络请求时间较长导致，如下图例中可看到页面中间区域内容加载相较其他内容慢，是在进行网络请求后完成的，而该请求耗时主要集中向服务器发送请求到收到响应阶段，与服务器响应处理效率有关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/oYhOGC1ERLWeurcLlNYfvg/zh-cn_image_0000002658794413.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFDB50D6D2646C23AB0D68B539E9B0F81F0919F4A190B4F87BC767618473226D "点击放大")
+  2. 使用DevTools性能工具录制页面加载过程，首先排查文字、按钮加载慢是否由网络请求时间较长导致，如下图例中可看到页面中间区域内容加载相较其他内容慢，是在进行网络请求后完成的，而该请求耗时主要集中向服务器发送请求到收到响应阶段，与服务器响应处理效率有关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kCuGipHnSdO22_lUY-XLWQ/zh-cn_image_0000002658794413.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B404B230D3DF2D2169127F132629EF9597905E833D99CB1CBF6C3F0EE889C8C7 "单击放大")
 
      如果未看到有明显耗时较多的网络请求，如下图例中页面加载时按钮加载较慢问题，可排查按钮显示之前网页侧代码是否存在计时器触发，即延时任务。如存在计时器触发，则可以通过点击调用树中函数调用右侧链接跳转到网页侧代码，确认是否有延时操作。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nILVAT2bQ0GzHdmPa8UlNQ/zh-cn_image_0000002628555050.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=197E275721941724BED43CC686AAE7CE3AABCA8182E98E1A3FD30318823372C0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5Gu4BEiXQraNN0-8Bs3CAg/zh-cn_image_0000002628555050.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=84ACB03E82BE17A282E5865150E484D46FEC2F230DB896A885B27EE49BC4C5A0)
 
      如下示例代码可看到网页在加载完成1秒后才显示按钮。
 
@@ -108,6 +108,6 @@
 
 * 减小调用setTimeout时设置的延迟毫秒数。
 * 将Image组件的[syncLoad](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#syncload8)设置为false或去掉该属性值设置。
-* [预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section29621418112311)。
+* [预解析和预连接优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预解析和预连接优化)。
 * 取消延迟显示或减少延时。
 

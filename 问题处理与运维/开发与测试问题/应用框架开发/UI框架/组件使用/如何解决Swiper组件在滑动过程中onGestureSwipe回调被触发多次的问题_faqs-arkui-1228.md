@@ -6,7 +6,7 @@ Swiper组件在滑动过程中onGestureSwipe回调被触发多次，如何限制
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Z1yHFeufT3aR7owzdjDaWw/zh-cn_image_0000002658833295.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B8FC153A833A1F39D2F07207413354EBDD173BAC0C6BA1D37DCBB7E1EFEA51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Z1yHFeufT3aR7owzdjDaWw/zh-cn_image_0000002658833295.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2994269659DB84E70276222C7EC32385A759E0A9F4187B59C93DC9EDD352122E "点击放大")
 
 ## 背景知识
 

@@ -6,13 +6,13 @@
 
 ## 效果预览
 
-1. 佩戴智能表，开启智慧手势识别开关：设置-手势-智慧手势识别。打开应用： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/niReUCi1SsiEZjFYTWA3wg/zh-cn_image_0000002658804083.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E957CAB916856270395D3FB0A0ACA684E6749D28DB12AFECD841E4462F2395A "点击放大")
+1. 佩戴智能表，开启智慧手势识别开关：设置-手势-智慧手势识别。打开应用： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/niReUCi1SsiEZjFYTWA3wg/zh-cn_image_0000002658804083.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39FF0D1BB91A957EACC541933F999D05D4CCABCD459CB6B7017B6031AEB1127 "点击放大")
 
-2. 捏合确认，第一个按钮文字变为"Confirmed"： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/X1_TH83cQDyD2llhcT3gUQ/zh-cn_image_0000002628564720.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AAD7838B1D0379CD63DFE78D19ECA0729FB5FD5941F5F6E2C51E331A2BD0C11 "点击放大")
+2. 捏合确认，第一个按钮文字变为"Confirmed"： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/X1_TH83cQDyD2llhcT3gUQ/zh-cn_image_0000002628564720.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D24E00CCC31685EC7F1D7303A6CD61AB7488A5C5AB8411CF2D2D5A12CA1E9A "点击放大")
 
-3. 滑动切焦，焦点从第一个按钮切换到第二个按钮： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/oyYYumzFR0CnT699mlPBCQ/zh-cn_image_0000002658924027.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=48ED8076D11E83890F47B54AC04A21FC54FFEEBA5E65E64B5037FE4578EB0BA9 "点击放大")
+3. 滑动切焦，焦点从第一个按钮切换到第二个按钮： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/oyYYumzFR0CnT699mlPBCQ/zh-cn_image_0000002658924027.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE29DD1CE61A5857E2D023BCD4A521B61A0FD0939963484D9223A0DF657609A "点击放大")
 
-4. 捏合确认，第二个按钮文字变为"Confirmed"： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/1NDLDrEPQwiKtcRrrNmUyw/zh-cn_image_0000002628404816.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B45D3FF1B6594C25991634BD61D450D67DC78392473AB0AAE75F29463F522F "点击放大")
+4. 捏合确认，第二个按钮文字变为"Confirmed"： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/1NDLDrEPQwiKtcRrrNmUyw/zh-cn_image_0000002628404816.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A01DDB19D5C83E8310AD98F20EB3CF55C6307D56C637381AC999E4206244671 "点击放大")
 
 ## 背景知识
 

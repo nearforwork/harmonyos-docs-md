@@ -4,7 +4,7 @@
 
 使用CanvasRenderingContext2D绘制长文本时，这些长文本既没有换行符，也没有空格符，如何对绘制的文本进行自动换行？效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Q5-whPdcS-Gb09g4ynknzA/zh-cn_image_0000002658838901.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB0A37934D7A578BA91321D99A8162BA43339BF03B728E52C7EBBF27DD9AD89 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Q5-whPdcS-Gb09g4ynknzA/zh-cn_image_0000002658838901.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1DA8D3C587E3BD7C53D56091C7952223938814BE63799B7595F016F1CFA9EE "点击放大")
 
 ## 背景知识
 

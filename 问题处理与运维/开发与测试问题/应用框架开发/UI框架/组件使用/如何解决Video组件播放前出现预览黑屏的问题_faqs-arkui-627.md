@@ -6,7 +6,7 @@ Video组件在未播放视频内容之前是黑色的，开始播放后，再点
 
 问题现象效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-ucABKUfTxC-NHo7OAUsMg/zh-cn_image_0000002658913487.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=9921147EBA9D75A7BB35B9C17A88373415FE82D76652378C5A36A8469A96498D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-ucABKUfTxC-NHo7OAUsMg/zh-cn_image_0000002658913487.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3287B7259175BACE3A6A394A8246EC427E02877D8CE5EC51F691BE6D67190BA7 "点击放大")
 
 ## 背景知识
 

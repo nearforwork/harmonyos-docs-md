@@ -79,13 +79,13 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Agw6_7RuRbCOTPfQJFka_A/zh-cn_image_0000002628548522.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F008A16C423E7BC931D3C50417BFD36F69B1E876E65A243C7AEDFE4A5833DC7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Agw6_7RuRbCOTPfQJFka_A/zh-cn_image_0000002628548522.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5592DD825E78D721E9A1A49CD11BEB1EA5E56C371DCCAE5C755D8F5ECF859915 "点击放大")
 
 ## 效果预览
 
 退出到后台，重新进入页面后不会重新创建子页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/xEUY8qwmRxOGJXH1FDcqcg/zh-cn_image_0000002658907837.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=829E3F7CE63F595F215724057DB56BEF4209822C73E6FAB513705366B894655B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/xEUY8qwmRxOGJXH1FDcqcg/zh-cn_image_0000002658907837.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D30574C29DAD45AF525282244CAB9A157AACF4784CB06FB417FA6E07D3AF245 "点击放大")
 
 ## 背景知识
 

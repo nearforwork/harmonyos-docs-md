@@ -134,5 +134,5 @@ struct RotatableDisc {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3SADika5Tf2dXXfZ2x3Wxg/zh-cn_image_0000002658804819.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AD9C91E4F7B660F9EB1BE8860933E928D3776BCC31B0B2DA57C7A731569F986 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3SADika5Tf2dXXfZ2x3Wxg/zh-cn_image_0000002658804819.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9303BF5C82B85390EE8911A8FFE56CBC51C1EAF25FBA207406AAADAC09468564 "点击放大")
 

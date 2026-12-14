@@ -12,17 +12,17 @@
 * 若选择"自动上传"至云端，测试报告生成后将自动上传至云端指定的团队和项目下。
 * 若选择"询问上传"至云端，您可在报告生成后弹出的窗口中指定团队和项目，或点击"+"前往HarmonyOS 开发者中心[创建项目和应用](https://developer.huawei.com/consumer/cn/doc/games-guides/games-hismartperf-preparation-0000002286788020#section05061127182614)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/23lLLcNHS7izj9yWOnbtvQ/zh-cn_image_0000002382054409.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B29F6D4CA42AB96C6A8D4EDAF644A8B0A094DECCC7CF16B8A936C760128EAF)
-* 若选择"不上传"至云端，您可在报告列表中，点击报告右侧的"上传"图标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/QHcX_ZjiR8KeJXyFlCbTiA/zh-cn_image_0000002815776981.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=284842458FEDF713BE90D750DBA0A2F42D3F5AE04E8090A33D675874910D82DB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/23lLLcNHS7izj9yWOnbtvQ/zh-cn_image_0000002382054409.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85B5E80FDB6E44868525FEF238927916DDEDB7A92A64BCA46F3976A2524BF11)
+* 若选择"不上传"至云端，您可在报告列表中，点击报告右侧的"上传"图标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/QHcX_ZjiR8KeJXyFlCbTiA/zh-cn_image_0000002815776981.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A74DAA56DD399B05FF2D691FB5DF352B2DB47373A7E5CDAE5C4D3CC5D7A0FFF)
 
   在弹出的窗口中选择归属团队和归属项目，或点击"+"前往HarmonyOS 开发者中心[创建项目和应用](https://developer.huawei.com/consumer/cn/doc/games-guides/games-hismartperf-preparation-0000002286788020#section05061127182614)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/hcPfCB_6TfC2aSKRPaOCNA/zh-cn_image_0000002382054405.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=832C99D0857A7EA284FAD3C4BF3DFB853BD75312441A16BDFA71471CF9278948)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/hcPfCB_6TfC2aSKRPaOCNA/zh-cn_image_0000002382054405.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=2535338C2CCB809D44F1DC3BA68F0709C0786CBE9F43DE274329B6FA428622AF)
 
 ## 查看报告
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bZ-VLdEHRG603DLknGKEpg/zh-cn_image_0000002766534402.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5FADCADF88522773AEDE146BF7AE1746A02B060E19D78EB1696608EE0597A2F)，在筛选列表选择需要查看报告的游戏。
-2. 选择"质量和运维 > 游戏性能调优 > HiSmartPerf"，在"数据管理"页签下，您可以根据筛选条件查看已上传的报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Z_Odo7GmTy23ynEmUuwZRA/zh-cn_image_0000002795814369.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=793B0F863ED4150AEB4264906B41A41A96F9886D251EEC79CF8F38665192C1BD)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)， 选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/bZ-VLdEHRG603DLknGKEpg/zh-cn_image_0000002766534402.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD70964B6B070574F04CEC72B467BEC4E970E21740031315DF6A7F6DCFC5369C)，在筛选列表选择需要查看报告的游戏。
+2. 选择"质量和运维 > 游戏性能调优 > HiSmartPerf"，在"数据管理"页签下，您可以根据筛选条件查看已上传的报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Z_Odo7GmTy23ynEmUuwZRA/zh-cn_image_0000002795814369.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=44615B96590E8187DEDE69D1F67DF00B87713AF8B108B6492C17809DB93BBEFB)
 
 3. 在测试报告详情页，您可以点击页签查看数据项，数据项的详细解析请参见[数据解析](https://developer.huawei.com/consumer/cn/doc/games-guides/games-hismartperf-system-data-0000002321404217)。为了方便您对齐报告上、下曲线图的数据，您可以：
    * 随意悬停在任一曲线图的任一时间点查看数据，所有曲线图均会随之显示该时间点的数据，这样方便您纵向对比同一时间点的数据。
@@ -30,5 +30,5 @@
    * 框选任一曲线图的任一区间的数据后，支持展示该区间数据的平均值。
    * 拖动任一曲线图下方的时间轴，所有曲线图的时间轴随之变动。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5NpeeyLRRhKQk0TzALPtoA/zh-cn_image_0000002382174109.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E79575D52726C4E95219B4E291B8916745B126A6F66EE69A239EE5BC395917C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5NpeeyLRRhKQk0TzALPtoA/zh-cn_image_0000002382174109.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FAB814C65DE445EE3FEEA4C1B0610C09D750BE847010A56AF68E4D3F7FF60D)
 

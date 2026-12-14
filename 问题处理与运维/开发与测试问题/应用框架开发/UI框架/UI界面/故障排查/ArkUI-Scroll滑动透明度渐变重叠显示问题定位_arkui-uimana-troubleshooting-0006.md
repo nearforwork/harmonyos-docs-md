@@ -4,7 +4,7 @@
 
 页面在向上滑动过程中，页面顶部区域透视出应用其他页面的内容，页面重叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y5X_snkeS-6W9_flRtDBzw/zh-cn_image_0000002766053810.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA38A91E65E4917BADAD33F012DA3B1A77E3792FD6638A50381FF2F84C251930)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y5X_snkeS-6W9_flRtDBzw/zh-cn_image_0000002766053810.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B53824607A7862E2A425ED0C2874114C114751B84822BBA65B5BA6196CB1348)
 
 ## 定位过程
 

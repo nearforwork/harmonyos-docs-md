@@ -19,7 +19,7 @@
    > * 若**主体负责人** 和**互联网信息负责人**不是同一人，需核验2次。
    > * 一次核验过程中若连续5次输入错误验证码，系统将自动退回您的核准（备案）申请。退回后您需前往华为云核准（备案）系统重新提交核准（备案）申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6ZauGut9Rwa9-8wj02jEag/zh-cn_image_0000001829068113.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA460D7E8429FD7B2162E48FD0A7ABDA038682A5A6381D6456D1C3FA084992A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6ZauGut9Rwa9-8wj02jEag/zh-cn_image_0000001829068113.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1FFA9B40F02ECF8C5BCCF67685DE7575205F152E067F17BAE641805980F2FC5)
 2. 短信核验通过后，核准（备案）申请将流转至通管局进行终审，审核时间为2~20个工作日，请耐心等待通管局的审核结果，最终的审核结果会发送至您的手机或邮箱。
 
 ## 短信重发
@@ -29,5 +29,5 @@
 >
 > 短信重发的次数限制为**2**次，请谨慎操作，尽量减少误操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SxoI7TR4RBCPAphjON_jUA/zh-cn_image_0000001782348570.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C82AF3EA9C04C89CA8741683AA565FDCD0F9BE44B32BB2D72F17D576E9EFD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SxoI7TR4RBCPAphjON_jUA/zh-cn_image_0000001782348570.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C34C1B46BC592AD20026A3931BE29CABDAE07E1C24089527BBC5748F660A875)
 

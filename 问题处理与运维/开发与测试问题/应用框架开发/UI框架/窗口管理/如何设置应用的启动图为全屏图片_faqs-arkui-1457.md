@@ -202,7 +202,7 @@ startWindowIcon的大小跟随图源尺寸，一般推荐放一个icon小图。s
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/EloVPy0ZTSmiOy3VqyKgSA/zh-cn_image_0000002658843535.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7686EE2ED8F11B109D531FD40A9DF28D78CAAC360E9E3EE15B5EE2B461CFDCD2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/EloVPy0ZTSmiOy3VqyKgSA/zh-cn_image_0000002658843535.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F567885B7B6A46CBB9E04629B933E48321CA306BC54E8B0640C385897D87125 "点击放大")
 
 ## 常见FAQ
 

@@ -154,7 +154,7 @@ export struct CustomUiDemo {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/jzz7P0yER7Kf_qVvvFyUxA/zh-cn_image_0000002658962959.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF9D004B5A872BB046516D4BC4A5136B39C527B1441A0BE92FDC0EF1658A397 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/jzz7P0yER7Kf_qVvvFyUxA/zh-cn_image_0000002658962959.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E90D9DC5777312A4210C976F7D0BAB0387A18524FFFF7C974BCD50278A7EF2 "点击放大")
 
 ## 常见FAQ
 

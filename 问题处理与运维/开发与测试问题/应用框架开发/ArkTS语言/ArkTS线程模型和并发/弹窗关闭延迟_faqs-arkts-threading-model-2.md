@@ -4,7 +4,7 @@
 
 提示弹窗在页面加载较慢时能够提供良好的用户体验。但若页面加载完成后弹窗仍未关闭，则会影响正常使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BxlPyhcSSxendgZQvbPujA/zh-cn_image_0000002628899074.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE6A5FF039F0B22FB0805B6112AD07DEDB89E2FE40AA8AFB3B3F00B39A4E9400 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BxlPyhcSSxendgZQvbPujA/zh-cn_image_0000002628899074.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E761ACF9C7E94BFD1487B7555738FD3ACB2D16D8F01EFE0FDBB75AF9C087F03C "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该问题组件为Dialog组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UxACCHhvQKmUi5ofR_Mqfg/zh-cn_image_0000002659258285.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5DF9629BB2F3981BCD45E1E8C1B8D6AC7929E7FA64880761CE493F1FC2055E9 "点击放大")
+1. 使用DevEco Testing查看问题组件，该问题组件为Dialog组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UxACCHhvQKmUi5ofR_Mqfg/zh-cn_image_0000002659258285.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9109E052C58B937B01D61E7BD5A8669A5FB294A554CC3B1FBC4D2E2DE61ADAD "点击放大")
 2. 排查弹窗Dialog的相关设置，应用使用async和await，在加载完成后台数据时才关闭加载弹窗，导致前台页面显示完成时加载弹窗仍在显示。
 
    ```ts
@@ -195,5 +195,5 @@ async function loadForeData(): Promise<string> {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9aJgVaKQQOCLdJTcmpdbXw/zh-cn_image_0000002659138345.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=553D9D09165DEF356039A1F1C7BB2FDDB52E357BB3FE50BF9D427E0460A215B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9aJgVaKQQOCLdJTcmpdbXw/zh-cn_image_0000002659138345.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F605C183F339532FB3EB327014438588E7853C6C4966F3701BA201E6815FD825 "点击放大")
 

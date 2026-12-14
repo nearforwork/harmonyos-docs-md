@@ -4,7 +4,7 @@
 
 如何通过组件的搭配使用，实现类似如下消息气泡效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/efHJLbBCS-6P8Rcbwrvshw/zh-cn_image_0000002631323906.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=342D31FCE0313073118263614020EF784DB143C7AB2283E15AEB5090EBAA04CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/efHJLbBCS-6P8Rcbwrvshw/zh-cn_image_0000002631323906.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A845EA7EE1B8C8EFF49E8DBA2A3AF91CD9ABEAF11B5DBD9BC935A094A913CB "点击放大")
 
 ## 背景知识
 
@@ -75,5 +75,5 @@ struct MeasurePx2vpDemo {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/aB3UZbZ0TBmXNMRW298Ipg/zh-cn_image_0000002631324324.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=401A292A24F71120BBB85010B72EA89B40B26190081C6E827532F1045B582236 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/aB3UZbZ0TBmXNMRW298Ipg/zh-cn_image_0000002631324324.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=08058F95C3A4020C61DC267F6A36D3E09F425F4A50BC6469AE8A666A94D49388 "点击放大")
 

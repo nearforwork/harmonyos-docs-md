@@ -31,7 +31,7 @@ Web({ src: $rawfile("embed_view.html"), controller: this.browserTabController })
 
 问题效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/T0ENC1FRRGC6qMoKdXwijw/zh-cn_image_0000002772839732.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D933B3E11FAB032898139F9EFE963AED5AF3B5EBCDE3BF8EA47AF8665B438919 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/T0ENC1FRRGC6qMoKdXwijw/zh-cn_image_0000002772839732.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6421747A727FE7164A7AA609A76E7FE227428D7760A967D4F9D45145D06810 "点击放大")
 
 ## 定位过程
 

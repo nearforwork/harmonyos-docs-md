@@ -61,7 +61,7 @@
 
   效果预览图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5595B344C0F48D31009B9CB470987CC31F4C0D44E0A25275C45E52146F3EBC3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CBF21CBECCF442ECF4776B6CD0D4EF4423066BCDD7782C2D57B007F0C33547A "点击放大")
 
 * 方案三：使用ApplicationContext接口实现设置应用内全局字体大小。 通过setFontSizeScale方法设置应用字体的全局缩放比例：在entryability/EntryAbility中调用ApplicationContext接口，并使用setFontSizeScale方法，即可设置应用内全局字体比例大小。页面代码为默认Hello World页面，EntryAbility示例代码如下：
 
@@ -164,11 +164,11 @@
 
   正常字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7110C7057EFDC57A91350F292A3DD736B759E68A33DDB4D57349DA84D5047FB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC25593F0A73C5B07C3FE578803252483069B72AE74A1C9C19117C2A0EAC089D "点击放大")
 
   设置setFontSizeScale(2)方法的字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5B7007ECD5238BAC4F13E6EBB3B7DB322B494A0E8F52CA72987A35F35C7158 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F35B66708A4E92DA827FAC2E775B6C65D3898A25C5EBF68277D51B1BD9465CD "点击放大")
 
 ## 常见FAQ
 

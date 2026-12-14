@@ -10,7 +10,7 @@
 
 ### 手动加入房间
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/EfuMubQHQka711q9SVUHmA/zh-cn_image_0000002366004292.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F7602659F7B054AE8B2E3EB29E99EA560AECFBC7E077D92DA0A999981D82C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/EfuMubQHQka711q9SVUHmA/zh-cn_image_0000002366004292.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB486298770C7E828114274A62BC0BD656E56A150DAF648D738355DBE73D5AA8)
 
 1. 通过调用[qg.canIUse('MiniGame.NearbyPlaying')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持近场联机能力。
 2. 通过let gameNearbyPlayingManager = [qg.createGameNearbyPlayingManager()](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-game-nearby-playing-0000002399676821#section20934131615911)创建近场联机对象。
@@ -40,7 +40,7 @@
 
 ### 碰一碰/隔空传送加入房间
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/OF_veFD1SQKnUxPWHnMoFA/zh-cn_image_0000002399684089.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E49B70BC46E67B7251514F8C926896C329EFA146EF0FF735A27EB7C4EA1F80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/OF_veFD1SQKnUxPWHnMoFA/zh-cn_image_0000002399684089.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D9EF5FE99C7307920D1180277B80AB71384A0B25E8C334A0707DCF95B1C9F69)
 
 1. 通过调用[qg.canIUse('MiniGame.NearbyPlaying')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持近场联机能力，再调用[qg.canIUse('MiniGame.KnockSharing')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)/[qg.canIUse('MiniGame.GesturesShare')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持碰一碰分享/隔空传送，最后调用[qg.canIUse('MiniGame.OnShare')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持OnShare特性。
 2. 通过let gameNearbyPlayingManager = [qg.createGameNearbyPlayingManager()](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-game-nearby-playing-0000002399676821#section20934131615911)创建近场联机对象。
@@ -103,7 +103,7 @@
 
 ### 组队邀请加入房间
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1NhXQHbuQ4GyqYY--fgiZw/zh-cn_image_0000002515348818.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F0A25B2713015CAB704B3A85FE9CEEB53C0F823E46C7526208C3580FF009E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1NhXQHbuQ4GyqYY--fgiZw/zh-cn_image_0000002515348818.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A353C2C60CD685F2247AAFCF4C43A1F3E5DE4E0496763D8179CE1540051D5148)
 
 1. 通过调用[qg.canIUse('MiniGame.NearbyPlaying')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持近场联机能力，再调用[qg.canIUse('MiniGame.SystemShare.ShareSelf')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持分享当前小游戏，最后调用[qg.canIUse('MiniGame.OnShare')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持OnShare特性。
 2. 通过let gameNearbyPlayingManager = [qg.createGameNearbyPlayingManager()](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-game-nearby-playing-0000002399676821#section20934131615911)创建近场联机对象。

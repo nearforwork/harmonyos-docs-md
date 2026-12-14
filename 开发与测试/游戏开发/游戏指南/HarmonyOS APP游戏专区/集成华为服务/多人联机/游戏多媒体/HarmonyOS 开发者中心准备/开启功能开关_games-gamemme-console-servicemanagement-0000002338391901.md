@@ -7,9 +7,9 @@
 语音转文本功能可将语音内容快速识别并转录成文本。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"。
-2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HETOWLA_Q_iR2MjKk6Jd8Q/zh-cn_image_0000002765206352.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C5A4E782F76456A6027339F51368CA338066BFA1E33DC7C49BB5C85B522581)，并在筛选列表中选择您的游戏应用。
-3. 在左侧导航栏中选择"开放能力配置 > 游戏多媒体"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/1_uVpxEPRlWxiENWrbTq8g/zh-cn_image_0000002794564925.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7896DEF84D967F541545B6284928FE77860BED463CC428826E18273DA807601B)搜索"游戏多媒体"，进入游戏多媒体服务页面。
-4. 选择"服务管理"页签，在"语音转文本"的"状态"栏选择"开启"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/W4Q0naVxRPi0o1bfeyhzvg/zh-cn_image_0000002765046432.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9A777E1861D98612F864F0AA4371B4CDF1DCA8EF263039364D488283E0FD0CA)
+2. 点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HETOWLA_Q_iR2MjKk6Jd8Q/zh-cn_image_0000002765206352.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06493D6E1131FA42E0D9128B21478C0715FE9C5E81821005ED842F8E2336F64)，并在筛选列表中选择您的游戏应用。
+3. 在左侧导航栏中选择"开放能力配置 > 游戏多媒体"或点击顶部搜索按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/1_uVpxEPRlWxiENWrbTq8g/zh-cn_image_0000002794564925.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EB4E9D1F87339C08D0A52F041943544CFC48F9E658F212EF08C8A966D21E9EC)搜索"游戏多媒体"，进入游戏多媒体服务页面。
+4. 选择"服务管理"页签，在"语音转文本"的"状态"栏选择"开启"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/W4Q0naVxRPi0o1bfeyhzvg/zh-cn_image_0000002765046432.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE510E12083C2A66894BF5C7BEA71A094DFD1A716B93BD62ADD90FEC062900DC)
 
    > 注意
    >
@@ -19,22 +19,22 @@
 
 安全加固功能主要用于防止非法用户冒用合法的openId接入游戏多媒体服务，增强服务的安全性。在您的服务端，通过游戏ID、游戏密钥、玩家openId等信息计算出游戏签名，然后发送给游戏客户端。客户端在游戏多媒体SDK初始化时传入签名，并完成验签。如果您有自己的服务器，建议您开启安全加固功能，并[使用签名初始化SDK](https://developer.huawei.com/consumer/cn/doc/games-guides/games-initializing-signatures-harmonyos-0000002338768945)完成接入鉴权。
 
-1. 选择"服务管理"页签，在"接入安全加固"的"状态"栏选择"开启"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iUecM5BfT0Oy8-VH9lWLJQ/zh-cn_image_0000002510954546.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D141D5CF869DEE6AC77AE898397B768399F9ABCE7C49B600189C72669E6CCEE6)
+1. 选择"服务管理"页签，在"接入安全加固"的"状态"栏选择"开启"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/iUecM5BfT0Oy8-VH9lWLJQ/zh-cn_image_0000002510954546.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7E07FCA11DCCF0AD91A22D0D6F123B9876AF577FD885D21D08426DD26B97E7)
 
    > 注意
    >
    > 关闭接入安全加固功能后，您的数据安全会存在潜在风险，请谨慎操作。
-2. 记录下"游戏私钥"信息，用于后续签名计算。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OWhLBgfVQ1meEve7w6wscg/zh-cn_image_0000002511114550.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43BBCA9DF58714F471199B7D002DD781EFF49438822FE3B541C6AC4CFC0F24E)
+2. 记录下"游戏私钥"信息，用于后续签名计算。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OWhLBgfVQ1meEve7w6wscg/zh-cn_image_0000002511114550.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D1B765C7BE6EA7AA023D538853C368D7192F889FF3C8895BA8F0DFC0FB8A41)
 
 ## 开启内容检测
 
 为了保障和谐健康的游戏环境，游戏多媒体服务提供了内容自动检测功能，对涉及广告、色情、辱骂等各类违规内容进行批量检测与精准识别。使用该功能前，您需先完成相关参数的配置以开启内容自动检测功能。
 
-1. 选择"内容检测"页签，在子页签"服务配置"页面点击"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/2_RUu5uXSJODeKWpRghsJg/zh-cn_image_0000002542714509.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C7251A1696EBC07424E94BC896B71310BEA83308EDB69E2A037A81CC140203)
+1. 选择"内容检测"页签，在子页签"服务配置"页面点击"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/2_RUu5uXSJODeKWpRghsJg/zh-cn_image_0000002542714509.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=587648B5144D100F52C486A84B5C428A81872D0C7EC38729D94D5D49422CE687)
 
 2. 选择"服务类型"，设置"服务状态"及"语音流切片时长"，配置"检测结果回调地址"，点击"检测"模拟发送一个检测结果给已配置的回调地址用于校验。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9XBwjYmnR3uVlKq8JxhcHw/zh-cn_image_0000002542594501.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7139946ECC111FEACB3AAADDA67C493208184D5F93BFD5C10A09BEBD8B054642)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9XBwjYmnR3uVlKq8JxhcHw/zh-cn_image_0000002542594501.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E01704ADC17F59F86D6A6F1953BAD5DAE8EEFD3B722462E9E42D387EE489751)
 
    |参数|说明|
    |:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

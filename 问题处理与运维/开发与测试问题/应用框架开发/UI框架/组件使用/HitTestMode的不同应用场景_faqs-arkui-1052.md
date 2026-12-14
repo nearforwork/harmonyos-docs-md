@@ -89,7 +89,7 @@ hitTestBehavior属性通过HitTestMode的不同枚举值设置不同的触摸测
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kPL1HM_8Rbuzvl1cgl0zuw/zh-cn_image_0000002628565458.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1B356D1DDE9D8F7B2E41417D00C4E363C68FAFE9C0240028E55632206B719D5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kPL1HM_8Rbuzvl1cgl0zuw/zh-cn_image_0000002628565458.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D0B37141CE34B6E685F4BCF7F661CF317F4CED8911ADE10AC1109DA09E35BD "点击放大")
 * **场景三** ：一个容器组件（灰色矩形包裹区域），希望点击内部的深灰色矩形区域时，手势不会透传到TextArea上；点击空白区域时，手势会透传到TextArea上。
 
   实现思路：如果希望只有点击空白区域才透传，可以在onTouchIntercept方法中判断触摸位置是否处于深灰色矩形区域内，如果是，则修改HitTestMode为Default，不进行透传。否则修改HitTestMode为Transparent，进行透传。
@@ -181,5 +181,5 @@ hitTestBehavior属性通过HitTestMode的不同枚举值设置不同的触摸测
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7JQaDl6XSHCt5gIyRm3QNw/zh-cn_image_0000002658924767.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD519220D3E3977399D047D1A9B18351B8C27B2092F293B8AB096920331DD9F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7JQaDl6XSHCt5gIyRm3QNw/zh-cn_image_0000002658924767.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB12B6D1DA2828F2A488EE6121A36FD4A27556056754419EE039BFE381AB5AF "点击放大")
 

@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-* 为了应用发挥完整功能，需要访问系统特定资源，这些资源的访问需要获得相应权限许可。在应用进行权限申请时，选择合适的[权限申请时机](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section44096197551)是提升用户体验和保护用户隐私安全的关键。具体来说，权限请求与应用内的具体功能场景紧密结合。
+* 为了应用发挥完整功能，需要访问系统特定资源，这些资源的访问需要获得相应权限许可。在应用进行权限申请时，选择合适的[权限申请时机](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#权限申请时机)是提升用户体验和保护用户隐私安全的关键。具体来说，权限请求与应用内的具体功能场景紧密结合。
 * 获取步数时，使用[Sensor Service Kit（传感器服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/sensor-service-kit)能力。订阅计步器传感器数据，需要配置权限[ohos.permission.ACTIVITY_MOTION](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all-user#ohospermissionactivity_motion)。
 
 ## 问题定位

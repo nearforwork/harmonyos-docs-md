@@ -50,7 +50,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GJ1ubBU_R16cyoLnI6UiIw/zh-cn_image_0000002628755406.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC68B7121C18712881999353DFD968742295B7BFAA4F3654D11FC587507A49F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GJ1ubBU_R16cyoLnI6UiIw/zh-cn_image_0000002628755406.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=4115C6908B80D7CF6B9B75E3C791EF1E244027226E4E8D85ED06CF9D474769B5 "点击放大")
 
 ## 背景知识
 

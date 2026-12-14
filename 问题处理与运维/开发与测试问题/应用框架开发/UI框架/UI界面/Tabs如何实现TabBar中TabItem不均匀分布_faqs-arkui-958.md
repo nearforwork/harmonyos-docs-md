@@ -144,7 +144,7 @@ export struct CusTab2 {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2IzZk9iCQCWEqHicKwTB1A/zh-cn_image_0000002658800929.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B797057DEB7924C49719D1EB8FAD0B8CEA4969818CFF8E3742A86D1EFE67AC7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2IzZk9iCQCWEqHicKwTB1A/zh-cn_image_0000002658800929.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA732585DF4635327829D155BA076F3C4B6BB031A51B9F8C9C9C464243C26EAA "点击放大")
 
 方案二：设置异形TabBar达到不均匀分布的效果。
 
@@ -257,7 +257,7 @@ export struct CusTab2 {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/MmitFtsZRLyKCFIq7ybhWg/zh-cn_image_0000002628401672.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=123E10616AD8CFAB8124A3CF593B9856FFF4411CC2240B87BA5299CCEF9D8155 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/MmitFtsZRLyKCFIq7ybhWg/zh-cn_image_0000002628401672.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=93FC4BF93F805FFC77485057C6F65E74E5CAD08D5084A4E76C2FB8CB0B7BBFB8 "点击放大")
 
 ## 总结
 

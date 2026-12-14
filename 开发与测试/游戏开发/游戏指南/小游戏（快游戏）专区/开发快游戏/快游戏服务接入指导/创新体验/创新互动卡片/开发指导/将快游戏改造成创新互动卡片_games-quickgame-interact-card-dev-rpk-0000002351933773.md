@@ -75,13 +75,13 @@
 
 ### 第三步：设置背景全透明
 
-1. 在Cocos Creator 2.4.15中选择"文件 > 项目设置"，在"项目设置"面板上将"背景设置"修改为透明色"00000000"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/slJqG74CR9iELYzOW_tRJg/zh-cn_image_0000002399815905.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D21C4DA84A778A6AB5148A41AABB88FDC09F2397AF643E6853CE9624F47DCC66)
+1. 在Cocos Creator 2.4.15中选择"文件 > 项目设置"，在"项目设置"面板上将"背景设置"修改为透明色"00000000"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/slJqG74CR9iELYzOW_tRJg/zh-cn_image_0000002399815905.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=6834D4CF44E53006114CA74474F569D0813C793A3051D70F74CEEE2FEFC042E4)
 
-2. 因可溢出范围的背景需设置为透明色，将3D摄像机"属性检查器"中的"Clear Flags"选择"DEPTH_ONLY"，将"Clear Color"修改为透明色"00000000"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/NF1pRG-ZQVegIl4xFfvXNA/zh-cn_image_0000002366176226.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1BDE212D318C9FB1D5A4C5B26B6CB0D624DB300C14F280ED1A01F43C592C84)
+2. 因可溢出范围的背景需设置为透明色，将3D摄像机"属性检查器"中的"Clear Flags"选择"DEPTH_ONLY"，将"Clear Color"修改为透明色"00000000"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/NF1pRG-ZQVegIl4xFfvXNA/zh-cn_image_0000002366176226.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=03B82D7B4E4D0EB16B9A6E1D81EE54C862D2F4645784ADEAB1FCB2A08146F203)
 
 ### 第四步：构建发布华为快游戏
 
-1. Cocos Creator菜单选择"项目 > 构建发布"，在"构建发布"窗口填写信息并点击"构建"和"生成"，即后可在本地生成项目文件夹。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vVNPRZwgRjeFWBfMkFKeuQ/zh-cn_image_0000002399696029.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFEA66D7243D9F5E93EAAD1F8F2CFCE17DC80118404500722C5D5E8A97F793D7)
+1. Cocos Creator菜单选择"项目 > 构建发布"，在"构建发布"窗口填写信息并点击"构建"和"生成"，即后可在本地生成项目文件夹。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vVNPRZwgRjeFWBfMkFKeuQ/zh-cn_image_0000002399696029.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA706AE59FD0B2BFD1522E2334B2FAD17B5DA0A6F4D5CE0C655C302B8B7E5CC2)
 
 2. 在manifest.json文件中为为创新互动卡片设置独立分包，其中独立分包的命名规则**funWidgetSub+编号（从0开始）+"."+后缀（wm：web版本，rt：runtime版本）** ，例如funWidgetSub0.wm、funWidgetSub0.rt。 说明
    >

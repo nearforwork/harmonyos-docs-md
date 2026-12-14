@@ -6,7 +6,7 @@ Toast是否支持自定义设置字体大小和弹窗背板的宽高等属性？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/hxA4PeCDTwW7NNgOc6nknw/zh-cn_image_0000002628763654.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3DDA7CBD7253E340987438F955DBB23C75ED29F42748B921F470C81FCEEF99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/hxA4PeCDTwW7NNgOc6nknw/zh-cn_image_0000002628763654.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=95759E7F96C336AA3F81B2FEC15A4096FCE974DCB4284743931DB062404ED9EA "点击放大")
 
 ## 背景知识
 

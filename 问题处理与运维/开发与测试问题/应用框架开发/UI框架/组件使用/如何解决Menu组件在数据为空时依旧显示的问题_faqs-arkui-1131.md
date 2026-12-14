@@ -4,7 +4,7 @@
 
 当Menu组件内数据为空时，点击蓝色的菜单按钮，左下角依旧弹出一个白色圆点，如下图所示。该现象符合组件设计逻辑，当展示组件内容为空时，仍然弹出空白的Menu组件容器。但如果需求要求菜单为空时不显示菜单，则该现象不符合要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/qj9lNgn5RR2veo8AP8kS2A/zh-cn_image_0000002633439122.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E33183252C9AEE54226E94ED328E1F084429596855AEEE3421B9125F7B3769F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/qj9lNgn5RR2veo8AP8kS2A/zh-cn_image_0000002633439122.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C54D7A463231A11CF75B493BAC116FEDC535EDABF765C39DFAE0B92768BC5EC "点击放大")
 
 ## 背景知识
 
@@ -80,11 +80,11 @@
   ```
 
   以下对应三种效果图：
-  * visibility = Visible： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zFVZ3gfKSDO7efYuW0NQuw/zh-cn_image_0000002663798967.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=27266AF3AED7C114ACB6F3B14CE339DCD5100919E838AEBF0E8F2D4DE0C4D86D "点击放大")
+  * visibility = Visible： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zFVZ3gfKSDO7efYuW0NQuw/zh-cn_image_0000002663798967.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA109065E5EB527CEAB616B5AFA15A72295B3B39022574F3FF49EBE584A63DC "点击放大")
 
-  * visibility = Hidden： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/KKB_h30lSaidnu0Khl31WQ/zh-cn_image_0000002633599772.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B7D3A09F6E83260252E428AD32B2B3EFC9C326F082E4046C42C3C2221283DC "点击放大")
+  * visibility = Hidden： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/KKB_h30lSaidnu0Khl31WQ/zh-cn_image_0000002633599772.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF460A8C1AF32544862938D24A48283945CF415755A7CCFECFB9FCA993C914BF "点击放大")
 
-  * visibility = None： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9wDQILzDQTOAbB1KCV11EA/zh-cn_image_0000002663799007.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8E5395D41D12171A737D47740D72A03729F765CD5BFCB3A5F53846E5465DBC "点击放大")
+  * visibility = None： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9wDQILzDQTOAbB1KCV11EA/zh-cn_image_0000002663799007.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0C29F33F7AFF8F830CC1DACCF8B445A60A5D71256BBB6A151EAB931623BE4C "点击放大")
 
 * **禁用控制：**
 
@@ -121,9 +121,9 @@
   ```
 
   以下是两种效果图：
-  * enabled = true： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/H5vliKZRRgSgdk8Bg7ZtnA/zh-cn_image_0000002633440070.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=33339983C16C7773AF056885DF76DE73AA519E9B204F7AA093DF9432167793E2 "点击放大")
+  * enabled = true： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/H5vliKZRRgSgdk8Bg7ZtnA/zh-cn_image_0000002633440070.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F383748D2C14B58002BB006643940C82E1069CEF794EADA99C7FE5E78A7DCC9F "点击放大")
 
-  * enabled = false： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qstjhrKBSQyZl1_0XQeD-w/zh-cn_image_0000002633600014.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F65A039F8A75EA158B345E95BD1955CC2806A81DDF08DB75BE0435634694E6 "点击放大")
+  * enabled = false： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qstjhrKBSQyZl1_0XQeD-w/zh-cn_image_0000002633600014.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBFC52D3BC75398FF07788FB8821AD06FCF2CE66674E2A33FB38B188789B6AD "点击放大")
 
 * **触摸测试控制：**
 
@@ -164,9 +164,9 @@
   ```
 
   以下是两种效果图：
-  * HitTestMode = Default： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/NzC4__FsTqOVbOojlQdZYQ/zh-cn_image_0000002633600724.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9D75C77521F6F7B6DF6492F1A05C6965AA15D07FBC10FAEE2E6AD32C476261 "点击放大")
+  * HitTestMode = Default： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/NzC4__FsTqOVbOojlQdZYQ/zh-cn_image_0000002633600724.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D374D23A1AF7212F58530781DCB27392854FEED944DC5C8C0D20E4B6199393A5 "点击放大")
 
-  * HitTestMode = None： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/WQa2ac2rSyusw-d_DBeosw/zh-cn_image_0000002663719991.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=81DA59ED5FABC606A0E80653746583EBC25966E30B2CB15DD89495F2FB52308B "点击放大")
+  * HitTestMode = None： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/WQa2ac2rSyusw-d_DBeosw/zh-cn_image_0000002663719991.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFD2DF86A9314602E1ABDFC7396BE5BEBA7F70CC80C4A3869894DA32181D253 "点击放大")
 
 ## 总结
 

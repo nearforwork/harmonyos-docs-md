@@ -4,9 +4,9 @@
 
 使用componentSnapshot.get接口进行组件截图，组件内容过长会出现截图失败，问题现象和代码如下图，图中是通过输入框数字控制List组件中的图片数量，然后对List组件进行截图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oMoWW-QEToCMxSg0e2XXug/zh-cn_image_0000002658842529.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E852BA501F8E4D8412F9AC2FBBEAAB20D368BE8CCC45F30CF8CD6096EAA2B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oMoWW-QEToCMxSg0e2XXug/zh-cn_image_0000002658842529.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99DBCE362857089321CFA3D4B601609C4A1C604B0E608B5B56C4FC54F96222D "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/12u_s7hRTwKwkLisSJfouQ/zh-cn_image_0000002628763164.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=839C87599863B5654184CE1BDB32F23571F24074D61279C69EC8DD670205A8DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/12u_s7hRTwKwkLisSJfouQ/zh-cn_image_0000002628763164.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEA29F9C71BA6D317D284B30883B7664860CD03D19C24C789A67986ACFCC669 "点击放大")
 
 ## 背景知识
 

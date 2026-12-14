@@ -2,7 +2,7 @@
 
 快游戏开发者工具支持睫毛图工具，帮助您生成统一的小游戏图标样式。
 
-1. 在快游戏开发者工具中打开需要生成小游戏图标的项目，点击"工具 > 睫毛图工具"，进入生成睫毛图页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/v8fg0YFLRv62sq6eEuuAgQ/zh-cn_image_0000002624524071.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF81A683EDD8CEC9A502E02D4B99B493D9138854D71CEC034916571FA141D993)
+1. 在快游戏开发者工具中打开需要生成小游戏图标的项目，点击"工具 > 睫毛图工具"，进入生成睫毛图页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/v8fg0YFLRv62sq6eEuuAgQ/zh-cn_image_0000002624524071.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17DC76912DF83C122F9E23D4756C3CDE8BABE71D9633054EC15515E922C4471)
 
 2. 点击"选择图片"，选择用于制作睫毛图的本地图片。图片尺寸及要求如下：
 
@@ -13,8 +13,8 @@
    |图片背景|不透明。|
    |质量要求|图标内容需清晰可辨，避免存在模糊、锯齿、拉伸等问题。详情请参见[元服务图标设计规范](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-guidelines-overview-0000001900384976#section158386422413)。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zvhNuxJaTnmZXItdG769lw/zh-cn_image_0000002594244456.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1CEBEA0553F2959BFB20840E0A762A1EE5ABD6EE8BAAA64CF64C7992A965F8F)
-3. 图片导入后可以选择图片外圈颜色。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Wb4rTmreQ4SAg_KZayFiwA/zh-cn_image_0000002624643913.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=04DA94553758C06AF805DBBCB3AA18BC2635507C616E480226FB14248CDEA33F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/zvhNuxJaTnmZXItdG769lw/zh-cn_image_0000002594244456.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4ECAA4D237894232627075AE204260D5DE5CD9C554B9C493FF4D1088667503)
+3. 图片导入后可以选择图片外圈颜色。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Wb4rTmreQ4SAg_KZayFiwA/zh-cn_image_0000002624643913.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C63EF5B53C3FAC487E63B2EFEF36E52D5FFF31F9871C2D99891F2BA19B670F)
 
 4. 下载生成的睫毛图，并保存至您选择的位置。
    * 点击"下载元服务图标(512 * 512 px)"，此时保存的图标尺寸为512px*512px。可在小游戏module.json5文件的icon字段中配置该图标作为小游戏图标。

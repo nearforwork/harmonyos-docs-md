@@ -63,9 +63,9 @@ export class ImageModifier implements AttributeModifier<ImageAttribute> {
 
 系统API版本小于API 14：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JngGvczMTRGcRUo3yhs45w/zh-cn_image_0000002628569782.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F79094A46D4CA28A3084B10AAEC71285D5722572AB56997936C1638B53324610 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JngGvczMTRGcRUo3yhs45w/zh-cn_image_0000002628569782.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0DEC2DBB1204C4B63A2AC509B0DC05D22180EC9C121D8C35D162D41095693A "点击放大")
 
 系统API版本大于API 14：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tqpAfEE3S2OJk2yiHUOMKA/zh-cn_image_0000002628409878.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5894A438E79D639C0E73F8B730449D3EDA3B05ED56757801BE204B46E9F1EFBC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tqpAfEE3S2OJk2yiHUOMKA/zh-cn_image_0000002628409878.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F30AD0DDBD0E050AB08B01E3B0109EFE5CEB27138B9AA6427C8422D75C2C90D "点击放大")
 

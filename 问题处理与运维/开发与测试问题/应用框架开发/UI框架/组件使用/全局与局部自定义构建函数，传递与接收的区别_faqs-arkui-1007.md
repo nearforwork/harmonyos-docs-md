@@ -80,7 +80,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Iq9e-09TS5GhJSPa9_7uAQ/zh-cn_image_0000002628564678.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=136DB5CCF3FDDB6FE3C91A56B57A5F9BE26D7D2BE07A48C788520632FAFCA9DE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Iq9e-09TS5GhJSPa9_7uAQ/zh-cn_image_0000002628564678.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=759BC1F181129A92113D7CC28C6CF250365A8D7231B0A2C9D20951F33D89601F "点击放大")
 
 
 * **场景二** ：@Builder全局自定义构建函数的传递与接收。
@@ -165,7 +165,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/TH-f-nHSRHGul2shCKqP2g/zh-cn_image_0000002658923993.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=F758FB3FB41593821E8C9EAB5EE50911CD9B40809F20AEB7121B1545F96CEC5C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/TH-f-nHSRHGul2shCKqP2g/zh-cn_image_0000002658923993.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8958772F52935F07CBA706956BC13E30C4A41A7E45C4EA63C87292F00D74BCEF "点击放大")
 
 ## 常见FAQ
 

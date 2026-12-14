@@ -6,7 +6,7 @@
 
 效果演示如下：在Page2中改变颜色后，返回Index页面，颜色没有同步刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/UyVR0KApQ1O7_8NQU9JMlA/zh-cn_image_0000002628392114.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F498FCA74ED6C365478A2D887FDEF48AD7F2F1A1BF4A501F02ED3FB1312B12A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/UyVR0KApQ1O7_8NQU9JMlA/zh-cn_image_0000002628392114.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=937A4E60179B3BC346D57D3848363F8C9A57066AF5AAC08F283FCC49184C14F4 "点击放大")
 
 问题代码如下：
 
@@ -89,7 +89,7 @@ export class VoiceReadHelper {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8PYX1wgWRW2Fh5y8CFmXtg/zh-cn_image_0000002658791395.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=24AA8439D07AEB0C6D9110D823757626AF494E44285CC69F12378AE6D6E9E16D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8PYX1wgWRW2Fh5y8CFmXtg/zh-cn_image_0000002658791395.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA19B13219BD4BAB945E458339809FE6012A18A00CE32E9B98EF928CF1754A2 "点击放大")
 
 ## 背景知识
 

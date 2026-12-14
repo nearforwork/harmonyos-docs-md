@@ -4,7 +4,7 @@
 
 当视频播放组件的生命周期开始时，界面短暂闪烁，出现其他视频中不期望出现的颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC23166179E5DD5867D25260F32C966D22327BB1590E75DF454FD49D4AB7E51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51B17063ECC463691F1C23022C055313835E25F38ADAC8E3C58B8D091DFC39C "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F951A14F60D4B9CE2676B81C860B29EFDEE616D931169EF8DAB439F7AC3DAF "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FABFD37E6C46B8F6E22286DA0766D45633AC787BED49040DB4D676B910502E2 "点击放大")
 
 2. 查看该Video组件的设置，该Video组件未设置previewUri参数显示预览图。
 
@@ -219,5 +219,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EC0B1B2DBEC3F1DA48A33744688CCE800776B86A356D62ACE0833A164A2DB6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=4638F3B30D7F044339A17AFC6202CC95CD6244D30D430BC9278B4F041AAB0218 "点击放大")
 

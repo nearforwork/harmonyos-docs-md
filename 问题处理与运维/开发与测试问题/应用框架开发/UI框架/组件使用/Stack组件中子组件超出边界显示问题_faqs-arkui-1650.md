@@ -32,7 +32,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IPLG_2vzQFe6ozMYFJe8cQ/zh-cn_image_0000002659060259.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8CB6CA51B83308EBE8B15B00DC33ABC5F1273AB31E264FE6FF4F877D7B475C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IPLG_2vzQFe6ozMYFJe8cQ/zh-cn_image_0000002659060259.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FF2CE3628710B1FE0DB50368E54822F27FD0DB1399BA5DCB871687D485B290 "点击放大")
 * 场景二：如何实现图片超出容器右上角展示效果？
 
 ## 背景知识
@@ -77,7 +77,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jsjKiFYlQ-WlS08Bz7qNig/zh-cn_image_0000002628820886.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D002BE692DEC1A34E7F83DECDFD382FEEC2E910DC5E40061C0172D501E5E76F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jsjKiFYlQ-WlS08Bz7qNig/zh-cn_image_0000002628820886.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F97D259EF386A7D6EC96D1D99008043BDF5DAB22D5863B1D61DBF60923CCFA "点击放大")
 * 场景二： 使用Stack容器的默认层叠布局模式结合子组件position属性实现图片超出父组件右上角堆叠效果。示例代码如下：
 
   ```ts
@@ -120,5 +120,5 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/xCtsDmauR4iU4AWUQLAC9Q/zh-cn_image_0000002659020191.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=532B721E2C8949AB95C2CC80FCE6B507BD628EF2F122AC0B4CA946F6D7EE0E65 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/xCtsDmauR4iU4AWUQLAC9Q/zh-cn_image_0000002659020191.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F30C05023122B637D76EBDE5BB026E68B4FB63A6BEEA55AC8B1D8CA0B3F281C "点击放大")
 

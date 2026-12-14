@@ -87,7 +87,7 @@ struct Index {
 
 需要将下图另存为shineImage.png。并且复制到工程的rawfile目录下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pAY_JriqTWK9YNuOb9yZZw/zh-cn_image_0000002658924757.png?HW-CC-KV=V1&HW-CC-Date=20261204T072915Z&HW-CC-Expire=31536000000&HW-CC-Sign=772B0D791D6E28075A41023FC32FE16BF80CF0264843623C786BBD73956F238B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pAY_JriqTWK9YNuOb9yZZw/zh-cn_image_0000002658924757.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=0174B33228F9E2C9148E8AB6361D562BE3E97A7F55270F3AB85F6FCE3C7702C6 "点击放大")
 
 ## 总结
 

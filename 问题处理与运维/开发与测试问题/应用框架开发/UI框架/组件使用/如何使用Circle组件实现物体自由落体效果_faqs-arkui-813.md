@@ -6,7 +6,7 @@ Circle组件是绘制圆形的组件，如何使用Circle组件实现物体自�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ZRYpoyQoSSG0V9KTH4ZGVw/zh-cn_image_0000002628557802.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=9158D7142C2B1CCCA785BCEC16247CF3EE5896E5F84C5F4CF375BE2C6ADF67AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ZRYpoyQoSSG0V9KTH4ZGVw/zh-cn_image_0000002628557802.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EE292439392AD6A7FA67BBE5D8F2C4095A1DA6DF88D065F110CC05BD87F47B "点击放大")
 
 ## 背景知识
 

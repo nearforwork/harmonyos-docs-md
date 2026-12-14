@@ -32,7 +32,7 @@
 
    在右上角同步工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QMbhx9GGQPmR65kCu1x7rg/zh-cn_image_0000002774068822.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=38580D1BD70D8FCE442D2D6D5FE19CFC78F085A5BFDC99C02946D7483EA78139 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QMbhx9GGQPmR65kCu1x7rg/zh-cn_image_0000002774068822.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF38569B045865E404893AD6745B201226224FEAB0320A04CEABCF01957D083C "点击放大")
 2. 在napi_init.cpp文件中定义业务，并将业务接口导出给ArkTS：
 
    ```cpp

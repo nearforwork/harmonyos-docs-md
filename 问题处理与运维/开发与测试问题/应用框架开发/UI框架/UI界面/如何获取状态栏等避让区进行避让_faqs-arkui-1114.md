@@ -111,7 +111,7 @@
 
      运行效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BU-T6s3lQV6tSbLfARX7fw/zh-cn_image_0000002628407498.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B2B14172EA5A28F79921274D9F37DD23074F1932C0520D8C2F816BFA90082A3 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/BU-T6s3lQV6tSbLfARX7fw/zh-cn_image_0000002628407498.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7769BF0DD8E38E397453D1812D2EEF13F7388C6781917FA32E95DE96F1376DA "点击放大")
 * **场景二：** 沉浸式应用全屏页面切换到悬浮窗时和分屏模式时，顶部窗口控制条需要进行避让，通过windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM).topRect.height)顶部窗口控制条高度topSafeHeight，并且注册windowClass.on('avoidAreaChange')避让区域监听函数动态调整topSafeHeight，页面根据topSafeHeight动态调整应用布局。
 
   ```ts
@@ -175,7 +175,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Bg1b0GnIS_S61R4hOrzJLg/zh-cn_image_0000002628567394.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E751E01D1BB78846416328869AC8A4FAFCE85C5850A2B53496C0B6946CD8B882 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Bg1b0GnIS_S61R4hOrzJLg/zh-cn_image_0000002628567394.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=2161EADA3169CA75314414D203E4444DE0600058BCCC8E77814BFBC29DE333CB "点击放大")
 
 ## 常见FAQ
 

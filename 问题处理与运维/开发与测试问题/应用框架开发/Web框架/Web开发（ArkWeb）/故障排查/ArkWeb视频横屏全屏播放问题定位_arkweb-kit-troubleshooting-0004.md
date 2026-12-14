@@ -4,11 +4,11 @@
 
 H5页面视频点击全屏后，视频页面只能保持竖屏全屏显示，未能跟随屏幕横竖屏变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ifNasVJkTBy2Ms4eGx0Gjg/zh-cn_image_0000002768114830.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36BEA6FE76F8F1F584F0D12210B18351360FFC2F88A8B6524515664A67CB237 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ifNasVJkTBy2Ms4eGx0Gjg/zh-cn_image_0000002768114830.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62F592CD731759BCA2794E16E77988019078539ADDE1A5143295FA676E66EF1 "点击放大")
 
 ## 定位过程
 
-1. 通过DevEco Testing查看视频页面所在组件，该组件为Web组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/wtmCFRLlTZiOu9vc7oxxWA/zh-cn_image_0000002797434787.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D770D6F1D46E7F2278E77582B9B0D66C2356BD3981B09A328B7D50528767739 "点击放大")
+1. 通过DevEco Testing查看视频页面所在组件，该组件为Web组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/wtmCFRLlTZiOu9vc7oxxWA/zh-cn_image_0000002797434787.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=268F977CF4624A4336202736E5B56B17C46DA50046B56B4A1FA7289DD7E13B10 "点击放大")
 
 2. 全局搜索setPreferredOrientation方法，查看应用是否设置了横竖屏切换。
 
@@ -206,5 +206,5 @@ src/main/resources/rawfile：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/1tOjCw83RIC8uOp1gZ6YOQ/zh-cn_image_0000002797394765.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=33125D1AD78F5DB989568D31C5E6A06EC8680808FDA878D00034949F30E55667 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/1tOjCw83RIC8uOp1gZ6YOQ/zh-cn_image_0000002797394765.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=C874FA0FAAFEDEC8C2ECBB83F5DCB9FB5E47FF485E56B363C905219A49F318AC "点击放大")
 

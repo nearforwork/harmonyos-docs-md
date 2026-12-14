@@ -4,7 +4,7 @@
 
 跳转到视频播放页面时，标签栏依然存在，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hd4WiJ56RUmMGPya1Ec8ew/zh-cn_image_0000002629059048.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=005D994ACEF5F63546DD6C7191E122DBEB3EFD8C1ED5473C20B46A55357D1448 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hd4WiJ56RUmMGPya1Ec8ew/zh-cn_image_0000002629059048.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4F1A7A8AF0C800F13AAA26CDB199826108163B445BC0494814488149013007 "点击放大")
 
 ## 背景知识
 
@@ -328,5 +328,5 @@ index_cn.html.ets：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/jegaYr9YSNSW-qHyP66-BA/zh-cn_image_0000002659258351.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=055916B43FCF8A1F07E19C19769796D4077725303BF018326DB152A371121784 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/jegaYr9YSNSW-qHyP66-BA/zh-cn_image_0000002659258351.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD8BB805AD640395E06EDF02467BCF2D5D849DD4FA4138B659DCC9F75D80306 "点击放大")
 

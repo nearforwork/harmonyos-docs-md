@@ -4,7 +4,7 @@
 
 如何使用Canvas绘制饼状图以展示不同类型的数据占比？问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MXU2CxiYRhK_rGl-TFXJ-g/zh-cn_image_0000002628554406.png?HW-CC-KV=V1&HW-CC-Date=20261204T072913Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE6001436D03E9410DD4DF976E37EFFBD959ACA9D6E9E4BAC72BABD9DB8A0889 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MXU2CxiYRhK_rGl-TFXJ-g/zh-cn_image_0000002628554406.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE32EC2F8CCDE94C1287FE2C341791BE0D14C75853CA86E579D3B04F9645DEF "点击放大")
 
 ## 背景知识
 

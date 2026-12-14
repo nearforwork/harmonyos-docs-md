@@ -98,7 +98,7 @@ TextInput监听onKeyEvent时，收不到回调，如何实现监听键盘的删�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/tcSGp5B8QZGjdp6VIudgyw/zh-cn_image_0000002658843005.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B1F80760CA9E7C3E367DD7D814DDDA7046649ED1BD6D03A8CA7A4F05A85DE6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/tcSGp5B8QZGjdp6VIudgyw/zh-cn_image_0000002658843005.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A7DB30E82DEEB407CE85FB4FCCE179CDEAFC62FD2DDA38FB54E0FD25F926D5 "点击放大")
 * **方案二** ：使用onWillDelete和onDidDelete回调，监听键盘的删除操作。
 
   ```ts
@@ -160,9 +160,9 @@ TextInput监听onKeyEvent时，收不到回调，如何实现监听键盘的删�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Cgk_CT53TqqibJZ410RPHw/zh-cn_image_0000002628763640.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FF40FB7E4EA96DBAF58C2A9E959184F37344393F5F2FA2B3A58EE53709C80EA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Cgk_CT53TqqibJZ410RPHw/zh-cn_image_0000002628763640.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82D455C90F949E187B171996C0B176135686C886654AD50FFE1C2293EF9BD99 "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9tFMk52xSly_mNLseuFhxw/zh-cn_image_0000002658962955.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08BAC76CA389C0E2AFE31FE8F09ED473CC88A2F769577831FF4A89AA9F19C03 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9tFMk52xSly_mNLseuFhxw/zh-cn_image_0000002658962955.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=045DEF0DA6BCF55AC27B25AAD79C3EE8EF156CB4155E78A89976483047F827A9 "点击放大")
 
 ## 总结
 

@@ -16,7 +16,7 @@
 
 **Q：如果不使用代码加密能力，还能采取什么手段来保护应用代码资产？**
 
-**A** ：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-asset-protection-design#section24320461547)。
+**A** ：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design#保护应用代码场景)。
 
 **Q：代码加密会对应用包产生什么影响？**
 

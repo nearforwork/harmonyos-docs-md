@@ -12,7 +12,7 @@
 1. 请前往[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-studio)，登录华为账号后下载最新版本的DevEco Studio（Release）工具，并根据下载中心页面工具完整性指导进行完整性校验。
 2. 诊断开发环境。 您可以在欢迎页面单击Diagnose进行诊断。如果您已经打开了工程开发界面，也可以在菜单栏单击"Help > Diagnostic Tools > Diagnose Development Environment"进行诊断。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/QAGNI4xQSNC6_-vdwnSuQQ/zh-cn_image_0000002635185112.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=624C323F971DCB00A5235FB659488BAA22BBA0EB7A24D26353582C2020BC3AF5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/QAGNI4xQSNC6_-vdwnSuQQ/zh-cn_image_0000002635185112.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21CC0C48C9CD48181EAB94B4C5E094E453E9F8E28D4E2332FACA3828485EA06)
 
 ## 知识准备
 
@@ -44,5 +44,5 @@ ArkTS是游戏开发的官方高级语言，其中ArkUI（方舟UI框架）更�
 ### 获取游戏包名
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，左上角筛选游戏。
-2. 左侧导航栏选择"基础信息"后，在右侧点击"基本信息"，查看应用包名。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/j-oPNzUyS0O03STWZMyW6A/zh-cn_image_0000002754433762.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8371BD6B34FFBAD89A45F89F7C300E8917928F301C77CB100C7D2B480260B0CC)
+2. 左侧导航栏选择"基础信息"后，在右侧点击"基本信息"，查看应用包名。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/j-oPNzUyS0O03STWZMyW6A/zh-cn_image_0000002754433762.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE345AFDF81F56247719AF1C3F105DA8B90F49AEA7739DBA48F8487C1C22D56D)
 

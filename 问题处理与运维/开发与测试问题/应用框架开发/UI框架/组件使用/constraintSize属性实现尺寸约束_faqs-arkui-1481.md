@@ -61,7 +61,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6S1d5z2PS8itHORQZTVGKw/zh-cn_image_0000002628765698.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=41AE587FBFE1A7B293E9103733BE7E418D513EA040B5C7A5281EF13FAB25D58E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/6S1d5z2PS8itHORQZTVGKw/zh-cn_image_0000002628765698.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=90CBDB3CC697AF3229225225A678A976701EA82854E0CDA4E0F9C8863F380B0E "点击放大")
 * **场景二** ：可以使用[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)来实现，但会导致Text占据剩余空间，从而可能影响到Row组件设置的居中效果。因此，需要考虑其他方法。使用constraintSize设置Text的最大宽度，达到约束Text组件的效果，需要注意的是，应根据不同设备的适配需求，合理设置constraintSize中的maxWidth值。
   1. 获取屏幕宽度。
   2. 计算Text的最大允许宽度：屏幕宽度减去Image的宽度和Row的margin等。
@@ -108,7 +108,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Mn7qVUwHSLijVFQJR0FsXQ/zh-cn_image_0000002658965025.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF52FFEEE4C468DA7D2649C95EAF7C91231F9561F0C8D555D16E8E84929F5F0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Mn7qVUwHSLijVFQJR0FsXQ/zh-cn_image_0000002658965025.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C67E5FDFD32CD95D1C2FEC37F4173D21B692E9295182E7209C160F909F1346C "点击放大")
 * **场景三** ：将需要省略显示的Text组件的maxLines属性设置为1，并将其最大宽度设置为父组件宽度减去间距和其他组件的宽度。
 
   ```ts
@@ -149,5 +149,5 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/TB1LPWSsRdS5qYIeIA0oVg/zh-cn_image_0000002628605820.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=E721554A42C19F3806682426B5DE5645EDC3FB8110935D0B7A8712953E5B46EC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/TB1LPWSsRdS5qYIeIA0oVg/zh-cn_image_0000002628605820.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4341F246B35EA435AAC7155C7D70766FD85D42C2308DD900C87B17D00B77C3E "点击放大")
 

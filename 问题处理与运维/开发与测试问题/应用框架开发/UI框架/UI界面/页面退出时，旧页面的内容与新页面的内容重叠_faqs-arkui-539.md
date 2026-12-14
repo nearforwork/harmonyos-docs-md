@@ -4,7 +4,7 @@
 
 页面退出时，新页面与正在退出的页面显示重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/CLgzbr8vQnq_mUBuxBJRzg/zh-cn_image_0000002628391616.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6A729D90BFDBDA829FA85750403C5F510F3337384CFA19BB26AC02F6E58183 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/CLgzbr8vQnq_mUBuxBJRzg/zh-cn_image_0000002628391616.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7931A3B7F7D0E7D6C0F65F48AAAE24129E827C5A15714C8135DB4561702E0B5 "点击放大")
 
 ## 背景知识
 
@@ -181,5 +181,5 @@ src/main/module.json5文件中需添加"routerMap": "$profile:router_map"。
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NGY7Qq9jRhi0dhTYHGzrCQ/zh-cn_image_0000002658910833.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3B56DD220545E1523E15B1A04D5DF6C1A0A958C199B9A1BBC5C8A0AB2F8277E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NGY7Qq9jRhi0dhTYHGzrCQ/zh-cn_image_0000002658910833.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AD02B19B307628BA2737F589E5B3BFA5701DE959D99FDD50FFF143A0990E87 "点击放大")
 

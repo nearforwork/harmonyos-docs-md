@@ -4,7 +4,7 @@
 
 拉起软键盘时，页面与键盘之间显示黑色块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/OlMm6ZD8SVC5Zy9ThiN-hw/zh-cn_image_0000002658917667.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=3150E0705587E26102D141F4EC63263107DF8B6E628C3231945CCF683316CA2F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/OlMm6ZD8SVC5Zy9ThiN-hw/zh-cn_image_0000002658917667.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADC70A614974A20F1EEB79FF3C576BE1BBC43539D726C1A3FC8972177E9CA6BC "点击放大")
 
 ## 背景知识
 
@@ -242,5 +242,5 @@ src/main/module.json5中需添加权限"ohos.permission.SYSTEM_FLOAT_WINDOW"。
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/rTC-O6paSRiXZkEgDmBsnQ/zh-cn_image_0000002628398444.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B89210BA7DF5E5DFED2E1B371C1A0F1A24270121DB6335D43B89A46C92E83B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/rTC-O6paSRiXZkEgDmBsnQ/zh-cn_image_0000002628398444.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF52CB38F87E606B026C486D8E92A654C02DDDBBE5F59F580E44E97B41A9BC6 "点击放大")
 

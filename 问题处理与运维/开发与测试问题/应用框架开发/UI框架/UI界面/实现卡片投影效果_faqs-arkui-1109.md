@@ -54,7 +54,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/r-GZRH1EQr26OjbxjF2M5A/zh-cn_image_0000002628407492.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C9BB9D76B26C9670955DE64C4BA0D29C7283754B23C709CDB60C8385D82E8E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/r-GZRH1EQr26OjbxjF2M5A/zh-cn_image_0000002628407492.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=2539F8F6C31B4CB17E0EE2354805D3A74EDF74167CDBC2E9A665EF881ED2A426 "点击放大")
 * 场景二：实现阴影扩展效果。
   1. 使用radius属性给阴影添加圆角效果与卡片圆角对齐。
   2. 给卡片外部增加一层容器，通过padding实现扩展效果，通过position实现扩展方向。
@@ -91,7 +91,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UaY33a8qSu2c--Bc2utemQ/zh-cn_image_0000002628567388.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D67608304B10FA4712417EA796D09505F3E9BA359653457E03FDE6417FEA69E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UaY33a8qSu2c--Bc2utemQ/zh-cn_image_0000002628567388.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E231C8E0AE06DF5C34AD04A37D06388F71701775B59B401E0F7C3B0FF7EC3B "点击放大")
 * 场景三：实现多个阴影样式。 通过父子组件嵌套实现，设置父子组件的大小，边框等完全一致，仅设置的阴影效果不一致。
 
   示例代码如下：
@@ -141,5 +141,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/973b0HlNTbub9V07V2SfLw/zh-cn_image_0000002658926705.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FCDB48268B856EB743E930792CA1D5D15AB8F2E41400237751EE4E10EFEA2A7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/973b0HlNTbub9V07V2SfLw/zh-cn_image_0000002658926705.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD7DC93B9E89527C2DB5C5818A2217CC9AEEADC03A4589BDE7E27E58277BFB1 "点击放大")
 

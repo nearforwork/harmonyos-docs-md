@@ -231,7 +231,7 @@ function genTestPCM(): Uint8Array {
    或者使用[getAvailableDevices](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getavailabledevices12)获取音频可选设备列表，相比[getDevices](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevices9)和[getDevicesSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevicessync10)方法更细化，可以根据[DeviceUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#deviceusage12)按用途分类获取设备。
 2. 使用setDefaultOutputDevice切换本机音频默认输出设备： setDefaultOutputDevice接口的设备切换范围为本机设备（扬声器、听筒切换）。
 
-setDefaultOutputDevice是切换**本机** 音频默认输出设备，是一个受限制的自动选择音频输出设备的接口，参考[实现音频输出设备路由切换](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-output-device-switcher#媒体类应用实现输出设备路由切换)以下为两者对比：
+setDefaultOutputDevice是切换**本机** 音频默认输出设备，是一个受限制的自动选择音频输出设备的接口，参考[实现音频输出设备路由切换](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-output-device-switcher)以下为两者对比：
 
 差异点：
 

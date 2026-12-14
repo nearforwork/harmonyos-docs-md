@@ -143,7 +143,7 @@ bindSheet通过isShow参数决定是否显示半模态页面。使用[@State装�
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/QapumtmvTkqi45yUN7Glzw/zh-cn_image_0000002628404818.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB29126C38A1AE5D54840E8D63A685235DA37968DAD8CE87578A3C78510CB71 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/QapumtmvTkqi45yUN7Glzw/zh-cn_image_0000002628404818.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8EB48539792BEDE63B43C50E9739AB8D69AA56164CDDA8CCCA792A514D4A786 "点击放大")
 * 场景二：bindSheet通过builder参数配置半模态页面内容。可以在[@Builder装饰](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder)的构建函数中规定一个传入参数，根据传入的参数选择构建的半模态页面。对于List组件中的每个元素，绑定bindSheet属性，判断当前组件的参数是否应该显示半模态页面。完整示例参考如下：
 
   ```ts
@@ -264,7 +264,7 @@ bindSheet通过isShow参数决定是否显示半模态页面。使用[@State装�
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/guJRXaRkROCJQ-F54jw_4g/zh-cn_image_0000002658804087.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B39C85874FA4A61B89476BC52F175C82FC499538100B03A3D73A190100BAF5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/guJRXaRkROCJQ-F54jw_4g/zh-cn_image_0000002658804087.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB747DCF1D3E62C2812A7DB0F8895B60735DA98B88B812F5D5D32E210B6FD940 "点击放大")
 * 场景三：实现侧边弹窗需要将preferType设置为SheetType.SIDE，具体可参考[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#sheettype11枚举说明)。同时设置[自动旋转方向类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation#自动旋转方向类型)，实现横屏效果。完整示例参考如下：
 
   ```ts
@@ -338,5 +338,5 @@ bindSheet通过isShow参数决定是否显示半模态页面。使用[@State装�
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/6NXKSPHhSAKBVxJVBBI6Vw/zh-cn_image_0000002628564724.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D0C17A769859A4A14D3E2D17E96D76FED31FFC7612881740F154F064996ADF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/6NXKSPHhSAKBVxJVBBI6Vw/zh-cn_image_0000002628564724.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE5DC25C061811A000350C66D1086CF44D844561C2CD3C6B8DBE62C0BE51FB1 "点击放大")
 

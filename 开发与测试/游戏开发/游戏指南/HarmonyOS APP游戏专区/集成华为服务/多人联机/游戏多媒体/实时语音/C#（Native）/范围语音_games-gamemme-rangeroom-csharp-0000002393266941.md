@@ -2,7 +2,7 @@
 
 "范围语音"指在一个范围语音房间内，玩家通过设置语音接收范围和不断上报更新自身和其他玩家位置信息，与一定空间距离内的其他玩家进行实时语音通话。为了保证范围语音房间内语音清晰，玩家最多只能听到离自己最近的14个其他玩家的声音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_339fHVdSm2fGlIo_27NBg/zh-cn_image_0000002393662113.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A853A4CA2C85A0BD580A98B262BDCFCDB8E024A0D1A215623690CC6A1561CD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_339fHVdSm2fGlIo_27NBg/zh-cn_image_0000002393662113.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D42A3FE80BA0EBD39F343833DABA64422A362B967564CADCFF1FA0EE754F9D)
 > 说明
 >
 > * 在语音接收范围内，声音可达，超出则无法接收到。
@@ -12,7 +12,7 @@
 
 下图主要介绍范围语音配合3D音效使用时的接口调用流程，接口详情请参见[API参考](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-gamemediaengine-csharp-native-0000002392723521)文档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5RenEBn9Sg2x_cTaSCwP5g/zh-cn_image_0000002360062000.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=79EE9D8E1627E74470067C9B9DF93E05B20D43547A503996B1AB21500DB878A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5RenEBn9Sg2x_cTaSCwP5g/zh-cn_image_0000002360062000.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E18D60F6CF04FF18C61CE02ECB982B793C77E50E639D8AF31CC57246CAFC84D)
 
 ## 前提条件
 

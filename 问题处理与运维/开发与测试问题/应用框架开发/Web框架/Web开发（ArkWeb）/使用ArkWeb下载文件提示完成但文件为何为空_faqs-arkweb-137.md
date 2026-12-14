@@ -59,11 +59,11 @@ struct WebComponent {
 
 日志打印下载完成：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/QRJeLwTdTeCIrVDfvjaMlQ/zh-cn_image_0000002659138403.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=FABAB112E322EA0D4D83F02DC0C7B94D84714D1D43DDEBF6A7FC69AFE2F673EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/QRJeLwTdTeCIrVDfvjaMlQ/zh-cn_image_0000002659138403.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=78131EE96B2EF12390186D93A05D345CB03AD681EECAD07B7C2C829E4D26ABDE "点击放大")
 
 实际下载文件为空：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/k8xZtDjDTMK4wUSc3lRdjg/zh-cn_image_0000002629059052.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=A994B272F5739105CE92FBF71AD9671284B7B12E9035C875A20D6CB57665612E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/k8xZtDjDTMK4wUSc3lRdjg/zh-cn_image_0000002629059052.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3447BDC32E39C2F1390E2223B87D35CC92668C888321F0C9E87FDAC5532C0999 "点击放大")
 
 ## 背景知识
 
@@ -74,11 +74,11 @@ struct WebComponent {
 ## 问题定位
 
 * 确认文件是否由webDownloadItem.start下载生成：
-  1. 在picker选择器后打断点执行，发现在webDownloadItem.start执行之前，手机中已经生成文件。由此判断，此时文件并非由webDownloadItem.start下载，而是picker选择器创建的空文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/-gahUViFQPu3DVbfQgzXyA/zh-cn_image_0000002659258355.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC04A4B4F9885EC10692517C0952C878B5AE3605EE50B91DEB26F5EDC3A57F7 "点击放大")
+  1. 在picker选择器后打断点执行，发现在webDownloadItem.start执行之前，手机中已经生成文件。由此判断，此时文件并非由webDownloadItem.start下载，而是picker选择器创建的空文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/-gahUViFQPu3DVbfQgzXyA/zh-cn_image_0000002659258355.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D831CECD835AAC0ADCF76915C4278071CEF6FF85F2ECA321468B0B941BE20F4B "点击放大")
 
-  2. 添加URI转换const uri = new fileUri.FileUri\(uris\[0\]\);，文件下载成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/qlsp2-beQOS_4h0RM_mM6g/zh-cn_image_0000002628899136.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A0A5A136ADBDE66147F7E3D5315F07345F3F71D93DA5EAE06739C2FF59E456 "点击放大")
+  2. 添加URI转换const uri = new fileUri.FileUri\(uris\[0\]\);，文件下载成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/qlsp2-beQOS_4h0RM_mM6g/zh-cn_image_0000002628899136.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4BF81DAE377EB6B3EDDCF42968948C47095613811BADB7CEED16C5B733B263 "点击放大")
 
-* 验证非当前HAP包名的文件夹是否可以作为文件下载路径：选择非当前HAP包名的文件夹进行下载，此时文件无法下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/dM4Mz7kfQWC71hToaDLf2w/zh-cn_image_0000002659138405.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=45ABEC3F5E76C8A2A56BE6CC30EE28ED22C90BEB3BA3C40CFB81EDB651F5B319 "点击放大")
+* 验证非当前HAP包名的文件夹是否可以作为文件下载路径：选择非当前HAP包名的文件夹进行下载，此时文件无法下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/dM4Mz7kfQWC71hToaDLf2w/zh-cn_image_0000002659138405.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9795D61D61D790F463C0E9913E78723DCDC7131A1FF0294908B82414ACFA70 "点击放大")
 
 ## 分析结论
 

@@ -48,8 +48,8 @@
    #14 at initialRender (entry|common|1.0.0|src/main/ets/components/BillComponent.ts:45:1)
    ```
 
-3. 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/PZ9O7cDCTUOP0roPkRb7eA/zh-cn_image_0000002628316280.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C19B2815C52194230A7D367C4A5B4A2BACEFB110B7720A64B35F2658E995996 "点击放大")
-4. 框选主线程29310中preload任务所在的泳道，其中绝大部分时间都在执行MeasureListItem节点布局任务。过滤MeasureListItem任务，节点布局任务执行总时长达到6.8s，任务数量达到823个。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/QhsbbM5TSrqrN1HEuK6YbA/zh-cn_image_0000002658675509.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE12DDF784579D6269A4D541B8108B1672BB6280AF22C740AEDDA2DD1CD24EF "点击放大")
+3. 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eKWulqAESSy8LWvSIXsqcA/zh-cn_image_0000002628316280.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=816C3B97D37CA6ADB328BA6C4E0946014C7DF16925F1F27FED74FBA5E411E3BD "单击放大")
+4. 框选主线程29310中preload任务所在的泳道，其中绝大部分时间都在执行MeasureListItem节点布局任务。过滤MeasureListItem任务，节点布局任务执行总时长达到6.8s，任务数量达到823个。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yB92R3j5TkquOY8wNc8Kqg/zh-cn_image_0000002658675509.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6413128086BBB03A3C903FE1E2C62643998C05FE5D83553114B9CDD43B096F52 "单击放大")
 
 5. 部分节点布局复杂，布局时间达到525ms，且节点数量过多，结合ListItem的使用场景可知应用在加载列表项时没有采用懒加载的方式。
 
@@ -59,7 +59,7 @@
 
 ## 修改建议
 
-使用懒加载优化长列表加载速度，参考文档[长列表加载](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-lazyforeach-optimization#section1847219719551)。
+使用懒加载优化长列表加载速度，参考文档[长列表加载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-lazyforeach-optimization#长列表加载)。
 
 ```screen
 interface DataChangeListener {

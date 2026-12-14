@@ -17,14 +17,14 @@ HarmonyOS是一款面向万物互联时代的、全新的分布式操作系统�
 
 元服务上线后可在服务中心搜索并长按后，您可在快捷菜单选择不同的功能：
 
-* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C6E83D2F75BD730A0467FB94AA10537E1F6A442F92CF14578488E76C535A51)
+* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0651A7C7403C1C0260ECD8A091A8D6429C60BDBFFBEF71470508C2F596FBD6F4)
 
 
-* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6434087C103A252D2915EF95841490C4969D98C256A65236FC0B22B23CA3E6A5)
+* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=154F3D81E9E477B6F029EF719EB70F78CBA30CDB1D2FCB39898E7D640A11BEEA)
 
 ## 服务卡片资源位
 
 服务卡片可以常驻在手机负一屏、手机桌面、小艺建议等流量阵地，为您的快游戏拉新促活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=559568E9720948BA0A2CF12158119AD8766DA7B523B3120B4864DCB37E7B4FC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=219BAD4297E3C2A91B3CB31737813A42B1219745396F16B695C6627D6B09CD32)
 

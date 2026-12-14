@@ -6,11 +6,11 @@
 
 使用平板出现错误码801：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wLYBr8vkRSSc4xQR0fclYQ/zh-cn_image_0000002658918855.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E108C25AC373E58BC5BB20BEF287FF1C7C4DDDE3078EDCD4121CC3B6629A91 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wLYBr8vkRSSc4xQR0fclYQ/zh-cn_image_0000002658918855.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F040EC0CFFBCC598C648A837A433F43C536D945228148E2A7734970EE844F8 "点击放大")
 
 使用PC设备出现错误码1300004：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QBTI4-ocTGKsRUD-Ib_wVw/zh-cn_image_0000002628399640.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8069CC174B9CFD27D7E5C2E544F4B1B38D0FAEDC4C41CB8A99C850689C86E9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QBTI4-ocTGKsRUD-Ib_wVw/zh-cn_image_0000002628399640.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C528B28A15EE485CA52C3B3D9DA2D356F13CFEE954E60A21835931E8E52542 "点击放大")
 
 ## 背景知识
 

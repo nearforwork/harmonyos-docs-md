@@ -5,15 +5,15 @@ API客户端凭证是HarmonyOS 开发者中心用于管理用户访问Connect AP
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"开发者管理"。
 2. 在左侧导航栏选择"ID、证书和Profile > 凭证 > 开发者级凭证"，点击"API客户端凭证"版块右上角"创建"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/b91jMv2VQCy-ffie8vei2Q/zh-cn_image_0000002407235049.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F436728D40C74142BDAE2F971B22170A79C6B163DDB6517F545EE3ED8A4EADA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/b91jMv2VQCy-ffie8vei2Q/zh-cn_image_0000002407235049.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1A1727CBCFF5BB30D91216CCF747D2821FE0B16F1F97BFC21FD1217F5BFA6F)
 3. 在"名称"列输入自定义的客户端名称，"项目"保持默认值"N/A"，选择对应的"角色"（管理员/APP管理员/开发），点击"确认"。 说明
    >
    > "项目"请务必保持为"N/A"，表示创建的客户端为团队级的API客户端。如果不为N/A，将会导致调用API时返回403错误。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eJUMt1FvSkCWyf98WrldKg/zh-cn_image_0000002373715462.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB0A69B5CCF2AD98587EC081E9903E2CBC290562D47D2F45D1742BD98C68401)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/eJUMt1FvSkCWyf98WrldKg/zh-cn_image_0000002373715462.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AFED609F861C82C06D0F18DFA416642751C141690CB6667692A929ECC99E189)
 
 
-4. 客户端凭证创建成功后，记录下客户端信息列表中"客户端ID"和"密钥"的值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/NbdYdMQfQAOQ__09klKQBA/zh-cn_image_0000002407115177.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=907956FF1229D09FF894266EF86D799B9B8E8EBE16566CE9775086B2E847EF3D)
+4. 客户端凭证创建成功后，记录下客户端信息列表中"客户端ID"和"密钥"的值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/NbdYdMQfQAOQ__09klKQBA/zh-cn_image_0000002407115177.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=925D1AD39981F561CFA9F9D47EF26F1737637F82A0CE0D949F82F6900723D50E)
 
 创建API客户端凭证后，您下一步需要根据客户端ID和密钥信息获取访问API的Token，后续使用请参见[获取Token（团队级）](https://developer.huawei.com/consumer/cn/doc/games-references/gamemme-obtaintoken-restapi-0000002358963836)。
 

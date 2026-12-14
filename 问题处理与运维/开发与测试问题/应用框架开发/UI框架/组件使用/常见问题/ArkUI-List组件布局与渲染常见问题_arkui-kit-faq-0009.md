@@ -2,7 +2,7 @@
 
 **Q：如何实现每列Item的文字水平居中？问题展示：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/tX5yl0WqQZqUOV9Pmpm-oQ/zh-cn_image_0000002764472192.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=73CE64187B47FCB66697E99EC237B396746193EC3488D01545AB940E93D7DFFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/tX5yl0WqQZqUOV9Pmpm-oQ/zh-cn_image_0000002764472192.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B8BA5C98323506E0DC10419003A9276BCE72FC4AC314D2B182256A7F754E0F)
 
 **A**：当List组件设置listDirection(Axis.Horizontal)和lanes(2)时，内部的ListItem自身会均匀分配父List的高度，只可以设置每个ListItem垂直方向的位置；而此时ListItem宽度由自适应撑开，故无法设置每列Item的水平居中，因此需要给ListItem一个固定宽度，在每个ListItem同宽的情况下设置子组件的水平方向位置。代码如下：
 
@@ -64,11 +64,11 @@ export struct TwoLine {
 
 代码运行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pRteWknbSAG1_7dRM3Damg/zh-cn_image_0000002793791337.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C42D2B36218C5102DFD04ECA4615E3048B6A03CDCAA03455DB841C8B1CC079 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pRteWknbSAG1_7dRM3Damg/zh-cn_image_0000002793791337.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8920618A71A53289829F1F75C0557B321A46784511B93CB02C9871FE0D8D4281 "点击放大")
 
 **Q：在同一行中有多个ListItem时，ListItem中显示的文本高度不一致，导致各ListItem高度不一致，由于文本的长度不确定，无法通过设置height属性来固定ListItem的高度。问题图预览：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/alPMzJKKQZ26zEwCUOzOWQ/zh-cn_image_0000002793791951.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B1D409F7CD163ED3DFDC8FC23CFBF38461F4EE1C6EEE80114F4FD8047277EA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/alPMzJKKQZ26zEwCUOzOWQ/zh-cn_image_0000002793791951.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=820B6177B98A306CEDDA23CAD1A8C6D1303451609CE719549D7E0A3D55017342 "点击放大")
 
 **A** ：方案一：使用Flex容器组件，修改FlexOptions的wrap和alignItems的参数，实现多行多列显示，且子组件在交叉轴方向拉伸填充。示例代码如下：
 
@@ -155,7 +155,7 @@ struct Index {
 
 修正效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BGh9bsDsS4u9trAtlRuJzA/zh-cn_image_0000002764473744.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF309B3B320DAE72307870941DFD2890442F0EBFD36CD8866D0E596DFC71AD9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BGh9bsDsS4u9trAtlRuJzA/zh-cn_image_0000002764473744.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20B7FE85C1C16D38BE5D29BB188CA700FD8E650F959BC05C37056F34AADC786 "点击放大")
 
 方案二：通过onAreaChange获取各ListItem高度并判断行内最大高度，通过状态变量变化和if/else条件语句，刷新页面布局，将组件高度设置为行内最大高度。
 
@@ -360,11 +360,11 @@ struct Page {
 
 修正效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-IkNWF89RAuqIl7vSBXimw/zh-cn_image_0000002793793197.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B987E899ACF71CF9262A2AC97FB382592835704D0C16E43F397C47304C3DCAEA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-IkNWF89RAuqIl7vSBXimw/zh-cn_image_0000002793793197.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=C263BFE0AA7B4BC17C60C231B11343574584FCD37B202D59CBD271ACF82B61C0 "点击放大")
 
 **Q：列表如何实现树视图折叠交互，并支持展开/折叠父项查看子项？示例图如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Kp-4q2ymQI2nBzutlujCng/zh-cn_image_0000002764474434.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0188ECF6D1A55E643571039F9F95A3CD8C8E651B4A2AE9F8EFE4FBBEA26BEC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Kp-4q2ymQI2nBzutlujCng/zh-cn_image_0000002764474434.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C498672EF10DE8A4E6EE624DF3D135CA579784050F013169D8E0A5DDC0F005 "点击放大")
 
 **A** ：方案一：
 
@@ -442,7 +442,7 @@ struct Page {
 
    效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ArqMMRZZQAaeOU19ib_ptw/zh-cn_image_0000002793713461.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D562DA68D11824AFAE1FE373EDA55317F9A19DB987476E6A71F20BC8F621F44E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ArqMMRZZQAaeOU19ib_ptw/zh-cn_image_0000002793713461.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDED0559B10F02C1D4DE3D614E656D863D35F8FE27B313C07FC6D48419ECE507 "点击放大")
 
 方案二：
 
@@ -531,7 +531,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Bn2mhtPFSxm5tZUhL9EDKw/zh-cn_image_0000002764475246.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CB771A4B09396AA60D9489A680FF2B4BC0151244D6B3A8CDCD4FDB09017AFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Bn2mhtPFSxm5tZUhL9EDKw/zh-cn_image_0000002764475246.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7550B9ED49A150CD74F5D64F11EC492477DF3F04019415F0CA96A2726F75C738 "点击放大")
 
 **Q：如何使用List嵌套Grid实现内容分类展示效果？如何实现这种组合布局？**
 
@@ -863,7 +863,7 @@ A：实现步骤如下：
 
    效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gD2mX4PPQ6CmJmn-hU4NfA/zh-cn_image_0000002764476642.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B1E98AF6DF349893F470CD7C0810A8D912C53950B8AD5CCD24558D98A82CC7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gD2mX4PPQ6CmJmn-hU4NfA/zh-cn_image_0000002764476642.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E715DAE5108DD0DC2C876C13300A0C0130F25601D52B283621214CE9EFD2D28 "点击放大")
 
 **Q：怎样在此场景上实现下拉刷新功能？**
 
@@ -871,7 +871,7 @@ A：实现步骤如下：
 
 **Q：如何实现朋友圈效果，如下图所示（仅涉及UI，不涉及具体功能）？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/4fTJ-2bCS2OeoZ-It2fLaQ/zh-cn_image_0000002764316046.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=2542BF99A61112C257BDC121BDBF45DB785CFF6A47E0D09DBCC4737498C603E4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/4fTJ-2bCS2OeoZ-It2fLaQ/zh-cn_image_0000002764316046.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B22014002816533E9F4102228E299A2245F9F52896D9223FB55A6639C61FB2 "点击放大")
 
 A：实现步骤如下：
 

@@ -38,7 +38,7 @@
 
     代码运行效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/GHYRgE-TS6mtwf1UmpAzuw/zh-cn_image_0000002747576209.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E4541019AC619CFF55731860510CA65DA949D2D71BA3CB45ACC05666DCBB32 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/GHYRgE-TS6mtwf1UmpAzuw/zh-cn_image_0000002747576209.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9F8ED2109DF14AF51D5A5CB1E64DCBF27CE6410137C257164A6D3BA05EF73B "点击放大")
   * **方案二** ：触摸事件传递。
 
     可以使用触摸测试控制来规避此种情况，请给显示在上层的节点设置hitTestBehavior为HitTestMode.Transparent。详情见[参考文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-hit-test-behavior)。
@@ -51,7 +51,7 @@
 
     代码运行效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8Xv8-9M4QamrJyURvahRqw/zh-cn_image_0000002747577235.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB94FCAC474FD8511356C1C7AC8E507F26FF7B35E3C6C69E4254D8D7C876656E "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8Xv8-9M4QamrJyURvahRqw/zh-cn_image_0000002747577235.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9AE0B5BB72BC97D522C585D6CD4FA372EA4151191AF9B5E6969D1E66DA19D78 "点击放大")
   * **方案三** ：调整嵌套滚动模式。
 
     在嵌套滚动组件时，可以通过设置"nestedScroll"属性来控制滚动顺序。
@@ -65,7 +65,7 @@
 
     代码运行效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/AoEYtUu6RTqPOnp3HN9SiQ/zh-cn_image_0000002718057924.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=68536881ADC18259069DF1866717B1B326CE552BECC0D294ACFA6B6E0100F898 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/AoEYtUu6RTqPOnp3HN9SiQ/zh-cn_image_0000002718057924.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=850CF3A76BEAB27501AE712E17319FB363ECB128CB2D13CC83F793BCFED80B5D "点击放大")
   * 完整示例代码如下。 ArkTS页面代码：
 
     ```ts

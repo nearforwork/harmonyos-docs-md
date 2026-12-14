@@ -22,5 +22,3 @@ Detail: Please check the message from tools.
 
 解决方案：根据报错的资源ID全局搜索，使用右上角的查找按钮，确认报错的资源是否存在。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WRGoGuxGSBKCZziRhSCkaA/zh-cn_image_0000002804575767.png?HW-CC-KV=V1&HW-CC-Date=20261204T072905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D564099DC106BE50046621519593BFBD6D8C3898C949D4B746DB74091AEA9A6 "点击放大")
-

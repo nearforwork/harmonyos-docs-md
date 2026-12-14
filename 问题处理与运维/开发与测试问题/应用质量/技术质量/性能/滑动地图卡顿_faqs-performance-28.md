@@ -8,7 +8,7 @@
 
 * 屏幕刷新率：每秒钟屏幕会刷新的次数，120Hz是一秒内刷新120次，平均一次耗时8.33ms。
 * Vsync信号：垂直同步信号，设备的屏幕通过固定频率发送Vsync信号来控制每一帧绘制操作的时机。
-* 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#section1625893416218)。
+* 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#渲染流程)。
 * DevEco Profiler：集成在DevEco Studio中的性能调优工具，提供场景化的性能调优功能体验，可以检测应用的性能指标、录制Trace信息，通过分析Trace数据能够发现代码中的性能瓶颈，进而优化性能。更多详细内容可看[使用Profiler进行性能调优](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-introduction)。常见Trace关键字如下：
 
   |关键字|说明|
@@ -19,11 +19,11 @@
 
 ## 问题定位
 
-1. 运行hdc shell param set persist.ace.debug.enabled 1命令、重启应用，使用DevEco Profiler Frame分析工具抓取滑动地图过程的Trace信息。User Events（用户交互）泳道中的Touch为触摸事件类型，其等同于滑动地图的过程，然后查看Frame泳道中的Display子泳道发现屏幕刷新率为120Hz，但应用侧绘制帧率只有17.7FPS，绘制帧率较低。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/SY6V28O8TWeUuKLmgMMM7Q/zh-cn_image_0000002658794435.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE54E8615D8A86D1F882944A9437C2F777748724AC153196B64510E7FC621F8 "点击放大")
-2. 查看应用主线程两次接收Vsync信号处理的时间间隔，从下图中可看到为67.4ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/oItbQtXdSSyLj7eXNq_8Rw/zh-cn_image_0000002628555072.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC2FC193FA0250E04A306AEEED440DEDDA33D1EDCEC55FCDFF9108C4013CF29 "点击放大")
+1. 运行hdc shell param set persist.ace.debug.enabled 1命令、重启应用，使用DevEco Profiler Frame分析工具抓取滑动地图过程的Trace信息。User Events（用户交互）泳道中的Touch为触摸事件类型，其等同于滑动地图的过程，然后查看Frame泳道中的Display子泳道发现屏幕刷新率为120Hz，但应用侧绘制帧率只有17.7FPS，绘制帧率较低。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/GCTFUUmQQia1HEyHBtyZ3Q/zh-cn_image_0000002658794435.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=630756B0A39056E561CB7326D2B95D954349C137CD36BC91280FA0B659E2D413 "单击放大")
+2. 查看应用主线程两次接收Vsync信号处理的时间间隔，从下图中可看到为67.4ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/2BW7h2YJRFK0R5jGQAf3nw/zh-cn_image_0000002628555072.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1DF9233E69C85926C2EB7E31321B3940E98495F99D07F586D09ED079A1B536 "单击放大")
 
-3. 分析该部分Trace信息可看到耗时主要集中在应用Canvas组件绘制（33ms）和状态变量更新（21ms）。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-KE5R1S6QZ2-rGx3ecOesA/zh-cn_image_0000002628395166.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F586C73A03A7428438FB81A38F2D0ED2AEEB407A388625BE11360B8A06945B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cYTZlVC-QxGHjT0pJrqYdQ/zh-cn_image_0000002658914395.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F413389713372CD3FD2D621DADFCFE6370F5B9705A6B1CAD2FBC293420A73C3 "点击放大")
-4. 在该过程应用长时间处于Running状态，可知应用在执行耗时操作，导致滑动地图卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MynFzpSjTTy7T_gLWnhDqg/zh-cn_image_0000002658794437.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA41A1BD4271EE3044179C038C15B2E19969721AF696607DA06017305344D3E "点击放大")
+3. 分析该部分Trace信息可看到耗时主要集中在应用Canvas组件绘制（33ms）和状态变量更新（21ms）。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YGGuzyxURLS3AVDb_xUaIw/zh-cn_image_0000002628395166.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD68A5C6F222F176D11DD27FF6F544AA4F2604265E75D271A8E5C350871E54A "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/vnXKgNhJT_qi0gkoiLEc6Q/zh-cn_image_0000002658914395.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9136A0356AEEF387CAB33C7400E9C8227D8CAB265E45F455A4DC403337D0C8 "单击放大")
+4. 在该过程应用长时间处于Running状态，可知应用在执行耗时操作，导致滑动地图卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_KJuBIacRmKK07OeaAkTBg/zh-cn_image_0000002658794437.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8902BF592FCD5C45770D39C9C4FA17E4FBD98794AA2BB24FFD04393B0DF9BD80 "单击放大")
 
 ## 分析结论
 

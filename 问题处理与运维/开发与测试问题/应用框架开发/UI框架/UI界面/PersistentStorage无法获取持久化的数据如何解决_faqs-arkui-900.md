@@ -8,7 +8,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Ru6vkfnvQWG-_5zuFdFFkg/zh-cn_image_0000002628559668.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02D45098EF36EC6FDDF3B03A0DCDF28F45BC3D96DEE35A624AA7ABC1DA8549A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Ru6vkfnvQWG-_5zuFdFFkg/zh-cn_image_0000002628559668.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=69BEBA4D260D8F4BFAD35A899655CD03FFE0B4D559DF17993EFB026B6E459178 "点击放大")
 
 问题代码示例参考如下：
 
@@ -110,7 +110,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6yKwlXPVTPij5Tx6-mS5Zw/zh-cn_image_0000002658918975.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=314406DECDCE8678E450AB846AA04DFC31F6995480C424C5A987EB8048D48BB3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6yKwlXPVTPij5Tx6-mS5Zw/zh-cn_image_0000002658918975.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE5DED754338C4EEE1BE9E59913A7DBBEAD31DE2342ACC90591FD6B258CF9DB "点击放大")
 
 ## 背景知识
 

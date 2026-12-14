@@ -22,7 +22,7 @@
 
 游戏客户端通过游戏多媒体服务SDK，将语音信息输入到华为游戏多媒体服务器，服务器接收并处理，然后将语音数据输出给房间内的所有客户端。同时，游戏多媒体服务SDK还提供实时信令、语音消息功能，用于不同客户端之间的文本和语音消息会话。您只需要将游戏多媒体服务SDK集成到您的游戏中，并通过简单的功能开发，即可为您的游戏快速构建实时语音、语音消息、文本消息等能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OzH4rkiESOCSGTP3HNy7nA/zh-cn_image_0000002382054461.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7DBB4F0AE99C764EBD124329AE3631C492A1226E97C2E28B1E36753DC5D73B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OzH4rkiESOCSGTP3HNy7nA/zh-cn_image_0000002382054461.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B3801312D4B4FC9D8A23E3A0ED54F12D8D05DF1B066B78746DC08B872F2FF8)
 
 ## 实现流程
 

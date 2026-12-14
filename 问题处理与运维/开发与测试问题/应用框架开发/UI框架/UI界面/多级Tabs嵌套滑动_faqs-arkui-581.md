@@ -6,7 +6,7 @@ Tabs组件嵌套Tabs，在正常情况下，当子组件滑动到边缘时不会
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/da4g6zxdSoS15bN6fKrXJA/zh-cn_image_0000002628552384.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=2430CD46359CD2FE183B3CE69368EF0F8CC5EC4EC7D2E52DD0AA391B739F685A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/da4g6zxdSoS15bN6fKrXJA/zh-cn_image_0000002628552384.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B1E7AF1E16BBD5D43F764295592279415275F51B0BB07E448929765A343667F "点击放大")
 
 ## 背景知识
 

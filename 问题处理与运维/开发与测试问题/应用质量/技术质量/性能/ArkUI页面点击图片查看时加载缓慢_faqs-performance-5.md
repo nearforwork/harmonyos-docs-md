@@ -53,7 +53,7 @@
 
   具体如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Bv3Bxk2MTp20N4h3mhJ1Zg/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E94D87108E03E52880DDF449840168AF69F9D176FBF19D12249A5E8FF01228)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kI1STJ0bTgK_PJJTC9dt8g/zh-cn_image_0000002658914273.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=5497D64DB6B1163244DBD7EE0A517D9DA2623E1D6B27425D78374AC31B29DE19)
 
 ## 问题定位
 
@@ -70,20 +70,20 @@
    04-22 15:40:41.757  2443 32558 I C01560/wifi_manager_service/StaStateMachine: SignalPoll,bssid:48:b2:**:**:**:22,ssid:Hua******est,networkId:44,band:2,freq:5805,rssi:-56,noise:-88,chload:866, ...
    ```
 
-2. 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Dlg6uF6SShWUf_n2p1cVZA/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=308888E4209BF17A9F56524331B8442BEC6457F5093DC56E944800DBDD24B043 "点击放大")
+2. 如网络环境正常，使用DevEco Profiler ArkUI分析工具抓取点击图片到图片全屏显示完成的Trace信息，点击应用主线程泳道，在下方弹框中的Slice List页使用H:OnImageLoadSuccess来过滤图片加载完成的Trace信息，发现一共有7个Image组件加载图片资源完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/ZfkxH38RTtqp9IZTg6CMwg/zh-cn_image_0000002658794319.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A7B45B4F08BEA99B15CCB6F648E5EFE75F78EFC72EA3044112B7752FC9B469 "单击放大")
 
    由于无法确认何时图片全屏显示完成，使用Ark Inspector查看全屏显示完成后的Image组件，发现该组件Id为5505，在右侧Attributes中的输入框输入src确认图片数据源为网络图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/BUGbrM-0TCedVzmGkyrolg/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D397526167AFCF22D9F73474EFA3C8097435F46EF7FED5FB8ED796C55DA7BF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/IYpwQBjrRDavufvx_sL1jQ/zh-cn_image_0000002628554954.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E726F9A89EFDF8AFDFC4312D6D7B0DAE3C4D7D84F81C5C8A977CBB49D1FCF33 "单击放大")
 
    在Profiler上方搜索框中分别输入type=1和H:OnImageLoadSuccess[self:5505]找到点击图片、图片全屏显示完成的位置，如下图所示，两者时间间隔3.6s，页面切换过程400ms左右，可知点击图片后400ms切换到新页面，过了3.2s后图片才全屏显示完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8duD-pNnSaST_DVtG2XZhw/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=C100F1E8D126E3B247D1248CC77A6446962258A0FA03E2028E84F4DCC67BEA64 "点击放大")
-3. 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS_NET_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T4PD5ozgQXe1gTSKaUL-5A/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E0D064182BD1B3FB4A5B52586CC631A65F2042D096D538641946F8F010592E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/tJgEaj5zSHuEaZLRPP-vGA/zh-cn_image_0000002628395054.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=9020698B8D3E42B52976A991DEF9BD5B2FBCB20E7CC55755ED5D9E4533137240 "单击放大")
+3. 查看图片资源下载完成Trace点（H:DownloadImage）左侧的Runnable状态信息，可知应用主线程是由OS_NET_HttpWork线程唤醒，即该图片资源是应用通过http请求访问服务器下载的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/DumwXURJS2q4fDdueANkqw/zh-cn_image_0000002658914275.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4B3395C4890DEDC6666998C64624E2D49274B503306E708D977D5287EA48467 "单击放大")
 
    查看http请求Trace点信息，可知该图片下载耗时达到3.2s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zlP5YqQZSiSPn_FnWiPkGg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C579CBC825D6486FB1A44112FC2FDBFFBB5EF03C993292000098C6C54BEBE23 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/VRVzFzVtQ1uJREYGnQdVlg/zh-cn_image_0000002658794321.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9D109245F81DF0978658D57164F445743DDD102D1DD381726F026F8AF7E238 "单击放大")
 
    排查日志中NETSTACK、Download image关键日志，发现该图片大小为6.95M，图片资源较大导致查看图片时图片加载慢的问题。
 
@@ -102,5 +102,5 @@
 ## 修改建议
 
 * 使用[LoadingProgress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-loadingprogress)，增加加载动效过渡。
-* [通过预下载的方式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-image-white-lump-solution#section66762818562)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。
+* [通过预下载的方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-image-white-lump-solution#优化后通过预下载的方式)可以将网络图片通过应用沙箱的方式进行提前缓存，将图片下载解码提前到组件创建之前执行，当Image组件加载时从应用沙箱中获取缓存数据。非首次请求时会判断应用沙箱里是否存在资源，如存在直接从缓存里获取，不再重复下载，减少Image加载大的网络图片时图片放大查看加载慢的问题，提升用户体验。
 

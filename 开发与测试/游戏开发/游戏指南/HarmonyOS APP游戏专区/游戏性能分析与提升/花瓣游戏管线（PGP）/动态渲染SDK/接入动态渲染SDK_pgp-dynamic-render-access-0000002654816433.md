@@ -13,15 +13,15 @@
 
 将完整**dynamicrender** 文件夹复制到如下任一位置**（游戏引擎或游戏工程）**：
 
-* 游戏引擎：Engine/Plugins/dynamicrender-ue4-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/viRKL8hmRpKcSS_vz6xe2w/zh-cn_image_0000002722861925.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=AABD8413B54D36A859A37B3605D3FB616073C09387A07DD380886D886A5234E3)
+* 游戏引擎：Engine/Plugins/dynamicrender-ue4-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/viRKL8hmRpKcSS_vz6xe2w/zh-cn_image_0000002722861925.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EC146F7B3CF8BCFF323EC1813B56160C84CE90F53E23A05F7C3D572B58F0EA1)
 
-* 游戏工程：YourProject/Plugins/dynamicrender-ue4-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/j8Yfq4m_S3iSEu_SptaSMg/zh-cn_image_0000002722981867.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=5351C448AE2F72F15334B65684BB310C8029B7BE9240E30EF2FBF5EA8EEB0DC4)
+* 游戏工程：YourProject/Plugins/dynamicrender-ue4-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/j8Yfq4m_S3iSEu_SptaSMg/zh-cn_image_0000002722981867.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0584E8E4241FE25EA73EFFFFCBC1FA6A8E589E726855700EC35CDD6E60C62F20)
 
 ### 第二步：启用插件
 
 * 方式一 打开Editor，选择"Plugins > DynamicRender"，勾选Dynamic Render，启用插件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/uwgWBZFcTxiDuwBY59lhAA/zh-cn_image_0000002721282567.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CE2B1EB3BE4209D3603D7541BC2FE7BF8FCA7CE8E5B78505D6500962E94D772)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/uwgWBZFcTxiDuwBY59lhAA/zh-cn_image_0000002721282567.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=25729C39B52607C4FBBA24D74ABAD1634A6C0B0BD44B2EA024E8A5D34EF540FF)
 * 方式二
 
   在项目根目录的**.uproject** 文件中添加插件依赖，启用插件。示例如下：
@@ -39,7 +39,7 @@
 
 DynamicRender插件的配置文件路径在YourProject/config/DefaultDynamicRender.ini路径下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IYDB39ioTbmSonXBBE6bxQ/zh-cn_image_0000002691603812.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=69CA11848F4C3C85CA75FF90DFF2576BCD1A98BA59038EDE82D7A1016450693B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IYDB39ioTbmSonXBBE6bxQ/zh-cn_image_0000002691603812.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BDCD22ED745DB407728CBBFCBD7FEDEA09506C9D88C6863D43D92DA32C3FFE)
 
 |配置项|默认值|CVar|ini|说明|
 |:--------------------------|:----|:-----------------------------------------|:---------------------------|:----------------------------------------|
@@ -62,16 +62,16 @@ DynamicRender插件的配置文件路径在YourProject/config/DefaultDynamicRend
 
 将完整**dynamicrender** 文件夹复制到如下任一位置**（游戏引擎或游戏工程）** **：**
 
-* 游戏引擎：Engine/Plugins/dynamicrender-ue5-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/OP-lhPcURDaUdET078ZGYg/zh-cn_image_0000002693747046.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=928F70D19C3849DA01BA47DFE9D7FF3F98C405E1945335CC4C7229CE191E602E)
+* 游戏引擎：Engine/Plugins/dynamicrender-ue5-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/OP-lhPcURDaUdET078ZGYg/zh-cn_image_0000002693747046.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE361669BC64106A7EB5D4113DB723E3CDBD3838078E0A04907A9BBD2949D5FD)
 
 
-* 游戏工程：YourProject/Plugins/dynamicrender-ue5-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/K8bnksdFTSOZxUfcQK8FuA/zh-cn_image_0000002723386519.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7EF91CD66B7EFABC583D4DD6773C9FA1425950227048B5106E8849F8D36750E)
+* 游戏工程：YourProject/Plugins/dynamicrender-ue5-16.3.1.300 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/K8bnksdFTSOZxUfcQK8FuA/zh-cn_image_0000002723386519.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE30B2024EC44A4ABFFB16D3795F1EFB99745D8784CDF8A371788F1BEBC43B77)
 
 ### 第二步：启用插件
 
 * 方式一 打开Editor，选择"Plugins > DynamicRender"，勾选Dynamic Render，启用插件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XqbeuKiRSW2-GazIRIUFtA/zh-cn_image_0000002693587162.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB57AD971DCA45F57AB1C9C5308F4B18F6924436EEFB5357BD46D9DE28CE58B1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XqbeuKiRSW2-GazIRIUFtA/zh-cn_image_0000002693587162.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9CC081173EBED86B69763B112E635C077275A6606C253760FD675FBCEB756D5)
 * 方式二
 
   在项目根目录的**.uproject** 文件中添加插件依赖，启用插件。示例如下：
@@ -89,7 +89,7 @@ DynamicRender插件的配置文件路径在YourProject/config/DefaultDynamicRend
 
 DynamicRender插件的配置文件路径在YourProject/config/DefaultDynamicRender.ini路径下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3ehX9NotRDeKGDGMLpZcJg/zh-cn_image_0000002723266595.png?HW-CC-KV=V1&HW-CC-Date=20261211T004033Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93B10EEEC7DBC3F8250F94A966A27E1E2BFFEA9578D8168FA337B44AB582A65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3ehX9NotRDeKGDGMLpZcJg/zh-cn_image_0000002723266595.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=938E41296FCFD742FD7AD4CEBF89700B448E97F4FCC2C2DDBACC6D8BDFCED08F)
 
 |配置项|默认值|CVar|ini|说明|
 |:--------------------------|:----|:-----------------------------------------|:---------------------------|:----------------------------------------|

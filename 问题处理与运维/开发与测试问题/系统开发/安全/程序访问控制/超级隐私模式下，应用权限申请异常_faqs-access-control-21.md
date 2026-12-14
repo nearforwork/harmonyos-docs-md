@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-* 开启超级隐私模式后，应用将无法获取手机的麦克风、摄像头、位置数据。此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式来提醒用户并辅助开启对应的全局开关。详情可见[功能被禁用处理方式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section109832047175018)。
+* 开启超级隐私模式后，应用将无法获取手机的麦克风、摄像头、位置数据。此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式来提醒用户并辅助开启对应的全局开关。详情可见[功能被禁用处理方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#功能被禁用处理方式)。
 * 以下为判断各全局开关是否打开的方法：
   * 位置：[isLocationEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager#geolocationmanagerislocationenabled)判断位置服务是否已经使能，返回true表示位置信息开关已开启，false表示位置信息开关已关闭。
   * 相机：[isCameraMuted](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameramanager#iscameramuted)查询相机当前的禁用状态（禁用/未禁用），返回true表示相机被禁用，false表示相机未被禁用。
@@ -16,11 +16,11 @@
 ## 问题定位
 
 1. 点击相应需要申请权限的功能后，未拉起权限弹窗，而是未响应或提示未开启/无权限/失败等内容。
-2. 检查设备的状态栏，有盾牌外形锁孔图标，代表开启了超级隐私模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/EnuIPiDoRcqKCsTn0rJXRw/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=27444C2FF80AFC743DA166965124A2C2E1E0C1E783EE7872EC4C1577CCC9586F "点击放大")
+2. 检查设备的状态栏，有盾牌外形锁孔图标，代表开启了超级隐私模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tvC8C1inT4iyO1TTOeROFA/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2DC47E71BA4FC4A90F94A9680410BF2A157867E706CF8D356774FD496891F6F "单击放大")
 
 3. 查看权限申请时的代码，检查是否存在校验全局开关的方法，以及是否调用了[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)方法提醒用户打开。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/aWAuk2t2S0yJp6vWmKVJ-g/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261204T072907Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9692D47632BE6BA0B96C57B4466B07FE369C81AD2C7A9B460065CCF17AA7C54 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iwvyaftWS_GPYE8s9oqgCQ/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=43DEB9B2083BE9AA290E2A79AA29B474E9D847A7E078B329CF495876E3EEA5CB "单击放大")
 
 ## 分析结论
 
@@ -30,7 +30,7 @@
 
 添加校验全局开关是否开启的逻辑，调用[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)方法提醒用户重新开启。
 
-具体开发可以参考如下代码，更详细代码参考[功能被禁用处理方式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section109832047175018)文档的示例代码。
+具体开发可以参考如下代码，更详细代码参考[功能被禁用处理方式](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#功能被禁用处理方式)文档的示例代码。
 
 ```screen
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';

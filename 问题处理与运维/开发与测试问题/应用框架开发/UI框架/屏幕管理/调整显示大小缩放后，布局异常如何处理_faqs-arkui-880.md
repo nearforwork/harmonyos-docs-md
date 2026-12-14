@@ -4,7 +4,7 @@
 
 在设置>显示和亮度>字体大小和界面缩放中调整显示大小缩放后，出现组件遮挡、截断、错乱等布局异常问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H9-CO04QR0idfascpJu_RA/zh-cn_image_0000002658918849.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76C02510ED02E2A47BAEE60147E7194714ADF26459FF6803E879CA0B4A41EE6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H9-CO04QR0idfascpJu_RA/zh-cn_image_0000002658918849.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7843737ABD6C36582E204171CC77B310139D7BDF3EFCA38E02B61D028E1F4FDC "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing的UIViewer工具查看布局异常时的UI结构。在显示大小缩放修改后，页面组件尺寸发生变化，页面布局出现异常。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qEfSNOAOS6umcYICMt3UCg/zh-cn_image_0000002628399634.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA081EB2C2A97999F57487E280D5D06FC42DFFBF789D2D5951EEFA9F930D43C1 "点击放大")
+1. 使用DevEco Testing的UIViewer工具查看布局异常时的UI结构。在显示大小缩放修改后，页面组件尺寸发生变化，页面布局出现异常。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qEfSNOAOS6umcYICMt3UCg/zh-cn_image_0000002628399634.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A268B228E70A2922C582345473CE98060DA23A601A3518E41931C1BEFBCD02 "点击放大")
 
 2. 排查是否采用响应式布局或自适应布局。排查代码中是否在[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onwindowsizechange7)事件中更新断点。排查代码中是否使用flexGrow、justifyContent、layoutWeight等和自适应布局相关的属性。
 3. 排查代码中是否使用densityUpdate、onSizeChange等监听事件，修改组件的大小和位置（如组件width、height、position等属性）。
@@ -65,7 +65,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oF-zlFqtSbm6WD8h0uiz7g/zh-cn_image_0000002658798899.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECFF1C34F5C8CD71D09131F7A36C716253701886336ACE37C1D45DA5E461D27 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oF-zlFqtSbm6WD8h0uiz7g/zh-cn_image_0000002658798899.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84843F3543313381D79A233478E1882B7E19A3C804F98F3CAAD193F3289DD34 "点击放大")
 * 在densityUpdate或onSizeChange监听事件中，调整组件大小和位置。
 
   ```ts
@@ -150,7 +150,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/JTSAW8KATlW7kC1owqaAYw/zh-cn_image_0000002628559540.png?HW-CC-KV=V1&HW-CC-Date=20261204T072908Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD94AB6753D2549D67B8D54FE8041C6296E28325FAC3774D0F3DB9B00AD00F4A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/JTSAW8KATlW7kC1owqaAYw/zh-cn_image_0000002628559540.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=609D5A85B27A9B2297B87C1E73E8AABD0ADA10D18A94CE4EE21731CDFE06FE3F "点击放大")
 
 ## 常见FAQ
 

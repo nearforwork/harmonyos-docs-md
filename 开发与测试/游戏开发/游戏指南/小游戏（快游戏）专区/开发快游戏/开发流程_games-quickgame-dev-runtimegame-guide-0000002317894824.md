@@ -1,6 +1,6 @@
 # 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/U0z1TgM8TJ2tbopg0_dEFw/zh-cn_image_0000002784994817.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96D9B707D91975152FE9D8CF4B6FF7B49D71ED4B27B7D89A252324D9AE5D29C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/U0z1TgM8TJ2tbopg0_dEFw/zh-cn_image_0000002784994817.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B57EC8C6F51F3F02E7F31BD6B12DC93597A11BE43C6005542F27BFD6B5BDAF)
 
 ## 准备
 

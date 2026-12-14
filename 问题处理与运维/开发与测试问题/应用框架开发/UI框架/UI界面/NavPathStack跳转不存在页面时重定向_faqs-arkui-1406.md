@@ -6,7 +6,7 @@ NavPathStack跳转不存在的页面如何能拦截，然后重定向到一个"�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/PdaqSjkjS921tGxGFWci0Q/zh-cn_image_0000002628603240.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=4885F47099419EC646064E4B595B9B87BD24C0708A15DBE0F06407ED9BB01FE0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/PdaqSjkjS921tGxGFWci0Q/zh-cn_image_0000002628603240.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADF2841EBAAED5D120C3504D2B2022CEC7EFA893FD5059A361279853C98F362 "点击放大")
 
 ## 背景知识
 

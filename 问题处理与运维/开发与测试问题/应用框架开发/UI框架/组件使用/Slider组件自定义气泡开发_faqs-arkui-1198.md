@@ -170,7 +170,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oyOl5sT6R0aSpYzLR9IeUw/zh-cn_image_0000002658952787.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8C08921623693B8BE168C5CEFA4798EF0BA7900B0D49A27BC4CFC771A34D6F5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oyOl5sT6R0aSpYzLR9IeUw/zh-cn_image_0000002658952787.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=78EEE23F8F4BCA64BED05FABEB11F6FBDFD35D47E1627478DA9FF6EA0626EAEC "点击放大")
 * **场景二** ：滑块移动时的动态UI展示。
 
   此场景在场景一的基础上，增强了内容刷新的功能：
@@ -285,7 +285,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/YFK_eV6xTtiXvsY3bk66-Q/zh-cn_image_0000002658832825.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC00A981BCB482C7BFA64DFB75F41C12E8A8E94E326BB611FA57C359FD41DEB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/YFK_eV6xTtiXvsY3bk66-Q/zh-cn_image_0000002658832825.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F402393DF6996CF96D37CBE17DB29F16728BDA6557A59C34C795CDEDE51C71C9 "点击放大")
 * **场景三** ：气泡内容长文本展示。
 
   此场景在场景二的基础上，聚焦长文本样式的增强：
@@ -402,5 +402,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/liJ11SS6RGaeVq5R9NUGfw/zh-cn_image_0000002628593584.png?HW-CC-KV=V1&HW-CC-Date=20261204T072916Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44CDE761797BE70DC941223DCCE2F3CE686E516C74261978D1475DBC3AC0F5B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/liJ11SS6RGaeVq5R9NUGfw/zh-cn_image_0000002628593584.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6D8F51DC30E46BFEB6EFDF157C18A7D7A1CB644ED7032F572DF3F360245B9B "点击放大")
 

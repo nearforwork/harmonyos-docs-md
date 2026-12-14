@@ -35,7 +35,7 @@ adb server version(xxx) doesn't match this client（xxx）
 
    如下图显示表示配置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_1iTDKz5Qt2ZhkPzzVfCIw/zh-cn_image_0000002425295034.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5C6742552369A2AA084ECFA250E7586111EC45FD42906522D7AE328E51D0B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_1iTDKz5Qt2ZhkPzzVfCIw/zh-cn_image_0000002425295034.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=60919345B323D57E70741008108FAD1F64FAFA5667356AE3D94BA309DA8B6D6E)
 4. 重启快游戏开发者工具，尝试运行/调试等功能。
 
 ## 安装后打开时提示来自身份不明的开发者
@@ -44,7 +44,7 @@ adb server version(xxx) doesn't match this client（xxx）
 
 安装成功并打开Mac版本的快游戏开发者工具后，弹出来自不明开发者的提示窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/-StQbDJET0ObTayGoeVUsQ/zh-cn_image_0000002458813733.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=101B050FC9DC26AF61EFBE9D659103AE8DAD6D547F644A2223C77F1838A555A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/-StQbDJET0ObTayGoeVUsQ/zh-cn_image_0000002458813733.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC5C4880F49151D3BA6BF5D1D721EF91FA4BB39E779AED364FD380346AED536)
 
 **解决方案**
 
@@ -53,8 +53,8 @@ adb server version(xxx) doesn't match this client（xxx）
 1. 选择"访达 > 应用程序"，找到**Huawei QuickGameAssistant。**
 2. 右键点击**Huawei QuickGameAssistant** 图标，在下拉菜单中点击"打开"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FFkAsno6SZuKoYaUIeuupg/zh-cn_image_0000002458773877.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F89B9AAAE7882D76666774BEAACEE8BE295D60C3BE7A61024B113FD3906316)
-3. 在弹出的提示窗口中点击"打开"，即可成功打开Mac版本的快游戏开发者工具。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/F-JH_mwjQgiKIqK4rGU6Fg/zh-cn_image_0000002425135170.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E08756DF8DFB8509F34E1217B82EF42CB89310E499A1F8CF63CA73E30739988)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FFkAsno6SZuKoYaUIeuupg/zh-cn_image_0000002458773877.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D96C8F3B053B1C5CEBA305FCC2C07D42E47489E4BD1AFB4A7779A1D196BA813)
+3. 在弹出的提示窗口中点击"打开"，即可成功打开Mac版本的快游戏开发者工具。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/F-JH_mwjQgiKIqK4rGU6Fg/zh-cn_image_0000002425135170.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4245B34C6A74C3E3C75153EF944FAE8E53181EF7246B6E7E1D949393340B31C5)
 
 ## 如何解决运行/调试过程中出现白屏或黑屏现象
 
@@ -107,7 +107,7 @@ adb server version(xxx) doesn't match this client（xxx）
 
 在执行hdc app install安装命令行时，若出现adb: error: failed to get feature set：no devices/emulators found错误：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/dAOBZSSXTgSup4SEQSsa6Q/zh-cn_image_0000002757795990.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6285C6025CC01FB9237FDFEE69293EA43B09556DDAFF465BA7CB87EBA651E99B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/dAOBZSSXTgSup4SEQSsa6Q/zh-cn_image_0000002757795990.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE7EF8A33FF294EDB28436DDDE1E0A004BF118B50E7232F0B9B1C49C9B1FF35)
 
 **问题定位**
 
@@ -117,13 +117,13 @@ adb server version(xxx) doesn't match this client（xxx）
 
 * **方案一** ：在Windows命令行窗口输入**adb kill-server** 后，再执行hdc app install安装命令。该方案可以快速解决问题，但下次安装时可能还会报错。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kIugZhIsTCakkfrYrUZFrw/zh-cn_image_0000002787354767.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E8A80335459CF16FE3C3133DCD3EE76EC095D346FFAC36C6B01E9EA9EC28DDA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kIugZhIsTCakkfrYrUZFrw/zh-cn_image_0000002787354767.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AAA7950B5077B770D8AB3D196250F1866F7292F61B26CF46C2CB3A6F33AC51)
   > 说明
   >
   > 您可以执行**adb start-server**重新拉起adb服务进程。
 * **方案二** ：将系统环境变量中的adb和hdc的端口号设置为相同的端口号即可长期解决问题。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/hhN07rznQ2GUHwE4U693sQ/zh-cn_image_0000002787234969.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA3DC17DC37BBC882619562AC95DCB5652BBA5D0210DB208DA1E83FA57EE9E2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/hhN07rznQ2GUHwE4U693sQ/zh-cn_image_0000002787234969.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=194979B27DF5989A72ACBD559127ACA1A8E7AF3AC9D5E72F6F5FA348135EFBCF)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/N1tO9mSSTiO0xatl9At9KQ/zh-cn_image_0000002757636106.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C85F61767BB72539AB4A1DE7DB13F85A04416B1E2D94A5F0943F9B00590F4E9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/N1tO9mSSTiO0xatl9At9KQ/zh-cn_image_0000002757636106.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5CD1942E2584E628991929EDC4B824DE5B78956E7E5598E3C927136A4E627D)
 

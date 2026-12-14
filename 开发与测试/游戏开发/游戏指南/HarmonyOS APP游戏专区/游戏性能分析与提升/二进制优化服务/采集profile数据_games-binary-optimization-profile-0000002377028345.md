@@ -32,8 +32,8 @@ del *.fdata.*
 
    执行命令后，触发采集，会在工具所在目录生成以场景名为后缀的profile文件，不过此时文件大小是0：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/f5CGAYMHQxi5LPUt2K9c0A/zh-cn_image_0000002374819178.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FD87A486F574CD7AF14BAB60B6A8418A6534E40CCBC7183171C71CEA8D8F6F)
-4. 待完成采集后，执行与触发开始采集时同样的命令，触发结束采集，并生成此次采集到的profile文件： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qDZ2ol5oSh6JJWFgHaMPbw/zh-cn_image_0000002408498681.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8848ADD912E998E7BCC155F832DFDBF22840E48579D246CC5144C60398CA009D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/f5CGAYMHQxi5LPUt2K9c0A/zh-cn_image_0000002374819178.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A5ECF7B52E299DD191AE3A79D8F087F6029EEAD43C12E0632B9A8A58175D1FC)
+4. 待完成采集后，执行与触发开始采集时同样的命令，触发结束采集，并生成此次采集到的profile文件： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qDZ2ol5oSh6JJWFgHaMPbw/zh-cn_image_0000002408498681.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2C70D3620419DA7064BC864AB249E96B24C851EFBD5ECC1CBA91D05179D7B3)
 
    > 说明
    >
@@ -50,5 +50,5 @@ del *.fdata.*
 tar -a -c -f profile.tar *.fdata.*
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ypT-vcxQQPWGOt7PNRobVw/zh-cn_image_0000002408418569.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA0320F813F6857D6D72DAB27386CF0C79FDE00DF585FC8A067758EC5AD73F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ypT-vcxQQPWGOt7PNRobVw/zh-cn_image_0000002408418569.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEC69C893FCDA19E0CB2E59D15DFC3A1EDCFD0A2FB25A671A841DF65814D56C)
 

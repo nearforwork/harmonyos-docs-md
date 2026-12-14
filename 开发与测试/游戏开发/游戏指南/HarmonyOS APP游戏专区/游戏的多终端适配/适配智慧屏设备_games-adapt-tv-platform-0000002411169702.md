@@ -3,7 +3,7 @@
 新一代华为智慧屏TV实现了与手机/平板共平台、共系统能力，成为了一款超大尺寸的手机/平板，进一步增强了智慧屏"巨幕手机"生态差异化的竞争力。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uO6BjSXWRL-wLsmQfTo2ww/zh-cn_image_0000002431288152.png?HW-CC-KV=V1&HW-CC-Date=20261211T004032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5F7E7AA5D0632448EB1288A05E5974FFCAFEB19AE049633A231780B79916A7 "点击放大")|  |
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uO6BjSXWRL-wLsmQfTo2ww/zh-cn_image_0000002431288152.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97E73A7297F315086794E56B287ECD65DE6CD10B2E6AC2249EA62724CC52D12 "点击放大")|  |
 
 ## 追加设备类型
 

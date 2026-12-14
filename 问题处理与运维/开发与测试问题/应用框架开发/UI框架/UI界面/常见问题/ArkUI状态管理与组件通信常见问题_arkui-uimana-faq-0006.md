@@ -687,7 +687,7 @@
 
    方案一和方案二实现效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qmvjSoKETyu6OLdHq2frHw/zh-cn_image_0000002795290405.gif?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EC039E69220EE346F7FB2AB20372FFE1F2466C2F6A5C1AED1A2728B6874093 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qmvjSoKETyu6OLdHq2frHw/zh-cn_image_0000002795290405.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CFB69CAA2C3046801B103D532A825C0898E64DBA59EEC28666938AB246408B "点击放大")
 
 **Q：除了状态管理是否还有其它实现页面间数据共享的方式？**
 
@@ -769,7 +769,7 @@ struct ChildComponent {
 
 实现效果如下：点击父组件中的Button时，触发了子组件的弹窗效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0M-gPBKMRayc0bMj3e_vNQ/zh-cn_image_0000002795289405.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79121E48455CAAC79559609C8032A2547F45DCB21A3FA65C9A341DBECF3A452 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0M-gPBKMRayc0bMj3e_vNQ/zh-cn_image_0000002795289405.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FAB1E77E6A7A429E89C7F3A7BA09E0FBF729E9053E7DF45B724FF9280F74E7E "点击放大")
 
 方案二：父组件通知子组件调用子组件函数。
 
@@ -1289,5 +1289,5 @@ struct SecondPage {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/w1khMdSRTzmRwgDqtvMNqA/zh-cn_image_0000002766052340.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=851EC2D830CE341578DE016D7D58050F5F495E81F93E80546843883F9D534307 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/w1khMdSRTzmRwgDqtvMNqA/zh-cn_image_0000002766052340.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC90F8235E5888F9F893532001FA1C1E9BEA8A91894BEF4E2AB823A51942F801 "点击放大")
 

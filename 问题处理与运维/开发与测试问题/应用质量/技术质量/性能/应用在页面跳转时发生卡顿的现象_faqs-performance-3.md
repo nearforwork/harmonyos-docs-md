@@ -8,7 +8,7 @@
 
 * 屏幕刷新率：显示设备每秒钟更新屏幕内容的次数，其决定了Vsync信号周期，120Hz对应8.33ms，90Hz对应11.11ms，60Hz对应16.67ms。
 * Vsync信号：垂直同步信号，设备的屏幕通过固定频率发送Vsync信号来控制每一帧绘制操作的时机。
-* 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#section1625893416218)。
+* 在HarmonyOS中，图形系统采用统一渲染模式，遵循典型流水线模式。在渲染流程中，应用侧首先响应消费者的屏幕点击等输入事件，处理完成后提交给Render Service。Render Service协调GPU等资源处理，最终将图像送到屏幕上显示，整个流程应用侧和Render Service侧都可能出现卡顿，导致最终用户观察到丢帧，具体可看[渲染流程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#渲染流程)。
 
 
 * DevEco Profiler：集成在DevEco Studio中的性能调优工具，提供场景化的性能调优功能体验，目前版本提供六大特性解决快速定界、效率提升、内存分析、内核分析和卡顿分析相关问题，帮助应用开发者定位到问题代码，更多详细内容可看[使用Profiler进行性能调优](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-introduction)。
@@ -34,20 +34,20 @@
 
 以某应用页面切换卡顿为例，相关定位过程如下：
 
-1. 使用DevEco Profiler Frame模板抓取应用页面切换的Trace信息，根据Trace关键字H:ABILITY_OR_PAGE_SWITCH确定页面切换的过程，查看该过程应用主线程Trace信息，发现主线程在该过程并没有多次触发绘制送显，因此推测不是应用主线程卡顿导致的页面切换卡顿，而是Render Service卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/60oGQxTkQKiQo2kJk41nrQ/zh-cn_image_0000002628554944.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33BFF7F6B1696D97CBBA025C75DFAEF399F6D78B3439ABAA0DE20D6A5D23517 "点击放大")
+1. 使用DevEco Profiler Frame模板抓取应用页面切换的Trace信息，根据Trace关键字H:ABILITY_OR_PAGE_SWITCH确定页面切换的过程，查看该过程应用主线程Trace信息，发现主线程在该过程并没有多次触发绘制送显，因此推测不是应用主线程卡顿导致的页面切换卡顿，而是Render Service卡顿。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rfnIb9rWS1Gsn_8r25A3pA/zh-cn_image_0000002628554944.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=33C7BCA184474DBC962799D03884BC8957C5733433EEA062E6680DD0A59BF761 "单击放大")
 
-2. 查看render_service线程，发现渲染服务线程在接收Vsync信号处理时，长时间处于PostAndWait阶段（175ms左右），在等待RsUniRenderThread子线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/uYUnYy1GT2244muC00lKug/zh-cn_image_0000002628395044.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDA0265ECE1EEE1EF3B953FF373FA7152B9EFF0B3BB58FBB7FA84A74C1144EC "点击放大")
+2. 查看render_service线程，发现渲染服务线程在接收Vsync信号处理时，长时间处于PostAndWait阶段（175ms左右），在等待RsUniRenderThread子线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1l9pPPQtQ4ecrxEvbAQOUw/zh-cn_image_0000002628395044.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1BDF15888AF41A27F4CE671FEFB14C9698EF3E8A5E4C1CF60438AAEF49B9E35 "单击放大")
 
    而RsUniRenderThread子线程在执行绘制时，应用窗口的绘制时长时间处于Running状态，时长达到了179ms，同时有创建8191x7176大小的纹理，推测是页面负载过高，并且与图片有关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/6o6r0fxjQkCjuC0r2eeAvA/zh-cn_image_0000002658914263.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8DFA2503BB8B2E2A07A3EBF1F64A821868E3B90E8422C99BCF644DEAB5D07F4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YlC1C1AjTMSL4hVMyJ3HMQ/zh-cn_image_0000002658914263.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F334BE8905BFF6AA76A70944663026B17645D5B3819C9B608FE95AB30395169 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Jq99Oyk9TLalLllgrrDaPQ/zh-cn_image_0000002658794311.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=F94A7B55E46FCB1BB068FFA6DEF710EBD74504A31CBFDD6A5C3CA74F373CB5E6 "点击放大")
-3. 使用ArkUI Inspector抓取页面的布局，发现页面层级不深、布局不复杂，Image组件的图片为http图片资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7iGRs0B6Tm2hJahhLtF3Ig/zh-cn_image_0000002628554946.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=608E5DA05420F50A9EE868C4FCB165BA387E0641C554E27D281933D884393F89 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ii0FfEW9SViboTNo0w9hiA/zh-cn_image_0000002658794311.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C4D0A5C8EE440CDEEB64AF5EF01BEC7AF93846DFBD5C8B71C0E6FE62D91482 "单击放大")
+3. 使用ArkUI Inspector抓取页面的布局，发现页面层级不深、布局不复杂，Image组件的图片为http图片资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/B5otLW3mSxqK9yptGMX50w/zh-cn_image_0000002628554946.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=07FF3D4C80537569D114050C2E10891661244CCF7331EA24EBC2DB66139553D2 "单击放大")
 
    将图片下载后查看得知该图片的分辨率达到了10800*7176，图片分辨率较大，超出了Image组件DMA策略生效的图片大小范围，在绘制时会出现纹理上传，导致渲染服务绘制耗时，出现卡顿。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/xumpYs0EREGnAuoy5VPsOA/zh-cn_image_0000002628395046.png?HW-CC-KV=V1&HW-CC-Date=20261125T081906Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6798F4BB1364838D2436AE709C0C2F8DFB6DED69D6A4ABDE4E247C2B700896 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/3rRYOGUPSJajOy3JWRuC9g/zh-cn_image_0000002628395046.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF9AB13F292C2BE18273E617FC0A1B6735F6C347DC22BE3928BDFCFF95E5746B "单击放大")
 
 ## 分析结论
 

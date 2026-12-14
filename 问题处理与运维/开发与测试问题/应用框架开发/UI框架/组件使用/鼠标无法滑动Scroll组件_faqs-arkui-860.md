@@ -113,7 +113,7 @@ struct MousePage {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Gha6tKSjRjSfDxPkkTBOag/zh-cn_image_0000002658798167.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D68E920A0512FACA6A702C06328D3D80C6BBD01C954111F3109C071CC633C0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Gha6tKSjRjSfDxPkkTBOag/zh-cn_image_0000002658798167.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC5C6DFA9D5879AEA9368ABB8195FF02867CC185313146820140DC62E3B7E59 "点击放大")
 
 ## 常见FAQ
 

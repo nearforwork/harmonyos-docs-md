@@ -6,7 +6,7 @@ RichEditor点击输入框后会自动获取焦点，然后弹出软键盘；那�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NiI0SMf0QxSZc6PmWB7mfA/zh-cn_image_0000002658787901.png?HW-CC-KV=V1&HW-CC-Date=20261204T072912Z&HW-CC-Expire=31536000000&HW-CC-Sign=51276EB8619D17787C44839DA432FEF1D9B0DF5EAC44E7D479A6C9C12F1DD86F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/NiI0SMf0QxSZc6PmWB7mfA/zh-cn_image_0000002658787901.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E48B4231C4F9C82353AF25839248EE70A54317FA4EE2A3F7BE9946E2999C2E4 "点击放大")
 
 ## 背景知识
 

@@ -294,7 +294,7 @@ struct Index {
 * 使用Calendar Kit时，需要在module.json5中声明申请读写日历日程所需的权限：ohos.permission.READ_CALENDAR和ohos.permission.WRITE_CALENDAR。具体指导可见[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 
-* 应用权限申请可以参考[应用权限申请开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section1816918297167)。
+* 应用权限申请可以参考[应用权限申请开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application)。
 
 场景二：在获取Context的时候指定this来明确上下文信息，但是getContext(this)接口已经废弃，Context获取方式可参考场景一的示例代码。
 

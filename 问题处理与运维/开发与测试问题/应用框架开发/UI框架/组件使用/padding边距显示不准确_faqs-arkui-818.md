@@ -6,7 +6,7 @@ Row组件内包含Image和Text组件，当Text内容为多行时，Row组件设�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GjWdQbl-T5S6Cv_AFU00SQ/zh-cn_image_0000002628398432.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F33374095833F47E967D9851F80CC629DA173280EEFAA76A1FA72D2FE9DA7F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/GjWdQbl-T5S6Cv_AFU00SQ/zh-cn_image_0000002628398432.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=46103F729FDB501FD9AF4C7731A27FEC5FAD3697E8682F4892CB0264B881B6A7 "点击放大")
 
 ## 背景知识
 

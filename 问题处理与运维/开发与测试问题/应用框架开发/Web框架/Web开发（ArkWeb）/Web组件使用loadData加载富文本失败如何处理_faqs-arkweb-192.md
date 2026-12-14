@@ -4,7 +4,7 @@
 
 在Web组件中使用loadData方式加载富文本失败。问题效果如下图，开始是下方展示example网页，点击loadData按钮后无法展示富文本内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NYcbfCkPQY2kJrmshDt0JA/zh-cn_image_0000002628899176.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9871A881AF6EF508505D81E5C4E7F74451A76E5E1418773ABAE01B048FA974 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NYcbfCkPQY2kJrmshDt0JA/zh-cn_image_0000002628899176.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=43669A1B2F570C16012581489426B298E2153645963A39E6FBB8CA9539A784D1 "点击放大")
 
 问题代码如下：
 
@@ -165,5 +165,5 @@ struct WebComponent {
 
 整改后效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9qFXGlCWQqqO_l8-MXR8Aw/zh-cn_image_0000002659258403.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=510ADCFE340638CF96C92E14EE476F22CC22BE0A2C25A9236113BF5FEE16A6A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/9qFXGlCWQqqO_l8-MXR8Aw/zh-cn_image_0000002659258403.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3189C8C90D5FA535451EC6AAF9F4B9DE12DBF5EADF47450067FAE4B2948F36 "点击放大")
 

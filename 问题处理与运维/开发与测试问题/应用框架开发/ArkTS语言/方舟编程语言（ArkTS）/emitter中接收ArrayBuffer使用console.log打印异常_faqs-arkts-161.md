@@ -14,7 +14,7 @@ emitter中接收传过来的ArrayBuffer，使用console.log方式打印ArrayBuff
 
 使用debug调试发现，ArrayBuffer数据正常发送，且正常接收到，使用console.log(${JSON.stringify(arrayBuffer)})二进制流时，显示异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Zl6jdNnQSE6QFNCCw48qIg/zh-cn_image_0000002628899070.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FFC8F0FBC15F73CA65E5868C73773FDA7DEE22251EF5081CEB2C143C2AF2C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Zl6jdNnQSE6QFNCCw48qIg/zh-cn_image_0000002628899070.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE82F80745300BB69F225493054E44492EBF4BF3C439879C5CC2A991E0CB5B70 "点击放大")
 
 ## 分析结论
 

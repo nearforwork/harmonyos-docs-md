@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看滚动的组件，滚动组件为List，ListItem中是图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/lxUcBi-eSRuiCAqA9MHodQ/zh-cn_image_0000002628557790.png?HW-CC-KV=V1&HW-CC-Date=20261204T072914Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B5F55D5468891E57337FCD198C1B8837EF5DE90F00B5DAAE1749FF87457D2E9 "点击放大")
+1. 使用DevEco Testing查看滚动的组件，滚动组件为List，ListItem中是图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/lxUcBi-eSRuiCAqA9MHodQ/zh-cn_image_0000002628557790.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B5343FA237B462B0CF963907598ACDFC3871CC173BDD6482048C7DD30D3889 "点击放大")
 
 2. 检查List组件的滑动控制器Scroller，滑动位置是否设置有误，是否设置了滑动动画。
 

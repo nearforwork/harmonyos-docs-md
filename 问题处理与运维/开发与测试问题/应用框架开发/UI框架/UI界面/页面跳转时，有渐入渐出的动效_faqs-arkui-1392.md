@@ -4,7 +4,7 @@
 
 页面跳转时，有渐入渐出的动效，新旧页面内容出现重叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qzkk1kbHSJKRGxWQEsUh-g/zh-cn_image_0000002658961879.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=F678633EECBC15894CB9FCD26E2E723BEB5E9D4838A81F89A5F3D2AACC89B0F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qzkk1kbHSJKRGxWQEsUh-g/zh-cn_image_0000002658961879.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1AA82E35C4DF1A00CBE1428792080CC04AAA9E0F1950D717C16ACD0618EDAB "点击放大")
 
 ## 背景知识
 
@@ -13,9 +13,9 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看该页面的组件，跳转前后的页面分别通过不同的Web组件显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/jt3hVjTpQi-47ef4VM_kOQ/zh-cn_image_0000002628602668.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=315F18FCE6224F274B32DC28B4DF7A3954FA2F4CFFD37BC9E58536E0BC439C74 "点击放大")
+1. 使用DevEco Testing查看该页面的组件，跳转前后的页面分别通过不同的Web组件显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/jt3hVjTpQi-47ef4VM_kOQ/zh-cn_image_0000002628602668.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1FDE9FE73FE3D71B3E51452A614D4C94CA7C476EF3681D0BD6E5A92FD37277F "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SVnE_Ht0R3aY25SzyNBE9A/zh-cn_image_0000002658841939.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A68EF294E676CCE36531AB2A339DC64685291A740F4C98AA1F1486C5ADCA91 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SVnE_Ht0R3aY25SzyNBE9A/zh-cn_image_0000002658841939.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C1F3DFFB262505CEF5CC23813BB60B8DA4B9A2A3BDE1EE0C3FB3FA07A0D9D8 "点击放大")
 2. 查看跳转之后的Web组件的相关设置，发现应用transition属性设置了透明度渐变的过渡效果。
 
    ```ts
@@ -252,7 +252,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jdskj7hzS--H8thableYQA/zh-cn_image_0000002628762568.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=24A5F6E967C459F13B89F6DF1F7712212F3C65EBCFA1438D8BF84404CE1C671E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jdskj7hzS--H8thableYQA/zh-cn_image_0000002628762568.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E735398DC31BD3EC61A922D988CA50AA4E070BD7A30EA3B840538C44C81838 "点击放大")
 * 方案二：跳转后的Web组件不设置透明度渐变的过渡效果。
 
   ```ts
@@ -457,5 +457,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ref1Qh0rQQiL6No6U10s2w/zh-cn_image_0000002658961881.png?HW-CC-KV=V1&HW-CC-Date=20261204T072909Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA85BA73FD4662B286B3A8406C40569A53ECD2E0A93DC551752B3142A533AF54 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ref1Qh0rQQiL6No6U10s2w/zh-cn_image_0000002658961881.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F56C29484FB32482923E80D9028793A102847906169B4C8BA2E19F8E98031B5D "点击放大")
 

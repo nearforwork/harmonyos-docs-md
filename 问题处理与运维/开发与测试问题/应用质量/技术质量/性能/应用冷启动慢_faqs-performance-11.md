@@ -22,7 +22,7 @@
 
   具体如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/z3ySBwN0QBG80L9Anld5FQ/zh-cn_image_0000002658794363.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2B24768EB609B0F829F4D73F1E952AC31A45AD4A1A34A3094860723F3BC54F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hyyBYUIeS2iqixnjYaoAyw/zh-cn_image_0000002658794363.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=86FC06A3BFF716EB7252CC2D1B57D438A90259471CD7A589DD63AF1D93C0B470)
 * [Launch分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-launch-overview)是DevEco Profiler工具提供的冷启动场景性能分析能力，可以拆解应用冷启动过程，抓取不同阶段的耗时数据，帮助开发者快速分析启动过程的耗时瓶颈，识别出导致启动缓慢的原因。
 
   Launch分析将应用的冷启动过程拆解为以下几个阶段：
@@ -67,37 +67,37 @@
 
    在DevEco Profiler工具的分析结果中输入navDestinationName关键字找到进入引导页和进入主页时的Trace信息，分析该过程线程的运行状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5PuBibAGSl6yiVKu7WH5IQ/zh-cn_image_0000002628554998.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=6845178433F6F6537C19D4B4CAC725D2CF53BEADF9A1E656D3EEBB48E4DAF1C3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/i-4BGjbOSMynQx_earVW2Q/zh-cn_image_0000002628554998.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BE71B89CF1649B53B2A7F7813DE667201C86F44EEDA56D4566846EF2D37636 "单击放大")
 
    如该过程应用大部分时间处于休眠态（Sleeping），并且问题场景引导页停留时长相对固定（比如15s），则推测属于应用业务逻辑异常场景下设计相关问题（比如启动过程需要访问服务器获取数据，等待一段时间未有返回结果则停止等待，进入主页），需要排查应用业务逻辑。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/apFrbBJKT0y-1bw9MWwTyw/zh-cn_image_0000002628395098.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BCC0CF026E7B37A66D7BF562FFD55E7DBE1E8D884A9A172A8B3EC404B38011 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/sC2S8OfvRdezp93u9XsULQ/zh-cn_image_0000002628395098.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=30026F058D106268C488FBA6C2E42631B1DD0FFF6E91E34B100648386D7246F5 "单击放大")
 
-4. 如未搜到日志关键字，按以下图示步骤借助DevEco Profiler Launch分析抓取应用冷启动过程的耗时数据，查看Launch泳道中从Process Creating到First Frame - Render Phase过程耗时集中在哪一部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/L0oDJrAfQn64GPmbx2BZ3Q/zh-cn_image_0000002658914317.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C65036373560EDA23044E3A9EBEA758EB4451BE5AFC3A9B0D62E4E8B3F4985C "点击放大")
+4. 如未搜到日志关键字，按以下图示步骤借助DevEco Profiler Launch分析抓取应用冷启动过程的耗时数据，查看Launch泳道中从Process Creating到First Frame - Render Phase过程耗时集中在哪一部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/oQyBunGDRGCL71llSQ61AQ/zh-cn_image_0000002658914317.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=781B7029C5F9B13B40BA3DEF978CF434C845903A1F076615EF3E1B6EBB0F322A "单击放大")
 
-   * 如下图所示，如果耗时主要集中在应用进入前台阶段（UI Ability OnForeground），达到了1.2s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RQKXUjJeQiqrKwcaMTP47g/zh-cn_image_0000002658794365.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D895A8BCBE5341CDBC2FBF8AE6E23386097DE0E92BF96D384C70507A7C1E7E "点击放大")
+   * 如下图所示，如果耗时主要集中在应用进入前台阶段（UI Ability OnForeground），达到了1.2s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/5ulG2-DBQZCS8OcFZ6VE-A/zh-cn_image_0000002658794365.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E90D83396F278CD8D324D5BF073A17E4DF2B456B7E47C4E2754F6499A0D0F13 "单击放大")
 
      找到应用进程泳道，将应用进入前台阶段（UI Ability OnForeground）阶段框选起来查看该阶段应用线程的运行状态。如发现大多数时间都处于Running状态，可知应用在此处执行耗时操作。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ymesRJI1RYi-3EXRh-ZGlA/zh-cn_image_0000002628555000.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB863EF56BBE7218D274EC3D4C5DD910C29B4DA57D0B32E98DC5FECE911EF61 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GMs1OFdCSDCpAPAII9Ioig/zh-cn_image_0000002628555000.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=70C1F7217EA6BAD329DF53415EB67C068E2316BA39B7086D6096BE9E073AA529 "单击放大")
 
      然后找到ArkTS Callstack泳道并点击，可以看到应用在该阶段的调用栈，查看调用栈中的函数名以及耗时占比情况可得到该部分耗时是由于Manager管理类在初始化间接调用了SDK.so的初始化方法，SDK初始化时间较长导致。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Wz4CE6I-RhujJ5N2GDJ3BQ/zh-cn_image_0000002628395100.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=47488CE1F73EB9D66F9222E0F29BD2218489E0F339277FA1DD7B938187C415E6 "点击放大")
-   * 如果耗时主要集中在UIAbility启动阶段（UI Ability Launching），如下图所示该阶段达到1.3s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DHqN5ATLSpySuxa3gieiWw/zh-cn_image_0000002658914319.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=172C46C65595081136433DECD10BBFCDCA6B79386A9F21238C43CF483E6B49D3 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OilGFP_oTom9RtwsRGq1TA/zh-cn_image_0000002628395100.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D229E725BF59951E2AE018C94E58905CC9E2C2AF791D9819A0A1F734883DBC "单击放大")
+   * 如果耗时主要集中在UIAbility启动阶段（UI Ability Launching），如下图所示该阶段达到1.3s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/FmOFflfaQuqd20n72gkpuw/zh-cn_image_0000002658914319.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD9FD3CA1FC57A8EC658B5F5A1A7E94D9F5B67CA1ED48A90EB26D2E55B9536A "单击放大")
 
      找到应用主线程泳道，将UIAbility启动阶段框起来查看该阶段线程的运行状态和Trace信息，Trace信息从上到下显示表示上面Trace打点对应的函数直接或间接调用了下面Trace打点对应的函数，因此分析耗时原因主要分析下面的Trace打点。如发现大多数时间处于Running状态，耗时主要集中在H:SourceTextModule::Evaluate部分，则应用在启动过程时加载import的模块时耗时较多，导致应用启动慢。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/WzEDpJHxSuq1NEZMNDYXMg/zh-cn_image_0000002658794367.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2E54C46F6A75198C15F9C0BAAC0351C8AFF6B232CF105FFEB7E1AF0B1B4BF0A "点击放大")
-   * 如果整体耗时与用户体验上差距较大，如下图所示，Process Creating到First Frame - Render Phase总耗时385ms，但用户体验加载时长达到3秒，该情况下应用可能长时间停留在启动页，一段时间后才跳转到主页，或者页面组件创建加载耗时较多，显示较慢。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/B_s12lrMTi-h4DGx-G4oKw/zh-cn_image_0000002628555002.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32DC62FE8142E8E0A525722FB1698004367CC2A28A1E21812F6ED8C16AFFEAB "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/KKE8AUpGTq6V2u1vWSNUXQ/zh-cn_image_0000002658794367.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=998FDD1D00C58EA63DBF49CD80C06D93B8E446DBBD0431DDC6C344F2E8B67EF3 "单击放大")
+   * 如果整体耗时与用户体验上差距较大，如下图所示，Process Creating到First Frame - Render Phase总耗时385ms，但用户体验加载时长达到3秒，该情况下应用可能长时间停留在启动页，一段时间后才跳转到主页，或者页面组件创建加载耗时较多，显示较慢。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ukaH8cXrTCCOlBfO5YhVcg/zh-cn_image_0000002628555002.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B452633BE2C44E68C7FF5A86548D9BF99C07ABF4CF54CBB79A666DEC190577 "单击放大")
 
      **场景一：RN应用启动耗时**：可点击主线程泳道，在Slice List中过滤组件创建的Trace关键字，在下图中可看到有RNSurface组件创建，可知该应用属于RN应用。RN应用中RNOH_JS线程负责构造节点树并提交到应用主线程完成渲染，可排查RNOH_JS线程。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hn7XCc1KQEaoxqHXNllDXQ/zh-cn_image_0000002628395102.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=9666569D43DBCF4C45B2E217B90996430AA651AFB5B8260F49673E3687B9B3E6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/JYHOgIoEQeOIsbFkGaG_Bw/zh-cn_image_0000002628395102.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E07CE0849767D8D741AC4F86162BD8EBBD0068803FEAD121004BC61364AEF26 "单击放大")
 
      查看RNOH_JS线程Trace信息，可看到耗时主要集中在loadBundle部分（加载包含应用程序代码的JS文件，支持应用启动、更新等功能）。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/xTUYuH6CTk2BF6f3TKLEKw/zh-cn_image_0000002658914321.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=78AD11EC4153B266F668BBC032A4C9155A2589E917793A71EFDF9F59E3C6A83D "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/nByDAV9nS5KQSVYcvalOlw/zh-cn_image_0000002658914321.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2836E2B098652E086C32726FC975DAEC52CBA85052271869C0FCB2657659C0A1 "单击放大")
 
      **场景二：初始Web页面加载耗时**：根据下表中对应关键字找到Trace点，计算Web加载各阶段耗时。
 
@@ -109,11 +109,11 @@
      |页面加载完成到开始显示网页|H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers|12ms|
      |总耗时|  |776ms|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/dt9IsUfdR5aOgG1d1-uQqw/zh-cn_image_0000002658794369.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=62FF24F50D22A6C1B1DD636473EAF101D343E0D476D596A280EB4A12404BB9CC "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/CSeVVMLATDCsAiC3hxzuOQ/zh-cn_image_0000002658794369.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3EEFC4AF073435FD52373442109CDC0D6AD825C95C0A446BF2D974E2333874 "单击放大")
 
      使用DevTools工具抓取页面加载过程，在"性能"选项卡下选择"主要"，可以看到有时长246ms的长任务耗时警告，整体耗时主要是在执行脚本，时间为500ms。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/7n4OSF-fSXSTDMynBZ7RBw/zh-cn_image_0000002628555004.png?HW-CC-KV=V1&HW-CC-Date=20261125T081907Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB4AF6E27B8AF0490E2B1394A2D3806FCAC463399D39A23774815393490BF62 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0px23oe5Q2i_0H9GjVVVbA/zh-cn_image_0000002628555004.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE1E2A399EECA5E6E4D11C309B5D253304A244743EAB3C7CB2D81D7471D11A9 "单击放大")
 
 ## 分析结论
 
@@ -131,8 +131,8 @@
 
 * 参考[ASan使能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection#section17956115264213)和[配置HWASan](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-hwasan-detection#section10791454125320)将相关功能关闭。
 * 优化应用业务逻辑，修复业务逻辑异常问题或减少异常场景下超时等待的时间。
-* 将初始化操作改为异步执行，[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-time-optimization-of-the-main-thread#section32971936174416)避免阻塞主线程。这样用户界面可以先显示出来，而后台继续完成初始化工作。
-* 减少import的模块，按需加载或动态加载，参考[缩短Application和Ability初始化阶段耗时](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-cold-start-optimization#section584818173141)。
+* 将初始化操作改为异步执行，[使用多线程能力](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#使用多线程能力)避免阻塞主线程。这样用户界面可以先显示出来，而后台继续完成初始化工作。
+* 减少import的模块，按需加载或动态加载，参考[缩短Application和Ability初始化阶段耗时](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#缩短application和ability初始化阶段耗时)。
 * 整体耗时与用户体验上差距较大时：
   * 将JavaScript包编译成Hermes字节码二进制文件作为加载文件，参考字节码（HBC），或者在启动时增加加载动效提示。
   * 优化应用初始Web页面脚本执行逻辑，采用异步方法减少主线程耗时。

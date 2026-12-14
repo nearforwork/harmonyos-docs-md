@@ -13,15 +13,15 @@
 2. 在左上角切换要操作的应用。
 3. 在左侧导航栏选择"分发 > 应用测试/元服务测试 > 测试用户"，进入"测试用户"页面，选择"外部测试用户群组"，点击右上角"创建测试群组"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/bPViiaZAQOqEGXVLDMwJIA/zh-cn_image_0000002763184689.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0831C7EE89B0EF8DBEFD8FC1CC3B4095246AF15AF89F72B87B0544FB0E61ACF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/bPViiaZAQOqEGXVLDMwJIA/zh-cn_image_0000002763184689.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBCCE7989433F327DBF2F57D1370451699930ADE0336C6A57807A0BA8780321)
 
 4. 在弹出的"创建测试群组"窗口，填写"群组名称"，点击"创建"。 群组名称不超过50个字符。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-zeIbVw_Sf2o_dVxCMNRog/zh-cn_image_0000002748610453.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFBFCCF7EFAD5EC8D6E173C44D4556AA1DEF7C5C5581C2AA4C56F1DCC47C95EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-zeIbVw_Sf2o_dVxCMNRog/zh-cn_image_0000002748610453.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=473C60176BE88C4A8115DDC98B7E6572D88B04255286892C8325FB3E4ACFF088)
 
 5. 测试群组创建成功后，"外部测试用户群组"页面展示群组名称。接下来，您便可以点击"操作"列"管理"，进入测试群组管理页面，为测试群组添加测试用户了。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/i95670xaToOwt3A3LEFW7A/zh-cn_image_0000002763344617.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F4F288F8F677BAD1965D06DAB6ABE075065CFA1E2D705ED023A43FFB78425E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/i95670xaToOwt3A3LEFW7A/zh-cn_image_0000002763344617.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7BB4F7F56CA4F3705A01376707EC8A4904FF1A179950B016C6E25EEB73D401)
 
 ## 添加外部测试用户
 
@@ -32,12 +32,12 @@
 
 ### 手动添加测试用户
 
-1. 点击"添加测试用户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/eL9bEkrZRkiNcKiMyEhGwA/zh-cn_image_0000002719090474.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F90360C07DEBADCF67508B5E7B027A10A8EAFDAF8B52D6CFE3E9C278627FF4)
+1. 点击"添加测试用户"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/eL9bEkrZRkiNcKiMyEhGwA/zh-cn_image_0000002719090474.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA7998B7324244A34CF42894FF6BDEE85FA9D868A5DBEE88F660F9875ECFB1B)
 
 2. 在弹出的"添加测试用户"窗口，添加测试用户。当前支持两种不同的添加方式。
    * 单个添加：适用于测试用户数量较少、可手动逐条添加的场景。 填写测试用户的华为账号和用户名后，点击"添加"即可。添加多个测试用户时，需在测试群组管理界面点击"添加测试用户"逐条添加。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Ac6SXkMdTN2jBjfDZj8lPQ/zh-cn_image_0000002748530379.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42E5B4DFE0D6A6CCAFC0D6C461C77CA0CFB126B61B26894AC0EC9FF346ECDF0 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Ac6SXkMdTN2jBjfDZj8lPQ/zh-cn_image_0000002748530379.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3B5D446C840C2F072A5CAF7B3DFFFAB6957D352310840527F45882B0C2190A "点击放大")
 
      |**参数**|**说明**|
      |:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -50,7 +50,7 @@
      >
      > 导入的账号信息文件必须为.csv格式。建议使用记事本等txt文本编辑器编辑，否则可能会出现导入后乱码的情况。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/rK3VslRVQfSdfB2cyRnNZw/zh-cn_image_0000002748610459.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81B1A81531D9E5D8149DD1CDDAF29D53F91B4DE36A05B8D5F9ABB6040D22259 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/rK3VslRVQfSdfB2cyRnNZw/zh-cn_image_0000002748610459.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4986CE58181FE1A5A43390AD57406BFFF8CEEBA2730875997EA35E5A92D30D6D "点击放大")
 
 ### 创建公开链接邀请测试用户
 
@@ -61,16 +61,16 @@
 * 简化操作流程：公开链接创建后无需手动将版本分享链接与邀请码拼接，省去了繁琐的操作步骤。
 * 无有效期限制：公开链接不设有效期，若您需要在多个版本中邀请同一个用户群组进行测试，无需废弃已失效的邀请码再重新创建，可以直接复用同一个公开链接，显著提升了测试的灵活性和效率。
 
-1. 在"公开链接"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/reHFFupsT6qH5QIlbGL2ww/zh-cn_image_0000002719090464.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD569BB62B1693448FE138D6626B2B8FDDCD58CCD09706FADD35B03C5F9B1411)
+1. 在"公开链接"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/reHFFupsT6qH5QIlbGL2ww/zh-cn_image_0000002719090464.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42FB70A67FE1E5D9FE73F83F7F4B3E43CAB53591919F42FC3DCB7E100A10E43)
 
-2. 在弹出的"创建公开链接"窗口设置测试用户上限，完成后点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LW8DQyanThu_KAv_dS0gCQ/zh-cn_image_0000002718930552.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4597BD0447EA0DE28AEA0CCDE19609C41DD2566575FB2D8ADCCF1C29705D6B)
+2. 在弹出的"创建公开链接"窗口设置测试用户上限，完成后点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/LW8DQyanThu_KAv_dS0gCQ/zh-cn_image_0000002718930552.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C860916FAFD5A437D414C829D90D62BD16A0F1C396E675CFBC064AC1D708B12A)
 
    |**参数**|**说明**|
    |:-----|:-----------------------------------------|
    |测试用户上限|如果有需要，您可以设置测试用户上限，限制可以使用此公开链接加入此测试群组的用户数量。|
    |测试用户数|当选择设置测试用户上限时，需要配置测试用户数。 测试用户数最大支持10000人。|
 
-3. 创建成功后，即可看到公开链接，您可以随时管理测试用户数和启用状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Vhnzoz1YTsi5IGIeo59Dzw/zh-cn_image_0000002748530377.jpg?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C0746C3A2FC7E8A89B193BE6058C90B0D14B5F4029489849A2F5DD2B89DA46)
+3. 创建成功后，即可看到公开链接，您可以随时管理测试用户数和启用状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Vhnzoz1YTsi5IGIeo59Dzw/zh-cn_image_0000002748530377.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DA7906CD730067B005124C1AD528ABD9F76D902FEEE1746DF16000A0A0D413F)
 
    |参数|说明|
    |:---|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -94,7 +94,7 @@
 
 1. 点击"测试用户"页签，可查看加入该群组的所有测试用户。单个或批量导入的用户，页面展示其华为账号和用户名称；通过公开链接添加的用户，华为账号和用户名称均匿名化展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XCizRn92QqOllydX2oL5Ew/zh-cn_image_0000002733625278.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA285C70FD2E984AFB60DE56818FD2871BCF083BAC2E29FA1E3F42B01E91678E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/XCizRn92QqOllydX2oL5Ew/zh-cn_image_0000002733625278.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D331E88CF0F70A94A10D27060743719BBD51A6AD9903557F698A38B4ABFAC6)
 
    * 导出：点击"导出"图标，可导出列表中的全部用户。
    * 重新邀请：如果测试群组在邀请测试任务开始后又添加了新的测试用户，新加入的测试用户不会自动收到邀请测试邮件。 您可以在此点击"重新邀请"，邀请指定测试用户：
@@ -102,7 +102,7 @@
      * 系统会再次向未安装的用户发送通知；已安装的用户，可以通过"AppTest客户端"参与测试。
      * 用户可以通过邮件参与所有被邀请的测试版本。
    * 删除：点击"删除"，可删除该群组下指定的测试人员。
-2. 点击"测试版本"页签，可查看群组关联的测试版本信息。测试版本将会根据实际进度展示测试中、待生效、审核中三种状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9xuSDlooQfiLWHuGbc7rKQ/zh-cn_image_0000002719090472.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B779757AB400FBA6597CD3AA5363967F26D03C52B60D3BBAB9754541C8A49E6E "点击放大")
+2. 点击"测试版本"页签，可查看群组关联的测试版本信息。测试版本将会根据实际进度展示测试中、待生效、审核中三种状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9xuSDlooQfiLWHuGbc7rKQ/zh-cn_image_0000002719090472.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C6AA1C6B185BB70867D78CF239DED5F42342151B1E1C9F0298CFC324A9D0DB "点击放大")
 
 3. 返回"应用测试/元服务测试 > 测试用户"菜单主页面，还可查看当前测试群组内已添加的用户总数。
 
@@ -110,13 +110,13 @@
    >
    > "已添加测试用户"列仅统计已成功加入当前测试群组的用户数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/1errkS8DSamjBD2cecKGNA/zh-cn_image_0000002733785256.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4579D7796DE686EF48F9B07109F9DCFA521F39547BEB8C5BB05192D36D48C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/1errkS8DSamjBD2cecKGNA/zh-cn_image_0000002733785256.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F5F2F74FD7AECF72586F7219669AFBA94356515DFFF4A3CC8C4B156FDE3E90)
 
 ### 管理全部用户
 
 您可以在"全部用户"页面查看并管理已加入外部测试用户群组的所有用户，及查看每位测试用户有关的指标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/dUSGw2NvSTuD5rIGhQg7zA/zh-cn_image_0000002763344961.png?HW-CC-KV=V1&HW-CC-Date=20261105T065430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7493660A7737A4C2DA396C7D88596E46DE32E277C440AE24AB6FA35F074184C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/dUSGw2NvSTuD5rIGhQg7zA/zh-cn_image_0000002763344961.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=67368FB39CDB8E83841458200E9DA88D98AFA735321107B8F46EC6F5E925C517)
 
 * 导出：点击"导出"图标，可导出列表中的全部用户。
 * 重新邀请：如果测试群组在邀请测试任务开始后又添加了新的测试用户，新加入的测试用户不会自动收到邀请测试邮件。 您可以在此点击"重新邀请"，邀请指定测试用户：

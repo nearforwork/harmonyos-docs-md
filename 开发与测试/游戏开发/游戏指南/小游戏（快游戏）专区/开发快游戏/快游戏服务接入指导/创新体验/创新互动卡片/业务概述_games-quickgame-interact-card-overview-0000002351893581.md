@@ -6,7 +6,7 @@
 > 当前能力受限开放，请开发者联系[yukaiwei@huawei.com](mailto:yukaiwei@huawei.com)（余先生）或[yangjunxuan@huawei.com](mailto:yangjunxuan@huawei.com)（阳先生）进行申请。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|--|--|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8IksehaYTTmvNCIkDsIJAg/zh-cn_image_0000002366336050.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0C9477D9BAD0DBB28247E297216E35BA5D025DF4D7A5FABA14628DF37CD8DC "点击放大")|  |  |  |
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8IksehaYTTmvNCIkDsIJAg/zh-cn_image_0000002366336050.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D2EF12C0C42E8BD101BF039762AC12FEFFA0E18070BB4071674F1E9779CD00 "点击放大")|  |  |  |
 
 ## 用户体验
 
@@ -19,11 +19,11 @@
 
 创新互动卡片支持的设备需满足如下条件：
 
-|设备类型|直板手机（仅支持旗舰手机且不支持nova系列）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/m1qQq9f3RwWGLj2UJXqbyg/zh-cn_image_0000002366176186.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6C401912D872939F70B491590101D743189D333C12821213DE4158CE4DA410)|
+|设备类型|直板手机（仅支持旗舰手机且不支持nova系列）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/m1qQq9f3RwWGLj2UJXqbyg/zh-cn_image_0000002366176186.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF1942FF77D389A14D9247D3A92B61437372995506A487C53F7A4F881C528C0)|
 |设备类型|
 |设备类型|
 |------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|折叠屏手机|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/LIWJsoMHR7qrOmfsqCK4yQ/zh-cn_image_0000002399695993.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB19A11056464C8035F4C650AD4C00A6FA4C94692E182E73FE5E5C31406B8721)|
-|平板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5NOflEKJQ6Wz6xnCjYcIhQ/zh-cn_image_0000002366336090.png?HW-CC-KV=V1&HW-CC-Date=20261211T004031Z&HW-CC-Expire=31536000000&HW-CC-Sign=469F5AF0084D234DB83B51142715FF14DD96A51E2FA6EA43E84BA3EE2257E7EA)|
+|折叠屏手机|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/LIWJsoMHR7qrOmfsqCK4yQ/zh-cn_image_0000002399695993.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF625D1A5DB61C122883A88C17F0E7723C9889280CD33AC334F85FFFA35FED9B)|
+|平板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/5NOflEKJQ6Wz6xnCjYcIhQ/zh-cn_image_0000002366336090.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3EE5CBF24759CC6BD80DD66B4247EED48C851468C402A5571D3FE5A38032B35)|
 |设备操作系统|HarmonyOS 6.0.0 Release及以上版本||
 

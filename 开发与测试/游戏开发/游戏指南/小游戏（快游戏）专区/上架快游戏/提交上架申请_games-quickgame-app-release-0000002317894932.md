@@ -16,5 +16,9 @@
 
 ## 提交上架申请
 
+> 说明
+>
+> 如果您在上架IAA游戏时遇到问题，您可以发送邮件到邮箱[minigame@huawei.com](mailto:minigame@huawei.com)进行咨询。
+
 前往HarmonyOS 开发者中心[配置快游戏的基本信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help--release-fastapp-0000001099836868#section19724459249)，并[发布快游戏](https://developer.huawei.com/consumer/cn/doc/distribution/app/agc-help--release-fastapp-0000001099836868)。
 
