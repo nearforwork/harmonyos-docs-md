@@ -147,7 +147,7 @@ struct QRCodeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WSZQI8BYSt6-0F9BxedLbQ/zh-cn_image_0000002829709161.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEFBF75D44F7C9B58551EE20C5A64E9A2F9DD03509C3AE930931EDCE2190C5EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dPYP60sGS4eEZlo674VEKw/zh-cn_image_0000002834387273.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C021C9C67E920E550421D9B26B0D79609FA62936F1B6FE31DDA526759754C8D)
 
 ### 示例2（设置背景颜色为透明）
 
@@ -175,5 +175,5 @@ struct QRCodeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/2X1tqXbVQiOxVBttw-1uKw/zh-cn_image_0000002829749107.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=62ED9DF475C95B25BB43240671EBC6C480DE84562C89C1740C754F6EDBF22D27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/N-YatFLTRB2zF1odt1jxQQ/zh-cn_image_0000002805987584.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26ECBD7B962552D8DD35F8552B285F4654966B2C7ABFE6A6FB6760B6AF4B54F)
 

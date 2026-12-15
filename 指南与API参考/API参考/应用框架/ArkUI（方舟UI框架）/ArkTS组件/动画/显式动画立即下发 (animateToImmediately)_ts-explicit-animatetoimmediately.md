@@ -102,5 +102,5 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/BaRIWZXRS0O1M7fz6VWNlA/zh-cn_image_0000002801309350.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=44509E14A96DFF226FD874CD00BC0CFB38122763783E675A0331290461B39CFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zTFdajgnTiCbM5kzNOC-aA/zh-cn_image_0000002834467369.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=10067DA8B8E18C9FBE2A23966A3A3B7BC00705FE8CE5BA6396AD1056EC83E9DF)
 

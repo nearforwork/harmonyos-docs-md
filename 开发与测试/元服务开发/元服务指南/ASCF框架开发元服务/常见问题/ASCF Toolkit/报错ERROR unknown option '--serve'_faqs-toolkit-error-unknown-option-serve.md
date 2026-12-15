@@ -2,7 +2,7 @@
 
 **问题现象：**
 
-1. 点击启动按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ML92YUlbTMClXnnqtHIO0Q/zh-cn_image_0000002800717182.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0560476B7848603328EE7528E908B5CC019D9EC9861D68F4C439CD3493DF8886)后长时间无反应，元服务无法正常启动。
+1. 点击启动按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lEWx6r01TNaUSKtoad6zdQ/zh-cn_image_0000002807303214.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25F0526FCD91D82714D2C98699BDEA3461F4E93C58734BB8BDD6061A88E3BF4)后长时间无反应，元服务无法正常启动。
 
 2. 命令行启动热重载，报错信息为：error: unknown option '--serve'。
 

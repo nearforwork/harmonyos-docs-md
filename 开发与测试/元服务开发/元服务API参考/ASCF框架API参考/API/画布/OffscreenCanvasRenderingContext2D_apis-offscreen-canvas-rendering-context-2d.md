@@ -651,7 +651,7 @@ OffscreenCanvasRenderingContext2D.getTransform(): Object
 
 返回一个DOMMatrix对象。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hYCqUXTQRwSQ-tB5aSQHyQ/zh-cn_image_0000002800557262.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=39782CE9511ED104E2852CD9D49E007EE295F36D5025FB2CB429E1FC5707682A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/QZ9674i5QfWsNLF4vwKnqg/zh-cn_image_0000002835422959.png?HW-CC-KV=V1&HW-CC-Date=20261214T074031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E73B288DA3944D2B906FDD91CEBB7FE20834E6735917A072EE67C5EAB2B936)
 
 **示例：**
 
@@ -1071,7 +1071,7 @@ OffscreenCanvasRenderingContext2D.setTransform(number a, number b, number c, num
 
 使用矩阵重新设置（覆盖）当前变换。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/wRLW_qSYQJGcc_72lGT7lw/zh-cn_image_0000002800557262.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F1C0D350CC458FE91FD1300C884373250668C3604A1043D0928FB0E85E33F1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/vEuXSnisRGKzNV_1zO5LDw/zh-cn_image_0000002835422959.png?HW-CC-KV=V1&HW-CC-Date=20261214T074031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D140F47AEBF5826F2E5EB04563B9AC4B443BC7E4F80DD237B5C10A03ED257C92)
 
 **起始版本：** 2.0.6
 
@@ -1194,7 +1194,7 @@ OffscreenCanvasRenderingContext2D.transform(number scaleX, number skewX, number 
 
 叠加变换矩阵。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Orphckn-Q9GnGyAsxhgj3Q/zh-cn_image_0000002829237069.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8058696D1F5622A3ED4B0316789046A9211816EC14F06F83439745DD3BA1B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8fwhDN60QwWg5RFqDtAs7w/zh-cn_image_0000002835582941.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T074031Z&HW-CC-Expire=31536000000&HW-CC-Sign=866E1766B0ECD1D859679130D30B91F0A56AE6324D0901EC19401E54914C93D3)
 
 **起始版本：** 2.0.6
 

@@ -29,7 +29,7 @@
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZOPuDri9RP-Q08zYmjqIfg/zh-cn_image_0000002801307474.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=46BF8827C9DBF07C448F5A7E429D969C89B4EC16DC836637C44BA588D208BFA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xt65TXJXR3WOcAVZ7-tX3A/zh-cn_image_0000002834465489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=48790F064A9260CDDA69C6D6E0DAE911446EA428D024F4796871F410D95EA202)
 
 ### 约束与限制
 

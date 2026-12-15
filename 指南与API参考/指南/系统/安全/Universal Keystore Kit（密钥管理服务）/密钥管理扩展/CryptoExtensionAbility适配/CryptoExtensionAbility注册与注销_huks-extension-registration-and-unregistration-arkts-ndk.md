@@ -36,7 +36,7 @@
 
 1. 构造注册参数，包含[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)字段，值为Ability名称的UTF-8字节流，长度为1-128字节。
 
-2. 调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
+2. 调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
 
 **C++接口**
 
@@ -48,7 +48,7 @@
 
 2. 构造注册参数，需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。
 
-3. 调用注册接口[OH_Huks_RegisterProvider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-api-h#oh_huks_registerprovider)。
+3. 调用注册接口[OH_Huks_RegisterProvider()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-api-h#oh_huks_registerprovider)。
 
 ### 开发示例
 
@@ -242,7 +242,7 @@ async function testRegisterProvider() {
 
 2. 构造定制化认证UI注册参数，包含[HUKS_EXT_CRYPTO_TAG_ABILITY_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)字段。
 
-3. 调用[registerProvider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
+3. 调用[registerProvider()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptoregisterprovider)接口，需捕获BusinessError处理失败。
 
 ### 开发示例
 
@@ -367,9 +367,9 @@ async function testRegisterProviderWithUkeyAuthExtension(): Promise<void> {
 
 **ArkTS接口**
 
-1. 构造注销参数，注销单个ability需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。批量注销不需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。
+1. 构造注销参数，注销单个Ability需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。批量注销不需要传入[HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptotag)参数。
 
-2. 调用注销接口[unregisterProvider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)。
+2. 调用注销接口[unregisterProvider()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huksexternalcrypto#huksexternalcryptounregisterprovider)。
 
 **C++接口**
 
@@ -379,15 +379,15 @@ async function testRegisterProviderWithUkeyAuthExtension(): Promise<void> {
    target_link_libraries(entry PUBLIC libhuks_ndk.z.so libhuks_external_crypto.z.so)
    ```
 
-2. 构造注销参数，注销单个ability需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。批量注销不需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。
+2. 构造注销参数，注销单个Ability需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。批量注销不需要传入[OH_HUKS_EXT_CRYPTO_TAG_ABILITY_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-type-h#oh_huks_externalcryptotag)。
 
-3. 调用注销接口[OH_Huks_UnregisterProvider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-api-h#oh_huks_unregisterprovider)。
+3. 调用注销接口[OH_Huks_UnregisterProvider()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-huks-external-crypto-api-h#oh_huks_unregisterprovider)。
 
 ### 开发示例
 
 **ArkTS接口**
 
-**注销单个ability**
+**注销单个Ability**
 
 ```TypeScript
 import { huksExternalCrypto } from '@kit.UniversalKeystoreKit';
@@ -496,7 +496,7 @@ async function testRegisterProvider() {
         return { (uint32_t)str.size(), (uint8_t *)str.c_str() };
     }
 
-**注销单个ability：**
+**注销单个Ability：**
 
     static napi_value unregisterSingleProvider(napi_env env, napi_callback_info info)
     {

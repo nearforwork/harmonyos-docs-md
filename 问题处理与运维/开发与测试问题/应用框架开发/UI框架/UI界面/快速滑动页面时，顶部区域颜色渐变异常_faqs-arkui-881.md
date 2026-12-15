@@ -5,17 +5,17 @@
 对页面可滚动区域进行上拉操作时，顶部固定区域从透明色平滑渐变为白色，但下拉回弹操作时，顶部区域有概率出现以下异常：
 
 * 颜色卡在半透明色，视觉上颜色断层。
-* 渐变延迟（约1秒后才恢复）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SpERDnOeS96GF2VdgyPUcw/zh-cn_image_0000002658918851.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=0108CD723F9FAB5D8A8C93C97C1695E43AF6A9202F5E29BB877017B280D01778 "点击放大")
+* 渐变延迟（约1秒后才恢复）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/UuFahtRmSdyDxcVsRipoAg/zh-cn_image_0000002658918851.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A4785FE4AE72C36032028D1A75F77FC99A5C90433431E69E002ECEFC9F85730 "单击放大")
 
 ## 背景知识
 
 * [onWillScroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#onwillscroll12)为滚动事件回调，Scroll滚动前触发。回调当前帧将要滚动的偏移量和当前滚动状态和滚动操作来源，其中回调的偏移量为计算得到的将要滚动的偏移量值，并非最终实际滚动偏移。可以通过该回调返回值指定Scroll将要滚动的偏移。
 * [onDidScroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#ondidscroll12)为滚动事件回调，Scroll滚动时触发。返回当前帧滚动的偏移量和当前滚动状态。
-* 滚动事件的回调函数在滚动过程中会被频繁触发，因此应避免在该回调函数中执行耗时操作，以防止应用出现卡顿和丢帧的问题。具体内容请参考[主线程耗时操作优化指导-高频回调场景](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-time-optimization-of-the-main-thread#section10112623611)。
+* 滚动事件的回调函数在滚动过程中会被频繁触发，因此应避免在该回调函数中执行耗时操作，以防止应用出现卡顿和丢帧的问题。具体内容请参考[主线程耗时操作优化指导-高频回调场景](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-time-optimization-of-the-main-thread#高频回调场景)。
 
 ## 问题定位
 
-1. 使用DevEco Testing-实用工具-UIViewer查看布局实现，确认滚动页面基于Scroll组件实现。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/bljVEvPZRS6jTw4eTMBn0g/zh-cn_image_0000002628399636.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=9238837B87CD57280071EBF872846DFD28F43D89706D99BE849C40C0561C1A60 "点击放大")
+1. 使用DevEco Testing-实用工具-UIViewer查看布局实现，确认滚动页面基于Scroll组件实现。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/t_b8xqXBRdq9ubLOa2yndA/zh-cn_image_0000002628399636.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=24549BF2CDF6C7A0EBBA5E8F1850B840088F332283F4CAF5C1C1B291B64606FC "单击放大")
 
 2. 排查代码中关于顶部固定区域透明度变化的相关事件是否在onWillScroll回调函数中执行。
 
@@ -255,5 +255,5 @@ export function StackDemoBuilder() {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/smM0_hWOSresjdk9S4oNmg/zh-cn_image_0000002658798903.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B6988FFD3F41D7A0954CF5A485C839660C41051C356A6D59E1F27BAF142AF2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ga3EAUQKRL2DeFn7McRiVw/zh-cn_image_0000002658798903.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFE84C0A7D8E396EEE746E84C9F38A604FBE03D461A1168FF12C17EBEE3DDF4B "单击放大")
 

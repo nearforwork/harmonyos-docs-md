@@ -9,7 +9,7 @@
 
 测试任务开始后，HarmonyOS 开发者中心会自动给测试版本选定的测试用户发送邮件，用户获取邮件中的邀请码前往AppTest客户端兑换测试任务后，即可参与测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/blQeeSWbTnuG1cWDaBlePQ/zh-cn_image_0000002793375327.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB9CEFBB98AB4DA237E6778AABB8B754817A99119D53596842C0EA6612AD95F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/blQeeSWbTnuG1cWDaBlePQ/zh-cn_image_0000002793375327.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D530A07ECEF6BBCEC32A83F7F22526F05CFE383301A9355680CCEEEF224E7C0B "点击放大")
 
 **【邮件参与】**
 
@@ -24,13 +24,13 @@
 
 若创建测试群组时创建了公开链接，且配置测试版本选择测试用户时勾选了该群组，则可以将该群组的公开链接提供给用户。此方式无需提前收集用户的华为账号，亦无需每次单独拼接邀请码，使用更方便。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/61B5ke0_SvekautjLCszoA/zh-cn_image_0000002806112715.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F245EB7C7AF4AC1E65D774EE83C35DFC2E55E32594B7DB87CF75927EA7869670 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/61B5ke0_SvekautjLCszoA/zh-cn_image_0000002806112715.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CDCD5C1784245A99942EDA7661CE3C1AAA3630360FEF9EA33007833C386B7AE "点击放大")
 
 用户通过公开链接参与测试的方式如下：
 
 1. 开发者在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)添加测试用户页面获取公开链接，提供给用户。请注意，任何人都可以分享此链接。因此，未经您直接邀请的用户也可能会加入您的测试群组。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Rp37QWtNT0-Di2eoNc-4dw/zh-cn_image_0000002763976794.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E287CE2A944B2779A15C7CFA4FBBA0ABF7F9537BDE26E1FBDDFE725C09163DE3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Rp37QWtNT0-Di2eoNc-4dw/zh-cn_image_0000002763976794.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CBDD9FD9387316AA27BDC48738784EA05D37E8F2C20978CB68B37014F66CABD)
 2. 用户使用系统浏览器打开公开链接，基于AppTest安装情况，进行测试。
    * 已安装AppTest：用户可以直接点击"前往AppTest查看"，进入测试应用详情页接受并安装。
    * 未安装AppTest：点击第1步的蓝色文字"AppTest"，进入华为应用市场的AppTest应用详情页，先下载AppTest，安装AppTest后，返回公开链接页面，点击第2步"前往AppTest查看"即可下载测试应用。

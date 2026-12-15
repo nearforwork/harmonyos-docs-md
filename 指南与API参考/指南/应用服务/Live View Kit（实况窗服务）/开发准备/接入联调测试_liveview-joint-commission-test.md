@@ -18,7 +18,7 @@
 
 2. 选择开发者的应用，点击实况窗-调测设备管理，根据[Push Token](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-get-token)添加调测设备后即可进行接入调测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/69KihTfRTXe79PVP90Uw-Q/zh-cn_image_0000002829748013.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF91808F399A0A863F45C1ECFAE07F9C09E09342C142DA06DD673F1B544EEF53)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/e5wvFVdPR9yLTiALkcKpHg/zh-cn_image_0000002805986488.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D249DCBFC2E54D57F0BB23012D344590D65BC59B6E00CABC4FCA8A017B21BAF)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/X1iyzlKOQBOVLCU7elvtlw/zh-cn_image_0000002801308158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5EA259A99CFDC3A9C53A24A2B83B12109C0934E4AA37969B9D7AA4775E81588)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Q78QOz5oTYKe3XhCTIB0-w/zh-cn_image_0000002834466171.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=60A7B7D94A7A0B2F64757F4D86E5E7F80F17255C3DEB27FCBD5403D63CBB04EC)
 

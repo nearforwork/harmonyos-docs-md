@@ -89,7 +89,7 @@
 
   DevEco Studio的profiler模块提供[Allocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations-memory)（获取native调用栈profiler）和 **[Snapshot](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkts-memory-leak-analysis)** （获取JS层heapdump）两种采集方式：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/O7LoY1XsTm6DpHTaBI0F1g/zh-cn_image_0000002829747429.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A75DD66A4596C89F070C1CFC20E88538C95C38AB9926BCF58A8BF24EEBDF9E6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ZiWcEULQRYWA6mofTXG3Yw/zh-cn_image_0000002805985908.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=270F239805A7AD7C3A854A642A068FF7A6C7B1770A5309213F8E0204062244D1)
 * 方式三：通过HiAppEvent接口订阅。
 
   HiAppEvent对外提供故障订阅接口，可以订阅各类故障打点，详见[HiAppEvent介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-intro)，其中资源泄漏的订阅方式详见[资源泄漏事件介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-resourceleak-events)。资源泄漏故障日志存于/data/storage/el2/log/resourcelimit/路径，日志名统一为RESOURCE_OVERLIMIT_[TIMESTAMP]_[PID].log，可根据日志内容区分文件类型。
@@ -637,7 +637,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
 * 检测到泄漏后抓取**15min内的进程内存trace**，可将日志如下图通过Open File加载到DevEco Studio进行解析。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/4FeFYKlfRNSy_jzYPnVxpw/zh-cn_image_0000002801307578.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5072C42E9360AC5E14457E5194076B689F3D26083D72D6AC8A683DE6F8717D3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/C4FGw7uxTUS9pzxpS4qXWg/zh-cn_image_0000002834465591.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B0D262F9466F7EA2861DB697F1EB185800F7B1D17AFACC2F1AE6692396BB1B)
   > 注意
   >
   > 系统自动抓的调用栈（memleak-native-[process_name]-[pid]-[timestamp].txt）**无法直接在DevEco Studio打开，需要修改后缀名为.nas**。
@@ -645,14 +645,14 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   点击Call Trees可以查看抓取进程的调用栈，筛选"Created & Existing"，根据没有释放的内存占比排序，展开可查看详细进程调用信息，优先排查内存占用较高的堆栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/xFxm3XZvThOFV60QwFYwvQ/zh-cn_image_0000002801147632.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=98083F2DE3F8C0A4F5A766E7A13669CC9776AE1AFBA973D42BC7DBA9079884D9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/PiNy_HB5QiCpWBgm_AMYjw/zh-cn_image_0000002806145842.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC225C090949091D171E01D6FCAE12E556FDD13713386EBFC4BB18BE7B3B477)
   > 说明
   > 1. 部分栈单看Existing可能感觉泄漏不大或者和检测到的内存峰值相差很多，但是栈里只是抓取的是15分钟内的堆栈信息和内存申请，很多进程泄漏是以几十甚至几百小时为单位的，长时间的泄漏达到上报时的泄漏大小。
 * **All Anonymous VM：** 选择后记录了当前hook mmap系统调用的堆栈信息。
 
   同样选择"Created & Existing"，表示在hook抓取内存申请未释放的。长度越长代表在剩余内存中占用越多，优先排查。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/r0JYWt--SR22fm6WQPLhnQ/zh-cn_image_0000002829707491.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCFE315EFDAA3D10914D5C6F728DF4C2C322598A54A8022C7B7659403E9C000)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/PLBIexACTm6ETWlCA2CYhw/zh-cn_image_0000002834385601.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=95FD80A8477E9C976AA21C90B73FAE698AA75B8CE3506644949ED6F3A7348AFE)
 
 ### native泄漏聚类规则
 

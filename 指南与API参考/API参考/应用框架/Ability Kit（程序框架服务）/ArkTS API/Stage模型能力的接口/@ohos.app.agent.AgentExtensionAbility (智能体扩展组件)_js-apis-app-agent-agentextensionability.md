@@ -27,7 +27,7 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
 
 **图1** AgentExtensionAbility生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_dhZQbd3TOKnrfGS0PwTyw/zh-cn_image_0000002829748497.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CFCADECC1CA98EF85ED39AC623E2BA991435B2A11102A0BBEC158A94ED2768)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Xkm_0-AdQ0q_3puOVPGy3g/zh-cn_image_0000002805986972.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F23B6E2D219283BB33B4BAB036D0BB4EC4693C78A2E2598BCF6E43FF04F9461)
 
 * **onCreate**
 

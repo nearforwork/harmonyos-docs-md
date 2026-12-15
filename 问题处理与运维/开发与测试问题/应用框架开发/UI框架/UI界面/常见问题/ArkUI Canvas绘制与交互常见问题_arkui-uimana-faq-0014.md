@@ -383,7 +383,7 @@ struct Index {
 
 **Q：将UI组件绘制到Canvas上后，如何截取Canvas获取图片？**
 
-**A：** 使用[getPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d#getpixelmap)方法即可。
+**A：** 使用[getPixelMap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-components-canvas-common-method#getpixelmap)方法即可。
 
 **Q：解决方案里的方法能够实现多行文字的对齐效果吗？**
 

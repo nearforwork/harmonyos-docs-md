@@ -51,7 +51,6 @@
 > phone | 2in1 | tablet | tv | car | wearable
 
 ```json
-Content-Type: application/json
 {
     "ad_tech_id":"12345678",
     "campaign_id":"50",
@@ -87,8 +86,6 @@ Content-Type: application/json
 > phone | 2in1 | tablet | tv | car | wearable
 
 ```json
-HTTP/1.1 200 OK
-Content-Type: application/json; charset=UTF-8
 {
   "resultCode": "0",
   "resultDesc": "Success."

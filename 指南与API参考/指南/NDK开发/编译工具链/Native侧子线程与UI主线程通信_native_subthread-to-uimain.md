@@ -34,7 +34,7 @@ HarmonyOS Node-API提供了一系列[线程安全函数](https://developer.huawe
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/W6LaQ_fiTPWER9QoI9_PRQ/zh-cn_image_0000002829748483.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A4DEDDFAAAC1F980619517EAF5148ED8BCA5CC2585F6C5CE825CF01D3AEB459)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/zaATs1tKTMaxm-WewXi0bw/zh-cn_image_0000002805986958.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=81583DACA8AAB8DDCCEE3AC2647FA227603438B1AEDE0A3BBADFE3ED5E90ADF8)
 
 首先ArkTS侧会传递一个回调函数到Native侧，然后在Native侧创建一个线程安全函数，此线程安全函数会绑定一个回调函数（通过napi_call_threadsafe_function()调用线程安全函数时，会触发该回调函数），接着需要保存后续需要用到的上下文信息及参数，然后拆分子线程（子线程绑定了要用到的上下文信息及参数）。
 
@@ -55,7 +55,7 @@ libuv库提供了一个函数uv_async_send()，用于在非阻塞事件循环中
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/6og6aDl8Q8SPDGR6PeSr5g/zh-cn_image_0000002801308628.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=44990DE705E2444EA318B8B6A0D567AD8A6ECCCF79172AA7A17579BF7BEE6419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zbxLwiZmTWyGbxGiiP4mkw/zh-cn_image_0000002834466641.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=55AC653A053574ECD89D223CD7EC61BF86831007EE1D4859DE9385597C3AC6EC)
 
 首先ArkTS侧会传递一个回调函数到Native侧，Native侧接收到后会保存后续需要用到的上下文信息及参数，接着通过napi_get_uv_event_loop()接口获取主线程Loop，该Loop会在主线程中执行，然后初始化async句柄并绑定后续需要在主线程调用的回调函数，运行Loop。接着拆分子线程（子线程绑定了要用到的上下文信息及参数）。
 
@@ -174,7 +174,7 @@ Native侧子线程分配到系统资源之后在子线程中调用uv_async_send(
 
 **结果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fMoTqHLXSf60oAqZlz0LBQ/zh-cn_image_0000002801148686.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F17B7D1F99D5C1A2CEA9A1CC91EFA4AC71A105D70CFF498CE910163A4ADCB775)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/mYGrnS-wQ9i5Mr7K4dmFnQ/zh-cn_image_0000002806146888.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9141A1A05C3086E0FD74F1FB797C464FB0E2C1A24A8A09E97DFB9ECFA956C6)
 
 ### 基于libuv异步库的uv_async_send方法实现
 
@@ -291,7 +291,7 @@ Native侧子线程分配到系统资源之后在子线程中调用uv_async_send(
 
 **结果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/H-0QGUgCQ0O_D16Vk65ogg/zh-cn_image_0000002829708541.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=53817AFEACA1E3951B03DC381F2DEE8C794F8729D22B6434AAE85AF051115057)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KQcfxNoaQw6STOVkGSZDKg/zh-cn_image_0000002834386649.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4C9AFB761437871C55BEE8AEDA5C40F2C6E0AEE4B229411CE0DA9444B1878F2)
 
 ## 常见问题
 

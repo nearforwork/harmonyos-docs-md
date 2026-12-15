@@ -37,7 +37,7 @@
 
 快启技术会提前完成启动流程中可复用部分的初始化工作。应用启动时，可复用相关初始化结果，从而跳过这部分启动流程，达到启动加速的目标。如下图所示，快启相较于普通启动可跳过启动过程中的部分阶段，从而减少启动时延：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o923Q8KZR6-7yEizjRowpg/zh-cn_image_0000002829746017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE96C6097B07E93C2F25ED0F78DF4116A615FB978FC496C80E4F26EE1BF21EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/B5YdxaeHRyeWc66NNYDyzA/zh-cn_image_0000002834384189.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E182B6DB80410C49D8AE3239AC7D959D98ADFA0B3009682D316ED74100573EAF)
 
 **包含在快启点内的流程有** ：AbilityStage模块加载、[AbilityStage.onCreate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitystage#oncreate)和UIAbility模块加载。其中，在[模块加载](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-side-effects)过程中将执行部分代码，包括顶层代码（top level）、so的constructor和类静态变量初始化等。
 

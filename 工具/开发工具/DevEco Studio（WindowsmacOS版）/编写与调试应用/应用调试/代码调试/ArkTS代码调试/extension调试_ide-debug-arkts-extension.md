@@ -9,27 +9,27 @@
 
 1. 参考[等待调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-debug-arkts-attach-to-process)对当前调试工程进行调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/l5McED4wTA2Ds0frdpmt-Q/zh-cn_image_0000002821743603.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2840C1ECADD6C720FF6C76BB2F99CF63DF7ED7001768F840613FBFB6EB92CDD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/EARpQ6THTLOvP-xTaj3ssw/zh-cn_image_0000002821743603.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B0CC3C8367989BF136E5F070005F99B9C5569FBA7B1D9AFD1441A0A42EA9CD7)
 
 2. 在Extension Ability生命周期内设置断点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bGnz92DFRQ6HZcdwFFyy5A/zh-cn_image_0000002792863698.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9703836E50AA9714A24C638BFA022E1D9FB6373D1A67C75CEA23BE23146DFEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WTV2tB7bRzmIaQ0QYyX4HA/zh-cn_image_0000002792863698.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D42D044B61864199358B2FB4D7A972B319BCD60BC347230614EE03A7D244C3F)
 
 3. 等待Extension Ability生命周期函数代码调用从而命中断点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/DLKulTT4TvmB7BXNb_EGaQ/zh-cn_image_0000002792863696.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED7FE8F7777AAEDF774E9507C43F8DDBC997B0F1291E25B08A2FDDB9A6767A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/GfZpMVncR9uxdjqdvfs2yw/zh-cn_image_0000002792863696.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6A10BD5AB964DCC97E7EA7E1CB0C2ECB24FCE384B3CA164B1DA2D6B44F1647)
 
 ## 修改运行配置方式
 
 1. 在运行调试窗口，运行配置项**Launch Options** 选择**Specified Ability**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/P4TcAQocSC2EbM0OleWG8A/zh-cn_image_0000002821743609.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=8356A911D22C2C328C1692FBA7B74D79B91DF5CD0FD4224E1EB2F4DF01193F0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/cc0oLRoNQAS-Tu84c1hfRg/zh-cn_image_0000002821743609.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A1C623640B31FEF72FEF9739B3FFFE49D1D3661C2EA2F2D0F0CDAEF5C4A09F)
 
 2. 选择需要进行调试的Extension Ability。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Cm7XgoLMSsuvbnp8eRB6QQ/zh-cn_image_0000002821743607.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F395BB813B30720287E885504F02BE5A8301772609DE56FE54FB7F901165BE05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/8VLien4MRLGZ6HT4RtL0_g/zh-cn_image_0000002821743607.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=29E134692CB3A720EDD76C9C0F9B479B93662F63DD6D067872C7DF2FB7D713C7)
 
-3. 点击**OK** 保存配置后，点击调试按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/9_7VdTJrSOy2tgWoojjnAQ/zh-cn_image_0000002792863706.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B54D3D9777411ECBFF826663A33EDE92EBA6B508D13A3A9B685CAF88DAC747)，启动调试即可命中 Extension Ability 中的生命周期函数断点。
+3. 点击**OK** 保存配置后，点击调试按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/8B31zJpyThapNXGZ2bAEzg/zh-cn_image_0000002792863706.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=57683EEC71013F23CA1BDBED24EB8FD3091746068F56A8DF86CF157CB44B8B05)，启动调试即可命中 Extension Ability 中的生命周期函数断点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LGyBPFEXQiCmYdfTEi9e5A/zh-cn_image_0000002792863702.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=8926E44CB69C154E7A529E6674288AC2A039C734BC64D49CB7242C55EA8C5852)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/lmQlZB6zToO4nGtWruKjAw/zh-cn_image_0000002792863702.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE58F90260BE8CF2E332B53F0951E1983A6C550BB3AE6931324072525017137B)
 

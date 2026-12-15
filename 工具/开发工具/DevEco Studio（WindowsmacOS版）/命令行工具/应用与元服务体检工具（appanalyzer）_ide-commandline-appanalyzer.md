@@ -166,5 +166,5 @@ appanalyzer uxAnalyze -b com.example.demo -p ./demoProject -s D03 -d 127.0.0.1:5
 
 zip报告可以导入到DevEco Studio中的AppAnalyzer进行查看，具体请参考[导入报告](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-history-reports#section438013151813)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kZDXaqjkQ7auRnl-s6XRuQ/zh-cn_image_0000002793023730.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19023F582849656AE8C6C5F541298228A2677BCB4DD6C46E10473670D0832E0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/yFMQh_v2RkCg6xUmX7fZfw/zh-cn_image_0000002793023730.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=40EAD4FFAF90469AE2AC960E208E4F6E53527043A508BAE38BFA7B15F6D36474 "单击放大")
 

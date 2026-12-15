@@ -8,7 +8,7 @@
 
 ```TypeScript
 this.getUIContext().getPromptAction()
-  .openMenu(this.contentNode, { id: targetId }, {
+  .openMenu(this.contentNode, { id: 'button' }, {
     enableArrow: true
   })
   .then(() => {
@@ -19,7 +19,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/raIN38FOQPiaQNFDtM_3WA/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2F3500A1579FF9185F259FA79CEAFA5D9484B23BCB4BB636CB86C909535390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/sFw1HeueSuuroNL6VQMKBw/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F9B8B89681772F919C64C0D152E6983AD00E5DB9F9ADAE1A9297C561B18B5C)
 
 ### 创建ComponentContent
 
@@ -35,51 +35,15 @@ private contentNode: ComponentContent<Object> =
 ```TypeScript
 @Builder
 export function buildText(params: Params) {
-  Popup({
-    // 设置图标内容
-    icon: {
-      // 请将$r('app.media.app_icon')替换为实际资源文件
-      image: $r('app.media.app_icon'),
-      width: 32,
-      height: 32,
-      fillColor: Color.White,
-      borderRadius: 10
-    } as PopupIconOptions,
-    // 设置文字内容
-    title: {
-      text: `This is a Popup title 1`,
-      fontSize: 20,
-      fontColor: Color.Black,
-      fontWeight: FontWeight.Normal
-    } as PopupTextOptions,
-    // 设置消息内容
-    message: {
-      text: `This is a Popup message 1`,
-      fontSize: 15,
-      fontColor: Color.Black
-    } as PopupTextOptions,
-    // 设置按钮内容
-    buttons: [{
-      text: 'confirm',
-      action: () => {
-        hilog.info(0xFF00, 'globalOpenMenu', 'confirm button click');
-      },
-      fontSize: 15,
-      fontColor: Color.Black,
-    },
-      {
-        text: 'cancel',
-        action: () => {
-          hilog.info(0xFF00, 'globalOpenMenu', 'cancel button click');
-        },
-        fontSize: 15,
-        fontColor: Color.Black
-      },] as [PopupButtonOptions?, PopupButtonOptions?]
-  })
+  Column() {
+    Menu() {
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项1' })
+      MenuItem({ startIcon: $r('app.media.startIcon'), content: '菜单选项2' })
+    }
+  }
+  .width('80%')
+  .padding('20lpx')
 }
-
-let contentNode: ComponentContent<Object> =
-  new ComponentContent(uiContext, wrapBuilder(buildText), message, { nestingBuilderSupported: true });
 ```
 
 ### 绑定组件信息
@@ -160,7 +124,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gbrWCzGNTbqfW4_VtFXu_w/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=169926DB1A27B20FD4911893D5215EE3D0F0C31F5E2710E5B263A4497EEF8DF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nKWbOvllQCq-O0iNNOOlhQ/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=77D2E7B6F16C821A9B907698AD9058FE0BA4FB4AA5991590E852EF1DF048C676)
 
 ## 关闭菜单
 
@@ -177,7 +141,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/CGTI0lZaTn2PI2if5fgnww/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E3980E385A6B677E5F0066F1D38F1D104FBF9715765E70867DC1429681A0EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MHl0B5AETa6XopAzPdZOwA/zh-cn_image_0000002834384851.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4B789777402D43BD8252E651B0E9C4E535FB3D870E6F2172D84F921F5A86EF)
 > 说明
 >
 > 由于[updateMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#updatemenu18)和[closeMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#closemenu18)依赖content来更新或者关闭指定的菜单，开发者需自行维护传入的content。

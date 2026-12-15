@@ -1,8 +1,8 @@
 # 查看ArkUI预览效果
 
-ArkUI预览支持页面预览、组件预览、多断点预览和卡片预览，下图中左侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-1S99U9OThKmdn6wQ9Xk4g/zh-cn_image_0000002792863648.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DEB2CDE5878CAEABE09C33B24E24A2871B0426638F0B4EE74310A5714F84DA)为页面预览，中间图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/5fuJjXZITYGkj9jLNU9xtQ/zh-cn_image_0000002793023608.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=7329295C551C017565E49F6979090AD98BCC1E23F9267496FE6C0130CE8402C8)为组件预览，右侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/YHG8qF8tTcK6-OliiOC5xA/zh-cn_image_0000002821823553.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=36DAD9281F15B04BD94DDF842FF0FF2FF744BFF64332055AEF56A636AB5729D3)为多断点预览，卡片预览在创建卡片文件后可直接预览。
+ArkUI预览支持页面预览、组件预览、多断点预览和卡片预览，下图中左侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YAAqtzngTrmvSSzSWgyJHw/zh-cn_image_0000002792863648.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=121698CDB7CD22FFB1D35A7180FA0FBDCB42AD5621655B75D5F1686DB0AB1EB5)为页面预览，中间图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/RLEVCnxUSGS3zn8soAXFGQ/zh-cn_image_0000002793023608.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=22BD1F2BC0CE73E328A9FFE883E8E40552CD806CCBAD02DFE1CB3DA92C81F7EF)为组件预览，右侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/J9tpV00FS32ZJMaYvpG7TA/zh-cn_image_0000002821823553.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA5BFC47452322DFB527A112FB3DD46FEFA047C82D364384C224D488626E6CB)为多断点预览，卡片预览在创建卡片文件后可直接预览。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/xddWCuMBQIqCNiMKJUIyNA/zh-cn_image_0000002821743551.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A4F7D2062191CB9A4F9AE13E60B85068D8025F02CF0652900799A45DD73BDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/yh7Mt9lGT_iZZTozjJDqSA/zh-cn_image_0000002821743551.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB0BA4B6DC8DF24D310B878FD1E4BC3AB06D3781B88532EAC50F01E4A4527A4)
 
 ## 页面预览
 
@@ -52,7 +52,7 @@ struct ContentTablePreview {
 
 以上示例的组件预览效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/U--fLBknTgS_310BY6NtPQ/zh-cn_image_0000002821823559.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=058DC661074DBB6863DC0CACC563C3BEC1FEF4B98CC5F7A5419A70A27406CB03 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/qCSisT3hTiyUFghK_RURkw/zh-cn_image_0000002821823559.gif?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA9E8B816F6378A0153CA07740040DFDED522A13C9A3FD0E84066CFE732FB2E6 "单击放大")
 
 组件预览默认的预览设备为Phone，若您想查看不同的设备，或者不同的屏幕形状，或者不同设备语言等情况下的组件预览效果，可以通过设置@Preview的参数，指定预览设备的相关属性。若不设置@Preview的参数，默认的设备属性如下所示：
 
@@ -122,9 +122,9 @@ struct Index {
 
 以上示例的多断点预览效果如下图所示，会展示8个典型档位断点下的预览效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/YwHkEaxbQqebYvknxLYu6g/zh-cn_image_0000002821743545.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=14432EFA2C1F0F914E587E7D6589C9DDF08E54A144E2D63F4449AAEE4C96E722 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/i9paRRbfSAeUpDv84dUzfg/zh-cn_image_0000002821743545.gif?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DCE7A01E34803ECCF8962C50BA0B996E07F965F5075405864228A6B66C8257 "单击放大")
 
-每个断点预览画面上均可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ydAKG6eEScuf41IXHk2KBA/zh-cn_image_0000002792863636.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5EAE7616318E744603086E62B0CCB1592EB8A75DDFEFB23140EDA19B0C129A)查看该断点档位下的组件树。
+每个断点预览画面上均可点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/dqSz0nsxSLy0aN0qybHB0Q/zh-cn_image_0000002792863636.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE508D7FC7C4AD73C9716D8562B9E4BAAD721F40F4254738E4FCE7630D68F696)查看该断点档位下的组件树。
 
 支持代码编辑器、UI界面和组件树三者之间的联动：
 
@@ -133,11 +133,11 @@ struct Index {
 * 选中组件树中的组件，则对应的代码块和UI界面也会高亮显示。
 * 不支持修改属性面板上的组件属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/y7OMpkrzTxWKlpejLVntew/zh-cn_image_0000002821823549.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=508C252EF50C4E35FE51230E662648A177E3529B04698FDDD8A2358E47876F7A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/qNo5HcX1SNSsG34X6_TTKw/zh-cn_image_0000002821823549.gif?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FF8DB807D8162DC9E0F7215874D9D0244CC9D0F04AA78DF8F5805CB2D1987A "单击放大")
 
 ## 卡片预览
 
 创建卡片并选中卡片文件后，点击右侧边栏**Previewer**按钮即可预览卡片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/B3mBZORiQpGg7HRAlDUU6w/zh-cn_image_0000002792863640.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F055759796EABAA2CFE9F2692D0DFF842D6982B8F66C1E190AFFAAAD3B12000 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/XsnRlGNSSrSI30pduIknWQ/zh-cn_image_0000002792863640.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E96CC6D6A063AE5D2AB0E6C76BD32A83B9C9A11308469CA12AF34ADC99EBB73 "单击放大")
 

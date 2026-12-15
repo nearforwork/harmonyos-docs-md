@@ -261,21 +261,21 @@ aa dump -a
 aa dump -a
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pAhoxvuFSg2CrPjI0Zg6YQ/zh-cn_image_0000002829747443.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=54EDD43EF426E87915DD96719814D8CC2589F116EA8E9FD5FEAB328EA65D68C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/gQ5ozij5TFGIhD_DYnV1ew/zh-cn_image_0000002805985922.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B9016217D5039A18B9966EC5E6D16F180EFDAA90FD789635A3561FFA7B6097)
 
 ```bash
 # 打印所有任务链
 aa dump -l
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/NaB2_svRTkmX8WD1UuVGkA/zh-cn_image_0000002801307592.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=46EE4D446086DEDDDB6141F27907665432A6A1178E3FE48AE183EF349B8DD2FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/mD1D1zNXSiKeAIbhvNo7DQ/zh-cn_image_0000002834465605.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=391CE6DFD2CA248B3DB5319E88A0CAC212FBA554626096794404C4109692B62C)
 
 ```bash
 # 打印指定应用组件详细信息
 aa dump -i 105
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F9GfPHGKRzupWNY1yxVq0Q/zh-cn_image_0000002801147646.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72ED29780850EDE78B1DDA019B1D2D7296AB4107730A512D1E89D28E28BB920)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/-lO7073_T8u0fNrjGAxayg/zh-cn_image_0000002806145856.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=77078E2BF7042F242C55E32A943D58B1D49D52066A24BBE6E358758D9D34A906)
 
 ## 强制停止进程命令（force-stop）
 

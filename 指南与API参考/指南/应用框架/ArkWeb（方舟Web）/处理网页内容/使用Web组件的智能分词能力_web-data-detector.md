@@ -74,13 +74,13 @@ struct Index {
 
 点击实体文本，弹出对应的操作菜单，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/9pNyA30PTUWh2VHBGGJEeg/zh-cn_image_0000002829747071.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4DB19DBF3273D4C47CE8D95F7E7E0F6FDE6859244EA09BA7C75ABD08E2893A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GirJi_dfT9qn8usMP6C1fw/zh-cn_image_0000002834385243.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D2F94B683D32FEA4A3D67EF57F5CFAA4D636EED4652D0016BD4B0FCFA9C769)
 
 鼠标右键点击、鼠标拖拽将触发超链接的默认行为。
 
 接口[dataDetectorConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#datadetectorconfig20)未被使用，或其参数[TextDataDetectorConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#textdatadetectorconfig11对象说明)的enablePreviewMenu设置为false时，长按、拖拽将触发超链接的默认行为，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/g2zaZaHfRNqdJsKNNXy_JA/zh-cn_image_0000002801307220.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F074D6CF03C91D6B93B769EC7BA8236A4563537300ED998D8E2274B65F8B4119)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3WeT7XLkQH6ubZXuQVPQOg/zh-cn_image_0000002805985554.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1B8E08821032018ACF9B2837CCD29379044E5B2AEA9908EA9CE905F12652F3E)
 
 页面文本元素的计算样式存在user-select:none时，实体菜单中"选择文本"的选项无效，但在[copyOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#copyoptions11)不为CopyOptions.None时，仍可以复制实体文本。
 
@@ -102,7 +102,7 @@ controller: this.webController
 
 在[copyOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#copyoptions11)不为CopyOptions.None时，长按被高亮的实体文本，会弹出预览菜单，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/tW_kgejrT5SZy8zTgMacNw/zh-cn_image_0000002801147274.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91FBE2DB4487A1B3EE00EDE8510EF766AA7F27A3CF203B2A897F12F780C63DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/b2qCcJSgQ4WlRvUUIqq26w/zh-cn_image_0000002834465237.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4573FCCC26D30EC6CB41CC60A23A384DE8F701875B19A96EDBF450F65002E5)
 
 通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#bindselectionmenu13)绑定的[自定义菜单](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-menu#自定义菜单)与分词长按预览菜单互不影响。长按被高亮的分词超链接不会弹出自定义超链接菜单，长按普通超链接也不会弹出分词预览菜单。
 
@@ -116,7 +116,7 @@ controller: this.webController
 * 选中文本中仅包含一个匹配识别类型的实体（可通过[dataDetectorConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#datadetectorconfig20)配置支持的识别类型）。
 * 不处于"全选"操作状态下的文本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/7-DDaxlZTemFGOWOWQ9Kcw/zh-cn_image_0000002829707133.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED81D3FCA24FBA292986EC0E729BBED77C589FF5CA5C6831AC2C4F79E524C02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/q8rusB3mRXCi3sNEzhML_Q/zh-cn_image_0000002806145488.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD103727F957F0D44DA7C904971261A13C3B372D9D39F88E9555E22F61F9DF4)
 
 AI菜单项的出现与是否选中高亮的实体文本无关，只要满足上述条件，AI菜单项就会显示。
 

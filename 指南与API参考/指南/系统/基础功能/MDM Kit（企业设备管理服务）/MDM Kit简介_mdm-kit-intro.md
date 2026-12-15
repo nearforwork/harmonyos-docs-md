@@ -14,7 +14,7 @@ MDM Kit（企业设备管理服务）为企业MDM（Mobile Device Management）�
 
 框架层和服务层提供了enterprise_device_management部件和enterprise_device_management_ext部件，enterprise_device_management部件提供了设备管理应用程序框架和基本设备管理能力，enterprise_device_management_ext部件为HarmonyOS NEXT设备提供扩展的企业设备管理能力。设备管理应用通过[EnterpriseAdminExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/mdm-kit-admin)来调用MDM Kit中的接口，实现管理设备的意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3W3T6exbRuiS2swOGSEwYQ/zh-cn_image_0000002829747379.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F00BB7427B25CF4BC9579244DCDEAC6557A2F40124ADADBB3AD21EEA58C756)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/qkN13cw-TbydAme9uz3wqw/zh-cn_image_0000002805985860.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4863DF50CD333999FE2BD1C49E4A33221D4038BE1EB6A485E14CCE0CFD1F499D)
 
 ## 约束与限制
 

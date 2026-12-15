@@ -1806,7 +1806,7 @@ OH_NN_ReturnCode HMS_HiAIAippParam_SetResizeConfig (HiAI_AippParam * aippParam, 
 |:---------|:-------------------------------------------------------|
 |aippParam|[HiAI_AippParam](#hiai_aippparam)指针实例，非空，否则返回失败。|
 |batchIndex|对于多batch单crop场景，对应输入的图像索引；对于单batch多crop场景，对应crop出来的图像索引。|
-|resizedW|缩放后图像宽度，单位为px，取值范围[16, 448]，图像宽度缩放倍数的范围[1/16, 16]。|
+|resizedW|缩放后图像宽度，单位为px，取值范围[16, 1792]，图像宽度缩放倍数的范围[1/16, 16]。|
 |resizedH|缩放后图像高度，单位为px，取值范围[16, 4096]，图像高度缩放倍数的范围[1/16, 16]。|
 
 **返回：**

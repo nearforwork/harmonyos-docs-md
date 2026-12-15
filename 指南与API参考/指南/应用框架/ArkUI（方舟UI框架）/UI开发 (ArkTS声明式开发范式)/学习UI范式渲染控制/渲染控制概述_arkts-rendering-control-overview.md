@@ -17,7 +17,7 @@ ArkUI通过[自定义组件](https://developer.huawei.com/consumer/cn/doc/harmon
 
 循环渲染数组数据，通常有以下两种方式：全量加载和懒加载（配合滚动容器组件）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/vHZ4U24wSsOm9ZDANew7-g/zh-cn_image_0000002801146518.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=089419E01C1EE395EC218C10A4145E01A08D72C938D6ED528770EA474686C2E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/59lSsxOWTw-6TTKaBHk4Nw/zh-cn_image_0000002834464483.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6DDEFEEF725DE5E1969D080D0847CFA52DD203182A23B12A8D4933BDDFB502)
 
 全量加载场景下，组合（Composition）阶段会一次性将所有子组件节点都挂载到UI树上，后续渲染（Rendering）阶段绘制全部子组件。长列表场景下，加载所有节点会导致页面卡顿、高内存占用，尤其是当列表数据高频刷新时，非常影响页面使用体验。首次加载耗时长，但滑动时性能较好，适合数据较少的场景。
 

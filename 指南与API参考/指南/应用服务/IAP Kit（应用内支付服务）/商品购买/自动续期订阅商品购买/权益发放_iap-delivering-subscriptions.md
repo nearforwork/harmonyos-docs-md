@@ -12,7 +12,7 @@
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wd3o-Nt5RuWxPbLEahCQMw/zh-cn_image_0000002829708021.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB4E85D8BDBBEA4559D869BEAF6843A4CFB340D69F5B2F13F672FE521755740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Pj3J_RvmSQKj3RPrvSmW9Q/zh-cn_image_0000002834386127.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A08CF92C34D4120F78122DB8548836F1AA7C71AE192D23BAA3DE4E8F6EA3F98)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapquerypurchases)请求，查询用户生效中的订阅列表。
 
@@ -173,7 +173,7 @@ import {
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/08e_rZErQFOGucZH4AjAEg/zh-cn_image_0000002829747965.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC81FC0B934B3C5FECBAA1A9F2CAC72D4824896D3499793A411CC45724157E15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/BLSrbVsWQlOa4a9zDcgUZg/zh-cn_image_0000002805986440.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=933F787CCEF602E07FE7EDAF1E6D36B27DE76A499FEBAF0FCE31F7229A9F2BBA)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapquerypurchases)请求，查询用户已购买但未确认发货的订阅列表。
 

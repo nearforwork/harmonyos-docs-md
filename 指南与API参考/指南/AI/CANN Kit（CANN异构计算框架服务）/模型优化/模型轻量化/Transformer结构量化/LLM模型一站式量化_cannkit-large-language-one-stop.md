@@ -98,13 +98,14 @@ num_samples: 256
 ## 数据样本格式示例
 
 ```json
-{
-    "text": " prompt1 , ..."
-},
-{
-    "text": " prompt2 , ..."
-},
-...
+[
+    {
+        "text": "prompt1, ..."
+    },
+    {
+        "text": "prompt2, ..."
+    }
+]
 ```
 
 ## 执行分步量化
@@ -122,9 +123,11 @@ num_samples: 256
       输出：[dopt_config.json](#dopt_configjson量化配置文件说明)，修改量化配置：
 
       ```json
-      Quant_INT8-4_ECO       decode层策略
-      Quant_INT8-4_ECO       lm_head层策略
-      Quant_Embed_MinMax     embedding层策略
+      {
+          "decode": "Quant_INT8-4_ECO",
+          "lm_head": "Quant_INT8-4_ECO",
+          "embedding": "Quant_Embed_MinMax"
+      }
       ```
 
    2. 手动修改dopt_config.json文件中的量化策略配置后，再次执行该命令，进行权重量化。
@@ -238,7 +241,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KCgl6QO5Rdeyfg4EIAfvkg/zh-cn_image_0000002829708365.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D42244F2923AC101DEA252D45B91AF80082C91984C5EE9B19A50ECBA63B7C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9E515B6A9263280778612AC11E6F7E6F67252CE0E8C9685AE6B21372E690BD)
 
 ### 插件方法
 

@@ -31,7 +31,7 @@ Call调用示意图如下所示。
 
 **图1** Call调用示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/D5HdBaINT9iSZV5aW8QYYw/zh-cn_image_0000002829746001.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=489543FF032F3C46C5D1311EE99EF979B093264236D68B180F2BEDF30C18D51E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z6CeD0nFTBejyhleTEWVZA/zh-cn_image_0000002834384173.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8168E4384CBFFF04AE740A00A71011CF5997E3CA5A48CC83BAE392AB7C5A4598)
 
 * CallerAbility调用[startAbilityByCall()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startabilitybycall)接口获取[Caller](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#caller)，并使用Caller对象的[call()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#call)方法向CalleeAbility发送数据。
 

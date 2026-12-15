@@ -44,7 +44,7 @@ static fetchCookieSync(url: string, incognito?: boolean): string
 
 |参数名|类型|必填|说明|
 |:--------|:------|:-|:----------------------------------------------------------------------------------------------|
-|url|string|是|要获取cookies的URL，建议使用完整的URL。|
+|url|string|是|要获取cookies所属的URL，建议使用完整的URL。|
 |incognito|boolean|否|true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。 默认值：false。 传入undefined或null会抛出异常错误码401。|
 
 **返回值：**
@@ -176,8 +176,8 @@ static fetchCookie(url: string, callback: AsyncCallback<string>): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:--------------------|:-|:-------------------------|
-|url|string|是|要获取cookies的URL，建议使用完整的URL。|
+|:-------|:--------------------|:-|:---------------------------|
+|url|string|是|要获取cookies所属的URL，建议使用完整的URL。|
 |callback|AsyncCallback<string>|是|回调函数，用于获取cookies。|
 
 **错误码：**
@@ -238,8 +238,8 @@ static fetchCookie(url: string): Promise<string>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:-------------------------|
-|url|string|是|要获取cookies的URL，建议使用完整的URL。|
+|:--|:-----|:-|:---------------------------|
+|url|string|是|要获取cookies所属的URL，建议使用完整的URL。|
 
 **返回值：**
 
@@ -304,7 +304,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
 
 |参数名|类型|必填|说明|
 |:--------|:------|:-|:------------------------------------------------------|
-|url|string|是|要获取cookies的URL，建议使用完整的URL。|
+|url|string|是|要获取cookies所属的URL，建议使用完整的URL。|
 |incognito|boolean|是|true表示获取隐私模式下webview的内存cookies，false表示正常非隐私模式下的cookies。|
 
 **返回值：**
@@ -923,7 +923,7 @@ static saveCookieAsync(callback: AsyncCallback<void>): void
 将当前可通过fetchCookie获取到的所有需要持久化的cookies异步保存到磁盘中。
 > 说明
 >
-> * saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+> * saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -982,7 +982,7 @@ static saveCookieAsync(): Promise<void>
 将当前可通过fetchCookie获取到的所有需要持久化的cookies保存到磁盘中。使用Promise异步回调。
 > 说明
 >
-> * saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookie，即使调用saveCookieAsync，也不会将session cookie写入磁盘。
+> * saveCookieAsync用于强制将需要持久化的cookies写入磁盘。PC/2in1和Tablet设备不会持久化session cookies，即使调用saveCookieAsync，也不会将session cookies写入磁盘。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -1625,8 +1625,8 @@ static getCookie(url: string): string
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:-------------------------|
-|url|string|是|要获取cookies的URL，建议使用完整的URL。|
+|:--|:-----|:-|:---------------------------|
+|url|string|是|要获取cookies所属的URL，建议使用完整的URL。|
 
 **返回值：**
 

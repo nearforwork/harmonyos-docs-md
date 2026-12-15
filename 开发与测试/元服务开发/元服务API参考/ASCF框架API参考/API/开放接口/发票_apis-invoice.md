@@ -10,6 +10,10 @@ has.chooseInvoiceTitle(Object object)
 
 **起始版本：** 1.0.0
 
+**约束与限制：**
+
+当前接口能力不支持在Car设备上使用。
+
 **参数：**
 
 参数为Object对象，包括以下字段。

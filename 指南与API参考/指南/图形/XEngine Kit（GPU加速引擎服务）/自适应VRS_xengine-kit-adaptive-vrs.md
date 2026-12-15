@@ -33,7 +33,7 @@ XEngine Kit提供自适应VRS特性，利用实时图像分析结果动态识别
 
 * 下面是基于OpenGL ES图形API平台集成自适应VRS的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/H_pvNir8RQ2LnmWLYi8Gdw/zh-cn_image_0000002801307906.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB452FD99D3145C29BE2D589EE7591E708869B3D14E2CF25EE675803CD40311D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Iyd4nsWDTTuRXqkESpmUdw/zh-cn_image_0000002834465917.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EEDB3512FCB0F63B472BAA7D67738187C7C5A0DF0755E00793CCC5630BF7834)
 
 1. 当用户在进入游戏初始化场景时调用[HMS_XEG_GetString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_getstring)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG_ADAPTIVE_VRS_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_adaptive_vrs_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS_XEG_AdaptiveVRSParameter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_adaptivevrsparameter)接口配置自适应VRS参数。
@@ -45,7 +45,7 @@ XEngine Kit提供自适应VRS特性，利用实时图像分析结果动态识别
 
 * 下面是基于Vulkan图形API平台集成自适应VRS的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/r3HaNr4CQ4eu8dYc8at5PQ/zh-cn_image_0000002801147964.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=53EFBE0749F4CC8D051F3BCC70AF60EF013A4648CD16EA287B4EE2FFE6D4903A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PT9Oi6vRTkWtInrbG8lZdQ/zh-cn_image_0000002806146164.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B874AD7646654F956B3C784BF35ABE105ACBD5247CAAE5CFEC3FA4B18DA5FC81)
 
 1. 用户在进入游戏初始化场景时调用[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG_ADAPTIVE_VRS_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_adaptive_vrs_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS_XEG_CreateAdaptiveVRS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_createadaptivevrs)接口创建自适应VRS实例。

@@ -77,7 +77,7 @@
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/XzVZI7SkTLef54YF1XE-rw/zh-cn_image_0000002801146350.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=610879259834B9B29C956B43985726680D57FC64C743637F426A072FC80927CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/-RkFLFeHQdyFL2wvWnG4nQ/zh-cn_image_0000002834464317.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2743ACC887B5EFCCA4A20E5A581FA9E1737513569B7320725BBC7CD9F97CC19A)
 
 * 需要注意this的指向。
 
@@ -137,7 +137,7 @@
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/-8SpyDryTDG7stCfBKbWWg/zh-cn_image_0000002829706207.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01D8FEDCFD96E3ECE5B8F4CF075952B0C951FA9FF8FB7F68AC01FD9FD951ED4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/GJqr0sVQTjSdLoIbq6YUIA/zh-cn_image_0000002806144564.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0470FD60F5ED1865BA569B3E8959CCF3B0AE22787CB6C568676DB5596EDF1238)
 
 ## 限制条件
 
@@ -208,7 +208,7 @@ struct Parent {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/ddj7_TkXRoWex3iGg5k3HQ/zh-cn_image_0000002829746151.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AF856DEC60EB98C393C21F010285A037958C540B254ED6FB7CCC2401000612)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qFQHUL0sSgW29KjuvV_qjA/zh-cn_image_0000002834384323.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16860879AAB0D5544D984A30F1B0DC0CC3C52F1945FD40A21BC04E0A5AE2FC0)
 
 ### 尾随闭包初始化组件
 
@@ -278,7 +278,7 @@ struct CustomContainerUser {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ON1eUTtZTOGLX6HYjrbX3Q/zh-cn_image_0000002801306296.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=064E8640FABE1CAC4F0933AB7460A4CA9B806B3B6787BE8D9B5CDD8B67702E01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/PKxW-mTqRtS0U_O6nPXk6g/zh-cn_image_0000002805984632.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF819CF41594E86BE9D962485E96107B505BE213F37554C0DD272CFE247E8967)
 
 可以使用全局或局部@Builder通过尾随闭包的形式对[@ComponentV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components#componentv2)装饰的自定义组件中的@BuilderParam装饰的方法进行初始化。
 
@@ -354,7 +354,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ZnNARgfISSmbuISGq9IMCA/zh-cn_image_0000002801146352.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C586027973A70D874DAD0F5F98BC6282A1ABCCE6EED28C489EB9EBE89C52872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/l400zQ9aQ3CCGmz2GZIqEg/zh-cn_image_0000002834464319.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=466586A1679B1D73438464B12F9243D1BF0F049EE712B9EBEA9062E52B26B3DD)
 
 ### 使用@BuilderParam隔离多组件对@Builder跳转逻辑的调用
 
@@ -472,7 +472,7 @@ struct HelloWorldPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/dhkSZzv6Ql2R2YCRU0Igqw/zh-cn_image_0000002829706209.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2606701B458954D95F479ED57C10617A574E5835ACB42CB032B13F86E687BEC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Sm21l_d9Qryo7bELEX9Bzg/zh-cn_image_0000002806144568.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD8E7021B43C39DA9FD4C0EDA29580B120026F1C99159707E57ED9DB887DB3A)
 
 ### 使用全局和局部@Builder初始化@BuilderParam
 
@@ -558,7 +558,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/2mUxi3OsSV6bMK18ii0dYw/zh-cn_image_0000002829746153.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE43AA30E0550D68005D67578362AB290999CAFDB6DD6C025B5BB95F13A17D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/vWdnFDZgShiyrnPEEVGpeg/zh-cn_image_0000002834384325.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D21DF3EE13E671238E7CE5ACBC76CEC71BD5029F8DDEB33175E353CBAEDDBF)
 
 ### 在@ComponentV2装饰的自定义组件中使用@BuilderParam
 
@@ -644,7 +644,7 @@ struct ParentPage {
 
 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/xhTDAVbWQba0Jjkj9q_AtA/zh-cn_image_0000002801306298.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE40E1D7678AAD6476DC963A54043FB08782AEBC6E10243EC5D88B01F88C1C90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iVcKJQePRIeTWT_ptEp8qw/zh-cn_image_0000002805984634.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8BD4D96A643F6FAF42B844ED6C53460CFF8579F411B8C80D7FAF7967E32027D)
 
 ## 常见问题
 
@@ -772,7 +772,7 @@ function globalBuilder() {
 struct CustomBuilderDemo {
   build() {
     Column() {
-      // 由于未对@Require装饰的变量ChildBuilder进行赋值，会出现编译和编辑报错。
+      // 由于未对@Require装饰的变量childBuilder进行赋值，会出现编译和编辑报错。
       ChildPage()
     }
   }
@@ -780,11 +780,11 @@ struct CustomBuilderDemo {
 
 @Component
 struct ChildPage {
-  @Require @BuilderParam ChildBuilder: () => void = globalBuilder;
+  @Require @BuilderParam childBuilder: () => void = globalBuilder;
 
   build() {
     Column() {
-      this.ChildBuilder()
+      this.childBuilder()
     }
   }
 }

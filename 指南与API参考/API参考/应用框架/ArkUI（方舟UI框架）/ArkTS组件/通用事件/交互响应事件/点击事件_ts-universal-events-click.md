@@ -272,7 +272,7 @@ struct ClickExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Mil27y1HSWeKxwEFNlKSLA/zh-cn_image_0000002829708653.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72C1C73D8193AE6ACBC03341C2BFE6BDE9C80E8E3E52ADE9353556C3A2AFBBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hSuUpx7pRaeuWreUpm49-Q/zh-cn_image_0000002834386765.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=250103654DBE683BF9EEC87EA7873C77E82E368BFAFDB2C7226CB6EF2A7829A1)
 
 ### 示例2（获取组件实时位置）
 
@@ -310,5 +310,5 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FQxcNz53SDKiNtfm3-hWkw/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1FF3732B57118EFD0C18DD1F4380C22DDBFBF50EA0A8315AC4D6085CB07ED6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/sAN4EJQ9T5ah5_1N0fgqhA/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAF9B9531F1A24EE0ECFDF49F3DA16F2D9C09AA035B10AB93F2C780091E4C78)
 

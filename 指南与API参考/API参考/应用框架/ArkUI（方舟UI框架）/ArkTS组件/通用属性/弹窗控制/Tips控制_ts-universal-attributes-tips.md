@@ -110,7 +110,7 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/vZpjkfN-QDqrIbqPfqdbMg/zh-cn_image_0000002801308836.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2D213CBA554B533A2A239818C861D0932BCE83779271E6449EABAEBDBEF498)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/4Rv5wEcGQEa-LJXYO5Tt3g/zh-cn_image_0000002834466853.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=33947742C548F7B9EB9822D1086B608CBA008D35C19AB0332E992A166A8458E5)
 
 ### 示例2（多个悬浮气泡的显示和消失）
 
@@ -152,7 +152,7 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ZfW3lpHGRuumCrg9b1PpNA/zh-cn_image_0000002801148892.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADD42CDE7A5BCCD5C8BB968FEDCC0658D6BE079A6B6159505AF1C99B7819C23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/y6YWaq81TpWZGTHCi2IQ_A/zh-cn_image_0000002806147098.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3F45A6FF2AB71415DD96E82856792E30B92844C4A4F49918DCEB6CE54C6BAB)
 
 ### 示例3（设置悬浮气泡的沉浸光感视效）
 
@@ -191,9 +191,9 @@ struct TipsExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/dwAgOptRQi-PCcJDhXX1Mw/zh-cn_image_0000002829708747.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A042E9BB74224BEA0977012557FCCAFC1D393485CDEE4869F5052861926774F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/d4U1wVzpQgimoJ8ROHvS2g/zh-cn_image_0000002834386859.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=82AB13F7FC3CA3F7895FDEDB071B82589811F1C43989997EF92AA46E8E47A463)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ziXv5nhLSemiHBDO3HRYHw/zh-cn_image_0000002829748693.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B43CA3EF55A6524BC67BD3393BBAD7B65564D243E70A62A610F453714DE6767)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/xIcYEdjhQnm-DJVRoeBE_A/zh-cn_image_0000002805987168.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7DA76FD0C55059EEC7021D1330FC11DAD88C8022F06F34B3BDD0F47E78E428B)
 

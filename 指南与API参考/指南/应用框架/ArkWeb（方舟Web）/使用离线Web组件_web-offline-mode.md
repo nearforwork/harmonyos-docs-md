@@ -13,7 +13,7 @@ Web组件能够实现在不同窗口的组件树上进行挂载或移除操作�
 
 如下图所示，在需要离屏创建Web组件时，定义一个自定义组件以封装Web组件，此Web组件在离线状态下被创建，封装于无状态的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)节点中，并与相应的[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)组件绑定。Web组件在后台预渲染完毕后，当需要展示时，通过[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)将其挂载到ViewTree的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)中，即与对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)组件绑定，即可挂载上树并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Oecn_ksGTiqxFbchlRY6ow/zh-cn_image_0000002829707141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E4B799CA5181065B3C870719F49A56F1D1AED8B6DAEBF9AD79D4A19131CD78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/GaylUW8LTMmsI556U-mqLg/zh-cn_image_0000002806145496.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=465C8BE6BAA7285779F9D67EDB940492E462A0A85F51275D13C3CFC2054CD633)
 
 ## 创建离线Web组件
 
@@ -625,14 +625,14 @@ onBackground(): void {
   * 第一个离线Web组件执行了预渲染，可以直接显示页面内容，比第二个离线Web组件更快。
   * 第二个离线Web组件是复用空闲的离线Web组件，其在UI页面的aboutToAppear的生命周期中动态加载这个url。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/x9wfHCX5SS6g-5PkurGUHQ/zh-cn_image_0000002829747081.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2C909C8EA6A5ADBCF4AA0B16185587C774D5E37DFC3501E5E4C21C9ECCA139)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/r3hGLHFiTlqXmesZFU6j5A/zh-cn_image_0000002834385253.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D9C08272E55F4B80D5CB7F0A9734BF3ABCE91EB471566D2B9DE34141F4C52DA)
 * Page2页面显示单个Web页面，使用复用空闲离线Web组件的方式加载指定url。
 
   * Page2页面可以通过传入参数加载指定url，并允许用户在加载后跳转到其他url。
   * Page2会在NavDestination的onWillHide回调中，让当前Web组件加载空白页并取消与当前UI的关联，为下次复用做准备。
   * Page2页面支持嵌套，即使有多层UI页面嵌套，由于采用复用离线Web组件的方式，Web组件数量不会增加。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Tb8gpL2AT72Ug7FYNLEgZQ/zh-cn_image_0000002801307230.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAA6CFDF4F665936ACD7D832C5AE7DF981C7C6B590A1CF37A249F1446EBAD078)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UjWB5RDeSpOr2kCOXDhAfA/zh-cn_image_0000002805985564.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4F73535B0C9BE8C1D114F5855DF494DE99559CE78344F9F24C01EBEC5B34D7)
 
 **完整示例**
 

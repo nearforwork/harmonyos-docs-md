@@ -26,15 +26,15 @@
 
 ## S
 
-### Sharing mode area；分享方式区
-
-通过HarmonyOS的包管理服务获取支持分享内容的目标应用，用于展示可分享的目标应用列表。
-
 ### Sharing details page；分享详情页
 
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gIX87kpySCqw4UOVGghOMw/zh-cn_image_0000002801148454.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1598ADF51682BB9E228F3B0DF823F0FDE2D64508B33D204452B4BAD87AA0B4A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/9mtV4R0wRvWrsjnM_g7NXQ/zh-cn_image_0000002806146654.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C581B5C94F086ECD697E13CA5DD0AA8D93A16205D34F04453D9E40D0B0B79DB)
+
+### Sharing mode area；分享方式区
+
+通过HarmonyOS的包管理服务获取支持分享内容的目标应用，用于展示可分享的目标应用列表。
 
 ### Source device；源端设备
 

@@ -723,7 +723,7 @@ error: fail to verify pkcs7 file.
 
 error: install parse profile prop check error.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/dzYDaf77RjCrxbnz3ZNfYQ/zh-cn_image_0000002829707505.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D111CF001E691058A70E8341D692935F4E5B55877B6AF4637F7A3BEE4C50EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/w7VXtQqRSKKXlACVwl_7AQ/zh-cn_image_0000002834385615.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A857739F813811FB99781233DACBC156453858205B44237901FAE97986E87FF0)
 
 **错误描述**
 
@@ -757,13 +757,13 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
 
 * 方法一：先通过[bm install -p](#安装命令install)命令安装依赖的动态共享包（HSP）模块，再在应用运行配置页勾选Keep Application Data，点击OK保存配置，再运行/调试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/7dFRfq5VToiM8ES4yFFRlQ/zh-cn_image_0000002829747445.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=53BBAE765CD2271613D9B175A033B9822EEDDE2D46A6618A77D8312A65BA4DE8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Ev0FIme7Szil1aQO3KonyQ/zh-cn_image_0000002805985924.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4B4068FBC29F598A306E61418D07AB870039FFFC7036DA374477B16166335F)
 * 方法二：在运行配置页，选择Deploy Multi Hap标签页，勾选Deploy Multi Hap Packages，选择依赖的模块，点击OK保存配置，再进行运行/调试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ykqnt5HMRtSY2N1ycaAK2A/zh-cn_image_0000002801307596.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4083437B7B5AB9F6366E739F280AA00A5972E7ED2720BFBFA2D14877D315224B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ysLzDBWrRvqvxFpZoeTh_g/zh-cn_image_0000002834465607.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9F6A237F3B98A5EB31CF37D913F6EFB9B0B3CF0002ECFCB97E49C1613371E9)
 * 方法三：单击Run > Edit Configurations，在General中，勾选Auto Dependencies。点击OK保存配置，再运行/调试。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dh43Wjd5SiydE7PCv7sZAw/zh-cn_image_0000002801147648.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE2A3CDBA6D1466F2532FCB31A2B04ADDA6DA22C9B57796E067EF44985E07A1B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lA30SBXPR9SYbTbh32eEcg/zh-cn_image_0000002806145858.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C3AE981E3282CE24176794772B945FFE8DF2FB7D372670B04E4BA422FA12AC)
 
 场景二：依赖的HSP与HAP不在同一工程内：
 
@@ -775,7 +775,7 @@ error: Failed to install the HAP or HSP because the dependent module does not ex
 
 DevEco Studio自动安装运行应用时，查看Run中的日志，如果存在remote_hsp目录，说明依赖集成态HSP，remote_hsp目录下的HSP文件就是集成态HSP编译后的包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gkI3QRCGTPqRc6MhtiChSw/zh-cn_image_0000002829707507.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=704A5070B16EE4002C0F5DA3050C221AC139BB88D28A96B1FEC0FD89737B427D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/yDeVCfm2TbmPyPdh002ruw/zh-cn_image_0000002834385617.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=531A15390A1C9F62D46EED02942F419D7704D4A642EFAFCCD860A0CC985C3122)
 
 ### 9568259 安装解析配置文件缺少字段
 
@@ -783,7 +783,7 @@ DevEco Studio自动安装运行应用时，查看Run中的日志，如果存在r
 
 error: install parse profile missing prop.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pPIA7GRmTnmi3ldKkqkVMw/zh-cn_image_0000002829747447.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=876AB01342AFA6299851B0FB2A933660EA9D3AC2EBE28033550DC6EB1ECF695B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/MGh2hT-CS2eAP7WSBHEJ_g/zh-cn_image_0000002805985926.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E65A97AF4F85FFEBA4E7C3CF0822A028E7420D5735A79BCDB9964986EDB2D5)
 
 **错误描述**
 
@@ -815,7 +815,7 @@ error: install parse profile missing prop.
 
 error: install releaseType target not same.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/-VLmdAbtTuC24lPibEfMXw/zh-cn_image_0000002801307598.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=03150F140F4AEF00C9F1794D99F1674FBF287EBEFCE353FF255D1DCEF47E5B13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9pubiudkSEWhinErY3lY2w/zh-cn_image_0000002834465609.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=721D16A55756A77DAA56F2FB76FF562B4458B7D6861B6B03FB889BF6729645EF)
 
 **错误描述**
 
@@ -1006,7 +1006,7 @@ error: install file path invalid.
 
 error: signature verification failed due to not trusted app source.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wVawbXhrSA-76MeImqCDRA/zh-cn_image_0000002801147650.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACED6E1A637DA6F27917805DDC493B8D8B28C0D847D87423B10E315E6DFC23EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/M4sgDv27Qeed7DyMROQ5ew/zh-cn_image_0000002806145860.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD80B12EDFA9C3F052AE3FFA52ACBB207BBBF93C792AAD45AA9C66DAE963A47)
 
 **错误描述**
 
@@ -1071,7 +1071,7 @@ error: install failed due to insufficient disk memory.
 
 error: install failed due to grant request permissions failed.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ZkFysXTbSEa7wyahMq6MdA/zh-cn_image_0000002829707509.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA77D8B0EBB73D52EBABA78B61AD865803BF2E686CD9A967F206A96C2B3CBCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Lyfahmx8SWOdCXJ4Tk7_dQ/zh-cn_image_0000002834385619.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D470AF7016AADCB5E19D94624BBAB593622D03355EE144CD8490FBFCF62272D)
 
 **错误描述**
 
@@ -1157,7 +1157,7 @@ SysCap不一致导致安装失败。
 
 error: install failed due to older sdk version in the device.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IzIa5WIpQmykaJE4wAFXYg/zh-cn_image_0000002829747449.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=071DCA4EADFF9C14DAE79753E8AB3A678C30775DF44EAAFA215FFB6FCEA2660E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/96oOgoXtSe-M7za6vKUb4w/zh-cn_image_0000002805985928.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A24B032A4361F01DF7164DFA5389C01B3888057F6438C981851996F26962E743)
 
 **错误描述**
 
@@ -1220,7 +1220,7 @@ error: moduleName is not unique.
 
 error: install sign info inconsistent.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/173JqbzsQEO6q0PKKT6Skw/zh-cn_image_0000002801307600.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D2648C62F896E3F84157E4054CB0C7A71721DD0E266858B068D79E71915E79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/AGOgReqRRLmU-by5myay2Q/zh-cn_image_0000002834465611.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB2E2713AFB3AD1A645E8F162BA0663405A27FCA43A8733D6B2B774D773311C)
 
 **错误描述**
 
@@ -1243,7 +1243,7 @@ error: install sign info inconsistent.
 
 error: verify signature failed.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EY5W7_g8RVOwoYeVGBsQUw/zh-cn_image_0000002801147652.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C74C71BF8ACAE23C72F63D1CFD64BC8EE867EE1D96C5B7D0D414A6C5DC3BE4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/vU8Y2dCYRkaer2ioJUm2vQ/zh-cn_image_0000002806145862.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC4EEA7FF5A386E0FB1D404D83D5EF13C0B5E2639D04A0079CC170BAB142D40)
 
 **错误描述**
 
@@ -1267,7 +1267,7 @@ error: verify signature failed.
 
 error: install permission denied.
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/OUja7IPJTd-jlgDwaAMwQg/zh-cn_image_0000002829707511.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=98ED3D5768882C1DEA6139124F1E3137648B8F8C358B2FCADBA6A7C0DAC46D13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/otm3kTdJSjmd3e0OZo9mVg/zh-cn_image_0000002834385621.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F04A489CA5CE9207C337174863010AF332C6C60A2CF1B61FA20AFFAC4C8786)
 
 **错误描述**
 
@@ -2304,10 +2304,10 @@ error: installd set selinux label failed.
 
 1. 确认签名文件p7b中apl字段是否有误。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Tyx5Fq5GRfq5Ls3MoXfNAw/zh-cn_image_0000002829747451.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=528B3413F00DA445A092178C954A52C9E118308C99BEFDA4879643D6111989AE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1C8ZLdwfTC-3QeRZSmGFtA/zh-cn_image_0000002805985930.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D1B57CF6E7DBB30B76A40C29D9D384B6D803C0D5A2F481FD7560A7988BDBF3)
 2. 若apl字段有误，修改UnsgnedReleasedProfileTemplate.json文件中apl字段，并重新签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/5B7CXuo0Q9eKsOwuL-8akQ/zh-cn_image_0000002801307602.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E505F235FCA2B4E1C37616646D6FAE525F7FFC4631054C99DF0DEB91D1A40187)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/nVx-a5BYTKCX9QMhdHN8-g/zh-cn_image_0000002834465613.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2292A6CEA5BF53C4A1A426C6FAC70872F11AFD3EBFA261CD33C0381DA2C39DE2)
 
 ### 9568360 安装overlay应用出现错误
 

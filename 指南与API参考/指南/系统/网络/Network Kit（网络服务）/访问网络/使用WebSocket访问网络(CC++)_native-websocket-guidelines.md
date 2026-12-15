@@ -325,7 +325,7 @@ libnet_websocket.so
 
    注意：如图所示，在add_library中的entry是工程自动生成的modename，若要做修改，需和步骤3中.nm_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/FeKqLZ8DTYOBB0lj7rWIxg/zh-cn_image_0000002829707385.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B585BC56EC1B19D0CE7A9A43100B8696D548E945E8419DF5B764E042F010588C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/syA6chzDRPOyfvu0LiX8Cw/zh-cn_image_0000002834385497.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80ED3EE4D1B56175C3AF1BB37F22E5ED8ADB5E0A14D80746A7D740709620CDF)
 7. 调用WebSocket C API接口要求应用拥有ohos.permission.INTERNET权限，在module.json5中的requestPermissions项添加该权限。
 
    经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
@@ -336,7 +336,7 @@ libnet_websocket.so
 
 2. 运行工程，设备上会弹出以下图片所示界面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/N3EK0drOQQyKPbezdjrLuw/zh-cn_image_0000002829747327.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=189C8F41046E96268CF33D67A446D29B2D219246E0D88573E9E8BEFF39B64B74)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Cs3NcWEQQWGqebXp8G3rug/zh-cn_image_0000002805985808.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF75DBCCC5338B5125CAF55C1C11FF5A6239482EED69729CFB35C3F9D7A4C6A8)
 
    简要说明：
    * 在第一行的输入框中，输入ws://或wss://开头的WebSocket URL。
@@ -347,7 +347,7 @@ libnet_websocket.so
 
    * 点击Close按钮，WebSocket连接释放，可以重新输入新的WebSocket URL。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BiAqXmx5QsSWlQGNR5CknQ/zh-cn_image_0000002801307476.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=5626F1AC97E1584DE345F56B19BBE3B0448727CA065BDD1EE43572244560D039)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2j_HcoMVT0afA8IrfW73cg/zh-cn_image_0000002834465491.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=00564AF2249761DB6CBFAE2103793DD9EF18A0AF5E8388570B02E04A8FFAFD2A)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NzMSFSZPRUaTCKxroLSc3Q/zh-cn_image_0000002801147528.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=41BA3A6146332E66EE86316870539BF6A2E5D44F7E69F43A6961D10967A9C0FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mAlwieWBTkCaq37UEs1cVQ/zh-cn_image_0000002806145742.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D931420CD81DECF8358E44C55E6E3DDD0814CCA3A9216D5240D5951888C43C4)
 

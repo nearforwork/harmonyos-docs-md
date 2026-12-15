@@ -63,7 +63,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/3Mcl3tc8Q3elC5jYJbZyuw/zh-cn_image_0000002801146294.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FCF258EEB1A9FB9E6CE768240A10A59AF61592CDA289F959C1D335F050CD7AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kpUrFblUSnq6GjmFMAJBUA/zh-cn_image_0000002834464261.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=041E12A0D6D93D6148BF1B6BF44451EF0B88DEE4D2C748D285C4AFBA83447B3D)
 
 要完全理解上面的示例，需要了解自定义组件的以下概念定义，本文将在后面的小节中介绍：
 
@@ -194,7 +194,7 @@ struct MyComponent {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/W9a4_OBsRSO3qYpNRV8g4w/zh-cn_image_0000002829706151.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5E17FA029233BD39624E8389AA05F5713B8647FEDCBBC4889A9C94E5984858)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/bC0RqnSHSCu72uyqHU8edg/zh-cn_image_0000002806144508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=917F3C264CE133194FFE48409F343639335A42DE839EF67A1AE1D2F5D1547B10)
 
 除非特别说明，@ComponentV2装饰的自定义组件将与@Component装饰的自定义组件保持相同的行为。
 
@@ -312,7 +312,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6JhZcBvCQS6_Cm7d9E6LAA/zh-cn_image_0000002829746095.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6A205B5F9BC8E2D5798BE833DEB04FC4CFDF1396489E5DF15ED4DC549D6CDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/6illuRMbSxm6vJ14bQNk2Q/zh-cn_image_0000002834384267.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0407A1EC89F0A6AD49ED01668B67877EF699F1D5EBC6E5267826B310CE3A40)
 
 以下示例代码将父组件中的函数传递给子组件，并在子组件中调用。
 
@@ -357,7 +357,7 @@ struct Son {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/4epQ3_34SYepm16mEVYLkA/zh-cn_image_0000002801306240.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE71600C31839CE55A92573CCE6C3D98EA5F8188CF9A0F195BFEEBE6EBF01C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7wz9DMeoTNG0swyOuungPw/zh-cn_image_0000002805984576.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D284F260DC5029894CB64610F2A03F7557F67E601143331182F1CAF4676DD21B)
 
 ## build()函数实现规则
 
@@ -555,7 +555,7 @@ struct Son {
 
   在ArkUI状态管理中，状态驱动UI更新。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bKTMXFPQTxOrb3QRpePHLg/zh-cn_image_0000002801146296.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA535A61670A2D4C52F8E49758414A70EF54311779F58412B7F5DA785C1AC0DB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/YdQyV0AtTCi8uyE100zHpw/zh-cn_image_0000002834464263.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=5508232968184C2702488E2AFB904C4EDB5ADCE6E09E445A8206C96FB70AB855)
 
   所以，不能在自定义组件的build()或@Builder方法里直接改变状态变量，这可能会造成循环渲染的风险。Text(`${this.count++}`)在全量更新或最小化更新会产生不同的影响：
   * 全量更新（API8及以前版本）：ArkUI可能会陷入一个无限的重渲染的循环里，因为Text组件的每一次渲染都会改变应用的状态，就会再引起下一轮渲染的开启。 当this.columnColor更改时，都会执行整个build()构建函数，因此，Text(`${this.count++}`)绑定的文本也会更改，每次重新渲染Text(`${this.count++}`)，又会使this.count状态变量更新，导致新一轮的build()执行，从而陷入无限循环。
@@ -617,7 +617,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qzPJ-lPMRGSlNBs0flq1oA/zh-cn_image_0000002829706153.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=616967DCE61D21E83B5F4D722D4FCE570AD77B7DC0B0BFDF5A20BC5FDE895541)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1IMBuDjdStmceJcl01cbHA/zh-cn_image_0000002806144510.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=912FD1983D7218D60EFB26AA52049FEDBE9085E123358849F07378E379EEFA9E)
 > 说明
 >
 > ArkUI给自定义组件设置样式时，相当于给ChildComponent套了一个不可见的容器组件，这些样式是设置在容器组件上，而非直接设置给ChildComponent的Button组件。渲染结果显示，背景颜色粉红色并没有直接设置到Button上，而是设置在Button所在的不可见容器组件上。
@@ -857,7 +857,7 @@ struct ExtraIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9xutefhYS7Kt6Z5-AEGpEQ/zh-cn_image_0000002829746097.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52DDA8A1104196B990C0662C2CD8E04F7DEC94D2F4C709CBBEE5760A7C04F24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mdNOXyXVST6Lv2gR-NJ9DQ/zh-cn_image_0000002834384269.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=32D92DFC0B6956BBEA87AFD50340CD0CBC90B4D1909600902BF219E3C53C1023)
 
 ## 限制条件
 

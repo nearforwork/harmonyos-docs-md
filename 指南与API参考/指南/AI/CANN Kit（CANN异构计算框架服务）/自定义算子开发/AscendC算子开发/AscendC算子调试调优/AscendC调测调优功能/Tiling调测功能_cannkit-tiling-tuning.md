@@ -18,10 +18,9 @@ Tiling是算子开发中独立且关键的部分，描述了Kirin AI处理器SoC
 当前Tiling调测通过mskl调测工具的mskl.tiling_func接口完成。开发者可在Python脚本中轻量化调用Tiling函数，无需依赖ACLNN框架。
 
 mskl调测工具的完整用法，请参考[Simulator仿真功能---使用方法-mskl调测工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-simulator-performance-simulation#使用方法-mskl调测工具)
-
-说明：
-
-当前Kirin芯片仅支持simulator（仿真）模式。
+> 说明
+>
+> 当前Kirin芯片仅支持simulator（仿真）模式。
 
 ### mskl.tiling_func 接口说明
 
@@ -96,9 +95,9 @@ Tiling函数的执行结果包含：
 
 5. 执行脚本。
 
-   注意：
-
-   请在成功部署算子到CANN后再调用，否则会报错。
+   > 说明
+   >
+   > 请在成功部署算子到CANN后再调用，否则会报错。
 
    ```shell
    sh run_mskl.sh

@@ -146,9 +146,11 @@ Current test case XXX not found in the test file.
 **处理步骤**
 
 * 选择要运行的测试用例，重新运行。
-* 在运行配置窗口修改Method name。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8HssnQq4T-OVTEZWxf0d5w/zh-cn_image_0000002792862574.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF5FA636FA43C288E2338E1CD74345D4C7C58CE75A4468C4BC67CCA3A1615E92)
+* 在运行配置窗口修改Method name。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/r0WDRpAdTh6xgVoghb765w/zh-cn_image_0000002792862574.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD268BC3C7C708040DD47C38F9BF57F521FC404D8067CB0FC7ECBE466C20E69)
 
 ## 00502002 找不到测试用例
+
+**错误信息**
 
 No Any Test Case Found In The XXX.
 
@@ -200,7 +202,7 @@ The current file does not have any function registered in the list file.
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DVoHrsUyQv6eg4hofoYewQ/zh-cn_image_0000002821742481.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=00099E3D6A494D74FDFBF0135EA1189E187CB6DED4B3E729BB2AA724C7A75B9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-40Go6OhTTyy1zr5bWW_ZQ/zh-cn_image_0000002821742481.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5BCB41F19163A93177F430B8ECAD9EA5C26222932B7051133F228F689888A8E)
 
 ## 00502005 测试包中的所有函数都没有在List.test.ets文件中注册
 
@@ -220,7 +222,7 @@ The current package does not have any function registered in the list file.
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/IrN28WHrR1O4FXifLiFUvQ/zh-cn_image_0000002821742477.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E18A0F2E7086F479F98BD9B2544109DAA66668455221DED565D9544FFEDF3D59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AUgfP8VNQuODod7_Ry0wCQ/zh-cn_image_0000002821742477.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD85D80B8DB5D2CE54A0C6650FE9AD3A44DA9274B4332B2679F9D2A8E588C86)
 
 ## 00502006 函数没有在List.test.ets文件中注册
 
@@ -240,7 +242,7 @@ The function where the suite XXX is located is not registered in the ''List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/fSFkcAu5RNyTQL9_C6Av8A/zh-cn_image_0000002821742483.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93BE4D52BAA431DB294AF97F30BF408EFD4A2255B304C6809F7FA2026859C5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/oaP_iyIjQMCN6A5Il110Bw/zh-cn_image_0000002821742483.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D426E641B8AAF0D80C02C04908B8889EC649FDCB43A323402151B1CBFF63F8B)
 
 ## 00502007 测试文件中找不到测试套件
 

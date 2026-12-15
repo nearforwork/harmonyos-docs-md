@@ -129,7 +129,7 @@ grid->SetRowsGap(ROWS_GAP);
 
 如下图在前面创建的6行*4列的网格布局中放置了一些子组件，其中"0"占据2行4列，"1"占据2行2列，"2"占据1行2列，0和1之间有一行空行，模拟页面放置不同大小卡片和图标的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7g-fQqC7TGCxoYUD01v83w/zh-cn_image_0000002829746879.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=84BE7AAAA54ED1C778CC6F65658F9C6D4A2D0BAB70C2BD215E9129DC15930980)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/DImMglp8TPqtXDvDVfy_dw/zh-cn_image_0000002834385051.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C08DF6F186409E748929362C7242AF674512564BF95209B66BDB58242F03B0BD)
 
 通过[OH_ArkUI_GridLayoutOptions_RegisterGetRectByIndexCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-grid-h#oh_arkui_gridlayoutoptions_registergetrectbyindexcallback)给网格组件设置用于获取每一个子组件位置的回调函数，开发者可以在该回调中指定每一个子组件所在的起始行号、起始列号、占用行数和占用列数，即[ArkUI_GridItemRect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-griditemrect)。上图布局可以通过如下代码实现。
 
@@ -166,7 +166,7 @@ grid->SetRowsGap(ROWS_GAP);
 
 如下图模拟了分组展示图片或文件的场景，其中作为分组名称的子组件占据一整行，其他子组件占据1行1列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/3sa062fMTWmNNbCbThSv0Q/zh-cn_image_0000002801307028.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=14874DFFACFBA1712F2716BB53A3B4C94909CF27C2F21EA5000486464EBB33E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5a1LKMrxTfisDFFztH_vng/zh-cn_image_0000002805985358.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A84332A24D57117E05BCA248CC6FF2ED07C8CA0C7950BF60A31A9246199F36)
 
 纵向滚动的网格布局，只需要设置列数，无需设置行数。
 

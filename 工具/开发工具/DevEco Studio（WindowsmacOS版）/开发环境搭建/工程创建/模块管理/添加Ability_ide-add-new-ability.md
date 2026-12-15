@@ -15,7 +15,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability**。
 2. 设置Ability名称，选择是否在设备主屏幕上显示该功能的启动图标，单击**Finish**完成Ability创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZMTHLMQmQmykkefFtQnryw/zh-cn_image_0000002792864004.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A094E730226C30E7A72C9825B981177D197AF79CBA9719369C7824C9445CABF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/gwz-I3LaQauFCYMelZJT0Q/zh-cn_image_0000002792864004.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0FF8F5772E712F70F9B8754B7B6709D0636F44E0DEF72D415ED56B7CB28EBF8)
 
 ### 在模块中添加Extension Ability
 
@@ -37,11 +37,11 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
      * **EmbeddedUIExtensionAbility** ：用于提供[跨进程界面嵌入](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/embeddeduiextensionability)的能力。
      * **WorkScheduler** ：用于提供[延迟任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/work-scheduler)的相关能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Ex_JgrA4T1CH6FfR62AW5g/zh-cn_image_0000002793023964.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6CD480B4C3A948315A84E17B26CD8C66EBB22D74D44C698D136A9E414C868F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/hsReTijATiWD15sc1csAmA/zh-cn_image_0000002793023964.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D570156DFA126A837960CC09CDE714872C862AEB91E8573F980C4032878969)
 
 2. 设置Ability名称，单击Finish完成Extension Ability创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/5L4hrB8pSAyKaWu_uLuTwQ/zh-cn_image_0000002821743907.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A315A4B88F0E53E44AF6CDD254282AF3722A03B0EE1DFBC9DFE42E9EE108D97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wHN2wSwMRFGr8iTmuFBOsA/zh-cn_image_0000002821743907.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=12EAECB6692CBE88CB457828FF276F95BD56A1204504DABBE18B4826D4CD9F0A)
 
 ## FA模型添加Ability
 
@@ -49,7 +49,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability**，然后选择对应的Data Ability/Service Ability模板。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WwtEFXNVQZWz2nAADgQxBw/zh-cn_image_0000002821823911.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1478312F09E8AE3B4FD6F29DB5096AF33A6825CD2ECD64036FFEE888A0A77E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/iIDf0GkmT5uOwjrlsX2YwA/zh-cn_image_0000002821823911.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA11651F35F50544A95711AAF28CC02B0AF05D67B91A97C0EE4FDDD5A3C08ABF)
 
 2. 根据选择的Ability模板，设置Ability的基本信息。
 
@@ -62,7 +62,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 
 1. 选中对应的模块，单击鼠标右键，选择**New > Ability**，然后选择对应的Page Ability模板。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LgmqpX_sQ3uW8SW8mCB40A/zh-cn_image_0000002821823909.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A88B4B20E89B94F6FF3BBC59F6A67A7016CB28B05A8A31FA356E8E08BFBF589)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JzmB7nICRu2240LDAFG2Fg/zh-cn_image_0000002821823909.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=43338B90900B6115D4E9919BD231DA7234DFC5318679B439FC0E2F79163FA1AC)
 
 2. 根据选择的Ability模板，设置Ability的基本信息。
 

@@ -6,13 +6,13 @@
 
 表示为3×3的矩阵，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/XMH0zLlFRimqiQEUMZanPQ/zh-cn_image_0000002801310282.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A382EC73A21FBADDBFEB682702D1997DAB38306E0EC6D9758D122305A834F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/L-ZoRWvPQHywyWlKOmKsYA/zh-cn_image_0000002834468243.png?HW-CC-KV=V1&HW-CC-Date=20261215T061741Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA40771A3D5E297FDFE1F42C43624DAC488FB06AE62300C366C71FC967D01B4)
 
 矩阵中的元素从左到右，从上到下分别表示水平缩放因子、水平倾斜系数、水平位移系数、垂直倾斜系数、垂直缩放因子、垂直位移系数、x轴透视系数、y轴透视系数、透视缩放因子。
 
 设(x~1~, y~1~)为源坐标点，(x~2~, y~2~)为源坐标点通过矩阵变换后的坐标点，则两个坐标点的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/j_dNqF5GT6in8STTphadyw/zh-cn_image_0000002801150334.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=37ECD04C98A5A4330399317E28A4D4A2449DF772DBAE41F0927D444DDFF4D11F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/cYF94SlKQdGFoVD-WfEWog/zh-cn_image_0000002806148486.png?HW-CC-KV=V1&HW-CC-Date=20261215T061741Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69FB194A18EE2606F13C73060AB2AE65B43438A21CAC881310F43D458F08E7F)
 > 说明
 >
 > * 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -1037,7 +1037,7 @@ mapRect(dst: common2D.Rect, src: common2D.Rect): boolean
 
 将目标矩形设置为源矩形通过矩阵变换后的图形的外接矩形。如下图所示，蓝色矩形为源矩形，假设黄色矩形为源矩形通过矩阵变换形成的图形，此时黄色矩形的边不与坐标轴平行，无法使用矩形对象表示，因此，将目标矩形设置为黄色矩形的外接矩形，即黑色矩形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/F4TofwicQjSpw9oR8IiMZQ/zh-cn_image_0000002829710193.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D874547C1DE34AF25D8168BA4E3C3B643C64AD83277B4C09FCD9E7C00442577F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Mrx3NwxXQXaDes23R3sIPA/zh-cn_image_0000002834388247.png?HW-CC-KV=V1&HW-CC-Date=20261215T061741Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2A2408EB82679BBB84AE2D4EE8A42C46D9E5882FB49EFFF775A08044AD787F)
 
 **系统能力：** SystemCapability.Graphics.Drawing
 

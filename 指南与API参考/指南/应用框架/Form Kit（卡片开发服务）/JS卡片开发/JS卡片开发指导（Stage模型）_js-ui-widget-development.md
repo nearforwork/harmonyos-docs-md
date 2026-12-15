@@ -373,7 +373,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lsKwXFyDRsGL2iZfFEBuxA/zh-cn_image_0000002801147394.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E62F888F2A6AB558DF57DD4E1CB5945F5D399B300F7565F65B89F7EC15E6A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/cKltOw0FTc-Q-iPI4Oe6BA/zh-cn_image_0000002834465357.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1386DEE178274E9D11887666EA38416BF9EDB82F63697260954C49EED5C73B8)
 
 * HML：使用类Web范式的组件描述卡片的页面信息。
 

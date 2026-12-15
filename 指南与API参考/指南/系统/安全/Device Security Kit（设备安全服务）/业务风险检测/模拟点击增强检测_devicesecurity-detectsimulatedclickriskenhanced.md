@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/cQwiy-CBS2KfGVm68NLVIg/zh-cn_image_0000002829747293.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CE8B38EC94F0743EAA16EFEFA93E3E1AAD06AEF76CA3139B8E796A3CE5FEC1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/l8_gsdvYT4ib8AsjKRNFeg/zh-cn_image_0000002805985776.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C606822519FA9F1F58C80825FAA4AD03BB0A882F6E64D684F0E59CA68C13A1)
 
 **流程说明：**
 

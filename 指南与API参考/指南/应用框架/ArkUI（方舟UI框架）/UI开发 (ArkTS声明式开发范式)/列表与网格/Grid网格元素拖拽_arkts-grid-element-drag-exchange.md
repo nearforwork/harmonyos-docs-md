@@ -6,7 +6,7 @@ Grid网格元素拖拽交换功能在应用中经常会被使用，如当编辑�
 
 Grid网格布局一般由[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)容器组件和子组件[GridItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-griditem)构建组成，Grid用于设置网格布局相关参数，GridItem定义子组件相关特征。网格布局中含有网格元素，当给Grid容器组件设置[editMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#editmode8)属性为true时，可开启Grid组件的编辑模式。首先，开启编辑模式。然后，给[GridItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-griditem)组件绑定长按（[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture)）、拖拽（[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)）等手势。最后，需要添加动画属性[animateTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#animateto)，并设置相应的动画效果。最终，呈现出网格元素拖拽交换的动效过程，如下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/etTGHDwsQsSpUHRbcgHVGA/zh-cn_image_0000002829706555.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F9147E23DB4DF22B417D8118AC8DB4DC7CF3431C8599ABDB329553C6041AC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sGXXd0dHToiHBeZLmy6dlQ/zh-cn_image_0000002806144914.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5CF4574546EC6C15135A0B81AC98649F899B57147319C10B5149ADF4220985)
 
 ## 实现原理
 
@@ -38,7 +38,7 @@ Grid网格元素拖拽交换功能实现是通过[Grid](https://developer.huawei
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2swzENpzSYOJfAI0aDV-Hw/zh-cn_image_0000002829746499.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=380B8D218438A2EBAF03C6544C0F0F736DDCB363EE29954A9C365976A96DFB0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/C3Iru9gCSOG8NqAx0QZYFA/zh-cn_image_0000002834384671.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C644C602463145E26E7703DF41C600C3A5A033B17DDDD099D0BA7A6155A17848)
 
 ### 开发步骤
 
@@ -105,7 +105,7 @@ Grid网格元素拖拽交换功能实现是通过[Grid](https://developer.huawei
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/fQ5WRNLTRFiNj0h3aTn8Pw/zh-cn_image_0000002801306642.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73AFA1FFF8663B86E8F48A63A971A6E22C71A4FAD29E00FCD6FCC30925A66FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qc5t_QqNT_W8La4-Kg6FYA/zh-cn_image_0000002805984978.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4ED20C6660D16144BCE78187CFDF50B4750F4E40990D19076A9B09CD878976E)
 > 说明
 >
 > 当前方案仅适用于页面包含一个较大网格元素的布局。
@@ -327,7 +327,7 @@ Grid网格元素拖拽交换功能实现是通过[Grid](https://developer.huawei
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UpOpZaRFTTKiTpsdQuP9bw/zh-cn_image_0000002801146700.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B0FBF3EDDA324BF6B2BE2AD59C981EFE2C84375D11D815835086931C94828D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Z6aZWClMQqCeIoy04N_cTg/zh-cn_image_0000002834464665.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D85E561F66899DFCF2A0E431C684EEA9277045161F6805D8D37C8EEE246C377E)
 
 ### 开发步骤
 
@@ -539,7 +539,7 @@ Grid网格元素拖拽交换功能实现是通过[Grid](https://developer.huawei
 
 示意效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1Iykk6iwRAWYNAz9bCquGg/zh-cn_image_0000002829706557.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=26AC6FE316AEA13BE1830927CB1EB34F1DAA2C513C80FBF230875A07F9C7D229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/x_zxhN1YSo-b5PIdK2XfEw/zh-cn_image_0000002806144916.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F508B48A1A5BD05A9B5A4E2AB1DA3E2341F56330EBDEC9F75F8AE8271E6BA68)
 
 ### 开发步骤
 

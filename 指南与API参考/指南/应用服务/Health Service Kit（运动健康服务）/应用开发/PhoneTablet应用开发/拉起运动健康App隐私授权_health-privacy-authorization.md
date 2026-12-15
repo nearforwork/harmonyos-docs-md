@@ -10,7 +10,7 @@
 
 1. 在module.json5文件中增加querySchemes字段，并在列表中配置"huaweischeme"。"huaweischeme"为需要跳转到的运动健康App首页的scheme，页面参考如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/NiaC1DyESvW4T5u9k1BmKQ/zh-cn_image_0000002829747949.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=5478C06A61AAB2A8516A63BC41251888B2689D85B00FBF1E7FAA1A37CED2D2CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/t9gTi_EqQZS9K0pGhobEqg/zh-cn_image_0000002805986424.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3CF425C76B49E6B7B51BC8E34BCC4FFCF87A910D706E82FE41F3703E7171E8)
 2. 导入相关功能模块。
 
    ```typescript

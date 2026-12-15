@@ -24,7 +24,7 @@
 
 如需要生成及下载账单，需商户在[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)入网时设置的管理员先在"[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/) > 商户中心 > 产品功能 > 功能设置"中开启"账单接口获取开关"，开启后**次日开始生成**前一日的账单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iq8QZQb2QfelAboee2YuZg/zh-cn_image_0000002829708181.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=5636FC84138240C3019716163687614FC10EA3B21E87944CCBEAD73BB4305A08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/F6SHdifYRS-ymQ-b4F08qg/zh-cn_image_0000002834386285.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5459A887B1EC329D4CE4FAB0588251125635187C8AB263613993BC9CDDCF86)
 
 涉及商户：直连商户、服务商、平台类商户
 

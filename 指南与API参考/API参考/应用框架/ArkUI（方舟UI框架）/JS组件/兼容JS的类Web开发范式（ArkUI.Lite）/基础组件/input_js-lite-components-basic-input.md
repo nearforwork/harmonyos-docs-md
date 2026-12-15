@@ -98,7 +98,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YAA3f5_VQXqMMlzpt2aFeQ/zh-cn_image_0000002829709669.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDEF791BA3872F966B79F332D8B4C2034F0B1D6500D5A787BA7DEBC2EF61FF40)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/xSkM6t_VS4icXCLJbHKjpg/zh-cn_image_0000002834387781.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CDA2D214E38F61B3543DAB2AE9C706E7AB1342B7F160F9710FC383789B9006)
 2. type为checkbox
 
    ```html
@@ -139,7 +139,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BvMXymzuRNiPUSuXkBwj6Q/zh-cn_image_0000002829749615.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DA7DF2E33F6F51DAF6270BFBBE1C9A30E081301D864432DE10AF1670A70B13)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YTWjnPmXT5S9k93kZUJaHw/zh-cn_image_0000002805988090.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=806CAC95CA1848299FAAFA274ACE5C47A0B555268F39EFDF5FA9F51A3AC5F96C)
 3. type为radio
 
    ```html
@@ -183,5 +183,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3kGt6tX0QjiHaRrI9UbQYg/zh-cn_image_0000002801309762.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7A5C31905776A77CC9CD380706B3188F8BDC48D2ED4495871A7866DCD3C509E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ohEyKeYLSteqRSZXBy2ztQ/zh-cn_image_0000002834467781.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00966F5B39EA1236A693F0B445C4816D319B42CA4EC28B0061C8E649BB63896)
 

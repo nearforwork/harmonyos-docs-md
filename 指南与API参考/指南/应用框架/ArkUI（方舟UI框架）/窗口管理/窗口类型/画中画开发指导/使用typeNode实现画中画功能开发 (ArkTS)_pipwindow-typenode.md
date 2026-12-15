@@ -693,9 +693,9 @@ export class PipManager {
 
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/duyPqRVVSPCZbb1hE_y1Jw/zh-cn_image_0000002801307148.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=090CF58919B399837011A1C71E4FA8A7F6B8900297614F15A688679AC1D3986B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a3uNTSjWS0q3zz956nPXcg/zh-cn_image_0000002805985480.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCF7D62C7047076204DD4EDFE7FB8D35FA287CC975A375885AC4B705EA5D9E0)
 
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ufUeuI8vTU2E0sB9z1KOQA/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=076C7533E3C81A49FCB00919938AB9C9E7FF42F62FB6C0586F36038ABE6EB312)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/m9YQJRSNRRChIlgmkw-Gdw/zh-cn_image_0000002806145414.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F31DB15CA84218847104934231F31612F21782C0D9D78F1438E529E2F86C3E)
 

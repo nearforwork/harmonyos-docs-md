@@ -99,7 +99,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Rz-m8J1RStejIQ4bln1Kgw/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=651050F8C3CAD08C24F5AF0B248575563E77847ADF81F64C464DB767AA640839 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/swH580vgRF20GcItu-8xAw/zh-cn_image_0000002793023886.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=37315334F706C5AE19488FAA1FD848122C3613F0E9870550946EB08255553F9A "单击放大")
 * 查看当前项目安装的**某个**三方库的依赖关系
 
   执行以下命令：
@@ -110,7 +110,7 @@ OHPM客户端从5.2.0版本开始，可以在 list 命令后面配置 -r 或者 
 
   结果示例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/eFVFvk24RaqccUvfg8he_Q/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=340FE6F8ECC96FECD87AC2E4AC8AAADE6C34DB87C50FF85318CBA4B410A69280)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/N8-VddDOQTSUoBGcjcxgag/zh-cn_image_0000002792863930.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4757A1A6AD47A7706530A32BE2CDEA5804DB20952581E1018C45D8CA9707562D)
 * 查看当前项目所有module安装的**所有** 三方库及依赖关系。
 
   执行以下命令：

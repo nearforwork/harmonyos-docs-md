@@ -6,7 +6,7 @@
 
 编译报错如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/154LxDP3S7aKLhjDaJu02w/zh-cn_image_0000002829237057.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE74145039F98B7BB46E78C6D57C873516536C54DF54133F2B690FF71D62D5F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/sdZicUJATNiBtuKVlhzXXQ/zh-cn_image_0000002835582929.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=82541D089385AE34529F7A917AE39ADD5C2815A27BC14E918416503456905F5B "单击放大")
 
 **解决措施：**
 

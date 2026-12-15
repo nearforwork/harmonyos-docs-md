@@ -20,7 +20,7 @@
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cjSz02I8QU69x3DIxt7AtQ/zh-cn_image_0000002801310318.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D41DC9F2822D5595B04837D3E314DCAF740759DC4B689E54E970572EF1F928E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Qs6gzOn8S36nVKa47e0bQg/zh-cn_image_0000002834468279.png?HW-CC-KV=V1&HW-CC-Date=20261215T061749Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE49814BE69C248922C1969D9373BCCBC56D254AA779C894A60C6948FA39E86A)
 
 1. IAP服务器发送退款请求关键事件通知。
 

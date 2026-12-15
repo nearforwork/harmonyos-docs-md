@@ -2,11 +2,11 @@
 
 NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编译脚本和编译工具链的集合，方便开发者使用C或C++语言实现应用的关键功能。NDK只覆盖了HarmonyOS一些基础的底层能力，如C运行时基础库libc、图形库、窗口系统、多媒体、压缩库、面向ArkTS/JS与C跨语言的Node-API等，没有提供ArkTS/JS API的完整能力。
 
-运行状态，开发者可以使用NDK中的Node-API接口，访问、创建、操作JS对象；也允许JS对象使用Native动态库。
+在运行时，开发者可以使用NDK中的Node-API接口，访问、创建、操作JS对象；也允许JS对象使用Native动态库。
 
 ## NDK适用场景
 
-**适合使用NDK的场景：应用涉及如下场景时，适合采用NDK开发**
+**适合使用NDK的场景：**
 
 * 性能敏感的场景，如游戏、物理模拟等计算密集型场景。
 
@@ -14,7 +14,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * 需要针对CPU特性进行专项定制库的场景，如Neon加速。
 
-**不建议使用NDK的场景：应用涉及如下场景时，不建议采用NDK开发**
+**不建议使用NDK的场景：**
 
 * 纯C或C++的应用。
 
@@ -48,7 +48,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * build目录：放置预定义的toolchain脚本文件[hmos.toolchain.cmake](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-ndk-overview#hmostoolchaincmake简介)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ItcuBvd5QuSxAChgko3FMg/zh-cn_image_0000002829708479.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5273250B456A59295274F6F5AD89BB227785AE48302563A8EC8F4E668A4EA57)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q-pi_aE8RiSaf_urdNP7iQ/zh-cn_image_0000002834386587.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCDEEAECBAA81972E0545C7C7F0F72A402B9DF324287567AD67E0954225BD2B)
 
   CMake编译时需要读取该文件中的默认值，比如编译器架构、C++库链接方式等，因此在编译时会通过CMAKE_TOOLCHAIN_FILE指出该文件的路径，便于CMake在编译时定位到该文件。
 * build-tools文件夹：放置NDK提供的编译工具
@@ -63,7 +63,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * llvm文件夹：放置NDK提供的编译器
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ibgiQCq3R6G2596pP51sOA/zh-cn_image_0000002829748423.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34028A19EE9ECE64151AE042A305A469228F6934569180AF00BA1DAAFB8D35B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-7-HYBiMQPum0jRJhAlSdA/zh-cn_image_0000002805986898.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE70F62AB8DA63C83E58E299B9C8DDFACF70F26F611EAC79969BACABE6D389E8)
 
 ## NDK常用模块
 

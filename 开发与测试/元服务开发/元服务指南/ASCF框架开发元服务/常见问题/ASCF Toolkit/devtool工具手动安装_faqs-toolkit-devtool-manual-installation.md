@@ -4,11 +4,11 @@
 
 devtool工具安装失败，例如下图中的错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Eg8WPdWQR1KR7TS-KHgQog/zh-cn_image_0000002829117121.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3ADA4D4189C00803595BCFE4074D9F72350883EA4DA32296924ED9444D1A9D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/-FOnlZ7ASpCS8OIYU4-tkw/zh-cn_image_0000002807143282.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1D3FB1A4F8466E2D9D15FDCB8C47D8F10FC16D116146C4EB57549C6BBDD12E "单击放大")
 
 或者
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/BehpkpPAQGKVa8BHFNh7lw/zh-cn_image_0000002800717184.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7E7B8DD2468D710D068B130FBF2B846970979F3E808D0DB847C80088D51E76 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/eiOZZ5-IQ76YbK_i6kHY_w/zh-cn_image_0000002807303216.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C7EA9AC866194F20297C71572E150F541476C5D2CE57D4026F653BB9A0C627 "单击放大")
 
 **解决措施：**
 
@@ -24,7 +24,7 @@ mac："/users/你的用户名/Library/caches/ascf-cache"
 npm install chrome-devtools-built@1.20253003.0
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/z8ecW_6GScyJGFdthVyB1w/zh-cn_image_0000002800557250.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=505BB1309CCDC07A658F521E2AE24F619BC9042DEFD2F3F244E0EC95906B2BBC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2vu3SWmoQ8OFrVfDdS5g5A/zh-cn_image_0000002835422947.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=95903BEACE455DC64641733CEC387AFFE4CA5C8AF7839C7D3BBD787D5EE10882 "单击放大")
 
 进入到"node_modules"目录中，将"chrome-devtools-built"文件夹重命名为"chrome-devtools"并复制到缓存目录下即可。
 

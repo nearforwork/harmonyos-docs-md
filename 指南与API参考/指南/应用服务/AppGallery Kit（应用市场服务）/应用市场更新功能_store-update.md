@@ -6,11 +6,11 @@
 
 当应用启动完成或用户在应用中主动检查应用新版本时，开发者可以通过本服务，来查询应用是否有可更新的版本。如果存在可更新版本，您可以通过本服务为用户显示更新提醒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/RZVe7e96TOa0loAyYk0ADA/zh-cn_image_0000002801307954.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E729A6B7DA69F79FE5DD96E33C3BE82F6FE90520B43ED384EF0D747116C16E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/dFpO0NHLR9-ZWgut-iN_sw/zh-cn_image_0000002834465965.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE0FCE7AB73453957ABBFFD0C288F6DF3FFC7614EF66CAB0BB6B835AA763BB9)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1DrQwRTxSWOM7yeB9X3NQg/zh-cn_image_0000002801148012.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CAE09FA6392E55D2A2C0A4725D5B8C2D9F162306B96F77865346E7719D32CB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0nnOEpAPTbagvFjBy_5_sA/zh-cn_image_0000002806146214.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=789C33E6EA999A0049E4B0217BC0F105F4E017C61322AEEC70251AF4178AA794)
 
 1. 应用调用检查更新接口。
 

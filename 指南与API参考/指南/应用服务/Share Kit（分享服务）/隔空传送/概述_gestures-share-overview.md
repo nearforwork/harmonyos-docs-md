@@ -4,9 +4,9 @@
 
 Share Kit新推出隔空传送分享，支持用户通过"一抓一放"实现跨端传输。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/YR6UiWk3Q22ULKoGQDBRig/zh-cn_image_0000002801308392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96C811AAD6664322B7713502CF4E2A0128690A0E0F9C4E0D0B991D326C915F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/--bod7GNSsavalhwAhd3Fg/zh-cn_image_0000002834466405.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=A67110D3663563FD5BC551310136EE6320BB04BBFE027AFE8EF6DD53838309EA)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GIL3zXn1SW2nInF9wyMxOQ/zh-cn_image_0000002801148452.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=84377366FE377290C13FDCC724DF9493FC624427B30BBCEE2E47CEF1152289D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/tIt_hcJzTv6dudU3dld9iw/zh-cn_image_0000002806146652.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2CC757B84A7A1FCBF8705E25EA0FCE143874804EF501A8A92E2E97968E53E5)
 

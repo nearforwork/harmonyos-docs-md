@@ -17,7 +17,7 @@
 
 **目录差异**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/I1QEDcpxQhuiQytbZFPM_w/zh-cn_image_0000002801146290.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53ED034D352C81B358EDCFAFB6EE85EE9D0A86E596AA223E29697400D5301AE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Qf3zOs4ZTfeMmEORUvMWlw/zh-cn_image_0000002829706147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A7596023C85D7DF21EE0B9776FC36F829F068A2C328796563288AD7C67360C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/YWkq_yoXTuy9A1edMDZjIQ/zh-cn_image_0000002834464257.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE91BF7F98C7824118674BC75AADA5214CF345D209B4CECF2E8250954392E71) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lACAqeBmQH-GlHdndqAgsw/zh-cn_image_0000002806144504.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE95613364EA9BD94F6865D04806DA41F3D27DEFCF51DB4E140D1E0917177A2)
 
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfuscation-guide#查看混淆效果)。
 
@@ -217,7 +217,7 @@ callargs2 0x2e, v2, v3
 * 混淆后的文件目录：build/default/[...]/release/obfuscation/obf。
 * 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ErHsa9D9QISM-cdYsVr2iw/zh-cn_image_0000002829746089.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6453C80AAF726515C9FE4E5DB5B83BF75CFD2E590866FCEF34832D85079FBCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jjPtprQ5RSuOtnI3WnqJog/zh-cn_image_0000002834384261.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E54364F1278CC6AB0681C5C3BBD8C9A1BFD4619BC1804171E9EBF442446B75)
 
 * 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
 * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
@@ -510,7 +510,7 @@ city1
 
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XO1FWsHfSMKw3woGCxpx3A/zh-cn_image_0000002829746091.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F480521D810633BDD5C8FB20CE4E9432B48E28B435F64AF53809A6ED97BDA42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2gU1bcXkRLmCAaMqcmP_Ow/zh-cn_image_0000002834384263.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C78889237FF1CE13DFAA3382ECF3E02BE8EAF0688B14A229D09C8CA00E83949)
 
 **案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错**
 
@@ -636,7 +636,7 @@ declare a2 {
 
 ```txt
 Error message: is not callable
-Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1。
+Stacktrace: Cannot get SourceMap info, dump raw stack: at anonymous (ads_service|@hw-ads/ohos-ads-model|1.0.1|src/main/ets/annotations/FieldType.ts:6:1
 ```
 
 ```js
@@ -682,7 +682,7 @@ person["myAge"] = 20;
 ```
 
 ```TypeScript
-// file.ts
+// ExportInterface.ts
 // 混淆后
 const person = {
     myAge: 18
@@ -698,11 +698,11 @@ person["m"] = 20;
 
 ### 开启-enable-filename-obfuscation选项后，可能会出现的问题
 
-**案例一：报错为Error Failed to get a resolved OhmUrl for 'D:code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'**
+**案例一：报错为Error Failed to get a resolved OhmUrl for 'D:/code/MyApplication/f12/library1/pages/d.ets' imported by 'undefined'**
 
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/skexhHxLSJO48BGiHTESgw/zh-cn_image_0000002801306236.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DED46500C74F13E3441F7D16E9295DB3EF34E23A162C537CE9093555E711BB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/OdCr5AI6SZuIGfjy9P1Xpw/zh-cn_image_0000002805984572.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A68986CFF048CEF35270D9755EA417D9C1EB9532D89DFD896BBF99AE30856E)
 
 **解决方案**：
 

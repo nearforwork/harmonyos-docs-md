@@ -36,7 +36,7 @@
 
 如下为音频流管理调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/W5MK33_pQbq8T7sRgkTmTQ/zh-cn_image_0000002829707531.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4E24B2FC46BF8C27F77DE36C8F5A654A63BC9FC3F41AED984D6426275AD25A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/q8uP2MOxT4mih93yZ9p0hA/zh-cn_image_0000002834385641.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D6AD800DEC0AC47B63C80E97A1C5977CB83A709C5C16717D6003DD540BDE80)
 
 在进行应用开发的过程中，开发者需要先调用[getStreamManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiomanager#getstreammanager9)创建AudioStreamManager实例，进而通过该实例管理音频流。
 

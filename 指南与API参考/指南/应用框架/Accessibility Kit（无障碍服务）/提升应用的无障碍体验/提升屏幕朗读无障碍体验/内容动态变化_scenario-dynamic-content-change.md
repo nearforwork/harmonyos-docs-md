@@ -4,7 +4,7 @@
 
 界面上重要内容在动态变化后，需要实时发送变化后的朗读内容。具体地，当界面上内容发生动态变化且其内容对用户具有必要的提示/告知/指导作用，则其发生变化后需对其变化内容进行播报，可调用无障碍提供的主动播报接口进行播报。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Lm2Ee1riS122P86ZjMMz5A/zh-cn_image_0000002829706103.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=19F094E13ADDDED64C8A4897DE5C26044B02F60E5278BB0580FF63DF2BC467C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/lD3Lu0ZCTB2yPLDwdax1HQ/zh-cn_image_0000002806144460.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B293B48243F831E4DCB0D93012754F0CA84231B3D03BEA94B1168A14D37FBFD)
 
 主动播报接口相关参数说明：
 

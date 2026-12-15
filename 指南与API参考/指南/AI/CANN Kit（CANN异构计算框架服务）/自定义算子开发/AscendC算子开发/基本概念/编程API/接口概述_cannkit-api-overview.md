@@ -8,7 +8,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图1** AscendC编程类库API示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iCsLCTD6TLSCScg3dAvrBA/zh-cn_image_0000002829708387.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93A964D355DB77181F2AE55017357690EA78602A03E2F3A3F24D627309A57B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/9iDwYjZqQzCFliHOcmf1Cg/zh-cn_image_0000002834386495.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2ECBE5866E59D10808953CA8348AF785B438F58482E77153E2AFD17741EE10)
 
 对于基础API，主要分为以下几类：
 
@@ -35,5 +35,5 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图2** 计算API几种计算方式的特点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iraiuPFrThyNzP03LTVIDw/zh-cn_image_0000002829748331.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B63CDCA13AFDB3A22BC53FF38D667D2209A933665F2C224FE4A2C1FEF97B74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/jXyfoeLrTayATGIqQfCBIQ/zh-cn_image_0000002805986804.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=369D4C3D5A76E6C93A186C1B9419884C0B17F01870268A1C754E5E64DA9C8C7B)
 

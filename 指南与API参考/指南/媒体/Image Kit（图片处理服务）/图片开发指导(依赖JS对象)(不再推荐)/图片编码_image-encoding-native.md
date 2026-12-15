@@ -31,7 +31,7 @@
 
 如下为图片编码调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/0HaOFBn2THOTeMWp91lj_Q/zh-cn_image_0000002829747569.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F6A4F3C2553811CD8F31EE925A6C668B9EE9C61EC6640E1D203F5CF65BFE52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tztlbWWCRw6DS77PYNoFUQ/zh-cn_image_0000002805986046.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B26A2F3B1F3C0240798930705057B312594683DF1070D70A5465759118D21A)
 
 ### 在 CMake 脚本中链接动态库
 

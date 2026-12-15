@@ -13,17 +13,17 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
 
    当设置断点时，相应的代码行旁边会出现一个红点，如图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/hithqpqjRTuOng0hFpKjmQ/zh-cn_image_0000002793023456.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48B7A83686FC1C18816FCBE6ED7C0C6AE8310719AD0E581776537AC6AD2695B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ht4oDj4jSkyQmnAatEU_6w/zh-cn_image_0000002793023456.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74C3C6735FDFA5AF92BF6092EA5E2A54379E9517D662A1A56A172843D0BC1D5)
 
    在设置的断点红点处，单击鼠标右键，在Condition中可以设置条件断点，此类断点仅在满足特定条件时暂停应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/jEh3ovjMSZ-cwrG0aXNMVg/zh-cn_image_0000002793023462.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5C6A25A68A866D1CB424118D697D8783FD8C6E96997142F4021FCCCC30DE76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/LrAw_rsdTGaYe2KRbIwKjQ/zh-cn_image_0000002793023462.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F1CAFFA3433C6CA24A8FBCF729701E9F1D125A614797BD6BB6875E2BCF86A57)
 
-3. 点击Debug图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/vk00CCTLQ8O2cu7RYlaRVg/zh-cn_image_0000002821823399.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE6A0C8E20892FEBE5E75BA2882195E7C4FDFD8E47B5B33B7DC59B48BEC2D00)，开始调试。如果您的应用已经在运行，请点击Attach Debugger to Process图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/DURwE80KT22XEUsi2em4Wg/zh-cn_image_0000002793023452.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=0082BDB31787918B26D6C30881EB4510EFF124A539224603D24DA180EA20754D)。
+3. 点击Debug图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/jaQnc_08TA6NVtXEd8JUVw/zh-cn_image_0000002821823399.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC786438FD20F9A924D8AB337A1223520C5DD6FE8996B9759F3424B743760D9)，开始调试。如果您的应用已经在运行，请点击Attach Debugger to Process图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/zvsTDJH0SPiLc5lTgVH6_g/zh-cn_image_0000002793023452.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1A2FB1D9FA65549B46E527C5BE073864590BAE80140FD3B5E1D58A90F6BAB1)。
 
    当应用运行到断点处，会在断点处停住，并高亮显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/oKAXIh7OQiOsT016Wcu_Hw/zh-cn_image_0000002793023458.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=236830EF4E719202657D74B5AA4A67A4E5C6F69C25BE1ACB91C95CB346262D02)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/anOXJGbjQxu2qArRnJfMgg/zh-cn_image_0000002793023458.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D05E03FFC07DAE8EF6D25FCB01679BE2E2C5FD3DFD8F002BBC86C78F1BE8D161)
 
 ## 日志断点
 
@@ -49,7 +49,7 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
 
 在[BreakPoints](#section168791742202819)中，点击**+ > ArkTS Symbolic Breakpoints**，在弹出窗口中填写函数名，添加函数断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/DFBVI4IbSN6YevN9pExL1g/zh-cn_image_0000002821743387.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E27C0DBF7FBD7C5589F06670DC35AFA9BF843E3F5C70113D509DB9E11E1394) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GEwwbX26ToyXAVpFOVBjRQ/zh-cn_image_0000002821743383.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=245E40699015E716DB3BE0ACFB20CC7AE27C5A31904C7CCC22C50B66B4523D12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/92lSwVDbR9aK5st3djWx7A/zh-cn_image_0000002821743387.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A79E95D744B0E6E8E3B6F81EF3D4D9FACB4B2C0A851ED3DFBC8A25E89EAEE71) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/7Z_HAwo9RPKE1Q_3Rd_bVA/zh-cn_image_0000002821743383.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=8589FB4B5CEF5A3B7C447F52E5ABE9FA2B7C93BC29067ADFEDADB5955BE25D63)
 > 说明
 >
 > DevEco Studio 6.0.1 Release及以下版本，调试过程中如果命中在C++断点，则无法添加和移除ArkTS函数断点，6.0.2 Beta1及以上版本，支持添加和移除。
@@ -60,17 +60,17 @@ DevEco Studio ArkTS代码调试支持行断点、日志断点等多种类型的�
 
 在[BreakPoints](#section168791742202819)中，勾选**ArkTS/JS Exception Breakpoints**，开启异常断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/sbTO4XZPR9GkbLQgvO3TaQ/zh-cn_image_0000002821823395.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6DFE28FD86140B7E0B61334A0F91EEDF76FC1BC1A6ACFBD65EB206D80488952)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/3EB7Oz2LSDy5nmr45iUFMQ/zh-cn_image_0000002821823395.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5656902EDE8F99AE036D2480D1255B5647F4921D33D953EC071584B458DB5EA)
 
-当调试应用程序中出现异常时，会在异常处高亮，并且代码左侧有![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/plYE9IhwRj2kw9uXgx28Cw/zh-cn_image_0000002821823407.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEB0CF65660032792928FD130E0B6DCCA11008994864B89015C93DE34136CF6)标志，并展示当前Frames和Variable，以及错误信息。
+当调试应用程序中出现异常时，会在异常处高亮，并且代码左侧有![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/PCpMh_bbTuKV07dlmiuDTw/zh-cn_image_0000002821823407.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EE9ABD735C2FBC55C6E752B9D7D814831440CB0DABFE0BEFE408595AF49CA5E)标志，并展示当前Frames和Variable，以及错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1eCucxizScSWjkp3CqigRQ/zh-cn_image_0000002821823389.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=88F342B0FA4A6D300F4A30E1F2ED48805E4CA3ECA6E7E5EBC3241F6110FE2C5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/-d_ijiVNRluxT1-U1zGTkg/zh-cn_image_0000002821823389.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A6E9E2BEB9077A6B18CF23864EC478DB28A23BEF827946D5633444EA81BB3B)
 
 ## 断点管理
 
 在设置的程序断点红点处，单击鼠标右键。然后单击**More** 或按快捷键**Ctrl+Shift+F8** （macOS为**Shift+Command+F8**），可以管理断点。
 
-或者在"Debug"窗口中点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/lVwFEs0gSo2pXqPnEPGjvg/zh-cn_image_0000002793023444.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D82CAB1F870F69F00A36F65744127799CCBCEDA729BDD20C3C69E7FC5349F3)。
+或者在"Debug"窗口中点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/x9Ue6Y46RyaOCU7izfpxEw/zh-cn_image_0000002793023444.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3F74BF699AAF7BB14EE3422D5441182F9BDF765F103D3E7C583A2CB28517B0)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/4azKXRNERleJ0SkkYBHtTQ/zh-cn_image_0000002821743399.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4621F4E16125A2542B5530E9C7BEC34C47F9E0CF27728D4FAEB9A1578C16448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/6XIwsfzAQQC5vmkTC601jw/zh-cn_image_0000002821743399.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCDECB8CB25C08DC2F58952FE7BDD353E1AC6AB1DEED9928642E27956C64F72)
 

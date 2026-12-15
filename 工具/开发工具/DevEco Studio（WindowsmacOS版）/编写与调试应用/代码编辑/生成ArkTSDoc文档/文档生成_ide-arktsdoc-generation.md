@@ -16,20 +16,20 @@ DevEco Studio支持通过Generate ArkTSDoc功能，将代码文件中变量、�
 
    点击**Modules**后的下拉箭头，会弹出所有模块，可以选择单个或多个模块作为导出范围。当模块数量较多时，可以使用检索功能，快速定位模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/mh4TSDr1QIShX2GHJRjuvw/zh-cn_image_0000002792863756.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9ACE5E3BD4F6B6D458188DFC7FC35BC7E55BBF07D30D7D76D3F98ED439DF432)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/OyTUNhtVTI-aQnPMpl-C3g/zh-cn_image_0000002792863756.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C7D30DA7D892E89B17C5BCF1075E701F48C587620425EB39B7B27077E72C91)
 
 3. 在导出时，可以在**Command line arguments**设置无需被导出的目录，使用"-e"子命令进行指定，多个目录使用英文";"分隔，使用"./"开头路径代表项目根路径。
 
    从DevEco Studio 6.1.0 Release版本开始，**Command line arguments**填写时支持Ant风格的路径匹配模式。在Ant风格中，使用'?'匹配单字符、'*'匹配单层目录/文件、'**'匹配任意层目录等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/iJWsc0mFR_qEuBK3uNhV5w/zh-cn_image_0000002821823667.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4F019BE1AAFC37FA83FA7BBACAC05ACEFEAB4D8418F3CE37AAECF6486B0012E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/IA5haA7BRaeSbnZLe1rVow/zh-cn_image_0000002821823667.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9428AC828BCE478384326758AFE0FD5B207F230FC8453AD112D5F619CAE969C)
 
 4. 在**Output directory** 中输入导出ArkTSDoc的存储路径后，点击**Generate**。
 5. 若勾选**Open generated documentation in browser**选项，在生成ArkTSDoc后，将自动打开相应页面查看生成的文档。配置完毕后点击Generate，开始扫描并生成ArkTSDoc文档。
 
    生成的ArkTSDoc左侧文档目录和原工程目录结构一致，右侧可点击跳转到当前文件包含的某个变量、方法、接口或类的文档位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yp3VpB7AQWSZrUk7raqQ3A/zh-cn_image_0000002821743663.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C6223AD7FD43AC3A1ADCB07F4D5DB33D38CBC253E38F85916D7A16D5D0D8C8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/2H49vHK9QHmu48pj_J4PCQ/zh-cn_image_0000002821743663.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16AF128E4D3E14E9DA6A1768BF27C7C937CB88BC8704336633E359E70990475 "单击放大")
 
    若没有勾选**Open generated documentation in browser**选项，在生成ArkTSDoc后，DevEco Studio右下角弹出对应提示框，可以点击Go to Folder跳转到生成的ArkTSDoc文件夹，用浏览器打开文件夹中index.html文件即可查看ArkTSDoc文档。
 
@@ -71,5 +71,5 @@ export class Demo {
 
 **ArkTSDoc文档生成结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZUAfppP2TQKZYqrReDHkUw/zh-cn_image_0000002793023718.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5C13C0F279CCDBDDC2070295B557B4A776EB77AE0FEB808B4C653C72539A07 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/VJ6Mks88QGqvXKwtlJZPcQ/zh-cn_image_0000002793023718.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=736009C33E839DE80E4B3A0F02BB72E02F8EEA263520460BB983DD46AB7200DB "单击放大")
 

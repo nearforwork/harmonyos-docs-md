@@ -4,7 +4,7 @@
 
 应用在业务流程中常需要获取设备图片用于编辑、分享等操作，可能还需要读取图片信息、将图像保存到本地等。本文介绍了HarmonyOS上几种常见的获取图片的方式、获取后读取图片信息、以及将图片保存在本地的操作，可供开发者学习和参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/06MBt1yoTdiq6WnX28xFbg/zh-cn_image_0000002829707665.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2553A5074742C79B5E7375046E16942B78FE99BDFEAAD62E8542A9A5C9B432F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FdIYvbt2Su2PAY1fH_-WSg/zh-cn_image_0000002834385773.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AEEB70CC71A7FEFA2AB493ADF18060AFD77EB7FD56C0C805C611667D6DA11C)
 
 ## 获取图片
 

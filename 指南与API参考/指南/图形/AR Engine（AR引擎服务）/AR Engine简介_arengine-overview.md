@@ -45,7 +45,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图1** 重力对齐世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/tOL_6xq-R9ut812UrWiMXw/zh-cn_image_0000002829747611.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=00741C29B886AB79EC5C9CE8B9DB104D0CA41808533D6B78B101C6DD0EBF703A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/N3bna66OT1KK3_5NpmSsbg/zh-cn_image_0000002805986090.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B244658A02935582D95DCC9C5FED7A54D148DDC05DCB5E6AA1D04FB1A19105)
 
 ### AR Engine重力对齐北向坐标系
 
@@ -61,7 +61,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图2** 重力对齐北向坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/AXLHJVM5Rna4zJ2s6JT65A/zh-cn_image_0000002801307762.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B743D83BB162C51293A81393C27699F600F32F0E6ADE9B697453C76FB4EE6098)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7rHt_a4yRomx3StuZgTajA/zh-cn_image_0000002834465771.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7C1B88B3AA6A010351DA206FBB1999E6DFFC3E7AB51C029CBF8282E5C94CA5)
 
 ### AGP世界坐标系
 
@@ -75,7 +75,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图3** AGP世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/w5hDAnvpT9ei7r_YdIb9GQ/zh-cn_image_0000002801147816.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64152768C50A4F40F424DA179700AD0244ADAB3A42ED39B723ADF7A130EEC49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/76hAzyM9QZijdWyQQvFEKg/zh-cn_image_0000002806146020.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E925228B823FE7E97233625DC529DFC141952C71D6B516534BDF2B270968CC76)
 
 ## 约束与限制
 

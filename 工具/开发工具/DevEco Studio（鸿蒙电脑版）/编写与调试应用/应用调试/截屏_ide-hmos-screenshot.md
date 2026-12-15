@@ -5,10 +5,10 @@
 ## 通过DevEco Studio截屏
 
 1. 连接真机设备。
-2. 点击鸿蒙电脑DevEco Studio底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jnwuaoDFQBWzdbR7ja_POQ/zh-cn_image_0000002798591418.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=479C05AF7DBBBE2AEDD6409EB7F04F607B80ACB781449D0E3DC6E45112C6DA95 "单击放大")图标打开日志面板，选择HiLog。
-3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/atUB7uPxSTmtBj6jDr7wZA/zh-cn_image_0000002827031311.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F3EBD976BDCBD8084A6798046E027B6840FADC9E1EB06A5E1DE2E63C3E138B "单击放大")，选择保存路径后即可截取屏幕截图。
+2. 点击鸿蒙电脑DevEco Studio底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/rU7zaPVJRXaQ8IAO2QFrCA/zh-cn_image_0000002798591418.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67EFFD66771AD219CE57320967F2D7C08E8922AC5B51CD004A48DA93F0DAC00 "单击放大")图标打开日志面板，选择HiLog。
+3. 点击左侧工具栏中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eT8-Ar5gTseMemwpcUx1-Q/zh-cn_image_0000002827031311.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=2928FFDA95FC7238378B3D3269093857EB4C21F50951ED4B53F2D9C349CF7B3C "单击放大")，选择保存路径后即可截取屏幕截图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/-T_qoGcWSWmsGDbpPICVgA/zh-cn_image_0000002798751336.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A74DD46205BE67BA97E7E12D2CE3E48B466A73E1A04B9454D8B35B9EE8B1171)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Mb5kj1zCTayw6dT0OnchBg/zh-cn_image_0000002798751336.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE85989A3ACF26A8085EC0FD8282C9F296BAB96DEF906C5627F33E52A92ED0D7)
 
 ## 通过命令行方式截屏
 

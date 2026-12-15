@@ -54,6 +54,7 @@ libnet_connection.so
     #include "napi/native_api.h"
     #include "network/netmanager/net_connection.h"
     #include "network/netmanager/net_connection_type.h"
+    #include "hilog/log.h"
 
 ### 构建工程
 
@@ -70,7 +71,7 @@ libnet_connection.so
            napi_get_value_int32(env, args[0], &param); // 从 args[0] 获取整数值并存储到 param 中
            
            NetConn_NetHandle netHandle;
-           if (param == 0) { // 如果参数是0
+           if (param == 0) { // 如果参数是0，传入NULL用于演示参数错误场景，接口将返回401
                param = OH_NetConn_GetDefaultNet(NULL);
            } else {
                param = OH_NetConn_GetDefaultNet(&netHandle);
@@ -152,30 +153,35 @@ libnet_connection.so
    struct Index {
      @State message: string = ''; // 用于展示日志消息
      // ...
-
      build() {
-       Column() { // 显示 Logger 输出的日志
-         // ...
-         Text(this.message)
-           .fontSize(16)
-           .fontColor(Color.Black)
-           .margin({ bottom: 10 })
-           .id('test-message') // 为测试消息设置 ID，便于测试获取内容
-
-         Button($r('app.string.GetDefaultNet'))
-           .onClick(() => {
-             this.GetDefaultNet();
-           })
+       Scroll() {
+         Column() { // 显示 Logger 输出的日志
+           // ...
+           Text(this.message)
+             .fontSize(16)
+             .fontColor('#333333')
+             .margin({ bottom: 10 })
+             .id('test-message')
+           Button($r('app.string.GetDefaultNet'))
+             .onClick(() => {
+               this.GetDefaultNet();
+             })
              // ...
-
-         Button($r('app.string.CodeNumber'))
-           .onClick(() => {
-             this.CodeNumber();
-           })
+           Button($r('app.string.CodeNumber'))
+             .onClick(() => {
+               this.CodeNumber();
+             })
              // ...
-       }.width('100%').height('100%').justifyContent(FlexAlign.Center);
+         }
+         .width('100%')
+         .justifyContent(FlexAlign.Start)
+       }
+       .width('100%')
+       .height('100%')
+       .scrollable(ScrollDirection.Vertical)
+       .scrollBar(BarState.Auto)
+       .backgroundColor('#F5F5F5')
      }
-     
      GetDefaultNet() {
        let netId = testNetManager.NetId();
        // ...
@@ -184,6 +190,7 @@ libnet_connection.so
      }
 
      CodeNumber() {
+     // 非0表示传入有效的netHandle指针；0表示传入NULL，用于演示参数错误（401）
        let testParam = 1;
        // ...
          let codeNumber = testNetManager.GetDefaultNet(testParam);
@@ -205,8 +212,9 @@ libnet_connection.so
              // ...
              break;
          }
-       // ...
+         // ...
      }
+
      // ...
    }
    ```
@@ -217,7 +225,7 @@ libnet_connection.so
    >
    > 如图所示，在add_library中的entry是工程自动生成的modname。若要做修改，需和步骤3中.nm_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/bVRugfdFSNqR_vh_DBMALw/zh-cn_image_0000002801147538.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B5785B040CBD67CA5A75299D56F8278A4A5CB133EE7D33D13A6D0A2FA1636AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/s_usUfqYQVaTU6e3SXvW6g/zh-cn_image_0000002806145752.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3767E37DFCABA4B82351FB059895951641F4B5F8CE447B6376151F9C1843C154)
 
 经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
 
@@ -230,11 +238,11 @@ libnet_connection.so
    * 点击GetDefaultNet时获取的是默认网络ID。
    * 点击codeNumber时获取的是接口返回的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/8OWq4oIzRDeTJuBXWK9xzA/zh-cn_image_0000002829707397.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=93ACD711FC893BD2EB8C771E92F978F9EAE5237E8407041A11A4CC3A5D4E4747)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Z_D1keEjRgmYYTqIuGzZXA/zh-cn_image_0000002834385509.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B08932C0A16700BCAE28A524563AAC0815A7D81283115BE822A4D3F7F9CB95)
 3. 点击GetDefaultNet按钮，控制台会打印日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fmORL6olT1SFSfnLIRXcnQ/zh-cn_image_0000002829747339.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE50D20B88C246788807DFD1DE4251BB9BF7445D547367E5B5CA03A58DE85AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Ypx6h3M-S_ui0t1iTCMsiA/zh-cn_image_0000002805985820.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD176589AD463021C3875AB6ADB3DF8F8128011C1AB3B579C13F38A19C1EF9D6)
 4. 点击codeNumber按钮，控制台会打印相应的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/u5E9vqQ3SRSSh3ZKbkJVHw/zh-cn_image_0000002801307488.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D9AA50008DDCAC3377EFA601DAC24B315E870131D895F6E369FB738FAB30A4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xojLiiINRmWKhcVOZ2F-1g/zh-cn_image_0000002834465503.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A390B125C6EEBEC5E80F50462E12FC9FD87EB12B693264DF494163D80576F62B)
 

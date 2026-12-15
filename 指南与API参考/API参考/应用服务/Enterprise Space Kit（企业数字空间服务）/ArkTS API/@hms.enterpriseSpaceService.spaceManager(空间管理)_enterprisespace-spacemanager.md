@@ -347,7 +347,7 @@ createWorkspace(localName: string, workspaceType: WorkspaceType, params?: Create
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -412,7 +412,7 @@ enableWorkspace(enable: boolean): Promise<void>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -515,7 +515,7 @@ removeWorkspace(workspaceId: number): Promise<void>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -566,7 +566,7 @@ setWorkspaceInfo(workspaceId: number, domainInfo: WorkspaceDomainInfo): Promise<
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1057,7 +1057,7 @@ setWorkspacePolicy(key: string, value: number, workspaceId?: number): Promise<vo
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.ENTERPRISE_MANAGE_LOCAL_PUBLICSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1110,7 +1110,7 @@ getWorkspacePolicy(key: string, workspaceId?: number): Promise<number>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1217,7 +1217,7 @@ getLockdownExemptionApps(workspaceId?: number): Promise<string[]>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1528,7 +1528,7 @@ isEnterpriseWorkspaceEnabled(): Promise<boolean>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 
@@ -1569,7 +1569,7 @@ isEnterpriseWorkspace(workspaceId?: number): Promise<boolean>
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES
+**需要权限：** ohos.permission.QUERY_LOCAL_WORKSPACES或ohos.permission.MANAGE_LOCAL_WORKSPACES（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.ServiceManage
 

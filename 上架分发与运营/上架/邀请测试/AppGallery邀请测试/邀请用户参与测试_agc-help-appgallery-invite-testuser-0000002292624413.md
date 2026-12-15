@@ -20,7 +20,7 @@
 3. 首次接受邀请时，需先点击"同意"加入应用的测试群组。后续可直接参与测试，或者在"应用尝鲜"专区查找应用（注：设备为智能手表时，可在运动健康_应用市场的测试专区获取应用，进行测试体验）。
 4. 进入测试应用详情页，点击"安装"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/QPfKBKOFQ1mzve2ZWmOjLA/zh-cn_image_0000002764136026.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=935D2A73EA2F1BE63A39673726A19E1A9B582C5BA9F49AEC64FC73E5787C4BA1)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KQhuj8jITDqEKtRWEXJwgA/zh-cn_image_0000002793374649.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D53A1B3C5608FBC5D3ADF1465C689B7E02409C58C5E9CEAF14A552730C135E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/QPfKBKOFQ1mzve2ZWmOjLA/zh-cn_image_0000002764136026.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EC53989E25BE0782E24E713E48B8C3BF1BACA37001D856EE465B6E7365143A)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KQhuj8jITDqEKtRWEXJwgA/zh-cn_image_0000002793374649.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30F23D303DD6296036E34E6FAF8CC78706C4DD496908C536989FC6AD8D9F44C)
 
 ## 通过分享链接邀请用户
 
@@ -32,12 +32,12 @@
 
 * 在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)发布测试版本页面获取
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/TEcYcq-wSweXrDOlg3KzDg/zh-cn_image_0000002764136020.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30A3843D18E140C1C77F51940F75209B9FC226CAADE8B673DDEA334811EE6B6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/TEcYcq-wSweXrDOlg3KzDg/zh-cn_image_0000002764136020.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3145CEEC6F50B227851091B0986B97341F755B0A2C1F4EBE9ED39C476C880201 "点击放大")
 
 
 * 使用[查询应用信息接口](https://developer.huawei.com/consumer/cn/doc/app/agc-help-publish-api-appinfo-query-0000002236041422)获取
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GQ0brs3XTQy-nlpboGI_sw/zh-cn_image_0000002763976120.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=403EBFAD3282E6C86B8DEBDBDEA696893E47994FC7AACE62D55D62D5AADEFA95 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GQ0brs3XTQy-nlpboGI_sw/zh-cn_image_0000002763976120.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9971889FDCBEB49A96A56CED00DBFD859FEA68FE96827436BAF360D624746AD5 "点击放大")
 
 2. 用户使用系统浏览器打开分享链接，进入邀请测试介绍页，点击"开始测试"。
 3. 首次接受邀请时，用户需先点击"同意"加入应用的测试群组。后续可直接参与测试，或者在"应用尝鲜"专区查找应用。

@@ -7511,7 +7511,7 @@ struct WebComponent {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
+static setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
 
 为当前应用的所有Web组件设置WebSchemeHandler，用于拦截ServiceWorker中指定scheme的请求。
 
@@ -7565,7 +7565,7 @@ struct WebComponent {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-clearServiceWorkerWebSchemeHandler(): void
+static clearServiceWorkerWebSchemeHandler(): void
 
 清除应用中设置的所有用于拦截ServiceWorker的WebSchemeHandler。
 

@@ -34,7 +34,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RsKeYU15RXORnHmHA_ZZ1A/zh-cn_image_0000002829706833.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81FBD194ED6F812390F81DB816247A9E8E3837FAFBDFC1DF2D3EEAA6D9F5B9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/nq7L1LH2TFakeUH1ePcGBQ/zh-cn_image_0000002806145192.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9264999E85A9F603CDD28228FC377619AA9A1D2BF5E021CD2D5D2C85B4AC6D7E)
 
 ## 实现粒子发射器
 
@@ -55,7 +55,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Cck1AIujQN-3D4hpLaN-Bg/zh-cn_image_0000002829746777.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9CB80A44F830CAD5C436018B125494D10CE8BA98CF17531B734E0045D34562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OVSjD31mRHaeMYC7G7n3Dg/zh-cn_image_0000002834384949.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8AD7993B39D055ABD74B108E0040D55C2D149BA794031FE05D42A36C98E9296)
 
 ## 设置粒子颜色
 
@@ -70,7 +70,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pM8rFo09QKilpL6vl5m-XA/zh-cn_image_0000002801306924.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA59C55D0F0464878114E7A69E52CD41BD5C9112AB7135975D557FC24F6127B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KYgOiDOSQ1SBdY5yU3NGkA/zh-cn_image_0000002805985256.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDC9EC7AE7897BB0570D5F0D843046E80FB3642838B65622BE025B2C6F47692)
 
 ## 粒子的生命周期
 
@@ -94,7 +94,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/DjRPjCSAQIifWtpT9oyN6g/zh-cn_image_0000002801146980.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5470A6060239355AD498A018E5A3C4339447C9CA7FACBD0A7092E61010F3F02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MKqGxqQ8T6KFsS5hzimMfQ/zh-cn_image_0000002834464943.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A586D004C18B195D4BDADA8664B4EA9B6388327FCEB697AEFCB309C74EEDC3A8)
 
 ## 设置粒子扰动场
 
@@ -149,5 +149,5 @@ Particle({ particles: [
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hg_n3TvGS6uQBJOYNPsKig/zh-cn_image_0000002829706835.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B5DA9C4638B0254175FD3AF80C5C0DF058437E90490FAE650A98BE6ED45AAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/JYZCshvaS3eDRs85hAdUJQ/zh-cn_image_0000002806145194.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=080DD93396A2F3C5BE9F5F261836C54836A5611C145ECFD180F042AA5A2981E1)
 

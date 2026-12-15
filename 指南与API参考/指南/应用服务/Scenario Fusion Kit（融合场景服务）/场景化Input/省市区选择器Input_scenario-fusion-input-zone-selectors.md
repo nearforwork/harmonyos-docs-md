@@ -8,7 +8,7 @@
 
 运行示例代码后单击"所在地区"文本框，拉起选择地区页面，按照需求选择地址信息，选择完成后将所选地址回填至文本框中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ra2Q93kQQd6wGykXSGhjjg/zh-cn_image_0000002829748199.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC00EE6647FBC8D6CA1B455B731FCCA21EA446DC8E3C16175CC5BF9AF281AE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/gY12JZ_UQ1O2R34o2cO3cQ/zh-cn_image_0000002805986674.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D81754C362A0526B4D2E713F627226363E7343086A0B786C161F63D4DF3979)
 
 ## 前提条件
 

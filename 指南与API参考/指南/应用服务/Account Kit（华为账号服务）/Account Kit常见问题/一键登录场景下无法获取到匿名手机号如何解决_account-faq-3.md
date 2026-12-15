@@ -19,7 +19,7 @@
 
 5. 确认是否在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中申请华为账号一键登录权限。图示为未申请状态，未申请将返回错误码[1001502014 应用未申请scopes或permissions权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-faq-2)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/nDYqLQvhR4ebkldtzFTqXw/zh-cn_image_0000002829747765.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E60F9084C62DB44C73DD39C78B24034FEF79372E15DF479FE2FD88A79CEFA443)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZeVKxjtZQBOWs21ZvFtXXg/zh-cn_image_0000002805986240.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5391FB78F80ACCE962479F4A269EE149D39E1682BF9F1F27BE338CC24CEABFD6)
 6. 申请的华为账号一键登录权限待审批或待生效，**权限申请后需要25小时后生效或将调试设备的系统时间向后调整25小时后重试。**
 
 7. 权限申请成功后，确认scope参数是否传入的是quickLoginAnonymousPhone，详情可参考一键登录[客户端开发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone-unionid-login#客户端开发)。

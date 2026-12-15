@@ -21,7 +21,7 @@ ArkUI提供了[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-re
 三种懒加载布局容器的能力对比如下。
 
 |能力|LazyVGridLayout|LazyVWaterFlowLayout|LazyColumnLayout|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |API起始版本|19|26.0.0|26.0.0|
 |设置行间距|支持（[rowsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#rowsgap)）|支持（[rowsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvwaterflowlayout#rowsgap)）|支持（[space](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazycolumnlayout#space)）|
 |设置列间距（[columnsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#columnsgap)）|支持|支持|不支持|
@@ -33,7 +33,7 @@ ArkUI提供了[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-re
 |监听可视区域子组件索引变化（[onVisibleIndexesChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#onvisibleindexeschange)）|从API版本26.0.0开始支持|支持|支持|
 |嵌套懒加载布局容器|不支持|不支持|支持|
 |布局模式|垂直网格布局|垂直瀑布流布局|垂直线性布局|
-|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/fQjRPXoJQkaNTLGMewiyeQ/zh-cn_image_0000002829706565.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4963C637DD1A26F846BCEEF85C262546268961A2C14E9AE18EF72F73AEF17B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ws3BjDa_TXmnSniGBt5G3g/zh-cn_image_0000002829746509.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=915DBB5DA2AC7B1353551EF942A8D5A19111B9A02E122496FEEC3DD715F95902)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/lBDaOwKKSFyjhH-5vuRNSA/zh-cn_image_0000002801306652.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=381B2F4CDC74E81E624EE4E9C26F38823C67C8CAA8B1459DFAEF884A28BF314F)|
+|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NPPneX-TSOyOGfMzExvjSw/zh-cn_image_0000002806144924.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=011D6BD046963600153381D99411E0EB0B51B9BB0A65ECC3A75A36FC4A3C5ED8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/lHeVuO0sQUemEIIhbCwsHA/zh-cn_image_0000002834384681.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF98E47CA44D2A9941C093CAA306489AB2A7B388C34BA25D2173D9B274B365E7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/-IZRfueTS_mQF_TVdpUWeA/zh-cn_image_0000002805984988.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3A67ED7CE3504C4BE22582BA210DA786B4B47538E609756D97F8913DB829E6)|
 
 ## 约束与限制
 
@@ -80,7 +80,7 @@ columnsTemplate属性值是一个由多个空格和'数字+fr'间隔拼接的字
 
 **图1** 列数占比示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/KJ7KY0SfSgGtRBjHqy9LRw/zh-cn_image_0000002801146710.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4492A7B9070A188B49BB1F8C87964223ACF739B2A270D2EDEDFC569A021C41B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5gAx8HM5RnSn1l_-_kR74g/zh-cn_image_0000002834464675.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5230AB78A56946D05235A8CB5EDCB60F8F0BCE76E04F4A9F627728FDB944092)
 
 如上图所示，构建的是一个三行三列的网格布局，其在水平方向上分为四等份，第一列占一份，第二列占两份，第三列占一份。只要将columnsTemplate设置为'1fr 2fr 1fr'，即可实现上述网格布局。
 
@@ -112,7 +112,7 @@ columnsTemplate还支持通过repeat关键字自动计算列数，格式为'repe
 
 **图2** 网格的行列间距示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/SB7dqwClR3izDYvgruYaBw/zh-cn_image_0000002801146696.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F69450968DC08B4071218B6FE1CAF4DB83F3D12257C67624791E8246857044A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/PJ_0KhPVRUGL_CXajgJz0Q/zh-cn_image_0000002834464661.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06D74F3284C248DA2D3FB733EFC0DF91D44999E7AD1B7B5001C579BE7A821F7)
 
 LazyVGridLayout组件提供了[rowsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#rowsgap)和[columnsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#columnsgap)属性分别设置行间距和列间距。默认值均为LengthMetrics.vp(0)，设置为小于0的值时按默认值显示。
 
@@ -522,7 +522,7 @@ export struct ListNestedLazyLayout {
 
 **图3** List嵌套懒加载布局容器效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/OoSS_4rXS_KCoJEVjz-mNg/zh-cn_image_0000002801306616.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C707EF537BF0D0C83A6A7DE2D6FE44F414E1E89391ECEDEF9874EC071F296F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/1J4OGYrUSmGwAxlquQfryg/zh-cn_image_0000002805984952.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=70178A0AE88F17314F4E51AB16CB238CF51AEA70BAE434FCF8A14D9605C62B45)
 
 * 通过LazyColumnLayout嵌套组合多种懒加载布局容器
 
@@ -752,7 +752,7 @@ export struct LazyColumnLayoutNestedLazyLayout {
 
 **图4** LazyColumnLayout嵌套懒加载布局容器效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/BaRPGXu2T2GjrVbD4PLIEg/zh-cn_image_0000002829706567.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB59F6F90DAE2FB3BC2210B8A1AE8BAE3CB281F76A33080991BE21C3B761AC2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/FLKVHda1Q8ecAOoqZos-oQ/zh-cn_image_0000002806144926.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE0D6EC81A6EA8C318B2C9AD78B993FF1B053CA4F76CD610DD37CFFF393FCA6)
 
 ## 分组展示与粘性标题
 
@@ -848,7 +848,7 @@ build() {
 
 |StickyStyle.Header|StickyStyle.Footer|StickyStyle.BOTH|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/w81S4fUySx2swYR_OHEOew/zh-cn_image_0000002829746511.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA18B0968168B6E4C483A8EB27343E93874FA97D08C1417FDC77D127726EF88)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/FLN-_TAtTpGPssK1XLEO2A/zh-cn_image_0000002801306654.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A4AF28EF325513F9E361F753932577B58ED002F726089E6ED1BB8AAEC6E4E9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/P5RUg9MpSB6LYjvj3sBk1Q/zh-cn_image_0000002801146712.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F6D2BF13476D80A50DCE6728903ABC30B158B0FB97CF8F547F8C0DC0574E614)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pfO4MGmNR9etOg7R_dF6JQ/zh-cn_image_0000002834384683.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=932C699E043C71F5E846A37FF367F0D51122A961EE487AB5E14B66A412363FAF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/e1ZVx0FDQDy7S-I8KCgPQg/zh-cn_image_0000002805984990.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=09178F96013D7902D290E08619EDEEC295446CC5B5003E6BD154D97A5E60C4EE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nnBjfUqDRXKENu45nMsy5Q/zh-cn_image_0000002834464677.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFBA716C3DA28F1DEBF5BDD9FBDE389ED5ED0E6A1B561C0D19472A11916D4108)|
 
 由于浮点数计算精度，设置sticky后，在滚动过程中小概率产生缝隙，可以通过[pixelRound](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-pixelroundforcomponent#pixelround)指定当前组件向下像素取整解决该问题。
 
@@ -1061,5 +1061,5 @@ export struct LazyLayoutGroup {
 
 **图6** 分组展示与粘性标题效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/mdKUA1WaQk2dGreXri8Zng/zh-cn_image_0000002829706569.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFADA9985D8899E0D8FCDB9DBFE9DA2745199E60C5FD6CF7244E2869093A609A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iaKqv2v6Q6WKYIHdM8XT5Q/zh-cn_image_0000002806144928.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0F752714E689A72A7FF5858B6F0A428F5DD40B8D41C978B1F5A6A892F44A43)
 

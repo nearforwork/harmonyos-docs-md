@@ -6,14 +6,14 @@ Web组件加载网页时，如何定位加载性能瓶颈，以及优化网页�
 
 ## 背景知识
 
-* Web加载完成时延是指从页面请求开始到页面视口内容加载完成的耗时，可通过[使用DevTools分析耗时区域](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-completion-delay-analysis#section178931016154412)，定位加载性能瓶颈。
+* Web加载完成时延是指从页面请求开始到页面视口内容加载完成的耗时，可通过[使用DevTools分析耗时区域](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-completion-delay-analysis#使用devtools分析耗时区域)，定位加载性能瓶颈。
 * [Web加载性能优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization)中讲解了多种Web加载性能优化方式。
 
 ## 解决方案
 
 想要提升Web组件加载网页性能，提升网页加载速度，首先需要了解Web组件加载网页流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nHDbGiwRTjegYxu2hpn3jg/zh-cn_image_0000002659258397.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADEE3731F05E464E67970982FF0D30E702B2ED0ECF8ED8ABC066AAB8CD9D6181 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jf_wT_8mSCScpRBtsz313w/zh-cn_image_0000002659258397.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC98B73DD4CDDA9BED17DF01D72718A7BC881207F244722C808DBC71A836E549 "单击放大")
 
 加载网页时，容易出现耗时的点有：
 
@@ -27,21 +27,21 @@ Web组件加载网页时，如何定位加载性能瓶颈，以及优化网页�
 
 可参考使用DevTools分析耗时区域DevTools->Performance工具进行耗时分析。
 
-1. 使用DevTools -> Performance选项卡中Record and reload录制Trace。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ypuG450EQQuSCmw9gXc0Yg/zh-cn_image_0000002659138439.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAA72B46A8AB039AE4A4DD56B43CFA818F2A6733A16DD670135DEF5DF53C104 "点击放大")
+1. 使用DevTools -> Performance选项卡中Record and reload录制Trace。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/bor6cwXWQvS6me2KNPRNPw/zh-cn_image_0000002659138439.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ECF230B8132D215A83B3DA94EB10957081FFF04675BDB5DDCA732AC88D0377D "单击放大")
 
-2. 录制Trace后，Performance提供了多个泳道进行性能分析数据，常用泳道如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/NC01KQ5nR9iY4_-tjQU83w/zh-cn_image_0000002629059096.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=89828327B4725CFA5BA36BB58924FB10D89A615776EF29B35882CCFFFE02D55D "点击放大")
+2. 录制Trace后，Performance提供了多个泳道进行性能分析数据，常用泳道如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/-aK1V7vcSZK7mVwuHK2sEw/zh-cn_image_0000002629059096.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CBCD6A516AD2C2664E1497A48F3219FA8DCE6F5D08E0E448F30FBE0B8F0007 "单击放大")
 
    * Main（主要）泳道：显示主线程上的任务活动情况，包括脚本执行、样式计算、布局和绘制等。
    * Network（网络）泳道：显示页面在加载过程中发出的所有网络请求，帮助开发者分析页面加载性能，找出加载缓慢的资源以便进行优化。
    * Frame（帧）泳道：显示每一帧的渲染情况，包括帧率与渲染时间，可以检测到页面中的卡顿和掉帧现象。
    * Animation（动画）泳道：显示动画的执行情况。
-3. 关注Network泳道中带"红色三角标"阻塞请求、串行请求、耗时较长的请求等，可在该泳道中分析资源加载耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/W3VnDpA-T6aYKO-ldUED7g/zh-cn_image_0000002628899172.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=527E7F6852AEFDEDCC51AAAC677D93E4C446245C6770F043BBA1393A6A6C7861 "点击放大")
+3. 关注Network泳道中带"红色三角标"阻塞请求、串行请求、耗时较长的请求等，可在该泳道中分析资源加载耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/aHehhsrZT5u-vTZI4bpGqw/zh-cn_image_0000002628899172.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CBE45BA580165B4B890127A915F497C6AC7B131D07B2F5A97ABC720D2665C9D "单击放大")
 
-4. 关注Main泳道带"红色三角标"长任务，长任务会阻塞UI渲染，导致页面白屏或显示未渲染完成的内容。同时关注火焰图顶层宽度越大该活动越可能存在性能问题。可在该泳道分析JS编译与执行、DOM解析等耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/v906HjkPQZ20kq1hMnXF2Q/zh-cn_image_0000002659258399.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B43844C55464B9BA329B9CB3376CFECAB434152405E65D4F61B220A5C7972BE "点击放大")
+4. 关注Main泳道带"红色三角标"长任务，长任务会阻塞UI渲染，导致页面白屏或显示未渲染完成的内容。同时关注火焰图顶层宽度越大该活动越可能存在性能问题。可在该泳道分析JS编译与执行、DOM解析等耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nmFlslkWTBin6k1S3qNQWQ/zh-cn_image_0000002659258399.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6839AE034D3018712C879B7AEF12E3BCBA030D460DFA4870743D5A07A05FFA43 "单击放大")
 
 加载性能优化：
 
-1. 通过Performance分析性能瓶颈点之后，可针对瓶颈点进行加载性能优化，系统提供了很多性能优化方式，包含：[预启动Web渲染进程](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section2446239101011)、[预解析和预连接](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section29621418112311)、[预下载](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section11708113212514)、[预渲染](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section172031338172719)、[预取POST请求](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section1742343332915)、[预编译JavaScript生成字节码缓存（Code Cache）](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section563844632917)、[资源拦截替换的JavaScript生成字节码缓存（Code Cache）](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section1495115588211)、[离线资源免拦截注入](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section166720457447)、[资源拦截替换加速](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section1638162365115)、[JSBridge优化解决方案](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section16140548175117)、[同层渲染](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section8520716143919)。这些能力的使用场景及效果：
+1. 通过Performance分析性能瓶颈点之后，可针对瓶颈点进行加载性能优化，系统提供了很多性能优化方式，包含：[预启动Web渲染进程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预启动web渲染进程)、[预解析和预连接](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预解析和预连接优化)、[预下载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)、[预渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预渲染优化)、[预取POST请求](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预取post请求优化)、[预编译JavaScript生成字节码缓存（Code Cache）](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预编译javascript生成字节码缓存code-cache)、[资源拦截替换的JavaScript生成字节码缓存（Code Cache）](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换的javascript生成字节码缓存code-cache)、[离线资源免拦截注入](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#离线资源免拦截注入)、[资源拦截替换加速](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换加速)、[JSBridge优化解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#jsbridge优化解决方案)、[同层渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#同层渲染)。这些能力的使用场景及效果：
    * 针对Web组件渲染进程性能优化：
 
      |优化方案|原理|效果及收益|适用场景|对应用影响|
@@ -65,9 +65,9 @@ Web组件加载网页时，如何定位加载性能瓶颈，以及优化网页�
    * 针对JS编译与执行耗时优化：
 
      |优化方案|原理|效果及收益|适用场景|对应用影响|
-     |:-----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|:------------------------------|:------------------|:-------|
-     |[预编译JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section563844632917)|预编译JS生成字节码缓存。|节省首次加载时编译时间。 收益：中至高。|页面存在HTTP/HTTPS协议JS。|额外的存储资源。|
-     |[资源拦截替换的JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section1495115588211)|拦截网络JS资源替换为本地JS资源并生成本地字节码缓存。|节省JS在页面非首次加载时编译时间。 收益：低至中。|页面存在HTTP/HTTPS协议JS。|额外的存储资源。|
+     |:--------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|:------------------------------|:------------------|:-------|
+     |[预编译JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预编译javascript生成字节码缓存code-cache)|预编译JS生成字节码缓存。|节省首次加载时编译时间。 收益：中至高。|页面存在HTTP/HTTPS协议JS。|额外的存储资源。|
+     |[资源拦截替换的JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换的javascript生成字节码缓存code-cache)|拦截网络JS资源替换为本地JS资源并生成本地字节码缓存。|节省JS在页面非首次加载时编译时间。 收益：低至中。|页面存在HTTP/HTTPS协议JS。|额外的存储资源。|
      |离线资源免拦截注入|将资源预注入内存缓存。|节省资源注入内存缓存，首次加载的网络请求时间。 收益：中至高。|适用网页在线资源替换加速。|额外的存储资源。|
      |资源拦截替换加速|支持ArrayBuffer直传避免数据格式转换。|节省Web组件内部数据转换和传输时间。 收益：低。|ArrayBuffer格式的数据传输。|-|
 
@@ -100,11 +100,11 @@ Q：开发地图应用，加载地图瓦片渲染，需要几十秒才能正常�
 
 A：通过Performance抓取Trace进行分析：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/WS7uC6qFTsKY8nNp9v47Ow/zh-cn_image_0000002659138441.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=13024870EF31C3803AD3334E3F00B5C59146383DFD654D2B4C7391BE90C9A155 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/I6LNHqh7QU2cJBzkXZz8EA/zh-cn_image_0000002659138441.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF58C167C4D1CFF5FD013D8FAB090780985E2AD65360ED43C698EDAD7E6E48B8 "单击放大")
 
 跳转Network界面查看请求：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/X44MdNAnSiC1bg_MApkvpg/zh-cn_image_0000002629059098.png?HW-CC-KV=V1&HW-CC-Date=20261204T072911Z&HW-CC-Expire=31536000000&HW-CC-Sign=539B39223F83D871C53BA940C99F7881CA52FE9FB3C5F055F62AA0755A80FA4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Dapc17DHRzSOH2Hm1mQiXQ/zh-cn_image_0000002629059098.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FBFAC16461CE643B0E4689C973AC0D2FC356AC54FEC575D634A4C5F718E7BA2 "单击放大")
 
 从上面Trace分析，网络请求中存在串行阻塞请求，且请求不通，耗时30s，最终报502异常结束请求。请求阻塞期间，影响页面渲染，导致不能正常显示。将此异常请求修复正常后地图正常加载。
 

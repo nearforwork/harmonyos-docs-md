@@ -1,5 +1,7 @@
 # 使用SCRYPT进行密钥派生(ArkTS)
 
+从API版本18开始，支持使用SCRYPT进行密钥派生。
+
 对应的算法规格请查看[密钥派生算法规格：SCRYPT](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-derivation-overview#scrypt算法)。
 
 ## 开发步骤

@@ -6,7 +6,7 @@
 
 通过Push Kit更新实况窗的流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/PJROWl3wQuKyUm4BFp3zEA/zh-cn_image_0000002801308168.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2041C846B7AFEFA21565F4547C696A07E6C62BDB5C777A102669E3259D22986)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UBWfCegvR_StYdhaB1KnLQ/zh-cn_image_0000002834466181.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=928D7CD29502616A038DF5DE23D9E04867109E5957726722A927A4BEE8724008)
 
 1. 使用Push Kit，获取Push Token。
 
@@ -32,10 +32,10 @@
 
 |模板类型|示意图|
 |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|基础模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/usdCLUNURMisLE6RojFvPw/zh-cn_image_0000002801148228.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=661A1D6B25A948E06DFB0B3221B24013DE32824E22D0D5E03FA809773C373CAF)|
-|进度可视化模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/u5TdFGZ1TO-_UDl5bqRiFQ/zh-cn_image_0000002829708083.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A5CFB9A1F67A12633BF822A02E71BF06866C44D047EEEBD7D9C9AD143FCC87)|
-|强调文本模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/1NdQu_RPRy-IqzpNfOT2-Q/zh-cn_image_0000002829748025.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=06934D1FBFEA6B1294DE1D0E1C9672DEAAF82FA7384E52DE3CE837F2531C171A)|
-|左右文本模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/r4u0ZLvoTUyAQC2qVzuWdQ/zh-cn_image_0000002801308170.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6677B041772F0A2AD0F475D6EDA04E382EB1C5CD24C724F4C4D504B4AF850A4F)|
-|赛事比分模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ExVAKPBgRuCjwHzrwcU8mg/zh-cn_image_0000002801148230.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=503E0627B8A90E5706C16C4EFCFE305EFCD046006E50AF1840D9133C5C5DE1CF)|
-|胶囊模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/McajofxNSsiPmrVdpfqpPA/zh-cn_image_0000002829708085.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FBCA84462A780A9EF748FF1CED1FA58707C1EEB6BEBDBBCA390AE8489AAD965)|
+|基础模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/eqdbb2nwQ8ePhKQF97Xobg/zh-cn_image_0000002806146428.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=D107E4DBC7D2E008DD6DE87CB17ED3A0128563CEB823AA6E03141D4E86E94A28)|
+|进度可视化模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/gBbkSEs_T6C0QzFXL4l1vg/zh-cn_image_0000002834386187.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FECA6686448B79D8FEE2D7BA98FDB9B345872C5245AA36FADCDAE6D182A8DA)|
+|强调文本模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vYJ7865kSUuW1xETdlsFyg/zh-cn_image_0000002805986500.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D6516DE02455115BC6C92ECB20B2E174D0F27193BC4D2862976A8CF92D0D35)|
+|左右文本模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/uz2a69HLTEucZSb8um7ARw/zh-cn_image_0000002834466183.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF152607AA241EBF083D9905185D03BF36BC02E31346091EEBFF7B8B0DFEFC6)|
+|赛事比分模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/hBQpDs_pQCaz_pt1JyRkHw/zh-cn_image_0000002806146430.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFDF92F354CB41F5B7C3BD0E64FDE7B53103D3055853CD8CA597654ED12567E)|
+|胶囊模板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_2gplOa8S4y7UGkzZ1yS7w/zh-cn_image_0000002834386189.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DFD50C989B684C80F9A20DBFC6F8B82634388818B7D319377BE4AB4C87D5652)|
 

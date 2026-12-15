@@ -4,7 +4,7 @@ HarmonyOS提供丰富的一站式媒体业务开放能力，开发者能够在�
 
 ## 媒体系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mlRzbP47R3WR1luEt3Dpkg/zh-cn_image_0000002801147668.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7AF344538378911770F4955A2C806289A9771A8F18E05C01B2EBF8055023F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Y0HABELzRW-4Cavly1mHAA/zh-cn_image_0000002806145878.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF96D8CBB32BAB5EAEADFCB4F271B3E04BE9FE452F3D0FEA833C5696F46D16C9)
 
 媒体系统架构提供用户视觉、听觉信息的处理能力，例如音视频信息的采集、编码存储、解码播放等。操作系统实现中，根据不同的媒体信息处理内容，将媒体划分为不同的模块，包括音频、视频、图片等。
 

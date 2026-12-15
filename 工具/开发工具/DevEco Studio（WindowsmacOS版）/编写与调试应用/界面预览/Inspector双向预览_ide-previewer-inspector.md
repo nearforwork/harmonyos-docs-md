@@ -1,11 +1,11 @@
 # Inspector双向预览
 
-DevEco Studio提供HarmonyOS应用/元服务的UI预览界面与源代码文件间的双向预览功能，支持ets文件与预览器界面的双向预览。使用双向预览功能时，需要在预览器界面单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4yvctn36QDekshbo_kg-8A/zh-cn_image_0000002821822895.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=62AD7B35B6027C2A633F13957EAC32F5781C89A38A30A686394C0B79FE400162)图标打开双向预览功能。
+DevEco Studio提供HarmonyOS应用/元服务的UI预览界面与源代码文件间的双向预览功能，支持ets文件与预览器界面的双向预览。使用双向预览功能时，需要在预览器界面单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/yg51N1zhT0SNwVGnrIL7KQ/zh-cn_image_0000002821822895.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1680D268BFADC5CB1F703299EB16927B7814517AF65044A6ADE9250CCD77E3)图标打开双向预览功能。
 > 说明
 >
 > 不支持服务卡片的双向预览功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Z_7YcCvaTw-66Ltszf4E6w/zh-cn_image_0000002821822893.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=510E589191C4084AD1A73EFB85951CDBC2B7E2A28A7CD1A48298E5FD0A259A26 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/wc8l4POyTDi-y1zZWJ9a0w/zh-cn_image_0000002821822893.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B5EF217C205B32D866D59B60F657D8CEF557CDE60D0EE4C3D24E93AE2E471D3 "单击放大")
 
 开启双向预览功能后，支持代码编辑器、UI界面和组件树三者之间的联动：
 
@@ -13,7 +13,7 @@ DevEco Studio提供HarmonyOS应用/元服务的UI预览界面与源代码文件�
 * 选中布局文件中的代码块，则在UI界面会高亮显示，组件树上的组件节点也会呈现被选中的状态。
 * 选中组件树中的组件，则对应的代码块和UI界面也会高亮显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_LRD2rgUSZ6Yts2iPU5A_w/zh-cn_image_0000002821822891.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE58CAC959AAA4D4158BBB9829A6EF0A19C77468582664956D98B47307293205 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/oLbv5CKcSYWuQvoplZFDLQ/zh-cn_image_0000002821822891.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB30B0B3ED80242312BB40FC0FDC71203E53AD601E6AEB4E975C1F050DCC319 "单击放大")
 
 在预览界面还可以通过组件的属性面板修改属性或样式，修改后，预览器会自动同步到代码编辑器中修改源码，并实时刷新UI界面；同样的，在代码编辑器中修改源码，也会实时刷新UI界面，并更新组件树信息及组件属性。 说明
 >

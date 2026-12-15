@@ -4,7 +4,7 @@
 
 地图截图指对当前屏幕显示区域进行截屏，支持对地图、覆盖物、Logo进行屏幕截图。地图截图功能适用于需要将当前地图状态保存为图片的场景，如分享当前位置、生成导航路线图、记录特定视角的地图内容等。该功能可以帮助开发者快速实现地图内容的可视化输出，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/iQy4R_W_RLmwl_zTjqCqyQ/zh-cn_image_0000002829708125.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6CAED25883DBCFC2491D0CEA7F3662962C9E265F3814C69FEF25ABF00BDDF7E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/nI5GjLqzQaisCji7GjWR2w/zh-cn_image_0000002834386229.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=529C8A47D81191DB46D8D062FF1A1C62D526DA8EFED45AFC365E944212E69DD4 "单击放大")
 
 ## 接口说明
 

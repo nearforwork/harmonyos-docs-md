@@ -16,7 +16,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/OCGsC0quSmS_-_8B8P5yPw/zh-cn_image_0000002829747397.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41FBA9A25D59AC067E754EC6A0762A6ADC6A238F8F9164C79DF08648BA75B0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/E3Zu7WFuQIiMGZ967RKvhA/zh-cn_image_0000002805985876.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC6F8F245A9824D2584123AF775DFB9D8777B706B76ADAB79C2BCB0C203723B)
 
 1. 获取KaraokeManager：调用[getKaraokeManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudiogetkaraokemanager)()方法获取到KaraokeManager对象。
 2. （可选）订阅开关状态： 应用如果有同步其他来源的相关操作结果的需求（例如小艺语音操作），需要订阅有麦K歌开关状态变化的回调。

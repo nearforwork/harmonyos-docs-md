@@ -1,5 +1,7 @@
 # 使用RSA私钥进行编码解码(ArkTS)
 
+从API版本18开始，支持RSA私钥编码解码。
+
 **编码**
 
 1. 调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)、[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#generatekeypair-1)，生成RSA密钥类型为RSA1024、素数个数为2的非对称密钥对（KeyPair）。KeyPair对象中包括公钥PubKey、私钥PriKey。

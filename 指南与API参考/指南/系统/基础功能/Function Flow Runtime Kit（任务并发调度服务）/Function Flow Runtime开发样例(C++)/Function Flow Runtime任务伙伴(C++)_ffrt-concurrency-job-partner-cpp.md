@@ -9,7 +9,7 @@
 
 为解决以上问题，Job Partner并发范式应运而生。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NSx79gA5R6ebADvQjbKHcQ/zh-cn_image_0000002801307526.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F9E596877F868B9A9413A1E9793EDDEADB40FF6B47A552B1E543880E116040)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Oi5i08ZURRaGyrmctKpqnQ/zh-cn_image_0000002834465539.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6774EB318EE1AC6A6AEB15211E58291EF031DC1F0D23CFFAFCEC75BF7336EEE6)
 
 Job Partner并发范式中定义原先的线程为master线程，并支持动态管理partner线程（伙伴线程）。它有两个特性：
 

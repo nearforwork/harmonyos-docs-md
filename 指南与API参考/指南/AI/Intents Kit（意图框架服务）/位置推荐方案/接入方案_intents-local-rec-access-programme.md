@@ -4,7 +4,7 @@
 
 位置感知推荐能力支持开发者云侧共享位置信息与关联推荐的内容，结合实时位置、设备状态与习惯标签完成系统智慧决策，在小艺建议智慧推荐更符合用户诉求的内容信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/SGSev2H1R1ChQESFMzRjPg/zh-cn_image_0000002829708433.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=71B6D751B14E767B85F0F69CACE0BE492DDAB811971F64394082C0AA13BD724E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fVYEs3ZFQ5GXt4k1LwTKnw/zh-cn_image_0000002834386541.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BC50A754AE879F58CAF0EFB93702C8C09B6EDE827ABC57E05C207804875100)
 
 ## 开通近场服务权限
 

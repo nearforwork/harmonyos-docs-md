@@ -46,7 +46,7 @@ import { subjectSegmentation } from '@kit.CoreVisionKit';
 |:---------------------------|:------|:-|:-|:--------------------------------------------------------|
 |maxCount|number|否|是|最多输出主体个数。取值范围为[1,20]个，以主体在原图中的面积占比降序排序，默认为6，超出范围则报错。|
 |enableSubjectDetails|boolean|否|是|是否输出每个主体的前景信息（subjectDetails），默认为false，true代表输出每个主体的前景信息。|
-|enableSubjectForegroundImage|boolean|否|是|是否输出前景图，默认为false，true代表输出前景图。|
+|enableSubjectForegroundImage|boolean|否|是|是否输出前景图，默认为false，代表不输出前景图，true代表输出前景图。|
 
 ## Rectangle
 

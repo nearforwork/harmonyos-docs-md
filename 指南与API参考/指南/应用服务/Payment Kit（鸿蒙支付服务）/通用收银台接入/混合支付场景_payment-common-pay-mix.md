@@ -10,7 +10,7 @@
 
 通用收银台混合支付页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rSed6gK1RqyqlhMoc-TiQQ/zh-cn_image_0000002829748139.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1ED9EE391A1D86F05A4BF04449C2DB6D048AD38F2B1BF73977134AF3F2CD8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jVdxQqWQR6yxBLqqQQVvJw/zh-cn_image_0000002805986614.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=42152C47555FD785D2A760D80FBD441730EE293967A2D702B20AD9F706A80826)
 
 ## 接入流程
 
@@ -26,7 +26,7 @@
 
 混合支付模式，收银台上用户可选择华为支付或三方支付方式支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OqGxl46JQA2JVUkZ05ovYg/zh-cn_image_0000002801308284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3968246DE45787CFDB30ED04D063B62BF698C82FCF8AFC80DFB0EC18536F52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/kwTbjFasQRGwxkSPLLU-RQ/zh-cn_image_0000002834466297.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=319E2A03E8BEC4C72F815BC077FEF4361D586A6F80520C5BD243D8723B59567A)
 
 1. 商户客户端请求商户服务器创建订单。
 

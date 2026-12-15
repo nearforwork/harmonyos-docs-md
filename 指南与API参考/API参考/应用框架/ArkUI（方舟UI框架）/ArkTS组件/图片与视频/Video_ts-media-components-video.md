@@ -1043,7 +1043,7 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sbXXsXiVQC-1USL5JzlAKg/zh-cn_image_0000002801309178.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=787868E36DB0570E2B7B8A801536C916C41F6B050DC46335052C70FC38128E17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/9-Bsx2x-TvGee4fkiLDHYw/zh-cn_image_0000002834467199.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF5B954AF1F703A2ADA9D6D801243F60B26CD918065984455ED666E0778A26C)
 
 ### 示例2（图像分析功能）
 
@@ -1207,7 +1207,7 @@ struct VideoObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/eFu5A_Z5SvWG0hc66PQbgA/zh-cn_image_0000002801149234.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A3137F7B4E5330EA01A66801DC48907DC18E1B527384037638DD201D5B707A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pfqv3iEmSj6mkI6nTyMd_w/zh-cn_image_0000002806147444.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08D52FA1C82EC0CD8DEF9BDEE3141D68CBF88ED48B3383E164B47ED9D64EA36)
 
 ### 示例5（onError事件上报错误码）
 
@@ -1252,7 +1252,7 @@ struct VideoErrorComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FL0AlXkfSIemt8l4b4OHGQ/zh-cn_image_0000002829709089.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A2AB2AF29B8B678D7A2E506E07D96D28931A6DED491C5AAA12CE77D7AD6A57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KdLlqff3RweWWzLXD9kgBg/zh-cn_image_0000002834387201.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCBA6252291B16A08DA2A4BBB0B4FB93520AC30A9F1F50313E9B011EB7973CA)
 
 ### 示例6（使用attributeModifier动态设置Video组件的属性及方法）
 
@@ -1376,7 +1376,7 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/i8zLpB2_QAaDb8JQEz-aiQ/zh-cn_image_0000002829749035.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5297AF32324C344E1C369185B7372E0A1124E591E6D30E201CADE57BA400E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dhrYO-RsTcOQ_C5xUwTM8Q/zh-cn_image_0000002805987512.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80E5A9CFAFBE2EAC26A19B56A0DE117DFA9B6F4D6627123FC62E6583CAA17BB)
 
 ### 示例7（VideoControllerAsync用法）
 

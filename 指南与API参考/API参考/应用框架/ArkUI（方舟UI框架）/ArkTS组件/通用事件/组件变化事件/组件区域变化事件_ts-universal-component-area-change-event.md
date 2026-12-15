@@ -149,7 +149,7 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/eFfro2jWRvyxfV0prOavyg/zh-cn_image_0000002801148808.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7B808882063332E9ACA1796F64673BAA08B43132BC05FE9919132006795A99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/gWXrpxIpSg6rJ8MjBSTKnw/zh-cn_image_0000002806147014.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63E7FAD589D88FE6DD54DC21B44C7C2A1483243AB22D67149909C4E1A86F167)
 
 ### 示例2（使用onAreaChange自定义间隔监听区域变化）
 
@@ -188,5 +188,5 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Wtg6IPmDQ3eG82KGxJ6IKg/zh-cn_image_0000002829708663.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7844AE9BF176E9E2554BDEA8E971C1DA18747C22C45D46F71913EB2FFCA5EDF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/N_EaIdCyRCKyL1_degcCPA/zh-cn_image_0000002834386775.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BBF8E1452EA010F45C053A1929B326323D3091115F415F5765103BB51EA6B29)
 

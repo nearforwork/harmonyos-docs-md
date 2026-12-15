@@ -38,7 +38,7 @@
 
    **图1** 共享元素转场默认效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/n6_7c9bpTYara7kezjCr7Q/zh-cn_image_0000002829749379.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D2A908B38569FBE06A049364882709E976C70E5BDAB804FA14AA20FF28E218)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/e1gDpBWOSyO4uGh-4ip9NQ/zh-cn_image_0000002805987856.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB82E1A036F02547A6EDC42620F160EF0AF81F8C9FC186B649D2344910A51F7A)
 3. 共享元素动画对元素的边框、背景色不生效。
 
 4. 共享元素转场时，由于页面元素会被隐藏，故页面元素配置的动画样式/动画方法失效。
@@ -225,7 +225,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/mqctJsQBQv-LZ9y2xVugww/zh-cn_image_0000002801309528.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8A9DC2546A8B8ECD6F12ED9685D95F06CC56D92089A257ED87FBFB37EEACE32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/A6TOklCUTgKxMiZ7r-Sgjg/zh-cn_image_0000002834467545.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC58CE2BCE888CC2D163B000B52D07D03A921AF9931A9119885DF3973272D721)
 
 ## 页面转场样式
 
@@ -254,11 +254,11 @@ export default {
 
    a. push场景下：进入页面栈的Page2.js应用transition-enter描述的动画配置；进入页面栈第二位置的Page1.js应用transition-exit描述的动画配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/jiERZovfQEKDsLq-hO6icQ/zh-cn_image_0000002801149582.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDB4AEFA9DE1A97708C0AD3CDBA919B73426FA0D24D5B279EEC3F14F34D81CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6Wf1awvKTqOFTP6RYP5beQ/zh-cn_image_0000002806147792.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C81F30259635691F2B39EC185BA5B1086ECBC86D83D0EDE55805439320BC9D)
 
    b. back场景下：退出页面栈的Page2.js应用transition-enter描述的动画配置，并进行倒播；从页面栈第二位置进入栈顶位置的Page1.js应用transition-exit描述的动画配置，并进行倒播。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jlqNk4lKSQyJUeGgNxrgiQ/zh-cn_image_0000002829709437.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FDC854D3D3F63450DB6398ED6646C1AAAAEF10D946FC974690C48AC3A9BA96A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/usnScjhQQG6xVVEZhkJEPA/zh-cn_image_0000002834387547.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F9D67D3BDBA20C35D869BF38E4C3388374C05F9D86667096305D50B64011E6C)
 
 ### 示例
 
@@ -400,5 +400,5 @@ Page1有一个不透明盒子，点击盒子会跳转到Page2，当点击Page2�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VSpbG_2cRcGK5aDIC0b8tA/zh-cn_image_0000002829749381.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3E4138C7B379948285C54B5AE4CE90FE5A8C6C82F26D039BDB41762768F21F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/p-1u5i3oRAuWvK987WR2BQ/zh-cn_image_0000002805987858.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE4C62320D8A5FFD182EFB3B4BC36C595ACA5A7BB4658DD981D16574FD5C1EB)
 

@@ -18,5 +18,5 @@
 
 2. 商户收银台展示数字人民币支付入口时，需与其他支付App在同一层级，建议不要隐藏数字人民币支付入口或满足一定条件后才在收银台页面展示。具体参考如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Msp6wcIkQwuPrat1R1xHbg/zh-cn_image_0000002801148324.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A518DAEFDBE01ED53A76E3F5DD05C8F52EE928B917F8F7F5C078FDB749C819)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/J2Giz1b4QSqVwSmYYsuVlg/zh-cn_image_0000002806146524.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=623468F2A335FFA3817E2D7C6F77C8B1126B9F59CDD5109D60E6DD54EAF61A22)
 

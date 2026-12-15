@@ -33,7 +33,7 @@
 
 **图1** 初始化规则示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/helxHeOqShqItOOZQvP_cw/zh-cn_image_0000002801146378.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=42CF9E6D806091B6663053524E37039E1ADCD1F984A34F7E5AB63BAA1EDC8D17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/D0KPL1vOSZ-8nVWuixZzbg/zh-cn_image_0000002834464343.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF01372BF774C20757F430CD1DCB320A57FE4AAACA3803D5392DE0EA82EDE2A)
 
 ## 观察变化和行为表现
 
@@ -163,7 +163,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/rovvMAjqSiaDPCSSgvLR4w/zh-cn_image_0000002829706233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9A5C5684325489F0B99D9922A8BE983DE71682BA79DFFD8D0C4A06CB804AB1B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ibbOiOlXRU6gOYr0Lz_83Q/zh-cn_image_0000002806144592.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=18609F5BC814B29F4EBC77BC1EBA65F9787BA6962742448374145C5CEBBFF09B)
 4. @Link装饰的变量仅能被状态变量初始化，不能使用常规变量初始化，否则会编译报错。
 
    【反例】
@@ -218,7 +218,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/D4rBJ7D8R76PkFjV9uQRMg/zh-cn_image_0000002829706233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5DC599EF3E70C4B3A28B6A50DA1815D94BD04A9A10701E9C42C716AC8695331)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/knSOOW7hRraGHoMtsw9qDQ/zh-cn_image_0000002806144592.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD6C2273337784414513D4B796729E84430EA11C69EA3DDA602D008E3BDAB4C)
 5. @Link不支持装饰Function类型的变量，API version 23之前，应用在运行时会出现错误。
 
    从API version 23开始，在应用编译时添加了相关校验，@Link装饰Function类型变量会提示ERROR，应在代码中删除Function类型变量的@Link装饰器。
@@ -318,7 +318,7 @@ struct ShufflingContainer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/0LJclBDlTXuxIRsD2woFZw/zh-cn_image_0000002829746177.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=574780D50CD3A5806310FB5AB2598E4D46DEF1959DA45C9190C9567C9BFFB260)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SED5CjD2QJCU4kBjj2me8A/zh-cn_image_0000002834384349.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=55263F739F9898F1C4B7F7D9E2AD63798A6B434D8F53A034B6E4EEAF92CB4342)
 
 ### 数组类型的@Link
 
@@ -375,7 +375,7 @@ struct ArrayTypes {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2gZvFGh_QGSL3NR2MoFIrQ/zh-cn_image_0000002801306322.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=043B1AA95326B51D55F2881F35AF70F2383A1ADCEDE31A2D1F6B67E59A4D6890)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/DTURZEWZRiirqW4-Bi1gsQ/zh-cn_image_0000002805984658.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=5564A5426CB82709B5D197A00EFB18A4FE06C13A056ACC5C1DFCF14F7AB8B512)
 
 状态管理框架可以观察到数组元素的添加、删除和替换。在该示例中，@State和@Link的类型均为number[]，不支持将@Link定义成number类型（@Link item : number），并用@State数组中的每个数据项在父组件中创建子组件。如需使用这种场景，可以参考[@Prop](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-prop)和[@Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink)。
 
@@ -457,7 +457,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7ADU49CJR_CMri-mIHUcIA/zh-cn_image_0000002801146380.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E185BC30210BAF706F0079CA61C59EB36CDBD475D1F364ACB5900B37B0F5E189)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zm5l7mjkQyqNmBB03kQTbg/zh-cn_image_0000002834464345.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36FF9AE071327E84785D889EA44BB769C4F561E6BA6047383E005438AAE4019)
 
 ### 装饰Set类型变量
 
@@ -528,7 +528,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/SEh-3KfpRZaMLZi-Ki4jHw/zh-cn_image_0000002829706235.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=038E377B18F4234C34892D33731D0E0FBF50317BA019731382BFA115E71C4F79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/zJmOgAqTRpSOEmj4vK0cpg/zh-cn_image_0000002806144594.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E42EA740BC7E6DBB4312EE1574AE96AAFFCCB2F1E347DDF71C7FAED0B00DD04)
 
 ### 装饰Date类型变量
 
@@ -596,7 +596,7 @@ struct ParentComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Kb0SDBPQSPq9d32yM3No_Q/zh-cn_image_0000002829746179.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84543A3B953F45BE075410FABA1B2DAFAA96E4F6AF8AFA6D1C04AE01F15915B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_E5TJHdZTVufF11-TumXBw/zh-cn_image_0000002834384351.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B104B207DF70182DFAA3B80775EBDED0091EDC8A4BA78A1996C5A2CE10FB7D91)
 
 ### 使用双向同步机制更改本地其他变量
 
@@ -658,7 +658,7 @@ struct ChangeVariablesChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/WNR7yZfSRHqtIzoNQoZe_w/zh-cn_image_0000002801306324.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C85EFB1FC229B8BAF8CAE813FD440C9E463665495CD40C58C1908C528BA917)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1YbIcjzcTlmwRoNDrdG03A/zh-cn_image_0000002805984660.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F711B0657F1448C42166CE7975ACB8CA740169CDC17E96DC7B164CEA272120)
 
 ### @Link支持联合类型实例
 
@@ -723,5 +723,5 @@ struct UnionTypes {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/lLLt3KWVR0eG6rgcS2nEzA/zh-cn_image_0000002801146382.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BBE15C78936E31E3002FB4BE6875533F5C59CF536C7D6E3E5001F6BDCA7E1CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nHAWLVWORAmDfQvxH9meBg/zh-cn_image_0000002834464347.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=439EF5BA28AAC3F850EC91EF2F5A2DE90D616D61750199F82F370F397AD93B17)
 

@@ -4,13 +4,13 @@
 
 OpenGTX是GPU Turbo X的开放式入口，根据游戏开发者主动提供的游戏过程中的关键信息，使能LTPO（动态帧率/刷新率）等游戏加速方案，助力游戏开发者打造高画质、高流畅、低功耗极致体验。LTPO通过动态感知游戏渲染状态、游戏场景、设备状态等关键信息，动态调整游戏的帧率/刷新率以及设备的SOC/DDR频率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/G3vlZcaUS5iLDghrRMcm_Q/zh-cn_image_0000002829747733.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB0F85F7A8EC822B77E17CCA9E6FC072F990F66C5BAEF9EC512C0E902531B5D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ucixO52VR2CgujLFSza6SQ/zh-cn_image_0000002805986206.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C90771EC7BE15E47570554594303965286238C280C83B00D763F3273F0843DBF)
 
 ## 业务流程
 
 LTPO的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/bijptcsiTdCuvZ8fWCWbIw/zh-cn_image_0000002801307880.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=654E0D98FC96E7A9410F53B916520B4DE955EDAAED0C4AD27666903B018E622B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/vjQPregmTtCALj65WOFWYQ/zh-cn_image_0000002834465889.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D34D007CA16CFB993114C1EDB53B045092AA80014DF52B6FDD7C254F5B54EC7)
 
 1. 用户进入游戏。
 

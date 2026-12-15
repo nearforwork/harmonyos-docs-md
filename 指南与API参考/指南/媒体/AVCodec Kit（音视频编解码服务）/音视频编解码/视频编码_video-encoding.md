@@ -45,7 +45,7 @@ AVCodec支持的视频编码格式请参考[视频编码](https://developer.huaw
 
 **图1** 状态机调用关系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MLJZcvyfRYe5pvvC45F1Gg/zh-cn_image_0000002829747489.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EB8CB3CA44AA0D9342A17BF348EB563D68B48763D2E1E1D0115CE464EA144B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Wj_G1sW8R-GDnQ1igiJjdw/zh-cn_image_0000002805985966.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87E362EE2E5DAF19F693C0C3A92059662639F4DE1BD7F589A28400F43A677CD)
 
 ## 开发指导
 
@@ -57,7 +57,7 @@ AVCodec支持的视频编码格式请参考[视频编码](https://developer.huaw
 
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/QL5AyDZASBmWWYN_ReyqWQ/zh-cn_image_0000002801307638.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AFF23AD5CC2168BF95308AEE867A1E7F6A2731FFC44B5E62B484DE44E11247C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DLyBcmeOTW2LigRZArKHtw/zh-cn_image_0000002834465649.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4223ABAEA0B33808C4034E0BD27AA86FFB4D88D696E2DB30A15FA0AA95953B)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -800,7 +800,7 @@ target_link_libraries(sample PUBLIC libnative_media_venc.so)
 
    **图3** NV12图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uerE8z6lRjmsaKgb3eEfHg/zh-cn_image_0000002801147690.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2566C83D84C263F1B64F4255F9ECA53E7AFCCC110D85F5376A88E520A1AA2A54)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/12iblYuZQpyJpjwa2pH_ew/zh-cn_image_0000002806145900.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA49E8F08B4C27E37103CA3DE302BCF050DCE3F6D8F2A59E55316F51F2ACE90)
 
    添加头文件。
 
@@ -871,11 +871,11 @@ target_link_libraries(sample PUBLIC libnative_media_venc.so)
 
    **图4** YUVI420图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/AroKhPP8TKe6ZjHb0PguHA/zh-cn_image_0000002829707551.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9432B69DBA5E4E7A39DB3BE03433BF4A97633775B5959E7222DE6A3834CAB8D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/go8vw5PMSQSHQke1H0D7Ew/zh-cn_image_0000002834385659.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD51E40B50BAD8956CA97B369D004F6ED80EE6F9A96D06E690E132A51613A4A)
 
    **图5** RGBA1010102图像排布示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/BFe5wnGvRm6JweCH8ZgchA/zh-cn_image_0000002829747491.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10822AEE9E09B5BEE6E7C08D41967C8697C10CB6166B3085CCBDCF590C47958)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/p39kf0kKTsGnUJnIx83XSQ/zh-cn_image_0000002805985968.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67D31C2AB3587EAC9FF385CB3802EFFA981997E4ADD0657676C27F9B04D8B0C)
 9. 通知编码器结束。
 
    在编码过程中，当最后一帧数据被送入编码输入队列时，需要设置bufferInfo的flag标识为AVCODEC_BUFFER_FLAGS_EOS，通知编码器输入结束。

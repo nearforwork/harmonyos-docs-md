@@ -44,7 +44,7 @@
 
 > phone | 2in1 | tablet
 
-|名称|函数|
+|名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 |int32_t [HMS_HandWrite_GetPredictPoint](#hms_handwrite_getpredictpoint)(const [HandWrite_HistoricalPoint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handwrite-struct-historicalpoint)* event, int32_t size, float *predictPointX, float *predictPointY)|此接口用于获取预测点。|
 |int32_t [HMS_HandWrite_SetRefreshDelayOff](#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)|此接口用于降低手写笔书写时延。|

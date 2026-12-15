@@ -464,7 +464,7 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/SiCB5DAoRneT8i0yQ8L5Uw/zh-cn_image_0000002829749089.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA02B42B0A13768ACFE8766DDB1DE4B516FEA3D67B6F3144A8DA1CCC4268E3F4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/99PRlqodRGCQ9asXwIbi0Q/zh-cn_image_0000002805987566.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E089AAD102139DF2B82231E0D7D4C0A91C8114E46A2B11FCE1773684C97116A8 "单击放大")
 
 ### 示例2（设置弹窗显示）
 
@@ -564,5 +564,5 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rwuL_fAjTZ2ti7pCdAGskg/zh-cn_image_0000002801309236.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EF803C4CFCEA4FB59331E2BB1AF7FF14BFF70EE31BB7A15CF7EF39C49C2A72 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/cEuH_WgWSyGh83MqzF9wAQ/zh-cn_image_0000002834467255.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E16E24B80B7B5C813667325CD55F47F26054B6D15D2A3EAF23B50C0288CB6B0 "单击放大")
 

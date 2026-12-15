@@ -83,7 +83,7 @@ inline std::shared_ptr<ArkUITextNode> CreatePercentWidthItem()
 
 SetSize()同时写入宽和高，适合固定尺寸组件；SetPercentWidth()通过入参常量PERCENT_WIDTH_VALUE配置组件宽度为父容器宽度的30%；SetAspectRatio()通过配置固定宽高比，从显式设置的组件高度自动推导对应的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xX-j8W4zS3incc62X9YaiA/zh-cn_image_0000002801147078.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8EE23614EB4C882BE56A83A301E750CFC3294A3E83442F2E09D11462ED837B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/5bcCE2IiRsyMvMdezwUNqg/zh-cn_image_0000002834465041.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=22AC337368E59B0782B2E4ECFAFBF45FCF7D577A06B8CDF4B68C01BA1DAFB904)
 
 通常，还需要通过padding和margin控制内外边距、调节组件尺寸，以实现良好的间距效果。
 
@@ -169,7 +169,7 @@ inline std::shared_ptr<ArkUITextNode> CreateMarginItem(const std::string &text, 
 
 内边距padding用于控制组件内容区与边缘之间的留白，外边距margin用于控制组件与父容器边缘的留白间距。如果需要按父容器比例设置间距，则可使用[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#arkui_nodetype)中NODE_PADDING_PERCENT和NODE_MARGIN_PERCENT对应的方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/uY-n8UEtR0enl6TiKGVssw/zh-cn_image_0000002829706935.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AECD15B89C66545BF0AFABEF72AF4760CDCDC213609D330F72E49F2335F6010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/iDw_P5p4RwyVDPiqEgDFKQ/zh-cn_image_0000002806145292.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E189C7E6E768E814D47A4DE7EF193828BA768962631267A35F8B6DBB41EB1B8)
 
 ## 使用位置属性
 
@@ -214,7 +214,7 @@ inline std::shared_ptr<ArkUITextNode> CreateOffsetItem()
 
 可以看到两种效果：position直接给出目标位置，offset则保留原有占位关系，再向目标方向偏移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Po5R4HYZRE-RtLJmLDx_-g/zh-cn_image_0000002829746877.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B4BA106DBAD96197B8EDE59295AE211EDF77280DF29CDC9E9F0840877F829D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/e6yaEX_TR5eIici53hCdng/zh-cn_image_0000002834385049.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=2612768D6EDF46E7B71AADE779A7F0539AE8322C642F20E7A4152C6EB8795242)
 
 ## 使用边框属性
 
@@ -274,5 +274,5 @@ void SetBorderStyle(
 
 当组件已经具备尺寸和间距后，可以继续叠加这些边框属性，构建轮廓和视觉分隔的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/Hun2By0hR-S0vYUQd_XzUg/zh-cn_image_0000002801307024.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92CBC6E84AD1D201381986C38B9131C0FA801A7AD916C7179F156931751A7CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/m-JmxElCS_Gk-vL6Szv4xw/zh-cn_image_0000002805985356.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C504C4EDAB7FC508D35176495DD5FF699F271BF406859C847B7DFF5545D122C3)
 

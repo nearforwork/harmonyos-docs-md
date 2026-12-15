@@ -110,5 +110,5 @@ struct Translate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JH_LOU11T-auNcNW2F5ehQ/zh-cn_image_0000002801149328.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F051E9D5BB32B167DB565D8E99DFB674EA343E8DC50C311872648A471F7D75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/tgWwc6n1T0OMz3JjjWqHdQ/zh-cn_image_0000002806147536.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=060FC0B039F4E6DCE074F322F85ADAF7B089ECC7762E9829CEFF45C86AD69E48)
 

@@ -99,14 +99,14 @@ ModuleImportStack:
 
    若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kCsYYesFRtK_oHgpJF5kdA/zh-cn_image_0000002801146280.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51E936DD867D36806D7CD4A964241141842289B9FDEACCF13D2B16ACD570755)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/zik1CF40TzyeB2n6pr5L4g/zh-cn_image_0000002834464247.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EAD65EAC1667EBC80C43E6FF0CA39B9574F326E61A36CA6D127100EECCC990)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/_U6fFXZnREqACJI5pVrS9Q/zh-cn_image_0000002829706137.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5575207F853641A2EB8682A69C36F91D989F017B38D9806C06CBD96621B95FB2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/dJAfKuSnSFCMMEq9uL3yaw/zh-cn_image_0000002806144494.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5471B963D03298B6C99C12D4762F4EB195463CCC3DA92340628D8DE2BA651B1)
 3. 检查是否使用了normalized特性但未重启应用。
 
    查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RnOj4HLFQUWBfwKv5s52fQ/zh-cn_image_0000002829746081.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9A848942351DA65B7E3915BD7F70A1F72069AB45CAA1FE6E17BCC362B975A07)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/X4cFcGACS4WQkWUzi0Q79A/zh-cn_image_0000002834384253.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C25F101E2A223A5007ABD96DEE5079EA0580F891C48B1767B3A59931CB2C99)
 4. 重新启动应用，确保normalized特性生效。
 
 **参考链接**
@@ -136,13 +136,13 @@ ModuleImportStack:
 
    情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8q8DR1WpToGP6eUMzRRKkQ/zh-cn_image_0000002801306226.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C154FA41945CE7DEE7354D9A6154E67393EE84C535CB6A6A17F89371543726F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9o34nrVKQySEsKEbwowl3Q/zh-cn_image_0000002805984562.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EB16F91A29781F98A649FB398256E857F7E5D4D160B49E18D01A8A94DCD1D0)
 
    解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
 
    情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/VRdGyApwTcGttPga2hUjSQ/zh-cn_image_0000002801146282.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=700D1FFDF2C389BC870D33DEE4E52E72CEA1B0F71A6F10888BAC781CE7C361B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/hHfe5WtkS36T6s3MhoIt8A/zh-cn_image_0000002834464249.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=70C30EEB8D7E8519BCBDC3CC4A88C636683136A99D58EC0F41B26A9C7F6008B6)
 
    解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
 

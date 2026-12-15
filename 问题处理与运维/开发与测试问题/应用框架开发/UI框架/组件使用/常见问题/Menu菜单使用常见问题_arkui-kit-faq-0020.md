@@ -156,7 +156,3 @@
    }
    ```
 
-   效果如下：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Qu5cxA68SHmf4ESRY6MtnQ/zh-cn_image_0000002801091505.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6CFE17E99D1730A4A10B91C7A0B09AF64FFF380E1D74D6732FBED655FDCC658 "点击放大")
-

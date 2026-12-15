@@ -24,7 +24,7 @@ buildProfileFields的优先级：模块级target > 模块级buildOptionSet > 模
 
 执行完上述操作后，将在"${moduleName} / build / ${productName} / generated / profile / ${targetName} "目录下生成BuildProfile.ets文件。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fQMH6VMOQx2sCFkOHR4jSQ/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0348F92B5D9460B0E755FBB6E7A70B64E3D4178E2091873CA91CE9305F88DC81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1cptcz0tQYetB9KNGlSH_w/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=84787496F3A386FD240EF1BD00B0DF6C07F105AB43E698E34C7CE0EE3F028820)
 
 ### 在代码中获取构建参数
 
@@ -148,7 +148,7 @@ import BuildProfile from '${packageName}/BuildProfile';
 
 执行完上述操作后，将在模块根目录下生成BuildProfile.ets文件（该文件可放置在.gitignore文件中进行忽略）。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kinr3pndSkGtb0eI1aIuPw/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=27DF0DA561B24840ACD3331162C539C553A3B8795ACF1BB4DD0FE59D640E6801)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YZHhLu_CTOWetbeMTKYTMw/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DDF33E7C89A303D73D408AB851D659868C6FCF45738838FAA68D2051662D8EB)
 
 ### 在代码中获取构建参数
 
@@ -164,7 +164,7 @@ import BuildProfile from './BuildProfile';
 const HAR_VERSION: string = BuildProfile.HAR_VERSION;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1XnpsP73RAqO4OoAEQ9VwQ/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=C08933B86166614B455A1611E04918C2BBA650E78F9F5CB720FEE5181F0964E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/1Q8EZqFNQVqLEvoxzLJv1w/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE909E4CF4E4DF661F30B20002BC787D3524C7A5F43C8F7305A979EF6D5733B)
 
 ### 默认参数
 

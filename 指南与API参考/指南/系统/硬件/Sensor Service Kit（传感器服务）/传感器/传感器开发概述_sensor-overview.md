@@ -48,7 +48,7 @@ Z轴：垂直于屏幕，从屏幕向外指向用户的方向。
 
 **图1** 传感器
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/lwzFFLZzTxaQr_7NBl1zKQ/zh-cn_image_0000002801307556.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=658A928F40A55591D839278D2E03968B7F6B842BD1A2E44D65F5B78AC5B02C92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/rZUwDBOLS3i6JIuc8AZy8A/zh-cn_image_0000002834465569.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F9BEE6C4B2BEF2CB96DEE1002307C67B1D32D8D418B5DD348566CE3CA02BEE)
 
 * Sensor API：提供传感器的基础API，主要包含查询传感器列表，订阅/取消传感器的数据、执行控制命令等，简化应用开发。
 

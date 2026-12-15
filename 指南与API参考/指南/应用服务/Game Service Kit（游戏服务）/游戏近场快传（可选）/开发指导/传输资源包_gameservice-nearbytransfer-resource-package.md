@@ -9,7 +9,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0f2cl3HiRvamN-Iw3fcc5g/zh-cn_image_0000002801308084.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=2958AE3B4A562FEC0A23B4391EA3077ACA68DAB4F7A9B7E1A8750A932826F922)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/2YrxRBK1Sfi26f4fACI-2Q/zh-cn_image_0000002834466095.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD9215307940FF1E4419082A74F26CAA33935C32E1F55014CB13E8D7DC73274)
 
 1. 发送端游戏调用以下接口注册监听。
 

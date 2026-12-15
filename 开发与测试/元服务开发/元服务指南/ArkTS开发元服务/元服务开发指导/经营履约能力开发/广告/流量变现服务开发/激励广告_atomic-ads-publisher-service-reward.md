@@ -4,7 +4,7 @@
 
 激励广告是一种全屏幕的视频广告，用户可以选择点击观看，以换取相应奖励。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JiYvAVTvR0uIyzQNziV9Nw/zh-cn_image_0000002801310402.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0273D17B0A935CABC8E4FD1196D1DCA2BEF9292D3359F3C7B4EF3DF77F4E7B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/D2BxKEjyRiiexX38wg_mDA/zh-cn_image_0000002834468361.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FDBAD5286E8F245F417DB66A1EA84F765B051BCCC57485BAF3C99DF6C710EF)
 
 ## 约束与限制
 
@@ -273,7 +273,7 @@
 
 服务端验证回调是指鲸鸿动能平台发送给媒体服务器的网址请求，其中带有特定的查询参数，用来通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VMsOmO1FQpmQRV9EZFRIrQ/zh-cn_image_0000002801150456.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=6565DD945486AAE20152D6CAEE3312462D2B3E1A729404D4173D62CE686E20D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/9EtnLGvxQzeGJLUdTLHmbg/zh-cn_image_0000002806148606.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A820CFF317EC6729EB3E8DA8025EAFB2B3871BB53DF1D4A902A79373D7266B)
 
 ### 奖励用户
 
@@ -291,7 +291,7 @@
 
    您在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上申请激励视频广告位时选择"媒体管理（点击媒体名）> 新增展示位 > 选择激励视频（点击下一步，进入编辑页面）"，设置奖励类型和奖励数量，并点击"高级设置"，设置服务器端验证的URL。如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/NXQG_iBqSUyeJiQS_HbGbQ/zh-cn_image_0000002829710313.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFBE994B044086E170AD7824079E739F8B3B7CD919FF8690C3F8DF2F4F542FF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/5f4Q3Mf7SyCibkYw4wwaBA/zh-cn_image_0000002834388365.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA5A3FC1E1351D47DBC43BFD38C685E92DBE67347E3143070959836E004ADF2F)
 2. （可选）设置自定义数据customData和userId。
 
    您在[展示广告第2点](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-ads-publisher-service-reward#展示广告)之前可以设置自定义数据customData和userId。示例代码如下所示：
@@ -406,11 +406,11 @@
 
    a. 在[鲸鸿动能媒体服务平台](https://developer.huawei.com/consumer/cn/service/ads/publisher/html/index.html?lang=zh)上查看对应的账户信息时选择"账户"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6uUxggbfRzufCnCqIL_KNA/zh-cn_image_0000002829750255.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D83120929B9ABDA7011A864ABFEFF1462801CFF14F89EEC8696F0E5FE8E57E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/EOpGEwzUQ6GNXsjpVU4WDg/zh-cn_image_0000002805988672.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF7C161762B16840A063536234AA3B7E7B84A2DBCEBF61FE0BDE0A856B2B4A9)
 
    通过点击上图所示的"获取密钥"按钮弹出如下所示的弹框，获取"开发者ID"和"密钥"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/n0MTGJVgRi229RmiCsuzkQ/zh-cn_image_0000002801310404.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9098837880C82B17B40A091B1978F6F826A6B859C82C8258875DDA6387488751)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/eigWCYOXTaK_krgaHkd0MA/zh-cn_image_0000002834468363.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B378367E0EC0532933A0C36920F2CE77BEA61A8360B5959AB61C46B462ABF2)
 
    b. 您根据应用分发区域不同，需要使用对应站点的接口URL去获取公钥列表，不同站点对应的接口URL如下所示：
    * 中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）：[https://ppscrowd-drcn.op.hicloud.com/action-lib-track/publickeys](https://ppscrowd-drcn.op.hicloud.com/action-lib-track/publickeys)

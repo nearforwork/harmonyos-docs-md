@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QKwQTXq_SSO3kcbQaQy90A/zh-cn_image_0000002801147482.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=327B7CF15366C0F2A5DEE46354B7DCD7EBA63819560D6FE8921FB093EF3902FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/k4kEXshQQQ2FnVcMQCtDqA/zh-cn_image_0000002806145696.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2504FAD6B9684145A1B42484A1A495B96CD30882A29436F3443111F32967C570)
 
 ## 接口说明
 
@@ -26,11 +26,11 @@
 
 **图1** 旧密码认证
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BGVoG8mLQC65DvxY_arajg/zh-cn_image_0000002829707341.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0FCCD759548FE8060C5898752DB052C49F8890E69DBCBDE59365B51700C6D5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/KcrvTr2tSiSiWEQT5-FV-w/zh-cn_image_0000002834385453.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2B7B53BFD500208CD2CA44323D02AF84E5FC45EA40CDCF3BC1A37BC0BFF941)
 
 **图2** 新密码设置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5sz7jpfzShesQg2gKReVkg/zh-cn_image_0000002829747281.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7080273F31AC8835387EAFA0DEE583E86AD100452A313DD8ABA6ED9DCC957DCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/xeIxhEgMROy8N_gdF3ogWw/zh-cn_image_0000002805985764.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A27F89AB2EC527AB5F3EA97EE66C395ED03096F967BD6DDCD70C7A0D3925435)
 
 ## 开发步骤
 

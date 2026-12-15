@@ -8,7 +8,7 @@
 
 应用在访问数据或者执行操作时，需要评估该行为是否需要应用具备相关的权限。如果确认需要目标权限，则需要在应用安装包中申请目标权限，开发者可以依据下述流程图判断是否可以申请[受限权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QCIkjcZCTvq1oDnRzgBvPw/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261204T072910Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6FDA4AE50D1E6A66303D6E65468D32D2200AE94D6EBE91E96EFC27C59A71E52 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/68exndBFSjy3GCahaQHUWQ/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E637D5AA0914655EA1DDF7EB9072118801D606491F77C4B329B5163B381D5B1 "单击放大")
 
 ## 解决方案
 
@@ -39,7 +39,7 @@
 |reason|申请权限的原因。|string|
 |usedScene|权限使用的场景，该字段用于应用上架校验。包括abilities和when两个子项。abilities是使用权限的UIAbility或者ExtensionAbility组件的名称；when是权限调用时机。|对象|
 
-4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用"设置"的界面中，手动授予权限。或是调用[requestPermissionOnSetting](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-permission-application#section1816918297167)。
+4. 在UIAbility中向用户申请授权，调用[requestPermissionsFromUser](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissionsfromuser9)拉起弹框请求用户授权。如果用户拒绝授权，将无法再次拉起弹框，需要用户在系统应用"设置"的界面中，手动授予权限。或是调用[requestPermissionOnSetting](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissiononsetting12)，拉起权限设置弹框，引导用户授权。需要注意的是，在进行权限申请之前，需要先检查当前应用程序是否已经被授予权限。参考[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-permission-application#向用户申请授权)。
 
 ## 常见FAQ
 

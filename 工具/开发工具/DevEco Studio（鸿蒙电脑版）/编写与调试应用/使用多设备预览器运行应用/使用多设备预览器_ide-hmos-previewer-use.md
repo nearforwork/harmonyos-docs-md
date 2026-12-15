@@ -7,22 +7,22 @@
 
 ## 快速启动
 
-1. 点击鸿蒙电脑DevEco Studio顶部的设备选择框，选择**多设备预览器** 中的设备类型，支持单选或者多选，点击运行![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/wRKidPIeQJmLkgxrJNBqMw/zh-cn_image_0000002798591086.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=803BF486F5B6D333AE4048E4A1C437F918CA9CA756D23B3868589BA135727B8B)或调试按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Xh3kUterTlWOaDjW5KEHgA/zh-cn_image_0000002798751000.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=0058725D794C50D8BBD3D861FB3308517A504B47A3FB39868FFBE463EFC670EC)。
+1. 点击鸿蒙电脑DevEco Studio顶部的设备选择框，选择**多设备预览器** 中的设备类型，支持单选或者多选，点击运行![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Zh9Ths2vQD24AmzQ1La13w/zh-cn_image_0000002798591086.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2EC7A956CD8B850F2E2D7E24C589A99DC00753B94841EAED90601A2A1ED78E9)或调试按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yHdNFHS3SrenJ4DG2zS-lg/zh-cn_image_0000002798751000.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA62399232E960226357D132EA27528E6BE8DB75102465AF9B9CF48C88EF7CF)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/oY3VBr6KStSnDpLQYPeerw/zh-cn_image_0000002827030973.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=768207331B2DEC21FBB435C49006C9F2D2CEA2921BE8F91FA980368BE3172586)
-2. 等待项目编译安装完成后，拉起多设备预览器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/xOm6-y9nTdKpnN1MibW5Gg/zh-cn_image_0000002827030983.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFB250BB704F7C20943E41F3A2E85EA6F4BB346FB0AC004A7500841C384D1D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/NA1_8kecQgG3n9vUjvgB3A/zh-cn_image_0000002827030973.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0AECF4DA8C630F8E27FFB747C4AB36D51E8D9252E570B6E666D0647B7AC47AF)
+2. 等待项目编译安装完成后，拉起多设备预览器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/dRpkM_ePQVu8oNv8HBTrIg/zh-cn_image_0000002827030983.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A13F21E004755B90478AB6D9B60E6E81DB6C5C7F43F12FB3AE4F880CFF05079)
 
-3. 点击设备栏中的设备图标可以切换设备，滚动鼠标滚轮或使用左右箭头可以在设备过多时进行翻页。点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/idN00nXzRemlpfdd0JUlmg/zh-cn_image_0000002827030977.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EE3FFD385F39DD3E05036A9A09B1EAF457F1D97A9D0C50EDEA02B6FD46D53C)按钮可以查看所有设备详情。
+3. 点击设备栏中的设备图标可以切换设备，滚动鼠标滚轮或使用左右箭头可以在设备过多时进行翻页。点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8ESp2r6hQ0-VoZFJV10DFA/zh-cn_image_0000002827030977.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED79853816CE9497B4773B1B58BA910C4891A1FBED7EA27B9BE95FE7F027E55F)按钮可以查看所有设备详情。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rvat--GHQcSl7a994CUz9Q/zh-cn_image_0000002798591092.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF40750D9DF12BCCABD37E949004E4C070B4075FAC978826346AF4DCB5B78060)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/n7u9r5B6TE6T2P8218Ce2A/zh-cn_image_0000002798591092.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C3DA4D74FAB1F5E8B20B826F1C387AE55F1268575973AF9D41B11AB4B43D30)
 4. 多设备预览器窗口下方为设备操作按键，具体如下。
 
    |按键|功能描述|
    |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------|
-   |返回![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/UP_g7YJFR3uBvwSb7n9uSg/zh-cn_image_0000002827030975.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB04F46AA96BDF1B0DF97C9B30401A144EF08A6BE5A37202EB05A8D4E2F6B52)|将应用返回至上一页面，直至返回到首页。|
-   |截屏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lSrNOiyOS5qd8G1YhCA9FA/zh-cn_image_0000002798591082.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA702EBC441A5AA6871F370E3B48A896E6642F466643BFF7419D2E04985663D2)|对拉起的应用进行截图，截屏尺寸与当前选择的设备分辨率一致。|
-   |折叠展开![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/iEeD1KhGSueSLyXwarf0MQ/zh-cn_image_0000002827190929.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=91460E9E80715BC4E144CD0FB429EA1A7E36C0930940464527308C37F623FFEE)|仅支持折叠设备，切换设备形态至折叠/展开态。|
-   |预览模式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/8C6s7BYCSl-Pwp1hhzynyQ/zh-cn_image_0000002798751012.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE05B48A9AF9D98629E5DF437B655EFE4B7D3D6CD6B06B7115D6023E82304B1F)|切换至预览态，用于实时[查看应用组件树](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-previewer-arkui-inspector)。|
+   |返回![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vNKMV_NnSFGN8cFGppXisQ/zh-cn_image_0000002827030975.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F47AFB53E9D023EEA33BA6AB9CFD32103AA44C7AC8AC1A0357728B96432FC4)|将应用返回至上一页面，直至返回到首页。|
+   |截屏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/zPAYk5cvT5KnrDZFb7DM5w/zh-cn_image_0000002798591082.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=81224E081276D3813F82F6C98B4571DFB825B41BBEABD86BF13079EEA5665A00)|对拉起的应用进行截图，截屏尺寸与当前选择的设备分辨率一致。|
+   |折叠展开![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/-SCI4rFBRpWG2VZe5gNxMw/zh-cn_image_0000002827190929.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DAF79DD245462275F32CE967917F096E56A8C44E8407BA105AA0E8256D3D5E)|仅支持折叠设备，切换设备形态至折叠/展开态。|
+   |预览模式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/eeRJxhRHQF2CGam56v_Rbw/zh-cn_image_0000002798751012.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D67985CDD0FC00953A5625ECE26B29A3763B20E8DC63E553AFE72DF4780FF05)|切换至预览态，用于实时[查看应用组件树](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-previewer-arkui-inspector)。|
 
 5. 支持使用鼠标操控屏幕、使用键盘输入等，具体参考下文介绍。
 
@@ -44,10 +44,10 @@
 
 |按键|功能描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------|
-|更多![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eEy6LvElTU6Dg8f4m7u3Mg/zh-cn_image_0000002827190939.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C4016755BED02315684D1CFEB16775B3869C8C894897F5834E006BD433A680 "单击放大")|展开更多选项，如报告、设置。|
-|报告![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/sEzmXDszTIqydc0cosTn2g/zh-cn_image_0000002798751004.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C1B3DF20157B694C230B0C97E36EF9D7F2793F50AACBCF5BA5E9DA6E62D3BF "单击放大")|打开Bug报告界面，保存或上传Bug日志信息。|
-|设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/bZDX_KRERHWqTkuQcmVz3Q/zh-cn_image_0000002798591094.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3EAD72D953031DC457AE120E39E81583C7D51865DFBAE4D78A54A990E45DC2 "单击放大")|设置语言和截屏保存路径。|
-|置顶![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/uOhe9fDHSNm3ccVpZeTcDg/zh-cn_image_0000002798591084.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0E78A769A004FCB6307A5223697C23E4D046EA4BBB801EED10EF1A6302394E "单击放大")|打开或关闭置顶功能，打开时使多设备预览器窗口始终保持在最上层，不会被其他窗口遮挡。|
+|更多![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/l2Qo4uUeREGpU3FmKYr26g/zh-cn_image_0000002827190939.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9155B3BAEF3848D5859081E7DE79BECE8A103DFD09A3B191DF1DF9E4224A502 "单击放大")|展开更多选项，如报告、设置。|
+|报告![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9nRbHSzHRVatnq7fEon5Kg/zh-cn_image_0000002798751004.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D25340DB7F18CAE32134F7B46C9BDDB3FA7314E9E47ED47828221FE5D891DA "单击放大")|打开Bug报告界面，保存或上传Bug日志信息。|
+|设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Ci4prajsSU6u007Eb1wpfg/zh-cn_image_0000002798591094.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=B501065594C87930E7040C9F7E195E615B92FAB3A1DB39C6675B40077E2D7EA6 "单击放大")|设置语言和截屏保存路径。|
+|置顶![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/Q2_fRiq3Sz68SGpq35lXBw/zh-cn_image_0000002798591084.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3C0377E601113A93CD01D45F2903C848A1568650526DE64B0C34B73836A510 "单击放大")|打开或关闭置顶功能，打开时使多设备预览器窗口始终保持在最上层，不会被其他窗口遮挡。|
 
 当多设备预览器运行出现错误时，可以向我们提交错误信息。打开工具栏的**Bug报告**界面：
 
@@ -55,15 +55,15 @@
 * 右侧可以输入再现步骤和上下文信息，勾选是否包含日志或截图。
 * 点击**保存** 可以将Bug的相关信息保存至本地。点击**发送**可以在线提单，提交时，请在附件里上传保存的Bug信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nW6_ClHTToiSQVbSlDkJkw/zh-cn_image_0000002827190927.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84DDAE13A8A0C5F8532276863D372E2D1541C0024415F5C7DC40E48A15DBB1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/IpHeOJ2IRS2lHH27rLgHtw/zh-cn_image_0000002827190927.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F3145FF54305EC602CACC4E7EDB6AFD43A81850C3DD9F83DD08C306748A568)
 
 ## 移动和缩放多设备预览器
 
 * 移动多设备预览器 开发者可以使用鼠标拖动多设备预览器到屏幕的指定位置。
 
-* 缩放多设备预览器 如需改变多设备预览器大小，将鼠标悬停到预览器四角的任意一处，当鼠标变成![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Mf2lO-vdQ3yojRBgkXIO7g/zh-cn_image_0000002827030979.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7AF2D0A256E363DE962F49EA14A011C43FECC70EFF98356E1F39595EB1D9BBD)，按住鼠标左键并移动即可缩放多设备预览器。
+* 缩放多设备预览器 如需改变多设备预览器大小，将鼠标悬停到预览器四角的任意一处，当鼠标变成![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/WCkXcR_NTCyzELpY6Coeyg/zh-cn_image_0000002827030979.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA76C2E8D1BE21A8145C9408E45D00CFAF1E5ED84F866B76386CB30E549FB4F3)，按住鼠标左键并移动即可缩放多设备预览器。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/JEUfMDseTUeSCYzmZvP7DA/zh-cn_image_0000002798751014.gif?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0C066CAC9F3AD4E3350ADF50F15EB3B73E3AE1E51285D31C1F9967E57F3103 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AzjzWtkBQuS6OmCZ1Vcmrw/zh-cn_image_0000002798751014.gif?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=494AB3473FC68760AD7652FFE493820967A1A52542612B2BECCA136588C95EC9 "单击放大")
 
 ## 自定义设备
 
@@ -71,7 +71,7 @@
 
 1. 点击设备选择框，选择**添加自定义预览器** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/gavyGvmVTGKitXCXCKAn0A/zh-cn_image_0000002827190943.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D1A09B6EE99E87E1D3F9FBFC1B4D309BAEF981A91B183B86ECEB6510E8BF4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2ok-RJYWRGWQCO5hCSkiNg/zh-cn_image_0000002827190943.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C04CCCC9BC9EF43AA00661281F42AE5B7AF31813EEE2CA35716D79DCE882E6F6)
 2. 设置设备名称，选择设备类型。如果是Phone类型，还支持选择设备子类型。
 
    |**设备子类型**|**说明**|
@@ -81,9 +81,9 @@
    |WideFold|阔折叠|
    |TripleFold|三折叠|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gGMd0MB9S76iSyPi1dq3Fg/zh-cn_image_0000002827030987.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF8E2BB92CAA924342B3C8ABEB3847BA31830C2914F00753C77F509EF269ECCF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/AcFlRSXNSWm1xOvO9zziBw/zh-cn_image_0000002827030987.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEA66C312DF4616B53F06E9607F39470F524571D0216C4778D406E8B9353D2D "单击放大")
 3. 设置屏幕尺寸。如果选择预置的机型配置，会自动填充各块屏幕的分辨率和DPI。也可选择**Custom** 手动输入各块屏幕的分辨率和DPI，点击**确认** 完成创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/zCWoICDASYithHvJsqSoDQ/zh-cn_image_0000002827190931.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B481D3EC3F6535EAD5FA510BE197E931EB31B7C36276FBCAD36664B715859F7)
-4. 新创建的预览器会显示在设备列表中。如需删除，可点击删除按钮，即可删除该自定义设备。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ZFaSFDcTQVSWN5Hyg8lnPg/zh-cn_image_0000002798751002.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=4132F174A7CBB9EEAA8D751FAAB2B5CC61DF028EA9AB87E1C536A97CD38A3D94 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/YYCCsDQuTfKNTzSaE54MVQ/zh-cn_image_0000002827190931.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD21C38B04BA5477466F2C35A770373B3D7B29F38816A247E7D535BE828B343)
+4. 新创建的预览器会显示在设备列表中。如需删除，可点击删除按钮，即可删除该自定义设备。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/aKJd4SuwTqSsz6HjG0Tq-A/zh-cn_image_0000002798751002.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5263A5A59D78F1C60CFFDB22FA4374B75202082976AF9CF0514E27F371D82E "单击放大")
 

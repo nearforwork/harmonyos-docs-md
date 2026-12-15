@@ -98,5 +98,5 @@ struct FocusAxisEventExample {
 
 游戏手柄操纵杆移动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/J08BM674SxaaOkhpK5y_1w/zh-cn_image_0000002801148798.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A33AAA81F9E31C28DC1D5BAF4AE17E4C9DDBA9497E7A495918996715A05E9E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/I4Y2CNCZRdC7mD4uhlSrkQ/zh-cn_image_0000002806147004.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6036CC5B92ABD1EF28F8CDCF32BC6ED04289A80C4B84D941C5C00CAB6E77ECD)
 

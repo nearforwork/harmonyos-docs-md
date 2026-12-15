@@ -65,7 +65,7 @@
 
 **图1** want参数的action匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/HPNx4jVSQJS4gAuzu2lIiQ/zh-cn_image_0000002801146202.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3018F13F604638ED564B4DC3449DEB1422B49C2CAEB752287E285A283AEBC6BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qH73lBRuT3W-iMwtSDsK9w/zh-cn_image_0000002834464171.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A74795BE2C9BFA1C718DEBB0286681172123AD551A011CE77BBCDCE66CD366)
 
 ### want参数的entities匹配规则
 
@@ -83,7 +83,7 @@
 
 **图2** want参数的entities匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/rUEO6_1VTNOGQTzAhUTjqg/zh-cn_image_0000002829706061.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71EB4C324774E1F1862D822EC2086F0CF337B6FFA22855FAAFB3A29EA21CA12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/jZA2utD1TImpXLHQ2higVA/zh-cn_image_0000002806144418.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A0AAFE1EF08CDCCE0E2839785B6B4F06BF90A3502E4C562D9B50A1CDDFC0B7)
 
 ### want参数的uri和type匹配规则
 
@@ -114,7 +114,7 @@
 
 **图3** want参数中uri和type皆不为空时的匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/spK6XnYuSn27P_c7q7-vVQ/zh-cn_image_0000002829746005.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7873FBD74167B8A541D2159C3937BA54F9222F1A444E94053BC07589930BB36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/nZxyEssARTGTIAdkWnmb_g/zh-cn_image_0000002834384177.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22797D9CE29A7581395128C2AB7A3351469AFDA77215669C0EBF35C7F33C1BC)
 
 为了简化描述：
 
@@ -123,7 +123,7 @@
 
 **图4** want参数中uri和type的具体匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4TTebSMWQUic_ziiWKfS8A/zh-cn_image_0000002801306150.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E888D88853C892B67371D160F43BD78284E7FB26A25C478E6875A881D493C4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/usQOrSD8SEiy7FG8kXoaoQ/zh-cn_image_0000002805984486.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACFDF7A0B1C1492215CD0693BD31E6C82D7974F58C845E264602D56A4624D13)
 
 ### uri匹配规则
 
@@ -161,7 +161,7 @@
 
 **图5** want参数中uri的匹配规则示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/MtLA9lqPTxaQoGsOURWxEA/zh-cn_image_0000002801146204.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BBEB107E5FFC0AD141018AA26A5410AABCE4CBAAC59291A166CD94362049621)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/7AVeGTOnSd-K9AV3oSrCPA/zh-cn_image_0000002834464173.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E59E92E293085EFC38CC7CE037218538B770177657C1C403D76AED2A9697F1)
 
 ### type匹配规则
 
@@ -192,7 +192,7 @@
 
 **图6** want参数中linkFeature具体匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CL90njhySrSbJt-Wmei94A/zh-cn_image_0000002829706063.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E451590C9BEE91EBA0B16F6F915343F583467D1E20105ECB6761108FD5E3F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/WsE-o0rxSRGOilj_zGJ6Og/zh-cn_image_0000002806144420.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=774A8F67255C9A2DCA3ABC414F8034BEFE08E8B75143C255365EFA79A3F11356)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Emq9-dZVQ8Gj1u3Km_zz3g/zh-cn_image_0000002829746007.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF5900FAACFE154B2ECD1EC8C22275B46DFDB309533EB022C4A2948FB67D8ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/6vjP6zH_RpyxBu0M9oHAwg/zh-cn_image_0000002834384179.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CD1F646274409706231EBC3134C5A7A9128D90F948DCB4CBA527331DF5669C)
 

@@ -178,7 +178,7 @@ struct Next {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7ZJ7CKv6RNuYzCP9V-Qteg/zh-cn_image_0000002801146872.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=817F231C75FF55707A485EDA909DC4BD53E84554E350CC9009FDBD81984684C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/kBWIPKh3RW-Pwl7VX_wjAQ/zh-cn_image_0000002834464835.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E7CE7C8D3C5D4D7EFA99C9A1D76519826FDF27A78DE4FD6AD595658665684F)
 
 下述示例为基于Navigation导航模式下的页面级弹出框。使用本示例前需要参考[Navigation使用NavDestination作为导航页](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#示例16navigation使用navdestination作为导航页)文档完成Index首页和router_map.json的创建与配置。并使用下述示例代码中的PageLevelDialogInNavigation和PageLevelDialogInNavigationTestTwo组件替换Navigation参考文档中的PageHome和PageOne组件。
 
@@ -280,5 +280,5 @@ export struct PageLevelDialogInNavigationTestTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VTrjsjfzSrmn30dErZZhhA/zh-cn_image_0000002829706727.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D4BCE2F959ADE611CA21BB0A66D4F827D91A525950E630FF7F531A44D8D69E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uNqdKRBLSXWBlo1agNU4PA/zh-cn_image_0000002806145086.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88DB1869FAFDBA68F62D699C046519F27577118E0895E15B15E9639A5A26CC5)
 

@@ -13,11 +13,11 @@ ArkUI提供了WaterFlow容器组件，用于构建瀑布流布局。WaterFlow组
 
 在瀑布流的纵向布局中，第一行的子节点按从左到右顺序排列，从第二行开始，每个子节点将放置在当前总高度最小的列。如果多个列的总高度相同，则按照从左到右的顺序填充。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5VnsuZvISS2PdUG8fctwJQ/zh-cn_image_0000002829706529.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DE0F05F1A1C63721154FA15C482AB8E5A586B7ECFC4E1C278DFF659A14DFEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/UtEs5WpFRaiOGG-7bX9GOw/zh-cn_image_0000002806144888.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51274548F6F2CBB768FB3757547D1136E252BD400B4BC02BFA292D09AB95232)
 
 在瀑布流的横向布局中，每个子节点都会放置在当前总宽度最小的行。若多行总宽度相同，则按照从上到下的顺序进行填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/qojNASzRSRidhnrIaYvIvg/zh-cn_image_0000002829746501.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=742E2A6DF0F46033701C7CDD98EC654D3B6F8DA1842E2733D8E62CEA2F004DB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/7m5j92EjR9S0WDjSDNp7kA/zh-cn_image_0000002834384673.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=32609B5BB6768E866FD5AA35D23F42BFD5A259FC093B8EB73D4348376C34C4D1)
 
 ## 无限滚动
 
@@ -79,7 +79,7 @@ build() {
 
 由于在瀑布流布局中，各子节点的高度不一致，下面的节点位置依赖于上面的节点，所以重新加载所有数据会触发整个瀑布流重新计算布局，可能会导致卡顿。在数据末尾增加数据后，应使用[onDataAdd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach#ondataadd8)通知，以使瀑布流能够识别新增数据并继续加载，同时避免对已有数据进行重复处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0NwLBgT-T0mmS53mGLK3zQ/zh-cn_image_0000002801306644.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9791A9130C4C95E4A4B9BE247622BE2E215928FC7A49FB22E9F2D09A7D6DF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zrkM3iGXQZmflgHVjDOyXQ/zh-cn_image_0000002805984980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=02EE1CA6E4007DC65903C9F170E81C4E3AA5212A56CEDF8996B5B06E194A0FB3)
 
 ### 提前新增数据
 
@@ -124,7 +124,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/6mZjE0RtSxKaWryjodwIMQ/zh-cn_image_0000002801146702.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=378BDA04CF1725A018EFECFDED6450FBBF47C1D7831E69D0976C01FAE560AEB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/AJx2xigwQsCFxL0kPCiM6A/zh-cn_image_0000002834464667.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C15197CD87F7F726BC77386BCC9B3A9F0075A9E02CCA6DAC9E6B6899AC697E)
 
 ## 动态切换列数
 
@@ -210,13 +210,13 @@ export struct WaterFlowDynamicSwitchover {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/kw0THHJKQjS96TO6D503Kw/zh-cn_image_0000002829706559.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAACEB4FCB6A41F1F68E85F6FCDADA63B87D9DE592A8506656A6C2248AD797C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/U_tWFiJ7Qkm0m7nn_0uHVA/zh-cn_image_0000002806144918.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=26BA39312513D9CF0996076388446F7699636A70AF26846D3FBC88ADCF80901C)
 
 ## 分组混合布局
 
 许多应用界面在瀑布流上方包含其他内容，这类场景可通过在Scroll或List内部嵌套WaterFlow来实现。类似下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/hQvHYbbNQW-IeSZEtE9CEA/zh-cn_image_0000002829746503.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44C5F80F7DB78D106D6B5E69F0CE5EEA26F304287AE025C47FE299BC392C710)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rrAkMH_HRDCI3MUUIRptBA/zh-cn_image_0000002834384675.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=F026298A37C2AF8397B70E2DF2AC3F49C7379CBFA8474C96702611778A8BFDDC)
 
 如果能够将不同部分的子节点整合到一个数据源中，那么通过设置[WaterFlowSections](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow#waterflowsections12)，可以在一个 WaterFlow 容器内实现混合布局。与嵌套滚动相比，这种方法可以简化滚动事件处理等应用逻辑。
 

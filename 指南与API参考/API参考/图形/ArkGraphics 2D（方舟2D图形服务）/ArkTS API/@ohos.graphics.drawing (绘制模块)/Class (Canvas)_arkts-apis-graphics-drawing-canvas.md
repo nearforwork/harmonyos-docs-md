@@ -10,10 +10,8 @@
 > * 本模块使用屏幕物理像素单位px。
 >
 > * 本模块为单线程模型策略，需要调用方自行管理线程安全和上下文状态的切换。
-
-> 说明
 >
-> 画布自带一个默认画刷，该画刷为黑色，具备抗锯齿，不具备其他任何样式效果。当画布中没有主动设置画刷和画笔时，该默认画刷生效。
+> * 画布自带一个默认画刷，该画刷为黑色，具备抗锯齿，不具备其他任何样式效果。当画布中没有主动设置画刷和画笔时，该默认画刷生效。
 
 ## 导入模块
 
@@ -769,10 +767,10 @@ drawColor(alpha: number, red: number, green: number, blue: number, blendMode?: B
 
 |参数名|类型|必填|说明|
 |:--------|:---------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------------------|
-|alpha|number|是|ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。|
-|red|number|是|ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。|
-|green|number|是|ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。|
-|blue|number|是|ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入范围内的浮点数会向下取整。|
+|alpha|number|是|ARGB格式颜色的透明度通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。|
+|red|number|是|ARGB格式颜色的红色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。|
+|green|number|是|ARGB格式颜色的绿色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。|
+|blue|number|是|ARGB格式颜色的蓝色通道值，取值范围为[0, 255]的整数，传入浮点数会向下取整。|
 |blendMode|[BlendMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-e#blendmode)|否|颜色混合模式，用于指定绘制颜色与画布已有内容的混合方式。当需要自定义颜色叠加效果时传入此参数，不传入时默认模式为SRC_OVER。|
 
 **错误码：**
@@ -1392,7 +1390,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
 |x|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的横坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的纵坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/D8bcl5QvTmegnVewiE8l1Q/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=055ECFD1FCC191E10C2FF6203F5651FEBC22576DBE77D2F8CDB9272DAE2B1349)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0LvRHUR5RB-du4KpoYNYIA/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAFE2C18F5B62C093D24D142BAEC4E696D5793A96D046A04E8CA8AA8648845D7)
 
 **错误码：**
 
@@ -1503,7 +1501,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 |x|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的x轴坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的y轴坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ew2YVqftRFK3qdW9SXzKlA/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04EEA9A22802B00F2A21AFC01C19BDB6C25CE435EC91FCA394B6507775CE728)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uxUDLFmKTIaeOdF992Ey-w/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E6A6115E1B2E6F8A35B4869288A0832D4977D5FC0151134BE7F6A107929688)
 
 **错误码：**
 

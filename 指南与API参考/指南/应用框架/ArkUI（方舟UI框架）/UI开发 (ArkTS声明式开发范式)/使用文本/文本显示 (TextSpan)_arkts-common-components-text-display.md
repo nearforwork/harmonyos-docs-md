@@ -16,7 +16,7 @@ Text可通过以下两种方式来创建：
   Text('我是一段文本')
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pesz0LhNR2aA1zyQMgPegw/zh-cn_image_0000002829746523.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60DD470AC924AB72BB79773CB9B0011DF4836FD07D068B42AF780BE89D7CC58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/gQNz-qttQzyBw2zIAdQ-9Q/zh-cn_image_0000002834384695.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9842A10712E78B9A83F16E80BC3E44B3ECDFAC959BB90CFBDB4DBBFFD5375E68)
 
 * 引用Resource资源。
 
@@ -43,7 +43,7 @@ Text可通过以下两种方式来创建：
     .width(300)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/4raueqIsRgqkd9Teky1SHg/zh-cn_image_0000002801306666.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5909D4F303EBBF55C73629251303C9082CE33F604E68188C8995714C9AD81E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/CjxGkjYCTxS1MBfzTQWb5A/zh-cn_image_0000002805985002.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EF4C8A5289004BD40DAA1064FDEAA53B797938A0C766D92F3156AE71903C7F)
 
 ## 添加子组件
 
@@ -63,7 +63,7 @@ Text可通过以下两种方式来创建：
   .borderWidth(1)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wnRNjccJThetCX1n0HXpow/zh-cn_image_0000002801146724.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21D7202A0A4DF5FAF1F267C7A5491C7F77581AF772177F7FD104A69A76598A1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/0R9Rzm0QQN-kTEYhAeyyvw/zh-cn_image_0000002834464689.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=644EAB528164271C60E842E6A1452FBB49D7340781E7DA107D6C6F1BD1AA4710)
 * 设置文本装饰线及颜色。
 
   通过[decoration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-span#decoration)设置文本装饰线及颜色。
@@ -91,7 +91,7 @@ Text可通过以下两种方式来创建：
   .padding(10)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/FLTL6CHqRcqBqWRrlV8Hfw/zh-cn_image_0000002829706581.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F5D3C2A4DB7F208B1241A7BAC1621B327F1B5252BCB89672AF5EFE0C54DA93)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/tJp2Bm5GQlqrskQpJM-vAA/zh-cn_image_0000002806144940.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7607776F2EF2C42991A0503B706D79CBCD491754DFD14F9A8334D411D86F751)
 * 通过[textCase](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-span#textcase)设置文字一直保持大写或者小写状态。
 
   ```TypeScript
@@ -103,7 +103,7 @@ Text可通过以下两种方式来创建：
   .padding(10)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/-9Z3cuXbSpGjUfPXLtKHgg/zh-cn_image_0000002829746525.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=35019142716633A52CC0AB533B187998D97462984BFFD0472116AB2C5D6B7081)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/h1BF1t0bSSeWlvlDbFFm5g/zh-cn_image_0000002834384697.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1A0D9B5540A981F22BD58E9685F123D9570088974EF46701911FBCDB6CF076D)
 * 添加事件。
 
   由于Span组件无尺寸信息，仅支持添加点击事件[onClick](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick)、悬浮事件[onHover](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-hover#onhover)。
@@ -149,7 +149,7 @@ Text可通过以下两种方式来创建：
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/_2P7Dw_tQeuctBxTpO82sg/zh-cn_image_0000002801306668.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B735E9E9083996DC38F1E3898CBE4C773C02614F4778816856E079AB43EC13)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/d5uj73egTXuYResXj2sUvA/zh-cn_image_0000002805985004.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B020386B93A7D823449E14CD808EC065E550ACAAE564B54C5A27BD4E5C393550)
 
 ## 创建自定义文本样式
 
@@ -215,7 +215,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .padding(10)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/jcFdIeqDT5mGFdfWU2AoHA/zh-cn_image_0000002801146726.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBF848E33BA746526BA18A50511EF7EA94AD8AB8E74D6989681EA319B73732C5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JQVoa-DZTkOzP2A4_KTa6g/zh-cn_image_0000002834464691.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0968EC58DB0961C6D95C99E9A977063D248FA1C3A39BB60A1DE7D495F68A3A8)
 * 通过[textOverflow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#textoverflow)属性控制文本超长处理，textOverflow需配合[maxLines](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#maxlines)一起使用（默认情况下文本自动折行）。从API version 18开始，文本超长时设置跑马灯的方式展示时，支持设置跑马灯的配置项，比如开关、步长、循环次数、方向等。
 
   ```TypeScript
@@ -268,7 +268,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/iX3XlBaBTQmvGG-EO8E0Zw/zh-cn_image_0000002829706583.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B42084389E6BF6CFC2C96733E1F63DAB3A11EAA67B64B428164C6E5FA3D50E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/lOGnmBHeTU2Y2-LpdRa9hA/zh-cn_image_0000002806144942.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=669C13D6533B054B04A5A46EAA17E3C5D664CA4D15618EF8A8AAD4ED3539F051)
 * 通过[lineHeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#lineheight)属性设置文本行高。
 
   ```TypeScript
@@ -282,7 +282,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .lineHeight(20)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/KeZqKLRxRv69goWgpZEGTg/zh-cn_image_0000002829746527.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A1947102FA8A960D5DC426C04D0A48E69015FA88D1A355AAFD4AA3E57D33318)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/F-okMoHXQBGkLBLSkiwAQw/zh-cn_image_0000002834384699.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3BAC56CD6462DC6E2CFFCB66E74F55641CFFE76D336DD11718065CA9BB4B65)
 * 通过[decoration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#decoration)属性设置文本装饰线样式、颜色及其粗细。
 
   ```TypeScript
@@ -335,7 +335,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .borderWidth(1).padding(15).margin(5)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/NPYSUpS6Qzmuj1x2CSqg5g/zh-cn_image_0000002801306670.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A1A356C9397D0A09BA359DEFFC1685442C8A5766F5640B2C4F8843B947C60C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ulztL-8dQ0yTXlzDeTuEEA/zh-cn_image_0000002805985006.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=830D36177733DD9CD5579ED7E80283AB934C819290783A132E9B52DA85C7DAA5)
 * 通过[baselineOffset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#baselineoffset)属性设置文本基线的偏移量。
 
   ```TypeScript
@@ -362,7 +362,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .margin(5)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qr1ahx2FSwiOLJiBwFE-rw/zh-cn_image_0000002801146728.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6FC04E6C5ABFDF606BCB505F85617F8845B7246ED710374ADF67C9687D7A71)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/NqMxYmILSRClXY40etdGFA/zh-cn_image_0000002834464693.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D42B1A092984BCE567D89BF53369B2669A1E78623C88E2334C3AD403BB0E1CB2)
 * 通过[letterSpacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#letterspacing)属性设置文本字符间距。
 
   ```TypeScript
@@ -389,7 +389,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .margin(5)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/DpOfol7UT3GtNqhGXBTgPw/zh-cn_image_0000002829706585.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=6392FCB1A1C66E8BD04AAE4AB4DC9BD5B00A5A75927C3ED3DBED489203E1FFAC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TQO-mjJLQS6lW-XGLxrJTw/zh-cn_image_0000002806144944.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB6F6F560D0824A8926703CA4813318D05D223F242E01717C91A09EC79E941C)
 * 通过[minFontSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#minfontsize)与[maxFontSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#maxfontsize)自适应字体大小。
 
   minFontSize用于设置文本的最小显示字号，maxFontSize用于设置文本的最大显示字号。这两个属性必须同时设置才能生效，并且需要与[maxLines](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#maxlines)属性或布局大小限制配合使用，单独设置任一属性将不会产生效果。
@@ -441,7 +441,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .margin(5)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/TjcoarsuRP2WllM6Tr7v4w/zh-cn_image_0000002829746529.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3EE87E40A9B2295BB913B40ABFD6C1F81E6CAD98B7DEE99CCC3E1CADEF7366B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bF3ZyO57SRqzKMEPEUDolA/zh-cn_image_0000002834384701.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=918BADB09BECAB087CFFEBE88FA85796E666F4178C6050559926BFF7FDC0FE9A)
 * 通过[textCase](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#textcase)属性设置文本大小写。
 
   ```TypeScript
@@ -466,7 +466,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .margin(5)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/2nlk9JPRSWCMwfGxjZ_Yvw/zh-cn_image_0000002801306672.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E668416706FF8E9936B1B4B5403109C32143280429CB02E43A18944895193845)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/N6UhRJRFQHWUKZRmMVkEqg/zh-cn_image_0000002805985008.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B58CEA3D82A8009905103F93D240459685B6D3FE4DEA0C3381C14150626CA4)
 * 通过[copyOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#copyoption9)属性设置文本是否可复制粘贴。
 
   ```TypeScript
@@ -476,7 +476,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .copyOption(CopyOptions.InApp)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pw1-zdARSuGmdS-2rJ9R-g/zh-cn_image_0000002801146730.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=86271AB22ED0C83CD7890C28601EB96F3CEF1196C063DF56246882F64D2E7207)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tLRD1ryeSjmvR62Lrcrapw/zh-cn_image_0000002834464695.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=944BF4079162AF65F473C27877974E352AAEB96ACD6B6766F14E4E332DAC4710)
 * 通过[fontFamily](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#fontfamily)属性设置文本字体族。应用当前支持'HarmonyOS Sans'字体和[注册自定义字体](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-font)。
 
   ```TypeScript
@@ -485,7 +485,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
     .fontFamily('HarmonyOS Sans')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/5M7yDvIsTryJTBfGIX01Rw/zh-cn_image_0000002829706587.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CCEA2AEF070E56BEB4851C5AD61567F5B8A2A08B77D963576B8A2C109B17AAD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wPzqNFAEQ6O9a_XDgw4yaw/zh-cn_image_0000002806144946.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF24E219411C243E8DAB92E60C5763400AC668E4E75D0A04551F476C4AED234B)
 * 从API version 20开始，支持通过[contentTransition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#contenttransition20)属性设置数字翻牌效果。
 
   ```TypeScript
@@ -517,7 +517,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FFJO4rIvT8OY16LlRLBdUw/zh-cn_image_0000002829746531.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A276AEA769C12A11D64224C182757FDD9E31B7EAABF22E0B9B6650020F26A2E4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/-eXF2ZomSI60rO60Sl04kw/zh-cn_image_0000002834384703.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDABD0EEA5BA91D5484ADD6AA25B8A343BCA9AFFF595B6F0B513B669776EEF88)
 * 从API version 20开始，支持通过[optimizeTrailingSpace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#optimizetrailingspace20)设置是否在文本布局过程中优化每行末尾的空格，可解决行尾空格影响对齐显示效果问题。
 
   ```TypeScript
@@ -539,7 +539,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/VTuPw2ugRbyyeTtNmfkjmA/zh-cn_image_0000002801306674.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CB43E621F8EB7E4E597F89B7BAB039EDD64C6F44C5A15BA8F94B53454909D5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/5PJ5h3uWSuSnS3K2L7xAWg/zh-cn_image_0000002805985010.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4E923763082111C2B2E8CC25ED0B8A7843C0993ED05FC8440DE5A86D129EFB)
 * 从API version 20开始，支持通过[lineSpacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#linespacing20)设置文本的行间距。当不配置[LineSpacingOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#linespacingoptions20对象说明)时，首行上方和尾行下方默认会有行间距，当onlyBetweenLines设置为true时，行间距仅适用于行与行之间，首行上方无额外的行间距。
 
   ```TypeScript
@@ -570,7 +570,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/86UK0wyWR-2Qw6D2jzSDEQ/zh-cn_image_0000002801146734.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD182AC2AE091A4F13283A5AAF5AB21DD2D6BE356189379E2446C37CFF01BE6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ZTDk0ZkeQ-qPGMHKYAWO-A/zh-cn_image_0000002834464697.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F422B21E20995AD6F44F59A08B64E6E7DD4C930EC3F9D417CD4784800CAEDD)
 * 从API version 20开始，支持通过[enableAutoSpacing](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#enableautospacing20)设置是否开启中文与西文的自动间距。
 
   ```TypeScript
@@ -624,7 +624,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Il_QCj3UTE69UbDZgF0TfA/zh-cn_image_0000002829706589.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABD7311B3BB98E626E557DCAED78A9C563820AD42824D85D683E4A056D2FBC3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/p_hBGEYHT9yXlDt4AfXE9Q/zh-cn_image_0000002806144948.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55453EA84E785656351A2439C49B5B597C360669CD0376FA687746B2B0EEC25)
 * 从API version 20开始，支持通过[shaderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#shaderstyle20)设置渐变色。
 
   ```TypeScript
@@ -659,7 +659,7 @@ Text组件支持创建自定义文本样式，以下为修改文本样式的主�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BkG8aRBPQSu4GgNm56u_oQ/zh-cn_image_0000002829746533.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B144D25E7FB2A798C6C86222D85A6FDD0FEB21056917A7161D262EC90403EA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1Z2My05_Sq-YqTfPT8y3Fg/zh-cn_image_0000002834384705.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=223DB32415DF03BDA99C83500BE39E450B3796EEA205DA524490DE994D1DF276)
 
 ## 添加事件
 
@@ -701,7 +701,7 @@ struct GeneralEvents {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cV0d1MH-S5e0wQ6OVilH8A/zh-cn_image_0000002801306676.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D79A5171B253913597284F8F18A041FE676A46797F3A009CA1D10B94FBAA98E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/QIdB4KpPQiOJ16SpG2B2pA/zh-cn_image_0000002805985012.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D17AA02FEBFD9E522FF481C1ED058883596D4931869EF003B45580EC1C60AC9)
 
 ## 设置垂直居中
 
@@ -722,7 +722,7 @@ struct GeneralEvents {
   .textVerticalAlign(TextVerticalAlign.CENTER)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3fvNR1YrQJ6zGa5drTv-Zw/zh-cn_image_0000002801146736.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5CD96F381394E98278720313D118AD8FBDC4F3FB92392FA7778CC7289B86B21)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Kbj3_5LURbOwUUSSeqD1rg/zh-cn_image_0000002834464699.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81F8CD07A3591165EEA50EA293C813D36983315AAF2D711A2E0D8562103955C)
 
 ## 设置选中菜单
 
@@ -739,7 +739,7 @@ struct GeneralEvents {
     .copyOption(CopyOptions.InApp)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/gXjTrCMYSAmLcZ7v2FlFUQ/zh-cn_image_0000002829706591.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1F0E3AA1EB344397A0CD91EB9FEDCF02958EF3203BEDD0E608919E0E70E103)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LCn0099yRwuxp86iSKFkOA/zh-cn_image_0000002806144950.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D721A1682A7F88C0F727942D57D4353EF44B8735BA1804BE7C512A5C17742EE5)
 * Text组件通过设置[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#bindselectionmenu11)属性绑定自定义选择菜单。
 
   ```TypeScript
@@ -789,7 +789,7 @@ struct GeneralEvents {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/RwhRft7GTYSyUxq5VUFaTg/zh-cn_image_0000002829746535.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=667F82860AF7F35F1996BB07DCED9F4836147E6AA7185753C642CD2332496323)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/8H28P9-pQVqUp6oT4jiVwQ/zh-cn_image_0000002834384707.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA71543B50C2645D4B76864F5DAAEA8F50C1B40D53AF8E80CC30C124DAA2C7E1)
 * Text组件通过设置[editMenuOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#editmenuoptions12)属性扩展自定义选择菜单，可以设置扩展项的文本内容、图标以及回调方法。
 
   ```TypeScript
@@ -849,7 +849,7 @@ struct GeneralEvents {
   };
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/1X8QAzVFQOGEzaFOGX0lCw/zh-cn_image_0000002801306678.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED1B76340E0D48092CEDB90B80C227DF07FA20BC7023F0A7B359BB4014747125)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/fGMt6gjFSByVCbDZzhPWpw/zh-cn_image_0000002805985014.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC1E8CA31385C9C7B8B9DA2FC8BE76262EB5BBCBA07E4F6F03DF43ECB7E818F)
 
 ### 关闭选中菜单
 
@@ -899,7 +899,7 @@ struct GeneralEvents {
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/RyMGE2MBREKg7w__l8WkSQ/zh-cn_image_0000002801146738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6307655BB12FC653FA8A933F7D12F9473F689833074ACC9362DC3A11A9A9A37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Cu8HMQKYTzqpb-XE-EIAeg/zh-cn_image_0000002834464701.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C6CE7373E940E9E31E6C704090911FC41797D4652A626A18EA0C6F899B89BC)
 
 ### 屏蔽系统菜单回调和自定义扩展菜单
 
@@ -1037,7 +1037,7 @@ struct CustomAndBlockMenus {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4n_EUc-3RiSK-LPhUn_4hA/zh-cn_image_0000002829706593.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52A4EAE2A29BF16E21A9B24EA9FC921D04BB420C0963951D209DBFE4289B20B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/sKonvRzqQ0u1mSoGaxexYg/zh-cn_image_0000002806144952.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=47AE7E9C9AA2E9C8BECD2088D4D95724361EECD9DCDD09AFBB0F769C41E992AA)
 
 ### 屏蔽系统服务类菜单
 
@@ -1087,7 +1087,7 @@ struct CustomAndBlockMenus {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/dQrv9kPvSYKi3mEF6NiWKw/zh-cn_image_0000002829746537.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4DDFB1274F244D66D600E553D610BBDC0B149DBCDDA9551A4A2B595FF40B55)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OTypHX3UTgm_amffeE4C2A/zh-cn_image_0000002834384709.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=1994B1B9A950D3C1E2822B60FB5149387D6CF141CB9659291886DA7A215A8594)
 * 从API version 20开始，支持通过[disableMenuItems](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-textmenucontroller#disablemenuitems20)屏蔽文本选择菜单内指定的系统服务菜单项。更多详见[disableMenuItems](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-textmenucontroller#disablemenuitems20)的API文档接口说明。以下示例只是完整示例工程中的一个示例，为了不影响工程其他页面示例效果，仅在页面的出现和消失生命周期中进行系统服务菜单的禁用和恢复，实际场景可自行选择其他时机，比如[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)的[onCreate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)和[onDestroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#ondestroy)。
 
   ```TypeScript
@@ -1136,7 +1136,7 @@ struct CustomAndBlockMenus {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/QD-6vKqcTNyCv4Rre8p4AA/zh-cn_image_0000002801306680.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC50C0DC68343FD322F6B1828520CCCBF63353B6614D19BE4B1F8B534673D58)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/u07qyiBCT0ehSfIKkkwSfA/zh-cn_image_0000002805985016.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2FD727CF36F6FA72669E0E2D5443D1D50149ED1FF04425EFF031CFD3EAAE10)
 
 ### 默认菜单支持自定义刷新能力
 
@@ -1221,7 +1221,7 @@ struct PrepareMenu {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kmWt4A62Q_ySd1tHEWRWsw/zh-cn_image_0000002801146740.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC7F36E890A3303D82C82148AC774806BA39965A5F322CA140B2D279B38ECA74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2yS8Cm9rSR-iWmG8_myVbQ/zh-cn_image_0000002834464703.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8625185FBE94F79A4B7A5DE726641DDD0BF23D8497F982DB56D9DF7C196B68)
 
 ## 设置AI菜单
 
@@ -1254,7 +1254,7 @@ Text组件通过[enableDataDetector](https://developer.huawei.com/consumer/cn/do
 
 * 如果需要调整菜单的位置，可以通过[editMenuOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#editmenuoptions12)实现，具体可以参考示例[文本扩展自定义菜单](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#示例12文本扩展自定义菜单)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/mPul4RpaRlWbJhO76aeB9Q/zh-cn_image_0000002829706595.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D94F4B1025E98F829759002DB1632933A807F639B751F83DDEB81F5E06283C3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Dk71FVLiR9yXjOYklt_8-g/zh-cn_image_0000002806144954.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C50FBF3D8DAC1218C24F258F74986D6C33A7FF48FDCFF9AAD8A7CB6E409EBF)
 
 ## 跨节点选中
 
@@ -1331,7 +1331,7 @@ struct SelectionContainerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/wY5xhEqvRzyQ9mtVfx55Ag/zh-cn_image_0000002829746539.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3799C7A344E3B3313EA18431CCE0C89E24CFF4FAC412EBCEFB4A340EAAC4B591)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/J2w8uMrwQ7Cv-Le7V6fpUw/zh-cn_image_0000002834384711.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3803FAFE871DACAB96612BFA7A2C47640E9176D49722691E7511656CBF69BCED)
 
 ### 配置跨节点文本拼接方式
 
@@ -1418,7 +1418,7 @@ struct SelectionContainerJoinStyle {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/bIdLh5CDSeSo5XulRA1jxQ/zh-cn_image_0000002801306682.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B59FC4E3971641DCC416961885D389F84C6A4A2BE78A67ADE996C4CE731737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Cnc7ExJOR4iQ9ZG_Wi_-OA/zh-cn_image_0000002805985018.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7122E505F5D63B730383179E14313CC4EF6A4AB8BC3DE26C53DE9FBAC013952)
 
 ### 绑定自定义选择菜单
 
@@ -1516,7 +1516,7 @@ struct SelectionContainerCustomMenu {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/VjmioeQdRRGPA7CJRVrjFQ/zh-cn_image_0000002801146742.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7333005198B2344CB04ADD31027FDB4B50951D9C55F0F91CAE3A5E23656937C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/SlpjSNfsTImsTKdpj8zPcg/zh-cn_image_0000002834464705.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9767133624A93C78496FAA6440E40D9E7A24C976B35D95F49798A94D7F572F2B)
 
 ### 扩展系统菜单选项
 
@@ -1635,7 +1635,7 @@ struct SelectionContainerExtendMenu {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/t3LjVl8QT7apmOxdwxeosw/zh-cn_image_0000002829706597.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=501EAEF8266E780DE3BA0E69B21524275C40406805C33E40C460135ED05C6C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/pWjntgsNQt22Kz-hp2iDmg/zh-cn_image_0000002806144956.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B493CA1D02EF362C7C783E449D9E7D8F1151383056D8641833C2A65CCCD8BB5B)
 
 ### 通过控制器关闭菜单与清除选中
 
@@ -1704,7 +1704,7 @@ struct SelectionContainerControllerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Ib2x9DqGTRSa55eIJanHQg/zh-cn_image_0000002829746541.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7278893FAE8A742DCCF2389F49017F5C8874F65900500F80BC32FACB6654FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_P7LrUJNTTuLLxg4ZjCS2g/zh-cn_image_0000002834384713.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB9E91D568C6C673559D94319FE60F8FDEEBA5D8FFBDEC478E8CD463A691F668)
 
 ## 实现热搜榜
 
@@ -1814,7 +1814,7 @@ struct TextHotSearch {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/DhhlvNWXRXShQdSRY-wMsw/zh-cn_image_0000002801306684.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC55F86A430E3A27E15383B2C566FECB96AC1FD83D0EEA48646F7131275815E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/w0RtySDjQ-6JBGYGLqeYBA/zh-cn_image_0000002805985020.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=2452CEF8B22A37F9D9FBEC8DDB69FF6480200A98B02ACB8999815AAFE1C55439)
 
 ## 示例代码
 

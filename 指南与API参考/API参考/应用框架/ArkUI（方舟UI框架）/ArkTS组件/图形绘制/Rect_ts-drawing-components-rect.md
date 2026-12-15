@@ -226,7 +226,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kHARPKmIRUmrcGsAS6qXvA/zh-cn_image_0000002801149340.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09DF11C5B0E88990A6417DCB1B605C022A791B816A88C64CB86DEB265012886)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/KfXQCSl8TfSJ6pwHV_VmWg/zh-cn_image_0000002806147548.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C61B16C6FBFABA58A570BCCDD29E0654B30715417728CCF76C0336D9E0532D)
 
 ### 示例2（绘制渐变色矩形）
 
@@ -269,7 +269,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/mgijwJkhRrypVTOFNgYd8w/zh-cn_image_0000002829749159.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B54C2AACA721DB8828610E97523561C3D01D2CFCAF6FAB2F7644346E5981066)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/4PuKU8MZTiincgTAk2OW_g/zh-cn_image_0000002805987636.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=434186DDC6B15DA49815E0B4CFE12CC08F0D79C155580F9954C65234288AE561)
 
 ### 示例3（使用不同参数类型绘制矩形）
 
@@ -306,7 +306,7 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xF2LBrSHQGmAAtIm7wibsw/zh-cn_image_0000002829749183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B906232C415575F3B09BE025912FE7435EED8D8588F5A59226AFBF5D324DFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/NV1nEar_RJi7kzN99VyZPg/zh-cn_image_0000002805987660.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7126709A0C820B2A7BA014B6C03964F15E2860367C832F21E13ADFDEA1502D)
 
 ### 示例4（使用attributeModifier动态设置Rect组件的属性）
 
@@ -350,5 +350,5 @@ struct RectModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SH_D9gvYQWSv6m9cmYZxLA/zh-cn_image_0000002801309330.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CBBCF00D4A6EE4F11066E948EAF710E6776A77A652626314E614A595DE44D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HoBM4sHuRNeKKGdDQKgopg/zh-cn_image_0000002834467349.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7922F794997871D60CCDA2EE04450DD2A965A8C76BBE6B7A413143D1406D1F90)
 

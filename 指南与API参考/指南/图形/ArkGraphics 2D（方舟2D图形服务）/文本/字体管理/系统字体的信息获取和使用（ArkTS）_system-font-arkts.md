@@ -56,7 +56,7 @@
 
 以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Uvfq0E4iSF2PJpIyIRtUjA/zh-cn_image_0000002829747679.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7E2D557BBEC5580845941FCAF0B02086783CB4831B4C0CE0E8F91E17BE241F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MwOyInmeTdWAai6pRTnS3A/zh-cn_image_0000002805986154.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2B64CAAE777BF6FC0192344DC4BB683BE5E5360FF08CCAC7AD01BEC677310A)
 
 ## 使用或切换系统字体
 
@@ -125,5 +125,5 @@
 
 效果展示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Mc7pBBZfTv-Lc3kR5JOIxg/zh-cn_image_0000002801307828.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E75D6151FD720DDFC0BAEAC17E34799FA13AA9C3A58DBA3888C43861A55792)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/KdF4No1zQKuE5xGQvgyJlA/zh-cn_image_0000002834465837.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3BB37611F4EA39C09509C9B0B5FF90B0F9A9520E3A931CE1B77392A455F08E)
 

@@ -6,7 +6,7 @@
 
 本章节将向您介绍如何使用朗读组件，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/nFzlYulQTWyCc7whWPryoQ/zh-cn_image_0000002801308564.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB9160FCB1173571F92FC518ADFFDBB8DE544BBFE6725D809C42293458999FC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LjvivAQnRxyj6qYzIlavIQ/zh-cn_image_0000002834466577.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7C4C92339497DF8CD093134B5193E164340066A723CFC3A7EA4EC618A09CC0)
 
 ## 接口说明
 

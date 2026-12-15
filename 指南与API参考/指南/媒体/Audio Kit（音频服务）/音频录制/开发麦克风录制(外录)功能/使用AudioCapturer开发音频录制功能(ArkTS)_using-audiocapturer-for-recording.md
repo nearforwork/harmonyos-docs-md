@@ -14,7 +14,7 @@ AudioCapturer是音频采集器，用于录制PCM（Pulse Code Modulation）音�
 
 **图1** AudioCapturer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/QNGEmsy1RuWwt8sESYZJDw/zh-cn_image_0000002801307622.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE496A338E34927300B24C8C3094CDD126BBBAC1C79084A0AD3B1D26D313AD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Ilkfg7PXR7-Glyw0EtNofg/zh-cn_image_0000002834465633.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F55CDB89BC632BA66670F31102EFD49E3611821C27CD44779F3D12544E3DC2)
 
 ### 开发步骤及注意事项
 

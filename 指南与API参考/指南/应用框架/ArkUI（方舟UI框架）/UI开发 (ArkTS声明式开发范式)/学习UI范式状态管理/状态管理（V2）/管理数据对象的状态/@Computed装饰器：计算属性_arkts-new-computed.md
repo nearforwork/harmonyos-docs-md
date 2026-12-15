@@ -110,7 +110,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WD4iKPABRPe0sb8mwblzMw/zh-cn_image_0000002801306406.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E4B22F379418CDF81C37E0D832E6001C9578CB362783FF77DBC13E59650F84)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EJ1cUJWTT2qjPaX-iwnd0w/zh-cn_image_0000002805984742.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCE9303AB105C71635431A304D4D52F2235AE0CBBD45B8CEF5E5E05DA6B62AE)
 * 在@Computed装饰的getter方法中，不能改变参与计算的属性，以防止重复执行计算属性导致的appfreeze。
 
   在下面例子中，计算fullName1时触发了this.lastName的改变，this.lastName的改变，触发fullName2的计算，在fullName2的计算中，改变了this.firstName，再次触发fullName1的重新计算，从而导致循环计算，最终引起appfreeze。
@@ -254,7 +254,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UO74ihsETRa8dN0bfF1vvw/zh-cn_image_0000002801146464.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD98F73D533CDF78C353C1A1DE7703DBE0B25DD47C14CECD144A19DC38D3108)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/C4vPICOCSIGeCP6x_lTF9A/zh-cn_image_0000002834464429.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC6B447FB1FD85BBFFA8BF662ABA674FCCEAFEF40E1EFE896B03E1EAF0030B3)
 
 ## 使用场景
 
@@ -321,7 +321,7 @@ get varName(): T {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ViWB62F-Rs6hQIj5kpWt_g/zh-cn_image_0000002829706319.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F61CCE13A99DEABCD74D8929AAA34AA86BCEDCE0DD3463348F45404DEE683AF8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GghYTNSlRFOAyhNrzh-6ig/zh-cn_image_0000002806144678.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB041084358E6D9C8BF612919B24ABF672CCB98CF95F03AF448601ACA6C4E8C)
 
    计算属性本身会带来性能开销，在实际应用开发中需要注意：
    * 对于简单的计算逻辑，可以不使用计算属性。
@@ -377,7 +377,7 @@ get varName(): T {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/34dd-B4oQZyl4egYJBlBWw/zh-cn_image_0000002829746263.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEFB02CC0550AEEABFEA038D1DE0924D942E902FC7D0731A047CA38C766EAFC2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/5j4UZTCBSTe5IQ5Y3KFO7g/zh-cn_image_0000002834384437.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=5007E5CA7926569DB5DFA46DE20BB863DC0D130CA2317C12FAE8950B512769C6)
 
 ### @Computed装饰的属性可以被@Monitor监听变化
 
@@ -442,7 +442,7 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rScc3BMcR5GO-TRPWJAoHA/zh-cn_image_0000002801306408.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A26789D076E10FC3CEB3E0F64BC00D9E80BA17C8E4DDDF89CEBFF80C8682B56)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/pkFehmHhRgOUd-dD3dQtJw/zh-cn_image_0000002805984744.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0EC838DA1ADD370D4239001CFF2C379411BA61D2B700966DB593AB49533B8DC)
 
 ### @Computed装饰的属性可以初始化@Param
 
@@ -535,5 +535,5 @@ get varName(): T {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/28k9Mv-fTCm0RyY83rMyqA/zh-cn_image_0000002801146466.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACAF26D7A1A093F4D28031743A0D8FEC3E523910F4FC99FA9DBB7B50562E0F32)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/DIpQusF4R_6_jC42Zye__w/zh-cn_image_0000002834464431.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDBB7DF0AADD73254A1F993D0EAFDB709D06EEFCDEF650C621B0736640B6AE4)
 

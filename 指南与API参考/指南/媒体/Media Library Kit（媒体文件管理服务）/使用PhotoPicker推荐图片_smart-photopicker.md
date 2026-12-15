@@ -6,14 +6,14 @@
 
   以指定图片类型为二维码为例，PhotoPicker界面上将出现"二维码"的Tab页，展示图库中的二维码图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/VSyBTxn7QvO08C_FoxcmVA/zh-cn_image_0000002801147806.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=6765EF201B425EB8F2385A34BFCBD0C284CA29433D4F0D3D704A83B955DCAFA6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/pXMb1qeERTaO6ShLgwBFRw/zh-cn_image_0000002806146010.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C12A1D5425A58BAAFCB705BF1B3B2E72987C9604091C26130DC763589C9600)
 * 在图文编辑时选择图片，系统可以根据应用传入的文本信息，提取出时间、地点、事物或活动，并根据提取的信息，推荐对应的图片展示在PhotoPicker中。
 
   举例说明，如设置的推荐参数文本是"国庆节，带着女儿去了上海野生动物园，看到了凶猛的大象，漂亮的火烈鸟，还有她心心念念的大熊猫，小家伙可开心了。"
 
   而且手机中有相应的图片，图片分析完成时，会在"推荐"的Tab页中展示出时间是国庆节，地点是上海野生动物园的大熊猫、火烈鸟、大象的图片。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/tGKwnLEvQMy4dhJggM3U3Q/zh-cn_image_0000002829707663.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3191C796145E139D45F2F337492E5C2C70871751F08E0BA2740353EC0E9A702)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/vDhsidAGRKmTY5jklHfHpg/zh-cn_image_0000002834385771.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9351C5AA34C70F4A5ECFA234C6DA29A2E4C3F4AFA02354C4769DDFED199E2E)
 
 ## 约束与限制
 

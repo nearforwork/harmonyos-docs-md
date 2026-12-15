@@ -30,7 +30,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/iKCBy6ddSUmBNkT8Myo5MA/zh-cn_image_0000002801310374.jpg?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC89102B892D5F32AD84FC22147229371643040DB86D3F8D796FF30E36C54FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OUPdLamXRG-GMB3cH3QrAw/zh-cn_image_0000002834468333.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F6D879A4347DB65CBC314534743DAB63C13B79E7996AAE1C04E91407861AA6)
 
 ## 约束与限制
 

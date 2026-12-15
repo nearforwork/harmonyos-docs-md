@@ -316,7 +316,7 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1uirUwsdRqCzv4KNCDQGXA/zh-cn_image_0000002829708839.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3D4736F80F53763243DB73CCAB89419FB1755781AC1ED81447543B4C5936DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0K4xeCaeRpO2CRyo05i4vQ/zh-cn_image_0000002834386951.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A213CAE99AF93A60C52431367AEBF15FE8D92052B82550305F6C8CF6A79105A1)
 
 ### 示例2（设置GridItem样式）
 
@@ -385,5 +385,5 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0w_iyeMDTdeo1jPDtJ2tFQ/zh-cn_image_0000002829748785.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=586842C5A4DBFA02B4731C006F5E05F014934702C26EC77A5AA8C4960C23C65B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/yn6CSHp2RKG7zh8xzfIBKA/zh-cn_image_0000002805987262.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE5D9199604B755D50C60F8A2EE23F9AB0308179325FDC47597B7C58E921110)
 

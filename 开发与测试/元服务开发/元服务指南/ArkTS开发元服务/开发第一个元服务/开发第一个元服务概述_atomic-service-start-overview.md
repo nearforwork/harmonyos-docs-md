@@ -9,7 +9,7 @@
   卡片效果如下图所示。
 
   **图1**元服务卡片按钮点击动画效果   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/GzSQXFx_ToGwl7IavKTMug/zh-cn_image_0000002744123499.gif?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DBDB545B8A2CDF9C013DB3E54852BF057C8F949B106F37D635BC7DAA99A953 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/KimPcHVHTcWIwL0asSrcEg/zh-cn_image_0000002744123499.gif?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB452B52E81626309473427C0D92E2BD5F579C7E1C5A115C8D777D0608B2DE8 "单击放大")
 
   > 说明
   >
@@ -19,7 +19,7 @@
 * 元服务首页具有页面跳转/返回功能，如下图所示。
 
   **图2**元服务的页面跳转效果   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/QrYASY9gRbuciGC-FXk9cA/zh-cn_image_0000002714364626.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=69EC897C51C5A81E2E92292BE99B3C1996C7CAD710747B99E5DAB7365610967B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/0HLclKQzRYuljdXhjdZSXQ/zh-cn_image_0000002714364626.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BBEC7DDFCDA39BBDD323B48C48A1E615545C12814698D9487A6A552C73AF7E "单击放大")
 
 ## 工具准备
 

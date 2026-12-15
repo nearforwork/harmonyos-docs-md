@@ -14,9 +14,9 @@
 
 点击菜单栏**File** **>** **Settings（macOS为DevEco Studio > Preferences/Settings）** **>** **Advanced Settings** **>** **Clangd**，进行索引模式切换。切换索引模式后，需要重启DevEco Studio。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/A94y8mKwRY-7iHm8sO_o4w/zh-cn_image_0000002793022866.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF08B6DE78F84FAD96FA8A465247CAE2C964DA41723AD7425C816E973B8BE45E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/i1D2Pc1CRR6BsE2KYDN2uw/zh-cn_image_0000002793022866.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=621F4408C74136A2D35EC2ECB3BD2E27C2E5E8CB0580AD4B715F0A66605D60DA)
 
 打开C/C++大工程时，DevEco Studio右下角会弹出提示，建议切换索引模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/bcXLl0oORHuSNlj1VehWqg/zh-cn_image_0000002821742805.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2349E77D86FB7CDEB9747EECE41A149F5B1390B34105908EEA9102349D3AE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/5GmZ2ugYQtKkcKJDx3z5HA/zh-cn_image_0000002821742805.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=654934C31E1922536FAAF006E4A94928E48D4D5AAAB4A68DF6BE2A659FBB7E70)
 

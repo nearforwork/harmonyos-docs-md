@@ -6,7 +6,7 @@
 
 **典型使用流程：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xRgjQ79BQ36NOKqrgJQsnQ/zh-cn_image_0000002801149956.png?HW-CC-KV=V1&HW-CC-Date=20261208T060854Z&HW-CC-Expire=31536000000&HW-CC-Sign=330B477DA40D16D6D02A9D5D5A10AAF136CFD61C969984F5029D584C08494624)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c8xZ5rKhSZyRGpD5Y_2_IA/zh-cn_image_0000002806148162.png?HW-CC-KV=V1&HW-CC-Date=20261215T061821Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6EFD149E9DE3C96F49CF991B571EE4DB6A08FDC1A8CECABCE5C5A9FBA31F1B5)
 
 **使用场景**：
 
@@ -602,15 +602,6 @@ async function readExample() {
 }
 ```
 
-## read与readSync差异说明
-
-> 2in1
-
-* read：异步读取，使用Promise异步回调，不会阻塞主线程，适合需要非阻塞操作或并行处理多个任务的场景。
-* readSync：同步读取，会阻塞当前线程直到读取完成或超时，适合简单场景或需要顺序执行的场景。
-
-根据应用架构和性能需求选择合适的读取方式。
-
 ## serialManager.readSync
 
 > 2in1 19+
@@ -822,15 +813,6 @@ async function writeExample() {
   }
 }
 ```
-
-## write与writeSync差异说明
-
-> 2in1
-
-* write：异步写入，使用Promise异步回调，不会阻塞主线程，适合需要非阻塞操作或并行处理多个任务的场景。
-* writeSync：同步写入，会阻塞当前线程直到写入完成或超时，适合简单场景或需要顺序执行的场景。
-
-根据应用架构和性能需求选择合适的写入方式。
 
 ## serialManager.writeSync
 

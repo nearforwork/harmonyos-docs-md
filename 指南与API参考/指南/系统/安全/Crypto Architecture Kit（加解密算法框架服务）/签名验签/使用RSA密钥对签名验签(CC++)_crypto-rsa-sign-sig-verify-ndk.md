@@ -1,5 +1,7 @@
 # 使用RSA密钥对签名验签(C/C++)
 
+从API版本20开始，支持RSA密钥对签名验签。
+
 对应的算法规格请查看[签名验签算法规格：RSA](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sign-sig-verify-overview#rsa)。
 
 ## 在CMake脚本中链接相关动态库

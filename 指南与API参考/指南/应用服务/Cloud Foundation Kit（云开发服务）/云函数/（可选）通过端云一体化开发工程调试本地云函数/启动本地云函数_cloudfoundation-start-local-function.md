@@ -15,5 +15,5 @@
    >
    > 完整示例代码请参见[函数示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-develop-function-nodejs#函数示例)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/_DKWHsrCSQeOysy-fiIBxw/zh-cn_image_0000002801308036.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF93F52335CA14D63DC2AA8C11139411DE37311AB696B36BDAE84CF80345575F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/JvE5oLRvTha0mnKZeSSi-g/zh-cn_image_0000002834466047.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=920A5267DE9CF84B95731493C8ED854B791D893CB7B3DBE82E263FB3AB0BBA10)
 

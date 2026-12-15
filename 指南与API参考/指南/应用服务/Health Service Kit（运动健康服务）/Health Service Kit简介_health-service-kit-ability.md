@@ -4,7 +4,7 @@ Health Service Kit（运动健康服务）是为华为生态应用打造的基�
 
 ## 业务介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ozEdn8YTRRePmjw_TcpVKw/zh-cn_image_0000002829707999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B5FF44EB0E0E1B9DE0D229C972153FCB46CD74986C196547D3A1C455D276E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UOZo0yAcRFaKlQTRbzA8Hg/zh-cn_image_0000002834386105.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=423A77E16DB9973982961EFCE617AA2F48AFD6EE086AE3490C3615E7305AA41E)
 
 ## 应用服务
 

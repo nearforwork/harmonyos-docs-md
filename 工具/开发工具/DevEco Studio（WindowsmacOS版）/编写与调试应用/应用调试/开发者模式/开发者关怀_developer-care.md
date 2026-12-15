@@ -6,7 +6,7 @@
 
 考虑到您的设备可能处于不同的网络环境，我们提供了在线解锁与离线解锁2种方法，二者最大的区别在于您的设备是否能联网，以及解锁过程中是否需要您的协助。联网情况下，设备将自动上传解锁请求给AGC（AppGallery Connect，华为应用市场），并根据AGC下发的解锁凭据自动解锁设备的开发者选项；未联网情况下，上传解锁请求和下载解锁凭据将需要您的协助，具体如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ZeEXAqDMR_SqnuRmbsI1eA/zh-cn_image_0000002821742593.jpg?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EA9653F747819026D01E7ADD9C7227CB58BDB640AD693BD5F6487F68123BB32 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-VtznT9TQTuvW2TAetdajw/zh-cn_image_0000002821742593.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=5450781AFD14CFE812CCD6D055CBCEFFEBA8D86DAAC6DC729E26AE4A7F052F62 "单击放大")
 
 ## 使用流程
 
@@ -22,7 +22,7 @@
 
 **图1**解锁操作流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/WYZaO08LQZygIxrLkN6DWQ/zh-cn_image_0000002793022646.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4E57AB91DD03DA9D358FDFC754B918CAAE5207D88FAF8946BEF711A9746553 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/oH-1xf--Q-22JFaSdJ84oA/zh-cn_image_0000002793022646.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=99ED1EADB8CAEC219234A3DA1D12F446725A64516704CFAE977176235E30EFD0 "单击放大")
 
 ### 在线解锁
 
@@ -34,7 +34,7 @@
 
    点击"取消"按钮，打开设备WiFi或数据流量，确保设备可联网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/eincMXVDQ4aZ9j1twg8o_w/zh-cn_image_0000002821822585.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F047B4850248C2C702340B42741A9979FDB19B935D86968BE14F917D1ADC923D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/EU5hYWlQQ2WQvGxTWsx5OQ/zh-cn_image_0000002821822585.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0F26F5B8408B16D2D43BAAF2A50F9857D408244006695297C01356EEACC774 "单击放大")
 
 2. 触发在线解锁。
 
@@ -54,20 +54,20 @@
 
    点击"离线解锁设备"按钮，触发离线解锁，在弹窗"导出成功"后，设备会在Download/SecurityGuardAssistant路径生成解锁申请文件panic.json，导出此文件到电脑。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/z-20QqWOQoCZHMGL0L5hSA/zh-cn_image_0000002792862678.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C3ADA20C5B4F0583FBCBF16F90B675680C59D4939D75616861832DCB1E85DF "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/nkxhlQ-tSn2114dpiqDsTg/zh-cn_image_0000002792862682.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08EC632D971229A25F739DB115818C8DE7E06265B47392E9DDCE9A67E8AE0C4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/c3Reyz4DQt-6fgtfQfZ4Hw/zh-cn_image_0000002792862678.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2EAE88E7A6B3FC1B90ACBE888CED92757A8258E655EB5F8909D4ADFB909319A "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/J_HPotaPQ8Cy5yEV2fUjeA/zh-cn_image_0000002792862682.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B6DBFD2310583FE2DEE5BB7B21576360FAADCD559F34FE927A56C39B879BC5 "单击放大")
 
 2. 访问AGC网站，申请解锁凭据。
 
    在电脑端访问AGC网站【开发与服务】->【质量】->【开发者关怀】页面，上传解锁申请文件panic.json，获取解锁凭据文件。
    * AGC网址：[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/myProject/461323198430420904/97458334310914890?extrainfo=)，登录您的华为开发者账户，进入后选择或者创建一个项目。
-     * 登录AGC网站后，选择【开发与服务】页面，如果您之前没有创建过项目，请点击【添加项目】，输入项目名称后点击【完成】。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_nBtmJnJRbaCt3koh3euOQ/zh-cn_image_0000002793022644.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69EB99EA3447EA8A29A6025C4F32B0DFC4203BDF34AA36B59BC2D7E55578ACB "单击放大")
+     * 登录AGC网站后，选择【开发与服务】页面，如果您之前没有创建过项目，请点击【添加项目】，输入项目名称后点击【完成】。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/4TJNaJGFSbikuM8w4anh2w/zh-cn_image_0000002793022644.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A830AE9A37FB9F9C636C3C5977021FF244CF6F935339A9574125EB7D54DFE9F "单击放大")
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/XV9xYG-HRISEAD1NHw4NjQ/zh-cn_image_0000002821822593.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A0E2E99D644EE8A80D98530983EF908B5B2F7DAA03B70AA0D576D945D29E4B "单击放大")
-     * 登录AGC网站后，选择【开发与服务】页面，如果您之前创建过项目，选择已存在的项目即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/li53FzB4TriTckTo_IrS0g/zh-cn_image_0000002821822581.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D8A9105A1836CC327C89F7D37B6757A29B82490C28576BA18C8AE4A503E0C7B "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/DGcosPOZRjGG9IZvz5Vhgg/zh-cn_image_0000002821822593.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F49C61987ADEB2ADEAD9E293CACB64F89C216EE06538E3C39777E5DE2EDB82E4 "单击放大")
+     * 登录AGC网站后，选择【开发与服务】页面，如果您之前创建过项目，选择已存在的项目即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/8FWKvl6rRs207BIX7c60Jg/zh-cn_image_0000002821822581.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=53AA6D1015DA76C8D8EC545A87D0A24F5095B807891DB525227ECC4D2384C071 "单击放大")
 
-     * 在【开发与服务-项目】页面，【质量】栏目下即可看到【开发者关怀】菜单，具体如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/v2jIOaHXTE2s3RAplQFBmA/zh-cn_image_0000002821742595.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=37695B8D21BC13689406AEB91F7AEEBE14EBFA22F17100B36EEB2BB679614C57 "单击放大")
+     * 在【开发与服务-项目】页面，【质量】栏目下即可看到【开发者关怀】菜单，具体如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/mHgIHJmqQBOrC4WthpCAQw/zh-cn_image_0000002821742595.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E295F9DF59D9301109E072C0F270719D146F8F7D1AF179DB19F54FDFF825A9D "单击放大")
 
-   * 进入开发者关怀界面，上传解锁申请文件后，页面会生成1个解锁凭据文件panic.unlock，请下载该文件到电脑，具体如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/PtRRPuGnSwaN_9l5oKtkiQ/zh-cn_image_0000002793022650.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA881E588FD84E2951DF50406ED8728EF2B38150BEE4E1F8888B6964B1E95B5 "单击放大")
+   * 进入开发者关怀界面，上传解锁申请文件后，页面会生成1个解锁凭据文件panic.unlock，请下载该文件到电脑，具体如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/m4CsMlUgSgmX8ZqmAGcE3w/zh-cn_image_0000002793022650.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A19336E1487741D06666B4047C7AFBB2B9FCE959E3F012FE47EC3BA1CE96915 "单击放大")
 
 3. 导入解锁凭据到设备并尝试开启开发者选项。
 

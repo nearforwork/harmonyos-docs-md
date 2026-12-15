@@ -87,7 +87,7 @@
 
    以下打印的示例为应用设备系统对应的部分系统字体配置信息情况，不同设备系统配置信息可能不同，此处仅示意。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ouBFmhpbQm27A_2d9LICyw/zh-cn_image_0000002829747681.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1033FE58256263EFF38D4F5B7E52BB9D7AE55AC14656750E4EBBA778658132B8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/qH885_CcRY-RfzxAxvZCpw/zh-cn_image_0000002805986156.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E05E2B6CFAAF02AA1B3DEDF5ECAE9C046814C85E9CA493C49DC5F0BEA46F2955)
 5. 如若后续不再需要系统字体的系统配置信息时，则释放其占用的内存。
 
        OH_Drawing_DestroySystemFontConfigInfo(fontConfigInfo);

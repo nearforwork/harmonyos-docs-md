@@ -1,10 +1,10 @@
 # so信息可视化
 
-在native调试窗口中，点击**Layout Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/p0alMz37T--9sPZcfFHSfg/zh-cn_image_0000002792863554.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F04554F88E94251E28491D6689D9B25BF1343EB018E6F511AC14B2F804018D)，勾选**Modules**，打开模块视图。
+在native调试窗口中，点击**Layout Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/wUFJaScrSG2AJNPg-aDVEQ/zh-cn_image_0000002792863554.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F36300E1E1100C49CF75DCC6F547D925177C1EACAC845182F5F0008A8C7012)，勾选**Modules**，打开模块视图。
 
 在native调试期间，**Modules**窗口会列出并显示有关应用使用的so信息。点击各属性可按升序/降序来排序，支持字符串匹配搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vaUcnUk0R86ODjWWtKlPmA/zh-cn_image_0000002821823469.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=05E637961074AC9936DE971DD4F26CC43096B6A5595B33B37C966C27BA186DCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DiDY-jlqQ26EFqWcwhsyKw/zh-cn_image_0000002821823469.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E335BCE3FFC4FC3B9377CC62775B83B65F7A4E451D83C525D0EDD15819397B5C)
 
 * 加载符号表文件 如果符号未加载，可右键点击模块，选择**Load Module**，加载本地携带符号信息的so文件。加载成功后，Symbol Status列会显示"Symbols Loaded"。
 

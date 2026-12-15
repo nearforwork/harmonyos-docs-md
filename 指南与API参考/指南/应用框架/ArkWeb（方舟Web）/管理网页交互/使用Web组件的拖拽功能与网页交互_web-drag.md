@@ -199,11 +199,11 @@ H5示例:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/IXPoWkOjS_-pz57JEe7ksQ/zh-cn_image_0000002829747049.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=68ED936F220D7B590742059318E8B99CD3DE190E8AF30A56133714B0DE52639E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/V5P5WGx8S6ekU-j-_oMtHw/zh-cn_image_0000002834385221.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A6334FE0C3283A0A4C8B25B1BD4524B687F5E5EA4425406247636BC78871CB)
 
 日志打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/XbZbUOFfSNic9ULDMEf54Q/zh-cn_image_0000002801307198.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A537A27E0BF3ECEFDE39106AE19D67CEE5D5C1B016BF46E30E367BCB1DC7D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wWbH29ZhS-uxREM8nr1FpA/zh-cn_image_0000002805985530.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A91246209628223E38F6571623C8F270807570C9FAA8E92022CD9C9DF44B23)
 
 ## 常见问题
 
@@ -306,7 +306,7 @@ H5示例1:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5nKQzjC9SoWtS_p8ueZVNA/zh-cn_image_0000002801147252.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F50AB7F013785DA0022C7A712E6C2465EE9C44721D0A9BCAC495EDEA48BB69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fM_5T4NiRJO-BwqPAzanhQ/zh-cn_image_0000002834465215.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=264262C100511C388AA5D559617E7D26CB59187B479CC18AFBC3D32F04588F5E)
 
 html示例2:
 
@@ -343,7 +343,7 @@ html示例2:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uktcqt8kRFmY2ugKeyb_Zg/zh-cn_image_0000002829707111.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A24804914E964F53C586EA1DBAC8E4EAC2FFEB12614DC25C9E9D4D10933A08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zou7DK_STz6Db-d3H-qoiQ/zh-cn_image_0000002806145466.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=63053F6C4C7ACBC8B2329D6F14B6A311AF17E42AABC9C9D55DD0247A4F266BE4)
 
 ArkTS示例:
 

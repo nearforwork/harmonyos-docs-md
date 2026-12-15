@@ -6,7 +6,7 @@
 
 release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/sourceMaps.map
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Rh08_B8TScObg8r-W2l-Uw/zh-cn_image_0000002793022726.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D96D0A93E0E8EA3C1113F9574D9C3424014BB7181200EF57599EE599BA1E64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/b5JiFYDySQ-zb5ExzDGBvQ/zh-cn_image_0000002793022726.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=93FCD672D9BA8301582B7932E52A327B5A4D48D242FE035ECA2F7F822422A928)
 
 ### C++调试产物debug so
 
@@ -14,13 +14,13 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 
 配置方式请参考[release编译带调试信息的so](#section5147812132)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ltg--yCcTeiNqHepN7Fkjg/zh-cn_image_0000002821822661.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B006B56F164DB0FE569391810171D86A7D5B3A699A644E5AF04AC64F1FC6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/lMoeaFdgRZmtXRUoG1HWvA/zh-cn_image_0000002821822661.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F89BAC73D04963D419236EACF7D73319802FF89F5EDCBAA80FBCA4A0D8592E1)
 
 ### 代码混淆产物nameCache
 
 反混淆映射表，release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{product}/cache/default/default@CompileArkTS/esmodule/release/obfuscation
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/64NKDutzTXqxKxdyYQLNvA/zh-cn_image_0000002793022720.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A432378C176F7947B04F25E822E1467286296C4616DD942B30D0B1A20021ADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IN4uZE9BTxiQIdJg_1qERg/zh-cn_image_0000002793022720.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=860F6C3F9B07099B4D61E5B679FC211E679A5C10EBFF935836D165D54742DD73)
 
 ## C++堆栈解析原理
 
@@ -38,7 +38,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 
 通常release的so中的符号表、调试信息会被移除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TeoJMAzZRLmWibYhQAvYIA/zh-cn_image_0000002821822651.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B88FC481DA87C8ADB479C3DB56E29DC0D09044B0741D6C67DC02BB1B3489E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VkYvwN0UQRWauBOHyqHuyQ/zh-cn_image_0000002821822651.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6526F44253DDC0F7534A8608D282441F162054BAC1A19FFF12FE4C7806A89ED)
 
 若需要保留so文件中的符号表、调试信息，需要在build-profile.json5的buildOption/externalNativeOptions中配置参数："arguments": "-DCMAKE_BUILD_TYPE=RelWithDebInfo"。
 
@@ -60,7 +60,7 @@ release模式编译产物，产物位置：{ProjectPath}/{ModuleName}/build/{pro
 * libs：带调试信息的so。
 * stripped_native_libs：移除调试信息等冗余数据后的so。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jtfcT2__QwCnN4hpNp3MpQ/zh-cn_image_0000002821742667.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=025D628488C401F255EE05806FA1B0427BF499313B1860F8EDA4CE9F4A302244)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/HDaVZ8E4TIKVhaKJzKFPfg/zh-cn_image_0000002821742667.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0EB0A525AE22D536B976880CD3889C9E93D93AE86814AD462B86FE2D6D7BCE)
 
 ### C++堆栈解析流程
 
@@ -100,23 +100,23 @@ llvm-addr2line 0x00000000004005e7 -e test -f -C -s
 llvm-addr2line -e libapplication.so 00003714 -f -C
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Cggesk48SwOf425X7gi8Lw/zh-cn_image_0000002821822669.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AF605F48F6E11F9F18A75ACEC2466BFEE741F0D1D110563C85C491B716AEC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_AgmiFJSRsSfZ9-iQgzGZA/zh-cn_image_0000002821822669.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF5B250C660F2FB5E3A82E20B5E5F8587395C2C2908DB4680172E7EF79E662A)
 
 ASan堆栈解析：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/S1GLkKCsSv-VIkiOyypWVg/zh-cn_image_0000002821822663.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D2D0D65645237B834F95A4FB72E4D43A47C6F286A55D50A741395C90680DFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/3Tku-4dVQ5yXVQ_hEwP7Dg/zh-cn_image_0000002821822663.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=198C801214000CB03A348E39A8367A741754893F9038ABD65034447956B1D5D9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kmXejFM2TxOUvR7JHQ_uYw/zh-cn_image_0000002821742659.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=785A88B282C39BC297E7FCC2CF177650F2D37E5122E3C85D67DDFA9275E3E021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QOP1iZB6QyuNn2nHP9y5NA/zh-cn_image_0000002821742659.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=916F045466D7F3D37CA11C30AB38EB82A2DAA2C23257BDD63AA45B8524B01953)
 
 ## ArkTS堆栈解析原理
 
 ### sourceMap格式
 
 **图1**源码   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/IQ8XKDqmT-GbGJfjR_VvGA/zh-cn_image_0000002792862750.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51A2D14053DE48692DAE6C318DF8631351FF01E9CF71E9B00BACC1E204D65AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/tmmd6HjwQ76alIh4NeI2pg/zh-cn_image_0000002792862750.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7218ADB1E9C3DA878BD9E6AC88412CDE6A2EBC2CE55454F1957C260E6C0AB6F8)
 
 **图2**编译后产物   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_6xXNjdJSpOfZiulIAj9Gw/zh-cn_image_0000002793022722.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=00007B80B3F32D2DC2B2D3F0BCF90D8DDBC81D7CB330EE356E522FF05B7287F2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ek7OTSeHTXiH5Us6LSKTPg/zh-cn_image_0000002793022722.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F826F143833A90F38DB805AEF6D528C1BC4F9884F2293394E9169445ED9C92EA "单击放大")
 
 **实际代码行映射关系：**
 
@@ -130,7 +130,7 @@ ASan堆栈解析：
 
 **sourceMap结构：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/7Z7WnaXfS6qmf6_6et3rbw/zh-cn_image_0000002821742653.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C36C4F7D5DF6CF626EF1B42B05FA2A7F969131DFE39E78136283CB0E6A88010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/d36bR3p0QEuNATOlxZlY_Q/zh-cn_image_0000002821742653.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0D89B52BE4C38B4FB34A636C4A786E2541D37A1B739BA1AC1314D8787343F6)
 
 单个module构建产物sourceMaps.map为merge文件，实际包含该模块的所有文件的映射关系；每个json中key以编译构建产物的唯一路径作为主键，运行程序的abc中保留了对应的key信息，当运行时异常代码归属到该文件时输出信息为该key，sources为实际源码文件信息，用于异常堆栈还原源码；mappings为编码后的行列号映射表，每个文件有独立的映射关系。
 
@@ -152,7 +152,7 @@ ASan堆栈解析：
 以"|"为分隔符，entry是本模块oh-package.json5中的name，har1|1.0.0是依赖的har1包的oh-package.json5中的name和version（如果没有依赖包，则是本模块oh-package.json5中的name和version），src/main/ets/pages/w.ts是引用的源码文件路径。
 
 **图3**sourceMap中的key结构化处理   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/miqoCLKHTYOztu3j2YHHsA/zh-cn_image_0000002792862748.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=936934978106AF0C0FE5E3C38BAE5BFE082038841067830C60BA5D8984F07F09 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Lfx2M4EyRTmePNiYqHD-YA/zh-cn_image_0000002792862748.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D56183A367F2752A150C207F26C82789F2B0C239821991C35EBE23D81A24A6 "单击放大")
 
 ## 反混淆解析原理
 

@@ -6,7 +6,7 @@ Network Boost Kit（网络加速服务）提供网络加速能力以及网络感
 
 ### 支持的设备
 
-本Kit仅适用于Phone、Tablet和PC/2in1设备。
+本Kit仅适用于Phone、Tablet、PC/2in1设备；从API版本26.0.1开始，新增支持Car设备。
 
 ### 功能使用限制
 

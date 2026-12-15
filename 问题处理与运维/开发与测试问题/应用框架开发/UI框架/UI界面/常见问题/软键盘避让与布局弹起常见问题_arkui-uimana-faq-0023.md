@@ -74,19 +74,19 @@
       @State offsetNum: number = 0;
 
       onPageShow(): void {
-       // 获取当前窗口实例
+        // 获取当前窗口实例
         window.getLastWindow(this.getUIContext().getHostContext()).then((curWindow) => {
           try {
             curWindow.getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.NONE); // 关闭当前页面对键盘的自动避让
-           // 监听键盘高度变化，返回键盘高度，单位为像素px
+          // 监听键盘高度变化，返回键盘高度，单位为像素px
             curWindow.on('keyboardHeightChange', (height) => {
-              // 在键盘高度变化时改变状态变量offsetNum
+           // 在键盘高度变化时改变状态变量offsetNum
               if (height > 0) {
                 this.getUIContext().animateTo({
                   duration: 200,
                   curve: Curve.Smooth
                 }, () => {
-                  this.offsetNum = this.getUIContext().px2vp(height);// 页面向上偏移的距离为键盘的高度
+                  this.offsetNum = this.getUIContext().px2vp(height); // 页面向上偏移的距离为键盘的高度
                 });
               } else {
                 this.getUIContext().animateTo({
@@ -141,7 +141,7 @@
 
     效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/nz2yRD6mRTqdi0EU4ABuGw/zh-cn_image_0000002801460809.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA2A7EF4D9348FF47061C52F3BC4905D4F697ABC068F8914393B6B0063950F4 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8g0gYGiTSSAWD8LzvWmtw/zh-cn_image_0000002834317301.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=850B337227D14204D540DB61E07339FA968CB58F73E3279F07CE4E4C0A0B0D78 "单击放大")
   * 更多场景案例请参考官网：[软键盘布局适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt)。
 
 **Q：设置软键盘避让模式时报错，报错信息如下所示：**
@@ -209,10 +209,10 @@ struct BottomPopsUpAsTheTopOfKeyboard {
     // Set the layout of the window to immersive layout
       currentWindow.setWindowLayoutFullScreen(true);
       let property = currentWindow.getWindowProperties();
-    // Initialize window height
+   // Initialize window height
       let avoidArea = currentWindow.getWindowAvoidArea(window.AvoidAreaType.TYPE_KEYBOARD);
       this.scrollHeight = this.getUIContext().px2vp(property.windowRect.height - avoidArea.bottomRect.height);
- // Monitor the hiding and showing of the soft keyboard
+    // Monitor the hiding and showing of the soft keyboard
       currentWindow.on('avoidAreaChange', data => {
         if (data.type == window.AvoidAreaType.TYPE_KEYBOARD) {
           this.keyHeight = this.getUIContext().px2vp(data.area.bottomRect.height);

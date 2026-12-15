@@ -40,7 +40,7 @@ function main() {
 
 **对象追踪**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/USRzJKg3RtOUEZbZe859LQ/zh-cn_image_0000002829746069.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A2620A6987A8CFAC0EF0366EF0C5C9A614DFA693ABDC12A66E82D767B74BCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/z2HnCTZ_RKeoBA0tW0iozw/zh-cn_image_0000002834384241.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D38E20436D1A3B9DE625C8981CA394C301288C121DEBE012EF5FFEE837877AF)
 
 根对象包括程序运行中的栈内对象和全局对象等当前时刻一定存活的对象。从根对象开始，通过引用链可以访问到的所有对象（可达对象）也是存活的。通过遍历可以找到所有存活对象。如图所示，从根对象开始遍历，所有可达对象标记为蓝色，即为活对象。剩下的不可达对象标记为黄色，即为垃圾。
 
@@ -55,7 +55,7 @@ function main() {
 
 **标记-清扫回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/KJqRqp43QYGaDrkvCuIwOg/zh-cn_image_0000002801306214.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5DC6CC5C25CA7C6FCE261784DC32A02FFD1CD94AFEAAB9E0AC2416D756560B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/wG6yuTmbRb-cU1DZ4xslpg/zh-cn_image_0000002805984550.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=4986590DB3A7DC2666898A89DFF0598E51950C463C8292C8BB7264848CC3BBE2)
 
 完成对象图遍历后，删除不可达对象内容，并将其放入空闲队列，以便下次对象分配。
 
@@ -63,7 +63,7 @@ function main() {
 
 **标记-复制回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/8705CnhcT-u6f-if63tsxA/zh-cn_image_0000002801146270.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F2E25728E238169F8A67367830C466543CBD2AD640F9DE04BBFDA3C4BAB547)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Z8T3MTAYSwWox6fMi6fVOA/zh-cn_image_0000002834464237.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=13127A4F30662FBD66DA574AF86AAC7EAED6EE12FB1A77B84861A4E7C8D760CB)
 
 遍历对象图时，将可达对象复制到新内存空间。遍历完成后，回收旧内存空间。
 
@@ -71,7 +71,7 @@ function main() {
 
 **标记-整理回收**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/AVgx1u38QBK-r6C16EK_Lg/zh-cn_image_0000002829706127.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E26A7A40E0C3F20F476B90AEA27B3813804AD5352E8E9AB4ECF221F178BCBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ElsfgWhGQ6KQ66xK5B11qw/zh-cn_image_0000002806144484.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9F4860824A8049F15EF910467921802A46D029E146101016D6193352706CF3)
 
 完成对象图遍历后，将可达对象（蓝色）复制到本区域或指定区域的头部空闲位置，然后将已复制的对象回收整理到空闲队列中。
 
@@ -86,7 +86,7 @@ HPP GC（High Performance Partial Garbage Collection），即高性能部分垃�
 
 ArkTS运行时采用传统的分代模型，将对象进行分类。大多数新分配的对象会在一次GC后被回收，而大多数经过多次GC后依然存活的对象会继续存活。ArkTS运行时将对象划分为年轻代和老年代对象，并分配到不同空间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/gvUX0kDjRQGzWkSCkp8kXw/zh-cn_image_0000002829746071.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DA764752EBD99888130FF45EFB1426D60741A0B4A154F25E63BECC58A62EE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/H7cbebZVQeeCJB5JoFwZaQ/zh-cn_image_0000002834384243.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E6E28A620CB21D17D6BB62D797C89C7EA7D828FB9A825F7975063F5BB060F0)
 
 ArkTS运行时将新分配的对象直接分配到年轻代（YoungSpace，又称SemiSpace）的From空间。经过一次GC后依然存活的对象，会移动到To空间。经过再次GC后依然存活的对象，会被移动到老年代（OldSpace）。
 
@@ -118,7 +118,7 @@ HPP GC流程中引入了大量的并发和并行优化，以减少对应用性�
 
 ## GC流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/UXkj_4wXS4CuRdRCOZr_aQ/zh-cn_image_0000002801306216.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=57CFF6845EC49A7C931E1B6FB68FB1CF93B4F9208578F64A6CD15560B647CC3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/c1q9VvfUR3mph38yG2GnHw/zh-cn_image_0000002805984552.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4987D12D1EA00D5A723152B37A2E4E5DABB69C34B8DA04AD5DD9685A51BF23F)
 
 ### HPP GC的类型
 
@@ -213,7 +213,7 @@ Heap包含两种类型：LocalHeap和SharedHeap。LocalHeap是应用进程中每
 
 ### LocalHeap结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/xpO01QxzS3GNxbdfpI_8yA/zh-cn_image_0000002801146272.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDDDE67DCD2A54B486D75DB215D8DAC634E0436DA728CB94B8036F861819841)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jfDMfdxAQdCR0fpkVHu0TQ/zh-cn_image_0000002834464239.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A19273623BB0A49F62E860FB370EF6D3DDB875B020B13E22B747EDC71A189CD)
 
 * YoungSpace：年轻代（Young Generation），又称SemiSpace，存放新创建出来的对象，存活率低，主要使用半空间复制算法进行内存回收。
 * OldSpace：老年代（Old Generation），存放年轻代多次回收仍存活的对象会被移动到该空间，根据场景混合多种算法进行内存回收。
@@ -306,7 +306,7 @@ Heap中生成两个SemiSpace，供复制使用。
 
 ### SharedHeap结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/xOfxb-LcQDW6pm2LT3ybtg/zh-cn_image_0000002829706129.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C25FA7334F962AF17BC4711A3A6871015CFB77D7BDCE6C888DB7EDC1D629C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Baw3Ho6CQQWwjabHawokIA/zh-cn_image_0000002806144486.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E7B58938A872B609E4651FB17DECF76D1BA0FECE02E295FECB18C4E31FABB88)
 
 * SharedOldSpace：共享堆老年代空间，存放一般的共享对象。
 * SharedHugeObjectSpace：共享堆大对象空间，使用单独的Region存放一个大对象的空间。
@@ -362,7 +362,7 @@ Smart GC是一种智能GC抑制机制，在冷启动场景和性能敏感场景�
 
 **交互流程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ae9wYpv6RBa9DALQWxH5pA/zh-cn_image_0000002829746073.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21DEB380BE98CDD570644ED1FF534779A35C22E725320A686B808987842E45F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8F5NwdHlSBaQTbjS4rTjWQ/zh-cn_image_0000002834384245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A554A387F61DD1FBE50E6B254456B3874FF330EAF413761F6EC653A479D428)
 
 ## 日志解释
 

@@ -142,9 +142,9 @@ struct PixelRoundExample {
 
 **图1** 使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/gI_3fc_AQYentJc3-hWs1g/zh-cn_image_0000002829708691.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C1656D8A6D1077D49BC1DEF585863B6D40DA84F6004153BF646A0C09A199F5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/9m9aWZ0kRUeTTF0JY72_pw/zh-cn_image_0000002834386803.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC192C1909E4A5CAA6C1A97172CF9F05AB475E091856539A5E3E71E21E2F615)
 
 **图2** 不使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YwKtoD-0RgqC6cFuWnfHcw/zh-cn_image_0000002829748635.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6C845EE1F582FABD3E85800508298266481EADEE56A5131B7A159B117A33B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/FRf7bHY6RkaGTPzJfdt__A/zh-cn_image_0000002805987112.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F58BFBF7003BC7431DB702FAD9AC93F3757A02A7130D92F60DC498AA0F6412E)
 

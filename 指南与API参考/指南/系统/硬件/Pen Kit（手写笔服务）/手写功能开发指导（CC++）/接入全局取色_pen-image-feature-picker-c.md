@@ -6,7 +6,7 @@
 
 在应用中拉起全局取色，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bmm-igZYSuidfiBWv_Ue_A/zh-cn_image_0000002829747407.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B15870198C6666481391C4C5B33FDD0CB7178DD07DB7119BF2322622F1A27C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/LjQLoq4DTj28UkJOZKZWuA/zh-cn_image_0000002805985886.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BCC2C7E56544F17B3D01B02B1DC05ED08D7D806A2CA2D6F852554749682856)
 
 支持获取当前屏幕上选中位置的色值和色域空间。
 

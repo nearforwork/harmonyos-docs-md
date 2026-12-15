@@ -190,5 +190,5 @@ struct LongPressGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DC96FIHnRAO89EAftsL76w/zh-cn_image_0000002801148928.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=68494943831BA95465DEA6B28BD7D74EE94E44FFA59583BB2BF087A707EBAB21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/jvZcfGmjTWWc9rh4Mga0Vw/zh-cn_image_0000002806147134.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE2F5F63D5DE9BAC4FCB0D4E303CF38187752DC72F07B8CDE5C5507C6C0FE47)
 

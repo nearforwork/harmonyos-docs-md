@@ -47,7 +47,7 @@
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/S2K9agbkRoyTGPwSnHUYXg/zh-cn_image_0000002829707407.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FEBE6DC70638D0A8208A11EC4AC460D00AF1BE0CA0893BB6A5FF67DA6ABB86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/5zW_FJp_SAay4teAvgE-Fg/zh-cn_image_0000002834385517.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=26CAC2239465FDE79654BF388547802CF18F7D3EF34300E2C578C01598A8D770)
 
 ### 代码实现
 
@@ -271,7 +271,7 @@
        return chunks;
      } catch (error) {
        const err: BusinessError = error as BusinessError;
-       hilog.error(DOMAIN, TAG, `[splitFile] errror:${err.code},${err.name}`);
+       hilog.error(DOMAIN, TAG, `[splitFile] error:${err.code},${err.name}`);
        return [];
      }
    }
@@ -402,13 +402,13 @@
            } as UploadPartResult);
          } else {
            hilog.error(0x0000, 'FilePartsUploadManager',
-             `[uploadPart] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Faild`);
+             `[uploadSegment] onMessage--> fileChunkId:${fileChunk.chunkNumber} upload Failed`);
            return undefined;
          }
        } catch (error) {
          const err: BusinessError = error as BusinessError;
          hilog.error(0x0000, 'FilePartsUploadManager',
-           `[uploadPart] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
+           `[uploadSegment] buffer.from error:${err.code},${err.name},fileChunkId:${fileChunk.chunkNumber}`);
          return undefined;
        }
      } else {
@@ -556,7 +556,7 @@
 
 ### 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/KM7aD1vtSx6DEUCL3UelXQ/zh-cn_image_0000002829747347.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BE1FC1B3A451376620347AA95109EB6C654AFDFC90A8692B9B6FCC12DDD9FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IXS86m44RG6GirD0MeMAtA/zh-cn_image_0000002805985828.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF9403EEEC86D87FC7C197FDFE1B009C0CFD5252BD167635D41CAB86A5927F8C)
 
 ### 代码实现
 
@@ -595,7 +595,7 @@ public async startDownload() {
       } else {
         // download failed,retry again
         this.retryDownload();
-        hilog.error(DOMAIN, TAG, `[startDownload] upload failed`);
+        hilog.error(DOMAIN, TAG, `[startDownload] download failed`);
       }
     } catch (error) {
       // download failed,retry again

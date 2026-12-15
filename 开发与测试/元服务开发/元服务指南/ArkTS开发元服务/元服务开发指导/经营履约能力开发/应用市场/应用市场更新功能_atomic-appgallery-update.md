@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/egXL4DWUQLKwBG3Mj-8esQ/zh-cn_image_0000002829710317.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CDB5BDDE07497B08DD50947A28980616890A943A1E99197B01D906D38739FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Y3X1R2i-TfKLgV26Ziz3iQ/zh-cn_image_0000002834388369.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FFA35C8F81B756C5F0E3FE71C09394F04041F8C5F228DEF9428907039A23E1)
 
 1. 元服务调用监听元服务更新检查接口。
 

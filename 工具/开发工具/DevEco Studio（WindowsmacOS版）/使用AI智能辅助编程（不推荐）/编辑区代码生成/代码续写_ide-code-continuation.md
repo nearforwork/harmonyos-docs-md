@@ -13,7 +13,7 @@
 
 进入**File > Settings...** （macOS为**DevEco Studio > Preferences/Settings） > CodeGenie > Code Suggestion** ，勾选**Enable Flow Editor** ，点击**OK** 或**Apply**，开启续写设置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/aiXwVNgaQW-qAPdFMo9OjA/zh-cn_image_0000002792863884.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=59584CB0514520547F93951FEFC4048AB16D27FEC3F9B086AD18CAC9F26E0431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/iKSwwOJSQeKVWghEU6OTTg/zh-cn_image_0000002792863884.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF3893B7C050C659F6BDF1150DFFCB58BD9A6BC4FF526E8FFE6344CC465EA03)
 
 ### DevEco Studio 6.1.0 Release及以上版本
 
@@ -38,7 +38,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 * **Model** ：选择代码续写的模型，模型内容请参考：[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-model)。
 * **Prompt format**：提示词格式，此处列出了主流的FIM提示词格式，并自动与模型选项联动。设置时需要选择与模型匹配的提示词格式，续写才能正常工作，开发者可在模型官网或者模型技术报告获取提示词格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/muphh2DGRN6zO50QUgGKbQ/zh-cn_image_0000002793023844.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E91DF850ABB6447CED47B8169F204009B5CA41FAB7508CF3C7BA0A4B090BFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/tAEiKXORReyf5wKNRzipWA/zh-cn_image_0000002793023844.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=71AB81A18E906F4F4E84DB4BFAD0E047AE94DEC8B5880B0195675350CB68F2CD)
 
 ### DevEco Studio 6.1.0 Beta2
 
@@ -63,7 +63,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 * **Model** ：选择代码续写的模型，模型内容请参考：[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-model)。
 * **Prompt format**：提示词格式，此处列出了主流的FIM提示词格式，并自动与模型选项联动。设置时需要选择与模型匹配的提示词格式，续写才能正常工作，开发者可在模型官网或者模型技术报告获取提示词格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/haJM0QccQey0cVpe-s4PfA/zh-cn_image_0000002821823791.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=2665312E576D918014CED9A0E909BEEC743F19B313D16FDBA041DCEC3942E200)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YfTh3fWMSKiVA8iH6-aGKA/zh-cn_image_0000002821823791.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA5225C11257BC267388D8A5B57D7EC264EE6195FC6CFF8A392DE9AF4A89433)
 
 ### DevEco Studio 6.1.0 Beta2以下版本
 
@@ -71,7 +71,7 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 
 同时，根据编码习惯，选择**Enable snippet generation** （片段续写）和**Enable inline generation**（行内续写），以及设置续写时延。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/jtXwEc20SFuWY-4CivRZ_Q/zh-cn_image_0000002821743791.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E7D3DF929BDECC6ACAB9BE75007DAA1CB44BE84A371A00415E6E7A61543316)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/AwwtYxQYQj-7XStsTsaENw/zh-cn_image_0000002821743791.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFBA3B3EDF6E679EBB8228E3B0D3E1803A284624D28F5EFADF4DE7CF2601BCDC)
 
 ## 续写触发和采纳
 
@@ -87,13 +87,13 @@ CodeGenie为续写功能提供了内置的模型，也可使用三方模型和�
 
 Enable inline generation（行内续写）与Enable snippet generation（片段续写）合并为**Auto Suggestion** ，取消了**Delay** 设置项，通过设置**Frequency**调整自动续写的触发频次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_zRsTJLhRJqsH1YgVEIveA/zh-cn_image_0000002821823799.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=568119581E8556683B1E333DD332505C2B58C7B79180979DE204D17189DCC18F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/pn_gKQohTwatWvhomaTbHg/zh-cn_image_0000002821823799.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A1B8E20A61E8E3B8BAA7D5F9A354C16402B26FA60ADE806EE44B32DE0DAAAFB)
 
 **DevEco Studio 6.1.0 Beta2**
 
 Enable inline generation（行内续写）与Enable snippet generation（片段续写）合并为**Enable code auto completion** ，取消了**Delay** 设置项，通过设置**Frequency**调整自动续写的触发频次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xPsFCPYYQaas-J-rhUieaQ/zh-cn_image_0000002821823789.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EA61C8FE37CC3D9B9AFE483625778C8ABC2AFC9A4465D83F3367CBA4850B7A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lRss9nvJTEyHXEirm87joQ/zh-cn_image_0000002821823789.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E1CA5D19A574BFDBFC993DA760F2C235478B5CCD6D79558E83935C97B80880)
 
 **DevEco Studio 6.1.0 Beta2以下版本**
 
@@ -101,7 +101,7 @@ Enable inline generation（行内续写）与Enable snippet generation（片段�
 * **Enable snippet generation**（片段续写）：输入回车，CodeGenie将根据上下文生成代码片段。
 * 在编辑区输入**Alt+C** 快捷键（macOS上为**Option+C**）触发代码续写。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hxKYTiZxQv2-WoI7LTkSjw/zh-cn_image_0000002792863886.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F32C4554096D0CFC964327981650D5498937A2B4A8A1E16243FF5962C49E289)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/0Y7mjeyuSZGQYceDW1KN-g/zh-cn_image_0000002792863886.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E108BBA9B6751A1BE282EF096B0339F62F5A6904A4098564969A5991C4CC904)
 
 ### 续写触发和采纳快捷键
 

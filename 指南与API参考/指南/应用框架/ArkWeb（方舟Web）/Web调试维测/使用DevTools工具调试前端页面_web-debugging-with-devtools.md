@@ -73,11 +73,11 @@ Web组件支持使用DevTools工具调试前端页面。DevTools是Web前端开�
 
 如果前面的步骤执行成功，Chrome的调试页面将显示待调试的网页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/bT9YNFgFTBO0QcWmB0Np-g/zh-cn_image_0000002829747083.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=576B1365FC93E05441361026DDBF22F76B70C3E814A3CE3F63F352D5009C8F3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/N_hZU4fFSaOQkUoXeJKPSA/zh-cn_image_0000002834385255.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=913D149901907F52F6538944AB7B77EF262D95F6B8727D6B28E6FC55141880BF)
 
 ### 开始网页调试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/RnzqGJT5Truuc5b678oUzg/zh-cn_image_0000002801307232.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E886336A845B6AEB5206EDA60D480DB79D5E884DC3412E03557CE1289EF1F78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/disSJA9ZTUO72cONwQsLOg/zh-cn_image_0000002805985566.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF88DB7928A44DA7DFCFFFAB85CE5E85618A8BA1FA500E783B164D5189CAD6A)
 
 ## USB连接调试
 
@@ -139,10 +139,10 @@ Web组件支持使用DevTools工具调试前端页面。DevTools是Web前端开�
 
    * 如果命令返回设备的ID，表示hdc已连接上设备。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/22VvACjLTG-hOT0tbbFq2A/zh-cn_image_0000002801147286.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6CC4948804ACAEE80D1D3F77DE7D7A72A836EF2F39B5BD3AFD126FB7442F99)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/5NLNsFxpRK23hZd6KU-pyQ/zh-cn_image_0000002834465249.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=125D10F253FB32A3A7D43A825E2BD86C1FF72CE251CC52CB8A97B91A0D31EEB0)
    * 如果命令返回 [Empty]，则说明hdc还没有发现设备。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/VscweQNfRe2V1GaNfWeUKA/zh-cn_image_0000002829707145.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FEF4F1CEFC8F57B1A19C9BD2A349646655942D51094422CA32298AC2719E3CB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Sw0kQnWaShORfnfFriJ_kg/zh-cn_image_0000002806145500.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AF95199D1E0BBCC03995DCEA279F09F70938D950D051FE9DA914430751F014)
 3. 进入hdc shell。
 
    连接设备后，执行以下命令进入hdc shell。
@@ -169,7 +169,7 @@ Chrome浏览器无法直接访问到设备上的domain socket， 因此需要将
 
    * 如果前几步操作无误，该命令的执行结果将显示用于查询的domain socket端口。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/omcHkQRsRZW4DVJsyxunBw/zh-cn_image_0000002829747085.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDEE423ACCB3AD8E17EA81E6F73A81D0923C8F2046CD9AEDA672FD66ABB721B5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Uj7HPkecShekJfHMaba29w/zh-cn_image_0000002834385257.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AB154CEEA6C4F202082904E1D574E778B469498E7950368BE0A311CED40BAD)
    * 如果没有查询到结果， 请再次确认。
 
      (1) 应用开启了Web调试开关。
@@ -197,7 +197,7 @@ Chrome浏览器无法直接访问到设备上的domain socket， 因此需要将
 
    命令执行成功示意图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Ik5Y6ym8QRCtV-AbwzvVBQ/zh-cn_image_0000002801307234.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6D8E8F378C7987F010214A262ED5FF30382C470327830F603AB8F5D6E32513)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/a5I4_7lERwmXkRE2qeEpHg/zh-cn_image_0000002805985568.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B4A17773552901C382765060C616CFF7991E4E278FAA04E405B6CB6DC80F748)
 3. 在命令行里执行如下命令，检查端口是否转发成功。
 
    ```shell
@@ -206,10 +206,10 @@ Chrome浏览器无法直接访问到设备上的domain socket， 因此需要将
 
    * 如果有返回端口转发的任务，则说明端口转发成功。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/YxgTW3NYT72HdqxZ6P3SLQ/zh-cn_image_0000002801147288.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1F417868E708D126353864EED144D697CD634895C7A0E285B6932E07AA572E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/IqMatnwxR3qPpxZVDD6ItQ/zh-cn_image_0000002834465251.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9DAF3E892A430B41217C5944C4F4DBBE9D7CD30C5260F19C5C5C22AE0867ED)
    * 如果返回 [Empty]， 则说明端口转发失败。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/UHECqib3RKGreU1kFAmUHg/zh-cn_image_0000002829707147.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=348CEAD5B04ADB2E18C1A77C1B4F4B2750C1D2B1AD2F90CB1D01085798BE282F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/qkSvFmaiQ8OT9hg-1-esMQ/zh-cn_image_0000002806145502.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB0132D77C9662993580EC09BBC34DA8AACF84A9586A6D5F1B53540EA115F23)
 
 ### 便捷脚本
 
@@ -370,20 +370,20 @@ hdc fport ls
 
    (2) 在 "Target discovery settings" 中添加要监听的本地端口localhost:9222。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7TnzfdXiQTaEkvxeRQT46g/zh-cn_image_0000002829747087.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=504118C51760A672D60E743AAC22DD33250A527A5B00B281458AEE795254BE78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/8LFzHF10RzmAptieSm64bA/zh-cn_image_0000002834385259.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F47CF6B368B94EDBC89E8F27668661E639E1D77B6C90FD29F09444F57CB411E)
 3. 为了同时调试多个应用，请在Chrome浏览器的调试工具网页内，于"Devices"选项中的"configure"部分添加多个端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Wkxh-Z0KQH6GOm80AaxrKQ/zh-cn_image_0000002801307236.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=13245BFECE6849F8D54B20A625698EE13900EFB254D4C89F508B5124324B49E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rg4iS2fdRWeeNevsFpaMsw/zh-cn_image_0000002805985570.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C4520D7C0A6A8C0EAE848AA43269558047F1D6CE459ACE37ADB8BDEFA114B8)
 
 ### 等待发现被调试页面
 
 如果前面的步骤执行成功，Chrome的调试页面将显示待调试的网页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Dny7zZF-QG6u9pF8iEfMIw/zh-cn_image_0000002829747083.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55A4A9660A94D07F2650DC8E050A458A0CF11CDECE5FC9AB363E3FDC9BE94AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/1BkY2PRmSQi3RE1bI4HKFg/zh-cn_image_0000002834385255.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=323AA1E1F4DFFB346FB76E589FB52199CC3635892F65D80A938D080FACD12BD8)
 
 ### 开始网页调试
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/2BV6aeSfR6SNSlmSfJa7sQ/zh-cn_image_0000002801307232.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6AECDEB1E487F6DB1706F2FA96E4A53940D4B683513CF1C69E8922382A1B035)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/drSYrTFiR7CFL6buCBpmZw/zh-cn_image_0000002805985566.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=61839FE017F47BE3A1C8D8306DDF823D0706AE9E144B125E0FE336F6E4B9BA88)
 
 ## 常见问题与解决方法
 
@@ -500,10 +500,10 @@ hdc list targets
 
   * 如果网页有内容， 说明端口转发成功，请在Chrome的调试页面[等待被调试页面的出现](#等待发现被调试页面)。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Y580e649TSaA-_CMnDaTiQ/zh-cn_image_0000002801147290.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E10CB65BD56F22DAB5C12C1A0339705EF578FC7CB5DDD04340703738B2E4DEE)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/9qegD9zpQg29ZOk2kNreLw/zh-cn_image_0000002834465253.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5057ECB1D643D678DF500647561338D5918A55BF16E3B46859DB9211476995)
   * 如果展示的是错误网页， 说明端口转发失败， 请参阅[端口转发不成功](#端口转发不成功)中的解决方法。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3bt5U9trR92oU5uLyM8Gpg/zh-cn_image_0000002829707149.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=035D88C7E6F2FEAD64DB04B52DACC963F373601C31CE1C2CE1F6EE0A63F8B0F1)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2OAZq2ilQKOSB-QUta8eJw/zh-cn_image_0000002806145504.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DF66E5571CAF282E1263EB8690CE8EA07B522DE9E1138F590592D3A0C2A939)
 * 电脑端Chrome浏览器打开http://localhost:9222/json页面有内容，但是Chrome的调试工具界面还是无法发现调试目标。
 
   * 请确保Chrome调试工具界面的 "Configure" 中配置的端口号，与端口转发指定的TCP端口号一致。

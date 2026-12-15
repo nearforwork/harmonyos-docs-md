@@ -6,7 +6,7 @@
 
 [HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)容器组件扩展支持出血图标样式。当应用开发者需要tabBar内的页签高度超出tabBar时，可以通过设置对应页签的属性，添加出血效果的自定义组件，图标超出容器部分最大高度为4vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/FPH3_QAyTdKmfefrJ40rYQ/zh-cn_image_0000002829707285.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4968EBFD4AFAB6A6B6D9F29B9CF9F70D186C9E7248291FBA1A243EE015BEDD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/ameB_I7DSP-GO1k0pVVRbA/zh-cn_image_0000002806145640.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=836481CCDDC13F84DE5AC6AED5EA81E42D10D788EB1C91902ED093D161885C49)
 
 ## 约束条件
 

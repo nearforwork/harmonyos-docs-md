@@ -107,6 +107,10 @@ has.cashierPicker(Object object)
 
 **起始版本：** 1.0.9
 
+**约束与限制：**
+
+当前接口能力不支持在Car设备上使用。
+
 **参数：**
 
 参数为Object对象，包括以下字段。
@@ -165,6 +169,10 @@ has.requestContract(Object object)
 **需要权限：** 开发前需要配置[支付业务规则](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-introduction)，接入流程详见[支付并签约场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-pay-and-sign)。
 
 **起始版本：** 1.0.10
+
+**约束与限制：**
+
+当前接口能力不支持在Car设备上使用。
 
 **参数：**
 

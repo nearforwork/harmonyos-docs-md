@@ -26,7 +26,7 @@ Background Tasks Kit提供了规范内受约束的后台任务，包括短时任
 
   **图1** 后台任务类型选择
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/IOPzeYWIQb-O1LLSYNdxwg/zh-cn_image_0000002829747091.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B23E5A5083D7690A28BE5FCCB0481CD315808A4291D0D3365582F0F2D968EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/b0muAG1kTESbNKdRXUAz2Q/zh-cn_image_0000002834385263.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0471EFF72CBD52B0190C9C9F99129C154D287D067D624FAA3B993BA58A082C9)
 > 说明
 >
 > 1. 系统仅支持规范内受约束的后台任务。应用退至后台后，若未使用规范内的后台任务或选择的后台任务类型不正确，对应的应用进程会被挂起或终止。

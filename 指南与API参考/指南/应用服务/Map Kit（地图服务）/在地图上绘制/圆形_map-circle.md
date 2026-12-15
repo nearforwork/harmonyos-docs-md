@@ -6,7 +6,7 @@
 
 圆形通常用于表示特定区域的服务覆盖范围、地理围栏或兴趣点的影响区域。通过设置中心点和半径，可以直观地展示某一地点周边一定距离内的范围。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pfTFpjobRzygC3NtIgAFMA/zh-cn_image_0000002829748081.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B081582FC33E4169D215E7B55D663729373AA2B79142D89397A7907D6EE301D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/nkF--z3CTX2gCyaRsvxMBg/zh-cn_image_0000002805986556.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D69E9723661DF231C94EC45A0EE77E4279FE6DAC0369CA87397E940C520925 "单击放大")
 
 ## 接口说明
 
@@ -89,5 +89,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/aKbr0SUgSZCumJkGHX3d7A/zh-cn_image_0000002801308226.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=19B347E89A09CAFFC8EB7B81FB1A64B7F8C685627E8BA1A7CAC2D5A9D78F1D1A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9AchagpHRoqOpzgcd2l7Dw/zh-cn_image_0000002834466239.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ED3555E8BC84F822754D1E72993B3D2C6B390746DBB45CD8C9A8F5726B9F313 "单击放大")
 

@@ -22,18 +22,18 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 4. 管理维护者。
 5. 转移所有者。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ri4jryiCTzC3vgbkYioM4g/zh-cn_image_0000002821743561.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE3097BA6A49C6C5F540B43923AAEAE7D0962DB7F1569631DEB2CC4C6A35E72 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/hv16LfleSoWCsXk6a-EUag/zh-cn_image_0000002821743561.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D78B2DCEBB25C088B3773D84EC57ADDDB710C56E20A6D1F68C11815EB1F9C2 "单击放大")
 
-* 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有group3，仓库名为ohpma的包，数据筛选效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/r7_XnSmZRMyL6sPUFYhtrQ/zh-cn_image_0000002821743567.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8A2B74DE4CF26C27456B0E425DB8986A18797EAB42B7D789DAEEA9A3F9EA8F "单击放大")
+* 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有group3，仓库名为ohpma的包，数据筛选效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/stSFt0QMSoqKV2EMWmngGg/zh-cn_image_0000002821743567.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADB50BC42F40C7BFB9AC1AF519F6264E4BE8D431DE3CF483543671168512D8C "单击放大")
 
-* 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/fNYel-jkTcKoWA79pS0rdw/zh-cn_image_0000002821743549.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=634941CFCBC7492A5C65AD3A26BD79CD32D09449737AAC2B5C565A4059EDFACC "单击放大")
+* 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_r2esV15TOK9cpDVpih8SA/zh-cn_image_0000002821743549.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DB9DE94BB0828CE80229704759646F56692074E21E0FC8339BF298035F328A2 "单击放大")
 
 * 区域3：管理所有者，包的所有者具有包的下载、上传、下架和编辑包Tag权限，支持对包所有者进行新增和删除。 当包仅剩唯一一个所有者用户时，禁止删除。当一个用户已经是包的维护者时，禁止被添加为包的所有者。禁止删除当前用户的所有者权限。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/w7qNx6t_TWK6601Xwd6ePw/zh-cn_image_0000002792863644.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=A03093445B4DAE2F4EB947B8D8BB0121989882B5E759E4809544854A1D6540C9 "单击放大")
-* 区域4：管理维护者，包的维护者具有包的下载，上传和编辑Tag权限，支持对包维护者进行新增和删除。当一个用户已经是包的所有者时，禁止被添加为包的维护者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/o4wzTdB2T5S1kb_znaUI-Q/zh-cn_image_0000002821823573.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA86757282F70BEEF3251BDE7925376FDCB321EB30FDD4E832A333597880D650 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/k-s8pcq9TgGZs8i4xz8Ngg/zh-cn_image_0000002792863644.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=501B22B48F93C4E0B52CB058AE9B3367B6C702ACE728030F3BD63BA2753C29A9 "单击放大")
+* 区域4：管理维护者，包的维护者具有包的下载，上传和编辑Tag权限，支持对包维护者进行新增和删除。当一个用户已经是包的所有者时，禁止被添加为包的维护者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bqoZ84UjTM-CYmg9bkhxeg/zh-cn_image_0000002821823573.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E67484D4C214680802C4C7B7B18EE7178D0E42FA9798FB9AB2BC4F530875934 "单击放大")
 
-* 区域5：转移所有者，支持当前用户将包的所有者转移给其他非包所有者或维护者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/lA5CbtqzTqeIYPkIv6TWxg/zh-cn_image_0000002792863668.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA0BA578B5AFB09A001890B07C9A1CEF8865C29AC4CAF69ACAE90E38CFF7B12 "单击放大")
+* 区域5：转移所有者，支持当前用户将包的所有者转移给其他非包所有者或维护者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/z_zvksGTSmCsmKTdmWVTXw/zh-cn_image_0000002792863668.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFB2017C61C7185AFF638073C06E139C196ECEFF528FB557D8317C9EAAA5BEC "单击放大")
 
 ## 所维护的包
 
@@ -44,12 +44,12 @@ ohpm-repo从5.3.0版本开始支持配置包级别的权限管理。系统支持
 3. 查看包的所有者用户列表。
 4. 查看包的维护者用户列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/VMR1N9noQSOECzvyLOGToA/zh-cn_image_0000002793023632.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB515D1B7471572D0DD7652F6BB4341011C0994DB7C7B835248B1096C8F4CC42 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tmQzcAJrQpWfLGqCED4oPA/zh-cn_image_0000002793023632.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDA1C797250DEF86BC817E91FE1DAD42FCFCC0559E556040D2B463F3D0464412 "单击放大")
 
-* 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有a1，仓库名为ohpm的包，数据筛选效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/6a0a-CuYSVOLGIcKenDuWA/zh-cn_image_0000002792863652.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC198276A62DEAB001A7C35FECB4177407AD0809C8C364A128826C24D77DBC6 "单击放大")
+* 区域1：筛选，点击列表标题旁的漏斗图标，可以进行包数据的筛选，支持针对包名和仓库名进行模糊搜索。例如筛选出包名含有a1，仓库名为ohpm的包，数据筛选效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Gp_3N43ATkuoK1uvAPD30A/zh-cn_image_0000002792863652.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=91968F55D47FE9BE66D95E14596070536F514C1E2C40CDE2A46F4E7BCC31DAB3 "单击放大")
 
 * 区域2：查看包所有版本列表，点击版本数量中的值，能够查看当前包具有多少个版本。
-* 区域3：查看包的所有者用户列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/MJXctPD6S6CgmHpUDeLWjA/zh-cn_image_0000002821743555.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6C47ED124C807E2E4FE1DDFF846E5D1C641333E969B75AB3EE300251D34A68 "单击放大")
+* 区域3：查看包的所有者用户列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zoZuRD0kQzWyNYrw7c83ug/zh-cn_image_0000002821743555.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=21731A6EEEF59B6C1157830D829DB76A2AE7DED71F4CB9607702F33611DF0CE6 "单击放大")
 
-* 区域4：查看包的维护者用户列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/dHVIXUapRIerfUfsF1n9Bw/zh-cn_image_0000002793023618.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF83BCBE25867819D80EBBCA4E5FC2CB1D69A82CD592E9DBD84618343388F06 "单击放大")
+* 区域4：查看包的维护者用户列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/-B5oXbwCTN2Bhximner35A/zh-cn_image_0000002793023618.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=512590CC304C3F4AB6591C145797C8B27F06CA565B6AE2060CD5CEF1FAA656A6 "单击放大")
 

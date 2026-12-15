@@ -176,7 +176,7 @@ policyPush(policyContext: string): void
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-**需要权限：** ohos.permission.ENTERPRISE_FILE_TRANSFER_AUDIT_POLICY_MANAGEMENT或ohos.permission.FILE_TRANSFER_OPERATION
+**需要权限：** ohos.permission.ENTERPRISE_FILE_TRANSFER_AUDIT_POLICY_MANAGEMENT或ohos.permission.FILE_TRANSFER_OPERATION（该权限仅系统应用可申请）
 
 **系统能力：** SystemCapability.EnterpriseSpace.SpaceDataTransfer
 

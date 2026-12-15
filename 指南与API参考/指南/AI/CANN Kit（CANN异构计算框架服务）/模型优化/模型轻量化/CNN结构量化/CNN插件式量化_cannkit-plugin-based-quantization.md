@@ -83,8 +83,7 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -109,8 +108,7 @@ generate_config_file(sess, dst_path="./config_gen.json")
         "model/resnet_model/conv2d_1/Conv2D": {
             "op_type": "Conv2D",
             "quant_strategy": "Quant_INT8-8"
-        },
-
+        }
     }
 }
 ```
@@ -321,8 +319,7 @@ generate_config_file(model, input_shape, dst_path="./config_gen.json") # modelï¼
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```
@@ -355,8 +352,7 @@ generate_config_file(model, input_shape, dst_path="./config_gen.json") # modelï¼
         "conv2/Conv2D": {
             "op_type": "<class 'torch.nn.modules.conv.Conv2d'>",
             "quant_strategy": "float"
-        },
-
+        }
     }
 }
 ```

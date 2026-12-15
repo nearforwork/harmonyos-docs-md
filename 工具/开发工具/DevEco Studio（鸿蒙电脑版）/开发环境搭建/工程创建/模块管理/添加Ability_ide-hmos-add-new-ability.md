@@ -10,7 +10,7 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
 1. 在工程目录选中对应的模块，单击鼠标右键，选择**新建 > Ability**。
 2. 设置**Ability名称** ，单击**确认** 完成创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uGFc0N5hSPKOO_DNd9qHPg/zh-cn_image_0000002798591290.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=276B8D7C865243078E3FCF36CB74BEBB4303DBDB98FD1BCC9E17B2F36AF6DD89 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/C3PdhDIGRxmNXHDcC598BA/zh-cn_image_0000002798591290.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=B002C2F9AE8AB03CD5DF67D32018961604375E47293905E9D294A3BD6FD4CE14 "单击放大")
 
 ## 在模块中添加Extension Ability
 
@@ -18,8 +18,8 @@ Ability是应用/元服务所具备的能力的抽象，应用的一个Module可
    * **Accessibility** ：用于提供[辅助功能业务/无障碍](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/accessibilitykit-overview)能力。
    * **InputMethod**：用于提供输入法功能业务的能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ytbatMT-SMiVRr-GyfIi2w/zh-cn_image_0000002827191133.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6BE13AD7FE46D6395467134DDAB8794C27DC3FF3D75BF94E47D1F09CAA8066 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dQSUedPaS7q0ak7ayGV9OQ/zh-cn_image_0000002827191133.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AB12ACAC7E6E68F82E04847FDB7C8B0EA006A45079252D07146F7E553EECCF "单击放大")
 2. 设置**Ability名称** ，单击**确认** 完成Extension Ability创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/vMluwTmTS1auz0atR_9_2A/zh-cn_image_0000002798751208.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD40CBFC58DCEB2741873D20F3A88A51210186DB7C52117EB7A0B54D27B439ED "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/CHdnFiZXStO4ydl4xWhedg/zh-cn_image_0000002798751208.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=98ECF6F31F103FA1CA892188F42275C4CC6B554C8172AF88A44434E22AE27758 "单击放大")
 

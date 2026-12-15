@@ -64,5 +64,5 @@ struct TouchableExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/OiKJGwZuShSZ6ntzG105jg/zh-cn_image_0000002801149572.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9702019269F3B34161C2243D1794403AA080710A7FB9288AF11F4FA7B6B5D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ozEeqXF5QXKUnXJv-jn2tw/zh-cn_image_0000002806147782.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD14638C199AB8E5FB630598F5F6B40A8905BE8EA651E4683FC3498DA050552)
 

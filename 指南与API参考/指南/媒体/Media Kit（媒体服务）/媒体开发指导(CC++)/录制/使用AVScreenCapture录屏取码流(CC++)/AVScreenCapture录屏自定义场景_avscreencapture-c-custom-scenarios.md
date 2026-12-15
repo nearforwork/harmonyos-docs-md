@@ -133,13 +133,16 @@ AVScreenCapture支持应用完成场景化的自定义配置，具体配置可�
 
     OH_AVScreenCapture_ResizeCanvas(g_avCapture, CANVAS_RESIZE_WIDTH, CANVAS_RESIZE_HEIGHT);
 
-## 设置内容过滤
+## 设置录屏内容过滤声音和窗口
 
 选择录屏时要过滤的声音和窗口。
 
-使用[OH_AVScreenCapture_ContentFilter_AddAudioContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
+使用[OH_AVScreenCapture_ContentFilter_AddAudioContent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addaudiocontent)设置可过滤的声音，包含系统音和应用自身声音。
 
-使用[OH_AVScreenCapture_ContentFilter_AddWindowContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+使用[OH_AVScreenCapture_ContentFilter_AddWindowContent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_contentfilter_addwindowcontent)设置可过滤的窗口，通过窗口ID来指定。
+
+* **过滤本应用窗口** ：通过[getWindowProperties()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowproperties9)拿到窗口ID；在组件内也可用this.getUIContext().getWindowId()获取当前窗口ID。
+* **过滤其他应用窗口** ：通过[getVisibleWindowInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-f#windowgetvisiblewindowinfo18)可以获取其他前台窗口ID。
 
     OH_AVScreenCapture_ContentFilter *contentFilter = OH_AVScreenCapture_CreateContentFilter();
     // 添加过滤通知音。

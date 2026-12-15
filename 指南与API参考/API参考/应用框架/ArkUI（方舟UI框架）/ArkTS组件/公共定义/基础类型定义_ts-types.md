@@ -1152,11 +1152,11 @@ type ResponsiveFillType = PresetFillType
 
 以水平方向Bias为例，其值为组件到左锚点的距离 D~start~与组件到水平方向锚点间总距离 D~start~ + D~end~的比值。镜像语言下，D~start~为组件到右锚点的距离。下图中D~width~表示组件宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cyJUs6QrQV-7fMDCHpdcjQ/zh-cn_image_0000002801149548.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CF767751B3FCA5E940E47FE2A11C526F5CB46171009F82FC0D16813834245A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/RJOHNCdAQQOxb_QB8nJeUQ/zh-cn_image_0000002806147758.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=790D183F7438090EE47C3BFD5663418BC45B5449E0E8B272EFF264A9D84D8D60)
 
 竖直方向同理，其值为组件到上锚点的距离D~top~与组件到竖直方向锚点间总距离D~top~ + D~bottom~的比值。下图中D~height~表示组件高度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7-3WK2jATYWq3RPWs0Xhjg/zh-cn_image_0000002829709403.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96922BDC7176555AFD3E1E309ACF876AA924B8176590E5E5388B0AD8EAA3084)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/A3OA8X8sRtKqta4vtK4agQ/zh-cn_image_0000002834387513.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4C5D9B25911947C0817A44816CF762AF6D104838CD82F4873563BAA8965C6B)
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 

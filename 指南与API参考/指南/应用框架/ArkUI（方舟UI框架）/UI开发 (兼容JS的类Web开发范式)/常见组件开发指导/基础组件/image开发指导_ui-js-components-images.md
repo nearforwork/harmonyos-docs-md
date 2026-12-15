@@ -25,7 +25,7 @@ image是图片组件，用来渲染展示图片。具体用法请参考[image](h
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/CZUmyC4fQOeKPVU6fwnebw/zh-cn_image_0000002801307072.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6CBB5D18C327746BC7FF925B3D13BF47D45B368C350DB53A0F636AAF90DB0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/DxI8iz12S_SOh_wDMZvb8Q/zh-cn_image_0000002805985402.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=97AE6188C523943E390EC4A165B20284DCD3C3FAE401E397374E4A2E64F26F3C)
 
 ## 设置image样式
 
@@ -58,7 +58,7 @@ image{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/c6K7qvCKQ_uLAlj4XLpuZw/zh-cn_image_0000002801147126.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9413CA49E2176DCB6D2416E5FF19775A0A6C5046F47AB14570F57BEFD34BD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gKuFRJ5BQES1BsXYcyrv9Q/zh-cn_image_0000002834465089.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6B55DF11E8667195768E9E3B3ADB0221FE20F04478EB0D54B977AA364233CD8)
 
 ## 加载图片
 
@@ -115,7 +115,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3uoQnlWrTeWbjOzCD7fg2g/zh-cn_image_0000002829706983.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A79E69CF1072D739BFEF0DC3C19E2337041219A8DC8F0F77A0110B1FC2F1A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/8McUy8FGRNGCJKFBt3Y6ZA/zh-cn_image_0000002806145340.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED7BB05193C10332F99719B194EDDD3AA7747177EAEDC5F64B9BADDD862EB31)
 
 ## 场景示例
 
@@ -196,5 +196,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rTwiIED9S3C3vYgsBRhtZw/zh-cn_image_0000002829746925.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADFC74717F2B93AB1CFC125C2374FDCB9341E52D8507DA79F65F25842142054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ntlf-e0uQzm6S7VOaoNoJg/zh-cn_image_0000002834385097.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0A36CD5D14FCADB35BE9EC434EEF1C1832ED429A683E60E964C95569A861F3)
 

@@ -20,7 +20,7 @@
 
   **图1** 图片开发流程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/jXq9j1z8T9O7qMYf3NlyWA/zh-cn_image_0000002801150408.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C353CDA5FE3E47D3258C3F3FBE40716A6567432C5E3A16DCBC6C50E5BC178EF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/0epF2QdsSbyW4jZYRypGDg/zh-cn_image_0000002806148558.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE2B15D8B76A92856F72ED938A897B2DE79BDB9C30314FA78F63782C35D69CB)
 
 1. 获取图片：通过应用沙箱等方式获取原始图片。
 

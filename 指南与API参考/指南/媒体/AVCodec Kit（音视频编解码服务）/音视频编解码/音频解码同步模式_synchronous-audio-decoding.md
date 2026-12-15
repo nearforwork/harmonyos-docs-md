@@ -32,7 +32,7 @@
 
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/k1nyzi9iT_2GMcToshrjzQ/zh-cn_image_0000002801307636.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFAB013FDB9A845E3F0BF0E0517B0C4CEC0A61E3863CDFB780010B34A130E67E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/w_FMacfzRM2lj-Nhmk4skg/zh-cn_image_0000002834465647.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=8760B09B8CD1F33BDDBE4E681AF4B2B886363C7598B27B162F8EE901225078EF)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -142,11 +142,11 @@ target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 
    配置选项key值说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/FBebeTMCTuGNs8ZDqRw4TQ/zh-cn_image_0000002801147688.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=85501F23F5513D5B0DB8D916B681923C91F9FF71EAC5596D70A8B62E0F0EF5E6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/oq25NpxATruoVP7IWPKNzw/zh-cn_image_0000002806145898.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B5CE57AFD799A07534547E7A6C02D2B248A1F9562DF28CFBB17AFA01B87FC4)
 
    各音频解码类型参数范围说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/89CcQdCeSyC9TtsyBYclNA/zh-cn_image_0000002829707549.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4470C0C0867BFA3F823C680360F6F0448D76BC485BEC8761D13DFF4A50620FB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/b8-ycOrCSmm2VT_wbgxaig/zh-cn_image_0000002834385657.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=17AFC7E36C85E5706E42172215484B32DAF39C4158868CCAFD94531AA7D65F57)
 
    从API version 20开始，支持通过[OH_AVCapability_GetAudioSupportedSampleRateRanges](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avcapability-h#oh_avcapability_getaudiosupportedsamplerateranges)接口进行采样率范围能力查询，以下几种音频解码类型支持对范围内的任意采样率进行解码：
 

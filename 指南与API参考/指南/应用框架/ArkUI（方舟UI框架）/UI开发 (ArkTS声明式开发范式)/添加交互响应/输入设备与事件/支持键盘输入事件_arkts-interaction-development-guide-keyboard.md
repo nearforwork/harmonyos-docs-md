@@ -7,7 +7,7 @@
 
 ## 按键事件数据流
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ji30CWtAShyvGnbNL8poOg/zh-cn_image_0000002829746727.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB09800EA1D42ECA6EBD1DC6FF9C31C48429684044F1B81C34B0A6BE2D0A00F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/GZrqL4SJTruuEIwHSjeetQ/zh-cn_image_0000002834384899.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D374EAA59BD3E933F1B28DB69B026E826AA823FA62D0AB73F7E3309885B149C)
 
 按键事件由外设键盘等设备触发，经驱动和多模处理转换后发送给当前获焦的窗口，窗口获取到事件后，会尝试分发三次事件。三次分发的优先顺序如下，一旦事件被消费，则跳过后续分发流程。
 
@@ -89,7 +89,7 @@ struct KeyEventExample {
 
 上述示例中给组件Button和其父容器Column绑定onKeyEvent。应用打开页面加载后，组件树上第一个可获焦的非容器组件自动获焦，设置Button为当前页面的默认焦点，由于Button是Column的子节点，Button获焦也同时意味着Column获焦。获焦机制见[支持焦点处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/V1j7BGXRR86C7lMwaA0-zQ/zh-cn_image_0000002801306874.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF952D581D87C05079B22ABF2CDEC9F8F6903AD362561B559DDCA1C3CD972A2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/YnvU8CVyQPyoULKsPA4uuw/zh-cn_image_0000002805985206.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E5222DF2E49B9A4A0A639C65217F976307EE4B6BE047D6A8DA938B7511BDCBA)
 
 打开应用后，依次在键盘上按这些按键：空格、回车、左Ctrl、左Shift、字母A、字母Z。
 
@@ -156,7 +156,7 @@ struct KeyEventPreventBubble {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/rEFhl3U7Sy6aQvmZD_4gkA/zh-cn_image_0000002801146930.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E6F8E18B05D5819DA2101564499DB87387C58370490489D74167FC362D5349)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/2obJg0NER-a30yi-mCUrlA/zh-cn_image_0000002834464893.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCFB1604705A777D3F47A51F751D6FA251B1826ACC96757233857B86ABF375C2)
 
 使用onKeyPreIme屏蔽在输入框中使用方向左键。
 
@@ -190,7 +190,7 @@ struct PreImeEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/wKlY8hN_Ra2qMZb6dbR0aw/zh-cn_image_0000002829706785.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6681750A8353AC95BE3D67B57BDE700BF07DEAF004392D8A2A0D9A3E19E4C0AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/p19Bi2D3S_WM782us7lEkg/zh-cn_image_0000002806145144.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8227A159212190D192CA62C7FF7410F079B011618032BD3E0BD9CD05B34B774F)
 
 使用onKeyEventDispatch分发按键事件到子组件，子组件使用onKeyEvent。
 
@@ -245,7 +245,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jWyyN_3sRX-vGSsdPaWh2Q/zh-cn_image_0000002829746729.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DFD6E4E4E2F1A364516EF8B3982A3FF397D8CCDA01D5305BFEE9F78BB9CED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/LXE49AkKRZ-JG69lgD3YhA/zh-cn_image_0000002834384901.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F27D09B7928B46E1B29BB4F9DCF87A1803CC64981008612A2EEE73C9C3E8319)
 
 使用onKeyPreIme实现回车提交（建议使用物理键盘）。
 
@@ -292,9 +292,9 @@ struct TextAreaDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/xt_j0L3gS7i6rV_DvKUB8Q/zh-cn_image_0000002801306876.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F03FE05B3E7DBB60F68770CFB5FCB9577D5A7CA433B901E37E05782D71E3F88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/PLlL3XUGTay-rD7yaWTPYw/zh-cn_image_0000002805985208.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=111225CB3ADF1B45D802D1E79AB10C87B4936322C446679A4C3161B0D07558DF)
 
 在输入框中输入内容后回车。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/__nrEevGTIuyhv4EJpqe2g/zh-cn_image_0000002801146932.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8CFAFA7C37930A51438FB86987636CF9DC8C887BC8B1F2AB8C039791C9DE574)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-C8ss5f7Rp--ieBDLfFZMg/zh-cn_image_0000002834464895.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47011BBDB1B0AC26DC6CF1D28EA8F98E46DD26C515096FF1AA8B6DCF0E9EA5B)
 

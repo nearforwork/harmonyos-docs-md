@@ -236,7 +236,7 @@ struct PageTransitionDst1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lixJWjKcTOmOGuoAW85jtQ/zh-cn_image_0000002801306922.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAB586C1DE683963433FD6FE5EA644333C4E59A2FA906F24D00894A648AD41B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/l7gq4u2ASiaxGXx9RfB8RQ/zh-cn_image_0000002805985254.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=697772DD2DDC052BC205C8B7AF2FCD98CACA0DDFD1E359CE82A836A9FC8F6C18)
 
 下面介绍使用了type为None的页面转场动画示例。
 
@@ -328,5 +328,5 @@ struct PageTransitionDst2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/d43R9zvaTBqoMUjSrFaP3g/zh-cn_image_0000002801146978.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCC7FE2C134679C633D6B597439C9934B5CA99888DEA76EAB7CB6A543FD65A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/JxocEqWYRsO2VERMoGXQ6A/zh-cn_image_0000002834464941.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=23062A71D5883449A004BE777A76B78E30C7AEF54EA94FD851CD3C40190D6257)
 

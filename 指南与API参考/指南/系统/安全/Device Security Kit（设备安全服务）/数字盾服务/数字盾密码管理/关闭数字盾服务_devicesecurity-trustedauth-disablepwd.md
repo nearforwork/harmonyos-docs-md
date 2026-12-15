@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5qmlYt4KSBW03Q1LGL6xtg/zh-cn_image_0000002801307432.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4FA8E8A5FFCD8FD539697254403C5AD9FE2F775A8DA3B514896E844796890C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/y98E0lI0SrqYmDnsxduexw/zh-cn_image_0000002834465447.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F48D3FFBAAADFAE3B95CB94E128C1C92307F07F0DA793F0834AD97613297FFF)
 
 当不需要密码认证进行关闭数字盾申请时，则无需和Universal Keystore Kit交互，使用随机生成的challenge完成关闭数字盾操作。
 
@@ -26,7 +26,7 @@
 
 如图为需要进行密码认证的方式关闭数字盾服务时对应的TUI界面示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ktd9jSeTTQCJvw2qhARRiQ/zh-cn_image_0000002801147484.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B7C920B2A4A7B6CDF08713C87B70B1CCBEDD5C9EA3DF978D3C0F4A8B0D534CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nisyvEpyQBaAWze9ZQ-klw/zh-cn_image_0000002806145698.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1DE73614C01769F59F5798BACCA77C6B978815FAEE1F98BAB7BFB50F77D8BD6)
 
 ## 开发步骤
 

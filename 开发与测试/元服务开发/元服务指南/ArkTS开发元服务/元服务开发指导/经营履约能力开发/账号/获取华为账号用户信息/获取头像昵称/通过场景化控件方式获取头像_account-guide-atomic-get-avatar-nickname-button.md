@@ -4,11 +4,11 @@
 
 如元服务需要完善用户头像信息，可通过调用Scenario Fusion Kit提供的选择头像Button，拉起Account Kit头像选择页面，供用户完成华为账号头像或其他头像的选择，实现头像信息获取与展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/VRrz8Ap0QbyVGv-FsNu_7Q/zh-cn_image_0000002801310388.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=C840203AD64D5288BE484F8B996DAAF614C021F597048B06D9EEEA7E006411EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/gnaJpoyBSVmI8WVuXsS1cg/zh-cn_image_0000002834468347.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6323DD0E8687528C53320B375224AC0C08A6CF371DA14660E0D84DBC06F1E1 "单击放大")
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/NpCg0L7HQ12EPX5g1uzgIw/zh-cn_image_0000002801150442.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DAC07333E486E32DE87486EA76CCC2FCBEA778F1C07519F722CDE9DAB1EAC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/aczXBvR6RqGQk6awN8W9EA/zh-cn_image_0000002806148592.png?HW-CC-KV=V1&HW-CC-Date=20261214T074732Z&HW-CC-Expire=31536000000&HW-CC-Sign=016BA0F409946B0733AB5105983A0D0E1C8285E449BE604ED7EF68D96C777B43)
 
 流程说明：
 

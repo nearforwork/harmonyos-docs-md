@@ -4,13 +4,13 @@
 
 ## 生成Server Model
 
-1. 右击需要调用的对象类型文件（以"Post.json"为例），选择"Generate Server Model"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/7NlslSFPTLi6oSSwbAIDaA/zh-cn_image_0000002214704509.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF196DCE35E4BFAF9ED28105A8CC4EE482FC79E825B44293C7EB08F036145F8)
+1. 右击需要调用的对象类型文件（以"Post.json"为例），选择"Generate Server Model"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3s8A-IeWQBag_gOLevhibA/zh-cn_image_0000002214704509.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5008F96189B9726A9E0F1CE05A2298D3C35E97FE7E1DF2A6B6A899B44A30DA0)
 
-2. 选择生成的Server Model文件存放的云函数（或云对象）目录，以"id-generator"为例。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8nZ4_0kmT4y3EIFpNnaouQ/zh-cn_image_0000002214704513.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=6993ADB6346B60FC728D59B944E4A79D37B4B4BE9D7F5F38B210551E73A52473)
+2. 选择生成的Server Model文件存放的云函数（或云对象）目录，以"id-generator"为例。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Bm3Ih4hVRVis7WHFN6eLJg/zh-cn_image_0000002214704513.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11058751CB8602121CA17F71656835AE133A3F6EF5A6ABAC501AB013CE217A6)
 
 3. 点击"OK"。 指定目录下生成对应对象类型的Server Model文件，后续您便可以在代码中方便地引用该Server Model 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MT6sldZFSWKUlylnd7Auuw/zh-cn_image_0000002179498268.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5B6D1E4AED5BF18257CB62EFD5B76DC95AE1714BFA5BEE97973DCE7732ECDE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/DjGTHsyCTEGp6j2ecQWfAw/zh-cn_image_0000002179498268.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBE06DBD48D1667F5F2D38E64EDDD8B8522B8ED05B732062DF2B589D1AC715A)
 4. 在云对象"id-generator"目录的package.json文件中引入@hw-agconnect/cloud-server依赖。
 
    ```typescript
@@ -19,7 +19,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/GjjN9y3DQFGiTiTJ5n3R_A/zh-cn_image_0000002308906729.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65E7495BE29D4BC9CCD501440682B02521C40BB53989C3134764F04864206A0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/OaMTC94lSf2nqGSR4NWeYQ/zh-cn_image_0000002308906729.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA74A20C986A5B8B0BA719E9B3B2BFE65CA862EBA43FCB6C5BF1A7E1F141BE3)
 5. 在云对象文件idGenerator.ts中添加如下代码，实现云函数访问云数据库。
 
    ```screen
@@ -51,11 +51,11 @@
 
 ## 生成Client Model
 
-1. 右击需要调用的对象类型文件（以"Post.json"为例），选择"Generate Client Model"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_xphGO0cQfexZUKiuvledQ/zh-cn_image_0000002214858901.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25D151AE972F139E405D7BC0EEA6F00D39503BA82E1D84665F5C31F48C99662)
+1. 右击需要调用的对象类型文件（以"Post.json"为例），选择"Generate Client Model"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OgJKawU9SK2yA2ECQ1-8Gg/zh-cn_image_0000002214858901.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC51A27E101A0CD11A10723E6F50AE84697FE1DFC3359D4B2FD32923FFB53429)
 
-2. 选择生成的Client Model文件存放的端侧目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_Hao3OvSQp6dkbAociMo3A/zh-cn_image_0000002214858897.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED75524FC1DB7E80BC12F2847DCBB426545F8EE3E9C8CC3C9DC24113E28EF10)
+2. 选择生成的Client Model文件存放的端侧目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zvCVY8eiRteXIR8Y903_ow/zh-cn_image_0000002214858897.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D39ACD5801A4DF2732F513C3F8727BAD0625AD2F4C36A264C1DFBB7B16422D65)
 
 3. 点击"OK"。 指定目录下生成对应对象类型的Client Model文件，后续您便可以在端侧代码中方便地引用该Client Model，具体可参考端云一体化工程初始化代码中的Client Model示例（"ets/pages/CloudDb/Post.ts"）在CloudDb.ets以及DbInset.ets中的引用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0CG7PAe8QVKwr0lLEZU5_w/zh-cn_image_0000002179338564.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE20760EA56787C839CB743E898E8CF5176EFD068D70E2BC4E17BCFDFFD3711)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Yw-AxTgnRaCIIHGTii_pwg/zh-cn_image_0000002179338564.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=053EB4557CF0011784F1F2AFB1F8F4FC2FFC5B148641F273C39AC55CEE409C8F)
 

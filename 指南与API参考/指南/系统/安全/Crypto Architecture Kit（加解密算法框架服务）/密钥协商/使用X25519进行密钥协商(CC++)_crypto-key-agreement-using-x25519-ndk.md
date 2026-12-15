@@ -1,5 +1,7 @@
 # 使用X25519进行密钥协商(C/C++)
 
+从API版本20开始，支持使用X25519进行密钥协商。
+
 对应的算法规格请查看[密钥协商算法规格：X25519](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-agreement-overview#x25519)。
 
 ## 在CMake脚本中链接相关动态库

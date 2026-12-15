@@ -928,7 +928,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 通常情况下，您首先需要在签名配置界面或工程的build-profile.json5文件中配置签名信息。例如在**文件 > 项目结构 > Project/Product**界面，分别配置default、productA和productB的签名信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/lCHAG6m-QE6Z3eDvGvSnOQ/zh-cn_image_0000002827191251.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=51470132C4C4CB5EE15A65523B0D4F7A8B43D6D162B112F17027F030BD1AC12E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/VuoB872PTPCnC9Aw4QptOQ/zh-cn_image_0000002827191251.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE2CD18D068BC06E46500F441783C0C79204EB5FFBDE4548E3B5AF6F9F40EF9)
 
 签名信息配置完成后，再添加各个product对应的签名文件，示例如下所示：
 
@@ -1087,13 +1087,13 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 每个target对应一个HAP，每个product对应一个APP包，在编译构建时，如果存在多product或多target时，您可以指定编译具体的包。
 
-单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/OD2ebw4XS6qulQIlJhj4cA/zh-cn_image_0000002798751328.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB174F5F464666F7973918AC769A9DC607A9A86B1D28D711C7D4B864D27F6B6)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/D1KkeCvvTmOrYvm7ML4poA/zh-cn_image_0000002827031301.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDFEDAB94C34FD9C5FEB8453340251DAD9C631800733C84EF2F7EA1954B19F4)，选择**Product配置** ，指定需要打包的**Product** 及**Target** ，然后单击**应用**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
+单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U_fUZdDiTfa6gkjBMfoqxQ/zh-cn_image_0000002798751328.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E930E58842745DF3D97211FC6787060D31DB2FB99B335E3908B622FCA5B572)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/necBOidOSka-_MNZ6s0HpQ/zh-cn_image_0000002827031301.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C345389CA8EDF56646CD073AED2648239FC5BDA932E03F7C1700A198E06B805D)，选择**Product配置** ，指定需要打包的**Product** 及**Target** ，然后单击**应用**保存。例如选择"ProductA"中，entry模块对应的"free" Target。
 
 * **Product**：选择需要构建的APP包。
 * **构建模式** ：选择[构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-compilation-options-customizing-guide#section192461528194916)。
 * **Target** **选择**：选择各个模块的Target，该Target需要包含在定义的Product中才能选择，如果未包含则显示"No Target to apply"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9uNNj9peRVOH2NIUlG8utQ/zh-cn_image_0000002827191255.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72F5F136CB41206949E16BC073F1A9AD49A2109F65021A6BCE7093E7E570D45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/oCpVox4ATrGRAwRoxEOjPg/zh-cn_image_0000002827191255.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DAF530C901032A5C40F9FBA277E7DA052D05CB520477AD940F85B24BE9DC62)
 
 然后执行编译构建APP/HAP的任务：
 
@@ -1102,16 +1102,16 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 如果想将某个模块下的指定target打包生成HAP，可以在工程目录中，右键点击模块，选择**构建模块**，此时DevEco Studio将构建生成模块下指定target对应的包。例如，按照上述配置，此时DevEco Studio将构建生成entry模块下free的HAP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/hfgvUfSrSt28iOMdY8xFgA/zh-cn_image_0000002827031305.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8C42C996B8F37D04332CE5B198287AB57877199F256B8E91D2ACA354D817D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/D2YNpu9tSuqipuzvXbgX3Q/zh-cn_image_0000002827031305.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3609B45B75652D2E93E806443A335F978046A93B2A287C3B3F52A17B8F4AC915)
 
 ## 调试和运行指定的Target
 
-使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/a929fiPdRIOQ0OO47KAOkg/zh-cn_image_0000002798751326.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDFB8236992E77D0D996FF1D8EDE098896C358D151746AD64D5EDBB0C1A1226)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/y00xYrwRRoiTvmGPZEKYuw/zh-cn_image_0000002798591408.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FFDF7252C005347F156C853FD2ACF7B7AC1DA557E7FE04C21CF97533F4DA568)，选择**Product配置** ，指定需要调试或运行的**Product** 下对应的模块**Target**。
+使用DevEco Studio调试或运行应用/元服务时，每个模块只能选择其中的一个target运行，可以通过单击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Pmdn_P9vS0KLd2Bekec01Q/zh-cn_image_0000002798751326.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=516F5D300DBC95892DA9AA3A7F3223BF2AABC7F11D788AFE63D72EF91C043B83)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/BrB_1qgNQ3yRjhDFZc8BGg/zh-cn_image_0000002798591408.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2436F0B0C5B3AC1296284714CB4DDF16982783A2946C073A110D24FFC03FDC)，选择**Product配置** ，指定需要调试或运行的**Product** 下对应的模块**Target**。
 > 说明
 >
 > 在选择需要调试或运行的target时，需要注意选择该target所属的Product，否则将找不到可调试和运行的target。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/66fBipSmRRmSrpQvXDXO7g/zh-cn_image_0000002798591410.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA656C3C4F9E0D15D30DC58AC711A204E9F3A54BB04C6EBAD7A5AA66BB0EE2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4w5OZe38RIGwh6A-WfmgMw/zh-cn_image_0000002798591410.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=061106075CB2382DDD626A064EB812A90EC30A56122B0D984D147296B1C9D5A0)
 
 ## 多产物构建target
 
@@ -1159,7 +1159,7 @@ APP用于应用/元服务上架发布，针对不同的应用场景，可以定�
 
 多个target的优先级顺序为：align target > 命令行指定模块target > 父级模块target > fallback target > default。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/jfX9SpiBT2-yqlZEQWbpaw/zh-cn_image_0000002827191253.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=63201810B4D898885555EC1DC4AC06BD156298A460B4C356D1B575CA99431731)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/_9Olx8XqRZeC18uJrgwcnA/zh-cn_image_0000002827191253.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6EB56AD7C8AA72CD33C6EE397A8ECD29B715EE60EC74FFB39CAE900C3EDA776)
 
 举例说明：
 

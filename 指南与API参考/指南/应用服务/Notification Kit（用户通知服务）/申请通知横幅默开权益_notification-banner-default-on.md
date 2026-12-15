@@ -4,9 +4,9 @@
 
 申请通知横幅默开权益存在以下限制:
 
-1、应用限制：该权益仅对工具类、商务类、效率类、金融理财类、教育类、生活服务类、旅游类、医疗类、运动健康类应用开放。若您的应用不在上述类型中，则不符合申请条件。符合上述类型的应用，请在线上申请时一并在附件中提交应用分类截图。应用分类信息可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)网站，在"应用管理"页签中选择"应用上架"->"应用信息"查询。
+1. 应用限制：该权益仅对社交类、工具类、商务类、效率类、金融理财类、教育类、生活服务类、旅游类、医疗类、运动健康类应用开放。若您的应用不在上述类型中，则不符合申请条件。
 
-2、场景限制：使用场景如下，申请后仅在以下场景中使用该能力，且申请时需提供相应功能截图/示意图：
+2. 场景限制：使用场景如下，申请后仅在以下场景中使用该能力，且申请时需提供相应功能截图/示意图：
 
 (1) 用于展示用户需要紧急处理的IM消息。
 
@@ -16,28 +16,26 @@
 
 (4) 用于展示用户训练提醒或目标达成。
 
-3、在"新建业务申请"窗口填写申请原因，上传横幅功能场景截图和应用分类信息截图，然后点击"提交"。应用分类信息可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)网站，在"应用管理"页签中选择"应用上架"->"应用信息"查询。
-
 ## 申请步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择"应用管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ws70QeT9RRWUNSD_YVsaqw/zh-cn_image_0000002801148318.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F0BE249E9AD2971FF12211EAC90B5833685D525D01C0A33ECF0A676EA35D916)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6Z1aW-5xTrWg1X7xc02DsQ/zh-cn_image_0000002806146518.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=4538C27E287552B5840C8EAA22E3C2309B3EB3CFC1577C981E01CACC8D4D440A)
 2. 切换至正确的项目，在项目下的应用列表中选择需要申请通知横幅默开权益的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/AQGOXBAGTEW7u1372s8Ang/zh-cn_image_0000002829708173.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF76149389DFC23BBB71FB24204ED5EECFE757449D15D5742BE3498301417E96)
-3. 进入"开放能力管理"页面，点击"通知横幅默开"的"申请"。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/l4horWZBRd-k0wEjXY3axw/zh-cn_image_0000002834386277.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=7125DD3B59F56E49CF3801ABDF34F76B1D27C81DCCC8290655577EF296F6A48D)
+3. 进入"开放能力管理"->"开放能力申请"页面，点击"通知横幅默开"的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/zMX3IxwfR12On2Lhmfy9hA/zh-cn_image_0000002829748115.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=65CB298718CF9E7D9FFDA32D25798163978DC7783864AA8C3FEFD0EC52DC0F67)
-4. 开发者可参考"申请原因"中的模板，提供申请必须的相关信息，包括应用介绍、使用场景、申请用途、附件、承诺信息，然后点击"提交"按钮。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bVK318MMTYS9ou1OteyI_A/zh-cn_image_0000002805986590.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DEF817BBF2DC8C6C9C956DBB97A9FBA7269A94CBF953F6CA408ECED5AB5D10A)
+4. 在申请页面，请选择您的使用场景，并上传申请原因信息以及横幅通知的使用效果截图。然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/cz_hc33URW6MwMlwo0yMEw/zh-cn_image_0000002801308260.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=35910D232CFE9D1B313C230BBDCEEF9C1A15D33A809429DB1A28C3E2A41E098C)
-5. 开发者可通过互动中心的"服务申请"消息获取通知横幅默开权益申请结果。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/kG1bo7ntSp2oSwCnN9dsOw/zh-cn_image_0000002834466273.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB6823843D5F4BD993EA7041AF35BEF0A03F784C66788993E86F11CAABD3560)
+5. 开发者可通过"开放能力管理"->"我的申请"获取通知横幅默开权益申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/gEaG_1FZScqJOLrOHja1TQ/zh-cn_image_0000002801148320.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD2A52D384C1D849B8EEA203CB26A1BB53B3227319A5B1A635C2A510ED2B47D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/7wH-WvFxRy-ab-uKca3dAA/zh-cn_image_0000002806146520.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=854C0604A2DE0F9326EFAD603545B42C767C895A03EA6B3BCD5C23F799BEEC4B)
 6. 通知横幅默开权益申请通过后，须在"开发者管理"页签下左侧树形菜单的"ID、证书和Profile"->"Profile"菜单，点击"添加"重新生成Profile文件，并下载Profile文件到本地，然后在"[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)"时，须将该Profile打包到应用包中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/dgnsHjY9QICxTq0JHG-cww/zh-cn_image_0000002829708175.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB1F7541F5810E1A035CF60BE747F0FB983382A56B40503444C4C71A669F1BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/laEUGYqcQi6o6AYqAkq9Zg/zh-cn_image_0000002834386279.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4379A3BAA6DC0F75C6DAD7660B2B7F1652F66AF4359B67CE544EA3F12C4256)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/3HWMJqbRQgifsOoztIMOQw/zh-cn_image_0000002829748117.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDAB4D7538F6D48784651F17B81B6265FD447E7CBAEFC922F0B834D250987D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-a0FQXmCSdGm4Iui4U5N7w/zh-cn_image_0000002805986592.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=44DE4E01C20C1BB8185BE2ADECD5EF543A508364523277126DD61ADE4B352DE5)
 

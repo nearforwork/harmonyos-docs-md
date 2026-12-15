@@ -18,7 +18,7 @@
 
      图1 resources目录结构示意
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/h0j7zIf5STu6jvDjzZfeXg/zh-cn_image_0000002829746845.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EB61A902BDCAD77ACD1DCC48C4F769381A89422529FA74853D0D2C230D6AAE3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/mvGm2qgqT8iLVgW42S3Aig/zh-cn_image_0000002834385017.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B17FD343564C611872FE22EB5746EA174985417CEE94ACFC029ABD67337B8B)
 
      例如，开发者可在这两个color.json中定义同名配色定义并赋予不同的色值。
 
@@ -193,7 +193,7 @@ onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 
    * 如果应用工程dark目录下没有任何深色资源，则系统组件在深色模式下仍会保持浅色体验。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-Qm8W_rCSY-IIXcad7X2HA/zh-cn_image_0000002801306992.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE97773B22B93AD4A95F6CEE71A6DFCB6119BD3A30A00C4A15AE362071E322B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/mR9R3k86TgeANBqrYfO7tA/zh-cn_image_0000002805985324.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C80BB0129CCFABE3CD2C4C7D340A79AA1D0AB882A0AA9E78D7DBD94138591C)
 
 如果应用全部都是由系统组件/系统颜色开发，且想要跟随系统切换深浅色模式时，请参考以下示例修改代码来保证应用体验。
 

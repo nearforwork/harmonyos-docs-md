@@ -1,5 +1,7 @@
 # 使用DH进行密钥协商(C/C++)
 
+从API版本20开始，支持使用DH进行密钥协商。
+
 对应的算法规格请查看[密钥协商算法规格：DH](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-agreement-overview#dh)。
 
 ## 在CMake脚本中链接相关动态库

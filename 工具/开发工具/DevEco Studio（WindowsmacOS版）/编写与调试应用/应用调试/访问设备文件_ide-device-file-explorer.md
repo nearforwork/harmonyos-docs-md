@@ -22,7 +22,7 @@
 
 1. 在菜单栏单击**View > Tool Windows > Device File Browser**，打开Device File Browser。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/PCZT9e7wRwqMD4Mejyna1A/zh-cn_image_0000002821742831.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA02F4A248CCDBBBA236238B0F6B17D2DB65F875B3FB1094B2843065D048338)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/QIrNEaj8SoODRDUUIDmuuQ/zh-cn_image_0000002821742831.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=814B5966C21A780BD16843126F36BB35227E8B30C1E6195B24511AE1DC840F66)
 
 2. 从下拉列表中选择设备（设备需已连接）。
 3. 选择设备后，显示文件/文件夹列表，可进行以下操作：
@@ -42,7 +42,7 @@
 
 Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory)、一般暂存区目录、日志目录、设备公共目录、媒体库目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/r2GjoSmzQ1-zggrgxt2Aaw/zh-cn_image_0000002792862936.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=31315293499E512FDDD624F1ED91EEEBFE0344342FD1CA737BF813082E1CD364)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/U2-KVuFQRGusfMNK0ISFIw/zh-cn_image_0000002792862936.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2665FE48E29611EDE10D69147BDBFA5059181D592682541EE24D135E3285AD67)
 
 ### 应用沙箱目录
 
@@ -52,7 +52,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
   普通文件视图将按照设备的真实物理路径显示当前设备上的文件结构。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/p4oSbcbrTwefiYQzBLMyDw/zh-cn_image_0000002821742853.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28293EC4F705C342A01E3FF82F15A7AD51A0126027B1C2F8D0D3A7F2782D721)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/HryC0SzERaC7Z74cPj9dLw/zh-cn_image_0000002821742853.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=93555FF33235C7F2D06EE93D1D3B72B3C893B5585B6F409E7FD71160BBE6BA22)
 
   应用沙箱在设备上的物理路径位于/data/app/{el1，el2}/100/{base，database}/{packageName}路径下。
 
@@ -63,13 +63,13 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
   应用沙箱视图会展示所有debug类型的应用，按照应用的沙箱文件路径显示应用的沙箱文件结构。
 
-  从DevEco Studio 6.1.0 Beta1版本开始，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/nFaY0CkqR22Yo-NDJDA_lA/zh-cn_image_0000002821822853.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DD2B83FCD1299D2E7688CF8B42EB19A9395442C783D1353D89C22AE3A83A2F)即可过滤出当前工程对应的沙箱目录。
+  从DevEco Studio 6.1.0 Beta1版本开始，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/MMVt0hWFS6-3DCqdTjmeAw/zh-cn_image_0000002821822853.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0D50616DE6FC6B7B3527E518F3BE7A1CD0A1A058D1F97E7252A7DFD71B68A2)即可过滤出当前工程对应的沙箱目录。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jrIsxZaQTIuE6nI8lECPRw/zh-cn_image_0000002821822855.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE8FAC66676893FC4424E3565A84263FE5F33BE90B7066DB68233138B57A9C31)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vkEeomScQuuWrlW2cARO5A/zh-cn_image_0000002821822855.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1B825EEE09CDD25E973206C4E1575AED7497686846A75EA1ACAA2ACD03B158)
 
   API 15以下的版本，当需要以沙箱视图查看应用的文件结构时，需在module.json5文件内配置ohos.permission.INTERNET开启网络权限，卸载并重新安装应用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/mOuFNd8QSZytshgDSO4YSw/zh-cn_image_0000002792862926.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=577B0C17190BF3D94E413DFA873488EBD598BEA14D36469A374026883101366B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/HkT3S7pGSi2it-ss7RSFvA/zh-cn_image_0000002792862926.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BAF77AD07A03C52B6F001D65712237336738A781BB0314A8A5EB55F5FED13C)
 
   对应于物理路径，沙箱路径为/data/storage/{el1，el2}/{base，database}。
 
@@ -81,7 +81,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
 一般暂存区目录位于/data/local/tmp/路径下，支持新建、删除、上传、下载操作，在DevEco Studio进行调试、测试等操作时，将在此目录下生成相关的文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/jmFRQGKWRJuuSEPmrqv47A/zh-cn_image_0000002793022894.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A2B3BDCDF686772A40B07B410CF61A7BA840E609F2CB898219CDE72E2FB7FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/jWhiL0ppQ028W9RxDbpatw/zh-cn_image_0000002793022894.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=447A2A54C1F4F7FB6AAA6CB403AD54348D99D4E82FFAB4130A285C0E81780507)
 
 ### 日志目录
 
@@ -89,13 +89,13 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
 当需要查看历史日志时，需要将此目录下的压缩包文件和数据字典压缩包文件hilog_dict.XXX.zip下载到本地计算机，然后使用[hilogtool工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-tool)解析出对应的日志原文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/5dYxW-CjQVmSSylHeZ9YfQ/zh-cn_image_0000002792862934.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=85831B17ECC0CB57A09F4A07F9D2B0563F0E81F5A82AC3BB251DD216F142ECB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ed3GUqJHQyuFKxAP6M2fZw/zh-cn_image_0000002792862934.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1473401C4F68D4DD7E59B5DA65EA086A6AFB79258369BC164E389B8AB15AB8)
 
 ### 公共目录
 
 用户的桌面、文档、下载等公共目录位于/storage/media/100/local/files/Docs路径下，支持删除、上传、下载操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qsvtgosDTTOipCalKi7bIw/zh-cn_image_0000002793022906.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A0594711A7118E1878F6C2068F7C830284F9087856E0833EE2FD4507E701B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VKVjtvYwQZ2-AKFFx1P-6g/zh-cn_image_0000002793022906.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F33C605C58473A8BB25867CA145389EE35F7C4672D9CAAB322CFBFA50BA5E0)
 
 ### 媒体库目录
 
@@ -104,7 +104,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 >
 > Wearable设备不支持媒体库目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/R9n4R03pRZKfnWq6eCmXaA/zh-cn_image_0000002792862928.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EDB85ADB932F6572FB7A5B42C34ABFD2C2769EAFD6C674DA9403249802E72E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/n69e9dnjQmiEmu7tfAaQ6g/zh-cn_image_0000002792862928.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5BE94D8CDE4C03A6442764A56463055EEF96B9ABF2C38BDC44BC213447ABB19)
 
 ## 特殊目录
 
@@ -121,34 +121,34 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
      hdc shell hidumper -s 1201 -a "-p Faultlogger"
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jPMYs5AQQ9-iFQ2rDyySAA/zh-cn_image_0000002821742843.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=91128BAF63F03CBA87A4F6DE8E936D2C6FE0E34A237D4BE96549AC214839FA9F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/TnNloRfyT52aYDBDvNtFyw/zh-cn_image_0000002821742843.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EB18E4FF6D4AE46912311094E0F99AA2AFBB5485F38C92EE72DCFCB4814558B)
    * 设备版本为5.1.0.54及以上时，崩溃日志文件名时间戳新增了毫秒级信息，执行以下命令。
 
      ```bash
      hdc shell hidumper -s 1201 -a "-p Faultlogger %s -LogSuffixWithMs"
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/6CBgCqNARM-Wc2lpewmiLw/zh-cn_image_0000002793022904.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEEA7BCB6561720CDBEE1F3D03709474E579E3E2341504ABB25F01772764A98)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_WO9GaI9Qwqw__vJXKubeA/zh-cn_image_0000002793022904.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C884C6C57C4A9F8A2E73D7A50392F6C4503FE4F3B920EC6C479F0F363DF373)
 2. 执行命令，查看指定的崩溃日志文件的内容。
 
    ```bash
    hdc shell hidumper -s 1201 -a "-p Faultlogger -f {filename}"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/v6U1cAhtTLaglyeOmq1GzQ/zh-cn_image_0000002821822851.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23AA4A85E548350865AAE3FF019B5356946593CB3D431EEAC717DCF4EDD8452)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/19h16330QCqty4kQLCCArQ/zh-cn_image_0000002821822851.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=08497E4AC882A22637E7F6277408A6B14D27EFEF44F2578A9FBD3523AFA84BF4)
 3. 执行命令，将文件保存到本地计算机指定的路径下。
 
    ```bash
    hdc file recv /data/log/faultlog/faultlogger/{filename} {path}
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/VgUt6XpXRzWe_DLJ8xVl-Q/zh-cn_image_0000002792862956.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D67BA104F3BB1E539CAE5499B100A698E467F22E6168B0A9FF0D7764DAB5143)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OGZFZOSLQK-rZLHvHN9cUA/zh-cn_image_0000002792862956.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B12440FD5950DC91B48040E0E3F93550B94196C053098D990B2EC67B57F378)
 
 ### 图库目录
 
 图库目录中保存了录屏工具、照相机等系统应用生成的图片、视频文件，可通过以下方式将文件下载到本地计算机。
 
-1. 在图库中查看文件名及后缀，例如a.mp4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/5vK2L5HqTR2A30f2e--aug/zh-cn_image_0000002821822857.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=169BE5C152C953F6D32FB5D3B9932FAA2CFA5FDBF9B2F39BF630F1C6C710FDF3)
+1. 在图库中查看文件名及后缀，例如a.mp4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Rzs3ZlN7QDyw72vebIKKzg/zh-cn_image_0000002821822857.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=80424C8B8A3C6131A33C99B6EF00D6074D7F12B366ECF54DFED724EBDB046696)
 
 2. 查询文件路径，记录为{FilePath}。
 
@@ -156,7 +156,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
    hdc shell mediatool query a.mp4 -u
    ```
 
-   * 如果查询的结果中包含uri字段，则返回值第三行对应的文件路径不允许直接下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/KHUN3CppSkisb19EkfUVsQ/zh-cn_image_0000002793022908.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=76A2019497542BF2FC43EF227104D42FD406EFC7751E7944EBCC395001EF5E29)
+   * 如果查询的结果中包含uri字段，则返回值第三行对应的文件路径不允许直接下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/P-L1w6x4TvSGhJgG4Lu51Q/zh-cn_image_0000002793022908.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3295D0272DAAB304BC745EC93F329EC011B4432CAEDA378B809CDB01807405)
 
      需要再执行如下命令，指定该uri，将文件复制到有下载权限的路径中（如/data/local/tmp）。
 
@@ -166,10 +166,10 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
      命令返回值第二行即为文件路径{FilePath}。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eE6UBlYESeSGD1kjCfwP2A/zh-cn_image_0000002793022910.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA3A18BF3B6DC9CE88FD75D4D127348D1A97799078D3AC01E998E489BDCC33D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/o6DN4qnUT76nrG85bt4vhw/zh-cn_image_0000002793022910.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10E709F72C4223DF3466419CA6F9211F0CA015E5E42FB2445CE9A5450827C78)
 
 
-   * 如果查询结果不包含uri字段，则返回值第二行即为文件路径{FilePath}。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/_daHpdT8Q4SMoTwd07xiGg/zh-cn_image_0000002821822861.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD2208E9108BD9FD1182BFA5E7F89701CB9CCECC2EBF4F923086902F31833F8)
+   * 如果查询结果不包含uri字段，则返回值第二行即为文件路径{FilePath}。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KhWW0w36QVWj5SGA03EEJw/zh-cn_image_0000002821822861.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=7260D817D9B862ABA49E782B7603CFDD270FE7D9577CAEF113D9386D6AB5204C)
 
 3. 指定上一个步骤中获取到的文件路径{FilePath}，下载文件到本地。
 
@@ -253,7 +253,7 @@ Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](h
 
 沙箱视图下，打开沙箱文件夹时报错：[Fail][E003001] Invalid bundle name。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oIQBaG6aQBuljcsgM77Syw/zh-cn_image_0000002821742841.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD241148CDF1728DF0D34AA14A74492FB826D9BE57F05AD92BFE8E16DC183C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/xoYGQU3RQSyTvz0ip2WJEQ/zh-cn_image_0000002821742841.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=557D74EB723F8CF178AC42B614F5653FCB5739B43B3F168DB3DE7E1F6FA20AC6)
 
 可能是以下原因：
 

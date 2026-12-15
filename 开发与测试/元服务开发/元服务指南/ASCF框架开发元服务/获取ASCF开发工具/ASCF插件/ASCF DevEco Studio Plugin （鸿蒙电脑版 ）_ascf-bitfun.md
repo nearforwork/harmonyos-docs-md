@@ -21,11 +21,11 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 3. 点击左侧面板中的插件面板，点击"+"号选择插件，选择下载的ASCF助手进行添加。
 
-4. 在侧边栏出现元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5uYzbMsZRsqqr0Tovj3sTQ/zh-cn_image_0000002800557156.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D9E12DDF0B5CF1F3239CDAAEB3E083BBC4CB7FF8CF17C2692E9FBFF35ADAB5 "单击放大")即安装成功。
+4. 在侧边栏出现元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WrVIIqyWSuesKmNevIlddg/zh-cn_image_0000002835422855.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA02AC3EF16645D96F254805D772A606E57F7FFFBBA7E155516720D6F883300 "单击放大")即安装成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/EGlS-60YTzSpRXBemHv19Q/zh-cn_image_0000002829236965.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA777E2654D26343E929C7BA8A54DF637F69EB2FD01F66AF203EDE7E8A2AFF8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9ynyK4VMRYO8NvfjPcEAzg/zh-cn_image_0000002835582837.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8524196AAA1CBC390E18B40581D32C4C9F102E4426C09F18CDC4A30405386397 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/AP97nGnWQmmj4R2Dt3MgWg/zh-cn_image_0000002829117031.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED539B1B28310AD87685A789C6222B3BE586A50009372BFE4E90E40D98E3A85A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FMmnpRvRRMu9NAhIpg3fzQ/zh-cn_image_0000002807143192.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B12EA957242F53317677A25D97DC1138C90D178C9069E44F41425E9F424507C)
 
 ## 新建/导入项目
 
@@ -33,7 +33,7 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 1. 点击新建项目按钮，打开新建项目页。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XK1YB-qYRHiUxq4ZB-aZqg/zh-cn_image_0000002800717094.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE540B15F0940C9C4D1F6ECF45C08788F2FFECF31FE36CE9FEFD4128827B855 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/5BOe_rNJQO-53mDvTeoL6A/zh-cn_image_0000002807303126.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=874CA37D44FB9EB8FEA20E436F5235D6361A41670CD3B165D9BA7098D8B76264 "单击放大")
 2. 按提示配置项目信息并创建项目。
 
    参考[ASCF助手配置项目信息](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#新建项目)。
@@ -41,9 +41,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
    构建元服务需要先配置好签名，可以使用自动签名或手动方式完成签名，详情请参见[签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/cEqoWeP4T6adtRh-9mzegw/zh-cn_image_0000002800557158.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=870082A8ED7A74E3DA40AF48C9F06FA1BC6B80A4DB12913BCADB0968071F9C5C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4s5CFjsMS6qfaQdssloBuQ/zh-cn_image_0000002835422857.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D155F730BE3BBE1B2D4290A3EAC496DCB1A2FF4130D7A92B9240209B43567F4)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/F-jVQTkoR66fixda3hATug/zh-cn_image_0000002829236967.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C496F51A4EE60EB27B21E2C451D7AB4D1F7254462227A6664E404EBAE88FB01E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/HtZj9K96SJiYoabuBO28Pw/zh-cn_image_0000002835582839.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=765241EB8369A2CF100C84B57E1FAE6B502E828E63071AF294BF720E3A7237B4)
 
 ### 导入ASCF项目
 
@@ -55,9 +55,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 2. 点击转换按钮，选择小程序项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6_eZRfM1RreYWY08PebafA/zh-cn_image_0000002829117033.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=143B75F4AC96FDE55763F242B8534A790ADDE54061847AAE27D27AFA11B57BF7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/fX5-hDIjQ_KkQZ1oNDLzSA/zh-cn_image_0000002807143194.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1B3BA9361E91E062085BDAF5CAEFC9A9821EA978750EE8568BAE86CCBB3681 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/qEyZwOJPQlmvSYl2sex6eg/zh-cn_image_0000002800717096.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=74CE7D6B09A3DCACDA2BC9E8F26B1C6386CDE286A38024BFBB6D393A13F23E44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/rQwCC4TAQUqxLYQSZmIrxw/zh-cn_image_0000002807303128.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AA99CFF3C4614D09E2E0B5BDA48E541AF702FCD215F8DDF0BF26B992C194F57)
 
 ## 开发指导
 
@@ -76,13 +76,13 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 鸿蒙电脑版DevEco Studio支持在PC上运行元服务，无需额外的设备链接。需要先在系统设置中打开无线调试，然后重启ide。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ayeshkClSQeQ_lOT41Ad_A/zh-cn_image_0000002800557162.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=27CB9DFC44B998C72588613025B7A8812B67450E0D84EA3FC573417F89A31F9F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/U8avqDEYRVS3Stv-cvAIPQ/zh-cn_image_0000002835422859.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=55931D64B1522CCA14744697745A7D04DFDC8B81B24483A88F3A43A8D7CA9A13 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/vL5HbapvSca872SN9oLb5A/zh-cn_image_0000002829236969.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF19C5CAC0895501FE787A33EFF9F66A20AF4F495095792EC3BBD6FD0BC2BDC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/IjmucztZRvybVi4HccnvZw/zh-cn_image_0000002835582841.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D014135F7FB3740A96A3BA5F331E5AE1CA737A734DFD3EB0551C3657D0FFFE4D)
 
 可以点击鸿蒙电脑版DevEco Studio下方运行按钮，编译元服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kA0VgZzSQYWfa18Cb1Pmeg/zh-cn_image_0000002829117035.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43EF7D3343378C436261878BD7D5C2EEDA7658CEB388FCB7FD87DF8E65E4524)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/fMS_Np6dS822vhZw4zN8wA/zh-cn_image_0000002807143196.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A193605BA2421252EFA9A63737F6B7AA32C24B5335A0CD99EBA77AD6466974B5)
 
 ## 功能按钮介绍
 
@@ -100,7 +100,7 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 按下快捷鍵Ctrl + Shift + A如图所示，可以执行ASCF相关的命令。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3bX5dZlSTAiDapFpNm_cDg/zh-cn_image_0000002800717098.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=5035D3213148B8D6B87FB8200C65F11797B48EF2EF5F4475455E2384ECE15869)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/qD6kmu5wSeeVCZ2fsRM86A/zh-cn_image_0000002807303130.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D061127318E89ED3DF26ED4E4E3D097B530458E81B9F815EFF8EE2F5B1A61BB1)
 
 ### 插件内置命令
 
@@ -108,9 +108,9 @@ ASCF DevEco Studio Plugin 推出了适配鸿蒙电脑版的版本，旨在为元
 
 ## 插件配置
 
-可通过点击左上角图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/wafR-iGeShiEhhw7dF5YeA/zh-cn_image_0000002800557164.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0540D12E8E7284C69B2F0C907EF1B60D736D50A82A84FDB91DB54E85D447F587 "单击放大")选择"设置" -> 在搜索设置中输入ascf，可设置ASCF助手插件的行为。插件配置同[ASCF插件配置](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#插件配置)。
+可通过点击左上角图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/PlUKtlJ9QEenEOsKm_tqLQ/zh-cn_image_0000002835422861.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F84533EDF64E2D9037A2CEB19FFB296DB46A7EF9CAF7BDC25D04B577290C72 "单击放大")选择"设置" -> 在搜索设置中输入ascf，可设置ASCF助手插件的行为。插件配置同[ASCF插件配置](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/ascf-assistant#插件配置)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/-sD7k-BrTLO1ZTYni61iKA/zh-cn_image_0000002829236971.jpeg?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=978333869A66EB26E88BDE26A3B309788D844E478DC1FCC5E29BDBBB429B6874)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/okME70ngSMaHAoGsRrrJpg/zh-cn_image_0000002835582843.jpeg?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=86212EE629FB916F589E85A5C35FEB9025E50E721136BF5A7A6E3DEBA7980AAA)
 
 ## 功能限制说明
 

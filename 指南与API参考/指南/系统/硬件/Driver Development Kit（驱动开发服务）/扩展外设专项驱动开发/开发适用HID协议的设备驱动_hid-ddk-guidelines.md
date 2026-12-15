@@ -23,7 +23,7 @@ HidDdk（HID Driver Development Kit）是为开发者提供的HID设备驱动程
 
 **图1** HidDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/dmmBbWHRQmWUsNrcI8L1tg/zh-cn_image_0000002829707461.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E720DFEDEB34107D050C585C6D10C95304BCCE03FD54911D44B7ACE893A247)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/821RBwpKTe-4Bmi10xAZbA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=022EFB426F4273042D5DC5D9601466D143D8ECAEF4BAF25554E55AF161A0DA9E)
 
 ## 约束与限制
 

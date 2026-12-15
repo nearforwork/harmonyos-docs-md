@@ -29,7 +29,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/YBZ2zYLmQ5aq1ptnw4-rHA/zh-cn_image_0000002801147148.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AAA70DD737B3A8A64F919BD00A0C5A4863EF2AD3045B514E3EA96EE03825E76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/aLj8hvddThSMw5zoJ8BaWg/zh-cn_image_0000002834465111.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45EA8950ECC70D449CFA5F7C1F54208EC712661416123F76EA47BA79372E6D5)
 > 说明
 >
 > * Canvas组件默认背景色与父组件的背景色一致。
@@ -66,7 +66,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/q1YlPFmqQuCReP8h7fUS5w/zh-cn_image_0000002829707007.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBC45931AA5BDDFD538BA52D2B34969BAF722332CA470D7E864994EBB5DAA30D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/kc4mnX5QQLeviiBHEeNezg/zh-cn_image_0000002806145362.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D2845ED99C3B72303A9F68EF6A419164E6D67A4691A0358FBE5EB84391BB676)
 
 ## 添加事件
 
@@ -134,7 +134,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7Nt616mLR3eF6Kg9Sd1tpQ/zh-cn_image_0000002829746947.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F0EC35CFFE2BC70C26D1BD54F0E4DC82CDF73E4A3FD5295CD1E660EB91C71D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/l69DcvJ5RYSXjZEoojLDaQ/zh-cn_image_0000002834385119.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E6CA6A3D25E005C66A8CFE1D2F974F07F085FAB81BFC32789385F58F40A4DE)
 > 说明
 >
 > 画布不支持在onInit和onReady中进行创建。

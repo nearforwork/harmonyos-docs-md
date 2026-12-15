@@ -4,7 +4,7 @@
 
 **图1** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3GoX-TrFTEe3PM0i0-vE5Q/zh-cn_image_0000002829746093.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A3F1828D4D77E1B77915E18CFEBB374F179B620D1BB1E7520D9F3763C68825)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/GiV5lkRWQTeXMJF-LQjw3w/zh-cn_image_0000002834384265.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CB6BAC0B8A9B1E1A96B2E73840A62E814D62D5BCB82EA7D9493495CF0760BB1)
 
 上面的示例中，用户与应用程序的交互触发了文本状态变更，状态变更引起了UI渲染，UI从"Hello World"变更为"Hello ArkUI"。
 
@@ -12,7 +12,7 @@
 
 自定义组件中的变量，必须使用装饰器装饰，才能成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View（UI）之间的关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/2kJ-mOGgTWSDfF2-mPoeYw/zh-cn_image_0000002829706219.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8620076A89A053ED9FA77A570161383981A10EF6F0D79955F0772A478FDFF00F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ldmsYGlATYa4im3Oc0oDxg/zh-cn_image_0000002806144578.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8B84EC9C5B22CB642420DD6C0B7A6C843CB67D0C775B2D7C5B104F5F10DFC2)
 
 * View(UI)：UI渲染，指将build方法内的UI描述和@Builder装饰的方法内的UI描述映射到界面。
 
@@ -47,7 +47,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 图示如下，具体装饰器的介绍，可详见[管理组件拥有的状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-component-state-management)和[管理应用拥有的状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-application-state-management)。开发者可以利用这些能力来实现数据和UI的联动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zzyQp-S0RDaFamC80SAZZQ/zh-cn_image_0000002829746163.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BD635B988E0F35F669ED7FD9E3EF723AB984590F8F9573D97EE502FDD9F7843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/tn_t1mfNT1-egLgQ1AOICg/zh-cn_image_0000002834384335.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFE2A4F43E7FC086AD2C0F544F7D010A68AD8CAA60B79984754503CFB1CF7D7)
 
 上图中，Components部分的装饰器为组件级别的状态管理，Application部分为应用的状态管理。开发者可以通过[@StorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage#storagelink)/[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstoragelink)实现应用和组件状态的双向同步，通过[@StorageProp](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage#storageprop)/[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstorageprop)实现应用和组件状态的单向同步。
 
@@ -96,7 +96,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 在更改对象中属性以及更改数组中元素的场景下存在冗余更新的问题。
 * 装饰器间配合使用限制多，不易用。组件中没有明确状态变量的输入与输出，不利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1NWsRNtkRHivViGujplwMw/zh-cn_image_0000002801306308.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF7B0F090754382C621A301E78ED502B7B710C8B84D4883D5F88D646329DFB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DeXUG-KqRPOtrGkLSm4mJw/zh-cn_image_0000002805984644.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD8F2A872A8E69E171BDBBC58F6EC03251C737CB2F75C144EE8573C02B4ED45)
 
 状态管理V2增强了数据的观察能力，使数据本身可观察。更改数据时，会触发相应视图的更新。相较于状态管理V1，状态管理V2有如下优点：
 
@@ -108,7 +108,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 * 装饰器易用性高、拓展性强，在组件中明确输入与输出，有利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Y-hn-MxfQ32wRHRO5h48_w/zh-cn_image_0000002801146364.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4E47F6D1BCED3450D9B034A158763F04EA02AA77B25E574E44AEA53B762A81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mkpvOzrpSIuOIjprt-k_ug/zh-cn_image_0000002834464331.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F91C41C6A48AC04D258E906740C482244F895A779B77A9F39C8AB2A69D69EC1)
 
 ### 装饰器总览
 

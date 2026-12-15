@@ -12,7 +12,7 @@
 
 一次性订阅消息弹窗样式请参考如下示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/TShyCTLBT8S7A0j_DPggKQ/zh-cn_image_0000002507373129.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1115BFAB3A5F7F9CEAE8BB6BE0F4B29D6594E3B81257EE50BB29229923C9BFD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/JSxtwocERfGtXkL-VEZnRw/zh-cn_image_0000002507373129.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4D2B49C66AF9A55EC4D68A08AC64F2C2B2B5D74D37D0EB8F2225E71891C26E "单击放大")
 
 一次性订阅消息弹窗中包含以下信息：
 
@@ -31,7 +31,7 @@
 
 长期订阅消息弹窗样式请参考如下示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/IP2Cw2ncR5eyuvv1cOiXQg/zh-cn_image_0000002507493211.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC809821BD0A3E37A382168A5E5AAA037880E8C5D394610611276F7BBDC67E33 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Ab49LINxTr6LFavZ1fUPLA/zh-cn_image_0000002507493211.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3428A2F524225ABD9425772842D7D51776E528D7B0DCF5D1D56FCD63E3D783 "单击放大")
 
 长期订阅消息弹窗中包含以下信息：
 

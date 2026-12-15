@@ -44,7 +44,7 @@ struct Index {
 
 预期动画效果：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/cTJVh7LRT2-mp-CBPmtlGQ/zh-cn_image_0000002801146426.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9817F09CCB1494B84A9E4F74141305AEE9720FB025802DBBFDCBFBA16056D9E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/o-p46RfsR4aru203shgO7A/zh-cn_image_0000002834464391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB9638A50212A62082061421C70F58D727157546B402922BF00D62F56783150)
 
 **V1迁移V2**
 
@@ -86,7 +86,7 @@ struct Index {
 
 由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果如下图所示：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rccERO6LSMSAuVb_lfzANQ/zh-cn_image_0000002801306368.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97C258C6318C8ACEBFBDD556E940D916F7B3DC52E06C694B3875ACFCE075FC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/I-KO_GN5STq4TzMtxQPKIw/zh-cn_image_0000002805984704.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE531A196BCF4A7EE9512C030F53B32FF7EA167EBBB84DD7BCAC36C7604CE59B)
 
 ## 迁移方案
 

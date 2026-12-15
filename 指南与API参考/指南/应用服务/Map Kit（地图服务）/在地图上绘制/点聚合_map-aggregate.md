@@ -22,7 +22,7 @@
 
 5.0.3(15)开始，支持聚合标记点击事件监听功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/9dmeyUoLQeCqO0P1zXq2-g/zh-cn_image_0000002829748085.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=39FA06873360B02DF1B94EEABD860E4D319A712846CB6B52E1B9F814B8D90B9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0Px1g-hlSCCE2-oRFNGWGA/zh-cn_image_0000002805986560.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=8186DB78BCA9091175A29DAA3E95BCD5D74FE8ED32A7E48DB1D5B2297836F169 "单击放大")
 
 ## 接口说明
 

@@ -254,7 +254,7 @@ struct MouseEventExample {
 
 鼠标点击时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/2Y4HqQSnTROGDI0acC4yYQ/zh-cn_image_0000002829748593.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5880D8DEB9E882C51988043F8F2F06FA4EB82AA40AEEAA39917E0B4CD38F9049)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/a8jBkRwMRVuiSdYa16uCcQ/zh-cn_image_0000002805987070.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0124FC01DC4A17DCDBA9C7DD41C96701BD3AF3F2FCB35D45449C9D7003BD4E03)
 
 ### 示例2（获取当前帧历史点）
 
@@ -339,5 +339,5 @@ struct GetCurrentLocalPositionExample {
 
 鼠标触发事件时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/AXWq0_7bTYqC9phmpogLNA/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0A0D1D8946949C065F305EB5D31225342B9808B178499E406A6EFE48DD73EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/X2v3sIYzTM6UUgCe-Spaig/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FDD0764EDEE4B6B2F98B56E8014C7180B079EFF02304F0B29BF37262AD03EA)
 

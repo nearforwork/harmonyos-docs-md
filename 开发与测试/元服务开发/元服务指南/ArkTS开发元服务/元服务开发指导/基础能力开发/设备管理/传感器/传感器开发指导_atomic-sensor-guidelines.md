@@ -33,7 +33,7 @@
    }, { interval: 'game' });
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rbNoMBBnTLaya_BflV9r_A/zh-cn_image_0000002829750207.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=608D8AF7EBC5B11A33A4FB0FDC3235080AF8C72405C0CEE6A1DC14E7E2C2527F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Ti4TPLjCSnKB967IZfQF1A/zh-cn_image_0000002805988626.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B358EBD8C019935A2D862B33F6B5CD1D87CCF60732C7BBA7E40007B3839EDE93)
 4. 取消持续监听。
 
    ```ts

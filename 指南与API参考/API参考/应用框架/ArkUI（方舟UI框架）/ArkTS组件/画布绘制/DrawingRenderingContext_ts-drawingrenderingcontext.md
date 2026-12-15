@@ -178,11 +178,11 @@ struct CanvasExample {
 
 图1 绘制圆心为(200, 200)，半径为100的圆，填充色为RGBA(39, 135, 217, 255)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/N23OM6QkQYiKUYySsdjraA/zh-cn_image_0000002829749123.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3A5F2522B89E94F51A7D000572B7B426F19C22E2042CF4CD208450CE9B4AF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jya4c_TFRYiSr3szgCfy5g/zh-cn_image_0000002805987600.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF23EA6DFE91EAEDA2D4DE0C03A404D2C7557BA76EFA8A90D55C1D14CD23AC6)
 
 图2 点击Clear按钮清空画布
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Xh3ObhmARvGDIeZLwtDGig/zh-cn_image_0000002801309270.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7F038876D7121599CE322C698B84C35C6592A89D5B55C6E7C2A9AFF4A695053)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/QJoX5HsJR5CB6H08LskiUA/zh-cn_image_0000002834467289.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=795FE306DAD6E66A6561E17E2A4C8DF4E608901C0459C14F35E9B733398A44E5)
 
 ### 示例2（绘制文本）
 
@@ -226,5 +226,5 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RDAs6RX1RE-sYwE0CLYNvQ/zh-cn_image_0000002801149326.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5144005EE718053F67C9FA159978A7D535784D9FC3A791BD27A6B40A9E5D1B65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/qBvAgi6MRSyboHZ-GlvRkQ/zh-cn_image_0000002806147534.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A36E049D5DC343627DCF18EE8618452E9E33E60BFFBCF19AAFD3B027D8808706)
 

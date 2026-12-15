@@ -8,16 +8,16 @@
 
 ### 定位过程
 
-1. 使用DevEco Profiler ArkWeb模板抓取应用内各页面相互跳转的Trace，搜索关键字H:NWebImpl | CreateNWeb无结果，说明应用内各页面跳转时并未创建新的Web。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4XrC9bcqT3qu6ar_IevCuA/zh-cn_image_0000002768118980.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=134A12A51030F0D2530D1A159DDCAE96845C5EAEAE54FC18694B01CAF9147AF2 "点击放大")
+1. 使用DevEco Profiler ArkWeb模板抓取应用内各页面相互跳转的Trace，搜索关键字H:NWebImpl | CreateNWeb无结果，说明应用内各页面跳转时并未创建新的Web。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uguysEEUR86uPq8KehReKQ/zh-cn_image_0000002768118980.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=99311120077D16363E9816213B7A6007347AB1F9A774F81C07179230F66ADA04 "单击放大")
 
-2. 使用ArkUI Inspector发现应用从首页开始即为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vbHytbI7REG07oiSxtTS9A/zh-cn_image_0000002768118982.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C90CE79812070D908D06C1FF199449CC2DCC095C2B7D17835A11F4C68201C299 "点击放大")
+2. 使用ArkUI Inspector发现应用从首页开始即为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JRtF-a6XRaKUEBfElT4bHQ/zh-cn_image_0000002768118982.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=459F5E7C9747A01D7357755BCBB889FF0F8ED272AE7EE4B61473DFBE9C1507DB "单击放大")
 
    使用DevEco Profiler Launch模板抓取应用启动过程Trace，搜索关键字H:NWebImpl | CreateNWeb，可以找到应用在加载主页面后创建了Web组件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/O3hL4onwTI-ZBO52FgQ47A/zh-cn_image_0000002797438939.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A77F66C2DDC546EA30AF09EDFC4AACA95F00CBDF993F1AFEF2DB7E280C8760 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FjJmlEa4Sf6uAOOzudxS6Q/zh-cn_image_0000002797438939.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8D5121975B61CDA807EA36AA05DFD04C32DD7231207D836C62E36171D3CFEC "单击放大")
 
    结合步骤1可以得出应用在启动时创建此Web，后续应用内的各页面跳转均在此Web中完成。
-3. 使用DevTools分析网页内各页面跳转的性能。在"性能"页签下的"网络"模块可以看到存在下载图片资源耗时1秒以上以及执行脚本耗时1.3s以上的情况。是子资源加载、脚本运行耗时导致的页面加载耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yNS_3J_YQRGzPHtpJTKg9Q/zh-cn_image_0000002768118984.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E0A6F079FC2EEBC7DA3D6FB6F3336D92CCF3A726FF5512870B1D2BDF2271C6 "点击放大")
+3. 使用DevTools分析网页内各页面跳转的性能。在"性能"页签下的"网络"模块可以看到存在下载图片资源耗时1秒以上以及执行脚本耗时1.3s以上的情况。是子资源加载、脚本运行耗时导致的页面加载耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VEQOlKmsSNWc87t76MdRzw/zh-cn_image_0000002768118984.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=08C1E06478BFC08760E8457DCA772EE81ABEE28293ADAE42E81D8CD92CD1A98F "单击放大")
 
 ### 分析结论
 
@@ -25,7 +25,7 @@
 
 ### 修改建议
 
-通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-develop-optimization#section11708113212514)提前下载页面所需的资源。
+通过[预下载优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#预下载优化)提前下载页面所需的资源。
 
 ## Web页面内容重复加载
 
@@ -33,7 +33,7 @@
 
 第一次进入Web页面之后，再次进入该页面会重新加载，造成闪烁现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Uz2yoQ-PSJGeWEvpjHKXvw/zh-cn_image_0000002797438969.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=699CD26697E209AE49D5268B488DA4A2B70E23FAC6E737BF4A4A366D9E71453A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/l0w3CpyqRE6Qu1CiLcs7wQ/zh-cn_image_0000002797438969.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=225565DA096769262F2C4089A0BB69FBD866F9D39ED1267EF309C7868B72D197 "单击放大")
 
 ### 定位过程
 
@@ -240,7 +240,7 @@ src/main/resources/rawfile/text3.html：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/uEZ1_9ScTzei44ys97rivg/zh-cn_image_0000002797439231.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F94366CAE6041413380772E957DA23C349C175B042C1CE1689A73B35A035F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/EFH-_tHhTmqB7KA8mC99ww/zh-cn_image_0000002797439231.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E54D20618A418D4EA1E1605D38D18C9EA2205BDEC825B37262770DB1860669 "单击放大")
 
 ## 进入Web页面后，点击返回出现空白页面，再次返回正常
 

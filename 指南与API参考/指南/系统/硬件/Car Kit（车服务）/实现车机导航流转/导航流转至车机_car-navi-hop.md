@@ -6,13 +6,13 @@
 
 * 碰一碰导航流转：用户在手机地图的指定页面中（地图选点页面、规划路线页面、驾车导航页面），与车机中控屏指定区域碰一碰后，将手机上的导航数据流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Pg3UjEo5RniHQekbSk-P0Q/zh-cn_image_0000002801307540.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4780A769618FD1B5F37B15BCF4CCBA96824F7725AE90A1DBE83CBD672998C3B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/hHC-3PrNRwuomIJMCBXU9Q/zh-cn_image_0000002834465553.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62048698E3AE5FA5DE0D72B0C1A05A69486DACFEBAB6216FD668F8778C3B2F2)
 * 上车导航自动流转：用户使用手机地图应用发起驾车导航后上车，手机上的导航数据会自动流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/MxR8Ck0uS9y5rw3wSmVTJg/zh-cn_image_0000002801147592.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D81CD49555A6740790D4D28C6F8432C7406584A2FF626419A5E905CE5B44B39)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gBDk92uLSOizJgazXx_HRw/zh-cn_image_0000002806145804.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=100131BA313F407DEBC8D7E48CB97D40051B29D68070B07C01115801B3687A0C)
 * 车内导航自动流转：用户在车内，使用手机地图应用发起驾车导航，手机上的导航数据会自动流转至车机。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/rmMIu_xASYmrLN8GkxALow/zh-cn_image_0000002829707451.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=867B0C7C2125E09E5D0D431B09B2E6152E4ED969DD270A783778971EE2907A99)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kyRoTVLeT2OrBur35DvO3g/zh-cn_image_0000002834385561.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A25C32DF0DC157BA3DB03555F28CD24CA425C28DD2DBCC48C48D3A7E217EF11)
 
 ## 接口说明
 
@@ -36,7 +36,7 @@ SmartMobilityEvent事件名（eventName）取值如下：
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6RoE7bIJTti_9ehJu6NtSQ/zh-cn_image_0000002829747391.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5370C588DEA1678A86272ED9BC4A0258A7467166EE6654630D6990ED881D4B89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ypGNfcjOT02zaK1gfYKIIA/zh-cn_image_0000002805985872.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD753E53FCE70CBD84092DBF4E7A59D4FD367393D6E309CABFA22867263937B)
 
 ## 开发步骤
 

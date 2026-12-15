@@ -81,7 +81,7 @@
 
 下面，我们将通过图片、时间线及一段示例代码，详细解析请求过程中的关键时间点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/0UIAyxhXRsCKGBkbLYHjUw/zh-cn_image_0000002801147548.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C8FFDDB4FE8344B2E83F591D739DBD7800001073C01698903A4BCBB5F33719)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/aFQgfSNTT2GHfh_1C6eugw/zh-cn_image_0000002806145762.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=52024F0FE40A2CC044833D2F149E2DF2CE5D7402CFDE174971638485785F530E)
 
 从图中可以看到HTTP请求过程的基本过程，并且有一些关键的时间点，下面将以时间线的方式对其进行说明：
 

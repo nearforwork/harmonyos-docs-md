@@ -261,8 +261,8 @@ export const addNum: (a: number, b: number) => number;
 // example.ets
 // 混淆前
 import testNapi from 'libentry.so';
-  // ...
-  let sun = testNapi.addNum(1, 2);
+// ...
+testNapi.addNum(1, 2);
 ```
 
 ```TypeScript

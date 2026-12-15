@@ -522,7 +522,7 @@ struct SelectionContainerExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MyFoUmpOS1Gmkm759hbYqA/zh-cn_image_0000002829748997.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=654357AAD11B233F361A498AC9662E7D7A205D62FC0FAEC47F00E35A1C30F552)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/UEd9NmjOQduRSRWbjPHwRQ/zh-cn_image_0000002805987474.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7578A20BCF7EA9565A7611BCCD2DDD188C8A0A35F257257ADCD2B7DC23915D)
 
 ### 示例2（绑定自定义选择菜单）
 
@@ -623,7 +623,7 @@ struct SelectionContainerExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-vg7-9wAR5yS76tE0I3VQw/zh-cn_image_0000002801309142.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=996B9F0BF882059E84897C35EF96F37417BD1EE3760F1BFF256A6DA0A52D966A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/g6YXFMqNRG-XfOKZ2kQl3A/zh-cn_image_0000002834467163.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=828C1A84616F4B12A76F35A5A4ED5F56FBA217204EFD2BF6F160441C8AE40C3F)
 
 ### 示例3（扩展菜单选项）
 
@@ -768,7 +768,7 @@ struct SelectionContainerExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TMISHgPUSOGS_RTJINhH7g/zh-cn_image_0000002801149198.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=835502951CA0FF823BF538AB3B3E3047293C67834B1E50CF78532FE487CB2671)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/vD6EkzkiSpOxZTZvV8Rs4g/zh-cn_image_0000002806147408.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF61BA06BF7B5142A1A889AE4A8DC1BFA354D63BC5C211AF5764548617AAE030)
 
 ### 示例4（通过控制器关闭选择菜单与清除文本选中）
 
@@ -827,5 +827,5 @@ struct SelectionContainerControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/bnEtvlOBS-OmDzWI2jBdIw/zh-cn_image_0000002829709053.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B3FB36C3334FF22708A867BEF62F3517010C46F20CF233753DC4F16CF600EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/WlHUtNLvRQOHWY97Ua-QJg/zh-cn_image_0000002834387165.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF073766D584F753AF1A7049FA3BD3AF9902C11D55F849F03A3DF89789B3C09)
 

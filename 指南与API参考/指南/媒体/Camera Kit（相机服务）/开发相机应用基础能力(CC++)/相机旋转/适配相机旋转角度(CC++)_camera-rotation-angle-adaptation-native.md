@@ -2,7 +2,7 @@
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/zLRZh3MTRc2LBtCjZdx0-Q/zh-cn_image_0000002829707605.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F53CB0EFD5859C79541B4E106D5777170BBB8D68870D3278DB95D0337B145E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jWBr25wYSGePe2FIqqIWTQ/zh-cn_image_0000002834385713.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B9E8846528EABAB9E7077459111855E1D6669E430B694BF8994AD0FE3A049F)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 

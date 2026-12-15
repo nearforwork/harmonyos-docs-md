@@ -308,7 +308,7 @@ nm_register_func对应的函数需要加上修饰符static，防止与其他二�
 
 **错误示例**
 
-以下代码为二进制so文件的名为nativerender时的错误示例
+以下代码是二进制so文件名为nativerender时的错误示例
 
 ```cpp
 EXTERN_C_START
@@ -361,11 +361,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
 
 图一
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mOs1UMQ1SfewGPgM3XRihQ/zh-cn_image_0000002829748443.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DA3C5752DAF174E9EC263D9E7DB0BF40FBD17CAA6C0C0EB6D8EFCA58AB0971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/_Zrf6dIQQDqNmjx9tN41Qw/zh-cn_image_0000002805986918.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=672340B01C413B5E7461F6EE8F918BAD1559429EEF584C642F3DF28810981573)
 
 图二
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/kg3VipaGQOefXsvTybuqKQ/zh-cn_image_0000002801308588.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A546309E5B21669E61E072975AB55B84BC48A580A7A2702B524F4ACE0C0C4D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qJ0gDwq9Rpqmu6OSFaCVQA/zh-cn_image_0000002834466601.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3A92AC32A59D422B2E457221759721B399CDCB32EADB8953273E89FEDEE12E)
 
 **正确示例**：
 

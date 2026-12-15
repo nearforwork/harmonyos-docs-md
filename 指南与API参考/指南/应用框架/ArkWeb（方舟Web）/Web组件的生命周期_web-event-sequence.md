@@ -14,7 +14,7 @@ Web页面保活可以参考[使用离线Web组件](https://developer.huawei.com/
 
 **图1** Web组件网页正常加载过程中的回调事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0IMpQKviRWqf_4rSTEYZoQ/zh-cn_image_0000002829707093.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=817F1F80CBA7E43B0B7E966BAD4E7CCC45446A18392815ACBA921DFB6B95324C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/3-saO154SdSWlJ26nJbzGA/zh-cn_image_0000002806145448.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC5D0EE451F93EAA76710B2113EBCEE7BA412E06AA1C1C42086B15184CA0FB7)
 
 ## Web组件网页正常加载过程所涉及的状态说明
 

@@ -14,7 +14,7 @@ HUKS框架保持设备无关，既支持UKey物理设备，也支持软件形态
 
 ## 整体框架
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/J6ke9_WWSFehfcJtitnQeA/zh-cn_image_0000002829747311.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A86350D2A86ADFE531AFCF85BBB930CA208E58E640B03E44D1A2CB029C6116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zNFmODwNQkiKlpCdIa3xnw/zh-cn_image_0000002805985794.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=903B79775D2F93FFF33AEE69C60189CFE4DCF56B7369056D05C1628A0AC03B66)
 
 密钥管理扩展采用分层架构，自上而下划分为生态伙伴层、应用层、系统服务层与密钥管理扩展应用层，各层之间通过IPC协同。
 

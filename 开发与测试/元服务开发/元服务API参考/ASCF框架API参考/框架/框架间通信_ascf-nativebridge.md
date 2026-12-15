@@ -116,7 +116,7 @@ export default class EntryAbility extends AscfUIAbility {
 >
 > 当前接口仅允许在ArkTS侧实现对于底层接口的调用，不建议在ArkTS侧实现任何界面逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/28VGD-RcTNSyIvreUA_dDQ/zh-cn_image_0000002800717192.png?HW-CC-KV=V1&HW-CC-Date=20261204T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A9A988DC3B1FDDBFDCEF3E25B853FECFE155E760A91A45F1463AD0E2A83BD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/A2_gYr0GSMeK3gqdIkrkyA/zh-cn_image_0000002807303224.png?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35E39C9D10E95CC9EE55B24B796BC5DFF4B84C4CE96D842062BF1C5F6265AB1)
 
 ### 开发前准备
 

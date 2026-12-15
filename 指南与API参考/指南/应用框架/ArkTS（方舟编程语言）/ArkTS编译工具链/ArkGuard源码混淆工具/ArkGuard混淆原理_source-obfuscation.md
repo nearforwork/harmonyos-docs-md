@@ -78,7 +78,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MdIKjmt7SaeoN6tfyop8VA/zh-cn_image_0000002801146284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EEB166A1D82B4808925990FB7A489EED04C169553622C87C1CA1BC976BC50A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ig4Yr3w2TSSIoZxvX6-HXg/zh-cn_image_0000002834464251.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D2D2949EA0DFBE4DABCE6F662D1AE83FCEBDCB2EEBFAAD1BB07992D133B4422)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[ArkGuard混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-guide)，从而在编译打包的过程中自动对源码进行混淆处理。
 

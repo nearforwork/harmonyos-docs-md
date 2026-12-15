@@ -12,7 +12,7 @@
 
 可以通过直接将预构建的库文件复制到项目文件中，来使用预构建库。例如在项目中需要使用预构建库libavcodec_ffmpeg.so，其开发态存放路径如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-ODkPxjMT-eSjUyQKhGbtg/zh-cn_image_0000002829708485.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=74EC1AC3974ED512243438577B363093F4E70E7CAB7CF13AA6E24F216D92F709)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/GsuaafqIQcGX1cl2wJ3yXg/zh-cn_image_0000002834386593.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D013C5E0108F60CED8C92AD08B559DB4AB268427BD93BC872487B4DB10F5F3)
 
 在模块的CMakeLists.txt编译脚本中通过add_library添加所需的预构建库，并声明预构建库路径等信息后，可以在target_link_libraries中声明链接该预构建库，脚本示例如下所示：
 
@@ -38,7 +38,7 @@ include_directories(
 
 当在HAR中使用预构建库时，当前编译的库和链接所需预构建库会打包到HAR中的libs目录下，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/L0b4x_e3RceGmB_qN27M-Q/zh-cn_image_0000002829748429.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B24AA95446938609A07AC34C7C0E8F3F47D448ECF9EB5052D5026CBA775604)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/fi6sWqiATF2pUfWW1_W4hA/zh-cn_image_0000002805986904.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A113F8E1E435DDCC490962CCC0CA1C8FDDDD766A81083C972E57C169A5896750)
 
 ### 预构建库的SONAME问题
 

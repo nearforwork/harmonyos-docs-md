@@ -23,7 +23,7 @@ Reason:Signal:SIGSEGV(SEGV_ACCERR)@0x0000005c5f09a280
 
 应用通过[OH_NativeXComponent_RegisterCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-interface-xcomponent-h#oh_nativexcomponent_registercallback)接口注册的[OH_NativeXComponent_Callback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent-callback)回调函数对象以裸指针形式保存在XComponentPattern对象中。这些回调的生命周期由应用控制。如果应用提前销毁了OH_NativeXComponent_Callback回调函数对象，将导致裸指针指向非法内存，引发Use-After-Free问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/LeKiJB2wTeaDTbZ7PoW6dw/zh-cn_image_0000002801307116.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA8A8352FF99481076495711E34CFA9E05FBB422D4078739AE8DA70248632B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/8_bvw2XdQZC4xoX4UVJOJw/zh-cn_image_0000002805985446.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF4AD24CFB371E52DF5EE3C93C1F9A0A52F539EA51697F2B153EE971373D7A1)
 
 **解决措施**
 
@@ -65,13 +65,13 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/RGQ952SdRQKQHnMJDd0MZA/zh-cn_image_0000002801147170.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=781EB9997DF9F6DD3274DFACD094A4C561D74AB7F1D742CD5DD90355E6272F6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/J_bxcEhhTGasqWN2M7dhDA/zh-cn_image_0000002834465133.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E6D362E3FB12E7795CD7D54A7BCD694FC4C4655BCB23D0514AB05811EE5D7B)
 
 **可能原因**
 
 报错发生在@Consume初始化阶段，原因是@Consume初始化时仅通过key匹配对应的@Provide变量。如果未找到对应的@Provide，就会出现报错（missing @Provide）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/hDrgmsv1QhSNNtvNgLo3cA/zh-cn_image_0000002829707029.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=955A3E5AAC36466EB013E9255BE392CF0702AD54E3F392629DC11842BBBFCCF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/PZ3soV0VQeOjY3laJB5Jxw/zh-cn_image_0000002806145384.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=242FA926C4730913592FD449004C36C184BA295D8D7EAA8F6E2D201F8776FD1A)
 
 **解决措施**
 
@@ -87,17 +87,17 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/tJldVeVBQDuoHImQNUerVw/zh-cn_image_0000002829746969.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E33A9BEA5ED75D1B7ECD7EC89EF741B77802485D2602B3D28238AEAC810635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/vYl9OCJWQXyKLl4fM1BZLw/zh-cn_image_0000002834385141.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC667ED894C64794F0D3DE7E264507EAE1D397B27A4C04801A25944BEA6BBD3B)
 
 从API version 23开始，添加对@Link数据源错误的校验，运行时错误变为编译期报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PPo7MvutQ1St_e4rdhKIQw/zh-cn_image_0000002801307118.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AC8868D22B6D8638D0F0D4CAA6AC34614A4F7D2C9E13D373F65B5BB3A369EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/J1JgG1xoTKum84KGoDaNeg/zh-cn_image_0000002805985448.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2E9CE3998EEA1EDC6A3B3806E4DFCAC53CB138AA1FEB9B239076ACBC8FE697)
 
 **可能原因**
 
 报错发生在@Link初始化阶段，原因是@Link初始化时会注册到父组件并调用父组件的addSubscriber方法。如果此时数据源的类型与@Link不完全一致，或者使用常量初始化@Link，会导致该方法无法调用，从而引发"is not callable"错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ZL6Ke_q1REi14G-REkCG4w/zh-cn_image_0000002801147172.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=10ECEA5954176F3BB9016554E3DC4281B249B579205CF937CBE65A12C0E7C12A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/z65qxy-qQUCH7AERWPvS7w/zh-cn_image_0000002834465135.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A680D4C0FFEB74436C2913E108946F398732CD2A41B147560ABBDFB14DF873)
 
 **解决措施**
 
@@ -113,13 +113,13 @@ OH_NativeXComponent使用裸指针管理。应用侧持有其裸指针。如果�
 
 应用闪退并生成如下jscrash崩溃栈：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VWKglzQ6S-GpLb8X6KyIgg/zh-cn_image_0000002829707031.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0337935F534547E33D5431AA0FC8DF9FAC2BDF9E6A145BFAC4E58738484B8096)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EV_KahR2TU67PMrU9kzSgg/zh-cn_image_0000002806145386.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=B21A2FF4045DF88CB34B4F65C951448F5066EB839C75B03F1632CCD724A5CC9C)
 
 **可能原因**
 
 报错发生在@Provide初始化阶段，原因是@Provide重写需要声明allowOverride。声明后，别名和属性名都可以被覆盖。如果未声明且存在重复的别名或属性名，将导致错误（duplicate @Provide property with name xxxxx）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/x6ozzNuyTFSpXM4VmlP0og/zh-cn_image_0000002829746971.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38A3F943D96B2C49A819FA41B61C952EF6737E660511B26B5474B4875EAE138)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/r9erCW_UQQW0aFILMs6spQ/zh-cn_image_0000002834385143.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C788EA32CC13E33A777418494847DE01390CCEA81559A8946B2343EE1C5596C4)
 
 **解决措施**
 

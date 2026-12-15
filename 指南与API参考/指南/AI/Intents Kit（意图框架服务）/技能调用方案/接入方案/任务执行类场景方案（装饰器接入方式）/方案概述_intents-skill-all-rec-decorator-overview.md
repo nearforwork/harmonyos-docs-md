@@ -5,7 +5,7 @@
 >
 > 自定义意图的触发语料要求必须包含所属应用/元服务的名称。以"XX商城"应用开发"打开购物车"的自定义意图为例，用户触发语料需包含"XX商城"，示例：打开XX商城的购物车。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/xsNNeAaYTW2pLCbYbH5lvQ/zh-cn_image_0000002801148580.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0361602D4E73B3121CC6A40876916204E3907913B6D3AC94FC97A84CFE128631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/NvrIYy5aRdGJi_oBCkJ4Mg/zh-cn_image_0000002806146782.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=280F45C723C3BCECA402E92B0240556A497542714898BED91D2CCE59F743D7F7)
 
 开发者可根据想要暴露的应用功能，选择不同类型的装饰器进行意图声明：
 

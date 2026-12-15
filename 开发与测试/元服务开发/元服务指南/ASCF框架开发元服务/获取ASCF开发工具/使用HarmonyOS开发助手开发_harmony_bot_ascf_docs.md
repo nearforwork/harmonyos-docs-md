@@ -24,16 +24,16 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 1. 打开VS Code，点击左侧活动栏的扩展面板按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/BPZsLJdPTT6foSoEjkGYKw/zh-cn_image_0000002800717128.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2066831A9E6F1557F703CEB6E5AC4BDA59BA2A6284A17D3E723440DAB16274)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/h8gz9LFhQ5CNtGRFiq5BRA/zh-cn_image_0000002807303160.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=63BCC8F99959E7EDB75DD71DDE7F214F808652EC4E9CE7ABB426EE209B558BF3)
 2. 在顶部搜索框中输入关键词"HarmonyOS Dev Assistant"，找到插件"HarmonyOS Dev Assistant for VS Code"，点击"安装"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VP1uQjPrRDiW8Klo9zHoFw/zh-cn_image_0000002800557194.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC4506CAC9A7C8A3E15E3A3D8EE6D735747F7FD48C19AC749B06AC3083BCF692)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/w_JBKDo6RSKTX8x8zZe8WQ/zh-cn_image_0000002835422891.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F417F2F2979F1CA6A88FD71097DF33828C4626A23D244F5270DFC018BC7D9DBE)
 3. 点击"信任发布者和安装"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rJriSBpmSyeIltGD5RTj-A/zh-cn_image_0000002829237001.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=78EBBE7AEC9E43ADD32DD5795D27794DECFAE75CD540ED81DAF73122667B0F94)
-4. 等待插件安装，完成后左侧活动栏将展示插件图标。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/RbRQNATMREO9QQdN5x1SFw/zh-cn_image_0000002829117067.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF2903219ABF09CB89A0DB91F71D020721D33BF530E6A1B94CAC131FF1D153C)，点击图标，打开HarmonyOS开发助手登录界面。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/xPEbcHJORI-JSbMs7trcFw/zh-cn_image_0000002835582873.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC281639D34E4E20944AAA4964438271AE8799EE9D3BD81677373098F547B55)
+4. 等待插件安装，完成后左侧活动栏将展示插件图标。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nh01mt_4TN2-AOnRdoCy_A/zh-cn_image_0000002807143228.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2896DADE34E881DF4C41D443012292941A28BE794FC971B104088DCDF75CE2DB)，点击图标，打开HarmonyOS开发助手登录界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_kIxKxItQpGKf5ueM3h4XQ/zh-cn_image_0000002800717130.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB02170615A3ECD08AE097E2B37D27EFE71D1FA766376AAC8D5540ADE722B6F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5sPa8brFQ6Gw8n6TqUAa_w/zh-cn_image_0000002807303162.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9428E6DBD99EC6A0B805BAABF525FC2D3FF3D327CC2B2AF702801F9D7AF15764)
 
 ## 登录插件
 
@@ -41,16 +41,16 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 1. 点击插件主界面"华为账号登录"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/GkVJvQGoSn2myzNkJzp7aQ/zh-cn_image_0000002800557196.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1F945EDDF6A0881358C8CD3604D5C960A12000E621E1E6B88ED5D4BC1F9C12)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3AXvUGX1TCWsC1ObCvF-Hw/zh-cn_image_0000002835422893.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D91655190AB16DDEE2951A4EC9A91BABC84984247D2CD6C4C50AAF95E33F50)
 2. 在弹出的账号登录页面，输入已实名认证的华为开发者账号信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MSiwSlx2TEOYYFs_YxHLpg/zh-cn_image_0000002829237003.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD76DF76EF26B09D5F794CDF62777E42478A1D195B4EAEFD758FC6937678694D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/9XRaLdOWTY2tsKC08952iQ/zh-cn_image_0000002835582875.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2D6613ACF69950AD4F80841A56FEA028BF083D40251E9DBF776E39B9A257BA)
 3. 返回编辑器，此时若当前账号团队尚未签署插件相关隐私声明与使用条款，点击蓝色链接阅读协议内容后点击"同意"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/gIBS-NnuSReE9woGsgvUDQ/zh-cn_image_0000002829117069.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7296A2247F70CECFBDADAA6D1801B2D87974A8DFFB80D54EFDA020324B2C707)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/sjcPv6YcQYa3fQXBklGRZw/zh-cn_image_0000002807143230.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85C7B09DC1C89EC41BA32CBC04178673C9182BA624A459C7CA5C870D970DA93)
 4. 进入主界面，接下来您需要先[对插件进行必要配置](#配置插件)，方可正式使用插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/U5Ya5IySQRmGF8f4vjQRmQ/zh-cn_image_0000002800717132.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=86F6D4FE2A716BC56D11C4F8604BB489720D0C2F04EDAC4D41312541B9779C97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/252pFIFfRgCkNwxgodCaUQ/zh-cn_image_0000002807303164.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83F67775B15E8CD417BA37C82BAB38510A861CFA28ADB31CDF1D85C62C13C3C)
 
 ## 配置插件
 
@@ -64,25 +64,25 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
    >
    > 后续如需修改模型配置，可点击插件右上角设置按钮进入模型配置界面操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/XhYglIz0TBeUEXeiucgVag/zh-cn_image_0000002800557198.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F2FCB9AC0787154C8B809C88A1B4C0BE53705AD75031B3F035684756382D43)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/UjKppXRUR8Wt9B4ajgN7MQ/zh-cn_image_0000002835422895.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEE72906C7DF80A5D32B96FD9532E33F141B5A79DF5B41F0E9429702172DDE55)
 2. 进入模型配置界面。通常您可以通过供应商添加常见的模型，如您需使用的模型不在供应商列表内，可通过URL添加。
 
    * 方式一：通过供应商添加
 
      1. 在"通过供应商添加"页签，点击"添加模型"。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/I_UC-mhDTY6cq3WW6SG3Bw/zh-cn_image_0000002829237005.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0D9159775E6423F07F513DA097F29948F06C3CA698DAD05862C20ADE2DCF35)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/3B-mxx84SFqH7VBfX6KPIA/zh-cn_image_0000002835582877.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D806E6FFD65793EFF12879AD2569504D9DCB3AC1EE5D2F71EA640E9890F60C)
      2. 选择供应商，并输入对应的API Key，点击"保存"。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/otWzuAg3Q7u_ZqOlaGYHOg/zh-cn_image_0000002829117071.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D574B52AAB85A506878FE4451484586F5AB68514CBD6BCEDA70DD55280D050)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/R8_hSxSBSi23-5iMqz8rmg/zh-cn_image_0000002807143232.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFB7CEB4A86924D2349825DE93201AD43D79B3197A3E2E571AF45A2DB4BA615)
    * 方式二：通过URL添加
 
      1. 在"通过URL添加"页签，点击"添加模型"。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gsncoVR1Q1K7XvBqz9B40Q/zh-cn_image_0000002800717134.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7FC74A362BBB73B15A17F87CED206A6EABF5331BEE6963F23351DADA459F2B)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Fu6GRtydRJGHfgm623GXiw/zh-cn_image_0000002807303166.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49FE5FA236FF7FF280C07585A8AD7EF1A1A3715564E680CBE28555505110660)
      2. 配置模型的名称、协议、URL、API Key和模型，点击"保存"。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/w5ZRnzdYQJy_iqX9lcTssw/zh-cn_image_0000002800557200.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C225748F7E41AAAF8859B34F168558A8EB56B5057899A3BB0C9737B12C3D78)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/8yfzKhR-RU6nxrlH3YGEWA/zh-cn_image_0000002835422897.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F92982CF62BEDFD82B46629C4A279EBEB46C101B277670C934D98A318CC08D6B)
 
    > 说明
    >
@@ -92,14 +92,14 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 1. 点击插件右上角设置按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/HNQg8WfZTjq-EINaDmb9mA/zh-cn_image_0000002829237007.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D267485C4A1785C9ACE5829184C6458C33F78A5D96F7525706A1384487F8CD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/VSC_dEJSR6mbJT_szOwp5g/zh-cn_image_0000002835582879.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9999CF6DB5F9593E12709710D092BA1A66E6A685E0C23D79C7719AB77F429638)
 2. 在"基础配置 > 安装路径"栏，设置本地DevEco Studio的安装路径。
 
    > 说明
    >
    > Mac上可以手动复制DevEco Studio安装路径保存：打开Finder进入Applications应用列表，找到DevEco Studio图标，右键选择Show Package Contents，进入应用内部目录。选中Contents文件夹，按住option键并右键选择Copy Contents as Pathname，即可获取到DevEco Studio安装路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1QeyN1NcQ2uothiCoPkj5g/zh-cn_image_0000002829117073.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C22EF2C3F664804EF7E2FB3C2BB625D73E04259870A14052FF1AD07C250E8A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/IBQt-LemQbOzYWnlylTBjQ/zh-cn_image_0000002807143234.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEBD9910A684FE63B9589EAE20FB3607A19879C2D4D7BF118C9F6AA05B1AE56)
 
 ## 转换小程序项目为ASCF项目
 
@@ -117,16 +117,16 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
    例如，待转换工程为"xiaochengxu"，则打开其上级目录"project"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/2WIxdyVITtKbshOcMqDJbA/zh-cn_image_0000002800717136.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA64EE6650E469B7232FDB29F3D05B9FFBAA13056510FA6D35BFA95EFBD97A9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/EundlYYdRrO2kOb_ZHu1dg/zh-cn_image_0000002807303168.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8B2C4622AADBC8511971BC61AEF4ABE3CAE5F55CFA269C8CED0A502B63B0C2)
 2. 进入插件界面，在左下角切换模式为"元服务转换"，在对话框中输入类似下述提示词：当前是一个XXX小程序，帮我转换为ASCF元服务工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/gNEcfZ8YRtaxgfMei73lRw/zh-cn_image_0000002800557202.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B63FB200EB4751CB975BE44857B68C54AB47EC73B5FC5287C260C7C9AA6978)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/o-fGw6T4SQuXrXEcf6IoCQ/zh-cn_image_0000002835422899.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB85EDBDEAD7FF1F86864CA5EED501E95A76763407CAA5986E475660E1D3D758)
 3. 等待"待办清单"中各任务的执行完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/iWUGilMQQWSqQ1orPJ70Kw/zh-cn_image_0000002829237009.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF7A6997C0D9644A3308F13C819044118CC20BF45BC96E23783C05A77A2D5AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/RBfze8ZcS8CdmWMxFrZahw/zh-cn_image_0000002835582881.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8EA58CF127CD343984F9A6EC11E9054836B443833F2240161D19A2B2CAEAB20)
 4. 进入资源管理器界面，查看转换生成的元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/qe8mYABFRHKlHmhyzCBUwA/zh-cn_image_0000002829117075.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=90704BE699827AC6F0E1BA368C0848E3ACC0C02D2A1C50298210193C52F935E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/QwaHZFDzSlmLUXZeNFIECQ/zh-cn_image_0000002807143236.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0ED3222B93FF42C4E0B1DC4E3666E781CB5E3FED9DC18A25050E159B5EFEF39)
 
 ## 关联元服务
 
@@ -140,10 +140,10 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
    * 如HarmonyOS 开发者中心已存在待关联的元服务，选择元服务所属的团队以及元服务名称，点击"提交"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/2nDYJX0TRseIePv7q_z3GA/zh-cn_image_0000002800717138.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB31983F63B5FE4B184A82B877F14BE77759B1839CEAE09AA1E1DD0DB0CD8690)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/l76TbbqOQ0ymuuuPYABjrg/zh-cn_image_0000002807303170.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=893EB4BEE3E9052354129EBB324E2377513A8F82D9942C89B14D32394CC0F003)
    * 如需新建一个元服务进行关联，点击"新建应用"页签，选择团队、应用类型、应用名称和分类、项目，点击"提交"，新建应用成功且自动与当前元服务工程关联。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/QNKFJb50Rcm3GX3JjKex8w/zh-cn_image_0000002800557204.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=453C4D972E0509A81EEA79D20B5CCDD4153B6ABF6753D8CF70A74F750356D294)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/9Lx9NtDgSxGcehpNNvlrTA/zh-cn_image_0000002835422901.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4849C204AFD3582FB7B4338BDFF29A9F67F3421260C9DFE38220ADCECB7C55)
 2. 元服务关联成功后，插件会与您确认配置的签名类型（调试签名/发布签名）。
 
    * 如后续需将元服务推送至真机运行调试，建议选择"调试签名"，插件将为元服务配置调试签名。
@@ -153,66 +153,66 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
      > PC必须连接真机后才可配置调试签名。
    * 如后续计划直接打包元服务进行发布上架，建议选择"发布签名"，插件将为元服务配置发布签名。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/iG30vHlESeyGTwFEqqmzEg/zh-cn_image_0000002829237011.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E575FFD9883DA9DA18B057FB1CA0D4902F81E7C4FA241A9C6B5500D34A921189)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/4SoIoe84TLm_Esukuxom7Q/zh-cn_image_0000002835582883.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AA1EB34E91A015C260B466EB50F8039DEF51414496EB3B62593A46EEE41E6F0)
 
 ### 关联已有的元服务
 
 1. 点击插件右上角设置按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zNFp64c4R1a-91ZSxun3Rw/zh-cn_image_0000002829117077.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9772D35EDEDD0714EF949FB0D0DDA32068938940B1FEEE5318A42E1990D267)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1FlBueDtSeGXRSvLEcUmlQ/zh-cn_image_0000002807143238.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2B4D82FF011731CB90E250FFB9DE78E9C325281EBDA7C10167C7ACBB9B26BC)
 2. 在"关联应用"页签，点击"关联应用"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/92qhPFsDR3aaH_h3XbVv0A/zh-cn_image_0000002800717140.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E996E5FA0F37D5686CC92921DA1D619764591BD1F635B334317DAECD1D40B0E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Xjfhn3jtTraYYJZlNxEndg/zh-cn_image_0000002807303172.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B92F8FB2EB17C44918E69C7239939B3070E74B656CFBB62CF9CE1E183C3B57B)
 3. 选择HarmonyOS 开发者中心上元服务所属的团队以及元服务名称，点击"关联"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/l8yLheRWSKy0NitH7_aInw/zh-cn_image_0000002800557206.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE20AF15CC2E9A7C2AAA082AA7030CD6AD2B95EEE4D4CB8301CD392D3723B35)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/utqBkTnySdyxlDTfWlyZwQ/zh-cn_image_0000002835422903.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A308B38022CEEE9982D4C1DFE2D587DBB44FAE584FB32EF48047FC08AFC04B)
 4. 应用成功关联后，"当前应用"区域将展示应用的详细信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/edJU-Wm5TO-qmqn1aTS8KA/zh-cn_image_0000002829237013.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4EB2064AAFF43045108C76807CC8E2D5668BC1AEC996FCB8DDF77E522BFD35)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Glz_MPoUR6SN2vWuqLZSjg/zh-cn_image_0000002835582885.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E35DB1B920AB394E35088A7079FAD5B96769B6809A7EA5C9CA69FEF55CA3D9E)
 
 ### 关联新建的元服务
 
 1. 点击插件右上角设置按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/JmzHbwknRAi8Bjy4cqFhSw/zh-cn_image_0000002829117079.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AF4DA5C8A9E2388788E95AA7681128F61B1FBFA19D8128533EAE7C6B7DED1E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7cHxLRQjTOO2XmMo7XvnfQ/zh-cn_image_0000002807143240.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EEB34C54A7F892BC5CCEF7302BACB584258559C8D6FADBF98ABE1D13D8671D)
 2. 在"关联元服务"页签，点击"关联元服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lcS_jeVIRgKuwGuSJhPzhw/zh-cn_image_0000002800717142.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36B78F13F20EC3441CAC2A96F6979FDA43F4A9FA0065B60D5B4A48C70A1AA77)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/QBLsIx_QSQG7sO_LQ_bqyQ/zh-cn_image_0000002807303174.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C45D9F6C1A2370C1AE0BE104DA914F7D97F85DDD56EF57F6452BEB9DD55E5B)
 3. 点击"创建元服务"，浏览器将打开HarmonyOS 开发者中心控制台页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UFKVLTUXTFe810P1CualSA/zh-cn_image_0000002800557208.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=874F541259FD8A536F9BE85C0C9D83F296CA87B4CF8E7A0B288A6293177FA3BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8QPQYFklTjOLclVfhQ2tEw/zh-cn_image_0000002835422905.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC24DA9C18FF7537D8E69F6B58921523E85DB93624F74BBFE129B4A2996AFB94)
 4. 在"应用开发基础信息"页面，填写待创建的元服务名称，分类仅支持选择"应用"，完成后点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/LS2zPgBYSHyCEzq5hF-jHA/zh-cn_image_0000002829237015.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D836560BF70CDE2E03564E00503974622D18234B6A7C9821245DEE735C7D8DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/w83g1TfHSn-Jnc8X0lA6aQ/zh-cn_image_0000002835582887.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=28F7EC166B3C9FAC26E2485C39C13FD9EBE26048F09DC4CAFBEF2BC6AE6E578B)
 5. 进入"所属项目信息"页面，为元服务选择所属的项目后，点击"下一步"。
 
    * 如需将元服务添加到已有项目，点击下拉框进行选择。
 
    * 如需将元服务添加到新项目，直接在框中填写新项目名称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/cLXcw5JLQAeF5wwHV-08CA/zh-cn_image_0000002829117081.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B1E760FABF55DC1588EFD7C9F9069763E06616FA70B35120333E3DE43A1D6F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QzOMoQ_PQFqh5JPBVInHEg/zh-cn_image_0000002807143242.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EBBCC5362AA663ED18C261CB3AA0849AE4843757FE9157C3CEC5D1A4916B6B)
 6. 进入"云开发数据处理位置"页面，设置或管理项目的数据处理位置。
 
    * 如项目尚未设置数据处理位置：
 
      * 点击"启用"。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/a0ql2J22Slig1PuClaExGw/zh-cn_image_0000002800717144.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=F343E763F4DB44CF61B7C90611A372F817660F0B80DD0730FADE69BCC474AA42)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Lsc2JRR8SVqS1V8BLgFR8w/zh-cn_image_0000002807303176.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD61E6B4853966F3418232DF60489450B9DFC8830015F1A4F09F1B9FB1605791)
      * 在"启用"栏为您的项目勾选一个或多个数据处理位置，并在"设为默认"栏将其中一个设置为默认数据处理位置。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tyxM_1Z8R9uRHI0VWTG3iw/zh-cn_image_0000002800557210.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82D9DD7B0EBDAF1AEED156792656643B4F8DDAFD0144597A11C3880D52256A1)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/f2chfuMcQ3iKlGvmYu_hFg/zh-cn_image_0000002835422907.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CB624B575F7057179D4C557D3315A62533E564A061FCC5908E8A50118B6EA33)
    * 如项目已设置过数据处理位置，可点击"管理"启用新的数据处理位置、取消已启用的数据处理位置，或修改默认数据处理位置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/XB37GeiDTZKRGXgpyfFwSg/zh-cn_image_0000002829237017.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FADB844CAFBAC5E5322956539E9534EEBAF08433651D00A230EEF90100A327)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/PCjeibCWT92BukuCdYwKdA/zh-cn_image_0000002835582889.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1ECC000FB524F42B06BEDF785382C90307524181B8454D1728F3AA9C293CA96)
 7. 点击"确认"，元服务创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/inY0XValTXqiS8yOifFCWQ/zh-cn_image_0000002829117083.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C51294330C6C12C2624D5028A388CABD94CF08CF0DCFEF4255816E075975F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/sQmPOFWrS0GeyZtneT1B6g/zh-cn_image_0000002807143244.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACD58AEB1175EDA014DD846AD87599F2BA44BAC1004A2BC808087292C3119D2)
 8. 返回HarmonyOS开发助手界面，点击"关联元服务"，选择正确的团队和刚刚创建的元服务，点击"关联"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/fmiAMzC8R_mhrvXNjvjM1g/zh-cn_image_0000002800717146.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E7FF8BDDD2A790003F6759D13E9B68D88447B6E3F22679C2CDA03D7D37316E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/wNRCIHfmT5-tDXj6OljCCw/zh-cn_image_0000002807303178.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B254D96632E3417F10D9D9E080FAD4A18DE697C64FD04F60A2E29369C525291)
 9. 界面展示元服务的详细信息，表示元服务已成功关联。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/i6bOfilLTD2DVpS7VtyC0Q/zh-cn_image_0000002800557212.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=71B907A8324045175C152E52EF9C38E718B9515030A44E3FC69365779C59A3D0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/9gFkkq1qTb2pGa-LHCCR8Q/zh-cn_image_0000002835422909.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E119C7EE12F3A61EB81ABFEF3D30010244B1050EFBBE9FF3893ED2B53CC99A7)
 
 ## 运行元服务
 
@@ -220,10 +220,10 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 1. 在插件对话框中输入类似下述提示词：将包推送到模拟器上运行调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ID-p_ngxTcC1iObnZ1t0-w/zh-cn_image_0000002829237019.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12F6B6DB16B3A324719154831B159230BE0D7CB8C7FF7659A34FEBD320A91B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bNc2dVeaQEqfLHAW5YCwQw/zh-cn_image_0000002835582891.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=18CC0AA82FFE1ED79AD304BE0D1F4A36CFA31BC688F638B4DCB68B3F97252D5A)
 2. 插件将拉起DevEco Studio中的模拟器运行元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/KXP90GT_RC63TxFadtD2DQ/zh-cn_image_0000002829117085.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C27E2137582181CCA59170E258A56A11C94C6BCFDEBD836398EB28B8F001842B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Y316TIc1QL-TxPuiMwELrg/zh-cn_image_0000002807143246.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C184B1EC1F1CD1C1297488EBE123F1AA7A278E6DD0310221DEC2E0E6EAF1F893)
 
 ### 在真机上运行元服务
 
@@ -233,10 +233,10 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
    * 打开插件配置界面，在"关联元服务"页签点击"添加签名"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/nexgYQGqT-qkkT1Zdzg_uA/zh-cn_image_0000002800717148.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DADF5D0914F78DE61A9E574D32DF20385710C2F277F1CA1BC958F17BF66DEA0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/6rZmXylmRHOUbpH-kjAoHQ/zh-cn_image_0000002807303180.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D640A66441BA5A8C93127E2F89B0DA4EFF86A3007F3B033D61C4E0C07E80C10)
    * 输入签名信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/g6-y-PtUSbKln-QZhOIcNQ/zh-cn_image_0000002800557214.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC71B576846125B32013F5DBC46522DC85AB1868FF3CF6588FF99B9B94AC0737)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/D4GzR12dSEuPUmrA2pHOyg/zh-cn_image_0000002835422911.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BBD6E692BC12E3A0F1998EC459A8F9D65E7139478C9EF2387A2D223B12908DA)
 
      |参数|说明|
      |:----------|:-------------------------------------------------------------------------------------------|
@@ -250,11 +250,11 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 * 在对话框中输入类似下述提示词：已完成签名，帮我运行到真机上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/GPelPJ-_Q82-emyDfseShw/zh-cn_image_0000002829237021.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2F54070D544E2868305D9DB4C0FF719BB72812FEF65E7DE8C3A68821818977)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NhT14WySQ72wqy3ewIeN-Q/zh-cn_image_0000002835582893.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FEC3EB1318B38D520C64D45E91179746DF73CEB590367C8BFF47A64E0FF6191)
 
 * 插件将元服务推送到连接的真机上运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/GnBoeKSjTuezz4Yjn9-wpg/zh-cn_image_0000002829117087.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=387D4FD70036CD5B608B76DB6465ABBAB4E7616FB4D2FB922427C2086EA707FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/laCVcu49Se2nOHkY5FLoSA/zh-cn_image_0000002807143248.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F4ECB32AA786465697E83A292A1A8F2AFA12ACD55721B3AE43ED821B0DD9AB)
 
 ## 上架自检
 
@@ -262,10 +262,10 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
    * 打开插件配置界面，在"关联元服务"页签点击"添加签名"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/f0TXPniWTpy7asPXsPpK7w/zh-cn_image_0000002800717150.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD153A9B940EE6077C59EAFCEE82A6BABB7A480E56D52EC2A897717DF495EC62)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fHNvk9JkRUGd3eWQMcbYhA/zh-cn_image_0000002807303182.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB9C57FABD07C30F7887A1AAFC1C5F7DF4EF0E873E3B7862A19D2AD07510FC8)
    * 输入签名信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/9isdJNFMRW-EkJC_TFplTg/zh-cn_image_0000002800557216.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E667C16AF9F260913E760DCD19B4E3A89051ABC9F11C27AA0350EA5F1608F9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/m21PFbPaSxyyHh0fQQtvig/zh-cn_image_0000002835422913.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5F764B2395542FC1022A31F452E5D1D861D61238574C42E890551007E1E849)
 
      |参数|说明|
      |:----------|:-------------------------------------------------------------------------------------------|
@@ -277,23 +277,23 @@ HarmonyOS开发助手是一款专为HarmonyOS应用和元服务开发者设计�
 
 2. 在插件对话框中输入类似下述提示词：帮我打包用于最终上架。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Om7Z-buGQjiv-evOuoSRJQ/zh-cn_image_0000002829237023.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E599E7EB726DD9D6C62DE468DA47BBD824289E12CB09E0DF09998859742A914)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Djmc97NnQmSbBxdEKFMs4w/zh-cn_image_0000002835582895.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=092C01B033B3C761A80D5770055A1C13CFF016B644D9C83C45E3D346A7C6CDC6)
 3. 等待"待办清单"中各任务的执行完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/LnH0-wS2QUypTM31eM8ugw/zh-cn_image_0000002829117089.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=21179855D1A3A310E2ABBBD1DFE01E2EBDD04E02A14F047BF4F8C96FD9CF8305)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/flijOnBKQN6sWsqrsE9Lww/zh-cn_image_0000002807143250.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=235E503E424C3FD4848565AF267BDA1E7845BA425E75AAE7FA3205DB9C51E9E5)
 4. 进入资源管理器界面，在"build > outputs > release"目录下获取带签名的元服务软件包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/6nFsUtvXS0ic5j0I_5BEFw/zh-cn_image_0000002800717152.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B9E4D787CB66D9062A7F0D9954AC25043AD20F21B1B2EBE0A7077BFD138C4B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zoucJ5ULT-qrqCyEoKt7SQ/zh-cn_image_0000002807303184.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F45FE3A485B26BCC1A857CA72947CDB25ECCA6CC5C117C001C0D6822BCCD11)
 5. 打开插件配置界面，在"关联元服务"页签的"上架自检"区域，点击文件选择按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/IqdSUQraS-aJnstG9onCVw/zh-cn_image_0000002800557218.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E78926FB8D65F038E5FE85F63E0D6C6673EEFBC07BE1822531756557924E40F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DJW4EChURqKU1Rtndl7yZg/zh-cn_image_0000002835422915.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74A15C3C5C2CC1B6826EEE4713F5C1FCED4AC17D095D0EC13C237EE94E3B6C2)
 6. 选择刚刚编译生成的带签名的元服务软件包，点击"提交自检"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7o6ouE9aQ9uxO_Ktq-jcqQ/zh-cn_image_0000002829237025.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=F83D042A9CB2BBD06872B6A65A7B86B1920DD03AF98E94080358DD414D83C98B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/7JtU1dAxRZmM5glZhsZyvA/zh-cn_image_0000002835582897.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5C913458239294F21919367C92859982FD62333AEDFE77D058BB3A110203EE)
 7. 等待自检结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/JUrzm9L2SA2CSbHPGSo7OA/zh-cn_image_0000002829117091.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=9694CCE3A9D45F825BCD23CEA9FC281C40FF924567B716F728AB53B465E1A4C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Ee37bIKmT7K4GKbEJCtc7A/zh-cn_image_0000002807143252.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E3DD9EDE3FE4F1A9A65291ADF13B352F2C5A267BBAF0CC4E54B3C792C993D8)
 8. 报告生成后，点击"报告"可查看详细信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/iAvnBXHJTzarQVTfCypqvA/zh-cn_image_0000002800717154.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7214E0A0426BF42ACDD476D8B0E19D879CCD0CB40B145C7154D2BA4B5EC43D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/fuRg-sTWQSS0FhjawsqSVA/zh-cn_image_0000002807303186.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D105ED60D7841C25AB3CAC648CBACD063174D3C882ABE7E4BED02A2DF0878319)
 

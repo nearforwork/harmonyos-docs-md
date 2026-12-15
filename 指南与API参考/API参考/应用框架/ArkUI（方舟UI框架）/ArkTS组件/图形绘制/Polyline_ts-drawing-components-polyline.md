@@ -147,7 +147,7 @@ struct PolylineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MU3IDL9_T5CpWcya7zitJw/zh-cn_image_0000002829709233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE1FDD4D78B8B67ED6CC4CCEE09C2927CA51BFC9D53A9F701ABF7588745EA0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/kWrsWcCNQZeAuVhvhXN72Q/zh-cn_image_0000002834387345.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86D803D2496898D68A655DE3F289033FB1CA9BF07D0B6B763AF4CF44E49AA10)
 
 ### 示例2（宽和高使用不同参数类型绘制折线）
 
@@ -183,7 +183,7 @@ struct PolylineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/xwHS9h0JThOwT9hTTz6Ogg/zh-cn_image_0000002829749179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F6969BC040BF35216AF23767EA5E9CD17430FE33BB3D3E9A2F762BBDD384F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MRYKVSzQS3CO4GxHIvQx7Q/zh-cn_image_0000002805987656.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7F8600382FFD3397846D4929F51EF53242162BD8A71B00C4569EEFDB99CD772)
 
 ### 示例3（使用attributeModifier动态设置Polyline组件的属性）
 
@@ -228,5 +228,5 @@ struct PolylineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FWrYQKlJQTqHfjCI51jOUg/zh-cn_image_0000002801309326.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=782B84ABAA973AF3094C775107B3477DD1DA6DE46BEF8DD6C51079B0B24944AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/TM3GcR4sSDW7ge0zXsBLOQ/zh-cn_image_0000002834467345.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B949BEB566E6A511225B2ED96EB5B45BDF24CF977F086805D2E950FA3135815)
 

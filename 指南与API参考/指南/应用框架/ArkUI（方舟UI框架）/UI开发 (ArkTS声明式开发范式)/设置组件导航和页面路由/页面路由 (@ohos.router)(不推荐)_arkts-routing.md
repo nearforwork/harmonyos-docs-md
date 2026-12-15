@@ -11,7 +11,7 @@
 
 **图1** 页面跳转
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nYYqn5y2R4SmedR0KZx7lA/zh-cn_image_0000002829706433.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8BBF03B1995541CC1A919766BE6409229D1FADD34743489C5451D132205240)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/9MpdCur-SBCwSXk9urOUQw/zh-cn_image_0000002806144790.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAFC79F96CBD302CF462F48077D9BA53EA125738B94DCC9137CFC72C0358667)
 
 Router模块提供了两种跳转模式，分别是[pushUrl](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-router#pushurl)和[replaceUrl](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-router#replaceurl)。这两种模式决定了目标页面是否会替换当前页。
 
@@ -223,7 +223,7 @@ private age: number = this.params.info.age; // 获取age属性的值
 
 **图2** 页面返回
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6EeaZDtgR3iO3nTRRoSQmQ/zh-cn_image_0000002829746377.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC932FAB017EB36D88598AAC8D2A37D4D9E13713D8B288E1903AD19AA2A4942)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fMgYGDvIQI697J6Cy0E80g/zh-cn_image_0000002834384549.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=453FF1CD067306B15F0C8F3423694E1B2418FABE675B30914C5F9AFF88F1743C)
 
 直接使用router可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)实例，并使用[getRouter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getrouter)获取绑定实例的router。
 
@@ -408,7 +408,7 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/oJANT91NRCyoybihVCpUnA/zh-cn_image_0000002801306520.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D749B7A1BB3230E6FEF888BFBD0F878266C0232BA34E41C03B6602D0C3179380)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/lY1R9F0pRf6bChoRcmUJ1g/zh-cn_image_0000002805984856.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA21E6051948AD0D7256F7B8EFDFAB27B926130D3A9B44FCDF5142A2EF368DCF)
 
 ## 自定义转场
 
@@ -422,7 +422,7 @@ router自定义转场可以通过[pageTransition](https://developer.huawei.com/c
 
 **图3** 页面返回前增加一个询问框
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/CugtTxwOSnez_jBuSvbDSg/zh-cn_image_0000002801146578.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F385E3D57CAF6343DD3C29D87AB412260CDF6C7D22C7925871A421D1D7E86D56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ZV_IOANaQkuTeGGjWyIzpw/zh-cn_image_0000002834464543.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D553969CD562B9412B02042733D167522128465700C78D09ED9DB4199524A2A6)
 
 ### 系统默认询问框
 
@@ -528,7 +528,7 @@ onBackClick() {
 
 **图4** 命名路由跳转
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/IqTydAXLTyCxlX_phnG26w/zh-cn_image_0000002829706435.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC299BC4F5F7C7A4211795835E67F6C408B72DBF6A5668DBFD9E677BF4C2605F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EYV_MF6oRXqPspD5HwL-Rg/zh-cn_image_0000002806144792.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B02F18EF7FE23B252407D6F241E3C4982A30A88E0CCE5D69C6452911F47CD73)
 
 在想要跳转到的共享包[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)或者[HSP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp)页面里，给[@Entry](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components#entry)装饰的自定义组件EntryOptions命名：
 

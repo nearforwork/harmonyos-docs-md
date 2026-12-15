@@ -14,7 +14,7 @@ Accessory Kit助力华为生态合作设备实现更高级的体验。例如：�
 
 ### 支持的设备
 
-Accessory Kit支持Phone、Tablet、PC/2in1。
+Accessory Kit支持Phone、Tablet、PC/2in1设备；从API版本26.0.1开始，新增支持Car设备。
 
 ### 功能使用限制
 

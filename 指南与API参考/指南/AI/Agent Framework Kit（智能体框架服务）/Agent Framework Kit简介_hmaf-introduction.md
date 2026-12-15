@@ -10,7 +10,7 @@ Agent Framework Kit主要包含Function组件和A2A（Agent to Agent）协议模
 
 * Agent Framework Kit 通过标准化组件，满足应用在不同场景、不同界面下的智能体入口诉求。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/tryB9NCvQPuL0DCGpwUEAw/zh-cn_image_0000002801148502.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3CCCF71B6729233A4DD78BFF068431367E4469DF0CF8A1244B31F4BC806712)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jkaNN_2ORx-upCjFI6G-4A/zh-cn_image_0000002829708357.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F39616A77371C04C060FBF93BF6435F95C620D5073C38CA7898FC43878150FEE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NMNo4sTES0K5nJ1wd29d5Q/zh-cn_image_0000002806146702.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C902FB770D078BC5E445A2CA3A5CC8674BCBC9335C14A9485D610522C6E2C371)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ksMNpyUFSmildb0meezJkw/zh-cn_image_0000002834386465.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AAA1B26BCEA47DFC24FBE6527E415F3C57216A8D0CFA85F4A56AE0DFFFC3978)
 * 通过A2A模块，在应用中智能体可以作为客户端或服务端与其它应用中的智能体进行交互。例如，当一个应用内的智能体需要调用小艺智能体完成某项任务时，可以通过 A2A 协议发起请求，实现跨应用的智能体协作。同样地，当某个智能体需要向其他应用提供服务时，也可以通过 A2A 协议作为服务端响应请求，从而实现更丰富的智能体联动能力。
 
 ## 约束与限制

@@ -14,15 +14,15 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
 
 **图1** 手机分享面板效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/xQEigMyaTqmzDRfATt1Ypw/zh-cn_image_0000002829708289.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=586F397333EA2CF4BDEF22990FAD827A435BC49824846AC2878854437B5D4141)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7OXPLl_pRuWfGrbD3iFDyg/zh-cn_image_0000002834386395.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA8ADC6DF01C2AAF948316F6FCAEC21FEA094F30CD3E636AC994A631EB6C9B1)
 
 **图2** 手机碰一碰跨端发起华为分享效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/sGlmf9mZTxa9i0-3u7tSDQ/zh-cn_image_0000002829748231.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=053C425B0857F57B5E6B378F1ED52D7EDC2BDEB9799FF7AF8D9AE01FA0B78D28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/HxDe6DrPSxeT3l9JrbPzew/zh-cn_image_0000002805986706.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=77101533BFDB731F4C0B215DFD7F29AA01CDDFB46350924F1FCBE2E36E13CD9F)
 
 **图3** 手机与PC/2in1设备碰一碰分享效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/6XfTo60xQEm0OR_-rf0Kjw/zh-cn_image_0000002801308376.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=83915AAEAC052B43232E85DA71B833D1BBFB11DEE57DEB423E527E9B3D650558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/TtADxIiwR9iBAkOU0JCP_Q/zh-cn_image_0000002834466389.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D056293CF00AFABCFAF8597E705007D5C07B5529502E78AC667CFD4B3BC2D16)
 
 ## 基本概念
 
@@ -54,7 +54,7 @@ Share Kit提供的[SampleCode示例工程](https://gitcode.com/harmonyos_samples
 
 **图4** 分享运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/kZHxRTC2St6AbLrQKs3MiQ/zh-cn_image_0000002801148436.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=154239470373E0CF2646A25FADB2B33974A9BE74BB4B6918F62B87FEFAD3D4DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/nk0aMj2aQN2vfOTr1RqG4w/zh-cn_image_0000002806146636.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E82FD163B6C00BD31A5600077CD76F69820CBB7572A1C8454670CE3CDEA56F)
 
 |应用类型|相关逻辑|
 |:---|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

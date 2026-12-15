@@ -9,11 +9,11 @@
 >
 > 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/B7ewE9WvTvqtcSxQ7yKkjg/zh-cn_image_0000002829708269.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA34013700702598F3635AFE2B0304DD26AE60E28F9FE9AF18A258E293CC5F8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-NGx6VBEQLql54ZVdt8v6w/zh-cn_image_0000002834386375.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A73A4660F395C2442E747C7DD0E37E46A5444DCCCC33FDA1BAFF283086FEB96B)
 
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/XC4e-hidQZS3-bfGJlw_6A/zh-cn_image_0000002829748211.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96C0F2D0970CEBD25C645D4659967887F6F1FCC6BCDB4693299D0CA54ED6C34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/eGoIqF2pRYq_vJIFKJXXkg/zh-cn_image_0000002805986686.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E653D86B88D8863C1EEBF7841654111C7372A5DE2226A5328EF32C3492BF4181)
 
 ## 填写收货地址场景
 
@@ -22,11 +22,11 @@
 >
 > 剪贴板数据源推荐场景目前仅支持中文姓名和中文地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OVjmti5QQHa1kqKlM08Chg/zh-cn_image_0000002801308356.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=58063B90FDD581BB300D00345DB20A11BCC7A5F7E17734D87F2A246D24276533)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/SnXwu0d7RhC17d_aMLqTUQ/zh-cn_image_0000002834466369.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=657C9B4D4E58902DFA9C48E7FB52E04D245D2DB52CEEF3C31C19AF567081CE61)
 
 示例二：根据用户输入，智能关联设备上历史表单输入、华为账号等信息提供输入建议，一键填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/uiXD3DYoSbivWAXxpuPGTA/zh-cn_image_0000002801148416.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4D2BED96A3329DE773ADB9D25A248676534B4CC9EA2FE0E4F1C2367522A14D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ErOUqtntQxuFJPxqCZus7A/zh-cn_image_0000002806146616.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F9A17208E761D1907C4DD7E3877635AD679CA2127D6D5D9284ED8F1A02B544)
 
 ## 示例代码
 

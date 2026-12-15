@@ -641,14 +641,14 @@ function foregroundCb(err : BusinessError, tagInfo : tag.TagInfo) {
     if (!err) {
         console.info("foreground callback: tag found tagInfo = ", JSON.stringify(tagInfo));
     } else {
-        console.error("foreground callback err: " + err.message);
+        console.error(`foreground callback err: ${err.message}`);
         return;
     }
   // taginfo的其他操作
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -662,7 +662,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.registerForegroundDispatch(elementName, discTech, foregroundCb);
         } catch (e) {
-            console.error("registerForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`registerForegroundDispatch error:  ${(e as BusinessError).message}`);
         }
     }
 
@@ -671,7 +671,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.unregisterForegroundDispatch(elementName);
         } catch (e) {
-            console.error("unregisterForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`unregisterForegroundDispatch error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -680,7 +680,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.unregisterForegroundDispatch(elementName);
         } catch (e) {
-            console.error("unregisterForegroundDispatch error: " + (e as BusinessError).message);
+            console.error(`unregisterForegroundDispatch error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -775,14 +775,14 @@ function readerModeCb(err : BusinessError, tagInfo : tag.TagInfo) {
     if (!err) {
         console.info("offCallback: tag found tagInfo = ", JSON.stringify(tagInfo));
     } else {
-        console.error("offCallback err: " + err.message);
+        console.error(`offCallback err: ${err.message}`);
         return;
     }
   // taginfo的其他操作
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -796,7 +796,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.on('readerMode', elementName, discTech, readerModeCb);
         } catch (e) {
-            console.error("tag.on error: " + (e as BusinessError).message);
+            console.error(`tag.on error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -805,7 +805,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerMode', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -814,7 +814,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerMode', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -920,7 +920,7 @@ function readerModeCb(tagInfo: tag.TagInfo) {
 }
 
 export default class MainAbility extends UIAbility {
-    OnCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
+    onCreate(want : Want, launchParam : AbilityConstant.LaunchParam) {
         console.info("OnCreate");
         elementName = {
             bundleName: want.bundleName as string,
@@ -934,7 +934,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.on('readerModeWithInterval', elementName, discTech, readerModeCb, interval);
         } catch (e) {
-            console.error("tag.on error: " + (e as BusinessError).message);
+            console.error(`tag.on error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -943,7 +943,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerModeWithInterval', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 
@@ -952,7 +952,7 @@ export default class MainAbility extends UIAbility {
         try {
             tag.off('readerModeWithInterval', elementName, readerModeCb);
         } catch (e) {
-            console.error("tag.off error: " + (e as BusinessError).message);
+            console.error(`tag.off error: ${(e as BusinessError).message}`);
         }
     }
 

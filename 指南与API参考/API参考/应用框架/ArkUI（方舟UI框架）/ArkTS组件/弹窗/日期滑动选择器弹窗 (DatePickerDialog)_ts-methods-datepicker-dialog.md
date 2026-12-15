@@ -172,7 +172,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/T5C1N4T0S0KhEEqLxl13JA/zh-cn_image_0000002801309372.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B128E5AC37C913E439FDAAAFF6D76FC9A1F69C4954E42B1BFFC09F871CBCD8B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/cRg1EBZ5Rouru_R6xRN8nw/zh-cn_image_0000002834467391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF95BA46A973D97F366E1A35C0110AF9D9C42AE2D5A4501594C17D3760D8529)
 
 ### 示例2（自定义样式）
 
@@ -253,7 +253,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/keXjkEbMQA6LwmBsOfv_lQ/zh-cn_image_0000002801149428.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57DB20B7BD87E1552815AA08AB05380FCFD5DEE288F1ED11BF2A314F5384557)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/e4UH-GuxRvOQQqmcTCqWtw/zh-cn_image_0000002806147636.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=421F92BD7B7B968E425A59D1798B33B3255F3E762B09826798836E88B9D5C591)
 > 说明
 >
 > 如需完全自定义实现日期滑动选择器弹窗，可以通过先使用[自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box)，然后使用[DatePicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-datepicker)组件来实现。
@@ -316,7 +316,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IxIXonU1TS6m_zlIFoT3ow/zh-cn_image_0000002829709281.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7609958C2A5A2891E6341E88384DA60BEF8CBFE38F450796907A30CE80C8B792)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HsTxkAzzTr-Sl34w6w_tZg/zh-cn_image_0000002834387393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4944FEA5EDC8735162AB6D78D2DC04C558F98E55BC240EF7CC7A3404D382D8F1)
 
 ### 示例4（设置弹窗位置）
 
@@ -354,7 +354,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/VbUlaGvrQwyOBBRies-PHA/zh-cn_image_0000002829749227.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC704040154EC19E1DECB89685B63BDFBFFD14141E67674F55165CA339503ED0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/GZOWoDguRGSQXcksvTqTkw/zh-cn_image_0000002805987704.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EB0BB48118E12BECDD8B734BFD1E1BDFB396767338E85B745695A9B9A8CD6E)
 
 ### 示例5（设置遮蔽区）
 
@@ -396,7 +396,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/56deockFSlGPXJM6rDI3lw/zh-cn_image_0000002801309374.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5C3510C182DD07E21B94CC0BA4985E8DF991A95272AAA00DAA43D91405A00F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2geGStj4Tv-DmgLYAUTaMw/zh-cn_image_0000002834467393.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=809EC4BECA6BFD3CD95B8B7D1D22FD43211DC9B958BF1ABB49DEE56813AF1FFD)
 
 ### 示例6（设置弹窗背板）
 
@@ -435,7 +435,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IfYN76pfQamn6BR9bGi7RQ/zh-cn_image_0000002801149430.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7ABD7EDA7C9528A12B0649804B35392681A68DD3BABE9B3DCBACAC4EC2BFCBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/3hz3-viTS1aYOwgtbzrSpA/zh-cn_image_0000002806147638.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D7011D74DCBA84196470D02C1F5266908ACD81130E7B81366B90AC8EF7F143)
 
 ### 示例7（设置公历农历）
 
@@ -488,7 +488,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/LTdrO7XVQp6jKYyOjpq1eg/zh-cn_image_0000002829709283.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BD315A9CDA76DB8291FE03710E17387CE7C738D99577C0EF3D3DD5CE1DC3FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/9_Sd3LePS0O4VR64qyQOww/zh-cn_image_0000002834387395.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=181572CA724C8CD31DCD0F40DA70C3B7036A28146A555920D9A4B2A2C34C2488)
 
 ### 示例8（设置显示月、日列）
 
@@ -525,7 +525,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sypK22lrRR-KWrX62DZU4g/zh-cn_image_0000002829749229.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB80C240F669AB596579494E730257B7953FE852518F19A32FA2FC752F76F8BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Ht_mdnjDS1OBUlhkGtJdUQ/zh-cn_image_0000002805987706.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BB5DA8F7F4C641683626787F3EB47F4DCBCCD0D9C58AB031CEC5DABED42DDC)
 
 ### 示例9（设置循环滚动）
 
@@ -571,7 +571,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TsDmGgtzSEmpBe_cFNHSNA/zh-cn_image_0000002801309376.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=362C91C4F70F3E00D940DADAD429E1AB7980C911F43240B9C1423802D29C34B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qSh12rNkSEiSNkMtmrkK8g/zh-cn_image_0000002834467395.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46B63BE1FB20A6FF7D1679FFA948393E59A96B6F1EF512B38C1010849D01FB3)
 
 ### 示例10（自定义背景模糊效果参数）
 
@@ -613,7 +613,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Uw0nnhZoRo27AAUwn6TTUQ/zh-cn_image_0000002801149432.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD3747A39AD69FCF6A9EB5594BE3315CEDDC621BD84AE6FF6CDBC6C920283EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MLNwxQ5eSX-W7F7QgfGqAA/zh-cn_image_0000002806147640.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDAD543B5491C73678F1ADC05E91AEE191AD2CE42155A395FCB000F46B0B530C)
 
 ### 示例11（自定义背景效果参数）
 
@@ -656,7 +656,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/nV_Pr9vpRwuBdzox-un0BQ/zh-cn_image_0000002829709285.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E772562159F600D519896A2A8E16855CD5286D74672A0FAA1F58406A9A438C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Vke0X2ZtRyuZpD3t0hohKA/zh-cn_image_0000002834387397.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DECB0F58FAAC60283AB876B05BEAA62CF2474CE94E3CDDBAA26F64971DD0D6EE)
 
 ### 示例12（设置沉浸光感）
 
@@ -696,5 +696,5 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pIUIyprdQ5mJW4ydUNFL0g/zh-cn_image_0000002829749231.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79A76B5D2FC83C2AE5BE897CB0B541D6852742823C95F91A40FB0C520C13C13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/t-yzrd0mQNO69SMBQVQ-rQ/zh-cn_image_0000002805987708.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=262B08EE912D47C2637909DF3B3FD3D18DE8DB0F6239069E198C0279B3203C20)
 

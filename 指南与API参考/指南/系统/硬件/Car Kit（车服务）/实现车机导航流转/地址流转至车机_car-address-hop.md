@@ -6,7 +6,7 @@
 
 碰一碰地址流转：用户在手机地址文本页面与车机中控屏指定区域碰一碰后，将手机上的地址数据流转至车机的地图应用，发起地址搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/yu-_QHYGT-G9YNTK6p1hSw/zh-cn_image_0000002801307542.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=909B6ABB7887C8AADC23FB4C01FFC9515FDD1FDC36E0E8E3727A06A2374D6A95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/NtTMUSw8THWHetqyhjHDvg/zh-cn_image_0000002834465555.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=802FF07268D2AB33D98F22BCAC7955EFA41875FF1D1C9E13FE328C0F30780E4A)
 
 ## 接口说明
 

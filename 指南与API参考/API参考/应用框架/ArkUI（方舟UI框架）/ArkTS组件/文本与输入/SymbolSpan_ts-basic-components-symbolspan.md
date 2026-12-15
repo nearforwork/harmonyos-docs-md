@@ -172,7 +172,7 @@ SINGLE表示单色渲染，适用于需要统一颜色的图标显示场景；MU
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LtPD-JuAR82bqnN--lT-xw/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA71EEB6A16D1D63B4714376020D864BC18D00EA948599EA317C39EF422F8A44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KqNrpv-PTc2_c2wxNb0L5w/zh-cn_image_0000002805987476.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B638FC36E57D46BBD798EC9A96793EB7F0AA6A05E2E511601794BA86C2AAD43)
 
 ### effectStrategy
 
@@ -336,7 +336,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/F58M4KZgT4qAURSXx9k9yw/zh-cn_image_0000002801309144.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=997BD6E0F99700F2D8C0CAC94555F3E5B234C8EC5EA21FD1E57D8920E336BFB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DbEg_hcuTIackFH0E1jeyA/zh-cn_image_0000002834467165.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A20B3F6B623F7ADEF95C09E93BA2B53E45980C226C4F17D65A2474D198683CF)
 
 ### 示例2（设置动态属性）
 
@@ -372,7 +372,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ade1CltUSgW4IyTf3jgbSA/zh-cn_image_0000002801149200.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E37433C87037CE6E8CC05889EE99D068D2492E832001256E58EBE8E8916A0C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/e64JJSu5QJWF1ZUFABPQ9Q/zh-cn_image_0000002806147410.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D369B7F64FC08F8DBB165BE9BCE0B55EC08E7570559220E1B4D509F1B1E82DA8)
 
 ### 示例3（设置字体粗细）
 
@@ -446,5 +446,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7g2o5CzDQ9SDgM4uZDd2hA/zh-cn_image_0000002829709055.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBFA551B933B753365A6E20FECC1FC1D23F39E4E88151CB5B9723D31A80AC6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/INocnoaGSQChodRwUeLtYg/zh-cn_image_0000002834387167.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FC70348033FE22908E038AA3F44FD92DDE5DEE63BC6049D7A445C7995204EC)
 

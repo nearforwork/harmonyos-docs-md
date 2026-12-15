@@ -147,5 +147,5 @@ struct AttrAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3nD7yhAdSgWUybxPjStLZQ/zh-cn_image_0000002801309338.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2795AFC0BE7FE51903BBB6776DD49CB0E8516AC64573F1CE28FCCE85CA6470)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Nj6hOiTWR3qrYvEV81uqNg/zh-cn_image_0000002834467357.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABC70851F9978685A6B447DCB3E9921324C134508EED2E6C9972450CAF135A9)
 

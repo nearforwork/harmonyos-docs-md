@@ -4,7 +4,7 @@
 
 生态应用可以通过监听智慧出行连接状态接口获取连接信息，适配HiCar业务（如：应用流转）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/mQFFBDGgR-qeBIDGQkChOg/zh-cn_image_0000002801307544.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A8FE0B3C062ED4E434FB88B178D08593810DF311E707C56CC729947FCEB34E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8c4Z41KaTiuuykHD0gxN8w/zh-cn_image_0000002834465557.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E48BF18DF824EAC88BEFC77834A1179FD3DE44DC9F0CCB02DFE0E7264F6D09)
 
 ## 接口说明
 
@@ -17,7 +17,7 @@
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D69IAuqaQaGp97b2rQsQ-Q/zh-cn_image_0000002801147596.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1FBA32CAC71B041F923057BD692602C90A6D8B05BDD0F034DB1FC3BBCC0E8D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/E-aoiC_QSHu2Jg8XmlBrig/zh-cn_image_0000002806145808.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4617F5A205BD196A5F5BE46FA014619196E39BC94F254E8CF014D346AC10914)
 
 ## 开发步骤
 

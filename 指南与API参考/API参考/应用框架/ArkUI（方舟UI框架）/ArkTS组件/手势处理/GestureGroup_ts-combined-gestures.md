@@ -132,9 +132,9 @@ struct GestureGroupExample {
 
 按顺序首先触发长按事件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/TP1CVfInRKyHthLWDWrnsA/zh-cn_image_0000002801308876.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6062CC919DB9A2139620CCF441AD68E05550E9C4E01F32E150B6A59BFDEA1D09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/vEbCL9xeRIOXUMdE4Chn6w/zh-cn_image_0000002834466893.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7A3C9AB6E333CD1BBDC21840F63E42EDB2ADF098E84043F4E6B03C5FB035584)
 
 按顺序首先触发长按事件，长按事件识别结束之后，触发拖动事件，向右下方拖动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VO_a9TTWTPy9VsQhad1qRg/zh-cn_image_0000002801148932.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59ED16EAD41629BC08772A2A6C333219D44E1C0386145B564ACD4692781F86B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KK_J5-64QKSisE6AQppElQ/zh-cn_image_0000002806147138.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C187790E6CA3CABEB4263E23FD7E5888ABD02BE4CCA1A60BC51AF9C5398DFD50)
 

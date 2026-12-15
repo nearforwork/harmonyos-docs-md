@@ -9,11 +9,11 @@
 
 开发者可以通过该接口拉起应用评论弹窗对应用进行评分及评论，无需进入应用市场应用详情页进行评论。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EDVdfc6ZSEiquPNnYW6MJA/zh-cn_image_0000002801307968.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1F6125B3889EF826FDC4BA9C7AC672529CF297F5BC5BAB4D3FCAF0DB4D5119)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/b1N1Lgf6Q7OdfAvEFlpgKQ/zh-cn_image_0000002834465979.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=6217FF5A30242A0C0A98BAF655D037DF4D82D20C04D5ABD46C282A54B164F31A)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ZeUzs1yLQgyiaAidVfJ1lA/zh-cn_image_0000002801148026.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1B7201BAF34F77A605314D1285CF53EDA0EB47B59118E6459E131B122A9894)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/7_hARVa5QrCvdJ_ebLhEuQ/zh-cn_image_0000002806146228.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DD56920199AA3541F74CC493FEABA7CACD617E0E5DD36BF07171AF7AC7D51D3)
 
 1. 用户需要在应用内评论应用。
 

@@ -478,7 +478,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Ze2OEM4gRGOTIc_pS9jImg/zh-cn_image_0000002829706947.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4165B6CE193AFC7BD79E5C3A36A2671E5B7FAE6A53F91D1B35709F5C5188A154)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/lADHMwYTRF-_Iwfa2cxwMQ/zh-cn_image_0000002806145304.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB875A98DAEAE382D07018E62E6B6E53FFB42547E64731293981F53873DFDAB)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -673,7 +673,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Cyu0ZFCRTtGMYItZpoI37Q/zh-cn_image_0000002829746889.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D7DBA9E750A0C7AD49BFC26ED1CE9A6278800507F1E519B14B02964ED42A26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/dIDbXOOqT2i7W52ofXvSZA/zh-cn_image_0000002834385061.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C478D47AF8F609D797074B3EB5CB01B87DF3B51B1F4F4ACBD0B36E66993C54)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1143,5 +1143,5 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
 
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Q66UNXEFSXWyDA4Q5u-Hiw/zh-cn_image_0000002801307038.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F537F22DC27FF6C36FC6897B7280CF7FE86A2A81998ED22CF88505D04A15501A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/6-JoswoNRnqhvJH6eB8mVw/zh-cn_image_0000002805985368.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=44577B666F3BF8E5923A98FFCE115154307F1643212F15967EEFD0A924AE137F)
 

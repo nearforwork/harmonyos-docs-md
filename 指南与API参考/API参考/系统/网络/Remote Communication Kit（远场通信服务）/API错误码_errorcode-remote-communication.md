@@ -582,7 +582,7 @@ client和server协商的加密算法系统不支持。
 
 抓包分析协商的算法。
 
-## 1007900060 远程服务器SSL证书或SSH秘钥不正确
+## 1007900060 远程服务器SSL证书或SSH密钥不正确
 
 > phone | 2in1 | tablet | tv | car | wearable
 
@@ -592,7 +592,7 @@ SSL peer certificate or SSH remote key was not OK.
 
 **错误描述**
 
-远程服务器SSL证书或SSH秘钥错误或者无效。
+远程服务器SSL证书或SSH密钥错误或者无效。
 
 **可能原因**
 

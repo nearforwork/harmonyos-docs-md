@@ -150,10 +150,6 @@
    };
    ```
 
-   效果：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j7tNPwJlQjaPB6wDOUhABA/zh-cn_image_0000002764286444.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFADFCFE39A83DBDB436623778385CA1C32CC5E8AC725CB6DC1935F4DB13F1F "点击放大")
-
 方案二：使用全局时间戳手动检测
 
 用一个全局时间戳lastActiveTime记录用户最后触摸时间，应用生命周期内所有空闲检测均基于该时间戳计算差值。lastActiveTime只在以下情况更新为Date.now()：应用启动初始化、用户触摸屏幕、超时弹窗关闭，其他情况均不修改，包括应用进后台、回前台未超时等。

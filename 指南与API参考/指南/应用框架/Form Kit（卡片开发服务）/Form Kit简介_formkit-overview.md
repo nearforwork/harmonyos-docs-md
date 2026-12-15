@@ -15,13 +15,13 @@ Form Kit（卡片开发服务）提供了一种在桌面、锁屏等系统应用
 
 **图1** 卡片常见使用步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/79lD6Bg3RCWIWYaYh02Pvg/zh-cn_image_0000002829747127.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB96617BC6511FCD4450631573144EB28976AA76F894066DE87CD2DA7BA22A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/I-y4oX9cSRK4Xips3-0S-g/zh-cn_image_0000002834385299.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB03411161BAA185E2D142039D30C904A0092A6CEEBC9ABFA69FE2948698388)
 
 ## 服务卡片架构
 
 **图2** 服务卡片架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/VRImr2HDSneLUAHj6CPZiA/zh-cn_image_0000002801307276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=521A987C9339859EBE748C6E744075BA11CF639D18F896838FB1DF7FD19B701B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZwLSdoSdQfSXwgWvec353Q/zh-cn_image_0000002805985610.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA18E178CD4B3D50DDA6BF89FC956C716F6FE2AD21AAFD2B72565A92CF157C7D)
 
 **卡片场景中涉及到的基本概念**
 

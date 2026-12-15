@@ -71,7 +71,7 @@ suffix?: Callback<void>
 |:---------------|:---------------------------------------------------------------------------------------------------------------------------------------|:-|:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |items|[ChipGroupV2Items](#chipgroupv2items)|是|@Require @Param|每个ChipV2的特定属性，参考[ChipGroupV2ItemConfig](#chipgroupv2itemconfig)类型。 值为undefined或空数组时，ChipGroupV2不渲染内部的[ChipV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2)。|
 |$items|[Callback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#callback12)<[ChipGroupV2Items](#chipgroupv2items)>|否|@Event|ChipV2项的双向绑定回调方法，当需要监听或修改ChipV2项列表时传入此回调。 默认值：undefined，不触发回调。|
-|itemStyle|[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)|否|@Param|ChipV2的style属性，如颜色、大小等，参考[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)类型。 默认值： { size: ChipV2Size.NORMAL, backgroundColor: $r('sys.color.ohos_id_color_button_normal'), fontColor: $r('sys.color.ohos_id_color_text_primary'), selectedFontColor: $r('sys.color.ohos_id_color_text_primary_contrary'), selectedBackgroundColor: $r('sys.color.ohos_id_color_emphasize') } 值为undefined时，按默认值处理。 图标填充色（[fillColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)和[activatedFillColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)）的设置与对应的字体颜色保持一致：未选中状态下fillColor与[fontColor](#chipgroupv2itemstyleconfig)保持一致，选中状态下activatedFillColor与[selectedFontColor](#chipgroupv2itemstyleconfig)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](#chipgroupv2itemconfig)和[suffixSymbolIcon](#chipgroupv2itemconfig)。|
+|itemStyle|[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)|否|@Param|ChipV2的style属性，如颜色、大小等，参考[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)类型。 默认值： { size: ChipV2Size.NORMAL, backgroundColor: $r('sys.color.ohos_id_color_button_normal'), fontColor: $r('sys.color.ohos_id_color_text_primary'), selectedFontColor: $r('sys.color.ohos_id_color_text_primary_contrary'), selectedBackgroundColor: $r('sys.color.ohos_id_color_emphasize') } 值为undefined时，按默认值处理。 图标填充色（[fillColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)和[activatedFillColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2imageiconconfig)）的设置与对应的文字颜色保持一致：未选中状态下fillColor与[fontColor](#chipgroupv2itemstyleconfig)保持一致，选中状态下activatedFillColor与[selectedFontColor](#chipgroupv2itemstyleconfig)保持一致。如果需要设置不同的颜色，可以在传入items时使用[prefixSymbolIcon](#chipgroupv2itemconfig)和[suffixSymbolIcon](#chipgroupv2itemconfig)。|
 |selectedIndexes|Array<number>|否|@Param|被选中ChipV2的索引。 取值范围：索引值必须为大于等于0且小于items数组长度的整数。传入不在取值范围内的索引时，该索引不生效。 默认值：[0] 值为undefined时，按默认值处理。 当multiple等于false时，如果没有传入selectedIndexes，默认是第一个ChipV2被选中，如果传入的selectedIndexes有多个元素时，默认第一个索引的ChipV2被选中。 当multiple等于true时，如果没有传入selectedIndexes，默认第一个ChipV2被选中；如果传入的selectedIndexes有多个元素时，所有对应索引的ChipV2均被选中。|
 |$selectedIndexes|[Callback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#callback12)<Array<number>>|否|@Event|被选中ChipV2索引的双向绑定回调方法，当需要监听或修改选中的ChipV2索引时传入此回调。 默认值：undefined，不触发回调。|
 |multiple|boolean|否|@Param|是否选中多个ChipV2。 true：支持多个ChipV2选中；false：仅支持单个ChipV2选中。 默认值：false 值为undefined时，按默认值处理。|
@@ -132,10 +132,10 @@ ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
 
 |名称|类型|只读|可选|说明|
 |:-----------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|prefixIcon|[ChipV2PrefixImageIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2prefiximageicon)|否|是|前缀图标属性，用于在ChipV2文本前显示Image图标。当需要在ChipV2左侧显示图标标识时设置此属性。 默认值：没有前缀Image图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
+|prefixIcon|[ChipV2PrefixImageIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2prefiximageicon)|否|是|前缀Image图标属性，用于在ChipV2文本前显示Image图标。当需要在ChipV2左侧显示图标标识时设置此属性。 默认值：没有前缀Image图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |prefixSymbolIcon|[ChipV2PrefixSymbolIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2prefixsymbolicon)|否|是|前缀Symbol图标属性，用于在ChipV2文本前显示Symbol图标。当需要在ChipV2左侧显示Symbol图标标识时设置此属性。 默认值：没有前缀Symbol图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |label|[ChipV2Label](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2label)|否|否|ChipV2文本属性。 **装饰器类型：** @Trace|
-|suffixIcon|[ChipV2SuffixImageIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2suffiximageicon)|否|是|后缀图标属性，用于在ChipV2文本后显示Image图标。设置该属性时，allowClose属性将不生效。 默认值：不显示后缀Image图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
+|suffixIcon|[ChipV2SuffixImageIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2suffiximageicon)|否|是|后缀Image图标属性，用于在ChipV2文本后显示Image图标。设置该属性时，allowClose属性将不生效。 默认值：不显示后缀Image图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |suffixSymbolIcon|[ChipV2SuffixSymbolIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2suffixsymbolicon)|否|是|后缀Symbol图标属性，用于在ChipV2文本后显示Symbol图标。设置该属性时，allowClose属性将不生效。 默认值：不显示后缀Symbol图标。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |allowClose|boolean|否|是|关闭图标是否显示。取值原则：true表示关闭图标显示，false表示关闭图标不显示。当传入suffixIcon或suffixSymbolIcon参数时，allowClose不生效；未传入suffixIcon和suffixSymbolIcon参数时，allowClose决定是否显示关闭图标。 默认值：false 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |closeIcon|[ChipV2CloseConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-chipv2#chipv2closeconfig)|否|是|关闭图标的配置，包括无障碍属性配置。当需要自定义关闭图标的大小或无障碍属性时设置此属性。 默认值： - fontSize默认值：size为ChipV2Size.SMALL时，默认值为$r('sys.float.chip_small_font_size')；其他情况默认值为$r('sys.float.chip_normal_font_size')。 - 无障碍默认值：无无障碍描述。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
@@ -174,7 +174,7 @@ ChipGroupV2Item的构造函数。
 
 > phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
-ChipGroupV2ItemConfig定义每个ChipV2的非通用属性配置。
+ChipGroupV2ItemConfig定义每个ChipV2的特定属性配置。
 
 **起始版本：** 26.0.0
 
@@ -671,7 +671,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ybACLKBMQuKB-m0ucdnJXg/zh-cn_image_0000002829709335.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A552338447705124B0F2913320CB56737F0C74A569E72FABEFA85B3C477C48FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/e7iD2iu1TYOXWdhVlvZT6w/zh-cn_image_0000002834387447.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC842F1A9617904E5145740BD41A64A8D378FD96F61DA514435BAB0E1EBDCD0A)
 
 ### 示例2（ChipGroupV2设置最右侧自定义组件）
 
@@ -771,7 +771,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1d0_JNQKTXy0kB9AVSay9Q/zh-cn_image_0000002829749281.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C543FA1021D03F350ADBE3DB81F21EF48052FF4523E9BDB20A9AB9B07BD54C9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/dejA87QBRZCHVEDzK17IJw/zh-cn_image_0000002805987758.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBEE1EB98D1CDB5D2172979ED44BA837D4A74B8E55D5A9E08A1142AA4B33FCAB)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -875,7 +875,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RVQM1ZwTQhq1a4TDalFVYw/zh-cn_image_0000002801309428.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C061AE7574CC9D1D193A97580B12B80AD3D1A39C7A0FB2AD40D72D235860178B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/BwIHBNbBTRKZ7zi4eSZoRQ/zh-cn_image_0000002834467447.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=476CAE376EDA609442E3470EB0F7C07F8B70D0CC743A4A3A9B7B74955005DA37)
 
 ### 示例4（监听ChipGroupV2内对象类型属性的内部属性变化）
 
@@ -954,7 +954,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/WqqTIZFZScqWPAfXWtdHmg/zh-cn_image_0000002801149484.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71B88CC92DBE2DC450A1910F2169D39CCBC8139EE44F0768B61F3EAB89C26CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/SWnRuv-dQ523-NuiiEv3wA/zh-cn_image_0000002806147692.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=12188750C71C54B01D9E95A2AF84B6C1AD3C828C11CBA20E2B0311ACAE6D242B)
 
 ### 示例5（设置系统材质样式）
 
@@ -1047,5 +1047,5 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/4HcUoVR0Q-ivN3azLzrAAg/zh-cn_image_0000002829709337.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B362DA67BED6A08435DC2EE794ED9D8AC1A93F44542B04606455EAA4FBB221A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ShdxMotpS0S2zuvi6Mc_oA/zh-cn_image_0000002834387449.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=2546695EF918307482044FDC65BBDACD67223C1BF7744CE3D5B808683D274F47)
 

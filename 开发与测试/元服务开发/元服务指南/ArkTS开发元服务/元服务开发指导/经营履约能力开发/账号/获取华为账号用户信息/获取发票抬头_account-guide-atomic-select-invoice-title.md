@@ -4,11 +4,11 @@
 
 当元服务需要获取用户发票抬头时，可使用[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-invoice-title)，帮助用户打开发票抬头选择页面进行选择或管理发票抬头。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ThYQzztoRPauGp-oKY0b9Q/zh-cn_image_0000002829710301.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2150904CF368B166876C2CC4E94B7EA68546E4FDE10FEE638E1709C948FEA2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dC7com-7Qf6nt2omUjOcWw/zh-cn_image_0000002834388353.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F04F74C464A6A9347D6CC19EB81AE05433359B3D205787988A3D700D6EBC508 "单击放大")
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/0Or-EtttSoGa9cLdPWCI4Q/zh-cn_image_0000002829750241.png?HW-CC-KV=V1&HW-CC-Date=20261204T123202Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EDBE65D29DCF88848D3BB91563D49E78F57F8B18A28953E5B3BF57F9DE8F672)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/SqQfkabXR165hY4AkSkJZA/zh-cn_image_0000002805988660.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B810CFC5181A5B43EF336B053FE56CE4CA8F83842BC924144D6A98ECB87899)
 
 流程说明：
 

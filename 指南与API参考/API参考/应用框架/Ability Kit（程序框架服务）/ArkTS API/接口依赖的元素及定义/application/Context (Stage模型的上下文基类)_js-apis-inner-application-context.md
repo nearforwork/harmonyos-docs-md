@@ -14,10 +14,10 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 
 * 不同类型Context的继承关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/m8Jj-XK-Spiq_fFx7wMbnA/zh-cn_image_0000002801148702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE107606033B3941E153CFB3E275D20C5392A887D1703ED7819529E56C864808)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wbEnbq7XQkKmZYQNLyBxHw/zh-cn_image_0000002806146904.png?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0873295861DEA128CA8A7620251BA62EC64CFE836447B14B69257B3FD087EE6)
 * 不同类型Context的持有关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hY_HgxbnQam_N6kTiREO0w/zh-cn_image_0000002829708557.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C19AA088B2F838B72EA1FB474F6984BC0B3823DDAFC68B45FFA60795D6981D3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_LwTTPW9R7yJRs0lIXnnog/zh-cn_image_0000002834386665.png?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5C0B91D75E3AD0ECAA1B9087A9491B9B1FC8DB816F3B82DFADB289EF1060C8)
 
 > 说明
 >

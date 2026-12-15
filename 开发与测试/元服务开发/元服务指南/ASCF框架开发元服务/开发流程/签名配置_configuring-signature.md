@@ -64,17 +64,17 @@ ascf generate-csr --keyAlias <key-alias> --keystore <keystore-path> --keystorePw
 
 ### 在ASCF助手中生成密钥和证书请求文件
 
-在元服务项目中点击元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/U-yvwhbpTyKpkBg_OYNiPg/zh-cn_image_0000002800717156.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F8FB9422C0A9CD154733874C9BCF764700171B6D173996306BC28856132373 "单击放大")显示开发者主页，点击签名配置，如下图所示：
+在元服务项目中点击元服务图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/KYMBlY38QTWRYSt1_kO1pA/zh-cn_image_0000002807303188.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D429294F1D29DDA1227555DCC64A16A274DB56D73E664A60BBA1C16DFEE92D3 "单击放大")显示开发者主页，点击签名配置，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/0WWDyDIaSrC9l3YAZjVBHQ/zh-cn_image_0000002800557222.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=3306418AA8DE7D2C1C0E8828670E6B67784404746BF42873F6E7D7C3DF446C2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/dybXDPVDTPWGK84PU0_qKw/zh-cn_image_0000002835422919.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA132B03A9EF063AA36D6FBE022A8DFDC12C9D92CF230787C4B1E960E6D3E819)
 
-点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/OFklZbLJTqKeO_mP7-b0nw/zh-cn_image_0000002829237029.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5BE532A0C5B87F1FD15869B92C43A50FB3E79A8DA3D0A661FF8AE08C02B8A2 "单击放大")，如下图所示，填入对应信息，点击"下一步"，即可生成或者使用已有的密钥。
+点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/umdNxO3EQma1y7l_KIWFvA/zh-cn_image_0000002835582901.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=263FBD35B857BE6250ED3775EE22545DCE1CF69385344D3B4BABA2436339F668 "单击放大")，如下图所示，填入对应信息，点击"下一步"，即可生成或者使用已有的密钥。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/P2EtQxyKRGmR6wtPg_QVWw/zh-cn_image_0000002829117095.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=079B90AF5BF574F7AE0E0FBB38EFC30E3EDBDCB7CBC3F378B5B2A8DAFD0E1C14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/5jaGu4TWTfOExP2ciwQpSg/zh-cn_image_0000002807143256.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D102B65CB5BC143D196ED70CF0E9CB131F660687E6E7EE7A89F68A5A499FD845)
 
 如下图所示，填入对应信息后点击"完成"，即可生成证书请求文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/NM0JwdZoRMKreMTnlG2YrA/zh-cn_image_0000002800717158.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA3FDF77A94389F40425DEA41C63DDC914218D66E544ACFCCD11DA39B601F71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/2ubxujwzQBOrIS-hJzQXLA/zh-cn_image_0000002807303190.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE88EEC7994515A3582549FA4A663CDB383576093AF047BD370063CF8FA8EE9)
 
 ## 申请调试证书和Profile文件
 
@@ -88,10 +88,10 @@ ascf generate-csr --keyAlias <key-alias> --keystore <keystore-path> --keystorePw
 
 2. 在左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/k2FdF2KbQtaAXw0zNdC8Lg/zh-cn_image_0000002800557224.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A468B02D4F3894364B6A13C859DFBEDF266A873C2ACFB3CE500201CFC09DE11)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/5NjhafOtSwWp2j-66rKjvg/zh-cn_image_0000002835422921.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BAD700D82A43B1B35B99EA34FFB8A909BA5578B1E435C766FE63B958A0ACC9)
 3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/76vb5fHTTaOEE53f4q1G6g/zh-cn_image_0000002829237031.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=581855EAE383BA45BE4FD4630AF7B78D85A1BA2E4E4453E0F7552FD220021003)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/onXvxGNQRh2BuNAIX6Dozg/zh-cn_image_0000002835582903.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=84F489EA4747090857AC4C729EA9DDD5BCF3844240CFF977C33AD68CE9A39438)
 
    |参数|说明|
    |:------------|:-----------------|
@@ -101,7 +101,7 @@ ascf generate-csr --keyAlias <key-alias> --keystore <keystore-path> --keystorePw
 
 4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续调试签名使用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/m9ccVubQQe6Z3CsKKlbOMA/zh-cn_image_0000002829117097.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0BC3DE52D4CF9E8123437F57F13A298FF3A1906D363433E1263CC67ABE8EF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/DbdEaxneTLa6LnoD5ndR4Q/zh-cn_image_0000002807143258.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57EB686B8AB11D5DD1E8AD432D47897C9ABCA5BFC972EB7ECBAB85AF7D2BBEB)
 
 > 注意
 >
@@ -116,7 +116,7 @@ ascf generate-csr --keyAlias <key-alias> --keystore <keystore-path> --keystorePw
 
 点击"配置"，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/aTBCMKxjQNS8PH_spxbXQQ/zh-cn_image_0000002800557222.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9C05C1F301B2ED09380557A775012498464C19BD90235569824C1A288DA8FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/tOcgrbfRQBqrc6atMSUAbQ/zh-cn_image_0000002835422919.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6338F7767FD60CF1FC9F25B6D723BBA1C3D67EFE9E8DFC2FE2A977648643CC9B)
 
 在输入对应的信息之后点击"应用"或者"确定"，即可在build-profile.json5文件中对应的signingConfigs字段生成配置。
 

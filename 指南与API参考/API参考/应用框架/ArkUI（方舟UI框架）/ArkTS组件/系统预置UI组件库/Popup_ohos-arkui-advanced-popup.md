@@ -188,7 +188,7 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/s2wVHDUCRj29yb4TXJb9ug/zh-cn_image_0000002829749311.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DBE65012BD82DA3160C14CC51501B0C550175CB250C450B82A2F1BD7EAE5C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/fNcMTwL7TymSQDf33foScA/zh-cn_image_0000002805987788.png?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D93AB4D457C6781822F0C59351CB37668042B6535F796CC6F03F4C4AEF25AF71)
 
 ### 示例2（设置镜像效果）
 
@@ -265,7 +265,7 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/X017gmQRRBG4giIo7FUV_w/zh-cn_image_0000002801309458.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=586EB3F5E608CBCCC03FDEFE547AA50A25DFE09B9AC5D0623A23D9BE0F11C4EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/l3itKRfJQmOU-hilBJBlkg/zh-cn_image_0000002834467477.png?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=393D33612EE2ED7370086933ABD6AC366D671C9D3A2F58D1517CFD1D49E6CBD9)
 
 ### 示例3（设置自定义宽度）
 
@@ -333,5 +333,5 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_eDlN8rNT3mXM0NA4i7L-g/zh-cn_image_0000002801149514.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9C90E3D941242BF97E6605E7745BAE94F08FCBDE5DB7D0FE06787FCE198A30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/bEweaEsNQw2L4jweB3bF-A/zh-cn_image_0000002806147722.png?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18FC27FFD7BF12FFD2CBBC8B0A9EA2BAFBBDF88A4162EF14D47E64B1F201475)
 

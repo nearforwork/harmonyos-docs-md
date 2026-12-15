@@ -107,7 +107,7 @@ colorFilter(filter: ColorFilter | DrawingColorFilter)
 
 |参数名|类型|必填|说明|
 |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|filter|[ColorFilter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#colorfilter9) | [DrawingColorFilter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#drawingcolorfilter12)|是|1. 给图像设置颜色滤镜效果，入参为一个4x5的RGBA转换矩阵。 矩阵第一行用于计算R'（新的红色分量），第二行用于计算G'（新的绿色分量），第三行用于计算B'（新的蓝色分量），第四行用于计算A'（新的透明度分量），4行分别代表不同的RGBA的分量。 当矩阵对角线值为1，其余值为0时，保持图片原有色彩。 **计算规则：** 如果输入的滤镜矩阵为： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/IvaqY780RuCJdN_4qWriaA/zh-cn_image_0000002801149192.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB828C5D73FBE32F7060B88FA2F7C0A921F8611DC75750E541FBA7790BC436D) 像素点为[R, G, B, A]，色值的范围[0, 255] 则过滤后的颜色为 [R', G', B', A'] ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qk3FRk-QS222N554Y-N-8Q/zh-cn_image_0000002829709047.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D04E5B31EA098FC2380983B6C055210EF97AB1ABBA940880E1A1999FBD43C6) 2. 支持@ohos.graphics.drawing的ColorFilter类型作为入参。 **说明：** 该接口中的DrawingColorFilter类型支持在元服务中使用。其中，svg类型的图源只对stroke属性生效。|
+|filter|[ColorFilter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#colorfilter9) | [DrawingColorFilter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#drawingcolorfilter12)|是|1. 给图像设置颜色滤镜效果，入参为一个4x5的RGBA转换矩阵。 矩阵第一行用于计算R'（新的红色分量），第二行用于计算G'（新的绿色分量），第三行用于计算B'（新的蓝色分量），第四行用于计算A'（新的透明度分量），4行分别代表不同的RGBA的分量。 当矩阵对角线值为1，其余值为0时，保持图片原有色彩。 **计算规则：** 如果输入的滤镜矩阵为： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ir3qEExjT22efcod0NSpYQ/zh-cn_image_0000002806147402.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D9184BA01043280CA74378F312582090B3C4A26C0D82A063D126A06B92C533) 像素点为[R, G, B, A]，色值的范围[0, 255] 则过滤后的颜色为 [R', G', B', A'] ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/XwdLMHKwSfGaASGe44DGxg/zh-cn_image_0000002834387159.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3B14F049075842478A5A58F0A20B58B473BAD739D365E7B9FBC2CFA0B141B9D) 2. 支持@ohos.graphics.drawing的ColorFilter类型作为入参。 **说明：** 该接口中的DrawingColorFilter类型支持在元服务中使用。其中，svg类型的图源只对stroke属性生效。|
 
 ### supportSvg2^22+^
 
@@ -293,7 +293,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-ZGt1dxVQ-G_FfYF00IzUw/zh-cn_image_0000002829748993.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=71470055D1426794C2EDF13B543443451D77B322A2233B302F41C02E747E41BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JQ9A6z3bRrKaRpq7OlJCjw/zh-cn_image_0000002805987470.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8AD59C6439E3AE9F3778E368AB0AE0EA4B0C6DE4B4915D0F519EAC481222A44)
 
 ### 示例2（设置背景样式）
 
@@ -324,7 +324,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/TcjFVv8fQkOU-yHTHp0y2w/zh-cn_image_0000002801309138.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CDF6FABE919C4A7413D9EEFF238CCBDCAE7E6F0C521A277A19DD227B03046B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/a99XzDHGR8KzK52dYlzmzQ/zh-cn_image_0000002834467159.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B0909698255CD0A891FCA15EE003DD36308515E7F2E3260F99685A67BAA135)
 
 ### 示例3（为图片添加事件）
 
@@ -404,7 +404,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/rKSy17-pS7SGfDhQd5XKjQ/zh-cn_image_0000002801149194.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F886ED119FBA7B29459C82291333CA298A5B5B5B76103082121DCAB37699DEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/FJFnnbdDS0SXVyy11hXw3A/zh-cn_image_0000002806147404.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A29340E968C6A443B5738C632E8255452A85DB890CCF7668242A55A837CB685)
 
 ### 示例5（设置加载占位图）
 
@@ -479,7 +479,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Kgtc87rqQLmvgSSRfAl_qQ/zh-cn_image_0000002829709049.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFAE3D41D8626DE8998C47A66E862070864B774EA3DD903D8452BBE7A06DF5D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/95j9br09RWGROcufHzhTDw/zh-cn_image_0000002834387161.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6187A4CA1F4468185556E380A6582FEAB8C29EF48BEA6F23C82092ADC19644EE)
 
 ### 示例6（使用supportSvg2属性时，SVG图片的显示效果）
 
@@ -522,7 +522,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/fg7dkCD-Scax8nFQYMJ3Eg/zh-cn_image_0000002829748995.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B00799F21AC343494343CB42E3C683F9F74EEDB65E2A39A1C4EF944167FA1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/IYL3m6kZQHazBc-v1cIkgA/zh-cn_image_0000002805987472.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE213644F752A1EA148D6D3C45DB5020B5A6FA1E0D607D4771D4EC24E84EC140)
 
 ### 示例7（设置图片拉伸）
 
@@ -591,5 +591,5 @@ struct ImageSpanResizablePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/EYg0mobYRjmBMv8zF4Gdzw/zh-cn_image_0000002801309140.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D13A71D35D92742D597237524F55BAEFAECE1424F56381FECB02284A6A26D8E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/I-LSV2-eRKqYmfF7RGP28Q/zh-cn_image_0000002834467161.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=754B9EFA31A2505E05455E6DB18C19FA1C568F1FA6CA0A75B10F30BE94375A6E)
 

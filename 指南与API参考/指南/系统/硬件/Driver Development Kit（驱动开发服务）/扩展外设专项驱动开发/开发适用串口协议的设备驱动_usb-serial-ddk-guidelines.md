@@ -33,7 +33,7 @@
 
 **图1** USBSerialDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/bbxBDn6oRAyodDQ26pCqDQ/zh-cn_image_0000002829707461.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C5912FB1887ED96FE0614B392B552AEC3189A394AF4B535D726DD1D742EDDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/eG_WRYYfQaC9am2EFqFqzA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D01B31DD9423F1416255316BE14B46A486F7E6C3E0CCFF2D17C07EAD057CEA)
 
 ### 约束与限制
 

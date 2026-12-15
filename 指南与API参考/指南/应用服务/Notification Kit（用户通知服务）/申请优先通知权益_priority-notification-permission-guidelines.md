@@ -14,28 +14,28 @@
 
 ## 申请步骤
 
-1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"开发与服务"。
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)，选择"应用管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/n7RjpAZFQqyf-Y184hsr_g/zh-cn_image_0000002829708167.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A440F5F0B4FB917ADE5C13C1D87C9C55AF08904DBDB8ED2514E2B7A2A43275C)
-2. 在项目列表中找到您的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/m9wO7QUBTOycHkyhApdJgg/zh-cn_image_0000002834386271.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=2583B6F3221FD994C5B25B0861E05E364E4CC0BC327323ECEDD5F4E58BDD914B)
+2. 切换至正确的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6QXhB99GSCakp-veQVm2TQ/zh-cn_image_0000002829748109.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D370EC771D7E064A8DF98CDA08866C77C384008AA2DE7A691DC9915EA2C5B4A7)
-3. 进入"项目设置 > 开放能力管理"页面，点击"优先通知"的"申请"。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Fyt8Ki3YT5iQjAr12vwBYQ/zh-cn_image_0000002805986584.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A8B2F58C712B99D76EB58B3A3873FC24C548D2545A47DFD318063F9119A362)
+3. 进入"开放能力管理"页面，点击"优先通知"的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSxdLvkqQ2G2Gyawa9iOMA/zh-cn_image_0000002801308254.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3B18B5D5D9EFC8F358FFB9E2BA42F924E518E965E526369771BCCF38B84A8F)
-4. 开发者可参考"申请原因"中的模板，提供申请必须的相关信息，包括应用介绍、使用场景、申请用途、附件、承诺信息，然后点击"提交"按钮。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/4KXwfg59SZ2YviZflSmUsg/zh-cn_image_0000002834466267.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B4B888A43622130F941FB27FACD6B3F334EE27D63278CCCA2CE98CD61F4C85C)
+4. 在应用类型和业务场景满足后，开发者可参考"申请规则"中的要求，提供申请必须的相关功能示意图，完成声明确认勾选，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ks6keNCKTJOyrFUHYLKxfg/zh-cn_image_0000002801148314.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15C72AF4B162D6D90706CA3DE34FEAC517B99C4922A20249BBEECD8D2354D4F)
-5. 开发者可通过互动中心的"服务开通申请"消息获取优先通知权益申请结果。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pjsnzZkrRPCzOp8qjRUong/zh-cn_image_0000002806146514.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB57D779D379DCC3D02C713780E4C2BEE812FD0908FFD4F66FA99D23E1DCB78)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/m-iOc0p4SAWpDmsXf9DBgg/zh-cn_image_0000002829708169.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=06070A187F01AF0F0BA716C06D5960D9B741791B8B4456498648638218E18E7A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/N1x-1q0xRyerlSDDOzsFXA/zh-cn_image_0000002834386273.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=48408E420CC7186EFC405413A56474B6C2DBA786A5841DEB4D859539876B544B)
+5. 开发者可通过互动中心的"服务申请"消息获取优先通知权益申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vW4wc0CLRpesGv_ztnqaag/zh-cn_image_0000002829748111.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=531A452CD2E3D95ACB77C5AFCEE01FB6BFC3D0D6D7F7FBBDDF593B4340076CF6)
-6. 优先通知权益申请通过后，须在"证书、APP ID和Profile"页面下左侧树形菜单的"Profile"页签，点击"添加"重新生成Profile文件，并下载Profile文件到本地，然后在"[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)"时，须将该Profile打包到应用包中。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/8Qzc5WdRQ76Zefx9_8TnFQ/zh-cn_image_0000002805986586.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E367014A421186002E17CF90DCD58738FE0E211240A71D6EFCD4EB792604A98B)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/0yaEzUxtSfyBAkdaygx2Cg/zh-cn_image_0000002801308256.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D7D8336E7F2BEA00634586391218EBC362BEE5E41F11450C0EADC4B4A9329F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/QiuhMP0NQWiwCP-XIMj84Q/zh-cn_image_0000002834466269.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=010139464156DA1EB77C31ADBD0C33FF79BAF48468A8F3CB8050B7745CC537CB)
+6. 通知优先通知权益申请通过后，须在"开发者管理"页签下左侧树形菜单的"ID、证书和Profile"->"Profile"菜单，点击"添加"重新生成Profile文件，并下载Profile文件到本地，然后在"[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)"时，须将该Profile打包到应用包中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/tI0iQXLUTu6MkSIuECrKCA/zh-cn_image_0000002801148316.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=09FD32B272A321F5F00054E343B176A96A6CF148DE778849EF90A0EA93A3C836)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/wMkOVn-ATtyvcuyuCsXZsA/zh-cn_image_0000002806146516.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB6CB972643FBD9233C4784A68E9116F6D1CE8B08C338178CDBE09E5A77E008)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/re2I55SGTiikisDGYs9yeg/zh-cn_image_0000002829708171.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1412522A3543799E2D8127D4C8A7DF7BC151F7371AC22C672D85FD4EDEC06A8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/LwmC5qS2Qu-cTOC6c0_HNg/zh-cn_image_0000002834386275.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DD4BFE9A65D7466F1224D8E8648FFB2A43AF456CD83E6895EC1226CD81A334)
 

@@ -1,5 +1,7 @@
 # 使用SM2非对称密钥加解密(C/C++)
 
+从API版本20开始，支持SM2非对称密钥加解密。
+
 对应的算法规格请查看[非对称密钥加解密算法规格：SM2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryption-decryption#sm2)。
 
 ## 在CMake脚本中链接相关动态库

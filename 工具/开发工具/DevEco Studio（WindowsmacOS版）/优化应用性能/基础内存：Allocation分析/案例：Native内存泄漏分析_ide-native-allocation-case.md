@@ -12,7 +12,7 @@
 
    当在一段时间内应用内存没有明显增加或者在内存上涨后又逐渐回落至正常水平，则基本可以排除应用存在内存问题；反之，在一段时间内不断上涨且无回落或者内存占用明显增长超出预期，那么则可初步判断应用可能存在内存问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/neqIfB4wSX2Nejladxv9jw/zh-cn_image_0000002792862588.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=A426F41722DF243E9AB9D31023CBF41C6ACEE7DFB3F7D099AD9DC80BEB50698D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/U5BQzVOhSAWbXIcUE6NN7g/zh-cn_image_0000002792862588.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC1F141FC562B37ECC5BDD015E582DCC27E8D577B2A19CCB7EEAF350A240F0C "单击放大")
 
 2. 当从实时监控页面初步判断应用可能存在内存问题后，通过[深度录制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/deep-recording)抓取应用内存在问题场景下的详细数据，初步定界问题出现的位置。Memory泳道存在Allocation或Snapshot模板中，使用Allocation或Snapshot模板录制均可。
 3. 以Allocation模板为例，创建模板后，将模板中的其余泳道去除勾选，仅录制Memory泳道的数据。
@@ -21,19 +21,19 @@
    >
    > 其余泳道会抓取内存分配、内存对象等数据，为避免额外开销和影响分析，建议先排除录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/EmAuGLCxSeGIsZ3eO82_Ow/zh-cn_image_0000002792862580.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0DE07FD67480E4428AD8637C37652E9D823080DA11A9E69AD2B52607663F28B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/zF_3AfmwSZ-qc7cqnUKxVw/zh-cn_image_0000002792862580.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=1356C41422AB2430048330447104A0A200FE5E13F42D0011FBC04223685C16BD)
 
-4. 点击三角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ZchsqKhgSbu1d-pusdqN7A/zh-cn_image_0000002821822489.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9858A3BF320384165EB0ADAF3BE19C29B822C84332E525543FFE3D032E5826E1 "单击放大")即开始录制。
+4. 点击三角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/KYDVAl2iRfODkiku5aWkBQ/zh-cn_image_0000002821822489.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7162C4A0D875A5B053A7BBB652F7B317BE92920DE8FBE66BC496F21DBFE33A9 "单击放大")即开始录制。
 5. 录制过程中，不断在问题场景操作应用功能，放大问题便于快速定界问题点。
 6. 点击下图中方块按钮或者左侧停止按钮结束录制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jw45RJPqRSaJZeo4vsbIeA/zh-cn_image_0000002821742497.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=433782D0128C4A6D72B34D7FCAD255FEC0A8C9E19B1D8E41E72402B95B403767 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/bjSYvsFFT2qspCjSSu9xWw/zh-cn_image_0000002821742497.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F91F3E4BB356EF3773BD71F076A3E7D00592FEC5846E89755193DB1A3D45EE "单击放大")
 
 7. 录制完成后，展开Memory泳道，其中Native Heap表示Native内存，主要是应用使用到的一些涉及Native API所申请的内存以及开发者自己的Native代码所申请使用的堆内存（通常是C/C++），这部分内存需要开发者自行管理申请和释放。
 
    当Native Heap有明显的上涨，说明Native内存上可能存在内存泄漏，可以使用[Allocation模板](#section776643810160)进行下一步分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/07J12eqGTeSPEKWkvUeXDA/zh-cn_image_0000002793022552.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29945743C4E6418C8CD2BCE7AA73AC92C91745034C1C431F03B3AE6BE3ADEBD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/N4YXZ-C0SsSaDaOekDWByA/zh-cn_image_0000002793022552.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57D6B7560EE55050D1CCC4E95C8903BECF9BF7CF7B24F353C683D43ADBCDED7 "单击放大")
 
 ## 使用Allocation模板分析Native内存问题（DevEco Studio 6.1.0 Beta1及以上版本）
 
@@ -44,9 +44,9 @@
 
    > 说明
    >
-   > 如果要分析启动内存，单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/UeNb_Mg4T1yenM-GUE3_Cw/zh-cn_image_0000002821822475.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04F77EFB656E002573A78D669182F784B0FD84D6B1DF179D6BF374C1EC75B42 "单击放大")按钮。
+   > 如果要分析启动内存，单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/T0sPvVLeRzqBNb7t55Kd7g/zh-cn_image_0000002821822475.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2643EDF710901811100C3D820139B3E9DC4E2AE901D04D5FC8609A59BCBCEDB "单击放大")按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/AzrKiX0qT4yIL0tuwG-sLw/zh-cn_image_0000002821822471.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DFF2BB2D306CD6E4148C48AFD22E2A54568D3E5654FFE80BDCC55D00AF177F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/vU6ADFtFRfyGGNcQFbNEYw/zh-cn_image_0000002821822471.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=3371A43E7D91DC1E22C2F0A08E9C8AFF869CA3239D314781F93205441D46A9B4 "单击放大")
 
 3. 操作应用复现问题场景，并在问题复现完成后，点击下图中方块按钮或者左侧停止按钮结束录制。
 
@@ -54,7 +54,7 @@
    >
    > 默认使用统计模式采集数据。该模式下工具的采集性能更好、负载更低。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PL2ui48RQZ-0quVnU6NJ7Q/zh-cn_image_0000002821742485.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B494EA627AD6EC4FDFD63E118D9D564AE2F4A2FA66642117BCF120CC96C9DC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IwMEPY64Rba0rEiJelFfEw/zh-cn_image_0000002821742485.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC45E4C34644D9EE578368B65AF4F3C577FCD480CD738380E0C7E62F49EA6B9F "单击放大")
 
 ### 分析Native数据
 
@@ -67,11 +67,11 @@
    * Created & Existing：默认选中，在框选范围的起点之后分配的，且在框选范围的终点之前没有释放的内存数据。
    * Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cTA6vl8sTy-UFXpMHG7MDg/zh-cn_image_0000002793022542.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=530882AF0F586A86E079E8EDA53C50254C3CEF7821C48AE2A4E37F313E3C596B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4Ygu2itJREukx3syQYJM4A/zh-cn_image_0000002793022542.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E7270E1A43F8F5A1CB5E649D2A25C7DBA8891566BE74DA477D132461BD4CAC "单击放大")
 
 3. 切换到"Call Trees"页签，该部分数据展示了详细的内存分配栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QVLobRyfQUmbE2GHxj7HKw/zh-cn_image_0000002821742491.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=890FAF3AA705FB85BAF4A59E283D1E73ACC7BF60C46E11E2596134ED585368A8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/-o_ImV5wTc-sn-FoTywbKw/zh-cn_image_0000002821742491.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EFEC95C05EAEFCB7D942076125552FE25AA1EBF3F496A9A5C9BDF6DA94E5F6 "单击放大")
 
 4. 优先在内存分配栈信息中寻找与业务代码强相关的Symbol Name，即Category中为亮色。从上图中看，主要泄漏点在业务代码侧，需要结合业务代码进行分析。
 
@@ -88,9 +88,9 @@
 
    > 说明
    >
-   > 如果要分析启动内存，单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/mas0eYjbT4WhixCCnkn2Rw/zh-cn_image_0000002792862570.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB51B2D2455185AF374B299CDB731BF7DE75B71EFCC320144F04ADD6B770A960 "单击放大")按钮。
+   > 如果要分析启动内存，单击Allocation任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pAs16H37TLWamB0KIDYOqA/zh-cn_image_0000002792862570.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F87AF57CB82A864486DA8FDBF1ED34920D2489337A2A073A60F51ACDE188D91 "单击放大")按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/iZ3aGV0FS8iEZ1oi0H3bPw/zh-cn_image_0000002792862568.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A00913047D16C8F1D6762C93609F00174DEA7491D635F4F771073D5F0ADD34 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/V7nY4ZB0So2Ge0GLAqFhaA/zh-cn_image_0000002792862568.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A46605CA5943022FFC51EE5D1613145E6CD90C54A15833F0FF4801EDB4B7DC "单击放大")
 
 3. 操作应用复现问题场景，并在问题复现完成后，点击下图中方块按钮或者左侧停止按钮结束录制。
 
@@ -98,7 +98,7 @@
    >
    > 默认使用统计模式采集数据。该模式下工具的采集性能更好、负载更低。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/KN6PiF-dTbKANz2Y5O3-hQ/zh-cn_image_0000002792862576.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B128C3FD5296BB4DEADB6B88DC592662599C1BBBE0159C985F9E3714D8292C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/KNXZNloHQMi879-Y1YXN8w/zh-cn_image_0000002792862576.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=797EF749E74A9E65880B6297DA43F63B037B1D6D73F063666A50100C6D070DDC "单击放大")
 
 ### 分析Native数据
 
@@ -111,11 +111,11 @@
    * Created & Existing：在框选范围的起点之后分配的，且在框选范围的终点之前没有释放的内存数据。
    * Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/64SoYwRTT02H_oBxSLlNoA/zh-cn_image_0000002821742489.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=084D5326DD0323C2380E52E0366E327BD352FEAAA879C181252728BD3F8C7F21 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/EEeVg8rYRneLYuaMSv1ikw/zh-cn_image_0000002821742489.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B510A81F71E1C8076F4790FE0C31724850A8E9358621D7EE2B4900846B6BEE "单击放大")
 
 3. 切换到"Call Trees"页签，该部分数据展示了详细的内存分配栈信息，同样需要选择Created & Existing。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WEnGH4upQRebIRYzlw0w5g/zh-cn_image_0000002792862582.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50C2793B8CFFE7CC6E300235F6F2C24807867E7BBFFFECCE93979C7EFB7F7D7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QwilAFI1QOSsNMVQglQaFg/zh-cn_image_0000002792862582.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3972D5F0C71F6081A22E3003824EEFCF55CFECA6C1A18F73391454CC9DBD9A "单击放大")
 
 4. 优先在内存分配栈信息中寻找与业务代码强相关的Symbol Name，即Category中为亮色。从上图中看，主要泄漏点在业务代码侧，需要结合业务代码进行分析。
 

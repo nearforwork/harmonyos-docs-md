@@ -42,7 +42,7 @@
 |digitRadiusRatio|number|0.7|否|表盘数字中心到表盘中心距离 / 表盘资源边长的一半。 - 有效范围为(0, 1]。 - 该参数用于计算表盘数字在表盘上距离圆心的位置。 - 该参数可以保证同一套表盘资源在不同组件尺寸下都有同样的相对位置，而不需要针对每个组件尺寸都重新调整数字位置。 - 该参数设为1时数字会有部分区域超出表盘，建议结合表盘区域合理设置digitRadiusRatio。|
 |digitSizeRatio|number|0.08|否|表盘数字尺寸/表盘资源边长。 - 有效范围为(0, 0.142]。 - 该参数用于计算表盘数字相对表盘尺寸的大小。 - 该参数可以保证同一套表盘资源在不同组件尺寸下都有同样的相对大小，而不需要针对每个组件尺寸都重新调整字号。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4W-feOWdRmWEMhKfTTxxkA/zh-cn_image_0000002829749635.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=33EA65A8C44CEC16D642C86D377230795F94DAEE2880FDD689B396625F2DCCC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FGxZhOpfTZm7c6MA9f9H1g/zh-cn_image_0000002805988110.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D653004A48502D74876AA2EE4006B546F0A505BD2E4B7223848E577E1BF1DE)
 
 ## 样式
 
@@ -125,5 +125,5 @@
 
 **2*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/XOlUIAJoSbKlUkLfRorTBw/zh-cn_image_0000002801309782.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=628C781EC85A79CA321DFEE56E089CFAECF9217FA5C84BACAF90807ED01FA947)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-bBaWHBcSeSLH-sN505IRQ/zh-cn_image_0000002834467801.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E481FBDBA393A508DDD8BA8BE4B39F6FCE45EFF1B3DF0283EE4BD9E2721155)
 

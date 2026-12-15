@@ -12,20 +12,20 @@ HarmonyOS 开发者中心可为签名证书自动生成对应的公钥摘要信�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选需要配置的应用/元服务，进入"基础信息 > 基本信息"页签。
-3. 点击"SHA256证书/公钥指纹"后的"添加公钥指纹"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/v9X0yNe4To2zxz61z9nuSQ/zh-cn_image_0000002764136424.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=970598AA7B30971462AE8B163348904EA4C8E6405BF5AB54B6498299D2690E9E)
+3. 点击"SHA256证书/公钥指纹"后的"添加公钥指纹"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/v9X0yNe4To2zxz61z9nuSQ/zh-cn_image_0000002764136424.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B3494730B7A3B4527B22AD1CF1D1AAF7A4F65C728F02D8A95B636EB57FC821)
 
 4. 在"添加SHA256公钥指纹"窗口，"添加方式"选择"选择指纹"，然后选择应用/元服务使用的证书对应的指纹，点击"确认"。 说明
    > * 调试阶段请选择应用/元服务使用的[调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-cert-0000002283256797)指纹，发布阶段请选择应用/元服务使用的[发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)指纹。
    > * 过期或废弃的证书不在此展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/UbO15WMHR7ameOjPE9XSbA/zh-cn_image_0000002764136422.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB64765C355488467430CB37043C3005AA65182CF0CFE9CF528604F4A75DA38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/UbO15WMHR7ameOjPE9XSbA/zh-cn_image_0000002764136422.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C77C8526F70CFE7C139305E518F6542DA3A1BBAE4E1211823FD4AAF245FB47)
 
 5. 指纹添加成功后，将展示在"SHA256证书/公钥指纹"栏。 说明
    >
    > 指纹最迟在25小时后生效。如您急需指纹生效，请执行下一步操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/j6GUnUxETA-hunxHKUWHPQ/zh-cn_image_0000002793375045.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB44B8DC402FFAAB752FD6C8E49C8D3B98D159B50E2CAE913AF4145596AA95C)
-6. （可选）如果希望配置的公钥指纹快速生效，请在指纹成功配置10分钟后，通过改变应用/元服务工程"app.json5"文件中的"versionCode"字段的值触发指纹生效。例如，原先值为"1000000"，修改为"1000001"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F9mYr_i6Rm6JM-WGPA2tkw/zh-cn_image_0000002763976518.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=62FFC1F6E9C58AF921EF19EAB408EE15B75C28246569713817E9063000926090)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/j6GUnUxETA-hunxHKUWHPQ/zh-cn_image_0000002793375045.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFCB9F287DB17AA726C654D00F32879D3BBAC8B02F14F202379ECC3EF1ED8B0C)
+6. （可选）如果希望配置的公钥指纹快速生效，请在指纹成功配置10分钟后，通过改变应用/元服务工程"app.json5"文件中的"versionCode"字段的值触发指纹生效。例如，原先值为"1000000"，修改为"1000001"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F9mYr_i6Rm6JM-WGPA2tkw/zh-cn_image_0000002763976518.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40D9FA1AD85753A987931594BE4421CC8126E80B810689A6246F553EA8AE744)
 
 ## （可选）删除公钥指纹
 
@@ -36,7 +36,7 @@ HarmonyOS 开发者中心可为签名证书自动生成对应的公钥摘要信�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选需要删除指纹的应用/元服务，进入"基础信息 > 基本信息"页签。
-3. 找到"SHA256证书/公钥指纹"栏中需删除的公钥指纹，点击删除按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zy5VPhB2TjyQW7a3wfm10Q/zh-cn_image_0000002764136420.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=86DDEFA09F05B4DD63F34CDD2836CDA02CAA52DE6A23913009B5E926315666D7)
+3. 找到"SHA256证书/公钥指纹"栏中需删除的公钥指纹，点击删除按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zy5VPhB2TjyQW7a3wfm10Q/zh-cn_image_0000002764136420.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=47DED76CAE72B541B6F0CB82135446D38E622A29328BF7760E858468D4759916)
 
-4. 弹出确认提示框，核对指纹信息无误后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/xQqHxb3hRpmrFiAQuriubg/zh-cn_image_0000002793455259.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72859CD74F727C9966B3F5656B86F4464A7977F1DDCC0894BD87F06FA295C1E)
+4. 弹出确认提示框，核对指纹信息无误后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/xQqHxb3hRpmrFiAQuriubg/zh-cn_image_0000002793455259.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E4E8C8B69F69B2E02873B1B13476D7C5E83174B88174D5966E79F3BA0A1281)
 

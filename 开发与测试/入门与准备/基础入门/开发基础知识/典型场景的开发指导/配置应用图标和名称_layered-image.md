@@ -10,7 +10,7 @@
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/3n3I4Mv6QzWwXVRvg6sOcQ/zh-cn_image_0000002829706037.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83B9634D3CD5EAB0F6C7C88EDDEEA5B524A4190DF17F4596933FEF86C53E343)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/PHajV9MOT8qkfW3Cglbbqg/zh-cn_image_0000002806144394.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9ECCB71E8817B6654218674901AA8D34798954E915ED915BCB63011AC6B45D2)
 
 ## 配置优先级和生成策略
 

@@ -7,6 +7,7 @@
 3. [napi_value非预期，napi_value创建时类型是napi_function，保存一段时间后napi_value类型发生变化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-about-stability#napi_value内容产生变化)
 4. [是否存在获取最新napi_env的方法？](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-about-stability#是否存在获取最新napi_env的方法)
 5. [napi_add_env_cleanup_hook/napi_remove_env_cleanup_hook调用报错，该如何处理？](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-about-stability#napi_add_env_cleanup_hook调用报错该如何处理)
+6. [napi_open_handle_scope与napi_close_handle_scope进行生命周期相关开发的典型错误场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-faq-about-stability#napi_open_handle_scope与napi_close_handle_scope进行生命周期相关开发典型错误场景)
 
 ## 内存泄漏
 

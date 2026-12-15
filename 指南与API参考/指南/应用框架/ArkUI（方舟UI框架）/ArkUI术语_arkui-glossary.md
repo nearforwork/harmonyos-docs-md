@@ -188,5 +188,5 @@ UI实例的抽象运行环境，UI操作在该上下文中执行并最终反映�
 
 以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eoc1T_ATRTWFDi1DYyztgA/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A76850CA3DB14B156A79EAA5F9669AA393CA79B5E12FC53A91F8D82FBF07D5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RLinKBYATnOvXidVWiRQ5w/zh-cn_image_0000002805985512.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62F4BEF684758F690322AF1ACAE80E57C6AC3E512232BC27CA25C1D957B3DC2)
 

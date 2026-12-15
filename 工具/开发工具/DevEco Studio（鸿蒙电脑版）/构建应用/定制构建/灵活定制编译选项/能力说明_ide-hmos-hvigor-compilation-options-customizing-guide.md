@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑De
 
 ### 界面设置
 
-DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/zGBX9jcYTqO9sQLzrToQAQ/zh-cn_image_0000002827191031.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C521E00A3566C4D9DF806106AD28BE167051805C3E06C515E5ED6AC88074AD0)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/fdomV0uDRom7WyXG-71fuA/zh-cn_image_0000002827031077.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=867A6256F9597912134F10B65E9E58DE43F84DA3A0FBCE43109C028E9E019DBE)，选择**Product配置**：
+DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/7mBtISDkR5Cj0cCbSTClPA/zh-cn_image_0000002827191031.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C7538A446EE417049F645FB27693B7CD06365051050FD71E54FC9AE00B897C)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/nQax7GT9T4Waq7ruUXoMRA/zh-cn_image_0000002827031077.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=E564F5A2C4BB91255BBDD864FFBCE3B8A5B3C996CBF35319974106D71A715F55)，选择**Product配置**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/0ChW9QwoQHqb0SlKIUfR5w/zh-cn_image_0000002798591188.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF642141309762975875B1F32CB8B219E0D959AA80675A53DABC5E3E64478027)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/e9sYbe9vTCKvAdsvj5l7-w/zh-cn_image_0000002798591188.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E12F9D833825D61C93F29D788C42CC9F2837B428EED2A1BA98683F6FEC75907)
 
 内置两个选项：debug和release。
 
@@ -86,5 +86,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lPfoyJwaTuWACv0sKqnFQQ/zh-cn_image_0000002798751104.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9111E0DA438CB593B112F22EA6956FE19868AFC52AC8796C255905C306D7B0C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/oBl78TA5Q12tnFT5Ue16mA/zh-cn_image_0000002798751104.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1A6AFF7BBD117238AF0D93FF74A06C52E21C09A193083F11C48BA62B52CEFF5)
 

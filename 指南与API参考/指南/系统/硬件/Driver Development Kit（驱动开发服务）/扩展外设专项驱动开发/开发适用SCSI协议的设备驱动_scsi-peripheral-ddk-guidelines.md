@@ -41,7 +41,7 @@ ScsiPeripheralDDK支持SPC（SCSI Primary Commands）、SBC（SCSI Block Command
 
 **图1** ScsiPeripheralDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/hGgnAaXOQUimgRYB956Lhg/zh-cn_image_0000002829707461.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AA0D0B0AF66EFBB0EB9F051AB0C10CD98A00CF611D6429A8C8A0F8549C6AA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_l9cXD94Qu-944MZ_PFfUQ/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BB0E4FA1309399DDB388040F6F21297D86C9530E2654905562A86695FC3D96)
 
 ### 约束与限制
 
@@ -95,6 +95,8 @@ libscsi.z.so
 
     #include <scsi_peripheral/scsi_peripheral_api.h>
     #include <scsi_peripheral/scsi_peripheral_types.h>
+    #include <usb/usb_ddk_api.h>
+    #include <usb/usb_ddk_types.h>
 
 1. 初始化DDK。
 
@@ -105,9 +107,35 @@ libscsi.z.so
 
 2. 打开设备。
 
-   初始化ScsiPeripheralDDK后，使用 **scsi_peripheral_api.h** 的 **OH_ScsiPeripheral_Open** 打开SCSI设备。
+   初始化ScsiPeripheralDDK后，使用 scsi_peripheral_api.h 的 OH_ScsiPeripheral_Open 打开SCSI设备，需要传入 deviceId 和接口编号 interfaceIndex。其中 deviceId 可通过 USB 设备总线的总线编号（busNum）左移32位后与设备地址（devAddr）进行或运算得到，即 (busNum << 32) | devAddr；interfaceIndex 为需要打开的 USB 接口索引，对应接口描述符中的 bInterfaceNumber，可通过 USB DDK 接口 OH_Usb_GetConfigDescriptor 获取配置描述符后从中读取。
 
-       ret = OH_ScsiPeripheral_Open(g_devHandle, interfaceIndex, &g_scsiPeripheralDevice);
+       // JS层传下来的是扩展外设框架的32位deviceId（busNum << 16 | devAddr）
+       // 需拆解后重新组合成USB DDK所需的64位deviceId（busNum << 32 | devAddr）
+       uint32_t busNum = ((extDeviceId & 0xFFFF0000) >> RIGHT_OFFSET);
+       uint32_t devAddr = extDeviceId & 0xFFFF;
+       uint64_t ddkDeviceId = (static_cast<uint64_t>(busNum) << LEFT_OFFSET) | devAddr;
+
+       // 初始化USB DDK，获取配置描述符中的bInterfaceNumber
+       ret = OH_Usb_Init();
+       if (ret != USB_DDK_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "OH_Usb_Init failed: %{public}d", ret);
+           OH_ScsiPeripheral_Release();
+           return nullptr;
+       }
+       struct UsbDdkConfigDescriptor *config = nullptr;
+       ret = OH_Usb_GetConfigDescriptor(ddkDeviceId, 1, &config);
+       if (ret != USB_DDK_SUCCESS) {
+           OH_LOG_ERROR(LOG_APP, "OH_Usb_GetConfigDescriptor failed, ret: %{public}d", ret);
+           OH_Usb_Release();
+           OH_ScsiPeripheral_Release();
+           return nullptr;
+       }
+       uint8_t interfaceIndex = config->interface[0].altsetting[0].interfaceDescriptor.bInterfaceNumber;
+       OH_Usb_FreeConfigDescriptor(config);
+
+   获取到 ddkDeviceId 和interfaceIndex 后，调用 **OH_ScsiPeripheral_Open** 打开SCSI设备。
+
+       ret = OH_ScsiPeripheral_Open(ddkDeviceId, interfaceIndex, &g_scsiPeripheralDevice);
 
 3. 创建缓冲区（可选）。
 

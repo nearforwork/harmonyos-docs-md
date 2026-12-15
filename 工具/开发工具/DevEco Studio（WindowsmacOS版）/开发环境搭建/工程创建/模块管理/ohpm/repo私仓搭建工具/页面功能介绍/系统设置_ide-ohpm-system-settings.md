@@ -14,22 +14,22 @@ oh-package.json5检查规则是ohpm-repo对上传包的oh-package.json5文件进
 
 页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/8c_PLxrxR8Gxc4-Jmg0N2g/zh-cn_image_0000002793023560.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=939FF9237752DB17DC6ADED6A8A05D25B114E4E33584FF19EDCA3A35051A9F9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/cWDy5yp-TTSdReHOCfXdMQ/zh-cn_image_0000002793023560.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B0F2D99068F34C0A0EDE5B229E30DFD0A8A67DA5FE7464321685282AD79752 "单击放大")
 
 ## 系统安全
 
 系统安全页面中有两部分配置项：重置系统密钥和配置是否支持匿名访问。页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Wci1WhhJQH2GRNkO26gQNw/zh-cn_image_0000002792863584.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4FCAAE15763ACC3D68930323FEEB9BEB075206E7783A72E51377B22FDA40CC2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/W-p-3z9eSC6jXx08FXLlGA/zh-cn_image_0000002792863584.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A873BDF3D3982F7FBB8DE187081A80C29833154E392719561167245239E674 "单击放大")
 
 1. 重置系统密钥 系统密钥用于重新加密ohpm-repo服务中用户上传的公钥和uplinks的网络代理口令信息。多实例部署ohpm-repo时不支持重置系统密钥。点击重置系统密钥，将出现重置提示，如果确定重置，需要点击按钮"是"，将出现密码输入框，由于重置系统密钥是敏感操作，故需要输入当前登录账户的密码进行再次认证，页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/sQSJNalRTdy35GYBXo63Yg/zh-cn_image_0000002821823499.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6CA48389A76C6889058C288DD89671A807D4B3191FBC8259EBA345671C97DC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/7Rkq6-tLTPiTKNBGjkj5fA/zh-cn_image_0000002821823499.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=342913DCB95ADC49D85AD9DC63B4273C041233BDC0E60FC4BA70CABE499EE153 "单击放大")
 2. ohpm-repo匿名访问配置 ohpm-repo从5.0.5版本开始，支持配置匿名访问功能。默认情况下，ohpm-repo支持匿名访问。如果需要配置不支持匿名访问，需要点击按钮"否"后提交，页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/wuhJRlgaSqSAaIx1fJC82A/zh-cn_image_0000002821823497.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3A5176D4042618C54AC24B198400B83AE2A66BFBCB68CFDE991BDA1E7B4760 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/uHjwG8-TSQu45Ygj0cytsQ/zh-cn_image_0000002821823497.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4B4917E7634B79C6532F791CE77BA85188BD23CCFC59A556B4678119D7013A "单击放大")
 
-   * 当配置禁用匿名访问后，用户未登录状态下，不能够访问ohpm-repo管理界面首页中的包列表页面和包详情页面，只有登录后才能正常访问；首页也不能注册用户，只有登录选项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/RLWyQb2DRBK0erJAD-OH1g/zh-cn_image_0000002793023556.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C5C00F5827E4555EA18EF4B0245FC583203E3A545FB14E265CD1B314CFBF62 "单击放大")
+   * 当配置禁用匿名访问后，用户未登录状态下，不能够访问ohpm-repo管理界面首页中的包列表页面和包详情页面，只有登录后才能正常访问；首页也不能注册用户，只有登录选项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/_3rOYQUzQ2CcsKrsuyiEkQ/zh-cn_image_0000002793023556.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=69082EC165D03563BCA99D0C0C1634EF5DB7122A99A7C6AAC8E9D253FD136218 "单击放大")
 
    * 配置禁用匿名访问后，当没有在.ohpmrc文件中正确配置AccessToken认证信息时，ohpm没有权限执行需要读权限的install，info和update命令。必须在.ohpmrc文件中正确配置读写/只读AccessToken认证信息。
    * 配置禁用匿名访问后，如果使用ohpm-repo5.0.5版本以前的[认证插件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-custom-auth-plugin)模板，必须升级认证插件内容，额外添加方法authWithReadOnly，实现只读AccessToken认证方法。

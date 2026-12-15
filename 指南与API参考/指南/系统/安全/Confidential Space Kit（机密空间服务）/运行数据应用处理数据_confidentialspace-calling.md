@@ -28,7 +28,7 @@
 
 应用在机密空间中运行数据应用（以下简称DA）的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/F3M8LY6oSQ-a8bgjrvm7nw/zh-cn_image_0000002801147460.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=2237644F7D3BD4F9394D7596BD3438D23C1166DE5570B33794C80ABD8A2C0C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OQg5bpYkTQilpcoqXdZNQg/zh-cn_image_0000002834465423.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBEA3DFAAC28D9682404A8C7ADF6CEF0294F7D4B62A4188BB2EBD7C934467253)
 
 1. 应用调用[runApp](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/confidentialspace-confidentialspace#confidentialspacerunapp)，异步发起运行DA请求：
 
@@ -69,7 +69,7 @@
 
 3. 找到机密空间服务，点击右侧"申请"链接。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/kRDCXI7cQBuMMhAdNoSzmA/zh-cn_image_0000002829707319.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A091B9838422E1A3F5B331EBF6D1D8905926F4965E3DBE90FDE0775CDCE190C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JeTSMWkYTBKDNogGMxi1zg/zh-cn_image_0000002806145674.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=166B8672522503C176A59F33B5A3E8DAD73017EA643194C65DDCA77B3F2A4A0E)
 4. 参照申请页面中的说明，检测应用是否满足申请条件。
 
    > 说明
@@ -77,17 +77,17 @@
    > 2. 应用类型仅限银行、商城、移动支付行业的应用，请参考[配置应用分类、标签](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-class-tag-0000002271695234)。
    > 3. 机密空间服务仅面向注册地在中国大陆地区的开发者开放，请参考[配置发布国家或地区](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-area-0000002313510997)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/RT8zBIkBSy2B_HlW6qbaBg/zh-cn_image_0000002829747259.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE90362F2299AC491F51FE413C9B9FD01B99193B844516BADAF80343D95B388)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/lvszn3NQSMeqa1bJ02awgA/zh-cn_image_0000002834385431.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D92F04B8B1C778FA2BD112A11295E424C7A4EE0796834B0E75E4E3CC94A9E34)
 5. 选择机密空间的使用场景，参考模板填写"申请原因"，在"举证材料"附件中提交安全报告说明和场景流程说明。填写完成后，点击"提交"按钮。
 
    > 说明
    >
    > 提交申请后，HarmonyOS开发者中心运营将审核相关材料，审核周期为1-3个工作日，请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/frRPImPASjm3sQd4FgTZAQ/zh-cn_image_0000002801307410.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E741CFBA68BE07F49D01A27EE4BC94D411F578E65939561CF74F935C0D22F95A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/5OW6dzZVRTmByUIZngaQ_Q/zh-cn_image_0000002805985742.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F08F20D597B576ADB791FDC25F4C30D44A80C16CE0F4ECD2812C3EE55F81B2)
 6. 审核通过后，在"开放能力管理"标签页中勾选机密空间服务并点击"保存"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/pmll_vP3RMCj6_7rpXTw-A/zh-cn_image_0000002801147462.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D59FAC757DEFD7A8C9354B14057B63AA963E79A207A47969C501051F6E1930)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zH7zyDRmTZ6Lr-ds0MSaBg/zh-cn_image_0000002834465425.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=C84AF73FB0718821654FF777822128BEF4F2DACD3CC7F37B0C26D1F17453CFC3)
 
 ## 开发步骤
 

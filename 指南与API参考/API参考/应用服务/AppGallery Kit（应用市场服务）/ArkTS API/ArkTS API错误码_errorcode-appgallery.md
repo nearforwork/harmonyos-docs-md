@@ -1346,11 +1346,11 @@ Invalid shortcutId.
 
 **可能原因**
 
-用户在删除快捷方式时传入了无效的快捷方式ID。
+用户在调用removePinShortcut()接口时传入了无效的快捷方式ID。
 
 **处理步骤**
 
-检查[删除快捷方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-productviewmanager#productviewmanagerremovepinshortcut)接口的传参shortcutId是否正确。
+检查[removePinShortcut()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-productviewmanager#productviewmanagerremovepinshortcut)接口的传参shortcutId是否正确。
 
 ## 1006620013 用户取消删除快捷方式
 

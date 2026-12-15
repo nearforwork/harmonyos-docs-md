@@ -15,27 +15,27 @@
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YV19Z8V7QzCN2nrAEKx2eA/zh-cn_image_0000002792862816.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E049053CE152A05596C79D7DF0218CF9A1A42FCB5DB7D418F9D488A2F60AE18 "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/POjxSBvmQmefAlSDB7vJLQ/zh-cn_image_0000002792862812.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D5748F0B8C473C34E7DC1B8C596C880F705DEDC97E3432E4C28A50AEFCFC95)按钮，选择**MCP**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/exB9ynsyRrOTmkyw2pv-3A/zh-cn_image_0000002792862816.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF3C99BC0FF4DC2B4AB9878869EE4965EB21178D573FBA4F4A1C1D3157A668F "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/BmP2WWPGRhezlqx9YmqBZg/zh-cn_image_0000002792862812.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=63673F6B429B98AA0DC9A8D739CA50B916C656620774F868D69DF6D4BD2EBB90)按钮，选择**MCP**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lHkQbkKOQWyIzcEZ24978Q/zh-cn_image_0000002821822725.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAEA3D84E23593A3C2BB49339475DEE88A9593ABE4AD4D08E8959C5A2512140 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/8Yf5l0xGTLihc6FsEZheUA/zh-cn_image_0000002821822725.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=886E31C001EB0E5B354213423B63D35DF735298984D8065E38106474C02797AE "单击放大")
 
-2. 添加MCP工具。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/olVAzkvlRI6rngon0AZlww/zh-cn_image_0000002821742717.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A87FC6DE876714C8C856AFC7623651762F1391F4086EDA2A131194A7E08D562 "单击放大")按钮或**Add Manually** 手动添加，点击**MCP Market** 或**Add from MCP Market**从MCP Market添加。
+2. 添加MCP工具。点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GMPcsKhnRoSDypekh54lSg/zh-cn_image_0000002821742717.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=443F0ED874032BE5E0D48C537770F360C55F250C2E46280C97B4F60565CA44DF "单击放大")按钮或**Add Manually** 手动添加，点击**MCP Market** 或**Add from MCP Market**从MCP Market添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/wt9PPfoMQUKnVfwERuczzQ/zh-cn_image_0000002821742725.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4DA537442732C976106F1FD61596E166956574B3BC2840D89EBCC1C5509025E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/GvzUp2KjQFi4cyCANMrGcw/zh-cn_image_0000002821742725.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=184532C4E7B6ED955557CC6CF155DBC95CE0E3FE6FD02724D27978D1FD6BF3C8 "单击放大")
    * **手动添加** ：在编辑框中填写MCP工具的配置信息，填写完成后点击**Add** 。 说明
      >
      > MCP Server支持三种通信方式：Stdio、Server-Sent Events (SSE) 和Streamable HTTP。
      >
      > Stdio方式支持配置cmd、args和env字段，SSE和Streamable HTTP方式支持配置url字段。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/UEecJLB9Q3a-fnYK_ib6qA/zh-cn_image_0000002821742727.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A5B8D355B64DAD9F2DB41EE802EC5BAB4E6276FDF46BB8DC8AD47E3CDC7E37 "单击放大")
-   * **从MCP Market添加** ：在搜索框中搜索目标MCP工具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/vWeDvHHUSCCcz0yOsRfgJA/zh-cn_image_0000002792862820.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F8145AD80EC68F0F5E8737666CBD380E9AB2F86032B7F0B07D3802990FACF2 "单击放大")按钮添加。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/57eiFLn-QkeLmDs9Fi5Hzg/zh-cn_image_0000002821742727.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=2520131534A2AD8FAC9CC2CCFD51DCCFA73EB31C7A762FDB5EA8A8669E92713D "单击放大")
+   * **从MCP Market添加** ：在搜索框中搜索目标MCP工具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/DwyGh01oQUma92lD0wjm7g/zh-cn_image_0000002792862820.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=72941AAA99CECC92CF821388B0CE56691ACBAC6937AE64FBF47618EE8AEA4537 "单击放大")按钮添加。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/RttXDrMYRTWxo4Y4wJjBRQ/zh-cn_image_0000002821742719.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1C3C218AA37759C344FBDF2A01D9A8E16665D34FBC21D5F65C12128BA05DBFC "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UtYlrGCoRnWXJ-U0NiL5ag/zh-cn_image_0000002821742719.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C15504E706C4F0806B8D0B5A3BDB9B1048625BE95CB81D4AE969CD8FB32F57B "单击放大")
 
 3. 在**MCP Tools**列表中，展示所有MCP工具信息，包括名称、连接状态、启用状态。同时，将鼠标悬浮在工具上会显示三个操作按钮：刷新、编辑和删除，方便开发者管理工具。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/sqhgCxGBSYq5oO8uIPEwPg/zh-cn_image_0000002793022788.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA49FB6C65A0D26974A19B4E0B84F252213C7F1ED1A5761A3A742284FF1FB189 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/quVKkmYrSXyJeLN1e3dLIw/zh-cn_image_0000002793022788.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D2F9FEA2A455DE5D149EAFA352A66F9689D67135F8A6F018E08339A624D78AF "单击放大")
    * 名称：MCP工具名称，如time。
    * 连接状态：工具连接状态，包括"成功"、"失败"和"连接中"三种状态。
    * 启用状态：工具是否已启用。

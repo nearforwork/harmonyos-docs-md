@@ -124,5 +124,5 @@
 
 * 效果展示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/htWwnfW1QimExz8hKsWYGw/zh-cn_image_0000002801307190.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F0FD5CDA991686AE7A083801FF79534DF6457D70731C48FD7F271E879FD1AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d67Z9lccQZyccJX2mwy9Kg/zh-cn_image_0000002805985522.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC56C6050F08BC20632888A09992E57FD2948458BA7891D45B7D3257DA972B8)
 

@@ -186,7 +186,7 @@
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/nKmzsRvARme3gtN27DZgsQ/zh-cn_image_0000002801307288.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D303977B31378BFE1403B3106D29A6CBA3F7D1C09F50FBE39C9787FF93A372B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/tMUvFoHBRf29dMkklF30dQ/zh-cn_image_0000002805985622.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C317727679A081F3BAB2B5C984EA09CFF6046BB4CCAC0EE74C561F64D9E462)
 
 ## 卡片提供方批量请求刷新卡片内容
 
@@ -355,5 +355,5 @@
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WR3y-fDoQ_aDNSPc3Nnxuw/zh-cn_image_0000002801147342.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAAA8C3B7690DB19B6058BD0E10DCABA7A9459A78A25C8DB7C1EC8992B19D9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/9PZa9lRkSTGnpvljQeE3uw/zh-cn_image_0000002834465305.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3FAF89D2706CA65E8FA21499B63869D04B678C616A5C592E17981A02191438A)
 

@@ -10,7 +10,7 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
 
 ### 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/TZPhvtrYSq6RlDMYQl6VSg/zh-cn_image_0000002829707203.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=9245162F6C2FD45B5A4DCCE8FFCA5C5BCD44C876D29A30DC885B5E2CFA76D5D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7V5Y7I1kSzS2CinESD-xeA/zh-cn_image_0000002806145558.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD43B477795D86CE5DB69621A8D6C8D5532F64E885FCFA8EE36AF6CA49BFEA9A)
 
 1. 长按卡片弹出菜单，此时桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
 2. 点击"编辑"菜单项，桌面通过formConfigAbility中的字段拉起对应的页面，进入一级编辑页。一级编辑页的编辑区域有限，用于比较简单的编辑布局。
@@ -628,13 +628,13 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
 
 6. 运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/OnSk_GyPT6uaWwPDHXN7Fg/zh-cn_image_0000002829747143.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7A5CD9813C51C99377EA1B70C8899AF4DA98249844DE3A06F41C0BEAFE94D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/SFw2SFacTCK156PufVwVew/zh-cn_image_0000002834385315.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=234536C16D7E78FB9EF3402B55C40792043FF641720E80CAA81B7F40718CC620)
 
 ## 全屏卡片编辑
 
 ### 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/zUJFkf2kSoyHmrKsYrWEpg/zh-cn_image_0000002801307292.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2EF50AF76463BF5D2B8DDFFB794920FD42B249F85640A2708C253872C807E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RJ9x31J6Sf6IZalkU6B48w/zh-cn_image_0000002805985626.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74C511DC6AA9A8D7E0E8D7576EAEB0216624CFAE59C81E73FF07361D93ED578)
 
 1. 长按卡片弹出菜单。桌面通过[formConfigAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-configuration#配置文件字段说明)字段判断卡片是否支持卡片编辑能力来决定是否显示编辑按钮。
 2. 点击"编辑"菜单项进入全屏编辑页。桌面通过formConfigAbility字段的信息拉起卡片编辑页。
@@ -1000,5 +1000,5 @@ ArkTS卡片提供卡片页面编辑能力，支持实现用户自定义卡片内
 
 6. 运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/_w0UoPcTQPOoyqj5obKm3A/zh-cn_image_0000002801147346.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B01B6A84F3FB080D33E91BFC266975351228BA945A71A840B2791F95F363ED4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/NVtVhAGWQGultXPvPYu9ow/zh-cn_image_0000002834465309.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D521CBE4DEE6C4940EEDDB2392F46F41942E0F73402709CD131A8D2015A0E0E)
 

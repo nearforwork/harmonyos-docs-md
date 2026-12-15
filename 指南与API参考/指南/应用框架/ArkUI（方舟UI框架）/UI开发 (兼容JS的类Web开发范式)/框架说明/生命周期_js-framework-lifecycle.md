@@ -31,7 +31,7 @@
 
 **图1** 生命周期函数调用顺序图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/-ZXb0UVWR-uR1loNlXYEVw/zh-cn_image_0000002829706955.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=95ECD7F6520EE97973DE4446396387303F1C2882C859F5F7EB6C45C7219F4488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Fo-Bwtv9QjucSaA-x__5Dw/zh-cn_image_0000002806145312.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1A38E746D3F2AD63F7741E924F4103F6BD31B3F4B396F6D574C5F049B00A24)
 
 ## 示例代码
 

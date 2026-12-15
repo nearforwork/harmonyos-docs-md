@@ -43,7 +43,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 * templateId：订阅消息对应的模板ID，与发起订阅请求时用户授权订阅的entityId相同，详情见[开发指导](https://developer.huawei.com/consumer/cn/doc/atomic-guides/push-as-request-sub#section2982164213594)。
 * templateParams：订阅消息模板中的占位符需要被替换的变量值。 以"上门取件通知"模板为例：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/itStPP6ATnKE5eE9JfNKtg/zh-cn_image_0000002507982838.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB24DDF14E2BFAD4B9B70732883F485D67DFB83BB3B28A6C61AE1FFAC4D9337A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/T07kbFtGTjS39W4gRDCC-Q/zh-cn_image_0000002507982838.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E25AADBDD4E0D8211AA009ADCBB025D9FCF33C0E4F1B06B08728931742940E "单击放大")
 
   templateParams中的参数项为元服务领用的模板中的配置参数。具体可配置项请见[选用订阅模板](https://developer.huawei.com/consumer/cn/doc/atomic-guides/push-as-service-noti#section880418143379)。
   > 注意

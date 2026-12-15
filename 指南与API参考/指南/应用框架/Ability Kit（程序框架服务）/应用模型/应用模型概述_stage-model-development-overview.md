@@ -18,7 +18,7 @@ Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应�
 
 **图1** Stage模型概念图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/sNNx9fIIRYuU3XSoZo_zWQ/zh-cn_image_0000002829706053.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EDFFBCE4169237505988404A7959E03C6E0248BCCD2C3D857489EE6060683C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/fqPIxh8zTOuoKRap3II7Og/zh-cn_image_0000002806144410.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EAAB9A743F58005403DACE0D4E66159BC18BEC9646382A17694394627284B2)
 
 * [AbilityStage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilitystage)
 
@@ -92,7 +92,7 @@ Stage模型支持多个应用组件共享同一个ArkTS引擎实例，以及应�
 
 **图2** Stage模型构成要素
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/4rQs6hYST9aGuGBVA2HNdA/zh-cn_image_0000002829745997.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=7157665CCA929143844CCD281935FDE36EB46A4CDB19A5BD1546E034A3AFBA4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4HwoiAxbQAKaj3JQgO4XKQ/zh-cn_image_0000002834384169.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C8DC7427F36F1429013BCAD8FA0F97282B44F0DC1DF98CBF34EE7CBB926363)
 
 **开发阶段** ：需要通过Stage模型提供的应用组件（UIAbility组件和ExtensionAbility组件）开发应用功能，并在应用的配置文件（app.json5和module.json5）中注册应用的相关信息。
 

@@ -67,7 +67,7 @@
 
 **图1** 使用InputMethodExtensionAbility组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/JOPR-td2Qdm-X4znFtgN5w/zh-cn_image_0000002801306146.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0034C4A9426AF358E6982462E9DFCC048009DD14283B56907A0EE9D656CABEE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/MYnNBC9yTcu699kkYxVcag/zh-cn_image_0000002805984482.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB71A7A44BFA85F1197DBC1DA4F4C427F21FF162C8408810AD33BD3A12200E6D)
 
 ## 实现指定类型的ExtensionAbility组件
 
@@ -75,7 +75,7 @@
 
 卡片FormExtensionAbility实现方不用关心使用方何时去请求添加、删除卡片，FormExtensionAbility实例及其所在的[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)进程的整个生命周期，都是由卡片管理系统服务FormManagerService进行调度管理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/cRQYaj8hTGmqHfAQUUJLkA/zh-cn_image_0000002801146200.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DD8A642030E88C22B18E2062EB0B4E95BE9B5E0F09E0A51E97CBAE7979D049)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vNeKvA9nTOO_meBISTtz0A/zh-cn_image_0000002834464169.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=971E95B85A86997AC4488DFD0EDBB16C6B3AD9FB0E781CA62878F6FBE5604646)
 
 * **[EmbeddedUIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/embeddeduiextensionability)**   
 * **[使用AppServiceExtensionAbility组件实现后台服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-service-extension-ability)**   

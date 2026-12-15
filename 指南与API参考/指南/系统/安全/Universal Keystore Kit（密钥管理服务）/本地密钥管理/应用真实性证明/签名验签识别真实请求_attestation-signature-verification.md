@@ -8,7 +8,7 @@
 
 **图1** 签名验签识别真实请求流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7o0bH09oTM6bj8pyRAvyPw/zh-cn_image_0000002801147512.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94BF6CED86B07AF37B24D7C1A6080295DF645429CD5A569B7A5551E1477DD83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YaOnXZRVSyW8yNQPkSUjmg/zh-cn_image_0000002806145726.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=403910BA726B84240AF62581C954AC45DAB2B5C252C45F2F7ADAB7290DEA3735)
 
 ### 签名验签识别真实请求流程
 

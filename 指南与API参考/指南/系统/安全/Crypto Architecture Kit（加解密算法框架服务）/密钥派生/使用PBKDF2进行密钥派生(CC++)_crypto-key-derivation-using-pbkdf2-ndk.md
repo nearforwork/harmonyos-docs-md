@@ -1,5 +1,7 @@
 # 使用PBKDF2进行密钥派生(C/C++)
 
+从API版本20开始，支持使用PBKDF2进行密钥派生。
+
 对应的算法规格请查看[密钥派生算法规格：PBKDF2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-derivation-overview#pbkdf2算法)。
 
 ## 在CMake脚本中链接相关动态库

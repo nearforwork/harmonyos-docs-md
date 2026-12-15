@@ -4,19 +4,19 @@
 
 ## 查看全局/静态变量
 
-点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/f8hpz6y6Sa604sgYrj8HoA/zh-cn_image_0000002827031129.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BEC1635EB7B07C726A093E06F2418CDF0E5E96AD120793CFD4D6EFC9F9AF7D "单击放大")按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/MEawqu0pSoK1fgPKJkx3TQ/zh-cn_image_0000002798751158.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38FC03C313D477CB7B78A1479D652C2252A5F8CE86D470BD3A96F4DDD0952E6)按钮打开配置界面。在**调试器** 中勾选**在变量面板中显示静态/全局变量**，调试过程中变量列表会展示静态/全局变量。
+点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/-FvfPnyKShuhdnpmTaDJCw/zh-cn_image_0000002827031129.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2F280B609BD236426694110555CF0C878C6B32E140C6104FC2A08BDFCA4A01E "单击放大")按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/M4m5ETFXRnunjcIIuzF_tw/zh-cn_image_0000002798751158.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=982BC011BBC8648E37B3BCE828174CC225FE8DD765E882DE795D71766305BC14)按钮打开配置界面。在**调试器** 中勾选**在变量面板中显示静态/全局变量**，调试过程中变量列表会展示静态/全局变量。
 
 ## 变量监视/表达式求值
 
 通过在变量页面的输入框输入需要监控的变量或变量表达式，在每次程序停住之后会计算表达式的值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/A0pLBpeKT9O_CV6t-SxmAQ/zh-cn_image_0000002827191083.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D4864C5FA63234E2ABA5761994F5C25BC03DCF0D60CB2876D7AAECFFDFAC48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ts1Vzu4TQ5G1JSS7ToP69g/zh-cn_image_0000002827191083.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=27FBC6183EFE413E5702BEE86E252738099DF35C1C10735B706B318C45758509)
 
 ## 查看函数返回值
 
 当使用"Step Out"从一个函数内步出后，变量列表中的"ReturnValues"会展示所步出函数的返回值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/hGsQd_Q2SpmjP72VPwc2sw/zh-cn_image_0000002798591240.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8BA0E6A29573E048C703BA6136F7DC4371FF69B71FFE7EC6686A3DB98EEF9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/RVD_R-inSCKi7FaF2as3bw/zh-cn_image_0000002798591240.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F9185E94D356FBFAB5DD87B4161814E4DC390E25C5D5370CA74DFAE4F81AB3)
 > 说明
 >
 > * 不支持查看长度超过64位的数据结构；

@@ -206,7 +206,7 @@ struct AxisEventExample {
 
 鼠标滚轮滚动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/nNJWjfwBQCi2UXvBIwid8Q/zh-cn_image_0000002801148796.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=147E947ED6E30EAEA18E3F72A75C5BA1BFF843E95305521474C477CD30B181D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-2vM3TH4TIK7FjURANvSjg/zh-cn_image_0000002806147002.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9057F4AA23E792AED59D4778D7031A31960DC11DD48ADEFBE4DBEEEBF6F579)
 
 ### 示例2（获取组件实时位置）
 
@@ -244,5 +244,5 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KrrEVkIRSkOCmXbLfuRUOQ/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A11C985CF5A8A3551296CF8C0AABBA67E4D57E44316B230B8FD2A891A8B31F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7JGOuzzbRlWuQLyxPTXzrA/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F784C23F6C35C5C3CF0D9FEA0A532726BA325A698DEFD30A3000F61E92B20087)
 

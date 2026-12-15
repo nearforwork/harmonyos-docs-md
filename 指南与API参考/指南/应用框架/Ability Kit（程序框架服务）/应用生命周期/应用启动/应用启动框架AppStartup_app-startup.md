@@ -8,7 +8,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图1** 启动框架使用场景
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ayc0sT5pR86aMvsUUWPMOg/zh-cn_image_0000002801306156.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9E063A2A6C8ECFEFCFAF73216FBC0583A9789E54D243FB6B4315B8F0098469)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/WhI-2cGEQCa9If6qvIxHMg/zh-cn_image_0000002805984492.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3ECC9D44306292028B5CC5CD6D484944E85EF8DFA9382A3BDB56D4419824C26)
 
 ## 运行机制
 
@@ -16,13 +16,13 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图2** 启动框架自动模式执行时机
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Y6SIRJm9Sb-AeSAkEIBEOQ/zh-cn_image_0000002801146212.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0AF9DE130223E0A67209F2E6D3E3581664F054477802BEFE19D6E3709C96FCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WuVEiEmmRfefS1lhQBPUJw/zh-cn_image_0000002834464179.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D8EFD5D08C3B3B63A1315C0BEA27871AACB91CFC73C0C7804DE3332E515001)
 
 开发者也可以在AbilityStage创建完后调用[startupManager.run](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-appstartup-startupmanager#startupmanagerrun)方法，执行手动模式的启动任务。
 
 **图3** 启动框架手动模式执行时机
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/EhJJIHeIR663zbBh3IHJBg/zh-cn_image_0000002829706069.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A1F4D1F03919B9E6EE40916C95C4DCCEE97D4221BDE62CBB5B4CC959491AFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/DMfFdmlnR52DRN62XG4X1w/zh-cn_image_0000002806144426.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=86105EBC787ECB0374B7C2E3B8D9F82FC5C49064D573ED3B67786648B000E6FA)
 
 ## 支持的范围
 
@@ -117,7 +117,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图4** 启动任务依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/lwUQRwVaTeCXzqTRSMuFlQ/zh-cn_image_0000002829746013.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5DD4AFAC43EA8BC198B32D4EB879B09AA5603D62C32BCC18A05534F8DAE7D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/G26hQugnR524K7g551d_aw/zh-cn_image_0000002834384185.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35C0EFDBC900177440400DB8F8728A80DF862A96BA3CB4A64DACB35FDDD9D9A)
 
 1. 在"ets/startup"路径下，依次创建6个启动任务文件。文件名称必须确保唯一性。本例中的6个文件名分别为StartupTask_001.ets~StartupTask_006.ets。
 
@@ -207,7 +207,7 @@ AppStartup提供了一种简单高效的应用启动方式，可以支持任务�
 
 **图5** so预加载任务依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vFCZ5PwISuym_CM7o9m6mw/zh-cn_image_0000002801306158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E995FC6D408502F587280636F5336CBD0D4197E4DCBCB3A925DDAD2223BE720)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6gUngMN7Re-JHNnKFtVfgw/zh-cn_image_0000002805984494.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0AAD6E686FD98BB04C613325314041C2BFB1A22F6C75A0ACAB8A2AFE373A6B2)
 
 1. 参考[Node-API](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-process)创建so文件。本例中的6个so文件名称分别为libentry_001.so~libentry_006.so。
 
@@ -373,7 +373,7 @@ export default class StartupTask_001 extends StartupTask {
 
 **图6** 启动任务与so预加载依赖关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/5RA_-6_LRaGZq-ec2PeiWQ/zh-cn_image_0000002801146214.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=211B1E70D8D24D57CE9AAA871DA846073D8CC0AEF89CDC050839F9925D109B68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1YDzlntuRBqUwzSQC_Ziew/zh-cn_image_0000002834464181.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B09B570A71ECD23BF4B4B68BE0E3DFFBB2B7380F92B8F4D0F8D18D2876651C)
 
 开发步骤如下：
 
@@ -578,7 +578,7 @@ struct Index {
 
 **图7** 启动任务设置匹配规则
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dR-_FqDWS9elyKmk-1DCsg/zh-cn_image_0000002829706071.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C79EA9B765E1EB3232634BC8FAE648E6D241B9AF43EC43C50F4226F940805D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/VwfUKHuNS0-7GY2dJJL66w/zh-cn_image_0000002806144428.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF45CB642D79FBA0BF06FB4CF47E2EB50D421267F398A45A96B195229C2124F9)
 
 可以通过以下两种方式添加匹配规则：
 
@@ -692,7 +692,7 @@ struct Index {
 
 **图8** 设置启动任务提前调度
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4MIAxJWgSNOvqPS_u74d3w/zh-cn_image_0000002829746015.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA8A12441AC9562CEAF21AEF676C6CB95FFD6EEA37C5A9A96C98A9585508B7FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/8AMLE1lgTr-0aegWzmMohg/zh-cn_image_0000002834384187.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=66331D5B5C9F97DA43FA84D68DCE976D836337B7B04B6D7E511174EA0A1304E6)
 
 例如，应用首页需要通过网络请求获取Feed流数据，且希望该任务能在异步线程中与AbilityStage模块加载并发执行。假设网络请求任务为[定义启动任务配置](#定义启动任务配置)步骤中的StartupTask_004，开发步骤如下：
 

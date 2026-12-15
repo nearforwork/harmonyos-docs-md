@@ -83,5 +83,5 @@ Page({
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/otQ2EknKQaGpmqonbntuJw/zh-cn_image_0000002800557258.png?HW-CC-KV=V1&HW-CC-Date=20261204T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D85A24F8D3BAE04C6CB9C6D6E1D0A0C9927003D350D5D7DA1AD7C5EE76F1B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/7aq-1G8KQcSDkvQMKnk1CQ/zh-cn_image_0000002835422955.png?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F350E6090A92548942D0FE989AA4BEEC046AB80230848BE53166F3BCFB2D04D)
 

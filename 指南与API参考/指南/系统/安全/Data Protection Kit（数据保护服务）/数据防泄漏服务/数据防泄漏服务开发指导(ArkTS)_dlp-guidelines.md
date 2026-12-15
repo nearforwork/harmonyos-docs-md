@@ -80,13 +80,11 @@ DLP作为HarmonyOS系统级数据防泄漏方案，可以让应用在零适配�
 * 应用需要具备ohos.want.action.viewData或ohos.want.action.editData的skills，可在module.json5文件中增加相应配置：
 
   ```json
-    "skills":[
+    "skills": [
       {
-        "entities":[
-          ...
+        "entities": [
         ],
-        "actions":[
-          ...
+        "actions": [
           "ohos.want.action.viewData"
         ]
       }
@@ -215,7 +213,7 @@ function writeFileContent(dlpFuseUri: string, content: string): void {
 
 ### 应用根据DLP文件的权限对界面进行适配
 
-DLP沙箱分身中可以调用[getDLPPermissionInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-dlppermission#dlppermissiongetdlppermissioninfo)方法查询当前系统登陆的域账号用户对本DLP文件的用户权限和操作权限，不同用户权限可以对应不同的对文档的操作权限。
+DLP沙箱分身中可以调用[getDLPPermissionInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-dlppermission#dlppermissiongetdlppermissioninfo)方法查询当前系统登录的域账号用户对本DLP文件的用户权限和操作权限，不同用户权限可以对应不同的对文档的操作权限。
 
 ```ts
 import { dlpPermission } from '@kit.DataProtectionKit';

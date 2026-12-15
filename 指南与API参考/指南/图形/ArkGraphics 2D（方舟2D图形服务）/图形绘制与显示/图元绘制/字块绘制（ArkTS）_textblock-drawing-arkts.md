@@ -42,7 +42,7 @@ const textBlob = drawing.TextBlob.makeFromString('Hello world', font, drawing.Te
 canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Kq9b-CIcSyydtriQnvp2Dg/zh-cn_image_0000002829747657.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7566A02E5C1EAAB3125225A87ED267959561F0D9171F6F1B5380B85FDC24355D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/qTu5VuWQRZyDxKlzLIH3zg/zh-cn_image_0000002805986134.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=962A205A816B7125F8AEABF3E9D49B8F43879A8AD93014FC622DB7A2F408A60D)
 
 ## 文字描边
 
@@ -77,7 +77,7 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 canvas.detachPen();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/q9N6BKBqQW2v-aax6NpmBQ/zh-cn_image_0000002801307806.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7905ADB5B2F9DEDF5511222C14CF145731ADAD7F45733BF8284D1924089481)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/HClHDNVaSEi_PpwnaJXfTw/zh-cn_image_0000002834465817.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D9EBA94CE5894CEDED58CB1F84B61088B8ABC135B26F807F671D7D3EC2C6CF7)
 
 ### 中文文字描边
 
@@ -119,7 +119,7 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/NgwLmeR4TD-Fr2Ja-dMsPg/zh-cn_image_0000002801147864.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6D9108CC9267854E79812D05F6F6AD2EEA7607A5E772F60245A4FB58D7DD69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/jKMPAzCjQhufphOwt1DDDg/zh-cn_image_0000002806146066.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B7B09432E1FABDF618151ED36E9C6924C970857F15CEA540B0C955FCAF5247)
 
 ## 文字渐变
 
@@ -151,7 +151,7 @@ canvas.drawTextBlob(textBlob, VALUE_100, VALUE_300);
 canvas.detachBrush();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/j5f7LR_rRPOhCdPGnKk0fg/zh-cn_image_0000002829707719.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FDE06E4A9AA3F0722507752403232467C80A4377F72F217E721B8C0DFD727D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Q63NDWI9SyubrLgimrCO3w/zh-cn_image_0000002834385825.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2423536BC0EB6A91909C64FF70F8F14CC8916505881437FF686C36BD206AC9EB)
 
 ## 主题字体
 
@@ -174,7 +174,7 @@ canvas.drawTextBlob(textBlob, VALUE_200, VALUE_300);
 
 |未跟随主题字体的效果图|跟随主题字体的效果图（不同主题字体显示效果不同，此处仅示意）|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Eh6FuhTSQY25CuFRalbBsA/zh-cn_image_0000002829747659.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F582A7AF08EED5A3344DBA0D2C5082A7A5AC3A2129D744D5BF3929462A845C89)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/f-B7XqrTQhu0BrppmMoo6w/zh-cn_image_0000002801307808.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E9BEFC334BDA8F678B35343CF8B218201D0CC069FE9110543E0274645E79D1)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R1x3zbJfTf631I6jjLFPbw/zh-cn_image_0000002805986136.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC9AECF8C92D01E8C9F4E26DFA2A1BFEED2A3FECC8A524878397ECBDC077B2D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/PQBjjKESTmiZ3YI2UDNMTA/zh-cn_image_0000002834465819.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D98251470A11F3C2E33D3475385B661B54A3848E6BABA26079086D1E64CA82)|
 
 > 说明
 >
@@ -205,7 +205,7 @@ for (let s of text) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/JjTcZqoFRD-irVAblG4dgA/zh-cn_image_0000002801147866.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD4B45A3324423A8D476F6906A9FB0A6D4B0249C28630E233D38F25804E106DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/mYsZAFywRCib3QEnpnjrhQ/zh-cn_image_0000002806146068.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB1DD2639764AACE8027FBCB1452212D2A07607457F4DC84A82EBCF9AC45257D)
 
 进阶场景：绘制带字体特征的字符。
 
@@ -230,7 +230,7 @@ for (let s of text) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nCmIbUi-QbO9C_rz4Y75XA/zh-cn_image_0000002829707721.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B3D34ABB50038F3FAC63A55699F5F37E100C95DC43128BA1C7E36F6EA404B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/SVVpxu2oS1qmZDB2zYlapw/zh-cn_image_0000002834385827.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=549F5B7664AF1C4CFCF0D1205C5696224432DE6452EE33273810C8B27C1C3A46)
 > 说明
 >
 > 如果 drawSingleCharacterWithFeatures 与 measureSingleCharacter 混合使用，或者 drawSingleCharacter 与 measureSingleCharacterWithFeatures 混合使用，字体绘制可能会重叠。
@@ -271,7 +271,7 @@ for (let textBlob of textBlobs) {
 
 |使用不回退接口makeFromString()的效果图|使用回退接口makeFromStringWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/EDB1-CL9QvSafs8PmeynLA/zh-cn_image_0000002829747661.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=188F8AB0551E598E509C64FEA8C7EFA3C96FAB3041AFEC57559832458C203DF7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/jvJpX3fxTeOSZ6JdjNEglA/zh-cn_image_0000002801307810.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=301E2387EBEE206796BDEBD0893DB9975A1FBCF60709CC8C7A6340A6DB307DCF)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/0YIsTiuIRxGfFPApVNwwsA/zh-cn_image_0000002805986138.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=1294040FBADAF63886E843E50EE367C8D6887E40FC0D5FD474CBA8D941830F50)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/z9E1KnuSRAqviraa2o2nIA/zh-cn_image_0000002834465821.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=701C5341BE5C5610B4CB2D28843400A93D8608BD04B035A6C8BA0902D3B15A4A)|
 
 使用[makeFromPosTextWithFallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-textblob#makefrompostextwithfallback)接口从文本和坐标点数组创建支持字体回退的字块数组并绘制的示例代码如下：
 
@@ -305,7 +305,7 @@ for (let textBlob of textBlobs) {
 
 |使用不回退接口makeFromPosText()的效果图|使用回退接口makeFromPosTextWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/igccSOykSiWGoE3-4_ispA/zh-cn_image_0000002801147868.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0FD217830CE43CC7BCDF2BC825C675B991FC8D241C5D036B63F9DA1F81AF8A1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/DmrQJ7e_QyCXSEidtgQYag/zh-cn_image_0000002829707723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E12412E9839D7D2E343106ABFB3592F38A0C5A8FD4743EE7091EE8DB8D70F87)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/CLleJhC8QkSueY3s7-vnzw/zh-cn_image_0000002806146070.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAD0AB56B38E80206AC4FC45E844FE1FC5DBA5BD3777978E1E85BAC5A65B85C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QVSPYPxMR0ycrjmCibrPzg/zh-cn_image_0000002834385829.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=555C4B8F34E40443C3B960A272E7A99EF6E655B10C07450948BEC6D6183343C3)|
 
 ### 字形转换与文本宽度测量支持字体回退
 
@@ -346,8 +346,8 @@ for (let info of fallbackInfos) {
 ```
 
 |使用不回退接口textToGlyphs()的效果图|使用回退接口textToGlyphsWithFallback()的效果图|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/4YrLeAiIS_CCAMKjM8yBOQ/zh-cn_image_0000002829747663.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9FCD40AB98427BE2625D970656DBE1F8CF71E16B7499AEB179345ED5DDA8DD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rpBG0Z1hT6y3t5aHOo1GOA/zh-cn_image_0000002801307812.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3B659789BF187B22BA8A8B59B7E405CC4EB83AF8F46ED807B2DF561AB57F01)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/G5AzTD4yR92dBvu13SxL_Q/zh-cn_image_0000002805986140.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=047591016FE3EC0F1697B269E15CEC5F2B7A1E238EE6C3F1F9307D6DEB5E118D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ctlFgzSTT_Win5umDpahRQ/zh-cn_image_0000002834465823.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE30BCBBB17D1E550317CCFEAD9651969356FC93E2BEBB6E6E632BB2A7D8A8EB)|
 
 使用[measureTextWithFallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-font#measuretextwithfallback)接口测量文本在字体回退后实际宽度的示例代码如下：
 

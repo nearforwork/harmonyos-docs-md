@@ -5,13 +5,13 @@ DevEco Studio支持C++和ArkTS的跨语言调试，可以同时调试这两种�
 1. 将DevEco Studio与设备进行连接。如果使用真机设备，请先对应用/元服务进行签名，具体请参考[为应用/元服务进行签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)。
 2. 在菜单栏单击**Run > Edit Configurations** ，选择**Application** 下的模块名（如entry），然后在右侧窗口中选择**Debugger** ，将**Debug type**设置为"Dual(ArkTS/JS + Native)"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/g0wEywzMQX-e1rhF3wrjIg/zh-cn_image_0000002821823677.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F6EBFBE4E84A932D510EF785CF98F7CA420E467292DD5F93BBBF9EF103F367)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/9HaHdmozTnWBPfvLxTVa3A/zh-cn_image_0000002821823677.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C8E7F42FF6888309F101826444FDA3CCB89CD4BE47E955E4692D979A435BBD)
 
 3. 代码调试执行到ArkTS调用C++方法处，点击Step Into可以进入到对应的C++方法的第一行代码处。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/l2Rih4VPSWKqcgDcfV2E8A/zh-cn_image_0000002793023728.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CFBAFAE4CBE70255B66B918148EBE76A4788EF2C6E507B0B71D1A53829612B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/GZ0aggMlQWqWkRZRDPiBdg/zh-cn_image_0000002793023728.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9552CF5DAEA438D1BFE2B56819856D62CF15409395786B53D08E1347E2A621E)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/38MPAcJbTQiOCVWNPOhKOQ/zh-cn_image_0000002793023724.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D3E12AE9FDC1F058AAD18679B14A493A4CF6F6FF9AEF8208EEDFC8964162F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NgZGjZf6Rzq7xhnlwpehHw/zh-cn_image_0000002793023724.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E31EFAE15F92D69E0A2CBBD6D309443EE25164AA58370DFAE3D8D6120A1106C)
 
 4. 进入到C++代码后，可以从左下角Frames区域查看C++的调用栈，如需查看对应的ArkTS调用栈，在Frames区域中单击鼠标右键，勾选**Show ArkTS Stack Frame。**点击调用栈可以跳转到对应的代码行。
 
@@ -19,9 +19,9 @@ DevEco Studio支持C++和ArkTS的跨语言调试，可以同时调试这两种�
    >
    > 从DevEco Studio 6.0.0 Beta3版本开始，支持查看ArkTS变量，其他变量相关的操作暂不支持。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/nlkgz6ukQtGqq7-3NDnmGQ/zh-cn_image_0000002792863766.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB312D4E9FAA78E5CB2441CF7438E3B8AA34994F98A623FF58829F3531B84A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/B7pH3tiLSnOJIJn697TKdw/zh-cn_image_0000002792863766.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A7F3418C9659A1F0FD17F506F3AF91C0A20B884D937E07856AF7E2C5D5645D)
 
 5. ArkTS调用C++方法之后的代码存在断点时，点击Resume可以回到下一个ArkTS断点处，继续进行ArkTS代码调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/9GcYxS3bSde8D2LUREM7Yw/zh-cn_image_0000002821823675.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB99F194CEE096210E64853CFA077B1423535B93849AA238EC51220B87D40F5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/BGvSrOOhQoOMkEC02_6xng/zh-cn_image_0000002821823675.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33523B39565D8230B1E79A1D86D260612925ACF9D252FA72F8E2648AE843000)
 

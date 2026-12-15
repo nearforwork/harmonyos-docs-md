@@ -14,19 +14,19 @@
 
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动内容进入/离开标题栏区域过程中，模糊背板和分割线透明渐变出现/消失。此方式适用于非沉浸式场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7-pzhevJRYuaKfyuzrXXaQ/zh-cn_image_0000002801147416.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA7E05D3DC6515CBB469CE457879D7D0F4AD13A93BF976C85F63DF8EF93C9379 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/4fPid-4uTGOTW-dXq7KfGg/zh-cn_image_0000002834465379.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F9B82290C08D2827C8581E00070B9024B6C53119C7DBC2B9122F3FB3F49E364 "单击放大")
 
 ### 过渡模糊样式
 
 对组件背景进行均匀的模糊处理，模糊强度一致，边界清晰，用于强调控件与内容的层级分隔。滑动时标题栏内容发生颜色/状态变化，滑动过程中，随滑动距离，标题栏样式线性变化。此方式仅适用于沉浸式页面，随内容区滚动修改标题栏样式的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/dniNMBxXRrCyx8ymyYDlNg/zh-cn_image_0000002829707275.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=39786509B9B08011DBAA4C37EFA88253ED08BE4B3D8017867B2EF93E95A5F53D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/xSXbCFtVQyi9BEBMI7hoWA/zh-cn_image_0000002806145630.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6818759C6B80F9C04707CE20A28B272C4013713DED7DC909BDE2A6846307F80 "单击放大")
 
 ### 渐变模糊样式
 
 模糊效果在空间维度上呈现逐渐增强/减弱的变化，模糊边界柔和，用于增强页面沉浸感。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/XKltE0k3RPCzQie4VmKdaw/zh-cn_image_0000002829747215.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=05383893C1180C9C782C8D510A8DE95ADE64D7ADA978FFE68672EE1036DD4EC7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Kv_T7O-bSCmsQTW8RxEbKA/zh-cn_image_0000002834385387.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=761FE4468B1F364A87C83DA6D60A9F72E680F0ADB6BCC03F53EBE06A808C0DEE "单击放大")
 
 ## 开发步骤
 

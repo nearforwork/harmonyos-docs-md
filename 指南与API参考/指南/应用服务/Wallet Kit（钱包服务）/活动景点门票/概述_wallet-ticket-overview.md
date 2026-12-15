@@ -4,7 +4,7 @@
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/E61agfwmTxu9W9494P6cqQ/zh-cn_image_0000002829748273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E9B40EBC6D89D618CFB6AC93A5CF4D9D774564D4BD6718C614CC90E7AA8F47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/_1KOi3rIQNOvr-DbmOAfHg/zh-cn_image_0000002805986748.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26E3CDCAAAECE1CD5DB5FA1636ECF7B20BAAAD8D742F31C9AC5FE372D1F7E0E)
 
 |角色|说明|
 |:------------|:--------------------------|
@@ -19,11 +19,11 @@
 
 ### 活动/景点门票开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/fuimzU23RMeHaAG3n7lPUA/zh-cn_image_0000002829748295.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F78C2040D0E265209573E6E0CDA68BB897D82C1B34B404C5231DDF14AD7C00B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3p7_yFb8S4-4Q6mcLbqHbQ/zh-cn_image_0000002805986768.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F00F3FEE59883794B6A257965FB3F8B977EA65F63820532921575ED9DB3994E)
 
 ### 活动/景点门票展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/aCEk7GamT-exhjCfnySzvA/zh-cn_image_0000002801308438.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=7595213F961AB7E0E573AFC96AA59B203CD35D1B6BD2466ACBD3475BA60A4B10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/FX1jbHGJR2S9ay1AAs4lcQ/zh-cn_image_0000002834466451.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F634AE565FD4FCA29D1A1D247A9F974A376B25C22E463F55ED715A39B6902B)
 
 ## 接入流程
 

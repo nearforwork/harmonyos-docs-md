@@ -2,7 +2,7 @@
 
 ## 概述
 
-OH_UsbManager是HarmonyOS提供的USB设备管理C接口模块，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
+OH_UsbManager是HarmonyOS提供的USB设备管理C接口模块，从API版本26开始支持，支持开发者在C/C++层完成USB Host侧的设备枚举、权限管理、设备连接和底层通信等操作。该接口与ArkTS层的@ohos.usbManager接口功能对应，适用于需要使用C/C++进行原生USB设备管理的开发场景。
 
 **系统能力**：SystemCapability.USB.USBManager
 
@@ -43,7 +43,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
 
 **图1** USB服务运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Pj9zxCFLSAC6dTkbiAIvYA/zh-cn_image_0000002829707425.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A3DBFFEF1C8EFB9E1726E9D4E292FF751FF6D06A6E5E953F38828AF107B9B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/iX3m0VLaRWGy6VYz27rNvg/zh-cn_image_0000002834385535.png?HW-CC-KV=V1&HW-CC-Date=20261215T061737Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF660D55F2562C9ED8C22ADB268E95B6825F191A48677DEC5DD66095684E180)
 
 * **USB API层**：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH_UsbManager C接口属于该层，通过libohusb_manager.so动态链接库提供。
 * **USB Service层**：实现HAL层数据的接收、解析、分发以及对设备的管理。

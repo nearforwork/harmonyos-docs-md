@@ -6,7 +6,7 @@
 
 用户在很多场景下需要单手使用手机，屏幕越大，单手能稳定触达的范围越有限。例如：直板机的远端与顶部、折叠机内屏等区域。关键操作一旦落在这些区域，就会操作吃力、误触增多。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/CGBuE9tFQL6zIkOWUFo5uQ/zh-cn_image_0000002594500184.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=3621B8EC74E399FEDB50622BC4441C3A414B3172C85187BCA77EB8E23FB3CE1F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/CGBuE9tFQL6zIkOWUFo5uQ/zh-cn_image_0000002594500184.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=79457D815C98C6DC81EECD3DC813EB1ECED8562FB5F4DBB45AFA0F076336DED7 "点击放大")
 
 ### 智感握姿
 
@@ -39,7 +39,7 @@
 
 来电/横幅浮层的接听/挂断是突发弹出、点错代价高的关键操作。建议**新增跟手组件** ：原位置按钮保留，同时在**握持手** 侧的易操作区另加一组同功能、同状态的按钮。两组交互需同步联动，保证两侧反馈一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/5TyBAt3GTbGteTLVelXcoQ/zh-cn_image_0000002526561930.png?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4EE423D4F187FB575F06C1C5B557C608C1FBCC8B7D90DB3A7A4ABF1EB80E0DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/5TyBAt3GTbGteTLVelXcoQ/zh-cn_image_0000002526561930.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD7FA749CAA1A4415C667480B3C12AD05584466A7FCF856E17C7AE67F96322F "点击放大")
 
 ### 悬浮组件
 
@@ -47,23 +47,23 @@
 
 跟手移动时，不应更改垂直高度，侧边距左右一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yyZMBsMsTweSDOZAu4X4NA/zh-cn_image_0000002594499184.gif?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=602AE59479453471806B17AA477EC822A77B4D7BBF49392F42C596B196225EA5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yyZMBsMsTweSDOZAu4X4NA/zh-cn_image_0000002594499184.gif?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=35100037A270F4284FF068E4C87D5201A724B556F450CA27177AD834D9A2F5B2 "点击放大")
 
 ### 成组组件
 
 工具栏、导航栏等成组组件**整组一起迁移，**保留组内顺序与间距不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uQ-CHuxNQ-65zUqECT7O3w/zh-cn_image_0000002594339540.gif?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=256D9A56209C58D40A43951F81CA42696A4047CE3EE717BF290B0258B805F82D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/uQ-CHuxNQ-65zUqECT7O3w/zh-cn_image_0000002594339540.gif?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=B377497141BF0F64EAD2421733A45C36E53625E48E199D5133B49647F0858A4B "点击放大")
 
 ## 不接入场景
 
 * **低频/非操作类**组件不建议接入，避免界面不稳定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/d7fETiv-Q-KSyPmVdi63bQ/zh-cn_image_0000002624779393.gif?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F9B719C35FA81A04829056A46BD98407A1DF3D51F5D9247735F75556A554E0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/d7fETiv-Q-KSyPmVdi63bQ/zh-cn_image_0000002624779393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84122489DF4B332C42B8E05409191A0349FC382418E352CEE271C12E6841CE0 "点击放大")
 
 * **广告/诱导类 (**"前往/确认""关闭"按钮) 不建议接入。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pyT833cDSe6UbJFYk9hvIA/zh-cn_image_0000002624779601.gif?HW-CC-KV=V1&HW-CC-Date=20261204T100500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21A1277D81FB3CD39215040138C0E19FAC86F9A2485B52EB701F87C3A5158D7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pyT833cDSe6UbJFYk9hvIA/zh-cn_image_0000002624779601.gif?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C9D0EE53D9CFE175D8234C3314BE51F64ED594EDEA683FE217738E58547A5C "点击放大")
 
 ## 动效规则
 

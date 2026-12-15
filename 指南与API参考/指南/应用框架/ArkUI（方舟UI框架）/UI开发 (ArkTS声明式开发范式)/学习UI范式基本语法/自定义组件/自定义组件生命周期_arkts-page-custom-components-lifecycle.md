@@ -14,7 +14,7 @@
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/t_iQPDOOSXCmqxWk2Ddr-Q/zh-cn_image_0000002801306242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCB8547EE5C66C5D96550DC00F3F20B7DFC1090F02654CF0F3E618D30244356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7StlHmQcSiunMFOa3MTN_g/zh-cn_image_0000002805984578.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA25F7598CEDCBC015EBF20B7F106B8A1D678AADD1C0D3448D7A12424ABDDDF)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BkNk6qmMT0-j3sR3odbi_A/zh-cn_image_0000002801146298.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDBFC8DDDDE5C04E1F1CCF8E0E971656E18A4CB2F8B51CC3101D326BDFEB5BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/lKZKFLwZSXCF_ikD2uyPIw/zh-cn_image_0000002834464265.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FDA5A63FC294AF09506807DAD2415897DAF78298C1BDE66C38294A48BA984D)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -168,5 +168,5 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7K0bfbK6Qv6TWUEqf7FJnQ/zh-cn_image_0000002829706155.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B5FF64D1A2E74C6027FEE2AB082B907B138A40C7C4749E17E9C6D1A9C9CE62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/FJ__DL5TT6eu-J00LA7Bhg/zh-cn_image_0000002806144512.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6402912753B10522C7D11BE345CDCBB89A767B3C0AE81FBD5D77FBDF3BDCF77E)
 

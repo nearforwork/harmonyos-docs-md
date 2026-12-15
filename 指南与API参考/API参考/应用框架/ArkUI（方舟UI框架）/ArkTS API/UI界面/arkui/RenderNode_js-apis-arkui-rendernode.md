@@ -1948,7 +1948,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nW35_oBPTUOgDkvvFDl6dA/zh-cn_image_0000002801308728.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9AA429C93B9D718CF55E8EE6232551647F919845EE32A3A63D28AB1653C2E12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/D4PYRaOSTLS62XXAsbAoSw/zh-cn_image_0000002834466745.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7F23DDE8B5241EF8E1DB9A411BAE4A8674543BB060DEB33CCDD66221911A986)
 
 ### shadowRadius
 
@@ -2032,7 +2032,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/qLDcPkyaRpW7Bap0Xq30OQ/zh-cn_image_0000002801148786.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BBF5937F1637BEF0D0BC6271E364FB30E423FE556F5559F480BC28BBF46BAA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/AbS8MS73SOCeiikaCCTpeQ/zh-cn_image_0000002806146990.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E1F5D41CBC32E9ABBF5727868A13B8E96FE8AF4AE30DC2FA9AB37E6DD21D53)
 
 ### draw
 
@@ -2889,7 +2889,7 @@ set markNodeGroup(isNodeGroup: boolean)
 
 标记是否优先绘制节点及其子节点。若设置为true，则透明度等属性将在节点绘制完毕后再进行合成，适用于多个半透明节点重叠且需要正确合成透明度效果的场景。设置效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/XyPKEd_cQWe5dv3xufl31g/zh-cn_image_0000002829708641.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BF1776CA31AF694665D5662713A31DF0328E549133A90987B9B3F1DF2393AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4tRt5jCcSBmBknhGIbrz-g/zh-cn_image_0000002834386753.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=74584FDAB986609D98853BE6F349519E6D3846E3A7CF73D48F11755739D0C92C)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -3163,7 +3163,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/h-VpElU5T76rlf4eETbRCQ/zh-cn_image_0000002829748585.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BAA1FFEF845A3A42F6D57C4DCCA8227BE5A6E168AAB63CE8EBB7D4010788B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-G4m7q0ISWKW_dA0a0dwZA/zh-cn_image_0000002805987062.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FE275AFAD682D88329122C00230BCD39CF89A2B344CC2BF2AD3357A382AB90)
 
 ### backgroundBlur
 
@@ -3289,7 +3289,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RxyN1n24QdyB9yDWO6o5Lg/zh-cn_image_0000002801308730.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB8F471ED0D42158D299CD65E1993337ED46076BDD07D35EC24A7B144F50BBB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ZUgQoL1qTBuzfqpHXNUPBA/zh-cn_image_0000002834466747.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F28E89C33A2FCD2A1F59E72790B8D5EF98D138ED795509B9C104A9FDE79078)
 
 ### contentBlur
 
@@ -3415,7 +3415,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/REjCX7UzTzydo4G44ol81A/zh-cn_image_0000002801148788.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E55E9BE9353CB8946DDF3F1896822F8F4A95A59756E0A56F01F0F9EF4C328F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/RAmjh0J5R4SXlDmOUAo4sA/zh-cn_image_0000002806146992.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0B7B8E2CE86BACD8193A331EB357F51E5E974E44F46EA627B068DC49EE1118)
 
 ### foregroundBlur
 
@@ -3540,5 +3540,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/X3ljz0F6TFuPpvlY_pyy1A/zh-cn_image_0000002829708643.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8F0A61F9039F4AAE37CB07BBCC9953A3CC22EF0DA25907843F086F49916CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/NNlSI3pERkmKNE-Lt1pg4Q/zh-cn_image_0000002834386755.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=851D5B5C5FEE5836C8D2969CF0CAC1A2921EDB120F4E9D11061A7E7315623A53)
 

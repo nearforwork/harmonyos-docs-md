@@ -92,7 +92,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/6PGc5wAkSdq9FfZ6cqh16A/zh-cn_image_0000002829706729.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE89B39F48C4255E3AF955C081E5D2D0B75B9EA0FBC9C05BB17F589424F18ACF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hqyUP11HRzqFGZpybmziSA/zh-cn_image_0000002806145088.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F3AC13F8D236ECD084C85CA934990A5B8373BC6FF7613D03EA2A384CF0BC5A)
 
 设置isModal为false，将默认的模态弹出框变为非模态弹出框。
 
@@ -123,7 +123,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/HvLGIdvFTlalybh1wMdYrw/zh-cn_image_0000002829746673.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7501BFFFA0A23C28E809A1143FF9065573406F96CE8A01F325303EED378A5270)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/bAuxzTq5Ryubw1rwGelEbQ/zh-cn_image_0000002834384845.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=924C3AE2C6D72BB58D2FB56168E49DE83A9867063FE5DD18B081F676695B9DAE)
 
 ## 弹出框蒙层样式控制
 
@@ -164,7 +164,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/D-NLYAn7RsW90GmM_W86QQ/zh-cn_image_0000002801306820.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E901D38F8BEA6400462A563E4EBA358055845E69A6198F3D8074DA0B757D9C70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tR9UJloTQ7OBCjXZOwpN8Q/zh-cn_image_0000002805985152.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=17F6FAF211320AF782DABD808775F21A6745C5330826F5F2D10F95586A3BDD7A)
 
 在levelMode为LevelMode.EMBEDDED下，展示不同immersiveMode对蒙层在导航栏和状态栏的延伸效果。
 
@@ -198,7 +198,7 @@ build() {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/RGtk3haVQcisd5kN0YKKfA/zh-cn_image_0000002801146876.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=671D3622183108F7B917FC0659F8C985DFB120F8B353D691297B9C78E8B2417E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/KCahBSxWTlS0h-25qCD_mA/zh-cn_image_0000002834464839.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEAEE7F9385210231FB7D62F3E8FB9535221EF5EECECA69DAB5C0DE64E512AD)
 
 ## 弹出框蒙层动画控制
 
@@ -233,7 +233,7 @@ build() {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IlxQPrzNTI-Ir27dxJ38Dg/zh-cn_image_0000002829706731.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED931291CE14A0C06B108E7E5FAFE60917F72FCE5521053BC436F70B2095823A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/P7yVsQoaRQW2209w821NvQ/zh-cn_image_0000002806145090.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD47C25B43BB063029F9D732FDD7595165CB20A9E528D2746014816DFFCB471)
 
 设置maskTransition，实现弹出框中蒙层单独的动画定制能力。
 
@@ -252,7 +252,7 @@ Button('openCustomDialog maskTransition')
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/DQPPy4yVT4OnwebjD4dk9g/zh-cn_image_0000002829746675.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7E37370B7D6B6667FF373E0481371147DF24A2CD404D4AA8DF7488C9FAFA51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LNgex5GnR1aLurJwFhtIHQ/zh-cn_image_0000002834384847.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A385D5AC64C3A333DC6FA455DD9C092A8433710915C040D430E68B7E3CF7DFBB)
 
 [CustomDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-components-custom-dialog)虽然不支持transition接口，但与之对应的openAnimation和closeAnimation接口在动画的打开和关闭时可进行定制，示例代码如下：
 
@@ -315,7 +315,7 @@ export struct CustomDialogAnimation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/IYRn6_RHQiyNqNC5gysmOA/zh-cn_image_0000002801306822.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61E19470D25397722CC0E41F68F4E52488ED49AABA5513A4284C6AD3161CF7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AB4oCa0cQK64THYdDgmdgw/zh-cn_image_0000002805985154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5ACE1BE75A5F4962AE733A0A093F25F4D71FCA8CEA96CB096595DBCFBE85A75)
 
 ## 完整示例
 
@@ -437,5 +437,5 @@ export struct CustomDialogControl {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/qnCjaDYnQMW8J16EEF6VdA/zh-cn_image_0000002801146878.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDF270346040663AD4EBF7373E6F96602F28632ADA7FE591FE781F62489D917)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4Wx79S2_Txip-vv_warU0g/zh-cn_image_0000002834464841.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2580C6198909B173A0736CBD8619DAFFDF35A55BC7349BC053FD8F4695EF3EE)
 

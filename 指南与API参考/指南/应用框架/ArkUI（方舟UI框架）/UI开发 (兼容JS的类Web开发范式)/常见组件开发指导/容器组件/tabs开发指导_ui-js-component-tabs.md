@@ -46,7 +46,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PeuSI64SRrOD0m0HciqFkA/zh-cn_image_0000002801307058.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=489578BA79198EB4E6CC7D82A6C4CF8F6DF1F779B7072394ADE57CC2E1C63A59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Idu7WuKNQIy5fawqKKSJQg/zh-cn_image_0000002805985388.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B52216B1D1D3E7B6124D58192E0E2DA788ED54DD3E1B22CE2697E29191B5D20)
 
 ## 设置样式
 
@@ -100,7 +100,7 @@ tabs是一种常见的界面导航结构。通过页签容器，用户可以快�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/6K7-rxEnSpyWEW_NWZne_A/zh-cn_image_0000002801147112.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D967929F265049D90356FA668C56E067C1DE43A33BC85053AD5AA4305D6DBE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/orrYT0GGTF2Np0EsosjMjQ/zh-cn_image_0000002834465075.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFA24C83D39CE79D7F2EC03ADFB2F2B6D98BA2640243979223AD029CCAAA77B)
 
 ## 显示页签索引
 
@@ -138,7 +138,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/tz5yTW2hTHWqVZOjNuqKiQ/zh-cn_image_0000002829706969.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3298F56B8BF577DBB65FD454833F8ED65C1E929B4BFA7B2E8823DF21E00B3726)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bp1nmiEvRf2bUjkq0Q_YBQ/zh-cn_image_0000002806145326.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF95E34B70F0E1E2420AC08C306DC4FA70405DB59598CB4A91AF7A7D06E75CF3)
 > 说明
 >
 > tabs子组件仅支持一个[<tab-bar>](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-container-tab-bar)和一个[<tab-content>](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-container-tab-content)。
@@ -255,5 +255,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/MA38aAnYQCaR_nL1cmCsJg/zh-cn_image_0000002829746911.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE233414648B962B6615D0AD44D72711E6864C99E568BC943C8ED2AE45627603)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HhNldVgZSaKttGBMd2mJKA/zh-cn_image_0000002834385083.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D36FDF319E53ADEBAD3D52E1260FC1299AECD7A071772E28370F2CDABEAA81)
 

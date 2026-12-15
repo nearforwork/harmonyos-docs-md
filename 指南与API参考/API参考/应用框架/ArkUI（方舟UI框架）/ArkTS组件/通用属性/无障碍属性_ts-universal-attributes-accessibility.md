@@ -1036,7 +1036,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Wg_Sv2hGQqSku_MLvkwq-w/zh-cn_image_0000002829708761.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3128B02D477F964A07A14D132B060C5ACE6ECBC9F3CF3EE51FC3981D9B9DCAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/csi1Fj6bR3a-6jI92gliHg/zh-cn_image_0000002834386873.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E4DB8F6994CE900739D3853665B073741997D146D127DB75DE714819117CBA)
 
 ### 示例6（设置无障碍聚合功能下的子组件状态和操作接管功能）
 

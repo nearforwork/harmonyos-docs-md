@@ -4,7 +4,7 @@
 
 **A：**可以通过以下方案实现：
 
-* 方案一：监听屏幕旋转的能力可以通过[display.on('change')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayonaddremovechange)监听屏幕状态改变实现，并通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdefaultdisplaysync9)获取屏幕实例对象，其中rotation属性用于显示设备的屏幕顺时针旋转角度。实现示例如下：
+* 方案一：监听屏幕旋转的能力可以通过[display.on('change')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#displayonadd--remove--change)监听屏幕状态改变实现，并通过[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdefaultdisplaysync9)获取屏幕实例对象，其中rotation属性用于显示设备的屏幕顺时针旋转角度。实现示例如下：
 
   ```ts
   import window from '@ohos.window';

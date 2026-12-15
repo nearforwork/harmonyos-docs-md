@@ -8,7 +8,7 @@
 
 同时，将基于用户的听歌偏好进行内容精准推荐，推荐的内容源需要三方应用通过云侧接口捐赠给播控中心。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NWS-5OQHTcuCpE0zMR4aLw/zh-cn_image_0000002801307678.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92BF6EBC2F8969A345CBF8D491294CBB78185BE2E593253FAB7CCFDEECC91CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/A7t8scrtTNyzPDRBoN5MFA/zh-cn_image_0000002834465687.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=272E64DBEAAB233365E3E1FDBE5E400762C728F61B4194B2FAA29DEACBA59F59)
 
 ## 推荐资源位分配原则
 

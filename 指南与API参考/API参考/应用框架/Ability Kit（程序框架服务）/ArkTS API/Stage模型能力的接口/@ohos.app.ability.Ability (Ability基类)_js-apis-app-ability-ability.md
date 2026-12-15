@@ -26,7 +26,7 @@ Ability基类及其子类的继承关系如下图所示。
 >
 > 部分ExtensionAbility组件（例如[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability)、[InputMethodExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethod-extension-ability)等）与下图中的ExtensionAbility基类不存在继承关系，均未在图中列出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eHtXXJu1SlGepglbf6nfig/zh-cn_image_0000002829748495.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=98BF2B2A3B513FC79AE4D6CD32B0198039976377A40BED78B9B9B1080AAFDCFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/w6PxqLf7TfWqBQKXLilh0Q/zh-cn_image_0000002805986970.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=127FBB1466C458B59D412935292FA1B6139B78C693BA30C2E52A1C76EE8C1226)
 
 ## Ability.onConfigurationUpdate
 

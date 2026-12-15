@@ -12,7 +12,7 @@
 
 **图1** 应用沙箱文件访问关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/-dQtWOtVQ1Ooq0g8nPhwow/zh-cn_image_0000002801147300.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1BDDFF1656FD42A9B311C1D8F5AA9E26E9947BA5610939601C3AF9FCECED7FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/u9nZBFtvSDuahSOCsoSGMg/zh-cn_image_0000002834465263.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9ACC64083DE8B6A6B04B0A727D7D49F77ADA4B349E7928608F6DC2FC0623880)
 
 ## 应用沙箱目录与应用沙箱路径
 
@@ -26,7 +26,7 @@
 
 **图2** 应用沙箱路径（不同权限与角色的进程下可见的文件路径不同）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/1TG9IE2iSMKwKoj3UXiYEA/zh-cn_image_0000002829707159.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB287BE887E4043AF388819619812A01DBE8348FDFD421264160C647591DC6FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YXV3JX_nSpCKw1BYGcEh7g/zh-cn_image_0000002806145514.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9601D738CF381F90FA6C8F1F31AB5ADD6E145BE5762D3689808E717E5C31DFA)
 
 ## 应用文件目录与应用文件路径
 
@@ -38,7 +38,7 @@
 
 **图3** 应用文件目录结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gKrYQCs9QNW6mnW_BLn0yg/zh-cn_image_0000002829747099.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADD9300FACCEE852B229C1BE1E6A3CDA688244AD8C6552EA70A4D671B4DDB2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/L0TFP4A4ScCE5RQ0uHni6w/zh-cn_image_0000002834385271.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=85BB036881F41FFB4C31721404451EE15CFFFC50CC2DD2E284E66D2806226D2E)
 > 说明
 >
 > * 禁止直接使用上图中四级目录之前的目录名组成的路径字符串，否则可能导致后续应用版本因应用文件路径变化导致不兼容问题。

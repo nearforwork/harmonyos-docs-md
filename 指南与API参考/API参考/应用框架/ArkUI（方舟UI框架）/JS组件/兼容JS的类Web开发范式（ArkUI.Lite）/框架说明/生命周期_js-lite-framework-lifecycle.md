@@ -41,5 +41,5 @@
 * 页面隐藏到后台运行：onHide()
 * 页面从后台运行恢复到前台：onShow()
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fffsEgbFTYWXjHMi9bXASQ/zh-cn_image_0000002801149736.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B08AF649D5FE65A254CE9A7C6EC36C0937E622675EF09E2ADBC9F451A6E7F66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/FaOYC9_vS6inPnAfEjPD5g/zh-cn_image_0000002806147948.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C7CE3A09F0599EDF02072CCA89CB690D33BA2C6C99A76DA40CAEE195BE6D03)
 

@@ -78,7 +78,7 @@ has.createIap({
 
 具体业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/sw_2PsiIQz-fmXWxz9tJOg/zh-cn_image_0000002800557246.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF4B046D65DF6C4C1206DAE180A548C39505F6D0E438284B47C5C7058B96116 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/vBKYoYusRiywq0j5LKS6Iw/zh-cn_image_0000002835422943.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D8C914174072FC752EDB83EF7B21E6731BD5F481F8E2CBEE675B592A4E5AD96 "单击放大")
 
 客户端根据商户已开通的支付方式调用cashierPicker接口拉起Payment Kit通用收银台，具体API说明详见[支付接口文档](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-payment#hascashierpicker)；用户选择支付方式后，再调用[requestPayment](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/apis-payment#hasrequestpayment)接口跳转到三方支付。
 

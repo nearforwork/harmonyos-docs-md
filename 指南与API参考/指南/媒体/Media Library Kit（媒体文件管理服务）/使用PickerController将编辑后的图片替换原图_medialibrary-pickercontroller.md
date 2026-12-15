@@ -6,7 +6,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/jAGilQPIRMy2qHyIoQb6xA/zh-cn_image_0000002829747601.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=61253E02220B53E3F2321F3E052BA822ACFDA63F348CDE1070FC8A5E1359613B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/lWTnpH61SnW6kw9fZbo6xQ/zh-cn_image_0000002805986080.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2CD65209AE2B56376330B9ECF9CF3D1386C130F9C7C778A7D11D0D9366E9FD)
 
 ### 开发步骤
 
@@ -39,7 +39,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/C8g_L_a4SZ6lqVas8hF5qA/zh-cn_image_0000002801307752.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BA79ABA58B8495334CA037963497497FD443D57F05898EA79C57B4EBC95D1C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2piun1QiRP2T5dvUItYZmA/zh-cn_image_0000002834465761.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C497111DEE81829E3FD7F30B72201586E6880B374DF58BB4D6CCD6C355735F08)
 
 ### 开发步骤
 

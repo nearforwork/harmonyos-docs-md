@@ -19,7 +19,7 @@
 
 * 当被@Local装饰的变量变化时，会刷新使用该变量的组件。
 
-* @Local支持观测number、boolean、string、Object、class等基本类型以及[Array](#装饰array类型变量)、[Set](#装饰set类型变量)、[Map](#装饰map类型变量)、[Date](#装饰date类型变量)等内置类型。
+* @Local支持观测number、boolean、string等基本类型，Object、class等对象类型以及[Array](#装饰array类型变量)、[Set](#装饰set类型变量)、[Map](#装饰map类型变量)、[Date](#装饰date类型变量)等内置类型。
 
 * @Local的观测能力仅限于被装饰的变量本身。当装饰简单类型时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](#观察变化)。
 
@@ -69,9 +69,9 @@ struct Index {
 ## 装饰器说明
 
 |@Local变量装饰器|说明|
-|:----------|:--------------------------------------------------------------------------------------------|
+|:----------|:--------------------------------------------------------------------------------------------------|
 |装饰器参数|无。|
-|可装饰的变量类型|Object、class、string、number、boolean、enum等基本类型以及Array、Date、Map、Set等内置类型。支持null、undefined以及联合类型。|
+|可装饰的变量类型|string、number、boolean、enum等基本类型，Object、class等对象类型，以及Array、Date、Map、Set等内置类型。支持null、undefined以及联合类型。|
 |装饰变量的初始值|必须本地初始化，不允许外部传入初始化。|
 
 ## 变量传递
@@ -113,7 +113,7 @@ struct Index {
   }
   ```
 
-* 当装饰的变量类型为类对象时，仅可以观察到对类对象整体赋值的变化，无法直接观察到对类成员属性赋值的变化，对类成员属性的观察依赖[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)和[@Trace](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)装饰器，也可以使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)将该对象变为可观察对象。注意，API version 19之前，@Local无法和[@Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink)装饰的类实例对象混用。API version 19及以后，支持部分状态管理V1V2混用能力，允许@Local和@Observed同时使用，详情见[状态管理V1和V2混用指导（API version 19及之后）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-mixusage)。
+* 当装饰的变量类型为类对象时，仅可以观察到对类对象整体赋值的变化，无法直接观察到对类成员属性赋值的变化，对类成员属性的观察依赖[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)和[@Trace](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)装饰器，也可以使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)将该对象变为可观察对象。注意，API version 19之前，@Local无法和[@Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink)装饰的类实例对象混用。API version 19及以后，支持部分状态管理V1和V2混用能力，允许@Local和@Observed同时使用，详情见[状态管理V1和V2混用指导（API version 19及之后）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-mixusage)。
 
   ```TypeScript
   class RawObject {
@@ -362,7 +362,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2CL0osPbRTCZLR7NoS6wNw/zh-cn_image_0000002829706277.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEB61DEF39B908709464569FA5FF4B9E1AB70C03288B9E5CFCEB6A9A0A9E954E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ioQ885RLTgWdJBf39n7m0A/zh-cn_image_0000002806144636.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=81258F09B6405F8E0AA36EEEA674FA05FCAEFCC7FA21301D7E73242D6329A62D)
 
 ### 装饰Array类型变量
 
@@ -426,7 +426,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/_9Q23Uk_QC6k3fm9PCxL3w/zh-cn_image_0000002829746221.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F07F0CB3F6AF7658581A0EA4751A75C62908B467C7B575FBBD176B5CADB0CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/kWkTYoCMRlaAnYa6DZG5gQ/zh-cn_image_0000002834384393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91F8D7AF05FAB18115C0E132849A919497D6C5A9E3FECE8A16C3BEDE3C10C3C)
 
 ### 装饰Date类型变量
 
@@ -482,7 +482,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/lNyec-DBStGvRyMIFOnOdw/zh-cn_image_0000002801306366.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=556044E7C5C07F3A14F6B74B334FF9CC72985E0A1717116479FBA796E8DA0908)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Dh_HOYkmRYGfyIl8KYGuVQ/zh-cn_image_0000002805984702.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0270372802B7D9BB9F3A90F288E56E4A0D349DF80DF19567A371AD3374576D6D)
 
 ### 装饰Map类型变量
 
@@ -545,7 +545,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ThH87r_bT0iQZiBmZvR_mw/zh-cn_image_0000002801146424.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F171E0725AC598731611BCA951028080D1523A518BE2CAECA76C6B06F273D7F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UFAL2052R2qbHvzzhL8n8Q/zh-cn_image_0000002834464389.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD1C60D0B412F6F4EE18BB83204AB95DB757F932D27A50B9FE842F523478B3A)
 
 ### 装饰Set类型变量
 
@@ -601,7 +601,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/oFZFGvwGSrylAc5pl60HSA/zh-cn_image_0000002829706279.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E4E60806CDBD23C868936B68ACB0F2BD553BB7DEA694DA78751A740480234D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7G4MamwKTam2ps0Rruc8oQ/zh-cn_image_0000002806144638.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC3EC2AC608CC131A1AF9E20F2F179AAF74504A044CFEF4A627B040FA7F635C7)
 
 ### 联合类型
 
@@ -639,7 +639,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/z3lWvfRKRCm2VxUCIIX-hg/zh-cn_image_0000002829746223.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB64EFA8EF3F88F7F56D925BAF88F0D053D13D926CCAEF63B208F2A1B579DAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-jw2K8iPSvCtf3SE5kyLnA/zh-cn_image_0000002834384395.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCDF9742C3369FF41131830FD7587F95AECE03CBB67FC0C1E39AFBE79D5962D)
 
 ## 常见问题
 
@@ -685,7 +685,7 @@ struct Index {
 
 上述代码中，开发者预期的动画效果是：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。但由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果是：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OV5lzRiBSO2RMAffE73xWw/zh-cn_image_0000002801306368.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F841E17DCA8BD47321A43D0F347F1693DA80BC0043685ABF71A97841B7397ACC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8u4YJUjlT6qsW5NdBj7P_g/zh-cn_image_0000002805984704.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=595F4ED2EB35591C61AAFA8726BE90EBE44B5812DBF13EE3FBABFE9F590DDAF8)
 
 从API version 22开始，可以使用[applySync接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-applysync-flushupdates-flushuiupdates)实现预期的显示效果。
 
@@ -731,5 +731,5 @@ struct Index {
 
 原理为使用applySync接口同步刷新闭包函数内的状态变量变化，再执行原来的动画达成预期的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/z1vAsu6YRmKouMk3hKjZlA/zh-cn_image_0000002801146426.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB817299A78C3169DB4DA10C6AFC13663C3A3E29DCAE656C38806219302E3F51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PNlMloqZTQqYp91gqInZuA/zh-cn_image_0000002834464391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E72C1B59601DB77B619A1F84DC2D1975F7DDDB6F613C3A96173D78ECBDBB6A8)
 

@@ -70,7 +70,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Fok8u2H_QEuecMCpxCpAww/zh-cn_image_0000002829707025.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DEB02139723ABBFC2AB95D7C000098F6A50954D35C62A2AAA277AE2CC4D3B68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-EOQKxfWS7-qHm7ihvAjsg/zh-cn_image_0000002806145380.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD12857985B77167F6CBB78CE55EC2E8364793FD1E52BBDE41F13EEC8359C77)
 > 说明
 >
 > * 使用createAnimator创建动画对象时必须传入options参数。
@@ -224,7 +224,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/f77kalM8RYG_98vxl6_gqg/zh-cn_image_0000002829746965.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A615371D02BE6F099E8ABEACA743B740A8E39B5C15F6461E2B3E685FE8A4ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/F48C-0z5Qgexx7LMWRrq1w/zh-cn_image_0000002834385137.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6281FE0E1385D7D5C088A7C1808BE07C958C6EED4823DD56B42BDF1D16923380)
 > 说明
 >
 > 在调用[reset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-animator#reset9)接口的过程中可以使用这个接口更新动画参数，入参与[createAnimator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#createanimator)一致。

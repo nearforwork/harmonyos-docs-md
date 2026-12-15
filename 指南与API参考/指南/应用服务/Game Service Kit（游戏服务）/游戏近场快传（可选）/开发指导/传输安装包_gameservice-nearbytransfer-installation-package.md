@@ -16,10 +16,10 @@
 
 1. 发送端设备打开游戏后在任意游戏界面与接收端设备通过[碰一碰](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-between-phones-overview)触发安装包传输。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-oX0b_FUQtmbVLKy3RCevA/zh-cn_image_0000002801148142.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14EEB3CCD3EA283DCE4BD17D7A46B29D579A52C06A8BF7FA43B5ED1CBB2EF05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/z2bHU1dQQyyuE01sjmtspQ/zh-cn_image_0000002806146344.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFEF86E6DBD749FAF61298F6CFEC7F3C2F67C4BFB866E33317CE18F712BE29A)
 2. 若当前接收端已安装该游戏，则会打开该游戏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/twMUoHNaSM63XMd70dlO7g/zh-cn_image_0000002829707997.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E517749727854EEC9822C6A6DDA43A62F2D1F1C0FB33FBCEDC7D14C41859E01)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Z1JVWs1mS8iUnZWOZoZgOg/zh-cn_image_0000002834386103.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91C36AB91C2824382D735472DB2415390561BA32027F134B5AFCB20222E4C21)
 
 ## 集成Game Service Kit实现安装包传输
 
@@ -27,7 +27,7 @@
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FBRLfiOaT4-g7y0O8j1Xfg/zh-cn_image_0000002829747939.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44123125290478FFB8E2434F0B73EF3DA091C5DC94BB97E1B299726FE13E71B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/anqrL4l0QtWjlHkB-ZaNYQ/zh-cn_image_0000002805986416.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=535628B65060D119868C5D7D1F44A771E81B011E846A0F1396DD4151DF848432)
 
 1. 发送端设备打开游戏后与接收端设备通过[碰一碰](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-between-phones-overview)或[隔空传送](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-share-overview)触发安装包传输。
 

@@ -103,7 +103,7 @@ export struct OperationNodeTree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/q_N-C8BUS-KVLu8VHzDZkA/zh-cn_image_0000002829706869.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=094FA8718C4425795DE21833484547EF992A4A2DB1F59BB2366CDB0A955BEDFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/nJOZZerXRxe3m8NRE7W0Ng/zh-cn_image_0000002806145228.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C287E5FD69420E0EA5CE76F5A606AF9DBA0B0C21942A4728B3F8A50D654CC6D1)
 
 ## 设置和获取渲染相关属性
 
@@ -321,7 +321,7 @@ export struct RenderingProperties {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ABiNMdieQruHPLHpGiGmig/zh-cn_image_0000002829746813.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9286EBA55811CB01603E5985426572D239C0BD7DE7DE0AEF38427DB3FDC2C834)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/AAkNd83BQrWIMoKEDENR1A/zh-cn_image_0000002834384985.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E78F190BD5296328CF1C08ED84F8D5869374A1AA05994873BD0309243CA24F)
 
 ## 自定义绘制
 
@@ -424,7 +424,7 @@ export struct CustomDraw {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5oBeCnbrR4K7w8BSXl38LQ/zh-cn_image_0000002801306960.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=630D253B6D1F7E1437F000F5EAA997E5028B12C45F44BCBE35F79B2736CC152B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/d6JPXFWUQGybzbQeJJ4o4w/zh-cn_image_0000002805985292.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A318E58294E6E7B218660CA18D3625A17B5173555F3F291FA45BE03373EAD2CE)
 
 ## 调整自定义绘制Canvas的变换矩阵
 
@@ -579,7 +579,7 @@ export struct CustomDrawCanvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZrydpeJFSIOImGTtxFK0cA/zh-cn_image_0000002801147016.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDF750C0B1751396BEA8F9C8DB68AC33880CD48DC2E138BF79C92474DB67D45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/asjEKJjOR7Ci-5qQEkBP4g/zh-cn_image_0000002834464979.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0987B24DD0E528A4AD676F547EDBB55A7D4784FE34A1B776009D3DFD7AFDEE79)
 
 **Node-API调用示例：**
 
@@ -751,7 +751,7 @@ export struct CustomDrawCanvasNative {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/JCi4vhj7QXKvDPy0zCZ10g/zh-cn_image_0000002829706871.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A487887A0EE2C0CC63978CBB2D577035C7771E1F55DC9E87170827D767702A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/J1_ryUeJRMiV7OUOqyrZNw/zh-cn_image_0000002806145230.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9496E5861B4FA868C3E78B455BF6D8345EB84212E9A80C06C7AF604EB1B2796E)
 
 ## 设置标签
 
@@ -806,7 +806,7 @@ export struct SetLabel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uSL_wmPtSnemzh0j0uoKJQ/zh-cn_image_0000002829746815.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EA30A89F4C772E70D6BF99944A680B429B1905B1F2FDDCB16630ECED7EC273)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/GMiDXOZfS26Gm30QmGGRdw/zh-cn_image_0000002834384987.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3006B2848167FE7AD7EB61F319349792452F825DA1A1B0BDA0D0FD37E60A2D3)
 
 ## 查询当前RenderNode是否解除引用
 
@@ -884,5 +884,5 @@ export struct CheckRenderNodeDisposed {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/drekFH7EQmG8iqioswsdBQ/zh-cn_image_0000002801306962.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4C9AD45260F3DF29BC9A97D3A97A56EEC6321971EBDDAE46CCCB66C1D7AEE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/NCF9syRCTkOYRx2BcuiYkA/zh-cn_image_0000002805985294.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0CFC7398737E405DA363B992AAED65723CDE4437561BD0F3FCFF37D463459B)
 

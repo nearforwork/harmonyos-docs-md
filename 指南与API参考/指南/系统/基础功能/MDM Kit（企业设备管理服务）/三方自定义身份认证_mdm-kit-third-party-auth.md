@@ -11,13 +11,13 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 三方自定义身份认证涉及以下接口：
 
 |接口名称|所属模块|功能描述|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:----------------------------------------------------|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:---------------------------------------|
 |[openSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanageropensession)|@kit.MDMKit|打开用户身份认证凭据变更会话，获取挑战值（challenge），用于防重放攻击。|
 |[closeSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagerclosesession)|@kit.MDMKit|关闭用户身份认证凭据变更会话。|
 |[addUserExtendCredential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanageradduserextendcredential)|@kit.MDMKit|添加三方自定义身份认证凭据。|
 |[removeUserExtendCredential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagerremoveuserextendcredential)|@kit.MDMKit|删除三方自定义身份认证凭据。|
 |[getUserExtendCredential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagergetuserextendcredential)|@kit.MDMKit|查询已添加的三方自定义身份认证凭据列表。|
-|[setUnlockPolicy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagersetunlockpolicy)|@kit.MDMKit|配置设备解锁策略：系统内置认证方式单独解锁、三方自定义认证单独解锁、三方自定义认证与系统内置认证融合解锁。|
+|[setUnlockPolicy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagersetunlockpolicy)|@kit.MDMKit|配置设备解锁策略。|
 |[getUnlockPolicy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-enterprise-securitymanager#securitymanagergetunlockpolicy)|@kit.MDMKit|查询当前设备解锁策略。|
 |[getUserAuthInstance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#userauthgetuserauthinstance10)|@kit.UserAuthenticationKit|发起用户身份认证，获取认证通过凭证authToken。|
 
@@ -87,7 +87,7 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 4. MDM应用调用closeSession关闭会话，凭据添加完成。
 5. （可选）调用setUnlockPolicy配置设备解锁策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/OG0Xm7X5T3GBCvv3Q_8RkQ/zh-cn_image_0000002801307534.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8219D89AB4908B8D39429842C75F6AA6618F35DEDB26582967A2E61176A7072)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0xY0HQbKTnyKJZaE1ueeZw/zh-cn_image_0000002834465547.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B90084A1802A549EF26AAFBF181C1EB1DEB5DB527FEB31B60C63994FE0C691)
 > 说明
 >
 > * authType仅支持PIN，authTrustLevel仅支持ATL4。
@@ -189,7 +189,7 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 5. MDM应用调用closeSession关闭会话，凭据删除完成。
 6. （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/o0sTL4qzR9qZBeFgWP1eZg/zh-cn_image_0000002801147586.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=763386AD9666E838B8D9E966F6E71B8AF19F49C41E911A6FE2B42B8EBF07E4FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gz8D476zT_e-94nvaM41-A/zh-cn_image_0000002806145798.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5397E6DF51A64CEBD9A5F6BA09932278DF0EB4E1786020A7FD6C3B8B8B64B46)
 > 说明
 >
 > * authType仅支持PIN，authTrustLevel仅支持ATL4。

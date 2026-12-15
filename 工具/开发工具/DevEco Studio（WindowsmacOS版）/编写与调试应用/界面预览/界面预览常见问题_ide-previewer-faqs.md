@@ -6,11 +6,11 @@
 
 启动预览后，预览窗口出现如下白屏，并在上方出现"Preview failed. View details in the PreviewerLog window."的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/v2Frok07QHi5mi2HGqB4lA/zh-cn_image_0000002792863762.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=4293615A2B1573B2FAC49EC6514173B746AFC4BB1DF5FED4F120518EE3A7E587 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/a6PTGkVVSwS_NBusyLxoEQ/zh-cn_image_0000002792863762.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED9ECC2FC5284E136994F2FF8C443FDF5BA8CACD9C4E476D4EC077EF8E99A7B5 "单击放大")
 
 此时下方PreviewerLog窗口出现如下告警信息"@Consume/@Link decorated property *<propertyName>* not initialized."
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/MDvdFYVaSgCZOqENZAMJ_A/zh-cn_image_0000002793023722.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=453CAD12CA2ED17D1464388CE9D95208F858E67185426701658CA3C53479A44E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_bp5t1PLQSiEsmIGIqYVCg/zh-cn_image_0000002793023722.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D49E848F86053817C5387381AB7AEA4C0D446EFFD1FA04C95B8D9C57DE5B4D4)
 
 **可能原因**
 
@@ -61,11 +61,11 @@ struct ChildComp {
 
 启动预览后，预览窗口出现如下白屏，并在上方出现"Preview failed. View details in the PreviewerLog window."的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bEKfA4VuSsWkgX9TbchFkg/zh-cn_image_0000002821823671.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DBB8A5A607805D5EA76C7607EA86ECD59D075B7974031D2B3AF50606FDB351 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7n36DMyuTuezklRHIpiwXA/zh-cn_image_0000002821823671.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8D14D1A17787D6624E0C8E24ADEB446D293E4D779C625BD32321FAEF22DB33 "单击放大")
 
 此时下方PreviewerLog窗口出现如下告警信息"There are properties not initialized."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OaKzfvZ3QamNT5UhiOYd1A/zh-cn_image_0000002821743665.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D7DEAC66B6A764F5D30951BC895334D84B23830050705D600CA789DC3495BE3)**可能原因**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/dMM8r1KlSFymVMlrrPB-Ig/zh-cn_image_0000002821743665.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D582D37D44724F67509D655EE728F23A1AF0A95B913BF79F2B802B7B529F7A)**可能原因**
 
 预览页面/组件含有未初始化成功的成员变量，调用这些成员变量的属性/方法时会报错，预览白屏。可能导致该问题的典型原因有：
 

@@ -21,21 +21,21 @@
 
 在调测手机上进入开发者模式，开启方法请参考 **[开启开发者选项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-developer-mode#section530763213432)**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Hu1Ha7YcT9Kl74EPUHbPYw/zh-cn_image_0000002829707379.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8451B325BC19E77CA93BF2BF768FCB029F9EA39C7DA95F0D7E77EE5A681B3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/z7LFSt1KSyi7ylajyxUBMg/zh-cn_image_0000002834385491.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=940F2C5412172263CE8A38153439E5FD3CD56BF7101BF84A10D25CB41B84E86A)
 
 ### 步骤二：连接蓝牙设备进行调试
 
 开启手机蓝牙，连接需要调试的蓝牙外设，进行设备连接调试或问题复现操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ReXqJ_9rQD6NwVTK5CpR-w/zh-cn_image_0000002829747319.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D1AEF7CBB466B8CF8E4DB1B23A65B36758A5B0264FB626B543622E97CC59CF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wBOrV-GHQRKDcQ5lOtItuw/zh-cn_image_0000002805985802.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=167E716481973BCE91EAC63A59053060F15797ED62847ED89A445F98B9ABDD37)
 
 ### 步骤三：一键采集HCI日志
 
 连接调试操作完毕后，下拉通知栏，点击**开发者模式** 卡片，卡片下方会显示**收集**按钮，点击即可一键采集HCI日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/NNOwtDllRd2hAz1A2osZPw/zh-cn_image_0000002801307470.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46F4F91440A8F3BD2D048093560A3172FD67FC265A4562DE482FBFD89075CB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/-4MkgQ8JSEG1I7cXQjZ9xA/zh-cn_image_0000002834465485.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B1E5561A1DD088F69AC8A4311F85E28891BAD623723CA0763CD7BF79684853)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/VQ6hXDrcTz6pgx0AXdc32w/zh-cn_image_0000002801147522.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=25DDB924B05DAECF7F07A900636E8FE396B78AE40BB51601CB97912186FF6E4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zN8LQa42Q8e9SOORLw_glw/zh-cn_image_0000002806145736.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=575F0BFDB1EC73ADE4FCF12D865CD26B48F079237496F06D0C1068F0FF1EB626)
 > 说明
 >
 > 点击"收集"后，系统开始采集HCI日志，采集过程约30秒，请耐心等待。
@@ -46,13 +46,13 @@
 
 采集完成后，进入手机文件管理，选择**我的手机** ，点击**Documents**目录，即可找到日志压缩包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/y3cOm_FMQQmIkbtQRvCKdA/zh-cn_image_0000002829707381.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F004DA314588EA36054C11FCED38B4F46646622F9C718F554A2A357188D84A2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RnNNU_0ERair5UrtxSpqwA/zh-cn_image_0000002834385493.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2820D8AFEF66BD874ABC9D8D0426F89A808560E11747C3D7D268374FF939EAE3)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/mAyXybvwT-u9H-xFRiYdLQ/zh-cn_image_0000002829747321.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F904D33B7B56CE87A70E4333D8A326CDBF2AE0DB92E4A1D8563BAC6DBFACDF41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/GJ393ptMT1qO2OZIx5el-g/zh-cn_image_0000002805985804.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=7046C823E107ACD20FE1785AACF724E3E0102C189BEFE11F3ED507CF12E6ABC1)
 
 通过**华为分享** 、**三方应用**等方式，将日志压缩包分享到PC侧。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/MXvBCVuiT-auoSO_vfIUEQ/zh-cn_image_0000002801307472.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBBF7838CE64E5A99D5676E71D1D77D6510D38D429474CAF36A4F90EE7FBF3B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/gVxxECzESX-n_SIXM1Zy-w/zh-cn_image_0000002834465487.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0260C11366A5CDD20F079DC0C4F253F51179C05FF08E45005224342AF786E906)
 > 说明
 >
 > 抓取的HCI日志仅保存在手机本地，不自动上传，日志文件完全由手机用户管理。

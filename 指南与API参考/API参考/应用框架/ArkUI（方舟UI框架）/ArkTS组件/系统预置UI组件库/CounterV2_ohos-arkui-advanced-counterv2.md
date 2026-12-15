@@ -171,10 +171,10 @@ CounterV2InlineStyleOptions定义了数值内联型CounterV2的属性和事件�
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:--------|:--------------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------|
-|value|number|否|是|设置CounterV2的初始值。 默认值：0 有效值范围：[min, max]，其中min和max分别对应CounterV2的最小值和最大值。 值为undefined时，按默认值处理。 边界处理：若value小于min则按min处理，若value大于max则按max处理。|
+|:--------|:--------------------------------------------------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------|
+|value|number|否|是|设置CounterV2的初始值。 默认值：0 取值范围：[min, max]，其中min和max分别对应CounterV2的最小值和最大值。 值为undefined时，按默认值处理。 边界处理：若value小于min则按min处理，若value大于max则按max处理。|
 |min|number|否|是|设置CounterV2的最小值。 默认值：0 取值范围：(-∞, max] 超出取值范围时（即设置值大于max），按max处理。 值为undefined时，按默认值处理。|
-|max|number|否|是|设置CounterV2的最大值。 默认值：999 取值范围：[min, +∞) 超出取值范围时（即设置值小于min），按min处理。 值为undefined时，按默认值处理。|
+|max|number|否|是|设置CounterV2的最大值。 默认值：999 取值范围：[min, +∞) 超出取值范围时（即设置值小于min），min按max处理。 值为undefined时，按默认值处理。|
 |textWidth|number|否|是|设置数值文本的宽度。 默认值：自适应文本宽度。 取值范围：[0, +∞) 单位：vp 超出取值范围时（即设置值小于0），按0处理。 值为undefined时，按默认值处理。|
 |onChange|[OnInlineCounterV2Change](#oninlinecounterv2change)|否|是|数值改变时，触发该回调。回调参数value表示当前显示的数值。 使用场景：当需要在数值变化时执行自定义操作（如更新关联数据、触发业务逻辑、记录日志等）时传入此回调。 默认值：undefined，表示数值改变时不触发该回调。 值为undefined时，按默认值处理。|
 
@@ -243,10 +243,10 @@ CounterV2DateData的构造函数用于初始化日期对象。
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-----|:-|:-------------------------------------------------------------------------|
-|year|number|是|日期内联型的年份。取值范围：[1, 5000]。超出取值范围按默认值处理。|
-|month|number|是|日期内联型的月份。取值范围：[1, 12]。超出取值范围按默认值处理。|
-|day|number|是|日期内联型的日。取值范围：[1, 31]。必须为合法日期，如month为2月时，day传入30将视为异常值，按默认值处理。超出取值范围按默认值处理。|
+|:----|:-----|:-|:-------------------------------------------------------------------------------|
+|year|number|是|日期内联型的年份。取值范围：[1, 5000]。默认值：1。超出取值范围按默认值处理。|
+|month|number|是|日期内联型的月份。取值范围：[1, 12]。默认值：1。超出取值范围按默认值处理。|
+|day|number|是|日期内联型的日。取值范围：[1, 31]。默认值：1。必须为合法日期，如month为2月时，day传入30将视为异常值，按默认值处理。超出取值范围按默认值处理。|
 
 ### toString
 
@@ -346,7 +346,7 @@ struct ListCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vXyx-3T3TS-9jONVwxC0CQ/zh-cn_image_0000002829709397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4600B5EA80CA1E7F0E41BF8233EEC85119C0D39C0DA8A81B1D6D5D69F220C2CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/0OHzWv3nRRSUXIZrbpLEsw/zh-cn_image_0000002834387507.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061812Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FBCAD6D838623FC01B01A4079A8D92D27EB1E7693092B2FAC5760A98208A277)
 
 ### 示例2（紧凑型CounterV2）
 
@@ -382,7 +382,7 @@ struct CompactCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Cq447JIaTFqoaBAX88XFsA/zh-cn_image_0000002829749341.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B854C321BA9317883CFFA1ACD5FE4C2FEB03D43294AFFAAB97940669C9BCAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/SBNCy7u5TEGtM4r12HSjzw/zh-cn_image_0000002805987818.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6F25F0BE5C40BF3A92D6FD319C958DA3AA7AAED8288F2C60FBE3220E27EA70)
 
 ### 示例3（数值内联型CounterV2）
 
@@ -421,7 +421,7 @@ struct NumberStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/x5V93ZdNSWKqsRCIC8kj2A/zh-cn_image_0000002801309490.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3A4BF2A0C51BEC3E3459DD1D86C2333044AD6651A903705FCB13FF243CAB10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fLdmL36GQVSmP-gDAf3ZzQ/zh-cn_image_0000002834467507.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061812Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADAB646C234F851B320BA86AC9301DF88FB1B8D89E7803AC8B3DC8BDC8C095C)
 
 ### 示例4（日期内联型CounterV2）
 
@@ -456,7 +456,7 @@ struct DateStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/DWeR7yCLRFm1qebaMoTceQ/zh-cn_image_0000002801149544.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=080CDD886982B90196DAEC72D568C0E6A300A934E91F8933AB4A1558858A9B59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2zQpylYQREaX1cdeojs-Tg/zh-cn_image_0000002806147754.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B424ADD635B30C16A1AF55CE40AA41AAD5048E0D8AC37FD223A379F78D1F99B1)
 
 ### 示例5（镜像布局展示）
 
@@ -546,5 +546,5 @@ struct CounterPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/AYWiEiC_TuCFbU6ctdbUwg/zh-cn_image_0000002829709399.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=478B9E191CF39F6722580D622F85273AEA696CEDC417C5D256807C264DB907B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/a4miAXtMSjqq85Wbjzx0Yg/zh-cn_image_0000002834387509.png?HW-CC-KV=V1&HW-CC-Date=20261215T061812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0538B8DF888B37F5073F8C03AE44C140164B04513C7F194F27BEFDA2785CFA2A)
 

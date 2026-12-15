@@ -6,7 +6,7 @@ abilityConnectionManager模块提供了应用协同接口管理能力。设备�
 
 多端协同的逻辑分层架构视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xlShkZRsSPun86NutFf9qg/zh-cn_image_0000002829749745.png?HW-CC-KV=V1&HW-CC-Date=20261208T060850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C2D963C38FAEB98063A023768ECD1C95870252E9F9A7494434D900AF400DF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9WGQx-tgRuKEmzU3VRmEYA/zh-cn_image_0000002805988218.png?HW-CC-KV=V1&HW-CC-Date=20261215T061814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCF2949C1E57A2DE521BDCEFDB093F36259773F16D42910F5CABFAE83C34A48)
 
 逻辑分层架构视图的关键原理说明如下：
 

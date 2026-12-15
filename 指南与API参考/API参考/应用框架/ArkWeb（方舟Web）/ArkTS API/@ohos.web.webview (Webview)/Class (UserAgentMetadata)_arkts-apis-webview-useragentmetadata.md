@@ -287,7 +287,7 @@ getMobile(): boolean
 获取是否为移动设备。
 > 说明
 >
-> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏: false。
+> * 开发者未针对当前User-Agent调用[setUserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setuseragentmetadata24)设置自定义元数据时，ArkWeb默认值为：手机: true，手表、车机、平板、大屏、PC: false。
 >
 > * 若为开发者主动构造的UserAgentMetadata实例且未显式设置属性，各字段按类型默认值初始化（如string类型为空字符串等）。
 

@@ -62,7 +62,7 @@ struct IfExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MOywCIO1SpeSmxIDkgR1Jw/zh-cn_image_0000002829706375.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6430BEB5530A9316B43EBFB49457EB11FB2FC4DDA0C6CFF36A8C6343E2B1B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/LXyy1KwEQ7S1_mGaee0GQA/zh-cn_image_0000002806144732.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3AC3F093926AD9D1DF955CB7A6B24860EFA5461739B644CE5EDD462ACD57AAD)
 
 if语句的每个分支都包含一个构建函数。此类构建函数必须创建一个或多个子组件。在初始渲染时，if语句会执行构建函数，并将生成的子组件添加到其父组件中。
 
@@ -121,7 +121,7 @@ struct MainView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/3PN8KPFnQnmzgG3psNXvWA/zh-cn_image_0000002829746319.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CB86E61557F0AF6404C00AE6ADD262CF7386D29CDA2ED9BD74715EDF294CD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/YnTQHJsiTeWLMXC8F-Q7lw/zh-cn_image_0000002834384491.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23BE5CCE82F26F8F5CF0B3204AD79437B29B3919E4966A661619E74AE5D8C20)
 
 **初次渲染**：创建CounterView子组件（label为 'CounterView #positive'），其状态变量counter初始值为0。
 
@@ -183,7 +183,7 @@ struct KeepMainView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/0r5hkavdTvS6SrDz0-wDvw/zh-cn_image_0000002801306462.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8D0FE49FB63D1A99207B69A5C451243EE07B76547FEFCD2CF9A2CC2AE5332D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/UCCX7pCqRW2Jwuoiv2oYMg/zh-cn_image_0000002805984798.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8F389A57CE3745DE22E6F92480B75E77894450EF10C65505712F8265B5D5284)
 
 此处，@State counter变量归父组件所有。因此，当KeepCounterView组件实例被删除时，该变量不会被销毁。KeepCounterView组件通过[@Link](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-link)装饰器引用状态。状态必须从子级移动到其父级（或父级的父级），以避免在条件内容或重复内容被销毁时丢失状态。
 
@@ -241,5 +241,5 @@ struct NestedIf {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VQ2uL8M5TmW7ZyHwc4LlEg/zh-cn_image_0000002801146520.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=98CAF8E79C025F511CB52751ED7B3A0DE691730A22BECE5D40C9DE628F011F2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/KoHBBT_OQR6UXGugyPJj2w/zh-cn_image_0000002834464485.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009DDE252B835BF9F8237444AA7D623F191B849A7C729E6F0230AD9D133F69E)
 

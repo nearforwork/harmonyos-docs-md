@@ -8,7 +8,7 @@
 
 示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/vyc9eK2xRduqWplGroPrKA/zh-cn_image_0000002829747315.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=2961C831604913C26A980194C6D45852DBFF9351D8F052C93B7044034656C23F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/v6nqX_mRSsCelunOYObUqg/zh-cn_image_0000002805985798.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5105FD9AC42E8E319193497A4C8DFE49B0310B13ACB2976E85A0CAE2DDC34B)
 
 ## S
 
@@ -18,5 +18,5 @@
 
 示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/y3NN_6KGQ72a5SCQvtX18w/zh-cn_image_0000002801307466.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C48A0B6E693A0200A5E86C5401F56856C8A7C00EBB3F948D16D7E89172144E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/wOzvD58WSiKX3Wxl-5dKqQ/zh-cn_image_0000002834465481.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF73E4B83CB4FCC54D6F10920FB3009B3A206343FE6EC78CFD05340CA20CE21)
 

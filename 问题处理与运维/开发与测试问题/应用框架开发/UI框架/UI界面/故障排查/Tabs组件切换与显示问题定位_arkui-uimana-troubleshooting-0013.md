@@ -82,7 +82,7 @@ struct onChangePause {
       }
       .barPosition(BarPosition.End)
       .onChange((index: number) => {
-       // currentIndex控制TabContent显示页签
+        // currentIndex控制TabContent显示页签
         if (this.currentIndex != index) {
           this.vController.pause();
         }
@@ -100,9 +100,7 @@ struct onChangePause {
 
 ### 问题现象
 
-Tabs页面切换时，tabBar切换动画发生的比较慢，需要等到Tabs页面完成切换时，tabBar才发生切换。效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/zeIGxmBuToyjNoTguD4vWA/zh-cn_image_0000002804456473.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F2142DD49BA944155A86128ABF070DE66B21ACB3ED5C78189D40FBF2F9A740 "点击放大")
+Tabs页面切换时，tabBar切换动画发生的比较慢，需要等到Tabs页面完成切换时，tabBar才发生切换。
 
 ### 定位过程
 
@@ -110,13 +108,13 @@ Tabs页面切换时，tabBar切换动画发生的比较慢，需要等到Tabs页
 
 ```ts
 Tabs({ barPosition: BarPosition.Start, index: this.currentIndex, controller: this.controller }) {
-  // ...
+ // ...
 }
 .vertical(false)
 .barMode(BarMode.Fixed)
 .animationDuration(400)
 .onChange((index: number) => {
- // currentIndex控制TabContent显示页签
+  // currentIndex控制TabContent显示页签
   this.currentIndex = index
 })
 ```
@@ -238,7 +236,7 @@ struct TabsExample {
       .barHeight(56)
       .animationDuration(400)
       .onChange((index: number) => {
-      // currentIndex控制TabContent显示页签
+     // currentIndex控制TabContent显示页签
         this.currentIndex = index;
         this.selectedIndex = index;
       })
@@ -247,7 +245,7 @@ struct TabsExample {
           return;
         }
         console.info(`event currentOffset ${event.currentOffset}`);
-      // selectedIndex控制自定义TabBar内Image和Text颜色切换
+       // selectedIndex控制自定义TabBar内Image和Text颜色切换
         this.selectedIndex = targetIndex;
       });
     }
@@ -265,21 +263,18 @@ struct TabsExample {
 
 返回主页面时标签栏跳转到第一个标签的位置，而非当前页面所在标签的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Dh_967lZTRuVY6YrjrrZAQ/zh-cn_image_0000002804458285.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D632B61CE5B914EC9D2C8984BA7F7E72C65B93C172F63BEAF498C0A3B37C15 "点击放大")
-
 ### 定位过程
 
-1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/a9E_3uZATNe6dKykEKbd2g/zh-cn_image_0000002804299223.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CB0F66471BA977AC7882B7E9C163C2E08BB98E2CC88EFACE359000A919A5EA "点击放大")
-
+1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。
 2. 继续排查，是否将Tabs的index值设置为0。 第二个页面点击返回时将Tabs的index值设置为0：
 
    ```ts
-   Button('点击返回')
-     .onClick(() => {
-      // 在点击返回时将当前的tab页签设置为0
-       this.currentTabIndex = 0;
-       this.getUIContext().getRouter().back();
-     })
+         Button('点击返回')
+           .onClick(() => {
+           // 在点击返回时将当前的tab页签设置为0
+             this.currentTabIndex = 0;
+             this.getUIContext().getRouter().back();
+           })
    ```
 
 ### 分析结论
@@ -325,7 +320,7 @@ struct TabsChange {
       }
       .animationDuration(400)
       .onChange((index: number) => {
-       // 监听页签切换事件
+     // 监听页签切换事件
         this.currentIndex = index;
         console.info(`当前切换到第${index}个页签`);
       })
@@ -345,44 +340,41 @@ struct TabsChange {
 
 点击页面上的Tab标题，当前页签未停留在点击的Tab标题上，而是返回至第一个Tab标题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/2Xz5LQOLSFuEj7QTrbp0KA/zh-cn_image_0000002775300968.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2727280EDA436529922ED8DB883860CE8CE2DE9C21A6EBA2CEE1E9C51B190A "点击放大")
-
 ### 定位过程
 
-1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/OO1z4DPNTTu7DPtcloGUjA/zh-cn_image_0000002804460687.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD2D77DB0207E060C2FC43EF7DBD965B48B43B0E0670C57F131487A91D36615 "点击放大")
-
+1. 使用DevEco Testing查看页面布局，确认页签实现基于Tabs组件。
 2. 排查Tabs组件中在改变页签时，是否在动画结束后，重置了Tabs的索引值为0。
 
    ```ts
-   @Entry
-   @Component
-   struct TabsDemo {
-   // 当前选中的页签索引
-     @State currentIndex: number = 0;
-   // Tabs控制器，用于控制页签切换
-     private tabsController: TabsController = new TabsController();
+       @Entry
+       @Component
+       struct TabsDemo {
+        // 当前选中的页签索引
+         @State currentIndex: number = 0;
+       // Tabs控制器，用于控制页签切换
+         private tabsController: TabsController = new TabsController();
 
-     build() {
-       Column() {
-         Tabs({ barPosition: BarPosition.Start, controller: this.tabsController }) {
-         // todo
+         build() {
+           Column() {
+             Tabs({ barPosition: BarPosition.Start, controller: this.tabsController }) {
+               // todo
+             }
+             .animationDuration(400)
+             .onChange((index: number) => {
+            // 监听页签切换事件
+               this.currentIndex = index;
+               console.info(`当前切换到第${index}个页签`);
+
+             // 在切换动画结束后返回第一个页签
+               setTimeout(() => {
+                 this.tabsController.changeIndex(0);
+                 this.currentIndex = 0;
+                 console.info('已返回第一个页签');
+               }, 400) // 延迟时间略大于切换动画时长
+             })
+           }
          }
-         .animationDuration(400)
-         .onChange((index: number) => {
-         // 监听页签切换事件
-           this.currentIndex = index;
-           console.info(`当前切换到第${index}个页签`);
-
-          // 在切换动画结束后返回第一个页签
-           setTimeout(() => {
-             this.tabsController.changeIndex(0);
-             this.currentIndex = 0;
-             console.info('已返回第一个页签');
-           }, 400) // 延迟时间略大于切换动画时长
-         })
        }
-     }
-   }
    ```
 
 ### 分析结论

@@ -5,7 +5,7 @@
 1. DevEco Studio版本要求：DevEco Studio 6.0.0、DevEco Studio 6.0.1、DevEco Studio 6.0.2、DevEco Studio 6.1.0、DevEco Studio 6.1.1、DevEco Studio 26.0.0 Beta2及以上版本。
 2. DevEco Code插件依赖CodeGenie，需要在DevEco Studio菜单栏点击**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> Plugins** ，搜索和启用CodeGenie插件。CodeGenie插件默认已启用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/QofxektISZO3I33CW-c4IQ/zh-cn_image_0000002821743175.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89D17B6B16345B66C19FA7BA9D8556F1B9F5BA975354168B1A7F1BB5A3409C6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/v2OQmtKkTX2kw8Wc2vhAgQ/zh-cn_image_0000002821743175.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6EF2E8EF0E4165BCA1DC505DCC9660767306ECCEA6A24A263AA70CCD6AE4D43)
 
 ## 环境准备（鸿蒙电脑）
 
@@ -13,21 +13,21 @@
 
 若未开启**允许来自非应用市场的应用**开关，会导致DevEco Code新建会话失败，需要重启DevEco Studio。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MgGSNtM2QKGmrHtnwfj1sg/zh-cn_image_0000002795880980.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE200CA37D171D4EB9392275DA864D033871F8CB7A2266A5FFEDC1E3546BF37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/a012hdE6RvG56SpLCgnCNQ/zh-cn_image_0000002795880980.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44125A1F58BDFC94CA2CA42E44DC3E18140851BA8A024696628F02E05D717C0)
 
 ## 安装和更新
 
 ### 一键安装
 
-1. 在DevEco Studio左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ULp6tiPnQ0S5A36IM2gk_A/zh-cn_image_0000002792863252.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA320028E53F37780242797436591AC7C67D02E8C8856F1F42D95376BDB95DC0)图标，打开DevEco Code**。**
+1. 在DevEco Studio左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4edTE-Z0Qa-yYqAh38oiJQ/zh-cn_image_0000002792863252.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE1A88298070B65B99B6AB409E7AD83E5CCFD4F588F537DD5D3864949A593DC8)图标，打开DevEco Code**。**
 2. 点击**Install Now** 安装DevEco Code插件。若未登录请先点击**Sign in** ，在华为账号登录页面完成登录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/cqkUt0rgSbifftsMoRz8rg/zh-cn_image_0000002821823167.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=601BA2E40BCED0459828224CC9E9D00D1DD14F3FE377BB8345F5512AC576965C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZMPrbP9eSxagZZQwp6mw8g/zh-cn_image_0000002821823167.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAFB6878A4DD89512D9C21357EA36EA9DD3C86A115750D7BF3D5CBF5E1C8061)
 3. 点击**Installation complete.Restart IDE.**，重启DevEco Studio后开始使用。
 
 > 说明
 >
-> * 若Windows/macOS版DevEco Studio的左侧边栏未出现![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/GBnag_dgTkuqCmowX2r3aw/zh-cn_image_0000002793023236.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A18BA9F3B6D01B0F14ED1F8A460F18CECE3383863C793BEB65EFC4CEC55EF0)图标，需先点击弹窗中的**立即更新**，升级CodeGenie版本后，再安装DevEco Code插件。
+> * 若Windows/macOS版DevEco Studio的左侧边栏未出现![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rbQFt-VLSfS37eyYCwFdiQ/zh-cn_image_0000002793023236.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=49137297A9D9537E4E86A835A766B63D1071A8DD0FBD653C9073A81340609DCD)图标，需先点击弹窗中的**立即更新**，升级CodeGenie版本后，再安装DevEco Code插件。
 > * 鸿蒙电脑版DevEco Code插件安装后，无需重启DevEco Studio，即可开始使用。
 
 ### 本地安装
@@ -43,13 +43,13 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 
 下载完成后，插件安装包无需解压，依照下方步骤进行安装：
 
-1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/hQBjJKVVTtSqd9evXMQcIw/zh-cn_image_0000002821823169.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CEBD334AB50368A2854C844F6C1A5D3AE57AD60BFE141697155A2B42354B4A9) **> Install Plugin from Disk...** 安装本地插件。
+1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/6FZ2XGeeRF6rJM5N9zgJHA/zh-cn_image_0000002821823169.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC7C5A0D1776D1A5DCB18ACD829DEF6D931344777FEEEBB04E81C1740F2A3CA3) **> Install Plugin from Disk...** 安装本地插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/X0zEb8UfQ1G65UHHLcICMA/zh-cn_image_0000002821823183.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=47205C4B3BD0F69805229C27241AEC04DCA0B456336A94F683C770A57C70A496)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/SbiU504qTKmOTzcWBFQg2A/zh-cn_image_0000002821823183.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=785295C2CA005576608BF45C162FD5D12013111830C48660E65D96E4449D9E70)
 2. 在弹出的文件选择窗口中，选择**未解压的插件** **包** 的存放位置，点击**OK** 确认安装插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ntqnwVuQQye3Y0KwCdzE3Q/zh-cn_image_0000002821743167.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FA61F121976EEF7CD54D80A1698979B3104B4E5934B60C67BF66490B625CC1)
-3. 在DevEco Studio左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CMjGTcD3R7emH6xB7fsnqQ/zh-cn_image_0000002793023232.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CCB86482958065314F3A7310407E5BA4F63E41365DD443F57A8527747E177B1)图标，登录后开始体验DevEco Code。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/bhfFuVxdTd63aXeB1KaggQ/zh-cn_image_0000002821743167.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7C28592D1F6FC6C3A82E6A82D556F60CC4F5421571F391F4DB4806B3550738)
+3. 在DevEco Studio左侧边栏点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ykPmmSzwToWl9PGcAWkNDA/zh-cn_image_0000002793023232.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E3D89640A6B31D783F220B9C714155312ED4A922B944273CFC32C56721030E)图标，登录后开始体验DevEco Code。
 
 ### 更新
 
@@ -57,7 +57,7 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 
 进入**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> CodeGenie** **> General** 页面，勾选**Auto Update**，可以自动升级插件配置。开启自动升级后，若管理台配置的插件可以静默升级，且系统检测到插件需要更新时，插件会自动升级；若管理台配置的插件不支持静默升级，会有弹框提示用户手动升级。未开启自动升级，也会有弹框提示用户手动升级。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rzGc3696SxKtLzDWNzHRzA/zh-cn_image_0000002825297763.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=3506BB96A9941F5B0CAC43BCE82D27DDD6768CAAC75BFA3EC7DEABE4254B7E67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ae_L3L9lSZ-xmIGD9HWoAQ/zh-cn_image_0000002825297763.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D6672E0868702752559CE3ABFF5808EEEDE79EA1C70230F96C51E87EC6CE65)
 
 ## 会话管理
 
@@ -67,32 +67,32 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 * **归档** **会话** ：在会话标题上右键 ，点击**Archive** ，即可归档。鸿蒙电脑版DevEco Code不支持该功能。
 * **删除** **会话** ：在会话标题上点删除图标（鸿蒙电脑版DevEco Code为在会话标题上右键点击**Delete**），即可以删除会话。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/NIy5wZfzSb-vjDPAXGVVoQ/zh-cn_image_0000002792863254.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A9EF43BF84C7F52AA50268608953790A8ECACCC8CFA864FE92AF24CEA35488 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HtPrAT-gQ1ecS9U_gD1gug/zh-cn_image_0000002792863254.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=316353FF204A7E3FB31445277E681E0438D6300DE8BE7D064F8CBB3A17BFF40B "单击放大")
 
 ## 会话交互
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BoMcQohjRaG7zmfAVqIVnQ/zh-cn_image_0000002792863262.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=D29C509623E81F6EEBAC830016F66F50A9ABA290A4366DCDACEC405AA9A77613 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/64FzRoDvTXGc4t8Ekxuqkw/zh-cn_image_0000002792863262.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=442A1E74E2AD3996CC5125336FB9AC441D9B433399F716FB3C235294A51F2440 "单击放大")
 
-* **发送消息** ：在输入框需求描述，按**Enter** 或点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/wbGvKQALSTGDyaZmK7I44w/zh-cn_image_0000002821743165.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F3C4F4CA3BDB37801AC7F4C3F81FBF5C2B93320B76C8692ADA8393D40E759A)按钮发送后，等待回复。
-* **停止生成** ：内容生成过程中，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/5vmp_cvQTAG9mPGYiNJoNQ/zh-cn_image_0000002821823181.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E3660830F21FE67A103E6E8B32FDA1C113CA1C3B68C8325C0682FDADDFAABE)按钮，即可停止生成。
+* **发送消息** ：在输入框需求描述，按**Enter** 或点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jkKuLIRNRMKctcOnr1h6GA/zh-cn_image_0000002821743165.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAEE859BCD77D19529BA1E8339E466D7D2A03C573AFF5D32F234C7B4E9A078E)按钮发送后，等待回复。
+* **停止生成** ：内容生成过程中，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Y8U-rrofQ7upyuPy4atPgw/zh-cn_image_0000002821823181.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=F633BABFE9307B681170E14F77829BB44584C099A8C1476DF3FD82E274E24DDA)按钮，即可停止生成。
 * **查看历史输入对话**：输入框为空时，通过键盘上/下方向键可浏览已发送的会话，包括附件和文件引用。
 * **添加上下文：**为会话添加上下文帮助工具更准确地理解开发者需求，可通过如下方式添加：
 
   * 方式一：在输入框中输入**@** 符号，在弹出的项目文件搜索列表中选择所需文件，所选文件以标签形式显示在输入框上方（如@index.d.ts），问答时将自动读取所选文件内容。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ZfPa6KG0T-a-E6kRuYwrHg/zh-cn_image_0000002821823179.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA25AB09937A4D4D2CAA595D1B9BE9D1389B972651B456C3B922AA88BB839EBD)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/MSWhbnIzSQikVb0VRr-68w/zh-cn_image_0000002821823179.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4CEF4837583E54E43F5021C5B6A44E6F223053A92A3C67CAC045F568D5F204B)
   * 方式二：点击输入框中**＋** 按钮，可以添加文件或图片（格式包括PNG、JPG、GIF、WEBP），问答时将自动读取附件内容。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/MZQt-5JcTYeOs64ILIgLWw/zh-cn_image_0000002793023218.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=13097326E304A433848A5B294C3AE2550E96E1414CF5A4B90B5EA750C4D1932E)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/wz9AdtX-QRCfVZx2acXzbQ/zh-cn_image_0000002793023218.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31EDA4E0B7B6CF1E433BE6E2254723189074DF4EED16053CA0E311D147C3F7A)
   * 方式三：在编辑器选中代码后右键，选择**DevEco Code > Quick Chat** （鸿蒙电脑版DevEco Code为**Add to** **DevEco Code**），问答时将自动定位和读取所选代码行。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0oaWjR4YQluXHkiINN2yKA/zh-cn_image_0000002792863266.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=46807B4E271621CDFFF3B7D4E263CB3E2863C6EB46C905643C8DAC50E69D832D "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rP2vqp8iR2qVjVnhJRm8XQ/zh-cn_image_0000002792863266.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5A9605C6A33DA4660DA98BBB560E5EAA5BA8A498E256AF98B09E5273BF5BAC "单击放大")
 
 ## 模型切换
 
 点击底部输入框的模型名称下拉框，即可切换模型；在搜索框输入模型名称快速过滤模型；点击**Add model** 配置更多模型，配置模型具体请参考[配置Models](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-code-plugin-models)。鸿蒙电脑版DevEco Code不支持模型搜索功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gHpppIz5RY2l-V55ZBwbjQ/zh-cn_image_0000002821743173.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F08B2E8ACDF6E118EEC0F61B3A54358E47BDB17890EE538118E40BCC2C69A84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/fvxvQRGVQJCGxbE_O9SMVQ/zh-cn_image_0000002821743173.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=D603E14D504983A61C04C26D040C0D7146F5AEFF92BC69C0562AB4F29E2C48DC)
 
 ## Agent模式切换
 
@@ -100,11 +100,11 @@ DevEco Code插件版本需与DevEco Studio版本相匹配，具体对应关系�
 
 鸿蒙电脑版DevEco Code不支持Ask模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/vZYOjtGqTNK_97zjO6E_Jg/zh-cn_image_0000002825301801.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC39C52A9FACA5450FE7AB7BF519FF9BED05EA7455DC2C102286C25E45EEAEFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/MAys_bf5ROypyMg6xSTKmA/zh-cn_image_0000002825301801.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7958198CF2831261FDCF5BD14E49D49782EC3CE4D4D7FF5D233C6EBD9B2B97)
 
 ## 快捷命令
 
 在底部输入框输入"**/** "，即可调用斜杠命令，通过键盘**上/下键** 选择不同命令，点击**Enter** 确认和点击**Esc**退出命令。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/8PICnit2SjujjxkVh9lWTA/zh-cn_image_0000002793023230.png?HW-CC-KV=V1&HW-CC-Date=20261209T070906Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A67A446826DAC489ED8252001098B960660C72D8A118161F70F9492C60DC865)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/hqYLEpSyQKuYjGGt7VeCdg/zh-cn_image_0000002793023230.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F6D142C3808CB3DA9899024488924FCA62963654548457DBDF7D17CB1D1EB2F)
 

@@ -6,7 +6,7 @@
 
 **图1** 字体引擎能力结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/qM12fFRgQreOd_E6ExfwXQ/zh-cn_image_0000002801307824.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=61DBBAAC7CDCB4C21F70D18B1981EE2CB45E0CC4D655DFDBE2AD8231FA4AC390)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/d1shu6lvTcOcR9_MEjQU_w/zh-cn_image_0000002834465833.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3B6894F908960069F545BC87CF056612386DC11C1E35DA222820EA8ED0EADE)
 
 当前字体引擎开发框架支持在应用中对文字、emoji表情、placeholder等文本元素进行塑形、排版、测量和绘制显示。
 
@@ -30,5 +30,5 @@
 
 **图2** 文本测量与文本绘制显示的实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/eHM6mH3OQii0tKLyfCJhoA/zh-cn_image_0000002801147880.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCFD9718723C3C55EA3F94C0BB561FFD3934428F70BF26C2BBE8C0BE668A411)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/o6ru4SemQ4qXoqCywGGsng/zh-cn_image_0000002806146082.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F18A1679E7EC17DFAB4EF848ED7EEFA179E3C805E66D1CF36B495ED999F05A0)
 

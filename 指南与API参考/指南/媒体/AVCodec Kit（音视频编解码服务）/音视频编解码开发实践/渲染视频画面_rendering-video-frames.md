@@ -28,13 +28,13 @@
 
 3. 启动解码器、解码输入子线程、解码输出子线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/SNfe_y2cTKe9q4Pk_XsYRQ/zh-cn_image_0000002829707565.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=77EE69AC34CFBE9963CBDED1E53998F93999761FDF86460707D85B5E7A3E251E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/cmq_aVoqRLKUD3kQSqc2BA/zh-cn_image_0000002834385673.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B94D016DC6944C9877B1A6D8D63CEF6DFE9280261E9417163A9C91B8285F699)
 4. 通过OnNeedInputBuffer获取可用的AVBuffer（参考：[native_avbuffer.h](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-native-avbuffer-h)）后，在解码输入子线程中，将解封装器读取视频数据填充到AVBuffer中，并提交给解码器进行解码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/3jE-SSKEQr-QF6cRZ7txdg/zh-cn_image_0000002829747505.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB1E3E4631B4B33D5B2288EC67240EEAA3AAE427390FC320AB78D9530443AA33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/SovCPmKzRy-UHAKoMcevDw/zh-cn_image_0000002805985982.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB78E886323F4EE451238D2651D68AD9802EEF3353CFC8186358840212C3E519)
 5. 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（即XComponent的NativeWindow）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/pCcwA85qS_2ptF96-wymrw/zh-cn_image_0000002801307654.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FC842F875E34D00F4601B51957070479E44EA7685940EE385793E4E8E3D1B21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/keBzYPgiRlqcRAE993vWJQ/zh-cn_image_0000002834465665.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=01329AFA7E81864581DE8CF12013D99E4C1EFCC411FE87E759383F6E4D5CF142)
 
 ### 开发步骤
 
@@ -391,7 +391,7 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
 
 3. 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建EGLSurface。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/h0WtiwvdQO6Wqjvy0GibGw/zh-cn_image_0000002801147708.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4841106F92954905679DAB584CBBC7B21D71201BD4B5E5D6BB667B23DCDCFD3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/d8EfUBUkSAO1xZ175pJN0Q/zh-cn_image_0000002806145916.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A51584679DAB7CB0D6B713E7866F3D9F4E0B7D1EF09BAAA4D8F134360FCA4FD)
 4. 初始化视频解码的环境，包括初始化解封装器、初始化配置解码器。
 
    > 说明
@@ -399,17 +399,17 @@ OpenGL(Open Graphics Library)是一种跨语言、跨平台的应用程序编程
    > 在初始化配置解码器时，与直接使用XComponent渲染的方案不同，解码器设置Surface的入参是NativeImage的NativeWindow对象，而不是XComponent的NativeWindow对象。
 5. 启动解码器、解码输入子线程、解码输出子线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/xsET86yiTxKxSoJB3NSKzg/zh-cn_image_0000002829707567.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=8188F1F9F27FE72C8F4B017475FBF27CC81A950783A83313858CD1297F32C4D9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/q5QZV_5hS7iiIBSwd4mMeQ/zh-cn_image_0000002834385675.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC57009F2CA3F96A3F4FF272585C4F4F11AF96B9DEF732419680BC960AC58CD)
 6. 通过OnNeedInputBuffer获取可用的AVBuffer后，在解码输入子线程中，将解封装器读取视频数据填充到AVBuffer中，并提交给解码器进行解码。
 
 7. 通过OnNewOutputBuffer获取解码的视频数据后，在解码输出子线程中，将解码后的视频数据提交给输出Surface（当前Surface为NativeImage的NativeWindow对象）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/g9VWKEW6STKvnasIbVB4hA/zh-cn_image_0000002829747507.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C05A77055C55557370E6CAD0B32188F3E842F406D4A7ADE6586D931F957F10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/jDw-WQhISgGR5xWNspU1iw/zh-cn_image_0000002805985984.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=01335227908E4FE76BFECC3AF0FB238518C5EB4274D2494D9AE2132515782BB6)
 8. 通过NativeImage，将视频图像缓存更新至OpenGL的纹理上。
 
 9. 通过eglSwapBuffers交换前后缓冲区的内容，并将渲染结果显示在屏幕。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/RuhwXnBeRxiG0bv_gsaZ2Q/zh-cn_image_0000002801307656.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F58461459D9C6A06988845D0DD5CEEB889B19F1E83593D9A30050EA0E24F230E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6gWhxvdfSlaw2x69B9mQqQ/zh-cn_image_0000002834465667.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3F39D246CE788FCCAE01EB5BBE430E62DE2C55319A2015906A47EC21EA66CB)
 
 ### 开发步骤
 
@@ -743,7 +743,7 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 
 3. 获取XComponent的NativeWindow对象，并根据XComponent的NativeWindow对象创建Vulkan的Surface用于显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/p2NseRYASYiuiBJX4E_jpw/zh-cn_image_0000002801147710.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2DB5CCFC0053D44EE2EA2C44528CA0762CC8FC9AD0FC0B6FD316AD099192465)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/mhyTG7mnTFSPKOZi7Stqag/zh-cn_image_0000002806145918.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D42D1863A242288923E75E150360D40196EFC1B2A0359CC85E594100ACF6A0)
 4. 初始化视频解码的环境，包括初始化解封装器、初始化解码器。
 
    > 说明
@@ -759,7 +759,7 @@ NativeImage是提供Surface关联OpenGL外部纹理的模块，表示图形队�
 
 9. Vulkan根据NativeBuffer创建对应的ImageView用于采样，同时，创建对应格式的采样器，通过采样器将YUV格式的图像转化成rgba的图像，最后，通过渲染管道进行显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Zcr8yT2vScS32vgaSSDTrA/zh-cn_image_0000002829707569.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B528F1B6A39FFBFC6243B38D5AD8AC4539B94EBEE1B29B1E9F0ACA7A5B3F827D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/dSD0ljRERZeBCy1SIgC7ow/zh-cn_image_0000002834385677.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E8D8C1E878BB07904FDFD31837B737443EB074105835BC50F71CA8994F8698E)
 
 ### 开发步骤
 

@@ -45,7 +45,7 @@
 
 4. 点击右上角"去注册"，进入"归因注册"信息填写页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/fkur18wqSbGYDd54V_sYOw/zh-cn_image_0000002829747809.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=397905A38FEFBBD07CCEAAD1D812C2DE41E6A79E572D00BD9081E1EEC09E6D13)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/lAABpC1CT5SHksG4uOFzzQ/zh-cn_image_0000002805986286.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E47CBA25DED6920744309CCF4FF59968D11B095B102B6D77B5A3EDD2D69E7C41)
 
    参数填写说明如下：
 
@@ -58,7 +58,7 @@
 
 5. 注册信息填写完毕后，点击"提交"，生成一条状态是"新建待审核"的注册信息，后台运营人员进行审核，审核生效后，完成注册。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hWWHTtxmR8ylI9AayL2mSQ/zh-cn_image_0000002801307956.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F2B656EAB5E216D2FD064358CF1CD6BC8BEDE251BB0DA272EC24D0B4216F03)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UQ28ie8FQdS4SmI3S2a5Jg/zh-cn_image_0000002834465967.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFE7AB75F938BDBE7D9B19B50D11190DEB9E0D881DC98E374B4E586F13FB658)
    > 说明
    >
    > 状态为新建待审核，表示未完成注册。不能编辑、删除该条注册信息。
@@ -68,5 +68,5 @@
    > 状态为驳回，表示未完成注册。编辑该条注册信息，需要重新提交运营人员审核；删除该条注册信息，无需审核。
 6. 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/9vvSwZioRZqeYuxhlhjdPA/zh-cn_image_0000002801148014.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E0633463446C639FCCC0FF938B783C492F8DDDFB9E94456BDF8504D69FAB2F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Pe7u2Rz-TEGVvK4w35ictA/zh-cn_image_0000002806146216.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ED264543AE63373D68F89CB5501EF9DFEFEFCE7BB1945F6494465465102BB52)
 

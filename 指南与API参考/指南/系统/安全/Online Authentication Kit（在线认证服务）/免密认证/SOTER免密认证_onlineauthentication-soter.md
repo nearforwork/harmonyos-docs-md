@@ -41,7 +41,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rZeA1FjwSIaREsgJZJn0lg/zh-cn_image_0000002801307452.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55BBF641BD9BCC0EDFF146176BAF995C908BDD21A5271AC92ED7EBF8F865FCD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/BujHo9bUQLe_ywuSbm__1g/zh-cn_image_0000002834465467.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4F0C5BD837D88AFB6B581B1A6B2AB1C992B078708D8559BF13BF471425ED90)
 
 **生成应用密钥流程说明：**
 

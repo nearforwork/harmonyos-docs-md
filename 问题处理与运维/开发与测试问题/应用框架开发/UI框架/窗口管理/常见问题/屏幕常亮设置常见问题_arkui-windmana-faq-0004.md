@@ -21,9 +21,9 @@ export struct SetScreenStatePage {
   private innerResource: Resource = $r('app.media.videoTest');
 
   setScreenState(isKeepScreenOn: boolean) {
-  // 获取当前窗口实例
+   // 获取当前窗口实例
     window.getLastWindow(this.getUIContext().getHostContext()).then((curWindow) => {
-  // 设置屏幕是否常亮
+     // 设置屏幕是否常亮
       curWindow.setWindowKeepScreenOn(isKeepScreenOn, (err: BusinessError) => {
         if (err.code) {
           console.error(`Failed to set the screen. Cause code: ${err.code}, message: ${err.message}`);
@@ -58,10 +58,6 @@ export struct SetScreenStatePage {
   }
 }
 ```
-
-运行结果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/s3LOX_78S7e-K9uzts7bHQ/zh-cn_image_0000002795314303.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F102537C23940907AC6B0B16F99CB6A73C12B4D6E6BD1D2DB7AB5A7AF60AC053 "点击放大")
 
 **Q：为什么设置了屏幕常亮，但是在APP里依然会息屏？**
 

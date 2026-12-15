@@ -2,7 +2,7 @@
 
 **现象描述**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/np5-IXZDSS-hh5huHeBdYA/zh-cn_image_0000002829708275.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2EF7335F3FE2BF814C922F79C503943E7C18B66E7FD455103FB54460952D9E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/K90KgggJQ4mFFK1mbo0PMg/zh-cn_image_0000002834386381.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9704B55C6BD69E64CE933D585D02AF22BC50A3920723A893D517C1167936BBB)
 
 **解决措施**
 

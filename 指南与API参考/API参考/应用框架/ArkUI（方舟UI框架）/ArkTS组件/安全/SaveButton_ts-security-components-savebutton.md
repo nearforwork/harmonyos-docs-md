@@ -424,7 +424,7 @@ symbolRenderingStrategy(strategy: SymbolRenderingStrategy)
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/DlBGAT2iT1anTxG5QXxpIA/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9707697AD5A99EF8BB20F65EC662F6967247BE9ABC566E84B8F69EB22FD2E39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/z3hB8n8XRZSDB1PcYxtWCg/zh-cn_image_0000002805987476.png?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9805D112AD9513168AA8A7A07513B7326450A079DE6124824F5FF440361C3C9)
 
 ## 事件
 
@@ -531,7 +531,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QJo8UsNfROqUGp2Of6JbFg/zh-cn_image_0000002829749251.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B3AF18CD6E1F1CDE8A382D746F9102BBFF28D688B912ED41BA12ECC9E9139D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/Pa464imbTcS-r_BvLh_ogw/zh-cn_image_0000002805987728.png?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=04AFF9DEDEE33026385B149A5CAAF8C82E6DE7CA202EF6BA526B8F633C65A200)
 
 ## 示例2
 
@@ -608,7 +608,7 @@ struct SetIcon {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/XjQzKJIuTsSa0QW8gc3GPw/zh-cn_image_0000002801309398.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D20E752D030605165E84D87B99B632522537F595D7AEB7CE6375352826E2A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/MsaNsaOyTxuncZMhNvhE9Q/zh-cn_image_0000002834467417.png?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=81086B26B4F5939576015A0C0DA582084A57A7455321DFCAB43F2C610C980899)
 
 ## 示例3
 
@@ -674,5 +674,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RoWeBx6JRdi-B-RtXo67pg/zh-cn_image_0000002801149454.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6496827314B8C744BB9E5FA53E054D2D188CAC314335CDABB6EC0F873ECA42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/JEXAzlC-SGCo2R9GB9sbFQ/zh-cn_image_0000002806147662.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01569C8404F1666AE9FE87D8D4CBAE4C0557F255926A848EF061DA5E97369B6)
 

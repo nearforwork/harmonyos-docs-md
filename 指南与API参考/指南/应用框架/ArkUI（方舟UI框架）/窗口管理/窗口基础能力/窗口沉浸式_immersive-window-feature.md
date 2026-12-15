@@ -22,7 +22,7 @@
 
 典型全屏应用窗口包括系统界面元素和应用界面。其中系统界面元素包含状态栏和导航区域，通常在[沉浸式布局](#沉浸式布局)下称为避让区域，避让区域之外的区域称为安全区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/tIsZzqMXSBqQERDFHFwC5A/zh-cn_image_0000002829707081.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55CABC559CE06427DEFE239918EF9355426FF4F3E25A04BAF201A97ABC4FD48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/FwA-DHz0SnuRu6_YB5zwWA/zh-cn_image_0000002806145436.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC328503E61FD7D4817E52F5766187F81D8EE86E9D69BA319853F907B8FD649B)
 
 ### 沉浸式布局
 
@@ -78,13 +78,13 @@
 
   |非自由窗口的非沉浸式布局示意|非自由窗口的沉浸式布局示意|
   |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8hpp5PXsTOyAquWQyIm0sA/zh-cn_image_0000002829747021.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECC23EA8CEC4B0E3EF42719C2C7D7EB8EEE225CA45105544AA6434023FD9DAC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/8g3FY-WzQaSHJN15xAgAVA/zh-cn_image_0000002801307170.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8E50184E6D95D0F8EFA54C623378F4330B939B519BA192C1675268EB20E40C)|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/rmw9sK5PS2i7bHNfO7KlrQ/zh-cn_image_0000002834385193.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE406A9FF873C251442DD29C3799DED3798769D604FAA2933DCD47106224272)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/0epG7P_OS-2NSmLfrZs2KQ/zh-cn_image_0000002805985502.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC95F3E87B921BF26600DC0ADA7F92E8E0BEE303AC29BCE786CE9AB2A317E82E)|
 
 * 自由窗口状态下，可通过[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)接口控制窗口标题栏显隐，当标题栏隐藏时，窗口处于沉浸式布局。
 
   |自由窗口的非沉浸式布局示意|自由窗口的沉浸式布局示意|
   |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/9Z8fyV5kS02mRzCaiyhz4g/zh-cn_image_0000002801147224.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8510DF4197BA5F5DFAAEC113D93C34C6A2A7A9800B7FCA63F4415AEDFC0A7FFE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5olW2teWTZ6q-kGcZl3ejw/zh-cn_image_0000002829707083.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC5E0DD1A88DDE56FF368D74C3474B6D884341EFB2861E9479E23318A9DA5B9)|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/cHZJ-nHWSVG94p9c-9j62g/zh-cn_image_0000002834465187.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8875AA563D6F11057DE0657649790E1D2E2F50C8175E7FFEA4322A8BC8DB0225)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oFps1eiJRs6CmK-boPgpYg/zh-cn_image_0000002806145438.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C86C1ABBA3D0235E904001AC601B101CE6ED3D08F9750933C1C879335E331551)|
 
 ### 布局避让
 
@@ -121,13 +121,13 @@ interface Rect {
 
 在避让区域的计算中，将窗口按照对角线分为四个三角形区域，当对应系统界面元素的位置（矩形中心点）落于某个方向上的三角形区域时，提供的避让区域将在对应的Rect中。如下图所示整个矩形为窗口区域，以窗口左上角为原点，水平向右为X轴正方向，垂直向下为Y轴正方向，窗口矩形的两条对角线将整个矩形划分为四个方向上的Rect区域，用以表示避让区域相对窗口的几何位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/i0vKYSnvSJuVmQWaaai3fg/zh-cn_image_0000002829747023.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE20AA0B5B64B14DD061F6C8380238052B36FF21DFAB3D58F8982B8C69C88AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/1Gms1ueVSeOpqC7huzQLJw/zh-cn_image_0000002834385195.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BB81022703EAA97744CBEDBC4732FE74FACDD1BC33F107438C9DEFCDF4995C)
 
 其中每个Rect为(X, Y, Width, Height)构成的四元组，表示以**窗口左上角为原点**的唯一矩形区域。
 
 如下图，挖孔区域表示为 **[topRect, (x1, y1, w1, h1)]** ，底部导航区域表示为 **[bottomRect, (0, H-h2, W, h2)]** 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/-yLdYvZbSU-eDDcJzaxIXA/zh-cn_image_0000002801307172.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A44A0A6ED82E40939E8BACDF104D161181277FF4390F3B63EFD08C10FB39615)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/wEA73G26RliNuSAebNV6bA/zh-cn_image_0000002805985504.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C2149EED7B0A3FA2E3AF96344B877BB0178E856555AD1909222907B12CA9D5)
 
 ## 隐藏系统界面元素实现沉浸式效果
 
@@ -136,7 +136,7 @@ interface Rect {
 >
 > [setSpecificSystemBarEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setspecificsystembarenabled11)、[setWindowSystemBarEnable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowsystembarenable9)等控制系统界面元素显示的接口仅非[自由窗口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/freeform-window-overview#自由窗口)状态下的主窗口支持调用，在[辅助窗口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-type-overview#辅助窗口)中调用或[自由窗口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/freeform-window-overview#自由窗口)状态下调用不生效。在主窗口非全屏/非最大化模式时调用不会立即生效，应用在进入全屏/最大化模式后配置生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/5I2Jd8UTQaSNQs4snX4QHQ/zh-cn_image_0000002801147226.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDC8FD022DE56C35EF11B6ADB6CC81A050A2245EA8EBACEC88AAA1D9E041287)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/f6g7QHSTQXafl7khLL8Xnw/zh-cn_image_0000002834465189.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=2893E9B78BB0A723FDD56B238538CA0ACBCF8638F412EA1D01D4D6D35C9486CB)
 
 1. 调用[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)接口设置窗口进入沉浸式布局。
 
@@ -527,5 +527,5 @@ export default class EntryAbility extends UIAbility {
 
 |未适配沉浸式布局与避让区|适配沉浸式布局与避让区|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/QeLKf98pRCq-6EuG_brK_w/zh-cn_image_0000002829707085.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=572CE6298D280C5D954CD685A995CD8636CBA55218C185AF65B9391EC9F8997F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/I-oYfsVcTCyeTNc2NQp0BA/zh-cn_image_0000002829747025.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=050FB7DA87FEADBC08DFCC6A8CB511B40ABAEEBE3FB112DF1B396143B9D1F10E)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/GJYmdRalQvWoz8akcxVQmg/zh-cn_image_0000002806145440.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FA007F3CAAA47FCDDE4D977E3437FAD5E7238DC687B051C0D6CB0B558258E0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/88_OEitKT3KGerhz_CLivg/zh-cn_image_0000002834385197.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E42BDBBBEB6AF3DC9CA3FE124D99E8C0DA2B1EC936E05A902229213345DB02)|
 

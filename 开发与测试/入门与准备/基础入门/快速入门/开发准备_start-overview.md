@@ -2,7 +2,7 @@
 
 本文档适用于HarmonyOS应用开发的初学者。通过构建一个简单的具有页面跳转/返回功能的应用（如下图所示），快速了解工程目录的主要文件，熟悉HarmonyOS应用开发流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/RcsVtpfHSEG1B0e9a2ONng/zh-cn_image_0000002801306114.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E81C633B8AC87AC89B51DF7A15F84F54050D5610E171F7795A89A4779CD58644)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/HOPLwxYGRYO_58p7m2kksA/zh-cn_image_0000002805984450.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4265ACA435ED2A5BE1186744B36A3A75C42A53D0FF14C1FA65E739CC049C207)
 
 在开始之前，您需要了解有关HarmonyOS应用的一些基本概念：UI框架的简单说明、应用模型的基本概念。
 

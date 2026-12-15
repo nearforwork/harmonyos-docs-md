@@ -10,7 +10,7 @@
 
 **图1** 银行卡识别示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/NfobPtKVQSiNW6HmE06Ycg/zh-cn_image_0000002801308566.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E369D5BE0B83734B7CA5C27C5D1C715653F460EF946D5EB82ECC177E4424760)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/sSO5MScHRGq-7_SPXiPtNg/zh-cn_image_0000002834466579.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E961FDB78E7DD3815200393C46BAC5032FFD2AB5BF57FAE56C7E18C4A46CFC64)
 
 ## 约束与限制
 

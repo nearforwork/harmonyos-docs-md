@@ -4,11 +4,11 @@
 
 从ArkUI组件树层级上来看，Overlay浮层、弹窗、模态、带Order的Overlay浮层都挂载在Root节点下。弹窗、模态、带Order的Overlay浮层根据设置的层级（数字大小）进行逐层显示，并且全部显示在Overlay浮层上面。如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/brVW6D_hSUaRfj20AnbAcQ/zh-cn_image_0000002829746657.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2955DAFACB87C403EA4A7387DE482B9B52A99A9CD8013C732E48D2262C439ABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pxAP7NwwST2F9jGfv6jY8Q/zh-cn_image_0000002834384829.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2B48DB99E7951D0919120E784BC47F2FFE875FACA2108C3343982EA739A2CD)
 
 对于一个多页面应用，基本树结构如下所示。多个Page页面之间使用[Router](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-router)的接口进行跳转。[NavBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navbar12)和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)组成的页面可以通过[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)接口进行跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/CLlIM5D1SRCaDYMtwcklMg/zh-cn_image_0000002801306804.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B884097B52580391C536A1089A6C23ACAF7500CD2F04A6DDFAF027D3AB7BCD69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/lt2ybI5YS5eYQ8_q9pwHig/zh-cn_image_0000002805985136.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=349B525FE0AC2DAEC545A90FFE6111DC79963FA30356AD60BE9379BF06B0B620)
 
 而[Dialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-base-dialog-overview)、[Popup](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-overview)、[Menu](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-menu-overview)、[OverlayManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-overlaymanager)、[Toast](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-toast)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sheet-page)以及[bindContentCover](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-contentcover-page)的组件在结合路由、导航使用时存在如下几种显示模式。
 
@@ -16,7 +16,7 @@
 
   如下图所示，触发弹窗显示时，弹窗层级要高于Page页面和Navigation页面，即如果弹窗组件没有被关闭的话，页面切换前后，弹窗组件都会显示在页面上方，而不会出现新的路由/导航页面覆盖在弹窗之上的情况。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/2t3iJUGjRcybD5M0o5nc8Q/zh-cn_image_0000002801146860.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38FB1CB9136DECAB394D616CB9DAFA7F2D0F5404C112F68EAC660AAD2BB0419)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nDOQ-5YbQT6W3gnff7XHRw/zh-cn_image_0000002834464823.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A11E7CC2EDCF032F034AFF029D63F1BDFA111B846AEC6F520F4617DEB82F60FE)
   > 说明
   >
   > 如果Popup或Menu等存在绑定组件的弹窗组件，在页面跳转后因为所绑定的组件不在新页面显示，系统内部会自动关闭对应弹窗组件。但因为弹窗组件显示同时受开发者配置的参数控制，例如当[Popup](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-popup-overview)的show参数设置为显示时，弹窗组件会覆盖在下一个页面上显示。
@@ -24,14 +24,14 @@
 
   当开发者期望弹窗是一个页面内的弹窗，即当路由/导航切换页面时，弹窗会被跳转的页面覆盖，随着页面切回原页面，弹窗仍然正常显示。此时弹窗层级如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/G3kgzaLOS7WF8gDn_7xFaA/zh-cn_image_0000002829706715.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF83A470C24CCC5742CC2B5BAED70A66A0057100496A71D27D6A739A5B9CDB66)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-b1cTn32T5GyfPnf0yJunw/zh-cn_image_0000002806145074.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1794DA44624B346B64E8DB887D7534FA32979805D0E0437CFD668DAB5186EE74)
 
   页面级弹窗功能需要结合弹窗组件的页面级能力使用，当前支持页面级能力的有[Dialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-base-dialog-overview)和[bindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sheet-page)。
 * 弹窗显示在独立窗口内，窗口层级高于应用所在窗口。
 
   在PC/2in1等设备上，开发者常期望弹窗的显示在应用窗口之外，此时需要借助子窗的能力。例如自定义弹窗可以通过[CustomDialogControllerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box#customdialogcontrolleroptions对象说明)中的showInSubWindow属性控制是否使用子窗功能。基于子窗显示的弹窗效果如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/mTfI7klkQG-J4URww5v4sA/zh-cn_image_0000002829746659.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3094D1640091308001DF16DA6B38E114B6AE879A9B3774BCD95B5A69F1B7A02C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/TVVgedevRNyuMY3l5jBC3A/zh-cn_image_0000002834384831.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB0259D1F3AB3425FCA61E68C7685390A65B1F4442A106ED2651A672A1E561D7)
 
   此时弹窗组件的显示层级受窗口的层级管理控制，会高于当前应用所在的窗口，低于系统窗口（如系统输入法、系统弹窗等）。
 
@@ -73,5 +73,5 @@
 
 * 在移动设备中，子窗模式的弹窗当前无法超出主窗口。而在2in1设备上，使用模态类弹窗时，会出现需要超出主窗口显示的场景，开发者可以通过设置showInSubWindow为true实现超出主窗口的显示效果。如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vFP5gbXORjqXP3sdHYrbXA/zh-cn_image_0000002801306806.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2AE85ACDAFEF174DDB9C04F83802043FF3413F8D032A4D8D5DF6D92A42885F7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/sqFrclMsSmqfmBW8t2-vHg/zh-cn_image_0000002805985138.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C44238D8E842676939455097DD12D8AB9DB2643DEAF06B83C8E6BBAF54EDFC21)
 

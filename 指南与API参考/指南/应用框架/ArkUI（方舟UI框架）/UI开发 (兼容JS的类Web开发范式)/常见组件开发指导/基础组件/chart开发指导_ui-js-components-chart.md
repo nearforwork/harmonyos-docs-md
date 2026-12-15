@@ -59,7 +59,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/NVw25vCtTSy4HgdBg44uYw/zh-cn_image_0000002829706991.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCE869AD7BDF3F6AD46705A797C34C33B4CDBB065FEF6160225E6FBA552194C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/NAekeiOsTVa5AJuzna7h4A/zh-cn_image_0000002806145348.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D431D995E896E2D53ECED9397E0CF5D88F4A66DA03C781221420EECD819A9E)
 
 ## 设置图表类型
 
@@ -202,7 +202,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/QdtAOspdRKGmNNM1IMQm6A/zh-cn_image_0000002829746933.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D88CDCACC0D8635990AB8561C136757C735CE991C41633D8A54E3F0EED2789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/jvkoGiBlSyeMPjviIrqb8w/zh-cn_image_0000002834385105.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6802DA78F486D2D0D59C5A057FDE6AB0614102774188AE558423A8A688FD300D)
 > 说明
 >
 > chart不支持显示每个点的值。
@@ -505,5 +505,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5FadzPYQSkCQf762cA8R-Q/zh-cn_image_0000002801307082.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=263ED7AE2B4DA03206D67458780CAF7CF60592F9C054417747F411B37A822CAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/cW_uN8h7Qya8-8EPJC5KHw/zh-cn_image_0000002805985412.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD0326B08D40FEE150A65F3FD042A71416B263B4214BD36D3EEBF8B5A33F406)
 

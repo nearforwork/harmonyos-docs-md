@@ -4,7 +4,7 @@
 
 该能力常用于图片分享中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/RDYfsM5kQam2KFB6ICZFmw/zh-cn_image_0000002829707629.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED4FD5CAAEFF16E9E1E4BE948C86EC52892807182FC6F4319D545E7878091C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/I0ePVj24QD6FTS_-xUHxrg/zh-cn_image_0000002834385737.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64D8B6D8DED6405F265E9B64DC04C88DB469F3B9E93FCE429B180CEE449D6FD)
 
 ## 规格说明
 

@@ -12,11 +12,11 @@
 
 **图1** 互动卡片状态切换说明
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/3UW6T5hBSSCGT9vt-FJUcA/zh-cn_image_0000002829747159.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD68A03A96E726BE32510D7F7B5E6294CE8C5D51A6FAB55B928C19375E1CE532)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-KozE6xxRoGb_UwZm3q5DQ/zh-cn_image_0000002834385331.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4AE3CC3C13F1D1152100ABE1E567CD21BEE2456A39C2A609B75BF9AD39D1B20)
 
 **图2** 互动卡片动效触发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/CKJ7AmVmQv6sitbSJStVRw/zh-cn_image_0000002801307308.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=8787FADD52783F9B8ADDB94F6CAF2DBCCB76EE6ECC6BEDD8B5D68587D2C51E1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Y4Djv8KkQRGyxh-phMleOQ/zh-cn_image_0000002805985642.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A7C05952F4E95C168A6CDF8C42ABDE3AC4245C9CDCEDC1004E4653BEC738CC4)
 
 ## 实现原理
 
@@ -24,15 +24,15 @@
 
 **图3** 点击触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/C1alnoNuSvWtmjHO8woxow/zh-cn_image_0000002801147362.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B2664462E4359DA6AF307D5BCC10EE6764F73791B2C33529EE960A8B449BCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1soUqrCvSMaOkhQz2ByEjg/zh-cn_image_0000002834465325.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3AA86DE391F28643340948A20BE985E300DFF13F01F14D40EF6742F9273F48)
 
 **图4** 定时定点触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ReJdS_6FSUGNnGmVJ5x34Q/zh-cn_image_0000002829707221.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=1253E47F19CFEE7219D478C2B67F12C133EDC8E6FB641421A2EC1464E2EF73C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/y2_nL3puQXWJAs0HZQJHnQ/zh-cn_image_0000002806145576.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=80409B59996671B93C33111A6F213CAA93168D56A7776FD8605333BC7E35E67A)
 
 **图5** 摇一摇触发互动卡片动效时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/2a1i8BodRseJXBeyaR9BaA/zh-cn_image_0000002829747161.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8E06906479B8D25358245434F856E25DDD78BF5E042EB661D37F828FF9E634)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NZ2PbrXVQ46MXq-Vy5hv0w/zh-cn_image_0000002834385333.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=77885CCAD935FE3E8ACE3D2E0D3D1D155AEA4DC3F0A0E7826F7D1DDE66AB5881)
 
 ## 约束与限制
 
@@ -57,7 +57,7 @@
 
 **图6** 互动卡片动效区域申请规则说明
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/D49MDtfcQcqacfn7qcUxog/zh-cn_image_0000002801307310.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE3A3962C05862D1D97587D1F69A70B4E620984BC47BF6D04B3F1902DCE26AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/3WP5CVmvROelXajIkLepAg/zh-cn_image_0000002805985644.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8AE0B9D21F791998520FFAC52092BD21EB603AF7DA736FD2D3EA59C6E75364)
 
 例如：某设备上一个2*2卡片宽度为158vp，高度为158vp。对应上图则有：
 
@@ -506,5 +506,5 @@
 
 以下是按照本文档代码示例开发而成的效果demo，demo执行动效时，点击按钮，将调用 [formProvider.cancelOverflow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formprovider#formprovidercanceloverflow20) 接口，打断当前破框动效，卡片切换为非激活态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/UdI9A5vkSDWq1dFMeV5g8w/zh-cn_image_0000002801147364.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B174D36F9EA7C46380704FD23338F6AB1AADBC0578E6770326A33831A0E6655)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/kSwyM3JcRw-ZzbzcTtRI-A/zh-cn_image_0000002834465327.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D0C252C1FDC87206FD5CC7577A152CE780494BB026F659B6DE03F8B8CD73DC)
 

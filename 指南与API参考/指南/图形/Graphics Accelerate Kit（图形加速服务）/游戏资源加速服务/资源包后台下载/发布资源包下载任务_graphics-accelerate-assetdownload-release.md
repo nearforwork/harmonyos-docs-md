@@ -27,7 +27,7 @@
 >
 > 资源包下载任务的状态说明请参见[下载任务状态说明](#下载任务状态说明)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/42JPw8YHRjGlscDiHsUJQA/zh-cn_image_0000002829707797.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B11F2465185F36F39941EBBEAE679B60E327D9DA4C9B906681376C6DD5ACA8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W5g-dS9kQjShqMYbJzXp6Q/zh-cn_image_0000002834385901.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=3248C3039AD85676C49BDE641A33D8CD76EE945587DE8A7E5247C1AA93367D4A)
 
 ## 创建下载任务
 
@@ -39,7 +39,7 @@
 
 在"资源包后台下载申请"页面填写资源包信息后，点击"提交申请"，提交资源包下载任务。若暂不提交该任务，点击"保存草稿"，允许继续编辑后再提交申请。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/gu_6scAQTOysFx4QxlYNog/zh-cn_image_0000002829747739.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0260F1F508269F96DFF9F565DB086779EA8AA1BA5EE9DEE7AA6FBD9499B8F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/_FD3RBTIRlCVR0qfA-wX6A/zh-cn_image_0000002805986212.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6BE75AE7692EAFAED3D312F947117409B8E4E399533D0FDFA248F83A47104B9)
 
 |配置项|是否可选|填写说明|
 |:----------|:---|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -58,7 +58,7 @@
 
 在"资源包后台下载申请"页面填写资源包信息，具体步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/p0HH_czhSyiJU2PoyNhCsw/zh-cn_image_0000002801307886.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=41D4E589EACEE6002BF90E4E09A47BA54090F35BE09F78D42A851335C8C3C3AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/GqnzXe0qQKid2xGv06aIug/zh-cn_image_0000002834465895.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=81EEA920302C1FF20C9915B0823ADC77448431E3310ABF07359CF87DC06B003D)
 
 1. 请选择"下载类型"。建议根据应用自身是否内置下载器进行选择。
 
@@ -112,7 +112,7 @@
 
    开发者可以通过hotversion版本号指定下一级文件的存储路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/l0tk0n5FQUSAgqNwtlcG1A/zh-cn_image_0000002801147944.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA1A6C215CA3AD6882B110977B257192B2BD69D976B42F0000552811074EDED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/rbVSkvyJTgCDe5wvbsQyZA/zh-cn_image_0000002806146144.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F666CE96B652D2E6811D3F550B28DC399ABE87A2C405B1A085A5A50CC6B160)
 
    例如，资源包版本号为2.1，hotversion为2.1.0，资源包文件的存储路径如下：
 
@@ -143,10 +143,10 @@
 
 1. 在任务列表中找到"草稿"状态的任务，点击"操作"列中的"编辑"进入申请详情页。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/aGdbNfcWTBWd2RejZnW7qw/zh-cn_image_0000002829707799.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=91907583AE555FD0A21EBF3F4AE660A6C95905998A03E7F45C55CB7D63879409)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Ok6-2Sz-RnCNVxLZi6MvMg/zh-cn_image_0000002834385903.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=72820A69A1AD3F14FC6CFAE4F646714DA904407F71068E423365168269A8EE32)
 2. 在申请页填写资源包信息，填写要求请参见[创建下载任务](#创建下载任务)。完成后，点击"提交申请"提交资源包下载任务，当前任务状态变更为"预上线"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/18ws05aeRluipmuJcPD__g/zh-cn_image_0000002829747741.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5A1FDB107FC559CD3871AE0CA9EC9B8BED5E2570681D56B47DF8A75C477F73)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/p3oA7jt3TDOSxvrM6E4A9Q/zh-cn_image_0000002805986214.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3C82527FC2486A38326B1E707D1706D2D5A39B000255260DF3562D97DB1D28)
 
 ## 测试下载功能
 
@@ -156,7 +156,7 @@
 
 请在HarmonyOS 5.1.0及以上版本测试设备的"游戏中心"客户端打开"我的 > 设置 > 服务管理 > 游戏服务"，打开"允许资源包自动更新"开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eRpMvxSaS2utksf8wRDKGQ/zh-cn_image_0000002801307888.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=66628244BC9F95ACEFC6F29FC0DD59B0010856514C02709FF761973AC4B414CC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MEJVw2WDQQ6Z4tSgTMWnNg/zh-cn_image_0000002834465897.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=64DAC2FAE9951B2985732517FE65D15C1152B9655EF02BB28C99583915B8195E "单击放大")
 
 ### 配置设备号
 
@@ -166,13 +166,13 @@
    hdc shell bm get --udid
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/5WgnfubaSVmzZ114v61x0Q/zh-cn_image_0000002801147946.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F34C7233D45818452FF2F4BBE88DA6EDCA21321C1FB12989A1D5DD6B373411B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/jEGzXI4pRtKuYZA74tP6KA/zh-cn_image_0000002806146146.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8024F660D71392FAB932630F9D36DB005CFD3041F6BA55B86B3466312E20C3)
 2. 在AppGallery Connect页面点击"测试设备"后的"编辑"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5WAVnYwsSjKFMgF-Sm1NCw/zh-cn_image_0000002829707801.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4707BCF28FA38904FD57090B1129577253602B7FFE7664D3F510DB682DB2BBA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1GdNn4T0TeqWjYF8kB0Sog/zh-cn_image_0000002834385905.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BEEC09228B206880260DAB35FD625B17EDB5FE62737F1668E5CB48B70E354D)
 3. 在输入框中最多添加10台测试设备的设备号，且使用英文逗号（,）间隔开，完成后点击"保存"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Nlv45KIXQCu28bc04b4uOg/zh-cn_image_0000002829747743.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6AEC4D2F8CD3B0A6024D0DCF7CB33510399388B016BA06255D52F64A5B4E7C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Z10fNCefSz6c6rSquAfoPA/zh-cn_image_0000002805986216.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB7A054AC2E58E3239B3972F21047B885C8B5A2777BA07632E42977892CFA32D)
 
 ### 验证方式
 
@@ -193,24 +193,24 @@
 
 3. 验证以上两个场景是否触发系统后台下载资源包：查看测试设备的通知栏出现下载任务，则系统后台下载资源包功能验证通过。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/2tTCXaolRGqcv5eIxW-p6w/zh-cn_image_0000002801307890.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE7C7911E0C26B6AA8700FE415E19E1B2240A4448A6252499D27EDB0AD22F8A7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ESoSUKYVRMqqmWzhxko4zg/zh-cn_image_0000002834465899.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0905B5E54E69E43647BB46CB3237351766C10967821EA954B4BF67E9096E8358 "单击放大")
 
 ## 发布下载任务
 
 1. 在任务列表找到"预上线"状态的任务，点击"操作"列中的"发布"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Yw8tuTSKSqSOjepO8yuXPg/zh-cn_image_0000002801147948.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFEB3197D465E006F39635B8AF853BEEE97BB209A83099084D6DC4983CC4A4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/NHY-25iOQxaf55GhhhnIiw/zh-cn_image_0000002806146148.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=691D469B90692331733D9BA8FEE00B2281A3B550B75B6EAC88971FFA4A60690E)
 
    在弹出的提示窗中点击"确认"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/OPF4oEmkSHCxN_rCTGNxGA/zh-cn_image_0000002829707803.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=C68C0FBDFF45BD2B6DCB137AB5F56E8507F88F04A50C149427B57BF9A7502F24)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tKSmqtSZQI6TAH0KdyDIxg/zh-cn_image_0000002834385907.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDB7EB9DF93AF8FC7C983BC2D82D871E0A5DE7B02126E22205D08CD4FB2CD1B4)
 
    发布该任务后，华为运营人员将在1~3个工作日内完成审批，请耐心等待。
 
    任务通过审批后，游戏资源包将在指定时间内向满足条件的用户设备进行推送。
 2. 若需要终止已发布的任务，可以在任务列表中主动点击"终止"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/uPDWOQYFRbKkrKkOVOsKDg/zh-cn_image_0000002829747745.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=759E7EBA9C40553A1101C542CDEBAC2A4366A105D8905B08C541C9AEDE54B79B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ARd3evDbQ1SnakJJ5I5Q7g/zh-cn_image_0000002805986218.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0310C577E06DAFA8CEEA26455F2FDFA7DFAE141DF97F01674EF3629F74DAF8EE)
 
    此时，系统将不再对该资源包进行自动下载。对于用户设备上已开始下载的游戏资源包不会立刻删除，而是在下一次启动自动更新时，删除下载时间大于7*24小时的游戏资源包。
 

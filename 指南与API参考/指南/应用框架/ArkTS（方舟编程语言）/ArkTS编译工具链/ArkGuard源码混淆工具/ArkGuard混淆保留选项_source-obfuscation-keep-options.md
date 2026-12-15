@@ -83,8 +83,8 @@ lastName
 
    // 直接导出MyClass08
    export class MyClass08 {
-     exampleName: 'jack'
-     exampleAge: 100
+     exampleName = 'jack';
+     exampleAge = 100;
    }
    ```
 
@@ -118,7 +118,7 @@ lastName
 
    class JsonTest {
      prop1: string = '';
-     prop2: number = 0
+     prop2: number = 0;
    }
 
    let obj = new JsonTest();
@@ -284,7 +284,7 @@ file
 
 3. 对于API version 19及之前版本，使用[Navigation跨包路由](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-cross-package)进行路由跳转时，传递给动态路由的路径应被保留。动态路由提供系统路由表和自定义路由表两种方式：
 
-   若采用自定义路由表进行跳转，配置白名单的方式与第二种动态引用场景一致。
+   若采用自定义路由表进行跳转，配置白名单的方式与第二种动态导入场景一致。
 
    若采用系统路由表进行跳转，则需将模块下resources/base/profile/route_map.json文件中pageSourceFile字段对应的路径添加到白名单中。
 
@@ -414,13 +414,13 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
 
 模块级oh_modules和工程级oh_modules在DevEco Studio中的目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Y6q5fCxyQAS9hYlTe4EXSQ/zh-cn_image_0000002829706141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF558F4F4A72DA7E8D2379F704EE693B60C04129B251C3DE5DD92C903A096A4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/z24YorWwRAiW-LWiEjoUJg/zh-cn_image_0000002806144498.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A34BB810D1CA393986B70A71F8A2322B31672E9DCCDB353A93B220ADC7803F)
 
 **使用该选项时，需要注意以下事项：**
 
 1. 使用-keep filepath保留的文件，其依赖链路上的文件中导出的名称及其属性也会被保留。
 2. 该功能不影响文件名混淆-enable-filename-obfuscation的功能。
-3. 使用-keep规则保留某个文件时，该文件中的代码不会被混淆，但是在其他文件中引用该文件中的属性名称时，仍然可能被混淆，此时可参考[-keep规则常见案例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-questions#跨文件调用某属性该属性在一个文件中保留在另一个文件中被混淆)来解决。
+3. 使用-keep选项保留某个文件时，该文件中的代码不会被混淆，但是在其他文件中引用该文件中的属性名称时，仍然可能被混淆，此时可参考[-keep选项常见案例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-questions#跨文件调用某属性该属性在一个文件中保留在另一个文件中被混淆)来解决。
 
 ## -keep-uncompact
 

@@ -6,7 +6,7 @@
 
 3D建筑主要用于展示城市建筑外观，帮助用户直观了解城市面貌，同时还可应用于楼盘、小区等三维模型的呈现，辅助用户全面了解周边环境。此外，在导航定位、旅游导览以及商业选址分析等场景中也有广泛应用，能够为用户提供更加真实、直观的地图体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/psSYxxx2R1yHe3eCbRXvlg/zh-cn_image_0000002801148290.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9354AEEE7FD59C29CC1880FAEFE27370D6B0DCC9192A2288B96AC1850E9CDD2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/YU4sIGVCRVms5Li9dFGktw/zh-cn_image_0000002806146490.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F71F285C157647111931A675F704EAE2A8CAA4DCDF7F26CF7D24BA4CB02E7E "单击放大")
 
 ## 接口说明
 

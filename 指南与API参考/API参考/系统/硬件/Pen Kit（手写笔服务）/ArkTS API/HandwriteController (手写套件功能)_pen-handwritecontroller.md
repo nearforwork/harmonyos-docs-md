@@ -124,6 +124,10 @@ onLoad(callback: AsyncCallback<string>): void
 |:---------|:-----------|
 |1010400001|load failed.|
 
+**示例**：
+
+具体代码示例见[示例](#示例)。
+
 ### getContentRange
 
 > phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
@@ -143,6 +147,10 @@ getContentRange(): Rect
 |类型|说明|
 |:------------|:--------------------|
 |[Rect](#rect)|Rect信息参数，表示内容涵盖的矩形区域。|
+
+**示例**：
+
+具体代码示例见[示例](#示例)。
 
 ### getThumbnail
 
@@ -169,6 +177,10 @@ getThumbnail(rect: Rect): Promise<PixelMap>
 |类型|说明|
 |:---------------------------------------------------------------------------------------------------------------|:------------------|
 |Promise<[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)>|Promise对象，返回缩略图的数据。|
+
+**示例**：
+
+具体代码示例见[示例](#示例)。
 
 ### scrollTo
 
@@ -213,7 +225,7 @@ Rect信息参数，表示矩形区域。
 |right|number|矩形右侧的位置。单位：手写套件组件[HandwriteComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handwritecomponent)宽度的1/1000。|
 |bottom|number|矩形底部的位置。单位：手写套件组件[HandwriteComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handwritecomponent)宽度的1/1000。|
 
-## **示例**
+## 示例
 
 > phone | 2in1 | tablet
 

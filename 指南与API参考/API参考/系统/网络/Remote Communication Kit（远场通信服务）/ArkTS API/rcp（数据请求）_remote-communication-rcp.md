@@ -5389,7 +5389,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 |:------------------|:------------------------------------------|:-|:-|:--------------------------------------------------------------------------------------------------------------|
 |onDataReceive|[OnDataReceive](#ondatareceive)|否|是|当接收到HTTP响应正文的一部分时调用的回调。默认为undefined。当开发者需要请求超过50M字节的数据时，使用此回调接受数据。使用后，返回的[Response](#response)对象的body字段将不再含有数据。|
 |onUploadProgress|[OnUploadProgress](#onuploadprogress)|否|是|用于在响应期间处理上传进度的回调。默认为undefined。|
-|onDownloadProgress|[OnDownloadProgress](#ondownloadprogress)|否|是|用于在响应期间处理下载进度的的回调。默认为undefined。|
+|onDownloadProgress|[OnDownloadProgress](#ondownloadprogress)|否|是|用于在响应期间处理下载进度的回调。默认为undefined。|
 |onHeaderReceive|[OnHeaderReceive](#onheaderreceive)|否|是|用于在响应期间处理接收到的headers的回调。默认为undefined。|
 |onDataEnd|[OnDataEnd](#ondataend)|否|是|数据传输完成时触发的回调。默认为undefined。|
 |onCanceled|[OnCanceled](#oncanceled)|否|是|取消请求/响应时触发的回调。默认为undefined。|

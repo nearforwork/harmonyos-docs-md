@@ -8,7 +8,7 @@
 
 ## C
 
-### Content Delivery Network（CDN）
+### Content Delivery Network（CDN）；内容分发网络
 
 内容分发网络（Content Delivery Network，简称CDN），是一种通过网络中分布资源服务器，用以提高网站访问速度的技术。当前资源包后台下载功能支持游戏在AppGallery Connect配置华为CDN或三方CDN的资源包下载配置项。
 
@@ -26,7 +26,7 @@
 
 ## O
 
-### Open GPU Turbo X（OpenGTX）
+### Open GPU Turbo X（OpenGTX）；GPU Turbo X开放式入口
 
 Graphics Accelerate Kit中面向游戏场景的开放接口，用于动态调控LTPO（Low Temperature Polycrystalline Oxide）屏幕刷新率、GPU（Graphics Processing Unit）、DDR（Double Data Rate）频率与渲染负载，以在高帧率重载游戏中平衡流畅度与功耗。‌‌‌
 

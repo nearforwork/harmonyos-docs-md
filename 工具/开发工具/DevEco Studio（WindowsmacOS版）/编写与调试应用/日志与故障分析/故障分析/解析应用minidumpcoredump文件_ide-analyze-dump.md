@@ -9,9 +9,9 @@
   1. 应用需要在module.json5中配置[ohos.permission.ALLOW_COREDUMP权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissionallow_coredump)，配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
   2. 在2in1设备的任务管理器中右键应用进程，选择**创建转储文件** 。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tRiDlLMzS3eYYWyPdiyI9Q/zh-cn_image_0000002793023912.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=0684F9C16B56980C2AFF8D7B8792E01F3AD5ACDD55F1436303FE55DCD0AA9261)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rBTcFlBwSU2VtDf7EiGaVA/zh-cn_image_0000002793023912.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D35C8D9FA7E6B90D772D8CB41C215809E7A791D2B5AB592A42212334A30C68F)
 
-  3. 创建成功后，会提示coredump文件的保存位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hW7dDC2SSC-FjusWo2FrvQ/zh-cn_image_0000002793023910.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=62C671CFF88C38EE7566D6115A5566555CFC41C8F5209B8FAD72C2B167532C52)
+  3. 创建成功后，会提示coredump文件的保存位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/n8EoIDj6RO-fGSIoD9gPvQ/zh-cn_image_0000002793023910.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=680BD09F9C6F130F574EB510B3604F537F715E495B21945CC885E9AA05C2CF20)
 
 ## 解析dump文件
 
@@ -19,14 +19,14 @@
    >
    > 应用产生的dump，需要借助同一次构建生成的so文件中的符号信息才能解析。若使用源码变更后重新构建生成的so目录，可能会因符号不一致导致解析结果不准确或解析失败。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_ll6eGdkQLqcbD5Je6rP3A/zh-cn_image_0000002821823857.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0AA7583BB43355D03D3471553B47ECE81FB99ABBC2F5377DEC2F72CA15A8E76)
-2. 等待解析成功后，默认会展示异常线程和对应的堆栈，展开堆栈可查看变量信息，支持切换查看不同线程的堆栈，点击堆栈中的超链接可以跳转到对应的源码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/74ovKb62TOuzMl_XumR-TQ/zh-cn_image_0000002821823863.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2E423D09D3BA2AFCC38E15403305488EB68D1007A8F51464F36D64C330F884)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/rPPdo_c8R3WmDNK7X94pfA/zh-cn_image_0000002821823857.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8012F2B2950C6E6F95BC118486EC52BC2E8151DC7C8C6E68FD3E219B1D997FE)
+2. 等待解析成功后，默认会展示异常线程和对应的堆栈，展开堆栈可查看变量信息，支持切换查看不同线程的堆栈，点击堆栈中的超链接可以跳转到对应的源码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/2plbOTtiTY2N7Nr5HlAQwg/zh-cn_image_0000002821823863.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB07DD4689753E54FF95465262B94B835E3014904503EEC3313B5558E948044)
 
 3. 支持查看指定地址的内存，填写内存地址，点击**View** 即可查看。也可以直接右键点击变量查看内存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2IXYiaaqQ8SNAiEaZeQXBQ/zh-cn_image_0000002821823859.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9306E550C5C93261C95A6FF7875D13A3A30DBAACE7452F629EAC74F940365F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-CnMWyc_TNunZ3ZAWqVAlQ/zh-cn_image_0000002821823859.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1CE26FA132CE7079A7A2F7DE141727A678C63DC0714AD6CF434CF75C67B477)
 
    点击**Settings**，可设置进制、偏移量和展示的内存字节数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/FOZAgzUvSIiyO1H9EIu7dQ/zh-cn_image_0000002793023914.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=79279BF6947BA5E3EECCE1BD7BC2E624DF9EF1067E0844A90555F37E6D6C2EC1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/l6g24HeKRQ2AkubsHS9oEQ/zh-cn_image_0000002793023914.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=1744696004AE536D0537F5B6D223AC84069201EF5D91B4B72D26F446FC0358EA)
 

@@ -129,11 +129,11 @@ struct HoverEventExample {
 
 未悬浮时的文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fxwmYHBmRs6ZwoKvx0tkBw/zh-cn_image_0000002829748601.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8665F4C7A33AA5B2D38D29DCD8798C48A1103CF1199CC6D02CBBCE4DC350B3CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/-bGPBc7fR2-Vfc6AIkgKGQ/zh-cn_image_0000002805987078.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA626B61CA8CD84082B7171D5A230CEF5293CF1F727EAF82D37BD2910A0D545D)
 
 手写笔悬浮时改变文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/rP6YAASHSzadwDcDGhnY2w/zh-cn_image_0000002801308746.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA805383CC86611553807FDB0CA08702656D4921CF90825735A161D86F00A3CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RilfoD-HSJuLwqaGYTyBbA/zh-cn_image_0000002834466763.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=11409B204795BA5DC2943516C5F5131E06FB59209FF3AB3F09733EC833AC2531)
 
 ### 示例2（使用onHoverMove）
 
@@ -168,5 +168,5 @@ struct OnHoverMoveEventExample {
 
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Qt1Acj-RRRWpoVKieBdywA/zh-cn_image_0000002801148804.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC658818E0E520999581D1A51817C7848E432CF489F0FDAA134533D55AF7693)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/wHTv3RWlQ0e65WeuihPtQg/zh-cn_image_0000002806147010.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DCBC36B50B70E5937DD73F3F369F8F949552D5DB198F99812C75E0E25BD011)
 

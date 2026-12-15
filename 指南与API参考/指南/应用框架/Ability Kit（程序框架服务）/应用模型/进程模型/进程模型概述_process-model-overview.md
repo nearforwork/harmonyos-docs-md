@@ -25,7 +25,7 @@ HarmonyOS的进程模型则以组件为中心，大多数情况下应用并不�
 
 **图1** 基本进程类型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/YQusjhaMRMqKOppA_y0i1w/zh-cn_image_0000002829706065.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CDDD54C0271CE1C97CFE32EE7DD9B4AED9E33711A0A13712AC6945A2E95E182)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/EPqWteK6ROutyuqVnBlfYQ/zh-cn_image_0000002806144422.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C8EF35B112D68C9D39F6F7B6FBF59C590F904C3DF8EB8A1860C90AB21EFF2D)
 > 说明
 >
 > * 进程名称的命名无固定规则，而且与进程类型也不存在直接关联，不能用于业务逻辑的判断。例如，开发者开发了一款应用com.example.myapplication，其中有一个输入法组件[InputMethodExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethod-extension-ability)，输入法组件是运行在独立进程中的，通常情况下其进程名是为"com.example.myapplication:input"。但这并不是固定的，该进程名对应的进程不一定是输入法进程，输入法进程也不一定是该进程名。
@@ -47,5 +47,5 @@ HarmonyOS的进程模型则以组件为中心，大多数情况下应用并不�
 
 **图2** 独立进程配置和子进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IKi7hJCRQuWDGc_NBzmrfg/zh-cn_image_0000002829746009.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8339D62CF0FA3F5193D91188753D9E1D659AED0B7BF6B73A9D6D9B9E50429F16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ba-G9xkxTzWIMW0vyotjVA/zh-cn_image_0000002834384181.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A212E5AE82880D302BDCCB963731AA1FD7235FB6338508BD718B0E350ED771)
 

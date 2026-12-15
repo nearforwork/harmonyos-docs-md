@@ -21,7 +21,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 安全图像数据的结构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7cAQhPJPT4uSJio4HI-R2g/zh-cn_image_0000002801147480.png?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF78E157C0C18E58AB7EB8B7F764840C8400C82D8A33EA013E5BF57B520B99E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/yfXyloLXQKi_OrVrRiXSdA/zh-cn_image_0000002806145694.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C49DD0119F5C6CAA8E8B1583DDE762AE99A8FD57DC5BAB7335B8AF95E146546)
 
 其中，用户数据和图像数据为被签名的原始数据，图像数据长度固定为460800字节，签名数据是Base64编码的签名结果，开发者需要解析出这些数据用来验证安全图像数据签名。参考代码如下：
 
@@ -44,7 +44,7 @@ const signature = base64Helper.decodeSync(signatureString);
 
 压缩、裁剪处理后返回的安全图像数据的结构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/OVtbcYv8TEGbM8iPPxnavw/zh-cn_image_0000002829707339.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C51CEDA7FBE35FAEC29473E88B1AF9B20050216ACBB1FD1BEFA916A2F9D5964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Ylapvu0STWeReWwNhmta9A/zh-cn_image_0000002834385451.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ABFC1B90398E030A390DBBF8E54A3580133079AF9216D3E4A70F708D13DC12A)
 
 返回的处理后安全图像数据具体包含：
 

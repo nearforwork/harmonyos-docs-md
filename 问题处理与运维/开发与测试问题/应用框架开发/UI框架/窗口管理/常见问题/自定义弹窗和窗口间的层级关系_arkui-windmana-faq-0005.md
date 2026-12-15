@@ -4,15 +4,11 @@
 
 **A**：本文内容分别针对CustomDialogController类实现的基础自定义弹窗和openCustomDialog实现的全局自定义弹窗作出三种场景下的对比，通过这些对比我们可以得出上述两种自定义弹窗与子窗口之间在层级的关系(结论在总结部分)：
 
-* 场景一：在主窗口界面先打开子窗口，然后在主窗口界面打开自定义弹窗。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jSY-qzc3RJ6oC-o4gXoTDg/zh-cn_image_0000002797216541.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAC78F9A21CE810FB088D207958D2338E9EF10EB238D4210E52C2C2EB560C18 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vhpwpLS2QUWKEIrJN4HyCw/zh-cn_image_0000002797336521.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=043C082CA2B47F0F55E988ED83C4350FE53E952B2E1E6B5DC38F22F8C23B226B "点击放大")
+* 场景一：在主窗口界面先打开子窗口，然后在主窗口界面打开自定义弹窗。 此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
 
-  此时，两种自定义弹窗的层级都在主窗口之上，子窗口之下，且弹出位置在主窗口中间。
-* 场景二：在主窗口界面先打开子窗口，然后在子窗口界面打开自定义弹窗： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/j_6ngNKtTLqFAy6couV5Pg/zh-cn_image_0000002797336523.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=30CDD97EBC5CE55530FB88568B7492A09D8DC9F88CEA48F2EFC228BCC572ACEC "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/KLq1wgHmSFWtp2b_aupixg/zh-cn_image_0000002767936596.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B926B6C0C4E517037895E0AC43BD9EFF28576F1D547375ED6A4E5F48A990FE62 "点击放大")
+* 场景二：在主窗口界面先打开子窗口，然后在子窗口界面打开自定义弹窗： 此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
 
-  此时，两种自定义弹窗的层级都在子窗口之上，且弹出位置在子窗口中间。
-* 场景三：在主窗口界面通过一次点击操作，先打开子窗口，然后在一个setTimeout的延时后打开自定义弹窗。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0TIbSoVyTiqotsLAs_T9Aw/zh-cn_image_0000002797336543.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F8B724B3B7561182BB496B09D684C44C71737481C6E7D05D474075F2B28F65 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2f-xQRqwTsWvTVawu8Thow/zh-cn_image_0000002768056596.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=1699C7CB14EA404353A759DB039CDE53067E2ADBF9B0A4130D4D7405652A93B6 "点击放大")
-
-  此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
+* 场景三：在主窗口界面通过一次点击操作，先打开子窗口，然后在一个setTimeout的延时后打开自定义弹窗。 此时，基础自定义弹窗的层级在主窗口之上，子窗口之下，且弹出位置在主窗口中间；全局自定义弹窗的层级在子窗口之上，且弹出位置在子窗口中间。
 
 以下是部分核心代码：
 
@@ -114,11 +110,11 @@
            // 设置子窗口加载页
             windowClass.setUIContent('pages/SubWindowPage', () => {
             });
-           // 设置子窗口左上角坐标
+      // 设置子窗口左上角坐标
             windowClass.moveWindowTo(100, 1800);
            // 设置子窗口大小
             windowClass.resize(800, 800);
-            // 展示子窗口
+         // 展示子窗口
             windowClass.showWindow();
           } catch (err) {
             console.error(`failed to create subWindow Cause:${err}`);
@@ -168,7 +164,7 @@ export default class EntryAbility extends UIAbility {
 
   onWindowStageCreate(windowStage: window.WindowStage): void {
     AppStorage.setOrCreate('windowStage', windowStage);
-   // Main window is created, set main page for this ability
+  // Main window is created, set main page for this ability
     hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onWindowStageCreate');
 
     windowStage.loadContent('pages/Index', (err) => {
@@ -181,7 +177,7 @@ export default class EntryAbility extends UIAbility {
   }
 
   onWindowStageDestroy(): void {
-  // Main window is destroyed, release UI related resources
+   // Main window is destroyed, release UI related resources
     hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onWindowStageDestroy');
   }
 
@@ -261,12 +257,12 @@ export class SubWindowManager {
           return;
         }
         try {
-         // 设置子窗口加载页
+       // 设置子窗口加载页
           windowClass.setUIContent('pages/SubWindowPage', () => {
           });
-         // 设置子窗口左上角坐标
+        // 设置子窗口左上角坐标
           windowClass.moveWindowTo(100, 1800);
-        // 设置子窗口大小
+         // 设置子窗口大小
           windowClass.resize(800, 800);
          // 展示子窗口
           windowClass.showWindow();
@@ -367,7 +363,7 @@ struct Index {
           // 获取主窗口ID
             let windowStage = AppStorage.get('windowStage') as window.WindowStage;
             let mainWindowID: number = windowStage.getMainWindowSync().getWindowProperties().id;
-          // 将焦点从主窗口转移到子窗口
+         // 将焦点从主窗口转移到子窗口
             let promise = window.shiftAppWindowFocus(mainWindowID, subWindowID);
             promise.then(() => {
               OMDialog.instance.open();
@@ -384,7 +380,7 @@ struct Index {
             window.findWindow('ResizeSubWindow');
             setTimeout(() => {
               let subWindowID: number = window.findWindow('ResizeSubWindow').getWindowProperties().id;
-             // 获取主窗口ID
+              // 获取主窗口ID
               let windowStage = AppStorage.get('windowStage') as window.WindowStage;
               let mainWindowID: number = windowStage.getMainWindowSync().getWindowProperties().id;
             // 将焦点从子窗口转移到主窗口
@@ -550,10 +546,10 @@ struct SubWindowPage {
             try {
               window.findWindow('ResizeSubWindow');
               let subWindowID: number = window.findWindow('ResizeSubWindow').getWindowProperties().id;
-            // 获取主窗口ID
+           // 获取主窗口ID
               let windowStage = AppStorage.get('windowStage') as window.WindowStage;
               let mainWindowID: number = windowStage.getMainWindowSync().getWindowProperties().id;
-            // 将焦点从主窗口转移到子窗口
+           // 将焦点从主窗口转移到子窗口
               let promise = window.shiftAppWindowFocus(mainWindowID, subWindowID);
               promise.then(() => {
                 OMDialog.instance.open();
@@ -570,10 +566,10 @@ struct SubWindowPage {
               window.findWindow('ResizeSubWindow');
               setTimeout(() => {
                 let subWindowID: number = window.findWindow('ResizeSubWindow').getWindowProperties().id;
-                // 获取主窗口ID
+               // 获取主窗口ID
                 let windowStage = AppStorage.get('windowStage') as window.WindowStage;
                 let mainWindowID: number = windowStage.getMainWindowSync().getWindowProperties().id;
-               // 将焦点从子窗口转移到主窗口
+            // 将焦点从子窗口转移到主窗口
                 let promise = window.shiftAppWindowFocus(subWindowID, mainWindowID);
                 promise.then(() => {
                   OMDialog.instance.open();

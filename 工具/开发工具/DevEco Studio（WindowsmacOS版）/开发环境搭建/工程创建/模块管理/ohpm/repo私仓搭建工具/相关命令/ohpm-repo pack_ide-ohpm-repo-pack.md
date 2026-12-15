@@ -41,5 +41,5 @@ ohpm-repo pack D:\ohpm-repo
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/EA8l1RehR82PQNw6gzar7w/zh-cn_image_0000002792863492.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F43C75F26EEB73EE58C0B56DDA584DDAA7C298E7A11C8313A1C779ED2CB511 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Q-fBcF72RsaIESUDtomVEw/zh-cn_image_0000002792863492.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=D413EB876FE375048DABBD70432FBCFD1CB57965AC53DE7C3B4D851E062957D1 "单击放大")
 

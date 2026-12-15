@@ -52,7 +52,7 @@ struct StateValueChangePage {
 }
 ```
 
-观察日志输出this.message前后发生改变，日志输出如下：
+观察日志输出，this.message前后发生改变，日志输出如下：
 
 ```text
 message set before Hello World
@@ -69,7 +69,7 @@ message set after Welcome
 
 * [@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)的监听函数是否执行。
 * 如果状态变量为复杂类型且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-gettarget)来判断当前变量是否可观察。
-* 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理profiler调优能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#状态管理profiler调优能力)。
+* 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理Profiler调优能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#状态管理profiler调优能力)。
 
 ```TypeScript
 import { UIUtils } from '@kit.ArkUI';
@@ -135,7 +135,7 @@ struct Child {
 
 * ArkUI State泳道没有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/CbRBpdEhQJmAeN-e6b394w/zh-cn_image_0000002829706373.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E23056D5F9A0BA066AD95588760B7B027ECF84D630EC173A14FAEA249DFB3A1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JhOO0p75TqqLGv26t2qduA/zh-cn_image_0000002806144730.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=581878B182BBDDD0025191393B9438B1C06BAF4AF55AA10EDBE693394D895A28)
 
 需要注意，并非所有的类对象都需要被@Observed装饰。[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)装饰器会默认对复杂对象包装第一层代理，而对嵌套对象，则需要在内层对象的类声明上增加@Observed装饰。
 
@@ -204,7 +204,7 @@ struct InnerDisplay {
 
 * ArkUI State泳道有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/zZM9E8vlQDWIX7e6eiMgSA/zh-cn_image_0000002829746317.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D7FA4EBB2A76AF7129D485C8085F315A16D02E8B526A5247962D8BB77F46F1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ez7ELkhrQKmPPTmaBgLnZw/zh-cn_image_0000002834384489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=330A20D6D1D6814BC12BD90071F2C7C4758FBF795D5AA815629D8CBF9C18A5F6)
 
 **状态管理V2**
 
@@ -271,7 +271,7 @@ struct ObservabilityV2Page {
 
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0xGL2x87QlaRUDM9uYs-pw/zh-cn_image_0000002801306460.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D0FA34804D2E4C8BDE4B74E7679E63F2537900116B1BD925A5F25C74989C03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gTXtkd46QESj65x7VZPp8Q/zh-cn_image_0000002805984796.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4650309ED4A718F7DDEFBE55FE04C3D3E9B783C2030AEBE8083CDA0C6C885607)
 
 ### 第四步：数据源和被同步的对象是否有关联关系
 
@@ -316,7 +316,7 @@ struct Index {
       // 第二步：点击该Button，@ObjectLink info的@Watch的函数没有被触发
       // 日志打印：this.infos[0] hashcode: 993656661
       // this.infos[0]和@ObjectLink info不是同一个对象的引用，@State无法通知@ObjectLink刷新
-      Button('change first item value').onClick(() => {
+      Button('add first item value').onClick(() => {
         this.infos[0].value += '1';
         console.info(`this.infos[0] hashcode: ${util.getHash(this.infos[0])}`);
       })
@@ -385,7 +385,7 @@ struct ForEachSyncPage {
 
       // 第二步：点击该Button，@ObjectLink info的@Watch的函数被触发
       // 日志打印：this.infos[0] hashcode: 358024053
-      Button('change first item value')
+      Button('add first item value')
         .onClick(() => {
         this.infos[0].value += '1';
         hilog.info(DOMAIN, TAG, '%{public}s', `this.infos[0] hashcode: ${util.getHash(this.infos[0])}`);
@@ -408,7 +408,7 @@ struct InfoItemDisplay {
   aboutToAppear(): void {
     // 日志输出:
     // 首次创建： info is observed object, hashcode: 2026693567
-    // 点击Button('change first item value')，触发Child重建：info is observed object, hashcode: 358024053
+    // 点击Button('add first item value')，触发Child重建：info is observed object, hashcode: 358024053
     hilog.info(DOMAIN, TAG, '%{public}s', `info is ${UIUtils.getTarget(this.info) === this.info ? 'not observed object' :
       'observed object'}, hashcode: ${util.getHash(this.info)}`);
   }

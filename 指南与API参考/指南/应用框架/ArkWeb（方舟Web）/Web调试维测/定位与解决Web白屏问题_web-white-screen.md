@@ -98,7 +98,7 @@ Web页面出现白屏的原因众多，本文列举了若干常见白屏问题�
 
    （3）网络里面是否有资源加载时间特别长等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/WLjh1cJqSTiqwbspMjKP1Q/zh-cn_image_0000002801307238.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=009CE6F594846FB69C66DDE7610934275A62B71CAFB78A4DB721BD9F321CC6F9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/mjayHfCiR2-dYXD4tZcWuQ/zh-cn_image_0000002805985572.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E91DCAD67A37A52F765D89498B83A1E59A2CC134CACE591FB8CA4A3612E9DA)
 2. 检查控制台，确认是否存在因MixedContent策略或CORS策略导致的异常，或JS错误等。可参考[解决Web组件本地资源跨域问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-cross-origin)。为了提高安全性，ArkWeb内核禁止file协议和resource协议访问跨域请求。因此，在使用Web组件加载本地离线资源的时候，Web组件会拦截file协议和resource协议的跨域访问。Web组件无法访问本地跨域资源时，DevTools控制台会显示报错信息：
 
    ```txt
@@ -411,7 +411,7 @@ Web组件提供了自适应页面布局的能力，详情见[Web组件大小自�
 
 下面说明一下Web组件网络加载过程中的关键日志，正常情况下一个Web组件的加载过程应该包含这些关键节点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/A6aSFY2BQZ-ynofGzBHjqw/zh-cn_image_0000002801147292.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8850BBE69C63BE67DC5F7B61C52B0C012EAE5DD37CFF620507383DCB84936C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M7QJ4mezSzmjVKjmUT6Sxw/zh-cn_image_0000002834465255.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B60A3785ADBD2B1913C4177BCAA06873A637237BBC3BA56B97864A9DACFC4D)
 
 |日志关键字|说明|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------|

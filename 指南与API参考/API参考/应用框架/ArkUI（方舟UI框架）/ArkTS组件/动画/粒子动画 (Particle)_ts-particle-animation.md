@@ -697,7 +697,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
 >
 > * 当endAngle小于startAngle时（即结束角度小于起始角度时），会将当前较小的值作为新的起始角度，将较大的值作为新的结束角度。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/2nsVD4JRRsmV3MxgoO4yOw/zh-cn_image_0000002801309346.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFAF5326F44DE5383EF00B2025FD27498F744F06C28BC9FB875CBD1C688890C)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/cvShdG52SPif8PR0USDGpA/zh-cn_image_0000002834467365.png?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FCFA12EF348FF64D71E5D3E39F87347AF356AD696E8E5A5D3EB52C855A044F9)
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -937,7 +937,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ooRPFd-RSEe2jjJEhRz0nQ/zh-cn_image_0000002801149402.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79493A06D9A60AD0536B0D3532C784DDCE9582FBA064E628753DEBFD6F0DEC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0plLoUqCQn-RNF0QyqUeYg/zh-cn_image_0000002806147610.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED9BFF4169D3EA72A2AD02B32E58A1F594F1918F13F70C27FCF948E64C80570C)
 
 ### 示例2（图片初始化粒子）
 
@@ -1046,7 +1046,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/oE3CXtQvT3anQYSGVVqPOw/zh-cn_image_0000002829709255.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F02F9840F50CAE17E98BA702DD26C446066E59E75F0F1AB4D6B943C248398FBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WicWXHdyRmGIFRv1gX8CAA/zh-cn_image_0000002834387367.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=14D77D3D492918877829112E2F95674354A79F4CE1BE865ECF1E55F5475D3D5B)
 
 ### 示例3（粒子扰动场的干扰下运动轨迹发生变化）
 
@@ -1176,7 +1176,7 @@ struct ParticleExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CuY2GPbOQyK8aouJ04RDFQ/zh-cn_image_0000002829749201.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD9C98B657E80BFD2CDFBDE2504D953A6CF8289CCE75CA715664F582ECFC4CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/UoLdBuE4QES93gtdpLpBdg/zh-cn_image_0000002805987678.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B30673C65B9D1BCD8579F9F66619860D825139FABD630DEFF29C3EC21DD0B5)
 
 ### 示例4（调整粒子发射器位置）
 
@@ -1257,7 +1257,7 @@ struct ParticleExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/LHUPc2KURKi5mh7cAbGS-A/zh-cn_image_0000002801309348.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5AB2A83393A442DC9CD3791D7A36C7CEFC39A42239EBE7C391ABD97344DE3E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Buidx7mCQF2hb9Qb0jMsMg/zh-cn_image_0000002834467367.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=2273ECBBCA152252E8D938D92E05BA454FA5BE900E807E9FEBC74097603F0533)
 
 ### 示例5（环形发射器创建）
 
@@ -1346,7 +1346,7 @@ struct ParticleExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CsP2AcV4TPSt-PXmRhyGug/zh-cn_image_0000002801149404.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=430E247F17550C9831D420A821CEEDF0D651B18EAB4814600D65F71AF51C796E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/jHiQQ-uBTQOgnN5BXJdPCA/zh-cn_image_0000002806147612.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B38BEF29EA1809F99827D561FBB996768C2FBD14A0F398D933926FB39D4007B5)
 
 ### 示例6（环形发射器更新）
 
@@ -1464,7 +1464,7 @@ struct ParticleExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qtqaVR8TQPikX6uoWnrhjg/zh-cn_image_0000002829709257.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=763A606BFD4910EC6758D406D3D7BA45ED0BC864DD059874B0A4BCF82F02D946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/fAIPpg70R0S4ZDDcudCyng/zh-cn_image_0000002834387369.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF87134CC69A70BA55D2780E60D7AB0BFC5AB19B74F566AEC95FBDD7A4AE07CE)
 
 ### 示例7（设置波动场和速度场）
 
@@ -1595,5 +1595,5 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/FvfX2cfeTLeEaQqKlr4uQg/zh-cn_image_0000002829749203.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDEFC977BC48029A02B2824DD30F7C633115C730163566B94E434B8EB0AA5C6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4f2O9LHrRMam2w4iYKvbDA/zh-cn_image_0000002805987680.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDAAE97E555FC37B6C6E42FDE761FAE8211DFA003CF751F05916F353AA69529)
 

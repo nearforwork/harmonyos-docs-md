@@ -103,5 +103,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Wu4XLOSXTzWs4kviz-Zdmg/zh-cn_image_0000002829749619.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=19FB68040652AFAB9FDD9259E5044D3220B0B303567B746A68315BA43051F34B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/VLNwTRs7Qt2kh9Re1NbDtg/zh-cn_image_0000002805988094.png?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=51861B3BE0F26AD1F3E668E83747F82D1142DF5B07FABEE85112BC38E4BF6A45)
 

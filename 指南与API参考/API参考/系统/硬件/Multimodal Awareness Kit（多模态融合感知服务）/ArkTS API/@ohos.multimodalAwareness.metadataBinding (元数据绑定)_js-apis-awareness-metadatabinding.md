@@ -58,9 +58,9 @@ try {
 
 ## metadataBinding.on('operationSubmitMetadata')
 
-> phone 18+ | tablet 18+
+> phone | tablet
 
-on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<number>): void
+on(type: 'operationSubmitMetadata', bundleName: string, callback: Callback<int>): void
 
 订阅系统应用请求获取编码内容的事件。当系统应用（如截图）请求获取应用的编码内容时触发该事件，应用注册回调后，事件发生时通过回调通知应用。调用on()方法订阅事件后，必须在不再需要监听事件时调用off()方法取消订阅，释放监听资源。
 
@@ -106,9 +106,9 @@ try {
 
 ## metadataBinding.off('operationSubmitMetadata')
 
-> phone 18+ | tablet 18+
+> phone | tablet
 
-off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<number>): void
+off(type: 'operationSubmitMetadata', bundleName: string, callback?: Callback<int>): void
 
 取消订阅系统获取编码内容的事件。需先调用on('operationSubmitMetadata')方法订阅事件，未订阅时调用不产生效果。取消订阅后，应用将不再接收编码内容传递事件。
 

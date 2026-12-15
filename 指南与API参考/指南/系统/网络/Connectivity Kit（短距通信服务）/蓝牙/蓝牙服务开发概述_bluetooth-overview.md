@@ -22,7 +22,7 @@
 
 在蓝牙服务开发过程中，涉及两种维度的地址类型定义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/YK6GkNTtQLSVTcxoWPamAg/zh-cn_image_0000002829707377.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=33304DDEA44FFFAA0A4E2917B412E72C140B525320612A8FD55902488ABCF54E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/P0WBQeZ7SZmECBAJQqoVqA/zh-cn_image_0000002834385489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F1846A0AF5494F4FDB7D01B0508778994E7D19E2629B1A2349E7405DB36B0B)
 
 **图1** 蓝牙设备地址类型
 

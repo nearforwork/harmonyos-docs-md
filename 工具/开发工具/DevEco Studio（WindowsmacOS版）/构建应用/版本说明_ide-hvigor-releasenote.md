@@ -194,7 +194,7 @@
 
 如果历史工程的工程级build-profile.json5文件中signingConfigs下的name字段为空字符串，编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/LHjZynPnTUaYad7twQMgLQ/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=18ACA2D16B531C3310C70E3233C5DC8435263A3F59308C5E46BB7E41EDCA5B08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/DfBpc800QqeUhPXqgUBYqw/zh-cn_image_0000002792863806.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=9805B23FA0EC88B65A64373B14B74E06C928AABF83C67E481398538A5EF281DE)
 
 **适配指导**
 
@@ -221,7 +221,7 @@
 
 如果历史工程使用了Form卡片并且在卡片页面文件（form_config.json文件src字段对应的值）中直接或间接引用了HSP模块，则编译会报错，并提示相关文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/VueG43zgQnW0DQN9CxSrbQ/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261209T070901Z&HW-CC-Expire=31536000000&HW-CC-Sign=9889CB0452EB72406D48DF86541A60BD183BA1DDF6489FC60DC26E70CBBE54CA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/uDJGhjIGQwq5R5OtZ_Zeog/zh-cn_image_0000002821823713.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C9D37A8CE47C7F73C3329BD93E0AAE6FFB66362B06B0580C62675C4710CBD2E "单击放大")
 
 **适配指导**
 

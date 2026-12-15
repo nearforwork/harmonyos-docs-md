@@ -236,7 +236,7 @@ LLDB调试器具备以下功能特点：
 
     * PC上准备lldb，如windows系统则使用**lldb.exe**, 稍后将使用lldb与OH设备上的lldb-server远程连接进行调试。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/PSY5x5iHQ7iKw0-rVC019g/zh-cn_image_0000002829748485.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2533D58D725C8B34477B587AC2EA52A5AA5C6CA04645CB53B5DBCA5DEF1BDCAE)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/S3hGUCRzSOKb4LCinMsWrg/zh-cn_image_0000002805986960.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=359E1B92DE749D6D8301F38745B1C87A30789A919D21923A42ACA89F604FA3E3)
   * 设备状态与调试支持矩阵（分三种情况）：
 
     |设备状态|调试支持范围|lldb-server部署路径|

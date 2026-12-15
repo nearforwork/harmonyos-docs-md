@@ -121,7 +121,7 @@ module.json5配置文件包含以下标签。
 |description|标识当前Module的描述信息，开发者可以通过该标签描述当前模块的功能与作用，取值为长度不超过255字节的字符串，可以采用字符串资源索引格式。|字符串|该标签可缺省，缺省值为空。|
 |mainElement|标识当前Module的入口UIAbility名称，取值为长度不超过255字节的字符串，详情请参考配置应用图标和名称中的[配置优先级和生成策略](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/layered-image#配置优先级和生成策略)。|字符串|该标签可缺省，缺省值为空。|
 |[deviceTypes](#devicetypes标签)|标识当前Module可以运行在哪类设备上。 **说明：** 当存在多个模块时，各模块的配置可以不同，但都必须包含将要安装的设备类型，以确保正常运行。|字符串数组|该标签不可缺省。|
-|deliveryWithInstall|标识当前Module是否在用户主动安装的时候安装，即该Module对应的HAP/HSP是否跟随应用一起安装。 - true：跟随应用一起安装。 - false：不跟随应用一起安装。通过[按需分发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall_arkts)的方式安装。|布尔值|当前Module类型为HAP或HSP时，该标签不可缺省。|
+|deliveryWithInstall|标识当前Module是否在用户主动安装的时候安装，即该Module对应的HAP/HSP是否跟随应用一起安装。 - true：跟随应用一起安装。 - false：不跟随应用一起安装。通过[按需分发](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall-arkts)的方式安装。|布尔值|当前Module类型为HAP或HSP时，该标签不可缺省。|
 |installationFree|标识当前Module是否支持免安装特性。 - true：表示支持免安装特性，且符合免安装约束。 - false：表示不支持免安装特性。|布尔值|该标签可缺省。该标签在编译构建时自动生成，手动配置不生效。 **说明：** 当[bundleType](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file#配置文件标签)为元服务时，该标签自动配置为true。反之，该标签自动配置为false。|
 |virtualMachine|标识当前Module运行的目标虚拟机类型，供云端分发使用，如应用市场和分发中心。如果目标虚拟机类型为ArkTS引擎，则其值为"ark+版本号"。|字符串|该标签可缺省，手动配置不生效，由编译构建时自动生成。|
 |[pages](#pages标签)|标识当前Module的profile资源，用于列举每个页面信息，取值为长度不超过255字节的字符串。|字符串|该标签可缺省，缺省值为空。|

@@ -46,7 +46,7 @@
      @State isShow: boolean = false; // 控制半模态弹窗
      @State showType: number = 0; // 0没有弹窗，1竖屏弹窗打开，2横屏弹窗打开
      @State matches: boolean = false; // false竖屏
-     // 监听横屏事件，mediaquery.matchMediaSync接口已废弃，建议使用this.getUIContext().getMediaQuery().matchMediaSync()来获取
+   // 监听横屏事件，mediaquery.matchMediaSync接口已废弃，建议使用this.getUIContext().getMediaQuery().matchMediaSync()来获取
      listener = this.getUIContext().getMediaQuery().matchMediaSync('(orientation: landscape)');
      dialogController: CustomDialogController | null = new CustomDialogController({
        builder: CustomDialogExample(),
@@ -66,13 +66,13 @@
      ChangeWindow() {
        if (this.showType !== 0) {
          if (this.matches) {
-           // 横屏时，关闭竖屏弹窗，打开横屏弹窗
+          // 横屏时，关闭竖屏弹窗，打开横屏弹窗
            this.isShow = false;
            if (this.dialogController != null) {
              this.dialogController.open();
            }
          } else {
-           // 竖屏时，关闭横屏弹窗，打开竖屏弹窗
+         // 竖屏时，关闭横屏弹窗，打开竖屏弹窗
            this.isShow = true;
            if (this.dialogController != null) {
              this.dialogController.close();
@@ -87,10 +87,10 @@
      }
 
      aboutToAppear(): void {
-       // 注册回调
+     // 注册回调
        let portraitFunc = (mediaQueryResult: mediaquery.MediaQueryResult): void =>
        this.onPortrait(mediaQueryResult);
-       // 绑定回调函数
+      // 绑定回调函数
        this.listener.on('change', portraitFunc);
      }
 
@@ -140,14 +140,14 @@
   .onClick(() => {
                 this.title = '子集标题';
                 this.getUIContext()?.animateTo({
-                  duration: 800, // 动画持续时间，单位为毫秒。
-                  curve: Curve.EaseOut, // 动画曲线。
-                  playMode: PlayMode.Normal, // 动画播放模式，默认播放完成后重头开始播放。  默认值：PlayMode.Normal
+                  duration: 800,// 动画持续时间，单位为毫秒。
+                  curve: Curve.EaseOut,// 动画曲线。
+                  playMode: PlayMode.Normal, // 动画播放模式，默认播放完成后重头开始播放。 默认值：PlayMode.Normal
                   onFinish: () => {
                     console.info('play end');
                   }
                 }, () => {
-                  // 指定显示动效的闭包函数，在闭包函数中导致的状态变化系统会自动插入过渡动画。
+                 // 指定显示动效的闭包函数，在闭包函数中导致的状态变化系统会自动插入过渡动画。
                   this.flag = !this.flag;
                 });
               });
@@ -162,7 +162,7 @@
           .translate(this.flag ? { x: 0 } : { x: this.translateX })
           .onAreaChange((oldValue: Area, newValue: Area) => {
             console.info('testTag', `获取到oldValue、newValue:${oldValue.width}、${newValue.width}`);
-            // 适配其他尺寸设备时，使用onAreaChange获取宽度，动画的移动尺寸直接取弹窗的宽度。
+          // 适配其他尺寸设备时，使用onAreaChange获取宽度，动画的移动尺寸直接取弹窗的宽度。
             this.translateX = newValue.width as number;
           });
   ```
@@ -205,12 +205,12 @@ struct SheetDemo {
               this.getUIContext()?.animateTo({
                 duration: 800, // 动画持续时间，单位为毫秒。
                 curve: Curve.EaseOut, // 动画曲线。
-                playMode: PlayMode.Normal, // 动画播放模式，默认播放完成后重头开始播放。  默认值：PlayMode.Normal
+                playMode: PlayMode.Normal,// 动画播放模式，默认播放完成后重头开始播放。 默认值：PlayMode.Normal
                 onFinish: () => {
                   console.info('play end');
                 }
               }, () => {
-                // 指定显示动效的闭包函数，在闭包函数中导致的状态变化系统会自动插入过渡动画。
+               // 指定显示动效的闭包函数，在闭包函数中导致的状态变化系统会自动插入过渡动画。
                 this.flag = !this.flag;
               });
             });
@@ -230,7 +230,7 @@ struct SheetDemo {
         .translate(this.flag ? { x: 0 } : { x: this.translateX })
         .onAreaChange((oldValue: Area, newValue: Area) => {
           console.info('testTag', `获取到oldValue、newValue:${oldValue.width}、${newValue.width}`);
-          // 适配其他尺寸设备时，使用onAreaChange获取宽度，动画的移动尺寸直接取弹窗的宽度。
+         // 适配其他尺寸设备时，使用onAreaChange获取宽度，动画的移动尺寸直接取弹窗的宽度。
           this.translateX = newValue.width as number;
         });
       };
@@ -303,10 +303,6 @@ struct SheetBuilder2 {
 }
 ```
 
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/_SfW1ajZRgKb_wc6u_ykwQ/zh-cn_image_0000002798605250.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=677439199CB0B85FA5C466E75CAB9EB71236CA920B675B3F4B9B1BBC166EF9E9 "点击放大")
-
 **Q：通过windowStage.createSubWindow创建应用子窗口，在该子窗口中给组件绑定bindSheet，点击该组件主窗口没有显示半模态窗口。如何在子窗口为主窗口打开半模态弹窗？**
 
 **A：**出现问题现象所示的效果，是由于bindSheet绑定在了子窗口的组件，因此半模态弹窗只会出现在子窗口中。为了解决该问题，有如下两种方案：
@@ -329,9 +325,9 @@ struct SheetBuilder2 {
    @Component
    struct Index {
      private CreateSubWindow() {
-       // 获取windowStage
+      // 获取windowStage
        windowStage_ = AppStorage.get('windowStage');
-       // 创建应用子窗口。
+      // 创建应用子窗口。
        if (windowStage_ == null) {
          console.error('Failed to create the subwindow. Cause: windowStage_ is null');
        } else {
@@ -343,7 +339,7 @@ struct SheetBuilder2 {
            }
            sub_windowClass = data;
            console.info(`Succeeded in creating the subwindow. Data: ${data}`);
-           // 子窗口创建成功后，设置子窗口的位置、大小及相关属性等。
+         // 子窗口创建成功后，设置子窗口的位置、大小及相关属性等。
            sub_windowClass.moveWindowTo(30, 300, (err: BusinessError) => {
              let errCode: number = err.code;
              if (errCode) {
@@ -360,7 +356,7 @@ struct SheetBuilder2 {
              }
              console.info('Succeeded in changing the window size.');
            });
-           // 为子窗口加载对应的目标页面。
+          // 为子窗口加载对应的目标页面。
            sub_windowClass.setUIContent('pages/Page', (err: BusinessError) => {
              let errCode: number = err.code;
              if (errCode) {
@@ -368,7 +364,7 @@ struct SheetBuilder2 {
                return;
              }
              console.info('Succeeded in loading the content.');
-             // 显示子窗口。
+          // 显示子窗口。
              (sub_windowClass as window.Window).showWindow((err: BusinessError) => {
                let errCode: number = err.code;
                if (errCode) {
@@ -387,7 +383,7 @@ struct SheetBuilder2 {
      }
 
      private destroySubWindow() {
-       // 销毁子窗口。当不再需要子窗口时，可根据具体实现逻辑，使用destroy对其进行销毁。
+     // 销毁子窗口。当不再需要子窗口时，可根据具体实现逻辑，使用destroy对其进行销毁。
        (sub_windowClass as window.Window).destroyWindow((err: BusinessError) => {
          let errCode: number = err.code;
          if (errCode) {
@@ -531,7 +527,7 @@ struct SheetBuilder2 {
            .padding(10)
            .margin({top: 15})
            .onClick(() => {
-             // 发送事件，在主窗口打开半模态弹窗
+           // 发送事件，在主窗口打开半模态弹窗
              emitter.emit('OpenBindSheet');
            });
        }
@@ -591,9 +587,9 @@ struct SheetBuilder2 {
    @Component
    struct Index {
      private CreateSubWindow() {
-       // 获取windowStage
+      // 获取windowStage
        windowStage_ = AppStorage.get('windowStage');
-       // 1.创建应用子窗口
+      // 1.创建应用子窗口
        if (windowStage_ == null) {
          console.error('Failed to create the subwindow. Cause: windowStage_ is null');
        } else {
@@ -605,7 +601,7 @@ struct SheetBuilder2 {
            }
            sub_windowClass = data;
            console.info(`Succeeded in creating the subwindow. Data: ${data}`);
-           // 2.子窗口创建成功后，设置子窗口的位置、大小及相关属性等
+          // 2.子窗口创建成功后，设置子窗口的位置、大小及相关属性等
            sub_windowClass.moveWindowTo(55, 300, (err: BusinessError) => {
              let errCode: number = err.code;
              if (errCode) {
@@ -622,7 +618,7 @@ struct SheetBuilder2 {
              }
              console.info('Succeeded in changing the window size.');
            });
-           // 3.为子窗口加载对应的目标页面
+         // 3.为子窗口加载对应的目标页面
            sub_windowClass.setUIContent('pages/subwindow2', (err: BusinessError) => {
              let errCode: number = err.code;
              if (errCode) {
@@ -630,7 +626,7 @@ struct SheetBuilder2 {
                return;
              }
              console.info('Succeeded in loading the content.');
-             // 4.显示子窗口
+            // 4.显示子窗口
              (sub_windowClass as window.Window).showWindow((err: BusinessError) => {
                let errCode: number = err.code;
                if (errCode) {
@@ -649,7 +645,7 @@ struct SheetBuilder2 {
      }
 
      private destroySubWindow() {
-       // 5.销毁子窗口，当不再需要子窗口时，可根据具体实现逻辑，使用destroy对其进行销毁
+      // 5.销毁子窗口，当不再需要子窗口时，可根据具体实现逻辑，使用destroy对其进行销毁
        (sub_windowClass as window.Window).destroyWindow((err: BusinessError) => {
          let errCode: number = err.code;
          if (errCode) {

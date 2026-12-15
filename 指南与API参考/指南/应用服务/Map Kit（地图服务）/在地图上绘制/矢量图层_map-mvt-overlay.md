@@ -6,7 +6,7 @@
 
 6.0.0(20)开始，支持矢量图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qx_n8hwISfCFAuZAN1zWqQ/zh-cn_image_0000002829708147.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=5844AD9A74AC1191581E2E85475B3333F1EE9D6B1CABDCD98FCBFAAABE7FF87F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/e_f-Aj8tRvC299gtGuMhRA/zh-cn_image_0000002834386251.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C74CBC8C8F1954C9F201E9DD9C72140872EA2063D127D2A1940F678FD1731F2 "单击放大")
 
 ## 接口说明
 

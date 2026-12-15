@@ -1,5 +1,7 @@
 # 使用DES对称密钥加解密(C/C++)
 
+从API版本20开始，支持DES算法。
+
 对应的算法规格请查看[对称密钥加解密算法规格：DES](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryption-decryption#des)。
 
 ## 在CMake脚本中链接相关动态库

@@ -50,7 +50,7 @@
        }
      }
 
-    // 关闭popup
+     // 关闭popup
      public closePopup() {
        if (this.promptAction != null) {
          this.promptAction.closePopup(this.contentNode)
@@ -160,7 +160,7 @@
              .fontWeight(500)
              .lineHeight(19)
              .onClick(() => {
-             // 更新popup内容样式
+               // 更新popup内容样式
                params.promptActionClass.updatePopup({
                  enableArrow: false,
                });
@@ -195,10 +195,10 @@
      private uiContext: UIContext = this.getUIContext();
      private promptAction: PromptAction = this.uiContext.getPromptAction();
      private promptActionClass: PromptActionClass = new PromptActionClass();
-     private targetId: string | number = 0;// 目标组件id
+     private targetId: string | number = 0; // 目标组件id
      private contentNode: ComponentContent<Object> =
        new ComponentContent(this.uiContext, wrapBuilder(buildText),
-         new Params(this.title, this.text, this.promptActionClass));// 初始化自定义popup组件
+         new Params(this.title, this.text, this.promptActionClass)); // 初始化自定义popup组件
      private options: PopupCommonOptions = { enableArrow: true, autoCancel: false };
 
      build() {
@@ -220,7 +220,7 @@
                this.promptActionClass.setOptions(this.options);
                this.promptActionClass.setIsPartialUpdate(false);
                this.promptActionClass.setTarget({ id: this.targetId });
-             // 打开popup
+               // 打开popup
                this.promptActionClass.openPopup();
              })
          }
@@ -243,7 +243,7 @@
            Text('给文本二加气泡')
              .fontColor('#0A59F7')
              .onClick(() => {
-             // 指定组件ID
+               // 指定组件ID
                let targetId = 'column2';
                if (targetId == undefined) {
                  this.targetId = 0;
@@ -277,7 +277,7 @@
            Text('给文本一加气泡')
              .fontColor('#0A59F7')
              .onClick(() => {
-              // 指定组件ID
+             // 指定组件ID
                let targetId = 'column1';
                if (targetId == undefined) {
                  this.targetId = 0;
@@ -309,8 +309,4 @@
      }
    }
    ```
-
-运行效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/EJreVGEPTROsb1ARZ7_H2w/zh-cn_image_0000002772679736.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19057759808A410C4C4AD2F4ED67E7E3D20C5A564E3B075ECA1B9CA4207BF24 "点击放大")
 

@@ -187,7 +187,7 @@ I/O error: video decode failed.
 
 2. 视频码流数据不完整或损坏，网络不稳定导致关键帧数据缺失，解码器无法正常启动或持续解码。
 
-   例如：当播放流媒体，HLS返回HTML分片（content-Type:text/html）时，错误信息：errorCode 5400103, errorMsg IO Error: DEM_PARSE_ERR-unkown error, media data source error unknow, video/avc.
+   例如：当播放流媒体，HLS返回HTML分片（content-Type:text/html）时，错误信息：errorCode 5400103, errorMsg IO Error: DEM_PARSE_ERR-unknown error, media data source error unknown, video/avc.
 3. 解码器状态异常，在错误状态下调用了start/reset等操作，或底层HDI（Hardware Device Interface）驱动资源不足/异常导致解码失败。
 
 **处理步骤**

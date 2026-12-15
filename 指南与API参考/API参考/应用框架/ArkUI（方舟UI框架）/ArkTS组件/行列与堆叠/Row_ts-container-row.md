@@ -268,7 +268,7 @@ struct RowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zfFTmRGsQ4Kn-78hgrXSyA/zh-cn_image_0000002801148942.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=94884A4C864F9BC5136AF1255BC1AF1094621CB47BB603928C3F050D9D96B9F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/VoDFMhynQ9qQ5P6ZVn5m3w/zh-cn_image_0000002806147148.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEAA24CD7DF08CD541D69DD40E856EEC631B1FC4169E47281278CE276941EBC)
 
 ### 示例2（设置反转属性）
 
@@ -300,5 +300,5 @@ struct RowReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/s2PjItaDR5S3SpemrEBDfw/zh-cn_image_0000002829708797.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7E17820C7567CA42564D279ED5BEEC0E94B2732559D84D8DEAEE4DDB86E2CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ujIYOcz7TTSep5Cly8aGxg/zh-cn_image_0000002834386909.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DF651528F11BDD00C5AB1D5A116B81C7D574895D70795D247E2FE3057C49B0)
 

@@ -43,8 +43,8 @@
 |AVCastController|sendControlCommand(command: AVCastControlCommand, callback: AsyncCallback<void>): void|投播会话的控制接口，用于进行投播中的各种播控指令。|
 |AVCastController|prepare(item: AVQueueItem, callback: AsyncCallback<void>): void|准备播放，进行资源加载和缓冲，不会触发真正的播放。|
 |AVCastController|start(item: AVQueueItem, callback: AsyncCallback<void>): void|开始播放媒体资源。|
-|AVCastController|processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void>|提供DRM资源所需的秘钥。|
-|AVCastController|on(type: 'keyRequest', callback: KeyRequestCallback): void|注册DRM秘钥请求的回调。|
+|AVCastController|processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void>|提供DRM资源所需的密钥。|
+|AVCastController|on(type: 'keyRequest', callback: KeyRequestCallback): void|注册DRM密钥请求的回调。|
 |AVCastController|on(type: 'playbackStateChange', filter: Array<string> | 'all', callback: (state: AVPlaybackState) => void): void|注册播放状态变化的回调。|
 |AVCastController|on(type: 'mediaItemChange', callback: Callback<AVQueueItem>): void|注册当前播放内容更新的回调，返回当前播放的内容的信息。|
 

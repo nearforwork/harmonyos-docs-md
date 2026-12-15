@@ -10,7 +10,7 @@
 
 **播放状态变化示意图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/OKWKVYp8ToipHhajd_Tf_A/zh-cn_image_0000002801307740.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA524D52B6E484A218E1D4C7369BC915D7CA1025B0FAE35B1CB94B479075FF65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/aSh21NfrQzeayIcK3G9rkA/zh-cn_image_0000002834465751.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C70BC1BC719D0A8AF58F802F4ABE615D053F787618920D54C99910F953210E)
 
 ## 开发建议
 

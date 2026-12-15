@@ -58,9 +58,6 @@
   }
   ```
 
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/E0lD7dPvRAuOZKfyBrOTbg/zh-cn_image_0000002801204549.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8311A9060E3A56727AFECB9C94A6826AEC7B85240A34E589A91BB2DDD415EEB "点击放大")
 * 方案二：安全区域拓展实现沉浸式。 Tabs的expandSafeArea属性具有默认值，默认对底部导航条实现沉浸式效果，本文设置expandSafeArea属性为expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])，将组件的安全区域延伸至状态栏和导航条区域，同时保持子组件在安全区内布局，对子组件TabContent设置expandSafeArea时，可实现对指定页签内容实现沉浸式。代码如下：
 
   ```ts
@@ -112,9 +109,6 @@
   }
   ```
 
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/adDgmF4CQ9GQRO4tiCLvdQ/zh-cn_image_0000002771924890.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=6590536212C609D5AAC0D2A012B003D27F5125F6F1E3319EDEE283EB9FA57EB1 "点击放大")
 * 方案三：设置页面沉浸。 对Tabs组件设置ignoreLayoutSafeArea属性并设置高度为LayoutPolicy.matchParent，页面背景与布局均扩展至顶部状态栏和底部导航条。代码如下：
 
   ```ts
@@ -227,9 +221,6 @@
      };
      ```
 
-     参考图如下所示：
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MOFM9EB5TCuPOtrSuCbdag/zh-cn_image_0000002771925790.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B0A26ED6F1DAE7F853D54C502E17CD3EEF69DCAF7312E06E856B92E4206923 "点击放大")
 * 方案四：设置窗口沉浸。 调用aboutToAppear，在执行build()函数前，设置主窗为沉浸式布局，可实现对整个应用实现沉浸式效果。代码如下：
 
   ```ts
@@ -301,10 +292,6 @@
   ```
 
   避让操作与方案三类似，不再赘述。
-
-  参考图如下所示：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2q42LhfFRiCLx2Qnk_KulA/zh-cn_image_0000002801085839.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FB66CEDA8852406444A017C94FC1B4AC9EFF31E4918D63508979B0C66F7141 "点击放大")
 
 **Q：设置沉浸式时，如何将TabBar隐藏？**
 

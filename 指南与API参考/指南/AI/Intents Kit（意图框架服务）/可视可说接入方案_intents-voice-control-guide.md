@@ -31,7 +31,7 @@ HarmonyOS可视可说能力分为系统级和接入式两种方案，开发者�
 
 可视可说适配的整体交互流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/lOPaVrWmSlShoVnFjlfHMw/zh-cn_image_0000002829748399.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE4C8BF7DA7EC33023AEBB71FA5304AE65B16A052A943695E6E28CAF9853186)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/yXWkF3L6QMuL7pKqGwxX4Q/zh-cn_image_0000002805986874.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F25BD5FF59BE43BF45CB90C0BC0C91F8157E152624E8F45006DBE61C01FB5B)
 
 1. **初始化**：用户唤醒语音助手后，语音助手通过Intents Kit向应用建立连接。
 2. **查询支持状态**：语音助手通过Intents Kit向应用查询当前页面是否支持可视可说。

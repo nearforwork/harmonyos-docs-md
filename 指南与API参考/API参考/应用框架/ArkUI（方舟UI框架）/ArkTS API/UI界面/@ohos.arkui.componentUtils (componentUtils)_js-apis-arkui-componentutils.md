@@ -250,5 +250,5 @@ struct Utils {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/a9DFRbhtQre0li0OVwKHsA/zh-cn_image_0000002829748505.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4070350CF231485AC31CC58C9AD737F1EC400E4CF03334B97728DA3EDC23C1F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/VeZBZdX1Rjir6JTUt4tHOw/zh-cn_image_0000002805986980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68DAB3715EAA7984B39E66ECC06779F2F55ADAAB8908A03AE3511BBF535BE90)
 

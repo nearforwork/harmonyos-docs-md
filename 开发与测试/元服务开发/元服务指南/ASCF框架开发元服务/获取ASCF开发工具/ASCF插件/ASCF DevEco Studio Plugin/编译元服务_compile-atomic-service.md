@@ -2,7 +2,7 @@
 
 开发者点击右上角运行按钮，就可以自动编译运行元服务。重新构建也会重新编译元服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/KSepV3D8Syy3UZE4XXITRg/zh-cn_image_0000002829236963.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6968CC716D3FE6DFEBDF20B44F10D485A0CEB60349583316CD657947C6D3E88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/xKxg2sI5SHCv65B0zl1ioA/zh-cn_image_0000002835582835.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BAD7A2F24EDD420DD75969FA586CDA58024E487AFD33D10F0EE2E19DA00EB9)
 
 ## ASCF构建产物说明
 
@@ -10,7 +10,7 @@ ASCF构建后会将ascf/ascf_src的内容编译到entry/src/main/resources/rawfi
 
 然后使用hvigor，在release模式下将项目编译为APP包（默认保存位置为build/outputs/default/AscfTodo-default-signed.app）。在debug模式下将项目编译为HAP/HSP（如果存在分包，主包默认保存位置在entry/build，分包默认保存位置在ascf_build/subPkgName/build下面的HAP和HSP）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/kQFA4LWTS_ell_-yaE4aXA/zh-cn_image_0000002829117029.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2919FC42BC3EFC1B61007DEDE157563F4D545CDB8CD8471E9FBD6135D5D3FCB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/MrtZc4maQP6dP0CXDsYZSQ/zh-cn_image_0000002807143190.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B72F2411918BB7E71CBC5AD500608B3E3A76CCE387752ED5EBC28B740055F2A)
 > 说明
 >
 > * ASCF构建产物为HarmonyOS元服务的HAP/HSP/APP包，产物遵循HarmonyOS的[注意事项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-compile-build)。
@@ -21,7 +21,7 @@ ASCF构建后会将ascf/ascf_src的内容编译到entry/src/main/resources/rawfi
 
 控制编译元服务的行为，可以通过修改项目根路径下hvigorfile.ts文件中plugins字段的ascfPlugin方法中添加参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/b3AM_uMJQgKHSIT0bqeSTA/zh-cn_image_0000002800717092.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65F214AB682BAE1A7FC4CA78621F9FD0B74020FB9F9191EBBE7CCC06862314B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/ojpo9S0-RDCi4kWTKABEQA/zh-cn_image_0000002807303124.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F1EA9C8B00B229E06B2632703B46FE8A71B8F89D8B290B1A57B6C618D620698)
 
 使用参数可以参考[命令行指令选项](https://developer.huawei.com/consumer/cn/doc/atomic-guides/run-ascf-cli#命令行指令选项)。
 > 注意

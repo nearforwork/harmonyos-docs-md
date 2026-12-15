@@ -4,7 +4,7 @@
 
 对于用户可点击等操作的任何按钮，如果不是文本类控件，则须通过给出标注信息，包括用户自定义的控件中的虚拟按钮区域，否则可能会导致屏幕朗读用户无法完成对应的功能。此类控件在进行标注时，标注文本不要包含控件类型、"单指双击即可打开"之类的字符串，此部分指引由屏幕朗读根据控件类型、控件状态，并结合用户是否开启了"新手指引"自动追加朗读。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/pc-ShrynTA-ZQGITZ9wbOA/zh-cn_image_0000002829746043.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=708A29D17E50FFA7CCF310D9F012EB985FF6BBA85D24AA64A77298B799207713)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/cYGyIptZSsSyZp8gmPSk2g/zh-cn_image_0000002834384215.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=996DDD9F29D63AB80C248CC4B8EAE5434E6F7CC82D507B721D13DC75227067D5)
 
 ## 开发流程
 

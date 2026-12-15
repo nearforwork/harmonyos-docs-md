@@ -88,9 +88,9 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 **响应行为**
 
-应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有"更多"选项。单击"更多"选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameter中，也会传入如下标签：
+应用进行右键菜单注册后，在文件管理器通过右键操作拉起菜单，该菜单中会有"更多"选项。单击"更多"选项后，会出现注册后的menuItem列表，单击任意一个选项后，文件管理器默认通过startAbility的方式拉起三方应用，除了指定三方应用的包名和Ability名之外，want中的parameters中，也会传入如下标签：
 
-**表3** want中parameter标签说明
+**表3** want中parameters标签说明
 
 |参数名|值|类型|
 |:----------|:----------------------------------------------------------------|:----|
@@ -193,5 +193,5 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IMuIlgdJQBOa9qtTubhm3g/zh-cn_image_0000002829745981.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CB34A38AE0CDB073EB28C20DC4A630DD857AFE4493ABAC1CF1EA9CF43F7B66C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yN13sUduSViR4bwfSslJHA/zh-cn_image_0000002834384153.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CAA378A84A40E82F304DED140A17E2D7EA9BBB798FEC3ECA172A43891E15E7)
 

@@ -10,7 +10,7 @@
 
 在瀑布流常见开发场景中，主要实现方式类似下图布局效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/kaYTqvaSRYG1clEtJR8W5g/zh-cn_image_0000002801306646.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=453B4FBCCFF78CBFDD96DAAEB7249C525581EA984C8C4131825E6D9D63DA843D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/axZmhboaTae5iSvExdc1xg/zh-cn_image_0000002805984982.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AD3E6B42019ACAD7AC3D2E7C22D8DD5690D5A36FE3871F54F68B73035B37D1D)
 
 为了实现上图中分组参差不齐的效果，首先需要创建多个SectionOptions，并重写其中的[onGetItemMainSizeByIndex()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow#sectionoptions12对象说明)方法的返回值。完整代码如下：
 
@@ -157,7 +157,7 @@ export struct CustomItemHeightPage {
 
 在某些开发场景中，开发者可能希望WaterFlow向上滑动时，部分内容先跟随滑动，随后吸附于顶部。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/lI_2ofhARgu7SyTMGnyMUw/zh-cn_image_0000002801146704.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=348581ECDC5AD68290CCBA33E7D680FEBE0ED4181B72FC9E3FE02E8423B6F405)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DiqXn7PSQh-tB8fcei1RAA/zh-cn_image_0000002834464669.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C015D9DA399CD84F297C8CDB34AFA29562988D62798DF47200893ABE740488)
 
 为了实现上图效果，需在WaterFlow分组中需为吸顶的部分预留位置，并监听瀑布流滚动事件。吸顶部分依据瀑布流滑动后的偏移量设置位置，实现与瀑布流同步滚动；吸顶部分达到顶部后固定不动。完整代码如下：
 
@@ -254,7 +254,7 @@ export struct StickyPage {
 
 在某些开发场景中，开发者可能想要在瀑布流停止滑动时播放其中的视频，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/XKI4BjIKTX-Nz64ejAvD1g/zh-cn_image_0000002829706561.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=1682A134EE6771F1F24E652176F1E00A85A8390ACDD8C2A1298BE279F10298D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/nV459eMsTkWkKhTKGzmciA/zh-cn_image_0000002806144920.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D81535F6DFB73BD1E78C411131090968D8363D954C42B888172131EA5CE012)
 
 若要实现上述效果，可利用组件的[onVisibleAreaChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-visible-area-change-event#onvisibleareachange)方法监听组件显示状态，以控制视频播放或暂停。完整代码如下：
 
@@ -318,7 +318,7 @@ struct FlowVideoItem {
 
 在某些应用场景中，开发者可能实现如下图所示的刷新效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/iT5UECSHT9imh3U-1EPWaw/zh-cn_image_0000002829746505.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D4DBD04173269A2031D845994583E46893FAA9FEB610FB74EDECBBF711D592)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/mkOa5rsxSuW3Ajsx1qZA1g/zh-cn_image_0000002834384677.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=9568DF1C6058173D02D10AC3A767F95B125AE0B2B22BC92F366DA77E239460DD)
 
 为了实现上述效果，开发者可通过Refresh组件实现瀑布流下拉刷新。通过Refresh组件进行页面下拉操作，并绑定显示刷新Loading动效的容器组件，以实现下拉刷新效果。随后，在[onRefreshing()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-refresh#onrefreshing)事件中更新数据。完整代码如下：
 
@@ -557,7 +557,7 @@ struct FlowItemRemovePage {
 
 在某些场景，开发者可能想要删除WaterFlow中的数据后，并且界面还需要显示动画效果，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/TcHKV6NNSIW2npWdFu8RBw/zh-cn_image_0000002801306648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C65BCB4E95342CD8C7F0CAD1ADB3F0244EB05380783F9395DCE30C9105BD4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hhHN_8_CRHOSrzCNxyMr1g/zh-cn_image_0000002805984984.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=26E175DA364A3F8F66B45BF74F3359A0790544C7BA69637E4CFB9DF3D4AD70B0)
 
 为了实现上图的效果，可通过配置FlowItem的[组件内转场 (transition)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transition-animation-component)属性并添加转场参数，使组件在插入和删除时显示过渡动画。同时，在删除时添加[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explicit-animation)效果即可。完整代码如下：
 
@@ -622,7 +622,7 @@ struct FlowItemRemoveAnimationPage {
 
 在某些开发场景中，开发者可能需要瀑布流边缘具有渐隐效果，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qH4JxE0IRTS0yIQ-w0eGvg/zh-cn_image_0000002801146706.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=435FE68F3D9F68FAAF20113D530BF3CCD01B06ED6A0E4CD56D988858726B6906)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/oyh4Z2DxQfqStEvomwD-eg/zh-cn_image_0000002834464671.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1EA4AF756C799F7748BA45450994314A5D58166F7A5337F78BC92C253088422)
 
 该效果可通过WaterFlow组件的[fadingEdge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#fadingedge14)实现，并通过fadingEdgeLength参数设置边缘渐隐长度。具体代码参考：[设置边缘渐隐效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow#示例5设置边缘渐隐效果)。
 
@@ -654,13 +654,13 @@ struct FlowItemRemoveAnimationPage {
 
 最终效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/2hZWCBfCRyeSnBt7xT8Fsg/zh-cn_image_0000002829706563.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F7DA36D0FA194533EB9E4F521DD843ECFE867A74E924C790DBD63EA73FBCB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/HM7AVtMVQaOiwrMAh3A24Q/zh-cn_image_0000002806144922.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE9DF83EFE3E37C935B01E5C60282DEFCC611E6C27B1966E2EF7DB14B4B8334)
 
 ## 常见问题
 
 ### **如何将多个FlowItem强制显示到左上角位置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/hA65PeS2SJursS1Weq1g4A/zh-cn_image_0000002829746507.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42FA3E1ECF9BCC3267EC6EF11ED297E6B6BA9B9CBD75D9C3A0ACEA6E212C49A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/jaicN3iTSE6ZeoJFZiBcCQ/zh-cn_image_0000002834384679.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4189C69B01EB618772CDFF56E5D2EDF47D4E038334B06896D2CAE9D7022778)
 
 通过在WaterFlow根节点添加FlowItem，将需要显示在左上角的元素放在此FlowItem内部即可，完整代码如下：
 
@@ -731,7 +731,7 @@ struct ForceShowOnTopLeftPage {
 
 ### **如何实现双瀑布流衔接效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/0Bowgx5VRb6gWxLwOPu94A/zh-cn_image_0000002801306650.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=106C95D1827F62D4327E3CA392E629E4140303C27E792CBF43566346A2B04EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hWmH86vHSXeXRQmX_JLkNg/zh-cn_image_0000002805984986.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE678A2817E39E5E1944E19B3DF8B27C5E0823B382366C9944B0E1839B4A847)
 
 通过WaterFlow的分组能力(SectionOptions)实现。在中间的FlowItem中预留位置显示 "分类信息" ，随后继续填充瀑布流数据。完整代码如下：
 
@@ -796,7 +796,7 @@ struct MergeDoubleWaterFlowPage {
 
 ### **如何实现双指缩放动态改变瀑布流列数**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rij5Fg44Sz-1qcmA7NCLQw/zh-cn_image_0000002801146708.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04AFCAE75546DBDE57F744C77A88B6FB4F9A073A9D3F4A805A2261730684DB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/zbEbPkEXTeao4DBptaYccw/zh-cn_image_0000002834464673.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=975327DB29B2C5AD540669A2D0ABADCD0DEB26E40722357CE3A67051598AC2ED)
 
 通过监听用户捏合手势并配合缩放比例进行动态控制瀑布流列数。完整代码如下：
 

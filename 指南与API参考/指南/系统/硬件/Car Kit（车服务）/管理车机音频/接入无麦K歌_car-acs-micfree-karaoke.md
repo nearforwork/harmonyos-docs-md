@@ -29,7 +29,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/pzZUp7lNSJmxHu_wgkoUWA/zh-cn_image_0000002801307546.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B2026C32F00F5459DED5E4E1B8A421CA2C0BA9C3A50DDB31890BC7C0C185F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ae1PqvGwRj2vcQ1qnh6p3A/zh-cn_image_0000002834465559.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8165EC8DFF0C1830B3953B0B585F06FD32D5FF8D0AD17456D4ED131AA16F17F)
 
 1. 获取MicFreeKaraokeManager： 调用[getMicFreeKaraokeManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudiogetmicfreekaraokemanager)()获取到MicFreeKaraokeManager对象。
 2. 查询是否可用： 应用使用无麦K歌功能之前，需要查询该功能是否可用，包括车辆是否支持无麦K歌、无麦K歌是否需要订阅、无麦K歌是否已经订阅。只有在可用的情况下，后续操作才会生效。

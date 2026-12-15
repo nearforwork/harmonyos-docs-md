@@ -29,5 +29,5 @@ ohpm-repo restart
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/j7zqmjiNRNaPvpIFLUFg4Q/zh-cn_image_0000002821743583.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=58FA3D1DA42CF39E240233F2CF4F72CF8B16F5D2606911954E294BD09EC42746 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/sc2w21UZRuSVUF1vqFH5KA/zh-cn_image_0000002821743583.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD38C2AE09AD45B8A207EBE33697C511FA75B0B976235E311CD9B584CD948F72 "单击放大")
 

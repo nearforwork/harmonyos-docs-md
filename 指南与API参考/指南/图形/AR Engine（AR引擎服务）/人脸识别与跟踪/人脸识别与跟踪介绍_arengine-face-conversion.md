@@ -6,7 +6,7 @@ AR Engine提供了64种包含眼睛、眉毛、眼球、嘴巴、舌头等主要
 
 **图1** 人脸拓扑点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/xTXipDVdRaCHdF2FL82G3A/zh-cn_image_0000002829747623.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=308F8A0FEA993898DA4BF408C615094AFFF92A65E9F08CEC58EB3B761523C775)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Bh8bOxg4SfakgjWIzf35AQ/zh-cn_image_0000002805986100.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0655E7069B6784F31A7E9DEF874BBAD438DABCB251BDF86974E09786B1DD71)
 > 说明
 >
 > 本功能仅提供能力，接入该功能不构成对产品的质量保证或任何承诺，详见[AR Engine人脸跟踪功能技术局限性及免责声明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-appendix#ar-engine人脸跟踪功能技术局限性及免责声明)。

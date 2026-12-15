@@ -29,7 +29,7 @@ HarmonyOS每个应用程序包（.app）可以包含多个包文件（以.hap为
 * 分级老化：根据数据重要性排序，分级老化。当系统满足老化时机的要求时，按照老化顺序优先清理元服务的Cache目录数据，再按照老化顺序清理元服务的其他目录数据，直到系统中所有元服务占用总空间小于既定阈值的80%。因此，开发者应合理规划数据存放目录，仅将非重要数据（例如网络缓存图片等）存放到Cache目录，避免重要数据被频繁老化清理。
 
 **图1**元服务老化示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/acz7YWu3T0GExwdvvQpZmQ/zh-cn_image_0000002743963507.png?HW-CC-KV=V1&HW-CC-Date=20261204T123200Z&HW-CC-Expire=31536000000&HW-CC-Sign=463BEA95C410434082297830FEF5FF746CB518F0F4C05E7EBB76DDB32D9DC8E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ISV1bt8SQAOTYP1vR2RFTQ/zh-cn_image_0000002743963507.png?HW-CC-KV=V1&HW-CC-Date=20261214T074730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6CB9EAA08BBC70990043CBA7C2955BDBDD634A6BBCE97E9E324FB21CE519A20)
 
 ## 元服务程序包更新机制
 

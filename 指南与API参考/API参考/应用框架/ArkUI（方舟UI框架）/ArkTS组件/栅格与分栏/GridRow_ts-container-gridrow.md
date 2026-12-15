@@ -193,7 +193,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 >
 > * 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/dNobTcZcTPa5YUAe8tvgEg/zh-cn_image_0000002801308896.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B227D6195FAC090EBAE4C98A415F3B5108ABB3A2BF39615117245C5D95C07279)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ExKeiRq4QGWLcmP78ucIOg/zh-cn_image_0000002834466913.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B35CC1C0EF0B1ED5B247E3CE152CDBEB6BA04C77C0E721195FF0CCEB0612B5C)
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -305,7 +305,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/EZxhcHxpTTqF21kHxW_5SA/zh-cn_image_0000002801148952.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=0254B1B28A5B18906AA577C7B6C12401182560DCF15D79F098FB5FEE1101959F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZV2NI7UIQeW2hWIeDdORyg/zh-cn_image_0000002806147158.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=972FCF086DE46B9A5281CD4BF78587332592FF2075339CEA1B95F1E652DA6476)
 
 ### 示例2（AlignItems的基本用法）
 
@@ -375,5 +375,5 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/6KpK3M6_R0OeQcR65qUJEA/zh-cn_image_0000002829708807.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=99F4F111E89FA719F487AC58E359253EA4DADCC9F1234AE69C98D60629D3017F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QBHEyxshReSQak4gFH3d-g/zh-cn_image_0000002834386919.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C102944CBC2EA6121CA83F0AAFE7792FB3730973658E652C6E19200CAD170E13)
 

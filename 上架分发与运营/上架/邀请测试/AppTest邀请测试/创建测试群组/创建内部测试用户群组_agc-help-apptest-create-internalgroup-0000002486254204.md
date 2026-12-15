@@ -8,18 +8,18 @@
 2. 在左上角切换要操作的应用。
 3. 在左侧导航栏选择"分发 > 应用测试/元服务测试 > 测试用户"，进入"测试用户"页面，选择"内部测试用户群组"，点击右上角"创建测试群组"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/rnyKReSeSx6QozK6XFZeQw/zh-cn_image_0000002733624916.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7996A6C75E16B6DD6A636F2863D3EF3A6A9E91BDEE8489BB269515E18A89220D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/rnyKReSeSx6QozK6XFZeQw/zh-cn_image_0000002733624916.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2570D866C4E608100F407708A33605F8576F457D5AAAE5053AEB102F35BCC7D1)
 4. 在弹出的"创建测试群组"窗口，"群组类型"选择"内部"，填写群组名称，点击"创建"。 群组名称不超过50个字符。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NGZrsxf_Su-Ci1pX1f9GhQ/zh-cn_image_0000002748609027.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F278AE31635B10074C60CB3D2E2AA98BB4BD1C2DE23340376831003653BE6E)
-5. 测试群组创建后，"内部测试用户群组"页面展示群组名称。接下来，您便可以点击"操作"列"管理"，进入内部测试群组管理页面，为内部测试群组添加内部测试用户了。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/f0c8zKukRai6qyKa2hgV1A/zh-cn_image_0000002718929124.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=94320363ABCE96AAC8FFC10844E962560481661107BD134B68A6E7672B5516F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NGZrsxf_Su-Ci1pX1f9GhQ/zh-cn_image_0000002748609027.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4E7A55A9AA29F5C5B9A7C6A8A81B0071D64B726C2AB7FD2979795343AE9C56)
+5. 测试群组创建后，"内部测试用户群组"页面展示群组名称。接下来，您便可以点击"操作"列"管理"，进入内部测试群组管理页面，为内部测试群组添加内部测试用户了。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/f0c8zKukRai6qyKa2hgV1A/zh-cn_image_0000002718929124.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64688C9B7FBECA8911B4DE0B5988DD329173F28CC7608B56520B97333723557)
 
 ## 添加内部测试用户
 
 1. 点击"添加测试用户"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TzT2f257Qiu0RKYtykV5wA/zh-cn_image_0000002733624994.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=620D62D6A753C586B361E6C7E99D221F83F95820AB017D75CA844E8DF9320413)
-2. 在弹出的"添加测试用户"窗口，勾选要添加的一个或多个用户，然后点击"添加"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/m8e4EkDaRiSJN-tHMxKUkA/zh-cn_image_0000002748609029.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0540A84C5FE6907AB9A09B77027224E2BAF64EA5E30071C791AB538E90283C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TzT2f257Qiu0RKYtykV5wA/zh-cn_image_0000002733624994.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF6D8EB538F6760E8208C2B4E7E29BCBAAA9C80C2CC78EA66737AAC74727B07)
+2. 在弹出的"添加测试用户"窗口，勾选要添加的一个或多个用户，然后点击"添加"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/m8e4EkDaRiSJN-tHMxKUkA/zh-cn_image_0000002748609029.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C765750AB8B86F455554B7FBF82689F06A06B6AEB463825E805AF185F01C197)
 
 如果没有找到您想要添加的用户，可能是因为该用户的权限不符合要求，请前往"开发者管理 > 用户与访问"更改用户的应用权限。详情可参见：[编辑团队成员信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-manageaccount-0000002306610129#section569243433414)
 
@@ -35,20 +35,20 @@
 
 1. 点击"测试用户"页签，可查看加入该群组的所有内部测试用户，内部测试用户名称后面会带" (内部)"标识。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/WNFnQ3UHQBudl4Snm-7JmA/zh-cn_image_0000002763184491.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=843C0584CF66B5FD5701D36527036BF6463610258E3E2E8285704E105B794398)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/WNFnQ3UHQBudl4Snm-7JmA/zh-cn_image_0000002763184491.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D01917A7FD3D9E330DB9DEAF1087C3A63399C9090431125327FE5B2AE880A3)
    * 导出：点击"导出"图标，可导出列表中的全部用户。
    * 重新邀请：点击"重新邀请"，可进行邀请；如果测试群组在邀请测试任务开始后又添加了新的测试用户，新加入的测试用户不会自动收到邀请测试邮件。 您可以在此重新邀请指定测试用户：
 
      1. 系统会再次向未安装的用户发送通知；已安装的用户，可以通过"AppTest客户端"参与测试。
      2. 用户可以通过邮件参与所有被邀请的测试版本。
    * 删除：点击"删除"，可删除该群组下指定的测试人员。
-2. 点击"测试版本"页签，可查看群组关联的测试版本信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/O9gcXzGVTwiwoV-jHwUFWA/zh-cn_image_0000002748528949.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB80F985038C1B8CBC3276C6F3E8BD594FA45FF9ECA73C2DDB7F4F57A434504)
+2. 点击"测试版本"页签，可查看群组关联的测试版本信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/O9gcXzGVTwiwoV-jHwUFWA/zh-cn_image_0000002748528949.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=65045457987B8D1650A7CFB7F19DBEA68EEE51373C5E3F931260C991BCA3A94A)
 
 ### 管理全部用户
 
 "全部用户"页签展示加入[外部测试用户群组](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apptest-create-externalgroup-0000002486414168#section185487042613)和[内部测试用户群组](#section18543448113215)的所有测试用户。单个或批量导入的用户，页面展示其华为账号和用户名称；通过公开链接添加的用户，华为账号和用户名称均匿名化展示。内部测试用户群组名称以深灰标签形式展示，外部测试用户群组名称以浅灰标签形式展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/tpSX1GPWQEO52JDIc7Wq4w/zh-cn_image_0000002733784890.png?HW-CC-KV=V1&HW-CC-Date=20261214T060030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFEBD88895E1BF35E065E4AFA80627D1D87F1E1ED590A0BBF763C0435FDB151)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/tpSX1GPWQEO52JDIc7Wq4w/zh-cn_image_0000002733784890.png?HW-CC-KV=V1&HW-CC-Date=20261215T040231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8119003C5EE96D4EC781D2A2897F6EF25EFA67866C2A716D2598894502CAEF)
 
 * 导出：点击"导出"图标，可导出列表中的全部用户。
 * 重新邀请：点击"重新邀请"，可进行邀请；如果测试群组在邀请测试任务开始后又添加了新的测试用户，新加入的测试用户不会自动收到邀请测试邮件。 您可以在此重新邀请指定测试用户：

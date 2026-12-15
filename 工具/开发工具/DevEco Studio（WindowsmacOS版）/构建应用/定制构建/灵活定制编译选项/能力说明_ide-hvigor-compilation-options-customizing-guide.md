@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mHA097pKTLeBuA5bwSg8gQ/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=738CF2E624000D54BD4834293E025A9F257C8A47A7CC62CC61369340E638564C)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DFH8csxiT6KHJBnsTPJ5vw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D891456C9FFEF4073F49D34C994D1B153E4D944916FE65CDAA55B6ACC8DB00)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vS7wcLmRQo2B8vt-vK2W9Q/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=654B0DEBFF5FC98C5D21DB737E38FA34D5CA01B9DBAB1E3A774DB514636FDA6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/klnX1gPsSjusSvZwNe7kUA/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4F03FBE0785B341CF91C69C7F5F964DF92DE472AA94435515B3A360B35B7B5)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UzKwUBYoT5yW3J-k-Fdniw/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261209T070904Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EAB5435F61DEB8702B930FF8361562C3642C1970127C7C2D4B2646DC7E944A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IcNrs6ViSt6wvs8KqV4srA/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=032EA65F3FB34F8539CEB388D6ED1FF7C183CC8082E1282620B7E88932113C41)
 

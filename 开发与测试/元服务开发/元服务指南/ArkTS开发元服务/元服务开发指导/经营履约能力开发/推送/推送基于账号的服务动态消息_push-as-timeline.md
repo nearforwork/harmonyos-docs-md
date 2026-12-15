@@ -30,7 +30,7 @@
 
 |通知中心|锁屏|状态栏|负一屏状态机|负一屏消息盒子|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/mZ8y4XvBST-O5EvroZ_HVQ/zh-cn_image_0000002588964186.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7D8B87D415EE83C0CB72CC9D8298C92F5E99FB1F9A313512A64B83E988AF0C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YOwnpI5VRAKJBEppY_E_ig/zh-cn_image_0000002619403845.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7612EAED07435C1201816BA44C6AA4FE9D03FEC0CA6EDDD65EB2A460F0EEEEA "单击放大")|胶囊状态： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/fHhkHP-mRlyECPtmmCMHDg/zh-cn_image_0000002589124100.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=232C25DEBB8C1C311A8DB460582377E9116EB1C138E5F3DCA2B1885A652ECD0A "单击放大") 悬浮卡片： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/BP9mZHNyQX69OdE6cwcQng/zh-cn_image_0000002619523719.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0AD19DD4CBF6A6CFB6F7C18F0EF1215DCA7B189BD93E94023B48AFD1D2A974 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/A6103dhgS3mIR9OHaFrbgQ/zh-cn_image_0000002588964188.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C49712D2A76028659472D0BC382E21B0BBECC85063667DA380AF9AC4C67ACF "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/s0aHfz9BTfunv4uAYX6M9A/zh-cn_image_0000002619403847.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B177FEE11A14B88D439EBC8C0ADFB6236BF464F39C7D284FB442D6DE56508F "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/p3ISriBKTKqQgw8bFWczFg/zh-cn_image_0000002588964186.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA70F6B29840952A1D0A7A3949F972DD1212C6AED883FFE6CCD6FFE734DFBBC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zHcjWkFsRUmUpanUD4NLtQ/zh-cn_image_0000002619403845.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E011A192F9EF10D916E26CF853B2D7EE7F7B8758A3498BB55CB4DC3070E976 "单击放大")|胶囊状态： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/mays8rsMQYa4tvNQjxUkmQ/zh-cn_image_0000002589124100.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6C29321B94C854687389CC6B4FAC7CC010FAEE60A5471422AD95DE42166FB6 "单击放大") 悬浮卡片： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mabVyYT8RqWpsMpSuDABDw/zh-cn_image_0000002619523719.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C37622D90774AADE709C37D33BB38CCD88FF108378C983536D6067F65C53D0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UMhu3NzkRMuBQfmxh5VRNw/zh-cn_image_0000002588964188.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FBC5FBF332366B9595EB8CE4ACDD6196823740070599F966DEC73037870E024 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/ItEIQ660Sq6QQnwztRMwRg/zh-cn_image_0000002619403847.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=83EB81FD86B9B5F2393B0A6C598D86E92C05CB2AD9EE66DB0CB792A5189FF1F3 "单击放大")|
 [**表1**状态效果图]
 
 ## 服务动态场景准入原则
@@ -50,24 +50,24 @@
 
 |**场景标识** **sceneId**|**场景名称**|**子场景标识** **subSceneId**|**子场景名称**|**适用类目**|**Code获取方式**|
 |:-------------------|:-------|:-----------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------|:--------------------------|
-|10001|外卖|100010001|[外卖-自取](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.33769505946434448057895988743567:50001231000000:2800:8C1BA0FBD873A95E8B43F97668CECFCF7F30B5570EC2D91CBC168C5A71886CB7.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
-|10001|外卖|100010002|[外卖-配送](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.02484384596362922287416227122980:50001231000000:2800:022400E09180761B3F5E32DD835EFC27A0D6B0872D4CB839EA01CEB645966495.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
-|10001|外卖|100010003|[外卖-配送（进度可视型）](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.88858737399971316171336034968078:50001231000000:2800:71197046C2FEB3D6FD79FB24D02789DFBBE1118B4D5890E5CA018B2A2931285D.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
-|10001|外卖|100010004|[外卖-自取（进度可视型）](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.43953094961765365969299573324618:50001231000000:2800:2AAFBD302024B0D8572941C07E014DDC8DFF9CB2A4BCA6D6233FB3B91A95315F.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
-|10002|停车|100020002|[停车缴费](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.48508630821184343860232919966390:50001231000000:2800:B2A7EAF3944F5EB91E2A0B0DEFBFC816A1EC10596B01CC768E98BB57A969A616.xlsx?needInitFileName=true)|获取停车时间与停车费在线查缴的提醒|/|
-|10003|酒店民宿入住|100030001|[酒店民宿入住](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.74463186567032214260507045892591:50001231000000:2800:C6F99526B5E879FEEEEAD0544763968233DF46F5F91ECDDEDF7B0F8700DBE5D0.xlsx?needInitFileName=true)|根据酒店预订信息，提供入住提醒|华为支付订单号|
-|10005|取号排队|100050001|[排队取号](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.82570556932083455447210995124529:50001231000000:2800:C9413106DCB3CA5C7D19121D6471D6EC9A4695CB49F8266FE6287E0B83142F1D.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|10005|取号排队|100050002|[挂号就诊](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.78112767998236262727434868454882:50001231000000:2800:2E5322EB0E2C97215898992F52FEEE866F7C889E3AF787CE23A62AFA1668B7F2.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|10005|取号排队|100050003|[排队就餐](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.71046578171227305016688811039184:50001231000000:2800:AE0AB993128D6F3B46397E8015C51A678BCE36D52064DAFD3E2204EA362B78A9.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|10011|景区预约|100110001|[景区预约](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.14694178963061882337894767575585:50001231000000:2800:312B25F35B2B19519D4BBD240949D5C16F6DF25130B98EA998C990F63B7A28F5.xlsx?needInitFileName=true)|实时呈现景区动态和游玩提醒|华为支付订单号|
-|10018|演出提醒|100180001|[演出提醒](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.71788436213494957256465664819366:50001231000000:2800:1A2B94C3F8E05471DC6F0C5D773D71B7AE692FA6D9C7CEBA57CBB06A2F19B2E4.xlsx?needInitFileName=true)|实时推送演出动态和观演提醒|华为支付订单号|
-|10019|景区小交通|100190001|[景区小交通](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.77252113690297445667355190449887:50001231000000:2800:908992B1BE4B1A7557503FFA6F3287FADAFDFAB84765B1FCA91C3403CFDB9A54.xlsx?needInitFileName=true)|实时推送景区小交通相关提醒|华为支付订单号|
-|10021|打车出行|100210001|[打车出行](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.54569162843379522669405791567441:50001231000000:2800:DA6800961C0B0D11B3691FEFD57CA6B9C382B08A43A15446B727E2B11EB4F7C6.xlsx?needInitFileName=true)|实时呈现打车、代驾状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|  |代驾出行|10021000|[代驾出行](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.89384272841157948284203138033748:50001231000000:2800:CF0072D1194DB2CE14D8405C1C1AAD48C15089B8984ABBB6F68AE2347C9E85A1.xlsx?needInitFileName=true)|实时呈现打车、代驾状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|10022|打卡|100220001|[打卡路线](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.75436372994108379727685715309523:50001231000000:2800:25F8F572397A965C0021BB51AECD82D75B62AE16A1C01731DD42673FF963EE29.xlsx?needInitFileName=true)|旅游-旅游/行程助手/旅游攻略/行程记录|华为支付订单号|
-|10023|预约参观|100230001|[展馆预约](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.29197597231249407992027819741049:50001231000000:2800:4388AACB99686495285BB979357D9764DE09C43B243533F236DD382096B4CD5A.xlsx?needInitFileName=true)|获取线上预约和使用状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
-|10038|同城即时闪送|100380001|[同城即时闪送](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.96076899778092410111911515057511:50001231000000:2800:2E673C9293B3A95E3B04C9BDC26780A38C6A9332940C2CF6FBCAC0BBF0472D4C.xlsx?needInitFileName=true)|展示同城即时闪送订单的实时配送进度|l 华为支付订单号 通过前端场景化button获取|
-|10039|赛事实况|100390001|[赛事实况](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261204203125.33578181917780564844499585004403:50001231000000:2800:1D6E0882092DD61B55B6B2FA28E9ACC046DE142B1DF31E677EDB0B37B4D794FD.xlsx?needInitFileName=true)|可查看赛事比赛得分/进展等...|l 华为支付订单号 通过前端场景化button获取|
+|10001|外卖|100010001|[外卖-自取](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.96210595996702875668591688416426:50001231000000:2800:D076103D17026FE6A9A9A2046A0CB3D4655AEF9E5262DFC6A16B2428E46BE945.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
+|10001|外卖|100010002|[外卖-配送](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.90907913777359673551274616157775:50001231000000:2800:39D44FF10C552C4AB89027C989BC7CD20D7CE340213805FCDFFC3C7B57F82E3D.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
+|10001|外卖|100010003|[外卖-配送（进度可视型）](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.36661203437732336537131007592075:50001231000000:2800:F1D05E6C22C918FEB66BA705E8DDD2529175EFA2E29A4CB9EF10A6058A4CF67C.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
+|10001|外卖|100010004|[外卖-自取（进度可视型）](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.24092565534670699146172696465048:50001231000000:2800:918BF27BC7212980C8D0B6F8B0B779F499441AF5376644A984E09ABC46DDE174.xlsx?needInitFileName=true)|获取外卖与自取订单状态的实时提醒|华为支付订单号|
+|10002|停车|100020002|[停车缴费](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.73499426779710905141532136526691:50001231000000:2800:A5522438F6956E26461A06EB42B6E5978123EF0396948EA640A5BCF820995702.xlsx?needInitFileName=true)|获取停车时间与停车费在线查缴的提醒|/|
+|10003|酒店民宿入住|100030001|[酒店民宿入住](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.17427445304976076011435790628534:50001231000000:2800:37AB27CCA195103E0CC0B0947C6361B442B6E0ADDF101628406514DC2324D459.xlsx?needInitFileName=true)|根据酒店预订信息，提供入住提醒|华为支付订单号|
+|10005|取号排队|100050001|[排队取号](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.45221430100181086697824416708103:50001231000000:2800:4A551A10ACBADE73307B2E79EF8314FE9DE8EF7C816E02ADC1E25C4E2E8E87DB.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|10005|取号排队|100050002|[挂号就诊](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.96589631102946588018202385931865:50001231000000:2800:5B5E6002A3BBE60A12294409AFB722DE1464DBC6AF7D7F4F6D02F62E1B0EE7A1.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|10005|取号排队|100050003|[排队就餐](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.45248712683608701915921539335791:50001231000000:2800:82AB159CD96D02938FE5F70FE42AC9E2EE81CCAD1518D407EF8B9319C86AD32B.xlsx?needInitFileName=true)|实时呈现排队状态及取号提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|10011|景区预约|100110001|[景区预约](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.90047133577909440430316582260782:50001231000000:2800:90D8CE67E430C78028296B1802EAB7717DC3105F5412CB5D89581E37FE35F028.xlsx?needInitFileName=true)|实时呈现景区动态和游玩提醒|华为支付订单号|
+|10018|演出提醒|100180001|[演出提醒](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.41876111879952892234174392075089:50001231000000:2800:B00740635C84ACB63ECF05602EE23B0B0596EBE8F194918CE198DEA9A780FC46.xlsx?needInitFileName=true)|实时推送演出动态和观演提醒|华为支付订单号|
+|10019|景区小交通|100190001|[景区小交通](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.12267099115556668537663990572107:50001231000000:2800:78087264F2F0A986154C18E975325870931509BC38F5DF2E2E206B82C52F5599.xlsx?needInitFileName=true)|实时推送景区小交通相关提醒|华为支付订单号|
+|10021|打车出行|100210001|[打车出行](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.07944461204235631680758605531664:50001231000000:2800:3696B067D7A233C4513C666B420626A5314299AE791F23D755877A9E208820E7.xlsx?needInitFileName=true)|实时呈现打车、代驾状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|  |代驾出行|10021000|[代驾出行](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.44669802307351759226462987730765:50001231000000:2800:7C5DD8B729B309C8889A3DA371513DB56C6A51AF5C1329E6FC3E10DE12EB049E.xlsx?needInitFileName=true)|实时呈现打车、代驾状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|10022|打卡|100220001|[打卡路线](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.79568334841608615266038619949486:50001231000000:2800:978B002505091AE99BEF1FD7657675C0CB8870388FA0118E0025ECC7BB0A4A87.xlsx?needInitFileName=true)|旅游-旅游/行程助手/旅游攻略/行程记录|华为支付订单号|
+|10023|预约参观|100230001|[展馆预约](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.45271704031789853467462194506673:50001231000000:2800:E28AD4A7F08A451F3B0AC69CF2094F8430EBA0DCA3CE007896C6D97437106E1E.xlsx?needInitFileName=true)|获取线上预约和使用状态提醒|* 华为支付订单号 * 通过前端场景化button获取|
+|10038|同城即时闪送|100380001|[同城即时闪送](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.85927274945984923935223721712356:50001231000000:2800:59AFF0D9AFE1828F56CB63E46AB5A613DD68EB79E17182F5D4293E23BB25A660.xlsx?needInitFileName=true)|展示同城即时闪送订单的实时配送进度|l 华为支付订单号 通过前端场景化button获取|
+|10039|赛事实况|100390001|[赛事实况](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261214154654.10104334196237927136452005283309:50001231000000:2800:1000CB984A2DD466BD2DADBADD01330A9E1B6209FE932D03B7BF86982745B99F.xlsx?needInitFileName=true)|可查看赛事比赛得分/进展等...|l 华为支付订单号 通过前端场景化button获取|
 
 ## 接入指导
 
@@ -75,15 +75,15 @@
 
 1. 查看登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"我的项目"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MWZMmpadRu-J8FCLUpmS2Q/zh-cn_image_0000002769899621.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A169B927F613524319ABB2E22B099B8DDE86A58B2E19F6ACC2EE2DAD01B971 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Fjs5WqsKQh2zB8cDy7hHhQ/zh-cn_image_0000002769899621.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=79DB6E7B6C74122F61A4E709A6D5C1DF2157711A8FE659E217885DA19D3963CD "单击放大")
 
 2. 在项目列表中找到您的项目，在项目下的应用列表中选择需要配置推送服务参数的应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/cmlH1j5lQJWJoRj5qMrqow/zh-cn_image_0000002770019531.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=96B3BFB24C1AFBC697D1F0FFD410F2C4D3AA3147237B0C05E4944EA40D77063C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ba63DRGqQzGxSVvhiNypUQ/zh-cn_image_0000002770019531.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=343F7D2AABCAEE5590CB86BD048B6678CC82B25C485E3032FEEA13F85BF1D4BF "单击放大")
 
 3. 在左侧导航栏选择"增长 > 推送服务"，点击"立即开通"，在弹出的提示框中点击"确定"。至此，您已开通推送服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/b9Rd1eOuSXSfPEU6yl2iSg/zh-cn_image_0000002740500210.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=A000EBAD1649FA22DA591C021517A78B1B83063E3C7CF80B400D3106FB323A96 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/SfqrGQS7RFC5VVvDwRfowQ/zh-cn_image_0000002740500210.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B79FB8F00077AE5A972F644BA97C5532C7F72CEB7DA69ECDCF457F8760940E01 "单击放大")
 
 **推送消息长度与数量限制**
 
@@ -358,15 +358,16 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
 1. **提交申请**
 
-   登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"。
+   登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"应用管理"。
 
    在项目列表中，选择目标项目及应用。
 
-   进入"项目设置 > 开放能力管理"页面，找到"服务动态"，点击"申请"。
+   进入"基础信息 > 开放能力管理"页面，找到"服务动态"，点击"申请"。
 
    如需推送带图片的服务动态消息，请同时申请"图片资源托管"子能力（用于消息卡片右侧展示的图片资源托管）。状态效果图参见 **[状态效果图](#table35371427573)**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nq6FDvTGRk-hgrr9j5ioqA/zh-cn_image_0000002663673131.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB4A1E34043ED8D4BE7D27F93CB329381FC81FB01DDC17A49E28D7E52CE4EF9 "单击放大")
+   **图1**   
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/cdCawTIHSDyUiAXOjWjhag/zh-cn_image_0000002835197913.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E637648C29E1F3E1BC50394CEA65BA4CA07935274DF5FEA74A2A1974F9B02A "单击放大")
 2. **填写申请信息**
 
    参考"申请原因"模板，提供以下必需信息：
@@ -377,7 +378,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
    提交后，请等待运营经理审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/BSY-uERIQfmrVv-_NZm6qA/zh-cn_image_0000002633394034.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAFB2798DE57E6DC64FBDD4ACCB3E7A93DD82745D945BF6DEED7668C22081D39 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/rdm2XpyiTjyrJw8_gLn7AA/zh-cn_image_0000002633394034.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=04370A3CA5018CDD1F6D041354EA0C3D08737D04C50E66B72B405B8EEE9B2667 "单击放大")
 3. **申请审核**
 
    返回"开放能力管理"页面，状态会变为"申请中"。
@@ -386,7 +387,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
    审核结果将通过互动中心发送通知。若审核不通过，请根据反馈意见修改后重新提交。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Y7K4RXdgSlSH-my_D1nnZg/zh-cn_image_0000002661807049.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=815BE5A681E836D25713E88AACC4A66273444427FCDB0381AF68B9B91D16BBFC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/l9x3szKJTbyTkcuFV-iSSQ/zh-cn_image_0000002661807049.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A1A4EBABA0CD7164E276596F82B587AC7B07C5303A826C75AFE86A6DA99633 "单击放大")
 4. **审核通过 ≠ 配置完成**
 
    **审核通过仅表示您的资质通过审核，能力尚未正式开通。**
@@ -400,9 +401,9 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 **权益配置完成后，您才可正式调用服务动态能力。**
 > 说明
 >
-> * ProjectID: 项目ID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"，在项目列表中选择对应的项目，左侧导航栏选择"项目设置"，在该页面获取。
-> * AppID：元服务的APPID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"APP与元服务"，左侧导航栏选择"应用信息 > 基本信息"，在该页面获取。
-> * ClientID：元服务ClientID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"，在项目列表中选择对应的项目，左侧导航栏选择"项目设置 > 常规 > 应用 > OAuth 2.0客户端ID（凭据）"找到应用的Client ID。
+> * ProjectID: 项目ID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发者管理"，在"ID、证书和Profile> APP ID>项目管理"选择对应的项目，在该页面获取。
+> * AppID：元服务的APPID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"应用管理"，左侧导航栏选择"基础信息 > 基本信息"，在该页面获取。
+> * ClientID：元服务ClientID，登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"应用管理"，左侧导航栏选择"基础信息 > 基本信息"，在该页的 OAuth 2.0客户端ID（凭据）找到应用的Client ID。
 > * 如您在申请过程中有任何疑问，可通过邮箱atomicservice@huawei.com联系我们。
 
 ## 常见问题

@@ -36,9 +36,7 @@
             });
   ```
 
-**Q：PhotoPicker组件点击缩略图进入预览界面，当PhotoPicker组件存在尺寸限制时，预览界面大小被限制为PhotoPicker组件的尺寸，体验不佳，想实现全屏预览的效果，当前效果如下。**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Kh4LBqCwTRiI3IzF9N5KOA/zh-cn_image_0000002765913422.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAAAF784B9E329EA1CCA7A5917F43A0773D33FD012791D4C9B813BB69438225 "点击放大")
+**Q：** **PhotoPicker组件点击缩略图进入预览界面，当PhotoPicker组件存在尺寸限制时，预览界面大小被限制为PhotoPicker组件的尺寸，体验不佳，希望实现全屏预览的效果**。
 
 **A**：PhotoPicker组件点击缩略图进入预览界面，界面大小被限制可参考以下方案。
 
@@ -52,7 +50,7 @@
     return true;
   }
 
-  // 退出大图的回调。
+// 退出大图的回调。
   private onExitPhotoBrowser(): boolean {
     this.isBrowserShow = false;
     this.isFullShow = '50%';
@@ -95,7 +93,7 @@ PhotoPicker组件内部维护了一份独立的选中列表，与应用侧自行
 ```ts
 // 切换大图前先同步选中列表到PhotoPicker组件内部
 private switchToPhotoBrowser(targetUri: string): void {
-  // 同步应用侧的选中列表给PhotoPicker组件
+// 同步应用侧的选中列表给PhotoPicker组件
   this.pickerController.setData(DataType.SET_SELECTED_URIS, this.selectUris);
  // 同步完成后，调用setPhotoBrowserItem切换大图
   this.pickerController.setPhotoBrowserItem(targetUri, PhotoBrowserRange.ALL);

@@ -4,7 +4,7 @@
 
 使用云存储上传文件失败，HiLog提示"404:Product does not exist"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/G3DI6wL0T-qPvkmkK8kURA/zh-cn_image_0000002829707965.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D77DCFB235C220835CEF3B0B6162035CDE826FFE7E34C057D3D4FACB214975)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/tFzSTH48S_mkvfBB4Ipjig/zh-cn_image_0000002834386071.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9A3CEF2BCA0589A896A06919586508ECA0A2B25596403D199A55AA7C58E35C7)
 
 **解决措施**
 

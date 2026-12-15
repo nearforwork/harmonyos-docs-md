@@ -37,7 +37,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/5Ym7aEQwTbWDuU8OFhkuWQ/zh-cn_image_0000002829746907.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE0961DAD0A3195E42FF1579D1CC0FA38318600E0E5D84272657B1FF27B746D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/zvsqI3JSRty7uMKHk9qJ-w/zh-cn_image_0000002834385079.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6158318D371D5674CE1C53E8B8D7E4C787D93FE2FC1227ABC5F94EA6328E8B9E)
 
 ## 设置index和label属性
 
@@ -75,7 +75,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/kGzDxKbOSoa-utuOG0KKcQ/zh-cn_image_0000002801307056.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=474C8B17BF79888957FD4042C8248AFDB583D73289EF16F5D211BEF2F5C4B96B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/6x3CNjPXREShZ1EKYqFsMA/zh-cn_image_0000002805985386.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=89960F9CD987A44A3BFEFAFED7F168B72866BA7DF70F1C03E0A285CB3D6D3D34)
 
 通过设置label属性，自定义stepper-item的提示按钮。
 
@@ -136,7 +136,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/XxivsxzQTYetrng7haEUpA/zh-cn_image_0000002801147110.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=27780D93BCAAA0258BF78DC7AB2E549CE8B7E46933D7529F92D4102EF02C5629)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/2r9v4LSBQFWKS2PlZuehvA/zh-cn_image_0000002834465073.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6F4D296707CB65B89C074F43C2699786F9831BC60E339AA38250AD9115F347)
 
 ## 设置样式
 
@@ -180,7 +180,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/LrbdKoBHRKmVDIVpMnn4IQ/zh-cn_image_0000002829706967.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4D9BF0652383D21A33100B888F859B8EB6CCEEDBE9A23615FDBBB96CAC20FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ZWwmK_GBQH2FHEB7brqrew/zh-cn_image_0000002806145324.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4CAB210A715E65A6E6202D458186C61C251EE7E432ECA425EECA5816759F036)
 
 ## 添加事件
 
@@ -281,5 +281,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/GrQBR_PBSIOH5fpOmGiksg/zh-cn_image_0000002829746909.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B92C0661FEAA204CB07330E364C481C821AE3A70B0F145A599CAA18C137398A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/CeT4ErebRIS9AvmF0ANOrg/zh-cn_image_0000002834385081.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=361D8DC2E99A71331881E07DB223384C6A28D95D838A1D759284CF572FA58118)
 

@@ -54,7 +54,7 @@ cpp部分代码
     // 模块加载
     static napi_value Add(napi_env env, napi_callback_info info)
     {
-        // 接受传入两个参数
+        // 接收传入两个参数
         size_t requireArgc = 2;
         size_t argc = 2;
         napi_value args[2] = {nullptr};
@@ -624,7 +624,7 @@ test01();
 
 对ArkTS对象A调用napi_coerce_to_native_binding_object将开发者实现的detach/attach回调和native对象信息加到A上，再将A跨线程传递。跨线程传递需要对A进行序列化和反序列化。此处的序列化与反序列化是人为控制的，需要调用后文介绍的napi_serialize、napi_deserialize接口。过程如下图所示：在当前线程thread1序列化A得到数据data，序列化阶段执行detach回调。然后将data传给目标线程thread2，在thread2中反序列化data，执行attach回调，最终得到ArkTS对象A。此处的detach/attach是告知开发者序列化与反序列化执行完毕的回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Gidv18ilSFW_bdYEybpRaA/zh-cn_image_0000002801148646.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7224944CA1C2633490034CAD2CDCDA2A336971D2E40B99CB4170BE0BF711EC8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/J9_jYY10TAGoOQ8iWlBPpA/zh-cn_image_0000002806146848.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A75140940CD480957E6DE3A14D7FEAF3BFB926A0EE870907EC9527D05D4D87)
 
 ## 事件循环
 
@@ -1236,6 +1236,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so)
 cpp部分代码
 
 ```cpp
+#include <cstring>
 #include "napi/native_api.h"
 
 static napi_value TestNapiWrapEnhance(napi_env env, napi_callback_info info)

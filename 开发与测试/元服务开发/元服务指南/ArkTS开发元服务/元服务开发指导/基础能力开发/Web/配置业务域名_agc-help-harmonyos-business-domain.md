@@ -32,7 +32,7 @@
 3. 在左侧导航栏选择"基础服务 > 元服务域名管理"，进入域名配置主界面。
 4. 选择"业务域名"页签，点击"下载配置文件"。 配置文件以"APPID.txt"格式命名，例如您的元服务APPID为XXX，则下载的配置文件名称为"XXX.txt"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/1PvpGhLMRPuRDwRfpRAKNw/zh-cn_image_0000002505580662.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1F0BF9D453E5534E3152553696BE4047238B11DF66817BBB9BFBE344BAADB2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GcWmc1yNR4aGisy7QXEMNQ/zh-cn_image_0000002505580662.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FDA48770B736B3B2795E7C8A603D03C1C251291E696E06D9CBB1D18A7978AF4)
 5. 将下载到本地的配置文件放置到域名根目录下，例如"test.com.cn/XXX.txt"，并须确保可以成功访问该配置文件。
 
 ## 配置业务域名
@@ -41,7 +41,7 @@
    >
    > 如果"修改"按钮置灰不可点击，表示已将此元服务授权给服务商，请联系授权的服务商操作。具体修改方法，请参考[服务商配置业务域名](https://developer.huawei.com/consumer/cn/doc/SPPartnerCenter-develop-Guides/manage-platform-domain-0000002554247847#section209691343188)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/I-RyKAecTBieS51UXsQd8Q/zh-cn_image_0000002218037510.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A622B8E8CDF8343643727334C237A2680EB2C6490E6B4C4DEDBEAF10ED6BB03)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eFmpiAdaTeGbDK26EUzPWQ/zh-cn_image_0000002218037510.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D8F7287BA8A907444E78000C39FECDC40F9875E8EF4799B1418074268A38F0)
 2. 在"业务域名配置"弹框中配置业务域名，每个域名行只可配置一个域名。 业务域名须以"https://"开头，仅支持英文大小写字母、数字以及符号"-""."，且单个域名长度不能超过128个字符。
 
    > 注意
@@ -51,11 +51,11 @@
    > * 网页内iframe的域名也需要配置。
    > * 业务域名配置主域名后，可直接访问子域名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/VY1X0LG4QgK-vxuD6n0isQ/zh-cn_image_0000002231901781.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5033602EA9898152C5B07EBB7790CB595E7E05B713D535C6ABC2DBAD90FE27)
-3. 点击行尾的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/U3QiJaurTF64ruPINLvxug/zh-cn_image_0000002208194385.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF86679CB411735A62202D20548B416519A3EA1E072DE7D2829F802D73D240D "单击放大")可新增1个域名，最多支持100个域名。点击行尾的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HrHg6VDlQbybaXBEvepLuA/zh-cn_image_0000002172708252.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D936538EEEBA0F9F7530035218B8C66D36187206DF4E98956F6865C216C518 "单击放大")可删除某个域名。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KFmwcMlUT46nrkgCFIp9nA/zh-cn_image_0000002231901781.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B3A2086E505CBA303FF24F4FC6ED4503FCF088F6151E5F5BE6B65BF58EC6C4)
+3. 点击行尾的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/fy445ktgR6Ol8_t9jNTUEQ/zh-cn_image_0000002208194385.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E732FB18379643B3ED8DAD56095938150C8C21E6DE1A8D9D16769B4927B8AAF9 "单击放大")可新增1个域名，最多支持100个域名。点击行尾的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9E0QtsYhTCOxtFOkWAsDsQ/zh-cn_image_0000002172708252.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=136C0D1D5AFBD58607507A7F76402B052E8939AEA1A6F68285B9F18A474237CD "单击放大")可删除某个域名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/rFcTS8jqRfuRlyNuI0woew/zh-cn_image_0000002231903553.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B5DCEA3E8D8C7AAC5AAD9A31B4C06750AD5F1FB7B2B124F2571C655C763EEB)
-4. 配置域名过程中，若界面提示"输入内容包含非法域名"，可点击提示信息旁边的"查看详情"查看详细的错误提示信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Pu6WLi0NQXquc72VgnjrPg/zh-cn_image_0000002196623564.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=32CAAE0C10807B7CC977AF5A34801E9A76314DA135AECA453B00DEDF45E9C93D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yv4mlzdvROmmM5UuVaCCpA/zh-cn_image_0000002231903553.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=795DCD8DCAE4AD6D99935140A6BD72AA78DE826809BEB7DFC27D6B2B9C7C6C4A)
+4. 配置域名过程中，若界面提示"输入内容包含非法域名"，可点击提示信息旁边的"查看详情"查看详细的错误提示信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MVW6l0j7TO2APDi7lZVFIQ/zh-cn_image_0000002196623564.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B25566AAD9CAE71449EF105CA0C61CFC074933EE14EA5C2F9A53F5ADB58A99F)
 
 5. 根据提示框信息，对报错域名进行修改。 可能出现的域名配置错误有以下几种情况：
 
@@ -69,12 +69,12 @@
    |域名长度超过128|单个域名长度不超过128个字符。|
    |为保障安全不可使用此域名地址|配置的域名存在于域名禁止清单内，已被全局禁用，需替换为合法域名。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ZjyCRheUSeKe3_LShnRSpA/zh-cn_image_0000001929468978.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CBFA990054752F916022AEFBC6E4F092B938BE550E00D19FA8429AC64164961)
-6. 域名正确配置完成后，点击"提交"将新增域名提交审核。当弹出如下提示框时，表示新增域名成功，点击"确认"将返回业务域名列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lsYVcD4JQTSiBZbDgjL60Q/zh-cn_image_0000002010389512.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3A47016A981D1C22FDD25F719D25F21DD652D136691355DCCEA49F32AA1AC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PQZ2CBd2SrSOc9zDqWkS7A/zh-cn_image_0000001929468978.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=704E8BE69F017A6D6F1A828A60A501F43BB9A491239E8CF4C6D4FFE07BCFAFBB)
+6. 域名正确配置完成后，点击"提交"将新增域名提交审核。当弹出如下提示框时，表示新增域名成功，点击"确认"将返回业务域名列表。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H_8UtQq5SK6VnYKkaG49FQ/zh-cn_image_0000002010389512.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=04FBA2D317CDB62410879F55C2DB1B77421AE8FF0BDD0A3BCF7C2C5D8261DE93)
 
 7. 在业务域名列表，您可看到已配置的域名、已配置的域名数量、可配置的域名总数量信息。 后续若您需要修改或删除已添加的域名，可点击"修改"进行刷新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/8JavacoIR9yESgW_zmJfmw/zh-cn_image_0000002219888474.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9955140E600A0560E0E27530CBFD2980167A6D73C44AFA87DD4D99E2F1BD8DC1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/fTPA84wsS0-YfHRm9g3iFg/zh-cn_image_0000002219888474.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CC21CF244953D55A51F6B8DB2BCA712046C76A2B703464B8BF174F88B0F0ED0)
 
 ## 跳过域名校验
 

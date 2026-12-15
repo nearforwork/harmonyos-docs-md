@@ -142,5 +142,5 @@ struct StackExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/OGEgls5_QRG6M10W3d8yag/zh-cn_image_0000002829748743.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=65264FB9682CFD61B16D3D05B35C777B41B10DD5C26655D7B7CE3DEEA3506C8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/F-Xmtt6zSh6ZtralZlxRDQ/zh-cn_image_0000002805987218.png?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F389928F3B2F7784619AA67D29BBEC07CFEFF49B806F62F131A11C40CE1045)
 

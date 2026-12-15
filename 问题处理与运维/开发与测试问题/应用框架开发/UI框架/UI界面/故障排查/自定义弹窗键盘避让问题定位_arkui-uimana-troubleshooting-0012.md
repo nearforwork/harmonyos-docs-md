@@ -7,14 +7,6 @@
 1. 预期效果：系统软键盘弹出后，弹框进行安全避让，但仍然紧贴软键盘边缘。
 2. 实际效果：系统软键盘弹出后，出现键盘与输入框分离的情况。
 
-预期效果：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Me8XeL4vRd-NsQeWniulAw/zh-cn_image_0000002772938024.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8963C8ADDDD58160401ABD71E0774BDDD89942117544294B6AC132675CB1733 "点击放大")
-
-实际效果：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/0s3RdHdQRtuN2Xspr95nfA/zh-cn_image_0000002772938026.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D540E9D2FB9AFD0F7D4BB8DBB5539D4DE4872A8F29B49349933E23599AFE0A9 "点击放大")
-
 ## 定位过程
 
 弹窗与软键盘始终有间隙：自定义弹窗仅适用于简单提示场景，不能替代页面使用。为了避免组件覆盖，系统规格设计软键盘的安全间距为16vp，导致键盘抬起时弹窗与键盘之间有高度为16vp的空白区域。
@@ -130,7 +122,7 @@
       autoCancel: true,
       maskColor: Color.White,
       customStyle: true,
-  // 必须设置自定义弹窗不自动避让软键盘，否则弹窗会出现不符合预期的顶起
+     // 必须设置自定义弹窗不自动避让软键盘，否则弹窗会出现不符合预期的顶起
       keyboardAvoidMode: KeyboardAvoidMode.NONE
     });
 
@@ -161,7 +153,7 @@
       window.getLastWindow(this.context).then(currentWindow => {
         currentWindow.on('avoidAreaChange', data => {
           if (data.type === window.AvoidAreaType.TYPE_KEYBOARD) {
-          // 获取软键盘高度
+           // 获取软键盘高度
             this.keyboardHeight = this.getUIContext().px2vp(data.area.bottomRect.height);
           }
         });

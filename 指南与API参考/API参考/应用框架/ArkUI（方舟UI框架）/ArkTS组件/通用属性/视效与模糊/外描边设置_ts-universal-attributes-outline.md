@@ -4,7 +4,7 @@
 
 设置组件外描边（outline）样式。外描边绘制在组件的外侧，不影响布局，不会占用组件本身大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/cZaFEUPeSq-F-IK6nI5ecQ/zh-cn_image_0000002829748655.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=E863C3FB5C109681499808F7A82C04516140D560B532566B466F0AB7187DFA22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eF_RXBa9SOaDFcc6isWx0w/zh-cn_image_0000002805987132.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=A667CF3CB015D8D83478B17F16034AABF15BF898031C9BB81EA3AAAF6E5C58B6)
 > 说明
 >
 > * 从API version 11开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -340,7 +340,7 @@ struct OutlineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ie5mvLckQOyW4dRurqC9Cg/zh-cn_image_0000002801308802.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A393B5FF45411EDCA95562A6441589B7048B6F105DF15418F4502EE5E22E6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/xwLWAMtPTkGTPtNZjkEggQ/zh-cn_image_0000002834466817.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9DD44377187055FAAF13A2263BA25BF0A6B20E4566C76C5A4C7D2CCA23A2D28)
 
 ### 示例2（使用LocalizedEdgeColors类型）
 
@@ -393,9 +393,9 @@ struct OutlineExample {
 
 从左至右显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pnNTXZrmQIm9z90Lgx2z4w/zh-cn_image_0000002801148858.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC26A1D7A2EA238AA83EE5E5C615B93A584E604EF7FCBC3E1003963E5C3AA9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/lilf05_WSVWJt2t6Chywsw/zh-cn_image_0000002806147064.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E425FB4A85D7AD26416F9E34EE69504F1F485C6E2D01E4442260A8DC920FC8B8)
 
 从右至左显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/IfJOP-iLRrm7CdNZ2FGQ9g/zh-cn_image_0000002829708713.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D96952C3FDEA3ECCE1A77C1017BEAFE9E1C433585CD50700B13DAD0857F4B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9P89Pi-lQpeNcNU-_VZbTQ/zh-cn_image_0000002834386825.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFDB0DC4708A7ABAB0676686BF93985DBAD9156FF2BF76BC8725D366B54B42E5)
 

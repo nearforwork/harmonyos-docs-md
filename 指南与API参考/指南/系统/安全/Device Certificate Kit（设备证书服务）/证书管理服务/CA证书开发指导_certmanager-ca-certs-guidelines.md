@@ -6,13 +6,13 @@
 
 您的应用可以参考[Network Kit配置证书校验](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request#配置证书校验)内容，利用Device Certificate Kit的系统CA证书、用户CA证书，对HTTPS证书链进行校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lRg9N4zcR-SkqdKLVr451w/zh-cn_image_0000002829747265.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E86C179D37237583715B848A4C40F01F003E6A38074E22672C07F6ADD0FF879)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/v6v0E6_OQB2DyoUy9XfJEg/zh-cn_image_0000002834385437.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=7448005320D3D17E53D8BEA4D1721FCE9BBB4064E4A9E8F1C09AF2E2B5F7C3B1)
 
 场景2：采用底层或自定义的安全协议进行通信。
 
 如果您的应用需要采用底层或自定义的安全协议与应用服务器进行通信，则您的应用可能需要从Device Certificate Kit读取系统CA证书和用户CA证书对服务器的证书链进行校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/cB6ql3aQRUW3W9rXnK8HQg/zh-cn_image_0000002801307416.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12102BAFFEBC25D795CB9F4947E28C97EBCCD3D0FADBC87C78DEF4C8F71C0A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/AOm1aOEEQ928Gt3MuSl5aQ/zh-cn_image_0000002805985748.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=39ED9DF1170087FEFCFDCA938DB9F1BBB7F8FD3EB50773451D4ED4BDE51DBB47)
 
 Device Certificate Kit的CA证书管理功能包含如下能力：
 

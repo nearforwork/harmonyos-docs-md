@@ -70,7 +70,7 @@ canvas.detachBrush();
 
 |原始图|裁剪后的图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/GbzRdLKHTZqDfMedEGF1Kg/zh-cn_image_0000002829707689.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5044E797692D3060480783826F4D490859F8AA21ADA9EB0BE475AAA71AB23146)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zF4KDVtDRlCl9chFHwL9Uw/zh-cn_image_0000002829747631.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD5B4A75BF1476846FE049ABC72F07F0D4EDB608E217F98F9D06C8C8C8B1783)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/meJkhWA-SISwuRuG0FQrkA/zh-cn_image_0000002834385797.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ABB48078486C0187CE8E615E1442FA6218661F3A5B52EB541F0B72FDB65B18E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/7oynfJi4TS-mVogj0TmidA/zh-cn_image_0000002805986108.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DE232BD3EA237D02DCD9DD638815877212DBD27D4FEDAF2F9AF98956B02685)|
 
 ## 矩阵变换操作
 
@@ -118,7 +118,7 @@ canvas.detachBrush();
 
 |原始图|平移后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xoh8c86USr-GJzv7wb3ERw/zh-cn_image_0000002801307780.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE1FA8A79FEE8920C05FFA46887CDC84D1B294AD489D4F76746BC475595F069)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/C2jiIigyQM-XIj-SqAf-Vw/zh-cn_image_0000002801147834.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77F5A778BB3EF54FBF711877EB274D0013CE26E781003D6829009D954503053)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/S-zU5vnHQ5-DhpJ5HTinlw/zh-cn_image_0000002834465789.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=105D3CC7E24E6FFCD8C24502BB14E825CC771F67AD31EBAF71430016D705A8B4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/l7xyvK5sSyyR9aoWMb_STA/zh-cn_image_0000002806146038.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5ED645F1E22F9D9D67708F5A02647CD72AAA9C6C11953BBFEB897A0DEEFD8D)|
 
 ### 旋转
 
@@ -143,7 +143,7 @@ canvas.detachBrush();
 
 |原始图|旋转后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/o1Lm2PrpTm26dP_x72NQeA/zh-cn_image_0000002801307780.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4A93861C103D8DD63B0E89CD8367649EE5D958CEE15DA1B297D74F13C6D53F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FU5tjyyvTVmUtbxomxKQbw/zh-cn_image_0000002829707691.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F715B0A2C4A17AE329AC57E2CFBD1ECE5177CE1D983A28202D00CB2ECA8CCCD)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/5UdP2ADbRXuj5r3cZOFEyA/zh-cn_image_0000002834465789.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=766B484E90D2C7EA20DCBCD55B8716488FF6C9218BBEE3E2E08207E6C2216763)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/czgCvCrzTaKQ6ccWAXBckQ/zh-cn_image_0000002834385799.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=382A0412F4C782E7CBD6A90EDBAFB97B0DC28E4DFB67B4E0A6B00402DC302A94)|
 
 ### 缩放
 
@@ -168,7 +168,7 @@ canvas.detachBrush();
 
 |原始图|缩放后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ruWrdziuQo-mM0FQz1ujcg/zh-cn_image_0000002801307780.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62C7187ACB8A83DFF1C9B5EEE71F380BC897CEF2B72877CFD8E598ADE4EC82C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/4wshT22mQe-dTLC-iT-_8g/zh-cn_image_0000002829747633.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BB408EAA7A167DC1A2BDA609401375F9D0B61A501C7B54487F840D71ADF3D0)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5ad3uC_XQ5SlU1X25kDTDQ/zh-cn_image_0000002834465789.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=409E839FDC59244EA557644B4722C2A5E197C1667237EED410C1165BE749FA89)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HTXCXMX3QeS7NfduhX4dtQ/zh-cn_image_0000002805986110.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=9795CE40015155E0F4AB8AD96421FEC333A44D1E8C00E5B594A6CD060BFD8555)|
 
 ## 画布状态保存与恢复
 
@@ -209,7 +209,7 @@ canvas.drawCircle(VALUE_300, VALUE_300, VALUE_200);
 canvas.detachPen();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/MJP3giU8SAuZD8nZX0Tp2A/zh-cn_image_0000002801307782.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F0ACDB7DC5DAB502CFC98C6C6112701F1F7B04FDE8CE7A968530CC0630CF37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/wPd1wweWQ5OU20DsSxt03g/zh-cn_image_0000002834465791.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2049FEEB2AC85B13741745AD27FF7EFF7B7D765EA284C6C29B551CDD75DBFAE5)
 
 ## 示例代码
 

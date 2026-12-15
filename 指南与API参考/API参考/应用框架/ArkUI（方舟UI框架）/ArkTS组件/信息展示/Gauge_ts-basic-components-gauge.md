@@ -415,7 +415,7 @@ struct Gauge1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/T2TSHZMER_qvFyo8hLSywg/zh-cn_image_0000002801149296.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29798CA0972EFF7C9850D17519FA49815A7E30C3FF69E7A6FA12C0E575DC7F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/YvgWS9brQ4SeA1kHTLKokw/zh-cn_image_0000002806147504.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E9F6776D290FCDFD9EF70A7A997B9ABA06E177771D554FC5770B5B5B25ED073)
 
 ### 示例2（设置单色量规图）
 
@@ -461,7 +461,7 @@ struct Gauge2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/l1g4qWbmReKaHkulWHqkEg/zh-cn_image_0000002829709149.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7F9D36727195C49E6D87723B29FF27E976057D8D06770EC46BA03CA4D34B46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ZlW6PSRXTH2BjyM9cMIKUA/zh-cn_image_0000002834387261.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB813C893E3192E02AF07694C840036195FDCED85E4BA57710B92266A53EFCD)
 
 ### 示例3（设置定制说明区）
 
@@ -525,7 +525,7 @@ struct Gauge2 {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1JWLXDKESx-1Qa-rOc--qg/zh-cn_image_0000002829749095.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA856B3AD1D59A6EAD5CBDA9F435D4A392F190D5B8C928784C7183CD840F8492)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iAnZo4bPT3aRMjU5MUWjSw/zh-cn_image_0000002805987572.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9601CD88C7CB36A75DDE0424536F3128365666827106277B5786EB7D6A133EEC)
 
 ### 示例4（设置辅助区）
 
@@ -582,7 +582,7 @@ struct Gauge4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/504wrvphTnmyrzOztf4E1A/zh-cn_image_0000002801309242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2412C58FBD029806CE4FDEFC41A0C2CDF1999F11D70547BC1FC888FDB6FB6AFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/mrf3RfjwTbKpYmeXx7pgjQ/zh-cn_image_0000002834467261.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44C7E5FC28050F2597AE1B4187A46D43DFFC83486238EDD12D6DDA668E67F51)
 
 ### 示例5（设置最大最小值）
 
@@ -626,7 +626,7 @@ struct Gauge5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QQCU9jkPQ2CvokFMLqVZ1Q/zh-cn_image_0000002801149298.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B819BCAF258050E848920DCA5D4FF6DBA06ADCCF95EADD83F9D198502A7ECCAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/4qmJe4IuTG-fOzXONBlTmQ/zh-cn_image_0000002806147506.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A36B8C84D41D2CF6CD94A9E1AC1B0F8FD021F5CB13E538C247C352186518DC4)
 
 ### 示例6（设置指针）
 
@@ -676,7 +676,7 @@ struct Gauge6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/tcsaXs2URNK2m76ABg18jg/zh-cn_image_0000002829709151.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84D8809B63AAAA714379C6B65A909F200AFDF0096BCA9ED67DFFA59B7A45C18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4nboSbMcTAGrSnkY6zm4zQ/zh-cn_image_0000002834387263.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E498844446DDCF3DD37D3CF72BB7C4C91E8A54FD7BC7AF9B20D660C6FCCB05)
 
 ### 示例7（设置起止角度）
 
@@ -718,7 +718,7 @@ struct Gauge7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/jv4A0FbrQYmocs8CSRRyng/zh-cn_image_0000002829749097.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2CADCF9FA36EC45E03AA6B194A9998E6CF60CD28E047EB6C24287791AA40BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/YCwcRNA3Rle-HKSQoQ-BSA/zh-cn_image_0000002805987574.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B805F9A91519F8D94B761EFF9BEDEFE0854136AC1D52A747C89ABA0D8171F1B)
 
 ### 示例8（设置定制内容区）
 
@@ -803,7 +803,7 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qYPw3wgeQjmTjlZjXqkKMg/zh-cn_image_0000002801309244.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=950033157647DB817280B34B322F1036291956C82746A65CB58E70A207120CBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/b1JXFXBoSwu5cQ-XMmexEA/zh-cn_image_0000002834467263.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9938D653E2A3BC7C278C84156CCBE78CBF04496E59ED7EBEEB5768680A79A8A8)
 
 ### 示例9（设置隐私隐藏）
 
@@ -836,7 +836,7 @@ struct GaugeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/rbtgTevxSAyzOsoVzO_p3A/zh-cn_image_0000002801149300.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=72973E00CB982BDA8FF33954F0CCB618B4B077DA620FC4A02527F9972DA21F3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jItqhCh7RBqBBhYkTQeSOA/zh-cn_image_0000002806147508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8907F381C947AAC245F319192FFB06E3F367EF1CE8457672191CA5306B64A6B2)
 
 ### 示例10（设置自定义指针）
 
@@ -873,5 +873,5 @@ struct Gauge2 {
 </svg>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/VSealVY4T7OwnQMBrKTx1A/zh-cn_image_0000002829709153.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA199A771B51961FD972A3AE62866C26F9C12D152C99C93D32343FF24E4AF24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/pbBdrhGaSUaOEOZgPNz5oA/zh-cn_image_0000002834387265.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=0153DA0C39769D83F483E182D563F078CA5130C7872A2D12716EBD62443CF8A6)
 

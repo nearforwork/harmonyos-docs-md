@@ -4,7 +4,7 @@
 
 当元服务需要获取用户收货地址时，可使用[选择收货地址Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-ship-to)，引导用户添加或选择已有的收货地址，并最终获取用户的收货地址。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Yi9vS3sVQVebHUW8ihODVQ/zh-cn_image_0000002801310390.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=583230074FA7620BC4A01103324C2F803DF4CE691975E386B67CD91CCCA8D4CD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/r6Wjg6L7SFmXIbf5HggR4A/zh-cn_image_0000002834468349.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF69717C7F9E0C35B4EC98707210325380CCF0D6E891DDFB21E9A35EE6C55173 "单击放大")
 
 ## 约束与限制
 
@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/L6KjijEeRw-TbQXolLnZFw/zh-cn_image_0000002801150444.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B24921785774E3B4E2EAAFAC89214BEFF5EF3BDFCD3D525874172D015EE3C71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/BBA1hM4BR1a_wxzW988T5g/zh-cn_image_0000002806148594.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAB26AF10661C08FA518C987E946E57F8E3940220B77BCC81C2D6AF62FC166C)
 
 流程说明：
 

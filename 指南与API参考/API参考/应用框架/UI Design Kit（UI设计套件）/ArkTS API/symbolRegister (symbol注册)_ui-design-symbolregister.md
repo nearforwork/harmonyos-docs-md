@@ -81,5 +81,5 @@ struct test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/svmbMJjUR8akPYvHYgWdhA/zh-cn_image_0000002801149926.png?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=136F295F485329ED274141275E46670DA04A259E63E706AF71C7018AC537BCA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/LIBkvVpuTOe0Ac9gT0Hktg/zh-cn_image_0000002806148136.png?HW-CC-KV=V1&HW-CC-Date=20261215T061758Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B04F36CD9458FE13D26B834788AE59429C3BD9FC7C094D2D3D3CB689C30EB45)
 

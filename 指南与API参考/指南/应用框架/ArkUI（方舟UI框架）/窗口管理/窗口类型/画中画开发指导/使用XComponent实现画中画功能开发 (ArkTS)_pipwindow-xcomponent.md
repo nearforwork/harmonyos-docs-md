@@ -320,5 +320,5 @@
 
 以上示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yTfoG-WlR6yKCtK_LHGutw/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4681B471C8F127D3C5C23DF4BF806534DDD69569C574C4354051A099A2E461A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/KxybxhwHTyW3-EqACDa6Tw/zh-cn_image_0000002806145414.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0BCC4BDFBA6E642EBC68C3C8EF2A732E1D941577386D42D2D4138609103851)
 

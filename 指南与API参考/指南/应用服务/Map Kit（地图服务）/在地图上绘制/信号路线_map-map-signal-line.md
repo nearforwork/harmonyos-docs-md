@@ -6,7 +6,7 @@
 
 信号路线是一条能够动态反映地图上信号强度的彩色折线。信号路线可预测路线中的弱信号或无信号路段，提前提醒用户下载离线地图、提升户外安全性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/TAOFizlMRiGtjHUkVdF_iQ/zh-cn_image_0000002801148280.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D87E76F64D7D628D8379FA78B88995CE3D9A9C4CE4C8D0FF87A0BCE01B2FDEF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/_tOcTmCaR5WjsOfsDZ6Mrw/zh-cn_image_0000002806146480.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36436D16512E40DC132856C09EF9BAD85EBFCBBAA911E6DBC9A40D226BA3ADC "单击放大")
 
 ## 约束与限制
 
@@ -48,13 +48,13 @@
 
 * 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，在项目列表中找到需要开通"信号预测能力"的应用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JNiLrFSoTCKwGuaTysXXOQ/zh-cn_image_0000002829708135.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A5C7547756702CEF88D51548572C3F5446F73688F2C575F9903BFC859543FAA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/dp5dy962TuSbamQgAMwwKQ/zh-cn_image_0000002834386239.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B4F341E42219524D42545E2AEEBF8606BBBC1AE453B6BFD23A3F31D2A5300FE)
 * 进入"开放能力管理"页签，找到"地图服务"开关下的"信号预测能力"，点击"申请"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QyBJ-fFgSzWSckISfUXmog/zh-cn_image_0000002829748077.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=115CAF67C4B744FD5C67F0E8131B42390DD94AFD702BF0665595F842B7793006)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/i7j7ELZZQmego18L-L5Q5Q/zh-cn_image_0000002805986552.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0AD2D04314BCFD993C087F06C829E55F8790AB42C5C2997177DC4458BAFD6C)
 * 确认您已满足开通信号预测能力的所有条件后，点击"下一步"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jpauMa9LSCuDmArYvxJa_w/zh-cn_image_0000002801308222.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EDF4E45A737E8A3183E07A093CABAFDCE38BF03FBE950752EBC9D33C82F3CD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/fj0_8jroSaqEHfQmt-BRHg/zh-cn_image_0000002834466235.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E730D32403D0AEB1241C123169B665F3FDA71A9AC593EC39532DB8C4434CE1DB)
 * 填写申请原因。
 
   > 说明
@@ -64,12 +64,12 @@
   > * **使用场景**：说明权限使用场景，例如在XXX场景下，需要使用XX能力。
   > * **申请用途**：描述该权限的用途，例如用户使用XXX功能后，进行XXX操作，提供XXX服务。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-QsylvdxQsSBUKzwR6TrJw/zh-cn_image_0000002801148282.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5ACE6786B4797ECD7FFC0F11157A356BCE769C29BAB90947EAA2C32EC283FCC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/43w79xJ6QSqBX0sr6-5IQA/zh-cn_image_0000002806146482.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C3F585B7958C609CADA35B320F54467B2BDE40AB77F3EA4EB3555A7A1DA1C1A)
 * 系统将推送消息到互动中心，请等待审核。3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)，请注意查收。
 
 * 审核通过后，勾选"地图服务"和"信号预测能力"以完成配置。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/m1J4Gdr8R-qC8wv6MrKWRw/zh-cn_image_0000002829708137.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B36BC5E790BCBAA159FC4003B117B656EDC0D6F5B1D15D4B14D3E916196E5F6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/G5n3zXYQT3-eJVN6-52yeQ/zh-cn_image_0000002834386241.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC7779FA8AD50664EEE0040A8479DEAE4F95BBD6E9ABDCA39F75560189203AE)
 
 ## 开发步骤
 

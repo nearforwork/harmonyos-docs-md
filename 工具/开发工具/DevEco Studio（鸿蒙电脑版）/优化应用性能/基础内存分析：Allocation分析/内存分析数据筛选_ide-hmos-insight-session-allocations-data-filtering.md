@@ -12,7 +12,7 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * **Created & Existing**：详情区域展示当前框选时间段内分配未释放的内存。
 * **Created & Released**：详情区域展示当前框选时间段内分配已释放的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/RrRLZLTiS-WcycWCpFe-Ig/zh-cn_image_0000002827031257.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B9769203EAAE616423671E7528256EAC390D46F9B0B2BE1B0F5467B234F7FC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fPgNzs69S_y59sK4l3urnQ/zh-cn_image_0000002827031257.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86EB5AC1B113A472F0AFA46D0CC0FF005A510A60E92D2E4105457122B691C40 "单击放大")
 
 ## 通过统计方式筛选
 
@@ -21,13 +21,13 @@ Allocation分析过程中提供多种数据筛选方式，方便开发者缩小�
 * **Native Size**：详情区域按照对象的原生内存进行展示。
 * **Native Library**：详情区域按照对象的so库进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/JNSTg8lAQHuSq83vx1ntyQ/zh-cn_image_0000002798591364.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8AF9EFE305D684240B9F0DFA049B79801A7668DE2DB5A43C178C382BBA84E5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/88nW6gczRGyc7XNGC8FQLg/zh-cn_image_0000002798591364.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D6FF758A1398FF4E22CC1D6BF345132EE49E395CD486277E8DADB8D8A7F4A7 "单击放大")
 
 ## 通过搜索筛选
 
-在**Native Allocation** 泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/8yS1T6f8QTq12vaUZJJQgg/zh-cn_image_0000002798751284.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E32AC2C47B9BBABCAFBAD2CAA106A83D3EBF9A27F65A8DC0E5B3E0E170C9DC)按钮可依次显示搜索结果的详细内容。
+在**Native Allocation** 泳道的页签中， 根据界面提示信息输入需要搜索的项目，可定位到相关内容位置，使用搜索框的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/tNh687i4QAqaqB_azdmiZw/zh-cn_image_0000002798751284.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A78B9A87DF8CFD8B1FFEBE6F5B604535386029F3A2B46FB29A58FD460CF1866)按钮可依次显示搜索结果的详细内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/vnlgoSFTTgGIWIrOPhxYXw/zh-cn_image_0000002827191209.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAC5D37A4B14E8DBA7C22E6E523DB3AB3218223D480976D7618BC6EF9515BCC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/YofiwdPaQfqMWBfd313VWg/zh-cn_image_0000002827191209.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96CB08AFD6A9DC6164EA42B2C151B99494E337E3441D7C0E8D835081D772E80 "单击放大")
 
 ## 筛选内存分配堆栈
 
@@ -38,20 +38,20 @@ Call Trees选择框包含两种过滤条件：
 * **按分配大小分离**：在内存分配栈完全相同的情况下，会按照每次分配栈申请的内存大小将栈分开；
 * **隐藏系统堆栈**：隐藏内存分配栈中的系统堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/QHIp4tQqRFWYpFoC6-GNug/zh-cn_image_0000002827031261.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=382903096EA8E1DE48B36DC11FE029011C8051A7D890928C7E9052811BEABD88 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hION9aMOQWury5_zjTf14w/zh-cn_image_0000002827031261.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3C32EB6CD62C9CC1F9CD0121D6283B08A9A93D638840732D028453738A0F77 "单击放大")
 
 **约束条件**选择框也包含了两种过滤条件：
 
 * **Count**：根据指定的内存申请次数过滤内存分配栈信息；
 * **Bytes**：根据指定的内存申请大小过滤内存分配栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/LC_MUjawT2WYfU7qBuGFvw/zh-cn_image_0000002798751282.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=9672E02D7B5F03AE630E7A0696FD9896AAA0CFE5AC373B1AEA177C927C4D8DD4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/1gn-rmLbSd2xZfX9v17zrA/zh-cn_image_0000002798751282.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=39CBD54AD1DC90B65ADE32280B6E53905319EFEC7D6F216710CFD326CB8C1A0D "单击放大")
 
 在Call Trees页签的More区域，单击**Heaviest Stack**旁的隐藏按钮可以单独控制是否显示More区域最大内存分配栈中的系统堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ch7kKz7xRhiLGzqduMf1_w/zh-cn_image_0000002798591366.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D2F3F1148681F993287067835C57A8C256A2EF52552B0524CD41AFB7D04C08 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/C7XdNfGQT4mXb_s7O5dxxA/zh-cn_image_0000002798591366.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C42941EB355505C42588A4F297E2EE7DAB396D7F9E14307ACF7AD06BFADFAFEA "单击放大")
 
 在Call Trees页签，可以通过右上角的**火焰图**切换到火焰图视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/zxKCjp6oSY6Dy2yeONgz0Q/zh-cn_image_0000002798591368.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BFB870602446BD4235D70BF502ACB16E522D88758F8A653D0C043325B085C86 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7-dssdunQwqA6p_wvrGF9A/zh-cn_image_0000002798591368.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F663571BB55677397E19762F4F52FAF9F034392D0CE791BA05ADD19F2E4995 "单击放大")
 

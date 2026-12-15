@@ -8,7 +8,7 @@
 
 5.0.3(15)开始，支持折线绘制纹理功能；26.0.0开始，支持折线添加文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/gtqsnzZhSy2wiuPTOkvRpA/zh-cn_image_0000002829708131.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1183E2B287343769DD66C4EDE9CB847B0ADA408F73599CA3B87FA36A745BB26 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/s-rZ2HzbTzqk1MLoHfRxjw/zh-cn_image_0000002834386235.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF6FD746CF28EB55CB3CB8208564F59A231FD7DA115C5E35EC26F6AC5E07EFD "单击放大")
 
 ## 接口说明
 
@@ -100,7 +100,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/X_Ivy5RfSgOqQxgVUK7nEA/zh-cn_image_0000002829748073.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A15B2D945EB74FF84994DFB027E6E49C97DCD1A2AA8AB988E30BD4373FE131 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rXJNYPg1R_G2khfRTREpBg/zh-cn_image_0000002805986548.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A7C10CF95CEBABED8B11E397B9860295D75BFA561CBD727F08ACC8CDD7CC94 "单击放大")
 
 ### 设置折线分段颜色
 
@@ -134,7 +134,7 @@ let colors = [0xffffff00, 0xff000000];
 this.mapPolyline.setColors(colors);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_NvrvxIdSVO3EpKOaRKQdQ/zh-cn_image_0000002801308218.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8987CC230F90E161C9AF8EE8904182FC13976EDAD85115D78B389DFF02A2626 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/LXA1ibnFSWSxlXT008xUpw/zh-cn_image_0000002834466231.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCACC604049BAAC9A1E60B9643DF0D3034FBC44F54768F71EAAF72449C1A455 "单击放大")
 
 ### 设置折线可渐变
 
@@ -167,7 +167,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 this.mapPolyline.setGradient(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/wq3yEmG3S7G0KzjtnAQyQg/zh-cn_image_0000002801148278.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA948F02454660F666FB679D930B0F41BF44FC4A60E0969D925DEAE424F57323 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Si3IHOKGTTuUi7-KaOftMg/zh-cn_image_0000002806146478.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A243E4BC506F164C5E7A2AD73BD619E8B51DD9D405C7DEE6443387EF72888405 "单击放大")
 
 ### 绘制纹理
 
@@ -196,7 +196,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 await this.mapPolyline.setCustomTexture('icon/naviline_arrow.png');
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/dTbF5f6hRiyf3vH9OTYIYw/zh-cn_image_0000002829708133.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=7225B10E3A974FB6D15ED6A3BCB450839261C78254D999DFDE68159EC4ACA984 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/38Gy_egvTL-9qlvPq_D_hQ/zh-cn_image_0000002834386237.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBC9601030C6D3EDBDB78AA24581922E872C6D0DDD381D83BDF38F814698B7B "单击放大")
 
 ### 折线设置分段纹理
 
@@ -233,7 +233,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 let mapPolyline = await this.mapController.addPolyline(polylineOption);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sWPKzYxEQjyxWd_2gvyNSQ/zh-cn_image_0000002829748075.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=826FB9231C833C1243DA92CC417450E002C97869738E41840FE1923FC72B5AE9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qLl6n_CrRF6cVvA4yiEJFQ/zh-cn_image_0000002805986550.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD34018DE47B34BE637E39E0EF12069F3A07E8FB342109AFA12D5FCA93A5408 "单击放大")
 
 ### 折线添加文字
 
@@ -257,5 +257,5 @@ this.mapPolyline.addLineText(textLine);
 this.mapPolyline.removeLineText();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/cLT7sGdCR4um2B6LsozJqA/zh-cn_image_0000002801308220.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DACA5A00BFC4BBC4FB0EDDCF8BF1F2FA45D325965EF7100BA204E5C6D0D9380 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ktrG_wIhQHaj2yh2pYkCGg/zh-cn_image_0000002834466233.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0FFC6FFEA2FA06CD9029348534D428515D26EC0FD3A8D60570DFE1DF353B34 "单击放大")
 

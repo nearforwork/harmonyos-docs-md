@@ -8,5 +8,5 @@ AR Engine通过命中检测（Hit Testing）技术，将终端设备屏幕上的
 
 **图1** 命中检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/5DhYEIboRyqFIeDJ9Spdwg/zh-cn_image_0000002829707677.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE9D6EC40C20D2CBDD5A690F9B0DE127CE375E27A609DD06E6EA53688C8C0DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/dnYkEttrScucOQF8QaKleA/zh-cn_image_0000002834385785.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17E7272901C767FA5A2DBA04D774F92FAD6551F795412A2C2B8D6410E351938)
 

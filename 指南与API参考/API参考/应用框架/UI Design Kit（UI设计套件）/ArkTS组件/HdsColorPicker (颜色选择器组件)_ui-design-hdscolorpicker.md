@@ -235,5 +235,5 @@ struct ColorPickerExample {
 > phone | tablet
 
 执行上述示例中的代码，进行颜色选择，效果如下：
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/N5ac4BcuSMGkav5gO5uw3Q/zh-cn_image_0000002801309886.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=2179EF84CC1F047B3A06141A0B0D7F957EAEBFE4EE06EAD253B35246DA2CC60C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/x5tOXzAkTwWBBvSO2qa9_A/zh-cn_image_0000002834467909.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061800Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D37587A179EFD5760FE45A16482A7266CB0F554F28DBEFC6B538DC8F973860 "单击放大")
 

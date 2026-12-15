@@ -483,7 +483,7 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wAuLhxyISnWrJWh2Ep7iNg/zh-cn_image_0000002829708581.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D408C2CA54D0E3FD9E8D7E87D3492DC56AEEF59809D2ED39A524C9F9413100)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1cN3A8MAQViXZkjhHQ2Ynw/zh-cn_image_0000002834386693.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EB6D1C6545EFBD5B4B7DA84A39B1A35271A74A9C0FA4762394BAEE8598E8E1)
 
 ## getFont
 
@@ -920,7 +920,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Aqyl51vlSDynqZUXdIMk1g/zh-cn_image_0000002829748525.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=828AB0F7D55DD00861FF8601129AE72541D4C10FB8A7752F527924A7DF37CFAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/C4uHHwhxTtiqRdXJlA3aDw/zh-cn_image_0000002805987002.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FAF6D06527F02678A3E09415C717BC86BF39DB49997552E5467746985008AF)
 
 ## animateTo
 
@@ -1461,7 +1461,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/S0lL9n0lS4yJ9PrEGsLJ6Q/zh-cn_image_0000002801308670.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7246F71E2717A261C539B113C592E86A0E3DF9AE40260BD12660826018EFC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iWQo6OauSL6SVNCIvXecWQ/zh-cn_image_0000002834466685.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=238FC99AAC5FCBC96AF213AD17E357D9DD578E7B7EBE0194E5FA2D8D85857465)
 
 ## showActionSheet
 
@@ -1537,7 +1537,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3wdD96_HQd2uDEH0uI6ftg/zh-cn_image_0000002801148728.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=932741C263BDB47F646E86A0BD23D7FB84CE8CA9A0EC5FB0DCFFFEA9C2221CF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/moU1IwytRXmyuip-fWnlRQ/zh-cn_image_0000002806146930.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3844F59F9425F06FB54D775457D8DECEA4CED1D4A008EECBB7033F10F2E3BB6D)
 
 ## showDatePickerDialog
 
@@ -1617,7 +1617,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/c4XcX2ZOQIm4pkVb9q_IvA/zh-cn_image_0000002829708583.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6B4CB747DEE9D6D78E9708E6CF7B54B35487DB371D48CD160E1776CBA6F3A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CdUryEqzQJ-Z__IO1yBZYQ/zh-cn_image_0000002834386695.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA56661968249CF22D1312FE11D1E325A10715FFDD807B4307EBB3E9F50903E)
 
 ## showTimePickerDialog
 
@@ -1769,7 +1769,7 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kcbGOpg5QBWlbS6E4_lQ_Q/zh-cn_image_0000002829748527.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B0F1EDC204AFA4353CFA422B0025B952E070EE3864ED0C167C6A842AF88397D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2A_euSMyRcCJJ9s4EaDitw/zh-cn_image_0000002805987004.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=C797DA96954360404F92F09F583BCAF0529E1356AA6712F4AFCD5AE4E0076583)
 
 ## showTextPickerDialog^20+^
 
@@ -3322,7 +3322,7 @@ openBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOpti
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)。
 
 |错误码ID|错误信息|
 |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3455,7 +3455,7 @@ updateBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOp
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)。
 
 |错误码ID|错误信息|
 |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3583,7 +3583,7 @@ closeBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>): Promise
 
 **错误码：**
 
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)错误码。
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[半模态错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bindsheet)。
 
 |错误码ID|错误信息|
 |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -3877,7 +3877,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/I18iymn1RfyRapsRF9diaw/zh-cn_image_0000002801308672.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C9BBB80C93816B85945102B10088D57B83F792962C06526619D0B252B1F5C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UHHs1WfsQCm3Z-g7SWmoSQ/zh-cn_image_0000002834466689.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=71585695700222A1CD9D7ABF93063674CF44549E9F30DB20B4E15964AE450B61)
 
 ## unbindTabsFromScrollable^13+^
 
@@ -4562,7 +4562,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EmFGBihvSWu4kI6xkbRBYA/zh-cn_image_0000002801148730.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE89D3A8AF290B607121183E8D6B84FA080A708B2A1EC6FCB797A1F5A143C15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/zwtOSMKBTdKOkfdMqRk62w/zh-cn_image_0000002806146932.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50718D20BA8D9962A16246D34C78C3CFEBDA859DA5325C904B684897E140843)
 
 ## getPageRootNode^24+^
 
@@ -4717,7 +4717,7 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dR1Z0MwbTVGA7gPkwAbkXQ/zh-cn_image_0000002829708585.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F2200C8F3C5BFC7C03333E21C45556D2ED9E5D856E7DE9F1A76856B134590F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MkjsVYXQSDKgSIEgTyhIUg/zh-cn_image_0000002834386697.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3827FE356137464BEFB9EBA6244D80A4F308F640F9611A1B132666435518A025)
 
 ## isEasySplit^24+^
 

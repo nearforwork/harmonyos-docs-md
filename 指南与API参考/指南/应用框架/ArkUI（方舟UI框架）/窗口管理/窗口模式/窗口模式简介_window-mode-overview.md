@@ -181,7 +181,7 @@
 
 分屏模式是指应用窗口占据屏幕的某个部分，与另一个窗口同时显示的状态。当前支持应用内分屏及应用间分屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/ZWqYPtO4QrGqWnY5gGNfFw/zh-cn_image_0000002801147202.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D60FC3F35E0ED7731DF2086D7FB6D61A045532784E861A031D3807B6B4F5AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/0EfaZFVjT0m1aNYfvKd5RQ/zh-cn_image_0000002834465165.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE355628DCE115271D2B3BE97A1FFABA6D1393C523D79E427F268D3AC8EDDB6)
 
 **特点：**
 

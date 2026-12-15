@@ -27,7 +27,7 @@ struct Index {
   }
 
   aboutToDisappear(): void {
-   // 移除监听。
+    // 移除监听。
     try {
       display.off('change');
     } catch (error) {
@@ -37,9 +37,9 @@ struct Index {
 
   observerWindowByChange() {
     this.newDisplay = display.getDefaultDisplaySync();
-  // 听显示设备的变化（如屏幕方向、分辨率、可用区域改变等）
+   // 听显示设备的变化（如屏幕方向、分辨率、可用区域改变等）
     display.on('change', () => {
-    // display.getDefaultDisplaySync返回应用所在屏幕的Display对象，该对象的width和height属性可获取当前屏幕的宽度和高度。
+     // display.getDefaultDisplaySync返回应用所在屏幕的Display对象，该对象的width和height属性可获取当前屏幕的宽度和高度。
       this.newDisplay = display.getDefaultDisplaySync();
     });
   }
@@ -70,12 +70,6 @@ struct Index {
   }
 }
 ```
-
-效果如下：
-
-|竖屏|横屏|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/BVdhoH3yTyarYsQ8PjrpEg/zh-cn_image_0000002802039475.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA48D6B1E892AF3EE507055A503C22743346F3505E1A718E5BA3B863DEE8B849 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/pqk2h6c6QCO-XHXh1rJIbw/zh-cn_image_0000002772839718.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA1F35D3CB7C0CDDDAC1FA5029F29D6BDB339EF0FF4223A9699E24557CCA558 "点击放大")|
 
 方案二：通过on('windowRectChange')方法开启窗口位置及窗口大小变化的监听。
 
@@ -109,7 +103,7 @@ struct Index {
   }
 
   aboutToDisappear(): void {
-   // 移除监听。
+ // 移除监听。
     try {
       this.windowClass?.off('windowRectChange');
     } catch (error) {
@@ -154,10 +148,6 @@ struct Index {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/oDLi3w_IS-OlLFixWXzrwg/zh-cn_image_0000002772679744.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=E500BAE4B26AA7EBA2A708E2B0C26175F18F161F100634F5744B1243AB802C52 "点击放大")
-
 方案三：通过on('windowSizeChange')方法开启窗口尺寸变化的监听。
 
 ```ts
@@ -191,7 +181,7 @@ struct Index {
   }
 
   aboutToDisappear(): void {
-   // 移除监听。
+ // 移除监听。
     try {
       this.windowClass?.off('windowSizeChange');
     } catch (error) {
@@ -204,7 +194,7 @@ struct Index {
       this.windowSize = size;
     };
     try {
-    // 通过on接口开启监听
+      // 通过on接口开启监听
 // 在应用分屏和悬浮窗模式下可用此方法监听窗口大小的变化，对应用进行适配
       this.windowClass?.on('windowSizeChange', callback);
     // 关闭指定callback的监听
@@ -240,10 +230,6 @@ struct Index {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/H7SSUft6TQiiU7JL3HYmAQ/zh-cn_image_0000002802119573.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE378C0D9EEDFC68285CEE07A36E52CCD5517F0B4490A1D411026D2E8B2DBF4 "点击放大")
-
 方案四：通过display.on('foldDisplayModeChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。该方法适用于折叠屏折叠状态变化时，获取窗口当前的宽度和高度，以达到折叠屏适配的效果。
 
 ```ts
@@ -265,7 +251,7 @@ struct Index {
   }
 
   aboutToDisappear(): void {
-   // 移除监听。
+  // 移除监听。
     try {
       display.off('foldDisplayModeChange');
     } catch (error) {
@@ -275,7 +261,7 @@ struct Index {
 
   observerWindowByFoldDisplayModeChange() {
     display.on('foldDisplayModeChange', () => {
-     // getLastWindow为异步方法因此需要添加延时来获取最新的窗口实例
+    // getLastWindow为异步方法因此需要添加延时来获取最新的窗口实例
       setTimeout(() => {
         try {
           window.getLastWindow(this.getUIContext().getHostContext(), (err: BusinessError, data) => {
@@ -320,10 +306,6 @@ struct Index {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HxxPZ0k4QF-Ks74yV2BQGg/zh-cn_image_0000002802039477.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF0B77C609AD2AAEACBFE89B85943D9640095C730BBCD45E64DBC286C242F22 "点击放大")
-
 方案五：通过display.on('foldStatusChange')监听折叠屏折叠状态的变化，再通过getLastWindow方法返回的窗口实例中的getGlobalRect方法获取窗口的宽度和高度。
 
 ```ts
@@ -345,7 +327,7 @@ struct Index {
   }
 
   aboutToDisappear(): void {
-   // 移除监听。
+  // 移除监听。
     try {
       display.off('foldStatusChange');
     } catch (error) {
@@ -355,7 +337,7 @@ struct Index {
 
   observerWindowByFoldStatusChange() {
     display.on('foldStatusChange', () => {
-     // getLastWindow为异步方法因此需要添加延时来获取最新的窗口实例
+      // getLastWindow为异步方法因此需要添加延时来获取最新的窗口实例
       setTimeout(() => {
         try {
           window.getLastWindow(this.getUIContext().getHostContext(), (err: BusinessError, data) => {
@@ -401,10 +383,6 @@ struct Index {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/EtRcVOwtT6iRijz8-4X8vA/zh-cn_image_0000002772839720.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=C583D2765E1321276D0432EC3F42861CAD0F68AFB4468632530F4FCC7705E903 "点击放大")
-
 **Q：Pura X折叠设备布局存在显示问题，需要进行适配，是否有直接判断可折叠的API，便于做适配？**
 
 **A**：处理方式如下：
@@ -437,7 +415,7 @@ struct Index {
           }
           windowClass = data;
           try {
-           // 对窗口尺寸大小变化的监听
+       // 对窗口尺寸大小变化的监听
             windowClass.on('windowSizeChange', (data) => {
               AppStorage.setOrCreate('width', data.width);
               AppStorage.setOrCreate('height', data.height);
@@ -511,5 +489,5 @@ struct Index {
 
 **Q：内屏（锁屏或非锁屏状态）切换到外屏时，默认显示和解锁后的应用界面接续规则是什么？**
 
-**A** ：内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide#section1159145510419)。
+**A：** 内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide#section1159145510419)。
 

@@ -6,7 +6,7 @@ DevEco Studio内置环境变量的设置方式如下：
 
 点击菜单栏**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> Tools > Terminal**，勾选以下选项表示开启内置环境变量，重启DevEco Studio后生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/X6lkQfmIQOClqEDL9dra2g/zh-cn_image_0000002792863284.png?HW-CC-KV=V1&HW-CC-Date=20261209T070903Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DFA57CACCB93FFAF765A6185977177FB4DE3E9AD5D57F360546E459B783354)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/oRVZvHbcQ8G3ZAFwZmq4Iw/zh-cn_image_0000002792863284.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDC748D1E12722797B595D2517453A07E9AC4733B17E81E4622AE1988EF54AB)
 
 除了内置的环境变量外，开发者也可以在本地系统中配置PATH环境变量。如果同时配置了内置环境变量和本地系统环境变量，两者存在优先级关系，实际生效的环境变量如下。
 

@@ -52,7 +52,7 @@ AppServiceExtensionAbility组件当前仅支持2in1设备。
 
 2. 在myappserviceextability目录，右键选择"New > ArkTS File"，新建一个文件并命名为MyAppServiceExtAbility.ets。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/DJkidx47Sm28ExRdBwMuMA/zh-cn_image_0000002829746003.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32E53336515CF1160C667AAA18C2CF8AB0FC7234451D0052EEF43C8D8137D69)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ZmMKjrFJRBGqugvs7wXDcA/zh-cn_image_0000002834384175.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=929EC0AAD7CC2005C98A8D9D2C3CF4A2D22B74A4C3CCDAF050602CAB25DB8010)
 
    其目录结构如下所示：
 

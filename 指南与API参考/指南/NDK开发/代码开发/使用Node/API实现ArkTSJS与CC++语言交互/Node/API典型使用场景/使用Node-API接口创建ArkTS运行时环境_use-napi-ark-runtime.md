@@ -149,7 +149,7 @@
           return nullptr;
       }
 
-* ArkTS导入头文件
+* ArkTS导入模块
 
   ```TypeScript
   import testNapi from 'libentry.so';

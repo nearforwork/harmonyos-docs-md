@@ -19,7 +19,7 @@
 
 ## HCE应用刷卡的约束条件
 
-1. 基于刷卡安全性考虑，不论HCE应用是前台方式还是后台方式刷卡，均不支持电子设备在灭屏或熄屏状态下的HCE刷卡操作。
+1. 基于刷卡安全性考虑，不论HCE应用是前台方式还是后台方式刷卡，都要求电子设备处于亮屏解锁状态。
 
 2. 电子设备必须具备NFC控制器芯片，才支持HCE刷卡能力。对于是否具有NFC安全单元芯片，没有约束要求。
 
@@ -61,6 +61,7 @@ HCE应用开发者根据业务需要，可以选择实现前台刷卡或者后�
 5. HCE应用后台刷卡建议使用单独专用的HceAbility实现，以减少[onCreate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)函数耗时。
 6. HceAbility的OnCreate函数中除了[hceService.on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cardemulation#on8)外，尽量减少其它操作。
 7. HceAbility的OnCreate函数中hceService.on要同步执行，不能异步执行，以免影响HCE通信时序。
+8. HCE后台刷卡只提供刷卡能力，不提供应用从后台拉起到前台能力。
 
 > 注意
 >

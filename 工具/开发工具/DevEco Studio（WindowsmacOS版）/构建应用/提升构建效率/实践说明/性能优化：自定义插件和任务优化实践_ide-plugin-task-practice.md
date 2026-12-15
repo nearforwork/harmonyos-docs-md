@@ -41,11 +41,11 @@ export default {
 
 点击ReBuild Project构建工程，构建窗口输出日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mF49lo7fTSya0rF8t3KZVA/zh-cn_image_0000002821822799.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A2CD278A7205CD39A5974896043C4A7A65EE5C94A6EF9D7EE7B082B79D4E75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bBGM-RlaQuqvEblhtP6MuQ/zh-cn_image_0000002821822799.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=48350BD0963D09BBCBB68DECD4D9DA973D2771AA12DF43C0A8C25CEC16FA413D)
 
 执行Sync时，也会触发下载操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/FiRKPnv-STuu2KJnJs_2Ng/zh-cn_image_0000002793022852.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F88B1A35DABC8F421F0A6D8D6D711C2E8253878099AE2B524BDDC6E369FE08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vnKpgDGOQ5-et2ijW8qbmQ/zh-cn_image_0000002793022852.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=55899D360142BEAD7EB4DFB5CDF73A64EA9D38C9A34A3950DEF8228C88F4B7AE)
 
 ### 问题分析
 
@@ -102,11 +102,11 @@ export default {
 
 改造之后，Sync流程不会触发下载操作：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/DM-U3AdhSjSCc_iKIFLyJg/zh-cn_image_0000002821822801.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C711B40015FC2917BD0BFFD9A6478B79822F6590924BCCFBAD82ECEE5021E5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VfsTCur7QxGLfXTJdGEJMg/zh-cn_image_0000002821822801.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8CAE4B1D915BFEE73B479551F1B05899EDF6310FF3FF1D3D0344B4A81E33D9)
 
 用户的业务逻辑在任务执行阶段执行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/nKBTouARSlWJVSJlXF_efg/zh-cn_image_0000002821822807.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBE4844814A29C09BB71EE5445F15DE5312B291B0B023DADAAE85A0CC6866CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_G-gRWjfTv29hK1TE_H93Q/zh-cn_image_0000002821822807.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=09439AF8C5CAA0CC94D131CECC318D713317201EA3E0F2B7D135B545D2052422)
 
 还可以进一步利用任务的增量机制优化增量构建场景，请参考下文介绍。
 
@@ -172,7 +172,7 @@ export default {
 
 点击ReBuild Project构建工程，构建窗口输出日志如下，端到端全量构建约15s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/7DQd_4pqTJyeqa6tjvXnvQ/zh-cn_image_0000002792862894.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=442652F6EDE53A13FD7B7714D580578E6DE6661DADE21C4E27582FF5D038A23C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/MKpLeO2CREKoTPuWGVjn7w/zh-cn_image_0000002792862894.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=9079D9AEFD03D8ED2D8E4F94D7427A733DBF1A9578AE2AD9CCDFACFD79D0A073)
 
 ### 问题分析
 
@@ -182,12 +182,12 @@ export default {
   * 现象：两个自定义任务每次构建都会重新执行，即使源码未发生变化。表现为连续两次构建耗时基本相同，自定义任务显示为"Finished"状态，表示任务已执行完成。
   * 影响：每次构建都执行自定义任务，影响开发效率。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/FC8PDMpNQ2qgfoz3D6fckg/zh-cn_image_0000002821822803.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0749B6FA6E2F611226723617625079D58713DBB0FFA0F009F70912389BE5E7B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uRNodrJYTLOYbdwWf4HmKw/zh-cn_image_0000002821822803.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DDCE794687DA180D906015C4E3F495FD1CC2F2D73D4742883D414292463F919)
 * **问题二：串行构建**
   * 现象：两个自定义任务没有相互依赖关系，但Build Analyzer显示CustomTask0和CustomTask1任务串行执行，并且在主线程中执行，阻塞主线程执行其他任务。
   * 影响：构建总耗时是多个任务耗时总和，构建时间长，且无法充分利用CPU。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/hl49H9KgRqOZwTy21Aw_Eg/zh-cn_image_0000002792862892.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=20937F5D95FD3A9090880A11C730CC134006E4C1B392FCAC3A716C1FB92E3C14)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/pCTOvTXeTDqFySiQoe-IGw/zh-cn_image_0000002792862892.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7349AE7EF8714538A46EBCB6A4D82B9C0BF4508C932262AF8C5BD7293D568FB6)
 
 ### 优化方案
 
@@ -268,7 +268,7 @@ export default {
 
   无代码变更时，重复构建，结果如下，自定义任务显示为"UP-TO-DATE"状态，表示任务被跳过。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/YLWlGtO6QemLMOyIkvaZuA/zh-cn_image_0000002793022856.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0345BD050EB6BF3DD45F69CB36140D40E13C277C70A3CE4E0E06A8A7880856B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3RSjbnQsQgm0vdljdKiWvg/zh-cn_image_0000002793022856.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=874C5DA6F944BB2F2AB34E16D9EE81CEE29AA73BFDDB36D08A6D20D429D6F836)
 * **优化二：并行执行**
 
   对于耗时较长的任务，可通过[submitWorker](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-api#section94763341419)接口将任务分发到worker线程中执行，实现并行处理。
@@ -365,9 +365,9 @@ export default {
      ```
 
   并行效果验证：
-  1. 通过Build Analyzer观察，CustomTask0和CustomTask1呈并行执行状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/iZrpun8GS82mgx0fHQPgfQ/zh-cn_image_0000002792862886.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADF8AC253A0F760E878FD4B2BC9CC1A84B3E9E8C6C2C941BA9D501F6383E2F0)
+  1. 通过Build Analyzer观察，CustomTask0和CustomTask1呈并行执行状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/U57YQK67SQSNHiZjGJPP4g/zh-cn_image_0000002792862886.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=374C2A0B96EBF0603E7973A7A9F03E2FF2BB0313010B38BFFD8334DBAF642AF0)
 
-  2. 编译构建耗时也得到优化，从一开始的端到端全量构建15s降到10s左右。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/htD7ttlrSOeB_nWAWo0ZXg/zh-cn_image_0000002793022860.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDAD2AC49C0FA3E65D1206C76261381089461186C33EAACEF34C7C917D61929)
+  2. 编译构建耗时也得到优化，从一开始的端到端全量构建15s降到10s左右。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Jeqrxv-aSruiCWNuwTl5nA/zh-cn_image_0000002793022860.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=42BC3990FF469810A8D9AD75732E3EAC2BF0DB8C2BC93D02A0ECF1A645C6FAEC)
 
 ## 总结
 

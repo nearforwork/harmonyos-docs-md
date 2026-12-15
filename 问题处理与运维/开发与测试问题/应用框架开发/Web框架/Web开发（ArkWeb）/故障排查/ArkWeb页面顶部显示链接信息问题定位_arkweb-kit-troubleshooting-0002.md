@@ -4,12 +4,9 @@
 
 页面标题处显示链接内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/xav1I8UDQ2mxY6KVN8O5iw/zh-cn_image_0000002795303511.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D4D6797FC2AC4B5EC74086A5498BECBFBCA4CF2E992F746F647893460572ED "点击放大")
-
 ## 定位过程
 
-1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，标题为Text组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/oEAny4wFQE-J2UbPg6CJ5Q/zh-cn_image_0000002795463357.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=79473BBDCAA8A9B6D27B786F88B84210891CE668F59699A825B0E0B30F342FD4 "点击放大")
-
+1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，标题为Text组件。
 2. 查看该Web组件的设置，该Web组件使用onTitleReceive获取H5页面的标题，并通过Text组件显示标题。
 
    ```ts
@@ -40,7 +37,6 @@
    <head>
        <meta charset="UTF-8" />
        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-       <!-- 未使用title设置页面标题 -->
    </head>
    </html>
    ```
@@ -100,12 +96,10 @@ struct WebVideo {
 ```html
 <!DOCTYPE html>
 <html lang="zh">
-<!-- Start solution1 -->
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>视频页面</title>
-    <!-- End solution1 -->
     <style>
         * {
             padding: 0;
@@ -153,7 +147,6 @@ struct WebVideo {
 <div class="page" >
     <div class="video-box" >
         <video autoplay muted loop class="myVideo" controls>
-         <!-- "www.example.mp4"需要替换为开发者需要的视频资源文件 -->
             <source src="www.example.mp4" type="video/mp4">
         </video>
     </div>
@@ -161,8 +154,4 @@ struct WebVideo {
 </body>
 </html>
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DbNocH2eSyGgaM8Fefjt7A/zh-cn_image_0000002766065434.png?HW-CC-KV=V1&HW-CC-Date=20261204T072917Z&HW-CC-Expire=31536000000&HW-CC-Sign=8428C1BA7A85299031BB67124B2FC5FA027B4BF522684AF9852F812C2AB7AF1C "点击放大")
 

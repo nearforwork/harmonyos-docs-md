@@ -89,7 +89,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图1** NV12格式图像的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/DbzvCwA4Q0Gu6lkgk0DKNA/zh-cn_image_0000002801147690.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9115534E3E74516F7B3EEA3AC1E15F430BD0E0CD8D4737A84A6AC0DE842D23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sqlnNNLTSVWDcTzy-M_dCw/zh-cn_image_0000002806145900.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=329D54D8E1B5F8FF6F490965E65402BB514A488E104DEC8B01BB5DE8D9AB823E)
 
 图1中各参数含义：
 
@@ -106,7 +106,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图2** 解码器输出Buffer的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/B1_zCboZREmD_RD23jvPog/zh-cn_image_0000002801307646.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=5597D4A8B7A4AE80F5BCF05C46B6D2CC492E771554C606A0E97509DFEAF5109D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/f63Qp_TMTECnedK6AIl3LA/zh-cn_image_0000002834465657.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0489A894446255806F26339B17B484533154FA97BE870A7AF4A7D8CE4E94308D)
 
 图2中各参数含义：
 
@@ -125,7 +125,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图3** 含crop信息时解码器侧内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/JuohJBH0S5G4wdiDQHFXdg/zh-cn_image_0000002801147720.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD694F611CA6A76192B02AA673FF38A2B188CA558DDEF9D238EDFDEF825816C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/C9QETh_mTyqqfitt254oQA/zh-cn_image_0000002806145926.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30AEDC5AA8FD1C2842DAF7877B40E60AB785926F62CF8A9FF8FB0B359B08445)
 
 解码器特有的4个裁剪参数定义了**有效显示区域**的矩形范围。
 

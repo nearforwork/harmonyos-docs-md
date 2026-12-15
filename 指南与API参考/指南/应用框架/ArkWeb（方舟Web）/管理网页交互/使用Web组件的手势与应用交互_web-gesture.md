@@ -76,7 +76,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/6rmU1vA_RF234qRh9TGeSQ/zh-cn_image_0000002801147248.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=B771E93606E999D5A0625DBF23ACE74301810364BD2EBC553426B0F8BAAECBBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KpyF7ksqRw-aexqFzGlMKA/zh-cn_image_0000002834465211.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=0592AEF12D72518658F4CD7E6FB6E710E0ACFDB16D5083375F46F2EB9BF10B9F)
 
 ## Web组件的手势拦截
 

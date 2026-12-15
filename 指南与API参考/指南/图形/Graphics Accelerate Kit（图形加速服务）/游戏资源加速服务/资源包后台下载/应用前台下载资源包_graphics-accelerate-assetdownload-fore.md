@@ -4,7 +4,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ppmPuTpCRT-7r1WKYnmNRA/zh-cn_image_0000002801307884.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=17EF7B36473BF6508B4D564D38F8765EEE76C1113C5D9399D20E4D1439F6097F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/W9DabOjLTliGzCr9QbJfyQ/zh-cn_image_0000002834465893.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B8C4B77EC8A7443FDE0539E1E85E0096EBF3F4D4C2B083AA7A7CBD1E2C77C1)
 
 1. 用户打开游戏App。
 

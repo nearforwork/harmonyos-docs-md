@@ -68,7 +68,7 @@ import { UIUtils } from '@kit.ArkUI';
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/iAlf_Ai2T3y3EglIEsB1Ow/zh-cn_image_0000002829706339.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0040D9AC13A547C60220BD87443F5AE01509B41D0CF79BFFA17BF30916A4BD17)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uKy0JCJxQ2W-PxELaUwVpA/zh-cn_image_0000002806144696.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F895031F4001EFC7850A3C9C10C064D1696351591656DD2EDEA2385AA002FE9C)
 * flushUpdates接口用于同步刷新在调用该函数之前所有的状态变量修改，包括更新@Computed计算、@Monitor回调以及重新渲染UI节点。
 
   ```TypeScript
@@ -119,7 +119,7 @@ import { UIUtils } from '@kit.ArkUI';
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/t4s7yWOWSSavGD7LDf0RKQ/zh-cn_image_0000002829706339.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DBF34DA2A317B67B532F7A0AFAAEC87D55B167168788E4963C0F577AE7E4337)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/R-XzmFtSToyTc2YYegRcxg/zh-cn_image_0000002806144696.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64007F764F40782052B0717ABE80AE7517234F50C42D5A7783FA2F51093C60A)
 * 上述的applySync、flushUpdates接口都会同步执行@Computed计算和@Monitor回调，这会使得在上述示例代码中，一次点击事件里触发了两次@Monitor回调，这可能会与开发者的预期不符，因此引入了flushUIUpdates接口，该接口仅用于同步刷新在调用该函数之前所有的UI节点，不会执行@Computed计算和@Monitor回调。
 
   ```TypeScript
@@ -385,7 +385,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zpwsIPbISySFf-9ZB_XhGg/zh-cn_image_0000002829746281.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9AB9C1063FE12B2F2BDD595DD2D50DD5C43B35F02BDDE6BF3D32B4177AC3582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/R5MIQJYJRMmsjlb4G3RWGQ/zh-cn_image_0000002834384455.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA03D8A2F91028C82E22029EEBA3957A64D192D4486FCDFDA36CE5E5AF1587A0)
 
 ### 路由场景
 
@@ -459,5 +459,5 @@ struct PageBExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Uj_sLqvzQzWhqpQEIZ4pOQ/zh-cn_image_0000002801306426.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FC746711C0DD5066ED5C7520202F8B169DA57AB761C1F02CC6A05AF7194CC96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/gwGDzFhfQz6BfghGj31OaQ/zh-cn_image_0000002805984762.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57A9698DBD100625AC3CD7A574F09BB7AF47BEBCDE93FE94E3255D4BADD02A5)
 

@@ -395,7 +395,7 @@ class C extends A {}
 
 let arr: Array<A> = [];
 
-let originMenusMap:Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
+let originMenusMap: Map<string, C> = new Map(arr.map(item => [item.str, (item instanceof C) ? item: null]));
 ```
 
 **建议改法**
@@ -750,7 +750,7 @@ export default Test;
 // app.ets
 import test from './test';
 
-let option = { id: '', type: 0 };
+let option: test.I = { id: '', type: 0 };
 test.foo('', option);
 ```
 
@@ -1680,7 +1680,7 @@ a?.bar();
 
 ​ 方式(ii) prop?: A
 
-​ 方式三(iii) prop: A | undefined = undefined
+​ 方式(iii) prop: A | undefined = undefined
 
 * 从性能角度看，null类型仅用于编译期的类型检查，不会影响虚拟机性能。而undefined | A被视为联合类型，运行时可能产生额外开销。
 * 从代码可读性、简洁性的角度来说，prop?:A是prop: A | undefined = undefined的语法糖，**推荐使用可选属性的写法**。

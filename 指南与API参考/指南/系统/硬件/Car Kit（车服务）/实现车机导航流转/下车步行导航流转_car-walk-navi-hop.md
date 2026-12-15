@@ -6,7 +6,7 @@
 
 下车步行导航流转：用户下车前，车机地图应用导航还未结束，下车后可将车机上的导航数据流转至手机，发起步行导航。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/IZDLJ5r6RnCyjQvLT7ZrLg/zh-cn_image_0000002801147594.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F258DFAF158795D961C5CE281EAF89CF36FC64F2292B1206DBB57AD4E988E14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/EU_m75lsQtq1vd5p1IegjA/zh-cn_image_0000002806145806.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5A429090FF0764E8B4B270EDA2F639FBE46A0BE89601885F5EFA00821B4233)
 
 ## 接口说明
 
@@ -17,7 +17,7 @@
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/UUQk4b9eRCCbhDao8CIXZQ/zh-cn_image_0000002829707453.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=14DE6E7298C4DBE0956621DC1D0A2D2F3590D01F66EE8C873BF2270668370E32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EZr-6zHuTVS54vD_mZtmtQ/zh-cn_image_0000002834385563.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6514296524575D1D75E366F6F028CEB88BA90FA0E54A3B4FF115E3E8423A301A)
 
 ## 开发步骤
 

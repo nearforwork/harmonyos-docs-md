@@ -136,7 +136,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ow2S1ojIR0mt3glYqB8h_Q/zh-cn_image_0000002829708659.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F96E2BEC8C7BBBD03214ADAAAD13A24D47D0D92284F56A02CC84D370E925F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/F4gB4Qn5T-GB6nrAzaNWxw/zh-cn_image_0000002834386771.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8D1777A668E7FA81AD6A30D63B571B453311D7A2B8AD009D5E621344278EFC)
 
 ### 示例2（快捷键的绑定和解除绑定）
 
@@ -178,5 +178,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_SYg3s71QRqFg4oZFLHZzA/zh-cn_image_0000002829748603.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEEFA50BF77B27E9A7932D07E5AAF0B0433A41CCB7BBFD94F031E84C59C88CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/F00Kgr-bQ6SdT16epQUmtw/zh-cn_image_0000002805987080.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1AA6823D658BB76A627D5380665D3305655D15C187C6CA37BBC057DF5A5C48)
 

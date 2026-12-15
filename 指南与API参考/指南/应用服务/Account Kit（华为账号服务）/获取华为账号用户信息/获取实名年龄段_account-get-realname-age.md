@@ -4,7 +4,7 @@
 
 当应用需要获取用户实名年龄段信息时，可使用Account Kit的年龄段授权能力。用户授权后，应用可快速获取实名年龄段信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/_tFMDKNZQKeYNLQhuoJPFA/zh-cn_image_0000002801307930.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC94C147BDAA926B982A4BB999821F1C6F589F89DE9B110B7E1AFABA18A6CB6C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Xn7cO6X6TTa3wK3IfCBzWw/zh-cn_image_0000002834465941.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56243F767318A6007C730B3CC9B1682D9215FAB0849DF00CD76015249C04938 "单击放大")
 
 ## 约束与限制
 
@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UIrMoCJgR7qHuTjKwDFLJg/zh-cn_image_0000002801147988.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDBE285BCDEF42B4466CDCF4876BAB27DC350E8CDC8CD2BFBAD928D57EE9CE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/NdhRVf0aRN2Eo4ahnDft6g/zh-cn_image_0000002806146190.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=4959683A2A398FAC5EBED488CF1B0BAD965DBE3D5EAEC7AE58CAA6A6F22A9063)
 
 流程说明：
 

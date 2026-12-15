@@ -1,8 +1,6 @@
 # 图库媒体选择上传与访问常见问题
 
-**Q：使用PhotoPicker拉起图库选择器，应该如何去除拍照选项只保留视频和图片的选择，如下图所示。**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/AJRrZZiJSRWcddoRLoKijw/zh-cn_image_0000002827237871.png?HW-CC-KV=V1&HW-CC-Date=20261204T072918Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A313F6F6A33A23212FC6E6DD0FC26CBE92AFCB7CECE7047FE81D2A10F50AF31 "点击放大")
+**Q：使用PhotoPicker拉起图库选择器，应该如何去除拍照选项只保留视频和图片的选择。**
 
 **A：**开发者可以通过以下步骤实现去除拍照选项的效果：
 
@@ -28,7 +26,7 @@ import { common } from '@kit.AbilityKit';
 @Component
 struct Index {
   private openPhotoPicker() {
-    // Obtain the application file path 
+   // Obtain the application file path
     let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
     let cacheDir = context.cacheDir;
     let photoPicker = new photoAccessHelper.PhotoViewPicker();
@@ -39,7 +37,7 @@ struct Index {
       if (result) {
         result.photoUris.forEach((uri) => {
           let file = fileIo.openSync(uri, fileIo.OpenMode.CREATE);
-          // Copy the file to the cache directory
+         // Copy the file to the cache directory
           fileIo.copyFileSync(file.fd, cacheDir + '/test.jpeg');
           this.uploadImage(['internal://cache/test.jpeg']);
         })
@@ -288,8 +286,8 @@ struct PickerDemo {
   pickerOptions: PickerOptions = new PickerOptions();
   selectedMimeType: string | undefined = undefined;
   selectedUris: Array<string> = new Array<string>();
-  private videoMimeType: Array<string> = ['video/mp4']; // 视频类型的mimetype，根据需要设置
-  private imageMimeType: Array<string> = ['image/jpeg', 'image/png']; // 图片类型的mimetype，根据需要设置
+  private videoMimeType: Array<string> = ['video/mp4'];// 视频类型的mimetype，根据需要设置
+  private imageMimeType: Array<string> = ['image/jpeg', 'image/png'];// 图片类型的mimetype，根据需要设置
 
   aboutToAppear() {
     this.pickerOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_VIDEO_TYPE;
@@ -306,7 +304,7 @@ struct PickerDemo {
     let type: ItemType | undefined = itemInfo.itemType;
     let uri: string | undefined = itemInfo.uri;
     if (type === ItemType.CAMERA) {
-      // 点击相机item。
+     // 点击相机item。
       return true; // 返回true则拉起系统相机，若应用需要自行处理则返回false。
     } else {
       if (clickType === ClickType.SELECTED) {

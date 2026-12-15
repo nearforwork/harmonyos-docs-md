@@ -4,11 +4,11 @@
 
 在手机设备中，分享框通过模态弹窗方式被拉起，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/jtdTlsgvRBWKTU3sbg98hQ/zh-cn_image_0000002829708291.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D0BC90EC7199B14867AE7EA85A0D7557D40650039B008C51DB8CA3912D09C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/a1I9KrU4SPuBqwC3y9pGnQ/zh-cn_image_0000002834386397.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0250F6E7CC07B3C45836CCA4253C1CABFBAFD781E5FE2516D94B5A972D37F9C)
 
 在2in1设备上分享框通过Popup形式展示，效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6xcg_wTiTg63v4oWgci-cQ/zh-cn_image_0000002829748233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3FC5540D737B1971047C8B494C18FA8C5346A268D6A38B9F6847D46F2B0DA39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/JKeoRBcpT9-jdwHmQNU3NQ/zh-cn_image_0000002805986708.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC4B50517C81914DCE2BB7AEE558D7532EDA13B08809E7761C0F10D554AF75B)
 
 1. 宿主应用可以分享一段文本、一个文件或一条备忘录到其他应用。
 
@@ -16,7 +16,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pPmbJHMkQU-a2oZ7kdHogQ/zh-cn_image_0000002801308378.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6663461276CA4DA57CA67584A4E13A749DD567A025C02F1B9EE34646874EEE86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KAcAw7LARvGkulQU43V_EQ/zh-cn_image_0000002834466391.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=675CF4B8015799E090561F63AC87DA9032F056E0C4E9E7B1C589E84F60DDF449)
 
 流程说明：
 

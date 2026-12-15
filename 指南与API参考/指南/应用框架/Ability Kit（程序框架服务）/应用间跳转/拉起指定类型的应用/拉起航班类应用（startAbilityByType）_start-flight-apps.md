@@ -82,7 +82,7 @@ startAbilityByType接口中type字段为flight，支持按航班号查询、按�
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/rZ-zy09sQ3mEV_I5dyZ8uQ/zh-cn_image_0000002801306170.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=720F58EA3D54936AAFCBCF4270D2F4924F43C78188052A55D88351B7A0083613)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/T0-oovTyQeS0-uqTBvvY0g/zh-cn_image_0000002805984506.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=89204C04693237839776125DE20D5B3566293EFFC11D09DAC1A615A79530066D)
 
 ## 目标方开发步骤
 

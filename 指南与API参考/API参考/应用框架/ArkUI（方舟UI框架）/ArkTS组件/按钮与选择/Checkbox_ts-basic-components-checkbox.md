@@ -435,7 +435,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0YTPp91bRuiX4XzS7VQ4FA/zh-cn_image_0000002801309006.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=158F183B32665D00C0F2F1AB797C7862CEE9562B720EDB580B7B618568CAEA58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/K7BFD40LTFuYQwy9dVZSfg/zh-cn_image_0000002834467025.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7183ABF59385EC55F9BE08C18A3A23EFAFABE67B968D23309EA864610D58C7DA)
 
 ### 示例2（设置多选框颜色）
 
@@ -488,7 +488,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4yFgePS6SRCvlhpc0fdZaQ/zh-cn_image_0000002801149062.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA02701969776969DF9B045A260AB735295161C3801BBCAA1069A4B66AA2B287)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/VGYw3O2JTeaip-YtdLpHPg/zh-cn_image_0000002806147272.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AE33FE2CAE5DC249F8ED2B820F888B36097A4F94592F43394FFFE7013555E52)
 
 ### 示例3（自定义多选框样式）
 
@@ -581,7 +581,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/rLduYIvPSsuwi4tCr4lg9w/zh-cn_image_0000002829708917.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BDC07AA456A1F72147B1584CE6AD0F4A7D570E0D44FCCF5A1BE001C63FB50B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eTI9MUIfQTycAkADBYfFyw/zh-cn_image_0000002834387029.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF67E9353B70D0F04FA2F55ED01392A7482596F49A4F5C05278DDBF93FE5D4D0)
 
 ### 示例4（设置文本多选框样式）
 
@@ -640,7 +640,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/7tEiCtVERR6fY3zq82Gtuw/zh-cn_image_0000002829748863.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=80077FD29E9277E0F61B323295FABA36FD98F4E84673BFB40A3C211B02F66E63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/rDDNaQ_KRvWGikvuQozOYg/zh-cn_image_0000002805987340.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=30814B231F12BFCA738E83464BD32AC2DBEF82A97A2247364EF55E7374E14092)
 
 ### 示例5（获取多选框选中信息）
 
@@ -802,7 +802,7 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/T8Mb9OxZSLuhx2FhmxmAhQ/zh-cn_image_0000002801309008.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F4A4D1D39F30AE40A0583F7046AC8157DEA9582AE880C0FEF96D9893D7D7EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Lrge7W8WQDOWuGmXbSytDw/zh-cn_image_0000002834467027.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0DE3A8A68BAAD18C239A9C54EE964F5A9340130991C913FB93F787E7808461A)
 
 ### 示例6（设置滑动多选）
 
@@ -1017,5 +1017,5 @@ enum SelectedState {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ivp0QOGaQ1iIOcmGSUe9xA/zh-cn_image_0000002801149064.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AB8BB7878A86C282AA53EEBA8A8E15854038B33FE1A2CC4125B9081F2FD9396)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nFM_-kGoQc6_vpmEBNN86Q/zh-cn_image_0000002806147274.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=500DD737A892D58C0CB972A98BC0703FD9F485BC71FDA69A7E6FECF8C02E41BB)
 

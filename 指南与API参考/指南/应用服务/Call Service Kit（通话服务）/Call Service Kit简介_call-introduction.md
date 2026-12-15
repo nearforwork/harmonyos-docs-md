@@ -30,7 +30,7 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
 
    业务流程如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/du0wjgqIQiuzeukuWh8kIw/zh-cn_image_0000002829707913.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B24E16F67511CD005F8C648C10FECB2D55A478DC90FED03D12663CCAFD743EAA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_KxxDxU0R7GkY4wwtfVSxQ/zh-cn_image_0000002834386019.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC90C1D6FE99028738260ACF32F93BEBA2B7D4695050B0F5316F6439A67C4CB8)
 2. 来去电时，通过对端手机号隐私查询对应的企业服务信息，依赖[Data Protection Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dlp-overview)提供的隐私查询能力，保证查询号码以及返回数据的隐私和安全。
 
 ## 约束和限制

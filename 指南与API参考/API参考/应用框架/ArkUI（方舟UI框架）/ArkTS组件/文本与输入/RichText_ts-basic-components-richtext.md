@@ -165,7 +165,7 @@ struct RichTextExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/j0j3U-3hR3WdwAXfLigjAA/zh-cn_image_0000002801149204.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6558812416CE8B046FE4DE3E200AC4AF9E462513B68B8E3551B563F1D7CBBE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/FN0qqKyhTfGzt0q0uaSkGQ/zh-cn_image_0000002806147414.png?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D7AB3C19DBD710235BA9777C56AC73104378F84935BFDDB2CA85B804C58653)
 
 加载本地资源文件。
 

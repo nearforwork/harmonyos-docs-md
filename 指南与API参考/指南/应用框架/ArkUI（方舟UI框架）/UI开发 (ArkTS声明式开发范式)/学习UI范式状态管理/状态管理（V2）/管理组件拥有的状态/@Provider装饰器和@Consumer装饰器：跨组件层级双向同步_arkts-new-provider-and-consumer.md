@@ -21,7 +21,7 @@
 
 @Consumer，即数据消费方，可以通过绑定同样的key获取其最近父节点的@Provider的数据，当查找不到@Provider的数据时，使用本地默认值。图示如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pNQ2TKaNSaeJy6cSdyvE0w/zh-cn_image_0000002801146434.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0B1245B0A613E748D343D981D98FB3C229B2DD8616C0122902A73C5D4C7827)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PUmO6lEbQrepxWkGmMjDHQ/zh-cn_image_0000002834464399.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=119083E741187BA14721AF1EED59CBEECAA60835B20F852338E10EAB6F522146)
 
 @Provider和@Consumer装饰的数据类型需要一致。
 
@@ -191,7 +191,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5Iz1yMEBRpCWYPKXv6BNmg/zh-cn_image_0000002829706289.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A36B642434A81A3797B025E0344FA2F517DD9C0E3EE71A8BAA7EAC4168AFA5B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Ul0RRvG4TfiIplCigL15ZA/zh-cn_image_0000002806144648.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB0BA79E6BF996FABEEBE0699E43410F73C8DF638757967CBC940F95D3D6FCF)
 
 **未建立双向绑定**
 
@@ -243,7 +243,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dlfgF6IIR-OQnk_yMwPOKg/zh-cn_image_0000002829746233.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3FB210D1EE98FFF4FFB9B58C3D2A97E2DE306A1201933AD34FCFD048E68F9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/9YGPKgcKTUeUETYDG6Zmhw/zh-cn_image_0000002834384407.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=640E1FA4456402A2DEA84083F397769336D165432D7DD1E9456416D98351F322)
 
 ### 装饰Array类型变量
 
@@ -328,7 +328,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bBXoHbuyRlmvTZKImduP2w/zh-cn_image_0000002801306378.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA2F9629AE08683CA7187FEE822A6BCC1211051E7553017CC2A8E7AB0934976)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/uj2pVJvHSsux-RT9x2F5tg/zh-cn_image_0000002805984714.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFB2EED92643D0D4F0173C65A709ED9B3076D9A4A525B5B2EB4BDAAE19E56F80)
 
 ### 装饰Date类型变量
 
@@ -416,7 +416,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/gKMxEf9mQ96crQQNVaKupA/zh-cn_image_0000002801146436.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B059B1ED759CDDB3493B90B9F8837F50ADD901E8C8D329EF6BEAA833D255F804)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/MnZXAXOLSpmQ2wKVEZBNEg/zh-cn_image_0000002834464401.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ED6FE183506A874BE1CA4C85C0D14552DF57D2759273A927ED5DBB99454C2CE)
 
 ### 装饰Map类型变量
 
@@ -530,7 +530,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Xf8dy6jLT_K9TSQ33Up8lw/zh-cn_image_0000002829706291.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5333EA19F544BB42F6DF565B38275B6EBF981CBADC59F12D3A69E49A2928BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/CarP5zmLTByq0dFUvx3n7w/zh-cn_image_0000002806144650.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=05ACF719D3636B139E511DA2CD6B563C796D28C0F28411467C7CAD1315054BBE)
 
 ### 装饰Set类型变量
 
@@ -630,7 +630,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Ghc4BDGyRrOPxtKp3LMiaw/zh-cn_image_0000002829746235.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=65108471F958F4D79BC28BBB4F4EB99A347F1FACE10E612303498F2F2A23F0A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/OY-9Df2WTvy5BQB-VKv54w/zh-cn_image_0000002834384409.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EDEF5EE86DFBCA0725D0E6CD6887AD414BAE05A31DB3DA97F5E1814BE7ED2E0)
 
 ### @Provider和@Consumer装饰回调事件用于组件之间完成行为抽象
 
@@ -678,7 +678,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/K_YFB4SoSje-FycNfKut2g/zh-cn_image_0000002801306380.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EFA6F8B2E66892A3318C2D7CDB93542AD9C3A2F3D02301E5C66BC57098D952)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gjTaHZL5QAmzx2sblFFA1A/zh-cn_image_0000002805984716.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=2429D6C8388132E2B506A715B68CAFCBFD342A19E8C63119E864EAF0185F32AF)
 
 ### @Provider和@Consumer装饰复杂类型，配合@Trace一起使用
 
@@ -753,7 +753,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/uW-eO_N3SKi1jmm75zTVOw/zh-cn_image_0000002801146438.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFBB161233C8E3EAA90A0C3C1254D78AEDDF5D4733FC576207B9614DD85FF1A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/7QDd5DTrQ6-tEcEVZoO7lw/zh-cn_image_0000002834464403.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D116E230DE547484FF4056EA655237C53458912ACB361CF9319C9D6554A238D2)
 
 ### @Provider重名时，@Consumer向上查找其最近的@Provider
 
@@ -804,7 +804,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/nO2ZhAWZS8yr3vfIxo1HRg/zh-cn_image_0000002829706293.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=94CF75A692183B95FA122E5FDB63E6BDD1FAA90B5C19B3A25A5BB440BD080A62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Ksp27lOmTAGtG7oWOzlCzg/zh-cn_image_0000002806144652.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CCD8AB80F1E88C9DB06E0A83828C7260DEEA42D2338A5F7C07014D27D25B08)
 
 上面的例子中：
 
@@ -877,7 +877,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/eVMHzdesQ0GMHboZYyD0og/zh-cn_image_0000002829746237.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D8700D4D4843C048C76CE3EED66CE7000A03C20D31B596E27D6186739826D33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2eYaEsiATqObDqp2VqomZA/zh-cn_image_0000002834384411.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A4DEFB472258B34BFED21A38C68EBF5AC749FF866358640FDCA166A9861C5A)
 
 上面的例子中：
 
@@ -1034,7 +1034,7 @@ struct TestRemove {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9mhIE4a3SJexd5Eyx3xeng/zh-cn_image_0000002801306382.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD54557543DBD850EE3571C8F0F0099D3B37AD22AAC9BBF0BEFD82A18CA0CB89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9HFcjc7hSDmjsZSf91LOyg/zh-cn_image_0000002805984718.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACAB70BAA4ACF8DCE3BD4144D4F90F925C639DA9943DE5D06612C11BAD9534E6)
 
 上面的例子中：
 

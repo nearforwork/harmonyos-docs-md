@@ -4,7 +4,7 @@
 
 Map Kit地图Logo不可见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/32UZWdikS1K5KTVffyCLnA/zh-cn_image_0000002829748101.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B1BA06085C6F5DF709107C90B7E71B9238CDFEEF4944B76829DDAC96A9FE54A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/c3DJo41DR0qCzFgE8HuPOQ/zh-cn_image_0000002805986576.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC77782619E00995A2E2C248230C02AA1508EC8DF8AC3A368030580A1FB85A3 "单击放大")
 
 **可能原因**
 
@@ -140,5 +140,5 @@ struct MapKitAppDemo {
 
 展示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/7IyX-OgrTcetypP5aD_czA/zh-cn_image_0000002801308246.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=717CF1849936069A06FA2706577130E683A9089FBEE01A155B16D15AF68CEE48 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/P39fAsuGRaenb7y_DBuY2A/zh-cn_image_0000002834466259.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=7091487E3A0CA518DADF7C0BD8E37765A89C032DB1959198856DDB1BCF199155 "单击放大")
 

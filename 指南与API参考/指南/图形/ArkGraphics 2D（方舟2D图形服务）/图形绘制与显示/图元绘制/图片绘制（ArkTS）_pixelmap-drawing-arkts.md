@@ -93,7 +93,7 @@
 
    绘制效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/s5Lt6N0xTaW_E7W8wP68Ug/zh-cn_image_0000002829707717.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9AC3BAFEE9003BDD5CBCA2D72F5670A8B951314678C0775B6EC699EE2C0DBA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/T3MUwDWRSPeU8_26eGerdg/zh-cn_image_0000002834385823.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=462DFC71795937DEC9C01C1AB2895B3B677D26E23F7A02FD58DF44F131CD80B5)
 
 ## 示例代码
 

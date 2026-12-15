@@ -9,17 +9,17 @@
 >
 > 开启身份验证服务相关权限开关时，开发者需签署一份"开发者协议"，开发者同意协议并提交申请资料后需要等待审核（审核周期一般在1-3个工作日）通过后才能使用相关服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/iMxfrzlbTeyjyJ5uTJuodQ/zh-cn_image_0000002801148336.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D643CF58088328994FAD7CCD9279DAD079AFE60610246ED264B120D07B093645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/1FxR8rB-QTyW2qaqyh8WYA/zh-cn_image_0000002806146536.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=5277DB2EA6D3A4FEE17A8F92133D210C875CDC2C7854CCE61DA691974BE889A4)
 
 ## 上传开发者公钥及下载华为公钥
 
 开发者可登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，在"鸿蒙支付服务 > 身份验证服务"菜单中的"公钥管理"页签下完成开发者证书的上传以及华为公钥证书下载。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/evfCJQ60RNy5nBl_MisPnw/zh-cn_image_0000002829708191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=598F05F01357CE7DB57E751A8DB4E14EE92DDF64194A396E3BD9A6514293B038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/C99jpCACSPSZ5E_dt8GYsg/zh-cn_image_0000002834386295.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=07DFF3E3FC4194CA7F94BB65FEFBB92D22C7AF323C4530B994277ACB861A83E6)
 
 证书使用如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/C88CPgrUT-ug5ervun64IQ/zh-cn_image_0000002829748133.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6574D7E6A75C2A91387E634CE344CA0F9181F8B0B8E16A2BCF274806B3A5785)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Tp1ja3zASWuXCFHayHLbzQ/zh-cn_image_0000002805986608.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E62EA21B0B8331A03645115C4F008C7E14DFDBDFA1FACB1DE50959FCF1A0E02C)
 
 证书说明如下：
 

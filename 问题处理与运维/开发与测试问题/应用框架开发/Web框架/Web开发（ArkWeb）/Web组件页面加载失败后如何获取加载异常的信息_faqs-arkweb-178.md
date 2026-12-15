@@ -45,7 +45,7 @@ Web组件加载页面时可能会出现加载异常的情况，此时如何获�
   })
   ```
 
-* 场景三：如果只加载主资源可以使用onSslErrorEventReceive监听SSL校验错误。如果加载的资源有主资源和子资源需要使用onSslErrorEvent监听SSL校验错误。SSL校验出错时推荐使用[handleCancel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-sslerrorhandler#handlecancel9)通知Web取消此请求，[避免在SSL校验出错时继续加载页面](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-harmony-application-security#section1256314434316)，以避免中间人攻击风险。
+* 场景三：如果只加载主资源可以使用onSslErrorEventReceive监听SSL校验错误。如果加载的资源有主资源和子资源需要使用onSslErrorEvent监听SSL校验错误。SSL校验出错时推荐使用[handleCancel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-sslerrorhandler#handlecancel9)通知Web取消此请求，[避免在SSL校验出错时继续加载页面](https://developer.huawei.com/consumer/cn/doc/doccenter-app-security/bpta-harmony-application-security#避免在ssl校验出错时继续加载页面)，以避免中间人攻击风险。
 
   示例代码如下：
 

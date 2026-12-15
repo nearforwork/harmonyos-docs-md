@@ -73,24 +73,24 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"应用管理"页签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/l1AgD_xoQPawSWr9eeTjdg/zh-cn_image_0000002829707153.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=1694E5B9B573929C34C69498F377F0E2D678E131BAA1D1CA39DE04B701E6BC55)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/61a-CTRoS7ysVRl4sIeLrA/zh-cn_image_0000002806145508.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B40184190ABE93AAE94DA09C47E517D831CD65A5EF37AD7C6319D35424BD28E)
 2. 在左侧项目列表中找到您的项目，在项目下的应用列表中选择需要申请代理提醒的应用。如果无对应应用，请先[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-create-app-0000002247955506)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/a3In-OfqRiuzD9327EpGAw/zh-cn_image_0000002829747093.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A155BD641033C4E1B084B2EA28179229E424BBE266D68C3325209ADF4AAD120)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/A2AtaX6qQcmo7ui4X2xoew/zh-cn_image_0000002834385265.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF138F2348650753BA718EEA545B5BCF0BC1D36D4C85CE49EB6CCD4D9E7099A)
 3. 在"基础信息"->"开放能力管理"->"开放能力申请"页面，点击"代理提醒"卡片对应的"申请"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/hNx_y21ZQFynDFAQWVWSJg/zh-cn_image_0000002801307242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6E3BE703987C219952B02762C16EFC8E7D906DE605BA81D217242512AFBD8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/-lZqhQkRQm-ygiafU5THWg/zh-cn_image_0000002805985576.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=15AAAD4CC52837D97129EB15EBBE4AAFC4CA822F1E38477C9E97E0B417CF4737)
 4. 在"能力申请"窗口选择使用场景，填写场景描述信息，上传代理提醒功能场景截图，然后点击"提交"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/GhQGtY4LQ56Mm_a-ZyjAbA/zh-cn_image_0000002801147296.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1905772A1C3FB65157BFF810D9D55F683E4102D3D8B9EEEE047BB7DB17C5117)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/QJgoWpTYTU6k6qIMeGKC_A/zh-cn_image_0000002834465259.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=68AE813E6633B3FF4F6AC6FA06ED80A656608A39FBFB46B004D5D75AC3E51ACD)
 5. 返回"开放能力管理"页面，申请状态由"未申请"变为"审核中"，3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/iTwXzz4mQbOJEDFItb4_QQ/zh-cn_image_0000002829707155.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF03F541B6A580B9E88408F44B24784468F71E00AC472FB2F058DD8DC1E2728)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/TLyMlSDbReqPri3iZFp1Aw/zh-cn_image_0000002806145510.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=042390AF872EE0AC61896739A8C082565BB39E2BA1529533A9C985647AF20269)
 6. 申请审批通过后，互动中心会发送通知给您，同时申请状态会变为"已通过"。
 
 7. 能力申请通过后，勾选代理提醒的能力开关，点击右上角"保存"。至此，您的应用已成功接入开放能力。此时，调试和发布应用必须重新生成Profile文件并使用[手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/giu_cEy6TKyM8ZLiaIadVg/zh-cn_image_0000002829747095.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=81CD5E2B12B814F12827CFEF89D61B0982474C0D03BE611C2AF6CFC291AEEBA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ekWZ_WnLSPySJnrkdGQBrw/zh-cn_image_0000002834385267.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFC486547BADBDDD3D584F1726170B3ED7633AE51AAD0A96E2896CE90CECFD1A)
 
 ### 申请权限
 

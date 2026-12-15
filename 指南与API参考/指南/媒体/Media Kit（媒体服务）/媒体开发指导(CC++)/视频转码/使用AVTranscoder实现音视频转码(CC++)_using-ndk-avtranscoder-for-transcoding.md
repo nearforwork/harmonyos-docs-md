@@ -8,7 +8,7 @@
 
 **图1** 转码状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/VgaRBUQQQOevVpAxJd-W_w/zh-cn_image_0000002829707657.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=222193801D3DF41EA107DFD8D4A911D8985431F49821BDE78C9B698BE349328F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jzKCO3QIT-Cs8btxF8BPkg/zh-cn_image_0000002834385765.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=6452B4CB588307AF48CA7424CF7659C8D9ECA175E6D68D616846893E803A7140)
 
 状态的详细说明请参考[OH_AVTranscoder_State](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avtranscoder-base-h#oh_avtranscoder_state)。
 

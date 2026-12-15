@@ -4,7 +4,7 @@ Want参数是应用组件间通信的核心载体对象，作用为启动目标�
 
 **图 1** Want用法示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/F_JvHJHrS6q2QzqS9YtomQ/zh-cn_image_0000002800717180.png?HW-CC-KV=V1&HW-CC-Date=20261204T123201Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AAD73017414CCAEB7CFBFE3169104AF694505FD70AD956BA3B594F8CC43CA77 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cAeYjv8uRcGSORs3V5HEEQ/zh-cn_image_0000002807303212.png?HW-CC-KV=V1&HW-CC-Date=20261214T074731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0F35DB788E3401B899BCF966DA5697A1843030BBFB05BBF818715E72D6521B "单击放大")
 
 ## 使用方式
 

@@ -30,7 +30,7 @@
 
 **图1** 密码保险箱功能架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/IDJFySiRSIKGxblt5FgAJA/zh-cn_image_0000002801307392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF423DEA26FEDFDD8A54515A8E5E42A780FB456D0D454DE7C8D574721CA4B4AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xHHPYKYkSSO3FcRYRhLghQ/zh-cn_image_0000002805985724.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=78920F38CA7031DA91A790B01C52F2E5E0E5DA1543A5135782F4FCB0742077AF)
 
 ## 模拟器支持情况
 

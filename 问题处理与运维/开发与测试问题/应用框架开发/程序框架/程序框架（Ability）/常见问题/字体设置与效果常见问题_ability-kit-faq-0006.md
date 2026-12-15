@@ -43,7 +43,7 @@
      }
      ```
 
-     注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-custom-font-settings#section1079883442818)。
+     注意：如需要监听系统缩放比例系数来修改应用内字体大小，参考：[如何获取系统缩放比例系数来修改应用内字体大小](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-custom-font-settings#如何获取系统缩放比例系数来修改应用内字体大小)。
 2. 显示大小缩放是否跟随系统实施方案：
    * 设置应用显示大小缩放不跟随系统变化的功能： 通过使用窗口方法，设置[setDefaultDensityEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-windowstage#setdefaultdensityenabled12)为true，使得窗口不跟随系统显示大小变化重新布局。
 

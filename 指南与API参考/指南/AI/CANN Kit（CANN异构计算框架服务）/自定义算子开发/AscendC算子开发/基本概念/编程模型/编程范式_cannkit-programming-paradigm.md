@@ -4,13 +4,13 @@
 
 根据[硬件架构抽象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-hardware-architecture-abstraction)可以了解到，AI Core内部的执行单元异步并行地执行接收到的指令。如下图所示，从输入数据到输出数据需要经过3个阶段任务的处理（T1、T2、T3），多个执行单元并行处理，每个执行单元只会专注于一个任务的处理，会处理所有的数据分片。可以看出，流水线并行和工业生产中的流水线是类似的，每一个执行单元都可以看成是流水线上的节点，通过流水线并行的方式来提高计算效率：执行单元1完成对某个数据分片的处理后，将其加入到通信队列，执行单元2空闲时就会从队列中取出数据继续处理；可以类比为生产流水线中的工人只完成某一项固定工序，完成后就交由下一项工序负责人继续处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fBXDji4bS4eek6MPT1x3HQ/zh-cn_image_0000002829748323.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F7D6C7B02418BC9BA7E74064EAC0597183713114AAF0869E8772087411F8C56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LJCMi7EZS7WbMVkuWV39QQ/zh-cn_image_0000002805986796.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B28E9D67175EEC56D91E951DF70AEC57BEAD9B39B33DA1014395B827C7B698)
 
 AscendC编程范式就是这样一种流水线式的编程范式，把算子核内的处理程序，分成多个**流水任务** ，通过队列(Queue)完成**任务间通信和同步** ，并通过统一的**资源管理**模块(Pipe)来统一管理内存、事件等资源。
 
 ## Vector编程范式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/S_Z1SossRSaJKSDjaHFwQw/zh-cn_image_0000002801308466.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7905B5B2FC39B18F5F53BF141F971DCD4D58EDE0F65E2AAEEDFF2A54F34B3740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/8J6HxcnlQPiLGQTcKSRt-w/zh-cn_image_0000002834466479.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDCFB3F46D5816ADA5413B96DFE24175449563707BE1BB120DCD0B993E59C97)
 
 如上图所示，Vector编程范式把算子的实现流程分为3个基本任务：CopyIn，Compute，CopyOut。
 
@@ -33,7 +33,7 @@ AscendC编程范式就是这样一种流水线式的编程范式，把算子核�
 
 从编程的角度来讲，具体流程（如下文的伪代码）和流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/GQV2H3AsSp6gFpPvGlllqA/zh-cn_image_0000002801148526.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D1B641AC091DB5969292E4182A8DAE2577D9C4DF53702F1B5EE9ED24D5E8E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/qTO56cs-R2ue0bKxkp7ZcQ/zh-cn_image_0000002806146726.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B7D44C11A4C1FE8C6442CF07C7EB3BAC987C158BE51C31DEE067E9DB2CFCA0)
 
 ```cpp
 AscendC::TPipe pipe; // 创建全局的资源管理
@@ -66,23 +66,23 @@ for-loop {
 
 Queue队列内存初始化完成后，需要使用内存时，通过调用[AllocTensor](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/resource_management/TQue/AllocTensor.md)来为LocalTensor分配内存，当创建的LocalTensor完成相关计算无需再使用时，再调用[FreeTensor](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/resource_management/TQue/FreeTensor.md)来回收LocalTensor的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SlXOs1pmRbmGx7hWHhyVHw/zh-cn_image_0000002829708381.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2220AE1F67419E359BC4011B73A40851364097966802EA3EE5253A215ED4FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/agQevupmSMmJjKU3B82iCg/zh-cn_image_0000002834386489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BF3030ED0592011736C9B54C882B42F2960CD6528888792FC5FBCBFDAF813F)
 
 编程过程中使用到的临时变量内存同样通过Pipe进行管理。临时变量可以使用TBuf数据结构来申请指定TPosition上的存储空间。使用TBuf申请的内存空间只能参与计算，无法执行Queue队列的入队出队操作。具体的接口使用说明请参考[TBuf](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/resource_management/TBuf/TBuf_intro.md)。
 
 按照上述编程范式进行编程即可实现单核上数据的并行处理。需要处理的数据被切分成n片，每个并行任务（Stage1、2、3）需要依次完成n个数据切片的处理。Stage间的箭头表达数据间的依赖关系，比如Stage1(CopyIn)处理完第一个数据分片之后，Stage2(Compute)才能对该分片进行处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/rlhmt0I5RbiGnzozhNb4EQ/zh-cn_image_0000002829748325.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA7C4128210512E5C062B5EEEE6976B2DECB57F5B201CFFBCA591FA4A52E244)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0i6kZC6qRYCs1ht86Xa95Q/zh-cn_image_0000002805986798.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=535804AC0D8ED39576D3AE81236B82CE9B56E160F443FB166B2190C96139DA9D)
 
 上图中的流水任务运行起来的示意图如下，Progress1、2、3代表处理的数据分片，从运行图中可以看出，对于同一片数据，Stage1、Stage2、Stage3之间的处理具有依赖关系，需要串行处理。不同的数据切片，同一时间点，可以有多个任务在并行处理，由此达到任务并行、提升性能的目的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/PaPKue44QrSvg_RBwss7xQ/zh-cn_image_0000002801308468.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A6A3741073CBEF3F15EAF5C4BFFA687EF35501D8B65F4A7D15CF01C2A7D654)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CyPNSQCGSPKNlNfuiBYfqg/zh-cn_image_0000002834466481.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=194F4DB0581DCB0B4A1A47CF483640C30F148B4406D13C779FC3A2398C5147B6)
 
 ## Cube编程范式
 
 Cube计算的典型数据流图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BeIEAaSYT0Wc0xsQ-gc81A/zh-cn_image_0000002801148528.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE3EA3B5080A663DD96FA1CEEEBA2BDC41763068ADBF6E933AEE7EC5DA23991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/5-chTjpgTqSRGM9t_UlW1A/zh-cn_image_0000002806146728.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1789B99B4EEF7E10F76C2383FA7BA7DC3BA873A87BDDB8E1E35F82FE0C431BC9)
 
 和矢量编程范式一样，同样也使用逻辑位置(TPosition)来表达数据流，Cube编程范式中主要使用的逻辑位置定义如下。
 
@@ -125,7 +125,7 @@ Cube计算的典型数据流图如下所示：
 
 Cube计算流程同样也可以理解为CopyIn、Compute、CopyOut这几个阶段，因为流程相对复杂，Matmul高阶API提供对此的高阶封装，编程范式如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/yBPz7yckSPuRQz6SUYonPw/zh-cn_image_0000002829708383.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF237A0DF46F5F06434AFFC096C400824ECA74830B672287770458C88CBB8CEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/5x-TK2yGTtm5UUKO2OB_JA/zh-cn_image_0000002834386491.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AA88FBCD2721AF17CE546E6A5B5E890F0F69E52A890153A7C927645F9322AC)
 
 图中线条表示数据流向
 
@@ -163,11 +163,11 @@ mm.End();
 
 * Vector的输出可以作为Cube的输入：VECOUT->A1->A2、VECOUT->B1->B2
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/24LIsg95REa96iYhAJbHVw/zh-cn_image_0000002829748327.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39A19051A81223C903633002230C7C6560B7BE265C479BCA8D9984B6A061F23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2VnQMEZ9SyG29PRYO-Aszg/zh-cn_image_0000002805986800.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF36A60AC535378A8E22C753D02131ED8C9C614CCB9B138BEBCC1C615C9941F4)
 
 基于Matmul高阶API的融合算子编程范式，对上述数据流简化表达如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/KruVE0MkQd2L3O_i_Ysc4Q/zh-cn_image_0000002801308470.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EE32AB900FCE47D062653954066749C337E18EED16EFD84B3A2A2DB6F081CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/jvZbl34HQAmQSazNSX4rnA/zh-cn_image_0000002834466483.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=523D76C2C144BB65B2E45959729E902DDEA6BABF48E50E0A5CBFF8F59E642CB7)
 
 1. 初始化一个MatMul对象，将输入数据从Global Memory搬运到Cube核上。
 
@@ -225,7 +225,7 @@ __aicore__ inline void MatmulLeakyKernel<aType, bType, cType, biasType>::Process
 
 以最简单的矢量编程范式为例，在调用上述接口时，实际上会给各执行单元下发一些指令，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TrBA77lQQ6qYUdZPYPVSlg/zh-cn_image_0000002801148530.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F2A79A8D3256492BE57A521CE36864FA226C1B264E161492B32713ECEFCE771)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/n7Hb2dsgSwKtLVvFK9mJLQ/zh-cn_image_0000002806146730.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=441B0F9303B01058EF3B91BE9B3B5E6B23B7E70B5BFF0DAE9BDB7EDAEF366847)
 
 ### EnQue/DeQue处理流程
 
@@ -241,11 +241,11 @@ __aicore__ inline void MatmulLeakyKernel<aType, bType, cType, biasType>::Process
    * DeQue调用会发射同步指令wait，等待数据写入完成。
    * wait需要等到set信号才能执行否则阻塞。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/SkREMWlsQQeNPPjCNbDF5g/zh-cn_image_0000002829708385.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FB4251B49CCAEBC188CB35773D1C8CBF743F46B2F0314FF69820FE68AA0294)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/o80-bQiZTrK6Q-Pd22YHDQ/zh-cn_image_0000002834386493.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F8688356C35ED03DCF1B533754D9600585F48F9A0B96E5D82C07B37B60518A)
 
 由此可以看出，EnQue/DeQue主要解决了存在数据依赖时，并行执行单元的写后读同步控制问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/WZsXIow0R-OaaHPPnTCbOw/zh-cn_image_0000002829748329.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1097D804F15600636B16CFD2492BB5371A1D12A5261FF68F9C59D5819A5A291)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/w3ayubTOQsiPk-DSehCbFA/zh-cn_image_0000002805986802.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D76D0971CF75365C8343C5FFEBE7928B640DC0FC0CAF976BF283AF62B46008A)
 
 ### AllocTensor/FreeTensor处理流程
 
@@ -261,11 +261,11 @@ __aicore__ inline void MatmulLeakyKernel<aType, bType, cType, biasType>::Process
    * FreeTensor调用会发射同步指令set，通知内存释放，可以重复写。
    * wait需要等到set信号才能执行否则阻塞。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/24bgYJf6Q0Sc9MVvWcMO_Q/zh-cn_image_0000002801308472.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C39384CEE626F232C0C75B2395938208EC5F581236FDAC78D3F2048E114C20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/LSgeMW1nQQyiP3Re-NHrvw/zh-cn_image_0000002834466485.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2AFF3B622E6D2BBFA87B61BB85B067A5D5C7E480E8D84603F8B74B94AAF39E9)
 
 由此可以看出，AllocTensor/FreeTensor主要解决了存在数据依赖时，并行执行单元的读后写同步控制问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/a6fYxcG4TMWmkjqxreWF2g/zh-cn_image_0000002801148532.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=495016223C2C999030AFCD79F628034BC6FD94F83B1EB9139C48113165B8C741)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/tHzsVY_xSTqiSINqTL_IUA/zh-cn_image_0000002806146732.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=339E96A6944BAD8DBA291E1AEA58CA880D684DDDD6402444259755311DA6619D)
 
 通过上文的详细说明，可以看出异步并行程序需要考虑复杂的同步控制，而AscendC编程模型将这些流程进行了封装，同时对外接口通过EnQue/DeQue/AllocTensor/FreeTensor这种开发者熟悉的资源控制方式来体现，同时达到了简化编程和易于理解的目的。
 

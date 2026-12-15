@@ -549,7 +549,7 @@ struct ClipAndMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/tVxhbJvRQ762ZrSqGcpbIA/zh-cn_image_0000002829708707.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E5BBFD49F5EEF6EBD7878F41C5B087A2C3B94F7E1F11316A6998A334CA12E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Gu_w48w4QHuY9AxviP5-6A/zh-cn_image_0000002834386819.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E6A6415E5439BA54132167EF5EF4976751534384F0918D9EBF027075CF6117)
 
 ### 示例2（实现组件遮罩）
 
@@ -620,5 +620,5 @@ struct ProgressMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/iooFaFm8TnCZqL1-kJbMTQ/zh-cn_image_0000002829748651.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC74AE967F4BBC348A17BEDA1F1CF9AE6521C3215AB7E1EFCB5F347B6B6FED71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/kUmAhTrSRJm_UbmNXYn-Ow/zh-cn_image_0000002805987128.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3FA99F6C7F7D6C2C08E6AB41CC2B186749DF7471B486D5F93326932B42DBCE2)
 

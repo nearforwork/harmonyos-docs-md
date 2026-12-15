@@ -221,7 +221,7 @@ struct AnimateToExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P2veBSWGT7CfkgcZ9NYvMQ/zh-cn_image_0000002801149394.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE686E8BD8213AF0B754D38E25264058573F59CFC20D6850D02ABF868C4CD2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Q9qNmpWoSMqJ5WbmvvXBjw/zh-cn_image_0000002806147602.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9179FF6FAE28BB934096F5C9876F536D579EBC271DD898DAF50BEC4F20C23E)
 
 ### 示例2（动画执行结束后组件消失）
 
@@ -278,5 +278,5 @@ struct AttrAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/CWDiU49YSVW4tLuRDFFOdg/zh-cn_image_0000002829709247.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3E1F7ECC2DBD0765F2107E9503106027551B1F5B52F94E97C066D4ABBA5793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/CRvIitkhTCSq5mQCFU-1Dg/zh-cn_image_0000002834387359.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AA529E9E9BB1DB368C848CBDE6F809A0A11FFBB6C17EDDFCFAF22763C7E3C5)
 

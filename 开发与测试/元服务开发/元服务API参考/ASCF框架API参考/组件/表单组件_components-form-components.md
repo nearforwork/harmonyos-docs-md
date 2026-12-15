@@ -5,6 +5,7 @@
 * **[checkbox-group](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-checkbox-group)**   
 * **[form](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-form)**   
 * **[input](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-input)**   
+* **[keyboard-accessory](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-keyboard-accessory)**   
 * **[label](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-label)**   
 * **[picker](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-picker)**   
 * **[picker-view](https://developer.huawei.com/consumer/cn/doc/atomic-references/components-picker-view)**   

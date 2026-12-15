@@ -20,7 +20,7 @@
 
     TaskPool与Worker的运作机制、通信手段和使用方法可以参考[TaskPool和Worker的对比](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-vs-worker)。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8Mo4IVNFTJSxIVaVyuExsQ/zh-cn_image_0000002801306154.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DCC4835F7A76FFB9B987EDB3B75BBD9E17E746572C2533D7561CA95CAB9381)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/H0e_Ru_pQ16KmWp0qdBHfg/zh-cn_image_0000002805984490.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD479C7A9C833D45E3D061AFB89DD7573DA77498978F40F28FF950F3E797397)
 
 > 说明
 >

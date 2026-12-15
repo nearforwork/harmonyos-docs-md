@@ -23,12 +23,12 @@
 
 ### 整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cKmKkX09Qw21_sugRbEmaw/zh-cn_image_0000002829707501.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=845FB6FC34F24BA2467FC54F9F7F3F38B6FA2292340DD1D6EF272090D72BB5E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5--9fMGoQFC7a6hsmfpHyQ/zh-cn_image_0000002834385611.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=18252A52CD06B0EBC87A2CBA2570630C8DA2071185FE57EB77B3780F52D0FE14)
 
 ### 集成步骤
 
 1. 应用开发者在云端平台注册账户，并通过应用开发者的认证。
-2. 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用能力功能开始运行。
+2. 应用开发者在端侧的应用开发中集成应用灰度能力，并做适当的初始化使得应用灰度功能开始运行。
 3. 应用开发者在云端平台登录账号以后，在平台发起灰度任务。通过填写任务时间，故障类型等信息，执行圈选算法，最终圈定参与此次任务的设备。随后任务会从云端下发到这些设备。
 4. 上述圈选设备在收到任务以后，在任务激活时间内如果该应用处于运行状态，并且发生了对应的故障，设备会抓取各项故障日志（包括一些正常商用版本不会采集的重载日志）并上传到云端。在任务结束时，还会发送一份任务报告至云端。
 5. 应用开发者可以在云端平台查看和下载上报的故障日志和任务报告，也可以查看平台智能分析的故障根因，以更好地分析定位问题。

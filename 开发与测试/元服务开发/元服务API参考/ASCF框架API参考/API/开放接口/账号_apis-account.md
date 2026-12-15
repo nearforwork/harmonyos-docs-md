@@ -122,6 +122,10 @@ has.getMinorsProtectionInfoSync(): Object
 
 **起始版本：** 2.0.6
 
+**约束与限制：**
+
+当前接口能力不支持在Car设备上使用。
+
 **返回值：**
 
 返回未成年人保护信息的Object对象，包括以下字段。

@@ -121,7 +121,7 @@ struct Button1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1LAF0IswQJuKOAqJmxb2Mw/zh-cn_image_0000002829746837.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BAEEB6F29246E4D8435B7A1B4DD658EB87E3E45FBC6FEA6E246A9EAE63C3F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Q4PdR7o1TzeFpztE1k0AJQ/zh-cn_image_0000002834385009.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=56CA5F349EE25D8A9CFC192B4CA17527479B70A3A50C586A123AD507BA40350F)
 
 ```TypeScript
 export class MyButtonModifier implements AttributeModifier<ButtonAttribute> {
@@ -175,7 +175,7 @@ struct Button2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9xv7GxXlS9-hAN4v1wc26g/zh-cn_image_0000002801306984.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=49AC0EDC26A781899A2FC409F622361003F9BC287F0564B4C1F0D61488768321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/kBzk4qxCSia_DCIP4in-GA/zh-cn_image_0000002805985316.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1698CEBDAD9AA5739826DD5027F6D7EF340172A07F141CBA5240E0A77C962CF)
 
 当一个组件上多次使用applyNormalAttribute设置不同的Modifier实例时，每次状态变量刷新均会按顺序执行这些实例的方法属性设置，遵循属性覆盖原则，即后设置的属性生效。
 
@@ -246,7 +246,7 @@ struct Button3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/NLRoMyUpTDWC6GjZYr9rgA/zh-cn_image_0000002801147040.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE69CEC6C5EE8DBAA6DBCEFBEEFFD148ACA6AC232FC7E13985AE151112568D40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/USKVyqfJT4WZ6VPFOjZK_A/zh-cn_image_0000002834465003.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDE603F827CA2C9B9F3F0454DAC6D1D609E2C8ABF442D71B88DDAB0BDFEF0FF)
 
 ## 设置多态样式、事件
 
@@ -292,7 +292,7 @@ struct Button4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qOGDqTGfRQig_yflD9yPGw/zh-cn_image_0000002829706895.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0761B1AAD7A9BE646CF101DA7D32984C164AAE78217E7F2EC0FFE295E6CD52FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2Xrh4pQeSlaywklsvohtKA/zh-cn_image_0000002806145254.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F372CFDB94B1702130543899F17BEC014F7C095D58BD264519A5516A4FE43A73)
 
 ## 属性或事件对attributeModifier的支持情况
 

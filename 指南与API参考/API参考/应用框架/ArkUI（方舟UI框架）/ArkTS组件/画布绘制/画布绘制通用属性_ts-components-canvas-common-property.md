@@ -22,8 +22,8 @@
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:--------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|fillStyle|string | number^10+^ | [CanvasGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvasgradient) | [CanvasPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvaspattern)|否|否|- 类型为string时，表示设置填充区域的颜色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中string类型说明。 - 类型为number时，表示设置填充区域的颜色，不支持设置全透明色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中number类型说明。 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createlineargradient)方法创建。 - 类型为CanvasPattern时，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createpattern)方法创建。 默认值：'#000000'（黑色） 异常值设置无效。|
+|:--------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|fillStyle|string | number^10+^ | [CanvasGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvasgradient) | [CanvasPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvaspattern)|否|否|- 类型为string时，表示设置填充区域的颜色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中string类型说明。 - 类型为number时，表示设置填充区域的颜色，不支持设置全透明色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中number类型说明。 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createlineargradient)方法创建。 - 类型为CanvasPattern时，表示图案对象，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createpattern)方法创建。 默认值：'#000000'（黑色） 异常值设置无效。|
 
 **示例：**
 
@@ -87,7 +87,7 @@ struct FillStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Tr6DCryjTRSYMCcj1CfQYQ/zh-cn_image_0000002829749139.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6FDAD51B8741B8FE7719FFDFA8C40BAC52296E01CCF2713B72A2D0A83A21AE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/7agYaMfJRn2_Q4711PMn0A/zh-cn_image_0000002805987616.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE38D765D0CBD15F069F60309C61EDD2DD1156CD9A9D38FBF972891EB4DA5875)
 
 ## lineWidth
 
@@ -103,7 +103,7 @@ struct FillStyleExample {
 
 |名称|类型|只读|可选|说明|
 |:--------|:-----|:-|:-|:---------------------------------------------------------------------------------------------|
-|lineWidth|number|否|否|绘制线条的宽度。 默认值：1（px） 默认单位：vp lineWidth取值不支持0和负数，0、负数和NaN按默认值处理，Infinity会导致和lineWidth属性相关的接口无法绘制。|
+|lineWidth|number|否|否|绘制线条的宽度。 默认值：1（vp） 默认单位：vp lineWidth取值不支持0和负数，0、负数和NaN按默认值处理，Infinity会导致和lineWidth属性相关的接口无法绘制。|
 
 **示例：**
 
@@ -137,7 +137,7 @@ struct LineWidthExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0cIUi_LqSaewTMupXqMh_w/zh-cn_image_0000002801309286.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF873E76D7D6C976E147742D94D390CDDF4268E99222877EDA343EB5318F84A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/t5vW4pfqSI6akwWulKGpkg/zh-cn_image_0000002834467305.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD2536102D8B7623327F646AE42D7B84AE12EE83B5B998FB52419D4A0F3F14D)
 
 ## strokeStyle
 
@@ -152,8 +152,8 @@ struct LineWidthExample {
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|strokeStyle|string | number^10+^ | [CanvasGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvasgradient) | [CanvasPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvaspattern)|否|否|- 类型为string时，表示设置线条使用的颜色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中string类型说明。 - 类型为number时，表示设置线条使用的颜色，不支持设置全透明色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中number类型说明。 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createlineargradient)方法创建。 - 类型为CanvasPattern时，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createpattern)方法创建。 默认值：'#000000'（黑色） 异常值设置无效。|
+|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|strokeStyle|string | number^10+^ | [CanvasGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvasgradient) | [CanvasPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvaspattern)|否|否|- 类型为string时，表示设置线条使用的颜色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中string类型说明。 - 类型为number时，表示设置线条使用的颜色，不支持设置全透明色，颜色格式参考[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)中number类型说明。 - 类型为CanvasGradient时，表示渐变对象，使用[createLinearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createlineargradient)方法创建。 - 类型为CanvasPattern时，表示图案对象，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createpattern)方法创建。 默认值：'#000000'（黑色） 异常值设置无效。|
 
 **示例：**
 
@@ -219,13 +219,13 @@ struct StrokeStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S0FgdeedTcucdKrwMK6nWg/zh-cn_image_0000002801149342.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DABF026055ED68DC2697B6A2BAE075F6D870398E875E549379ACBA3A94ED34E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/yixAgcSPQVSzBI_UKzdDiw/zh-cn_image_0000002806147550.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B856B4731E8D7C1ECB050D8633DB823F0937AD8320E298D6A8A592FEEF56155)
 
 ## lineCap
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-指定线端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+指定线段端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 
@@ -234,8 +234,8 @@ struct StrokeStyleExample {
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:------|:------------------------------|:-|:-|:-----------------|
-|lineCap|[CanvasLineCap](#canvaslinecap)|否|否|线端点的样式。 默认值：'butt'|
+|:------|:------------------------------|:-|:-|:------------------|
+|lineCap|[CanvasLineCap](#canvaslinecap)|否|否|线段端点的样式。 默认值：'butt'|
 
 **示例：**
 
@@ -273,7 +273,7 @@ struct LineCapExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/IclNVdKtQqSV694VdMXRPw/zh-cn_image_0000002829709195.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09D45A469FC4E3A7F3B3E7B288441BF29A94D193DFED1DBD53BFF36D3C5349F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/eoZXMqWCSQKPSTu2xqCT4Q/zh-cn_image_0000002834387307.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8EF01C5366AF6D8D3CD1D0278576FD1EF4834492F3A59A2892ED12C0A222CCE)
 
 ## lineJoin
 
@@ -328,7 +328,7 @@ struct LineJoinExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6e4LudRhRQWSYD-7OSqNJg/zh-cn_image_0000002829749141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF1468BCED530A381358786DB2FFDE678F6E61B640F9382B946E69CFA5854F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ATOGcuD_R1G5vS-h0MrmrQ/zh-cn_image_0000002805987618.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A028B4097DCE60BE59AC3F49A182AE780059835C1A3B73ABB1108E35207EB2)
 
 ## miterLimit
 
@@ -383,7 +383,7 @@ struct MiterLimit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/wtxc_AEtSXa3vdbf7lZxLA/zh-cn_image_0000002801309288.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8E930AAF64C997078D2D362CBEED2523D49CE68DF5B0A913150EBF41208195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/TZXxVjnGT5y5ZHl4yiID-Q/zh-cn_image_0000002834467307.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EAE368D1A79D4A9CC6782C9BAD52ECEE9FCCA6AAE165116203DD6B3CA246C4F)
 
 ## font
 
@@ -455,7 +455,7 @@ struct FontDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zjXfZTJ6Tke0qd1fhvGpmA/zh-cn_image_0000002801149344.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8F2EAFD9CB57A2FA13572D01E137E7FCF0E6E8E43A2737499CA3586F40C62D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bbsnRI1ZS1u2ZzLfrQV8VA/zh-cn_image_0000002806147552.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD059CD9A0E2172728C0590511D3DD3A86F26A6CC7319DC188C2926A5E51ACE)
 
 ## textAlign
 
@@ -524,7 +524,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/X_hh22GpQ1-srpFi4gjcsA/zh-cn_image_0000002829709197.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=043B21A9BF855A4560C3FF415DC13B6E2A8DEFEEE7D3AA1D18BBC9CDFF34C9C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DSpGSnDFT02h35jxGKqO6g/zh-cn_image_0000002834387309.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2DC9BB04DF201043B8426AB110E927A6D71068E9479E27DA2E30FC9443D41E)
 
 ## textBaseline
 
@@ -593,7 +593,7 @@ struct TextBaseline {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DASnJNwUT0SZWTSJ0C4GIA/zh-cn_image_0000002829749143.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B806BB4EE49EEB382718E81532C4FE14A1A92A537EB5874A59DF2D8A15245C1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/HAVsa6qJQtqdTEqKXQst3w/zh-cn_image_0000002805987620.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9551138A4C1BDBC038A9E6A734DE95210E998E363F2FA842A8E1EB75DBB839B)
 
 ## globalAlpha
 
@@ -646,7 +646,7 @@ struct GlobalAlpha {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/js6Azz98SjW2QXdobCTzXA/zh-cn_image_0000002801309290.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AB856E06953292B887A65040A90E28A8E5C5B3B0B930063A944F55A00E0587)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/07IUqCZUTWuTfjDTOctaIQ/zh-cn_image_0000002834467309.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA4D61E1596BB3DFB1BC595A7373D82725904DE73C6FFB9ED1D247FB9CD9A1F)
 
 ## lineDashOffset
 
@@ -698,7 +698,7 @@ struct LineDashOffset {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/GEh0xejjS62oESOcc8-x9Q/zh-cn_image_0000002801149346.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23272A7D73AA6A76F6DE8F0661CF5C763A4CD5C2FAEB4E120DA9E73F6DFCD2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6J_l8WtoT6WZHyxEsyoy6A/zh-cn_image_0000002806147554.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30858DFAEB0E4B3ED1D263FDDD56B254EFE6B6E0576491CC930035A3D57127E)
 
 ## globalCompositeOperation
 
@@ -894,7 +894,7 @@ struct GlobalCompositeOperation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/pNsd-p-qR_CqNl0-GsMfCw/zh-cn_image_0000002829709199.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADEF502F275EE7FD59B3855579557837A06967282F921FE05E6988E52F10360A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/MEF9wKGHQe-G7FBO-lc9ug/zh-cn_image_0000002834387311.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=51536B4F44AE17C9B914C2AF3EF51E414CDF3B769B78929610AA4EEBD16F43E9)
 
 ## shadowBlur
 
@@ -946,7 +946,7 @@ struct ShadowBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kLHeD_s-Sl-6OANDJfe1_g/zh-cn_image_0000002829749145.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C60545A3605E0ABA6A4BB95A9EC5B175E62F2C666F2B83858F30AC7CAC9A8A9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/qEPtFvehSMatWy5x6Hk2fQ/zh-cn_image_0000002805987622.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3660A451FE6AA3DB2267AA2033F3511BDE71CDE8B1DFEDA36F0D838B4BE2E2C)
 
 ## shadowColor
 
@@ -998,7 +998,7 @@ struct ShadowColor {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/X8P2L31JRae_HSEofhAH3g/zh-cn_image_0000002801309292.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1BDCDE4D0D2641B33EEF55F7581B226864213D6983AE6AFECB48D6F3286E49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JCaUj2JsS1mBCPuZA02H2A/zh-cn_image_0000002834467311.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE4B917425C2BFFD1CC6307CC752B79B93DFDB5D22FE52B470E3CE40DDBA73A)
 
 ## shadowOffsetX
 
@@ -1051,7 +1051,7 @@ struct ShadowOffsetX {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RsaJhebeSWWEPNvOSsNphw/zh-cn_image_0000002801149348.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9982DEDB86ED83DBB30B0F70CD5558730A4EC95B454BD71110BC131EF2211240)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/RcwgZoNXSze6xFVngkpoDA/zh-cn_image_0000002806147556.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D2A8DC04BE4A165C068627CD7778BAB20B872EE4555679A643CEE907A7FA20)
 
 ## shadowOffsetY
 
@@ -1104,7 +1104,7 @@ struct ShadowOffsetY {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/L3QaqzU1QVek872pUjk_Vw/zh-cn_image_0000002829709201.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CD52CC639AFFDC24AE21D9807F7114740746AEA271F07DA6AC4FD5FF7B8084B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/A7Kq8I5EToq45EfhB9eW7w/zh-cn_image_0000002834387313.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=30384FF8E3F7C23483A00D753D491217EB95BD9C9AFB0959B4DC5D53A4046022)
 
 ## imageSmoothingEnabled
 
@@ -1159,7 +1159,7 @@ struct ImageSmoothingEnabled {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/slI4eNjFSNqIXNY1qhI0mw/zh-cn_image_0000002829749147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=030E94691F7C5C442A86B9A9081C877819D62A344A55CBED9065FBAEF02A2E6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Wn50rqA-QB2FYUw3HyL-zQ/zh-cn_image_0000002805987624.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4487E531FAC355BF8B99DE2CC258538D3242549B0BB57D6E433D21FC4F9B0EC)
 
 ## imageSmoothingQuality
 
@@ -1188,15 +1188,13 @@ imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只�
   @Component
   struct ImageSmoothingQualityDemoOff {
     private settings: RenderingContextSettings = new RenderingContextSettings(true);
-    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.
-settings);
+    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
     private offCanvas: OffscreenCanvas = new OffscreenCanvas(600, 600);
     // "common/images/example.jpg"需要替换为开发者所需的图像资源文件
     private img:ImageBitmap = new ImageBitmap("common/images/example.jpg");
 
     build() {
-      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center,
-justifyContent: FlexAlign.Center }) {
+      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
         Canvas(this.context)
           .width('100%')
           .height('100%')
@@ -1219,13 +1217,13 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hTwSotwcRSmppImEegUs6Q/zh-cn_image_0000002801309294.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B649787E34E78E19C272485743A81FC60DB6143442C1F04A3BD027BB840401F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3AztHQ56Qb6v8hhATKS6HQ/zh-cn_image_0000002834467313.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=01274EE88497AFD169C3D57FC9849835D9086461B8D41A049788EBAB42DF2754)
 
 ## direction
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-用于设置绘制文字时使用的文字方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+用于设置绘制文本时使用的文本方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 
@@ -1235,7 +1233,7 @@ justifyContent: FlexAlign.Center }) {
 
 |名称|类型|只读|可选|说明|
 |:--------|:----------------------------------|:-|:-|:--------------------------|
-|direction|[CanvasDirection](#canvasdirection)|否|否|绘制文字时使用的文字方向。 默认值："inherit"|
+|direction|[CanvasDirection](#canvasdirection)|否|否|绘制文本时使用的文本方向。 默认值："inherit"|
 
 **示例：**
 
@@ -1245,13 +1243,11 @@ justifyContent: FlexAlign.Center }) {
   @Component
   struct DirectionDemoOff {
     private settings: RenderingContextSettings = new RenderingContextSettings(true);
-    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.
-settings);
+    private context: CanvasRenderingContext2D = new CanvasRenderingContext2D(this.settings);
     private offCanvas: OffscreenCanvas = new OffscreenCanvas(600, 600);
 
     build() {
-      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center,
-justifyContent: FlexAlign.Center }) {
+      Flex({ direction: FlexDirection.Column, alignItems: ItemAlign.Center, justifyContent: FlexAlign.Center }) {
         Canvas(this.context)
           .width('100%')
           .height('100%')
@@ -1277,7 +1273,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/FEZDQYLDRzeUBPmb04rMaA/zh-cn_image_0000002801149350.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=60A0C63589ECD4CDAD4DDB7899F226B3D61051DC7525B837670119A623D34E24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IGJFYAXvSqC1SLvbONsrcQ/zh-cn_image_0000002806147558.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=8725CBC37E75CA694D4E30875F798D71D37ED9EF2F7BD6BEAACEC5CA02E752CC)
 
 ## filter
 
@@ -1363,7 +1359,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9OlpOee7SJ6QmMSRV2iAmQ/zh-cn_image_0000002829709203.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2F7EF2DAE0F35FDC14142263FA5E625BC366EFA769FA7E16F2B2EA326D0BDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7vfyIaD3TxCadndHHo47rw/zh-cn_image_0000002834387315.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0DE5EC491B7958DAA03BB1C61419B0A57FEBA8464BB4AC6A42D079A5A35F6A2)
 
 ## letterSpacing^18+^
 
@@ -1419,7 +1415,7 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/tO8nVqRpRh2D5ztNA5yQCw/zh-cn_image_0000002829749149.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=858D731315969F77EF3E7218C43D54F24C8B3AE3209AB979938B92F1A778BA11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KwgZAioISc-p1BJM1fpN7w/zh-cn_image_0000002805987626.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C925A31C229793E9412B71DFEEF90B6C3A4A3D24E2A1FA1557319BD1B30EC7)
 
 ## antialias^24+^
 
@@ -1489,7 +1485,7 @@ struct AntialiasDemoOff {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/CN3yT4gpQEywANSMarYfEA/zh-cn_image_0000002801309296.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59587B94E3FFA77CCEEF0066709FA86D909171C583A8293427E6C057C2A85BBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/35at6f6lRvKcN5M26fW4bQ/zh-cn_image_0000002834467315.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7A7CB80CD8182E3CA24ABDA2541F8F7C84989D22DD9537B6C9DB8064728D1E7)
 
 ## CanvasDirection
 
@@ -1507,7 +1503,7 @@ type CanvasDirection = "inherit" | "ltr" | "rtl"
 
 |类型|说明|
 |:--------|:--------------------------------------------------------|
-|"inherit"|继承canvas组件通用属性已设定的文本方向，若canvas组件未设置direction属性，则跟随系统文字方向。|
+|"inherit"|继承canvas组件通用属性已设定的文本方向，若canvas组件未设置direction属性，则跟随系统文本方向。|
 |"ltr"|从左往右。|
 |"rtl"|从右往左。|
 
@@ -1549,7 +1545,7 @@ type CanvasLineJoin = "bevel" | "miter" | "round"
 |:------|:---------------------------------------------------------|
 |"bevel"|在线段相连处使用三角形为底填充， 每个部分矩形拐角独立。|
 |"miter"|在相连部分的外边缘处进行延伸，使其相交于一点，形成一个菱形区域，该属性可以通过设置miterLimit属性展现效果。|
-|"round"|在线段相连处绘制一个扇形，扇形的圆角半径是线段的宽度。|
+|"round"|在线段相连处绘制一个扇形，扇形的圆角半径是线段宽度的一半。|
 
 ## CanvasTextAlign
 
@@ -1592,7 +1588,7 @@ type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | 
 |"alphabetic"|文本基线是标准的字母基线。|
 |"bottom"|文本基线在文本块的底部。 与ideographic基线的区别在于ideographic基线不需要考虑下行字母。|
 |"hanging"|文本基线是悬挂基线。|
-|"ideographic"|文字基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideographic基线位置在字符本身的底部。|
+|"ideographic"|文本基线是表意字基线；如果字符本身超出了alphabetic基线，那么ideographic基线位置在字符本身的底部。|
 |"middle"|文本基线在文本块的中间。|
 |"top"|文本基线在文本块的顶部。|
 
@@ -1602,7 +1598,7 @@ type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | 
 
 type ImageSmoothingQuality = "high" | "low" | "medium"
 
-定义图片平滑度类型。取值类型为下表类型中的并集。
+定义图像平滑度类型。取值类型为下表类型中的并集。
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 

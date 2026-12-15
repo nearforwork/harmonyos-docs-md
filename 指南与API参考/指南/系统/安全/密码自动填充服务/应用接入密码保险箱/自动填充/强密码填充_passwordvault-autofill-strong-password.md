@@ -17,7 +17,7 @@
 
 ## 注册
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ZsY6qwByQhWyv2zcEY_pYA/zh-cn_image_0000002801307396.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D5D1453526948F0C6149E518DD2E46BE5CD43297F57CF23996F5E6B126A30F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/bnt94zf2RQ6uQpiBgNjrsg/zh-cn_image_0000002805985728.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1470D66A9B0E188F905D53305E77188AB25DFABDC61F702ED9B9CFDE975DE34F)
 
 示例代码如下：
 
@@ -132,7 +132,7 @@ function commonButtonStyles() {
 
 ## 修改密码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/fF6Faz8CQUWA2GK5FQvWXA/zh-cn_image_0000002801147448.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0EE584094E1692FA5E8B7CF83EA6FC358794BEC3EBD2E42405D6F8076945BD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9OphnRQ3QYWX7nuxV_cjgg/zh-cn_image_0000002834465411.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B3939A2BB39B48940379FBC24A8B2F61B0375DD5904348A847073BB29C2A4D)
 
 示例代码如下：
 

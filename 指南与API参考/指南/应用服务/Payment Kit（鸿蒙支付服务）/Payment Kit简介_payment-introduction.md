@@ -78,23 +78,23 @@ Payment Kit支持的支付能力如下：
 
 华为支付接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/UTJnsdmIR_qX0areSD2X4w/zh-cn_image_0000002801308262.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B3941E7FECC04396295D06CB872D3A9033BA59E787A25598790A901868DC0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/UzET3IjIR6yPT62VAOEqiw/zh-cn_image_0000002834466275.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A77AAA3EC7DF8960A479F2517964F62339D93F460C21CA2851FFDE60E61D48A)
 
 [数字人民币支付](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-digital-cny-pay)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/m3OqUhRhRxa9JjqWIYiXtw/zh-cn_image_0000002801148322.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9D52FF3752544D9084919B126FA29BF60F63282DC890060C9941B7C37D28E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0y5RWFb1Q8qTP2dFHdGT4w/zh-cn_image_0000002806146522.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCCFB22E6D95F462454E4DCA69CFB4945A219B3CB36C610000D88F6079BD3A12)
 
 通用收银台[混合支付场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-mix)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/bRkBPTf1SjKAv2EhDIAMkw/zh-cn_image_0000002829708177.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD3F34E833CA7D631E3B3D17D45182A29404F19DAD3978053891965DE9E6A5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/DBvr0td6QBOnZ-EHAlnB-A/zh-cn_image_0000002834386281.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2042449D98D6D12C4120FBA28A8C6A951A5A896912E0EF0DDDDA19F97044EACE)
 
 通用收银台[纯外部支付场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-external)接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/RMrJ8q8kTliiAryeUs-Z3w/zh-cn_image_0000002829748119.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2177BD386B833DFF0B3D7C1C71EC62CE887A30C0CB4E02E1CE8A3A697449E89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/2U8nPXn4Ru6QzbD88RxC5g/zh-cn_image_0000002805986594.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=0713B8F67A3CF394C1982C3AF98C24062EDB97141185DC9DAD577320669410D2)
 
 用户身份验证服务、人脸核身实人验证接入顺序如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M4WpKYGtTQGfC3i4dYThfQ/zh-cn_image_0000002801308264.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=66CA9A7DFDA15F687E33C712332003956BB55807191E1C7D09882D194334F677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Yf_nP7SdTGq-b_zcccjmQg/zh-cn_image_0000002834466277.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA9FEC31C34E1984494D8D2DECC2B00D13557156297C44DFE14E1560D21C915)
 
 ## 约束与限制
 

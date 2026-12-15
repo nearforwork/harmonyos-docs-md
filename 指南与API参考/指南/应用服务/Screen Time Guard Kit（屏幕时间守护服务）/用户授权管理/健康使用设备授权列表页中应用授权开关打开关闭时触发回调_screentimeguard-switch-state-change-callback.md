@@ -5,17 +5,17 @@
 当用户通过健康使用设备的授权列表页开启或关闭应用的授权开关时，系统会执行[TimeGuardExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/screentimeguard-timeguardextensionability)中的回调方法，以此支持管控应用感知用户授权状态的变化。
 > 说明
 >
-> 1. 健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2LAhCUNRSA22GjUVx7IKfQ/zh-cn_image_0000002829708279.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F398086FAF5BDADB58D7DD1C17EB7291B6DCC2B37440D5BAD187943D8F11696)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
+> 1. 健康使用设备授权列表页（访问入口为：设置-健康使用设备-右上角四点设置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Fswl6azRTJqYnVUSS-xrxQ/zh-cn_image_0000002834386385.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=13EFCC79264202BB1D7AF11726CCBDEEF1A9625CFE1AE907316166395BB2E5C2)-可访问健康使用设备的应用），用于统一管理所有管控应用的用户授权。
 >
 > 2. 若用户已设置健康使用设备的密码，则在此页面取消应用授权时需要输入相应的密码。
 >
 > 3. 管控应用调用Screen Time Guard Kit接口获取授权或者取消授权时，不会触发onUserAuthSwitchOn/onUserAuthSwitchOff回调方法。只有在健康使用设备授权列表页操作授权开关时才会触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/v-b2sVUYQ_mm6v5KZ0uBVg/zh-cn_image_0000002829748221.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB55AF4D9FCF5504DCC8B61F57AC82F0B42BF2A7454DEEF87DE9D58DA7E9FB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/3urJsDzpRYyz14O-K-ORew/zh-cn_image_0000002805986696.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=572ECB98413A651F507184EA74FB5D8547C7B6D62BB11C1E4A0A894549B1A90E)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gMvhxJEzQ-mQo_pKsAAscg/zh-cn_image_0000002801308366.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=87ADFDD0CDC06FE2A23587A9BF1C1CD2E3DE844ABA16873B1DFD1EB72CAF08CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/30X--UzLR7-rNPrdtzDTtg/zh-cn_image_0000002834466379.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F26529A9D5E3EEBAAC827F51B7239D24A14410531C76BF932CA62F427EBBCE1)
 
 流程说明（以关闭授权开关为例）：
 

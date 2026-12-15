@@ -202,12 +202,11 @@ tokenizer.save_pretrained(OUTPUT_DIR)
     "layer_strategy": {
         "model.layers.0.self_attn.q_proj": {
             "type": "<class 'torch.nn.modules.linear.Linear'>",
-            "quant_strategy": "XXX",  ### 基模量化策略
-            ### 新增外挂LoRA，追加以下内容
+            "quant_strategy": "XXX",
             "lora": {
-                "rank": 32,  ### LoRA秩大小，与adapter配置中的r一致
-                "quant_strategy": "Quant_INT16-8",  ### LoRA分支量化策略
-                "float_b": true  ### lora_B保持浮点
+                "rank": 32,
+                "quant_strategy": "Quant_INT16-8",
+                "float_b": true
             }
         }
     }

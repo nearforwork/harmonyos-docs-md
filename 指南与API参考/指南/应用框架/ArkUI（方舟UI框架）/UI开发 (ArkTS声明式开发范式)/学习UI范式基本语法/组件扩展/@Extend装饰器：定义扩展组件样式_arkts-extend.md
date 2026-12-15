@@ -134,7 +134,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ZXLiVycaQaKmyuhXefonow/zh-cn_image_0000002829706215.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF67239E547B912B1E66E83CEA2DDAD41157425DC3F859A59D65C6AF80FD7FA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z-2Vt-KsTZe-fleUwRwiWA/zh-cn_image_0000002806144574.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D24DD5932FE38673FB925A79EE35D171351603F5FBD506D74407AAFB4525AF)
 
 ## 限制条件
 
@@ -303,7 +303,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Iq8nF1ERSPmot6Uec5xZrw/zh-cn_image_0000002829746159.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAA7D5182780EE8DD9EB2AC61315E67DDBECCA5975E49EC14573CACC11E38B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/K1esNGyEQBGulV62WNTZjw/zh-cn_image_0000002834384331.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D205C63B7A775869644BB099033E8DA70BF3251409783DC2CA1E9290AF9201)
 
 使用@Extend将样式组合复用，示例如下。
 

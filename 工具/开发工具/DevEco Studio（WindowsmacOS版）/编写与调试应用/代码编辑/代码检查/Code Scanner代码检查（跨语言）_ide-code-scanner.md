@@ -4,7 +4,13 @@
 
 ## 约束与限制
 
-该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+* 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+
+
+* CodeScanner在执行CPP代码检查规则时，不支持检查以下场景：
+  * 不支持资源或变量的流转路径超出可追踪范围时的检查，如被传入全局变量、静态变量、容器、第三方API，跨线程传播，或作为参数传入其他函数、通过return返回。
+  * 不支持分支条件的取值无法静态确定时的检查，如依赖计算结果、外部传入数据、第三方函数返回值或多态等行为。
+  * 不支持引用计数类资源的检查。
 
 ## 操作步骤
 
@@ -16,12 +22,12 @@
    >
    > 对于ArkTS工程，需勾选ARKTS下的扫描规则；对于C++工程，需勾选CPP下的扫描规则。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/unvONGHIQm2jvlwL6Bp0Kw/zh-cn_image_0000002792862674.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=096C6B24EA7E26951344107A7934F10C564B2F7E4FEB73C2294FE71BA3021F6D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LkZjJd0uQfaaFrDZtHRd-g/zh-cn_image_0000002792862674.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=693ECCF23CEDF56D3B93176EB9BD5BD26E05093D7A743D85E449CBD0581CC578 "单击放大")
 
 2. 在菜单栏点击**Code > Code Scanner >** **Scan**，开始全量代码扫描。
 3. 扫描完成后，在底部工具面板查看检查结果。
 
    Severity统计了所有告警数量，点击**All** 、**Fatal** 、**Error** 、**Warn** 可分别查看对应告警级别的具体信息。点击**Filter by scene**下拉菜单，可以筛选不同规则的检查结果。单击告警文件可以查看告警信息和对应配置的规则。双击某条告警结果，可以跳转到对应代码缺陷位置；选中告警结果时，可以在右侧Execution Trace窗口查看告警原因和问题的来源到问题的发生点的可能的执行流。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/frAcessnSXyJsKF-qZ1hYQ/zh-cn_image_0000002821742583.png?HW-CC-KV=V1&HW-CC-Date=20261209T070902Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBC76D5D010CEAF507BCA3BDA69EEC475E3C7E6F3A5C312DF67AF88C10EF0EF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/wtl95vIESf64lWlxjGuj2g/zh-cn_image_0000002821742583.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=222971EFA7E87E7A2367E28A1B1458A2D2870C2DF358E4216A5DCB92A8F05280)
 

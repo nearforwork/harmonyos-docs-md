@@ -6,7 +6,7 @@
 
 标志以"心形"为主要图形元素，并结合了运动跑道元素，凸显了运动健康品牌的专属性和识别性，品牌色用橙色来体现运动的活力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/WJkQtMGGRCKnnzs-mFzNTQ/zh-cn_image_0000002829747951.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D88D05A01568682CF72AEA91D3753874EF812AF5CDFEE82893FECA1C52429DBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZllZaCJhT7i45rM1H6jVqA/zh-cn_image_0000002805986426.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=2558A4068928FEBBE207670D8457DAB5627F90DB34EBB5B794C6AB5FF0ED6E57)
 
 ## 标志使用
 
@@ -16,16 +16,16 @@
 
 * 在授权入口展示数据来源、授权状态信息等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Y0B9uL0LQ6CYFltl_aIsNg/zh-cn_image_0000002801308096.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FDD53DBB7D01D846D0D1AB0B0AFEE0135A68AC911571C767B77282A1C261CCF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/9AsXcFGyQ86PKAJr2Q-zBA/zh-cn_image_0000002834466107.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=059CF4E65DE50A73C6124D18A90266034F69E8262F272B448EDEC61729038949)
 * 授权连接详情页面，展示应用连接情况。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/S1Am8mD1TJmj7WPMvtPwww/zh-cn_image_0000002801148154.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDDCABD5B4BC83F3AF9388403306A19B1527A59EBBDCDE242A494309C4E51D5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/uR0OgahWQY229ESUsq5a9A/zh-cn_image_0000002806146356.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5107E75D27CD137A9ACAA3AFCCCE6C3F887A16349C7314EDBD8F735E7B9A713)
 
 ### 使用HUAWEI Health标志
 
 包括英文和中文标志，且有横版和竖版两种版式，需要满足《[HUAWEI Health授权使用规范](https://hihealthbase-drcn.things.hicloud.com/healthkit/fileServer/getFile/private/HuaweiHealthLicenseUsageGuidelines/000/001/044/0000100000000001044.20240417151926.42901802932267224964253317308041:20740405152107:100005355:87328F4DFA033BC9DD8B6A03A0E9EB60C11ABA7EF92169AC42A4C205D3EA7514.pdf)》中横版和竖版网格正确比例的要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pIgtXFZFSICF1rdMXXjnUA/zh-cn_image_0000002829708009.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB0D7F0850129E5E3759636E2C792DB2E44C94459E2CCFAC60D8587DEB3AA59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/nZoFVfo7T9CwPSu1qnw4dQ/zh-cn_image_0000002834386115.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=118DC0C986021DD697E20B0CCE5D86457D7E442AD9BD44D108E38F5D1A03BA91)
 
 ### 仅使用文本
 
@@ -37,7 +37,7 @@
 
 除联合品牌使用HUAWEI Health标志外，仅华为运动健康授权的软件生态合作伙伴可以使用Health徽章。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/B6eDqe0mTQSsdYja6hdw9Q/zh-cn_image_0000002829747953.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0F9395CC1A5E97FF604498251BCB43A9A0220533085EB9B3F09B34493E12B4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/0-jFR1GMTh-UB9LAmFfeng/zh-cn_image_0000002805986428.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A19D2CD111A6E60EC3241B9988544A5DFEF1AE7244BB6A26375F927C89CCFEB)
 
 **2.Health 徽章使用场景及示例**
 
@@ -51,7 +51,7 @@
   * 在方版或者竖版KV中，徽章的高度大小以KV的宽为准，徽章的宽度不超过KV宽度的1/4，取徽章的高度为X，徽章及免责声明距离画面右侧及底部均为X。
   * 在横版KV中，徽章的高度大小以KV的宽为准，徽章的宽度不超过KV宽度的1/6，取徽章的高度为X，徽章及免责声明距离画面右侧及底部均为X。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mUY7_QULQJmxNReyrdxWWA/zh-cn_image_0000002801308098.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C655DF4F886DC5F96E5BC0B770787107DD97A41D527E0189F6A4D5C0A9696E9F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/xEX77pnEQEumssM8YbNZTQ/zh-cn_image_0000002834466109.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=665EC36082216396F519BA62D3A4A3D6A3265D67F86A6D315CEB22AC9E2125E6)
 * Health徽章在已授权的软件生态合作伙伴App下载详情页的使用规范及示例
 
   **核心原则**
@@ -62,7 +62,7 @@
 
   徽章的宽度为页面宽度的1/3，取徽章的宽度为X，徽章与上方信息内容的间距为0.24X，此间距可根据实际情况适配调整。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/DpVAzyjpQ4C6AGepgbcgsQ/zh-cn_image_0000002801148156.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA73983FA8E22C5C570F4A1AE67B844C7C6BD93B7F1F891CD2C8103AB28959CA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GpN0QytmRNat76R98J5MNg/zh-cn_image_0000002806146358.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F03EB84B0FC04DC0CF5A86855435A2DEECD2271D83521F68E369541BAC4E3F)
 * Health徽章在已授权的合作伙伴产品宣传视频中的使用规范
 
   **核心原则**
@@ -74,11 +74,11 @@
 
     **图1** 横版样式参考
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/nuGrkOLnRRmcdfg5fx4nvw/zh-cn_image_0000002829708011.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BE7CB3055D4C048E909A29C97FAFAA0990E5E3CFE019F79E09A0F621E37D82)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/v7O_WFsjQ72qQPck-Md7JQ/zh-cn_image_0000002834386117.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=673919E2588B1FA397776992F62A49B7B5971A89FDB6D3C18963D45F8E3F9EF5)
 
     **图2** 竖版样式参考
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/k-sFQBp8QCeH0ZmZVJa34g/zh-cn_image_0000002829747955.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF7C66DDDA62BF9DB21732E01DB6C8B862456D6039A6D90FC69A97BCE4B1008)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/nUhNVULTR3KN785qkm88YA/zh-cn_image_0000002805986430.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=48828B8444D3AEFB7FAE2A4B1D76B7C5AC05D7B346E2D50632D2096365A993E5)
   * **硬件生态合作伙伴：**
 
     在已授权的硬件合作伙伴的产品宣传视频中，需要提示设备支持连接华为运动健康的功能时，使用文案方式书写为：**支持连接华为运动健康**。
@@ -91,5 +91,5 @@
 
 HUAWEI Health标志的比例、颜色以及图形在任何情况下都不得改变。以下为常见错误用法示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ogyk5JROT3qr5vPVu1ZBXg/zh-cn_image_0000002801308100.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D15E8624679A71AB1532FDBCF2BCDD79C55921C17A788F0E836B64185B4DB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/bmEZYSJGR4mSJIAs8FnP6w/zh-cn_image_0000002834466111.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E56875D2FF329565555130D5E6212DAA5C2E052C74A6C6C751286DF67A244C5D)
 

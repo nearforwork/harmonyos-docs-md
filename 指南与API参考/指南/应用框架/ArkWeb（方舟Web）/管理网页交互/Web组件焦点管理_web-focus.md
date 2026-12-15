@@ -137,7 +137,7 @@ struct WebComponent {
 
 通过requestFocus()接口主动请求获焦，并监听通用接口onFocus和onBlur事件，改变Web组件边框颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/WQMJsj2YTDCLgAzxbRpNUQ/zh-cn_image_0000002829747045.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A165D281B7C0B7F1F1A54B0B5E87D7ADBD68EA26022B3AA83B9544F34E5F765)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/BQkJbW4SRjm-n7w8pbETmQ/zh-cn_image_0000002834385217.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8059C1CA9BCCAA23F7A1A694941BE8E379A58A70BF38023A0D09AA343AEF229)
 
 ## Web组件内H5元素焦点控制
 
@@ -225,5 +225,5 @@ form.addEventListener(
 
 通过监听W3C接口focus和blur事件，改变输入背景色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DeHqniPORCuwRmkKp7H00g/zh-cn_image_0000002801307194.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3820C6D41D217725141C8347ABC9D30A89E852B557362274F8C58700D07AB18D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qT5sntFQTIKSq-EhbC3Oyw/zh-cn_image_0000002805985526.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=596F6E6B629FD82DB112A8946C15E8973E52F064441E9EDD945A6F5623E05580)
 

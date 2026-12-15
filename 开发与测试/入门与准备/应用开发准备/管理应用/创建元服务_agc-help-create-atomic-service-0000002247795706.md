@@ -12,9 +12,9 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID列表"页签。
-3. 左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/g1ts02oFTsOuTo0zJfG-pw/zh-cn_image_0000002723225344.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1531786C8935F10A5EB79E765B70B3604B384225709F7F74CEEA409DED7816D2 "点击放大")
+3. 左上角下拉选择"HarmonyOS"，再点击右上角"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/g1ts02oFTsOuTo0zJfG-pw/zh-cn_image_0000002723225344.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2077362EFF690C4023CFA42340ECD8223393D5DDCA9FB87998CAE9DF36670312 "点击放大")
 
-4. 在打开的"新建APP ID"页面，填写元服务基础信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Aut3r2AXSQKPziUFgJo3xg/zh-cn_image_0000002723219008.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF179FA377221BC531E4134C7C4C252043D1915FCE52E53FF0AE6BAE69617DF)
+4. 在打开的"新建APP ID"页面，填写元服务基础信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Aut3r2AXSQKPziUFgJo3xg/zh-cn_image_0000002723219008.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=17A5B6DE5BDF54B81359B23FCCA8B665874709B98ADC01A2955243B6A5B0ECB2)
 
    |参数|说明|
    |:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -26,10 +26,10 @@ APP ID是应用开发与发布的关键要素，是识别应用的唯一标识�
    |应用所属项目|为元服务选择所属的项目。 * 如需将元服务添加到已有项目，点击下拉框进行选择。 * 如需将元服务添加到新项目，直接在框中填写新项目名称。|
 
 5. 点击"确认"，元服务APP ID创建成功，进入应用详情页。
-   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/o1zl6vFGSjKZCmwGLg-waA/zh-cn_image_0000002723059100.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B067568C1554B65F42BD950D0269D82C625BA8BD1D7286D08FE29C7B3A10E73)
+   * 您可参考页面向导，继续执行后续操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/o1zl6vFGSjKZCmwGLg-waA/zh-cn_image_0000002723059100.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCEB0EC412975E8797A629EE3A10375A0285558C29EE57AF29742B41F0F564A8)
 
    * 您可以在此查看元服务的APP ID等详细信息，或者修改元服务的名称、支持设备、默认语言等。如果您的元服务需要集成的华为开放能力（如华为账号服务）依赖公钥指纹，您还需要在元服务调试或上架前[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-fingerprint-0000002278002933)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mmiKbXjdTw2K6hnrsFW7ow/zh-cn_image_0000002752698881.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1D3855CFE62870C3B5B577D0535A05A71BBF325CB33C096DDBB33F2FD4E35F)
-6. 返回APP ID列表，创建的元服务会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RVSvyd1FT3StFV0ExXCLkg/zh-cn_image_0000002723065424.png?HW-CC-KV=V1&HW-CC-Date=20261211T070430Z&HW-CC-Expire=31536000000&HW-CC-Sign=88395F442E76D596F524E1CF7E6B42CCDCB1ED42CD8D08DFE35339B25DC1100A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mmiKbXjdTw2K6hnrsFW7ow/zh-cn_image_0000002752698881.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4E30F3CFC2ADC7945762135A57626D1A20B141E54CFD37D860DB7161261CCF)
+6. 返回APP ID列表，创建的元服务会展示在列表中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RVSvyd1FT3StFV0ExXCLkg/zh-cn_image_0000002723065424.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=32ED6A643DA78A4E7D1C1FC117F23FFBF56F955AB59C5371BFCD1585EA31187E)
 

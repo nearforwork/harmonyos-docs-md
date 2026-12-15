@@ -167,5 +167,5 @@ struct MotionBlurTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XpcxhoUmRPmxh9eTPAN6pg/zh-cn_image_0000002801148860.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5809044CBD3953529946F63813270B94E13C0787F779E5694B10CB42DB2939)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/L84PcQlDSC6ScPJCEQfmIg/zh-cn_image_0000002806147066.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=B937902753CAC0971446BCF55E44012EA9662CF1B053E566FE05F9AEC130D0F9)
 

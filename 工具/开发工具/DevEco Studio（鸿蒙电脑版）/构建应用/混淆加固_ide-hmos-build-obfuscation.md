@@ -70,7 +70,7 @@
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/TQanj1yRQO-Wl-nDCT4u7Q/zh-cn_image_0000002827031127.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=464D2010FEE0B77AB88C551CB3E1E170E021FE88478156331AAE93226F877468)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/QZdPEFh8QYCc6P8YGJsBjQ/zh-cn_image_0000002827031127.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=683E0D4D5DAC97D7CAF8D40BF738D02F38A1A42F48978EA745CAA3AB3C9F3302)
 
 ### HAR/HSP配置保留选项
 
@@ -104,5 +104,5 @@
 
 2. 打开模块目录内的consumer-rules.txt文件配置保留选项。 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HM--fciEQYikX_KOm3ZlrA/zh-cn_image_0000002798751156.png?HW-CC-KV=V1&HW-CC-Date=20261209T070905Z&HW-CC-Expire=31536000000&HW-CC-Sign=40FBF96B0875E93FA5C2286034EA64E0CDE44728BADCE3145022D75B83F0C0EF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/bxaUJaabQKaT-EYMpQb2yA/zh-cn_image_0000002798751156.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BAE91E38DCE76888818150951C2DD55F433A68BF8B8AB9828CFB7C9CC7AF76B)
 

@@ -262,7 +262,7 @@ Failed to install the HAP since the version of the HAP to install is too early.
 
 2. 新安装的应用查看版本，HAP或者HSP用DevEco Studio打开，查看里面module.json文件中的versionCode字段配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Hz0oMMIyQim68GiUdr7GYw/zh-cn_image_0000002829748501.png?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=0237745430E226CE64EF005299D5B2C93FCA85D7635F6DE8C028894A8B707F98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/rRbwRlw5SpSeogDvlkmK7g/zh-cn_image_0000002805986976.png?HW-CC-KV=V1&HW-CC-Date=20261215T061758Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBEA97D3238AA7EA1C8CCDB387ACE1097DC8B36ABDF606605E468EB3BA7D2122)
 
 ## 17700021 指定的uid无效
 

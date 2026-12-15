@@ -14,7 +14,7 @@
 
 领券场景展示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/zdNsv_a3QCywch6aRLT9cg/zh-cn_image_0000002829708205.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=5038FACF0722EE8C270795EBB8FF3DECD6E059330730B0566937BBF3D77567AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Q0UrMODBTYGCpUq10nPCKA/zh-cn_image_0000002834386311.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E08A07F32584FCFC831493A1A8E6E81786926B6575CEEE8DF2F96CAF5F5F3F02)
 
 ## 接入流程
 
@@ -27,7 +27,7 @@
 
 关于领券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/wX7ZrxbOSpuqEMypnnP1Yg/zh-cn_image_0000002829748147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C11980D137D9E7DCAC328C26A709A44E41E9E3181FE92777336B57033ECCD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Twm_SNAVSJ6fbTBcJiAfVQ/zh-cn_image_0000002805986622.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=555F009D052612437A8032654A62B73669405E4BEDA382CDAB65518CE2645EB6)
 
 1. 用户进入商户服务。
 

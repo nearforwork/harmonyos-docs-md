@@ -383,7 +383,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/as11bDNvQzSAKh0vaNmoBQ/zh-cn_image_0000002801309416.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C2573A12F5DAB231B735E3FF08717041903BA7163BE6FCC8859D7705842E46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/jSf88oX3R6KDdSXb6usr6w/zh-cn_image_0000002834467435.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B920A061A2608696E315F9DAA5CAF930EC28187DB78F83993DBF6B1E873AB0)
 
 ### 示例2（设置默认后缀图标）
 
@@ -434,7 +434,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uLsA-HyqSSycco72x9MteA/zh-cn_image_0000002801149472.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FFCE8A9D586F7FEE6365D95B3E27A47365AEFB137A0CA5CB2417AF0D2BD228)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HMaGj165Qfuky96Zz-cR9A/zh-cn_image_0000002806147680.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8B58A6202E75F99913C82833BE62DC35176997AF94A83007FD1E00481BA2A1)
 
 ### 示例3（不显示后缀图标）
 
@@ -484,7 +484,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ARFs4qC2R_iLoXTdTrmXuA/zh-cn_image_0000002829709325.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E734C32301F37113ED15DC774026D7A10FEA5862A399B992DE62D7742B0B5740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wpfXsG12SpiCEwp7Mp07qg/zh-cn_image_0000002834387437.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42D0104E24C49270F1CD7F6A0138F971473708BA43630234F8ADF873F160609)
 
 ### 示例4（激活态操作块）
 
@@ -544,7 +544,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/29f0n-zLQhSN5v7f88k67g/zh-cn_image_0000002829749271.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DDCD4C2BC3E22507B80110ADD5AEA3E25722AA328EA018D499494BD6B772D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KG3Z_L4SQ6O-YvyDcQLK9w/zh-cn_image_0000002805987748.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=79903F87EB8F039C1DA45649BE67672D04A690B4783998FAAC2024B8070F82EC)
 
 ### 示例5（设置symbol类型图标）
 
@@ -601,7 +601,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VKEjUHEsSoK5oe1deT6Q-A/zh-cn_image_0000002801309418.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=660D517252080D5188F7718DD1FE7C0FD9288E1A7A4D78B4EA917E018902EA76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/DmDV7LUrRzeM5pvWLJLYMQ/zh-cn_image_0000002834467437.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97C62CC8655F7FBDB0FDE8BBE10AC1C1FE8B8B52969EFF2643D29D524B4F3D2)
 
 ### 示例6（设置镜像效果）
 
@@ -655,7 +655,7 @@ struct ChipPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CHcq0M5KSyyHJG4Sjd7MTw/zh-cn_image_0000002801149474.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=41751A4547B21548D3F90F6A338C6A63F8D7D7157841CA9281F123F290104198)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/dfkU-RXuRf6Ugibdj7EY7g/zh-cn_image_0000002806147682.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F21B9B8E101FDB5B3056D69BC25079DBCAC183EF6995542E09C21139BCB5D25)
 
 ### 示例7（Image类型无障碍朗读）
 
@@ -749,7 +749,7 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/oPLs9l-yRqCk63E2sDzk7w/zh-cn_image_0000002829709327.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=527A6F09C8BD7766BD0A791439B3E53492063DAEF27EB521AD002A96535E9F23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/S-AJZBI8QoOPg9iuss44OA/zh-cn_image_0000002834387439.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=310A52F520D13E2F6D14CA27A30ECA5A52A4C88EBB55BCC75687A322DB130423)
 
 ### 示例8（symbol类型无障碍朗读）
 
@@ -881,7 +881,7 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/pQeWmBobRy-Nu98STxXmrw/zh-cn_image_0000002829749273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=22C87F9D5D609C46AB00A891860C6DD554393EB4A11CBCF2D6CB798AD81300EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C8WAbt_9SW2qIj4sTYToQw/zh-cn_image_0000002805987750.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=61902223B22D798F543CAC5FDDC78BD95910BB56776E8E82ED3B42A995C881BF)
 
 ### 示例9（Chip组件无障碍朗读）
 
@@ -985,7 +985,7 @@ struct ChipAccessibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/SSA-TALOSdK1c3dNjpi5NQ/zh-cn_image_0000002801309420.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=69609D3535AC297EBF015E23E1578CA78D6C79711A703B9EF08676BF9196FC61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Aax3-YTfRjSOelDqo3jERA/zh-cn_image_0000002834467439.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA328B57DD4FD1FE0AB891BA1A80B0FA811E0ACE5A3B408D086DEC7BC09C06E1)
 
 ### 示例10（设置系统材质样式）
 
@@ -1056,5 +1056,5 @@ struct ChipMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NMzr7Ce_SBaWTuRLnDjQxQ/zh-cn_image_0000002801149476.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F346F308C9882F81437CD94D25D9E3149A69100E7E4FF2B157DA8DDEDB5C75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bYXu-ctMSKK9oiJ1L-2ifQ/zh-cn_image_0000002806147684.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=994A88D6CAF9539F5223D879E6B1B5A3487783BB1378C922A0A60BAD24528922)
 

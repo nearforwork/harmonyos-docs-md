@@ -617,7 +617,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1m4Zec4rQSyHRUnrrL5Fag/zh-cn_image_0000002801149190.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B2CE11A9D06BA9017C36A6F32A08D9900CB0699E61A575794D68FF0CE5597D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ptMq6BtdQS6L5o2rXcLMmQ/zh-cn_image_0000002806147400.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=17DC70B93C35790F9AFD449346ED07117D1B5E121B4D6D277E9C30E7D93BD942)
 
 ### 示例2（设置文本阴影）
 
@@ -673,7 +673,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/_-Cjvmf9RJK_BsUyaXNdlw/zh-cn_image_0000002829709045.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00C8A29D02767749DB09244EB7E5F44DFE5A827EC16A57CE803084FF6E78AF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Jx6cyvlCRtalDhMfiNpIHg/zh-cn_image_0000002834387157.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC46BC5E88BBB83BE2286541A5990DDEDCE70AA3818027E0C863B936AECC7EA)
 
 ### 示例3（设置背景样式）
 
@@ -699,7 +699,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T8izU_BWTV6QgJXns306kg/zh-cn_image_0000002829748991.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4ED8DD2826694E0229764A9F176EA9C2F8431FC658F18280B29893E87B5EAEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/l2sC-PYITqGTQgY-wC6ptA/zh-cn_image_0000002805987468.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B18B4D9E84B59193E880CE48ABBCF0C173F2E9D4BF2AADD5E44AFA8963DC30)
 
 ### 示例4（设置文本基线偏移量）
 
@@ -738,7 +738,7 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/AC2t_iA5STSmMARuaK44LQ/zh-cn_image_0000002801309136.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3EA4630B0893B9284DC7C83942B32A6FD5731844D5FC916C4A2E1F43D5F7723)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/AJyBE4l8Qlmm3OEruzrABg/zh-cn_image_0000002834467157.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D839F26F86FC2C95FEA30B39AE59A2A0499EB333446981BFD7FEA8D0947F610)
 
 ### 示例5（设置文本可变字体的属性）
 
@@ -773,5 +773,5 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/qW8XsD2xQhin82WgiqcENw/zh-cn_image_0000002829748915.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA47C8A836243E31BFBB454B4939C12FF19FC88767A76375A529481DA753B8CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/E665Qz-pQYiGzfMJ8I2aKA/zh-cn_image_0000002805987392.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A76ADD027AE13D8E6A2BCC980092AC9BE0C3575E88453CF5781B4B185870072)
 

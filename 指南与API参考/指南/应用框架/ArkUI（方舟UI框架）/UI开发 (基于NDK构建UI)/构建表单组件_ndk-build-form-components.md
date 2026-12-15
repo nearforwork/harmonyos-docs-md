@@ -4,7 +4,7 @@ ArkUI NDK提供了多种表单组件，包括[按钮（Button）](https://develo
 
 表单组件的相关接口定义在[native_node.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h)中。
 
-本文提供表单组件NDK开发指导，查询之前需要先接入ArkTS页面，具体请参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-access-the-arkts-page)。
+本文提供表单组件NDK开发指导，开发之前需要先接入ArkTS页面，具体请参考[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-access-the-arkts-page)。
 
 ## Button按钮组件
 
@@ -92,10 +92,7 @@ Slider组件用于创建滑动条，用户可以通过拖动滑块来选择数�
 
 ### 设置Slider样式
 
-Slider支持两种样式，通过[ARKUI_SliderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-slider-h#arkui_sliderstyle)枚举定义：
-
-* ARKUI_SLIDER_STYLE_OUT_SET：滑块在滑动条外（默认值）。
-* ARKUI_SLIDER_STYLE_IN_SET：滑块在滑动条内。
+Slider支持多种样式，通过[ArkUI_SliderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-slider-h#arkui_sliderstyle)枚举定义。
 
 如下示例代码创建了ARKUI_SLIDER_STYLE_IN_SET样式的Slider组件并设置了滑块和滑轨颜色。
 

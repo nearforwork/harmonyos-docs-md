@@ -20,8 +20,8 @@
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------|:--------------|
-|[module_install.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-c-module_install)|声明按需分发能力提供的API。|
-|[module_install_v2.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/appgallery-c-module_install_v2)|声明按需分发能力提供的API。|
+|[module_install.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-c-module-install)|声明按需分发能力提供的API。|
+|[module_install_v2.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/appgallery-c-module-install-v2)|声明按需分发能力提供的API。|
 
 ### 类型定义
 

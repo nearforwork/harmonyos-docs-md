@@ -15,7 +15,7 @@
 
 用户浏览视频列表时自动播放视频，在用户滑动视频列表时自动切换至首个完全可见的视频播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/iSJD2hkeSkKFA61si0_cTQ/zh-cn_image_0000002801307732.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB13B0838F652D284D27D651C6F0BBB683F53FC38DC9840AC98DC63BE2EF53D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ZC94IYnpQMi-6IWYtOYWew/zh-cn_image_0000002834465743.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C74799FC683E62BF8B3FEF0FC828587E8B34AA6D5F4175CD2CDAD506801637)
 
 ### 实现原理
 
@@ -23,7 +23,7 @@
 
 逻辑如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/1SxZGmIxRU-ydLFLisy6Kw/zh-cn_image_0000002801147788.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7066EBC8AC27C0CBCC01876D8F054DE4D32D8B53BAD8B20D5388BD6A75D403E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xmk1bBRlSkOPpZAtFPUahQ/zh-cn_image_0000002806145992.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7DF6E2A772B450FEC7C0F7B2E2649CAAD84C21462BB18203B10E8A5B12F5654)
 
 ### 开发步骤
 
@@ -234,7 +234,7 @@
 
 视频播放无缝转场是影音娱乐类应用中的典型场景之一，如视频列表中自动播放的热门视频，点击当前播放视频跳转至视频详情页后继续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/6TGTIhELTfaEsOjkOW8D_Q/zh-cn_image_0000002829707645.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BF777F74DCFD066169E05D2BC1A0B1578257821A6EC38D4AB36A044BDE1841F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/t5_CSlAPT6yoEIEJOaxRoQ/zh-cn_image_0000002834385753.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=C78A0B39D00CB632381CCC75863ED782C314A956B3AE77AEC9339F00EE2B6511)
 
 ### 实现原理
 
@@ -246,7 +246,7 @@
 
 逻辑如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pHbjmIWbRJ6-_rx5CtTzdA/zh-cn_image_0000002829747585.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7A6114E92AC9C9D821720EF80A6CF29C4DE0C9484F944833BA0A788495AE1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fMJzfZv8STu0vqHGLVZR5Q/zh-cn_image_0000002805986064.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFFBF44C3F0BB1943B406DF53ED2F74D58BCC18F5517069EEA8F5A9202FBD160)
 
 ### 开发步骤
 

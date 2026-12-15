@@ -99,7 +99,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WtLIshe-QMC-IIrXgBNaQw/zh-cn_image_0000002801146432.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D87191549326D25B1A5BD15257107E7417598512EFACFDEC772864CB232A36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oubhzoonRvGRU0wLF2QkEQ/zh-cn_image_0000002834464397.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F10E14FF13A82F05CF8268894CAE54B72B126FBB9014685F3803AD6C6BAFAE)
 
 ### 本地修改@Param变量
 
@@ -179,5 +179,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/I97WmqxaQX22nM-KlVTQJQ/zh-cn_image_0000002829706287.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE52A567387CE2CBB9897AAD0CCBDFA043CC57E1955A7CDF536E6AF35CDF8714)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_RVJVqXpRommLkty3AuiEA/zh-cn_image_0000002806144646.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=437940476F45822380E8F6FE82C0D14F990F70F2B9BE10E88F4F8A296D20B806)
 

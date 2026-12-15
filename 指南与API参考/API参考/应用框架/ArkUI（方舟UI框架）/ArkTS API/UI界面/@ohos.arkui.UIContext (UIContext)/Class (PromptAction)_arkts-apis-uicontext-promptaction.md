@@ -370,11 +370,11 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wieX9XovRhGcZlzH0NmT5w/zh-cn_image_0000002801148722.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA5D875D9D018BF673A8731F9164E6988EA019F0E7CA9B23B99762B433E71457)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nIaVimS6QVKHXqsvBSPbjA/zh-cn_image_0000002806146924.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=D971B51F97BB6B2BBBDB6391C914B8D10E6A3A7D5D9380041F4A688AC8ED8203)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/w83OoskGQYC_6WMueVi3Gg/zh-cn_image_0000002829708577.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=20B146F7BA0D436837380E72652E416F4F24C8989803D743ABA83E9216D1DD22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/xHDeC-KQS4aXKGrqkZpxgw/zh-cn_image_0000002834386689.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD39FC12C71555F7A716A921D56946A23D58B21CB6AA4FD60A76C245FE8EC2E8)
 
 ## showDialog
 

@@ -8,7 +8,7 @@
 
 |华为分享打开场景|其他社交APP打开场景|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/i-Cc84tYTsqsMW6slvYjdg/zh-cn_image_0000002829747831.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=513474A72A3B9B7A52BE430C3426B62101E39D03DFDF4300318D3BA2C76B7ADB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/-28K6UTPSzy1vWfheuqf_A/zh-cn_image_0000002801307978.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1701B2F7BA56F550C92B78603AD18D37CF25EFB2293A7C303D521589E81A7B83)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/l1Y94rJcSq2HPtLZuYxm_A/zh-cn_image_0000002805986308.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B62070FCE1E618D2CC58F11BB41151A5234E4A19E860F3752FC5B8E3D39E8C8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/F10jfJLcTsq3VHZ45XUsuQ/zh-cn_image_0000002834465989.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C77C0EB63DFF21DBA2223AC81E4434226011C801E3A5E6D2A8D344BB263CE11)|
 
 ## 原理机制
 
@@ -42,10 +42,10 @@
       >
       > 只有[在HarmonyOS 开发者中心创建关联的网址域名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-linking-startupapp#在harmonyos-开发者中心为应用创建关联的网址域名)状态为"成功"时，才支持配置直达应用市场链接。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/m2H929sbRU64llUwXNeZ5w/zh-cn_image_0000002801148036.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=871DE13F21D52E31D1BEBB4D768D49C05B6F314599818BF88FF894CA81FF74E2)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/emQm6SRDQY6Q_Dzr3TXLEw/zh-cn_image_0000002806146238.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE9CB792FE055E0EC2F7CE84B0EB5A56F20D0F9E5ABF2E5537B4D51AF836BC3)
    3. 在配置页面，下拉选择与该域名关联的在架应用，为应用配置直达应用市场链接。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/khV5EWi_Q5WhW9MNHC9wWg/zh-cn_image_0000002829707891.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EEBA8D95C0589C986356D6EB586FA106F8AADC27B74AB66949746EC1A9D840)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/o7s5gN0_SRqjAudhHSMZ5Q/zh-cn_image_0000002834385997.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C8809FC6CBEBE96D13367E0AB395070106EB8FBDC3B63448E13937FA54724B6)
       * 可以点击"添加应用"为多个应用配置直达链接，当该域名下关联的在架应用全部配置后，无法再添加应用。
 
       * 可以根据以下规则配置直达链接。
@@ -77,7 +77,7 @@
       >
       > 链接配置成功后，一般需要24~48小时才能生效，请耐心等待。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eP8hQ7yBT5qgHl-sj0y_Kg/zh-cn_image_0000002829747833.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E964A32F38D99FA71E62305A7201E81729461DC11F4C2FD5BBF15E40062B4C1F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-Cyu51uMQOiR5J0zWoHtjg/zh-cn_image_0000002805986310.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B9C6C319FAD57D633DE34E7944D7390F5224380C1331ED2E7202C14E70AD1F)
 2. 验证应用被拉起效果。
 
    * 方式一：将直达应用市场链接地址存入备忘录中，并点击验证该链接是否可以拉起应用。
