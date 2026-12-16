@@ -28,11 +28,11 @@ Button() {
 
 在查看PCM文件时，发现客户端下发的两段音频数据存在重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CbBf1KEtTpegftXQJLy2-g/zh-cn_image_0000002628552674.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A5AFF603B6CDC9C9902E42DEA80C4A1158074A5B30372A6C1F668AD8ED42FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CbBf1KEtTpegftXQJLy2-g/zh-cn_image_0000002628552674.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F85BEE2E453BC126E041F09EE5380B3C7E16493E69BC88032F10228E123405F "点击放大")
 
 具体表现为：Demo中音频源的正常播放时间为45毫秒，但在播放到第20毫秒时，接收到新的音频片段播放请求，导致当前音频未播放完即被中断，新音频随即开始播放，从而产生破音现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HWzMxe04SnSED7KhIrbgUQ/zh-cn_image_0000002658911993.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3D4EF7ED7D3BCF8AB3F85A9D07B9C3A3B0BCE36EADE715F73C0DC8DD9692C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HWzMxe04SnSED7KhIrbgUQ/zh-cn_image_0000002658911993.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=2913E83F1A6B1802CCABF3A71382C4FE57463D85133C84052D7ACE0102AE1156 "点击放大")
 
 ## 分析结论
 

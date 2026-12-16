@@ -62,7 +62,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/GWEO74TVTaqcUdAjby1ANg/zh-cn_image_0000002658913887.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=92377DD99B8B9CD9CF8E06907A32CE002DBD99FEDFC1EA7EE2FFAD8D75F0DA83 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/GWEO74TVTaqcUdAjby1ANg/zh-cn_image_0000002658913887.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B02C49C17D488DAA317D95C31068273F43582B2CEB3137F4DE734A0D887B25 "点击放大")
 
 * 针对场景二：可使用closeSelectionMenu实现点击菜单选项时菜单、手柄消失效果，可使用setSelection实现关闭文本选中效果。示例代码如下：
 
@@ -129,5 +129,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/oqQRW7IAQuG78XMX5MQzpw/zh-cn_image_0000002658793943.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D88F624BB761ED44A8AAE1FC32F152064F4AC9B40FE19CC9D674378D28EA1BF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/oqQRW7IAQuG78XMX5MQzpw/zh-cn_image_0000002658793943.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D057640BD67583E33A814829F44C2493DE96BCB2E5AA48E77E83EC98457BD7B1 "点击放大")
 

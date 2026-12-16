@@ -49,7 +49,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/4SsTqRvKRDS5ueQx26pkZw/zh-cn_image_0000002628394514.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2097DE9BD9EDD0CC6F6246C47D05125CF183971E32E4925BAB18AD75041834B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/4SsTqRvKRDS5ueQx26pkZw/zh-cn_image_0000002628394514.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7B0498C772827825B3F4EA114B6D8297F9A2DC08A604ED4F88E838216226E9 "点击放大")
   * 针对效果二：先获取当前屏幕宽度，再计算指定文本的宽度，将两者对比判断是否需要换行，如果需要换行，则插入一个换行符来实现。
 
     ```ts
@@ -118,13 +118,13 @@
 
     换行效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/XMtAEP5fSm2IiPGcoAeeDw/zh-cn_image_0000002658793781.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=837793550A241F75F1114C5F69D4F3A247701F020A6C3546E5BE766FA919BAE3 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/XMtAEP5fSm2IiPGcoAeeDw/zh-cn_image_0000002658793781.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=04FEBE63E3BBD9A638C6E9730010454E46DFDC224F89CDB64A3F0924BE9E50CB "点击放大")
 
     当changeLine方法传入的文本（message）和msg加起来不超过一行时，不会进行换行。
 
     不换行效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/_maUl6hwSAioyH1EhrUNAw/zh-cn_image_0000002628554404.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5C323322AFCEF84B7BF9D5EA351870B1608E51D614D0A38D978B0DCADA1E70 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/_maUl6hwSAioyH1EhrUNAw/zh-cn_image_0000002628554404.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A8D8E5F38026C140DB14DDBDCDF33128929C3CFC8752CA0E3CA50EFCBDDB58 "点击放大")
 * **场景二** ：将以上两个效果结合在一起实现。使用substring()方法截取指定长度字符，通过三元运算符来动态截断文本换行并添加省略号实现以上两个效果。
 
   ```ts
@@ -167,7 +167,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/7zdXS8GiSU-rUAJ_Ym2PnQ/zh-cn_image_0000002658913729.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7FC26D2AC9A68E5BF52B09D5FC68913143BDF3E6E9DB97AF59BE196B37CD02 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/7zdXS8GiSU-rUAJ_Ym2PnQ/zh-cn_image_0000002658913729.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=017EC0452B77DFA6B956859C7477589C7AB30A42908C5C8B6D5B2C1BFA87EB75 "点击放大")
 
 ## 常见FAQ
 

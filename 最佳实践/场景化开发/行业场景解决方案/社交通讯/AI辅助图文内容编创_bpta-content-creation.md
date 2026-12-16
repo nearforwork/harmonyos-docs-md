@@ -12,7 +12,7 @@
 
 图文编创操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/eXEpkL0OSRK1f2yoRvI1WA/zh-cn_image_0000002829205545.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=01DC1BD21DEFA9C89EA2387E07FB789130BA89251AFBC2CC65A6DC78A2FAC14B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/XyA48f2-RESKGvs1eROJxg/zh-cn_image_0000002807107758.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4F0876508A26DF490DEFEB285F49FEBC85BFF3B31A5C75205EDC19B9006CE7)
 
 ## 场景适用说明
 
@@ -34,11 +34,11 @@
 
 ### 典型场景分析
 
-|------------------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+|------------------------|------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 |子场景名称|描述|实现方案|
 |图片视图选择|发布首页资源文件类型选择|使用Photo Picker能力实现图片选择|
 |相机拍摄|自定义相机页面，可拍摄和预览Moving Photo图片|使用Camera相机组件能力自定义相机|
-|图片文字识别、抠取与HDR Vivid图片的展示|图片浏览页支持选定图片的目标抠取、复制图上文字信息获取，参与创作编辑，自动识别HDR模式并展示高亮|使用Image组件的智能识别能力，实现OCR文字识别与抠图|
+|图片文字识别、抠取与HDR Vivid图片的展示|图片浏览页支持对选定图片进行主体抠取、文字提取与复制、创作编辑，以及自动识别HDR模式并展示高亮|使用Image组件的智能识别能力，实现OCR文字识别与抠图|
 |跨端相册选取|从其他设备的相册中选取图片，回传到本端设备|基于[CollaborationService (跨设备互通组件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice)|
 |编辑页流转接续|编创内容支持在多设备之间接续编辑。开发者可以在不同设备上继续编辑内容|基于Ability的自由流转能力，使用ArkData数据管理和分布式文件管理实现本地创作内容的多设备之间接续编辑|
 
@@ -52,11 +52,11 @@
 
 ### 关键点说明
 
-使用系统Picker能力，可以免申请权限读写权限'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'，给开发者提供了极大的便利。
+使用系统Picker能力，开发者无需申请'READ_IMAGEVIDEO'和'WRITE_IMAGEVIDEO'权限，给开发者提供了极大的便利。
 
 ### 关键代码
 
-首先在使用前，需要先创建PhotoViewPicker实例。
+在使用前，需要先创建PhotoViewPicker实例。
 
 ```screen
 const photoViewPicker = new photoAccessHelper.PhotoViewPicker();
@@ -93,7 +93,7 @@ photoViewPicker.select(photoSelectOptions).then((photoSelectResult: photoAccessH
 
 长按图片可识别文字并实现物体抠图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/75Dh7uyrRhqxmgHygnd4Dw/zh-cn_image_0000002829205547.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A25ECE3649CBABDAEBD11448AABBC0661AC5D1C7F326D5E0FCDCD4B90364A2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/VMZbCETZSluQcrWq5aJtpA/zh-cn_image_0000002806947846.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=171DEF708CFEB8AD70B3D20E28644CB0A3622FC88E0816B53D35273397FC711A)
 
 ### 关键点说明
 
@@ -172,7 +172,7 @@ static createPixelMap(uri: string): ImageInfo | undefined {
 
 （1）相机初始化后，可设置Moving Photo属性，默认关闭。当前场景中，若设置为开启，可点击Moving Photo按钮切换状态。
 
-（2）获取拍摄的最新图片，需要在拍摄完成后等待30秒，然后才能获取到最新图片。
+（2）需要在拍摄完成后等待30秒，才能获取到最新图片。
 
 （3）使用MovingPhotoView视图预览Moving Photo图片，长按可播放。
 
@@ -339,7 +339,7 @@ build() {
 
 > 说明
 >
-> 本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关Api使用：[@ohos.multimedia.movingphotoview (动态照片)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-movingphotoview)。
+> 本章节只介绍主干流程的关键代码，要实现自定义相机还需要其他配置，可详细关注封装模块CameraService文件，Moving Photo的使用可查看相关API使用：[@ohos.multimedia.movingphotoview (动态照片)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-movingphotoview)。
 
 ## 跨设备互通组件的使用
 
@@ -347,11 +347,11 @@ build() {
 
 跨端相册获取新的图片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pafq79G1RniPWH7VeEVI7w/zh-cn_image_0000002800525738.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC38474061A6BDABDBD35C2A876B93302DBC0DAEB608AAFB85C547D7755CC541 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FzpKPnG0QmK28TtzTCk4EQ/zh-cn_image_0000002835387509.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=19CBC70C181ECCF3FD66A9487AE1E5DE5D0C2EE0CC5C35DA3D13D56E19C9763E "单击放大")
 
 ### 子场景描述
 
-通过跨设备互通组件，实现跨端相册访问和跨端相机拍照，从其他设备获取新的图像内容，提高设备间图像传输的快捷性和便利性。
+通过跨设备互通组件，实现跨端相册访问和跨端相机拍照，从其他设备获取新的图像内容，提升设备间图像传输的快捷性和便利性。
 
 ### 关键点说明
 
@@ -440,7 +440,7 @@ private doInsertPicture(stateCode: number, bufferType: string, buffer: ArrayBuff
 
 自由流转，接续编辑图文内容的功能已启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2E6s50FWSMG1EVg_CPvNeQ/zh-cn_image_0000002800685684.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6501AE7CD40BD829BE459A33EFDD06311D5DB46F92A7CE83F23BD36303D04A1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/76JIJFsyQhWKGELHiYqSBA/zh-cn_image_0000002835547479.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD964404A6443FF93169A959928C05CF8193EDB5E4AFF5AC41FA811B34A6874 "单击放大")
 
 ### 关键点说明
 
@@ -646,7 +646,7 @@ private restoreDistributedObject(want: Want, launchParam: AbilityConstant.Launch
 }
 ```
 
-图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接受侧再从分布式目录拷贝到本地沙箱使用。
+图片的流转需要借助分布式文件系统，发送侧需将文件拷贝到分布式目录下，接收侧再从分布式目录拷贝到本地沙箱使用。
 
 ```screen
 static copyFileToDestination(sourceUri: string, destination: string): void {

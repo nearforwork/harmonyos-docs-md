@@ -63,9 +63,9 @@ export class ImageModifier implements AttributeModifier<ImageAttribute> {
 
 系统API版本小于API 14：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JngGvczMTRGcRUo3yhs45w/zh-cn_image_0000002628569782.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0DEC2DBB1204C4B63A2AC509B0DC05D22180EC9C121D8C35D162D41095693A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JngGvczMTRGcRUo3yhs45w/zh-cn_image_0000002628569782.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA3A6C961A0B2C069E244176C3FDC519C2B2D618D9C3A73741B8EB994885903 "点击放大")
 
 系统API版本大于API 14：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tqpAfEE3S2OJk2yiHUOMKA/zh-cn_image_0000002628409878.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F30AD0DDBD0E050AB08B01E3B0109EFE5CEB27138B9AA6427C8422D75C2C90D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tqpAfEE3S2OJk2yiHUOMKA/zh-cn_image_0000002628409878.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=273750B7FD0ABD74578298058BDA40A4A9CE86DAADEA6C16D9E8E4D705B86602 "点击放大")
 

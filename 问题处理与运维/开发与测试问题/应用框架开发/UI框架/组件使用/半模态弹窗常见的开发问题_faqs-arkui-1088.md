@@ -78,7 +78,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/QeXxdvFZQOuFT87DyxZ-sA/zh-cn_image_0000002719023773.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63C2757D77D81D77B79A137CEB2172151FF4621607B724B790C0112D62DDFFA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/QeXxdvFZQOuFT87DyxZ-sA/zh-cn_image_0000002719023773.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC700F877AA03D170AF22377412F4968F9277F6E53459C98C871674060AE37F8 "点击放大")
 * **解决方案二：**
 
   在bindSheet的builder外层包裹Scroll容器，利用其手势拦截机制可有效屏蔽跟手滑动。但需特别注意的是，通过SheetOptions的title属性设置的标题区域与builder处于同级布局，该区域仍会独立消费手势事件，导致拖拽标题时触发跟手滑动。因此若要实现完全禁止跟手滑动的效果，应避免设置SheetOptions的title属性，具体代码如下：
@@ -129,7 +129,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/mneU72piRdKqys0SySoh8g/zh-cn_image_0000002689344852.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=762810F85B7A0B19044D9B95F518CDF1E411BDD418CF98C1E106FBC273807D43 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/mneU72piRdKqys0SySoh8g/zh-cn_image_0000002689344852.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4472D382E74714CA6CD9651141074B8E2624B52D13DF310ECC5E4A7019312D "点击放大")
 * **解决方案三：**
 
   通过bindSheet的SheetOptions提供的onWillDismiss方法，拦截bindSheet的关闭原因，从而可以控制bindSheet是否关闭，具体代码如下：
@@ -185,7 +185,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Ukns0uNVRpyL6D1ZDyMptw/zh-cn_image_0000002689345618.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00D1B7B94A9A2153F9E74787FE5D9AAF4FBCCCD3FFDAC568B520473DDDCA73D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Ukns0uNVRpyL6D1ZDyMptw/zh-cn_image_0000002689345618.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5467319BAAE9CD01803E71D07A9F61AE4512F71C23142DF1A3CBC1234F8A1F "点击放大")
 * **解决方案四：**
 
   列表滑动到顶后不能紧接着连续滑动关闭弹窗，是由于列表存在惯性滚动，当惯性滚动进行时，滑动手势无法交接给父组件bindSheet，因此无法连续滑动，必须等待惯性滚动消失后，bindSheet才能响应滑动。

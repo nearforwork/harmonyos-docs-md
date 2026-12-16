@@ -57,11 +57,11 @@ struct TabListDemo {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/C5zHaKjZRzqc0061qT-tZQ/zh-cn_image_0000002658962965.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB46D181D66B1EFFFF62C1666C236076E7F390CEA90985B323C22672269BFE3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/C5zHaKjZRzqc0061qT-tZQ/zh-cn_image_0000002658962965.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA569146089F832FD3EF21693301A5EB4A2EA98C5B679AB730BEA6FD0418008 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zb4I19QGQpuCFkpy9oadGQ/zh-cn_image_0000002628603752.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B582E9CFB74A4476E80A8651067A12CEBE5AC7235C1405256F3CB8E93E21BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zb4I19QGQpuCFkpy9oadGQ/zh-cn_image_0000002628603752.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B773CC86F511146D30D32616E286ACC7BB4B91C8F3393C03C355CE580D0C458C "点击放大")
 
 ## 背景知识
 

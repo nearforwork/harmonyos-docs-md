@@ -36,7 +36,7 @@ struct ColumnLayout {
 
 在IDE中查看ArkUI Inspector预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/0kD2Mpk5RdqZrBMO4EqYKA/zh-cn_image_0000002658835381.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F6B598775FD3294061DA72E30E5C8EA929D981D321791D6106B65064D39B28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/0kD2Mpk5RdqZrBMO4EqYKA/zh-cn_image_0000002658835381.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B1C3481267A6565C65246120D7D6EF85331FDC1DBC6E716860F683298BD267 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3Y_cbYR0S0KcERprQr1wlQ/zh-cn_image_0000002628756018.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5282F43970BE59BCF683A24C84C462D2913A65F32FA78EF6058B69C205F5718 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/3Y_cbYR0S0KcERprQr1wlQ/zh-cn_image_0000002628756018.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C30E024E49FFB907B5D48CBADCEF7C5CF42D2C368AD78AA9295FE775ABD959 "点击放大")
 

@@ -4,7 +4,7 @@
 
 点击图片，图片放大跳动并显示弹窗，关闭弹窗时图片缩小跳动，放大缩小时无动画，显示异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XSyaurEpRhyYaOALPYYjGA/zh-cn_image_0000002628558358.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B91FAAAF1C3C69D86F4AC0BEC915B6398FC43EADFCE0638AEB57315ADE346D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XSyaurEpRhyYaOALPYYjGA/zh-cn_image_0000002628558358.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D698094991E4B1C801071C320AB50BC12301F440BD7F0206C683D9BDE6744E33 "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/mNvTz7F4TbinszlrZvKc5A/zh-cn_image_0000002658917669.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77E1F04552757848EADC265AEEFDBD7AF3C1426D8ECC6216A94A5A6618846F4 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/mNvTz7F4TbinszlrZvKc5A/zh-cn_image_0000002658917669.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F135B882CFCEE2D5958CFD71474BA9542356BDC45989585825A27C26A50F8C3 "点击放大")
 
 2. 查看该Image组件的设置，该组件设置点击显示弹窗和关闭弹窗时改变图片组件的尺寸，且未对尺寸变化通过animateTo设置动画，而是直接改变尺寸。
 

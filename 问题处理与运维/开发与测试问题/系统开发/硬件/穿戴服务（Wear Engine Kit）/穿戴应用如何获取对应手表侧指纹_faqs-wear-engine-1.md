@@ -8,7 +8,7 @@
 
 * 正式发布指纹可在[证书、APP ID和Profile](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)查看，其中APP ID为穿戴应用指纹信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/fDWWfHRJT0aGjRYGk_KvBQ/zh-cn_image_0000002658854363.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3504CA00149C55BCF3728D00536874C7E75A646E258E63D1A8797ABA845A9A8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/fDWWfHRJT0aGjRYGk_KvBQ/zh-cn_image_0000002658854363.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEBEE4F2E61B12C06FFD532F60E0BDFCC1E2D2B3C77AC9F70EA636D2CC931A6F "点击放大")
 * 参考[使用AppInfo模块时，如何获取应用身份标识](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-9)。
 * 本地调试所用指纹可使用以下命令获取：hdc shell bm dump -n应用bundleName | grep appIdentifier。
 

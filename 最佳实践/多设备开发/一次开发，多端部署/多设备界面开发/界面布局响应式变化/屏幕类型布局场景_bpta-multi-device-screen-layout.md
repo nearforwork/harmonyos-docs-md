@@ -26,7 +26,7 @@
 * [小方形屏](#section1395830175918)
 * [圆形屏](#section1298815351411)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/9I6udsjuRw-43rrwGWS6Dw/zh-cn_image_0000002800686568.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=677FC1B87C60B93B9384C368028EB92AB2009A4DA97ED90D860A251398FB2191 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/elFtsyFvRpmQgufButUshw/zh-cn_image_0000002807108518.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=70FD99E3798043B4F7AC628E086D2F600B240C62ED9AEEB0EDC6853BC119C3FA "单击放大")
 
 上图清晰地展示了各个设备在不同屏幕形态下的断点，这为本文后续的深入探讨提供了坚实的基础。
 > 说明
@@ -38,7 +38,7 @@
 
 超大屏横屏设备横向分辨率通常超过1440vp，具备更强的多任务处理能力，可同时展示多个应用或复杂布局，提升工作效率。典型设备应用开发参考[电脑应用开发](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-pc-guide)等。适用于文档处理、数据分析、编程开发、内容创作等生产力场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ucpWf4-JR9OMdRam2Zj8hw/zh-cn_image_0000002800526636.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEB17AE1BC0F31177A396C82D037288D0AD2923C3C3874A1DA6DBC93CC70773 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/VVerbXd_QFKUcheAmgAyig/zh-cn_image_0000002807108494.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDBB80F86D4CDDA505844120CA9CF51A31ACB803DFFB1F3FF2F0877E8233FA3 "单击放大")
 
 ### 断点判断
 
@@ -58,28 +58,28 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/TngunTdUSVq8mxpE0CKreA/zh-cn_image_0000002800686562.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6844F11FE5F20CF8F85C512A7F4CE6AC3308CF53B6F7AEF3EFE3387402F31D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/rMcOd-rcSge3C2maurCenw/zh-cn_image_0000002807108536.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9170B3AFDD87A30CBD1D771929ACC456F2645B3BE53E403DE6C0CC7FE3ACB2F6 "单击放大")
 * 网格 布局建议：当页面中需要展示较多元素内容时，建议采用重复布局，结合网格实现结构化与多样化的排布方式。
 
   实现原理：网格布局通过[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现。在不同断点下，设置不同的列数（[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)）和行数（[rowsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#rowstemplate)），即可呈现网格的多端效果。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Gdv9Xi6GR1yMU2fKf1O8mw/zh-cn_image_0000002829206417.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCF0617DEEC5C8504F0D8A7D086CFD5743F3B745920266E6A97F1F88684D850B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/WTaLdCnhTpeOMIuV-atPEA/zh-cn_image_0000002835548249.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=946B6F60A0536DF47C38A0912E8C0B3DFED221FF005E096604734FFE9D5A5595 "单击放大")
 * 列表 布局建议：为了提高屏幕利用率，在大屏上展示更多的内容信息，可以根据断点展示更多列数实现重复布局。
 
   实现原理：[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件提供[lanes](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#lanes9)属性，支持设置布局列数或行数。在xl断点下，需要通过该属性设置更多列数。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hgyThNThSHCiuygU0wAT5w/zh-cn_image_0000002829086497.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=274ACE80B94F5F1AFF3708A65D2949513C791D85F8520F9E889A7F110AA5ECEF "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/n977It-yQ_G3eNCvBhXNQA/zh-cn_image_0000002835548263.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB1E55989708FC1902B5E6800BED7F4718C6F13806DC6DDA95EF6529A52F320 "单击放大")
 * 三分栏 布局建议：在超大屏横屏设备上，面对具有多级属性的内容，建议采用分栏布局，以清晰展现层级结构，同时提升信息展示密度和用户操作效率。
 
   实现原理：组合使用[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)组件和[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)组件即可实现。在xl断点下，设置SideBarContainer组件的[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)为true，显示侧边栏；设置Navigation的mode为Auto。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/rT9ca_SlR2akQMfxQd0U-g/zh-cn_image_0000002829206447.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB744F2805A96B456FA9426EF89CA0FF6954D96DCD4FFEA3E4CC2E7094ECA5E "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/tpE6LpzYThuWC7l1KMipSQ/zh-cn_image_0000002807108532.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0B30CC3D180F28E0E5CF68106D5F4F23C4AAD602F243E092E01408E6E07790B "单击放大")
 
 ## 大屏横屏
 
@@ -87,7 +87,7 @@
 
 这类屏幕拥有高分辨率，还具备出色的显示细腻度和广阔的可视区域，适合展示更加丰富和多层次的内容。在学习、娱乐或办公等多种应用场景中，这些屏幕能为用户提供更清晰的文字、更完整的界面布局以及更流畅的视觉体验，从而有效提升信息获取效率和使用舒适度，增强工作与学习的专注力及完成效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/TfS41aBwSjiVzgopi4ogxQ/zh-cn_image_0000002800686582.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=79E997AE4C2CF6FF2D22CDA85039FC9F271056E5BE2CFBBAFE341F2AABDEAE03 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/LK0ldmRVSmea6qv-0RshaQ/zh-cn_image_0000002806948616.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=54696AC6B786118BA2709EFAB521A151761875D2A8919587377494C47961CC06 "单击放大")
 
 ### 断点判断
 
@@ -114,7 +114,7 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/gepjjIU-Tnmgm7T53X7uMg/zh-cn_image_0000002800686584.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F36B423821002A195C81D6770FA1AD884803EE9BE63D951CE39D0839858E7E4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/48RTrjmsRWCllWowEjWz4g/zh-cn_image_0000002806948632.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0B6AAEEF67F8D360E7D6BEE33A9DA9330C4851AB63D3A3E57A2F7FC4645B55 "单击放大")
 
 
 * 瀑布流 布局建议：在宽屏设备上，为提升信息展示效率，建议采用响应式布局策略。将小尺寸屏幕上的全屏内容，在宽屏设备上自动切换为瀑布流布局，通过重复布局，实现更多内容的可视化呈现，从而提升用户浏览效率与信息获取体验。
@@ -123,35 +123,35 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ZUheABeqRPGLoYBoQCSN9w/zh-cn_image_0000002800686566.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5726DF5B6DE14A7261E69E2504A58C483549BF772D3081CF8CACD3E2702ED90B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/3mZwZNYpQaSQslMlDLhKEg/zh-cn_image_0000002807108506.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AAFDD9822633C94FBD847ACCA7D7F3273AE5C0062EA3FAAA9EFBDCC7A1C23ED "单击放大")
 * 轮播图 布局建议：多张图片展示的场景下，建议使用轮播图展示图片，采用重复布局的方式，展示重复的元素。
 
   实现原理：[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件提供子组件滑动轮播显示的能力，可以用来实现轮播图片。通过Swiper组件的displayCount属性，可以设置视窗内图片显示的个数。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7oLbT3XZRtCXjIj_LHad3Q/zh-cn_image_0000002829086477.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D44D2C882776CAA882E1D25F9065915C27AE5C4D6113417C67C8893D46FFBB4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/USuwQR4aTPmrRw9-OBCj4g/zh-cn_image_0000002806948602.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAEE27A3A7CBEADA78D79E189CBE620233E6478899B52CF5ADBBCD6BA4E3BFB9 "单击放大")
 * 网格 布局建议：页面中重复内容（如卡片、商品项、文章列表等）的展示方式应根据可用空间进行动态调整。建议采用重复布局，根据不同设备的显示特性自动调整列数、间距与排列方向。
 
   实现原理：网格布局通过[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现。在不同断点下，设置不同的列数（columnsTemplate）和行数（rowsTemplate），即可呈现网格的多端效果。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/5xqgMxiGQ1aSkeqQtnDDqw/zh-cn_image_0000002829206419.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4333B5DEEB1D4A19857BC2BE9442235CDFDA8F455A5337CC8C7C5CB1361E5BA5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/toitZZ7iQCeBDZpf_i3tsw/zh-cn_image_0000002835388277.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3062A5046A546CE99DF36F53CC3E9D14C6027B0F8E5F75F2F946D7DB42CA1868 "单击放大")
 * 列表 布局建议：当面临大量重复内容（如商品列表、文章卡片、用户评论等）需要有序展示时，建议采用重复布局，通过统一的样式模板对内容进行结构化排列。
 
   实现原理：[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件提供lanes属性，支持设置布局列数或行数。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zwQMpj6fRwu_0jT8a3gw4A/zh-cn_image_0000002800526604.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0446812800495CBA781929C6D34B3B34845322FAEC5F12E2819279389ECA0239 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/-115JpueRmSGIRsvvXPA5A/zh-cn_image_0000002835388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A390428F721B3BFFFBC87BB1C31B8D236D4DB7BAB28FEB23268B5C82F71657C "单击放大")
 * 侧边栏 布局建议：为充分发挥大屏设备在空间展示上的优势，提升信息密度与用户操作效率，建议采用分栏布局，合理划分主内容区与侧边栏区域。
 
   实现原理：使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)组件展示侧边栏，在lg断点下设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)为true，显示侧边栏。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/Sd0zZ5hoTnqcYNHFm5KUZg/zh-cn_image_0000002800526622.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ECC232F15198092059E1B4831D11E2893F2CB0D8FBEBEC62D4F2D7ED7A91DE "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/gXLuocC_Sdq8xYkxA9m0Gw/zh-cn_image_0000002807108540.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8099D41338D845BE0610A2965659B3B29227A4A8173CDEF75B5B85F5B86BBD "单击放大")
 
 * 三分栏 布局建议：当应用页面包含层级关系，如一级目录、二级目录和内容区，为了利用大屏优势达到内容清晰直观展示的目的，建议使用分栏布局，实现三分栏的效果。
 
@@ -159,14 +159,14 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/s7lfeUnNS3OYu_gdQdGIEA/zh-cn_image_0000002829206435.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1029D81BA7C6A05182E3B804965ADE770CCCDDDFDDD4AA6541D695C2F2B5A7B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DkUDza2jRAi89ydPXYo-bA/zh-cn_image_0000002807108502.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3482EE7C75132E860F92F2AD1E56815ABB332D671FB922915989B5F52950C109 "单击放大")
 * 插图和文字组合布局 布局建议：在需要图文并茂展示的场景下，推荐采用挪移布局，将图片与文字设置为左右分布的形式，使信息传递更加高效直观。
 
   实现原理：借助栅格组件[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)和[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)，可以设置在不同断点下栅格子元素所占据的列数。当一行中的列数超过了该断点下栅格组件的总列数时，栅格子元素会自动换行，从而实现灵活的布局效果。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/M7NEwsI0QQeS_1w0toofIg/zh-cn_image_0000002829086487.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB37AE4DF899C4B501AA4C7867F7B84D675C27E18151EA0BD5B13F275ABB2C4B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/3o_HigmRSI6fPFfWZ690Sg/zh-cn_image_0000002807108508.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=65842537BD88FD6742CE59A5E23827B293A737B17C06A9CB645DFAEB84E6EC9C "单击放大")
 
 ## 大屏竖屏
 
@@ -174,7 +174,7 @@
 
 竖屏模式便于用户聚焦内容流并进行滚动、点击等基础操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Tfb-aexET_6qALa3CKPJtA/zh-cn_image_0000002800526634.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=445A6254E835BE687ED3FAF609531B8076C30B780E20F120F26F9071AF44A2D9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/jEsi1iFoTMGrc3tE2CnVWg/zh-cn_image_0000002835548261.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFED7D9542A7D70E31304AAB69B7498BED2847F6171D3AF09C7BBA1BCD55586B "单击放大")
 
 ### 断点判断
 
@@ -194,28 +194,28 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-oo6dZ70QKaGLDm4yFCZbw/zh-cn_image_0000002829086485.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35881956C2B3D2B5636D05172F154455720A475219EC2F06B1A0A5F01F75F10 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/xYldjCikQDeIyacm6ydjew/zh-cn_image_0000002807108516.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=83722F401AF533E3EE9A471967CE6BFEF3431C2CF4107FCA39EA6BCD87FCB56C "单击放大")
 * 轮播图 布局建议：在大屏竖屏场景下，由于屏幕宽度较大，推荐采用重复布局，多张图片轮播，提升内容密度与用户的浏览效率。
 
   实现原理：[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件支持图片的滑动轮播展示能力，可通过设置displayCount属性，实现多个轮播项的同时展示。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/EqCGjlDqQ9iqUOhZUyIcwQ/zh-cn_image_0000002800686592.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A1DDB15925A4672DBA85A1A3AF7632603680D6E16112029DAC83CCED3F1B3C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/S_iBIl9rStymsBKY29_q-Q/zh-cn_image_0000002835548257.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31C66F744ED58AB25A70EA6A73756019F9091CC1523824960F8A708E5B125F2 "单击放大")
 * 列表 布局建议：大屏竖屏相较于直板机竖屏具有更大的展示内容区，建议采用重复布局，设置为一行多列或一列多行展示。
 
   实现原理：[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件提供lanes属性，支持设置布局列数或行数。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hjt-2uppT3q7_Y2GL8vv7Q/zh-cn_image_0000002800686574.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF72E927E0BC888C2C7EBA291E4B1AB5C824A20513454DF5EEF2E46005D30E48 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/VADD5xW8TziR21qo3JxnFQ/zh-cn_image_0000002835388253.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C4916E15C35AF46E5BAE51D7835E789066F7B1F6A69525479BE1C29B586CCF "单击放大")
 * 网格 布局建议：大屏竖屏相较于直板机竖屏具有更大的展示内容区，支持设置布局为多行多列展示。
 
   实现原理：通过[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现。在不同断点下，设置不同的列数（columnsTemplate）和行数（rowsTemplate），即可呈现网格的多端效果。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/0wZ28sJtQ7mnJbLdIopYNQ/zh-cn_image_0000002829206437.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F17B7820973DD58C9C95E8393CBCD9BD75FC3B8C1F523925E2A1E4A32B00DDA0 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/JhdNdMNfTjyq84RZuOwLcg/zh-cn_image_0000002807108512.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E4FFC9B8965C261EDB45AAF648CFC619C6D3C22DC3E2F1D314833414293560 "单击放大")
 
 ## 大方形屏
 
@@ -223,7 +223,7 @@
 
 此类屏幕非常适合多任务处理、内容分屏展示以及创作类应用，能够显著提升用户的操作效率与交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/rq0mZaY4Q9WJ2ye7r3Y-cQ/zh-cn_image_0000002829086491.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=052278199C68D1E01425860B0B09AA2E414AC3F0C552F10F3A8633250F30A100 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/iASP5NfpTeiSGwnkO34rlw/zh-cn_image_0000002807108500.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=833667A1D78EBF1610AE3967A35960F199388F0BCA4AAAE356E92AF8180ACB80 "单击放大")
 
 ### 断点判断
 
@@ -242,49 +242,49 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Yw3lzb3ER-6Qb1wGu287xA/zh-cn_image_0000002829086479.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15BAF7AF8BEB9D255D327443156DE1CE7A92698545FC5B4FAC7EAAFEDA6CE9C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nmQLrFpKRlK61utPTO75lQ/zh-cn_image_0000002807108520.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8669B83D7CAE84B65A80164B142294A0AE1360531AD60B4940376D0661FCBBC0 "单击放大")
 * 瀑布流 布局建议：小尺寸屏幕上的单列瀑布流，在大方形屏上采用重复布局，变为多列瀑布流布局，可以提升宽屏设备上的阅读体验。
 
   实现原理：[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)组件提供columnsTemplate属性，支持设置当前瀑布流组件布局的列的数量。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/QjG09YcbTw-C-SpHJmoZbw/zh-cn_image_0000002800686572.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=317625CF1D56B9320803BFBC743E15D023A035E26A6058D25B27AF02C8AA0361 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/tFf_M6NMRO2mo4qqTAFgSQ/zh-cn_image_0000002806948630.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1466BF312C08BA1D730795B706092D677D0F449B8F3F74D722F0E23F1DD3A234 "单击放大")
 * 网格 布局建议：大方形屏推荐使用重复布局，以多行多列的形式展示重复性信息元素，充分发挥大屏空间优势，提升信息密度与展示效率。
 
   实现原理：使用[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现多行多列布局效果，定义行列结构和单元格分布，灵活展示信息内容。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XI7Ov88GQq-NXn1Lqo9mPQ/zh-cn_image_0000002800686586.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C21F01A831B27298015A1634AEE0AF683D5B860303DA93F3B824A6EA5DA38A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/FmlsTYQxT2iC718Tno39Gg/zh-cn_image_0000002807108522.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA162BC54AF00E092F0863197BD8A2B4B494F141D812170ED6AA039234FFF68 "单击放大")
 * 列表 布局建议：在大方形屏上，建议使用重复布局，通过"一行多列"或"一列多行"的排布方式展示更多内容，提升信息密度和界面利用率。
 
   实现原理：[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件提供lanes属性，支持设置布局列数或行数。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/iFC4GCpOS82mMXFNqibSLg/zh-cn_image_0000002800686580.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3DCA45CCBD2119817917B1A9A506BC17A975450C34096F25C0D286FA0E98621 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/1TA7djyeS0-X3yGwyjtB6Q/zh-cn_image_0000002806948626.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=939775E29C47EC10F74DC55A81B9E99DCDD904B184594D7D9646ED5612EFBDB9 "单击放大")
 * 双栏 布局建议：大方形屏建议采用分栏布局，利用横向空间优势，清晰展示具有层级关系的内容，提升界面组织性和用户操作效率。
 
   实现原理：将[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)组件的mode属性设置为Auto，可以自动实现单/双栏的切换。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/z9jgcmGRTryGBvMTAaR_IQ/zh-cn_image_0000002829086493.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED1A466303C990FF115AFB20DE2C403F431C97C65197159882AE72CE482949D4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qxGJFe78SIu3DTYScimgaA/zh-cn_image_0000002835548247.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA2429B695EFE03BBB8FC7B3504CBB1CE5F50F9093A2776EC3F3163BEEE139F "单击放大")
 * 侧边栏 布局建议：由于大方形屏横向空间充裕，在需要展示更多信息时，建议采用分栏布局，添加侧边栏，以提升界面组织性与信息展示效率。
 
   实现原理：在需要展示侧边栏的事件触发时，使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)组件，动态设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)为true，显示侧边栏。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Ggnegik4RX-UePJ89qi99w/zh-cn_image_0000002829086505.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4875A55324C60352E89BD09FC7924AAC35AD0438A3FF154655D964677BA9A971 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pwDalijcQ0-34nVoMVFsCA/zh-cn_image_0000002835388293.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43F021F07CC75EF01FB83656207504F6D89324613BF46A532800EAAB29848B3 "单击放大")
 * 插图和文字组合布局 布局建议：在部分小屏上下显示的场景，大方形屏时推荐采用挪移布局，左右分布。
 
   实现原理：通过响应式布局能力结合[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现，栅格子元素占据的列数会随着开发者的配置发生改变。当一行中的列数超过栅格组件在该断点的总列数时，可以自动换行。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/mAefPQwZS5GU7QEdvS2lxA/zh-cn_image_0000002800686558.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=60DB46897C9FEFE0A19D99EF0144747B1B5FC5469A32E91AB46FEAD4AFBDB672 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M1s8O5HQRwuPxEJgOsarPg/zh-cn_image_0000002807108534.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3301561910D1EF3F92CD8C7FC5BB7EB185DEACE303386E3E7F3692F9A4B851 "单击放大")
 
 ## 阔形屏
 
@@ -298,7 +298,7 @@
 |:------------|:--------------------------------------|
 |横向断点sm，纵向断点lg|阔直板（竖向）、Pura X（展开态竖向）、Pura X Max（折叠态竖向）|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Eb20pf0VSs2i2uraypxooA/zh-cn_image_0000002800686570.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0977B1A900A81DF2BBFE4B209BCAB41CE78980BAD0AC0A856E500791802DC436)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/vl4teuxXQqCiPV-s0iRkGQ/zh-cn_image_0000002807108524.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E34A39687FED885368BCA805F37A5A6A6E37D391303792B6D84776A18EA4911)
 
 ### 布局设计与实现
 
@@ -308,22 +308,22 @@
 
   实现原理：通过[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现。设置列数（columnsTemplate）属性为3，即可呈现网格的多列效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/R1SVol5zQeKN6tSPNrK4cA/zh-cn_image_0000002800526616.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6AF175F78CF1DA296EEAF0D4E27320F8BE00D18BBE6483FEF07C47688C2BCB "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7XtOilRCTPiB2CEOh5u_4w/zh-cn_image_0000002835548227.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA4298210057E7BFFD699039D05FE309E5B1DB144C6E0186D148DCB0D2118CB "单击放大")
 * 瀑布流 布局建议：阔形屏上横向显示空间充足，建议瀑布流布局2列或3列展示，充分利用更宽的横向宽度。
 
   实现原理：通过[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)组件实现。修改列数（columnsTemplate）属性为2，即可呈现瀑布流的多列效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xMoqEI-dR-W7T-kthYVftQ/zh-cn_image_0000002800526614.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC60CE4CB13E61D650783603D70067D5A76FE454E1B41ED05F05B934C577CF1 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LPHhsJFeQF-ee_5ZO1ASxw/zh-cn_image_0000002835388295.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3F6AC63724C2A0EB0B25F9A5784C2805D1C6EA9ABBD62F87C278261095E71E "单击放大")
 * 轮播图 布局建议：阔形屏上横向显示空间充足，建议横向显示更多banner（广告图）。
 
   实现原理：通过[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件实现。设置nextMargin后边距和prevMargin前边距，露出前后banner的一部分。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/n5TR1yq7TdaJzCapBjk4LA/zh-cn_image_0000002829086503.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2416F327B8C256BDAD50A5A3D13053D8DE6BADACBFEEC8054CC29426CAA197 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TvFW9hDUSqafw8g3-WYrUw/zh-cn_image_0000002806948612.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B7C0CB21E330526AF82BAC82FF71633C85DE7931B83A5DDD82EA5A0F2C4525E "单击放大")
 * 沉浸式浏览（滑动隐藏） 布局建议：上滑时隐藏不必要的标题栏、页签栏等界面元素，实现全屏内容浏览。下滑时，标题栏和页签栏将通过动画逐渐恢复显示。详情可参考小方形屏-[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-screen-layout#section13926555601)。
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Rd4w1wXUSuKy3d9XVx0tlw/zh-cn_image_0000002829086507.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA76EA35D5B7E3289A027218695C742F071397A4A13376D1BC8078318BA34C5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Q42vTielSR63bW99teyw2w/zh-cn_image_0000002835548231.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=40575755FF060D8675FE88EB2C68730B3CF6FFDD840D974D86B0A218F8B1BE7F "单击放大")
 
 > 说明
 >
@@ -335,7 +335,7 @@
 
 这种屏幕形态特别适合社交应用、新闻阅读、即时通讯、短视频播放等高频交互场景。由于高度适应移动设备的使用习惯，开发者在设计界面时能够更容易地实现内容的垂直排列和层次展示。此外，直板机竖屏在响应式布局中表现出良好的兼容性，能够灵活适应不同分辨率和设备尺寸，在多设备协同开发中发挥着承上启下的重要作用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Qo6e1lObR8e8V4W5LA0H4w/zh-cn_image_0000002829206431.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B2EE49A4A980F3E0370CB87A0EA03C7D912AF725DE15CCD0A9161771A2A9042)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2tYFxgnGRuOoDClE0On--g/zh-cn_image_0000002835548233.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E4A94BACDA9EA4FB6490EC7B760375B15E8AE0D0C221C6F7E224F4E8DE8810D)
 
 ### 断点判断
 
@@ -356,28 +356,28 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/44uPjRTyQhWQOsuSoN_x0g/zh-cn_image_0000002829206451.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B6BB0AB6FEC69D5361379164C1DD49673D0A31EDA54264D9BD99B0D6938466 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/iteyxO-4Tx-WytVAuJO60g/zh-cn_image_0000002835548241.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4021AC18A80CA54EF051F191019E9221A6EC509EDADF94F40ABE2BB01525C4B4 "单击放大")
 * 瀑布流 布局建议：直板机竖屏设备推荐使用重复布局，提升内容展示密度与滚动浏览体验，适用于图集、商品列表、动态卡片等内容密集型场景。
 
   实现原理：[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)组件提供columnsTemplate属性，支持设置当前瀑布流组件布局的列的数量。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nRfzT9VzTx6JIZLDx-8e5g/zh-cn_image_0000002829086481.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC20B03B39F95E5711298D78050E06FCE1C586EF820B0C37AB959A5E4C1D411A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KrPEnfg-Qh-t-uiVN5clzw/zh-cn_image_0000002835388273.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBE0A8E51081813B64A44BB3C3AFDB6E24AABDB3D46C1A89A144C0A4935E678 "单击放大")
 * 插图和文字组合布局 布局建议：插图和文字组合场景在直板机竖屏设备上推荐使用上下布局，按内容优先级从上至下排列，适配小屏显示需求，提升可读性与操作便利性。
 
   实现原理：主要是借助栅格组件[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)和[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)，配置在不同断点下栅格子元素占据的列数实现。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/TfFYjym9QLO3SH30GeDmOA/zh-cn_image_0000002800526628.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=06AE4AF504243E6EFC563EEE83088D2C05BF3C074F170B9DC95306065080E68B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Dn6wx-SQTreyZWimBE3MqQ/zh-cn_image_0000002835548223.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA7F4D2510242A0D36692844E114CA95B0313F6AD3D016351C2F9D6B4BBE9863 "单击放大")
 * 单栏 布局建议：直板机竖屏设备推荐使用单栏布局，按内容顺序垂直排列，提升界面简洁性与用户操作效率。
 
   实现原理：通过设置[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)组件的mode属性为Stack实现。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Cyh_OaLJQIy_dOp0fD91WQ/zh-cn_image_0000002800526624.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D25481F1290E31B308B42AAEF378FD9E0834D400FE907053C52BBD376D346D1 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/op-HQP5GSuODpzo14VKhbQ/zh-cn_image_0000002835388289.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=049A17FD0FD6F8A255102BAD8DEE5E4331AE39A893DE279A8A593EC5AFB3FD97 "单击放大")
 
 ## 直板机横屏
 
@@ -385,7 +385,7 @@
 
 在这些设备上，当用户从竖屏切换到横屏模式时，界面布局会自动调整以适应新的屏幕方向，提供更加沉浸的观看体验或更适合阅读和编辑的工作环境。例如，观看电影或电视剧时，横屏模式可以最大化屏幕宽度的使用，减少黑边，增加画面比例；而在编辑文档或电子表格时，横向布局允许同时查看更多的列数据或文本内容，从而提高工作效率。通过这种方式，直板机横屏不仅增加了设备的实用性，也为用户提供了更加灵活多样的使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fGmc1yzuQ8y4w1xQtn7cZA/zh-cn_image_0000002829206433.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FECB36647E9253AF52416C98D3A3337493550FBD513EA656020501510409F136)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/78tty8NsSH-fPxtdxuvLbw/zh-cn_image_0000002806948618.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6D9C589C935FC378489E7C3F7065A95252EAC3F72E8AC6D77E1AE3236C2B7A)
 
 ### 断点判断
 
@@ -413,21 +413,21 @@
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_IU3ccYAQl-SrCw-5ilgCw/zh-cn_image_0000002829206429.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A12B14A088CB93EB60BC63D702C5C95FA770CEF1BFE8101CD68B349D62C13E6 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/alfm6QCpQlaklpAwHiCOkA/zh-cn_image_0000002806948614.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F88409A065AE2BE57733580A6A0AA38185D5406247B29FCF05297A1279D5E4 "单击放大")
 * 插图与文字组合布局 布局建议：直板机横屏推荐采用挪移布局，将图片与文字左右排列，合理利用横向空间，提升信息展示效率与界面美观性。
 
   实现原理：使用[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)/[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)实现，栅格子元素占据的列数会随着开发者的配置发生改变。当一行中的列数超过栅格组件在该断点的总列数时，可以自动换行。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/V7kO-5sQT6q2dOQXQe7oTg/zh-cn_image_0000002800526606.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=209874331933D4BB98117A793711065B04DF114F2105EFB29DC26B83F43F3605 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/c6pzzHN4TiG49XPbbDVfYw/zh-cn_image_0000002807108514.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D44BBF0E25E7880FBB51832ABA52BCB3D52CE99FB44D96D7EF583C9A0293B5A1 "单击放大")
 * 双栏 布局建议：直板机横屏设备推荐使用分栏布局，将界面划分为左右两部分，充分利用横向空间展示更多信息，提升用户操作效率。
 
   实现原理：使用[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)组件，设置mode为Auto；或者使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)组件，设置showSideBar为true，显示侧边栏。两种方式均能实现目标效果。
 
   参考设计图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/MoNAg7A9R4-XKKYVflmWng/zh-cn_image_0000002829086483.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83AF13EC5B6610295EBE28AB0468EE27E8D5096FEAA170118621EFCA74D4A30 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ZMoW2zZuQC69fkz18vxukw/zh-cn_image_0000002835548235.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B9DF63695913F56F560EA1D59572BF032DCC3FDD3D1DE9E6E58166500F6D5E "单击放大")
 
 > 说明
 >
@@ -441,7 +441,7 @@
 
 由于1:1的屏幕比例和小尺寸屏幕，带来了一定的基础功能适配工作。在实际适配时，主要考虑如何充分利用屏幕空间，提供最佳的用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bdlCrTubSviLQgA3pAjYww/zh-cn_image_0000002829206449.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=479118551A9A51555EA3239ECC5DE8455D751216A3FA4836EDEC8F093025A95C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/rK-E7TnZTBqgIEL3rk690Q/zh-cn_image_0000002835548225.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C75D132C583FDBE695BD6FCC61DE578076FA156C04DC46F8A655C4B50AE84F "单击放大")
 
 ### 断点判断
 
@@ -457,14 +457,14 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Q9Xib1cLRKS1ZiFxAygimA/zh-cn_image_0000002800526618.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=34500EB3FE3CB5D1DA26AFFCF34CEEE9B2DCB62233A62777065D5885084DF9B4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/9YaFZYpdTTm2iHCA15tKdw/zh-cn_image_0000002806948588.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D80BE3D8A36C651172BCF3EFEE080FE0E05D16CFE5BE211F71EF925ADF2292C "单击放大")
 * **短视频播放页面完整显示，侧边控件支持滑动显示，侧边控件支持滑动**
 
   布局建议：小方形屏展示短视频播放页面，背景图片（视频）需等比例缩放并上下沉浸，上方沉浸至顶部标题栏，下方沉浸至底部页签栏。侧边控件支持滑动，确保页面内容完整显示。
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6FJTj7qDT2e_b1JZFlL9mQ/zh-cn_image_0000002829086495.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD7CF8ED396F2001C9575D72B6C5094FE776880032C6A8C5C07CFEDD0BF9544 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pZaY_KbXSDutXVBV7N5Few/zh-cn_image_0000002835548245.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF6D55B52995FA79F58D044FDE74E6E06F1228A3D95652408436996D5F9944C4 "单击放大")
 
   实现原理：使用Stack组件控制页面内容显示层级，背景图片上下沉浸，且互相不影响交互事件。[Z序控制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-stack-layout#z序控制)从下到上分别是背景图片（视频）区、底部页签区、短视频描述区、侧边控件区、顶部页签区。顶部和底部页签设置内边距padding为topAvoidHeight或bottomAvoidHeight，避让系统规避区。侧边控件区使用Scroll组件自动控制滑动，使用[Blank](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-blank)组件和[displayPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#displaypriority)属性控制侧边控件区上下两侧的留白，容器高度足够时上下留白，容器高度不足时自动隐藏。
 
@@ -541,7 +541,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ng-P04WpRf25EWAplOsD5g/zh-cn_image_0000002829206443.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84765F55EED40EA202D0C8845349CADB7115E5103B4CDB1C97D92FE99BD4094 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mGp5LuAwTyuLM6WIK0SdLQ/zh-cn_image_0000002835548243.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F526C67B976ACAA9F811927735F8F42CB51750E10F94B90F4CC2BEBC760BD13 "单击放大")
 
   实现原理：弹框内容区使用scroll组件包裹，且使用[constraintSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#constraintsize)约束其高度最大不超过父组件的90%，避免弹框内容截断。
 
@@ -562,7 +562,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/X5da9_IKQbapwSzHjmQccg/zh-cn_image_0000002829206445.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=737CA6C6D75F07619FF57B617A05CAFEE8D18393FE4B94562C190234DD190A7A "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/cyqjw7-QRYuXUXgSJyCRqg/zh-cn_image_0000002807108510.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1569BF6007C16DA346F63E40B0D49186CD3A8E134A8D55B22E7C43758A87B734 "单击放大")
 
   实现原理：监听滚动行为，滚动时动态调整页面组件的高度和透明度，达到视觉上逐渐显示和隐藏的效果。具体为以下步骤：
   1. 使用状态变量控制顶部标题栏和底部页签栏的高度及透明度。标题栏高度为topBarHeight，页签栏高度为bottomBarHeight，标题栏和页签栏的透明度为barOpacity。
@@ -739,7 +739,7 @@
 
 轻量级交互：在同一应用程序中，智能穿戴设备应利用其便携性，作为大型屏幕设备的补充和扩展，而不是替代。具体设计时，应考虑智能手表的屏幕尺寸和使用环境，进行简洁界面的定制，确保使用过程顺畅和操作便捷。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ISy1c698TG6MXIn7V8eMuw/zh-cn_image_0000002800526638.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE8CD4DFF1F808E748B33C39EC9C8FEE6A9BAB7FF8B7FEED5FB8E39850E557B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rYAS7g0RRGqTu-RYFDjmag/zh-cn_image_0000002835548259.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6700F879794305DA394F73ECABDAC8008ECDC3C729C5B9A79A80D9E6B62248F9 "单击放大")
 
 ### 断点判断
 
@@ -759,11 +759,11 @@
 
 当显示的内容量超过单屏范围时，为确保用户能够方便、完整地查看所有信息，建议采用横向切屏和垂直切屏的布局策略。通过横向切屏，内容可沿水平方向分布，用户可通过左右滑动浏览额外信息，特别适用于内容宽度较大的情况。此外，垂直切屏允许信息在垂直方向扩展，用户可通过上下滚动访问更多信息，非常适合展示长列表或详细说明。综合应用这两种切屏方法，不仅可有效避免因内容拥挤而引起的视觉混乱，还可提升界面的美观度和用户交互体验，确保每部分内容都能清晰、有序地展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/DfavUsZDRPy44Sa1_AIr9Q/zh-cn_image_0000002800686564.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1B33B9DA3DADC3AD513F2A2C82B653BA6FBB1B74834517B4A467C87369915C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/QXpb7wTWTSiMd5B9n3I1sg/zh-cn_image_0000002835548237.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=50345CEFFB84F0F05403760F6445571373D403675A0DC7897B76C014AAE6ED4F "单击放大")
 
 横向切屏，把更多内容切换至下一屏进行独立布置，以防止内容平铺导致的圆形屏幕边缘的信息丢失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/LIjvPVNFRua_sYFED9NQOw/zh-cn_image_0000002800526630.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4E77E68CB89CEBAFC07255F2D02A46F6D502181C7BA572DABA0BEDE1475F2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/oWUJW8XHQyu7yhw6wIqHWw/zh-cn_image_0000002807108496.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D12CC56F361C977A86F61B07BD464856EC1967C17D9CD47E2B8B27508A85B0F "单击放大")
 
 垂直切屏，拓展了手表上下信息承载的空间，增强了信息展示的连贯性。
 
@@ -801,11 +801,11 @@ build() {
 
 内容通常需要居中，保证在圆表屏幕下能够正常显示，示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/sfEll5ISQwqRbryLsCrCMA/zh-cn_image_0000002829086475.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF9E9C2C641FC0E1978BF1F3EE772E17D0E74242CE8462AF4A7D090C13215C0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/bi3sjujWSS6B5XyvXb3tAQ/zh-cn_image_0000002835548239.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D1280727A8CD326154BF8F734DF634EB7E798EC2BD28AF9FC278E673BCAF81 "单击放大")
 
 智能手表页面设计通常包含上下滑动或左右滑动实现页面切换的场景，建议使用手表特有组件ArcSwiper组件，实现手表上页面滑动切换的效果，效果示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qsMSa3bNQ3Kf5t25Hmwiog/zh-cn_image_0000002800526626.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A738AAECE910709C440D7C629DFF0CBCC58F1447035F7B78E21D20A528078D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/-4Gq1OIFSV6F6eWdcZfhSg/zh-cn_image_0000002835548251.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=93472E209F220ADBB5866166414F652A13A5339DFC17C941F7837DEF2E7C0A29 "单击放大")
 
 ```screen
 ArcSwiper() {

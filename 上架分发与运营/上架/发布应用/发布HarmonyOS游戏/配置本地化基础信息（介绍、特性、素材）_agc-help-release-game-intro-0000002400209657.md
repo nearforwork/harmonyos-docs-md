@@ -14,9 +14,9 @@
 
    此处仅支持切换语言，不支持新增或删除语言。如果没有为所有语言配置相应的信息，则将使用默认语言配置的内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/dpfxSJRaQK2Ie3ndVdAvkQ/zh-cn_image_0000002748609351.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EEF9A356746AB03DD023756667C32F6C4C0FB0ADD4F196B559C67E16C4E544)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/dpfxSJRaQK2Ie3ndVdAvkQ/zh-cn_image_0000002748609351.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB322BAFF5A007F55C336489078BD7178D9940BB33A6AAADD46FFE3ECF77C490)
 
-4. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fBSJG8yrRoOl4Scqth6FyA/zh-cn_image_0000002719089376.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D0EB4AA664AAA6FCC3476394319E041064B628909EA620D9BDC2842EE792D2)
+4. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fBSJG8yrRoOl4Scqth6FyA/zh-cn_image_0000002719089376.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBB497672023824B40E3F2919074C2C67A56CD0EFB2A10D4D12AB2E8941405C)
 
    |参数|必填/选填|说明|
    |:------------|:----|:------------------------------------------------------------------------|
@@ -30,5 +30,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nwptc_onQX-4HuGt7L-dSg/zh-cn_image_0000002748609365.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8B5A6DF2DB1E54851C2286F64DD8AA7BFDCB6412163149AF55959E930F44AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nwptc_onQX-4HuGt7L-dSg/zh-cn_image_0000002748609365.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B1C09FF43D64DE001088641B26BE87EB60A5526891A89134776D7CA3563710)
 

@@ -4,7 +4,7 @@
 
 自定义拦截器，写入中文公参，写入时正常，网络请求时却变成乱码。代码和抓包记录如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/TdmLzgtKRP6JrsGO84wr1w/zh-cn_image_0000002628770798.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDFED5CD15FD1E5B3CCF87FD9345C926BA15F4318D85B88D31B7F34E320A3B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/TdmLzgtKRP6JrsGO84wr1w/zh-cn_image_0000002628770798.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6054F401454C7D15464DCCE46B6D6E4543AF2CF99FC08AA2F9BB24CD3007D706 "点击放大")
 
 问题代码示例参考如下：
 

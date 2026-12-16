@@ -4,15 +4,15 @@
 
 [Share Kit（分享服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-kit-guide)提供隔空传送分享，支持用户通过"一抓一放"手势实现跨设备文件分享（图片、视频、文档等）以及跨设备链接分享。
 
-|隔空传送分享文件|通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/d6dONiDTQl6baxdZ3B0zWA/zh-cn_image_0000002829085327.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF17104C25D57C80871E169ADA43ADB9F7E29C1916570FFD71924FBB91487BA3 "单击放大")|
+|隔空传送分享文件|通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Zu1OQcTpSEylHNtiGTycGg/zh-cn_image_0000002806947432.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7349AE68F21FCB7E04AB020E79D1093905B76686B886514539D2D0F5D997EA3 "单击放大")|
 |--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|隔空传送分享链接|通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/jTYDskM5T7q-KnHkGMb2oQ/zh-cn_image_0000002800685408.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08DD6D8A517D3F2F64F26A7F555BD548B021F700FD8C2F6F6A97B109C80EE34 "单击放大")|
+|隔空传送分享链接|通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ZAkLgJEmQCu_aGvLg-BjeA/zh-cn_image_0000002807107342.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=922A0C93872389DB488AC0948F84280456FD1E0E273676F658226EC82186F50C "单击放大")|
 
 ## 实现原理
 
 ### 关键技术
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/sTnBMD2GQsGrypcNAReS3w/zh-cn_image_0000002800525458.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BC7107D6F01D74EE2BC4B404F2FCA073E1B56153D30CF846530FCE4C752687 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2dPRx2CGRfOr4InsXCBRUA/zh-cn_image_0000002806947434.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE9669D6CC6B3D1C10EE97314706B8A00340DB4A19A752B6B2A4DFE2B33262C "单击放大")
 
 隔空传送基于分享服务，允许用户通过简单的"一抓一放"手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
 
@@ -26,7 +26,7 @@
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/57yFgKv1Ty-qb_VLw7yxMg/zh-cn_image_0000002829205271.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80060544662D7B4F63080E4EB6C4EA109FDD23B529158479B5D879BB2428E47 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/XM8QHrqLSeynZDzU5rUUqQ/zh-cn_image_0000002835387095.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4B50FA2727E6C169047D9DFB205DC71F1C543F238178B109E30407FEDAC6CB "单击放大")
 
 1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册 harmonyShare.on('gesturesShare') 事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
 2. **构建分享数据** ：定义需要分享的数据[SharedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#shareddata)。

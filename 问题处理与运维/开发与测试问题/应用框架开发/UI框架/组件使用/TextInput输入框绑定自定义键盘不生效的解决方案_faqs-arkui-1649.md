@@ -70,7 +70,7 @@ struct TextInputClearFocusExample {
 
 问题现象见下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/WLFzbfZPR2698OpVZw3gog/zh-cn_image_0000002664281407.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F37BA3FE51C7C87D2E782A15F1066EC55D01FF296C4E3CDCE64D5D358BB1418 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/WLFzbfZPR2698OpVZw3gog/zh-cn_image_0000002664281407.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B4E3DFA5093353B37FBABBED7EC28C88D0D90D0886DAEB216BC5D679BD63B7 "点击放大")
 
 ## 背景知识
 

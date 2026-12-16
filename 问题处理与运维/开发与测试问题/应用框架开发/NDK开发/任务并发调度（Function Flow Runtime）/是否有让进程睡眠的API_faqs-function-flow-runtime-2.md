@@ -6,7 +6,7 @@ HarmonyOS中是否有让进程睡眠的API？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/8DusLpmmQyCqn3gnN_zT1g/zh-cn_image_0000002628899080.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=19588E54B9EA46173F9B3BB44B5D15B1EE7B6FBB3322B2FD91623DFFD9D7BA35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/8DusLpmmQyCqn3gnN_zT1g/zh-cn_image_0000002628899080.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA18DAA01E5F36EB6DF3F57D8E2D019192D4645C6A6E042FBA59357C375A199 "点击放大")
 
 ## 背景知识
 

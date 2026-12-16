@@ -232,7 +232,7 @@
 
 实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/SqaxGA_PQ2qg_b9DiX8GjQ/zh-cn_image_0000002628564726.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=30525E1CFD5030F213CC4A028341C58784C51DA484C7FBE39114482D16CB6406 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/SqaxGA_PQ2qg_b9DiX8GjQ/zh-cn_image_0000002628564726.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD03DC4FA76B33C245F75C628A5E5F23AAA16D2DEC79D6EBBA74BEA1211E76B "点击放大")
 
 ## 常见FAQ
 

@@ -54,9 +54,9 @@ V8提供了调整GC的参数与配置，可结合业务对内存/性能进行激
 
 快照格式说明：
 
-**heapsnapshot格式：**业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
+**heapsnapshot格式**：业界标准的JS堆内存快照格式，可直接导入Chrome浏览器DevTools进行可视化分析。
 
-**rawheap格式：** 为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)解析为heapsnapshot文件。
+**rawheap格式** ：为解决heapsnapshot格式导出耗时较长的问题，鸿蒙推出了rawheap格式。可使用[js-rawheap-translator工具](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/js-rawheap-translator)解析为heapsnapshot文件。
 
 ArkWeb堆内存快照导出方法：
 

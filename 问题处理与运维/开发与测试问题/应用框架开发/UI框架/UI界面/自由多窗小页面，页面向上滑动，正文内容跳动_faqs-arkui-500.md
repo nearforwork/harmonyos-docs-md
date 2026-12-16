@@ -13,9 +13,9 @@
 
 ## 问题定位
 
-* 通过UIView查阅页面布局，找到跳动的内容区域，如下所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/L3-E0WB1Twi8Rn828ezGSQ/zh-cn_image_0000002658907555.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF40B11ED72ACA8672A8231BB660510353CA0A3348D64D709895F56BA565736 "点击放大")
+* 通过UIView查阅页面布局，找到跳动的内容区域，如下所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/L3-E0WB1Twi8Rn828ezGSQ/zh-cn_image_0000002658907555.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B3BB6B6A115EBA32CB267AF21E5DA2CAA368C114FA8D23824B6D7CD79A8FAA "点击放大")
 
-* 查阅页面代码中Scroll组件的一级子组件的height属性，判断Scroll组件滑动到底部时，跳动区域是否会滑出Scroll组件之外，下图通过Tabs组件的tabBar模拟跳动区域，当前TabContent的区域高度大于Scroll组件展示区域，tabBar会滑出Scroll组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hmEuMwHgQ8qZILJQnqS6oA/zh-cn_image_0000002628388356.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B1197DC63C7C843672E99C0C81F7227578659F2AB6B5017D1E5B41A25498A4 "点击放大")
+* 查阅页面代码中Scroll组件的一级子组件的height属性，判断Scroll组件滑动到底部时，跳动区域是否会滑出Scroll组件之外，下图通过Tabs组件的tabBar模拟跳动区域，当前TabContent的区域高度大于Scroll组件展示区域，tabBar会滑出Scroll组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hmEuMwHgQ8qZILJQnqS6oA/zh-cn_image_0000002628388356.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAFF5736F73DDB5369B7F65CE9D50EB8F09E1554B6DAEF2B681ED1901E467C8E "点击放大")
 
 * 查阅页面代码中是否调用scrollTo方法将Scroll组件强制滚动到某个位置。
 
@@ -91,5 +91,5 @@
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fyqv_B2hSQuWnxPMCX9Ixw/zh-cn_image_0000002658787627.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8820293FD1A004DD45F83093826B3AEE5DA10691B8396F0712D765A3B3AC423 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fyqv_B2hSQuWnxPMCX9Ixw/zh-cn_image_0000002658787627.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F6B38D8A29A93B298E1C83D3A058DE20B71535163560422EA8E1F6598F0F70 "点击放大")
 

@@ -16,8 +16,8 @@
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |实现逻辑|多个底部指示器，底部指示器与标签捆绑，通过标签切换来控制底部指示器的显示与隐藏。|一个底部指示器，根据实际交互跟随标签移动。|
 |方案优点|实现简单。|交互体验好。|
-|原理图示|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/o9PGILOzRY6wzCOElGRslw/zh-cn_image_0000002628399642.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E83D50DC5493DB4A439556311BDACA0DD62DEEF9E80D9AB7718D9FEC7B9FA47 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/OlwBlgmLRF-UvylIRYcFAQ/zh-cn_image_0000002658798909.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA456F29AFCFC3DA71A3AF740BF7B2DC379E2F4E6454E0C3F730C85D2E6BF6B8 "点击放大")|
-|效果图示|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/TwYLt3ExSWmtB5ZT_JJDNg/zh-cn_image_0000002628559548.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF04E44CE1C9506B4D0744585AAF94E12048EEA86F86B7627A1508CA5D570F93 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/FXMEYcPPQ3y52djmqdMGVg/zh-cn_image_0000002658918859.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE6B6902B37287A5C607599D204DF4DF98651434B444E790C1DD6977F45FE79 "点击放大")|
+|原理图示|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/o9PGILOzRY6wzCOElGRslw/zh-cn_image_0000002628399642.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6496A4172F06957C91D09B7723B82E14BA84E2193513736BC55555D5CF04DAAA "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/OlwBlgmLRF-UvylIRYcFAQ/zh-cn_image_0000002658798909.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A810A88A59F25A728E4D45646832E3F5563E91E879C3A94158C8B26A9D312981 "点击放大")|
+|效果图示|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/TwYLt3ExSWmtB5ZT_JJDNg/zh-cn_image_0000002628559548.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA544D9BC784FCC37DDA5200E4B709E6F52F816874DD985551D1EC4A142841D0 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/FXMEYcPPQ3y52djmqdMGVg/zh-cn_image_0000002658918859.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29C7D155F23A5460F934B42930A14461D6152432EC45988300BD825CC76B60A "点击放大")|
 
 * **方案一** ：设置Tabs本身的TabBar高度为0，使用List实现自定义页签，在List的每个子项中定义页签名和底部指示器，并实现自定义页签和Tabs切换的联动。
 
@@ -142,8 +142,8 @@
 
     |名称|图片说明|
     |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HAo0Bma3SWGSIWlzuLP8jg/zh-cn_image_0000002628399644.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D4AE3B7A803A85F291F3B6FDB52E9BDD67237713ECED2CD2FA4496C3D6AB95D "点击放大")|
-    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TELuLVqBTuaBxtCcbuEeOA/zh-cn_image_0000002658798911.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B7D6975D0449DFF5313FE39DA93ABDB28E76BBA1F247840BA388364128102C "点击放大")|
+    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/HAo0Bma3SWGSIWlzuLP8jg/zh-cn_image_0000002628399644.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D64738BE11BA81F3E1FB577F5A651CC40E17743BA9CB065AFE7BD10B8B94FE1E "点击放大")|
+    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TELuLVqBTuaBxtCcbuEeOA/zh-cn_image_0000002658798911.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2458289F3E0EC679C3231DAAF845777BAA4DAF5943172400D4790D9142E6506D "点击放大")|
 
     ```ts
     // 单独的页签
@@ -187,8 +187,8 @@
 
     |名称|图片说明|
     |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/n1JAgFv0TQGPWQLnpNYCSg/zh-cn_image_0000002628559550.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A770E302E992AAE64C3D7A1648E8CA5FB57D63C5DA257B2310A86D0864439EB "点击放大")|
-    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/UlPkAqjJRJCdkAJiF5f31g/zh-cn_image_0000002658918863.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3965FD02D0E5D94B0EEB266FA40BEBDE189FD8016F6A2935DA2B977F29098D "点击放大")|
+    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/n1JAgFv0TQGPWQLnpNYCSg/zh-cn_image_0000002628559550.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B417CE1F07901D664450C7F6D35C00DA0216A432CCD6E2EDCDBAD9CDA2B2C4D7 "点击放大")|
+    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/UlPkAqjJRJCdkAJiF5f31g/zh-cn_image_0000002658918863.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94D1817AF56DB5526F14A73EAC2B7977C8DA8265ECE2543E149BFD0A1963560 "点击放大")|
 
     ```ts
     Tabs({ barPosition: BarPosition.Start, controller: this.controller }) {
@@ -286,8 +286,8 @@
 
     |名称|图片说明|
     |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/95tY8hF2SmiAGfExXLWIbA/zh-cn_image_0000002628399646.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7A09F805D600D0CF4B355429750D3AA105F7057C344D41D977CBE6CEAF0477 "点击放大")|
-    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/MEcIMG5xQb2kWi9cqfvwjw/zh-cn_image_0000002658798913.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8372F4E0BFE0B858144F22F14C912219518FD30CC1671A1CA85C0B93A9D4D2F9)|
+    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/95tY8hF2SmiAGfExXLWIbA/zh-cn_image_0000002628399646.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C60FF52B6D99A6058830E72A62736E07F8C52AB9C44675AA9AD97A7BDA6F1F5 "点击放大")|
+    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/MEcIMG5xQb2kWi9cqfvwjw/zh-cn_image_0000002658798913.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC065546DF830474F720C8F2B8F906BF991AFFD6E887005D218735F0DCCA39F)|
 
     ```ts
     List({ space: 20, initialIndex: 0, scroller: this.scrollerForScroll }) {
@@ -315,8 +315,8 @@
 
     |名称|图片说明|
     |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/urAmatfhTOGj8Og-ysBJzg/zh-cn_image_0000002628559552.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF5B99B92CBE7D85457361D85EFB8EC8B4685C3C913A225D5EC1C947A256A26 "点击放大")|
-    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/U2cQnikFQ8a7EmulAnQTfg/zh-cn_image_0000002658918865.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B113D27782E305EF449D34F997CF35A60A6F3BBA5BCDF28981F92BDDCC432F "点击放大")|
+    |偏移量计算|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/urAmatfhTOGj8Og-ysBJzg/zh-cn_image_0000002628559552.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD31D9577B7F019E0E9FF54743CBD262D5DACA1F8A17D2E254F2EC189326EEAE "点击放大")|
+    |运行效果|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/U2cQnikFQ8a7EmulAnQTfg/zh-cn_image_0000002658918865.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=47030E5272FEFAF6C240BED3359BA900D8DAF0BA07A40020A7709C6D9BB151F2 "点击放大")|
 
     该情况实现的代码同上述 **TabBar切换（涉及滑动）** 实现代码一致。
   * 方案二完整示例参考如下：

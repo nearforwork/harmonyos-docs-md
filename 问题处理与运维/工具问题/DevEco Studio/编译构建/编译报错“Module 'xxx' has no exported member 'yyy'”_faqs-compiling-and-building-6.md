@@ -13,5 +13,5 @@ Stage模板工程编译构建失败，提示 "Module 'xxx' has no exported membe
 * 方法1（推荐使用）： 使用符号显式导出语法，从js文件中re-export符号 。 export { yyy } from 'x.js'
 
 
-* 方法2：新增x.js对应的声明文件（.d.ts），并在引用时不指定后缀。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2Xze1hXsSFeRl83ZAlDljA/zh-cn_image_0000002624478474.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=300FE7A0C4633A66B181A18831BBD4DF6538000D4E6903759D74AA1E883D5F3E)
+* 方法2：新增x.js对应的声明文件（.d.ts），并在引用时不指定后缀。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2Xze1hXsSFeRl83ZAlDljA/zh-cn_image_0000002624478474.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B1EA8DE704FA08A7B4249F20169AE4DDC0E423F2973D4FADDF5AAC52C30DE71)
 

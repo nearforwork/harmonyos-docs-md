@@ -12,7 +12,7 @@
 
 问题分析步骤如下：
 
-1. **确认故障类型：**根据LastFatalMessage的内容，判断具体的错误类型。常见的LastFatalMessage类型及其含义如下：
+1. **确认故障类型**：根据LastFatalMessage的内容，判断具体的错误类型。常见的LastFatalMessage类型及其含义如下：
 
    |LastFatalMessage|含义|常见原因|
    |:--------------------------------------------------------------------------------------------------------------------|:--------------|:-------------------------------------------------------------------------|
@@ -27,8 +27,8 @@
    在多线程场景下，fdsan日志中的owner信息不一定对应fd最初的属主。例如线程A关闭fd后，系统可能立即将相同的fd编号分配给线程B，并绑定新的owner tag。此时线程A再次错误关闭该fd时，fdsan日志中显示的actual owner可能已经是线程B的owner tag。
 
    因此，不能仅根据日志中的owner信息直接判断责任方，还需要结合fd生命周期、调用栈以及其他模块对该fd的使用情况综合分析。
-
 2. **代码分析** ：通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用），结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到异常使用或者释放fd的原因，必要时沿栈帧多分析几层。
+
 3. **更多日志**：结合崩溃日志文件中的其他信息还原故障现场。同时参考hilog（HarmonyOS 日志系统，用于采集系统及应用运行日志）和kmsg（kernel message，内核消息日志，用于记录内核侧运行信息）等日志，进行综合定位。
 
 ## 关键字
@@ -63,7 +63,6 @@
    ```
 
    说明1：LastFatalMessage是fdsan故障检测时的最后一条fatal级别日志，对于fdsan类问题其一般能提供fd异常使用的原因类别，对定位该类问题有很大帮助。
-
 2. 分析崩溃栈。ld-musl-aarch64.so.1中的栈帧，为触发fdsan的常见流程，可以跳过该部分到业务栈帧。
 
    证据2：#00-#01帧展示了fdsan主动检测部分的堆栈信息，表明fdsan检测到了句柄使用异常。触发的函数来源于#07帧的anonymous entry，位于xsan_fileHandleCloseillegally.ets文件的39行，该函数调用到libentry.so内，执行了fclose()命令后触发了fdsan异常扫描，生成故障日志。
@@ -82,7 +81,6 @@
    ```
 
    说明2：通常认为标准库、系统库较为稳定，因此优先分析异常调用栈中业务部分的栈。
-
 3. 获取问题版本对应的带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）定位行号并找到执行上下文。
 
    通常用法为"llvm-addr2line -Cfie libentry.so 000000000008af3c"，即可定位到代码行号，so为带符号版本。
@@ -91,7 +89,7 @@
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xIa88JdrQWm-L2-nQSUSaw/zh-cn_image_0000002800684916.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7ADFAC23DDAF2E8DD588CC7F657D31534885D4CBB6ECFC0B2BDA9F6ADDF417)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xsJXN3PWT4KL9vTqm-Vd8A/zh-cn_image_0000002835942819.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0AD8621B692DEE1EF52DB1B7C6EA65C763B45585C1E2DA6FD9A093871399AF)
 
 **问题结论与总结**
 

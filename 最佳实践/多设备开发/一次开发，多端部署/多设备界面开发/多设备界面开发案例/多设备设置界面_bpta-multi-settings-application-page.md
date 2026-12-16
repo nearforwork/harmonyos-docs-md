@@ -19,7 +19,7 @@
 
 设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EjMlVo9vS2qSxs6x4DJT3g/zh-cn_image_0000002829205975.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=17BAAF8553A0C9BCB01BD5CC3F2BA74B07385C99403AE84D001EE3AD908BF7A9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Swq7BxnzTmSd46gvg7-Dcg/zh-cn_image_0000002807108154.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C1054BB3C6BAEC493B7B8BB3F9F8B94E517DF334AB340286D837512F8274480 "单击放大")
 
 ## 工程管理
 
@@ -93,7 +93,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tVr3XDGlRjGzN2R4QsXkdg/zh-cn_image_0000002800686112.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8308E62E2DF4111757C17BF3BD705DE888C70F650EEB44EC449F81100576D56 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UuW-UaqTR4mjTwVyLF4jBw/zh-cn_image_0000002800686114.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=677A0323D83E9F166C55341BDE3CF0CF57B934BAABD37A6D4487F8CE8A9FE9DA "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/fNfmA_Z8QauzJCtTA31bgA/zh-cn_image_0000002829086031.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8CCDA92E1C8D290CA500081C669719C6E6A3BEF2BB3A02B3A3A94D0DDF2D6AD "单击放大")|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/RHWsb5o9QySayko42VsXWg/zh-cn_image_0000002835547881.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08650A75FC5BFEF04646DC1FAC61414946E0501F826ACBD600460CE28F198CB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/BSn4BQ-4S_C785mNCgEo3w/zh-cn_image_0000002807108152.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F549EB098DE80642B5399CEA25164A2E02B66031225E737C6BA18DD7FB8E94 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/MWg60TivR9GZvVxNrBl8aQ/zh-cn_image_0000002807108156.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F032D494E2A8824CA6D90F694AE46000F914E7567F3AB7818222841A8DB71CE "单击放大")|
 
 **界面开发**
 
@@ -126,7 +126,7 @@
 
 设置应用导航与详情页主要展示列表按钮及对应详情页，点击导航按钮实现详情页跳转。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/JypPOyMDTTGXQQH_nNL_lQ/zh-cn_image_0000002829086035.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E798CE92EB4324570E7AB17B4652BBCB098B844E597BBB288E7D7B1BFFF1CDDF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9QGEkuSdSdiXHzXFgm6etA/zh-cn_image_0000002835547883.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B3BCC68CDBC090782FCF239771C0DAB8EF6E42C0767F0CC440AE5E4218E659 "单击放大")
 
 **界面开发**
 

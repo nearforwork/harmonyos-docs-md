@@ -6,7 +6,7 @@
 
 参考图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MsQb-wkNTFOz-K-v2elAcg/zh-cn_image_0000002658926573.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC30FEFEFA1ADF751302D39ABD5920F31D8C012BCADA5772220450E20083FAC6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MsQb-wkNTFOz-K-v2elAcg/zh-cn_image_0000002658926573.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9FE1C0EF929F25D0E8165AC91D02B829952EDD545119871E02D6C7F5E2A102 "点击放大")
 
 ## 背景知识
 
@@ -166,7 +166,7 @@ struct FlexPage {
 
 效果图展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/SVTCZWFnQlqhopEd_L-crg/zh-cn_image_0000002658806631.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96611EF2D8E1174283DE10F2AB5830354CBEE9CFA7681ED97B84D673FE25FF8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/SVTCZWFnQlqhopEd_L-crg/zh-cn_image_0000002658806631.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4586ADEF8C9EC43151CBC31F5A9678B0BF002470B0823EC1E59F2AB11C5AD737 "点击放大")
 
 ## 常见FAQ
 

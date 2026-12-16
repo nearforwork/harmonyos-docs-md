@@ -19,7 +19,7 @@
 
 在开始播放音频前，获取系统的输出设备信息并展示。当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/q2XLvj7XTICv1Vljow0L2w/zh-cn_image_0000002829204769.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD135C65C60A7E7CFA6E2CFA882DCFA73EFA85A4DC7B99C27B1F6D7764AD5BEB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ALlB5uc2TB2zPzXXicSgvg/zh-cn_image_0000002806946816.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E57ABBBF9C1764DC8B7302A87A40DFAC368889D02BF7574D06A348EB8BB726F "单击放大")
 
 ### 实现原理
 
@@ -27,7 +27,7 @@
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/T2BsQcZKS8CHO5maKLGKWA/zh-cn_image_0000002800524956.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB7E176CF6FC0C294E15E603692FCF698FA92388A100D763BFDCA381614AB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/P2XWYdb1Q7yTgdJQFGypCA/zh-cn_image_0000002807106730.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=448DB082FBCBA47B86A590CE60482AD62DDCD54533A537F405F689B2F380E7B8)
 
 ### 开发步骤
 
@@ -181,7 +181,7 @@
 
 音频流类型对输出设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输出设备。例如音频流类型是STREAM_USAGE_VOICE_COMMUNICATION时，系统使用听筒作为音频输出设备。为了提升交互的灵活性，应用可以提供主动切换播放设备的交互入口。下图中底部右侧的按钮，用于展示系统组件的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EgB1fiN0T5iVKfvBD7PsMw/zh-cn_image_0000002829084825.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=169FCCB07549E79C28FA9CD8229210F196E56388E44B693755D3AB5480DFC3F7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/hJH83_NqQ2GSITBZCXOwnA/zh-cn_image_0000002835386469.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0F16A5F10AEA79762243D611E9721839AC8A8A1CFAE8DB64EF4CC625DE0BAA "单击放大")
 
 ### 实现原理
 
@@ -189,7 +189,7 @@
 
 ### 开发步骤
 
-1. 使用[avSession.createAVSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession。通过[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)区分不同的使用场景，audio表示音乐播放，voice_call表示语音通话。
+1. 使用[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession。通过[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)区分不同的使用场景，audio表示音乐播放，voice_call表示语音通话。
 
    ```screen
    // Create AVSession.
@@ -222,7 +222,7 @@
 
 当应用不希望用户通过系统组件手动切换输出设备时，可以使用AudioRenderer API实现设备的切换。例如在应用需要根据使用场景自动切换输出设备或自动设置不同的默认设备时。下图中底部右侧的按钮，在不选择AVCastPicker系统组件时，用于展示AudioRenderer API的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dRIu-78wTsGv5GEPJ6LKKw/zh-cn_image_0000002829204767.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E90819870DB23569C11C2F5A1DFAF67C8C8D8C7301F122B133C5BF72BA23A3A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8IJBy81nSkygI3ZPdM7u-w/zh-cn_image_0000002807106728.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CCA736ED1AC1A91F3FED3FD255E37D0D9FB59DE74F7770D1296C11616522F2 "单击放大")
 
 ### 实现原理
 
@@ -230,7 +230,7 @@
 
 ### 开发步骤
 
-1. 通过[createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建AudioRenderer实例。
+1. 通过[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建AudioRenderer实例。
 2. 使用[setDefaultOutputDevice()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setdefaultoutputdevice12)切换输出设备。通过[DeviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#devicetype)参数指定输出设备。
 
    ```screen
@@ -250,7 +250,7 @@
 
 当系统出现音频输出设备的上下线、用户主动切换设备、设备抢占或设备选择策略变更等场景，导致音频流输出设备变更时，应用可以根据需要做出对应的处理。例如，在音乐播放过程中摘下耳机，输出设备将从蓝牙耳机切换至手机扬声器，此时应暂停播放，以避免音乐外放。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/1X0MAncKSmWlGd8hF7w9Mg/zh-cn_image_0000002800684906.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE298B7EAB13AAFCEF673ED42E3C92BA667DF908D476923B6E1E73F14A0B14D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/baEmonoFS4iFYT6HHt-WrA/zh-cn_image_0000002835546439.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3441430C13A98A888AB29D9C9C8AB31871259C598B60435388A3E20456A0E90 "单击放大")
 
 ### 实现原理
 
@@ -307,7 +307,7 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#section914181801319)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool (音频池)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tGx6TTdvQiClr8ViigHT2g/zh-cn_image_0000002829084821.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE93E757A9FCEECFB4973EB2E1701650E538790A451109CB59852BE44448138 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/E6blzsQeSkSv4qTudIvi4w/zh-cn_image_0000002806946814.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3FD13C79981B44ABC08ABB6E562AE2DD172BA7DF4ACB20DDA1C4F974789005 "单击放大")
 
 ### 实现原理
 

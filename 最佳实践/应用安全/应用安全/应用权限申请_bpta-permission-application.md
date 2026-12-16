@@ -59,7 +59,7 @@
 
 * 实施策略：如果用户拒绝了某项权限申请，应用不应再次弹窗请求该权限。应在页面的适当位置添加明确的提示，指导用户开启权限或退出当前需要该权限的场景，直到用户重新触发时再引导其完成授权。例如，权限申请被拒绝后，按钮上方显示提示文字，具体效果见下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9L7OXk5sSRi85_Zkl4cvgw/zh-cn_image_0000002829343167.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC74C9B606E1EEFC7A1306DF1F7BC6D5FED72446D0EE7DBC8DB2B0EF8EAA8D11)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/bszgkBR7SK6qBApm5_GsfA/zh-cn_image_0000002807328738.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7970FE1D761549317B8F5C20A2D41739F3A8BFB9B2C76FB678BAEA1FAFF1CD)
 
 ## 明确声明原因
 
@@ -77,7 +77,7 @@
 
 * 尊重用户：强调信息保密性和安全性，体现应用诚信和责任感。
 
-以下是一些正反例来说明如何按照规范填写权限声明原因了，详细内容可参考指南[reason字段的内容写作规范及建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions#reason字段的内容写作规范及建议)。
+以下是一些正反例来说明如何按照规范填写权限声明原因，详细内容可参考指南[reason字段的内容写作规范及建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions#reason字段的内容写作规范及建议)。
 
 **正例**
 
@@ -89,7 +89,7 @@
 
   解释：此示例清晰地说明了应用为何需要位置信息（展示您的当前位置信息），并承诺了信息的使用范围及用途（仅用于本应用的展示），确保了信息的保密性，符合规范且易于用户理解。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4VSFoxevRCWgLsYP4wpiSg/zh-cn_image_0000002800943242.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=86224B9668CCE8FD0B3D14C4BAB4A68BEDE8A3454F340B28831BCA160F374343)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/YppkjuqLTWG6QxwpwdsmOA/zh-cn_image_0000002807168806.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3888CC3369920A1A12F3E7D43A6E9153AD189A231696C0801A65F412519FA74C)
 * 正例2
 
   权限：相机
@@ -134,11 +134,11 @@
 
 3. 不允许：点击后应用无法获取该权限，且再次调用requestPermissionsFromUser()方法无法拉起该权限设置弹框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/GWncbvK4RWeOYrZ-xYLkNA/zh-cn_image_0000002800943242.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F8EC3C876F405B5C3641F3BF67AD8DB7A93D43EC67710933E56C132644E403)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/aIT4bHzzThaFFK7853tDVA/zh-cn_image_0000002807168806.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B0A794F50056BC7F4E0A45CA524851021265B946EE84EFABAD928A58AADF9E)
 
 具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/717-hJjFRHCE9fLpoklTYg/zh-cn_image_0000002800783312.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=809EC23A1074C23E84B2AF57B9D12270DCC5AA20147BD4851CB9E7BCB890A34C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/HUOpXgAIS1yVFbtjrO-eNw/zh-cn_image_0000002835608443.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CA61D673614FAACB98E2A1399469E18B2EB87F78BA4360A9FCFA4D39FE4C3B)
 
 **示例代码**
 
@@ -244,7 +244,7 @@ private openPermissionsSetting(): void {
 
 用户可以在系统设置中，打开超级隐私模式或者关闭相机、麦克风、位置的全局开关，此时，即使应用已经被授权相关权限，也不能完成访问目标的操作。应用需要检测到这种状态，并通过适当的方式（如拉起全局开关的弹窗或一段描述性文字引导用户开启全局开关等）来提醒用户并辅助开启对应的全局开关。所以需要在调用接口前判断全局开关是否被关闭，如果全局开关被关闭，则需要调用[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)方法来打开它，之后才能继续调用所需的接口，具体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Oj7e7hGMQKGnEAxPf8JKkQ/zh-cn_image_0000002829303115.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E62252D9A2F85E7726B8F3AEF90899FEE39A19992A3CCA791861763F5AAB320)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ia3XYNG2Q-iJV574M8bCbg/zh-cn_image_0000002835448455.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7616362EDB727EE1F687DB0A0F6758899A214EC7DC39CF41879FD135CF2ACFEC)
 
 以下为判断各全局开关是否打开的方法：
 

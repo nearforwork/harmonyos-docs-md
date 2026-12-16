@@ -13,20 +13,20 @@
 
 |场景名称|描述|实现方案|
 |:---------------------------------|:-------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[基础播控](#section169581112135319)|视频资源的加载、播放、暂停、退出等操作。|使用[AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)接口实现。|
+|[基础播控](#section169581112135319)|视频资源的加载、播放、暂停、退出等操作。|使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)接口实现。|
 |[跳转播放](#section1897734041617)|滑动进度条精准跳转到指定时间进行播放。|使用[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)组件实现进度条，在其onChange()回调中触发进度调节。|
-|[静音播放](#section15152110181715)|点击按钮设置静音播放。|使用AVPlayer的[setMediaMuted()方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#setmediamuted12)控制静音状态。|
-|[循环播放](#section09619253174)|视频播放结束后会从初始位置再次播放。|通过在prepared状态下，设置视频播放器AVPlayer的[loop属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#属性)值为true，实现视频循环播放。|
-|[窗口缩放模式设置](#section18974144910175)|设置窗口缩放模式体验不同的缩放效果。|通过设置AVPlayer的[videoScaleType属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#videoscaletype9)设置窗口缩放模式。|
-|[点击按钮选择倍速](#section1333481316184)|可以通过[点击按钮选择倍速](#section1333481316184)或者通过[长按手势调节倍速](#section364983943913)。|使用AVPlayer的[setSpeed()方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#setspeed9)设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture)实现长按倍速。|
-|[音量设置](#section74003157187)|可以滑动屏幕调节音量。|使用[音量面板](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avvolumepanel)显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)实现调节音量。|
-|[字幕挂载与切换](#section627701016296)|视频下方显示字幕。|使用AVPlayer的[addSubtitleFromFd()方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#addsubtitlefromfd12)设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#reset9-1)重置播放实现切换字幕。|
+|[静音播放](#section15152110181715)|点击按钮设置静音播放。|使用AVPlayer的[setMediaMuted()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#setmediamuted12)控制静音状态。|
+|[循环播放](#section09619253174)|视频播放结束后会从初始位置再次播放。|通过在prepared状态下，设置视频播放器AVPlayer[属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#属性)下的loop值值为true，实现视频循环播放。|
+|[窗口缩放模式设置](#section18974144910175)|设置窗口缩放模式体验不同的缩放效果。|通过设置AVPlayer的[videoScaleType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#videoscaletype9)属性设置窗口缩放模式。|
+|[点击按钮选择倍速](#section1333481316184)|可以通过[点击按钮选择倍速](#section1333481316184)或者通过[长按手势调节倍速](#section364983943913)。|使用AVPlayer的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#setspeed9)方法设置倍速。通过添加按钮和弹窗实现通过按钮调节倍速；通过给组件绑定[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture)实现长按倍速。|
+|[音量设置](#section74003157187)|可以滑动屏幕调节音量。|使用[AVVolumePanel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avvolumepanel)显示音量，通过给组件绑定[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)实现调节音量。|
+|[字幕挂载与切换](#section627701016296)|视频下方显示字幕。|使用AVPlayer的[addSubtitleFromFd()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#addsubtitlefromfd12)方法设置外挂字幕资源，并通过AVPlayer实例注册字幕回调函数[on('subtitleUpdate')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#onsubtitleupdate12)；通过切换字幕资源并使用AVPlayer的[reset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#reset9-1)方法重置播放实现切换字幕。|
 
 ## 基础播控
 
 ### 场景描述
 
-通过[AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-playback)实现核心视频播放控制能力，包括视频资源加载、播放、暂停、停止及退出等操作。
+通过[AVPlayer](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/media-kit-intro#avplayer)实现核心视频播放控制能力，包括视频资源加载、播放、暂停、停止及退出等操作。
 
 ### 实现原理
 
@@ -52,7 +52,7 @@
 
 进度条是视频应用的一个基础能力，可以通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/MPNt6pBWT_Wf3wtIGND96Q/zh-cn_image_0000002800685176.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D3D203A59B630F8DC0DE77600AABD555EC893720D182E3CE76D4080D358C57 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jhX4HLIXRa6vztskifVUTw/zh-cn_image_0000002835546787.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCEC1B45450233902A0CDA6F04FCEF3665E3D01AAE615BD8AF77D30FC15CC4F "单击放大")
 
 ### 实现原理
 
@@ -98,7 +98,7 @@ Slider({
 
 通过界面按钮快捷切换视频播放静音状态，实现一键开启或关闭静音，提升媒体播放的交互便捷性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/04290jWoQYqWiXYp8WuigQ/zh-cn_image_0000002829205037.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=70259A5504CF53DB81E4D3F65CCC68E7E60D76BD5F52963C85F62AB835FC5009 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TGdrsGVrRRaK4erOz44yzw/zh-cn_image_0000002807107072.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0082E650B47BB4F833E414AF3571682A377EA62F846A580AF188451E2E89D062 "单击放大")
 
 ### 实现原理
 
@@ -188,10 +188,10 @@ this.avPlayer.on('stateChange', async (state) => {
 点击按钮即可弹出设置弹窗，可选择"拉伸至与窗口等大"模式，视频拉伸至与窗口等大，适合需要充分利用显示区域且对比例变化不敏感的场景；选择"缩放至最短边填满窗口"模式，视频将保持原始宽高比并以最短边为基准进行缩放，适合需要保持画面比例不变的场景。
 
 **图1**拉伸至与窗口等大模式   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/SSTjWARaR1WjtoEC_6vt5A/zh-cn_image_0000002829085095.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCA8226544DAD9C9B63CD0327A8155C62310F1F0849D195AE1428B162D54726 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BZa22SPxRqqpJscjJtqrSg/zh-cn_image_0000002807107068.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=542A0AE869DADF50E3E66731D9EECB98F575908D29943F6D32BD9E25855AEB61 "单击放大")
 
 **图2**缩放至最短边填满窗口   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/haM-aDwnQtWjVBStpyCovA/zh-cn_image_0000002800685172.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9496A9CB0839341A185E7140C54D72C792EC7F53C9E6355C7BFAB11EFE384B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/I5s_puijSwKTq1lWUxMQkg/zh-cn_image_0000002835386817.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=049E1D3BCE29D51E1A107713C41B1FE09175E1B92ACA7506C80F426EC4664625 "单击放大")
 
 ### 实现原理
 
@@ -276,7 +276,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 通过点击按钮选择预设倍速实现倍速设置，为用户提供灵活的视频播放速率控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/u9Xa_9krQWSQ73eG38nTOA/zh-cn_image_0000002829205035.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F4BC4176AA478F27B657726ECEA1FD581DCC317B678AA236B6A1D7C6787E4A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/DyUnQX90SaKC7CzcRg30GQ/zh-cn_image_0000002806947162.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE913AA91218CAD8DAA85E1EB69B32CCFA84EB9E0E5F2125628B08E793A29651 "单击放大")
 
 ### 实现原理
 
@@ -392,7 +392,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 滑动调节音量是一项非常实用的功能，它允许用户在不离开视频播放界面的情况下快速调整音量，以获得更好的观看体验。该功能位于窗口左侧，通过上下滑动手势即可调整音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WQialRiMSTGjcKeBtLgf3Q/zh-cn_image_0000002800525222.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DCBE66A40B5B565D293F7284C6975EF752D1E34437C230EA999704096D15C7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/D6NfVvoaQ8SloyM_LnimFg/zh-cn_image_0000002807107082.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=22480FAB26A579DEDD521D1ACE4C48A0E35FBF4A654519C44C6E45ED358E4424 "单击放大")
 
 ### 实现原理
 
@@ -455,7 +455,7 @@ this.avPlayer.on('stateChange', async (state) => {
 
 在视频播放前，用户可设置外挂字幕文件，字幕将精准同步显示于视频画面下方，并可以通过按钮切换字幕语言，提升观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/3hrLPYyaT3Wy5xRLmZrngw/zh-cn_image_0000002800525224.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=15CC43241B3989B69EBDDF20FBEE7A407DC119DED1A20AC3839BF675F7A6E41A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Wqh8Ej8FQrW4Z9enRjI3Jg/zh-cn_image_0000002835386813.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93EBC8D29D95E186352A585D3E2E04B7FA9C6BC4C5F25E610A1F150274DED57 "单击放大")
 
 ### 实现原理
 

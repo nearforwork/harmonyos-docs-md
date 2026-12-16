@@ -20,17 +20,17 @@ Image($r('app.media.icon_toast_warning'))
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zu8LyCtOQvm44aOtFsvO0w/zh-cn_image_0000002628601520.png?HW-CC-KV=V1&HW-CC-Date=20261214T021114Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B645A8343C8FCC90E47D582CDC63CC9F0F41B99877CADBEDED0C45F820EEAAD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zu8LyCtOQvm44aOtFsvO0w/zh-cn_image_0000002628601520.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D29966BAE4028075F7E231204818CBF402193A7C4C2676375AB976DD71D790 "点击放大")
 
 ## 背景知识
 
 在计算机图形学中，每个像素由四个维度的数据构成，可表示为四维向量：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/YwXAYn9RTo-tkBmafwWR2A/zh-cn_image_0000002658840793.png?HW-CC-KV=V1&HW-CC-Date=20261214T021114Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19DF27D1903766E76ED8CD5174DFB289DF8EBBDCC6E116B113490DD98EEB539 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/YwXAYn9RTo-tkBmafwWR2A/zh-cn_image_0000002658840793.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=680B1777B7AE9BFC29E6BCFD60371FE538D963B704C3485758C8DEC7D31B6F7B "点击放大")
 
 颜色矩阵本质是执行以下运算的线性变换器：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/3PQLsJCERvO9ta_euY8szg/zh-cn_image_0000002628761416.png?HW-CC-KV=V1&HW-CC-Date=20261214T021114Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC22CA94E4630F7CEFFF5082F696311285414E7586B69DB7A279C66862C94668 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/3PQLsJCERvO9ta_euY8szg/zh-cn_image_0000002628761416.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D52189BDA251AEACAD82F76DB7A048F9BA17069DAD6E13409C082DA00BF8BE "点击放大")
 
 颜色矩阵M的参数语义：
 
@@ -54,7 +54,7 @@ A' = m30*R + m31*G + m32*B + m33*A + m34
 
 **纯色替换矩阵**：将图像转换为目标色（如#2196F3）需满足：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_ofu9dqmRt-xdVNCSoTVtA/zh-cn_image_0000002658960741.png?HW-CC-KV=V1&HW-CC-Date=20261214T021114Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FF285A1644D7E81E06EE2643992A58FBDE18B148858277543BAA7B8D065FBC8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/_ofu9dqmRt-xdVNCSoTVtA/zh-cn_image_0000002658960741.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=572C19E471F01229AF7EF56FA1298F126FCE34EB12FCA39A08B4F97EDABADC4C "点击放大")
 
 对应矩阵：
 

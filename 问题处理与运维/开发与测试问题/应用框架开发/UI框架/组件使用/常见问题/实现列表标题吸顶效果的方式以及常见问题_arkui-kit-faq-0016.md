@@ -59,7 +59,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BRqOskCKSUugQ1r2ECHJVQ/zh-cn_image_0000002800404480.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FE8AB390570B59AFEF1D65F5FC404162318DEB2844A0F5D84D78BBC2C6CF4D3 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BRqOskCKSUugQ1r2ECHJVQ/zh-cn_image_0000002800404480.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4524AC9430990695B01AA9465BACCDAB77D7503D88CE48BD3B07C5F09FB142 "点击放大")
   2. 方案二：自定义标题的吸顶实现。若要实现Tabs页面切换效果，需要自定义页面切换逻辑。 参考上文中方案一，示例代码如下：
 
      ```ts
@@ -113,7 +113,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/V-YVUfIMTgCCU1t5YWIkWQ/zh-cn_image_0000002800244582.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F02FCBAB5DB65AB83ACA3AF541A21EE75843CC01AB51C50F07219C7BB4750AA "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/V-YVUfIMTgCCU1t5YWIkWQ/zh-cn_image_0000002800244582.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7C8FB6EE8AFC1303D093F1BC5DF8AD259528F094690A2D6FF097C7BC91F050D "点击放大")
 
 
 * 单标题滚动嵌套吸顶效果：
@@ -203,7 +203,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yoVTEJa5RtKam4hCnXFP7Q/zh-cn_image_0000002828804601.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=F796FCC5B5625236D581F019831E6359F6BF0ED1D241C2FC4529689D955E54F1 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yoVTEJa5RtKam4hCnXFP7Q/zh-cn_image_0000002828804601.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=65AFC525296B223AB8691BCA849CFCA9ABFC992CADC0AD3438439E074FCD5599 "点击放大")
      > 说明
      >
      > 自定义标题的实现方式，此处主要讲解滚动组件嵌套实现方式。若是想要以自定义标题实现滚动嵌套吸顶效果，滚动组件的父组件一定要设置高度限制为100%，若不设置高度限制，父组件自适应高度会导致吸顶失效，可详见下文中"多标题滚动嵌套吸顶效果"的方案一，其内第一个标题为自定义标题，及其父组件高度注释。
@@ -325,7 +325,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qafF9zx3RuCLFQOoHZF8PA/zh-cn_image_0000002800244792.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC1726DC74D0E88C3534D97FA792455D8827A5F2D91BD5FE9AD473C764BB784 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qafF9zx3RuCLFQOoHZF8PA/zh-cn_image_0000002800244792.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F2466F95F766FEB7B978BFD04523558D4B4D35A629BE7FA3DDA14D708FEC7C "点击放大")
 
 
 * 多标题滚动嵌套吸顶效果：
@@ -455,7 +455,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dZodZtVtSVCsXbUp5kBXMA/zh-cn_image_0000002800244830.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=69CB0B5785259A88318CEB8C93275881007675E4D51AFC02F3E3BF77549F9E22 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dZodZtVtSVCsXbUp5kBXMA/zh-cn_image_0000002800244830.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD5C39013C98B5534A0DFF33F9054BFBD6C2E743C30AB8E3ACB625084BBB352 "点击放大")
 
 
   2. 方案二：通过List组件的sticky属性，实现吸顶效果。 常见场景一：header吸顶和footer吸底，该方案仅适用于List组件，具体实施方案参考官方示例：[吸顶/吸底](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitemgroup#示例1设置吸顶吸底)。
@@ -559,7 +559,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bH4pa_qHTku6uw4suqSrgw/zh-cn_image_0000002828964669.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=933C73C472CF041F3B6113B2CAA6DDE0B8B1222F40D9D83FFA9A24305DBA4966 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bH4pa_qHTku6uw4suqSrgw/zh-cn_image_0000002828964669.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEAFA412CC23125AC24317B9DEFCA90847DDB1679D0DF37F75BF7A48AA53562C "点击放大")
 * 二级标题滚动嵌套吸顶效果： 第一层吸顶用Scroll嵌套List实现，第二层是利用ListItemGroup的sticky属性实现，示例代码如下：
 
   ```ts
@@ -660,7 +660,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mufG1hQOS9WR3GleAwjQFA/zh-cn_image_0000002828964759.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A13CA758B0F2AE4D6A422F01F70D79B5604D4E9C9505213286DE6A10859A24A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mufG1hQOS9WR3GleAwjQFA/zh-cn_image_0000002828964759.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8E6AEC52CA410CEC1B1B4231D53374C6C1E94D8684FBEDD200D23914C3CBB7 "点击放大")
 
 * 动态控制二级标题滚动嵌套吸顶效果： 在List组件onDidScroll方法里判断索引为2的组件滚动偏移量，动态调整Header1的position属性和List组件的contentStartOffset属性，示例代码如下：
 
@@ -776,7 +776,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ibVsUkHjSDO4ZD3w9fkB0w/zh-cn_image_0000002828804943.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9B0D15128A12B88F10FCCCA4BEC85AF047DE830ED3AD844396CA4089C74724 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ibVsUkHjSDO4ZD3w9fkB0w/zh-cn_image_0000002828804943.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C5ABA5D20A69A023C93C85CE241088D6162ED7A52F8A84019836481D750748 "点击放大")
 
 **Q：还有其他组件能实现吸顶效果吗？**
 

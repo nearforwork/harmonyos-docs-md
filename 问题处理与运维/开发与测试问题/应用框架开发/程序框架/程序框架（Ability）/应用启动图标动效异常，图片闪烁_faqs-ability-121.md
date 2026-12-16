@@ -4,7 +4,7 @@
 
 应用启动时先短暂显示启动图标，再显示启动页上的图片，两个图片切换时有闪烁的问题，动效异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ORrwFSH-SMSjaRAovOAo4Q/zh-cn_image_0000002628789132.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=935659171E62D7943648EBB008906AEC97C4137C3140D72D03FD56BCDB6EBEEE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ORrwFSH-SMSjaRAovOAo4Q/zh-cn_image_0000002628789132.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=558F06CCC4C898CAC2D13AD5DBBDD3BA8CA27BF38F8E303CE3C9F15C453D5359 "点击放大")
 
 ## 背景知识
 
@@ -172,5 +172,5 @@ src/main/resources/base/profile/router_map.json:
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/wgrfwTAQSHmgtwBc4__76Q/zh-cn_image_0000002658988443.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D677BEC8C58B21C41C2687DA26E8839DD505CF40F13D3B7AD965AEF41472CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/wgrfwTAQSHmgtwBc4__76Q/zh-cn_image_0000002658988443.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC9FF283ADECCA8C1F6B8FBDEF8784B79C4515A1421E5AA22B0B5B27D46F367 "点击放大")
 

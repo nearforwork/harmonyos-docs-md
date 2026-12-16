@@ -24,28 +24,40 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
 
 ### 查看基本信息
 
-1. 进程号 故障日志中搜索"Pid"可获得。
+1. 进程号
+
+   故障日志中搜索"Pid"可获得。
 
    根据进程号可以查找对应进程的栈信息、在流水日志中过滤出对应进程的日志输出等。
-2. 故障类型 故障日志中搜索"Reason"可获得。
+2. 故障类型
+
+   故障日志中搜索"Reason"可获得。
 
    根据故障类型可以参考对应类型的检测原理和故障检测时长。
-3. 故障上报时间点 故障日志中搜索"Fault time"可获得。
+3. 故障上报时间点
+
+   故障日志中搜索"Fault time"可获得。
 
    请注意日志中多处"TIMESTAMP"字段的含义，代表着故障形成过程中中间重要节点的时间，正常场景下与故障上报时间点接近，但是特殊的，当故障形成时由于种种系统原因导致阻塞，可能存在一定的时间误差。
 
    而"Fault time"字段最接近故障上报时间点。
-4. 前后台信息 故障日志中搜索"Foreground"可获得。
+4. 前后台信息
+
+   故障日志中搜索"Foreground"可获得。
 
    该字段表示应用发生故障时所处前后台状态。
 
    值得注意的是，APP_INPUT_BLOCK 用户输入响应超时，事件能够分发到应用上，所以应用必为前台状态。
-5. 故障检测时长 该信息可从故障类型和前后台信息推理得出。
+5. 故障检测时长
+
+   该信息可从故障类型和前后台信息推理得出。
 
    对于THREAD_BLOCK_6S事件，当应用处于前台时，检测时长为6s；当应用处在后台时，由于不直接与用户交互，其对主线程阻塞判断有所放宽，其故障检测时长为21s。
 
    对于LIFECYCLE_TIMEOUT事件，可以从MSG的reason部分获取是哪种生命周期超时，参照表格获取其对应的故障检测时长。
-6. 故障检测时间区间 该信息可从故障上报时间点和故障检测时长推理得出。通过故障时间点往前推故障检测时长可得到故障发生的具体时间。
+6. 故障检测时间区间
+
+   该信息可从故障上报时间点和故障检测时长推理得出。通过故障时间点往前推故障检测时长可得到故障发生的具体时间。
 
    区间为：【故障上报时间点 - 故障检测时长，故障上报时间点】
 
@@ -171,7 +183,7 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
    # 11 at query (entry/build/default/cache/default/default@CompileArkTS/esmodule/release/datamanager/datawrapper/src/main/ets/database/RdbManager.ts:188:1)
    ```
 
-   堆栈显示等锁卡死，通过反汇编获取对应代码行，排查其他线程栈和代码上下文锁的使用解决故障，请参考：[通过SDK llvm-addr2line工具定位行号。](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way#li186453444512)。
+   堆栈显示等锁卡死，通过反汇编获取对应代码行，排查其他线程栈和代码上下文锁的使用解决故障，请参考：[通过SDK llvm-addr2line工具定位行号。](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-crash-cpp-way#li186453444512)。
 2. warning/block栈一致，卡在IPC请求
 
    ```screen
@@ -191,7 +203,7 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
    # 12 pc 0000000000034408 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+220)(f271f536a588ef9d0dc5328c70fce511)
    ```
 
-   通过IPC栈帧下面的业务栈帧，识别应用是通过什么接口进行IPC请求，识别对端是什么进程。需要结合binder调用链，确定对端阻塞没有返回的原因。参考：[查看binder信息](#section1743626572)。
+   通过IPC栈帧下面的业务栈帧，识别应用是通过什么接口进行IPC请求，识别对端是什么进程。需要结合binder调用链，确定对端阻塞没有返回的原因。参考：[查看binder信息](#查看binder信息)。
 3. warning/block栈一致，卡在某业务栈帧
 
    ```screen
@@ -210,7 +222,9 @@ hiappevent对外提供订阅系统卡死事件，可以查询卡死事件信息�
    ```
 
    结合trace进一步确认，排查是否为应用调用的单一函数内部逻辑执行超时，例如：某函数内执行复杂计算。
-4. 瞬时栈，warning/block栈不一致 表示两个时刻是在线程的运行过程中抓取的栈信息，此时进程未卡死，属于线程繁忙场景。
+4. 瞬时栈，warning/block栈不一致
+
+   表示两个时刻是在线程的运行过程中抓取的栈信息，此时进程未卡死，属于线程繁忙场景。
 
    warning栈：
 
@@ -287,7 +301,9 @@ binder信息抓取时机：存在半周期检测的故障类型是在warning事�
    以上示例为参考：从故障进程的主线程出发，存在35854:35854 -> 52462:52462 -> 1386:0的调用链关系。
 
    结合对端进程堆栈信息排查对端阻塞原因。
-2. 线程号为0 表示该应用IPC FULL，即应用的ipc线程都在使用中，没有空闲线程分配来完成本次请求，导致阻塞。例如上面示例中的1386进程
+2. 线程号为0
+
+   表示该应用IPC FULL，即应用的ipc线程都在使用中，没有空闲线程分配来完成本次请求，导致阻塞。例如上面示例中的1386进程
 
    ```screen
    pid      context      request       started       max       ready  free_async_space
@@ -306,14 +322,18 @@ binder信息抓取时机：存在半周期检测的故障类型是在warning事�
    可以看到此时1386进程处于ready态的线程为0，验证了上述说法。 此情况说明该进程的其他ipc线程可能全部被阻塞了，需要分析排查为什么其他ipc线程不释放。常见场景为：某一ipc线程持锁阻塞，导致其他所有线程等锁卡死。
 
    另一种情况为free_async_space消耗殆尽，导致新的ipc线程没有足够的buffer空间完成请求。值得说明的是，同步和异步请求都会消耗该值，常见场景为：某短时间段内大批量异步请求。
-3. waitTime过小 waitTime表示的是本次ipc通信时长，如果该值远小于故障检测时长，有理由确定本次ipc请求并不是卡死的根本原因。
+3. waitTime过小
+
+   waitTime表示的是本次ipc通信时长，如果该值远小于故障检测时长，有理由确定本次ipc请求并不是卡死的根本原因。
 
    一种典型场景是：应用侧主线程在短时间内多次ipc请求，总请求时长过长导致故障。
 
    排查方向：
    * 单次请求是否在预期时长内（例如：规格在20ms的请求接口异常情形下达到1s），排查该接口性能不达预期的原因。
    * 应用侧频繁调用场景是否合理。
-4. 无调用关系，而栈却为ipc栈 确定是否为瞬时栈，即warning/block栈是否一致，可能场景是：warning为ipc栈，block栈为其他瞬时栈，表明抓取binder时ipc请求已经结束，本次ipc请求耗时并不长。
+4. 无调用关系，而栈却为ipc栈
+
+   确定是否为瞬时栈，即warning/block栈是否一致，可能场景是：warning为ipc栈，block栈为其他瞬时栈，表明抓取binder时ipc请求已经结束，本次ipc请求耗时并不长。
 
    需要提到的是：binder信息并不是在发生故障时刻实时获取的，有一定的延迟性；对于存在半周期检测的故障类型来说，binder抓取比较准确，绝大多数都可以在故障时间段内完成采集；而其他故障类型在上报存在延迟的情况下可能抓取到非现场binder。
 
@@ -323,44 +343,63 @@ binder信息抓取时机：存在半周期检测的故障类型是在warning事�
 
 DFX 相关打印：
 
-1. 故障上报时间点 搜索关键词"Start NotifyAppFault"确定流水中故障上报时间点。
+1. 故障上报时间点
 
-2. 后台检测（5次后上报） 搜索关键词"In Background, thread may be blocked in, do not report this time"，判断故障检测时长是否达到 21s。
+   搜索关键词"Start NotifyAppFault"确定流水中故障上报时间点。
+2. 后台检测（5次后上报）
 
-3. 抓栈（signal: 35） 搜索关键词"DfxFaultLogger: Receive dump request"获取故障抓栈时间点，结合故障上报时间点判断抓栈时机是否准确。
+   搜索关键词"In Background, thread may be blocked in, do not report this time"，判断故障检测时长是否达到 21s。
+3. 抓栈（signal: 35）
 
-4. 记录查杀原因 搜索关键词"hisysevent write result=0, send event [FRAMEWORK,PROCESS_KILL]"获取故障查杀原因，结合AppRecovery。
+   搜索关键词"DfxFaultLogger: Receive dump request"获取故障抓栈时间点，结合故障上报时间点判断抓栈时机是否准确。
+4. 记录查杀原因
 
-5. 应用退出 搜索关键词"is going to exit due to APP_FREEZE"获取应用退出时间点
+   搜索关键词"hisysevent write result=0, send event [FRAMEWORK,PROCESS_KILL]"获取故障查杀原因，结合AppRecovery。
+5. 应用退出
+
+   搜索关键词"is going to exit due to APP_FREEZE"获取应用退出时间点
 
    一种可能的场景：应用退出时还未完成抓栈，该情况下无法获取到栈信息。
 
    一般分析步骤：
-   1. 确定故障上报时间点
-   2. 推断故障检测区间
-   3. 判断该时间区间内应用主线程运行状态：
+
+   a. 确定故障上报时间点
+
+   b. 推断故障检测区间
+
+   c. 判断该时间区间内应用主线程运行状态：
 
    应用主线程日志完全无打应输出：卡死在最后日志打印的接口调用处
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/2mP9CfViTAmZcil674UAeA/zh-cn_image_0000002829086249.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0451EA91ABA3A8C257E220F3D8A3673C681E1E6FBEB78370E14A1590D1F2FFB)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1KrxuaYsSy-cUDMLhMgPkA/zh-cn_image_0000002800686330.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBEEB5CEEF693CEC180B13397184F8CD1B0E263A86FBB252C8A0540662705877)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YorqNf_RRyy6tiCHyfsczA/zh-cn_image_0000002835662701.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F799FF57D5BC689219769F864B9981780CE289F445995413B2249F42827565)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nFt27kJsRwSs32VdLJLgKQ/zh-cn_image_0000002835942703.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA33C4B4EAF7C521B24780941BDE374FF8453A6FE22FF8FBC80EB72ED0ED65B)例如示例：APP_INPUT_BLOCK 类型在07:24:08.167上报，应用主线程在07:24:01.581后就没有打印了，可排查是否为FormManagerService: [form_mgr_proxy.cpp(GetFormsInfoByApp:1128)]中的逻辑超时。
 
    应用高频打印输出同类日志：分析对应输出表示的场景及其合理性
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WfidSNi3TQ2Q7zPDqiyXwQ/zh-cn_image_0000002800686334.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC39D81DDAF8A394156EC48888002486826A6C15FF5C435F31EA952202C18855)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/tJp2DHJjRCKt_7GL1GQTLw/zh-cn_image_0000002807502710.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E4F9A8378897FFA4097AD957F51EF80965472160B942662C59A69A7A43EFB9)例如示例：进程在被杀死前在大量输出，对应的ImageEffect领域需排查此日志是否正常，是否陷入死循环或频繁调用场景。
 
 ### 结合trace信息
 
 当前应用冻屏获取trace仅支持log版本，请参考[查看log版本信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog#查看log版本信息)。trace规格及获取详见[hitrace](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hitrace)。
 
-1. 进程频繁执行密集任务超时 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/cBkxT9V0STqpaOxXJ5f5ug/zh-cn_image_0000002800526386.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9176E84132DE817E111C978EE385B1888F80D7AFFEBD70A71779951947362099 "单击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/8VWTuE85RwOshSXqO9FBAw/zh-cn_image_0000002800526382.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=938DFA805FB8A8EEB3C038C24B2418627354ABE04CD4212C1BC2A6351A7993DB)
+1. 进程频繁执行密集任务超时
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/xymviZyvSfOdEdJcoG2RdA/zh-cn_image_0000002807782702.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8DF986FBEEB5A8A8D22E101382B781CB3A93382C5B97FB44AE856A944F9E6F6)
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5UFW28XeSbmQokk0sC2CAw/zh-cn_image_0000002835662703.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=603571115D0598244538108AB21E25AA5050A5CF97E4FC6701A50B7781CF0C7F)
 
    示例为：PreviewArea::updateShotComponent（更新组件） -> ohos.animator （执行动画）-> 密集的动画执行过程达9.2s；
 
    线程繁忙地循环执行某业务，分析每一小段业务：
    1. 不符合业务场景（此处不应该频繁调用），分析业务代码，为何会循环执行；
    2. 符合业务场景，分析每一小段业务是否耗时超过预期，性能为何不满足设计规格；
-2. 进程执行某一任务超时 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/f6bwMaPzQj2WbDf-V96zHw/zh-cn_image_0000002800686338.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6458E67CC71CB801B4A53285A674E5D55BDA68FE2DBF1E7BF05F8A789FA2B040 "单击放大")
+2. 进程执行某一任务超时
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/KXW6Hk77T0iMYAPVqTg40g/zh-cn_image_0000002835942705.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97AC399B9C69D863DFCB24500865AEC9F24D57AFC97A1EE8FFEFFED873789B4)
 
    示例为：OHOS::AppExecFwk::FormMgrAdapter::GetFormsInfoByApp接口执行时长达到8s。
-3. 进程多段任务累积超时 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/BY4aKUfMTHCzj0XXuIKfTA/zh-cn_image_0000002829206199.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75CF0D05948D1D633E0E820B7A50C7D8D74061406A2A1480143DA05DF0B17AC "单击放大")示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
+3. 进程多段任务累积超时
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/P1FJVzuUQxKiD1bnw5f-Nw/zh-cn_image_0000002807502712.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A8C40A0B0E84BD74387845E9EB12E85FEE15BD83B851AD8F691570B9EF5471)示例中：三段任务累积到达6s超时，判断场景为屏幕旋转后页面动画超时。
 

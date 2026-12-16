@@ -74,7 +74,7 @@
 
      效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CLLg_K25QTqv3TKVvEt0vg/zh-cn_image_0000002680157833.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F204998DD88CA4028C01F6ABF04286E9B0B2807F60D7138DCEDC8589070B3F4 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CLLg_K25QTqv3TKVvEt0vg/zh-cn_image_0000002680157833.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA8E46EB71FEF9C07789E04DBF8FED89884A06634089CC1C27138F976115DB9 "点击放大")
    * 方案二：使用[requestPermissionOnSetting](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestpermissiononsetting12)拉起权限设置弹框。参考代码：
 
      ```ts
@@ -93,7 +93,7 @@
 
      效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ZI9Vr3kwS5eQ0SzkMUCkaA/zh-cn_image_0000002650238254.png?HW-CC-KV=V1&HW-CC-Date=20261211T092736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1CA203C5E9720FA7D791515F2C24C5BED6C70735BE8581AEAB8A12520372BB7 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ZI9Vr3kwS5eQ0SzkMUCkaA/zh-cn_image_0000002650238254.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=65149E42AE7AE72A60BF44C5D929601FE17EB02BEE3CF96C58F56211A869EB6A "点击放大")
 
 完整代码如下：
 

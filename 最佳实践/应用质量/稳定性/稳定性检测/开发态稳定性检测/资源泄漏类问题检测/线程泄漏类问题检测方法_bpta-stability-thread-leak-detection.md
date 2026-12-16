@@ -18,9 +18,13 @@
 
 如果不知道明确的复现步骤，可以尝试如下方法：
 
-1. 打开"开发者选项"，同时打开它下面的子开关"系统资源泄漏日志"；
-2. 在应用中调用HiDebug.setAppResourceLimit设置thread泄漏上限值，默认为700，如果想快速复现问题，建议设置成更小的值；
-3. 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。 说明
+1. 打开"开发者选项"，同时打开它下面的子开关"系统资源泄漏日志"。
+
+2. 在应用中调用HiDebug.setAppResourceLimit设置thread泄漏上限值，默认为700，如果想快速复现问题，建议设置成更小的值。
+
+3. 启动[DevEco Testing](https://developer.huawei.com/consumer/cn/deveco-testing/)工具进行稳定性测试，开发者可以选择应用探索测试，如果检测到异常，从工具中能获取到异常日志。
+
+   > 说明
    >
    > 需导入ohos.hidebug模块，该API从API version 12开始支持
 

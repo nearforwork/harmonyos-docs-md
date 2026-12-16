@@ -27,7 +27,7 @@ Timestamp:1970-12-07 10:27:48.228
 Pid:26984
 Uid:20010045
 Process name:xxx
-Reason:Signal:SIGSEGV(SEGV_MAPERR)@0000000000000004  probably caused by NULL pointer dereference
+Reason:Signal:SIGSEGV(SEGV_MAPERR)@0000000000000004  probably caused by NULL pointer dereference 额
 Fault thread Info:
 Tid:27270, Name:xxx
 #00 pc 0000000000022770 /system/lib64/libapp context.z.so(OHOS::AbilityRuntime::ApplicationContext::DispatchWindowStageFocus (std::__l::shared ptr<NativeReference> consts, std::__l::shared_ptr<NativeReference> consts)+152)
@@ -62,7 +62,7 @@ napi_env释放后仍被使用。
 
 核心崩溃栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_A-ZlP0WRtSvReKPwT4vig/zh-cn_image_0000002800526608.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEFF283E9C892C49D423CE5E50EEE7C79F455710CABE0606718189A52103E947)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/aEmK7t5ERiudvt2CuwZ3wA/zh-cn_image_0000002807782920.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2801C733FEFEFEDD5A309E076E60520996F2E9C44A160CE9FD6022C1E8D78DA3)
 
 ### 分析步骤
 
@@ -106,7 +106,7 @@ ipc在线程2中使用先前保存的env,出现崩溃
 
 崩溃调用栈如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/rs6Zpas6RdO6Wv4IJQuA0A/zh-cn_image_0000002829206427.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA17F86713DDB70112F95B2C39DBB4C43F477AAD52B7E3419FABF45D2783E81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/zmFWzqaASBeYhsGbTvP0hw/zh-cn_image_0000002835662921.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9EEE0972F508AA05284BF4A82A344E52C715EC0520EDC17EBBC2B06897D97C)
 
 ### 分析步骤
 
@@ -165,15 +165,15 @@ previously allocated by thread T0 (thread name) here: <- 内存申请的现场
 
 根据调用栈继续分析，JsiWeak析构或重置的时候会触发其成员（类型为JsiObject/JsiValue/JsiFunction）父类JsiType中CopyableGlobal被释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/h0jpY-CuT56r7ggfULwBsQ/zh-cn_image_0000002829206423.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BAAC9D74CA8D259451FE93421907B698764E4CFE5B83C1CA501E64D0A051A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/e7PeVtG7T36kZ6Qm5tyFbw/zh-cn_image_0000002835942923.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B448C99D86401B198B3F82511C332FCE482DB5ED3A354CB0ED39C68A36C26FE7)
 
 运行时在GC过程中IterateWeakEcmaGlobalStorage，会对无callback的WeakNode调用DisposeGlobalHandle操作，也对其进行释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/iEE8gj_yQ-2ENg3zhFJjGA/zh-cn_image_0000002829206421.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1962ADF179D20635845D56CD6C2782CF2F82F59C2631D4C79B070588EA7114F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/AEw8zUq_T_-CzlmwgagBKA/zh-cn_image_0000002807502930.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BA383BD935922EAE79D259EBF4121E82A1B9D3A34B01E3B7AE139A82007B18)
 
 对于同一个WeakNode，可能会存在两个入口释放。如果是GC过程中IterateWeakEcmaGlobalStorage先释放，因为无callback回调通知到JsiWeak进行清理，JsiWeak那边仍保存一个对已释放的WeakNode引用，即CopyableGlobal；当前面讲的WeakNode所在的NodeList被整体释放，JsiWeak处保留的CopyableGlobal再释放，就会存在重复释放内存问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3ZuRAn_sQHeRLJcFPyJ8wg/zh-cn_image_0000002800526610.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4129A1FFA214317C24AF9A6E9F31EB9897C24378718317C52D996BD99042550C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QxVxdevKT36nFQ-22yYJTQ/zh-cn_image_0000002807782922.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=32ED1D9A8285CA4E8F75E2C60D718C248F976878CD496D718E29C97F1FD91E77)
 
 ### 修复方法
 
@@ -233,7 +233,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
 
 static napi_value Get(napi_env env, napi_callback_info info)
 {
-    return g_Values; // 还在使用已经回收的内存，导致崩溃     
+    return g_Values; // 还在使用已经回收的内存，导致崩溃
 }
 ```
 
@@ -260,7 +260,7 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 
 ### 分析步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/gdGPwyxBSkeDpVhsQDDM7Q/zh-cn_image_0000002829206425.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0432009C36B0D436315E6788A0F1587DEBD90A692D946732887DE64F63772057)构造主动调用abort函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/GWh2Z9zGTKOKkZWb7woeRA/zh-cn_image_0000002835662923.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0538F5E97D865CE0A91EF614C8F79F54794A5A18518675FA2AB61539AEED8D77)构造主动调用abort函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
 
 除了调用abort函数外，C++中的另一个异常处理机制还包括assert函数，assert用于校验当前函数执行流程中的一些数据，校验失败进程会主动终止，分析问题的方法都是一样的。
 
@@ -277,7 +277,7 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/21nPILokThKG458dv9Uhqg/zh-cn_image_0000002800526612.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77CA641C1EE378A74274471BE103FD59AB001EDF29C6EE8C910374C8A22E85A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/yhgfknvLRvSdqKatIH48sg/zh-cn_image_0000002835942925.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E928670D0D3C6C7A3BB1493BC96AB67293C715C4C1FBAC2AEEF17448B2BAC0)
 
 ## 案例6：通过反汇编分析CppCrash问题
 
@@ -309,7 +309,7 @@ Tid:48552, Name:xxx
 ...
 ```
 
-### 分析步骤
+分析步骤：
 
 1. 根据pc寄存器地址找到对应的汇编指令，确定在哪条指令执行时发生崩溃。
 
@@ -428,16 +428,16 @@ Timestamp:2025-06-12 14:19:29.750
 Pid:540
 Uid:0
 Process name:./fpacl0
-Process life time:1s
-Reason:Signal:SIGILL(ILL_ILLPACCFI) @0x0000005615e449a8 <- Reason字段是ILL_ILLPACCFI
+Process life time:ls
+ReaSon:Signal:SIGILL(ILL_ILLPACCFI) @0x0000005615e449a8 <- Reason字段是ILL_ILLPACCFI
 Fault thread info:
 Tid:540, Name:fpac10.
 #00 pc 00000000000019a8 /data/kernel test/fpac10(main+84) <- 异常发生位置
-#01 pc 00000000000a1574 /system/lib/ld-musl-aarch64.so.1(libc_start_main_stage2+80) (aca211c0cbb78f65c624199913847e19)
+#01 pc 00000000000a1574 /system/lib/ld-musl-aarch64.so.1(libc_start _main_stage2+80) (aca211c0cbb78f65c624199913847e19)
 Registers: <- 寄存器信息
 x0:0000007fc581cad0 x1:0000007fc581cad0 x2:000000000000000c x3:0000000000006000
 x4:0000005615e46cfc x5:0000007fc581cadc x6:0000216f6c6c6568 x7:000000000000216f
-x8:00000005a00000000 x9:000000000000a51f x10:00000000ffffffe0 x11:ffffffffffffffd8
+x8:0 0000005a00000000x9：000000000000a51f xl0:00000000ffffffe0 xll:ffffffffffffffd8
 x12:0000007fc581c940 x13:0000005a193527ec x14:0000000000000001 x15:0000000000000000
 x16:0000005615e45cd8 x17:0000005a193cba80 x18:0000000000000000 x19:0000007fc581cb68
 x20:0000000000000001 x21:0000005615e44954 x22:0000007fc581cb78 x23:00000000000000e8
@@ -476,7 +476,7 @@ lr:0000005615e4499c sp:0000007fc581cac0 pc:0000005615e449a8
    ```screen
    0000000000001954 <main>:
    1954: d10103ff sub sP, sp, #64
-   1958: a9037bfd stp x29, x30, [sp, #48] 
+   1958: a9037bfd stp x29, x30, [sp, #48]
    195c: 9100c3fd add x29, sp, #48
    1960: 2a1f03e8 mov w8, wzr
    1964: b9000fes str w8, [sp, #12]
@@ -486,32 +486,35 @@ lr:0000005615e4499c sp:0000007fc581cac0 pc:0000005615e449a8
    1974: bo00008  adrp x8, 0x2000 <main+0x24>
    1978: f9464d08 ldr x8, [x8, #3224]
    197c: f9000fe8 str x8, [sp, #24]
-   1980: 910043e0 add x0, sp, #16 
-   1984: f90003e0 str x0,[sp] 
+   1980: 910043e0 add x0, sp, #16
+   1984: f90003e0 str x0,[sp]
    1988: f90oobff str xzr, [sp, #16]
    198c: d503201f nop
    1990: 10011b01 adr x1, #9056
-   1994: d2800182 mov x2, #12 
+   1994: d2800182 mov x2, #12
    1998: 9400003a bl 0x1a80 <memcpy@plt>
-   199c: f94003e1 ldr x1, [sp] 
+   199c: f94003e1 ldr x1, [sp]
    19a0: f9400fe8 ldr x8, [sp, #24]
    19a4: f85f03a9 ldur. x9. [x29, #-16]
    19a8: dac11128 autia x8, x9            <- 异常位置
    19ac: d03f0100 blr   x8
-   19b0: f9000fe8 str x8, [sp, #24] 
+   19b0: f9000fe8 str x8, [sp, #24]
    19b4: d503201f nop
    19b8: 10ff6c40 adr x0, #-4728
    19bc: 94000035 bl 0x1a90 <printf@plt>
    19c0: b9400fe0 ldr w0, [sp, #12]
-   19c4: a9437bfd ldp x29, x30,[sp, #48] 
+   19c4: a9437bfd ldp x29, x30,[sp, #48]
    19c8: 910103ff add sp, sp, #64
    19cc: d65f03c0 ret
    ```
 
-   1. 0x19a8地址对应的指令是autia x8, x9。autia是armv8.3芯片上的一个指针校验指令，第一个参数x8为函数指针，第二参数x9为用于指针校验的key值，key在编译时期自动生成。
-   2. 从崩溃日志中发现x8寄存器中的地址0x5a00000000是异常的，所以导致autia指令执行失败。
-   3. 向上查找汇编指令寻找x8寄存器的值怎么来的，发现0x19a0地址处ldr x8, [sp, #24]，x8寄存器值是从sp+24地址处加载得到，再往上查找发现0x197c地址处指令str x8, [sp, #24]，将x8的寄存器的值存入内存地址sp+24。
-   4. 排查0x197c到0x19a0地址之间是否有写栈内存的操作，排查发现memcpy函数第一个参数x0为sp+16，第二个参数x1为9056，第三个参数x2为12，即往a数组首地址sp+16拷贝12个字节内存。但a数组缓冲区大小只有8个字节，所以在拷贝时写入内存超过缓冲区边界，造成sp+24地址处内存值被非法改写，该地址处原本存的是函数指针。
+   a. 0x19a8地址对应的指令是autia x8, x9。autia是armv8.3芯片上的一个指针校验指令，第一个参数x8为函数指针，第二参数x9为用于指针校验的key值，key在编译时期自动生成。
+
+   b. 从崩溃日志中发现x8寄存器中的地址0x5a00000000是异常的，所以导致autia指令执行失败。
+
+   c. 向上查找汇编指令寻找x8寄存器的值怎么来的，发现0x19a0地址处ldr x8, [sp, #24]，x8寄存器值是从sp+24地址处加载得到，再往上查找发现0x197c地址处指令str x8, [sp, #24]，将x8的寄存器的值存入内存地址sp+24。
+
+   d. 排查0x197c到0x19a0地址之间是否有写栈内存的操作，排查发现memcpy函数第一个参数x0为sp+16，第二个参数x1为9056，第三个参数x2为12，即往a数组首地址sp+16拷贝12个字节内存。但a数组缓冲区大小只有8个字节，所以在拷贝时写入内存超过缓冲区边界，造成sp+24地址处内存值被非法改写，该地址处原本存的是函数指针。
 
 ### 修复方法
 

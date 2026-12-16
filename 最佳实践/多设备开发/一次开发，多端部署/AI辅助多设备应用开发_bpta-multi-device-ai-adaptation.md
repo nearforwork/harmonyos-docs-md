@@ -44,8 +44,8 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 |状态|直板机效果图|双折叠展开态效果图|平板效果图|
 |:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|使用AI Skill适配前|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/1A2oiWwMRnOWK-PyJ_b3Ug/zh-cn_image_0000002829205761.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF11C78876777236BE573A29557B65EAB6E1D31CEEF0B4A56F94DED56450CA4D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/XIp_T44lT0WzoOnTMwxUyw/zh-cn_image_0000002800525964.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=99613419043B19AD575AAE1A6339FAB1C16C918317BCFF03CEEAD4C63D9BF157)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/oR85KYiNT7y1KApALq1Afw/zh-cn_image_0000002829085819.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EF7FD836832A77F681835D5BCFD3B394BFCCA0E9920618BA95FDBB429DEADE)|
-|使用AI Skill适配后|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bFeTjspARH-YY52NhCZ8Uw/zh-cn_image_0000002800525960.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=919A3E98582B77B6F28AB0108C3464698E76940825940A78BDCCE4592B8B64D7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IrlC4mFST8mRodYxOlOTGA/zh-cn_image_0000002829205765.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A748CEDE6781A14EDBC69782A3A0FFD3B9642CA5C4AA75253A0CC79FA478CA69)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/_6R2fRiJRX-f_ROdV-coPg/zh-cn_image_0000002800685912.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5417FFDFFD8628D354F2EDE2D25E582C5D38DB777C58F2153B2E89D5917400E5)|
+|使用AI Skill适配前|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0qnOm0HbR5OmmQptazm9Eg/zh-cn_image_0000002835547659.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=91EC2D93050AB8C433B8ECA3B3A8EDB68002A9811401B7DADA8D4F5E9686E08B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/xEpcN-b6RWeCIO2pm0LN8w/zh-cn_image_0000002835547657.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=57BEEF459A01004AA7AF41EC4C1C71E17742EC8511CCAF83C292236CDD01E1D3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/qDhoR4cMRbiWFkfO9X7gWg/zh-cn_image_0000002835547665.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE3305B54AA6F9A6C465C75D88106862CD5152E2FAFA7B0F4B0CAF5D70BB805)|
+|使用AI Skill适配后|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/f8_2HQS9QG-tj42KJrSleg/zh-cn_image_0000002807107946.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11B8C01A66863DF16CC93DF07844353461A992AA316888BBF0A2F8F1E10425F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hGyElkfwRG2lk1K7Uy6uPQ/zh-cn_image_0000002806948030.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F946A0A8380712FC1BF81CB7346AEAC769B5E00D79A30932A08006202B4965)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/9u6xiraxQseQ_m1h2mVpVA/zh-cn_image_0000002806948024.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9B5588C802C98C37BD792111DD7F22F03EE70209C302A00705597A3CA59989)|
 
 ## AI适配多设备开发步骤
 
@@ -55,7 +55,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 1、使用DevEco Code作为AI工具，启动DevEco Code并选择[Agent模式](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-agent)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6CxUBKOXR56MvL_lOohG_w/zh-cn_image_0000002800685906.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE975AEDF814E56078BE4DD8269AA2D6759CE97F25E6AE6195D753BD410A5AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/niPL_51MRQaWvpz2C3qdng/zh-cn_image_0000002807107944.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4FE8661D71EBB00210EE17A51AEE8B49E76CE5C2935FF2561AD245C7450A02A)
 
 对于刚接触多设备适配的开发者，建议选择Build模式，通过自然语言描述需求，由入口Skill自动路由到对应的场景Skill进行处理，快速完成适配。
 
@@ -72,7 +72,7 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 
 具体放置流程可参考[创建自定义Skill](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-deveco-code-common-configure#section4684243316)，通过在DevEco Code对话框输入**/skills**可查看所有Skill，下图为多设备Skill配置成功的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/gdSnvf8HR06w0NOJcqt0rQ/zh-cn_image_0000002829085821.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C961D6BB256595A21D8B59482F0F71C24849BA8E85285A49F8ABDF94EFB8947B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/JP72pT4qTjqmvy2hCTv6YA/zh-cn_image_0000002807107938.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D2C15B13C918DD4BFFC34D36A92D6640BB3480D55B9C8548E523075A8202F3)
 
 3、在DevEco Code中用自然语言描述多设备适配需求。
 
@@ -84,19 +84,19 @@ HarmonyOS多设备适配Skill集是由1个总入口、6个专属场景Skill和1�
 * 所有设备应当实现窗口沉浸，并合理避让顶部状态栏和底部导航条。
 * 所有设备应当选择合理的窗口旋转策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Q75G8EPSSQGv1oE8uUqBkQ/zh-cn_image_0000002829205773.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B17B7D62332AF14DEA3E6EA47F140837EE0E9D233A24B2C641E39D4A903A5D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Pi-iJVcwQkap4HNYkdM6Tw/zh-cn_image_0000002835547655.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B75ECCE3B1665D63D5372F6617E8799C5AA7EF541F19C68C1A89DBB16C11FB)
 
 4、由AI自动完成多端适配代码的编写与修改。
 
 入口Skill自动分析需求，判定适配阶段，路由到对应的场景Skill，由场景Skill结合源码完成适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/nY4IIWc1QMaCjlCGgUgXxw/zh-cn_image_0000002829085823.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=672475ECCDF9D02844B7B3873501C1870215BA4619AE612F9823AE78BBC5389C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/HOUS03oHQiyIcdNvUMV0Eg/zh-cn_image_0000002835387687.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=768427BB86F201B4C04B49C3942306CA12C9B16DEAF9067F72B55AC6FBC8ED05)
 
 5、由AI自动执行多端适配测试并预返工。
 
 多端批量检测布局适配问题、编译问题、开合问题等，提前修复。涉及折叠屏开合的内容，会连接至多设备验证指南，对折叠态、展开态、三屏态、悬停态进行额外的布局适配验证。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NGHqUWCfS8mk3gj_RlXN6w/zh-cn_image_0000002829205771.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=659CC4FEC9C74A470CB89947318ACF95F3B94DEF2FBB3B52A7794B1D3E35993E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/d2Lmb_s_Tgq5w5slX4WBYQ/zh-cn_image_0000002806948020.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBFD24A349F63124CF5488BAB270A423D0589213AE154EE4688F293489AF4392)
 
 ## 示例代码
 

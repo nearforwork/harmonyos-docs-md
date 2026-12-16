@@ -17,7 +17,7 @@
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nBdwFDdQTM2w3qw4MhrrFA/zh-cn_image_0000002829085663.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A3C7FAA59AA070E4AD028E6DA49D5391E7EA3E31FD5582A0A9BC113D6C241E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nPakPUeBTkmNN2QBHGwYWQ/zh-cn_image_0000002835547549.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C23B41F41FAF04655F4A6754C700CA21C1A60F3F5743AA523F99DA609AD7DB "单击放大")
 
 ## 视频导出与进度回调
 
@@ -29,7 +29,7 @@
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-codec)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/qdRgR6vBSAmW9LvIa8hdKg/zh-cn_image_0000002800685748.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5FC56BECA11F3C7123F9CDA21C3720D9A825166C39B3BDA9A636C04E76C5E6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hxfI7T3YTF2djFxpWYSigA/zh-cn_image_0000002806947914.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C908217FBCBBA3BD7CCEC0C101A09C84D9A133C17ECD138859B6B8B22ED4E50 "单击放大")
 
 关键接口：
 
@@ -95,7 +95,7 @@
 
 [Background Tasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-overview)提供了ContinuousTaskRequest机制，应用通过声明MODE_SPECIAL_SCENARIO_PROCESSING模式和SUBMODE_MEDIA_PROCESS_NORMAL_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bF6ulj_ARJGNOIPYBSjtlA/zh-cn_image_0000002829085665.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC709B7FD302931F7F1C629FA78B32D423C1C35E495BD8C86F4881273EB6049 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I_HnxGaWTZ65rfZlyvLbdQ/zh-cn_image_0000002807107830.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F026535B944A6F2C7C107780A282028A62E58AFBE9D61AE5499FFCCD3E941FF "单击放大")
 
 关键接口：
 
@@ -274,7 +274,7 @@
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-FI30khoS42blEKG68E8sQ/zh-cn_image_0000002800525802.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=9720F5FC5AFB5A67115243AFB33B0BF831596F3862C31E800183C8EBBD21D056 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3ouy5LyJQdCCxpQlyM7kww/zh-cn_image_0000002835387577.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E97D70A1612F5C7DDE75B47A92C00D1722C5746410F1A13EF529B441F665CE "单击放大")
 
 关键接口：
 

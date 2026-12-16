@@ -36,14 +36,14 @@ int AppFreezeAdvisePositive() {
 
 应用发生冻屏，但是主线程中却没有识别到耗时函数调用。
 
-```screen
+```typescript
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
-} // Frequent timeFrequent time-consuming logic accumulates into app-freezing durations
+} // If this logic is time-consuming and executed frequently, the total duration becomes the time-consuming operation that causes app freeze
 ```
 
-```screen
+```typescript
 function xxxFunction1(fileUris : string[]): void {
     // ...
     for (const fileuri of fileUris) {
@@ -57,6 +57,7 @@ function xxxFunction1(fileUris : string[]): void {
 优化建议：
 
 1. 不要在主线程中提交大量重复或耗时操作，需要合理控制页面刷新的范围，考虑大量组件、频繁刷新等场景。
+
 2. 请求云测数据需进行无网/弱网等边界场景测试，避免在生命周期函数中执行耗时操作。
 
 ```screen

@@ -8,7 +8,7 @@
 2. 支持的支付方式：拉起收银台后，除了支持华为支付外，两者都支持支付宝支付和微信支付，Payment Kit的三方支付是需要选择[混合支付场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-mix)并完成[产品开通与配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-introduction#产品开通与配置)申请后才能实现三方支付，IAP Kit的支付宝支付和微信支付则是在华为账号-付款与账单-付款方式中添加后即可使用。
 3. 支付的场景：Payment Kit的场景主要是用于商城购物、免密代扣、数字人民币支付和用户身份验证服务，IAP Kit则是游戏中的会员、货币或者道具购买以及关卡的解锁，应用中则是连续包月类的会员，单次购买就解锁的虚拟商品。
 4. 支持的设备和地区：Payment Kit目前仅支持中国境内，支持的设备是Phone | Tablet | PC/2in1，IAP Kit在全球共支持183个国家或地区，具体可参考[华为IAP范围覆盖](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-appendix-coverage)，中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）支持的设备是Phone | PC/2in1 | Tablet | TV，其他国家或者地区支持的设备则是Wearable设备。
-5. 支付分成比例：Payment Kit是按应用所属行业分类及单笔订单费率的形式来收费的，网络媒体/计算机服务/游戏等虚拟商品类费率单笔1.0%，其他类单笔0.6%，针对公益、民生缴费、公共事业类商户将按照相关行业政策优惠定价；IAP Kit同样也是按照行业分类进行收费，教育类分成比例是20%:80%，游戏类分成比例是50%:50%，其他行业的分成比例是30%:70%，具体可参考华为应用市场联运服务协议的[结算](https://developer.huawei.com/consumer/cn/doc/20204#h1-1717147806751-2)章节说明。
+5. HarmonyOS 3.1/4.0及以下的支付分成比例：Payment Kit是按应用所属行业分类及单笔订单费率的形式来收费的，网络媒体/计算机服务/游戏等虚拟商品类费率单笔1.0%，其他类单笔0.6%，针对公益、民生缴费、公共事业类商户将按照相关行业政策优惠定价；IAP Kit同样也是按照行业分类进行收费，教育类分成比例是20%:80%，游戏类分成比例是50%:50%，其他行业的分成比例是30%:70%，具体可参考华为应用市场联运服务协议的[结算](https://developer.huawei.com/consumer/cn/doc/20204#h1-1717147806751-2)章节说明。
 
 **Q：非游戏应用内的虚拟商品，类似于会员，金币的虚拟货币是否必须要接入华为应用内支付方式？**
 

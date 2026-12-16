@@ -12,16 +12,16 @@ DevEco Studio Profiler插件Allocation模板可以帮助用户分析堆内存分
 
 3. 点击Create Session创建录制会话。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/sBHl5Kb9T9C8b73vWgb9-w/zh-cn_image_0000002829343329.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0353B6C84D8C7D5471B52687EE3B4C2143E4CF64A575748F6C13A492BE6987C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/emQZaqPXR46M5lHiSSg6ag/zh-cn_image_0000002835942419.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=00047E27E8614F030D91696BBA6874217E76D843AADCAF394A19A1B4EC392925)
 4. 在筛选中勾选Memory。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bz2LIvGJTb61zl0OpLjHYw/zh-cn_image_0000002829303281.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7E84384C7285D798BE0C0645A0BB6492F7939144BC75D5261D6415C41FFA75)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gePy70adQX6yrapMbQbNiQ/zh-cn_image_0000002807502426.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CCB6D826A79E4B147B3C1B6046657CC204394E17EBEC4E5DA621BF5C561AD1)
 5. 点击按钮开始抓栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/FJnoKyNHR6-E9Z8TIAXXAQ/zh-cn_image_0000002800943400.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9739AAE0AD94EBEBFDA02FED1B82983892B50B26AB868F79449CE281854841CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rQ0HFLC2SFuL_yP5RRyFRw/zh-cn_image_0000002807782418.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0870DB5BF9EA4A90EB19DF68D8DE6F55E86E7E88A29ACADF0B48BC27755A0417)
 6. 录制完成后点击录制的结果，分析Memory中各内存的增长趋势。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/XmDtTyu7S4SJUMa5a_xatA/zh-cn_image_0000002800783472.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=14324103E06A1EB19B466F03FA2432C836F1EFF4B91C4D2BFF1FC273AE77376F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/5MabTGC9R_OsnXddMC7tBA/zh-cn_image_0000002835662419.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC532A1E1B1E6CC3158FEC599D164D548601C3D86429C1199A18C90A23A5787)
 
 ## 内存类型说明
 

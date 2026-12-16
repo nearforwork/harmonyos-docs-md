@@ -19,7 +19,7 @@
 
 应用的UX设计可参考[金融理财类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples6-0000001793536905)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/NVuBaKP_S8OihRrMT5eBVA/zh-cn_image_0000002800686356.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9CE242A02A314CCB5BFAC21834ADE9C483FED7254AC71845F5A3496E98B9C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BjQ2jc1GTuqV4hS2DojWqQ/zh-cn_image_0000002806948382.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61E4F2C4759CCC2F9FD9E73B6DA2383765C9B605C391E981309B628E87F4083 "单击放大")
 
 ## 工程管理
 
@@ -114,7 +114,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/h19lqP-sTXqGPO886XbJNw/zh-cn_image_0000002800526394.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF2832E3DEA7E5BEE51C2832B09B466A108010076C526C30D6726C4F9CC5609 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/xvAB7UkxTWCkwmayvLdF1Q/zh-cn_image_0000002829206217.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90F3850EAAFAD49AB7D3C63B1631A6F6E3FE2C1B8138C0E2C266A5970104EF6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FGfbf51ET9S_6VZHSTc0ow/zh-cn_image_0000002829086273.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E56366B1BEFA5B9F30030F0533E50AD63C17F24DA43527A5ED891D1DD38E76E "单击放大")|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fmKFrqSwQ6W1tnzl9Q2Ztg/zh-cn_image_0000002835388041.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=763293DA2993737939B4DCD4AD11D94B5BC128B00C8A5D3D73BED2FDE0B12734 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jj2-c_x-Swe-Jw676kRfVQ/zh-cn_image_0000002807108272.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C004357B873EF479C5CADB13395CD5D0EDBC58CD59F52B2E6BB93A6374177F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/yvsZ1M-kQwiM41gPX6-dOA/zh-cn_image_0000002806948370.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA9933B553A30140572B53C10C12E953E2D900218AA68B7B7BCE732D7187534 "单击放大")|
 
 **界面开发**
 
@@ -135,7 +135,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ydfhSd-VR8K5GlhGKvwxDA/zh-cn_image_0000002829206211.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B592015C3E8E0164B9D32245AD9D799E88E234910FC44ABEED171F8A5825524 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xoovWehWRRGAjhxQenwOZg/zh-cn_image_0000002800686344.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2B91DEB686A446BDAFDFF3C6FB1FC7B81786450E2AEF9D48BBF713ACAD7B37B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/wpCCMrziTqOQnRchhuaBRg/zh-cn_image_0000002800686350.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=64282C6B1D597BB8F975B26108D327E757D258D68C0A0FB09478B11165AC650F "单击放大")|
+|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XzRIfhIeR1-aqox0DJpBpw/zh-cn_image_0000002806948384.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0E33D72686750445A29FA5D69C3307893A9A8BF9EF91808B4C7C06BC316922 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/iytBrAfMTB-hfLIJLKVM6g/zh-cn_image_0000002806948386.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8E6B7E2A46275A1050F4449BB69F7E0767060393E58D3FAC5D6599C6FAADDD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/45LLtWYvQeu3luH2cMoPvQ/zh-cn_image_0000002807108284.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FBF2B242E58F2247A08EAF5B06C16631BB0DCC5C56711AA594A739B188FDF8 "单击放大")|
 
 **界面开发**
 
@@ -156,7 +156,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/VclhtgbkRdGSCtGlXOM1gQ/zh-cn_image_0000002829206215.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5221F3E6060A701CCD6950EB3DD250E988219CCA67F4AFCD79BF5BAAE3B062 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/JY-tcC9NRVqQVCb9xphIsQ/zh-cn_image_0000002829206205.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9046940E0CA2549881C45691BAFD7D96043D1810BB60C310A1F681BA7E918CB1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PzD2k8iGRD6V8RmaxYpQBg/zh-cn_image_0000002800526392.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5434D223D2D7AF752A83F0E893A69EAD5B4BA189B49720DF74FDABF52E03B08B "单击放大")|
+|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/aBwfq0nyRgKGCr0ENSgPgQ/zh-cn_image_0000002807108286.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B093579346969EC041FF4075DF5E32CC0D0B3373428FAD03FE3C652DFCA9C1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4j0U6WL-RqWbo4eUnHo-Rw/zh-cn_image_0000002835547997.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A58C5EFEB3D67A8DDCC3228B9DEBE74FBB0FAA5F486D566B25F1EE7BB5AFED0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/MbW0uNOKRsKFvAVHfs3K1g/zh-cn_image_0000002835388023.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=922F4680437E19F0F6D5BCBA043A5A63562B5B98DDF566089721A24A7496FA0A "单击放大")|
 
 **界面开发**
 
@@ -176,7 +176,7 @@
 
 |横向断点|sm|md|lg、xl|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ABif33RLQUK6C7nr8rA_8g/zh-cn_image_0000002829086269.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA489DBF0EBCD886F1B29DF3F7AB7257A59DEC65D223C35FF6BBC4D37F4A8D1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x884jtvpQkmIqLyL9N6nEA/zh-cn_image_0000002800526402.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6184A19086A75C64F0F66AC94075421FD465A0E82D7A988455F8494092DCCE2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/t1myuUvgST6KRpXb5E5aCw/zh-cn_image_0000002800526396.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A0C591D1FBA876596A0E02FA71BDBA3FFE3F76E6FBF5E3DC86A65AFAEF7DB1 "单击放大")|
+|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uwbLEDuDRmWHPkWXtnYuzA/zh-cn_image_0000002835388039.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3778AC26BF47F15D81F89F0A8F2F9C2E1A75461FD20746F4D5559C1847638B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DBfRtujDTXOvWwK5UgO1lg/zh-cn_image_0000002806948380.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A825FD0B5BFDCB4FD13B078FBC887CF1976B2662B2B3D6080461C1B89B74C14E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/U1xdNF2_TAmA3LkWbvEmEA/zh-cn_image_0000002835388027.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D429EDCDD8DE16598DDE6CE67A0B8715BE9A8F6C7B71256CB1135CFE5097AF "单击放大")|
 
 **界面开发**
 
@@ -199,7 +199,7 @@
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/04aAYqUgRmy9J2soZGVyNw/zh-cn_image_0000002800686342.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE31FF7C04762CAB064C1E118720ED42AFD5848874A65452C81E94B9282AC31B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/A76UaGCNT5qb85c8Lakebw/zh-cn_image_0000002835388035.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0D5754719B55703FE583BD1F39F24947C0F685901A3C44387B5F93BD598412 "单击放大")
 
 **界面开发**
 
@@ -218,7 +218,7 @@
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/I9epq7RdSXeusy32mmoO1Q/zh-cn_image_0000002829086267.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC4E49ECE5F50234E223039BABCF9D7769B82F1BF28D93093A73FDAFA849305 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Mjs1KALlToenyf5Su4Bq8A/zh-cn_image_0000002835388043.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87D5F5AA9B78C5014C6EF206EB0D722F2C8CEF2EC99B4FC09DC5281F994FF46 "单击放大")
 
 **界面开发**
 
@@ -237,7 +237,7 @@
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供"关注/买入"的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Zya6XmiATzmkFpKf1SMbnQ/zh-cn_image_0000002800686348.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E189E20133FA124D53311B31DA1CC4C0EC7CF65A86EF4DD9252306E403F0F16 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4NrJYhhURSiMdAjpj2DKfg/zh-cn_image_0000002835388033.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8962F02D36D26C46CDA63E281AF978870AC702C58958DE4F86399368ABFCCD "单击放大")
 
 **界面开发**
 
@@ -255,7 +255,7 @@
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ab3VCV2GR1e7uuA0UouhSQ/zh-cn_image_0000002800526400.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F074F2E26EB160B8970F6E20F1FCE784F3858FFFDDC6EB6E044DF00D9FA0725 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4lPmp1FnScq5xKefWkumWw/zh-cn_image_0000002835388045.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BEDA366A958FE296E9BAC02C959E48092A849F8864D13CE62FBFB7099B7DD2E "单击放大")
 
 **界面开发**
 

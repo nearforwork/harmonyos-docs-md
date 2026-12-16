@@ -65,7 +65,7 @@
 
    代码运行效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/S8Bd-ahGSFSRMsigjXcBqA/zh-cn_image_0000002759871230.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B4B5CE1CD8B21139D232FBD04B1C2A40468B5E671AAF1E666A23443A0D6810 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/S8Bd-ahGSFSRMsigjXcBqA/zh-cn_image_0000002759871230.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C60D67ADE69D85128825F46A37BC73B88617E4E5C450448B4BD1203303D20D8 "点击放大")
 3. 自定义LoadingView，供全局调用。
 
    代码示例如下：
@@ -402,5 +402,5 @@
 
      代码运行效果图如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Nchm072rSdeU_YdGwDqh3w/zh-cn_image_0000002789272621.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F83141D55B7B9E798DBC871BA8918A8BD876B6A0FC8BB3BB357E4011FED835 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Nchm072rSdeU_YdGwDqh3w/zh-cn_image_0000002789272621.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A4697260EA29ACDBA9623AB38135738E359048DFD8AA246A2E90AE4BCBF0A6 "点击放大")
 

@@ -4,7 +4,7 @@
 
 如何判断"访问我的位置"是否已经开启，在"访问我的位置"配置是关闭的情况，提醒用户打开"访问我的位置"，或者跳转到"访问我的位置"页面（设置--隐私与安全--位置--访问我的位置）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/lp5OdEV8SSqQCoxhOxwFbA/zh-cn_image_0000002628394538.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60D6CA2435BF3EA4876A38904683071CBC720778FAE659ACECEE9295D89F926 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/lp5OdEV8SSqQCoxhOxwFbA/zh-cn_image_0000002628394538.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=637D6BBF0635C7443CF463F47119378A6E1B0A0BDB42356D60A3A05AC3DF18FE "点击放大")
 
 ## 背景知识
 

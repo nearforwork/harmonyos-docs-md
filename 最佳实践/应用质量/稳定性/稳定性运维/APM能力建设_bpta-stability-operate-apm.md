@@ -2,9 +2,9 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HEvorMeDTGKMHWVTSihaaA/zh-cn_image_0000002829086087.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2C7B7D5B6C58DA3F31CFBE53FBB2610B01340BE82559A686D9071F6BD80703 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/_gME2viRR5mpLMU9rrXngg/zh-cn_image_0000002807782942.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF847CA0D408A7FD68FF140278041BFDE489B191A9F1FBF0B7FFF94C8E83E48)
 
-本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
+本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
 ## HiAppEvent系统事件订阅能力
 
@@ -43,7 +43,7 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rKRGwutxSEm1Vp_IQeeDZA/zh-cn_image_0000002829086083.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA49A41E1B8A460D3C48DF4A2AB147CD2D1B0DF7EB2083276450F9DF8A7B073 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Jv2ccTFISH67E688-1GsVg/zh-cn_image_0000002835662943.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=129CFED0E82920641B59C5A964BA00DFF13F1CE7F61E22BB7F0713CC5AC743CC)
 > 说明
 >
 > 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
@@ -92,12 +92,17 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dQmA0ho-TPO3ckwIYrmbAw/zh-cn_image_0000002829206027.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B579862EF706945E00A7A3F9E10AB9331BA26247096BA5910270AB7176F0DBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PWYBD5xXQwGpPjhdukut3g/zh-cn_image_0000002835942945.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A54054D6A4D5DE8A975F745015A22E7AB83849B2AAB892A9086EF729A53F099)
 
 1. APM代码早于业务代码。
+
 2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/errormanager-guidelines)。
+
 3. 在ErrorManager回调中执行takeNext()接口获取JsError崩溃事件。
+
 4. 应用发生CPP Crash异常退出，下次启动获取NativeCrash崩溃事件。
+
 5. 获取的崩溃信息可以持久化存储，上传后再删除，避免上传失败导致数据丢失。
+
 6. 日志管理，external_log日志处理后（比如上传后）及时清理。
 

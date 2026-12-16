@@ -16,11 +16,12 @@
 ### 分析步骤
 
 1. 开发者需获取OOM时产生的jscrash日志。运维态可通过[订阅崩溃事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-crash-events-arkts)获取，开发态可在DevEco Studio -> log -> FaultLog中获取。
+
 2. 查看jscrash日志中的Error message，若申请内存较大，则可能为一次性申请超大内存导致OOM。
+
 3. 查看崩溃日志中Stacktrace的ArkTS崩溃堆栈，定位到具体申请内存的代码位置。崩溃日志示例如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QlFwA4CWRGaxJNalLz2n_Q/zh-cn_image_0000002800525434.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D8E68F7714CBDA076B35A914FB3089C9A1D130CAB7180B15B12E8894562AD9)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xLtZ1ob6S62w55deJcpZdA/zh-cn_image_0000002835662865.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECB0199F25B271245752C7F9D357B445ED2FB65E31A9158F4EB7290B832938B7)
 4. 开发者对申请内存的代码进行优化，避免一次性申请超大内存。
 
 ### 关键字
@@ -39,13 +40,13 @@ Error message：崩溃日志中Error message部分显示错误信息。若Error 
 
 在Index.ets文件中，前端按钮调用HugeObj()函数，在函数中一次性申请500MB内存触发应用进程OOM故障。问题代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/BWVvMUzpTMOuat7C4VPh0g/zh-cn_image_0000002800685386.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25DE6F5A51DB89307F596278B9612FD8C2B478C152251D31411579BA1423CDD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/TcnMO_cjQE60H99wpXD-iQ/zh-cn_image_0000002835942867.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9479BAD1A516348C7657208214704DB8F69F1BC22AB33D7B220E2C66394A8055)
 
 **问题分析思路**
 
 1. 应用崩溃后，通过[OOM故障事件订阅方式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section844818101813)获取崩溃日志，崩溃日志如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ebcGjP7ATbyEBXDEmpf-wg/zh-cn_image_0000002829085301.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E8E1AE8B2E6713EFF5E5A9B63882B5171ADFD47658F6D32B37BBB59C92F62D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jJINzcNPRo6yzTARxUm79g/zh-cn_image_0000002807502874.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E98B10B94F1E23938AB19234E245625D261F6B13B8F33CC9B858BF30047103)
 
 2. 查看崩溃日志中的Reason字段为OutOfMemory，明确应用进程崩溃原因是OOM故障。
 

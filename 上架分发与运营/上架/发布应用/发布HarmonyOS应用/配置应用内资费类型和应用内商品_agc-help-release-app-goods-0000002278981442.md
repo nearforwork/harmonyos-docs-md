@@ -20,7 +20,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 左上角筛选要发布的应用。
 3. 左侧导航选择"应用上架 > 版本信息"下待发布的版本。
-4. 进入"应用内资费"区域，勾选涉及的资费类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ygZwxj9bSpe417e-vsXS5A/zh-cn_image_0000002718929724.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=9622EF6C334E64F4482D1C9D5FA8D4BBC043CA5A7EA32387A18A5BB2296650AD)
+4. 进入"应用内资费"区域，勾选涉及的资费类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ygZwxj9bSpe417e-vsXS5A/zh-cn_image_0000002718929724.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=622A910C5180DFABAD896BAC566F3EDE1D08BE220AD1A96DCDD0ACE89206CBED)
 
 ## 应用内商品
 
@@ -40,5 +40,5 @@
 3. 左侧导航选择"应用上架 > 版本信息"下待发布的版本。
 4. 进入"应用内商品"区域，点击"添加商品"配置商品信息，详细操作参见[管理数字商品](https://developer.huawei.com/consumer/cn/doc/app/digital-products-manage-0000001959074881)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/r4yguXt4RXGIF-qNQrwyEA/zh-cn_image_0000002718929722.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=9128B99EDCEDD826AE04BF161FE4FBEF8989C3AD61B6F035022A1FE68AC98327)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/r4yguXt4RXGIF-qNQrwyEA/zh-cn_image_0000002718929722.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=33588EB14D0D650D988B5CED7FC515F4BBAE3DE8EFD7802B7A91634DECA169B1)
 

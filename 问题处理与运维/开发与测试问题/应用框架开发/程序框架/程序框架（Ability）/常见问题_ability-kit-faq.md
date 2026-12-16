@@ -4,7 +4,7 @@
 * **[Context类型与关系常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0002)**   
 * **[拉起浏览器应用常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0003)**   
 * **[PC端应用关闭拦截与回调处理常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0004)**   
-* **[Emitter与EventHub事件通信机制常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0005)**   
+* **[事件通信使用与订阅注册常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0005)**   
 * **[字体设置与效果常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0006)**   
 * **[应用流转对账号有什么要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0007)**   
 * **[UIAbility间数据传递方法常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0008)**   

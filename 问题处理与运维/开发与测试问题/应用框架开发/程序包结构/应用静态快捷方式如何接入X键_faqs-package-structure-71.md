@@ -10,9 +10,9 @@ X键当前已经支持将应用的静态快捷方式，添加至X键的九宫格
 
 **实现方案：**
 
-应用的静态快捷方式可以接入X键的前提是，应用需要创建自己的静态快捷方式，创建出来的静态快捷方式，在桌面长按应用图标，图标上方会显示静态快捷方式（注：桌面上最多显示4个静态快捷方式），另外X键编辑界面中也会显示（注：X键编辑界面暂不限制应用静态快捷方式的显示数量），并且可以点击快捷方式后面的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/E0Y794SjS6ueKBXnPhLfpw/zh-cn_image_0000002624475872.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=784C8380E61FBF74556650E858E7EE46B245AC5606FE3DE1FCE54C5059F8E5B2)图标添加至X键九宫格面板，具体效果如下图：
+应用的静态快捷方式可以接入X键的前提是，应用需要创建自己的静态快捷方式，创建出来的静态快捷方式，在桌面长按应用图标，图标上方会显示静态快捷方式（注：桌面上最多显示4个静态快捷方式），另外X键编辑界面中也会显示（注：X键编辑界面暂不限制应用静态快捷方式的显示数量），并且可以点击快捷方式后面的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/E0Y794SjS6ueKBXnPhLfpw/zh-cn_image_0000002624475872.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26E2AF9F3C745B9A20443940B702D092B833BD4F074B77F1DF50F2A6204710A)图标添加至X键九宫格面板，具体效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pJj25HNVQ7izdQpmFPYyZA/zh-cn_image_0000002654835177.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A28EA6F09E775B2299EB7F14844F4830FC054506BDF5149F485754A468FA39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pJj25HNVQ7izdQpmFPYyZA/zh-cn_image_0000002654835177.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FC66867AD2003C76C6942ED5B03067C41070418D0A677A81B2C10ECE010420)
 
 **参考链接：**
 

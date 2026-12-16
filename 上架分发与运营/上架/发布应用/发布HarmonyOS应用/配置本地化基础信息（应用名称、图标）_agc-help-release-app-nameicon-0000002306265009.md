@@ -9,12 +9,12 @@
 3. 左侧导航选择"应用上架 > 应用信息"。
 4. 进入"可本地化基础信息"区域，配置语言。 默认展示创建应用时设置的默认语言，点击"管理语言列表"，在"语言选择"弹窗中勾选需要添加的语言。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZIe2KbRSQSVRFlREev2ug/zh-cn_image_0000002757039117.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=255D0F97F179DB9106420A3856AEB7EC8C0954F3EBD4A0313317E29B9F60BBAD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZIe2KbRSQSVRFlREev2ug/zh-cn_image_0000002757039117.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=75550D2B7F2FDE77256ED82DC4CFEC578B4CD51C18387118B735999B2769BE29)
 
    当您配置多种语言后，您需要在"语言"下拉列表中依次选择配置的语言，为每种语言配置对应的应用名称和应用图标。如果您没有配置，则系统将使用默认语言配置的信息。
-   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/cRgMA-QLSaSRAbryBPveaw/zh-cn_image_0000002719090352.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=268D911E440631EDA227C384D55B22B7AFC26C37589FC183471ABEBEFF1436F2)
+   * 当某语言的右侧显示绿色对勾图标，则表示该语言的本地化基础信息已填写并保存完毕。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/cRgMA-QLSaSRAbryBPveaw/zh-cn_image_0000002719090352.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=099C9D0BA74506DB1ECEFAD944CC4A98273C85F1F5133D68664C9B9E68159780)
 
-   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VWf-05XxTD-3to1crSCFbw/zh-cn_image_0000002748530259.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D33298E0CC20733290563236CEE2CA062FD1865E77456355FA3B1D066D86BB5)
+   * 当还有语言对应的本地化信息尚未完善，则会有红色字体进行提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VWf-05XxTD-3to1crSCFbw/zh-cn_image_0000002748530259.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=380554CED5EF5C1E5803379510C1CFC8FACC3A4E4596F0BB831D11CEBA28999E)
 
 5. 填写应用名称。 应用名称默认为创建应用时设置的应用名称。若修改应用名称，应用名称必须满足如下条件：
 
@@ -29,5 +29,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sJjQyu_zR1WwtfiF-6LNDQ/zh-cn_image_0000002748610333.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CE3888ED485E28FE0A6FF172DB3C269FB3EBE6E3B65C5D85843E25A0AF25DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sJjQyu_zR1WwtfiF-6LNDQ/zh-cn_image_0000002748610333.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5DD5D3B1D0F3076B26EBAE61563B97F68372281BA2634FEC9C7C46DB80429ED)
 

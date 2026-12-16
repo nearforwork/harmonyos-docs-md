@@ -16,10 +16,10 @@
 * **场景一：从本地文件夹安装。**
   1. 参考[创建ArkTS卡片](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-creation)，在工程中创建动态卡片。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TpBhUrTbSVCPBPLO9tVKXw/zh-cn_image_0000002681833717.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5198769F6163EEEB0688730CB1944A13730BE30FA1EA758594F70E17EDF58C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TpBhUrTbSVCPBPLO9tVKXw/zh-cn_image_0000002681833717.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F311803820CCBA48E178D47F4B29DBA0F0DD6387B2EBA1AE68109B6DD13C36A)
   2. 参考[构建HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-har#section3761328124112)，在工程中创建名称为localFolderPack的HAR包。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jYNB5NiOQA6SaJNjD5dmnQ/zh-cn_image_0000002681673901.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=39BA06B315327DBE34610C2ACB0F1EADEE336960E6EAB99D42C8D4FF03C5F1E7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jYNB5NiOQA6SaJNjD5dmnQ/zh-cn_image_0000002681673901.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C594FBCE1550C1AF45DA20F366044AFB7984455948C3168F291D4DAA95A347B)
   3. 在localFolderPack的HAR包中自定义MainPage组件，并导出。
 
      ```ts
@@ -68,10 +68,10 @@
 * **场景二：从本地压缩包安装。**
   1. 参考[创建ArkTS卡片](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-creation)，在工程中创建动态卡片。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bbIH99AWSv67tesvVFVuww/zh-cn_image_0000002681834069.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB1C131347D040CC87BA10C3AA04F303A48A67762EE5F9B15D83677B1CEA01B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bbIH99AWSv67tesvVFVuww/zh-cn_image_0000002681834069.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=316CF0EA35FF275B5350DFEB8B1D47344776F4A5A14CD0771156447F9E31616A)
   2. 参考[构建HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-har#section3761328124112)，在工程中创建名称为localZipPack的HAR包。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/amnB9nRERIeHYLAegRyJ6Q/zh-cn_image_0000002651794458.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=45FF5AC852E20E36B98518C789DD3F1417250CC99CB9B0336ACCDF1758292D53)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/amnB9nRERIeHYLAegRyJ6Q/zh-cn_image_0000002651794458.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=313B59DF85D63AC13E0208C88CD40BAF224A48C75DCF966A080BD9847DC34B0A)
   3. 在localZipPack的HAR包中自定义MainPage组件，并导出。
 
      ```ts

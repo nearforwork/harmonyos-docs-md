@@ -79,7 +79,7 @@ TextTimer组件使用计时功能时遇到的常见场景如下。
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/J-wp65n2RUyJuEhh3NFRaA/zh-cn_image_0000002628766890.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=7085A7DB58466415412B9E2A6008BEA73460DB7D191EFC42C4A3DCC057A58789 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/J-wp65n2RUyJuEhh3NFRaA/zh-cn_image_0000002628766890.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=517D8E2AE9B62DD382B0DC59A1455BCAE53692F217C506C2ACAE47890D0A21A2 "点击放大")
 * 问题三：TextTimer组件后台停止前台恢复可以通过计时器控制器的指令实现。将控制器导出，在EntryAbility.ets文件中使用。当应用进入后台触发onBackground时使用pause指令停止计时器，进入前台时根据上一次后台前计时器的状态判断是否调用start指令让计时器继续计时。 参考代码如下：
 
   ```ts
@@ -141,7 +141,7 @@ TextTimer组件使用计时功能时遇到的常见场景如下。
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1A9ncHMHQz2qhAEjKuzbJg/zh-cn_image_0000002658966221.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AAE6A1DA035D01A95B4A4B83A811F4EB66034E5D137C1708B1ECCE6ADE5A12E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1A9ncHMHQz2qhAEjKuzbJg/zh-cn_image_0000002658966221.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB7AEAACF84A7F27D8DB53CA895122D2EEEFB436DD443F763251871E68BC3BD "点击放大")
 
 ## 常见FAQ
 

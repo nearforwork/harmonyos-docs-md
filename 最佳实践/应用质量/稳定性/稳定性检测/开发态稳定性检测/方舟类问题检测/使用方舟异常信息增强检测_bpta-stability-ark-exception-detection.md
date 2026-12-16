@@ -8,12 +8,14 @@
 
 可以通过以下两种方式启用方舟native模块加载异常信息增强：
 
-* 方式一 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Enhanced Error Info**。
+* 方式一
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5f-SUG8SAaAp_P-UD_b8A/zh-cn_image_0000002829086095.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=66124257D53B01A1C301A2B4F6AB90BB439C0D8E5B5AD8B84279C93146B72287)
+  点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Enhanced Error Info**。
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/cGy-UU71QcSGATC4NVkEfQ/zh-cn_image_0000002835662989.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BADD225A8B68605E3DF1DD93B7116BF59133642FC7828A14D154A79C7B741BB)
+* 方式二
 
-* 方式二 通过命令行开启。
+  通过命令行开启。
 
   ```screen
   aa start {abilityName} {bundleName} -E
@@ -22,5 +24,8 @@
 ## 启用方舟native模块加载异常信息增强后报错信息显示
 
 1. 运行或调试当前应用。
-2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/dn1fp37hRLOcqv2n0dF1ag/zh-cn_image_0000002800526230.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=989745B6B62470FD2EF71A7EDC88DA0FA9C6061E46F7AB4CFCEB90433D7962B3)
+
+2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/_jeMZiWmQ86a_3bREah3cQ/zh-cn_image_0000002835942991.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0F5E6403F1A6FA021F9E1D93918823426DBAE32902AF41659DDA803CE3BEF8)
 

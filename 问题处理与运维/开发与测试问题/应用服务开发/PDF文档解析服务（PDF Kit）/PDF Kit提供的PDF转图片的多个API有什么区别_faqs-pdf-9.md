@@ -6,7 +6,7 @@ PDF Kit中的pdfService和pdfViewManager都提供了PDF转图片的API，它们�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE878311EA6E1D6C7EB0D03F16F5DC99A45E43EFA140549979CC0A3AD354D025 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DCA1BA8B2BA5A3D39298715EFCF040EB12873D8CFC1C45505871527BBAE444E "点击放大")
 
 ## 背景知识
 
@@ -261,9 +261,9 @@ struct Index {
 
 效果预览图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=957B1249E000C694F478A28A62745E99E325784BF226CD82544F503DAE7F4AD6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=08995F084BF581C9C81E63356D088D9E23B9382B85118BDF6E91061F280F9BC5 "点击放大")
 
 参考Device File Browser[操作步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer#section165192211111)查看生成的图片：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=26BF76B562D366D1316F2BC46275D6B7FAB320DEADEE1D17F0CD3E5F7762DDCC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B3CBB61BD813690B057CF944DD99F82D5CA1D6E20D75AC5E272BD86ED25A207 "点击放大")
 

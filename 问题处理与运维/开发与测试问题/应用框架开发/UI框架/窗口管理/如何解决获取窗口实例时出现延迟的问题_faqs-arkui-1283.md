@@ -122,7 +122,7 @@ struct PageTwo {
 
 正常情况下，当反复切换页面时，隐私模式应该由开启到关闭再到开启往复循环。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/aoDFjUncSHqHWsDgfLlv0Q/zh-cn_image_0000002669661697.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=74EA182FBB3BFAAD48739E462A9837217EC28CB8580A0CDD0059A37811B403FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/aoDFjUncSHqHWsDgfLlv0Q/zh-cn_image_0000002669661697.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8310BEDFB48CCE968AD3D012F5B1A8BAF58053CDB7C71B3B21CB84FA5901F2 "点击放大")
 
 但日志中mode出现了连续为1和连续为0情况，说明隐私模式不是从开启到关闭进行循环。
 

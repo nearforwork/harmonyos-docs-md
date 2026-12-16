@@ -2,7 +2,7 @@
 
 **Q：在设备中运行HAP时，提示"Hdc server port XXXX已被使用。请配置环境变量'OHOS_HDC_SERVER_PORT'并重启DevEco Studio。"**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zI5ZJamDTHGfPFeECKyD9Q/zh-cn_image_0000002802394017.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0B7F295A4DB51EB2C5D216B5DE886765BF100D9E19332B76BA3ABA849934D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zI5ZJamDTHGfPFeECKyD9Q/zh-cn_image_0000002802394017.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC2A6386E88C3CE703D626730ED6F9B16B73B18AD4E22498B64EE69BCEEE577)
 
 **A**：HDC的默认端口8710导致服务无法启动。解决方法如下：
 
@@ -10,8 +10,8 @@
 
 1. 运行CMD命令行工具，输入"netstat -ano | findstr *端口号* "，查询占用端口号的进程PID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/qjqmQQJVR_GT8uLBNrRP6Q/zh-cn_image_0000002802394019.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF29F429A88FC79B382EE3642F15BA6B2F94A894BB782B4845995CD0BE3354B8 "点击放大")
-2. 打开任务管理器，选择详细信息页，查看PID对应的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/8AJAbyvfTfyhhWPzW8JPIg/zh-cn_image_0000002773154174.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC9BCE20D65C428178D1F03DE6806EE2D8AC7AF2637DC09A2BE13609B5EEAE5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/qjqmQQJVR_GT8uLBNrRP6Q/zh-cn_image_0000002802394019.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFF74220F2CCBC32C05626B4E2CAAADAFA2B048CAAE5D5F6B6CF3BC27ED18CF4 "点击放大")
+2. 打开任务管理器，选择详细信息页，查看PID对应的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/8AJAbyvfTfyhhWPzW8JPIg/zh-cn_image_0000002773154174.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D334423C2E1FD4A2AC96D1A7AE737D3134CF4193E76972267C9E53E99FE09E85 "点击放大")
 
 3. 结束掉对应应用后，重启DevEco Studio。
 
@@ -19,7 +19,7 @@
 
 * Windows环境变量设置方法： 在**此电脑 > 属性 > 高级系统设置 > 高级 > 环境变量**中，添加变量名OHOS_HDC_SERVER_PORT，变量值设置为任意未占用的端口，例如7035。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s_XjcosWQkSll3FnY_GXiQ/zh-cn_image_0000002802353941.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB0D429DD676525F220D8FE67AB67963DB28A785F5895B3B694AC44E80A827D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s_XjcosWQkSll3FnY_GXiQ/zh-cn_image_0000002802353941.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD6BE360CBF06C59018B71E972A466D8E503E6819352B04D4A003A47855D730)
 
   环境变量配置完成后，关闭并重启DevEco Studio。
 * macOS环境变量设置方法：

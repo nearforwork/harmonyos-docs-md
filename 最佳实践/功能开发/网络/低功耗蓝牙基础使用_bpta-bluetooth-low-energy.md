@@ -15,7 +15,7 @@
 3. 数据传输阶段：服务端订阅描述符写请求事件，准备数据（如心率值），通过特征通知机制向已连接客户端发送数据；客户端监听特征值变化事件，接收并解析数据内容，根据业务需求更新用户界面或执行相应逻辑。
 4. 断开连接阶段：服务端在连接状态回调中处理断开事件，可以停止广播并清理资源；客户端主动断开连接，关闭GATT客户端，注销监听器，重置连接状态，可选择将设备ID持久化以便后续自动重连。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4vGMbYxKRRSwfDqpltSjxQ/zh-cn_image_0000002800685024.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0263B2DF8BE34926CED11912858F6A8712FE742706650474F3B093C5FF6170A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/O4U79jBCRfSIozaSkauQFA/zh-cn_image_0000002807106880.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A96C16001DE48FAEEDBA0D51C8CE1AEFA48D2CE79AFC5EBD48F69874AD3FD4 "单击放大")
 
 ### 关键技术
 
@@ -75,7 +75,7 @@
 
 这种协同工作机制大幅提升了BLE连接效率。服务端的精准广播与客户端的智能过滤形成互补，避免了传统全量扫描带来的资源浪费。当用户在应用中看到设备列表时，背后已完成多层筛选：硬件层过滤掉非BLE设备，协议层过滤掉不匹配服务的设备，应用层进一步通过制造商数据确认目标设备身份。这种分层过滤策略不仅加速了设备发现过程，也显著降低了系统功耗，为后续的连接与数据传输奠定了高效基础。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UZa6k5X4TWe1k0ZQqSrCGA/zh-cn_image_0000002800525072.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E56BB2D9A1560E5956A148654DBFCB6FFA86CF93E4290ACF54659B4E69A289B3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/pJifSKi1QiuGeZ2Zb-LKHQ/zh-cn_image_0000002835546591.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA22695A62BF2594DE2A7214300E4580B00412C5BF91CAB483F8394B3ADC2EA "单击放大")
 
 **关键技术**
 

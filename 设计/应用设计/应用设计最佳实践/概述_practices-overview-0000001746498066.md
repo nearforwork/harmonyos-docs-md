@@ -1,6 +1,6 @@
 # 概述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/e3_tSWmfSEe65o1d2Ywydw/zh-cn_image_0000002594449514.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD3031372B827DE29FFE3E839EAB1C2D1986D06E567AB8304A914F18376FFF2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/e3_tSWmfSEe65o1d2Ywydw/zh-cn_image_0000002594449514.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D669F65939E057505EF0907FE14DE20D687275CC7F7F5EE7DDD0C454429A98 "点击放大")
 
 随着终端设备形态日益多样化，应用设计需要考虑界面能适配不同的屏幕尺寸、屏幕方向和设备类型。同时还需要保持多设备体验的连续性，改善多端独立的设计、尽可能降低开发者的工作量和维护成本。基于此 Harmony OS 为设计师提供了面向多设备的设计指南，让设计师在进行多端设计时有一套科学的方法，最大限度地减少设计的工作量，保障多端设计在一定程度的一致性。同时 Harmony OS 也提供了对应的技术能力，帮助开发者快速地进行多端应用设计。
 
@@ -29,7 +29,7 @@
 底部导航&侧边导航的详细设计规范，请参阅[典型布局场景 - 页签栏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout)。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/gDEtaJl9TjKEEStY0jh1Ig/zh-cn_image_0000002594612410.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=35EBD9B1E8809B334C081E7F77ABE2359C4D02DE735CD1946D516360389ECBB4 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/gDEtaJl9TjKEEStY0jh1Ig/zh-cn_image_0000002594612410.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=04E0CCAC9461F50057B04F1BAE5F63F4DAF2C92F0D1509F7E045592FB47E676D "点击放大")|
 
 **底部导航条适配**
 
@@ -37,7 +37,7 @@
 
 沉浸式页面，例如全屏播放视频、游戏、阅读等场景下，超过 2 秒自动隐藏底部导航条，从底部上滑或从顶部下滑可触发恢复显示底部导航条。导航条适配规范&开发指南，请参阅 [系统特性 - 导航条](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-develop-apply-immersive-effects)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ZkRPapHlQM-OQP_81E6Ebg/zh-cn_image_0000002624971871.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5614E26B7CA7C8599DFF4CC501F5A92C6A667AB9A3D5EE8E65C46B7AE462C75 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ZkRPapHlQM-OQP_81E6Ebg/zh-cn_image_0000002624971871.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=66007A8F0525810DCE296896FD357BA1906FB6FFCEDD4BB9A62E4F8C70DDF10B "点击放大")
 
 ### 横竖屏&挖孔适配
 
@@ -52,7 +52,7 @@
 横竖屏适配过程中，需要考虑核心内容或重要交互不要被挖孔区遮挡，如果被遮挡则进行局部内容等避让；可滚动内容或非核心信息无需专门避让挖孔区；要避免因为避让挖孔导致左右侧留白不一致。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-9AwdfIfRZO8Iw0plaoBcw/zh-cn_image_0000002594454870.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=336EA20D99971875341846241AB9139E4341753C310684C45CE3589E2253511C "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-9AwdfIfRZO8Iw0plaoBcw/zh-cn_image_0000002594454870.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD93EFE3997E24008C0620B2A763A77030CCFF692B3B33BF606402CCF9E45FF "点击放大")|
 
 ### 多窗适配
 
@@ -62,7 +62,7 @@
 
 在多端设备上，长视频、直播、会议、通话等场景，需要支持画中画。多窗的适配设计规范，请参阅[智慧多窗应用适配指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-guide)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pYSXt5gTRZiESsUiFQU8tw/zh-cn_image_0000002625056691.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EEAF028858E53D64F006CB727036B3C86D8672EAD9C80321DF0672B18901E3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/pYSXt5gTRZiESsUiFQU8tw/zh-cn_image_0000002625056691.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=B810C31FB137DE2C36334BBEFDA34375032BF286115A6F4A69FDF3140F905B95 "点击放大")
 
 |--|
 |  |
@@ -102,14 +102,14 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 折叠屏展开态、平板及更宽的设备上 等 ，子页签和搜索可以同一排显示，搜索框根据子页签数量的多少而自适应调整长度。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/A12AH9RlRzyfBn5KcwsDaA/zh-cn_image_0000002594618332.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3CEF387F02ECE3310E5A5EF0E8192A0F972F80C90A5345BCEE48900B6407B84 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/A12AH9RlRzyfBn5KcwsDaA/zh-cn_image_0000002594618332.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=849A2E6946F6ACD6427DF2E670DD2CADB1D7E94D39AA8DA6902C070C0A3BED60 "点击放大")|
 
 ### 入口图标
 
 在多端设备上，建议 1 行显示的入口图标数量限制在一定范围内。例如在折叠屏和平板竖屏上一排图标不超过 8 个，在平板横屏上一排图标不超过 13 个，要避免一排图标过多导致信息过密。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_zmCiuY9SJGwaOk4pjHPIA/zh-cn_image_0000002330765206.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E15FCD9C174082AB63031244012CA2618D5964ABA53476F81C067C1E8FD70F "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/_zmCiuY9SJGwaOk4pjHPIA/zh-cn_image_0000002330765206.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=20BB6DAAD33FDBF3D15FB1A6C580CD6F7C5D04A9F9A29602749FEE681555F969 "点击放大")|
 
 ### 广告图
 
@@ -120,7 +120,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 例如手机上一张广告卡片，在折叠屏可显示两张广告卡片，在平板显示三张广告卡片。同时基于各端的物理尺寸可进行广告卡片的自适应形变，在宽屏设备上广告卡片更长，在窄屏设备上广告卡片更高。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/kSn1Q8tyRTej705JXPQryQ/zh-cn_image_0000002364843361.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=93991CFBD534363BD942B5EC471EA5354E4AA321B93F90F5A15B95E05681F428 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/kSn1Q8tyRTej705JXPQryQ/zh-cn_image_0000002364843361.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=83009AC12F2FC23FA73F8B7D07972485E3B568EC984183868C7A662DCB8307A4 "点击放大")|
 
 **沉浸广告**
 
@@ -128,7 +128,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 应用使用沉浸广告时，建议沉浸广告的背景和广告内容元素分为多个图层，且为宽屏设备提供更长的背景图，或通过智能裁剪为不同宽度的设备裁剪出合适高度的背景图。保持背景图横向铺满整个设备宽度，且要避免背景图过高。广告的图片、文本等内容元素在宽屏设备上响应式布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/BXZ2OivKTdq5sJUP74pL9g/zh-cn_image_0000002624977827.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF94B2D8D602A7B97DB2BCC4C64A8738A6819DC7AA4EBBFBCDC0A473F3760C2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/BXZ2OivKTdq5sJUP74pL9g/zh-cn_image_0000002624977827.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=3870DECF6344C670B701BF1C748754AC1F2254557EDC9EB3FD33F2D9E150CABC "点击放大")
 
 |--|
 |  |
@@ -137,7 +137,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 折叠屏和平板横屏时，建议沉浸广告图不超过 0.5 倍的屏幕高度，平板竖屏时建议沉浸广告图不超过 0.4 倍的屏幕高度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/R-y4V3VER9StpDCc81ynDg/zh-cn_image_0000002594458546.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06E653DD84966EAF9CF01250E6672E001E65A7E6F3E427F839E09EDD4641856 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/R-y4V3VER9StpDCc81ynDg/zh-cn_image_0000002594458546.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D309479CC672E623FF18B8EAF8C0CBAF7762C5F33ED4360567C2CB47E6C0976 "点击放大")
 
 ### 列表
 
@@ -145,41 +145,41 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 在宽屏设备上，为避免结构过于单调且信息量过少，可通过重复布局来改善页面的浏览舒适度和使用效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/5DX02-HSQjKdbAoQvkJXDw/zh-cn_image_0000002364803481.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D55A655E3924741B749643DE7BB10C02E37F0327454963971A13BC7830998A5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/5DX02-HSQjKdbAoQvkJXDw/zh-cn_image_0000002364803481.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96C7FBCEC7C6695F1FED8CF030E0FD40E0274DF9417141244114EF7E7DB8645 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rrl2Ds-qQt2xcxnbzOesjw/zh-cn_image_0000002330925050.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CDBDA436A5296FB3107C5FB2A9B84FAD4274657C0EC91E2EDD30E9D71828B94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rrl2Ds-qQt2xcxnbzOesjw/zh-cn_image_0000002330925050.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFE0B934501F72BFF79C57D0719C7B690A187F20DA08F1B57958F8419EE8AB1F "点击放大")
 
 **列表的挪移布局**
 
 列表结构中的大视频或单张大图片，在宽屏设备上也可以通过图文挪移布局来避免视频或图片显示过大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/l3VGth6FQ4ykyjuZBY_i1Q/zh-cn_image_0000002364843381.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C1E1288D56E59FC8397AB66324C7178D4CFAAD9468014AC3AEC8DDFAA824BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/l3VGth6FQ4ykyjuZBY_i1Q/zh-cn_image_0000002364843381.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF9DBF43F279A7E56291AA1FEF7A9B626D9AC9BF89FAADF921896B03F1575791 "点击放大")
 
 **列表变瀑布流或宫格**
 
 可以通过从列表到宫格或瀑布流的布局变化，带来宽屏设备上更舒适的增值阅读体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/zm63Q8rAQsa0nbXehtqG_Q/zh-cn_image_0000002594458778.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=B75C5E901F331F073C734D4B5790311BC3961C2537638D801B622F24E2985C73 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/zm63Q8rAQsa0nbXehtqG_Q/zh-cn_image_0000002594458778.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=67D208F6CB64FBFE0EE8062FF782160F07909E3FF6CA954F79FB158D3E2CE464 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/gKBK3QxiQr6Gv1QJZqkkhg/zh-cn_image_0000002625058343.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=360972A963AAEA758E1113FF87EC7301B4D19C19E2FE4913D5B88D7FD6B02598 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/gKBK3QxiQr6Gv1QJZqkkhg/zh-cn_image_0000002625058343.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4635FCFB866D79AC0C166102D727A208AE1084D1FCEA23324649E2E02FA292 "点击放大")
 
 ### 卡片
 
 手机上的单列的卡片，在宽屏设备上，通过分栏 + 瀑布流/宫格布局的方式进行显示适配，提升浏览效率且提供舒适布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cMX6F-JqQm66AxnTTthUKQ/zh-cn_image_0000002624978361.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3BD1DDD496E8B33AEA53E5F142AC7920F9CD8AEC756FD5F874E07D10775BA5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cMX6F-JqQm66AxnTTthUKQ/zh-cn_image_0000002624978361.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1F4D467BE59165E2B7E3933F9C3528F9B052D71909D22D6D2B78FDFCFC156E "点击放大")
 
 ### 详情大图
 
 在宽屏设备上，页面内的大图可以通过延伸布局或挪移布局进行适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BWoPFy1MSPOiaevItCVC2Q/zh-cn_image_0000002594620420.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D26A15DDE62EE2751CE1DD628A9D738FAB433B579F820BF9550D64C9C4C7303 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BWoPFy1MSPOiaevItCVC2Q/zh-cn_image_0000002594620420.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=27316F85CC4E241D2B8CADB059CB8538E4EEA5BF722A71BAF82A2DA5BE94F63A "点击放大")
 
 ### 内容模块
 
 同一个设备上，也可以根据多个模块的内容尺寸进行自适应的挪移布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TM84HXlPScS_dMVB1GNfjg/zh-cn_image_0000002624980313.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2AB078EC8574372C363B4DF0FBA2CD8F078540EB17133FF0DC9A387E869AA93 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TM84HXlPScS_dMVB1GNfjg/zh-cn_image_0000002624980313.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=9058A4E4FD121AEB83C0E1577A217D1302C72BF7B2A84E96134E154557EDF34C "点击放大")
 
 ## 增值体验
 
@@ -195,7 +195,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 音视频等应用，为提供更沉浸的影音娱乐体验，或电商购物、金融理财、生活服务等应用为营造营销氛围感，可使用沉浸广告图效果。使用沉浸广告图时，广告图的背景和广告内容元素需要分层，并根据设备的屏幕宽度进行自适应布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AKqXCgisSI21TPEbj3oOPw/zh-cn_image_0000002625060737.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A70E43200F92947895CD01AC14FF0857949C43E6E06B268B3A09C92A2D88B3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AKqXCgisSI21TPEbj3oOPw/zh-cn_image_0000002625060737.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD2B66115FDC4DCFE4895D8DEB6540F78574EF62E4E60332E1BFCB1890640BB "点击放大")
 
 |--|
 |  |
@@ -204,7 +204,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 新闻阅读、社交资讯、生活服务、电商、办公等类型的内容，在详情页浏览内容时，可以通过上滑隐藏标题栏、工具栏，下滑或停留超过一定时长恢复显示标题栏、工具栏的方式，提供更沉浸的浏览体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/4CMQaQBlQxGLXisj-qgrpA/zh-cn_image_0000002594621168.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3836900F6C76FE38BE4AF09C8FFEB234A50AFA8B8E65BB7CE4E77FA85B50382 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/4CMQaQBlQxGLXisj-qgrpA/zh-cn_image_0000002594621168.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEEDA3A65A99CC6DC531925B035C64AB2953673D4FEBA37BC84FA10EA3CDADEC "点击放大")
 
 |--|
 |  |
@@ -218,7 +218,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 2 ) 减少弹幕对视频内容的遮挡。例如当屏幕内有黑边时，尽量在上方的黑边显示弹幕，当屏幕内没有黑边时，需要避免弹幕显示过多导致严重影响观影体验。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zNMxkDn7ROK4Wn2upwTWGA/zh-cn_image_0000002330925046.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E70B267727C390BE22717EB53523A7EA7236A89B426ED86D8235D92F675BA0 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zNMxkDn7ROK4Wn2upwTWGA/zh-cn_image_0000002330925046.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2B3B9B47D9D5FA3CDD0FACD3ED7BAEC83349C315141E5BF51A4D91865A5B31 "点击放大")|
 
 ### 高效体验
 
@@ -232,7 +232,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 分栏设计规范，请参阅[响应式应用架构](https://developer.huawei.com/consumer/cn/doc/design-guides/design-responsive-layout-structure-0000001748539684)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/4wOfofs-RCWQqj0k-621_A/zh-cn_image_0000002625060981.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=472C90EC325D4F1141BF834EB88577BEC8AD4C23E319333BBE9CB5EC8C92BD3D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/4wOfofs-RCWQqj0k-621_A/zh-cn_image_0000002625060981.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=998A3D7C3E89FE349FBE40AF08C7DB87F9328E5CB05DBF649D84329B1A35CC9D "点击放大")
 
 **应用内分屏**
 
@@ -240,7 +240,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 此类场景下，建议通过页面内的"分屏"按钮触发任务分屏。形成分屏后，"分屏"按钮自动切换为"全屏"按钮，点击"全屏"按钮，即退出另一侧的分屏任务，让当前焦点所在的任务回到全屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/39SH8UZGTN-e3U6t3EhUyw/zh-cn_image_0000002624980875.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=398EA8F35B63BCB8C43F3C1CD5E5F2BD1D309CD258897F5E46D115600D66E8EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/39SH8UZGTN-e3U6t3EhUyw/zh-cn_image_0000002624980875.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A692CB4DD04E58C38C1340A0711B442CF37BA56B2A724D68DDBD18FD98C441E "点击放大")
 
 **缩放**
 
@@ -250,9 +250,9 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 双指缩放的设计规范，请参阅[人机交互 - 手势](https://developer.huawei.com/consumer/cn/doc/design-guides/hmi-touchscreen-0000001928273206)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Fh9jv7_ITpmy8tdU1BjRzQ/zh-cn_image_0000002625061095.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBED0F2B37C6BFEC6A7F6053D68362B9345A4EBCDC49DEA772E63F046149288 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Fh9jv7_ITpmy8tdU1BjRzQ/zh-cn_image_0000002625061095.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DF803223A8A1706C657B6B45BAA7FA5DD5DC44C689B4B8FD5D9C119D6CAD59 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/KonGP5AlSPeNtHlQ5mLxzA/zh-cn_image_0000002594621690.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4EA74D4975763322C2314EF857BF0434CE462ED8F54D978057F81B67C2EA4B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/KonGP5AlSPeNtHlQ5mLxzA/zh-cn_image_0000002594621690.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2E225E786630DDBA80803246A2E1D10F22C98C9ABFB5E4391780AB87024450 "点击放大")
 
 ### 轻交互
 
@@ -260,16 +260,16 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 简单的新建、筛选、添加、浏览，或临时的支付、登录、设置等页面，可以通过浅层窗口避免在宽屏设备上大幅度的页面跳转带来的体验中断。应用可根据自身业务诉求考虑需要调用半模态控件的场景，并选择适合的半模态控件，从而达到浅层窗口的体验。可根据业务特性，采用以下三种浅层窗口样式中的一种。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BLrhVDIvQpSsKlTZMFX86w/zh-cn_image_0000002330925062.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E028E9125CCB3D6A9993C601952B2A3079F557E12D04AA12F542CD2C3542A63 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BLrhVDIvQpSsKlTZMFX86w/zh-cn_image_0000002330925062.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=60227E7F8AD825F2819BFE94D7468AA8053511AFC86A18372D7A795FCA4659F8 "点击放大")
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/rdBolO-3QJq7ZQS4DHVtog/zh-cn_image_0000002624981165.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D1F3A2A09CC55998CE44A645A9CE384936013871EC1BB9935613DE56E0607AF "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/rdBolO-3QJq7ZQS4DHVtog/zh-cn_image_0000002624981165.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA20A8E3791000777ACDD962EE4577DA53B1D60A6A5DE8A8FDBC6F74FC81F3A "点击放大")|
 
 **侧边面板**
 
 除浅层窗口外，在购物、浏览图片、浏览短视频、查看长视频等场景，可通过侧边面板实现边看边评、边看边买等便捷任务处理的轻交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1B8g8b6WREeHY4aBU4O_MQ/zh-cn_image_0000002594461818.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=535146F93203D8C6D97B7B0D422E57547519C4EFA462DDED054633F68446999A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1B8g8b6WREeHY4aBU4O_MQ/zh-cn_image_0000002594461818.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1C88C790FFDE79090797533DE881454F61856413B6AD074ABD65C0B8B31F38 "点击放大")
 
 **长按预览**
 
@@ -278,7 +278,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 长按预览菜单的设计规范，请参阅[人机交互 - 手势](https://developer.huawei.com/consumer/cn/doc/design-guides/hmi-touchscreen-0000001928273206)。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/H5Ag4e-9QYunOmooDNYrNQ/zh-cn_image_0000002624981307.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BB928157537DD1A734AFE7C48489AD05F90A558417129FFD5DDF1F989600694 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/H5Ag4e-9QYunOmooDNYrNQ/zh-cn_image_0000002624981307.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5A776775E2539D95CCD40A9B010CB556F88CB94C66155CA42C19C567716995 "点击放大")|
 
 ### 跟手交互
 
@@ -294,7 +294,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 3 ) 跟手的弹框默认和触发按钮左右居中对齐，无法居中对齐时靠近边缘对齐。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/R7-xaa8JS3CXjm46-1ph_g/zh-cn_image_0000002625061527.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50736C48AACC7DA91CB8028CB08F98E844A478E72C8ECB5FFB1CFA73FBF2A1B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/R7-xaa8JS3CXjm46-1ph_g/zh-cn_image_0000002625061527.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E9B8381A8085D114002BB6B6E8CCF3809268E7982E143EDCF84241407AC490 "点击放大")
 
 ### 折叠屏悬停
 
@@ -302,7 +302,7 @@ UX 体验的基础要求和评估标准，请参阅 [应用UX体验标准](https
 
 悬停态时，中间弯折区域难以操作且显示内容会变形，因此建议页面内容进行折痕区避让适配。建议上半屏内容由中线向上避让 16vp (3 毫米)、下半屏内容由中线向下避让 40vp (7 毫米)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ypt3F6EsSkef6rOYiAFGqA/zh-cn_image_0000002594622002.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=0282E632D1B47E8E55D08AD8DE5C2590701FE2D1C1CB02996466DF25884F06A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ypt3F6EsSkef6rOYiAFGqA/zh-cn_image_0000002594622002.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8B75771DB613E48CECFA07025CAAF5B190B1F4059CCC217E40D1A76CF0B4467 "点击放大")
 
 悬停态若触发应用内的弹出框、半模态等操作型控件，建议交互型控件在下半屏显示；若触发跟随上下文的控件，例如菜单等，建议跟随触发元素的位置显示。控件高度需要根据悬停态的屏幕尺寸进行最大高度的适配。
 

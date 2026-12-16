@@ -8,5 +8,5 @@
 
 以过滤大小超过10 MB的文件为例，通过DevEco Studio菜单栏的"Help > Edit Custom Properties..."选项，打开idea.properties配置文件，在文件中新增一行arkts.server.max.intellisense.filesize=10240，然后重启DevEco Studio。编辑器将过滤大小超过10 MB的文件。arkts.server.max.intellisense.filesize字段应配置为大于0的整数值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HRyHloUgS6i8NCynX29CFQ/zh-cn_image_0000002624638352.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E41E717BBE4FDF6D7F1B8883ED9404826A37C46736BA61FE9AB6AE36829D842)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HRyHloUgS6i8NCynX29CFQ/zh-cn_image_0000002624638352.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=2112C02C5A7CBD35E685C6C26B80CAC910C8704596EDCC28999F8D94C3BF6D02)
 

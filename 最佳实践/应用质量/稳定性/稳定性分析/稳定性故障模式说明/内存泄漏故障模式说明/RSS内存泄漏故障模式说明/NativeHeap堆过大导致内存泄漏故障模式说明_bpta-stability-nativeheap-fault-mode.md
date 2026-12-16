@@ -23,9 +23,10 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 
 ### 运维态问题分析思路
 
-开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section112542151112)对日志中的轻量化smaps维测信息进行分析，如果类型为"native heap"的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到NativeHeap内存泄漏问题。除了使用[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section174994597510)中展示的通用方法外，NativeHeap堆过大问题还可以通过以下方法缩小内存调用栈分析范围：
+开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)对日志中的轻量化smaps维测信息进行分析，如果类型为"native heap"的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到NativeHeap内存泄漏问题。除了使用[运维态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section174994597510)中展示的通用方法外，NativeHeap堆过大问题还可以通过以下方法缩小内存调用栈分析范围：
 
 * 分析轻量化NMD维测日志，排查可疑的内存泄漏区间如下：
+
   1. 单次申请32-48字节范围内的堆内存有127MB左右（133161808字节）。
   2. 单次申请48-64字节范围内的堆内存有336MB左右（351869376字节）。
 
@@ -41,13 +42,13 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
   ......
   ```
 
-* 根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
+* 根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0HkrrvK8QmWug-Rc3gnDmg/zh-cn_image_0000002829086523.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D9F14DDC25A8B6C3406BA3E892C6BC81F243375D0BBA480F8C1184A8236F97 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Xwu4MU5kTlqfXOqag8F8kg/zh-cn_image_0000002835942905.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C457A6238E86CEC8C9A60BC365DEB113504690407117C02843A56AA24FFCE77E)
 
 ### 开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位NativeHeap内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位NativeHeap内存泄漏问题。
 
 ## 案例分析
 
@@ -58,6 +59,7 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 **运维态分析思路**
 
 * 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+
 * 在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
 
   ```screen
@@ -101,7 +103,7 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
    9186304     6041112      277404             native heap           9    [anon:native_heap:jemalloc]
   ```
 
-* 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取轻量化NMD维测以及内存调用栈后，可以参考[运维态问题分析思路](#section151162273105)进行下一步分析，通过分析以下NMD维测日志，可以得出：402653184字节的内存共申请了4831838208字节，导致应用发生了RSS内存泄漏。
+* 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取轻量化NMD维测以及内存调用栈后，可以参考[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode#section151162273105)进行下一步分析，通过分析以下NMD维测日志，可以得出：402653184字节的内存共申请了4831838208字节，导致应用发生了RSS内存泄漏。
 
   ```screen
   ******************************
@@ -131,23 +133,35 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
   ```
 
 * 获取到内存栈日志后，开发者可以使用DevEco Studio中Profiler工具，导入内存栈日志进一步分析泄漏点：
-  * 打开DevEco Studio中的Profiler组件，单击下图①处导入获取的内存栈日志。
-  * 单击选择All Heap下的Native Heap泳道，如下图②处。
-  * 单击③处Call Trees查看内存申请调用栈。
-  * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-  * 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Rj0_67GeQ_eUG_qwEv2s_w/zh-cn_image_0000002800686606.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B5E7C280BF94E893D73749929C049F37E3BA5AAF7A98553968185620C2D6DD "单击放大")
 
-* 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wHWqYiAhT7--iFslOPXepA/zh-cn_image_0000002800526648.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FF7AE47505522EDC81AEEB10897A0C7A79D679EC364A19A5E20D78E6BF07D1 "单击放大")
+  * 打开DevEco Studio中的Profiler组件，单击下图①处导入获取的内存栈日志。
+
+  * 单击选择All Heap下的Native Heap泳道，如下图②处。
+
+  * 单击③处Call Trees查看内存申请调用栈。
+
+  * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+
+  * 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
+
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JCbw8aD-Q6-L1uENS_XeLA/zh-cn_image_0000002807502912.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4ACAE1F7B171C96F1EFBF237F5CF3D76124443230C2200AAC7D860540BAE964)
+* 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U8vqdx0PSHaVthtEqk6k2A/zh-cn_image_0000002807782904.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A964C482966A7BCB0CE6A4176A970927743D7F12F86910D4F8701CE60130895F)
 
 **开发态分析思路**
 
 对于开发态存在的问题，开发者大致能够推断出当前出现RSS内存泄漏的场景，那么可以通过尝试复现此场景并使用DevEco Studio中Profiler工具的Allocation功能抓取内存异常增长的点，可以参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。
 
-* 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/tJPagrC_RNalS-OwJeXirw/zh-cn_image_0000002829206463.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7796933AE48E07491C0914EF6FF74BCFB429D1D666A7796C33BAE3524DC5D664 "单击放大")
+* 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-* 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4sxP2SupT2mhjvIAGL6gcQ/zh-cn_image_0000002800526652.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C443F0416185C34CDA5B1A91D0C7E2D448F760AC4F6215433239EFD8D2CC6290 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/r-9ocJGhS820oQDgsZNibg/zh-cn_image_0000002835662905.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8CB5867849A437FD7E1F1BF5C637D810D965EF64966653842E0A1DFBC4FBC40)
+* 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
 
-* 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8tEj1bhxRwuWkdElv6NE5A/zh-cn_image_0000002829086521.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD2A9871761CD2E3858EA7D41BE196012A9A906D2CE67A77AFAA6A6A4D9F50C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Sdbfe55ZQA2ch9kEklt8tw/zh-cn_image_0000002835942907.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6381F5A42B5C425F6CE1CE933413C33771A0E0E669BB44BFB6311AA1EAAA298)
+* 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x4jWttocRnW0hleGtTV4Zw/zh-cn_image_0000002807502914.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F0ADBDBCBEB89F9F74098BA2FBBD4CFBB13E730B4C600068B6072D84392955)
 
 **修复建议**
 

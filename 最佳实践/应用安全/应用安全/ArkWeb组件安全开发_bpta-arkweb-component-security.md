@@ -306,7 +306,7 @@ ArkWeb默认不允许跨域访问本地文件资源，除非使用[setPathAllowi
 
 **【风险说明】**
 
-若允许ArkWeb组件同时加HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
+若允许ArkWeb组件同时加载HTTP和HTTPS的混合内容，则会引入中间人攻击风险。
 
 **【反例】**
 
@@ -540,24 +540,36 @@ struct WebComponent {
 **【反例】**
 
 ```TypeScript
-let url: string = this.controller.getUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
 
 **【正例】**
 
 ```TypeScript
-let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
-if (url === 'https://www.huawei.com') {
-  hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
-  // do some native invoke
-} else {
-  hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+jsBridge(cmd: string) {
+  try {
+    let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
+    if (url === 'https://www.huawei.com') {
+      hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
+      // do some native invoke
+    } else {
+      hilog.error(0x0000, 'ArkWebSecurity', 'Not allowed to execute: ' + cmd);
+    }
+  } catch (error) {
+    hilog.error(0x0000, 'ArkWebSecurity', `ErrorCode: ${error.code}, Message: ${error.message}`);
+  }
 }
 ```
 
@@ -1099,11 +1111,11 @@ struct WebComponent {
 }
 ```
 
-### 应用通过postMessage接口向网页传送敏感数据时，务必指定接收该消息的URI
+### 应用通过postMessage()接口向网页传送敏感数据时，务必指定接收该消息的URI
 
 **【描述】**
 
-在使用[WebMessagePort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webmessageport)和网页建立连接时，需要保证通信对端网页可信。
+在使用[Interface (WebMessagePort)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webmessageport)和网页建立连接时，需要保证通信对端网页可信。
 
 **【风险说明】**
 

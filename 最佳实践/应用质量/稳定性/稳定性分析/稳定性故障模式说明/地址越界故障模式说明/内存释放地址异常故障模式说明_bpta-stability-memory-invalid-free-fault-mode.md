@@ -2,10 +2,10 @@
 
 内存释放要求传入有效的堆内存对象起始地址，若传入偏移后的地址、未初始化指针、野指针或非堆内存地址，将导致非法释放。此类问题可能直接在释放接口中触发崩溃，也可能破坏堆内存管理结构，随后在其他模块的内存分配或释放过程中暴露，导致故障现场难以追溯。开启检测能力后，可在非法释放时检测异常并记录现场调用栈。
 
-本文结合、ASan（AddressSanitizer）、GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放地址异常问题的日志特征与定位方法，具体包括：
+本文结合ASan（AddressSanitizer）、GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍内存释放地址异常问题的日志特征与定位方法，具体包括：
 
-* [ASan堆内存释放地址非法](#section14741252144517)
-* [GWP-ASan堆内存释放地址非法](#section11832112555220)
+* [ASan堆内存释放地址非法](#asan堆内存释放地址非法)
+* [GWP-ASan堆内存释放地址非法](#gwp-asan堆内存释放地址非法)
 
 ## ASan堆内存释放地址非法
 
@@ -34,7 +34,7 @@
 
 ### 案例分析
 
-**案例一：**指针偏移导致堆内存非法释放
+**案例一**：指针偏移导致堆内存非法释放
 
 **问题现象**
 
@@ -67,7 +67,7 @@
        #3 0x7fbfa429f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
        #4 0x7fbf096900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
 
-   SUMMARY: AddressSanitizer: bad-free (/system/lib64/libclang_rt.asan.so+0xdb870) (BuildId: e535b144d2e5a0b26e777a78001e130175ae94be) 
+   SUMMARY: AddressSanitizer: bad-free (/system/lib64/libclang_rt.asan.so+0xdb870) (BuildId: e535b144d2e5a0b26e777a78001e130175ae94be)
    ```
 
 2. 分析报错栈，确认触发异常位置。
@@ -83,8 +83,7 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。如下图所示，XsanTest.cpp第236行代码触发异常，结合代码确认为执行free((int *)ptr + 1)时触发的异常。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iVotr1BITIiRbO28rGqJJg/zh-cn_image_0000002800525490.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=F99479D3B3CCD9163A3569413A41D16358E600944547CD38698E73A3FFBC55D9)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jU_FaS-7STqXUbrK7G1U3A/zh-cn_image_0000002807502832.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A7FB499E42A69FB8667B25FA98E7B06F3571D79021B8BE77499FF2269BA838)
 3. 分析分配栈，确认非法地址所在已分配内存对象。
 
    证据3：日志显示，待释放地址0x00260102d044位于一个100字节的已分配内存对象[0x00260102d040, 0x00260102d0a4)内部，相对于对象起始地址向右偏移4字节。
@@ -101,14 +100,13 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。解析结果如下图所示，可以确认该内存的申请位置位于代码第235行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/lsRsj_AES3eQU2B88Z0SBA/zh-cn_image_0000002829205305.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A1F79EC90F924FE09E8FF91D0FA6DB40D43C53F1A27B67860ABBD9575D4C26D)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/EPn5aVmBQS-he9-f61EHMg/zh-cn_image_0000002807782824.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E05F51A5D8678D93F5A9C853CC202CF2E1988F3FBEECAF42B22C096EDCDF67)
 4. 分析堆内存释放地址非法的控制流路径，如下图所示：
 
    1. 在函数内定义局部指针对象ptr，并申请100字节内存，并将地址赋值给ptr。
    2. 释放ptr+1指向的非法地址，导致ASan分配器检测到异常。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/V8aWsOKYQUGiPP4w7-6Nhg/zh-cn_image_0000002829205307.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=223FB240C6A5699D4D656612A3B8811D5B9B43B886A4D8D776C7164F4109AE44 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/T61de78aTVy7coeCe_wuQA/zh-cn_image_0000002835662825.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02F822AAC71AE6DD7D38ACC3DADB40C236D93BE904127DF50F58F75E3D47378)
 
 **问题结论与总结**
 
@@ -124,7 +122,7 @@
 
 ### 根因描述
 
-GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存释放地址非法（Invalid Free）本质上是：程序调用free()、delete、delete[]等释放函数时，传入的地址并非有效的堆内存起始地址。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gwpasan-detection#section2735718353)后，运行时会对堆内存分配进行采样，将采样对象放入受保护的内存池，并记录对象的起始地址、大小、分配栈和释放栈。当释放地址落在采样对象边界之外，或不是该对象的有效起始地址时，GWP-ASan会生成Invalid (Wild) Free异常日志。
+GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存释放地址非法（Invalid Free）本质上是：程序调用free()、delete、delete[]等释放函数时，传入的地址并非有效的堆内存起始地址。当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gwpasan-detection#gwp-asan使能)后，运行时会对堆内存分配进行采样，将采样对象放入受保护的内存池，并记录对象的起始地址、大小、分配栈和释放栈。当释放地址落在采样对象边界之外，或不是该对象的有效起始地址时，GWP-ASan会生成Invalid (Wild) Free异常日志。
 
 ### 问题分析思路
 
@@ -147,7 +145,7 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
 
 ### 案例分析
 
-**案例一** **：**指针偏移导致堆内存非法释放
+**案例一** ：指针偏移导致堆内存非法释放
 
 **问题现象**
 
@@ -194,7 +192,6 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
    ```
 
    1 byte to the left of表示非法释放地址为内存起始地址0x5bb1c18ff0左侧1字节，即0x5bb1c18fef；若为right则表示内存地址向右偏移1字节处的地址。
-
 3. 确认非法地址释放栈（Invalid (Wild) Free at）和分配栈（was allocated），解析对应代码。
 
    证据3：
@@ -210,8 +207,7 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出。如下图所示，1号位置为内存分配栈顶，2号位置为非法地址释放栈顶。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/_3RhCuElThGDVLuxNSaysQ/zh-cn_image_0000002829085359.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D2F365CE3B45A09156ECE2688DDE7FB9C08C6AA539BEA9DEF4478E84DCBFCAA "单击放大")
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/uuo3hsttTxGlD2GmCYaHuA/zh-cn_image_0000002835942827.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FABA3452323410FF738C388D604003F35C70A1BA5BC4D5089C83683B119BC748)
 4. 还原内存对象生命周期，确认问题根因。
 
    解析代码后确定，p申请了一块16字节的内存，起始地址为0x5bb1c18ff0，但释放的是p起始地址左侧偏移1字节的非法地址，即0x5bb1c18fef，并非返回的原始地址。

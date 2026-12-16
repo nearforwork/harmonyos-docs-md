@@ -25,15 +25,15 @@
 2. 选择要发布的应用，参考[发布HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-0000002271695230)完成应用信息和版本信息配置。 注意
    >
    > 按照法律法规要求，应用非公开上架同样需要提供相应的资质文档，具体要求请参见：[应用资质](https://developer.huawei.com/consumer/cn/doc/app/50104#section12801034120)、[配置备案信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-record-0000002319594705)。
-3. 选择软件包后，"应用上架 > 版本信息"页面会展示"发布类型"区域，选择"非公开发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WD_VVy60R6Gen4CSnH8k8Q/zh-cn_image_0000002789636988.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BEEA855D0FC0FB28FC9A0429695244C4DED2FA83B22BFE893CF4BFECB5BB1B)
+3. 选择软件包后，"应用上架 > 版本信息"页面会展示"发布类型"区域，选择"非公开发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WD_VVy60R6Gen4CSnH8k8Q/zh-cn_image_0000002789636988.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C499EBBF8BD74992FA093DCE4F63690A0500FCCF13F832A0370D8F69BA8AFD)
 
-4. 选择"非公开发布"，阅读弹框提示，确认无误后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ArLdEP9QQ7SgH1CjxoJW6Q/zh-cn_image_0000002789637002.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC1616CB05CFC83CE59D08B94F807BC5B82633164F5B64E178D9F11065FCFE3)
+4. 选择"非公开发布"，阅读弹框提示，确认无误后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ArLdEP9QQ7SgH1CjxoJW6Q/zh-cn_image_0000002789637002.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=582F49345BD4171A851491AD237FA55F179A4D8C3C34FAE58E608E4FFA2B8DE9)
 
 5. 点击"提交审核"，将应用提交至华为方进行发布审核。 审核通过上架后，版本信息页面的"发布类型"区域展示应用分发链接，链接形式为：https://appgallery.huawei.com/app/detail?id=*包名*。
 
    您可以将该分发链接分享给目标用户进行下载、安装或者更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KBK_p-UuTjuaxsplhaMRvA/zh-cn_image_0000002818836385.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=0798EC611273030AFA3AA70D0A33C8888CAECAE4A0F98B8C65216E6346CA990D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/KBK_p-UuTjuaxsplhaMRvA/zh-cn_image_0000002818836385.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F89B88DD7CA8003AA2F15B9812A71BCA96A3DA2A6F91A47E40C1D74CFBA6C37)
 
 ## 全网在架应用申请非公开发布
 
@@ -44,15 +44,15 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，点击"应用管理"。
 2. 选择要申请非公开发布的应用，参考[升级版本](https://developer.huawei.com/consumer/cn/doc/app/agc-help-maintain-upgrade-0000002236494386)完成应用信息和版本信息配置。
-3. 在版本信息页面的"发布类型"区域，选择"非公开发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Sq0Q9dkWS3qMw4eI-pvb9w/zh-cn_image_0000002818956299.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D716C43E852B0BD33BA2EDA26834BA9C9A8D2FC3CB7CA8DCB63D6DEA1AF881C)
+3. 在版本信息页面的"发布类型"区域，选择"非公开发布"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Sq0Q9dkWS3qMw4eI-pvb9w/zh-cn_image_0000002818956299.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2144008559EFD11B89B55578012EF7DAD152B45BCE9C6A306E0AF0A80B58D3C)
 
-4. 阅读弹框提示，确认无误后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/17om0WwsQw-anwv23SfySg/zh-cn_image_0000002789796922.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=2807D2A362F8ABF4A753B171962B34600F2297DFF28CFD17840464143E4F5751)
+4. 阅读弹框提示，确认无误后点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/17om0WwsQw-anwv23SfySg/zh-cn_image_0000002789796922.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F7C7FF4CECA6B09C2B78616E88E7257EB8E65C3221BDFDCFDF55FAC9159555)
 
 5. 点击"提交审核"，将应用提交至华为方进行发布审核。 审核通过上架后，版本信息页面的"发布类型"区域展示应用分发链接，链接形式为：https://appgallery.huawei.com/app/detail?id=*包名*。
 
    您可以将该分发链接分享给目标用户进行下载、安装或者更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pwct04pxSJCIVx_lcRbp5A/zh-cn_image_0000002789796924.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D2CA1B17B6C453AB619026312609887AC92311B6AC12CA41394ED0D6650C15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/pwct04pxSJCIVx_lcRbp5A/zh-cn_image_0000002789796924.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B10EC7561B10219AE5BAA4212372E331CC06556E486E57D31D4330979448F7)
 
 ## FAQ
 

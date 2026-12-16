@@ -59,5 +59,5 @@ struct MaskDemo {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hrm4f3jMTwKs_R3mQ34gig/zh-cn_image_0000002624475934.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE57F05C49784FA7EC33793A29664D1D79BCB9BE5270860B2D73BA5060E18C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/hrm4f3jMTwKs_R3mQ34gig/zh-cn_image_0000002624475934.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF17E65CECB72493A79FE64E6716C6EA50A9D0229A122655BC379A75A86A400)
 

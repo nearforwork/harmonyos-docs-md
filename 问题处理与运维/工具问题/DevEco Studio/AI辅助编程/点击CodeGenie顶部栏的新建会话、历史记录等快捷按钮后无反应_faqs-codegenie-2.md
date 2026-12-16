@@ -13,6 +13,6 @@ CodeGenie使用过程中，点击顶部栏新建会话、历史记录、Agent配
 1. 保存工程并关闭DevEco Studio。
 2. 打开当前DevEco Studio的安装目录，按如下安装路径找到**codegenie-plugin** 文件夹，手动删除此文件夹或将此文件夹移动到其他位置缓存备份。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ql_Y3NLhTuyw94USGWyU9A/zh-cn_image_0000002654838149.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FB02567FED22AA024FA061FD0A8EC48D17A8CC0D1EDC9E25917BF01FBDA952B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/ql_Y3NLhTuyw94USGWyU9A/zh-cn_image_0000002654838149.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EA2974C5417BCE2322103CC2832F578CC3E268BAEF26EDC8CF9487387D08F3)
 3. 在[官网链接](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)下载最新发布的**DevEco CodeGenie 6.0.2 Release** 版本，按照[插件安装指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie#section18337533718)安装和使用新版本插件。
 

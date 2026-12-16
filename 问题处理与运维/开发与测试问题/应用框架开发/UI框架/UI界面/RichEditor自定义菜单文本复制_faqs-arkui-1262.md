@@ -153,5 +153,5 @@ struct RichEditorExample {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/CzMF-xC7TfiKawerEDk0rg/zh-cn_image_0000002658955327.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA88A9A7CE6BE95F06FE0F4C4816899BF51C7758E4089BC6DF3247D2DC5A7F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/CzMF-xC7TfiKawerEDk0rg/zh-cn_image_0000002658955327.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91C05269ADB4875722EE7D6233E0F2AD28E5857CA5C25C82D7AD68DCDD938E1 "点击放大")
 

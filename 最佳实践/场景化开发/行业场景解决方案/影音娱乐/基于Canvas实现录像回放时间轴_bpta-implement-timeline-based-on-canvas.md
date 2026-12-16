@@ -22,7 +22,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 刻度线绘制主要将时间戳转换为Canvas像素坐标。例如，开发者自定义刻度间隔的宽度为intervalWidth（如intervalWidth = 10vp），相同长度的时间间隔对应10分钟，实现"固定时间对应固定像素"的精准映射，确保任意时间戳均能通过公式计算出唯一的画布坐标。
 
 **图1**时间-像素映射示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/LtLPwgdKSRaIvlnriEs-kg/zh-cn_image_0000002829205245.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF68AD6167B39E370A99D41D7D4E4B19539BBA7AE85CB95D954BCA35C28C51F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/0Ugu_93zRVe5esJW4yZSHw/zh-cn_image_0000002835546957.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB036C4AF02DFBE2C5A4EEADCE0F13D552B79C5947280C0D26BA7CC95E7809F6 "单击放大")
 
 ### 开发流程
 
@@ -200,7 +200,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
    * 边界限制：设置最小（10vp）和最大（180vp）缩放阈值，避免过度缩放。
 
    **图2**缩放时间轴示意图   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eJpV0KtcS2CJX7U7dvt-Uw/zh-cn_image_0000002800525432.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3987F5A04532C18CE6BE26C48931ED2C020CADD2C9F93BC10C6E2374FF9C7C16 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/XoFtqHiVQHWlTBcx5qrvkg/zh-cn_image_0000002835546955.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB230BE56CF55D3A4734245043BA0A7374F96B9200EE8923128123E72DF7E341 "单击放大")
 
    ```screen
    // Update per-division width
@@ -291,7 +291,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 滑动停止时，若时间轴中线对应的时间点在录像片段有效时间内，视频立即跳转并继续播放；若处于两端录像间的空白区域，系统自动跳转至最近的录像起始时间点，避免无画面时段，提高效率。时间轴滑动存在硬性边界限制，用户试图将时间轴向右滑动至所有录像片段的最末端（即最新一段录像的结束时间）时，将无法继续拖动，防止超出录像数据范围导致播放异常。
 
 **图3**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_5xWayDKQniahTxi6Uq5Iw/zh-cn_image_0000002829205247.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC899DD8D6EA9198584A172CFF5973FAD7F3A566A167BC1B953A19DFC0A4E9F5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/cHfj-dr0Rkyy3DCIv9B63A/zh-cn_image_0000002807107238.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30089936B5F91F674967782368332F171FDFF3485B18E8B4E3C02093FA7322C "单击放大")
 
 ### 开发步骤
 

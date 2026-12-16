@@ -157,7 +157,7 @@ export struct TwoPage {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9ea0jU7lTO2ZrJioKoNS9Q/zh-cn_image_0000002658917857.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=417C68E2C75A7AF6AAAA89E3374FB80B71636E057C0818EC7F5654B570739C7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/9ea0jU7lTO2ZrJioKoNS9Q/zh-cn_image_0000002658917857.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3E51AFA2D0750F2A0BA394E0793E0746AF420B3F0455C99D8E08964F588768 "点击放大")
 
 ## 背景知识
 

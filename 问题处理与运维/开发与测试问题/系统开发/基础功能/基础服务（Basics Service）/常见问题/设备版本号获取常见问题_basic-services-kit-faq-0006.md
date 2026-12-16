@@ -54,3 +54,7 @@ struct GetSysVersion {
 
 参考链接：[@ohos.deviceInfo (设备信息)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-device-info)。
 
+**Q：distributionOSVersion与sdkApiVersion版本映射不一致如何处理？**
+
+**A**：distributionOSVersion和sdkApiVersion二者无映射关系。部分生态样机/开发调试样机可能存在版本号显示与商用机不一致的情况，商用机上不存在此问题。若在开发调试阶段需要确认设备版本，可以使用DevEco Studio连接设备，以实际展示在DevEco Studio上的版本号为准。
+

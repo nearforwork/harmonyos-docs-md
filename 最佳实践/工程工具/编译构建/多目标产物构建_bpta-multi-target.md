@@ -20,7 +20,7 @@
 
 * 不同业务场景：在不同的业务场景中，同一个应用可能需要提供不同的功能或资源。例如，一个在线教育应用可能需要为学生提供学习资料，而为教师提供教学资料。HarmonyOS系统支持通过配置不同的Target来实现这种差异化定制。
 
-针对以上场景，开发者需要通过修改build-profile.json5、module.json5等配置文件，定义出不同的product和target。在这些配置文件中，开发者不仅可以为每个target指定不同的设备类型、源码集、资源等，并且还可以根据业务需要为不同的product分配不同的target。然后在构建过程中，构建工具会根据这些配置生成不同的target，然后通过不同的target搭配构建出不同的product产物。
+针对以上场景，开发者需要通过修改build-profile.json5、module.json5等配置文件，定义出不同的product和target。在这些配置文件中，开发者不仅可以为每个target指定不同的设备类型、源码集、资源等，并且还可以根据业务需要为不同的product分配不同的target。在构建过程中，构建工具会根据这些配置生成不同的target，然后通过不同的target搭配构建出不同的product产物。
 
 本文将通过一个具体的案例来介绍如何配置不同资源以及如何构建出多目标产物。
 
@@ -59,7 +59,7 @@ HarmonyOS多目标产物支持[HAP](https://developer.huawei.com/consumer/cn/doc
 
 ### 构建原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eeAp1cdKS3uH6Bd5XgTu7g/zh-cn_image_0000002800784126.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FEBACBC7D10315FA6231185103F28DB40501748489B0F781368F5AAE23E5D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ayh1ahO0RxWq3oWk54ygkQ/zh-cn_image_0000002835609943.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B89F28919C1519D3C13E4B0ABFEA83E75431CEE20A7438223155B35C4505AE)
 
 如图所示，在HarmonyOS应用开发过程中，一个应用通常包含多个HAR/HAP/HSP模块。每个HAR/HAP/HSP模块可以通过配置模块级的build-profile.json文件定义多个target，每个target可以定制不同的资源（具体可参考上文定制项介绍）。因此形成了具有差异性的target，如：Module A通过定制生成了TargetA-1、TargetA-2；Module B通过定制生成了TargetB-1、TargetB-2、TargetB-3；Module C通过定制生成了TargetC-1、TargetC-2。然后通过配置工程级的build-profile.json定义多个product，每个product可以依赖不同的Target并且配置不同的App产物定制项。因此形成了具有差异的product，如：依赖TargetA-1、TargetB-1、TargetC-1构建出App-product1；依赖TargetB-3、TargetC-2构建出App-product2。最终在构建工程时选择相应的product就可以显示出对应的定制效果。
 
@@ -300,12 +300,12 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
    }
    ```
 
-   在该配置文件中，配置了product名称、产物bundleName、签名配置信息、应用图标、依赖的target信息。这里需要注意的是，依赖的HAR模块需要在引用他的模块内配置依赖关系。我们的案例是在entry模块里调用的HAR包，所以需要在其对应的oh-package.json5文件中配置dependencies依赖。
+   在该配置文件中，配置了product名称、产物bundleName、签名配置信息、应用图标、依赖的target信息。这里需要注意的是，依赖的HAR模块需要在引用它的模块内配置依赖关系。我们的案例是在entry模块里调用的HAR包，所以需要在其对应的oh-package.json5文件中配置dependencies依赖。
 4. 实现不同目标产物需要定制的业务逻辑。
 
    * 通过[定义产物的source源码集-sourceRoots](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides#section18668905913)的差异性代码空间，实现标题（代码文件）多目标效果。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/9XHzKNNoRHaNzsgXE0WNpA/zh-cn_image_0000002829343991.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE9F90CDE4987A91F4ABA2EB85B9725DD4C2F8999AF749F5802AF999DAF57B4) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/4h6kNSG7SKuXoAQ12wwEfQ/zh-cn_image_0000002829303931.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8FFA990561600DA57B3A6B8CD91FBC7CE6A6A0E598FED56FBCF5AC9C1BCE850)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0wPkZf3DQCaUe3rmpF5TkQ/zh-cn_image_0000002807170302.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F059BCE9485EB4B11390013C43067FB3AF50C8D13ECFC94E261D1AAC204A0439) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ACznQToUSDWti73DuCCBJA/zh-cn_image_0000002807330232.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2773EDF16083FD038E2767952AB1DD3EE4B19140E82F1E45EEB550E1F9DE84B)
 
      在上述配置文件中，配置了HAP模块的source源码集-sourceRoots目录，official版本与test版本分别对应src/official_pages和src/test_pages。
 
@@ -325,7 +325,7 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
      export const getTitleName = () => $r('app.string.title')
      ```
 
-     在Index.ets文件中，通过import packageName的方式，省略sourceRoot，可以实现不同target下的差异化构建（ import xxx from '<packageName>/sourceFileName'）。该能力具体可参考：[source源码集-sourceRoots配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides#section18668905913)。
+     在Index.ets文件中，通过import packageName的方式，省略sourceRoot，可以实现不同target下的差异化构建（ import xxx from '<packageName>/sourceFileName'）。该能力具体可参考：[定义产物的source源码集-sourceRoots](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides#section18668905913)。
 
      ```TypeScript
      import { MainPage } from 'myhar'
@@ -378,7 +378,7 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
 
    * 在HAR模块引用差异性资源，实现页面中资源多目标效果。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/NbgVz4m1Ty2mFPOdUbRs2Q/zh-cn_image_0000002800944074.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A70833FC0E750B7D25E85EE55A87875CC509947587ED4864AF25A6280C26DE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/yg-EiZsURSqsD9--YsjTNA/zh-cn_image_0000002800784128.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABCC310EA5BB682563C37151ECB5F99844A6D5CBF48558AC3AB0FEA60A3026C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/-TWQVimGTTKMKRajBiIORA/zh-cn_image_0000002835449969.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7BAC8187C475F6720DA51C9BBE5389B0563BC9D1E9CAF6AD21818531913D83) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GXNbxwepQVatDuScuDG8NQ/zh-cn_image_0000002835609945.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6DF1E4899EA01EF5D1C8F25D1ECE7FA8260BDA6798C35175CFFA011B2659CC)
 
      在上述配置文件中，我们配置了HAR模块的资源文件路径，official版本和test版本分别对应src/main/official/resources和src/main/test/resources文件。
 
@@ -406,15 +406,15 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
 
      **图1** official版本
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/PvBnZtRvSiirk9fI4B61fA/zh-cn_image_0000002829343993.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1CE9CB054178556333D79F0F3A372A5DD6AACDD781F1ECCAE7CF18CB2F3DFD5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DtomRl4zSTuJRwmPUyiGVg/zh-cn_image_0000002807170304.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFEB9556A044E673B7F8DBECAADB49E6DCECB11DD63C9673FBB52CE6B393A81B)
 
      **图2** test版本
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/BvgFyfPYQfCdHAK7PYM6jA/zh-cn_image_0000002829303933.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=13FE890D57EF05D198DA3BE8D827C87220F50B8308D9870CCC0FC336350EB816)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/rP_W3xG0Sd68uz9ofrXzqw/zh-cn_image_0000002807330234.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D5698AAD9488E128A73A286850D57811F4E7C3BCD06A66C593340C7E83FC7C)
 
      在先前的案例中，已经介绍了如何在sourceRoots目录配置的差异性代码空间中实现对同名文件中的同名方法的调用。这里主要介绍在不同的target中如何调用不同名的文件中的不同方法。
 
-     首先，需要通过配置文件中配置的自定义参数[生成相应的BuildProfile.ets文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-get-build-profile-para-guide#section8279154125918)。上述HAR模块的配置文件中，我们配置了buildProfileFields自定义参数"productName"，在official和test版本中分别配置了不同的值"official"和"test"。这样我们构建不同的产物版本就会生成不同的"productName"值，用于在代码工程中区分不同的产物版本。
+     首先，需要通过配置文件中配置的自定义参数[生成BuildProfile类文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-get-build-profile-para-guide#section8279154125918)。上述HAR模块的配置文件中，我们配置了buildProfileFields自定义参数"productName"，在official和test版本中分别配置了不同的值"official"和"test"。这样我们构建不同的产物版本就会生成不同的"productName"值，用于在代码工程中区分不同的产物版本。
 
      然后，分别在official和test的对应的sourceRoots目录下创建不同的ets文件，并导出相应的组件。如示例中在HAR模块的src/official_pages目录下创建了OfficialSecondPages.ets并export了一个OfficialSecond组件，然后在src/test_pages目录下创建了TestSecondPages.ets并export了一个TestSecond组件。这两个组件中分别包含了不同的页面信息。
 
@@ -457,17 +457,17 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
 
    **图3** 构建图示
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wLrumoPyTx-rLMlvVhKR5w/zh-cn_image_0000002800944076.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4944E5457C85C44B6AD057F17DEE34F42731D0F37A8A842A8E0944371AD41BD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/KKQXQDQdT5CtQrtAFVMQkw/zh-cn_image_0000002835449971.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=71BB46B3690508E7086334B9BCC877C220A543F9F4A9A9420AB3D7291CF81C84)
 
    首先点击DevEco Studio工具右上角的Product按钮，即图中的1号标识处，然后在2号标识处选择对应的product工程，选择完工程之后会自动映射出我们文件中已经依赖的target，最后点击Apply应用。上述操作完成之后就可以点击运行按钮查看多目标产物效果了。本案例运行效果图如下：
 
    **图4** Official版本
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Mgavo81jQKKBSPkF2EmBPg/zh-cn_image_0000002800784130.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=2966C5861F68621416A03BFEA550F7E7CEDA2CC9C12C17B40AE0FDC5E0B526F8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bouBS5_UQl-zCdpVaPt8Dw/zh-cn_image_0000002835609947.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5FAC9419BFFE2D6588587AD014B4D4B69917D4FA15F9101B0692D3503F368E7)
 
    **图5** Test版本
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/B0UIBjkMSuOlNk-3WxyLlg/zh-cn_image_0000002829343995.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5040124DEA80FF27965BBF3ABA5F894D6AF6D62C2F8D65A0F2A4D1769DF2B9F8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/i6tZvl73SNaGAGM09JGBtQ/zh-cn_image_0000002807170306.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9097EEBE7093620920E5189BE13EAE074E9E02465A632F07D7645C72F7A54116)
 
 ## 常见问题
 
@@ -477,19 +477,19 @@ Test版本：工程会在首页中显示Test版的资源以及一个页面跳转
 
 首先需要在每个product下添加配置项"signingConfig"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hKqJrl_LSqKtgOpifZmgVQ/zh-cn_image_0000002829303935.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA871231BD8BDEC403B94C3FA0305C8F8BBD236A3140E73F16E2AB2E750E69A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/s2iJip7ZQ4e9KDTKQ39pyw/zh-cn_image_0000002807330236.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4EA92903D316548EDBECF8973185B1E154A30E4CC4BBAAC1C4B64D9B681F352)
 
 然后进入到签名配置页面，点击加号，添加签名信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MmtQXFU1RUyxr_ynIkT32Q/zh-cn_image_0000002800944078.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C359999878CAB2BCA83FE2545701860B56779F3716FAB19DDD696D2D08B4F0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/diQzDfCdR0CIw_crTbmg7w/zh-cn_image_0000002835449973.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF154A2FC85AE5468D653362F91E6FEAD97384A316B5F980A1DD880F183E6066)
 
 然后选择对应的bundle name，并填写上面配置的"signingConfig"信息（每个product产物都需要配置）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/weHuub8oQKCDasmkKQSkqg/zh-cn_image_0000002800784132.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B21911F7FDD9D524932B5D653E9FFD4B9734B5CCB06A8F3E0B083AC423A7534)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/oZBkTkmrSuiXKfICb8g-OQ/zh-cn_image_0000002835609949.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5FEC89B62152010F87002CC94CCCBB674CE107B14C1607D70609A0B7DB4837)
 
 点击ok之后，进行签名即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/2wl6J1P-R2uqHJM2o_3O4w/zh-cn_image_0000002829343997.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0ACDF76D201FFF9CB898D5743F7285AB372D65B05AFDA7D4EF3CCC9D390274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mEf3CO8OTFufyr6PStU0XA/zh-cn_image_0000002807170308.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C931FE76E4C61CF243C63D6F00BA00E6952F77F6A1E41538CAE676941C1B670)
 
 ## 示例代码
 

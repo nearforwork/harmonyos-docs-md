@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1ZAdLbe3Q0Sns3U5Jfid2Q/zh-cn_image_0000002628603740.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC5293AA4C62A8C92D871241CBF3AED0608E8C383384086955CEABCA217C24C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1ZAdLbe3Q0Sns3U5Jfid2Q/zh-cn_image_0000002628603740.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E71640DE2FD487D1206C63DB2B4C61D488EBD22885D91195EE03AA2FC50D70B "点击放大")
 
 ## 背景知识
 
@@ -65,7 +65,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/X8DcuXBmQTiDfDooJwsS8A/zh-cn_image_0000002658843007.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE181BD4D7EE1189CCC4BA5E3BD1F9122C3E815024B99DB47FB57EE36BE33EC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/X8DcuXBmQTiDfDooJwsS8A/zh-cn_image_0000002658843007.jpg?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D1A65E157F13F86576A03E1FFA836810BDC051E034954973CB6CBB67737EB9 "点击放大")
 * **方案二** ：在TextArea组件外面再套一层Scroll组件，通过Scroller控制器滚动到容器边缘，从而实现自动滚动。
 
   ```ts
@@ -107,5 +107,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/cGseAElSR_6v0FdES4AiTw/zh-cn_image_0000002628763642.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=373EC751AAA716D7853DF111FD1FC9B4557440113172677BC609A027ABAC0BD3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/cGseAElSR_6v0FdES4AiTw/zh-cn_image_0000002628763642.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF43B902FAD5FABC7179487A76F789F4AC900B5C366FFAFA9520588CB4BDFB9 "点击放大")
 

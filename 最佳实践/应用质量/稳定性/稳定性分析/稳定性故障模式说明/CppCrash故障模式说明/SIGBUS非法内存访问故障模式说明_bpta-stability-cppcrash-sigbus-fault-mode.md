@@ -11,13 +11,17 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
 此类问题，通常情况下会有如下几种可能。
 
 1. 结构体未对齐：使用#pragma pack或手动偏移导致成员未对齐。
+
 2. 指针强制类型转换：将char*转换为int*等，导致访问地址不满足对齐要求。
 
 问题分析的步骤如下。
 
 1. 确认类型：确认信号为SIGBUS，错误码为BUS_ADRALN。
+
 2. 调用栈分析：参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)，使用llvm-addr2line工具定位具体访问未对齐地址的代码位置。
+
 3. 代码分析：仔细检查指针类型转换、结构体定义、内存分配方式，确认是否存在未对齐访问。
+
 4. 更多日志：查看完整崩溃日志文件（FatalLog），或在DevEco Studio中使用FatalLog查看功能，结合寄存器和内存映射进一步确认。
 
 ### 关键字
@@ -25,11 +29,12 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
 关注CppCrash故障日志中是否有如下关键字。
 
 * SIGBUS
+
 * BUS_ADRALN
 
 ### 案例分析
 
-**案例一：栈指针未对齐触发BUS_ADRALN故障**
+**案例一：主动构造BUS_ADRALN故障**
 
 **问题现象**
 
@@ -46,7 +51,7 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    证据1：
 
    ```screen
-   Reason:Signal:SIGBUS(BUS_ADRALN)@0x0000007f5158a251 
+   Reason:Signal:SIGBUS(BUS_ADRALN)@0x0000007f5158a251
    Fault thread info:
    Tid:7875, Name:ppcrashanalysis
    #00 pc 0000000000028950 /data/storage/el1/bundle/libs/arm64/libentry.so(TestSigBusADRALN001(napi_env__*, napi_callback_info__*)+24)(9292a79a3a85a8e682ac2c774db1d42ff07d1ac4)
@@ -56,7 +61,6 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    ```
 
    说明1：在访问0x0000007f5158a251地址时，触发了SIGBUS(BUS_ADRALN)异常，可以看到该地址不能被4整除。
-
 2. 分析崩溃栈，第#00帧，即为触发内存访问错误的调用栈帧。
 
    证据2：查看CppCrash故障日志中，Fault thread info的栈信息。
@@ -69,10 +73,9 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    ```
 
    说明2：在第#00行代码处触发了BUS_ADRALN异常。
-
 3. 查找上下文，在DevEco Studio中，直接点击该帧，即可跳到崩溃的代码。代码分析需要检查指针类型转换、结构体定义、内存分配方式，确认是否存在未对齐访问。
 
-   证据3：从上往下跳过C库的调用栈，找到调用abort函数的调用栈（#03层调用栈），从这里结合LastFatalMessage进行分析。
+   证据3：从上往下跳过C库的调用栈，找到调用abort()函数的调用栈（#03层调用栈），从这里结合LastFatalMessage进行分析。
 
    ```cpp
    #if defined(__aarch64__)
@@ -90,7 +93,7 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
 
    **AArch64 ABI要求** ：栈指针必须保持**16字节对齐**。这是硬件和ABI的强制要求。
 
-   orr x0, x0, #0x1：人为破坏对齐，把最低位设为 1。
+   orr x0, x0, #0x1：人为破坏对齐，把最低位设为1。
 
    mov sp, x0：设置了一个非法的栈指针。
 
@@ -113,7 +116,7 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    证据1：
 
    ```screen
-   Reason:Signal:SIGBUS(BUS_ADRALN)@0x0000005ac3b0a96e 
+   Reason:Signal:SIGBUS(BUS_ADRALN)@0x0000005ac3b0a96e
    Fault thread info:
    Tid:8001, Name:ppcrashanalysis
    #00 pc 000000000000b96e /data/storage/el1/bundle/libs/arm64/libentry.so(9292a79a3a85a8e682ac2c774db1d42ff07d1ac4)
@@ -124,7 +127,6 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    ```
 
    说明1：Reason:Signal:SIGBUS(BUS_ADRALN)@0x0000005ac3b0a96e，可以看到地址未对齐。
-
 2. 找到异常函数，#00栈帧未映射到有效的代码，继续分析#01栈帧。
 
    证据2：第9行为异常代码。
@@ -139,7 +141,6 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
    ```
 
    说明2：可以看到是funcAddr的低地址异常。
-
 3. 继续分析funcAddr异常原因。
 
    证据3：
@@ -162,7 +163,7 @@ SIGBUS中BUS_ADRALN表示内存地址对齐错误，该错误发生在尝试访�
        0000005ac3b0a978 7341726567676972   "riggerAs"
    ```
 
-   说明3：由于0x0000005ac3b0a96e地址上是普通字符，无法被当成可执行代码，导致GetName调用异常，触发了崩溃。
+   说明3：由于0x0000005ac3b0a96e上是普通字符，无法被当成可执行代码，GetName调用方式异常，触发了异常。
 
 ### 常见易错代码预防建议
 
@@ -178,22 +179,28 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
 
 对于SIGBUS BUS_OBJERR类型的崩溃，通常情况下可能由以下原因导致：
 
-1. 内存映射文件截断：文件被mmap映射后又被其他进程截断（ftruncate），导致访问映射区域中超出文件新大小的部分时触发此错误。因为进程的虚拟地址仍存在，但支撑它的文件内容已消失，操作系统需用BUS_OBJERR来区分普通的无效内存访问。
+1. 内存映射文件截断：文件被mmap()函数映射后又被其他进程截断（ftruncate），导致访问映射区域中超出文件新大小的部分时触发此错误。因为进程的虚拟地址仍存在，但支撑它的文件内容已消失，操作系统需用BUS_OBJERR来区分普通的无效内存访问。
+
 2. 内存映射I/O（MMIO）错误：直接访问硬件寄存器时若方式不当（如读取未就绪的状态寄存器），硬件总线会拒绝访问并触发异常。
+
 3. 系统资源限制：内核在处理缺页异常时，可能因资源限制而发送BUS_OBJERR信号给进程。
 
 问题分析的步骤如下：
 
-1. **确认类型：** 首先确认崩溃信号是否为SIGBUS，且si_code是否为BUS_OBJERR，这直接指明了问题的性质。重点关注**访问出错的地址** (fault addr) 和**导致崩溃的代码位置** （backtrace)，这是定位问题的物理出发点。
-2. **调用栈分析：**找到异常内存访问的调用栈，根据栈帧崩溃文件名，转到业务代码栈帧去查看崩溃的函数。
-3. **代码分析：** 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)，使用llvm-addr2line工具结合调用栈文件和地址偏移，找到具体业务代码行。根据代码上下文，分析其中可能存在的逻辑问题，从崩溃点出发逆向分析，数据从何而来，是否涉及mmap映射，对应的文件是否存在并发修改等问题。
-4. **更多日志：**结合崩溃日志文件中的其他信息，以及hilog日志，还原更多故障现场信息，进行定位。
+1. **确认类型：** 首先确认崩溃信号是否为SIGBUS，且si_code是否为BUS_OBJERR，这直接指明了问题的性质。重点关注**访问出错的地址** 和**导致崩溃的代码位置**，这是定位问题的物理出发点。
+
+2. **调用栈分析：** 找到异常内存访问的调用栈，根据栈帧崩溃文件名，转到业务代码栈帧去查看崩溃的函数。
+
+3. **代码分析：** 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)，使用llvm-addr2line工具结合调用栈文件和地址偏移，找到具体业务代码行。根据代码上下文，分析其中可能存在的逻辑问题，从崩溃点出发逆向分析，数据从何而来，是否涉及调用mmap()函数进行内存映射，对应的文件是否存在并发修改等问题。
+
+4. **更多日志：** 结合崩溃日志文件中的其他信息，以及hilog日志，还原更多故障现场信息，进行定位。
 
 ### 关键字
 
 关注CppCrash故障日志中是否有如下关键字。
 
 * SIGBUS
+
 * BUS_OBJERR
 
 ### 案例分析
@@ -265,8 +272,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    pstate:0000000060001000 esr:0000000092000047
    ```
 
-   说明1：上图所示，Reason字段中的可以看到崩溃类型为Signal:SIGBUS(BUS_OBJERR)@0x0000005a42159400。后面便为访问出错的地址。
-
+   说明1：Reason字段中的可以看到崩溃类型为Signal:SIGBUS(BUS_OBJERR)@0x0000005a42159400。后面便为访问出错的地址。
 2. 分析崩溃栈。
 
    证据2：
@@ -284,7 +290,6 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    ```
 
    说明2：通常认为标准库、系统so较为稳定，因此优先分析崩溃栈帧中的业务部分调用栈。
-
 3. 找到上下文。
 
    参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号，通常用法为llvm-addr2line -Cfie libentry.so 00000000000f2f5c，即可定位到行号，so为带符号版本。
@@ -297,14 +302,14 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
        const char* fileName = "/data/storage/el2/log/sigbustest";
        size_t mapSize = 4096 * 2;
        size_t truncateSize = 4096;
-       
+
        // 1. Create and fill a file (O_SYNC reduces cache latency)
        int fd = open(fileName, O_RDWR | O_CREAT | O_TRUNC | O_SYNC, 0666); // 0666 : -rw-rw-rw-
        if (fd < 0) {
            perror("open failed.");
            return nullptr;
        }
-       
+
        // Write real data to the file (ensure the file has content)
        char buf[4096] = { static_cast<char>(0xAA) };
        if (write(fd, buf, mapSize) != static_cast<ssize_t>(mapSize)) {
@@ -312,7 +317,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
            close(fd);
            return nullptr;
        }
-       
+
        // 2. Map the entire file.
        void* addr = mmap(nullptr, mapSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
        if (addr == nullptr) {
@@ -320,7 +325,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
            close(fd);
            return nullptr;
        }
-       
+
        // 3. Truncate file (reduce)
        if (ftruncate(fd, truncateSize)) {
            perror("ftruncate failed.");
@@ -328,11 +333,11 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
            close(fd);
            return nullptr;
        }
-       
+
        // 4. Accessing the truncated area (offset 5120 > truncateSize = 4096)
        volatile char* fault = static_cast<volatile char *>(addr) + 5120;
        *fault = 'X';
-       
+
        munmap(addr, mapSize);
        close(fd);
        return nullptr;
@@ -340,7 +345,6 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    ```
 
    说明3：此处可以直接定位到具体访问的变量，排查其访问合法性。
-
 4. 确认故障地址，然后计算访问偏移，最后检查文件状态三步进行检查。上述案例确认为文件被截断导致文件大小小于映射大小，实际访问超过文件大小的偏移时触发崩溃。
 
 **问题结论与总结**
@@ -355,7 +359,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
 
 **问题现象**
 
-一个多线程日志缓存服务使用内存映射文件作为底层存储。**线程** **A（写入线程）** 不断将日志记录追加写入映射文件的末尾区域；**线程** **B（维护线程）** 定期对文件进行"截断清理"，删除过期的旧日志（即缩小文件大小）。
+一个多线程日志缓存服务使用内存映射文件作为底层存储。线程A（写入线程）不断将日志记录追加写入映射文件的末尾区域；线程B（维护线程）定期对文件进行"截断清理"，删除过期的旧日志（即缩小文件大小）。
 
 触发业务代码调用后，应用触发退出，并生成崩溃文件。
 
@@ -423,8 +427,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    ...
    ```
 
-   说明1：上图所示，Reason字段中的可以看到崩溃类型为Signal:SIGBUS(BUS_OBJERR)@0x0000005a420d3400。后面便为访问出错的地址。
-
+   说明1：Reason字段中的可以看到崩溃类型为Signal:SIGBUS(BUS_OBJERR)@0x0000005a420d3400。后面便为访问出错的地址。
 2. 分析崩溃栈。
 
    证据2：
@@ -440,14 +443,13 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    ```
 
    说明2：通常认为标准库、系统侧so较为稳定，因此优先分析崩溃栈帧中的业务部分调用栈。
-
 3. 找到上下文。
 
    参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号，通常用法为llvm-addr2line -Cfie libentry.so 000000000001005f0，即可定位到行号，so为带符号版本。
 
    证据3：从上往下跳过C库的调用栈，找到内存访问出错的调用栈，对应#00层调用栈。
 
-   ```screen
+   ```cpp
    napi_value AccessMemWithoutCheck(napi_env env, napi_callback_info info)
    {
        const char* fileName = "/data/storage/el2/log/sigbustest";
@@ -477,7 +479,7 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
            munmap(addr, mapSize);
        });
 
-       // Thread B: simulate the log clearing thread and continuously truncates the file to truncated size.
+       // Thread B: simulate the log clearing thread and continuously truncates the file to tuncated size.
        std::thread cleaner([=] () {
            while (true) {
                int fd = open(fileName, O_RDWR);
@@ -493,7 +495,6 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
    ```
 
    说明3：此处可以直接定位到具体访问的变量，排查其访问合法性。
-
 4. 排查访问合法性。一般遵循先确认故障地址，然后计算访问偏移，最后检查文件状态三步进行检查。上述案例确认为文件被截断导致文件大小小于映射大小，实际访问超过文件大小的偏移时触发崩溃。
 
 **问题结论与总结**
@@ -504,12 +505,13 @@ SIGBUS BUS_OBJERR类型的Native崩溃，根本原因在于程序访问的内存
 
 使用一个全局std::mutex保护：
 
-* **写入线程** ：在访问映射内存（尤其是靠近映射末尾的区域）之前加锁，访问完毕后解锁。
-* **清理线程** ：在执行ftruncate截断文件之前加锁，截断完成后解锁。
+* **写入线程**：在访问映射内存（尤其是靠近映射末尾的区域）之前加锁，访问完毕后解锁。
+
+* **清理线程**：在执行ftruncate()函数截断文件之前加锁，截断完成后解锁。
 
 这样，当文件正在被截断时，写入线程会被阻塞，不会访问到已经失效的地址；反之，当写入线程正在使用映射区域时，截断操作无法执行，避免了文件大小在访问中途变化。
 
-**注意** ：由于mmap映射的大小是固定的，如果截断到比原映射更小，后续加锁访问时需要确保写入偏移不超过当前文件的实际大小（修复中也会加入边界检查，作为第二层防护）。
+**注意**：由于mmap()函数映射的大小是固定的，如果截断到比原映射更小，后续加锁访问时需要确保写入偏移不超过当前文件的实际大小（修复中也会加入边界检查，作为第二层防护）。
 
 ```cpp
 std::mutex g_fileMutex;
@@ -521,7 +523,7 @@ napi_value AccessMemWithCheck(napi_env env, napi_callback_info info)
     size_t mapSize = 4096 * 2;
     size_t truncateSize = 4096;
     size_t safeOffset = 5120;
-    
+
     // 1. Create and fill a file (O_SYNC reduces cache latency)
     int fd = open(fileName, O_RDWR | O_CREAT | O_TRUNC | O_SYNC, 0666); // 0666 : -rw-rw-rw-
     if (fd < 0) {
@@ -530,7 +532,7 @@ napi_value AccessMemWithCheck(napi_env env, napi_callback_info info)
     }
     ftruncate(fd, mapSize);
     close(fd);
-    
+
     // Thread A: simulate log writing thread.
     std::thread writer([=] () {
         int fd = open(fileName, O_RDWR);
@@ -553,7 +555,7 @@ napi_value AccessMemWithCheck(napi_env env, napi_callback_info info)
         }
         munmap(addr, mapSize);
     });
-    
+
     // Thread B: simulate the log clearing thread and continuously truncates the file to truncated size.
     std::thread cleaner([=] () {
         while (g_running.load()) {
@@ -563,7 +565,7 @@ napi_value AccessMemWithCheck(napi_env env, napi_callback_info info)
             close(fd);
         }
     });
-    
+
     writer.join();
     cleaner.join();
     return nullptr;
@@ -576,7 +578,7 @@ napi_value AccessMemWithCheck(napi_env env, napi_callback_info info)
 
 1、检查文件大小并限制访问范围。
 
-```screen
+```cpp
 int CorrectMmapUsage()
 {
     const char* filePath = "/tmp/correct_mmap_test";
@@ -603,7 +605,7 @@ int CorrectMmapUsage()
     }
     fileSize = st.st_size;
 
-    // The mapped area does not exceed the file size.
+    // The mapped area dose not exceed the file size.
     size_t mapSize = fileSize;
     void* mapped = mmap(nullptr, mapSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     close(fd);
@@ -628,7 +630,7 @@ int CorrectMmapUsage()
 }
 ```
 
-2、封装安全的mmap访问。
+2、封装安全的mmap()函数访问。
 
 ```cpp
 class SafeMmap {
@@ -643,14 +645,14 @@ public:
             close(fd_);
         }
     }
-    
+
     bool Open(const char* filePath, size_t expectedSize = 0)
     {
         fd_ = open(filePath, O_RDWR | O_CREAT, 0644); // 0644 : -rw-r--r--
         if (fd_ < 0) {
             return false;
         }
-        
+
         if (expectedSize > 0) {
             if (ftruncate(fd_, expectedSize) != 0) {
                 close(fd_);
@@ -667,7 +669,7 @@ public:
             }
             size_ = st.st_size;
         }
-        
+
         mapped_ = mmap(nullptr, size_, PROT_READ | PROT_WRITE, MAP_SHARED, fd_, 0);
         if (mapped_ == MAP_FAILED) {
             close(fd_);
@@ -675,36 +677,36 @@ public:
             size_ = 0;
             return false;
         }
-        
+
         return true;
     }
-    
+
     bool Write(size_t offset, const void* data, size_t len)
     {
         if (offset + len > size_) {
             return false;
         }
-        
+
         if (memcpy_s(static_cast<char *>(mapped_) + offset, size_ - offset, data, len) != EOK) {
             return false;
         }
-        
+
         return true;
     }
-    
+
     bool Read(size_t offset, void* data, size_t len)
     {
         if (offset + len > size_) {
             return false;
         }
-        
+
         if (memcpy_s(data, len, static_cast<char *>(mapped_) + offset, len) != EOK) {
             return false;
         }
-        
+
         return true;
     }
-    
+
 private:
     void* mapped_;
     size_t size_;
@@ -724,7 +726,7 @@ int MmapWithFileLock()
     if (fd < 0) {
         return -1;
     }
-    
+
     // Obtain file lock (write lock)
     struct flock fl;
     (void)memset_s(&fl, sizeof(flock), 0, sizeof(flock));
@@ -732,13 +734,13 @@ int MmapWithFileLock()
     fl.l_whence = SEEK_SET;
     fl.l_start = 0;
     fl.l_len = 0;
-    
+
     if (fcntl(fd, F_SETLK, &fl) == -1) {
         std::cout << "Failed to acquire file lock, errno : " << errno << std::endl;
         close(fd);
         return -1;
     }
-    
+
     // set file size
     size_t fileSize = 4096;
     if (ftruncate(fd, fileSize) != 0) {
@@ -746,7 +748,7 @@ int MmapWithFileLock()
         close(fd);
         return -1;
     }
-    
+
     // map file
     void* mapped = mmap(nullptr, fileSize, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
     if (mapped == MAP_FAILED) {
@@ -754,19 +756,19 @@ int MmapWithFileLock()
         close(fd);
         return -1;
     }
-    
+
     // Using mapped memory
     volatile char* ptr = static_cast<volatile char*>(mapped);
     ptr[100] = 'x'; // 100 ：specific index
-    
+
     std::cout << "File is locked, safe to use mmap" << std::endl;
-    
+
     munmap(mapped, fileSize);
-    
+
     // release flock
     fl.l_type = F_UNLCK;
     fcntl(fd, F_SETLK, &fl);
-    
+
     close(fd);
     return 0;
 }

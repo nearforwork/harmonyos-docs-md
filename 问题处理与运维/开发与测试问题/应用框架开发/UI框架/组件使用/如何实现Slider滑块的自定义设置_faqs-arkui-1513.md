@@ -72,7 +72,7 @@
 
    实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TKYPtlwVQqGivNuIokxSOg/zh-cn_image_0000002628766436.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE1EBEB12092B011EA4DC8DD9F03E18E3B3451BFAB575062663CC4228E526317 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TKYPtlwVQqGivNuIokxSOg/zh-cn_image_0000002628766436.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77C6D8285E0954689EC12A9DCE475133BEB7AE6AFEDC221863709BD4387184D "点击放大")
 5. 完整代码：
 
    ```ts

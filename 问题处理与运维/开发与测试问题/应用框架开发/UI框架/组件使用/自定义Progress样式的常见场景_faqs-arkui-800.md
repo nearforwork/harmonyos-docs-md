@@ -96,7 +96,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/7BjN6QZYQOmUVftKbyS8cw/zh-cn_image_0000002628557788.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=325379D7712DDCB948C33BDCD395ECA287B64E56A1F812EDC22461CA59A7A69D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/7BjN6QZYQOmUVftKbyS8cw/zh-cn_image_0000002628557788.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0718E7E4FC9189043515937A83747A0CAB2A2F99A8DA1FE9115B87729B8CB40 "点击放大")
 * **场景二** ：阶段进度条。同样是自定义内容区，但是是使用多个基础组件组合实现自定义进度条。在布局组件中通过相对定位的方式将多个阶段图标设置在相应的进度对应的位置，在下层添加线性渐变的组件实现进度条功能（如果需要可设置多个阶段的颜色）。
 
   ```ts
@@ -188,7 +188,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qWlra54xT3OeVecsuaJVvQ/zh-cn_image_0000002658917105.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=296B90DF6D8D70DAF13A6B990E93B3826BBBA049AF6A30B4BA12502850DD5096 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qWlra54xT3OeVecsuaJVvQ/zh-cn_image_0000002658917105.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=550028D820E7A6CEA52CB4F46632A5FD834B68F7927AC5DFC5B343E5A0F6BB41 "点击放大")
 * **场景三** ：弧形进度条。不仅可以使用contentModifier方法自定义内容区，还可以通过通用属性[drawModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawmodifier)绘制组件内容。在绘制内容接口中获取[DrawContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#drawcontext)对象，再通过该对象中[canvas](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#canvas)方法获取用于绘制的画布实例。通过[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-graphics-drawing)的接口绘制内容到画布，从而实现自定义进度条样式。该方案可以在组件基础上添加前景保留原本的内容。
 
   ```ts
@@ -298,7 +298,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-vanuj-hQXuDwHEKIdC-GA/zh-cn_image_0000002628397884.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F525EB6B2ACBE697351FB63CFCA7E7F87C548C7CD276E52ED6C155A279C6DD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-vanuj-hQXuDwHEKIdC-GA/zh-cn_image_0000002628397884.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2B3440FC67CAE3973677A413B5753B999315FEFD4E7A6C4E16F8950A2F2B09 "点击放大")
 * **场景四** ：方形环绕的进度条。除了如上三个场景中的方案，还可以直接通过组件模仿进度条效果，从而实现自定义Proress。
   1. 直接使用画布组件自定义进度条，参考[如何实现圆角矩形进度条](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-785)。
   2. 通过[Polyline](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-polyline)（折线绘制组件）设置不同进度下坐标点的位置，实现环绕内容的方形进度条。如下是通过折线组件实现。
@@ -392,7 +392,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/5cNUdnsbRE283UU0Lmg7JA/zh-cn_image_0000002658797153.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BFD526C7A1F3F8C2518BD03F8C98A3BF0BEBBA13A530EC8BE142F721183552 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/5cNUdnsbRE283UU0Lmg7JA/zh-cn_image_0000002658797153.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB63F481AC4689F04F9BA37E32BBAD1D01F3085DE0A59CC07F55ABD5255FE8F "点击放大")
 
 ## 常见FAQ
 

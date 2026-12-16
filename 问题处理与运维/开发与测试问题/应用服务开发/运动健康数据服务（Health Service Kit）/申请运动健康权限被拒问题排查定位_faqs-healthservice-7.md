@@ -3,7 +3,7 @@
 ## 问题现象
 
 1. 申请运动健康权限被驳回，驳回原因："应用类型包括其他平台，技术自检中接入方式麻烦增加Cloud API，请修改申请资料后重新提交"，问题该如何排查处理？
-2. 申请华为运动健康权限，提交应用信息时，上传开发者申请资料清单失败，提示"上传失败，点击重新上传"，如何排查原因？![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/sEUm6_PbTdCg7P_f_akpVQ/zh-cn_image_0000002628554628.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2BBDA10AC18E5E51D056EA58AD137AF236345E222AC7BF6742417CF5BD7FBB9 "点击放大")
+2. 申请华为运动健康权限，提交应用信息时，上传开发者申请资料清单失败，提示"上传失败，点击重新上传"，如何排查原因？![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/sEUm6_PbTdCg7P_f_akpVQ/zh-cn_image_0000002628554628.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=66F61EF764DFFDC84CCBE4E900CC8E15B1D2784148188EF858DBC79654E15FBF "点击放大")
 
 ## 背景知识
 

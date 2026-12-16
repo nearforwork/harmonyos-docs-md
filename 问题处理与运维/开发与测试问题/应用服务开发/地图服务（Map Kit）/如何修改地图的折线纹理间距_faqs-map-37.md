@@ -4,7 +4,7 @@
 
 使用地图服务addPolyline添加箭头样式的纹理，会出现折线上箭头之间的间距太小、箭头过于密集的情况，如何修改折线纹理的间距？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ju5B5I3NQfiK8CWj49d6Og/zh-cn_image_0000002628554274.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F7876A16E49888EADFA96BBA17B7B446022245233FB81E5D273621A7489BA3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ju5B5I3NQfiK8CWj49d6Og/zh-cn_image_0000002628554274.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFABEA17DEF1A2B7DAFCB91397DEDDC9E023C8590A7925B58390B0E275F44089 "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
 方案逻辑：通过customTexture配置折线纹理时，折线上纹理图片的间距默认为线宽的2倍，并且没有接口可以直接设置纹理图片的间距。而使用customTextures配置纹理时，添加的纹理图片间没有间距，可以配置纹理图片为带纯色底色的纹理，调整图片宽度，使图片之间的真实纹理的距离为预期的宽度。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aWAGyc2RRpq8DyzE7QTtxg/zh-cn_image_0000002658913595.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDFFBA89FB0DD70C893C4AC50A97D6F9F0119D8D2B4409E037DB682DA775DEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aWAGyc2RRpq8DyzE7QTtxg/zh-cn_image_0000002658913595.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0885BC502FA3C164E73B4EE9EE2352F050FDB0B8155E16E4BB19819F4EE92F84)
 
 1. 获取路线的坐标点列表。
 2. 添加调整后的纹理图到customTextures列表。
@@ -54,7 +54,7 @@
 
    效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/KUFRL7g_SEGqBRizTE24Vg/zh-cn_image_0000002628394382.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=69EDC501B96F98F932A957E95115F869C5DFB04F7440651AAEC3257915B748B8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/KUFRL7g_SEGqBRizTE24Vg/zh-cn_image_0000002628394382.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=573E8CB3D0F95BDC9F1EAB2F4597BB3DA90BCC473BBE072EA2E362AD620FB4F0 "点击放大")
 
 完整代码如下：
 

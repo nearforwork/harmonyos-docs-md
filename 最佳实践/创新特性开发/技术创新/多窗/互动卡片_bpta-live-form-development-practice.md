@@ -32,7 +32,7 @@
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EPvF9QTWQZif2VexElwkjA/zh-cn_image_0000002800686158.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=419ADFA11530B2EADDA01985FBBF020AEBCB2504057292B87B1DFC001185820C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/r5QMOJp0RduPAwSqBmq-rg/zh-cn_image_0000002806948288.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F06910D41730FFF043B92ECD6F32C88BA147A40E151FDE796F062056C4EDAB6 "单击放大")
 
 ### 快递卡片
 
@@ -46,7 +46,7 @@
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/l1FCgQqlTISsX0xAStWWbw/zh-cn_image_0000002800686162.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD4A3B1CB957A63F373C7AF5F1CF0A326F57AAC1813E1555AAEFFA62099A6FC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/00xTx0RkSSySQBIULnpyEw/zh-cn_image_0000002835547919.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0595DE0621679348A947755DB36BB4B7B2FB246352F5EDF63A25E0D9186D7322 "单击放大")
 
 ### 运动卡片
 
@@ -61,9 +61,9 @@
 
 **效果预览**
 
-* 开始运动 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/bPQtkfsMTHCbDmmVvflZ5A/zh-cn_image_0000002829086075.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=43EC758063863884BE32834A8DD4A83A81DEB8271AF197FF14D2F44F9B93BCD1 "单击放大")
+* 开始运动 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Ec6dMio2SriEbrapoF6cGg/zh-cn_image_0000002835387935.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=942B23F9368EFB79700961F1009493F104573C3715209C42A8445A8930E934CE "单击放大")
 
-* 结束运动 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/zWuE5sfwSCKD1Bn21UEeew/zh-cn_image_0000002829086077.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02200D71B9C422D541A26327B8246EE3B0F1065AE1513B28544DA360B9498AE "单击放大")
+* 结束运动 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/DwwmT6XBQ7mGsYvfeXz50A/zh-cn_image_0000002835547921.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DE62A4EB1BA18444B5EEE1EAD18803CBFCB3D242A4C6772D55629E344D1C86 "单击放大")
 
 ### 音乐卡片
 
@@ -78,9 +78,9 @@
 
 **效果预览**
 
-* 播放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/DztdtjH5QbGOFnBeuvnMuw/zh-cn_image_0000002829206023.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8776482FE623691542A10F101F5770B084C1EE6A9C38A7F0D8F950A2703A8CD "单击放大")
+* 播放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ms8zJvGfQ4WGJrXD3wljww/zh-cn_image_0000002807108188.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=900EC8CF884B60F10464CE36F082A190A2B268CC463DB402E63518EDD9263F30 "单击放大")
 
-* 切歌： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/KHyNz_D4T_qrbgQu5SKN9A/zh-cn_image_0000002800526212.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A258BB9EF978D5F9803454BEDA1E498112431C4310DC1D38C88B4D143BDD255 "单击放大")
+* 切歌： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E8slOpDIS7uQ8M0Ceie6UA/zh-cn_image_0000002807108194.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FAE0B5B9C34A475CB8E6DFA6C3AC24878D11A0F65E649FB3AD0356CE36AB0B "单击放大")
 
 ## 整体方案
 
@@ -160,7 +160,7 @@
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qvqgg2mNS-uHF3EL9A17iw/zh-cn_image_0000002800686156.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=606872A60ED17052F86011592BDDA63AB65B4500658AEFCA219EF4B52D923124 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/hjcphxMZSMycIZg9_LTmcA/zh-cn_image_0000002807108190.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F0FE57658321A1A8A0D308B5BABD85A29475920A16A63F6BFEC4F1D5145260 "单击放大")
 
 ### 实现原理
 

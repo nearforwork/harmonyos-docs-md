@@ -6,13 +6,13 @@
 
 以配置内存上限为12G举例，打开DevEco Studio，通过菜单栏的Help > Edit Custom Properties...，打开idea.properties配置文件。在文件中新增一行 arkts.server.max.old.space.size=12288，然后重启DevEco Studio。编辑器Node进程的内存上限将设置为12288M（即12G）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NOCJwdNqS8aAWCKBEMay4g/zh-cn_image_0000002773153902.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=16CD8259D1CC3E2D946229BFC387252CD3590B8B925EAC262A043AFAFAEC9D4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NOCJwdNqS8aAWCKBEMay4g/zh-cn_image_0000002773153902.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFF2F242E10D624D11B33569A5FDB56D2DDD7AA50F1F5279D74CD360F28B0AC "点击放大")
 
 **Q：在DevEco Studio 新建 / 打开工程，反复执行"Updating indexes"、"Indexing"，如何解决？**
 
 **A**：导致该问题的原因是缓存路径下的文件被加密，请联系企业内的IT，确认是否有加密软件在运作，将该目录内容加入白名单中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/AMxaITVDQjigdrzld8Ir2w/zh-cn_image_0000002802393523.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8DD644F145AC2F7C467DEA8FD251418A432CFCB6DDF9FEAF3D8007C852B537 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/AMxaITVDQjigdrzld8Ir2w/zh-cn_image_0000002802393523.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D465437DF17A0FADC6FA20B4196C28A2EA451847C26C2DD62572095B426478A "点击放大")
 
 * MAC的缓存路径为：~/Library/Caches/Huawei/DevEcoStudio<版本号> 和 ~/Library/Application Support/Huawei/DevEcoStudio<版本号> 示例：~/Library/Caches/Huawei/DevEcoStudio6.1 和 ~/Library/Application Support/Huawei/DevEcoStudio6.1
 
@@ -26,10 +26,10 @@
 
 **A**：解决措施如下：
 
-1. 清除缓存重新启动DevEco Studio。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/IjqGNy83R6aJDNV0EsLJRg/zh-cn_image_0000002802353447.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB1D22832FE3B501FD6E385D39316994C1269CC9CF80420719F190DAF4893ADF)
+1. 清除缓存重新启动DevEco Studio。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/IjqGNy83R6aJDNV0EsLJRg/zh-cn_image_0000002802353447.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=63EEDB229DE7E529C5D4BA26CFE66868376F385AEDA14F40F38C32110F6318B2)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/yak8y0xaT0aFk-C58u5CBg/zh-cn_image_0000002773153676.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E2910AEA2A86EADEA7C8F167EB38C4E53EEE5CF60D765E6647657719B2FCDE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/yak8y0xaT0aFk-C58u5CBg/zh-cn_image_0000002773153676.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6109EE2E401951052B7EB54B59971E88797A4D09BFAAC48BE06F2788B7E38AB)
 2. 收集日志，打开华为开发者联盟的"[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/7?level2=1017479797975693)"页面进行反馈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qYSuL_xZQVyLyceZ36sd8A/zh-cn_image_0000002773153678.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73C1A64375A96C83F5A80B089E6629390B8EB96DBAD4678C8744BD483C6DC45 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/qYSuL_xZQVyLyceZ36sd8A/zh-cn_image_0000002773153678.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D718DB4B1DFB28D1A48CD0544126B5A07223A7E37202CB41023FFF0D9EAC01 "点击放大")
 

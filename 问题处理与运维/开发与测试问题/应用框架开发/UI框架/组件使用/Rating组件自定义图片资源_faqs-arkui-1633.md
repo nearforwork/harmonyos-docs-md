@@ -59,7 +59,7 @@ build-profile.json5文件中copyCodeResource的字段配置如下：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-_EORGJeSd2oaxlzSE7jmQ/zh-cn_image_0000002628617650.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=7302BD347BF807F19FBA4ECCDFB7951FCC3CBF2ADF33416558A3F038CE63AC82 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-_EORGJeSd2oaxlzSE7jmQ/zh-cn_image_0000002628617650.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1542D08DDDDD5DE612CA9BFBE38EB2988CE2A306610D8460A5C8786BD1AEDA8C "点击放大")
 
 ## 常见FAQ
 

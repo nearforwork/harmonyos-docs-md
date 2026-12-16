@@ -16,13 +16,13 @@
 
 预置图片在不使用纹理压缩时，需要先经CPU解码生成PixelMap，再上传给GPU生成纹理。此过程耗时较长。开发者可使用纹理压缩技术，在编译构建阶段提前完成CPU解码和纹理生成，以减少CPU处理图片的时间。纹理压缩需在编译文件中配置相关属性，构建时根据配置找到预置图片，转换生成纹理码流，并进行超压缩编码生成超压缩码流。编译完成后进入运行态，进行超压缩解码生成纹理码流，GPU读取纹理码流后进行渲染显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uphO0d4ORn63YweJP_DmcA/zh-cn_image_0000002800783578.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B79B7A696A29B98718E814531ED05F1B65377DF9E27A294339D5FA799E1CBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/rbf7OmPsTpmc6NgxbJXHBQ/zh-cn_image_0000002835942531.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEFF68B4116748B12BFC9BDC242A89BFCDF323A4E0F8AC03C96A16326B471729)
 
 纹理压缩在编译构建中对预置图片进行处理。首先在编辑器的编译文件中配置纹理压缩参数。根据配置参数，hvigor读取待压缩的文件资源，构造[restool工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restool)命令解析并生成资源文件列表。然后遍历文件列表，将待转换文件转码为纹理格式。已转换的资源文件不再打包到构建产物中。最后将纹理文件和未转换的文件一起构建生成资源产物。
 
 编译构建资源文件开启纹理压缩时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TfUrmI3BRqCm7BGRozMRFw/zh-cn_image_0000002829343437.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5671028DB1B8197FAE66F12DA64F8630DFBF743A3681024AE36C669F29ED21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ZM7bYuCzSXyGpDmJ_KWvmQ/zh-cn_image_0000002807502538.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF53B83FB429343B3CF1F59FCC363AD371C736D9EE0BEC28E3EA2F552267DFBB)
 > 说明
 >
 > 纹理压缩在编译构建时会提前处理预置图片，这可能会增加编译时间并导致包体增大。如果资源图片占用较多空间，对包体积影响显著，建议筛选图片资源，以减少纹理压缩的开销。
@@ -31,7 +31,7 @@
 
 由于图片格式无法直接被GPU渲染，需要CPU解码后上传到GPU，这会消耗一定时间。当一个页面同时渲染一定数量的预置图片时，可能会导致图片完成时延增加。以下是一个Tab栏切换的示例，当向右滑动切换到tab2页面时，新页面通过横列布局加载40张.png格式和40张.jpg格式的预置图片。对比开启和关闭纹理压缩两种情况，图片完成时延有显著差异。未开启纹理压缩情况下切换过程的效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ONXinv3uRFy_NzuC0zTwqQ/zh-cn_image_0000002829303389.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=77D90C6119C9E29189814E185859EFED97AC079C2840D8DFA45C8B8C84C62D32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/9ruXHObqQ6m_e9ogze7h0w/zh-cn_image_0000002807782530.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BE8F82E2902829C4A9AE30F3E97FB05824793836B2C8CB768234BBF9FBA7581)
 
 在不使用纹理压缩的情况下，当向右滑动切换到tab2页面时，由于新页面包含多张预置图片需要加载，可能会导致部分图片加载延迟，出现显示白块的情况。
 
@@ -109,13 +109,13 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 按分辨率匹配时，匹配分辨率的宽高值是二维数组。下图左侧表示分辨率小于2048×2048的所有图片，右侧表示分辨率小于1024×1024的图片和分辨率大于1024×1024且小于2048×2048的图片。虽然两种写法看似相同，但其取值范围并不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HFGsRfNJTTqgy9nEeyL-xQ/zh-cn_image_0000002800943508.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DA4B2E74F2C70D14FEEA46DAB3D3EC7CAA0AAB147E545A78ED0CA4A84CFAEF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/SGmtOoXaReSOLGo4heIK3A/zh-cn_image_0000002835662531.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE0BB89870520F6E3E17BC96EAB3524640CB4FF72FC6517A35AE5EDF42FFCB10)
 
 **编译执行**
 
 配置相关参数后，执行项目编译构建。编译过程中，hvigor根据配置参数获取预置图片，通过转码部件进行纹理压缩并打包。纹理压缩后的Tab栏切换效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/A72h-vwOSVikKUi2xUK8OQ/zh-cn_image_0000002800783580.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D52F8A858B72DF6059C65CDF59A1F6A7980D3F02C10E37728E5090B7785541BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/UaHEHLcfQMak32cgVNAXgA/zh-cn_image_0000002835942533.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DB37337E9A61ABA1EC108276C08AA474021F6DBB8C9ECBB80F56E6902F1DE2)
 
 通过效果图可以看出，使用纹理压缩时，切换到tab2页面后，图片立即显示，没有延迟或白块出现。
 
@@ -127,7 +127,7 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 纹理压缩的主要收益是将预置图片转换为纹理格式，直接被GPU读取，降低CPU和DDR的负载，加快图片加载速度。在Tab栏切换示例中，预置图片分别以原图（.png）、纹理超压缩（.sut）和自适应可变纹理压缩（.astc）三种方式测试，图片读取耗时如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/49_zZUvrSRuREYNwkG265A/zh-cn_image_0000002829343439.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3070C89E4A4BB6331AD57A207C0135CF48B922916FFB89F4BB60A4FE452A6E3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/CEa7nGNcTJmJEmDfyANLeA/zh-cn_image_0000002807502540.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=20573019C79360818B34722655E08F5F8D920DC2BC0AEDE1BBAA40502FC964A2)
 
 统计以上H:CreateImagePixelMap的耗时得到下表：
 
@@ -141,11 +141,11 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 
 在对比加载图片的耗时后，使用Tab栏切换示例测试内存大小，查看纹理压缩前后的内存占用情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/t9FASaKLQu-mab_WVGxvHQ/zh-cn_image_0000002829303391.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5876DFF1055EBE27A70818C42F7FA27A82302F32195FF51C7A4A4D4D54E94D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/bKIhkB4FQeafYQ09DiJUQw/zh-cn_image_0000002807782532.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF822DDD4B74F7BA98F70A4D5BC4B16E2312BFED4C8C5ECC79237B9A4269F1B)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/b_k-krXyQWOlE8jQ5ZSOrg/zh-cn_image_0000002800943510.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF4AEF0A97D4E9F1D3147586D01F7933EDF155864B62D0CA2E78FDC2C7ED56E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/EcZG5zwmQ-aolVrHThiUXw/zh-cn_image_0000002835662533.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E779B3E935AAC15A62AA5556BED43ED4EE31DFBAFA6A8EFC772760E2DA20E0C)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rK1ik8y3QcmKNgX5RNn-9Q/zh-cn_image_0000002800783582.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9E2EBFDF1EA75A4F030835252B13087751D0BA96370D5ED36C65C7FB7048EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/PKxzDu90RxafMvBNq3covA/zh-cn_image_0000002835942535.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BF2FB7FD201B967F17F2E0FC10DD1D18FD79BB7DF67E728B791A6DA9A236200)
 
 统计纹理压缩开启前后的内存占用大小数据如下表：
 
@@ -155,13 +155,13 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
 |开启（.astc）|167723KB|
 |关闭|598965KB|
 
-通过表中数据可知，开启纹理压缩后，内存占用从598965KB 下降到165015KB 至167723KB，图片加载占用的内存显著减少。
+通过表中数据可知，开启纹理压缩后，内存占用从598965KB下降到165015KB至167723KB，图片加载占用的内存显著减少。
 
 **开销**
 
-使用纹理压缩时，编译过程中会预置图片转换，这会增加编译时间。预置图片转换为纹理格式后，根据图片格式的不同，转换后的大小也会有所不同，可能导致包体膨胀或收缩。
+使用纹理压缩时，编译过程中会对预置图片进行转换，这会增加编译时间。预置图片转换为纹理格式后，根据图片格式的不同，转换后的大小也会有所不同，可能导致包体膨胀或收缩。
 
-编译时间长的问题是因为在编译过程中增加了纹理压缩的过程，可以各准备87张png/webp/jpg预置图片分别以全量编译、修改按分辨率过滤参数和增加1~100张图片三种情况进行编译打包，对比三种情况下纹理压缩打开和关闭的编译时长，得到相关数据如下表所示：
+编译时间长的问题是因为在编译过程中增加了纹理压缩的过程，可以各准备87张png/webp/jpg预置图片，分别以全量编译、修改按分辨率过滤参数和增加1~100张图片三种情况进行编译打包，对比三种情况下纹理压缩打开和关闭的编译时长，得到相关数据如下表所示：
 
 |测试用例|纹理压缩关|纹理压缩开|增加耗时说明|
 |:---------|:------------------|:------------------|:-----------------|
@@ -198,7 +198,7 @@ filters：在filters属性中可配置method、files和exclude三个属性对象
   [优先使用.webp图片](#优先使用webp图片)。
 * 优化使用中的图片资源：
 
-  [使用autoresize对Image组件进行降采样](#使用autoresize对image组件进行降采样)。
+  [使用autoResize对Image组件进行降采样](#使用autoresize对image组件进行降采样)。
 
 ### 使用图像编辑工具压缩
 
@@ -232,13 +232,13 @@ ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 
 例如，在网页或App中有一个头像显示区域，大小为80*80px，此时有一张4180*4180的大图，若直接通过代码缩放到80*80显示，会出现内存占用高、解码慢、滚动卡顿的问题；正确的做法是，提前将图片压缩并缩放为80*80的小图，然后再进行加载显示。对比压缩前和压缩后两种情况，图片完成时延有显著差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZDJTmdSER1Op5NPh8s7nyQ/zh-cn_image_0000002829343441.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=453FECB9DA5ECAE5CF6D7A9B1D8CC174DD84D0C9101D2D19D5016A95D1519129)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/R9e1cGoUS4SYtaY9KQNEaA/zh-cn_image_0000002807502542.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F82C014FC4FC1CC84C526B3C0B9AAA7015267130D1378E786FD26D502BF9734)
 
 **耗时对比**
 
 点击切换示例测试耗时时长，查看压缩前后的图片读取耗时情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_jkp5e-RQ061o2S2SSADPg/zh-cn_image_0000002829303393.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=66AAA463D1E3592D54BD2E9E4760D6C247BD793410B93CFCD54A314A3124D11D)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Rmhmzue5T0m_5Eft8jp4bA/zh-cn_image_0000002800943512.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD119290DBF9A551A0F3578A2A56BE0B992739DFE2185AE70AA498BE2CACAE15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/jFrS9uiuSG-MRHWL190VPg/zh-cn_image_0000002807782534.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34FDB9D3C815FCC56485866DE11A28D7A554C924D36267CE66597CB48E6245C)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/SPOFHYipSMC_hireZc7hmA/zh-cn_image_0000002835662535.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA8F50E188C20613C484A1CCA8B19E0FD50FC9C53A3B4ADF2A811E4BAA887A0)
 
 统计预压缩到实际UI尺寸前后的图片解码耗时数据如下表：
 
@@ -253,9 +253,9 @@ ffmpeg -i input.gif -vf "scale=90:-1" -y output.gif
 
 点击切换示例测试内存大小，查看压缩前后的内存占用情况。相关数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/oschFTu_TPSNlhgTXr0drw/zh-cn_image_0000002800783584.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A164CF9DBA10C90875016E7E915B8C958B0540D93276979E29B623F5A8E66B9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/OXzR2hhdQ8GIJUS8kz1kdQ/zh-cn_image_0000002835942537.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=59FC640F0A7A6D507BB5002B295416DE7FE56C926C5BB40D43F322B2876DA908)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/lSPpcAzWR3uNbOvR7SkB2A/zh-cn_image_0000002829343443.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F82CD9A0E228C80435D6BA29FC71EC620F4ED2AB3DA26263A2F8EFB68B5BF892)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/VhKxNkljQHefeizIRLmmNg/zh-cn_image_0000002807502544.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A062CE5A749E9F04A7E3B2A976C52B26E72E2827E8C744CB5A4130870CC6694A)
 
 统计预压缩到实际UI尺寸前后的内存占用大小数据如下表：
 
@@ -317,7 +317,7 @@ build() {
 
 |优势|说明|适用场景|
 |:----------------|:--------------------------|:----------|
-|更小的文件体积、更快加载、节省宽带|同质量下比.jpg小25%~35%，比.png小25%|网站图片|
+|更小的文件体积、更快加载、节省带宽|同质量下比.jpg小25%~35%，比.png小25%|网站图片|
 |支持透明通道|.png也支持，但.webp体积更小|UI图标、按钮、透明图|
 |支持动画|可替代.gif，质量更高、体积更小|动画表情包|
 

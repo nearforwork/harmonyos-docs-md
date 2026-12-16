@@ -4,7 +4,7 @@
 
 场景一：调试运行时，如果安装HAP失败，提示"Device not found or connected"，请检查设备是否已正确连接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gKsRRxIvSPeHS43IS4Ji-A/zh-cn_image_0000002654838061.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15A77D5CD8A5B61DCDB07B7B4A677D8D6EEBD481B5561EE362CCD82D2B64159)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/gKsRRxIvSPeHS43IS4Ji-A/zh-cn_image_0000002654838061.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=134A3E7A008D7C68D3D7CC8D13EB119F65A68F319E3B9EF3ACC7EBEFA14A0210)
 
 场景二：DevEco Studio无法识别已连接的设备，显示"No device"。
 

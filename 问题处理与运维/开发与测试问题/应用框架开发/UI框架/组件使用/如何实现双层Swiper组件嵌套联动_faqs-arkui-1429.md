@@ -6,7 +6,7 @@ Swiper组件嵌套Swiper，当子组件滑动到首页或尾页边界时，如�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qcc5fEzzTrm_7iSWjD9d_Q/zh-cn_image_0000002628763650.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FC5F49FE231580A2EBA82967A78443D009F5382441B66E08EF22692B457A6B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/qcc5fEzzTrm_7iSWjD9d_Q/zh-cn_image_0000002628763650.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B6486E487B0B79378B38AAAA29F71D0AA25A0397650B17A50001FEBB8A591DF "点击放大")
 
 ## 背景知识
 

@@ -6,4 +6,4 @@
 
 以下稳定性最佳实践，结合HarmonyOS生态实践要求，按照故障稳定性检测、稳定性分析、稳定性优化、稳定性案例、稳定性运维等内容，介绍HarmonyOS生态稳定性治理的完整方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/K3nP7aiFR9efL3cJpdzcHA/zh-cn_image_0000002829206293.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=486B57F89B6E0CBD798CA7D61B04814076F4634CBB0B0AEE1DDC0F2E6C222BF6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8abWQqyaQSyHvHpO0wVtNw/zh-cn_image_0000002807782634.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33C15F4657612A76F3CC90C504B9F1826454F5DBC0D3E7AA6BEC5E6B6F97469)

@@ -6,11 +6,11 @@
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**闪控球**|**闪控窗**|**防窥保护**|**锁屏卡片**|**待机屏保**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/i3orBKeNQbeiKXi-I-EqnQ/zh-cn_image_0000002800685606.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC9F5788FBD553659E30B3E5F1F1DAA96BA8D77302A1FCE24A530100F5775A87 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/LBarpe-QSPmcskHfup8vqA/zh-cn_image_0000002800525668.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=552CC4AEEC58044FEC896D065122F2B57A39D4AF2B410A69EE10E2A4AECC72EE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/x9ajtqJFQg2AXg2Buzjtmg/zh-cn_image_0000002800525670.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB734AE88FB9CF15EE74A6D6ECA9DD06729A1D0858A147497C168A34745A951 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GiIFJfSdRJaiOmpx1uTqtQ/zh-cn_image_0000002800525666.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA4FE0BD99E851A932D9CE86B4E71D1B4845C872D5BD3143EDC2B64294CAF1B9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/JUL1IM-3RvuTPk9SdvWGRQ/zh-cn_image_0000002829205473.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD31DBC5A02F6B2A91FAC8F7A6DB09C11CA7EC0DD14D1372E455862760436C2 "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/11o1wLn2SNOSzkxQ_G8vNQ/zh-cn_image_0000002835547405.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2996E14794544F8FB40B4E8CA2C32DB9BBBA90FBD120FF584D3CF292D4F4598A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/RuCoNJcST1WqgBbzb95Lew/zh-cn_image_0000002835547391.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=203C18D047281394A7F70D264DF297FB2A4E0F30BB99A88AA3989850F3BF9F34 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/lkcH7cJITS-nJAJOSznSFw/zh-cn_image_0000002806947754.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDB0E2B617D2B04823BC71BF8C5CA8DF79187400EE2FDE62532EE13425B4BF4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/bbXPtbUkQRqMlwce-SeVDQ/zh-cn_image_0000002835547385.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD443C1ABFE752B79653E8B7010AE35D2EFD3F8C5AFE9DCE9C78FFA05111DA7 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/qEvd0ordSwCZ-dnE6J2REQ/zh-cn_image_0000002835387417.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1942D8AED124123FE1CCE7780EDA941229F960E15758B6D817CA120AE10E701D "单击放大")|
 
 全链路盯盘涉及多项系统能力的综合运用，各能力之间的协作关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/6H4PZgRRQYqMopujYdlO0Q/zh-cn_image_0000002829205467.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E2BFB2290D2561AFA0896FF82862292B5E2FB4CD05DCD12F11E04B5B0CF73C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OmNRLmahRF22HTUq4pu28Q/zh-cn_image_0000002835547395.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8339AA9BA073D130104C5F098A021F14C8C2731E38D497B99BABC26EC8FF0825 "单击放大")
 
 本文主要内容如下：
 
@@ -40,15 +40,15 @@
 
 **闪控球**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/rbMQWmlFQMCJaaDi1y56bw/zh-cn_image_0000002829205475.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=874C884525E09748944887D21F3A28AF6C7D2BED9A7683E0AEA5BDCB11AE42DB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/7VP3V33XQuaxZn--HqQ1LA/zh-cn_image_0000002835547397.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3C18DC5E225231AFBFCC85A762A92393FD28671CC32E23065479F35A0BAECA "单击放大")
 
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**闪控窗正常态（直板机）**|**闪控窗正常态（双折叠展开态）**|**闪控窗正常态（平板）**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/s3c1W3oOStCAgOmrS-3KHA/zh-cn_image_0000002829205463.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=850D7026C840703FA576350D5E749ED280EF4FDF026C01B746A53B2FB2BA0709 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/-1yiSG73Ty2qQzO_4o6BWg/zh-cn_image_0000002800525660.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE6B32BE918B8942CE53B31B227664067E74B77C22B9926A0426F4A8968866F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/8QNHD773QU-Vh2SECsiiqA/zh-cn_image_0000002800525662.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F0DC8858592A301A4F0E7CF36CF860ECB55E50EF6E3665E64BD38DE7158AAE "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/nIageliiRcawV7cu_ie_2Q/zh-cn_image_0000002806947756.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D23AFE9A8BFFEAEA00C288EA31AF3F8595DD8907F5699939066D59542BBEE0C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/L08IKgbcRzmSdMzOSCJzUQ/zh-cn_image_0000002835387421.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CB83C8BBE915DFEA310AFC8DBE6ADDDC186995E82F4EE9BDDF9378E879B17F2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/qxletBkRRB2VxZqemsWQbg/zh-cn_image_0000002835387431.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=850E80795CE44F21A34D865F832D291AB5D07EE6752D33EAE84C55AF2E318F2C "单击放大")|
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**闪控窗横幅态（直板机）**|**闪控窗横幅态（双折叠展开态）**|**闪控窗横幅态（平板）**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hRimwM-vRcC-J-Nj_vT13A/zh-cn_image_0000002829205477.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9246FA256A59CD095FCB9EC795BEFF229315ADC165A68494D32D5DB76E500C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/DLWjVRIhS6mtjhSW1BH6Gw/zh-cn_image_0000002800525664.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA82B61E05CFC3D40A6654634114037A059FD239B469091A392A6DCCBF8468B5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KCWP3wkiTr2T_e4NtzdpkA/zh-cn_image_0000002829205471.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=911A4360FECA13BE2D8D46AF818AE0A37E993E87AC31350A548AA7B1F41270A9 "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WxP0spFIQW6HOzFOn_rHjg/zh-cn_image_0000002807107682.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3415689459D62CDBB40B9E5B06B16C01E57B2AEDB7DEEE8A32ED06589A1A094 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/bmxXdUi4SxGQoGfj5F_F2A/zh-cn_image_0000002807107678.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5072EE340DB7A2BC3CD32F65A0984116C91DD8BABBC2871621DF138CE15EE1D2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s7t1YdMXSNOWgbsZCc9y7g/zh-cn_image_0000002835547393.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=504302AA6BAACE906DF73EB4D6F7491E4FAC86467E016E4AF56CBA7F110E5E5C "单击放大")|
 
 ### 实现原理
 
@@ -68,7 +68,7 @@
 
 桌面盯盘的初始化流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Fk04w3zsQjmS6I_-8Zumiw/zh-cn_image_0000002800685600.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD20DAD876D37FCAE6662C10FAC5040005133B5B20BD12EFCA278FE34F06A02 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/XIff2rraQf2r1h6HZBjnCw/zh-cn_image_0000002806947768.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05B73724D24322669C9EA3B542D0B693C34DAB28371DC62A384337CB41DEBE5 "单击放大")
 
 ### 开发步骤
 
@@ -339,7 +339,7 @@ async startFloatPanel() {
 
 **防窥保护**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vn0LQi7sQiCqzMAFiVLyYw/zh-cn_image_0000002800525656.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3252D8A54522D3DA2F81B1C4036ADDDFE3D7356F08B44FF05B9E10687C7556 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/vd_MQN0yR4W6WoJRWlEgsw/zh-cn_image_0000002806947748.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55C1F0117F76836696E9F99DD69A4D983BD8086327AC15005893B4CE72DA375 "单击放大")
 
 ### 实现原理
 
@@ -355,7 +355,7 @@ async startFloatPanel() {
 
 防窥保护的监听流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1uitVAeIRQSjaIFryWq_Cg/zh-cn_image_0000002829205469.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F7C9B2FAC2808273DFAA8CFADB4CC481D430D283EF61ADE8664F118A63B5D3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/gO3S9xGtTHyplV1ujbNS7Q/zh-cn_image_0000002835387433.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD646DBAFC07360C3283C5FFE34352C96CD46BFF8FA4412793E99DFD482684B4 "单击放大")
 
 ### 开发步骤
 
@@ -495,7 +495,7 @@ private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
 
 **锁屏卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0Iu4XhahSzKv_p0FMeE3cw/zh-cn_image_0000002829205461.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9255407C82DA4F9496D08378F54C22FC0EF03DACB79042CBFE1A130224EFD43 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/p4q-wC3hQduwE8V3CpaMsA/zh-cn_image_0000002835547399.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA0C056B0B0E1EDE2E26E73548ED801FA62C5915287A01C97DE664C23FFA43CA "单击放大")
 
 ### 实现原理
 
@@ -610,7 +610,7 @@ struct LockScreenCard {
 
 当设备插入充电器或开启"不充电可显示"开关，设备横屏锁屏并与桌面夹角45°至90°稳定摆放（折叠机需切换为外屏；同时折叠机支持帐篷模式显示），即可进入待机屏保界面。用户可在待机屏保编辑界面添加全链路盯盘卡片，在充电待机状态下持续查看股票行情。待机屏保盯盘功能效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Zy1HChyvTWymn0KKMSm3ng/zh-cn_image_0000002829205479.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AFC09E361560A09C0BDE331372063FA834E754EC045558239353688EDF7629 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2LIUO-dcRFaeXiXXVaHoUw/zh-cn_image_0000002807107668.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=03EC26F957F4580044AEE44FE4C56F28D35FC745CF6493A4AB96B1DF9655AB9A "单击放大")
 
 ### 实现原理
 

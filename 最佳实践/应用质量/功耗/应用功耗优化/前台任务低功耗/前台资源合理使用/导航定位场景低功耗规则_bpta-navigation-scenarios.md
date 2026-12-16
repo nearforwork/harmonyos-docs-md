@@ -3,14 +3,13 @@
 ## 规则
 
 * 导航类应用需设置正确的应用类型，并使用系统自带的导航场景音效算法，避免冗余处理。
-
 * 在导航类应用无语音播报等语音输出时，禁止持续向系统写入音频空数据。
 
 ## 开发步骤
 
 为了避免导航类应用无法使用系统低功耗方案，确保正确设置usage类型。配置音频渲染参数并创建AudioRenderer实例时，设置usage类型为audio.StreamUsage.STREAM_USAGE_NAVIGATION。
 
-```TypeScript
+```typescript
 import { audio } from '@kit.AudioKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -48,16 +47,12 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
   hilog | grep usage
   ```
 
-* 执行效果如下图：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/kydzp_iERyaIu4UC39JXxg/zh-cn_image_0000002829342231.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BA0AB4E5E03A3F502F70536DE6354148FF2C887D8A5663A9321EB6016C2361)
+* 执行效果如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c8Wk7OsZQYKhBtJqfd15tQ/zh-cn_image_0000002807107934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED62E46A059476B1E836D5B9680827F69113337B43EC3C6DCBFC9CD52A303C8 "单击放大")
 
 ## 结果对比
 
-* 优化前：
+* 优化前： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ZCyVhIeTQeSu7hEJ8BUK3A/zh-cn_image_0000002806948022.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3D448D77B24BE1CE26D38DA94A66AFAF08C365253EB9A99829D6D9D714D4E2 "单击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hGMi3b4zSSu2h3tKvq_amg/zh-cn_image_0000002829302175.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=1949419980009F2590A2700113CD76481EC14C37D7B5014CB3D6B811697A75E7)
-* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/sNNtrgT2TICqCJcY4-VL1Q/zh-cn_image_0000002800942302.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=07DF4BD0542F0955A4E42AF5BC44FCEB532C338E452C3144DFAA66CABCED7B36)
+* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9kseFxEBTGOnLC23dhHhpQ/zh-cn_image_0000002807107940.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6AE5EEB4A7CC08129135643C580DBDB9728D78FD258D40A52D74AF2847C9A17 "单击放大")
 

@@ -27,7 +27,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
 **图1**RecyclerView整体流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VDMnxtrbS9Kn6WE07ZqR8A/zh-cn_image_0000002800525150.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF177D150DB816E4C8B6DC9FC3EEC5E858FCBD69DFBBD6A754E4BC71C8DF0AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1CAs7y9_TZaQ-VGsX-sS_w/zh-cn_image_0000002835386729.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20E61A0AF90F88A2DFB679B4C61C9C3FFAD12EE29FBB02DE986A81604406B5D "单击放大")
 
 ### 开发流程
 
@@ -60,7 +60,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 2. 网格组件初始化 页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
 
-   ```typescript
+   ```screen
    aboutToAppear(): void {
      this.gridViewManager.setViewStyle()
        .alignItems(GridItemAlignment.STRETCH);
@@ -78,15 +78,15 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    2. 开发者通过自定义的视图管理器调用registerNodeItem()接口，注册item子节点模板，传入模板名称和节点构建函数。
 
       ```screen
-      import { GridManager, NodeItem, RecyclerView } from "@hadss/scroll_components";
-      import WordGridViewModel from "../viewModel/WordGridViewModel";
-      import WordViewModel from "../viewModel/WordViewModel";
+      import { GridManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
+      import WordGridViewModel from '../viewModel/WordGridViewModel';
+      import type WordViewModel from '../viewModel/WordViewModel';
       // ...
 
       @Component
       export default struct WordGridComponent {
-        gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
-        viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
+        public gridViewManager: GridViewManager = new GridViewManager({ defaultNodeItem: 'word', context: this.getUIContext() });
+        public viewModel: WordGridViewModel = new WordGridViewModel(this.gridViewManager);
 
         aboutToAppear(): void {
           // ...
@@ -95,26 +95,26 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
           this.viewModel.loadData();
         }
 
-        build() {
+        public build(): void {
           Column() {
             // place the grid in a column.
             RecyclerView({
               viewManager: this.gridViewManager
-            })
+            });
           }
-          .width('100%')
-        }
-      }
+          .width('100%');
+        };
+      };
       ```
 
       ```screen
       @Observed
       export default class WordGridViewModel {
-        @Track data: WordViewModel[] = [];
-        gridViewManager?: GridManager;
+        @Track public data: WordViewModel[] = [];
+        public gridViewManager?: GridManager;
         // ...
 
-        async loadData() {
+        public async loadData(): Promise<void> {
           // simulated request data.
           for (let index = 0; index < 15; index++) {
             let viewModel: WordViewModel = new WordViewModel();
@@ -176,12 +176,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    2. 单元格内子组件可拆分组合 如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
 
       **图2**可拆分组件复用创建流程图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VKjLt-UzRsqh1Vb6_5-TJg/zh-cn_image_0000002800685098.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDC7187040537A6BAB7BE3346895FCEF0D0B391BE65D443C5CBF53D0B133754 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2WgEdNsaQL6UdTd9EJ_tDA/zh-cn_image_0000002835386727.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B5AEDD8365C8D8E56844FD9C72844FE9514495437698F6E476A884038A5E34 "单击放大")
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3**日志效果图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/WZDjsracQb6kiXe6Lkzo8w/zh-cn_image_0000002829085011.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFAC8EB7B82AC0B35E4BCA7AC5E6BC4BF5A77D2411CBBE934AFF2250BEB8CB4 "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IDqwYmRQTKWbB-Sc9hMGfQ/zh-cn_image_0000002806947074.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7693262C349985838C82798A9DF086D23715EC9F567AC016886C5B3D5999214F "单击放大")
 
       子组件1：
 
@@ -451,12 +451,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
 
 **图4**@Reusable测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MOZlK9vNR-q4Rcf9uaGICQ/zh-cn_image_0000002829085017.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F0C65B97C6AE81D1A2E7DD0E77C8EB1A58EE74A9DAE2D0B3CEFAB908BB4A1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BgPaBY8mQQOMZfil9lz-Sg/zh-cn_image_0000002806947076.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB0F8AB9E8D810E1589492CC3F93AA66D8919E51333F4E02C71AA1864AF8A06 "单击放大")
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
 **图5**ScrollComponents测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Zz2x4f0aQlqUciZvz1ox_w/zh-cn_image_0000002829204967.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C85D248E0CD467B3E6C79EE51FBF73E53B83F5664EEA22976E9A9A213936672 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aZgRWGJiTHaIWsMmPrsQZw/zh-cn_image_0000002806947078.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=732979AC7DDEBC11ECDC853181C6F671F3E0F2CE306A33C36CE1D137C95D54A3 "单击放大")
 
 |实现方式|冷启动完成时延|主线程空闲时间|首屏组件创建时间|
 |:---------------|:------|:------|:-------|

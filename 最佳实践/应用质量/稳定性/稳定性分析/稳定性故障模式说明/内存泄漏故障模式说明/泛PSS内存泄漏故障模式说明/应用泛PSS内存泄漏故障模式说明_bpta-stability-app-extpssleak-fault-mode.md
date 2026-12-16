@@ -32,7 +32,9 @@
 
    从事件中解析出以下关键信息：
    * "bundle_name":"com.example.dfx_test"，说明发生泄漏的进程为com.example.dfx_test。
+
    * "resource_type":"pss_memory"，说明应用发生的泄漏类型是泛PSS内存泄漏问题。
+
    * "memory":{"gpu":0,"ion":0,"pss":4833588,"pss_detail":{......}}，说明应用发生泛PSS内存泄漏时，应用没有使用GPU和DMA内存，而是使用了4833588KB的PSS内存，导致了应用进程的泛PSS内存泄漏问题。开发者可以进一步根据pss_detail字段展示信息确认是哪个子类型内存出现异常。例如：将本次事件中的pss_detail字段转为json格式后，可以明确PSS内存占用异常是因为native heap类型的内存使用了4726260KB：
 
      ```screen
@@ -63,37 +65,36 @@
 2. 通过external_log获取到基础维测日志后，在故障日志中找到关键字LOGGER_MEMCHECK_SMAPS_INFO，读取数据如下：
 
    ```screen
-                                       Shared      Shared      Private     Private                                                                 
+                                       Shared      Shared      Private     Private
    Size        Rss         Pss         Clean       Dirty       Clean       Dirty       Swap        SwapPss     Counts      Category                         Name
-   1572612     8           8           0           0           8           0           12          0           37          AnonPage other                   [anon]                                      
+   1572612     8           8           0           0           8           0           12          0           37          AnonPage other                   [anon]
    268         0           0           0           0           0           0           20          0           4           .so                              /data/storage/el1/bundle/arkwebcore/libs/arm64/libadapter_ndk_stub.so
    208580      0           0           0           0           0           0           11148       529         5           .so                              /data/storage/el1/bundle/arkwebcore/libs/arm64/libarkweb_engine.so
    2488        0           0           0           0           0           0           168         7           4           .so                              /data/storage/el1/bundle/arkwebcore/libs/arm64/libffmpeg.so
-   85380       41824       41824       0           0           41824       0           0           0           3           .hap                             /data/storage/el1/bundle/entry.hap          
+   85380       41824       41824       0           0           41824       0           0           0           3           .hap                             /data/storage/el1/bundle/entry.hap
    1244        392         392         0           0           392         0           44          44          4           .so                              /data/storage/el1/bundle/libs/arm64/libc++_shared.so
    1096        476         476         0           0           468         8           36          36          4           .so                              /data/storage/el1/bundle/libs/arm64/libentry.so
    40980       12          8           8           0           4           0           12          12          4           .so                              /data/storage/el1/bundle/libs/arm64/libhypersandemo.so
    20          4           4           0           0           4           0           0           0           5           .hap                             /data/storage/el2/base/files/hiappevent/databases/appevent.db-dwr
    32          32          32          0           0           32          0           0           0           1           .db                              /data/storage/el2/base/files/hiappevent/databases/appevent.db-shm
-   2048        76          0           0           76          0           0           0           0           1           dev                              /dev/__parameters__/param_sec_dac           
-   80          0           0           0           0           0           0           0           0           1           dev                              /dev/__parameters__/param_selinux           
+   2048        76          0           0           76          0           0           0           0           1           dev                              /dev/__parameters__/param_sec_dac
+   80          0           0           0           0           0           0           0           0           1           dev                              /dev/__parameters__/param_selinux
    4           4           0           0           4           0           0           0           0           1           dev                              /dev/__parameters__/u:object_r:accessibility_param:s0
    4           4           0           0           4           0           0           0           0           1           dev                              /dev/__parameters__/u:object_r:ark_profile:s0
-   4           0           0           0           0           0           0           4           0           1           AnonPage other                   [anon:libworkschedextension.z.so.bss]       
-   4           0           0           0           0           0           0           4           4           1           AnonPage other                   [anon:libxml2.z.so.bss]                     
-   72          0           0           0           0           0           0           12          0           1           AnonPage other                   [anon:libxmpsdk.so.bss]                     
-   4           0           0           0           0           0           0           4           0           1           AnonPage other                   [anon:libzlib.z.so.bss]                     
-   5752        136         133         4           0           132         0           5564        1117        104         native heap                      [anon:native_heap:brk]                      
-   47136       952         920         36          0           916         0           896         344         24          native heap                      [anon:native_heap:jemalloc meta]            
-   7354880     4657436     4655706     2188        0           4655248     0           94296       68008       11          native heap                      [anon:native_heap:jemalloc]                 
-   32          0           0           0           0           0           0           32          32          1           native heap                      [anon:native_heap:meta]                     
-   50331648    0           0           0           0           0           0           120         5           5           arkweb-pa heap                   [anon:partition_alloc]                      
-   28          0           0           0           0           0           0           0           0           1           stack                            [anon:signal_stack:21023]    
+   4           0           0           0           0           0           0           4           0           1           AnonPage other                   [anon:libworkschedextension.z.so.bss]
+   4           0           0           0           0           0           0           4           4           1           AnonPage other                   [anon:libxml2.z.so.bss]
+   72          0           0           0           0           0           0           12          0           1           AnonPage other                   [anon:libxmpsdk.so.bss]
+   4           0           0           0           0           0           0           4           0           1           AnonPage other                   [anon:libzlib.z.so.bss]
+   5752        136         133         4           0           132         0           5564        1117        104         native heap                      [anon:native_heap:brk]
+   47136       952         920         36          0           916         0           896         344         24          native heap                      [anon:native_heap:jemalloc meta]
+   7354880     4657436     4655706     2188        0           4655248     0           94296       68008       11          native heap                      [anon:native_heap:jemalloc]
+   32          0           0           0           0           0           0           32          32          1           native heap                      [anon:native_heap:meta]
+   50331648    0           0           0           0           0           0           120         5           5           arkweb-pa heap                   [anon:partition_alloc]
+   28          0           0           0           0           0           0           0           0           1           stack                            [anon:signal_stack:21023]
    ......
    ```
 
    将所有内存按照内存类别（Category）聚类并按照总内存占用排序，找到Pss+SwapPss占用最高的内存类型为native heap，且此类型占用了超过4655706KB的PSS内存和68008KB的SwapPss内存。
-
 3. 通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取轻量化NMD维测以及内存调用栈后，参考[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-nativeheap-fault-mode#section151162273105)进行下一步分析：
 
    1. 通过分析以下NMD维测日志，得出：应用申请了12次402653184字节的内存，共申请了4831838208字节，导致应用发生了泛PSS内存泄漏。
@@ -127,28 +128,26 @@
 
    2. 将内存栈日志导入DevEco Studio中Profiler工具，并按照[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-nativeheap-fault-mode#section151162273105)找到异常申请的内存及其调用栈如下图所示。从筛选出的内存调用栈可以看出这份内存共申请了12次，总共申请了4.5GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VyPN4uv5Qoe1t-zbYAqxSA/zh-cn_image_0000002800526074.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7310417EA9B358E08FB5F44CC8B06693912518C23443F242946D1D56ACC9E6D1 "单击放大")
-
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/x9Egg-6MQFe2zJ8lKPkNPQ/zh-cn_image_0000002807502902.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=95F1DAD529C1FD07B67E540481478B1ECD3DBF23C53DEE0C8102F0384F891196)
 4. 分析内存调用栈指向的代码段，发现应用循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/JC0YxvVyRv2Qj1nsot-J0Q/zh-cn_image_0000002829205887.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A59CA5CD57D6E2588CE414862456E858570173C8D810F446591365EA0F0CA07 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wPh2diFqTUCnBM9fdCgmcw/zh-cn_image_0000002807782894.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F074A8D18455393422A3A01AA20DB48956CFFE9453E10C7CDA4083F807C2C6)
 
 **开发态分析思路**
 
 对于开发态存在的问题，开发者大致能够推断出当前出现泛PSS内存泄漏的场景，那么可以通过尝试复现此场景并使用DevEco Studio中Profiler工具的Allocation功能抓取内存异常增长的点。具体分析步骤如下：
 
 1. 启动抓取后，遍历可疑的泄漏场景复现泛PSS内存泄漏问题。
+
 2. 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/uaO5rJOOQGuwja8Er6RnpA/zh-cn_image_0000002829205885.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4212AB89CE93A7DD02A2138D2C5FE04F095B13A043AB8A1381684014E1C0F3)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/PEEXYlseQP-U6TuP2XxPFw/zh-cn_image_0000002835662895.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72D6C268561D17044C2C9681CF7673B876DE9126EFDEE2B8944A66D8BD24F86)
 3. 参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section94641340515)点击Native Heap泳道，找到可疑的内存调用栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/geAYOn-VRLKktETGCkSvXQ/zh-cn_image_0000002800526076.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88A10084AB52381A50CD9B1F330E0785796B192FE68FDC746AAB9ECED81CC61 "单击放大")
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/4iLoDo4HTvipmUmtVnreeQ/zh-cn_image_0000002835942897.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DDA3E1DB0D5C01CE9B047E00C6E1498A827F27DD672C7FFAB95B8FE4AE52271)
 4. 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/YjbCrif5TUq8G2Y-w-DgIg/zh-cn_image_0000002829085941.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E9DDBA46A1E8F842662D1C012861FE2051A131E360AED299C2BC8267246735 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GlYl0jtKTCmiOg-cjZ5Jsw/zh-cn_image_0000002807502904.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5485C595F3BF7EAE9EBD5B9CAE5C25E82147FD1F7EAF0ED0F014E76051DDF474)
 
 **修复建议**
 

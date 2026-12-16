@@ -100,10 +100,6 @@ struct Index55 {
 }
 ```
 
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/EeXSXef1TIiAUtSx5rJ8kw/zh-cn_image_0000002766076806.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=03815D5BA7C1DC5428E95BF3972293780126AD6A8F6FA6C52DBBFD46706A8BE6 "点击放大")
-
 **Q：如何解决弹出多个弹窗，无法关闭的问题？问题代码如下：**
 
 ```ts
@@ -112,20 +108,12 @@ closeDialog() {
     let uiContext: UIContext | undefined = AppStorage.get<UIContext>('uiContext')
     if (uiContext) {
       uiContext.getPromptAction().closeCustomDialog(DialogUtils.contentNode)
-    // 关闭一个弹窗就清空了，后面调用就都是null，所以关不掉
+      // 关闭一个弹窗就清空了，后面调用就都是null，所以关不掉
       DialogUtils.contentNode = null
     }
   }
 }
 ```
-
-问题效果预览：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iQEGHK0oT1KDoSYucliPkA/zh-cn_image_0000002795315663.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F7DA6E003477B6842ADB9BF660240DCA9F2A98C9DF30CD800AA0B443DB2B316 "点击放大")
-
-效果预览：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/fBPK2N-SSX6VhX8xGC0WSA/zh-cn_image_0000002795475457.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92AD9B996A71E76C41E68CC8E49B1F2BE3BBF8EEF7514A7B8B186BB91358B9B "点击放大")
 
 **A** ：弹窗关闭的代码有误，"DialogUtils.contentNode = null"关闭一个弹窗就清空了，后面调用就都是null，所以关不掉。方案如下：用个数组存储每个弹窗的contentNode，每关闭一个pop()一个，并将数组最后一个值赋值给contentNode，关闭的就是上一个弹窗的contentNode。完整示例如下：
 
@@ -149,7 +137,7 @@ closeDialog() {
    export function buildText(params: Params) {
      Column() {
        Column() {
-         // 内容
+      // 内容
          Text(params.content)
            .width('100%')
            .textAlign(TextAlign.Start)
@@ -162,9 +150,9 @@ closeDialog() {
            .height(0.5)
            .backgroundColor('#E6E6E6')
 
-      // 取消、确定按钮
+        // 取消、确定按钮
          Row() {
-           // 取消按钮
+          // 取消按钮
            Text('取消按钮')
              .width(0)
              .layoutWeight(1)
@@ -356,10 +344,6 @@ struct Index {
 }
 ```
 
-问题效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5IjziEKqQieD8980kfjMtw/zh-cn_image_0000002765917346.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAE8B98AAE82E99749D02864CEA66AE8CFE66A46FE63908A8DDB63BFD61D1A66 "点击放大")
-
 **A**：由于系统级弹窗的模态化窗口级别较高，不可与CustomDialog或openCustomDialog同时弹出，因此禁止直接弹出子窗口或其他弹窗，必须按照先后顺序展示。
 
 若使用了系统级别弹窗，不能在requestEnableNotification接口回调中进行调用CustomDialog或openCustomDialog，打开自定义弹窗的代码需要在requestEnableNotification回调结束后调用。代码修复如下：
@@ -423,7 +407,7 @@ struct Index {
     }).catch((err: BusinessError) => {
       hilog.error(DOMAIN_NUMBER, TAG, `isNotificationEnabled fail, code is ${err.code}, message is ${err.message}`);
     });
-  // 系统通知授权后，弹窗
+   // 系统通知授权后，弹窗
     this.dialogController.open();
   }
 
@@ -442,11 +426,7 @@ struct Index {
 }
 ```
 
-效果预览：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/-ilRQnTwSfuSaG1GSIusjw/zh-cn_image_0000002795475973.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=23ABDDBA1189D3B725C9F4CC45853227949D435826C20C8044E76A54E3993042 "点击放大")
-
 **Q：点击Web内组件同时弹出alert弹窗和系统弹窗，拉起alert弹窗时，Web进程会阻塞等待应用恢复如何规避？**
 
-**A** ：可以给[AlertDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-alert-dialog-box#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-promptaction#levelmode15)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。
+**A** ：可以给[AlertDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-alert-dialog-box#alertdialogparam对象说明)设置LevelMode属性（弹窗显示层级模式），设置[LevelMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-promptaction#levelmode15枚举说明)：LevelMode.EMBEDDED，会将分享弹窗和alert弹窗都显示出来，也不会卡死。
 

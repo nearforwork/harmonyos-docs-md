@@ -76,7 +76,7 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HkFThZpTQxCTQhdTCUm0cA/zh-cn_image_0000002628565422.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=5511966665C80D7E819240851AA91AFC208DA0F3BAD8D36163D5CFBF308C2722 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HkFThZpTQxCTQhdTCUm0cA/zh-cn_image_0000002628565422.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=838F6E88D55DD4F6F3F39E0D44EFC44F996B0D5103ECF1C696A12C07C644B750 "点击放大")
 * 场景二：同时实现自适应高度和自定义限高。 直接设置半模态弹窗的height参数为SheetSize.FIT_CONTENT时，半模态弹窗可以根据内容自适应高度，但此时半模态弹窗的最大高度也会被系统设为一个固定值。如果希望既可以实现自适应高度，又可以自定义限高，需要监听半模态内容的高度并配置给height参数。
 
   实现思路：根据半模态页面内容的高度计算在窗口高度中的占比，同时定义一个最大高度，当计算高度大于最大高度时，显示最大高度。
@@ -151,11 +151,11 @@
 
   列表高度超过最大高度时，效果如图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7LDm9J0DTaiNCn2Ve7AZeA/zh-cn_image_0000002658924729.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC9396E18BB6F704B0C9EBC87CE5CD5D778DAACE284F3B299B754700EDEB7EF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/7LDm9J0DTaiNCn2Ve7AZeA/zh-cn_image_0000002658924729.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CEFB978B78778A59552BE61DD46B027CAB0644CD957A7512D0C34A302BD5CF4 "点击放大")
 
   列表高度小于最大高度时，效果如图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/baOK0qG3Txibp5ZqxVbstQ/zh-cn_image_0000002628405522.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=00375C7E6DEA733F37FDA681381DB9D0FB7210356998147A98E383D0D337AE55 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/baOK0qG3Txibp5ZqxVbstQ/zh-cn_image_0000002628405522.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF31CF3FFC7E0E88D14DEB34F7F198EE398D00696A3CA8BBE8086CFB22822F5 "点击放大")
 * 场景三：最小挡位不可下拉。 半模态弹窗在默认情况下，即使已经停靠在最小挡位高度，也能通过滑动弹窗继续下拉，松手后系统会依据下拉速度和距离，关闭半模态弹窗或者是回弹到最小挡位高度。如果希望最小挡位时完全禁止下拉，可以使用滑动手势事件来自定义半模态的上下滑动效果。
 
   实现思路：在onActionUpdate中检查是否在合法高度区间，若在BOTTOM挡位且进行下滑则直接禁止下拉，如果在TOP挡位且进行上滑同样直接禁止上滑。否则实时更新sheetHeight以改变半模态的高度。onActionEnd（即松手时）中根据当前高度自动停靠到对应挡位，并记录本次结束高度用于下次滑动。
@@ -414,5 +414,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/aWFmlBVfRQCwP-c9jMQ1Xg/zh-cn_image_0000002658804795.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=0925A4E37F0E13BFF021B38C83C1F0CB1EB807E61F7DFB71D3FF57724901EE15 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/aWFmlBVfRQCwP-c9jMQ1Xg/zh-cn_image_0000002658804795.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8829B6380F311CE9DAAF0921B7A40A91C4CB1875939450CFE0378771FD0B72 "点击放大")
 

@@ -12,19 +12,19 @@
 
   删除工程中的oh_modules，执行File > Sync and Refresh Project。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ItiKNsAEQuCgMyUoiU_N5Q/zh-cn_image_0000002654837783.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF96EC8E6C5A41A0DA7C7DE7D83E800294C28E610675CBB000BB1F01DDDF7E2E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ItiKNsAEQuCgMyUoiU_N5Q/zh-cn_image_0000002654837783.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F9C745FC0C35ADA1AA5D82756D7A3ECC0A9024C3499FBF984AA303AFEC5F07)
 * **场景二：**
 
   **问题现象**
 
   当配置第三方包依赖时，如果将依赖配置到devDependencies，而源码中又引用了这些依赖中的 API，会导致编译失败。例如，第三方包@hms-security/ucs-appauth将依赖@network/gr配置在devDependencies中，源码中使用了@network/gr的 API 时，编译会失败，提示错误信息："ERROR: ArkTS:ERROR Failed to get a resolved OhmUrl by filepath xxx"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2X5vpAOZTOGFerjYwSdThQ/zh-cn_image_0000002624478476.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=E973AE0DB7F1580B38D3E0FB780AE13F185D4B1EA60472A4AC5F40A8F772E134)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2X5vpAOZTOGFerjYwSdThQ/zh-cn_image_0000002624478476.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD5ED858B41DF7F9621F26C36A54B311AB5576666A063B9084FAB65A39F945D)
 
   **问题确认**
-  1. 进入上面标黄色的源码文件中，可以看到依赖有红色告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/t7yy4yNHR9y0UUIPo5j1dA/zh-cn_image_0000002654797837.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBCDF828D783647634539E6F75D1EE1C0BB795C2FD163A59B9C06C8D7F7B9D7D "点击放大")
+  1. 进入上面标黄色的源码文件中，可以看到依赖有红色告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/t7yy4yNHR9y0UUIPo5j1dA/zh-cn_image_0000002654797837.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F0E281B4629294DD0F769C0FA2D01984BCCBF7AA1276F348DF9FCF2EA090714 "点击放大")
 
-  2. 进入包下的oh-package.json5文件，查看依赖配置为devDependencies。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/pGSsGdSgS_6CxDAm_F3tMw/zh-cn_image_0000002624638382.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=03B156633FCD639C5AF32D6378750C41FBD653BBF7C4755EA3245F4C9C12FAA4)
+  2. 进入包下的oh-package.json5文件，查看依赖配置为devDependencies。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/pGSsGdSgS_6CxDAm_F3tMw/zh-cn_image_0000002624638382.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=87AB340A21387B73AD3CE253ADC1E88EF336191A7082F0550E1B46DB18C4371F)
 
   **解决措施**
   * 向开发团队建议：运行时的依赖不应配置在devDependencies中。
@@ -50,9 +50,9 @@
 
   工程A以相对路径引用了工程B的模块，这种引用会导致报错。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lTyw8bKbRxqGbzVauZG9kg/zh-cn_image_0000002654837785.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A68FF24A6FC2B11332BC8C4F54384D2E09DC219DE89C26D635F6A38FB86CA8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/lTyw8bKbRxqGbzVauZG9kg/zh-cn_image_0000002654837785.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E7EE01AF7106249C887F2553CF3619368D05A1DEBD27C5F23AF3B182BBEA9C)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ssExB4c6QOez26Fb8-6KlA/zh-cn_image_0000002624478478.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=786A736BB7A3CF2B4FDD4A2B9130741CF3BA1D60129617D85299F4E7CB2EF7EA)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Zi6-aAT_SGCLVX4Lmbb9kg/zh-cn_image_0000002654797839.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0CD503B252EFFE6BCCC88CE4404059D4AC395748708C35B1781A388AAA0010)**处理措施**
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ssExB4c6QOez26Fb8-6KlA/zh-cn_image_0000002624478478.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=80714A74C3B2A691927AA6AF7A6B05DAEABB01C2149446A9C970B2E089AE17D4)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Zi6-aAT_SGCLVX4Lmbb9kg/zh-cn_image_0000002654797839.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37B6B4FD177BC0DEEF46FF52DA023169775DB8734DEB7D973F0F554B383D186)**处理措施**
   * 将工程B的har转换为工程A的一个模块引用。
   * 把工程B的har提前打包，在A中 以.har的方式引用。
   * 上传到仓库，以版本号的方式引用。
@@ -73,14 +73,14 @@
 
   DevEco Studio编译失败，提示"Failed to get a resolved OhmUrl for'xxx'imported by'yyy'"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/BOmzgbyyQoSeZZEe5VFtLg/zh-cn_image_0000002624638384.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=015A57C0C712A9FBDA4CDF006D23FDFD695984FA732FE74422BFAD18D7B18552 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/BOmzgbyyQoSeZZEe5VFtLg/zh-cn_image_0000002624638384.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABDB446310A5CD42A9B3A0AF23C435E2023408A6A7B3874D643BF5589A398E44 "点击放大")
 
   **问题确认**
   1. 检查yyy所在模块是否为[字节码HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-har#section16598338112415)，并查看工程级build-profile.json5的useNormalizedOHMUrl是否为true（缺省默认值为false）。如果为true，则默认构建字节码har。
   2. 如果yyy模块是字节码har，请检查xxx依赖是否已配置在工程级oh-package.json5的dependencies中，但未配置在yyy模块级oh-package.json5的dependencies中。
 
   **处理措施**
-  * 将xxx依赖配置到yyy模块oh-package.json5的dependencies中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/zviYiCiOQle5tdM5JMr-og/zh-cn_image_0000002654837789.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DBAE9E06E4261DD59C691301876F8FE270A8BE87C789EE28408C632AA73DCB7 "点击放大")
+  * 将xxx依赖配置到yyy模块oh-package.json5的dependencies中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/zviYiCiOQle5tdM5JMr-og/zh-cn_image_0000002654837789.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3ED743F6E533F4CE34938C423922E4D6948B6347C892D63C81451D600C46C98 "点击放大")
 
   * 将yyy模块改为非字节码har，在模块级build-profile.json5文件中添加byteCodeHar字段并设置为false。
 
@@ -89,7 +89,7 @@
 
   请确认当前使用的DevEco Studio和SDK版本是配套的，点击菜单栏**Help > About DevEco Studio** ，**Help > About HarmonyOS SDK** 分别查看DevEco Studio和SDK版本，版本配套关系请参考[版本概览](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-502-release)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Srz_5jUlSh6XpXIMFxU_lQ/zh-cn_image_0000002624478480.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B59B71C413208084C603CFAC11C570E5A9D3200E6524E274793467969A8192F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Srz_5jUlSh6XpXIMFxU_lQ/zh-cn_image_0000002624478480.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=183B402B93E9E4703E54FE49D0AE3ABC5551EA854757BBFEA31CA4A1819369F7)
 * **场景八：**
 
   **问题现象：**
@@ -100,7 +100,7 @@
 
   该问题由工程中引用了非标准模块目录（目录内无module.json5）引起，如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lJf5gYycQ2auul0j3U6sSg/zh-cn_image_0000002654797841.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EADB3A427E42CE1571EBC010696EEE1EDEE8C1E052D822E054EFA736519B8A5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lJf5gYycQ2auul0j3U6sSg/zh-cn_image_0000002654797841.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B4E7AA26430B2BF672F96C16CF35611AE2EFDFBAC4B6A54C40A3BFF4413672)
 
   请新建Static Library模块，并将utils/common里面的代码迁移至Static Library模块内，并使用HAP引用HAR方式进行模块间引用。
 

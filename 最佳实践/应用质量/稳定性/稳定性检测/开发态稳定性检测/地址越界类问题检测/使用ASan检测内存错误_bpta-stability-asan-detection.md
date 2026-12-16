@@ -1,15 +1,16 @@
 # 使用ASan检测内存错误
 
-ASan的能力概述和检测原理可参看[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-overview)以及[ASan检测原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-principle#section159561141247)，适用于开发态调试压测场景。
+ASan的能力概述和检测原理可参看[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-overview)以及[ASan检测原理](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-principle#section159561141247)，适用于开发态调试压测场景。
 
 ## 使用约束
 
 * 如果应用内的任一模块使能ASan，那么entry模块需同时使能ASan。如果entry模块未使能ASan，该应用在启动时将闪退，出现CPP Crash报错。
+
 * ASan和其他内存检测工具能力互斥，不能同时开启，ASan、TSan、UBSan、HWASan、GWP-ASan五个只能开启其中一个。
 
 ## 配置参数
 
-ASAN_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等。常用参数请查看[表1](#table103859310379)。
+ASAN_OPTIONS：在运行时配置ASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等。常用参数请查看表1。
 
 ASAN_OPTIONS支持在app.json5中配置，也支持在Run/Debug Configurations中配置。app.json5的优先级较高，即两种方式都配置后，以app.json5中的配置为准。
 
@@ -17,23 +18,23 @@ ASAN_OPTIONS支持在app.json5中配置，也支持在Run/Debug Configurations�
 
 打开AppScope > app.json5文件，添加配置示例如下。
 
-```screen
+```JSON5
 {
   "app": {
     "appEnvironments": [
       {
         "name": "ASAN_OPTIONS",
-        "value": "log_exe_name=true abort_on_error=0 print_cmdline=true" // 示例仅供参考，具体以实际为准
+        "value": "log_exe_name=true abort_on_error=0 print_cmdline=true" // The example is for reference only; the actual content shall prevail
       },
     ],
-
+    ...
   }
 }
 ```
 
 配置ASan参数时，建议带上以下各项，并设置成默认值，然后按需进行修改。
 
-```screen
+```xml
 allow_user_segv_handler=1
 detect_odr_violation=0
 alloc_dealloc_mismatch=0
@@ -61,10 +62,10 @@ handle_sigbus=0
 |:----------------------------|:---------------------|:---|:------------------------------------------------------------------------------------------------------------|
 |log_exe_name|true|是|不可修改。指定内存错误日志中是否包含执行文件的名称。|
 |log_path|/dev/hwasan/hwasan.log|否|ROM版本小于NEXT.0.0.68时必填，值不可修改；NEXT.0.0.68及以上版本不再需要该参数。|
-|abort_on_error|0|是|指定在打印错误报告后调用abort()或_exit()。 * false(0)：打印错误报告后使用_exit()结束进程。 * true(1)：打印错误报告后使用abort()结束进程，同时会生成cppcrash日志。|
+|abort_on_error|0|是|指定在打印错误报告后调用abort()或_exit()。 - false(0)：打印错误报告后使用_exit()结束进程。 - true(1)：打印错误报告后使用abort()结束进程，同时会生成cppcrash日志。|
 |strip_path_prefix|-|否|内存错误日志的文件路径中去除所配置的前缀。 如：/data/storage/el1。|
-|detect_stack_use_after_return|0|否|指定是否检查访问指向已被释放的栈空间。 * false(0)：不检查。 * true(1)：检查。|
-|halt_on_error|0|否|检测内存错误后是否继续运行。 * 0表示继续运行。 * 1表示结束运行。|
+|detect_stack_use_after_return|0|否|指定是否检查访问指向已被释放的栈空间。 - false(0)：不检查。 - true(1)：检查。|
+|halt_on_error|0|否|检测内存错误后是否继续运行。 - 0表示继续运行。 - 1表示结束运行。|
 |malloc_context_size|-|否|内存错误发生时，显示的调用栈层数。|
 |suppressions|""|否|屏蔽文件名。|
 |handle_segv|-|否|检查段错误。|
@@ -81,14 +82,16 @@ handle_sigbus=0
 
 **DevEco Studio场景**
 
-1. 在运行调试窗口，点击**Diagnostics** ，勾选**Address Sanitizer** 。
+1. 在运行调试窗口，点击**Diagnostics** ，勾选**Address Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/gKjjlcsfRr21T2RQs8AgWQ/zh-cn_image_0000002800684964.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D78D5C916B3D2575C12FF4F026F11B72885BCEEF5A089ED3D24D661F9FA3B70)
-2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_ASAN=ON"，表示以ASan模式编译so文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/xGMBXyQ8TQWd29C7wr_zGg/zh-cn_image_0000002829084877.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D1809E59878930D1F9E800FBA472F28F92EDEFC0A1C1591CEF1189DEDABBD2A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/O7vElpafQOuw2l0N455Jzg/zh-cn_image_0000002835662979.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D2605C0A73687E0CFB9861A7FD5C7ADD45D425AB9576A36D6FDC98A4949E7A)
+2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_ASAN=ON"，表示以ASan模式编译so文件。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/x0bnK_dHR76tikIWXGl-gQ/zh-cn_image_0000002835942981.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC7059075C8006AABFF1E8E9B282E3C6BBEF01F64C1BAD6C474040B381550899)
 
 **流水线场景**
 
-在hvigorw命令后加上**ohos-debug-asan=true** 的选项，执行hvigorw命令，更多options参考[hvigorw文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)
+在hvigorw命令后加上**ohos-debug-asan=true** 的选项，执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
 ```screen
 hvigorw [taskNames...] ohos-debug-asan=true  <options> 
@@ -100,20 +103,22 @@ hvigorw [taskNames...] ohos-debug-asan=true  <options>
 
 **DevEco Studio场景**
 
-1. 修改工程目录下AppScope/app.json5，添加ASan配置开关
+1. 修改工程目录下AppScope/app.json5，添加ASan配置开关。
 
    ```screen
     "asanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/CJBFwgATRWahJ_hwcvehzg/zh-cn_image_0000002800684962.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE910C1B7775B6F9D0A8CCBACBB9EEB5A0D7274E48F4708ED28C19990A06C5A4)
-2. 设置模块级构建ASan插桩。 在需要使能ASan的模块中，通过添加构建参数开启ASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DOdXKjGPQVm5TWwsxixP1Q/zh-cn_image_0000002807502988.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0D875F5BC259F130BB82BD80CB9A0E412E5C3542216D88FFACEDF0816EA17C)
+2. 设置模块级构建ASan插桩。
+
+   在需要使能ASan的模块中，通过添加构建参数开启ASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
    ```screen
     "arguments": "-DOHOS_ENABLE_ASAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sIcFgLLESiW7PqGVtPCbqA/zh-cn_image_0000002829084873.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=63ACB4953D41963AA149CFA8D4B4ACBFAA71614CF348BC990116EE30F9E8A0BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wkyKAHN6T0mwEKB_FoT4CA/zh-cn_image_0000002807782980.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0A09820840BBE4C536F0ACCA12B3234AF0862194E82B4520C4684B0CA20F08)
 
 > 说明
 >
@@ -121,7 +126,7 @@ hvigorw [taskNames...] ohos-debug-asan=true  <options>
 
 **流水线场景**
 
-在AppScope/app.json5和模块build-profile.json5配置对应asan项后，可直接执行hvigorw命令，更多options参考[hvigorw文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)
+在AppScope/app.json5和模块build-profile.json5配置对应asan项后，可直接执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
 ```screen
 hvigorw [taskNames...] ohos-debug-asan=true  <options>
@@ -133,16 +138,16 @@ hvigorw [taskNames...] ohos-debug-asan=true  <options>
 
 ## ASan插桩验证
 
-当应用依赖未经过ASan插桩的第三方或第四方库时，ASan无法检测这些库中可能存在的越界错误。因此，对于应用所引用的第三方或第四方动态库，必须单独进行ASan插桩适配处理，以确保内存错误能够被完整捕获。 动态库插桩状态检查方法，可使用llvm-readelf工具检查目标动态库是否已完成ASan插桩，当前默认以动态库的方式链接，查询是否插桩成功命令如下：
+当应用依赖未经过ASan插桩的第三方或第四方库时，ASAN无法检测这些库中可能存在的越界错误。因此，对于应用所引用的第三方或第四方动态库，必须单独进行ASan插桩适配处理，以确保内存错误能够被完整捕获。 动态库插桩状态检查方法，可使用llvm-readelf工具检查目标动态库是否已完成ASan插桩，当前默认以动态库的方式链接，查询是否插桩成功命令如下：
 
 ```screen
-llvm-readelf -d libthird_party.so | grep 'libclang_rt.asan.so' 
+llvm-readelf -d libthird_party.so | grep 'libclang_rt.asan.so'
 ```
 
 若是静态链接，可使用如下命令查询：
 
 ```screen
-llvm-readelf -s libthird_party.so | grep '__asan_init' 
+llvm-readelf -s libthird_party.so | grep '__asan_init'
 ```
 
 > 说明
@@ -152,9 +157,10 @@ llvm-readelf -s libthird_party.so | grep '__asan_init'
 ## 运行ASan
 
 1. 运行或调试当前应用。
-2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处（非release版本）。release版本本地无工程代码，可以使用[AnalyzeStackTrace功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)，提供要解析堆栈的so，解析结果为源码地址。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ZheGjFr_TvqTBkHCFaYPaA/zh-cn_image_0000002800684958.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1F20BE93DADDAE173A37D9018371735EA76D209C172396F725D1C34BD9E8ED)
+2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处（非release版本）。release版本本地无工程代码，可以使用[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)，提供要解析堆栈的so，解析结果为源码地址。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/82CsOc20T1y-yJPW28kzsw/zh-cn_image_0000002835662981.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=23488807146B1EDF2FC7013874855B50CB69845D8A32D4C2791A1178E6621762)
 
 ## ASan异常检测类型
 
@@ -176,7 +182,7 @@ llvm-readelf -s libthird_party.so | grep '__asan_init'
 
 **背景**
 
-访问堆内存越界（上下界）
+访问堆内存越界（上下界）。
 
 **代码实例**
 
@@ -197,27 +203,27 @@ int HeapBufferOverflow()
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: heap-buffer-overflow
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: heap-buffer-overflow。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/OihQim2SSqeN6Z11zmE-4Q/zh-cn_image_0000002800684956.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F9A4D104F4680057CEC6B3827E73DFB161DD6EB85FAB557E63907EDB00A48E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/pm1_Ken5QRGkg6KOfzvAGA/zh-cn_image_0000002835942983.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B153E73FB1ACAEABDD43ED489B2FBF238019ABFF5C21E3FFF5AC651D4CE6F478)
 
 **修改方法**
 
-注意数组的长度，不要访问越界
+注意数组的长度，不要访问越界。
 
 **推荐建议**
 
-已知大小的数组注意访问不要越界，访问已知大小数组前先判断访问位置是否落在边界外
+已知大小的数组注意访问不要越界，访问已知大小数组前先判断访问位置是否落在边界外。
 
 ### stack-buffer-overflow
 
 **背景**
 
-访问越栈内存上界
+访问越栈内存上界。
 
 **代码实例**
 
@@ -235,13 +241,13 @@ int StackBufferOverflow() {
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-buffer-overflow
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-buffer-overflow。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ttgmEM2qTimF4hqXym0CYQ/zh-cn_image_0000002829084875.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=161E0902BB19EC4082D34E5509E465A6B5D4B5DB03BCFC7CB33DCE609F2871DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/QRYdHIMVQiSHOTJcQal80w/zh-cn_image_0000002807502990.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3E4A1691C924F55A91C2104DD9F064DF39264A8684C0CD25F92E84BDA7F13E)
 
 **优化建议**
 
@@ -251,7 +257,7 @@ int StackBufferOverflow() {
 
 **背景**
 
-访问越栈内存下界
+访问越栈内存下界。
 
 **代码实例**
 
@@ -269,13 +275,13 @@ int StackBufferUnderflow() {
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-buffer-underflow
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-buffer-underflow。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/5l3NlWEhShqwVqZs9W0Gvw/zh-cn_image_0000002829204825.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=370C76C68CACEC0074836E434DAAEDB132AB7EF412A3D672CBA8841085EC11C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/qCq9jZ9yQ8KIjLe0KOsMEw/zh-cn_image_0000002807782982.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4235E4FDDEC5D606A97F8D93EA8BC8710049E5B6BDAF5F46DC9636C8D424477E)
 
 **优化建议**
 
@@ -302,13 +308,13 @@ int HeapUseAfterFree()
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，显示reason为AddressSanitizer: heap-use-after-free
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，显示reason为AddressSanitizer: heap-use-after-free。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QbwkhHrcQzWXGF2XklEbMA/zh-cn_image_0000002829084879.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=69251EFA2135BBE2D4145CBAC0D80F2F52B1479AC0C5922A3F8807AB0152ED41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/SxlOE3yXTu-iwPnW28rhnQ/zh-cn_image_0000002835662983.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C02EBC1DEC7DADE00C003853C7BF7AA44724F5B21F3EAADCE4EC234DD007779)
 
 **修改方法**
 
@@ -343,13 +349,13 @@ int StackUseAfterScope() {
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-use-after-scope
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: stack-use-after-scope。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_l-RID67SP6e7nwy-G3y4A/zh-cn_image_0000002800684960.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=477DA415059C007202CF5923D81E67BE37EC794292C9DC4F1CF57D4CEE30FE9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Yxdqyn0FS0KDIsKXVj7zaw/zh-cn_image_0000002835942985.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE9E73D7BDA8E452FB285191A159E0B4E9A34DFAD474934D1448C0BC170702E)
 
 **优化建议**
 
@@ -378,13 +384,13 @@ int AttempFreeNonAllocatedMem() {
 
 开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：
 
-AddressSanitizer: attempting free on address which was not malloc()-ed
+AddressSanitizer: attempting free on address which was not malloc()-ed。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Oc2hE_5zR1ifX_CVs6MbbQ/zh-cn_image_0000002829084871.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FAB9125771BDE0865CFF8C763DF840C3F68D2630DF1D60F95CA608D74580C0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bEKomJV5QV6Z8Ivuv-hfaA/zh-cn_image_0000002807502992.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE52532CA87299C3060FEE772839A52A26493CB5D03123BFC7BB3EF840B9D4B)
 
 **优化建议**
 
@@ -394,7 +400,7 @@ AddressSanitizer: attempting free on address which was not malloc()-ed
 
 **背景**
 
-重复释放内存
+重复释放内存。
 
 **代码实例**
 
@@ -412,13 +418,13 @@ int DoubleFree() {
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: attempting double-free
+开启ASan检测后，触发demo中的函数，应用闪退报ASan，包含字段：AddressSanitizer: attempting double-free。
 
 **定位思路**
 
 如果有工程代码，直接开启ASan检测，debug模式运行后复现该错误，可以触发ASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/NiGni3OVSo-zRcAuLslmqw/zh-cn_image_0000002829204815.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B8D527EC99376200B0B05271BC7C4D498F3F93E27D464C19A4C4A06362C699F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pva2VPrOTHmjqQ3qgzmcfg/zh-cn_image_0000002807782984.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=31532D7D00B6EDE0D3272BF222F927F4E29DBAF710E79CF617DBAC070FE50097)
 
 **修改方法**
 

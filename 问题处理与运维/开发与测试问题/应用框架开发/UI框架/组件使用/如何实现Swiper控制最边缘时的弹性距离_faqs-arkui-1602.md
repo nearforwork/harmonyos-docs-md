@@ -4,11 +4,11 @@
 
 使用Swiper展示内容时，在列表的第一个和最后一个展示时，可以通过上划或者下划触发弹性伸缩。但是，弹性伸缩的距离过长。是否可以设置Swiper中弹性伸缩的高度，如下图拉到最下面伸缩的距离大概有2/5：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/x8ffyPPMTZeZxMArpj1dww/zh-cn_image_0000002658852597.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB1D1CCFDD00C5BFF32BD948B49EA750EA278BA24B14AA73C9FBE8755768C86 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/x8ffyPPMTZeZxMArpj1dww/zh-cn_image_0000002658852597.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AAD2154D453A930E1752E5ECA87500145F5A1A4746B06B839284D08718AC64 "点击放大")
 
 把第一个内容拉到最下面伸缩距离固定：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/fbod_Y5rRLqIOXPLhDNHvg/zh-cn_image_0000002628773238.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96D66416706B3B93686968ED08F3A5E9F0CC746FFE8667ABB62900BA4FE7570 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/fbod_Y5rRLqIOXPLhDNHvg/zh-cn_image_0000002628773238.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A405DC63F7556C1FCB1166512AD641FE145C72D2545AE154000474850927A5E7 "点击放大")
 
 ## 背景知识
 

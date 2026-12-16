@@ -4,7 +4,7 @@
 
 使用readPixelsToBuffer将PixelMap转换成buffer后，再将buffer转回PixelMap时出现报错，报错和代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FXaT6Qo1SGeGXOjKGIiArQ/zh-cn_image_0000002628392606.png?HW-CC-KV=V1&HW-CC-Date=20261211T092739Z&HW-CC-Expire=31536000000&HW-CC-Sign=059F2770D4813A3196E1BD5D18DB78A8758F9DCD1DCD3D34BCE4BA7B03729DD7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FXaT6Qo1SGeGXOjKGIiArQ/zh-cn_image_0000002628392606.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCAB65F9237257D38CCAE6EBAA9B190F688930223DF8B36355A738FB34B85F75 "点击放大")
 
 ```ts
 this.pixel = await imageSource.createPixelMap(opts);

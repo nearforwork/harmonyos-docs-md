@@ -4,7 +4,7 @@
 
 编译错误："Error: cJSON\_Parse failed"。请检查JSON文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tTa4W1gCSrOJ8Nb-fCjD7Q/zh-cn_image_0000002654797961.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=473DD6DA20A9812C5E7F9D65E49C9A67093E1D7E2B87F608D9B329D40E40EA06 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/tTa4W1gCSrOJ8Nb-fCjD7Q/zh-cn_image_0000002654797961.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E71516E3B5B141761EED57DE74B8A636FD234708306DB8D698032CB444D3CFF "点击放大")
 
 **报错原因**
 

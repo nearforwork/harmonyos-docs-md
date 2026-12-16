@@ -10,10 +10,10 @@
 
    ```ts
    onWindowStageCreate(windowStage: window.WindowStage): void {
-      // 第一步：通过AppStorage保存WindowStage实例
+       // 第一步：通过AppStorage保存WindowStage实例
        AppStorage.setOrCreate('windowStage', windowStage);
 
-    // Main window is created, set main page for this ability
+      // Main window is created, set main page for this ability
        hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onWindowStageCreate');
 
        windowStage.loadContent('pages/Index', (err) => {
@@ -220,23 +220,23 @@
      }
 
      onWindowStageDestroy(): void {
-      // Main window is destroyed, release UI related resources
+       // Main window is destroyed, release UI related resources
        hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onWindowStageDestroy');
      }
 
      onForeground() {
-     // 应用回到前台
+      // 应用回到前台
        const lastActiveTime = AppStorage.get<number>('lastActiveTime') ?? Date.now();
        const totalIdleTime = Date.now() - lastActiveTime;
 
        console.info(`总空闲时间: ${totalIdleTime / 1000}s`);
 
        if (totalIdleTime >= IDLE_TIMEOUT) {
-      // 超时，通知UI层弹窗重新登录，并重置时间
+       // 超时，通知UI层弹窗重新登录，并重置时间
          emitter.emit({ eventId: RE_LOGIN_EVENT_ID }, { data: { needReLogin: true } });
          AppStorage.setOrCreate<number>('lastActiveTime', Date.now());
        }
-      // 未超时不重置时间，前台定时器继续累计空闲时长
+    // 未超时不重置时间，前台定时器继续累计空闲时长
      }
 
      onBackground() {
@@ -314,7 +314,7 @@
          this.reLoginController.open();
        });
 
-     // 启动前台空闲检测定时器（每500ms刷新一次倒计时显示）
+      // 启动前台空闲检测定时器（每500ms刷新一次倒计时显示）
        this.idleTimer = setInterval(() => {
          if (this.isDialogShowing) return;
          const idleTime = Date.now() - this.lastActiveTime;
@@ -333,13 +333,13 @@
 
      build() {
        Column() {
-      // 标题
+        // 标题
          Text('全局 UIObserver 验证')
            .fontSize(22)
            .fontWeight(FontWeight.Bold)
            .margin({ bottom: 20 })
 
-      // 点击计数器（验证全局监听）
+         // 点击计数器（验证全局监听）
          Text(`全局检测到的点击次数：${this.globalClickCount}`)
            .fontSize(18)
            .fontColor('#007DFF')
@@ -349,7 +349,7 @@
            .fontColor('#999')
            .margin({ bottom: 20 })
 
-       // 空闲倒计时显示
+      // 空闲倒计时显示
          Row() {
            Text('空闲倒计时：')
              .fontSize(16)
@@ -364,7 +364,7 @@
            .fontColor('#999')
            .margin({ bottom: 24 })
 
-   // 可点击的按钮
+        // 可点击的按钮
          Button('点我（验证全局点击监听）')
            .type(ButtonType.Capsule)
            .width('80%')
@@ -381,7 +381,7 @@
            .height(48)
            .backgroundColor('#00B578')
            .onClick(() => {
-             router.pushUrl({ url: 'pages/TestPage' });
+             this.getUIContext().getRouter().pushUrl({ url: 'pages/TestPage' });
            })
        }
        .width('100%')
@@ -394,7 +394,7 @@
 3. TestPage.ets：通过@StorageLink绑定globalClickCount和lastActiveTime；每500ms定时器刷新倒计时显示；展示全局点击次数，验证跨页面空闲检测一致性。
 
    ```ts
-   import { router } from '@kit.ArkUI';
+   import { Router, UIContext } from '@kit.ArkUI';
 
    @Entry
    @Component
@@ -457,6 +457,8 @@
            .height(48)
            .backgroundColor('#FF8800')
            .onClick(() => {
+             let uiContext: UIContext = this.getUIContext();
+             let router: Router = uiContext.getRouter();
              router.back();
            })
        }

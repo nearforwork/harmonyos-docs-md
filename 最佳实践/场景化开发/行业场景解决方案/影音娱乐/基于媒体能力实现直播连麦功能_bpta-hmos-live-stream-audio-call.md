@@ -8,13 +8,13 @@
 
 因此，本文将聚焦于客户端开播侧的音视频流解码播放，详细介绍对应的技术实现方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播连麦系统的处理链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/c0V4D1rWQ3W3-Hk7_Zomow/zh-cn_image_0000002800525268.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D820ED52262A179BD0095954D83BA9C322A5C7F159F74A70A044B6308B85C1C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/vXpoCGJmRC-I79N19jYwbw/zh-cn_image_0000002835386865.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F1029E4A446D1F7AF4FAEE89AF7070150987492DC69B982343AADFCE1C0B8A0 "单击放大")
 
 ## 直播连麦架构
 
 以两路主播连麦场景为例，云端、应用客户端及系统的分层技术架构图如下图所示。实际直播场景支持多路连麦，每一路客户端的技术方案和基本原理均相似。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oKeL4iuaTtG5ml7TsJafxw/zh-cn_image_0000002829205079.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=105DB9E60EB02EED2C4307AE9DFE46B96FF7011E41122B9EC58F3573ED81BBEA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0ra3dN0yTlK2ehSy5dCJ9g/zh-cn_image_0000002835546835.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=611352B79C80F908A08E35CCEDB87153CA6ED12CF9364DE6B6FCCFFF8B77601F "单击放大")
 
 由上图可见，直播连麦的整个流程可以分为**"发起连麦"** 、**"连麦建立"** 和 **"观众观看"**三个主要阶段。
 
@@ -34,7 +34,7 @@
 
 主播1客户端从云端拉取主播2的视频码流（通常为H.264或H.265格式）并解码，与连麦UI布局XComponent创建的Surface ID关联后，即可直接渲染上屏显示。其原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/BEBcP3SGQjSCg_BxBlgWHQ/zh-cn_image_0000002829085135.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF722D3BBAE2105C23C8623201600C258C74BA77C99D5B21EFDF2C3A3081497C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u2tGguf2Raem0-TJFcQgug/zh-cn_image_0000002806947208.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF44F4A9D58B653F18BF75264ABCF58DCA5729B3BB34338843322314329B8E2 "单击放大")
 
 ### 开发步骤
 

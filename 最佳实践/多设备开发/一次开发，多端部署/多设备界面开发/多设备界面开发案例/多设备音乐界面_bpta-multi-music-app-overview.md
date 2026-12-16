@@ -17,7 +17,7 @@
 
 应用的UX设计可参考[音乐听书](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples1-0000001957369849#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/itEVWsQkTj2_W8nKMbr6_g/zh-cn_image_0000002829086237.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3AEA343DDCDB7846E0B765390987CF63A46C01C41FDD9299FC09B41AB018A9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-rrJhwk3R1uRztycC0Oh5w/zh-cn_image_0000002806948356.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C03436F8B4A4101406EF4352AEA18E9C15617A007A8522D9D2C21E881550F2F "单击放大")
 
 ## 工程管理
 
@@ -126,7 +126,7 @@
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
 |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_cabx9a3Q-altLzVqE4qpw/zh-cn_image_0000002829206193.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF4B4E9F5B12988CB868F3882B17B5D8A662C32BF5E276DD100691A88EA32A56 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pqnNtAM3QD6Ddyraqd3ZRA/zh-cn_image_0000002800686328.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0A92C0270CD3F80086917F0E20A186CA30AC75A750C95CB85338B6B7A92608 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/zutw29VxRnG-svZp5Pn12w/zh-cn_image_0000002800686332.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAC37008686A247B0E074BBC63D5C98A8FD148549FA406B02FEB54954EC8074 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ckv6m-uESiibwi-9CM5hgw/zh-cn_image_0000002829206181.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCACCE94DD898CD629B0B66A263C092E10326D6CB5C5791BC966C5D5CB8AE38 "单击放大")|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/8UYNQlIOT-qf3DJ4ul6rOg/zh-cn_image_0000002835547999.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE3F50AD292B784C544E737C46B2D8CF9D67FF083E0E0F3BF626E06282111B2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8GCcxqgcQO2mTA4tzTAuGQ/zh-cn_image_0000002806948360.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A97EC58F63D20E94750FB7BC649EF409C694AD0945BF173B8252D3ACF4A0F6B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/kuBtcoYRQtaXn4oWk6QPvQ/zh-cn_image_0000002807108270.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A1F7AFB6A98B7B6E8E2D43B93080AE4E1850CF85FC9C4697FB1F0AA33A046B3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MHvUlbwiRAOKw80T0NLIGw/zh-cn_image_0000002835547993.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86C1734563CE74F18B44E969995F8EB01D87AF07A7789E829886479352CF336 "单击放大")|
 
 **界面开发**
 
@@ -149,7 +149,7 @@
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
 |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|列表页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/eMZBYeE1QiijooUW2CCLBg/zh-cn_image_0000002800526374.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0428B60BE28A7CCB018F48667584659819547B04E07BCFBFA843525210AA87B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/upNtuLcTQVq2VdK7YZJr9Q/zh-cn_image_0000002800526376.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BBD303EEADEE52FDA9B4B1D69DBC8A501EAE495B9C804EA58907F93FEC06FDB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Sf6O9EfTQ-KIiK-rxr941A/zh-cn_image_0000002829206189.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF72CEE6694A69485D345B0102EED802FDD9C5C710F55B9ADB3E3D1114A93119 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KIiDUO-PQBKfaCR8_DsvZg/zh-cn_image_0000002800686336.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8435DFA94A6939E369C1A854CC08BE8922E7F471B2A9C63CA97138351FC7C7 "单击放大")|
+|列表页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ecR0QoS6Q8OMVa9VsA1ehA/zh-cn_image_0000002807108266.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9C51D2B1695886FBDC270D3947F556C14B397D77973BF3220067E8C06A9749 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/f9ccbzKqQi-WJPe1iM3P5A/zh-cn_image_0000002835388017.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=642B641B0C1421F96B5D94E776D91A5A02B02ED357048E41332F4C74CB536917 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/O-uglHJOREq-1ROBv8eXSw/zh-cn_image_0000002835388021.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=069FF69C1BA154DE16184B90B34B3A2FC53422084B8564BFBAE8DCED77982AA3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qLFM1dPOSNaWu_tBisgyAQ/zh-cn_image_0000002835388025.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA13F10F0ACD58E9997012DBEF1698F8A6490CD9E23E95D9E480CE4A7BA3D86 "单击放大")|
 
 **界面开发**
 
@@ -175,8 +175,8 @@
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
 |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|播放页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JH-vqD9ARzuq90agwc9WLg/zh-cn_image_0000002829086247.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6376CB530C01ADD87B1BC93304963AB429298B95B24E50E959DFEE6C9F94E461 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6EVYpO47Qq2JuNU3W026pQ/zh-cn_image_0000002829086257.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E255A6BC830BC8F37F00F5046244E61FFAC451C0198E1C67120815AE778E548E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-xlq1LG2Q7mEpJlHMtZ2mA/zh-cn_image_0000002800686340.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F7B99B9C8D4A724EB25A440F4B8BADB7F3B14C596C2D8F4A81CCECB8192E91D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AVpzP6fMSeW7M4U2NMEwQA/zh-cn_image_0000002829086241.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7B1E31E5CD2C5D84F307ED01C87FE5386B7583D473CBC40BC5F6E1C7FB7273 "单击放大")|
-|歌词页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4ce2GvdqQ6uu8BZyQazzcQ/zh-cn_image_0000002800686320.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B12306D14FDC66545529D348A3CE2983AD815504403B80767EB91D07C2C0AFC2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/O6qql9e7TdmQOzKu-RVKvQ/zh-cn_image_0000002829086253.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=673542D185DF092AE3EE7C1F35F9D2DAC2011114F532C578D8A85773E0B0CA64 "单击放大")|  |  |
+|播放页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0hfUoJ7GS_eAG23LYnuQbA/zh-cn_image_0000002807108268.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DD72DC45C2D7D1A8F7EC5FFE9B5DA37011AB9108141607313816C250303B441 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Dpxj46cdRIaSGQ3abqJvyg/zh-cn_image_0000002806948368.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D8633318CAFE6AEC236A52505985C1AB61E737D90D0E49ABF5CF94645AE8E1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ypDsAiukRgaSMx1b5E6mQQ/zh-cn_image_0000002835388029.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6698E44CA1213DA32696256F3E9710920280BBC9277BEFB9D73F94683CFC0283 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/IGr0G90VSvKtHsJwunCrSg/zh-cn_image_0000002806948358.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B59037D62612B4CED567A1CC24F4CF985AC12DA910BD3E92A56496A21FA687 "单击放大")|
+|歌词页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dbihhWI-Sq2O39PUvGoZVA/zh-cn_image_0000002835388015.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45635E5722295DC0AE9345C6D4C78BF65336CD02C05ABD8A8AF784EF8B25C93 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1OdKVFpkRq-xm-etfMyN_w/zh-cn_image_0000002806948364.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9978DC09128EB91F0DE750511B25ADFFEBF63A52DD54A56089C64C37A3D2C66D "单击放大")|  |  |
 
 **界面开发**
 
@@ -204,7 +204,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/djHq-TUrSz2mXjCDm5npwg/zh-cn_image_0000002800526390.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A233CBC40E1061BDB073285D790C97F500D8ACEDF5B95B62C3FC9C803EAA8AD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4_R6NHeXQ6KNWkEGrs0g4A/zh-cn_image_0000002807108278.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B015EE743686B65D0C556C33E94F80C6EA94E94688E0A92F7338ADD9DB1AB0C "单击放大")
 
 **界面开发**
 
@@ -226,7 +226,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/jSE1JP2BTgWaZZ5Egb_J6w/zh-cn_image_0000002829206187.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=58369167CE603C7A82032D307F6195C93AF7A4B16E8B52E0FEC53654648870CF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/W4NhJ_lnTUSLU_kMvlA3Kg/zh-cn_image_0000002835547995.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=17CEE438049489DCB47F072D406EEB04A1663A5E6D918EF2C7F579F11352CB8E "单击放大")
 
 **界面开发**
 
@@ -254,7 +254,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/56vpKJaYTreDE_HHQ8Eetw/zh-cn_image_0000002829206197.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE406928ED76A212826755EAD5C4EED28B235A8889ED063AE826AD373E308C5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nISDHJfeQiKdfZqxF21-XA/zh-cn_image_0000002806948366.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=975823ADD36275B10A85C4A5D01D417442BFD7DF32A740402E39AC92D7C6DA55 "单击放大")
 
 **界面开发**
 
@@ -273,7 +273,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Z6XqTbi0Q6eZJOVvqCKnQw/zh-cn_image_0000002800526380.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7C380834EA7C868B45435C3ED5C892EF1305CE74710771F3663A774F00CCF3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-23fTGCwSfaH6152nAyUjg/zh-cn_image_0000002806948362.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E831CE27A692524D1366E5EEAC91448C632C843A5B6F33337FBCB929CD5F478A "单击放大")
 
 **界面开发**
 
@@ -296,7 +296,7 @@
 
 穿戴首页通过[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arcswiper)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/JFWFQwq5QbC3IgjdkXAd6w/zh-cn_image_0000002829086259.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD6A7CD4ED64F9F1D35CA9F8AF8586253C3B6F0639413B59B4CD05741CA85BA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/qnCnjSt0Rmyp2lOi-U94sQ/zh-cn_image_0000002835548009.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B249BFA4D23FDB2ED39EB93015C2211969AE4877ADF46B6B8BDE4BF3CFD6AE6 "单击放大")
 
 实现方案如下表：
 
@@ -310,7 +310,7 @@
 
 穿戴列表页主要展示歌曲列表内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/QwNHCWMOR1-6KkpGhoF-uA/zh-cn_image_0000002829086235.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1BA4A03B983D89FFE404CCF94E794CD025B8617DF4FC34D4FF24783F226C3F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-iozfTYIQe6DxQxDC2W4fA/zh-cn_image_0000002835547991.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F3FBC79DA153409130A10ACDA68D21D40ABAF22CD144BFA8BAFDC1E446EE7F "单击放大")
 
 实现方案如下表：
 
@@ -322,7 +322,7 @@
 
 穿戴播放页划分为三个区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/d7GlYlqdRKiIkHrLhBEvnQ/zh-cn_image_0000002829206201.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E38E7667C35324A2CECA9FDD680E47DEC4E5274A42A9C584B71D4E3F5D0AD4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_PSKKh9zREi4AVj8JPl1fw/zh-cn_image_0000002807108280.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4AB72525C1143AB552962BEA1629A64A295A886E5A0965EC2AD7B0DC85FCB9 "单击放大")
 
 实现方案如下表：
 

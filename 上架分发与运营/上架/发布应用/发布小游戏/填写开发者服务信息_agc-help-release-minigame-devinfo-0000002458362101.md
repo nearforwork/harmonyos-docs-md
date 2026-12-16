@@ -3,7 +3,7 @@
 填写开发者服务信息，方便玩家咨询或反馈小游戏相关问题。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，点击左上角选择待上架的小游戏。
-2. 左侧导航栏选择"元服务上架 > 应用信息"，右侧页面进入"开发者服务信息"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1Pux_k3hTrSEF8EuXrHyvw/zh-cn_image_0000002718929630.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=7507C81F608D22C3AA325E2ADF4E3C5D0F1E84ABA483138A68D2429B6740B1EB)
+2. 左侧导航栏选择"元服务上架 > 应用信息"，右侧页面进入"开发者服务信息"区域，根据提示填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1Pux_k3hTrSEF8EuXrHyvw/zh-cn_image_0000002718929630.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=573D7AB83AC6E1D6F9915A54C68EF9C5E247170C144C95CE9E8AF497CFCAD660)
 
    |配置项|说明|
    |:---------|:--------------------------------------------------------------------------------------------------|

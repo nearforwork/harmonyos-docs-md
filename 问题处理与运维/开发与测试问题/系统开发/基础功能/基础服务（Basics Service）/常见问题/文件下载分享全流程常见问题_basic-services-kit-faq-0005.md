@@ -4,7 +4,7 @@
 
 **A：**实现文件下载并打开分享功能可参考如下流程进行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/U4h1d4FCRJWesMNYKMMRsQ/zh-cn_image_0000002827236977.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A48F1F71F3F47A74AC79976EAB88F806335F8182BCCFD5FA5E62FC3FB6CC008E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N7BzAQG9QC6H_Ny1MXwK8w/zh-cn_image_0000002837992861.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEED61D6AF9B041CFF391108D55F0BE455003DE39D7D0FB82958B6D62714CBBA "单击放大")
 
 各步骤实现样例参考如下：
 
@@ -191,10 +191,6 @@ downLoad2Share() {
     }
   }
 ```
-
-实现效果：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/TiLg4FC6QpO9hhZ1Q-CzuQ/zh-cn_image_0000002798797172.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1017506BCD34C62DF395DB608D5FACA5BD34C2A27CE071F9E5FA446988D8735E "点击放大")
 
 **Q：文件下载到沙箱失败，报错Invoke downloadFile failed，code is 13400003。**
 

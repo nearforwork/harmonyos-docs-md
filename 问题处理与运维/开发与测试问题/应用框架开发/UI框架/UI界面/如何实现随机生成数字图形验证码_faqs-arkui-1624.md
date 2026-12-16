@@ -4,7 +4,7 @@
 
 如何实现下图的验证码功能？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/M8NyRoZcSB68O-7oqogAiQ/zh-cn_image_0000002658976785.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EF220E0C79B11D05E533364048118462BD1DD3256DA68F65070DCDD7B0AACA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/M8NyRoZcSB68O-7oqogAiQ/zh-cn_image_0000002658976785.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=295921CB63224F70594EA2E89E91CB8102AD2D6AA0C88A13E9058896587B7545 "点击放大")
 
 ## 背景知识
 

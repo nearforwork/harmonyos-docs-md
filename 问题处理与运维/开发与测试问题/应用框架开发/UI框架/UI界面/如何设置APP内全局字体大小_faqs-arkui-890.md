@@ -61,7 +61,7 @@
 
   效果预览图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CBF21CBECCF442ECF4776B6CD0D4EF4423066BCDD7782C2D57B007F0C33547A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD1BEB01E617B40FB9D127ADDFC70FE5730054F706DBDA5C13F8E56DA42919A "点击放大")
 
 * 方案三：使用ApplicationContext接口实现设置应用内全局字体大小。 通过setFontSizeScale方法设置应用字体的全局缩放比例：在entryability/EntryAbility中调用ApplicationContext接口，并使用setFontSizeScale方法，即可设置应用内全局字体比例大小。页面代码为默认Hello World页面，EntryAbility示例代码如下：
 
@@ -164,11 +164,11 @@
 
   正常字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC25593F0A73C5B07C3FE578803252483069B72AE74A1C9C19117C2A0EAC089D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=647214FFE9A5F39C58DEF57EC8C71B4B4B9587B0489672C68514117C3354CAFC "点击放大")
 
   设置setFontSizeScale(2)方法的字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261214T021104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F35B66708A4E92DA827FAC2E775B6C65D3898A25C5EBF68277D51B1BD9465CD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=10966686F8283AC02080A46D1E538BF1F27C19BA9E0DC9A0FA0F88C1049195A0 "点击放大")
 
 ## 常见FAQ
 

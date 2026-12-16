@@ -14,7 +14,7 @@
 
 本文介绍了单元测试框架和UI测试框架的实现。旨在帮助开发者了解和掌握自动化测试框架的开发流程与实现细节。关键步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/hKsCmp-6S9G_dXzNqPvCvA/zh-cn_image_0000002829344073.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=09339ED6017803081FA8AC6847840CA186696B4689A4FEE973397229F2539936)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8-e9d6bST_-mRmDthzwo_A/zh-cn_image_0000002807330238.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=687D927A541A31166DDA916F24286D20BDA6EA95935D97F02C7EB87395DDC000)
 
 ## 场景案例
 
@@ -49,7 +49,7 @@
 
   UI测试流程图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KGys3hkDSy-dotOMcvznVA/zh-cn_image_0000002829304017.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0D7C5ED78CA6011354711396B64BEBE19743D188DE3B524F4CB146A738E676)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/nhJxylhOQtam3stYLdfHTQ/zh-cn_image_0000002835449975.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D62E4CFF92BB8349AFB4BA34B9769BEE096B4771BDD8FA362AFF4278F4CEBF2)
 
 ### 开发步骤
 
@@ -70,14 +70,14 @@
 
    * 方案二：在应用工程的[oh-package.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-oh-package-json5)文件的devDependencies中配置版本号，然后点击编辑器窗口上方的"Sync Now"同步工程，即可使用对应版本的框架功能。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jDQiidCuSbmjgF1OSd_uiQ/zh-cn_image_0000002800944156.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=862E0B55485C0E25AE284B48A015292E3611CB920EBC5D1E2E033012789D579D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/vjEXowckR2q1OSKpF1F5yQ/zh-cn_image_0000002835609951.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D36E8D99C8D47C2F23A911BD0EE7E6673AC8446E14FAC2255474D0DA3C9277D)
 3. 新建测试脚本
 
    参考[创建ArkTS测试用例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section36049271219)，导入所需的单元测试框架能力（[单元测试框架能力使用说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#单元测试框架能力使用说明)）及其他测试脚本中依赖的接口，[编写单元测试脚本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#编写单元测试脚本)。
 
    启动被测试页面，检查设备显示的页面是否为预期页面。流程图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F2W_g8_aTzqZG23D15xO3A/zh-cn_image_0000002800784212.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED3543B01170CD66786E111FB047C5306D3F84D860DD4D4FD6C298865C11735)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/yPG3u1qxSXq2bD6K1bY2iA/zh-cn_image_0000002807170310.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE563AEE9FC25125487D29B4C77F5FDDA708019F633B2AA960E368F62C4F265)
 
    在自动化测试中，常用[基础流程能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#基础流程能力)的it定义测试用例，其参数如下：
 
@@ -211,7 +211,7 @@
 
      数据驱动需要使用Ability能力，可参考[自定义Ability和Resources](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section760061533)。文件内容示例可在[运行测试用例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test#section14415226122419)后，在对应模块的build/{productName}/intermediates/src/ohosTest下查看。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/U9aTI-S0St6GkYwGWNsdpQ/zh-cn_image_0000002829344075.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=31055C6C136DAFB51ACC996C4327ACD3B70895442E6327F986AE4FF861C654C6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/g2mgKySsSTe-PvT35eEPLw/zh-cn_image_0000002807330240.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5B51054FB668975324271A0E36606E234E51F00B87B5FE86AEA3D7BE788E25E)
 
      定义Ability后需要在module.json5文件中补充配置字段mainElement、pages和abilities。关于字段的具体说明，请参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)。
 
@@ -415,7 +415,7 @@
 
 自动化测试实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zfeyKlWQSpWUtcqP4Hme7Q/zh-cn_image_0000002829304019.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=656F6D5EE84D181A662FEF70936BDE5E749266BC53CA2C4ACBC4B26F8FB1BB38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/VK1pHND6TRqJ-rHIW8Q9cg/zh-cn_image_0000002835449977.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1FB4E30FBF9AD2A27EC0CA0F05B6373E9952E1168A3054DA41AA0276739AC56)
 
 ## 常见问题
 
@@ -425,7 +425,7 @@
 
 使用[assertInstanceOf()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/unittest-guidelines#断言能力)检验自定义数据类型，脚本运行时报错"Error in getFirstGridData, [object Object] is [object Object]not ItemData"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HyX0S6ryTeGjBbNVio54dw/zh-cn_image_0000002800944158.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A2EB75C07860F45C7C906F17C8A6DA2970097AD82930E506D2B2BFEF2D93FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/B2KksutkQwy8dmxot1BwCA/zh-cn_image_0000002835609953.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE456AFD97B1DC37588697E417D4E3FD861520B005838351B334EA6AA461AFE3)
 
 **可能原因**
 

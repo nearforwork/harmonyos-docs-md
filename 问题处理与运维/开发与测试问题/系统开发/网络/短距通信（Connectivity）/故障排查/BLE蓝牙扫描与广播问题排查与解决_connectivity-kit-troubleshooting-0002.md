@@ -32,11 +32,11 @@
 
 对日志进行联合分析，通过时间戳对齐hilog应用事件与HCI底层事件。根据hilog日志中开启广播[ble.startAdvertising](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#blestartadvertising)的时间为11:32:26.209，找到HCI日志中对应的开启广播命令，并从右侧的详情页分析广播具体的字段以及内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/GGwvdKiNRMWtkifIi8Z5bA/zh-cn_image_0000002796000526.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA230CC1EEC61C997FD89F180BC85BBB2A0D4FF39D6B992BE022EBD66BC9E8A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/GGwvdKiNRMWtkifIi8Z5bA/zh-cn_image_0000002796000526.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D812568F11A15DFC44CF228C5C014E7EBC3E6335EF68C317A78A56E8F817693 "点击放大")
 
 ### 分析结论
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/2cC3liFCRLSDcslfNgKyVA/zh-cn_image_0000002824640503.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB869C94DD817FCED07BAB5FDDA440C13E74E716F0BF332E436E9DC7C76B5CD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/2cC3liFCRLSDcslfNgKyVA/zh-cn_image_0000002824640503.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FE2B9E92F93BD83C22638C11D5CD8F92498E2C73D0BC2B3D691277FCC88955 "点击放大")
 
 左侧代码可以参考[ble.startAdvertising](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#blestartadvertising)中的示例，从图中的对应关系可以分析BLE广播报文数据内容[AdvertiseData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#advertisedata)，其中可以关注以下四点：
 

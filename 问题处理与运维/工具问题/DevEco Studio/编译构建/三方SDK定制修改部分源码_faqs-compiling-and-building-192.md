@@ -19,21 +19,21 @@ SDK使用方需在SDK上定制功能开发，SDK提供方仅希望提供SDK和�
 新增"Static Library"模块A，要求模块A与提供方的SDK同packageName(oh-package.json5的name字段)和moduleName(module.json5的name字段)，并将模板A中的MainPage.ets源码文件删除。如下所示，拷贝提供方SDK中所有的声明文件、需要修改的源码文件、abc文件、和资源相关文件到模块A中。
 
 1. 源码：
-   1. 声明文件：将src/main/ets目录拷贝到模块A中，保持原目录结构不变。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hxBdR1-1Q4m_sL2GNbzHMg/zh-cn_image_0000002654798081.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB5CB2BF281733EF528CB719A62F98303D72677FE46994CE0193D11B7768F2D)
+   1. 声明文件：将src/main/ets目录拷贝到模块A中，保持原目录结构不变。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hxBdR1-1Q4m_sL2GNbzHMg/zh-cn_image_0000002654798081.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=218B0A94DA8B3B9BCD8C693244E45293E7A041870D2E8A80E108EEB2245D8DFA)
 
-   2. 需要修改的源码：按照提供方SDK中的目录层级增加需要修改的源码文件，保持和提供方目录结构一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8K_NEJ_eRKuVgWTJLEkNqQ/zh-cn_image_0000002624638634.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E5E339632D7C56DE09E4C101DE1D9B8AB313A5E615EBB1ABED021B3D9954A2)
+   2. 需要修改的源码：按照提供方SDK中的目录层级增加需要修改的源码文件，保持和提供方目录结构一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/8K_NEJ_eRKuVgWTJLEkNqQ/zh-cn_image_0000002624638634.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C3353B19F2DAFB448C09DCDAE10754DEB89A2DA03D2D574F5EF195AD455087)
 
 2. 资源文件： 使用提供方SDK中的resources目录覆盖模块A中的resources目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XQKEchvSRq61JDHk7cJ2GQ/zh-cn_image_0000002654838037.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B70781E5DCCCAFF3BD182C5A50859C41AF569955F6BDF957828F2FB63BB7C853)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XQKEchvSRq61JDHk7cJ2GQ/zh-cn_image_0000002654838037.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8A13287E7AB3B092E5A507741754FDD575215506B9BB99B5DEE9156883E3978)
 3. 配置文件：
-   1. 将提供方SDK的依赖配置（模块A的oh-package.json5中的dependencies字段）拷贝到模块A中的依赖配置中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/F6aRB2_aS1KOOTIVwv6wgQ/zh-cn_image_0000002624478724.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF3E0CD3AF0969E1952C8B1C5ED1AF4FF8D075268045BE34574EABFDF5FB4B4)
+   1. 将提供方SDK的依赖配置（模块A的oh-package.json5中的dependencies字段）拷贝到模块A中的依赖配置中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/F6aRB2_aS1KOOTIVwv6wgQ/zh-cn_image_0000002624478724.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=957124DE8C778B13BD3DF2E1BFAB2A23BEF1BEAA78E6E40A8DD550B142463ABF)
 
-   2. 如果需要修改ability的srcEntry文件，就需要将提供方SDK中module.json对应的ability字段拷贝至模块A的module.json5的abilities中，再对ability的srcEntry文件进行修改 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/IvlDFmw2SnyHZWwmpwg3TA/zh-cn_image_0000002654798083.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A07603719545D891E51D763A600E0CEC143681C6CD8E15EB766D2DE4F969CF)
+   2. 如果需要修改ability的srcEntry文件，就需要将提供方SDK中module.json对应的ability字段拷贝至模块A的module.json5的abilities中，再对ability的srcEntry文件进行修改 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/IvlDFmw2SnyHZWwmpwg3TA/zh-cn_image_0000002654798083.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06F729CD126EA14254E9CDAE7F3F8E34DF9DCE2EF68A0B99225C31901E301DC)
 
 4. abc文件： 将提供方产物中的modules.abc文件拷贝至模块A目录下，并在模块级build-profile.json5文件，buildOption->packingOptions字段中新增customizedOptions，增加basePackage字段指定abc的位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/-plsaQX0QO6kpHU2VOiLPg/zh-cn_image_0000002624638636.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=68FD03CBEDE721AFBDABE0221F45E86278ED03F60609502FBE907C01FAF1AA7F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/-plsaQX0QO6kpHU2VOiLPg/zh-cn_image_0000002624638636.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5AAC3B0B6E1EFD798626828AE848A5539C346FE0FD5318E455A207F94298D9)
 
    ```json
    "buildOption": {

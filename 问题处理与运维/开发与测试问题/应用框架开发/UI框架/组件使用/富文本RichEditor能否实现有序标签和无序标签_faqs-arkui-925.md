@@ -6,7 +6,7 @@ RichEditor能否实现文本的有序标签和无序标签？如果不能有没�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rA7Ki6toQiq8Rp25B0GjZg/zh-cn_image_0000002628400318.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C1FC1364273A0AC1F1AA058F08F1FAE45CFDF072F09E155CAE2345911C2637 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rA7Ki6toQiq8Rp25B0GjZg/zh-cn_image_0000002628400318.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=7139E412BFE0278ABF0EBA249533272D948D7EC77BBC7A8867653F8D338F7820 "点击放大")
 
 ## 背景知识
 

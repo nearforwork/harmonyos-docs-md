@@ -1,7 +1,7 @@
 # 影音娱乐
 
 * **[在线短视频流畅切换](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-switching)**   
-* **[全屏短视频自适应缩放和沉浸](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-short-video-base-adaptivevideo)**   
+* **[全屏短视频缩放和沉浸](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-short-video-base-adaptivevideo)**   
 * **[基于媒体能力实现直播单播功能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmos-live-stream-solution)**   
 * **[基于媒体能力实现直播连麦功能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-hmos-live-stream-audio-call)**   
 * **[视频类应用横竖屏切换](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development)**   

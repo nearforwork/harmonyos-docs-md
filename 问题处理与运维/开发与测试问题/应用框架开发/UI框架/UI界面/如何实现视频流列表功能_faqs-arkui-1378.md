@@ -311,7 +311,7 @@ struct VideoShow {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hDhmPhKMTIGGDWtowqEKMQ/zh-cn_image_0000002658841819.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0676316DBB63E5DF95968CDB596ABAE5D3F29C1ABD09243BB3D3645ACAAFF51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hDhmPhKMTIGGDWtowqEKMQ/zh-cn_image_0000002658841819.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=37373CC20DABFD2933B82363F2097A2841F006A8174A57022F372D353CE8B91B "点击放大")
 
 ## 常见FAQ
 

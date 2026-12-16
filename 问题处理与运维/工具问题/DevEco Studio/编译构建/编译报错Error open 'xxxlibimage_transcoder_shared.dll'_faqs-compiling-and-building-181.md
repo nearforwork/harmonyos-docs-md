@@ -4,7 +4,7 @@
 
 Windows下编译工程出现错误，提示"Error: open 'xxx\deveco-studio\sdk\default\hms\toolchains\lib\libimage_transcoder_shared.dll' failed"，加载dll失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/H3XXRH6CRRKWEEkkZXZhlA/zh-cn_image_0000002624638562.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D58675BF1755D0B8459BEEC321937124BAF92ADB59ADAAD4C71F8255BFD598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/H3XXRH6CRRKWEEkkZXZhlA/zh-cn_image_0000002624638562.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF8CF483225D44CF6DC0A269D4D1A53AB13EDD8C0B9541D1D7D88179D873FE28)
 
 **可能原因**
 
@@ -14,11 +14,11 @@ Windows下编译工程出现错误，提示"Error: open 'xxx\deveco-studio\sdk\d
 
 例如，用户环境变量中包含%USERPROFILE%\AppData\Local\Microsoft\WindowsApps。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1U6lhuCuRmqGqP8c-ZKEWQ/zh-cn_image_0000002654837967.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=430829FF711F8D333CB1065AF7C4285A5C31BE97540C05349AA82B549D4195F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1U6lhuCuRmqGqP8c-ZKEWQ/zh-cn_image_0000002654837967.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=807401A42FA42E630DE1EB1302A7D2FBC24F38F81720D9C03F63A179444B5F64)
 
 该路径的文件无法访问。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SOamCwfERhSij7IL4XhleQ/zh-cn_image_0000002624478656.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=E878CA9E6E0B3AD18873AC2FE82DF1EEBE5CE7D793273CF02A35121158492EBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SOamCwfERhSij7IL4XhleQ/zh-cn_image_0000002624478656.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2364B71B1314A2B177723CF5BE59CD5807B2107275F4FDA1624827A2BB1FB00)
 
 **解决措施**
 

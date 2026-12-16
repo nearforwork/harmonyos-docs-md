@@ -4,7 +4,7 @@
 
 点击缩略图显示完整图片时，图片显示变形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LrrdBukHR-aCODZ2oqiq8A/zh-cn_image_0000002628398446.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE39CAE7A25C63CB6C81AECF05EBBE5CE8ABDBAFFEE610CB392B9CDDAEB6543 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LrrdBukHR-aCODZ2oqiq8A/zh-cn_image_0000002628398446.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B2381B058259129E4E831835EDC500BA1434182689E525E3C9DC9112A35F5F "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/RyQdUuLdS-q4VaxYN5Cquw/zh-cn_image_0000002658797725.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F62A872EA9E3FB03225F5EFDF35C748A2DF67F5C57C4017D6D079DF1BC4B19 "点击放大")
+1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/RyQdUuLdS-q4VaxYN5Cquw/zh-cn_image_0000002658797725.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=0594BF4C4DDFA0489BC12C0825CA2C4DFA1E1DF3F509AD8B88745164C3114894 "点击放大")
 
 2. 查看该Image组件的设置，显示完整图片时的组件尺寸设置不合理，高度为屏幕的高度而不是等比例缩放下完整图片的高度。
 
@@ -246,5 +246,5 @@ src/main/module.json5：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hvbMWYFnSLeuA_hNNnQcmg/zh-cn_image_0000002628558360.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CDA4E7596444FE452BDCCCAC9FD04497B11F8E46D462D0BB9E5BF3ED05502D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hvbMWYFnSLeuA_hNNnQcmg/zh-cn_image_0000002628558360.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6D31BC734A74D35944B780A13027F03CC6DC98B0912072DE8BE95A612CB499 "点击放大")
 

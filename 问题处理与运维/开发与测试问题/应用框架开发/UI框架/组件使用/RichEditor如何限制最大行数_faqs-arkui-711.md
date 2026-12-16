@@ -6,7 +6,7 @@ RichEditor富文本编辑如何限制最大输入行数？文本框初始为单�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hVIvcFznTLCg3WOOEqyd4g/zh-cn_image_0000002658794267.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7F4D0E88FD8D4199C2FBBCC3D6E2C7F5C582C6246D1DCC5F81C1AAF7AB8B28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/hVIvcFznTLCg3WOOEqyd4g/zh-cn_image_0000002658794267.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A1B77F221904A3FF3BF3E658E3AEF0D708852BF834A9227C7364E25285450F "点击放大")
 
 ## 背景知识
 

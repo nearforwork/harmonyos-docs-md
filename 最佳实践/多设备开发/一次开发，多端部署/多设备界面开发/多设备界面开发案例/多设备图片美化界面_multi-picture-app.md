@@ -4,7 +4,7 @@
 
 本文从当前常见的多设备应用场景中，选取图片美化应用作为典型案例，详细介绍"一多"在实际开发中的应用。
 
-图片美化应用的核心功能是用户交互，主要功能模块包含对话聊天、通讯录和社交圈等。开发者在开发"一多"应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
+片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发"一多"应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
 
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
 > 说明
@@ -21,7 +21,7 @@
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples3-0000001746498074)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nfJ-StPYQuqMAr96zV0Cqg/zh-cn_image_0000002829085691.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A11D613AB4233BD3F9F03B869533FA2964AE80C1F7A084A5DF643D2CA1CC5169 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/K-yMA5QESqO-jFkKhy6SRA/zh-cn_image_0000002806947932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B29494225172600C7E4DFBF586DB3711E2421BA0E50241277EFB124D714635A "单击放大")
 
 ## 工程管理
 
@@ -109,7 +109,7 @@
 
 |横向断点|sm/md（横/纵断点）|sm|md|lg、xl|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/mzyF4Oa7S8iV_niyP6SNZA/zh-cn_image_0000002800685782.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD54DEAE3384F4388C6B23AABD276BDE8A6A4CDAC47CF4249EB07B1E469EC6D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/v-j5c32tTni7pvT8XlrMxw/zh-cn_image_0000002829085697.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=425A42E468D112FEFE36481FFE8E6A6532F9B4E3DF6A3A71D79C9293943D7412 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/n9k_Tc2kRra--YjawIDLsw/zh-cn_image_0000002800685784.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2D81B7ACC52D6F2BFCC56699AFC8FC295422FA30B81D8970E59A0844DC5B1A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/C4cxmUETTuWrRy30WPckEg/zh-cn_image_0000002800685772.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6A2939414ED65880711C04319B780C1C5002DE448EEFE706920E755DBF17FD "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/2VLT1ROMQl6jJEZYm-RW9g/zh-cn_image_0000002806947934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5856D86F96452C644FF23AF5D9377A5B9AA320658182A34E5686A7528AA55DC4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/IH9ab2PeQy21bK63pKhzAg/zh-cn_image_0000002835387597.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D122484DC8B5AF42251F43490C02F5EF5E75A44FFF2F8C7BDDFB54AA35F1E2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/BLSZd0FgSCaNgZWVtMfu-A/zh-cn_image_0000002835547575.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7B033E50F0F0261EE31B1049FB9DB5C03C83C991598DD856FA90F35674DED3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tkrTA-qGQmKTPAZrjy_96w/zh-cn_image_0000002807107844.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68DD83058BE57A93DEEC831B593308539DEF6B0B377299E5CDD6C3359D255A5 "单击放大")|
 
 **界面开发**
 
@@ -117,7 +117,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|侧边导航栏|使用[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation)实现，通过窗口宽度与高宽比，控制窗口变化时，修改mode单双栏显示。|
+|1|侧边导航栏|使用[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation)实现，通过监听窗口宽度变化，动态修改mode单双栏显示。|
 |2|顶部标题栏|使用[HdsNavDestination (导航子页面容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
 |3|底部导航栏|使用[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
 |4|图片内容区|使用[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现，通过[@Env：环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-env-system-property)修改不同断点下columnsTemplate，显示不同的列数，并设置图片的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)属性固定宽高比。|
@@ -127,8 +127,8 @@
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为4个区域，效果如下：
 
 |横向断点|sm/md（横/纵断点）|sm|md|lg|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|消息页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PSDKkSONT8WzdLL7lZOYaw/zh-cn_image_0000002800525824.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0570091C9FEB98E58DE0B386ABB7196E9B6B04F906F844FEC6FB4B8A184E23E5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/640dbe58R92xudusBV3vgg/zh-cn_image_0000002829085695.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B2C559B09A7BB92926AFA3C74A14D20B5E6CFD4472DD17B8ED0C7467DE4A80 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4SldSaXWRFqU4_RtBUzGDQ/zh-cn_image_0000002829085693.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0839B7D5ED27A2163B3157D006E7E37F5C6ACF24AB21FC28937CFCB34F6FE3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/P3OhEG2ARVCutTLCAWTPTA/zh-cn_image_0000002829085685.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85D6BB658A82AEB0F38E73ED38CB2DDFA3931CB69E15C0059D4706247EC9DDD "单击放大")|
+|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|照片编辑页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iLmCBQZ9T4GAcRSw6nFjrg/zh-cn_image_0000002806947928.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E163C3C3B37695827BB36F3FE18FAA4DFD83EEB56018A96D8DE37FDF28301AC3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/JBEPjtP8TL6j_3yiQaXpDQ/zh-cn_image_0000002835547571.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC8D4B9C2F7D3137D10FC93D7FC1627E252EDAC5315E867994E65AA94CEEDB0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uAwRlk18Rt6xEsSporIkGA/zh-cn_image_0000002807107846.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1108BA66B54F84776906EB3565A050B85F443C28B81D8BD05AAF9C028EBE51C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qPLHYAmWTretJjlmHfqI8A/zh-cn_image_0000002835387589.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B77BD8C2D236A2CB5A233B8FFCD4DED9FF2EAC6E93F86D35CE04D7A5F5AB3A8 "单击放大")|
 
 **界面开发**
 
@@ -145,7 +145,7 @@
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/AIejBUK0RfGi75O1IExnDQ/zh-cn_image_0000002800685780.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=43841AD7B80F1EA9DF28FAC971D687708517D7CE96E6B0704C49FABCD0A280BF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qeZ4PgciSwapf_6SW0MKGg/zh-cn_image_0000002835387595.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0632E8A370DA2E265E6DCC220090027A2F19BC97F74F6F8F7FFAA753C1C2B31A "单击放大")
 
 使用[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-interaction#section182814229423)或[示例代码](#section23671643329)。
 
@@ -165,7 +165,7 @@
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EjR43n1oS9iQBPmWbb1B-A/zh-cn_image_0000002829085699.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8B8C85A8C3848BD8E2CFACC35C657C337D60112B06A63C8FE4B35EE890BB4F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FLxi_AGwTlWzWzq3V73Yvg/zh-cn_image_0000002806947938.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=799A14DD9B6504B2DA5B1CF4A8C2D7B05A36609C611FA977199680C4EE0B8184 "单击放大")
 
 **界面开发**
 
@@ -181,7 +181,7 @@
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mPimnGTdSOGFmj7XpGQNPQ/zh-cn_image_0000002829205635.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9740C031580E1ACD58B87CF326B6B4B965E2BC80BF913CA438B3A2AE5DD3C1AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/y2uvYN_5RL-0BfEG95wkzQ/zh-cn_image_0000002835547569.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D382B62D6C9182D97966A780FA2422BF4205F38461B4BAD50A8AC380CB1F91 "单击放大")
 
 **界面开发**
 

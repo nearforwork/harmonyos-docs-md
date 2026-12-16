@@ -18,7 +18,7 @@
 
 连续点击后，图标大小会异常变化，导致闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/R3xaIJUHSvykx64bqd_OIA/zh-cn_image_0000002800783588.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0778CAD0DEB149977129775ED1CFDAEC705B10E174B0CF860BEC0F155817D210)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/8KlfD0XNSnWYQeRNhbijAA/zh-cn_image_0000002835942541.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=135E138FDE5DDD9FF1F31B2F95719CBD26DBDBEF7AE993856684B5163C35EF8A)
 
 ```typescript
 @Entry
@@ -145,7 +145,7 @@ struct ClickError {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/yY0I-PDWTlm6VfWDLasenA/zh-cn_image_0000002829343447.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB89AC8A37BB91B5A82492A628D0172220119AC9BAA623282361B7C1907C38B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/uU-90PbFQ6GIKx0CsZt6NA/zh-cn_image_0000002807502548.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEDFD3A540C1D690BAA08CE7DC8A70440BB35951FCE9310F6B6CF5FCF3BB1099)
 
 ### 动画过程中，Tabs页签切换场景下的闪屏问题
 
@@ -153,7 +153,7 @@ struct ClickError {
 
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/wHO2ItbSScOEaVne2tluZw/zh-cn_image_0000002829303399.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5326646A436FF43A56C259EACA553C1E039B9BB85C62BEB7F0889EBC6F567C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/z2U0nONYRJuZdR3xEL3ghQ/zh-cn_image_0000002807782540.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0CF6525AA75AF91B896440BF7CE0566A708325470BA16F43341C89C628A2A1)
 
 ```typescript
 @Entry
@@ -364,7 +364,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/MsUvk-DnSS2D-NAP0RehcA/zh-cn_image_0000002800943518.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=384C8C13A641C4C6C0E8CD420193F9D9CB08F8E24D18217E200F7A86242E25C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/I6Fpdgo8TIi_KTEDXucP3g/zh-cn_image_0000002835662541.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D06B1E7885F7CF97F56DEC087BED315DDF1AAAB97DD1566801401426C57CCDD5)
 
 ### 刷新过程中，ForEach键值生成函数未设置导致的闪屏问题
 
@@ -372,7 +372,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 下拉刷新时，应用卡顿，出现闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hA2ZRFnkS4W2sU0JMAm-WQ/zh-cn_image_0000002800783590.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2CF742DF182E16505B753B186A49A0A673F1170F2421FB6A2CECEC1B5FBCD61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/taWXc183RAKdfyO1pthcLQ/zh-cn_image_0000002835942543.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A1AD363337A541AC6B5FCBADDDD36AFB7B7CC53FFE284420BC93D18C428E07)
 
 ```typescript
 @Builder
@@ -442,7 +442,7 @@ private getListView() {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AEgLQrYrR76xK_hBGPNVfQ/zh-cn_image_0000002829343449.gif?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=543357EE79CEA40F247E0A4C7360E01A6BD5C208D5EDCB712FF5702F67CCE3A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Gg1HzKUiT1ygrzb5w1UNcA/zh-cn_image_0000002807502550.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=672502B2BA5D099C94B4D1CD9BEA2F54877F3507BDBC22488009020E9ABCD347)
 
 ## 总结
 

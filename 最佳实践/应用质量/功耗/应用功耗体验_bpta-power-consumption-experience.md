@@ -61,7 +61,7 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：正�
 
 [深色模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-low-power-design-in-dark-mode#深色模式)使用更少的像素点和背光，因此能够减少能量的消耗。其次，深色模式在OLED屏幕上可以关闭像素点，这一特性进一步减少了能耗。
 
-系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了[Hardware Composer](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-utilize-hwc-efficiently#li10223152812152)（下文简称HWC）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
+系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了Hardware Composer（下文简称HWC，参考[高效利用HWC的低功耗设计](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-utilize-hwc-efficiently)）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
 
 **前台资源使用**
 

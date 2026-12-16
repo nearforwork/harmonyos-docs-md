@@ -35,14 +35,14 @@ at E:\work\1200_iabp_harmonyos\build-profile.json5
 
 * **方式一：signingConfigs中使用相对路径。**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/VWfgj5GfTD6M4NV25r41Ag/zh-cn_image_0000002677866951.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A758E7D83DE2F9A3D8AB71064E4F6119B027C54DFA321834C1E99A8D3A7D70A4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/VWfgj5GfTD6M4NV25r41Ag/zh-cn_image_0000002677866951.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1427C28E628064ED54DA3AF1643BCD2CA790A8E517AE9467685E299903CE8F0A "点击放大")
 
   签名使用相对路径可以做到多人共用签名、git不冲突、可以将团队内设备的udid都添加到该签名中就可以直接安装。但是可能存在的问题：
   1. 签名上传可能有安全性问题。
   2. 当新增权限（需要ACL提权的）、新增设备的udid都需要管理该签名的人重签名一份上传，其他人有需要时再重新拉取代码。
 * **方式二：使用自定义构建任务动态修改signingConfigs。**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VyN5pMCvROisbr7kpBsoKg/zh-cn_image_0000002678026805.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=4328D08D0513D1F5582706377E64EDA15A0FA8930B23C5B0E387F6356536F40E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VyN5pMCvROisbr7kpBsoKg/zh-cn_image_0000002678026805.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=652B4EF9FC326CE23D13B78462C618F7ACBE71AA47FC65ABA96F57071ACED543 "点击放大")
 
   这种方式可以将签名配置信息独立出来，git不冲突，每人也可使用自己的签名，流水线构建时使用专属签名即可。
 

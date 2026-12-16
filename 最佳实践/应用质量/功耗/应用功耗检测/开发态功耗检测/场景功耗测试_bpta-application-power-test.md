@@ -6,7 +6,7 @@
 
 [游戏性能调优（HiSmartPerf）](https://developer.huawei.com/consumer/cn/agconnect/huawei-smartperf/)能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。具体操作步骤如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jsQ4TsLrSL--Of5YDKjI5g/zh-cn_image_0000002829302187.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD4F806A445C65F55A95E7CEE11BEF4055D6F024383895C7B37210D0D1952A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/pMkFp8mKSz6EdMb2WVYA2g/zh-cn_image_0000002807782620.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=717596D8770B17B7FB3B37564E7B519C5CEE1958F34178CB5706E004F8BAA9CC)
 
 手动设置预置条件：
 
@@ -34,11 +34,11 @@ DevEco Profiler工具是[DevEco Studio](https://developer.huawei.com/consumer/cn
 
 1. 实时监控界面：可以在实时监控界面实时查看应用在静态（无操作）或者操作过程中的温度、整机电流、应用耗电以及各器件的功耗数据，如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AhKG0Zk9QVeTCkD7fTCD3g/zh-cn_image_0000002800942314.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=465A9BEC85460C0837FFB82C1277B079C73F43E7A6E4A923AA008F843361B1B7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IFS8OHa4QcybuoYRPr-A1A/zh-cn_image_0000002835662621.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B5924A8C5DEF9CBAB9114E428D015F00CE52F3A63876350C33FB44106AEA234)
    * Temperature（温度）：用于检测应用运行时的设备温度，采集周期为3s。若功耗过高，可能会导致温度上升和设备发热，[ThermalLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-thermal#thermallevel)，从而影响应用的整体使用体验。
    * Device Current（设备电流）：显示当前设备的最大电流、平均电流以及最新的电流值（若出现负数，则表明设备正在充电）。
    * Energy（功耗）：展示各项部件（重点关注CPU、Display、GPU）在周期内的平均功耗占比，采集周期为3s。
 2. 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成hitrace、hiperf等信息，便于开发者进行深入分析，Energy泳道如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/iC7z7lRGTDCCeNLMEcgPpQ/zh-cn_image_0000002800782386.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=A295B7DC38659840455A33B955807FBBF7F79A10B2E7CD30B3C00BEE30A2078D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/8Xsikq1gQ4SA2i237uSLcw/zh-cn_image_0000002835942623.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=727FF36AC73FAD2165AF6C3A7089DA0ABCA28F6EC7DC623EA5F53BFD11109CE9)
 

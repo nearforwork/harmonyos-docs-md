@@ -158,7 +158,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/1c6BKElHQ3qa2GdDwzDlLw/zh-cn_image_0000002658806747.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=53CF42A592E62687A80F924194931E8E55B1A36A2B63F090F21F6F85E71BF45C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/1c6BKElHQ3qa2GdDwzDlLw/zh-cn_image_0000002658806747.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E61A633F87A5A578761461B66EF1FD1A0A64BEB67B86F904919BB6F8B2D376 "点击放大")
 * **场景三** ：申请权限弹窗触发onHidden和onShown。
 
   权限弹窗属于全局模态组件，会强制覆盖当前页面。当弹窗显示时，当前NavDestination页面会触发onHidden（页面被遮挡）和onInactive（失去焦点）。弹窗关闭后，页面重新可见并激活，触发onShown和onActive回调。
@@ -345,11 +345,11 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/q0224TzBSyeGdGbUIm_F1g/zh-cn_image_0000002628407494.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F82717122D26DF9F8EE35739901B5A27268E9510E8D24A61786033EDFE03F59E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/q0224TzBSyeGdGbUIm_F1g/zh-cn_image_0000002628407494.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=838D34DFF996D92684C989AE79F75456E628EB46DFD7168EB236A749C276763D "点击放大")
 
   日志如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/F85HQcpySZKSWjE0p747hA/zh-cn_image_0000002628567390.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=29177B3DAFB8DF3FB0B1D389A941A57E11DDD8CCFFFAB06A33CE690F11E7B084 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/F85HQcpySZKSWjE0p747hA/zh-cn_image_0000002628567390.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=68680DA83D7D45DB5D8E9ED876D7FD65A45C2E675E9719F77FC1E46660AEAF5D "点击放大")
 
 ## 常见FAQ
 

@@ -18,7 +18,7 @@
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7qHtPtbOSFeLDUAfvbNweg/zh-cn_image_0000002658964561.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F885BD27583D8C4FF016D319F642CE6FD0910E5457AF3B7186392EC996E1D5E7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/7qHtPtbOSFeLDUAfvbNweg/zh-cn_image_0000002658964561.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEEB653EAF62CC9700A7641DA320F2752D725398D8317182BBC54E925CB30989 "点击放大")
 
 完整示例参考如下：
 

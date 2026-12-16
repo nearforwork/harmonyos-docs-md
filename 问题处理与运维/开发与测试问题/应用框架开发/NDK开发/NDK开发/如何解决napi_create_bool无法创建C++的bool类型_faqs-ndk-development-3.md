@@ -4,7 +4,7 @@
 
 Node-API提供了一批接口帮助把标准数据类型转为napi_value，比如napi_create_double、napi_create_int32等等，但是napi_create_bool无法创建bool类型并转换为napi_value。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/D1f2OqWDSRqHNjbz4cxKeQ/zh-cn_image_0000002628899078.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4FC957592B6D1B8200E03B0C215E39992CB4B715BB2F7449564EE42134F0F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/D1f2OqWDSRqHNjbz4cxKeQ/zh-cn_image_0000002628899078.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B826206EA3C51EB5029189F2C2D8C905755023C86AB49410C8D8C3FF6EE62502 "点击放大")
 
 ## 背景知识
 

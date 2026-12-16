@@ -38,7 +38,7 @@
 
 获取图片信息展示在页面中。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/udHxJr3RQeeF1rVAfHgEoQ/zh-cn_image_0000002800525006.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFDE97CBB2D4D18F503ED2D6C1BB0D29F9F1A2E755EDB4936A27D88CB04CE26 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ALTSqhz8SRqYQIXxAifoYQ/zh-cn_image_0000002806946864.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=446CDE638289566C0DE683ACED5C39FC023F2BDA4F43B71829AD6DBE92C83EC9 "单击放大")
 
 ### 实现原理
 
@@ -54,7 +54,7 @@
 
 将图片按照1:1、4:3或16:9进行裁剪。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/7Z4c1xDGQy65hEjux6nCFw/zh-cn_image_0000002829084869.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=60502F5B5FE3AF83E124369BD60FAEB479793B8C6826A26043404D9E70C382ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/P2JsG2o6TBSFk4x2o8_MUQ/zh-cn_image_0000002806946870.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD71AB195DDA408C135D696CFDC7213B295A6FA604596C79B32F25CB23AA6A6 "单击放大")
 
 ### 实现原理
 
@@ -70,7 +70,7 @@
 
 通过滑动[Slider](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-slider)，在横向/纵向调节图片位置。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/MyRhSk9rT8W1yOrOIV2OHQ/zh-cn_image_0000002829204821.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCB7E2B5349E485EC4B44A3396E973F2AE88092E8B2ACFB7F10606B6FA1F9B5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Mvwh6ZT7Q_CC9qVmAAncYQ/zh-cn_image_0000002807106794.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F285D60BB10BF628003AB88A7003EBBE1FCF9401FB2D6BDFE48C6C8F7AF6D173 "单击放大")
 
 ### 实现原理
 
@@ -159,7 +159,7 @@
 
 点击图片旋转按钮，改变图片显示方向。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/L0rBRNqLSAqK4acXZ0aVuw/zh-cn_image_0000002829084865.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C636557F83267E579A444BA3D934DA817A1642BDC2865FF2237C247828B3DC6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/pqvaVbtYQDuLX7e9nPf4wg/zh-cn_image_0000002806946872.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=51E05770AB3E59C2764500B11C618B21AA2B7BBAD492EB599E0BBCAE0492ACA1 "单击放大")
 
 ### 实现原理
 
@@ -343,7 +343,7 @@
 
 点击镜像翻转按钮，使图片进行水平翻转。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1W00JHiyRbi4GCXyNKL0ew/zh-cn_image_0000002800525008.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD0B9A0C7ABEB3D16DDEB9675BEF1DC9D2A7F5E18035337CCA1E24D68EBF649 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/D1Fsyy9hTNmVAU31Rd-B1w/zh-cn_image_0000002835386523.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E500380EB02069B6F86CC97C73781DAE31C9C0B6E6C0EFFC45B575E2A59156 "单击放大")
 
 ### 实现原理
 
@@ -387,7 +387,7 @@
 
 滑动Slider，图片按照比例进行缩小或放大。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/zyc4p_3oQp2mZXzRQcdDxQ/zh-cn_image_0000002800525002.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=8554AFF7C79E1C2FDD00A3F0FEEBE8851CD9A5CDE67896D757379DEC43AEAC8B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/b7dRVLsRQxio6APkc16yRQ/zh-cn_image_0000002835386525.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=021350804DB05A4DC13222649F65B4E334BC6D5F65CE381FF312D9EFABA45D04 "单击放大")
 
 ### 实现原理
 
@@ -473,7 +473,7 @@
 
 滑动Slider，调节图片显示亮度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/sGW6uRMAToCPVIrDV1IcHA/zh-cn_image_0000002800525010.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C73C57597D576B267689519779548CDB92D800AB66F67314DB101437858076 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/0d9z-BkERFSWT33v71YU2g/zh-cn_image_0000002806946884.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D69D91F900E4BFE8441B7784D2113B9986A9319BB76E97D8B7358DBD420E87 "单击放大")
 
 ### 实现原理
 
@@ -623,7 +623,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 滑动Slider，调节图片透明度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/iK1xMcv8Q6e8C1RY25hrEw/zh-cn_image_0000002829204823.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2FC278B88731B8783185BDFF36E7120154C772EC2B7A6E54A809D37159643E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/djSc-nRWSfeVztrVjB8jvA/zh-cn_image_0000002835386531.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89E8C6A091BC5EA9EC5787C7DFF34AAEB72794D9FE254F71018B943E9ACA9E4 "单击放大")
 
 ### 实现原理
 
@@ -639,7 +639,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 滑动Slider，调节图片饱和度。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bbfjvkoYRjuRbmbqsKy1bw/zh-cn_image_0000002829204817.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=67303D61151C16FB7E0B10FEEBD0081B2992554B7DC71BD0D878A5D8F1376E35 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/1xZ1hlM3STiYoYdm6hVWRg/zh-cn_image_0000002807106780.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD4C26F8648716DF94BFDD5750BF4D81410F2AE5722FCA52060BE095FE48DAC "单击放大")
 
 ### 实现原理
 
@@ -748,7 +748,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 选中黑白滤镜，图片显示黑白效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/o5cFVtMETeK7PQno70I3Og/zh-cn_image_0000002829084867.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3FA69FA6D58F06B5C678D1A09C0C3BBEFB1584FB9284E5EB5F56501CC4AA9D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/_hlI-qWVRw-ZtSEKGXhjfw/zh-cn_image_0000002807106788.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F11602EBC44E3FDC9BBBBC399E78C79378045FBD5DBCBF3114AC42F2EFE380 "单击放大")
 
 ### 实现原理
 
@@ -818,7 +818,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 选中高亮滤镜，图片显示高亮效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PfWBg6WmQIy3r2hM3SJGKA/zh-cn_image_0000002800525004.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B98B6C1653F64DED33FB4FDAC1F4C8AA5DE69425545677B23775357C6A6468 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/qj2hevrjRz-3nIOWIwgNjQ/zh-cn_image_0000002835546485.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7C140C1B1A3A75CC6D0DFAF75D30489D9815413EEA4DDA7A1D9CF758EDCE6E "单击放大")
 
 ### 实现原理
 
@@ -834,7 +834,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 选中反转滤镜，图片显示反转效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fBG2cYDYREqbdsmQjUyvzw/zh-cn_image_0000002800684950.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B46C0C713064C176694F3EF16202C94116309FEA38C2BF6E447DD8B990C77F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/-1tyroMdR2WfRaI-R7byAg/zh-cn_image_0000002835386535.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B1CBE4876F49E3EB71A6F1A9005DFCC816CA6257D1C7C1CB1A9B09DFD1C524D "单击放大")
 
 ### 实现原理
 
@@ -850,7 +850,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 选中模糊滤镜，图片显示模糊效果。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1dBUYl9dT-GytvHFWPDvMg/zh-cn_image_0000002829204813.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=548A84A9C3B309D189AF78E8B3FAE9866C286DC57FC01D0C139CEA4CF6959772 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/PoWixFQuRbq_GcNlrEVKBw/zh-cn_image_0000002806946878.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D273F0E0BA83B3EA323B0F13E8C91A9B52C8C13E5A509996747CA12D9D2F7A "单击放大")
 
 ### 实现原理
 
@@ -866,7 +866,7 @@ B_new = B_original * factorfactor = 当前调节值 / 100
 
 点击水印编辑，在弹窗中输入水印内容为图片添加水印，同时可以调整水印的位置、大小、透明度、旋转角度、选择是否重复等。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5nz8wNQhSpqKDiXpU4hc8w/zh-cn_image_0000002829204819.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7EE328ED9273C4934D3D9B8E5FE5185542C8398359AD15686B7892DA7AE3800 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/M4BtL9BfT96xqD9uNzLm4A/zh-cn_image_0000002807106776.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1831F0431FA456E9429D2764A1DD447407570D8137EA6E52CD62B91C1A7FDE45 "单击放大")
 
 ### 实现原理
 

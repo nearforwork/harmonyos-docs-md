@@ -4,7 +4,7 @@
 
 在页面结构中，存在一个标题栏和多个底部列表条目。当用户横向滑动标题栏时，底部对应的列表条目未能同步滑动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/oelEIfnlQgO_KqF0KjJ39w/zh-cn_image_0000002722988121.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6C758C449F2368EC7778609606233A6E7CBEB393C12288D8F3D8F3DAD23AE6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/oelEIfnlQgO_KqF0KjJ39w/zh-cn_image_0000002722988121.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=09302CAF974AF07C7A98C4E9A7D395EF14773021FDF636D16A307414DA3EC0A0 "点击放大")
 
 ## 背景知识
 

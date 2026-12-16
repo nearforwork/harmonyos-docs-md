@@ -13,7 +13,7 @@
     build() {
       Column() {
         Text('Thin Material').fontSize(30).fontColor(Color.Black)
-          .blur(5);// 通过blur设置组件内容模糊，当前组件添加内容模糊效果，入参为模糊半径，模糊半径越大越模糊，为0时不模糊
+          .blur(5); // 通过blur设置组件内容模糊，当前组件添加内容模糊效果，入参为模糊半径，模糊半径越大越模糊，为0时不模糊
         Image($r('app.media.startIcon'))
           .width(300)
           .height(350)
@@ -32,7 +32,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/00E8KwTlTkOfNO04zkFHqQ/zh-cn_image_0000002762492350.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE88B22FCBBD7897F48D2615A7BB88A87ECA0447C4CC98964590594FF8589F7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/T9JuBzN6TYyP2BBV22apCA/zh-cn_image_0000002762492350.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3ADE6CBF2D3A252C4E6A89222B0C075E7748785D733086AB2492A5D7FB0764 "单击放大")
   * 方案二：使用[图片编解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-decoding)创建新的PixelMap实例对象，并通过创建一个图像效果实例Filter，将高斯模糊效果添加到效果链表当中，最后使用[getEffectPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-effectkit#geteffectpixelmap11)获取已添加链表的源图像，示例代码如下：
 
     ```ts
@@ -46,7 +46,7 @@
       uiContext = this.getUIContext().getHostContext();
 
       CreatePixelMap() {
-        // 资源文件中获取图片
+       // 资源文件中获取图片
         this.uiContext?.resourceManager.getMediaContent($r('app.media.startIcon').id)
           .then((data) => {
             let arrayBuffer = data.buffer.slice(data.byteOffset, data.byteLength + data.byteOffset);
@@ -60,7 +60,7 @@
               imageSource.createPixelMap(opts, (err, pixelMap) => {
                 let radius = 5;
                 effectKit.createEffect(pixelMap).blur(radius).getEffectPixelMap().then((pixel) => {
-                 // 创建一个pixelMap存放数据用于组件展示
+                // 创建一个pixelMap存放数据用于组件展示
                   this.pixelMap = pixel;
                 });
               });
@@ -74,7 +74,7 @@
             .width(300)
             .height(350);
 
-          Button('加强模糊效果')
+          Button('TEST')
             .onClick(() => {
               this.CreatePixelMap();
             })
@@ -89,5 +89,5 @@
 
     实现效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ieRBOMqfSViFqYwWP7rz-Q/zh-cn_image_0000002792011127.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BB81C980404A92B6E24E78DF4CC873483612B158C4AFF7A5B7D829C264F4AE "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V1GV4zr_TYO1X3gWKH3Cdw/zh-cn_image_0000002809740730.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=94724B923608BE01158C0DA2BD3863C26FD329C6F62C3B2ED0B3F99C441D26A7 "单击放大")
 

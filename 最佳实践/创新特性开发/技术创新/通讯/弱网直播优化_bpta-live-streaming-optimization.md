@@ -24,7 +24,7 @@ QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移�
 
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MvZJ54jUTcCv5qS4moUduw/zh-cn_image_0000002829086277.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD12AE0E4FBE45B0F980BBB0E75408BC81109476411BC2967EA99DE74F3180B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FhECCl3KT9qKrrJX0WGxJg/zh-cn_image_0000002835548031.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F5C7550948687DCD5759094735E2C57F8FFF7D9D324432B00031AB7D65B471)
 
 ## 实现流程
 
@@ -42,7 +42,7 @@ FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数�
 6. 使用[HMS_Rcp_QuicConnStreamSend](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicconnstreamsend)()通过数据流发送数据。
 7. 传输完成之后使用[HMS_Rcp_QuicConnDestroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicconndestroy)()销毁连接对象，关闭所有流并释放连接资源；使用[HMS_Rcp_QuicDestroySession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicdestroysession)()销毁会话对象，释放全局资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AEB5jTAaRZq3d93ggD-oFA/zh-cn_image_0000002800686360.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=90EF30038A3BE646BE5DDD75D3C4F5F6C02F2067FA5A4E1B60514618D0972EBB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/7GbTvneMTb2RvSpoGkHBVg/zh-cn_image_0000002835388055.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7578CFED55797E3AB76095B3621E7B0E0D12A92D6B5941280ED7559EEEBDEF9B "单击放大")
 
 ## FFmpeg支持QUIC传输
 
@@ -317,7 +317,7 @@ static int Http3Close(URLContext *h)
 
 ## ijkplayer层
 
-本节介绍 ijkplayer中对QUIC URL的支持配置，包括协议白名单配置和URL协议转换两部分。
+本节介绍ijkplayer中对QUIC URL的支持配置，包括协议白名单配置和URL协议转换两部分。
 
 ### 开发步骤
 

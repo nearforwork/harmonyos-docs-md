@@ -83,7 +83,7 @@
 
   * 使用限制：实际是创建了新弹窗，所以修改样式后需要先关闭弹窗再重新打开弹窗才有效。
   * 样式修改的范围：[CustomDialogControllerOptions对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box#customdialogcontrolleroptions对象说明)支持的参数均可修改，如width、maskColor、offset等。
-  * 效果如下：点击change按钮后，创建了一个新的弹窗，改变了原弹窗的宽度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/whF61MwLT32jSCXKYiMZWQ/zh-cn_image_0000002628551602.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC230D79BC1ABC4D244DAED3DF4125C573DD87ABBCB279627C0D54063F61FAC1 "点击放大")
+  * 效果如下：点击change按钮后，创建了一个新的弹窗，改变了原弹窗的宽度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/whF61MwLT32jSCXKYiMZWQ/zh-cn_image_0000002628551602.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25ADEF7D663FBF8F940853DF7A62BDD8FC7AE0DC1EB736BC193AF2294AFD3BB "点击放大")
 
 * **方案二** ：使用ComponentContent封装弹窗的UI，使用PromptAction控制弹窗的显隐，使用ComponentContent的update方法更新弹窗，实现动态修改弹窗样式的效果。
 
@@ -128,7 +128,7 @@
   ```
 
   * 可以在弹窗展示的过程中动态修改样式，只要update方法支持传递的参数均可用于动态修改样式。
-  * 效果如下：在弹窗显示的过程中，更新弹窗的文字。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jBU6q9ZhREynUK34iNOmQg/zh-cn_image_0000002628391704.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D15281C6FC9086AF21488C4E4471AF095DA31DC99BD1B71C1A4CDD165D908C "点击放大")
+  * 效果如下：在弹窗显示的过程中，更新弹窗的文字。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jBU6q9ZhREynUK34iNOmQg/zh-cn_image_0000002628391704.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDD73A23BEE3EB443C2C75A2636703E37D45AF363B0C5A4C15DD3C3D6782074 "点击放大")
 
 * **方案三** ：和方案二一样使用PromptAction显示弹窗，使用updateCustomDialog更新弹窗样式，但目前仅支持更新alignment、offset、autoCancel、maskColor四种属性。使用方法可参考[updateCustomDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#updatecustomdialog12)下方的代码示例。
 

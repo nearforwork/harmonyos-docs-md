@@ -6,13 +6,13 @@
 
 ## 背景知识
 
-[触屏手势](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smooth-application-design#section68201922191211)：用户在触摸屏幕上进行的特定动作，用于与设备交互。
+[触屏手势](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-smooth-application-design#触屏手势)：用户在触摸屏幕上进行的特定动作，用于与设备交互。
 
 ## 问题定位
 
 复现问题场景发现点击图标左上角无反应，点击图标左下角正常，利用DevEcoTesting的UIViewer定位发现点击事件的触发范围与图标显示范围没有完全重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0G7vxRTZSOmGH1XxxWOqRA/zh-cn_image_0000002658958851.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=904789F7C684FB173B7A3D29BEABE8E51ED8E0565D50CF87DD99B947A7D4FC30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9wZpTN0aQAWmD0XyUka8_Q/zh-cn_image_0000002658958851.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51EA00B1C31218D0343DD4ABFECA615D2DF3552A2CD102C557E58E81996A11A "单击放大")
 
 ## 分析结论
 

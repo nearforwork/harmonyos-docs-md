@@ -6,5 +6,5 @@
 2. 左侧导航栏选择"分发 > 应用上架 > 版本信息"下待发布的版本。
 3. 进入右侧页面的"应用内资费"区域，根据实际情况选择游戏内的资费类型。 若不涉及则不选。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/5a78K4dRToK6BwOyZ1b4nA/zh-cn_image_0000002719089044.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0E85EFC5AFD0F32460B7CD77559A2A439AC2C5B03E95192B79C8A2555CCCFE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/5a78K4dRToK6BwOyZ1b4nA/zh-cn_image_0000002719089044.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F839691236C563621017A3886C0FCA55E5A9410F2C94A25DB7CD713E14EE5A96)
 

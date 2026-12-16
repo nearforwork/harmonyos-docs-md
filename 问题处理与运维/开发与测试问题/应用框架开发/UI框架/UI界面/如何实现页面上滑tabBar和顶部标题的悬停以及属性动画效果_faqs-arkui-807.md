@@ -6,7 +6,7 @@
 
 如果页面顶部还有一个标题栏（即下图中"首页"），现在要实现tab内容向上滚动时tabBar悬停到标题栏下方（即下图中"同城"，"推荐"，"活动"，"玩机"这一行），且可以实现标题栏在滚动过程中样式变化（如下图背景变化），该如何实现？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/KSUoNuYfTyOxIWc4YHYBuQ/zh-cn_image_0000002628557796.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=45501D95C80FA0A37F42F5CE515E4B95E4AFE2035A8D13E82F5DA30D330D1E44 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/lTAnostRTliHQ7qilPHp2g/zh-cn_image_0000002658917113.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=323A2EE6B78ED31723B13408548E88CFA571BD1A793CD9081A38DD30DD32D9F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/KSUoNuYfTyOxIWc4YHYBuQ/zh-cn_image_0000002628557796.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA87548E3B81EB597E6DDBC40744EE3380CD916280F7A5556BB58FE66E83073B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/lTAnostRTliHQ7qilPHp2g/zh-cn_image_0000002658917113.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=955DF57FB3498802FD6C6F27CFA7F84ECF9C932433471C55D041FF070F4B3CE7 "点击放大")
 
 ## 背景知识
 
@@ -166,7 +166,7 @@
 
    效果如图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/U0VT9QIjRjmJcfHUT5boRg/zh-cn_image_0000002628397892.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A2F852C9560F85B88C5A410AAA279CCF6D5E36776CF2A9C74596178E1B683D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/U0VT9QIjRjmJcfHUT5boRg/zh-cn_image_0000002628397892.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7304F2511A0CEB38B7317A37D97FDCB797C48D86BF7A383C928B9EFBE24A79 "点击放大")
 
 ## 总结
 

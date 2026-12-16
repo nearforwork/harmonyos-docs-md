@@ -17,14 +17,14 @@
 
 ### 运维态问题分析思路
 
-开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section112542151112)对日志中的轻量化Smaps维测日志进行分析，如果Category类型中"stack"的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到栈内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section94641340515)对调用栈进行分析并找到泄漏点。
+开发者可以根据[基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#基础日志分析方法)对日志中的轻量化Smaps维测日志进行分析，如果Category类型中"stack"的内存最大，那么可以将当前遇到的RSS内存泄漏问题精确到栈内存泄漏问题。如果要进一步分析泄漏点，开发者可以参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)对调用栈进行分析并找到泄漏点。
 > 说明
 >
 > 应用内存泄漏的速度对应用内存栈的有效性影响较大，过快或过慢都可能导致内存调用栈无法命中泄漏点。对于快速泄漏问题，推荐开发者参考[订阅资源泄漏事件（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-resourceleak-events-arkts)方法，在订阅资源泄漏事件的同时，通过configEventPolicy()方法补充订阅应用页面切换信息，以此分析泄漏场景，并在开发态对泄漏问题进行复现和定位。
 
 ### 开发态问题分析思路
 
-如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位栈内存泄漏问题。
+如果应用发生了RSS内存泄漏，可以参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#开发态问题分析方法)，结合场景复现并使用DevEco Studio中Profiler工具的Allocation功能定位栈内存泄漏问题。
 
 ## 案例分析
 
@@ -39,6 +39,7 @@
 如果开发者在运维态遇到此问题，可以按照如下步骤进行分析：
 
 1. 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)，在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+
 2. 在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
 
    ```screen
@@ -53,23 +54,29 @@
    ```
 
 3. 分析Smaps维测日志，并按照Category列进行聚类，对每种类型的Rss列、Swap列求和，得到每种内存类型的申请总量，经过排序发现stack类型的内存总量最大，因此可初步定界当前RSS内存泄漏故障为栈内存泄漏问题。
-4. 通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section18531162841113)拿到Profiler日志后，使用DevEco Studio中Profiler工具导入内存栈日志，而后按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section94641340515)进一步分析泄漏点：
+
+4. 通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)拿到Profiler日志后，使用DevEco Studio中Profiler工具导入内存栈日志，而后按照[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)进一步分析泄漏点：
 
    1. 打开DevEco Studio中的Profiler组件，单击下图1处导入获取的内存栈日志。
-   2. 单击选择System Resources下的Threads泳道，如下图2处。
-   3. 单击下图3处Call Trees查看内存申请调用栈。
-   4. 单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-   5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/hJ2IqafjSAGMW4m7dZ0lFw/zh-cn_image_0000002800525962.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7B400F0776077B7A08130DB623B38BFF11BB97F213E6A3D98F4FEB131B44CC "单击放大")
 
+   2. 单击选择System Resources下的Threads泳道，如下图2处。
+
+   3. 单击下图3处Call Trees查看内存申请调用栈。
+
+   4. 单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+
+   5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容：
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DeRoHSlOTSi_HSyuls0Djw/zh-cn_image_0000002807782908.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=703D2DF124063CF11E1A05919936F513704DE14D09D4E49D69114DDE1E3A258B)
 5. 分析调用栈指向的代码段，发现应用循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ln_OYn6USdS-Bn7uVdbPGw/zh-cn_image_0000002800525958.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=651A85E7F1E3466EED4CDEDDD981BC68772C1D9D9403BB0802150408BF0227C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/DREprpmcQ56csJDZ2ID3zQ/zh-cn_image_0000002835662909.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=967F796E77B54A31ADE3C66971734B35A779ED4574047C2CB31BED7C728D6C35)
 
 **开发态分析思路**
 
 对于开发态存在的问题，开发者大致能够推断出当前出现RSS内存泄漏的场景，可以按照以下步骤排查是否为线程栈泄漏问题并定位：
 
-1. 参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section1663214591559)，使用hidumper --mem-smaps pid命令获取指定进程的详细内存使用情况，如果输出的结果中存在大量Category列为stack类型的内存，可以判断应用发生了线程泄漏问题。
+1. 参考[开发态问题分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#开发态问题分析方法)，使用hidumper --mem-smaps pid命令获取指定进程的详细内存使用情况，如果输出的结果中存在大量Category列为stack类型的内存，可以判断应用发生了线程泄漏问题。
 
    ```screen
    # hidumper --mem-smaps 43709
@@ -98,14 +105,15 @@
    ```
 
 2. 尝试复现此场景并使用DevEco Studio中Profiler工具的Allocation功能抓取内存异常增长点。
+
 3. 录制完成后，单击System Resources下的Threads泳道，发现线程数异常增长。
+
 4. 先单击下图1处Call Trees按钮，再单击下图2处筛选Created & Existing，找到异常的线程申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uaa8tnWpQrq77CSFRP4Pbw/zh-cn_image_0000002829085825.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D17286055DFC640FBF2D0B5162A17682F491B59887AA1A2F670CB395828D52 "单击放大")
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Pe27F1oSQJKf74Z7unoDUA/zh-cn_image_0000002835942911.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B0ABC152159325445A322123FD9B19CA6B0F98E487C58F4FACD9B6393EE5D0)
 5. 分析调用栈指向的代码段，发现应用正在循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/0cEdMCJbQ6GNZsfS4sW7tg/zh-cn_image_0000002829205767.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6F7A4F83B46F3387AEEA805E36EF03255C0BD2D7BD6B20AFFD63F6B5406A15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/6Iw-Z6qKTrizPhf0jD-5xQ/zh-cn_image_0000002835662909.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA5A6A9FB96EEFFB50B110B7241A1516A0B4768CE6254B28B0C27FBB96ABB85)
 
 ## 修复建议
 
@@ -114,8 +122,6 @@
    * 使用线程池统一管理，避免遗漏资源回收逻辑。
 2. **循环退出条件的完整性**
    * 所有while(true)、for(;;)等无限循环必须包含明确的退出路径，如基于计数器阈值、时间戳截止或外部取消标志。
-
-
    * 循环体内部必须检查线程中断状态，并且能响应外部中断请求。
 3. **锁获取的超时与公平性**
    * 避免嵌套锁，必须嵌套时确保所有线程以相同顺序获取锁，消除死锁产生的必要条件。

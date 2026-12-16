@@ -10,5 +10,5 @@
 
 在DevEco Studio中**双击Shift** ，在弹出的窗口中搜索**Registry** ，**在Registry** 页面中勾选**ide.browser.jcef.gpu.disable**项，关闭窗口并重启DevEco Studio即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Filq1w2JRxCtBUVE0qXKCg/zh-cn_image_0000002624638710.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=782BF34A46502E5086B9F6FE1EFB8DAC362FD5024CB516770F66B14E19DEEB04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Filq1w2JRxCtBUVE0qXKCg/zh-cn_image_0000002624638710.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=208D84FDF7A73BF63793732C4AAABBE8816B3DC62D5CA6D073ABE5E3BD703714)
 

@@ -8,7 +8,7 @@
 
 指定target设备的类型与模块配置的设备类型不匹配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7-mJHeHcTQyQYWiJ7WaR_g/zh-cn_image_0000002624638532.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA5C28E8F6B052647559A09CECA02550673E59B5D8F35D2E3DF054AD959243B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7-mJHeHcTQyQYWiJ7WaR_g/zh-cn_image_0000002624638532.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=30D4ABAE36F39087667175B1D9C1C6CEF7C44503C87EE5A5B7B490C9D3BB60E0)
 
 **解决措施**
 

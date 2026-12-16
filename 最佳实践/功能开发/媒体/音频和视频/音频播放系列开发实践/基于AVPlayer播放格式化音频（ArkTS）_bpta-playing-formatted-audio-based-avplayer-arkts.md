@@ -6,7 +6,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 本文是音频播放系列文章的第3篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/BXrLtyT9TreU_Tdb4ko_Qg/zh-cn_image_0000002829205199.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=2124758780A48DB8DD3A2E99AA87BD782DCF8FB6A5174EE8550509B4334AF0E7 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/AkHPYgrdTJ20qEb7riyAmA/zh-cn_image_0000002800685344.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE1C6BCC1F893BB46166FFCE4CFADFC466D06B4D161D87284AB7EADCF15BF0F "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/i2v28V0NREujUAdSwYotvQ/zh-cn_image_0000002829085255.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6E77A2BCDFFB4B8A8E36CF94EED1DF5B022EC73A39748FAE45F9AE277BAA9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/K0pXTJ7uQOyqUtY9gKKzRg/zh-cn_image_0000002835386955.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF4EAB7BD7F7B8F36E46C1915E52413CF2B20DCA76B0834ED27ADC15DB115BF "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5a3yc6OIQMmieqEPVl3hdQ/zh-cn_image_0000002835546933.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E21E6838ECB4814E9A4898EA7EDAB51088F09D3F53A666A3E7A62795182999C "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Z2aK7zECQSCuHI6YCgYmLw/zh-cn_image_0000002835386963.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8813BB53F073CD9C676F7C4368DE2B762806BE41A66452BDA8FCE639A33278 "单击放大")
 
 ## 场景分析
 
@@ -28,7 +28,7 @@ AVPlayer可以用于播放格式化音频，支持WAV、MP3和FLAC等格式的�
 
 通过[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/l6rCBs6QQDKa0q_1LCVQJg/zh-cn_image_0000002829085261.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=16DFF96B58968368B7339E7CD1C460819849D736E18AA23DAC4CD98AB7260532 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3sMcqwR9QtKHgRiieROPGA/zh-cn_image_0000002835386953.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC39A2BC26BFA38D6BA10B18E3CA8A7758E1A9380912D4FC034CBB765161BBF1 "单击放大")
 
 ### 实现原理
 
@@ -220,7 +220,7 @@ public release() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/lErXCXeeQkWwXzBjvnCFBg/zh-cn_image_0000002800525386.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=993CD6A7B445ADF07B6378194E2D134A75AB9E3E6866F44EA6E76A932DF0719D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/oYF20_ImQSyi_JoUcvlx4w/zh-cn_image_0000002835546931.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7AC507581D4F2D2AEE67CBAACA1FFB64B9A6AD8198099A66AF9F14F0919A677 "单击放大")
 
 ### 实现原理
 
@@ -246,7 +246,7 @@ public seek(ms: number) {
 
 通过界面按钮快捷切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Vqz7d3RnTBei0p-y0VhUcw/zh-cn_image_0000002800685340.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=823D00FAFFA110F8B6FD4618D87367453E194E00307B64377D841AF37C08CC9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RjIHrsogSKS4pvTQwhLcnA/zh-cn_image_0000002806947302.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A54CF4CF36D091CCBC318C5D069CD387A847372B9C5011322599B21ABBE6A81 "单击放大")
 
 ### 实现原理
 
@@ -273,7 +273,7 @@ public setSilentMode(isSilentMode: boolean) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/loT2urzJQVm_5oscIuHySA/zh-cn_image_0000002829085253.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0A9AD9747D6C5F55DE6B95A148944ABDFF7EB5B6E539725FBA66FD50B8EABD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/znfFOFgdTAaW544eVIZbvg/zh-cn_image_0000002835386951.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB908BEF5DE0B649205D2CAD4A74F80731815EF7D523CDC6C0D4A81E5FCD612E "单击放大")
 
 ### 实现原理
 
@@ -317,7 +317,7 @@ async loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/b7zfbStfT0qcQHO9nJa9Qg/zh-cn_image_0000002829205203.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC040ADAA099A29026E8D51A2B517C578892319DA60CC6656D2DBA5E748902DC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/F4gXF1xGQVaSWBhwduFMxQ/zh-cn_image_0000002835546929.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55ADFDB5FAE365A41ABAF1456A94357F6B4E4AA250E1168591A2948EBC24DF1 "单击放大")
 
 ### 实现原理
 
@@ -365,7 +365,7 @@ public setSpeed(speed: number) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8WnY2h2jTFS1ukVnCyQF_Q/zh-cn_image_0000002800525390.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F907498DF28FB49348B6F16394C83F0594FC2DED5C5FD6E358C8ACEB43FEDC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/_3eTLnRuQ_iMv_prCq8KJw/zh-cn_image_0000002806947288.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD21D529E9B1CAC8D943941407F353FC3BD3A171342AF0DE678BCD216F163F60 "单击放大")
 
 ### 实现原理
 

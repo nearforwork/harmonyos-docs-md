@@ -14,7 +14,7 @@
    * 选择"所有国家或地区"：应用将在所有国家或地区发布。如果未来新增了其他国家或地区，应用也将自动发布到这些国家或地区。
    * 选择"特定国家或地区"：应用仅在所选国家或地区发布。如您勾选下方的"新国家或区域"，华为应用市场会对未来新增的国家或地区自动发布您的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/LI1R86X3TGCEw-uUZ_2DNw/zh-cn_image_0000002718929140.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EC27BE467745575C686C700EDE6B21FFB0CA28667C05A675BA84D5A025D738)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/LI1R86X3TGCEw-uUZ_2DNw/zh-cn_image_0000002718929140.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02F43AEA87F1A2CFEACD0DE7C107A6AF91CF4240C15C01E2B04EF79450DF558)
 
 5. 当您选择了"所有国家或地区"，或者"特定国家或地区"中选择了非中国大陆的国家或地区，则需要勾选"同意应用数据出境声明"，否则将导致您应用无法提交审核。声明的具体内容，请参见[个人信息出境授权声明](https://developer.huawei.com/consumer/cn/doc/app/20250303)。
 

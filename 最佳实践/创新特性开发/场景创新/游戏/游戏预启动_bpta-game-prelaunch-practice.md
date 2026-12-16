@@ -14,11 +14,11 @@
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0pgWYJ4gSHaL0YlaKnZ1vw/zh-cn_image_0000002800526054.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E63866229B1ACDAED47A8FBB50867E9C0C989BC710B8EC39D7792D4910E831 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HhjXltAsQbyiqD3DonNZLg/zh-cn_image_0000002835387793.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=748AEC7DFE5FD0D8D40B5F461F269A979F40FF5D88600FDF586F11D348BD4DF3 "单击放大")
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示"启动加速中"，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c76xQ0gKSSq2G12bHlTqMQ/zh-cn_image_0000002800686006.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=524B45AC1EDB345C4F4AD6194FADB58285DBD256594A42055E3049A6E2053732 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/67p1mC00RcS_mB8sHr2nBg/zh-cn_image_0000002807108042.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD9223E8174D08AE40E562BD01884E28D3B05927CFB1DE19353C228B5B96DC3 "单击放大")
 
 ## 开发步骤
 

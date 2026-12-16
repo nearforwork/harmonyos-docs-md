@@ -305,7 +305,7 @@ struct TabsLifeCycle {
 }
 ```
 
-* 实现效果展示如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OmqD3O1iRW-k5UQe-FnDPw/zh-cn_image_0000002628407364.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B10E1E3D9EC8E9F5592F74CD1FC02BAF783227B1FD29AFF2C1F9B88FF87293 "点击放大")
+* 实现效果展示如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OmqD3O1iRW-k5UQe-FnDPw/zh-cn_image_0000002628407364.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA8AE8D5F46C853A378261A2D05DB46787F0FB4844F546CA81823092E3ECEF28 "点击放大")
 
   方案对比：
 
@@ -375,7 +375,7 @@ struct TabsLifeCycle {
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1v58eRCTSI6MsLuv9lNMxw/zh-cn_image_0000002628567260.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=2044429F055DA916BD434246877A3C6D62BE1FBB356C3526590E5DF8083947E2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1v58eRCTSI6MsLuv9lNMxw/zh-cn_image_0000002628567260.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F39FD89A103281EBF9110F8403DB8448510327F92229F38A8B2849ADA5DA7149 "点击放大")
 
 ## 总结
 

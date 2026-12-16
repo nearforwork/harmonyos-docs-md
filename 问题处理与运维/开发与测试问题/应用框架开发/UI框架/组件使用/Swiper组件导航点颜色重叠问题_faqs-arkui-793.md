@@ -32,7 +32,7 @@ export class YDSwiperIndicatorStyles implements AttributeModifier<SwiperAttribut
 
 效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2x_YPwfvT8GTLbZIPOQTHA/zh-cn_image_0000002658797001.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9E103E365FE03A66ED0FBAB42CF9411D702F683982DFD7244E63F3DC7475E2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2x_YPwfvT8GTLbZIPOQTHA/zh-cn_image_0000002658797001.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=39173A20326E8004B6A96B1B1D940E297C004E7CA5F36682163344B2E4E452A8 "点击放大")
 
 ## 背景知识
 
@@ -107,5 +107,5 @@ struct swiperDemo {
 
 效果参考如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Qm09pQs-TuGcCfngKVyAqQ/zh-cn_image_0000002628557638.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4443D3C3BC27859AF6B44E588022623F5B601F3A9AFDB49DA713B669EB48580 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Qm09pQs-TuGcCfngKVyAqQ/zh-cn_image_0000002628557638.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD568FA533EF3FA54432FCF8172383AE72B559F01DB5C4E55C3BF81E74B5964 "点击放大")
 

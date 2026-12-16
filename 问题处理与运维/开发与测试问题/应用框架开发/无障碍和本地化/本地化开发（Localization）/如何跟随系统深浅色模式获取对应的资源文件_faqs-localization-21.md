@@ -4,11 +4,11 @@
 
 深色模式下获取dark目录下的资源，浅色模式下获取base目录下的资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ralLgz-zSxqF3tcWem1dsg/zh-cn_image_0000002628823000.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B86B73D81551CDAF9540402976D2BE98B06996469F32C7293375B4969660EBEB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ralLgz-zSxqF3tcWem1dsg/zh-cn_image_0000002628823000.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=3133D930B8DC406371109962A36EE92061AF8B8262D4D5A84BFE001509762A78 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wHRXHAFBT_WpLy96JH-ddQ/zh-cn_image_0000002628663114.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=200966C0DA5E7417802346E90F11C9FFE0F3E942C0BEE030D0A7168CA5341BF1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/wHRXHAFBT_WpLy96JH-ddQ/zh-cn_image_0000002628663114.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D17BB64D4E88735C44321733F94966FC8684BB15AA4F1C0046CFB9F6675C021 "点击放大")
 
 ## 背景知识
 

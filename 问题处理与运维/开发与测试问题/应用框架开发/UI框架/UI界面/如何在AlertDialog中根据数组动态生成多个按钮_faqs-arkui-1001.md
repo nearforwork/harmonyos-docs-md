@@ -6,7 +6,7 @@ AlertDialog是否支持在弹窗内显示一个已经定义好的数组，例如
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Tc6OIMh4SvSEEhraZQdmjA/zh-cn_image_0000002658923989.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B71948FDB03296BA7C99011749525E467643CBE63EEF28DA736C0F1CB233263 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Tc6OIMh4SvSEEhraZQdmjA/zh-cn_image_0000002658923989.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04946616AA8D62C534C76C666DCB71395B069B711424BCC4B55B0E60B115E6A "点击放大")
 
 ## 背景知识
 

@@ -32,7 +32,7 @@
 
 下图展示了标准化定位流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9sj26ZQNSaKfXHeImhnEOQ/zh-cn_image_0000002800783406.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4D1126A218897F180FD634F522A33DBDD8F4C99221D43D1D87FA892CE79002)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bOwgB8z4R02Rxb5c0mpRRg/zh-cn_image_0000002835662353.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4A931B2B1415FAF22EEB4C8E88C2D18FC0A31F587BDE3BB8A590C2465C7F91)
 
 ## 文件IO性能问题分析案例
 
@@ -44,26 +44,26 @@
 
    连接设备并启动应用后，打开DevEco Studio的Profiler，按以下路径操作：选择Profiler → 选择设备与应用进程 → 选择FileSystem模板 → Create Session（创建Session） → 启动录制。录制开始后，在设备上复现问题场景。随后停止录制，等待工具解析并生成IO耗时数据。Profiler录制与Session创建界面如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/DA2-w6FESKK3YbLdh7CV_Q/zh-cn_image_0000002829343265.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C5E863B9A5090C045414FEA0E4A1012CB756CA59AA3D49FC1974C441C46353)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/CSQ-OCSQS6WXN3mFlU_vUw/zh-cn_image_0000002835942355.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DAF6FC641BF19480288D82E9022EFE805F47E0B6C0E5F03D10ABD41383AE66)
 2. **问题分析**
 
    查看应用IO耗时数据，框选应用IO主泳道，可以看到在一段时间内，逻辑写80000次，逻辑读80000次。Profiler采集到的应用IO耗时数据如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/kqpPZoUsRcSKdgwQfoepgA/zh-cn_image_0000002829303217.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=94AE5C1955B1FF98E0B22A47C020ED94EACF50EEC3F77A7CDA1BB11383890E66)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/h0ASJN1HQECMGIjIb8STFw/zh-cn_image_0000002807502362.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=960E6F8D8B5AE4CB47EBB90CA163140A4CDF861634093460BE14572DE241A31E)
 
    查看应用IO子泳道，Logical Writes展示应用逻辑写的详细数据，Logical Reads展示应用逻辑读的详细数据。可以看到IO条块呈现"先大量逻辑写，再大量逻辑读"的集中分布，这段区间的IO耗时占比明显偏高。应用IO子泳道耗时数据如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/DHq9XAN3RtK_f5833TT7kA/zh-cn_image_0000002800943336.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A92DB3C841976C8DD64AAC67F71552A4A0D41531132D43A3140E449EC84F42)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uQZRKh6aQsmNyEWm9-b-XQ/zh-cn_image_0000002807782354.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB801A8EE93E201C766F5A9FDD72BB8143F0FB8FC48DE064515574D2A6CAA59)
 
    以逻辑写耗时为例，选中Logical Writes泳道，框选Logical Writes泳道数据，滚动Details区域列表数据，发现所有线程号都是26477，记录下该线程号。Details详情如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/oX6k0ZoBSmucehVV2viKZQ/zh-cn_image_0000002800783408.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7250F49549562C7832D06AB91C5E76218A7C30F81BC398463F9C66C04F83175F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XABYty9pRUeGysk8fqWSbA/zh-cn_image_0000002835662355.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=399CF46C9C99BA3AAB5E88265C9C7E8F28E551A70682EE5D732E6F284B50A8E2)
 
    各泳道采集数据的含义可参考[IO耗时：FileSystem分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-filesystem)。
 
    展开Callstack泳道，找到对应的子泳道。在底部详情区选择Top Down页签，查看对应的代码文件。单击Call Trees按钮，在弹出的浮层中勾选Hide System Libraries。双击应用堆栈，即可跳转到对应代码位置。Callstack泳道与调用栈详情如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/io6dDGJ-T3uBiknlSJa0VQ/zh-cn_image_0000002829343267.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=239FE9CC831EE8C509F83D34F5D2D3CA8FEA61453A5043C8F655DAE6A46D4E6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/dRTYxbE_SsiXie4UUh5ofA/zh-cn_image_0000002835942357.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CB0FE7900136170FB2144DEED1B3A2CAC929395D1471E1223EA2D7CCA715D63)
 3. **修复与验证**
 
    结合源码分析，主线程上循环批量读写文件导致了该问题。
@@ -107,7 +107,7 @@
 
    代码优化后，重新触发原异常场景，使用FileSystem模板录制。可以看到应用逻辑IO次数与耗时均恢复正常：逻辑写与逻辑读各1次，最大耗时1.09ms。优化后的IO耗时统计数据如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Ljhm_ZHXQli4oJe-vs76gQ/zh-cn_image_0000002829303219.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8057439540B9F9DA1BD6DC56BF72066BD7BC7EA6CD2D1E50078C19F7EE9431)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2kVEuDlqT6aJdyt2GLK6Kw/zh-cn_image_0000002807502364.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E09F9AD7171D2B4C4D6FE8B5476CFA65E3F1670AA7FAA1BC288617C3BD265E)
 
 ### 并发资源耗尽
 
@@ -120,15 +120,15 @@
 
    查看应用IO耗时数据。可以看到在一段时间内，逻辑写599979次。并发场景下泳道的Statistics区域详情如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fHSH9RxzSWSFvFRFNBHRyw/zh-cn_image_0000002800943338.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0999634D5ECFE81126E6ED5F6A6CF82A2B4F3B4972F59595CAFF6D663B667310)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/m8PxIQ1xRrq2R7mb40VA2w/zh-cn_image_0000002807782356.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8915E9B17F1DD78D855A34D5190246126C96174DD669A16E436F040634BBA1)
 
    框选Logical Writes泳道。该区间的IO耗时占比明显偏高，且同一时刻应用发起的逻辑IO最多达到5次。滚动Details区域列表数据，寻找线程号占比较多的IO数据并记录线程号。并发场景Logical Writes泳道的Details详情如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/yfXXUTi3SyWjzIZrzD6XQA/zh-cn_image_0000002800783410.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DEACB22EAD9BE063ABC425CC210A36EAC984DA842CEAD7ACEAA2D8220320A2B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/3hUcKqdUS7en2nZj24kmTA/zh-cn_image_0000002835662357.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2BB349FA0925B1DE12DA0648D566FE312FEC0E276F5F6756EFA9A069F5118B2)
 
    展开Callstack泳道，按上述案例的方法找到对应线程的子泳道，在底部详情区选择Top Down页签并勾选Hide System Libraries，双击应用堆栈即可跳转到对应代码位置。子泳道所对应的应用堆栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/BF9oDM2IQE2fUHEFLBpU8Q/zh-cn_image_0000002829343269.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D957507F63281233FC7241904862CFDAA84214B31D6F0428E1B9439C492B0208)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6jHYUGglQ8aeCXylRLtOBg/zh-cn_image_0000002835942359.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A140852B3011C91796C198B718EF56FA153F9E3AB0F06924D4489E94615C3B6)
 3. **修复与验证**
 
    结合源码分析，一次性无限制地提交大量IO任务，占满全部TaskPool工作线程。后续任务因此长时间排队等待，造成资源饥饿和响应延迟。
@@ -173,7 +173,7 @@
 
    优化代码后，重新触发原异常场景，使用FileSystem模板录制，可以看到同一时刻仅有3个IO任务在OS_TaskWorker线程上执行，不再占满其余工作线程。受控并发后的执行结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/8RNSM-HaRGSYhm5HVbiyNA/zh-cn_image_0000002829303221.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C403695648087307A31B7EE4A77C9B5D3E15D86CEF7561E05F8DCEB4B7A7A3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Iw-51X9BSY2K2Llm2DQcyw/zh-cn_image_0000002807502366.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=378D0441ADBF89505A1E7ABF0EE83A1E8D1B20F9BB790AE2E1244FC520AAFB1E)
 
 ## 总结
 

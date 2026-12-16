@@ -12,7 +12,7 @@
 
 2. 应用的内容区域可包括导航条宽度，以呈现出沉浸式效果，但重要信息、功能（如应用导航），应避开系统导航条。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/xLLADdzoSTONDYCB00KEPQ/zh-cn_image_0000002592669342.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=293DC6ACA5AC3138872FEF2203EB2B2A58C38214D0BBEEF4A6D83D0CB7E0B716)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/xLLADdzoSTONDYCB00KEPQ/zh-cn_image_0000002592669342.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B8BC6859F4F2401188F5407B586B8221B301491203035A60D2DD79A5FA1AF0)
 
 ## 导航与其他应用分屏
 
@@ -26,5 +26,5 @@
 
 强烈建议应用可支持无级调节窗口大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/h17kG17MTQOtDsWjaU_A5g/zh-cn_image_0000002622988861.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ACDAEDDB38734DC3474EE4BF6422242E7B0C4EC624426A54C733FAC7346642D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/h17kG17MTQOtDsWjaU_A5g/zh-cn_image_0000002622988861.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A624798807FD1642DDAB7BEB8690F7352CF3D2CB9698BD04A68F0FE9FD02242)
 

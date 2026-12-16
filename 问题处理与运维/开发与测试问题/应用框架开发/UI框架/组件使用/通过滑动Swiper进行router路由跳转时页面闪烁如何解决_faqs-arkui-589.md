@@ -125,13 +125,13 @@
 
    问题效果预览：翻到最后一页时会闪一下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/9EJo7okzQhG4dRagt2cYGg/zh-cn_image_0000002628392506.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5CD815B44EC8E528FB06E37324EEF67A01BE488662EC777B70D333F2B8D435 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/9EJo7okzQhG4dRagt2cYGg/zh-cn_image_0000002628392506.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7808AB7856E063F272C953B6B665D74E9D9283B2AC28E86B37330CAFD4D9B64A "点击放大")
 
 ## 效果预览
 
 在切换动画完成后进行跳转则正常展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5Hbsb7YWQdq21aASgfqY8w/zh-cn_image_0000002658911721.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=77192A559CDAF0B2C9B4DDDA38B9FF9902232D676ABFB19FF07301B8C618D572 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5Hbsb7YWQdq21aASgfqY8w/zh-cn_image_0000002658911721.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0B3DBA646F3A6A8A876E9682FA166F6B0337A48DF2E3DB78811A11430BAA5E "点击放大")
 
 ## 背景知识
 

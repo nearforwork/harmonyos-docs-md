@@ -30,7 +30,7 @@
 
 首先看AppFreeze日志，找到关键字Total size of Immediate/High/Low events，此时发现下发的任务过多。
 
-```screen
+```log
  Total size of Immediate events : 14392
  High priority event queue information:
  Total size of High events : 1
@@ -46,7 +46,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/EOJq_lWsSmqwxl0wJ8ORVg/zh-cn_image_0000002829204839.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B81ECF8646BB33D47346018B5806461DB81805A73B6E591B08D91498764140 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UtGRT-ELQk6teO3-8SBJ5Q/zh-cn_image_0000002835942847.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A072E96AEA7F76B1FBC9CA68DC030E60C23BB485F656E39A16109CB244C2A435)
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -68,7 +68,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/9mwbkcFNR76oSWgmUUvEiA/zh-cn_image_0000002800525024.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7E9860626FC06922BE577F6C5213DDE884C9DDEFD7BCBBDEBBFD4965ECAEBB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qrnYn1esRS29MDvSiRnfmg/zh-cn_image_0000002807502854.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E30971A365863E6E85D14A69AFD22433268875EF798439AECA85E3FF805A2C4)
 
 **问题现象**
 
@@ -78,7 +78,7 @@ trace分析如下图所示：
 
 根据onRenderProcessNotResponding的回调函数，可以看到具体的JS堆栈。
 
-```screen
+```log
 05-27 16:17:58.866   24005-24005   A03D00/com.tes..._freeze/JSAPP  com.test.js_freeze    I     onRenderProcessNotResponding: [jsStack]= startInfiniteLoop (resource://rawfile/test.html:28:9)
                                                                                                executeHeavyJS (resource://rawfile/test.html:25:9)
                                                                                                <anonymous>:1:1, [process]=24151, [reason]=0、
@@ -86,7 +86,7 @@ trace分析如下图所示：
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Jrp6SmBxT2yG6CVRDv1T4w/zh-cn_image_0000002829204837.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0E1721A890B1C83849D24616DF0443E2F7ED6A1D7E500DA5BDB2BCA7FB805C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/llbPJlWjSXmPlNW0a-FWDw/zh-cn_image_0000002807782846.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DE4FC16D4092273FC1E3AB34E6BA3FCDC14A53F93BCD2A6DBA6523B8B3970E)
 
 **排查建议**
 

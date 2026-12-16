@@ -4,11 +4,11 @@
 
 目前HarmonyOS官方提供的TextPicker组件没有横向滑动的能力，怎样实现横向滑动的时间选择器？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/tykgHxhFStGPt_Sb0dHWLg/zh-cn_image_0000002628763170.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=818D0550F5E310CDC2CD991DE5FD8E93F7D07D605F357366AEAF228F23089068 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/tykgHxhFStGPt_Sb0dHWLg/zh-cn_image_0000002628763170.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD84233261FEF48F2A24DFF8055D0651535FA6EF7EDEFB9F46A58D34582211B "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T4reLxeOSBOHUmHHw8UR5g/zh-cn_image_0000002658962483.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3343D765186D376B52A163767AF0C5A074D9DB8D39A67B902AA7D61AEDF5BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/T4reLxeOSBOHUmHHw8UR5g/zh-cn_image_0000002658962483.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE569C009013E44A7A020FDC8C773C87451EF60D1AA64B5B8FF9B9AF9971636 "点击放大")
 
 ## 背景知识
 

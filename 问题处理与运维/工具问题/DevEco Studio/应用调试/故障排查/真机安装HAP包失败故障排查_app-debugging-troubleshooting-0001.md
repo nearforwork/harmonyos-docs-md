@@ -10,7 +10,7 @@
 [Info]App install path:xxx.hap, queuesize:0, msg:error: failed to install bundle. code:9568263 error: install version downgrade.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e4T65k0WRKelsyQZZiJ-BQ/zh-cn_image_0000002797478296.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55F4BD172DF5117E48FD30BD946D9E601E1F514FE2D97197FD822AD7C77189B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e4T65k0WRKelsyQZZiJ-BQ/zh-cn_image_0000002797478296.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7051683F4CE6ED5A124EA00DD6F1D542AD4B902FC4B2B978B1855191127DC04F "点击放大")
 
 ### 问题定位
 
@@ -61,7 +61,7 @@ error: install releaseType compatible not same.
 
 项目配置了多个入口ability，运行项目报错，错误信息如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/8Q44TzgLRou2p7l6vQRegA/zh-cn_image_0000002797142633.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B62C03350896DBD05D41F67DE766404338D4F7FDA991023E232AAA00D8B17F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/8Q44TzgLRou2p7l6vQRegA/zh-cn_image_0000002797142633.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=6969D896C5FAE8D2ECF278FD0725D6C83C9FBE480F40808B0D9597F9BA8C1BDB "点击放大")
 
 ### 定位过程
 
@@ -75,7 +75,7 @@ error: install releaseType compatible not same.
 ### 修改建议
 
 * 在运行报错时，把该命令中对应ability的module.json5中的skills字段去掉，不作为入口ability；
-* 在运行项目前，编辑运行配置，在Launch Options下手动选择项目的正确入口ability。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1H2i0hr0SSO5wRPVD7rzGg/zh-cn_image_0000002767982646.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=327CADB49DD4032646CC4649F5836E8A2BFAA909811B7642D9D3E69C95F5EAA9 "点击放大")
+* 在运行项目前，编辑运行配置，在Launch Options下手动选择项目的正确入口ability。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1H2i0hr0SSO5wRPVD7rzGg/zh-cn_image_0000002767982646.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89C80A71923C5677F4DFAAE01F480CF6EB34617ACFC73AE4D9EA79E5E68F7DE "点击放大")
 
 ## 报9568320错误：缺少签名文件
 

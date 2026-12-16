@@ -4,7 +4,7 @@
 
 如何实现半模态弹窗关闭按钮背景色的修改？如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BwGn2WtgSOeHAKPAbzm2Og/zh-cn_image_0000002628560268.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=738374379C534A22D346768E195E7FC8EBA10BC17A68A0355BF08776162EA9F7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/BwGn2WtgSOeHAKPAbzm2Og/zh-cn_image_0000002628560268.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE343E127C5AC21CB0689E77B3D1E46B97AB2C0952D12529EABDC585C642F8AA "点击放大")
 
 ## 背景知识
 

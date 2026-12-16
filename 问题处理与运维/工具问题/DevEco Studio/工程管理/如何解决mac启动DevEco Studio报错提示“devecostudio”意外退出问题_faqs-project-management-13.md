@@ -4,7 +4,7 @@
 
 Mac启动DevEco Studio时，"DevEco Studio"意外退出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/IeHA_4fjR1qoOAgJl74hbw/zh-cn_image_0000002654797799.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F97EC697BFD45BC95F4D5D1AC1C7441DEAB8F9F0695BA5D9CFCAE77589B7C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/IeHA_4fjR1qoOAgJl74hbw/zh-cn_image_0000002654797799.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5FC521FE9AD5A2D6CCFF3462F961FD8CF039A0B1AC133AB99771306E1F0E72)
 
 **解决方案**
 

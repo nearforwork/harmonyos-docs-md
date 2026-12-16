@@ -4,7 +4,7 @@
 
 编译构建时，报错"Duplicated files found in module entry. This may cause unexpected errors at runtime"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/arNWtS-vS3Gjy1f6FdK8yA/zh-cn_image_0000002654837855.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE7C5866DD06B1F1E24FA90FEEF3E78FAB0BA06856A1F772EF07CC0D2F9A3BBF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/arNWtS-vS3Gjy1f6FdK8yA/zh-cn_image_0000002654837855.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=29BA993850BD2AADA9D6E828D37237C215B6CC1C8046265A400A895556E24056 "点击放大")
 
 **解决措施**
 

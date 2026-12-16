@@ -43,21 +43,21 @@ msgEl.innerHTML = 'JS execute finish.';
 
 ### 分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkweb-oom-fault-modes#section1276158153214)章节中介绍，本节介绍使用Chrome浏览器DevTools工具分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkweb-oom-fault-modes#堆内存快照)章节中介绍，本节介绍使用Chrome浏览器DevTools工具分析Heap Snapshot文件的流程。
 
 1. 打开Chrome浏览器，按下F12打开DevTools开发者工具。
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/d9MkaZnmS6KtctKYWQ4j2A/zh-cn_image_0000002800526234.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9802E90E13DEC441125B983F07105952CA1EAB796B31F0C682ABB00463D7B3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/KwhDDdDNT-yOjrhaFCOP4g/zh-cn_image_0000002835942873.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0F097071402109BC9C6AB999F2B7651AA31F8D257BA8F8969C495E8AEE5E36)
 
 3. 打开后默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在Array对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/C-Wu4sMrT5G24cUMU0sahg/zh-cn_image_0000002800526236.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD38AAEFA4A98D293796084E81719B4A228F91D5A1515AF9DB2663B91584FD9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/KO-Q4C2wSmG236aJOK_UGg/zh-cn_image_0000002807502880.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA475A77BF0BB86F83F8C6132C592C9AF00FF99FC47B648D4216992294A25496)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，大致估算每个节点的Retained size累计值，找到累计值最大的节点，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/sF5kpcpzS0SH4YHlNvOJFA/zh-cn_image_0000002829206043.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBB79EA156DDFB486E9474A997A8A73B053305D69B7C24DA978951EF4BB3FA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0qV0mUFVSkOph9ijiuurBw/zh-cn_image_0000002807782872.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4765FC01152BC921F4C44F9D30C63440434CA0299B613D34C1183DBA69DD712E)
 
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
 > 说明
@@ -101,21 +101,21 @@ msgEl.innerHTML = 'JS execute finish.';
 
 ### 分析思路
 
-获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkweb-oom-fault-modes#section1276158153214)章节中介绍，本节介绍使用Chrome浏览器DevTools分析Heap Snapshot文件的流程。
+获取问题场景中Heap Snapshot的方法已在[堆内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkweb-oom-fault-modes#堆内存快照)章节中介绍，本节介绍使用Chrome浏览器DevTools分析Heap Snapshot文件的流程。
 
 1. 打开Chrome浏览器，按F12打开DevTools。
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/evRVxwuwS1Co4Zx6f91cIA/zh-cn_image_0000002829206047.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D2DCAC6DEA696C57BCCA70D3F62FF84AC87874DFC086BDAC962C68B2110258)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5yDz8Ni8QQKwNox21N99Rw/zh-cn_image_0000002835942873.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=98580253FF7764F597BFCD1A7A0F66CC639E0F45A9B67B0BD997C980C9E80F46)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见97%的内存被bigObject占用，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/bCQ6eenPSW-iN8YVk1OC3Q/zh-cn_image_0000002829206045.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C033279B89A8822EFB497C618A952CD8EF572653704CD16BCFAFF3CC98C0694)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/GoHGf2GETTyJUpTg86WO-Q/zh-cn_image_0000002835662873.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C83D8FA1D6232792A438E4C316A062B49961EEA417902619DDE257BED6DBA85)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/CYQu2vPOR3Kk63vWss_QaQ/zh-cn_image_0000002829086107.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A7DF62C9C7A9109755C7D616992139454C121636011C6D1ACB2A2A5145277C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QqiqC82XQ_6x0y_ihHdZuQ/zh-cn_image_0000002835942875.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=653D1EF62C698826A46F3AF9C202D62A3ED10B9CAA43EC54CDF4755D3C8AE5DC)
 
 可见大量内存被Micro tasks引用，表明当前内存分布集中于微任务所引用的变量。
 

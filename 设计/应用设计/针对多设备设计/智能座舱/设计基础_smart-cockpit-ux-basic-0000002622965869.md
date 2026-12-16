@@ -18,5 +18,5 @@
 
 基础界面元素的响应式布局规格请参阅[响应式布局方法](https://developer.huawei.com/consumer/cn/doc/design-guides/design-responsive-layout-method-0000001795698449)；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/amnqKq0NQ46MUZBKeppVjA/zh-cn_image_0000002636144124.png?HW-CC-KV=V1&HW-CC-Date=20261215T034400Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F9F446E95D68CC983C2A2457FDC7E4A92F719C2515F1D0ACA12622017F1855 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/amnqKq0NQ46MUZBKeppVjA/zh-cn_image_0000002636144124.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EC92F50B6AECEB4B6DD3232F1E047D4455E58A6A74FB6691E2495D65AEE19D0 "点击放大")
 

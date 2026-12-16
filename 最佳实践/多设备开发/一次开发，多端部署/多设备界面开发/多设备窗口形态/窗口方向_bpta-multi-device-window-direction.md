@@ -28,7 +28,7 @@
 
 目前HarmonyOS系统中设备的显示方向有以下四种，对应真机实际状态如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/DjOnfpxtRvudsLRuCIfWhA/zh-cn_image_0000002829206169.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0A49200944AF49BAA318811F4BC7AD5CACD7304CB292AF346D2CA7FF20CFFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HIFP38CHRDeEx3KFNiyMQg/zh-cn_image_0000002835547951.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A1C640EE5E0BFD7E12FDA26D73FCFA96F9E8474BA30ADE2A77DA95A7BD662F)
 
 **基本定义：**
 
@@ -70,11 +70,11 @@
 
 |初始方向|枚举值|设备竖屏时，应用启动效果图|设备横屏时，应用启动效果图|
 |:---|:-----------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|竖屏|PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/NYr7PnDPRoeUruvQZ_H2og/zh-cn_image_0000002829206109.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCA8BBCF6166966F7B1881F2A7185CEF76C1BB0C5C1653FF67244DC0E34D275 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qCyrR6NxSY2jTXUE13HpJQ/zh-cn_image_0000002800526328.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=036B3AB26C1149026EADA91C3B94B57E7978441BF1F3AA18AC65FA477F4E8D11 "单击放大")|
-|反向竖屏|PORTRAIT_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/anBiXs3vR7eU0OxNA3hSOg/zh-cn_image_0000002800686256.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F5242AF4AA74F58C3CD2C8BCFEEDF424DC9B268A9B7596277B48052D77C193 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/zlbdLo4JTP-VlCSXqBdtXA/zh-cn_image_0000002829086205.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E074DE1AEB5210DC1D0B25BFE432767955882D0BC750043C760B7927CB0E1D44 "单击放大")|
-|横屏|LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/d2NeAF64Rby-eF37RW5peQ/zh-cn_image_0000002829086207.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49AF2C59D39AAB051CB6749FC2513AB53D3B9B29A0E8E9C8B3993949A30679A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/lbUrYZPVTaeAD31iAVpXiQ/zh-cn_image_0000002800526296.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6552ACBA0B1B46F429DA18660633C414B8CC2A6BBC697BB44200228AF456C811 "单击放大")|
-|反向横屏|LANDSCAPE_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/2Na0j3GdSJ-o5c1XcEQepw/zh-cn_image_0000002829086195.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF74BBBE2D2E7F97B678615FEF5323337C632B0497AA2C4B101D4D57ADA16F8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Nb2yc8cDSYWNBaftdchnww/zh-cn_image_0000002800686238.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC3FC4E35DC0F1CD8EBF11059A65CBBA3D8CDC628EEA025AFABB51DDE553C12 "单击放大")|
-|锁定模式|LOCKED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/m-9SJRGhQM2e3LhBvOTu6g/zh-cn_image_0000002829086189.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB4E3031CC44B81BAB0093A55C1B2551F62264ECBCDCBF3A5BB2085F4C6796D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4Z-LkcNYQFG6Ci-G4rrnHA/zh-cn_image_0000002800526344.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=23FC96CC42F33DC4F292BC0A08158FC9F6FAD8962F9EF39F111D13ED2176C183 "单击放大")|
+|竖屏|PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2JPiBq7rQoiFEVExsJNuTw/zh-cn_image_0000002835387947.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE011C94C9A4E6C9F88EBA95E3B5DF93185F6FD8483A2C11C11A3F20EF4F4B3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tGE6jHULQQSCOxTn3K4AXg/zh-cn_image_0000002835387983.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C81F596DDCF24BA856007CB0263BA51E30C39BCE9E0AB748FDA515E50471A21 "单击放大")|
+|反向竖屏|PORTRAIT_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xhR7NSJcTI6VcrN_58BM8A/zh-cn_image_0000002807108208.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9395E984C935060387FF51480D489F066915D6A4462F9553FC6BF9CADFB059AC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/w2QWqp6uT1aEdKvkf1R10A/zh-cn_image_0000002807108224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC5D5C623C6D3A437A54E5E39E24DAF3498E51C78D2971F09FE80EA5434B20C "单击放大")|
+|横屏|LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/bZ1DQpMjTD27eICWmTN-Ng/zh-cn_image_0000002807108210.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0D120A8528C07E66BD04747E70F0FF8A2561699BC4CAD5A51EBDE2FD5F1D8A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/XccjFH4ZS9elWIsAsgDdew/zh-cn_image_0000002807108250.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC01004C860D61BC92FBAFB95C51631ABD095321E0174BDC7505A13B9C39AC6B "单击放大")|
+|反向横屏|LANDSCAPE_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/irAEX84HTUuEOKlPA-GKJA/zh-cn_image_0000002835387991.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=921F3A7051A2E9B97025D3A5AB5674FCAC0E81358A984CB65CE778AAF820B315 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ong_x6dPQbK3UeSRPZDXDg/zh-cn_image_0000002835388003.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=294DDDB33BC90394929BFAFA70408F3DC37D9970F307DF053DAC8551C3EF3373 "单击放大")|
+|锁定模式|LOCKED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D5km_4HPToa0bOtZqcjRPw/zh-cn_image_0000002806948322.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1186E328EDCB2EBC05E9EE4758311DA52CAA06B0D1EAE12D627F3937DB270BBB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/x1v116mtTK2ZBm4T5wKnNg/zh-cn_image_0000002835547943.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F897ED3A4999AFE0295566A20D8A2521146976E642CF1659A04391F5B52175BD "单击放大")|
 
 ### 自动旋转策略
 
@@ -101,9 +101,9 @@
 
 |  |不受开关控制枚举值|不受开关控制效果图|
 |:--------------------|:----------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WuF-iX4eQjaYXykBGLX3rQ/zh-cn_image_0000002800526288.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5054EB715929A472A2CA27FBA163326A6515A4B4E236E2A264B57055D1E2F2 "单击放大")|
-|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/E8n0E7YLTYurBOVog8kkCQ/zh-cn_image_0000002829086223.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0328563CBD3211A737EACF6D2C3AE3AEC04835E0D46B151BFD331F40426A99FF "单击放大")|
-|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/attpOSUcRhmJlYZkj7YLXQ/zh-cn_image_0000002829206113.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=900B3A7F1BB1FF1953D2173D256AA49A4A33986CA8C61C78DDA7865EE4F00BE6 "单击放大")|
+|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zoz63fowRRqAW5TL02Wwrg/zh-cn_image_0000002806948286.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=77581B6767847315F123D17A47F81231674DAE0F97477F77D790D201EDA4E202 "单击放大")|
+|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/pSTMUKmkSnKoh9MK-Li6Sw/zh-cn_image_0000002835547917.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1236B7574F8CD60D815D51F52BBCD61B285FAD8D83A51EB7C398E20071DC24A1 "单击放大")|
+|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dfnf1DxfQxabbYy133LseQ/zh-cn_image_0000002835547973.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CA61F9B0305DFC8F41E5A0BF818661C8D3B3F555B9F5559FF3A22D039CC95D "单击放大")|
 
 > 说明
 >
@@ -127,10 +127,10 @@
 以三折叠G态（即三折叠设备完全展开时的三屏显示状态）为例，受控制中心控制的自动旋转策略效果图如下：
 
 |-----------------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UFLk-gOeSEmPVYpPUNyhOg/zh-cn_image_0000002829086187.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEA296C2DDDC899D2EACCA8E4D49AC2D1AC7C4EC511BF2FFAE55237DEEB1C2B "单击放大")|
-|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/17an1i97Tu-RvhN8RVpSXQ/zh-cn_image_0000002800526306.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE353877DEE3E8EB1031D39FE815D980A5B9F0703FBBBFB3E89D1EECAD0DB4C "单击放大")|
-|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/FdMRdXGBTBW2M10Q8pJEEQ/zh-cn_image_0000002829086229.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=978D269918F07F3FBD411438F53BF27AE1D229EC136463FF5DC3C29A8209AA15 "单击放大")|
-|跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。|AUTO_ROTATION_UNSPECIFIED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/S8y6jfjsRWOruad3ta2bkg/zh-cn_image_0000002829206101.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A5DD3DEBF9E5F73D839BE22B2CD944C444ACF5953DAB90165BD5D4203CB242 "单击放大")|
+|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XTnZUHmoTYKQoStr13YrQA/zh-cn_image_0000002807108214.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=427A741D8D26378BE5AFA5E1939FB0EB99F08AFA615EA9DC14EEC556724ED6F1 "单击放大")|
+|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/42ylcFbuTW-IRh2JtbnnnA/zh-cn_image_0000002835547923.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4E8E8DFA69B6E4DBFF57628D0135DAE738922141991B7F2E6FB76B318D7A6E "单击放大")|
+|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MpMcHwgLQV2gIavQ6qlgkg/zh-cn_image_0000002806948346.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB2D21A3750B3C3D9B27FB6C0AF8473F24AFA5EDBF20F865EDE15F1ABB926E0 "单击放大")|
+|跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。|AUTO_ROTATION_UNSPECIFIED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/pldQ31dxTnOKt2oldvoCfw/zh-cn_image_0000002807108246.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1737F0B0AEB8DE23A22BDB02BAAACAB073E6FD940BBC2075E6C067F6B4806EAF "单击放大")|
 
 **带首选方向的自动旋转**
 
@@ -180,7 +180,7 @@
 
 上述表格也可以抽象为如下的决策逻辑，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/NAhpOeaJTpyd332w0Uw7Gw/zh-cn_image_0000002829086215.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F0F4DCD2244B2A5C0D0B0D031EB817AAD5C1CEA7F7F55CD3238BCFD06F717B5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wMVanXGtQrGs6c8_n_fcfA/zh-cn_image_0000002806948292.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=850505464086C8E394BBA5E390B71AF32EABCB974B8B02586D9D880835BEEF91 "单击放大")
 > 说明
 >
 > 不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](#section180611396137)中的该策略。
@@ -454,13 +454,13 @@
 >
 > 以备忘录应用为例，当系统关闭旋转锁定后，应用页面会随手机旋转自动切换横竖屏；打开旋转锁定时，则不会发生旋转行为，此时需配置为AUTO_ROTATION_RESTRICTED。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/NwTPibjwS5qw-XXfjH9DXg/zh-cn_image_0000002829086225.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9A86873E5CA3E7EF92EFA99491450BB36ADC38AED0B0A9445BFA650605E6F3 "单击放大")
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nNLAC9YvTn24lUCjK4JTUA/zh-cn_image_0000002835387985.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=260DBB308E5B5146C54BDB365E4AB5BAE8351FBCF607354CB5115FF769E7D38B "单击放大")
 >
 ### 窗口级配置
 
 它作用于整个应用窗口（window），定义该窗口的横竖屏旋转策略，并对基于Navigation组件和Router模块实现的路由跳转均生效。一旦配置，除非显式修改，否则对窗口内所有页面生效。
 
-1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
+1. 在onWindowStageCreate()中调用窗口提供的[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)方法即可设置整个应用窗口默认方向。
 
 2. 如果应用内页面的窗口旋转策略不一致，则需要执行本步骤。在页面进入时（aboutToAppear），调用window.setPreferredOrientation()定义当前页面对应的窗口旋转策略；在页面退出时（aboutToDisappear），调用window.setPreferredOrientation()恢复即将展示页面对应的窗口旋转策略。
 
@@ -490,7 +490,7 @@ aboutToDisappear(): void {
 
 视频播窗横竖屏切换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/9bjqAh8QTw6Np3APvsAgVg/zh-cn_image_0000002800686258.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=321CC755BCA8261A7447442C3A875CB4E87BCF1B1824F38AAE01C90CE2005CE9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jlqH9wfWQoqw4d2WEvbF1g/zh-cn_image_0000002835388005.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D32CDC160A684ADD6FC52A10C24E95A8E773E398DCFC4CE7055C2386E6BAA0 "单击放大")
 
 ### 页面级配置
 
@@ -512,7 +512,7 @@ NavDestination组件提供[preferredOrientation](https://developer.huawei.com/co
 
 |旋转前竖屏显示|旋转后横屏显示（调整前）|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CCDyaolrQuiD24cbD0jKzA/zh-cn_image_0000002829206143.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=40053EE5A4B2A7EEA2D1A159310A88A1C59355B2E13DD8E2EF5FA6ECFD2D0CF9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7PW5UXivTPuzmM93im_hyg/zh-cn_image_0000002800686300.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACED59FEBDC44648EEC6CA56B903500D3B9AE8FFA507920B017A4755BB7814B "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BJ_49aDMQ9G2VGbRwyqBXA/zh-cn_image_0000002806948330.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C808822DA6A77D9AE329E6879CC7FA42EEE917DD12D638B33131F00A26D4FD16 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/d48uv9qpTdG5nZsMDIf_mg/zh-cn_image_0000002806948304.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5342AB2A3AFEF50D543240E762A56250ADFA68351DCFB4B11DE147DF77728B6 "单击放大")|
 
 **实现方案**
 
@@ -596,7 +596,7 @@ struct Index {
 
 |旋转前竖屏显示|旋转后横屏显示|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/O7oUK2IFT0a84Tu3amufqA/zh-cn_image_0000002829086177.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15E02A706C23361469DE31AE57A709E2875518E2E09617B82BEFEB5CCEED26F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Jvp0OTPeTNWuN0lXj5V0tw/zh-cn_image_0000002829206133.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33F7B6F43B90AD3323A624A4F900FDD8E0DCB4E864D30869C5DF87F44E21344 "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/1YkZymgXSOSPLrtYzYezHg/zh-cn_image_0000002835547979.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD914C4E41B8F2574E5E968BF7BE051A52D20EF3BAF32BE5A8C56AF58F836180 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7gmqIpqGTca8H7v70xFoBg/zh-cn_image_0000002835547955.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9307BC216B7594E8FF490ACEB0838F1D0092269F5EDD82E5E5173FB6110DFFAE "单击放大")|
 
 ### 悬浮窗的旋转
 
@@ -635,11 +635,11 @@ aboutToDisappear(): void {
 
 例如：视频或者游戏类应用在横屏模式下开启悬浮窗后，页面没有适配横屏，导致内容显示不全或者观看体验不好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/lMkvdQxMQNigCnLehwMoVA/zh-cn_image_0000002800526332.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=184ED9FD4B99499CFA21F4751947AE0442B4734C05678927C4758C9A17D8249D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/06jnAapNS6eBaFYCzHfCJA/zh-cn_image_0000002835547929.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE6507FDB46B6FE274EBF874404F6C6E5162C44551A5E9F220649E6E1A1FA7C "单击放大")
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/AhOdwFyeS8WcE5xgzaWcfg/zh-cn_image_0000002829206131.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=86FD8651B16BAE75DC362572D2089BE327456C68ADB2604FFA750858FE46CBB3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OkoL6xIOTq6OrFJH903ucw/zh-cn_image_0000002806948274.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE963C79D6BD6DB24CC982E35C5EDEEBA6AA74774E2FA7C33D965575CA35A57 "单击放大")
 
 ## 为多设备配置旋转策略
 
@@ -652,7 +652,7 @@ aboutToDisappear(): void {
    |设备场景|Pura X折叠态|电脑|智慧屏|智能穿戴|
    |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
    |特定显示方向|跟随屏幕方向显示||||
-   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/av9zUD1KRxCD7gXW1S5JoQ/zh-cn_image_0000002829206099.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5268A4E5E90F873D29AA8FA6C6801E0D7D1BC9ABDD3CC5B3BBA09D37E3BA62A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/zAd7bpxCRL6JOZXhZ7_Qjw/zh-cn_image_0000002829206155.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=202DB42BEA5ABA1F2001C7C596B7B2BDA91BF5D23CDA12D6D3835AE5C83DE560 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/hQhao2jGRIGhMialfsTUQw/zh-cn_image_0000002829206121.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F94D9094F4DCF44E15267E395104568B973AC35650026C79B632A4FF006FA80 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/scUkXMqBRViYeXn5l4vzbA/zh-cn_image_0000002800526334.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B9E0BECAD4B8184F4E0F3D68A525577C3FC4A2CA9C6AADFB22763EAE960552 "单击放大")|
+   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/bsePCH2hTK-PeNvbfn6p8w/zh-cn_image_0000002806948352.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC00A011D29BD0F2D36D0D58E86CEB27D03829B80816DEFF621D58022B4A808B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mkhwMLNnTwWhK_Pbs5exIA/zh-cn_image_0000002835547935.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F3E047094F49B3DA494F694AF7DAC698FC293569E2D5099DDD99878E695CC8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/M6U4XvYfSHawjlo3z5U0Dw/zh-cn_image_0000002835387939.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FEE4CED2FC9830B2AA41AAEDE8A8110F93BB7FC8718CD1F434CFA9631605D83 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Z4-ku1LoSAaJnPoo3wFvEw/zh-cn_image_0000002835547915.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B41BDB514D294EE083EC5D326D17A70F3AF68577C6D8BCD4AC512D7F75A0568 "单击放大")|
 
 2. 不同交互场景对旋转策略的使用约束不同
 
@@ -661,7 +661,7 @@ aboutToDisappear(): void {
    |使用场景|分屏|全景多窗|自由多窗|全局批注|任务列表视图|
    |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
    |特定显示方向|跟随传感器自动旋转，可以旋转到竖屏、横屏、反向竖屏、反向横屏四个方向，且受控制中心的旋转开关控制||跟随屏幕方向显示|手写笔点击全局批注后，锁定当前窗口方向|锁定当前窗口方向|
-   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/2XAWVxz-R0aHjUUUg6Dmxw/zh-cn_image_0000002829086221.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3F4DAD0FA1689813C065F457B334E0B1BAD63A9309087CC286FEDE7BA88558 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/TT6-pSR1TNKssqI0DtBhlA/zh-cn_image_0000002829086209.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F5D6C42FC342FD99CD6B302A2FF5E03EA592A8719CBA7F472745A5E3E45D817 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/BKuXf4lUSciEMMTbNFwmMg/zh-cn_image_0000002800526314.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0C8C61A959FD1F70E4A9CDD89389222C72C280A5BED9612D95AA2D2B5323F9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/JERuMpPCT86ThP0BT8vAbA/zh-cn_image_0000002829206111.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DABEC790B254A3CDED303B373501E82695187DBFAE07E635A582364AA7B95AE6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4nf0rU3dRIu_T9Z1Pp_80Q/zh-cn_image_0000002800526354.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0457F30B64A67CDEBC9D317136DE759E369922559908813B977F355069FC9081 "单击放大")|
+   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/--VOyjFkSeGTLCsFseZlNg/zh-cn_image_0000002806948276.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C33B5A4E80F5713B2DFC48125BBC143BA2A1E5F1563A4A366669BA6A06D9313 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_mlTeaY3RV6jqImIHOI3xw/zh-cn_image_0000002807108242.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED08918B40C218D7243DE1A754F0CBF9C20C31CE07BC68D6FEDD429C1460E2B1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0ie2eDdsRdeycatlZmVUew/zh-cn_image_0000002806948316.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03536E9361E33D2B494CD5340AB089F7E4A1BA9ABD5F275B90EED246D0ECE0E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pQY6y6dKRPWJFQiiol1wwA/zh-cn_image_0000002806948336.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7303A25C7A76C1FDF4F129361F0E722DBE29C56F00D7800E0CE0846F7C639D41 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/glF3fJJuRxGWRAPUQpRM3w/zh-cn_image_0000002806948308.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D327B3CD5E6EA35FD92BA233F14384EB2917A3282C9E31C87A109BB01115A3 "单击放大")|
 
 3. 相同的页面，开发者希望在不同的设备上，应用不同的旋转策略。例如：视频详情页应用在直板机上默认只能竖向，而在折叠屏展开态则希望能四个方向自由旋转。
 4. 由于设备的形态差异，应用在不同的设备上也希望有不同的启动方向。
@@ -903,7 +903,7 @@ function ImageItem(imageSrc: ResourceStr) {
 
 下图展示了应用层、多设备工具模块与系统层之间的整体协作流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/OJHpkq19TFqthDe87c89hw/zh-cn_image_0000002829086185.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E339A75AFC54B4B5357C61CEB497AB8C2792EE3A8154B46D775DB2C216B0B919)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eUDn6NX5QEWaVPnghSvYew/zh-cn_image_0000002807108236.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=814DE459EED187D2FFC052F52A533A980E8FCF8A19B3772B4AC3F8024C4BDF9A)
 
 **响应式规则引擎**（responsiverule目录模块）
 
@@ -1513,9 +1513,9 @@ aboutToAppear() {
 应用首页通常支持横屏与竖屏显示。但是在类直板机上横屏的用户体验不好，所以直板机始终竖屏显示；在非类直板机（如平板、双折叠展开态、三折叠双屏/三屏态）支持竖屏与横屏展示。体验标准如下：
 
 |体验标准|仅竖屏|支持自由旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8ofF2HT7S2yUDjJrcvaCNA/zh-cn_image_0000002800526348.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=623BA27522DBD3A8F78ED36B2AA95A46878CB52070B5B7B0BAA2CCF6C8010BAD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/v7MTBekkRWG57NzF46TB-A/zh-cn_image_0000002829206123.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ABCE1837166D09C5F6B80E74DB2A5A54A8DFD73C4828648ABE3B20C59BE8BD7 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2wpETVpxSvSWg_FPdmEh0w/zh-cn_image_0000002835547985.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85053B423C3A50CA70F39A9C481DB3DA19D093AE13D94C8CC51543912442B61 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YmJUtH29Qnmo04F9V8GauQ/zh-cn_image_0000002835387989.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1C7F7E9065A63A34CD3E91AC4D449684C7D4BA5190F15E18B5CC569E9760DE "单击放大")|
 
 对于市场上大多数应用的首页用户行为及体验，推荐使用FOLLOW_DESKTOP策略，以满足应用在不同设备上的窗口旋转策略需求。同时，FOLLOW_DESKTOP支持在同设备的折叠状态切换时，窗口旋转策略自动更新。例如，三折叠单屏态仅支持竖屏，切换至三折叠双屏态时，自动变为自由旋转，并受控制中心旋转开关的控制。
 
@@ -1562,7 +1562,7 @@ export struct Home {
 |体验标准|竖屏游戏仅支持竖屏|横屏游戏支持横屏旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/xokv07GNQjOdUfNfyaZXtA/zh-cn_image_0000002800526304.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=282EFBFFF77FFCB270B834D1CBB93D70CC5916A1552B2C3051B107CDC54060B3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/u0bnwhu3RsqbB0zjqEVOPQ/zh-cn_image_0000002800526342.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9BF84CB79FB07E2B519961978D5A2694DF129CAACBFCCDDA5E3B77052C815E "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9ydTkiyzReeH19whwVsLlw/zh-cn_image_0000002835387933.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D13FAF25A4340D23ECE7E1CA3189BE0FCF8413852D64B746D26F92D07EBD039 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/r6fTrh1kR3qcuyvFSAwd3g/zh-cn_image_0000002806948326.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C636F3D309F645626CC738858EF64109453C800AAC0B9F2FCD6BA071663CEADC "单击放大")|
 
 对于游戏类应用，无论横竖屏游戏，均为固定方式或仅支持一个方向（例竖屏及反向竖屏）的旋转切换，此类应用均不需要在应用内进行开关控制，所以只需要在module.json5配置文件中进行相应的配置即可。一般有以下几种情况：
 
@@ -1581,7 +1581,7 @@ export struct Home {
 |体验标准|三向旋转（竖屏/横屏/反向横屏），受开关控制|自由旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/vE7XCo8KSOusjCVE9UCWNg/zh-cn_image_0000002800686308.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=72AF4942F22EB26F66902154EAAF410368323A53E75491E6DCC352F7273ADB66 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Dt8KUlqMQ3K5PbpSkeEy7Q/zh-cn_image_0000002800686280.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F68AA468EE4690FF56E5A35A41C7571BFF2215959584DA8959C92E9A51B984A "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/f3yg0EFsTeKmVmfSx11HbA/zh-cn_image_0000002835387945.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=752E1C3433139BF5FFC6C65E01EA2E88745E6DA0B3BDD2EBF6EAFB05CC92356D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hlubmsRQTuuN4TEtQRSAoA/zh-cn_image_0000002835387955.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35FFF8545A7A950A0776ED3CFD4943F701F39F713B9255E3D867929F238AA69 "单击放大")|
 
 推荐图库应用案例在module.json5中的"orientation"字段或页面中通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)使用AUTO_ROTATION_UNSPECIFIED策略。
 
@@ -1592,7 +1592,7 @@ export struct Home {
 |体验标准|仅竖屏|支持自由旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/A3je8_tFT7m1Rhid3_1BUA/zh-cn_image_0000002829206119.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A5EAE16BB522753E1C9E8A48D8DD49C7EC697BB20C990BB8DC6EEBD59CC04E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/R3FHle12Qvublc3sPlu3hA/zh-cn_image_0000002800686272.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62075E635D04B0379B97CB078A148B9173AA9ECA5F01A3AB9E6ECC329308A0D "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qtC-wOv8SQmKctcXivBV7g/zh-cn_image_0000002835387999.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D99E3EACDAD95E951AC4A20ED15175BE25D77FA79FD8831C77E37C64596D4C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BdLO_UgvSiuET9zg556kPw/zh-cn_image_0000002806948310.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=661ED6A1285DBBFBF149480A4FC3B752739076DC9A98A704ED1ADE5EDA741BA5 "单击放大")|
 
 在个股详情页面上，在aboutToAppear生命周期中采用window窗口提供的设置窗口方向的能力，通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置窗口旋转策略为FOLLOW_DESKTOP，在aboutToDisappear中恢复上级页面的窗口旋转策略。
 
@@ -1633,7 +1633,7 @@ export struct StockDetail {
 |体验标准|横屏旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/KnSQ5eqfTUWqGRH00NabZA/zh-cn_image_0000002829086163.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=377976F1CB61C5A20F9AB94E4A0321AD2631AD1D11DCEA1633B399FEDE6EA03D "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ul-Pj0pzSn-GzQB8TnyL3w/zh-cn_image_0000002806948290.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C64D694D6BE57D9CAC54A4C034F81BC1C3D3832C4F7CB4897174E5684CF01E9 "单击放大")|
 
 **示例代码**
 
@@ -1668,14 +1668,14 @@ aboutToDisappear(): void {
 |体验标准|三方向旋转（竖屏/横屏/反向横屏），受开关控制|自由旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/HoRzBABLQu6xWU-c_HA-Ew/zh-cn_image_0000002829206107.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E9A189B156B7C78AD723F981D7ADBA35B032C31FF8DD0C9C42D85EC4BC3329A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/rzEvkwt2RdSTVT_hC8TimQ/zh-cn_image_0000002800526292.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1619DEAD2B90614A6E9338058B8ECC663422899777F271B344A5ED2DCC74BD67 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Pwm02I8QRsqwew2u7ci2Vw/zh-cn_image_0000002806948332.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=70ECC1B1661645626B6598F22B7BFCE83B2078F8786C5080447EA13899C5F527 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ghep7PbmRGu4t8JtchR2Pw/zh-cn_image_0000002835387981.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA51C5632420B996EE53CAE01ABFC0FC81CB372E548800BB68205DD525C50FF8 "单击放大")|
 
 全屏播放页仅横屏显示，支持横屏旋转，并受控制中心旋转开关控制。在类直板机上，用户点击全屏按钮进入全屏播放页时，仅能旋转至横屏和反向横屏两个方向；若开启旋转开关，从横屏或反向横屏进入全屏播放页时，支持旋转至竖屏、横屏、反向横屏三个方向，并在旋转至竖屏时切换至视频详情页。在双折叠展开态（接近正方形）下，可自由旋转至四个方向，且受开关控制。体验标准如下：
 
 |体验标准|横屏旋转，受开关控制|自由旋转，受开关控制|横屏旋转，受开关控制|
 |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|类直板机|双折叠展开态、三折叠双屏态|三折叠三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/zN08vjL2QaeQUgRCmP2dnw/zh-cn_image_0000002800526312.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=440E5905EA1BD5853C9442B6E0CA0E011743EE83EC71514B74538E19469CEB6A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/eGsKPptISB6o3pT_U7mq6A/zh-cn_image_0000002829086167.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA75D40F040788E1A246BC486FA50B002E67E4F3AAF85960007C1F5747D2CF6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3WyYiX97R3yQLBnbpuBTFQ/zh-cn_image_0000002829206141.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0908E49F56BA73BF9F255F0D333D3E45CEECE7134008E7C4E99F532DAE22726 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cXcirjTjQAieeHAexNJcHw/zh-cn_image_0000002806948312.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=073F29841E5920E59F173EFAF866F951AF75807E82E7ED5D8F727302E5177C4B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8fr3f2SLSka92NypVsJlWg/zh-cn_image_0000002806948334.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C71B7F3E1BF7F321B65276315C8F9BB72BA2ADC0254CB197AFA902B7B307D32 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0uJsaeTCTJ6iKBYvDEJSRA/zh-cn_image_0000002807108192.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0814DC5FCB873F13E5FB2073BB560DDD49A24AEB884995202EA44281C8DC0F "单击放大")|
 
 对于视频类应用，在具体需要实现横竖屏切换的页面上，例如视频播放页面支持横屏，但是首页的内容是支持仅竖屏的，那么就需要在进入对应的页面时，采用window窗口提供的设置窗口方向的能力，通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)将窗口显示的方向修改为横屏、竖屏的状态。应用的默认旋转策略和如何通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)方法设置窗口方向可参考首页案例代码。
 
@@ -1819,7 +1819,7 @@ export struct VideoDetail {
 
 rotation的取值有4种，分别对应下图所示的4个方向（以直板机为例）。如果需要更精准的角度信息，则需要配合设备sensor获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uL3CpiugRrmgdO1FPph8lg/zh-cn_image_0000002829206161.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7483B77EACFBEC06E7930F3A86CD20416F1C27D85DC588E05C83D9ABA19E9387 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/y5z1_dUTQjuc5e9xUoFECQ/zh-cn_image_0000002806948324.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=81ECD873C67C39BA6EBE86FCAA971AF5C57CF82BAEF17BD2BCCBB925B887CB14 "单击放大")
 
 |值|含义|
 |:-|:----------------|
@@ -1837,14 +1837,14 @@ rotation的取值有4种，分别对应下图所示的4个方向（以直板机�
 
 ### display.Orientation与display.rotation的关系
 
-display.Orientation 为屏幕当前的朝向状态，display.rotation 为屏幕相对自然方向的物理旋转角度。display.Orientation 和 display.rotation 均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation 取值为 0° 时，display.Orientation 既可能为竖屏状态，也可能为反向横屏状态。
+display.Orientation为屏幕当前的朝向状态，display.rotation为屏幕相对自然方向的物理旋转角度。display.Orientation和 display.rotation均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation取值为0°时，display.Orientation既可能为竖屏状态，也可能为反向横屏状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/AlgnjOsYTpe8V2V6ZRnLhA/zh-cn_image_0000002800526302.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EE3B97A8B36DFF265753948BBB6B94CD3B7134298F5C1DF7997064BE25520E6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7YXTEwSNR76YOw9rqwL_zA/zh-cn_image_0000002807108258.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF0B1C3F01B5545A3D7661C1C4646E35767FDC83608DFD99956C70961E7EF56 "单击放大")
 
 ### window.getLastWindow的方式获取窗口出现延迟
 
-1. 由于getLastWindow底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
-2. 使用windowStage.getMainWindowSync的同步方法获取窗口实例。
+1. 由于getLastWindow()底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
+2. 使用windowStage.getMainWindowSync()的同步方法获取窗口实例。
 
 ```screen
 aboutToAppear(): void {
@@ -1884,7 +1884,7 @@ aboutToDisappear(): void {
 2. 打开Log页面，依次在筛选框中选择"当前的连接设备"、"No filters"、"当前的调试应用"、"Debug"或"Info"，最后在关键字栏填写"SetRequestedOrientation"。
 3. 操作问题页面后，在日志中查看系统日志，找到应用包名一行的日志，lastReqOrientation表示应用最后的窗口旋转策略，target表示目标窗口旋转策略，后面的数字可参考下方对照表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/yoGh1RYbRvKL6OWg7Lu7VQ/zh-cn_image_0000002829206145.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=73872D691641AD49EFB8252118A6709B868A3150E49493078CD262387B39CA70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nQni10a5R6anV0P-Y-OCVQ/zh-cn_image_0000002835387979.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0A33C06A797787BBDE644F1067F529B4BEA31A9E7CAE678AD48786B2B60276)
 
 日志中查看窗口方向对照表
 

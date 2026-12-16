@@ -4,7 +4,7 @@
 
 通过Web组件加载H5页面，页面中视频的全屏按钮置灰，无法点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/a7L0ohTJQG2srUvRR215uw/zh-cn_image_0000002768271488.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=E729AD92755237DDF4F6479BF797D4D2DBF949BB15B09B2DD1591E3A54B83660 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/a7L0ohTJQG2srUvRR215uw/zh-cn_image_0000002768271488.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DEC63063403E634856A555699B0FC2D074212D80EAF11E0A31C81B4D2663EBA "点击放大")
 
 ## 定位过程
 

@@ -4,7 +4,7 @@
 
 ### 概述
 
-由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD_BLOCK_6S 应用主线程卡死超时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。
+由于没有考虑到多线程操作时锁的时序问题，从而导致死锁，触发ThreadBlock检测，原理可参考[THREAD_BLOCK_6S应用主线程卡死超时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)。
 
 ### 问题现象
 
@@ -14,7 +14,7 @@ xxxservice上报THREAD_BLOCK_6S的AppFreeze问题。后台应用卡死时，用�
 
 代码中通过mutex_.lock()加锁，但是在返回失败情况下未解锁，会导致其他线程一直等锁。
 
-```screen
+```cpp
 bool ContainTarget(int target) {
     auto ret = std::find(sharedVec.begin(), sharedVec.end(), target);
     if (ret == sharedVec.end()) {
@@ -88,7 +88,7 @@ PROCESS_NAME = com.xxx.xxx.xxx
 3s上报时会抓取此时的EventHandler信息，时间为08:24:29.413，符合预期上报的原因为：App main thread is not response! 主线程无响应，当前正在运行的任务开始时间为08:24:01.514。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/04/08-08:24:29
 App main thread is not response!
 mainHandler dump is:
@@ -245,7 +245,7 @@ int AppFreezeAdvisePositive() {
 
 该函数用于生成桌面组件的key，并与themeStyle关联，当用户在桌面连续切换主题时，组件反复全量刷新，导致卡死。
 
-```screen
+```typescript
 function getForeachKey(item : ItemType) : string {
     // ...
     return `${item.xxx2}${item.xxx2}...${item.themeStyle}`;
@@ -282,7 +282,7 @@ PROCESS_NAME:com.example.sceneboard
 可以看到，当前任务在主线程（Thread ID == Pid）上运行，任务从**14:40:53.499** 开始运行，直到Fault time**14:40:58**仍未运行完。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/03/14-14:40:58
 User input does not respond!
 mainHandler dump is:
@@ -354,15 +354,17 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/W9FCc-K7TNeOM8_EFLytPg/zh-cn_image_0000002800525722.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18A60373D51FD9AF646D3E55EC29AD71674FDB7E0CFAAB0A7C364671B6EA3DD)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BmBehW-ZQ7Cu1raeSPd9Gg/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE638124A6E5377E2F7086A945A081F6156E42C9C08CD15A3A79660FFB94796)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FLNrWN9gSb-hjX5Uke2_vQ/zh-cn_image_0000002829085591.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D52CB739DE33C2565DBA4C7672B0C9CBF9E8060B05E7D2E25505F6E2D743FC)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nit95IkWTXSB4qZXyJJ0dA/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA36E825C2BCE1296BF30F779EBF4B115F8F1CC8AEB1F0AC548A66555BAE899)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/2Mci431WQfS3vnAM70RFxQ/zh-cn_image_0000002829205531.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=365A32BA6E78C249ED51235513DEF923465D48B13F662C4BC2599F2C1207EE3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/M97eonxST4e1qBi_KXNVDQ/zh-cn_image_0000002835662933.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E0B8E53F351DF7865BE22835ABE6BC316AD6955CFBCFC4583409B7EEBD1EDF)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FjLGMWbvSHu31PTZjiPqTw/zh-cn_image_0000002835942935.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F00D3D0AAFCC4BEBA15989C8E02130C4A86D2BB28FA88953BBE0DC48461276D)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KZMDC38STN6NOrcQ6wG-nw/zh-cn_image_0000002800525724.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBEFCAAC6E8A788F4371BA4DBAD7AD3BE2578C096221DD9DCC1D1ED1E98462B9)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h1WKAPBKQ_e4thWHZm9r8Q/zh-cn_image_0000002807502942.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CAEE928490F0CFC0079C58924FCC8A445B3A8654F121EE1F497721F0C28C3E)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -416,7 +418,7 @@ sysfreeze: LIFECYCLE_TIMEOUT LIFECYCLE_TIMEOUT at 20240201100459
 查看MSG信息：**foreground timeout，对应时长为5s**。
 
 ```screen
-MSG = 
+MSG =
 Fault time:2024/02/01-10:04:57
 ability:MainAbility foreground timeout.
 server:
@@ -535,7 +537,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WbkHaojaQJKgKnV0WjvmZw/zh-cn_image_0000002800685674.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D49FDECF79833673F1911BD097064C0D8F1093144A297B7F1A16A478AD87D16)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WxdL7CKSRF6xo8oHdVp1bQ/zh-cn_image_0000002807782934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D899D522C9E32F118352EDAD3409B9F5478166F82E1D08F01641F21CE2338D)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 
@@ -556,7 +558,7 @@ function xxxFunction1(fileUris : string[]): void {
 
 修改为：
 
-```screen
+```typescript
 async function xxxFunction2(fileUris : string[]) : Promise<void> {
     // ...
     AppStorage.setOrCreate<boolean>('isLoadingPic', true); // Used for page loading effect display
@@ -571,6 +573,7 @@ async function xxxFunction2(fileUris : string[]) : Promise<void> {
 ### 建议与总结
 
 1. 请求云侧数据需要验证充分，包括有网、弱网和无网场景下；
+
 2. 不要在应用生命周期函数中做耗时操作。
 
 ## 资源高负载类典型案例

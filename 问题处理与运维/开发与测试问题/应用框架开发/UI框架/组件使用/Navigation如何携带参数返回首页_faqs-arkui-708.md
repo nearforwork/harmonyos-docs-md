@@ -80,7 +80,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/20Bz7bQZQDW_LR-rwdClsQ/zh-cn_image_0000002669866387.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCF4B585E28D34C3EEE7F8C4BD5BC0A8662BD45EA72767B8EC7B1D10FF1A0220 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/20Bz7bQZQDW_LR-rwdClsQ/zh-cn_image_0000002669866387.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17DF1F8B80D59FD9F09C79EB31E6CA5EA65D065AD38676B059FE857D0B72A1C "点击放大")
 * 场景2：首页跳转至其他页面之后，经过其他页面多次跳转，再立马返回首页。 由于需要立马返回首页，无法一步步将路由栈中页面逐个出栈，所以无法通过出栈时的onPop回调，拿到上一个页面出栈时携带的参数。且首页无法推入路由栈，不能使用push类方法跳转，也没有onReady生命周期，所以也无法在onReady接收其他子页的传参。
 
   现提供两种方式完成跳转，并将参数携带回首页。
@@ -197,7 +197,7 @@
 
        效果预览：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ns2VgyPpTQ2aZSc9eNr1RA/zh-cn_image_0000002669990323.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C0506C84C501B77D2D90090AD0EADBA7411D2534ADB6D0BBC8E693FEE7F253 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ns2VgyPpTQ2aZSc9eNr1RA/zh-cn_image_0000002669990323.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=694FF786115F9A66657A62731A741B3A3E5340C467A933E544E0A42FC0F3924C "点击放大")
   * 方案2：在首页的aboutToAppear订阅事件，在clear清除路由栈时通过订阅的事件将参数传递回首页。
 
     ```ts
@@ -285,7 +285,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/nfqHB4hJSEaggKzBj3GLow/zh-cn_image_0000002639837140.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFD81C7BD5F48199C031D7790A1A2B6586E49996C356AD013288E6BCA31CF16 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/nfqHB4hJSEaggKzBj3GLow/zh-cn_image_0000002639837140.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D471993E12609825F8557351F28FA50513585A3A623C0565D02541E16DD26669 "点击放大")
 
 ## 常见FAQ
 

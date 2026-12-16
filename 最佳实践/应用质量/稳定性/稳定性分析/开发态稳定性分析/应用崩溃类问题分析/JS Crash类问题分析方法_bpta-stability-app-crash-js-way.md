@@ -10,9 +10,9 @@
 
 ### 根因分析
 
-分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。
+分析JS Crash问题通过异常场景，结合错误信息和调用栈定位源码，从而得出基本的分析结论。调用栈的分析有以下几种情况：
 
-**StackTrace场景分类**
+**StackTrace 场景分类**
 
 JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信息，StackTrace的显示分为以下几种场景。
 
@@ -135,7 +135,10 @@ JS Crash故障日志中的StackTrace字段存放了JS Crash异常的调用栈信
 
 调用栈分析会有如下两种情况：
 
-* 情况一：可跳转至引起错误的代码行 如果FaultLog的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将被转换为超链接形式，在DevEco Studio中点击后跳转至对应代码行。
+* 情况一：可跳转至引起错误的代码行
 
-* 情况二：不可跳转至引起错误的代码行或者跳转代码位置不存在 如出现Cannot get Source Map info, dump raw stack信息代表js栈转换ets行列号失败，在DevEco Studio中点击链接会跳转到不正确的代码位置或不存在的代码行位置。可参考：[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)。
+  如果FaultLog的堆栈信息中的链接或偏移地址指向的是当前工程中的某行代码，该段信息将被转换为超链接形式，在DevEco Studio中点击后跳转至对应代码行。
+* 情况二：不可跳转至引起错误的代码行或者跳转代码位置不存在
+
+  如出现Cannot get Source Map info, dump raw stack信息代表js栈转换ets行列号失败，在DevEco Studio中点击链接会跳转到不正确的代码位置或不存在的代码行位置。可参考：[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)。
 

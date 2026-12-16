@@ -23,7 +23,7 @@
 
 本场景以同一音频文件的PCM格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-2bTQG3cSba9SbCHiWOd0w/zh-cn_image_0000002829085477.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB4C4B7803DC0130866551501C09AAB5FAAD06E94A6F8026B4136E16BBA1A62 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/h-dWehG0SISX7FiP0eKWvQ/zh-cn_image_0000002835546997.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C38B7E9FD3F95ACDE3EF58A5416DF8844F190F8BE3613A3162045811E06152A "单击放大")
 
 ### 实现原理
 
@@ -324,7 +324,7 @@
 
 本场景以同一音频文件的FLAC格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/F1ywKRM7STG2gPgZcR6dCQ/zh-cn_image_0000002800685560.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=97978AF0C26A861E6D64916CBFD7E414F584FD425C9ABAE2445545B130A97375 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MoV5JWiqQ1mtQliA6-JvIg/zh-cn_image_0000002835387027.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0959CF5CF9D32158702DD095E696C256AA0AC12F9BABC01DBF386536671A935C "单击放大")
 
 ### 实现原理
 

@@ -44,7 +44,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开开发者模式中的"显示刷新频率"开关。具体操作：设置中搜索"开发者" -> "显示刷新频率"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VAZtK1FqSveL3oTuCVaNGQ/zh-cn_image_0000002829302165.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2BDCF88A3677A2F55F46074EDA37FCF892693735A9C1A26DC29116945CDE8C1) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/8ulTYOBPS9Ker2qkR8c1Xw/zh-cn_image_0000002800942292.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD252E02F6783F7F8461523253E296D164BCD14B4A152A659A4D64EDDEF8B52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/nCpYCgfsT_qhFOTWwEXuoQ/zh-cn_image_0000002807782598.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4958E7FC5305ECE857239EAF3C93B52A96D307177241310FDC546B2FD853A3FE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/TtfE09idTB2xz8494yiTCw/zh-cn_image_0000002835662599.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C977414AA18DFD8F2276D75779CDA48791FA8AAA5A507F0AB54A4490B886EEED)
 
 ### Profiler工具测试手机功耗
 
@@ -52,7 +52,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 2. 打开工具Profiler，并按图示选择需要监控的设备、app、进程。未启动app会出现设备、app等选项为空的情况，此时不能进行Profiler性能分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/jwVey_r1SGWVmk14sT3zTA/zh-cn_image_0000002800782364.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=B25CC9EBB2787C83BBAE452E8B1B78A3243D8D3CA8E1A60CD3370C76ADC4FD8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JKDCxaD9Ts6EFBk2wju-Yw/zh-cn_image_0000002835942601.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=95379769FFC594A515800DCB5CAEFFE81ABCDF97F6A0F5E6C15CD982BF3910D1)
 
 图中的黄色折线展示整机的电量消耗，斜率为正表示设备耗电，斜率为负表示设备充电。
 
@@ -60,7 +60,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 2. 将鼠标悬浮在关注的泳道数据上时，界面上会显示当前时间点的时间标线和详细数据的Tooltips。当鼠标悬浮在时间轴上时，实时监控页面内的所有泳道均会以Tooltips显示该时刻的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/I-vVWuTJR02rLyhWK-v4aA/zh-cn_image_0000002829342223.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C7DC42605D61C00BE2FAEAA2E2C4A9A036D914FCB5AEFB80B507B096E87C85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/u5W8YD8dTeaeKtifdHEhJQ/zh-cn_image_0000002807502608.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD127A3320C15B763937A71D6B4B9A0B66A8D8B5662D67CD60B3F0D4EBEF58F5)
 
 本文采用的测试方式是让应用运行30秒，每3秒记录一次功耗数据，取设备从第6秒到第21秒的5个节点的平均功耗。此时设备已平稳运行，功耗也趋于稳定。
 
@@ -89,7 +89,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/0PApT4-sTLO6uAxthxxdEg/zh-cn_image_0000002829302167.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE159148074EBACEE4FD798CF0DB5A07D7E84DDFE819CAA6E7F1598534D2E9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/OcY48KgrTKizMGtaJi2BMA/zh-cn_image_0000002807782600.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D2B04760550DA757BBB4EE6A949F4B2C21FB2A43B9CAB8BCB984B9239A64C6)
 
 **功耗对比**
 > 说明
@@ -100,7 +100,7 @@ LTPO是自适应刷新率技术，按需调整显示刷新率，优化性能和�
 
 打开手机屏幕刷新率设置，可以查看刷新率变化。使用Profiler工具，可以查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/_H2WM9L4T76D0XhXk6TYDA/zh-cn_image_0000002800942294.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECE3C74A3B6CD88EB5AFBDD71FEC9E39AAB0A337450D2FE14BDED1E3A5173F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2yNt0C7pQqODas8VTU4lkw/zh-cn_image_0000002835662601.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E302768CAC05C90C0A3352372E8CB7A10A477EE605C47BA0A049EB19AB7B69)
 
 从图中可以发现，当屏幕刷新率降低时，功耗也会降低。
 
@@ -255,7 +255,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 **效果展示**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pMmTfWT8QJuL1WZB9G3wVg/zh-cn_image_0000002800782366.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB74034EAEA7D1D3C0E451521930AD659C5B4ED18A40CB921EBEDC100F1C5918)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MA5PIYlfSNSYPt8LUDwlnA/zh-cn_image_0000002835942603.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D3CBA06737E990A866F401605CC238BAE599885A4B3A593B327F981840E079)
 
 **功耗对比**
 > 说明
@@ -266,7 +266,7 @@ this.backDisplaySyncSlow.setExpectedFrameRateRange(range); // Setting the frame 
 
 开启手机帧率设置，查看帧率变化；使用Profiler工具，查看功耗变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/AtXIQs-xQjyB4Ih-xsX7Qg/zh-cn_image_0000002829342225.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9ED2BB4EB0DBA302951238D4D391F696C2B53FF5B6BE7FC03969E423C6CE21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/iRgARxvsRUGNldF7xVwFLA/zh-cn_image_0000002807502610.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2028A1FDAFF24C902614B2F9F95C262F5FF2EFDF8745EFC15135AA7D6DCFEED5)
 
 屏幕刷新率降低时，功耗也会降低。
 

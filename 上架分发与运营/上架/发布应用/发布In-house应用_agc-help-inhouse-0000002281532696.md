@@ -9,13 +9,13 @@
 
 ## 准备工作
 
-**使用In-house发布前，您需要分别完成账号和应用权限申请。我们将审核贵公司提交的申请信息，并确认[非公开发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-non-public-release-0000002278016482)、[定向应用发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-private-release-0000002353433008)、[指定设备发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-internal-test-overview-0000002253054942)均无法满足您的需求。根据您提交的企业资质和申请理由，华为应用市场保留拒绝您申请的权利。**
+**使用In-house发布前，您需要分别完成账号和应用权限申请。我们将审核贵公司提交的申请信息，并确认[非公开发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-non-public-release-0000002278016482#ZH-CN_TOPIC_0000002818834521)、[定向应用发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-private-release-0000002353433008#ZH-CN_TOPIC_0000002789795084)、[指定设备发布](https://developer.huawei.com/consumer/cn/doc/app/agc-help-internal-test-overview-0000002253054942)均无法满足您的需求。根据您提交的企业资质和申请理由，华为应用市场保留拒绝您申请的权利。**
 
 1. 准备一个未实名认证过的华为开发者账号。如没有，请[注册一个](https://developer.huawei.com/consumer/cn/doc/start/registration-and-verification-0000001053628148)。 说明
    >
    > 为避免权限冲突，需要与原企业账号之间进行权限隔离，故不可使用已实名认证的账号。一个企业主体可以分别实名认证一个普通开发者账号和一个企业开发者（In-house应用分发）账号。一个手机号码或邮箱地址仅支持创建一个账号。
 2. 用新注册的账号，完成[In-house应用分发资格申请](https://developer.huawei.com/consumer/cn/verified/enterpriseDistribute)。
-3. 资格申请审核通过后，可参考[企业开发者（In-house应用分发）实名认证申请指导文档](https://developer.huawei.com/consumer/cn/doc/internal-distribution-guides/guidance-0000001935345821)为账号完成实名认证。
+3. 资格申请审核通过后，请参考[企业开发者（In-house应用分发）实名认证申请指导文档](https://developer.huawei.com/consumer/cn/doc/internal-distribution-guides/guidance-0000001935345821)并通过此入口为账号完成实名认证。
 
 > 注意
 >
@@ -68,7 +68,7 @@
    * Profile file：选择准备好的In-house发布Profile。
    * Certpath file：选择准备好的In-house发布证书.cer文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0HZupAgSTmSXryBQ4iY1ow/zh-cn_image_0000002719089120.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C549061A5DDBBFDCD8E948C2E5157F6FE84F6A0DD3532B486806163BFE7940A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_eijhPieSJC-HXE_0XJaNA/zh-cn_image_0000002806517400.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=20ADD5E85766FEC2CF0E21B97DC060F8F06332DBCC4C1A25241093534D584945)
 3. 分别将应用工程下的各个module进行编译打包。**In-house应用仅支持编译HAP和应用内HSP包。**
    * 编译HAP包
      1. 菜单栏选择"Build > Build Hap(s)/APP(s) > Build Hap(s)"。
@@ -97,7 +97,6 @@
    #
    图标资源规范 
    为保证图标在系统内显示的一致性，应用预置的图标资源应满足以下要素：
-   图标资源必须为分层资源
    图标资源尺寸必须为1024*1024px
    图标资源必须为正方形图像，无需圆角，系统会为对应场景自动生成遮罩裁切
    图标资源使用PNG格式
@@ -111,7 +110,8 @@
            "type": "entry",
            "deviceTypes": [
              "tablet",
-             "phone"
+             "phone",
+             "2in1"
            ],
            "packageUrl": "HAP包下载链接",
            "packageHash": "HAP包sha256值"
@@ -121,7 +121,8 @@
            "type": "feature",
            "deviceTypes": [
              "tablet",
-             "phone"
+             "phone",
+             "2in1"
            ],
            "packageUrl": "HAP包下载链接",
            "packageHash": "HAP包sha256值"
@@ -131,7 +132,8 @@
            "type": "shared",
            "deviceTypes": [
              "tablet",
-             "phone"
+             "phone",
+             "2in1"
            ],
            "packageUrl": "HSP包下载链接",
            "packageHash": "HSP包sha256值"
@@ -157,7 +159,7 @@
    |modules|列表|M|应用分包module信息列表，以数组形态组织，其中至少包括一个entry module信息。|
    |name|字符串|M|module的名称，该名称在整个应用须唯一。|
    |type|字符串|M|应用module的类型，取值范围： * entry：应用的主模块 * feature：应用的动态特性模块 * shared：动态共享包模块（仅支持应用内共享包）|
-   |deviceTypes|字符串|M|当前module可以运行在哪类设备上，目前仅支持phone（手机）和tablet（平板）。|
+   |deviceTypes|字符串|M|当前module可以运行在哪类设备上，取值范围： * phone：手机 * tablet：平板 * 2in1：PC/2in1设备|
    |packageUrl|字符串|M|当前module上传至服务器后生成的下载URL，建议以"https"开头。|
    |packageHash|字符串|M|当前module的SHA256值。例如，Windows系统下可通过**certutil -hashfile *包路径*SHA256** 命令获取，Mac系统下可通过**shasum -a 256 *包路径***命令获取。 > 说明 > "包路径"指应用HAP/HSP包在本地的存储路径。|
 
@@ -179,9 +181,9 @@
    3. 如果服务器提供的HTTPS下载链接使用了自签证书，还需满足以下条件：
       * 用户设备需要安装服务器自签证书对应的CA证书。
       * 自签证书有效期不超过13个月，超期请及时更换。
-   4. 配置服务器支持分片下载能力。建议您在配置后进行验证：构造下载请求头包含range字段，返回码为206（如下方示例图），表示服务器支持分片下载；反之则不支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/QDFhb72GQ5K-SYaLlsBaCQ/zh-cn_image_0000002764976465.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6DFECA1E6079723A6459D720C7E0C3CECE318FC7CFB44F2C39132E4F4211452)
+   4. 配置服务器支持分片下载能力。建议您在配置后进行验证：构造下载请求头包含range字段，返回码为206（如下方示例图），表示服务器支持分片下载；反之则不支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/unC_6HgqShmUNru7G3bToQ/zh-cn_image_0000002834837075.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=070E197B6BDEFDE2C784272CC2F05157B0543981C61E89C1525EE78FC1A7D194)
 
-   5. 配置服务器返回的响应头（如下方示例图），使得应用描述文件和应用包可正确传输下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/tQgTIL8jQeS1TmIym96cZA/zh-cn_image_0000002765136413.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=160ECFAA00FE1460D7BD918CA944B1D8DFE3EF8D9E6F89C19204762B9C25DEF3)
+   5. 配置服务器返回的响应头（如下方示例图），使得应用描述文件和应用包可正确传输下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ejhl9FMYTv25YEbE4E1Y_A/zh-cn_image_0000002806517402.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C290E9BAE41C991B94DE4C47C5565C77DC425DA622BCDC652191B522CE399D7)
 
 6. 在分发页面实现下载功能，使华为浏览器解析Deeplink，触发应用的下载安装流程。
 
@@ -205,7 +207,7 @@
 
    下图为示例分发页面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DkbrK5w7SAKPDahRNLHamw/zh-cn_image_0000002719089122.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=34F2B277439EA8123D1544E5190B01FB41E7B5676C390C1C2D632F9D1D90487A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/RzlNZP-xR6qix9pHfup9SA/zh-cn_image_0000002806677332.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E66460D4BD453A122993CAE20FC686FE8B0815A4102B58C0287CD1242768D1E3 "单击放大")
 
    对于应用更新场景，可以使用[openlink](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#openlink12)方式直接拉起下载安装。
 
@@ -226,7 +228,7 @@
    > * 普通设备：若应用尚未进行联网验证，点击"允许"时检测到无网络或内网环境，会提示需要先联网验证才可运行。请检查网络设置后重试。
    > * 纳管设备：若应用尚未进行联网验证，点击"允许"时检测到无网络或内网环境，应用可豁免联网验证，直接完成信任授权即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8HqKFCr8R_-5iwc5Vwpupw/zh-cn_image_0000002748609099.gif?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD98D107673F2B7A7E341EA68D1885331FDF6A04399F0BBFEE8C64AFCEB4FA04 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/DrArdppgSLqwiXB6KjQ3sA/zh-cn_image_0000002834877059.gif?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A48BD29252211E492838381C23157FF399115E4206E05E5000A115577132BE "单击放大")
 
 ## 错误码
 
@@ -239,14 +241,14 @@
 ### 下载错误码
 
 |错误码|描述|解决方案|
-|:-------|:-------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:-------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |10000|DeepLink格式错误|请检查DeepLink格式，确保符合如下规则： * DeepLink正确格式为：store://enterprise/manifest?url= encodeURIComponent（描述文件下载URL） * 描述文件下载URL使用HTTPS协议。 * 描述文件下载URL以".json5"结尾。 * 描述文件下载URL的域名与描述文件内deployDomain字段值一致。 错误示例：描述文件下载URL"https://hosta/xxx/xxx.json5"的域名为hosta，而deployDomain字段值为hostb。 正确示例：描述文件下载URL"https://host/xxx/xxx.json5"的域名为host，而deployDomain字段值为host。|
 |10001|描述文件大小超限|请检查描述文件大小，确保不超过1MB。|
 |10002|描述文件下载出错|描述文件下载URL网络不可达，请检查描述文件下载URL是否可被正常访问。 您可将描述文件下载URL复制至浏览器中进行下载验证。|
-|10003|描述文件解析出错|请检查描述文件内容格式，确保为JSON格式，具体可参见上文[描述文件内容示例](#ZH-CN_TOPIC_0000002748608577__li16711118193819)。|
+|10003|描述文件解析出错|请检查描述文件内容格式，确保为JSON格式，具体可参见上文[描述文件内容示例](#ZH-CN_TOPIC_0000002789794588__zh-cn_topic_0000002834876427_li16711118193819)。|
 |10004|描述文件存在空值字段|请检查描述文件内容，确保所有字段不为空。|
 |10005|bundleName字段值不符合规范|请检查bundleName字段值，确保符合如下规范： * 必须为以点号（.）分隔的字符串，且至少包含三段，每段中仅允许使用英文字母、数字、下划线（_），如"harmony_11.huawei.com "。 首段以英文字母开头，非首段以数字或英文字母开头，每一段以数字或者英文字母结尾，如"harmony99.huawei.11_com"。 不允许多个点号（.）连续出现，如"harmony..huawei.com "。 * 长度为7~128个字符，且不可包含敏感词，不能将保留字符作为独立段呈现。以保留字符harmony为例，包名不能为harmony.huawei.com、com.harmony.huawei、com.huawei.harmony。 保留字符包括如下： * oh * ohos * harmony * harmonyos * openharmony * system|
-|10006|minAPIVersion和targetAPIVersion字段值不符合规则|* 请确保字段值格式正确。可使用正则表达式自查：^(?:\\d+\\.\\d+\\.\\d+|[0-6]\\.\\d+\\.\\d+\\(\\d+\\))$ 错误示例： ```screen "minAPIVersion": "5.0.0.12", "targetAPIVersion": "5.0.0.12" ``` 正确示例： ```screen "minAPIVersion": "5.0.0(12)", "targetAPIVersion": "5.0.0(12)" "minAPIVersion": "26.0.0", "targetAPIVersion": "26.0.0" ``` * 请检查设备SDK版本，确保设备SDK版本大于等于minAPIVersion的值。|
+|10006|minAPIVersion和targetAPIVersion字段值不符合规则|* 请确保字段值格式正确。可使用正则表达式自查：^(?:\\d+\\.\\d+\\.\\d+|[0-6]\\.\\d+\\.\\d+\\(\\d+\\))$ 错误示例： ```screen "minAPIVersion": "5.0.0.12", "targetAPIVersion": "5.0.0.12" ``` 正确示例： ```screen "minAPIVersion": "5.0.0(12)", "targetAPIVersion": "5.0.0(12)" 如果API>=26,请使用以下写法 "minAPIVersion": "26.0.0", "targetAPIVersion": "26.0.0" ``` * 请检查设备SDK版本，确保设备SDK版本大于等于minAPIVersion的值。|
 |10007|bundleType字段值不符合规则|当前bundleType值固定为"app"（大小写敏感），请检查字段值拼写。|
 |10008|icons字段值不符合规则|请检查icons的URL，确保符合如下规则： > 说明 > normal和large的URL规则相同。 * URL使用HTTPS协议。 * URL不带参数，且以png、webp、jpg、jpeg、gif、svg、bmp等后缀结尾。 * URL域名与deployDomain值一致。 错误示例： ```screen "deployDomain": "host", "icons": { "normal": "https://hostA/xxx", "large": "https://hostA/xxx" }, ``` 正确示例： ```screen "deployDomain": "host", "icons": { "normal": "https://host/xxx", "large": "https://host/xxx" }, ```|
 |10009|modules字段值不符合规则|请检查modules字段值，确保符合如下规则： * modules不为空，或数组长度不为0。 错误示例1： ```screen "modules": [], ``` 错误示例2： ```screen "modules":"" ``` 正确示例： ```screen "modules": [ { "name": "module", "type": "entry", "deviceTypes": [ "tablet", "phone" ], "packageUrl": "https://host:port/uri", "packageHash": "hash..." } ], ``` * 按设备类型过滤后，modules不为空，至少有一个可安装的module。例如，实际安装设备为手机，则必须至少有一个module的deviceType值包含phone。 * 按设备类型过滤后，modules下必须至少包含一个HAP包。例如，实际安装设备为手机，则deviceType值包含phone的modules中必须至少有一个是HAP包，不能全部是应用内HSP包。|
@@ -264,7 +266,7 @@
 |10021|安装包证书校验失败|请检查是否使用了正确的[In-house发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-cert-0000002248337770)和[In-house发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-profile-0000002283340021)打包安装包。|
 |10022|安装包解压出错|* 请确保安装包为HAP或应用内HSP。 * 请检查设备是否有足够可用的存储空间。|
 |10023|安装包内文件读取出错|请确保安装包为HAP或应用内HSP。|
-|10024|安装包信息与描述文件信息不一致|* 请检查描述文件的bundleName值与安装包module.json文件内bundleName值是否一致。 错误示例： * 描述文件： ```screen "bundleName": "com.huawei.enterprise.demoA" ``` * module.json： ```screen "bundleName": "com.huawei.enterprise.demoB" ``` 正确示例： * 描述文件： ```screen "bundleName": "com.huawei.enterprise.demo" ``` * module.json： ```screen "bundleName": "com.huawei.enterprise.demo" ``` * 请检查描述文件的versionCode值与安装包module.json文件内versionCode是否一致。 错误示例： * 描述文件： ```screen "versionCode": 1000001, ``` * module.json： ```screen "versionCode": 1000000, ``` 正确示例： * 描述文件： ```screen "versionCode": 1000000, ``` * module.json： ```screen "versionCode": 1000000, ``` * 请检查描述文件的minAPIVersion值与安装包module.json中minAPIVersion是否一致。 错误示例： * 描述文件： ```screen "minAPIVersion": 5.0.0(12) ``` * module.json： ```screen "minAPIVersion": 50000011 ``` 正确示例： * 描述文件： ```screen "minAPIVersion": 5.0.0(12) "minAPIVersion": 26.0.0 ``` * module.json： ```screen "minAPIVersion": 50000012 "minAPIVersion": 260000026 ```|
+|10024|安装包信息与描述文件信息不一致|* 请检查描述文件的bundleName值与安装包module.json文件内bundleName值是否一致。 错误示例： * 描述文件： ```screen "bundleName": "com.huawei.enterprise.demoA" ``` * module.json： ```screen "bundleName": "com.huawei.enterprise.demoB" ``` 正确示例： * 描述文件： ```screen "bundleName": "com.huawei.enterprise.demo" ``` * module.json： ```screen "bundleName": "com.huawei.enterprise.demo" ``` * 请检查描述文件的versionCode值与安装包module.json文件内versionCode是否一致。 错误示例： * 描述文件： ```screen "versionCode": 1000001, ``` * module.json： ```screen "versionCode": 1000000, ``` 正确示例： * 描述文件： ```screen "versionCode": 1000000, ``` * module.json： ```screen "versionCode": 1000000, ``` * 请检查描述文件的minAPIVersion值与安装包module.json中minAPIVersion是否一致。 错误示例： * 描述文件： ```screen "minAPIVersion": 5.0.0(12) ``` * module.json： ```screen "minAPIVersion": 50000011 ``` 正确示例： * 描述文件： ```screen "minAPIVersion": 5.0.0(12) 如果API>=26,请使用以下写法 "minAPIVersion": 26.0.0 ``` * module.json： ```screen "minAPIVersion": 50000012 如果API>=26,module.json中展示为 "minAPIVersion": 260000026 ```|
 |10025|安装包校验出错|系统错误，请稍后重试。|
 |10027|任务状态不一致|已有任务在下载中，触发相同包名的下载任务，但新任务的描述文件与正在进行中的任务不一致，需要等待正在进行中的任务完成。|
 |10028|SSL证书校验失败|* 请确保端侧已安装根证书。 * 如果端侧已安装根证书，请执行如下命令，校验端侧根证书是否正确： ```screen openssl verify -CAfile cacert.crt certificate.crt ``` 其中，cacert.crt为根证书，certificate.crt为服务端证书。 * 请检查服务器站点的证书是否正确： 根据日志定位到服务器IP地址，联系您的服务器开发人员确认该IP站点的证书是否有问题。|

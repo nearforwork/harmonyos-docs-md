@@ -75,7 +75,7 @@ struct Index {
 
 **A**：需要显示的SVG图片样例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/DY3-9WL1Tq2nILzc59qM9Q/zh-cn_image_0000002760057440.png?HW-CC-KV=V1&HW-CC-Date=20261211T092740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEBD76708CA1209E03299C43C82AE3CFDF86FA60840A1432B9C4EE0EB50D5A11 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/DY3-9WL1Tq2nILzc59qM9Q/zh-cn_image_0000002760057440.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B0BAE69913EFCC99FFA598B0E19826558DAA0B06633F7321C694D84DAE0E61 "单击放大")
 
 首先可以使用[TextEncoder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-util#textencoder)类的[encodeInto](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-util#encodeinto9)方法，将SVG字符串转化为Uint8Array类型，然后使用[createImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreateimagesource9-2)通过buffer创建ImageSource实例，最后使用[createPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#createpixelmap7)返回结果，参考代码如下：
 

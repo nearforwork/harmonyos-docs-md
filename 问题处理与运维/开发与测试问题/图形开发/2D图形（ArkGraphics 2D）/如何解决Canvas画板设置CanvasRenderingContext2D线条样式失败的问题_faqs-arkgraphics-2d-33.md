@@ -107,11 +107,11 @@ export struct CanvasView {
 
 在onReady中打印的日志显示context.width和context.height并未初始化完成三个画板的样式，说明Canvas尺寸尚未确定时已进行绘制设置，所以是初始化时序的问题。前后日志如图：问题日志：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/8FQIXBgvTMGwFoFawtUhlQ/zh-cn_image_0000002628553250.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBC1BAC4952D8300D80158DA0D94A4253BC7CBFEB5704D22175EE4982553C43 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/8FQIXBgvTMGwFoFawtUhlQ/zh-cn_image_0000002628553250.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=83642084A48A9B9B7B0B0D193A41A69D80F81407899239E67A6A128624EB8A1E "点击放大")
 
 修复日志：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/sDnfBtc5SuCeljSCK2Vt-Q/zh-cn_image_0000002658912561.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D258A31FF5333E16DB9B5AA824FE2464A1BA54CCEFE7952210D993D4B5B4F47 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/sDnfBtc5SuCeljSCK2Vt-Q/zh-cn_image_0000002658912561.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BA7538DE77A989B3E9F204B67019E9EF0A3BE6CBEA769C2A74F64EA484E470 "点击放大")
 
 ## 修改建议
 

@@ -51,7 +51,7 @@ export struct CustomScanPage {
 
 扫码时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MGySOeS_TsOBiIwk5_wS2A/zh-cn_image_0000002658791883.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8345D00771A9E5748C57E5434D5E15338F7AD90EE85D04DC0698DF359B0792EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/MGySOeS_TsOBiIwk5_wS2A/zh-cn_image_0000002658791883.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F73DA71B457A3067E60341642CE457745C88284BB3B4FCDD94C2D05078D6B06 "点击放大")
 
 详情请参考：[customScan (自定义界面扫码)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-customscan-api)。
 

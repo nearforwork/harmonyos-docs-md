@@ -21,8 +21,11 @@ SIGABRT进程异常终止，通常为进程自身调用标准函数库的abort()
 问题分析的步骤如下：
 
 1. **确认类型**：查看崩溃日志文件中是否包含LastFatalMessage字段，该字段用于显示进程终止的原因，可根据其内容查阅相关文件或代码，确认崩溃原因。
+
 2. **调用栈分析**：找到触发abort的调用栈，通常跳过libc.so等系统库栈帧，根据栈帧崩溃文件名，转到业务代码栈帧查看崩溃函数，同时结合该处历史崩溃情况，缩小分析范围。
+
 3. **代码分析** ：参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)，使用llvm-addr2line工具结合调用栈文件和地址偏移，定位到具体业务代码行。根据代码上下文，分析其中存在的逻辑问题，找到触发abort的原因，必要时沿栈帧多分析几层。
+
 4. **更多日志**：结合崩溃日志文件中的其他信息，以及hilog、kmsg等日志，还原故障现场信息，进行定位。
 
 ## 关键字
@@ -30,7 +33,9 @@ SIGABRT进程异常终止，通常为进程自身调用标准函数库的abort()
 关注CppCrash故障日志中是否有如下关键字：
 
 * LastFatalMessage
+
 * abort()
+
 * SIGABRT
 
 ## 案例分析
@@ -57,7 +62,6 @@ SIGABRT进程异常终止，通常为进程自身调用标准函数库的abort()
    ```
 
    说明1：LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。
-
 2. 分析崩溃栈。ld-musl-aarch64.so.1中的栈帧，为触发abort的常见流程，可以跳过该部分到业务栈帧。
 
    证据2：
@@ -72,7 +76,6 @@ SIGABRT进程异常终止，通常为进程自身调用标准函数库的abort()
    ```
 
    说明2：通常认为标准库、系统库较为稳定，因此优先分析崩溃栈帧中的业务部分调用栈。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号找到执行上下文。
 
    通常用法为llvm-addr2line -Cfie libentry.so 0000000000021e58，即可定位到代码行号，so为带符号版本。
@@ -91,15 +94,11 @@ SIGABRT进程异常终止，通常为进程自身调用标准函数库的abort()
    }
    ```
 
-   说明3：由于pc初始化为空，assert判断失败时，隐式调用abort()函数。
+   说明3：由于pc初始化为空，assert时，触发abort()。
 
 **问题结论与总结**
 
-应用代码通过使用assert判空，主动调用abort()函数，触发故障。
-
-**修复建议**
-
-assert仅用于开发期排查内部逻辑错误。对可预期的失败（如资源分配失败）使用显式错误处理（返回错误码/抛出异常）进行降级，确需终止进程前先通过hilog.fatal()/OH_LOG_FATAL写入fatal信息。
+应用主动调用abort()函数触发故障。
 
 ### 案例二：因资源不足导致线程创建失败进而崩溃
 
@@ -119,7 +118,6 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    ```
 
    说明1：线程创建失败抛出异常。
-
 2. 分析调用栈特征，跳过标准库进行分析。
 
    证据2：
@@ -139,7 +137,6 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    ```
 
    说明2：通过栈帧初步可以判断#07为正常业务操作，触发异常。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号找到执行上下文。根据第#07栈帧找到代码如下。
 
    ```cpp
@@ -158,16 +155,15 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    ```
 
    说明3：应用侧当判断正在运行线程数量超过SPEC_THREAD_CEILING时，主动抛出异常。
-
 4. 排查业务分析在运行线程数量超过SPEC_THREAD_CEILING的最大值的原因。
 
 **问题结论与总结**
 
-应用创建线程数量超限，触发异常。
+应用创建线程超限，触发异常。
 
 **修复建议**
 
-线程资源使用完成后，要及时回收，释放相关资源。或用线程池复用，控制并发线程数量；
+线程资源使用完成后，要及时回收，释放相关资源。或用线程池复用，控制并发线程数量。
 
 ### 案例三：库函数校验失败触发崩溃
 
@@ -187,8 +183,7 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    ```
 
    说明1：musl库校验失败，触发崩溃。
-
-2. 分析调用栈特征，识别为代码执行触发了句柄异常。
+2. 分析调用栈特征。识别为代码执行触发了句柄异常。
 
    证据2：
 
@@ -204,7 +199,6 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    ```
 
    说明2：C库主动调用abort()函数，需要回溯到对应业务侧代码上下文进行分析。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号找到执行上下文。
 
    ```screen
@@ -228,11 +222,11 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
            openFds.push_back(fd);
            highFd = fd;
        }
-       
+
        fd_set readFds;
        FD_ZERO(&readFds);
        FD_SET(highFd, &readFds);
-       
+
        for (int fd : openFds) {
            close(fd);
        }
@@ -264,7 +258,7 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    #endif
    ```
 
-   可以看到__fortify_error()会主动调用abort()函数导致进程退出。
+   可以看到__fortify_error会主动调用abort()函数导致进程退出。
 
    ```cpp
    void __fortify_error(const char* info, ...)
@@ -297,15 +291,15 @@ assert仅用于开发期排查内部逻辑错误。对可预期的失败（如�
    1540->/dev/null native object of unknown type 0
    ```
 
-6. 进一步分析业务发现，代码使用select()体系接口监听FD，在执行FD_SET()宏时因fd超出FD_SETSIZE（1024）限制触发musl库校验失败，进程主动终止。
+6. 进一步分析业务发现为使用select()函数监听FD时校验FD数量超限触发进程主动终止。
 
 **问题结论与总结**
 
-libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortify校验发现fd超过1024时会调用abort()触发进程主动终止。
+libc中select()函数限制监控的FD不超过1024，超过会触发进程主动终止。
 
 **修复建议**
 
-根据使用场景选择合适的系统API，使用poll()函数替换select()函数。poll()使用pollfd结构体管理监听对象，没有FD_SETSIZE（1024）的数量限制。若必须使用select()，需在执行FD_SET()宏前校验fd小于FD_SETSIZE，超出限制的fd不写入fd_set。资源类接口成对使用（open/close），防止fd泄漏持续增长触碰上限。
+根据使用场景，选择合适的系统API，可以使用poll()函数替换使用select()函数。
 
 ### 案例四：符号冲突导致异常捕获失败
 
@@ -325,10 +319,9 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明1：提示有未捕获异常，导致崩溃。
-
 2. 查看异常栈帧。
 
-   证据2：根据调用栈，可以看到在#07层栈中抛出异常，跳过中间系统栈帧。
+   证据2：根据调用栈，可以看到在#09层栈中抛出异常，跳过中间系统栈帧。
 
    ```screen
    Fault thread info:
@@ -370,12 +363,11 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明2：此处未按照预期捕获vip::VError，导致了程序崩溃。
-
 3. 分析更多上下文。
 
-   #09帧间接调用TestCatchVError()函数。
+   #09帧调用TestCatch()函数。
 
-   ```screen
+   ```cpp
    auto testCatch = reinterpret_cast<ReturnType>(dlsym(handleB, "TestCatchVError"));
 
    OH_LOG_Print(LOG_APP, LOG_ERROR, 0xFF00, TAG,
@@ -395,7 +387,6 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明：try catch底层机制当异常被抛出后，运行时会沿着调用栈向上查找catch子句。每个catch子句会检查抛出异常的std::type_info与catch子句所期望的type_info是否相同或是否具有派生关系，catch(...)是万能捕获，不进行任何类型检查。
-
 4. 分析libA和libB中是否为同一故障。
 
    证据4：拿到vip::VError具体类型信息。
@@ -446,7 +437,7 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
 
 **修复建议**
 
-采用声明和定义分离的方式：异常类型在头文件中只做声明，成员函数在单一编译单元（.cpp）中定义，避免多个so各自生成typeinfo弱符号副本；也可将公共异常类型收敛到公共库统一定义导出，保证全进程只有一份type_info。
+采用声明和定义分离的方式。
 
 ### 案例五：类型转换异常触发崩溃
 
@@ -484,7 +475,6 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明2：C库主动调用abort()函数，需要找到对应业务侧代码进行定位。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号。
 
    找到业务栈帧：#08 pc 000000000001c5e8 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerBadCastAbort(napi_env__*, napi_callback_info__*)+104)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a)。
@@ -509,7 +499,7 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
 
 **修复建议**
 
-慎用或者不用类型转换。如必须进行向下转型，优先使用指针形式dynamic_cast并判空（失败返回nullptr，不抛异常）；使用引用形式时，需try-catch捕获std::bad_cast。
+慎用或者不用类型转换。
 
 ### 案例六：数组越界触发崩溃
 
@@ -549,7 +539,6 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明2：C库主动调用abort()函数，需要找到对应业务侧代码进行定位。
-
 3. 基于崩溃栈定位行号。
 
    根据#10 pc 000000000001c714 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerVectorExceptionAbort(napi_env__*, napi_callback_info__*)+88)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a)找到崩溃行号。
@@ -572,7 +561,7 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
 
 **修复建议**
 
-数组通过下标访问时需要严格校验下标的合法性，避免越界访问。或者使用try-catch捕获std::out_of_range异常，并进行相应的业务处理。
+数组通过下标访问时需要严格校验下标的合法性。
 
 ### 案例七：NAPI触发异常
 
@@ -605,10 +594,9 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
    ```
 
    说明2：NAPI接口内部检测到异常，调用napi_fatal_error触发abort。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号。
 
-   溯源#03 pc 000000000001c92c /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerNapiFatalAbort(napi_env__*, napi_callback_info__*)+44)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a) 崩溃行号。
+   溯源#03 pc 000000000001c92c /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerNapiFatalAbort(napi_env__*, napi_callback_info__*)+44)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a)崩溃行号。
 
    证据3：
 
@@ -626,7 +614,7 @@ libc中select()体系接口限制监控的FD不超过1024，FD_SET()宏的fortif
 
 **问题结论与总结**
 
-NAPI接口调用失败时，框架会主动调用abort终止进程。
+NAPI接口调用失败时，框架会主动调用abort()函数终止进程。
 
 **修复建议**
 
@@ -669,14 +657,13 @@ NAPI接口调用失败时，框架会主动调用abort终止进程。
    ```
 
    说明2：stoi转换失败后，主动调用abort()函数终止进程。
-
 3. 参考[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)使用llvm-addr2line工具定位行号。
 
-   溯源#09 pc 000000000001c974 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerStrCastNumAbort(napi_env__*, napi_callback_info__*)+68)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a) 崩溃行号。
+   溯源#09 pc 000000000001c974 /data/storage/el1/bundle/libs/arm64/libentry.so(TriggerStrCastNumAbort(napi_env__*, napi_callback_info__*)+68)(6f0c5bd0722b8e63a18fcd4150b89c84a85c927a)崩溃行号。
 
    证据3：
 
-   ```screen
+   ```cpp
    napi_value TriggerStrCastNumAbort(napi_env env, napi_callback_info info)
    {
        std::string numStr = "99999999999999999999999";
@@ -693,7 +680,7 @@ NAPI接口调用失败时，框架会主动调用abort终止进程。
 
 **修复建议**
 
-使用异常安全的字符串转换方法，或在转换前进行参数校验。如改用std::strtol、std::from_chars等可显式检测转换失败的接口
+使用异常安全的字符串转换方法，或在转换前进行参数校验。
 
 ## 常见易错代码预防建议
 
@@ -701,7 +688,7 @@ NAPI接口调用失败时，框架会主动调用abort终止进程。
 
 资源分配失败，会导致应用闪退等未定义行为。
 
-### 在主动调用abort前，先写入fatal信息
+### 在主动调用abort()函数前，先写入fatal信息
 
 应用提前写入abort信息后，可以在崩溃文件中直接展示出来，可参考[hilog.fatal()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hilog#hilogfatal)和[OH_LOG_FATAL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-log-h#oh_log_fatal)使用指导。
 

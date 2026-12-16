@@ -4,7 +4,7 @@
 
 当文本内容增加时，期望显示是文本内容尾端对齐，但当文本内容增加并超出组件宽度时，文本不再尾端对齐，新增文本内容无法继续动态显示，只能通过滚动组件查看新增内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ULsMdAgDRKuMZqMz-DcQSQ/zh-cn_image_0000002658916949.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C976461276CBC117D33BA7E0560D1C7245678AC3DDE75FD4E3436BC4A589FDA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/ULsMdAgDRKuMZqMz-DcQSQ/zh-cn_image_0000002658916949.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6092982E749E8DFBC6DE531B0440DFA39B39606FCD57EF8F6363F0929AFF258 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 通过DevEco Testing-实用工具-UIViewer查看页面布局实现，发现文本组件外部包裹滚动组件，以便文本内容超过父容器时滑动查看文本内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2LD5xr0rTXmo_MtVFj0FeQ/zh-cn_image_0000002628397740.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F92D02C189C03A54BA28A93673781A7419A6ACB6F8646B17A819193F2CAD3C8 "点击放大")
+1. 通过DevEco Testing-实用工具-UIViewer查看页面布局实现，发现文本组件外部包裹滚动组件，以便文本内容超过父容器时滑动查看文本内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/2LD5xr0rTXmo_MtVFj0FeQ/zh-cn_image_0000002628397740.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F625A15E46650D9D9AAC34C5CEBFE28232F15A19C5815581F838764A653923 "点击放大")
 
 2. 同时查看Text组件布局实现，发现设置textAlign属性用于实现尾端对齐功能。
 

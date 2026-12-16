@@ -9,18 +9,18 @@
 1. 首先获取上传的软件包，检查软件包格式是否是.app，如果是.hap说明文件错误，需要重新生成.app包。
 2. 确认是.app格式包后，使用解压工具解压.app包，查看是否含有pack.info文件，如果没有，确认下是否强行通过.hap压缩成.zip后修改后缀名为.app。这种方式会破坏软件包的完整性，是无法上架的。
 3. 检查pack.info里面的packages里面的name和.hap包的文件名是否一致。如果.hap包的名字与pack.info中name值不同，需要更改HAP包的名字与name相同。否则软件包也无法上传至HarmonyOS 开发者中心。
-4. 解压软件包发现HAP包名称为：entry-default-unsigned.hap，而pack.info里面name和.hap包的文件名为：entry-default，对比两个文件名发现多了一个unsigned，说明问题出在打包指令执行错误。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jHt1wm_LS5C7aVV5jF5caA/zh-cn_image_0000002760273848.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD7D5E27930DDB3F8519FEF14DD90F824B7EFF78E3E12E77F9FB0B319D328BD "点击放大")
+4. 解压软件包发现HAP包名称为：entry-default-unsigned.hap，而pack.info里面name和.hap包的文件名为：entry-default，对比两个文件名发现多了一个unsigned，说明问题出在打包指令执行错误。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/jHt1wm_LS5C7aVV5jF5caA/zh-cn_image_0000002760273848.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE9663CE2B05BE2B9FC24F26056B92B6DB3382ED7F2CFC032ADEC1CC8036CB2A "点击放大")
 
 ## 分析结论
 
-1. 一般生成的构建产物如果未签名时文件名为xxx-unsigned.hap，用于显性区分文件是否签名，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/AGAOs5OPRaa2Nvf_q-c7lQ/zh-cn_image_0000002760273852.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F3EFAA9D78A8FB81B8C44037B227844B8CC87C23C0B12D6C7C81CDC5077004F)
+1. 一般生成的构建产物如果未签名时文件名为xxx-unsigned.hap，用于显性区分文件是否签名，如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/AGAOs5OPRaa2Nvf_q-c7lQ/zh-cn_image_0000002760273852.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31D10F59026B7E46FEFC252956EA5E33544767D2ABF865253B46747861E1AF4)
 
 2. 问题原因是：通过App打包指令生成App包时未修改输入参数.hap包名称。
 
 ## 修改建议
 
 1. 使用App打包指令时，修改.hap的名字，去掉-unsigned，如改成entry-default.hap，然后再执行命令，生成未签名的.app包。成功生成后可以解压.app包验证.hap名称是否为entry-default.hap。
-2. 再通过DevEco Studio自带的签名工具，对App包进行签名，生成已签名的.app包。成功生成后可以再次解压.app包验证.hap名称是否为entry-default.hap。确认无误再将.app包上传HarmonyOS 开发者中心。正确的软件包样式： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pETXls62TUKppR9PfRq8kg/zh-cn_image_0000002760113942.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE98440F2956A76243F03246CE2A9334B4D6734B6DD4B037267760DC49EA257 "点击放大")
+2. 再通过DevEco Studio自带的签名工具，对App包进行签名，生成已签名的.app包。成功生成后可以再次解压.app包验证.hap名称是否为entry-default.hap。确认无误再将.app包上传HarmonyOS 开发者中心。正确的软件包样式： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/pETXls62TUKppR9PfRq8kg/zh-cn_image_0000002760113942.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=357843483C6312D8FA83B4E0FB586CB64B4BB89101ACC5A28341A851463819FB "点击放大")
 
 3. 若使用流水线或CI构建，需确保流水线脚本中在打包后追加了签名步骤，使用正确的发布证书和发布Profile对App包进行签名，再上传HarmonyOS 开发者中心。
 

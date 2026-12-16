@@ -18,20 +18,20 @@
 
    * 方法一：通过DevEco软件日志栏中实时过滤(搜索栏支持正则匹配搜索)：(bundleName).*open the sensor|(bundleName).*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BI4f-nwSSKCFhF8flmegHQ/zh-cn_image_0000002829302131.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=E729FC96F4E228FDF2D957F0B6F3475137CB2CA42EE274547B0874DE90EE1FD9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/IdklPETnT1OdxjI9Mi0Wjw/zh-cn_image_0000002807782564.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3D2CD1D7A71DF47DC88CE1D621549719955E25FE38933731795B1C3AA79CA4)
    * 方法二：本地使用命令行控制台实时过滤日志：hdc shell hilog | grep -i "(bundleName).*open the sensor|(bundleName).*close the sensor"
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Ps6fvGQZSKC-3qpFbZf0vw/zh-cn_image_0000002800942258.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76FCC3CE26E1B2024459E1CFC2FAF6497D5392A5545437B405F6899F0A5FBFA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/WOpID1j4Q-W7AjKXWNK0kQ/zh-cn_image_0000002835662565.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B65FC63910FB729CB35579A21F0DBF9A664DDAE6BD38064B27B97A270DF1E0)
 3. 判断应用在后台是否存在长时任务
 
    * 过滤关键词：suspend_manager.*(bundleName)
 
      * 应用后台不存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/KPUWn_XHQ9SowHDdWUPBdA/zh-cn_image_0000002800782330.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B2FEFB91ED5BE1BA445E334336C3A05EE1FFFE819165E24D695B809C053894)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/V9jQKUqVQb2s_5RMSOMVYg/zh-cn_image_0000002835942567.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D8B55F57C800810E756C54C2F2FCF0797EDCC4B5D4B0E0A1CDAD5E72CAA78F)
      * 应用后台存在长时任务
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/giKLNLz4To2LFE-OMvIzcw/zh-cn_image_0000002829342189.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=C258208107D038D1A5DB8F6A99F061E576B1ABF882027B65742E280E75B443F2)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dhe3irfsTL69A4yCmKrhCw/zh-cn_image_0000002807502574.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7189DF7532ABAA4D09C61D148CC09BBCF3457593B5933F643D794D6B7C6D2AE9)
 4. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
 
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器
@@ -78,7 +78,7 @@
 
    * 过滤日志关键词：(bundleName).*open the sensor|(bundleName).*close the sensor
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/Sb1FEEfvQPeVMOzN-B3RGw/zh-cn_image_0000002829302133.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F9C0579B6CC255175EA6204970917D312C925F21F89092878D923BF087E3DEF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/B9xGp5nbT06clhSYjHU5Qg/zh-cn_image_0000002807782566.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A058B3CD8E8E24A97B6B07EE626D60E5B17F3A13BF68A10AD75879814B63224)
 3. 如果存在应用退后台后还存在没有关闭的传感器，并且没有长时任务保活，需要进行优化，合理使用资源。
 
    * 优化建议：在应用退后台后主动调用sensor.off关闭传感器

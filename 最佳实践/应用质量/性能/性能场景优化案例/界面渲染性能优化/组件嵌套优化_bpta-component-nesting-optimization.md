@@ -4,11 +4,11 @@
 
 ## 原理概述
 
-本章节将从原理角度分析，通过ArkUI框架的执行流程，以及自定义组件的生命周期两个角度，来分析组件过度嵌套对性能的影响。
+本章节将通过ArkUI框架的执行流程，以及自定义组件的生命周期两个角度，来分析组件过度嵌套对性能的影响。
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4ODS5KrhTtWuX99QuLEZpA/zh-cn_image_0000002829303345.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=04176993A0817BC4CE848AE953E79649E0AC48FDDE48385C0A41201030D68399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gRaMeXPiTDeGo_AFcKMDEw/zh-cn_image_0000002807782486.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B05A5A6DF4BCCD2ED171709BA1D8411C7C48C18999958F3C81607F99D27456D0)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
@@ -20,9 +20,9 @@
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/a2zl0D9ISD2xl4UhN9Nd6g/zh-cn_image_0000002800943464.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=76BA019AED7E8293BAE3E9B77216B50D2BA7ED8F843EB173DC9274370073A817)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QK9Ni6RPSUyrjKWl8xCsnw/zh-cn_image_0000002835662487.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50A96A08812C2879E76C5A1ADF9650C9363F4CA04AB8FF0B63EA654387E8029)
 
-如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build函数后，还会有一些事件监听函数，例如可以使用onPageShow监听页面显示事件，onPageHide函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear函数。
+如上图所示，自定义组件创建完成之后，在build()函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build()函数后，还会有一些事件监听函数，例如可以使用onPageShow()监听页面显示事件，onPageHide()函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear()函数。
 
 具体的页面和自定义组件生命周期可以参考[自定义组件生命周期](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-custom-components-lifecycle)。
 
@@ -30,7 +30,7 @@
 
 组件嵌套是指一个组件包含另一个或多个组件的情况，这种嵌套关系可以形成组件树的结构。从最外层组件的类型来看，可以分为自定义组件嵌套和原生组件嵌套。
 
-从ArkUI框架的执行流程上分析，布局时会采用递归遍历所有节点的方式进行组件位置和大小的计算。嵌套层级过深将带来更多的中间节点，在布局测算阶段下，额外的节点数将导致更多的计算过程，造成性能消耗。
+从ArkUI框架的执行流程上分析，布局时会采用递归遍历所有节点的方式进行组件位置和大小的计算。嵌套层级过深将带来更多的中间节点，在布局测算阶段，额外的节点数将导致更多的计算过程，造成性能消耗。
 
 从自定义组件的生命周期的角度上分析，如果自定义组件过度嵌套，则会有大量的生命周期函数需要执行，消耗性能。
 
@@ -48,7 +48,7 @@
 
 自定义组件和自定义构建函数（@Builder）的主要区别如下：
 
-1. 自定义构建函数（@Builder）更轻量，其作为UI元素抽象的方法，实现和调用相较于自定义组件比较简洁。
+1. 自定义构建函数（@Builder）更轻量，其作为UI元素抽象的方法，实现和调用相较于自定义组件更为简洁。
 
 2. 在自定义组件中，可以定义成员函数/变量、自定义组件生命周期等。自定义构建函数（@Builder）不支持定义状态变量和自定义生命周期。
 
@@ -58,7 +58,7 @@
 
 5. 自定义构建函数（@Builder）中使用了自定义组件，那么该方法每次被调用时，对应的自定义组件均会重新创建。
 
-整体上，自定义组件在实际应用开发场景中更加通用、灵活。自定义构建函数（@Builder）由于不支持定义变量和生命周期等限制，在使用场景上灵活性受限，多用在插槽或系统提供的组件/方法里面属性传值类型为Builder类型场景中。
+整体上，自定义组件在实际应用开发场景中更加通用、灵活。自定义构建函数（@Builder）由于不支持定义变量和生命周期等限制，在使用场景上灵活性受限，因此主要应用于插槽或系统提供的组件/方法里面属性传值类型为Builder类型场景。
 
 根据上面自定义组件与自定义构建函数的区别可以看出，由于@Builder不涉及生命周期，在自定义组件大量嵌套的场景中，更加轻量级的@Builder在性能方面更加出色。
 
@@ -98,11 +98,11 @@ export function example1(){
 
 自定义组件自身为非渲染节点，仅是组件树和状态数据的组合，常规使用自定义组件时并不会产生多余的节点。但是给自定义组件添加属性后，会将自定义组件作为一个整体节点进行处理。对内部的组件树进行操作，如背景色绘制、圆角绘制等都会作用在该节点上。
 
-通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#优先使用builder方法代替自定义组件)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个"__Common__"类型的节点，如下图所示。为了避免这类"__Common__"节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
+通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#section18773182614502)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部创建一个"__Common__"类型的节点，如下图所示。为了避免这类"__Common__"节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
 
 **图1** 自定义组件树变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iLExK38qQOy1fICeA0TT9Q/zh-cn_image_0000002800783536.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7DE87FA655B7DC80AA8058266CAF99BD079937CA83452367540B67588182A0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H747nJBOTMuoSbL-kedZ1A/zh-cn_image_0000002835942489.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B8A9A5DC8F3F67426BBCB1CA9FF75927CF7AE6B9DA0A4CD56FB3FFCBD1B3FA)
 
 **将自定义组件的属性移至内部**
 
@@ -192,7 +192,7 @@ class ColumnModifier implements AttributeModifier<ColumnAttribute> {
 
 ### 选择合适的布局组件
 
-复杂布局提供了场景化的能力，解决一种或者多种布局场景。但是在一些场景下，不恰当的使用这些高级组件，可能带来更多的性能消耗。
+复杂布局提供了场景化的能力，支持一种或者多种布局场景。但是在一些场景下，不恰当的使用这些高级组件，可能带来更多的性能消耗。
 
 优化策略：
 
@@ -257,7 +257,7 @@ export struct example2 {
 
 **图2** 使用组件属性代替嵌套组件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0hwR0hUeQfG-buUo2WJvAQ/zh-cn_image_0000002829343395.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=52C5DF34EDEDD9C575EE73FDD374AC84B52A4F6A06C7822829D742066E7C2BA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/g-sGscTtQEi2OpbYdUDPHw/zh-cn_image_0000002807502496.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3471CA6C94C9072F5FDAF8B443DB467DC703DE1396A9EC62CB59457750CB59C7)
 
 **使用overlay属性实现浮层**
 

@@ -16,12 +16,12 @@
 
 **图1**默认情况下进入视频全屏播放效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/36O7BQYVR0KXE2CQsQrYug/zh-cn_image_0000002800685584.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6989E81DA2AEAD3F0F713420EDA6A3EA0C79DE1D895FB6931D1E13F591947EDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gxtoM-EDTLi9atQUAED1PQ/zh-cn_image_0000002806947730.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C1F50B025DE9DC2B114D6BBE3432A31A3A105F2C751F9D10B234579C4CBE42C)
 
 ### 实现原理
 
 **图2**Web页面适配全屏播放视频流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/qW3tMRVTQYaJ6jq29AFkZg/zh-cn_image_0000002829205449.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A29205440021A7F84DE676109029CF376FCFD67D0DE464DE5EDEE2F59EE730 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/UAWFeUt7TkyKG-dqh4aJ2w/zh-cn_image_0000002835387397.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=50817D64E0D9143642DEE7B9EBAFA6FDCC8081DA5821B1345097DD220EC0407E "单击放大")
 
 全屏播放视频首先需要Web页面做沉浸式展示，才能保证在进入全屏显示后，视频能够在非安全区展示。具体实现可以参考[开发应用沉浸式效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-develop-apply-immersive-effects)。
 
@@ -35,7 +35,7 @@
 * 若为使用Navigation加载的页面，则可在NavDestination的[onBackPressed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onbackpressed10)回调中，同样通过调用[exitFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-nativemediaplayerbridge#exitfullscreen12)退出全屏。
 
 **图3**Web页面适配全屏播放效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/P0dH7YruSYCVhRFSBwaASg/zh-cn_image_0000002829085501.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CE788F783D00A191FE5964A7BE975075C4CD8B253449BCFEFBFBA7BAA4D2841)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/JqF4uHnUTRioQu5C3UidzQ/zh-cn_image_0000002835387393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F586C390180B8223A1D1E482719ABF132054B5E606970229D15A2C7B746643)
 
 ### 实现步骤
 
@@ -157,7 +157,7 @@
 长按复制视频链接经常被应用于社交分享的场景，用户在应用内看到感兴趣的视频内容希望分享给周边的人，通过长按希望分享的视频选中"复制视频链接地址"选项，可以帮助用户快捷准确地获取到视频的链接地址。
 
 **图4**长按复制视频链接地址效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/umH9YDj2SP-zwxwMZSryDA/zh-cn_image_0000002800525634.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE2A59A7D50A1227C877AFBE1A53A6D3E66067C53BCF62EF3F9B39BA79C3D10A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/deyqHvr8TdOFBng0Oh6nTA/zh-cn_image_0000002807107644.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A1C0DE2569AE8B75D69EB05921A5F3B8C1362E1B10B8FD7492618286827870)
 
 ### 实现原理
 
@@ -325,7 +325,7 @@
 ### 实现原理
 
 **图5**长按下载视频整体适配流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Wms7DwWKSTqy9t1V5eVb1Q/zh-cn_image_0000002800525640.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D1C7F6EFF11164BCCA3F507DDB3F2252CB80760E5EBE8041C9992748CE7CB2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/OPmQkMUcQhGMyhWFss9HyA/zh-cn_image_0000002806947732.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=640082FF24D36DAD6467FB8BF77E57DFB7067DB3EE59C69263A895B63D46D967 "单击放大")
 
 长按视频区域后，可通过在[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)接口中事件参数的[getSourceUrl()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuparam#getsourceurl9)方法获取到视频链接地址。
 
@@ -339,7 +339,7 @@
 通过Web组件关联的WebviewController调用[startDownload()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#startdownload11)并传入视频链接地址触发下载。
 
 **图6**长按下载视频效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/7U2bWPwiRD6YcoSTsRrAMA/zh-cn_image_0000002800525638.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6BFF9E927707BA431AC037E3A52B159927808558117F837450D67F9A71B775)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7IOhAqE6Tvm-_zpd161KSw/zh-cn_image_0000002807107650.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F22B360956E500C5E8C800086D941392DE1021803F48D8C6887D7719ECAB3463)
 
 ### 开发步骤
 

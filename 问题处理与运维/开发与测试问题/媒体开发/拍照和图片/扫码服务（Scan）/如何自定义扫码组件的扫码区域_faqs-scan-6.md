@@ -6,7 +6,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/TPtdbWG5Q-exbZorg9QexA/zh-cn_image_0000002628392620.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=85761E1445E3A2CD7B8CCE5928330E313BFD1A2A27395BA1E18C02D0108FA958 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/TPtdbWG5Q-exbZorg9QexA/zh-cn_image_0000002628392620.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D13DD4F9AEE586FCAE347D02D0C87F25FD2625A647419B4EC96C4A3167D2BB "点击放大")
 
 ## 背景知识
 
@@ -190,7 +190,7 @@ build() {
 
 示例效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UrtHWM0xTRSHzuyQMjn5dg/zh-cn_image_0000002658791887.png?HW-CC-KV=V1&HW-CC-Date=20261211T092738Z&HW-CC-Expire=31536000000&HW-CC-Sign=9807981DE36757860D954C25A397067CB3C907189C40F0D496F6FAB50E1980AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/UrtHWM0xTRSHzuyQMjn5dg/zh-cn_image_0000002658791887.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=503DC8C20D178AA9CAB4E654A135576BB79758FC5D4B2E7ED4D2168A5C492270 "点击放大")
 
 完整代码如下：
 

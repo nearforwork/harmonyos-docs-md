@@ -1,15 +1,16 @@
 # 使用HWASan检测内存错误
 
-HWASan的能力概述和检测原理可参考[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-overview)以及[HWASan检测原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-principle#section187526511146)，适用于开发态调试压测场景。
+HWASan的能力概述和检测原理可参考[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-overview)以及[HWASan检测原理](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-principle#section187526511146)，适用于开发态调试压测场景。
 
 ## 使用约束
 
 * ROM版本5.0.0.107及以上支持。
+
 * ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启其中一个。
 
 ## 配置参数
 
-HWASAN_OPTIONS：在运行时配置HWASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等。配置参数请查看[常用参数表](#table152415255816)。
+HWASAN_OPTIONS：在运行时配置HWASan的行为，包括设置检测级别、输出格式、内存错误报告的详细程度等。常用参数请查看表1。
 
 HWASAN_OPTIONS支持在"app.json5"中配置。
 
@@ -17,36 +18,32 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 打开AppScope > app.json5文件，添加配置示例如下。
 
-```screen
+```JSON5
 {
   "app": {
     "appEnvironments": [
       {
         "name": "HWASAN_OPTIONS",
-        "value": "abort_on_error=0 heap_history_size_main_thread=102300" // 示例仅供参考，具体以实际为准
+        "value": "abort_on_error=0 heap_history_size_main_thread=102300" // The example is for reference only; the actual content shall prevail
       },
     ],
-
+    ...
   }
 }
 ```
 
-### 在Run/Debug Configurations中配置环境变量
-
-具体请查看[配置环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug-configurations#section9413113717532)。常用参数如下表所示。
-
-常用参数表。
+常用参数如下表所示。
 
 |参数|默认值|是否必填|说明|
 |:-------------------------------|:-----|:---|:-------------------------------------------------------------------------------------------------------|
 |log_exe_name|true|是|不可修改。指定内存错误日志中是否包含执行文件的名称。|
-|abort_on_error|0|是|指定在打印错误报告后调用abort()或_exit()。 * false(0)：打印错误后使用exit()结束进程。 * true(1)：打印错误后使用abort()结束进程，同时会生成cppcrash日志。|
+|abort_on_error|0|是|指定在打印错误报告后调用abort()或_exit()。 - false(0)：打印错误后使用exit()结束进程。 - true(1)：打印错误后使用abort()结束进程，同时会生成cppcrash日志。|
 |strip_path_prefix|-|否|内存错误日志的文件路径中去除所配置的前缀。 如：/data/storage/el1。|
-|halt_on_error|0|否|检测内存错误后是否继续运行。 * 0表示继续运行。 * 1表示结束运行。|
+|halt_on_error|0|否|检测内存错误后是否继续运行。 - 0表示继续运行。 - 1表示结束运行。|
 |malloc_context_size|-|否|内存错误发生时，显示的调用栈层数。|
 |heap_history_size|1023|否|指定各个线程用于保存其堆内存释放记录的RingBuffer容量。|
 |heap_history_size_main_thread|102300|否|指定主线程用于保存其堆内存释放记录的RingBuffer容量。|
-|print_uaf_stacks_with_same_tag|1|否|当检测到UAF查找已释放堆内存时，是否打印所有可能的同Tag堆内存。 * false(0)：打印所有地址有关联的内存分配/释放信息。 * true(1)：仅打印相同Tag的内存分配/释放信息。|
+|print_uaf_stacks_with_same_tag|1|否|当检测到UAF查找已释放堆内存时，是否打印所有可能的同Tag堆内存。 - false(0)：打印所有地址有关联的内存分配/释放信息。 - true(1)：仅打印相同Tag的内存分配/释放信息。|
 |freed_threads_history_size|100|否|当线程结束后，仍保存其堆内存释放记录。freed_threads_history_size为保留的释放线程数。|
 |heap_record_min|0|否|仅记录大于等于heap_record_min的堆内存分配，该值为0时不作判断。|
 |heap_record_max|0|否|仅记录小于等于heap_record_max的堆内存分配，该值为0时不作判断。|
@@ -67,24 +64,22 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 ### 方式一 调试窗口快速使能
 
-**DevEco Studio** **场景**
+**DevEco Studio场景**
 
-点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Hardware-Assisted Address Sanitizer** 开启C++源码检测插桩。从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选**BinXO check**，开启无源码的so文件的HWASan检测插桩。（注意：BinXO只能处理大小在128M以内的so文件。
+点击**Run > Edit Configurations >Diagnostics** ，勾选**Hardware-Assisted Address Sanitizer** 开启C++源码检测插桩。从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选**BinXO check** ，开启无源码的so文件的HWASan检测插桩。（注意：BinXO只能处理大小在128M以内的so文件。若构建日志中出现BinXO编译告警，请参见[适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq)中的BinXO相关说明。）
 
-若构建日志中出现BinXO编译告警，请参见[适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq)中的BinXO相关说明。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uM-n0np1QWuTX023UzSCUw/zh-cn_image_0000002800526448.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=021922D3ED6C11605CAE904D516C551323A6FE566AF1537474EEB7F53692C4D7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zjIDnHM0QO6gtZzNTmhdIA/zh-cn_image_0000002835942987.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4858E613F1D86C5585B3B0F5960AAB366896F920D6DA34597B4C5250D7A723DB)
 
 **流水线场景**
 
 1. 修改工程目录下的AppScope/app.json5文件，添加HWASan配置开关。
 
-   ```screen
+   ```JSON5
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/eB3VBwlLTci-_3N4upV1gg/zh-cn_image_0000002800526446.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=24E31CCCF748488A8810F0FCA361B9936D75D95FC7C370ECFEAD72DC18FF63EF)
-2. 在hvigorw命令后加上**-p** **ohos-enable-hwasan=true** 的选项，执行hvigorw命令，更多options参考[hvigorw文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6Ds1wWx2TL-AiHBM1wA2Tw/zh-cn_image_0000002807502994.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CABF52F43767975A199A0A0E1DE8DAF92E172723E68E0E1E72650BE78237F1A)
+2. 在hvigorw命令后加上 **-p ohos-enable-hwasan=true** 的选项，执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
    ```screen
    hvigorw [taskNames...] -p ohos-enable-hwasan=true  <options> 
@@ -96,21 +91,21 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 1. 修改工程目录下的AppScope/app.json5文件，添加HWASan配置开关。
 
-   ```screen
+   ```JSON5
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nJMD0SmjS8289vGTtjrwoA/zh-cn_image_0000002800686392.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=508DC1CDF3B7861E9772A5810E4C955B113B80C7CBED365AE87BEF96BD184393)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Jdpx7hKISKeAbP3gBgPTFQ/zh-cn_image_0000002807782986.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=647F73B5D39AF59065443CCEF1A0A403D86AB0A5D0DC6472750F8B34BF57E231)
 2. 在需要使能HWASan的模块中，通过添加构建参数开启HWASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数。
 
-   ```screen
-   // DevEco Studio 6.1.0 Beta1以下版本
+   ```JSON5
+   // DevEco Studio 6.1.0 Beta 1 and below versions
    "buildOption": {
      "externalNativeOptions": {
        "arguments": ["-DOHOS_ENABLE_HWASAN=ON"]
      }
    }
-   // DevEco Studio 6.1.0 Beta1及以上版本，同时开启有源码和无源码的C++的HWASan检测插桩
+   // DevEco Studio 6.1.0 Beta1 and above versions，Enable both source-available and source-unavailable C++ HWASan instrumentation simultaneously
    "buildOption": {
      "externalNativeOptions": {
        "arguments": ["-DOHOS_ENABLE_HWASAN=ON", "-DOHOS_ENABLE_BINXO=ON"]
@@ -120,7 +115,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 **流水线场景**
 
-在AppScope/app.json5和模块build-profile.json5配置对应HWASan项后，可直接执行hvigorw命令，更多options参考[hvigorw文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
+在AppScope/app.json5和模块build-profile.json5配置对应HWASan项后，可直接执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
 ```screen
 hvigorw [taskNames...] -p ohos-enable-hwasan=true  <options> 
@@ -139,7 +134,10 @@ set(CMAKE_CXX_FLAGS "$CMAKE_CXX_FLAGS -shared-libasan -fsanitize=hwaddress -mllv
 > 说明
 >
 > 1. 如果按方式一DevEco Studio场景勾选Hardware-Assisted Address Sanitizer以后，配置app.json5中的hwasanEnabled为false，HWASan仍生效。
-> 2. 如需同步开启MemDebug，可选择方式一或方式二使能。 方式一：在app.json5中增加如下参数：memory_debug=1 heap_quarantine_max=1025 enable_heap_quarantine_debug=1。
+>
+> 2. 如需同步开启MemDebug，可选择方式一或方式二使能。
+>
+>    方式一：在app.json5中增加如下参数：memory_debug=1 heap_quarantine_max=1025 enable_heap_quarantine_debug=1。
 >
 >    方式二：进入控制台执行hdc shell param set wrap.bundleName asan_wrapper命令，其中bundleName为需要使能检测能力的应用完整包名。若要关闭MemDebug检测能力，可通过在控制台执行hdc shell param set wrap.bundleName 0命令。通过以上命令开启或关闭MemDebug，均需要重新启动应用生效。本方式不支持自定义HWASAN_OPTIONS中的参数。
 
@@ -148,19 +146,22 @@ set(CMAKE_CXX_FLAGS "$CMAKE_CXX_FLAGS -shared-libasan -fsanitize=hwaddress -mllv
 当应用依赖未经过HWASan插桩的第三方或第四方库时，HWASan无法检测这些库中可能存在的越界错误。因此，对于应用所引用的第三方或第四方动态库，必须单独进行HWASan插桩适配处理，以确保内存错误能够被完整捕获。 动态库插桩状态检查方法，可使用llvm-readelf工具检查目标动态库是否已完成HWASan插桩，当前默认以动态库的方式链接，查询是否插桩成功命令如下：
 
 ```screen
-llvm-readelf -d libthird_party.so | grep 'libclang_rt.hwasan.so' 
+llvm-readelf -d libthird_party.so | grep 'libclang_rt.hwasan.so'
 ```
 
 若是静态链接，可使用如下命令查询：
 
 ```screen
-llvm-readelf -s libthird_party.so | grep '__hwasan_init' 
+llvm-readelf -s libthird_party.so | grep '__hwasan_init'
 ```
 
 ## 运行HWASan
 
 1. 运行或调试当前应用。
-2. 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VbpEUrF6QAq06UNt3FApmA/zh-cn_image_0000002800686394.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A974DA5E156342210D207AFA2D699830135DE081727571DA070B73B18EB56E)
+
+2. 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TF7UI11qSDC6g76ZMRsJgA/zh-cn_image_0000002835662987.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CA3A52203CA7678DA2A296BCD808985FC871E99E3FA4621CED10554BCD46BB)
 
 ## HWASan异常检测类型
 
@@ -218,25 +219,25 @@ int Run(int argc)
 
 HWAddressSanitizer: tag-mismatch on address
 
-Cause: stack tag-mismatch
+Cause: stack tag-mismatch。
 
 **定位思路**
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eBexrkSeQECC8iCYOgP3uw/zh-cn_image_0000002829206263.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA50810527076B15829285DC5E173725ECE78C5EA84BF1EE28FD0B0119E54A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wsXavRUXSryLD7FpSqX41g/zh-cn_image_0000002835942989.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F95992ADCAE8D4D77FBCCC23F6EFE799014FEE6F81C58EDA17930883307C79)
 
 **优化建议**
 
-stack-buffer-overflow/underflow：访问索引要落在给定的范围内
+stack-buffer-overflow/underflow：访问索引要落在给定的范围内。
 
-stack-use-after-return：在作用域内使用局部变量，如果需要在函数返回后继续使用某些数据，考虑将它们存储在静态或全局变量中
+stack-use-after-return：在作用域内使用局部变量，如果需要在函数返回后继续使用某些数据，考虑将它们存储在静态或全局变量中。
 
 ### heap-buffer-overflow
 
 **背景**
 
-访问堆内存越界（上下界），触发该检测的异常类型有：heap-buffer-overflow、heap-buffer-underflow
+访问堆内存越界（上下界），触发该检测的异常类型有：heap-buffer-overflow、heap-buffer-underflow。
 
 **代码实例**
 
@@ -272,39 +273,39 @@ void HeapBufferUnderflowEx()
 
 HWAddressSanitizer: tag-mismatch
 
-Cause: heap-buffer-overflow
+Cause: heap-buffer-overflow。
 
 **定位思路**
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/GN3_IFMcTyOOhxjEl18gaQ/zh-cn_image_0000002829206261.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC8202D0539E7CF5F3BF20C455CE5661A4E63CE605B655D0998DB0F90C6991A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/wZkqJIBXTbKLsbMbKhzpPw/zh-cn_image_0000002807502996.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD07458EE431E40C0349B9E4F9C59F68E8D78BEE3C39F66EF75885A2C69DD05C)
 
 **修改方法**
 
-注意数组长度，不能越界
+注意数组长度，不能越界。
 
-heap-buffer-overflow：数组访问位置不要越上界
+heap-buffer-overflow：数组访问位置不要越上界。
 
-heap-buffer-underflow：访问数组位置不要越下界
+heap-buffer-underflow：访问数组位置不要越下界。
 
 **推荐建议**
 
-已知大小的数组注意访问不要越界，访问已知大小数组前先判断访问位置是否落在边界外
+已知大小的数组注意访问不要越界，访问已知大小数组前先判断访问位置是否落在边界外。
 
 ### Use-after-free
 
 **背景**
 
-触发该检测的异常类型有：heap-use-after-free、double-free
+触发该检测的异常类型有：heap-use-after-free、double-free。
 
-heap-use-after-free：当指针指向的内存被释放后，仍然通过该指针访问已经被释放的内存，就会触发heap-use-after-free
+heap-use-after-free：当指针指向的内存被释放后，仍然通过该指针访问已经被释放的内存，就会触发heap-use-after-free。
 
-double-free：重复释放内存
+double-free：重复释放内存。
 
 **代码实例**
 
-```screen
+```CPP
 // heap-use-after-free
 int UseAfterFreeEx(int argc)
 {
@@ -331,13 +332,13 @@ void DoubleFreeEx()
 
 HWAddressSanitizer: tag-mismatch
 
-Cause: use-after-free
+Cause: use-after-free。
 
 **定位思路**
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wPCP_P2aTIasFCeIuz-YwA/zh-cn_image_0000002829086313.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F21B477CC16B45BB0805A0E26259FC7506D848357A82BFA777B412655FC8D0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ZiSiGs82RJCwzhUbfPu2dg/zh-cn_image_0000002807782988.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2927757A33547F3A97C7D579A7DECEED02C77B4297750BB17A557ED7A1E80E)
 
 **修改方法**
 

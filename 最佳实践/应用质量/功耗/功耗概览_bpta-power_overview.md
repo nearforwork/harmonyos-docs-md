@@ -4,7 +4,7 @@
 
 ## 功耗工具集定位分析功耗问题流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Sl0zh0EtQvSVRIIMmpYV6g/zh-cn_image_0000002800942316.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=861EF3ACFEC09A1B5AFE9EF9F23EF00025BCAD5DEC5628F371D9AF95B6DFB0B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/T2CuGcIVRwuNqGZfUP4rUw/zh-cn_image_0000002835662623.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=64C99CF422AF8990B950D63F95D6E4BAA47BE88E28A8DDCA9DC3047478264C09)
 
 * HiSmartPerf工具能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。
 

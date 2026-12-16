@@ -46,13 +46,13 @@ build() {
 
 示例代码使用LazyForEach进行数据懒加载，WaterFlow布局按需创建FlowItem组件，并在FlowItem滑出可视区域时回收，以降低内存占用。
 
-瀑布流的开发，也属于长列表加载的一种场景，其LazyForEach懒加载原理及性能分析可参考：[懒加载](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list#section182645364229)
+瀑布流的开发，也属于长列表加载的一种场景，其LazyForEach懒加载原理及性能分析可参考：[懒加载](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#懒加载)
 
 ## 缓存数据项
 
 通过设置cachedCount参数，可以指定LazyForEach懒加载组件的缓存数量。设置cachedCount后，除了屏幕内显示的Item组件外，还会预先缓存屏幕可视区外指定数量的数据。当一个屏幕的数据加载完成后，再次向下滑动时，会先加载上一次请求的数据，加载完成后，再加载本次请求的数据。
 
-详细原理及性能分析参考：[缓存列表项](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list#section11667144010222)
+详细原理及性能分析参考：[缓存列表项](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#缓存列表项)
 
 ## 组件复用
 
@@ -60,7 +60,7 @@ build() {
 
 @Reusable装饰器实现的组件复用仅限于父组件内。若要支持全局范围的组件复用，可以使用全局组件复用池的第三方库。
 
-组件复用详细原理及性能分析参考：[组件复用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list#section36781044162218)
+组件复用详细原理及性能分析参考：[组件复用](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list#组件复用)
 
 全局组件复用池三方库：[@hadss/nodepool(V1.0.1)](https://ohpm.openharmony.cn/#/cn/detail/@hadss%2Fnodepool)
 
@@ -78,7 +78,7 @@ build() {
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/m8lnrZZOSDaHdlXVrKPLJw/zh-cn_image_0000002829303377.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5427AFF592D2CAB64995EF12E97337ECC5AC3F63CEB1DED57E7280E00C4225)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/3-0LAjtkTrqC4jKkspoxhA/zh-cn_image_0000002807782518.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B145CBC2B7BD9EE097CE9C7A6D0A6F4CDCBB18E54CD4A99D18B8FF2C1CE9B36)
 
 示例如下：
 
@@ -128,7 +128,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 **图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/u37X-Nl5Sh6iEV9XcpeM_A/zh-cn_image_0000002800943496.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1873AA5196B790A980B5915A18CBB7D081D2DADD5131985CAD0CC891D0FB9E0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/NN8aZFvDRnGGKiECNOm_AA/zh-cn_image_0000002835662519.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=17DA23C1048E5D1AADABE7AE84106221FBF5D6CAF76783AA3C43A0FFF0EE21CF)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 * 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -155,7 +155,7 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/U5XkadYtT9C0JhlKc2RWiQ/zh-cn_image_0000002800783568.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63CC9D6A4EB5D28B7EF55AB601E9E4B53EE71AC01BA746D2764DF79E8811745)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S9XgZ1mbTNewxKLsPm-eFw/zh-cn_image_0000002835942521.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=97655E96AB808F10208CA55F844E707D5F5542C2F1C4A0EEB24E308D3A6AF461)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 
@@ -164,7 +164,7 @@ getTitleHeight(title: string): number {
 |性能指标|ForEach|LazyForEach|缓存数据项|组件复用|固定宽高|
 |:-----|:------|:----------|:-----|:-----|:-----|
 |首次渲染时间|1346ms|756ms|752ms|760ms|761ms|
-|丢帧率|2.20%|1.00%|0.50%|0.2%|0.00%|
+|丢帧率|2.20%|1.00%|0.50%|0.20%|0.00%|
 |独占内存|485M|122M|136.6M|106.8M|103.3M|
 
 从测试结果可以看出，使用LazyForEach懒加载后，相关指标显著提升，尤其是在内存使用和首次渲染时间方面。其他优化方法可以进一步减少滑动过程中的丢帧率，从而优化交互体验。缓存数据项会影响首次渲染时间，因为缓存的数据未在首屏展示，但需要加载额外的数据，导致内存使用增加。由于UI组件的复用，内存使用显著减少。

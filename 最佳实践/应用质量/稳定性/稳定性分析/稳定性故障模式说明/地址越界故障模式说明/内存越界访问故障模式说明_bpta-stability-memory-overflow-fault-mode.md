@@ -4,11 +4,11 @@
 
 本文结合HWASan（Hardware-assisted AddressSanitizer）、ASan（AddressSanitizer）和GWP-ASan（GWP-ASan Will Provide Allocation SANity）典型案例，介绍堆、栈内存越界访问的日志特征与定位方法，具体包括：
 
-* [HWASan堆内存越界访问](#section736683302917)
-* [ASan堆内存越界访问](#section1856818444350)
-* [GWP-ASan堆内存越界访问](#section76131953611)
-* [HWASan栈内存越界访问](#section03007321117)
-* [ASan栈内存越界访问](#section17970836152619)
+* [HWASan堆内存越界访问](#hwasan堆内存越界访问)
+* [ASan堆内存越界访问](#asan堆内存越界访问)
+* [GWP-ASan堆内存越界访问](#gwp-asan堆内存越界访问)
+* [HWASan栈内存越界访问](#hwasan栈内存越界访问)
+* [ASan栈内存越界访问](#asan栈内存越界访问)
 
 ## HWASan堆内存越界访问
 
@@ -86,7 +86,6 @@
    ```
 
    该越界地址位于[0x000100f466e0,0x000100f466e1)这段1字节堆区域的右边界之外，表明代码在读取一个比较小的堆对象时继续向后访问，最终触发HWASan检测。
-
 3. 分析报错栈，定位触发异常的位置。
 
    证据3：
@@ -106,10 +105,9 @@
 
    解析后代码如下图所示，越界发生在位置1：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/b-mFEQwkSuahOsZJc6PqxA/zh-cn_image_0000002829204919.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD20A68FFDE47727799E01D416F5F4070833E6AD25D44B4B12B5F014894FFA5E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/KV95IElySWeFiWJebGv5Ag/zh-cn_image_0000002807502834.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA02B688195AF24BA17866B1AE2ED2F76C6B4BCAEB34CD6474C4AE21757E447)
 
    应用侧将imageValue.data传入atoi()的流程中。atoi()是基于C字符串语义的接口，它会一直循环遍历字符串，直到遇到非数字字符或'\0'才停止。因此，如果传入的数据没有以'\0'结尾，则atoi()会继续向后读取，存在越界风险。初步猜测，该问题可能与字符串未加结束符相关。继续追溯数据来源发现，imageValue.data由位置2处通过引用赋值得到，因此需要进一步分析OH_PictureMetadata_GetProperty()接口里对imageValue.data的赋值流程。
-
 4. 分析分配栈，进一步确认产生越界的原因。
 
    证据4：
@@ -124,7 +122,7 @@
 
    解析分配栈#1，定位到具体业务代码行如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FfWVd84nRbqeM-J5EJVB7g/zh-cn_image_0000002829204921.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67449CAC757505486867C906825532AA72F08FF980D9450D20EB14BA939D342)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/yGULoxcERQ-vqjQELfxTZQ/zh-cn_image_0000002807782826.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=738EDCCF6E9868BB2F0FF693394B6F1CBE313694AFD1EE7EAAEEE647FBAB615C)
 
    结合源码发现，1号位置传入的value变量是通过2号位置的memcpy_s()拷贝得到。source传入的是字符串指针，实际包含末尾的'\0'结束符；但source_size却直接使用val.size()，该值仅统计有效字符长度，不包含末尾的'\0'。因此，回调返回的字符串本身未显式包含'\0'结束符，后续继续按照C字符串处理，导致堆内存上越界访问。
 
@@ -185,7 +183,7 @@ atoi()属于危险函数，对于通过外部接口获取的数据，应做校�
 
    证据3：解析调用栈，定位到具体业务代码行如下图所示，越界访问发生在位置1：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Jml3BETsRWmKDADqoN6p_Q/zh-cn_image_0000002800525122.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4381768E665B04C876E92908F01ADCD6CF42A84BA86DEE5FED4C6BCDD0580FF6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/k5_8nF97Rv6DCau-EqJsSA/zh-cn_image_0000002835662827.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=344EACB87396F0F6D7EF3FE006259AE29AAD6B2AA6A8BBEEF5CB6D9C1F53CC64)
 
    Append()函数会直接将字符写入buffer_[length]，然后自增length。此处明显是个危险操作，如果length超过buffer的大小，就会发生写越界。
 
@@ -225,7 +223,7 @@ Searched 1086630 records, find 0 with same addr 0x000600146000
 Cause: heap-buffer-overflow
 0x000600146000 is located 9216 bytes to the left of 168-byte region [0x000600148400,0x0006001484a8)
 allocated here:
-#0 0x595ec6b03c  (/system/asan/lib64/libclang_rt.hwasan.so+0x2b03c) (BuildId: 85ec92e5c808b63464374c75fb5f422d1fcabbac): 
+#0 0x595ec6b03c  (/system/asan/lib64/libclang_rt.hwasan.so+0x2b03c) (BuildId: 85ec92e5c808b63464374c75fb5f422d1fcabbac):
 #1 0x599a6a62f4  (/data/storage/el1/bundle/arkwebcore_asan/libs/arm64//libarkweb_engine.so+0x30662f4) (BuildId: 3dc2d56f0c958c088f6ef139a6a3e3953e8b814b)
 #2 0x599a6a619c  (/data/storage/el1/bundle/arkwebcore_asan/libs/arm64//libarkweb_engine.so+0x306619c) (BuildId: 3dc2d56f0c958c088f6ef139a6a3e3953e8b814b)
  
@@ -255,7 +253,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
 可通过在app.json5中配置heap_history_size和heap_history_size_main_thread参数，适当增大ringbuffer容量后重新压测复现问题。示例如下：
 
-```json
+```JSON
 {
   "app": {
     "appEnvironments": [
@@ -264,7 +262,6 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
         "value": "heap_history_size=10230 heap_history_size_main_thread=10230000"
       },
     ],
-
   }
 }
 ```
@@ -337,7 +334,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
        #3 0x7fee9c29f4  (/system/lib64/module/arkcompiler/stub.an+0xe179f4)
        #4 0x7fee016900  (/system/lib64/module/arkcompiler/stub.an+0x46b900)
     
-   SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x256bec) (BuildId: 749b1ab3684661ce4f308078e717067b1486605a) 
+   SUMMARY: AddressSanitizer: heap-buffer-overflow (/data/storage/el1/bundle/libs/arm64/libentry.so+0x256bec) (BuildId: 749b1ab3684661ce4f308078e717067b1486605a)
    Shadow bytes around the buggy address:
      0x001dbaf8f7c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
      0x001dbaf8f7d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
@@ -352,7 +349,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
      0x001dbaf8f860: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
    Shadow byte legend (one shadow byte represents 8 application bytes):
      Addressable:           00
-     Partially addressable: 01 02 03 04 05 06 07 
+     Partially addressable: 01 02 03 04 05 06 07
      Heap left redzone:       fa
      Freed heap region:       fd
      Stack left redzone:      f1
@@ -383,10 +380,9 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
    证据3：解析调用栈llvm-addr2line -Cfipe libentry.so 0x256bec，定位到具体业务代码如下图所示，越界访问发生在位置1：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/cQrJpchJQGKshboHIy_CVA/zh-cn_image_0000002829084993.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=641A3BE5181AB94BD839CFF0F8ACCEA812E475555F87320694EE3DD83E9C4151)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Tw-tTSbeQ4SK0XZiwCa3SQ/zh-cn_image_0000002835942829.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=85875668A0CBAF2163B92363D1928E1283427CDE61A6E83EB750624407358FC3)
 
    该行在循环中持续写入heap_buffer，但循环上限是1500，超过了实际申请的1024字节缓冲区大小，因此在i == 1024时触发写越界。
-
 4. 结合ASan Shadow信息辅助确认。
 
    证据4：
@@ -412,7 +408,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
 ### 根因描述
 
-当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gwpasan-detection#section2735718353)后，运行时会对堆内存分配进行采样，并将命中采样的堆对象分配至特殊的受保护内存区域。当程序访问超出对象边界的保护页时，GWP-ASan会捕获该非法内存访问行为，并生成相应的故障日志。
+当应用[GWP-ASan使能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-gwpasan-detection#gwp-asan使能)后，运行时会对堆内存分配进行采样，并将命中采样的堆对象分配至特殊的受保护内存区域。当程序访问超出对象边界的保护页时，GWP-ASan会捕获该非法内存访问行为，并生成相应的故障日志。
 
 ### 问题分析思路
 
@@ -479,12 +475,11 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
    ```
 
    申请内存起始地址为0x5bfb29b000，申请大小为1024字节，随后异常访问地址为0x5bfb29c000，该地址已超出申请内存的右边界3072字节（4096-1024）。因此，本次访问属于距离起始内存块较远的堆内存上越界访问。
-
 3. 分析报错栈，定位触发异常的位置。
 
-   证据3：解析报错栈llvm-addr2line -Cfipe libsample.so 0x93e4，定位到具体业务代码如下图所示，越界访问发生在位置1：
+   证据3：解析报错栈llvm-addr2line-Cfipelibsample.so 0x93e4，定位到具体业务代码如下图所示，越界访问发生在位置1：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/n0Vmp493Twi_WgGdtdzJ0A/zh-cn_image_0000002800685062.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1567ADC9FBD0DCC18A4731703970CC2322D446666F46C58EE99DCA6A78F57D64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J2_r57UfREe2CFqiXxY4Rw/zh-cn_image_0000002807502836.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=6058D1C7A79001C3781374E38DCD08D7C797048A2F3D88CFFA86F2A33BFC8ACC)
 
    malloc(bufferSize)申请了1024字节的堆内存，而buffer的类型为int*。1个int占4字节，因此该内存最多只能存放256个int，合法下标范围为buffer[0]至buffer[255]。代码中使用buffer[bufferSize]，实际访问的是buffer[1024]，对应相对起始地址4096字节的偏移（1024 × 4）。该地址已经超出所申请内存的右边界3072字节，与日志中4096 bytes to the right of a 1024-byte allocation的描述一致。因此，本次问题的根因是将表示字节数的bufferSize直接作为int数组下标使用，造成字节数与元素个数混用，最终触发堆内存上越界访问。
 
@@ -540,12 +535,11 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
    ```
 
    申请内存起始地址为0x5bfb29d000，申请大小为1024字节，然后异常访问地址为0x5bfb29cffc，异常地址位于申请内存起始地址左边界4字节。因此，本次访问属于堆内存下越界。
-
 3. 分析报错栈，定位触发异常的位置。
 
-   证据3：解析报错栈llvm-addr2line-Cfipelibsample.so+0x9460，定位到具体业务代码如下图所示，越界访问发生在位置1：
+   证据3：解析报错栈llvm-addr2line -Cfipe libsample.so+0x9460，定位到具体业务代码如下图所示，越界访问发生在位置1：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/9M6qM6KDTqy2EGzCid9Rlg/zh-cn_image_0000002829084981.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A33F5F56D02632BE332E463781D4846D06A61AB8625CC665DF587592AC4C550)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Dh9VQIubTtS2kWI1iVYT1g/zh-cn_image_0000002807782828.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6B9309AFD28F1620632BBF1BD1FA1D4C2632B5ECC8269ECEFB9BDDADAA0EAF7)
 
    buffer[-1]会访问buffer起始地址之前的一个int。一个int为4字节，因此正好对应日志中的：4 bytes to the left of a1024-byte allocation。
 
@@ -619,8 +613,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
    通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ncywoyRHRDOCXuzaHoKZwg/zh-cn_image_0000002800685054.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBB75ED366C36E47E62B8F81118BF9E85C0223B9A43340636F474A170F36AD96)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/ZOo14cSKSq6aeNaTKnIr4Q/zh-cn_image_0000002835662829.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E32C4644134D3FEF17124B32B99FF141C93D4CFD3C3D267792A17632E003C4)
 3. 结合业务代码，进一步判断越界产生的原因。
 
    程序定义了包含42个char元素的数组，合法索引范围是buffer[0]到buffer[41]，buffer[subscript]试图访问第-1个元素，是栈内存下越界访问。
@@ -679,8 +672,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
    通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/O8yn6FvoSROFGpZkH0S8mA/zh-cn_image_0000002800685056.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F3BAB7B004D9A8AE8A02958134FCC9BAC7AB294C3FBFF4E4475E023E954565)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Y86GdoVrQImlUN2eIPT2vw/zh-cn_image_0000002835942831.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=70AD98C7368E8A3019D12F6D0038026CCECB31EA2B69CBBEDFD8931C6426EDFE)
 3. 结合业务代码，进一步判断越界产生的原因。
 
    程序定义了包含5个有效字母的字符串，合法索引范围是buffer到buffer+5，memcpy()试图写入buffer+6，是栈内存上越界访问。
@@ -766,8 +758,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
    通过解析后的#0帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第306行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/087eHVK_TOy8rSunTUIe0w/zh-cn_image_0000002800525116.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2A5B2CFDDB12D12F3F5D31E766255A6143825A987380BE7AEED5EE284B2FC0)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/72tFrI7jSUKFSmZA0CZW1Q/zh-cn_image_0000002807502838.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4017C1F269B19098CCFD2C2B16D0E9BAE114F30D06C9F777B877E8B372AA5248)
 3. 结合业务代码，进一步判断越界产生的原因。
 
    程序定义了包含42个char元素的数组，合法索引范围是buffer[0]到buffer[41]，buffer[subscript]试图访问第-1个元素，是栈内存下越界访问。
@@ -826,8 +817,7 @@ HWASan依赖ringbuffer记录内存分配栈和报错栈。在高频malloc()/free
 
    通过解析后的#1帧信息可以直观地看出，触发本次内存异常的具体位置为napi_init.cpp文件的第244行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/UR-hH2nXRIyIo0blL0lj7w/zh-cn_image_0000002829084987.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E0AF52D0D562348036FE990FF4F298A06CF38EC54CD4B520917E77A4249806)
-
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/AhOlY6C0QymYUhiIQpR5uA/zh-cn_image_0000002807782830.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C5F0471E0CE012797BE8609788B4FD53804428B335C14580EE95B416E915D5)
 3. 结合业务代码，进一步判断越界产生的原因。
 
    程序定义了包含5个有效字母的字符串，合法索引范围是buffer到buffer+5，memcpy()试图写入buffer+6，是栈内存上越界访问。

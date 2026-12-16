@@ -8,7 +8,7 @@
 
 应用采用分层架构设计，分为三层：UI层、业务逻辑层、原生播放层，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/m1OevzQISIyPmrrfUOWUwQ/zh-cn_image_0000002800526560.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=23113D643D0940C807B7A5AF52442836EB8DF377B6A257BA0297CD007FADC90E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/a6_HbjnYQpa20ltWyfrimg/zh-cn_image_0000002835388181.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC72F29659ADC866765D13D0FF10EABEBCC313692770AE5225C880ED430850A "单击放大")
 
 **UI层**：负责界面展示和用户交互，包括播放器页面、章节列表、歌词显示、控制按钮等组件。
 
@@ -29,7 +29,7 @@
 
 音频播放是听书场景的基础功能，支持播放控制、进度拖拽跳转、设置倍速等操作，播放效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OlAx1eAIQrCOkcugp6FLpQ/zh-cn_image_0000002829206375.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=59578EF4510C1F4CDF5DC756504FB9712B81D94576A12D5FDEB76684AC53B6FD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/XpcbprsRQQSMHsMQw7Am3g/zh-cn_image_0000002806948526.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFFB86884DD5E05C90E986AFF56F40CE0CE54639F2D32A222569E1899C7030B "单击放大")
 
 ### 实现原理
 
@@ -213,7 +213,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在音频跳转时，需要同步刷新内容页面，使页面的内容与音频播放的内容保持一致，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/kihGuYd0SR-By_ZDYjYZCg/zh-cn_image_0000002829206373.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC1A220890A5D1EE3ECEC0FB875FD17081C8D89B9DB0ED185F0229EF1A690EA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zWWnC-YsScKbOJli7xJpVg/zh-cn_image_0000002835388179.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2E1929B4FC617A57288BE8A5422DB4EA62D2E3CE25450D14D2221FD758B3F8 "单击放大")
 
 ### 实现原理
 
@@ -953,7 +953,7 @@ public async stopCasting(): Promise<void> {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键正常拉起应用播放。冷启动效果如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wCJfnF1TQTGaQDLs7wuXdQ/zh-cn_image_0000002800526562.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=72FF7D80D0499F46C3B8DA77DCCC52C3201D7F47EE1ED25296986DBF3D2DE202 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mlyQLsIqRjKx6FaqVOt0eg/zh-cn_image_0000002806948524.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDEF82A8C905B3200D7B01755835BB19F8D479860D4FDBBA3D3D3294A78F8569 "单击放大")
 
 ### 实现原理
 

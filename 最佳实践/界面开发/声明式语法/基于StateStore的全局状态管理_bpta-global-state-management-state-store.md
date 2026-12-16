@@ -20,15 +20,15 @@ StateStore提供了下列功能特性：
 
 **图1**待办列表效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yxRJOlbvRXyqxsixLHo56w/zh-cn_image_0000002829205557.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=927C0393D7E275E4FF99BB587FC419962928E14E85368C6AB5074D279FA737B7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/96tKi1wLQhCXKTf5FV95Gg/zh-cn_image_0000002806947566.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD710F13447E3613C89048012C0D2648C464D6185338019926B39388F07E6A0 "单击放大")
 
 新增和删除功能按钮分别位于两个兄弟组件中。在开发时，父组件需要维护一个listDatas列表，并通过@Link装饰器实现数据的双向同步，从而实现兄弟组件之间的状态同步。删除功能和新增功能逻辑分别由两个子组件处理，但是这两个组件都需要引入与UI渲染无关的listDatas数据，造成了状态与UI的高耦合。使得状态管理变得复杂，难以维护和扩展。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/5LcsBWgST2mX8TfqT5A_2A/zh-cn_image_0000002800685694.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29FD88BD111A20EAC88DA5AC8744781C30F9EF641A92B8AEBFA1A4B97D4CB28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1DTOhMiMT0GtAOgROGOzaw/zh-cn_image_0000002806947562.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=03EE79B11058540A324CA5C5C86A85095245E78778E24166326773DD7C77E0E1)
 
 引入StateStore库后，开发者可以将listDatas数据存储在全局仓库（Store）中，组件从Store中获取数据进行UI渲染，并通过向Store发送事件来更新数据。这样，状态更新逻辑被集中管理，组件无需额外引入状态进行逻辑处理，从而实现了状态与UI的低耦合。组件结构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/p1q2CEN1S_O-o7A7CsH00g/zh-cn_image_0000002829085611.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6830664CCC5C7989DFBADDC27DFA12C3D721C22BA93A5FAE974ED3A14BE2BBEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ZXukNXkHT8WuNumiCUy88g/zh-cn_image_0000002835547197.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B6E72EAD80983E44696007BAD81D9358D520D47CDE408AE6D2DA6648974BEA)
 
 ## 实现原理
 
@@ -44,7 +44,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图2** **运行原理图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/45a2d989TIiQHeIT3K6l_A/zh-cn_image_0000002829085617.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=391F55DA5638A35B562CA83F019DF25E921CE14DC3BE5B14FE8FA829C052E8BB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZAl1bhIfRKSgiKE8d8ZYbA/zh-cn_image_0000002835387231.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A22942F6EDEF2EC1AC9CF63104FDF4FA792590CBF7D90ED94FF873611DAA989C "单击放大")
 
 **核心概念解释**
 
@@ -96,7 +96,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图3** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/V82EULCVRRSaGmoI5BWifQ/zh-cn_image_0000002829205559.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F989635FD24EBF96A14D50D98170A4915E867EAAFCB387CBF60D1B723F78E93E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/vBKtyUNxRW-4U0GrwtUjew/zh-cn_image_0000002807107484.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=75879940D3609442B887C0026372B4BD5AC792DF29CFD434E88809958F05E16B "单击放大")
 
 ### 开发步骤
 
@@ -200,8 +200,8 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
      ```
 
 3. 在UI中使用
-   * 通过getState()拿到Store中的状态数据。
-   * 使用dispatch()派发一个状态更新事件来刷新UI。
+   * 通过getState()方法拿到Store中的状态数据。
+   * 使用dispatch()方法派发一个状态更新事件来刷新UI。
 
    如下例子中：Index组件内，通过getState()方法获取状态数据并绑定UI，通过dispatch()方法触发GetTodoList事件获取全量数据并更新状态；TodoItem子组件中通过dispatch()方法派发一个CompleteTodoItem事件来改变全局状态，将当前项设置为已完成。
 
@@ -280,7 +280,7 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 
 **图4** **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/23P_joijT1KNB7_J0lvsLQ/zh-cn_image_0000002800525750.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F375D5604C0054CDDBF1A6A9BC847EC68907A85FDCC2175988FC8B520815EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/WMchWIyWRfKFrIsvza5WxQ/zh-cn_image_0000002835387227.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=78DFEBF96A60D2FEE7FD6BFA6421B16DEFC7210A09F9704825EB5EC202204DBB)
 
 上图效果图中，用户点击同步数据库按钮，子线程去读写数据库，同时更新进度条。
 
@@ -412,11 +412,11 @@ StateStore基于ArkUI的状态管理特性（[@Observed装饰器和@ObjectLink�
 在本节中，我们将通过日志埋点场景，展示如何利用中间件优雅地扩展状态管理功能。
 
 **图5** **日志效果图**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/sFuUP-o8Qaiy5Uohiq434A/zh-cn_image_0000002800685700.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE68D2815D22A3C73EF2A69A614FCA4AE2D804A1E2E1303731C85E9867E33A8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Zmg6YhvzSnu7YhjrDmqPAw/zh-cn_image_0000002835547203.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88CF7FCE516C165E8CAAC57E334FEB1D6D6FAF0841ED61C0AD87E0EAF125BC4 "单击放大")
 
 **图6** **中间件执行流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/p2j-YF6TQtGMoHuD2VriRA/zh-cn_image_0000002800685696.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=784A40C279820517B0CB313A65E9A2893E593981B4A059037E8CD9B07870DE29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/t6GUFm37QnSkMc8mnYnc0g/zh-cn_image_0000002807107480.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=291A4749E958488257FEC5FC6DBCA85978CDD9A37195A3C0D640C6559D3C0635)
 
 ### 开发步骤
 

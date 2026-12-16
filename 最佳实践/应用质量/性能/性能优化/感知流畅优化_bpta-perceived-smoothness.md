@@ -10,7 +10,7 @@
 
 **图1** 应用响应的两个视角
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/lU59Z2AMShOz0prsavWnaw/zh-cn_image_0000002800783482.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE070107CC920CD87405C96552A6B0F9D02C2346E6C583686264D2A7BE45422A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gTaMooSzQU-87OVRNa5Vsg/zh-cn_image_0000002835942435.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=536C91576517CE6B7A9720D60DC492CAFEC55CF62B9D6666B0EF6069915B36F0)
 
 ## 转场场景动效感知流畅
 
@@ -38,11 +38,11 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 * [Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件设置子组件切换动画时长，即[duration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#duration)属性。
 
-* [页面间转场（pageTransition）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation)设置转场动画时长，即[PageTransitionOptions对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。具体案例可以参考[动画时延场景案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases#section36181326113013)。
+* [页面间转场（pageTransition）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation)设置转场动画时长，即[PageTransitionOptions对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。具体案例可以参考[动画时延场景案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases#动画时延场景案例)。
 
 ## 使用连贯动画使应用快速响应
 
 通过连贯动画，让应用使用者在操作过程中感受到快速响应。
 
-应用识别拖动手势事件时需要设置合理的拖动距离，设置不合理的拖动距离会导致滑动不跟手、响应时延慢等问题。针对此类问题可以通过设置distance大小来解决。具体案例可以参考[减小拖动识别距离](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases#section1116134115286)。
+应用识别拖动手势事件时需要设置合理的拖动距离，设置不合理的拖动距离会导致滑动不跟手、响应时延慢等问题。针对此类问题可以通过设置distance大小来解决。具体案例可以参考[减小拖动识别距离](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-latency-optimization-cases#减小拖动识别距离)。
 

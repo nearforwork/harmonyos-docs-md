@@ -120,7 +120,7 @@ TurboTransProtobuf在跨线程数据传输方面采用了以下优化策略：
 
 ### 开发步骤
 
-1. 配置[引入TurboTransProtobufPlugin和TurboTransProtobuf三方库。](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-high-performance-protobuf-parsing#li139972026192313)依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
+1. 配置引入TurboTransProtobufPlugin和TurboTransProtobuf三方库依赖后，确保在工程根目录下的hvigorfile.ts文件内将sendable属性设置为true：
 
    ```typescript
    import { turboTransProtobufPlugin } from '@hadss/turbo-trans-protobuf-plugin';

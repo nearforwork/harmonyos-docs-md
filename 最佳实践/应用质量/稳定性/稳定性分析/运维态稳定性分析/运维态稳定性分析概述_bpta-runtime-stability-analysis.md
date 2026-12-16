@@ -1,6 +1,6 @@
 # 运维态稳定性分析概述
 
-应用性能监测服务（Application Performance Management Service，简称APMS可查看[业务介绍](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apms-introduction-0000002236333914)）是华为面向鸿蒙应用开发者打造的智能化运维平台，构建了涵盖"故障指标---故障告警---故障分析---质量报告"的全链路质量保障体系，帮助开发者在应用上线后持续监测稳定性与性能表现，实现问题的快速发现、精准定位与高效修复。
+应用性能监测服务（Application Performance Management Service，简称APMS，可查看[业务介绍](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apms-introduction-0000002236333914)）是华为面向鸿蒙应用开发者打造的智能化运维平台，构建了涵盖"故障指标---故障告警---故障分析---质量报告"的全链路质量保障体系，帮助开发者在应用上线后持续监测稳定性与性能表现，实现问题的快速发现、精准定位与高效修复。
 
 本章节聚焦于APMS平台三大核心能力------故障指标、故障告警、故障分析，围绕鸿蒙应用现网最常见的三类稳定性问题：应用崩溃（Crash）、内存泄漏（Memory Leak）、应用冻屏（AppFreeze），沉淀出一系列可落地的分析思路、定位方法与修复策略。能力具体介绍如下：
 

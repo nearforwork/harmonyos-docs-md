@@ -4,7 +4,7 @@
 
 应用市场提交版本时报错"软件包中含有不允许使用的权限"，如何获知是什么权限有问题？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/YqHKO0kUSgSiFSiUq0kohg/zh-cn_image_0000002628554524.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D475A73EF5720B30FC326B6CD2CE75BB39C3A40E65CDB0D2C4496C77557DC9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/YqHKO0kUSgSiFSiUq0kohg/zh-cn_image_0000002628554524.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BB4E6BF053EFDE069ED81418DED6282A2ECB6A490A7E2D0AE72B1DB9BAFFD35 "点击放大")
 
 ## 背景知识
 
@@ -14,11 +14,11 @@
 
 开发者可通过软件包管理页面，点击**报告**，查询详细的检测报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zuteC2Z1QnK3zF6DtUjW2A/zh-cn_image_0000002658913843.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=07DB934AAD5A12BC5D084E1F917CC1701D8603726617AECDCE2EA4E610EE8F89 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zuteC2Z1QnK3zF6DtUjW2A/zh-cn_image_0000002658913843.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2C83D19A942B2C03793EE55A8FC66D5C416B0E2517447D7C516999249CA1F9 "点击放大")
 
 在检测结果页面，鼠标放置或点击修改意见一栏，即可看到详细的修改意见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Ni0341Q3TGaGM5CmJn7L3Q/zh-cn_image_0000002658793901.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6699DA60444D96A81AE414A335443F420AD68F8D8A8BB42961E67D33C118C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Ni0341Q3TGaGM5CmJn7L3Q/zh-cn_image_0000002658793901.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C349ABB7B9BA7E6C581053785929A78A03E652974689C9020F6259E6BF6C473 "点击放大")
 
 ## 分析结论
 

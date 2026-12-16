@@ -49,7 +49,7 @@
 
   效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/oPnhR6TDQAuPKVQ-SWyeag/zh-cn_image_0000002628609224.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B28E42E4B6B7DB43B789281F4EFBA767C9F3320690221143E18D361823F2BF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/oPnhR6TDQAuPKVQ-SWyeag/zh-cn_image_0000002628609224.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2303D30B04D4DCF3E88F44294EA775A9E465A21F07F2B4E29AC9DFE472AC710 "点击放大")
 * Column容器：**垂直布局** （从上到下），通过layoutWeight设置子元素在**垂直方向** 的占比。
 
   ```ts
@@ -83,7 +83,7 @@
 
   效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/31tsD8iBS-23gmUmLr_tsA/zh-cn_image_0000002628769122.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=6690D245EC26010071D3B90449B2797A3D99A784E7ECB7CCA127B8920913E9DF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/31tsD8iBS-23gmUmLr_tsA/zh-cn_image_0000002628769122.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E5791E850A5AC101128ED0EF0F0143C09708C692662CC52618C63A3D5A3EF0 "点击放大")
 
 ## 常见FAQ
 

@@ -43,7 +43,7 @@ struct Dialog {
 
 问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/RaMRYmp4Qq6FG4W1rFXGtg/zh-cn_image_0000002658845073.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03B4D92C161CEE65AA3988EE338F60FCD8FE2DE7DA9F81477CACD6D9B388A5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/RaMRYmp4Qq6FG4W1rFXGtg/zh-cn_image_0000002658845073.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EEB5D6333B1B398A9E3DC8B4F89D114D67CD275F266DC16B7A0DC97966C334 "点击放大")
 
 ## 背景知识
 
@@ -97,7 +97,7 @@ struct Dialog {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vZ5fOWNETICZd32wX5_17Q/zh-cn_image_0000002628765700.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA801F7E2477320A08ACD0AE137A5715B3D919B67FC45C88E9D62CB10FDA36C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vZ5fOWNETICZd32wX5_17Q/zh-cn_image_0000002628765700.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C16D8DDFC9C43D8C70698D115FABAAD218C585FB2515F2A3AF63513A26DF5E "点击放大")
 
 上图中弹窗为白色与蓝色部分（其中白色是弹窗中子组件背景色，蓝色是弹窗背景色），弹窗底部对齐。
 

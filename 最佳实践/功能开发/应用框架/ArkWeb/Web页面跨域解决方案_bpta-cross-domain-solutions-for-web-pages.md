@@ -78,7 +78,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 * 代理请求：在WebView中设置拦截器拦截Web页面发起的跨域请求，使用[rcp（数据请求）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp)代理请求到目标远程服务器。rcp与远程服务器的通信不受浏览器限制，因此可以接收到服务器的响应结果，但将结果传回WebView时仍需配置跨域响应头来解决跨域问题。
 
   **图1**代理请求方案流程图   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/kpAOnVvWSx2EFHjId6guOA/zh-cn_image_0000002829085329.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F19E987EFED4F52BDC01D4E1D05404F88323C4A28DE743F3605E19A2726B080 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yFQAQuAhS2KO-ouVeU2mhQ/zh-cn_image_0000002807107268.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF0001B0ED8F72B8D0A015E52077D2A71FBD1BAD25DACB3F2E24CD32E1235B7 "单击放大")
 
 ### 开发步骤
 

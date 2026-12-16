@@ -22,7 +22,7 @@
 
   首先根据首选项存储的内容进行判断，是否已经申请过持久化权限。若已经申请过，则使用activatePermission唤醒权限，然后操作对应路径下的文件即可。若没有申请过，则首先拉起DocumentViewPicker，获取需要配置持久化权限的文档链接，然后使用persistPermission配置持久化权限。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/k5Jjdqe9Td-FOt3z1QhRnQ/zh-cn_image_0000002659258329.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F82B115F0F0BD639F8CE33A59C522AB98C9AE8ED49AF1E8D9EB2455237F41E1E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/k5Jjdqe9Td-FOt3z1QhRnQ/zh-cn_image_0000002659258329.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91E44CE0CFDDC4680D1D732918A751E21E14CEE50F65C436434E34C8BB819DD "点击放大")
 
   注意：持久化需要申请权限：[ohos.permission.FILE_ACCESS_PERSIST](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionfile_access_persist)，并配置module.json5。
 

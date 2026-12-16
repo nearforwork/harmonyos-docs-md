@@ -4,7 +4,7 @@
 
 应用首次打开弹窗时，弹窗中的内容与按钮发生重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2azWRMNLQAKsLh6XEWQ73Q/zh-cn_image_0000002628602670.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE504CC9CA622C661A4C54E185F023961EA4FC50FDCCE92B8E5CBC3D21977823 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/2azWRMNLQAKsLh6XEWQ73Q/zh-cn_image_0000002628602670.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A00D894E5B76B73F7A008E608E13CE5DB6989243A27117B8CF6B734B954692 "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该问题组件为Dialog组件下的Text组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9mEoyx3IT4m4L3KlEbo5iA/zh-cn_image_0000002658841941.png?HW-CC-KV=V1&HW-CC-Date=20261214T021106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C175092282095C67021C31155563E85E0534DF46BB567D36D5CF12866EAAC6A "点击放大")
+1. 使用DevEco Testing查看问题组件，该问题组件为Dialog组件下的Text组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/9mEoyx3IT4m4L3KlEbo5iA/zh-cn_image_0000002658841941.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C9CF15F0A21C3F24BA109438388E71B37A88889A82431684D6488D876B5CD5F "点击放大")
 
 2. 查看该Dialog组件的设置，Text组件的父组件未设置Scroll滚动条组件，当Text组件的文本内容过多时会溢出Text组件，导致内容重叠。
 

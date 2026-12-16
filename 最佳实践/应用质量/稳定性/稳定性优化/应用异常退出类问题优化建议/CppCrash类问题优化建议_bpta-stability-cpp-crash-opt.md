@@ -18,14 +18,14 @@ void EraseMapItem1(int key)
 ```cpp
 void EraseMapItem2(int key)
 {
-    // 加锁
+    // lock
     std::lock_guard<std::mutex> lock(mutex_);
     appRunningRecordMap_.erase(key);
 }
 
 void FindMapItem(int key)
 {
-    // 加锁
+    // lock
     std::lock_guard<std::mutex> lock(mutex_);
     appRunningRecordMap_.find(key);
 }
@@ -44,7 +44,7 @@ void MainFunc()
     g_list.push_back(xxx);
 }
 
-// 线程1
+// Thread1
 void Thread1Func()
 {
     for (auto &ptr : g_list) {
@@ -52,17 +52,17 @@ void Thread1Func()
     }
 }
 
-// 线程2
+// Thread2
 void Thread2Func()
 {
-    g_list.clear(); // 此处清空list，可能会造成线程1使用g_list时发生崩溃
+    g_list.clear(); // Clearing the list here may cause thread 1 to crash when using g_list
 }
 ```
 
 正确示例：
 
 ```cpp
-// 线程1
+// Thread1
 void Thread1FuncEx()
 {
     std::lock_guard<std::mutex> lock(mutexEx_);
@@ -71,7 +71,7 @@ void Thread1FuncEx()
     }
 }
 
-// 线程2
+// Thread2
 void Thread2FuncEx()
 {
     std::lock_guard<std::mutex> lock(mutexEx_);
@@ -93,7 +93,7 @@ void Checker::Detection(std::string& url)
             }
         }
     );
-    // 这里url变量即将析构
+    // The URL variable here is about to be constructed
 }
 
 bool Checker::DoCheck(const std::string& url)
@@ -115,7 +115,7 @@ void Checker::Detection2(std::string& url)
             }
         }
     );
-    // 这里url变量即将析构，但lambda已经有自己的拷贝
+    // The URL variable here is about to be parsed, but lambda already has its own copy
 }
 ```
 
@@ -143,8 +143,8 @@ if (smartPointer != nullptr) {
 
 ```cpp
 Object* xxx = new Object();
-std::shared_ptr<Object> xxx1(xxx); // xxx1引用计数减为0时析构一次xxx
-std::shared_ptr<Object> xxx2(xxx); // xxx2引用计数减为0时析构一次xxx
+std::shared_ptr<Object> xxx1(xxx); // Construct xxx once when the reference count of xxx1 decreases to 0
+std::shared_ptr<Object> xxx2(xxx); // Construct xxx once when the reference count of xxx2 decreases to 0
 ```
 
 正确示例：
@@ -158,9 +158,10 @@ std::shared_ptr<Object> xxx = std::make_shared<Object>();
 错误示例：
 
 ```cpp
-auto smartPointer = std::make_shared<Object>(); // smartPointer引用计数减为0时析构
+// When the reference count of smartPointer decreases to 0, it decomposes
+auto smartPointer = std::make_shared<Object>();
 auto pointer = smartPointer.get();
-pointer->method(); // 当smartPinter析构后继续使用pointer可能发生crash
+pointer->method(); // Continuing to use the pointer after smartInterp analysis may result in crashes
 ```
 
 正确示例：
@@ -176,9 +177,10 @@ smartPointer->method();
 
 ```cpp
 Object* pointer = new Object();
-std::shared_ptr<Object> smartPointer(pointer); // smartPointer引用计数减为0时析构
-pointer->method(); // 当smartPointer析构后继续使用pointer可能发生crash
-delete pointer; // 主动释放裸指针发生crash
+// When the reference count of smartPointer decreases to 0, it decomposes
+std::shared_ptr<Object> smartPointer(pointer);
+pointer->method(); // Continuing to use the smartPointer after analysis may result in a crash
+delete pointer; // Proactively releasing the bare pointer causes a crash
 ```
 
 正确示例：
@@ -193,16 +195,20 @@ smartPointer->method();
 错误示例：
 
 ```cpp
-static void SignalHandler(int signo, siginfo_t* si, void* context) // 信号处理函数
+static void SignalHandler(int signo, siginfo_t* si, void* context) // Signal processing function
 {
-    char *c = (char*)malloc(10); // 禁止使用malloc，malloc是非异步安全函数
+    // Prohibit the use of malloc, malloc is a non asynchronous secure function
+    char *c = (char*)malloc(10);
+    if (c == nullptr) {
+        return;
+    }
 }
 ```
 
 正确示例：
 
 ```cpp
-static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // 信号处理函数
+static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // Signal processing function
 {
     char c[10] = {0};
 }
@@ -215,14 +221,17 @@ static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // 信号�
 > **malloc是非异步安全函数，因此在信号处理函数中，**
 >
 > 1. 禁止在堆上申请内存
+>
 > 2. 禁止使用STL类对象，比如在堆动态分配内存的string、vector、list、set、map...
+>
 > 3. 调用的外部函数，需确保该函数异步安全，典型非异步安全的getproctid、fgets、fopen...
 
 **异步安全函数列表**
 
 如果可以安全的调用该函数，并且在信号处理程序上文中可以安全的使用，则该函数是异步安全的或异步信号安全的。下表中所列的均为异步安全函数，来自POSIX标准。应用程序可以**在信号处理程序中调用这些异步安全函数**。
 
-|---------------|-------------|-------------------|------------------|
+|异步安全函数| | | |
+|:--------------|:------------|:------------------|:-----------------|
 |_Exit()|fexecve()|posix_trace_event()|sigprocmask()|
 |_exit()|fork()|pselect()|sigqueue()|
 |abort()|fstat()|pthread_kill()|sigset()|
@@ -257,7 +266,7 @@ static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // 信号�
 |fchown()|openat()|sigismember()|wait()|
 |fchownat()|pause()|signal()|waitpid()|
 |fcntl()|pipe()|sigpause()|write()|
-|fdatasync()|poll()|sigpending()|  |
+|fdatasync()|poll()|sigpending()| |
 
 ## 优化建议9：不要传递this指针到其他模块或者线程
 
@@ -268,20 +277,20 @@ static void SignalHandlerEx(int signo, siginfo_t* si, void* context) // 信号�
 ```cpp
 void Object1::Run()
 {
-    startThread_ = std::shared_ptr<std::thread>(new std::thread([this] { // 将this指针传递给其他线程
+    startThread_ = std::make_shared<std::thread>([this] { // Pass this pointer to other threads
         if (this == nullptr) {
             return;
         }
         this->GetInfo();
         // ...
-    }));
+    });
     // ...
 }
 ```
 
 正确示例：
 
-```screen
+```cpp
 class Object2 : public std::enable_shared_from_this<Object2> {
 public:
     void Run();
@@ -295,21 +304,22 @@ private:
 
 void Object2::Run()
 {
-    std::weak_ptr<Object2> weakPtr = shared_from_this(); // 调用shared_from_this捕获this(c++17开始可使用weak_from_this)
-    startThread_ = std::shared_ptr<std::thread>(new std::thread([weakPtr] { // weakPtr传递给其他线程
+    // Call shared_from_this to capture this (starting from c++17, weak_from_this can be used)
+    std::weak_ptr<Object2> weakPtr = shared_from_this();
+    startThread_ = std::make_shared<std::thread>([weakPtr] { // WeakPtr passed to other threads
         auto ptr = weakPtr.lock();
         if (ptr == nullptr) {
             return;
         }
         ptr->GetInfo();
         // ...
-    }));
+    });
     // ...
 }
 
 void MainFuncEx()
 {
-    auto object = std::make_shared<Object2>(); // 必须使用智能指针初始化Object对象
+    auto object = std::make_shared<Object2>(); // Intelligent pointers must be used to initialize Object objects
     object->Run();
 }
 ```
@@ -322,17 +332,17 @@ void MainFuncEx()
 std::string& GetString()
 {
     std::string result = "this is string";
-    return result; // 禁止返回局部变量result的引用
+    return result; // Prohibit returning references to local variable 'result'
 }
 ```
 
 正确示例：
 
-```screen
+```cpp
 std::string GetStringEx()
 {
     std::string result = "this is string";
-    return result; // 返回局部变量的值
+    return result; // Return the value of a local variable
 }
 ```
 

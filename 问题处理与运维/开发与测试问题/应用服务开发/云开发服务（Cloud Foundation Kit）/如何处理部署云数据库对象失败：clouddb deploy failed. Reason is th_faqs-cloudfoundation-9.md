@@ -4,7 +4,7 @@
 
 在DevEco新创建的云数据库对象类型，部署失败"clouddb deploy failed. Reason is the index cannot be modified"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/E2LCecLHT2a-FoneBBQq5w/zh-cn_image_0000002628554626.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EABE2B495EA8083D1C1A563C0B1EC2DCF598102141CB09881CA95B2ABE6C87F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/E2LCecLHT2a-FoneBBQq5w/zh-cn_image_0000002628554626.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A132E8CC4A3300B851C023F5E4E013BFF6FD1576247F354EFC41B76921D95C)
 
 ## 背景知识
 

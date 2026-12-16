@@ -17,10 +17,10 @@ JSVM权限支持小游戏开启系统JSVM的JIT权限，确保WASM格式小游�
 2. 在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"HarmonyOS"。在APP ID列表中找到并点击选择您需要申请权限的小游戏。
 3. 选择"ACL权限"页签，搜索"ohos.permission.kernel.ALLOW_EXECUTABLE_FORT_MEMORY"并申请该权限，申请方式请参照[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138#section156171230179)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UkavXOC5SQ2JUztsQoAjpw/zh-cn_image_0000002748610341.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=57097E5A2D13B14BEB5C888E4AB4CC37CFA5055169126F03295D9D16D69489B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UkavXOC5SQ2JUztsQoAjpw/zh-cn_image_0000002748610341.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=823A4C3AF81450D6A7519AA42FD91C0B48D24112F013B4769BE3A0BAA427EFA4)
 4. 权限申请通过后，请前往"ID、证书和Profile > Profile"页面点击"添加"，申请包含JSVM权限的Profile，申请方式请参考[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/YlbS9TckTg6JUhRL4lMadw/zh-cn_image_0000002718930446.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE694C7D4DDA2B216E45825049895040B6D636BDEBB471DCF1C139B0D740BD16)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/YlbS9TckTg6JUhRL4lMadw/zh-cn_image_0000002718930446.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=170CFC91ED70CA00D49A7CE4DCA3911BB8481B6D99B06D6D783C3A5453021BDB)
 
 ## 存储空间管理服务
 
@@ -36,11 +36,11 @@ JSVM权限支持小游戏开启系统JSVM的JIT权限，确保WASM格式小游�
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入开发者管理页面。
 2. 在左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID"页面，左上角下拉选择"HarmonyOS"。在APP ID列表中找到并点击选择您需要申请权限的小游戏。
-3. 选择"开放能力管理"页签，开始为小游戏申请存储空间管理服务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/4ZPKOmq7RWe3Mgjw59dwxw/zh-cn_image_0000002719090364.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DFC40574C955EF707C284637C1C719E8BD32699C6D9ECDAC7473122B697E011)
+3. 选择"开放能力管理"页签，开始为小游戏申请存储空间管理服务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/4ZPKOmq7RWe3Mgjw59dwxw/zh-cn_image_0000002719090364.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=35AFB75D736F7F3C33DB78BB6C8E855D635D743E2B4C134F0D1DF287C450436E)
 
-4. 搜索"存储空间管理"，点击对应能力后面的"申请"，打开"新建业务申请"窗口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VwkaexMfTpm1w8CGuC_Mww/zh-cn_image_0000002748530265.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=5864F34712FBED207E1299B1763ABA1F2E192B24561F3058F13D8164455D6DDB)
+4. 搜索"存储空间管理"，点击对应能力后面的"申请"，打开"新建业务申请"窗口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/VwkaexMfTpm1w8CGuC_Mww/zh-cn_image_0000002748530265.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF09C481E7DDB722209A12E5D62887911A71E1B79486E61B6E8024C8990AE846)
 
-5. 在"新建业务申请"窗口填写申请信息，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/YxSAcyrsTCCH3ousqOZ-IQ/zh-cn_image_0000002748610349.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E76B104607AC871F717F7EC06FA4F5F04DF81261DA67E7FB730A5247199A5B3)
+5. 在"新建业务申请"窗口填写申请信息，然后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/YxSAcyrsTCCH3ousqOZ-IQ/zh-cn_image_0000002748610349.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=027550D33C1A8BCDAD801A7BFB411A48C81FCD91DCCCB5BDE860FB556106B856)
 
    |配置项|必填/选填|说明|
    |:---|:----|:------------------------------------------------|
@@ -51,15 +51,15 @@ JSVM权限支持小游戏开启系统JSVM的JIT权限，确保WASM格式小游�
    > 说明
    >
    > 大部分游戏当前推荐申请1GB的存储空间。如果您需要申请更大的存储空间，请提供合理的申请原因，运营将会对您提供的申请原因进行严格的审核。
-6. 提交申请后打开互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2WkOUsytQmGxYvMK36TjYw/zh-cn_image_0000002718930444.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDAD3788D5E04015CF8F26FBF2CA38ACFF265F485AEF26B160479539A8C9B6B2)
+6. 提交申请后打开互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2WkOUsytQmGxYvMK36TjYw/zh-cn_image_0000002718930444.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB633DC97E6FF948A5EA8766EFB620BFBDD6E3E8B889CEDF0197AA1C2FAD97A)
 
    返回"开放能力管理"页面，存储空间管理显示"申请中"，1-3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UQ7A92OrTwWhXgq6GPZV4A/zh-cn_image_0000002748610347.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0001A79029D4D13D1AD98B8997F5F37A435360982DA1D62B1E23C96612B068)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UQ7A92OrTwWhXgq6GPZV4A/zh-cn_image_0000002748610347.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9407127A9006CE5B193137F6071AAB10BF6BB52EF9B9A1370063191DE27D82E9)
 7. 申请审批通过后，互动中心将会发送通知给您，同时存储空间管理的能力开关会为您自动开启。如需更改存储空间大小，请点击"申请"重新提交申请。 注意
    >
    > 存储空间管理能力不可关闭。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/HY3IpDoWQ9uGlQC3mVxtrg/zh-cn_image_0000002748610339.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=C53E9EA8C373E2CB9E968779E818AAB19A07BAAD0441E4EC83559EB2971A8BA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/HY3IpDoWQ9uGlQC3mVxtrg/zh-cn_image_0000002748610339.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=635423C195437196F298692F39C124DBEE3985B63E07A7C45DD667A2762A8A24)
 8. 能力申请通过后，请前往"ID、证书和Profile > Profile"页面点击"添加"，申请包含存储空间管理能力的Profile，申请方式请参考[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
 

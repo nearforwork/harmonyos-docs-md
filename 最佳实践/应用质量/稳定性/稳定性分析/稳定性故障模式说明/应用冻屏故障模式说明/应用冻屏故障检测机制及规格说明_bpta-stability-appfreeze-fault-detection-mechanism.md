@@ -21,24 +21,24 @@
 根据应用冻屏触发的原因，系统将应用冻屏划分为4类二级根因，以及17类三级根因，如下表所示：
 
 |一级根因|二级根因|三级根因|
-|:---|:----------------|:---------------------------------------------------------------------------------------------------------------------------|
-|应用冻屏|应用主线程阻塞|[等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section138261239153915)|
-|应用冻屏|应用主线程阻塞|[同步Binder接口调用阻塞](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section715018255107)|
-|应用冻屏|应用主线程阻塞|[对端Binder线程满](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section46121838121717)|
-|应用冻屏|应用主线程阻塞|[同步耗时I/O操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section128357941815)|
-|应用冻屏|应用主线程阻塞|[触发长时间GC](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section192572721819)|
-|应用冻屏|应用主线程阻塞|[触发长时间抓取内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section763875871819)|
-|应用冻屏|应用主线程阻塞|[执行耗时操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#section1137920772012)|
-|应用冻屏|应用主线程繁忙|[频繁等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section15741142111511)|
-|应用冻屏|应用主线程繁忙|[频繁调用Binder接口](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section1249193810202)|
-|应用冻屏|应用主线程繁忙|[频繁执行I/O操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section711018112112)|
-|应用冻屏|应用主线程繁忙|[频繁执行UI操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section6164181919215)|
-|应用冻屏|应用主线程繁忙|[频繁执行特定业务](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section5769184718215)|
-|应用冻屏|应用主线程繁忙|[执行耗时操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#section9745134227)|
-|应用冻屏|ArkWeb GPU进程卡死|[I/O阻塞](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-gpu-freeze#section119813221081)|
-|应用冻屏|ArkWeb GPU进程卡死|[等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-gpu-freeze#section156717367109)|
-|应用冻屏|ArkWeb Render进程卡死|[线程执行繁忙](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-render-freeze#section5119151212336)|
-|应用冻屏|ArkWeb Render进程卡死|[执行耗时JS](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-render-freeze#section7907171716331)|
+|:---|:----------------|:----------------------------------------------------------------------------------------------------------------------|
+|应用冻屏|应用主线程阻塞|[等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#等锁)|
+|应用冻屏|应用主线程阻塞|[同步Binder接口调用阻塞](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#同步binder接口调用阻塞)|
+|应用冻屏|应用主线程阻塞|[对端Binder线程满](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#对端binder线程)|
+|应用冻屏|应用主线程阻塞|[同步耗时I/O操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#同步耗时io操作)|
+|应用冻屏|应用主线程阻塞|[触发长时间GC](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#触发长时间gc)|
+|应用冻屏|应用主线程阻塞|[触发长时间抓取内存快照](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#触发长时间抓取内存快照)|
+|应用冻屏|应用主线程阻塞|[执行耗时操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-block#执行耗时操作)|
+|应用冻屏|应用主线程繁忙|[频繁等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#频繁等锁)|
+|应用冻屏|应用主线程繁忙|[频繁调用Binder接口](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#频繁调用binder接口)|
+|应用冻屏|应用主线程繁忙|[频繁执行I/O操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#频繁执行io操作)|
+|应用冻屏|应用主线程繁忙|[频繁执行UI操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#频繁执行ui操作)|
+|应用冻屏|应用主线程繁忙|[频繁执行特定业务](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#频繁执行特定业务)|
+|应用冻屏|应用主线程繁忙|[执行耗时操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-app-main-thread-busy#执行耗时操作)|
+|应用冻屏|ArkWeb GPU进程卡死|[I/O阻塞](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-gpu-freeze#io阻塞)|
+|应用冻屏|ArkWeb GPU进程卡死|[等锁](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-gpu-freeze#等锁)|
+|应用冻屏|ArkWeb Render进程卡死|[线程执行繁忙](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-render-freeze#线程执行繁忙)|
+|应用冻屏|ArkWeb Render进程卡死|[执行耗时JS](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkweb-render-freeze#执行耗时js)|
 
 ## 日志规格
 

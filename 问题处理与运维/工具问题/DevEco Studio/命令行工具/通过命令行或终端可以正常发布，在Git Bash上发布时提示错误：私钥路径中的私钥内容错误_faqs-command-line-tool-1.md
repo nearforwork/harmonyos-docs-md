@@ -4,7 +4,7 @@
 
 通过命令行或终端可以正常发布，但在Git Bash上发布时出现错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/1q8j7_T0QXevdeXcN8BCkQ/zh-cn_image_0000002624638734.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01E004C7387B5075B6C9F71990F4D4D6FEB83921989A5A5F34A1F53771E20F2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/1q8j7_T0QXevdeXcN8BCkQ/zh-cn_image_0000002624638734.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=11E877F8ECA2E0C231C4F66D4E89B2D745A8B9DBBCBB23233A7A9ED8BC56F42E "点击放大")
 
 **解决措施**
 

@@ -4,10 +4,10 @@
 
 SVG图片在DevEco Studio和浏览器中打开显示为黄色，但是在测试机和DevEco Studio的Previewer上显示为红色。
 
-* DevEco Studio中预览为黄色： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rdyG-przQbyb9wgWGveSFA/zh-cn_image_0000002628408094.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB95589FEF1ADCD80202B6E92FA6647F76261B4C2946A1668A0219842B7D321 "点击放大")
+* DevEco Studio中预览为黄色： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rdyG-przQbyb9wgWGveSFA/zh-cn_image_0000002628408094.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD645B61F31F07106F1FE8C59167D4AEF8D6F01B22ADF3E8C84D7C145713A1F "点击放大")
 
 
-* DevEco Studio的Previewer中渲染为红色： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/rI0iTaxGR-C3eVVW-ShU-Q/zh-cn_image_0000002628567994.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F61100A35DD503C9BDAF337AD49361B7C7EF8A74EC631FDEDC13E56855CE90BF "点击放大")
+* DevEco Studio的Previewer中渲染为红色： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/rI0iTaxGR-C3eVVW-ShU-Q/zh-cn_image_0000002628567994.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE81762226E8C78DDE2E62E393DCBF6D30BAFD6CC70987EB3EE43CC41A65634 "点击放大")
 
   ```screen
   <svg id='vector' xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'>
@@ -24,7 +24,7 @@ SVG图片在DevEco Studio和浏览器中打开显示为黄色，但是在测试�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hhl-xOpYTiif1wCpbghrag/zh-cn_image_0000002658927315.png?HW-CC-KV=V1&HW-CC-Date=20261211T092744Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B19F09F8A841201407099BD2D04D195C35F2DA5A370433031B086194AA548EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hhl-xOpYTiif1wCpbghrag/zh-cn_image_0000002658927315.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5B097C6D50ADEA76EA5EC46B26D47E569FE1BAA0C777AE8045C5C517E5E774 "点击放大")
 
 ## 定位思路
 

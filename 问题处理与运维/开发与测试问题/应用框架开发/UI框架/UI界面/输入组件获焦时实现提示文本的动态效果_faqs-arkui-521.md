@@ -152,5 +152,5 @@ class TextModifier implements AttributeModifier<TextAttribute> {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/1vT8Loc7Q0CLCc_HPKaDyg/zh-cn_image_0000002628391170.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=843598B53E7CD168A2C4C1C7D353C68E8974F3A5773106AA49A3E63A1B8645E6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/1vT8Loc7Q0CLCc_HPKaDyg/zh-cn_image_0000002628391170.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2CF3D63223523E189AAF84F757690C9DC0ED270B527C526A9AE4239BB13589 "点击放大")
 

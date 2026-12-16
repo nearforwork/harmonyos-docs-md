@@ -4,16 +4,16 @@
 
 平行视界是针对应用在未适配[分栏布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout#section11897247142110)的场景下，通过标准化配置实现宽屏、大屏设备分栏显示的系统级兼容方案。开启平行视界并分栏显示时，应用会在一个窗口中同时显示两个页面，默认情况下，两页按1:1平分窗口，如下图所示。从API版本23开始，支持开发者自配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9zwJNHeaQ-eZX1LXxe_p2w/zh-cn_image_0000002829205827.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=8850E5E9AA3D0194B9B642DE55C5C4222F694CFD3F53E12958761A7391BD0215 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oGV06a7dRUG4BR_lBUyMnA/zh-cn_image_0000002835387579.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC6C6BA9B3CA6A20B3490B70AD3BA2DA202E64DA3352B069921C6613E127C948 "单击放大")
 
-平行视界适用于办公、邮箱、IM即时通讯、电商等需要频繁切换页面的应用。当前平行视界支持两种路由模式：导航模式和购物模式。以购物类应用在双折叠上运行为例：
+平行视界适用于办公、邮箱、即时通讯、电商等需要频繁切换页面的应用。当前平行视界支持两种路由模式：导航模式和购物模式。以购物类应用在双折叠上运行为例：
 
 * 导航模式：左侧主页（商品分类页）保持不变，右侧展示所选分类的商品或具体商品详情，后续相关操作均在右侧进行；
 * 购物模式：页面路由跳转时右侧页面始终向左推入，屏幕右侧展示路由栈**栈顶页面** ，左侧展示路由栈**次栈顶页面**。
 
 |路由模式|导航模式|购物模式|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/VX8Pu8KCSkKUfqK9lSOcRw/zh-cn_image_0000002800526014.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF58556FDEFD88C64A0A1A335C32AF9FFC120F8D69A8ECC3A141E8E9FAB1100 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/vaed_Lc9RgGytJQr9LFvmw/zh-cn_image_0000002829205819.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=381AF1190CE94C8BEC7BEF17985BBF7BC8E1FC2A9A67DBE90EBC8C7397718307 "单击放大")|
+|:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/FGyQphP2S86oe0-BrJHYEQ/zh-cn_image_0000002806947924.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA695C5516D219A81AACB5A6E58B89E7E0B9E011A8C199E6E8132477901A0A1C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/l9pF0xh-QdufET6jYdHeuw/zh-cn_image_0000002807107840.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E3E4271A7C881D2696C430B3D02C3DC9C1EEF16E934859FEB4916B492C54445 "单击放大")|
 
 本文面向中高级开发者，在开始学习之前，请完成以下前置操作：
 
@@ -32,13 +32,13 @@
 
 1. 增加配置文件。 在profile目录下创建兼容方案的配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中添加easyGo字段，并指向引用的easy_go.json配置文件。当前仅支持在entry模块下配置，配置后应用级生效。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/4OyLxGdKRNaYVpgJp9FYTA/zh-cn_image_0000002800685968.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E63C6C697941A097B239EC3BA16BB601DDEACA0F50ECF0F202F66C62FE283F4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4LcuMs-hTB6sIRggNHSAYw/zh-cn_image_0000002835547551.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD535DBFB1376A35093F9755394BAD9AB0D550399D464A8A0017A850D70184E "单击放大")
 
 2. 在easy_go.json配置文件中，配置平行视界的相关属性，详情可参考[配置内容说明](#section9181949173215)。
 
 ## 配置内容说明
 
-easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层。第一层配置设备类型；第二层配置对应设备类型下的显示模式。
+easy_go.json是一个标准的JSON对象文件，整体结构分为两层。第一层配置设备类型；第二层配置对应设备类型下的显示模式。
 
 ### 设备类型
 
@@ -81,9 +81,9 @@ routerSplitOptions/navigationSplitOptions内部可包含的字段说明：
 
 |字段名|说明|数据类型|可选|
 |:-------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----|:-|
-|homePage|主页名称，不配置时系统采用默认的策略进行主页识别。 **说明：** 对于Navigation路由，如果将NavDestination做为主页，则配置为NavDestination的name；如果将Navigation首页作为主页，则配置为"navBar"。建议将Navigation实际主页配置为homePage。 对于Router路由，配置为页面绝对路径，由配置文件中pages列表提供，例如"pages/Index"。|字符串|是|
+|homePage|主页名称，不配置时系统采用默认的策略进行主页识别。 **说明：** 对于Navigation路由，如果将NavDestination作为主页，则配置为NavDestination的name；如果将Navigation首页作为主页，则配置为"navBar"。建议将Navigation实际主页配置为homePage。 对于Router路由，配置为页面绝对路径，由配置文件中pages列表提供，例如"pages/Index"。|字符串|是|
 |relatedPage|关联页名称，不配置时没有关联页能力。 **说明：** * 内容的格式和homePage保持一致。 * 必须有homePage才能配置relatedPage。 * 不支持传递参数，建议配置无需动态参数的静态页面作为关联页。|字符串|是|
-|enableReducedContainerSize|是否开启虚拟容器能力，默认值为false。 - false：lpx单位、页面中横向断点、窗口宽度尺寸及屏幕宽度尺寸将使用原始尺寸进行计算。 - true： lpx单位、页面中横向断点、窗口宽度尺寸及屏幕宽度尺寸均使用原始尺寸的缩小比例，按照右侧页面尺寸计算。 **说明：** * 开启后在平行视界分栏时，整个应用内生效。 * 平行视界退出分栏时（如：进入全屏页）自动失效。 * 配置窗口分屏支持平行视界时，屏幕宽度尺寸将使用原始尺寸进行计算。|布尔值|是|
+|enableReducedContainerSize|是否开启虚拟容器能力，默认值为false。 - false：lpx单位、页面中横向断点、窗口宽度尺寸及屏幕宽度尺寸将使用原始尺寸进行计算。 - true：lpx单位、页面中横向断点、窗口宽度尺寸及屏幕宽度尺寸均使用原始尺寸的缩小比例，按照右侧页面尺寸计算。 **说明：** * 开启后在平行视界分栏时，整个应用内生效。 * 平行视界退出分栏时（如：进入全屏页）自动失效。 * 配置窗口分屏支持平行视界时，屏幕宽度尺寸将使用原始尺寸进行计算。|布尔值|是|
 |fullScreenPages|支持全屏显示的页面数组，跳转到数组中的页面时，退出分栏显示。默认值为空数组。 **说明：** 数组中每一项内容的格式和homePage保持一致，且不能和homePage、relatedPage重复。|字符串数组|是|
 |supportLandscapeFullscreen|应用主动请求横屏时是否全屏显示，默认值为true。 - true： 当应用主动请求横屏时，会退出分栏全屏显示。 - false： 当应用主动请求横屏时，仍然保持平行视界效果。|布尔值|是|
 |dialogSupportSplit|Dialog是否支持分栏显示，默认值为true。 - false：弹窗居中显示。 - true：弹窗在右半屏显示。|布尔值|是|
@@ -100,8 +100,8 @@ routerSplitOptions/navigationSplitOptions内部可包含的字段说明：
 navigationSplitOptions中可额外包含如下几个字段：
 
 |字段名|说明|数据类型|可选|
-|:-----------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---|:-|
-|homeNavigationId|分栏Navigation的[id](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-component-id#id)（组件通用属性），不配置时使用最外层Navigation进行分栏。 推荐开发者配置为做全局路由的Navigation的id，如果配置为其他Navigation，可能会导致布局异常。|字符串|是|
+|:-----------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---|:-|
+|homeNavigationId|分栏Navigation的[id](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-component-id#id)（组件通用属性），不配置时使用最外层Navigation进行分栏。 推荐开发者配置为全局路由的Navigation的id，如果配置为其他Navigation，可能会导致布局异常。|字符串|是|
 |disablePlaceholder|是否隐藏占位页，默认值为false。 - false：不隐藏占位页。 - true：隐藏占位页。|布尔值|是|
 |disableDivider|是否隐藏分割线，默认值为false。 - false：不隐藏分割线。 - true：隐藏分割线。分割线隐藏后，splitDividerColor字段失效，不显示分割线颜色；isDraggable字段失效，分割线不可拖拽。|布尔值|是|
 
@@ -161,7 +161,7 @@ splitDividerColor内部字段说明：
 2. Navigation路由下，为通用设备配置平行视界效果。
    * 通过common为通用设备配置平行视界效果。
    * 将wideWindowMode及squareWindowMode字段设置为"navigationSplit"，代表应用路由由Navigation组件实现。
-   * 配置navigationSplitOptions字段，按需设置主页、关联页、全屏页、路由模式等字段。在平板/三折叠等长方形窗口下设置左右屏幕比例为1：2，在双折叠等方形窗口下设置左右屏幕比例为1：1。
+   * 配置navigationSplitOptions字段，按需设置主页、关联页、全屏页、路由模式等字段。在平板/三折叠等长方形窗口下设置左右屏幕比例为1:2，在双折叠等方形窗口下设置左右屏幕比例为1:1。
 
    ```json
    {
@@ -239,7 +239,7 @@ splitDividerColor内部字段说明：
 
 |场景|同时配置主页和关联页|只配置主页|
 |:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/tcvN71MEQc2zm67X096Z3Q/zh-cn_image_0000002829085885.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9006FCF74A76ECE30E41A08313D60F9F325914D6C651D8597053302B1DA49C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uoHioPm9SlO3plTI6k-drA/zh-cn_image_0000002829205821.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E285FB20B82F41A60C44FFB8EE33E32560A6A1310E915DC3E4119B6F5A2DEC "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LzYaGXWCTPy5RmbGdRAGrg/zh-cn_image_0000002835387581.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C43B257A6840CAFFEF389C182C382EB0898F00DFF386887B615A1122E570F51 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cYohSjnySKGOwUY8rEE-Cg/zh-cn_image_0000002807107832.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6DF2F8AF3349940CEAD8FD11E702B2A3022766F22FACE7284BC3EFF5DDA9F93 "单击放大")|
 
 **实现原理**
 
@@ -270,7 +270,7 @@ splitDividerColor内部字段说明：
 
 购物类应用中，用户浏览路径通常层层深入，即从商品分类进入商品列表进行筛选比较，最终进入商品详情页完成商品挑选。相比左侧主页保持不变的导航模式，在购物模式下，页面路由跳转时右侧页面始终向左推入，屏幕右侧展示路由栈栈顶页面，左侧展示路由栈次栈顶页面，更贴合"层层深入、随时回退"的浏览体验。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/wOYieuxCRCC2m9b7KcgcsQ/zh-cn_image_0000002800526022.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A012CD0BBEE408F549D26D1BDC6344E2DFD4BE6F7F33FFEB1FB1F9781BB284A4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/taVyXG1jQVODxCnFWGLEBw/zh-cn_image_0000002807107834.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4B7EA1AFE1F52D2AA46E099082965C9D2E16D1C06F164B3E34E3DE7169F21C "单击放大")
 
 **实现原理**
 
@@ -302,7 +302,7 @@ splitDividerColor内部字段说明：
 
 购物模式下，页面路由跳转时右侧页面始终向左推入，屏幕右侧展示路由栈栈顶页面，左侧展示路由栈次栈顶页面。但是由于某些页面（如地址编辑页）属于临时编辑操作，将此类页面固定在右侧显示，左侧分栏内容保持不变，交互体验更连贯。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/_sW-P9ixQvuw8ffwowVj0Q/zh-cn_image_0000002800526012.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B2E1598A78E566BC5BE7C709202620A4D6C1D10274D56AA38CE0F911BFCF61 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/R3MULFanSguCP5rJSn1QVQ/zh-cn_image_0000002835547555.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=237C5C33DBE14758DDFE7AD3EB5622713386C6F5123F812B63B818F05F995771 "单击放大")
 
 **实现原理**
 
@@ -334,7 +334,7 @@ splitDividerColor内部字段说明：
 
 在商品详情页，为清晰呈现商品细节，点击商品图片后，需将图片全屏展示。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LQyh2KpISgq48Ati4K7H6w/zh-cn_image_0000002800685974.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=068F5DA919BF9E3060623E0BA0BDA5B11DF1EA543929B2883A0263BB4FBF28CB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/eN-O_89rSOyoGxaNkdX4KQ/zh-cn_image_0000002807107836.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7FD701228DC7C6CE02926683BE890357D45493295AA4F5CE4177AE98147AD3 "单击放大")
 
 **实现原理**
 
@@ -364,7 +364,7 @@ splitDividerColor内部字段说明：
 
 在商品详情页中，"参数对比"、"配置表"类图片往往需要横屏展示，以解决竖屏模式下文字过小等问题。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YNTlUNEsSpqf1TcO__guEQ/zh-cn_image_0000002800526016.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC45E7E9152FB7F2441C692B80AE02BA1652172A505CB56D56AED9D9D25D84A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/_tFex9A3Rvm9JDfOI1d3fQ/zh-cn_image_0000002806947918.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF30051FF17C72BAF10C9BE84ADA9AFB635729365035C221E00318485B9D914 "单击放大")
 
 **实现原理**
 
@@ -414,7 +414,7 @@ splitDividerColor内部字段说明：
 
 在平板或三折叠三屏态（G态）等大屏设备上，当应用已进入平行视界分栏显示（左侧主页、右侧商品详情页）时，若用户希望在浏览商品详情的同时，打开其他页面进行比价、查询物流等操作，可以在商品详情页顶部提供分屏入口。用户点击后以主窗口形式进入系统窗口分屏，并在分屏窗口中继续保持平行视界效果，实现应用内的多任务体验。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9aFE7RGsScSpPyqsaQ5dWg/zh-cn_image_0000002829085873.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D7383ABAEA40B4273568F59B9D6CD31A5EA95AAB6A59135357875A3C885155 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/mqqTmwcZRzq6Mk08F2BHdw/zh-cn_image_0000002835547557.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5251C42953768C187C8ED739FA02DDC8DC3C1E25019C91C357201C8BF48734 "单击放大")
 
 **实现原理**
 
@@ -484,7 +484,7 @@ splitDividerColor内部字段说明：
 
 开启平行视界并分栏显示时，页面内的元素超出页面范围，导致被截断，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/cfW7lZK_Q9iXbESDu5fopQ/zh-cn_image_0000002829205823.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCD6912891DDFC2B18B98E9B29AEDAB15B08BBC6F352465A7BB3B1F4FB63BE8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/YC0-eVSUTLCkjvTl7wURuw/zh-cn_image_0000002806947922.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EF9D15C239356D904B7864571033AB8BE7B611FA1D51727B43E77E8EFE01FE "单击放大")
 
 **原因分析**
 
@@ -508,9 +508,9 @@ splitDividerColor内部字段说明：
 
 **问题描述**
 
-左右两个分栏页面中，同一资源只在一页面中显示，如下图所示：
+左右两个分栏页面中，同一资源只在一个页面中显示，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/4e9tGCDrT--PN-ZngM_JYQ/zh-cn_image_0000002829205815.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=09632F89245998B3FD9A81CD06BAB99078B2E1EFD616BA07BEA48A875F807CE8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/kG7MPB32TuGjGzxXGVstWg/zh-cn_image_0000002835387585.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C06397C0367C502FA527F9B29AC36211B94D9D347E6120842C31641C37774A "单击放大")
 
 **原因分析**
 

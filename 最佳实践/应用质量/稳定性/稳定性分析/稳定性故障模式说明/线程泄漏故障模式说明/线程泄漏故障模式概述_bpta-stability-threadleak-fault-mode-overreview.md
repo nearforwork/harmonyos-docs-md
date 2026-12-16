@@ -27,13 +27,13 @@
 
 在shell命令行或应用代码中读取/proc/self/status：
 
-```screen
+```text
 cat /proc/self/status | grep Threads
 ```
 
 开发者执行命令后得到应用进程中线程的数量：
 
-```screen
+```text
 Threads:        39
 ```
 
@@ -56,10 +56,8 @@ Threads:        39
 
 开发者可以通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)获取到本次系统管控的线程维测信息。应用触发线程泄漏故障后，通过HiAppEvent收到如下hiappevent.event.RESOURCE_OVERLIMIT事件回调，其中resource_type的值为thread，其余更详细的故障参数可通过[params字段说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-resourceleak-events#params字段说明)进一步了解。
 
-```screen
-HiAppEvent eventInfo.domain=OS
-HiAppEvent eventInfo.name=RESOURCE_OVERLIMIT
-HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"params":{"app_running_unique_id":"13544159712879771749","bundle_name":"com.example.dfx_test","bundle_version":"1.0.1","external_log":["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1784269276384_15802.log"],"level":"warning","log_over_limit":false,"pid":15802,"resource_type":"thread","thread":{"num":1241},"time":1784269276371,"uid":20020212}}
+```text
+HiAppEvent eventInfo.domain=OS HiAppEvent eventInfo.name=RESOURCE_OVERLIMIT HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"params":{"app_running_unique_id":"13544159712879771749","bundle_name":"com.example.dfx_test","bundle_version":"1.0.1","external_log":["/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_1784269276384_15802.log"],"level":"warning","log_over_limit":false,"pid":15802,"resource_type":"thread","thread":{"num":1241},"time":1784269276371,"uid":20020212}}
 ```
 
 ### 订阅应用终止事件
@@ -73,7 +71,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"RESOURCE_OVERLIMIT","eventType":1,"p
 
 以ResourceLeak(ThreadLeak)管控原因为例，会收到应用终止事件，示例如下：
 
-```screen
+```text
 HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":{"app_running_unique_id":"4861316576349011847","bundle_version":"1.0.1","foreground":false,"reason":"ResourceLeak(ThreadLeak)","time":1783932252439}}
 ```
 
@@ -94,7 +92,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 
 线程泄漏的运维态维测日志仅包含线程基础日志，如果需要进一步定位到代码行，可以参考以下方法获取线程调用栈日志进行下一步分析：
 
-* 应用自行通过[线程数量获取方式](#section2077483014414)监控线程数量，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集线程泄漏调用栈日志。
+* 应用自行通过[线程数量获取方式](#线程数量获取方式)监控线程数量，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集线程泄漏调用栈日志。
 * 通过用户描述或流水日志等手段推测故障复现路径后，使用DevEco Studio中Profiler工具的Allocation功能抓取相关线程调用栈日志，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。
 
 ## 运维态问题分析方法
@@ -102,9 +100,10 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 ### 线程泄漏基础日志分析方法
 
 1. 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)，开发者在沙箱中接收到维测日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+
 2. 线程泄漏维测日志的"summary"字段记录了发生泄漏时进程内的线程总数，开发者可依据该进程实际使用的线程数量，评估线程泄漏严重程度。
 
-   ```screen
+   ```text
    summary: XXXX
    ```
 
@@ -112,21 +111,21 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 
    * 页面切换信息如下所示：通过APP_PAGE_HISTORY_INFO信息获取应用近20次页面切换信息，初步分析可能导致线程泄漏的业务场景。
 
-     ```screen
+     ```text
      *****************************
      APP_PAGE_HISTORY_INFO
-       15:04:19.740 :enters foreground
-       15:04:18.546 :leaves foreground
-       15:04:15.931 /ets/pages/threadleak
-       15:04:12.556 :enters foreground
-       15:04:00.083 :leaves foreground
-       15:03:57.669 :enters foreground
+     15:04:19.740 :enters foreground
+     15:04:18.546 :leaves foreground
+     15:04:15.931 /ets/pages/threadleak
+     15:04:12.556 :enters foreground
+     15:04:00.083 :leaves foreground
+     15:03:57.669 :enters foreground
      *****************************
      ```
 
    * Top10泄漏线程信息如下所示：通过Top 10 Thread Name信息，可初步定位线程泄漏时Top占用的线程和对应的线程数量。
 
-     ```screen
+     ```text
      Top 10 Thread Name:
      913	process1
      3	gpu-work-client
@@ -138,17 +137,16 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 
    * 线程启动信息如下所示：通过线程启动信息获取线程创建时间，结合hilog流水日志进一步分析执行的业务。
 
-     ```screen
+     ```text
      ======================================================
      tid	thread_name	start_time(jiffies)
-     221	process1	4688297
-     240	IPC_3_4318	3081382
-     ......
+     221	process1	   4688297
+     240	IPC_3_4318	3081382 ......
      ```
 
 4. 日志留存了采样时间点的线程栈快照如下所示：通过快照数据即可判定线程此时的运行状态，日志中的__pthread_cond_timedwait表示线程正在等待唤醒。开发者可结合业务流程，按照线程创建调用链路追溯，定位线程泄漏的具体位置。
 
-   ```screen
+   ```text
    ======================================================
    Result: 0 ( no error )
    Timestamp:2024-06-27 03:45:20.000
@@ -162,22 +160,26 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
    #03 pc 000000000024654c /system/lib64/platformsdk/xxx.so(mindspore::Worker::WaitUntilActive()+204)(534ce78b66262dc14658c35fa018662f)
    #04 pc 000000000023da14 /system/lib64/platformsdk/xxx.so(mindspore::ActorWorker::RunWithSpin()+256)(534ce78b66262dc14658c35fa018662f)
    #05 pc 000000000023edb0 /system/lib64/platformsdk/xxx.so(void* std::__h::__thread_proxy[abi:v15004]<std::__h::tuple<std::__h::unique_ptr<std::__h::__thread_struct, std::__h::default_delete<std::__h::__thread_struct>>, void (mindspore::ActorWorker::*)(), mindspore::ActorWorker*>>(void*)+60)(534ce78b66262dc14658c35fa018662f)
-   #06 pc 00000000001baac0 /system/lib/ld-musl-aarch64.so.1(start+236)(98dc7600a0fc62125e291b93ca336154)
-   ......
+   #06 pc 00000000001baac0 /system/lib/ld-musl-aarch64.so.1(start+236)(98dc7600a0fc62125e291b93ca336154) ......
    ```
 
 ### 线程泄漏调用栈日志分析方法
 
-开发者通过[线程泄漏调用栈日志获取方法](#section2975173711173)获得线程泄漏调用栈日志，将调用栈日志导入DevEco Studio的Profiler工具中，分析其中可疑的线程调用栈，排查可疑线程泄漏点，操作步骤如下：
+开发者通过[线程泄漏调用栈日志获取方法](#线程泄漏调用栈日志获取方法)获得线程泄漏调用栈日志，将调用栈日志导入DevEco Studio的Profiler工具中，分析其中可疑的线程调用栈，排查可疑线程泄漏点，操作步骤如下：
 
 1. 单击下图1处，导入线程泄漏调用栈日志。
+
 2. 单击下图2处选择Threads泳道。
+
 3. 单击下图3处Call Trees查看线程申请调用栈。
+
 4. 单击下图4处选择Created & Existing，筛选申请并且未释放的线程及其调用栈。
+
 5. 将抓取的线程栈按照Count列排序，筛选出申请次数异常的线程及其调用栈，如下图5、6处框选内容。
+
 6. 结合调用栈对代码进行分析，找到泄漏原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/mJLwsKpbQ7ODnb7v0pdsdw/zh-cn_image_0000002800686414.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B85CEF27711C7C64DDA3109BBFE81B565F92F849A6CCD6B16A4A08D5C791977 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/a7DoUvLFSnOMMt6FxQPcJQ/zh-cn_image_0000002835662919.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0BF4BB585670E8EB617325CA258853D0C47B723FC3C930E972340D55681451)
 
 ## 开发态问题分析方法
 
@@ -187,7 +189,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 
 * [hidumper](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidumper)：在分析线程泄漏问题的过程中，开发者可以使用[查询fd及线程信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidumper#查询fd及线程信息)中的 "hidumper -p <pid> --thread -v"命令获取指定进程的线程使用情况，辅助问题定位。
 
-  ```screen
+  ```text
   # hidumper -p 48469 --thread -v
   Thread num: 32
   Top 10 Thread Names:
@@ -201,12 +203,12 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
   1       OS_IPC_0_48663
   1       OS_AppEvent_Ls
   1       OS_IPC_2_48666
-  tid     thread_name     start_time
+  tid     thread_name      start_time
   48469   example.dfx_test 2363475
-  48663   OS_IPC_0_48663  2363555
-  48664   OS_IPC_1_48664  2363555
-  48665   OS_DfxWatchdog  2363555
-  48666   OS_IPC_2_48666  2363557
+  48663   OS_IPC_0_48663   2363555
+  48664   OS_IPC_1_48664   2363555
+  48665   OS_DfxWatchdog   2363555
+  48666   OS_IPC_2_48666   2363557
   ......
   ```
 
@@ -227,11 +229,11 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
    * 单击图1处选择监控应用进程，单击图2处选择Allocation功能，单击图3处创建Session。
    * 单击图4处过滤泳道按钮，单击图5处选择System Resources泳道。
    * 单击图6处开始执行录制。
-   * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ltHSgmTaScmCwsl2cOCpkA/zh-cn_image_0000002800526462.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE658E1E9EAE3342080AE92F2372D3C0A71D92F1C4C02A320F7F225CDC32A35 "单击放大")
+   * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。
 
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dZYcWQhdTmWJ36xE7zxYpQ/zh-cn_image_0000002835942921.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB26429A597498A9DA7EA01A82985671AF82AD8C08007CD5672ABD788A921CC5)
 2. 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/QTuIRB1-SGuViN33BHcqmg/zh-cn_image_0000002829086329.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A038E3987A50EC41DE84108E7F743DF08E4A3E96123CC18DFC4AFB1E253E45 "单击放大")
-
-3. 最后，发现线程数量异常，通过结合[线程泄漏调用栈日志分析方法](#section19835127163117)定位线程泄漏点。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/of8Sp9hJQVm0Jy7qVXjzIA/zh-cn_image_0000002807502928.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0CD592371A71C23EE4A96FFC148D0BB0B3640D08BCE989AD56FB96797FCD1A)
+3. 最后，发现线程数量异常，通过结合[线程泄漏调用栈日志分析方法](#线程泄漏基础日志分析方法)定位线程泄漏点。
 

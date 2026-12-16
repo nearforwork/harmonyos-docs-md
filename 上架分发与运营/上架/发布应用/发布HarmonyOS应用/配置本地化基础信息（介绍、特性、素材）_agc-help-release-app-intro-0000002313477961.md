@@ -7,9 +7,9 @@
 3. 左侧导航选择"应用上架 > 版本信息"下待发布的版本。
 4. 进入"可本地化基础信息"区域，选择配置的语言。 "语言"栏将展示您在"应用信息"中配置的语言类别。此处仅支持切换语言，不支持新增或删除语言。如果没有为所有语言配置相应的信息，则将使用默认语言配置的内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/gIBWg2v8T4ah92Li-zvqZQ/zh-cn_image_0000002748529543.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5465D1D9748551DEA1B8FD68EB0A46ACBC709E557B9735B32D76F07321F996)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/gIBWg2v8T4ah92Li-zvqZQ/zh-cn_image_0000002748529543.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE935C412F8D6E82AA9E6B43FF70497FB5C94E886BC1C2B486CAD560D8B9E2B1)
 
-5. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XUR7PBsjQ-Grl29QcfgKwQ/zh-cn_image_0000002718929714.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B534AEEE216018645AD3D9BF8146B9CE9B90793DDEBE2C6FD35891AA25891A)
+5. 填写应用介绍、应用一句话简介、新版本特性。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XUR7PBsjQ-Grl29QcfgKwQ/zh-cn_image_0000002718929714.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFC7D4F5FD3FC5799F211C8AB61A8D4D6754E4BE35C1E8711C53465CF71B26EE)
 
    |参数|必填/选填|说明|
    |:------------|:----|:------------------------------------------------------------------------|
@@ -21,5 +21,5 @@
    > * 运动手表和智能手表共用一套素材，统一在"手表"页签上传。
    > * 智慧屏设备素材请在"大屏"页签上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/XLhgbSF9QoqvI89A9cr7MA/zh-cn_image_0000002748529541.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E7876DB0AE7FD3BEBD542AB61C097FCC331AFF9298E15711ECB6A6CA66859C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/XLhgbSF9QoqvI89A9cr7MA/zh-cn_image_0000002748529541.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D411F9B5430627542ABDDC29E62E5A1FDA930A94E5E5FBAC58EBBF7E8AD15D84 "点击放大")
 

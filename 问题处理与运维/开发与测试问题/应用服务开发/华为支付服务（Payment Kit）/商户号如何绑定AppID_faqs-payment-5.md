@@ -3,7 +3,7 @@
 ## 问题现象
 
 1. 华为支付配置过程中，商户号如何与AppID进行绑定？
-2. 登录华为支付商户平台后，商户中心没有证书管理和AppID管理的选项，如何解决？ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/j0vPJ-QVS9KxbfEqYfjqGQ/zh-cn_image_0000002658793791.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=079E067FB4C6DCF1EFFECA47519CC05BE79945240FE11893CA0601B6DB87D3BB "点击放大")
+2. 登录华为支付商户平台后，商户中心没有证书管理和AppID管理的选项，如何解决？ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/j0vPJ-QVS9KxbfEqYfjqGQ/zh-cn_image_0000002658793791.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B336EE08C92672D79795217F353BC2ECB843E0FB782E4FF7083B9B39F618099 "点击放大")
 
 ## 背景知识
 
@@ -24,5 +24,5 @@
 
    重新入网步骤：华为账号登录华为支付商户平台后在弹框右上角选择新商户入网申请完成后才可以[上传商户证书](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-certificates-config#上传商户证书)，具体如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/vBdCofsFSBqUrwju8_KzaA/zh-cn_image_0000002628394524.png?HW-CC-KV=V1&HW-CC-Date=20261211T092741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0167660BB98FA8A981EC9C0AB357965352AE75487C1CF8CF770469ACBB678D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/vBdCofsFSBqUrwju8_KzaA/zh-cn_image_0000002628394524.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0B59C89B2820719E280057BEFDF5CD943A9D08FB40C697A54BD80BE4E08C37 "点击放大")
 

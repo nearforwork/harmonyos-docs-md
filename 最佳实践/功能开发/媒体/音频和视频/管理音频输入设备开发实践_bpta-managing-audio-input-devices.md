@@ -19,7 +19,7 @@
 
 在开始录制音频之前，获取系统的输入设备信息并展示；当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/hpX7IUOFS0GkctF_vvplAw/zh-cn_image_0000002829086231.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A9D09590B1F5A6B4680A1F369F69032D09F07C6DAD0C1F20C09B786F0FFD5EC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/b8wLF534SEKL7C9O2pQZsA/zh-cn_image_0000002807108232.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0724639CCD00884A036BE2558849777913A55D8490AFEB8C972A4A7F43C9A400 "单击放大")
 
 ### 实现原理
 
@@ -176,7 +176,7 @@
 
 音频流类型对输入设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输入设备。例如音频流类型是SOURCE_TYPE_MIC时，系统使用内置麦克风作为音频输入设备。如果默认的输入设备不符合使用需求，应用可以调用相关接口进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6iOnHfHNTXuERDOQVpAJDQ/zh-cn_image_0000002800526360.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50E751173F66CE520D647A77360DA89255C6101E9C18D8202F66D3137552153 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/zGvo0tlfS6KNa2yDJzXS2Q/zh-cn_image_0000002835387987.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3950565077444A5615E4FC6A64B7B75E7B8F8FF931DE641CD74ACD26C9194B38 "单击放大")
 
 ### 实现原理
 
@@ -184,7 +184,7 @@
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/bqXTzQ2EReq4vAT8RbOGhA/zh-cn_image_0000002829086227.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDBA357AA19D100D00DBA1291F9F11D2B0019286F93CBF3854EEFF92D27685DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/evPwXIXNQwyq_TSbFo4j3A/zh-cn_image_0000002835547961.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7518306F19372AE3FD16FF683F29AED95E30EB033A033F960E30909B0AD5E0)
 > 说明
 >
 > 在语音通话场景下，由于输入设备跟随当前输出设备，因此使用AudioSessionManager的API无法切换输入设备。
@@ -276,7 +276,7 @@
 
 在PC设备上，通过系统提供的录音设备选择组件[AVInputCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avinputcastpicker#avinputcastpicker)切换音频输入设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/FDLaSVGYSMaKA6G5rI9v4w/zh-cn_image_0000002800686312.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=3630E22CC95E3774EE8D7F41FCBDC0192D26198F4E89CEA8DCE2D0B6D40F8462 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/enb1jzfoQrmigLSOBT_uNg/zh-cn_image_0000002807108234.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE026D4D5CFE6B81A45F9F2A13153B39A753D27FA5A9E2A283249E999BDEB9D "单击放大")
 
 ### 实现原理
 
@@ -310,7 +310,7 @@
 
 当系统因音频输入设备上下线、用户主动切换设备、设备抢占或设备选择策略变更等导致音频流输入设备变更时，应用可以根据需要做出对应的处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hD2a6YxIT5qqgPhE4_8AYA/zh-cn_image_0000002800686314.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19DD2064FF751CF5B210BFD65E06CE23B0BD9A858719CE0DBCC70EBDCFBA361 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vZ0TKtdFQKmejcX0U3oHuA/zh-cn_image_0000002835547963.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD553637E59978DEBE6775311C964109A2ED8D8C91505B74684B010E0AD06F9 "单击放大")
 
 ### 实现原理
 

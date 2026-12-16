@@ -6,13 +6,13 @@
 
 问题现象1（注册字体失败）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/L_SVxE-wRb-sAl9GxFsZ1g/zh-cn_image_0000002628553252.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A3F09AB02F10ECDC02313FDACF137AAF8EFB5429B7296A2352D3AB7045DD70 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/L_SVxE-wRb-sAl9GxFsZ1g/zh-cn_image_0000002628553252.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE035253551F743F823BC311B5732B615E0B77E8874AA5316ADC0C1797564DF "点击放大")
 
 问题现象2（字体显示与字体资源文件中的字形显示不一致）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QcPbABSzQ6uzve-9ZsHsFA/zh-cn_image_0000002658912565.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10A9421C2D7E49930717A1E582E3D65AA4062958BC7C2C61A761641051DF1AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QcPbABSzQ6uzve-9ZsHsFA/zh-cn_image_0000002658912565.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=44424E36428F517B2440F1F93595F0E24B9E78D8BA9054D12CD9BB6FFAD32074 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OnAk6TKSQ2iRUWtEGxz2Rg/zh-cn_image_0000002658792627.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD0E1BAD93657EFA600B74A525985C436BE176BCB2B82F48BA2F35CF5D84110 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OnAk6TKSQ2iRUWtEGxz2Rg/zh-cn_image_0000002658792627.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=259A7E49FE147109BBC88399EBE5941272F5F412E42445384F443DF74A933D7F "点击放大")
 
 问题代码如下：
 
@@ -82,9 +82,9 @@ struct Index {
 
 字体显示异常可能的原因有三类：
 
-1. 字体资源异常：字体资源文件存在问题，如不存在对应的字体，会导致字体不显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/STbEAlbEQnCLKdGGCYU1OQ/zh-cn_image_0000002628393366.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71238CB4DB29F72CCC60FB2A6AC8A2A766B7DD3A1E1A06B3B00219143147597 "点击放大")
+1. 字体资源异常：字体资源文件存在问题，如不存在对应的字体，会导致字体不显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/STbEAlbEQnCLKdGGCYU1OQ/zh-cn_image_0000002628393366.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD5059057D5F723C3DD4BC64AC8D86634F1222DBC6BD77CEBBBCCE04A0591F0 "点击放大")
 
-2. 字体引擎注册字体异常：注册字体失败。特别需要注意的是，注册字体使用的名称需要唯一。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/dhmTNd-bRs2rtWCASQpNRQ/zh-cn_image_0000002628553256.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=3259894A94CD07519733BBE24A7C4804E7BB4D6EB6FE5D219CAC57394643F11F "点击放大")
+2. 字体引擎注册字体异常：注册字体失败。特别需要注意的是，注册字体使用的名称需要唯一。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/dhmTNd-bRs2rtWCASQpNRQ/zh-cn_image_0000002628553256.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7838A7FB2BF79425E31F694C3A5B346968C20000266D4994A0DF457D6B93E3B7 "点击放大")
 
 3. 代码逻辑使用不当导致的异常：例如时序问题、使用了错误的Unicode码等。 第一点可以通过使用在线字体网站/字体软件查询自定义字体文件中是否包含未正确显示的字体；第二点可以通过查看日志，来判断字体是否注册成功。
 

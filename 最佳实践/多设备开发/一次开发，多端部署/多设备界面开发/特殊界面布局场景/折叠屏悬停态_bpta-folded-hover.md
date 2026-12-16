@@ -4,7 +4,7 @@
 
 折叠屏提供独特的手持操作体验"悬停态"，用户可以将设备半折后立在桌面上，实现免手持体验。悬停态适用于不需要频繁交互的任务，如视频通话、视频播放、拍照和听歌。进入悬停态时，中间弯折区域难以操作且显示内容会变形，建议页面内容进行折痕区避让适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/zvGxiNI-QkWBYeJuwXXaEQ/zh-cn_image_0000002829205775.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5697FA5248E9378ABF8342F3BCCDFD3720287573A514982CD40B818FA73D8699 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/w3U3tSosSseoJvnqdQT9nA/zh-cn_image_0000002835547517.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CCBE7AF01EF9945F52B4144B3BFBA5882F28AE8D0BD2F5A0D7F76DDC7C1688 "单击放大")
 
 本文提供折叠屏悬停态的三种实现方式，并根据其特点给出各自的适用场景。
 
@@ -24,7 +24,7 @@
 
 本文以视频播放类应用的全屏播放页面为例，介绍FolderStack的自定义悬停态实现。同时，以游戏界面为例，介绍FoldSplitContainer的悬停态实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/IsVha-LkQx-qsyj36-3Q-Q/zh-cn_image_0000002829205781.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C622AAC302C32F31D74DA402BFE956466B2F51A7B0F551691E2E35479EF66B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mksh2CUOQs6-FRZmmv-q2g/zh-cn_image_0000002806947878.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8062D369C013447BB5348E8C5D7CF17A738DE1DB3F51CED91D6054E3DB4E387D)
 
 ## 使用FolderStack组件实现悬停态
 
@@ -54,7 +54,7 @@ FolderStack({ upperItems: ['upper'] }) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QusWA9UFTsOcHTwCA9L3oA/zh-cn_image_0000002829085831.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC42EFE57E57D730407C6A24F090123C2D9DA617C1A525C255126EEE9792A69 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/BEsZBGQcRPizF6q3IjBFBw/zh-cn_image_0000002807107794.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A1063EE45EB0AAA375148DEBFA90528FA834D11F05DF3D81925FBC978AA502 "单击放大")
 
 ## 使用FoldSplitContainer组件实现悬停态
 
@@ -64,7 +64,7 @@ FolderStack({ upperItems: ['upper'] }) {
 
 FoldSplitContainer的primary和secondary参数分别设置二分栏的上下区域的布局，extra参数设置三分栏中侧栏区域的布局；通过LayoutOptions参数设置各区域分栏的比例。当设备进入悬停态时，FoldSplitContainer会自动避让折叠屏折痕区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/thMb7842RFu92xMUk5L-Iw/zh-cn_image_0000002829085833.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36A4C1F2FF90EB9C024111ED44AF3658BDF4F70C841A54D2D9B1419735FAE9C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/raIj7RCzQ1SxjALqZ58oHQ/zh-cn_image_0000002835547521.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8558A60A7146C0F82895576C412D955F355C9FB4708C001474496A865B3165F0 "单击放大")
 
 ### 开发步骤
 
@@ -81,7 +81,7 @@ FoldSplitContainer({
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/lhq04FEsTimBVgAxZKaqig/zh-cn_image_0000002800525970.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E33A50378767F594BDD3E7D3C868A0E143EA839CC2FC368B0282009D9ABCB4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/mcvjSGFNTlKA1gckSE0cZA/zh-cn_image_0000002835547519.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E148A1488937073D7702DDD8D4D0807755596AA9C98F212030501B0083F523EC "单击放大")
 
 ## 自定义实现悬停态
 
@@ -201,7 +201,7 @@ FoldSplitContainer({
    ```
 
 **图1**视频播放页悬停态效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/WtLlba9tQ4qIN_xVYpbU2g/zh-cn_image_0000002800685922.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C13A88735FE13FDF7E1C23F5A6610BBF0AC99D02D753858FD0ADCA6354E8F689 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/uLS8h2lZRsOywT5B-FT9kw/zh-cn_image_0000002807107800.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EBF855B1AE5A5990D71419B1A071E5BD351A4750FB5C59CF575563DDC58969 "单击放大")
 
 ## 示例代码
 

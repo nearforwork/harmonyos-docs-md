@@ -52,7 +52,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/kT0yG8wzRB6jahMLHVKEwQ/zh-cn_image_0000002658849565.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EEB3F6B70D5FA244BDF20EC4B37CD4AA386E2C5A3013C56CFC3183AE3785DC1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/kT0yG8wzRB6jahMLHVKEwQ/zh-cn_image_0000002658849565.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF984471AC18C3EEFA9C22C4AF284D293368D915ACABEA3C49DE826BB960B0F "点击放大")
 * **场景二** ：Button设置disabled多态样式会受到Button组件禁用控制属性样式影响导致显示颜色偏淡，建议用Text组件多态样式代替Button组件实现想要的效果。
 
   ```ts
@@ -161,7 +161,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/kVd0-CFqTtu8NEwBeuoL5g/zh-cn_image_0000002628770200.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB5D219109B6DAB6C4C3E09CF4A7A17B5F7F09D4AE5E8FC9A39F4E3E992D002 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/kVd0-CFqTtu8NEwBeuoL5g/zh-cn_image_0000002628770200.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B2094111D1BAC78F097D0E224945DF0CFB4AE75016ABC0EA8FF0865B150F48 "点击放大")
 * **场景三** ：Button默认有背景色，直接设置渐变色会影响渐变效果，解决方案是设置渐变色的同时设置Button组件背景色为透明。
 
   ```ts
@@ -218,7 +218,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/k80xPNaBQAah4DSN1XtvKg/zh-cn_image_0000002658969523.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE2C6910129C0020B44B3F94F3D6EA41BC86B029DCA2D9D5B039DDDB7C67CE5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/k80xPNaBQAah4DSN1XtvKg/zh-cn_image_0000002658969523.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4571CAC8D8A2FBA5BFFB17E875D5939DAA2C00E2EED454BC1DC616206027D3C1 "点击放大")
 * **场景四** ：Button组件可以设置不透明度属性达到置灰效果，如设置不透明度属性opacity(0.4)实现与禁用控制属性enabled(false)时的相同样式效果。
 
   ```ts
@@ -244,7 +244,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/SV6LWCnaSx634jXwqk4wXA/zh-cn_image_0000002628610304.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=191C1164FD92B56C7E58B90E6F1D00F682E1148007A198E912B07ACA28A030E9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/SV6LWCnaSx634jXwqk4wXA/zh-cn_image_0000002628610304.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AABC43184E5BBCE82855670F8807A7D5D4E6CCC7534C91F8C60B331EF7006C6 "点击放大")
 * **场景五** ：定义调色板数据源，用数组存储自定义颜色，通过@State响应式状态管理维护当前选中颜色的索引，实现状态与视图的双向联动。用Flex和ForEach组件完成调色板布局。给按钮和调色板都绑定点击事件，点击按钮时索引递增，超出数组长度自动重置，循环遍历调色板；点击调色板色块通过当前索引值，切换到对应颜色。
 
   ```ts
@@ -320,7 +320,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UCaP-SvORvCQAHEbZZDShA/zh-cn_image_0000002658849567.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=87EB1311A7C9482B0D4B6784DB49B1B3537E589EBC0A2930249D56906698EA79 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UCaP-SvORvCQAHEbZZDShA/zh-cn_image_0000002658849567.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B61F5E1CEE1C6A078828451DEBD706D092D77EB18CF0AA32A85D3337CFB497 "点击放大")
 * **场景六** ：使用stateStyles属性方法可以依据组件的内部状态的不同，快速设置不同样式，使用此方法将各个状态下的背景设为透明，此外通过stateEffect属性设置组件是否开启按压态显示效果。stateEffect默认值为true，将其设置为false即可关闭按压效果。
 
   ```ts
@@ -385,7 +385,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/QLae5E-kS8aXvApRRmZPsg/zh-cn_image_0000002628770202.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD13C7FE68627B6EC5464B9A9A5454F8C9857401F19F5CD100EEB14C53C8BD2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/QLae5E-kS8aXvApRRmZPsg/zh-cn_image_0000002628770202.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D752A3E26756295FFABB7C6D0900DC67FEBF12E32BCC09CC459119135C7DB2BD "点击放大")
 
 ## 常见FAQ
 

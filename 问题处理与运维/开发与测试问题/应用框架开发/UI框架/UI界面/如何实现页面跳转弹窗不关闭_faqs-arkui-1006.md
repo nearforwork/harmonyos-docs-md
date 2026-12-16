@@ -102,7 +102,7 @@ export struct PageOne {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ySF9XApaTMiFlpxBjcVxqA/zh-cn_image_0000002658804041.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B321200A68326BBFA4B0E5104506499F108CAAFFFC79C9514C6A6792115586 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ySF9XApaTMiFlpxBjcVxqA/zh-cn_image_0000002658804041.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=48015D4DA052E79E55C5B0A1BBB7F12CE6DFD21A7E755A6B4F34EE56B2056D85 "点击放大")
 
 **方案二**：使用Navigation子页面实现跳转，整个Navigation本质上是同一个Page，因此跳转时弹窗不会关闭。
 
@@ -181,5 +181,5 @@ struct CustomDialog2 {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Uqf53_rRRB-Ua42KTmKKEw/zh-cn_image_0000002628404772.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=223EF6597298BE70A7F292E335EE420331EF338C11EBEBEF9C7FF0F59F49B4BC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Uqf53_rRRB-Ua42KTmKKEw/zh-cn_image_0000002628404772.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B136259B5F7208034A2F3E65CD023569E1BB06A59937857CB7FA7BE78037AC "点击放大")
 

@@ -6,7 +6,7 @@ Web组件引用三方H5页面加载的视频，当点击视频全屏，视频区
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/z3yd_uiXTBWN1d8yrWySnw/zh-cn_image_0000002659258353.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=678DA512A6CBB730EFAEA3D609B770B8D70CDB0197B808A0DC2571E8CCDD06AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/z3yd_uiXTBWN1d8yrWySnw/zh-cn_image_0000002659258353.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A845BE9875B2B1CCFE7BFDF31612978EBE6FF1F549B5DE31E1535070166C66 "点击放大")
 
 ## 背景知识
 

@@ -4,7 +4,7 @@
 
 Refresh组件在反复滑动时，会重复触发刷新回调，无法控制刷新状态，问题图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/suE0-gadRMGfevRgBpR5Pg/zh-cn_image_0000002658914537.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB54FAF4897D88705D8BFB5095816DCDB4BC552CF511CB85335885692EF26A59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/suE0-gadRMGfevRgBpR5Pg/zh-cn_image_0000002658914537.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED80649E2970AACF0CF210A4CFE3061F3CE768A02E17B7EF5CB056AEBF0A70B "点击放大")
 
 由图可见，Refresh的刷新不断重复触发，如何解决Refresh每次下拉重复触发刷新回调的问题？
 
@@ -133,7 +133,7 @@ struct RefreshRepeatProblem {
 
 修正效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2Zf_-z_XRXiT1ugR3e2r_g/zh-cn_image_0000002628395312.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E187927F93057C6844CAB1EDEC71F0AFEDDA7DB275120D24C59F2060998D8B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2Zf_-z_XRXiT1ugR3e2r_g/zh-cn_image_0000002628395312.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=686FB5CF5D60CBA6DFE380A5EA39C55CE7E0EF58C2ABF14896283AE8AFF8027A "点击放大")
 
 由图可见，Refresh组件的刷新状态不会在短时间内频繁触发。
 

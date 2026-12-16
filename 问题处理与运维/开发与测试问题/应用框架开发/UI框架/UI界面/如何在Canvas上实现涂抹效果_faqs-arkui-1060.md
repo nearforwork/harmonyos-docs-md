@@ -114,7 +114,7 @@
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RHhJut8xTQKVuMbD5rjoew/zh-cn_image_0000002658926415.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=7651C17346CC8DAC4870EACB3D076C31335F724019EDE4B3D92837B19FFBD67B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RHhJut8xTQKVuMbD5rjoew/zh-cn_image_0000002658926415.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=2313AD12CE1EB4547BB8DEB16E4DC6A30771B731D18440A2C7B4D5099C1C6FF8 "点击放大")
 * 场景二：撤销绘制的路径。 在一些签名场景，如果用户绘制错误需要重新绘制，直接使用clearRect方法清空画布体验不够友好，需要仅撤销最新的绘制路径，这时可以使用数组来存储绘制过程中的路径，然后点击撤销时移除最新路径，最后重绘剩余路径，这样即可实现撤销绘制功能。示例代码参考如下：
 
   ```ts
@@ -210,7 +210,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Xz_z4S4OQpW1fBxZU4m9Xg/zh-cn_image_0000002628407212.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=187BD71E7780A18723CD650AD3B73D4C84EF025A58F89F861AC7A192C75FE9CC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Xz_z4S4OQpW1fBxZU4m9Xg/zh-cn_image_0000002628407212.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AFF8DF5A6ED371F8A8740DC000B240C7D62D9B3112FE8D12F91482297B3B699 "点击放大")
 * 场景三：擦除部分绘制内容。 在一些绘图场景，可能需要在原有的线条基础上进行擦除而不是撤销，这时就需要globalCompositeOperation实现。Canvas是增量绘制，在原有的基础上进行擦除，可以通过设置globalCompositeOperation属性为destination-out来实现，示例代码参考如下：
 
   ```ts
@@ -275,7 +275,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/clXwIUpcRVK9zFIbqdxi7Q/zh-cn_image_0000002658806469.png?HW-CC-KV=V1&HW-CC-Date=20261214T021110Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D028B4086314DBA03257F474FE224DE34310C5FBE6813B2917614705D23B2E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/clXwIUpcRVK9zFIbqdxi7Q/zh-cn_image_0000002658806469.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C0B9E30B15B6A836E35C9E4A2CC9EF8558B6851C43AA6F6D9CFB5571CF8209 "点击放大")
 
 ## 常见FAQ
 

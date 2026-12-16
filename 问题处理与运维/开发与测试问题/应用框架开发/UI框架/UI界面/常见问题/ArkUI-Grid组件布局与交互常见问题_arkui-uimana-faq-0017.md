@@ -119,7 +119,7 @@ struct GridClick {
 
 运行效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7KF4cB6vTESzjXJ34iZGZg/zh-cn_image_0000002765935784.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FC5484D3291CDA2CAF03509054B8116EA46DFF574C3BE074523AAF42767E3B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/7KF4cB6vTESzjXJ34iZGZg/zh-cn_image_0000002765935784.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DF870AEACD25ADB104A535157813E0664E4CDA89CC6D2AC0DCC0DDA3EADB20 "点击放大")
 
 **Q：Grid组件无法兼顾高度100%、子组件居中、拖拽事件三者同时存在。具体现象是：设置高度100%后，可以拖拽，但子项无法上下居中；如果想居中，就必须设置rowsTemplate和columnsTemplate，但没有拖拽动画。**
 
@@ -288,11 +288,11 @@ struct gridDemo {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/3OEV4zrcQEu-9F4RAySTdg/zh-cn_image_0000002766095730.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A5EC8D03CD283981A3006CE1B9B495358F2FCF42F811221E0AD348E95CED9B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/3OEV4zrcQEu-9F4RAySTdg/zh-cn_image_0000002766095730.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=772F297E6C179B59767ED9D53E4E2FC2135C79AC25C3C018596E3C53C136FA5C "点击放大")
 
 **Q：在开发过程中，Grid布局是构建页面结构的强大工具。特别是在复杂界面设计中，常需利用Grid布局实现单元格的灵活合并，以确保界面元素的精确对齐和响应式调整，从而提升体验。如何使用Grid单元格实现合并布局？预期效果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bw3oWL4kTGGeuKH96HwVkQ/zh-cn_image_0000002766095732.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=615C0E1953B73335A8F1F4C1BCD7B74FF2B7EB042D4682B80284C3BEC7ABE923 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bw3oWL4kTGGeuKH96HwVkQ/zh-cn_image_0000002766095732.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F7F0CAA4933E9135429B8E880118DC8DF155EFEFE534CAE6C7D5B45325DB02 "点击放大")
 
 **A**：方案一：通过GridItem的行列跨度属性合并单元格。
 
@@ -305,7 +305,7 @@ struct gridDemo {
    * columnStart：设置当前元素起始列号；
    * columnEnd：设置当前元素终点列号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WPMzQtRoQFWtcFJW9VDXKg/zh-cn_image_0000002766095736.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCA2173276639C427D47F0C53F92922DFE3E26D3A069ADE426624F7D47C55A84 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WPMzQtRoQFWtcFJW9VDXKg/zh-cn_image_0000002766095736.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3008889DFEC1906D6EAF047B4A4B1EE005084C0D8995E3342EC2BFD97C8673 "点击放大")
 
    分析上图，这是一个五行四列的网格布局，其中编号1、2、3的网格占了整行（合并列），它们的元素起始列号为0，元素终点列号为3，如果设置了rowStart/rowEnd/columnStart/columnEnd，GridItem会占据指定的行数(rowEnd-rowStart+1)或列数(columnEnd-columnStart+1)。
 
@@ -374,7 +374,7 @@ struct gridDemo {
    * rowSpan：指定当前元素的占用行数；
    * columnSpan：指定当前元素的占用列数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XjMtnFnMTfyaK3H4pHJYHQ/zh-cn_image_0000002795494297.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=58EEDE6FEF736912D78AD134A9D009715C90B7FC6C5B282D5654C2174A8302A6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/XjMtnFnMTfyaK3H4pHJYHQ/zh-cn_image_0000002795494297.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE60895BD9E4950158D5EB5109B0F0960522CB77B464F5C58069E486F7F9466 "点击放大")
 
    分析上图，为了实现预期效果，可以对网格进行起始位置以及占用列数的设置，如编号1号的网格起始行号为0，起始列号也为0，占用行数为1，占用列数为4；编号9号的网格起始行号为4，起始列号为1，占用行数为1，占用列数为3。其余网格依次推理，更多示例代码详见：[固定行列Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#示例1固定行列grid)。
 
@@ -503,7 +503,7 @@ struct CustomGridItem {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vKJA_7aWTtaoxrT5UqwkQg/zh-cn_image_0000002795494411.png?HW-CC-KV=V1&HW-CC-Date=20261214T021113Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C4A5F2B844905AF0032E8178B6A30F06D8E91EFEAE2303D6843C3E9BC23F5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/vKJA_7aWTtaoxrT5UqwkQg/zh-cn_image_0000002795494411.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4CB24B93909F9A0D9E7BCB67E846959DC648D40A930C1C523F5EA4AA5C49F11 "点击放大")
 
 **Q：如何实现长按图标后，拖动时手机发出震动；拖动图标时，图标样式可变，并且最终可以被拖到另外一个Grid？**
 

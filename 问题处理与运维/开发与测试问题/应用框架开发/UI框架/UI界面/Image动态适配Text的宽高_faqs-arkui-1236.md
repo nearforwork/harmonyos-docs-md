@@ -55,5 +55,5 @@ struct TextView {
 
 实现效果如下：增大Text文本，图片对应变大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/IyFbEp7vSUeU0ZOxn5UFJw/zh-cn_image_0000002628753944.png?HW-CC-KV=V1&HW-CC-Date=20261214T021109Z&HW-CC-Expire=31536000000&HW-CC-Sign=2697111E42DE71BC82F4784BC177D3D3F53FAD989E4AFDC26BA4B89A2DB63F1A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/IyFbEp7vSUeU0ZOxn5UFJw/zh-cn_image_0000002628753944.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=111B416D53AF239B9F2F5D6858BCC176DB0365B1353E1D3BE743A1A30C2B0BCF "点击放大")
 

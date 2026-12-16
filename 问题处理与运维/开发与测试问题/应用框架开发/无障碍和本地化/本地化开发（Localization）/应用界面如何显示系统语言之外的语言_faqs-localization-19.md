@@ -4,7 +4,7 @@
 
 系统设置中语言支持简体中文、繁体中文、英文、维吾尔文、藏文、俄文等语言，应用如何显示系统预置语言之外的其他语言？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uR6cRLF1QgGeiDn6gMcphw/zh-cn_image_0000002659062373.png?HW-CC-KV=V1&HW-CC-Date=20261214T021103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4647610908C7D186D8F66E2D077E406749E79A5719295ABF38C8695D615F0C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/uR6cRLF1QgGeiDn6gMcphw/zh-cn_image_0000002659062373.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C05016E4AB2A6AA94481B865495A6B26BAD538862475B785524D17F20230F33 "点击放大")
 
 ## 背景知识
 

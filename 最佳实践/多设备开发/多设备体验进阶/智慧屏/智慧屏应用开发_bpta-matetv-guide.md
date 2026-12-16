@@ -9,7 +9,7 @@
 
 |产品名称|示意图|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Mate TV|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/QNVkVhfBRE-Adeq-ujwLlg/zh-cn_image_0000002829205755.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=352D28C470D3DB10E51746E989877B12697533D0CF8264540328C43D402C7325 "单击放大")|
+|Mate TV|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ylMSwfeLSIq9Br86CnorVw/zh-cn_image_0000002807107774.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A362D5CA4E6CE2E7BEDEBE6B01E9BC0D1CE54953F6B6C408D530301890F892DB "单击放大")|
 
 > 说明
 >
@@ -25,7 +25,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |--------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BKTRXb5iTLOyetkb7Su_lg/zh-cn_image_0000002829085807.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0FB896F90E5FF8F1870782C22E0CF50E6A85ED9590186C6D02C7FA21D6F5434 "单击放大")|不支持|不支持|不支持|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/OzEnKQDSRr684SC7Y1hTeA/zh-cn_image_0000002806947862.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=995D8ABF25F2B03BCD536182154208DC634EAC1D9AF08CF5105AFFF508D54ABD "单击放大")|不支持|不支持|不支持|
 |屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))|横屏LANDSCAPE|不支持|不支持|不支持|
 |屏幕ID|0|不支持|不支持|不支持|
 |分辨率(vp)(向下取整)|1280*720|不支持|不支持|不支持|
@@ -38,7 +38,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |----------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YljXZdr6Tliw5i8lRC1ETQ/zh-cn_image_0000002800685896.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7FDE149212D57C6B0A6E5E4939406627A5C9C5E6265DD2D2615E5CC6A99FE7 "单击放大")|不支持|不支持|不支持|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zAR7XuYkTbS06uTGd_h_rA/zh-cn_image_0000002835547495.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F53BAAE76860FC5ABA1D36C2E8EF874444E46C5BDAB00832D286DF5E9395F3 "单击放大")|不支持|不支持|不支持|
 |后置相机镜头角度|0度|不支持|不支持|不支持|
 |后置相机拍摄预览流旋转角度|0度|不支持|不支持|不支持|
 |前置相机镜头角度|不支持|不支持|不支持|不支持|
@@ -55,7 +55,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ffaInwyXSgO9AoJv569pJg/zh-cn_image_0000002800685894.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8739D40EF680C86ABA399D4347E6C1ADD4CBB579803CCD8F79D68CC30544DE1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/JOyrNcNAT9OpoSBJngCFXg/zh-cn_image_0000002835547501.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57B70E630DA83A6CE191EC9097CC8234CAE94A0516329FC4C0C205EFDF57393 "单击放大")
 
 以下是对灵犀指向遥控按键的说明：
 

@@ -8,7 +8,7 @@
 
 应用在访问数据或者执行操作时，需要评估该行为是否需要应用具备相关的权限。如果确认需要目标权限，则需要在应用安装包中申请目标权限，开发者可以依据下述流程图判断是否可以申请[受限权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/68exndBFSjy3GCahaQHUWQ/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E637D5AA0914655EA1DDF7EB9072118801D606491F77C4B329B5163B381D5B1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/68exndBFSjy3GCahaQHUWQ/zh-cn_image_0000002628631568.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A62CB223E2A17993EA0A0BBA71FFB6139527D7E5ACE9FB5E036B7A1577E7A31 "单击放大")
 
 ## 解决方案
 

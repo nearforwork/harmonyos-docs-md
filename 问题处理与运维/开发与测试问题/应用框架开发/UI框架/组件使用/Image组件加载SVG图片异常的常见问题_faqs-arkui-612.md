@@ -72,7 +72,7 @@ struct Index {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/jvzm2UF_QaCsupKSbunVxw/zh-cn_image_0000002628552624.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E7CDC058C727C7F1341F36387F6A2366E151279ADA082C86A331F626F8244F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/jvzm2UF_QaCsupKSbunVxw/zh-cn_image_0000002628552624.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF0CB9A1F6732C58726A2CEE62EC7F9877A60EE82939E53DC1B31D94C86A21A "点击放大")
 
 场景二：标签支持范围限制。
 
@@ -142,7 +142,7 @@ struct Page {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WJOtbYMTRMyMReoG8tXAIA/zh-cn_image_0000002658911941.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=33406A3CC70F2A3BD22E031780B6C46ACA9503950835E638C914C4345F9FF6F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WJOtbYMTRMyMReoG8tXAIA/zh-cn_image_0000002658911941.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B75B85D8405CF57055FCDB133CD6A967C4548C8FD1D2F20D1395282BD3D4894 "点击放大")
 
 场景三：objectFit参数配置。
 
@@ -199,7 +199,7 @@ struct PageOne {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6sWNi_dvTRG3Zf0MU_ZuAg/zh-cn_image_0000002628392732.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E4C0D65960188AC45CDBE244E1C19DAEE5BF70CA7B5E0522BD582923122E69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6sWNi_dvTRG3Zf0MU_ZuAg/zh-cn_image_0000002628392732.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D3225430803DC66CB11B60AA1C20F61F507DBB156F54F4BC75E53F3CADE0C72 "点击放大")
 
 场景四：解析能力增强功能的差异。
 

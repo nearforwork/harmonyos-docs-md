@@ -17,7 +17,7 @@
 
 应用的UX设计可参考[社交通讯类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples2-0000001793536901)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pdOBgQVfTj-_I7vKMJfQZA/zh-cn_image_0000002829205641.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9503CACBFEE37B2BE066C094FE86CE7B5FE703EAED9403C26EFFB4C1C0F99D8E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aXPJnmqUQFaPdXRPeZR-Pg/zh-cn_image_0000002806947662.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AAE71B5B49CDD4899C32BB03CE62D60CAD5B2AC36FAAB559DFF5EB590AF3452 "单击放大")
 
 ## 工程管理
 
@@ -31,8 +31,8 @@
 
 多设备社区评论应用采用推荐的分层架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
-* product层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
-* features层：包含两个核心业务模块------社交（social）和内容（content）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
+* products层：多设备社区应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
+* features层：包含两个核心业务模块------社交模块（socialcommunity）和内容模块（contentcommunity）以及公共业务组件模块（commoncommunityui）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
 * common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
 工程结构如下：
@@ -48,27 +48,18 @@
 │        │  └──view                           // feature公共业务组件
 │        └──resources                         // 公共资源
 ├──features                                   
-│  ├──commonui                                // product公共业务组件模块
+│  ├──commoncommunityui                       // products公共业务组件模块
 │  │  └──src/main
 │  │     ├──ets
-│  │     │  ├──view                           // product公共业务组件
-│  │     │  └──viewmodel                      // product公共视图模型
+│  │     │  ├──view                           // products公共业务组件
+│  │     │  └──viewmodel                      // products公共视图模型
 │  │     └──resources                         // 公共业务组件模块资源
-│  ├──contentcommunity                        // 内容社区模块
-│  │  └──src/main
-│  │     ├──ets
-│  │     │  ├──model                          // 帖子数据模型
-│  │     │  ├──view                           // 帖子组件
-│  │     │  └──viewmodel                      // 帖子视图模型
-│  │     └──resources                         // 帖子模块资源
-│  └──socialcommunity                         // 社交社区模块
+│  └──contentcommunity                        // 内容社区模块
 │     └──src/main
-│        ├──ets
-│        │  ├──model                          // 关注者/评论数据模型
 │        │  ├──view                           // 关注者/评论组件
 │        │  └──viewmodel                      // 关注者/评论视图模型
 │        └──resources                         // 社交模块资源
-├──product                                    
+├──products                                   
 │  ├──default                                 // 手机/平板设备
 │  │  └──src/main
 │  │     ├──ets
@@ -104,7 +95,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|关注页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/r-VMJ4b-SMe8sZ-HkTDt_g/zh-cn_image_0000002800525834.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC7728D237AFC18BA5CEEB33DBBF32EA76FD39DBD50CA6FC1075269AD109DC5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/-Bx683PmSnWnwoYtsXCqZQ/zh-cn_image_0000002829085687.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA27EF4F8AD153A7E93154719232128AF9FAB58FB661F31D8BB94B6CEF1B8D9E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/FDxgycKrSTyLkB-RTyt8Yw/zh-cn_image_0000002800685768.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=19EDD2671C98956CEBD949441BE4D053A6EA76C148F42A8165C47B0CA388DA20 "单击放大")|
+|关注页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/JGmylivtSo29xj701b8uxg/zh-cn_image_0000002806947674.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A028F1D55678E28503D6E19C51BD8DB496268A33C696AA360C1AF4BDA570DA60 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/9kj_evkfTdWTNSb89z67tw/zh-cn_image_0000002835387335.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=26139800BBF8B482D2B6E47F5CB9FBAD92C9AEFEB2F0F3A7F607961A587C1668 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/g240VSvvRk6qgzVfuv0Ceg/zh-cn_image_0000002835387323.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0951A345D1FBC458289851E658C92B7B1119E8510CCF0668ACBB1990F69E1DC1 "单击放大")|
 
 **界面开发**
 
@@ -123,7 +114,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|热点页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-vbglbf_S2eLxusGS0J49Q/zh-cn_image_0000002829205643.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=242127FD9C863E329BDDD1AC8E099FFE17094C63BEA2FEA3435B2D6CDE55C136 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/LVVT0AjjRqivj85tsmyhQg/zh-cn_image_0000002829205631.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BA9726A38CF78569EA723ADA6A58457EFA5E18CD30A76B03B7003374BE4EDB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UC7THuO5QBWMdlKmLvbiOQ/zh-cn_image_0000002800685774.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=64945EAC0A7DAE246A420137A46A0B610AF413E678EBD302269A5C031EFB5979 "单击放大")|
+|热点页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/C1t6CQM6QlalQA7oeDbDcQ/zh-cn_image_0000002806947668.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7752BE07549E08AE4ED73FE0A0C90410FB422E74C66BA170BDC3A6F379C95B4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/uEgULJA6TuuJS2wYeG-qbw/zh-cn_image_0000002807107590.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=67ED4A919427D006181D8CC1CC7B8FC013E743D0B22F3C790135B43602420A43 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5K5uH4jKR7Chsrf1sKdQjA/zh-cn_image_0000002835387341.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09046A4BF07715664A3A7DA1EA509DB0619C31F3632933DBCF31A616EFCE75D "单击放大")|
 
 **界面开发**
 
@@ -137,11 +128,11 @@
 
 ### 社交详情页
 
-社交详情页。根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
+根据功能设计，社交详情页相关内容划分为4个区域，效果图如下：
 
 |横向断点|sm|md|lg|
 |:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|社交详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6IwCcWuTtCdzcqx0z-CRA/zh-cn_image_0000002829085683.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36E2E726D145A176F8EE8928F1D70E46A767D677F94C0529745F6C352ECC18B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LHA9w9eNRoyeSpnvIJ3ynw/zh-cn_image_0000002800525836.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E5FB678861AE50106973F2D5B7CFF9AEC268B915252A9C76C1F3B13F425786 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/3vwwdaxGSkKk2_g4Es_Msg/zh-cn_image_0000002829085689.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB11874B9660BB6B80E41D8E27EFBD10C6F693B782394AC36B2DC042DA0B89EC "单击放大")|
+|社交详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Rrfj9TOPSoGWNl2E8oKBEA/zh-cn_image_0000002835387329.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DEC6402822516D9F9023414084CEEB36358AF8C51BBFFF13B78565D05FBCBAA "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Ne0O7sorTgOZ0OiVDq3nCQ/zh-cn_image_0000002806947670.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26B6545E6E4AB1637D922AF75F669BEBBFF59E4CD5897996181ED9815214DBE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/cmfPv0ueSECrmgbLg0qhHg/zh-cn_image_0000002807107572.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC1477EE9E8B889A250232B06288E7882292FFC70C184ED9E42158F85ED03A3 "单击放大")|
 
 **界面开发**
 
@@ -156,11 +147,11 @@
 
 ### 图片详情页
 
-图片详情页。根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
+根据功能设计，图片详情页相关内容单独一个区域，效果图如下：
 
 |横向断点|sm|md|lg|
-|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|图片详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZZKG5jNASPe2NFzyzPjDnQ/zh-cn_image_0000002800525830.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B00226921B1E9C00D9A5CFF22453A0284B12BFCF036037B6D75CA41C7E5CA27 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/jb0GOv5DSK-TRk3M_trsxQ/zh-cn_image_0000002800685766.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A131CDE886C05D448190025113343EC1BBCC2F4C7FB7405782C18D44159D49A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/y1BQ0QlUQYON0k5574DV8Q/zh-cn_image_0000002829205645.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BBDEF11CBCB125F99FAE39B9563E6180DE27DFCFA6DD2C3B5BBA839DC660A76 "单击放大")|
+|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|图片详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/6ZKhLuetR2WmVSPdEvC2kA/zh-cn_image_0000002835547285.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E29B972D85DE7A798F8AB4ECDEB4B84CFE24297DAC0FB943B06F90381528DF4A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/RZ6oBH01TTqkkIsMFkaD6Q/zh-cn_image_0000002835387333.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9032ABD6E6C17AB56EDA398BF3B2E6797BA6C84C8622935D51AA88E302293983 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/yUJ8XXXNTrmAGHMwiYfcPQ/zh-cn_image_0000002835547303.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=321B4C468DBAA92BF22AC41C1C9967AC4E2A9098E75174A209E6299B2DC70132 "单击放大")|
 
 **界面开发**
 
@@ -178,7 +169,7 @@
 
 社区评论应用首页作为业务入口，关注页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Cs22eYAiTqSlOHlqT_rSRA/zh-cn_image_0000002800685786.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0536FDCB539CE1C0003B8A8885D5B1D6AFD578BFCDEC0257BDE4557B2479A78A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/lIIox-cjSNWlfXtuaGvRog/zh-cn_image_0000002807107578.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E47D83314C74F99518C37E8C842FA9473B01F10CA7CEDB78C008512CDACAB9 "单击放大")
 
 **界面开发**
 
@@ -189,13 +180,13 @@
 |1|顶部页签栏|同移动端[关注页](#section39686592025)对应区域的布局实现方案一致。|
 |2|全部关注|同移动端[关注页](#section39686592025)对应区域的布局实现方案一致。|
 |3|社交内容列表|同移动端[关注页](#section39686592025)对应区域的布局实现方案一致。|
-|4|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
+|4|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
 
 ### 热点页
 
 热点页用于展示当前实时热点内容。根据功能设计，热点页相关内容划分为3个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OxsAyDZ2T0CXDgov47Z7sg/zh-cn_image_0000002829205639.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=212C27B5DFF91A0C8816CF6356688B8BCF9053DE3E2FF998DB70C85830FFF03D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/88P_D-ziQjS966hw1yYW8A/zh-cn_image_0000002835547291.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF9F50E042EEAC040F70AF81E97B9CB8F0ADC168049D4CD318BC4004BBC3EFA "单击放大")
 
 **界面开发**
 
@@ -205,13 +196,13 @@
 |:---|:----------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|顶部页签栏|同移动端[热点页](#section58391300412)对应区域的布局实现方案一致。|
 |2|社交内容区+社区评论区|同移动端[热点页](#section58391300412)对应区域的布局实现方案一致。|
-|3|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
+|3|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
 
 ### 社交详情页
 
 根据功能设计，社交详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/SRpg2PjyTFWhHsppNGWDtA/zh-cn_image_0000002800525838.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5227626FFF4B6C0B73EBAC7B0CD42C0292691451E1D9BC04812A29F9DE16D8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/9MdZw6hPQMCtrw3SLWCy6Q/zh-cn_image_0000002807107584.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB6A949F5F8DC891A417A0834C7CB29938A9FA1CE0BA71853225FA6E37DBB1B "单击放大")
 
 **界面开发**
 
@@ -223,13 +214,13 @@
 |2|社交内容区+图片展示区|同移动端[社交详情页](#section2083195216419)对应区域的布局实现方案一致。|
 |3|社交评论区|同移动端[社交详情页](#section2083195216419)对应区域的布局实现方案一致。|
 |4|底部互动栏|同移动端[社交详情页](#section2083195216419)对应区域的布局实现方案一致。|
-|5|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSidebar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
+|5|电脑设备左侧导航栏|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。通过设置[showSideBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#showsidebar)属性，确保侧边栏固定显示。|
 
 ### 图片详情页
 
 图片详情页相关内容划分为1个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uOfwOYrLSLWWFT7SgUFGYg/zh-cn_image_0000002800525832.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A83C9D312BC69B5927ACE23C8DE20CAAC4DBBAF5C9818BD41C4A6280C9B0A42 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4mDKMT_fTxilZ2NasdzTxw/zh-cn_image_0000002806947656.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=10977E190A8BA86258FF792DD34D90FEE832FB34B2CD1E07580BF43569EAE310 "单击放大")
 
 **界面开发**
 

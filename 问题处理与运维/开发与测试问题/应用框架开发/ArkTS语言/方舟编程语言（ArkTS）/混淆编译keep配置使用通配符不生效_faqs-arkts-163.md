@@ -35,11 +35,11 @@
 
    不使用保留选项：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nAo8FK8NTZOPK8nGhj7nxg/zh-cn_image_0000002659138341.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0F1AE69CD1C0306B60FB94047783CD9C97150DAF720589A32728C3A99643B21 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DAp4HbQOTLeXDhg0j9WIGQ/zh-cn_image_0000002629058990.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A32B834CC7D36FD239C49FBC1A416C03C1BA711413D26B2FD6706A49452AD88 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nAo8FK8NTZOPK8nGhj7nxg/zh-cn_image_0000002659138341.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C1F2FE95301DE13BFB4DBFE3CCEF2BD73593BDDCAA8B3F3B23AF3730EE6A2B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DAp4HbQOTLeXDhg0j9WIGQ/zh-cn_image_0000002629058990.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB18BAEEA90C1B80FF2FECC6A32A6292C8B83A75C49F10906B111E7B51819DBC "点击放大")
 
    使用保留选项：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/gyVAf6meSxabLPkpQZzjfQ/zh-cn_image_0000002628899072.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4288F6FABAB242ED401AED32AEAAF395CDFF1B3FEE033BAC4F82BC5C99964369 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dQw_x4cMSkeipfqaCOGQyA/zh-cn_image_0000002659258283.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15A3728973E29B729B05D037576E776306061B05A43301E011349C7296FD756 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/gyVAf6meSxabLPkpQZzjfQ/zh-cn_image_0000002628899072.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=822E88A894E383483EBC08C07531ED2A710FC4E09211FCA0308D000874A87E31 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dQw_x4cMSkeipfqaCOGQyA/zh-cn_image_0000002659258283.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=393EE19CFC763DB6523EE56BFAF1B44415223AB4C9066EE63A15D92F48D376F2 "点击放大")
 
    对比两者，使用保留选项后，文件夹及文件名被混淆，而变量名、类名、属性名未被混淆，即-keep生效，而-keep-file-name未生效。
 2. -keep-file-name指定要保留的文件/文件夹的名称，将-keep-file-name配置修改为名称配置而非路径配置，即将路径../src/main/ets/model/**修改为文件夹名称model和文件名称TestModel：

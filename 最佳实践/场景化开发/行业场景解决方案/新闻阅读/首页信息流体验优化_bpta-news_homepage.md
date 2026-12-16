@@ -8,7 +8,7 @@
 
 介绍了用户操作应用的主要流程，包括进入首页后通过页签切换页面内容、上拉加载和下拉刷新页面，以及从首页地址进入地址选择页更换地址等功能。
 
-* 应用的运行效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/NhRrG9vXSSu1SR8SBp26tA/zh-cn_image_0000002800686110.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF12D62FEB9C95436E5F13A2E258244037ECBD1F4BF73260E4B227FF262EC66 "单击放大")
+* 应用的运行效果图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/-WujohTtSdibH5DOO8M01A/zh-cn_image_0000002806948096.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8FC7DD123E197E74B4B4B81BD33F379D56F41CF1206F8C255BCBE9205CD508 "单击放大")
 
 
 * 操作流程如下：
@@ -57,11 +57,11 @@
 
 通过添加Tab组件的动效触发事件，实现页面内容切换与页签样式切换的同步效果。具体效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/cIYA4CIGSJ6PiiNY5XMvcQ/zh-cn_image_0000002829086027.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F57D7728F09E4FC0157C5E5585DF8EDA39ABC066475216CCE294AE65DF3F3B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nm7pbkb4TTmQ87fKsOHWaA/zh-cn_image_0000002835387765.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B82C72FE06C9483DCC5F2C0D4BC639EE7720CC9DE147FA8748C1330A45EEFDE "单击放大")
 
 * 动效触发事件节点 推荐使用onAnimationStart()事件设置切换标签动效。使用onChange()事件会导致页面切换后再触发动效，造成效果延迟。使用onClick()事件会与页面切换冲突。
 
-  ```typescript
+  ```screen
   // TabBar.ets
   @Builder
   TabBuilder(id: number, index: number) {
@@ -69,7 +69,7 @@
       Text(this.tabBarArray[id].name)
       // ...
     }
-    .alignItems(HorizontalAlign.Start)
+    .alignItems(HorizontalAlign.Start);
   }
 
   build() {
@@ -84,7 +84,7 @@
     // ...
     .onAnimationStart((_index: number, targetIndex: number, _event: TabsAnimationEvent) => {
       this.currentIndex = targetIndex;
-    })
+    });
   }
   ```
 
@@ -92,9 +92,9 @@
 
 底部页签样式添加lottie动画，使跳转更加精致流畅。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/EKYW8ETUSQOTYimU4hT0rQ/zh-cn_image_0000002829205965.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2DD29B0906A30A7F3479A775F1B898D2B862C1598F0B08B106CCFFB8F2D1EAF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/S3HTSpMIRU6yZPLmC5tPBA/zh-cn_image_0000002835547727.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB289E63F7D0A775E081616BC30DBFBE0369CEAD3BAFC072A8BEDB7931E3F9A "单击放大")
 
-* 底部页签跳转功能时序图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/sXEG5otvSEykeqY5DJhPQg/zh-cn_image_0000002800526160.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE4836F61453D668F8EAF66FCDA50ACF674C8A53C2D42286ABFE8E3D11585CF "单击放大")
+* 底部页签跳转功能时序图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WqpgsHdbR6KyN39LrgZtZQ/zh-cn_image_0000002807108006.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8539B3DCEA4093DE5B7FC4749A3D214F40C6C2C0F2C826697A224717BDBBABCD "单击放大")
 
 
 * TabBar集成lottie动画 lottie是适用于OpenHarmony的动画库，可解析AdobeAfterEffects通过Bodymovin插件导出的JSON格式动画，并在移动设备上本地渲染。支持动画交互，通过添加触摸事件与TabBar结合，实现动态图标效果。
@@ -203,9 +203,9 @@
 
 通过三方库组件PullToRefresh实现下拉刷新页面和上拉加载更多数据的效果。具体效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/sRnWjvvkS5C1NEnri5hkAg/zh-cn_image_0000002800686104.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=751E2CB57B84AEC1731C1180067C0BAAA0A90BDC0FDD0799669FEEBD5C86F393 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7lGQ4bcSSLeqPKiqISHCrA/zh-cn_image_0000002806948082.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23A3901DD14BB29BE9B6A7757CF6DA05D97EF5140EA2AC4C5635354921A0EBF "单击放大")
 
-* 上拉加载和下拉刷新时序图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/IwtaoM9YSVWtCpDUAbJo1w/zh-cn_image_0000002829205967.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B868BF40F3F058774F2A8A5FFCB98F19DBE05730F9C2374D5DAF9D2B278B51DA "单击放大")
+* 上拉加载和下拉刷新时序图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NcihCZ8-R6eOQqN8cBfJMA/zh-cn_image_0000002835387757.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0241380158C101A849BF0B7B621856B054DF4FC0DF62463C2B43D38F57AAA901 "单击放大")
 
 
 * PullToRefresh组件 使用第三方库的PullToRefresh组件，将列表组件、绑定的数据对象和自定义的scroller对象包含在内，并添加上滑和下拉方法。支持lazyForEach数据作为数据源。设置[List](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-list)组件的edgeEffect属性为EdgeEffect.None。
@@ -258,7 +258,7 @@
 
 使用懒加载实现首页 feed 流的快速渲染和流畅滑动。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/BR5E2opQSVuTgKj3a7biGA/zh-cn_image_0000002800526150.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3100C7D21FC25F30E66E9B71F2AA731DA9CD71ADCCE6E1F5F77B488D3B751B18 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/uzFlYfedQNCAfKGwOty2Eg/zh-cn_image_0000002835547737.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FCA000F043A821A2BEB4A005D323FFF5B9A979C89E78FB1DBB1D628BEF39D7A "单击放大")
 
 * 懒加载 新闻应用列表数据可能达到数万条。针对这类数据加载的长列表应用，使用懒加载可以解决一次性加载数据耗时长、占用资源多的问题，从而提升页面响应速度。
 
@@ -297,9 +297,9 @@
 
 使用位置服务实现定位功能，AlphabetIndexer组件实现地址首字母定位导航条。效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/H20bM4LLTuGNo-ZCtIPVGQ/zh-cn_image_0000002800526156.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADA76226EDB97A763E8A37B8756B6816D59EF3C5D8E0504E215412B257FA6C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/YgTBrHN4SAiUOTWLaap8-g/zh-cn_image_0000002835547721.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=307CB9540E622CEB1171CE4C238A54A9AF60C4CC2271DE252036ABFFF756A2B1 "单击放大")
 
-* 地址选择页效果功能时序图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7owrCKRST5qtuPcF8PGcqw/zh-cn_image_0000002800686102.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB2102AE723E4927CDE75C3D67B2AD5CE4F7C0C9DFBD16EC6792304713A1FF41 "单击放大")
+* 地址选择页效果功能时序图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ojMrgHQvQkSth6mzd5U0fg/zh-cn_image_0000002806948088.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CA7245DBF04E63995667BD5940161E4C1BAF219779A6ADBC8BD1643C2A5C72 "单击放大")
 
 
 * 位置服务与索引条导航 开启手机位置服务功能，使用位置服务获取当前地理位置信息，通过AlphabetIndexer组件实现首字母快速定位城市的索引条导航。

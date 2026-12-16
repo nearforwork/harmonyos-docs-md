@@ -19,8 +19,8 @@
 
 |手机侧页面|效果图（手机）|效果图（智能穿戴设备）|
 |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/VNUmxK7tQmau8s-Xq8Rayg/zh-cn_image_0000002829085711.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5458BDF485EA6524DE6AE31A60DDA30B323B4E600FAE824F9FAF12996E2E2202 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/mdCW_FLDTc6VFNCksdSiJw/zh-cn_image_0000002800525846.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5191E55E24230AD520F788F272D176E55542CA9A0F49690F3E1DFBAFF9DDD3E)|
-|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/lro2tfKDTTuFP1OVxCMTUA/zh-cn_image_0000002829205655.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB57D9BF007EA272C2FC162778FB5676455CFB8B0FEC524A5A3948EFBB964EA)|
+|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pLFJOdTWTeaA7v5GnTOTbg/zh-cn_image_0000002835387425.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=05104B783B689C2DF20C6F39AB9EAD38D56A83AF09A19FC5A000289CFB3069DC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/0fYAk4UTRAGFe8cdEmImrA/zh-cn_image_0000002807107672.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44DB5050DCA442A031958FE148DEC54A23655F63EBAB0025E79B57100B4253B)|
+|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/BbVpye9pSgq49fL-qgNxzA/zh-cn_image_0000002806947758.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=613E9FBAE52779A3F99DF8C26D8499369659DEC4B4203615A8CE99AC663F2798)|
 [**表1**智能穿戴设备协同导航手机与智能穿戴设备侧UX设计]
 
 ### UI交互
@@ -38,7 +38,7 @@
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tzbWf210QOyXsCN7WaRebQ/zh-cn_image_0000002800525850.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C9E411E8003D0C6DD66C0CDC1BDD878766DC1DE47E370BAF7504C8183E7306 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/H6RT5GeBRRS_b-_0wK2-8Q/zh-cn_image_0000002806947760.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=605ED73CDA10638438871EF30FB7B5239B934EEB1990F59C2632818B686CC276 "单击放大")
 
 ## 界面开发
 
@@ -55,7 +55,7 @@
 >
 > 沉浸式地图展示，开发者可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。
 >
-> 操作按钮的拉起，开发者可以参考[半模态转场](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition)。
+> 操作按钮的唤起，开发者可以参考[半模态转场](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition)。
 
 ### 智能穿戴设备端界面开发核心要点
 
@@ -81,7 +81,7 @@
 **地图点击（目的地标记）：**
 
 **图1**地图点击操作时序图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kongzPKyRxyfU4JZEt9_cQ/zh-cn_image_0000002800685800.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD12B3A2C5A2F01BB4D276516ADA8FC71D614B07C040F5207D4E9A6BF05F82D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/x6RKydOhSmS726g4REfkYA/zh-cn_image_0000002835387427.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=428F91E389FE8B8D523ABA69E2B31603DDB42532F7B533DC03CD62A19E856FB6 "单击放大")
 
 开发步骤如下：
 
@@ -254,8 +254,8 @@
 |:----|:-------|:----------------------------------|
 |路线信息|0|用于同步导航路线信息。|
 |目的地定位|1|用于同步目的地定位信息。|
-|信号信息|2及以上|用于信号，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。|
-[**表2**消息实体类消息类型表]
+|信号信息|2及以上|用于通知，包括手机侧告知手表侧导航已开启、手表侧告知手机侧导航结束等。|
+[**表2**消息实体类型表]
 
 在对端消息监听（手机端与智能穿戴设备端均使用，监听对方发来的消息）的回调中，会对发送的消息进行转码，并根据TAG标志位进行数据的存储，分别用于不同的逻辑。
 
@@ -338,11 +338,11 @@ notifyMessage() {
 
 > 说明
 >
-> 消息通知依赖wearengine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device_notification)。
+> 消息通知依赖Wearengine服务，详情可参考[智能穿戴应用开发](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch)与[穿戴设备模板化通知](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/device_notification)。
 
 ### 振感提示
 
-在导航过程中，智能穿戴设备需要使用振动向开发者提供振感提示。
+在导航过程中，智能穿戴设备需通过振动反馈机制向用户提供振动提示。
 
 ```typescript
 // Vibration Tools Class

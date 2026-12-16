@@ -8,7 +8,7 @@
 
 ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gc-introduction#hpp-gc)（即高性能部分垃圾回收），将对象按生命周期划分为新生代和老年代。GC使用标记-清除（mark-and-sweep）算法回收内存：标记所有可达对象为存活，回收不可达对象。每次GC都从根节点开始遍历，根节点即GC Root。如下图所示，GC回收从GC Root不可达的Node H、I、J节点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/d6SgTQsMSiiz-UH7TIRmUw/zh-cn_image_0000002829204859.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A6B3EEAF67D57094D3D819F5596F799B941FE797B4D3F613958589D7A25013)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9V4ksN1AQ02IfaC1IJ6R7w/zh-cn_image_0000002807782704.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF130E555890BD915A62EC2268E35E51849FC348651894827E93DB1FA6D4E6A)
 
 理解垃圾回收（GC）机制的核心，在于把握一个根本原则：GC仅回收那些从GC Root不可达的对象。换言之，只要一个对象仍处于引用树的路径之上，即便程序逻辑已遗忘该对象、不再实际需要它，GC也无力回收。内存泄漏的本质不是GC失效，而是开发者留下了不该留的引用链。因此排查内存泄漏的关键，是找到从GC Root出发、让无用对象"存活"的引用路径，并在适当位置切断该路径。
 
@@ -79,7 +79,7 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
 标准化排查流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/6RoecuynT1uPwGrgqRi7vw/zh-cn_image_0000002829204865.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F2074445B18425499AD1C714E836B864D25A55DDCB509529CE14BFE692D185 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/0I5wzWX5Q1ymf5mwV2TskA/zh-cn_image_0000002835662705.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DBEAF7BBAE010337984DBCFAA45CFFE8DD915A6E300778EEEBE5F19C1DE200A)
 
 ## ArkTS内存泄漏分析案例
 
@@ -101,24 +101,24 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    1.4 观察内存曲线：正常预期为每次退出后内存回落至基线附近，整体呈锯齿状；本案例实际现象为曲线呈阶梯状上升，多次操作后内存增长至314.1MB且无明显回落，存在内存泄漏，内存曲线如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/W-onxlUoQua_O6rsdsjxHw/zh-cn_image_0000002800525052.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=2106D9CA63356CFD0D8ECA0C907D86C12DCF251EE269C7A4ADD621A7BCED314A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9y_A0nhTSmGKvu489gY6ow/zh-cn_image_0000002835942707.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AD1B30B6EE3CEB837883E167FE7669F61C0DD39B61CF7CC9E64F54F81BC6BC)
 2. **堆快照对比定位异常对象**
 
    2.1 在Profiler中切换到Snapshot模板，请参考[Snapshot模板基本操作](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-basic-operations)：选择Profiler工具→选择设备与应用进程→选择Snapshot模板→创建Session→启动录制，操作入口如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/b-k-byG2QnWN7WYySpi0ag/zh-cn_image_0000002829084923.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6766CDF757757251BD5ECA9660DBF54F0C8B8F47949864C2BE0DBCF4497CAD5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nRILnN5YTUiGubx89bqrLQ/zh-cn_image_0000002807502714.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDD5E1F79BEEA078A3D76A2D90D38BC6AEA830CF1A0A6E368C858E33BBC470F)
 
    2.2 抓取快照1：首次进入消息页面之前，单击"Take Heap Snapshot"，操作如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/pHbpWs8iSQ-wspgb9IDUDQ/zh-cn_image_0000002829204871.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC728634C061C549AB0B1E45090587431C5819B9AC8F0795A4162EDE3925553 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Qx6ZPBJhTJmyRbnp2TkE5Q/zh-cn_image_0000002807782706.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=25E8059C1885C62540BA52E73760D3983DE0721D38A6392147B2F1CCCE22B39D)
 
    2.3 抓取快照2：重复进出消息页面10次后，回到首页，单击"Take Heap Snapshot"，再抓取第二次快照，并停止录制，操作如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/V5XWdEObTD66fN5CjfQ_tg/zh-cn_image_0000002829084921.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=834BC95EFCC7896BC8B46E947D9F7890764D6BA748C09B3620E73BCA94C8914C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-c8nqOtiRBSTWyGzJ1t6ng/zh-cn_image_0000002835662707.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=236DE2820D2368C36820236D75608989E6BF2C1ADEAFED6BE62943D98AC137BA)
 
    2.4 在快照对比视图Comparison中，选择CompareTo Snapshot1，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LXBxhv2lTuudsaNQX2PYfw/zh-cn_image_0000002800525048.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=17CCFB4501255597089BE44CD35AEABA6AC40C828CEA66642CB1681996F3AD2C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/2GoIAMCoT1ae2wU9PpBsFg/zh-cn_image_0000002835942709.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=765603460DE88DAD933AF40A3B2D7D7DEBE8102F063D20E98E98A8217AE72B09)
 
    2.5 查看对象新增销毁情况，优先关注以下两类对象：
    * 数量为操作次数的整数倍或整数倍+1的对象（export出的对象本身也有一条引用链）。
@@ -126,7 +126,7 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    对比视图中的异常对象如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/neTUDNo0QHu9hzh5M99AsA/zh-cn_image_0000002829204867.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E51FC8803EFE6A5898F1101BDA4985FA0B9DA3B04C965D6CD3B4BCF70B8828 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/pjW9fO_1Rr-H98oaIap_KA/zh-cn_image_0000002807502716.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9002BED367C69E97639E66244DF17A5375EEB22A402FDBF7BD9B5CFE0E6577E5)
 
    关键发现：
    * 对比结果中，Test、LeakB、LeakC、LeakD等对象实例数量从0个增加到11个，上述对象实例泄漏。
@@ -137,7 +137,7 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    自26.0.1版本起，构造器节点均支持聚类展示，详见[聚类展示构造器或对象](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section16681149195317)。在"Statistics"标签页中，使用Ctrl+单击（macOS中为Command+单击）选择Test、LeakB、LeakC、LeakD等构造器。单击底部搜索栏的References按钮并确认，即可合并展示这些构造器下所有实例到GC Roots的最短引用链。具体操作请参考[合并展示最小引用距离](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section1759111226)。在右侧"Merged Shortest Paths"标签页中快速定位异常对象的GC Root。聚类结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Xo-v2whcTLqHSGSGf1e8YQ/zh-cn_image_0000002800685008.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2FF8FEE4EB62898D12F8E73B62684A51FF5E5D34F6AAFCE95A6CD1204151884)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-877LYURQWOO8qJOKY8V7g/zh-cn_image_0000002807782708.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F55346B0FA6B0FE1AB5C7529ADF6514B76AD9AC58F9AEF3646115A51EAFAA0B)
 
    合并之后可以看到从GC Root到叶子节点的完整路径，各对象的引用链如下：
    * Test对象：SourceTextModule(GC Root)->Test
@@ -151,34 +151,34 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    注：优先选择Distance数值较大的对象实例，是因为此类实例创建频繁且未及时释放，表明存在潜在的内存泄漏问题，需要进一步调查以确定具体的泄漏源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/JPDRLHZZTceYeNpAuSwvNQ/zh-cn_image_0000002829204847.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DBB11EFE482976DAB84C30C9A1D436F8B323C297536C7AD4371E5E20B137600 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/JLapJua1S6-ERue07L2swg/zh-cn_image_0000002835662709.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=19E8A338E05B87CD89347D61342F4DC0B020F041D40A79C11D742E7EBC64A159)
 
    单击"Shortest Paths"，获得如下Test对象实例的最短引用链：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ZTRECwqLRr65ugFMHKmB1w/zh-cn_image_0000002829084919.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4B1C288417596B07F97CD3A8FF9D81F496890EA1CFCFEF331534B3DE76CADD4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/MiBiisAmSFSZXniMjbVzXw/zh-cn_image_0000002835942711.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BDD9A387E62128B782BB95F0CC06B9DEF03B6E3AA281FF2628F1988CE1B5D2)
 
    同上，查看LeakB、LeakC以及LeakD对象的最短引用链。
 4. **分析VMRoot类型持有导致泄漏问题**
 
    4.1 根据步骤3得到的Test对象实例的最短引用链分析，该引用链的GC Root为SourceTextModule，符合模块导出对象持有导致的VMRoot泄漏类型场景，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WMpGH_P6REOi11CO19baCw/zh-cn_image_0000002800685002.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=698E2CFDB0D21DF120FF592D45EA83328553FFCB4E54B6DAA070B020976406D9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/3X_MfVVZSTuECYMtmTgY-w/zh-cn_image_0000002807502718.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01077418A207EC9CDD68C6DE21E60EFC3D31090E3B0CD74CAA1793EF4333DD2)
 
    4.2 沿引用链向GC Root方向排查，找到第一个业务对象：CacheTest.ts文件中的CacheTest对象，其cache属性持有Test对象未释放。单击后面的跳转图标，打开CacheTest对象实例详细面板，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/EHRLU3xUQuOkUtSWzyiXwA/zh-cn_image_0000002829084929.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9575F20BC88598A767A4DACCB7339A029D99C2D2310BD2DF014B61AE9837F2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MTgAv6FoTLCo7M7WQ7e57Q/zh-cn_image_0000002807782710.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=25570C25874D1679DA4116E5155935E6FC6970AF17869D033A8F9451A6363AD3)
 
    4.3 在CacheTest对象实例面板中，单击对象名后的跳转按钮，跳转到对应代码行，操作如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LQV4MUvAQH-p6cmjVZgFnQ/zh-cn_image_0000002829084903.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CC82B03BE31880D61ECFDB23FA9C8C7F7326D39CF67817B2AD492A51EE514B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/NuY9P5JvT2a3KaWfTGkTEA/zh-cn_image_0000002835662711.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE9445FFE0E3C1B0E3DCCDC88C386AB74E737FD791A5C181ED94D11F3FD25236)
 
    4.4 跳转到代码后分析：CacheTest对象存在静态属性cache，该静态属性中保存了Test对象，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/xGVKspdRR_CSKxKLUYUH2A/zh-cn_image_0000002829204861.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=04DBBB2B7A5629F43F7A0EEE525AC718EAD9CD29333FC976A34771DDBE621A20 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/R4Dz3gwWTz-wKI5qGlT9xQ/zh-cn_image_0000002835942713.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AACE2241F19205DFB53D11DF71764398213116969882161CD55E423C61EDECA)
 
    4.5 结合业务代码分析：MessageCenterPage组件创建时向CacheTest保存了一个Test对象，但组件销毁时未清理该缓存，导致内存泄漏，如下代码所示：
 
-   ```screen
+   ```typescript
    @ComponentV2
    export struct MessageCenterPage {
      // ...
@@ -199,7 +199,7 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    4.6 修改代码，将如下代码中KEEP_LEAK_ON_EXIT改为false，在页面销毁时清除缓存。
 
-   ```screen
+   ```typescript
    // Demo switch: when true, cached objects are kept leaked on page exit for memory profiling
    const KEEP_LEAK_ON_EXIT: boolean = true;
 
@@ -228,15 +228,15 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    修改后重新复现操作7次，并抓取快照验证：Test对象创建数量正常；但Proxy对象数量异常，创建70个未销毁，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/C3zHh20yTni1fenjlFnkQg/zh-cn_image_0000002829084909.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73E20EDA4CAC9464A8B12329FA347C6FDA73BC7E6C2669F3A5875F34296912C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/VuKDe4B9SiWUej5iYyuF1w/zh-cn_image_0000002807502720.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1DC099F95F285CC8694FD6F6250F12AE8523F3A00FD47B4A4C53A838259265)
 
    4.7 参考"步骤3：追踪引用链"，找到最短引用链。该Proxy对象的Distance为1，说明GC Root直接持有该对象，即Native侧句柄持有该对象未释放，属于Local Handle或Global Handle引用JS对象导致的内存泄漏，最短引用链如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/ft4HwiIWSYyTv_eZMrLIvw/zh-cn_image_0000002829204873.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3D7A8E68CFDA9BBF2C2699E4E3D4FA1B38ABB5B16551AA67184EF3DA2F70D7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/XV7umZkgSiaSnsx3MwHaCg/zh-cn_image_0000002807782712.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED76EBA21AF4471D129074A0D490796157568FAFF2D7DE7CC88AD6F5291BE981)
 
    4.8 查看Distance为1的Proxy对象的References信息，确认Global Handle引用该JS对象导致内存泄漏，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/6OtaJINzQeW3nxZg4aYfBw/zh-cn_image_0000002800684988.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=063ED26A959505E77B402B9C4A55770942FEF53E2F580D02448EEE6C71C376C3 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BTjsf5v7QXWtoG0EVcvHMQ/zh-cn_image_0000002835662713.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC339AAC792D0980AC29F9971DBE566466C23BCEACA82E51ECB6B942D6745085)
 
 ### Native句柄类型泄漏分析流程
 
@@ -246,41 +246,41 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    1.1 连接真机并运行项目：①单击Profiler工具；②选择对应的真机设备及进程；③选择Allocation模板；④单击Create Session按钮创建Session。操作如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/JjriKmhAT8meF5bODYEKPw/zh-cn_image_0000002800525036.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F865078D9405D02BB92FCC8474F6FB340347C82759C8014AE13F05AC8D1C7CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/QovIYJYbSU2tUtdC_3rZhQ/zh-cn_image_0000002835942715.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61C14F8306E590C5A37AD6A3B38F93D2C55A04EAF317E3893A55B433B002CB5)
 
    1.2 配置开关：勾选"Local Handle"和"Global Handle"，这是关键配置。Allocation将专门捕获与JS-NAPI句柄相关的内存分配事件。如果底层镜像不支持该功能，则会提示"当前镜像版本不支持，请升级镜像"，配置界面如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZVJ8Wny7S_-Opd-Lzb8-AQ/zh-cn_image_0000002800525040.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD88B985FB0B14CC5B6616ABBCDE7DDE9459F7CCF5723C9984DDE63D7910F3F4 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/LXUgvKB3T-GBFUnpu8QF5w/zh-cn_image_0000002807502722.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44FBA937FEC97DE4C9B7B2B7B666E7C501ACE12F86F661C8A05A992DD60B0E0)
 
    1.3 配置泳道范围：勾选ArkTS Snapshot泳道。Allocation将在录制结尾时自动抓取一份Snapshot快照用于关联分析，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YPvWTUOXRSu2sGy2LO4KbQ/zh-cn_image_0000002800525058.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF9390466EB610188BC968760695F0438DBD80FA16E438C3E75FD7B6F7101A33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DvLTeAYwQiy-yBc8t1YgAw/zh-cn_image_0000002807782714.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=95647272656271B903DCD6BE48C508CA4388A81597D0A09BDA27AFD8188E047C)
 2. **启动录制并捕获数据**
 
    2.1 启动录制：勾选"Local Handle"开关后，若本次为应用生命周期内首次录制Local Handle数据，系统会弹窗请求重启应用以便录制对应信息，此时单击OK允许重启即可，弹窗如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/wtTLBvd3TLa2NkCl4-AFOA/zh-cn_image_0000002800684990.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0DD43D910068D3D4F88A1519C7044A7A4C1C3264221E87B5F5A78333228459 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/6ixkU427TCSCYkTRTgF3dw/zh-cn_image_0000002835662715.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3114538E185B214B320A6BD55455C9B3CB7BD7B15A6CF00D804A3A8E3D8C659A)
 
    2.2 运行应用程序：运行目标应用，反复执行疑似引入内存泄漏的业务操作，以增加内存压力并捕获更多内存分配数据。
 
    2.3 停止录制：停止后系统自动抓取一份Snapshot快照用于关联分析。单击快照，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/S0rDHfL8SZeE7hFD8nNhUw/zh-cn_image_0000002829084907.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AB18B26AFDF5DD5FB8A3F78199E936D4B4118FD7A596766D06B0E74D8D3501)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/fuqzN1pBQHigQvmBg8pfhg/zh-cn_image_0000002835942717.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=489EC7A753B65277FBC52D560DCB82DCF987D802FF27A99157D0B6C33540CB8F)
 3. **定位泄漏对象并分析Native句柄引用**
 
    * 虚拟节点handle：Snapshot内存快照中，虚拟节点handle包含四种RootType的虚拟节点信息，对应四种GC Root类型：VMRoot、FrameRoot、LocalHandleRoot、GlobalHandleRoot。RootType虚拟节点仅代表GC Root的类型，根据持有GC Root的RootType虚拟节点即可判断其类型。其中，API24及之后版本的内存快照支持查看LocalHandleRoot和GlobalHandleRoot，API26及之后版本的内存快照支持查看VMRoot和FrameRoot，handle节点如下图所示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/0jdD08ePRWCvCIRZYU8SXA/zh-cn_image_0000002800525042.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A97D0AEA298C8576877ABE607110752224CC261BCB895DD32435D316BAFD269 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/oL_2ioICQQ6fPW8q9FfA9Q/zh-cn_image_0000002807502724.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6435FA50AAE9D7F18D83114C9F543D19F06579F455871BCD7F1567F322AC3D8)
    * GlobalHandleRoot聚类分析：本案例为Global Handle引用导致的内存泄漏，因此选择GlobalHandleRoot进行聚类分析。在"ArkTS Snapshot"的"Statistics"标签页中，选中并展开handle虚拟节点，选中GlobalHandleRoot，对GlobalHandleRoot进行聚类，如下图所示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/XLSg3zYkRzWq9tQRhwIk1Q/zh-cn_image_0000002800525046.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=17BD1FCD45E0E0B2BFB91C6188A5837DF91BD7EA3EFEC0422CCACD7630C89F1C "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/6u7LcwTVQ2KFAmv8DUcSrg/zh-cn_image_0000002807782716.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4F1172C75F32567AC24BB094105D9534C8325445A85B2FDF040711712BD786)
      > 说明
      >
      > GlobalHandleRoot聚类分析功能自DevEco Studio 26.0.0版本起支持，低版本DevEco Studio的Profiler中不提供该功能。具体可参考[聚类展示构造器或对象](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-snapshot-basic-operations#section16681149195317)。
 
      展开并选中一个Proxy对象实例，并在右侧"Native List"标签页确认节点信息，可以看到调用栈底层的符号为ArkGlobalHandle，如下图所示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/pnRY8s76TJir5aLMobtWcw/zh-cn_image_0000002829204853.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=59DCAFF53885E74D1B58AEBAABF1A800D3E27950F1BEB246EA13958A45127570 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mrPh5MSTRR-llxjT_xwA4g/zh-cn_image_0000002835662717.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64532F660179799FCED7F213C4BC8B8F98518ADA8542551483EC2DE5622E8E1)
    * 关键信息：通过调用栈定位应用Native代码（可能是ArkUI框架代码或应用自身代码）中创建napi_ref的位置。
 
    > 注意
@@ -296,13 +296,13 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
    调用栈分析结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/rO-nAOQQS2W8lD18AB65wA/zh-cn_image_0000002800525034.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A586C08B3DE2BBF4B47A087AAE0312E9E3A3E4EBF66E5D7E13BA8BC1552DFB06 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/_tbPJS-ISEa0uV1DDSfEGA/zh-cn_image_0000002835942719.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=39227F457122705233212396C1637FD6C88D6FBF4AAE5B5F82E7A96A625F032A)
 
 ### 优化修复
 
 1. 根据上述调用栈分析结果，在Native代码中调用napi_delete_reference()释放引用，需要将如下代码中KEEP_REFERENCE_LEAKED设置为false：
 
-   ```screen
+   ```cpp
    // Demo switch: when true, the created napi_ref is kept leaked for memory profiling
    static const bool KEEP_REFERENCE_LEAKED = true;
 
@@ -338,11 +338,11 @@ ArkTS运行时采用[HPP GC](https://developer.huawei.com/consumer/cn/doc/harmon
 
 优化修复后的内存曲线如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/E6UYl8pgQdeVfXR6s2qw9w/zh-cn_image_0000002800684994.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=C214D80CD2E3092DD07924878D4B76CBFF6DD56011938C09BC18A3A1776A1903 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/e_tXH-SUQbKPKmGno6DXkA/zh-cn_image_0000002807502726.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6716431B92208D6E4FEE25E323D0E063AACE4F06D3F11966B2499D5C0BD1A59)
 
 快照对比结果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/tUieWn98Q8C3MZxOUu9eEg/zh-cn_image_0000002800684996.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D669D4AA8C5074AAF48FF5F8465BAD2D9B940C9DCFD3426E1320F78C8E03CFA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/slLooZIJRrylrHteJNfa_Q/zh-cn_image_0000002807782718.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F601F791A882CF49E0D0C32419359D4BAA1CF34ED4C148DC4F000C5E44810256)
 
 ## 术语介绍
 

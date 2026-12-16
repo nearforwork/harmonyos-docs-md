@@ -102,7 +102,7 @@
 
 **图1** 权限申请弹窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iNGXDoiXSR2chSOlQp1jaw/zh-cn_image_0000002829301829.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCD2A1FE7A7F9B77221BA4100C93FD66A193532924B100D04BFD5E0050A7187)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/fbpawC_5Q_O0YMd4NrEpUw/zh-cn_image_0000002807170034.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7978DF62AC590B028E8F19FEBB8640B9E64B4DE1AF461449159D1858C0FB23E7)
 
 接下来介绍模糊位置申请的实现方法：
 
@@ -186,7 +186,7 @@
 
 用户往往不愿意授予应用对其所有照片和视频的访问权限。因此，HarmonyOS在API9版本之后引入了@ohos.file.picker，以满足用户正常的数据访问需求，同时最小化应用的数据泄露风险。通过减少授权范围，降低授权的颗粒度，例如用户在发送图片时，仅允许应用访问用户选择的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XJMJTBEDQwiB4AA9oe6brA/zh-cn_image_0000002829341881.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF7675B3BB183220693549870578FEBD7FA2B66A5075C69D047F9DF0E55F0607)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TSrx9ybbT3G1L2b633MQuw/zh-cn_image_0000002835609691.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEB1FB2CC15C3AC825678D714B5A5666AD222CDEA253790D447725EEA2A66C5B)
 
 示例代码如下：
 
@@ -280,7 +280,6 @@ accessManager.requestPermissionsFromUser(this.getUIContext().getHostContext(), [
       hilog.info(0x0000, '[AppPrivacyProtection]', 'request permissions denied');
       // ...
     }
-  })
   .catch((error: BusinessError) => {
     hilog.error(0x0000, '[AppPrivacyProtection]',
       `request permissions exception. errCode = ${error.code}, errMessage = ${error.message}.`);

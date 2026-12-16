@@ -11,10 +11,6 @@
    * "domainVerify"设置为true，表示开启域名校验开关。
 2. 检查应用中指定的目标应用HAP包是否安装成功。
 
-**Q：HarmonyOS是否支持从短信链接跳转到指定App？**
-
-**A** ：可以设置一个链接，点击此链接，就能拉起目标应用。然后把此链接放进短信中，即可实现从短信链接跳转App。此链接可以使用App Linking实现。设置链接具体操作步骤可参考[使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-linking-startup)。
-
 **Q：已接入扫码直达服务，如何在应用的生命周期内获取到对应的码值信息？**
 
 **A** ：参考官网接入扫码直达服务-[开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/scan-directservice#开发步骤)中的代码，根据不同的启动场景（冷启动/热启动）在onCreate/onNewWant中获取到对应的码值信息，并作出相应的处理。

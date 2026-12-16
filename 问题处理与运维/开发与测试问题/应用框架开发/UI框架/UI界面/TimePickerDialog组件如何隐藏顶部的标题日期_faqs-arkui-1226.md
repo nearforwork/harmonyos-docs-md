@@ -6,7 +6,7 @@ TimePickerDialog组件标题的日期如何才能隐藏？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/mMd1DM5mRe2mx6-n8dc5GA/zh-cn_image_0000002658953237.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=5446D2BE7ABEE75DB6E68B51AC650D9DE22BE763F865D8D3A3733C052ABFFB7F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/mMd1DM5mRe2mx6-n8dc5GA/zh-cn_image_0000002658953237.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=5072712AA72254BD64E40D5D0678D0CF291C4E2CAB425D940737B892F4B78856 "点击放大")
 
 ## 背景知识
 

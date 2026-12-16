@@ -14,7 +14,7 @@
 
   路径描述：从上底左侧点(150,0)开始，水平向右画到(250,0)，接着以半径20的圆弧连接到(270,20)，再直线延伸至右下角(350,180)，然后通过另一个圆弧过渡到(330,200)，再水平向左到(50,200)，接着用圆弧连接到(30,180)，然后垂直向下到(30,20)，再通过圆弧回到起点(50,0)，最后闭合路径。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ErfDlKyGQqinW-idcuQ_RA/zh-cn_image_0000002710157063.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD7174255F2814214D1451A7A69A589EF7A9BFC8FCEC677E6FC9FF8DF71E5DE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ErfDlKyGQqinW-idcuQ_RA/zh-cn_image_0000002710157063.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A09A10073C199C8077F356A0F577DEC805D84CBB22012E517E2D3E006DABC8E "点击放大")
 
   示例代码如下：
 
@@ -44,7 +44,7 @@
 
   构造一个宽度与图片一样，高度为图片1.5倍的RectShape，为此RectShape设置圆角，然后将此RectShape进行偏移。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TQEmm2FJRaOLNJI9qogrYg/zh-cn_image_0000002680480188.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E7272AAB2B3D376D62DFB4156B7E708423AC5BC28EE5D2DD9104918E2CABF6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/TQEmm2FJRaOLNJI9qogrYg/zh-cn_image_0000002680480188.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA47EE7EAE34B3EBE19DDB42D700594ACEA1819F6CE616A21AFDB0235FA4042 "点击放大")
 
   示例代码如下：
 

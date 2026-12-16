@@ -34,7 +34,7 @@ RSS内存泄漏常见原因有：
 
 开发者可以通过以下几种方法读取到进程的常驻RSS和Swap RSS内存占用：
 
-**方法一** **：**在shell命令行或应用代码中读取/proc/{pid}/status
+**方法一：** 在shell命令行或应用代码中读取/proc/{pid}/status
 
 ```screen
 cat /proc/<pid>/status | grep -E "^(VmRSS|VmSwap|Rss)"
@@ -50,7 +50,7 @@ RssShmem:             12 kB
 VmSwap:     1484 kB
 ```
 
-**方法二** **：** 通过PerformanceAnalysisKit中[hidebug.getRssInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebuggetrssinfo24)()方法获取当前RSS和Swap内存占用。
+**方法二：** 通过PerformanceAnalysisKit中[hidebug.getRssInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebuggetrssinfo24)()方法获取当前RSS和Swap内存占用。
 
 ### RSS内存泄漏检测原理
 
@@ -105,6 +105,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 对于RSS内存泄漏故障，开发者可以结合以下几种维测日志进行问题分析：
 
 * 轻量化Smaps日志，用于分析RSS内存泄漏时进程的RSS内存的详细分布。日志内容可以参考[RSS内核管控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-guidelines#rss内核管控)。
+
 * 轻量化NMD维测日志，用于分析RSS内存泄漏时进程NativeHeap内存的详细分布。维测详情可参考[内存维测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-guidelines#内存维测)的LOGGER_MEMCHECK_SAMPLE_NMD_INFO字段。日志内容如下：
 
   ```screen
@@ -145,8 +146,8 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如果需要进一步定位到代码行，可以参考以下方法获取NMD维测日志与内存栈日志进行下一步分析：
 
 * 通过订阅[应用灰度采集](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiretrieval)，在运维态订阅内存调用栈日志。
-* 应用自行通过[RSS内存大小获取方式](#section2077483014414)监听RSS水线，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集内存调用栈日志。
-* 通过用户描述、资源泄漏事件中的页面切换信息或流水日志等信息推测故障复现路径，参考[开发态问题分析方法](#section1663214591559)使用DevEco Studio的Profiler调优功能抓取相关内存调用栈日志。
+* 应用自行通过[RSS内存大小获取方式](#rss内存大小获取方式)监听RSS水线，在合理的时机调用[OH_HiDebug_StartProfiler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_startprofiler)方法主动采集内存调用栈日志。
+* 通过用户描述、资源泄漏事件中的页面切换信息或流水日志等信息推测故障复现路径，参考[开发态问题分析方法](#开发态问题分析方法)使用DevEco Studio的Profiler调优功能抓取相关内存调用栈日志。
 
 > 说明
 >
@@ -155,7 +156,7 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 
 ## 运维态问题分析方法
 
-对于运维态通过[订阅资源泄漏事件](#section151162273105)感知到的资源泄漏故障，开发者可以优先参考[基础日志分析方法](#section112542151112)对获取到的基础维测进行分析，初步定界至二级根因。如果已经通过[内存栈日志获取方法](#section18531162841113)获取到了应用内存栈维测日志，那么可以尝试根据[内存栈日志分析方法](#section94641340515)定位至泄漏点。
+对于运维态通过[订阅资源泄漏事件](#订阅资源泄漏事件)感知到的资源泄漏故障，开发者可以优先参考[基础日志分析方法](#基础日志分析方法)对获取到的基础维测进行分析，初步定界至二级根因。如果已经通过[内存栈日志获取方法](#内存栈日志获取方法)获取到了应用内存栈维测日志，那么可以尝试根据[内存栈日志分析方法](#内存栈日志分析方法)定位至泄漏点。
 
 ### 基础日志分析方法
 
@@ -164,8 +165,8 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 |内存类别（通过Category列获取）|二级故障根因|定位手段|
 |:--------------------------------|:--------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------|
 |native heap|NativeHeap堆过大|参考[NativeHeap堆过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode)。|
-|AnonPage other（包含[anon]或已命名的Name）|其他匿名页映射大|参考[NativeHeap堆过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode)。|
-|ark ts heap|匿名映射-动态ArkTS虚拟机堆内存较大，但还未OOM|优先用Smaps定界到二级根因。|
+|AnonPage other（包含[anon]或已命名的Name）|其他匿名页映射大|参考[匿名映射过大导致内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-nativeheap-fault-mode)。|
+|ark ts heap|匿名映射-动态ArkTS虚拟机堆内存较大，但还未OOM|优先用Smaps定界到二级根因|
 |FilePage other（name中包含ashmem）|匿名映射-Ashmem过大，但还未触发Ashmem泄漏管控|优先用Smaps定界到二级根因。|
 |jsvm heap|匿名映射-龙雀JSVM虚拟机堆内存较大，但还未OOM|优先用Smaps定界到二级根因。|
 |kotlin heap|匿名映射-KMP Kotlin堆内存较大，但还未OOM|优先用Smaps定界到二级根因。|
@@ -179,11 +180,11 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 |.hap|文件映射-HAP包过大|优先用Smaps定界到二级根因。|
 |FilePage other|文件映射-其他过大|优先用Smaps定界到二级根因。|
 |/|Native Heap、ArkTS虚拟机堆、文件映射等组合使用过大|优先用Smaps定界到二级根因。|
-[**表1**内存类别与二级故障根因映射表]
 
 具体分析方法如下：
 
 * 通过订阅[资源泄漏事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-events)，开发者可以在沙箱中接收到故障日志/data/storage/el2/log/resourcelimit/RESOURCE_OVERLIMIT_XXXX_XXXX.log。
+
 * 在故障日志中找到关键字LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO，并读取数据如下：
 
   ```screen
@@ -238,13 +239,18 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 开发者可以将内存栈日志导入DevEco Studio中，分析其中可疑的内存调用栈，排查可疑内存泄漏点：
 
 * 单击下图①处导入文件按钮导入内存栈日志。
+
 * 基于前置分析的二级根因单击选择不同的泳道，如下图②处：
+
   * 如果二级故障为NativeHeap堆过大，那么选中All Heap泳道。
   * 如果二级故障为其他，那么选中ALL Anonymous VM泳道。
 * 单击③处Call Trees查看内存申请调用栈。
-* 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-* 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/q13vVqFjQaWj-CZS1DWJhw/zh-cn_image_0000002829205419.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7071CD98601B4C9E3FE28F572FD52B4D6FAD8DDFB289145A9E4972B22C4759E "单击放大")
 
+* 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
+
+* 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CALmnpxLTsS5tpJbqevrFg/zh-cn_image_0000002807782906.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3ABDDF602EFE536B5C5FFEB4EB644A985232D43E37B4605C8B99B9116453F4A)
 * 结合调用栈对代码进行分析，找到泄漏根因。
 
 ## 开发态问题分析方法
@@ -342,12 +348,14 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 
 ### 故障分析方法
 
-* 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"RssThresholdKiller"如下图④所示，说明应用在调试过程中发生了RSS内存泄漏故障。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/v709QdMDQiWkLbML7UAlMA/zh-cn_image_0000002829205421.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13D6A20923D9361497B6ABA9405417DA173D9018DA0CAB054ACCA7A8526563F "单击放大")
+* 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"RssThresholdKiller"如下图④所示，说明应用在调试过程中发生了RSS内存泄漏故障。
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4ay8qMcfRo2GPbYGk4oXzw/zh-cn_image_0000002835662907.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5AE6E87EC3D6534DC8EAFB3B72CD7410FAAA6FBDC8A89B19984E1415282257)
 * 确认问题为RSS内存泄漏后，开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。如果发现应用内存占用超出开发者预期，那么可以初步断定存在内存泄漏问题。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/b4qhn9EMTUm8phKY8wde0g/zh-cn_image_0000002800525610.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC473A6DAD90B2B59FD0B554A8B781CBD10728863A83AB2FCB1D78AD2475206 "单击放大")
-* 展开Memory泳道，如果发现Native Heap、AnonPage Other、Dev、Guard、.so、.ttf、Stack等泳道增长明显，那么可以初步定界为RSS内存泄漏问题，并且能精确到是哪种二级根因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/HEaFgJksQWOI1bGDL0Hacg/zh-cn_image_0000002829085475.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=242B1CD87553864256D4779C3062D3CCEF17B8E6A4C0150B7CC1A35AEA1A4867 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/VRQ2Q8FDSSK1mRaWb4wy3Q/zh-cn_image_0000002835942909.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6782C0C33DD4FD0ED07E5BEE6BCB3E183BCEB872A3A739D0857015279AB301)
+* 展开Memory泳道，如果发现Native Heap、AnonPage Other、Dev、Guard、.so、.ttf、Stack等泳道增长明显，那么可以初步定界为RSS内存泄漏问题，并且能精确到是哪种二级根因。
 
-* 最后根据二级根因，结合[内存栈日志分析方法](#section94641340515)定位内存泄漏点。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2DFjEWDUR8SOn1LXxjsXug/zh-cn_image_0000002807502916.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E437D69C13ADB6BE80FEF61AA50B4ABD2C874A6156F4C7A5FAC0A1DCB6C40C2C)
+* 最后根据二级根因，结合[内存栈日志分析方法](#内存栈日志分析方法)定位内存泄漏点。
 

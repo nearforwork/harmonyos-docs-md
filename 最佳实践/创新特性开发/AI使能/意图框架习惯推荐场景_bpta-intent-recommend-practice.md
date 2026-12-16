@@ -16,11 +16,11 @@
 
 以"音乐播放"为例，从意图注册、意图共享以及意图调用三大块介绍意图运行的开发过程。如果应用支持播放功能并且需要实现推荐播放接续，例如音乐、长视频以及课程的播放接续，可以参考本文。首先需要在设置中开启意图框架调试，如下图所示。确保意图框架调试开启且在界面成功展示设备支持测试应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/k_n1M2IRTnagvzkztQB3yA/zh-cn_image_0000002829204773.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=53E1E20BC19BDC2B93265D52D545CF90103DF1C9A057286BA876670A5F5407D4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/x8-tq1BeTj-6UWxXG6lWmw/zh-cn_image_0000002835546443.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F1EEA45FC36799E4B040C52AAEFE1D6DB0BCD5A4A23878677EEE377FB19852 "单击放大")
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/vjP-kp9vSSqZlF2oSLJoVA/zh-cn_image_0000002800524958.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=029BF6EDE4B20EB5F84AB3D1F36B056FF5103EAEA5C6E314AA726A8AFBA9E10B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7aAhB3LJR727iHuIvApv7A/zh-cn_image_0000002806946820.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD610EBE22470E037403DAE4231E94930501E1A14B979AEC3923DA3ED159FB9 "单击放大")
 
 1. 在应用工程中新增PROJECT_HOME/entry/src/main/resources/base/profile/insight_intent.json文件注册意图，指定意图名称和所属垂域，并且指定一个意图调用逻辑入口。比如在本示例中将调用逻辑放在了EntryAbility下的InsightIntentExecutorImpl文件中。
 
@@ -175,7 +175,7 @@
 
 3. 调用[shareIntent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-arkts-api-insightintent#shareintent)接口将意图对象输入到HarmonyOS，用于学习用户的行为规律。成功共享后"小艺建议"会展示对应应用的音乐模板卡片。展示效果如图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/K1ifsRlsSV-sEw980aVJhw/zh-cn_image_0000002800524960.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0A1533A4BC264601E5FECB63002691790C5DA8F1D176C04706FC82A651E9E9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ryyZgQMCRM-I1uGlhe6-Fg/zh-cn_image_0000002807106734.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC3406A425F76DFD84065D170D9F8835E211A21737561C89F4414A060E3B040 "单击放大")
 
    ```typescript
    static async shareIntent(context: Context, input: string): Promise<string> {
@@ -297,7 +297,7 @@
 
    如果想删除掉意图，可以调用[deleteIntent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-arkts-api-insightintent#deleteintent)，在注册文件只有一个意图的情况下卡片入口会消失。运行效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-PhY9ajlTDyqMs-mi0FiKA/zh-cn_image_0000002829204775.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C79991F66580E81E04D94E9CEAEDAEA43D907371A28F607686686CAF4BB3A2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-VmHaYEiQlOuRsfKWYUK_g/zh-cn_image_0000002835546445.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2F49AAFF6DA1374667F34A965B854B7A915F070D2E58497938E9933B870CB4 "单击放大")
 
 > 说明
 >

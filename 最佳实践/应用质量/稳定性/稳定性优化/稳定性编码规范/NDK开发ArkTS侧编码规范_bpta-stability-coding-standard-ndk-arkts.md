@@ -25,7 +25,7 @@ NDK工程创建步骤及目录结构可参考：[创建NDK工程](https://develo
 }
 ```
 
-依赖文件中引用的so名称，要与CMakeLists.txt文件中定义的模块名称保持一致。
+依赖文件中引用的so名称要与CMakeLists.txt文件中定义的模块名称保持一致。
 
 模块根目录 > src > main > cpp > CMakeLists.txt
 
@@ -40,10 +40,10 @@ endif()
 include_directories(${NATIVERENDER_ROOT_PATH}
                     ${NATIVERENDER_ROOT_PATH}/include)
 
-# Declare a shared library artifact named libentry.so, where SHARED indicates that the artifact is a dynamic library, and napi_init.cpp is the source code for the artifact.              
+# Declare a shared library artifact named libentry.so, where SHARED indicates that the artifact is a dynamic library, and napi_init.cpp is the source code for the artifact
 add_library(entry SHARED napi_init.cpp)
 
-# Declare the third-party library libace_napi.z.so required for linking the artifact entry
+# Declare the third-party libace_napi.z.so required for linking the artifact entry
 target_link_libraries(entry PUBLIC libace_napi.z.so)
 ```
 
@@ -106,7 +106,7 @@ export const add: (a: number, b: number) => number;
   "author": "",
   "license": "",
   "dependencies": {
-    // Depend on other modules within the current project
+    // Depend on onther modules within the current project
     "library": "file:../library"
   }
 }
@@ -141,7 +141,7 @@ ohpm install library --registry http://localhost:8088/repos/ohpm
 }
 ```
 
-**引用native方法** ：
+**引用native方法**：
 
 ```typescript
 import { hilog } from '@kit.PerformanceAnalysisKit';

@@ -28,7 +28,7 @@
 
 当动态模块为HSP时，基础功能Entry包的oh-package.json5中需要[添加依赖项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-dependencies)。添加HSP模块的动态依赖方式可参考[如何配置oh-package.json5动态依赖](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-compiling-and-building-48)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Mk758gVQQkCpbDjI4H0AEQ/zh-cn_image_0000002648285864.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D448D65A443E89C03CEC7B53C1E57A8601FF6476C5736B3D224EC9B7CDCB3E50 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-sIoaBkxTwKDoVCtwm1kSA/zh-cn_image_0000002648285864.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FA58D017D5F839134B786C61EFD5E5249A9C30E1944FD745F7D564E342FEDD "单击放大")
 
 **步骤二：按需加载下载安装扩展功能包。**
 
@@ -43,17 +43,17 @@
 * 对于动态模块为Feature类型的HAP，可以通过UIAbility中的[startAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startability)方法拉起动态模块HAP包中的页面。
 * 当动态模块为HSP时，可通过基础功能Entry包HAP[动态import](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dynamic-import) HSP模块名或动态import HSP模块名文件路径的方式调用HSP中的方法或组件。 说明
   >
-  > 完整按需加载动态HSP可参考：[产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall_arkts)。
+  > 完整按需加载动态HSP可参考：[产品特性按需分发(ArkTS)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts)。
 
 ## 常见FAQ
 
-Q：按需加载[接入调试功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/store-moduleinstall_arkts#接入调试功能)，如何在沙箱中导入动态模块。
+Q：按需加载[接入调试功能](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/store-moduleinstall-arkts#接入调试功能)，如何在沙箱中导入动态模块。
 
 A：Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory)、一般暂存区目录、日志目录、设备公共目录、媒体库目录。
 
-1. 按下图点击切换Device File Browser沙箱视图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/DHdYWhBWRkaWWXeJ3X2MjA/zh-cn_image_0000002648286216.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F2AFBDE5ECAD074C2C5B023BCF1E22A8395A8EA7C6F33EC22C841A999478BF)
+1. 按下图点击切换Device File Browser沙箱视图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gPy2m2VGQnujdEnbBXxMEg/zh-cn_image_0000002648286216.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C42BDD07FDC865A58B0D2AD1745CAE0248ECE510EB054531C29B3B324A6A80E)
 
-2. 在//data/app/el2/base/cache/moduleinstall/下添加对应的动态模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/l_9oC_aTTlC-Jd-hHhpeSg/zh-cn_image_0000002648126326.png?HW-CC-KV=V1&HW-CC-Date=20261211T092742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C79AD3BC5E2353063ED2EA7EC380C06B7E58CEA8020BC24DA54712E2DE3D0B "点击放大")
+2. 在//data/app/el2/base/cache/moduleinstall/下添加对应的动态模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/U0U82d1MT--Dvfuab0BYjg/zh-cn_image_0000002648126326.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81A0BDD09222FB912580945191C991EB70505A9FCEB6B0F489E149D7340CF81 "单击放大")
 
 Q：应用未上架如何测试按需加载功能？
 

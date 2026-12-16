@@ -21,7 +21,7 @@
 
 即时通讯应用的UX设计可参考社交通讯类多设备响应式设计指南的[社交通讯类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples2-0000001793536901)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/TwHjkHA2TImATpbPz9dBZA/zh-cn_image_0000002800685736.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B784D99C43C64D2B5AE13B91386711FE51F848BA5B263C00A119990799666D0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/YU5UNWzmSA25TiBCkuuVnw/zh-cn_image_0000002835547535.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3C172ECB6C0FDFAF94AC853C6B4C94C1A7F36A5E0F3E271A116ACC05C971E1 "单击放大")
 
 ## 工程管理
 
@@ -113,7 +113,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|消息页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JCW1zGhhQ3ahWF4MScvGVw/zh-cn_image_0000002800685734.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=466A936C1619CF9E6B9C73D245B9E2969D8DF22862084B7426639CF6C1593637 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/R325eIQVRqKOzncJ9NU8RQ/zh-cn_image_0000002829085647.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6597212495E4D8E65EBFE01C0D42929DC9F3435AD34509ECD60ABC0A0F75517D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mZB-YsbWReO61FGVAmdS5A/zh-cn_image_0000002800685730.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5675D70E99F77DEEE748D391D68EF9E22C25038CC49C4643657DA697704BE233 "单击放大")|
+|消息页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/isgk7V3aRK2nDwBu5d4POg/zh-cn_image_0000002806947898.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F128FDF0FC01BC9D2382C6B4208AC421AA1B5E40C441B3D76F2D873E981F8B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qiHQkv1BTyq-9RCndO849A/zh-cn_image_0000002835387571.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF8B47234DC63B7407DBD9834F9C44AAA629314ABFF2985136C5491CE3CB048 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1iRUBOMcSZmpuq-m9NBjng/zh-cn_image_0000002806947896.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=288AAC77E57AB35E6914B65DD7F1E7CE36FF9DC86A0527EB3F616468C3F86F72 "单击放大")|
 
 **界面开发**
 
@@ -133,7 +133,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|通讯录页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/mbFgCsSzRE6XVgkQtPSTMQ/zh-cn_image_0000002829085659.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1524132B5F2E56AEE8600C3F1853A8EAF2F5EC914EB805A05A671519728CD8D7 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/UL-G9nI-QP-RFkojy09SzQ/zh-cn_image_0000002829085651.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBCF3DEC344CB2BEA07BB23DC6B83C9D7D2DFE8D7F9A33302811F258BEFB1DF3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/F9i1XhYYRBG3h7_ewqSBag/zh-cn_image_0000002800525792.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=77263CE3FB3C5D211D5A5ED188A3234E19913FDD6D0D1FEA5F7D17C2658CE746 "单击放大")|
+|通讯录页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/lcff7T26TCWDAw414o1eQg/zh-cn_image_0000002807107812.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ADECDDDF7928BF1B85E81CA9F0BDC749D15FE99F782BECE6D447AD77ECAE3F4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/oh0A1IYnQYCCARMaKaWCKQ/zh-cn_image_0000002835547539.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9384344CEE00870331AF54D6BAA1B05A82305D65E0AA6C52A477F5F4BB35985B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VJc6BvolS9u4Oci1_x8zHQ/zh-cn_image_0000002835387559.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5508A7D2589B0FDDC87198A7A1A6C5919025CDCB03A2F644168E1F4D372DB2 "单击放大")|
 
 **界面开发**
 
@@ -153,7 +153,7 @@
 
 |横向断点|sm|md|lg|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|朋友圈页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/4WQ5BYFsSES2ZJc7YmWHcQ/zh-cn_image_0000002800525794.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9073A47C0949C709E370529A7BFF2EB8325CBF2E9CE0DDCF61003D3681E6BE1D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/T1nddfUeQDe65z89dcFcZw/zh-cn_image_0000002829205603.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD73ECD4035BA8E29D124AFEA4F1CEC7F63063985468DD92245A59CD6F415714 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/_pyrlBT8RNaF7c-lHbljVA/zh-cn_image_0000002829085649.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=15967E476D2AD53D17CA31AD03FA6FFC64E42E5ED5123EE335F4E4E14B033E6C "单击放大")|
+|朋友圈页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/F2-4ClaTRrq6AZMAYd5IJA/zh-cn_image_0000002835547541.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B38FE87DA3C61507D91A2929BD81F09B0C006D5AD2D142CE89BCC1A99D5F6432 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ogd3FUOlQiaWqjV0hWSiAg/zh-cn_image_0000002806947906.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4F01F18FB288EE14A48DF71D5D02007AB3CA816FCD0C105051AFAAA431E0911 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/tyt-b85oS76wJnVsErFFsQ/zh-cn_image_0000002807107822.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEA606CD58B3769AC846F3D4008904BBA47001DC48C7518F440A0A7F6206A00 "单击放大")|
 
 **界面开发**
 
@@ -173,7 +173,7 @@
 
 即时通讯应用消息页主要用于展示消息列表、消息详情，满足用户聊天需求。根据功能设计，将消息页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zbuUnEpcSEisC3Alllj4SQ/zh-cn_image_0000002800525786.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC3F231E6C1E2F77C93B1BDC800D7990B1D64A6EA389AE02D6835073A340300 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/mrHCdjPkTaSVPrEkQ4KY-g/zh-cn_image_0000002835387567.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A03E4F4FE3AD6F5F70A944D6CD1AD49FE252D4BDCE706E4CD8CD6CAD53DF0B "单击放大")
 
 **界面开发**
 
@@ -191,7 +191,7 @@
 
 即时通讯应用通讯录页主要用于展示通讯录列表、联系人主页，满足查看联系人需求。根据功能设计，将通讯录页相关内容划分为5个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xE7lvXwfSpCM3yhTxPeZRg/zh-cn_image_0000002829205599.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D3BB0F7C74EAB9A178371FBF8707D30E1DD0088877200466C7B501D5E7E513 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SXV2tfuoRv2BxTNcGN4ALw/zh-cn_image_0000002835547547.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FBCFE5D13B2B2F9AFA7734E911F833ABD498A6FA3870D51E4A66E97A6F45A1 "单击放大")
 
 **界面开发**
 
@@ -209,7 +209,7 @@
 
 即时通讯应用朋友圈页主要用于展示朋友圈列表，满足查看朋友动态分享的需求。根据功能设计，将朋友圈页相关内容划分为4个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/tWOIGlRCRSeLAGHfA5aE_Q/zh-cn_image_0000002800685740.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C5C0534DCB16CA7E96DA8F3BE1405F58E7A0A4D257559636EB70A14264C522 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/4ANJzA56Th61tXMaEs4cNQ/zh-cn_image_0000002835547531.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C6447F121A8D5D7084F5296717BBC53F650DC9BFC84637EB0EF38311EA20DB "单击放大")
 
 **界面开发**
 

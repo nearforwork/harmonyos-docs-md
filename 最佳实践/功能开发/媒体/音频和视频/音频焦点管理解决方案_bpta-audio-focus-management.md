@@ -25,7 +25,7 @@
 
 不同应用可通过设置不同的音频焦点策略，以适配各种体验场景，满足用户良好的应用体验。同一应用内，则可通过调整焦点模式，适配不同体验场景，确保多音频播放的优质体验。同时本篇文章配套的sample覆盖了上述所有场景，效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/x1pQMGCxQu2fn3Y9fD9OOA/zh-cn_image_0000002829205941.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=28022A643D5F6C56A039761775E38C64A4EF25D059B671C97CACC122ACD91C99 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/rTmuL0OlRxqZCTtAcm56KQ/zh-cn_image_0000002835547849.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE22DCF2D4B947EE09B822D875294270BE78C48371D933FA0A48AA43EC753E6 "单击放大")
 
 ## 实现原理
 
@@ -42,7 +42,7 @@
 
 在详细了解音频焦点管理机制之前，开发者应先了解多音频流抢占焦点的时序流程。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/klYq5W4JQNmNdpdtHjGIOQ/zh-cn_image_0000002800686078.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF53F7F547A8CD065BB896D6C2C5B74E461AC07C56FB378C670BE6CC2A276122 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/V31JzRQeT1qSTIOwdG1I0A/zh-cn_image_0000002835547851.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDB63676940256F4AFCC9E802DC3B0853BCA2E856436EB95722BFF182871B6D "单击放大")
 
 从上图可以看出系统音频焦点管理机制，开发者在开发音频相关功能时需要关注以下3点：
 
@@ -71,7 +71,7 @@
 
 系统根据先播和后播音频流类型，查询默认焦点策略。不同策略对应着不同的焦点处理方式，具体如下流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DdlKMfn-Tcia4EAJWUNV4w/zh-cn_image_0000002829085997.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D394D5FDF931E72FCC4738FA8E77C1424B94EAEB948057FF37A805173D0DD482 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/i5yMPT9-Q6CxTrZK53BLjQ/zh-cn_image_0000002835547843.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB0FD26E25898D265E4FADD838DD99EEFC451B28DF61FB19576B41B4BFB966DB "单击放大")
 
 **音频流类型设置方法**
 
@@ -116,7 +116,7 @@ AudioSession提供的四种会话策略（即自定义焦点策略），具体�
 
 AudioSession的自定义焦点策略原理主要通过降低音频流优先级在系统默认策略上进行调整的。例如音频A stop 音频B，说明音频A优先级大于音频B优先级，此时开发者可以降低音频A优先级，自定义焦点策略为并发模式，使其能够与音频B进行并发播放。其原理流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JId4WhqmQ5CmyAD8JUV_QQ/zh-cn_image_0000002800526126.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC77B138F68CB50BB7C39F6C0FD8DE9F6D3ED9855C371ACF39670AFD0F237900 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/OOEZB_QiRcqoQY1MsN-L1w/zh-cn_image_0000002807108118.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=94CC3EEE55E980E28347D9969AFB16DFF3E750E4FEDDC6DF4613711659438B7E "单击放大")
 
 以上文的内嵌短视频播放中断后台音乐场景为例，短视频音频流类型为STREAM_USAGE_MOVIE，后台音乐音频流类型为STREAM_USAGE_MUSIC，系统默认策略为Stop模式，用户预期策略为Pause模式。
 
@@ -196,7 +196,7 @@ AudioSession的自定义焦点策略原理主要通过降低音频流优先级�
 
 应用可根据需求选择合适的焦点模式。在创建音频流时，系统默认采用共享焦点模式（SHARE_MODE），多音频流间可以并发播放，若设置为独立模式，则音频流之前的打断策略使用系统默认焦点策略。应用可根据不同场景需求主动设置所需的焦点模式。下面以同应用内有两条音频流A和B为例，展示下在不同焦点模式下A和B的播放差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/St5gHxNHSe2izkBUqZ9FXQ/zh-cn_image_0000002800686082.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=07395F505F6007AD7B8B91DC55E2F9A8DE6AA4D8E08F0A12382401D899A73C65 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/BK0DNr23QPmHNdn0RJMcWA/zh-cn_image_0000002806948202.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=062B4F54A99B9982C962FD2EF1B952CC00CC79F6D3A184EB4018677AB05C887E "单击放大")
 
 设置焦点模式的方法：
 
@@ -729,7 +729,7 @@ VoIP全屏专注通话场景具体实现：
 
 该问题主要是因为上下两个短视频保持焦点不连贯，导致在滑动间隙后台音频重新获取焦点恢复播放。上文提到的音频会话（AudioSession）机制除了能够自定义焦点策略以外，还具有延迟焦点释放的功能。原理流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SxTtIvMJTrO69SmUujWrvg/zh-cn_image_0000002800526130.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBCA7E766F3515BDCA4B19B37B7ACC4B63678D1BBDF3DE5E2C2279929F4493F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GepvNz0NQxKIQmAB1YKQZg/zh-cn_image_0000002807108114.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B951BB4BE7739D61C0BCA43C1224A443DFFF386FA1BCA53DEEAC95B6C0F64F98 "单击放大")
 
 1. 若AudioSession处于激活状态，应用的音频流全部停止时，不会立刻释放音频焦点，系统会保持音频焦点进入静默等待状态，直到音频会话停用或者该应用有新的音频流申请焦点。
 2. 若应用存在音频流处于运行状态，AudioSession停用后，不会立刻释放音频焦点，系统会保持音频焦点，直到应用所有音频流均停止。

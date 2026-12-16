@@ -4,7 +4,7 @@
 
 视频下方的列表下拉刷新时，列表上方的视频也会进行刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Up4MSvKpRnutkoeaQ3aEjQ/zh-cn_image_0000002658790881.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB2DE94B43787E676633C7338657669391C2EF3120D653955EB7971495A4427 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Up4MSvKpRnutkoeaQ3aEjQ/zh-cn_image_0000002658790881.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9A62F6B9265F372D81E6ECA8E79B3F421F2CD07D4B9CC50CA7441A053D01F3 "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看列表组件和视频组件，列表组件为Refresh组件，视频组件为Video组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/IjgXBcRzSKawEFQBMRl1bw/zh-cn_image_0000002628551516.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27F55C30A0F217AC2EF2CEB9BB93A40F491489165EC95398F2712A0F74F2943 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8VwYjj-FRmqSRY-w0OvMHA/zh-cn_image_0000002628391620.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57D271E18A1D4E4809FBAA9929F9A6B098CF94E1945128496AE264AE7A38F82 "点击放大")
+1. 使用DevEco Testing查看列表组件和视频组件，列表组件为Refresh组件，视频组件为Video组件。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/IjgXBcRzSKawEFQBMRl1bw/zh-cn_image_0000002628551516.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5BA286C447EEF5FB42546E00BC84EA37FEFC63673DD4BB61129412E62AB3387 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/8VwYjj-FRmqSRY-w0OvMHA/zh-cn_image_0000002628391620.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9999D2B393AC1FCC0550BD9668987E8996012EF5174533A92B127330148DC581 "点击放大")
 2. 查看Refresh组件和Video组件的设置，视频组件播放视频列表中的第一个视频，视频列表下拉刷新时视频数据重新加载，加载完成后视频组件重新获取视频列表中的第一个视频。关键部分：
 
    ```screen
@@ -524,5 +524,5 @@ struct ListRefreshLoad {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/drI7DfYvSxSStKmDT6_ZIg/zh-cn_image_0000002658910835.png?HW-CC-KV=V1&HW-CC-Date=20261214T021107Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF85E2568FBB8877253D46AA7B389283F8DE83E873509B9D4D34AEEB79E27607 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/drI7DfYvSxSStKmDT6_ZIg/zh-cn_image_0000002658910835.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=296431BBDA1C249FE32ADEF626BECC29B871919DE5538AF02172EA241ECB40FC "点击放大")
 

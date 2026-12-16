@@ -54,5 +54,5 @@ struct Index {
 
 可从日志中获取系统版本号信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5C98-4vUR9aBeA6VoWqqDg/zh-cn_image_0000002628773844.png?HW-CC-KV=V1&HW-CC-Date=20261211T092737Z&HW-CC-Expire=31536000000&HW-CC-Sign=13EA0331080C10A641F5D53034136BE3AEABE1420759B51DA25A4DA046521BCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/5C98-4vUR9aBeA6VoWqqDg/zh-cn_image_0000002628773844.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=27896EE8CEB36823705EBC211C2EBEB41058B0D5544CAB62A939C11EA39F87C3 "点击放大")
 

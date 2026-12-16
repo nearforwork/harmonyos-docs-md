@@ -12,7 +12,7 @@
    #include "myLibrary.h" 
    int main() {
         MyType obj;
-       // Use custom types
+      // Use custom types
         return 0;
    }
    ```
@@ -70,9 +70,7 @@
    message(STATUS "Include directories: ${CMAKE_INCLUDE_PATH}")
    ```
 
-7. 如果报错接口是系统API，查询该接口在当前版本是否可用。例如OH_AudioWorkgroup_AddCurrentThread从API 20开始支持。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/YV-IgeUZSoi-GJSACTLxWg/zh-cn_image_0000002772287400.png?HW-CC-KV=V1&HW-CC-Date=20261211T092745Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FB36DC1C83DAB68419B6D17D04DD76B8A19F5EB38DB87ACD404EE0573BCBC0 "点击放大")
-
-   结论：
+7. 如果报错接口是系统API，查询该接口在当前版本是否可用。例如OH_AudioWorkgroup_AddCurrentThread从API 20开始支持。 结论：
 
    通过上述步骤，可以定位和解决 unknown type name 问题。在使用 CMake、Ninja 和 LLVM 编译 C++ 项目时，确保所有头文件正确包含并设置正确的头文件路径。
 

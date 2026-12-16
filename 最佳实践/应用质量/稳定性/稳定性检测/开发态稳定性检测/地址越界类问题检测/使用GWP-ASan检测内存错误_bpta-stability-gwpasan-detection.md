@@ -1,6 +1,6 @@
 # 使用GWP-ASan检测内存错误
 
-GWP-ASan的能力概述和检测原理可参看[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-overview)以及[GWP-ASan检测原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-address-sanitizer-principle#section555616291854)，适用于运行态商用场景。
+GWP-ASan的能力概述和检测原理可参看[地址越界检测能力概述](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-overview)以及[GWP-ASan检测原理](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-principle#section555616291854)，适用于运行态商用场景。
 
 ## 使用约束
 
@@ -14,7 +14,7 @@ ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启�
 
 在app.json5中添加"GWPAsanEnabled": true配置，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zOlamI1OThKlA8YKFinAjg/zh-cn_image_0000002829205105.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5052BBBA0A6EF05AEF2A66131FB4D42339DC8DF9AF0E481E6A5A7489B9C78B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/omvfI-c2TcqItBy-Q_lbMw/zh-cn_image_0000002835662985.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD86564FC13111409837223AF5F41AEABEA7DC319058CC5478DA8510C76510E9)
 
 开启GWP-ASan检测后，如果应用发生地址越界问题，且该问题正好被GWP-ASan采样监控，GWP-ASan会记录地址越界事件并且使进程崩溃，开发者可以通过订阅地址越界事件来获取相关信息，请参考：[地址越界事件介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-address-sanitizer-events)。
 
@@ -24,12 +24,12 @@ ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启�
 
 |名称|默认值|是否必填|说明|
 |:------------------------|:----|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|alwaysEnabled|false|否|true：100%开启GWP-ASan，与app.json5中GWPAsanEnabled标签功能一致。 false：1/128概率开启GWP-ASan，在应用冷启动的时候会判断是否开启。 注意：若在app.json5中设置了 GWPAsanEnabled，将会覆盖该参数。|
+|alwaysEnabled|false|否|true：100%开启GWP-ASan，与app.json5中GWPAsanEnabled标签功能一致。 false：1/128概率开启GWP-ASan，在应用冷启动时候会判断是否开启。 注意：若在app.json5中设置了 GWPAsanEnabled，将会覆盖该参数。|
 |sampleRate|2500|否|GWP-ASan采样频率。1/sampleRate的概率对分配的内存进行采样。 建议值：≥1000，默认参数下性能开销小于1%。采样频率过小会显著影响性能，若调整参数请开发者自行保证用户体验。|
 |maxSimutaneousAllocations|1000|否|最大分配的插槽数。当插槽用尽时，新分配的内存将不再受监控。释放已使用的内存后，其占用的插槽将自动复用，以便于后续内存的监控。 建议值：≤20000，每个插槽会额外占用约4.5KB内存，默认参数下约占4.5MB，过大可能导致VMA超限崩溃。|
 |isRecover^24+^|false|否|用于控制应用以100%概率开启GWP-ASan时，是否以可恢复模式运行。 true：当GWP-ASan以100%概率开启时，应用以可恢复模式运行。在该模式下，系统检测到地址越界故障后，避免因检测机制本身导致进程崩溃；但对于已造成非法内存访问的错误，应用仍可能发生崩溃。 false：当GWP-ASan以100%概率开启时，应用以不可恢复模式运行。 注意：该参数只在"以100%概率开启GWP-ASan"场景下生效；1/128概率开启场景下默认为可恢复，不受isRecover控制。|
 
-接口具体使用方式，可查看[hidebug.enableGwpAsanGrayscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebugenablegwpasangrayscale20)。
+接口具体使用方式，可查看[@ohos.hidebug (Debug调试)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebugenablegwpasangrayscale20)。
 
 ## GWP-ASan异常检测类型
 
@@ -73,11 +73,11 @@ use after free问题日志包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Use After Free at xxx (xxx bytes into a xx-byte allocation at xxx) by thread xxx here:   //实际访问已释放内存调用栈
+Use After Free at xxx (xxx bytes into a xx-byte allocation at xxx) by thread xxx here:   // faulting access stack (accessing deallocated memory)
 ......
-xxx was deallocated by thread xxx here:   //内存释放调用栈
+xxx was deallocated by thread xxx here:   // deallocation stack
 ......
-xxx was allocated by thread xxx here:   //内存最初分配调用栈
+xxx was allocated by thread xxx here:   // initial allocation stack
 ......
 ```
 
@@ -163,11 +163,11 @@ double free日志一般包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Double Free at xxx (a xx-byte allocation) by thread xxx here:  //第二次内存释放调用栈
+Double Free at xxx (a xx-byte allocation) by thread xxx here:  // second free call stack
 ......
-xxx was deallocated by thread xxx here:  //第一次内存释放调用栈
+xxx was deallocated by thread xxx here:  // first deallocation stack
 ......
-xxx was allocated by thread xxx here:  //内存申请调用栈
+xxx was allocated by thread xxx here:  // allocation stack
 ......
 ```
 
@@ -249,9 +249,9 @@ invalid free left日志一般包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Invalid (Wild) Free at xxx(xxx byte to the left of a xxx-byte allocation at xxx) by thread xxx here: //释放无效内存地址调用栈
+Invalid (Wild) Free at xxx(xxx byte to the left of a xxx-byte allocation at xxx) by thread xxx here: // invalid free call stack (address is to the left of allocation)
  ......
-xxx was allocated by thread xxx here: //内存申请调用栈
+xxx was allocated by thread xxx here: // allocation stack
 ......
 ```
 
@@ -282,7 +282,7 @@ Invalid (Wild) Free at 0x5bb1c18fef (1 byte to the left of a 16-byte allocation 
 
 确认释放的指针是否位于内存块起始地址左侧，修正指针偏移，确保仅释放原始指针。
 
-**推荐** **建议**
+**推荐建议**
 
 1. 确保内存申请与释放配对使用。
 
@@ -326,9 +326,9 @@ invalid free right问题日志包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Invalid (Wild) Free at xxx(xxx byte to the right of a xxx-byte allocation at xxx) by thread xxx here:  //无效内存地址释放调用栈
+Invalid (Wild) Free at xxx(xxx byte to the right of a xxx-byte allocation at xxx) by thread xxx here:  // invalid free call stack (address is to the right of allocation)
 ......
-xxx was allocated by thread xxx here:  //内存初始分配调用栈
+xxx was allocated by thread xxx here:  // initial allocation stack
 ......
 ```
 
@@ -359,7 +359,7 @@ Invalid (Wild) Free at 0x5bb1c2c001 (1 byte to the right of a 16-byte allocation
 
 确认释放的指针是否位于分配内存块右侧或尾部偏移位置，修正指针递增或越界计算，确保只释放分配函数返回的原始指针。
 
-**推荐** **建议**
+**推荐建议**
 
 1. 建议使用智能指针管理生命周期，避免手动管理内存。
 
@@ -406,9 +406,9 @@ buffer overflow日志包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Buffer Overflow at xxx(xxx bytes to the right of a xxx-byte allocation at xxx) by thread xxx here:   //堆内存越界调用栈
+Buffer Overflow at xxx(xxx bytes to the right of a xxx-byte allocation at xxx) by thread xxx here:   // buffer overflow access stack (accessing beyond allocation boundary)
 ......
-xxx was allocated by thread xxx here:  //内存分配调用栈
+xxx was allocated by thread xxx here:  // allocation stack
 ......
 ```
 
@@ -485,9 +485,9 @@ buffer underflow日志包含如下字段：
 ```screen
 Reason:GWP-ASAN
 *** GWP-ASan detected a memory error ***
-Buffer Underflow at xxx (xxx bytes to the left of a xxx-byte allocation at xxx) by thread xxx here:   //访问堆内存下越界调用栈
+Buffer Underflow at xxx (xxx bytes to the left of a xxx-byte allocation at xxx) by thread xxx here:   // buffer underflow access stack (accessing before allocation boundary)
 ......
-xxx was allocated by thread xxx here:  //内存分配调用栈
+xxx was allocated by thread xxx here:  // allocation stack
 ......
 ```
 
@@ -515,64 +515,65 @@ Buffer Underflow at 0x5bb1c29ffc (4 bytes to the left of a 4096-byte allocation 
 
 **修改方法**
 
-检查指针算术运算；验证索引值，检查是否存在负索引。
+检查指针算数运算；验证索引值，检查是否存在负索引。
 
 **推荐建议**
 
 1. 减少原始指针操作，使用迭代器或索引访问。
 
 2. 严格校验传入偏移量在合法范围内。
-> 说明
->
-> GWP-ASan会随机采样一部分的malloc和new操作，使用GWP-ASan的分配器，当发生异常时，程序会访问这些Guard Page从而触发检测。IsInGwpAsanGuard()用于检测给定的ptr指针是否位于GWP-ASan的Guard Page中，调用后可明确知道此次异常是由GWP-ASan捕获到的，并非使用系统原生分配器，从而保证debug调试时能够稳定复现GWP-ASan异常。详细代码如下：
->
-> ```cpp
-> template<typename T>
-> static bool IsInGwpAsanGuard(T* ptr)
-> {
->     constexpr size_t lineSize = 512;
->     const char* mapsPath = "/proc/self/maps";
->     const char* guardTag = "[anon:GWP-ASan Guard Page]";
->     struct Range { uintptr_t start, end; };
->     static std::vector<Range> ranges;
->     static bool initialized = false;
->
->     if (!initialized) {
->         FILE* fp = fopen(mapsPath, "r");
->         if (!fp) {
->             return false;
->         }
->         char line[lineSize];
->         while (fgets(line, sizeof(line), fp)) {
->             uintptr_t lineStart;
->             uintptr_t lineEnd;
->             char dash = '\0';
->             if (!strstr(line, guardTag)) {
->                 continue;
->             }
->             std::stringstream ss(line);
->             if (!(ss >> std::hex >> lineStart >> dash >> lineEnd)) {
->                 continue;
->             }
->             if (dash != '-') {
->                 continue;
->             }
->             ranges.push_back({lineStart, lineEnd});
->         }
->         fclose(fp);
->         initialized = true;
->     }
->
->     // Check whether ptr is within the Guard Page range.
->     uintptr_t addr = reinterpret_cast<uintptr_t>(ptr);
->     for (const auto& r : ranges) {
->         if (addr >= r.start && addr < r.end) {
->             return true;
->         }
->     }
->     return false;
-> }
-> ```
+
+**说明：**
+
+GWP-ASan会随机采样一部分的malloc和new操作，使用GWP-ASan的分配器，当发生异常时，程序会访问这些Guard Page从而触发检测。IsInGwpAsanGuard()用于检测给定的ptr指针是否位于GWP-ASan的Guard Page中，调用后可明确知道此次异常是由GWP-ASan捕获到的，并非使用系统原生分配器，从而保证debug调试时能够稳定复现GWP-ASan异常。详细代码如下：
+
+```cpp
+template<typename T>
+static bool IsInGwpAsanGuard(T* ptr)
+{
+    constexpr size_t lineSize = 512;
+    const char* mapsPath = "/proc/self/maps";
+    const char* guardTag = "[anon:GWP-ASan Guard Page]";
+    struct Range { uintptr_t start, end; };
+    static std::vector<Range> ranges;
+    static bool initialized = false;
+
+    if (!initialized) {
+        FILE* fp = fopen(mapsPath, "r");
+        if (!fp) {
+            return false;
+        }
+        char line[lineSize];
+        while (fgets(line, sizeof(line), fp)) {
+            uintptr_t lineStart;
+            uintptr_t lineEnd;
+            char dash = '\0';
+            if (!strstr(line, guardTag)) {
+                continue;
+            }
+            std::stringstream ss(line);
+            if (!(ss >> std::hex >> lineStart >> dash >> lineEnd)) {
+                continue;
+            }
+            if (dash != '-') {
+                continue;
+            }
+            ranges.push_back({lineStart, lineEnd});
+        }
+        fclose(fp);
+        initialized = true;
+    }
+
+    // Check whether ptr is within the Guard Page range.
+    uintptr_t addr = reinterpret_cast<uintptr_t>(ptr);
+    for (const auto& r : ranges) {
+        if (addr >= r.start && addr < r.end) {
+            return true;
+        }
+    }
+    return false;
+}
+```
 
 ## 日志规格和日志获取方式
 

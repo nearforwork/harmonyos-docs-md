@@ -15,5 +15,5 @@
      * 使用场景视频：支持.mov,.mp4,.MOV,.MP4格式（编码格式为h.264），大小不超过500MB。
      * 权限使用理由：参考软件包中module.json5文件的[reason字段内容规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions#权限使用理由的文案内容规范)填写，如果系统已自动填充了reason中的内容，则无需再次填写。权限使用理由不超过500个字符。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_Uc0rkYxSBSi8VQPNf8WOQ/zh-cn_image_0000002748609729.png?HW-CC-KV=V1&HW-CC-Date=20261210T030631Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD1DA7C83374CDDD7FE1A711B17459CD183BBB69B25DA9BA0E592C6C5F7C7DF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_Uc0rkYxSBSi8VQPNf8WOQ/zh-cn_image_0000002748609729.png?HW-CC-KV=V1&HW-CC-Date=20261216T063630Z&HW-CC-Expire=31536000000&HW-CC-Sign=295BD61E34E604BF9E94C13B405A4A6E88E46AC34F4B59669B71118DC8E2EFC8)
 

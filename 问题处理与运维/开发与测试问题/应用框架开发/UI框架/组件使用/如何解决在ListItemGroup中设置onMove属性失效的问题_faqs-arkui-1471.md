@@ -162,7 +162,7 @@ List() {
 
    效果如下：长按即可拖拽。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MMgXhy9kT-K-Ty_cv8rd-A/zh-cn_image_0000002628605358.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25C553FC17AA31361DB6E17E86389B7B04FE50FB7F99A4BBF0071A190DFF8F4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MMgXhy9kT-K-Ty_cv8rd-A/zh-cn_image_0000002628605358.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE4276A6F31D3534119C8D8CAB8B0E674FC1A2438F64048EE59DBFF2A57CA88 "点击放大")
 
 ## 常见FAQ
 

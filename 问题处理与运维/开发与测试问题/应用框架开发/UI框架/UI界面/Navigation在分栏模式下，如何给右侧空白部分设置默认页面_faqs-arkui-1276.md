@@ -159,7 +159,7 @@ Navigation在Split模式下，未点击左侧导航栏时，右侧子页显示�
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/nHbU1SWhTk2zKkfY6-o9cg/zh-cn_image_0000002658955337.png?HW-CC-KV=V1&HW-CC-Date=20261214T021105Z&HW-CC-Expire=31536000000&HW-CC-Sign=91BD0932D2626E6A813E434A97BD3BCEDBB412460EC882AF1F9B7C4C6BAEFB96 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/nHbU1SWhTk2zKkfY6-o9cg/zh-cn_image_0000002658955337.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC99E26E1311B8C05B58723FAEEF674AE880E8C7D9B538EFD0E2E225A9D650D "点击放大")
 * **方案二：采用API20中的splitPlaceholder属性。**
 
   详情参考：[示例14](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#示例14设置navigation双栏模式)。

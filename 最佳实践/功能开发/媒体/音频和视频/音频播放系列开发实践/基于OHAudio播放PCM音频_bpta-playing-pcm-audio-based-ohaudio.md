@@ -6,7 +6,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 本文是音频播放系列文章的第2篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ez9NkyTPTACtQ9Rr-6e1Xw/zh-cn_image_0000002800685042.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABF6B3F2B9644867675C4302C5BA1C9D9CDD7F99B7975DCB7F3B8323F14AB03 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0pC9soNHRHy3aDZTemosKA/zh-cn_image_0000002829084955.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55DD768ED8E4751E5971852C4A74526E3C6A6D1513F1AD132BF6CA40B252F0A "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/0ksHG7-5TZG1pa8ejxK_3w/zh-cn_image_0000002829204897.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B03D01C81CCD97DC4E44BDA7F372A1C9EC67C59945CBBD16FDB0D029DC8FBD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LJNh96P5QpiK5FwlVLeOoA/zh-cn_image_0000002835546621.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32D41B6379A9772083C15756ED84C9BFF3D6A487E7A67DB3C8760249725D37F "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/85iZDrK5QSmkaVn00VXODA/zh-cn_image_0000002835386643.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6DA4191640BFDB53D61B71F3D02FA04AE63A04798F02979B28A131B4DC36117 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ak30eMo5RN-UCWDC5whYHw/zh-cn_image_0000002806946988.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E524C678BF14244AA0FFA90896CA910F45BC09B003DC5CC821E74644B010A14A "单击放大")
 
 ## 场景分析
 
@@ -29,7 +29,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 通过[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/qe82KZy6TkuHAJT7u9QlVA/zh-cn_image_0000002829204895.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=246702DA839A3B34726911F7D366BA6906AAC2B871DE918B8FE86D09E9794D47 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ixOgrwlDTVupvjM200JrTQ/zh-cn_image_0000002806946992.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B13D83E30000FF1BACFA60E243C928DF58588CE7939453481A88D7BE5112F5B "单击放大")
 
 ### 实现原理
 
@@ -243,7 +243,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/tJQUpBZ8RRWYwOkbUNKt5w/zh-cn_image_0000002800685040.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1CAC00397DB38E38547351437441A261A480C60421AF1CE04F526B5F3A0ED65 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9Dv7l5vUQl2_Th-zA7L4Sw/zh-cn_image_0000002806946994.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7494B6B4A3A13CCE96F4772F332EFB109C9D3E323AAB0F3A189B180E08991B "单击放大")
 
 ### 实现原理
 
@@ -358,7 +358,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/O_KXyTR_S9-jRmwEroM8EA/zh-cn_image_0000002829204891.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED8DA8766E6D7992268EE74F61E2265E5FF3C06BB0AFE11E7BDDB5E58BD0C4F3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OTSbhKxYRc6IaxeJqmi_ug/zh-cn_image_0000002807106908.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=319B9EA25B2EF5B5CDDA3B8FE6D7E4B3E2E9537499D26690893DED703713C131 "单击放大")
 
 ### 实现原理
 
@@ -391,7 +391,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iB4GXSOWSNeVTWFiw6XoQw/zh-cn_image_0000002800525082.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C0EABA158D154AA54B34054D882E12CF5602ADE069526785D284E4927EB623A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wrOSKAAUR8GeiOIMGp4oow/zh-cn_image_0000002806946980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8DC08913D89EB74B831687ECAA9815DB2572A280DFAC266F8870CD7400FFE5A "单击放大")
 
 ### 实现原理
 
@@ -488,7 +488,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/uG9leWCfRt-0CpV5smEcQA/zh-cn_image_0000002829084953.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4CCEC849EE854A5F30F06713374338836ACC6D46F7E3610B64C386619BCC07 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q9AsEKlXTRq4rjvB83aVzw/zh-cn_image_0000002835546609.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE9DB3B52D9FC696A586E5084B196F0AEA0D6BA98E58402A3FE8DD346A513C6 "单击放大")
 
 ### 实现原理
 
@@ -540,7 +540,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/w_xrOyyiQeGZmlXmIE9etA/zh-cn_image_0000002829084947.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E608BFF288BD490F848E8DF0B2D8EFC4BA2C40A671BC1C843993F96837D00EE9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/o8xSrD5nS-CxWzrYn0advg/zh-cn_image_0000002807106890.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE178D51DD9658D138AD7DCB820BA9CA26D5992B9BD1ABF42A73AB4BB03F4D11 "单击放大")
 
 ### 实现原理
 

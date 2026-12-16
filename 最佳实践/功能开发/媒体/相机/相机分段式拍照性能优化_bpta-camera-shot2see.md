@@ -12,17 +12,17 @@
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
 
 **图1** **分段式拍照流程示意图**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/TFlOeZjTQXmU133tNuQBtg/zh-cn_image_0000002800684936.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0EBF3B21286F8B8C119AB0B5E3027A991CFCD94F8D6E150BBBB686B5EE41AB5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A47D3067737B3369AC881415D86B61FED767345AB60B92F3F5042AAAF0A5B2 "单击放大")
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/1Aqm2ZSgRVWZuM6PmeA-Zg/zh-cn_image_0000002829204799.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA36CE7849A4E63D09D4C86119DE69C3686DEE44DB8C53D5A9287CCEFE290D28 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7C0C3558F960A0BD70B9A3B88FF3107E0CE3133581252D5AC1D9E4FAD1D091 "单击放大")
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UwULgrT9Q8-JsJdzJ9riKg/zh-cn_image_0000002829084857.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA18CCF12BF64A5CFAADA92FB53F7E165299BEFDE9E3CB0980EF61177143904 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE16A4B953AB2184D326228D14032680324165EFAB5B8AF347058DEDD6C9CE3 "单击放大")
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -34,14 +34,14 @@
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/u6l9UAIBTL2bZkX6Pff0Mg/zh-cn_image_0000002829084855.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=17846156C1F7860678BEAE5B91E0F33D703C641FD54343398EFCA66AA33F4AA0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98999D019ABB59E95029A65B16182E71B3992F792CBC67AF34A508556483175 "单击放大")
 
 **图5** **分段式拍照耗时数据** **图**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OiZx29VGTfOwOsmqYPksZA/zh-cn_image_0000002800684940.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5CCCDA578189DDADC5683A9719A736F11C2B0497D3A5D26CEE6C8FCE2BD0444 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=256EB2D3CB50A2CD16E6884782EC6F23DB93806C40E4FCC38FC973B07D34B5F2 "单击放大")
 
 **性能对比分析表**
 
-|**拍照实现方式**|**耗时(局限不同设备和场景，数据仅供参考)**|
+|**拍照实现方式**|**耗时（局限不同设备和场景，数据仅供参考）**|
 |:---------|:-----------------------|
 |单段式拍照|1900ms|
 |分段式拍照|672.7ms|

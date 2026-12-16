@@ -56,7 +56,7 @@
 
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)将图片插入Web编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bsiIT147SoKxvNL7rLuW1g/zh-cn_image_0000002829085103.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DA94DB880885DBBF8E7949B4C0D28FBC7ACF69935D72F3DDC731A6EC4B76D1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/tmE6cYrDR8CDMSo3LhbMkw/zh-cn_image_0000002835386809.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=288037882A8353D3A255A0E7309DC3C182B136FDF118D54523279887C85CEC91 "单击放大")
 
 **开发步骤**
 
@@ -382,7 +382,7 @@
 
    拖拽落入时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/17uWnbhsR0uCSVP19N22sg/zh-cn_image_0000002800525238.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3813E6E2DB22465906D26012AC88DAE59699CED48FA0FCDB762801CD7D8638 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/BCc9wyWwTzah7kipT0BxHw/zh-cn_image_0000002835546791.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3019C9E4AFEA3FE47BD201BA53E8BC585BA4E39A203433C72E64DD81A1279CE6 "单击放大")
 
 拖拽拖出：
 
@@ -553,7 +553,7 @@
 
 首先获取剪贴板权限，通过[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuresult#paste9)，系统自动将剪贴板内容插入WebView。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pyfSkRTDS5-pZdIukp04TA/zh-cn_image_0000002800685178.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E51A7CB4A84E75D281C9038EC29685004707A3789F487A54757001EBF9A288B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/XxlQDPLQSdSeHwcwhQM3Og/zh-cn_image_0000002835386811.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA39762EADE56408FC486BD8A995C131E7A3AC778EB1CF78E3F3994D66CB3CD0 "单击放大")
 
 **开发步骤**
 
@@ -682,7 +682,7 @@
 
 编辑页加载时注册[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#receive)接收数据。解析[getRecords()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)插入编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kv67FLzDSxSvqKh8Jt9Pgw/zh-cn_image_0000002800685184.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=79847221839229FA0F142489B67D64789ABF6BC5A25D9E6619D46F00FDAC59B9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PbPXRaTDTGCR7zvpJMJ53A/zh-cn_image_0000002835386825.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9961A13A6122839C0C0882CB575B9B230EDE8CAF08FD90AA435810DFBA925E9 "单击放大")
 
 **开发步骤**
 
@@ -807,7 +807,7 @@
 
 源端在[onContinue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)/[onNewWant()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/oXUlPyYVR-mBD25GZitmFg/zh-cn_image_0000002829205043.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=91AEC2F2F1C3DD2C52882D8DA3B3E5F1B5DE3C54E45FFCFB7FED8DE6C1F728B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hhi7NqyYTm-Fo-QWo8H_cw/zh-cn_image_0000002806947166.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7EAAA124943C9378611C3C55F0D98016F2AA5DACE089092CEC483373BC6CBD "单击放大")
 
 **开发步骤**
 
@@ -913,7 +913,7 @@
 
 初始化时注册[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/6jvbWaHHTZCTz-dIjcg2yg/zh-cn_image_0000002800525236.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A96F92D970930AAE1ADBC977D14F900F7FD1859B0777FA067FE2DE2C11F4379 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tq3n0XeDQ9KoMK_abIXR0w/zh-cn_image_0000002806947170.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B58FE3A2361FBAA66381C78C2CF6880A193D8620F6FB9F9967BCF9A91A9062 "单击放大")
 
 **开发步骤**
 
@@ -1098,7 +1098,7 @@
 
 初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/4J4hMAZ6Snq4O5Bh9_b9Xw/zh-cn_image_0000002800525240.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58E1B720A52275CBEE323A01CC0AF5A2616E40168E1AB0AC1E2E7630C0C0F42 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/rcrXzixuRueA9a2S_3NIfQ/zh-cn_image_0000002835386819.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEBF26F7620022EEF92CB3BCABE3EAE8D4D9D20BE6FB6BEE661659B882397C6 "单击放大")
 
 **开发步骤**
 

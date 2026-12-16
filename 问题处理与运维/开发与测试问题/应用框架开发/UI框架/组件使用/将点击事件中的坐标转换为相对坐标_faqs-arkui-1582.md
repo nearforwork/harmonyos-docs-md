@@ -107,5 +107,5 @@
 
 两者实现思路相同，只是调用的方法不同。均是使点击位置在子组件中的坐标与子组件在父组件中的坐标相加，得到点击位置相对于父组件中的坐标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qDdum8OJTxSKqB-olc6nTg/zh-cn_image_0000002628770194.png?HW-CC-KV=V1&HW-CC-Date=20261214T021112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD47663AE5F8CBBB8086DFF939F712BD1FCFF1BD0880B8B11CBBF903EA0F95D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/qDdum8OJTxSKqB-olc6nTg/zh-cn_image_0000002628770194.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BAE57DEEFE319FD015DA228E3BEDDA5EFE9CB7C842FD6AAACDAA6532FE03E8 "点击放大")
 

@@ -7,7 +7,7 @@
 * DevEco Studio提示任务启动或录制失败。
 
 
-* Session列表中任务显示异常图标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vFU7L0ciQzqDZhR3Snb7hg/zh-cn_image_0000002624638714.png?HW-CC-KV=V1&HW-CC-Date=20261211T092743Z&HW-CC-Expire=31536000000&HW-CC-Sign=8346CF0BA3132CF09411FA0E76BB1E3802FEAAA127E329E4AF2F84EEED4DA1C0)
+* Session列表中任务显示异常图标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vFU7L0ciQzqDZhR3Snb7hg/zh-cn_image_0000002624638714.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=803332FDD41348D4D50D02DEBD98C589E3DC469E0C25061B3B06A6332351E801)
 
 **解决措施**
 

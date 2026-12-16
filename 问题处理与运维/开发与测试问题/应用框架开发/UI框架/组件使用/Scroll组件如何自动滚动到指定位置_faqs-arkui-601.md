@@ -118,7 +118,7 @@ scrollTo、scrollBy和scrollToIndex可实现通用滚动控制，scrollToItemInG
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/55QHzHyNRW6eSU_8YRiZMA/zh-cn_image_0000002658911917.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=63BA187A127FCA76E9F9CB15E7722AF532D4BF265631A520D6D8D33F965DBEBE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/55QHzHyNRW6eSU_8YRiZMA/zh-cn_image_0000002658911917.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7722664B6E2F45D625AB674A45CB64A828BB5B8EA75341C4E76F62925CFA6B8A "点击放大")
 * **场景二** ：多层级分组结构，精准跳转至某个特定的分组中的某一项。
 
   使用scrollToItemInGroup定位到分组列表中指定分组内的目标项。
@@ -233,7 +233,7 @@ scrollTo、scrollBy和scrollToIndex可实现通用滚动控制，scrollToItemInG
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/PSI4TeOjS76C2Ljl-Ka-sg/zh-cn_image_0000002628392708.png?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=A06126F66C2902086108A47B996F5BD3A3C264834EFD49C40BC5B9270CC1FA6B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/PSI4TeOjS76C2Ljl-Ka-sg/zh-cn_image_0000002628392708.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=413897FACECDF89F6DFE4DE5266F50D00AFB4CA7D719F8D1CC561B17F0991057 "点击放大")
 
 ## 总结
 

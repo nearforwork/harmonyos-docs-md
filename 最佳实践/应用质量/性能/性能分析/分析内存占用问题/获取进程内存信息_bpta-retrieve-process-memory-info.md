@@ -6,12 +6,12 @@
 
 1. 打开示例应用，运行 hdc shell "hidumper -s WindowManagerService -a '-a'"获取到当前应用的pid。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/hUaQ2-jiScydi743Yiv_Jw/zh-cn_image_0000002800783478.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5668FE86389CEE8A43DEF3A0434D4B4AC86A91C4C569D82E27DEAD12FCE8CB0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T29z-rIGSzqZuwQldA5t0Q/zh-cn_image_0000002835942431.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F24A2CD8DDC597F137399FBD9033AF2D96F0952B8D80E8C9877D190CBE4AB4)
 2. 输入 hdc shell "hidumper --mem [Pid]" ，并将命令中的 [Pid] 换成当前应用的Pid，就可以获取到示例应用的内存信息了
 
 一般情况下，开发者只需要关注PSS （Proportional Set Size，实际使用物理内存）Total一列的数据，即示例应用实际使用的物理内存。如下图所示，应用总共占用了26279KB的内存，主要包括ArkTS Heap（ArkTS堆内存）的4712KB以及Native Heap的13164KB。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eJcjtFmPQ4mR12QfzRObMQ/zh-cn_image_0000002829343337.png?HW-CC-KV=V1&HW-CC-Date=20261209T031630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F85D9C5E500D8B406385FFDECCB32EAEA149029F233600E3969851BE0D3B789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/lfDGZEyMSHqvwLnTls4QUg/zh-cn_image_0000002807502438.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25F09040CCEECB8F6D1039C52D756B315863955F84B6580A1CC8E9A3013E037)
 
 ## 通过代码获取应用内存信息
 

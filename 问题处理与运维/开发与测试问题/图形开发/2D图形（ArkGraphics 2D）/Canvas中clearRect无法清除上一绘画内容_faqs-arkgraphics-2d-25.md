@@ -6,7 +6,7 @@
 
 * 场景一： 绘制时对画布进行矩阵变换，使用clearRect清除时未达预期，出现问题现象如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ly2kxSCuTk2hX6GBOpk_CQ/zh-cn_image_0000002658912555.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=99F50A20ADAB5DEACAE72FD0CEA2BD0C0B1B96A080FB9CC3A357FCC467FBB967 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ly2kxSCuTk2hX6GBOpk_CQ/zh-cn_image_0000002658912555.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9DA43A422B470DF02594F0658FC6A868DB0F9BF298E597A3A51C5F78C6993CA "点击放大")
 
   问题相关代码如下：
 
@@ -34,7 +34,7 @@
 
 * 场景二： 绘制时对画布进行缩放，使用clearRect清除时未达预期，出现问题现象如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Ofp8zOPaTlyqQndoaaJeTQ/zh-cn_image_0000002658792615.png?HW-CC-KV=V1&HW-CC-Date=20261028T113922Z&HW-CC-Expire=31536000000&HW-CC-Sign=99080A50471E520F5484B06D8A0C113C0ACE00D180AD3862ED4B37D13DD82C4E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Ofp8zOPaTlyqQndoaaJeTQ/zh-cn_image_0000002658792615.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E51AD608C4358B1C335E2CDCBA189A123DBE80ECAA5B51ED2734F2799E49CE0 "点击放大")
 
   问题相关代码：
 

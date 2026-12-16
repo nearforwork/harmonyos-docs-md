@@ -6,15 +6,15 @@
 
 如下图所示，为一个UI空跑的trace示例，图中应用主线程powerdemon以90Hz刷新，但在高亮框选区域，render_service线程对应的帧未刷新，表明期间应用主线程powerdemon未递交有效绘制指令给render_service进行绘制，产生空帧。这些空帧通常由应用注册帧回调但实际无节点脏区引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/FZAl9sGQROaeNdSOz7PGuQ/zh-cn_image_0000002800782350.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C8C55872748148B2774220CC6B9130D8F2DF82215519B6EB7FF15951662DB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/nqgK9-d3RO2O870FWWuQgQ/zh-cn_image_0000002835942587.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC6A33A38A84FD0EED1B7B3358B5BE098985F6171FED543DD7217928524715B)
 
 开发者可进一步在空跑帧中搜索"FlushMessages"，如下图所示，当"FlushMessages"下方存在"UI skip"时，表示该帧未递交任何绘制指令，属于UI空跑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a5CN_lA8SjW6YnkVlulaXw/zh-cn_image_0000002829342209.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1CF8043AA02EFEC3AD5CF7F30B29026A8F6662FDDA57C28DE52CBBF2FF4418)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rMO9jrZXQOOXmOOAt2BgFg/zh-cn_image_0000002807502594.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7BA33778F4FD81A8DD239CB1B95406C08FEB9C55EC8386D465A8908FE011E5)
 
 对比下图的非UI空跑场景，"FlushMessages"下方发现"H:MarshRSTransactionData cmdCount: 2, transactionFlag:[22766,879]"字样时，可确认该帧有绘制指令递交，将引起下一帧render_service的RS树准备工作。其中22766表示下发绘制指令的线程ID，879表示帧数据的索引，"cmdCount:2"表示绘制指令数量为2，有两个arkui节点在该帧被标脏触发脏区刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/IJIXktUiQ9anj1SrunjoFg/zh-cn_image_0000002829302153.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34ED0D08FC6327ED06B2E5C640945F45BC169DCDA3231C0DCEE3102B8C17203)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/G3vPU5ZpR7CrRGjNUFeLvQ/zh-cn_image_0000002807782586.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE7021CF8790858B5C8A5433BF90A25CF98148E4EE59754C8DB068EB4119796)
 
 ## 分析思路
 
@@ -28,7 +28,7 @@ Type[0]：Animator
 
 Type[1]：Xcomponent
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0Lcr-tUeSrCDqzHwgrgNQA/zh-cn_image_0000002800942280.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4717DB77C56821B9854F122D4A9716B06FD0AC4B386028F7826ABF8DF3A509D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/m5LV3fvHT_-iE6_IUmQKrg/zh-cn_image_0000002835662587.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=796D1375D8C75A5F936C76B828823D7AB37BFBB8ED2F723792C16ABC4F2F549F)
 
 ### 使用Profiler的Energy工具分析（推荐）
 
@@ -43,12 +43,12 @@ Type[1]：Xcomponent
 
    图中① AnomalyType: 异常类型，② Anomaly Reason: 异常原因，③ Anomaly Count: 异常帧的数量，④ More: 异常帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/AzrPTnzsSiaqd1txa-xOzg/zh-cn_image_0000002800782352.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=9007303AEA144589B0B019C15FC3C7AF1949A4656909EB5394DB0391F4DBDB8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/P4cysIYFQpqN7GFACG7l1Q/zh-cn_image_0000002835942589.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F3D6D64C25546CF9DA4FC5E87BBA054013DEB165AD8FB779A9EC05E39A74DC)
 3. 查看单帧详情信息
 
    在More栏，点击其中一帧，在应用的主线程泳道，查看H:DisplaySyncId关键字的Trace，依据Type确认根因类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/NqKXj_NNSWKyEDFYD8E2hw/zh-cn_image_0000002829342211.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=91EC05CB28B20DD82457AD40ED436E884AA9E1B15A21E8DE52DDCC825A8A28D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/uIVKXzGESyGJk3puOxUMaw/zh-cn_image_0000002807502596.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66DE7F97F8C4C8C2ED838B3C6E4DDCBAE65E4BA165C442BC4209EE485351538)
 
 ## 常见故障根因
 
@@ -56,7 +56,7 @@ Type[1]：Xcomponent
 
 Animator是一种依赖DisplaySync机制产生UI刷新的动画机制。如下图"1"处所示，"jsAnimator onframe, duration: 5000, curve: ease, id:1"表明，该动效持续时间为5000ms，动效曲线为ease，Animator的ID为1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/t3v0vKckT2azVJGfgVeMkQ/zh-cn_image_0000002829302155.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=88ECAAD1DCAE89ECF2A7DB17CB06A44A753146D3A7B09E325049AAB7FEF5046C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/fHWQd7FFSX2WyaKww3CJEw/zh-cn_image_0000002807782588.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A7789AE65BC7E31DC48778B639E4889D031B7D372CC27423AC21B254FFC6F0)
 
 开启hdc shell param set persist.ace.debug.enabled 1开关后，如果该Animator导致实际的组件属性更新，下方会有打印信息如下：
 
@@ -92,15 +92,15 @@ private flag: boolean = false
 
 create() {
   this.backAnimator = this.getUIContext()?.createAnimator({
-    // 建议使用 this.getUIContext().createAnimator()接口
+    // Suggest using this.getUIContext().createAnimator() interface
     duration: 5000,
-    easing: "ease",
+    easing: 'ease',
     delay: 0,
-    fill: "forwards",
-    direction: "normal",
+    fill: 'forwards',
+    direction: 'normal',
     iterations: 1,
-    begin: 100, //动画插值起点
-    end: 200, //动画插值终点
+    begin: 100, // Animation interpolation starting point
+    end: 200, // Animation interpolation endpoint
   })
   this.backAnimator.setExpectedFrameRateRange(expectedFrameRate)
   this.backAnimator.onFinish = () => {
@@ -120,8 +120,9 @@ create() {
 }
 
 aboutToDisappear() {
-  // 由于backAnimator在onframe中引用了this, this中保存了backAnimator，
-  // 在自定义组件消失时应该将保存在组件中的backAnimator置空，避免内存泄漏
+  // Due to backAnimator referencing this in the onframe, which stores backAnimator,
+  // When a custom component disappears,
+  // The backAnimator saved in the component should be left empty to avoid memory leaks.
   this.backAnimator?.finish();
   this.backAnimator = undefined;
 }

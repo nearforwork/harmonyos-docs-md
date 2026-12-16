@@ -109,7 +109,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eMAgmWFARyi0DGbONA9j-A/zh-cn_image_0000002628567386.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D7CA44EF65EC88E153EC1E08C7FF8D1FF8E6AA0D6F8C54DF74489BBA14C0EF3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eMAgmWFARyi0DGbONA9j-A/zh-cn_image_0000002628567386.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA75AFB72CA9B346865023B3EAAE801A54A1474AC0440894C712C8D35A7F087 "点击放大")
 * 场景二：可通过定时器逐步递减滑块数值，模拟松手后的回弹动画。当用户松手时，若当前进度未达到预设值（如60）则以固定步长持续减小当前值直至归零，实现平滑回退；若进度大于或等于预设值，则保持当前值正常显示。 示例代码如下：
 
   ```ts
@@ -179,5 +179,5 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/z1UbEuD3R6y-zgO7HM2zBA/zh-cn_image_0000002658926703.png?HW-CC-KV=V1&HW-CC-Date=20261214T021111Z&HW-CC-Expire=31536000000&HW-CC-Sign=524CDE9EAEDC33EE6D6D4D7AE966BD059060C2AF9CD28D33430C2F70E2D3A9A2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/z1UbEuD3R6y-zgO7HM2zBA/zh-cn_image_0000002658926703.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2052ECFCF364708AFE279A004BF7C6D25A4C710F6B12118B3048E117F600DB "点击放大")
 

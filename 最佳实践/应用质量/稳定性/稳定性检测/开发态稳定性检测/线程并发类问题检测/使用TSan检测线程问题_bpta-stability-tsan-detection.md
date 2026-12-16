@@ -14,34 +14,40 @@ TSan能够检测出如下问题：
 
 * 数据竞争检测：数据竞争（Data Race）是指两个或多个线程在没有适当的同步机制情况下同时访问相同的内存位置，其中至少有一个线程在写入。数据竞争是导致多线程程序行为不可预测的主要原因之一。
 
-
 * 锁错误检测：TSan不仅能检测数据竞争，还能检测与锁相关的错误：
+
   * 死锁（Deadlock）：死锁是指两个或多个线程互相等待对方释放锁，导致程序无法继续执行。
   * 双重解锁（Double Unlock）：同一线程尝试解锁已经解锁的锁。
   * 未持有锁解锁：一个线程尝试解锁一个它未持有的锁。
-
-
 * 条件变量错误检测：条件变量用于线程之间的通信和同步，常见错误包括：
+
   * 未持有锁等待：一个线程在未持有相关锁的情况下调用wait。
   * 未持有锁唤醒：一个线程在未持有相关锁的情况下调用signal或broadcast。
 
-常见TSan异常检测类型有data race，heap-use-after-free，signal handler spoils errno等，详见[TSan异常检测类型](#section1180812915516)部分。
+常见TSan异常检测类型有data race，heap-use-after-free，signal handler spoils errno等，详见[TSan异常检测类型](#tsan异常检测类型)部分。
 
 ## 错误报告
 
 当TSan检测到错误时，它会生成详细的报告，包括：
 
 * 错误类型：例如数据竞争、死锁等。
+
 * 内存地址：涉及的内存地址。
+
 * 线程信息：涉及的线程ID和线程创建的堆栈跟踪。
+
 * 源代码位置：每一个内存访问的源代码位置和堆栈跟踪。
+
 * 上下文信息：访问类型（读/写）、访问大小等。
 
 ## 使用约束
 
 * TSan仅支持API 12及以上版本。
+
 * ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启其中一个。
+
 * TSan开启后会申请大量虚拟内存，其他申请大虚拟内存的功能（如GPU图形渲染）可能会受影响。
+
 * TSan不支持静态链接libc或libc++库。
 
 ## 使能TSan
@@ -52,10 +58,12 @@ TSan能够检测出如下问题：
 
 **DevEco Studio场景**
 
-1. 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Thread Sanitizer** 。
+1. 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Thread Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/mAduEPJmTe-8vOHBpVbPpA/zh-cn_image_0000002800686214.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=601995DF6A1E691D5253B2DAC6DA683C070D8D363DE8111E42A69B24A8309515)
-2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_TSAN=ON"，表示以TSan模式编译so文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/sTnJosw_TGaRH_SczIb-8g/zh-cn_image_0000002829086123.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B30C4A209F549B4DE66801E3C31BF582CEAEE3C1E4B53D0797831D7155B069D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/J1SFVlyjRxK7ITyegqWVew/zh-cn_image_0000002835663025.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C9EF25A8A41F25D2EC238A9E9FA92D7CBC3E3CE9F829ABFBCAAE995B4CCFE39)
+2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_TSAN=ON"，表示以TSan模式编译so文件。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x_NWThSxSEONChltRXc2KQ/zh-cn_image_0000002835943027.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=198C035E87DC4CD0DCBEE7EBB558D683EDA4D17B64E3A26E6B0A80F94FC31935)
 
 **流水线场景**
 
@@ -71,11 +79,14 @@ hvigorw [taskNames...] ohos-debug-tsan=true  <options>
 
 **DevEco Studio场景**
 
-1. 修改工程目录下AppScope/app.json5，添加TSan配置开关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/-XPGKgV4RIKwyGSHzRIpjw/zh-cn_image_0000002829086129.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD12249841B9466F6BCA1E17B5028C1020DBB1140E48FD1DCAFB0E106C466B4)
+1. 修改工程目录下AppScope/app.json5，添加TSan配置开关。
 
-2. 设置模块级构建TSan插桩。 在需要使能TSan的模块中，通过添加构建参数开启TSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/OFazGESPQJOUZ-Ng3gXRTg/zh-cn_image_0000002807503034.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D192D77F30A38E688E8F4D8A8835CE99B60567A662C653A59B0C8840789D62)
+2. 设置模块级构建TSan插桩。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mAVnpuNOQZOWC0UoHFlJkQ/zh-cn_image_0000002829086131.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D0A86A5DA160099B28FFF272BC48BA4379DAE03DFBDEBAC72097C58E4786948)
+   在需要使能TSan的模块中，通过添加构建参数开启TSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/m47o0eTpT3i67gEv03-oNg/zh-cn_image_0000002807783026.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C5682D5E1D2D65854CAB4FF0C70C8B1A502F6138AB42A5506D2CA8A12902DE)
 
 **流水线场景**
 
@@ -93,7 +104,7 @@ hvigorw [taskNames...] ohos-debug-tsan=true  <options>
 
 **背景**
 
-多个线程在没有正确加锁的情况下，同时访问同一块数据，并且至少有一个线程是写操作，对数据的读取和修改产生了竞争，从而导致各种不可预计的问题
+多个线程在没有正确加锁的情况下，同时访问同一块数据，并且至少有一个线程是写操作，对数据的读取和修改产生了竞争，从而导致各种不可预计的问题。
 
 **错误代码实例**
 
@@ -129,29 +140,29 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 **影响**
 
-对数据的读取和修改产生了竞争，从而导致各种不可预计的问题
+对数据的读取和修改产生了竞争，从而导致各种不可预计的问题。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: data race
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: data race。
 
 **定位思路**
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/xSSJkxj1T4yxWB5jmNts-w/zh-cn_image_0000002800526262.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=95320467C3FF1C9DBAE9DCEEC5CFADC13601FCDA4AFA2A58B60EB69FC9FBC97A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Kbym5y_SQuueqk6l2LQTow/zh-cn_image_0000002835663027.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B06838E08EA4590F0A8C431AEC34385EA825E7CFF5DFCE91C5B6B2699AC2221)
 
 **修改方法**
 
-加锁或者其它线程同步的方法
+加锁或者其它线程同步的方法。
 
 **推荐建议**
 
-多线程访问同一内存时，需要注意线程同步机制，必要时加锁
+多线程访问同一内存时，需要注意线程同步机制，必要时加锁。
 
 ### data race on vptr
 
 **背景**
 
-一个线程在删除某个对象（obj）、一个线程在调用虚函数（obj->vcall）
+一个线程在删除某个对象（obj）、一个线程在调用虚函数（obj->vcall）。
 
 **错误代码实例**
 
@@ -213,15 +224,15 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 **影响**
 
-线程行为发生冲突，程序崩溃
+线程行为发生冲突，程序崩溃。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: data race on vptr（ctor/dtor vs virtual call）
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: data race on vptr（ctor/dtor vs virtual call）。
 
 **定位思路**
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/9Qd0YmkjRmqgamXpef-TYw/zh-cn_image_0000002800526260.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDCA5504A47A0B6F25D11444F1F5ADB00B9B5B23C2DD33289FBF81C4F401FDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BCMomvWfTpu4UHDvM9bfmA/zh-cn_image_0000002835943029.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D24542E4E9D17A8C3008A1BFF38E7EE5A5F27A1E53472330C931C97184B2346)
 
 **修改方法**
 
@@ -282,21 +293,21 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: heap-use-after-free
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: heap-use-after-free。
 
 **定位思路**
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/dgd8TyTuTz-58P2JV_8cfA/zh-cn_image_0000002829206075.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D92464FD35C2556902E04496D6CAC5E9E253163C144623D01B6DE23944ABEF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Lz9YwYV6Q8-wbIPHOp2R1g/zh-cn_image_0000002807503036.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB480B2BB664A6F278BC4DB111429BBCFFE6D9B04A5E96DEDABF2D5B7ED04770)
 
 **修改方法**
 
-已释放的内存不要使用，释放的内存需要标记，方便其它线程判断
+已释放的内存不要使用，释放的内存需要标记，方便其它线程判断。
 
 **推荐建议**
 
-使用合理的线程同步机制
+使用合理的线程同步机制。
 
 ### Signal Check
 
@@ -304,7 +315,7 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 **背景**
 
-信号处理函数中修改了errno变量
+信号处理函数中修改了errno变量。
 
 **错误代码实例**
 
@@ -356,27 +367,27 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: signal handler spoils errno
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: signal handler spoils errno。
 
 **定位思路**
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/BF0XPf1IRP6ewH0JFnao1g/zh-cn_image_0000002800686206.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBEA0EADB5B56D0C1522BD7C84635C9F408DF0209BCCFCE76E4D9C0F91669551)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/FlO1XjI3SUapZiPokCyc7A/zh-cn_image_0000002807783028.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=585BDA6CB23F078047B2051D3F384FD4DC13B51E0164DC1B70BAE40C5DCA337B)
 
 **修改方法**
 
-不要在信号处理函数中修改errno变量
+不要在信号处理函数中修改errno变量。
 
 **推荐建议**
 
-将MyHandler中的errno赋值语句去掉
+将MyHandler中的errno赋值语句去掉。
 
 ### signal unsafe call inside of a signal
 
 **背景**
 
-信号处理函数中调用了非信号安全的函数（比如malloc）
+信号处理函数中调用了非信号安全的函数（比如malloc）。
 
 **错误代码实例**
 
@@ -409,7 +420,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
     act.sa_sigaction = &handler;
     sigaction(SIGPROF, &act, 0);
     kill(getpid(), SIGPROF);
-    sleep(1); 
+    sleep(1);
     fprintf(stderr, "DONE\n");
     ...
 }
@@ -419,13 +430,13 @@ static napi_value Add(napi_env env, napi_callback_info info)
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: signal-unsafe call inside of a signal
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: signal-unsafe call inside of a signal。
 
 **定位思路**
 
-如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置**。**
+如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/H7iYMyVGRue6drk-jLOkVg/zh-cn_image_0000002829206067.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44023C0F77DC5EBF05C513CC3039935FFFB2A0FAE0AF98D07676B46706CAF0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/i_04Hvm4RfeSdh0QgX_MGA/zh-cn_image_0000002835663029.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE313FBB3B169C1E81EDE14AA5BEADE594F75AA310293EFF8959EA824130899B)
 
 **修改方法**
 
@@ -433,7 +444,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
 
 **推荐建议**
 
-建议信号处理程序之外预先分配内存，或者尽可能避免在信号处理程序中进行内存分配和复杂的操作。如果需要在程序中替换malloc，可以考虑使用__malloc_hook或者宏定义等方法
+建议信号处理程序之外预先分配内存，或者尽可能避免在信号处理程序中进行内存分配和复杂的操作。如果需要在程序中替换malloc，可以考虑使用__malloc_hook或者宏定义等方法。
 
 ### Mutex Check
 
@@ -441,7 +452,7 @@ static napi_value Add(napi_env env, napi_callback_info info)
 
 **背景**
 
-解锁一个已经解锁/自己不拥有的锁
+解锁一个已经解锁/自己不拥有的锁。
 
 **错误代码实例**
 
@@ -473,19 +484,19 @@ static napi_value Add(napi_env env, napi_callback_info info){
 
 导致程序存在安全漏洞，并有崩溃风险。
 
-开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: unlock of an unlocked mutex（or by a wrong thread）
+开启TSan检测后，触发demo中的函数，应用闪退报TSan，包含字段：ThreadSanitizer: unlock of an unlocked mutex（or by a wrong thread）。
 
 **定位思路**
 
 如果有工程代码，直接开启TSan检测，debug模式运行后复现该错误，可以触发TSan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/HFuLSJtsSxOYKyC5CcaDgg/zh-cn_image_0000002829086127.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=628C98AF77F3CAA4C083C72278D833DC4884B93AEB221E0130376149D2E97CAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/y0eG2S3kTym_dBcInHU6yg/zh-cn_image_0000002835943031.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=69303C309BB83BD819B1B895A652008570E251A90FB06C0575E51DFDF2549F25)
 
 **修改方法**
 
-先使用try_lock()接口获取锁，再使用unlock()接口解锁
+先使用try_lock()接口获取锁，再使用unlock()接口解锁。
 
 **推荐建议**
 
-尽量不要释放自己线程未持有的锁
+尽量不要释放自己线程未持有的锁。
 

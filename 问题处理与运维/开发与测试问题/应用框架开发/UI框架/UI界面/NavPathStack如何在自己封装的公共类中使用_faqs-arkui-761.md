@@ -6,7 +6,7 @@ NavPathStack能在子组件中使用或者自己封装的公共类中使用吗�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5OKI0e9OTUKbhO2StDIT1w/zh-cn_image_0000002628395798.gif?HW-CC-KV=V1&HW-CC-Date=20261214T021108Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D823AC694CF2A279883383162FF848C8A614058A06E0C5BDA2CEBA954F04612 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/5OKI0e9OTUKbhO2StDIT1w/zh-cn_image_0000002628395798.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAEBE9D3E31C6129E5E9FDAE2C94D93BFD3BE6C4AC7B2CC1AE05E83C313004B5 "点击放大")
 
 ## 背景知识
 
