@@ -13,25 +13,25 @@
 
 在**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> Build,Execution,Deployment > Debugger > C++ Debugger** 设置界面，勾选**Enable time travel debug**开启C++反向调试开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/yvrl30FPRqimPU95ZdKySg/zh-cn_image_0000002792862666.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=231B4A5E4D8F93535133239D60847E1046C2C83C647C8C575F5E510F60488274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/4PdUvMm_R-6V0VKC73MAOw/zh-cn_image_0000002792862666.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7E8F000A092BC8861F5507FDE76928EA3A9CB69133BFAD1BE2ED1ED0F9CF38)
 
 ## 操作步骤
 
 1. 设置断点，进入调试模式。
 2. 开启反向调试开关后，在Debugger中会出现反向调试相关按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/yogRpxswTuyGbEL1iyIZnw/zh-cn_image_0000002793022630.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B59ED749FD4C56FAD41CCC881D90392E114D8B61FBEB5D7EF11A2BB20A1CB0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/m_dIcYNkQ_SqiOIvc_7RHg/zh-cn_image_0000002793022630.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02843453B4FED861CAB8D5234534123E2ABA4470399310780AD629DF41DA000)
 
-   需要查看历史调试信息时，点击"Open Time Travel Debug"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/DxGYxWZ2TlS5LdkEf3xI4Q/zh-cn_image_0000002821742575.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3570742A02B6DF0BE647FFC4238D2F15322FA9C602B390A46B025C7C00ECB23)进入反向调试模式，您可以在此模式下进行调试。
+   需要查看历史调试信息时，点击"Open Time Travel Debug"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/zzXvkJKkQIGrLm4tQRDIQg/zh-cn_image_0000002821742575.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=79849CB7443272A8250AC27FC966874790611C01107CE4B2ADD5889F6C7ACE9A)进入反向调试模式，您可以在此模式下进行调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-8xKiN8-TMWtvQN93bLHjg/zh-cn_image_0000002793022638.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5125B00357A1EF4EFED114882347DDB2A97B6FF130F2CCB9E716775756D615)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/CaynYMjGQbGhjVUpoqK3lA/zh-cn_image_0000002793022638.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=11957E5DCB892D9EDCC01D480E44F00330D71F1628996FB8396D81ADBBD6F9BA)
 
    其中，操作按钮说明如下：
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/gJ9_hdLjQ_mtMi1D4Q4vZQ/zh-cn_image_0000002821822577.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A780C8FD95851C12F1D122F0683EA3C0E257BB7ACC4A7C95B0F13A0297D3690)：退出反向调试模式。
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/N3d-OrJmQteAm-u7Yes87w/zh-cn_image_0000002821742577.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B7913AC2B84DC3281B8B1EA4777A8498BD30B45540D0C8A1D05326915FE39C)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/f1t9Y8NPRw2YkP_XBj3nmQ/zh-cn_image_0000002792862660.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6D3F6DC497D73995B0BD15D9FC4E80196BDE6A5AAA21012D0097CE14B8DA5D)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/f1d-bxfKRUi-1r5H3usw4A/zh-cn_image_0000002793022632.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D89BB37207E3EEE6BB3C30204D85C630BEA4390FA61840CA9FBC08DE64EF2F21)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
-   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2yr2gSUvSoGH-09w0qOX5g/zh-cn_image_0000002792862670.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=691ABF73782E64EC49FFEAC64B30CDA86E66A96C9E650A363C7CDFAA30E5859D)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Bo9nBaRmTVmfma2FN0M7kw/zh-cn_image_0000002821822577.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=266AC6D34D4870CD5C001D4384FDB4F042A9BC700E5DB1F82F9CEFD54BD91AD9)：退出反向调试模式。
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/mlhbu9j8QsGmOpituqb3qA/zh-cn_image_0000002821742577.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF12C32F878BFBFF40F2A7BAAD6EE6EE8D2ACC1A24E64EFEC56101F9024FD33)：切换当前高亮行到下一个历史断点，并显示断点相关信息。
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/7v3L3AXKR3uQ92Fh0hHznw/zh-cn_image_0000002792862660.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8B0329218CA21E9132EF3B3044C45A06AAF6DE3B340F986F6187B89C957E61)：切换当前高亮行到上一个历史断点，并显示断点相关信息。
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/22ZZBBsBRhKPXzI6KBqIaw/zh-cn_image_0000002793022632.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDBB23CE89526661D7DE8241AFD9050F62A087CD3661186929CB6F81BEBBBB6)：切换当前高亮行到下一个历史行，并显示历史行相关信息。
+   * ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/D_MI9n0_QRyVPEbovbXEPw/zh-cn_image_0000002792862670.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B923C746B17F1335FC3130EB9D2ABB5984A70D5D2EE9DB8BCC8716B91ED3A8F8)：切换当前高亮行到上一个历史行，并显示历史行相关信息。
 
 > 说明
 >

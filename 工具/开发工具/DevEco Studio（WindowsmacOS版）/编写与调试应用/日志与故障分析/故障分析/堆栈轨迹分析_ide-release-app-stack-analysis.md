@@ -8,11 +8,11 @@ Release应用堆栈解析功能操作方法如下：
 
 1. 单击菜单栏**Code > Analyze Stack Trace** ，或在FaultLog页面异常堆栈信息处右键选择**Analyze Stack Trace。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dwHCO8huQYS5H8OpZ-1gQA/zh-cn_image_0000002793022492.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD25D6B289583092C4B9D2CBEDAA63EE1A76DECE092568D15880876553F5196D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/QPkDx4XXTuaX3yciUuwThA/zh-cn_image_0000002793022492.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA5687B1168FA2EE8DF76FE718CCCFA4F97EE440C16561DCB27B12526A5A473)
 
 2. 在弹出的**Analyze Stack Trace**对话框中，粘贴Release应用的异常堆栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/yv0XRYEwRGSCSzV9ZiPzHg/zh-cn_image_0000002821742433.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=058958F42E2BE3EE3CF710DB86B543DA873E6D6180A08CE06DC2839980AE0D18)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/z804wWKQR1ygT9BIE9KL3Q/zh-cn_image_0000002821742433.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1009FB2FA50411EE00AD6A2FA1F085715A953C4415A3AD7A7076B168693973)
 
 3. 如果当前工程为堆栈所在应用对应的工程，且存在Release构建产物，点击**Start Analyze**即可进行解析。
 
@@ -20,7 +20,7 @@ Release应用堆栈解析功能操作方法如下：
 
    DevEco Studio将解析后的堆栈信息显示在右侧的输出框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/JTR5LRHFRB-spruxYIR4mQ/zh-cn_image_0000002821822431.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D8BC82984F002E162061A724D9FF8A1D6BD20588A2CD04E53AA0FA4B7B95E99)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QK_I20rVRNadk1QJew-frA/zh-cn_image_0000002821822431.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=66EE2527115FAB8C91D6464B50FCDB364187A7D657CF04BC31E14C2428C24629)
 
    在构建Release应用时，so文件是默认不包含符号表信息的，如果需要在构建Release应用时生成包含符号表的so文件，需要在工程的[模块级build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cpp)文件的buildOption属性中，配置如下信息：
 

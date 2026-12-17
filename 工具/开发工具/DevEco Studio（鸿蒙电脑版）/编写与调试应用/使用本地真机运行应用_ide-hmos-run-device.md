@@ -10,7 +10,7 @@
 * 在真机设备上查看**设置** **> 系统** 中**开发者选项** 是否存在，如果不存在，可在**设置 > *具体的设备名称*** 中，连续七次单击**软件** **版本** ，直到提示"开启开发者选项"，点击**确认开启**后输入PIN码（如果已设置），设备将自动重启，请等待设备完成重启。
 * 2in1设备需要确保关闭反向超级快充模式，在该模式下不支持通过USB调试设备。在2in1设备的通知中心查看提示并关闭。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wbs9MrO9T4WNHMxYEMmBMw/zh-cn_image_0000002827191067.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AF52F79101C9F723A2345DD1BA24D6225288A9C2C71935BB937361DB47133D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/W0sEq-vbSH2iBEC8T7ZZyg/zh-cn_image_0000002838366973.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC863F65FB5E5812855EE31414A28E875947D37FDDED913656A4ED2E2B7929E9)
 * 在设备运行应用/元服务需要根据[配置调试签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-signing)章节，提前对应用/元服务进行签名。
 
 ## 使用USB连接方式
@@ -19,10 +19,10 @@
 2. 在**设置 > 系统 > 开发者选项** 中，打开**USB调试**开关（确保设备已连接USB）。
 3. 在真机设备中会弹出"允许USB调试"的弹框，单击**允许** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/bCxmr0ykQz6Xg1pigEpfkw/zh-cn_image_0000002798751142.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88E2BBFDF5F82D49CA235614BDAE06F713A0DC65FCF52A20023C0E50790CF91)
-4. 在界面上方选择模块后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/sMkJsMcoRleeCLvnZjdoaQ/zh-cn_image_0000002827031119.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B6EA7A9C6853B6B302F2C44B3918939B36CB655B6A8EABD87D68B1B67E74C4)。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/jzj718cwR2mp-fChrFHqwg/zh-cn_image_0000002810167052.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=2930A92D697307DD6E5C6E1DCA81B627B6C32A96B9B18289994E7254FB5D5C17)
+4. 在界面上方选择模块后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/LY5K6tl4Qzu_K2mvj0074g/zh-cn_image_0000002810327042.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=528F6FB47ECDBFC965729DB2D9B552BA97EFA9960C4792866909E958772A2435)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/kRKud1LdSnKi55fJeV9OOQ/zh-cn_image_0000002798751146.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B071B1329366F1F1744B7ABE2ADAAE3BCC3B953695A3370ED8186F47D095CCD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Az6sdxfbSE6T_Q-S4_9hmQ/zh-cn_image_0000002838366975.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC5C4532ADEBDCCA2E2F26852E1AB29B0E59EAE2013D6EE801B4B289A063693)
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 
 > 说明
@@ -34,7 +34,7 @@
 1. 将真机设备和PC连接到同一WLAN网络。
 2. 在**设置 > 系统 >** **开发者选项** 中，打开**无线调试** 或**通过WLAN调试**（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/xGpoenoYQp6K4iFWLYCZyw/zh-cn_image_0000002798591222.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C46F566560B7D74BDA456B0D1B00009979E37D82A57D5D4D70A08D5A0909717 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/P-eqDDG1SBWf39PkzKT_Gg/zh-cn_image_0000002838366971.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=A331FD589A6450BB321639C750C7E918CECBBCC9739297AC5FA90FA958C695CE "单击放大")
 
 3. 连接设备，有两种方式。
 
@@ -48,16 +48,16 @@
 
      退出后，DevEco Studio将停止发送亮屏指令，设备可正常进入休眠。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/RT-IapldTN2j7NEIueRkpw/zh-cn_image_0000002798751144.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=008676054A8CD4F67B983628817AE517282A5A5939821D304B19C3EFC9412D56)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Dz3_yZcjQciLhPxf6Rnr2g/zh-cn_image_0000002810167056.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB44F01F27B73B3F13D33495745E6144FA6EE29209B567943A3D8B8F79AABC6D)
    * 通过hdc连接，关于hdc工具的使用指导请参考[hdc](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc)。
 
      ```bash
      hdc tconn 设备IP地址:端口号
      ```
 
-4. 在界面上方选择模块后，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/DM_k0Tu0SkujKX-k1qxqaw/zh-cn_image_0000002827191069.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0FD4856F8D3858E77F198090A31054D58BB6CA470387C8ED8EAD4412B7D74A)。
+4. 在界面上方选择模块后，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/cOCGakIrRJOF2dn6h24zXw/zh-cn_image_0000002810327040.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB88B86516722D2C3E4D74EB2F4B26DD64C33CF25EF9AC39DD13B0331D270EBE)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/PH6EWbIbSYO_uGU5cm1d-w/zh-cn_image_0000002798751140.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=55052105E5500532CFBC7254BF5D9E3F346E63E95A75A5739A2E3A719D321229)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/-tnQsQR6SCOKelwFzw6fKA/zh-cn_image_0000002838446985.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=3883E22230F50E6E8B77956A0E0633A1EB6D986039F39E0880FF92C2E6871730)
 
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 

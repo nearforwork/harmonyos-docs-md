@@ -9,7 +9,7 @@
 * 浮点数转换导致的溢出。
 * 访问空指针。
 
-## 使用约束
+## 约束与限制
 
 ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个。
 
@@ -19,12 +19,12 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
 
 ### 方式一
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/rm1TOBZWRHGBR3rfWicBbA/zh-cn_image_0000002798751214.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=B25AE0E030751B00F2B93D02B0809DF254A5E3F6C6D94B552B9E811EC9AA4CD5)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6MGVtuz0RIeqWnFnFGriZw/zh-cn_image_0000002827031187.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6674CCBC689CDF21267E15421FB9349F821399AEF9D164BB67D29A53FDAC18D "单击放大")按钮打开配置界面。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/t5FCbNP1Q5-lOZU2KXdVDg/zh-cn_image_0000002810167132.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=080561B18239C1B7444C6FE9EB956EEDADF878B0CC7BFBA6F3947A62EEB9E712)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/X7t_RrULQ02j4f8CRqnIGg/zh-cn_image_0000002810327112.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=77352816196C3E335C83BBEAD71D504693107E9184CD49C60454B74E922CD3B7 "单击放大")按钮打开配置界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/t-DxbF45Qi6kkDCHrCOyAw/zh-cn_image_0000002827191143.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAFB94F8E7EADF39D6BB6185D88E874079165141F275D75C94B469D18D8A1645)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/m7oMcFtZQK6k0JXBrYs0hw/zh-cn_image_0000002810167130.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4B5D8C18FEBB94619A3275D7586750BE3039E84E881170460E097985DAF8D4)
 2. 在配置界面点击**故障分析** ，勾选**未定义行为检测** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/7XwQ3G9zTROtCO-rtIz5IQ/zh-cn_image_0000002827191141.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CC2C4179D6218D6CF49E89182193F9DD148249D05495699798C4697623C4E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7R0Pgmh1T_-hKn06UKVG-A/zh-cn_image_0000002810327116.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23B72940834D09CF81C876DE1151591D081C65C12B5DB96E786F73E91ACF541)
 
 ### 方式二
 
@@ -34,19 +34,19 @@ ASan、TSan、UBSan、HWASan不能同时开启，四个只能开启其中一个�
     "ubsanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Pfvg-YNISyW-DrxGDkD-KQ/zh-cn_image_0000002798591298.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D85DDADE96C20C1CBEECEC290F9FDA24353E996E6679EFDEB1BEDBC4A2F3B7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/X8JHiTaQT56zrJeOvwuLWg/zh-cn_image_0000002838367049.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EAED94EA342CB759BED9CFC3D285A54DD185E3A418FB88A11BDFB2F0B4958C)
 2. 在需要开启UBSan的模块中，通过添加构建参数开启UBSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
    ```screen
    "arguments": "-DOHOS_ENABLE_UBSAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/NwYZAOCHRGmlyH91cGwsYA/zh-cn_image_0000002798751216.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE232FE286B0401A5A5583B41ADB24687EA8F6ACE3182581BB83F50687A7E281)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/FD_HnNCgQUiRfOXiecW1NQ/zh-cn_image_0000002810327114.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=820F6EC814AB1C3268EA8E608A9D6C3C265DB3A5166ECA33FB03CD93952C0A0F)
 
 ## 使用UBSan
 
 1. 运行或调试当前应用。
 2. 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ubsan-detection#section124211321406)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/pcOjqgptRUuEsj1lyAP1Tg/zh-cn_image_0000002827191145.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B50A321061C49B5490702430C721302A0F50A6466B73BF3FAB3F80A1480196)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/FbNJXV4AQyuBzUaev5rNng/zh-cn_image_0000002810167128.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC04AEE1CB8D2FC45A6068639CAF7B1FA11517FF54950F877370CCB5ABB2B45F)
 

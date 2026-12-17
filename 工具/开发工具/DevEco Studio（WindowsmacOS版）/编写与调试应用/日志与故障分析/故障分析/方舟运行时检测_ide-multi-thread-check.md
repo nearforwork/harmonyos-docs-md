@@ -14,7 +14,7 @@
 
   点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/QyDtOmuYQCeWB7Sy8SuUPg/zh-cn_image_0000002821743875.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=77882D6C0FED614D716C947FAB9D86200921092D0977A0EEBE99480C0029454E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/0QcJOnpHSwmgKhCrTKk29w/zh-cn_image_0000002821743875.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5454AEC4A2C09B4C126BD42AE393C1ED02D0543F71FFB8B21E3118F7634A249)
 
 
 * **方式二**
@@ -36,7 +36,7 @@
 
    如果是通过方式三调用setMultithreadingDetectionEnabled接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。若设置为崩溃，则应用退出并生成cppcrash日志；若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-address-sanitizer-events-arkts)来感知多线程安全问题，并生成hilog日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/LS44AnSZRuaUpCyu1BSMUQ/zh-cn_image_0000002821823883.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A756163157F7C994D693258C428BD429D157E2ECFF76B12711395EF72436148B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/tfrYEcUvQOKDDzwBQ4sMsA/zh-cn_image_0000002821823883.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57B2678C775E48BB6FF06E578735F48D35B34607E84690EC49846F67F859FD4)
 
 ## 方舟native模块加载异常信息增强
 
@@ -48,7 +48,7 @@
 
 * 方式一 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/0-WS0JMWRxGD-84SI7B__Q/zh-cn_image_0000002821743873.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA492BC1D3EA74F567EC8D2DF386E795809801C81B7D3A45DF0DA6B713D6745F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/y6IQYTkYRdKFGk-WEYJvUA/zh-cn_image_0000002821743873.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=9331B91DD21E613FED06C9B916EE7B5E572E659D0664C80AA9A8ED6594F89535)
 
 
 * 方式二 通过命令行开启。
@@ -62,5 +62,5 @@
 1. 运行或调试当前应用。
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/LtgPeQ1BRl2fXKxS-bQqvQ/zh-cn_image_0000002792863970.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=830B687FCE5A17B9A69B22F24F6BADBE016AD6D8E6A063E31AA26A7CB6553BD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0nrACYI_T6KAMgqVaQd0Pw/zh-cn_image_0000002792863970.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF2F6CE5C6B8D76D96D86EA2098C7023A8CFBB3952EE76B78210E1CD05AE355)
 

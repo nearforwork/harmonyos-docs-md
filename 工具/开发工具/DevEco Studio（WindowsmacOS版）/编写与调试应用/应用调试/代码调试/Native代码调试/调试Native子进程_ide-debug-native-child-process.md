@@ -30,7 +30,7 @@
 settings append target.exec-search-paths "<符号文件所在文件夹路径>"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Or5iVSWXT_2KpjSuxwgXbA/zh-cn_image_0000002821822571.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FB1E7530E035E442BB4098B6FA9CDCBF8E2F2383C8E346617CB0EE78B1E89A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/HFd-xjtYSLasUMsdCPAgBQ/zh-cn_image_0000002821822571.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE681167BC804476CC8DCB5CE30543B2092A88623AA865513AEE94CF2DA5D70 "单击放大")
 
 ### 添加源码映射
 
@@ -45,7 +45,7 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 * 编译时路径：符号文件中记录的源码路径，可通过dwarfdump或LLDB image dump symfile查看。
 * 本地源码路径：本地对应源码文件的实际路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Nt2ls04LQ4yI1nvZHjfV8g/zh-cn_image_0000002792862658.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD5E81BC1B8D4929798883DB7785E38023DC1774B21F4DC81DDF0908684EB20 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fAun9Q_1Td2QHs_0s5v5lg/zh-cn_image_0000002792862658.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E8B94435FF9DC733FC70ACEFF91CF6858CAD29E33146C005228D8F7E1A9D23 "单击放大")
 
 调试过程中如果找不到源码文件，DevEco Studio也会在反汇编窗口顶部弹出通知，点击后可直接选择本地文件完成映射。
 
@@ -53,11 +53,11 @@ settings set target.source-map "<编译时路径>" "<本地源码路径>"
 
 通过attach方式对Native子进程进行调试，在attach窗口中直接选择子进程进行调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/W7OPFfhjQyy0hYXjjuRo9g/zh-cn_image_0000002821742571.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=21547115F87E7E38534AAFD92DCB6CEFB1754169942630FA2911ECEFBC6D45DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4UpZIqmPQWO4HmCfub8BOA/zh-cn_image_0000002821742571.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=880B15709CD87A6802BE7F57A5F49E7D4676F1EF7FDD8BDB6C415E541CA96E11)
 
-或者先attach调试主进程，再点击调试面板的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/z5QHRhe3RCOZPwczPhhS0Q/zh-cn_image_0000002821742567.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7897C36D5EB0C59F6FD333EF1D3B333075178C8B1C4F518125F778C668D1A8CF)，打开attach窗口选择子进程进行调试。
+或者先attach调试主进程，再点击调试面板的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/SYkUQlXuQEud5L83hDg4Mw/zh-cn_image_0000002821742567.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC95EE638FC55377D44A7337A4AC22B590DFDE3124A39596479420C78EDF421)，打开attach窗口选择子进程进行调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HH3muhc_Q_WMc2LCiQIYvA/zh-cn_image_0000002821742569.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD34E185C04B0BA61B00D3D75BABFF6BA9AAB4D710A5AFC936C550452F7260FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/K9aAvGiGS--4EkO0DtWCfg/zh-cn_image_0000002821742569.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D2D42C8010770C489969FC991BF50656A019068DEFD5687D9E5B6C347A4CDF4)
 
 ## 常见问题
 

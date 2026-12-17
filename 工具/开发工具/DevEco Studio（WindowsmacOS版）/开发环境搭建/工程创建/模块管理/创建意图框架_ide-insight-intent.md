@@ -21,9 +21,9 @@ DevEco Studio支持创建意图框架，帮助应用理解用户意图，并提�
      >
      > PlayMusic和PlayMusicList不支持同时关闭，请至少开启一个意图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kD63ugEeS5y2SliHp6xoqA/zh-cn_image_0000002792863778.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B8C6218B8D566AE4063373A18E91D3F67F6971CEADB4CE0A56945A2ABABC02)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/jkueSsjoSYOfo6Mc7HMH2A/zh-cn_image_0000002792863778.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBBC773376A37D4D2717C6DF333BDB2618D4E14F6A86204D4A6DFC2B3A484F1)
 
 2. 点击**Finish** ，完成意图框架创建。此时将在**entry > src > main > ets > insightintents** 目录下生成入口代码文件；在**entry > src > main > resource > base > profile** 中，生成**i** **nsight_intent.json**文件，可在该文件查看当前意图框架配置的相关信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/tR10VRBESZ-KvbEz4x7wrA/zh-cn_image_0000002792863776.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B694E88E402CA408F30C5E35088784AE41E02E66D14B0F556325449544DE1B9C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wc_-CkUhSIGPIUq6-n88Cg/zh-cn_image_0000002792863776.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=03555D359FDD121805765475C27AE72BD1AE46462D51704EBFA546C2034D8429)
 

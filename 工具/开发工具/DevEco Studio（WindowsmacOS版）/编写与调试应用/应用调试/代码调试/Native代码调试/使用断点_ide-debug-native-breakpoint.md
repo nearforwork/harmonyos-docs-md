@@ -1,11 +1,11 @@
 # 使用断点
 
-点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/FDHMSycBS02QPFW5Uvo9GQ/zh-cn_image_0000002821742715.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7AB2B691C791EAEF202F2859D2F0B8165866815279FDBD724D9E10E33381434)可以打开断点管理界面，您可以在断点管理界面查看或更改您的断点。
+点击**View Breakpoints** 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/zdTU6k1EQaeEZzVY-d8Q9g/zh-cn_image_0000002821742715.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39B83CF43DFF3CD02632E534E6AEA64AC5F957A8282BB6C3C4593342F2C2BFB)可以打开断点管理界面，您可以在断点管理界面查看或更改您的断点。
 
 * 勾选 Enable ，使能该断点。
 * 勾选 Suspend execution ，使程序运行到断点时中断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/ucnECK0oQ92z2fMy5T_f2Q/zh-cn_image_0000002792862800.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=910FD9158557C3A17C27F0FA5A1F2D5DD4C6B3426803DA529E58A824C4060976)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/CU8cWsAfR8KJUafF1u0-sQ/zh-cn_image_0000002792862800.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=718CFE39AC0319F050D585AACC4DA17EA2018BD30CB6FF2EC73471C810E46699)
 
 ## 条件断点
 
@@ -23,7 +23,7 @@
 >
 > 未勾选 Enable 的断点不会打印日志，未勾选 Suspend execution 的断点会打印日志，不满足所设置的 Condition 的断点不会打印日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/0TnylUr4R_mBKOl6oixivw/zh-cn_image_0000002792862810.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=998981149443C258D5F18E8CB962AA963F184040EC2BB90276BDC9F1B9174882)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/C-_GRYjsT06PFByYG19pCw/zh-cn_image_0000002792862810.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=0411E24ACCBD35D8D75FAFE543DA4A6774ECC59CCCC38B87B84A8A617CB1CD04)
 
 ## 临时断点
 
@@ -35,7 +35,7 @@
 
 在断点管理界面中点击"+"->"Cpp Symbolic Breakpoints"，在弹出窗口中填写函数名和模块名（模块名可缺省），添加函数断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/aevfMvAeTaKzGDggBFZHBQ/zh-cn_image_0000002821822715.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=076F543E81304ABC226497C0979997BD00DF1826B2E9AEAC9C17E5B2B6470F60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/cTj0bPxtSkOaINmFjhEryA/zh-cn_image_0000002821822715.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42A214869768792C3E007056F176472BE4A4FC637AC52553C8D3E1F4F25E7F1)
 
 ## 异常断点
 
@@ -46,7 +46,7 @@
 
 在断点管理界面中点选 "Cpp Exception Breakpoints" 下的 "Any exception"，勾选 Enable 使能异常断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/liiBRtwvTaeiCYfnZaAwRw/zh-cn_image_0000002792862802.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4073248FA009C4D8AFF2493CBA42D9D9BE3EE2FF8FE175D3E03038F2042CC5EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/1w5GgxOYRSecTzX6W2pG0w/zh-cn_image_0000002792862802.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD522EF410E7290AE835D5C9F2A0C1993B49328BC8D51F7F243AA64A2606824B)
 
 ## 数据断点
 
@@ -54,11 +54,11 @@
 
 在变量列表中对某一个变量右键，在菜单中选择添加数据断点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/xytZnS-ER2a99YjORbXAzg/zh-cn_image_0000002792862806.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AE450C7C359C6B34F3D6B53965239FBFA2576A395F61311041EEEE50C413D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/87fUMmNUQya8FhYeLV0sUw/zh-cn_image_0000002792862806.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C8FE761372990D21B937C1D86B0B525F335CB2CA9C20055245976968E72026)
 
 在断点管理界面进行查看和修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/H9COISZQQJq2BynsWOHF8w/zh-cn_image_0000002821742707.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B26519227021E1DC2691B19AF75E3B44C26A748C45D3ECBD87E5CB705537AD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/FKVT-CWsQO-kyVufjZXLPA/zh-cn_image_0000002821742707.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=97836013C7C7FC35091604A0A4953350329F4CA82661715F2064815CF4D34F04)
 > 说明
 >
 > 1. 数据断点支持的类型受硬件限制，支持设置数据断点的变量类型 size 不能超过硬件支持的范围；

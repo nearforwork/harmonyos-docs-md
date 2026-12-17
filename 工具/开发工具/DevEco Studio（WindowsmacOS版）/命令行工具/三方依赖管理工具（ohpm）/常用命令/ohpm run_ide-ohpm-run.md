@@ -113,7 +113,7 @@ ohpm run testSuc
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/U5SunOXYTrOW8xW6p38FTA/zh-cn_image_0000002821823663.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=87EF1692768E207E5F0131018D636D76FBAAA9CA10FE8FCD478FD92BF85AEFE4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/7z_OyoRYQ3yWtvjLJcZUQg/zh-cn_image_0000002821823663.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA9EB151408B5129470DA5E2F5E887D44FBADC73D26E25AC2261B668782F1B77 "单击放大")
 
 ### 失败示例
 
@@ -125,7 +125,7 @@ ohpm run testFail
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/7RXdVN_4QFO2jB9gHRDDqw/zh-cn_image_0000002793023714.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=370EB6358AB917DCE1C8EFC43FDA7FFE589F26A7FD1238AB444B806FD6A1F3D2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4-ovMvmTSTagHUOZ2At7Mw/zh-cn_image_0000002793023714.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B75D466B069A04C0EED45BA4D86E2534A04107A9200EE855BDAE5BC1DD544503 "单击放大")
 
 ### 逻辑符(&&、||)使用示例
 
@@ -137,5 +137,5 @@ ohpm run testLogic
 
 执行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/D_dSClaCRyiPZP25587lgw/zh-cn_image_0000002821823665.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F681C10BC3E72D79079E40BB821E908EEC1B759469AAE0853055D3844F9A186F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cXPkdGQkSnizy9dfkvzprA/zh-cn_image_0000002821823665.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=584BB9D5080A4497D1180D43E33A390ACD2700E79B3915DC1BF7E7BF8052A47B "单击放大")
 

@@ -10,15 +10,15 @@
    >
    > 如需批量部署多个函数，右击"cloudfunctions"目录，选择"Deploy Cloud Functions"即可部署该目录下所有函数。如"cloudfunctions"目录下同时存在云函数和云对象，云函数和云对象将会被一起部署到HarmonyOS 开发者中心。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/iUUCU_qeSViNqhofqdm5bg/zh-cn_image_0000002179498368.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F1CE5190351345E5C721806FF274B6A5B20D5DF1D20E127A6588330DA106B72)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/l5waT-rjSiaLMeF5k-wI_g/zh-cn_image_0000002179498368.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77B23A985E93509307FF12F64B77EFD2599C2910B082A965993A61B036E0926)
 2. 您可在底部状态栏右侧查看函数打包与部署进度。 请您耐心等待，直至出现"Deploy successfully"消息，表示当前函数已成功部署。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AxaGbUxmTLCJy09jjTuR9A/zh-cn_image_0000002179498360.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD865398A9F82E614AB88A68714528A786EF2F51C1FADB947255732944DA0BA)
-3. 在菜单栏选择"Tools > CloudDev"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/QGoZMl2dTZK-X98S10a83g/zh-cn_image_0000002214858997.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=771C9A4982D4CA44E953AFFE589D4988134D80BFAEDC15AD73C38529DA868A1D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/OmprDDP3Trqqe-5X2dKqWA/zh-cn_image_0000002179498360.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C90D46CA262EF396B3633DC3BB52D62CB1D97913FBCBE908D5E6ABE7653378)
+3. 在菜单栏选择"Tools > CloudDev"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ErpiXnM3SQeF22EOwZ2Qag/zh-cn_image_0000002214858997.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EBD14C838C3D26B0B1C6A648113B046CA824CFCA3D9BE4BB81BB1CF65853774)
 
-4. 在打开的CloudDev面板中，点击"Serverless > Cloud Functions"下的"Go to console"，进入当前项目的云函数服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F9vMxyQkRku1x8WSdTlxlw/zh-cn_image_0000002214704617.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01158E21F32BB09E233F69545661586B65380D437754AE5F175D8086EEC48DB)
+4. 在打开的CloudDev面板中，点击"Serverless > Cloud Functions"下的"Go to console"，进入当前项目的云函数服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TduS-jq9R3e_utzhZ7B1dw/zh-cn_image_0000002214704617.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7D58BBDAA004665FC72909560BE163BF68D0AAF2E6D5057C47415F271CF48D)
 
 5. 查看到"my-cloud-function"函数已成功部署至HarmonyOS 开发者中心，函数名称与本地工程的函数目录名相同。 部署成功后，您便可以从端侧调用云函数了，具体请参见[在端侧调用云函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-invokecloudfunc)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/BAeoWDlQSS22ClrNNekulQ/zh-cn_image_0000002179338680.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D510C1079873ED41ED914919DE6737A12D2EF9ADC115B70D81E340CE3E77789A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/PZw39iYpSj6EooRBF3Pisw/zh-cn_image_0000002179338680.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57D8860CEDA3B33374D7BBE2FB21A801E7AD00744573FD7EA45E080A7DE439D)
 

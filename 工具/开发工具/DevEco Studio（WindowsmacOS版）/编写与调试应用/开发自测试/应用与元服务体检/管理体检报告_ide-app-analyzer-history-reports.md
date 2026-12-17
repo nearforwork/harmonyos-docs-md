@@ -9,14 +9,14 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 1. 在DevEco Studio中，点击菜单栏**Tools >** **AppAnalyzer**，弹出AppAnalyzer页面。
 2. 点击底部**History** 按钮，可查看体检报告卡片，点击卡片可跳转至详细的体检报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/_JesGN_hSHK_7nj-kJXUOg/zh-cn_image_0000002793023294.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7E31AC1CA654E56ED974269737D417039C1A7416C7153DB213780833C3D2CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/WlqGILLqT4i1xOq0BZg6ow/zh-cn_image_0000002793023294.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12F0F4A04184827F295BC98DE356E649A2879006C8384C7C50730BAEDDD25AB)
 
 ### DevEco Studio 6.0.1 Beta1以下版本
 
 1. 在DevEco Studio中，点击菜单栏**Tools >** **AppAnalyzer**，弹出AppAnalyzer页面。
 2. 点击底部**历史记录** 按钮，可查看最近15次的体检报告记录，点击时间戳可跳转至详细的体检报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/sTnT3VrsSfaLTA9p6iIamg/zh-cn_image_0000002792863324.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB77E2AD93E7B8B335338E111AFFB0AD5B709DBF74F804CB674419EF3031A327)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/Ec76zJplSK68koj-GB9tlQ/zh-cn_image_0000002792863324.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=01093D9E76AFCF2CEC94A4EA0E1FE359D3EF834D99E96BA4821183A58F976C5A)
 
 ## 导出报告
 
@@ -29,10 +29,10 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 
 1. 点击AppAnalyzer底部的**History** 按钮，选择符合条件的报告卡片进入报告页面，点击右上角的**Export** 按钮，选择需要保存的路径，点击**OK** 后，等待报告导出。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/FNWw6qrITdqWq6h3QvesNw/zh-cn_image_0000002821743235.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1F9C597FAD0486E40E3EB7BB7BBF0E9032489240FCD5995DB2358EBA98368C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/zs6NewBxTZaaygp-KgFjWw/zh-cn_image_0000002821743235.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03A648EA6DC0A8B400CC4EA64A48528FD5DBBD887EADFB68B33C513A86D101E)
 2. 报告导出成功后，在DevEco Studio右下角会弹框提示，点击**View the report** 可打开报告保存的路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/mB1GyI3AS3SvCQlhDhCuUQ/zh-cn_image_0000002792863328.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B95F6D3C15CC042DB350F828F320E84C7A5B55CD0CB324F77C260F8BB8E5761)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/IiEK_S__TBulKB46CAjlWg/zh-cn_image_0000002792863328.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=D30B05F0BC9A3D01781525F66F05830E1E6BCE37B2B58DD0D601542D9F13515C)
 
 ## 导入报告
 
@@ -45,8 +45,8 @@ AppAnalyzer支持查看、导出、导入体检报告，具体如下。
 
 1. 点击AppAnalyzer底部的**History** 按钮，点击右上角的**Import** **> Analyzer Report** ，根据界面提示，确保即将导入的报告满足相关要求。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/iY8BGXunSGiLbO0guDj80w/zh-cn_image_0000002821743231.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=545B0EFAB3BF1C097CA8B0D770AECD55D4422A117252843C450274698DF3356B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/-Klmri2fQxiGfoHeVwWv6Q/zh-cn_image_0000002821743231.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F31BBD0C60020EBB623A31FEFC52FDE9F8E5B0415559131D3119BD16C43E68)
 2. 选择本地的体检报告zip文件，点击**OK** 后，等待报告导入。导入成功后，AppAnalyzer会自动打开报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GcIIR15tSSKgdMIPIB3gAg/zh-cn_image_0000002792863326.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=93BE056D71275BA86300B3425E40590566DFEA862E692B22E24860083F441982)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Qzx2O_vTTOauOY9Lp_Zy8w/zh-cn_image_0000002792863326.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=42AB5FED42F1927BA263174A808538B5651924EC6E624FB9C3E21290E496469A)
 

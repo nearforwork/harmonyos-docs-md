@@ -12,17 +12,17 @@
 
 首页主要展示当前ohpm-repo私仓存储的包信息，同时提供搜索功能，页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4rgoe-fOQe-exLI-11FSPA/zh-cn_image_0000002792863586.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=5874C5E52837E4DF38C9352CD40EE74C1C215C7615C21E23AA2258E51C66C2B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/w2P3C3-4Sz2fbpRN8e1GIw/zh-cn_image_0000002792863586.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC53EC0715D73DF4BD767F27E9F94C45D98D833457C8964D04B8B6C1967CCC97 "单击放大")
 
 * 区域1：搜索区域，搜索功能采用两级筛选：先通过下拉菜单选择目标仓库，然后基于所选仓库进行包名的模糊查询。
 * 区域2：登录注册区域，注册和登录后可通过此区域进入后台管理页面。
-* 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/n5vXl7oVToKi7uMG9lG0Uw/zh-cn_image_0000002821823495.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=88090DA9654D2ED55B5596499DA5833849A446B83D14CC9BDD7631AAA5F194A9 "单击放大")锁图标，表示您暂无该包的访问权限。
+* 区域3：包列表区域，全量展示符合查询条件的所有包。点击列表中包的摘要信息可进入包的详情页，查看更多关于该包的信息。若包名前显示![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-JXNYOr5QmqG7KMx2dRKIw/zh-cn_image_0000002821823495.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA4090455F86F2EEE7D0433C42FC238BE7BD999155FB7D2524973BECC36A6C8 "单击放大")锁图标，表示您暂无该包的访问权限。
 
 ## 包详情页
 
 包详情页主要展示当前包的详细信息，这些信息主要来源于包的内部文件，同时记录了包的版本信息和下载量数据，页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/F8RCDHEwRwuknMZfDW9Fng/zh-cn_image_0000002793023544.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC7DE22518E203E038BF50A60A03C1CCF0A1827D1140B469B3043585C31CAE6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/HEb71JyhStyV4QovwmI3JQ/zh-cn_image_0000002793023544.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=274A63704BB011A2295E3BDB769ABD07B5D778F6C44E5F535C5C52E713B22897 "单击放大")
 
 * 区域1：包的基本信息区域，取自包的oh-package.json5文件。
 * 区域2：标签页区域，通过选择不同的标签展示包的更多信息。

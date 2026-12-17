@@ -18,7 +18,7 @@
 
 [配置环境变量并打开命令行工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandline-get#section17776863449)，执行ohpm install命令，会生成oh_modules文件夹和oh-package-lock.json5文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/EvfBsRuBS5CZ8AMjEVPxvQ/zh-cn_image_0000002821743869.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6934B1CFB8733960330C99CF698F440DDDE86565D732C4901493E6F298308C45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/1R7LnCZ7SdiuwovbFwW1fA/zh-cn_image_0000002821743869.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D61AE5F0075AFB5228000EC7F114A27D7AF0CE11B421A5A9C202F0AF96A057)
 
 将oh_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
 > 说明
@@ -43,7 +43,7 @@
 
   打开命令行工具，执行ohpm install命令，会生成oh_modules文件夹和oh-package-lock.json5文件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ego9nGqIS-mhMC3eaHUgiw/zh-cn_image_0000002821823875.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=20988DBFE7AEBCF9F3EFB6682BC53826E516B70380FED20CB8B7963AEAD09FBF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/A2DG4NfTR5OwmQVqeXaLiA/zh-cn_image_0000002821823875.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=3995DF06F833423DD5C362D42A42E4D81CC64528B55D5B29B7E8E7DD19CEC621)
 
   将oh_modules文件夹和oh-package-lock.json5文件拷贝到无网络电脑的工程根目录下。
   > 注意

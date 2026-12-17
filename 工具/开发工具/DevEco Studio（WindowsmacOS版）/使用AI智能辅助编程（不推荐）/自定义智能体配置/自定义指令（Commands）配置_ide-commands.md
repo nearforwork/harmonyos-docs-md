@@ -21,19 +21,19 @@
 
 1. 点击界面右上方**Settings** 按钮，选择**Commands**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/qIPBnqfqTxeXkfv4mWsHlQ/zh-cn_image_0000002792863760.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D0AD3144EE3CCEE548AD3FA53A70D0AE46182B7BD10A300EA0BE7432D8BFE8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/fB7eSIF2R-K201Bbqz626w/zh-cn_image_0000002792863760.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A166FAB5A8AF7CFD894F340DD234E32D05EECFFBB3931CA2BABF6ECD3583ED)
 
 2. 在**Global Commands** 或**Project Commands** 下，点击**Create Command** 或手动在存储目录下创建指令文件（.md），文件名仅可包含小写字母、数字、中划线，且不以中划线结尾；点击**Import Command**上传指令文件。文档以创建指令文件为例说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t80DuZDMS4athjlPp1C1yA/zh-cn_image_0000002821743661.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E86B389BF069E972EC633868FFAECB1A75076808A80C4771DDADE9DDC7DA98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qTFPEZcISWywWD57CPbJGg/zh-cn_image_0000002821743661.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7002BEFD05526532C305E9537A7205D32A719D0F1A9F24FF8D6A3FA82A6A25)
 
 3. 在代码编辑区填写完整的指令内容后，点击**√**保存。
 
-   点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ZXg9M3W3QuSrj0Jc61Z6ng/zh-cn_image_0000002821823669.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5152C8F979AC9208BAAE5E91F3406551AC32AB20CBCE5E03952F6B9ADC29AA6)
+   点击指令文件的开启和关闭按钮，控制是否使用；将鼠标悬浮在指令文件上会显示编辑、删除操作按钮，方便开发者管理。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/iWk1IMbITf-L3RIWCnqopw/zh-cn_image_0000002821823669.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=36735D4AA4E5A640E75DB6F495510C3058E0E0CE74DE19960EAB8593F6166269)
 
 4. 返回会话，选择**HarmonyOS Ack**智能体或自定义智能体，在对话框内输入`/`指令（如test-test）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ryrTGOc_R9ivENIiN_k26A/zh-cn_image_0000002793023720.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CA8394948CF447E71CAC3CC124C6D2FE324B98A6B93122DCA77AE9531FE058)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NIN_b8CKRpWilWvtPtFkpw/zh-cn_image_0000002793023720.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD68669CB5DC4C922799BA0B7A7DFE960A3EF08F6C4627BEFBA2EC5FF68FCB1)
 
 ## 指令文件示例
 

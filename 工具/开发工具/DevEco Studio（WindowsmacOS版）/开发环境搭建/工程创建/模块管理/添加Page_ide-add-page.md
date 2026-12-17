@@ -13,12 +13,12 @@
    * Payment Page：创建一个支付页面，可以实现点击按钮唤起支付弹窗，当前仅支持在Phone和Car设备中使用；
    * Iap Page：IAP Kit场景化模板，支持快速创建应用内支付购买虚拟数字商品相关代码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HhlUrmh2Tl6zZ83-1i34aA/zh-cn_image_0000002821823451.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=301E5660E9611B9E319BCAAA8ED3D46D0E10F5B5982F5072BD2D68AC705A8624)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/kR1VPVFtQKi_JNizEf3c8Q/zh-cn_image_0000002821823451.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1318AE4CD943306628D4E11A366440432C61CAF6E44E1A7D325B53069C7EEF4)
    > 说明
    >
    > API 10工程中仅支持创建Page，展示基础的Hello World功能；如需使用场景化Page模板，请将工程切换为API 11及以上后进行开发。
 
 2. 输入Page name（由大小写字母、数字和下划线组成），单击**Finish**完成添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/fhGFbyUxTHG_75KoGopq7Q/zh-cn_image_0000002792863536.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FB5413EF2431C2DDFE24C64BA3CBFA6B241FDDFD41999CBECAAE81F704BA6E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/i6OI2dOMQPiHtDFMibrwxQ/zh-cn_image_0000002792863536.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B29EA5FE280AFF318A9C3F8096F42857538730076CCC5D02DEEB72F86999E5E "单击放大")
 

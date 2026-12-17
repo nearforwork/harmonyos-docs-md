@@ -51,5 +51,5 @@ ohpm-repo check_storage @ohos/basic-ftp
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Es1ngmmCTPib35R8geNqKQ/zh-cn_image_0000002793023612.png?HW-CC-KV=V1&HW-CC-Date=20261215T023601Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A7F6DEE410BC1DF9DD5F0248C7021D99EADA8ABC63DBC1FC9D0972DFD7F4D0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/buWU5JDLT3G19ePlYPOa1g/zh-cn_image_0000002793023612.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16FB7836CBE871F5CD6DACEC3A5D07443890BF459711B9C0F034234D688900E "单击放大")
 

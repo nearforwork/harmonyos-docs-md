@@ -13,7 +13,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/VgpMRX36RO-gOqRlED2ErQ/zh-cn_image_0000002815343059.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68557C7C850C00F54A6B48D5B47AF452354723C382B6C0ABAAB0FA1FDBD5B4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/VgpMRX36RO-gOqRlED2ErQ/zh-cn_image_0000002815343059.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C99D770A142F74F2802CD097E87BAC94B6F8A8B39B7BE155FE644FC9072548 "点击放大")
 
 ## 实现思路
 
@@ -23,7 +23,7 @@
 
 公共能力层：将"工具"、"网络交互"等基础公共模块打包为HAR包被上层业务组件引用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BGs4smqkSnyEGefuEO-ccA/zh-cn_image_0000002780136362.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C84DB02473945E6ADBDF12647C964950BC1C02EA8BA060643993EA5ED6A318E0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BGs4smqkSnyEGefuEO-ccA/zh-cn_image_0000002780136362.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EF7C359754424C3555C38F995803831FAB3CA74FA4C0C583C498FB59AB1670 "点击放大")
 
 1. 菜谱列表展示通过WaterFlow组件实现瀑布流布局，采用懒加载实现性能调优，实现数据按需加载。
 

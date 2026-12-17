@@ -24,7 +24,7 @@
    > 3. OHPM包管理器只支持加密密钥认证，请在生成公私钥时输入密码。
 4. 登录[OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/#/cn/home)官网，单击主页右上角的**个人中心，** 新增OHPM公钥，将公钥文件（mykey.pub）的内容粘贴到公钥输入框中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/SIZIr47vRISnj2QBDUVnsQ/zh-cn_image_0000002798751072.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC153DB7FF971A5712CA041CA8954995CAB1AEE488B55E79229FBFC51EBBFDF2 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aiCXu-dfTVSr9sTqLoPiCA/zh-cn_image_0000002810167030.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=508DE0A7A47A6559868AC585AB49C40BF2A25460A9F6D707777325C629FB3F9D "单击放大")
 5. 打开命令行工具，将对应私钥文件路径配置到 .ohpmrc 文件中 key_path 字段上，可执行以下命令进行配置：
 
    ```screen
@@ -47,15 +47,15 @@
 
 如需在应用内共享HSP，需编译生成*.tgz包后，将HSP共享包上传至私仓。
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/PeEtVWutSM2zVZ6-Ml8Iig/zh-cn_image_0000002827031043.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AEC49BF46D3FF018DEC4BA5213404AEC406762E8F057AC87B340CDE1547D3B8)图标，在下拉菜单中选择**Product配置** ，将**构建** **模式** 切换成**release** 模式。更多请参考[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-compilation-options-customizing-guide#section192461528194916)。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/5SVRkXdJTpq6dQV9ViReYw/zh-cn_image_0000002810167028.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=A735CF130584A3AC5DFF782CDE3419BBB56E9331E51573C0917499150ECAD70E)图标，在下拉菜单中选择**Product配置** ，将**构建** **模式** 切换成**release** 模式。更多请参考[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-compilation-options-customizing-guide#section192461528194916)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/strcFQWNSaqj0BPZ-LH2BQ/zh-cn_image_0000002827190999.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E8E8AF53651E6A070E387EA09BA566888BCC87728F3980F6CD8E02E56D6B05 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hR2BG8SOQuOmJVagEjxOhw/zh-cn_image_0000002810327018.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=A135050955B46BC45FCBB71199D6C5A05F8C36EFF8F9621C2D0FA21F8790EBAD "单击放大")
 2. 选中HSP模块的根目录，鼠标右键点击**构建模块** ，启动构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ADTGFXoqQ36qkJCFmiQ05A/zh-cn_image_0000002798591156.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C7317FDD0BF70367F8E5A259AF5488FC86ED95B5E9930CE34763435B8B8FF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SjX_lVf5Q2iMwob0QfNZng/zh-cn_image_0000002810327016.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=815366DB1F158F44B25F01D3CEA321A0C3FAA82C47CBF846BF8CA6C6F54E7258)
 
    构建完成后，build目录下生成HSP包产物，其中.tgz用来上传至私仓。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PC2pceowRj25SJG2fW_K_Q/zh-cn_image_0000002827031047.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=63EB25C5AB8FF56C3158ABCCE4E84D7036E0527F276DAB2027B571C801BC49D8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/N1PPzXXYRaWtUeMcJUpluQ/zh-cn_image_0000002838446963.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E88CFF68C37B1E5B083DB043B1125718210BCDF9463C1159C650728082A845 "单击放大")
 3. 将HSP共享包上传至私仓，具体参考[将三方库发布到 ohpm-repo](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-ohpm-repo-quickstart#section1710514092415)。
 

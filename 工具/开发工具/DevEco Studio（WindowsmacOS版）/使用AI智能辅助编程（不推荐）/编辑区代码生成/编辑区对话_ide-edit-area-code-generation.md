@@ -10,28 +10,28 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
 
    * 若未选中代码片段，在代码编辑区域右键选择**CodeGenie > Inline Chat** （或使用快捷键**Alt+I** ，macOS中为**Command+I** ）。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/NcXseHaCTfm2E17MwCSsrQ/zh-cn_image_0000002821743187.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=638BE84AB9BA9D9B22354592E670697A940567FE6E88B32BC1BAA7FDF97B811A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zNISDw4QQgGJr_A526FbJw/zh-cn_image_0000002821743187.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC20CB8A8960A4519EA21A4EB52BDB33DFE5C42ED8FBF6BFA468400B72714ABF)
    * 若选中一段代码，点击**Inline Chat（** 或使用快捷键**Alt+I** ，macOS中为**Command+I）** 浮框，如未出现浮框，请参考如下操作启用。
      * 从26.0.0 Beta1版本开始，如未出现浮框，可在**File** > **Settings** > **CodeGenie >** **Inline Chat** （macOS中为**DevEco Studio** > **Prefe** **rences/Settings** > **CodeGenie** >**Inline Chat** ）中勾选**Show inline chat floating hints**启用浮窗。
      * 从DevEco Studio 6.1.0 Release版本开始，如未出现浮框，可在**File** > **Settings** > **CodeGenie > Code Suggestion** **& Inline Chat** （macOS中为**DevEco Studio** > **Prefe** **rences/Settings** > **CodeGenie** >**Code Suggestion & Inline Chat** ）中勾选**Show inline chat floating hints**启用浮窗。
      * 从DevEco Studio 6.1.0 Beta2版本开始，如未出现浮框，可在**File** > **Settings** > **CodeGenie > Code Completion** **& Inline Chat** （macOS中为**DevEco Studio** > **Prefe** **rences/Settings** > **CodeGenie** >**Code Completion & Inline Chat** ）中勾选**Show Inline Chat tips**启用浮窗。
      * 在DevEco Studio 6.1.0 Beta2之前版本，如未出现浮框，可在**File** > **Settings** > **CodeGenie** > **Code Generation** （macOS中为**DevEco Studio** > **Prefe** **rences/Settings** > **CodeGenie** >**Code Generation** ）中取消勾选**Hide Inline Chat Overlay**选项。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gfXjDhf3TSqfaS8Sia3vDQ/zh-cn_image_0000002821743189.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BC1F2DA99095EA4F5478CAB99FB2C97036298D66F9E176B0F09CBBF56F0705)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/7BDpm4xCReK9F_S2gziirA/zh-cn_image_0000002821743189.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=983814A799BC52765D7BB3940572C41D23F07D99560626419B25F9EFE89D9383)
 
 2. 选择在CodeGenie中已配置的三方模型，或者使用内置模型。三方模型配置具体请参考[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-model)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/asZRmVIbS3eePsNOqnGcdg/zh-cn_image_0000002792863280.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B916CE2F0C1007C3051D4D96A2C87B14305DCC4F8F0377F3743507FA3B9B1B0C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/zvMZNRu6SKC27Ah5AdB1Ww/zh-cn_image_0000002792863280.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F02144A21B9217951FE480F45223358BFEDF2C02B4CFC58F51C6925CAC638322 "单击放大")
 
 3. 在对话框中输入代码功能描述，点击发送或在键盘输入回车，等待代码生成；或在对话框中输入"/"，选择不同的快捷指令，进行代码文件分析或生成分析报告等。内置模型从26.0.0 Beta1版本开始，支持使用快捷指令。
 
    快捷指令的具体操作如下：
    * 未选中代码片段，在对话框中输入"/"，在键盘输入回车或点击发送，对当前代码文件开始分析。点击**Stop Generation** ，中断本轮代码生成过程。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/gqIr8QLmSby4MPXr1ThlZw/zh-cn_image_0000002792863278.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FEF6B08949691E5963BA67885313E806058F19C9885326E002B968C2675EF05)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/SqlAZLkjSQWnwiWwJizvrg/zh-cn_image_0000002792863278.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBAC2C4D298EC399076E9CDA685E4A1EFDF5D7E3D8B7DD52F8B744F04D6183A6)
    * 选中一段代码，在对话框中输入"/"，选择**Parameter Validation** （参数校验）、**Code Explanation** （代码注释）、**Code Optimization** （代码优化），可输入或不输入功能描述，在键盘输入回车或点击发送后等待生成，分析报告和参数校验等结果跟模型有关。点击**Stop Generation** ，中断本轮代码生成过程。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/wQyWQnHgSSeCMNHEB0iT4g/zh-cn_image_0000002821823187.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=9020EF7AE6CFA68364A807C833AA16D6D6D8E6E50E08A87703F36A621D449141 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/998TmjTmR5mE-RNk-CPyqg/zh-cn_image_0000002821823187.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68C53135821D63281A3552157F2DCAB1FA9A5890E688F5E0051199FDFA2A9DD "单击放大")
 
 4. 生成完毕将在编辑区展示本轮生成的代码内容，并通过不同颜色体现与当前代码的对比差异。
 
@@ -39,9 +39,9 @@ CodeGenie提供Inline Edit能力，支持在ArkTS文件的编辑窗口中通过�
    * 蓝色区域：对现有代码进行修改的内容。
    * 红色区域：删除的代码内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nD--AfplQ0-vvi5R7qmKlQ/zh-cn_image_0000002821823191.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BDA14F54DECD4A076F01C16AA80C9014D223B3B5716EE8BD90FE6F18A3B48F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/eNkeBoxbQhq8xoY1qer94Q/zh-cn_image_0000002821823191.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=6614197E87B63F0D70726B948FF7C7C311C797737095AD4CF7C5198711112798)
    * 点击Inline Chat对话框中**Accept All** （或使用快捷键**Alt+Enter**），接受当前生成的全部内容；
-   * 点击Inline Chat对话框中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/w8p_yjFQSFGnWM4gk8KatQ/zh-cn_image_0000002821743191.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=577E95620A30D9143A83FE48077E047158D3ADFB817997E8EC5E1943B75BF12F)刷新按钮**/** **Regenerate**，将根据当前描述重新生成代码片段；
+   * 点击Inline Chat对话框中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/-z0tZg_9QPSAj4xWFo1T7w/zh-cn_image_0000002821743191.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=E099DFCB0115E562EB28894F77158718780BFAA5EDD04C7A7283527229419806)刷新按钮**/** **Regenerate**，将根据当前描述重新生成代码片段；
    * 点击编辑区中**Accept** （或使用快捷键**Shift+Ctrl+Y** ，macOS上为**Shift+Command+Y**），分段逐一接受并保留生成内容；
    * 点击编辑区中**Reject** （或使用快捷键**Shift+Ctrl+N** ，macOS上为**Shift+Command+N**），分段逐一拒绝并删除当前生成内容；
    * 点击**Further Edit** （或使用快捷键**Ctrl+K** ，macOS上为**Command+K**），重新进行输入，开始新一轮问答。

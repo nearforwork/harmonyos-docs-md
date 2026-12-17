@@ -35,7 +35,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### fetch_timeout
 
 * 默认值：60000
-* 类型： number
+* 类型：number
 * 别名：ft
 
 可以在 info 命令后面配置 --ft <number> 或者 --fetch_timeout <number> 参数，用以设置操作的超时时间，如果没有指定，默认超时时间为60000ms。
@@ -43,7 +43,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 ### strict_ssl
 
 * 默认值：true
-* 类型： boolean
+* 类型：boolean
 
 可以在 info 命令后面配置 --strict_ssl true 参数，校验 https 证书；配置 --strict_ssl false 参数，不校验https证书。
 
@@ -85,7 +85,7 @@ ohpm info [options] [<@group>/]<pkg>[@<version> | @tag:<tag>] [field]
 * tags：查看三方库的tag列表。
 * versions：查看三方库版本列表，查询结果按照发布时间升序排列，以列表形式进行分页展示。可通过Options中[pageNum](#section12987141924519)和[pageSize](#section7425335114510)设置页码和每页数量，命令配置为versions --pageNum <number> --pageSize <number>。
 * license：查看三方库的许可证。
-* author：查看三方库的作者， 包括name 字段、 email 、url字段。
+* author：查看三方库的作者， 包括name字段、 email 、url字段。
 * repository：查看三方库的源码地址。
 * dist：查看三方库的完整性字符串和.har包/.tgz包的下载地址。
 * latest：查看三方库最新发布的版本。

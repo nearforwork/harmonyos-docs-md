@@ -37,9 +37,9 @@ HarmonyOS应用核准（备案）要求与APP核准（备案）一致，均由�
 
 2、如同一款APP已核准（备案）安卓或iOS等平台，需要新增上架鸿蒙平台（HarmonyOS应用），可申请变更核准（备案），增加勾选鸿蒙平台，并对应增加鸿蒙平台的包名等信息（可添加多个）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/CEIieZn8Q0KYNDJPNiewZQ/zh-cn_image_0000002553946373.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2E36DB07DE8A8BAC53459B1A027DB541D274CCEDC02FEC8AF5910EEE536403 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/CEIieZn8Q0KYNDJPNiewZQ/zh-cn_image_0000002553946373.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CE74A0EB133B0AF806130267C33212BC04FF41B600F98D286EEF6B97187F398 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/12G91xtMTfmZksFQSE1WHA/zh-cn_image_0000002522746466.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=406D3381C837ED136F55E022F143F6BBD4BBB34B3C35BDF4947041A80B33B2AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/12G91xtMTfmZksFQSE1WHA/zh-cn_image_0000002522746466.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B559395CD9949DAE9FE0D8112CBBEDDFA707470C8553C5113ED6B98C2F3178E "点击放大")
 
 ### 2.3 元服务核准（备案）
 
@@ -90,7 +90,7 @@ HarmonyOS应用核准（备案）要求与APP核准（备案）一致，均由�
 >
 > 勾选主办单位与开发者账号主体一致时，需确保上述主办单位类型勾选正确，否则无法正常完成校验，如您的核准（备案）主办单位类型为企业，请勿勾选个人。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/hcmHKuiaRJqFYpglGJVxgw/zh-cn_image_0000002553826543.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D75DA2F795F07CCB05838F7EE847C5E1ACA611E94125C1C048B4FE5C97EEF64 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/hcmHKuiaRJqFYpglGJVxgw/zh-cn_image_0000002553826543.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF25957875D82D82DE7EC85CBD38F8FAD0EE888746398C0DDBF7ED3CAA4D4326 "点击放大")
 
 （4）如APP主办单位与开发者账号主体不一致，请您手动录入核准（备案）主办单位名称、核准（备案）主办单位证件号信息，我们将根据您填写的核准（备案）信息和应用信息在监管侧系统进行核准（备案）校验。请确保您填写的核准（备案）主办单位名称和证件号信息与核准（备案）时填写的一致，并确保您的应用及其内容具备完整权利或充分授权，不得侵犯他人知识产权（包括商标、版权、专利、商业秘密和其他专有权利）或其他合法权益；
 
@@ -99,13 +99,13 @@ HarmonyOS应用核准（备案）要求与APP核准（备案）一致，均由�
 >
 > 在填写"主体证件号"时，要区分"数字5"和"字母S"，"数字1"和"字母I"，"数字0"和"字母O"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TGHrp9qcQ2CnwmKCZ0y_5g/zh-cn_image_0000002553946505.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6FCA450EFF1ED756DA22A1FBF65F1CF45FDB237E0C458A07BAC7A4193978E30 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/TGHrp9qcQ2CnwmKCZ0y_5g/zh-cn_image_0000002553946505.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F66D35F373C907D04302260D4798FBCA0CAF8F5BF8EF06A2A592F0D1784138 "点击放大")
 
 **2、应用无需核准（备案）**
 
 如您的应用由境外主体运营，且服务器仅放置在境外，可勾选"您的APP服务器不在中国大陆"；如您的应用为单机应用，可选择"您的APP为单机APP"。您需要提前了解我们对单机应用和境外应用的要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ELnmHTeJQ3y1A9pMjfSdAQ/zh-cn_image_0000002522746596.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C214B2EB5AB322BC115A9EBA9E4F99D2F0385A55FA14916FE4425A95F18F5E9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ELnmHTeJQ3y1A9pMjfSdAQ/zh-cn_image_0000002522746596.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8004BA3BAC839F86EF2D9F74E9A7A7D938ADA1DDFC289313AE8259325E3FF81 "点击放大")
 
 单机应用定义：
 
@@ -159,7 +159,7 @@ APP信息变更手续需要在核准（备案）的接入商进行操作，以[�
 
 ### 4.1 手机端提示"应用核准（备案）状态未知"或"应用未核准（备案）"
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Jo8W326jTcOpYCXDohtBOg/zh-cn_image_0000002553826545.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BAEFAFB240C45237C6C869AC063E89B99440642FE63600E87EBE1F573AC16DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Jo8W326jTcOpYCXDohtBOg/zh-cn_image_0000002553826545.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EB1DA39818FCFE3DAE777E3A82DBB70CB1C015BA1DAA62D66CD84725C447E03 "点击放大")
 
 场景一：提示"应用核准（备案）状态未知"，通常原因为应用首次安装，核准（备案）状态未知。
 

@@ -6,7 +6,7 @@
 
 导入外部工程源码后，工程同步过程弹出"无效的JSON"报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/g8NoyBbRRkCeM0NKRfnsjw/zh-cn_image_0000002793022712.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D1C0CE9BB560E52C4A9902691916FA6DA99C2FF037A493D15B7DBFEB2F30A0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/HOshFFIeSl2aHl0KuWzoeA/zh-cn_image_0000002793022712.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31B806B46B5BBC0E22BC05F298B774425BD12248518BFD98179A31DF61C8547)
 
 **可能原因**
 
@@ -16,5 +16,5 @@ compile_commands.json文件内容格式不正确，不是有效的json文件。
 
 检查build_ohos下的compile_commands.json，确保其内容符合JSON数组格式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/37uYJUdwTRycCEfUnsRUtA/zh-cn_image_0000002821822655.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9895948151E8DADA51CCE13E6852D8C33B7AAB7CF8F0A53CCFAC12B5C7F604A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/oJuicVM9RI2HyNLvGOso3Q/zh-cn_image_0000002821822655.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B5CC19C94C646D419F990BBEF2F5EE81FBCA4845F4884F9F2D1B515C9B51598)
 

@@ -9,17 +9,17 @@ DevEco Studio支持通过以下两种方式导入其他工程下的模块：
 
 1. 在菜单栏单击**File > New > Import... > Import Module。**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/D-wocVDjRuqlf1QVHPh_aQ/zh-cn_image_0000002821822977.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4FE5254643D6696374A258D1C55F36D45728A11D73116B837AC3921BBE7BFB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/YNKwpgwySAO8jKv-0UqaUA/zh-cn_image_0000002821822977.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B008B5FE8AFA2B8A75640B5851B9F31B9F1E1F29DC3DE50D7636F530E39284)
 
 2. 选择导入的模块。
 
    在指定路径下，选择导入的模块，单击**OK**。导入的模块可以为文件夹，也可以为zip格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/a8MOkaSzR5Ke8-E64534Rw/zh-cn_image_0000002793023030.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A892778BEF52B6F4F3D4F68C31FFCCE4380392660AD4E1EE0C7EDEC57304A896)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FKrbrDDcRzCyorDBtFpX7w/zh-cn_image_0000002793023030.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F1C5F07BE04730DF32EE0601514CD024900ABE78472FC6A7EBEC9467A3A871)
 
 ## 引用模块
 
 在工程级build-profile.json5文件中，如下图所示在modules > srcPath字段下配置工程外模块的相对路径，即可引用模块相关信息，不会将模块代码完全复制至本工程中。当前支持引用其他工程下的HAR和HSP模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3pFCsVG0R0OCpYHQRubVvQ/zh-cn_image_0000002793023026.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D11A9420948E4019D2B596EBFA6C961EF7DD12E90E6CB2DBDBDEDF070E33AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/N5ZLK4SoRbqY_S4uehr8bQ/zh-cn_image_0000002793023026.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC3B3B366C11E48A0FB9354656440F3350CBFB4579A554D44EE9010E9E1BEB3)
 

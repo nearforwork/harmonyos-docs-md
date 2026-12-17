@@ -4,17 +4,17 @@
 
 1. 在需要打印表达式结果的地方设置断点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/10_lvcXxTzGuFv6euuH_4g/zh-cn_image_0000002821822939.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=531B15DC927C325BF39F583AFB8D3E563C8D131E8356C73B258A8CC8DDB370B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/y3lX84mTSN6yLaCoqnQn-w/zh-cn_image_0000002821822939.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E246ED7439191928BA2B875ABBE01197C573AE021A88C1C9263053EE9E885C7)
 
 2. 右键断点，然后点击**More**按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/LvtJWcPGTEWsP6cwPw26iQ/zh-cn_image_0000002793022992.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CAD182EFEB4DFBC29A08141B7DC341B995B258D2071E5B2205D9369A1BC29D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/yf2Y9AdFSx6kZlufwbGk-Q/zh-cn_image_0000002793022992.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B715D122EA0FC049ADADE7B8AA3DC9B5EFF7E859971DFB2E7A1D60907A57A19B)
 
 3. 勾选**Evaluate and log**复选框，并在下方输入框输入要打印的表达式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/uKRrfgXnRjW-PpALf24ZsQ/zh-cn_image_0000002821742933.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2BA14E25BA377E4578631473D6FE2B1472BA8E54B8D22AC8D848E5E604C569)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/QivdXRzpQLGM1aIGZvftbw/zh-cn_image_0000002821742933.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=96318418EF3EC8BD308D6DC620BD6ACEEFD775AD9A65CBA182AD6D1E791F7B2B)
 
 4. 启动调试，程序运行到断点时，切换到调试的Console窗口，表达式的打印结果将在这里展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/1yGKsYJxQ5eQ4GYpnOxXuA/zh-cn_image_0000002793022986.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=97724F2AA439FA5001120B749360280BA86C34DF8216B9EAD78C0BD9E015A24D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/WWtJzVL6RhmQ1pjKVJ8yLg/zh-cn_image_0000002793022986.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94EF81C7345A2138ACDC9E9728CAD33C299315859F6FD60EBB2D6F9A21495DD)
 

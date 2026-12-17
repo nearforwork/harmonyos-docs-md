@@ -15,7 +15,7 @@
 * **热重启**：在运行流程上，与热重载相比，主要区别在于会重启应用，不保留应用状态，支持更广泛的ArkTS代码修改快速生效。一旦执行了热重启，后续热重载流程均会被热重启取代。
 * **完全重启**：会完全重新运行应用，该任务较为耗时，因为它会重新全量编译代码和资源文件。
 
-## 使用约束
+## 约束与限制
 
 |修改文件|热重载|热重启|说明|
 |:--------------------------------|:--|:--|:-----------------------------------------------------------------|
@@ -75,24 +75,24 @@
 * **启用热重启**：热加载并重启应用。
 * **启用冷重** **载**：增量构建并重启应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ACIPvotqRIydKxf_PM9uWw/zh-cn_image_0000002798591258.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34E91F98043200FE18E4A77A92623B2B580A2F9F8AF0D5E73F086DD5A6E0585)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/zaMpIcYrRf-PE_s8Yy0yFw/zh-cn_image_0000002810167142.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=59ABA8AD87FC4798797380AEC87F6B33693293D00462ED83247EED8883B05C30)
 
 ## 操作步骤
 
 1. 连接真机设备或多设备预览器。
-2. 在下拉菜单中，将运行/调试配置切换为**Hot Reload** 的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ycOSCTt8Qm2bA67t3LwHAw/zh-cn_image_0000002798591262.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CEB2A3AC3B36920229DB9D2653109CFB55647EEF8FAC6D91D46E7455BF4408 "单击放大")。
+2. 在下拉菜单中，将运行/调试配置切换为**Hot Reload** 的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/FVKO_8g_S0Gi0RXDHTOe7g/zh-cn_image_0000002838367061.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EA0B2802043F4736F9DCAFCE16D047EE8BEA00EB6EA8FB1CFD07E91DD6A84A "单击放大")。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cyUneRgMS0SfyD9-hJwliw/zh-cn_image_0000002798751176.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC7ACF7C6E35D0B940C798297DD617237E47E97523E322DEFBB0D186B8E6948 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/rbWot8j8Sg-G9Dw4JH-sQQ/zh-cn_image_0000002838447073.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F12AC4FA2AA38419D9A8A5E6C959A46EE2AA8DDE831E5A64AEA433B4496D80 "单击放大")
 3. 运行/调试应用，请参考[使用本地真机运行应用/元服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-device)或[使用多设备预览器运行应用/元服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-run-previewer)。
 4. 修改代码后，可以通过如下操作，查看设备上修改后的显示效果。
-   * 方式一：点击热重载![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/cFtcpDejTpivT9vwju4DRw/zh-cn_image_0000002827031149.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=586865AD86A81784C68C07A27E40DC7667750B1230767C96C36AED31CFE6FA77)按钮：
+   * 方式一：点击热重载![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/XkO-_9HgRCC0dVVsSmKDnw/zh-cn_image_0000002810327126.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=E305B0AD309FEA334D30B204977EF4E89BC214712F4DADB5E491EE47408DEA84)按钮：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/wFiNY_kJSrOT74FlWx2eYQ/zh-cn_image_0000002827031151.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B1E46EE412F5EEB97550B8B2086372F1ED4F3E57E792FD2B9091A77DDF22E3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/csJQcKZiRxujTodLg-fwWQ/zh-cn_image_0000002838447071.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F697D49739F17FF9F9F5EB2B226E6907F62C7FA6021171A9713B01D58CFDE5)
    * 方式二：通过快捷键方式触发热重载：需要先在菜单栏点击**文件 > 设置** **>** **扩展 > 热重载** ，勾选**保存时执行热重载** 。修改代码后通过快捷键**Ctrl + S** 或**失焦** 即可触发热重载。
 
      方式二不支持冷重载，如需使用冷重载功能，请使用方式一。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7_VxSpZpSk-o5SXrEHi4Kw/zh-cn_image_0000002798591264.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=376186E2CCDBD10CB02E7C5455C35E1CE21FFB82D6D7B599F901FA5B67E7BFED)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/_CEPLzbdSY6_mANpBc6kVA/zh-cn_image_0000002838367059.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBAA975837F6CD268B7840068A5D3590AC636F8538E66B4144ABA15F8B7EADC0)
 
    成功执行热重载后，控制台会打印以下内容：
 

@@ -18,7 +18,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 1. 在主菜单栏单击**Build > Generate Key** **and CSR**。
 2. 在**Generate Key** **and CSR** 界面，可以单击**Select an existing key**选择已有的密钥库文件（存储有密钥的.p12文件），若没有密钥库文件则进行填写。下面以新创建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/g7ZTiUzmS9GqptGkNuZRtw/zh-cn_image_0000002792862780.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87110DAE77BA821BD42BC8C6CE3086084BC5499766B6BAB837C07D6610D6DDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/OXPQ977OSeWAykTQvxMhQQ/zh-cn_image_0000002792862780.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A1CCF519DD3C92803AF8B118D1E62EB47FFEB791AB8C26EEF875B5EF10974C)
 
 3. 在**Generate Key** 窗口，填写密钥库信息后，点击**Next**。
 
@@ -40,18 +40,18 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
      >
      > First and last name、Organizational unit、Organization、City or locality、State or province填写要求小于64个字符，不可使用双引号（"）、斜杠（\）、反引号（`）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/3VMWHP4JRC2j2Zth6wK51A/zh-cn_image_0000002821822683.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=1051DB14E30F2050BCFF293ACF5F87734D27885FE19656BB5BA3EE43E31532CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-xi7sC77QrWzkzICtmEQPg/zh-cn_image_0000002821822683.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEA76D3A7C1E9257595B3B0F9FE3DB050E99351A1EB585BF67FF93C166708C9B)
 
 4. 在**Generate** **Certificate Request File (CSR)** 窗口，设置CSR文件名和CSR文件存储路径后，点击**Finish**。
 
    * **CSR File Name**：填写CSR文件名称，仅允许包含字母、数字、下划线（_）、中划线（-）、句号（.）。
    * **Select file save path**：设置CSR文件存储路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/vPEPez3FSDGS74pKlgvceQ/zh-cn_image_0000002792862784.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E873D8D1889C0135F152E0D1C850558B0F886D1FB785D66BC2A445A5EE398F1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/kD0OS6RoTUmpHuKFx73I-A/zh-cn_image_0000002792862784.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2339CE92B43884B419C918D2E9F5B663844031AACF79E525B05790ADC10F356)
 
 5. 创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/l4VlFiSPQYqFtARRqUhiQA/zh-cn_image_0000002793022740.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=35764F6AC708D232E9ED4E4CF9F9B2C1A80FC8AB9448BE9C56D48F4D0713FE2A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/cKlW0K7ETeuesmoteWqL6Q/zh-cn_image_0000002793022740.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=29080C83EEF2D7450304D421EC1D5319E67DB19C0975DA18A40380D143B7AD84 "单击放大")
 
 **DevEco Studio 6.1.0 Beta2以下版本**
 
@@ -63,7 +63,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 2. 在**Key store file** 中，可以单击**Choose Existing** 选择已有的密钥库文件（存储有密钥的.p12文件）；如果没有密钥库文件，单击**New**进行创建。下面以新创建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Nsz3OeLMTZykMH438iSFww/zh-cn_image_0000002793022744.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=69BC225D2E11D33C8BA555E61A10F34EC608A703A9BAB4CB20E571212103DCD0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HBzPOE9-QMun0TEGjChJ6w/zh-cn_image_0000002793022744.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7104E4218431F2B98A987754491CC4EA1EFB28328E719E01DE9523526312BB1D)
 
 3. 在**Create Key Store** 窗口，填写密钥库信息后，单击**OK**。
 
@@ -71,7 +71,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    * **Password**：设置密钥库密码，必须由大写字母、小写字母、数字和特殊符号中的两种以上字符的组合，长度至少为8位。请记住该密码，后续签名配置需要使用。
    * **Confirm password**：再次输入密钥库密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/jhK9OYYFQgWLX7fpddRSXg/zh-cn_image_0000002821742683.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9FB6660E3D8F3C67190E9D0953269F7288F4F7F2730D125C92939E5030B5D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/7p44f9Y1RxSPm4NSbvb2rA/zh-cn_image_0000002821742683.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D5576054E101CEC87E45F1328A3FF002E8DDA0C09E7A23609C5D8CB7F61AED)
 
 4. 在**Generate Key** **and CSR** 界面，继续填写密钥信息后，单击**Next**。
 
@@ -91,15 +91,15 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    >
    > First and last name、Organizational unit、Organization、City or locality、State or province要求：字符长度为（0，64），且不可使用双引号（"）、斜杠（\）、反引号（`）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/E99Ub--MR4ag4wv3poi7Dw/zh-cn_image_0000002793022748.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A69206BD39E439275EEFEE222BEA688CC7A7052188A89A91374A2159117DB4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Cr8QesarQgqCVvjY7xOL6g/zh-cn_image_0000002793022748.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A2949B48827D318CB3909E919B66BEBB67A19EBE91C4030765E2023FCCEA37)
 
 5. 在**Generate Key** **and CSR**界面，设置CSR文件存储路径和CSR文件名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KND13cWkSaePYquNhD27FQ/zh-cn_image_0000002821822685.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E6E44E5324DE5F8EC85F169034F19BF05EF7CB72F7EBE44147B1C9E65981BB6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/EF7HqRHxReqBu53Qi36GVA/zh-cn_image_0000002821822685.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A25C7E345B8003CA2D8FE6EE76F58A68BD715C99A3AACBC9462F4F33BB2BEEB)
 
 6. 单击**Finish**，创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）和material文件夹（存放密码加密材料等）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/BnMkG4zBS_KLtI_l8YKxwg/zh-cn_image_0000002793022752.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9CF3899F282EB3A13943354B24F1F941A8D1CF7824F61ED131EF548DB6438A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/HOQuI7AeSiStBHpch2nlLA/zh-cn_image_0000002793022752.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8EE146D0C3112F8D9C5BB963D8C382EA265624D0B19683858FAA62E16A8266A)
 
 ## 申请调试证书
 
@@ -127,7 +127,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/FYdv_tgCRmONCWPXyPzx8A/zh-cn_image_0000002821742693.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=C816AD4F52F2C8BF8C91175A62B784CC88821F88ADAE594F5A3FCD720AE9D291)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/fjKBd4asQraoxQmI54UBHw/zh-cn_image_0000002821742693.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FDCCF85E5A83DC0034D7815108C18933F09D9A277467BD051EBC94C18D9E534)
 
 2. 使用上述生成的调试证书，在AGC中申请和下载Profile，将生成的Profile保存至本地，供配置签名使用，具体请参考[申请调试Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-profile-0000002248181278)。
 
@@ -146,14 +146,14 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    > * Store file、Profile file、Certpath file三个字段支持配置相对路径，以项目根目录为起点，配置文件所在位置的路径名称。
    > * 密钥库文件、密钥库密码、密钥别名、密钥密码、Profile文件、数字证书文件必须配套使用，否则会导致签名失败。若失败请根据报错信息进行修改，再进行签名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/nlS49xImTL-p5pKiPviyfg/zh-cn_image_0000002821742689.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0937BD226D2B491ADB808A744F1966C9F5DF256B637EC4311863ACE3364B59)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aX0uDlqCSBWtI093mZ42ew/zh-cn_image_0000002821742689.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7166D3C989D1593FF1A230930DE6DD3124AF52726320FCCDF539303A9C53535E)
 2. 配置完成后查看签名信息。
 
-   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile** 后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/pInn0QuLSdCAU6gRBfcOyA/zh-cn_image_0000002792862776.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91A573149CF99C27ADAEC859D5AAECADC0E70893BB19B28326E9D1A630DBC32)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
+   方式一：配置完成后，将鼠标悬停在**Provisioning Profile: DevEco Manage Profile** 后![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/QEQ0nQ0nTHW9NRuyGLmB3g/zh-cn_image_0000002792862776.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3238B559C3DFC701E98F66E890A0BEE9A04CD11EFE7A9C38483B89B760AEB6D)，可查看证书有效期、包名（bundle name）、企业名称（common name）、ACL权限（acl）、开放能力（capability）相关信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Qj4hVgvoQ1SQFUq0VVt-1A/zh-cn_image_0000002792862772.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=A742169BB04C7FF951E16E7AAA45D0F882854E78B5EA4EA2404D9119509A5E78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zOCtQk8uRTm5B6bSUeeWkQ/zh-cn_image_0000002792862772.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7A3458451F53061B911FC8AAD29DFAAA719954C60C6A663055F7F091FCCD88)
 
    方式二：26.0.1之前版本，进入工程级build-profile.json5文件，在"signingConfigs"下查看到配置成功的签名信息。从26.0.1版本开始，根据${default}所在的签名文件（build-profile.json5/sign-config.json5）进行查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XpKJZ9Y_Szmj50R_xjyvyA/zh-cn_image_0000002821742681.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D0A3EFBE3AB161DA5B3BA178C5624D4E4038829C7F0A27AA4223FB217D1AA5 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ltIbFypnQFG1V0OjIKpajA/zh-cn_image_0000002821742681.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=17175D997E710DB5D8FA6032B8DF279BACEC69775F05C5C3C0356D6FFBE94684 "单击放大")
 

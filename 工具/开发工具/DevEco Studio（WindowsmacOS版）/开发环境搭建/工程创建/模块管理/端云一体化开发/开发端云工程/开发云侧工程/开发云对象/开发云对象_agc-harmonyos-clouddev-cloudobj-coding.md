@@ -15,7 +15,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/X5TeUK-AT3yq97Q1ADwxEA/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91E25D1CDBE70B0F5015D64396CC919A89C7631FFF88CCDEC2534074AD1B9B9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XQvVeRjbS3-l3t1CFBs5lQ/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=514920E68D1B979CA14926CF24A5E1322B67D782FE3AB2A16FC866D33843473A)
    > 注意
    > * 云对象是无状态性的。云对象部署至云侧后，每一次调用都可能是不同的后台节点，因此在云对象上定义类成员变量是无意义的。从一个Method中对一个类成员属性赋值，然后期望从另一个Method去获取类成员属性，这样的做法是错误的。
    > * 云对象无需编写构造函数。云侧在收到对云对象的某一个函数的请求时，会调用云对象的默认的无参构造函数。
@@ -30,9 +30,9 @@
    >
    > 右击"package.json"文件，选择"Run 'npm install'"菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Vhi8h9J3QfClbMqWcd9bKg/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=11096D013E8C70A0A2150BB334B35E2041AE7B5A421BDD6EE41A40A2A3EC2FE3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/BBnF9fXORWS_FnC2cHFqTA/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF249B6FF4060B6ABEFD16E430C1354A1BAB8219D7B5DE5EA02534E7482A99A)
 
    所有安装的依赖包都会存储在当前云对象的"node_modules"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Gm4pFgUYSXmyJtmF7oxMuQ/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE888EC23F061D586CE382B5415259FD4D2FE625E3160E7CE7FF6FE65E0F6A8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/_VoUqce-SlyesFeiik9TDg/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6704EE1B5C046A57963061432D14A01205C65476B4C35DBDC225FDF1620D1D8)
 

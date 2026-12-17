@@ -8,16 +8,16 @@
 
 ## 操作步骤
 
-1. 右击云对象（以"my-cloud-object"为例），选择"Generate Invoke Interface"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Z0wts_wDRfGKGRAcUJPjFg/zh-cn_image_0000002179498324.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE45B0CC4D971DBD10F0C5D25B5A051E7691920E0C41C0A799355E1E8BDA8A4)
+1. 右击云对象（以"my-cloud-object"为例），选择"Generate Invoke Interface"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/biEqtbsnTHm3281Wi4LL1A/zh-cn_image_0000002179498324.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=B240EE3704D302E3DCA99230C7457741AA4A11D3191F450B983FAB51AD4455B4)
 
-2. 在弹出的"Generate Invoke Interface"窗口，可以看到生成的端侧调用接口类将默认存储在"Application/cloud_objects"模块目录下，点击"OK"确认。您也可以点击"..."按钮自定义存储目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/aCXVrFOxTWyz9KfpXEKxXA/zh-cn_image_0000002214704581.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C67E30A79ABDF96052DBDB8A038FF98AC0806B4FE87F4702B9CCAADB044988)
+2. 在弹出的"Generate Invoke Interface"窗口，可以看到生成的端侧调用接口类将默认存储在"Application/cloud_objects"模块目录下，点击"OK"确认。您也可以点击"..."按钮自定义存储目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/__abfiLOSOuGNCoz6hU7cA/zh-cn_image_0000002214704581.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2AED7522D0C6615A47966D25BBF49EF58ADFB61E6A0BAAD44FB096D6360C12)
 
 3. DevEco Studio自动打开指定的端侧调用接口类存储目录，该目录包含"ImportObject.ts"文件和"my-cloud-object"文件夹。
    * "ImportObject.ts"文件：定义了importObject方法，可以通过该方法来实例化一个云对象的代理。
    * "my-cloud-object"文件夹：包含了该云对象在端侧可能用到的所有模型。示例中只有一个"MyCloudObject.ts"文件，如果有其它的模型也将生成在该文件夹下。
    * "MyCloudObject.ts"文件：定义了MyCloudObject class，并且定义了add和subtract两个方法。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/3z6QJ_y0TmS6FUdQ1LtKjg/zh-cn_image_0000002214704573.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B89E782D2A66F8F937D916F69B6A4B702EB6193719FD5253362008DE696702)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VYhymKeeS4KAlCmoC-33TA/zh-cn_image_0000002214704573.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=332AEF7D9E82E957FB332CCEE46F4E2B40EBCEBC0B1B1F0272E0013A1D373633)
 4. 在代码文件中引入云对象。
 
    ```screen
@@ -38,5 +38,5 @@
 
    由于"Generate Invoke Interface"时已经生成所需要的模型以及importObject方法，因此在编码时可以很方便地使用联想、自动引入等DevEco Studio提供的高阶能力，如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/QQNPwd8bSnGg7ck4vGQffg/zh-cn_image_0000002179498328.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=88603C021F6809A05C70851F30C872F23C507FFDB66674A94CAC338C42BCFFA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/5SbNjyOBRwyvFIrglQyoSw/zh-cn_image_0000002179498328.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED75999D3046C6760F5BC96320638FD69344E18BEFC5A7EB6C2F875CDEDEB35B)
 

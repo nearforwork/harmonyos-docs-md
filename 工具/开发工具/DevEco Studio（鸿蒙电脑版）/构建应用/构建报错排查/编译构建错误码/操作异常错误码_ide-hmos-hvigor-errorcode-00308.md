@@ -160,7 +160,7 @@ Failed to write File：XXX.
 
 **错误信息**
 
-Failed to write File：please check File Path：XXX.
+Failed to write File：please check File Path: XXX.
 
 **错误描述**
 

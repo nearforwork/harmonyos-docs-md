@@ -26,7 +26,7 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
 
 2. 编译构建完成后，可以在工程目录**build > outputs > {product}**下，获取应用包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/8VeA_UyHSEGQHaUgJ924_g/zh-cn_image_0000002792863962.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6888CCA2EA0294AA021D4439058EAA3CD03F67E37F8CF69965D211A6A647955)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Br9oKgmgRMWFg_tle6CGuw/zh-cn_image_0000002792863962.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=D902CC1B7B613CC3677FAE0AF4ED31075CD614DD3A66494C6CD8020E4C05664E)
 
 ### 上传软件包
 
@@ -40,11 +40,11 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
 
 1. 在DevEco Studio菜单栏，点击**Build > Upload Product。** 若未登录，请点击**Sign in**登录华为开发者账号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/E_8BQNikRz-VkMWnC7D6cw/zh-cn_image_0000002792863954.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=07041AA125FADCB08B2975FDB0830E677C71E59EA5F16285CC8106B343BCA011)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5TSH40hBQRySGTac8lEYNg/zh-cn_image_0000002792863954.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=9078FF5C49C28D55C2DBE5F205775E3E8995DA7D252F3955CD4EA0FFCA9F53AD)
 
 2. 登录成功后，返回DevEco Studio进入软件包上传界面，确认用户名称和团队信息，在当前工程已构建的App包列表中选择需要上传的软件包，点击**Distribute App**开始上传。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rPA-185XSeK263fzk42YvQ/zh-cn_image_0000002793023922.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EF1539F091BA720096B1378A933072195BA4B504D75CB8AA6248F8FAB06C76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/L9INCrTsRi6OqN93w9lEgA/zh-cn_image_0000002793023922.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=24036DB94325F4784FCC04D4F4C0F319B1A2A3D4329F95C8A6FD376CCD5360A2)
 
 3. 选择所需的上传类型，上传类型包含AppGallery Connect、Testing Only、Custom三种，然后点击**Next**。
 
@@ -52,7 +52,7 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
    * **Testing Only**：使用云管理证书和Profile，对应用重新签名；将软件包上传到AGC用于测试，同时上传符号表信息。
    * **Custom**：自定义上传配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mq7ALF85RQyrjs_pD-gZuA/zh-cn_image_0000002821743851.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=97FF581F86E4F6019F0B13989DA34DFDD8EFEDE313B928214E7587233E0B2BEA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/K1-L7ZpERjeWld-TyLXvYg/zh-cn_image_0000002821743851.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=054772BD230C628C74933D3480EF4FBF2F5362D31CA68AB5CC86C17EC6C3CCED)
 
 4. 检查应用是否已在AGC注册或关联待发布的应用，未注册或未关联待发布的应用可在DevEco Studio中创建或关联。
 
@@ -67,10 +67,10 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
 
      各选项更多说明请参考[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-create-app-0000002247955506)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/CfsUX3bRTA2q0-V3tGQXrw/zh-cn_image_0000002821823855.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C72ACF736DFE5596745BDF692891C31B92481967CA510E972EDE24A216BA4D0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/xqNoDcaMQ_-7iKwi3jzsRA/zh-cn_image_0000002821823855.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D9A68B1309F48367AD9803CAFA907B8C93FBC21180D09F9B607E4D76C92C9C2)
    * 应用在AGC已注册但未关联创建待发布的应用，在窗口中配置**App name** （应用名称）、**App package name** （应用包名）、**Device Type** （设备类型）、**Language** （默认语言），点击**Next** ，会同步在AGC上关联创建待发布的应用。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/PW74uZocTCufiaJnDQIxcw/zh-cn_image_0000002792863952.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=16292FE544654BCEFB3032F3B597B280B3B1B80517264AA294E3E8C6B86381EB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RyevIICuTBaqciWmKOe4jg/zh-cn_image_0000002792863952.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D149C6C55B4D444633D95811A933C31F2382E8FDD73212DADCDAD0BF8A86D8)
    * 应用已在AGC注册并且已关联创建待发布的应用，选择**AppGallery Connect** 或**Testing Only** 的上传类型，会跳转至[步骤8](#li1944219257111)查看软件包上传结果；选择**Custom**上传类型，进入下一步配置软件包的使用场景。
 
 5. 选择Custom上传类型，点击**Next**，进入签名配置界面。使用场景如下：
@@ -80,14 +80,14 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
    * **Upload Symbol table**：上传符号表。
    * **Manage Build Version**：自动管理构建版本，Build Version值由AGC计算后更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/P8fQV4AsSg-3ILtBHO-LxQ/zh-cn_image_0000002821743859.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=E206DD22C8C64437933B29BC16EC2056D476526D405F9D028D8E8FC2DB56475A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ckUcV3eATeqGjsa1PCgJww/zh-cn_image_0000002821743859.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=8916BD8D124297A6F1211A64334BDE2ED78CED4C4A8B979E058EEACF30A23828)
 
 6. 选择签名管理方式。
 
    * **Automatically manage signing**：自动管理签名，使用云管理证书和Profile，对应用重新签名。
    * **Manually manage signing**：手动管理签名，开发者自行配置签名信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6osNMJuPQhS1NfdHg4JETw/zh-cn_image_0000002821743855.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94D4CF8823380FF13C8AF8A7EECAE385D8AA3C1B8088C15AD390B8A2F4DF598)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4a8aeo9HRsC8ZKjrQsxwwA/zh-cn_image_0000002821743855.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C744957DABBF22977FD4B8D2647FDC8876C1590C447570C38E4428F7B1D859D9)
 
    手动管理签名时，在Distribution Certificate选择**Create Certificate** （创建证书）或**Import Certificate** （导入证书），在Distribution Profile选择**Import Profile** （导入Profile）和**Download Profile** （下载Profile）。
    * **创建或导入证书**
@@ -96,22 +96,22 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
 
      导入证书，则需要导入本地已有的密钥库文件（.p12的密钥库文件）和证书（.cer文件）。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/aj6HphjJRJeZ7eOsqN4tKg/zh-cn_image_0000002821823873.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=628D9EA05365498398E9307275B94E49C5D041F54068C1D5535784EB4480BF1B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/XKtl9KgKTfS9dNO0hTR5Ng/zh-cn_image_0000002821823873.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F886AB41D3AE45A5A688A390E814D3CB43B13ACC2A17C5B766113DB02BB23841)
    * **导入或下载Profile**
 
      导入Profile，在本地选择与证书匹配的.p7b文件，或在AGC下载Profile后导入。
 
      下载Profile，开发者可以选择.p7b文件，选择后会从AGC下载到本地。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/rBZSGCVhQlOH1CMYUF2eGA/zh-cn_image_0000002821823871.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=209AC2692857395C7283149487B774B36683B57B1405ACD741CE050B29E43848)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ht_ePjKdRIqzVYVCdJaUjA/zh-cn_image_0000002821823871.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C68BEAEF782288D8E5F80B55D2AEC55E21DFBD14065D4E28A7446A011CBFAF6)
 
 7. 签名成功后，在选择的软件包路径下会生成"re-signed.app"为后缀的软件包，检查软件包信息，点击**Upload**上传软件包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2VyxLtRiSdCze98yQoarwA/zh-cn_image_0000002792863960.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13EDD624F71659AFB34D48E6CFA0AB0C17CE62075A59AF94A51D53039D59E09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/8MWWeTkHTCueVR7SQNYGzA/zh-cn_image_0000002792863960.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=966391094F8324EB86161A942A624F219374BDE06DEEB93B39CB600D2B52CED1)
 
 8. 上传软件包成功后，点击**AppGallery Connect** 可进入AGC查看软件包上传记录和检测结果，具体请参考[上传软件包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-upload-pkg-0000002277983368)。点击**OK**，关闭上传页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/S3y8rF65Rn2VL8HtAPBX7w/zh-cn_image_0000002821743853.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF6C553962F9CE407AA2B616B0A473EF0B538C1734A476EC869083AF1E196C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/A3euR7iaQW-wJgbf9lIBSw/zh-cn_image_0000002821743853.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1E922E62892E6E69CFBD8E6BD8CC7F9B097589849F0178729C336200D117F4)
 
 ### 发布.app文件到应用市场
 
@@ -123,7 +123,7 @@ HarmonyOS通过数字证书（.cer文件）和Profile文件（.p7b文件）等�
 
 开发者完成HarmonyOS应用/元服务开发后，需要将应用/元服务打包成App Pack（.app文件），用于上架到AppGallery Connect。发布应用/元服务的流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/M1qPw81-R7OMw6E_moFmOQ/zh-cn_image_0000002793023920.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B6560EA2D5514EE0AAA2C1793BC12B8930BD1674ABC38F0FDCD85E75332C2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qd8kkMJ8QlqjEV4CUt5GpQ/zh-cn_image_0000002793023920.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D3D41CAB510B2727E790A4387AA1E06C1624CF9ACC88DFF3800200F811917A)
 
 ### 生成密钥和证书请求文件
 
@@ -153,7 +153,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 2. 填写密钥库文件，若已有的密钥库文件（存储有密钥的.p12文件），单击**Select an existing key**进行选择。下面以新创建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/aXV4lZH0TT2HGH8mRhwpug/zh-cn_image_0000002793023924.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=43628EBBD6D5AEE85A3BB96DECFE41408CF7AFCA1FD99DB053232D4E2966ACEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/G5ey0eusQs27YEJPdnKCKw/zh-cn_image_0000002793023924.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3F6A9F76007FA7028B58C2F2616D604536D5786EEDC54C07666D8A97EE5132)
 
 3. 在**Generate Key** 窗口，填写密钥库信息后，点击**Next**。
 
@@ -175,18 +175,18 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
      >
      > First and last name、Organizational unit、Organization、City or locality、State or province填写要求小于64个字符，不可使用双引号（"）、单引号（`）、斜杠（\）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/YO01AW-xRKa_0OyFkBJCpQ/zh-cn_image_0000002792863968.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=987686C9F550825019148BE2E15C85D6E99D7EBBD792AD440BF4F1259427A83B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/v_4yXc9wQUmv3cyaqSx5OA/zh-cn_image_0000002792863968.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=36200DC76615838649018AC0D321C20EEB367216F5C1D160F4366162D6D0DDB5)
 
 4. 在**Generate** **Certificate Request File (CSR)** 窗口，设置CSR文件名和CSR文件存储路径后，点击**Finish**。
 
    * **CSR File Name**：填写CSR文件名称，仅允许包含字母、数字、下划线（_）、中划线（-）、句点（．）。
    * **Select file save path**：设置CSR文件存储路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/7UZ0WMwVSC6s9ahCJmAN6g/zh-cn_image_0000002792863950.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=72FA0A30CDA99FA868481537F5B496E7BF76AD68E92A986B8539B5040B8E84AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Hz3YaKikQgKv8mBSn1mBow/zh-cn_image_0000002792863950.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=283276B93B2D2B6E267001514177C610F5785D17EC9906AD86B049112FE46B3D)
 
 5. 创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）、证书请求文件（.csr）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ZwsOm1QIT4iG-PC3EZZkmA/zh-cn_image_0000002792863956.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=16207EC8FC2CBC8AFBA5F1B27E99B3605C709B82946B5B57010981A8456A89B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/_RL9pmVSTbaY2pC0cZYVvg/zh-cn_image_0000002792863956.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71C2DD07F2DC5BA7903F1D04BB4CBD1585868164A4F1FD31D385DD4C9FC40D6)
 
 **DevEco Studio 6.1.0 Beta2以下版本**
 
@@ -198,7 +198,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 2. 在**Key Store File** 中，可以单击**Choose Existing** 选择已有的密钥库文件（存储有密钥的.p12文件）；如果没有密钥库文件，单击**New**进行创建。下面以新创建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/BoFQuhQrSguyVgdlwQC6NA/zh-cn_image_0000002821743867.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE5586D090B7CE670491FA342579FEB50A969F68A436F4CD9D8AB08ABA5811B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fdrIL87cRv6FAEOPbpoeNQ/zh-cn_image_0000002821743867.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C417AC964AFB957A80960744EA40B6A27984C168343F6FAA67CA2C46416B6A29 "单击放大")
 
 3. 在**Create Key Store** 窗口中，填写密钥库信息后，单击**OK**。
 
@@ -206,7 +206,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    * **Password**：设置密钥库密码，必须由大写字母、小写字母、数字和特殊符号中的两种以上字符的组合，长度至少为8位。请记住该密码，后续签名配置需要使用。
    * **Confirm Password**：再次输入密钥库密码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/UqvjfoieQRa_HhPqKyG5HA/zh-cn_image_0000002821743849.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FD6523FB760EC410D479E2068C30BC51B6416F0F3EF7F5989E259EAA77E8257 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/enE0C9LkTPCaZs3kKuyAGQ/zh-cn_image_0000002821743849.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DDB8E516D27391A4D985FD136E7295E1296546C291AD3CB3521F550FEFD653 "单击放大")
 
 4. 在**Generate Key** **and CSR** 界面中，继续填写密钥信息后，单击**Next**。
 
@@ -226,15 +226,15 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    >
    > First and last name、Organizational unit、Organization、City or locality、State or province要求：字符长度为（0，64），且不可使用（双引号）"、（斜杠）\、（反引号）`。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/LeVbb6OiTpGngsWXxkB5pg/zh-cn_image_0000002792863964.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A2DDA931C9822AD5AA755DF980ED15073E59D28B42014B55B66A49717D7A6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dzRcc_7OQAeIxXKYV6RnUQ/zh-cn_image_0000002792863964.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2CAE1D47F8C456D27DBD0D091FA00471E6F2BEC79BAA44F55B3E74BBF98133)
 
 5. 在**Generate Key** **and CSR**界面，设置CSR文件存储路径和CSR文件名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/N92nCfbgSZ2OPu71_8rB_A/zh-cn_image_0000002792863966.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C071AB4B22E91EF7866E639943D2E181C0193E8E712095473CEEA6EF1B2CD0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/cVIIj3wWTEGwEXoLbPBMbQ/zh-cn_image_0000002792863966.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=092F1E88BDBDC75B0CECBBF43B386302C2E8FF6CF24B290D4600684BFDD855E4 "单击放大")
 
 6. 单击**OK**按钮，创建CSR文件成功，可以在存储路径下获取生成的密钥库文件（.p12）和证书请求文件（.csr）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qdc8KtKjS8qMiKg_e9hoVA/zh-cn_image_0000002821823865.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=1165D1D821FFC2A9B790691E9669B21D792AB5588764340A65F1CDE7031E2DB8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/TneL6AdNTZWZOMal_kaRfg/zh-cn_image_0000002821823865.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50CCDE9E803C11D47FE250D15B90248B452883FF23D420896A3B0116DEB0790)
 
 ### 申请发布证书和发布Profile文件
 
@@ -258,7 +258,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 * **Profile File**：选择申请的发布Profile文件，文件后缀为.p7b。
 * **Certpath File**：选择申请的发布数字证书文件，文件后缀为.cer。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ADskaCciTmSlFCFe1x6-Cg/zh-cn_image_0000002792863958.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE00A8145C4E0057108AAF51706C0C2B1947818A6CD1AF5F566266947DD2173 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/p20XsXf9QnCRtYAQtuVe0A/zh-cn_image_0000002792863958.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED77A4829C99AE4ABE334012D06C8518D1219833C24F1FF59FD9C0FA03D945BB "单击放大")
 
 设置完签名信息后，单击**OK** 进行保存，然后使用DevEco Studio生成APP，请参考[编译构建.app文件](#section212415961214)。
 
@@ -278,7 +278,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 
 2. 编译构建完成后，可以在工程目录**build > outputs > default**下，获取带签名的应用包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/diNSb1TWRYiMtKznEmIXcw/zh-cn_image_0000002821823869.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17084DA981681D95BB94A5566EEDD110BF65399031ADC4967B89BFB19BF2C1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/tmh0V2pkQOiKo2jIMIHM3w/zh-cn_image_0000002821823869.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1011E492C974AED907E40A200BF1C2FB01EA5E60F3C4987064E0454AC07B4C)
 
 ### 上传软件包
 
@@ -295,7 +295,7 @@ DevEco Studio 5.0.5.200版本开始，支持在DevEco Studio内上传应用软�
 
 1. 在DevEco Studio菜单栏，点击**Build > Upload Product。** 若未登录，请点击**Sign in**登录华为开发者账号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tN3eHJDERqi4KzJR_ORw5g/zh-cn_image_0000002793023906.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E39E793F947ED83E3D330C5F814B39AEEF22513ECA1C32F02D9C448604E908 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/oUsmOCxAS9qCZeHa8Tymjw/zh-cn_image_0000002793023906.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F1B57363BF368ED1A840C53986D9DB479636F3079607ECC7CCD622D28F2CDDB "单击放大")
 
 2. 登录成功后，返回DevEco Studio进入软件包上传界面。确认当前工程的product信息，选择需要上传的软件包类型，点击**OK**开始上传。
 
@@ -304,15 +304,15 @@ DevEco Studio 5.0.5.200版本开始，支持在DevEco Studio内上传应用软�
 
    > 说明
    > * 如需上传符号表信息，请勾选**Upload your app's symbols**选项。
-   > * 上传的product可以通过点击DevEco Studio编辑区域右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/CSGdNnGhTgqsnmxg1yC18w/zh-cn_image_0000002821743863.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=19E581D3689491B835B62E180A75F4A65E5894A6325FB64F6EBEB80D8481053D)图标进行查看及切换。
+   > * 上传的product可以通过点击DevEco Studio编辑区域右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/v65ptHqcTCW9_O1haMeQTw/zh-cn_image_0000002821743863.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=810BA2149C2EDD856F29EB7ED1861545646D4BE9E21A709259DCFC0848080B2F)图标进行查看及切换。
    > * 可通过app.json5中bundleName/versionName字段修改当前product对应的包名/版本号信息。必须使用当前开发者账号下已在AppGallery注册且真实存在的包名。
    > * Build Version值由AGC计算后回传填入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/8e6Lk2JfQDeiPCfwv5x3Qw/zh-cn_image_0000002821743857.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=214B327BB26DB2AD15CB96C3F53C004981D63390049255374C0E75E044969E0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/ddIis9FBTSSMdTlxWvJkqA/zh-cn_image_0000002821743857.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE5F452C363F04330046E2FE28AC31229CFA61EF0C953883E95734D19CA5660D)
 
 3. 上传完成后，出现云测试的结果，点击**View Full result in AppGallery Connect** 可进入AGC查看软件包上传记录和检测结果，具体请参考[上传软件包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-upload-pkg-0000002277983368)。点击**Close**关闭上传页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QDDCJPXpSYahbRW98Eff9Q/zh-cn_image_0000002821743861.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C48A4D6322D741992A8650202689CFFF7746C0133EADC7B68279DCC6A35143)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4TMVA_0PRuek01y2LbKBJw/zh-cn_image_0000002821743861.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6248A2438049F14DF102C61382512A94FF19F7A1DA0AABC8DCFA1A17D44BDF)
 
 ### 发布.app文件到应用市场
 

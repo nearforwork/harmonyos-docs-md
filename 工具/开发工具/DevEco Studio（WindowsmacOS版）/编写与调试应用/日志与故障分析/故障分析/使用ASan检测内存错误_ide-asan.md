@@ -15,11 +15,11 @@
 
 1. 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Address Sanitizer**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/1fM8kgkwR2WON-PoKUd1AA/zh-cn_image_0000002821823221.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4810C2259DB398A0024331613155AD3152EA0281AF85B7276ECB31FE6F02B57)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XkYqZDkvSs--PqPxu9emlQ/zh-cn_image_0000002821823221.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD0EF6DA3E1E635C2C0E177A3BC54D57A2113D2C30641DDF5CF0453C2B8D9E0)
 
 2. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_ASAN=ON"，表示以ASan模式编译so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/St7bTzknSAS5qgqx38p8AA/zh-cn_image_0000002793023276.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C967CA48CFB9F8E1E79CC725EF9E6E51995B4111A69A4276D9611E4399DAD25)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/KID664D2QXewm9T7BdZSzw/zh-cn_image_0000002793023276.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=253DDD103A3F496EB3A6D6E9A7FF3CEF5BDA06620195F36226739262C0A0927C)
 
 ### 方式二
 
@@ -29,7 +29,7 @@
     "asanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Skltx0jJROOV_P6TcpLgUg/zh-cn_image_0000002792863318.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=812D91633C6CDA0A0F365E7FCA8EAC240589F0AF9265F84EA15F067ACA802EC9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/x5W6MRgqRRu6XBkPqu7Nbg/zh-cn_image_0000002792863318.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DB86A464CF6A0BF5E54D2BE4403E6E7EFAFF56BBA9EF99A247FFB96F1C4F25)
 
 2. 设置模块级构建ASan插桩。
 
@@ -39,7 +39,7 @@
    "arguments": "-DOHOS_ENABLE_ASAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/IpLEnJEDQ8KCZ-HBUTj6ng/zh-cn_image_0000002793023280.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC7BA7720270ED401DCFCDFC2B2E00FAB0D0CDA75FBDA34CE9CFC6D8DF038B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/t8nmImpaS16gyFtQThlSJA/zh-cn_image_0000002793023280.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64BB7338282D1EA87D1C3D54BFA8E1BBD4411DD745AB5C494B16D0CD6DC02EE)
    > 说明
    >
    > 该参数未配置不会报错，但是除包含malloc和free函数等少数内存错误外，出现其他需要插桩检测的内存错误时，ASan无法检测到错误。
@@ -53,5 +53,5 @@ ASAN_OPTIONS用于在运行时配置ASan的行为，包括设置检测级别、�
 1. 运行或调试当前应用。
 2. 当程序出现内存错误时，弹出ASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。日志中各字段的说明请参考[ASan日志规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/address-sanitizer-guidelines#asan日志规格)，异常检测类型请参考[ASan异常检测类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection#section12508111110451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GRDYpKgyRky2yM5ipNG5Gg/zh-cn_image_0000002821743223.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6045CF56DC01E8E26B31F71BB69255166C3B9DF93C96CF8B84CD8E5678B12B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ejdjPRz6Q1eNK9_gZEXuSQ/zh-cn_image_0000002821743223.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=376D6E0C676245081E2A0A08C736585C8DC06D1DB1149D04596C557D4E7E4A72)
 

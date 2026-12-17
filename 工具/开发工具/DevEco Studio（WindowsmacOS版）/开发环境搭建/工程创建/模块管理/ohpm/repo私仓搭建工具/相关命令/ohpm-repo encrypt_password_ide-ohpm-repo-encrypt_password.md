@@ -31,5 +31,5 @@ ohpm-repo encrypt_password --crypto_path D:\encryptPath
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/pNiSp6zzRlGT0OSVDRcqrA/zh-cn_image_0000002792863564.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF047DE8CE9018691F51C5C3450F9BCE8F429277C1D5FC8D58A13E77AEE5B828 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/u01OfyPFRE2wUJieo7FSKQ/zh-cn_image_0000002792863564.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5FEA503ED07A5F03BF0B567EEAE7C765C01689365E31593AC98E190BC7E1748 "单击放大")
 

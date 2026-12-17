@@ -22,7 +22,7 @@
 
 当进行自定义测试或者上架测试时，选择测试范围后，可根据设备形态、系统版本、API Level或是否空闲等维度筛选设备。待提交测试后，系统推送到云端找到对应的设备遍历执行，分别得出兼容性、稳定性、性能、功耗、UX和隐私专项对应的测试报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/BUoEKz_UQ_C2uDM2PoKB2w/zh-cn_image_0000002718929096.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C657EC5EA1C7062C89EF7299093B7F5F0EE59FF4D5F28EB7E5A4172776F5849F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/BUoEKz_UQ_C2uDM2PoKB2w/zh-cn_image_0000002718929096.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12C2D55AD6466C989FAF8A69720E150BCC36B85CBF62570EEE3A5D752893CD2 "点击放大")
 
 ## 实现流程
 

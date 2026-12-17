@@ -31,7 +31,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zp-a5GnOTLKeDDHg7CEJCg/zh-cn_image_0000002792863076.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D55E2BF2A886B5167E074ACF28DF579EA3DDEF79B2BBC2726364E36C6DE179)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7u4HXn20Q1eulXVxYkc2NA/zh-cn_image_0000002792863076.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E2C421539B22AEC47E91737589DE3FA89CD8A1EE704BEBF7C1B238F8A11227)
 
 在工程的CMakeLists.txt脚本中声明链接：
 

@@ -17,5 +17,5 @@
 
 通过云调试服务远程连接设备，上传并安装应用后，既可以通过鼠标在PC的设备投屏画面上直接操作设备，也可以通过本地手机扫码在手机浏览器的设备投屏画面上操作设备。在调试过程中，您可以获取设备运行期间的系统日志和应用日志，从而帮助您定位问题，实现远程调试应用的目的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/cbmGri4hQM6gajw-YqNVsA/zh-cn_image_0000002805437251.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9816EE1C12AC5E20CE244F7514ED5BBE02963FA9C508AAC30AF68E3AC1B7AE0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/cbmGri4hQM6gajw-YqNVsA/zh-cn_image_0000002805437251.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=200D128F5CC52E67BC32A7F746A095F33AD8FC353EE812A6128880762115A622 "点击放大")
 

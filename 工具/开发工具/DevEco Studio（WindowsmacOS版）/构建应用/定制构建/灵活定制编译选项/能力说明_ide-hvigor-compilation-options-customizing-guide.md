@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/DFH8csxiT6KHJBnsTPJ5vw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=26D891456C9FFEF4073F49D34C994D1B153E4D944916FE65CDAA55B6ACC8DB00)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/v2t5Q8OCRpqSVC5oY5YSTA/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3F4513983A7A7982EAF41E13345E12971492C061EA33160EA307E650361CFB)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/klnX1gPsSjusSvZwNe7kUA/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4F03FBE0785B341CF91C69C7F5F964DF92DE472AA94435515B3A360B35B7B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/CJC5jjKeTpWVrs7H2xpRww/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC78649DE795B2B5D1A1540378873512CF1800598E39C416882D884C857F14EC)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/IcNrs6ViSt6wvs8KqV4srA/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=032EA65F3FB34F8539CEB388D6ED1FF7C183CC8082E1282620B7E88932113C41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vDy8MXqGRniuqYwcdE_RYw/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EECB4B5FBE3F6E9FA24328BE0F865BFF9D2787465F0D7131F6E02C55FBB84A)
 

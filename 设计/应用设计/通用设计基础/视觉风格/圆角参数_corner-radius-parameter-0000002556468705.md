@@ -15,14 +15,14 @@
 为保障界面视觉秩序，同一功能层级、同一类型的控件或容器，需采用一致的圆角半径，避免视觉混乱。
 
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/rM4lTju0S7m98-oBxbiZ_A/zh-cn_image_0000002556777747.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=99520187433FF9F5037A6A3B6484F02CD5440FE85600618879B1F2925B23ADF3 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WwMeA6ViQdi3BKhSPAPg7Q/zh-cn_image_0000002525777814.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5901A9623963E512C78523C3E3EECCACC494EEEDE45174F1009E46205FDDCC54 "点击放大") 推荐|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/9Sqs156bSa-R5lT3woTH5w/zh-cn_image_0000002556897713.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=251DC677CFA873BB0AF6E502521138BD5104A10EC5BCC308A807026199A4A943 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XQCTriQZR92H4y4deSFsMw/zh-cn_image_0000002525617872.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=01FC5453DC0B1D6512B750EB284505EBE256FEFFCFC73520E7856F5EC0E320FC "点击放大") 不推荐|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/rM4lTju0S7m98-oBxbiZ_A/zh-cn_image_0000002556777747.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C91F7A7CF43C733277F89012BC18AC73707B0747EBE5D9BF59F548213036186 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WwMeA6ViQdi3BKhSPAPg7Q/zh-cn_image_0000002525777814.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A67C13EDFC3BAA74053F4FAA7251E4DE58FBE7BE6730150BFD94765A1C14944D "点击放大") 推荐|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/9Sqs156bSa-R5lT3woTH5w/zh-cn_image_0000002556897713.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E037B325C121635CBD42CB4BB784C0EC7D5A6C2D30CFB3EF3EB405DE0FFFA57 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/XQCTriQZR92H4y4deSFsMw/zh-cn_image_0000002525617872.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7630C51C5E250F14C91A3DE1CC9B8D07529FAF7DD50F1F01BF5AEC579D78C6B "点击放大") 不推荐|
 |同一类型控件圆角相同|同一类型控件圆角不同|
 
 ### 层级正相关
 
 圆角半径与界面元素的视觉、功能层级呈正相关，层级越高，圆角半径越大，例如半模态、弹出框等顶层元素圆角 > 图片、标签、角标等小控件，以此明确界面层级关系，提升视觉辨识度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/H6lzssOCQ0SNh6Zwmwr_QQ/zh-cn_image_0000002547781416.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAD38BC5F68E1B28DC9DCD5DFD4E985A72938570234DD49DC9D6D393C7431DC3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/H6lzssOCQ0SNh6Zwmwr_QQ/zh-cn_image_0000002547781416.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=57C6AD6B68B9FBA596139C91197D25397C8E00BE58678780AA4A7D08CEEA620F "点击放大")
 
 ## 通用圆角尺寸
 
@@ -30,11 +30,11 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|--------------------|
 |**圆角示意图**|**数值**|**场景**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/NXe_UAcCTOShhQBcUzWwlA/zh-cn_image_0000002525321714.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7427DC2D41297D6C04903FA77EA1525341CA12FC7A625A9A41EB69FB38096A4 "点击放大")|4vp|系统通用超小圆角，适用于标签和角标等|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pMeLhgIDRL6NDcYnCOAeew/zh-cn_image_0000002525320292.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD5B8BEB4009EA8A1EF6A51E8A5BECF21439B65B2CAD8FE87E9CF4E4EDB6AB2 "点击放大")|8vp|系统通用小圆角，适用于各类图片和图标等|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Zl-sC_YgShmf08qiBh6JsQ/zh-cn_image_0000002556521563.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=76583BBAF8719B2246C652AE05D21AA398038B20C576CE2B0256461B80DC262F "点击放大")|16vp|系统通用圆角，适用于通知卡片和内容容器等|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/452b-s3gShqEvrXOZ5xBqg/zh-cn_image_0000002525481648.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EF7A1E79A8BE5BBCFB5691C84D666AEBFB33521E945AAC476551A634A42FC4 "点击放大")|20vp|系统通用大圆角，适用于按钮和菜单等|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/WV9J5DwaQjS2xA1yWiF0DQ/zh-cn_image_0000002556361597.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4C32567324B88FFDB957A9994EC186CCE739152AEB80912C9AE98E83874F954 "点击放大")|32vp|系统通用超大圆角，适用于半模态和弹出框等|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/NXe_UAcCTOShhQBcUzWwlA/zh-cn_image_0000002525321714.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A5108996E34575837A20FD9718B47DC4E7AB3C8A931643DE6B094313F29511 "点击放大")|4vp|系统通用超小圆角，适用于标签和角标等|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/pMeLhgIDRL6NDcYnCOAeew/zh-cn_image_0000002525320292.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B9DC68E0F0B7C220B90548CE4E80FA837B2F8AB50B287A0BEE6175A19F6E8F "点击放大")|8vp|系统通用小圆角，适用于各类图片和图标等|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Zl-sC_YgShmf08qiBh6JsQ/zh-cn_image_0000002556521563.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=540EA628BC43514E9CF8840AE6B6D840BE2ABF3B77245D3E255117222A3016C4 "点击放大")|16vp|系统通用圆角，适用于通知卡片和内容容器等|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/452b-s3gShqEvrXOZ5xBqg/zh-cn_image_0000002525481648.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC929BB542CA31E73B11B357C38FC426BE369B2C83A537A682C3A79B15DA036B "点击放大")|20vp|系统通用大圆角，适用于按钮和菜单等|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/WV9J5DwaQjS2xA1yWiF0DQ/zh-cn_image_0000002556361597.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=677AFF93B3AF5032942A879DC5752FCC7690A461C1A2ABB9AFD477BFE40ECEED "点击放大")|32vp|系统通用超大圆角，适用于半模态和弹出框等|
 
 ## 通用圆角使用场景示例
 
@@ -44,7 +44,7 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 典型场景：标签、角标、小型状态标识、迷你图标背景、细小型控件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Ja6MjMAfTMGHEbNfmX_w8w/zh-cn_image_0000002556688061.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=268518D3C84D7E4BE0AFE9978B28B46C69A13D1C921054FD98116D2AADCD2CEA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Ja6MjMAfTMGHEbNfmX_w8w/zh-cn_image_0000002556688061.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3E78346A9E63316CDE590B340C9B95A2EBF29EFB51073733912BA684FA1F66 "点击放大")
 
 ### 系统通用小圆角
 
@@ -52,7 +52,7 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 典型场景：各类图片、图标、小尺寸容器、列表内模块、基础功能控件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Fig_FKm4SuGUO22_xz3kUQ/zh-cn_image_0000002525528150.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=32C4BC5212F61DD9704ED48C350EF0B116A4B784E8A58D9F3D4A52DE030D9C70 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Fig_FKm4SuGUO22_xz3kUQ/zh-cn_image_0000002525528150.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C71151EDE9B2F2B90956793DE331D0C858874F79EF3D2389B180C550DABE2A55 "点击放大")
 
 ### 系统通用圆角
 
@@ -60,7 +60,7 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 典型场景：通知卡片、普通卡片、内容容器、中型功能面板等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/V1MfK33FQvKZMCFBM6qm2Q/zh-cn_image_0000002556568083.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE72B4965767CCBF0CFA7459D390550C1179AE6BB152E9BE7FFAF5415F07752D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/V1MfK33FQvKZMCFBM6qm2Q/zh-cn_image_0000002556568083.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C446ABB65138F7DD1345DDDB2C6B3307AB373C2FAC68F34AD7449B7E73F98F15 "点击放大")
 
 ### 系统通用大圆角
 
@@ -68,7 +68,7 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 典型场景：按钮、菜单、选项卡、功能入口、常用交互控件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/31h_oJvJQC-Lia9NqW1N5w/zh-cn_image_0000002525368212.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0336BFA9784FAB759E4BEE6B1A7B38160087C2375AA010EF03979956E1FFE88 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/31h_oJvJQC-Lia9NqW1N5w/zh-cn_image_0000002525368212.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0436F7620AC402A33A9690F8F0907881924CB1C2460D9105A38889EFB6B9CB "点击放大")
 
 ### 系统通用超大圆角
 
@@ -76,7 +76,7 @@ HarmonyOS 视觉系统目前最常使用的圆角参数，广泛应用于图标�
 
 典型场景：半模态弹窗、大型弹出框、顶层浮层、重点展示容器等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vRrYEmLFStquZaSP_3lC0Q/zh-cn_image_0000002525363476.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB9C753A5D1916D932D14DAA5B5888E2D09B4D8C72AD4BEA87EE3D6ED23C6A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vRrYEmLFStquZaSP_3lC0Q/zh-cn_image_0000002525363476.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2318EAAACE90C7E955ECB0DCF5F7DBF8427249444CC23B59E71CFF2461AE5E72 "点击放大")
 
 ## 系统圆角Token全量表
 

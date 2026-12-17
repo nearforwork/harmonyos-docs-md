@@ -75,6 +75,7 @@
 |@performance/monitor-invisible-area-in-image-animation|使用ImageAnimation实现帧动画时，建议显式调用monitorInvisibleArea接口。在动画组件不可见时，会停止动画播放，减少无效的冗余动画带来的负载恶化。|
 |@performance/datashare-query-unrelease-check|建议使用DataShareHelper的query接口查询数据得到结果后，应及时关闭，避免造成内存泄漏。|
 |@performance/update-state-var-between-animatetos-check|如果多个animateTo之间存在状态更新，会导致执行下一个animateTo之前又存在需要更新的脏节点，可能造成冗余更新。因此不建议在两次animateTo之间进行状态变量更新。|
+|@performance/suggest-use-socket-in-async-thread|使用Socket连接时，建议在异步线程或子线程中进行，在UI主线程进行耗时过长影响性能。|
 
 ## 预览规则集@previewer/recommended
 

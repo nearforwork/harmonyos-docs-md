@@ -12,17 +12,17 @@
 1. 点击菜单栏选择**新建 > 模块**，在工程中添加模块。
 2. 模板类型选择**Shared Library** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/n3jBSlmKReGzVdJWBCHvhA/zh-cn_image_0000002798591128.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12D98009DC40D37889F222352A2C4CF6706AA19F26D6BF0B1B807D896C13E6C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/KjGypVv8ScqO4LuwSmXx7Q/zh-cn_image_0000002810326992.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF7F194E59D71AC593A27E5C2C78CEF06D8C48BA97664B90BCC3D95872EB49E "单击放大")
 3. 在**模块信息** 界面中，设置新添加的模块信息，设置完成后，单击**确认** 完成创建。
    * **模块名**：新增模块的名称，如设置为sharedlibrary。
    * **设备类型**：支持的设备类型。
    * **Enable Native**：是否创建一个用于调用C++代码的模块，勾选表示创建，未勾选表示不创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/p8Bhbwl5Q5-PGtBb0mgbyw/zh-cn_image_0000002827190967.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=E20B3613F01B5405B27DC0D79E77D12F43D7D87CCFE344BA9E9A009BB14301A8 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/LWurb8U8RiSeGNEuySVZtw/zh-cn_image_0000002838366923.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5FBD2F889E069058B1C1EB192E7D4CF873AD0B99A1B2264B2C588A3B52EEDC0 "单击放大")
 
    创建完成后，会在工程目录中生成库模块及相关文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7xOZpfXfRzav8JzVRCgy7A/zh-cn_image_0000002827031017.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDE015CF3D81E2D3CBCD0C8CFC6BB81201F51F6E602E3A8B88255ECBF2B9FDF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/FC1DbIiATwKAsFX_e8kvfg/zh-cn_image_0000002838366925.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F3B64BB717F9E39875F8737EF33CCE65C2506E3C8119683B4F1B7144E263B4 "单击放大")
 
 ## 编译HSP模块
 
@@ -32,9 +32,9 @@
 
 参考[应用内HSP开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/in-app-hsp)开发完库模块后，选中模块名，然后通过鼠标右键点击**构建** **模块**，进行编译构建，生成HSP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/lJ_xU01iSnOP6vYWOdqnmQ/zh-cn_image_0000002827031015.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=45807AF4F9D091696E91E8C1B93D73E9A163794C96AD0AC923282A74C06B77BF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/vgnB0uZ0QEmdV2rHtApHjA/zh-cn_image_0000002810167004.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2042A7C27274175C7D1ED72937E08F695FF9DBBAB59D0FAD902C79761F92306 "单击放大")
 
 打包HSP时，会同时默认打包出HAR，在模块下build目录下可以看到*.har和*.hsp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Kwxp_FKmQcmklQ79_ZHwBA/zh-cn_image_0000002798591126.png?HW-CC-KV=V1&HW-CC-Date=20261215T023606Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6958B2DBF4455C57E8577B63254663DEA8EB05C287C2F03C808F97A8525FD2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/4e6KfI8iQmmVgOCwCC1JDQ/zh-cn_image_0000002838446935.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=3386FB22FBA8270CEBEC92BDA213D3605A13D97D13094E50D300160E6BEF6871 "单击放大")
 

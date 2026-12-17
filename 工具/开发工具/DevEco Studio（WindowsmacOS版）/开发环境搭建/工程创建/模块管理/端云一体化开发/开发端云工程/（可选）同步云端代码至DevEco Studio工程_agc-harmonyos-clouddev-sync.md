@@ -16,14 +16,14 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
 
 1. 右击云对象目录，选择"Sync '*云对象名* '"。下文以云对象"id-generator"为例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/VDKz79aaTSGBf8u5MEDIWA/zh-cn_image_0000002214704461.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=516BC469829EB398A42099343C70F3BC0EF9ACA0FB4AF814A324F31B160F0A8F)
-2. 在确认弹框中点击"Overwrite"，HarmonyOS 开发者中心的云对象"id-generator"将覆盖更新本地云对象"id-generator"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/5oD4CsQfT0CWspPbhPDj9g/zh-cn_image_0000002214704477.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=04483A15F39881493449B0A3529936D5EB236D720A2A70ACFD46C982474C1639)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/0i0rvXn6T7OKsv6K-dLyFQ/zh-cn_image_0000002214704461.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BDCDBF366F9013D81C2978161737D3039510F227D9C86608CFB952D77170235)
+2. 在确认弹框中点击"Overwrite"，HarmonyOS 开发者中心的云对象"id-generator"将覆盖更新本地云对象"id-generator"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gGenxpI3QMiGfRz1_5xgNA/zh-cn_image_0000002214704477.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=95D1FBC1263CD29105841A2E1040172926FCB2ECD9C0116D3D7A303211D179A6)
 
 3. 等待同步完成，"cloudfunctions"目录下将生成从云端同步下来的云对象"id-generator"，同时将本地原云对象"id-generator"备份在同路径下。 说明
    >
    > 后续如执行部署或调试，DevEco Studio会自动跳过备份数据。但出于精简包的考虑，建议您在对比代码差异后，及时将无用的备份数据删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/i2uX-gXLQPuxwU5a6LQacw/zh-cn_image_0000002179498228.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E42E344A12B3C224D535093312B8B4C24DE90273D646B8CC0330B62108C2D56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/NmG5ThVzTeuf-4pO1G_tOg/zh-cn_image_0000002179498228.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D89B03107D2ADBAFE07B413C144D73525EE3013126502F40ADC4668C53B48F3)
 
 ### 批量同步云函数/云对象
 
@@ -31,22 +31,22 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
 
 1. 右击"cloudfunctions"目录，选择"Sync Cloud Functions"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/wy6fMulVRxW3GfBOC1PAoQ/zh-cn_image_0000002179338512.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD28525D6960878AC00A5928CC4315086C9A9573C2C924A745AB76C67816EDA0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/3jritcl-TiShSoqZa90y6w/zh-cn_image_0000002179338512.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF6D73CEE075C0E08460E7C2750E011FDA6E6BCDCCE6C466A24A2C88A1C0495)
 2. 弹窗提示您本地工程下存在同名云函数/云对象。
    * 选择"Skip"，同步时将跳过本地同名云函数/云对象。
    * 选择"Overwrite"，HarmonyOS 开发者中心的云函数/云对象将覆盖更新本地同名云函数/云对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/LdxCIIROQcKAnfFB9xGkag/zh-cn_image_0000002214704441.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=40FFE56E9FBA19609F8415EC3A8BDCDC71DB4ABF186FAA9FC4160A2C4DF4C6E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/uHw4zLGYQz-po6c9wBRW-A/zh-cn_image_0000002214704441.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB4B832475F7194642BC4EB84D9C43108337F3A1B31FC2B915A8C6EDE586724)
 3. 如选择"Skip"，等待同步完成后，"cloudfunctions"目录下将生成从云端同步下来的本项目下所有云函数/云对象，本地已存在的不同步。 如下图，"cloudfunctions"目录下新增了云端同步下来的"test-cloud-function"，上图中本地已存在的云函数/云对象未被覆盖更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PtundX9CR9-7hWl3mKrJBA/zh-cn_image_0000002214704485.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F0E09CAB72EFD1A4701B8CCEEB692E9D1CA82CB3F5DB19B22BB09773B00E5D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/b2iEhjEuSm6GdnPtvDKXsA/zh-cn_image_0000002214704485.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DA58D317BA0ED9D97006A5CA2F978109A67CB77B38064823BAAB08BF2EC0E3)
 4. 如选择"Overwrite"，等待同步完成后，"cloudfunctions"目录下将生成从云端同步下来的本项目下所有云函数/云对象；本地同名云函数/云对象也被覆盖更新，同时更新前的原云函数/云对象会备份在同路径下。 如下图，"cloudfunctions"目录下新增了云端同步下来的"test-cloud-function"，本地已存在的几个云函数/云对象也被覆盖更新，并且均生成了备份文件"xxxx-*备份时间*.backup"。
 
    > 说明
    >
    > 后续如执行部署或调试，DevEco Studio会自动跳过备份数据。但出于精简包的考虑，建议您在对比代码差异后，及时将无用的备份数据删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Jxx5RDQ9QBey7n6EIX33Fw/zh-cn_image_0000002179338508.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1F54F89803CD78A70D6A14A6B194C3BB3ACD034855E0843EBC4DE4DFDADBAE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/hhm9nv2BRL2BpV8QRVHlOw/zh-cn_image_0000002179338508.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=17174886001A7667C1825AD9A0C46FCB46E07E423A28587D033216BB1F2332ED)
 
 ## 同步云数据库
 
@@ -58,9 +58,9 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
 
 对象类型部署到HarmonyOS 开发者中心后，如又发生了新改动，您可再将云端的对象类型同步到本地。
 
-1. 右击对象类型JSON文件（以"objecttype1.json"为例），选择"Sync 'objecttype1.json'"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/MeMz-aoFRp6psZ-Yhutetw/zh-cn_image_0000002179498216.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94B56E7034A572D515DC1AD0A8DB03C4353B892330118010EB68FDB09942AE6)
+1. 右击对象类型JSON文件（以"objecttype1.json"为例），选择"Sync 'objecttype1.json'"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/XTygJ_P8SZqg-S0Y6AW5GA/zh-cn_image_0000002179498216.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93A41900D6766B02D03394BE879CC67CC865196A85A76DF53A1627E62A9931E)
 
-2. 在确认弹框中点击"Overwrite"，HarmonyOS 开发者中心的对象类型"objecttype1.json"将覆盖更新本地对象类型"objecttype1.json"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/VwQldydtTSyoyvWPuKbt8w/zh-cn_image_0000002214704465.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8A7129F5E316FE037150FF0F1F0EDC1D7AE81DD96EB21125E8F25C40D3E65D)
+2. 在确认弹框中点击"Overwrite"，HarmonyOS 开发者中心的对象类型"objecttype1.json"将覆盖更新本地对象类型"objecttype1.json"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7nSazZEjQ7K4TEG7Dme69g/zh-cn_image_0000002214704465.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFCAEEB14C9644FDC87F972ACFA178293B60AD6C67CFACF6BBCD731B68A4D08)
 
 3. 等待同步完成，"objecttype"目录下将生成从云端同步下来的对象类型"objecttype1.json"。
    * 如果云端和本地的同名对象类型内容存在差异，则还会将本地原对象类型备份在同路径下。
@@ -70,23 +70,23 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
    >
    > 后续如执行部署，DevEco Studio会自动跳过备份数据。但出于精简包的考虑，建议您在对比代码差异后，及时将无用的备份数据删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/sLgEKIIMSWWxZ5cbghHYeg/zh-cn_image_0000002214704445.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8CF7B50F1565468E3FFB48BDFB0A657E988068F547B5F0C0A1CBC6926268E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Fw1yZYplTriR9ihMHn6xfQ/zh-cn_image_0000002214704445.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BB1A743774925D3A840815E63F137F640CFCD2FFBE2373A1C31F9761730D9E5)
 
 ### 批量同步对象类型
 
 您可以将HarmonyOS 开发者中心当前项目下所有的对象类型一键同步至本地。
 
-1. 右击"objecttype"目录，选择"Sync Object Type"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/n7sCNGB5T0qSDaZSAjLcnw/zh-cn_image_0000002179338532.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68A63E10E1D448B299D7EAD80CB90F013EFA6620EF8B75D26D8D1EF6C826D16)
+1. 右击"objecttype"目录，选择"Sync Object Type"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Wv8YU9sgTS22ozfu9OlxzQ/zh-cn_image_0000002179338532.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=78441BB69A3C78DF6602EB01E2A1A8A2245D8AC59551A655848B32D825683C61)
 
 
 2. 弹窗提示您本地工程下已存在同名对象类型，如下图"Post.json"与"objecttype1.json"。
    * 选择"Skip"，同步时将跳过本地同名对象类型。
    * 选择"Overwrite"，HarmonyOS 开发者中心的对象类型将覆盖更新本地同名对象类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/GeMFn0SnTqa9MnjYxpVazg/zh-cn_image_0000002179498208.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=80356BEA2AEA60A2FEF3AB83AF06EF6A05C768295A16D2841BF70077E18A3AFF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/IvDvOPdIQYiseTHaq9ZYyA/zh-cn_image_0000002179498208.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DBC3AE9A24B94FA1219506D9271EB1725B20B78FBACDE327F58051242BA8BCA)
 3. 如选择"Skip"，等待同步完成后，"objecttype"目录下将生成从云端同步下来的本项目下所有对象类型，本地已存在的不同步。 如下图，"objecttype"目录下新增了云端同步下来的"test_object.json"，本地已存在的"Post.json"与"objecttype1.json"未被覆盖更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/jMGimhsGQL6__-_RtFXsJQ/zh-cn_image_0000002179498196.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=99EBFD75B3AB8F1215E1B05DDAB05FDEEC412BB98112DF24CB01D3E62C63F6FB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/bPuLxTxWRKqw8gthmTLJ-w/zh-cn_image_0000002179498196.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B7AAFF630D5338776A4CE92DC16A5147346C5BB0ACC580329F522FF8381BE3C)
 4. 如选择"Overwrite"，等待同步完成后，"objecttype"目录下将生成从云端同步下来的所有对象类型，本地已存在的对象类型也被覆盖更新。
    * 如果云端和本地的同名对象类型内容存在差异，则还会将本地原对象类型备份在同路径下。
    * 如果云端和本地的同名对象类型内容完全一致，则不生成备份。
@@ -95,7 +95,7 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
    >
    > 后续如执行部署，DevEco Studio会自动跳过备份数据。但出于精简包的考虑，建议您在对比代码差异后，及时将无用的备份数据删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/V7n0iKNISFq8VYBpGfw6XQ/zh-cn_image_0000002214704489.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77871C357FCB624D73C19039C0D69E77D30EA37AE6F84CB608FA34EFA80BCAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/hXGe1HvdQCGqMBfKAvwceg/zh-cn_image_0000002214704489.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9D1C8B1460CDB1F12CAFBAC81CCF3D586AB254B9700356ECBAD756A0F939BD)
 
 ## 一键同步云侧代码
 
@@ -105,18 +105,18 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
 
 1. 右击云开发工程（"CloudProgram"），选择"Sync Cloud Program"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/t9WPI_oMQ1a58MEmRxev3g/zh-cn_image_0000002214858849.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=774F668BD3A41E8DE16D408780B195F738FB1B57D15A40F980CEF3322187D556)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/UoxiJjXsSwyJ1KBQdMdgSA/zh-cn_image_0000002214858849.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB18809EB4754B6EE5F9155CED3738BA2C5F925DB70A3A8A7E42AD4647BEFAE4)
 2. 弹窗提示您本地工程下已存在同名对象类型/云函数/云对象。
    * 选择"Skip"，同步时将跳过本地同名对象类型/云函数/云对象。
    * 选择"Overwrite"，HarmonyOS 开发者中心的对象类型/云函数/云对象将覆盖更新本地同名对象类型/云函数/云对象。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/-5aysGKmRx-KsIzi76rBBw/zh-cn_image_0000002214858861.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=154563CAD7FBC9B629FA799E034B0FF0044BB59FDA1E8F5CCFE0CD728F8725F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/QfknP-Y7Qt2X_1KYMFAdcQ/zh-cn_image_0000002214858861.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=62BB7A14A8F73A23CEE04D8E44E959AACAA889EDF152E5F94E5746CD6B516294)
 3. 如选择"Skip"，等待同步完成后，"objecttype"目录下将生成从云端同步下来的本项目下所有对象类型，"cloudfunctions"目录下将生成从云端同步下来的本项目下所有云函数/云对象，本地已存在的云函数/云对象/对象类型均不同步。 如下图：
 
    * "objecttype"目录下新增了云端同步下来的"test_object.json"，本地已存在的"Post.json"与"objecttype1.json"未被覆盖更新。
    * "cloudfunctions"目录下生成了从云端同步下来的"test-cloud-function"，本地已存在的"id-generator"、"my-cloud-function"与"my-cloud-object"未被覆盖更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/7DRjhgeqQx2sd6Gs9yeN9w/zh-cn_image_0000002179498236.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=7083EF2923B58D25A9CB5EABF815F7852B1469B37EAF54FD35600513BFB3E0DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/WIlmut0FTtSP8euT0Z0-EA/zh-cn_image_0000002179498236.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BBB763DE8C89799A14A97BD91593235FB23AC21CE8888380902E1CC1AFC34B)
 4. 如选择"Overwrite"，等待同步完成后，"objecttype"目录下将生成从云端同步下来的本项目下所有对象类型，"cloudfunctions"目录下将生成从云端同步下来的本项目下所有云函数/云对象，本地已存在的云函数/云对象/对象类型也被覆盖更新。
    * 如果云端和本地的同名对象类型内容存在差异，则还会将本地原对象类型备份在同路径下。
    * 如果云端和本地的同名对象类型内容完全一致，则不生成备份。
@@ -128,5 +128,5 @@ DevEco Studio还支持您将HarmonyOS 开发者中心当前项目下的代码同
      >
      > 后续如执行部署或调试，DevEco Studio会自动跳过备份数据。但出于精简包的考虑，建议您在对比代码差异后，及时将无用的备份数据删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/ChKhp3YCTBayUPvVG9fENw/zh-cn_image_0000002179338516.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BBFBCD04FFE2A5ADD851AD517F2905E6E6DFC8B9D012ACB4D5751BB299A835)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VZBQMamzTyCCuIqW5y_ATg/zh-cn_image_0000002179338516.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C6EC2DCA1651BA1F8408D0B9201956D64A32A89A8EF93C55144CE3BCDE8E73)
 

@@ -4,7 +4,7 @@
 
 创建对象类型的操作如下：
 
-1. 右击"clouddb/objecttype"目录，选择"New > Cloud DB Object Type"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jMlLx5imRXGF2XeTDzAHJQ/zh-cn_image_0000002416494957.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F13D68DC59D4ED946F9B31DDDB5288247AAF4BB633E64F36C35B9B342FA6E7)
+1. 右击"clouddb/objecttype"目录，选择"New > Cloud DB Object Type"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/F6ztbl_HTjyKprr4hhwLdw/zh-cn_image_0000002416494957.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62920D94E37039484AB30375FA2C9AF8A105CEF0E8CB7788BEC36A929E5C682)
 
 
 2. 输入对象类型名称（下文以"objecttype1"为例）后，点击"OK"。 说明
@@ -14,11 +14,11 @@
    > * 必须以字母开头，以字母或者数字结尾，不允许以"sqlite_"开头，不允许以下划线（_）结尾。
    > * 不允许使用如下系统保留名称： naturalbase_metadata、objecttypeinfohelper、t_data_upgrade_info、t_index_schema、t_nstore_config、t_schema_negotiate_info、t_metadata_schema、t_nstore_permission、t_system_config。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P02_RXkcRia6EILsk0kj6Q/zh-cn_image_0000002179498152.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=5777CDFAC53395BAE5BE7E76760A0FEC6DEC5DF723BF4B43736FA4865D102E5A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/sbHeHmufTMuXHaSzQQDZsQ/zh-cn_image_0000002179498152.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2BB04D57CE20C10E41F75E93F3295DCD0B4BCB8E49BE0175C359309B586885)
 
    "clouddb/objecttype"目录下生成并打开新建的对象类型JSON文件"objecttype1.json"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/THkPhTbBQR2weg-9umIOzg/zh-cn_image_0000002179338468.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D8337F309B49EB4AD7C26A1CF9E3C65BB8D8FA9ED9C07FCF61EB4751FAC1CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/yN-QXx24Tom99QgFPu4cDQ/zh-cn_image_0000002179338468.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEA447F32F276F95507A4C654BA1C8AC1C997031B02F43428794644E31B4F37)
 3. 在"fields"中为该对象类型配置字段信息。
 
    |参数|必选(M)/可选(O)|说明|
@@ -42,7 +42,7 @@
    |price|Double|-|-|-|-|
    |publishTime|Date|-|-|-|-|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7RX7oYf9TdGHr8NYLsOK2g/zh-cn_image_0000002214858781.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE69B9091F6BC0A45F97B02117B4F873185C4F629DC65957D28EABBFC5D64A44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/lMutS5CVSwi0oN66JyxCJA/zh-cn_image_0000002214858781.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7C6663688C7D7D5C9028B4019C803A801551AC098971E7B866580D8208B7B0)
 4. 在"indexes"中为该对象类型配置索引、索引包含的字段、以及索引包含的字段的排序方式。
 
    |参数|必选(M)/可选(O)|说明|
@@ -58,7 +58,7 @@
    |id_Index|id|ASC|
    |price_Index|price|DESC|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/kxE2BqqXSZaie1fFv3OIuA/zh-cn_image_0000002179338460.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=549108BA98754F6DAD9AF9317D16BB45F720280186D194196A60F1B9CD97E6BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/RXSxOqSqTF25BVDeZ_wyWA/zh-cn_image_0000002179338460.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=99161DF36B00067EFE03094A8C9493B190A6F8B1E81A22721EBFDFBCCE050620)
 5. 在"permissions"中设置各角色是否具有该对象类型的Read、Upsert（包含新增和修改）和Delete权限。
 
    |参数|必选(M)/可选(O)|说明|
@@ -79,5 +79,5 @@
    |Creator|√|√|√|
    |Administrator|√|√|√|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wia8_8sCR3-1-sLFw03bhQ/zh-cn_image_0000002214858785.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=35BC7378ACC5DDD8131D636C4B6D71F7726E103CB2DD18C80255E699D877671A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/4c5KBrSvSt6BbAv9X0mUsw/zh-cn_image_0000002214858785.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=40A9C21E10950568374E022E3E8DFF460F11D8DAF79AFC231C29ABAC35BB94D3)
 

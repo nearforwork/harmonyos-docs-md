@@ -4,13 +4,13 @@
 
 HarmonyOS Symbol 代表了 HarmonyOS 系统图标设计的一次重要演进。它通过简化的图形和直观的语义表达，不仅易于识别，同时融入了更多年轻化的设计理念，使得整体的视觉风格更加年轻和时尚。同时 HarmonyOS Symbol 还具备了字体属性，使其能够与系统字体无缝对接，确保了文本与图标的排版一致性。此外，它能够根据文本的粗细变化进行智能适配，确保了在不同文本粗细下，图标能够灵活适应，保持视觉的连贯性和一致性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Td-JJgEETlKd6nTp6NDAbw/zh-cn_image_0000001957013613.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B969FE255EAFF9DA62978D143ACCD541421BD7CCD441EC733CBB6E4F360EE38 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Td-JJgEETlKd6nTp6NDAbw/zh-cn_image_0000001957013613.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=634F739CD161A12F8C9828A0422D5012DFB551D98A85AD818855D8E76C757805 "点击放大")
 
 ### 字体属性
 
 HarmonyOS Symbol 具备字体的属性，与文本混排时可以很好地与字体基线对齐。同时，它支持粗细无极变化，允许开发者根据具体的设计需求，选择适合的图标粗细，以确保图标在不同使用场景下的风格一致性和视觉协调性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/4Amm78mHS4SzBzX7u2tFgg/zh-cn_image_0000001957093793.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B19E961BAECB72F5D8CB7029205F13EDDA40B7927E2C142B15AF552D27A463B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/4Amm78mHS4SzBzX7u2tFgg/zh-cn_image_0000001957093793.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DEC553AFA05A001113229A13C7341F51108CC4CB608C2ECDA6342D151E691D4 "点击放大")
 
 ### 颜色渲染
 
@@ -20,19 +20,19 @@ HarmonyOS Symbol 的设计采用了灵活的分层结构，确保图标在不同
 
 可生效用户指定的一种颜色，当输入多个颜色时仅生效第一个颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/iJSITOPIQhygpUWTkdTydg/zh-cn_image_0000001930014342.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAB06C62ACC67CDF3C441935C67A5A21DF8272066DF391253D6FF1D461573D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/iJSITOPIQhygpUWTkdTydg/zh-cn_image_0000001930014342.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2800759449CCA689E927ED8F11A01F23B9DE64C7DD66A36E6956314E511D2A9D "点击放大")
 
 **渲染策略：分层 (MULTIPLE_OPACITY)**
 
 默认为黑色，可以设置一个颜色。当用户设置多个颜色时，仅生效第一个颜色。不透明度与图层相关，第一层 100%、第二层 50%。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aZILFPqjQfe-v1HJY9YC6Q/zh-cn_image_0000001929854966.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0BDA9BCF1063A96C13E59051B9EC1F728C0F8DD2DF7F1C647B67B8BB6423DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aZILFPqjQfe-v1HJY9YC6Q/zh-cn_image_0000001929854966.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6E1A48FA3236A03BE226A9563CCBC3B62FF8CE55CBAE94330E43C8A12D9AC38 "点击放大")
 
 **渲染策略：多色 (MULTIPLE_COLOR)**
 
 可生效用户指定的两种颜色，当用户只设置一个颜色时，修改第一层颜色，其他颜色保持默认颜色。颜色设置顺序与图标分层顺序匹配，当颜色数量大于图标分层时，多余的颜色不生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6f8Oy7DnQn-kFq7aXoHOoQ/zh-cn_image_0000001957013617.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2225F6A6D293262D41A86F5433BDE0AB10F7090EFD0738B13EA84A62DBE24F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6f8Oy7DnQn-kFq7aXoHOoQ/zh-cn_image_0000001957013617.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=16CC171D001FFD9964D0CD3B96E7C72D730A9B6115BD2711A321ED41BC0B64F6 "点击放大")
 
 ### 动效策略
 
@@ -80,7 +80,7 @@ SymbolGlyph 组件则适用于独立图标的展示。开发者可以为图标�
 
 在默认情况下，Symbol 图标的尺寸与其字号大小保持一致，例如，设定为 24vp 的字号，其图标的宽高也将为 24*24vp。这样的设计确保了图标与字体在视觉上的和谐统一。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cyBNocfFSz-Yl5LZ8MaQwA/zh-cn_image_0000001987674953.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA992A1AA725B7FBA5ADBC06E2F52B2892640CCCCF2CD9389269752FAEF1E884 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cyBNocfFSz-Yl5LZ8MaQwA/zh-cn_image_0000001987674953.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=744B5830AC28ACA95B03D7F65664A73AAD0BADE4E5A987A0D33AD4A23E9297C4 "点击放大")
 
 在底部页签控件中使用 SymbolGlyph 组件时，可以充分利用 Symbol 的分层颜色样式，为每个页签提供独特的视觉识别。当用户点击页签进行切换时，可以使用 Symbol 的通用动效------弹跳效果，增强用户操作的反馈和愉悦感。
 
@@ -92,7 +92,7 @@ SymbolSpan 组件专为图标与文本混排的使用场景设计，它能够与
 
 当图标的粗细属性设置为 "fp"(font-pixels) 时，它将自动与系统字体的大小同步调整，实现图标与文本的视觉统一，从而实现更加灵活和适应性强的界面设计。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/WYSMk0GiRZi5f05mExTzBg/zh-cn_image_0000001930014354.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C336C841E98398756C3F035CA27B23C8389537639111A32C86F704E59FDE39A9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/WYSMk0GiRZi5f05mExTzBg/zh-cn_image_0000001930014354.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB4EC86739B7D09AA2159B80C93CE91300D11D57CA639EB5CDAA03E2377E838 "点击放大")
 
 开发指南请参阅 [SymbolSpan 开发指导文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan)。
 
@@ -106,23 +106,23 @@ HarmonyOS系统图标追求精致简约、独特考究的设计原则，主要�
 
 **图标大小**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/N7U_gGmMS1ar069JfoRXPQ/zh-cn_image_0000002360102090.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0DC163125A1F7A9997C11499D726A72486C6A536A7973CE0BBBDE10B6347C8B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/N7U_gGmMS1ar069JfoRXPQ/zh-cn_image_0000002360102090.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1911CCB1C74DFF0093DF1982CAEC3B09E66391B85F07759C216557D8D54206AB "点击放大")
 
 标准图标为24*24vp，图标主题物应保留在蓝色区间内（22*22vp)，网格布局主要作用为体量参考，部分图标可根据图形体量感突破网格界限。
 
 **图标形状**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/BwbBcVILQLCfssz3VGvYeg/zh-cn_image_0000002393742233.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8CE9CDC96C866F97B541060F4D004E1698D356F4A7ECAA965D171083ED90A27 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/BwbBcVILQLCfssz3VGvYeg/zh-cn_image_0000002393742233.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8867A29D21FAEC6780478E54BE9104C35A5A1A21124BC6B731AB4AC830F9CAE5 "点击放大")
 
 **图标细** **节**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/unhcztrzRASGTHA19SWPsw/zh-cn_image_0000002395377793.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B6F440BB8CE0BE22F026F2E12DD15D3C5B5D309ABAF03C0980519F5D6AE0F03 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/unhcztrzRASGTHA19SWPsw/zh-cn_image_0000002395377793.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D198AF61B7AF2B8030D10CCA5BACF9C5D1F2830D8D6671A14A282C098E6AE9 "点击放大")
 
 **1.** 描边粗细：1.5vp ； **2.** 终点样式：圆头 ； **3.** 断口宽度：1.3vp ； **4.**外圆角：3vp ；内圆角：1.5vp
 
 **复杂形状**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/v_RMJLW_QMW0-lZyHH5ymw/zh-cn_image_0000002395383117.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5729DC92B505C56DB881962FC0192D717C187AED74D392FCBD345D4A67A5D571 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/v_RMJLW_QMW0-lZyHH5ymw/zh-cn_image_0000002395383117.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A7ED37F84B2F6F65A8A6C966EA20D5F3FE7DE6F634E48E41837C6B8CCDAC2B "点击放大")
 
 描边粗细为1.3vp
 
@@ -130,7 +130,7 @@ HarmonyOS系统图标追求精致简约、独特考究的设计原则，主要�
 
 有圆形底板组合需求，因而视觉重心呼应圆形，略微偏高。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_bxknNY6T6ergCpo9G-2TQ/zh-cn_image_0000002395223737.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=640D8227D47AB34957578EA4068A69F626110D1CE41C51FADCBF8EAC7F80BCFB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_bxknNY6T6ergCpo9G-2TQ/zh-cn_image_0000002395223737.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B991700553BAD11A7853406099A9F4DCE881594951D9564BCF0102E772CFE322 "点击放大")
 
 右图外部实线为外框线条
 
@@ -140,13 +140,13 @@ HarmonyOS系统图标追求精致简约、独特考究的设计原则，主要�
 
 **角标规则**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/BArbQGobTTOcQK3NODF-2g/zh-cn_image_0000002395386509.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4018139F66D9C848EE5F5FF6FDF287A4F37FFC388472603B42090C593D22CA1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/BArbQGobTTOcQK3NODF-2g/zh-cn_image_0000002395386509.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F645A2469BFA1B9023F0B0DC9EF5E94011B1726580EB25B2A862E2A75E1DF92 "点击放大")
 
 1. 表示物体状态，例如加、减、乘、除、对号等，通过圆形背板形式进行表达；
 
 （角标是面性图形时，如设置、提醒铃铛、爱心等，无需添加圆形背板，但绘制标准需要遵循角标绘制规范大小8vp）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/P6Tfq5DiTdCEdBjIPi2nDg/zh-cn_image_0000002361708674.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2804782A0759D21431869E1CF90F21DD73E66EE86B644430D7CEBA52B46D83F5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/P6Tfq5DiTdCEdBjIPi2nDg/zh-cn_image_0000002361708674.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB839CB6A0DBA30DDB6567553D8536603DDEF2B10C83B7764E182B2B4A8766F "点击放大")
 
 2. 用于语意组合的两个图标组合，无需使用背板；
 
@@ -154,7 +154,7 @@ HarmonyOS系统图标追求精致简约、独特考究的设计原则，主要�
 
 **切断规则**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/1-nn80sdSdG2kmQEAi-rsQ/zh-cn_image_0000002395231777.png?HW-CC-KV=V1&HW-CC-Date=20261030T110700Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB17F37F6FC434DF195F59B0AA6E885CB344623556FE11D04B215CD44784366 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/1-nn80sdSdG2kmQEAi-rsQ/zh-cn_image_0000002395231777.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=967FE9B1AEF890A86BB19085A07DB066E6EE44F1BD059A41FF8A8A7E7716078B "点击放大")
 
 1.切断效果：两边留白 ； 2. 端口宽度：1.3vp ； 3. 切断面应保持平直的被切效果 ；4. 斜线从左上至右下，角度为45度 ； 5. 根据图标视觉效果，等量切段。
 

@@ -22,7 +22,7 @@
 
 开发Hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出插件的形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Hn7CWrm_Ts-GaI9tTqHbiA/zh-cn_image_0000002808269308.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA584FCE46E799BB7FDC5121AEE6599B3EFF5314591116341E18032F9F10897E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/0Ivc4TqdRs6C3l-oL-0-0Q/zh-cn_image_0000002808269308.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB426A8DF31121B1B46739F1ED2C0B5911F314DBB71315A35A79A4EFA64411CA "单击放大")
 
 如上图所示，Hvigor插件的工作原理：
 
@@ -55,7 +55,7 @@ Hvigor主要提供两种插件开发方式：
 
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/HpOrZa-HRBC7WNobONw8eA/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A10CAAF799AEA9B9C1377B468FF9E588DCAA94125E2E952C6722CBD49C11AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/jELejP6QRFCMsOP65AWfLQ/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=201B87A9D880F30460F2446001AF28307E6E64DDDBEF11E03BB943078857FBDE)
 
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
 
@@ -98,7 +98,7 @@ Hvigor主要提供两种插件开发方式：
 
    执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/RqjEDYvWRGOM8_CJXFoAgA/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=294FB27108530334D4026AF722F177CFE0EC89CC1245ADDECAE1D79B8688B3B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NeyMZJVQQceHC0iaPaRZgA/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB58ADE41F7AE74E85C475047A3CFA1259251ACECE71480B8D3A7D71AC4DB7BB)
 
 ## 基于typescript项目开发
 
@@ -135,7 +135,7 @@ Hvigor主要提供两种插件开发方式：
    tsc --init
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/s8LI3P-KTMKACtVOs-yKGA/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EBD58D727390F378B42FA67E45903E06AE028B95E8A80FC68B195BFFF9419B5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vk3iUUHCRV6GDVwq4_xrVg/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D677907840E492C4C55687E1855A50E1815A62B54AAC9C90001C3D5C9F3CDB5)
 
 5. 删除verbatimModuleSyntax字段。
 
@@ -229,7 +229,7 @@ typescript项目本质上是一种npm项目，插件发布流程遵循npm发布�
 
    如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](#li88369101451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/47LLJaZHTpiueGurQFBCLA/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D1759E067696B5C4506D744E9A80894887B8F6D60F2C1E0E3D8618322E84EBC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/BTGE8pKnS8WwIDwxydItIA/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=532750452E25907F23E1AE9E71B4F2D9848BA91F1C13E56DDDAB5FF588D17251)
 
 4. 发布npm包。
 

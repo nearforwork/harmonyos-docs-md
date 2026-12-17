@@ -44,7 +44,7 @@
    java -version
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0wjIkrWaQmmabQOoJU56lw/zh-cn_image_0000002792862890.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED794AFD02F0B8E12B472D0421E276B5A030274CE75DE7D2FF042A6DDC73CC3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/rRWtQ_U5TQWIppcwwLuHhw/zh-cn_image_0000002792862890.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F2A22CCE7FDF841EC269CC9AA29B88163583DBA3A91F478D5997073A41AAEF)
 
 ### 获取命令行工具
 
@@ -55,7 +55,7 @@
    unzip commandline-tools-linux-x64-5.0.3.XXX.zip
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iW-J0rxrQ_SY_tlDZ_sjQg/zh-cn_image_0000002793022854.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD655671F029150313627CA590D44459CF552F31AB4CB42A466CD696EDC124B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Xq821wlpQq63oT7HlHRHjg/zh-cn_image_0000002793022854.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=225C197220F99C20AD243DC9D6697E1F41E5DDC041200159BB8067267C73F9E5)
 
 3. 将解压后所在的路径定义为COMMANDLINE_TOOL_DIR，在后续配置Node、hdc、hvigor、ohpm工具环境变量时使用。例如解压在/opt路径下。
 
@@ -428,7 +428,7 @@ main
 
 2. 打开[命令行工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandline-get)，在文件夹下执行npm install命令，会生成node_modules文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/op-tyJ9aQg-8vaYmewIQvg/zh-cn_image_0000002821822797.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7D05DCEA0DDFCEAF3F2618FD165C3F91964755D3243E700F9E5BF60980AE2B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hNEcbXLwRliHLcl5hNI2gA/zh-cn_image_0000002821822797.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D5AB8455C74C429240EDA824E73E96D2F2DCA6FABBBFE1965C297AD8F17A38)
 3. 26.0.0及以上版本：将node_modules文件夹和package.json文件拷贝到无网络电脑的C:\Users\*用户名目录* \.hvigor\wrapper\tools\x.x.x下（若当前无该目录，请手动创建），其中x.x.x是步骤一的pnpm版本号。
 
    26.0.0以下版本：将node_modules文件夹和package.json文件拷贝到无网络电脑的C:\Users\*用户名目录*\.hvigor\wrapper\tools\下（若当前无该目录，请手动创建）。
@@ -452,7 +452,7 @@ main
 
 2. 打开[命令行工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-commandline-get)，在文件夹下执行npm install命令，会生成node_modules文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/i-ZvIt6WRqyQ5NXaQCJx_Q/zh-cn_image_0000002821742797.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FBFA18959CF9B6B1419E9F7A076225389B839EE70D2A28DE5F31DE08BDD70C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Lt7iaI2iS6uQNF1Ki91q0Q/zh-cn_image_0000002821742797.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA3FEB0CF8C6610E585C1DDA881437A425C31221C33FAE4F42E1E895D156EE7)
 3. 将node_modules文件夹拷贝到无网络电脑的工程根目录下。
 
 ### 安装ohpm依赖插件

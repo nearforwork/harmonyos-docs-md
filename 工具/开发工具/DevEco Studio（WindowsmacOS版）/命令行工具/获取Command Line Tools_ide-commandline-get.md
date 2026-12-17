@@ -19,7 +19,7 @@ Command Line Tools集合了HarmonyOS应用开发所用到的系列工具，包�
 
 例如将命令行工具解压到D盘根目录，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/scuv_sqHTXixZ8y0yN-KzQ/zh-cn_image_0000002821823639.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86D219509381645DA391A429F21C60629467A622391F58030E183FE2A8DD111)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/HqqlS8LeSraZ69aUwtiXFg/zh-cn_image_0000002821823639.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FC734BE1C3D87CFF400BB5751CA19AB855271DC33D648E6FDDD144171142A2D)
 
 ### macOS/Linux
 

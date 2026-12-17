@@ -19,16 +19,16 @@
 
   因此，修改单模块后，建议通过Make Module进行构建，这样可以在多HAP/HSP场景下减少单次修改所编译的安装包数量，从而降低耗时和内存占用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/69HO0ZZVSOCMCYs0PUUlgA/zh-cn_image_0000002821823703.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C538701AA8B1A3D6A5C61C18016A3E883ED63A4C708E23D8829445EB3CD263)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/yiyNDh7QT8CuiDiRL6_uvg/zh-cn_image_0000002821823703.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AB4EC78D58CC9EB3912D385F2430C466B08F963E8F511D0926CECD3774E85D)
 * 运行（Run）启动优化 通过推包运行的方式启动编译构建，可以降低某些场景下的耗时和内存占用。例如频繁增量修改某个HSP模块，如果不涉及修改其导出接口，可以优先选择运行该HSP模块，从而避免重新编译和打包其他未修改的HAP/HSP模块。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/cW3biQo5RAq1FW_fZLlrLA/zh-cn_image_0000002821743701.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=E032EB8132A14DFCA64144ECA1BA432735474D26A2B36699F37DEAD719719042)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/sPHEi3NaSCK5tT4KIVyuzw/zh-cn_image_0000002821743701.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=A470089A85AE74ED3EFA68514902C4E8B28001BE93530F884103C26F8BF208BB)
 
 ## 优化方案二：HSP改造为HAR
 
 HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会有重复的部分。如果模块不需要按需加载特性，将HSP改造为HAR，可以降低编译耗时及内存占用，减小包体积。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hJnCuxo7TjmiFcBh1RJe9A/zh-cn_image_0000002821823707.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64A314A3E937C336440D15ADE8B0BF5A31AA57CD8A2B37C0744312D100D8F1F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WGkZ_LYvTzWseMdrZV1PVg/zh-cn_image_0000002821823707.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0104E6ADDAAE0D904EF424373D2D277DE528D61ACACEB407C0B076A691076A "单击放大")
 
 ### 改造原则
 
@@ -37,7 +37,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
    * 按照自顶向下的顺序，从依赖链路的顶端HSP开始改造。
    * 原因：如果从底层HSP开始改造为HAR，上层的HSP可能引入重复的HAR依赖，导致构建时间不减反增。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ozgS1isbRzeqrZbjjQR8uA/zh-cn_image_0000002793023754.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDBD93B605F7972F4014DD1713CD6B632988DCB3AE150F911A8F5AAD09AA675 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/apR9J4AvT6ypBMv1Sor1SA/zh-cn_image_0000002793023754.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3A37DE365219EB5B07B42C60E14F24D65DA136AE64D09D95F4DD58D439371A "单击放大")
 2. 适用对象
    * 工程中不需要使用按需加载特性的HSP模块。
 
@@ -55,7 +55,7 @@ HAP和HSP、HSP之间可能依赖相同的HAR，导致编译、包体积都会�
 
    资源命名规范化，为各模块的资源文件增加唯一标识。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MhL_uP1UTw2Czh76JjpKsQ/zh-cn_image_0000002792863794.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=E201F8E6EA8C44F880B86E2CDD5EDCE092DCEC0DDA6FE03144419869328B6FF9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/FoBBvl3KT3Sz8dpoeTZJjw/zh-cn_image_0000002792863794.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF2B9C266BCA1E6C956FE0DDAB3B5424EECE82B089E1179E33D2217618858382 "单击放大")
 2. Worker线程加载路径变更 **问题现象**
 
    如果HSP模块中使用了Worker线程，改造为HAR后，由于模块类型变化，Worker的加载路径规则可能发生变化。

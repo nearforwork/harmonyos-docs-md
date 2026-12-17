@@ -21,7 +21,7 @@ DevEco Studio支持开发动态共享包[HSP（Harmony Shared Package）](https:
 
 2. 模板类型选择**Shared Library** ，点击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/FYZZlcrtTN24YR3F5JKAZg/zh-cn_image_0000002821822695.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF4BFBF315C31F2DC7E7D8EBD77E484012F712D5B2B15369A3F7E9BF8D46785)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/x1W0ZXEARtKRylXXmLx0Wg/zh-cn_image_0000002821822695.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D81BD2AD18C42E226BC822589E8227729E6418298E942595487576714243E99)
 
 3. 在**Configure New Module** 界面中，设置新添加的模块信息，设置完成后，单击**Finish**完成创建。
 
@@ -30,11 +30,11 @@ DevEco Studio支持开发动态共享包[HSP（Harmony Shared Package）](https:
    * **Enable native**：是否创建一个用于调用C++代码的模块。
    * **C++ Standard：**C++标准库，取值包括：Toolchain Default、C++11、C++14。仅打开Enable native时需要配置。从DevEco Studio 6.0.1 Beta1开始支持。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/10JyiLqjRlupXHT5jvWorw/zh-cn_image_0000002793022758.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=876739FCCCDD05374FE31C11C8B40CFBAB2EEB407622635EF1EEF18078614A9F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/eFkSQPvZTuOkfOrAeoYIgA/zh-cn_image_0000002793022758.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD65D4DCE21CBC684DC0353350DBE7C7B14BED53CE64B5DFA006F386632379C0)
 
    创建完成后，会在工程目录中生成HSP模块及相关文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/n21zTnf-QQ6Rfd7PIZv-jg/zh-cn_image_0000002821822689.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B606228DF0A4D676C91BA251BD44576B6E31C265AE2F12F56B250B735D217EC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/A0suhocDQ1WUAdgCfs0fVQ/zh-cn_image_0000002821822689.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E00441305EDE3A82806836644A277E4FE8B450BFEA570853022E90BEE17DD20)
 
 ## 编译HSP模块
 
@@ -44,9 +44,9 @@ DevEco Studio支持开发动态共享包[HSP（Harmony Shared Package）](https:
 
 参考[应用内HSP开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp)开发完HSP模块后，选中模块名，然后通过DevEco Studio菜单栏的**Build > Make Module ${libraryName}**进行编译构建，生成HSP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/ns5FRQNaQC-5V3HEf-GpGA/zh-cn_image_0000002793022754.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D1255DFD6E4038420CE24CB3899902486E82C5516F2D37D347994232183BA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/C2DAZmW6RbCRlz-2H91X7w/zh-cn_image_0000002793022754.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5298C9254B0F7F759007CE7F3239C8D92A00901EF99B9813B2470AEBEFFC200)
 
 打包HSP时，会同时默认打包出HAR，在模块下build目录下可以看到*.har和*.hsp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/q5s-LgG1SzSJz8at-Hx7MQ/zh-cn_image_0000002792862786.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD2E20F1E290087A4A77789C2EEFB6E8E41D25E3B305C4C24010C4722718B70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/_ZjUdVLwSkylFztdcDtaWA/zh-cn_image_0000002792862786.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=78CE7D03DF6EAA1D310DEC2221B8F4B0959041E905ADDCD397BA73678E1D540E)
 

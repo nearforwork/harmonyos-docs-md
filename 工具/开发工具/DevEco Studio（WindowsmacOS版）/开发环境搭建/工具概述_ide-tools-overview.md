@@ -20,7 +20,7 @@ HUAWEI DevEco Studio（获取工具请单击[链接下载](https://developer.hua
 
 开发一个应用/元服务流程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qCZZZu30SY2yfGQZygBOhA/zh-cn_image_0000002792864002.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=445BF7D5B5B39F6E7750C021C89EFA5674845FA7A61F779A8BEA0F4F334167F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WXfMSikkSU-tPwoBkjt2tQ/zh-cn_image_0000002792864002.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E78BFFDB82A133107AE4225AE439E080A40406284352C5506512D9902090BB)
 
 **一、开发准备**
 

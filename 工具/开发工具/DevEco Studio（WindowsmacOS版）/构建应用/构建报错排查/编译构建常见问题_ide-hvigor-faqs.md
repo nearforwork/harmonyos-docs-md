@@ -29,7 +29,7 @@
 
 
 * 如果以上修改没有取得明显的效果，可以使用非并行的模式来执行编译。
-  * 在菜单栏点击"File > Settings（macOS为DevEco Studio > Preferences/Settings） > Build, Execution, Deployment > Build Tools > Hvigor"，取消勾选"Execute tasks in parallel mode (may require larger heap size)"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/P9y9dxNaRDS7eITKIo20lQ/zh-cn_image_0000002821823605.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=3425282F5FCBA446E9AEBF439F03C3A7DA8A7601204EAF6BC6ABFD2C5BD206AF)
+  * 在菜单栏点击"File > Settings（macOS为DevEco Studio > Preferences/Settings） > Build, Execution, Deployment > Build Tools > Hvigor"，取消勾选"Execute tasks in parallel mode (may require larger heap size)"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/TwUZst8lTcS96vMvMci-3w/zh-cn_image_0000002821823605.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2771B716C5A4C9E80CCD2DB898487F33994679308FB15985DE95F858CA7F27)
 
   * 流水线场景中，在命令行最后增加 --no-parallel，示例：
 
@@ -69,7 +69,7 @@
   **处理措施**
   1. 确保XXX是当前的HvigorNode里存在的任务。 假设是entry模块的hvigorfile.ts中的代码导致的问题，XXX的有效值就是下图中的"default@SignHap"、"default@CollectDebugSymbol"、"assembleHap"等值。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Kp1RqBkbQBm0JTydmIr84A/zh-cn_image_0000002793023654.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=1924C0165A596CD28E28E8C955F0A21E4025EDBEA97A2D681AB83771A7330877)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/-rdQLKSGTfu9EkwSLOOAjQ/zh-cn_image_0000002793023654.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDD86997F40C5ACCF1D9768BF17A20058B5E726B052699173893B924987A186)
   2. 确保getTaskByName的使用位置是在[Hvigor的配置阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-life-cycle#section746253616316)及之后的生命周期里，包括beforeNodeEvaluate、afterNodeEvaluate、nodesEvaluated、taskGraphResolved、buildFinished。
 * **场景二：**
 
@@ -180,7 +180,7 @@
 
   确认堆栈内容是否如下。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/GgmATNsOT327VwsNEEATOA/zh-cn_image_0000002821743559.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=687BC7BECD9725ED7092A4A5FFF12A79850CD79A9EDA23F3F9A99786C4C4A163)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/L6MTfex4Tk-QV2cRNcoeZA/zh-cn_image_0000002821743559.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=6934F557F2FA8B327F7873054362F749C79BBE51E7DF1ABD0A56BF00D0654D33)
 
   **处理措施**
 
@@ -209,7 +209,7 @@
 
 问题原因是构建时存在不同版本的同名so文件。比如将har模块产物里的so文件拷贝到entry模块的libs目录下，这时har模块里有一个libhar.so，entry模块里也有一个libhar.so，再配置entry依赖har，构建entry就会出现报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gV1tcecwRHGc1Dg3PbWg5g/zh-cn_image_0000002793023650.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9893C32EDD4B47C99BC032F98DE61BBCA674A3003A0AB7BC3B06395FE3D615D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/lOtiioNzRqyNDXsj4ylWmQ/zh-cn_image_0000002793023650.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=147AA7056DB6961EEB65FAD30E8B3A36C07A6081B116596D019760207F2775BB)
 
 **解决措施**
 
@@ -219,7 +219,7 @@
 
 基于上面的例子，可以在entry的build-profile.json5中添加配置select选中har模块中的so文件，package选中包名为"har"的模块, include选中"libhar.so"文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Fg3ppN3lQ-W78XUtxyFGPg/zh-cn_image_0000002821823555.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A9A1EE7D06FC90CFA39872E6F06F12EC9B7C5D0713F09E83BD197AE65D6CAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/tPzn1Wv0TLGoMIUqqfBCJw/zh-cn_image_0000002821823555.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EDD8446E72D3A45C18712A7E6AA56D373567AE3399C8F62E29D2EE242F878A)
 
 ## Linux环境下编译报错"JS heap out of memory"
 
@@ -289,19 +289,19 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
   当前Stage工程在编译构建阶段新增对native文件（.so）导出符号的语法校验，如果引用了没有对应声明文件（.d.ts）的native文件（.so）的现有工程在编译构建阶段，语法校验工具便会报错提示找不到对应的声明文件。
 
   如果出现类似问题，可尝试通过如下方式进行解决：
-  1. 在对应cpp目录下新建types/libxxx目录，并在该目录下新增index.d.ts用于声明native的类型符号；新增oh-package.json5配置文件用于校验工具的模块查询。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mI36kGEJSW2C8KrtnlL68A/zh-cn_image_0000002821823595.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5DED7010201F1BC5F012FCE75AE79D746ACE840CF592895808BB9A7C8A02307)
+  1. 在对应cpp目录下新建types/libxxx目录，并在该目录下新增index.d.ts用于声明native的类型符号；新增oh-package.json5配置文件用于校验工具的模块查询。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ImotDkj8SDmcFXUWEcf7eg/zh-cn_image_0000002821823595.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=01CEC018363E234B8234F504FF2E38456F92DA827BE13C061B8EC0889CD89448)
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/vFjg-E4kQ3mg1sngKmPbHA/zh-cn_image_0000002821743557.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4786C1B3D632A746C7EF9F9018AA1CED7483DD9EFDD7828DD8CCCA1D4424CB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/cK7tJDU8Tzm_k0Qrx8A5uw/zh-cn_image_0000002821743557.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D17CB5145DE79C35A72BE4D69ECA564F89F047DEEF4E9450B35E0D73218BA80)
   2. 在native引用的模块内的oh-package.json5中添加native模块的本地依赖，并根据提示点击**Sync Now** 同步工程，下图以entry模块引用native模块为例。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HgXninEHRqecDK1M-63RAQ/zh-cn_image_0000002792863688.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=06EF13877571EC8567502524C2297C8C0B034C3E7AB490A06B709A302C12945F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_Tt1U4T-S46eoB_o4EyypA/zh-cn_image_0000002792863688.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA396103D32D992EA6D4DAEC90F9096F914ECDF8AF439BAC7A2377A763EABBC5)
 
 
 * 场景二： **问题现象**
 
   引用三方包，构建失败，提示"Cannot find module 'xxx' or its corresponding type declarations"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/SuLCp1h0TReQXcC_6BrYYA/zh-cn_image_0000002792863664.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99B23F06ABC306D40AF1758113242FD2CB4973DC7FEB36E4A5EF42C39925DF6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/17yIpfjTQIedPnBVevTqxw/zh-cn_image_0000002792863664.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3589E1D76A1095014D171A8ECD487C76C815F6219B3E05D159EF2FDF405CAF12)
 
   **处理措施**
 
@@ -312,28 +312,28 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   例如：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Gyws6BHrTKyyvzBDHl-z2g/zh-cn_image_0000002792863654.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=257BB4861F6F629FD337BE0F2FAB424FEDB8899D9D24DE7437EB2BFAE5FFB574)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/OwMdUxcIQGGlpiiCOGrv1g/zh-cn_image_0000002792863654.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C89CB754642A0CE3B6EEB2419F4BA8A0758E42E472B82A4E638828169944F2)
 
   代码中这样引用会找不到模块，导致报错。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NMDFvnNdT8C9j2YI26x-CQ/zh-cn_image_0000002793023640.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C672646F96558144ED8C507C11E85AE6FAB2A7C3994F4F3D6329D95E93F5DDC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/8bqK45siTbWdEwqQjTG6ew/zh-cn_image_0000002793023640.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E42394BEE67FE76DEF66660BAD7DA01840BD6FEBB402ED480C7AF9E5C00DBE)
 
   **处理措施**
 
   修改引用方式，改为推荐的引用方式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Qom9OlcOT1-xbfhPnHa_nQ/zh-cn_image_0000002792863680.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B917646DEA3C15B7AFAA0D329589C1BA3A3899BEE9B48F7CD94F03F7DFCCEA4B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/KuI-S6YmQUyQs34ea1xPjQ/zh-cn_image_0000002792863680.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4019672DDF6E8BB29A2729A8F422A6724B12548DEA957F19190F137B8B1F5D)
 * 场景四： **问题现象**
 
   被引用模块oh_package.json5配置有误，执行了ohpm install 并且成功地安装了依赖，但是还报错模块找不到。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0iNnv1aXTQuJGo5g7v-CPw/zh-cn_image_0000002821823611.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=31CACD9ADCC6541674BB0275FF337EB778549C179053FDD7819139409D4E5288)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/QVDLRImqSO-HKpYrmnV0nw/zh-cn_image_0000002821823611.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=88599E2CC3CF5DEA0907F5AFD8B0D84063F42CAF8DB9772A290336AC5F9CDFE1)
 
   被引用模块的oh_package.json5中配置了错误的types字段。
 
   该字段优先于main字段。如果types字段配置的不存在，就会报错模块找不到。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/UbeVC1a-Tg-3E5-X2qe9DQ/zh-cn_image_0000002792863656.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EA9037851FE57EC6BEEEC96F0F12AE3DDF805ABE560ACCBFA576EF805A49B2E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/6OZt3EfwRVmD6NULWDt6og/zh-cn_image_0000002792863656.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7122107A05CA59094528D6A9CE473CD0915F7B4679329863327E621D4028EF9)
 
   **处理措施**
 
@@ -364,16 +364,16 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   Stage模板工程编译构建失败，提示"Cannot find module '@bundle:rollup_plugin_ignore_empty_module_placeholder' or its corresponding type declarations"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/zBP3PC9ZTQ-WF485dF5kRw/zh-cn_image_0000002821823609.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C73C95E83C851B6B7F20C5484812FB4D95406F212ED5AB845F646748EFB69148)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/xqiolCfWTqSl03vwpqcpnw/zh-cn_image_0000002821823609.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AA520A32ACF2B537122B79DD18CE7E2D177535AAB1B0DBE27923B6E566A09C3)
 
   **解决措施**
 
   该问题是由于工程引用了无对应实现文件的.d.ts声明文件：
-  1. 通过在build目录中搜索'rollup_plugin_ignore_empty_module_placeholder'，找到报错的中间文件，并根据中间文件找到对应工程文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WFdzMuirS4iKtu1n9z09AQ/zh-cn_image_0000002793023636.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E35FEFCA26F9EAE2AAB8092848560050468F05DADA01D1BC578C48186D8D681)
+  1. 通过在build目录中搜索'rollup_plugin_ignore_empty_module_placeholder'，找到报错的中间文件，并根据中间文件找到对应工程文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/c95stTk5SDC5l7_IN-I46Q/zh-cn_image_0000002793023636.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB61874D526FAD29E660AA1E0C2E0674B3838683C54D8F263257784D5555309)
 
      在输入栏中输入rollup_plugin_ignore_empty_module_placeholder，找到问题模块的中间文件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/WdiRRbv6Qbagylnl7Digzw/zh-cn_image_0000002821823587.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EDD052B77DDCBE0FFFC9671B62A2CA6FD0AA9F2E6ABF287DC7436374FFDC34)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Cl7bR6f9Th2e6pKzlymihg/zh-cn_image_0000002821823587.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59B1D1644C42038ABE68CF9F6A51D272814F7C4B572B433AD5A928A93E8F48B)
 
 
   2. 在引用类型文件中通过添加type显式声明符号类型引用：
@@ -382,10 +382,10 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
      export type {T} from './type';
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/R9SUizt4QYqWwxTVMI3h1Q/zh-cn_image_0000002793023662.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F209454B84605C8FE882381FF0F59E4219728A310414B396DC4BB4DF5E92F5D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/K1T0LoRuSEmLT21pX0jnTQ/zh-cn_image_0000002793023662.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B564B644797DB5243A71DE91DB1BC31DD6856B566867592C425123823ABC083E)
 
 
-  3. 同时排查是否从d.ts/d.ets中引用值类型符号，禁止在声明文件中声明值变量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/LuF_1OnQQZ-TmeaakS2aKA/zh-cn_image_0000002821823597.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2895D49D58B2441C12E5EDBFAD8B476D4F95D990EF0476A8B683CD033A3F37D1)
+  3. 同时排查是否从d.ts/d.ets中引用值类型符号，禁止在声明文件中声明值变量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/7TeHikfySL6e6euErlQY3g/zh-cn_image_0000002821823597.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5569EA17FEA4576281EB31167316E49ACDC80CE5E301694DEA62BE436322C1)
 
 ## 编译报错"Failed to get a resolved OhmUrl by filepath xx"
 
@@ -395,12 +395,12 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   三方包在配置依赖时，配置到devDependencies，源码中又有引用依赖中的API时，编译失败。如以下示例：三方包@hms-security/ucs-appauth将依赖@network/gr配置在devDependencies中，源码中使用了@network/grs的API时，编译失败，提示"ERROR: ArkTS:ERROR Failed to get a resolved OhmUrl by filepath xxx"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/7y8ZHaQFROSp4aCwPvD0hQ/zh-cn_image_0000002793023668.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0351FF1214E33AB412ADCBEAE410E9867B7B573E8FC6F9733C0A7724EC6B28F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/QFZDBQyJQRG27Sab8driyg/zh-cn_image_0000002793023668.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4439768A630469215E88057029C04EDE3347EFE1C70E267080B98543E8CC0CA)
 
   **问题确认**
-  1. 进入上面报黄色的源码文件中，可以看到依赖有红色告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/ii4sMLSgSNOMjFoDKiuGJw/zh-cn_image_0000002821823601.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D076E06CF068C59675B31EEE7A4C2B0F8065AA15588BF628A6E0C8F07952298 "单击放大")
+  1. 进入上面报黄色的源码文件中，可以看到依赖有红色告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NAbsQ4-SRpO6REfugU_wgA/zh-cn_image_0000002821823601.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=350B3F499AAD3C631B0235AC707EE9C6C2C40373607F89591C4F5EDBB62790DB "单击放大")
 
-  2. 进入包下的oh-package.json5文件，查看依赖配置为devDependencies。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/TxFkJaOwQhyht_0j04CxAw/zh-cn_image_0000002821823591.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=96336AB342959638ED5519DF5F689DD668DA4405EE7177386B00805EA60C5E89)
+  2. 进入包下的oh-package.json5文件，查看依赖配置为devDependencies。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/YoUuRpkrRNiHEaKFAW_8xQ/zh-cn_image_0000002821823591.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4AE864E37861A16949A37633746998C9AEDFA124BE1DC6A14A78EF04207B0B1)
 
   **处理措施**
   * 向此包开发团队提改进建议：运行时的依赖，不能配置在devDependencies中。
@@ -413,7 +413,7 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   DevEco Studio编译失败，提示"ERROR: ArkTS:ERROR Failed to get a resolved OhmUrl by filepath xxx"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/peuepAE-RruV-Hqa3_zkfg/zh-cn_image_0000002821743573.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B3BF7AD3A04C863283025DC34AF98545CEC28DC5D4376925A540F500DBD70F5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/TQU5CLpiSp-M3ULhwnQuKQ/zh-cn_image_0000002821743573.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A26EC014135F45BA72B5327F9A4FD647A63E3989C36AA23F5923F182C036024)
 
   **问题确认**
 
@@ -428,9 +428,9 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   工程A以相对路径引用了工程B的模块，这种引用会导致报错。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CzW8KuIeT6Sm5eZZ25BJ2w/zh-cn_image_0000002821743569.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=59CDA2EF40BCF8636EB44B7243A7BFBF56267FF12BFB089A32A302DFE7648AE5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/yxzH5IT3THua7P9N3tD7Zw/zh-cn_image_0000002821743569.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE1B5192882D8B08F7DBC7ADEE614F4BDC2965722DF4D4A5E663426005704F3)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/aEzmVTkqS_SjtAAciY06kw/zh-cn_image_0000002821823583.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DFEF3A5C70D32D46879407B861C2C26BA2010BF1B70A42BF04D5FA0FBD0614F)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/cd0VgZ1aR5OaHezdqC-dtQ/zh-cn_image_0000002793023634.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1DDE4D36CF38D60748E407C2D641B35E3095B427BAA06261C5190976B8885D)**处理措施**
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/3pkJ6eSRSh-Zhp4zGCuYDQ/zh-cn_image_0000002821823583.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=54615D896CFF28DBAF2473D1FDF8D8EA8481F0B8218A0349A3EE6F483F921BDD)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/5oI8-zppTQqmg5a-xHFV4w/zh-cn_image_0000002793023634.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=352C36E6EDC88E2626E0986ED9FAC1D1A7F4A475FC0CD243FF42EF4E88102AEA)**处理措施**
   * 把工程B这种的har转至工程A里，作为A的一个模块引用。
   * 把工程B的har提前打包，在A中以.har的方式引用。
   * 上传到仓库，以版本号的方式引用。
@@ -449,14 +449,14 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   DevEco Studio编译失败，提示"Failed to get a resolved OhmUrl for 'xxx' imported by 'yyy'"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/_monCr9FTdCoHWYapj1ESQ/zh-cn_image_0000002793023658.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6782B9D677502BC5E2719E2A9E3EA120384B0E57BE2BF11CC824FFEDEA48C8 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/vSlgbwqbTViN8UNXFb9MmA/zh-cn_image_0000002793023658.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC2DB9C2C2765883C711C51B2FC1941D8BAFFFC3A87523764504B264F2BCE80 "单击放大")
 
   **问题确认**
   1. 排查yyy所在模块是否为[字节码har](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-har#section16598338112415)，查看工程级build-profile.json5的useNormalizedOHMUrl是否为true（缺省默认值为false），如果为true则默认构建字节码har。
   2. 如果yyy所在模块是字节码har，请排查xxx依赖是否被配置在工程级oh_package.json5的dependencies，但没有配置在yyy模块级oh_package.json5的dependencies中。
 
   **处理措施**
-  * 将xxx依赖配置到yyy模块oh_package.json5的dependencies中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/86CwuHmZQE-75aa2Pt51qA/zh-cn_image_0000002821743599.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3E20014A83BE2D9669A78C62543EEBDE0B59DA30F3DDABBD4E1E398ED21A89 "单击放大")
+  * 将xxx依赖配置到yyy模块oh_package.json5的dependencies中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/JC_MkbvZQwmxiTcoZP_rQw/zh-cn_image_0000002821743599.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28CE5F3CAEF129C63B7FA367FDD9D55868DDDAA4BB63F39E9A12033D7A2DE28 "单击放大")
 
   * 将yyy模块改为非字节码har，在模块级build-profile.json5文件中添加byteCodeHar字段并设置为false。
 
@@ -472,7 +472,7 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
   请确认当前使用的DevEco Studio和SDK版本是配套的，点击菜单栏**Help > About DevEco Studio** ，**Help > About HarmonyOS SDK**分别查看配套的DevEco Studio和SDK版本。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/UUHtM3MYRre_2t_qVqTt5Q/zh-cn_image_0000002821823615.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=15735B5F24B97004E56ACB45D6300539E620E9A007E038F91E7C137FBBF2DCD7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vtrMoXs0Reezj4C8WiXYpA/zh-cn_image_0000002821823615.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A5FEFB37220D5537A6EBD210937314E2C51415C3FE63932608E2ABE0EAACBC)
 
 ## 编译报错"Property xxx does not exist on type 'typeof BuildProfile'."
 
@@ -480,7 +480,7 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
 使用了自定义参数BuildProfile，编译态无异常但编译构建失败，提示"Property xxx does not exist on type 'typeof BuildProfile'."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5GIeXXiGQ9ObkWlT8FoWIQ/zh-cn_image_0000002821743589.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC7A6FCB79508A5C08735B09252969988544F3AFC090B82B62A28F797FB1CFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/2Usnp690TdO8K8Z1iOHkkQ/zh-cn_image_0000002821743589.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F5EA6903CE6F0C5CEEDC3340EC715D2E2C78D1F392D9C08B72557265F2674B4)
 
 **处理措施**
 
@@ -552,7 +552,7 @@ vm.max_map_count是一个与内核虚拟内存子系统相关的参数，用于�
 
 使用了自定义参数BuildProfile并且编译器标红且构建失败，提示"Property xxx does not exist on type 'typeof BuildProfile'."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/kgWFqqdVQ7ORix-U1jEuUA/zh-cn_image_0000002821743563.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1FE343F5B062D4DD3A359DB2C393344D84B9F3BEE4ECAFDA6C2F309D31C409E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/9fsAbZfsTYqqKFKEHKauAw/zh-cn_image_0000002821743563.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD473B0131DD8726F5DC2913565C0873605A941681F0D1AD4DC221F6E984D94E)
 
 **处理措施**
 
@@ -816,7 +816,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 打包APP时，提示"input module releaseType is different"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/BVr2XtbQRoGVHqnkW4YvFw/zh-cn_image_0000002821743593.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0A365305E114313D825EBDE0843FFCBABF274A2B5F178F7C9F8C43F2CA826F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nV28L_ztSD2mAeUHYriKRQ/zh-cn_image_0000002821743593.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=0314041EC2CC405AB1E37F1CC4CDAA38FE53B1F3BFA4E1769A6AAE7E02EF92A2)
 
 **解决措施**
 
@@ -824,7 +824,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 该apiReleaseType字段由编译构建工具自动生成，保存在HAP/HSP包的module.json文件中。如下图所示，首先确认各模块间该字段是否一致，如果存在不一致的情况，需要将应用的各个模块，使用相同版本的SDK重新打包，然后打包APP。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/mXMTv-EjREW_QwrY_ND6vg/zh-cn_image_0000002792863666.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0D053CC9F864E716D40E88830FDA7FAFBAFFC84897CC7A8E7B64A8D8CEBA01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/LqTW_WvmQnOCLhvA7bK60A/zh-cn_image_0000002792863666.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC01639D23CCB3EDC3A3F26C69A915C653FA633CEEE871EBE566E8E4414493F)
 
 ## 构建报错"debug is different"
 
@@ -832,15 +832,15 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 打包APP时，提示"debug is different"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/tCMzxSUFTw2cEdznVLF8fw/zh-cn_image_0000002792863684.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=286407C97F70F3AD46541D0CD76CED436B5DA4371494CC7733297B4F6DAA22CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ijAZhpOsTT2LUNiuU-Q_UQ/zh-cn_image_0000002792863684.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD02211B50C37E7CB6158D6DE87FDE19145535A66C8DE4E1BD3AC70199091C5)
 
 **解决措施**
 
 根据报错日志的Warning信息所提示的模块名称，检查模块间的debug字段是否一致，尤其需要关注本地模块和外部引用模块之间是否一致。
 
-1. 该debug字段由编译构建工具自动生成，保存在HAP/HSP包的module.json文件中，如下图所示，首先确认各模块间该字段是否一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/XyRRaUDTRSCNlT_s9Jvx4g/zh-cn_image_0000002792863692.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2546FDA9CF140F84EABA1E6E5CA5CD6C3014E7A51CA3AFE19F53191934874AC)
+1. 该debug字段由编译构建工具自动生成，保存在HAP/HSP包的module.json文件中，如下图所示，首先确认各模块间该字段是否一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_SDID2WDRQycHDuMIozmAA/zh-cn_image_0000002792863692.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3754BA4AC800894C21ED6C36DE48BDB71BAC72958583A4274A439FE394EB8C)
 
-2. 编译工具根据设置的Build Mode选项生成debug标识，如图所示，可以通过此处进行设置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TcUxYqF_T1SwDlVzc_LBtA/zh-cn_image_0000002792863646.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D4D19BD42F4DF781E557D63DA40319A37B1F5245B3A6157142A409A2EC7A59)
+2. 编译工具根据设置的Build Mode选项生成debug标识，如图所示，可以通过此处进行设置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/2fIPjrpeRGGvyV6ie_wZmg/zh-cn_image_0000002792863646.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C86143997397D96E61E78BCE6E374DE78FDDFD111AD4D2E5701C5E45A84D03)
 
 ## 编译报错"Unknown resource name"
 
@@ -850,7 +850,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 工程中模块A引用了模块B，编译模块A时出现错误，提示"Unknown resource name 'xxxx'"，找不到模块B的资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/E3DvAOIaQJuPjqoSsHAT9g/zh-cn_image_0000002793023664.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D81C3D1CE6457C7BE2CCDB9BC34C08E1DB4B4C24F543126A33772F47DE1CC84 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JHi2K2GsQQuJyI3hlyl60A/zh-cn_image_0000002793023664.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE1AEF282A8C10A65E87088EFBD80904248652C068C8E502CF0E5C7001D6D46 "单击放大")
 
 **解决措施**
 
@@ -866,7 +866,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 引用模块的方式不对，如果引用的是一个其他模块的代码，也会报资源找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/WSvzI_02RXuhvX4d1L8gMA/zh-cn_image_0000002821743615.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A79FFF36EF1D1F6EA48EBD9AED169569FE7717BD959F73E615ED318F6CC277)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DTLx4G35S0OvRVsRUOSvXg/zh-cn_image_0000002793023646.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=244DB53118580E9C759FE56AB143D68054A51E30F8C0257394D6E221E7E921A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hjluJ4WSR8itLP9Giuu5BQ/zh-cn_image_0000002821743615.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=173D0679CF8801A1AB3721354522501149F814D9B9CBF0C3385B5B4E5F618D8B)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/EGGMLq6vQsqJjyUP0TJFWA/zh-cn_image_0000002793023646.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=836EC01C4894C19D591E71F3FBBC10EE4FF00874A71153D796C1D2BEDBEFFB62)
 
 **解决措施**
 
@@ -874,7 +874,7 @@ hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: java.io.IOException: Der
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/BvtUzW4RS4i4q5pRkjkEbg/zh-cn_image_0000002793023614.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=15BB60E895DD425629F25A1D94BC0C5C1F8D917EA38067296F01F79D1A9170CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8QWzUL3nTrKagAnQ5-5BeQ/zh-cn_image_0000002793023614.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=5998AD7416FD64FF258F089475668541AFA96EA3C4C4C52FEAD1DB4DD05C3F5B)
 
 * 场景三
 
@@ -892,7 +892,7 @@ HSP A申请了某个权限，这个权限进行了资源的引用，在所有依
 
 编译报错"Error: cJSON_Parse failed, please check the JSON file"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ov1Ai0UJQJ2--oUhtSyRmw/zh-cn_image_0000002793023642.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B489C83DDB4AEC93A2E340C46853DCE04E9C71042F421290E915F371CCDA23 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/wS40QcS2QCue76xwXxwN7w/zh-cn_image_0000002793023642.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89BDEEBFC4427C857E85B930C455654A87B680B0589C6B0232FF7670A450D23 "单击放大")
 
 **报错原因**
 
@@ -989,7 +989,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 
 编译报错"Error: the name 'XXX' can only contain [a-zA-Z0-9_]"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/pOkDwe32RBG5Nirbqxefow/zh-cn_image_0000002821823581.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02B39EBA8CF977DF7EEF84EB63DF89828BC8BA67DAE7E1A44ABDA4345684F9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/pt7l1w0KTcWclUoXJlhOFQ/zh-cn_image_0000002821823581.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3539EDAE6DCEF9537D4CF900E778D6333A692EE9DB7F392FE1C9588FE2332CDD)
 
 **解决措施**
 
@@ -1015,7 +1015,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 
 编译卡死，提示"The modules directory at "xxx/workspace/node_modules" will be removed and reinstalled from scratch. Proceed? (Y/n) > true"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/GztcxDQvSxycqbvBQQ5LXw/zh-cn_image_0000002821743595.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89104A2C464D4124006945DD84FED916B1F14EE50BF11E2E33122F53E686251)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rORk1mUwQJCbEoNVH_ArcQ/zh-cn_image_0000002821743595.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DD276F70B2D5E253F19773EEA47D699868612E2384399DAC6A3AB3089A2EAE7)
 
 **问题原因**
 
@@ -1032,7 +1032,7 @@ registry=https://repo.huaweicloud.com/repository/npm/
 
 动态调用类或接口的字段会导致编译报错：Indexed access is not supported for fields (arkts-no-props-by-index)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Z7BNk6CbR66NFHr8k1qKzw/zh-cn_image_0000002821823569.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F3048CE5BD91B58A3FB40D64830FBE48C0D499562A9F47572C35B32964D561F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/fcKPeufnTvupXo4oi9N_jw/zh-cn_image_0000002821823569.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=1480454E919FB82CA5DC91CF909E1A6C7303DDD0AF75ADB5C3B8EE7522FB4E93 "单击放大")
 
 **解决措施**
 
@@ -1050,7 +1050,7 @@ getValue(breakpoint: string): T {
 
 在不同的文件中声明相同变量、interface、enum等类型，DevEco Studio不报错，但编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/f1P-b6UZSRSwc749DTg1-A/zh-cn_image_0000002821743575.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FABD79BF9099F2656150A463D811EAEC14EC4C666083F856B8092C9098F8E43 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GYB1tEy7TMm5pz6kC-tjWA/zh-cn_image_0000002821743575.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B83953541D08220B656E4D1923E6971CAFE1BFB570EECCA4A381FFFAECC50E45 "单击放大")
 
 **解决措施**
 

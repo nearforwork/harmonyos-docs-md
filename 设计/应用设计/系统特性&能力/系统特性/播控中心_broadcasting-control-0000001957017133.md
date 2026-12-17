@@ -6,9 +6,9 @@
 
 媒体播控可用于音乐、视频播放，直播，听书，网页流媒体播放等多种场景，并在不同场景下针对性地提供不同功能与统一的界面体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/9BH5bvniQHWe_ISagpPjqQ/zh-cn_image_0000002563405031.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=D488F7FBD4A85F9F62F17DF8C98C3070765AFF329A4661056969DB5B13EFA170 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/9BH5bvniQHWe_ISagpPjqQ/zh-cn_image_0000002563405031.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4E33E6E590B5DF79690EA357B69526E73FAA2679095A1CB0AB49EBE2C1F2A5E "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8HR0HylXTdCjxOe9mmtpEg/zh-cn_image_0000002532405354.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD4D55B8EB8CC1E4218C5FFC8CBD3208CD446AF7352C01C9D28EDEDBA659C26 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8HR0HylXTdCjxOe9mmtpEg/zh-cn_image_0000002532405354.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16879F6E829A4236D3FBD55F10F697EA25CFF49B299E5FC28A2B27C7F1BD5B0 "点击放大")
 
 ### 媒体播控设计原则
 
@@ -19,7 +19,7 @@
 
 播控卡片模板由媒体信息和播控功能两类内容组成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/L0rKUeTPQ8e4EviuDH3VLQ/zh-cn_image_0000002538047060.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C731D8533A6CF8100560A71A7B6313598E1B8E780993D136186683F4104F419 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/L0rKUeTPQ8e4EviuDH3VLQ/zh-cn_image_0000002538047060.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6484806072F3E899B3B246A4D3D86D550A2B98729964A0CAF31633A30928B991 "点击放大")
 
 **媒体信息**
 
@@ -67,7 +67,7 @@
 
 副标题用于显示媒体内容的辅助信息，如歌曲的歌手名、影片的发布者信息、剧集/综艺节目的选集信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mBFI6E0CQLGvfshwIaJh8A/zh-cn_image_0000002563405295.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA15373A413C66366CFC608A67990DC594A1FB69BFA52762453E3CD2F49F7FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mBFI6E0CQLGvfshwIaJh8A/zh-cn_image_0000002563405295.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6525CD43AE15172406252F14476CB4BC800B0DE2B1E07FFEF75BCE98AE7BF388 "点击放大")
 
 副标题区域在一定条件下，可以实时显示歌词信息，详见下一节 "歌词"。
 
@@ -79,7 +79,7 @@
 
 歌词以句为单位显示，单句歌词的字符超长时，可以在副标题区域从右向左滚动显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/HBi-DAE9QQ-eUwei33UtVw/zh-cn_image_0000002532405444.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=76545C917ADCC9FB6BB0C3EB3AB4621FC96191AB2040EF559F7B13F9AEFF36D1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/HBi-DAE9QQ-eUwei33UtVw/zh-cn_image_0000002532405444.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C93275B4AC589DB8D6F54DD4882A507F99917C9C089BB361031EA3A74AFAD21 "点击放大")
 
 歌曲暂停播放后，保持当前歌词显示位置。
 
@@ -91,7 +91,7 @@
 
 音乐类媒体内容应提供比例为 1:1 的方形封面图片，建议分辨率为 800px * 800px（如果应用提供的图片分辨率更大，将被压缩到 800px * 800px 显示），最小分辨率是 300px * 300px。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/i6Xawdh9Rv27g-fzAqEp4g/zh-cn_image_0000002532565398.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4E92263A4E14D55338C7E4595800DEE1A31BEE0FEE0DEFBB94CD447E497310 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/i6Xawdh9Rv27g-fzAqEp4g/zh-cn_image_0000002532565398.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DED65279DBA27DEF3B0274800D8937A83C5041642B55C4238CA69C833D9A8EE "点击放大")
 
 ### 资源标签
 
@@ -103,7 +103,7 @@
 
 资源标签除AudioVivid 为预置图标外，其他常见标签及自定义标签均以文本格式显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/ZTGp104ARimq3gFpn2g1Og/zh-cn_image_0000002563685537.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=5781F90CCCC00D2CAD00A0EB413557C9A9392808EC2BF7E0DFAD6BFCA246A44C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/ZTGp104ARimq3gFpn2g1Og/zh-cn_image_0000002563685537.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAC5D4D56AAB5247B58A12F18145799F3AB480D7FF0FE82CF2AD2AAFFEE199B "点击放大")
 
 **资源标签显示优先级**
 
@@ -127,7 +127,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 
 用户如未开启 "播控推荐服务"，歌单列表仅展示 "最近播放"。播控会记录用户播放过的音频内容所属的歌单信息。如果多个音频内容同属一个歌单，则只记录为一个歌单信息。最多可展示 4 个最近播放的歌单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/W0dmTQpeQgqsaar4R0Cfhg/zh-cn_image_0000002569046565.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B84EA5039E53F07E7CA902ABD8421C100BB6AB50FF845B882EFC049CF82A177 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/W0dmTQpeQgqsaar4R0Cfhg/zh-cn_image_0000002569046565.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0488CEB08452B9539BB2220427A20DA3FAEF5472B7996E22FA2C37E0633C734 "点击放大")
 
 如果用户开启了 "播控推荐服务"，歌单列表展示 "为你推荐"。最多可展示 8 个基于算法推荐的歌单。
 
@@ -143,7 +143,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 
 快进快退可以分别选用不同的时长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JuvhVi5zQFGc-oKsRP_Hgg/zh-cn_image_0000002531850256.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1566F6DB499AB414A7F9D1661CEF01B68821E8CAF69FB1D9473BBE7B6D31C58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JuvhVi5zQFGc-oKsRP_Hgg/zh-cn_image_0000002531850256.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DC17E0DB39E4A4AB38E9407ED52F762AFCCE0995367CC57B79BEF27551045E)
 
 ### 切换播放模式
 
@@ -155,7 +155,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 
 如应用不支持上述播放模式中的3或4项，播控将置灰此按钮，用户无法点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aZ-XaxwFRlGUjkOh8ll_Uw/zh-cn_image_0000001930017878.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4091898591DF72C439D1728B6C96F53A4924D29A2E6F54AE06E8FDA8C929C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/aZ-XaxwFRlGUjkOh8ll_Uw/zh-cn_image_0000001930017878.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EC93899D5667C7DD3F6DAD0288408CC5137EFBB9A1244C5ACBDF4CCCD402B21 "点击放大")
 
 ### 播放进度
 
@@ -163,7 +163,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 
 播放进度需要显示的时间信息有：总时长（最大 999min59s）、当前播放时间（最大999min59s）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/zmT-4ODhSoudom_65YdDWQ/zh-cn_image_0000002562610503.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD7A9DB0F0DFBAF0FD4E7CAF84D173C38533EFCEB7C3D01AC24876806B0931C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/zmT-4ODhSoudom_65YdDWQ/zh-cn_image_0000002562610503.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=849C6D6ECB66213D6CDB5B1816647E09450625C8D6ABD106E3C1D133E63770AE)
 
 **交互规则**
 
@@ -177,7 +177,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 
 如果这三项基础功能按钮也不支持（例如直播场景无法暂停，某些播单没有上下首），则将不可用的基础播控功能置灰。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/v7yQYMToSfG6tWdr5IaQeg/zh-cn_image_0000002563405339.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=4497E6B5246F9EDF607B43CF9EBD6426B2A054F52F6D6ED8DD9A0425AAF419D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/v7yQYMToSfG6tWdr5IaQeg/zh-cn_image_0000002563405339.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6A2EF5E93B2D00749F80EB9154153FE6967A41A135D70445651DA8D82F0F20 "点击放大")
 
 ### 播控场景及模板规格
 
@@ -191,7 +191,7 @@ AudioVivid ＞ Hi-Res ＞ 其他自定义标签
 |通知中心、锁屏|通知卡片|媒体标题；封面图片；资源标签；播放/暂停；上一首/下一首；快进/快退；切换播放模式；进度条；投播|  |
 |锁屏（沉浸模式）|大卡片|同 "大卡片"，但不显示音量条|  |
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z7gIxmRbREKdh2kDCy5oQA/zh-cn_image_0000002538763206.png?HW-CC-KV=V1&HW-CC-Date=20261216T115330Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD042C13D0563F1323E5F31717DA110645FD91131D305EC9929B474F39E4D06 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Z7gIxmRbREKdh2kDCy5oQA/zh-cn_image_0000002538763206.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8F2C3D4F9EC60B26C5B6C5BE81515AE3009BD516E86A66543E277B14920174 "点击放大")
 
 开发相关描述请参阅[基础播控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/basic-playback-control)文档。
 

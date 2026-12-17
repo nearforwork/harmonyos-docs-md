@@ -75,26 +75,26 @@ DevEco Studio提供Hot Reload（热重载）能力，支持开发者在真机或
 * **Enable hot restart**：开启热重启。
 * **Enable Apply Changes**：开启Apply Changes。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/geNZOOu3Tiy395eQrJRQsQ/zh-cn_image_0000002792862724.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=0824B8F2081B38F808EBAA9274AF92C7AA16BFD907955CFBB61DB9C7C3E2FCF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/dkdtTFsES3a1Ade3SgO5ug/zh-cn_image_0000002792862724.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED2F64C6E7B17497F792633335CCA02C0A06B2CD32594DD996AB13D8C7B6475)
 
 ## 操作步骤
 
 1. 连接真机设备或模拟器。
-2. 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XU0Q-YU9TP2OpcwQU_609Q/zh-cn_image_0000002821822635.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B598C96F41DBFEAE58A9FE0BEA1D9CA4CE5AB0E7378E9358BE32A901E8477F)。
+2. 在下拉菜单中，将运行/调试配置切换为Hot Reload的配置![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JdlbzXNXTFq3Tpa0BV3yyA/zh-cn_image_0000002821822635.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE951FCFCC28E47BE2FFB514C0DE37341809961B474EE7904C88CDF4A5435FF0)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/KN0LdI8HRjK9HIPYCAvIHQ/zh-cn_image_0000002821742633.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30155C78F781149C7CC3E0AE32B030724632E9A972F3A0EFBA3AD0FBC7A7989)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/pPc5nUHPSRS-vKgX0nxm3g/zh-cn_image_0000002821742633.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=5951CECC907ECA107CD9DAA343F8D2C4E9B897C86B32BC388824EC7AD8007DF5)
 
 3. 运行/调试应用，请参考[使用本地真机运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device)或[使用模拟器运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-emulator)。
 4. 修改代码后，可以通过如下操作，查看设备上修改后的显示效果。
 
-   * 方式一：点击Hot Reload![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/40lylX6oTe-u8sdgNMRNjg/zh-cn_image_0000002793022694.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD19B262C4B390E263F1994B75DECFD611C6AB09CCB4DFD1E2B186EFDC5C0070)按钮：
+   * 方式一：点击Hot Reload![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/K6z9x4zyRoWdBHGPQu5ZXg/zh-cn_image_0000002793022694.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=650802F8C8415537F202AB52980024A5AF0BBE3A8CF5820328A0BB2704B96A25)按钮：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q7G1g65vSIuAePf4CxfSVw/zh-cn_image_0000002821822633.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB830EB27034EB06F33CAE594C4A8CD890840E6B3F3CF32701B58C9CFEC16BCA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/pMAKYIgfS1SCsnOSdCEY2w/zh-cn_image_0000002821822633.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=F742D8BA8FD7C2E8EA34DCC35BB37B69813EE3893BDCA2FBD3982B71F6F08A54)
    * 方式二：通过快捷键方式触发Hot Reload：需要先在菜单栏点击**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ），选择**Tools > Actions on Save** ，勾选**Perform hot reload** ，点击**OK** 完成设置。修改代码后通过快捷键**Ctrl + S** 即可触发Hot Reload。
 
      方式二不支持Apply Changes，如需使用Apply Changes功能，请使用方式一。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zXUULvOEREq-GVe58xXJaA/zh-cn_image_0000002792862728.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04A7E08A542295815A471042E0CA4D7E1908689BD3188675DE1CC5EB611800B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/VvQPAukjQvqCQ6Z_ZZ6w0g/zh-cn_image_0000002792862728.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3416B0A5112C066669266DAA35E955C744E81572087771C9E680B5C8B2EB1D)
 
    成功执行热重载后，控制台会打印以下内容：
 

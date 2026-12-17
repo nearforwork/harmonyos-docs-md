@@ -11,9 +11,9 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要查看测试报告的项目。
 3. 在左侧导航栏选择"质量和运维 > 云测试"，进入云测试主界面。
-4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/IEyzQUl1RfW8elKRMWnTxA/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2A86740705DBEA690A822BBDE09E2D7435F42448536C33887C223C12F3704A)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
+4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/IEyzQUl1RfW8elKRMWnTxA/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E2F4AF1FDB186B1F7C0703DA6D65851EF1C95FFDCDBFCEBE305442ED666409)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Jb9LanXGQvaLs3E9ipOu3w/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9709BF4F6978C266BFDE44B9F71F3A983AE51F122DAEF9C7A40E5610420F5E53 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Jb9LanXGQvaLs3E9ipOu3w/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C759EAB65C9B8517BADD4E163DAAB7AAAA10F9FF690FE8D4B4EADF56B1A3D11C "点击放大")
 
 
 5. 在总览与测试专项区域，点击"性能"页签，可查看被测应用或元服务在性能方面的测试详情（包含测试总项、测试通过率、通过项、不通过项、警告项），以及问题类型、设备型号、系统版本、屏幕分辨率等分布情况。 性能测试支持的检测项和检测标准见下表。
@@ -37,18 +37,18 @@
    |内存占用（MB）|前台峰值|检测被测应用或元服务前台场景内存峰值占用情况。 建议应用在前台且亮屏使用过程中的内存占用应≤1500MB。|
    |内存占用（MB）|后台峰值|检测被测应用或元服务动态内存峰值占用情况。 建议应用完成操作后，各类应用在后台的内存占用峰值应≤800MB。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wDcj2yw8Shifo4_RB8dhHA/zh-cn_image_0000002748529357.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60069078FB8643E9907F872D986F6F9A8F12B128D03B673CA4AB5DEE53A19BD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/wDcj2yw8Shifo4_RB8dhHA/zh-cn_image_0000002748529357.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5ECBB012B7D7B6A6206D98F81A85392D81FA924DB52F2E3F5201C62F1E590EA "点击放大")
    > 说明
    >
    > 测试通过率的计算公式如下：
    >
    > 测试通过率 = 通过项/测试总项。其中，测试总项包括通过项、警告项和不通过项，测试结果表格中显示"--"的未检测项不计入测试总项。
-6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的性能问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/sB-H7XpiR6CDcMMiHa5olg/zh-cn_image_0000002718929530.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5794289E0D90334DDED59C71EFBDAC535AB853A83A031BE9E75AB5FF0ACB6033 "点击放大")
+6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的性能问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/sB-H7XpiR6CDcMMiHa5olg/zh-cn_image_0000002718929530.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF2862BD722922D5352790F8FCB2C9441FFBA08AA3C978A9501B08C6D9D15660 "点击放大")
 
-7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HnNvgd4OQB2goky-eFmXDQ/zh-cn_image_0000002719089454.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F630B0F9BE1F30E674E06FC05C73719D7AF9C4A5518E1B1FCB9D61E77A7E543D "点击放大")
+7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HnNvgd4OQB2goky-eFmXDQ/zh-cn_image_0000002719089454.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9B1E44C4483FAAE153BB3136C10FE790210DC15E8585EB3ECFB563CD01B771 "点击放大")
 
 8. 点击测试设备"操作"列的"查看详情"，将打开被测应用在这款机型上执行的测试详情。该测试报告详情中包含性能测试时间、测试时长、被测应用信息、运行被测应用的测试设备、测试结果等信息，同时重点提供测试发现的问题项、问题详情、问题描述和问题截图。 当检测到应用存在性能问题时，"问题详情"页签左侧会列出所有发现的错误及警告。点击这些错误或警告，可查看对应的问题描述和问题截图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/NDc6aNZaT9aR0NdSbhKGwg/zh-cn_image_0000002748609429.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FA635A7904137D0B940E912598712F7D06C09AFF8D4E18EC1FC98D28973F5D9 "点击放大")
-9. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Vt68Z-7YRty0t7r14QtLMQ/zh-cn_image_0000002748529101.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CEBE74A63D24430D1E120F42D31402F08DAB78B405B86AC50510B074F2F56FF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/NDc6aNZaT9aR0NdSbhKGwg/zh-cn_image_0000002748609429.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AE3A76BE999CD180828B5A6AE8367825332ADF19FA7EFD97B6D8104DC3727E2 "点击放大")
+9. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Vt68Z-7YRty0t7r14QtLMQ/zh-cn_image_0000002748529101.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6E21BDE32AD246F0324BC224437A9861007A52547421336AA485F9D71744C6 "点击放大")
 

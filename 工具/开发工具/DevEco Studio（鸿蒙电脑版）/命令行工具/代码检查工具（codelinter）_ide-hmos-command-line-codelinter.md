@@ -33,21 +33,21 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter // 进行codelinter检查
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/6-6CeS6ZQwSylape9-U1Rw/zh-cn_image_0000002798751018.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC62A818E99A1429744C0850FCBE6301A7E6F7E0436ED30171CD5EF97A04301 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/za65sQt8T-qiUsKmAz7D7Q/zh-cn_image_0000002810166990.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=32C505562BAD45B854DFEFF86E6EC63C150BF6ED80A6B5D886174160A406E5C9 "单击放大")
      2. 执行如下命令，指定codelinter检查所使用的code-linter.json5规则配置文件，并进行代码检查。
 
         ```screen
         codelinter -c filepath // 指定执行检查的规则配置文件位置
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/MnEKeTa9RBOnkmhLdGDdPA/zh-cn_image_0000002827190941.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCCA41D04747274E335A632213F8F7CE6F308DA6976BC1591092C714C00EC66 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/0lR_cO3FTF2H_BNh_6gQlA/zh-cn_image_0000002810326974.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC3BF9343707B0C4E984F3C99E80AB12EA0DCF570596064BF1B00DDE75AF23E "单击放大")
      3. 执行如下命令，对指定工程将根据指定的规则配置文件执行codelinter检查，并对部分支持修复的告警信息进行自动修复。
 
         ```screen
         codelinter -c filepath --fix // 对工程中的告警进行修复
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/k5wnDSl9S2Klwx0ldWIlQg/zh-cn_image_0000002827030985.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=460E386FD79B8461BF0DF96E1208DEC5CD76CB533CA88267A9946511820C5A49 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ZwvE-0JFT3qB_UhiNgLJLA/zh-cn_image_0000002838366907.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1FE49DC01A2961E13F6BD079728197CA923DE9BFD9B0F026199D750125FF5C "单击放大")
    * 在非工程根目录下使用命令行工具：
      1. 执行如下命令，指定需要进行检查的工程目录或文件路径。此时根据默认codelinter检查规则，对该工程中的TS/ArkTS文件进行代码检查。默认的规则清单可在检查完成后，根据命令行提示，查看相应位置的code-linter.json5文件。
 
@@ -55,33 +55,33 @@ dir：待检查的工程根目录；为可选参数，如不指定，默认为�
         codelinter dir [filepath] [dir1] // 指定执行检查的工程目录或文件路径。支持同时配置多个文件/文件夹路径。 filepath为待检查的文件所在位置，dir、dir1指定待检查的工程目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/uhmaJt_8SbOtT7A7ZO_gbg/zh-cn_image_0000002798591098.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB0FA6D4B5D2B809F1F4E01D47C7C23EB41284CB6383F367BAC7F05C919C14F "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_x7k2ePJS4WWs7PdeYzjPw/zh-cn_image_0000002838446917.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF7BCD955C539831DD80ABFD42E86AE6AC1D102A713CA31B610F0FC1B4479BE "单击放大")
      2. 在指定的工程目录下，根据指定的codelinter规则配置文件进行代码检查。
 
         ```screen
         codelinter -c filepath dir // filepath为指定的规则配置文件所在位置，dir指定执行检查的工程根目录
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/W32E1SncSTiL96nzIHU8Zw/zh-cn_image_0000002798591096.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF2847D1F84AF6F7310126A0E2C6BF7A3940072BF562BF4737E7018FFC096E4 "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/IqQRxNnxTTeQ-ea5ts3DTQ/zh-cn_image_0000002810166988.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=168ED34D83743F64EEAD293233C385F8C278AC476E66CF7415EA18E8ADE67FDF "单击放大")
      3. 执行如下命令，对指定工程重新执行codelinter检查，并对部分支持修复的告警进行自动修复。
 
         ```screen
         codelinter -c filepath dir --fix // 对指定工程中的告警进行修复。支持配置同时多个工程路径
         ```
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/vUgBpOEFTsOzKVi1w5cq4w/zh-cn_image_0000002827030989.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD8ADFDDE77A0AD87613C9C0344807CB09B1C7E7A53C21842D2760EFB31615DB "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/5QWMYYdfSeqs1Nnb-JWvoA/zh-cn_image_0000002810326976.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=714BAF46DEFA692B67C1579C180831590E0CFF89AA542DC912504A6937E4237F "单击放大")
 2. 如需指定检查结果输出格式（以json格式为例），执行如下指令。检查结果将在命令行窗口展示。
 
    ```screen
    codelinter [dir] -f json  //[dir]为待检查的工程根目录             
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/NIcPTHCESjCr-bUzFgVNKA/zh-cn_image_0000002798751016.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9F34A0859ADB1DA26EF6A87B3F1875AF406B011A869564D8D3E7FF9CFB2D83 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_TZzBP8LSAGr1ngQm9EQSQ/zh-cn_image_0000002810166986.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=73151F67156261B6ED1A27CEA813131560AA83A13522A866E711B03EA81C2343 "单击放大")
 3. 执行如下指令，指定代码检查输出格式及结果保存位置。检查结果不在命令行窗口打印，可在指定的文件存放路径下查看。
 
    ```screen
    codelinter [dir] -f json -o filepath2     // [dir]为待检查的工程根目录，filepath2为指定存放代码检查结果的文件路径           
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/U5SLoDLXQqqSdSrErAKujg/zh-cn_image_0000002827190945.png?HW-CC-KV=V1&HW-CC-Date=20261215T023605Z&HW-CC-Expire=31536000000&HW-CC-Sign=668422A26708C7661D477EFE0AD050F634FA49B1981DAE3E42F0A4DC1ACB8318 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/RGft3z38T8yOQlXXn9h4Xg/zh-cn_image_0000002810326972.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=1339D2C61E85C710D2D7BF733AB77FE54E922AF3D5569F97DE86811934BE2616 "单击放大")
 

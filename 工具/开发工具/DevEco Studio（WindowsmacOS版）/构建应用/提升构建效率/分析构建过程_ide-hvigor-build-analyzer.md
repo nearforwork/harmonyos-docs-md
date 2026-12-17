@@ -9,7 +9,7 @@ Build Analyzer会在每次构建应用时默认生成一份报告，并在Build 
 可以在构建完成后通过以下方式打开Build Analyzer窗口：
 
 * 点击菜单栏**Build > Build Analyzer**进行查看。
-* 在Build窗口中的Build Output页签，点击左侧边栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rqIPMiyWQPqbVd6nddM75Q/zh-cn_image_0000002821822459.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=02CF5EA0B22D2839E296E8DFFF91B22E3A28A968C3C2FF335542CEA64D0E497D)，打开Build Analyzer页签。
+* 在Build窗口中的Build Output页签，点击左侧边栏![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/CqDq3n2SSEGfblipVlEmgw/zh-cn_image_0000002821822459.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D94D5CFF54CA0094141E2168E6361BD861FED1066576D51446BF8A4193A9D9)，打开Build Analyzer页签。
 * 构建成功且使用构建分析能力时，在Build窗口Build Output页签下的日志下方点击链接，跳转至Build Analyzer页签。
 
 ## 查看构建历史记录
@@ -19,17 +19,17 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
 >
 > 本工程的构建历史数据保存在.hvigor/report目录下，超过10条记录后，最早的历史数据将会被自动清理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Mo-CYxikTT-7hQWWIxG7EQ/zh-cn_image_0000002792862556.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2DC3C3B82789C8F38E2B3347274E0501EFB08C14CED3D1FAD911549747965C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WhAwCgiLSlaOGswPM9WIoQ/zh-cn_image_0000002792862556.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9466FCA16B7067365FD996B3DE80B3D290A2C07C0EF13E93E80B5D1EC1E94D)
 
 ## 查看构建任务时间图谱
 
 完成构建后首次打开Build Analyzer 时，窗口会显示构建分析概览，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Px7oO9-WQWSBa8Gb464bTA/zh-cn_image_0000002792862550.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3140C59B8FBC6AC906E8003B9D047648D7A8AC89B2916ACAD71A7ACDBD05C8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/rAeYzkI7SUyeiOX4DPUkeQ/zh-cn_image_0000002792862550.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EBCDE988CFF176EE0A739E74C056E3A5F4DF63E7D4AEEC828212F718AEB987)
 
 如需查看构建任务时间图谱，请从下拉菜单中点击Tasks，默认进入时间图谱界面。该界面会分块显示构建历史记录、构建任务时长图谱、构建日志以及对应的日志详情信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/DPchnnHmTnK_h7vznZ-bKA/zh-cn_image_0000002821742465.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0EC8A816CA826D1B91A2E4ECE0F5D4D973A77FC4967E67BDCDB8E1CF1BB148D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/K7r9Q_JFRhmf0M7LnlSQUA/zh-cn_image_0000002821742465.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E234D8C7CB33DC04E550253009D54355228A8F069162AD34A92141DE4CC193AC)
 
 图谱中的构建任务展示按照各个任务总时长占比，以相对长度进行展示。可以对时间块进行缩小放大，查看具体的任务名称及耗时信息。
 
@@ -44,13 +44,13 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
 
 点击日志，可与上方图谱和右侧Details模块，进行联动显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/baZWGiA1T8qIHJEr7L4fvA/zh-cn_image_0000002821742469.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32E585F070E672697A914B4CDDFA18FB49D615CDEBAE24C3B174665D54F5144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Ti8G5VEvQz2da7OUqKSlug/zh-cn_image_0000002821742469.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDEB9D06F965B5139850946CA195CD0CA8CBB6C93775BD41ED7286E11AC7632D)
 
 ## 查看构建任务占比图谱
 
 如需查看决定构建时长的任务的占比细分数据，请点击概览页面上的**Common views into this build** 下方链接 ，您也可以从下拉菜单中选择**Tasks**并确认您要的任务分组类别。任务以模块、业务类别、Target以及同一模块下的Target、同一模块下的业务类别和同一Target下的业务类别进行分组。图表中任务按照时间占比从大到小排列，点击子任务可详细了解其执行情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DrqfFn4tRIqEJkk5j3qpEw/zh-cn_image_0000002792862560.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=50D2C8B8AFD859308957566FF43B2BA18CD1763D05ED46D2F4A26555C816F086)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/1U1vX7C5SgaYckDsFvphQg/zh-cn_image_0000002792862560.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0641F8BBF6FDA996233C4EC66BBB083341E894BEF3AA31B0CC82FCC6C479B9)
 > 说明
 >
 > 1. 由于并行线程的存在，分类任务计算时间可能会比实际总时间长；
@@ -63,13 +63,13 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
 
 点击概览页面上**Common views into this build** 下方的链接**Memory Usage During Build** ，也可以从下拉菜单中选择**Tasks** 和**Memory Usage**分组，查看内存消耗曲线图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jdCSf03ER1K0Z8kAthNwWg/zh-cn_image_0000002792862552.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=75930A1173555B8CD19DCD74FED44F894BF0E48787EE0E26F68399F0C6CFB614)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/6084ySp4RN6s4qW8M0v_9Q/zh-cn_image_0000002792862552.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=9918F62B3A3EC8B4681C7A153B0518FACE53E6B8BC5B90D9B1852F1EA6B39E22)
 
 ## 导出日志
 
 如需查看本次构建日志，您可以点击导出按钮进行日志导出。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/OIaOqZKaSWu4ggzb9Qo90w/zh-cn_image_0000002821822463.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=D655592AE1C507A612676C839C2C5C70980757A98942AB13C93799A6F07A75B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/g7ZgNarbSN2xMMOjJyz_EQ/zh-cn_image_0000002821822463.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B5172FFE3DA6CDE272D5DD6F4116DBA0658BD5176EF7F76C286CB4373E9210)
 
 导出内容有：
 
@@ -83,7 +83,7 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
 
 如需查看历史或其他工程的构建日志，您可以点击导入按钮导入report.json文件，导入的文件保存在工程.hvigor/report/upload目录下，导入后可在Build Analyzer左侧的Build History窗口中查看。upload目录下最多保存10条记录，超过10条记录后，最久的历史数据将会被自动清理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/u8y5R0xtSvejdWyKv02QJg/zh-cn_image_0000002793022528.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A116021D5D33CE52EB36D0EBD91C1D1CF63EC44CA178CE7B1AE0ECF13B18F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/n1QX-xp5QyCn2qswOvD9Wg/zh-cn_image_0000002793022528.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD4130FD160C97EDFB779C567FC8B1884B5A1EEA49B1D2092E447CC382C02B2)
 
 ## 设置构建分析模式
 
@@ -95,7 +95,7 @@ Build Analyzer左侧的Build History窗口中按时间顺序显示构建历史�
   * 模式选择为Ultrafine，即超精细化模式，与Advanced模式相比，在ArkTS编译阶段记录更详细的打点数据，但开启后可能导致编译构建时间更长。从DevEco Studio 6.0.0 Beta1版本开始支持。
 * 取消勾选，即为不记录该次构建数据，不进行分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/idTWDjQlS0aMyYyA_fajwQ/zh-cn_image_0000002793022522.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3C5E4E5AEE2C3C05B94A28F8295176981963A8CD240691232F911C8DC54093F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/XvWy36XFRWGaHF6zYKvAMQ/zh-cn_image_0000002793022522.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E9DAC80E2839D270C1A20E05321CF2D5FB4062610DF39E2855085385198B0C9)
 
 ## 生成构建可视化html文件
 

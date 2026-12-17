@@ -18,7 +18,7 @@
 
 员工到达考勤点设定的地理围栏范围后，在地图打卡页点击打卡按钮，应用单次定位当前位置并与围栏中心计算球面距离，落在半径内即完成打卡，页面同步展示当前位置与考勤点的实时距离。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/g96Es5zYTFu-minrjzK4TA/zh-cn_image_0000002795287736.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD075164CA1057C9340F07D2FE6783C83D0244E30A0E6743DBB8FB601A2B784 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/g96Es5zYTFu-minrjzK4TA/zh-cn_image_0000002795287736.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A400E41EEA6178E72DAD2F0883A257E1D0ADC39B83FBF726544E431C33A7ADD6 "点击放大")
 
 ### 实现原理
 
@@ -64,7 +64,7 @@ return failed;
 
 手机连接办公区指定的Wi-Fi后即可在Wi-Fi打卡页完成打卡。考勤点支持配置多个Wi-Fi白名单，连接其中任意一个均视为在岗；白名单在管理端按考勤点维护。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/d2LMhoc2RqaYPZ5TyIm9tA/zh-cn_image_0000002794608284.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=738DD1ADDF734A1EBA0AB629B7EAD2DE0A6184F1B2AD86A38F0FB98B4B1F42AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/d2LMhoc2RqaYPZ5TyIm9tA/zh-cn_image_0000002794608284.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F0531C795D3162406483E5C248E541B3BB3469F649A6FF24038730219D1BA7 "点击放大")
 
 ### 实现原理
 
@@ -131,7 +131,7 @@ public static verifyWifiCheckIn(point: AttendancePoint): CheckInVerifyResult {
 
 办公区部署蓝牙信标（iBeacon模式，固定位置周期广播自身标识），手机靠近信标即可打卡。应用只扫描广播、不与信标建立连接；匹配规则为广播负载命中考勤信标魔数或deviceId在白名单内，且信号强度（RSSI）达到阈值，避免隔墙或跨楼层误判。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/B5QRzSm7R3K-zNKEZYVU2w/zh-cn_image_0000002823729605.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEAE6766BE2275B8D452868684C7F81B831C829B512DD0F8EE5232261197FFFE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/B5QRzSm7R3K-zNKEZYVU2w/zh-cn_image_0000002823729605.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=737CA9E27E06D2621F3B71524ADFFE0D86DA43275A559EF588EB0CEBE8D4E460 "点击放大")
 
 ### 实现原理
 
@@ -199,7 +199,7 @@ RSSI阈值拦截了隔墙、跨楼层的弱信号误判；候选为空与信号�
 
 员工外出办公不在考勤点范围内时，可在外勤打卡面板现场拍照留证：拉起系统相机拍摄，完成后照片自动叠加水印（校准时间、所在位置、坐标、备注），提交后写入打卡记录并进入管理者的待确认列表；凭证照片可通过安全控件一键存入系统相册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/j-B97NMsTmqJhVPfg-4RxA/zh-cn_image_0000002794610718.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD11E19AF5C251894929221CE4CD286912B2F56DBCF47839A0CDFB06A780FFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/j-B97NMsTmqJhVPfg-4RxA/zh-cn_image_0000002794610718.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E070843E01C18CA8C4FC641391D1913D64DE6D518FFE29E035747F260C749E "点击放大")
 
 ### 实现原理
 
@@ -283,7 +283,7 @@ RSSI阈值拦截了隔墙、跨楼层的弱信号误判；候选为空与信号�
 
 管理端支持三种排班模式：固定班制（全员统一上下班时间）、弹性班制（窗口内打卡即正常）、班次排班（按日期为人员分配班次）。班次是带名称的工作时段，支持跨越午夜的夜班------结束时间小于开始时间即视为跨零点，时长按跨天计算；排班日历按日期落位班次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PMc3pPxfTdqhLJrFYGjkZg/zh-cn_image_0000002794611514.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=16CB66813A6AFA2D268A3A6D974849EDED03C293634E014FD280AA8E116E6AE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PMc3pPxfTdqhLJrFYGjkZg/zh-cn_image_0000002794611514.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=37329015FDAFFF1F465D8C24E4F1D732A51B9425B60A43135222D95B7E2561D9 "点击放大")
 
 ### 实现原理
 
@@ -324,7 +324,7 @@ export function shiftDurationMinutes(shift: Shift): number {
 
 考勤评估以天为单位：结合当日班次与节假日配置，自动给出正常、迟到、早退、缺卡、休息或假期状态；状态仅作反馈展示，不拦截打卡动作。迟到、早退、缺卡的判定规则与"首末记录映射"相关，外勤打卡豁免迟到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/krU31A-XT069raVax0GJyg/zh-cn_image_0000002823856865.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=014A15D5BF7ACD21AA39B619D4CCC3660EA30D61741E70932B4949D3A5C9C336 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/krU31A-XT069raVax0GJyg/zh-cn_image_0000002823856865.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=431D71EDEF22D281C2A5C42EE72741250802982F65B3C2B003D221ABB1140E14 "点击放大")
 
 ### 实现原理
 
@@ -378,7 +378,7 @@ const checkOutMiss: boolean = lastOut === undefined && (isPastDay || nowMin >= s
 
 临近上下班时间，系统发出到点提醒通知；员工点击通知直达打卡，无需进入页面即可完成打卡并收到结果回执通知，记录同步写入打卡列表。固定/弹性班制按周循环提醒，班次排班按日历提醒且夜班自动顺延次日。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/QQACfV_PQIKynpdopYWl7A/zh-cn_image_0000002795296920.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=64604FACD14D0AAD52388FA8B5F5E289FCF3E8AAEEC3ACDD357F05405012C6BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/QQACfV_PQIKynpdopYWl7A/zh-cn_image_0000002795296920.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C26A9B7206AE165F1D083B3D93DA6FA5F67B2E9D4B3EA47EE5CC237E52C64969 "点击放大")
 
 ### 实现原理
 

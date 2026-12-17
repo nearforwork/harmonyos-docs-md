@@ -11,7 +11,7 @@
 * 如您的应用不涉及收集用户的信息数据，请选择"否"。
 * 如您的应用涉及收集用户的信息数据，请选择"是"，并逐一完成每个场景下的数据项补充，您可在"关联到用户数据汇总"页签下查看您勾选的全部数据项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/zAOPyY8jSpyLy7u8GLyUBQ/zh-cn_image_0000002792301927.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC417D725DCDB93F611AC3269036513F25D7EEEB139B951510EBE7BFE14193E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/zAOPyY8jSpyLy7u8GLyUBQ/zh-cn_image_0000002792301927.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63A5661F83059F9A573CAD94DAC5ABED1FADF18F7DCF30B1810A948FAF312BB "点击放大")
 
 ## **应用上架时选择业务场景及数据**
 
@@ -127,7 +127,7 @@ b. 在您勾选的业务场景的对应页签下，可添加相关场景的数�
 
 在AppGallery客户端应用详情中，我们会向终端用户展示您提交的以下信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/mJzLmbGGRTuhJAtKhb7bbA/zh-cn_image_0000002540956454.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=442C1A4BE85F4869BC1074535FCFD4429930924A02E51B39CCD05A10E4EBD776 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/mJzLmbGGRTuhJAtKhb7bbA/zh-cn_image_0000002540956454.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4192DD5D581E94A1BAAABB0C886CE2DC11F26B6B9ACB5196E1160F103245D6D8 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/S12WPAMMQyqEa_GVLR3D_A/zh-cn_image_0000002535731528.png?HW-CC-KV=V1&HW-CC-Date=20261127T105031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0548FAF7FE72D3A87ED4757346A493358001D1D9FB65DBC61F2BF4F74B092E5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/S12WPAMMQyqEa_GVLR3D_A/zh-cn_image_0000002535731528.png?HW-CC-KV=V1&HW-CC-Date=20261217T004830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B331AC2AC5529BC94B31C97B865258C6BAA8F54A9EE03EEACFE1F7874E21B1B2 "点击放大")
 

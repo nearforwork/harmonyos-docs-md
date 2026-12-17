@@ -10,7 +10,7 @@
 
 操作日志中主要包含操作时间、日志级别、操作人id（userId）、终端IP（ip）、操作资源（resource）、操作方法名（event）以及操作结果（result），其文件保存个数最多为180个。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/CJUBSjuXSMe6xSEYymLr8g/zh-cn_image_0000002793023524.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BFFEEE60A1E634753A0610FB64390E5A168F91C3CCF50DFF2EAA211C5B656C3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/nKCfwVkvQhObPVl0-4Jb7Q/zh-cn_image_0000002793023524.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A65325324B13259256D4FBC354B2B3E23F51FABFD0DAAB757844FD53CA31F9 "单击放大")
 
 > 说明
 >
@@ -49,7 +49,7 @@
 
 运行日志中主要包含操作时间、日志级别以及日志信息，其文件保存个数最多为30个。运行日志定义了日志级别：all，trace，debug，info，warn，error，fatal，mark和off。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/hQ80yPBSRUOAMfrUG71nVA/zh-cn_image_0000002792863552.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F1CDCBBAEDF89B82866EBA6A7EF98D913F75814C6C1686C257D0CFFE32E0DC9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/oemXIVcrQBOvKjETK3ouTA/zh-cn_image_0000002792863552.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C7D18E92483EF5BE57752B488C38EFB8696DD428AC0012E6DA9F62C03595AE "单击放大")
 
 ## 运行错误日志 - repoError.log
 

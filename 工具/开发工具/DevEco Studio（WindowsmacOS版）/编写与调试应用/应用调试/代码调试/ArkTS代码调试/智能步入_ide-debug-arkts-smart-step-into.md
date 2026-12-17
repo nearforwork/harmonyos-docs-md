@@ -4,23 +4,23 @@
 
 ## 智能步入
 
-1. 启动调试，如果断点所在的一行内存在多个方法调用，可以通过点击调试窗口的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/kplhVNx7QnOW2EJFC1i0dQ/zh-cn_image_0000002793023848.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B7E6BC8F7EF9C727476D323AE9227F6CFBF74D7700A92C529300CCD617A92A)按钮或快捷键Shift + F7高亮展示可步入的函数。
+1. 启动调试，如果断点所在的一行内存在多个方法调用，可以通过点击调试窗口的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/jnOL0YZaTiepxKpt6r5hxg/zh-cn_image_0000002793023848.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB198FD045DF9DD79D1E85DE323A9E92BDDDAB96F12BADE60105761AC72C4B68)按钮或快捷键Shift + F7高亮展示可步入的函数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ZlvRHDutQW23JBnEI2-2gg/zh-cn_image_0000002793023850.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA263FA376BDC9DB5007D9E39BB7BACDEC08D2B66FAF7090876BD98E894ABE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/nYIma4FOT32Q5fiAI9DlMw/zh-cn_image_0000002793023850.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD1BB5DF4B061B5E18BF567198BEFFA354514481D4C09BED11696825CCB25F35)
 
 2. 点击其中一个函数即可步入。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/FrKwxcF9SQ6TNvR-eD36rA/zh-cn_image_0000002821743789.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A6BC25D3CA3E697358F48855EDFA5CEC19F82471605F9AFFB3A939161A85F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0Z9SDTUOQy2cbyfo5YuJtw/zh-cn_image_0000002821743789.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F5ADF2CF616B34C9224E1DA15F7EBED4A1B5DE0BFF6F53E2D3F9DE90B1926F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GGhwYWIoT3mAPr4yP72v8Q/zh-cn_image_0000002792863890.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=E309D0D4D9050C596F21242F8E3F80C6E83954888A49D986A2B35DE42C70A043)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/-Om6jpsUTUmuOqv7Se1lrg/zh-cn_image_0000002792863890.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=1598ECEA0BB76FB8F452720C10925810CAD26C1D36EEF4E21E7BF12A88AC20F4)
 
 ## 过滤脚本文件
 
 1. 点击**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**>** **Build, Execution, Deployment > Debugger > Stepping** ，勾选**Do not step into ArkTS scripts**， 可在调试时禁止智能步入某些脚本。使用工具栏按钮管理要跳过的脚本列表。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/SWu6kqMfQdm0sCKUNi19EQ/zh-cn_image_0000002821823797.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7ED92B34807617A1D72C1ED9AD2638389B3C0BC653D8C48C3E4DAC4DD16D06B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/b1EvM35NR4er3IYyVEpKtA/zh-cn_image_0000002821823797.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=361F2DB1F9D727A79506DE81ED739A807B05D653ABB8DAB71C26D5B709522294)
 
 2. 单击 **+**按钮可添加新的脚本过滤器。在打开的对话框中，输入要跳过的文件名称或使用通配符。例如，如果要始终跳过 JavaScript文件，请输入 *.js。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/A9cLSHV-TSGwyfDknHh1SA/zh-cn_image_0000002821823801.png?HW-CC-KV=V1&HW-CC-Date=20261215T023604Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B36D7D183BD0B580C1109B8D41A032735334F42495D61D20538CFC0C9E08911)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/vFyTahROSLuHGfeFcZBAbg/zh-cn_image_0000002821823801.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=28E016255E3FAF4842A884DCBA53BB56A577CCF93E9B8F669F4670892F2B3633)
 

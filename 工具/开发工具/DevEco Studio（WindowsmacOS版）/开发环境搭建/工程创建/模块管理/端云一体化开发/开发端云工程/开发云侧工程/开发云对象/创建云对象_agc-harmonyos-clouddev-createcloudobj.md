@@ -2,11 +2,11 @@
 
 首先您需要在云侧工程下创建云对象。
 
-1. 右击"cloudfunctions"目录，选择"New > Cloud Function"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/rMwl292GR72OqsBVIrLfpQ/zh-cn_image_0000002383015456.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED47E9D6A7346BA21A97E89ECA125B79BBBDE0DD85FBAE12A24D4F821627828E)
+1. 右击"cloudfunctions"目录，选择"New > Cloud Function"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/yfOqAJXmQxOICLF1zKle6w/zh-cn_image_0000002383015456.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3453FF6B371419C574C96E93A6C0D14581C05E62218A1F47488173D003FBE7A)
 
 2. 在"Select the Cloud Function Type"栏选择"Cloud Object"，输入云对象名称（如"my-cloud-object"），点击"OK"。 与云函数名一样，云对象名称长度2-63个字符，仅支持小写英文字母、数字、中划线（-），首字符必须为小写字母，结尾不能为中划线（-）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/yZPLrxNxRHuhC3nrEPhw3w/zh-cn_image_0000002179498304.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCA92F6DDD92BA71460461893F8B4C22B754EEBB12EF568576F7493767F9CD43)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JT-k1mhaS0qRxI-VUF_ECw/zh-cn_image_0000002179498304.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B70509BEBE8AB83C51D6FC616ABD302BB4F242C7138000D585F2DEC0D490E7F)
 
    "cloudfunctions"目录下生成新建的云对象目录，目录下主要包含如下文件：
    * 云对象配置文件"function-config.json"：包含handler、触发器等信息。
@@ -18,9 +18,9 @@
      >
      > 云对象的配置文件"function-config.json"不建议手动修改，否则将导致云对象部署失败或其它错误。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/o-5pwHuaQK6nTeboYYFs2g/zh-cn_image_0000002214858949.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23C50001360AB7DDB9A313219E48FE6B127D8F7A3ADD2C01B7487945C35E6FF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/T-rkG18AQp2foKjffngbXg/zh-cn_image_0000002214858949.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=79DFC1D3E55655480C8BE57B361F3828AED9F881A81B5711270136E884A9697D)
    * 云对象入口文件"*xxx* .ts"（如"myCloudObject.ts"）：在此文件中编写云对象代码。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/PsIcbFBHQDWnB-7KiMKJug/zh-cn_image_0000002214704565.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8F2D58957444BF09C520E8DA61A27CEA8A29F9CA66A04C138DDEDB0ABC5AD8A)
-   * 云对象依赖配置文件"package.json"：在此文件中添加依赖。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/uC133Sw4T5KKmS7OuVpIlw/zh-cn_image_0000002179338620.png?HW-CC-KV=V1&HW-CC-Date=20261215T023602Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDBA35BBA22D2F58A5E599C57B20B9107F2EA70019EDFDC484B2FE2B13E71CC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/gmKEZp23TRGjrJnBMVRClA/zh-cn_image_0000002214704565.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=6173A0EC3E0BDD131E1787E5CA2354D16D2D38F2F9C907BB59951271DB46505C)
+   * 云对象依赖配置文件"package.json"：在此文件中添加依赖。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/W9IUovZxS7qs9ucMbMtUVw/zh-cn_image_0000002179338620.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5BA8E1D80475E6C9D2CCA5FFB10CFD45C4FE64B029805090C73B26A520C2E06)
 

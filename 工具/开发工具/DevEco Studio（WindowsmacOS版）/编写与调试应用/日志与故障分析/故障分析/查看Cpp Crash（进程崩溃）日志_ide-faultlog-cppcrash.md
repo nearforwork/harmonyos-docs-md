@@ -4,14 +4,14 @@
 
 1. 打开FaultLog窗口，双击cppcrash日志，**Fault Info** 右侧会出现**Fault Analysis** 页签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/umDn7VEISZmJhIA9zVf5cA/zh-cn_image_0000002792862836.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=1755298086B8C163ED09FA8ED2061DE1447FB0015985149CF7A79BDDD69A4158)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/KaKqwdiwTu65wm-3vLJ8Mg/zh-cn_image_0000002792862836.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8574B0DD3074C645CD69FFAC69D76136596178EB5E646B083BFF87DE5E89058)
 2. 点击**Fault Analysis** 页签，会展示结构化的日志信息。
    * 页面上方的字段对应了FaultLog中的字段，具体对应关系请参考[字段说明](#section4735122283511)。
    * 页面下方包含Stacks和Logs两个页签。
      * **Stacks** ：展示线程的堆栈信息，具体请参考[查看堆栈信息](#section145813141354)。
      * **Logs** ：展示FaultLog中的HiLog日志，具体请参考[查看HiLog日志](#section656352444818)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/X8FIjrHfRbifpyC64pgMIg/zh-cn_image_0000002792862832.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=B38DC6039BE1F3060B53232179108F86F8FE02997E1665FBED65B3D887304770 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ZCoS1QvtSVOO1q3FIMXX3w/zh-cn_image_0000002792862832.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A7104D6B3F685A43B348B223C1D553E650FBA0D715088C515E5E1AFAAB6090 "单击放大")
 
 ## 字段说明
 
@@ -35,7 +35,7 @@
 
 Stacks页面包含了FaultLog中的堆栈信息，并以线程为单元进行折叠，点击展开按钮，可以展开对应线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ClqyjeV5TKq1yMUpdTg9YQ/zh-cn_image_0000002821822739.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E03F7012BE93BA5B0B9642046ACE97666BC7788C42E1BA020CB332E84622E21 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/mGIiDRobSouBuY_iPgcrTg/zh-cn_image_0000002821822739.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7CFBACCF0005D92BE73949266B974F2A3CD97BB111B537451272C68DB8BC71 "单击放大")
 
 图中标注1的勾选框是展开应用堆栈，标注2的勾选框是展开系统堆栈，两个勾选框一共组成了四种状态，具体如下表。
 
@@ -51,5 +51,5 @@ Stacks页面包含了FaultLog中的堆栈信息，并以线程为单元进行折
 
 Logs页面展示了FaultLog中的HiLog日志，支持日志级别的过滤和搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LPxRAUNAQySGgqegKwBbfA/zh-cn_image_0000002821742743.png?HW-CC-KV=V1&HW-CC-Date=20261215T023603Z&HW-CC-Expire=31536000000&HW-CC-Sign=70ECDFAFA42DEB953BE07EFE3F90D659FB81F7D53532CCCBD04553650A77A191 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/cblPzOEjQEC2ijE_u646pg/zh-cn_image_0000002821742743.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF317547705D21381C7B9F75EA71052C561C4BF13B457E98B1AE2C94389113AF "单击放大")
 

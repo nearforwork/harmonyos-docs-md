@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下面是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SxK1_qVfSR2GURgEkaQoVA/zh-cn_image_0000002832333961.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C885D952A2326708A8FCD88409A9F2E504EE883142CB9E5BD10A3D078EDD35BC "单击放大")|
+|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下面是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SxK1_qVfSR2GURgEkaQoVA/zh-cn_image_0000002832333961.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8226D9CE314A4636656133AD146C69456A2CD567A202B8F86459DC38E4DF2F "单击放大")|
 
 ## 应用架构设计
 
@@ -43,7 +43,7 @@
 
 **图1**软件视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-Dn3lu_-Sa-R08fj9-CkFw/zh-cn_image_0000002832336433.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE38BE57E0391E84DC6B3CEA9445C97E0C610ABF623F2CE26174F7CB4C0F241 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-Dn3lu_-Sa-R08fj9-CkFw/zh-cn_image_0000002832336433.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C43CE61C27A6160AC3413B068B173523F8ECA5D6BA20696DBAE42DC936D5C886 "单击放大")
 
 ### 逻辑视图设计
 
@@ -51,7 +51,7 @@
 
 **图2**逻辑视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSX00Ac7RA-e0qERweuW1Q/zh-cn_image_0000002832256741.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5250F8A8895B929035D405F32334074357672070D0A39445F6AEC6B718EA31 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSX00Ac7RA-e0qERweuW1Q/zh-cn_image_0000002832256741.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=392D3BBFBC591C0D65B4C47EF8DC33ED3F6F656D9D14A9A7C81A65EDD4364FD4 "单击放大")
 
 ## 公共关键技术方案
 
@@ -67,7 +67,7 @@
 
 **图3**上拉加载下拉刷新效果示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/iNFnyNn3SVCunwbL7gYc6Q/zh-cn_image_0000002832259253.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C80631608D28745E712DF93A3E471D5DFDC18BAA9712D2E01D3EC177175D7F0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/iNFnyNn3SVCunwbL7gYc6Q/zh-cn_image_0000002832259253.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B39D2346E1046EB9D84547DD44F925EDB0066DB63C449B5E9AAA999C74DEAB6 "单击放大")
 
 **方案设计**
 
@@ -86,7 +86,7 @@
 
 **图4**首页feed流效果示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4o9hmuOSa-0JFvfR7TaMQ/zh-cn_image_0000002804101814.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2A4D09C236AC9240689E1B0F77F73A3C1EFB20DE1351A6030E674434678850D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4o9hmuOSa-0JFvfR7TaMQ/zh-cn_image_0000002804101814.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCBD4C333C69431CB51E334C84FFC27A1133FA0436A8ECEB404CE3BFD49B7B0B "单击放大")
 
 **方案设计**
 
@@ -114,7 +114,7 @@
 
 **图5**新闻资讯语音播报示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PgZvnMZOT96a4B7k-EU2sQ/zh-cn_image_0000002803943628.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E57F1CC38DE6080F89B6B231C65B514E8FE4DAFAA057F74A785ACE1D51F34D0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PgZvnMZOT96a4B7k-EU2sQ/zh-cn_image_0000002803943628.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22E9D049A7A0FD14B4856F118BC83CC10F554314B2BBA32ECB8487BCCE3FEAD "单击放大")
 
 **代码参考**
 
