@@ -14,7 +14,7 @@ const BUILD_MODE_NAME: string = BuildProfile.BUILD_MODE_NAME;
 const DEBUG: boolean = BuildProfile.DEBUG;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/b-ZFAEY3QJqWCh8GwXUJSg/zh-cn_image_0000002654837847.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB0ECDE3E9651F71A46A61413C9ABB2052DB16C9C34777C2F04B3598F0BFFDB0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/b-ZFAEY3QJqWCh8GwXUJSg/zh-cn_image_0000002654837847.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=84EC690116CA7792525D383EBC93BF63E859370AE516C03C42D03658369E56AB "点击放大")
 
 **参考链接**
 

@@ -89,7 +89,7 @@
 
    说明3：由于fd被double-close触发fdsan检测，代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/xsJXN3PWT4KL9vTqm-Vd8A/zh-cn_image_0000002835942819.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0AD8621B692DEE1EF52DB1B7C6EA65C763B45585C1E2DA6FD9A093871399AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/KU8zlpqET7uMxczkITaJyA/zh-cn_image_0000002838671151.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E1B2681752516B56F9B4FA6EBFB2B1EE3A4246594B7E56B7B09EF744DBBD068)
 
 **问题结论与总结**
 

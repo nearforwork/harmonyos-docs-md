@@ -6,7 +6,7 @@ Swiper组件在滑动时只能一次滚动一页，在需要一次滑动多个�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/EVrF70jERCKb5O4p3Rz31w/zh-cn_image_0000002658845805.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4468D98A402028A6ECFE9687AD20C15FC1863E5823A79C51CD66E6FC6E1E68EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/EVrF70jERCKb5O4p3Rz31w/zh-cn_image_0000002658845805.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=E37DBD6D97150D71C53B19DCCFD5AB08BBD08B0F4C1BCE0340FE8F2C1825DE35 "点击放大")
 
 ## 背景知识
 

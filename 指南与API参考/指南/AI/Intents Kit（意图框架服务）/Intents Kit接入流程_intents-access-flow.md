@@ -1,30 +1,30 @@
 # Intents Kit接入流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/tzp9IIowRpeJfEsZOJJ7DQ/zh-cn_image_0000002834386531.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF3C318E242AC3B3664A5F49C07CA9207B94768FB4D874791B13D430C7A9B6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VGp4YyguQZeYkcaMAUKsvw/zh-cn_image_0000002810365308.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED02BF09D4EC7B5C8BA44B48920510F6C90BD31D0DBDA4C85F900636A2F08FCC)
 
 **阶段一：意向**
 
 |**任务**|**任务描述**|**示例**|**指导文档**|
-|:-------|:----------------------------------------------------------------------------------------|:--------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------|
-|选择特性确定意图|开发者根据想达成的用户体验，确定好涉及的系统入口和特性类型，基于已发布的特性列表选择需实现的意图。如果已发布的特性列表中没能找到合适的意图，则只需要确定好系统入口和特性类型即可。|开发者想实现"歌曲续听推荐"的特性，根据智慧分发特性的场景描述，该特性属于小艺建议系统入口下的习惯推荐特性类型，需要实现"播放歌曲"意图。|[歌曲续听推荐](https://developer.huawei.com/consumer/cn/doc/service/intents-ai-distribution-characteristic-0000001901922213)|
+|:-------|:----------------------------------------------------------------------------------------|:--------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------|
+|选择特性确定意图|开发者根据想达成的用户体验，确定好涉及的系统入口和特性类型，基于已发布的特性列表选择需实现的意图。如果已发布的特性列表中没能找到合适的意图，则只需要确定好系统入口和特性类型即可。|开发者想实现"歌曲续听推荐"的特性，根据智慧分发特性的场景描述，该特性属于小艺建议系统入口下的习惯推荐特性类型，需要实现"播放歌曲"意图。|[歌曲续听推荐](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-ai-distribution-characteristic-0000002733287140)|
 |能力申请|确定好特性后，开发者在AppGallery Connect平台上提交对应特性类型的能力申请。|见下文图示。|/|
 
 **能力申请步骤**
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，选择"开发与服务"，在项目列表选择项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/3Y9HDnFuRt636wprV3QuAQ/zh-cn_image_0000002805986840.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=97BA0E3340472CC0CFBF8984D3479F9251BF5B4EAE1A4B98A91C9F63777E9EB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/5u8rwyMSSCe9DKXoHRCaWA/zh-cn_image_0000002838525207.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FF963CB5438F720635879173D84C30066BEC8175906A06E0E6805800AC884B2)
 2. 选择项目后，选择需要申请开通能力的应用。
 
 3. 进入"项目设置 > 开放能力管理"页面，点击"意图框架"对应能力的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Pvc7jWlYSpSIGETsI_huaw/zh-cn_image_0000002834466523.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8657410299F4F524F0A793D525FC973B47125AC441A32D72116FEECDDA9306D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QyFY6LQpSr6NsFBWEFOmwg/zh-cn_image_0000002810525304.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78272BCB2F4D2318BFC29B790F3BA7F084D85A18A63BAD11ACD7788851F1CC5)
 4. 参考"申请原因"中的模版，提供必要的申请信息，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/LTgTFDjaQOaHG0ZL2xtuow/zh-cn_image_0000002806146772.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52C5D1312856CECA9800CB673F442E4AF061344D82B7A0A26E927B8F78B3D6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/94Z7PrICRceJlgtB7kBZPQ/zh-cn_image_0000002838485237.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E4CF825E05323A66CC7C159AFC862DA6298ADFAF0B3EA5F1523A48BD236347)
 5. 返回"开放能力管理"页面，原"申请"变为"申请中"，1~3个工作日内反馈申请结果。申请结果请留意互动中心的"服务开通申请"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_92Y2Sb7TqeTojZBYDwOqw/zh-cn_image_0000002834386533.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B7BB5F9D6853EC011D2DFA038607A7BE4090EFF19B1CCB7C46816E17300B6A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/1u1Q3RZpTyqFihSbWdkr8g/zh-cn_image_0000002810365310.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E12FA8F4032D20D9CD4352140E3FAEE6C425E1E0A26C07B0E5D216AB7970F7)
 
 **阶段二：开发**
 
@@ -44,7 +44,7 @@
 **阶段四：上架**
 
 |**任务**|**任务描述**|**示例**|**指导文档**|
-|:----------------|:-----------------------------------------------------------|:--------------------|:----------------------------------------------------------------------------------------------------------------|
-|应用市场上架软件包（应用/元服务）|开发完成并打包好软件包后，在应用市场上传软件包。|打包"华为音乐"软件包并通过应用市场上架。|[应用市场上架流程](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-0000002235870050)|
+|:----------------|:-----------------------------------------------------------|:--------------------|:------------------------------------------------------------------------------------------------------------------|
+|应用市场上架软件包（应用/元服务）|开发完成并打包好软件包后，在应用市场上传软件包。|打包"华为音乐"软件包并通过应用市场上架。|[应用市场上架流程](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-0000002271695230)|
 |意图框架注册|在小艺开放平台进行意图注册配置并提交审核。由华为工程师审核，一般审核周期为3-5个工作日，审核通过后状态变为"已上架"。|注册"播放歌曲"意图。|[意图标准协议上架指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-kit-listing-standard-protocol)|
 

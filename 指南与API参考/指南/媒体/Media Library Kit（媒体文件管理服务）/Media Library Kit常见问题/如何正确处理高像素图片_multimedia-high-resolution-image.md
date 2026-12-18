@@ -172,69 +172,67 @@ function getImageMimeType(filePath: string): string {
 target_link_libraries(entry PUBLIC libimage_source.so libimage_common.so)
 ```
 
-```cpp
-#include <cstdlib>
-#include <cstring>
-#include <multimedia/image_framework/image/image_source_native.h>
-#include <multimedia/image_framework/image/image_common.h>
+    #include <cstdlib>
+    #include <cstring>
+    #include <multimedia/image_framework/image/image_source_native.h>
+    #include <multimedia/image_framework/image/image_common.h>
 
-/**
- * @brief 通过文件描述符获取图片MIME类型。
- *
- * 返回的字符串由调用者负责释放（使用 free()）。
- *
- * @param fd 图片文件描述符，调用者负责打开和关闭fd。
- * @return 成功时返回动态分配的MIME类型字符串；失败时返回nullptr。
- */
-static char* GetImageMimeType(int32_t fd)
-{
-    if (fd < 0) {
-        return nullptr;
-    }
+    /**
+     * @brief 通过文件描述符获取图片MIME类型。
+     *
+     * 返回的字符串由调用者负责释放（使用 free()）。
+     *
+     * @param fd 图片文件描述符，调用者负责打开和关闭fd。
+     * @return 成功时返回动态分配的MIME类型字符串；失败时返回nullptr。
+     */
+    static char* GetImageMimeType(int32_t fd)
+    {
+        if (fd < 0) {
+            return nullptr;
+        }
 
-    OH_ImageSourceNative *source = nullptr;
-    Image_ErrorCode ret = OH_ImageSourceNative_CreateFromFd(fd, &source);
-    if (ret != IMAGE_SUCCESS || source == nullptr) {
-        return nullptr;
-    }
+        OH_ImageSourceNative *source = nullptr;
+        Image_ErrorCode ret = OH_ImageSourceNative_CreateFromFd(fd, &source);
+        if (ret != IMAGE_SUCCESS || source == nullptr) {
+            return nullptr;
+        }
 
-    OH_ImageSource_Info *info = nullptr;
-    ret = OH_ImageSourceInfo_Create(&info);
-    if (ret != IMAGE_SUCCESS || info == nullptr) {
-        OH_ImageSourceNative_Release(source);
-        return nullptr;
-    }
+        OH_ImageSource_Info *info = nullptr;
+        ret = OH_ImageSourceInfo_Create(&info);
+        if (ret != IMAGE_SUCCESS || info == nullptr) {
+            OH_ImageSourceNative_Release(source);
+            return nullptr;
+        }
 
-    ret = OH_ImageSourceNative_GetImageInfo(source, 0, info);
-    if (ret != IMAGE_SUCCESS) {
+        ret = OH_ImageSourceNative_GetImageInfo(source, 0, info);
+        if (ret != IMAGE_SUCCESS) {
+            OH_ImageSourceInfo_Release(info);
+            OH_ImageSourceNative_Release(source);
+            return nullptr;
+        }
+
+        Image_MimeType mime = {nullptr, 0};
+        ret = OH_ImageSourceInfo_GetMimeType(info, &mime);
+        if (ret != IMAGE_SUCCESS || mime.data == nullptr) {
+            OH_ImageSourceInfo_Release(info);
+            OH_ImageSourceNative_Release(source);
+            return nullptr;
+        }
+
+        char *result = static_cast<char *>(malloc(mime.size + 1));
+        if (result == nullptr) {
+            OH_ImageSourceInfo_Release(info);
+            OH_ImageSourceNative_Release(source);
+            return nullptr;
+        }
+
+        memcpy(result, mime.data, mime.size);
+        result[mime.size] = '\0';
+
         OH_ImageSourceInfo_Release(info);
         OH_ImageSourceNative_Release(source);
-        return nullptr;
+        return result;
     }
-
-    Image_MimeType mime = {nullptr, 0};
-    ret = OH_ImageSourceInfo_GetMimeType(info, &mime);
-    if (ret != IMAGE_SUCCESS || mime.data == nullptr) {
-        OH_ImageSourceInfo_Release(info);
-        OH_ImageSourceNative_Release(source);
-        return nullptr;
-    }
-
-    char *result = static_cast<char *>(malloc(mime.size + 1));
-    if (result == nullptr) {
-        OH_ImageSourceInfo_Release(info);
-        OH_ImageSourceNative_Release(source);
-        return nullptr;
-    }
-
-    memcpy(result, mime.data, mime.size);
-    result[mime.size] = '\0';
-
-    OH_ImageSourceInfo_Release(info);
-    OH_ImageSourceNative_Release(source);
-    return result;
-}
-```
 
 ### 如何判断图片是否为高像素图片？
 
@@ -278,72 +276,70 @@ function isHighPixelImage(fd: number): boolean {
 target_link_libraries(entry PUBLIC libimage_source.so)
 ```
 
-```cpp
-#include <cstdint>
-#include <multimedia/image_framework/image/image_common.h>
-#include <multimedia/image_framework/image/image_source_native.h>
+    #include <cstdint>
+    #include <multimedia/image_framework/image/image_common.h>
+    #include <multimedia/image_framework/image/image_source_native.h>
 
-static constexpr uint64_t HIGH_PIXEL_THRESHOLD = 100000000ULL;
+    static constexpr uint64_t HIGH_PIXEL_THRESHOLD = 100000000ULL;
 
-/**
- * @brief 判断图片是否为高像素图。
- *
- * 判断规则：
- * width * height >= 100000000。
- *
- * @param fd 图片文件fd，调用者负责打开和关闭fd。
- * @return true 表示高像素图。
- * @return false 表示不是高像素图，或获取图片信息失败。
- */
-static bool IsHighPixelImage(int32_t fd)
-{
-    if (fd < 0) {
-        return false;
-    }
+    /**
+     * @brief 判断图片是否为高像素图。
+     *
+     * 判断规则：
+     * width * height >= 100000000。
+     *
+     * @param fd 图片文件fd，调用者负责打开和关闭fd。
+     * @return true 表示高像素图。
+     * @return false 表示不是高像素图，或获取图片信息失败。
+     */
+    static bool IsHighPixelImage(int32_t fd)
+    {
+        if (fd < 0) {
+            return false;
+        }
 
-    OH_ImageSourceNative *imageSource = nullptr;
-    Image_ErrorCode ret = OH_ImageSourceNative_CreateFromFd(fd, &imageSource);
-    if (ret != IMAGE_SUCCESS || imageSource == nullptr) {
-        return false;
-    }
+        OH_ImageSourceNative *imageSource = nullptr;
+        Image_ErrorCode ret = OH_ImageSourceNative_CreateFromFd(fd, &imageSource);
+        if (ret != IMAGE_SUCCESS || imageSource == nullptr) {
+            return false;
+        }
 
-    OH_ImageSource_Info *imageInfo = nullptr;
-    ret = OH_ImageSourceInfo_Create(&imageInfo);
-    if (ret != IMAGE_SUCCESS || imageInfo == nullptr) {
-        OH_ImageSourceNative_Release(imageSource);
-        return false;
-    }
+        OH_ImageSource_Info *imageInfo = nullptr;
+        ret = OH_ImageSourceInfo_Create(&imageInfo);
+        if (ret != IMAGE_SUCCESS || imageInfo == nullptr) {
+            OH_ImageSourceNative_Release(imageSource);
+            return false;
+        }
 
-    ret = OH_ImageSourceNative_GetImageInfo(imageSource, 0, imageInfo);
-    if (ret != IMAGE_SUCCESS) {
+        ret = OH_ImageSourceNative_GetImageInfo(imageSource, 0, imageInfo);
+        if (ret != IMAGE_SUCCESS) {
+            OH_ImageSourceInfo_Release(imageInfo);
+            OH_ImageSourceNative_Release(imageSource);
+            return false;
+        }
+
+        uint32_t width = 0;
+        uint32_t height = 0;
+        ret = OH_ImageSourceInfo_GetWidth(imageInfo, &width);
+        if (ret != IMAGE_SUCCESS) {
+            OH_ImageSourceInfo_Release(imageInfo);
+            OH_ImageSourceNative_Release(imageSource);
+            return false;
+        }
+
+        ret = OH_ImageSourceInfo_GetHeight(imageInfo, &height);
+        if (ret != IMAGE_SUCCESS) {
+            OH_ImageSourceInfo_Release(imageInfo);
+            OH_ImageSourceNative_Release(imageSource);
+            return false;
+        }
+
+        uint64_t pixelCount = static_cast<uint64_t>(width) * static_cast<uint64_t>(height);
+        bool isHighPixel = pixelCount >= HIGH_PIXEL_THRESHOLD;
         OH_ImageSourceInfo_Release(imageInfo);
         OH_ImageSourceNative_Release(imageSource);
-        return false;
+        return isHighPixel;
     }
-
-    uint32_t width = 0;
-    uint32_t height = 0;
-    ret = OH_ImageSourceInfo_GetWidth(imageInfo, &width);
-    if (ret != IMAGE_SUCCESS) {
-        OH_ImageSourceInfo_Release(imageInfo);
-        OH_ImageSourceNative_Release(imageSource);
-        return false;
-    }
-
-    ret = OH_ImageSourceInfo_GetHeight(imageInfo, &height);
-    if (ret != IMAGE_SUCCESS) {
-        OH_ImageSourceInfo_Release(imageInfo);
-        OH_ImageSourceNative_Release(imageSource);
-        return false;
-    }
-
-    uint64_t pixelCount = static_cast<uint64_t>(width) * static_cast<uint64_t>(height);
-    bool isHighPixel = pixelCount >= HIGH_PIXEL_THRESHOLD;
-    OH_ImageSourceInfo_Release(imageInfo);
-    OH_ImageSourceNative_Release(imageSource);
-    return isHighPixel;
-}
-```
 
 ### 如何选择解码像素格式？
 

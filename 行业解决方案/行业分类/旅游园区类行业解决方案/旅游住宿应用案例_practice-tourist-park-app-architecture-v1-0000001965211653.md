@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用常用的页面导航布局。 * 首页底部导航包括"首页"、"游园"、"地图"、"我的"四个功能入口。 * 首页页面上部是园区海报图，中间是功能入口和园区公告列表。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/_pEmQ3JWS2qR6dNL_GhRLw/zh-cn_image_0000002793251612.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56F7D2D4EE845C1683CC29F0E5EFBE37B05C2BD7E9D942CB597E7AC1CC3F301 "点击放大")|
+|* 应用首页采用常用的页面导航布局。 * 首页底部导航包括"首页"、"游园"、"地图"、"我的"四个功能入口。 * 首页页面上部是园区海报图，中间是功能入口和园区公告列表。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IDMbNeW1S1KnCcT3xfHzIQ/zh-cn_image_0000002838039677.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=35742FD39333A20D79E40FCCC25AA7D695DA6B9EF9BF484E274E1C37A0F968B4 "单击放大")|
 
 ## 应用架构设计
 
@@ -38,15 +38,13 @@
 
 产品定制层：本应用只涉及手机端，设计为一个HAP，包含页面框架、导航、手机独有资源等。
 
-基础特性层："游园"、"我的" 等功能模块打包为HAR包，被上层产品组件
-
-引用。
+基础特性层："游园"、"我的"等功能模块打包为HAR包，被上层产品组件引用。
 
 公共能力层：本应用将"基础工具"、"DFX"等基础公共模块打包为HAR包被上层业务组件引用，其中路由管理划分到公共组件。
 
 **图1 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2m9lvIvDScmdFCxcOMsiIw/zh-cn_image_0000002793252182.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=B573202186F6FC8F4C73DA9A9B9A6664B3D206ADAE193882EF784E5FFCD513DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EsXRs6MOSdyb1ZKktMfKxg/zh-cn_image_0000002809961948.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BFCF21B420AE2D7A038969792E485C5CFDC68E00E5D0869B69E02EFAC462CE "单击放大")
 
 ### 逻辑视图设计
 
@@ -54,7 +52,7 @@
 
 **图2 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VJYlh-H0Q56XyKwEKE-qMQ/zh-cn_image_0000002821892499.png?HW-CC-KV=V1&HW-CC-Date=20261125T034901Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3810C58049792039DEC9F04A65BDD51F1BFF78EBAE7BA40DF57506F110A48C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/grFOqPSMRY2wcxbJC6ibzQ/zh-cn_image_0000002809802138.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=12744C740AD941E428AEDE4EA60AF47CAFBC063486AA0BD99104A897F019ECFF "单击放大")
 
 ## 公共关键技术方案
 
@@ -72,8 +70,8 @@
 **方案设计**
 
 * 使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/map-kit-guide)实现标记园区区域、标记项目点、路径规划和导航能力。 说明
-  > * 需要在 HarmonyOS 开发者中心或 DevEco Studio 中开通地图服务并配置应用 ID 后才能正常显示地图；
-  > * 无法加载地图可能原因：无网络；未完成基本准备工作及指纹配置；未配置 Client ID；地图权限未开通；应用身份校验失败。
+  > * 需要在HarmonyOS开发者中心或DevEco Studio中开通地图服务并配置应用ID后才能正常显示地图；
+  > * 无法加载地图可能原因：无网络；未完成基本准备工作及指纹配置；未配置Client ID；地图权限未开通；应用身份校验失败。
 * 使用[Location Kit（位置服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/location-kit)实现定位功能。定位功能需要在module.json5添加权限ohos.permission.LOCATION，可以获取到精准位置，精准度在米级别。
 
 **代码参考**
@@ -92,13 +90,13 @@
 
 **软件要求**
 
-* DevEco Studio 版本：26.0.0.821及以上。
-* HarmonyOS SDK/API 版本：26.0.0及以上。
+* DevEco Studio版本：26.0.0.821及以上。
+* HarmonyOS SDK/API版本：26.0.0及以上。
 
 **硬件要求**
 
 * 设备类型：华为手机。
-* HarmonyOS 系统：7.0.0及以上。
+* HarmonyOS系统：7.0.0及以上。
 
 **环境搭建**
 
@@ -115,71 +113,71 @@ features层的HAR分别为AccountCenter，home，MapService，ParkService，Pers
 ```ts
 ├──common/src/main/ets                                // 公共能力层（HAR）
 │  ├──constants                                       // 常量定义
-│  │  ├──BreakpointConstants.ets                      //断点常量
+│  │  ├──BreakpointConstants.ets                     // 断点常量
 │  │  ├──CommonConstants.ets                          // 通用常量
-│  │  ├──PageConstants.ets                            // 页面常量
+│  │  ├──PageConstants.ets                           // 页面常量
 │  │  └──StyleConstants.ets                           // 样式常量
-│  ├──database                                        // 数据库
+│  ├──database                                       // 数据库
 │  │  ├──tables
-│  │  │  └──AccountTable.ets                          //账户表
-│  │  └──Rdb.ets                                      // RDB数据库操作
+│  │  │  └──AccountTable.ets                          // 账户表
+│  │  └──Rdb.ets                                     // RDB数据库操作
 │  ├──utils                                           // 工具类
-│  │  ├──BreakpointSystem.ets                         // 断点系统管理
-│  │  └──Logger.ets                                   //日志统一管理
-│  └──viewmodel                                       //数据模型
-│     ├──AccountInfo.ets                              // 账户model
+│  │  ├──BreakpointSystem.ets                        //断点系统管理
+│  │  └──Logger.ets                                  //日志统一管理
+│  └──viewmodel                                      // 数据模型
+│     ├──AccountInfo.ets                             //账户model
 │     ├──ConstantsInterface.ets                       // 账户表常量model
-│     └──MemberShipData.ets                           // 交互数据源model
+│     └──MemberShipData.ets                          //交互数据源model
 ├──features
-│  ├──AccountCenter/src/main/ets/components           // 账号模块（HAR）
-│  │  └──LoginPage.ets                                // 登录/注册页
-│  ├──home/src/main/ets                               // 首页模块（HAR）
+│  ├──AccountCenter/src/main/ets/components          //账号模块（HAR）
+│  │  └──LoginPage.ets                                //登录/注册页
+│  ├──home/src/main/ets                              // 首页模块（HAR）
 │  │  ├──components
-│  │  │  ├──CustomDialogExample.ets                   //城市乐园级联弹窗
+│  │  │  ├──CustomDialogExample.ets                  //城市乐园级联弹窗
 │  │  │  ├──Home.ets                                  //首页
-│  │  │  └──Notice.ets                                // 运营公告页
+│  │  │  └──Notice.ets                              //运营公告页
 │  │  └──viewmodel
-│  │     └──HomeData.ets                              // 首页数据
-│  ├──MapService/src/main/ets/components              // 地图模块（HAR）
+│  │     └──HomeData.ets                             //首页数据
+│  ├──MapService/src/main/ets/components             //地图模块（HAR）
 │  │  └──MapPage.ets                                  //地图导览页
-│  ├──ParkService/src/main/ets                        // 游园模块（HAR）
+│  ├──ParkService/src/main/ets                       //游园模块（HAR）
 │  │  ├──components
 │  │  │  ├──CardPage.ets                              // 卡包页
-│  │  │  ├──ParkVisiting.ets                          //游园页
-│  │  │  └──TravelTips.ets                            // 旅游攻略页
+│  │  │  ├──ParkVisiting.ets                         // 游园页
+│  │  │  └──TravelTips.ets                           //旅游攻略页
 │  │  └──viewmodel
-│  │     └──ParkingVisitingData.ets                   // 游园数据
-│  └──PersonalCenter/src/main/ets                     //我的模块（HAR）
+│  │     └──ParkingVisitingData.ets                   //游园数据
+│  └──PersonalCenter/src/main/ets                    //我的模块（HAR）
 │     ├──components
-│     │  ├──AboutApp.ets                              //关于页
-│     │  ├──AppSettingPage.ets                        // 设置页
-│     │  ├──MessagePage.ets                           // 消息页
-│     │  ├──Personal.ets                              // 我的页
-│     │  └──PersonalCenter.ets                        // 个人中心二级页面
+│     │  ├──AboutApp.ets                            //关于页
+│     │  ├──AppSettingPage.ets                        //设置页
+│     │  ├──MessagePage.ets                           //消息页
+│     │  ├──Personal.ets                              //我的页
+│     │  └──PersonalCenter.ets                       // 个人中心二级页面
 │     └──viewmodel
-│        └──PersonalData.ets                          // 个人中心数据
-└──phone/src/main/ets                                 //主入口（HAP）
+│        └──PersonalData.ets                        //个人中心数据
+└──phone/src/main/ets                                // 主入口（HAP）
    ├──entryability
    │  └──EntryAbility.ets                             // 入口Ability
    ├──entrybackupability
-   │  └──EntryBackupAbility.ets                       // 备份Ability
+   │  └──EntryBackupAbility.ets                       //备份Ability
    ├──pages
-   │  ├──MainPage.ets                                 // 主页面
-   │  └──SplashPage.ets                               // 开屏页
+   │  ├──MainPage.ets                                //主页面
+   │  └──SplashPage.ets                               //开屏页
    └──viewmodel
-      └──MainPageData.ets                             // 主页model
+      └──MainPageData.ets                          //主页model
 ```
 
 ### 园区地图代码实现
 
-地图页使用 Map Kit 的 MapComponent 组件显示景区地图，通过 mapOptions 设置地图中心点与缩放层级，并在地图初始化回调中获取地图控制器。
+地图页使用Map Kit的MapComponent组件显示景区地图，通过mapOptions设置地图中心点与缩放层级，并在地图初始化回调中获取地图控制器。
 
 ```ts
 // Initialize the map with the MapComponent
 MapComponent({ mapOptions: this.mapOption, mapCallback: this.callback });
 ```
 
-地图初始化完成后，在回调中获取地图控制器，通过 setPadding 设置地图内容边距以避开顶部悬浮区域，创建带标题与简介的初始标记，并注册标记点击事件，点击标记时弹出底部导航面板。
+地图初始化完成后，在回调中获取地图控制器，通过setPadding设置地图内容边距以避开顶部悬浮区域，创建带标题与简介的初始标记，并注册标记点击事件，点击标记时弹出底部导航面板。
 
 ```ts
 // Callback invoked when the map is initialized
@@ -283,7 +281,7 @@ async addBasicPoints() {
 }
 ```
 
-点击标记后弹出底部导航面板，点击开始导航按钮后通过 Want 拉起华为地图应用，携带目的地经纬度与名称发起导航。
+点击标记后弹出底部导航面板，点击开始导航按钮后通过Want拉起华为地图应用，携带目的地经纬度与名称发起导航。
 
 ```ts
 .onClick(() => {
@@ -303,7 +301,7 @@ async addBasicPoints() {
 })
 ```
 
-点击路线管理按钮时，使用 Map Kit 的 navi 接口发起驾车路径规划，将返回的路线坐标点按比例抽稀后绘制为地图折线。
+点击路线管理按钮时，使用Map Kit的navi接口发起驾车路径规划，将返回的路线坐标点按比例抽稀后绘制为地图折线。
 
 ```ts
 async getRoutes() {

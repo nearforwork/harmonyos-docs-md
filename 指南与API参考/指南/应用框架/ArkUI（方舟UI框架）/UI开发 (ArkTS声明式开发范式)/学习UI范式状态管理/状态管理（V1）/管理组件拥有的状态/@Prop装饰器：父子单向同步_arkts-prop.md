@@ -38,7 +38,7 @@
 
 初始化规则图示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CkcNmxJtTcmAqA8rwdDvRQ/zh-cn_image_0000002834464341.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA0608EF1A51DE054F0B2FDCD7FF52698E0191F39BC329457F2EBC3ACFDFBB3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/VmJcohhcSS68DJ-3n9Gw8A/zh-cn_image_0000002838523027.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97AFC6B8A4F154F2CDB5B809256F034099DE0A46A0F93673597F621592072CB)
 
 ## 观察变化和行为表现
 
@@ -46,7 +46,7 @@
 
 @Prop装饰的数据可以观察到以下变化。
 
-* 当装饰支持类型，可以观察到赋值的变化。简单类型完整示例请参考[父组件@State到子组件@Prop简单数据类型同步](#父组件state到子组件prop简单数据类型同步)。
+* 当装饰支持类型，可以观察到赋值的变化。简单类型（string，number和boolean）完整示例请参考[父组件@State到子组件@Prop简单数据类型同步](#父组件state到子组件prop简单数据类型同步)。
 
   ```ts
   // 简单类型
@@ -59,7 +59,7 @@
   this.title = new Model('Hi');
   ```
 
-* 当装饰的类型是Object或者class复杂类型时，可以观察到自身的赋值和第一层的属性的变化，属性即Object.keys(observedObject)返回的所有属性。复杂类型完整示例请参考[从父组件中的@State类对象属性到@Prop简单类型的同步](#从父组件中的state类对象属性到prop简单类型的同步)。
+* 当装饰的类型是Object或者class等对象类型时，可以观察到自身的赋值和第一层的属性的变化，属性即Object.keys(observedObject)返回的所有属性。对象类型完整示例请参考[从父组件中的@State类对象属性到@Prop对象类型的同步](#从父组件中的state类对象属性到prop对象类型的同步)。
 
   ```TypeScript
   // 定义嵌套类
@@ -391,7 +391,7 @@ struct Index {
 
 * this.arr的更改触发ForEach更新，this.arr更新的前后都有数值为3的数组项：[3, 4, 5] 和[1, 2, 3]。根据diff算法，数组项"3"将被保留，删除"1"和"2"的数组项，添加为"4"和"5"的数组项。这就意味着，数组项"3"的组件不会重新生成，而是将其移动到第一位。所以"3"对应的组件不会更新，此时"3"对应的组件数值为"7"，ForEach最终的渲染结果是"7"，"4"，"5"。
 
-### 从父组件中的@State类对象属性到@Prop简单类型的同步
+### 从父组件中的@State类对象属性到@Prop对象类型的同步
 
 如果图书馆有一本图书和两位用户，每位用户都可以将图书标记为已读，此标记行为不会影响其他用户。从代码角度讲，对@Prop图书对象的本地更改不会同步给图书馆组件中的@State图书对象。
 
@@ -573,7 +573,7 @@ class Book {
 
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bgLak0dyQLe7A3UJGEWEwQ/zh-cn_image_0000002806144590.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA077FA6A0207FF99D281515030E88E80A6254F99AF8BE7CF4D710BE966C86F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/h9L1lxO6Qm6CROt54fyK3A/zh-cn_image_0000002810523122.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EC5787DB1E0107FD32EE915828A7FBB56E8D9A54EFA16C393197BE053D5514)
 
 ### @Prop本地初始化不和父组件同步
 
@@ -648,7 +648,7 @@ struct MainProgram {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1i7IRi3aT_KVIVLm6ICvmQ/zh-cn_image_0000002834384347.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BBD5F08C57C9BCD13C39DCCECA8B352C771AB00C1EDD6F7E7A1701E0B26148F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/qSM_ZWQ3RIiU5rgqiIW3mA/zh-cn_image_0000002838483057.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=040F093C474E7A8A70745BD33521CBB8D708522C8064C66C32EFC910BAD9CCE5)
 
 ### @Prop嵌套场景
 
@@ -758,7 +758,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/GOfChHNESYKhAOE1LHj78A/zh-cn_image_0000002805984656.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47546D5EF53567DAA60D3AEB5AD53C19646A51217F32E215992ED44F9FE0E38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/M0drRch4SiOqPDGICtWhTQ/zh-cn_image_0000002810363130.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=46116856271776BC49F2AE00E62E095D45DC234B2A9666A3E25DBE18F73F6E2A)
 
 ### 装饰Array类型变量
 

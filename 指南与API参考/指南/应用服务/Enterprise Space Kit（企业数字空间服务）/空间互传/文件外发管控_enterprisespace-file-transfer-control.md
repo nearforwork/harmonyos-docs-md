@@ -4,7 +4,7 @@
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xev4DDbzQbGy-VARGL_Swg/zh-cn_image_0000002806146318.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA8314B02579DE535436956A794597CD801F9B4035CC07CC4153F6222587E1B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/44xhyZfEQ06T0bFnY6BIDQ/zh-cn_image_0000002838484785.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B0FD2155FD6F6DE99CE32599F8A56C7382F5E7175376DBEFE4A075687631E7D)
 
 支持在文件传输场景中，通过设置空间的单通或双通策略，灵活配置应用文件在空间间的外发权限，实现安全可控的跨空间文件共享。当文件外发需纳入审批流程管控时，系统支持配置相关审批信息。同时，通过调用审批状态同步接口，实时获取审批结果，确保外发流程的安全与合规。
 
@@ -75,7 +75,7 @@
      static setAuditInfo(transactionNum: string, dstInfo: fileTransfer.AuditInfo): number {
        try {
          const ret: number = fileTransfer.setAuditInfo(transactionNum, dstInfo);
-         hilog.info(DOMAIN, TAG, `Succeeded in setting audit info, number:`, ret);
+         hilog.info(DOMAIN, TAG, `Succeeded in setting audit info, ret: ${ret}`);
          return ErrCode.OK;
        } catch (err) {
          hilog.error(DOMAIN, TAG, `Failed to set audit info. Code: ${err?.code}, message: ${err?.message}`);

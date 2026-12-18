@@ -363,9 +363,9 @@ struct PanGestureExample {
 
 向左滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/DSwoy8AiScaHgz-Fvmn1gA/zh-cn_image_0000002834386895.png?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CA0CB36EE20C6AC1E9B8EEADE5F2C33ECB30AF2D3933C720EF1AA4C7D287E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/mm_eBQ2bTZaAyUDtHfke4w/zh-cn_image_0000002810365668.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD383FD736E7CAC9A60E48567868AD8859390E88AE412C7CD46FF954999A94D)
 
 点击按钮时，修改PanGesture触发条件为双指向任意方向滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/KX-kHGwaRjGFUn6hb2eeeQ/zh-cn_image_0000002805987204.png?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2F0CBBAD04070F2387383C3FFEA68FDD9CAFBFBE3A3CEA1AF2D13347619C83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zifc9BVQSt6J_criPPWLNQ/zh-cn_image_0000002838525567.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B8E616E15C3DCC1201B147584E86239D527C1B1C58DA6071223A986BEB5393)
 

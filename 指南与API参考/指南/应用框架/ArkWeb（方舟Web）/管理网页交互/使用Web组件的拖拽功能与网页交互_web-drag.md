@@ -199,15 +199,15 @@ H5示例:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/V5P5WGx8S6ekU-j-_oMtHw/zh-cn_image_0000002834385221.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A6334FE0C3283A0A4C8B25B1BD4524B687F5E5EA4425406247636BC78871CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/e1iV05dSQ2G-pn0cruE7LA/zh-cn_image_0000002810364008.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0A10F38EB3B65B3620D66EEB7AF9E447BDA737CE1E5769692274C09416646A)
 
 日志打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/wWbH29ZhS-uxREM8nr1FpA/zh-cn_image_0000002805985530.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A91246209628223E38F6571623C8F270807570C9FAA8E92022CD9C9DF44B23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/l_Rm3XvlQWCa_wq3yQd6_A/zh-cn_image_0000002838523905.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E0C2F2A39E72ABBFB3EC5E105654A2276528AFB959A00024C87BDCD860F4C7)
 
 ## 常见问题
 
-### 为什么H5设置的拖拽事件没有触发？
+### H5拖拽事件未触发的原因
 
 请检查相关CSS资源是否正常设置，因为有些网页UA做了判断，针对特定设备的UA才会进行CSS样式设置。可以考虑在Web组件设置自定义UA解决这种问题，例如：
 
@@ -233,7 +233,7 @@ struct Index {
 }
 ```
 
-### 如何禁用Web组件拖拽能力
+### 禁用Web组件拖拽能力的方法
 
 在未进行特殊配置的情况下，Web组件默认支持拖拽功能。如果不需要拖拽功能，可以参考以下示例禁用拖拽。
 
@@ -306,7 +306,7 @@ H5示例1:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fM_5T4NiRJO-BwqPAzanhQ/zh-cn_image_0000002834465215.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=264262C100511C388AA5D559617E7D26CB59187B479CC18AFBC3D32F04588F5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/k5ctz8r9T0yeKvjK6iSh0A/zh-cn_image_0000002810524004.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDD9B707AC4DA5B7935FA8CEF18BB7E4406D94DD603F96FFC1175227B7ECFFA)
 
 html示例2:
 
@@ -343,7 +343,7 @@ html示例2:
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/zou7DK_STz6Db-d3H-qoiQ/zh-cn_image_0000002806145466.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=63053F6C4C7ACBC8B2329D6F14B6A311AF17E42AABC9C9D55DD0247A4F266BE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/srVnv7YuQDqQKHN4dtX1wg/zh-cn_image_0000002838483937.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D55195D9B7B7D35E3DF9C279BB891C4962910F043022431921E99BF294A1291F)
 
 ArkTS示例:
 

@@ -3,22 +3,23 @@
 ## 概述
 
 本文以新闻阅读应用为例，介绍如何基于三层架构、断点监听和自适应布局，实现一套代码在直板机、折叠屏、平板和电脑上的多端部署。目前该应用已适配设备包括：直板机、阔折叠、双折叠、三折叠、平板和电脑。
-
 > 说明
 >
 > 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)相关知识。
 
 下文将从UX设计、工程管理、移动端页面和电脑端页面四个方面，系统介绍新闻阅读应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](#section73614881015)：介绍新闻阅读应用的响应式设计要点和多设备效果预览。
-* [工程管理](#section1220019261104)：基于分层架构搭建"一多"应用代码工程，以清晰的目录结构明确各层逻辑，同时封装窗口断点监听等公共能力。
-* [移动端页面](#section141711741141)和[电脑端页面](#section65701625122313)：按照实际应用开发流程，以页面为基本单元，分别讲解不同设备端页面在窗口适配、页面开发及交互开发等环节的设计思路与具体实现方法。
+* [UX设计](#ux设计)：介绍新闻阅读应用的响应式设计要点和多设备效果预览。
+
+* [工程管理](#工程管理)：基于分层架构搭建"一多"应用代码工程，以清晰的目录结构明确各层逻辑，同时封装窗口断点监听等公共能力。
+
+* [移动端页面](#移动端页面)和[电脑端页面](#电脑端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解不同设备端页面在窗口适配、页面开发及交互开发等环节的设计思路与具体实现方法。
 
 ## UX设计
 
 新闻阅读应用的UX设计可参考[新闻阅读类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples4-0000001746657290)设计指南。应用在直板机上采用单列纵向布局，在折叠屏和平板上以双列栅格展示，在电脑上采用侧边栏加内容区的分栏布局。多设备新闻阅读界面在不同设备形态下的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/p9IxdI3_SpOJn-wH5BwxDw/zh-cn_image_0000002806948074.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B606DEF2C78C3E6A12D2F12CA3367A2385D470702C27889EE86196A12411B7F3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YzBqZKblTmqGDqoGmvG1pQ/zh-cn_image_0000002810651782.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=609F7B02EF4181EC647D7630E5F0040C52D261AF49A8921E9A1B9521411FFDC7)
 
 ## 工程管理
 
@@ -34,18 +35,18 @@
 
 HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特性层和公共能力层，为开发者构建了一个清晰、高效、可扩展的设计架构。更多详情请参考[分层架构设计](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-layered-architecture-design)的逻辑设计。
 
-新闻阅读应用根据一多推荐的products、features、common的"三层工程架构"划分目录。各层级设计如下：
+新闻阅读应用根据一多推荐的features、products、common的"三层工程架构"划分目录。各层级设计如下：
 
-* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP包，作为电脑的应用入口。直板机、阔折叠、双折叠和平板的界面整体布局相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
-
+* products层：新闻阅读应用需要适配的设备包括直板机、阔折叠、双折叠、三折叠、平板、电脑。由于电脑的界面布局与其他设备差异较大，因此在products层创建名称为"pc"的HAP（Harmony Ability Package）包，作为电脑的应用入口。直板机、折叠屏和平板的界面整体布局相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
 
 * features层：新闻阅读应用主要包含首页推荐页（recommendation）和新闻详情（newsdetail）两个核心业务模块。在features层为两个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
+
 * common层：为实现代码复用、减少冗余，在common层创建一个基础能力HAR包，统一封装公共常量、窗口管理工具、断点取值器等多模块共用的基础能力，便于上层模块直接调用。
 
 工程结构如下：
 
 ```screen
-├──common                          // 公共能力层 
+├──common                          // 公共能力层
 │  └──src/main/ets
 │     ├──components                // 公共 UI 组件（NewsCard 等）
 │     ├──constants                 // 公共常量（断点等）
@@ -84,13 +85,15 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 ### 窗口适配
 
-* 窗口模式 多设备新闻阅读示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口模式
 
+  多设备新闻阅读示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新UI)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口方向 通过设置[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置应用窗口方向，在新闻阅读应用中，[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)参数设置为FOLLOW_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#section714419371037)。
+  通过设置[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置应用窗口方向，在新闻阅读应用中，[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)参数设置为FOLLOW_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#为应用配置旋转策略)。
+* 窗口沉浸式
 
-
-* 窗口沉浸式 为获得统一的视觉观感，新闻阅读应用通常将顶部状态栏设置为全局沉浸。根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
+  为获得统一的视觉观感，新闻阅读应用通常将顶部状态栏设置为全局沉浸。根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
 
 ### 首页推荐页
 
@@ -98,30 +101,30 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 设备效果图如下：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
-|首页推荐页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/RyR2GN6ETOa_3qiW5Hf3ag/zh-cn_image_0000002806948072.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4E8EF204349D338C8F6F0117003C5212A97EFF748C381919586D2D68D60634 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/QNGktrbCQMyOiL6asVqivA/zh-cn_image_0000002835387725.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0905FC51CA291B3027144560279E172F7DC8C2B717F458F815BF558B3B17F034 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Yh9-sdaURu2r0_XKN0GUBQ/zh-cn_image_0000002835547705.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D4FA7A38162E6E804DD23A0DE232738BD9794235971633CB395E082CACEBAFB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fzd5hm-bRvOLE4Vvq9mxCQ/zh-cn_image_0000002807107990.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE54B551164A6566E006AEB3A708FCAF8DFC9B8E63E1505E03F211AFD2C32227 "单击放大")|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|首页推荐页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fj-U4P5VS4eTOhsJz1czGQ/zh-cn_image_0000002838651701.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B959B14A188E3263E30767566916C381ADE3D7BB2208BC682FF0E3415DF51433)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7KIKVMOCTjSqJ527hT2bBA/zh-cn_image_0000002838771725.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31A0590A25F4A48820C9C8FB8CF64A50BF05CE9AFBBA6E6EC880CAFAEC940D6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/xzUdLsxGQ9mVfb4XrwaJqw/zh-cn_image_0000002810491792.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F868E00963EC954DEA650267D9DB03588611B50832BF76190CD2E0049623290)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/yunR8ld7R6W1BCYB2nVhXw/zh-cn_image_0000002810651784.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF59B9401AFF405036418239A35377FC8C7569308A442CBB23623E46A3D77EF)|
 
 **界面开发**
 
 移动端首页推荐页各区域介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:---|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|顶部页签及搜索框|使用[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)栅格组件实现，在不同横向断点下，通过设置GridCol的span和order，实现搜索框和页签的上下或左右布局：直板机设备搜索框占满整行在上、页签在下；PuraX外屏或横向断点为md及以上时页签居左、搜索框居右。|
 |2|热点要闻|使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件实现，通过lanes属性按断点分栏：横向断点为sm时1列、md时2列、lg/xl时3列。|
 |3|大图轮播|使用[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件实现，通过displayCount按断点切换显示数量（横向断点下sm为1，md为2，lg/xl为3）。|
 |4|上文下图卡片|使用Column纵向排布标题和多张图片实现上文下图卡片。横向断点为sm/md时展示1条，lg/xl断点下通过Row并排展示2条。|
 |5|新闻列表|横向断点为sm时单列展示，md及以上断点使用[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)双列栅格展示。|
-|6|底部/侧边页签|使用[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件实现，配置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#barfloatingstyle)悬浮样式和沉浸光感材质（通过[uiMaterial (系统材质)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uimaterial)创建），API 26及以上设备生效，低版本降级为经典底部页签栏。|
+|6|底部/侧边页签|使用[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件实现，配置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#barfloatingstyle)悬浮样式和沉浸光感材质（通过[@ohos.arkui.uiMaterial (系统材质)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uimaterial)创建），API 26及以上设备生效，低版本降级为经典底部页签栏。|
 
 ### 新闻详情页
 
 新闻详情页包含文章正文和评论区两部分。在直板机设备上，正文与评论区需纵向排列；在大屏设备上，二者并排展示，评论区作为侧栏可独立滚动。底部悬浮工具栏使用背景模糊材质悬浮展示。
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
-|新闻详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/MXYeCwHcQ-u5cm2CisP4AA/zh-cn_image_0000002835387735.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=60DB09C0226ADC420A2CE41BA901945B15472E098EDD9CB01E25C8279EABF626 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/WJdyXdDSTzGJnpuSMSRiiQ/zh-cn_image_0000002806948068.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CA812607E7E76623AAA5EDBD81A31767523D3D82CA5C85AF766BA122FE1DBC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/IP-XRgnjREeoK47CSdiRzQ/zh-cn_image_0000002835547711.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=26800133ED68F90669BD27BAACD1FD81CD6EF6F9A8CBC1A698B20D69B639C7D4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pHsRVjFoTJ66s9pwRN8Jgg/zh-cn_image_0000002806948064.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D481BC99FD41D6842D688A40A09A0E3E4AC6EEAAE7AE824449DE619C42CDF57E "单击放大")|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|新闻详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/4rt01YrnSBKZbOJdmLbXuw/zh-cn_image_0000002838651703.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B2546EE05C394587ACE21D00B17EF1621FA662A000A8F577A6BD82F22A8C92)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/m6HMk_9MSTCturLce326Ig/zh-cn_image_0000002838771727.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BEAA34F7AB2587602CA40DD95074BEEFEE003FB10B08BBFC77F4C29EE1F3BC0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-Cpwbhn3QLC_wEPr5fZbNQ/zh-cn_image_0000002810491794.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F59E36EDB66FA2A24FCAB7A069C6DA59F9732C06805616274740045AC58485)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/H2jYgjqJSUeGTQKHet81Ng/zh-cn_image_0000002810651786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3834B3141FA69B3B3218BCF2A8304C8B89B2D711E36AD9E1F062D5FF9E66432)|
 
 **界面开发**
 
@@ -140,41 +143,44 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 ### 窗口适配
 
-* 窗口模式 新闻阅读应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内使用响应式组件，即可根据窗口大小，自动适配全屏和自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口沉浸式 根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过[window.setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过[window.setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+  新闻阅读应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内使用响应式组件，即可根据窗口大小，自动适配全屏和自由窗口模式下的布局。
+* 窗口沉浸式
+
+  根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过window.[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过window.[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页推荐页
 
 电脑端首页推荐页的页签栏展示在左侧，右侧承载内容区。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/wv0vkftoQ9qog00oQQgWPQ/zh-cn_image_0000002835547715.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3D129FF768424DC6B1560177AECC890AF6C8DC665E7B12FCAE07806C5DCEF6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ZjGYnm0HTVG0DdAl92S6-w/zh-cn_image_0000002838651705.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=807ADA85AF1347AAF69FCFD012062FE229534B71C796875C9E02AB0751C695A3)
 
 **界面开发**
 
 电脑端首页推荐页与移动端大屏布局基本一致，主要包含以下区域：
 
 |区域编号|简介|实现方案|
-|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|沉浸式标题栏|通过[window.setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)让内容占据标题栏区域，[window.setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。|
-|2|左侧tab栏|左侧[Tabs](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs&from=https://gitcode.com/zhangyuming27_0/BestPractice/blob/dev/zh_CN/multi-device-development/develop-once-deploy-everywhere/multi-device-interface-development/multi-device-interface-development-cases/multi-news-read.md#%25E6%2596%25B0%25E9%2597%25BB%25E8%25AF%25A6%25E6%2583%2585%25E9%25A1%25B5-1&lang=zh&theme=white)组件设置vertical(true)使页签栏竖向展示。|
-|3|内容区|与xl断点下的移动端布局一致，实现方案可参考移动端[首页推荐页](#section197614546219)。|
+|:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|1|沉浸式标题栏|通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#setwindowlayoutfullscreen9)让内容占据标题栏区域，window.[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏默认装饰。页面由标准Navigation/NavDestination承载，标题栏置于NavDestination的title槽位并设置BarStyle.STACK沉浸模式。左侧展示应用图标和名称，右侧依次放置顶部页签、加号按钮和搜索框，同时避让三键区。|
+|2|左侧tab栏|左侧[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件设置vertical(true)使页签栏竖向展示。|
+|3|内容区|与xl断点下的移动端布局一致，实现方案可参考移动端[首页推荐页](#首页推荐页)。|
 
 ### 新闻详情页
 
 电脑端新闻详情页左侧为新闻内容、右侧展示评论区，底部嵌入工具栏。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lHWJEU4qTl-HrTOM2x2h4A/zh-cn_image_0000002835547707.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE45484033ABEC7653D9470B69737CE7598BEC9E4B2EFB8658388543DD27A59 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wfsC7IqBQjmXYdABAd03Ww/zh-cn_image_0000002838771729.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7173C724565B85978C1034529D475C67A0E45746AB1E9ADDFDFE843B0ACBA9E4)
 
 **界面开发**
 
 电脑端新闻详情页与移动端大屏布局基本一致，主要包含以下区域：
 
 |区域编号|简介|实现方案|
-|:---|:----|:------------------------------------------------------------|
-|1|内容区|左侧部分，和xl断点下的移动端布局一致，实现方案可参考移动端[新闻详情页](#section1813183410226)。|
+|:---|:----|:---------------------------------------------|
+|1|内容区|左侧部分，和xl断点下的移动端布局一致，实现方案可参考移动端[新闻详情页](#新闻详情页)。|
 |2|底部功能区|将功能按钮横排在内容区底部，作为内嵌工具栏参与正常布局，不再悬浮遮挡内容。|
-|3|评论区|右侧部分，和xl断点下的移动端布局一致，实现方案可参考移动端[新闻详情页](#section1813183410226)。|
+|3|评论区|右侧部分，和xl断点下的移动端布局一致，实现方案可参考移动端[新闻详情页](#新闻详情页)。|
 
 ## 示例代码
 

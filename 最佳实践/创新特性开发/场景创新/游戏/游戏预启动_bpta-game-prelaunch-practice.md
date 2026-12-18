@@ -5,7 +5,6 @@
 游戏预启动是一种系统级启动优化机制。该机制根据用户的使用习惯，在系统资源充足时提前对游戏进行部分初始化和资源加载，从而显著缩短用户触发启动时的游戏加载时间，提升用户体验。
 
 本文将结合游戏启动示例，详细介绍游戏预启动功能的实现原理与开发步骤，帮助开发者快速集成该能力。
-
 > 说明
 >
 > 阅读本文前，建议开发者先了解[游戏预启动](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-accelerate-prelaunch)相关知识。
@@ -14,17 +13,17 @@
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HhjXltAsQbyiqD3DonNZLg/zh-cn_image_0000002835387793.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=748AEC7DFE5FD0D8D40B5F461F269A979F40FF5D88600FDF586F11D348BD4DF3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/zO8gbuLoRHaMS8-jKw_-nw/zh-cn_image_0000002810427076.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4017A18B538BDEE01DDE713EA3F4D792F58061AFF3978B533AB1DBF7D4C2888)
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示"启动加速中"，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/67p1mC00RcS_mB8sHr2nBg/zh-cn_image_0000002807108042.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD9223E8174D08AE40E562BD01884E28D3B05927CFB1DE19353C228B5B96DC3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/VVfHl87DTSOYOXAhyJ1j3g/zh-cn_image_0000002838586991.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADF662EED5FD4200A63313C029773D23CB407E5DFF5C304F5D40477412AAF31)
 
 ## 开发步骤
 
 1. 在UIAbility的[onCreate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#oncreate)生命周期回调中，系统通过want.parameters携带预启动标识，当参数ohos.params.gamePrelaunch为true时，表示当前UIAbility由游戏预启动运行。由于涉及跨线程调用，建议将预启动标识保存至[@ohos.data.preferences (用户首选项)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-preferences)中。
 
-```typescript
+```TypeScript
 static getIsPrelaunchStart(context: Context): boolean {
   let isPrelaunchStart = false;
   try {
@@ -48,7 +47,7 @@ static setIsPrelaunchStart(context: Context, flag: boolean) {
 }
 ```
 
-```typescript
+```TypeScript
 onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
   let isPrelaunchStart = (want.parameters?.["ohos.params.gamePrelaunch"] as boolean) ?? false;
   GameLaunch.setIsPrelaunchStart(this.context, isPrelaunchStart);
@@ -61,9 +60,9 @@ onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
 
-2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
+1. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
 
-```typescript
+```TypeScript
 static async completeLaunch(context: Context) {
   if (canIUse("SystemCapability.GraphicsGame.LaunchAcceleration")) {
     // The process logic of preluanch completion.
@@ -79,9 +78,9 @@ static async terminateLaunch(context: Context) {
 }
 ```
 
-3. 游戏ArkTS侧收到引擎侧需要退出当前预启动的通知后，需调用游戏启动加速服务[terminateGamePrelaunch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#terminategameprelaunch)接口。此时，游戏加速服务在收到退出当前预启动的请求后，会同步通知系统程序框架，随后游戏的UIAbility将进入[onDestroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#ondestroy)生命周期，直至进程死亡。
+1. 游戏ArkTS侧收到引擎侧需要退出当前预启动的通知后，需调用游戏启动加速服务[terminateGamePrelaunch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#terminategameprelaunch)接口。此时，游戏加速服务在收到退出当前预启动的请求后，会同步通知系统程序框架，随后游戏的UIAbility将进入[onDestroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#ondestroy)生命周期，直至进程死亡。
 
-```typescript
+```TypeScript
 static async terminateLaunch(context: Context) {
   if (canIUse("SystemCapability.GraphicsGame.LaunchAcceleration")) {
     // The process logic of preluanch termination.
@@ -98,9 +97,9 @@ static async terminateLaunch(context: Context) {
 }
 ```
 
-4. 在UIAbility的[onForeground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onforeground)生命周期中，游戏引擎会进行自渲染并运行至登录页或大厅界面。游戏启动完成后，引擎侧将调用completeLaunch方法通知ArkTS侧，ArkTS侧接收到该通知后，会调用游戏启动加速服务[completeGamePrelaunch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#completegameprelaunch)接口。此时，游戏加速服务在收到游戏已启动完成的通知后，会对游戏进程执行深度冻结和内存全量换出，同时游戏的UIAbility也将进入[onBackground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onbackground)生命周期。
+1. 在UIAbility的[onForeground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onforeground)生命周期中，游戏引擎会进行自渲染并运行至登录页或大厅界面。游戏启动完成后，引擎侧将调用completeLaunch方法通知ArkTS侧，ArkTS侧接收到该通知后，会调用游戏启动加速服务[completeGamePrelaunch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/graphics-accelerate-launchacceleration#completegameprelaunch)接口。此时，游戏加速服务在收到游戏已启动完成的通知后，会对游戏进程执行深度冻结和内存全量换出，同时游戏的UIAbility也将进入[onBackground](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onbackground)生命周期。
 
-```typescript
+```TypeScript
 static async completeLaunch(context: Context) {
   if (canIUse("SystemCapability.GraphicsGame.LaunchAcceleration")) {
     // The process logic of preluanch completion.
@@ -117,9 +116,9 @@ static async completeLaunch(context: Context) {
 }
 ```
 
-5. （可选）部分开发者希望在游戏预启动后，用户首次打开游戏时显示Logo、健康游戏公告或其他自定义页面，然后再进入登录界面。为实现该效果，可以新增isFirstLaunch标识（首次打开游戏，默认值为false）。由于游戏预启动后用户首次打开游戏时会触发[onNewWant](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)生命周期，因此在该生命周期中，如果识别为预启动，则设置isFirstLaunch = true；如果退后台或退出游戏，在onBackground生命周期中，如果isFirstLaunch = true，则恢复默认值false，即下一次进入游戏时非首次打开。在页面展示代码中，通过isFirstLaunch标识选择不同的显示逻辑。
+1. （可选）部分开发者希望在游戏预启动后，用户首次打开游戏时显示Logo、健康游戏公告或其他自定义页面，然后再进入登录界面。为实现该效果，可以新增isFirstLaunch标识（首次打开游戏，默认值为false）。由于游戏预启动后用户首次打开游戏时会触发[onNewWant](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#onnewwant)生命周期，因此在该生命周期中，如果识别为预启动，则设置isFirstLaunch = true；如果退后台或退出游戏，在onBackground生命周期中，如果isFirstLaunch = true，则恢复默认值false，即下一次进入游戏时非首次打开。在页面展示代码中，通过isFirstLaunch标识选择不同的显示逻辑。
 
-```typescript
+```TypeScript
 let isFirstLaunch: boolean = false;
 
 export function getIsFirstLaunch(): boolean {
@@ -133,7 +132,7 @@ export function setIsFirstLaunch(flag: boolean) {
 }
 ```
 
-```typescript
+```TypeScript
 onNewWant(_want: Want, _launchParam: AbilityConstant.LaunchParam): void {
   Logger.info(TAG, 'Ability onNewWant');
   let isPrelaunchStart = GameLaunch.getIsPrelaunchStart(this.context);
@@ -144,7 +143,7 @@ onNewWant(_want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
 
-```typescript
+```TypeScript
 onBackground(): void {
   // Ability has back to background
   Logger.info(TAG, 'Ability onBackground');

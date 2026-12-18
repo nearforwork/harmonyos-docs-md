@@ -12,9 +12,9 @@
 2. 在左上角的应用列表中点击"切换至项目"，选择需要调试的项目。
 
 
-3. 在左侧导航栏选择"质量和运维 > 云调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/XZ7xbTZgQ3uIJ4Bi98Jk9w/zh-cn_image_0000002821184421.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=289370523036C9335B67F14E4ACE395C390A2694C754273DCDE286D329185D57 "点击放大")
+3. 在左侧导航栏选择"质量和运维 > 云调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/XZ7xbTZgQ3uIJ4Bi98Jk9w/zh-cn_image_0000002821184421.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A67608D5433DCBF5B3C43F3618BDD5ACC39389A59D6BFECBF04CC461799A74 "点击放大")
 
-4. 在"测试报告"页签下点击右侧的"单机调试"，您可以查看优惠时长、套餐余额和按量付费的额度消耗。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/p_6GSmYyRCycrySbzxwm2w/zh-cn_image_0000002789797784.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CE7D02A50E17335431365214C52A2E556FED699ED603637083CFFF8E531734 "点击放大")
+4. 在"测试报告"页签下点击右侧的"单机调试"，您可以查看优惠时长、套餐余额和按量付费的额度消耗。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/p_6GSmYyRCycrySbzxwm2w/zh-cn_image_0000002789797784.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A787F70A1CFCABD07014D2731480D3564DE23D9ECE6E8B6E1D0331A36AC609 "点击放大")
 
-5. 点击对应调试机型"操作"列的"查看"，即可查看相关测试信息。在测试报告详情页中，您可以查看历史调试设备的详情信息，应用的安装记录，以及历史截屏数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TnAqjTfbTPeAWQhZyVvRpw/zh-cn_image_0000002818837239.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CC418ACACE22A6C46AC76CC8CA8B78E5136EBC3B9DBAF8DD1E3EC15C027648 "点击放大")
+5. 点击对应调试机型"操作"列的"查看"，即可查看相关测试信息。在测试报告详情页中，您可以查看历史调试设备的详情信息，应用的安装记录，以及历史截屏数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/TnAqjTfbTPeAWQhZyVvRpw/zh-cn_image_0000002818837239.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED492D7536D5C00A401ECC3B0B78C09951C758C7C6C03363096D5BF7D9BBED26 "点击放大")
 

@@ -6,10 +6,13 @@
 
 结合实际应用，本文将分为以下几种场景介绍Web页面跨域解决方案：
 
-* [本地资源跨域](#section6164167185112)：当Web页面访问本地文件系统资源时，由于本地文件协议与网页协议不同而引发的跨域问题。
-* [远程请求跨域](#section1281615241211)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
-* [跨域请求的Cookie设置](#section1081074115327)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
-* [自定义协议跨域](#section47286466323)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
+* [本地资源跨域](#本地资源跨域)：当Web页面访问本地文件系统资源时，由于本地文件协议与网页协议不同而引发的跨域问题。
+
+* [远程请求跨域](#远程请求跨域)：Web页面向不同域名、端口或协议的远程服务器发送请求（如API接口调用）时，因源的不同而受到的跨域限制。
+
+* [跨域请求的Cookie设置](#跨域请求的cookies设置)：在跨域请求过程中，需要传递Cookie等身份凭证时，因浏览器安全策略的限制，导致Cookie无法正常携带或读取的问题。
+
+* [自定义协议跨域](#自定义协议跨域)：应用通过自定义协议（如app://）与本地服务或其他应用进行通信时，由于协议存在差异而导致的跨域交互问题。
 
 ## 本地资源跨域
 
@@ -20,9 +23,13 @@
 本地资源跨域具体的安全限制表现如下：
 
 * AJAX(XMLHttpRequest/Fetch)：无法向另一个本地文件发送请求，会遇到经典的CORS（跨域资源共享）错误。
+
 * 访问iframe内容：如果一个file://协议页面通过<iframe>嵌入另一个本地文件，父页面无法使用JavaScript读取或操作iframe内部的内容。
+
 * Web Workers：可能无法从本地文件启动。
+
 * 某些HTML5 API：如localStorage和sessionStorage的访问可能会受到更严格的限制，甚至在某些情况下不可用。
+
 * CSS和JavaScript模块：使用import、@import或<link rel="modulepreload">引用其他本地模块文件时，可能会失败。
 
 本节以"WebView加载本地H5离线包（file://协议），且该离线H5发起HTTP请求"的场景举例，介绍file协议下不同源跨域问题的解决方案。
@@ -46,7 +53,7 @@
 
 在当前示例中，本地H5页面存放在工程的resfile目录下，通过setPathAllowingUniversalAccess()设置resfile目录，将本地H5及其引用资源文件都放在允许跨域访问的路径列表中，解决页面发起http请求跨域问题。
 
-```typescript
+```TypeScript
 Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.controller })
   .onControllerAttached(() => {
     try {
@@ -68,17 +75,19 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
 ### 场景描述
 
-在Web应用中，当前端页面向不同源的远程服务器发送请求以获取数据时，浏览器会因为同源策略而拦截响应，导致请求失败。这种场景在前后端分离架构中十分常见，例如前端应用部署在http://***a.com，而后端API部署在http://***b.com（域名不同），或者调用第三方服务（如http://www.***thirdparty.com）时，都会触发远程请求跨域问题。
+在Web应用中，当前端页面向不同源的远程服务器发送请求以获取数据时，浏览器会因为同源策略而拦截响应，导致请求失败。这种场景在前后端分离架构中十分常见，例如前端应用部署在http://***a.com，而后端API部署在http://***b.com（域名不同），或者调用第三方服务（如http://www.\*\*\*thirdparty.com）时，都会触发远程请求跨域问题。
 
 ### 实现原理
 
 远程请求跨域的解决方案基于浏览器的跨域资源共享（CORS）机制或间接代理方式，其核心是通过服务器配置或中间层转发来消除源的差异：
 
 * CORS（跨域资源共享）：由服务器端进行响应头配置，明确允许特定源的请求访问资源。服务器通过设置Access-Control-Allow-Origin指定允许的源，Access-Control-Allow-Methods指定允许的请求方法，Access-Control-Allow-Headers指定允许的请求头，使浏览器认可跨域请求的合法性。在ArkWeb中发起请求时，无需特殊配置，只需服务器正确设置CORS即可。
+
 * 代理请求：在WebView中设置拦截器拦截Web页面发起的跨域请求，使用[rcp（数据请求）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp)代理请求到目标远程服务器。rcp与远程服务器的通信不受浏览器限制，因此可以接收到服务器的响应结果，但将结果传回WebView时仍需配置跨域响应头来解决跨域问题。
 
-  **图1**代理请求方案流程图   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/yFQAQuAhS2KO-ouVeU2mhQ/zh-cn_image_0000002807107268.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF0001B0ED8F72B8D0A015E52077D2A71FBD1BAD25DACB3F2E24CD32E1235B7 "单击放大")
+  **图1** 代理请求方案流程图
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Y8kUguSATaKQUxOfjm4ocA/zh-cn_image_0000002810605354.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6739CF384271FE8BBA747E812413AC5DF25AFE0B772974A369F55C087ADA43AA)
 
 ### 开发步骤
 
@@ -88,7 +97,7 @@ Web({ src: 'resource://resfile/LocalResource/dist/index.html', controller: this.
 
 将Access-Control-Allow-Origin、Access-Control-Allow-Methods、Access-Control-Allow-Headers等配置根据自身开发的实际情况设置在响应头上。需要注意的是，修改跨域头Access-Control-Allow-Origin时需要匹配具体域名，避免使用通配符"*"。
 
-```typescript
+```TypeScript
 appB.use(cors({
   origin: 'http://www.a.harmonyos:8080',
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
@@ -103,7 +112,7 @@ appB.use(cors({
 
    通过[setWebSchemeHandler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setwebschemehandler12)为当前Web组件配置拦截器，专门用于拦截HTTP协议请求。当拦截到请求后，可在WebSchemeHandler的onRequestStart()回调中编写跨域请求的具体处理逻辑；回调中需返回true，以此告知Web组件"该请求已被拦截，无需继续执行默认请求流程"。
 
-   ```typescript
+   ```TypeScript
    Web({ src: 'http://www.a.harmonyos:8080/RemoteRequest/dist/index.html', controller: this.controller })
      .onControllerAttached(() => {
        try {
@@ -132,7 +141,7 @@ appB.use(cors({
 
 2. 使用RCP请求作为跨域请求的代理请求。
 
-   ```typescript
+   ```TypeScript
    export class HttpProxy {
      session?: rcp.Session;
 
@@ -163,7 +172,7 @@ appB.use(cors({
 
 3. 新建响应头，将跨域响应头配置到新响应头上，将新响应头和RCP请求的结果都放到拦截器的[Class (WebResourceHandler)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webresourcehandler)中，通知Web组件被拦截的请求已经完成。
 
-   ```typescript
+   ```TypeScript
    private handleResponse(res: rcp.Response, resourceHandler: webview.WebResourceHandler,
      options: HttpProxyOptions): void {
      let response = new webview.WebSchemeHandlerResponse();
@@ -197,15 +206,18 @@ appB.use(cors({
 跨域请求的Cookie设置需要同时满足前端请求配置与服务器响应头要求，核心是通过显式声明允许Cookie跨域传输，消除浏览器的安全限制。
 
 * 前端配置：在发送跨域请求时，需设置credentials: 'include'（Fetch API）或withCredentials: true（XMLHttpRequest），告知浏览器允许携带Cookie。
+
 * WebView配置：调用[putAcceptCookieEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webcookiemanager#putacceptcookieenabled)接口以允许携带Cookie。
-* 服务器配置：响应头需包含Access-Control-Allow-Credentials: true，明确允许跨域请求携带Cookie；同时Access-Control-Allow-Origin不能为通配符"*"，必须指定具体的前端源（如http://www.***a.com），确保权限可控。
+
+* 服务器配置：响应头需包含Access-Control-Allow-Credentials: true，明确允许跨域请求携带Cookie；同时Access-Control-Allow-Origin不能为通配符"*"，必须指定具体的前端源（如http://www.\*\*\*a.com），确保权限可控。
+
 * Cookie属性：根据业务开发需要，设置合适的允许携带的Cookie属性。
 
 ### 开发步骤
 
 1. 在Web前端访问服务器时，设置withCredentials: true。
 
-   ```typescript
+   ```TypeScript
    const response = await axios.post('http://www.b.harmonyos:8080/api/getCookies', {}, {
      withCredentials: true
    });
@@ -213,7 +225,7 @@ appB.use(cors({
 
 2. 在ArkWeb中，使用[Class (WebCookieManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webcookiemanager)的相关接口，完成允许携带Cookie、获取A域名下的Cookie、将Cookie设置到B域名下的操作。
 
-   ```typescript
+   ```TypeScript
    webview.WebCookieManager.putAcceptCookieEnabled(true);
    webview.WebCookieManager.putAcceptThirdPartyCookieEnabled(true)
    let value = webview.WebCookieManager.fetchCookieSync('http://www.a.harmonyos');
@@ -223,7 +235,7 @@ appB.use(cors({
 
 3. 服务器端在响应头中添加Access-Control-Allow-Credentials: true，将Access-Control-Allow-Origin设置为具体域名（非通配符"*"）。
 
-   ```typescript
+   ```TypeScript
    appB.use(cors({
      origin: 'http://www.a.harmonyos:8080',
      methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
@@ -241,13 +253,14 @@ appB.use(cors({
 ### 实现原理
 
 * 拦截自定义协议替换为本地资源加载：通过[Class (WebSchemeHandler)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webschemehandler)拦截器，在WebView加载页面资源时，对自定义协议的资源进行拦截，返回读取的本地资源。
+
 * 拦截自定义协议调用系统弹窗：通过[Class (WebSchemeHandler)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webschemehandler)拦截器，拦截自定义协议接口，调用系统弹窗提示"已拦截自定义协议"。
 
 ### 开发步骤
 
 1. 为自定义协议app://设置拦截器。
 
-   ```typescript
+   ```TypeScript
    this.schemeHandler.onRequestStart((request: webview.WebSchemeHandlerRequest,
      resourceHandler: webview.WebResourceHandler) => {
 
@@ -261,7 +274,7 @@ appB.use(cors({
 
 2. 拦截WebView组件加载页面资源时的自定义协议资源，读取对应的本地资源文件进行替换，创建响应头，将响应头和读取的本地资源设置到拦截器的resourceHandler中。
 
-   ```screen
+   ```TypeScript
    let pathArray = request.getRequestUrl().split('app://');
    let filePath = this.uiContext.getHostContext()!.resourceDir + '/CustomProtocol/dist/' +
    pathArray[pathArray.length-1];
@@ -291,7 +304,7 @@ appB.use(cors({
 
 3. 拦截自定义协议接口，调用显示系统弹窗接口，提示自定义协议已被拦截，返回true拦截该请求。
 
-   ```typescript
+   ```TypeScript
    if (request.getRequestUrl().includes('openDialog')) {
      this.promptAction.showToast({
        message: $r('app.string.CustomProtocol_toast'),

@@ -27,7 +27,7 @@ struct IrregularShape {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bqRt7q5SQ2yQOW-iedWhPw/zh-cn_image_0000002658965027.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=352338E63FAC9953B6B08D98F94ABCAF0411A359DB7FC3CD4B2A4317A0169F9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bqRt7q5SQ2yQOW-iedWhPw/zh-cn_image_0000002658965027.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF53F92C85388AE47985E3A38E4660BF258351727DD244BCE179CF122D10B19 "点击放大")
 
 ## 背景知识
 
@@ -131,7 +131,7 @@ borderRadius属性从规格上是相对于组件的大小而言的，当组件�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/e6jkLZibR12nwta6bSxbQQ/zh-cn_image_0000002628605822.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E6A211406A0355F649D3596E4A609F1B1AAAA4CEFA5F89A5E2B758339EDA26 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/e6jkLZibR12nwta6bSxbQQ/zh-cn_image_0000002628605822.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6343B37EF71908E205910DF51807A27692AEBDCDF2746DD05FE46B8CB786598 "点击放大")
 * **方案二：绘制带圆角的组件** 。
 
   某些场景下可能需要绘制出带有圆角或其他形状的图形，此时可以使用Path组件进行绘制。
@@ -165,7 +165,7 @@ borderRadius属性从规格上是相对于组件的大小而言的，当组件�
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/lZgd4KiATZe5V0hDu_J10A/zh-cn_image_0000002658845075.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7068DD0219A384E59185BD6E93D8971DE1B405BA4EDB1F9BB5232F4EEA7413E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/lZgd4KiATZe5V0hDu_J10A/zh-cn_image_0000002658845075.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B59E83BCFA515FF976BA4615717CBDE544E053FBE3644B5675B2D8CE5B865A "点击放大")
 
 ## 总结
 

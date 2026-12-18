@@ -28,7 +28,7 @@
 
 * 安装应用：两部设备应用安装后，登录账号，在设置->云空间中找到开发应用同步开关，如下图中的端云协同demo，打开同步开关，可以借助IDE的[Device File Browser](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer)浏览/data/storage/el2/cloud目录。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-iKMreeMR52761TKYI5JbA/zh-cn_image_0000002834465283.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0220046231947AFE3D220F63A5A2413431C3619167733A269642334C10966D2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_Rt4oegdQ3eEfyenugHvRg/zh-cn_image_0000002810524072.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=96175D5368DA546F597D999A89791D7317C9F0C69C4400448C8D92D8612453A0)
 
 ### 接口说明
 

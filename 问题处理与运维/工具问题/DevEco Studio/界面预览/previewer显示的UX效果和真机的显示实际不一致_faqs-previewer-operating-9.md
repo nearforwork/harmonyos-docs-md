@@ -32,17 +32,17 @@ struct Index {
 
 previewer效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/zKo4v-EhSfe6-P0Twurerg/zh-cn_image_0000002658807357.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E9AEF815287262AF0B42984B0E58E220FD1357555B7EB38759FECE027770CED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/zKo4v-EhSfe6-P0Twurerg/zh-cn_image_0000002658807357.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F051054EA0B5BDCA5B6AF96AE506160B5FBDB2FED04718D4297B5DD4D292CA5A "点击放大")
 
 真机效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/qVwIfP7PSYm_oI4ZA-gRiA/zh-cn_image_0000002628408096.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=202623058CD0997F39F811D54A9B4BB5A2C69471565B985ECCE67E74DF2E847B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/qVwIfP7PSYm_oI4ZA-gRiA/zh-cn_image_0000002628408096.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0712C65EE240B987FF27A4ECFEEB92296800249F30E3DC0F55A409FC271EE2 "点击放大")
 
 可以发现真机的Text组件两侧留有空白。
 
 ## 背景知识
 
-* previewer可以看到previewer设备的屏幕尺寸： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/JOt572RqQ8SA93g12Ma9ew/zh-cn_image_0000002628567996.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=71CA756112AB4106E7CC93E6A79F31A4A4525ECEBFE4C28C229FA22AF095E761 "点击放大")
+* previewer可以看到previewer设备的屏幕尺寸： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/JOt572RqQ8SA93g12Ma9ew/zh-cn_image_0000002628567996.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC5252EBF93E1E1F77C5CABD6EF183778A86AAA98B56BCB64EE8D5782B5C5D5 "点击放大")
 
   1080px换算成vp是360vp。
 * 屏幕管理API @ohos.display可以参考[如何获取手机屏幕信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-242)。

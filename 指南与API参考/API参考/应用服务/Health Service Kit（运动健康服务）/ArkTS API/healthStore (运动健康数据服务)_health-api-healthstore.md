@@ -858,7 +858,7 @@ insertDataSource(dataSource: DataSourceBase): Promise<string>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -935,7 +935,7 @@ readDataSource(request: DataSourceReadRequest): Promise<DataSource[]>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1001,7 +1001,7 @@ updateDataSource(dataSource: DataSource): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1081,7 +1081,7 @@ saveData(sampleData: SamplePoint[] | SamplePoint): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1153,7 +1153,7 @@ saveData(exerciseSequence: ExerciseSequence[] | ExerciseSequence): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1273,7 +1273,7 @@ saveData(healthSequence: HealthSequence[] | HealthSequence): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1379,7 +1379,7 @@ readData<T extends SamplePoint>(request: SamplePointReadRequest): Promise<T[]>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1451,7 +1451,7 @@ readData<T extends ExerciseSequence>(request: ExerciseSequenceReadRequest): Prom
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1537,7 +1537,7 @@ readData<T extends HealthSequence>(request: HealthSequenceReadRequest): Promise<
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1613,7 +1613,7 @@ deleteData(request: SamplePointDeleteRequest | SamplePointDeleteRequest[]): Prom
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1679,7 +1679,7 @@ deleteData(request: ExerciseSequenceDeleteRequest | ExerciseSequenceDeleteReques
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1744,7 +1744,7 @@ deleteData(request: HealthSequenceDeleteRequest | HealthSequenceDeleteRequest[])
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1809,7 +1809,7 @@ deleteData(samplePoint: SamplePoint | SamplePoint[]): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1878,7 +1878,7 @@ deleteData(exerciseSequence: ExerciseSequence | ExerciseSequence[]): Promise<voi
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -1950,7 +1950,7 @@ deleteData(healthSequence: HealthSequence | HealthSequence[]): Promise<void>
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -2021,7 +2021,7 @@ aggregateData<T extends AggregateResult>(request: AggregateRequest | AggregateRe
 
 |错误码ID|错误信息|
 |:--------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|
@@ -2111,7 +2111,7 @@ requestAuthorizations(context: common.UIAbilityContext, request: AuthorizationRe
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 
 **示例：**
@@ -2181,7 +2181,7 @@ getAuthorizations(request: AuthorizationRequest): Promise<AuthorizationResponse>
 
 |错误码ID|错误信息|
 |:------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 |[1002701001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002701001-网络错误)|Network error. The network is unavailable.|
 |[1002702001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002702001-账号未登录)|Account error. The user has not logged in with HUAWEI ID.|
@@ -2245,8 +2245,8 @@ cancelAuthorizations(): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)，其他错误码请参见[华为账号服务ArkTS错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-account-kit)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 
 **示例：**
 
@@ -2292,8 +2292,8 @@ syncAll(): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:--------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:--------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[801](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section801-该设备不支持此api)|Capability not supported. Failed to call the API due to limited device capabilities.|
 |[1002700001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700001-系统内部错误)|System internal error.|
 |[1002700002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1002700002-数据库异常)|Database processing error.|

@@ -23,7 +23,7 @@
 
 **图1** 关系型数据库运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/i8oH2xM-Tbqfw0jbQJeiAg/zh-cn_image_0000002834464217.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55F430E10385DD1F36160EF84427956DE8722CF9D22C41829A4501F2DA3D8B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/RatQEFe4SQu4AW4ETL_o3Q/zh-cn_image_0000002838522903.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BFF21C49B7AAF093FDCA372D6C9F01054E42CF833EFAE7939D93049079F364)
 
 ## 约束限制
 

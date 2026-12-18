@@ -83,7 +83,7 @@ async function validateCertChainWithCustomTrustAnchor(): Promise<void> {
     // 校验失败
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```
@@ -151,7 +151,7 @@ async function validateCertChainWithSystemCa(): Promise<void> {
   } catch (err) {
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```
@@ -252,7 +252,7 @@ async function validateCertChainWithCrl(): Promise<void> {
       console.error('certificate has been revoked');
     } else {
       console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-      throw new Error(error.message)
+      throw new Error(error.message);
     }
   }
 }
@@ -321,13 +321,13 @@ async function validateSm2CertChain(): Promise<void> {
     for (let i = 0; i < result.certChain.length; i++) {
       let subject = result.certChain[i].getSubjectX500DistinguishedName().getName(cert.EncodingType.ENCODING_UTF8);
       console.info(`Cert ${i} subject: ${subject}`);
-      let alg = result.certChain[i].getSignatureAlgName()
+      let alg = result.certChain[i].getSignatureAlgName();
       console.info(`Cert ${i} Signature Algorithm: ${alg}`);
     }
   } catch (err) {
     let error = err as BusinessError;
     console.error('validate failed, errCode: ' + error.code + ', errMsg: ' + error.message);
-    throw new Error(error.message)
+    throw new Error(error.message);
   }
 }
 ```

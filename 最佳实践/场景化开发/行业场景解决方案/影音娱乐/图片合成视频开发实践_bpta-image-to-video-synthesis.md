@@ -5,7 +5,9 @@
 在个人相册制作、电商产品展示、理财销售回放等多个场景中，都需要将图片合成视频。开发者通过调用Image Kit、视频编码、媒体数据封装提供的接口，可以实现图片合成视频的功能。
 
 * [Image Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overview)提供图片的解码、编码、编辑、元数据处理等功能。
+
 * [视频编码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding)可将未压缩的视频数据压缩为视频码流，如H.264、H.265。
+
 * [媒体数据封装](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-muxer)可完成媒体文件的封装，将编码后的音视频数据，按一定的格式写入媒体文件中。
 
 本文以图库图片合成视频场景为例，介绍图片解码、图片数据编码、视频生成的主要步骤，并给出开发过程中常见问题的分析思路和解决方案。
@@ -16,21 +18,21 @@
 
 以将图库中的图片转换为MP4文件为例，本场景展示使用图片和编解码的基础能力来实现图片合成视频的功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lZtqiNmaR6iFCebFdVQ69A/zh-cn_image_0000002835387281.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F47040DD2040A7CA0DDC66DED917396EBC891BFF791DD10B0E4E93F8B4F179EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tMZtrgteTlWrRQG_7a2k3w/zh-cn_image_0000002839206765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEC242D8E1052F9DE438A996485F3ED6373D83EEE481B8B45FB7B50DA703071)
 
 ### 实现原理
 
-[Image Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overview)中的[Interface (PixelMap)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
+[Image Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overview)中的[Interface (PixelMap)](https://developer.huawei.ditamap)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aYu3hbqbTeaeh27nPJLZXw/zh-cn_image_0000002835547243.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30E42FE7997EB136AD5F9861033D7DE95F780D1A1B5A94C6E216A3BA49656E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/eVy_UQP0T62HcJUQO8O2Rg/zh-cn_image_0000002811006860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F645AB5CC4C55E79C46BCF965A0FB0D49C90D92FBA85D4EDD84616F1DD7986F)
 
-如果需要使用[Surface模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导 (C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-window-guidelines)。
+如果需要使用[Surface模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-window-guidelines)。
 
 ### 开发步骤
 
 1. 使用[Class (PhotoViewPicker)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)从图库中选择图片，数量不少于两张。当选择数量不足两张时，将弹出提示框。
 
-   ```typescript
+   ```screen
    // Use photoAccessHelper to pull up the gallery and select images.
    let photoSelectOptions = new photoAccessHelper.PhotoSelectOptions();
    photoSelectOptions.MIMEType = photoAccessHelper.PhotoViewMIMETypes.IMAGE_TYPE;
@@ -52,13 +54,15 @@
      });
    ```
 
-2. 遍历处理从图库选择的图片。 （1）读取图片数据并创建ImageSource。
+2. 遍历处理从图库选择的图片。
 
-   （2）配置图片解码参数，使用imageSource.[createPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#createpixelmap7)()获取解码后的PixelMap。
+   （1）读取图片数据并创建imageSource。
+
+   （2）配置图片解码参数，使用imageSource.[createPixelMap](https://developer.huawei.ditamap)()获取解码后的PixelMap。
 
    （3）将PixelMap保存到队列中。
 
-   ```typescript
+   ```TypeScript
    // Decode the image and pass it to the native.
    async processImages() {
      for (let i = 0; i < this.imageUri.length; i++) {
@@ -117,7 +121,7 @@
 
    （1）初始化视频编码环境。
 
-   ```cpp
+   ```CPP
    // Initialize the encoder environment, create and configure the muxer.
    int32_t Transcoding::InitEncoder() {
        CHECK_AND_RETURN_RET_LOG(!isStarted_, AVCODEC_SAMPLE_ERR_ERROR, "Already started.");
@@ -144,7 +148,7 @@
 
    （2）创建封装器。
 
-   ```cpp
+   ```CPP
    int32_t Muxer::Create(int32_t fd) {
        muxer_ = OH_AVMuxer_Create(fd, AV_OUTPUT_FORMAT_MPEG_4);
        CHECK_AND_RETURN_RET_LOG(muxer_ != nullptr, AVCODEC_SAMPLE_ERR_ERROR, "Muxer create failed, fd: %{public}d", fd);
@@ -154,7 +158,7 @@
 
    （3）创建编码器。
 
-   ```cpp
+   ```CPP
    // Create and configure encoder.
    int32_t Transcoding::CreateVideoEncoder() {
        int32_t ret = videoEncoder_->Create(sampleInfo_.outputVideoCodecMime);
@@ -172,7 +176,7 @@
 
    （1）启动编码器和封装器，启动编码输入输出处理线程。
 
-   ```cpp
+   ```CPP
    // Start the encoder, create input and output thread.
    int32_t Transcoding::Start() {
        std::unique_lock<std::mutex> lock(mutex_);
@@ -206,7 +210,7 @@
 
    （2）编码器输入线程从PixelMap队列中取出待编码数据，然后复制到编码器输入队列中。
 
-   ```cpp
+   ```CPP
    // Encoding input thread.
    void Transcoding::VideoEncInputThread() {
        while (true) {
@@ -248,7 +252,7 @@
 
    （3）编码器输出线程从编码器输出队列中取出已编码的数据送入封装器。
 
-   ```cpp
+   ```CPP
    // Encoding output thread.
    void Transcoding::VideoEncOutputThread() {
        while (true) {
@@ -287,7 +291,7 @@
 
 5. 所有图片都处理完成后，使用[Video](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-media-components-video)组件播放合成后的视频。
 
-   ```typescript
+   ```TypeScript
    // Play videos using the Video component.
    Video({
      src: this.videoSrc,
@@ -319,7 +323,7 @@
 
    （1）创建安全控件按钮。
 
-   ```typescript
+   ```TypeScript
    // Use SaveButton Component to Save Video.
    SaveButton({ text: SaveDescription.SAVE_TO_GALLERY })
      .width('100%')
@@ -344,7 +348,7 @@
 
    （2）调用MediaAssetChangeRequest.[createImageAssetRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-mediaassetchangerequest#createimageassetrequest11)()和PhotoAccessHelper.[applyChanges](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper#applychanges11)()接口，将视频保存到图库。
 
-   ```typescript
+   ```TypeScript
    // Save videos using photoAccessHelper.
    saveVideo() {
      let context = this.getUIContext().getHostContext();
@@ -379,7 +383,7 @@ buffer复制时没有考虑跨距的问题。视频编码需要注意宽高对�
 
 1. 获取编码器的跨距值。
 
-   ```cpp
+   ```CPP
    // Add the index and pointer of the input buffer to the inputBufferInfoQueue.
    void SampleCallback::OnNeedInputBuffer(OH_AVCodec *codec, uint32_t index, OH_AVBuffer *buffer, void *userData) {
        if (userData == nullptr) {
@@ -404,7 +408,7 @@ buffer复制时没有考虑跨距的问题。视频编码需要注意宽高对�
 
 2. 按照编码器的跨距值进行复制。
 
-   ```cpp
+   ```CPP
    // Copy the YUV 420SP format image data into the buffer while considering the stride of the image.
    void Transcoding::CopyStrideYUV420SP(CodecBufferInfo &bufferInfo, OH_PixelmapNative *pixelmap) {
        // Obtain the info of the Pixelmap.

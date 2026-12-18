@@ -902,7 +902,7 @@ getGlobalDisplayY(): number
 |PREVIEW_LANDING_STARTED|4|拖拽落回动效发起阶段。（落回动效发起时触发） **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |PREVIEW_LANDING_FINISHED|5|拖拽落回动效结束阶段。（落回动效结束时触发） **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |ACTION_CANCELED_BEFORE_DRAG|6|拖拽浮起落位动效中断。（已满足READY_TO_TRIGGER_DRAG_ACTION状态后，未达到动效阶段，手指抬手时触发） **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|PREPARING_FOR_DRAG_DETECTION^18+^|7|拖拽准备完成，可发起拖拽阶段。（按下350ms时触发） **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
+|PREPARING_FOR_DRAG_DETECTION^18+^|7|拖拽准备阶段，该阶段正在为拖拽检测做准备。（按下350ms时触发） **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 
 ## UnifiedData^10+^
 
@@ -1245,7 +1245,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fDWSmXohSmSslgVq06R7cQ/zh-cn_image_0000002805987074.png?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED06A013EA8D0B5B8CE31F80598498B10C7060032E644FD59C226D9217FACF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ry_2eL7YQbGH8k7czqcVeA/zh-cn_image_0000002838525437.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45CDDA1E9CA94046BBAA6B2D78BBE15F7B2EA198A15DFC739CDA414BA7A1688)
 
 ### 示例2（自定义落位动效）
 
@@ -1332,7 +1332,7 @@ struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-wx3f3kGTMGlgtgAx9Wrzg/zh-cn_image_0000002834466759.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CAF69E3D49738862B3F2EB20AF5BA8F9B1A43AD2E8D5219A2AAC10037456B22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-EfdYC1gTiygLLd8feQn1A/zh-cn_image_0000002810525534.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7271BEE99FCE21EA8E61B5E82EF8A4442869C6370F4C62011BEF33235C196016)
 
 ### 示例3（拖拽异步获取数据）
 
@@ -1637,7 +1637,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/QZb4Cs91TIG18voqT_cdXA/zh-cn_image_0000002806147006.png?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=10447F44AF20EBC0F2E830466FE7B4C31798EE83C1DFD759E6EC4C8AE643E8CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/TG6Px2pGSgqoQGwcdQgc0g/zh-cn_image_0000002838485467.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57A8AB5290AA7604DFB8AD44F996E4E4F5DE1DDD09A81191D59F864D0ED52E7)
 
 ### 示例5（获取包名和是否是跨设备）
 
@@ -1722,7 +1722,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/jmCYMaKhSCSf8khGs8D9Ug/zh-cn_image_0000002834386767.png?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=162FF1E1B5D52B98573D0BC15F74E189297E6085C8A62E0E3DB93B1A83AE962F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/k3y_mpjZQqW2DDoKpl__ew/zh-cn_image_0000002810365540.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=234425D74228CB31D8FC48FEFB3A48A5CD08E5BF09F1FE725F4FC19483543685)
 
 ### 示例6（拖拽支持悬停检测）
 
@@ -1808,7 +1808,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/hmBzhTC3TU2S7KZWCXUSMA/zh-cn_image_0000002805987076.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C54FFEBAFEAC1A42BE694AA17E0C561787EB6E738CA987274B6F8D6C65FF4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/bjteWxWAQEys9ih3GBGXjw/zh-cn_image_0000002838525439.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B9329DAFB3AE3649B7E318DE745F727200FDA808ED28777A45EEBA5583A5F6)
 
 ### 示例7（拖起方延迟提供数据）
 
@@ -1965,7 +1965,7 @@ struct VideoExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/NCaBpKIfRdmDH-6KFkdIog/zh-cn_image_0000002834466761.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E6BED89D997BDC06932CBFC00B4E6165624A864CB7A4EDDB2747E73C80F6971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LvrWDPcoT_eJV6NnuuOkAQ/zh-cn_image_0000002810525536.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=59063B66F02005EB0642FBBDF9A82023D362ECD4A76442242C196C8773F1F665)
 
 ### 示例8（拖拽自动隐藏指定组件）
 
@@ -2093,5 +2093,5 @@ struct DragEventAutoHideSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aGQKVlOhQhShi00FXwC4sw/zh-cn_image_0000002806147008.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3417E96CC69C811B99FC66D5DEC3D906E009F1240EC9C3D11AE2E6810C4476)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/KotcluYdRgCGqvW_ECXt-w/zh-cn_image_0000002838485469.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5295BEAE8197A059EDAB42713633D79640A6211B2701475F74C4008E6144A104)
 

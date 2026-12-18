@@ -5,7 +5,7 @@
 该模块主要提供常用的工具函数，实现字符串编解码（[TextEncoder](#textencoder)，[TextDecoder](#textdecoder)）、有理数运算（[RationalNumber^8+^](#rationalnumber8)）、缓冲区管理（[LRUCache^9+^](#lrucache9)）、范围判断（[ScopeHelper^9+^](#scopehelper9)）、Base64编解码（[Base64Helper^9+^](#base64helper9)）、内置对象类型检查（[types^8+^](#types8)）、对方法进行插桩和替换（[Aspect^11+^](#aspect11)）、虚拟机维测能力（[ArkTSVM^23+^](#arktsvm23)）、二进制流解码（[StringDecoder^12+^](#stringdecoder12)）、堆内存阈值配置（[HeapMemoryThreshold^24+^](#heapmemorythreshold24)）等功能。此外还提供获取对象Hash值（[util.getHash^12+^](#utilgethash12)）、获取主线程栈追踪信息（[util.getMainThreadStackTrace^20+^](#utilgetmainthreadstacktrace20)）等工具函数。
 > 说明
 >
-> 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+> * 本模块首批接口从API version 7开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 
 ## 导入模块
 

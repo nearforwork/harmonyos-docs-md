@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/R8M-t9jsSwu_dk_6o1MoFw/zh-cn_image_0000002834385455.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C9CB3A1F963F31ADEEB80B5BB362EFCCBB3F35E11B5F979793F8A35EE0AD42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tWFFZau2T6ezArfXrJfqdA/zh-cn_image_0000002810364242.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC44FA7054B38780A5A38AB675DAA20C419F56F2E858DC46726A90A4642D8AF)
 
 ## 接口说明
 
@@ -30,15 +30,15 @@
 
 **图1** 无翻页密码认证
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/kBHLZNSlRfiPfcM_y7qNFA/zh-cn_image_0000002805985766.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0846F993CCFA1A7E25C06267E9652380F9EE2F0C86FB61C81510DE73C97E0BF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_wkDT2BARxyxNtWriKPYgw/zh-cn_image_0000002838524139.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B159CF205827DD5E4BC13039C1AED8CA0E5337AC6899699B1BADEBD6538C8E)
 
 **图2** 翻页密码认证-1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/JpzoF6azS3uji3gN4Mn0rA/zh-cn_image_0000002834465449.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=05BAC6DAE871AF7973A29BD0B625BF37D8990403D369F68C057B8A537AFE9163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ISJ1v8kDSESq2DnYy-Wb0g/zh-cn_image_0000002810524238.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=467A2B3002016738BEA9E1D3DBD1E6DD1611099A8C6A244CBAD042840266EF10)
 
 **图3** 翻页密码认证-2
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mpjsYT7pRZmMf59gHyYOFQ/zh-cn_image_0000002806145700.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C9E2188AC4287C32718293D6183A374EA9AF84738C91D8A4AA3A1F577511598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QAP3RK9iSJmpTRWDm_FG3A/zh-cn_image_0000002838484171.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F152EC593E165C61B61D6D758238F7D60C3CFF5598432EA6E7EB385380124CD)
 
 交易信息格式说明如下：
 
@@ -64,7 +64,7 @@
 
 如图为PC端使用数字盾密码进行交易认证时对应的TUI界面示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/KsRKLLErTcyq9vK7mXosOQ/zh-cn_image_0000002834385457.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3F1F0F9C6648CD9CEB2D3D164E01AB0D2A267AEA8B434B6F2BE22C7F57DF48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/5sh4J4b2QI6FhF4pnLlrxA/zh-cn_image_0000002810364244.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E3BF76BDFA74C8184EA50EF401FB0B63D64781EB12FE7878D1B09B73D7033B)
 
 PC场景数字盾规格说明如下：
 

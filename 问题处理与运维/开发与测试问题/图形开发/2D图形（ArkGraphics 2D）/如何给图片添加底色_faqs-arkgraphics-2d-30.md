@@ -149,7 +149,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/j7eL09IzTrGClu6QZD5KXQ/zh-cn_image_0000002628553242.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=B47084F6E7D64498ECA38AE0CF86349CDE91F45C2EE33B9301165F4F68743ABC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/j7eL09IzTrGClu6QZD5KXQ/zh-cn_image_0000002628553242.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB0B7259C8D6227BA23348187D3014343748CE49A5B2D84FBB680F0FE95B192 "点击放大")
 
   也可改为：
 
@@ -278,7 +278,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Z2NRh-DaSMWW36vNxfcW1A/zh-cn_image_0000002658912557.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A8065094B3006393AB4498400B0170357574A1FDA3776F6303ED57ECB16B1BE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Z2NRh-DaSMWW36vNxfcW1A/zh-cn_image_0000002658912557.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BAFD1DB8715CA37A1ACC2D05B251B04B416766103D583D01C9D503CD9518F76 "点击放大")
 * **方案二** ：使用createPixelMap实现纯色背景。
   * 对一张蒙版图片创建纯色背景： 通过接口createPixelMapSync创建纯色图片，作为背景图。通过OffscreenCanvasRenderingContext2D进行离屏渲染，先绘制背景图，再把原图绘制在背景图上面，达到底色效果。
 
@@ -427,7 +427,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lQssgI0ZQLGNS0NuorFqEA/zh-cn_image_0000002658792619.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F2E9E471C800FA19EBD3BD6BF65E99AB4A9BD25FF1959FC8FDA5336C0481D9 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lQssgI0ZQLGNS0NuorFqEA/zh-cn_image_0000002658792619.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=967099D147CE1930B363D3DB6C039D3CEA99AC4DAE63F326561104C7F31B108C "点击放大")
   * 对蒙版图片多次创建纯色背景： 为避免批量处理图片导致线程阻塞，可采用异步接口[createPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreatepixelmap8)或多线程[TaskPool](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-introduction)。
 
     使用异步方法适用于轻量级任务，但无法并行处理任务，且若多个异步任务间存在时序依赖，可能导致回调嵌套问题。
@@ -777,7 +777,7 @@
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/C_JU2rUfRfepZRGNauAzJQ/zh-cn_image_0000002628393360.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6263FB9AA65E020337015FB9837EF3EB500A6513C2A6D0E358BFCC5F9775F66A "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/C_JU2rUfRfepZRGNauAzJQ/zh-cn_image_0000002628393360.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E98AF8955F4912FCCB49E2341AE5002CAF7DD1EF1F65DF0263CB4817241E716 "点击放大")
 * **方案三** ：使用readPixelsToBufferSync遍历像素中的透明像素实现纯色背景。
 
   通过接口[readPixelsToBufferSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#readpixelstobuffersync12)访问PixelMap的像素数据，对透明部分的像素点添加为底色。
@@ -943,7 +943,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/flN7P-ErQgmX3IkJuzH5ig/zh-cn_image_0000002628553246.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A4D894E7AC7D3B28948A1F3993063B9129E43B98BD1AFDF6CD0FF1880AFA50 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/flN7P-ErQgmX3IkJuzH5ig/zh-cn_image_0000002628553246.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B694255E37A2C7A827B8288DEF1D274F5045A7312CA3A9A0053E6D8F3B8978B "点击放大")
 
 **场景二**：为图片创建渐变色背景。
 
@@ -1065,7 +1065,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/woOXai2hRY-X23go0BRPeQ/zh-cn_image_0000002658912559.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7647DE619042F9F08D5D347F7FD5841778D91B66455080CF08208129687D4446 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/woOXai2hRY-X23go0BRPeQ/zh-cn_image_0000002658912559.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3C303FE09AEAE90F3A40B9209E9C0166EA6A6B9E202B386497E8B1788FA791 "点击放大")
 
 ## 总结
 

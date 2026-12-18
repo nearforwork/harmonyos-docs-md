@@ -10,7 +10,7 @@ Emitter用于同一进程内相同线程或不同线程间的事件处理，事�
 
 Emitter通过维护一个内部事件队列，来进行任务分发。应用需要先订阅某个事件并设置好该事件的回调方法，当应用程序发布事件后，就会往队列里面插入一个事件。任务队列会串行执行队列里面的任务，执行任务时会调用该任务订阅者的回调方法进行事件处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/UXQaVmj3SBSDLJ81Tocomw/zh-cn_image_0000002806145778.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B4704715F79B931C29E410FB9F5BD8CF547AA2713715BEE079E2FBE27F4306)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ys7subBXTzKEBxu4WRg1Dg/zh-cn_image_0000002838484249.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=238AAEFCD18A46006D040327E71168E4920D9F27887531C4E94A4E248956851C)
 
 ## 接口说明
 
@@ -44,10 +44,11 @@ Emitter通过维护一个内部事件队列，来进行任务分发。应用需�
    };
    // 定义一个事件的回调处理函数，当收到对应的事件后执行回调函数
    let callback: Callback<emitter.EventData> = (eventData: emitter.EventData) => {
-     this.messageOn = eventData.data!.content
+     if (eventData.data) {
+       this.messageOn = eventData.data.content
+     }
      console.info(`eventData: ${JSON.stringify(eventData)}`);
    }
-   // ···
    // 收到eventId为1的事件后执行回调函数
    emitter.on(event, callback);
    ```

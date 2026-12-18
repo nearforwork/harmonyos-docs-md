@@ -4,7 +4,7 @@
 
 用户证书凭据功能提供了用户级别的证书凭据（包含证书链和私钥）的安全存储、授权管理和签名能力。用户证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-overview)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/9_Ky-eNqT7KI-OGf9gJCHg/zh-cn_image_0000002806145682.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C378DBD39D941CF7443F154819A95DD32FD535211102670A6A30839D933BBBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/R1NfJtTpTMK16ACuiDZ40Q/zh-cn_image_0000002838484153.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=178FDF214632003DA8941221D61637AD5967A020CA360A472C795E752B3DCE11)
 
 用户证书凭据归属于设备的用户，可以由设备的用户通过系统设置应用进行安装和管理，应用也可以通过API拉起证书管理服务的对话框，引导用户完成安装。
 

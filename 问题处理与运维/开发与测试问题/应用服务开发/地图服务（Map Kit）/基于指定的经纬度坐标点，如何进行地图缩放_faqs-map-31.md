@@ -127,7 +127,7 @@ struct CustomScale {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9iTpgPLWSwmMzwsfQzogfw/zh-cn_image_0000002628394370.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A29A7CB6DB6B08FBEBE319B21A1AADE93742A47B80B503DDC42AAB054E534424 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9iTpgPLWSwmMzwsfQzogfw/zh-cn_image_0000002628394370.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D60BC076D0843DA8E21E749EC94CDDE03E905B276F59544FD6EC0D4958506E8 "点击放大")
 
 ## 常见FAQ
 

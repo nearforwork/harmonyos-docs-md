@@ -31,7 +31,7 @@
 
 相关接口详见[syncLoad](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#syncload8)。
 
-## 在UI主线程执行耗时任务
+## 主线程执行耗时任务导致非主线程同步等待
 
 **问题现象**
 

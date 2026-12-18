@@ -32,7 +32,7 @@ struct NavigationPage {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jOKVmWX-QQ6hX-OisXQpMg/zh-cn_image_0000002658959239.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B72CEB148D6700C357523F845B01DF2FFF32C7B97B5B6DD0B924D6CC8E5602 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/jOKVmWX-QQ6hX-OisXQpMg/zh-cn_image_0000002658959239.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ABC46074A2A503CF560F0AE3C15C97BE07AE94ADD4D158A32B1C469D7A1AC53 "点击放大")
 
 ## 背景知识
 
@@ -104,7 +104,7 @@ struct NavigationPage {
 
   效果预览:
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/D4vSxWTsSqqVnG2qb6-2Iw/zh-cn_image_0000002658839287.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B55F9F96CA863F1E9E18BDEAB016D5FFB7EF704F758D3027827DF50FCC1542 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/D4vSxWTsSqqVnG2qb6-2Iw/zh-cn_image_0000002658839287.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A0816689566DE4AD3E3FBC1A23D162148DDA276CBB75472043A8F2C428CD7C "点击放大")
 
 
 * **方案三**：调整圆角半径，当圆角半径较小时，可以减轻外侧线的显示。

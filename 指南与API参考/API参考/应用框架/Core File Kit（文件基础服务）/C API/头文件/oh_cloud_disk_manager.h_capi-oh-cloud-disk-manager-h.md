@@ -278,7 +278,7 @@ CloudDisk_ErrorCode OH_CloudDisk_RegisterSyncFolderChanges(const CloudDisk_SyncF
 |参数项|描述|
 |:--------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------|
 |const CloudDisk_SyncFolderPath syncFolderPath|表示同步根路径，参考：[CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo)。|
-|callback|注册的回调函数。|
+|callback|注册的回调函数。回调数据（syncFolderPath.value、changeDatas数组及其内部字符串）由系统内部分配且回调返回后不再回收，需在回调函数内使用完毕后自行释放（字符串与数组使用delete[]）。|
 
 **返回：**
 
@@ -329,11 +329,11 @@ CloudDisk_ErrorCode OH_CloudDisk_GetSyncFolderChanges(const CloudDisk_SyncFolder
 **参数：**
 
 |参数项|描述|
-|:--------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |const CloudDisk_SyncFolderPath syncFolderPath|查询的同步根路径，参考：[CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo)。|
 |uint64_t startUsn|查询起始的变更序列，范围：[0, 2^64 - 1]。|
 |size_t count|查询文件变更的数量，范围：[1, 100]。|
-|[CloudDisk_ChangesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-changesresult) **changesResult|表示查询文件变更的结果。详情请参阅[CloudDisk_ChangesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-changesresult)。|
+|[CloudDisk_ChangesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-changesresult) **changesResult|表示查询文件变更的结果。详情请参阅[CloudDisk_ChangesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-changesresult)。该结构体由系统内部分配，使用完毕后需自行释放：先逐条delete[]释放changeDatas[i]中的fileId.value、parentFileId.value、relativePathInfo.value，再free()释放changesResult本体。|
 
 **返回：**
 
@@ -358,11 +358,11 @@ CloudDisk_ErrorCode OH_CloudDisk_SetFileSyncStates(const CloudDisk_SyncFolderPat
 **参数：**
 
 |参数项|描述|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |const CloudDisk_SyncFolderPath syncFolderPath|待设置的同步根路径，参考：[CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo)。|
 |[const CloudDisk_FileSyncState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-filesyncstate) fileSyncStates[]|指定文件路径及其目标同步状态的[CloudDisk_FileSyncState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-filesyncstate)数组。|
 |size_t bufferLength|待设置同步状态数组的长度，范围：[1, 100]。|
-|[CloudDisk_FailedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-failedlist) **failedLists|输出参数。返回一个指向[CloudDisk_FailedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-failedlist)数组的指针，该数组包含设置失败的文件。|
+|[CloudDisk_FailedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-failedlist) **failedLists|输出参数。返回一个指向[CloudDisk_FailedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-failedlist)数组的指针，该数组包含设置失败的文件。设置失败数量大于0时返回有效指针，由系统内部分配，使用完毕后需先逐元素delete[]释放pathInfo.value，再delete[]释放数组本身；失败数量为0时返回nullptr。|
 |size_t *failedCount|输出参数。设置同步状态失败的文件列表数组长度。|
 
 **返回：**
@@ -388,11 +388,11 @@ CloudDisk_ErrorCode OH_CloudDisk_GetFileSyncStates(const CloudDisk_SyncFolderPat
 **参数：**
 
 |参数项|描述|
-|:------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |const CloudDisk_SyncFolderPath syncFolderPath|待查询的同步根路径，参考：[CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo)。|
 |[const CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo) paths[]|待查询同步状态[CloudDisk_PathInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-pathinfo)的数组。|
 |size_t bufferLength|待查询同步状态的数组的长度，范围：[1, 100]。|
-|[CloudDisk_ResultList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-resultlist) **resultLists|输出参数。返回一个查询到的文件同步操作结果，详情可参考：[CloudDisk_ResultList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-resultlist)。|
+|[CloudDisk_ResultList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-resultlist) **resultLists|输出参数。返回一个查询到的文件同步操作结果，详情可参考：[CloudDisk_ResultList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-resultlist)。查询结果数量大于0时返回有效指针，由系统内部分配，使用完毕后需先逐元素delete[]释放pathInfo.value，再delete[]释放数组本身；结果数量为0时返回nullptr。|
 |size_t *resultCount|输出参数。返回失败的文件数量。|
 
 **返回：**
@@ -411,7 +411,7 @@ CloudDisk_ErrorCode OH_CloudDisk_RegisterSyncFolder(const CloudDisk_SyncFolder *
 
 **描述**
 
-应用注册同步根。
+应用注册同步根。入参syncFolder及其内部字符串由调用方构造与管理，本接口仅拷贝其内容，不接管其所有权。
 
 **起始版本：** 21
 
@@ -463,7 +463,7 @@ CloudDisk_ErrorCode OH_CloudDisk_UnregisterSyncFolder(const CloudDisk_SyncFolder
 
 **描述**
 
-应用取消注册同步根。
+应用取消注册同步根。若同步根路径来自[OH_CloudDisk_GetSyncFolders()](#oh_clouddisk_getsyncfolders)的输出，取消注册完成后仍需释放该查询结果。
 
 **起始版本：** 21
 
@@ -548,9 +548,9 @@ CloudDisk_ErrorCode OH_CloudDisk_GetSyncFolders(CloudDisk_SyncFolder **syncFolde
 **参数：**
 
 |参数项|描述|
-|:------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------|
-|[CloudDisk_SyncFolder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-syncfolder) **syncFolders|输出参数。返回同步根路径数组[CloudDisk_SyncFolder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-syncfolder)。|
-|size_t *count|输出参数。当前网盘注册的所有同步根的数量。|
+|:------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[CloudDisk_SyncFolder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-syncfolder) **syncFolders|输出参数。返回同步根路径数组[CloudDisk_SyncFolder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-clouddisk-syncfolder)。该数组及其内部字符串由系统内部分配，使用完毕后需自行释放：先逐元素delete[]释放path.value与displayNameInfo.customAlias，再delete[]释放数组本身。|
+|size_t *count|输出参数。当前网盘注册的所有同步根的数量。当没有同步根时为0，此时返回的数组指针仍需释放。|
 
 **返回：**
 
@@ -575,9 +575,9 @@ CloudDisk_ErrorCode OH_CloudDisk_GetSyncFoldersEx(OH_CloudDisk_SyncFolderEx **sy
 **参数：**
 
 |参数项|描述|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OH_CloudDisk_SyncFolderEx](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-oh-clouddisk-syncfolderex) **syncFolders|输出参数。返回带占位符的同步根路径数组[OH_CloudDisk_SyncFolderEx](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-oh-clouddisk-syncfolderex)。|
-|size_t *count|输出参数。当前应用注册的带占位符同步根数量。当没有带占位符同步根时为0。|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[OH_CloudDisk_SyncFolderEx](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-oh-clouddisk-syncfolderex) **syncFolders|输出参数。返回带占位符的同步根路径数组[OH_CloudDisk_SyncFolderEx](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-clouddisk-oh-clouddisk-syncfolderex)。该数组及其内部字符串由系统内部分配，使用完毕后需自行释放：先逐元素delete[]释放path.value与displayNameInfo.customAlias，再delete[]释放数组本身。|
+|size_t *count|输出参数。当前应用注册的带占位符同步根数量。当没有带占位符同步根时为0，此时返回的数组指针仍需释放。|
 
 **返回：**
 

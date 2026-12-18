@@ -54,11 +54,11 @@
    access.off('stateChange', this.onReceiveEvent);
    ```
 
-2. 分析hilog日志，发现应用的订阅时间为14:16:50.545，对端设备回复消息的时间为14:16:50.543，对端设备已经回复过消息了，应用才订阅通知，因此订阅事件未能触发。若订阅BLE特征值变更事件后回调未触发，还需检查是否已调用setCharacteristicChangeNotification或setCharacteristicChangeIndication启用通知或指示能力，未启用则无法接收server端的特征值变更通知。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/OzI4357BTjiKSaS-7uckWQ/zh-cn_image_0000002682922530.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=80041F07E8C5E09B316AABCD12504A0B701C9285DB09ADD8349B3955779EED7D "点击放大")
+2. 分析hilog日志，发现应用的订阅时间为14:16:50.545，对端设备回复消息的时间为14:16:50.543，对端设备已经回复过消息了，应用才订阅通知，因此订阅事件未能触发。若订阅BLE特征值变更事件后回调未触发，还需检查是否已调用setCharacteristicChangeNotification或setCharacteristicChangeIndication启用通知或指示能力，未启用则无法接收server端的特征值变更通知。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/OzI4357BTjiKSaS-7uckWQ/zh-cn_image_0000002682922530.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=9838DABF2BF6B827D2D65ED0062614C4FACAA1A358A973951240D9D09F64E8BE "点击放大")
 
 3. 订阅stateChange事件会监听所有[BluetoothState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-access#bluetoothstate)状态变化，而不仅仅是最终的开启或关闭状态。关闭蓝牙时会经历STATE_BLE_TURNING_OFF中间态，最终到达STATE_OFF状态，每个状态变化都会触发回调。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9XQcVfw4RpGFqDco3RgJWQ/zh-cn_image_0000002712522461.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=36A79A61D9EB26177B1A217813F7F2E7A9B9F52DE4FE29A582B3B2B1D17F04C5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/9XQcVfw4RpGFqDco3RgJWQ/zh-cn_image_0000002712522461.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA7A10A08E07FDBE86AB5858EF79BCDFF5C672119ABA6746849B2CD98ED44523 "点击放大")
 
 ## 修改建议
 

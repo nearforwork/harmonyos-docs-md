@@ -6,7 +6,7 @@ Accessibility（信息无障碍）指的是确保任何人在任何情况下都�
 
 所以，无论是开发新的应用，还是对已有应用的更新，都应该考虑到无障碍需求，让应用能够被更多的人所使用。Accessibility Kit（无障碍服务）则为应用更好的适配无障碍，开放了必要的能力，如为组件添加无障碍焦点、无障碍朗读文本等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zTelsZQNQ-e7OVAyIq_zVQ/zh-cn_image_0000002806144456.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D671F97A066A8F15EB7690BE5C6D0AFDE3831EDD655FE884E69B8C0222DC656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/pwGm6OUkTXSdRYBef00P4g/zh-cn_image_0000002810522990.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF984F6450E91827EC7C138CB3E34CB59DD55A83155B04AD1163B3A7972EF226)
 
 * **系统服务：** 系统针对不同的障碍人群和障碍场景，提供了多种辅助服务能力，如屏幕朗读、大字体、高对比度文字、色彩校正、颜色反转、单声道音频、音量平衡、屏幕触控等。
 

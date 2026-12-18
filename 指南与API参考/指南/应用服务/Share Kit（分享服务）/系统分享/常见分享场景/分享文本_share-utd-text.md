@@ -6,7 +6,7 @@
 
 * 目标应用接收时，可便捷地处理文本内容。例如：将文字分享给备忘录，可新增一条备忘录内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/doT86AB3SzydvXgdGmUvzw/zh-cn_image_0000002834386401.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=67946F1DEC879574C62DF73E13094FB952D77037283C0B90D16413A45EA7F4F8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/KZBseoLRStaWnzY8tp2frg/zh-cn_image_0000002810365180.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB4DF9D87789BD6D946DFB03BCE771664CDB3A6507CED96850303BE91709C5E5)
 
 ## 开发步骤
 

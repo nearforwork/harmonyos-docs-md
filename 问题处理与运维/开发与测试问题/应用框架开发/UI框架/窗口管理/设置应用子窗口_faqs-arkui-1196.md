@@ -325,7 +325,7 @@
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/AUQk6r5JSrGgn1vR-UvTaQ/zh-cn_image_0000002689333382.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3FFC45CB07EEA990F711F4000E7AE3081080385F818A523202040AE63188FF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/AUQk6r5JSrGgn1vR-UvTaQ/zh-cn_image_0000002689333382.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A14323C4EFC58B68DAD8CD6109598167EA1DA772D4E6FB2CC5C4E16F9009D9 "点击放大")
 
 ## 常见FAQ
 

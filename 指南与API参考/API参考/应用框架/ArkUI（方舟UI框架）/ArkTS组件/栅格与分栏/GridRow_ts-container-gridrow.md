@@ -193,7 +193,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 >
 > * 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ExKeiRq4QGWLcmP78ucIOg/zh-cn_image_0000002834466913.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B35CC1C0EF0B1ED5B247E3CE152CDBEB6BA04C77C0E721195FF0CCEB0612B5C)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/F5iCCxYBQMW16leb0WNOGQ/zh-cn_image_0000002810525686.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66217F5B1239017CCEF4F7B5989D9CAC2B16DF1AB55778FFA25327672CBD1C5)
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -305,7 +305,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ZV2NI7UIQeW2hWIeDdORyg/zh-cn_image_0000002806147158.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=972FCF086DE46B9A5281CD4BF78587332592FF2075339CEA1B95F1E652DA6476)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qqJKDidUQm6EQLL7vTfJJg/zh-cn_image_0000002838485619.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=42ACE0E3FA90E905688A8CA8C460B2ECAEC6689560F1CC9C4D6286C62DC3900E)
 
 ### 示例2（AlignItems的基本用法）
 
@@ -375,5 +375,5 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/QBHEyxshReSQak4gFH3d-g/zh-cn_image_0000002834386919.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C102944CBC2EA6121CA83F0AAFE7792FB3730973658E652C6E19200CAD170E13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/19usCGxNS9qfCUWRXvVENA/zh-cn_image_0000002810365692.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=0904CDD1C358A2697E3209DB4582CAC1BD12338C39E3D69E7C7C941C1C880A96)
 

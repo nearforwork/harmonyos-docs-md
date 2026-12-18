@@ -4,11 +4,11 @@
 
 携带了actionButtons的通知示意图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/7DcXDSYbSl6Y2X_cerRcDA/zh-cn_image_0000002806146510.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=940AC2424A7A574CB8C046B324E56F42B36621B22C703D1DBCE1120425FEA75D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BTzBcSYZTTKys8covdtSEw/zh-cn_image_0000002838484977.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=A10C14DE6ED339E7DC6A194A3767E67542981098C55DB576345FC7CDDF45A282)
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/q-E6Xo9pSt26lvjFwgt0Ag/zh-cn_image_0000002834386269.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7E337E15CE584A13C53AE504C27F48B7B09EA8CD93606F45A4DD1157A35FAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8mn6wgeyTtScmVDcWOQBGQ/zh-cn_image_0000002810365050.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A77C84232968FAB3857C21BF1F43B4C6FF5BB1911194F661303A0DD3FAC5E2)
 
 ## 接口说明
 
@@ -89,7 +89,6 @@
      hilog.info(DOMAIN_NUMBER, TAG, 'Succeeded in getting want agent.');
      wantAgentObj = data;
 
-     // ...
    });
    ```
 

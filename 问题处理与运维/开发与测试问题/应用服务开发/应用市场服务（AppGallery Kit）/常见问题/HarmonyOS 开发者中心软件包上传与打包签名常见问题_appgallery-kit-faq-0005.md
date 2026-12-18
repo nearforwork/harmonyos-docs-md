@@ -3,7 +3,7 @@
 **Q：应用开发完成后，打好的app包上传应用市场，经常会遇到软件包报错的情况，阻塞上架流程。报错有错误码和无错误码两种场景：**
 
 * 常见的错误码：
-  * 上传软件包，提示软件包无效缺少依赖的包，错误码9。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/88IwWTj4TsGQIRZApx-asQ/zh-cn_image_0000002792068633.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC0C7EFEA270E45A0511B753BBECCFA97D96D5EA3CB5EA036873453401E7E786 "点击放大")
+  * 上传软件包，提示软件包无效缺少依赖的包，错误码9。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/88IwWTj4TsGQIRZApx-asQ/zh-cn_image_0000002792068633.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D2A484F9895D4B3B4F218F4D007DA73217588A6C8EEC1520E9538CAC1BBD6D "点击放大")
 
   * 上传软件包，提示非法软件包，错误码991。
   * 使用Profile打包，上传软件包报错误码993。
@@ -29,7 +29,7 @@
     * 是否错误上传了hap类型的包，app包和hap包存放路径不同，app包在工程目录的build/default/outputs下，hap包在entry模块build/default/outputs目录。
     * 检查签名和证书是否匹配，可以重新生成p12文件还有p7b和cer文件，然后再打包上传。
     * hap包的名字与pack.info中name值不同。
-    * 在File > Project Structure > Project > Signing Configs窗口中，取消勾选"Automatically generate signature"（如果是HarmonyOS应用，请勾选"Support HarmonyOS"）然后配置工程的签名信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/1tM8BO5GQ7CVco0hVYvtig/zh-cn_image_0000002762670042.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22EECC35BF1876AE3C3803DEBAD000CD1BA70049597A4C47093092F99A768B0 "点击放大")
+    * 在File > Project Structure > Project > Signing Configs窗口中，取消勾选"Automatically generate signature"（如果是HarmonyOS应用，请勾选"Support HarmonyOS"）然后配置工程的签名信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/1tM8BO5GQ7CVco0hVYvtig/zh-cn_image_0000002762670042.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A0903E7B27F28521B2F8B76224B95F656AB2ADE159F663295EF8AA7EBFBAAB "点击放大")
 
   * [错误码993](https://developer.huawei.com/consumer/cn/doc/app/agc-help-package-errorcode-0000002312513009#section411361491513)，表示Profile文件非法，出现此错误涉及多种原因，请根据[官网步骤](https://developer.huawei.com/consumer/cn/doc/app/agc-help-package-errorcode-0000002312513009#section411361491513)排查。若排查后依旧报错，可能有以下原因：
     * 工程级目录build-Profile.json5文件中可能配置了多个签名，需确保打包时使用的签名正确，即products下的signingConfig需为配置了发布证书、发布Profile的签名。

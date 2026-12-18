@@ -83,7 +83,7 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。如下图所示，XsanTest.cpp第236行代码触发异常，结合代码确认为执行free((int *)ptr + 1)时触发的异常。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jU_FaS-7STqXUbrK7G1U3A/zh-cn_image_0000002807502832.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A7FB499E42A69FB8667B25FA98E7B06F3571D79021B8BE77499FF2269BA838)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/BjATd9JFRLGV8waFGSATQg/zh-cn_image_0000002810391524.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02A66FF7BD34B4A5BC8C0664A6BA9B0AAE20F92E5F2C9D910BD853E5FCD8999)
 3. 分析分配栈，确认非法地址所在已分配内存对象。
 
    证据3：日志显示，待释放地址0x00260102d044位于一个100字节的已分配内存对象[0x00260102d040, 0x00260102d0a4)内部，相对于对象起始地址向右偏移4字节。
@@ -100,13 +100,13 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）或者DevEco Studio自带的堆栈跟踪分析等工具，完成调用栈#1的符号解析，定位到具体业务代码行。解析结果如下图所示，可以确认该内存的申请位置位于代码第235行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/EPn5aVmBQS-he9-f61EHMg/zh-cn_image_0000002807782824.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E05F51A5D8678D93F5A9C853CC202CF2E1988F3FBEECAF42B22C096EDCDF67)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_ez5Dk-3Su6jd0Hi-8kOhQ/zh-cn_image_0000002838551449.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB22A251C4C6B695D6C6006A40E19983BB447BA19FF21DA7CA76CE0317A291F1)
 4. 分析堆内存释放地址非法的控制流路径，如下图所示：
 
    1. 在函数内定义局部指针对象ptr，并申请100字节内存，并将地址赋值给ptr。
    2. 释放ptr+1指向的非法地址，导致ASan分配器检测到异常。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/T61de78aTVy7coeCe_wuQA/zh-cn_image_0000002835662825.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02F822AAC71AE6DD7D38ACC3DADB40C236D93BE904127DF50F58F75E3D47378)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/96MTXxFQTXmpUKLDoGMddQ/zh-cn_image_0000002838551447.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=38233BB43253B8CD3CF01A118BBB3BFF190D0A59FD3630928664B4358060D535)
 
 **问题结论与总结**
 
@@ -207,7 +207,7 @@ GWP-ASan是一种用于检测堆内存错误的轻量级检测机制。堆内存
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出。如下图所示，1号位置为内存分配栈顶，2号位置为非法地址释放栈顶。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/uuo3hsttTxGlD2GmCYaHuA/zh-cn_image_0000002835942827.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FABA3452323410FF738C388D604003F35C70A1BA5BC4D5089C83683B119BC748)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/PCH_MLo2SOyGhzplNDUg1g/zh-cn_image_0000002810551530.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F40332A462132841D5B5A1E8B6D32E25283E958899D6850069758D31612F05)
 4. 还原内存对象生命周期，确认问题根因。
 
    解析代码后确定，p申请了一块16字节的内存，起始地址为0x5bb1c18ff0，但释放的是p起始地址左侧偏移1字节的非法地址，即0x5bb1c18fef，并非返回的原始地址。

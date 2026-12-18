@@ -65,7 +65,7 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图1** 多工程合作模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/LEGFNuA1T3yabv2_X_iV-A/zh-cn_image_0000002835609681.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E9CEC5C7A2B74D07750536AC0058405C3CCEA8161E691B997CC05353BC94C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/csjoUUUHQVOjUa_zHTFzOg/zh-cn_image_0000002838552723.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7239F7A1FDF301774F17CBA101AC8A9ADC284B98585AD890CCC58E109DCA4EF4)
 
 这部分可以发布到OHPM仓的模块，叫做共享模块，可以将公共能力共享给多个应用使用，如公司内部多个应用使用某个公共能力网络库；或者也可以将该公共能力封装成库贡献给社区，给其他应用集成使用，这样的话这个模块也只能是HAR模块。
 
@@ -97,7 +97,7 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图2** HAP包和HSP包分别引用相同HAR包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9-uGi4q_TzWy1H4v7nrQIA/zh-cn_image_0000002835449707.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27B0884AA71067E9D2307039DEBCFAFC00C22A81377201A075D2006AE119E64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/YfCRWlOuSdqEmpuM8y0IKA/zh-cn_image_0000002810392796.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F852BE91307781E8445FD2351A8AED054EDB3F998AE23C85A82EC37311644B)
 
 如上图所示，工程内包含三个模块：HAP包作为应用主入口模块，HSP包作为应用主界面显示模块，HAR_COMMON集成了所有通用工具类，其中funcResult是func方法的执行结果。
 
@@ -107,7 +107,7 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图3** 切换为HAP包和HAR包分别引用相同HAR包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/q0IQx-G3RvacwVCnpXHPpQ/zh-cn_image_0000002807329972.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=485C82C2659FA724AE182948F37E339E4731E792997B3CC6D9E8E6EFD74A1F6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Yg6Pde7sQaGw6LdNxbxPsQ/zh-cn_image_0000002810552798.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFEFB054F7D537C09C463F750A14D9D96487F3DA756EA85BEB8DDC226398EB3D)
 > 说明
 >
 > * 在多HAP/HSP引用相同HAR包的情况下，如果HSP包和HAR包均能满足业务需求，建议将HSP包改为HAR包。
@@ -173,11 +173,11 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图4** 优化前，使用HSP包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nEv-A9TASKSTxOd89YxpKw/zh-cn_image_0000002807170026.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D4F67393EEE2577D7B3214F5B8A32F9D68495AD5677E5837BCF7FBF94F2BE85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/GvczP6vyTQu-5PrUvROd-g/zh-cn_image_0000002810392794.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D67849954A60A5A49753D74A91B28A9531B58DCA2E2083F6FFB96D44136666)
 
 **图5** 优化后，使用HAR代替HSP
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/S9MkUsHPRLiVjHHzHoTpKQ/zh-cn_image_0000002835609683.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF2E248F73429B5DDC805F510BBB045AE6F989DC5CC27F06B1BFA524AC42E9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/oUOz9_ztRA2WT4LZx6SjKg/zh-cn_image_0000002810392792.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B7B248FC90E4F07703FEFE4C761F141112F243556D37EC482764A6C533B4C9)
 
 优化前后的对比数据如下：
 
@@ -207,7 +207,7 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图6** 非按需加载工程模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/tv7kQf4MTPOkm8UQXFFz8A/zh-cn_image_0000002835449709.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93298DFF4C7850DBC3F492A20CCC9A57B330D7D0F3FCBEB60D13A52899CADEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/QzaZYxtoSpCAX3jYBFBE_Q/zh-cn_image_0000002810552800.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2F1220363EA42EDFF454423CC92BDA30180B29C8A9C4017E3EB74F0F752E48)
 
 上图工程架构中，除了产品模块层中与设备相关的HAP外，其他模块均为HAR。这些被依赖的HAR最终都会被编译进HAP中。
 
@@ -232,7 +232,7 @@ HarmonyOS应用的业务逻辑需要通过[UIAbility组件概述](https://develo
 
 **图7** 公共依赖模块通过HSP模块壳承载
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Wa-ZJfMdRHeC_ltu7xuqZg/zh-cn_image_0000002807329974.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=168B7F31B48E2CFD5EC365D09169103211278CA73462D8BA6A7B0B7D93865043)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/b9Pqi18YQVu_ElO2UR-S3g/zh-cn_image_0000002810392788.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=696CCDE6E681CB43B636E759F7D02A52C8ECD85A17BE0C6680F361E2FA9B142C)
 
 hap_A依赖于独有的共享库har_A，同时需要依赖于har_C和har_D；而按需加载模块hsp_B依赖于独有的共享库har_B，同时需要依赖于har_C和har_D。
 > 说明
@@ -247,7 +247,7 @@ hap_A依赖于独有的共享库har_A，同时需要依赖于har_C和har_D；而
 
 **图8** 公共依赖模块使用HAR模块承载
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/m3GDb9C0QzuZG4oT1hxdHA/zh-cn_image_0000002807170028.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6680F5E0844E00116F1649C560C3053135E4689F2D3A60D8ACF99751CC4C6521)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ff3yLFV-SvG1zNXnhbygRQ/zh-cn_image_0000002810552804.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD9F0E08B9E48779394522E7606241A9C2F08AE6C33200B03B2CED1F536E3F2D)
 
 因为公共HSP包需要安装和加载，所以会有一些性能损耗。对于启动性能敏感型的应用，则将hap_A和hsp_B直接依赖于har_C和har_D。最终编译产物里面有2个，hap_A.hap和hsp_B.hsp，但是这两个编译产物里面均会包含har_C和har_D，App Size会比采用公共HSP模型大。
 
@@ -265,7 +265,7 @@ hap_A依赖于独有的共享库har_A，同时需要依赖于har_C和har_D；而
 
 **图9** 多HAP工程模块示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/SHwUfe-xS26Kc5yxlpvvjg/zh-cn_image_0000002835609685.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9D89E0F52FCE1BD412DC9BFE21AB4A4F6916FC80A7BBF47AB8C9177D6CF363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/aJf_jBl8SSi6gRB6U4AaOw/zh-cn_image_0000002838552725.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3E967C5F9C80DD07622BFEE4268E08F67180BAB7903ED5899BA64FCA87D317)
 
 编译产物中，多个HAP之间存在相同的HAR包（如har_2、har_3、har_C、har_D、har_E）。这种情况下，App Size可能会增大。如果App Size不是应用的瓶颈，或者HAR包的大小较小，对App Size的影响可控，可以采用这种模型，从而减少动态加载的性能损耗。
 
@@ -275,7 +275,7 @@ hap_A依赖于独有的共享库har_A，同时需要依赖于har_C和har_D；而
 
 **图10** 多HAP工程模块示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JAJ3S16iR_-XuLz7jy6-cw/zh-cn_image_0000002835449711.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A19855399833328E4EDC6236D6F093D56D3B2EE361BEB471253C123872AA05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ghAsk1zNTB6vOWWtsqt_Rg/zh-cn_image_0000002838552717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3A0EE1A205DAED23AC5B27FB1668CA6C85FD92290A7704EA015012B12170C3D)
 > 说明
 >
 > 需要注意，在应用间共享的HAR包，原则上是不允许依赖HSP包，因为HSP包是专属于应用，和bundleName进行了绑定，一旦HAR包依赖于应用内HSP，该HAR包就丢失了共享性，无法再给其他应用共享。

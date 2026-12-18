@@ -6,13 +6,13 @@
 2. DevEco Studio NEXT Developer Beta1安装到了win10后无法新建工程、文件等，新建窗口打开后是空白的窗体。重复安装几次，都是同样现象。电脑硬件配置是8G内存。
 3. DevEco Studio软件安装后无法进入，弹出错误弹窗。 Windows系统报错如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1rEcleyiQ--jrqPT2GcgOA/zh-cn_image_0000002658924303.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C631AE1358CBD477A3522F0DE90A011BB73C12074F4F30BE2C41CC52FD4E0F40 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1rEcleyiQ--jrqPT2GcgOA/zh-cn_image_0000002658924303.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=575927EE41E08B68B91BDA23BFBC378D24FB6276821084C52BFC57D1273C89D5 "点击放大")
 
    macOS系统报错如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jjv1zVS1Rq-t8uFS_4nm-w/zh-cn_image_0000002658804359.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=51635927C0B0F9B763D8F8D9B573A0DFCB82F84EAA4024411CED1783F519E14B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/jjv1zVS1Rq-t8uFS_4nm-w/zh-cn_image_0000002658804359.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3D6D7CC84AFC854807147EE55B2DDD6F2BBD370E479305D1173DFA7E52F582 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Fpy0qrWZRg2rNHk21nIctg/zh-cn_image_0000002628564994.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F992489639B053FFAC29879A1DCA6E72871EDFFD6669FE9FC3BC3021755E47F7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Fpy0qrWZRg2rNHk21nIctg/zh-cn_image_0000002628564994.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBF4C04976B26D54EDF0FF0E0CD8AB0413694EC744C98960009708EF3478B361 "点击放大")
 4. 无法启动，报错信息如下：
 
    ```txt
@@ -148,7 +148,7 @@
 
    DevEco Studio突然无法打开，弹框报错信息如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/UMnESjqQQ4CCGiIMmnxEbw/zh-cn_image_0000002628405090.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A4FE36E161BB7A012549CB250FA5AE24021899829FF798E8CC0D45ACC6028A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/UMnESjqQQ4CCGiIMmnxEbw/zh-cn_image_0000002628405090.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CBCBED9F63BD5754647F49BF6CF164BBCB21EB5B8BC1BACA80865C9FBA4AC0 "点击放大")
 8. DevEco Studio无法正常打开项目。
 
 ## 背景知识

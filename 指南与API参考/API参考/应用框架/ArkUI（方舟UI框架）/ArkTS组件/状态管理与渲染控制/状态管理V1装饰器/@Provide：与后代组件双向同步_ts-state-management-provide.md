@@ -37,7 +37,7 @@ const Provide: PropertyDecorator & ((value: string | ProvideOptions) => Property
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要覆盖父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume#provide支持allowoverride参数)。
+ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要重写父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume#provide支持allowoverride参数)。
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 

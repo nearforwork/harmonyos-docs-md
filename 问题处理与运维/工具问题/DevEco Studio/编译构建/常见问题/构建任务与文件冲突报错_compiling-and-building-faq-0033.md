@@ -41,13 +41,13 @@
   2. 确认DevEco Studio是否有使用安全加固等三方插件。如果有，可以先禁用三方插件，看是否会复现问题，还能复现就参考下面的最终方案。
 * 场景四： 问题现象：执行hap覆盖率测试时，出现报错："Error Message: Cannot read properties of undefined (reading 'module')"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/407-MTJyQ22SfFb8xDlFLA/zh-cn_image_0000002774299982.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA59B50A3E993FBF271DADC038EF24E9A24D1DDB40FBF76A7E558A7DABC1163 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/407-MTJyQ22SfFb8xDlFLA/zh-cn_image_0000002774299982.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAA341EC5CB2D58DAA112B091AB98D5242170ECE5324762F1B24D5AD6CADB26 "点击放大")
 
   可能原因：工程下hap和hsp模块的build-profile.json5中targets包含ohosTest，但是ohosTest目录不存在，导致构建过程获取模块的ohosTest信息失败。
 
   解决措施：检查工程所有模块，如果build-profile.json5下targets里配置了ohosTest，模块内确保有src/ohosTest目录及目录对应结构；如不需要ohosTest，则在targets内删除ohosTest。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/n3Gv6S9aQ7CU-VMgeQVqZQ/zh-cn_image_0000002774459966.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=058021D5CF35CEF81214F32BBE2CE9AFAB2375C44E90C41A7A4AF5EB2AA89C6E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/n3Gv6S9aQ7CU-VMgeQVqZQ/zh-cn_image_0000002774459966.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E9413CDBB64ACFF496AF4D627C8FC3E199C98B6187DD7DCD8D96827B031481 "点击放大")
 
 最终方案：
 
@@ -70,7 +70,7 @@
 
 请按照如下步骤进行操作：[提单链接](https://developer.huawei.com/consumer/cn/support/)，在线提单 -> 问题分类选择"HarmonyOS NEXT / 开发工具 / DevEco Studio"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C07biiJ0SyaHj6nhVZTOTA/zh-cn_image_0000002803779695.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF057BB68CA4A3DB71FAF5C40556B36979D1681AFD2480329EC266D55E878123 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/C07biiJ0SyaHj6nhVZTOTA/zh-cn_image_0000002803779695.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A4DFE0472200C06673F70FF2DAABDC0BDF97DB503E958C373AA854AA3CD832 "点击放大")
 
 **Q：命令行手动执行构建命令时，如果构建失败并提示"ERROR: Task xxx was not found in the project xxx"，应该如何处理？**
 
@@ -80,7 +80,7 @@
 * 确认项目中是否包含该任务。
 * 确认项目路径是否正确。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/mX7YPlkLQLiq575peNm6vg/zh-cn_image_0000002803619777.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=095E87A73223D62D38788CA6B7D41F7BD4B5B3BD27FC047D78D7A8488AD9B39E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/mX7YPlkLQLiq575peNm6vg/zh-cn_image_0000002803619777.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=B52B7C7068A6D8F8CA711BEC5695D551F8A5A6393E0DF17CD4C36F582CBCBF40 "点击放大")
 
 问题确认：
 
@@ -96,7 +96,7 @@
 
 **A**：构建时存在不同版本的同名SO文件会导致问题。例如，将har模块产物中的SO文件拷贝到entry模块的libs目录下，此时har模块和entry模块中都有一个名为libhar.so的文件。如果再配置entry依赖har，构建entry时就会出现错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-PFcxDnMSaWqyah44VALXg/zh-cn_image_0000002774299996.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=29EFC1EE83DDC34650BA9D4C470677D86AF2863053B35ABC2FEF938FF3786ED7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-PFcxDnMSaWqyah44VALXg/zh-cn_image_0000002774299996.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E76F3ECABE80BA8E0D8DBC17984C88885F8DD3ABF58A52894DF0468741C58A "点击放大")
 
 使用select、pickFirsts、pickLasts等配置项选择要使用的.so文件。select提供对 native 产物的精准选择，优先级高于excludes、pickFirsts等配置项。pickFirsts和pickLasts按照.so文件的优先级顺序打包，优先级顺序基于依赖收集的顺序，越晚被收集的优先级越高。
 
@@ -104,5 +104,5 @@
 
 在entry/build-profile.json5中，配置select选中har模块中的so文件，package选中包名为har的模块，include选中libhar.so文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BxzPlPfvS2W0x1F-xq8kew/zh-cn_image_0000002774300002.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=22511304924D1B074322142B424F037B03FB18D8EA9ADB175E6CF57EFD7A5770 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/BxzPlPfvS2W0x1F-xq8kew/zh-cn_image_0000002774300002.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BF73599825A76FF27690DE4BB4CF854ED0EFBE76C08D192398A289589A5244 "点击放大")
 

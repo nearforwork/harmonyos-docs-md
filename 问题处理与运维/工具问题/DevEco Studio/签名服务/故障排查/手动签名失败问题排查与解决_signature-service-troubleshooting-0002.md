@@ -158,7 +158,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 
 * 检查证书过期、误用了已吊销的证书。
 * 检查证书文件和调试Profile文件是否配套使用。
-* 检查调试证书和调试Profile文件的文件名是否包含中文。参考内容： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/GP7sDq7eREWRQ37sAa5VvQ/zh-cn_image_0000002774463322.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EEA6F7521FB077CE78F873F4F6D9760DD1FE6AE972F959364E2A69D764FF5E8 "点击放大")
+* 检查调试证书和调试Profile文件的文件名是否包含中文。参考内容： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/GP7sDq7eREWRQ37sAa5VvQ/zh-cn_image_0000002774463322.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCB1B562178861B2E8592A5FB2B2A49059E551857A075BA5863A1D9021F89E1 "点击放大")
 
 ### 分析结论
 
@@ -226,9 +226,9 @@ at sun security.tools.keytool.Main.main(Main.java:359)
 ### 定位过程
 
 1. 查资料可知这个错误有可能是因为不同jdk版本间不兼容。
-2. 查看DevEco Studio的jdk版本为17.0.12： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/B8J2fPNMSQKH7V9sS9BVRQ/zh-cn_image_0000002803623261.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCADB2588BE15DA98AFF22DBC344DECC7B6ADF45235D896F698A242CD737B129 "点击放大")
+2. 查看DevEco Studio的jdk版本为17.0.12： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/B8J2fPNMSQKH7V9sS9BVRQ/zh-cn_image_0000002803623261.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0C587EEEBBCC05070B70C770A8882104CFF265D38916575819FD86642AD9B6 "点击放大")
 
-3. 查看本地jdk版本为1.8.0： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G7uZD13OSG69xbOu8F1JAQ/zh-cn_image_0000002803783177.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=82BE2642F1BA20D943FBA57C8FF9CD0B7CFC1BC35AFDF81A3C6380017E32087A "点击放大")
+3. 查看本地jdk版本为1.8.0： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/G7uZD13OSG69xbOu8F1JAQ/zh-cn_image_0000002803783177.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F3D4B45B5E892832D3B3A26CE69B5CF0BFAC3963D10082A77A478A9A1526AD "点击放大")
 
 4. 将本地的jdk升级到与IDE一致的版本后，再手动获取证书指纹，可以获取到。
 

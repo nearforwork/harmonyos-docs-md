@@ -5,13 +5,13 @@
 ## 基本手势及特点
 
 |手势|操作特征|触发方式举例|
-|:-----------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:-----------------------------------------------------------------|
+|:-----------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------|:-----------------------------------------------------------------|
 |[TapGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-tapgesture)|点击（按下在较短时间内抬起，默认300ms）|手指或触控笔点击触屏；按下鼠标左键并松开、单指点击触控板。|
 |[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture)|长按（按下后维持一段时间）|手指或触控笔长按触屏、长按鼠标左键、单指长按触控板。|
 |[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)|滑动（按下后开始移动）|手指或触控笔点击触屏后移动、按下鼠标左键后移动、单指点击触控板后移动、鼠标指针指向可滑动组件后滚动鼠标滚轮、双指并拢在触控板上滑动。|
 |[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)|捏合（双指按下后向内捏合或向外扩大）|双指在触屏上捏合、双指在触控板上捏合、鼠标指针指向可响应捏合手势的组件时，按下物理键盘Ctrl键的同时，滚动鼠标滚轮。|
 |[RotationGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-rotationgesture)|旋转（双指按下后旋转双指）|双指在触屏上旋转。|
-|[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-swipegesture)|快滑，与Pan的区别：swipe手势是以离手时的速度为判定条件；而pan是以位移距离为判定条件，跟手触发；|单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。|
+|[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-swipegesture)|快滑，与PanGesture的区别：SwipeGesture是以离手时的速度为判定条件；而PanGesture是以位移距离为判定条件，跟手触发|单指在触屏上快速滑动、双指在触控板上快速滑动、快速滑动鼠标滚轮。|
 
 ## 手势响应规则
 
@@ -28,19 +28,19 @@
 
 **场景1:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DlKkrpZiR7ihBTv4yWaekg/zh-cn_image_0000002806145150.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DBEA3D080C806384055E5388BF78A9E942EBB6AE6735CAFA04B06AB2CAEE7ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VvT5MQ-fQeuCM5nMk44buw/zh-cn_image_0000002810523686.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2118A6762AD2C86971FE3C63202ED38BA3B675F632177DF9FF3DC64EAA6740AE)
 
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
 
 **场景2:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/eP3LWgg6QaivA6P9HPChqw/zh-cn_image_0000002834384907.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA671389DF2AA05B8BE949AFE184085C99A6A290D7EC967563A028B083AFB9C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hstTTSJ6SBqpCSxNj9zZkQ/zh-cn_image_0000002838483619.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0861F454B68999C40599A7A3B14ECBA4881A5FF9AC65A07B246EFBDB1CB4D76)
 
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
 
 **场景3:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ufG-QKBZSP6k6pYgdPpSZw/zh-cn_image_0000002805985214.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0689C03224DACD3B724CF2F9397958EA68A538711A5ABAC432394F62075037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/hF_VeUb_Twm5cq-_StxYbA/zh-cn_image_0000002810363692.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=526A9004580599B100790C1759577BED61912A7F8487DEE674B7CC9C31E21D1F)
 
 以实际操作能够响应的手势为准；
 

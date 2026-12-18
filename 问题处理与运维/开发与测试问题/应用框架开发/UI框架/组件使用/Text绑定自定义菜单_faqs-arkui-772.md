@@ -9,11 +9,11 @@ Text组件绑定自定义菜单如何实现以下效果：
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/A57zhhaQT-mpauMuCzg6Cw/zh-cn_image_0000002658795071.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=74868246BDA3F2726873EA9F84C6BD489B0A6FDC184A27B17DDD7022AA6D076E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/A57zhhaQT-mpauMuCzg6Cw/zh-cn_image_0000002658795071.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72181297C3C7F53CA4607C52A5EACCA6B4F21B37ABA083D0C96366231309102 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7TKR7gnASNWLpJaVj92Jeg/zh-cn_image_0000002628555700.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D2BF5031F4F85885502F3D54685D8523F1C8CFDAC673A4A827D4ACA7EDCC60 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7TKR7gnASNWLpJaVj92Jeg/zh-cn_image_0000002628555700.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F81BA55331843608138570D0416D96A223BA068A2EE0F37E10AE054445FFC6 "点击放大")
 
 ## 背景知识
 

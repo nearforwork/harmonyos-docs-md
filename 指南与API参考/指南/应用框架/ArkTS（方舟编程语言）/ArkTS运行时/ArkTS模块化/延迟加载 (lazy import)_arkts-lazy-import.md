@@ -5,7 +5,7 @@
 >
 > * 延迟加载特性在API 12版本开始支持。
 >
-> * 开发者如需在API 12上使用lazy import语法，需在工程中配置"compatibleSdkVersionStage": "beta3"，否则将无法通过编译。请参考DevEco Studio [build-profile.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-profile-V5#section511142752919)配置。
+> * 开发者如需在API 12上使用lazy import语法，需在工程中配置"compatibleSdkVersionStage": "beta3"，否则将无法通过编译。请参考DevEco Studio [build-profile.json5](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-hmos-hvigor-build-profile-app)配置。
 >
 > * 针对API version大于12的工程，开发者可直接使用lazy import语法，无需再进行其他配置。
 
@@ -332,7 +332,7 @@ ReferenceError: module environment is undefined
 
 子线程文件名：data/app/el2/100/base/com.example.myapplication/files/com.example.myapplication_18089_redundant_file.txt
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/UkLEQ8Z-Qoqwu5kYgWMoUA/zh-cn_image_0000002834384247.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CB753B192E60828418163A244DE8883A71D6B420A8EDD26E9AEF353055223C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/gZa1-OzqQA-K9dFRxmuWgw/zh-cn_image_0000002838482957.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BA1829759B7430755D1CDC1C6FE37FA1F2B3FDECFB985B572DCB5DA446B467)
 
 ### 检测原理
 
@@ -543,7 +543,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zdQbmLPUSm2x4nBY-xHFpA/zh-cn_image_0000002805984556.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=E421E96A575FE253888817EB40433812A9E80C35DAF3585344A63E90B6980443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/HL_GGhoYQSuvNQX9U3OcGA/zh-cn_image_0000002810363030.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C1444144AF366DE744DAB60A6C5464E9E5617A72953D39833B14CCE41303816)
 
 通过抓取Trace图查看调用栈，可以发现应用在冷启动时加载了A文件。
 
@@ -565,7 +565,7 @@ struct Index {
 
 4. 对上述示例代码获取到的文件进行分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nv_-N31oSyO0YvYpnaBE8A/zh-cn_image_0000002834464243.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E1F274C6A49D2FEAF3A055F155F995F8D2D6BF960F9BE876160D04F155AD91C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/IrLzZxmYRFWtBo-MWHXevw/zh-cn_image_0000002838522929.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=43031C4FE99CD45994BC5BB00A0C9172A1ED43966E526EB30CD3340D3DA243D7)
 
 **修改方式**
 
@@ -596,7 +596,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/7aj9cFN2T7KmLz2qB4WxHQ/zh-cn_image_0000002806144490.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=46EAFCA973D3E440E86F4A9AE1877C37F1519035D03D7AB93BE80D0938289ADA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/TuE7iOyoR1qb0HL6edeTdQ/zh-cn_image_0000002810523024.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BC32712F008070AAF7E91190C9865D5CD8F7B99BE44F80BA19BE2A9536C3F8D)
 
 通过抓取Trace图查看调用栈可以发现，使用lazy-import标识后，应用在冷启动时不再加载A文件。
 

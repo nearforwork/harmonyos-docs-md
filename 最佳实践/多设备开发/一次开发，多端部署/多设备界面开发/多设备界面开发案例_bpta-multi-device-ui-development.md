@@ -14,6 +14,6 @@
 * **[多设备移动支付界面](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-mobile-payment)**   
 * **[多设备即时通讯界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-communication-app)**   
 * **[多设备图片美化界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-picture-app)**   
-* **[多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi_game)**   
+* **[多设备游戏界面](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-game)**   
 * **[多设备设置界面](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-settings-application-page)**   
 * **[多设备短视频界面](https://developer.huawei.com/consumer/cn/doc/best-practices/multi-short-video-app)**   

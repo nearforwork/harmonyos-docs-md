@@ -97,5 +97,5 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ysUuS4l0T7yivCYXxZd5vg/zh-cn_image_0000002805987084.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A42B9585C4B41599C1AC036F57E2EE9881C1D2320C0BF4E1838B62D83181629A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lScBUFEgQmqevvfmb3Dk2A/zh-cn_image_0000002838525447.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AB51E9052C437C2811C21955321BCA6A19BA44C8E13CD72A8E3C2D1620F62B)
 

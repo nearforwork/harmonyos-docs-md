@@ -15,7 +15,7 @@
 
 以下为一入二出架构图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6h3tRUHrTea0X9Vg9owXbQ/zh-cn_image_0000002834385665.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=1457B1A2FD525563667C5F684258A303D542A773BADE8D87D3A31C6410992995)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/KBqohmCaTIyMVx-Qj57xzw/zh-cn_image_0000002810364450.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=44AB057ED2E5C98B7F8E8F7DA5B866F2D1CEEC505879E8CFB258AD8349116467)
 
 ### 使用场景
 
@@ -71,10 +71,10 @@
 
 |约束项|说明|
 |:---------|:-------------------------------------------------------------------------------------------------------------|
-|Surface共享|主/副编码器共享同一个Consumer Surface，仅需从GetSurface获取一次并绑定到数据源（Camera/XComponent）。|
+|Surface共享|主/副编码器共享同一个输入Surface，仅需从GetSurface获取一次并绑定到数据源（Camera/解码输出数据）。|
 |Window生命周期|OH_VideoEncoder_GetSurface获取的window实例需由开发者负责释放，在所有编码器Destroy之后调用OH_NativeWindow_DestroyNativeWindow(window)销毁。|
 |前处理独立性|每个编码器可分别配置不同的降采样/裁剪/丢帧策略；但每个编码器内部降采样与裁剪仍然互斥。|
-|回调独立性|两路的onNewOutputBuffer()回调在不同线程中触发，需各自释放FreeOutputBuffer。|
+|回调独立性|两路的onNewOutputBuffer()回调在不同线程中触发，需各自调用FreeOutputBuffer释放输出buffer。|
 
 ## 开发步骤
 
@@ -222,15 +222,16 @@ if (ret != AV_ERR_OK || g_primary == nullptr) {
         return -1;
     }
 
-    // 将window绑定到Camera/XComponent数据源。
-    // cameraManager->SetPreviewSurface(window)。
-    // nativeXComponent->SetSurface(window)。
+    // 将window绑定到Camera/解码输出数据源。
+    // OH_NativeWindow_GetSurfaceId(window, &surfaceId);
+    // cameraManager.createVideoOutput(profile.profile, surfaceId);
+    // OH_VideoDecoder_SetSurface(videoDec, window);
 
 **核心规则**：
 
 * **仅主编码器**可以合法调用GetSurface。
 * 副编码器调用将直接返回AV_ERR_OPERATE_NOT_PERMIT。
-* 主/副共享同一个Consumer Surface，只需获取和绑定一次。
+* 主/副共享同一个输入Surface，只需获取和绑定一次。
 
 ### 完成编码器准备并启动两个编码器
 
@@ -360,13 +361,13 @@ if (ret != AV_ERR_OK || g_primary == nullptr) {
 
 **可能原因**：使用了副编码器句柄调用。
 
-**解决措施** ：**只能通过主编码器句柄**调用GetSurface，两者返回的是同一个共享Surface。
+**解决措施** ：**只能通过主编码器句柄**调用GetSurface，主/副编码器共享同一个输入Surface。
 
 ### Secondary无输出
 
 **可能原因**：未调用Start/Surface未绑定数据源/回调未正确注册。
 
-**解决措施**：检查Secondary是否已Start；确认Primary的Surface已绑定到Camera/XComponent；确认回调函数非null且包含FreeOutputBuffer。
+**解决措施**：检查Secondary是否已Start；确认Primary的Surface已绑定到数据源；确认回调函数非null且包含FreeOutputBuffer。
 
 ### Primary回调阻塞导致Secondary饥饿
 

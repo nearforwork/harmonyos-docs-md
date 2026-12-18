@@ -13,14 +13,14 @@
 
 地址表单中的所在地区能根据详细地址内容自动补全，当补全内容不符合预期时，可通过地址选择器进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I-7rSNWgQdmSIa2fR3MmdQ/zh-cn_image_0000002805986688.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=132F987A568AED98644B217B10303DEA75AABFDE326B1CF1C08F797B47594E24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/7AD_0rORSAi1gqnuOKUfSg/zh-cn_image_0000002838525055.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDB27F559F1CA53D2F657FBB6C25435054EAEA5B51B400CF84CD09A30C87848)
 
 ## 示例代码
 
 ```TypeScript
 import { util } from '@kit.ArkTS';
 import { i18n } from '@kit.LocalizationKit';
-import { sceneMap, site } from '@kit.MapKit';
+import { site } from '@kit.MapKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { geoLocationManager } from '@kit.LocationKit';
@@ -171,24 +171,6 @@ struct Index {
       hilog.error(0x0000, 'testTag', `Failed to search location, code: ${error.code}, message: ${error.message}`);
     }
     hilog.info(0x0000, 'testTag', 'Succeeded in searching location');
-  }
-
-  onRegionClick(): void {
-    // 用户选择行政区域后，仅显示该区域的搜索结果，以防止查询时间过长。
-    this.currentRequestTag = util.generateRandomUUID();
-    let districtSelectOptions: sceneMap.DistrictSelectOptions = {
-      countryCode: 'CN'
-    };
-    sceneMap.selectDistrict(this.getUIContext().getHostContext(), districtSelectOptions).then((data) => {
-      hilog.info(0x0000, 'testTag', 'SelectDistrict', 'Succeeded  in selecting district.');
-      let region = '';
-      for (let i = 0; i < data?.districts?.length; i++) {
-        region += data.districts[i].name;
-      }
-      this.personInfo.region = region;
-    }).catch((err: BusinessError) => {
-      hilog.error(0x0000, 'testTag', `Failed to select district, code: ${err.code}, message: ${err.message}`);
-    });
   }
 
   searchRegionByAddress(val: string): void {

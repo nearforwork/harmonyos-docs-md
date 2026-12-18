@@ -10,7 +10,7 @@
 
 在构建的开发者应用/元服务"entry/src/main/module.json5"文件中添加钱包schemes配置信息，配置内容示例如下：
 
-```json
+```http
 {
   "module": {
     "querySchemes": [

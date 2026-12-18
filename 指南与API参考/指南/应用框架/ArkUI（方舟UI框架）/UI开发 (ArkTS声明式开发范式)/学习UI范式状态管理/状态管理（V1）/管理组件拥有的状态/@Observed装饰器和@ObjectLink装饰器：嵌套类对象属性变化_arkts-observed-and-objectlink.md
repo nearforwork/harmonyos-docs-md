@@ -17,7 +17,7 @@
 
 * 在子组件中使用@ObjectLink装饰的状态变量，用于接收父组件@Observed装饰的类实例，从而建立双向数据绑定。
 
-* API version 19之前，@ObjectLink只能接收@Observed装饰的类实例；API version 19及以后，@ObjectLink也可以接收复杂类型，无@Observed装饰的限制。但需注意，如需观察嵌套类型场景，需要其接收@Observed装饰的类实例或[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makev1observed19)的返回值。示例请参考[二维数组](#二维数组)。
+* API version 19之前，@ObjectLink只能接收@Observed装饰的类实例；API version 19及以后，@ObjectLink也可以接收class、interface或内置类型（Array、Map、Set、Date），无@Observed装饰的限制。但需注意，如需观察嵌套类型场景，需要其接收@Observed装饰的类实例或[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makev1observed19)的返回值。示例请参考[二维数组](#二维数组)。
 
 开发者如需实现单向数据同步，需要搭配@Prop使用，示例请参考[@Prop与@ObjectLink的差异](#prop与objectlink的差异)。
 
@@ -29,9 +29,9 @@
 |类装饰器|装饰class。需要放在class的定义前，使用new创建类对象。|
 
 |@ObjectLink变量装饰器|说明|
-|:---------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:---------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |装饰器参数|无。|
-|允许装饰的变量类型|支持继承Date、[Array](#二维数组)的class实例。 API version 11及以后支持继承[Map](#继承map类)、[Set](#继承set类)的class实例以及@Observed装饰类和undefined或null组成的联合类型，比如ClassA | ClassB、 ClassA | undefined 或者 ClassA | null，示例请参考[@ObjectLink支持联合类型](#objectlink支持联合类型)。 API version 19之前，必须为被@Observed装饰的class实例。 API version 19及以后，@ObjectLink可以被复杂类型初始化，即class、object或built-in类型。但当观察嵌套类型时，仍需其接收@Observed装饰的类实例或makeV1Observed的返回值。 **说明：** @ObjectLink不支持简单类型，如果开发者需要使用简单类型，可以使用[@Prop](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-prop)。|
+|允许装饰的变量类型|支持继承Date、[Array](#二维数组)的class实例。 API version 11及以后支持继承[Map](#继承map类)、[Set](#继承set类)的class实例以及@Observed装饰类和undefined或null组成的联合类型，比如ClassA | ClassB、 ClassA | undefined 或者 ClassA | null，示例请参考[@ObjectLink支持联合类型](#objectlink支持联合类型)。 API version 19之前，必须为被@Observed装饰的class实例。 API version 19及以后，@ObjectLink可以被复杂类型初始化，即class、object或built-in类型。但当观察嵌套类型时，仍需其接收@Observed装饰的类实例或makeV1Observed的返回值。 **说明：** @ObjectLink不支持简单类型（string，number和boolean），如果开发者需要使用简单类型，可以使用[@Prop](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-prop)。|
 |被装饰变量的初始值|禁止本地初始化。|
 
 @ObjectLink的属性可以被改变，但不允许整体赋值，即@ObjectLink装饰的变量是只读的。
@@ -54,14 +54,14 @@ this.objLink= ...
 ## 变量的传递/访问规则说明
 
 |@ObjectLink传递/访问|说明|
-|:---------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|从父组件初始化|必须指定。 必须使用复杂类型初始化@ObjectLink装饰的变量，如果需要观察变化需要满足以下场景： - API version 19之前，类型必须为被@Observed装饰的class实例。 - API version 19及以后，@ObjectLink可以被复杂类型初始化，即class、object或built-in类型。但当观察嵌套类型时，仍需其接收@Observed装饰的类实例或makeV1Observed的返回值。 - 同步源的class或者数组必须是[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)，[@Link](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-link)，[@Provide](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume)，[@Consume](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume)或者@ObjectLink装饰的数据。 同步源是数组项的示例请参考[对象数组](#对象数组)。初始化的class的示例请参考[嵌套对象](#嵌套对象)。|
+|:---------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|从父组件初始化|必须指定。 必须使用class、interface或内置类型（Array、Map、Set、Date）初始化@ObjectLink装饰的变量，如果需要观察变化需要满足以下场景： - API version 19之前，类型必须为被@Observed装饰的class实例。 - API version 19及以后，@ObjectLink可以被复杂类型初始化，即class、object或built-in类型。但当观察嵌套类型时，仍需其接收@Observed装饰的类实例或makeV1Observed的返回值。 - 同步源的class或者数组必须是[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)，[@Link](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-link)，[@Provide](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume)，[@Consume](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume)或者@ObjectLink装饰的数据。 同步源是数组项的示例请参考[对象数组](#对象数组)。初始化的class的示例请参考[嵌套对象](#嵌套对象)。|
 |与源对象同步|双向。|
 |可以初始化子组件|允许，可用于初始化常规变量、@State、@Link、@Prop、@Provide。|
 
 **图1** 初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/qLZJUCSVQ8yzPHAgWQo-KA/zh-cn_image_0000002834384361.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CA76AEB29F2407F70378C450868046C95585ED767C5C18023EA05CD3022FC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/73tQDWsYS3-qGBuC_6B5rg/zh-cn_image_0000002838483071.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B25F087F91414984D7DCA761648197D9C9F3D5CD9D42DBC77E3DB81EA32978E)
 
 ## 观察变化和行为表现
 
@@ -149,7 +149,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/fJ591WDeTj6aa9pnxXFx7Q/zh-cn_image_0000002805984670.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=48A4922456A3DD0555CE00D01CFAA24F1DFD49A869CFBE506261FF699D664F08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/829oRi-NQCuNi43qj48wqA/zh-cn_image_0000002810363144.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DDFFBA7B9C4A9309BD5F86B6995F69F9A96DAE85AB9BBF2DB45B80025B3A8A)
 
 @ObjectLink装饰继承于Map的class时，可以观察到Map整体的赋值，同时可通过调用Map的接口set, clear, delete 更新Map的值。示例请参考[继承Map类](#继承map类)。
 
@@ -170,7 +170,7 @@ struct Parent {
 
 2. @ObjectLink装饰器不建议在[@Entry](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components#entry)装饰的自定义组件中使用，编译时会产生告警。
 
-3. @ObjectLink装饰的类型必须是复杂类型，否则会有编译时报错。
+3. @ObjectLink装饰的类型必须是class，interface或内置类型（Array、Map、Set、Date），如果装饰的类型是string, number, boolean和Function类型时会编译报错。
 
 4. API version 19前，@ObjectLink装饰的变量类型必须是显式地由@Observed装饰的类。如果未指定类型，或不是@Observed装饰的class，编译时报错。
 
@@ -322,7 +322,7 @@ struct Parent {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/BnOc8EjSS0Kj_D-uMistPA/zh-cn_image_0000002834464357.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CC6E73D1BA5A1A7EE5A8FD5865CDFE6FE49D95D12FA1175307D79A2209538E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/4ZoO2KZaTYeD7D6GuoE-9w/zh-cn_image_0000002838523043.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=47854CB8999F48707AB78DDFD55F9E6C58B5CEA7884164CEC7AA1BEE0C24C28B)
 
 ## 使用场景
 
@@ -375,7 +375,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/BGS8xWC6QJ6PL1WzfLPbdQ/zh-cn_image_0000002806144606.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5A9C3DCCEBD9725C6D4B79841D1F6C8F866C637848B79EE3CA36DB5DC59158)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/MUC8LojFS6yfEjl4vbsEIA/zh-cn_image_0000002810523138.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B16C5AECB893262DCB2D4BAB46CCD9674E94796636655BA4EC75B2974B8CB7)
 
 ### 嵌套对象
 
@@ -444,7 +444,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Qk2FwaHVQjiiwc7RL0jTnw/zh-cn_image_0000002834384363.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95B04D585FA5873D5D53E0399F0B1CD821E3912D70CBA4A4DA3475BF6166DEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/H22f8Ee2TSmQqgjlZd9Kyg/zh-cn_image_0000002838483073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4C884B132C81809CB697C64E1C7B0E3F852E0E3569EB8A056A4659A42CF1CC)
 
 上述示例中：
 
@@ -552,7 +552,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/tOWJwGoaRYWUl1_5qV5McA/zh-cn_image_0000002805984672.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8ED0867931196B818B20664846C649B682181C2981ADD5EE8C8675B31A10ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PtUjrjkGR_y10bwytij49g/zh-cn_image_0000002810363146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA53C939CE8D5D8C2C21E9412754FE19D8DA87A96BF47D169232CB65353C9208)
 
 * this.arrA[Math.floor(this.arrA.length/2)] = new Info(..) ：该状态变量的改变触发2次更新：
 
@@ -651,7 +651,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jGMozrqdTIW9B2f2pH8Nyw/zh-cn_image_0000002834464359.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=61983E0674DB566319E58CAFF671D4397B8EA1AFA05BFEB36830603E6ACD901C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9VI1aPZSS2uEOACI9rqXyA/zh-cn_image_0000002838523045.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=780DB3E9B1E4C6B390EEC2434E828981B616D89654963D07734D76E534267221)
 
 API version 19及以后，@ObjectLink也可以被[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makev1observed19)的返回值初始化。所以开发者如果不想额外声明继承Array的类，也可以使用makeV1Observed来达到同样的效果。
 
@@ -718,7 +718,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jlndZhCbTbOlTmKyxwZEsw/zh-cn_image_0000002806144608.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1C44D4ED053821AE0B180D18906C873B7244F4448D9B04B6FD945F1683F713)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Gbjxrs5QQBWMN9xzN7PRjw/zh-cn_image_0000002810523140.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A67C03CD1DDACBB36B78B414FBB97C4EFE123967B66640EF7858F90F6A30683)
 
 ### 继承Map类
 
@@ -814,7 +814,7 @@ struct MapSampleNestedChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/4PZJPOUaRqeEyFUFY5E7Zw/zh-cn_image_0000002834384365.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=158892FCA817A04698F5804775A50470E76BB51BF2AE2459EA3C05AE073C7EF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HxrxiovsQb-_eVlptpxgNg/zh-cn_image_0000002838483075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05CF6A57B58686810E27D39094B06D7AFC61C6E5085F478BB1E1288726FFEC8)
 
 ### 继承Set类
 
@@ -902,7 +902,7 @@ struct SetSampleNestedChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Y5ZWmTIETJus6-2qT2iDcQ/zh-cn_image_0000002805984674.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=927940A620C5D000C7E88888A8CEA83F8E4BA993ABF82A9A15B3E8F0B6610CC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/SEuncn7GS4GnnREM27B1yg/zh-cn_image_0000002810363148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A6444904070EB9EDA71C937530CC1481CAABE4B70353D2809ADA12081D19B2)
 
 ### @ObjectLink支持联合类型
 
@@ -996,7 +996,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6TblYcs2QIGL_P0NvyR6pA/zh-cn_image_0000002834464361.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B46D93B1C85E39166C941760EBEA1F73333BB04F6DD36122D39D07D8552286E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/sAUWx_LXQk6HrG6CFmAUZA/zh-cn_image_0000002838523047.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4C7AFFF2566719CC7986E929D10E7759905EFC1E3FD330050CA67B9AC4AF12)
 
 ## 常见问题
 
@@ -1232,7 +1232,7 @@ struct MyView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/b1_ida_kSbSR2e96JeuGhg/zh-cn_image_0000002806144610.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3232B5145401B480AF133E4DF9FA3A0492799CFAB02EB47EC3AF43097195A9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/L0m1-p4xR9mFY4Ajth5m6g/zh-cn_image_0000002810523142.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B25F7A9AB7E8B61DC7943408FCA85D2B835AD1F223D3D50412D4BCCA68A535)
 
 ### 复杂嵌套对象属性更改失效
 
@@ -1415,7 +1415,7 @@ struct CounterChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/8e2xw3GLQ72eixxkiWL74g/zh-cn_image_0000002834384367.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=C17EFC413637C8E043F3B37E6E9B7A48B7C67E881D5F12739EB5AA7568EC2F46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/B2oHSK2_TgKYFE900Uy5Eg/zh-cn_image_0000002838483077.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DB1476C1E44C39A8005D24D0FA2DD2309850FBC38D4A412BBE3C618DA9F12A)
 
 该方法使得@ObjectLink分别代理了ParentCounter和SubCounter的属性，这样对于这两个类的属性的变化都可以观察到，即都会对UI视图进行刷新。即使删除了上面所说的this.counter[0].incrCounter()，UI也会进行正确的刷新。
 
@@ -1538,7 +1538,7 @@ struct ParentComp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/ivQvgwyXT7GNFgxIhHHvPA/zh-cn_image_0000002805984676.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA56143B490FE8F31A31E4DABC4788BC5CF84935A60C9956329C29B76EB15CFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5ZUQvEAeTBCeWJpb7ALXHA/zh-cn_image_0000002810363150.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AD3570EB48E293A1AD13CFCB7BFE431BEC63096D12DEA6180B2BF7E52756811)
 
 ### @Prop与@ObjectLink的差异
 
@@ -1609,11 +1609,11 @@ struct UserChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bomm89WUTm2BSfgKePmjqg/zh-cn_image_0000002834464363.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D9E07DA6A938D14DD5B33406112512A772AC8B05109B4966EBEE1F4DC3036E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/19sOj8LJQI6FpnLLgWiK_Q/zh-cn_image_0000002838523049.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9CC9B07D354FF48E10FF5E86B3AA0A0E1CD52365E4E25059290B524FC1AE0F)
 
 上面的示例关系如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/eA8PpbfITKeI18sdsw5aVw/zh-cn_image_0000002806144612.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ECDC11B6ED54A8B9B27D55F1E41F3165755F1702DD537D44517296F88387F88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/imRkG_ATQUyRwP1yoTnCxg/zh-cn_image_0000002810523144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D438FE0CCADD40217EC9BFDBC486F02A1EE0D9A0B7304C1DC335C0C15EF771)
 
 ### 在@Observed装饰类的构造函数中延时更改成员变量
 
@@ -1711,7 +1711,7 @@ struct DelayedChangeIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Y14H0YN1TPqUjMR50n1_Hw/zh-cn_image_0000002834384369.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=82AA17C26C09224A55E870C23AC451F915E5E2852118153ACD37B77974F07B47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GuNEP58bSZCmnCy1dtXAcQ/zh-cn_image_0000002838483079.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E486FD600DB5CAB6BF89F32B8E7DF54ED1471FC5CC32DD09ADB5BF136BFEB2)
 
 上文的示例代码将定时器修改移入到组件内，此时界面显示时会先显示"The value of renderClass is: false"。待定时器触发时，renderClass的值改变，触发[@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)回调，此时界面刷新显示"The value of renderClass is: true"，日志输出"The value of renderClass is changed to: true"。
 
@@ -1806,7 +1806,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Q7DELU1TRYepxhRjdOhY5g/zh-cn_image_0000002805984678.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=51698432A1ABCDB7F5418EED151AE5F77ECD23AF007EB8C717333FAD70570FC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xVUuJeyLSWykWlT_P2asQQ/zh-cn_image_0000002810363152.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3BFEA17B8FEF8FD9930ED8B73058034F5A12A75342B8F8C228FE804C480E8B)
 
 @ObjectLink的数据源更新依赖其父组件，当父组件中数据源改变引起父组件刷新时，会重新设置子组件@ObjectLink的数据源。这个过程不是在父组件数据源变化后立刻发生的，而是在父组件实际刷新时才会进行。上述示例中，Parent包含Child，Parent传递箭头函数给Child，在点击时，日志打印顺序是1-2-3-4-5，打印到日志4时，点击事件流程结束，此时仅仅是将子组件Child标记为需要父组件更新的节点，因此日志4打印的this.per.name的值仍为Bob，等到父组件真正更新时，才会更新Child的数据源。
 
@@ -1911,7 +1911,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/C8zhEW8fScWZQWV2CYWsIQ/zh-cn_image_0000002834464365.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CFBD9DEC7C5F478CF6D32D9DE96FAA12E98C6EDA6A255F54E869FD517B4337)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2Ws_q3HqQh6TXaZz9o5RvQ/zh-cn_image_0000002838523051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD92A716A58DCF7A8CFC70EEEB3FDE3185959F56027020BF356E692E1D1D0A5)
 
 ### LazyForEach和@ObjectLink一起使用时，替换数组数据后UI不刷新
 
@@ -2196,5 +2196,5 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/dn8Z4EirSTGy65nw8knTKw/zh-cn_image_0000002806144614.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF25C37C00C93CDE551972828DCE022BFCE4369A1796EAB7DDDF288FFEFE0A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GThu19f0RWGaenuZj82BXQ/zh-cn_image_0000002810523146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DEBC6CA9DDBAA5EB2786A13EAAA1525C7D0B518CB47457EE1792E15C7075E4)
 

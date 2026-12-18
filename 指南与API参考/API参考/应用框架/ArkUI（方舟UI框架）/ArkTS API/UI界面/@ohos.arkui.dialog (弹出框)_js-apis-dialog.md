@@ -317,7 +317,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/9KOj5q6JStaQegTbqfdI6w/zh-cn_image_0000002834466663.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD1E841B34CAA961B78D91A96FCFA26C92EB5FC23F59D63176F95E18502894C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7aiQlnGIQH-P-LHgE-7Yvg/zh-cn_image_0000002810525442.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDA488FF9BC39AB55897C11CD054B429BF4A111F36E508954924B9C6AB84C1F)
 
 ## DialogResult
 

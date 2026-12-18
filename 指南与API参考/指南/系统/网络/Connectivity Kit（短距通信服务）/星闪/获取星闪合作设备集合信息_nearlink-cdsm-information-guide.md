@@ -12,7 +12,7 @@
 
 |接口名|描述|
 |:-----------------------------------------------------|:-----------------------------------|
-|createCdsmClient(address: string): CdsmClient|创建合作设备集合客户端实例。|
+|createCdsmClient(address: string): CdsmClient|创建CDSM客户端实例。|
 |getCdsmInfo(): CdsmInfo|主动查询合作设备集合里所有成员设备的信息。|
 |onCdsmInfoChange(callback: Callback<CdsmInfo>): void|订阅远端设备合作设备集合信息变化事件。使用callback异步回调。|
 |offCdsmInfoChange(callback?: Callback<CdsmInfo>): void|取消订阅远端设备合作设备集合信息变化事件。使用callback异步回调。|
@@ -34,7 +34,7 @@
    let deviceAddress: string;
    ```
 
-3. 创建合作设备集合客户端实例。
+3. 创建CDSM客户端实例。
 
    ```TypeScript
    try {

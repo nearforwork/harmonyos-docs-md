@@ -38,12 +38,14 @@
 
 **参数设置示例**
 
-导入头文件。
+编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，导入依赖模块。示例代码如下：
 
 ```TypeScript
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hiAppEvent, hilog } from '@kit.PerformanceAnalysisKit';
 ```
+
+编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，设置页面切换日志参数。示例代码如下：
 
 ```TypeScript
 let policy: hiAppEvent.EventPolicy = {
@@ -148,10 +150,10 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 |sys_free_mem|number|空闲内存大小，单位KB。对应[Appfreeze日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#日志头部信息)中Device Memory(kB)字段的Free。|
 |sys_avail_mem|number|可用内存大小，单位KB。对应[Appfreeze日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#日志头部信息)中Device Memory(kB)字段的Available。|
 |sys_total_mem|number|总内存大小，单位KB。对应[Appfreeze日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#日志头部信息)中Device Memory(kB)字段的Total。|
-|vm_heap_total_size|number|主虚拟机总堆内存大小，单位KB。 **说明**：从API version 22开始支持。|
-|vm_heap_used_size|number|主虚拟机的生命周期过程中，持续统计存活对象的大小，单位KB。 **说明**：从API version 22开始支持。|
+|vm_heap_total_size|number|主虚拟机总堆内存大小，单位为byte。 **说明**：从API version 22开始支持。|
+|vm_heap_used_size|number|主虚拟机的生命周期过程中，持续统计存活对象的大小，单位为byte。 **说明**：从API version 22开始支持。|
 
-## 应用冻屏规格自定义参数设置
+## 应用冻屏事件自定义参数设置
 
 ### 接口说明
 

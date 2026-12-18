@@ -23,7 +23,7 @@ AppServiceExtensionAbility模块提供后台服务相关扩展能力，包括后
 
 AppServiceExtensionAbility提供了[onCreate()](#oncreate)、[onRequest()](#onrequest)、[onConnect()](#onconnect)、[onDisconnect()](#ondisconnect)和[onDestroy()](#ondestroy)生命周期回调，开发者可根据需要重写对应的回调方法。下图展示了AppServiceExtensionAbility的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gH97TZ_PSRq_pmw-j1QK7g/zh-cn_image_0000002834466653.png?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE75D5FD40DD6BABA42B419B2714AB5F1455FF9352D8A499B39A8B57B789E1D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nDMQeLHYSZC0Ama_7b9Zcg/zh-cn_image_0000002810525432.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D8F4F03309F8B6D6A00318298EEDF53DEF3692149BF0CC66D52B7789808D82)
 
 * **onCreate**
 

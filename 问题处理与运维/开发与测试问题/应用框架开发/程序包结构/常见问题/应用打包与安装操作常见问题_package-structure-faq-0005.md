@@ -2,7 +2,7 @@
 
 **Q：启动调试或运行应用/服务时，如果安装HAP出错，提示"error: failed to start ability. error: ability visible false deny request"，应该如何检查应用的可见性设置？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PvPQQbFkRYydW4-oE86xCA/zh-cn_image_0000002770980364.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2B9A9B10D488471A54658DDF0E86DA0A42BC4B06E4409C0975D41A47C9A1372)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/PvPQQbFkRYydW4-oE86xCA/zh-cn_image_0000002770980364.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=49603BD9FB73DA1548B7240F6649A841487A7F27C9ED5AAC57B8D5E0FD13FB96)
 
 **A**：解决措施如下：
 
@@ -18,7 +18,7 @@
 **A** ：将多工程的HAP打包成一个App的步骤如下：
 
 1. 分别对不同工程的模块进行打包，执行DevEco Studio中的Build Hap指令。在outputs文件夹下获取未签名的hap包和pack.info文件。
-2. 合并所有模块的pack.info文件，生成app级别的pack.info文件，格式如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/TI3bVOSxRy-7m1BjpPJ4-w/zh-cn_image_0000002771140334.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D6280569A5EB442432110B9EA7CB9A7E4CDDAF9C648B25F925AFA63A9DC689 "点击放大")
+2. 合并所有模块的pack.info文件，生成app级别的pack.info文件，格式如下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/TI3bVOSxRy-7m1BjpPJ4-w/zh-cn_image_0000002771140334.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=979251523BF2C47700DF9A13FF565C1014001C9D86FC80FBF66D862417F8595D "点击放大")
 
    summary.app为整个包的配置信息，保证唯一。summary.modules和packages取模块级别pack.info文件中相对应的第1个值填入。
 3. 在SDK toolchains工具的lib文件夹下执行以下命令打包未签名的app包：java -jar app_packing_tool.jar --mode app --force true --pack-info-path [pack.info 文件路径] --hap-path [hap 包路径，使用逗号隔开] --out-path [输出 app 包路径，以 .app 结尾]。

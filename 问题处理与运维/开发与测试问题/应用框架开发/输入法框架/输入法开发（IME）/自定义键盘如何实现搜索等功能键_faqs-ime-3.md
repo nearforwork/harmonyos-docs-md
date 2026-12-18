@@ -68,7 +68,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/OOmPrNLjS4msfv-_t5g0JA/zh-cn_image_0000002659020195.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=99342042275455132622D6AFDB484FF4E406F8DC484EF1CD7D723CA6AE9C8A49 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/OOmPrNLjS4msfv-_t5g0JA/zh-cn_image_0000002659020195.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF469D10B8370506A57DA9F16402E773663A5D2634D212854D7C09145EDF2F9C "点击放大")
 
 
 * **场景二：Search通过应用外第三方输入法实现搜索事件。**
@@ -140,11 +140,11 @@
         });
         ```
 
-     3. 系统设置中设置第三方应用为默认输入法： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1JxCwPJ2QiqzzYlM1yPFjw/zh-cn_image_0000002628661004.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FDC12D41C870799D15D1741645EC53FFC82924A9CE4FA81B143BEF1C9D9A719 "点击放大")
+     3. 系统设置中设置第三方应用为默认输入法： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1JxCwPJ2QiqzzYlM1yPFjw/zh-cn_image_0000002628661004.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E203B75480F7ED06C3C3D494608BCA1AD4C2C41A956D378F5C3E68AC080ED60 "点击放大")
 
         实现效果如下：
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ov9eghPZSO2_0dDQZWlS4w/zh-cn_image_0000002659060265.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAC188EBC44B74A8641BBF59D15C2FC8F2FF367D31509BD817C1E33A98D6E71 "点击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ov9eghPZSO2_0dDQZWlS4w/zh-cn_image_0000002659060265.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEED47E479FCE211BEF6D8636FB73F479BFF9968136FE9770B0EF7E23F75FA10 "点击放大")
         > 注意
         >
         > 注意：若场景二中三方输入法无法触发输入框的搜索事件，请检查sendKeyFunction中的参数是否是对应的功能键**常量**值。

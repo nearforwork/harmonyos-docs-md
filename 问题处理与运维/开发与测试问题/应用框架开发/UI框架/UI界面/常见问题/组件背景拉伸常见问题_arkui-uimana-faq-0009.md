@@ -142,5 +142,5 @@ struct NinePatchPage {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PWvIrGExQ6qpbxoBCbQ37Q/zh-cn_image_0000002765916856.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=73C7707AA6243DDBF227E2A25651BC3A0582E66CAA12EFADACABD256361EF571 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/PWvIrGExQ6qpbxoBCbQ37Q/zh-cn_image_0000002765916856.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=92600885284D37F844C056BB7A96E137F4BA66B05DA825022D819161C49F0BA6 "点击放大")
 

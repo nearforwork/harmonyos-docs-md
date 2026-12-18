@@ -4,10 +4,10 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，选择协议与声明中的"已签署"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ckhSAxtTSAm-NlNleYxByg/zh-cn_image_0000002806146506.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3BC2B6F37601CEE380ADE2AA8551D6CAFBFB36DBD7DE12D902511562E0EAC0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/ElwS970uRJazlAFr073xVg/zh-cn_image_0000002838484973.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C5F57DDE4851CC19F2718378FC7F8D0C16A18267D57EEDAA587F348B7995F4)
 2. 下载"华为地图服务使用协议"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xIm-QwXfRfWC1N3peTwdFQ/zh-cn_image_0000002834386265.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=3093DE6AF2619E3603A6FC51B59429654BA4A2844836EDBC8F57CFB854D8C65F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/P5Gld9YPRbuk5Qn2n8AR3g/zh-cn_image_0000002810365046.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D8EF79CCD18570CB6607A732352643EAC2AA019FEF97138805563E75B6BD8C)
 
 ## 地图审图号
 

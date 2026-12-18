@@ -28,38 +28,38 @@
 以点击某Web应用页面分享按钮生成页面截图响应慢为例，具体定位过程如下：
 
 1. 使用ArkUI Inspector抓取显示页面截图的组件，发现该组件为Web，可知显示页面截图涉及到Web组件渲染输出。
-2. 使用DevEco Studio的ArkWeb分析抓取该过程的Trace信息，以应用收到手指离开屏幕事件的Trace关键字作为问题分析的起点。由于非连续不稳定的vsync信号不一定导致界面上的渲染行为，取问题分析终点为渲染服务render_service连续稳定渲染的第一帧vsync信号。可得到如下分析结果，从图中可知响应时间为2.2s左右。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/oQkiSV-NSKuj-FQiS4lvjQ/zh-cn_image_0000002628555028.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C124D4F743D4B1B2AB2ED44A045F30519E33FC259DD71E8B79FE4399F249B258 "点击放大")
+2. 使用DevEco Studio的ArkWeb分析抓取该过程的Trace信息，以应用收到手指离开屏幕事件的Trace关键字作为问题分析的起点。由于非连续不稳定的vsync信号不一定导致界面上的渲染行为，取问题分析终点为渲染服务render_service连续稳定渲染的第一帧vsync信号。可得到如下分析结果，从图中可知响应时间为2.2s左右。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/oQkiSV-NSKuj-FQiS4lvjQ/zh-cn_image_0000002628555028.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE9B44265218D4CCC78A0DA5AB26CFFEFDBA219BEE879CE87D40AD6C7F6ECFB "点击放大")
 
-3. 由于Web页面的渲染绘制是由应用的render主线程触发，因此查看连续稳定渲染之前应用render主线的Trace信息，从图中可看到js编译与执行的Trace关键字，而在此之前render线程长时间处于sleeping状态，推测该截图信息不是由Web端生成，而是在ArkTS端。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/JDf2lrPdQp2E56vpD9JtNw/zh-cn_image_0000002628395124.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75C3ECB758F7C50BA62338E8C4A53C1F042F025707E379BA6218F0923B2ECA0 "点击放大")
+3. 由于Web页面的渲染绘制是由应用的render主线程触发，因此查看连续稳定渲染之前应用render主线的Trace信息，从图中可看到js编译与执行的Trace关键字，而在此之前render线程长时间处于sleeping状态，推测该截图信息不是由Web端生成，而是在ArkTS端。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/JDf2lrPdQp2E56vpD9JtNw/zh-cn_image_0000002628395124.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0DE804AC58C5310D81650D1867A02F165D4DF9105D1F000E1BA9288B8CBC80 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/7oDXVYDLTjqKf2Af-gG14Q/zh-cn_image_0000002658914349.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7DE52B4BB78EF1478CB0A59FC34CE3BC05AF6C3D12591C7678D606933F696B "点击放大")
-4. 由于Web网页显示内容会涉及到资源请求，在render线程的js编译与执行Trace关键字附近框选Trace信息，通过requestResource过滤，可看到应用有从沙箱目录中请求图片资源，查看设备目录下该图片资源，发现大小为6.9M。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/z5RwpTuSTW2i7f_SvrfYCg/zh-cn_image_0000002658794397.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=399628BF5172E097B472966613C0C7F256ECBBC77709D5FA20CF821572D09F28 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/7oDXVYDLTjqKf2Af-gG14Q/zh-cn_image_0000002658914349.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B10360A6E76DA3120E1C31C541C630EFE5C8D83C06B72D7F42343759CA6D81 "点击放大")
+4. 由于Web网页显示内容会涉及到资源请求，在render线程的js编译与执行Trace关键字附近框选Trace信息，通过requestResource过滤，可看到应用有从沙箱目录中请求图片资源，查看设备目录下该图片资源，发现大小为6.9M。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/z5RwpTuSTW2i7f_SvrfYCg/zh-cn_image_0000002658794397.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA4E016630B4D0CBE78F9E1BBDC213EE796144935754127E99BE2F15A30163C7 "点击放大")
 
    点击render线程最左侧Running状态，通过WakeUp From Tid不断找唤醒线程，发现最终唤醒线程为应用主线程，可知render线程进行js编译与执行是由主线程触发的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Zgr8BQFhTZCYfTqZAPy2OA/zh-cn_image_0000002628555034.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4871152E1E9AE5DFBE4BA286296D9DB208D49C054D8928AF1239F18B1E8EE2F8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Zgr8BQFhTZCYfTqZAPy2OA/zh-cn_image_0000002628555034.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B49C10C433A6BD08A30CD6F8E1DF6D9E143665193E5D8ED3C190792E74DCDBE "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/FFWpkJiNSKWlnImlVKxMCg/zh-cn_image_0000002628395132.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D07D8C29B433874C327456DEFE74173E6883FF08E5CC168562066F835391517 "点击放大")
-5. 找到上图红框中主线程最左侧的runnable状态，通过WakeUp From Tid发现主线程是由OS_TaskWorker线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Neaq_H0sRGKnCWH877ovbA/zh-cn_image_0000002658914355.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D659DE86ABFFE1BDE69BE161915A543E02F7D57978C04B6BA466722CE81530 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/FFWpkJiNSKWlnImlVKxMCg/zh-cn_image_0000002628395132.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF4382E6207B5FB1573288D8AF5922747FD547F7A9C4DADF445005AE012A29B4 "点击放大")
+5. 找到上图红框中主线程最左侧的runnable状态，通过WakeUp From Tid发现主线程是由OS_TaskWorker线程唤醒。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Neaq_H0sRGKnCWH877ovbA/zh-cn_image_0000002658914355.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C043C808C70647DAAA35273AB6EEEDC25FF8D747C1B3BCB4E7BAC77E6BB18778 "点击放大")
 
    点击上图中跳转箭头找到OS_TaskWorker线程，该线程有执行PackToFile完成后的回调函数，[PackToFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagepacker#packtofile11)表示将图片数据编码进文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KeZRu6cDRfyrBZhbWp46Zw/zh-cn_image_0000002658794403.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=11883C86811231AE7077240B26CB8F1323FD8858FF96A127A4EBCB3157E3B0F9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KeZRu6cDRfyrBZhbWp46Zw/zh-cn_image_0000002658794403.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=088FC4E3FD7D15BBCD0B6830942AD0DFF214033578D9FF06CE063CADE4F5AC4D "点击放大")
 
    通过上图中H:Napi complete, name:PackToFile处左侧runnable状态找到执行PackToFile的线程，可看到PackToFile耗时1.28s左右，图片分辨率为3375x7825。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/w-FHuXXPRcmLZcwhTqYHQw/zh-cn_image_0000002628555040.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D48B52183F1D7A88AC6487ECC261E64C7C8661224B423DC6BA2CBEB9AE3FAF9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/w-FHuXXPRcmLZcwhTqYHQw/zh-cn_image_0000002628555040.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0518412302E0AEB215F8D1DBDE908BE4788340CD1615E92B2A9269BEBBA6281A "点击放大")
 
    根据runnable状态查找执行PackToFile的线程的唤醒线程，发现唤醒线程为OS_TaskWorker线程，同时线程有执行screenshot截图，耗时为673ms左右。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/VF-xXUKASD-R_07KTTq2wA/zh-cn_image_0000002628395138.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F3DCDCBD87BAE2D13437961C4FF6EB06A1080BF643BAFE5EA6C19DFC18F962 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/VF-xXUKASD-R_07KTTq2wA/zh-cn_image_0000002628395138.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B21242B204EA69C4BD8B124367CD548BD65736CFFACD8EBD3265E9D9C35E15 "点击放大")
 
    通过Running状态发现OS_TaskWorker线程的唤醒线程为应用主线程，可知应用收到点击事件之后，会通过taskpool执行生成截图的任务，首先截图，然后将截图数据编码到文件，保存到沙箱目录，最后通知到Web侧执行js代码，请求沙箱中的图片资源并将图片显示在Web页面中，该过程耗时主要集中在截图和数据编码到文件部分。
-6. 展开Callstack泳道，找到截图部分的调用栈，发现耗时较多为CoreCanvas::DrawImageRect，此处表示应用在Canvas画布上绘制图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vEtbRkDMRQGvjjEfclfP5A/zh-cn_image_0000002658914361.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=97497520BE6A2C37407C582FE23A33B42796F2B7F80F0ED59E1522A5E580CBC8 "点击放大")
+6. 展开Callstack泳道，找到截图部分的调用栈，发现耗时较多为CoreCanvas::DrawImageRect，此处表示应用在Canvas画布上绘制图片。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vEtbRkDMRQGvjjEfclfP5A/zh-cn_image_0000002658914361.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E08C9C455F54D314C907813B66A6C227A5E8F507A88C9DC213B990688F51930 "点击放大")
 
    而图片编码处H:DoEncode部分，通过调用栈发现耗时主要集中在将图片编码进png格式文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/urQ8FiJ0S3avTkKBSRFvPg/zh-cn_image_0000002658794409.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEEB51A99530526B8867D6076CBBD116FC8184A17F9D1707CB965FAB684AC009 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/urQ8FiJ0S3avTkKBSRFvPg/zh-cn_image_0000002658794409.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=000861D2895EE84642094FF653F083ABFECC9FA8F2704C9EEA3E85012AF07B0C "点击放大")
 
    截图、图片编码进png格式文件耗时较多是因为绘制、编码的图片分辨率较大，达到了3375x7825。
 

@@ -19,7 +19,7 @@ Q：折叠屏模拟器怎么控制展开折叠？
 
 A：折叠屏模拟器右侧工具栏可以控制折叠屏的展开折叠状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ju0pAlRvRJGX2FL1yxHk2g/zh-cn_image_0000002658969527.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF06C11868F5F6CD47A03CDE9327CB99D9A7732AE27D7536E151D99929896AC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ju0pAlRvRJGX2FL1yxHk2g/zh-cn_image_0000002658969527.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C421E18AD8E321034306D6AB4C7701813EB68E16F200EFDA5A6FD25A9BF3442 "点击放大")
 
 Q：foldStatusChange和foldDisplayModeChange的区别？
 

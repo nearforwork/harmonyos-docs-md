@@ -12,28 +12,28 @@
 
 1. 查看crash日志。 如下图，本次闪退为cppcrash，说明so加载链接完成，但是在代码运行时出现错误，根据下图Reason反馈得知由于空指针访问导致的报错。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/3X30TRK3TrCNo8jzR4bc6Q/zh-cn_image_0000002658907821.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF33D58918A3926FF8F72852DD1A6E87AA2FEAD9D887051D163ACC27694CCC4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/3X30TRK3TrCNo8jzR4bc6Q/zh-cn_image_0000002658907821.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2447D16CA5C773440B05F27848EDC369B2C6E4DC0FB07281E1694EB3048AA68 "点击放大")
 
    若闪退并非cppcrash而是jscrash，如下图，则说明js在访问so或者so加载链接出现问题，需要进一步定位。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dAk06TD_Rte4Y3t_Rr6nHw/zh-cn_image_0000002658787883.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD590DCACE539A1D6FC9EED335B208756924902A8A19B7DA37FC7CA10D78BC8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/dAk06TD_Rte4Y3t_Rr6nHw/zh-cn_image_0000002658787883.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=82622F3210BFF9A1A740A5DCBB806C421D384AE07ADE0DDCBE569E47279164C3 "点击放大")
 
    ArkTS出错位置和so对外导出的头文件如下二图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UbaEBDbNS2igFYSpluph_A/zh-cn_image_0000002628388610.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC40F0670B94354AB463BABEF097E5679617BD8CA00E8D9705517B176A9AE74F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/UbaEBDbNS2igFYSpluph_A/zh-cn_image_0000002628388610.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D4901D9322F97CFA22738A623521F3DD00DC7F5AC565BFA9297DE1D4214423 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/xWs2YYXjTamwMdy2hNRuvA/zh-cn_image_0000002628548510.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A756C244F89314F038DF036F72FD74B06E67A3AAB604D906C655F6069A012E9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/xWs2YYXjTamwMdy2hNRuvA/zh-cn_image_0000002628548510.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5059C647B108EEC856F3C6740FD4CCFE3A3759B3856AF982C674F503C952EF "点击放大")
 2. 解压HAP包，查看lib目录下是否存在对应的so文件。
-   1. 在HAP文件后添加.rar扩展名，点击压缩文件打开。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0UA44bkYSAGwDwdLRZloMQ/zh-cn_image_0000002658907823.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=917B073D318234DF2FA1F4BBAF8B0B52137B121D54E8DBCC82364E436B7B1D40)
+   1. 在HAP文件后添加.rar扩展名，点击压缩文件打开。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0UA44bkYSAGwDwdLRZloMQ/zh-cn_image_0000002658907823.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68C10392C092214E182F534FE1CA4E4C9BD2C28A36B938892838184D171BA49)
 
-   2. 查看libs\arm64-v8a目录下是否存在对应的so文件，如果缺失so文件说明在编译链接过程中没有将so文件打包进HAP，需要定位具体原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5xy-p8-TRAiCP8pg-9nnxQ/zh-cn_image_0000002658787885.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B1D3C9605388E08A9EA2FB7532110FB6259CA024EB74195DA334877D7A56A9 "点击放大")
+   2. 查看libs\arm64-v8a目录下是否存在对应的so文件，如果缺失so文件说明在编译链接过程中没有将so文件打包进HAP，需要定位具体原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/5xy-p8-TRAiCP8pg-9nnxQ/zh-cn_image_0000002658787885.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E50F7164C998EA9207A8A56C39BE3ECEFE532F4D4FACA6DB55C8CFA5A303F3 "点击放大")
 
 3. 确认HAP中的so文件是真实的库文件。 由于在不同平台中软链接格式不同，此处以Linux为例。在Linux平台进行交叉编译时，一些源码通过编译链接后会生成多个链接文件，如下图。libjpeg.so/libjpeg.so.62均为链接文件，占用空间很小，而实际的so文件则为libjpeg.so.62.4.0,如果只拷贝链接文件会导致无法链接到真正的so文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dKVsI5KQRnm_s2RLWQW5ag/zh-cn_image_0000002628388612.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9317ED1AC71A10D64BB3A6C1910B685F9D16016609A61D59C1F2E3DEA3A13DD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dKVsI5KQRnm_s2RLWQW5ag/zh-cn_image_0000002628388612.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89007B3DC27B5346897D1941859E20463F3F4827E940230178AB072D20F461B "点击放大")
 4. 确认so文件依赖so文件均已导入进HAP包中。 通过readelf -d xxx.so命令可以读取so文件中依赖的so文件，以下图libavcodec.so为例。该so同时依赖了libswreasample.so\libavutil.so\libz.so\libc.so，需要确保如上so均打包进入HAP中或者存在于HarmonyOS的系统库中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/qCq6J17eTgGhV-376iztJw/zh-cn_image_0000002628548512.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F16BEA2B3A6F498FE8DE071951823067DEF62788F43C67B8A024C903FBD233 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/qCq6J17eTgGhV-376iztJw/zh-cn_image_0000002628548512.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35E6EEC8A24F87DE99A3FCEF1B88F089A772F770B645F3EC538F28D99ECAE84 "点击放大")
 
 ## 分析结论
 

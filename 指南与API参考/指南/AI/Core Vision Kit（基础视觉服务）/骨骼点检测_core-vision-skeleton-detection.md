@@ -8,7 +8,7 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lbs4bSmrTQ-KkeRVoeLrbQ/zh-cn_image_0000002806146768.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11C99407566C29D5B6766748FCDAB4C979A609FB178CBC6CE846E1D0D6570DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/X_T4GjiBSVCeNfIytcI6pA/zh-cn_image_0000002838485233.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E54F4F4877DF486B12BD469906B5477C2E87A6E4082721FCCC555D071DE969)
 
 ## 开发步骤
 

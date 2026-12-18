@@ -353,7 +353,7 @@ struct PageC {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pjcHxkHER4KzyiyKo1qi2A/zh-cn_image_0000002658806699.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F026C90F7D305F162F18AD552724EBF4BDBEB0C8F3816918E823B43F9926EE5A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/pjcHxkHER4KzyiyKo1qi2A/zh-cn_image_0000002658806699.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7806AB8D15EA6B2CAC8483D9D2784922E8C0D39D9B4870E0D4D413B0F1C161 "点击放大")
 
 场景四完整示例参考如下：
 
@@ -472,7 +472,7 @@ struct ReceivePageB {
 
 效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AlYwKvNnQwOWaEBpegTLLA/zh-cn_image_0000002628407446.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F05A9CF0D96DCFC596347CF7E2593D0F8FC6ABB54DC19777F41FF7A2694958 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AlYwKvNnQwOWaEBpegTLLA/zh-cn_image_0000002628407446.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBB459EEFB553F6F7A88B20715B00091E098D37AAEBC39470F56FF90D1ED1FC "点击放大")
 
 ## 常见FAQ
 

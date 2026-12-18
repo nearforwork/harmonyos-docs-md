@@ -30,13 +30,13 @@
 
 一般情况下，我们的测试报告详情会有对应的错误提示，点击错误提示会出现异常描述和异常信息，异常信息中会给出异常堆栈信息。同时您也可以在测试报告详情中点击"下载"按钮，下载日志到本地，解压后可查看到以@crash/@appfreeze结尾的文件，这些crash/appfreeze文件可作为分析应用检测出crash/appfreeze异常的定位日志文件。
 
-### 云测试怎么开具发票？开具发票周期是多久？
+### 云测试怎么开具发票？发票开具周期是多久？
 
 点击云测试服务页面右上角的"订单查看"。然后在左侧菜单栏中选择"财务结算 > 费用 > 发票管理"，进入发票管理页面对已购订单申请开票即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/qgJqTm_bTwS3r9RdnqWKMg/zh-cn_image_0000002732028628.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E751F6C5DE166353FDB730B1AA619C3420C91D9EF327863F726C95CB7B292CAC "点击放大")
+发票开具周期为华为财务工作人员收到发票申请或您确认结算金额后的次月10号前开具完毕，如遇节假日则顺延。例如，您在11月1日提交发票申请，华为财务工作人员最迟将在12月10日前为您开具发票。
 
-开具发票周期为华为财务工作人员收到发票申请或您确认结算金额后的30个自然日内。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GGdac6_bQ-6k6F6GZAN8Kw/zh-cn_image_0000002789637660.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AA7057DF063D8A96CCD1B88217445ADE545316368B795BD9BF021A8BF34B0B "单击放大")
 
 ### 云测试线上提供哪些设备？
 
@@ -51,14 +51,14 @@
    1. 联系该应用的管理员，将您的账号添加为团队成员。操作方法可参考[添加成员账号](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-guide-0000002752529227#section1674403322314)。
    2. 切换到有权限的账号进行测试。
 2. 在对应用软件包进行隐私测试之前，您需要先配置应用或元服务的隐私声明和隐私标签信息。请按照以下步骤操作后重试：
-   1. 进入"应用管理 > 分发 > 应用上架/元服务上架 > 版本信息 > 新版本 - 准备提交"页面，在"软件版本"区域选取在云测试创建测试任务页面上传的应用软件包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OMq4kJ_bS3izbYBrtWx03g/zh-cn_image_0000002718930470.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3ECBD2F496F7328AEFC3440F7076C6C404C91B4C2185BDB6851F347B667B27 "点击放大")
+   1. 进入"应用管理 > 分发 > 应用上架/元服务上架 > 版本信息 > 新版本 - 准备提交"页面，在"软件版本"区域选取在云测试创建测试任务页面上传的应用软件包。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/IdxYFCqLQzOk-ZkLXkSU6Q/zh-cn_image_0000002818956979.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6995D00A0721ACE7C4115E9678D2C1622EED4D2765E4970119A960BE745EB4F "单击放大")
 
    2. 在"隐私声明"区域，根据实际情况配置隐私内容。配置方法可参考[配置隐私声明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-privacy-state-0000002278878296)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/1ZjfMrymTq-hYc5ceT3AuQ/zh-cn_image_0000002748610357.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1475FD410D999F771A78F22DCC998AEDCEA951B0C2372C6BBD2233F105A9BB2 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/EvTtN9AVQAG1eANuw51WMw/zh-cn_image_0000002789637664.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D2F42EB90FD80212484F3B8B0125D5BAD14390D648D20CE73806E4CEB89703 "单击放大")
    3. 如果您的应用类型是元服务，可跳过本步骤。如果是HarmonyOS应用，且涉及用户信息收集，请继续在"隐私标签信息录入"区域配置隐私标签信息。配置方法可参考[配置隐私标签信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-privacy-tag-0000002316420993)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3j-kxLddS3qKT2zgUPdXYA/zh-cn_image_0000002748530277.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=778A3B48F1486CE449269816DD58731D11D0F8D20DC66E9E4E8BE74DBDBD221F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Qd5_2j5HTsa1kaTvNmNDYg/zh-cn_image_0000002818837061.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5C956E74DB174285B27801A6040D8590CC88803F65F9DD5661EEE393E263D7)
    4. 配置完成后，点击页面右上角的"保存"。
 
 ### 遇到云测试检测报告出错时，如何反馈？
@@ -71,13 +71,13 @@
 
   需包含以下信息：
   * 问题发生时间，例如XX月XX日XX时左右。
-  * 问题相关的TaskGroupId，请参考[TaskGroupId获取方法](#ZH-CN_TOPIC_0000002748608951__p3135193614911)进行获取。
+  * 问题相关的TaskGroupId，请参考[TaskGroupId获取方法](#ZH-CN_TOPIC_0000002818834665__p3135193614911)进行获取。
 
 **TaskGroupId获取方法**
 
-1. 在云测试主界面，选择"测试任务"页签，点击对应测试任务"操作"列的"查看报告"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/zcu8yhg5SOigrnZsTNw88Q/zh-cn_image_0000002718930462.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9654B89181AC985D19C06509659E3D44B6496F04EA4B3D0931F9F3B81769CD2 "点击放大")
+1. 在云测试主界面，选择"测试任务"页签，点击对应测试任务"操作"列的"查看报告"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/fC2Z72S5T9qDJRoTtb5yPQ/zh-cn_image_0000002818837055.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB06C72A4D7DD9D8F81605B495BE2B92515BB5E779C83513285CDA8DE5F9BE39 "单击放大")
 
-2. 在新打开的测试报告窗口中，复制浏览器地址栏中"agAppStoreReport"参数后的数字，例如下图示例中的1217857018771718532，该数字即为TaskGroupId。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/4hDx14hER1irwpOhj3pnNA/zh-cn_image_0000002719090380.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F236FEDBD4BA1ACFB8EC7AC63E98715BEA352DAC20BC169202B2F21D88E67A6A "点击放大")
+2. 在新打开的测试报告窗口中，复制浏览器地址栏中"agAppStoreReport"参数后的数字，例如下图示例中的1299703374026729928，该数字即为TaskGroupId。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/sgNuce6XRniIyYhFEgSgHw/zh-cn_image_0000002789797600.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A88DFA09413C09BA916B112EC394BD9A6A00D408995CE06BACDCFF10578F4C "单击放大")
 
 ## 应用包相关
 
@@ -88,9 +88,9 @@
 检查步骤：
 
 1. 打开DevEco Studio，在**"** File > Project Structure > Project > Signing Configs**"**窗口中检查配置的证书类型。须确保配置的是发布证书，而非调试证书。
-2. 在代码编辑界面，点击右上角图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/D2AiXjJmRMqGVhsT1wsUsg/zh-cn_image_0000002719090386.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC882157372996362655943DFBF94199B8D69BC3307D3CA06A9CB3D00AE0C25)，在弹出框中查看"Build Mode"配置。如果配置为"debug"，则构建的为debug版本应用包；如果配置为"release"，则构建的为release版本应用包。须确保将"Build Mode"配置为"release"。
+2. 在代码编辑界面，点击右上角图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wmllSqsuR7WCQs391Y1Xrw/zh-cn_image_0000002789637680.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDFB82D454C45EC88A9BF1B2CE2219A279B79E44CA13864198939234906DA2BA)，在弹出框中查看"Build Mode"配置。如果配置为"debug"，则构建的为debug版本应用包；如果配置为"release"，则构建的为release版本应用包。须确保将"Build Mode"配置为"release"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/M9okA-JhQ1uiwUlcB8_37A/zh-cn_image_0000002748530287.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CAEEACCB2E5E9B54846911E9DAEB548080B6B918B575613652B9F1910B7B20)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VCTuK9WuTySuC_ikFUc-4A/zh-cn_image_0000002789797582.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA239AAB6AA00DF077124FEF1903BBB2FB8083B450B1CDA4FDBE4DE0F54D33C)
 
 ### 应用包未使用发布证书进行签名，如何解决？
 
@@ -110,11 +110,11 @@
 
   需包含以下信息：
   * 问题发生时间，例如XX月XX日XX时左右。
-  * 问题相关的ObjectID，请参考[ObjectID获取方法](#ZH-CN_TOPIC_0000002748608951__p66183337427)进行获取。
+  * 问题相关的ObjectID，请参考[ObjectID获取方法](#ZH-CN_TOPIC_0000002818834665__p66183337427)进行获取。
 
 **ObjectID获取方法**
 
 1. 在创建测试任务页面，按下快捷键F12打开工具窗口。
 2. 上传应用包。
-3. 选择"网络"面板，点击"名称"列中以"analyze?objectId="开头的接口URL名称，然后复制"载荷"页签下的"objectId"参数值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/uRGgc99lR0qx-Rnz3cYlJA/zh-cn_image_0000002718930464.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AD55FDC89B231E844EB8027DB860861479AF222F708B27B6E8E684D60C13E7 "点击放大")
+3. 选择"网络"面板，点击"名称"列中以"analyze?objectId="开头的接口URL名称，然后复制"载荷"页签下的"objectId"参数值。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/3iSmeGmGSJmsAgfqGJuQ-A/zh-cn_image_0000002789637658.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF35FF9383D02452EBA3B6D78AA20B48AFA8BB07041790EAA816C7998860216 "单击放大")
 

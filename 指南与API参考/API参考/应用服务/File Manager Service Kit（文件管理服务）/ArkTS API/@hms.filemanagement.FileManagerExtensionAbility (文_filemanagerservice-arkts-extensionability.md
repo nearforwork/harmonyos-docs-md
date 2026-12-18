@@ -92,9 +92,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onObserveDir
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-onObserveDir(params: ObserveDirectoryParams): void
+onObserveDir(params: fileManagerService.ObserveDirectoryParams): void
 
 文件管理应用进入指定目录时回调。
 
@@ -107,8 +107,8 @@ onObserveDir(params: ObserveDirectoryParams): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------|
-|params|[ObserveDirectoryParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#observedirectoryparams)|是|进入目录参数，接收到用户打开文件目录。|
+|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------|
+|params|[fileManagerService.ObserveDirectoryParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#observedirectoryparams)|是|进入目录参数，接收到用户打开文件目录。|
 
 **示例：**
 
@@ -126,9 +126,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onStopObservingDir
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-onStopObservingDir(params: ObserveDirectoryParams): void
+onStopObservingDir(params: fileManagerService.ObserveDirectoryParams): void
 
 文件管理应用离开指定目录时回调。
 
@@ -141,8 +141,8 @@ onStopObservingDir(params: ObserveDirectoryParams): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------|
-|params|[ObserveDirectoryParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#observedirectoryparams)|是|离开目录参数，接收到用户离开文件目录。|
+|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------|
+|params|[fileManagerService.ObserveDirectoryParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#observedirectoryparams)|是|离开目录参数，接收到用户离开文件目录。|
 
 **示例：**
 
@@ -160,9 +160,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onQueryBadges
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
+onQueryBadges(params: fileManagerService.QueryBadgesParams): Promise<fileManagerService.QueryBadgesResult>
 
 文件管理应用查询指定目录下文件的角标。当文件管理应用查询指定目录下文件的角标时触发，开发者在此回调中返回需要刷新的文件角标信息。使用Promise异步回调。
 > 说明
@@ -178,14 +178,14 @@ onQueryBadges(params: QueryBadgesParams): Promise<QueryBadgesResult>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
-|params|[QueryBadgesParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querybadgesparams)|是|角标查询参数。|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
+|params|[fileManagerService.QueryBadgesParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querybadgesparams)|是|角标查询参数。|
 
 **返回值：**
 
 |类型|说明|
-|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|
-|Promise<[QueryBadgesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querybadgesresult)>|Promise对象，返回角标查询结果。|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------|
+|Promise<[fileManagerService.QueryBadgesResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querybadgesresult)>|Promise对象，返回角标查询结果。|
 
 **示例：**
 
@@ -208,9 +208,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onQueryMenu
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
+onQueryMenu(params: fileManagerService.QueryMenuParams): Promise<fileManagerService.MenuConfig[]>
 
 右键单击菜单时查询扩展菜单配置。当用户在文件管理应用目录或桌面单击右键时触发，开发者在此回调中返回菜单配置列表。限制最多3级菜单。使用Promise异步回调。
 
@@ -223,14 +223,14 @@ onQueryMenu(params: QueryMenuParams): Promise<MenuConfig[]>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
-|params|[QueryMenuParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querymenuparams)|是|菜单查询参数。|
+|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
+|params|[fileManagerService.QueryMenuParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#querymenuparams)|是|菜单查询参数。|
 
 **返回值：**
 
 |类型|说明|
-|:------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------|
-|Promise<[MenuConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#menuconfig)[]>|Promise对象，返回菜单配置列表。如果返回空数组，表示用户未选择文件。|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------|
+|Promise<[fileManagerService.MenuConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#menuconfig)[]>|Promise对象，返回菜单配置列表。如果返回空数组，表示用户未选择文件。|
 
 **示例：**
 
@@ -255,9 +255,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## onMenuAction
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-onMenuAction(params: MenuActionParams): Promise<void>
+onMenuAction(params: fileManagerService.MenuActionParams): Promise<void>
 
 菜单项点击处理。当用户点击菜单项时触发，开发者在此回调中处理自定义动作。使用Promise异步回调。
 
@@ -270,8 +270,8 @@ onMenuAction(params: MenuActionParams): Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
-|params|[MenuActionParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#menuactionparams)|是|菜单点击参数。|
+|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------|
+|params|[fileManagerService.MenuActionParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#menuactionparams)|是|菜单点击参数。|
 
 **返回值：**
 
@@ -296,9 +296,9 @@ export default class MyExtensionAbility extends FileManagerExtensionAbility {
 
 ## notifyBadgeChange
 
-> 2in1 | tablet
+> 2in1 26.0.1+ | tablet 26.0.1+
 
-notifyBadgeChange(params: BadgeChangeNotify): void
+notifyBadgeChange(params: fileManagerService.BadgeChangeNotify): void
 
 推送角标变更至文件管理器。当文件角标发生变化（如文件状态更新）时调用，单次推送的数据量限制为200kb。文件管理器会监听指定目录下角标信息。
 
@@ -311,8 +311,8 @@ notifyBadgeChange(params: BadgeChangeNotify): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------|:-|:--------|
-|params|[BadgeChangeNotify](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#badgechangenotify)|是|角标变更通知参数。|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:--------|
+|params|[fileManagerService.BadgeChangeNotify](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/filemanagerservice-arkts-filemanagerservice#badgechangenotify)|是|角标变更通知参数。|
 
 **示例：**
 

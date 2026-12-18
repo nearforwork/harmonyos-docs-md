@@ -2518,9 +2518,9 @@ type DetailFields = healthFields.WalkingDetail
 |:------------------------------------------------------------------------------------------------------------------------------------|:------------|
 |[healthFields.WalkingDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#walkingdetail)|户外步行详情数据字段列表。|
 
-## OutdoorSnowboard
+## outdoorSnowboard
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 户外单板滑雪数据类型常量及数据模型。
 
@@ -2598,9 +2598,9 @@ type DetailFields = healthFields.OutdoorSnowboardDetail
 |:------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 |[healthFields.OutdoorSnowboardDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#outdoorsnowboarddetail)|户外单板滑雪详情数据字段列表。|
 
-## OutdoorSkiing
+## outdoorSkiing
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 户外双板滑雪数据类型常量及数据模型。
 
@@ -2678,9 +2678,9 @@ type DetailFields = healthFields.OutdoorSkiingDetail
 |:------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 |[healthFields.OutdoorSkiingDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#outdoorskiingdetail)|户外双板滑雪详情数据字段列表。|
 
-## IndoorSnowboard
+## indoorSnowboard
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 室内单板滑雪数据类型常量及数据模型。
 
@@ -2758,9 +2758,9 @@ type DetailFields = healthFields.IndoorSnowboardDetail
 |:----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 |[healthFields.IndoorSnowboardDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#indoorsnowboarddetail)|室内单板滑雪详情数据字段列表。|
 
-## IndoorSkiing
+## indoorSkiing
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 室内双板滑雪数据类型常量及数据模型。
 
@@ -2838,9 +2838,9 @@ type DetailFields = healthFields.IndoorSkiingDetail
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 |[healthFields.IndoorSkiingDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#indoorskiingdetail)|室内双板滑雪详情数据字段列表。|
 
-## CrossCountrySkiing
+## crossCountrySkiing
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 越野滑雪数据类型常量及数据模型。
 
@@ -2918,9 +2918,9 @@ type DetailFields = healthFields.CrossCountrySkiingDetail
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
 |[healthFields.CrossCountrySkiingDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#crosscountryskiingdetail)|越野滑雪详情数据字段列表。|
 
-## SkiMountaineering
+## skiMountaineering
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 滑雪登山数据类型常量及数据模型。
 
@@ -2946,7 +2946,7 @@ type DetailFields = healthFields.CrossCountrySkiingDetail
 
 ### Model
 
-> phone | tablet | wearable
+> wearable
 
 type Model = healthModels.SkiMountaineering
 
@@ -2964,7 +2964,7 @@ type Model = healthModels.SkiMountaineering
 
 ### SummaryFields
 
-> phone | tablet | wearable
+> wearable
 
 type SummaryFields = healthFields.SkiMountaineeringSummary
 
@@ -2982,7 +2982,7 @@ type SummaryFields = healthFields.SkiMountaineeringSummary
 
 ### DetailFields
 
-> phone | tablet | wearable
+> wearable
 
 type DetailFields = healthFields.SkiMountaineeringDetail
 
@@ -2998,9 +2998,9 @@ type DetailFields = healthFields.SkiMountaineeringDetail
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
 |[healthFields.SkiMountaineeringDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#skimountaineeringdetail)|滑雪登山详情数据字段列表。|
 
-## Padel
+## padel
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 笼式网球数据类型常量及数据模型。
 
@@ -3078,9 +3078,9 @@ type DetailFields = healthFields.PadelDetail
 |:--------------------------------------------------------------------------------------------------------------------------------|:------------|
 |[healthFields.PadelDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#padeldetail)|笼式网球详情数据字段列表。|
 
-## Pilates
+## pilates
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 普拉提数据类型常量及数据模型。
 
@@ -3158,9 +3158,9 @@ type DetailFields = healthFields.PilatesDetail
 |:------------------------------------------------------------------------------------------------------------------------------------|:-----------|
 |[healthFields.PilatesDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#pilatesdetail)|普拉提详情数据字段列表。|
 
-## FreeTraining
+## freeTraining
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 自由训练数据类型常量及数据模型。
 
@@ -3238,9 +3238,9 @@ type DetailFields = healthFields.FreeTrainingDetail
 |:----------------------------------------------------------------------------------------------------------------------------------------------|:------------|
 |[healthFields.FreeTrainingDetail](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields#freetrainingdetail)|自由训练详情数据字段列表。|
 
-## StrengthTraining
+## strengthTraining
 
-> phone | tablet | wearable
+> wearable 26.0.1+
 
 力量训练数据类型常量及数据模型。
 

@@ -154,7 +154,7 @@ JSON文件共包含3个属性。
 
 1. 新建一个工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GsbQGnocS2mGcAepe0YAQQ/zh-cn_image_0000002805985890.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13C77EBF7691D7CA3E7E8EA6BA6E09A3D64D24A56366227D84638BFBFD677B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/QlROPaLwS_65GB-kTPj1ng/zh-cn_image_0000002838524263.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0E2C7591D5AAD54E77B78489999BBB188173D513A3EFFB2851EBDDC3B8910F)
 2. 配置权限，具体配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
    ```JSON5

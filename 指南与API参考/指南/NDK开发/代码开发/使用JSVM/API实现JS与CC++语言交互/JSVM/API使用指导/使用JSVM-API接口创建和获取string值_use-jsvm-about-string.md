@@ -300,7 +300,7 @@ cpp部分代码：
 
 预期输出结果（ISO-8859-1编码不支持中文，传入中文字符会导致乱码）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qHyxGDW1RzmTUn08HyJGlw/zh-cn_image_0000002806146852.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BC820AE4D7C8907E320D1C4E9BE75D8E529A95838929771021A2284DF70982)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ojuNFCGfRL-S4sjXie5tAw/zh-cn_image_0000002838485317.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=A882C3D236DFAFB05F99F38D31C00EC5A14A3AF95D97F1BD03D50CCD82AF7D0B)
 
 **注意事项**：getValueStringLatin1(arg)入参arg必须为字符串类型，否则接口调用会失败。
 

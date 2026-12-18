@@ -4,7 +4,7 @@
 
 基于相机运动感知策略的ABR主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ET_IU7VaTC66fCq6hF7awA/zh-cn_image_0000002834385895.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF9909496E68CE01EAF255BCF14E6D72882770C6D86A7F7BD5F5296B39623FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/soqGkaNrQSyguHdzyCRqsg/zh-cn_image_0000002810364678.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=710AA10CB8C7188CB1E7972565C0B726B62F78712994E4E9C90D65752F4AC2EB)
 
 1. 用户进入ABR适用的游戏场景。
 

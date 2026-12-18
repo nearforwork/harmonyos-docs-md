@@ -263,8 +263,8 @@ config(workoutConfig: WorkoutConfig): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.|
 |[1009104003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104003-非法指令)|Illegal command. Called when workout not in stopped or idle state.|
 |[1009104999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104999-通用错误码)|System internal error.|
@@ -317,8 +317,8 @@ start(): Promise<StartResult>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:--------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:--------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1009104001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104001-联动已开启)|Sport service busy. Workout is already started by other application.|
 |[1009104002](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104002-不支持运动类型)|Unsupported sport type.|
 |[1009104003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104003-非法指令)|Illegal command. Called when workout in sporting, paused or stopped state.|
@@ -369,8 +369,8 @@ pause(): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1009104003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104003-非法指令)|Illegal command. Called when workout in ready, paused or stopped state.|
 |[1009104999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104999-通用错误码)|System internal error.|
 
@@ -418,8 +418,8 @@ resume(): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1009104003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104003-非法指令)|Illegal command. Called when workout in ready, sporting or stopped state.|
 |[1009104999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104999-通用错误码)|System internal error.|
 
@@ -467,8 +467,8 @@ stop(): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1009104003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104003-非法指令)|Illegal command. Called when workout is not started.|
 |[1009104999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104999-通用错误码)|System internal error.|
 
@@ -524,7 +524,7 @@ onData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promis
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types.|
 
 **示例：**
@@ -583,8 +583,8 @@ onData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.|
 
 **示例：**
@@ -641,7 +641,7 @@ offData(dataType: healthStore.DataType, listener: Callback<SampleReal[]>): Promi
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types; 3.Parameter verification failed.|
 
 **示例：**
@@ -698,7 +698,7 @@ offData(dataType: undefined, listener: Callback<SampleReal[]>): Promise<void>
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Parameter verification failed.|
 
 **示例：**
@@ -754,8 +754,8 @@ onEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.|
 
 **示例：**
@@ -812,7 +812,7 @@ offEvent(event: "*", listener: Callback<SampleEvent>): Promise<void>
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Parameter verification failed.|
 
 **示例：**
@@ -863,8 +863,8 @@ readActivityReport(): Promise<ActivityReport>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:-----------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission denied.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[14500101](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section14500101-服务异常)|Service exception.|
 
 **示例：**
@@ -922,7 +922,7 @@ sendData(sampleReal: SampleReal[]): Promise<void>
 
 |错误码ID|错误信息|
 |:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified;2. Incorrect parameter types.|
 
 **示例：**
@@ -982,8 +982,8 @@ sendEvent(event: SampleEvent): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.|
 
 **示例：**
@@ -1033,8 +1033,8 @@ getCurrentSportInfo(): Promise<SportInfo>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. Require workout management permission.Refer to the development documentation for permission request.|
+|:---------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 
 **示例：**
 

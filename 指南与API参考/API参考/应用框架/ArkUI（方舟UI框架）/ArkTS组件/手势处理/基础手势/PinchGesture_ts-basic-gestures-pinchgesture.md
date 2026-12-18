@@ -207,7 +207,7 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/W_l2kD8DS2Cb9guoAVdQUw/zh-cn_image_0000002834466891.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E020939A2BDBED91D9B194613DEAA1225AEE77BE0BDB52C2098D91AC4F2613E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/5KrT4QNqRJ-cZd0TazKTfg/zh-cn_image_0000002810525664.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=5964E6C3EFD70953FEE60DF17BA20BE59474AD1FB5CCC5A2D3AB8AA9A8ECA705)
 
 ### 示例2（实现图片跟手缩放）
 
@@ -307,5 +307,5 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/LVkubbtqRxGQ5kbxCyizBA/zh-cn_image_0000002806147136.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0289C14BA1F7B2696A846EB0F0B061F4C18B5910136C03FAE041FCB60CCD3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/uOWLw8PORpW4upiYSXoH-A/zh-cn_image_0000002838485597.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF82D8F7D2EE543F6C8F0862E3D0D04A93DAE884D883F961B093FAC1314F7DFC)
 

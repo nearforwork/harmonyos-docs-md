@@ -170,9 +170,10 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 **系统能力**：SystemCapability.FileManagement.PhotoAccessHelper.Core
 
 |名称|值|说明|
-|:-------------|:-|:------|
+|:----------------------------|:-|:--------------------------------------------------------|
 |IMAGE_RESOURCE|1|表示图片资源。|
 |VIDEO_RESOURCE|2|表示视频资源。|
+|PRIVATE_MOVING_PHOTO_RESOURCE|4|表示私有动态照片资源。 **起始版本：** 26.1.0 ​**模型约束：** 此接口仅可在Stage模型下使用。|
 
 ## ImageFileType^13+^
 

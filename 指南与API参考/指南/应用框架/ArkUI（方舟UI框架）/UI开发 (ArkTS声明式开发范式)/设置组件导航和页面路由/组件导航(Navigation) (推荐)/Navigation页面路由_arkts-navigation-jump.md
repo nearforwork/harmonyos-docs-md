@@ -704,5 +704,5 @@ export struct PageTwo {
 
 2. 工程配置文件[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置{"routerMap": "$profile:router_map"}。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lH4IT_QJQe2jvjKnBEP9qg/zh-cn_image_0000002805984848.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85B84E50CC37373F354D106C86BC08863AE046DB84F6371A4A06830192790EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-exjFmtHTf-fyGGyaK-0Lg/zh-cn_image_0000002810363324.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A43BAB01E8DC1E5C469EB8CCC9EEBFF49D42289877ED1F29A0BC87AB88F29F)
 

@@ -42,7 +42,7 @@ USB串口通信服务中通过Host设备的USB接口连接串口设备的串口�
 2. 获取设备列表。
 
    ```TypeScript
-   // 获取连接主设备的USB设备列表
+   // 获取连接主设备的串口设备列表
    let portList: serialManager.SerialPort[] = serialManager.getPortList();
    console.info(`usbSerial portList: ${portList}`);
    this.logInfo_ += '\n[INFO] usbSerial portList: ' + JSON.stringify(portList);
@@ -69,8 +69,8 @@ USB串口通信服务中通过Host设备的USB接口连接串口设备的串口�
        console.info('serial device request right result: ' + result);
        this.logInfo_ += '\n[INFO] serial device request right result: ' + JSON.stringify(result);
      }).catch((error: BusinessError) => {
-       console.error(`usb device request right failed : code=${error.code}, message=${error.message}`);
-       this.logInfo_ += '\n[ERROR] usb device request right failed: code=' + error.code + ', message=' + error.message;
+       console.error(`serial device request right failed : code=${error.code}, message=${error.message}`);
+       this.logInfo_ += '\n[ERROR] serial device request right failed: code=' + error.code + ', message=' + error.message;
      });
    } else {
      console.info('serial device already request right');

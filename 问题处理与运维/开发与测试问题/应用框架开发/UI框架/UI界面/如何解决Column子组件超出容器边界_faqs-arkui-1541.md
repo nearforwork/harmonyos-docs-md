@@ -38,7 +38,7 @@ struct ProblemCode {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/gnbgn4ohRdONN4H4Hz8Dbg/zh-cn_image_0000002628769118.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F59975116EC05503379E17FDD672083AD2A0D8272A3DD139AF432F47521C257 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/gnbgn4ohRdONN4H4Hz8Dbg/zh-cn_image_0000002628769118.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F10CB0587C25589E85C9203329861185007EC9ED7A2CF240D4C48FCA07777C9 "点击放大")
 
 ## 背景知识
 
@@ -87,7 +87,7 @@ struct OptionOne {
 
 修改后的预览效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1N6LevzwQK6Ru3jxFsJeiQ/zh-cn_image_0000002658968437.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD325ACBF1B855BCD7A42FE6F43FB2402FBAEC3A396F13D0B90802F3F072EAE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1N6LevzwQK6Ru3jxFsJeiQ/zh-cn_image_0000002658968437.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F3CB6FDBA67842C9B577F13FD52B0E6CFA66CF25200DDC66F868632F17B62E9 "点击放大")
 
 另外，在使用constraintSize的时候，注意constraintSize(minWidth/maxWidth/minHeight/maxHeight)取值对width/height影响。
 
@@ -130,7 +130,7 @@ struct OptionTwo {
 
 预览效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bFs4TD2PRcmyf99HGSLCPQ/zh-cn_image_0000002658848483.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F074CA421FBAE58A7A96BFF267CA3E8B67CF0E11DC88307B90B188F5F572BDF4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/bFs4TD2PRcmyf99HGSLCPQ/zh-cn_image_0000002658848483.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=B35D4321650AFDBE5A45CAB9C564B48B9037C4912F5F5A93362EBC9E5693F56C "点击放大")
 
 如果需要处理这个问题，可以在外部使用Scroll组件，并在Scroll组件上设置constraintSize。此时当子组件的占用空间超过constraintSize设置的约束值时，就会出现滚动条，从而不会破坏整个布局的结构。
 
@@ -169,7 +169,7 @@ struct OptionThree {
 
 修改后的预览效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WuENvcDKSTOYOrH7NAYNww/zh-cn_image_0000002628609222.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAA05294C0C33D0616FC308EB199C7021C7415CFEE927232C2A5C9DECD64F72D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/WuENvcDKSTOYOrH7NAYNww/zh-cn_image_0000002628609222.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB018227F282E5D67511C52A8A33C1A444D4729EA368AF68DA55994E83C21F42 "点击放大")
 
 这样不仅保持了constraintSize的有效性，还通过滚动条提供了一种查看超出部分内容的方式，确保了用户体验不受影响。
 

@@ -152,7 +152,7 @@ Q：元服务添加到桌面的卡片大小是否可以更改？
 
 A：加桌之后的元服务卡片的大小是固定尺寸，当前开发者在没有适配其他大小尺寸的卡片前提下，无法改变桌面卡片的大小。所以建议在创建卡片的时候，就规划多个尺寸的卡片，以支持创建多种不同大小的卡片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/dZHENiJ3TYqE1rKArFD1EQ/zh-cn_image_0000002628791562.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C779CDF7D466234E48873D6126584590C245B4657CC9BD57ADADBE91A3B95091 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/dZHENiJ3TYqE1rKArFD1EQ/zh-cn_image_0000002628791562.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49286BDFF37E208915E981AC607B02A99B6C809E5DB3344E44766C1FAEFB99A "点击放大")
 
 Q：如何解决小尺寸卡片中图片显示不完全？
 

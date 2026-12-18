@@ -13,7 +13,7 @@
 >
 > 当前文档主要说明通过Camera Kit完成的步骤，证明会话相关步骤需通过Device Security Kit完成，具体可参考[可信应用服务-安全摄像头](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/devicesecurity-taas-securecamera)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vy_WW1u8TgicgAGwgQb-7w/zh-cn_image_0000002806145964.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB26A745E006515CC005EB665D8E4AFF442575ABEBB8A6C4868B68FC61CCF263)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/-FS-UX6rTii8R4AyaLizOw/zh-cn_image_0000002838484435.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B193BD1F40B162920DD1B2FA9488B8502248B59D6C73A5177B0A45A50B0B57)
 
 ## 开发步骤
 

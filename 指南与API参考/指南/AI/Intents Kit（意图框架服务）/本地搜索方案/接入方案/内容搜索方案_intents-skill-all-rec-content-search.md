@@ -2,13 +2,13 @@
 
 ## 方案概述
 
-当用户使用应用/元服务时，开发者可以按照标准意图Schema（具体意图详见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)）向系统共享数据（数据包含用户行为和内容实体），并实现意图调用（空调用与传参调用）。已实现用户点击卡片后，可后台执行功能（例如播放指定歌曲）或跳转至指定内容页面（例如指定的歌曲播放页面）。
+当用户使用应用/元服务时，开发者可以按照标准意图Schema（具体意图详见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)）向系统共享数据（数据包含用户行为和内容实体），并实现意图调用（空调用与传参调用）。已实现用户点击卡片后，可后台执行功能（例如播放指定歌曲）或跳转至指定内容页面（例如指定的歌曲播放页面）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NPBSf-dNTVmQwKxt38OwoA/zh-cn_image_0000002834386563.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A70678B9077FF60074EE41B7DF67FF80C575DB86AD168FB37CA46D60A0796B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/V0Hoi1oYSUy1oBbE-LiREQ/zh-cn_image_0000002810365340.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=C068E16A361C83E6FA7097574876F1002CAAD9FF6CDBD5FBEE21355923486DA4)
 
 ## 意图声明
 
-以歌曲本地搜索特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+以歌曲本地搜索特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 开发者需要编辑对应的意图配置insight_intent.json文件实现意图注册。insight_intent.json文件需要放置在module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。
 
@@ -24,8 +24,7 @@
       "intentName": "PlayMusic",
       // 意图所属的垂域
       "domain": "MusicDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -47,7 +46,7 @@
 
 构建意图对象，并且调用[insightIntent.shareIntent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-arkts-api-insightintent#shareintent-1)，实现意图共享。可同时构建多个PlayMusic或PlayMusicList的意图对象。
 
-以歌曲本地搜索特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。开发者需要编辑对应的意图配置insight_intent.json文件实现意图注册。insight_intent.json文件需要放置在module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。完整的意图共享示例如下所示，该示例构建了一个PlayMusic意图，并进行了shareIntent调用。
+以歌曲本地搜索特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。开发者需要编辑对应的意图配置insight_intent.json文件实现意图注册。insight_intent.json文件需要放置在module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。完整的意图共享示例如下所示，该示例构建了一个PlayMusic意图，并进行了shareIntent调用。
 
 ```TypeScript
 import { insightIntent } from '@kit.IntentsKit';
@@ -116,7 +115,7 @@ struct ShareIntentContentSearchPage {
 
 ## 端侧意图调用
 
-开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）或后台执行的能力，PlayMusic的意图调用字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）或后台执行的能力，PlayMusic的意图调用字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 步骤如下：
 
@@ -155,7 +154,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -178,7 +177,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           const entityId: string = items[0]?.entityId;
           console.info(`Intent param, entityId: ${entityId}`);
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute succeed'
             }
@@ -188,7 +187,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -1,
+            code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

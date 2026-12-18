@@ -170,7 +170,7 @@ struct BindMenuInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cNEEXoDUSH61L3TU1PgYBw/zh-cn_image_0000002806144698.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1871F1E180103F35DBA9D64B727350265D6A31B9DEEDF190DC19F447592A5DEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Gthvs17dRHeq_X56JlRCbQ/zh-cn_image_0000002810523230.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEAE67F8B306D7070C915E04DA846BCBAD6C3B483B22BF402176FDABDC06478)
 
 **使用规则**
 

@@ -4,7 +4,7 @@
 
 在Grid组件中，通过设置onGetIrregularSizeByIndex属性实现第一个元素占据两行两列空间的效果，但是得到的结果却是只占据了一行两列，问题图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/relQl4iIQkqCLqGCnFvFOg/zh-cn_image_0000002685942295.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=834D2C4970276225732038DFBDA6DC8062BC26EAFA3B2984E230B287AE9DDBFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/relQl4iIQkqCLqGCnFvFOg/zh-cn_image_0000002685942295.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D5F68B1C5AFC87AB91787267E35CEE5EA451F60778CA73A78BCA9913ABAB78F "点击放大")
 
 问题代码如下：
 
@@ -117,5 +117,5 @@ struct GridHeight {
 
 修改后效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/T0_l9DkaSzSJVVX7xxKUPw/zh-cn_image_0000002686102381.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CBC50E7AD273F2F3CCEA3D768FCA77942F11BFF5ACCE2C81634A829E210BA47 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/T0_l9DkaSzSJVVX7xxKUPw/zh-cn_image_0000002686102381.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD996599888A2D5005461A8E8792B51EE46CC864D7D8F598D92B89400444984B "点击放大")
 

@@ -4,7 +4,7 @@
 
 在使用ArkUI开发中，我们通过布局组件和基础组件进行界面描述，这些描述会呈现出一个组件树的结构，基础组件在其中为叶子节点，布局组件则是中间节点，可以把这棵树称之为应用组件树。当用户执行交互（滑动，点击等行为）时会触发界面修改，界面的修改本质上是通过触发这棵组件树的重新渲染，来实现应用界面更新的过程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9B_y-kaHT_OLnd4yflxKAA/zh-cn_image_0000002834464633.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB8597049D000CB03F57F174C02AB2F1F26A7D1EC5093B76094882C1A0C94038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/n3mGy7cnQ5m5T3IMPeptVQ/zh-cn_image_0000002838523321.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8599A8E33196F3099E255E5B7990821889D90B78C98469A17D47F1AEB9ABE8D8)
 
 应用界面更新的过程主要分为两个过程：**数据处理过程和UI更新过程**。
 
@@ -26,11 +26,11 @@ UI更新过程包含组件标脏及布局计算。初始加载阶段，所有组
 
 一般来讲，如果一个组件设置了固定的宽高尺寸，那这个组件就是布局边界。其内部组件布局的变化，不会影响到此布局边界外部的布局情况，那么在查找的时候，只需要在布局边界内部判断哪些组件的布局会受到影响，可以避免在整棵树结构的查找过程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/AVZKCghUTKSE2X2g2XtLcw/zh-cn_image_0000002806144884.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=13772C951B5A1EECEDABEA11B51442CDF5D5526BAC32FC62E87451B39F6D9146)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9jAQw4LHRHedxwRuU2sJ0Q/zh-cn_image_0000002810523418.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2475DDEE586DC96A936CF3B2ACB96A2E1FBFA1E215ECBB0FF944909D2D572EE)
 
 确定实际的脏节点数组后，根据脏节点数组来拿到对应的脏节点对象，通过递归遍历children进行Measure过程，如果该对象布局参数没有发生变化，就会跳过对应的Measure阶段。当Measure执行完成后，进行layout阶段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/A9aNui4GRYuIg11tOk9RTQ/zh-cn_image_0000002834384641.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D2CAE5CF226FCCD8FBFE22FFA28B16A1E196446CB4414153B54A1E34F276A97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/PAKqXMvZRkqX1tqZzKHzeA/zh-cn_image_0000002838483351.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E8C47CC3DB43154692E0AAC276C1BCEBE1E3EB754EC9486A8A5470AAABADB9)
 
 从以上的过程可以看出，影响UI更新过程的主要因素是参与更新的节点数量。
 
@@ -81,7 +81,7 @@ UI更新过程包含组件标脏及布局计算。初始加载阶段，所有组
 >
 > 以上数据来源均为版本DevEco Studio 4.0.3.415、SDK 4.0.10.9条件下测试得到，不同设备类型数据可能存在差异，测试数据旨在体现性能优化趋势，仅供参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/cdniRbA_QaG4d-uyBTIihw/zh-cn_image_0000002805984948.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD9536623C9622BAA704EF6B81CFAFBA36154CC71649D70C069059104ABC161)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/coOKq3zlRjqRPJcBCqSsgQ/zh-cn_image_0000002810363424.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=05CABB847CD0A07A25299C07192884D76EFF130D674E38986947B030D3ABEC0E)
 
 根据以上数据对比发现，组件平铺和嵌套在相同组件个数的情况下，其性能差异不大，并且整体上趋势保持一致，随着组件数量增加呈现线性增长的劣化，由此可以得到结论，真正影响布局性能的因素是参与布局的节点数量。所以在进行布局时，应该尽量减少整体的节点数，来减少布局的性能劣化。
 
@@ -124,7 +124,7 @@ Row() {
 
 **图 1** 扁平化布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/epfE7BA4QYqlViDLNw3czQ/zh-cn_image_0000002834464635.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B33E4BDD57E6116BAFF6F2098203EF8B5BCA49E3BEBBA831BAD25EE86FCE470)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/puPHGMFwSZSeOvknEgB4mQ/zh-cn_image_0000002838523323.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=61CDA71AA3B8E123EFC28D7042426E8AE0B460D34BFB00A231AFDE86020BE938)
 
 这种方式对于布局的影响主要体现在：
 
@@ -526,11 +526,11 @@ struct SetHeightTestPage {
 
 **图 2** List宽高不固定
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QTdoICgES-Wg1LxR90RibQ/zh-cn_image_0000002806144886.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C68E5484B883C3736F1B6841CFBF88C2804659AD8761D34FF3CB137A010063)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x7qlgNF7T1mgcmV393V99Q/zh-cn_image_0000002810523420.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34D0F13C519E2A76F6ECAF7483AFC1C127D01D07A3C5B20B30BB762ADBD9FDF)
 
 **图 3** List宽高固定
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LUVRnHNgRlSADB_F4BlaYQ/zh-cn_image_0000002834384643.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0151D4499E25AE1DEEC0C9FCA04F64C8ACD56A38FE3DC3919553F7B86790193D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/NMAkNfE5T7e0q76nfwjnCA/zh-cn_image_0000002838483353.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A6036F39C65F23EC146F7A8AD5CD87D731AC71102D91648744F70B6039CDFE)
 
 **表 9** 不设置List宽高与设置宽高对比数据
 

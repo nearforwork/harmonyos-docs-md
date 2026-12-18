@@ -461,7 +461,7 @@ struct SizeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DKnVKNgCQyyGWj3HDJ29BA/zh-cn_image_0000002806147028.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C4A7E0642D631BDF94A797D515320FB3A83C843B6EAD6F756CA15F2230998E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/OYlfI4vhRLS25IIwKnEQuw/zh-cn_image_0000002838485489.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=102DD8235D6382573B001B0A3FBFFF83F82658CB1AE871A182D2248E0205057B)
 
 ### 示例2（LocalizedPadding和LocalizedMargin类型的使用）
 
@@ -515,11 +515,11 @@ struct SizeExample {
 
 从左至右显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/uL6EvXjQSIyyihFpNqCSPA/zh-cn_image_0000002834386789.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=0684D9DFB46F5032AF9082ECBEA3310A1B94CB28BBE7E56A7FBC7E2E33D6CC25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-46zrZVbQNyDmabyCiWjgw/zh-cn_image_0000002810365562.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B5BFDAAAE5536CC3B1447FB6251203E77FC07C5E1FB81EA08849112623C254)
 
 从右至左显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ykRY1H2EQFyUJ17tDV24_Q/zh-cn_image_0000002805987098.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A2EB8417A6F5F82591FD5766E3CAB215E3035470CE3FF230E93D2BE01C060F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/_k8KXPaHQxmEiyvLYw69YQ/zh-cn_image_0000002838525461.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1FC1AC135083387CCB6D48AB5DC35A3A05F3110D8F17BDC8A5A31FD4917601)
 
 ### 示例3（设置组件级安全区）
 
@@ -555,7 +555,7 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/_K5ibd9FSGCRuq9Z4uXcHg/zh-cn_image_0000002834466783.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77A500F537BC925A7728BB130B2018D5B9EA702728E33EDB4C6AB7CF57B1304)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/EBkD5AN2Qt-tNsiLBK9uHQ/zh-cn_image_0000002810525558.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=12DF12343EAA644B807F86156C6F73488444A8A32A42FD174FBAB5DFAFD6D259)
 
 ### 示例4（使用attributeModifier动态设置安全区）
 
@@ -602,7 +602,7 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/_FBqos6RQH-5AzeCeKo8ug/zh-cn_image_0000002806147030.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4A6E87CAF42BC866E3B56E205C4F8C1607822B2BF51332FBB7C1157228046A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/wVRAZdHSTcSK8KIQGernAg/zh-cn_image_0000002838485491.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4316444B99B54465F19698CA3E4B644037968C6128508ABC85FC758B4A9928CA)
 
 ### 示例5（设置布局策略）
 
@@ -661,7 +661,7 @@ struct LayoutPolicyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/vOzTjlC4Tyyb9lIM3xlWkg/zh-cn_image_0000002834386791.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF7126E6B387113CD54584204C269C9781441769ED8589BE008E9235F26F2D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/pfkQIwOISimrK5V3u4CSfA/zh-cn_image_0000002810365564.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3986228B8434B617A661684F872740057375AEE97015D2F926EE44F69BF549EC)
 
 ### 示例6（子组件单方向设置matchParent效果）
 
@@ -704,5 +704,5 @@ struct Demo {
 
 |API版本26.0.0前|从API版本26.0.0开始|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/0iku6ZpcSmu-CO60nBHJew/zh-cn_image_0000002805987100.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC0581D4D475DA7A72141009EA414F9E6BEDE474B28CA0632CE8C4735A049374)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/iUEgE6VpRaycAWN33xO9lA/zh-cn_image_0000002834466785.png?HW-CC-KV=V1&HW-CC-Date=20261215T061813Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B82919C86402B463B31EC2172920A41FC0F46BB2F41597F9478117D9E08E6B)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/9NSGQRZEQQeqNa0fThBBbg/zh-cn_image_0000002838525463.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C831768279FBA56B9FC4A265C6F9B75DDE225E602A1E7AE411E5EACF7ED6D1E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/e6swj6r9TjWxLX0hWrrIsw/zh-cn_image_0000002810525560.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C22A05ED61813F7556668709E7B099058763C007BB660FFA487FC2408710ABA)|
 

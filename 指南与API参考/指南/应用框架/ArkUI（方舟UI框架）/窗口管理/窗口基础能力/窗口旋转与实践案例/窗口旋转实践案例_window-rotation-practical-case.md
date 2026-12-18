@@ -229,3 +229,7 @@ struct SpecificSceneSetOrientationIndex {
 }
 ```
 
+## 相关资源
+
+* [窗口智感旋转Skill](https://matrix.HarmonyOS.cn/#/skillSquare/details?id=6ad57cd06165890296d71d0b)
+

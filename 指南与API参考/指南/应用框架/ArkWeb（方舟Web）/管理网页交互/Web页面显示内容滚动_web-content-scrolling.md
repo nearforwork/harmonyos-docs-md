@@ -63,7 +63,7 @@
 
 ## 点击状态栏回顶
 
-当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
+从API版本22开始，当Web页面处于非顶部状态或向下抛滑时，此时若需返回Web页面顶部，可以使用[backToTop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#backtotop22)方法，开启后通过点击状态栏，打断抛滑并将Web页面滚动到页面顶部。
 
 * 示例代码：
 
@@ -124,5 +124,5 @@
 
 * 效果展示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/d67Z9lccQZyccJX2mwy9Kg/zh-cn_image_0000002805985522.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC56C6050F08BC20632888A09992E57FD2948458BA7891D45B7D3257DA972B8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/leqUN5BJTL-QCrQW2p-Opw/zh-cn_image_0000002838523897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC247F2631E84CA5C5E8150FCCF6B9CF20EFA1815BCD12DD90CC134DDE1547E6)
 

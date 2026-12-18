@@ -6,7 +6,7 @@
 
 [HdsSnackBar (即时操作)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdssnackbar)支持定时通知弹窗。当应用开发者需要定时通知提醒弹窗时，可以通过HdsSnackBar的show方法显示HdsSnackBar弹窗，设置duration是大于0的时间表示弹窗是定时消失的，默认定时时间是5000ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/hgghGHlnSSe75ra2oe0JOw/zh-cn_image_0000002806145644.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5CFA3391B934C57059D00A5C38D1D3143BD03C43F502465F44517E9822560F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/BTlz-z8UTSWkK6IORASdYA/zh-cn_image_0000002838484115.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A63F011EFFCCA6C35467CF6F97FD91328E02B4F155ADDEC10273A0579D5B80)
 
 ## 开发步骤
 

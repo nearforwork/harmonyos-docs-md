@@ -5,9 +5,9 @@
 Decimal用于提供高精度数学运算的能力，支持高精度浮点计算。
 > 说明
 >
-> 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+> * 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 >
-> 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+> * 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 ## 导入模块
 
@@ -27,9 +27,9 @@ type Value = string | number | Decimal
 
 取值可以是下列类型中的任意一种。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |类型|说明|
 |:------------------|:---------------------------------|
@@ -47,9 +47,9 @@ type Rounding = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 
 取值可以是下列类型中的任意一种。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |类型|说明|
 |:-|:--------------------------------------------------------------|
@@ -73,9 +73,9 @@ type Modulo = Rounding | 9
 
 取值可以是下列类型中的任意一种。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |类型|说明|
 |:--------------------|:----------------------------------------------|
@@ -88,9 +88,9 @@ type Modulo = Rounding | 9
 
 用于设置Decimal的配置属性，可使用[Decimal.set](#set)方法进行配置。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |名称|类型|只读|可选|说明|
 |:--------|:--------------------|:-|:-|:----------------------------------------------------------------------------------------------|
@@ -114,9 +114,9 @@ type Modulo = Rounding | 9
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |名称|类型|只读|可选|说明|
 |:-|:-------|:-|:-|:-------------------------------|
@@ -128,9 +128,9 @@ type Modulo = Rounding | 9
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 |名称|类型|值|说明|
 |:-----------------|:-----|:-|:----------------------------------------------------|
@@ -153,9 +153,9 @@ constructor(n: Value)
 
 Decimal的构造函数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -186,9 +186,9 @@ abs(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的绝对值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -211,9 +211,9 @@ floor(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal向负无穷方向舍入得到的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -236,9 +236,9 @@ ceil(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal向正无穷方向舍入得到的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -261,9 +261,9 @@ trunc(): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal截断为整数部分。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -286,9 +286,9 @@ clamp(min: Value, max: Value): Decimal
 
 返回一个将Decimal值限制在min到max范围内的Decimal对象。如果值大于max，返回max；如果值小于min，返回min；否则，返回原值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -333,9 +333,9 @@ add(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal的值加上n。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -343,7 +343,7 @@ add(n: Value): Decimal
 |:--|:--------------|:-|:-------|
 |n|[Value](#value)|是|加法运算的加数。|
 
-**返回值**：
+**返回值：**
 
 |类型|说明|
 |:------------------|:-------------------|
@@ -372,9 +372,9 @@ sub(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal的值减去n。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -411,9 +411,9 @@ mul(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal的值乘以n。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -450,9 +450,9 @@ div(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal的值除以n。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -489,9 +489,9 @@ mod(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将此Decimal的值除以n后的模。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -528,9 +528,9 @@ sqrt(): Decimal
 
 返回一个新的Decimal对象，其值是当前Decimal的平方根。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -553,9 +553,9 @@ cbrt(): Decimal
 
 返回一个新的Decimal对象，其值是当前Decimal对象的立方根。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -578,9 +578,9 @@ pow(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是这个Decimal值的n次幂。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -618,9 +618,9 @@ exp(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal值的自然指数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -651,9 +651,9 @@ log(n: Value): Decimal
 
 返回一个对数运算后的Decimal对象，其值是以n为底的此Decimal的对数值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -667,7 +667,7 @@ log(n: Value): Decimal
 |:------------------|:-------------------|
 |[Decimal](#decimal)|返回对数运算后的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -691,9 +691,9 @@ ln(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal值的自然对数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -724,9 +724,9 @@ cos(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的余弦值。输入值以弧度为单位。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -749,9 +749,9 @@ sin(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -774,9 +774,9 @@ tan(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -799,9 +799,9 @@ cosh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的双曲余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -824,9 +824,9 @@ sinh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的双曲正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -849,9 +849,9 @@ tanh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的双曲正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -874,9 +874,9 @@ acos(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的反余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -884,7 +884,7 @@ acos(): Decimal
 |:------------------|:--------------------|
 |[Decimal](#decimal)|返回计算反余弦值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -907,9 +907,9 @@ asin(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的反正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -917,7 +917,7 @@ asin(): Decimal
 |:------------------|:--------------------|
 |[Decimal](#decimal)|返回计算反正弦值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -940,9 +940,9 @@ atan(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal的反正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -950,7 +950,7 @@ atan(): Decimal
 |:------------------|:--------------------|
 |[Decimal](#decimal)|返回计算反正切值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -973,9 +973,9 @@ acosh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal值的反双曲余弦。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -983,7 +983,7 @@ acosh(): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回计算反双曲余弦值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -1006,9 +1006,9 @@ asinh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal值的反双曲正弦。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1016,7 +1016,7 @@ asinh(): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回计算反双曲正弦值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -1039,9 +1039,9 @@ atanh(): Decimal
 
 返回一个新的Decimal对象，其值是此Decimal值的反双曲正切。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1049,7 +1049,7 @@ atanh(): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回计算反双曲正切值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -1072,9 +1072,9 @@ comparedTo(n: Value): number
 
 返回该Decimal与比较值的比较结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1088,7 +1088,7 @@ comparedTo(n: Value): number
 |:-----|:-----------------------------------------------------------------------------------------------|
 |number|返回该Decimal与n的比较结果。 1:该Decimal大于比较值。 -1:该Decimal小于比较值。 0:该Decimal等于比较值。 NaN:该Decimal与比较值有一个值为NaN。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1116,9 +1116,9 @@ equals(n: Value): boolean
 
 返回该Decimal是否等于比较值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1132,7 +1132,7 @@ equals(n: Value): boolean
 |:------|:-------------------------------------------|
 |boolean|true表示该Decimal与比较值相等，false表示该Decimal与比较值不相等。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1156,9 +1156,9 @@ greaterThan(n: Value): boolean
 
 返回该Decimal是否大于比较值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1172,7 +1172,7 @@ greaterThan(n: Value): boolean
 |:------|:------------------------------------------|
 |boolean|true表示该Decimal大于比较值，false表示该Decimal小于等于比较值。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1196,9 +1196,9 @@ greaterThanOrEqualTo(n: Value): boolean
 
 返回该Decimal是否大于等于比较值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1212,7 +1212,7 @@ greaterThanOrEqualTo(n: Value): boolean
 |:------|:------------------------------------------|
 |boolean|true表示该Decimal大于等于比较值，false表示该Decimal小于比较值。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1236,9 +1236,9 @@ lessThan(n: Value): boolean
 
 返回该Decimal是否小于比较值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1252,7 +1252,7 @@ lessThan(n: Value): boolean
 |:------|:------------------------------------------|
 |boolean|true表示该Decimal小于比较值，false表示该Decimal大于等于比较值。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1276,9 +1276,9 @@ lessThanOrEqualTo(n: Value): boolean
 
 返回该Decimal是否小于等于比较值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1292,7 +1292,7 @@ lessThanOrEqualTo(n: Value): boolean
 |:------|:------------------------------------------|
 |boolean|true表示该Decimal小于等于比较值，false表示该Decimal大于比较值。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1316,9 +1316,9 @@ isFinite(): boolean
 
 返回该Decimal是否为有限值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1342,9 +1342,9 @@ isInteger(): boolean
 
 返回该Decimal是否为整数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1368,9 +1368,9 @@ isNaN(): boolean
 
 返回该Decimal是否为无效值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1394,9 +1394,9 @@ isNegative(): boolean
 
 返回该Decimal是否为负数（区分正负零）。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1424,9 +1424,9 @@ isPositive(): boolean
 
 返回该Decimal是否为正数（区分正负零）。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1454,9 +1454,9 @@ isZero(): boolean
 
 返回该Decimal是否为0或是-0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1480,9 +1480,9 @@ dividedToIntegerBy(n: Value): Decimal
 
 返回该Decimal除以n后获得的整数部分。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1496,7 +1496,7 @@ dividedToIntegerBy(n: Value): Decimal
 |:------------------|:-------------------------------------|
 |[Decimal](#decimal)|返回一个Decimal对象，其值是将此Decimal的值除以n值的整数部分。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -1521,9 +1521,9 @@ negate(): Decimal
 
 对Decimal值进行取负操作（乘以-1）。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1547,9 +1547,9 @@ toBinary(): string
 
 将Decimal转换为二进制表示的字符串。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1575,9 +1575,9 @@ toBinary(significantDigits: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1615,9 +1615,9 @@ toBinary(significantDigits: number, rounding: Rounding): string
 
 将Decimal转换为二进制表示的字符串，并可按照significantDigits设置有效数字，以及按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1656,9 +1656,9 @@ toOctal(): string
 
 转换为八进制表示的字符串。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1684,9 +1684,9 @@ toOctal(significantDigits: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1724,9 +1724,9 @@ toOctal(significantDigits: number, rounding: Rounding): string
 
 转换为八进制表示的字符串，可按照significantDigits设置有效数字，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1765,9 +1765,9 @@ toHexadecimal(): string
 
 转换为十六进制表示的字符串。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1793,9 +1793,9 @@ toHexadecimal(significantDigits: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1833,9 +1833,9 @@ toHexadecimal(significantDigits: number, rounding: Rounding): string
 
 转换为十六进制表示的字符串，可按照significantDigits设置有效数字，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1874,9 +1874,9 @@ toDecimalPlaces(): Decimal
 
 返回一个保留小数点后指定位数的Decimal对象，不进行小数的舍入。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -1902,9 +1902,9 @@ toDecimalPlaces(decimalPlaces: number): Decimal
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1942,9 +1942,9 @@ toDecimalPlaces(decimalPlaces: number, rounding: Rounding): Decimal
 
 返回一个保留小数点后指定位数的Decimal对象，可按照decimalPlaces设置小数位数，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -1984,9 +1984,9 @@ toExponential(): string
 
 将数值转换为指数表示法的字符串，不进行小数部分的舍入。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2012,9 +2012,9 @@ toExponential(decimalPlaces: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2054,9 +2054,9 @@ toExponential(decimalPlaces: number, rounding: Rounding): string
 
 转换为按照指数表示法显示的字符串，可按照decimalPlaces设置小数位数，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2095,9 +2095,9 @@ toFixed(): string
 
 将数值转换为十进制定点模式表示的字符串，不进行小数的舍入。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2123,9 +2123,9 @@ toFixed(decimalPlaces: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2165,9 +2165,9 @@ toFixed(decimalPlaces: number, rounding: Rounding): string
 
 将数值转换为十进制定点模式表示的字符串，可按照decimalPlaces设置小数位数，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2206,9 +2206,9 @@ toFraction(): Decimal[]
 
 转换为分数表示的数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2232,9 +2232,9 @@ toFraction(maxDenominator: Value): Decimal[]
 
 将数值转换为分数表示的数，可以通过maxDenominator设置最大分母值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2276,9 +2276,9 @@ toNearest(n: Value): Decimal
 
 返回一个新的Decimal对象，其值为指定值n的整数倍中最接近原Decimal值的值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2316,9 +2316,9 @@ toNearest(n: Value, rounding: Rounding): Decimal
 
 返回一个新的Decimal对象，其值为指定值n的整数倍中最接近原Decimal值的值，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2358,9 +2358,9 @@ toPrecision(): string
 
 将Decimal对象转换为字符串。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2386,9 +2386,9 @@ toPrecision(significantDigits: number): string
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2427,9 +2427,9 @@ toPrecision(significantDigits: number, rounding: Rounding): string
 
 转换为字符串，可按照significantDigits设置有效数字，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2468,9 +2468,9 @@ toSignificantDigits(): Decimal
 
 返回一个按照保留有效数字的转换的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2496,9 +2496,9 @@ toSignificantDigits(significantDigits: number): Decimal
 
 使用[DecimalConfig.rounding](#decimalconfig)的值设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2536,9 +2536,9 @@ toSignificantDigits(significantDigits: number, rounding: Rounding): Decimal
 
 返回一个按照保留有效数字的转换的Decimal对象，可按照significantDigits设置有效数字，可按照rounding设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2577,9 +2577,9 @@ toNumber(): number
 
 将值转换为number类型。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2603,9 +2603,9 @@ toString(): string
 
 返回一个字符串，表示此 Decimal 的值，如果此 Decimal 的正指数等于或大于[toExpPos](#decimalconfig)，或负指数等于或小于[toExpNeg](#decimalconfig)，则将返回指数表示法。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2638,9 +2638,9 @@ valueOf(): string
 
 返回一个字符串，表示此 Decimal 的值，负零包含负号。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2664,9 +2664,9 @@ decimalPlaces(): number
 
 返回Decimal对象的小数位数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2690,9 +2690,9 @@ precision(): number
 
 返回Decimal对象的有效数字位数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -2716,9 +2716,9 @@ precision(includeZeros: boolean | number): number
 
 返回Decimal对象的有效数字位数，通过includeZeros判断是否计算整数部分的尾随零。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2757,9 +2757,9 @@ static abs(n: Value): Decimal
 
 返回一个新的Decimal对象，Decimal的值为参数n的绝对值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2796,9 +2796,9 @@ static floor(n: Value): Decimal
 
 返回一个新的Decimal对象，其值为参数n向负无穷方向舍入得到的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2835,9 +2835,9 @@ static ceil(n: Value): Decimal
 
 返回一个新的Decimal对象，其值为参数n向正无穷方向舍入得到的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2874,9 +2874,9 @@ static trunc(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是将参数n截断为整数部分。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2913,9 +2913,9 @@ static clamp(n: Value, min: Value, max: Value): Decimal
 
 返回一个值为将参数n的值限制在min到max范围内的Decimal对象，当n大于max时返回max，当n小于min时返回min，在范围内返回值不变。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2955,9 +2955,9 @@ static add(x: Value, y: Value): Decimal
 
 返回一个值为x加y的和的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -2995,9 +2995,9 @@ static sum(...n: Value[]): Decimal
 
 返回一个值为数组元素和的Decimal对象。该接口用于对参数求和，当无入参时会抛出运行时异常。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3034,9 +3034,9 @@ static sub(x: Value, y: Value): Decimal
 
 返回一个值为x减y的差的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3074,9 +3074,9 @@ static mul(x: Value, y: Value): Decimal
 
 返回一个值为x乘以y的积的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3114,9 +3114,9 @@ static div(x: Value, y: Value): Decimal
 
 返回一个值为x除以y的商的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3154,9 +3154,9 @@ static mod(x: Value, y: Value): Decimal
 
 返回一个新的Decimal对象，其值是x除以y的模。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3194,9 +3194,9 @@ static sqrt(n: Value): Decimal
 
 返回一个值为n的平方根的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3233,9 +3233,9 @@ static cbrt(n: Value): Decimal
 
 返回一个值为n的立方根的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3272,9 +3272,9 @@ static pow(base: Value, exponent: Value): Decimal
 
 返回一个值为base的exponent次幂的Decimal对象，按照[DecimalConfig.precision](#decimalconfig)设置有效位数，按照[DecimalConfig.rounding](#decimalconfig)设置舍入模式。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3313,9 +3313,9 @@ static exp(n: Value): Decimal
 
 返回一个值为n的自然指数的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3353,9 +3353,9 @@ static log(n: Value, base: Value): Decimal
 
 返回一个以base为底n的对数的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3394,9 +3394,9 @@ static ln(n: Value): Decimal
 
 返回一个值为n的自然对数的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3434,9 +3434,9 @@ static log2(n: Value): Decimal
 
 返回一个以2为底n的对数的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3474,9 +3474,9 @@ static log10(n: Value): Decimal
 
 返回一个以10为底n的对数的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3514,9 +3514,9 @@ static cos(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3553,9 +3553,9 @@ static sin(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3592,9 +3592,9 @@ static tan(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3631,9 +3631,9 @@ static cosh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的双曲余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3670,9 +3670,9 @@ static sinh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的双曲正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3709,9 +3709,9 @@ static tanh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的双曲正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3748,9 +3748,9 @@ static acos(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3764,7 +3764,7 @@ static acos(n: Value): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回n的反余弦值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3788,9 +3788,9 @@ static asin(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3804,7 +3804,7 @@ static asin(n: Value): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回n的反正弦值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3828,9 +3828,9 @@ static atan(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3844,7 +3844,7 @@ static atan(n: Value): Decimal
 |:------------------|:----------------------|
 |[Decimal](#decimal)|返回n的反正切值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3868,9 +3868,9 @@ static acosh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反双曲余弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3884,7 +3884,7 @@ static acosh(n: Value): Decimal
 |:------------------|:------------------------|
 |[Decimal](#decimal)|返回n的反双曲余弦值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3908,9 +3908,9 @@ static asinh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反双曲正弦值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3924,7 +3924,7 @@ static asinh(n: Value): Decimal
 |:------------------|:------------------------|
 |[Decimal](#decimal)|返回n的反双曲正弦值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3948,9 +3948,9 @@ static atanh(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是n的反双曲正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -3964,7 +3964,7 @@ static atanh(n: Value): Decimal
 |:------------------|:------------------------|
 |[Decimal](#decimal)|返回n的反双曲正切值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -3988,9 +3988,9 @@ static atan2(y: Value, x: Value): Decimal
 
 返回一个新的Decimal对象，其值是为-π到π范围内的y/x反正切值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4005,7 +4005,7 @@ static atan2(y: Value, x: Value): Decimal
 |:------------------|:---------------------------------|
 |[Decimal](#decimal)|返回-π到π范围内的"y/x"反正切值对应的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 
@@ -4029,9 +4029,9 @@ static hypot(...n: Value[]): Decimal
 
 返回一个新的Decimal对象，其值是参数平方和的平方根。无入参时默认返回0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4045,7 +4045,7 @@ static hypot(...n: Value[]): Decimal
 |:------------------|:---------------------------|
 |[Decimal](#decimal)|返回值为所有参数平方和的平方根的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -4068,9 +4068,9 @@ static max(...n: Value[]): Decimal
 
 返回一个值为所有参数中最大值的Decimal对象。该接口用于求参数中的最大值，当无入参时会发生运行时异常。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4084,7 +4084,7 @@ static max(...n: Value[]): Decimal
 |:------------------|:-----------------------|
 |[Decimal](#decimal)|返回所有参数中的最大值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -4107,9 +4107,9 @@ static min(...n: Value[]): Decimal
 
 返回一个值为所有参数中最小值的Decimal对象。该接口用于求参数中的最小值，当无入参时会发生运行时异常。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4123,7 +4123,7 @@ static min(...n: Value[]): Decimal
 |:------------------|:-----------------------|
 |[Decimal](#decimal)|返回所有参数中的最小值的Decimal对象实例。|
 
-**错误码**：
+**错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
@@ -4146,9 +4146,9 @@ static random(): Decimal
 
 返回一个值为大于等于0小于1的随机值的Decimal对象。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **返回值：**
 
@@ -4178,9 +4178,9 @@ static random(significantDigits: number): Decimal
 
 返回一个值为大于等于0小于1的随机值的Decimal对象，随机值保留significantDigits位有效数字。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4217,9 +4217,9 @@ static sign(n: Value): number
 
 根据参数的值进行判断返回对应的值：当n>0返回1，当n<0返回-1，当n==0返回0，否则返回NaN。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4278,9 +4278,9 @@ static round(n: Value): Decimal
 
 返回一个新的Decimal对象，其值是使用[DecimalConfig.rounding](#decimalconfig)模式舍入为整数的n。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 
@@ -4318,9 +4318,9 @@ static set(config: DecimalConfig):void
 
 用于设置Decimal的配置属性，通过set设置的属性是全局生效的。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
-**系统能力**：SystemCapability.Utils.Lang
+**系统能力：** SystemCapability.Utils.Lang
 
 **参数：**
 

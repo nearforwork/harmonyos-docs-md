@@ -14,7 +14,7 @@ Hypium中，执行视频类应用的全屏或者游戏类应用横屏时，应�
 
 参考[窗口旋转说明](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development#section388473115175)，窗口旋转形态有以下四种，分别为顺时针方向旋转0度（竖屏），旋转90度（反向横屏），旋转270度（横屏），旋转180度（反向竖屏）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/N3om0E7HSq-VQYfpA6xikA/zh-cn_image_0000002628569338.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF6BF62B46AB80913E4CFC1A530A7492F2C00F99B6C35EF426479604669CB72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/N3om0E7HSq-VQYfpA6xikA/zh-cn_image_0000002628569338.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4A023A914D9DBA031FADEFD70062033071BB217DE5192C479C76C48EE95222 "点击放大")
 
 ## 解决方案
 

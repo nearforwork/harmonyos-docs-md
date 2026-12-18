@@ -10,7 +10,7 @@
 
    报错信息：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/F0apxkuqQzO-rTocU7fZew/zh-cn_image_0000002628569520.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED82A200FFCC51C2F42CE7C600C337F21F5B36DFE7EB1D9DA6934BFC79623C95 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/F0apxkuqQzO-rTocU7fZew/zh-cn_image_0000002628569520.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CCA6AED54D964E54F5E4D7F0CA44EB2B0D48874EC84FE243F76683EA9D6417 "点击放大")
 2. 运行单元测试时报错"Error in testUiExample, Can not connect to AAMS"。
 
 ## 背景知识

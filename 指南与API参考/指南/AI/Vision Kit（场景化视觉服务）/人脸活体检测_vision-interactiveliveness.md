@@ -13,11 +13,11 @@
 
 **图1** 权威认证**增强级**检测报告
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/K9FNBoYYRQygUznJ8S5FHw/zh-cn_image_0000002834386585.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC0BD9C72E000D0BD7A743221A99A385FB41E9EC85D7E467297C2634DD34FD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MKOpQM6mTmChEVQMdCZA8w/zh-cn_image_0000002810365362.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=0234A35FA64FA7E55EEFFA1B92D67C38601BB1BFA2B6A513F82EF27846A7A17F)
 
 **图2** 活体检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ehdpOFoWRgiuAAoUaiz8Qg/zh-cn_image_0000002805986896.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E356BAE45D04D6338B59912F12293FB0A7D43C96400B5B98E16C6CC7D9CCAC36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oE4uONy-QwOugmR4CCdkig/zh-cn_image_0000002838525261.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=97075D5AEF6285F5BA1CDD9787DFEAFC5508BDD63B3EE9FBE40088F2C99DC3E2)
 
 ## 约束与限制
 
@@ -51,7 +51,7 @@
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
 
-2. 在module.json5文件中添加CAMERA权限，其中reason，abilities标签必填，配置方式参见[requestPermissions标签说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions#在配置文件中声明权限)。
+2. 在module.json5文件中添加CAMERA权限，其中reason、abilities标签必填，配置方式参见[requestPermissions标签说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions#在配置文件中声明权限)。
 
    ```typescript
    "requestPermissions":[

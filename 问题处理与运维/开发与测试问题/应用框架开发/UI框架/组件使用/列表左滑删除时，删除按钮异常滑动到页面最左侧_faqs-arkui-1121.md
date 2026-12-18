@@ -4,7 +4,7 @@
 
 列表项左滑删除时，长距删除区可滑动至撑满列表子组件宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/G6B_uNauSS2XE706xyXzgw/zh-cn_image_0000002658928727.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD7F09C298CFF8980007DB8E22D57561320216D5F8391A5C11E288543503A03 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/G6B_uNauSS2XE706xyXzgw/zh-cn_image_0000002658928727.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4C95D6405B3ACE8386992498902351213089BB4BCEBFA233F0311E6A1E0021 "点击放大")
 
 ## 背景知识
 

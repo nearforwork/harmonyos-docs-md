@@ -19,7 +19,7 @@
 
 双路方案调用流程图建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/h9edfo-7RBadIVMJAl-u0g/zh-cn_image_0000002834385707.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=D789BEEEBBBAFFAB518CA23A9858AD163CB08E6CBC61F7DC4551785C666173A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/NhXFL0SpQl-Hw0wWKUFHdQ/zh-cn_image_0000002810364492.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE816D759187294AFEEEB9D88FAE7723377D8EC57B823C2A5BC96BF7D5329228)
 
 ## 开发步骤
 
@@ -75,73 +75,72 @@
    > 说明
    > * 在通过[createPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreatepixelmap8)接口创建[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)实例时，设置的Size、srcPixelFormat等属性必须和相机预览输出流previewProfile中配置的Size、Format属性保持一致，ImageReceiver图片像素格式请参考[PixelMapFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#pixelmapformat7)，相机预览输出流previewProfile输出格式请参考[CameraFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-e#cameraformat)。
    > * 由于不同设备产品差异性，应用开发者在创建相机预览输出流前，必须先通过[getSupportedOutputCapability](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameramanager#getsupportedoutputcapability11)方法获取当前设备支持的预览输出流previewProfile，再根据实际业务需求选择[CameraFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-e#cameraformat)和[Size](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-i#size)适合的预览输出流previewProfile。
+   > * ImageReceiver接收预览流图像数据实际format格式由应用开发者在创建相机预览输出流时，根据实际业务需求选择的previewProfile中format格式参数影响，详细步骤请参考[创建预览流获取数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-dual-channel-preview#创建预览流获取数据)。
 
-* ImageReceiver接收预览流图像数据实际format格式由应用开发者在创建相机预览输出流时，根据实际业务需求选择的previewProfile中format格式参数影响，详细步骤请参考[创建预览流获取数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-dual-channel-preview#创建预览流获取数据)。
+   ```TypeScript
+   onImageArrival(receiver: image.ImageReceiver): void {
+     receiver.on('imageArrival', () => {
+       Logger.info(TAG, 'image arrival');
+       receiver.readNextImage((err: BusinessError, nextImage: image.Image) => {
+         if (err || nextImage === undefined) {
+           Logger.error(TAG, 'readNextImage failed');
+           return;
+         }
+         nextImage.getComponent(image.ComponentType.JPEG, async (err: BusinessError, imgComponent: image.Component) => {
+           if (err || imgComponent === undefined) {
+             Logger.error(TAG, 'getComponent failed');
+           }
+           if (imgComponent.byteBuffer) {
+             // ...
+           } else {
+             Logger.error(TAG, 'byteBuffer is null');
+           }
+           // ...
+         });
+       });
+     });
+   }
+   ```
 
-```TypeScript
-onImageArrival(receiver: image.ImageReceiver): void {
-  receiver.on('imageArrival', () => {
-    Logger.info(TAG, 'image arrival');
-    receiver.readNextImage((err: BusinessError, nextImage: image.Image) => {
-      if (err || nextImage === undefined) {
-        Logger.error(TAG, 'readNextImage failed');
-        return;
-      }
-      nextImage.getComponent(image.ComponentType.JPEG, async (err: BusinessError, imgComponent: image.Component) => {
-        if (err || imgComponent === undefined) {
-          Logger.error(TAG, 'getComponent failed');
-        }
-        if (imgComponent.byteBuffer) {
-          // ...
-        } else {
-          Logger.error(TAG, 'byteBuffer is null');
-        }
-        // ...
-      });
-    });
-  });
-}
-```
+   通过[image.Component](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-i#component9)解析图片buffer数据参考。
+   > 注意
+   >
+   > 需要确认图像的宽width是否与行距rowStride一致，如果不一致可参考以下方式处理：
 
-通过 [image.Component](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-i#component9) 解析图片buffer数据参考：
-> 注意
->
-> 需要确认图像的宽width是否与行距rowStride一致，如果不一致可参考以下方式处理：
+   方式一：去除imgComponent.byteBuffer中stride数据，拷贝得到新的buffer，调用不支持stride的接口处理buffer。
 
-方式一：去除imgComponent.byteBuffer中stride数据，拷贝得到新的buffer，调用不支持stride的接口处理buffer。
+   ```TypeScript
+   async getPixelMap(imgComponent: image.Component, width: number, height: number, stride: number) {
+     if (stride === width) {
+       return await image.createPixelMap(imgComponent.byteBuffer, {
+         size: { height: height, width: width },
+         srcPixelFormat: image.PixelMapFormat.NV21,
+       });
+     }
+     const dstBufferSize = width * height * 1.5;
+     const dstArr = new Uint8Array(dstBufferSize);
+     for (let j = 0; j < height * 1.5; j++) {
+       const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width);
+       dstArr.set(srcBuf, j * width);
+     }
+     return await image.createPixelMap(dstArr.buffer, {
+       size: { height: height, width: width },
+       srcPixelFormat: image.PixelMapFormat.NV21,
+     });
+   }
+   ```
 
-```TypeScript
-async getPixelMap(imgComponent: image.Component, width: number, height: number, stride: number) {
-  if (stride === width) {
-    return await image.createPixelMap(imgComponent.byteBuffer, {
-      size: { height: height, width: width },
-      srcPixelFormat: image.PixelMapFormat.NV21,
-    });
-  }
-  const dstBufferSize = width * height * 1.5;
-  const dstArr = new Uint8Array(dstBufferSize);
-  for (let j = 0; j < height * 1.5; j++) {
-    const srcBuf = new Uint8Array(imgComponent.byteBuffer, j * stride, width);
-    dstArr.set(srcBuf, j * width);
-  }
-  return await image.createPixelMap(dstArr.buffer, {
-    size: { height: height, width: width },
-    srcPixelFormat: image.PixelMapFormat.NV21,
-  });
-}
-```
+   方式二：根据stride*height创建pixelMap，然后调用pixelMap的cropSync方法裁剪掉多余的像素。
 
-方式二：根据stride*height创建pixelMap，然后调用pixelMap的cropSync方法裁剪掉多余的像素。
+   ```ts
+   // 创建pixelMap，width宽传行距stride的值。
+   let pixelMap = await image.createPixelMap(imgComponent.byteBuffer, {
+     size:{height: height, width: stride}, srcPixelFormat: pixelMapFormat});
+   // 裁剪多余的像素。
+   pixelMap.cropSync({size:{width:width, height:height}, x:0, y:0});
+   ```
 
-```ts
-// 创建pixelMap，width宽传行距stride的值。
-let pixelMap = await image.createPixelMap(imgComponent.byteBuffer, {
-  size:{height: height, width: stride}, srcPixelFormat: pixelMapFormat});
-// 裁剪多余的像素。
-pixelMap.cropSync({size:{width:width, height:height}, x:0, y:0});
-```
-
-方式三：将原始imgComponent.byteBuffer和stride信息一起传给支持stride的接口处理。
+   方式三：将原始imgComponent.byteBuffer和stride信息一起传给支持stride的接口处理。
 
 ### 用于显示画面的第二路预览流
 

@@ -34,7 +34,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/en-xUVm7SF6Q5keKNxkeLg/zh-cn_image_0000002834385073.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB01209CECD3FD016397C700DCB9ADAD87497C81F3C54AEF78CB518D1F58698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/GfBH6kT8Qk6K65HAVTeLzA/zh-cn_image_0000002810363860.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=1977A8F95FD55F5835CBEBAC05D7B239D7D9D863CA268EEEF4C1E42C5D105CAE)
 > 说明
 >
 > * <list-item-group>是<list>的子组件，实现列表分组功能，不能再嵌套<list>，可以嵌套<list-item>。
@@ -77,7 +77,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/GKZl2gc8RxyFIV_KHsGpHA/zh-cn_image_0000002805985380.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4483331F4B682CE0D161AE3AE86207978C6C059391265B3FCEB63B0F17783089)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/kaJJfbCCSi6vm07mQsCZrg/zh-cn_image_0000002838523757.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC5BE9074EEDC46FA16590DCB0ADC27A2746240A452089B98412A267985081DF)
 
 ## 添加侧边索引栏
 
@@ -105,7 +105,7 @@ list是用来显示列表的组件，包含一系列相同宽度的列表项，�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WMB_eoz8RsavIuG8-yx4TA/zh-cn_image_0000002834465067.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87494897D634C58CD0A32037DAF0AD754D2094929E92890299244EFDF09E229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/CBePVHpzRXG5Sa1QpBaj7g/zh-cn_image_0000002810523856.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=481045C2DA02AB56F0733367C2269EB11C429FB65F8C90F76EE0EC2F54259CF4)
 > 说明
 >
 > * indexer属性生效需要flex-direction属性配合设置为column，且columns属性设置为1。
@@ -187,7 +187,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/S3CYJXfqQ5G_ZcJU_or0kw/zh-cn_image_0000002806145318.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1F7D1B66075052C42472039CDEAC6B981E723DDB3079200CD7299D1EFF5084A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/uISiI78DR_CRwd__ynEuNw/zh-cn_image_0000002838483789.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=867A8958DE0F072F9B9FA0D1303ABAF29C0B303D0FE390319EDAD495B5E0CD63)
 > 说明
 >
 > * groupcollapse和groupexpand事件仅支持list-item-group组件使用。
@@ -297,5 +297,5 @@ export default {
  }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/7tImhzDTTZqDelb50d3q9Q/zh-cn_image_0000002834385075.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=8577E4757F31EE0AC814B9235A70842F0DEF7AC5C716641237FBC0AD9B062180)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VFXQIeUmQPKVIHpY1a3eww/zh-cn_image_0000002810363862.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ED1FDFCDA641F999DAE39B1D5DB1D6161CD2F3F36F5FC781FA44B7C7D516FD)
 

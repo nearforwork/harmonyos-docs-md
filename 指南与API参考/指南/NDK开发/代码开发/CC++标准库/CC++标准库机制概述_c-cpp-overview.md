@@ -39,7 +39,7 @@ HarmonyOS中动态库加载namespace配置的情况
 1. default ns和ndk ns可以互相访问全部so，不能访问app ns的so。
 2. app ns能访问ndk ns的全部so，不能访问default ns的so。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/XA6WSAfEQaSUBnLChYtBTA/zh-cn_image_0000002806146844.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E26FB7E497352852EF9C9A8ACE73BC1D48D8EAF414F6DFC8144145F20E3EA25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-JLZIgwJSySi5MyClo6RXg/zh-cn_image_0000002838485309.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8493D65C859FDEFA8FB4432D9177A2D3FAB3CAC2E73A636E761900AED2A372C)
 
 ### rpath机制
 
@@ -54,7 +54,7 @@ SET(CMAKE_BUILD_WITH_INSTALL_RPATH TRUE)
 SET(CMAKE_INSTALL_RPATH "\${ORIGIN}/module")
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/fWNJZWDTS0-r3Rgd7RcvyA/zh-cn_image_0000002834386605.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AAD14DA864AA950EBA424002C57866A71809B6AC4E5941973F090A1553BF87A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XBZeXlhSQ3epm87NwPjfpw/zh-cn_image_0000002810365382.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=682B01FBE1ABBF99D022C67730DDDC4CBE4A1F826F6D987085C362E163905454)
 
 ### 支持dlclose
 

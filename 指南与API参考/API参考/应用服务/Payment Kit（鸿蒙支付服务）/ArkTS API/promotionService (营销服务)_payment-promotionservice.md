@@ -377,7 +377,7 @@ export struct StartPromotionDetailPopupDemo {
                     console.info(`click enter`);
                     promotionService.startPromotionDetailPopup(this.getUIContext().getHostContext()!, 'mercNo123')
                         .then((val) => {
-                            console.info(`receive resulr is ${JSON.stringify(val)}`);
+                            console.info(`receive result is ${JSON.stringify(val)}`);
                         }).catch((e: BusinessError) => {
                             console.error(`startPromotionDetailPopup failed, message: ${JSON.stringify(e)}`)
                         });
@@ -437,6 +437,7 @@ getOrderAvailableCoupons(context: common.Context, orderContext: OrderContext): P
 
 ```typescript
 import { promotionService } from '@kit.PaymentKit';
+import { BusinessError } from '@kit.BasicServicesKit';
  
 @Component
 export struct GetOrderAvailableCouponsDemo {

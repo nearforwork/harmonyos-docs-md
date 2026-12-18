@@ -23,7 +23,7 @@ DevEco Studio作为驱动开发工具，是进行驱动开发的必备条件之�
 
 检查DevEco Studio是否已连接上HarmonyOS设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/CHbjnzhbRMGIvDzmMldbMQ/zh-cn_image_0000002806145812.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AA82942C14BD7D239DC50D5119C01687BF98CFAF091CF872942B9F53597712)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JbRQ4o7QQ1iB2nwndfD-Ag/zh-cn_image_0000002838484283.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA80DD9265AF984112C01ED388DE9AF34C75CFB8B6F966A99FA1ADC34DAED5FB)
 
 ## HDC配置
 

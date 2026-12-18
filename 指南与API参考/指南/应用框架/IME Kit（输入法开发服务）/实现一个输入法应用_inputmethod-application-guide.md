@@ -64,7 +64,7 @@
 
 2. KeyboardController.ets文件。KeyboardController中除创建输入法窗口，设置输入法事件监听，实现文本插入、删除之外，还可以使用Panel对象的[getSystemPanelCurrentInsets](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethodengine#getsystempanelcurrentinsets21)获取输入法键盘与系统面板的偏移区域，输入法系统面板在不同设备上存在差异，当设备有系统面板时，输入法软键盘相对系统面板的偏移区域如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ITv3sWU_Rv6UApSc-eFyTQ/zh-cn_image_0000002805985676.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40AE887432908E480BFF86B2FBA6D8A0A02B2BC9F77609F7006506027DB4BB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hs2G4o86T9euMSYE-DJFOQ/zh-cn_image_0000002838524049.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F8351D2A83330DBD4F656FD876F5E9A8F86AD4E0804F2C8BD47E0BEE5AB5283)
 
    ```TypeScript
    // 定义输入法的两个子类型
@@ -358,7 +358,7 @@
          this.inputHandle.addLog(`keyCode KeyUp is intercepted: ${keyCode}`);
        }
 
-       // For KEYCODE_DEL/KEYCODE_FORWARD_DEL, processed in OnKeyDown, so just intercept it
+       // 对于KEYCODE_DEL/KEYCODE_FORWARD_DEL，已在OnKeyDown中处理，这里直接拦截
        if (keyCode === 2055 || keyCode === 2071 || (keyCode >= 2012 && keyCode <= 2016)) {
          this.inputHandle.addLog(`special code: ${keyCode}`);
          return true;
@@ -954,5 +954,5 @@
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Qq6nB7PiSZ6WER-r3IFkrQ/zh-cn_image_0000002834465359.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5774B3DDB051F1FA0D8C291B4738CCD4E4B45622849F5969BE987C90D5F103D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-yN_0YBiS-2jhzFkw0Wq9Q/zh-cn_image_0000002810524148.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF9A8936DB940BD8F9424139C7C0ED3557202DE0844E8746B375CF4E49C1A4D)
 

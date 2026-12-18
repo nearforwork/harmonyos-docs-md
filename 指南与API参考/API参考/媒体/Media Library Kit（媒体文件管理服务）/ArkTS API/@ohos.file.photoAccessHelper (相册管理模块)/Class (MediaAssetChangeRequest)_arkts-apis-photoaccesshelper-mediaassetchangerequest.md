@@ -165,10 +165,10 @@ static createVideoAssetRequest(context: Context, fileUri: string): MediaAssetCha
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
+|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
 |13900002|The file corresponding to the URI is not in the app sandbox.|
-|14000011|System inner fail.|
+|14000011|MediaLibrary inner fail. Possible causes: 1. The context parameter is invalid or not properly initialized, please pass a valid Context obtained from the application context. 2. IPC communication error, please retry. 3. System memory insufficient, please retry. 4. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.|
 
 **示例：**
 

@@ -136,7 +136,7 @@ export struct WebView {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/W9lz622xQSun1XzzN0Kavg/zh-cn_image_0000002628569610.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4718304FC280BB6E50610FA5861408FD3674A9ABFBFBE40A8735CB89900005 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/W9lz622xQSun1XzzN0Kavg/zh-cn_image_0000002628569610.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F7899FBCE1F60A59FECCB0ACC0C6851CDF7548326EB351C79B49ABED3A977E "点击放大")
 
 ## 背景知识
 
@@ -225,7 +225,7 @@ struct TempPage {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/6pkDLVFuTam6OMuh8aaooA/zh-cn_image_0000002628409710.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6919C82DE9C5D2C0435A1DE23380C9292930017D9A07C1650374E40EA76FC98 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/6pkDLVFuTam6OMuh8aaooA/zh-cn_image_0000002628409710.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C6A03AD5E096C43ED0AAFE1E0B0CBEB42EAE0AAA200BD28033E574088480E3 "点击放大")
 
 ## 常见FAQ
 

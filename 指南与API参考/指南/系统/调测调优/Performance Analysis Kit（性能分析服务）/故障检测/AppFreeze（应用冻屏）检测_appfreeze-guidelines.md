@@ -36,7 +36,7 @@
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/9vpftb--Qqe1b__WiXEn_w/zh-cn_image_0000002834465589.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ABD3176D09892BBD2A7CC8271B8B40A3EE3862F123F9B45B7E99B36CB0C81AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/5DLxjO4mSLuS1-fWy1SQ6g/zh-cn_image_0000002810524378.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9ED3DCDF688EBE669CD18D96668D92197AC00D8E55A4C79A18ABD570462EBD0)
 
 ### APP_INPUT_BLOCK用户输入响应超时
 
@@ -51,7 +51,7 @@
 
 **图2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/CU63CAFBR6G8KBwvFYWTiA/zh-cn_image_0000002806145840.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE9C4D97999BB2B7B2F6CBA08F792D1A1FEEB7DF5449AB5F99BAE882D7F9657)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ibI3T3JZS32cLJOML_Q7Hg/zh-cn_image_0000002838484311.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1349599E14A96AB71583BCDFD80800FB7F4F37221B38D6F4D5E6ECA8A0BBEBD)
 
 ### LIFECYCLE_TIMEOUT生命周期切换超时
 
@@ -86,7 +86,7 @@
 
 **图3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/j_ULukjAQcmyQiR6KPi6wQ/zh-cn_image_0000002834385599.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A36396AF80F76A9587983E20467F0D4319592357CD8D61971B4607E226F790C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/k5IjjYcRQ2uFvc4VCPkCqQ/zh-cn_image_0000002810364384.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=927FF2971623B925C7596D4163B997630609B7CA1B52017F8E2B0CCEBC4C1184)
 
 ## 日志获取
 
@@ -761,7 +761,7 @@ SnapshotTime:2021-01-01-20-05-58.292875  <- 获取主线程的时间
 .......
 ========SubmitterStacktrace======== <- 任务提交者调用栈(最多抓取16层调用栈)
 #00 pc 0000000000013108 /system/lib64/platformsdk/libuv.so(uv_queue_work+292)(366b4d7f2eba693ad06f14469b08943b)
-#01 pc 0000000000008cdc /data/storage/el1bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
+#01 pc 0000000000008cdc /data/storage/el1/bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
 #02 pc 000000000005ae00 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)(bc1c64aabbe5c7d4db2282a6137443e1)
 #03 pc 0000000000de3efc /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+44)
 #04 pc 0000000000448dd4 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+372)
@@ -779,7 +779,7 @@ SnapshotTime: 2021-01-01-20-05-58.549685
 .......
 ========SubmitterStacktrace========
 #00 pc 0000000000013108 /system/lib64/platformsdk/libuv.so(uv_queue_work+292)(366b4d7f2eba693ad06f14469b08943b)
-#01 pc 0000000000008cdc /data/storage/el1bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
+#01 pc 0000000000008cdc /data/storage/el1/bundle/libs/arm64/libsample.so(8b74cdc906ea6b2eba95d891bc91c72a)
 #02 pc 000000000005ae00 /system/lib64/platformsdk/libace_napi.z.so(panda::JSValueRef ArkNativeFunctionCallBack<true>(panda::JsiRuntimeCallInfo*)+272)(bc1c64aabbe5c7d4db2282a6137443e1)
 #03 pc 0000000000de3efc /system/lib64/module/arkcompiler/stub.an(RTStub_PushCallArgsAndDispatchNative+44)
 #04 pc 0000000000448dd4 /system/lib64/module/arkcompiler/stub.an(BCStub_HandleCallthis0Imm8V8StwCopy+372)
@@ -861,7 +861,7 @@ error: failed to attach app debug.
 
 **退出调试模式**
 
-开发者在调试完成后，使用执行aa detach命令退出调试模式，恢复AppFreeze检测能力，确保应用正常运行时的故障检测不受影响。
+开发者在调试完成后，执行aa detach命令退出调试模式，恢复AppFreeze检测能力，确保应用正常运行时的故障检测不受影响。
 
 ```shell
 aa detach -b <bundleName>

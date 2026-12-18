@@ -6,7 +6,7 @@ APP进入后台时，希望能弹出Toast提示用户进入后台，但是Toast�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/u9IFLTNAT6KY4aa8yS6AjQ/zh-cn_image_0000002658845071.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=71741210C955D066A45D138144FC6E3434463E92C91EEB89195EC51C2A898FD1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/u9IFLTNAT6KY4aa8yS6AjQ/zh-cn_image_0000002658845071.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=569A2DB75566EEF6E5A043087CEB50730610FF1490BA4D4CA28AC014D5CCA039 "点击放大")
 
 ## 背景知识
 

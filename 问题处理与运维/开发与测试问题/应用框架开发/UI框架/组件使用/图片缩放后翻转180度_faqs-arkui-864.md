@@ -4,7 +4,7 @@
 
 对图片进行缩放，缩放过程中图片翻转180度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/DtGLck5SQomoEMUi0erlGQ/zh-cn_image_0000002658918111.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB262D035F9B7ADDDB4A24AEA54D1F11A846532093B8CE4688252D785B347F9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/DtGLck5SQomoEMUi0erlGQ/zh-cn_image_0000002658918111.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=78433581FFD08DE446C63DC93449477F249738218D20940C419D3298857E3D82 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/40dvELUORme4w4Jy0A5idw/zh-cn_image_0000002628398896.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=A79E7F6A24D5B84CA4C4F3A417BC0F2AAEA7732051F6D48192C2C2AB811C8C0A "点击放大")
+1. 使用DevEco Testing查看问题组件，问题组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/40dvELUORme4w4Jy0A5idw/zh-cn_image_0000002628398896.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E1A5D56D13C9AB2863FEEB1F8104CC4EE19263CC52BBA6515AD4D103304756 "点击放大")
 
 2. 查看该问题组件的设置，该组件使用PinchGesture和scale进行图片缩放，且未对缩放的值进行限定，缩放时scale中的参数值小于0。
 
@@ -254,5 +254,5 @@ src/main/module.json5中添加配置："routerMap": "$profile:router_map"。
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/S2afJIXNTYG4Uo7TNIlQrw/zh-cn_image_0000002658798171.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F6A081D86E812993AF5CC1F31E40D75D2BEB524201AB6B831B0C9C8A1B8920 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/S2afJIXNTYG4Uo7TNIlQrw/zh-cn_image_0000002658798171.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78C851E5857423338B6457363EEDF1827E8E1046A63D4DF5EEA95B1B621F8B9 "点击放大")
 

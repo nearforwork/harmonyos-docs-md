@@ -12,13 +12,13 @@
 
 2. 点击左上角切换至项目控制台，在项目列表中点击需要配置云数据库的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/XMqRwWzWQcOtagUvwUoUbw/zh-cn_image_0000002834386033.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A562AB141372DC65CFD851EEEF3E477BF45A5C149B354336D5AA318BD33F8556)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/7qMZ-rvtQACfXxXZGgH2cg/zh-cn_image_0000002810364814.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F7073A257BC6CAB8951D78C11AD6492B33AD3FD750406965F13A4E221E264D1)
 3. 左侧导航栏选择"开放能力配置 > 云数据库"，进入云数据库页面。
 
 4. 点击"存储区"页签，点击"新增"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/E-hcIhdkQaaLduqVORSJ8Q/zh-cn_image_0000002805986370.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=01371A4B85147B0B16AD63C88B9726899210DDCFECAFA44B3AFE4FBADBF1F9F9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/BY4-DaVmTyGtH5E5QunIQw/zh-cn_image_0000002838524735.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=60BBAD925DFD1D96F1F91605EEA0CF6471D6CD0439C9CEAF25E9AFE64D95D5C4)
 5. 在"新增存储区"弹框中填写"存储区名称"为"QuickStartDemo"，点击"确定"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/g_R5oK78SjStZkAf2hXtVA/zh-cn_image_0000002834466051.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D6299486D4E1BAE53325D2F2B40C40E57F70B5F50F6340CE85CF1A597B43D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Na0uMWCST2C1jQvc3g11Wg/zh-cn_image_0000002810524834.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=514631CC29F6037709053B334EAC65104BEF55ACCE671A28005126E6AF6F55B2)
 

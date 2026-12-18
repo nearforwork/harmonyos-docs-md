@@ -10,13 +10,13 @@
 
 华为支付收银台合单支付展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/FYzSYvy3TuSLs42EEceuMQ/zh-cn_image_0000002834386299.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4C20317AC8BCFD0185F4ADA0B23B866CC1E8A7B14814954FA01513DA7B474B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DJNj8a5WTjWURRJ66nH3HQ/zh-cn_image_0000002810365078.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=241D420277A63FD7880C1CB232902BB1BD85D5AE1E90F4F01DC1F625F23F4FBB)
 
 ## 业务流程
 
 开发者通过接入Payment Kit合单支付，可以将多个子订单合并到同一个主订单里完成支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/W1NGKrPlR8aXcPCSf6Guwg/zh-cn_image_0000002805986610.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F052F36CE0C3B4A40A2016B322A48BD314CC4847DEC92EEB04ADAEB176DE60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/zQD6omMgRuCXBbR1G5CCEQ/zh-cn_image_0000002838524977.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBCE63AECAFFAEE5311F00B0D415F6F7F15874EDE95FBE8BD6AD94EDE10F3E7)
 
 1. 商户客户端请求商户服务端创建合单支付订单。
 

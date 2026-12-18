@@ -55,7 +55,7 @@ XMP（Extensible Metadata Platform，可扩展元数据平台）是一种用于�
 
 3. 编辑XMP元数据。
 
-   使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#setvalue)设置标签值，通过[getTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#gettag)获取标签值，通过[removeTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#removetag)删除标签。
+   使用XMP路径定位到目标标签后，调用对应的方法进行编辑。例如：通过[setValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#setvalue)设置标签值，通过[getTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#gettag)获取标签，通过[removeTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#removetag)删除标签。
 
    ```TypeScript
    async operateXMPMetadata(xmpMetadata: image.XMPMetadata): Promise<void> {

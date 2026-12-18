@@ -367,7 +367,7 @@ type OnDetectBlankScreenCallback = (event: BlankScreenDetectionEventInfo) => voi
 
 type OnMonitorBlankScreenCallback = (event: MonitoredBlankScreenEventInfo) => void
 
-Web组件检测到白屏时会触发回调。
+监测到白屏并完成根因归因时会触发此回调。
 
 **起始版本：** 26.0.1
 
@@ -378,8 +378,8 @@ Web组件检测到白屏时会触发回调。
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-----------|
-|event|[MonitoredBlankScreenEventInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#monitoredblankscreeneventinfo)|是|检测到白屏时的详细信息。|
+|:----|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------|
+|event|[MonitoredBlankScreenEventInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#monitoredblankscreeneventinfo)|是|监测到白屏并完成根因归因时的详细信息。|
 
 **示例：**
 

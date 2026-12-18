@@ -47,7 +47,7 @@
    const context = EntryAbility.getContext();
 
    // ...
-     public CreateKvManager = (() => {
+     public createKvManager = (() => {
        Logger.info('CreateKvManager start');
        if (typeof (kvManager) === 'undefined') {
          const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -70,7 +70,7 @@
 2. 使用getKVStore()方法创建并获取键值数据库。示例代码如下所示：
 
    ```TypeScript
-   public GetKvStore = (() => {
+   public getKvStore = (() => {
      Logger.info('GetKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -128,7 +128,7 @@
 3. 使用on()方法订阅分布式数据变化，如需关闭订阅分布式数据变化，调用[off('dataChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributedkvstore#offdatachange)关闭。示例代码如下所示：
 
    ```TypeScript
-   public On = (() =>{
+   public on = (() =>{
      Logger.info('On start');
      if(kvStore === undefined) {
        Logger.info('On: kvStore not initialized');
@@ -148,7 +148,7 @@
 4. 调用put()方法向键值数据库中插入数据。示例代码如下所示：
 
    ```TypeScript
-   public Put = (() => {
+   public put = (() => {
      Logger.info('Put start');
      if (kvStore === undefined) {
        Logger.info('Put: kvStore not initialized');
@@ -178,7 +178,7 @@
 5. 调用get()方法获取指定键的值。示例代码如下所示：
 
    ```TypeScript
-   public Get = (() => {
+   public get = (() => {
      Logger.info('Get start');
      if (kvStore === undefined) {
        Logger.info('Get: kvStore not initialized');
@@ -203,7 +203,7 @@
 6. 调用delete()方法删除指定键值的数据。示例代码如下所示：
 
    ```TypeScript
-   public Delete = (() => {
+   public delete = (() => {
      Logger.info('DeleteData start');
      if (kvStore === undefined) {
        Logger.info('DeleteData: kvStore not initialized');
@@ -228,7 +228,7 @@
 7. 调用closeKVStore()方法通过storeId的值关闭指定的分布式键值数据库。示例代码如下所示：
 
    ```TypeScript
-   public CloseKVStore = (()=>{
+   public closeKVStore = (()=>{
      Logger.info('CloseKVStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -254,7 +254,7 @@
 8. 调用deleteKVStore()方法通过storeId的值删除指定的分布式键值数据库。示例代码如下所示：
 
    ```TypeScript
-   public DeleteKvStore = (()=>{
+   public deleteKVStore = (()=>{
      Logger.info('DeleteKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');

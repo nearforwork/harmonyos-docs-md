@@ -10,36 +10,36 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要调试的项目。
-3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"一帧多屏"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/OlHD45cxSq6ME3zdcOpHYQ/zh-cn_image_0000002718929876.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F538EE5CC2ACA51458C1488135D82218B8BC4DACD11D4628F653139A519A8D9 "点击放大")
+3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"一帧多屏"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/OlHD45cxSq6ME3zdcOpHYQ/zh-cn_image_0000002718929876.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19DBD2CF33D32A7AFCD36F36719B3CE2BA5A812A640F20A9882AF24427C053C "点击放大")
 
-4. 点击"筛选条件"，根据实际需要，您可从品牌、系统版本、设备形态、分辨率、上市时间、API Level、是否优惠机型、是否热门机型和是否HarmonyOS 5及以上机型等维度筛选出待调试的机型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ie9Crpo0RTqFRyDsQSXrlA/zh-cn_image_0000002748529703.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6274D0D0A17BEBC71B6AACE276E6E837259FE5DA9EDEB6A0E01FF5F511633926 "点击放大")
+4. 点击"筛选条件"，根据实际需要，您可从品牌、系统版本、设备形态、分辨率、上市时间、API Level、是否优惠机型、是否热门机型和是否HarmonyOS 5及以上机型等维度筛选出待调试的机型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ie9Crpo0RTqFRyDsQSXrlA/zh-cn_image_0000002748529703.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=092A1D924AAB0B63C411125D23F541F7AD0F42D8BC814EF64C1B63F4A7E008C1 "点击放大")
 
 5. 筛选设备后，点击设备图框右上角的"添加"可将其添加到调试任务中。一次调试任务至少需添加2台设备，最多支持添加4台设备，页面下方将显示已添加的设备数量。完成设备选择后，点击"开启一帧多屏"。 说明
    > * 为保障调试体验，在一次调试任务中，折叠屏、平板等大屏设备，每种设备类型最多可选择1台。
    > * 每个设备图框中均显示"设备空闲/设备占用中"的设备状态标识，您仅可选择处于空闲状态的设备进行调试。
    > * 当您点击"开启一帧多屏"后，系统将初始化已添加的设备。若因某些原因仅可成功分配1台设备，由于单台设备无法进行一帧多屏调试，系统将不会进入一帧多屏控制台界面，也不会扣除您的调试时长额度。请添加其他设备进行调试，或稍后重试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jqMavAx9TEOE_LX08IcpNw/zh-cn_image_0000002718929874.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97B2F521786BAA8B6FB1E233CE8F6E5A0277B2597541432D26AED2D31C646AE "点击放大")
-6. 如果您添加了4台调试设备，其中包含折叠屏手机或平板时，调试界面可能会显得比较拥挤。为保障调试体验，系统将弹出提示框询问您是否继续调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/hIwB0LZmRTGdMofdlan0vw/zh-cn_image_0000002718929878.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F778009FA5AC9AD6DBBA21BA53AD65629CE5141BDC190BAE92CF9A85AB2B0D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/jqMavAx9TEOE_LX08IcpNw/zh-cn_image_0000002718929874.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86367EEB637EA3EAF674B7A3F43F101D527C6FAD7277335311A0CEE7E382D96 "点击放大")
+6. 如果您添加了4台调试设备，其中包含折叠屏手机或平板时，调试界面可能会显得比较拥挤。为保障调试体验，系统将弹出提示框询问您是否继续调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/hIwB0LZmRTGdMofdlan0vw/zh-cn_image_0000002718929878.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E60C04056F4EBEC6E06CCC44DE0B74096F970A2E92A7279E455B0185222CF701)
 
    * 您可以点击"开始调试"继续调试。
    * 或点击"暂不调试"，调整设备数量后，再点击"开启一帧多屏"继续调试。
-     * 方法一：设备被添加后，设备图框右上角的"添加"将变更为"移除设备"，点击"移除设备"即可将该设备从当前调试任务中移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OzUJrYjGRSyroLZzs8rm-Q/zh-cn_image_0000002718929872.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C182AD8DDFF0BDFCC0042F5C5D3BECB014A114A8AFD5B57AF152A2B769A69D "点击放大")
+     * 方法一：设备被添加后，设备图框右上角的"添加"将变更为"移除设备"，点击"移除设备"即可将该设备从当前调试任务中移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OzUJrYjGRSyroLZzs8rm-Q/zh-cn_image_0000002718929872.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4035C64BF19EB2268431A78ED89550690EB0765A10534C5B1331BC5440D33C8B "点击放大")
 
-     * 方法二：点击页面右下角的设备数量，例如（4/4），在弹出的悬浮框中，点击某个设备"操作"列的"删除"，即可将该设备从当前调试任务中移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ffdwfqhLSTOX426YnRtdXQ/zh-cn_image_0000002748529699.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC317B3FD9F2970034FA6CEBD2471999EF19129D9DFB651B6F400F253AB46652 "点击放大")
+     * 方法二：点击页面右下角的设备数量，例如（4/4），在弹出的悬浮框中，点击某个设备"操作"列的"删除"，即可将该设备从当前调试任务中移除。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ffdwfqhLSTOX426YnRtdXQ/zh-cn_image_0000002748529699.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=97F1AE1AD1B1D0B290BB912923F20CB10C887DAB1F5B906ABBD4994DE705562B "点击放大")
 
 7. 在弹出的"提醒"框中确认剩余额度后，点击"确定"，系统将预扣特定的时间额度（单次调试时长*设备数量）。如果设备调试提前结束，则按实际使用量进行扣费结算。 说明
    > * 系统按照"优惠时长 ＞ 套餐余额 ＞ 按量付费"的优先顺序扣除调试时间，详见[计费优先级说明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section14889225364)。
    > * 如果剩余的优惠时长额度不足，您可以点击"[购买套餐包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section1554613186493)"订购项目付费套餐，或点击"[开通按量计费](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section12857373426)"根据实际使用量付费。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Ybv4YD0dSVOhzGW8oX3j2A/zh-cn_image_0000002748529705.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AEF609C0DE12BAE2051C45387FB7E4D6791636C4C23D4FDE04DC89579805A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Ybv4YD0dSVOhzGW8oX3j2A/zh-cn_image_0000002748529705.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCBB46E2E4F2B87C7541ED46970DC4051B9F48B811594866EAB7B1B9100C587C)
 8. 使用优惠时长进行设备调试时，单次调试时长不得超过20分钟。当20分钟调试时长即将用尽时，系统会弹出如下提示框询问您是否需要延长调试时间。
    * 如需延长调试时间且剩余优惠时长额度充足时，请点击"延长一次"，系统将在20分钟基础上再增加20分钟调试时间，您可以继续调试。
    * 如无需延长调试时间，则点击"不需要"，当20分钟调试时长用尽时，系统将释放调试设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7uA3n-U6RoaGxABb-HK_Cg/zh-cn_image_0000002748529701.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A979FC3DDE5EE8E1217216AB3E9DC37D9FE307DA588DB2D34EAEBF6AA9107A6)
-9. 如您点击了"延长一次"，当40分钟调试时长即将用尽时，系统会再次弹框提示您。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SH7U_1l8RKeExVav8zBaGg/zh-cn_image_0000002718929880.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2D9AB19F1FD31A8827EFDAB1F573B759F53F8B2ACDEE28CEAE134C3C0F3EE3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7uA3n-U6RoaGxABb-HK_Cg/zh-cn_image_0000002748529701.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2271E2A700D9ED08FE5FE2C11E670BF5DBB8D01FB3A7281E0328126AB1218A09)
+9. 如您点击了"延长一次"，当40分钟调试时长即将用尽时，系统会再次弹框提示您。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SH7U_1l8RKeExVav8zBaGg/zh-cn_image_0000002718929880.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7638763ACA24B4A2A6EF51367AB5D518E17CA52CD45C2554A902DFD5549B8B58)
 
    * 如您点击"我知道了"，当40分钟调试时长用尽时，调试设备将被释放，您需要重新申请设备才能继续调试。
-   * 如您点击"购买套餐包"，则可以在弹出的"购买"窗口中购买付费套餐包或开通按量付费。当40分钟调试时长用尽时，调试设备将被释放。您可以重新申请调试设备，并在调试时长即将用尽时，如下图所示，根据实际调试情况选择是否使用付费套餐额度继续进行调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sitTXFugQ-aQmTXYwWuUaQ/zh-cn_image_0000002748609781.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2A729C69335B70EA4268A484D3A24907651801AA797492F93DAA6FBBAEAB6D)
+   * 如您点击"购买套餐包"，则可以在弹出的"购买"窗口中购买付费套餐包或开通按量付费。当40分钟调试时长用尽时，调试设备将被释放。您可以重新申请调试设备，并在调试时长即将用尽时，如下图所示，根据实际调试情况选择是否使用付费套餐额度继续进行调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/sitTXFugQ-aQmTXYwWuUaQ/zh-cn_image_0000002748609781.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=01FB37CD1BEA062F91472B54FE611D178B42089DC1A19BBA9375A17755B5F8B2)
 

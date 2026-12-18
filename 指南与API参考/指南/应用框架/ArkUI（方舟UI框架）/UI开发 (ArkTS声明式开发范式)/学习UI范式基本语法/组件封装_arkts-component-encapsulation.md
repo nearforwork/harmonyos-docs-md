@@ -16,7 +16,7 @@
 
 在开发不同的业务功能时，可能需要使用相同样式的组件。例如，登录页面的登录按钮与购物页面的结算按钮，二者在同一应用中且表示确认操作，可能会采用相同的UI样式。这时可以抽取按钮Button组件的公共样式，封装后实现全局复用。下图是一个在默认态、按压态两种不同情况下的Button按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zb-z2GCASxyNFVOF1Gguvw/zh-cn_image_0000002806144550.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD96AF213F851A5052AFBBF49BF6651962AFF29F1B256CB8B0875B9315AF1C32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_qtvhbTsR8CrPDlfZMx5ag/zh-cn_image_0000002810523084.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=502CBCC30E3411F63E3C27B988F43ECE4C1349B7181B18E4ED29777AADD2DF20)
 
 ### 实现原理
 
@@ -94,7 +94,7 @@
 
 应用开发中，除了UI样式，布局、逻辑等也可能需要复用，这时可以考虑将相同功能或样式的UI内容封装成一个自定义组件。例如，下图是一个包含图片文字的自定义组件，由Image组件和Text组件纵向排列实现，其中Image和Text的样式可由使用方修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/YTjeYfY2QPiAOxFeLNK8HQ/zh-cn_image_0000002834384309.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A5630ACAC6F38C6B07EE3392AE3F7EC1A007B55053779185A5EDFB6D4EC989)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2-MwkrY8QCCYFYj2Pm1DQA/zh-cn_image_0000002838483019.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=0902AEB15C973EAF44431ECBC8575DA7C6018308BF40AE9567B36252A41A5C9D)
 
 ### 实现原理
 
@@ -206,7 +206,7 @@
 
 如下图所示，团队A实现了一个组件工厂类，其中封装了多个组件。业务团队B在不同的开发场景下，希望通过组件名从工厂类实例中获取对应的组件。例如，当B团队向实例中传入参数"TextInput"或"Radio"，可以分别获取TextInput或Radio组件模板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7bqIUCaKQUq4JS1LnTHTEA/zh-cn_image_0000002805984618.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E62F1F38673FBDD938B1AB64EFA58EF0C60F80417634598F5D3DBBC035B0DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/MnGRoppYQEuFaip1x0Gq4w/zh-cn_image_0000002810363092.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69EF1D0B856F42C2E8DDDD377DA7A775BEC1449C5842F095C57841FE9048FA6)
 
 ### 实现原理
 

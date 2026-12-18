@@ -20,8 +20,8 @@
 * 企业应用安装方式：
 
   1. 通过上架企业私有应用商店（企业MDM应用）在企业内部进行统一分发安装。
-  2. 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)后本地直接安装。
-  3. 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section104506073517)。
+  2. 在搭载鸿蒙电脑专业版、企业版的PC/2in1设备上，[开启离线应用安装开关](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)后本地直接安装。
+  3. 设备注册纳管到华为HEM平台，在首次开机时通过[HEM平台批量部署](https://developer.huawei.com/business/cn/doc/HEM/hem-kuaisukaitong-hemchangyongdingzhiosnext-0000002524002086#section151381643102911)。
   4. 企业应用无法上架华为应用市场进行公开或非公开发布。
 
 > 注意

@@ -8,7 +8,7 @@
 
 模块下的module.json5文件缺失。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NP4OyJ7rRz26vnOndGsitw/zh-cn_image_0000002624638540.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A2F4A89CFE1E32174B2FEBFFACA03BE577443872FA1B1B8FFB150048DB82EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NP4OyJ7rRz26vnOndGsitw/zh-cn_image_0000002624638540.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB18FD91B6D7A20803E986DB25A3D80E6FFEA2EBCBE9C6E076A9EBEE046EAF08)
 
 **解决措施**
 

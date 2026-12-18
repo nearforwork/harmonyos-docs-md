@@ -18,7 +18,7 @@
 
     target_link_libraries(entry PUBLIC libnative_media_core.so)
 
-使用[OH_PixelmapNative_ConvertPixelmapNativeToNapi()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_convertpixelmapnativetonapi)接口将nativePixelMap对象转换为PixelMapnapi对象、[OH_PixelmapNative_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_release)接口释放OH_PixelmapNative对象资源，需引入如下头文件。
+使用[OH_PixelmapNative_ConvertPixelmapNativeToNapi()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_convertpixelmapnativetonapi)接口将OH_PixelmapNative对象转换为PixelMapnapi对象、[OH_PixelmapNative_Release()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_release)接口释放OH_PixelmapNative对象资源，需引入如下头文件。
 
     #include <multimedia/image_framework/image/pixelmap_native.h>
 
@@ -72,7 +72,7 @@
        // 获取元数据。
        avErrCode = OH_AVMetadataExtractor_FetchMetadata(mainExtractor, avMetadata);
 
-4. 对于视频资源：可以通过OH_AVMetadataExtractor_FetchMetadata设置的OH_AVFormat对象，根据每种元信息的类型，通过OH_AVFormat_GetIntValue、GetStringValueFromAVFormat等函数获取宽、高等数据。
+4. 对于视频资源：可以通过OH_AVMetadataExtractor_FetchMetadata设置的OH_AVFormat对象，根据每种元信息的类型，通过OH_AVFormat_GetIntValue等函数获取宽、高等数据。
 
        // 从OH_AVFormat对象中解析出int32_t类型的视频资源宽高信息。
        int32_t width = 0;

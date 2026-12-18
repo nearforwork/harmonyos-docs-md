@@ -48,7 +48,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6TUABTpHQtOamaeh9Zo_Mw/zh-cn_image_0000002658962481.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=14CA25577C927B691DE38031B0094B626D4EC23D7D30C6CA86CD89A36F1E8740 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6TUABTpHQtOamaeh9Zo_Mw/zh-cn_image_0000002658962481.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1218CD454D83940AAE4BC9A401318C9E847A691B2B3BBBF709000BAA2056795 "点击放大")
 * **场景三** ：要添加闪烁效果，可以在输入框获得焦点时通过定时器来交替改变下划线的颜色。
 
   ```ts
@@ -84,5 +84,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tDNGD6xVRG6QCinP2z360Q/zh-cn_image_0000002628603270.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=104A281F1487926476343C79AEC6C46C4EAFA48070E797BA01F8125888CC107C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/tDNGD6xVRG6QCinP2z360Q/zh-cn_image_0000002628603270.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=98B8F6743E5F83E4E1DC01E8B20C0B2F45D5F1CD6BDE2917C8307E42D775EDBE "点击放大")
 

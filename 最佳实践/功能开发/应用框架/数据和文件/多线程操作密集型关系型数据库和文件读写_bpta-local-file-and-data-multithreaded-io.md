@@ -18,12 +18,14 @@
 
 任务池（TaskPool）作用是为应用程序提供一个多线程的运行环境，降低整体资源的消耗、提高系统的整体性能，且开发者无需关心线程实例的生命周期。更多原理请详见[TaskPool简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-introduction)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/QPudOq2bTxe9HqB2_pa3rw/zh-cn_image_0000002835547375.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AB0ADB2D5163EA4388BA457CEC1C55EC43912E0760F1B0A95A2AB135A38C5E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/sqQ-FtVQQtqQnJdhcsbRsA/zh-cn_image_0000002838725281.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B2A882DF4C0B660C3D855DCB69F07E8889EAC79CC30BE019613995AD30CA92)
 
 TaskPool在执行密集型I/O读写方面具有以下优势：
 
 1. 自动任务分发：当调用TaskPool执行密集型读写时，其线程池会自动将任务分发到子线程完成，无需人工干预，实现了高效的任务分配流程。
+
 2. 不阻塞主线程：通过在子线程完成任务，有效避免了对主线程的阻塞，确保主线程能够继续执行其他操作，维持系统整体的流畅运行。
+
 3. 资源节约：TaskPool本身通过系统统一线程管理，结合动态调度及负载均衡算法可节约系统资源，这也为执行密集型读写提供了更优的系统资源环境，保障操作的顺利进行。
 
 ### TaskPool文件读写
@@ -32,7 +34,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 1. 封装write()函数，使用@Concurrent进行装饰，执行的并发函数需要使用该装饰器修饰，否则无法通过相关校验。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    function writeFile(fd: number[], content: string, times: number) {
      for (let i: number = 0; i < times; i++) {
@@ -45,7 +47,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 2. 封装read()函数，同样地，也使用@Concurrent进行装饰。在读文件时使用循环读取，这也是大文件读取时常用的方法，使用Array<ArrayBuffer>存储一个大文件中的信息。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    function readFile(fd: number[], path: string, fileName: string, times: number): Array<Array<ArrayBuffer>> {
      let result: Array<Array<ArrayBuffer>> = [];
@@ -81,7 +83,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 3. 使用taskpool.execute()执行任务时，传入的第一个参数是调用的函数名，其余参数则是该函数的参数。
 
-   ```typescript
+   ```TypeScript
    async write(): Promise<void> {
      try {
        await taskpool.execute(writeFile, this.fd, this.content, this.times);
@@ -111,7 +113,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 1. 封装关系型数据库的写数据库的函数，使用@Concurrent进行装饰。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    async function insert(context: common.UIAbilityContext, valueBucket: Array<relationalStore.ValuesBucket>,
      config: relationalStore.StoreConfig) {
@@ -128,7 +130,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 2. 封装数据库读出的函数，使用getRow()和goToNextRow()循环读出符合查询条件的数据，这里读出所有数据。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    async function read(context: common.UIAbilityContext, config: relationalStore.StoreConfig) {
      try {
@@ -155,7 +157,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 3. taskpool.execute()执行任务。
 
-   ```typescript
+   ```TypeScript
    async insertRDB(): Promise<void> {
      try {
        await taskpool.execute(insert, this.context, this.valueBucketArray, STORE_CONFIG);
@@ -177,11 +179,12 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 共享堆（SharedHeap）是进程级别的堆空间，与虚拟机本地堆（LocalHeap）不同的是，LocalHeap只能被单个并发实例访问，而SharedHeap可以被所有线程访问。一个Sendable共享对象的跨线程行为是引用传递。因此，Sendable可能被多个并发实例引用，判断Sendable共享对象是否存活，取决于所有并发实例的对象是否存在对此Sendable共享对象的引用，更多原理请见[Sendable的实现原理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#sendable的实现原理)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/5NRDKXnaSKi_8sl4Y0OVUw/zh-cn_image_0000002835387407.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1663D8331ACBED51A793E14BF0E9341E8A297FD0B21C5947E191D2A794A01376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/1KIgsNIVR9-jjgWeuu5CsA/zh-cn_image_0000002810605358.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=41ED347CD7B1CB84B6A3A271062D8B100F900383161E550537C36C1B1089C360)
 
 在密集型I/O处理场景中，文件读写会涉及大量数据的传输，而数据库读写则通常被封装成class进行传递，Sendable用引用代替拷贝，可以有效地降低序列化时间，从而提升性能，Sendable主要可以解决两个场景的问题：
 
 * 跨并发实例传输大数据（例如可能达到100KB以上的数据）。
+
 * 跨并发实例传递带方法的class实例对象。
 
 ### 文件读写大数据使用@Sendable传输
@@ -190,7 +193,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 1. 在使用@Sendable进行文件写入操作时，首先需要定义Sendable对象存放写入数据，然后封装TaskPool函数传入。
 
-   ```typescript
+   ```TypeScript
    @Sendable
    class Content {
      content: string;
@@ -201,7 +204,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
    }
    ```
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    function writeFile(fd: number[], content: Content, times: number) {
      for (let i: number = 0; i < times; i++) {
@@ -214,7 +217,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 2. 接下来进行读取操作，封装TaskPool函数，需要使用collections.Array代替Array，collections.ArrayBuffer代替ArrayBuffer接收结果值，在使用Sendable时，需要注意该数据类型Sendable是否支持，详情请见[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#sendable支持的数据类型)。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    function readFile(fd: number[], path: string, fileName: string,
      times: number): collections.Array<collections.Array<collections.ArrayBuffer>> {
@@ -252,7 +255,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 3. taskpool.execute()执行任务。
 
-   ```typescript
+   ```TypeScript
    async write(): Promise<void> {
      try {
        await taskpool.execute(writeFile, this.fd, this.content, this.times);
@@ -282,7 +285,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 1. 在关系型数据库写入操作时，同样需要封装写入数据使用@Sendable进行装饰，传入TaskPool函数中。
 
-   ```typescript
+   ```TypeScript
    @Sendable
    class SharedValuesBucket {
      NAME: string;
@@ -297,7 +300,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
    }
    ```
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    async function insert(context: common.UIAbilityContext, valueBucket: Array<SharedValuesBucket>,
      config: relationalStore.StoreConfig) {
@@ -314,7 +317,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 2. 在读取时，关系型数据库模块提供了getSendableRow()可以直接获取当前行数据的Sendable形式。
 
-   ```typescript
+   ```TypeScript
    @Concurrent
    async function read(context: common.UIAbilityContext, config: relationalStore.StoreConfig) {
      try {
@@ -341,7 +344,7 @@ TaskPool在执行密集型I/O读写方面具有以下优势：
 
 3. taskpool.execute()执行任务。
 
-   ```typescript
+   ```TypeScript
    async insertRDB(): Promise<void> {
      try {
        await taskpool.execute(insert, this.context, this.valueBucketArray, STORE_CONFIG);

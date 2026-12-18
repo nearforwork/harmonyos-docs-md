@@ -8,7 +8,7 @@
 
 以09点23分为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/shvinqVhRLyOyaVOOWF1Wg/zh-cn_image_0000002628769768.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9224B881D52812980D10036A094168A03994E5EA5612D79B0DDE91E2DBF8FD5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/shvinqVhRLyOyaVOOWF1Wg/zh-cn_image_0000002628769768.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7594F393F60B70D3028ED331477731E08BC0C5A2180EE0A2358FA1D6698F4C6 "点击放大")
 
 ## 背景知识
 

@@ -34,7 +34,7 @@ MDNS管理的典型场景有：
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
 
-3. 调用[addLocalService](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsaddlocalservice-1)方法，添加本地服务。
+3. 调用[addLocalService()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsaddlocalservice-1)方法，添加本地服务。
 
    ```TypeScript
    // 建立LocalService对象。
@@ -57,7 +57,7 @@ MDNS管理的典型场景有：
      // ...
    ```
 
-4. 通过[resolveLocalService](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsresolvelocalservice-1)方法，解析本地网络的IP地址（非必要，根据需求使用）。
+4. 通过[resolveLocalService()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsresolvelocalservice-1)方法，解析本地网络的IP地址（非必要，根据需求使用）。
 
    ```TypeScript
    // resolveLocalService解析本地服务对象（非必要，根据需求使用）。
@@ -67,7 +67,7 @@ MDNS管理的典型场景有：
    })
    ```
 
-5. 通过[removeLocalService](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsremovelocalservice-1)方法，移除本地服务。
+5. 通过[removeLocalService()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-mdns#mdnsremovelocalservice-1)方法，移除本地服务。
 
    ```TypeScript
    // removeLocalService移除本地服务。

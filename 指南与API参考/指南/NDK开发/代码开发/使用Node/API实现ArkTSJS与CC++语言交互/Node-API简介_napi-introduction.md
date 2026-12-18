@@ -19,7 +19,7 @@ HarmonyOS Node-API是基于Node.js 18.x LTS的[Node-API](https://nodejs.org/docs
 
 **图1** Node-API的组成架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RVbR2JjnSXyIlQVal4p50g/zh-cn_image_0000002806146846.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC1B22C7D6601DD32FA1040F56BC589411FEDE4A2AB451B41E9D576FE66395E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/SkuBWE7nSpeDwMdtvUUb3A/zh-cn_image_0000002838485311.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=456824485DC06CA4067A2A324B69CF1C96DDE726C4EEBCEC8EE9CA12B5D845E4)
 
 * Native Module：开发者使用Node-API开发的模块，用于在ArkTS侧导入使用。
 
@@ -39,7 +39,7 @@ HarmonyOS Node-API是基于Node.js 18.x LTS的[Node-API](https://nodejs.org/docs
 
 **图2** Node-API的关键交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/feHV9YI5RzOU1Cr13AuBdg/zh-cn_image_0000002834386607.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53FB4C8A287F52AE764DBBF87BA7210C14B37CFB6CF9A25EE356FA4ABC24994)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/5Dv7Y7JxT9CmzK-nM_NiuA/zh-cn_image_0000002810365384.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=A964D447FE7CB30B558F15E3D042BC5E4BDBE31B30150B7CAFCD1F060C349834)
 
 ArkTS和C++之间的交互流程，主要分为以下两步：
 

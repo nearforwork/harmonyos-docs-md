@@ -220,5 +220,5 @@ struct FlexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qr0V4NA7ScS1Hsagt5V_og/zh-cn_image_0000002805987106.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A5DC8DC28FB3922358FF327F409575EEBCD9FDA79A2F6A37FDB04C1FC901C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/yBaFXLz0RqmkeXLSUm_DeQ/zh-cn_image_0000002838525469.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=609270351796C62C8577495B66D2A0F86DD67DD0FA683FA0F56261E9AFFFC85F)
 

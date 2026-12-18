@@ -8,7 +8,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
 
 **图1** 相对布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FnbiWZeJRnm1IzmEDtQiEQ/zh-cn_image_0000002834464583.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BAFA77480E75D61CB32822F58BED289CD245FEEE2373842343294C7F5A621C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BH2U9VskR7S1E7hpjrtq2A/zh-cn_image_0000002838523271.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=812C14AD91E99993DEE617281CFE7F3DF91B0A8DF34CC727FA0165EFD8DDAECB)
 
 子元素并不完全是上图中的依赖关系。比如，Item4可以以Item2为依赖锚点，也可以以RelativeContainer父容器为依赖锚点。
 
@@ -34,10 +34,10 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
 
 * 在水平方向上，可以按照起始（left）、居中（middle）或尾端（right）的组件边界与锚点对齐。当设置三个边界时，仅起始（left）和居中（middle）的边界设置生效。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/GUCG8zsYTEmOjXAAzLhEig/zh-cn_image_0000002806144834.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C4304977774874A9AFA30B79E6B36E6AF0A93F15D6FDB48687823C3DCD92309)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/6TcAE7b4RCShVFdpasaW1Q/zh-cn_image_0000002810523368.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=471C95DE207A5BAF1DCE3FD781F8FAEF5C28F872F407CAF6166D6814CAA30EF0)
 * 在垂直方向上，可以设置组件边界与锚点对齐，具体包括顶部（top）、居中（center）和底部（bottom）。当设置三个边界时，仅顶部（top）和居中（center）生效。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/2-QAhLsjSSCVGeHL_DkAkA/zh-cn_image_0000002834384591.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1717BBA5C891FB165DAD14DC5C5477CFF05AD087E0867AFAADC4F8BFEF3E983C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/eXGkHZ-3QAqntqt0W6XDUQ/zh-cn_image_0000002838483301.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A5714F0A13084297DDFC03387C75896E0A827660EDB2AAA503AFE0DB78D519)
 
 ### 设置锚点
 
@@ -94,7 +94,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/aR6FUy5wR9GPCbCPKg-Vng/zh-cn_image_0000002805984898.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B856F7D5466109BBF013652FB3FB6598B237EA8A99A600C565C7EF28679C78)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Zau-VrhGTvKX-bvP8fx-3g/zh-cn_image_0000002810363374.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC0E576D9810E5F57981E18FB0E6A552CB607DACA20EA19427085638A26DDE0)
 * 以兄弟元素为锚点。
 
   ```TypeScript
@@ -140,7 +140,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/g0rG3kBbQSOaT3e6nxr_eA/zh-cn_image_0000002834464585.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD59693B81879E4B6470648B5FA2F2BB554428C2F15228D6B70DBA4EBB3FAB00)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/LWq7RuQDTpahQ1gU0fBYTw/zh-cn_image_0000002838523273.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC26B59B1E181103A56C6714674167BDCE4AF58BB0C11106C35EFFA0531CC91)
 * 子组件锚点可以任意选择，但需注意不要相互依赖。
 
   ```TypeScript
@@ -210,7 +210,7 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/SQkrVEvHSom9jJy2dlhr0A/zh-cn_image_0000002806144836.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFF5C7F8F9123BEF63B33A9DB3FA9AED2581E80944AAF80A123C7861DBAD2AE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/AOWsZy7ZSHiSY-EFwtDprg/zh-cn_image_0000002810523370.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C65A05727F8F43568735C3EA1C80EB8180A08C525B780161D425E13645146AF)
 
 ### 设置相对于锚点的对齐位置
 
@@ -218,11 +218,11 @@ RelativeContainer是一种采用相对布局的容器，支持容器内部的子
 
 在水平方向上，对齐位置可以设置为HorizontalAlign.Start、HorizontalAlign.Center、HorizontalAlign.End。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UI35oRKCRDq_RL81Bc8cFA/zh-cn_image_0000002834384593.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=700CBE47F00570C1A0A26338D1E67360903ACD1862959429E682E39379EF1980)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/whOPHWXaSIS3woQs4XGJQw/zh-cn_image_0000002838483303.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A53CFCC0E286E19B9181F3FB2EE0305AB83380F8E586C17C24A49D18CE5506)
 
 在垂直方向上，对齐位置可以设置为VerticalAlign.Top、VerticalAlign.Center、VerticalAlign.Bottom。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SNAFkaGhSeymNXgNtEwJeg/zh-cn_image_0000002805984900.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAF8FD58D1C9A0674FAA39B1B91B9035C4AB9E0D02A1415B17903CADDDA50EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/bb-h4NOLQOWm19mRznXDwg/zh-cn_image_0000002810363376.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=46DCB1A92EE4A70AA08DC2319EC08D1B8A882C83E56BC65CD5913507E9879C94)
 
 ### 子组件位置偏移
 
@@ -344,7 +344,7 @@ struct ChildComponentOffsetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/3LX5CDBUTNu92JkjlyqX_w/zh-cn_image_0000002834464587.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1FC0FBAD5FA9192D14F15B7001409765B79A53CBA9FA9BCCD10808DBB961F9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MrAJxUQ7RNG_IRh7LDdVMA/zh-cn_image_0000002838523275.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=09909B08089C7AA7514DAA000323A85C5A022D18EFB190B0F790BA19717F6CA8)
 
 ## 多种组件的对齐布局
 
@@ -421,7 +421,7 @@ struct RelativeContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/bg9Q0V56TSOgdQCVq3onnQ/zh-cn_image_0000002806144838.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=304335E9C56D277EC7F49741BA0CD267FDDC472BA649C77E0357F460999C4C58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fCCox4peS7W8EIjQP324QA/zh-cn_image_0000002810523372.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F62AD06C0FFB33B66D4AADAF6B6925A0FD5D211E26953FDE2FCCAA1307C3AD0)
 
 ## 组件尺寸
 
@@ -525,7 +525,7 @@ struct RelativeAlignRulesExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/mJHywoE2QAaaGqIGJInu0Q/zh-cn_image_0000002834384595.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=808400D76ED7EA645AC3A7915C71FF5B2E7A113A8527ACCC4CC46B5B9EFB9DAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xInwXPJFQXS6gzUpZypJog/zh-cn_image_0000002838483305.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B31C9D32712687804084F38182A18E8769D700BED007065473760A887CAD73)
 
 ## 多个组件形成链
 
@@ -681,7 +681,7 @@ struct RelativeChainModeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/9GkJKAGiQlK2nSOBMDgjAQ/zh-cn_image_0000002805984902.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=074D8B29CE1554CB507B61C62104FD43DB0DD6ACA13E8A642C66F47F044385D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/FdTaNGJTQueiP_7km2wptw/zh-cn_image_0000002810363378.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0AE225038F981F5213E5A59BAD986BCC26277F841C0C786DA9D2078EDDED31)
 
 ## 使用辅助线辅助定位子组件
 
@@ -723,7 +723,7 @@ struct RelativeGuideLineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/xWQZ8yVPQLetwxuEd6Bomw/zh-cn_image_0000002834464589.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A328897C6A004C9B4EEB4FD71512E4A92FFA92398107B921A6515D84942C75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mxpJHEPwStahVbzhHB0fCA/zh-cn_image_0000002838523277.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2A544022FE9307FEBD99441D0835B6926E0904E9190E8F057F9F451D7C6C9C8)
 
 ## 多个组件的屏障
 
@@ -851,5 +851,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Os9yyAhkRuS2l8KgVZj-Zg/zh-cn_image_0000002806144840.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE707C5BA8F2F66F2CB728F3B32EC3286E1FB437BE0C77B4CC785CE03E7A147)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5ttiDSIvQFKTaRaJNTSAyQ/zh-cn_image_0000002810523374.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=64899360DE306DF6F3DFFCD778F592D8DC389740E9A79D60D4FCCAEFCF6AE80D)
 

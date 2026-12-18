@@ -10,7 +10,7 @@
 
 **图1** 应用响应的两个视角
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/gTaMooSzQU-87OVRNa5Vsg/zh-cn_image_0000002835942435.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=536C91576517CE6B7A9720D60DC492CAFEC55CF62B9D6666B0EF6069915B36F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/hc0uvOWzTvW4yizA-JVcgQ/zh-cn_image_0000002810552686.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=77B112C8C653135728539FE1BA7E93B8C21E413E5F4CAB22280E30D3BB92C578)
 
 ## 转场场景动效感知流畅
 

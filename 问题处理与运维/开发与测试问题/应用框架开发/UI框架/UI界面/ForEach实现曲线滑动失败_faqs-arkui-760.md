@@ -4,7 +4,7 @@
 
 手势滑动只能让月亮图片内的数字变动，月亮图片并没有位移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/g2sgyU6mRO25tdn9ubuikg/zh-cn_image_0000002628555690.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5D2C4B188BF2E9FE6FCDEF491BB604257F0576A4B86030D2B0D1047AC99F4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/g2sgyU6mRO25tdn9ubuikg/zh-cn_image_0000002628555690.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=1304D4F74E4A7D7048960235F726439426AA7E616D8F866D27EE5787A035170F "点击放大")
 
 **预期描述：** 想要实现通过手势滑动让月亮图片以半圆曲线的轨迹滚动的效果。
 
@@ -209,5 +209,5 @@ struct StartPage {
 
 改动后效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dAoIK1t1Q8qxuzKATqaVlA/zh-cn_image_0000002658915011.png?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA810E36B6ED3EA270FBE3A457C6A805B319AF54647CF65E3CA018460285C4F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dAoIK1t1Q8qxuzKATqaVlA/zh-cn_image_0000002658915011.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56EF5B0D0AF232646B63763DF628B93DB85CC508E696F16AEA8510FC6A817CF "点击放大")
 

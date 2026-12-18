@@ -21,16 +21,16 @@ HarmonyOS侧提供了关系型数据库（Relational Database，RDB）供开发�
   例：hdc file recv /data/app/el2/100/database/{bundleName}/entry/rdb D:\rdb 说明
   >
   > hdc命令可参考[hdc命令列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc#hdc命令列表)。
-* 通过DevEco Studio导出。打开DevEco Studio使用自带的Device File Browser找到数据库存放的路径，选中文件->右键->Save As导出。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/hkrmmprxT2C8LEIMnFs9Tg/zh-cn_image_0000002659138353.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A081D60E8047BC5B05477A9E53A2A7CC9A7BB67C6B12B1447894C9527A2C71D "点击放大")
+* 通过DevEco Studio导出。打开DevEco Studio使用自带的Device File Browser找到数据库存放的路径，选中文件->右键->Save As导出。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/hkrmmprxT2C8LEIMnFs9Tg/zh-cn_image_0000002659138353.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4767A3E661999C4462DE73DB8CBDA5F54A49D09ADD06AD5CDE152C589C81675 "点击放大")
 
 * 使用三方库[@hadss/debug-db](https://ohpm.openharmony.cn/#/cn/detail/@hadss%2Fdebug-db)实现,项目中集成debug-db后，通过浏览器访问可视化页面查看并操作数据，点击Download下载数据库文件（db文件+wal文件+shm文件）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/RW_IrWJ7S2OMk2zLJE1PMw/zh-cn_image_0000002629059002.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E118B0E2AD13B15B008EECB900DA7C6384E82D3EA0BBC49F3CDCF81CB693E0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/RW_IrWJ7S2OMk2zLJE1PMw/zh-cn_image_0000002629059002.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE82B0B75A4797AD13ECF0C3C2C6D6CDA99B17E6F5F26512ADE295DCC7E48B6 "点击放大")
   > 说明
   >
   > **导出数据库文件（db文件+wal文件+shm文件）三个都要导出。**
 
 **查看**数据库文件，HarmonyOS侧未给出官方的可视化工具，可通过第三方数据库工具查看如（DB Browser for SQLite、SQLitestudio等）或者集成三方库@hadss/debug-db，通过可视化页面查看。下图以DB Browser for SQLite工具为例，打开了名为database.db的数据库文件，可看到对应的数据库结构及表数据，使用系统默认加密的数据库不支持导出到本地使用数据库工具查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/txvSToxBSH6HPV4Kl9dpjw/zh-cn_image_0000002628899084.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=67945CE0784A0C636D23A06DD6023C91F0E7FB7C36810F106B79105D9203A45C "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pQgScJOnRS2riDJV0uCeKg/zh-cn_image_0000002659258295.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE4703542183B5332B19EDCEBE0CBE80C8D01D2E39D2B330895BD4C61669E82 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/txvSToxBSH6HPV4Kl9dpjw/zh-cn_image_0000002628899084.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BBAC8E0DD710781792A5B6E4D12B3720AEC48FC839AEA442694837EF1610D6D "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pQgScJOnRS2riDJV0uCeKg/zh-cn_image_0000002659258295.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=46220430A23CABA2C09FDE7754F4EDDF56E2B189A1042E3F772C86D0E41612EA "点击放大")
 

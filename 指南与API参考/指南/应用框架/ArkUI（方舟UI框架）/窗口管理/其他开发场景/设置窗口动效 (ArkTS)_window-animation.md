@@ -73,7 +73,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/S7dhh5K9QhW7X1t89YorTA/zh-cn_image_0000002805985506.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=665ED363F5E5948FED37FED83177B19B11B8C097293A79AF0E3DF18F13605C3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/oV-X-8xyTG2xs1JLAisfbg/zh-cn_image_0000002838523881.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC28C009076480B6D67C5D80DE8280F2585DB5D52A1A5B5DA13F9429BD1ED480)
 
 ## 设置主窗口销毁时的转场动画
 
@@ -149,5 +149,5 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/_11MwVCwQMSln8ofZ-f1rQ/zh-cn_image_0000002834465191.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=202834394E479F69E094AFF0D95E65A46E1A34268C1C84F862E5B8912A55B423)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/li6XOFpyRSWm87L08Spw7g/zh-cn_image_0000002810523980.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D016040B9ED60ABDBBF078A5EAC540A981A6EFE7BCBDD4F59421B93006A7FC9)
 

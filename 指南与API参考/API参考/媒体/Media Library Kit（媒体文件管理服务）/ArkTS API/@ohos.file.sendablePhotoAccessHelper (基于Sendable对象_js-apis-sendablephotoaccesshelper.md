@@ -259,10 +259,10 @@ createAsset(photoType: PhotoType, extension: string, options?: photoAccessHelper
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
-|201|Permission denied.|
-|14000011|Internal system error.|
+|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
+|201|Permission verification failed. The application does not have the permission required to call the API.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -744,10 +744,10 @@ getThumbnail(size?: image.Size): Promise<image.PixelMap>
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
-|201|Permission denied.|
-|14000011|Internal system error.|
+|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|201|Permission verification failed. The application does not have the permission required to call the API.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
+|14000011|MediaLibrary inner fail.|
 
 **示例：**
 

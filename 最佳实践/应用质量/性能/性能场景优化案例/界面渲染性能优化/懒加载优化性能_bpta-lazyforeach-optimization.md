@@ -21,7 +21,7 @@
 
   **图1** ForEach渲染过程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/SGeSod4sQfmc6dEHb6rsWA/zh-cn_image_0000002807782498.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BA1F98D7F71D0958B7595944B6D02CC0A6193F7AA8C2A5F7FC75E6179CF717)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zegoPFDHTmuQ1-pSMOURzw/zh-cn_image_0000002810551462.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=409B4D01CF0413EBFD47B56A6426BC2867C804530290931A15B2E359DD929532)
 
   如果列表数据较少，数据一次性全量加载不是性能瓶颈时，可以直接使用ForEach；但是当数据量大、组件结构复杂的情况下ForEach会出现性能瓶颈。这是因为要一次性加载所有的列表数据，创建所有组件节点并完成组件树的构建，在数据量大时会非常耗时，从而导致页面启动时间过长。另外，屏幕可视区外的组件虽然不会显示在屏幕上，但是仍然会占用内存。在系统处于高负载的情况下，更容易出现性能问题，极限情况下甚至会导致应用异常退出。
 * 数据懒加载
@@ -35,7 +35,7 @@
 
   **图2** LazyForEach渲染过程示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/PLfVL-UaR8WS6e2RxP7mvA/zh-cn_image_0000002835662499.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E941CFBCB0AF92FEA1FE70F55EAD0C62587440728126B2D87E1147FCD9C6BF81)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/Dk12q4apSwSaC6TrObSV0g/zh-cn_image_0000002838551385.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E17CDB8E74637085BB1F775026094BC3AE03A25B9C0F762DA9C45058C896A2E)
 
 LazyForEach实现了按需加载，针对列表数据量大、列表组件复杂的场景，减少了页面首次启动时一次性加载数据的时间消耗，减少了内存峰值。不过在长列表滑动的过程中，因为需要根据用户的滑动行为不断地加载新的内容，这需要进行额外的数据请求和处理，会增加滑动时的计算量，从而对性能产生一定的影响。然而，合理使用LazyForEach的按需加载能力，通过在滑动停止或达到某个阈值时才进行加载，可以减少不必要的计算和请求，从而提高性能，给用户带来更好的体验。总之，在实现按需加载的场景中，需要综合考虑性能和用户体验的平衡，合理地优化加载逻辑和渲染方式，以提升整体的性能表现。
 
@@ -158,7 +158,7 @@ List() {
 
 2. 通过Profiler调优工具抓取Trace，可以判断子组件创建的次数。如下图所示，在该帧中出现大量的BuildLazyItem切片，每一次BuildLazyItem对应一次子组件的创建，对比数量可知LazyForEach按需加载失效。关于调优的内容可参考[性能分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-tool-practice)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GMvb-lHHSFOuPB74M2o4qQ/zh-cn_image_0000002835942501.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3A80C0887111E5D32F88A44D03E23B2B2695A8B6B01FE748670EE894D557AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7osbXcrYRQ6bE6N7wdN1ag/zh-cn_image_0000002810391456.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA13B74983D43BD9BDCE723FBCC3A7577F88EE13C22BB7D934637B34D1400A9)
 3. 通过HiDumper查看组件信息，判断组件的渲染情况。关于HiDumper的内容可参考[hidumper](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hidumper)。
 
 ### 混合布局中懒加载失效场景

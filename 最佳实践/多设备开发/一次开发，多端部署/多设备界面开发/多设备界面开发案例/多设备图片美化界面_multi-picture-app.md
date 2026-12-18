@@ -4,7 +4,7 @@
 
 本文从当前常见的多设备应用场景中，选取图片美化应用作为典型案例，详细介绍"一多"在实际开发中的应用。
 
-片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发"一多"应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
+图片美化应用的实际功能模块，如照片浏览、照片编辑、滤镜等。开发者在开发"一多"应用时，常面临多端适配问题。本文针对图片美化应用的常见多端适配问题，提供解决方案。
 
 应用当前已适配的设备包括：直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。
 > 说明
@@ -13,15 +13,17 @@
 
 下文将从UX设计、工程管理、页面开发三个角度，介绍图片美化应用在多设备开发中的最佳实践。
 
-* [UX设计](#section18771832172516)：介绍图片美化应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
-* [工程管理](#section73711812196)：推荐"一多"项目采用分层架构，明确各层逻辑。同时，介绍图片美化应用适用的三层架构配置。
-* [移动端页面](#section202931220101020)和[电脑端页面](#section5748352172710)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](#ux设计)：介绍图片美化应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+
+* [工程管理](#工程管理)：推荐"一多"项目采用分层架构，明确各层逻辑。同时，介绍图片美化应用适用的三层架构配置。
+
+* [移动端页面](#移动端页面)和[电脑端页面](#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，逐项讲解各页面在窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 图片美化应用的UX设计可参考社交通讯类多设备响应式设计指南的[拍摄美化类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples3-0000001746498074)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/K-yMA5QESqO-jFkKhy6SRA/zh-cn_image_0000002806947932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B29494225172600C7E4DFBF586DB3711E2421BA0E50241277EFB124D714635A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1dKdRotXQGO0ERSbhrZLBw/zh-cn_image_0000002810491796.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2E4C32ECED9CA25ACFC6AEE4CBB958021BF04D608C09EE1A9B77683706A8E0)
 
 ## 工程管理
 
@@ -36,13 +38,15 @@
 图片美化应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。每个层级的设计如下：
 
 * products层：图片美化应用需适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑设备的界面布局与其他设备差异较大，因此在products层单独创建名称为"pc"的HAP包作为电脑端的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备的界面布局整体相似，部分差异可通过"一多"[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)适配，因此在products层创建名称为"default"的HAP包作为这些设备的应用入口。
+
 * features层：图片美化应用包含两个核心业务模块，分别为照片浏览（multipicturebrowsing）和照片编辑（multipictureediting）。在features层为两个业务模块分别创建对应的HAR包，供products层按需引用。两个业务模块相对独立，互不依赖，便于后续维护与迭代。
+
 * common层：为提升代码复用性、减少冗余，在common层集中存放公共常量、路由跳转工具及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
 
 工程结构如下：
 
 ```screen
-├──features                                   
+├──features
 │  ├──multipicturebrowsing                    // 照片浏览模块
 │  │  └──src/main
 │  │     ├──ets
@@ -60,13 +64,13 @@
 │        │  ├──view                           // 照片编辑模块视图
 │        │  └──viewmodel                      // 照片编辑模块视图模型
 │        └──resources                         // 照片编辑模块资源
-├──multipicturecommon                                     
+├──multipicturecommon
 │  └──src/main
 │     ├──ets
 │     │  ├──constants                         // 公共常量定义
 │     │  └──utils                             // 工具类
 │     └──resources                            // 公共资源
-└──products                                    
+└──products
   ├──multipicturedefaultsample                // 手机/平板设备
   │  └──src/main
   │     ├──ets
@@ -97,19 +101,23 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内需监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)即可自动适配全屏、分屏、悬浮窗及自由窗口模式的布局。
+* 窗口模式
 
-* 窗口方向 在类直板机型中推荐仅竖屏显示，在双折叠展开态、三折叠G态及平板等大屏幕场景下推荐支持四方向旋转，并受控于控制中心的旋转开关。图片美化类应用在module.json5配置文件中，建议设置orientation为FOLLOW_DESKTOP，详细说明请参考[窗口方向](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction)。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内需监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)即可自动适配全屏、分屏、悬浮窗及自由窗口模式的布局。
+* 窗口方向
 
-* 窗口沉浸式 根据UX设计要求，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，具体实现指南请参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者采用组件级沉浸方案（通过组件设置页面沉浸）实现效果，同时需执行动态安全区避让，确保沉浸式显示效果。自由窗口模式下应使用window.[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键。此时，应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  在类直板机型中推荐仅竖屏显示，在双折叠展开态、三折叠G态及平板等大屏幕场景下推荐支持四方向旋转，并受控于控制中心的旋转开关。图片美化类应用在module.json5配置文件中，建议设置orientation为FOLLOW_DESKTOP，详细说明请参考[窗口方向](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction)。
+* 窗口沉浸式
+
+  根据UX设计要求，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，具体实现指南请参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者采用组件级沉浸方案（通过组件设置页面沉浸）实现效果，同时需执行动态安全区避让，确保沉浸式显示效果。自由窗口模式下应使用window.[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键。此时，应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 照片浏览页
 
 图片美化应用的照片浏览页主要用于展示照片和提供分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页的相关内容划分为4个区域，效果如下：
 
 |横向断点|sm/md（横/纵断点）|sm|md|lg、xl|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/2VLT1ROMQl6jJEZYm-RW9g/zh-cn_image_0000002806947934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5856D86F96452C644FF23AF5D9377A5B9AA320658182A34E5686A7528AA55DC4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/IH9ab2PeQy21bK63pKhzAg/zh-cn_image_0000002835387597.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D122484DC8B5AF42251F43490C02F5EF5E75A44FFF2F8C7BDDFB54AA35F1E2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/BLSZd0FgSCaNgZWVtMfu-A/zh-cn_image_0000002835547575.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7B033E50F0F0261EE31B1049FB9DB5C03C83C991598DD856FA90F35674DED3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/tkrTA-qGQmKTPAZrjy_96w/zh-cn_image_0000002807107844.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68DD83058BE57A93DEEC831B593308539DEF6B0B377299E5CDD6C3359D255A5 "单击放大")|
+|:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/K5C6lKLPR-qEWONV8iGrIg/zh-cn_image_0000002810651788.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA792D592C71BAD38F32B56C04B712165F6C9CE2AF1A74D98252C74F8407C53)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/peXsnLdnRWGI2wYJ3InowQ/zh-cn_image_0000002838651707.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99577CBA3EA1C0FA8E23E74B68A0C03C28A24A6B53D749ADE46255F57DE510F5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ZAKazjFyR-6lBNsgG_no0w/zh-cn_image_0000002838771731.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D8BAFD36D65E6A6F96EB6ECC6AC1DE9182061C9A99BBA4F6CF7BCF13183912)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/o9pXWVTlQSylqdVG-tbLaw/zh-cn_image_0000002810491798.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=57EFE819FC02887509850F8ADA25253975E9ACE88F5635000581FD7FCD9E48B1)|
 
 **界面开发**
 
@@ -117,9 +125,9 @@
 
 |区域编号|简介|实现方案|
 |:---|:----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|侧边导航栏|使用[HdsNavigation (导航根视图容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation)实现，通过监听窗口宽度变化，动态修改mode单双栏显示。|
-|2|顶部标题栏|使用[HdsNavDestination (导航子页面容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
-|3|底部导航栏|使用[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
+|1|侧边导航栏|使用[HdsNavigation（导航根视图容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation)组件实现，通过监听窗口宽度变化，动态修改mode单双栏显示。|
+|2|顶部标题栏|使用[HdsNavDestination（导航子页面容器）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)组件设置[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性实现。在不同的设备宽度下组件自适应占满一屏。|
+|3|底部导航栏|使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)组件实现，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性设置页签悬浮样式。|
 |4|图片内容区|使用[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)组件实现，通过[@Env：环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-env-system-property)修改不同断点下columnsTemplate，显示不同的列数，并设置图片的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)属性固定宽高比。|
 
 ### 照片编辑页
@@ -127,8 +135,8 @@
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为4个区域，效果如下：
 
 |横向断点|sm/md（横/纵断点）|sm|md|lg|
-|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|照片编辑页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/iLmCBQZ9T4GAcRSw6nFjrg/zh-cn_image_0000002806947928.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E163C3C3B37695827BB36F3FE18FAA4DFD83EEB56018A96D8DE37FDF28301AC3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/JBEPjtP8TL6j_3yiQaXpDQ/zh-cn_image_0000002835547571.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC8D4B9C2F7D3137D10FC93D7FC1627E252EDAC5315E867994E65AA94CEEDB0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/uAwRlk18Rt6xEsSporIkGA/zh-cn_image_0000002807107846.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1108BA66B54F84776906EB3565A050B85F443C28B81D8BD05AAF9C028EBE51C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qPLHYAmWTretJjlmHfqI8A/zh-cn_image_0000002835387589.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B77BD8C2D236A2CB5A233B8FFCD4DED9FF2EAC6E93F86D35CE04D7A5F5AB3A8 "单击放大")|
+|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|照片编辑页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/lMQ-HhY5SIm-vt6zOVc6Gg/zh-cn_image_0000002810651790.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF62D73CD50FA46A67601EC973621AB38937F0BB51966AEA993BF9464935727)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/nM2Vrp-MQxauTxTQiBpN2w/zh-cn_image_0000002838651709.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1995ABF11B4E6A0CEC3676C89DA61B56621D65C87C65419620B192C23E99662A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/fVK79uvKRWqCcoBakH5YPQ/zh-cn_image_0000002838771733.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F6DC9D990C4540740AC6D60A3549BC3F7FF598D59214DAF3DEAFD1064E723A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/JYMIphABS1if685JPB6Z-A/zh-cn_image_0000002810491800.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=11AF162B2B785BEBA93764C33EA96923483765B5BD730D9346B5389F9771DDEA)|
 
 **界面开发**
 
@@ -139,15 +147,15 @@
 |1|顶部标题栏|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件自定义TitleView实现。在不同的设备宽度下组件自适应占满一屏。|
 |2|底部/侧边工具栏|使用[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)组件实现，通过窗口宽度与高宽比，控制窗口变化时，子组件排列方向为Row或Column。|
 |3|图片内容区|使用堆叠容器[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件嵌套[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)组件实现，设置图片的[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)属性固定宽高比。并通过监听断点变化，动态调整两侧边距。|
-|4|警告弹窗|使用[警告弹窗 (AlertDialog)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-alert-dialog-box)实现，仅在PuraX外屏等小屏场景弹出。|
+|4|警告弹窗|使用[警告弹窗（AlertDialog）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-alert-dialog-box)实现，仅在PuraX外屏等小屏场景弹出。|
 
 ### 交互开发
 
 在照片浏览页面，用户可通过双指缩放手势动态调整图片宫格布局的显示大小。双指向外张开时，宫格放大，每行图片数量减少；双指向内捏合时，宫格缩小，每行图片数量增多。效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qeZ4PgciSwapf_6SW0MKGg/zh-cn_image_0000002835387595.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0632E8A370DA2E265E6DCC220090027A2F19BC97F74F6F8F7FFAA753C1C2B31A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rKH6KaYBSxe__6IWYUWUFQ/zh-cn_image_0000002810651792.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA12BAA3140615E18DB1DECE550125476AF294D970D4BFADF63B5F509221B351)
 
-使用[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-interaction#section182814229423)或[示例代码](#section23671643329)。
+使用[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)实现双指捏合手势触发时，动态修改Grid组件的显示列数。开发详情请参考[手势事件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-interaction#手势事件)或[示例代码](#示例代码)。
 
 ## 电脑端页面
 
@@ -155,47 +163,51 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏与自由窗口模式，详情请参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏与自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口方向 电脑设备上应用的窗口方向跟随屏幕方向显示，不支持开发者自定义，相关内容请参考[窗口方向](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction)。
+  适配设备支持全屏与自由窗口模式，详情请参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏与自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口沉浸式 根据UX设计要求，需在自由窗口模式下实现沉浸式效果。推荐开发者使用window.setWindowDecorVisible(false)隐藏标题栏，仅保留右上角三键，并设置三键大小及右侧显示。此时应用页面拓展至标题栏区域，实现沉浸式显示效果，详情可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。
+  电脑设备上应用的窗口方向跟随屏幕方向显示，不支持开发者自定义，相关内容请参考[窗口方向](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction)。
+* 窗口沉浸式
+
+  根据UX设计要求，需在自由窗口模式下实现沉浸式效果。推荐开发者使用window.setWindowDecorVisible(false)隐藏标题栏，仅保留右上角三键，并设置三键大小及右侧显示。此时应用页面拓展至标题栏区域，实现沉浸式显示效果，详情可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。
 
 ### 照片浏览页
 
 图片美化应用的照片浏览页主要用于展示照片及分类导航，以满足用户查看不同相册照片的需求。根据功能设计，将照片浏览页相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FLxi_AGwTlWzWzq3V73Yvg/zh-cn_image_0000002806947938.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=799A14DD9B6504B2DA5B1CF4A8C2D7B05A36609C611FA977199680C4EE0B8184 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Ygaxi1ouQe-6KXsZQSiaKw/zh-cn_image_0000002838651711.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7EF1C5B555FBEA32F90AFA125AABAD81EF6B50FE0446100DF55E1D69E14CCCD)
 
 **界面开发**
 
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:----|:-----------------------------------------------|
-|1|侧边导航栏|同移动端[照片浏览页](#section6120145294418)对应区域的布局实现方案一致。|
-|2|顶部标题栏|同移动端[照片浏览页](#section6120145294418)对应区域的布局实现方案一致。|
-|3|图片内容区|同移动端[照片浏览页](#section6120145294418)对应区域的布局实现方案一致。|
+|:---|:----|:--------------------------------|
+|1|侧边导航栏|同移动端[照片浏览页](#照片浏览页)对应区域的布局实现方案一致。|
+|2|顶部标题栏|同移动端[照片浏览页](#照片浏览页)对应区域的布局实现方案一致。|
+|3|图片内容区|同移动端[照片浏览页](#照片浏览页)对应区域的布局实现方案一致。|
 
 ### 照片编辑页
 
 图片美化应用的照片编辑页主要用于一键套用预设滤镜，以满足用户的个性化表达需求。根据功能设计，将照片编辑页的相关内容划分为3个区域，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/y2uvYN_5RL-0BfEG95wkzQ/zh-cn_image_0000002835547569.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D382B62D6C9182D97966A780FA2422BF4205F38461B4BAD50A8AC380CB1F91 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XwgvtJM0SwCCRgwwTcr2nw/zh-cn_image_0000002838771735.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D5B4AA2AC6CF1FD922B1B755FEBC0A14382F0670BF0802CBB63DC1B32A20E91)
 
 **界面开发**
 
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:-------|:---------------------------------------------|
-|1|顶部标题栏|同移动端[照片编辑页](#section36831643877)对应区域的布局实现方案一致。|
-|2|底部/侧边工具栏|同移动端[照片编辑页](#section36831643877)对应区域的布局实现方案一致。|
-|3|图片内容区|同移动端[照片编辑页](#section36831643877)对应区域的布局实现方案一致。|
+|:---|:-------|:--------------------------------|
+|1|顶部标题栏|同移动端[照片编辑页](#照片编辑页)对应区域的布局实现方案一致。|
+|2|底部/侧边工具栏|同移动端[照片编辑页](#照片编辑页)对应区域的布局实现方案一致。|
+|3|图片内容区|同移动端[照片编辑页](#照片编辑页)对应区域的布局实现方案一致。|
 
 ### 交互开发
 
-在照片浏览页面，电脑端支持通过触控屏或触控板的双指捏合操作实现图片宫格布局的动态缩放切换，两种交互事件均可由PinchGesture实现，详情可参考移动端[交互开发](#section4985124512505)。
+在照片浏览页面，电脑端支持通过触控屏或触控板的双指捏合操作实现图片宫格布局的动态缩放切换，两种交互事件均可由PinchGesture实现，详情可参考移动端[交互开发](#交互开发)。
 
 ## 示例代码
 

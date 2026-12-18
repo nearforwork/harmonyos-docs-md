@@ -13,15 +13,17 @@
 
 下文将从UX设计、工程管理和页面开发三个角度，详细介绍短视频应用在实际开发中的最佳实践，为开发者提供可参考落地的思路。
 
-* [UX设计](#section17797105112306)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考。
-* [工程管理](#section189781175313)：推荐"一多"应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
-* [移动端页面](#section7318163817529)、[电脑端页面](#section1415242321718)、[智慧屏页面](#section67231377369)和[智能穿戴页面](#section259716292206)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
+* [UX设计](#ux设计)：介绍短视频应用的交互逻辑和通用设计要点，供同类短视频应用开发者直接参考
+
+* [工程管理](#工程管理)：推荐"一多"应用采用分层架构，通过清晰的目录结构组织工程，明确各层逻辑。同时，介绍短视频应用适用的架构配置。
+
+* [移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)、[智慧屏页面](#智慧屏页面)和[智能穿戴页面](#智能穿戴页面)：遵循实际应用开发流程，以页面为基本单元，详细讲解各页面在窗口适配、页面开发、交互开发及功能开发方面的设计思路与实现方法。
 
 ## UX设计
 
 短视频应用的UX设计可参考影音娱乐类多设备响应式设计指南的[短视频](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples1-0000001957369849#section286164710457)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Quc4QfaZSOugAsY-v1ZDIg/zh-cn_image_0000002835386553.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A1C739A7D1771E2D3B98C70456C9777283DB15DC0B0CAF21CFDD3DF786A493 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/uBBXmZoORy2QOmi-xESgeg/zh-cn_image_0000002810491814.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD09FABB17F1E69142A37D1B56C437DC6956BBEA5EE57131D30B6731B4E863F)
 
 ## 工程管理
 
@@ -36,7 +38,9 @@
 短视频应用采用分层推荐架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
 * products层：短视频应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑、智慧屏和手表。由于手表、电脑及智慧屏设备的界面布局与其他设备差异较大，因此在products层单独创建名称为"wearable"、"pc"及"tv"的HAP包，分别作为手表、电脑及智慧屏设备的应用入口；而直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板设备上的界面布局整体相似，部分差异可通过"一多"[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建一个名称为"default"的HAP包作为这些设备的应用入口。
+
 * features层：短视频应用包含三个核心业务模块，分别为视频播放页（adaptive_video）、评论区（comment）和个人主页（individual）。在features层中，为各业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相互独立，无依赖关系，便于后续维护与迭代。
+
 * common层：为实现代码复用、减少冗余，在common层创建了一个基础（multishortvideobase）能力HAR包。该包集中存放了公共常量、断点工具、空白页组件、全局封装的导航组件、图文组件及窗口管理工具等需被多个模块共用的基础能力，供其他模块统一调用。
 
 工程结构如下：
@@ -57,9 +61,9 @@
 │               │   │   └── MSVDataModel.ets               // 公共数据模型
 │               │   └── utils
 │               │       ├── AdaptiveImmersion.ets          // 以下为沉浸式相关算法文件
-│               │       ├── ImmersionConstants.ets               
-│               │       ├── ImmersionManager.ets                 
-│               │       ├── ImmersionRules.ets                   
+│               │       ├── ImmersionConstants.ets
+│               │       ├── ImmersionManager.ets
+│               │       ├── ImmersionRules.ets
 │               │       ├── Logger.ets                     // 打印日志
 │               │       ├── WidthBreakpointType.ets        // 断点工具类
 │               │       └── WindowUtil.ets                 // 窗口工具类
@@ -94,7 +98,7 @@
 │           └── main
 │               ├── ets
 │               │   ├── components
-│               │   │   ├── Builders.ets                 
+│               │   │   ├── Builders.ets
 │               │   │   └── Individual.ets                 // 个人作品页
 │               │   ├── model
 │               │   │   └── WorksDataModel.ets             // 个人作品页数据模型
@@ -102,7 +106,7 @@
 │               │   │   ├── IndividualByRouter.ets         // 个人作品页路由
 │               │   │   └── Works.ets                      // 个人作品页作品
 │               │   └── viewmodel
-│               │       ├── IndividualTabsViewModel.ets  // 个人作品页数据
+│               │       ├── IndividualTabsViewModel.ets    // 个人作品页数据
 │               │       └── WorksViewModel.ets             // 作品数据
 │               └── resources                              // 个人作品页资源文件
 └── products                                               // 产品定制层
@@ -110,7 +114,7 @@
     │   └── src
     │       └── main
     │           ├── ets
-    │           │   ├── components           
+    │           │   ├── components
     │           │   │   ├── Builders.ets                   // 公共Builder
     │           │   │   └── SubTabsComponent.ets           // 子页签
     │           │   ├── defaultability
@@ -178,19 +182,23 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口方向 在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下配置orientation属性为follow_desktop，详细信息参考窗口旋转中[其他方向类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation#其他方向类型)的跟随桌面旋转模式。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口沉浸式 根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避让以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
+  在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下配置orientation属性为follow_desktop，详细信息参考窗口旋转中[其他方向类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation#其他方向类型)的跟随桌面旋转模式。
+* 窗口沉浸式
+
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)方案。全屏、分屏和悬浮窗模式的沉浸式通过窗口的[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现。同时需进行动态安全区避以保证显示效果。自由窗口模式下使用窗口的[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)方法传入参数false隐藏标题栏，仅保留右上角三键，使应用页面延展至标题栏区域实现沉浸式效果。
 
 ### 首页
 
 短视频应用首页主要用于快速浏览推送的短视频作品，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4-5个区域，效果图如下：
 
 |横向（/纵向）断点|sm/md|sm/lg|md|lg|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页-推荐页Tab|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uJ0h6Zh8SLeAEZbp3klD8g/zh-cn_image_0000002806946904.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=197DC39CF7499F2D161BA1E3E44510F3E7FC6AC2F4404B85D268329B7E72F919 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/bAOpHOjPRcaKkyBwd96UeQ/zh-cn_image_0000002806946908.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF97E19778A3F983A2C31FDCCD186F259FD65D5EF81242FB930BF3995A7919B7 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g0iXbSqXT6Kluoht__Y21Q/zh-cn_image_0000002835386563.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7283A24ABB25196E3A6F6C6ED4314AA5BE8952E4EDEFC23AA305299B0BE4D6CE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/iJmMHRbIRAm_yk8d9NUr0w/zh-cn_image_0000002835386571.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D62F10ECE6F5149CBCCB277B633A8AE0430CA03EA60EB647ED0DB8E699C4BB "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|首页-推荐页Tab|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/MzfroOVISzaRvVEIJywfZw/zh-cn_image_0000002810651806.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B26C15948F970630A22F05A7A75F1E5946AB1F25A7BBA7A8061EC00B02A9CF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Kja7qeUQTs2w8J8T_0Qmag/zh-cn_image_0000002838651725.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A984FE8485F3115A82B513529724E7E7D894C48698D00A097FC87A177DB167)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wz84pDkJRQWMHP0cy4mPTw/zh-cn_image_0000002838771749.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8756D51ACDE6BCFB0B329CDB142ADD17C763A4B18E8B2BE3857520EE2E295060)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/3_NaenAKTWaiSmg57YlRtQ/zh-cn_image_0000002810491816.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0C2B500AFD2A730B5919DC82FF22941CF995F87EA475151892F70B991EF1D9)|
 
 **界面开发**
 
@@ -209,8 +217,8 @@
 短视频应用评论页主要用于用户互动，将应用评论页相关内容划分为3个区域，效果图如下：
 
 |横向（/纵向）断点|sm/md|sm/lg|md|lg|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|评论页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cxVwRliRSHK9_lfaVivWCQ/zh-cn_image_0000002835546539.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE8C3F18CB3EE40145B02E41EFE769F6D72C44483344B3251EEFBB62D47FC12 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/nTCdrgWuRD6dQ0CksJIdyw/zh-cn_image_0000002806946892.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5DA2FB4DE34929035DC3D8A4601D94DFAB15FBF83DA35072320A636029FA8F1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sqG8jfqdQliXfaHo4bx3cw/zh-cn_image_0000002806946918.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8AA75807393C6E9A66B9ACF2288904415295A5C5B919EF5676B85C5F1E7A4B5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZOT0PIPeQICMfKYNZ07orA/zh-cn_image_0000002835546523.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=49BD2A97A826F9C3A022B8E6BE4C6C1E14D43845FE2F5A17DA19B39CE2A21DA3 "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|评论页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SXh8pu9xRr-wkdZqqYl-Ew/zh-cn_image_0000002810651808.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7322B43222C36477DB487178681352FD12930A5E43CCE5214052A3919D30F8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kUISkcWESzalln2lnDceVg/zh-cn_image_0000002838651727.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=186D0BCC478FD0251894F379AC2F4BBE7360144CF16A4EA9B6C1E410ACD16939)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/7rsZjiMtQzGKFlcaE_0Azw/zh-cn_image_0000002838771751.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62C4D374F8B2CA03A4D594A292711D90E6F96F99D55B80313A78DCF26658CF6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/pjqnnN9TRuyQ5HDtD0w5Wg/zh-cn_image_0000002810491818.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C8C5A990BA49DD05363300910731CE3B5E2D7BAC7F2980B1405F2A8DA0C05C)|
 
 **界面开发**
 
@@ -227,9 +235,9 @@
 个人作品页主要用于展示作者的获赞、关注、作品量、朋友、个人简介及发布过的作品等信息。根据功能设计，个人作品页相关内容划分为2-3个区域，效果图如下：
 
 |横向（/纵向）断点|sm/md|sm/lg|md|lg|
-|:-----------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|个人作品页-切换页签进入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a7Xa4mCLTaqkEz9L097Rlg/zh-cn_image_0000002835546545.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1784FB0B0646633C220FF14969DFBA3B5E958D8D07ECE03546CB873F655160 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zK6bt0LtTyiH0Vpkn8T0Nw/zh-cn_image_0000002807106820.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2640EFF2BA2ADE530E8A99CAAEB3D077F3687BEE582C5F71D05D5E1936F742E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/yxghouRJRYOE4Fea3fPuPA/zh-cn_image_0000002835386545.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E97EEA95747655D58E1C7F6D32A3CA19712519ECB53EE2453381B5F50BE3F1C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/0t3OkCq1SvSYF0z1UdKOww/zh-cn_image_0000002807106814.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA384D21E8FCA9E1E88F0E636328471CC75D176CC1413388B239C5FD759600E "单击放大")|
-|个人作品页-点击头像进入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a7Xa4mCLTaqkEz9L097Rlg/zh-cn_image_0000002835546545.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1784FB0B0646633C220FF14969DFBA3B5E958D8D07ECE03546CB873F655160 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zK6bt0LtTyiH0Vpkn8T0Nw/zh-cn_image_0000002807106820.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2640EFF2BA2ADE530E8A99CAAEB3D077F3687BEE582C5F71D05D5E1936F742E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/5qjWxIsYSSOYhzvnjnEfPw/zh-cn_image_0000002806946896.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=86D4A977A9B16F0A514FCFFE34523DADE802BB2D06A6412CCE0AD9E4648DBABA "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/h7ZvcrIxSQGSLEm0WsO8JA/zh-cn_image_0000002835386569.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B8F696F77EA821AD07FED1E3351BE2F7ED8EBEE72F39CE2921DA9F88CEC88A "单击放大")|
+|:-----------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|个人作品页-切换页签进入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5gwfeGUDTR2OuHl8qyKylQ/zh-cn_image_0000002810651810.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=59795329AD7DB490719197FE235D7B540F80D1F179D1A81435C9A11FA45B0432)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/KOfXWTdASxSDiK3EalKCqQ/zh-cn_image_0000002838651729.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB915A00715CA7F6390461E6013F87F66867D64CD7E0DF1B627758AA5352537)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/TLs_kI4VTJeDARYkT1oVpg/zh-cn_image_0000002838771753.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=766102BA5C2B3B63EF6BFE6795B638259232AF505ACB9A19FCF5D92B42FEF502)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/tRKfogBnRIC0SL71HWbqow/zh-cn_image_0000002810491820.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6090505B2CDACB23E617FD909751BC609B90C84E954F42BBDDAED05B01A5819)|
+|个人作品页-点击头像进入|同上|同上|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/h0GTGQr3Ryq__FJvBNkv6g/zh-cn_image_0000002810651812.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEC7606D90759B6DE2D60E3E3F8C45D83D4164833BF4321619DB6C20BAB4251)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ftn1pK8kRaq8ET2dbkpWqQ/zh-cn_image_0000002838651731.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2793F284BE551639EF7C1E16A85A8A51F90A024AA26C1E382BFA05587A641EBC)|
 
 **界面开发**
 
@@ -253,7 +261,7 @@
 
 短视频应用首页主要为推荐精品短视频。根据功能设计，将应用首页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IGz5wg6VSOqWy6oiZkmv8w/zh-cn_image_0000002807106810.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5268DBEB26BBC6FE9B5D5B9BF325DC2131A3FE1A48A8793C30EF680B86FE35A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/SU7vjmdORm-K1VJHC818uA/zh-cn_image_0000002838771755.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2E3E9FAB67C8C24FA9BE685ABA4EA281F592E80E16ADCF746A1511FFECC7047)
 
 **界面开发**
 
@@ -263,7 +271,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|短视频播放区|复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。|
+|1|短视频播放区|复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。|
 |2|搜索框|使用[Search](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-search)组件固定在右侧实现搜索框。|
 |3|信息区及交互区|使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。|
 |4|音乐区|使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。|
@@ -281,7 +289,7 @@
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/v6mzjyudSzup2iJT83QhDg/zh-cn_image_0000002806946914.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=496A0A14899DC38A63E4857B0628E06AB9B03679DE219F846612D06BE16C3CBE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/M-U4aQaVS7SjDpCAxeK_lQ/zh-cn_image_0000002810491822.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F8D084DFB4AE8603978BDFC998BA67832A6511D62EE6B611BDD8A6D26635C2)
 
 **界面开发**
 
@@ -289,7 +297,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|短视频播放区|复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。|
+|1|短视频播放区|复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。|
 |2|顶部页签及搜索框|使用repeat循环渲染及[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#image-1)组件实现，搜索框固定在左侧，导航栏固定居中显示。|
 |3|信息区及交互区|使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧头像、点赞、评论及分享交互区。|
 |4|音乐区|使用基础容器组件[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)及[Progress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-progress)组件实现，宽度设置100%，自动横向撑满全屏。|
@@ -306,7 +314,7 @@
 
 短视频应用首页主要推荐精选视频，满足用户观看需求。根据功能设计，将应用首页相关内容划分为4个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Eg_73MPJRKK4wzhtyHjCVg/zh-cn_image_0000002835386559.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EF2DA75DACCCB0054C95F577A0E2BC1100785B5042EBE8A5AD25721D8337F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/VDIudaHgTYqJm7DcgFlNPw/zh-cn_image_0000002810651814.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=919D4E73BB5EC530DCCDEBEB6D6003E02FB43E5314E7726A425E6F3DBE7CBCEB)
 
 **界面开发**
 
@@ -314,7 +322,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|短视频播放区|复用移动端界面，可参考移动端[首页](#section109591922155720)界面开发章节。|
+|1|短视频播放区|复用移动端界面，可参考移动端[首页](#窗口适配)界面开发章节。|
 |2|顶部页签|使用[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件，导航栏固定居中显示。|
 |3|信息区及交互区|使用基础容器组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)及[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)嵌套组合，配合基础组件实现左侧作者及视频简介，右侧点赞及评论交互区。|
 |4|底部页签|使用[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件，导航栏固定居中显示。|

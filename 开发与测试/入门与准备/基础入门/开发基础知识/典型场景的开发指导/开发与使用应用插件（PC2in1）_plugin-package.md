@@ -22,7 +22,7 @@
 
 1. 插件包本质上是动态共享包HSP，参考[创建HSP模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hsp#section79378499185)在工程中创建插件模块plugin。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/zmucJf6wQq2GASFdT7LYWA/zh-cn_image_0000002834384157.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84B2CD1985DB97FE62981FB304AD223AB1C2B3BC9F382ABC830711EAACC003C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/SBW5-ynZQQ-sLdPFDEuBTw/zh-cn_image_0000002838482867.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=9295715F38CF1FA5DD663D9AE31C3C1AEDB7E0A332C467A6D906659BEDA24C30)
 2. 在[app.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)中配置bundleType字段为appPlugin，该字段表示当前包为应用的插件包，bundleName为插件的包名。
 
    ```JSON5
@@ -42,16 +42,16 @@
 
 3. 选择DevEco Studio菜单栏中的File > Project Structure，在Signing Configs页面勾选Automatically generate signature。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/irI8CLROSBmsuAMGmGbpcA/zh-cn_image_0000002805984466.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B474CA4CF866E97FD048AB6999849C4C829E7E92C32B3D5079179E987115E975)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/l-n55jhIS8yTMYNIUgKZ1g/zh-cn_image_0000002810362940.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA921A0F175D96ED45AFF0D6093A5623796CCA7844BB78AEE01179E839EC946A)
 
 ### 编译打包
 
 1. 选中工程目录中插件模块的文件目录，通过DevEco Studio菜单栏的Build > Make Module ${libraryName}进行编译构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/a9UClSdHRo67GjmVCHzGrA/zh-cn_image_0000002834464153.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3002440128F6615308354D4D036076E0BB12B1A4028E4642FF95876AFE29873)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/9csKS3xASe-GQwWyDoUjUQ/zh-cn_image_0000002838522839.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDA773BE324B760E12D298F560D377147D3431110E1BDB5F4D3A8BAED07DEAE1)
 2. 编译完成后，会在工程目录中生成对应的产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/efy0rIuJR4Gu3iAbmiNaog/zh-cn_image_0000002806144400.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=D479BFB909B5EC299EEF6823756D34A8D977DF6C2514A52B5B9AD3EC8CC8B48B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/vpZDmghyRhyFe1eWE99ZUA/zh-cn_image_0000002810522934.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ED83F4BE0144382119297183BD6DCFB7EB8491A426741D1B56EB0A8A1448B54)
 
 ## 使用应用插件
 

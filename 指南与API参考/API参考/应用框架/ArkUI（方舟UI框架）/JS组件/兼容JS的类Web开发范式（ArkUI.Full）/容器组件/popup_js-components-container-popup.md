@@ -45,8 +45,8 @@
 除支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
 |名称|类型|默认值|必填|描述|
-|:---------|:------|:--|:-|:--------------|
-|mask-color|<color>|-|否|遮罩层的颜色，默认值为全透明。|
+|:---------|:------|:----------|:-|:--------------|
+|mask-color|<color>|transparent|否|遮罩层的颜色，默认值为全透明。|
 
 > 说明
 >
@@ -140,5 +140,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fR4Q0p-XQUy0F-cYze-l8A/zh-cn_image_0000002834467553.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=58597C663F1A65CA9AB84D82C0957EAF6468B8791D825D7CE3F5D2D08F468698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fph9db8FSIKUoszExnlq1g/zh-cn_image_0000002810526322.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7BC2F28F4E0BDE009541A996BCAD19C909CFA4223F5A7B5A5608F9F786F03E4)
 

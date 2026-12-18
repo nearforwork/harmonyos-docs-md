@@ -74,5 +74,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/4wC3QZKnQUeal5fDbKowGw/zh-cn_image_0000002806145634.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27123D6715777065A00C8D4B5B669234528522E94CE28A612FA1289B6B24221)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/d2aD2OwLRTOcqh0uaKpJGw/zh-cn_image_0000002838484105.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=947A639037AFC654A8B5C3CA0BB80763C99E7AED704B52C650D56C6416960149)
 

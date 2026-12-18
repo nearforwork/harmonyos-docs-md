@@ -75,7 +75,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
 
 **图1：ROI坐标和最大允许面积占比示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pVMEfBtUQq-hljjS45xoeA/zh-cn_image_0000002834385663.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=362847849A9D2DC16BC8F63949D5C00B7355CF88FDC00F74A54750713D3B894E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0o1LHTibQGOWQY1LretywQ/zh-cn_image_0000002810364448.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFBC19D624C7954132753C015EE96B0CD6E6DB91729E5D885680F9B4DB7A1921)
 
 ## 生效机制说明
 
@@ -116,7 +116,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
 **图2：NativeBuffer元数据接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/hBVmSXvHRcKfOENinhZ-VA/zh-cn_image_0000002805985972.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E4EB660C97439C17FE1268320DC72779FF0E0AFD4DA345FE9D84E88AAA1B25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/JvqmUXY4TPqV1BXivkig6Q/zh-cn_image_0000002838524345.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94B0B335FD967BA81ABB70D83E825C1F046E2C96EC22054703F37B59B859197)
 
 详细开发步骤如下：
 
@@ -172,35 +172,36 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
    提取的ROI原始字符串包含区域坐标信息，开发者需要通过OH_VideoMetadata_GetRoiCount、OH_VideoMetadata_ParseRoiString和OH_VideoMetadata_AppendRoiString接口解析原始ROI并追加DeltaQP参数，生成完整的ROI配置字符串（如"100,50-300,200=dqp:-6"）。
 
-       if (currentRoiStr.empty()) {
-           return "";
-       }
-       uint32_t roiCount = 0;
-       OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
-       if (roiRet != AV_ERR_OK || roiCount == 0) {
-           return "";
-       }
-       std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
-       uint32_t actualCount = 0;
-       roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
-                                                roiCount, &actualCount);
-       if (roiRet != AV_ERR_OK || actualCount == 0) {
-           return "";
-       }
-       char *assembledStr = nullptr;
-       for (uint32_t i = 0; i < actualCount; i++) {
-           if (parsedFormats[i] != nullptr) {
-               OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
-                   ROI_DELTA_QP);
-               OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
-               OH_AVFormat_Destroy(parsedFormats[i]);
-               parsedFormats[i] = nullptr;
+       std::string RenderThread::AssembleRoiString(const std::string &currentRoiStr)
+       {
+           if (currentRoiStr.empty()) {
+               return ";";
            }
-       }
-       std::string result;
-       if (assembledStr != nullptr) {
-           result = std::string(assembledStr);
+           uint32_t roiCount = 0;
+           OH_AVErrCode roiRet = OH_VideoMetadata_GetRoiCount(currentRoiStr.c_str(), &roiCount);
+           if (roiRet != AV_ERR_OK || roiCount == 0) {
+               return ";";
+           }
+           std::vector<OH_AVFormat*> parsedFormats(roiCount, nullptr);
+           uint32_t actualCount = 0;
+           roiRet = OH_VideoMetadata_ParseRoiString(currentRoiStr.c_str(), parsedFormats.data(),
+                                                    roiCount, &actualCount);
+           if (roiRet != AV_ERR_OK || actualCount == 0) {
+               return ";";
+           }
+           char *assembledStr = nullptr;
+           for (uint32_t i = 0; i < actualCount; i++) {
+               if (parsedFormats[i] != nullptr) {
+                   OH_AVFormat_SetIntValue(parsedFormats[i], OH_MD_KEY_VIDEO_METADATA_ROI_DELTA_QP,
+                       ROI_DELTA_QP);
+                   OH_VideoMetadata_AppendRoiString(&assembledStr, parsedFormats[i]);
+                   OH_AVFormat_Destroy(parsedFormats[i]);
+                   parsedFormats[i] = nullptr;
+               }
+           }
+           std::string result = assembledStr != nullptr ? assembledStr : ";";
            free(assembledStr);
+           return result;
        }
 
    > 说明
@@ -228,7 +229,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
    > 说明
    >
-   > 当相机帧未检测到ROI区域时，assembledRoiStr为空字符串。方式一不支持空字符串，需写入无位置信息的字符串（如"Clear"或";"）。具体参考[生效机制说明](#生效机制说明)。
+   > 当未能组装出有效ROI配置时，AssembleRoiString返回";"。将该值写入当前帧的NativeBuffer元数据后，编码器对该帧进行普通编码。具体参考[生效机制说明](#生效机制说明)。
 5. 将Buffer提交给编码器并释放资源。
 
    ROI配置完成后，通过OH_NativeWindow_NativeWindowFlushBuffer将预览Buffer和编码器Buffer提交，并释放相机帧资源。
@@ -262,7 +263,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
 **图3：编码输入参数回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UvRrXHATSMy4xX4RSMFfdw/zh-cn_image_0000002834465655.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=24DE76AB64F4FC0281906C51A9E52AECECDB602EA296B6E9B27729EEB7DC79A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/EXHjXRebQKG1dhvPiCjmAw/zh-cn_image_0000002810524444.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=479420D10D03C15886B67474A84AE917E52C314D857388BFC491579277052E20)
 
 详细开发步骤如下：
 
@@ -362,7 +363,7 @@ Buffer模式下，视频帧通过OH_VideoEncoder_PushInputBuffer送入编码器�
 
 **图4：编码输入Buffer回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eeuSbEtuQbO2_kOlkW2M8Q/zh-cn_image_0000002806145906.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F647BE375C1E5259EE18B314A51B3FB120D81DA4D5012D4CDABEC8BB3E28E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/p53ZXEwAQ2W9TGNp0KPV1Q/zh-cn_image_0000002838484377.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=15EE3D271D6BF8481EA33EA062E3B670D890F3468A5E004602AC4990CA71ECAB)
 
 详细开发步骤如下：
 

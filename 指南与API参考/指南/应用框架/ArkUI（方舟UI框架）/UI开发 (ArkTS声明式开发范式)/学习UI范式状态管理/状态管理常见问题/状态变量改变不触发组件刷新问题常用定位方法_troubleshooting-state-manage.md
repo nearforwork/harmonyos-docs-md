@@ -68,7 +68,7 @@ message set after Welcome
 在下面的示例中，开发者对this.inner.value的赋值无法触发Text(`Child: inner value: ${this.inner.value}`)组件的刷新，在遇到这个问题时，应该从以下方面排查当前赋值操作是否是可被观察。
 
 * [@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)的监听函数是否执行。
-* 如果状态变量为复杂类型且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-gettarget)来判断当前变量是否可观察。
+* 如果状态变量为对象类型或内置类型（Array、Map、Set、Date）且需要观察其属性的赋值变化，开发者还可以通过[getTarget](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-gettarget)来判断当前变量是否可观察。
 * 使用DevEco Studio的Profiler工具观察此次赋值是否有状态变量变化的上报，具体使用方法见[状态管理Profiler调优能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#状态管理profiler调优能力)。
 
 ```TypeScript
@@ -135,7 +135,7 @@ struct Child {
 
 * ArkUI State泳道没有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/JhOO0p75TqqLGv26t2qduA/zh-cn_image_0000002806144730.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=581878B182BBDDD0025191393B9438B1C06BAF4AF55AA10EDBE693394D895A28)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/G-O7WMnvQWCoURHUATXMag/zh-cn_image_0000002810523264.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=58878C75D03B2AFCBD9F59F7A42D62631D758CD4D93B8E12E2D7B88B84BDE91F)
 
 需要注意，并非所有的类对象都需要被@Observed装饰。[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)装饰器会默认对复杂对象包装第一层代理，而对嵌套对象，则需要在内层对象的类声明上增加@Observed装饰。
 
@@ -204,7 +204,7 @@ struct InnerDisplay {
 
 * ArkUI State泳道有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ez7ELkhrQKmPPTmaBgLnZw/zh-cn_image_0000002834384489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=330A20D6D1D6814BC12BD90071F2C7C4758FBF795D5AA815629D8CBF9C18A5F6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XLWcUO9JSk2CpcrfEcvpAw/zh-cn_image_0000002838483197.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E9F49ACAF0C90E01CC31463ABAAA4100C6B504937BCAA7ABEBC4C97D4B6E94)
 
 **状态管理V2**
 
@@ -271,7 +271,7 @@ struct ObservabilityV2Page {
 
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/gTXtkd46QESj65x7VZPp8Q/zh-cn_image_0000002805984796.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4650309ED4A718F7DDEFBE55FE04C3D3E9B783C2030AEBE8083CDA0C6C885607)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/KVy4cqzEQMqGLYdCxJnzaw/zh-cn_image_0000002810363270.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2111FD6B87A5E431505B6DA029083AADA64DC249F8D793BB7B270496A6D54F)
 
 ### 第四步：数据源和被同步的对象是否有关联关系
 

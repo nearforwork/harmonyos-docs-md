@@ -4,7 +4,7 @@
 
 打开应用，点击搜索，输入框没有光标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/a0KT0iOPSuS4wXdOVmvlLg/zh-cn_image_0000002658852643.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBB6BFCE223A2D568359813A059C3FBDBC69CCDEBF834F7025709AFEE148007 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/a0KT0iOPSuS4wXdOVmvlLg/zh-cn_image_0000002658852643.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=423C924A5C661F87A09575C6E7424F83A73FEB7653E59919F610357621BDC7B1 "点击放大")
 
 ## 背景知识
 
@@ -24,7 +24,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5_n0Gn7FSDWzVTmpmKX-Vg/zh-cn_image_0000002628773280.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DED743489B8481CC24614B96BC7FB14F0896E50CCE217D673D4ADA07573A142 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5_n0Gn7FSDWzVTmpmKX-Vg/zh-cn_image_0000002628773280.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0905F3AFA8467AF9BFEF7A6D69010F5ECD0F8F5C45C80444A8A1A456C60F5FB9 "点击放大")
 
 2. 全局搜索caretColor，排查输入框光标颜色设置。
    * 颜色设置为#0C000000，与搜索框背景色一致。
@@ -119,5 +119,5 @@ struct TextInputCaretColor {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/01_F-g-FTRCvRZo5fVeRWg/zh-cn_image_0000002628613386.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F4C2348B1359C4E62EC178DD2C5060201856CB7825A7490A8514A796E6BEF9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/01_F-g-FTRCvRZo5fVeRWg/zh-cn_image_0000002628613386.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D5660DAC6202F79AE9B9AB9A1F283625EE48FDA5E2BE8152BA9363B33640D6 "点击放大")
 

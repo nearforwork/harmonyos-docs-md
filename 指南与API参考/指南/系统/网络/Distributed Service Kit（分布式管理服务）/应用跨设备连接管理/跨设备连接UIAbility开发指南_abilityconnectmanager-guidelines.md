@@ -29,13 +29,15 @@
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/xt65TXJXR3WOcAVZ7-tX3A/zh-cn_image_0000002834465489.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=48790F064A9260CDDA69C6D6E0DAE911446EA428D024F4796871F410D95EA202)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ccW8-PfIQ9uGHqdFAasGog/zh-cn_image_0000002810524278.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F3511658B3CDFE22A6F70A15C005253215A50243C6D1AE2C6353A4B7458F66)
 
 ### 约束与限制
 
 * 仅限于API version 18及以上版本设备。
 
 * 双端设备登录同账号的场景下，支持相同或不同bundleName的应用间协同；非同账号场景下，系统侧会校验应用AppID，仅支持相同AppID的应用间协同。
+
+* 从Phone等设备向Car设备发起协同连接时，默认连接Car设备中控屏所在用户空间的应用，不支持指定副驾屏、后排屏等其它用户空间的应用作为协同连接目标。
 
 * 业务协同完毕后需及时结束协同状态。为了系统的安全和资源合理利用考虑，未申请长时任务的应用，在锁屏或退至后台5秒以上，会被结束掉协同生命周期。
 

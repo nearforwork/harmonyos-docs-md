@@ -6,7 +6,7 @@ Car Kit（车服务）为开发者提供一套便捷接入出行服务的能力�
 
 从API版本26.0.1开始，新增车辆控制能力，该能力支持在车载环境中控制氛围灯，以及获取方向盘转角、车辆底盘状态和燃油系统状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/W4ns56tVTNuDhVTMGJHang/zh-cn_image_0000002834465551.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BCA2732E0CBA50AF56E18C922087974A97A0B69C0559B454F2353F8A64DA4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h51b76CpS4WqZ46vU5wE2A/zh-cn_image_0000002810524340.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FF167D7EB5B7487CFAC7D7E7AA313C369727F9B4932FB7275C2F873C3C12E01)
 
 ## 场景介绍
 
@@ -60,7 +60,7 @@ Car Kit为华为手机用户提供驾驶鸿蒙智行车辆的出行场景和驾�
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0SxkxXyTRcasXJ48BJe_Pw/zh-cn_image_0000002806145802.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C56FCD80819FFC3B0F1E5DBFF96E7C52DE89CDA4EF08FB56D79D8337BC99671B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0EpWkE7wRYypO33Ot0iT8Q/zh-cn_image_0000002838484273.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50D799E098CC175ACE17394E697F7E1C907B14772102310136F5DF4C9A987C8)
 
 Car Kit处于HarmonyOS的框架层，作为生态应用和系统应用之间的桥梁。
 

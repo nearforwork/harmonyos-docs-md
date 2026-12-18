@@ -71,7 +71,7 @@ struct ScalingComponent {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/82t5OFMQQ9GlMxudISA9vQ/zh-cn_image_0000002795322703.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEEBDB5B6AB7AD79F66456D3D582829E0DC40D96930685F969AC8020DF7508E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/82t5OFMQQ9GlMxudISA9vQ/zh-cn_image_0000002795322703.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=68591830DFBE13812F1710761D009428322833FB65F646CF7506F31DF02B2AC5 "点击放大")
 
 **Q：在List组件中，如何实现下拉刷新和上拉加载的功能？**
 

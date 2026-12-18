@@ -404,10 +404,10 @@ offSuperPrivacyModeOrPolicyChange(callback?: Callback<SuperPrivacyPolicyInfo>): 
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-superprivacy)。
 
 |错误码ID|错误信息|
-|:---------|:--------------------------------------------|
+|:---------|:-------------------------|
 |1006200001|General error.|
 |1006200002|Internal error.|
-|1006200005|Super Privacy is not supported by the device.|
+|1006200005|Not support super privacy.|
 
 **示例：**
 

@@ -24,7 +24,7 @@
 
 * **接口URL：** https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/app
 
-  说明：元服务预下单接口请使用[https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/fa](https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/fa)
+  说明：元服务预下单接口请使用https://petalpay-developer.cloud.huawei.com.cn/api/v2/partner/combined/preorder/create/fa
 * **数据格式：**
 
   请求消息：Content-Type: application/json
@@ -60,7 +60,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 POST /api/v2/partner/combined/preorder/create/app HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":1684117602555,"authId":"120291744647139***","headerSign":"u+H1Oe3fXV9mGCES89XA7tSjp8+TELY******************Yaq1jDH/+VmefC29ZXpK54c5DwKJH7rMv6SB******************N1jKg/lOG7eAFfwjEWJu5JyvY5KunSeE6DiKs=","bodySign":"yWDtXOBqDoItPgHmF57L6U5G7F/LhsILChu8YSp******************xPAHE0TIkTxHMcUWx7N6405QrcBimTcTN7pBpFA7pvFexUasPj10******************vta6J5UxIUmAp+wGdV/juGEvQ="}
@@ -111,7 +111,7 @@ Accept: application/json
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

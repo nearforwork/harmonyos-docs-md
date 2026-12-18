@@ -10,7 +10,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 排查流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AHXflNB6T16RElodnRLEjw/zh-cn_image_0000002807782738.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FBDB76B7332B27A1AE8BA03388A049BDD6E49D26F7AB3633B38E6F09B3110F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/PpaA2rX2Sje8Xe0LAR2VxQ/zh-cn_image_0000002810391322.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=086B673B9916C8FE0961B7B9919A61927BFC405A99C02FD92863B046A1498F33)
 
 **排查步骤**
 
@@ -30,7 +30,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 故障分析表格会将相同根因类型的故障聚类并排序。表格会展示故障模块、发生次数（占比）、影响设备数（占比）等关键信息，开发者可以通过发生占比和故障模块结合业务实际情况找出高优先级的问题，并在问题状态和优先级这一栏做出标记，解决高优先级的问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/tT2Ho77bR-mPfHMWBFbvYw/zh-cn_image_0000002835662739.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3A652597230FD8B34746EA9CCD19DA1005001427DB95CE7F71E7751900170D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/BocdYPLUSZSLYaJg6EYBBw/zh-cn_image_0000002810551330.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B5D3E465CD2F056FCB762D3EB1AF3425A3561663891605DDD51F9E6BA1FED5)
 
 关键指标说明如下：
 
@@ -50,25 +50,25 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 故障详情页面可以通过证据链和现场数据进一步深入分析泄漏的原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/rR76iTwJTTKRDZsv1DcMYA/zh-cn_image_0000002835942741.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBA4C0BA836BA06DCFA66F214E6B11B651A62EAB6DCA900974B4EE2F14B1ECA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/tE6lBiftQaSTk_6tFASu_A/zh-cn_image_0000002838551249.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=833358A56F5BA42A2F453A7CF7B22B7587A1B97E3778A92E8EFDD59143F3F218)
 
 **证据链**
 
 证据链表格根据泄漏类型的大小，可以查看主泄漏对象和次泄漏对象，以及对象泄漏大小的占比。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/6UwOEeuhT1a35m_fq9SOKw/zh-cn_image_0000002807502748.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C12BC639705EC8E45AEDB421D2CD916C7714A5E87D6B1DF12D6372231190CB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vNS1g4TMQXCwxv-lev7vxw/zh-cn_image_0000002838551251.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C867EA1A023B8DD6BF0BE3038E572148B2363E426D5A420B21BB966B0B2971)
 
 **持有链分布**
 
 通过持有链可以查看各泄漏对象及其持有情况。一般来说应该从根节点入手，分析是否可以释放掉持有的子对象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nYASbSe1TGSgYIdvrnZbrw/zh-cn_image_0000002807782740.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=987189FB964947DA3976D060FCF2C17118AEB45CE9A565C5D3D04882D6DBE515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BjGJFiPeQ9qVOEF1nxaWaA/zh-cn_image_0000002838551263.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B823611F81B0DC8B2F96CDBBF5365F9403C71F832D2ED9EBEC0D278A1E2DD8E5)
 
 **现场数据分析**
 
 现场数据是堆快照中TOP10的相同最短引用链的聚合情况。开发者可以通过现场快照分析最短引用链，也可以下载日志，结合日志进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/PfZC1QDMQoeIB7gWecpzpQ/zh-cn_image_0000002835662741.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=932FF9315A747FD3E9B3A10DA985A1F8B035129D44444AB3B48574717B6F58DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cMjiauQkSCqoK07NOwWmwQ/zh-cn_image_0000002810551346.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=73930D4076123BB242953A571DD67E0F95D25A5906770A084C7FA8547A882F8B)
 
 关键指标说明：
 
@@ -94,15 +94,15 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 可以在故障预警平台的告警规则页面新建告警。根据实际的业务情况，选择合适监控时段、监控频率、告警触发条件以及其他告警指标，其中ArkTS泄漏对应的指标类型为MEMORY_LEAK。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/IrACzGlNQ0iLzON8auaetw/zh-cn_image_0000002835942743.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD382A159FE67924790D40EB6660C279022F33FE2B97D2C3BDDED90DFDB540F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/YODdVHelQwipVJbSQdTgow/zh-cn_image_0000002810391336.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6961FB1C65B17B2BFFE777DA9AB1620E4AE25E04B78CE0546126C6F43C57F2AC)
 
 创建告警之后，后台会开始收集数据。当泄漏达到告警阈值后，会触发故障预警。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/KTiriJsWRg6sRjhsjLKdUA/zh-cn_image_0000002807502750.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76F50F8BD6ED465425DB19E08FAAB9C8536B12AAA1D86043432A1C4020A8B66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/2TuvsfrNRy-2cHL-QNRq_w/zh-cn_image_0000002810391328.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0242DF87019B5C8ED2AE5DCACD38826013A06A20856926BC5B9A5BAA8E04AB14)
 
 通过操作查看选项可以跳转到故障指标页面查看故障详情。也可以在故障分析页面通过泄漏类型、应用版本等相关信息筛选出对应的泄漏信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/U_0CSes8QFmioF5mpllT1g/zh-cn_image_0000002807782742.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB179847D4CDD97B0A76AE6ECC0078DBE25F8FEAA92079B2E61F6E6172E53D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/aKqMZY8MQPyqQHonqylZUA/zh-cn_image_0000002810551338.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B2EE7E244668CD8D74B36311BB7D7E9FC607F21EA5E32F4BF00D5BA635E892)
 
 ### 问题查看与聚类
 
@@ -116,15 +116,15 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
   1.通过故障预警的指引，在故障分析页面筛选出JS_LEAK的泄漏类型。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/VHeIrNf_Qx6LgMW3pCgTiw/zh-cn_image_0000002835662743.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAEE60BCC47783B17DE37625C5EF0E373ED92A0417C6A5657A91A726B72ACED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fOhMTj4pQdCwZCq4q22Jkg/zh-cn_image_0000002810391326.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=69E427B76245FC8BB5474D21DBB2C427328486EFAB54A30110D9241CF69F4A7F)
 
   2.开发者需要关注页面的故障模块、发生次数和最大泄漏数量。如果泄漏对象是开发者自定义对象，可以通过故障模块，确认自定义对象的位置，进一步缩小排查范围。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/-rWGcLHnQYy0zmgHcTtLBQ/zh-cn_image_0000002835942745.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB0BE6A1C21DE1DE32F1356F465D89251A0EF5007FBDE7D0305070FB09FD75D4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/w914F6tZRIWL8p0jIvWzzg/zh-cn_image_0000002810391332.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B52170748405CA8A9FECEED14926DE4E85B6EED2D5C9B4DD76B0E8D6E1F7F1BC)
 
   3.开发者可在问题状态、优先级、问题备注内填写信息，结合故障模块、异常发生占比与实际业务场景，筛选高优先级问题并完成标注。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/PoeCQXHxSj6Tb6sFt1tZtw/zh-cn_image_0000002807502752.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4309B78EABA9C801523CD5A91042009538D2E122D7E32FB9D45EA1C624A3E181)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ThiihtMNQGyiabve-ash9A/zh-cn_image_0000002810391324.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CD860CB8C12500FCBD50127EB669B45397985B4009B7A0EF3C8F624153966C)
 
   4.点击操作列的查看按钮，即可查看泄漏对象完整故障详情，进一步确认泄漏对象。
 * TOP ArkTS泄漏对象聚合
@@ -133,7 +133,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
   当泄漏的对象为开发者自定义对象时，对象信息会显示出对应的对象名称，开发者可以通过名称找到业务代码中泄漏的对象，并优化相关代码。点击查看按钮可以查看当前泄漏对象故障详情，进一步确认泄漏对象。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ay7otwByRzOV3R5Dp080aQ/zh-cn_image_0000002807782744.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B9862BE4518C427ECDF4D991444E494B4375AD0BB57A83BD1DA0D62E2AB5DD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DIHSlPPfQC2XHwde0PZgCQ/zh-cn_image_0000002810551336.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C79FAD728C439E8386071EDFFF30A84D66E01CB8752BB3CB0EE346D445E39ED)
 
 ### 根因定位与分析
 
@@ -141,7 +141,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 **证据链分析**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YlcgFksxTZWZ_9e8SbHXow/zh-cn_image_0000002835662745.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA935EBB00A4C827108E00664F76A95D1CDFD7959DA2438ECAD3D78D102D82A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/rB64T00cSkagkpiEBYl0QA/zh-cn_image_0000002810391330.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=400120294CDE94DA4262E9184DA0BDED5C705EA99F096DF41AD7D4A5E3421801)
 
 * 主泄漏对象：泄漏问题中Retained Size占比最大的对象，主泄漏对象展示了泄漏对象的名称、Retained Size的大小、占总Retained Size的百分比以及存在实例个数。
 
@@ -155,13 +155,13 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 以下是堆快照中TOP10的相同最短引用链的聚合情况，如果证据链中的泄漏信息不足以支持定位，可以查看最短引用链进一步分析。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/TCQFhwe3RL23LgRcf2TR7Q/zh-cn_image_0000002835942747.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C836EB1A4271EE58A2F8E519E6E4249BEF0CADA11F452C49ED2B0B9A24E4C625)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pnWWa9PHSuWzzM6aWYBoFw/zh-cn_image_0000002838551257.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DC0F3D422438D3FAA39F70FF9CE540979F2230D91E92E70F45FA90DEF49D77)
 
 **下钻分析**
 
 下钻分析是指从宏观汇总数据，逐层点进来看更细的明细数据，用来定位问题、找到原因。平台会根据当前问题的故障特征ID，进行筛选，并展示应用版本TOP5、系统版本TOP5、设备型号TOP5这三个维度的信息，帮助开发者进一步缩小版本排查范围。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/bDMxTYATRu2IlocTybvrcA/zh-cn_image_0000002807502754.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E02CA5569579B82CFA7B4CDE96BF922BC4423353666156F084284AC1CC05B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/lnaiXQ0pQfSudbhBtP9fdw/zh-cn_image_0000002838551265.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=108D4CFE9B5BE7B2BB00BEF6917054F92D0640749A3BBF5437BA253105A6B383)
 
 ### 修复建议验证与闭环
 
@@ -171,7 +171,7 @@ ArkTS泄漏是应用性能优化的重要问题，本文介绍在运维态下如
 
 一般来说，开发者需要根据引用链尝试定位并断开应用侧的引用链路，释放对应的可疑泄漏对象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8QcfVKo3QXaF84YID2Gddw/zh-cn_image_0000002807782746.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AE4FD9309EEB3E1993DFAA4096A669235AE406E885983AE98CD189B7BCFD7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TFURjf83SbChpvqIlGvFuQ/zh-cn_image_0000002810551332.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1647B090EBE60A819EF827E7F4FDA124BA09B2B43E0AFB7AB2A5C8971548BF86)
 
 如需修改global handle，请参考[开发态快速定位ArkTS泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-leak-in-develop)。
 
@@ -199,7 +199,7 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer 插件。在Dev
 
 打开DevEco Studio后，在Tool Windows栏的Operation Analyzer进入平台，点击后根据包名选择应用，再点击资源泄漏（Resource Leak）即可查看该类故障相关数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/DdhuMzIBRkOqgoPwDdrwRA/zh-cn_image_0000002835662747.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72C5D46FC2BAA5E756DC43F912316091BA5A203435841C8544E92208DFEA0A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/sKoDoD_sRSae-HcP1ZONuw/zh-cn_image_0000002838671263.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B781146A1D8277A10FBC98B73F7E02AD32FCBC4837A21E857ED8F9569C791D)
 
 ### 问题分析
 
@@ -207,11 +207,11 @@ Operation Analyzer平台是指DevEco Studio的Operation Analyzer 插件。在Dev
 
 数据和流程同[根因定位与分析](#根因定位与分析)流程一致，开发者可查看故障分析与修复建议以排查问题，具体操作步骤如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/f9d-ELjeQ0mOJjJOjwM_nQ/zh-cn_image_0000002835942749.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A09E91A27668475E0FEA8F7D3CE1435CCB9C3780225C0C32136C59B4871623)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NWDN1quWSE-GQvKtyjGvSA/zh-cn_image_0000002838551253.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F58D514B9A049E0086E929683EAEA9801DBF460CB140719846EFCE85E27A9AB)
 
 **分析现场数据**
 
 数据和流程同[根因定位与分析](#根因定位与分析)流程一致，具体操作步骤如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/c5WrGhNYSuO4rVEk8SSB8w/zh-cn_image_0000002807502756.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=57AC91439358D80E39F0C5FFB9BF91EACAF445CAEF9015FE210F34705E8DB419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SZVUTGK8StC3QgxcLKxaiw/zh-cn_image_0000002838671273.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD7EFE16F4869A97B93A23D4C56A6B32AFC2012729DF25B56C8A2A90F3FA1DA)
 

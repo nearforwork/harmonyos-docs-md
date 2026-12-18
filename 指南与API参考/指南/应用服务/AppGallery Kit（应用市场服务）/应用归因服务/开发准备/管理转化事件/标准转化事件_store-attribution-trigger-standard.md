@@ -6,11 +6,11 @@
 
 点击左侧"转化事件管理"菜单，点击页面中"标准转化事件"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/dexhyb_nQ0WuK-zW4_M6HA/zh-cn_image_0000002834385975.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C3B53CA916381631DE0A0EC185CF57D2DE74B76A685AE45C3236AECB097E960)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9Xg6AocIS_yOOwc0T7UaUA/zh-cn_image_0000002810364756.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=75C634B5529BCA07B2F571449F5BFEE9EFB4D628D18D7A72211B03EE1F7448D2)
 
 查看[标准转化事件信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-attribution-appendix-triger#标准转化事件信息)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/vKRWAocpRzS_v5KEjmXWbA/zh-cn_image_0000002805986288.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED12D45F3300C98124C6DAAB474B8B098037845C2B396AEE595B99477E1523F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Aykg6jNmS6OB8c7PRPZlHg/zh-cn_image_0000002838524653.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=6948A80AE424299E168C855BE349044BD7172B9290F513013F1CF2531397B7AC)
 > 说明
 >
 > 生效状态的监测平台角色只展示标准转化事件列表。

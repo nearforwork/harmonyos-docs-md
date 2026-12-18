@@ -9,7 +9,7 @@ ERROR: HttpCode 400 The OHPM package has been depended on by other components
 ERROR: Unpublish failed, detail: The "Unpublish" request to url "https://ohom.openharmony.cn/ohpm/XXX" has failed
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/m5l8ALgCSs2TiapNiTXROg/zh-cn_image_0000002658928949.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD8FB5B6D68641D8C331EBE0BFD39B7948A8A080CAEAE0CCC36CA6577F9514C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/m5l8ALgCSs2TiapNiTXROg/zh-cn_image_0000002658928949.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CD798742342A930293F0A01DAEAE840F76BF54C064AE630D6871CCEAC7CADC "点击放大")
 
 ## 背景知识
 

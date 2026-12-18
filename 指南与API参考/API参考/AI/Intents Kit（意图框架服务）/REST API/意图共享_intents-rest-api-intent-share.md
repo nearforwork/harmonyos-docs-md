@@ -84,9 +84,9 @@
 **EventContentPayload**
 
 |**成员名称**|**是否必选**|**类型**|**描述**|**取值范围**|
-|:---------------|:-------|:-----|:-------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:---------------|:-------|:-----|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |identifier|是|String|事件的唯一标识。|正则Pattern：[a-zA-Z0-9-]{1,64}。|
-|intentEntityInfo|是|Object|意图实体。|意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。|
+|intentEntityInfo|是|Object|意图实体。|意图实体的其他信息，表示为一个或多个键值对。其中键的类型为字符，值的类型为Object，键和值的取值范围因意图名称而异，具体请参考[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。|
 
 其中，**x-appid** 和**Authorization**的获取步骤如下所述：
 
@@ -128,7 +128,7 @@ x-event-type: USER
 
 以ViewRepayment意图为例，完整的请求体样例如下：
 
-```json5
+```yaml
 POST /open-ability/v2/service-events/notify HTTP/1.1
 Host: hag.cloud.huawei.com
 Content-Type: application/json
@@ -207,7 +207,7 @@ Content-Type: application/json
 
 * 调用失败，响应码为400，以生失效时间无效错误为例，响应体格式如下：
 
-  ```json
+  ```yaml
   HTTP/1.1 400 Bad Request
   Content-Type: application/json
 
@@ -226,7 +226,7 @@ Content-Type: application/json
   * 调用出错（网关验证开发者权限失败），响应码为403，响应体为空。
   * 调用失败，响应码为404，表示外部推送的sid没有获取到对应的uid，响应体格式如下：
 
-    ```json
+    ```yaml
     HTTP/1.1 404 Bad Request
     Content-Type: application/json
 

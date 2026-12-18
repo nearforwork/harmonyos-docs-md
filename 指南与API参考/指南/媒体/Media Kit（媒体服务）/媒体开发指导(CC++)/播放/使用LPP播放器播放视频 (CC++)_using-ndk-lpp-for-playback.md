@@ -9,7 +9,7 @@
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/O5l4yjdwTN6q0Vx_jgrsyw/zh-cn_image_0000002806146000.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61DC7F0978BC48B2F0CA99EC07A250EC991E9E0941CB5FA793FA2D196395DF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/LlakdXQuRo2IJ3l73af7BA/zh-cn_image_0000002838484471.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E504504EE7005E15FB40167DB5609B741BA5C8862DB131D2858EEB0B240453B)
 
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
 
@@ -49,7 +49,7 @@
 
   [OH_LowPowerVideoSinkCallback_SetRenderStartListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-lowpower-video-sink-h#oh_lowpowervideosinkcallback_setrenderstartlistener)：视频开始渲染。
 
-  [OH_LowPowerVideoSink_SetTargetStartFrame](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-lowpower-video-sink-h#oh_lowpowervideosink_settargetstartframe)：到达目标帧。
+  [OH_LowPowerVideoSink_SetTargetStartFrame](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-lowpower-video-sink-h#oh_lowpowervideosink_settargetstartframe)：设置目标渲染帧。
 
   [OH_LowPowerVideoSinkCallback_SetStreamChangedListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-lowpower-video-sink-h#oh_lowpowervideosinkcallback_setstreamchangedlistener)：视频流切换。
 

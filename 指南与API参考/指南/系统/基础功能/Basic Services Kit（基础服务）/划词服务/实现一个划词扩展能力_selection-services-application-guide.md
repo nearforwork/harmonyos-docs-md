@@ -40,7 +40,7 @@
    ├── module.json5                             # 配置文件
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UU92YFz_TdCe5fDjT_tNtw/zh-cn_image_0000002834385537.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BD561D9C78E98A2D25A4E2076DA68934387C01B42BE0F9A9C158D0CB787547)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nv-SHEeQRtOnzb3JpkNY2Q/zh-cn_image_0000002810364324.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EE559B93AEB76700BA9A6B55A4EF4C0037B09334A0D41D3C110CB986D42D9B2)
 2. 在[SelectionModel.ets](https://gitcode.com/openharmony/applications_app_samples/blob/master/code/DocsSample/SelectionService/SelectionAppSample/entry/src/main/ets/models/SelectionModel.ets)文件中，开发者可自定义划词模块管理类，用于统一管理划词内容、窗口等信息。并且实现一些get、set接口，便于信息的类间传递。
 
    ```TypeScript

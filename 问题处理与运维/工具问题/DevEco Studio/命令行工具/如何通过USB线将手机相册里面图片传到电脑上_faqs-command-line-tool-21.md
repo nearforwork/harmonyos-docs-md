@@ -20,5 +20,5 @@ mediatool工具为系统自带工具，不需要安装，内置在/bin文件夹�
 方案二：通过DevEco Studio导出。
 
 1. 选择【图库】中的照片，点击分享-复制，然后打开【文件管理】后根据提示，粘贴到我的手机-Download路径下。
-2. 打开DevEco Studio的Device File Browser，在/storage/media/100/local/files/Docs/Download路径下即可看到对应的图片，右键另存为保存到电脑上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/XcfD0dRSQxiVpzuaoR7cOw/zh-cn_image_0000002628569626.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3817A58795A4D8ED4A3D43C00F8DF8F7F679AF40A25F83F80C1D31BBFD4D968 "点击放大")
+2. 打开DevEco Studio的Device File Browser，在/storage/media/100/local/files/Docs/Download路径下即可看到对应的图片，右键另存为保存到电脑上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/XcfD0dRSQxiVpzuaoR7cOw/zh-cn_image_0000002628569626.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=B325135963125FFC902372A1FD898871A6422040ED1F3448C53487ACA4DFEB8F "点击放大")
 

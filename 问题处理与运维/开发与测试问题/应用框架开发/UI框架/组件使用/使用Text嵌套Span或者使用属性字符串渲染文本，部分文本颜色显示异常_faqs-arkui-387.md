@@ -26,7 +26,7 @@ struct Index {
 
 预期效果应为r显示蓝色、f显示红色，但实际rf都显示为蓝色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/FJsi1wPLSdK1EZErnxchRg/zh-cn_image_0000002624635842.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=61376834453BBC7A420D0EB24CBEC1C0176B3CE1156A825DF15DC4FE8274BA35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/FJsi1wPLSdK1EZErnxchRg/zh-cn_image_0000002624635842.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E382343DB27FCA1DA2985CCD3721849B8F0E4AD7D6E1C0F03156BB8BB500FCE)
 
 2、使用属性字符串，同段文本设置不同样式后，与预期渲染结果不符。
 
@@ -70,7 +70,7 @@ struct Index {
 
 预期结果应该是sr为蓝色，fff为黄色，实际srf结合为蓝色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/wV5i5GoJTEi-7X6Fe8yPjQ/zh-cn_image_0000002624475938.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C52C78967336C050C54FF92E4BAE62E4549467295148721B8A582E0841C599)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/wV5i5GoJTEi-7X6Fe8yPjQ/zh-cn_image_0000002624475938.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5ED4C4A354959A6EE49C6CB87C49840C10AC9FF6C5C4362A80EC84A918460E)
 
 **解决措施**
 

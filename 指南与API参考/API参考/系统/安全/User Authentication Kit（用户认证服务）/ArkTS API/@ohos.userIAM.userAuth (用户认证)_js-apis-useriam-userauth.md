@@ -51,7 +51,7 @@
 * **[UserAuthInstance](#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NTlfgUkNSQ2GNQ_7FuJvyA/zh-cn_image_0000002805988216.png?HW-CC-KV=V1&HW-CC-Date=20261215T061821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2054A62DD25E6EF5F9E653422C57BC9C5889D71DF5F3E9F57A0E7C5EF353C25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AxOo0HtzRC64IgQjvML4Kw/zh-cn_image_0000002838526577.png?HW-CC-KV=V1&HW-CC-Date=20261217T121237Z&HW-CC-Expire=31536000000&HW-CC-Sign=496FC4F74269D514DCE5FF711EC101841831D3BE614B6E036F9F0749D28B86A5)
 
 ## API组合使用关系说明
 
@@ -161,7 +161,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 > phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
-用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState](#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
+用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState()](#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -636,7 +636,7 @@ try {
 
 用于执行用户身份认证，并支持使用统一用户身份认证控件。该接口提供了完整的用户认证能力，包括订阅认证结果、订阅认证中间状态、启动认证和取消认证等操作。通过统一认证控件，可以为用户提供标准化的认证界面和一致的认证体验。
 
-使用以下接口前，需先通过[getUserAuthInstance](#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
+使用以下接口前，需先通过[getUserAuthInstance()](#userauthgetuserauthinstance10)方法获取UserAuthInstance对象。
 > 说明
 >
 > 每个UserAuthInstance实例只能用于一次认证过程。若需要再次认证，必须重新获取UserAuthInstance实例。
@@ -1184,8 +1184,8 @@ getUserAuthInstance(authParam: AuthParam, widgetParam: WidgetParam): UserAuthIns
 **返回值：**
 
 |类型|说明|
-|:--------------------------------------|:----------------------------------------------------------------------------------------------------|
-|[UserAuthInstance](#userauthinstance10)|支持用户界面的认证器对象。获取实例后，需调用[on('result')](#onresult10-1)订阅认证结果，再调用[start](#start10)启动认证。认证完成后，可通过回调获取认证结果。|
+|:--------------------------------------|:------------------------------------------------------------------------------------------------------|
+|[UserAuthInstance](#userauthinstance10)|支持用户界面的认证器对象。获取实例后，需调用[on('result')](#onresult10-1)订阅认证结果，再调用[start()](#start10)启动认证。认证完成后，可通过回调获取认证结果。|
 
 **错误码：**
 
@@ -1309,7 +1309,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
 > car 26.0.1+
 
-提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](#userauthgetuserrecognitionmgr)获取实例。
+提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](#userauthgetuserrecognitionmgr)获取实例。
 > 说明
 >
 > 每次调用getUserRecognitionMgr返回新的UserRecognitionMgr实例。on和off需使用同一实例。
@@ -1441,8 +1441,8 @@ offUserRecognitionChange(callback?: UserRecognitionResultCallback): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:--------------------------------------------------------------|:-|:-------------------------------------------------------------------------------------------|
-|callback|[UserRecognitionResultCallback](#userrecognitionresultcallback)|否|要取消的回调。仅可取消通过本实例[onUserRecognitionChange](#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。|
+|:-------|:--------------------------------------------------------------|:-|:---------------------------------------------------------------------------------------------|
+|callback|[UserRecognitionResultCallback](#userrecognitionresultcallback)|否|要取消的回调。仅可取消通过本实例[onUserRecognitionChange()](#onuserrecognitionchange)订阅的回调；不指定则取消本实例下所有已注册的回调。|
 
 **错误码：**
 
@@ -1738,7 +1738,7 @@ try {
           // do others.
       }
     }
-  } as userAuth.AuthEvent);
+  });
   auth.start();
   console.info('auth start successfully.');
 } catch (error) {
@@ -1985,7 +1985,8 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 > 如果已注册对应执行器，功能未禁用，但用户未注册凭据时，需返回12500010。
 >
 > 如果已注册对应执行器，功能未禁用，但密码过期时，需返回12500013。
-> 注意
+>
+> **注意：**
 >
 > 若用户注册的锁屏口令是4位PIN时，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
 
@@ -2025,7 +2026,7 @@ try {
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 
 |名称|值|说明|
-|:------------------------|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:------------------------|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |SUCCESS|12500000|执行成功。表示用户身份认证通过，认证令牌有效。应用可使用返回的token进行后续的安全操作。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |FAIL|12500001|认证不通过。表示用户特征与已注册凭据比对不匹配，可能是用户输入错误或使用了未注册的凭据。建议提示用户重新尝试。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |GENERAL_ERROR|12500002|操作通用错误。表示认证过程中发生未知错误，建议稍后重试或联系系统管理员。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
@@ -2035,7 +2036,7 @@ try {
 |TRUST_LEVEL_NOT_SUPPORT|12500006|认证等级不支持。表示指定的认证可信等级高于当前认证类型所能达到的最高等级。建议降低认证等级或使用更安全的认证类型。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |BUSY|12500007|系统繁忙。表示认证服务正忙于处理其他请求，建议稍后重试。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |INVALID_PARAMETERS^20+^|12500008|参数校验失败。表示传入的参数不符合要求，如参数类型错误、参数值超出范围等。建议检查参数并重新调用。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。|
-|LOCKED|12500009|认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState](#userauthgetauthlockstate22)查询具体冻结状态。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
+|LOCKED|12500009|认证器已锁定。表示认证器因连续多次认证不通过而进入冻结状态，用户需等待冻结解除或使用PIN解锁后才能继续认证。可通过[getAuthLockState()](#userauthgetauthlockstate22)查询具体冻结状态。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |NOT_ENROLLED|12500010|用户未录入指定的系统身份认证凭据。表示用户未注册所请求的认证类型（如请求指纹认证但用户未录入指纹）。建议引导用户先注册相应凭据。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |CANCELED_FROM_WIDGET^10+^|12500011|用户取消了系统认证方式，选择应用自定义认证。表示用户点击了认证界面上的导航按钮，选择使用应用提供的自定义认证方式。应用需拉起自定义认证界面。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |PIN_EXPIRED^12+^|12500013|锁屏密码过期。表示系统锁屏口令已过期（如企业策略要求定期更换密码），用户需更新锁屏密码后才能继续使用认证功能。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|

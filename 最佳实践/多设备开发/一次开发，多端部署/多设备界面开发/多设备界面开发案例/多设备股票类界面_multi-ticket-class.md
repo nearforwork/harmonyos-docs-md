@@ -9,9 +9,11 @@
 
 下文将从UX设计、工程管理、页面开发三个角度，介绍股票类应用在多设备开发中的最佳实践。
 
-* [UX设计](#section18423159193410)：介绍股票类应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
-* [工程管理](#section251720249266)：推荐"一多"项目采用分层架构，明确各层逻辑。同时，介绍股票类应用适用的三层架构配置。
-* [移动端页面](#section824510452191)、[电脑端页面](#section2092619161616)：遵循实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发和功能开发的设计思路与实现方法。
+* [UX设计](#ux设计)：介绍股票类应用的交互逻辑和通用设计要点，对于类似的设计要点，开发者可以直接参考。
+
+* [工程管理](#工程管理)：推荐"一多"项目采用分层架构，明确各层逻辑。同时，介绍股票类应用适用的三层架构配置。
+
+* [移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发和功能开发的设计思路与实现方法。
 
 ## UX设计
 
@@ -20,14 +22,16 @@
 股票类应用有以下特点：
 
 * 丰富的信息聚合。
+
 * 图表数据高效展示。
+
 * 便捷高效的交互方式。
 
 此类型的应用在多端设备的使用过程中，要保障用户办理金融业务时的基本体验与功能可用性，也需着力优化大屏幕设备上的交互效率。
 
 股票类应用的UX设计可参考金融理财类多设备响应式设计指南的[自选股](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples6-0000001793536905#section0732192812391)章节，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Ii1v8ztEQO2Dh90FGEMQlQ/zh-cn_image_0000002835547075.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F6BDAC3533AA3653863CDAF961552B925F22F3AAF710767899CCF569835B30 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kv6naNyfTm-YrmAWd3datA/zh-cn_image_0000002838651733.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCA950F3723610397E9162F90FBE05FE121D7E35926CA53AB327A01C7E78747)
 
 ## 工程管理
 
@@ -93,9 +97,9 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 **窗口模式**
 
-[多设备股票类界面](https://gitcode.com/harmonyos_samples/multi-ticket-class)示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+[多设备股票类界面](https://gitcode.com/harmonyos_samples/multi-ticket-class)示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
 
-使用系统UI组件进入全景多窗，实现一个应用多个窗口并行运行的体验，可参考[股票详情页](#section46312514204)------功能开发：应用多实例-多股比价部分。
+使用系统UI组件进入全景多窗，实现一个应用多个窗口并行运行的体验，可参考[股票详情页](#股票详情页)------功能开发：应用多实例-多股比价部分。
 
 **窗口方向**
 
@@ -110,8 +114,8 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 自选股页主要用于响应用户输入、展示指数、自选股票信息以及跳转股票详情页。按照功能设计，将自选股页相关内容划分为4个区域，效果图如下所示：
 
 |横向(/纵向)断点|sm/md|sm/lg|md|lg|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自选股页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/i2kkbTbvRb2LqK1cqY14WQ/zh-cn_image_0000002835547083.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADE2D776B6A82F86DDC4BAC3961BF7CC1A82C584F4AFD075A8888277AC0DD95 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/gG2j0VW3RAyKeIKJVQqjqQ/zh-cn_image_0000002807107350.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0C43E5FAA7A01CE7E1BF6C974FA3A2030617C0DBDA963FB7042C4B98B2F8E4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/i-mM8aFlR1ufjmt0TQPwKw/zh-cn_image_0000002807107354.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=615B7CFB69B6B08DB2F0E327AFEEFEA2201BA73F9154D00F2BB7CF0CB05BF955 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/C80fQLkgR-G3IM6wVxT1XA/zh-cn_image_0000002807107360.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8837DACB97DDD9FAB346A30D6EE44A953E4D4359F4BA909A40ACF1C97FAB88B2 "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|自选股页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EHBclPeVQvqldEfi66eDZg/zh-cn_image_0000002838771757.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D415EE9DA8EB93CA860440CF77DF562C77CA0792149224AAC4ED0E699E61311)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/0W22467BSj-HETR0jQezuw/zh-cn_image_0000002810491824.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A73FE62C00D9A72E38976F6DDBEAD82F8914A9A998D52D975E1D13FD19F1909C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WbksYAJFRnmmoaRCPq9tZQ/zh-cn_image_0000002810651816.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC481F6273C351C60FBE91F049115EE3AD59CB35C9BF77015A93291CD6FC4B53)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-_9aUkZRRNaviEQZNpFlLA/zh-cn_image_0000002838651735.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4DD9977EF6D4E61798E453951AAE22B50E6EC790FCCCB7C9F7DF425502DAD6)|
 
 **界面开发**
 
@@ -119,20 +123,20 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 |区域编号|简介|实现方案|
 |:---|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|底部/侧边页签|借助[响应式组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1914110349546)HdsTabs实现。同时在api版本低的设备上降级使用Tabs组件。|
+|1|底部/侧边页签|借助[响应式组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#响应式组件)HdsTabs实现。同时在api版本低的设备上降级使用Tabs组件。|
 |2|指数|最后一个组件固定，其他组件使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)实现延伸能力，随着设备宽度变大，页签间距变大，页面能够展示更多页签内容。|
 |3|股票列表-工具栏|文字和功能按钮中间增加[Blank](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-blank)，实现拉伸能力。|
 |4|股票列表|通过使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)设置固定宽度和[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)，可实现股票列表数据的上下或左右滑动。同时，支持对不同列设置不同的[justifyContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column#justifycontent8)，以便实现各列的不同对齐方式。|
 
-* 整个页面使用的是[分栏布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout#section11897247142110)，在股票列表区域，点击某一股票时，平板上会分栏显示该股票的详细信息。
+* 整个页面使用的是[分栏布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout#分栏布局)，在股票列表区域，点击某一股票时，平板上会分栏显示该股票的详细信息。
 
 ### 股票详情页
 
 股票详情页主要用于响应用户输入、展示具体股票详细信息以及查看讨论信息等内容。按照功能设计，将股票详情页相关内容划分为6个区域，效果图如下所示：
 
 |横向(/纵向)断点|sm/md|sm/lg|md|lg、xl|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|个股详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4yzbMSzQRz6s0xvGjZ3uFg/zh-cn_image_0000002807107366.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB49C35A55F75BCF8CDDBA9761214F1DD5214F450DEA0A7D9FD55BDF5C8FDBA3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/wYdY-_qUR8yyC5bRiQdVXA/zh-cn_image_0000002835547073.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55A31B00EF66ECFF04A225F0894A39AF6D0B2598F6360FA707D7A748F4BD676 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Vp2pT_o6TriEQRsUVhs-og/zh-cn_image_0000002835387109.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E11AFCA420A9986484453B7A2FEE5FE1738C4FA99C2427BC95BD5439ED81CB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GGw6MUp5Ra6VQ5Zd8mLbjA/zh-cn_image_0000002835387117.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEC8DD291131334FD7BA6C9DF94826AFB334FA9A41E2329AEA552D0C924F124 "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|个股详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/y4FPGLQGSPqC7nf9CtUPTw/zh-cn_image_0000002838771759.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0B8D6825F490257A6AB55476DD4585C67FAB11C990E8FEA44D427DE7D6AFA4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ELMgcDkkR9OeJBwxzcxR2g/zh-cn_image_0000002810491826.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6664AE6C981CC964B824E8FDD4187856759F40202D7BE63F193B9765CC5EA551)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LKudzg3QQ5aBze1iH97dPQ/zh-cn_image_0000002810651818.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0156A6E788B5EC4415A3CADDEF0CEC9F9683304D564B1235D7170885BD7585C6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/EmZkeutNQji2TSUY8BzEHQ/zh-cn_image_0000002838651737.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=720A017F1D8511BF28850DE7DC584836B08BCA0AE061144020DE39CFC255B4E7)|
 
 **界面开发**
 
@@ -142,7 +146,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 |:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|交易操作行|通过为"去交易"按钮设置[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)布局权重，并使用Blank组件结合断点，实现该按钮的自适应拉伸。|
 |2|标题|居中显示，其他操作两端对齐，空白空间使用[Blank](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-blank)实现自适应布局拉伸能力。|
-|3|行情列表数据|通过[栅格](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1061332817545)并结合断点，控制在不同断点下显示不同的列数，列表自适应两列变多列。|
+|3|行情列表数据|通过[栅格](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#栅格)并结合断点，控制在不同断点下显示不同的列数，列表自适应两列变多列。|
 |4|中间Tab|通过[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。|
 |5|曲线图和柱状图|使用layoutWeight属性实现拉伸能力。|
 |6|讨论Tab|通过[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)的space属性并结合断点，控制在不同断点下ListItem之间的间距。|
@@ -153,16 +157,18 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 下表以Mate X5设备为例，展示应用在分屏及全景多窗模式下的效果。
 
-|-|折叠屏分屏-双股**比价**|折叠屏全景多窗-三股**比价**|
-|:---------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|个股详情页-多股比价|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/lV5xh19VTw2R_OXAI5d0oQ/zh-cn_image_0000002806947440.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=409F64643564930511437096A53CAAC99F1690A92FC0478CE88C40607EC7AAF2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sa7__CONRReFdYq8_M1TVg/zh-cn_image_0000002835547077.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8849505B599661D3ECD61CB94B49E02E8A5177BDA02E28F2D3EBDB7612D446 "单击放大")|
+| |折叠屏分屏-双股**比价**|折叠屏全景多窗-三股**比价**|
+|:---------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|个股详情页-多股比价|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/kkkZzz0FQqqvQUqa1RUvkw/zh-cn_image_0000002838771761.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA692347E32EA8B113DFC60AA748F8036BBF59D3576FA673694422F5B6E2DC7F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/g3fZQqKOTomK8k_HZ-w3YQ/zh-cn_image_0000002810491828.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3417701D90D4D714DFB3CD4633D5C689230EA5409A622FC1D628CB04D09B8C1B)|
 
 **约束条件**
 
 [MultiWindowEntryInAPP](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-multiwindowentryinapp-api)组件依赖全景多窗特性，只有当前设备及屏幕状态支持全景多窗，才支持设置此功能。目前支持全景多窗的设备型态有：
 
 * 双折叠：展开态。
+
 * 三折叠：双屏态，三屏态的横屏态。
+
 * 平板：横屏态。
 
 对于不支持的设备型态，该组件不可交互，不响应点击事件。
@@ -176,7 +182,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 1. 导入模块。
 
-   ```typescript
+   ```TypeScript
    import { MultiWindowEntryInAPP } from '@kit.UIDesignKit';
    import { TextModifier } from '@kit.ArkUI';
    import { Want } from '@kit.AbilityKit';
@@ -184,7 +190,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 2. 使用MultiWindowEntryInAPP组件，并且设置组件参数。
 
-   ```screen
+   ```TypeScript
    @Component
    export struct MultiWindowEntryComponent {
      @Link textModifier: TextModifier;
@@ -218,7 +224,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 3. 导入封装好的MultiWindowEntryComponent组件，并且设置组件参数。
 
-   ```screen
+   ```TypeScript
    import { MultiWindowEntryComponent } from './MultiWindowEntryComponent';
 
    @Component
@@ -268,7 +274,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 1. 在分屏程序的入口SplitScreenAbility.ets中的onCreate()和onNewWant()生命周期中进行事件触发。
 
-   ```screen
+   ```TypeScript
    let eventData: emitter.EventData = {
      data: {
        'isStart': 1,
@@ -299,7 +305,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 2. 在原窗口进行事件监听并做退栈处理。
 
-   ```screen
+   ```TypeScript
    @Component
    export struct TopTitleBar {
      // ...
@@ -333,7 +339,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 1. 监听窗口尺寸变化。
 
-   ```screen
+   ```TypeScript
    public onWindowSizeChange: (windowSize: window.Size) => void = (windowSize: window.Size) => {
      this.mainWindowInfo.windowSize = windowSize;
      if (this.uiContext) {
@@ -358,7 +364,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 2. 尺寸变化时获取按钮节点，查询其enabled属性。
 
-   ```screen
+   ```TypeScript
    private timerId: number = -1;
 
    aboutToAppear(): void {
@@ -386,7 +392,7 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 3. 根据enabled属性通过visibility控制组件的显隐。
 
-   ```screen
+   ```TypeScript
    Row() {
      MultiWindowEntryInAPP({
        want: this.want,
@@ -406,24 +412,28 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 ### 窗口适配
 
-* 窗口模式 股票类应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏和自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口沉浸式 根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过[setWindowLayoutFullscreen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式。自由窗口模式下，通过[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)方法将参数设置为false，隐藏标题栏。仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+  股票类应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏和自由窗口模式下的布局。
+* 窗口沉浸式
+
+  根据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)方法实现沉浸式。自由窗口模式下，通过[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)方法将参数设置为false，隐藏标题栏。仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 自选股页面
 
 **页面布局**
 
-* 将电脑端自选股页划分为四个部分，效果图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6SkrSQLHQy2E7rnfnf05Kw/zh-cn_image_0000002806947450.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B5024CEA3127D37BD4BE1056DDD60284D6B783410EAD062721D636692AE679 "单击放大")
+* 将电脑端自选股页划分为四个部分，效果图如下：
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/CrIoq3j1TyGG4HEoqpvm9w/zh-cn_image_0000002810651820.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEA6327CF2D209CD273FE0AAD1EA7767AAFC1599F049CF50815C44C1330C57F0)
 * 对各个区域使用的多种能力进行分析，实现方案如下表：
 
   |区域编号|简介|实现方案|
-  |:---|:-------|:-----------------------------------------------|
-  |1|侧边页签|同移动端[自选股页面](#section2034582411817)对应区域的布局实现方案一致。|
-  |2|指数|同移动端[自选股页面](#section2034582411817)对应区域的布局实现方案一致。|
-  |3|股票列表-工具栏|同移动端[自选股页面](#section2034582411817)对应区域的布局实现方案一致。|
-  |4|股票列表|同移动端[自选股页面](#section2034582411817)对应区域的布局实现方案一致。|
+  |:---|:-------|:--------------------------------|
+  |1|侧边页签|同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。|
+  |2|指数|同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。|
+  |3|股票列表-工具栏|同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。|
+  |4|股票列表|同移动端[自选股页面](#自选股页面)对应区域的布局实现方案一致。|
 
 ### 股票详情页
 
@@ -431,17 +441,17 @@ HarmonyOS的分层架构包括产品定制层、基础特性层和公共能力�
 
 * 将电脑端股票详情页划分为五个部分，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XeCTLTz0TESi8MqwNC_4uw/zh-cn_image_0000002835547069.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF97DE75F0A7E286179BF93F9CC2B10899A1537C568609F24AF0159AEE292C6A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VB44_3tfTImnVIdW50ZQ2A/zh-cn_image_0000002838651739.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CD922B2B25864845F7AAB984C04921C327BE1EF3C178E697333B23C4A202402)
 
 * 对各区域使用的能力进行分析，实现方案如表所示：
 
   |区域编号|简介|实现方案|
-  |:---|:------|:---------------------------------------------|
-  |1|交易操作行|同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。|
-  |2|标题|同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。|
-  |3|行情列表数据|同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。|
-  |4|中间Tab|同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。|
-  |5|曲线图和柱状图|同移动端[股票详情页](#section46312514204)对应区域的布局实现方案一致。|
+  |:---|:------|:--------------------------------|
+  |1|交易操作行|同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。|
+  |2|标题|同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。|
+  |3|行情列表数据|同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。|
+  |4|中间Tab|同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。|
+  |5|曲线图和柱状图|同移动端[股票详情页](#股票详情页)对应区域的布局实现方案一致。|
 
 ## 示例代码
 

@@ -209,7 +209,7 @@ SSAP客户端连接功能，完整的API说明以及示例代码请参考：[@oh
    }
    ```
 
-4. 订阅连接状态变化事件。
+4. 订阅连接状态变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-nearlink-ssap#offconnectionstatechange)取消订阅。
 
    ```TypeScript
    try {
@@ -223,7 +223,7 @@ SSAP客户端连接功能，完整的API说明以及示例代码请参考：[@oh
    }
    ```
 
-5. 订阅属性变化事件。不再需要订阅事件时，调用[offConnectionStateChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-nearlink-ssap#offconnectionstatechange)、[offPropertyChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-nearlink-ssap#offpropertychange)取消订阅。
+5. 订阅属性变化事件。不再需要订阅事件时，调用[offPropertyChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-nearlink-ssap#offpropertychange)取消订阅。
 
    ```TypeScript
    try {

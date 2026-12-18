@@ -4,7 +4,7 @@
 
 ArkUI Inspector在连接复杂的应用页面时，偶现连接超时。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/PB1GQ3A3TbyePtD3ayMOEQ/zh-cn_image_0000002624638712.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=577B83AA155D19DE2AF1A38608C9D874271E11995DD6B39E322962C987585715)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/PB1GQ3A3TbyePtD3ayMOEQ/zh-cn_image_0000002624638712.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=682B93A6F7368AC6D4F7B852ED621E56AFBCA82A12A277AE4F14F291D36A2A74)
 
 **解决措施**
 

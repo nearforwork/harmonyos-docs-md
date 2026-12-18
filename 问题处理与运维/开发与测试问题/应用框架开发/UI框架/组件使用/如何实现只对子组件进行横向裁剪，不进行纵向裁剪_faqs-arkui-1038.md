@@ -6,7 +6,7 @@ clip属性会把子组件超出父组件的部分全部裁剪掉，如何实现�
 
 初始效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/cJRFIXulR7yU-wwADmtUag/zh-cn_image_0000002658924721.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D969108AF7B07C862BE1780985593E20E01D429C221427E9F66AFA86C9C669 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/cJRFIXulR7yU-wwADmtUag/zh-cn_image_0000002658924721.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=60EEBFBBEA5B0D1128937125D6F37FE62588550EADBB25B35943C247CE285E19 "点击放大")
 
 ## 背景知识
 
@@ -19,7 +19,7 @@ clip属性会把子组件超出父组件的部分全部裁剪掉，如何实现�
 
 RectShape示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yDLWmSYJTcirvp1_C1utlQ/zh-cn_image_0000002628405516.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B836B3CDF68ADB13D009964F8799ADBE33B0767DEDAA90BE0D3C2D131CB2BC7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yDLWmSYJTcirvp1_C1utlQ/zh-cn_image_0000002628405516.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=C936C2DD32AC275387555E323409290A7546FAB59E7E722248817BC16C540C70 "点击放大")
 
 ```ts
 import { RectShape } from '@kit.ArkUI';
@@ -71,7 +71,7 @@ struct ClipShapeDemo {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7TmnVD4qT36hz992Gd6w2g/zh-cn_image_0000002658804789.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F372F07A9A26F13B64A94E88AA5EE9F639D6BB1C199631A8327D46A47428D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7TmnVD4qT36hz992Gd6w2g/zh-cn_image_0000002658804789.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B41152A5F7AD8E1AF153DDA9BDEEDA539C945520C431CD7748E8FC0CD17A05 "点击放大")
 
 ## 总结
 

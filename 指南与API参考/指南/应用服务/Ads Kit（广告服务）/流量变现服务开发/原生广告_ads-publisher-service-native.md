@@ -4,7 +4,7 @@
 
 原生广告是与应用内容融于一体的广告，通过"和谐"的内容呈现广告信息，在不破坏用户体验的前提下，为用户提供有价值的信息，展示形式包含图片和视频，支持您自由定制界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/oTJp2FSaQBSrUEisnuGkFg/zh-cn_image_0000002805986266.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5943E369E4B80BEA09014A9373B93CD1FDCBF8E0080FE017AE3C90D76D1BE3B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/VEkt62uMQ0aE68salBMdDQ/zh-cn_image_0000002838524633.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8CF4CD608881AF7017EB8F31FAB8C3DEA90AF3F1E80F4451ECE371D0C4D7DF)
 
 ## 约束与限制
 

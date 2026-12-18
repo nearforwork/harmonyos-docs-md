@@ -15,7 +15,7 @@ HidDdk（HID Driver Development Kit）是为开发者提供的HID设备驱动程
   HID（Human Interface Device），中文意思是"人机接口设备"。它是一类用于实现人与计算机或其他电子设备交互的硬件设备。HID 设备的主要功能是将用户的输入（如按键、点击、移动等）转换为数据信号，并将这些信号发送给主机设备（如计算机、平板、游戏机等），从而实现用户对设备的控制和操作。
 * **DDK**
 
-  DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发者提供的驱动应用开发的工具包，可针对非标USB串口设备，开发对应的驱动。
+  DDK（Driver Development Kit）是HarmonyOS基于扩展外设框架，为开发者提供的驱动应用开发的工具包，可针对非标USB设备，开发对应的驱动。
 
 ### 实现原理
 
@@ -23,7 +23,7 @@ HidDdk（HID Driver Development Kit）是为开发者提供的HID设备驱动程
 
 **图1** HidDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/821RBwpKTe-4Bmi10xAZbA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=022EFB426F4273042D5DC5D9601466D143D8ECAEF4BAF25554E55AF161A0DA9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7Dlr0qjDSOuKQlm3eO5ggQ/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F15D4A575168053E9CC5D6F315DEB01A0C7427F69ECC3A17874A84E590B44CF)
 
 ## 约束与限制
 
@@ -336,6 +336,6 @@ libhid.z.so
 
        ret1 = OH_Hid_Release();
        if (ret1 != HID_DDK_SUCCESS) {
-           OH_LOG_ERROR(LOG_APP, "OH_Hid_Init() return failed: %{public}d", ret1);
+           OH_LOG_ERROR(LOG_APP, "OH_Hid_Release() return failed: %{public}d", ret1);
        }
 

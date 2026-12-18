@@ -6,13 +6,13 @@
 
 2. 点击"Wear Engine"对应的"管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/_HNoJbSdRcyOxBYIleHi1A/zh-cn_image_0000002834385583.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=156C7281C16BC5D7B8C9DF9E75ED5CCF4763512D55072DA667EFD5908EF8FA2D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Opy3vxrATCWs4Alkd4dzNg/zh-cn_image_0000002810364370.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=485981961E97D5C4242A7E04CC03173F5BF28BA9ECD0BE019E6189623070846D)
 3. 点击"申请Wear Engine服务"，同意协议后，进入权限申请页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/8yrL9JYiRRWF3Lu4UeSddw/zh-cn_image_0000002805985894.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5AE7A341273A7BB009DAD97E4286AC2CD5B98F436E752320A46E17801FB1900)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xQt3ltrxRo-Mlk10dpb63w/zh-cn_image_0000002838524267.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E50EE7D7865ED4BE6A5C64B334DEBDD5B8AFE7D5451312C5DFC7FEB9FBC0BCF)
 4. 点击"HarmonyOS应用"并选择产品后，勾选必需申请的权限（个人开发者当前只可申请设备基础信息、消息通知两个基本的权限）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4B10xFUASfi2npuBWRdSZA/zh-cn_image_0000002834465577.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D310D11E8AC544AD2310ECE51835C02701B0A90F93C498DF9AD5DCC61D28AD8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/_n9uZzCnSZCknfqpWlFEZA/zh-cn_image_0000002810524366.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D8D862D793079A6F433F557BE436586AFDD572E84B4878089EB2EE5975F016)
    > 说明
    > * 如选中兼容按钮，通信会将本地包名和指纹转换为兼容应用在云端存储的包名和指纹。
    >

@@ -2,7 +2,7 @@
 
 **Q：设备管理获取模板数据失败，错误提示："Network request failed. Verify your network connection and Emulator is available in your country/region."**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1RztnPfUQQyVMwEbsv-StA/zh-cn_image_0000002802354179.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=024A43806F68AB4861785198A5EABB860C0CD3FF65EBD1E9A8334D71F9DF9E7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1RztnPfUQQyVMwEbsv-StA/zh-cn_image_0000002802354179.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8AE0F15A0E81A96411E89EFEFFA628E77C5970F50D8EAFB341AEF76F3B3A1A)
 
 **A**：解决措施如下：
 
@@ -14,7 +14,7 @@
 
 **Q：模拟器镜像下载失败，提示"The network or server is abnormal."**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/C22eumubScONMZZThQMJWw/zh-cn_image_0000002773154414.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8CDA3E5974162DF2B6E17F651F4BEF79FAB89CCE956ECB3BB721D7BF656E66 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/C22eumubScONMZZThQMJWw/zh-cn_image_0000002773154414.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D426AF4C7D01F8B456B23A126271EAB3467213A09E3E761236B2F5DE3C86A0F "点击放大")
 
 **A**：解决措施如下：
 
@@ -26,7 +26,7 @@
 
 **Q：打开设备管理，界面显示为空，错误提示："Network request failed. Verify your network connection and Emulator is available in your country/region."**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NSIGTUo9SIq87zg6HJO9Cg/zh-cn_image_0000002772994448.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=3250BA51B867D2F6C2240FF21C5726D727F9B8283F82B2221EFF2E6895912F4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/NSIGTUo9SIq87zg6HJO9Cg/zh-cn_image_0000002772994448.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=6923E1B471BF9AC0D7F2193AC57691ED5AEDEBE60ECD5D01A79F75AA2D1397C9 "点击放大")
 
 **A**：解决措施如下：
 

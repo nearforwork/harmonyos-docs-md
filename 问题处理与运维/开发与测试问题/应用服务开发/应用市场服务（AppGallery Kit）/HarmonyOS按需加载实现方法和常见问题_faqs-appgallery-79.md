@@ -28,7 +28,7 @@
 
 当动态模块为HSP时，基础功能Entry包的oh-package.json5中需要[添加依赖项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-dependencies)。添加HSP模块的动态依赖方式可参考[如何配置oh-package.json5动态依赖](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-compiling-and-building-48)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-sIoaBkxTwKDoVCtwm1kSA/zh-cn_image_0000002648285864.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FA58D017D5F839134B786C61EFD5E5249A9C30E1944FD745F7D564E342FEDD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-sIoaBkxTwKDoVCtwm1kSA/zh-cn_image_0000002648285864.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE443080BDADA652EF81640297E7AB9C43C413675DDE35B44E9D568BEF36945 "单击放大")
 
 **步骤二：按需加载下载安装扩展功能包。**
 
@@ -51,9 +51,9 @@ Q：按需加载[接入调试功能](https://developer.huawei.com/consumer/cn/do
 
 A：Device File Browser可访问的文件夹有五种类型：[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory)、一般暂存区目录、日志目录、设备公共目录、媒体库目录。
 
-1. 按下图点击切换Device File Browser沙箱视图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gPy2m2VGQnujdEnbBXxMEg/zh-cn_image_0000002648286216.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C42BDD07FDC865A58B0D2AD1745CAE0248ECE510EB054531C29B3B324A6A80E)
+1. 按下图点击切换Device File Browser沙箱视图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/gPy2m2VGQnujdEnbBXxMEg/zh-cn_image_0000002648286216.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=03411481FEFBF2406C4267B700C7FA6E3DA41D33C0E2047B48EB92DC9C03EF14)
 
-2. 在//data/app/el2/base/cache/moduleinstall/下添加对应的动态模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/U0U82d1MT--Dvfuab0BYjg/zh-cn_image_0000002648126326.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81A0BDD09222FB912580945191C991EB70505A9FCEB6B0F489E149D7340CF81 "单击放大")
+2. 在//data/app/el2/base/cache/moduleinstall/下添加对应的动态模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/U0U82d1MT--Dvfuab0BYjg/zh-cn_image_0000002648126326.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9CB45EDA3C1A07DCBACC78B7F2A446543928A986D60EE7C03DE6BF69461ED9 "单击放大")
 
 Q：应用未上架如何测试按需加载功能？
 

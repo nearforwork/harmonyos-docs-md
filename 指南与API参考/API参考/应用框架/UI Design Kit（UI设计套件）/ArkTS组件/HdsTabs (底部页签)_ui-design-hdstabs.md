@@ -478,11 +478,11 @@ divider(value: Optional<HdsDividerStyle>)
 
 > 说明
 >
-> 1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+> 1. 依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
 >
-> 2.跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
+> 2. 跟手滑动效果仅限支持滚动的通用接口的组件，其他类型组件由开发者自己实现。
 >
-> 3.跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
+> 3. 跟手滑动效果依赖HdsTabs控制器绑定需要设置的list滑动控制器。
 
 ### barBackgroundStyle
 
@@ -508,11 +508,11 @@ barBackgroundStyle(backgroundStyle: Optional<HdsTabsBackgroundStyle>)
 
 > 说明
 >
-> 1.依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
+> 1. 依赖页签栏位于容器底部，barPosition设置为BarPosition.End，vertical设置为false。
 >
-> 2.TabBar叠加在TabContent之上，barOverlap设置为true。
+> 2. TabBar叠加在TabContent之上，barOverlap设置为true。
 >
-> 3.去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
+> 3. 去掉TabBar节点默认设置的模糊值barBackgroundBlurStyle的值为BlurStyle.NONE。
 
 ### blurStrategy
 
@@ -596,8 +596,8 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 **起始版本：** 6.1.0(23)
 
 |名称|类型|只读|可选|说明|
-|:-------------------|:--------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------------------------------------------------------------|
-|barWidth|[HdsBarWidthRangeOptions](#hdsbarwidthrangeoptions)|否|是|页签栏分档宽度。 默认值：页签个数小于等于3时，且HdsTabs宽度小于600vp，页签栏宽度等于76vp*页签个数+8vp，当HdsTabs宽度大于等于600vp时，页签栏宽度等于80vp*页签个数+8vp。页签个数大于等于4时，页签栏最大宽度不超过328vp。|
+|:-------------------|:--------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|barWidth|[HdsBarWidthRangeOptions](#hdsbarwidthrangeoptions)|否|是|页签栏分档宽度。 默认值：页签个数小于等于3时，且HdsTabs宽度小于600vp，页签栏宽度等于76vp*页签个数+8vp，当HdsTabs宽度大于等于600vp时，页签栏宽度等于80vp*页签个数+8vp。页签个数大于等于4时，页签栏最大宽度不超过328vp。 **说明：** 页签栏宽度等于页签节点宽度总和+24vp。|
 |barSideMargin|[Length](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#length)|否|是|页签栏与HdsTabs左右边距，不支持设置百分比单位。 默认值：HdsTabs宽度小于600vp时，默认边距16vp；HdsTabs宽度在600vp-840vp之间，默认边距24vp，HdsTabs宽度大于840vp，默认边距32vp。|
 |barBottomMargin|[Length](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#length)|否|是|页签栏与HdsTabs底部距离，不支持设置百分比单位。 默认值：页签栏默认距离HdsTabs底部0vp。|
 |gradientMask|[HdsTabsBackgroundStyle](#hdstabsbackgroundstyle)|否|是|背板蒙层的样式设置，可用来设置背板蒙层的高度和颜色。 默认值：蒙层颜色浅色模式是#CCF1F3F5，深色模式是#99000000。蒙层高度等于页签栏默认高度加16vp。 **说明：** 蒙层高度不可设置为0。|
@@ -1300,8 +1300,8 @@ struct Index {
 **表1** 效果
 
 |常显|常隐|跟手|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZOMPNQulR2qrQE17sab9Pg/zh-cn_image_0000002806148146.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=66CAE620F18917250089353FCE38A3094618BB7401C78C7C1C6669FA931EF551)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/cb50sC8TQeSdlG-8JQRRGQ/zh-cn_image_0000002834387901.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89823A60E8BA42B5F064EF8239C82B3CC4B7BB791134938893690DB8DF35A96)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Z3_bTevwSie4o_k_22DFjg/zh-cn_image_0000002805988210.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E71E11B5CC86827109BCC31320657A4B8EDE11E006A4EF2674E5ABE9AE644E3)|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/AfBSNycSQii1F4TQrtxeSw/zh-cn_image_0000002838486599.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACA2B57062C8AE16346325E76CF74586563E05A64C3A0E378DB93DB568C584E1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/AvSF73tYRZ6widYcD97ywg/zh-cn_image_0000002810366672.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B848CB92AF5584475C0424100A79ADB0123E2D1A30C563CFF40BE8F7D0A5C1E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/mxMCLFP3R_6Egp4jjPRx5g/zh-cn_image_0000002838526571.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=481BD6083D7EFEBF30E6AA49F84E516E9EFB2A42AED00AB3ADF8EEE4CBCE04C1)|
 
 ### 支持渐变模糊
 
@@ -1347,7 +1347,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/VGjIOEbATcacmd7OTBpBDA/zh-cn_image_0000002834467905.png?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2054E3094837DEE9A047A7EBEFBA1C3FAD00D87B18D4C9AF2E7E1D0326398076)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Y5Y3f_59SiSD2-Py5hL64A/zh-cn_image_0000002810526668.png?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64BB7631849DFB17E8936040256813EA75AFF5CFC73786155A1B2E53BB4637B)
 
 ### 支持出血效果
 
@@ -1398,7 +1398,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ob5cEaxNRuekAlPlSVx84g/zh-cn_image_0000002806148148.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97D543B6D0E42A64FF7D74035A6929F36FEA5B0C3852104DCF7FDC1EEA96796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/BH9Wb0nlRG2XxvCcxH4vQg/zh-cn_image_0000002838486601.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA023D09E3DE9D036183D63A05322AC34D7EC898DC49AEF69825A95E96BEDFDF)
 
 ### 页签半屏居中对齐布局
 
@@ -1446,7 +1446,7 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sUHuqpjvRWyEeX38il6Hbg/zh-cn_image_0000002834387903.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC55AD0B5C3B7B8C670F64F0A1E809F471363B4080EF59AC3D158CA53D9F6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/4YZXW24BRm631pdXpyov3Q/zh-cn_image_0000002810366674.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF87DB0755FAF1B98991EDC16940AF8627B8EE105773B7732D1305965924AA0)
 
 ### 页签栏悬浮样式
 
@@ -1534,5 +1534,5 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/S1zzhJ2XTNiMzL-oQc-BnA/zh-cn_image_0000002805988212.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CACDD13B121D866A922621BADD6D8ECF40926225E38270387CAD2411B8E21F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jGP9DSv5RIuCV32vNHFq3Q/zh-cn_image_0000002838526573.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F7AEE2DD492C86882E1D48EA33900E0E0E2295CC78C13411D25763CE269B548)
 

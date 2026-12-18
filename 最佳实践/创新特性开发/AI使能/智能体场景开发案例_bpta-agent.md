@@ -6,15 +6,19 @@
 
 [小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)是小艺结合了意图框架与华为AI大模型能力面向开发者的能力开放平台。基于该平台的[小艺智能体平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/agentHome/square)允许开发者构建智能体，为用户提供大模型时代的智能新体验，同时实现业务增长。开发者可以基于小艺智能体平台开发专属智能体。
 
-本文主要介绍如何基于[智能问答场景](#section2907103562520)和[音频播放场景](#section15781420152616)，在小艺智能体平台上快速搭建智能体并适配相应需求场景。
+本文主要介绍如何基于[智能问答场景](#智能问答场景)和[音频播放场景](#音频播放场景)，在小艺智能体平台上快速搭建智能体并适配相应需求场景。
 
 智能体从创建到上架主要包含以下五个步骤：
 
-1. [智能体创建](#section524618504324)：开发者需在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)完成企业/个人账号注册，获取HarmonyOS生态的开发权限，基于智能体平台快速初始化项目，自定义开发专属智能体。
-2. [模式选择](#section59501510153311)：不同模式的智能体，适配的场景也有所不同，开发者可按照业务需求选择合适模式的智能体，开发构建智能场景的智能体。
-3. [智能体编排](#section109683238339)：可视化流程的编排框架，自定义智能体能力点，优化完善智能体场景。
-4. [功能验证](#section864165923316)：实时性、可视化、场景化的验证模式，可实时交互验证，或真实场景验证。
-5. [上架/升级](#section74742275511)：通过[Agent上架审核规范](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/audit-specifications-0000002469548113)的审核上架，保障对外发布信息的安全与合规，进一步提升用户体验。
+1. [智能体创建](#智能体创建)：开发者需在[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html#/)完成企业/个人账号注册，获取HarmonyOS生态的开发权限，基于智能体平台快速初始化项目，自定义开发专属智能体。
+
+2. [模式选择](#模式选择)：不同模式的智能体，适配的场景也有所不同，开发者可按照业务需求选择合适模式的智能体，开发构建智能场景的智能体。
+
+3. [智能体编排](#智能体编排)：可视化流程的编排框架，自定义智能体能力点，优化完善智能体场景。
+
+4. [功能验证](#功能验证)：实时性、可视化、场景化的验证模式，可实时交互验证，或真实场景验证。
+
+5. [上架/升级](#上架升级)：通过[Agent上架审核规范](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/audit-specifications-0000002469548113)的审核上架，保障对外发布信息的安全与合规，进一步提升用户体验。
 
 ## 开发步骤
 
@@ -24,7 +28,7 @@
 
 准备条件：真机调试及端插件开发需在HarmonyOS 5.1.0 Release及以上版本的设备上进行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xmqgEuuRSia7jFnAr0hr3A/zh-cn_image_0000002806948002.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BD4DB6D29B01F77EEC6FE8CB6B4039B5FBFA8418B8E652CD7B15CB548ED81ED "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/YgeFwFFQRPe22OyzPDNMwA/zh-cn_image_0000002838579391.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82954B2E74457E1F27107D11FCAFB280C36D6909F4CAB3AFC076693943B05C6)
 
 ### 模式选择
 
@@ -44,7 +48,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 不同编排模式的智能体，能力拓展部分的功能点也会有所区别。各编排模式的区别可参考开发者指导文档[快速开始](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/quickstart-0000002762985731)，开发者可根据不同模式的区别，考虑使用场景应该适配何种编排模式的智能体，选择对应的编排模式，并设定智能体相关信息，便可创建对应模式的智能体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ahUYjcINRGiP89YDOyVv3A/zh-cn_image_0000002806948006.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD210F7840412BC7B85F7E3D04F27FB420097621EAB8AD143DA5DDDB175CF8F4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/BhFhONLXSP6x1z-OfmqtrQ/zh-cn_image_0000002810579480.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFDE522F1287E56A1FAE924D2A15FCB72596C890222288E33BDA22ABA0F0D350)
 
 ### 智能体编排
 
@@ -52,13 +56,13 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 以下为LLM模式和工作流模式的编排页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HR5MV-10RViObqiqew8FmA/zh-cn_image_0000002806948012.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=36DE48CC73DACB314FD896F99D1AB703227049E1FD20410F70A04BEEEA8F64E9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/krrssE1xTxGrIRFpa4mVZw/zh-cn_image_0000002838699413.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB493F96A0612C53BFE45AB44DD56BAE0519E9486CD8010BE190F695EB182F0E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kuSFIrxTQuKVCea6ks9nCw/zh-cn_image_0000002835547631.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E838C566AAB820C4EC62BFD59A0BA752AA307104875A98D9FCC146B91110D2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lNlTFcLvToONJM2nYh6z2g/zh-cn_image_0000002810419482.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0057549E3EAC49102509532F563A3E3AB28392D19BAC22A32BD0B7A521A32435)
 
 ### 功能验证
 
-在搭建完成智能体后，开发者可以在调试与预览区域与智能体进行对话，测试该智能体功能是否与预期相同，并根据智能体执行过程及响应信息对智能体配置进行优化与调整，具体调试过程可参考开发者指导文档[调试与预览](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261)，包括真机测试与调试两种功能验证方式。
+在搭建完成智能体后，开发者可以在调试与预览区域与智能体进行对话，测试该智能体功能是否与预期相同，并根据智能体执行过程及响应信息对智能体配置进行优化与调整，具体调试过程可参考开发者指导文档[调试与预览](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-workflow-0000002765445953)，包括真机测试与调试两种功能验证方式。
 
 ### 上架/升级
 
@@ -87,20 +91,24 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 **知识库创建上架**
 
 1. 创建知识库：在小艺开放平台工作空间的知识库界面点击【新建知识库】，进入新建知识库页面，填写知识库信息后点击【新建】按钮，新建知识库成功。
+
 2. 配置知识库：从知识库列表点击新建的知识库名称进入知识列表页面，点击【新建知识】，导入相应知识类型的文件，并填写相关信息后，点击【确定】，知识添加成功。具体流程可参考开发者指导文档[创建知识库](https://developer.huawei.com/consumer/cn/doc/service/create-a-knowledge-base-0000002471344153)。
+
 3. 上架知识库：点击相应知识的【上架】按钮，等待知识库审核上架即可。文档类型的知识要等待数据校验完成后才能上架。
 
 **LLM模式智能体创建**
 
-1. 创建智能体：参考上述[开发步骤](#section369116225258)，创建一个LLM模式的智能体。
+1. 创建智能体：参考上述[开发步骤](#开发步骤)，创建一个LLM模式的智能体。
+
 2. 编排智能体：进入智能体编排页面，编辑智能体的开场对话，并添加上架完成的知识库，开发者也可按照实际业务需求自行编排。
 
 **功能验证**
 
 可调试测试或真机测试，真机测试需添加白名单，设置白名单手机或账号，发布至手机智能体，方可真机测试。
 
-1. 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/e21zj_4DT3OBLQGzlUfzkQ/zh-cn_image_0000002806947992.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=92CE04EA92C0725281D2E150AA679C4E1D6BC96689F6C1F29EF68AC47B3EAFEF "单击放大")
+1. 调试测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调测信息。
 
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lnopkkXuRceKW_hxbOjJ9A/zh-cn_image_0000002838579393.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBFA8C82264BF5909825A04CD61C6B06F66E59F0EA5F918455ADF41B43B22637)
 2. 真机测试：点击调试与预览页面右上角的真机测试，可发布真机测试。真机测试前需配置白名单，开发者（团队账户需管理员权限）可通过新增组来管理真机调试用户，每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。 开发者在服务发布至真机调试后，处于真机调试用户白名单中的用户可以访问到该开发测试服务，详见开发者指导文档[真机测试](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261#section2389456174816)。
 
 **上架升级**
@@ -130,13 +138,14 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 **端插件创建上架**
 
 1. 创建端插件：在小艺开放平台工作空间的插件界面点击【新建插件】，选择端插件，填写对应的APP包名和名称。点击【保存】后，创建端插件成功，进入端插件的编辑页面。
+
 2. 配置端插件：点击【新建工具】，在工具信息页填写工具名称后点击【创建】，可新增一条工具。点击【添加版本】，按页面提示填写参数后，点击【创建】，进入工具信息页，按需求可添加输入输出参数，点击【保存】，端插件的一个工具配置完成。按照上述操作方法，可添加多条工具，开发者可按需配置。具体配置方式也可参考开发者指导文档[创建端插件](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/create-side-plug-in-0000002733447008)。
 
    本场景涉及三个功能，包括获取歌曲名称、跳转播放页、播放音频，因此配置了三个对应功能的工具。具体配置信息如下图所示：
 
    |获取信息|跳转页面|播放音频|
    |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/eoW4wL6PRoiH7zbK22lqpw/zh-cn_image_0000002835547625.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9F5A08462D95484EE6F646B12B44EC218FFAEC96508102B0E9957BED7EC8ED)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/D6nlK_mlQEGbnTAHLdpL0w/zh-cn_image_0000002806947996.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5DDB9BD985408E1191481CC3E13FAF03B0EF3E3ECC74AA54EB19BF0E4C3CD6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/cZ98mxu9RQWH3ZKNslyk5w/zh-cn_image_0000002806948004.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A40EBAE862E085CE1F27FECEF9E918DD81ED354225AC012DDA3FCE00E598C1)|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lnESUYZvT5SuPQoG9XSNEA/zh-cn_image_0000002810579486.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F5F27EDEFF9EEF2D2823110E42063880CD19EDCB45D45295E523E08A28EB3D2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5F8UJZ-8S0mqL445ySobtA/zh-cn_image_0000002838699415.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=383D073CF39AF8E887027DCA2A25A93241D76B208518BA32876AF3C330877B2B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/iC5B70WORha3SX7COpaxrg/zh-cn_image_0000002810419484.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2D28D2EC33390B243801922F5C6FB4C2BDFA7396BF2F6B4C4713CFCE6CE254)|
 
 3. 上架：配置完端插件信息后，点击【上架】按钮，填写版本信息后，点击【确认】，端插件进入上架审核中，待审核上架成功后，即可在其他场景使用已上架的端插件。
 
@@ -144,9 +153,11 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 端插件作为设备本地运行的功能模块，提供能力的服务在HarmonyOS设备侧，需要在端侧进行代码实现。对于音频播放场景的实现有以下几步：
 
-1. 在端侧应用工程根目录下新建entry/src/main/resources/base/profile/insight_intent.json文件，用来绑定上一步实现的端插件中对应的工具。 intentName对应工具名称，intentVersion对应工具版本号，srcEntry为基于意图框架[InsightIntentExecutor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-insightintentexecutor#insightintentexecutor)类方法的业务逻辑处理文件。
+1. 在端侧应用工程根目录下新建entry/src/main/resources/base/profile/insight_intent.json文件，用来绑定上一步实现的端插件中对应的工具。
 
-   ```screen
+   intentName对应工具名称，intentVersion对应工具版本号，srcEntry为基于意图框架[InsightIntentExecutor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-insightintentexecutor#insightintentexecutor)类方法的业务逻辑处理文件。
+
+   ```json
    {
      "insightIntents": [
        {
@@ -192,7 +203,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
 2. 绑定的端插件被调用时的业务逻辑处理。
 
-   ```screen
+   ```TypeScript
    import { insightIntent, InsightIntentExecutor } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { window } from '@kit.ArkUI';
@@ -278,9 +289,10 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
    ```
 
 3. 功能开发。
+
    * 实现获取歌曲名称的功能，并返回读取结果。
 
-     ```screen
+     ```TypeScript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { MediaService } from '../../utils/audioplayer/MediaService';
@@ -311,7 +323,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      配置module.json5文件中的[skills标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#skills标签)，标识跳转场景。
 
-     ```screen
+     ```JSON5
      "skills": [
        {
          "entities": [
@@ -335,7 +347,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      在EntryAbility.ets文件中的onNewWant()生命周期回调中，获取、解析拉起方传入的应用链接，开发者可自定义后续的业务处理。
 
-     ```screen
+     ```TypeScript
      onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
        hilog.info(DOMAIN, 'testTag', 'Received URI:', want.uri);
        const uri = want.uri;
@@ -358,7 +370,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
      执行页面跳转并返回跳转结果。
 
-     ```screen
+     ```TypeScript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -391,7 +403,7 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 
    * 音频播放功能的实现，开发者可根据实际业务需求自定义实现该功能。
 
-     ```screen
+     ```TypeScript
      import { insightIntent } from '@kit.AbilityKit';
      import { BusinessError } from '@kit.BasicServicesKit';
      import { MediaService } from '../../utils/audioplayer/MediaService';
@@ -425,23 +437,30 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 **工作流创建上架**
 
 1. [创建工作流](https://developer.huawei.com/consumer/cn/doc/service/create-workflow-0000002471344157)：在小艺开放平台工作空间的工作流界面点击【新建工作流】，填写工作流对应信息后，点击【确定】，创建工作流成功并进入工作流编辑页面。
+
 2. 编排工作流：
+
    1. 创建工作流后，在画布中点击【添加节点】后，选择【插件】按钮，在工作空间中选择已上架的端插件点击【添加】，即可将所需插件添加至画布中。
+
    2. 获取歌曲名称、跳转播放页、播放音频三个功能场景为并列关系，可在画布中点击【添加节点】，添加【选择器】，点击添加好的选择器，在右侧的选择器编辑页面设定不同分支对应的条件，条件成立则下一步运行对应的分支（点击条件分支右侧的+号，可添加一条分支）。
 
       |创建选择器|选择器条件分支|
-      |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-      |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/AqNHAgLjQbK2jt_aBDTuvg/zh-cn_image_0000002806947998.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=43AEEF3951BCB8398D649EEC321F5182C23E3370690DE0E890C95257F2A1E712)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/-25WpZwvRDG5KVNbK3MiDA/zh-cn_image_0000002835387655.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4399FDEBE0D99913FC25601D7612F86E08E08D34BC83017827579310A69FCDD7 "单击放大")|
+      |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+      |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/l9IxSnpgTp6LcT0ddEfabg/zh-cn_image_0000002838579397.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E9482590F585C5CC69EE8FB2C120E1713EC2CDF647952448DBF1B94A336FED9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/kuI0sUuFRzijwmEsrFHadw/zh-cn_image_0000002810579488.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC5EF0FC94993A4FCBAC3E321011C7A8E6FD8A34E9D161322E41BD046B26311)|
 
-   3. 按照任务执行顺序连接对应节点 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/RtBaYwZcRD-O2CCFAutabQ/zh-cn_image_0000002807107902.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFF59E14CE984B0727B40ADBB81229936E25A06D1768D34B45B44B99C9FEDFD "单击放大")
+   3. 按照任务执行顺序连接对应节点
 
-3. 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/k55LmdR-REebKLWylESoqA/zh-cn_image_0000002806948000.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9415F9F5C3ED1869A6EFD5E862BC1560E3DC892333DE39415AD88AEBDD6E67E "单击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/slqvzoYCSFaZrFWF-G5kIw/zh-cn_image_0000002838699419.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72B7755891306CAF92653FF823544F3CB014038E50065CEC5AD3EB125E8EC79)
+3. 测试上架：点击【试运行】后，进入调试页面，可自行测试整体流程（无法在小艺开放平台调试端插件适配情况，只能测试工作流整体流程）。测试无误后，点击【上架】，进入上架审核阶段，待审核通过，即可在智能体中添加插件。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/OMH2VaIZS-iREe3UplqZDQ/zh-cn_image_0000002810419488.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=188B7F45D7EEA304D83F90BB51489B1DF6CE412E526748BF3CD8D58BCCE319B2)
 
 **工作流模式智能体编排**
 
 音频播放场景所需的端插件、工作流都已经开发完成，并成功上架成功后，接下来就是智能体的搭建过程了。
 
-1. 创建智能体：可参考上述[开发步骤](#section369116225258)，创建一个工作流模式的智能体；
+1. 创建智能体：可参考上述[开发步骤](#开发步骤)，创建一个工作流模式的智能体；
+
 2. 编排智能体：进入智能体编排页面，编排智能体的开场对话，添加上架完成的工作流，开发者可按照实际业务需求自行搭建；
 
 **功能验证**
@@ -449,16 +468,16 @@ A2A模式是一种三方智能体接入小艺开放平台的高效编排方式�
 1. 调试与测试：调试与预览界面可以进行交互测试，预览实际交互场景，也可点击右上角调试按钮，进入调试详情页，查看详细的调试信息。
 
    |调试与预览|调试详情|
-   |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3vbmTGoaSyinYfqF5b9hpQ/zh-cn_image_0000002835387671.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C774C4BDCCCCA871B8409BC0BEA1C15F94BD1DC7CAEC93340C83C5197CBCA6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/GZH29wPqTfy0yo7xCoOxiw/zh-cn_image_0000002835387653.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AE5413AE79ABC69E3AAA0D52DE03616C957F667952ADAD1D7E86FF66C8FD94B "单击放大")|
+   |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eAeY1iDXTXC6TD6z25Zb2Q/zh-cn_image_0000002838579399.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB64097693E0EA17FFD90080ADA64018581F1F6E212134C3D45BD21E5FCF8EC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/xUYq86ACRZmJMyZhBv913w/zh-cn_image_0000002810579490.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=21375EE4B3C4F7FB15522ED7AE3C2D548E50C562E031500119D9C711ABD306FB)|
 
 2. 真机测试：端插件涉及到端侧的应用，故平台调试无法与端侧应用联调，只能在端侧设备上进行智能体使用效果的真实体验。具体测试流程详见开发者指导文档[真机测试](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/debug-and-preview-0000002762838261#section2389456174816)。
 
 **上架升级**
 
-功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/harmonyos-service-0000001238266717)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
+功能测试完成后，点击【保存】【上架】即可将智能体提交到上架审核阶段，具体流程可参考开发者指导文档[入门指南](https://developer.huawei.com/consumer/cn/doc/service/process-introduction-0000002509696971)。上架完成后，可在端侧小艺的智能体页面搜索查询到创建的智能体并使用。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EbmbUjTOSmmIiciXboftWg/zh-cn_image_0000002807107922.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=36AB549E3F2AA51C70232B298E182A6CF80B1B452A865D3E0B611E39831554B9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/blsqAWZ1QqqSoF08XvoPvg/zh-cn_image_0000002838699423.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC277415095A79DEF41B3BD8CDF72357681BCBC4A1406E40E73D07C9D20536E)
 
 ## 总结
 

@@ -405,7 +405,7 @@ onPageHide(): void {
 
 其生命周期时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/0Y5eCwJcRESnN2UHBu8QBw/zh-cn_image_0000002834384551.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9721EE6D741792649CAF2807062E5161409227C06025C28F9AD07F61F37E3480)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-mOnNVBlS7SNgFo2w0EUFQ/zh-cn_image_0000002838483261.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEBDC0F65CC89D2884A9757BA648D780A6C4149C17E9D76E150D2BADE3AC6A2)
 
 Navigation作为路由容器，其生命周期承载在NavDestination组件上，以组件事件的形式开放。
 

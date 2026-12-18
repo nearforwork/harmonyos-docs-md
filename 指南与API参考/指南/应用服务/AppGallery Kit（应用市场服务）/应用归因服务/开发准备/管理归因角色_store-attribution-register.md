@@ -45,7 +45,7 @@
 
 4. 点击右上角"去注册"，进入"归因注册"信息填写页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/lAABpC1CT5SHksG4uOFzzQ/zh-cn_image_0000002805986286.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E47CBA25DED6920744309CCF4FF59968D11B095B102B6D77B5A3EDD2D69E7C41)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F_aGtheTR2OAcWF5L16GIg/zh-cn_image_0000002838524651.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC357C8F795AA19032F6611A720C63867E9AF527FA26A8E1C2DD6437438427F)
 
    参数填写说明如下：
 
@@ -58,7 +58,7 @@
 
 5. 注册信息填写完毕后，点击"提交"，生成一条状态是"新建待审核"的注册信息，后台运营人员进行审核，审核生效后，完成注册。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UQ28ie8FQdS4SmI3S2a5Jg/zh-cn_image_0000002834465967.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFE7AB75F938BDBE7D9B19B50D11190DEB9E0D881DC98E374B4E586F13FB658)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/3pwGyT00SE2PiKGdjT5lOg/zh-cn_image_0000002810524750.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=EABBD6C3EAA55457F0D95AB8B7BA9F1F1605103B6E11F229F7BBEE02A621BA93)
    > 说明
    >
    > 状态为新建待审核，表示未完成注册。不能编辑、删除该条注册信息。
@@ -68,5 +68,5 @@
    > 状态为驳回，表示未完成注册。编辑该条注册信息，需要重新提交运营人员审核；删除该条注册信息，无需审核。
 6. 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Pe7u2Rz-TEGVvK4w35ictA/zh-cn_image_0000002806146216.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ED264543AE63373D68F89CB5501EF9DFEFEFCE7BB1945F6494465465102BB52)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5CrUr3S7R0uhtaFuJPGj1w/zh-cn_image_0000002838484683.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=197077BEA49D71F519ABE4103C7B164E626C8D1219B633A36381BC81A62C7883)
 

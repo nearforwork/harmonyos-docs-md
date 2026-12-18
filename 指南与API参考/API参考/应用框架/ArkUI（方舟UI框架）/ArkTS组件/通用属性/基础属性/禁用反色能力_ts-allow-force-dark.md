@@ -76,5 +76,5 @@ struct ComponentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ipfUCrPJQx-hkeUMLjPk_Q/zh-cn_image_0000002834466781.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=985C5DAC84FDB81901FBEA2F53D92DF5768B901B11F941562DD66899612EC810)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-QmItAhsTFqJB9ULyqpH5w/zh-cn_image_0000002810525556.png?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=A174CE0FC26F57CB45750B4911F0E1CC2C764777668555A5A9A41C52BCAD025D)
 

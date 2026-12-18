@@ -11,7 +11,7 @@
 
 ## 申请步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/caCqQrVcSIeYvPo6L46LxA/zh-cn_image_0000002805985722.png?HW-CC-KV=V1&HW-CC-Date=20261215T061737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B95874FA8CB08D566B7A9007B6AA358F697C9C421F6044CA58C3936FD6BAC70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/bx3rW9iASV2ztnQCd3H5Ww/zh-cn_image_0000002838524095.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5449CEB9A54DACEBA0EC33B01C6D34048F8024C5251AAAD0C3A5C4D0540F0035)
 
 针对上图中的数字标注，补充说明如下：
 
@@ -27,7 +27,7 @@
    > 开发者**必须查询[受限开放权限列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions)确认开发的应用是否符合使用场景，如果不符合要求，应用的上架申请将被驳回**。
 3. 在[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)侧申请Profile文件并同步申请使用相应受限权限。
 
-   申请的Profile文件，将用于后续的应用签名信息配置。申请Profile的操作需在HarmonyOS开发者中心完成，详细步骤请参阅[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)。
+   申请的Profile文件，将用于后续的应用签名信息配置。申请Profile的操作需在HarmonyOS开发者中心完成，详细步骤请参阅[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)。
 
    应用因特殊场景要求使用受限开放权限，请务必在申请发布Profile"添加Profile页面"时，申请使用相应权限，否则应用将在审核时被驳回。
    > 注意
@@ -35,7 +35,7 @@
    > * 如果应用内使用的受限开放权限超出您申请的范围，或申请权限后使用的功能和场景超出可使用的范围，将影响您的应用上架。
    > 说明
    > * 在调试阶段，除下述方式外，还可以通过DevEco Studio自动签名完成申请。在自动签名的过程中，将由DevEco Studio完成向HarmonyOS开发者中心申请受限权限的步骤，开发者可直接使用，具体请参考[自动签名-操作步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-auto#section1172562862811)。
-   > * 在发布阶段，必须根据[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)完成受限权限的手动申请。
+   > * 在发布阶段，必须根据[申请ACL权限和创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section109611630104318)完成受限权限的手动申请。
 4. 在配置文件中[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 5. 通过[权限列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions)中的"**授权方式**"字段，判断是否需要用户授权。

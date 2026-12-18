@@ -4,7 +4,7 @@
 
 工程在ide的终端无法识别ohpm，错误截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ts9m-jN5RxSwqdQOFJ8R2g/zh-cn_image_0000002658928947.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A0CA820AD32937131F05F89895A57D53F07F2CE6823A1B380BC1D3340C5F31A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ts9m-jN5RxSwqdQOFJ8R2g/zh-cn_image_0000002658928947.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C3D0D634A124E57D77130EEF4D1D5F0179F456759CE2F116CF9D58FEF117E14 "点击放大")
 
 ## 背景知识
 
@@ -23,14 +23,14 @@
 ## 修改建议
 
 1. 在电脑中找到DevEco Studio的ohpm存放地址路径下的bin目录，例如：D:\DevEco Studio\tools\ohpm\bin。
-2. 配置环境变量，根据ohpm存放地址路径，在Path中添加bin目录。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ASaZTvuHQhuM3ajSVgxlKw/zh-cn_image_0000002658808991.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD3478EE88F87DB28F6C2D14A3D57104933F759B5EF5D8B9E4C31CBA46954D67 "点击放大")
-3. 重启DevEco Studio，在终端中输入ohpm -v查看版本号，是否能够识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qZu0uiLhSECIiJgZpW4_yg/zh-cn_image_0000002628409726.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CC79FF0C1866A63897329C00B6BB00923E2A9C3589D7719C3C35067E560E93C)
+2. 配置环境变量，根据ohpm存放地址路径，在Path中添加bin目录。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/ASaZTvuHQhuM3ajSVgxlKw/zh-cn_image_0000002658808991.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3871F5DA81CB34E3374222257DDBCCAA3A54BD25B955497AF1527D67766FD3A1 "点击放大")
+3. 重启DevEco Studio，在终端中输入ohpm -v查看版本号，是否能够识别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qZu0uiLhSECIiJgZpW4_yg/zh-cn_image_0000002628409726.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5A8A2B9D932B853B35063684DAD129FB29D24548B7EA53A977C8E0BE920BC7)
 
 ## 常见FAQ
 
 Q：配置ohpm的环境变量提示路径太长如何解决？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Wx73cHypQx-fKXXO3dTWpA/zh-cn_image_0000002628569628.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA4F8B2EF59FE5D340043D7C8225E29C42D2DE55A04DACA86A9674994E569692)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Wx73cHypQx-fKXXO3dTWpA/zh-cn_image_0000002628569628.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C66DB7069D37CD76AD9336A089AA7BB92463DC56AF1BFE12C81BD2055EF0F4F0)
 
 A：可以采用以下方案：
 

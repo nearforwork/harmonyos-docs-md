@@ -59,7 +59,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
 |screenSafeArea|[window.AvoidArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#avoidarea7)|否|是|竖屏正方向下的安全区域。|
 |language|string|否|是|系统语言。|
 |osFullName|string|否|是|系统版本。|
-|fontSizeSetting|number|否|是|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/kCJkR4zbTIeJNPlcf7StHA/zh-cn_image_0000002834468301.png?HW-CC-KV=V1&HW-CC-Date=20261215T061747Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A3AD68734D0DC5478C4F0FA0744EE6B194A777DA9ED35E8029C117D223B38A) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
+|fontSizeSetting|number|否|是|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2D360WFrQv2rpxFn_BI9Gg/zh-cn_image_0000002810527062.png?HW-CC-KV=V1&HW-CC-Date=20261217T121202Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A62A9C84F1E3C0CC81B5A7C435071D78D8031EB13B725CE456E849ED2CA709A) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
 |sdkApiVersion|number|否|是|系统软件API版本。|
 |bluetoothEnabled|boolean|否|是|蓝牙系统开关。true表示开关已打开，false表示开关已关闭。|
 |locationEnabled|boolean|否|是|地理位置的系统开关。true表示开关已打开，false表示开关已关闭。|
@@ -178,7 +178,7 @@ type SystemInfoType = 'brand' | 'deviceModel' | 'screenWidth' | 'screenHeight' |
 |'screenSafeArea'|竖屏正方向下的安全区域。|
 |'language'|系统语言。|
 |'osFullName'|系统版本。|
-|'fontSizeSetting'|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/eULDCBG5S-OZedKTBtwplA/zh-cn_image_0000002806148544.png?HW-CC-KV=V1&HW-CC-Date=20261215T061747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5669F98F59F3CF809AD90FD8FD67E43D60BDF442CF9221F51A4438265733A8EE) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
+|'fontSizeSetting'|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/YfpsVWLLSy6GNLUq9bgIcg/zh-cn_image_0000002838486995.png?HW-CC-KV=V1&HW-CC-Date=20261217T121202Z&HW-CC-Expire=31536000000&HW-CC-Sign=0039B1FD536DECFF72E3B3C3BB054B6C3917E45E38E67B7F7A3FECB4058A5AE6) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
 |'sdkApiVersion'|系统软件API版本。|
 |'bluetoothEnabled'|蓝牙系统开关。|
 |'locationEnabled'|地理位置的系统开关。|

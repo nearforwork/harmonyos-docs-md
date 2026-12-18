@@ -2,7 +2,7 @@
 
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问App的增值功能或内容，并且会在订阅周期结束后自动续期（自动购买下一期服务）的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2OMyZf1kSaKhjKSXVQL7CQ/zh-cn_image_0000002805986436.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=497DF97BFEA5890E0F1A6DBB99435A0050E47AD9CD0B569EDA01F751D52616B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7CFzC7FtQLKbFT0Aemedtg/zh-cn_image_0000002838524803.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED60154C6C358D8D566CE90A33D3764D13689ECA7A3D98ACBCF0097528373521)
 
 ## 配置自动续期订阅商品
 
@@ -48,13 +48,13 @@
 
 具体订阅状态的变化如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/w4kRJDJfQO2O_ZA4m14Vnw/zh-cn_image_0000002834466117.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF73C4104CAAEB65A959081968CE1204176C04D32DFE967ED1D0ABE2751A3A22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_H4EkCqvSuWLpnNCJoWDhQ/zh-cn_image_0000002810524900.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=04845189CA5A3A9DDD2DFC1C64D2CEC668C56E54ED5FB33C37808CFB2F8AA056)
 
 ## 让用户管理订阅
 
 应用可以通过[iap.showManagedSubscriptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapshowmanagedsubscriptions)接口跳转到订阅页或订阅详情页，让用户管理订阅。用户亦可通过"设置">"华为账号">"付款与账单">"订阅"路径进入订阅页管理订阅。包括查看订阅、取消订阅、切换订阅、恢复订阅等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Dg0ss8v7Rse64JAR5j7w6g/zh-cn_image_0000002806146366.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0B8F89EF52A31EC158A03FD210E151498C6C4AE0FB23524C827B5737988823) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Pfkb9Ai3S12iPuc1N0zvqw/zh-cn_image_0000002834386125.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=63A47761E59EE807845B15AC8135BBC1FC1814D4EB84617474C98785C15A0B07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/WRDRAitWR8uwcNYbmYOg_Q/zh-cn_image_0000002838484833.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1F35220E165B89E492ADF0275D09A910678D4BB74ADA45A0B00DD9F32C4EBEA) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/hxSW1wQgQKG4rO3ju1midw/zh-cn_image_0000002810364906.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=10190B86E2848A1CF0B4704DC3F20A4669BF6C75F5E44DFF634D60F2E42F775B)
 
 ## 订阅续期处理
 
@@ -62,7 +62,7 @@
 
 在订阅周期结束前24小时，IAP服务器会尝试向用户发起扣款以完成自动续期订阅商品的续期。若扣费失败，IAP服务器会在一定期限内重新尝试扣费，从而恢复订阅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9F2lNiFoScSwatdhjl4aXw/zh-cn_image_0000002805986438.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=82485C0CAE87241A31DD5430E7ED7DDE8068102BE63C9CE1BEF494DBC749EBDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nq9jTKMjRryEEHcCjgZNXg/zh-cn_image_0000002838524805.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=776EA4548FDDCE5381283C8EBF2C1FA5AED182DA2850BB39816AC461E7AD6B96)
 > 说明
 >
 > 因扣费失败而失效的订阅，系统将进入为期60天的自动扣费重试。
@@ -102,7 +102,7 @@
      2. 用户正在享受或者下周期即将享受挽留促销时，挽留促销不可再次使用。
      3. 开发者设置了商品涨价且用户尚未同意涨价时，挽留促销不可使用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/FPdhmIcbTvS-1RMl5SybYg/zh-cn_image_0000002834466121.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5CEC617353A8870B982E5994C1AE5DDCF95E88B685899482A133BE5771A04D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/oVM13rRjSWWvlhh7heuDBg/zh-cn_image_0000002810524902.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0D474F5EE3CE13A9798667B4C23C38A58E6144A2CB0C17598AA1C7AF20D22B)
 
 设置促销时，除了要选择促销类型，还需为每项促销选择以下任一一种付费模式。
 

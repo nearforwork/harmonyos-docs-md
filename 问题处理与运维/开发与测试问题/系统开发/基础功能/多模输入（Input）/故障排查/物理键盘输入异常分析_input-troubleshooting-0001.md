@@ -26,7 +26,7 @@
 * [Input Kit（多模输入服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/input-kit)：为多种输入设备提供服务，如触控板、触摸屏、鼠标、键盘等。通过对这些输入设备上报驱动事件的归一化处理，确保不同输入设备与用户交互体验统一和流畅。相关API请参考[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/input-arkts)。
   1. [运作机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/input-overview#运作机制)：多模输入能力作为系统为应用提供的一种基础服务，通过处理上报的输入设备驱动事件，完成输入事件管理、接收、预处理、分发，通过inner SDK与JSkit上报应用，具体运行机制如下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OVdjFkOMTn-fpE29r8AvGg/zh-cn_image_0000002800411844.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=915A85B512528861FF828677331EF2B2E571B220DD0AFE00BAD61C304B914814 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/OVdjFkOMTn-fpE29r8AvGg/zh-cn_image_0000002800411844.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=D727D236A3EA0FA556ED2F0A9784F9D3405314AD021D87D21D87459497ECB180 "单击放大")
   2. [输入设备开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/inputdevice-guidelines)：当用户需要输入文本时，输入法会根据当前是否插入了物理键盘来决定是否弹出虚拟键盘，开发者可以通过监听设备热插拔判断是否有物理键盘插入。 说明
      >
      > [事件拦截开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/interceptor-guidelines)：多模为应用提供了创建和删除按键、输入事件（鼠标、触摸和轴事件）拦截的能力。使用场景例如：云桌面应用需要拦截按键、鼠标、触摸和轴事件。
@@ -37,7 +37,7 @@
      2. 再向输入法分发，输入法会消费按键用作输入。
      3. 再次将事件发给ArkUI框架，用于响应[onKeyEventDispatch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyeventdispatch15)事件、获焦组件绑定的[onKeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key#onkeyevent)回调以及走焦。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lCE1RkgEQVi_npWzCLPG1g/zh-cn_image_0000002800252324.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF56AD1188A8E7E5DD694DCA5DC1BFA88198415FDABFBE28C56EFB82E519D2BC "单击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/lCE1RkgEQVi_npWzCLPG1g/zh-cn_image_0000002800252324.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=03468C473337427269212092FC9698184559C58686A8CC024510F58A98367682 "单击放大")
 
         当某输入框组件获焦，且打开了输入法，此时大部分按键事件均会被输入法消费。
 

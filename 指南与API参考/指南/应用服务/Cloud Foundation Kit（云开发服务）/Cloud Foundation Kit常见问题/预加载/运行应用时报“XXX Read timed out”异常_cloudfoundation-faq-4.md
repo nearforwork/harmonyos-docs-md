@@ -4,7 +4,7 @@
 
 运行应用时报"XXX Read timed out"异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/sXkFCZAPSLKEOGkryk5dVQ/zh-cn_image_0000002834386075.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B5C29F0D786F3AFCBF22E200568D7B1760C97A7A0B1E27EADED9CF63B7386D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/jpJ7_4HMSSaSW4cwVGVe0Q/zh-cn_image_0000002810364856.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03C4864BCC9DD53854B64F7ABE7D4D0FB1530DEF50D08425C911D5D35872BCD)
 
 **解决措施**
 

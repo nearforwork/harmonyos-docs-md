@@ -2,7 +2,7 @@
 
 如果开发者需要获取应用程序运行设备的环境参数（如多语言、深浅色模式等）以进行不同的场景判断，可以使用Environment设备环境查询。
 
-Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)提供应用程序运行状态的属性。所有属性都是不可变的简单类型。
+Environment是ArkUI框架在应用程序启动时创建的单例对象，为[AppStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)提供应用程序运行状态的属性。所有属性都是不可变的简单类型（string，number和boolean）。
 
 Environment提供了读取系统环境变量并将其值写入AppStorage的功能。开发者需要通过AppStorage获取环境变量的值。详细信息请参阅 [Environment 内置参数](#environment内置参数)。
 
@@ -88,7 +88,7 @@ struct UiEnvironment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rJTegV-NTROuSbawmbYMmA/zh-cn_image_0000002834464387.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=97121DFAC4968D0BD56A491B784D7AF15D787B0E2861494F6D1335E187A491CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GH5-FAuySia011cxFGzRWQ/zh-cn_image_0000002838523073.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=278AB7D30CAFA81D5B1D50313D0F22BFA05DEA363C05EACF3BB83EADBACA3193)
 
 ### 应用逻辑使用Environment
 

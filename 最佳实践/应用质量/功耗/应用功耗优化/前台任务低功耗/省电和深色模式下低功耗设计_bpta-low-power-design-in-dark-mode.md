@@ -32,7 +32,7 @@
 
 **图1** 总耗电量对比（相对于正常模式）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/SWpQ_qLSRUii8009BzTrKw/zh-cn_image_0000002807502602.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4568D4294A3EA6686EE13087A19E7663FBCF8DAE60A33AB68D46D2AF3D1C75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/PdIJT1RVR2uX5qb_A_J5aA/zh-cn_image_0000002810551582.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E97F6221E475703280FA6F56FEA509CDE3442B27FA7B222BA2B2EBF0F425D50)
 
 ## 功耗测量工具
 
@@ -57,7 +57,7 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
 
 **图2** ProfilerEnergy模块示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/DKKpPHQQS3KqBdLDapwXHw/zh-cn_image_0000002807782594.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2346067DBB0E2B4B2FF76F0F5B9C2A5D05F2D885401DB40DF80A56CE2EE2F24D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/6EDN4w2PTJG5NsCu6es6YA/zh-cn_image_0000002810391572.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C29C068DA31A56949BFB29F7C54983453FA7A06D961C838BC15701B32728F2)
 > 说明
 >
 > * 上图区域展示时间窗内CPU、Memory、FPS、GPU、Energy资源的实时使用情况，将鼠标悬浮于统计图中任意位置，打开时间标线，左右移动鼠标并结合时间轴可查看不同时间点上的实时信息。
@@ -183,7 +183,7 @@ export struct ArticleCardView {
 
 **图3** 使用省电模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HOLBoF-uRECheE66hj69HA/zh-cn_image_0000002835662595.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=477BFF604C4038177B80D521A409372FD7849643870CA535CC12246F71AD2164)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/muapWJqKRva_ATeuBjE5iw/zh-cn_image_0000002838671515.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB00053300453B746427ADB4839E74D27EE0C98062FFDC7C7853969102AC512C)
 
 从测试数据可以看出：
 
@@ -213,7 +213,7 @@ export struct ArticleCardView {
 
    **图4** 创建深色模式资源文件夹
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/_OFPTWS9Q0CWnNwfwD8bUg/zh-cn_image_0000002835942597.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE42763B2C22C376140B7CA8C5871CE1DA7E5DD809E29594C82D3D6D62BDFD8C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fIbWfytLR0STnNY3dl2hZg/zh-cn_image_0000002838671513.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FCD6CC7FE117ED96FB80D59301A3B4DFDF32AEC4F80B81CAFC4FCD586D211E)
 2. 资源文件适配：为深色模式下的界面设计相应的颜色和图标资源文件。
 
 3. 在主题中设置深色模式样式：在应用的主题中定义深色模式的样式，包括背景色、文本颜色、图标颜色等。
@@ -224,7 +224,7 @@ export struct ArticleCardView {
 
 **图5** 深色模式示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Gq91rePcQWyuRuBG0L6nTA/zh-cn_image_0000002807502604.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AFCAA8844770DAB16145F1F75C6C43C01DD97E3125528C10F84A3A26B16C28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/iGvZBJdFTG26gdMX2xFHqA/zh-cn_image_0000002810551578.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DFFF542805C8F912AC7DA990CFEE4B06BF99018EC7F11476ED07BE873EBEF1)
 
 ### 功耗分析
 
@@ -232,7 +232,7 @@ export struct ArticleCardView {
 
 **图6** 使用深色模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0yaQQ70iSMqT9lz4kYdhug/zh-cn_image_0000002807782596.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FC04E6EF7FF4FAC4B1A2AF1D697C3395A635955CBE3B85495013D7804E704A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/wZ1n7KPxQmG1W5UguMSZgg/zh-cn_image_0000002838671507.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF7068CCA4632123091872C06661B0B8200A5EA264C5988A7B639BF89D738D9)
 
 根据测试数据分析，得出以下结论：
 
@@ -315,7 +315,7 @@ export default class EntryAbility extends UIAbility {
 
 **图7** 省电和深色模式下停止冗余动效
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Ayxj54qgRCKNoUFH-dD7tg/zh-cn_image_0000002835662597.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA30B18B0FBB4109F7FBA927F5F7FBF5D783455E0275F35F4A90DFC09BB2CA6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7_aws3JcRXS0RBM5heZwiw/zh-cn_image_0000002810551584.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9E9851908F215207F70DB4977040660A2DA808186529A65FF091A0E9AAEDB21)
 
 在省电模式下，停止点赞和收藏动画，具体代码实现如下：
 
@@ -408,11 +408,11 @@ export struct ArticleCardView {
 
 **图8** 主动降低应用亮度前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/fksii2thSsqwwk2U1uwl7w/zh-cn_image_0000002835942599.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A89A2F8AB966627F29CD38CB4B1FF6E864E3DCEDC3F1965615CE15F19795586)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IwwCCn7iQkCPH9GIUoPd2g/zh-cn_image_0000002838551497.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A068CB4B32173F950A021A5AF793447529AF6607A6D9EA45D0535EABDE6389)
 
 **图9** 去掉冗余动画前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/eMKawfP2QZSasTCU6lTr6w/zh-cn_image_0000002807502606.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=824124A56A6ED7031F67A062BC50D5C64F59DD892B8C745EE7DE6C0E52FBDBA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/T9TOKfLjQyGYN8ntGaySvg/zh-cn_image_0000002810391566.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6BA0188E70B31287BBA620257760F3BF51C0143201E8F55FA611144AFD071A)
 
 测试数据显示：
 

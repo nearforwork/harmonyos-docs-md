@@ -6,11 +6,11 @@
 
 基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)录制格式化音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/IfGaTQjuTaihoVoIG7WcTg/zh-cn_image_0000002806946826.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EF9DD50354C80EB15C10BD30866474381CD32339B09EDDCC25B57A4B63086F4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/u8S9b5oiTPeNfLBg-nVjKw/zh-cn_image_0000002838725311.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9FCE775CEE9115E54DE86B55F3EB500345121261DF8C954368928D36AC3C8D)
 
 本文的主要内容如下：
 
-[基础录制](#section20569101215108)：介绍了在ArkTS侧基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)录制格式化音频，包括开始录制、暂停录制、恢复录制、结束录制等。
+[基础录制](#基础录制)：介绍了在ArkTS侧基于[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)录制格式化音频，包括开始录制、暂停录制、恢复录制、结束录制等。
 
 ## 基础录制
 
@@ -18,17 +18,17 @@
 
 为了方便开发者录制并输出格式化音频文件，HarmonyOS提供了[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)录制器，用于音频数据采集、音频编码以及音频文件封装等端到端一体化音频录制。AVRecorder输出文件格式支持m4a、mp3等格式，支持设置静音打断和回声消除，便于快速实现音频录制的功能。例如，开发者可以直接调用设备硬件（如麦克风）进行录音，并生成m4a音频文件。
 
-[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)提供了开始录制、暂停录制、恢复录制、停止录制、释放资源等功能。其整个开发流程可以概括为：AVRecorder实例创建、采集回调注册（各类事件监听）、音频采集参数配置、采集的开始、暂停、恢复、停止以及资源的释放等。其中，事件监听主要包括音频焦点中断事件监听和音频录制流状态监听。在创建完实例后，开发者可以调用相关方法使得音频录制流进入对应的状态。如果在某个状态下调用不合适的方法，则可能导致不可预期的错误，所以开发过程中应该严格遵循状态机要求，如只能在paused状态下调用[resume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#resume9)()接口。
+[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)提供了开始录制、暂停录制、恢复录制、停止录制、释放资源等功能。其整个开发流程可以概括为：AVRecorder实例创建、采集回调注册（各类事件监听）、音频采集参数配置、采集的开始、暂停、恢复、停止以及资源的释放等。其中，事件监听主要包括音频焦点中断事件监听和音频录制流状态监听。在创建完实例后，开发者可以调用相关方法使得音频录制流进入对应的状态。如果在某个状态下调用不合适的方法，则可能导致不可预期的错误，所以开发过程中应该严格遵循状态机要求，如只能在paused状态下调用[resume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#resume9)()。
 
-**图1**录制状态变化示意图
+**图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/s2ibWELpTXueSnsrb3_6Cw/zh-cn_image_0000002807106736.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9AA10C0E6D7B9B9C9A8A9C358D23F571922D3469CC5A95BEADD53812DD8B46 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BxBKJqEQS1aZGwkxhvWsrw/zh-cn_image_0000002810605388.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCE2F48A1247932710A494EB623B5086090D48718349E96B0EE329989BB6F09)
 
 ### 开发步骤
 
 1.创建[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)对象。
 
-```screen
+```TypeScript
 private avRecorder: media.AVRecorder | undefined = undefined;
 
 // Create an avRecorder instance
@@ -49,51 +49,53 @@ public async initAVRecorder() {
 2.设置[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)的相关参数，在进入prepared状态后，开启音频录制。
 
 * 设置音频录制[AVRecorderProfile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avrecorderprofile9)的参数配置，包括采样率、采样通道、音频格式等。
+
 * 设置音频录制[AVRecorderConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avrecorderconfig9)的参数配置，包括音频源类型、录制输出的URL等。
-* 调用[prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#prepare9)()接口，进入prepared状态。在进入prepared状态后，调用startRecorder()接口。
 
-```screen
+* 调用[prepare](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#prepare9)()，进入prepared状态。在进入prepared状态后，调用自定义startRecorder()。
+
+```TypeScript
 // Configure audio recording parameters
-public prepareAVRecorder(uiContext: Context | undefined) {
-  if (!uiContext) {
-    return;
-  }
-  // Configure the AVRecorderProfile object
-  let avProfile: media.AVRecorderProfile = {
-    audioBitrate: 112000, // Audio Bit Rate
-    audioChannels: 2, // Number of audio channels
-    audioCodec: media.CodecMimeType.AUDIO_MP3, // Audio encoding format
-    audioSampleRate: 48000, // Audio sampling rate
-    fileFormat: media.ContainerFormatType.CFT_MP3, // Container format
-  };
-
-  let filePath: string = uiContext.filesDir + '/example.mp3';
-  try {
-    let audioFile: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
-    let fileFd: number = audioFile?.fd as number;
-    // Parameter settings for audio recording
-    let avConfig: media.AVRecorderConfig = {
-      audioSourceType: media.AudioSourceType.AUDIO_SOURCE_TYPE_VOICE_COMMUNICATION, // Audio input source, set audioSourceType
-      profile: avProfile,
-      url: 'fd://' + fileFd.toString(),
-    };
-    if (this.avRecorder?.state === 'idle' || this.avRecorder?.state === 'stopped') {
-      this.avRecorder?.prepare(avConfig, (err: BusinessError) => {
-        if (!err) {
-          this.startRecorder();
-        }
-      });
+  public prepareAVRecorder(uiContext: Context | undefined) {
+    if (!uiContext) {
+      return;
     }
-  } catch (error) {
-    let err: BusinessError = error as BusinessError;
-    Logger.error(`Failed to open file, error code: ${err.code}, message: ${err.message}`);
+    // Configure the AVRecorderProfile object
+    let avProfile: media.AVRecorderProfile = {
+      audioBitrate: 112000, // Audio Bit Rate
+      audioChannels: 2, // Number of audio channels
+      audioCodec: media.CodecMimeType.AUDIO_MP3, // Audio encoding format
+      audioSampleRate: 48000, // Audio sampling rate
+      fileFormat: media.ContainerFormatType.CFT_MP3, // Container format
+    };
+
+    let filePath: string = uiContext.filesDir + '/example.mp3';
+    try {
+      let audioFile: fileIo.File = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
+      let fileFd: number = audioFile?.fd as number;
+      // Parameter settings for audio recording
+      let avConfig: media.AVRecorderConfig = {
+        audioSourceType: media.AudioSourceType.AUDIO_SOURCE_TYPE_VOICE_COMMUNICATION, // Audio input source, set audioSourceType
+        profile: avProfile,
+        url: 'fd://' + fileFd.toString(),
+      };
+      if (this.avRecorder?.state === 'idle' || this.avRecorder?.state === 'stopped') {
+        this.avRecorder?.prepare(avConfig, (err: BusinessError) => {
+          if (!err) {
+            this.startRecorder();
+          }
+        });
+      }
+    } catch (error) {
+      let err: BusinessError = error as BusinessError;
+      Logger.error(`Failed to open file, error code: ${err.code}, message: ${err.message}`);
+    }
   }
-}
 ```
 
-3.调用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#start9)()接口，开始音频录制。
+3.调用[start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#start9)()，开始音频录制。
 
-```typescript
+```TypeScript
 // Start recording
 public startRecorder() {
   this.avRecorder?.start((err: BusinessError) => {
@@ -104,9 +106,9 @@ public startRecorder() {
 }
 ```
 
-4.调用[pause](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#pause9)()接口，暂停音频录制。
+4.调用[pause](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#pause9)()，暂停音频录制。
 
-```typescript
+```TypeScript
 // Pause recording
 public pauseRecorder() {
   this.avRecorder?.pause((err: BusinessError) => {
@@ -117,9 +119,9 @@ public pauseRecorder() {
 }
 ```
 
-5.调用[resume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#resume9)()接口，恢复音频录制。
+5.调用[resume](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#resume9)()，恢复音频录制。
 
-```typescript
+```TypeScript
 // Resume recording
 public resumeRecorder() {
   this.avRecorder?.resume((err: BusinessError) => {
@@ -130,9 +132,9 @@ public resumeRecorder() {
 }
 ```
 
-6.调用[stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#stop9)()接口，停止音频录制。
+6.调用[stop](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#stop9)()，停止音频录制。
 
-```typescript
+```TypeScript
 // Stop recording
 public stopRecorder() {
   this.avRecorder?.stop((err: BusinessError) => {
@@ -143,9 +145,9 @@ public stopRecorder() {
 }
 ```
 
-7.调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#release9)()接口，释放音频录制资源。
+7.调用[release](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avrecorder#release9)()，释放音频录制资源。
 
-```typescript
+```TypeScript
 // Release audio recording resources
 public releaseRecorder() {
   this.avRecorder?.release((err: BusinessError) => {
@@ -160,7 +162,7 @@ public releaseRecorder() {
 
 ### 设置静音打断模式
 
-通过调用[setWillMuteWhenInterrupted()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder#setwillmutewheninterrupted20)接口设置是否开启静音打断模式。
+通过调用[setWillMuteWhenInterrupted()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder#setwillmutewheninterrupted20)设置是否开启静音打断模式。
 
 ### 设置回声消除
 

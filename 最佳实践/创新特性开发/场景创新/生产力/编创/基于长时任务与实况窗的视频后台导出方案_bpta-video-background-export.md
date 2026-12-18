@@ -2,22 +2,24 @@
 
 ## 概述
 
-视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task)机制和[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
+视频编辑类的应用在完成视频编辑导出视频时，如果应用切换到后台，或者锁屏、熄屏后，系统将冻结应用进程，导致视频导出暂停，影响用户体验和导出效率。为解决这一问题，系统提供了[长时任务(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task)和[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)，使应用能够在后台持续执行视频导出，并通过实况窗向用户实时展示进度。本文旨在介绍如何基于系统能力实现完整的后台视频导出方案，通过使用长时任务和实况窗功能来实现视频的后台导出，当视频导出开始后，应用在切屏、锁屏、灭屏情况下依然可以在后台持续导出视频。
 > 说明
 >
 > 本文以后台导出作为案例场景，其实现思路和部分关键源代码也适用于实现素材传输、云端上传、下载等长耗时数据处理任务的后台执行功能的场景。
 
 本文的主要内容包括：
 
-1. [视频导出与进度回调](#section13136152013591)：基于AVCodec NDK在C++ Native层构建多线程视频处理管线，完成视频解码、OpenGL ES水印合成与重新编码，通过解码帧数实时回调进度。
-2. [后台任务管理](#section12921528142116)：基于[Background Tasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-kit)申请长时任务，保障视频导出在后台持续运行。
-3. [实况窗进度展示](#section532517811223)：通过[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)创建实况窗，实时展示导出进度并在完成后通知用户。
+1. [视频导出与进度回调](#视频导出与进度回调)：基于AVCodec NDK在C++ Native层构建多线程视频处理管线，完成视频解码、OpenGL ES水印合成与重新编码，通过解码帧数实时回调进度。
+
+2. [后台任务管理](#后台任务管理)：基于[Background Tasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-kit)申请长时任务，保障视频导出在后台持续运行。
+
+3. [实况窗进度展示](#实况窗进度展示)：通过[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)创建实况窗，实时展示导出进度并在完成后通知用户。
 
 ## 整体方案
 
 下图展示了正常导出流程中各模块的完整交互：用户点击导出后，应用依次完成草稿持久化、实况窗创建、长时任务启动、C++ Native管线逐帧解码-合成-编码与进度回调，最终将视频写入系统相册并结束实况窗和后台任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nPakPUeBTkmNN2QBHGwYWQ/zh-cn_image_0000002835547549.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C23B41F41FAF04655F4A6754C700CA21C1A60F3F5743AA523F99DA609AD7DB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/grZGSSGNRke4K-ToBQfTMQ/zh-cn_image_0000002810587072.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7BF5517BC2220848267407F16C4B3D73821C26FFFFC4786D2E9B561E6E4CAB9)
 
 ## 视频导出与进度回调
 
@@ -29,18 +31,19 @@
 
 视频导出通过NativeExportUtil调用C++ Native模块，Native层内部使用[音视频编解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-codec)完成视频解封装、硬件解码、OpenGL ES水印合成、硬件编码和封装的全流程。ArkTS层只需打开输入输出文件获取文件描述符，将水印参数和旋转角度传入，通过回调函数接收进度和完成通知。支持通过nativeexport.cancelExport()随时取消正在执行的导出任务。视频导出流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hxfI7T3YTF2djFxpWYSigA/zh-cn_image_0000002806947914.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C908217FBCBBA3BD7CCEC0C101A09C84D9A133C17ECD138859B6B8B22ED4E50 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/hRjYFg4hT4mmrhchok6HDw/zh-cn_image_0000002838707007.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F5C1131B87242242A82A9E8D31C3E53FD6678B73C72FCCF1DA7B2EECB0805AA)
 
 关键接口：
 
 * nativeexport.startExport(inputFd, inputFileOffset, inputFileSize, outputFd, watermarks, rotation, onProgress, onDone)：启动Native导出管线。
+
 * nativeexport.cancelExport()：取消正在执行的导出任务。
 
 ### 开发步骤
 
 1. 通过Promise等待导出完成：startExport()为异步调用，进度通过onProgress实时回调，导出完成或失败时通过onDone通知，在回调中关闭文件描述符并resolve Promise。
 
-   ```typescript
+   ```TypeScript
    return new Promise<number>((resolve) => {
      nativeexport.startExport(
        inputFile?.fd ?? -1,
@@ -77,7 +80,7 @@
 
 2. 支持取消正在执行的导出：调用nativeexport.cancelExport()中断Native管线，Native层会设置取消标志并唤醒所有工作线程，最终通过doneCallback(-1)通知ArkTS层。
 
-   ```typescript
+   ```TypeScript
    static cancelExport(): void {
      nativeexport.cancelExport();
    }
@@ -95,14 +98,18 @@
 
 [Background Tasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-overview)提供了ContinuousTaskRequest机制，应用通过声明MODE_SPECIAL_SCENARIO_PROCESSING模式和SUBMODE_MEDIA_PROCESS_NORMAL_NOTIFICATION子模式，向系统申请特殊场景的后台长时任务。该任务允许应用在后台持续运行，同时系统会在通知栏展示任务状态。后台任务管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/I_HnxGaWTZ65rfZlyvLbdQ/zh-cn_image_0000002807107830.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F026535B944A6F2C7C107780A282028A62E58AFBE9D61AE5499FFCCD3E941FF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/-1PskEkmQgKLskJcxO5kzw/zh-cn_image_0000002810427080.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD23B633B4DD962B17CFBBB9F715CB3DB1A8F9EA0B570A3F4274A767CD4D5DA)
 
 关键接口：
 
 * [ContinuousTaskRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#continuoustaskrequest21)：长时任务请求对象，配置后台模式和子模式。
+
 * [backgroundTaskManager.startBackgroundRunning()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundtaskmanagerstartbackgroundrunning21)：启动后台长时任务，返回ContinuousTaskNotification包含任务ID。
+
 * [backgroundTaskManager.stopBackgroundRunning()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundtaskmanagerstopbackgroundrunning21)：根据任务ID停止后台任务。
+
 * ContinuousTaskRequest.[checkSpecialScenarioAuth()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#checkspecialscenarioauth22)：检查用户是否已授权特殊场景后台权限。
+
 * ContinuousTaskRequest.[requestAuthFromUser()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#requestauthfromuser22)：向用户弹窗请求后台权限授权。
 
 > 说明
@@ -113,7 +120,7 @@
 
 1. 在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中声明后台任务模式backgroundModes为specialScenarioProcessing，并且在requestPermissions中申请两项后台运行权限。
 
-   ```json
+   ```JSON
    "abilities": [
      {
        // ...
@@ -144,7 +151,7 @@
 
 2. 构建长时任务请求并配置后台模式：创建[ContinuousTaskRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#continuoustaskrequest21)对象，设置backgroundTaskModes为MODE_SPECIAL_SCENARIO_PROCESSING，backgroundTaskSubmodes为SUBMODE_MEDIA_PROCESS_NORMAL_NOTIFICATION，指定任务类型为媒体处理通知场景。
 
-   ```typescript
+   ```TypeScript
    private static getTask(): backgroundTaskManager.ContinuousTaskRequest {
      let continuousTaskRequest = new backgroundTaskManager.ContinuousTaskRequest();
      let modeList: number[] = [backgroundTaskManager.BackgroundTaskMode.MODE_SPECIAL_SCENARIO_PROCESSING];
@@ -156,9 +163,9 @@
    }
    ```
 
-3. 检查权限并启动后台长时任务：先通过isRunning()防止重复启动，构建WantAgent用于通知栏点击跳转，调用[startBackgroundRunning()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundtaskmanagerstartbackgroundrunning21)启动任务并保存返回的continuousTaskId。
+3. 检查权限并启动后台长时任务：先通过isRunning()防止重复启动，构建WantAgent用于通知栏点击跳转，调用[backgroundTaskManager.startBackgroundRunning()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundtaskmanagerstartbackgroundrunning21)启动任务并保存返回的continuousTaskId。
 
-   ```typescript
+   ```TypeScript
    public isRunning(): boolean {
      // Prevent duplicate start of background continuous task
      return this.continuousTaskId !== undefined && this.continuousTaskId > 0;
@@ -204,7 +211,7 @@
 
 4. 在导出页面检查权限并按需申请：导出页面在aboutToAppear()中检查长时任务权限状态，已授权则直接启动后台任务，未授权则弹窗请求。若用户拒绝，则页面内提示无法退出后台继续导出。
 
-   ```typescript
+   ```TypeScript
    continueTaskController.checkSpecialScenarioAuth().then(async (result) => {
      // Request permission when no background continuous task permission for special scenario
      if (result !== backgroundTaskManager.UserAuthResult.GRANTED_ONCE &&
@@ -230,7 +237,7 @@
 
 5. 导出完成后停止后台任务：在视频导出成功或失败后，在适当时机调用stopBackgroundRunning()释放后台任务资源。停止时机通过TimeoutManager管理，应用处于前台时立即停止，应用处于后台时则设置一定延迟，确保用户有足够时间通过实况窗感知结果，本案例中通过BACKGROUND_LIVEVIEW_TIMEOUT_MS常量将延迟设为5分钟。
 
-   ```typescript
+   ```TypeScript
    const isForeground = AppStorage.get<boolean>(StorageConstants.IS_APP_FOREGROUND) ?? true;
    TimeoutManager.getInstance().addTimeout(
      async () => { // Timer: delay stopping LiveView if app is in background
@@ -256,7 +263,7 @@
 
 6. 在UIAbility销毁时兜底清理：在onDestroy()生命周期中停止所有活跃的实况窗和后台任务，防止资源泄漏。
 
-   ```typescript
+   ```TypeScript
    async onDestroy(): Promise<void> {
      Logger.info(TAG, `Ability onDestroy`);
      await LiveViewController.stopAllActiveLiveView(this.context);
@@ -274,21 +281,25 @@
 
 实况窗的生命周期分为三个阶段：创建（startLiveView）、更新（updateLiveView）和结束（stopLiveView）。导出开始时创建实况窗并显示初始进度，Native管线每回调一次进度就更新实况窗内容，导出完成或失败时更新为最终状态并结束实况窗。实况窗管理流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3ouy5LyJQdCCxpQlyM7kww/zh-cn_image_0000002835387577.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E97D70A1612F5C7DDE75B47A92C00D1722C5746410F1A13EF529B441F665CE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/aXMA9oBgTeSlCzUmf8dfVA/zh-cn_image_0000002838586993.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D632FE76CD98BEBD3229219A024714A5A0AAB38746735B87C4FFC1BBFDBC11)
 
 关键接口：
 
 * [liveViewManager.startLiveView()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerstartliveview)：创建并展示实况窗，传入LiveView配置对象。
+
 * [liveViewManager.updateLiveView()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerupdateliveview)：更新实况窗内容，包括进度、标题和胶囊状态。
+
 * [liveViewManager.stopLiveView()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerstopliveview)：结束实况窗，设置最终展示状态和保留时间。
+
 * [liveViewManager.isLiveViewEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerisliveviewenabled)：检查实况窗功能开关是否开启。
+
 * [ExtensionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#extensiontype).EXTENSION_TYPE_PROGRESS：进度条扩展类型，用于在实况窗中展示进度条。
 
 ### 开发步骤
 
 1. 构建实况窗初始配置：构造LiveView对象，标题和胶囊文案均通过resourceManager从资源文件加载，进度为0%。通过buildWantAgent()配置点击跳转能力。
 
-   ```typescript
+   ```TypeScript
    private static async buildDefaultView(context: common.UIAbilityContext, id: number,
      routeUri?: string): Promise<liveViewManager.LiveView> {
      return {
@@ -329,7 +340,7 @@
 
 2. 创建实况窗：调用[liveViewManager.startLiveView()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerstartliveview)创建实况窗。
 
-   ```typescript
+   ```TypeScript
    public async startLiveView(): Promise<liveViewManager.LiveViewResult | undefined> {
      // ...
      this.liveViewId = LiveViewController.genLiveId();
@@ -346,10 +357,9 @@
    }
    ```
 
-
 3. 响应进度回调更新实况窗：在Native导出进度回调中，将进度值同步到实况窗。为避免更新过于频繁触发限流（错误码1003500008），通过isUpdating标志和nextProgress缓存实现更新合并。
 
-   ```typescript
+   ```TypeScript
    public async updateLiveView(progress: number): Promise<void> {
      if (this.isStopping) {
        return;
@@ -380,10 +390,9 @@
    }
    ```
 
-
 4. 控制更新频率防止限流：在executeLiveViewUpdate()中检查距上次更新是否不足1秒，以及进度是否回退，满足条件则跳过本次更新。更新成功后记录时间戳和进度值，用于下次判断。
 
-   ```typescript
+   ```TypeScript
    private async executeLiveViewUpdate(progress: number, isSucc: boolean = true,
      isMute: boolean = true): Promise<liveViewManager.LiveViewResult | undefined> {
      // ...
@@ -399,7 +408,7 @@
 
 5. 结束实况窗：更新实况窗结束态展示内容，设置keepTime明确实况通知在实况结束后保留时间，并调用[liveViewManager.stopLiveView()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#liveviewmanagerstopliveview)结束实况窗。
 
-   ```typescript
+   ```TypeScript
    // Update live view content
    const defaultView = await LiveViewController.buildDefaultView(this.context, this.liveViewId, routeUri);
    defaultView.liveViewData.primary.title = title;
@@ -440,10 +449,9 @@
      }
    ```
 
-
 6. 处理实况窗不可用时的降级通知：当实况窗开关关闭或API调用失败（错误码1003500009）时，降级为系统通知，通过NotificationController.publish()发送普通文本通知，确保用户仍能收到导出结果。
 
-   ```typescript
+   ```TypeScript
    // Check if live view is enabled
    if (!await this.isLiveViewEnabled() && needSendNotification === true) {
      Logger.error(TAG, `LiveView is disabled.`);
@@ -452,10 +460,9 @@
    }
    ```
 
-
 7. 应用被系统回收时批量结束实况窗：在[onDestroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#ondestroy)中调用stopAllActiveLiveView()遍历所有活跃的实况窗Id，根据导出状态调用对应方法结束实况窗。
 
-   ```typescript
+   ```TypeScript
    public static async stopAllActiveLiveView(context: common.UIAbilityContext): Promise<void> {
      const liveViewIds = Array.from(LiveViewController.liveViewTemplates.keys());
      const store = new DraftStore(context);

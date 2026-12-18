@@ -73,14 +73,6 @@ getWatchFaceManager(context: common.UIAbilityContext): WatchFaceManager
 |:------------------------------------|:--------------------|
 |[WatchFaceManager](#watchfacemanager)|返回WatchFaceManager实例。|
 
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
-
-|错误码ID|错误信息|
-|:-------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------|
-|[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types.|
-
 **示例：**
 
 ```typescript
@@ -127,14 +119,6 @@ addWatchFace(config: WatchFaceConfigUnion): Promise<void>
 |类型|说明|
 |:------------|:---------------|
 |Promise<void>|Promise对象，无返回结果。|
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
-
-|错误码ID|错误信息|
-|:-------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.|
 
 **示例：**
 
@@ -183,14 +167,6 @@ generatePreviews(configs: WatchFaceConfigUnion[]): Promise<image.PixelMap[]>
 |类型|说明|
 |:-----------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------|
 |Promise<[image.PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)[]>|Promise对象，返回预览图。返回的PixelMap对象由调用方管理，使用完毕后应及时调用release()释放资源，避免在内存有限的穿戴设备上造成内存泄漏。|
-
-**错误码：**
-
-以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
-
-|错误码ID|错误信息|
-|:-------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.|
 
 **示例：**
 

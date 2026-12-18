@@ -12,11 +12,11 @@
 
 以使用方点击按钮后展示自定义弹窗场景为例，若需实现下图效果，基于promptAction封装弹窗工具类和使用步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/rj6gkI-QRmWAKflkPIo_Tg/zh-cn_image_0000002835547231.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF61D3F25002DBB3FC134F8D118A22C1E1ADA83D77E864B722C851C1351601AD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ZeqF4I3AR9W9B9gKfGmH-g/zh-cn_image_0000002811006772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF7AE982D7EB88B2825CE98C1C5EB01D6D89031B988750C5D488A246336D26C)
 
 1. 使用方通过全局@Builder封装弹窗结构。
 
-   ```typescript
+   ```TypeScript
    @Builder
    export function buildText(_obj: Object) {
      Column({ space: 16 }) {
@@ -56,7 +56,7 @@
 
    1. 在EntryAbility的onWindowStageCreate()方法中，通过AppStorage.setOrCreate()设置全局UIContext对象。
 
-      ```screen
+      ```TypeScript
       onWindowStageCreate(windowStage: window.WindowStage): void {
         // ...
         windowStage.loadContent('pages/Index', (err) => {
@@ -73,7 +73,7 @@
 
    2. 通过openCustomDialog创建打开弹窗的showDialog函数。
 
-      ```typescript
+      ```TypeScript
       import { ComponentContent, promptAction } from '@kit.ArkUI';
       import { hilog } from '@kit.PerformanceAnalysisKit';
       import { BusinessError } from '@kit.BasicServicesKit';
@@ -127,7 +127,7 @@
 
    3. 通过closeCustomDialog创建关闭弹窗的closeDialog函数。
 
-      ```typescript
+      ```TypeScript
       static closeDialog(type: PopViewShowType): void {
         let uiContext = AppStorage.get<UIContext>('uiContext');
         if (uiContext) {
@@ -152,7 +152,7 @@
 
    4. 封装对外的打开和关闭弹窗接口函数。
 
-      ```typescript
+      ```TypeScript
       static showPopView<T extends object>(contentView: WrappedBuilder<[T]>, args: T,
         options?: promptAction.BaseDialogOptions):void {
         PopViewUtils.showDialog(PopViewShowType.OPEN, contentView, args, options);
@@ -165,7 +165,7 @@
 
 3. 使用方调用弹窗工具类传入封装好的弹窗结构实现自定义弹窗。
 
-   ```typescript
+   ```TypeScript
    import { PopViewUtils } from '../model/PopViewUtils';
    // ...
    @Entry

@@ -98,7 +98,7 @@ struct TestIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/N5e4hgRFRQOMKDDhu7U7kw/zh-cn_image_0000002834464321.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB094C5057F699D8BD6A4D2BE5F348ECE28945F47F46DA8EE7AE263923A8046)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Ao-zn7x6SYOWwV1XBQOkrg/zh-cn_image_0000002838523007.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A3188822F2D34F2050CF9F5A3154541A36788271BBE555FACCC42184F7B164)
 
 ## @Builder方法赋值给变量在UI语法中使用
 
@@ -146,7 +146,7 @@ struct IndexItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dr6Blty3Qkm3OatsFZbg1Q/zh-cn_image_0000002806144570.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=D77A6FC233DD95E106A51DE2D4940537DFD01DFB95DE5C8E4712C45521D4873F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/hlMDJTZkQpqXqvni6FZghQ/zh-cn_image_0000002810523102.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1235407A815767D1BB8607ACC1FA855CC98550AFDB07D51E7EB670E7485BF2)
 
 ## @Builder方法赋值给类或者接口的属性
 
@@ -191,7 +191,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/QWVZ3WtkSUiz5dR5BDf3QQ/zh-cn_image_0000002834384327.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4AFA5CDBDD183D5AF906EEF49134673D3B55712DE123A7A92423102455A0A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/MIYfFlBuQvS9R4y5gRjRGQ/zh-cn_image_0000002838483037.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A119FC45446FF3F33D1410C7257ADE6C7572B1EBFD13FAF1910A6C311D52279)
 
 ## 引用传递
 
@@ -235,7 +235,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/DVygfOSyQeqJU5Vb71FMYQ/zh-cn_image_0000002805984636.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=983F9861266EE29B82A9F6BF3F84D16FA852A8A6696D2C8A4EB30F2DE12B4DBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/mE-oSi-bSnC5XhU3kjqYpw/zh-cn_image_0000002810363110.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EE4BFA546E9255D688F16897D3764CFD9A41CDD75514966C7E5C5317368691)
 
 ## 常见问题
 
@@ -287,5 +287,5 @@ struct TestBuilderIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/UZbICdALTGeKKAC4-69htg/zh-cn_image_0000002834464323.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=841D0E4DB593FE027FE8EBFFF4FF10650A067D28A0DDDD7F88C0A794E8FB17CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/X9xI42sES-OY0nhpEmyM9g/zh-cn_image_0000002838523009.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=77B0983791DBD8C7E0DD9F78AAB34853BBB8A8609CB92D5F3279B24E43718D56)
 

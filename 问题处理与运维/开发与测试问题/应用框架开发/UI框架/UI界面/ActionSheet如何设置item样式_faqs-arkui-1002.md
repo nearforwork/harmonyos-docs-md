@@ -65,7 +65,7 @@ struct ShowActionSheetExample {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/31c-FpvRRBCdRReqOG9yeQ/zh-cn_image_0000002658804039.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=089794B3B16BAE6B188F98E93F3A7C015059FCDB17D8F9391A6E825E488FF347 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/31c-FpvRRBCdRReqOG9yeQ/zh-cn_image_0000002658804039.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D2E57778FB3FD17D8F37CC9A09D12D4B0ED62998B0A199E78B3D7232B59F09 "点击放大")
 
 ## 背景知识
 

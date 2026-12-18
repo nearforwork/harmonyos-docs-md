@@ -4,18 +4,24 @@
 
 网格是应用开发中常见的开发场景。它通过相交的横线和竖线，形成整齐有序的网状布局。网格适用于展示图片、媒体文件、购物商品等多种数据。当网格上下滑动时，子组件会带来测量和绘制的性能消耗。本文通过跨页面复用、加速首屏渲染、下拉刷新等场景，介绍ScrollComponents库创建高流畅滑动的网格页面。
 
-ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components/)快速开始章节进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
+ScrollComponents作为高性能滑动解决方案，主要解决组件复用的问题，支持通过少量的代码实现高性能滑动，同时开发者无需关注复用池管理和其他性能优化方案的交互细节。可以参考[ScrollComponents](https://gitcode.com/openharmony-sig/scroll_components)快速开始章节进行安装配置与快速上手。ScrollComponents框架提供了下列功能特性：
 
 * 支持List，WaterFlow，Grid三种常见复杂页面的流畅滑动
+
 * 默认支持懒加载，开发者不用使用[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach)和定义IDataSource数据源，减少一定的代码量
+
 * 支持组件复用，解决滑动丢帧，提升滑动性能
+
 * 支持复用池共享，满足跨页面跨父组件复用能力
+
 * 支持预创建，减少冷启动首次滑动丢帧，提升滑动性能
+
 * 支持预加载，滑动过程提前加载数据，提升浏览体验
 
 ## 约束与限制
 
 * 不支持[设置子组件所占行列数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-grid#设置子组件所占行列数)
+
 * 不支持捏合手势识别
 
 ## 实现原理
@@ -26,14 +32,17 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
-**图1**RecyclerView整体流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/1CAs7y9_TZaQ-VGsX-sS_w/zh-cn_image_0000002835386729.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20E61A0AF90F88A2DFB679B4C61C9C3FFAD12EE29FBB02DE986A81604406B5D "单击放大")
+**图1** RecyclerView整体流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/YBoKoYRfRyuPvbqM3K6oNQ/zh-cn_image_0000002838705753.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BC6809BA20E763792644B66FF90166D034FB7C2E29F5EA090B27F71699A67B)
 
 ### 开发流程
 
-1. 自定义网格的视图管理器 GridManager仅具备基础的视图能力，开发者需要使用组件复用能力，需定义一个继承自GridManager的类，并实现onWillCreateItem()接口，具体可参考[4.注册子节点模板](#li616965082419)。核心代码如下：
+1. 自定义网格的视图管理器
 
-   ```screen
+   GridManager仅具备基础的视图能力，开发者需要使用组件复用能力，需定义一个继承自GridManager的类，并实现onWillCreateItem()接口，具体可参考步骤4注册子节点模板。核心代码如下：
+
+   ```TypeScript
    import { GridManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
    // ...
 
@@ -56,11 +65,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    > 说明
    >
    > 如果开发者想通过ScrollComponents快速创建网格，方便使用懒加载、预创建等提升滑动效率的能力，而不考虑组件复用，则直接使用ScrollComponents库提供的GridManager创建网格视图管理器即可。具体可参考[通过GridManager实现网格视图](https://gitcode.com/openharmony-sig/scroll_components#通过gridmanager实现网格视图)。
+2. 网格组件初始化
 
+   页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
 
-2. 网格组件初始化 页面初始化时，开发者通过视图管理器的setViewStyle()接口，给视图设置对应的视图属性。
-
-   ```screen
+   ```TypeScript
    aboutToAppear(): void {
      this.gridViewManager.setViewStyle()
        .alignItems(GridItemAlignment.STRETCH);
@@ -72,12 +81,13 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    }
    ```
 
-
 3. 设置数据源并渲染组件
+
    1. 开发者通过自定义的视图管理器调用setDataSource()方法设置数据。ScrollComponents库默认支持懒加载，提供了基于懒加载的数据增删改查能力，开发者无需关心LazyForEach的使用限制，无需定义DataSource，引入即用。懒加载接口可参考：基于[LazyNodeAdapter 类](https://gitcode.com/openharmony-sig/scroll_components/blob/master/docs/Reference_zh.md#lazynodeadapter-类)为视图管理器提供懒加载能力。
+
    2. 开发者通过自定义的视图管理器调用registerNodeItem()接口，注册item子节点模板，传入模板名称和节点构建函数。
 
-      ```screen
+      ```TypeScript
       import { GridManager, type NodeItem, RecyclerView } from '@hadss/scroll_components';
       import WordGridViewModel from '../viewModel/WordGridViewModel';
       import type WordViewModel from '../viewModel/WordViewModel';
@@ -107,7 +117,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       };
       ```
 
-      ```screen
+      ```TypeScript
       @Observed
       export default class WordGridViewModel {
         @Track public data: WordViewModel[] = [];
@@ -127,18 +137,18 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       ```
 
       > 说明
-      >
       > 1. 注册子节点模板方法registerNodeItem()中使用@builder函数目前仅支持全局。
       >
       > 2. 开发者如果使用this.gridViewManager.preCreate()实现组件预创建，则需要在注册节点模板后预创建组件。
 
-
 4. 注册子节点模板
 
    开发者自定义模板后，在定义视图管理器时需要实现onWillCreateItem()接口，并在此接口中通过dequeueReusableNodeByType()获取可复用node，实现组件复用，同时也需要在复用组件的aboutToReuse生命周期中，对数据进行更新。
-   1. 单元格结构类型相同 如果复用的单元格组件结构相同，数据不同时，直接注册节点模板。
+   1. 单元格结构类型相同
 
-      ```screen
+      如果复用的单元格组件结构相同，数据不同时，直接注册节点模板。
+
+      ```TypeScript
       import WordCell from './WordCellComponent';
 
       /**
@@ -173,19 +183,23 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       };
       ```
 
-   2. 单元格内子组件可拆分组合 如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
+   2. 单元格内子组件可拆分组合
 
-      **图2**可拆分组件复用创建流程图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/2WgEdNsaQL6UdTd9EJ_tDA/zh-cn_image_0000002835386727.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4B5AEDD8365C8D8E56844FD9C72844FE9514495437698F6E476A884038A5E34 "单击放大")
+      如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
+
+      **图2** 可拆分组件复用创建流程图
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DozT9Tt4Q0a7KVhinJPkEA/zh-cn_image_0000002810425834.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C133C024C7D13F71EC5C0D2D45259290C11F7479BAA78E65501D40B8CB9139EC)
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
-      **图3**日志效果图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/IDqwYmRQTKWbB-Sc9hMGfQ/zh-cn_image_0000002806947074.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7693262C349985838C82798A9DF086D23715EC9F567AC016886C5B3D5999214F "单击放大")
+      **图3** 日志效果图
+
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vykDgA3MRUSOJh5oHkHfqA/zh-cn_image_0000002810585820.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8090E2121C620F33667E25CAD1CF7A4A490A078DD95AEE4A340BC336963CB2CE)
 
       子组件1：
 
-      ```screen
+      ```TypeScript
       // child component in item
       @Component
       export default struct UserCardComponent {
@@ -209,7 +223,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       子组件2：
 
-      ```screen
+      ```TypeScript
       // child component in item
       @Component
       export default struct ManagerCardComponent {
@@ -233,7 +247,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       单元格组件：
 
-      ```screen
+      ```TypeScript
       // item component
       @Component
       export default struct CardComponent {
@@ -280,7 +294,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
       组件注册：
 
-      ```screen
+      ```TypeScript
       // card grid view
       @Component
       export default struct CardGridComponent {
@@ -319,9 +333,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       }
       ```
 
-   3. 单元格结构类型不同 如果GridItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用GridItem困难，则可定义多个复用模板。
+   3. 单元格结构类型不同
 
-      ```screen
+      如果GridItem结构差异较大，包括布局差异大、差异的组件数量较多、组件类型不同等因素，导致直接复用GridItem困难，则可定义多个复用模板。
+
+      ```TypeScript
       @Component
       export default struct WorkComponent {
         // ...
@@ -358,9 +374,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 ### 开发步骤
 
-1. 定义复用池单例 RecyclerView默认会生成一个RecycledPool，通过定义复用池单例存储该pool，提供跨页面使用。以下单例仅做参考，开发者可自行封装。
+1. 定义复用池单例
 
-   ```screen
+   RecyclerView默认会生成一个RecycledPool，通过定义复用池单例存储该pool，提供跨页面使用。以下单例仅做参考，开发者可自行封装。
+
+   ```TypeScript
    import type { RecycledPool } from '@hadss/scroll_components';
 
    export class Utils {
@@ -371,9 +389,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    }
    ```
 
-2. 复用池单例保存RecycledPool GridManager提供getRecyclePool()方法可获取RecycledPool，然后存储在全局单例中。
+2. 复用池单例保存RecycledPool
 
-   ```screen
+   GridManager提供getRecyclePool()方法可获取RecycledPool，然后存储在全局单例中。
+
+   ```TypeScript
    @Component
    export default struct WorkComponent {
      // ...
@@ -392,10 +412,11 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    };
    ```
 
+3. 跨页面共享单例中的RecycledPool
 
-3. 跨页面共享单例中的RecycledPool 跨页面使用registerRecyclePool，将全局单例中的RecyclePool注册到该页面定义的Grid视图类对象上，实现跨页面不同RecyclerView视图的复用池共享。
+   跨页面使用registerRecyclePool，将全局单例中的RecyclePool注册到该页面定义的Grid视图类对象上，实现跨页面不同RecyclerView视图的复用池共享。
 
-   ```screen
+   ```TypeScript
    @Component
    export default struct PhotoGridComponent {
      // ...
@@ -428,7 +449,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 
 核心代码参考如下：
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   // register the reusable template.
@@ -450,19 +471,22 @@ public aboutToAppear(): void {
 
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
 
-**图4**@Reusable测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BgPaBY8mQQOMZfil9lz-Sg/zh-cn_image_0000002806947076.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB0F8AB9E8D810E1589492CC3F93AA66D8919E51333F4E02C71AA1864AF8A06 "单击放大")
+**图4** @Reusable测试结果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IndQfNNmQb-UozbCqVWItA/zh-cn_image_0000002838585741.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCEFD4B2B5BE29579E5AB457D8432A29FDF405E5980BE0EFFBEDA91D3CDB7C2)
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
-**图5**ScrollComponents测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/aZgRWGJiTHaIWsMmPrsQZw/zh-cn_image_0000002806947078.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=732979AC7DDEBC11ECDC853181C6F671F3E0F2CE306A33C36CE1D137C95D54A3 "单击放大")
+**图5** ScrollComponents测试结果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/E45AFeafQOqv9XkrGy6fow/zh-cn_image_0000002838705755.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC7A443374463B315AD1B0ABA6777394C9496A9A6ECECCF03E57FD5BFEBD1DB)
+
+**表1**
 
 |实现方式|冷启动完成时延|主线程空闲时间|首屏组件创建时间|
 |:---------------|:------|:------|:-------|
 |ScrollComponents|2.5s|281ms|223ms|
 |@Reusable|2.8s|998ms|467ms|
-[**表1**]
 
 结论：ScrollComponents在冷启动场景下，完成时延优于原生@Reusable。整体完成时延优化300ms。
 
@@ -476,7 +500,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 1. 使用Refresh组件扩展下拉刷新状态回调。
 
-   ```screen
+   ```TypeScript
    @Component
    export default struct WorkComponent {
      // ...
@@ -501,10 +525,9 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
    };
    ```
 
-
 2. 接收回调后触发数据刷新
 
-   ```screen
+   ```TypeScript
    @Observed
    export default class WorkGridViewModel {
      // ...
@@ -546,7 +569,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 1. 增加监听事件onScrollIndex()
 
-   ```screen
+   ```TypeScript
    @Component
    export default struct WorkComponent {
      // ...
@@ -569,7 +592,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 2. 触发回调，请求数据并追加到数据源
 
-   ```screen
+   ```TypeScript
    @Observed
    export default class WorkGridViewModel {
      // ...
@@ -616,6 +639,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 ### 场景描述
 
 * 通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式
+
 * 通过layoutDirection设置网格布局的主轴方向
 
 ### 开发步骤
@@ -624,7 +648,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 
 通过设置行列数量与尺寸占比可以确定网格布局的整体排列方式。效果参考：[设置行列数量与占比](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-grid#设置行列数量与占比)。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle()
@@ -637,7 +661,7 @@ public aboutToAppear(): void {
 
 通过layoutDirection设置网格布局的主轴方向，决定子组件的排列方式。效果参考：[设置主轴方向](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-grid#设置主轴方向)。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle()
@@ -656,7 +680,7 @@ public aboutToAppear(): void {
 
 在单元格组件中添加文本组件进行数据显示。
 
-```screen
+```TypeScript
 // item component
 @Component
 export default struct WordCell {
@@ -687,11 +711,11 @@ export default struct WordCell {
 
 分别设置columnsGap和rowsGap为8vp。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle()
-    .columnsGap(8) // set column spacing to 8vp. 
+    .columnsGap(8) // set column spacing to 8vp.
     .rowsGap(8); // set row spacing to 8vp.
   // ...
 }
@@ -707,7 +731,7 @@ public aboutToAppear(): void {
 
 通过columnsTemplate设置网格为三列等份网格。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   // only set the columnsTemplate property. when the content exceeds the grid area, it can be scrolled vertically.
@@ -727,7 +751,7 @@ public aboutToAppear(): void {
 
 1. 绑定Scroller对象
 
-   ```screen
+   ```TypeScript
    // card grid view
    @Component
    export default struct CardGridComponent {
@@ -774,10 +798,9 @@ public aboutToAppear(): void {
    };
    ```
 
-
 2. 通过Scroller对象的scrollPage方法进行翻页。
 
-   ```screen
+   ```TypeScript
    @Observed
    export default class CardGridViewModel {
      // ...
@@ -822,7 +845,7 @@ public aboutToAppear(): void {
 
 通过nestedScroll设置前后两个方向的嵌套滚动模式，实现与父组件的滚动联动。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle(this.scroller)
@@ -843,10 +866,12 @@ public aboutToAppear(): void {
 ### 开发步骤
 
 1. 设置属性editMode(true)设置网格是否进入编辑模式，进入编辑模式可以拖拽网格组件内部单元格。
+
 2. 在[onItemDragStart()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#onitemdragstart8)回调中设置拖拽过程中显示的图片。
+
 3. 在[onItemDrop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#onitemdrop8)回调中获取拖拽起始位置，和拖拽插入位置，并在[onItemDrop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#onitemdrop8)回调中完成转移数组位置逻辑。
 
-   ```screen
+   ```TypeScript
    @Component
    export default struct WorkComponent {
      // ...
@@ -881,7 +906,7 @@ public aboutToAppear(): void {
    };
    ```
 
-   ```screen
+   ```TypeScript
    @Observed
    export default class WorkGridViewModel {
      // ...
@@ -914,7 +939,7 @@ public aboutToAppear(): void {
 
 通过设置maxCount、minCount、cellLength实现自适应。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   this.gridViewManager.setViewStyle()
     .width('90%')
@@ -939,7 +964,7 @@ public aboutToAppear(): void {
 
 通过设置columnsTemplate为repeat(auto-fill, 70)实现自适应列数。
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle()
@@ -960,7 +985,7 @@ aboutToAppear(): void {
 
 设置alignItems为GridItemAlignment.STRETCH时，以当前行最高的单元格高度为其他单元格的高度。
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   this.gridViewManager.setViewStyle()
     .alignItems(GridItemAlignment.STRETCH);
@@ -978,7 +1003,7 @@ aboutToAppear(): void {
 
 开启边缘渐隐，并设置边缘渐隐长度为40vp。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setViewStyle()
@@ -997,7 +1022,7 @@ public aboutToAppear(): void {
 
 使用gridViewManager.setItemViewStyle()设置单元格样式和属性。
 
-```screen
+```TypeScript
 public aboutToAppear(): void {
   // ...
   this.gridViewManager.setItemViewStyle((gridItem) => {
@@ -1020,7 +1045,7 @@ public aboutToAppear(): void {
 
 1. 绑定长按手势
 
-   ```screen
+   ```TypeScript
    // item component
    @Component
    export default struct CardComponent {
@@ -1051,10 +1076,9 @@ public aboutToAppear(): void {
    };
    ```
 
-
 2. 响应删除事件
 
-   ```screen
+   ```TypeScript
    public aboutToAppear(): void {
      // ...
      // register 'delete' event listener.
@@ -1075,7 +1099,7 @@ public aboutToAppear(): void {
 
 3. 通过this.gridViewManager?.nodeAdapter.deleteData()删除数据及组件
 
-   ```screen
+   ```TypeScript
    /**
     * delete data by user id
     *

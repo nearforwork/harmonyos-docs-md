@@ -2,7 +2,7 @@
 
 **Q：自动签名时提示"The signature does not take effect or has expired. It May be the current system time is inaccurate, please calibrate the system time and sign again"错误，自动生成签名失败。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/TIXo8UkzSt-7zuj-yv9_0Q/zh-cn_image_0000002773151448.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A6DC5A3CCFDEC6268D29AFF4F478790284F3B0DCEFA56AC1DA1C57CA3E4B37 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/TIXo8UkzSt-7zuj-yv9_0Q/zh-cn_image_0000002773151448.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64A8E5500785D1C312C29C88F60FA4170DCD725B6DC3F4898A73A17EB64C855 "点击放大")
 
 **A**：报错原因：本地PC和服务器时间不一致。请将本地PC时间与北京时间进行对比，精确到秒。
 

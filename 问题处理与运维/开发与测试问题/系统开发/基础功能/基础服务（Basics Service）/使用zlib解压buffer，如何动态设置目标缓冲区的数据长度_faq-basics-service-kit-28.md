@@ -17,7 +17,7 @@
 3. ArrayBuffer数组对象元素按顺序循环合并为一个最终输出的Uint8Array对象。
 4. 参考示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/aKM3rcXRQp67TqrzWT9RWw/zh-cn_image_0000002628613904.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5903378D3BFEA2E640D282D59760A18326523B3AE50D7EC85E780D57ABA8560F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/aKM3rcXRQp67TqrzWT9RWw/zh-cn_image_0000002628613904.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=27B2932ADE735418E6436D71E83EFA1009EAE1B735A923AC7B03883EEE75933E "点击放大")
 
 * **核心解压逻辑：**
   * inBuf：ArrayBuffer转strm：zlib.ZStream，每次的大小为readLen。

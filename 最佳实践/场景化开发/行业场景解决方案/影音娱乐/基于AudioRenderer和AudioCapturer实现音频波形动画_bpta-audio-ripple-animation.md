@@ -4,22 +4,23 @@
 
 音频波形动画是音频数据的线性波形显示，其中，水平X轴用于衡量时间，垂直Y轴用于衡量振幅，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Sv-GkSG9SdSzhA74Y_nnWA/zh-cn_image_0000002835386567.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50704415251427C7F14781EE7E51F75FF1F31BEB3FC97343EBE5A15300ED447 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59hrkmEUQp2XUrD8IQZa7g/zh-cn_image_0000002811006848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1C06A6EBF50511E299530D21C4B2B0341BA7DEF6A1ED937169CFF4FB50EB14)
 
 由于音频波形可以清晰地显示振幅变化，因此非常适合于直观显示声音、音乐等的音量大小变化，常用于用户在录音或播放录音过程中实时展示音量大小的场景。
 
 本文将介绍以下两种音频波形场景的实现：
 
-* [基于AudioRenderer实现音频播放波形](#section1373162254116)
-* [基于AudioCapturer实现音频录制波形](#section223649195014)
+* [基于AudioRenderer实现音频播放波形](#基于audiorenderer实现音频播放波形)
+
+* [基于AudioCapturer实现音频录制波形](#基于audiocapturer实现音频录制波形)
 
 ## 实现原理
 
 dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示中，通常使用dBFS衡量数字音频中的信号强度。其计算公式如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/nPQoFgrmSnOVaK3UUvTqPQ/zh-cn_formulaimage_0000002835546543.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=08AF840E63E86E99DE0134639114F296F4DDF2EA215B5450811A8046627484C1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bQadJESqSA6_Pa0byjcbdw/zh-cn_image_0000002839126743.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=79285BCF633F243CD49E58145EE9A384173D77620988B58807C7322707508D15)
 
-其中，A表示当前采样点的振幅值（即该时刻音频数据的瞬时数值）。A~max~表示在当前位深下，系统所能表示的最大振幅值。
+其中，A表示当前采样点的振幅值（即该时刻音频数据的瞬时数值）。Amax表示在当前位深下，系统所能表示的最大振幅值。
 
 在波形动画实现中，首先将音频采样数据转换为dBFS值，然后将这些值映射为画布上的垂直高度，并通过动画逐帧向左平移，重复以上步骤后，即可实现音频波形的动态显示。
 
@@ -29,17 +30,17 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发录音播放等场景时，为了体现当前播放音量的大小，需要实现音频播放波形，下面将介绍如何基于AudioRenderer实现音频播放波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/pPzqpQYqRvSK9TxoWYhymw/zh-cn_image_0000002835546535.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C90420F0F1EAF93836F48551D2CDF25DD2644108765ED55AE2C639D59F66CB9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1U8S832fTxmmQiH44rQCHQ/zh-cn_image_0000002811166834.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=42019206DF1A73CE4B661935FD33D905B0770A3285E388320A52E8A1BE5422A0)
 
 ### 实现原理
 
-在基于[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-audiorenderer)实现音频播放波形场景中，需要定时计算获取音频的dBFS。因为需要定时绘制dBFS，所以需要计算这一段时间内的平均音频位深。然后，根据平均位深计算当前的dBFS，将对应高度的线条绘制到画布上。最后，通过动画移动画布，从而实现音频播放波形。
+在基于[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)实现音频播放波形场景中，需要定时计算获取音频的dBFS。因为需要定时绘制dBFS，所以需要计算这一段时间内的平均音频位深。然后，根据平均位深计算当前的dBFS，将对应高度的线条绘制到画布上。最后，通过动画移动画布，从而实现音频播放波形。
 
 ### 开发步骤
 
 1. 初始化AudioRenderer，在回调函数writeData()中需要计算位深的总数，便于后续计算其平均值。
 
-   ```typescript
+   ```TypeScript
    this.renderer.on('writeData', (buffer: ArrayBuffer) => {
      let lastLen: number = this.fileSize - this.readOffset;
      let readLen: number = lastLen >= buffer.byteLength ? buffer.byteLength : lastLen;
@@ -67,10 +68,9 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
    > 说明
    >
    > 为了后续波形显示，此处在处理音频数据时，将当前获取的位深进行了平方。
-
 2. 根据音频数据的位深计算对应的dBFS。例如，在画布移动6px后，根据这段时间的总位深sampleValSum及其采样的数量sampleValCnt计算平均位深，再根据平均位深计算这段时间的dBFS。
 
-   ```typescript
+   ```TypeScript
    calculateDecibel(): number {
      if (this.sampleValCnt === 0) {
        return 0;
@@ -87,7 +87,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 3. 将数据绘制到画布上，通过移动画布实现音频波形动效。
 
-   ```typescript
+   ```TypeScript
    drawOnPlay(): void {
      let drawCanvas = this.forwardCanvas;
      let xPos = this.drawXPos + this.dWidth + 2 * Constants.LINE_SPACE;
@@ -119,7 +119,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发通讯软件的语音录制发送、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。下面将介绍如何基于AudioCapturer实现音频录制波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/ti3LqgP9Q_OX12O5272Tog/zh-cn_image_0000002806946916.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3BCC9D39420524B4506BD72DBAF6056D48EEC61EE9EBB58DC032DABEAA40999 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/EGn5CJBcRHq6X8AF6evIOQ/zh-cn_image_0000002839206755.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D2CA21D2C3EE6DC009C04EB4B6BBADC733C8706302C19A554A6C746C29AD7F)
 
 ### 实现原理
 
@@ -129,7 +129,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 1. 初始化AudioCapturer，在回调函数readData()中需要计算位深的总数，便于后续计算其平均值。
 
-   ```screen
+   ```TypeScript
    this.capturer.on('readData', (buffer: ArrayBuffer) => {
      let options: WriteOptions = { offset: this.writeOffset, length: buffer.byteLength };
      fileIo.writeSync(this.recordFile?.fd, buffer, options);
@@ -147,7 +147,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 2. 根据音频数据的位深计算对应的dBFS。例如，在画布移动6px后，根据这段时间的总位深sampleValSum及其采样的数量sampleValCnt计算平均位深，再根据平均位深计算这段时间的dBFS。
 
-   ```typescript
+   ```TypeScript
    calculateDecibel(): number {
      if (this.sampleValCnt === 0) {
        return 0;
@@ -164,7 +164,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 3. 将数据绘制到画布上，通过移动画布实现音频波形动效。
 
-   ```screen
+   ```TypeScript
    drawOnRecord() {
      let drawCanvas: number = this.forwardCanvas;
      let xPos: number = this.drawXPos + this.dWidth + Constants.LINE_SPACE;

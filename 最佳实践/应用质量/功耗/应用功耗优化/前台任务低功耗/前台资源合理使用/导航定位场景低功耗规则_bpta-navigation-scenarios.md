@@ -47,12 +47,12 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
   hilog | grep usage
   ```
 
-* 执行效果如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/c8Wk7OsZQYKhBtJqfd15tQ/zh-cn_image_0000002807107934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED62E46A059476B1E836D5B9680827F69113337B43EC3C6DCBFC9CD52A303C8 "单击放大")
+* 执行效果如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ht_I7OGmTdOrkzsaYpYJ4w/zh-cn_image_0000002810551306.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCDE3D073DF9427BB137E676C4AA2018152D9C691EB338B8DCD248D9A5448D6E "单击放大")
 
 ## 结果对比
 
-* 优化前： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/ZCyVhIeTQeSu7hEJ8BUK3A/zh-cn_image_0000002806948022.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3D448D77B24BE1CE26D38DA94A66AFAF08C365253EB9A99829D6D9D714D4E2 "单击放大")
+* 优化前： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ixYU6mGtT7yJYBIJLI5FBw/zh-cn_image_0000002838671241.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A163F442DB61076FA9A84C5DD8BD2D362C4E49E0177FCCB3CC6D3A1CFC7416E "单击放大")
 
 
-* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/9kseFxEBTGOnLC23dhHhpQ/zh-cn_image_0000002807107940.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6AE5EEB4A7CC08129135643C580DBDB9728D78FD258D40A52D74AF2847C9A17 "单击放大")
+* 优化后，图中字段证明系统低功耗方案使能成功（根据实验室测试功耗，功耗负载降低约43.89%。）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/IYCkcTsnQU-Lt_0X6OBSPg/zh-cn_image_0000002810391300.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB90D99244A60F90C853899FB851212AB35CF8A70D6865166016A1F810CC1B0C "单击放大")
 

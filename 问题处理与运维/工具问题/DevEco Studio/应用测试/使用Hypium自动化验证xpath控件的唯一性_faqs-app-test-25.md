@@ -4,7 +4,7 @@
 
 Hypium自动化在定位器中，通过XPath语法写的XPath路径，在定位器的哪里验证该XPath是否唯一？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/koEnwnDWSVy2xZ-qrvTVIA/zh-cn_image_0000002628569454.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E12FEFF522750E5C12D02D76B5A5151315483A3884DB84B3ECA9B0675A96CAB6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/koEnwnDWSVy2xZ-qrvTVIA/zh-cn_image_0000002628569454.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC55207AA33700451DFFE1F7FBAD2638145F6E829AD6D82839AB8011926E4896 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@ Hypium自动化在定位器中，通过XPath语法写的XPath路径，在定位�
 
 ## 解决方案
 
-* 用户可以根据控件的key、text、type内容来搜索指定控件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tKIhLlxATg-BQ3lcpcZ-1g/zh-cn_image_0000002658928773.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=09363B717ED380858C36D8F54C393030A932D4292A3D18F75D256455D5C88941 "点击放大")
+* 用户可以根据控件的key、text、type内容来搜索指定控件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/tKIhLlxATg-BQ3lcpcZ-1g/zh-cn_image_0000002658928773.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD8D1F15AA805C720DACBE222825A74DCDE52E02E07E1630B68D3EE8B4713E02 "点击放大")
 
 * 通过API方法实现XPath语法验证控件是否唯一。
 
@@ -49,5 +49,5 @@ Q：使用"hdc shell uitest dumpLayout"指令获取到的控件树如何实现UI
 
 A：控件树中类型为空串的节点代表当前的屏幕信息，类型为root和WindowScene和当前屏幕的对应关系可以通过UiViewer查看，如果想实现UI自动化，推荐使用[DevEco Testing Hypium](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hypium-python-guidelines#section16890204264419)的UiViewer插件，可以对控件树进行可视化和获取控件的信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/b6D03cssTJeJqycFnVeOwA/zh-cn_image_0000002658808825.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=43749FE632A72EC55171E49DBC5BFA42FFF0925011B5D9F3BB2042A1F0335ABE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/b6D03cssTJeJqycFnVeOwA/zh-cn_image_0000002658808825.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F3579E3710E38399F012D692E13D30000B91D56A72C0EE213EE71EB751255E "点击放大")
 

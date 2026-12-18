@@ -8,16 +8,16 @@
 
 * 选择开发者管理ID、证书和Profile->APP ID->开放能力管理，点击选择应用下拉框，配置对应的应用，在下方搜索栏搜索输入外设驱动访问权限，最后点击"外设驱动访问权限"对应的"申请"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1D6L3SncQmS4sppBIurLIA/zh-cn_image_0000002834385569.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE337015A9FCFC91D180DE5FF5C60D07964569CB73C85A0EA0DD0D3E8AC66BC4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8yZAqnksQZ6sxNeYOq0PyA/zh-cn_image_0000002810364356.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AF08444C4C09566CEB024BFBAFF8245892427F985292F70BC6DAA0762D5ECA)
 * 参考"申请原因"中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击"提交"按钮。（ 注：若当前应用申请驱动权限，无需填写AppId。）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iPBNHVgjQQ-JGpThjrpKyQ/zh-cn_image_0000002805985880.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C3952EB5655B72B0C47301575DC1A77E5CED1FC297C0B4DB7CD953B15C9AA7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OlRmFJE6SWeBtVALPEMoBg/zh-cn_image_0000002838524253.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5A7616C2BD9A949B0B4C4CF4ADE1F2913D648A90E2833B96FDBE2C60D189A71)
 * 返回"开放能力管理"页面，申请状态变为"申请中"，1~3个工作日内反馈申请结果，请留意互动中心的"服务开通申请"信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HR7QGF04QHyyycRxkhdzhQ/zh-cn_image_0000002834465563.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF5E746C3073A904FC3AED4AADA4A5CD0FD7F606E17D2A61F35B0AB8BDDADAA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gPa1A2lWQ9uB4LAeOa2bVg/zh-cn_image_0000002810524352.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A697090C241D2950B2AEC997787E1EB6F19924136DC30736247FD1EABECF7C)
 * 申请通过后，申请状态从"申请中"会变为"已通过"，至此，应用已成功获取外设驱动访问权限。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/iM7PW4wQS9Wa4uW1WIuWqw/zh-cn_image_0000002806145814.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=95DDE86C9CC486309AAA7DE244455D691EA3B35A973703F39E7E2C5B50417B48)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kQJ8eSZhTau9x4PYVGiDNA/zh-cn_image_0000002838484285.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC3DF3928E9BB4C0C0776CFC66A968EC48C62BE9EDD65CF9B6789F01A8DB947)
 
 ## 权限申请限制
 

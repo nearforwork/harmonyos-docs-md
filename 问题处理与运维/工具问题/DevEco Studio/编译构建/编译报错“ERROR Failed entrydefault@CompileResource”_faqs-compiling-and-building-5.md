@@ -4,7 +4,7 @@
 
 在构建依赖HSP的HAP模块时，如果出现"ERROR: Failed :entry:default@CompileResource"错误，提示某资源文件不存在，但该资源文件实际存在于HSP内，请检查以下几点：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EYf0Ga82QgG7zS7GPH6QCQ/zh-cn_image_0000002624638376.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB8C6BEB87924C061108A0AECC1BED265DE3B215D95563C21D9A3F70E0C1E3C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/EYf0Ga82QgG7zS7GPH6QCQ/zh-cn_image_0000002624638376.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5E36FE9B06BB76B7F43B0DCD1C1FEA23949539E6EFABB02D5EAF10A5BA1712)
 
 **问题原因**
 
@@ -14,5 +14,5 @@
 
 * 在各引用的HSP的module.json5中搜索对应资源，确认引入该资源的来源；
 * 可以在引用方HAP内或appScope中添加相应资源以规避问题；
-* 在引用方HAP的module.json5中声明相同的内容，可以在合并冲突时优先使用引用方HAP中的内容。例如，上图中的报错是由于HSP申请权限引起的，可以通过在引用方HAP中申请相同的权限来避免合并HSP中的这部分内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/X9Cc4NfQQFKYrBz5BaCD0g/zh-cn_image_0000002654837781.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF859353F4EDA010C33FEAA348A8C7158416C459C12B1906EF87DEA909C9B712)
+* 在引用方HAP的module.json5中声明相同的内容，可以在合并冲突时优先使用引用方HAP中的内容。例如，上图中的报错是由于HSP申请权限引起的，可以通过在引用方HAP中申请相同的权限来避免合并HSP中的这部分内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/X9Cc4NfQQFKYrBz5BaCD0g/zh-cn_image_0000002654837781.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC153E775AEBF585178626191495BBE6374AD469619D2FA2186CBF2BCFD80BE5)
 

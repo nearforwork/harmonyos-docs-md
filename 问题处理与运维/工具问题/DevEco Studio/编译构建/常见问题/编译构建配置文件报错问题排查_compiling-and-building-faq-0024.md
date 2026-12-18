@@ -85,7 +85,7 @@ Detail: Please check the following fields.
 * instancePath：错误所在的文件位置。'module.abilities[0]'表示在module.json5文件中的第一个abilities。
 * keyword：标识当前报错字段的可选属性，包括 'required'、'oneOf'、'enum'、'propertyNames'。
   * required：表示该字段为必选配置项。若缺失或拼写错误将导致属性未配置。
-  * oneOf：表示当前配置不符合oneOf要求。通过instancePath已经确认报错出现在abilities标签，在DevEco Studio中，按住Ctrl点击"abilities"跳转到对应的module.json文件，可以查看到必须配置以下两组中的一组。根据对比排查，可识别到因拼写错误导致"name"属性未配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Qz2s0OC2QqSsV0cr9CIvgw/zh-cn_image_0000002772707696.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A359FD54B183CB69FFE1A8B58E39FB00519B2112BBB9BE91E5FC5BFA88C823)
+  * oneOf：表示当前配置不符合oneOf要求。通过instancePath已经确认报错出现在abilities标签，在DevEco Studio中，按住Ctrl点击"abilities"跳转到对应的module.json文件，可以查看到必须配置以下两组中的一组。根据对比排查，可识别到因拼写错误导致"name"属性未配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Qz2s0OC2QqSsV0cr9CIvgw/zh-cn_image_0000002772707696.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1180D235441CD445DF0F8A8A4CB27071FEC6BCE40CE49DDC2CE73568217F2E3A)
 
   * enum：所有可配置的属性。开发者可根据枚举值确认属性的正确写法。
   * propertyNames：字段拼写错误时，propertyName: 'nam'指明 "nam" 为错误属性。
@@ -95,9 +95,9 @@ Detail: Please check the following fields.
 
 **Q：打包APP时，出现"uri datashareproxy://bundleName/** in proxy data is duplicated"的提示。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/uyxGlQjPS4OKyUpdvhykuA/zh-cn_image_0000002802147679.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=00950628AAB9D02AE6FA3999F495DB92C3AFD530DDAEDB8CE9AA49210F58663A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/uyxGlQjPS4OKyUpdvhykuA/zh-cn_image_0000002802147679.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43D1DA79E79E71FD2F9B85F23E53F5C9931E597A6C27AFA15395F8E9C503193 "点击放大")
 
 **A**：proxyData 标识模块提供的数据代理列表，仅允许 entry 和 feature 配置，不同 proxyData 中配置的 URI 不得重复。遇到此问题，检查模块间是否配置了相同的 URI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/KhxF51NoT8mUm9PaMUwnQA/zh-cn_image_0000002802147681.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF68137E2B4BA90BC8D810C0D2F08EB7BDEC12B0F1DF97362901820A89FC6A41 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/KhxF51NoT8mUm9PaMUwnQA/zh-cn_image_0000002802147681.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8A5823FBAA555DDA95D4EDCE326DD1CC8E44E5F86761759854530195CFAFE6 "点击放大")
 

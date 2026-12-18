@@ -6,7 +6,7 @@ AppStorageV2只有connect、remove、keys方法，没有update更新方法，如
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ovJFLMD4SbCZWEi75JmkgQ/zh-cn_image_0000002628600020.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=39861D82297075309574B59B697DC720308F1D2258EC9F15E2E08EA78735933D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ovJFLMD4SbCZWEi75JmkgQ/zh-cn_image_0000002628600020.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E4D00D7BF17558A8B64BA04A3E858D046487D1722FC6AF293FB2BBD70DAEB5 "点击放大")
 
 ## 背景知识
 

@@ -30,7 +30,7 @@
      |页面加载完成到开始显示网页|H:RenderFrameImpl::didStopLoading到之后的第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers|5.5ms|
      |总耗时|-|5661.5|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sXJz_r20T9KquAqAx2TJyw/zh-cn_image_0000002792210187.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DA215C1A475571B2D693ECDC7BA599647131A4EA4FA97897FBDC19EC111788 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/sXJz_r20T9KquAqAx2TJyw/zh-cn_image_0000002792210187.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A0C03A2EB5CFD18B588E349F04B3FE5D872B420A132314D60E7D6CB81547CE "单击放大")
    * 耗时集中在html解析、子资源下载到页面加载完成：
      * 以下表和图为例，耗时主要集中在html解析、子资源下载到页面加载完成部分（1.7s）。
 
@@ -43,30 +43,30 @@
        |页面加载完成到开始显示网页|H:RenderFrameImpl::didStopLoading到之后第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers|88.4ms|
        |总耗时|-|2535.4|
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ebwHYn1FR0mTD2AfjWQJ9g/zh-cn_image_0000002762691394.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6563E110A15F4286AE041CC5963DB005132184EB27AEC459F0644C4123D041F6 "单击放大")
-     * 通过查看应用包名:render线程的Trace点，html解析、子资源下载到页面加载完成部分耗时主要是在解析过程中脚本运行耗时，与网页本身有关，可使用DevTools分析网页侧性能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qvp5DLb9S-6PqpJwsorajg/zh-cn_image_0000002762689282.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=92AA355096FDFEB62055287004B01F2946DB638C1C8994638BF2CA750BC87D12 "单击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ebwHYn1FR0mTD2AfjWQJ9g/zh-cn_image_0000002762691394.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD1CF35880A576D520911A7F066239EF9CBF9F1097CB084F538955C7D3958CE "单击放大")
+     * 通过查看应用包名:render线程的Trace点，html解析、子资源下载到页面加载完成部分耗时主要是在解析过程中脚本运行耗时，与网页本身有关，可使用DevTools分析网页侧性能。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qvp5DLb9S-6PqpJwsorajg/zh-cn_image_0000002762689282.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=465F750642FF6F8EE1398D75F72B86ED0892DE35FFB4D2A8F3A9DB7B23F860CC "单击放大")
 
      * 使用DevTools录制页面加载情况，分析"性能"页中"网络"和"主要"项的耗时情况。
        1. 查看"网络"项是否有耗时较长的网页资源请求，网络请求是否正常。 如下图所示可以发现加载慢主要是网页资源加载造成的，耗时集中在发送请求、等待处理以及资源下载部分。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3L9v6-wbSUyd5VtE-cLXwg/zh-cn_image_0000002792087867.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAA2370F454678F1BD3E5EC0B9D69A88EEE396EED352115D0B5C45B96A05332 "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3L9v6-wbSUyd5VtE-cLXwg/zh-cn_image_0000002792087867.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE91029044F7895C8B1A1BF3345B7CACDF7430FE0894FEA8EFCF4D8E4C5995A "单击放大")
 
           如发现有耗时超长的网络请求，耗时集中在排队和连接部分（如下图index.css），则可能是网络请求出现异常，可通过查看"网页"项的资源请求状态确认，如下图中请求index.css资源出现403状态码（服务器拒绝客户端授权访问）。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IJbhJbuvRsqCTFqKDkau4A/zh-cn_image_0000002762849204.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=64EC118559108E53351636174326D26C2389DDA0C1C63C183D49F9E4F7FCB536 "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IJbhJbuvRsqCTFqKDkau4A/zh-cn_image_0000002762849204.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1B6549F6E3A4E9D1B4BC56714BEF8409748DD878E59D4BDF8648F9007B74497 "单击放大")
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RfnjqfVsSaCuiV-dAIb-Cg/zh-cn_image_0000002762849208.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C43C5F17C801365DBF4520AD30004DB947D1200020C68F9F327402DBC37800 "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RfnjqfVsSaCuiV-dAIb-Cg/zh-cn_image_0000002762849208.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB6375D3D957C3CFA1E8103869239DFD870FDC6840E4679166FC40F141468E64 "单击放大")
 
           如未发现有耗时较长的网络请求（如下图所示），可排查网络页和控制台是否有错误信息。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uJPTWKcwTjmlGLnD2xOtEQ/zh-cn_image_0000002792208089.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C909302E48B720CC7D12F048C980B7DEA20C0DD4BA06B7BE5C1B3CB7701A8FD "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/uJPTWKcwTjmlGLnD2xOtEQ/zh-cn_image_0000002792208089.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B48C8D0EF8813E322D2F9FA3520481C7C9DBD007CF12A1AE2461DC30D2DEF14 "单击放大")
 
           下图中可看到网页加载时访问js脚本的地址出现ERR_NAME_NOT_RESOLVED错误（域名无法解析），IP地址不正确，资源请求超时导致页面加载慢。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/BrN4OmiMTteMMgTiorNvtQ/zh-cn_image_0000002792208095.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4CF6883C5B08C593B7D76C033BC1FDD5F13A7E65ABE8C412C8459B9E69D23F "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/BrN4OmiMTteMMgTiorNvtQ/zh-cn_image_0000002792208095.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54C61F812D8CA1282FD30F26944F98F39E95109EDEF15ED2D26ACE45F1F411C "单击放大")
        2. 查看"主要"项中是否存在耗时任务。 可查看"主要"项是否有标红的部分来确认网页是否存在耗时任务，如下图可看到网页存在472.92ms的长任务，其中耗时主要集中在脚本执行，脚本代码flushJobs函数执行耗时最长。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AvGmukmTSoSHK8pjUDAbTA/zh-cn_image_0000002792087877.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ED89987BE2C24F7DCA0162CD8ADEE43EDD89F6302F5DF7EC01DD9BE312FD201 "单击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AvGmukmTSoSHK8pjUDAbTA/zh-cn_image_0000002792087877.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DAB2EDA0C95870905A040C7F0B2F3EBBB79409F06F13342A9C6B81357A0818 "单击放大")
 
 ## 分析结论
 

@@ -4,7 +4,7 @@
 
 当indicatorType=INDICATOR_TYPE_OVERLAY时，图标区域为64*56vp，图片较宽时会按比例进行缩放。应用需要自己修改图片大小和样式来达到想要的效果。
 
-理想效果图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/fjIc2eUzS7y657v0dKVE8g/zh-cn_image_0000002805986502.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C0330520AD8E8FF49CB6DE5CEDAEC6F9E33B2CC8FBFCD9F8A5E0B2A05728B57)
+理想效果图 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/nSCOC5g3SUexp4VJ4tGIkw/zh-cn_image_0000002838524869.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC951210D6268B0BCECE0B2E7C8D095F6C472FAB7145DA451445BF4CCBDE84E)
 
 ## 如何修改 "实况窗左上角图标"
 

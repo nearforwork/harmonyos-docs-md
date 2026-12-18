@@ -4,7 +4,7 @@
 
 在播放视频时，如何实现以下的画中画扩散播放效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/e3js7bUFRLyltcPYhF6P-g/zh-cn_image_0000002628552012.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD36466DC7D18C5EC8B3AE99B69EB8AE1061913E5C7E37799917750E91C8B44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/e3js7bUFRLyltcPYhF6P-g/zh-cn_image_0000002628552012.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2005A6420034C4C8FA3749D6EAB40365437E43766E4202A02129A7936C4A84E "点击放大")
 
 ## 背景知识
 

@@ -16,7 +16,7 @@
 
 **图1** 常见页面结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/dsmiVd2eTeqtS3awPZLgBA/zh-cn_image_0000002805984858.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F58152ECE535D88D77F749295A0AEFE8FED8018F7DA449129C53347A0060A6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E2suSymvQACGbj-BamUEjQ/zh-cn_image_0000002810363334.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=554B35E6BCD19531938CC34589F92CB53DDA05C11CE4E8D43384DB1112B7D8AE)
 
 为实现上述效果，开发者需要在页面中声明对应的元素。其中，Page表示页面的根节点，[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)/[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)等元素为系统组件。针对不同的页面结构，ArkUI提供了不同的布局组件来帮助开发者实现对应布局的效果，例如Row用于实现线性布局。
 
@@ -26,7 +26,7 @@
 
 **图2** 布局元素组成图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UE_h-VYvS9Ch3PNL__i0Ww/zh-cn_image_0000002834464545.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE985178CC005A984EEA052396AC5424540FD8483061F64B1E358F10E0D3B9FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LadJskkEQcaUl310kScLeA/zh-cn_image_0000002838523233.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55A96625479EF6B74B8167DB5C15C5441322D2C539F6C838639BF70C1026753)
 
 * 组件区域（蓝色方块）：组件区域表示组件的大小，[width](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#width)、[height](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#height)属性用于设置组件区域的大小。
 

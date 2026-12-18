@@ -94,9 +94,9 @@
        await this.getMainPixelmap(context, picture);
        Logger.info(TAG_LOG, 'picture getMainPixelmap X');
 
-       Logger.info(TAG_LOG, 'picture releasePicture E');
+       Logger.info(TAG_LOG, 'picture Release E');
        await this.releasePicture(picture);
-       Logger.info(TAG_LOG, 'picture releasePicture X');
+       Logger.info(TAG_LOG, 'picture Release X');
      }
 
      async packToFileFromPixelMap(context : Context, pixelMap : image.PixelMap) {
@@ -172,7 +172,7 @@
 
      // 释放资源。
      async releasePicture(pictureObj : image.Picture) {
-       let funcName = 'releasePicture';
+       let funcName = 'Release';
        if (pictureObj != null) {
          pictureObj.release();
          if (pictureObj.getMainPixelmap() == null) {
@@ -286,7 +286,6 @@
      Logger.info(TAG_LOG, 'capture start.');
      const degree = await this.getPhotoDegree();
      let rotation = this.getPhotoRotation(this.output!, degree);
-     rotation = camera.ImageRotation.ROTATION_0;
      Logger.info(TAG_LOG, `rotation: ${rotation}.`);
      let settings: camera.PhotoCaptureSetting = {
        quality: camera.QualityLevel.QUALITY_LEVEL_HIGH,  // 设置图片质量。

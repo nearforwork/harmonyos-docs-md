@@ -96,5 +96,5 @@ struct ArcScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/ElZsG2qST6CfipGscR9P0w/zh-cn_image_0000002834466979.png?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=192B5A969C3E94DAAFFD35968084F8B9B64415FB104ED421011E5D1ADB2CC8F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/nGCqGxLmSx-r4YcUNDrPnw/zh-cn_image_0000002810525750.png?HW-CC-KV=V1&HW-CC-Date=20261217T121213Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AF9E6842002F64FE41C46EB4D2EDE559C42B5BC7A5EB13ADCA29190EDA5D5F)
 

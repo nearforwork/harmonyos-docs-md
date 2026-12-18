@@ -20,7 +20,7 @@
 
 **图 1** ArkTS侧获取沙箱路径传递给Native侧访问文件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/xTenM4IwSEm46nF_URs7iA/zh-cn_image_0000002805985602.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1349E50218C395C8DBF7CF76A917A253CD2808DBCDA131976507FC6675973EC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-8v1jXyETSWRY4MM4Nskqw/zh-cn_image_0000002838523975.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04067442172791F25C48630F6F2334A583640F76721148245CDB51B60E75DBA)
 
 **实现方案**
 
@@ -111,15 +111,15 @@
 
 **图 2** ArkTS侧传递沙箱路径到Native侧方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/p6NnoN_wRw6MbmHWh-6DZA/zh-cn_image_0000002834465285.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=67060BC1F706F14519C3B8D42F3CB6F7CEADB19A2225B2362590226AA529FE5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/G4hiWPk9Rqmmb-TnT6nWQQ/zh-cn_image_0000002810524074.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2D3807280618C438743B27BA53A35A99BCE007B83D8BC47A15397ABD171FD5)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/COXvsLzBRlWCWDxsQRprIQ/zh-cn_image_0000002806145536.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC33B253052F4D1AF0B74B7B62FA5868E2BA95DEC1D573E43D8FA7D343556D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HkNIuFAQTFuN0hH8Ta5kMA/zh-cn_image_0000002838484007.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2E958C8640E3308A094E76ADF596094BCD3555A45893DC20A3E46D2CCB26349)
 
 ### 方案二：Native侧直接拼接沙箱路径访问文件
 
 **图 3** Native侧直接拼接沙箱路径访问文件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/025npoWlQKizE4se6nbm2w/zh-cn_image_0000002834385293.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=94AA6195FAB0FE852354E6989563E18761ADF21933AABFBC370F4FE01F1EA77E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/up22Y9X9S-SqLfRDFm22Sw/zh-cn_image_0000002810364080.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7730D29BA9D16053B2148B930E4F1CFD685F3C3EF081735D230A4A9618CE2F6)
 
 **实现方案**
 
@@ -210,9 +210,9 @@
 
 **图 4** Native侧拼接沙箱路径方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/81rdfikbR6aNPlqdwSqtGA/zh-cn_image_0000002805985604.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A46C35ECB4C5F50034CA855616AF4D5B1829BD05CB44E3C366AEB377B80BE7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/arTCLMBeRNO0c91Tyrc70A/zh-cn_image_0000002838523977.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F5C828BC45172E7C3076453604ECF9DC5EED7275A1F65AE3ED683DB55ECE0C)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/w7ECIptPQPquDPjTVo5X3Q/zh-cn_image_0000002834465287.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=5663569FD6972EF8D5DE7F9125F9BF833645E37AE14D9BDF1A37599D2308A9E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BsjcQZDmQP6KnXAJmXpVng/zh-cn_image_0000002810524076.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD68EB29F4868FD869A45A0D716ED4D21AE7CFC894D2B89A1289D8FC8D64A047)
 
 ## 访问公共目录文件
 
@@ -229,7 +229,7 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
 
 **图 7** Native侧写入公共目录文件场景示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/gsTLZPFARL2kFQzIVj3Xpg/zh-cn_image_0000002806145538.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD6CA33677667508DC922E95F436EEA163976EE43BFAFF3202D39EDC5C1256C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/poN7c4YDSB-jlCx-ywxNLA/zh-cn_image_0000002838484009.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=18ECD7E9B10EBA316501492F8DE99D72AB21939410344CFCE94ED4105FC2ECF2)
 
 **实现方案**
 
@@ -348,9 +348,9 @@ ArkTS侧通过文件picker在公共目录下创建文件，并传递文件描述
 
 **图 8** Native侧写公共目录文件场景方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/-jmXI8gKRNeONEY7FNdy4w/zh-cn_image_0000002834385295.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B0059F393D43690C2228F846126D288054C917891922150FC670D5CAEA15CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/1eeGVUyxSmW7YTMSwi91gg/zh-cn_image_0000002810364082.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=653C2B23E8B963BE1B716E169CF0B291AEEC897EAB953FD63DD303216B61A60D)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vXVmCqQJRyOX3vwnNfrOXw/zh-cn_image_0000002805985606.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=442F32242F4097CD5F1AE25AEA96745C227C201BA4B4F12F7156BA8B09FB1732)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QbOkifvTSwOBuYzG5v0UKw/zh-cn_image_0000002838523979.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC80C2AE4C7FF391A393ADAF72DF0D61A6A7525A28682182DFD31F9BCBE0EE1)
 
 ### 场景二：从公共目录文件中读取数据
 
@@ -360,7 +360,7 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
 
 **图 9** Native侧读取公共目录文件场景示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cIGstU9GRsaCoN6qk5VHig/zh-cn_image_0000002834465289.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B92B8360AEECA741C7708CF778C978FA4A30FA59AC8C2CCECD01F79D7F63A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pAXjYZKxRB6HARWiCnV-AQ/zh-cn_image_0000002810524078.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96418E513E6850E7BDC16D53F50CC443E0C72CEA0293D44C6693279FEA57FF2)
 
 **实现方案**
 
@@ -472,9 +472,9 @@ ArkTS侧通过文件picker选择文件，并传递文件描述符到Native侧，
 
 **图 10** Native侧读公共目录文件场景方案效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ACSvGKDLRJSpSzmr-msR8g/zh-cn_image_0000002806145540.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=5010D5BC9D766B6B65470945AD27F0EE3D2774F0DDEAE1325417C2FF886B1FD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Vh8m57trQZuD0Kkm1b9ksQ/zh-cn_image_0000002838484011.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=50342C2C1ADF0ECD6B2FD7604694A31ED2BCDBEC68C24CE37B0F5050F75695FA)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/7KtWX_VvRfKo6cx_MV_LBA/zh-cn_image_0000002834385297.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CACC71C6345D8FEF6C1D627BE58728B73C026CE314EC5463E79569CFAE8028)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SIG5zJ9HQz2sGyoAVWUFpQ/zh-cn_image_0000002810364084.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=86A63D062410B9AF39C025B39D2E30E1BF1C460229D0446BFAA126C78D4B8F04)
 
 ## 示例代码
 

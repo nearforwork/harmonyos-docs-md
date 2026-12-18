@@ -8,15 +8,18 @@
 
 应用采用分层架构设计，分为三层：UI层、业务逻辑层、原生播放层，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/a6_HbjnYQpa20ltWyfrimg/zh-cn_image_0000002835388181.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC72F29659ADC866765D13D0FF10EABEBCC313692770AE5225C880ED430850A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sXGXOf6DRlGMyG5iivA4AQ/zh-cn_image_0000002811006850.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56783D9E0BE9EB0C29131A1DA45271153CD106067676CB43CD0C52FA6EE5A17)
 
 **UI层**：负责界面展示和用户交互，包括播放器页面、章节列表、歌词显示、控制按钮等组件。
 
 **业务逻辑层**：核心业务管理模块，包含音频控制、播控中心会话管理、投播管理、章节管理、歌词管理。
 
 * 音频控制：统一管理播放控制、状态同步、章节切换。
+
 * 播控中心会话管理：管理播控中心会话、媒体元数据、控制命令。
+
 * 投播管理：管理投播设备连接、投播控制命令。
+
 * 章节管理和歌词管理：管理章节列表、章节构建、歌词加载和解析。
 
 **原生播放层**：C++实现的音频播放模块，包括音频播放控制。
@@ -29,7 +32,7 @@
 
 音频播放是听书场景的基础功能，支持播放控制、进度拖拽跳转、设置倍速等操作，播放效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/XpcbprsRQQSMHsMQw7Am3g/zh-cn_image_0000002806948526.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFFB86884DD5E05C90E986AFF56F40CE0CE54639F2D32A222569E1899C7030B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/9YM-cnc8RsCxdLChqjSQ0A/zh-cn_image_0000002839126745.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=687738DD16B44560B5B2F77FF49314C2373B4DD1AC5DDD251FC9D6C358CDADF9)
 
 ### 实现原理
 
@@ -39,7 +42,7 @@
 
 1.创建输出音频流实例。通过[OH_AudioStreamBuilder_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_create)创建rendererBuilder对象，设置音频流的采样率、通道数、采样格式、编码类型等属性。然后，通过OH_AudioStreamBuilder_GenerateRenderer()创建输出音频流实例。
 
-```cpp
+```CPP
 void OHAudioPlayer::InitPlayer() {
     if ((audioRenderer != nullptr) || (rendererBuilder != nullptr) || (audioBookFileInfo != nullptr)) {
         OH_LOG_INFO(LOG_APP, "Previous audio player or builder or fileInfo remained and release it.");
@@ -88,7 +91,7 @@ void OHAudioPlayer::InitPlayer() {
 
 2.设置音频写入的回调函数。在回调函数中，读取文件数据后，写入到AudioRenderer中。
 
-```cpp
+```CPP
 OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
                                                             void *userData, void *audioData, int32_t audioDataSize) {
     auto audioBookFileInfo = reinterpret_cast<AudioBookFileInfo *>(userData);
@@ -128,7 +131,7 @@ OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_A
 
 3.播放音频。
 
-```cpp
+```CPP
 void OHAudioPlayer::PlayAudioBook() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -145,7 +148,7 @@ void OHAudioPlayer::PlayAudioBook() {
 
 4.暂停播放音频。
 
-```cpp
+```CPP
 void OHAudioPlayer::PauseAudioBook() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -162,7 +165,7 @@ void OHAudioPlayer::PauseAudioBook() {
 
 5.跳转播放音频。
 
-```cpp
+```CPP
 void OHAudioPlayer::SeekTo(uint32_t position) {
     PreparePosition(position);
     if (audioRenderer != nullptr) {
@@ -174,7 +177,7 @@ void OHAudioPlayer::SeekTo(uint32_t position) {
 
 6.释放播放资源。
 
-```cpp
+```CPP
 void OHAudioPlayer::ReleasePlayer() {
     StopPrefetch();
     
@@ -213,7 +216,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 在音频跳转时，需要同步刷新内容页面，使页面的内容与音频播放的内容保持一致，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zWWnC-YsScKbOJli7xJpVg/zh-cn_image_0000002835388179.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2E1929B4FC617A57288BE8A5422DB4EA62D2E3CE25450D14D2221FD758B3F8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vwV-9We_SHKGfFwR-HHgAg/zh-cn_image_0000002811166836.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8284A8CE5EA1ABA43A3E0357E05678E8644086AB213E6931DBB3A763D1AE767B)
 
 ### 实现原理
 
@@ -225,7 +228,7 @@ void OHAudioPlayer::ReleasePlayer() {
 
 1.加载听书的文本文件。
 
-```typescript
+```TypeScript
 public async loadLrcFile(lyricPath: string): Promise<LrcLine[]> {
   Logger.info(TAG, `loadLrcFile started, path: ${lyricPath}`);
   this.lrcParser.clear();
@@ -257,7 +260,7 @@ public async loadLrcFile(lyricPath: string): Promise<LrcLine[]> {
 
 2.将解析文件内容切分成文本数组lrcLines。
 
-```typescript
+```TypeScript
 parse(lrcContent: string): void {
   Logger.info(TAG, 'Start parsing LRC file');
   this.lrcLines = [];
@@ -292,7 +295,7 @@ parse(lrcContent: string): void {
 
 3.通过registerProgressCallback()注册音频播放进度的回调函数。
 
-```typescript
+```TypeScript
 setupProgressCallback(): void {
   this.audioControl.registerProgressCallback((currentTime: number) => {
     if (!this.isDragging) {
@@ -309,7 +312,7 @@ setupProgressCallback(): void {
 
 4.通过scroller，将章节的文本滚动到对应的位置。
 
-```typescript
+```TypeScript
 updateCurrentLrc(): void {
   const newIndex = this.lrcManager.getCurrentLineIndex(this.currentTime);
   if (newIndex !== this.currentLrcIndex) {
@@ -335,7 +338,7 @@ updateCurrentLrc(): void {
 
 1.在initAVSession()方法中，创建并激活AVSession会话。
 
-```typescript
+```TypeScript
 public async initAVSession() {
   this.context = AppStorage.get('context') as common.UIAbilityContext;
   if (!this.context) {
@@ -373,7 +376,7 @@ public async initAVSession() {
 
 2.在setLaunchAbility()方法中，设置会话的启动能力。
 
-```typescript
+```TypeScript
 private setLaunchAbility() {
   if (!this.context) {
     return;
@@ -403,7 +406,7 @@ private setLaunchAbility() {
 
 3.在setListenerForMesFromController()方法中，注册播放、暂停等各种控制命令的监听器。
 
-```typescript
+```TypeScript
 private setListenerForMesFromController() {
   if (!this.avSession) {
     return;
@@ -422,7 +425,7 @@ private setListenerForMesFromController() {
 
 4.在setAVMetadata()方法中，设置当前播放的媒体元数据。
 
-```typescript
+```TypeScript
 public async setAVMetadata() {
   try {
     if (!this.context || !this.avSession || !this.audioControlCenter) {
@@ -481,7 +484,7 @@ public async setAVMetadata() {
 
 5.设置播放状态。
 
-```typescript
+```TypeScript
 public setPlayState(isPlay: boolean) {
   if (!this.avSession) {
     Logger.error(TAG, 'AVSession is undefined');
@@ -501,7 +504,7 @@ public setPlayState(isPlay: boolean) {
 
 6.设置播放进度。
 
-```typescript
+```TypeScript
 public setProgressState(ms: number) {
   if (!this.avSession) {
     return;
@@ -523,7 +526,7 @@ public setProgressState(ms: number) {
 
 7.注销会话监听器。
 
-```typescript
+```TypeScript
 public async unregisterSessionListener() {
   if (!this.avSession) {
     return;
@@ -558,7 +561,7 @@ public async unregisterSessionListener() {
 
 1.在entry/src/main/module.json5中，声明后台运行权限。
 
-```json
+```JSON5
 "requestPermissions": [
   {
     "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
@@ -575,7 +578,7 @@ public async unregisterSessionListener() {
 
 2.申请后台长时任务，模式为AUDIO_PLAYBACK。
 
-```typescript
+```TypeScript
 public static startContinuousTask(context?: common.UIAbilityContext): void {
   if (!context) {
     Logger.error(TAG, 'startContinuousTask failed, context undefined');
@@ -621,7 +624,7 @@ public static startContinuousTask(context?: common.UIAbilityContext): void {
 
 3.开始播放时申请后台任务。
 
-```typescript
+```TypeScript
 private async localPlay(): Promise<void> {
   Logger.info(TAG, 'localPlay started');
   if (this.isPlaying) {
@@ -659,13 +662,13 @@ private async localPlay(): Promise<void> {
 
 ### 实现原理
 
-投播功能的实现基于AVSession媒体会话和[AVCastController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller)投播控制器的协同工作，具体原理可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast)。
+投播功能的实现基于AVSession媒体会话和[Interface (AVCastController)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller)投播控制器的协同工作，具体原理可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast)。
 
 ### 开发步骤
 
 1.设置支持投播功能。
 
-```typescript
+```TypeScript
 this.avSession.setExtras({
   requireAbilityList: ['url-cast'],
 }).catch(() => {
@@ -676,7 +679,7 @@ await this.setAVMetadata();
 
 2.注册设备连接变化回调。
 
-```typescript
+```TypeScript
 private async registerCastCallbacks(): Promise<void> {
   if (!this.avSession) {
     Logger.error(TAG, 'avSession not initialized');
@@ -727,7 +730,7 @@ private async registerCastCallbacks(): Promise<void> {
 
 3.注册投播控制器回调。
 
-```typescript
+```TypeScript
 private async registerCastControllerCallbacks(): Promise<void> {
   if (!this.castController) {
     Logger.error(TAG, 'castController not initialized');
@@ -805,7 +808,7 @@ private async registerCastControllerCallbacks(): Promise<void> {
 
 4.准备并播放投播内容。
 
-```typescript
+```TypeScript
 public async prepareAndPlay(chapter: AudioBookChapter, startPosition: number = 0, speed: number): Promise<void> {
   Logger.info(TAG, `prepareAndPlay started, chapter: ${chapter.title}, startPosition: ${startPosition}ms`);
   if (!this.castController) {
@@ -882,9 +885,9 @@ public async prepareAndPlay(chapter: AudioBookChapter, startPosition: number = 0
 }
 ```
 
-5. 发送投播控制命令，包含播放、暂停、跳转、倍速等功能。
+1. 发送投播控制命令，包含播放、暂停、跳转、倍速等功能。
 
-```typescript
+```TypeScript
 public sendPlayCommand(): void {
   Logger.info(TAG, 'sendPlayCommand started');
   if (!this.castController) {
@@ -925,9 +928,9 @@ public sendStopCommand(): void {
 }
 ```
 
-6. 停止投播。
+1. 停止投播。
 
-```typescript
+```TypeScript
 public async stopCasting(): Promise<void> {
   Logger.info(TAG, 'stopCasting started');
   if (!this.avSession) {
@@ -953,7 +956,7 @@ public async stopCasting(): Promise<void> {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键正常拉起应用播放。冷启动效果如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mlyQLsIqRjKx6FaqVOt0eg/zh-cn_image_0000002806948524.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDEF82A8C905B3200D7B01755835BB19F8D479860D4FDBBA3D3D3294A78F8569 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ZPQrZqtDRfK6xWt2j-BElw/zh-cn_image_0000002839206757.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4127DEB4692C8D526053663F428575C46646AF4AC1159827BF0D4D1AC29C9E38)
 
 ### 实现原理
 
@@ -965,7 +968,7 @@ public async stopCasting(): Promise<void> {
 
 2.设置书单名称、书单唯一标识Id的字段。
 
-```typescript
+```TypeScript
 public async setAVMetadata() {
   try {
     if (!this.context || !this.avSession || !this.audioControlCenter) {
@@ -1024,7 +1027,7 @@ public async setAVMetadata() {
 
 3.实现意图执行逻辑。
 
-```typescript
+```TypeScript
 private audioControlCenter: AudioControlCenter = AudioControlCenter.getInstance();
 
 async onExecuteInUIAbilityBackgroundMode(intentName: string, intentParam: Record<string, Object>):
@@ -1071,7 +1074,7 @@ async onExecuteInUIAbilityBackgroundMode(intentName: string, intentParam: Record
 
 1.实现OnAudioInterruptEvent()回调函数。在共享打断类型下，提示音频恢复时，播放音频。在提示音频暂停、停止时，停止音频播放。
 
-```cpp
+```CPP
 void OnAudioInterruptEvent(OH_AudioRenderer *audioRenderer, [[maybe_unused]] void *userData,
                                    OH_AudioInterrupt_ForceType type, OH_AudioInterrupt_Hint hint) {
     auto &player = OHAudioPlayer::GetInstance();
@@ -1134,13 +1137,13 @@ void OnAudioInterruptEvent(OH_AudioRenderer *audioRenderer, [[maybe_unused]] voi
 
 2.在InitPlayer()方法中，注册音频打断回调。
 
-```cpp
+```CPP
 (void)OH_AudioStreamBuilder_SetRendererInterruptCallback(rendererBuilder, OnAudioInterruptEvent, nullptr);
 ```
 
-3. 在ArkTS层处理播放状态变化。
+1. 在ArkTS层处理播放状态变化。
 
-```typescript
+```TypeScript
 private async initAudioPlayer() {
   audioPlayer.initPlayer();
   audioPlayer.onPlayStatus((state: number) => {

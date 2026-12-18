@@ -43,5 +43,5 @@ struct ColorGradientExample {
 
 效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/U6mQqOqSSHqvqvgI9E4E5A/zh-cn_image_0000002624635834.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=52421677C9CD215E7D444BB7F6462D60C2DBF83778492D21267B3255D10BBD11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/U6mQqOqSSHqvqvgI9E4E5A/zh-cn_image_0000002624635834.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0C9372276A398F3AB3BD9482C6A9667A24F50647EED3FDE271558518702773)
 

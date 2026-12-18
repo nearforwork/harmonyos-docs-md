@@ -1836,8 +1836,8 @@ static create(identifier?: string): CookieRepository
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:--------------------------------------------------------------------------------------------------------------------------------------|:---------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:--------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. The identifier is incorrect.|
 
 **示例：**
 
@@ -1882,8 +1882,8 @@ setCookies(cookies: ResponseCookie | ResponseCookie[]): Promise<void>
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:--------------------------------------------------------------------------------------------------------------------------------------|:---------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:--------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. The domain or expires is incorrect.|
 |[1007900999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900999-内部错误)|Internal Error.|
 
 **示例：**
@@ -2029,8 +2029,8 @@ deleteCookies(cookies?: ResponseCookie | ResponseCookie[]): Promise<void>
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:--------------------------------------------------------------------------------------------------------------------------------------|:---------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:--------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. The domain or expires is incorrect.|
 |[1007900999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900999-内部错误)|Internal Error.|
 
 **示例：**
@@ -3484,7 +3484,7 @@ new (maxSize: number, pausePolicyOverride: ReceivingPausePolicy): INetworkOutput
 
 > phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
-INetworkOutputQueue是用读响应体的同步读队列。通过new [NetworkOutputQueue](#networkoutputqueue)()来构造。
+INetworkOutputQueue是用于读响应体的同步读队列。通过new [NetworkOutputQueue](#networkoutputqueue)()来构造。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -3768,7 +3768,7 @@ type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' 
 |'livestreamingWatcher'|表示直播观看服务类型，适用于直播平台上的观众端。|
 |'download'|表示下载服务类型，适用于资源下载服务。|
 |'upload'|表示上传服务类型，适用于上传资源服务。|
-|'browser'|表示浏览器服务类型，适 用于浏览器中的网页加载和交互。|
+|'browser'|表示浏览器服务类型，适用于浏览器中的网页加载和交互。|
 
 ## HttpMethod
 
@@ -4278,8 +4278,8 @@ HTTP简单表单数据字段。
 **起始版本：** 4.1.0(11)
 
 |类型|说明|
-|:---------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------|
-|{ [k: string]: [FormFieldValue](#formfieldvalue) | [FormFieldValue](#formfieldvalue)[] }|表示值的类型为一个或者多个多部分表单数据字段值，值的类型为[FormFieldValue](#formfieldvalue)或[FormFieldValue](#formfieldvalue)的数组，可取任意值。|
+|:---------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|
+|{ [k: string]: [FormFieldValue](#formfieldvalue) | [FormFieldValue](#formfieldvalue)[] }|表示值的类型为一个或者多个简单表单数据字段值，值的类型为[FormFieldValue](#formfieldvalue)或[FormFieldValue](#formfieldvalue)的数组，可取任意值。|
 
 **示例：**
 
@@ -6224,8 +6224,8 @@ set(key: ResponseCacheKey, response: CachedResponse, expirationPolicy?: Expirati
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:----------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. Reported in case parameter verification failed.|
 |[1007900985](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900985-文件系统io错误)|File system IO error.|
 
 **示例：**
@@ -6295,8 +6295,8 @@ get(key: ResponseCacheKey): Promise<ResponseCacheRecord>
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:----------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. Reported in case parameter verification failed.|
 |[1007900985](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900985-文件系统io错误)|File system IO error.|
 
 **示例：**
@@ -6443,8 +6443,8 @@ remove(key: ResponseCacheKey): Promise<boolean>
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:----------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. Reported in case parameter verification failed.|
 |[1007900985](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900985-文件系统io错误)|File system IO error.|
 
 **示例：**
@@ -6502,8 +6502,8 @@ removeMultiple(url: URLOrString, matchKind: URLMatchKind, method?: HttpMethod): 
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:----------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
-|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error.|
+|:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------|
+|[1007900401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900401-接口参数错误)|Parameter error. Reported in case parameter verification failed.|
 |[1007900985](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication#section1007900985-文件系统io错误)|File system IO error.|
 
 **示例：**

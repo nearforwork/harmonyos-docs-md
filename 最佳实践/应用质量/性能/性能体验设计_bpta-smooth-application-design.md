@@ -28,7 +28,7 @@
 
 **图1** 感知流畅性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/zu9Hed5AQFm8YnZIiaWuMQ/zh-cn_image_0000002835662325.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6851B191B517F10558F730411977807A6FD68F1D1D2E32A66609729EBB2E1D1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/lpAWx_xcSdidBFtYwgnkRQ/zh-cn_image_0000002810551960.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=61FBFBEFA838C6573580C53F86FF3D424F912F3E4819DF153C78B6AC91B5C424)
 
 ## 用户体验设计
 
@@ -83,7 +83,7 @@
 
 **图2** 应用启动优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cPdhZyqrQxGfMAgmLYJUVw/zh-cn_image_0000002835942325.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6570D7BB29B45FAEBDB4AA1108242B3C3D32989D62CE01C0E56F51A0654F79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/A8YAn3yBRAqceElnPs6R9g/zh-cn_image_0000002838671897.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59722219885B064FC169E260A8C9BE1C86E3493DEAF8E27D78025AC519FD8D51)
 
 ## 交互流畅体验设计
 
@@ -217,7 +217,7 @@
 
 **图3** 最大连续丢帧数优化前后对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/kEpkTvxpS4eOdu_4xIGt6A/zh-cn_image_0000002807502334.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B362D9A88ACF7B47986825F64AE3490F956474C75AB0ACD83D4DC6B61536AD3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xPPUF1vDTyqmsPSo0eP_7g/zh-cn_image_0000002838671895.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7B712A964518B6B973A3C5A6256955DAA81F920D367CEEA3537B37D3582274)
 
 ## 总结
 

@@ -20,7 +20,7 @@ ArkData（方舟数据管理）为开发者提供数据存储、数据管理和�
 
 **图1** 数据管理架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/NJHXTmWtRHSogxpENHl58w/zh-cn_image_0000002805984528.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B5B0B412CC39A872AC13E1ED57EE50E637CD139FC34DB7F7E343B54B421B4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/daa9ERPkTaCt9GhfItAlhw/zh-cn_image_0000002810363002.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=45770FE2A4CEA36CD668CB1A0B4330634CF143159E612A59AFFAD7CDBE252172)
 
 * 用户首选项（Preferences）：提供了轻量级配置数据的持久化能力，并支持订阅数据变化的通知能力。不支持分布式同步，常用于保存应用配置信息、用户偏好设置等。
 

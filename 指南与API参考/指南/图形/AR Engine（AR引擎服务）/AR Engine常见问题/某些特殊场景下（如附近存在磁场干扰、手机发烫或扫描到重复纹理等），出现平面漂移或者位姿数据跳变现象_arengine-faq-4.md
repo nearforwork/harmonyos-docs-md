@@ -6,7 +6,7 @@
 
 **图1** 重复纹理的地板
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/t_Y56JBGS-65TXJ9Xdsjxw/zh-cn_image_0000002806146032.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD45D5694EA83B49080ADCE6F41B5DB40CDF548A2C9B931D5A4EF69C0291CB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5mq1yNHSQj-o4ya6rut2WA/zh-cn_image_0000002838484503.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C04DB6532BB6A64038B51F57B397A9DF52C9D9535D7469F1E4ACD8D35A8CC57)
 
 ## 可能原因
 
@@ -19,5 +19,5 @@ AR Engine通过获取到的加速度计传感器和磁力计传感器的信息�
 >
 > **计算运动速度**：x,y,z为在t时刻的位姿数据的位移量。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rKjlw0EOR9aCMV58SgznBA/zh-cn_image_0000002834385793.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=337FC70E9A3C0282F58D328B179F6E4C9D72FFC77CBCB5672F0FC55A00334227)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/4f3VFlHuTPu21r8Ihb2K2Q/zh-cn_image_0000002810364576.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E5457A3A21ABDC466B813F585E8AD6DE642D9B96D013AE746924CF14096785)
 

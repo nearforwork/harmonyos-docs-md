@@ -6,7 +6,7 @@ RichEditor组件是否可以添加视频，如何添加？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/LM846iK1RX-kf_xmpezvFg/zh-cn_image_0000002628569784.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F107A7CEDC6B56C03FC5A56EADC81BC30521EF6051E42311F643F22FF1F5A8C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/LM846iK1RX-kf_xmpezvFg/zh-cn_image_0000002628569784.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=895D214D319F07169FF7186E1E23EA3071DCA28058F5B9EFAD40822334E90D6C "点击放大")
 
 ## 背景知识
 

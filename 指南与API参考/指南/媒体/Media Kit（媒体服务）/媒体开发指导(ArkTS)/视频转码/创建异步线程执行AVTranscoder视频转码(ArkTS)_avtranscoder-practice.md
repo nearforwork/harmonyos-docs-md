@@ -46,13 +46,13 @@
 
   计算过程：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Q_Up_RcEQwuD5Elfu8hUEw/zh-cn_image_0000002806145982.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC701A9B105E82AB367515FC50D70698862673EC1E66C877837C9CAEE62232AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5TBL9IKMQJaW_Ty-mgwU8A/zh-cn_image_0000002838484453.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E6585E90BAE830EF160FDDDB8B89F043D6FC4D73A021543B66F2003A550E11)
 
   分辨率和帧率的系数由以下经验公式计算可得。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/bkKEXZqIRrOB2kymDfJsWA/zh-cn_image_0000002834385743.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=9184E029631F751F467DCDC1D3D8839101C70614826FC6589149BAC872127EAD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/S1dp0qZuT_y1ZXPWyRLsVw/zh-cn_image_0000002810364526.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E6652862E296B3CEEDBE13B84A4D3D1DCD4B7BEC3B9043E5BBD2C74E3F1EE14)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/hlTe1a2CTtC2ayt3hVqLsQ/zh-cn_image_0000002805986052.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=9154D33BE7525AD3F497943210D02A32396B1A760CB7A87623856786E4FF3942)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/A8gTPKKKSH-9infV8_XyCw/zh-cn_image_0000002838524423.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E559FFEB34E2064720B3683D313A66B93311F6C07EA59DC3E2CDDD01963A28)
 
   上述计算帧率的公式y=clip(0.5, 2, x)表示：如果x∈[0.5, 2.0]，取y=x；如果x＜0.5，取y=0.5；如果x＞2.0，取y=2.0。
 * **码率计算**

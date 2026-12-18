@@ -18,19 +18,19 @@
 
 需要提供方便、快速、安全的本地应用或网页登录方式时，可以使用通行密钥服务的通行密钥注册能力为用户创建通行密钥。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/6sf0eFkCQHmxVCcvUYCY8g/zh-cn_image_0000002806145718.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEC9104D3A10A61835C010DD0B1C00BABC10A32E353E93DFB49A66B735EAFCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xOA317BeRZOIpwH0r3U6Lw/zh-cn_image_0000002838484189.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A523B1CA24D726945449407DF335D6EDE7B8D16701385D1213CA1487834C088F)
 
 ### 使用通行密钥登录本设备的应用或网页账号
 
 用户在登录应用或者网页时，需要验证用户的身份，可以使用通行密钥服务的本地免密认证能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/EqX_q-PkR_u8fEzO_S20FQ/zh-cn_image_0000002834385475.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D806B298130DAFDC3CF1B271F8C508AB1FB9F8CC1A91B9852035800398351BF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/2QOCZVNeT6qlKPsqITqUdg/zh-cn_image_0000002810364262.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A7373A0AD115D303487E9BDF0682ED99BBE5FCEA6920DC2CFA8D857D01D887)
 
 ### 使用跨设备扫码登录其他设备的应用或网页账号
 
 用户在其他设备上登录应用或网页时，需要验证用户的身份，可以使用通行密钥服务的跨设备扫码认证能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ij-9MRFvTuexiz0qiVjD1A/zh-cn_image_0000002805985786.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=6939C9CE38B01255694FD56A2FD2A49BBA6619B093ED05106A33D38F0F065CC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/m4xJWYE-TOWft3i3ay_npQ/zh-cn_image_0000002838524159.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B303AF08EE7125E32926A95E8A09549CD305E9A4A388EB29EEC2857D34D381)
 > 说明
 >
 > 以上使用场景均需要开发者部署符合FIDO2标准协议的FIDO服务器。

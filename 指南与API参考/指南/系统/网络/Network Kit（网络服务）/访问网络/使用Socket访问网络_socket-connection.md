@@ -546,7 +546,7 @@ UDP与TCP流程大体类似，下面以TCP为例：
    let tlsSocket: socket.TLSSocket | null = socket.constructTLSSocketInstance();
    ```
 
-3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#send9)接口发送数据。
+3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#send9)接口发送数据。
 
    ```ts
    // 绑定本地IP地址和端口。
@@ -659,7 +659,7 @@ UDP与TCP流程大体类似，下面以TCP为例：
    let tlsOneWaySocket: socket.TLSSocket = socket.constructTLSSocketInstance();  // One way authentication
    ```
 
-3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#send9)接口发送数据。
+3. 绑定本地IP地址和端口，确保bind成功后，再订阅TLS Socket相关的订阅事件。上传客户端CA证书及数字证书，调用[connect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)接口建立连接。连接成功后，可调用[send()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#send9)接口发送数据。
 
    ```ts
    // 绑定本地IP地址和端口。

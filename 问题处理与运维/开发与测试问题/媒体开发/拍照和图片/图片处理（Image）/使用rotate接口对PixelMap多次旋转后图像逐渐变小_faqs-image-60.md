@@ -4,7 +4,7 @@
 
 使用[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)组件显示[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)图像数据，对PixelMap图像使用[rotate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#rotate9)接口多次旋转后，图片逐渐变小，直到几乎消失不见。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/N5j9rc36RsW9Eqdc6yaODg/zh-cn_image_0000002628552512.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57E8CD65A35E12E74CBC37EC02B394F23C43FE8399EAACD82A41B3B4FD133AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/N5j9rc36RsW9Eqdc6yaODg/zh-cn_image_0000002628552512.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D6D29BA0929DE2338E9F875CA5A5BF339193CE98D5AB08CA31D81C116A5E0C6 "点击放大")
 
 ## 背景知识
 

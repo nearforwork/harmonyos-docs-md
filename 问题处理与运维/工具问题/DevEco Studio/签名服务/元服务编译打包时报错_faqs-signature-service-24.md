@@ -13,9 +13,9 @@ HarmonyOS通过数字证书与Profile文件等签名信息来保证应用/元服
 根据错误信息可以确认，这是由于项目中配置的BundleName与签名文件中配置的应用包名不一致所致。可在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)中查看Profile绑定的应用包名和项目中配置是否匹配，具体步骤如下：
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，选择"证书、APP ID和Profile"。
-2. 选择查看Profile中绑定的包名是否正确。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ugfFq-yrRhegr_Due7No6Q/zh-cn_image_0000002628409402.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3ACF50BD98B7D470159190F9C36BF175FE6771B995334D23BDD8EDC6C08E8A "点击放大")
+2. 选择查看Profile中绑定的包名是否正确。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ugfFq-yrRhegr_Due7No6Q/zh-cn_image_0000002628409402.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5D99E02B32601D04A36052182A1D4F83FD7EA779C0C7DB6A9BFD5E46573846 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/3LLeDnk-S06WDhfrReLlAQ/zh-cn_image_0000002658808671.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E26FA43EF2250B4DFDE9177BDBF917DC2C145009FF87CD389A2B225814250D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/3LLeDnk-S06WDhfrReLlAQ/zh-cn_image_0000002658808671.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=60872982D44EA292900A85AA30ECBB52656AB61B9688C4FAFFD74A4B3F27CDB9 "点击放大")
 3. 如果当前Profile绑定的应用包名不符合要求，可以重新[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-cert-0000002283336729)。
 
 ## 分析结论

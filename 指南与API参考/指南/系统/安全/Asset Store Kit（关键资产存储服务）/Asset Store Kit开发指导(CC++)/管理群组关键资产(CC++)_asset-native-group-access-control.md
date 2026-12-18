@@ -139,7 +139,7 @@
         if (queryResult == ASSET_SUCCESS) {
             // 解析resultSet。
             for (uint32_t i = 0; i < resultSet.count; i++) {
-                // 解析secret属性：其中data数据对应是secret->blob.data，长度对应是secret->blob.size。
+                // 解析secret属性：其中数据是secret->value.blob.data，长度对应是secret->value.blob.size。
                 Asset_Attr *secret = OH_Asset_ParseAttr(resultSet.results + i, ASSET_TAG_SECRET);
             }
         }
@@ -172,7 +172,7 @@
         if (queryResult == ASSET_SUCCESS) {
             // 解析结果。
             for (uint32_t i = 0; i < resultSet.count; i++) {
-                // 解析数据标签：其中数据是label->blob.data，长度对应是label->blob.size。
+                // 解析数据标签：其中数据是label->value.blob.data，长度对应是label->value.blob.size。
                 Asset_Attr *label = OH_Asset_ParseAttr(resultSet.results + i, ASSET_TAG_DATA_LABEL_NORMAL_1);
             }
         }

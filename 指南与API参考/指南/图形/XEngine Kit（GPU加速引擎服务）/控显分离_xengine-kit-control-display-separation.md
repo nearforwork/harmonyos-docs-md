@@ -24,7 +24,7 @@ XEngine Kit针对折叠屏设备推出"控显分离"创新方案。在设备展�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LVGFZ6c6QNyK34xOJw8Vog/zh-cn_image_0000002834465921.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F37BD0628E56CDC210AA379FBB6B100C79395750CC89B0C85ACCCCE82A87A6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/sDQBiI82RmWfBhl9q_TUEQ/zh-cn_image_0000002810524704.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=9415545213E3E238400C097BB99906415D807483ED49D89ACDE8695876C50A3C)
 
 1. 环境配置：游戏应用需首先在module.json5配置文件中声明控显分离特性，以启用系统级的适配能力。
 

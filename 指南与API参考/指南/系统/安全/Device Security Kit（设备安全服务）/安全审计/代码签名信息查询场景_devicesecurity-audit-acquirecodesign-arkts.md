@@ -1,6 +1,6 @@
 # 代码签名信息查询场景
 
-从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
+从API版本6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
 
 ## 场景介绍
 
@@ -13,7 +13,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SWqSvOiqT9iz-3qSigORQw/zh-cn_image_0000002834385463.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72FD9E8DEBFEFF6A9D4D37468B8638C4189F6CC3A3626C03538661568147B08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/oNaa4kWQRl6157HA4IQF5Q/zh-cn_image_0000002810364250.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A54FF3023FD6B8571E455470D4DA4699ACB5B6E4D07B829540178F2A1F560D3)
 
 **流程说明：**
 

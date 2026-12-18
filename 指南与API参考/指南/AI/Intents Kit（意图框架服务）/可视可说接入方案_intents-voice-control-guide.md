@@ -31,7 +31,7 @@ HarmonyOS可视可说能力分为系统级和接入式两种方案，开发者�
 
 可视可说适配的整体交互流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/yXWkF3L6QMuL7pKqGwxX4Q/zh-cn_image_0000002805986874.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F25BD5FF59BE43BF45CB90C0BC0C91F8157E152624E8F45006DBE61C01FB5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hLkg35c3S_uGZorke_TgNA/zh-cn_image_0000002838525239.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AA4C6CD9B9A6EE621BC92B962C2DC5664805BDC845B05872A6E68DC8C15CC7F)
 
 1. **初始化**：用户唤醒语音助手后，语音助手通过Intents Kit向应用建立连接。
 2. **查询支持状态**：语音助手通过Intents Kit向应用查询当前页面是否支持可视可说。
@@ -131,7 +131,7 @@ HarmonyOS可视可说能力分为系统级和接入式两种方案，开发者�
 
    > 说明
    >
-   > onAllocateCornerMark、onShowCornerMark、onGetVisibleInfo的执行有时延有要求，避免在这些方法中执行耗时操作。
+   > onAllocateCornerMark、onShowCornerMark、onGetVisibleInfo有执行时延要求，避免在这些方法中执行耗时操作。
 
    ```typescript
    // 方式一：由语音助手分配角标

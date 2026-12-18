@@ -4,7 +4,7 @@
 
 视频全屏播放时，退出前台并重新进入前台，视频页面退出沉浸式全屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gxpmz11PTWChY1kvXhWQJQ/zh-cn_image_0000002658800933.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB05EFEBBA6231EFCBCDD255D8A4D2840C752C17C6F897E863E7EE8B9EDAA53E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gxpmz11PTWChY1kvXhWQJQ/zh-cn_image_0000002658800933.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E1CA8BAFB27C07889E0C59B84A05939C0B62BDE03913F38174E6A6DD0F084F "点击放大")
 
 ## 背景知识
 
@@ -15,7 +15,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题页面，视频组件为XComponent组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/jqf-almfQA2IxeWOT0TGAw/zh-cn_image_0000002628401676.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF66747D9F633B01AF0FFCFA870728A672D8FE6E2140E92EDD5DE927E9B30B8 "点击放大")
+1. 使用DevEco Testing查看问题页面，视频组件为XComponent组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/jqf-almfQA2IxeWOT0TGAw/zh-cn_image_0000002628401676.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E545BD6F5CC94D70E7A224B539076644344C8BE284078C381297AB7821F50E4 "点击放大")
 
 2. 查看全屏时的相关设置，点击全屏按钮时应用沉浸式横屏显示。并且页面使用onPageShow在应用进入前台时避让导航栏和状态栏。
 
@@ -522,5 +522,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/PW5L0zmZTuWemFKCfk3h0w/zh-cn_image_0000002628561604.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF264870ABE00B06078AB48703117B6F865CF6759AB647FA7011A4F281CF5B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/PW5L0zmZTuWemFKCfk3h0w/zh-cn_image_0000002628561604.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=57E20EBCE1123760A71C2F3FF1C3EBA91B8E3AB70ACEB9F97696C17DDF6E25D3 "点击放大")
 

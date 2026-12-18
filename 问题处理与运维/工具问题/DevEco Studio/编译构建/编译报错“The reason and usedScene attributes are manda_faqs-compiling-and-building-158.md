@@ -8,7 +8,7 @@
 
 在module.json5文件中配置user_grant类型的权限时，必须包含reason和usedScene属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/-CcC7vzZS3uL_N0tQWvG-g/zh-cn_image_0000002654797997.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46FE25CE011D869E7D43D73ED38A1F36D10DCA139D67756A14CD7F4E2C2542F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/-CcC7vzZS3uL_N0tQWvG-g/zh-cn_image_0000002654797997.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4D58E571974007E8C14661228721A8B81680ABC2FA09C1D72AB87056F51307)
 
 **解决措施**
 

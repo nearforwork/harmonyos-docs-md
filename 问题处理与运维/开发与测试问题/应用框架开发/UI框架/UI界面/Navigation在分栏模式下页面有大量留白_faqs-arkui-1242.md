@@ -4,7 +4,7 @@
 
 当用户在平板设备上或折叠屏展开态打开应用时，应用的页面呈现出左侧为导航栏，而右侧为大面积空白的现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ptjKPjo9QBCw0Gm3ffUlRA/zh-cn_image_0000002658834707.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A16F9E4AB236DE40E29E68CA67AD6B7ACD0A5C10674DA5CAD89EB30CAACCDA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/ptjKPjo9QBCw0Gm3ffUlRA/zh-cn_image_0000002658834707.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=327A4797BB8666536D152D54715B474BFAF62FB7B3CBF3C9F8C55A05C53027D4 "点击放大")
 
 ## 背景知识
 

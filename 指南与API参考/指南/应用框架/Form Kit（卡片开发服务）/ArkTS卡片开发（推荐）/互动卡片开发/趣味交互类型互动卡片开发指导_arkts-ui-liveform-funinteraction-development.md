@@ -12,7 +12,7 @@
 
 **图1** 趣味交互类型互动卡片激活态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V2c1JDeSTvmmAndFG5qGiQ/zh-cn_image_0000002805985640.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=58058F45E9D7A4737AF66CCE731C1ED9360B556160FE4A8DD521B57CF9A46CCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/fBnPKhluTl6EV-DRy4rJ_g/zh-cn_image_0000002838524013.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=254E5E45A7588B647F433E242A084A7AF0C32103BEB4438C5594E41FE4727639)
 
 ### 暂停态
 
@@ -20,7 +20,7 @@
 
 **图2** 趣味交互类型互动卡片暂停态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/1mv_XV57RVeTj6GhAU-nOw/zh-cn_image_0000002834465323.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E022C011411FCDA1704CC23994D17EC1E85310E69C228891EEBABF69B3C5F85B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/yTSYXjHVRK-BpgS_7f5yUA/zh-cn_image_0000002810524112.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E52A499C9FAEDDA16B1D4516BE73BA4F6FE01BC0E5DFE1278C877BC3E288F4D)
 
 ### 非激活态
 
@@ -28,7 +28,7 @@
 
 **图3** 趣味交互类型互动卡片非激活态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HOsQNxchStWfsu9bo3iZUg/zh-cn_image_0000002806145574.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD57277508A74C68DD485FBC07DA2ADE193CE635D4FAE45773359D7453F2B8E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/uUOaQ_skSNy_L1Dw2L6Qzg/zh-cn_image_0000002838484045.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=438317E1BB7F2558914784F85C80DF2A60AAE05F6734E18B8B25989FF31F789A)
 
 ## 约束与限制
 

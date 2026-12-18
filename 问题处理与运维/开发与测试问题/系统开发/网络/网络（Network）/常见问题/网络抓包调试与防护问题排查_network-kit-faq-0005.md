@@ -28,13 +28,13 @@
 
 **A：**操作步骤如下：
 
-1. 下载并安装Wireshark软件；电脑开启热点，手机连接电脑热点，保证手机的请求转发到电脑；通过ipconfig命令查看对应的网络接口，示例中网络对应的本地连接10如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/M5dbZ9dNQCyjeENTDNhkrA/zh-cn_image_0000002824628489.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=018C3FEA2AEF1E9FCC1962EF60055CE3B6B7A97A5F1211C7A95D5E79BEF39E1E)
+1. 下载并安装Wireshark软件；电脑开启热点，手机连接电脑热点，保证手机的请求转发到电脑；通过ipconfig命令查看对应的网络接口，示例中网络对应的本地连接10如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/M5dbZ9dNQCyjeENTDNhkrA/zh-cn_image_0000002824628489.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE240E7FBC3ED2780616AAEB824B7673DA16665C8F9D0CB93D02762020EBD509)
 
-2. 根据当前手机连接的局域网设置捕获的网络接口；具体设置的路径为捕获-选项-勾选具体的网络接口，例如本次选择的是本地连接10； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qZ4rV9m2QN6T_J7MhFzdAw/zh-cn_image_0000002796148472.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=596277478FA1884E51ED3CFA3F420B11F1582EB6FF60CC9A77FA3DF17396A0D6 "点击放大")
+2. 根据当前手机连接的局域网设置捕获的网络接口；具体设置的路径为捕获-选项-勾选具体的网络接口，例如本次选择的是本地连接10； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qZ4rV9m2QN6T_J7MhFzdAw/zh-cn_image_0000002796148472.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC8361E6D22DD0C0680FCDB2CB2B7146F3937A5C02C958517C6EF70BF3D94EB "点击放大")
 
-3. 点击开始捕获分组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0HrUy0nFRyKWQ6Te9cWbNw/zh-cn_image_0000002824508517.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B1441E1A70DEBEA362D03293CE23FACFF5C2A0731AA8B52EF8349675368C4B2 "点击放大")
+3. 点击开始捕获分组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/0HrUy0nFRyKWQ6Te9cWbNw/zh-cn_image_0000002824508517.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=425C91AFACB9AA5CDC5BE4E2FB51A72E4B689109A19E886012B73E6B2975D022 "点击放大")
 
-4. 操作App复现问题，可以查看Wireshark的包列表区和包内容细节区。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kav6dUMIQ6alxYubdIEPrg/zh-cn_image_0000002795988540.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6F79508B737469160323058459CE9C728574F2F06827CC55A4FC2E626650310 "点击放大")
+4. 操作App复现问题，可以查看Wireshark的包列表区和包内容细节区。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kav6dUMIQ6alxYubdIEPrg/zh-cn_image_0000002795988540.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=88665C9A8BCE8738BD273D61830F7136DF35D73EC54DA1AF8AE10CC4DB317C4D "点击放大")
 
 5. 保存生成的tcpdump包文件；具体路径为文件-保存（另存为），即可生成后缀名为pcapng的文件。
 
@@ -91,24 +91,24 @@ Charles具体使用步骤如下：
    2. 设置Charles的调试端口号。
       * 点击"Proxy" -> SSL Proxy Settings -> 在Include栏下点击"Add" -> 添加":"，即Host输入"*"，Port输入"* "，再添加"*:443"，即Host输入"* "，Port输入"443" -> 点击"确定"。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/SLbznwBJSt2aB64TZdsBlg/zh-cn_image_0000002796153222.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FCEC16C6F4CCC27E9DB649F86BB6BA54E3E40457CC14C766E3B342E08DD061 "点击放大")
-      * 点击"Proxy" -> Proxy Settings -> 设置"HTTP Proxy"下的Port（即Charles监听的端口，默认为8888）-> 勾选"Enable transparent HTTP proxying" -> 最后点击"OK"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/aMBflLI5TBeKNQqjuaQzJA/zh-cn_image_0000002795993280.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E890A1E424C022F90FD97269360459880F9D44CA7FDECBC130DDEC684E4358 "点击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/SLbznwBJSt2aB64TZdsBlg/zh-cn_image_0000002796153222.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4B0120F0715C2A71B05BAD82C9EACC295105E24F71841B2738320B947FDC4C "点击放大")
+      * 点击"Proxy" -> Proxy Settings -> 设置"HTTP Proxy"下的Port（即Charles监听的端口，默认为8888）-> 勾选"Enable transparent HTTP proxying" -> 最后点击"OK"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/aMBflLI5TBeKNQqjuaQzJA/zh-cn_image_0000002795993280.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=12B481CAD2E3BFE61C27DDD90318C18FF3BF5CDA6775693BA346D3987B962696 "点击放大")
 
    3. 手机与PC连接同一局域网，Wi-Fi设置为手动代理，服务器主机名和端口为Charles的IP地址和监听端口。 点击需要连接的Wi-Fi进入密码输入页面。在输入密码前，点击"代理"，选择"手动"，设置"代理的服务器主机名"为Charles的IP地址，"服务器端口"为Charles监听的端口，即设置为8888。最后输入密码，连接Wi-Fi。
 
 3. Charles证书下载。
    1. 安装Charles根证书到PC信任目录。 点击顶部菜单栏"Help" -> 选择"SSL Proxying" -> 点击"Install Charles Root Certificate" -> 点击"安装证书" -> 设置存储位置（可选择当前用户或本地计算机）后，点击"下一步" -> 选择"将所有证书都放入下列存储" -> 点击"浏览" -> 设置证书存储路径为"受信任的根证书颁发机构"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/FfGXeLmOQg2bFbhO9-2QFQ/zh-cn_image_0000002824633243.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D7AD85E88EBA3FC46F6BD2208A4DBE7E09C1E4835D2462D212C016C4ECDA27 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/FfGXeLmOQg2bFbhO9-2QFQ/zh-cn_image_0000002824633243.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C707244666344D127FB8BFF9FAAAEDE0F626775D324BA19D3041CE5054E231 "点击放大")
    2. 导入系统根证书到手机。 方式一：点击 Charles 顶部菜单栏"Help" -> 选择"SSL Proxying" -> 点击"Install Charles Root Certificate on a Mobile Device or Remote Browser" -> 在手机的自带浏览器中访问 [http://chls.pro/ssl](http://chls.pro/ssl) -> 点击"立即下载"，将证书下载至手机内存中。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/mcV-pocRTH6NqVkB0xYL1A/zh-cn_image_0000002824513257.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=42CDBC4D9E1504CF226DC25F678E8273CC7B35D5B07A1A8132FA5B1C1F018C9D)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/mcV-pocRTH6NqVkB0xYL1A/zh-cn_image_0000002824513257.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA396C8BBE56F5EA08691A2424EBA119D793BC9271870B73550E5F5A920E36D)
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/h0TyE_vLSYKYB4N1baeeiQ/zh-cn_image_0000002796153224.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A65A847362555D13C1C2506A8530737401F498A1ABB432227960A8F90D3A535 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/h0TyE_vLSYKYB4N1baeeiQ/zh-cn_image_0000002796153224.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD48401A9329D33615B868271BFA4F7F63D5A743B93B0CC3FFD171DEFC61291 "点击放大")
 
       方式二：在PC端，点击"Help"->点击"SSL Proxying"->选择"Save Charles Root Certificate..."，将证书保存到本地，格式为pem。将手机连接到电脑，通过DevEco将刚保存的pem文件上传到手机中（鼠标右键点击目标文件夹，选择"Upload..."，然后选择刚保存的pem文件），即可进行后续的证书安装步骤。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ZE13YFdCRNe9gXu59AZGGg/zh-cn_image_0000002795993286.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF1FCC6A33FF1E16F918E72A29E7D1ED8EDA7BB4F32B12E8253B3CD8559E2F4 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ZE13YFdCRNe9gXu59AZGGg/zh-cn_image_0000002795993286.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF7D41A35957E787D8B60D6712B24BA4CCDAD0352E6AD57019F12AEBF1E00B5 "点击放大")
 
 
 4. 证书安装。 证书在手机上的安装步骤如下：
@@ -117,12 +117,12 @@ Charles具体使用步骤如下：
 
    |选择【从存储设备安装】|点击【CA证书】|
    |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FlqWOsYKQGusaZsGdtEIGw/zh-cn_image_0000002796150802.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D24954B96011546F4CE6C5BF86A01FFB5552D8034437162F22774E74E37F31A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2mi20UYwTsujo-ilWHgfyA/zh-cn_image_0000002824630827.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3966F903421F4FD4E99143F48F2610C392DB7D6198DE1A536D5BDE4FDF762ED3 "点击放大")|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FlqWOsYKQGusaZsGdtEIGw/zh-cn_image_0000002796150802.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4DCD6FA0C62CD8E0A786A2C7AE8514E395012A39DAF84ECA70CA0831FBBDAA "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2mi20UYwTsujo-ilWHgfyA/zh-cn_image_0000002824630827.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=581FAD6971F8B31DE0B8D64EE49E810EC4CB0D191E5F8A2693F035E6B590EB8E "点击放大")|
 
 5. 过滤网络请求。 需要对网络请求进行过滤，只监控指定目录服务器上发送的请求。对于这种需求，有两种方法：
 
    1. 在主界面中部点击Ctrl+F打开搜索栏，填入过滤关键字。例如监听www.charlesproxy.com，填入或勾选信息后点击Find。
-   2. 在Charles的菜单栏中选择"Proxy" -> "Recording Settings" -> 选择"Include"栏 -> 点击"Add"添加一个项目 -> 按需填入需要监控的协议，重新监听即可只截取目标网站。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/-MWsZm6VTnuAoWqxSO0bYA/zh-cn_image_0000002824633249.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E360E8EA09AD783A29610652145CD24AB59EFA463E5C0D1CBFED9299465D8E "点击放大")
+   2. 在Charles的菜单栏中选择"Proxy" -> "Recording Settings" -> 选择"Include"栏 -> 点击"Add"添加一个项目 -> 按需填入需要监控的协议，重新监听即可只截取目标网站。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/-MWsZm6VTnuAoWqxSO0bYA/zh-cn_image_0000002824633249.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BC550F37B78179C16D73005DF3E1234AB8C3DF81204CABB936C1CF86C60F46 "点击放大")
 
 **Q：使用模拟器发起HTTPS请求时如何安装数字证书？**
 
@@ -130,9 +130,9 @@ Charles具体使用步骤如下：
 
 1. 将证书拖拽上传至模拟器，可在文件管理的"我的手机">"下载"目录下查看上传的文件。
 2. 安装证书的方式如下：
-   * 点击设置 > WLAN >![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/a9WeCsbQSsKg-UzawYwrKg/zh-cn_image_0000002795990860.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=0891EB52D69DD31B7EF2ACF9421F6A8455CA17721B7510B0FDCC0182FBAACC1E)> 安装证书 > CA证书，选择pem格式证书进行安装。
+   * 点击设置 > WLAN >![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/a9WeCsbQSsKg-UzawYwrKg/zh-cn_image_0000002795990860.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC082A6BDA4F795846426E0BF44FC614C37DF2F3DFB0D60895C0068EE540B470)> 安装证书 > CA证书，选择pem格式证书进行安装。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oqC6hAkaQISRm3q7jUKsxw/zh-cn_image_0000002796150810.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=1830563252F3B17094643735F48FD27C22B3A62DE816B1A763D8E6DC2C0A15BC "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/t77k4x48RMiHfwFftun2rA/zh-cn_image_0000002824510847.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=981B8A6AA77F86B7CA135EBC631768F57B50F207303EAD6352D8DCFB92A42C1F "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/oqC6hAkaQISRm3q7jUKsxw/zh-cn_image_0000002796150810.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=683B96EAC1EC8FAACAB5A95F117725DE6E53D0F7A8A81C3222DEF3099E74310C "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/t77k4x48RMiHfwFftun2rA/zh-cn_image_0000002824510847.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=219C9C1F4DDA48075E8FF6113827A98B2D363BF7DA1E8B3B39ECFBBBA30ED94A "点击放大")
    * 在本机命令行窗口中使用以下命令打开证书管理。
 
      ```shell

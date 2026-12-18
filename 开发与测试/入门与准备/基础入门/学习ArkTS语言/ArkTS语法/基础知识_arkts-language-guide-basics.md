@@ -12,7 +12,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-11-30 18:35:54"
+updateTime: "2026-12-18 10:52:25"
 ---
 
 # 基础知识
@@ -84,9 +84,9 @@ let class: number = 3;       // 保留关键字
 
 ### 打印
 
-console提供多种输出方式：console.info输出一般信息，console.warn输出警告，console.error输出错误，console.log输出日志。console.info是console.log的别名，两者行为一致。
+console提供多种输出方式：console.info()输出一般信息，console.warn()输出警告，console.error()输出错误，console.log()输出日志。console.info()是console.log()的别名，两者行为一致。
 
-推荐使用console.info属于编码风格建议而非语言限制，目的是与console.warn、console.error等按级别命名的方法保持一致，让日志意图更清晰。开发调试时可用模板字面量拼接变量值，或用JSON.stringify输出对象。
+推荐使用console.info()属于编码风格建议而非语言限制，目的是与console.warn()、console.error()等按级别命名的方法保持一致，让日志意图更清晰。开发调试时可用模板字符串拼接变量值，或用JSON.stringify()输出对象。
 
 ```TypeScript
 let outputName: string = 'ArkTS';
@@ -100,7 +100,7 @@ console.warn(`Version: ${version}, Name: ${outputName}`);  // 'Version: 1, Name:
 console.error('Invalid input');        // 'Invalid input'
 ```
 
-调试时建议根据信息级别选择对应方法，并用模板字符串或JSON.stringify格式化复杂对象输出。
+调试时建议根据信息级别选择对应方法，并用模板字符串或JSON.stringify()格式化复杂对象输出。
 
 ## 注释
 

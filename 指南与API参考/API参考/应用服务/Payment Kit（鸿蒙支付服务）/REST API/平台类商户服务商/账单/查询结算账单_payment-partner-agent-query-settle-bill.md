@@ -11,7 +11,7 @@
 >
 > 1. 获取结算账单API接口能力需要管理员先在"[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)"的"功能设置"中开启"结算单接口获取开关"，开启后**次日开始生成**前一日的账单。
 >
->    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/yqa0CR6ZSNCoVpfkvw60Mg/zh-cn_image_0000002834388295.png?HW-CC-KV=V1&HW-CC-Date=20261215T061751Z&HW-CC-Expire=31536000000&HW-CC-Sign=510B94881ED9C4EC727E686CE1B969FFB203201C09101C6ABC2E274B9112E2CA)
+>    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/AZnTdSkBS2yn8aYklShiyQ/zh-cn_image_0000002810367058.png?HW-CC-KV=V1&HW-CC-Date=20261217T121206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA2AA57FB6A655AAC9622B1797FB99C5349D2077F115AEC69125433E6CEAC2A6)
 > 2. 无论是否产生交易，每日自动生成账单。如果查询日期超限或未生成，则不返回文件下载信息。其他情况会返回。
 >
 > 3. 账单下载后，建议遍历附件目录以获取csv后缀的文件进行解析。
@@ -62,7 +62,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 GET /api/v1/partner/bill/settle-bill/downloadInfo?billDate=20221010 HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":1684135082153,"authId":"120291744647139***","headerSign":"KJfXV9wiYjV9dpVBVD9zhWJ8Bg766GcKooIFPlPKXqlKW8KEbkWNbtbSot********************6KvtmF5BCt0SbOeFiawSVGXW+81rvobQngEKq02sOB0RbrxZIk2Hll20OSMNPBsO8PIWk3168=","bodySign":"mL8Kf2jy9c7A7Yh9az3NlETYdzgOfNzLBJ2l/feRfoMeYV********************ujN2w7qB/pbTViW2ypPM="}
@@ -93,7 +93,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

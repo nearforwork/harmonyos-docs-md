@@ -6,11 +6,11 @@
 
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8bpCgsSFRrm2D97qKQ0czQ/zh-cn_image_0000002835386749.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC6CFDDDAA486C73EFF2C7BFFA2CE75ECDE4065240D0FC56D5D57CBF11D0269 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/71pK4K0CQcKJ_pwgz2r5ZA/zh-cn_image_0000002838707067.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F9780E2B41DE2CB94CFE51662266D53CD8C593E9959F59AA605A9CBD3D0B66E)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Fc81DisiSsau4SV0DpZuqQ/zh-cn_image_0000002807107010.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=20BF746CC86690852B7933DD74E663E349FFDC687B7B4DE3290D024E30A2002E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GCU9mefLSxqz93a5yAJj8g/zh-cn_image_0000002810427140.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=607B9812FB447C2C0860BC5C19CDD3EA0F449E12A0C32DFBC484BADB4C7ABD39)
 
 1. 用户在设备A复制数据。
 
@@ -21,12 +21,14 @@
 ## 约束与限制
 
 |设备版本|使用限制|
-|:------------------------------------|:----------------------------------------------------------------------------|
-|HarmonyOS NEXT Developer Preview 0及以上|* 双端设备需要打开跨设备剪贴板开关。 * 双端设备需要登录同一华为账号。 * 双端设备需要打开Wi-Fi和蓝牙开关。 * 双端设备在过程中需解锁、亮屏。|
+|:-----------------------------------|:----------------------------------------------------------------------------|
+|HarmonyOS NEXT Developer Preview0及以上|- 双端设备需要打开跨设备剪贴板开关。 - 双端设备需要登录同一华为账号。 - 双端设备需要打开Wi-Fi和蓝牙开关。 - 双端设备在过程中需解锁、亮屏。|
 
 ## 接口说明
 
-在开发具体功能前，请先查阅参考文档[@ohos.pasteboard (剪贴板)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard)，获取详细的接口说明。
+在开发具体功能前，请先查阅参考文档[@ohos.pasteboard (剪贴板)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard)
+
+，获取详细的接口说明。
 
 |接口|说明|
 |:--------------------------------------------------------|:-----------------------------------------------------------------------------|
@@ -46,7 +48,7 @@
 
 * 设备A复制数据，写入到剪贴板服务。
 
-  ```screen
+  ```TypeScript
   let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_URI, 'PageABuilder');
   let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
   await systemPasteboard.setData(pasteData);
@@ -54,15 +56,25 @@
 
 * 设备B粘贴数据，读取剪贴板内容。
 
-  ```screen
+  ```TypeScript
   PasteButton()
-  // ...
+  // [StartExclude pasteboard_paste_1]
+  // [StartExclude pasteboard_paste_2]
+    .width(this.curBp === 'sm' ? CommonConstants.FULL_PERCENT : 448)
+    .height($r('app.float.button_height'))
+    // [EndExclude pasteboard_paste_1]
+    // [EndExclude pasteboard_paste_2]
     .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
       if (result === PasteButtonOnClickResult.SUCCESS) {
         try {
-          // ...
+          // [StartExclude pasteboard_paste_1]
+          // [StartExclude pasteboard_paste_2]
+          this.pasteController.setStyledString(new StyledString(''));
+          // [EndExclude pasteboard_paste_1]
+          // [EndExclude pasteboard_paste_2]
           let systemPasteBoard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
           let gettedData = await systemPasteBoard.getData();
+          // [StartExclude pasteboard_paste_1]
           if (gettedData.getRecordCount() <= 0) {
             return;
           }
@@ -110,7 +122,18 @@
               }
             }
           }
-          // ...
+          // [StartExclude pasteboard_paste_2]
+          if (isPastedSuccess) {
+            this.getUIContext().getPromptAction().showToast({
+              message: $r('app.string.paste_complete'),
+              offset: {
+                dx: 0,
+                dy: -140
+              }
+            });
+          }
+          // [EndExclude pasteboard_paste_1]
+          // [EndExclude pasteboard_paste_2]
         } catch {
           (err: BusinessError) => {
             hilog.error(0x0000, '[PasteBoard]', `getData error.code: ${err.code}, message: ${err.message}`);

@@ -72,10 +72,10 @@
 
 5. 参考[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志获取方法)获取内存栈日志后，将日志导入DevEco Studio，参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#内存栈日志分析方法)选中All Anonymous VM泳道，按照Bytes从大到小排序找到异常申请的内存及其调用栈，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8IPHc9rfQiG70HQ4xDc39A/zh-cn_image_0000002807502910.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1851BBE176E5BD7BB8C36478CE2F3C381FBC27DE35BAA0980A56CF8E54EDDC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EA3EW0FqQgKSu0-fY7me1Q/zh-cn_image_0000002838551473.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5194B47FEA70934F3CEA5FB4DA52BC67CB7B3F8521B7A095D404E373ABF00EDC)
 6. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/kVo5Vpb3SmOIphUpj14LNQ/zh-cn_image_0000002807782902.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7504CEC087D54A07825187F987ABED60F12A139BF5A2790F35F6FB3BA1720469)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/K_UR7Db9R8ac8d5mW3q_xg/zh-cn_image_0000002838551471.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=28245070650D0A30FBA740844CF412C6CF95F6E8956D496D6AD73791A063E461)
 
 **开发态分析思路**
 
@@ -85,10 +85,10 @@
 
 2. 单击下图1处选择All Anonymous VM泳道，单击下图2处Call Trees查看内存申请调用栈，找到异常增长内存点及其申请调用栈如下图3处所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MPl-PzfiSMOlzFTb-xZJCg/zh-cn_image_0000002835662903.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D111C63B0BE1F70AAD41E9C493358BAEE2E6FE02A909B1B7501438ECF5D5075)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/_ssHJcTlS9OTK2TIhf7cQw/zh-cn_image_0000002810391544.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=716F63A3A9F8172BBB6203C882E24FDF7D5E9B7025387DEF2A431170B3299E92)
 3. 分析内存调用栈指向的代码段，发现应用在CreateMultipleSmallMappingsLeak()函数中反复mmap()映射，且未解映射。内存调用栈指向的代码段如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/-hmQ3n9CRHGxtuQS-xm1pA/zh-cn_image_0000002807782902.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD557607FF69273FE07D796F23B8ED6CEE20686D974D652E38CA6FF38571FD9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/BU5tpbZfR7eFjxwtjSFM8g/zh-cn_image_0000002838551471.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEFED214C95957762A6AA0A3BF5C0FA6FA251C0353E69995171A6DA73886B1A7)
 
 **修复建议**
 

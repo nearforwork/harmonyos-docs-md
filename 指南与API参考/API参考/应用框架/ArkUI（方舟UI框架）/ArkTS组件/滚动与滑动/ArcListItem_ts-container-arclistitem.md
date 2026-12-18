@@ -151,5 +151,5 @@ struct ArcListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/CF1-fQhwRdeu24SxedejEg/zh-cn_image_0000002834386937.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=574CB066DEF037B7D9A65544919C1091EE1297E771251EA2EF2DA47D1F6FAFDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/GQpUvb8wSYmk0MBRiX4hvA/zh-cn_image_0000002810365710.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=562EC9E0A0865D88BFF291A2B2BFA7C57651FA1E730EF8C962E8C7CC5BFAF7C6)
 

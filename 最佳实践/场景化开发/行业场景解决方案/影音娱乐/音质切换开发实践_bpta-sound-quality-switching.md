@@ -10,12 +10,13 @@
 |无损压缩|FLAC/APE|AVPlayer|可还原原始数据|
 |有损压缩|MP3/AAC|AVPlayer|体积小、音质损失|
 
-音质可以在未压缩、无损压缩和有损压缩之间切换，根据上述播放能力支持范围可以看出，音质切换的本质为AudioRenderer（参考[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)）与AVPlayer（参考[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-media-avplayer)）的播放切换，以及AVPlayer与AVPlayer的播放切换（即使用AVPlayer在不同音频格式间的播放切换）。
+音质可以在未压缩、无损压缩和有损压缩之间切换，根据上述播放能力支持范围可以看出，音质切换的本质为AudioRenderer（参考[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)）与AVPlayer（[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)）的播放切换，以及AVPlayer与AVPlayer的播放切换（即使用AVPlayer在不同音频格式间的播放切换）。
 
 本文将介绍以下两种音质切换场景的实现：
 
-* [AudioRenderer与AVPlayer播放切换](#section1718774317213)
-* [AVPlayer与AVPlayer播放切换](#section198441182235)
+* [AudioRenderer与AVPlayer播放切换](#audiorenderer与avplayer播放切换)
+
+* [AVPlayer与AVPlayer播放切换](#avplayer与avplayer播放切换)
 
 ## AudioRenderer与AVPlayer播放切换
 
@@ -23,21 +24,23 @@
 
 本场景以同一音频文件的PCM格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/h-dWehG0SISX7FiP0eKWvQ/zh-cn_image_0000002835546997.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C38B7E9FD3F95ACDE3EF58A5416DF8844F190F8BE3613A3162045811E06152A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/A3PLVd-kS_2nsuRJHH5nhA/zh-cn_image_0000002811166872.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=128A4001A900CF2E37F568850D3709460EB23C6059A8BAA4B6B71E60C8C8D083)
 
 ### 实现原理
 
 1. 使用AudioRenderer播放PCM文件，即MP3音质（标清）切换到无损未压缩的PCM音质时，通过跳转的时间戳计算出新的offset偏移位置，待下次读取音频数据时，从该offset偏移位置开始读取，AudioRenderer即可实现跳转至指定位置播放。
+
 2. 使用AVPlayer播放MP3文件，即无损未压缩的PCM音质切换到MP3音质（标清）时，通过AVPlayer的[seek()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#seek9)接口可直接跳转到对应时间戳位置播放。
 
 ### 开发步骤
 
 1. 在MediaTools类中，定义如下方法：
+
    * msToCountdownTime()：根据当前毫秒数转换为分钟格式。
    * getMsFromByteLength()：根据字节长度转化为播放时间长度。
    * getOffsetFromTime()：根据播放时间长度转化为字节长度。
 
-   ```typescript
+   ```TypeScript
    export class MediaTools {
      // ...
 
@@ -64,11 +67,12 @@
    ```
 
 2. 在AVPlayerController类中，定义如下方法：
+
    * reset()：在其中调用AVPlayer实例的[reset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#reset9)方法，重置播放。
    * pause()：在其中调用AVPlayer实例的[pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#pause9-1)方法，暂停播放。
    * seek()：在其中调用AVPlayer实例的[seek()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#seek9)，跳转播放。
 
-   ```typescript
+   ```TypeScript
    export class AVPlayerController {
      // ...
 
@@ -99,13 +103,14 @@
    ```
 
 3. 在AudioRendererController类中，定义如下方法：
+
    * initAudioRenderer()：初始化，获取AudioRenderer实例。
    * setWriteDataCallback()：写入音频数据。
    * start()：在其中调用AudioRenderer的[start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#start8)方法，启动音频渲染器。
    * pause()：在其中调用AudioRenderer的[pause()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#pause8)方法，暂停音频渲染。
    * seek()：自定义seek()方法保存当前播放进度、时间的转换和字节长度，用于AudioRenderer跳转播放。
 
-   ```typescript
+   ```TypeScript
    export class AudioRendererController {
      // ...
      // Initialization AudioRenderer
@@ -223,11 +228,12 @@
    ```
 
 4. 在PlayerController类中，定义如下方法：
+
    * changeType()：传入[RawFileDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resource-manager#rawfiledescriptor9)音频资源描述符，并通过audioType的值，判断使用AudioRenderer或AVPlayer播放音频。
    * seek()：通过判断isAVPlayer()返回值，调用AVPlayerController或AudioRendererController对应的seek()方法，用于跳转指定位置播放音频资源。
    * isAVPlayer()：用于判断是否使用AVPlayer播放音频资源。
 
-   ```typescript
+   ```TypeScript
    export class PlayerController {
      // ...
      // Modifying the audio format
@@ -272,9 +278,9 @@
    }
    ```
 
-5. 在页面中自定义changeType()事件，通过[getRawfd()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resource-manager#getrawfd9-1)获取resources/rawfile目录下的音频资源，将获取到的数据传入PlayerController的changeType()方法，调用playerController的seek()方法传入当前Slider进度的值，用于跳转播放。
+5. 在页面中自定义changeType()事件，通过[getRawFd()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resource-manager#getrawfd9-1)获取resources/rawfile目录下的音频资源，将获取到的数据传入PlayerController的changeType()方法，调用playerController的seek()方法传入当前Slider进度的值，用于跳转播放。
 
-   ```typescript
+   ```TypeScript
    private changeType(songSrc: string, audioType: AudioType): void {
      let current: number = this.value;
      this.getUIContext().getHostContext()?.resourceManager.getRawFd(songSrc).then((rawFileDescriptor) => {
@@ -288,7 +294,7 @@
 
    通过给对应MenuItem子组件添加对应点击事件，在其中调用changeType()方法传入音频资源文件路径和对应音频格式audioType，实现音频资源PCM格式与MP3格式的切换播放，即AudioRenderer与AVPlayer切换播放。
 
-   ```typescript
+   ```TypeScript
    Menu() {
      MenuItem({
        content: $r('app.string.standard_quality'),
@@ -324,7 +330,7 @@
 
 本场景以同一音频文件的FLAC格式与MP3格式之间进行切换播放为例，切换后保持音频播放进度一致，即无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MoV5JWiqQ1mtQliA6-JvIg/zh-cn_image_0000002835387027.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0959CF5CF9D32158702DD095E696C256AA0AC12F9BABC01DBF386536671A935C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VBD8tihUQK-6f2-3k2Q2yA/zh-cn_image_0000002839206793.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6FA33BA671D27934646FE27D8C779F369C09910148D804DAEA4693DEC16216)
 
 ### 实现原理
 
@@ -334,7 +340,7 @@
 
 1. 在MenuItem组件的点击事件中调用自定义changeType()方法，传入音频资源文件路径和对应音频格式audioType。
 
-   ```typescript
+   ```TypeScript
    Menu() {
      MenuItem({
        content: $r('app.string.standard_quality'),
@@ -364,9 +370,9 @@
    // ...
    ```
 
-2. 同样的，在页面自定义changeType()事件中，通过getRawfd()获取音频资源，将获取到的数据传入PlayerController的changeType()方法，调用playerController的seek()方法传入当前Slider进度值，用于跳转播放。
+2. 同样的，在页面自定义changeType()事件中，通过getRawFd()获取音频资源，将获取到的数据传入PlayerController的changeType()方法，调用playerController的seek()方法传入当前Slider进度值，用于跳转播放。
 
-   ```typescript
+   ```TypeScript
    private changeType(songSrc: string, audioType: AudioType): void {
      let current: number = this.value;
      this.getUIContext().getHostContext()?.resourceManager.getRawFd(songSrc).then((rawFileDescriptor) => {
@@ -379,11 +385,14 @@
    ```
 
 3. 在PlayerController的changeType()方法中：
-   1. 通过传入的audioType的值，判断音频是否为MP3或FLAC格式。
-   2. 调用audioRendererController的pause()方法，暂停AudioRenderer音频渲染。
-   3. 通过avPlayerController的reset()方法重置音频资源的描述符、偏移量和文件长度，实现音频资源FLAC格式与MP3格式的切换播放，即AVPlayer与AVPlayer切换播放。
 
-   ```typescript
+   (1) 通过传入的audioType的值，判断音频是否为MP3或FLAC格式。
+
+   (2) 调用audioRendererController的pause()方法，暂停AudioRenderer音频渲染。
+
+   (3) 通过avPlayerController的reset()方法重置音频资源的描述符、偏移量和文件长度，实现音频资源FLAC格式与MP3格式的切换播放，即AVPlayer与AVPlayer切换播放。
+
+   ```TypeScript
    export class PlayerController {
      // ...
      // Modifying the audio format

@@ -6,7 +6,7 @@
 
 **图1** 自定义组件生命周期流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/c4Gom13TTwyyjPfTJLo_RQ/zh-cn_image_0000002807502442.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB2F8FFBA2717FC95522EB8D5C4CFBA2F005E2839853A03828328A67626DE42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vqgWLi86To29NqPs8km5pQ/zh-cn_image_0000002838671397.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=117215EC1253365D120C7E0F7614AF19516624BB0F0519183AF0C4B55E09D603)
 
 自定义组件生命周期如上图所示。创建完成后，在执行build函数前，将先调用aboutToAppear()生命周期回调函数。此时若执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应避免在自定义组件的生命周期内执行高耗时操作。具体原理可参考[自定义组件生命周期](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-custom-components-lifecycle)。具体优化案例请参阅[避免在自定义组件的生命周期内执行高耗时操作](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-ui-component-performance-optimization#避免在自定义组件的生命周期内执行高耗时操作)。
 

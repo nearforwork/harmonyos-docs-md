@@ -139,7 +139,7 @@ import { util } from '@kit.ArkTS';
 
 3. 构造设备侧应用参数[P2pAppParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#p2pappparam)。
 
-4. 构造需要发送的消息[P2pMessage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#p2pmessage)。
+4. 构造需要发送的消息[P2pMessage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#p2pmessage)，如返回异常请参考[P2pResultCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#p2presultcode)。
 
 5. 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api)中的[getP2pClient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#wearenginegetp2pclient)方法，获取[P2pClient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#p2pclient)对象。
 

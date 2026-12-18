@@ -109,5 +109,5 @@ hilog | grep usage
 
 执行效果示意如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/y21HIt37S7mkft_iDx6ioA/zh-cn_image_0000002806948238.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE9F5E6FBD5EA11B400B3BEF556087812BB356442A9366A0521F7AEBB78677C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mOusrcDgRmyGBuBswk_1gA/zh-cn_image_0000002810551498.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=542A3EBAC2EBD87886736C7EC92CCDC2863C3AD6595F9A75B7EAD58E707556C7 "单击放大")
 

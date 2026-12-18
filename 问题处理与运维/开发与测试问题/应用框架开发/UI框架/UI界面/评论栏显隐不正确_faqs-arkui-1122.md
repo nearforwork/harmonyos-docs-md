@@ -6,7 +6,7 @@
 
 问题现象：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qLGb9NRcTEGP0DDci8iT_w/zh-cn_image_0000002658808781.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=098435AE3AA233CEA3610ACD3E7840D7A028A0380B7FDD1BAE170D0541C2F374 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/qLGb9NRcTEGP0DDci8iT_w/zh-cn_image_0000002658808781.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72840688006371C9ADEC4A0A809882B13F2939E64F8317CA9E48958B635DC3F "点击放大")
 
 ## 背景知识
 
@@ -82,5 +82,5 @@ struct WebVideoPlay {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ueD1669kSHWKD007bShccg/zh-cn_image_0000002628569418.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=912596F9FBA3BEBE7D881FB4AB3AEDCF0488496A3CA7BDC179AF43E224CA3C31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ueD1669kSHWKD007bShccg/zh-cn_image_0000002628569418.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=14DEB6155C3F72DD51C7851156521F6940E43BD1652453C5F07CFEE77B0B13CB "点击放大")
 

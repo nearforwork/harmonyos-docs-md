@@ -14,10 +14,10 @@
 
 * 如果当前设备已安装应用中存在匹配的应用，选择框中将展示已接入的垂类应用，由用户选择打开指定应用以实现相应的意图。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_H3Q9gCLQCGPnqIV7ZL6mA/zh-cn_image_0000002834464189.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E6472D4B3A89BA9B8E826E58400A3FEB89FE91E89184AF9A07C93B4F6207BC6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/278dX88uRbOL0colGGBfiw/zh-cn_image_0000002838522875.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D642C7183C87B5A7760639026A92B51BF7F61FDE8EFA7E2DE3436BC8E09D86C7)
 * 如果当前设备已安装应用中没有匹配的应用，系统将自动弹窗提示用户没有相关应用（下图以导航类应用匹配失败为例）。无需开发者适配。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/urP5UYh_QsWfRWIC_XWXsQ/zh-cn_image_0000002806144436.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA4AF61AD0DF82A70F93221D899ACF8B0DEC2996C7910A9E824D23A4BE8BFF3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/yUPurywqT4u10onr8HPh1g/zh-cn_image_0000002810522970.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8A07CA0976D0814B9AD023F3D6AE4B94E5719D5167C648A52F1D29984BA947)
 
 这种方式可以为调用方提供统一的安全、可信的目标方应用，同时降低调用方的接入成本。
 

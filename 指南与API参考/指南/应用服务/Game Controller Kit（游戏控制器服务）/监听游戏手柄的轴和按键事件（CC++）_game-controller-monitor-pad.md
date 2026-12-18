@@ -12,7 +12,7 @@
 
 Game Controller Kit支持的手柄键位参考图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/3wHri8G8RSqlUBuh5f90lw/zh-cn_image_0000002806146320.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=6890A334A8AD4E87E3AEB259AB1B663F59248C2B93C6CBFF1607D619125F55AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/m_ieOzL_R8SWaIx38dRw9w/zh-cn_image_0000002838484787.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68C1EB4AA082709BD38EDB6201002734CF72B7225126673D76D8C191033D097)
 
 ## 接口说明
 

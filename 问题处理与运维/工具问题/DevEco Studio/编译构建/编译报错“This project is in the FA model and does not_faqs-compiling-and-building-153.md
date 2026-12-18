@@ -8,7 +8,7 @@ FA模型项目不得依赖外部项目模块。
 
 在FA模型项目中，build-profile.json5文件的srcPath字段引用了外部项目模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/bH6FJ2t8RPqkglJPNXdJZw/zh-cn_image_0000002654837947.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2773BA8C88D2AB9441F44D64653BB37E169BFFD1FB2E98293C5D66326883E285)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/bH6FJ2t8RPqkglJPNXdJZw/zh-cn_image_0000002654837947.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A4185FABC5EC8D91FA65F805B6D51279CD4A176F2C19F15BD78D1AC56E735C6)
 
 **解决措施**
 

@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/dN12sMJPTYi8S7pdfKS0HA/zh-cn_image_0000002806145810.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=718AB3BAAB8C7FED9A1F4460BF486BEA405E767FBEC0B5BEE2A792E30BF62698)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/zew9vLc4QXaPsIN2N4DXBQ/zh-cn_image_0000002838484281.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED88F41FE311CE1511CB4600866C923F895BE10CE05AA234CE40EEF3CDE4B19B)
 
 1. 获取SpatialAudioManager： 调用[getSpatialAudioManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudiogetspatialaudiomanager)()获取到SpatialAudioManager对象。
 2. 设置座舱空间音频效果： 应用根据需要发起设置座舱空间音频效果的请求。

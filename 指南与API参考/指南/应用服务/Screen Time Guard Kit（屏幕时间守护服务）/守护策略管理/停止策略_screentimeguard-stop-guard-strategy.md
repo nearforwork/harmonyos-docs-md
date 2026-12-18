@@ -2,15 +2,17 @@
 
 ## 场景介绍
 
-当管控应用希望停止某个管控策略时，可以调用停止管控策略的接口。根据参数中传入的策略名，应用可以停止对应管控策略。一旦策略被停止，系统将不再根据该规则对用户的屏幕使用行为进行管控。
+当管控应用希望停止某个管控策略时，可以调用停止管控策略的接口。根据参数中传入的策略名，管控应用可以停止对应管控策略。一旦策略被停止，系统将不再依据该规则对用户的屏幕使用行为进行管控。
+
+例如，在用户主动取消某项屏幕使用限制或在特定条件下临时关闭策略时，可通过调用此接口实现。该功能适用于需要动态调整策略的场景，帮助开发者灵活控制用户屏幕使用时长，提升用户体验。
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4Q4xmP5HQyyWSo666D_gaw/zh-cn_image_0000002834386391.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEDCFE000B1C1A6E9F65EC944D15FF88808D5DCFAE33F42C1684F747E565805)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/CHtIE6hsRhWYZJwFK8oaKg/zh-cn_image_0000002810365170.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=505E41213CABDAFDF4434C8491E64052F58DB51526FC2963495AE5D4A62AFCFE)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/RrPTz046QTSpXSESSd7iLg/zh-cn_image_0000002805986702.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA64FF0F858E5EE64EE5E93D9338179EE4A44945FBD80AACD49998F5DA595422)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/-YuK8LH7RTGOOIWvKY8vHA/zh-cn_image_0000002838525069.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DF1742B4EBCA605317DFCD9307DBD6CF50EB1C8617B3B8138507D2FC24B12B)
 
 流程说明：
 

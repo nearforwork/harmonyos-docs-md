@@ -37,7 +37,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
    > 由于已使用update传入数据，此处data传入null。
    >
    > final输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
-6. 调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+6. 调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
 
 **解密**
 
@@ -205,7 +205,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
    > final输出结果可能为null，在访问具体数据前，需要先判断结果是否为null，避免产生异常。
 6. 使用[OH_CryptoSymCipherParams_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_create)创建Params，使用[OH_CryptoSymCipherParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_setparam)设置authTag，作为解密的认证信息。在Poly1305模式下，需要从加密后的数据中取出末尾16字节，作为解密时初始化的认证信息。
 
-7. 调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)销毁各对象。
+7. 调用[OH_CryptoSymKeyGenerator_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_destroy)、[OH_CryptoSymCipher_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipher_destroy)、[OH_CryptoSymKey_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkey_destroy)、[OH_Crypto_FreeDataBlob()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-common-h#oh_crypto_freedatablob)、[OH_CryptoSymCipherParams_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-cipher-h#oh_cryptosymcipherparams_destroy)释放申请的内存，销毁对称密钥、Cipher实例和Params。
 
 **解密**
 

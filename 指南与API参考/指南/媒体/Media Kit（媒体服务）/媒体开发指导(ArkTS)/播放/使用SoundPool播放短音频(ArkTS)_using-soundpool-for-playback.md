@@ -69,7 +69,7 @@ SoundPool当前支持播放解码后1MB以下的音频资源，解码后大小�
    当系统加载完毕音频资源文件的时候，会通过loadComplete回调，通知用户资源加载完成，请在收到回调之后，再进行后续的play操作。
 
    ```TypeScript
-   let context = this.getUIContext().getHostContext();;
+   let context = this.getUIContext().getHostContext();
    let fileDescriptor = await context!.resourceManager.getRawFd('test.ogg');
    this.soundId = await this.soundPool!.load(fileDescriptor.fd, fileDescriptor.offset, fileDescriptor.length);
    console.info(`load soundPool soundId: ${this.soundId}`)

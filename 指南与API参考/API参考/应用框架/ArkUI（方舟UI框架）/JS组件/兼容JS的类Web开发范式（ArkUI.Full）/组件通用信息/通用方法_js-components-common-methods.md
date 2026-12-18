@@ -185,7 +185,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/pxt1OWB5SxKhTwxeLF4fRg/zh-cn_image_0000002834387541.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD7409F2A02EA86ACAA1AE1254285785CE9C706312225676A5C376E168C24DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Irr3DG0aSdqsO095WWYydA/zh-cn_image_0000002810366314.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE102C939EBF36658D73BD257FDCB61B1775B10EA80D16391F9D789B248D524F)
 
 ## getBoundingClientRect
 
@@ -226,7 +226,7 @@ createIntersectionObserver(param?: ObserverParam): Observer
 
 |参数名|参数类型|必填|描述|
 |:----|:------------|:-|:-------------|
-|param|ObserverParam|-|获取observer的回调。|
+|param|ObserverParam|否|获取observer的回调。|
 
 **表6** ObserverParam对象说明^6+^
 

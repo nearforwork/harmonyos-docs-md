@@ -8,7 +8,7 @@
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/37qQcW8DQwumXVlh77za0g/zh-cn_image_0000002834386077.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99DD74B78DD4FC7F35A2B03B90FAD508D6F95558B961204CD8B29F9B494891F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/0vPYIc7ZStWA5oJEwQOnpg/zh-cn_image_0000002810364858.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=F99EDE819FA6BED6A06E3E23F57CEC43A5B3D1F21C1DE875FFA7F0C1E13BA244)
 
 Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。企业可以设置工作空间的域信息、资料照片、本地名称和状态栏图标，以满足企业个性化定制需求。
 
@@ -172,7 +172,7 @@ Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。
      async setWorkspaceStatusBarIcon() {
        const context: Context | undefined = this.getUIContext().getHostContext();
        if (!context) {
-         hilog.error(DOMAIN, TAG, 'get host context fail!');
+         hilog.error(DOMAIN, TAG, 'Get host context fail!');
          return;
        }
        const resourceMgr: resourceManager.ResourceManager = context.resourceManager;
@@ -223,7 +223,7 @@ Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。
        const workspaceId: number = 100;
        const context: Context | undefined = this.getUIContext().getHostContext();
        if (!context) {
-         hilog.error(DOMAIN, TAG, 'get context fail!');
+         hilog.error(DOMAIN, TAG, 'Get context fail!');
          return;
        }
        const resourceMgr: resourceManager.ResourceManager = context.resourceManager;

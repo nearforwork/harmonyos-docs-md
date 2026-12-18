@@ -160,7 +160,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 |audioSourceType|[AudioSourceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#audiosourcetype9)|否|是|选择录制的音频源类型。选择音频录制时必填。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |videoSourceType|[VideoSourceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#videosourcetype9)|否|是|选择录制的视频源类型。选择视频录制时必填。|
 |profile|[AVRecorderProfile](#avrecorderprofile9)|否|否|录制的profile，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|url|string|否|否|录制输出URL：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JjuQJZUkRxiWHgTBJFcTSA/zh-cn_image_0000002834388237.png?HW-CC-KV=V1&HW-CC-Date=20261215T061745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2DF1C0EE3995F76E5C564E51A2A7A62272276987EEE335BCCDFFA0CF49401CC)，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
+|url|string|否|否|录制输出URL：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/2HXBSbMHTZO099wRnTN8Qw/zh-cn_image_0000002810367000.png?HW-CC-KV=V1&HW-CC-Date=20261217T121159Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C64AF304CB3058F2ADA65027761A932211278FA260F39E5FC3628307ABAC9F)，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |fileGenerationMode^12+^|[FileGenerationMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#filegenerationmode12)|否|是|创建媒体文件的模式，配合[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder#onphotoassetavailable12)监听使用。|
 |rotation^(deprecated)^|number|否|是|录制的视频旋转角度，单位为度（°）。mp4格式支持0°、90°、180°和270°，默认值为0°。 从API version 6开始支持，从API version 12开始废弃。建议使用[AVMetadata](#avmetadata11).videoOrientation替代。 如果同时设置两个值，将会采用[AVMetadata](#avmetadata11).videoOrientation。|
 |location^(deprecated)^|[Location](#location)|否|是|录制的地理位置，默认不记录地理位置信息。 从API version 6开始支持，从API version 12开始废弃。建议使用 [AVMetadata](#avmetadata11).location。 如果同时设置两个值，将会采用[AVMetadata](#avmetadata11).location。|
@@ -269,8 +269,8 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 |fileFormat|[ContainerFormatType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#containerformattype8)|否|否|输出视频文件的封装格式，当前视频文件仅支持MP4。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
 |videoBitrate|number|否|是|输出视频的码率，单位为比特率（bps）。默认码率按输出视频的分辨率设置，[240p, 480P]默认码率值为1Mbps，(480P, 720P]默认码率值为2Mbps，(720P, 1080P]默认码率值为4Mbps，1080P及以上默认值为8Mbps。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
 |videoCodec|[CodecMimeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#codecmimetype8)|否|是|输出视频的编码格式，当前仅支持AVC和HEVC。若源视频编码格式为HEVC，则默认设置为HEVC，否则默认设置为AVC。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
-|videoFrameWidth|number|否|是|输出视频帧的宽，单位为像素（px），支持范围[240, 3840]。默认设置为源视频帧的宽。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
-|videoFrameHeight|number|否|是|输出视频帧的高，单位为像素（px），支持范围[240, 2160]。默认设置为源视频帧的高。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
+|videoFrameWidth|number|否|是|输出视频帧的宽，单位为像素（px）。 在API版本26.0.1之前，取值范围为[240, 3840]。 在API版本26.0.1及之后，取值范围为[240, 设备最大编码宽度]。 默认设置为源视频帧的宽。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
+|videoFrameHeight|number|否|是|输出视频帧的高，单位为像素（px）。 在API版本26.0.1之前，取值范围为[240, 2160]。 在API版本26.0.1及之后，取值范围为[240, 设备最大编码高度]。 默认设置为源视频帧的高。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
 |enableBFrame^20+^|boolean|否|是|转码使能B帧编码。true表示开启B帧编码，默认为不开启B帧编码。 B帧视频编码相关的约束和限制可以参考文档[B帧视频编码约束和限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding-b-frame#约束和限制)。如果当前不符合B帧视频编码的约束和限制，将忽略B帧，按不使能B帧进行编码。 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。|
 
 ## AVMetadata^11+^
@@ -585,7 +585,7 @@ async function setupPlayer() {
 |numberOfChannels|number|否|是|音频采集声道数，默认值为2。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的audioChannels替代。|
 |format|[AudioOutputFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#audiooutputformatdeprecated)|否|是|音频输出封装格式，默认设置为MPEG_4。 **说明：** 从API version 6开始支持，从API version 8开始废弃，建议使用fileFormat替代。|
 |location|[Location](#location)|否|是|音频采集的地理位置。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVMetadata](#avmetadata11)中的location替代。|
-|uri|string|否|否|音频输出URI：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/-bf0kY6WQuGPaMuGgAhqgw/zh-cn_image_0000002834388237.png?HW-CC-KV=V1&HW-CC-Date=20261215T061745Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7C7EC443C62E0678457A8683398725ED0AF75A04890A09D5BF5F82B3548C8E) 文件需要由调用者创建，并赋予适当的权限。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)中的url替代。|
+|uri|string|否|否|音频输出URI：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Wes5Sgs3RpeOo3rusYHVRQ/zh-cn_image_0000002810367000.png?HW-CC-KV=V1&HW-CC-Date=20261217T121159Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD017777A58ADA57103023AD4460D41BEADCDC8C90CFC79FB47AECB91955015) 文件需要由调用者创建，并赋予适当的权限。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)中的url替代。|
 |audioEncoderMime^8+^|[CodecMimeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#codecmimetype8)|否|是|音频编码格式。 **说明：** 从API version 8开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的audioCodec替代。|
 |fileFormat^8+^|[ContainerFormatType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#containerformattype8)|否|是|文件容器格式。 **说明：** 从API version 8开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的fileFormat替代。|
 

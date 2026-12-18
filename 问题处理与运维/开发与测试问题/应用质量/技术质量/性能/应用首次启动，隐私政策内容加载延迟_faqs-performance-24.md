@@ -25,27 +25,27 @@
 
 ## 问题定位
 
-1. 使用ArkUI Inspector获取应用启动时隐私政策页面组件布局，可知隐私政策内容为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/afaZDtx5R6-6fMjox3U3YA/zh-cn_image_0000002658914385.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=96B7606F53A4E228CDC9508CD5BA43B2277F61A9C5DDA32CA3EAE32B540CBB52 "单击放大")
+1. 使用ArkUI Inspector获取应用启动时隐私政策页面组件布局，可知隐私政策内容为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/afaZDtx5R6-6fMjox3U3YA/zh-cn_image_0000002658914385.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D723D283C7D0703A2151188A85A693FF74BE2D3BAF87F4E0542BDDDE0273DC "单击放大")
 
-2. 通过DevTools工具获取隐私政策页面url。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/48DHBN_BR86Hkhrr4rrZlw/zh-cn_image_0000002658794427.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=39630B0501B50F02B3AC0E826BCC227065645497BBE0D6E34C91D35BD677310C "单击放大")
+2. 通过DevTools工具获取隐私政策页面url。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/48DHBN_BR86Hkhrr4rrZlw/zh-cn_image_0000002658794427.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D85283B39A490BC1157DC4101D6B7F7E4CBD401A890439DD4C720AA14FD417E "单击放大")
 
 3. 使用DevEco Profiler Launch分析，抓取应用启动过程Trace。
-   * 搜索关键字H:NWebImpl | CreateNWeb找到Web组件创建的时间点4.874s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/OYFOm9gUQ7ydT3nOID1eCA/zh-cn_image_0000002628555066.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0E0FA418D6E49E15F492D61704A36D9AF771EBF39D4C1FA9931F8F628A3E55 "单击放大")
+   * 搜索关键字H:NWebImpl | CreateNWeb找到Web组件创建的时间点4.874s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/OYFOm9gUQ7ydT3nOID1eCA/zh-cn_image_0000002628555066.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88E5D3F1F360079C90E7FD6D3BA3C80ECB78BF283264D5E423BC6E4F227932B "单击放大")
 
-   * 搜索关键字H:NavigationControllerImpl::LoadURLWithParams | url=www.***.com找到应用开始加载url的时间点4.900s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Z0CCfkIpQ6iwJkHMbXQhuA/zh-cn_image_0000002628395160.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88B01FE4F8BB81ECDA4A36C0E40B73A83A6E7C73D2326170F179CD048CE3731 "单击放大")
+   * 搜索关键字H:NavigationControllerImpl::LoadURLWithParams | url=www.***.com找到应用开始加载url的时间点4.900s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Z0CCfkIpQ6iwJkHMbXQhuA/zh-cn_image_0000002628395160.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=49720B753849CD26A76D4622FFD28464F01B595F2969B5231ADB09DD77DDE7DB "单击放大")
 
-   * 搜索关键字H:NavigationBodyLoader::StartLoadingBody | url=www.***.com找到应用开始加载网页的时间点6.232s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RuHpXnOpQ_CM3BboNu3qxw/zh-cn_image_0000002658914389.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1C8404D6CFDD5117D933FD9F3C461C038A906809BA9C6A34D1985A94BE7B1C "单击放大")
+   * 搜索关键字H:NavigationBodyLoader::StartLoadingBody | url=www.***.com找到应用开始加载网页的时间点6.232s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RuHpXnOpQ_CM3BboNu3qxw/zh-cn_image_0000002658914389.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40CF2AC20D7192B8CDDEDD78AA4501B2AC9584B8FD62D5B4CE1BA238259FD91 "单击放大")
 
-   * 搜索关键字H:RenderFrameImpl::didStopLoading找到网页加载完成的时间点6.380s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/05N1AvmeRbyx-ppQ9cVcNw/zh-cn_image_0000002658794431.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2816ECDA6D1BDF16784927558A82FBC114BE7CCC77A5F25199737B1DC0FE4CB3 "单击放大")
+   * 搜索关键字H:RenderFrameImpl::didStopLoading找到网页加载完成的时间点6.380s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/05N1AvmeRbyx-ppQ9cVcNw/zh-cn_image_0000002658794431.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB928762EF273308864522EED372B43380C689CDBE1C616FD5341871C21C17D4 "单击放大")
 
-   * 搜索关键字：网页加载完成后的第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers找到开始显示网页的时间点6.409s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-2F5ev_pQkCu-v7ebvVl1g/zh-cn_image_0000002628555068.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5B24BD44B75E9D10BB51EF2907FF065BF611D4A7746B8741DC198AA62C582F "单击放大")
+   * 搜索关键字：网页加载完成后的第一个SkiaOutputSurfaceImplOnGpu::SwapBuffers找到开始显示网页的时间点6.409s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/-2F5ev_pQkCu-v7ebvVl1g/zh-cn_image_0000002628555068.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCDB8F3F1DA28B0BBA0442F6CAD574F795D2F3194996D5D5B6299621886F0AB "单击放大")
 
 4. 计算各阶段耗时并分析耗时过长的部分。
    * 导航流程耗时： H:NavigationControllerImpl::LoadURLWithParams到H:NavigationBodyLoader::StartLoadingBody耗时，表示通过url找到网页过程耗时较多，可通过预连接优化。
 
    * html解析、子资源下载到页面加载完成耗时： H:NavigationBodyLoader::StartLoadingBody到H:RenderFrameImpl::didStopLoading耗时，与网页有关，可使用DevTools分析网页侧性能。可以看到性能选项中的网络部分存在一个长时间网络请求，点击请求，在下方摘要中显示内容下载耗时477ms，导致页面显示延迟。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/GwioMl5VTkOxFdkGtorPsA/zh-cn_image_0000002628395162.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A69E27EC2F45193303455281F25DE02D2057DFD5B29B40A74737353D539AA38 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/GwioMl5VTkOxFdkGtorPsA/zh-cn_image_0000002628395162.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E997DFEE1AA786680D0B6402BFFBD02398790A37E0BD98AA3DEE3DB4CC02938 "单击放大")
 
 ## 分析结论
 

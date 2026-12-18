@@ -10,7 +10,7 @@
 
 当系统压力发生变化时，callback返回SystemPressureLevel参数。
 
-参数的具体内容可参考相机管理器回调接口实例[SystemPressureLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-e#systempressurelevel20)。
+参数的具体内容可参考[SystemPressureLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-e#systempressurelevel20)枚举的说明。
 
 ```ts
 import { camera } from '@kit.CameraKit';

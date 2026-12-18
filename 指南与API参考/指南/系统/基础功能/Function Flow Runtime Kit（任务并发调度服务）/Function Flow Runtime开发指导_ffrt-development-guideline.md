@@ -325,7 +325,7 @@ FFRT任务的调度和执行过程中，利用了OH系统的Trace打点能力，
 
    // 如有需要，设置指定QoS等级
    ffrt_queue_attr_set_qos(&queue_attr, static_cast<ffrt_qos_t>(ffrt_qos_inherit));
-   // 如有需要，设置超时时间(ms)
+   // 如有需要，设置超时时间(us)
    ffrt_queue_attr_set_timeout(&queue_attr, 10000);
    // 如有需要，设置超时回调
    int x = 0;
@@ -609,7 +609,7 @@ FFRT C API已集成在NDK中，在DevEco Studio中可以直接使用对应的接
 
 FFRT的部署依赖FFRT动态库libffrt.so和一组头文件，其中动态库仅导出C接口，C++接口调用C接口，并基于头文件的方式将API中的C++元素编译到用户的动态库中，从而保证了ABI兼容性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jfpOwYwjTaqwnJIXqrhHmw/zh-cn_image_0000002806145792.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA58595FE65E08B23351FA3B15ACD1D159CB46CCDB39286792B6DF113BD079DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4RNWGzecQW6RhqrBM1qoHQ/zh-cn_image_0000002838484263.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8DC13EC70E9584FDCD6DA65A67FBCF7D35BF679DE05D5EEA2489B4EBEDF6F5)
 
 如果要使用FFRT C++ API，需要使用FFRT C++接口三方库[@ppd/ffrt](https://ohpm.openharmony.cn/#/cn/detail/@ppd%2Fffrt)，该三方库是由FFRT官方维护的FFRT C++ API库。
 

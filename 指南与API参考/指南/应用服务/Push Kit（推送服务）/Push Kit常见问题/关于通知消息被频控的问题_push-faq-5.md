@@ -4,7 +4,7 @@
 
 ## 通知消息被频控的可能原因
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/CIkIxcIKQ5C0G0DfUVczPQ/zh-cn_image_0000002806146598.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96F9B44AF37EE8CF5A0393B0AE41396DD3330445EBCF0F1192F47FC09822C12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/q4YGVbvjQF2Dgy_pI-D6sQ/zh-cn_image_0000002838485065.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=076951DDF9566192086FAB4D6D8C7EC91ECF77839B8C6B15BBEDAFB1170BCFAF)
 
 具体规则如下：
 

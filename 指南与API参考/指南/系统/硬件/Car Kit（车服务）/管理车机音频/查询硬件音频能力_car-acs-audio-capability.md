@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/tKA7FGRJQNOL5_HYFuzczg/zh-cn_image_0000002834385565.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF04448B6540D8DE9979BE56F45A77B2962EB1016148CD5EAB4AF5736D890616)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/VVRXduVxTbGdCjsU5vaTMQ/zh-cn_image_0000002810364352.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=27090236FE5CF16DE3F0E5B1F06DA25DD16A1F3CABB5DA7C23788A349D7EE805)
 
 查询音频能力：应用调用[queryAudioAbilities](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudioqueryaudioabilities)()接口查询当前车机支持的音频能力。
 

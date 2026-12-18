@@ -4,7 +4,7 @@
 
 Python已安装4个Hypium离线包，使用PyCharm创建的DevEco Testing Hypium工程报错，显示"未解析的引用'devicetest'"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mW-dLVtTQhOU-LPHDAdezg/zh-cn_image_0000002628409430.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A6163B1228D6FE9EDA7337C2D15B1672FDA8BEC93F3910321C91BE61E602177 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mW-dLVtTQhOU-LPHDAdezg/zh-cn_image_0000002628409430.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E7FA36404696E5BC10A078C5EB773DA22869E7C0AE287D839FC6416AA3BC9D "点击放大")
 
 ## 背景知识
 
@@ -23,9 +23,9 @@ xdevice-devicetest；
 
 xdevice-ohos；
 
-* 方式一：打开PyCharm点击"File">"Settings"在"Project:YourProjectName">"Python Interpreter"部分。查看已安装包如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/xogcT4s1QEesaamZRsOnVw/zh-cn_image_0000002658808697.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C2EFA94AB5D140D78D299B3F8A8C400EAECFBF4883FE549460395C92F3A67F "点击放大")
+* 方式一：打开PyCharm点击"File">"Settings"在"Project:YourProjectName">"Python Interpreter"部分。查看已安装包如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/xogcT4s1QEesaamZRsOnVw/zh-cn_image_0000002658808697.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=E352D18CFA10098534B2B9985D4D72E0A1F2339EE063ED95B2FF06B297AC5055 "点击放大")
 
-* 方式二：在PyCharm中，打开Terminal（底部工具栏的Terminal图标）PyCharm会自动引导到当前虚拟环境。通过pip list命令方式查看已安装包如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/p1f-NHl_Qiaz-2yGembd2Q/zh-cn_image_0000002628569336.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=95EAB08D65D5384225A1FF6FA2716BF335544A88A75A93F658160352117E609C "点击放大")
+* 方式二：在PyCharm中，打开Terminal（底部工具栏的Terminal图标）PyCharm会自动引导到当前虚拟环境。通过pip list命令方式查看已安装包如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/p1f-NHl_Qiaz-2yGembd2Q/zh-cn_image_0000002628569336.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D6E8E0FC521E83CBCE69815C9C18A1061BE2F60D41DFDA0A0C13ED8C90E50A8 "点击放大")
 
 ## 分析结论
 
@@ -43,14 +43,14 @@ xdevice包需要安装到当前项目配置的虚拟环境中，才能解析引�
 
   python -m pip install hypium-5.0.7.200.tar.gz
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/J9yKT7mpQ-K-PH-mwxEwbQ/zh-cn_image_0000002658928655.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7EBB91D52692EBAC200B47ABD9A599E9CC862679B865965EFF9E6C5A936F2D2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/J9yKT7mpQ-K-PH-mwxEwbQ/zh-cn_image_0000002658928655.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=51AD9BF1C2A3F0732B017D12D4EE7085BF3117D73CA6E3DC5D8D50BBFF33CA78 "点击放大")
 * 方式二：切换已经安装xdevice包的虚拟环境。 打开PyCharm点击"File" > "Settings"在"Project:YourProjectName" > "Python Interpreter"。右侧Python Interpreter下拉框中选择了已安装xdevice包的解释器，点击OK保存设置关闭窗口。PyCharm将会自动切换到选择的虚拟环境，并且所有包管理和运行配置都会基于这个新的解释器。
 
   > 说明
   >
   > 此时命令行查看方式需要重启PyCharm。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NH_0qOYTSu-XVsilATirmw/zh-cn_image_0000002628409432.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B4C8B9C43F7DA12FD5A4DD7B2572D0828E74F832624C7814063AAFE553BC3A0 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/KhwwOVAARSqnIcvNinWpww/zh-cn_image_0000002658808699.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BDEE188D29D655A4BD40581AFB2EBEB8787E267B89F7CB6FC8A447CD617E021 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NH_0qOYTSu-XVsilATirmw/zh-cn_image_0000002628409432.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B46183434BCB2391E29D86A1A23A8DDA4E8E102FE830A157079817015FE77A "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/KhwwOVAARSqnIcvNinWpww/zh-cn_image_0000002658808699.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=36D8F973419653025330FB271AF04C296D1D3B3D14A87A3CCDB4B38F003D4959 "点击放大")
 
 ## 常见FAQ
 

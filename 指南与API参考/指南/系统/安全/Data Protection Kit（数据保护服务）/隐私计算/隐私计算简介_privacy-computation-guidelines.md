@@ -15,7 +15,7 @@
 2. 响应端调用[privacySearch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)，根据隐私目标在数据集上执行隐私搜索，返回结果密文。
 3. 发起端调用[getSearchResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgetsearchresult)解密结果密文，得到是否命中及匹配项的附加值。
 
-具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-computation-psi)和[使用PIR协议进行隐私信息检索](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-computation-pir)。
+本功能建议用于即时场景，不建议生成隐私目标和解密结果密文之间存在过长的时间间隔。具体的协议开发步骤，参见[使用PSI协议进行隐私集合求交](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-computation-psi)和[使用PIR协议进行隐私信息检索](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/privacy-computation-pir)。
 
 ## 基本概念
 

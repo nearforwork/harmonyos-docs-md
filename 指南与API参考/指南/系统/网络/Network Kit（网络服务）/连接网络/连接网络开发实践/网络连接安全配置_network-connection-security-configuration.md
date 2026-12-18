@@ -8,7 +8,7 @@
 
 本文介绍如何配置CA证书以进行合法性校验，避免应用或云侧服务器的安全风险。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kXr3Cl_SSKe-pnwOscStlQ/zh-cn_image_0000002834465507.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FFC6091F79F3761D04EEF239DD77EDF89546BD77B1C2620796BD57DFBD693CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/e0SnubbKR9qFWQEGaqQLPQ/zh-cn_image_0000002810524296.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=05494F0F29C13F6082580A2389EF7FF02C457B9A9EAF68B5A56241D0EFF04CD2)
 
 ## 配置CA证书对服务器进行合法性校验
 

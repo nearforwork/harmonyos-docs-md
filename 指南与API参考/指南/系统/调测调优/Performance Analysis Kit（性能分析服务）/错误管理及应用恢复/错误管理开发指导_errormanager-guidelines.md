@@ -21,6 +21,8 @@
 |off(type: 'globalErrorOccurred', observer?: GlobalObserver): void|以callback的形式解除注册监听。 **说明**： - 从API version 18开始，支持该接口。 - 注销监听器时可以监听进程中所有线程的异常，建议在进程回收时调用off接口，否则可能造成应用崩溃。|
 |on(type: 'globalUnhandledRejectionDetected', observer: GlobalObserver): void|注册进程错误监听接口，当系统监测到应用promise异常时会回调该监听，该接口为同步接口，即一次注册，全局监听。 **说明**：从API version 18开始，支持该接口。|
 |off(type: 'globalUnhandledRejectionDetected', observer?: GlobalObserver): void|以callback的形式解除注册监听。 **说明**： - 从API version 18开始，支持该接口。 - 注销监听器时可以监听进程中所有线程的异常，建议在进程回收时调用off接口，否则可能造成应用崩溃。|
+|on(type: 'unhandledRejection', observer: UnhandledRejectionObserver): void|注册被拒绝Promise监听器。注册后可以捕获到当前线程中未被捕获到的Promise rejection。 **说明**：从API version 12开始，支持该接口。|
+|off(type: 'unhandledRejection', observer?: UnhandledRejectionObserver): void|以callback的形式解除注册监听。 **说明**： - 从API version 12开始，支持该接口。|
 |on(type: 'loopObserver', timeout: number, observer: LoopObserver): void|注册主线程消息处理耗时监听器，当系统监测到应用主线程事件处理超时时会回调该监听。 只能在主线程调用，多次注册后，后一次的注册会覆盖前一次的。|
 |off(type: 'loopObserver', observer?: LoopObserver): void|以LoopObserver的形式解除应用主线程消息处理耗时监听。|
 |on(type: 'freeze', observer: FreezeObserver): void|注册应用主线程freeze监听。只能在主线程调用，重复注册后，后一次的注册会覆盖前一次的。|
@@ -62,7 +64,7 @@
 
 ### 单线程监听场景
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -112,7 +114,7 @@ Button('单线程监听场景').onClick(()=>{
 
 ### 进程监听异常场景
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -156,7 +158,7 @@ Button('进程监听异常场景').onClick(()=>{
 
 ### 进程监听promise异常场景
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -208,7 +210,7 @@ Button('进程监听promise异常场景').onClick(()=>{
 
 ### 主线程监听freeze
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -250,7 +252,7 @@ Button('主线程监听freeze').onClick(()=>{
 
 ### 主线程监听消息处理耗时
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -294,7 +296,7 @@ Button('主线程监听消息处理耗时').onClick(()=>{
 
 ### 进程promise监听注册被拒绝
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { errorManager } from '@kit.AbilityKit';
@@ -422,7 +424,7 @@ export function setSecondErrorHandler() {
 }
 ```
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { setFirstErrorHandler } from './FirstErrorHandler';
@@ -513,7 +515,7 @@ export function setSecondFreezeHandler() {
 }
 ```
 
-引入头文件。
+导入依赖模块。
 
 ```TypeScript
 import { setFirstFreezeHandler } from './FirstFreezeHandler';

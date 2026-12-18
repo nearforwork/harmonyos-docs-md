@@ -48,7 +48,7 @@ export default {
 >
 > * hml文件中的js表达式不支持ES6语法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/wo1WHqKGSryIqMcHnydiQg/zh-cn_image_0000002805985370.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFE60C99C317DC2FCA9426FA1234CAF6F3C127297FE4EC3564D2BB796601B8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HW5di1uzQ2y-Df3LWpuxyw/zh-cn_image_0000002838523747.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B156AEFAD03EEEC7A2393D0F5F7E512188DE95C1DF9FE33CCDB9EBEE32401D62)
 
 ## 普通事件绑定
 
@@ -128,7 +128,7 @@ export default {
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Tg7wEMGMTb2-465H_jQIuA/zh-cn_image_0000002834465057.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DD8A6CC8C9A09EF9DF27353833443C96DCEA3432A2266E8262CC7FB0540FFF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ONnqQLQ_Q86O1LsjKk37XQ/zh-cn_image_0000002810523846.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51D353A2F7BAEC6D0CFEBF494728161C7D61B454B76262E93F9A4B69793A35A)
 
 ## 冒泡事件绑定^5+^
 
@@ -266,7 +266,7 @@ tid属性主要用来加速for循环的重渲染，旨在列表中的数据有�
 >
 > * tid不支持表达式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JO32q2JXTxKVxf0qGV8FiQ/zh-cn_image_0000002806145308.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FD0E8E75DCAA38398C2D1507F249136AD1F37F74B16BDD1F2C12B92F5BC327)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vr16eeU7Rt6el5d44tGSEg/zh-cn_image_0000002838483779.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F227A2CE035A765BBC4E5CD2FEDF776E4596337BF95ECF1917BADD4FB191C3)
 
 ## 条件渲染
 
@@ -312,7 +312,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/QTkCaHJ1TLWK8rQVBU3TSw/zh-cn_image_0000002834385065.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A00A657978D3276A51A710502C010AE095B5B060D10FC4EED8F339A4887FA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/a-d7cw_BTl2JOmmq_Y0FFQ/zh-cn_image_0000002810363852.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C2BEE176C8963647CCF7CDAE47D6918F138C5B58EBE936D0E5EE58216EBD13)
 
 优化渲染：show方法。当show为true时，节点正常渲染；当为false时，仅仅设置display样式为none。
 
@@ -353,7 +353,7 @@ export default {
 >
 > 禁止在同一个元素上同时设置for和if属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Bsjb18BdRaidtthdUsCmjg/zh-cn_image_0000002805985372.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=43ECB3C52D07FF833834BF33D77F42388A2A106A9F6E3234A63963AFA0DE335A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/KkWtiE3FScuT2nm0ylDoEQ/zh-cn_image_0000002838523749.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B1163AC4BA3C5AE45BEF398A4F8033DAE6A1A92980A1C350980E448F955FD5)
 
 ## 逻辑控制块
 
@@ -387,7 +387,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/nVXcsjTkSyK4U_0kOwDxxg/zh-cn_image_0000002834465059.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=54314B286CBB084F3D4E15269459CACB685BD4DC7554766F40ACBEF90410CD16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/P-UdYKJRQmSJUni9Fn6yKA/zh-cn_image_0000002810523848.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=323603E639782CA4C0B04A807BB77AB2E9E72114F5ED0BB04ED823E0A95FFE63)
 
 ## 模板引用
 

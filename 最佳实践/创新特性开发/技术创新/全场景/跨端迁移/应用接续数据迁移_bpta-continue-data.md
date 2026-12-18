@@ -4,28 +4,28 @@
 
 在应用接续实践过程中，需要选择合适的数据迁移方案进行迁移，迁移方案的选择与数据大小和是否涉及文件迁移有直接关系，选择方案如下：
 
-|  |<100kb|>100kb|
-|:------|:------------------------------------------|:------------------------------|
-|需要文件迁移|[文件资产迁移](#section126685428435)|[文件资产迁移](#section126685428435)|
-|不需要文件迁移|[使用want.param数据迁移](#section189241454175710)|[基础数据迁移](#section4145153364317)|
+| |<100kb|>100kb|
+|:------|:-----------------------------------|:----------------|
+|需要文件迁移|[文件资产迁移](#文件资产迁移)|[文件资产迁移](#文件资产迁移)|
+|不需要文件迁移|[使用want.param数据迁移](#使用wantparam数据迁移)|[基础数据迁移](#基础数据迁移)|
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Y7aTQikdSRqYolc7TIQNdQ/zh-cn_image_0000002806948016.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AF28D943E42EA7B61421D35ADF5E83463C18ED60CCB0C524CD72B3CC06BEE42 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF20AE8A7819DC38081D6A0D56AC26E7B9106E49A1EF4CD2537BD5F139614A9B)
 
-实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section1218874218264)。
+实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#运作机制)。
 
 ## 开发步骤
 
-接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section15192222815)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section10604645308)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section634613594303)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section12346113618453)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
+接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#启用应用接续能力)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#配置应用启动模式类型)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#源端保存迁移数据)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#对端恢复数据)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8hUAmohSRMe3P95ACF8P1w/zh-cn_image_0000002835387675.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C14FD813B9608F677CB4FD318DA38ADD010393BECE6500F1609BA8038920498)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7FE5D67A2D644750FD75B501826A24FD8FDBE38C4307D464D9909E508038718)
 
 ## 使用want.param数据迁移
 
 1. 源端保存迁移数据
 
-   ```typescript
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
      // ...
      async onContinue(wantParam: Record<string, Object | undefined>): Promise<AbilityConstant.OnContinueResult> {
@@ -42,7 +42,7 @@
 
 2. 对端恢复数据
 
-   ```typescript
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
      private distributedObject: distributedDataObject.DataObject | undefined = undefined;
      private storage: LocalStorage = new LocalStorage();
@@ -82,19 +82,25 @@
 
 ### 基础数据迁移
 
-1. 源端保存迁移数据 在源端UIAbility的[onContinue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncontinue)接口中创建分布式数据对象并保存数据，执行流程如下：
+1. 源端保存迁移数据
 
-   1. 在onContinue()接口中使用create()接口创建分布式数据对象，将所要迁移的数据填充到分布式数据对象中。
-   2. 调用genSessionId()接口生成分布式数据对象组网id，分布式数据对象调用setSessionId()方法将id传入，激活分布式数据对象。
-   3. 使用save()接口将已激活的分布式数据对象持久化，确保源端退出后对端依然可以获取到数据。
-   4. 将生成的sessionId通过want传递到对端，供对端激活同步使用。
+   在源端UIAbility的[onContinue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncontinue)接口中创建分布式数据对象并保存数据，执行流程如下：
 
+   a. 在onContinue()接口中使用create()接口创建分布式数据对象，将所要迁移的数据填充到分布式数据对象中。
+
+   b. 调用genSessionId()接口生成分布式数据对象组网id，分布式数据对象调用setSessionId()方法将id传入，激活分布式数据对象。
+
+   c. 使用save()接口将已激活的分布式数据对象持久化，确保源端退出后对端依然可以获取到数据。
+
+   d. 将生成的sessionId通过want传递到对端，供对端激活同步使用。
    > 说明
    > * 分布式数据对象需要先激活，再持久化，因此必须在调用setSessionId()后再调用save()接口。
+   >
    > * 对于源端迁移后需要退出的应用，为了防止数据未保存完成应用就退出，应采用await的方式等待save()接口执行完毕。从API12起，onContinue()接口提供了async版本供该场景使用。
+   >
    > * 当前，wantParams中"sessionId"字段在迁移流程中被系统占用，建议开发者在wantParams中定义其他key值存储该分布式数据对象生成的id，避免数据异常。
 
-   ```typescript
+   ```TypeScript
    export class ContinuationData {
      public basicDataStr: string | undefined;
      public basicDataNum: number | undefined;
@@ -115,7 +121,7 @@
    }
    ```
 
-   ```typescript
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
      private distributedObject: distributedDataObject.DataObject | undefined = undefined;
      private storage: LocalStorage = new LocalStorage();
@@ -151,19 +157,25 @@
    }
    ```
 
-2. 对端恢复数据 在对端UIAbility的onCreate()/onNewWant()中，通过加入与源端一致的分布式数据对象组网进行数据恢复。执行流程如下：
+2. 对端恢复数据
 
-   1. 创建空的分布式数据对象，用于接收恢复的数据；
-   2. 从want中读取分布式数据对象组网id；
-   3. 注册on()接口监听数据变更。在收到status为restored的事件的回调中，实现数据恢复完毕时需要进行的业务操作。
-   4. 调用setSessionId()加入组网，激活分布式数据对象。
+   在对端UIAbility的onCreate()/onNewWant()中，通过加入与源端一致的分布式数据对象组网进行数据恢复。执行流程如下：
 
+   a. 创建空的分布式数据对象，用于接收恢复的数据；
+
+   b. 从want中读取分布式数据对象组网id；
+
+   c. 注册on()接口监听数据变更。在收到status为restore的事件的回调中，实现数据恢复完毕时需要进行的业务操作。
+
+   d. 调用setSessionId()加入组网，激活分布式数据对象。
    > 说明
    > * 对端加入组网的分布式数据对象不能为临时变量，因为分布式数据对象on()接口为异步回调，可能在onCreate()/onNewWant()执行结束后才执行，临时变量被释放可能导致空指针异常。可以使用类成员变量避免该问题。
+   >
    > * 对端用于创建分布式数据对象，其属性应在激活分布式数据对象设置为undefined，否则会导致新数据加入组网后覆盖源端数据，数据恢复失败。
-   > * 应当在激活分布式数据对象之前，调用分布式数据对象的on()接口进行注册监听，防止错过restored事件导致数据恢复失败。
+   >
+   > * 应当在激活分布式数据对象之前，调用分布式数据对象的on()接口进行注册监听，防止错过restore事件导致数据恢复失败。
 
-   ```typescript
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
      private distributedObject: distributedDataObject.DataObject | undefined = undefined;
      private storage: LocalStorage = new LocalStorage();
@@ -230,7 +242,7 @@
 
   1. 将文件资产拷贝到分布式文件目录下，相关接口与用法详见基础文件接口。
 
-     ```typescript
+     ```TypeScript
      async writeDistributedFile(buf: ArrayBuffer, displayName: string): Promise<void> {
        let distributedDir: string = this.context.distributedFilesDir;
        let fileName: string = '/' + displayName;
@@ -258,7 +270,7 @@
 
   2. 使用分布式文件目录下的文件创建Asset资产对象。
 
-     ```typescript
+     ```TypeScript
      async getAssetInfo(append: ImageInfo): Promise<commonType.Asset | undefined> {
        let filePath = this.context.distributedFilesDir + '/' + append.imageName;
        let attachment: commonType.Asset;
@@ -284,7 +296,7 @@
 
   3. 将Asset资产对象作为分布式数据对象的根属性保存。
 
-     ```typescript
+     ```TypeScript
      let imageUri: ImageInfo | undefined = AppStorage.get<ImageInfo>('imageUri');
      let asset: commonType.Assets | undefined;
      if (imageUri !== undefined) {
@@ -313,7 +325,7 @@
 
   其中方式1的实现可以直接参照添加一个资产的方式添加更多资产。方式2的示例如下所示：
 
-  ```typescript
+  ```TypeScript
   export class ContinuationData {
     // ...
     public multiFileStr: string | undefined;
@@ -348,7 +360,7 @@
   }
   ```
 
-  ```screen
+  ```TypeScript
   let imageUriArray: Array<ImageInfo> | undefined = AppStorage.get<Array<ImageInfo>>('imageUriArray');
 
   let assets: commonType.Assets | undefined;

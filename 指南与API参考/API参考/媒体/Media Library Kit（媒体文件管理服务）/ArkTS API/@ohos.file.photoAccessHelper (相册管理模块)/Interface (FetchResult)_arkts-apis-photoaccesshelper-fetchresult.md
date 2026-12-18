@@ -184,9 +184,9 @@ getFirstObject(callback: AsyncCallback<T>): void
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -236,9 +236,9 @@ getFirstObject(): Promise<T>
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -285,9 +285,9 @@ getNextObject(callback: AsyncCallback<T>): void
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -342,9 +342,9 @@ getNextObject(): Promise<T>
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -392,9 +392,9 @@ getLastObject(callback: AsyncCallback<T>): void
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -444,9 +444,9 @@ getLastObject(): Promise<T>
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -492,9 +492,9 @@ getObjectByPosition(index: number, callback: AsyncCallback<T>): void
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -550,9 +550,9 @@ getObjectByPosition(index: number): Promise<T>
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -601,9 +601,9 @@ getAllObjects(callback: AsyncCallback<Array<T>>): void
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 
@@ -653,9 +653,9 @@ getAllObjects(): Promise<Array<T>>
 以下错误码的详细介绍请参见[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:-----------------|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|13900020|Invalid parameter. Possible causes: 1. Parameter count exceeds the limit. 2. The object is not a valid instance.|
+|14000011|MediaLibrary inner fail. Possible causes: System internal error. Possible causes: (1)Database exception. (2)IPC timeout. Please retry and check logs.|
 
 **示例：**
 

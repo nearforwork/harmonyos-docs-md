@@ -178,16 +178,16 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gH5ByaiVSfqwbsnYEMqMbA/zh-cn_image_0000002834465945.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=406FC5CE0B8CA79B4975E0B0A2478C67DC76EB9725222FBB0AB1BDBBFCA506C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/krCTAqvOTCqjK8LFNct6JQ/zh-cn_image_0000002810524728.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DCCDBA54B76EE17C078961F5F05895A158C8625EA2BCC1A50A83EA489EAF1E)
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，页面中选择"HarmonyOS"，点击"开放能力管理"页签；选择需要订阅用户信息变更事件的应用，找到"RISC"并勾选，点击"保存"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/YC2aMDypS4anj3-2E_wuTw/zh-cn_image_0000002806146194.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7494E83F555F7243BD72EC0D3966B51822AB915567408600F23094A96477B05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/mNwvNhzdToOFsg7N5938ug/zh-cn_image_0000002838484661.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC0E89385FC3E1237AD3ECAB4706CF2AF5A077E3375477E94276D4F4AE6E019)
 3. 点击"RISC"对应的"管理"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/03hUBF7oTg2x4DLLGZMxmg/zh-cn_image_0000002834385953.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E70113851843183F7D96C387F625EF677267B7C7824299351F218BCE411F61)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/SGrQMAhiTaGiUyfOR8I3uw/zh-cn_image_0000002810364734.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA451419778454BBE2BCF5B832008B6A16B57D01F81BC13BC50BCBD8F90413D)
 4. 在弹窗中配置"回调地址"及"订阅范围"，然后点击"提交"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YAr11s4zRAyJtTyst_Zo-A/zh-cn_image_0000002805986264.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFF612E9C143123A132284D451F15044587F5A40372823C01D8E399377FCC2E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/no_WY23DS4m8gwO3l32b0A/zh-cn_image_0000002838524631.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9E905DD9B313DEE604D9229A69E44F06FCD2349D6F2710551C5B72AEAF77B1)
    > 说明
    >
    > 回调地址：在开启订阅通知后，若华为用户信息发生变更，会发送通知消息到该地址。

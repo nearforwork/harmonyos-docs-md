@@ -4,5 +4,5 @@
 
 * 若双端未登录相同的华为账号，需询问用户是否信任对端设备。双端同时信任后，1小时内再次传输无需确认。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/m3hFdZmTTqyjHeowX7QpnA/zh-cn_image_0000002834466407.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=594AD405DBE4D63F55C9367D56FB20D42B02D4B2981BA4D983DCE672A8AB0423)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fnMDtzKMRKGt0IpvRzpgrw/zh-cn_image_0000002810525188.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16D3C74498BA177F9A73C90D45901A354EF8347584F736D215CE073F954F4E9)
 

@@ -78,7 +78,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ig4Yr3w2TSSIoZxvX6-HXg/zh-cn_image_0000002834464251.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D2D2949EA0DFBE4DABCE6F662D1AE83FCEBDCB2EEBFAAD1BB07992D133B4422)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/bFSE_MNvTe6PbMa-7_eZ7Q/zh-cn_image_0000002838522937.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD27A06082D351D705E05F4DABAF9F64CA9EEBCADF4238EF7385558768A836C)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[ArkGuard混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation-guide)，从而在编译打包的过程中自动对源码进行混淆处理。
 
@@ -133,7 +133,7 @@ test(a2);
 
 * **如果当前编译模块混淆配置包含-enable-lib-obfuscation-options选项**：合并对象为当前模块的所有混淆规则与依赖模块的所有混淆规则。
 
-对于API version 18之前版本，如果consumerFiles指定的混淆配置文件中包含以下混淆选项和保留选项，这些规则将被同步生成到远程HAR和HSP的obfuscation.txt文件中，其他混淆规则不会被保留。
+对于API版本18之前，如果consumerFiles指定的混淆配置文件中包含以下混淆选项和保留选项，这些规则将被同步生成到远程HAR和HSP的obfuscation.txt文件中，其他混淆规则不会被保留。
 
 ```text
 // 混淆选项
@@ -148,9 +148,9 @@ test(a2);
 -keep-global-name
 ```
 
-在API version 18之前的版本，主模块会自动合并其依赖的远程HAR或HSP中的obfuscation.txt配置文件中的混淆选项及保留选项。这可能导致主模块的混淆规则被意外修改，从而影响最终的混淆效果。
+在API版本18之前，主模块会自动合并其依赖的远程HAR或HSP中的obfuscation.txt配置文件中的混淆选项及保留选项。这可能导致主模块的混淆规则被意外修改，从而影响最终的混淆效果。
 
-对于API version 18及之后版本，默认仅上述保留选项会被主模块合并从而生效，而其他混淆选项不会。这种设计避免了其他模块依赖远程HAR或HSP时受其混淆配置的影响。同时，远程HAR或HSP在打包时使用自身的obfuscation-rules.txt文件中的混淆规则，并不会影响其实际混淆效果。如果需要恢复到API version 18之前的混淆规则合并逻辑，可以通过配置-enable-lib-obfuscation-options选项实现。
+对于API版本18及之后，默认仅上述保留选项会被主模块合并从而生效，而其他混淆选项不会。这种设计避免了其他模块依赖远程HAR或HSP时受其混淆配置的影响。同时，远程HAR或HSP在打包时使用自身的obfuscation-rules.txt文件中的混淆规则，并不会影响其实际混淆效果。如果需要恢复到API版本18之前的混淆规则合并逻辑，可以通过配置-enable-lib-obfuscation-options选项实现。
 
 **HSP和HAR中混淆注意事项**
 

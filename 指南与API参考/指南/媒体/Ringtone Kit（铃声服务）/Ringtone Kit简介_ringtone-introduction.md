@@ -13,7 +13,7 @@ Ringtone Kit支持将音视频文件设置成多种铃声类型，满足各类�
 * 铃声快捷管理：点击我的铃声按钮快速跳转"设置-声音与振动"管理铃声。
 
 铃声设置组件效果图：
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/tkCYvwR9Q5WYHXdSiPQi9Q/zh-cn_image_0000002805986084.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C0D68E7EEBD3C36C4616343146894F207482F1ABAE0CBF079250DFD284D1772 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/v7pHDlf7SWSvSdWUb15YtA/zh-cn_image_0000002838524453.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8405B5E51B0DB2B6D11808A5832B3E6EC88D628B50196843599A3C024EE975C "单击放大")
 
 ## 约束与限制
 

@@ -115,9 +115,9 @@ startAppForm(context: common.Context, appSelection: guardService.AppInfo, appSub
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------------|:-----------------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:--------------|:-----------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |context|[common.Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context)|是|应用上下文（仅支持[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext)）。|
-|appSelection|[guardService.AppInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/screentimeguard-guardservice#appinfo)|是|在许可应用跳转页中展示的应用，最多可展示100个应用。 **说明**： 1. 若token数组包含无效token（同一管控应用在同一设备上通过[startAppPicker](#startapppicker)接口获取的token为有效token，其它情况均为无效token），系统将自动过滤并仅使用有效的token进行展示。 2. 支持空数组，即用户不设置自定义的许可应用，只显示系统默认的许可应用，是正常场景。|
+|appSelection|[guardService.AppInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/screentimeguard-guardservice#appinfo)|是|在许可应用跳转页中展示的应用，最多可支持100个应用。 **说明**： 1. 若token数组包含无效token（同一管控应用在同一设备上通过[startAppPicker](#startapppicker)接口获取的token为有效token，其它情况均为无效token），系统将自动过滤并仅使用有效的token进行展示。 2. 支持传入空数组，表示不设置自定义的许可应用，此时页面仅显示系统默认的许可应用，这是正常的使用场景。|
 |appSubTitle|string|是|许可应用跳转页的子标题。该参数支持的最大长度为200个字符，超出范围时返回1019000009错误码。若传入参数为空字符串，则子标题显示为空。|
 |displayTrustApp|boolean|是|是否在拉起的跳转页中展示默认的访问不受限应用，true表示展示，false表示不展示。目前支持的默认访问不受限应用仅包括"联系人"。|
 
@@ -132,13 +132,13 @@ startAppForm(context: common.Context, appSelection: guardService.AppInfo, appSub
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-screentimeguard)和[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:---------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
 |201|Permission verification failed. The application does not have the permission required to call the API.|
 |801|Capability not supported. function startAppForm can not work correctly due to limited device capabilities.|
 |1019000001|Internal error.|
 |1019000002|The user has not authorized the application to access this interface.|
 |1019000003|The user canceled the operation.|
-|1019000009|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|1019000009|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.|
 
 **示例：**
 

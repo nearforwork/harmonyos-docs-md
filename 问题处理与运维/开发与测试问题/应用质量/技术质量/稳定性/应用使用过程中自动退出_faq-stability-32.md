@@ -42,7 +42,7 @@
    #08 pc 0000000005d6d884 /data/storage/el1/bundle/libs/arm64/libkn.so
    ```
 
-3. 使用HiSmartPerf工具抓取该过程的Trace信息，观察到处理onAreaChange接口时间达到16s，远远超过一般的耗时（us级）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jdqcWl2fQaiepIvMxFz0Bg/zh-cn_image_0000002658794247.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=402369BF8FE757C70CE66E9CB8A683A9022781B80FE3CF7B06F1877C6D6C71E8 "单击放大")
+3. 使用HiSmartPerf工具抓取该过程的Trace信息，观察到处理onAreaChange接口时间达到16s，远远超过一般的耗时（us级）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jdqcWl2fQaiepIvMxFz0Bg/zh-cn_image_0000002658794247.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5AD6CA430CD4E736689AC2D65B13078DB988A80637CC394EC6FD57DD6F1B50F "单击放大")
 
 ## 分析结论
 

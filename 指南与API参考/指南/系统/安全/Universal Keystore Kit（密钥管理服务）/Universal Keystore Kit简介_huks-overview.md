@@ -18,7 +18,7 @@ HUKS管理的密钥可以由业务/应用导入或调用HUKS的接口生成。�
   >
   > 对于具备安全环境（如[TEE](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-concepts#可信执行环境tee)）的系统、设备，HUKS核心层必须运行在安全环境内。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/d40YKYmeTVS3FAlSqJs6HQ/zh-cn_image_0000002805985788.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C375799747CC2E6FFEFEF83F3C5A342B5AE3CA7D49B1BC90892AACBBA1D48001)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/QHlkNlKXReKrSmr0bKvwKw/zh-cn_image_0000002838524161.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=43EDAC61A313A806DE705245A56F9BB693271B3C7E6371144723F48DD29B416D)
 
 ## 核心功能
 

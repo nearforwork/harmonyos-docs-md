@@ -6,7 +6,7 @@
 
 > phone | tablet
 
-TimeGuardExtensionAbility为屏幕时间守护扩展Ability，继承自[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)。为管控应用提供在守护策略生效和结束、获取授权和撤销授权场景下的生命周期回调。开发者通过定义该回调函数，可以在上述场景中执行特定逻辑。
+屏幕时间守护扩展Ability模块为管控应用提供在守护策略生效和结束、获取授权和撤销授权场景下的生命周期回调。开发者可通过定义回调函数，在上述场景中执行特定业务逻辑。
 
 TimeGuardExtensionAbility为轻量级的独立子进程，不允许唤醒主进程。
 

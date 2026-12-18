@@ -64,7 +64,7 @@ import healthStore  from '@hms.health.store';
 |REALTIME_KEY_SKIING_MAX_SPEED|string|是|滑雪最大速度，单位：km/h。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_AVERAGE_SPEED|string|是|滑雪平均速度，单位：km/h。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_VERTICAL_SPEED|string|是|滑雪垂直速度，单位：km/h。 **起始版本：** 26.0.1。|
-|REALTIME_KEY_SKI_TRIP_TIMES|string|是|滑雪趟数。|
+|REALTIME_KEY_SKI_TRIP_TIMES|string|是|滑雪趟数。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_MAX_SLOPE_DEGREE|string|是|滑雪最大坡度，单位：°。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_AVG_SLOPE_DEGREE|string|是|滑雪平均坡度，单位：°。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_TOTAL_TURN_NUMBER|string|是|滑雪转弯次数。 **起始版本：** 26.0.1。|
@@ -79,7 +79,7 @@ import healthStore  from '@hms.health.store';
 |REALTIME_KEY_LOCATION_LONGITUDE|string|是|所在位置的经度，单位：°。 支持滑雪。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_LOCATION_LATITUDE|string|是|所在位置的纬度，单位：°。 支持滑雪。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_FALLS|string|是|滑雪摔倒次数。 **起始版本：** 26.0.1。|
-|REALTIME_KEY_SKIING_SKIDDING|string|是|滑雪搓雪次数。|
+|REALTIME_KEY_SKIING_SKIDDING|string|是|滑雪搓雪次数。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_SKIDDING_RATIO|string|是|滑雪搓雪占比，单位：%。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_STEERING|string|是|滑雪走刃次数。 **起始版本：** 26.0.1。|
 |REALTIME_KEY_SKIING_STEERING_RATIO|string|是|滑雪走刃占比，单位：%。 **起始版本：** 26.0.1。|

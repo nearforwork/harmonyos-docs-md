@@ -193,5 +193,5 @@ resources/base/profile路径下的menu.json配置文件示例如下：
 
 效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/yN13sUduSViR4bwfSslJHA/zh-cn_image_0000002834384153.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CAA378A84A40E82F304DED140A17E2D7EA9BBB798FEC3ECA172A43891E15E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NEwZqmEiSzat2RRK-fFklg/zh-cn_image_0000002838482863.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A1700073DCB51542B419832A125836C9611455E2E09DFE1A3AA875FD0A4DC1)
 

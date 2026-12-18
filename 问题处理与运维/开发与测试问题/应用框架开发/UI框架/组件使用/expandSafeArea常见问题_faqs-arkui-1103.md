@@ -15,7 +15,7 @@
 
 问题现象图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/0TRH9bHsTsmIw8od_Vw5cA/zh-cn_image_0000002767843647.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAE3B248EC0ABABD6030A5B6FD1122F30F42C1A0AF4B3FD65BE6FA8F458D0BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/0TRH9bHsTsmIw8od_Vw5cA/zh-cn_image_0000002767843647.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=217B6C1619B73C4FB2EEE1EED4C3C60E283FF62B5F42E86E6B1A872E2C8CA6D8 "点击放大")
 
 示例代码如下：
 
@@ -46,7 +46,7 @@ struct Index {
 
 问题现象图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-5qPBPXUQD6mrjWm1CZqGA/zh-cn_image_0000002767964817.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B1808BDB44E8B7C2E9B613437135DF4622F8BE92BEBA211C361ADCE6CFA418B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-5qPBPXUQD6mrjWm1CZqGA/zh-cn_image_0000002767964817.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=15868CD55D618256E0C81E59337D0AABF13D48F89FDA3A2FE82415CC701252E3 "点击放大")
 
 灰色为TabContent背景色。
 
@@ -95,7 +95,7 @@ struct TabsExample {
 
 问题现象图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jtkgGEE9SNSmCA2SWXzP8Q/zh-cn_image_0000002738166878.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7AC624651D0944B629743E64154E3C4BA7019398FC33FE6FA5EEEA0C14EB12C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jtkgGEE9SNSmCA2SWXzP8Q/zh-cn_image_0000002738166878.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=421E334A0D1F84E83ED6FAD5932984F7FD28FC7F81288743E0F1E14B8EE66EE5 "点击放大")
 
 示例代码如下：
 
@@ -126,7 +126,7 @@ struct Index4 {
 
 问题现象图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/NGOVNQt0RMirdaPO1E4t2Q/zh-cn_image_0000002767847479.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B50CBD1575EEB74827D10302BD510806DABD1BC3982550D89208B8EFE139B3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/NGOVNQt0RMirdaPO1E4t2Q/zh-cn_image_0000002767847479.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=26556F1978D3288C340B344E18907A452094B0884113F1C575A968A864AC4E43 "点击放大")
 
 示例代码如下：
 
@@ -158,7 +158,7 @@ struct Index6 {
 
 问题效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9iBpYZ6MQQS47hSODnyGSA/zh-cn_image_0000002738329086.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=61519311DE0F995DFD828AAA592C64EF31A450BAE8916CB0B7DF779EDA4DB9CB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/9iBpYZ6MQQS47hSODnyGSA/zh-cn_image_0000002738329086.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E7211A79188BF94B6DF349B975F14515CD095DF4D9301F5B8830F848DF373A "点击放大")
 
 其中，灰色为Canvas背景色，已经扩展至底部导航条，但fillRect方法绘制的黑色矩形与底部导航条仍有一定距离。
 
@@ -211,7 +211,7 @@ struct CanvasExample {
 
 * 场景一：横屏下组件没有规避挖孔区域。 横屏状态下，挖孔区域处于屏幕左侧或右侧，会出现挖孔区域遮挡内容的情况。
 
-  如果希望边缘组件避让挖孔区域，需要在模块的module.json5文件中配置metadata，完成配置后，边缘组件会避让挖孔区域，效果如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/hi4lybzTQyaibpUhS6iXVQ/zh-cn_image_0000002767969967.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB1EA9707C3FA6D07045EA4A47389F01A04CE2146DFB1BDEB8620430CBAA6DF "点击放大")
+  如果希望边缘组件避让挖孔区域，需要在模块的module.json5文件中配置metadata，完成配置后，边缘组件会避让挖孔区域，效果如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/hi4lybzTQyaibpUhS6iXVQ/zh-cn_image_0000002767969967.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=933460F05FF5CE94F5096F5276017BCA803D0CBED560A07860075FB50C468CAE "点击放大")
 
   module.json5文件如下：
 
@@ -304,7 +304,7 @@ struct CanvasExample {
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ju3KepI5SWC57djEtP3igw/zh-cn_image_0000002738494118.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05E309AC2D6B9809D9DF7C8858F806486289899CFB8AC48787AA1ACF7255668 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ju3KepI5SWC57djEtP3igw/zh-cn_image_0000002738494118.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAE7FE1F0F1DB9A6334A4B29D50284201801E15158F5201D493910B2BF1B712 "点击放大")
 * 场景二：TabContent设置expandSafeArea属性无法扩展至非安全区域。Tabs组件本身虽然不是滚动类组件，但其子组件TabContent是通过放置在一个Swiper中实现的，因此如果需要让某个TabContent可以扩展至状态栏，需要按照组件嵌套关系，将当前节点到滚动类祖先容器间所有直接节点设置expandSafeArea属性。如下代码所示，需要同时给Tabs组件，TabContent组件和TabContent内容的根节点设置expandSafeArea属性。
 
   ```ts
@@ -348,7 +348,7 @@ struct CanvasExample {
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lNyYLYzyQCiO_gob3N9Cfg/zh-cn_image_0000002738336458.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2AF4663312ABAD58F3D590556A1806F1116E3868F78D2C6F072D3594E18B459 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/lNyYLYzyQCiO_gob3N9Cfg/zh-cn_image_0000002738336458.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA09F4D5734FA1F50E479F1C63645514034A511A436E374EF3AAE379767FD30 "点击放大")
 * 场景三：使用expandSafeArea实现沉浸式，原有UI比例发生变化。
   * 示例一：组件使用百分比高度时，由于状态栏高度与导航栏高度不一，扩展内容后会导致原有的UI比例发生变化。 解决方案：expandSafeArea的作用是扩展组件绘制区域至安全区外，它只负责延伸绘制内容，不负责保持原有比例，如果希望保持原有UI比例，建议使用setWindowLayoutFullScreen实现沉浸式，将窗口设为全屏后，页面的容器范围也变成了全屏，如果Row组件的高度设为50%，即为整个屏幕高度的50%。
 
@@ -395,7 +395,7 @@ struct CanvasExample {
 
     效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bGTr6fS1TJ2ZBPpPX5Snvg/zh-cn_image_0000002738339430.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=87024047D7E46DF0E6E9BCB0A7C8D829CDB3BD3E6857153402ECA4B2548991D1 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/bGTr6fS1TJ2ZBPpPX5Snvg/zh-cn_image_0000002738339430.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=0750CCB75628BF182819E1D75BC8116DFC5F5928C5E3A8F5371888FF39465098 "点击放大")
   * 示例二：组件使用固定高度时，使用expandSafeArea扩展到顶部，中间出现空白。 设置expandSafeArea属性进行组件绘制扩展时，建议组件尺寸不要设置固定宽高（百分比除外），当设置固定宽高（包括设置'auto'）时，扩展安全区域的方向只支持[SafeAreaEdge.TOP, SafeAreaEdge.START]，扩展后的组件尺寸保持不变。设置百分比高度时，组件是延伸至非安全区域，设置固定高度时，组件相当于是移动并填满非安全区域而非扩展内容至非安全区域。
 
     解决方案：将组件高度设置为百分比高度。
@@ -403,7 +403,7 @@ struct CanvasExample {
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/oEVnZyjTRKGR_2ZtWV4eww/zh-cn_image_0000002767862017.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DC26CD56CBE108DE0C5CCC444F33E08B4B6CCE8B3CC8435618167A6336DE38 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/oEVnZyjTRKGR_2ZtWV4eww/zh-cn_image_0000002767862017.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDE03B05F7CC1C4DD54A64E173C91B27B240343AB98B140FD1A7EC202FE9E1E "点击放大")
 
   注意：本文中需要用到的横竖屏切换效果和windowStage需要在EntryAbility.ets中的onWindowStageCreate方法中添加如下代码：
 

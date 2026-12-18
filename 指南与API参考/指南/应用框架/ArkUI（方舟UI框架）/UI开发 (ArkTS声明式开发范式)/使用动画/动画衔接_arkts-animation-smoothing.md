@@ -57,7 +57,7 @@ struct AnimationToAnimationDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/O_wzR-c0RJO5c1Xm87Az_w/zh-cn_image_0000002805985260.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=085E07681CD807026963A0394A297134CAD0E9E93A0404E80EF984A4567FFE89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/EmDjywoaTaGy7_1C15Y7xA/zh-cn_image_0000002810363738.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB360A606C2FD812BAB94A2D2A76B30855C31034E7AA8F3D912C550A13FBFF34)
 
 ## 手势与动画的衔接
 
@@ -133,5 +133,5 @@ struct SpringMotionDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/g_fOvuQRQsmy4GCDrpzTMQ/zh-cn_image_0000002834464947.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A609E6EE7BBA28C157FDB68EAD428A379927099A77E5E8227E6D0C3105064B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/alQOaZVnS2qCpiXu64rxdA/zh-cn_image_0000002838523637.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C7273959BCCED3DA8CC8376FEA5534F736E8749795247D72906DB589064374)
 

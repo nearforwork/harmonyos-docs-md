@@ -226,6 +226,8 @@ typedef AVSessionCallback_Result (*OH_AVSessionCallback_OutputDeviceChange)(OH_A
 
 **起始版本：** 23
 
+**参数：**
+
 |参数项|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------|
 |[OH_AVSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohavsession-oh-avsession)* session|OH_AVSession实例指针。|

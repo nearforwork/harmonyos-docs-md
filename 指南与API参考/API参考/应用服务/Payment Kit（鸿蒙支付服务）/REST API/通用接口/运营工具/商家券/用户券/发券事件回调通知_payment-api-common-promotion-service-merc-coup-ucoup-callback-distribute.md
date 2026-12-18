@@ -56,7 +56,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 POST /opengw/merc/v1/transactions/result HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -101,7 +101,7 @@ Content-Type: application/json;charset=UTF-8
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

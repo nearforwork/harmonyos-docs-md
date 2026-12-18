@@ -2,7 +2,7 @@
 
 ## 场景介绍
 
-从6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
+从API版本6.0.0(20) 开始，新增提供统一的安全审计数据多客户端订阅/取消订阅、添加/删除过滤条件、阻断接口，应用可以获取设备上的安全审计数据（如下表），并按需进行订阅、过滤与阻断，以支撑审计相关业务。
 
 |审计事件ID|说明|
 |:---------|:--------------------------|
@@ -25,7 +25,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ryDBiYwgRZuzfatLB8Xzwg/zh-cn_image_0000002834465455.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C0E5349F18EED22EF6287C698B994B2E520757988AC4AE8112878D00ECFA67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fudYMn7LTsCwFIA4CTlWcw/zh-cn_image_0000002810524244.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B65D88A7646EEE316431938421A9E67BF22C073ED2D163D8D4785D570727BE)
 
 **流程说明：**
 

@@ -43,14 +43,14 @@ libnative_fence.so
 
        sigset_t mask;
        sigemptyset(&mask);
-       sigaddset(&mask, SIGINT); // Monitor SIGINT signal (Ctrl C)
-       sigaddset(&mask, SIGURG); // Generated when urgent data or out of band data arrives at the socket
+       sigaddset(&mask, SIGINT); // 将 SIGINT 信号（Ctrl+C 产生的中断信号）加入监听集合
+       sigaddset(&mask, SIGURG); // 将 SIGURG 信号加入监听集合（当套接字收到紧急数据/带外数据时产生）
        sigprocmask(SIG_BLOCK, &mask, NULL);
        int sfd = signalfd(-1, &mask, 0);
 
 2. **判断传入的fenceFd是否合法**。
 
-       bool isValid = OH_NativeFence_IsValid(INVALID_FD);
+       isValid = OH_NativeFence_IsValid(sfd);
        if (!isValid) {
            DRAWING_LOGW("fenceFd is invalid");
        }
@@ -59,7 +59,7 @@ libnative_fence.so
 
        constexpr uint32_t TIMEOUT_MS = 5000;
        // ...
-       bool result = OH_NativeFence_Wait(INVALID_FD, TIMEOUT_MS);
+       result2= OH_NativeFence_Wait(sfd, TIMEOUT_MS);
 
 4. **调用OH_NativeFence_WaitForever阻塞接口，等待fence完成后进行下一步操作**。
 

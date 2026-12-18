@@ -26,12 +26,12 @@
 
   掩码仅支持取值为整数0和整数1的二维数组输入，数组行数对应窗口高度，列数对应窗口宽度。整数0代表对应像素透明且不可交互，整数1代表对应像素不透明且可交互。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/X6sHqddrTZGqSp0Z0GWcUA/zh-cn_image_0000002806145442.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=608CED699767CC79BB9BBB8AD701CB801391A5D1A4A35BBAF416BF4C61C58C2D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/nOOXMeyXSzihBr81ePMDcg/zh-cn_image_0000002838483913.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6E493F76FBFA3EF6F75FC06B263295880E533863F453466B3D43396F89820B)
 * 从API版本26.0.0开始，支持使用[setWindowMaskWithAlpha()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowmaskwithalpha)接口设置异形窗口的掩码。
 
   掩码支持取值在[0, 255]范围的数组输入，数组长度等于窗口宽度乘以窗口高度。整数0代表对应像素透明且不可交互，整数255代表对应像素不透明且可交互，0~255之间代表对应像素部分透明且可交互。此接口性能优于[setWindowMask()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowmask12)，推荐使用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/X80zKE_jRu6_b_PUsbixMA/zh-cn_image_0000002834385199.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=301E199A230CAE5BFF049ABB552DF121AFF57755BC86304FB15A9564A4C53012)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TPmNgkb0TtO1vwsI6p-lJg/zh-cn_image_0000002810363986.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=827CCE50BD05AE7F63897C4F1E1B560D46B47154570B6711C38D5DDC42A9EF68)
 
 此处以设置子窗口的异形窗口为例。此例主要实现以下效果：
 
@@ -95,7 +95,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XxOQ_PLaQuSYfOB2hnBq0A/zh-cn_image_0000002805985508.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=86289EA7E98B046E6B1A4646A700595AEA6BAE19A7523AB8470BC43CBBE9D89B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/i5RcHHQDRwSNaB5V5ZZDdQ/zh-cn_image_0000002838523883.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6E89C3653622A90709F9D88BBC9DCA61CD6797AB822D8409351506CD943147)
 
 ## 窗口阴影
 
@@ -126,7 +126,7 @@ struct Index {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/C_B5kDfKSsGzdWze6Xm-bg/zh-cn_image_0000002834465193.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=539F33E2E426F5DA29F38C06E3C0605179E5C5A19496BA51217B65FF46FBFA35)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DGW3KcmuSkys_lQS_bM0tg/zh-cn_image_0000002810523982.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83D597F2BA4181534B429AF09CB10C9B4C218A383A205C64E724E97C301F0B2)
 
 ## 设置窗口圆角
 
@@ -155,7 +155,7 @@ struct Index {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/5xO_qLq1Sj-yWcCYZrPqxQ/zh-cn_image_0000002806145444.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92B9138478DA063E436D050F461212C5497550AC6878D74D22A5CE11C8D4F32)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/1CD5OwJ5SnW42ceBSuiW-g/zh-cn_image_0000002838483915.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C1DEE91AB293F2BEA6E5F39F377A23487FE06A587DF4A4B3BE0DEBDF520EA5E)
 
 ## 窗口背景色
 
@@ -177,7 +177,7 @@ struct Index {
 >
 > * 需要在[loadContent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#loadcontent9-1)或[setUIContent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setuicontent9-1)调用生效后才能设置背景色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/6iaUGAcURWqx9owGQ50ANw/zh-cn_image_0000002834385201.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=943C116677F974D0E60A86A2B1B2574E1C02669F85CFE3DF008F52A868170FE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/QkYPr77qR0aEiYt7cpEOdQ/zh-cn_image_0000002810363988.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=145D25DB8A1FB60FCA7A708B4011290730F239356D547F768F4839E16D01A085)
 
 此处以使用[setWindowBackgroundColor()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowbackgroundcolor9)设置窗口内容区域背景色为例：
 

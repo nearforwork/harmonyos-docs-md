@@ -8,21 +8,21 @@
 
    **图1** 镜面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/mGCdqCPeRHCLjuIPHT6j0g/zh-cn_image_0000002806146030.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB2C56C85213F3D6E3DD8713AC388759997CABA54930302570BBD2BACE9AB83)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ys-OLL42TwaPF0QIimc5KA/zh-cn_image_0000002838484501.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDACE5E477BC04F41867226FCA3FDD70638B84027BCD732D855ADA55ABEE682)
 2. 光线暗：夜晚的路面或摄像头遮挡等。
 
    **图2** 夜晚的路面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_TRqeo9zSN-X2tEtihVnnQ/zh-cn_image_0000002834385791.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA80831621C4CC547531D0588162AB932EBFB8C26F5D2CB51B87B8FA54716AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/fHktlrHrSFuC_2wYcvKuKA/zh-cn_image_0000002810364574.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=660562B4CF13BF4767B86497DD112DC7072904A6D2E51246690DC73ECFFDBDC6)
 3. 弱纹理：如单色柜子、单色桌面和墙面等。
 
    **图3** 墙面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Q09VRpqpQx6axAZNp7r7Rw/zh-cn_image_0000002805986102.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2C4DDF454E00A9ACC0264BDDCF26D9E655735F6A75C0C15564617361A99247B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/E5_ijgncScmsSkuIuF-BmA/zh-cn_image_0000002838524471.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C0BAF353D6C39C18E89E092522152B5A24B5E6F8A5E3A1C538A0DA1E8AE9E8)
 
    **图4** 纯色的桌面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/SqbiJ16rR7SC3jAkq7uxKg/zh-cn_image_0000002834465783.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=017916358A706AD60F95F8DA53C50D4CD3036CBE2EF359B6530159DF48DFFCDE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/4DroMP1qRMGkQLsq1-xlbA/zh-cn_image_0000002810524570.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F17F8D85C4DF4E9A31796AE01EAE2A515DDDA91E805F4AB4B031DC65516DF3E)
 
 ## 可能原因
 

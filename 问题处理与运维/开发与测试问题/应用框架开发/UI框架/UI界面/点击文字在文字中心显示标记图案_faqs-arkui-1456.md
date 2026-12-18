@@ -8,7 +8,7 @@
 
 点击文字"餐"后，Circle组件会移动至餐的中心并显示出来
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZMe25NrcSCeS_SLdt_SlSQ/zh-cn_image_0000002628604266.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E62602F82AAB62CFDA8070EBB40982157698D7BF2F3A2273C7F945C15B6F97D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ZMe25NrcSCeS_SLdt_SlSQ/zh-cn_image_0000002628604266.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=D53226053AF5EBFF8C91426B850B97444D2BCB5BCBFE3000089683442EC2A35E "点击放大")
 
 ## 背景知识
 

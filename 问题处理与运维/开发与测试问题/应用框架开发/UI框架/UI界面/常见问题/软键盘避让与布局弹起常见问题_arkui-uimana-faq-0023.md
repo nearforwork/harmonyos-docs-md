@@ -141,7 +141,7 @@
 
     效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8g0gYGiTSSAWD8LzvWmtw/zh-cn_image_0000002834317301.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=280831A8EF828A4B7E7062D7E0503447F7873A16FC89F7644C371B800E59A4E1 "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8g0gYGiTSSAWD8LzvWmtw/zh-cn_image_0000002834317301.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=384FBFC414A95AECA7467D95F57D6C257D2A98A5D8A9C8636E8F126A8EBC9AC1 "单击放大")
   * 更多场景案例请参考官网：[软键盘布局适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt)。
 
 **Q：设置软键盘避让模式时报错，报错信息如下所示：**

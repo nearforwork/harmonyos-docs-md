@@ -118,7 +118,7 @@ Tabs组件怎样实现隐藏部分Tab页面的效果。
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/15dh9KptTXS2Dm4xA32R0A/zh-cn_image_0000002628594022.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C1C91CD918D7C47F1073DF07D0B25C8BDF1B61067815912AEA6FA16D3747EF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/15dh9KptTXS2Dm4xA32R0A/zh-cn_image_0000002628594022.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=93730460C2B7B415FBA1CD95A5FC5BD61D3DCC65746F7AF00458940C86990C0D "点击放大")
 * **方案二** ：使用ForEach操作数组进行页面部分隐藏。
 
   实现重点如下：
@@ -203,7 +203,7 @@ Tabs组件怎样实现隐藏部分Tab页面的效果。
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/TPzt15THQT6uBlqJtjREdw/zh-cn_image_0000002628753918.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FE218CF153D4B9639CEFE6326D7D180D70C68642C8D6126BF68E04FFF5BC4C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/TPzt15THQT6uBlqJtjREdw/zh-cn_image_0000002628753918.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCA3E5DE2FC084B66AF287DCE966F45BFCB18932E9BB2C4CAC4F1AFCD88DD2F "点击放大")
 
 ## 常见FAQ
 

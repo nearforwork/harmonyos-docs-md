@@ -385,7 +385,7 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/fu7knivuRgemXNbr3fcm0Q/zh-cn_image_0000002806147520.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7A62E3F2C79B8939AFBFC7520FDB675CF159DFDED0A1FEDC20DA56E1CAB1D66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/o9odJH-0RUimMlmmw7ZQFw/zh-cn_image_0000002838485977.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=86466F98893C4AA4B16EBA4A216949A350916B318B901D01E80EA68305A914BB)
 
 ### 示例2（设定文本阴影样式）
 
@@ -433,7 +433,7 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/w3iFsGd6Q_O1OWkFZxSGzQ/zh-cn_image_0000002834387277.png?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=10BB0A087E253081478A15E770FBE925346C3E07BB791A5A72148691017D7AED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/In_oR8VFS9yLjn6zy0hbcg/zh-cn_image_0000002810366050.png?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AC5B07F14A3F3E33E24F228E6C5BEB9D63BCE946E282F84CAE0F7EAC3609A6)
 
 ### 示例3（设定自定义内容区）
 
@@ -514,7 +514,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/uHaHkjh3Sluu0u10rgjghQ/zh-cn_image_0000002805987588.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41A06B2DC5A0BF62BE19F96D66533284099CCC209E2AFBC977099E2E9D6D0C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UoUwdFYoQhCmRLIv-CDeRw/zh-cn_image_0000002838525949.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FC23A555772A3DD7F99C8B84564ED03433686DF18C7EC11CAF595A1CEAC8FA)
 
 ### 示例4（创建之后立即执行计时）
 
@@ -550,7 +550,7 @@ struct TextTimerStart {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/-4IU2LZFS7ChfH3vAkM6YA/zh-cn_image_0000002834467277.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E998AFC0F30B270003F1C3F812EE462A98C2E20B8FE5C30B1C517A0C45F0CBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/iSgoTbS2S7y6kiJRExYO7w/zh-cn_image_0000002810526046.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DE2392DCC05AFCDFA13448B4F14D5CB992B4E11AFCDEFB151A9C1E883DAC8C)
 
 ### 示例5（设置文本样式）
 
@@ -606,7 +606,7 @@ struct TextTimerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/V6Gh1OGATrCLyUcTF5aqHQ/zh-cn_image_0000002806147522.png?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DD362B3A85C3A5E2DEB7423473E8CB0D92CAB6C4909F268B3B03133E5FBCF50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/bVRBBr2FSC6T9ujHoNnnhg/zh-cn_image_0000002838485979.png?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=B978C9A3286035749301E2125ED7041086F7DE80BE7BC26C038792C5484D8624)
 
 ### 示例6（设置初始计时时间）
 
@@ -649,5 +649,5 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/flPqHJGcQL-S1U73Nf1mLA/zh-cn_image_0000002834387279.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=77BB27225E70273F33214A2581F2117558DF72B737CF75206978D7918B213B63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TEaFM_MxTf2t3ECdJtZVmA/zh-cn_image_0000002810366052.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B9F2BDC2A0D2DE7A5FB56599CD627D6A0D3B2D50CD7D8BA14AF2015F102C62)
 

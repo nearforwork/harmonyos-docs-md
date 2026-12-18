@@ -186,7 +186,7 @@ libnet_websocket.so
            return result;
        }
 
-   ConnectWebsocket函数接收一个WebSocket URL并尝试连接，连接成功返回true，否则返回false。在创建代表WebSocket客户端的WebSocket结构体指针前，需要定义以下回调函数：连接开启时的onOpen回调、接收普通消息的onMessage回调、接收错误消息的onError回调、接收关闭消息的onClose回调。在示例代码中，还调用了[OH_WebSocketClient_Send](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-websocket-h#oh_websocketclient_send)、[OH_WebSocketClient_Close](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-websocket-h#oh_websocketclient_close)等函数向服务器发送消息，主动关闭WebSocket连接。
+   ConnectWebsocket函数接收一个WebSocket URL并尝试连接，连接成功返回true，否则返回false。在创建代表WebSocket客户端的WebSocket结构体指针前，需要定义以下回调函数：连接开启时的onOpen回调、接收普通消息的onMessage回调、接收错误消息的onError回调、接收关闭消息的onClose回调。在示例代码中，还调用了[OH_WebSocketClient_Send()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-websocket-h#oh_websocketclient_send)、[OH_WebSocketClient_Close()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-net-websocket-h#oh_websocketclient_close)等函数向服务器发送消息，主动关闭WebSocket连接。
 2. 将通过napi封装好的napi_value类型对象初始化导出，通过外部函数接口，将函数暴露给JavaScript使用。示例代码中，ConnectWebsocket函数就会作为外部函数Connect暴露出去；SendMessage函数作为外部函数Send暴露出去；CloseWebsocket函数作为外部函数Close暴露出去。
 
        EXTERN_C_START
@@ -325,7 +325,7 @@ libnet_websocket.so
 
    注意：如图所示，在add_library中的entry是工程自动生成的modename，若要做修改，需和步骤3中.nm_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/syA6chzDRPOyfvu0LiX8Cw/zh-cn_image_0000002834385497.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80ED3EE4D1B56175C3AF1BB37F22E5ED8ADB5E0A14D80746A7D740709620CDF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6BE4m_emRAWYSbH6Az_2Kw/zh-cn_image_0000002810364284.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=08E1A5092F22B9D99A3B92407FE8C6EA51AE3342AD10FDD5ECDD79E52528D61B)
 7. 调用WebSocket C API接口要求应用拥有ohos.permission.INTERNET权限，在module.json5中的requestPermissions项添加该权限。
 
    经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
@@ -336,7 +336,7 @@ libnet_websocket.so
 
 2. 运行工程，设备上会弹出以下图片所示界面：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Cs3NcWEQQWGqebXp8G3rug/zh-cn_image_0000002805985808.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF75DBCCC5338B5125CAF55C1C11FF5A6239482EED69729CFB35C3F9D7A4C6A8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/GwzS5nzgQ6uv95iFhx_pKQ/zh-cn_image_0000002838524181.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=79CB49B4AF1C9DA142120E3454F7FB82D4906B88F1AE2D1F08E70EEDF61DFD67)
 
    简要说明：
    * 在第一行的输入框中，输入ws://或wss://开头的WebSocket URL。
@@ -347,7 +347,7 @@ libnet_websocket.so
 
    * 点击Close按钮，WebSocket连接释放，可以重新输入新的WebSocket URL。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2j_HcoMVT0afA8IrfW73cg/zh-cn_image_0000002834465491.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=00564AF2249761DB6CBFAE2103793DD9EF18A0AF5E8388570B02E04A8FFAFD2A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1qhJ3MDkRcuKhI0Zx3ONTQ/zh-cn_image_0000002810524280.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC35BC5F31EE62A9350C3C66DF8402E8AD55217B7496225950FC05F4239CD80)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mAlwieWBTkCaq37UEs1cVQ/zh-cn_image_0000002806145742.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D931420CD81DECF8358E44C55E6E3DDD0814CCA3A9216D5240D5951888C43C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/qS1XidPgSIaFtYU__lRVHA/zh-cn_image_0000002838484213.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=29090F6B91FF0C1CBB966F590F87B7E7428D1764B1C34EAAE7634AEA974238C0)
 

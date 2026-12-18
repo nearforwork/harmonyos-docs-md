@@ -34,10 +34,10 @@ HSP（Harmony Shared Package）是动态共享包，包含代码、C++库、资�
 1. [安装引用共享包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-import)参考官方文档。
 2. 在运行配置页，选择[Deploy Multi Hap](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug-configurations#section711735724014)标签页，勾选Deploy Multi Hap Packages，选择依赖的模块，点击OK保存配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ZkXIRy_OTkOJzvULerc3Nw/zh-cn_image_0000002628569172.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F8B1436027D74154E05354ABF6E63B4799D2DC3CEF49A1B43297DDBA21BC704 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ZkXIRy_OTkOJzvULerc3Nw/zh-cn_image_0000002628569172.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF82EF5EBBBB68235966A562184F42BD132F8C38638642E12C37235D7C14129 "点击放大")
 3. 在运行配置页，选择General标签页中配置[Auto Dependencies](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-debug-configurations#section18910152417412)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zDQGr_dzQAStGYlukx3r0Q/zh-cn_image_0000002658928497.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C211CFEB49914A656981168F314B1318C1A13E7A7380F170F4692CCDB612AE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/zDQGr_dzQAStGYlukx3r0Q/zh-cn_image_0000002658928497.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=114EA96EA3F5347BFE5AC809D073D21191463523B3E8DBDAFDEEA56EFE6D2DBD "点击放大")
 4. [配置签名](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing)，DevEco Studio在打包时会对HSP模块重签名，只有重签名才会进行部署entry时自动部署HSP依赖。
 
 ## 总结

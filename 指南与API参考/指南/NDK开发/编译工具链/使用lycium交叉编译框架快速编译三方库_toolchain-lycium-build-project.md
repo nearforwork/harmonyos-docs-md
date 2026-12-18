@@ -191,16 +191,16 @@ lycium是一款协助开发者通过shell语言实现C/C++三方库快速交叉�
 
    如下图所示，xxx代表三方库名称，xxx文件夹下包含了aarch64架构以及arm架构两种方式生成的二进制文件，每种架构目录下包含了该库的头文件目录include以及二进制文件目录lib。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/xZcB54nwQjO9VPf40gi34w/zh-cn_image_0000002805986952.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2DFC596A15E02A56A6203D441FAB341CDD7FB7FDF6D5D1105A5146F6A1FC3C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1gWcfHmSTnKhR4dBttRF0w/zh-cn_image_0000002838525317.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D236AE9B73AA9820BF44F613CCFE6F28CA503D93E9A450CD2430359D10E6809)
 
    如果三方库二进制文件为so文件，还需要将so文件拷贝到工程目录的entry/libs/${OHOS_ARCH}/目录下，如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/4skKBO2-RjWf7k59SaYY_g/zh-cn_image_0000002834466635.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF0416F5193C74F6962D6C835854EAC9754FE21A1C93C0C0B9C34AA87AC2ACD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/BOk53PB3SRCbpZxkAyXEjQ/zh-cn_image_0000002810525414.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B956C1E3BAAD6EFD158FBAD51FF93D411509C7873CEF453B7E0F0CE1ABBBF92)
 
    动态库引用注意事项：
    1. 应用在引用动态库的时候是通过soname来查找的，所以开发者需要将名字为soname的库文件拷贝到entry/libs/${OHOS_ARCH}/目录下（soname查看方法：${OHOS_SDK}/native/llvm/bin/llvm-readelf -d libxxx.so）。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Z-Qmf-K4RCScfKKRNUHqQA/zh-cn_image_0000002806146882.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE9905E6D808723435A3CA7772FDBCA6F8ADC123921999636C1E51882D1BA04)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ivxB7j-5Q3uxr5GXTrY36w/zh-cn_image_0000002838485347.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEAE6CD7AA0E7DA9F18A4CA8DCA1EB32B8E2B228E76B4D7A7BA919679ED6D9F)
    2. 正确拷贝so文件。
 
       拷贝方法：不通过压缩直接将so文件拷贝到windows，或将so文件压缩成.zip格式拷贝到windows，正确拷贝so文件后，so文件大小应该与原库实体文件大小一致。
@@ -222,7 +222,7 @@ lycium是一款协助开发者通过shell语言实现C/C++三方库快速交叉�
      target_link_libraries(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/xxx/${OHOS_ARCH}/lib/libxxx.so)
      ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/dXPPYbTXTXSmr-b7gOYnqQ/zh-cn_image_0000002834386643.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4E060FCCDE5304B862ED7749EA3AC63A461227B457A7C496B1BF5C7F4E15DC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/nxs6xtFmQJq4XlwiZ1-E_A/zh-cn_image_0000002810365420.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5B236EA32A34EEF6D6B097CE40B457C897BFD0E897E28BFBB4150BD7C62395)
 3. 配置头文件路径。
 
    在cpp目录的CMakeLists.txt文件中添加对应target_include_directories即可：
@@ -231,6 +231,6 @@ lycium是一款协助开发者通过shell语言实现C/C++三方库快速交叉�
    target_include_directories(entry PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/xxx/${OHOS_ARCH}/include)
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/cHQCNUCMTcOQiNro4dVYfw/zh-cn_image_0000002805986954.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C743A580E63D94DB814E713C8E64F4A94A9A2EF70119B48770910195F097696)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/hBeSnRcAQzCbfnXMzYrCPA/zh-cn_image_0000002838525319.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=794D5EA2D0FDCE04AFEB5785CD6093E3C178188E39D29B4F1F33D1714E51B0F6)
 4. 配置完三方库的链接和头文件路径后，开发者即可根据自身业务逻辑，在应用中调用三方库接口，详细请参考：[三方动态链接库（.so）集成开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dynamic-link-library)。
 

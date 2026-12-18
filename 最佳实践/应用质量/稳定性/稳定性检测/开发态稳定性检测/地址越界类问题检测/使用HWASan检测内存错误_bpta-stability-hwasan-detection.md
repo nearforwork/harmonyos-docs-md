@@ -68,7 +68,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 点击**Run > Edit Configurations >Diagnostics** ，勾选**Hardware-Assisted Address Sanitizer** 开启C++源码检测插桩。从DevEco Studio 6.1.0 Beta1版本开始，可以同时勾选**BinXO check** ，开启无源码的so文件的HWASan检测插桩。（注意：BinXO只能处理大小在128M以内的so文件。若构建日志中出现BinXO编译告警，请参见[适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq)中的BinXO相关说明。）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/zjIDnHM0QO6gtZzNTmhdIA/zh-cn_image_0000002835942987.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4858E613F1D86C5585B3B0F5960AAB366896F920D6DA34597B4C5250D7A723DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6e7aCrq3REqZkC3FZ3NP5Q/zh-cn_image_0000002838671551.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE818D36AEB3DB110EB42B1B7F524E1F705EE26C8E8FBEB12DAD2B1C9E5381EA)
 
 **流水线场景**
 
@@ -78,7 +78,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6Ds1wWx2TL-AiHBM1wA2Tw/zh-cn_image_0000002807502994.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CABF52F43767975A199A0A0E1DE8DAF92E172723E68E0E1E72650BE78237F1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/69dWMLZDQRW-oPqLx17opg/zh-cn_image_0000002838671545.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CAA1DA03B540429E70CB5DF01328B5BE7B06A75AE786B338BC1BEC860645F60)
 2. 在hvigorw命令后加上 **-p ohos-enable-hwasan=true** 的选项，执行hvigorw命令，更多options参考[命令行构建工具（hvigorw）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
    ```screen
@@ -95,7 +95,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Jdpx7hKISKeAbP3gBgPTFQ/zh-cn_image_0000002807782986.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=647F73B5D39AF59065443CCEF1A0A403D86AB0A5D0DC6472750F8B34BF57E231)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/L9Vdf6CcSpai1j8WxsvALw/zh-cn_image_0000002838671547.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=363B34DA7E7EF94FE6B25582E743D70BE214D96C01D77C51E9AD8DBA646E373B)
 2. 在需要使能HWASan的模块中，通过添加构建参数开启HWASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数。
 
    ```JSON5
@@ -161,7 +161,7 @@ llvm-readelf -s libthird_party.so | grep '__hwasan_init'
 
 2. 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/TF7UI11qSDC6g76ZMRsJgA/zh-cn_image_0000002835662987.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CA3A52203CA7678DA2A296BCD808985FC871E99E3FA4621CED10554BCD46BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/TSto-hl3SNiCZveDZmegOw/zh-cn_image_0000002810391610.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=368DBDD7F49B4222B46B73FCF271D8AA0D4F8F55FA64A13611BCBAEE5E908D5D)
 
 ## HWASan异常检测类型
 
@@ -225,7 +225,7 @@ Cause: stack tag-mismatch。
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/wsXavRUXSryLD7FpSqX41g/zh-cn_image_0000002835942989.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F95992ADCAE8D4D77FBCCC23F6EFE799014FEE6F81C58EDA17930883307C79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/xCpuGrJ9SP6zhaO3V2rgvg/zh-cn_image_0000002810551616.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=63140056F26F352F5239AAC5AB2A31F1A894132AD14A3CD9FD06355479147A2A)
 
 **优化建议**
 
@@ -279,7 +279,7 @@ Cause: heap-buffer-overflow。
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/wZkqJIBXTbKLsbMbKhzpPw/zh-cn_image_0000002807502996.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD07458EE431E40C0349B9E4F9C59F68E8D78BEE3C39F66EF75885A2C69DD05C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/AeJiEXvuSaSCQRtfkvFVUA/zh-cn_image_0000002838551541.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A5F512B395D07F55C43A601E4772ADF62A0D937BAC6FFB2F07B2D8AB8FEDFD)
 
 **修改方法**
 
@@ -338,7 +338,7 @@ Cause: use-after-free。
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ZiSiGs82RJCwzhUbfPu2dg/zh-cn_image_0000002807782988.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2927757A33547F3A97C7D579A7DECEED02C77B4297750BB17A557ED7A1E80E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/u66D4fnkSd2i9xvZSMioVA/zh-cn_image_0000002810391606.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0553BDB053B27667CBAA0B8ACAD41B7A80E07413292FE8C799B5B8AC12B7EA85)
 
 **修改方法**
 

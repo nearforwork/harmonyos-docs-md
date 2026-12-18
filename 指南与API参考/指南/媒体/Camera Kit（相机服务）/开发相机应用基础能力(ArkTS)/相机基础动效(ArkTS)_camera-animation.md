@@ -6,17 +6,17 @@
 
   图片为从录像模式切换为拍照模式的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/d7JK73DaQt2dQLI8L_xtyw/zh-cn_image_0000002834385709.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ED7EE2C88EA4FBEC9CD66CEE44FB105ECCBF708AF479064FAEEB93486D406B6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/FpGsiVr3SAq3rVfRAtQ06w/zh-cn_image_0000002810364494.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=E095DBBF17AC23E06394B0EB3B0FCC18BFCF0325D54AC4831A6455C105E25036)
 * 前后置切换动效，使用预览流截图做翻转模糊动效过渡。
 
   图片为从前置相机切换为后置相机的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/kRFJ7kUsQtuIJdikiRRDig/zh-cn_image_0000002805986020.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE34B502E0234479D875AA71865FAF4C054121E6F6192F30E8FF7584E5A8205)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0omfb5KyS3S-9cUVKcX3xg/zh-cn_image_0000002838524391.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8ED76E576F00D15E227D19F24BE8BE7FB2D634CBE1DF7AD4C34C512CDFE638D)
 * 拍照闪黑动效，使用闪黑组件覆盖预览流实现闪黑动效过渡。
 
   图片为点击完成拍摄的效果。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WeImxNWnSxS4lzU8xv_1HQ/zh-cn_image_0000002834465703.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD91A4A48963477C4C7F57F2A2918F9C35ADCBBACDBC25CCE740A6A2ACE8AAB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/9nl87DQmSI6EvCBPT35L3w/zh-cn_image_0000002810524490.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD1420AD5944BE173C0C46B26E76404C06F1732645AA86028FB49A7578F8B502)
 
 ## 闪黑动效
 

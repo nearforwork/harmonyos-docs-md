@@ -6,7 +6,7 @@
 
 |计费方式|说明|
 |:----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|优惠时长|当您成功注册华为开发者账号后，华为会以账号为维度每日零点为您提供一定的优惠时长，您账号下的所有项目共用该优惠时长。优惠时长仅适用于优惠机型，可享受优惠时长的机型会在其图标旁边展示"惠"标识。 关于云调试服务的优惠时长额度，请参见[套餐价格](#section922853442512)。 > 说明 > 使用优惠时长调试时，单次调试时间不得超过20分钟。当20分钟调试时长即将用尽时，您可以根据实际调试情况决定是否继续调试。继续调试时，如果优惠时长有剩余，可继续使用优惠时长，否则需付费使用。|
+|优惠时长|当您成功注册华为开发者账号并完成实名认证后，华为会以账号为维度每日零点为您提供一定的优惠时长，您账号下的所有项目共用该优惠时长。优惠时长仅适用于优惠机型，可享受优惠时长的机型会在其图标旁边展示"惠"标识。 关于云调试服务的优惠时长额度，请参见[套餐价格](#section922853442512)。 > 说明 > 使用优惠时长调试时，单次调试时间不得超过20分钟。当20分钟调试时长即将用尽时，您可以根据实际调试情况决定是否继续调试。继续调试时，如果优惠时长有剩余，可继续使用优惠时长，否则需付费使用。|
 |[付费套餐](#section1554613186493)|您可以为某个项目购买云调试套餐包，套餐包在套餐配额内为您提供了更加优惠的使用价格。套餐包的时长可用来支付非优惠机型的调试，或支付优惠机型在优惠时长用尽后继续调试。 仅支持订购付费套餐的项目使用，您账号中的其他项目不能共享付费套餐内的调试额度。 关于云调试服务的付费套餐，请参见[套餐价格](#section922853442512)。|
 |[按量付费](#section12857373426)|您可以将云调试服务升级到付费档，以启用按量付费。启用按量付费后，当优惠时长和套餐余额都用尽时，系统会根据实际使用时长从您的账户余额中扣除相应费用。 若您的账户已欠费，则不能以按量付费方式继续调试，您可为账户[充值](https://developer.huawei.com/consumer/cn/doc/app/agc-help-topup-0000002277191065)。 关于云调试服务的按量付费价格，请参见[套餐价格](#section922853442512)。 > 注意 > 升级到按量付费档后，如您的账户内有优惠券，每月将优先使用优惠券抵扣费用。费用超出优惠券额度时，则需要您付费使用。如需查看账户内的优惠券详情，请参见[管理优惠券](https://developer.huawei.com/consumer/cn/doc/app/agc-help-coupon-0000002242112062)。 > 您超出套餐额度的费用将自动从您的账户余额中扣除，请保证您的账户余额充足。为防止您的账户余额不足而导致扣款失败，您可以[设置账户余额不足提醒](https://developer.huawei.com/consumer/cn/doc/app/agc-help-set-balance-notify-0000002247531780)。|
 
@@ -35,36 +35,38 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要订购付费套餐的项目。
-3. 在左侧导航栏选择"质量和运维 > 云调试"，点击云调试服务页面右上角的"购买套餐包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PV7rOdTRS0CaZCCnJAh-Jw/zh-cn_image_0000002748610421.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F6981E4F2C736B84A1555363D81BC511AD83C89ED8D447E38381E614C285F3D "点击放大")
+3. 在左侧导航栏选择"质量和运维 > 云调试"，点击云调试服务页面右上角的"购买套餐包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/qpPa01KfRO-X0wgWjpoyZA/zh-cn_image_0000002789795686.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8007D7575E0F7B6CB06A47494EF1922A7364C4982DAEEF674AF5EE94406A4506 "单击放大")
 
 4. 在弹出的"购买"窗口中，"售卖方式"选择"一次性资源包"，并选择所需规格、套餐配额和有效期，配置"购买数量"后，点击"购买"。 说明
    > * 实际套餐配额以实际页面展示为准。
    > * 购买的套餐包，只能在当前项目下使用，其他项目无法使用该套餐包。
    > * 如您尚未维护过账户付费信息，系统会提示您，请您根据提示前往联盟付费服务完善付费信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Kb-4PKQhSu6x-coMyLMv1g/zh-cn_image_0000002748610419.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CBA331C874B283752A0565A0DB2E6357C475D54623DF4DAEA84E0B86824A4CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/F_8MY8qLRSmrZT2cYpRTIA/zh-cn_image_0000002818835147.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=376679DCDD544606317925C64C28195658162FD6E7EE09F59AB720A6D0476442)
 5. 在服务支付界面，您可以选择账户余额支付或第三方支付，确认金额后点击"确认并支付"。 说明
    >
    > 如您尚未签署华为付费服务协议或签署的协议非最新版本，请您阅读并勾选服务支付页面底部的选框，完成协议签署后才能订购付费服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/SPMP74sCRzCqSK__d1okrQ/zh-cn_image_0000002725420968.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0336D5DB8CF1BEE9736C4635CFF10BF5875EE59BB4833550156D9F5D1D016D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/FvU5K1VOQDCgZ0lRtG2bdg/zh-cn_image_0000002789795704.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E76009B3693DA6920AE1658717C81CA7DCE97D8A36840C757FE4DCAE5F2B5B)
 6. 如您当前因余额不足或其他原因无法立即支付，可以点击"稍后支付"。后续可进入"订单管理"页面选择该订单完成支付，具体请参见[管理订单](https://developer.huawei.com/consumer/cn/doc/app/agc-help-order-0000002277191077)。
 
    也可以进入云调试服务主界面，点击右上角的"订单查看"，进入"订单管理"页面完成支付。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/JATINERRQnuZYY7WKAdLdQ/zh-cn_image_0000002748530335.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C16BF0679EAF28BC491038F15BFDE3D4252666A15CC8B354BB7F5D8AC04D32D5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/EC9iFvkAR6edwd2yRRKE1Q/zh-cn_image_0000002789795674.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A126015BE1FA7B23E04305C497EDBC8766B0D475341524E2FA78965A60B5C796 "单击放大")
 7. 支付完成后您即可使用套餐内的配额，如需查看项目配额，请点击"开发者管理 > ID、证书和Profile > APP ID > 项目配额"查看配额。 注意
    > * 套餐包一经使用，不支持退款，且不支持账户余额支付的套餐包退款。
    >
    >
    > * 如果您想要退订未使用过的套餐包，可以发送邮件联系华为方：请将开发者名称、Developer ID、申请背景发送至[agconnect@huawei.com](mailto:agconnect@huawei.com)，华为方将在1-3个工作日内为您安排对接人员。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Lkt7ZmeNSfyxLs2-WKhBiQ/zh-cn_image_0000002761248895.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A285839E765FADA2F93A9A3A5930EA9F165C2A21D286BCA9989FF90A76327AF7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ch_vy-WMTvWrAHXTBi0OAQ/zh-cn_image_0000002789795666.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E559A2A89E7D07DC95FB830F9CFC2EDA1DE2F7B586F5FB1875917B0A1239CB39)
 
    您还可以选择"质量和运维 > 云调试"返回云调试页面，在页面顶端查看剩余优惠时长和剩余套餐余额。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0YErFi_fScq82k2RnZz1sQ/zh-cn_image_0000002748610417.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7821C0AE2753BF7131C7904112A663F4D5B1D7120C87A35D5FE9791084B0EEE1 "点击放大")
-8. 如需开具发票，请点击云调试服务页面右上角的"订单查看"。然后在左侧菜单栏中选择"财务结算 > 费用 > 发票管理"，进入发票管理页面对已购订单申请开票。开具发票周期为华为财务工作人员收到发票申请或您确认结算金额后的30个自然日内。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/0vpZMGy3RWiX0n6JCfItXw/zh-cn_image_0000002725280782.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DCCB37F9F2F4CF8F05455E0F4771BA9DC5AA420562B065E07B5A908B7919BDB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/jDRLWN5xSFizwZ9BkO2s_w/zh-cn_image_0000002789635766.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9508A06EEE8CCE90E7A316D07602635621B06C58D7ED77755C50A956908B93A3 "单击放大")
+8. 如需开具发票，请点击云调试服务页面右上角的"订单查看"。然后在左侧菜单栏中选择"财务结算 > 费用 > 发票管理"，进入发票管理页面对已购订单申请开票。 发票开具周期为华为财务工作人员收到发票申请或您确认结算金额后的次月10号前开具完毕，如遇节假日则顺延。例如，您在11月1日提交发票申请，华为财务工作人员最迟将在12月10日前为您开具发票。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/YAeWscGFQHaYjvQ4nwoi5g/zh-cn_image_0000002818955083.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B2A9A529A9684B966E027F92F20D7187B9949E05ED1A690CCEF32A579C1E7B "单击放大")
 
 ### 升级付费档
 
@@ -78,17 +80,17 @@
 > * 如您尚未维护账户付费信息，系统会提示您，请您根据提示前往付费服务处完善付费信息。
 > * 如您尚未签署华为付费服务协议或签署的协议非最新版本，请您阅读并勾选"确认升级"页面底部的选框，完成协议签署后才能升级到付费档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/bcZMIxN5TySBTNORgRqghg/zh-cn_image_0000002725281642.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14F3B345BF60EFDB427D0715FE46DC01653C00AC8FE95722CBF1195BFF28C50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/lgO8yqUZS9W87Qq-hdqr_w/zh-cn_image_0000002789635758.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F06038AD94F9A30E1DBA69C2D48FD1482439D2757520EBDE9EEB681FA6F970FE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/0_9AYnADQNm13fMfz9mvFg/zh-cn_image_0000002755001447.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=075597D508DDBA909BE95C341222D2B1DF1876E3E73F7E0C5F5FE2832E0268FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/8pCQTnMFSxWUp0MVCAoD-Q/zh-cn_image_0000002789795678.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9E66053D45D451DC9895F7E38D8F08D019514CD4DCE989803D182975ADD7C5)
 
 您还可以在云调试服务主界面，点击"购买套餐包"，在"购买"弹出框中选择"按量付费套餐"，然后点击"开通"升级到付费档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/k9qbUoClRgC6vVGmAKr3gA/zh-cn_image_0000002718930518.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4E700FCF6560ACF9D45DB31E04CEAA51E9FAE43F47D1C3775B0B5B938A93D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/_9a7Zu1fQrujtveE333Z_w/zh-cn_image_0000002789635752.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C26C3ED57A84D3ED1E861CE444E995800C3D216AA96F112B73A18E899F9272 "单击放大")
 
 升级成功后，您可以在当前页面查看开通结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/vbkhrh65QgWIr0Gg06nwCg/zh-cn_image_0000002719090436.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFCCFC5E478E58EF3E24FE4673BC140974D0A19B2A39D13A90751295DC405E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/bGrsA8yjRo-ZeIW8Rnoq4g/zh-cn_image_0000002789795670.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F606B5E156185D1BEDB98A53D35613D5AAB0013FADD02A529EE48D2118E56BA2 "单击放大")
 
 ## 费用查询
 
@@ -101,5 +103,5 @@
 >   * 优惠机型：当优惠时长用完时，您将无法继续使用优惠机型。
 > * 充值后状态变更可能会有一定延迟，请您耐心等待后刷新重试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/8Slft1t5SrutD60Er3xH9g/zh-cn_image_0000002755007859.png?HW-CC-KV=V1&HW-CC-Date=20261201T083430Z&HW-CC-Expire=31536000000&HW-CC-Sign=979A1F70695FC02F43ACC6269F0D9E6A4DC33364B3A9442FE2E11CC72BFE19E6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/pcc4xemQRya76QUeJY_6Uw/zh-cn_image_0000002818835159.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D816C759289E4B6CA4D35D4273D6E11064A7D802D23AA561B7F019B0B23FFB5C "单击放大")
 

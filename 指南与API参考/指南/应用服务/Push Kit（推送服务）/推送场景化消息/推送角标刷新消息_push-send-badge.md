@@ -22,7 +22,9 @@
 
 1. 参见指导[获取Push Token](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-get-token)。
 
-2. 应用服务端调用REST API推送角标刷新消息，消息详情可参见[场景化消息API接口功能介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-intro)。
+2. 为确保应用正常接收消息，建议在发送通知前调用[requestEnableNotification](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-notificationmanager#notificationmanagerrequestenablenotification10-1)()方法，提示用户允许接收通知。详细操作请参见Notification Kit的[请求通知授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-enable)章节。
+
+3. 应用服务端调用REST API推送角标刷新消息，消息详情可参见[场景化消息API接口功能介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-intro)。
 
    > 说明
    > * 发送角标刷新消息时，[payload.notification](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#notification)中不可携带title和body字段。
@@ -33,7 +35,7 @@
 
    请求示例如下：
 
-   ```json5
+   ```http
    // Request URL
    POST "https://push-api.cloud.huawei.com/v3/[projectId]/messages:send"
 
@@ -73,5 +75,5 @@
 
    * testMessage：（选填）测试消息标识，true表示测试消息。每个项目每天限制发送1000条测试消息，单次推送可发送Token数不超过10个。详情请参见[testMessage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#pushoptions)。
 
-3. 通过观察应用的角标数字是否更新为预期值，以验证设备是否收到角标刷新消息。
+4. 通过观察应用的角标数字是否更新为预期值，以验证设备是否收到角标刷新消息。
 

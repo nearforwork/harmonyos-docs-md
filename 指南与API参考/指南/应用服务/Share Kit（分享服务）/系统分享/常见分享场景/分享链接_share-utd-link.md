@@ -4,7 +4,7 @@
 
 使用App Linking分享应用，目标设备接收后可直达应用，参见：[使用App Linking实现应用间跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-linking-startup)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/zPyqtRIES_KC8JBPz7212A/zh-cn_image_0000002805986710.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC324E8A25395538979F4717EE29E2616791A1985128135756A75BF41AFB41F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OcCgM_HISXShz3pZ7cBiWQ/zh-cn_image_0000002838525077.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=22620C3E31BBA90508BB721A122038B1CC08902F0AFEAB492131C9799C4ADB1C)
 
 ### 开发步骤
 

@@ -4,7 +4,7 @@
 
 基于Vulkan图形API平台，超帧外插模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Nq3eiUfWTTqwgwA1pwBqCA/zh-cn_image_0000002834385891.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F2C740ECCDCBDE8D4C4109DB33EC8BB602B79B1A164736E3DCB7107AB62139)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/SX4tOkJqR9CnRscd9ilriQ/zh-cn_image_0000002810364674.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43A46334F790F37EA46F499D4DAAE4B575836DB6748AC467A9A3681AAB24A34)
 
 1. 用户进入超帧适用的游戏场景。
 

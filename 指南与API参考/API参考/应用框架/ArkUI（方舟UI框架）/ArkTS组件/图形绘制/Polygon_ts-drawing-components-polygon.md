@@ -148,7 +148,7 @@ struct PolygonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/uh3U2bMtTA6XMYs-iwwYtg/zh-cn_image_0000002806147590.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9697EE0F813506C4A62F622F48953C962889B80C418243933FD8A75EFF63EB88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/jDuQJClWQbKAoNJg8fP14g/zh-cn_image_0000002838486047.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=519518993DBD135ABCD8952E3A41451BC83CE20BE22CE5A6096AA2030B53FC46)
 
 ### 示例2（宽和高使用不同参数类型绘制多边形）
 
@@ -181,7 +181,7 @@ struct PolygonTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2yYRpgarQAWibAeGSSIF4A/zh-cn_image_0000002834387347.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=352253D28A9A7DB50E1C7E4397BFD5D5E887A6E0C82A74D890049B983B66DAFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/vQGIfZRrT9KnTFkzOnFiwQ/zh-cn_image_0000002810366120.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BB5CF5BFA6BB2612AC213F847514A5EA56F7671868119820F56E05F8162157)
 
 ### 示例3（使用attributeModifier动态设置Polygon组件的属性）
 
@@ -226,5 +226,5 @@ struct PolygonModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JBEAt92nR868wJSJFASKsw/zh-cn_image_0000002805987658.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A574C41E0B9C9FF0C33847DF6351F85AD8DF4FC15F90F53C87858F8695406A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ZrhGrYP7TNuXg1thHyjpCA/zh-cn_image_0000002838526019.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFE90FE81E96B77050DED4663012E9E400736FF22819641C2AB0B546814226F)
 

@@ -91,7 +91,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jkyh0YLEQe60bcMBAt5DSw/zh-cn_image_0000002806144502.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE2A78E3394325250B03F9011633A4ED5A5970903CA95C8ED12B26139F4A7D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CeEZhxS9Tj6WQSAG1eJ4Yg/zh-cn_image_0000002810523036.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=666B2F4CCEB25C07B74975CF85FE8EE2B989DB585CD142C28B25E501B2AEA63B)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfuscation-guide)，从而在编译打包的过程中自动对abc进行混淆处理。
 
@@ -682,7 +682,7 @@ entry
    const module2 = import(moduleName);
    ```
 
-3. 在使用[跨包路由](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-cross-package)进行路由跳转时，传递给动态路由的路径应该被保留。动态路由提供系统路由表和自定义路由表两种方式。若采用自定义路由表进行跳转，配置白名单的方式与上述第二种动态引用场景一致。而若采用系统路由表进行跳转，则需要将模块下resources/base/profile/route_map.json5文件中pageSourceFile字段对应的路径添加到白名单中。
+3. 在使用[跨包路由](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-cross-package)进行路由跳转时，传递给动态路由的路径应该被保留。动态路由提供系统路由表和自定义路由表两种方式。若采用自定义路由表进行跳转，配置白名单的方式与上述第二种动态导入场景一致。而若采用系统路由表进行跳转，则需要将模块下resources/base/profile/route_map.json5文件中pageSourceFile字段对应的路径添加到白名单中。
 
    ```json5
    {

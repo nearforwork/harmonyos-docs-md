@@ -8,7 +8,7 @@ Vibrator属于控制类小器件，主要包含以下四个模块：Vibrator API
 
 **图1** 控制类小器件中的Vibrator
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qslaEhzATLKQudElQaBhZA/zh-cn_image_0000002834385579.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DAAA1A1B64E5BC58C84B66A8DE5621CDCE252B71806C9E3A24136F74C5C53D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/O3n4FyodTZ2mC9YBR14Yiw/zh-cn_image_0000002810364366.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBBDD650597C914DEF202CB3DBE9528246466AF99FDC290A045BA95F34C0F9CA)
 
 * Vibrator API：提供振动器基础的API，主要包含振动器的列表查询、振动效果查询、触发/关闭等接口。
 

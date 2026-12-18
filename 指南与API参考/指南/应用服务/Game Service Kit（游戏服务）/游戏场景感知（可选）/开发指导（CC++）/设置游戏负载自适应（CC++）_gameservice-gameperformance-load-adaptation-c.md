@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Zuz7OMoAQwC6iBeEYKZUZA/zh-cn_image_0000002834386101.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCFA4BEEF5CD108CE085E9868ECFF40C0EA7D2B38963DF13237A92AB01698796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-tUD6MwSEaUv2JwCKz56w/zh-cn_image_0000002810364882.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E60475E4523A85F73EA9C241317EB745314AAA005222FB4577B89662843441)
 
 1. 游戏启动后调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 
@@ -165,7 +165,7 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
     // 注册回调
     void registerCallback() {
         // 按需订阅设备信息类型
-        int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
+        int size = 3; // 订阅的设备信息类型的数量，即下文array数组的长度
         GamePerformance_DeviceInfoType **array =
             (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
         if (array == NULL) {
@@ -173,11 +173,13 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
         }
         array[0] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
         array[1] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
-        if (!array[0] || !array[1]) {
+        array[2] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
+        if (!array[0] || !array[1] || !array[2]) {
             // 异常处理
         }
         *(array[0]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU;
         *(array[1]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL;
+        *(array[2]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_CPU;
         void *userData = (void *)"mydata"; // 用户自定义任意类型，callback透传返回
         GamePerformance_ErrorCode ret =
             HMS_GamePerformance_RegisterThermalLevelChangedCallback(array, size, onThermalLevelChanged, userData);

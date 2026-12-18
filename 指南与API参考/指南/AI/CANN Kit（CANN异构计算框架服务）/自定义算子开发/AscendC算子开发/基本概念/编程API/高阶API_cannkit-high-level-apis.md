@@ -4,7 +4,7 @@
 
 如下图所示，实现一个矩阵乘操作，使用基础API需要的步骤较多，需要关注格式转换、数据切分等逻辑；使用高阶API则无需关注这些逻辑，直接传入输入矩阵，调用接口获取输出即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/AvMwrlI0RjinSKWuPWURVA/zh-cn_image_0000002834466487.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7CA37C8038AAB90BBF082E1FAB86CCF2DF28E4A83404E062D153F2C7EEAA37A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/uSTts8npTo-Ke_5JU926sg/zh-cn_image_0000002810525268.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=709E1ABDE5A3A7BCB22E1394D3C87B20D2F465F6F177FCD712B6F1D43225D04D)
 
 注意，在程序中调用高阶API的Tiling接口或者使用高阶API的Tiling结构体参数时，需要引入依赖的头文件，示例如下。
 

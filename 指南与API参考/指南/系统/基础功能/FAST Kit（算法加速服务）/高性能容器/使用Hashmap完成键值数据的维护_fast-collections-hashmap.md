@@ -174,11 +174,11 @@
 
 ## 注意事项
 
-1. **内存管理**：HashMap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
+1. **内存管理**：Hashmap仅存储指针，不负责内存管理。调用者需要自行管理键和值指向的内存，确保在条目生命周期内内存有效。
 
-2. **单线程场景** ：此HashMap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-ads-concurrent-hashmap)。
+2. **单线程场景** ：此Hashmap专为单线程场景设计，不支持多线程并发访问。如需多线程支持，请使用[ConcurrentHashmap](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-ads-concurrent-hashmap)。
 
 3. **返回值校验**：所有返回FAST_ErrorCode的API都应检查返回值，确保操作成功后再使用输出参数。
 
-4. **回调函数**：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入HashMap API。
+4. **回调函数**：Traverse和EraseIf中的回调函数应在内部锁下执行，避免在回调中阻塞或重新进入Hashmap API。
 

@@ -240,6 +240,8 @@ struct Extension {
 
 1. 在支持EmbeddedUIExtensionAbility的设备上启动应用；
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/323vy8n8SOik5rJ2E6MdLg/zh-cn_image_0000002805985350.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=98795C6A8512118D63BA08007B78164221124C4BD254982BD70ADB03BAABD3CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qGOzvIKYTyWWRNMxMqM-UQ/zh-cn_image_0000002810363830.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDF2B48A9AE1DAAE6536A2F5261BD34F56DA4EB55945B35EE4334C4B4D78EF3)
 2. 点击terminateSelfWithResult按钮，提供方内容消失，页面显示onTerminated信息。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/e1NSPNohQ3qF9JA25DaIQw/zh-cn_image_0000002838523727.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=4224F7B6F489DBF5EDEA8D2C4EF3F20EAD749156ED7655869CB8CAE8C25DF325)
 

@@ -80,7 +80,7 @@ Enterprise Space Kit为应用提供订阅空间事件的能力。订阅空间切
          if (error) {
            hilog.error(DOMAIN, TAG, `error info:${error?.code}, err message:${error?.message}`);
          } else {
-           hilog.info(DOMAIN, TAG, `event: ${data.event},currentWorkSpaceId: ${data.currentWorkspaceId}`);
+           hilog.info(DOMAIN, TAG, `event: ${data.event}, currentWorkSpaceId: ${data.currentWorkspaceId}`);
            // 处理事件
          }
        };

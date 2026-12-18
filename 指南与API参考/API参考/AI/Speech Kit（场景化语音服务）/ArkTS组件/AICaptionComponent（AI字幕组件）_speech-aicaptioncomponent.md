@@ -91,7 +91,7 @@ struct Index {
 
 组件如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KYVcHETYT8ml93qipKeIAQ/zh-cn_image_0000002806148548.png?HW-CC-KV=V1&HW-CC-Date=20261215T061738Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5EF9BD1DF249EEF33F90FFB7039ACF70FC09642AF9A11ED8B0D73D78271DE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ARhExqU9S5a8EFMq7xMquA/zh-cn_image_0000002838486999.png?HW-CC-KV=V1&HW-CC-Date=20261217T121152Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A337E6C885CB248EF2B432658D10368DAB46888623882CE6D15962D9C4051D)
 
 ## AICaptionController
 
@@ -265,8 +265,8 @@ writeAudio(audioData: AudioData): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:---------|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:---------|:------------------------|
+|401|Parameter error.|
 |1012900012|Audio recognition failed.|
 
 **示例：**
@@ -319,8 +319,8 @@ try {
 **起始版本：** 5.0.0(12)
 
 |名称|类型|只读|可选|说明|
-|:---|:---------|:-|:-|:-----------------------------------------------------------------------------------|
-|data|Uint8Array|否|否|音频数据。 当前仅支持音频数据长度为640字节或1280字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。|
+|:---|:---------|:-|:-|:----------------------------------------------------------------------------------|
+|data|Uint8Array|否|否|音频数据。 当前仅支持音频数据长度为640~1280个字节。 建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节）。|
 
 ## AICaptionOptions
 

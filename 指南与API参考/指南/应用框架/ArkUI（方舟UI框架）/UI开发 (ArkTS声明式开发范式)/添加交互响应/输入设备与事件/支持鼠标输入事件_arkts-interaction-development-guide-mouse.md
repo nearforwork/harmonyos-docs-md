@@ -1,6 +1,6 @@
 # 支持鼠标输入事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/v_aVk9DKS0avWWjB53shVg/zh-cn_image_0000002805985200.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E20302E5015AC3A5C65185BFFD8E51B52865D2D05A3C8161286845533A3FC914)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8h9poC0YSVqxlSWwc9s5Aw/zh-cn_image_0000002810363678.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B3AA68A8F1DA22AEE762351DEDEDF229FF34DFA06ACA2BA31DB285E4DB80E7)
 
 鼠标设备是PC/2in1、Tablet类型设备必不可少的输入设备，其特点是可以通过按键达成点击或滑动操作，也可以通过滚轮触发滑动，另外还有一些按键，这些分别通过[MouseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key#mouseevent对象说明)及[AxisEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis#axisevent)上报给应用。
 > 说明
@@ -19,7 +19,7 @@
 ### onMouse
 
 ```ts
-onMouse(event: (event?: MouseEvent) => void)
+onMouse(event: (event: MouseEvent) => void): T
 ```
 
 鼠标事件回调。每当鼠标指针在绑定该API的组件内产生行为（MouseAction）时，触发事件回调，参数为[MouseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key#mouseevent对象说明)对象，表示触发此次的鼠标事件。该事件支持自定义冒泡设置，默认父子冒泡。常用于开发者自定义的鼠标行为逻辑处理。
@@ -90,7 +90,7 @@ struct MouseMove {
 
    右键点击时：button = 2（MouseButton.Right的枚举值），按下时：action = 1（MouseAction.Press的枚举值），抬起时：action = 2（MouseAction.Release的枚举值）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l_O5S7nPQpC1Dut3w1onSg/zh-cn_image_0000002834464887.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAAF7F97229A9AD914A659A2DFB6D75BA185E2BDCE2497C762283C9B72BD0FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/IsK8zM6iSKK-jFH44xljaA/zh-cn_image_0000002838523575.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B68F81D64EEF400D6AD36FE4264BB5284D961EB60CCE378E08382A0724C258)
 
 如果需要阻止鼠标事件冒泡，可以通过调用stopPropagation方法进行设置。
 
@@ -146,7 +146,7 @@ struct StopPropagation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/FasaTD7PRTK6JRH3To2b7A/zh-cn_image_0000002806145138.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CD9058511417B6B36793F87AF8B9402E2091EB2130482EAD6E65BE72094DA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/sumfLbo9RE2W-omGfm6mBQ/zh-cn_image_0000002810523672.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=660C1AF4078788452E76007D2032334394AFC9BB75ACFADE74BC1AD10F562592)
 
 在子组件（Button）的onMouse中，通过回调参数event调用stopPropagation回调方法（如上）即可阻止Button子组件的鼠标事件冒泡到父组件Column上。
 
@@ -155,7 +155,7 @@ struct StopPropagation {
 如果需要感知鼠标移入或移出控件范围，建议直接使用高级事件[onHover](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-hover#onhover)，建议避免直接处理鼠标move事件，以保持代码简洁。
 
 ```ts
-onHover(event: (isHover: boolean) => void)
+onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 ```
 
 悬浮事件回调。参数isHover类型为boolean，表示鼠标进入组件或离开组件。该事件支持自定义冒泡设置，默认父子冒泡。
@@ -194,7 +194,7 @@ struct OnHover {
 
 当鼠标从Button内移动到Button外的瞬间，回调响应，isHover值等于false，又将组件变成了初始的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mAy5JP_8QkKOKqRzMNmQkg/zh-cn_image_0000002834384895.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA46785B7ED227DCFAACB42B4739F58899B0292A161A10D04FC2FDE0505E2D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qoMh73TqTYKG0mE9GpqHyg/zh-cn_image_0000002838483607.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=14F4C3C76F41F45F3E338773FF5659601AC7FDDF44C16FC44E4C775BD054597C)
 
 ## 处理鼠标按键
 
@@ -334,7 +334,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5S_x5hLqQ_KnJpny_0ep5Q/zh-cn_image_0000002805985202.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=996AF887398625A662248FC6A9B7837943922CE0AADD53BC87E21721ABA05E7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/G-TZEI2bSkWR9sUHYZPgKA/zh-cn_image_0000002810363680.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=184FE14887CFF9943289729288C361C89114CCD9CE62E04498D1C535758CC9EA)
 
 ## 处理滚轮
 
@@ -477,7 +477,7 @@ struct MouseWheel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/UMDh4YK7QqOT8IveWHRo6A/zh-cn_image_0000002834464889.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE3D364890B0C0F822581169443B9291674CEF4B2B495CD2D8C817E2933B6C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/L7qtKCQSTGO4_sAfHaadqw/zh-cn_image_0000002838523577.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=914EDA4E68F119E03579CBD07905685FC7B6EACE56B70A8497E0C84D1A1ABB56)
 
 ## 鼠标事件转换
 
@@ -487,7 +487,7 @@ struct MouseWheel {
 
 在应用的entry/src/main/resources/base/profile目录下创建配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)配置文件中添加easyGo字段，并指向引用的easy_go.json配置文件。easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层。第一层配置[鼠标事件转换生效的设备类型](#配置鼠标左键或轴事件转触摸)；第二层可在对应设备类型下配置[鼠标左键或轴事件转触摸](#配置鼠标左键或轴事件转触摸)、[鼠标右键转长按](#配置鼠标右键转长按)的相关参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/5GFkF_sAQQOwZ6F9dvz8Kg/zh-cn_image_0000002806145140.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=67BC856127C07FA2740E94EC227B140167502F7A0982881D8480B1DCA81F923E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/p2d0d58cSWeLOn9_ti5MsA/zh-cn_image_0000002810523676.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EEE6197E7361D65826F5DAEE5FD123306E7D70F6B3930ED1F67A58AB44A79D)
 
 ### 配置生效设备类型
 

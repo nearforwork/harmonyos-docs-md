@@ -97,7 +97,7 @@ struct LinearGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/9mcgKl2CQ2iV_Ho8rzV8qQ/zh-cn_image_0000002834384955.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0F5D76DF02A27E6F369A786B27432F972A02D06E4C4C0C85B6C85F1EA1F897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/_p6ZS3awTjaWkvyBN4JEtg/zh-cn_image_0000002838483667.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=163BF6D34D88CB64730AD66F5CD0421EB64185B31CD027354781868F887CB5E8)
 
 ## 为组件添加角度渐变效果
 
@@ -210,7 +210,7 @@ struct SweepGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/JeUUzIJYTrOtKRtWTEvD4A/zh-cn_image_0000002805985262.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9A40AAD197F3AC54E99D5025802021E0C76716B01772132E865A5753B99A61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/XGV8-oe6TCq4YL2p3-UI7Q/zh-cn_image_0000002810363740.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE9C33B2A34498AE6874D64876D121EE67561ECADD005EA599BCC10A3C5B42D)
 
 ## 为组件添加径向渐变效果
 
@@ -317,5 +317,5 @@ struct RadialGradientDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/MC_WsHzCR5-FxUSt7gnZig/zh-cn_image_0000002834464949.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=932D5C9AA63E9A0AB3716E2B8CCE008E0EBCA2427EC0B05355A1CD0F0FAC7535)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/G2TMkiN_S4-vrn_uCBlXUw/zh-cn_image_0000002838523639.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BE47F3576A23D01D28BBFAD7C487A6F4F452DA5D86D68696571BEA1EE79577)
 

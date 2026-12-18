@@ -20,6 +20,8 @@ export declare class AttributeUpdater<T, C = Initializer<T>> implements Attribut
   get attribute(): T | undefined;
 
   public updateConstructorParams: C;
+
+  onComponentChanged(component: T): void
 }
 ```
 
@@ -72,7 +74,7 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/PayHq7JMRsC5AfTUw3Pp9Q/zh-cn_image_0000002834385011.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4503DCC6467AD1D6945AB567076343E1DD4394CAA859BAEB97D18AA62D493551)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/u4JCgpIhRXCmh91RyQjnHQ/zh-cn_image_0000002838483725.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EA4835EFDC2A996259BF160075574D2F25F4C970281E807ADC8F4C46F52B7A)
 
 ## 通过modifier更新组件的构造参数
 
@@ -116,5 +118,5 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/OjzlBUXVQWSQUwF3OQ3qIA/zh-cn_image_0000002805985318.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CB0CBCC58F14CFA216840BC851638FDE05E5634EC2FAE328A64CBA0034371F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3ynsLUYrRwGqoZXKR4oW7Q/zh-cn_image_0000002810363798.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A544FD452A569A25E2664BEC6B6EDCA1FEF0694158C5980027661F43C1B18257)
 

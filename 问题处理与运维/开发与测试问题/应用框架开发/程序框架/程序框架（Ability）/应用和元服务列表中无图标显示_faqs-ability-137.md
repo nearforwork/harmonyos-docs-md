@@ -4,7 +4,7 @@
 
 在系统的"设置->应用和元服务"中，列表中无图标显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CpTNX__RTvWdZ3KFwDH9_A/zh-cn_image_0000002628789134.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB5FF680C89110305745AF1A6955BE62D2529CBEAAC7D47B5B9DA9F76748011 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/CpTNX__RTvWdZ3KFwDH9_A/zh-cn_image_0000002628789134.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=65627F914AAA1688D82E217A7C473F1210925E7A3FD14C01B0B3DFCCA2A86B13 "点击放大")
 
 ## 背景知识
 
@@ -25,5 +25,5 @@
 
 工程AppScope路径文件结构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZIa5mZEMR7ue6Y5-zwgEGw/zh-cn_image_0000002658988445.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC7D3AA16374E4A801E425173112988A9258BACACC6AA2DE7385958DEFEAE04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZIa5mZEMR7ue6Y5-zwgEGw/zh-cn_image_0000002658988445.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=06ABA16948064DF5E67A64396C4E8FE3BC44750E75D951D4BCFA7F6A25AACA4C "点击放大")
 

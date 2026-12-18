@@ -78,7 +78,7 @@ struct RadioButton {
 
 问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/qWT7J8d3SZuPl7e1D_VeTA/zh-cn_image_0000002628602660.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B37C2F0470E185A116368565A379B59C634372188D599D0DA16F56DF4FBEE8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/qWT7J8d3SZuPl7e1D_VeTA/zh-cn_image_0000002628602660.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D95502CCAC607690574D693FF9101FAC998EAAE580BEFAA79EE2A2C27D2D59FF "点击放大")
 
 ## 背景知识
 
@@ -91,7 +91,7 @@ struct RadioButton {
 * 当调用[setColorMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#setcolormode18)切换颜色模式时，组件重新渲染，通过属性[checked](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-radio#checked)强制重置状态。
 * [onChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-radio#onchange)回调被频繁触发，但isChecked的值与实际颜色模式不一致。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/0AxuPYRLQ8GgpaV5UWKeEA/zh-cn_image_0000002658841931.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E95080B466C4B83DE7EBF1D73A8FEB510A8015B83508E095C83C0738FD6A480 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/0AxuPYRLQ8GgpaV5UWKeEA/zh-cn_image_0000002658841931.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B01B2EC07F55950CD4B0E3ECCDA8566616C12956D20743E475E6B2E1EFDEC9 "点击放大")
 * 切换到深色模式后，Radio.checked仍为true，状态冲突。
 
 代码逻辑分析：
@@ -211,5 +211,5 @@ struct RadioButton {
 
 修正效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3JLktzTVQ8SdWbQrnYtEvg/zh-cn_image_0000002628762562.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDA2EEEE323A625C7785AE0137D76C92F580AD06DBE22E07F1A3BD6FC1C36D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/3JLktzTVQ8SdWbQrnYtEvg/zh-cn_image_0000002628762562.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=81CC77935C5EDF46BD1CEAB781691D0B3627451BFD8307B8A26FA6A67F8F1D91 "点击放大")
 

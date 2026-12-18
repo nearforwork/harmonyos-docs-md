@@ -168,7 +168,7 @@ window.alert()用于显示一个包含可选信息的对话框。警告框用于
   </html>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/uFBWj0yUScCz2Jul5jF8ug/zh-cn_image_0000002805985528.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=5615BC10D597465EBD0360F48A05FED12C28A6309945B4B034966D373613B2A9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/VYL_JbHOQLqWTRxTLSa7Ig/zh-cn_image_0000002838523903.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=B66B2CAA9EA9FAF46F756F1C541F43D2F2460DDB27BA0B51071D88EFB6E90563)
 
 ## 实现Confirm弹框
 
@@ -366,7 +366,7 @@ window.confirm()用于显示一个包含可选消息的对话框，并等待用�
   </html>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/9bPIPwM3RqWXzaUV60Ps_Q/zh-cn_image_0000002834465213.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8938E7FE80E9BD9FB9F35092585C2126D27801A50939DFEDFC1678125EEFB4E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/HxLwuczrTQ-5pS3De3PSHg/zh-cn_image_0000002810524002.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=182A292F9565AFA35CE1DA83951FB7B15BB659F66F3EB96176E9FFC68D9518C9)
 
 ## 实现Prompt弹框
 
@@ -524,5 +524,5 @@ window.prompt()用于显示一个对话框，并等待用户提交文本或取�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/l8_-Y7r5REOqv106pRSI7w/zh-cn_image_0000002806145464.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9F59BA1D0344BA5890AA1995970C9F664A4E7A3B33C0412C4478FEE05186BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/OWsd_fmERfOkXF8JlnEWHg/zh-cn_image_0000002838483935.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AB81E340130298151AFFBCC52B4FEB8DC0A98A7AB6F88F3FA557764B0AB784)
 

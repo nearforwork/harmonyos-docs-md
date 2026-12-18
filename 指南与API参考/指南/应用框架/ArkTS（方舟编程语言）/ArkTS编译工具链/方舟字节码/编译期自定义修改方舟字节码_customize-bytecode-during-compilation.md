@@ -55,6 +55,6 @@
 
    选项中配置的路径为步骤2生成的链接库文件在项目中的路径（这里是dll目录下）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/uzCKD1FbT1S89RSSzbH2BA/zh-cn_image_0000002805984564.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94F5C28D99C7F41D6C9579D2E6F40B9EC90908301A1008C177E009A072DC6AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7aw0VAY7TdOW54Xnkk8ksA/zh-cn_image_0000002810363038.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C145C49C67BC194BC4CCE20C3E415A0BDED1030DF4423517FE8C4DBAE0C2BFB1)
 4. 重新编译项目，即可完成自定义修改方舟字节码。
 

@@ -289,8 +289,8 @@ OH_AVErrCode OH_AudioVividMetaBuilder_CreateEmptyBuilder(OH_AudioVividMetaBuilde
 **返回：**
 
 |类型|说明|
-|:--------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|* * AV_ERR_OK：执行成功。 * * * AV_ERR_INVALID_VAL：参数builder为空指针或无效。 * * * AV_ERR_UNSUPPORT：当前设备不支持此功能。 * * * AV_ERR_UNKNOWN：创建构建器失败，属于未知错误，请查看日志获取详细信息。 * *|
+|:--------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------|
+|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|AV_ERR_OK：执行成功。 AV_ERR_INVALID_VAL：参数builder为空指针或无效。 AV_ERR_UNSUPPORT：当前设备不支持此功能。 AV_ERR_UNKNOWN：创建构建器失败，属于未知错误，请查看日志获取详细信息。|
 
 ### OH_AudioVividMetaBuilder_UpdateBaseMeta()
 
@@ -354,8 +354,8 @@ Audio Vivid元数据构造器内添加一个音频对象。添加音频对象后
 **返回：**
 
 |类型|说明|
-|:--------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------|
-|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|* * AV_ERR_OK：执行成功。 * * * AV_ERR_INVALID_VAL：参数builder、objectIndex为空指针或无效。 * * * AV_ERR_UNKNOWN：添加对象失败，属于未知错误，请查看日志获取详细信息。 * *|
+|:--------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------|
+|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|AV_ERR_OK：执行成功。 AV_ERR_INVALID_VAL：参数builder、objectIndex为空指针或无效。 AV_ERR_UNKNOWN：添加对象失败，属于未知错误，请查看日志获取详细信息。|
 
 ### OH_AudioVividMetaBuilder_RemoveObject()
 
@@ -381,6 +381,6 @@ OH_AVErrCode OH_AudioVividMetaBuilder_RemoveObject(OH_AudioVividMetaBuilder *bui
 **返回：**
 
 |类型|说明|
-|:--------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
-|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|* * AV_ERR_OK：执行成功。 * * * AV_ERR_INVALID_VAL： * * * 1. 参数builder为空指针或无效； * * * 2. 参数objectIndex无效。 * *|
+|:--------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------|
+|[OH_AVErrCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-averrors-h#oh_averrcode)|AV_ERR_OK：执行成功。 AV_ERR_INVALID_VAL： 1. 参数builder为空指针或无效； 2. 参数objectIndex无效。|
 

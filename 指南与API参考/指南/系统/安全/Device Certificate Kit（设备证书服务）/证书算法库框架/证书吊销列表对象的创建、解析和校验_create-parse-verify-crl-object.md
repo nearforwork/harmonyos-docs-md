@@ -11,7 +11,7 @@
    import { cryptoFramework } from '@kit.CryptoArchitectureKit';
    ```
 
-2. 基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表的对象。
+2. 基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
 
 3. 解析证书吊销列表信息。
 
@@ -21,7 +21,7 @@
    具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#convertkey-3)。
 5. 调用[X509CRL.verify()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#verify11)校验签名合法性。
 
-6. 基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建证书对象。
+6. 基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建证书对象。
 
 7. 调用[X509CRL.isRevoked()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#isrevoked11)判断X.509证书是否已被吊销。
 
@@ -78,7 +78,7 @@ async function crlSample() {
     // 签名验证成功。
     console.info('verify result: success.');
 
-    // 使用certFramework的createX509Cert()方法创建一个X509Cert实例。
+    // 使用cert的createX509Cert()方法创建一个X509Cert实例。
     let certBlob: cert.EncodingBlob = {
       data: textEncoder.encodeInto(certData),
       encodingFormat: cert.EncodingFormat.FORMAT_PEM

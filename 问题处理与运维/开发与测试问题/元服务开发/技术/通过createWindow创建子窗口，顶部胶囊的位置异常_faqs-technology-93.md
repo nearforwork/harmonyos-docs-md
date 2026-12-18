@@ -4,7 +4,7 @@
 
 元服务中，使用createWindow创建子窗口，顶部胶囊位置被状态栏遮挡，具体如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/N6AvreUhSo6Wiv1w9Z2WiA/zh-cn_image_0000002628398630.png?HW-CC-KV=V1&HW-CC-Date=20261216T093735Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C0F349176F296E9026F2B8B1AA5FD824A930D32607555EF0FC9E6FE42584FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/N6AvreUhSo6Wiv1w9Z2WiA/zh-cn_image_0000002628398630.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2545CC7B23E6BD8D716D02F04CDBB7662CABF510D9A3973A8CEB224FC915DDE "点击放大")
 
 ## 背景知识
 

@@ -57,7 +57,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZL0haO93T8SYFMA0eQD91A/zh-cn_image_0000002834467793.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82E8F14C41E58D6C569D01F4E033603D2D20B43EB8FE7377D4EF51402428B0D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/c6h5lwSrScWAlP4shrhZHw/zh-cn_image_0000002810526560.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=F123CE4D0B1A60BCEC354E500D1AF5E8B1A99C1CF4F1C646822F5906BA43F6CB)
 2. 45度夹角渐变。
 
    ```css
@@ -65,7 +65,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(45deg, rgb(255, 0, 0),rgb(0, 255, 0));
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/8nLNaE-EQ_KbF86YNmmweQ/zh-cn_image_0000002806148040.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97077A915D6151263BFC49FE8F5A982FA14EE700199BA1222643EB0040FCB4B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/dGn9gJ0xQeWyu5EHiXQfAw/zh-cn_image_0000002838486493.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=C235255A8B5E7A635C6D1819A199A0B9C5E9415D968A34A8A424197CE3946749)
 3. 设置方向从左向右渐变。
 
    ```css
@@ -73,7 +73,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(to right, rgb(255, 0, 0) 90px, rgb(0, 255, 0) 60%);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/JQXG-otzTl66RjtUMYLV-Q/zh-cn_image_0000002834387795.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E3302037F3B5B4C854E2A5FBF42E15D1866409135166A5D5F5D2C4D9C4FC4D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/S_zCIQm7R4ao6OudQmUwZA/zh-cn_image_0000002810366566.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E56F78C8A66450C176F663BEBC8CFEF78A074DFD44CC34F12E41F33169320E1)
 4. 重复渐变。
 
    ```css
@@ -81,5 +81,5 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: repeating-linear-gradient(to right, rgba(255, 255, 0, 1) 30vp,rgba(0, 0, 255, .5) 60vp);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-6Op_WbVStC4kZs1TlMq0A/zh-cn_image_0000002805988104.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4720B8875E3A8522C8EECA1C004343FB9594440446356E398F80ED8016D9ED90)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/xeQvcIAhT5uZsWLEPwh7CA/zh-cn_image_0000002838526465.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AF4D70FCF7A0ACE014B85623C58BF737E2AE4556ACCDCD92B931C0F6F02C55)
 

@@ -10,7 +10,7 @@
 
 **图1** 层叠布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/yEguKFauTxy0wgH1bDDukQ/zh-cn_image_0000002806144814.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F646F2BBB1E1AEDF18AFB4C13C16AC3F72B383D42609156BEBB781DD88AB0176)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/IIi-lqjWRSWKgMlAmExD6g/zh-cn_image_0000002810523348.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D77CE38FE1E347D4675648BE3BB99CA76D332A3F7FE6189843FF0330D90655F)
 > 说明
 >
 > 过多的嵌套组件数会导致性能劣化。在部分场景中，直接使用组件属性或借助系统API的能力可以替代层叠布局的效果，减少了嵌套组件数进而优化性能。最佳实践请参考[组件嵌套优化-优先使用组件属性代替嵌套组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-component-nesting-optimization#section78181114123811)。
@@ -38,7 +38,7 @@ struct StackLayoutExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/z961uhFNQDmOt8hEXv0T3Q/zh-cn_image_0000002834384571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=036A8112711BEFA328AAC335EB76E551DE998B03904A974A12534D2E59C0FB62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/THscPesMQ2yl7hc3r-inVA/zh-cn_image_0000002838483281.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=73DB77577DFA02462BA4F39C7366CA0EFB919469EE7AC3AC771AA77442D55F29)
 
 ## 对齐方式
 
@@ -46,7 +46,7 @@ Stack组件通过[alignContent参数](https://developer.huawei.com/consumer/cn/d
 
 **图2** Stack容器内元素的对齐方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/pTmnw_b3Sle3n6M_rINbhQ/zh-cn_image_0000002805984878.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46A28765AB257019367E63DE030DC4784DC1C4F37505F70478C25C2AE527ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/z3YnexOKTBaA1U24W_7Jpw/zh-cn_image_0000002810363354.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF8C006F08D2C91EED58B7D9BE88A8C5F6C8607B66F3F687E0033CA5B1BB6728)
 
 ```TypeScript
 // xxx.ets
@@ -88,7 +88,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/BfSz7aDsRLyU1kGIbNcKBQ/zh-cn_image_0000002834464565.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1F901283FA3588194C2EFF10291754C02130CB44F7C6360ED873F1610F4527)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/fhSRpACsSK2X7VCJUoJuxQ/zh-cn_image_0000002838523253.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E15204E1F4D49625BAF224AE28C55DFBA81C577F6A0330AE9ECC3BF105AF2BE)
 
 上图中，最后的子元素3的尺寸大于前面的所有子元素，所以，前面两个元素完全隐藏。改变子元素1、子元素2的zIndex属性后，可以将元素展示出来。
 
@@ -111,7 +111,7 @@ Stack({ alignContent: Alignment.BottomStart }) {
 }.width(350).height(350).backgroundColor(0xe0e0e0)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/icIYKOddT8axQSsIOBkA0w/zh-cn_image_0000002806144816.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A761E884D2D77CAF746B81B7AE21716DE4D3FE0FFD58D5891FF4B68954559D89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/vKBGzwp6TP-D3kjgrjovag/zh-cn_image_0000002810523350.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E9091DD5038980EAF7969693AEAE155818FA82799FCF992574F4B49FC325E9)
 
 ## 场景示例
 
@@ -156,7 +156,7 @@ struct StackSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/y8jrVv4WTGmYPvcR0SEgWA/zh-cn_image_0000002834384573.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFD36116155DD641C63808E8D768E3E80D0C76C339AC3E7913D7337DC88ADF2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/E1yc0Uu-TvKlpnab8_sgag/zh-cn_image_0000002838483283.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F283141F630423E0365C61C68EAEE294BBBD3B3F317A2FF3B36C73D85CED78B)
 
 ## 示例代码
 

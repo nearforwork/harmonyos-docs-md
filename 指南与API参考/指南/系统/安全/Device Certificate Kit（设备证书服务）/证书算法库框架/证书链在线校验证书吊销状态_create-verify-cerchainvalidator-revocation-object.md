@@ -14,9 +14,9 @@
 
 2. 调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509certchain11)创建证书链对象。
 
-3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建X.509证书对象。
 
-4. 调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表对象。
+4. 调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表对象。
 
 5. 构造[cert.CertChainValidationParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certchainvalidationparameters11)证书链校验参数对象。
 
@@ -41,7 +41,7 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
@@ -60,7 +60,7 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
@@ -130,7 +130,7 @@ async function doTestLeafCertCrlCheck() {
 
 2. 调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509certchain11)创建证书链对象。
 
-3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建X.509证书对象。
 
 4. 构造[cert.CertChainValidationParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certchainvalidationparameters11)证书链校验参数。
 
@@ -159,7 +159,7 @@ async function createCertChain(certData: string): Promise<cert.X509CertChain> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
@@ -177,7 +177,7 @@ async function createCert(certData: string): Promise<cert.X509Cert> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 
@@ -230,9 +230,9 @@ async function doTestCaCheck() {
 
 2. 调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509certchain11-2)创建证书链对象。
 
-3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建X.509证书对象。
+3. 调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建X.509证书对象。
 
-4. 构造cert.CertChainValidationParameters证书链校验参数，配置revocationCheckParam为RevocationCheckOptions.REVOCATION_CHECK_OPTION_IGNORE_NETWORK_ERROR，以忽略网络不可达的情况。
+4. 构造cert.CertChainValidationParameters证书链校验参数，配置revocationCheckParam的options为RevocationCheckOptions.REVOCATION_CHECK_OPTION_IGNORE_NETWORK_ERROR和RevocationCheckOptions.REVOCATION_CHECK_OPTION_ACCESS_NETWORK，以忽略网络不可达的情况。
 
 5. 调用[certChain.validate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#validate11)，传入证书链校验参数，进行证书链校验。
 
@@ -253,7 +253,7 @@ async function createX509Cert(certData: string): Promise<cert.X509Cert> {
   // 证书二进制数据，需业务自行赋值。
   let encodingBlob: cert.EncodingBlob = {
     data: stringToUint8Array(certData),
-    // 根据encodingData的格式进行赋值，支持FORMAT_PEM和FORMAT_DER。
+    // 支持FORMAT_PEM和FORMAT_DER。
     encodingFormat: cert.EncodingFormat.FORMAT_PEM
   };
 

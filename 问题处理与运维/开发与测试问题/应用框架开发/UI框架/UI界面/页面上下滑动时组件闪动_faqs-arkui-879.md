@@ -4,7 +4,7 @@
 
 页面上下滑动时，页面中闪过了其他页面的组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RAagZPG9Qz25xjf--CETTw/zh-cn_image_0000002628399632.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB21B15EF4D55EBE44ACABE4EB574918E3500D29BFE51F445C9C3C07256ECAB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RAagZPG9Qz25xjf--CETTw/zh-cn_image_0000002628399632.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=013A931CCDF767B148BE738FE46BDFD021E7233AC30FA308DC45FD003A8190C0 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Stack组件下的Column组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gtessqKQRt2QnsuxIpS1ig/zh-cn_image_0000002658798897.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D82E7A743460CC1E2F8ED1608C60B3713312DBDF16DCD0027A53779A7C84F1 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Stack组件下的Column组件的子组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gtessqKQRt2QnsuxIpS1ig/zh-cn_image_0000002658798897.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BA9AF13C154E85D55F633EA1916C05A9B6CD64F5A308E1C51D985572D1EA84 "点击放大")
 
 2. 查看组件的相关设置，应用使用了PanGesture进行页面切换，且触发页面切换的偏移值设置不合理。查看底部页签和页面显示组件Column组件的设置，页签和页面由不同的指示器控制，两者变化不能同步。底部页签切换时页签对应的组件能够实时响应，页面无法实时响应，导致组件闪动。
 
@@ -182,5 +182,5 @@ struct TabsExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nQo_AvM-RUC3p4lyXCRhfQ/zh-cn_image_0000002628559538.png?HW-CC-KV=V1&HW-CC-Date=20261216T093739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D569A7C841AEEAB3DC91190BA8C857B75DC4AD0A51374C5806AB7C7B2569A1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nQo_AvM-RUC3p4lyXCRhfQ/zh-cn_image_0000002628559538.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=962EBFBE3933499C78346D880EF62D2A3ADCE30F994856B090DB75D243EBDD1B "点击放大")
 

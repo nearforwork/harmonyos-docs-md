@@ -9,7 +9,7 @@ List组件可以下拉上滑，期望实现以下效果：
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ivPix09TS3y2eA1YqW_XKg/zh-cn_image_0000002628764160.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=9281EDF9B057E283EBD622685F23C2490DDAEE9FB5E65C70DF25FBEF7848A14E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ivPix09TS3y2eA1YqW_XKg/zh-cn_image_0000002628764160.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE29B82DFBF3FDD049623328950CC6A5676DFF46F47D37BA9E97A49BCB5A7DC4 "点击放大")
 
 ## 背景知识
 

@@ -23,13 +23,13 @@ UsbDdk（USB Driver Development Kit）是为开发者提供的USB驱动程序开
 
 **图1** UsbDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Tb48ymZHQJ2F4qTdqotMqA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=553024DC9F0E136721D621DF8D4ED5CE4061FB002295D319ADC8D4D1C231F78C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YJxfVFmnTVuAr-IlyQfx3A/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35D387275A885B4ADF41EEA827E76C0BC6E79A41999DBC4FAD140F255640CA3)
 
 ## 约束与限制
 
 * UsbDdk开放API支持USB接口非标外设扩展驱动开发场景。
 
-* UsbDdk开放API仅允许DriverExtensionAbility生命周期内使用。
+* UsbDdk开放API仅允许在DriverExtensionAbility生命周期内使用。
 
 * 使用UsbDdk开放API需要在module.json5中声明匹配的ACL权限，例如ohos.permission.ACCESS_DDK_USB。
 
@@ -169,7 +169,6 @@ libusb_ndk.z.so
 
    使用 **usb_ddk_api.h** 的**OH_Usb_CreateDeviceMemMap** 接口创建内存映射缓冲区**devMmap** ，并使用**OH_Usb_SendPipeRequest**发送请求。
 
-       // 占用接口，同时也会卸载内核键盘驱动
        // 创建用于存放数据的缓冲区
        int32_t ret = OH_Usb_CreateDeviceMemMap(g_devHandle, bufferLen, &devMmap);
 

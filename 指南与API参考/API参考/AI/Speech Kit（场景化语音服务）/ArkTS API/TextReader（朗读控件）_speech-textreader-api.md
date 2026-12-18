@@ -58,9 +58,9 @@ init(context: common.BaseContext, readParams: ReaderParam): Promise<void>
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:---------|:------------------------------------------------------------------------------------------------------------------------------------------------|
-|201|Permission verification failed: The app lacks permission to keep running in the background. (Permission: ohos.permission.KEEP_BACKGROUND_RUNNING)|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:---------|:----------------------------------------------------------------------------------------------------|
+|201|Permission denied. Interface caller does not have permission ohos.permission.KEEP_BACKGROUND_RUNNING.|
+|401|Parameter error.|
 |1010600011|Initialize failed.|
 
 **示例：**
@@ -136,8 +136,8 @@ start(readInfoList: ReadInfo[], articleId?: string): Promise<void>
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:---------|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:---------|:---------------------------------|
+|401|Parameter error.|
 |1010600012|The TextReader is not initialized.|
 |1010600013|Text-to-speech engine error.|
 |1010600014|AudioRenderer play error.|
@@ -212,8 +212,8 @@ start(readInfoList: ReadInfo[], articleId: string | undefined, startParams: Star
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:---------|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:---------|:---------------------------------|
+|401|Parameter error.|
 |1010600012|The TextReader is not initialized.|
 |1010600013|Text-to-speech engine error.|
 |1010600014|AudioRenderer play error.|
@@ -327,8 +327,8 @@ resetParam(paramName: ResetParamType) : void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -716,8 +716,8 @@ queryReadState(id?: string): ReadState
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -760,8 +760,8 @@ setArticleContent(id: string, content?: string): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -802,8 +802,8 @@ setArticle(readInfo: ReadInfo): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -863,8 +863,8 @@ loadMore(readInfos: ReadInfo[], isEnd: boolean): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -995,8 +995,8 @@ queryReadStateByCategoryId(categoryId: string): ReadState
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 ```typescript
 import { TextReader } from '@kit.SpeechKit';
@@ -1016,8 +1016,9 @@ try {
 on(type: 'setArticle', callback: Callback<string>): void
 
 注册设置文章回调函数，点击文章或者切换文章时，若目标文章内容为空（bodyInfo值为空）时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1039,8 +1040,8 @@ on(type: 'setArticle', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1084,8 +1085,8 @@ off(type: 'setArticle', callback?: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1106,8 +1107,9 @@ try {
 on(type: 'clickArticle', callback: Callback<string>): void
 
 注册点击事件回调函数，点击标题时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1129,8 +1131,8 @@ on(type: 'clickArticle', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1174,8 +1176,8 @@ off(type: 'clickArticle', callback?: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1196,8 +1198,9 @@ try {
 on(type: 'clickAuthor', callback: Callback<string>): void
 
 注册点击事件回调函数，点击作者时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1219,8 +1222,8 @@ on(type: 'clickAuthor', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1264,8 +1267,8 @@ off(type: 'clickAuthor', callback?: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1286,8 +1289,9 @@ try {
 on(type: 'clickNotification', callback: Callback<string>): void
 
 注册点击事件回调函数，点击通知栏时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1309,8 +1313,8 @@ on(type: 'clickNotification', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1354,8 +1358,8 @@ off(type: 'clickNotification', callback?: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1376,8 +1380,9 @@ try {
 on(type: 'showPanel', callback: Callback<void>): void
 
 注册拉起播放面板回调函数，拉起播放面板时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1399,8 +1404,8 @@ on(type: 'showPanel', callback: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1444,8 +1449,8 @@ off(type: 'showPanel', callback?: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1467,8 +1472,9 @@ try {
 on(type: 'hidePanel', callback: Callback<void>): void
 
 注册收回播放面板回调函数，收回播放面板时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1490,8 +1496,8 @@ on(type: 'hidePanel', callback: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1535,8 +1541,8 @@ off(type: 'hidePanel', callback?: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1558,8 +1564,9 @@ try {
 on(type: 'stop', callback: Callback<void>): void
 
 注册停止回调函数，调用stop时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1581,8 +1588,8 @@ on(type: 'stop', callback: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1626,8 +1633,8 @@ off(type: 'stop', callback?: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1648,8 +1655,9 @@ try {
 on(type:'release', callback: Callback<void>): void
 
 注册释放回调函数，调用release时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1671,8 +1679,8 @@ on(type:'release', callback: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1716,8 +1724,8 @@ off(type: 'release', callback?: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1738,8 +1746,9 @@ try {
 on(type: 'stateChange', callback: Callback<ReadState>): void
 
 注册状态变化回调函数，当前正在播放的文章状态变更时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1761,8 +1770,8 @@ on(type: 'stateChange', callback: Callback<ReadState>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1806,8 +1815,8 @@ off(type: 'stateChange', callback?: Callback<ReadState>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1828,8 +1837,9 @@ try {
 on(type: 'requestMore', callback: Callback<void>): void
 
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1851,8 +1861,8 @@ on(type: 'requestMore', callback: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1875,8 +1885,9 @@ try {
 on(type: 'requestMore', callback: Callback<string>): void
 
 注册请求更多文章回调函数，拉到播放列表底端或播放到文章最后一篇，触发该回调执行，返回用户自定义参数。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -1898,8 +1909,8 @@ on(type: 'requestMore', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 ```typescript
 import { TextReader } from '@kit.SpeechKit';
@@ -1941,8 +1952,8 @@ off(type: 'requestMore', callback?: Callback<void>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -1984,8 +1995,8 @@ off(type: 'requestMore', callback: Callback<string>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2006,8 +2017,9 @@ try {
 on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
 
 注册播控中心状态回调函数，播控中心状态发生变化时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2029,8 +2041,8 @@ on(type: 'eventNotification' , callback: Callback<NotificationEvent>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2074,8 +2086,8 @@ off(type: 'eventNotification', callback?: Callback<NotificationEvent>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2096,8 +2108,9 @@ try {
 on(type: 'eventPanel', callback: Callback<PanelEvent>): void
 
 注册播放面板状态回调函数，播放面板状态发生变化时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2119,8 +2132,8 @@ on(type: 'eventPanel', callback: Callback<PanelEvent>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2142,7 +2155,7 @@ try {
 
 off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
 
-在on(type: 'eventPanel')函数调用之后使用，用于播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
+在on(type: 'eventPanel')函数调用之后使用，用于注销播放面板状态发生变化的回调函数。注销监听后，可以重新注册。使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2164,8 +2177,8 @@ off(type: 'eventPanel', callback?: Callback<PanelEvent>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2187,8 +2200,9 @@ try {
 on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
 
 注册播报列表相关事件监听，点击播报列表图标时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2210,8 +2224,8 @@ on(type: 'eventReadList', callback: Callback<Array<ListEventState>>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2257,8 +2271,8 @@ off(type: 'eventReadList', callback?: Callback<Array<ListEventState>>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2279,8 +2293,9 @@ try {
 on(type: 'readProgress', callback: Callback<ReadProgress>): void
 
 注册已播放时长相关事件监听，例如触发暂停、停止、播放完成、初始化ReaderParam设置的reportProgressPeriod的定时操作时，触发该回调执行。
-
-说明：同一类型监听，注册多个回调函数，仅第一次注册有效。使用callback异步回调。
+> 说明
+>
+> 同一类型监听，注册多个回调函数，仅第一次注册有效，使用callback异步回调。
 
 **元服务API：** 从版本5.0.3(15)开始，该接口支持在元服务中使用。
 
@@ -2302,8 +2317,8 @@ on(type: 'readProgress', callback: Callback<ReadProgress>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 
@@ -2347,8 +2362,8 @@ off(type: 'readProgress', callback?: Callback<ReadProgress>): void
 以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-speech)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:---------------|
+|401|Parameter error.|
 
 **示例：**
 

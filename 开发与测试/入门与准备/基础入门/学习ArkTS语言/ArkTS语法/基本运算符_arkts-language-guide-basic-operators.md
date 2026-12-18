@@ -12,7 +12,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-11-30 18:35:54"
+updateTime: "2026-12-18 10:52:25"
 ---
 
 # 基本运算符
@@ -71,7 +71,7 @@ another.x = 30;    // point.x也变为30
 
 ## 算术运算符
 
-算术运算符包括加（+）、减（-）、乘（*）、除（/）、取余（%）以及递增递减（++/--）。
+算术运算符包括加（+）、减（-）、乘（*）、除（/）、取余（%）、一元负号（-）、指数（**）以及递增递减（++/--）。
 
 ### 加法运算符 (+)
 
@@ -174,6 +174,26 @@ let power: number = base ** exponent;  // 8 (2^3)
 
 let square: number = 5 ** 2;   // 25
 let cube: number = 3 ** 3;     // 27
+```
+
+### 递增递减运算符 (++/--)
+
+递增（++）和递减（--）对数值加1或减1，前置先变后用、后置先用后变。
+
+```TypeScript
+let decrCount: number = 5;
+
+// 前置递增：先增加，再使用
+let preInc: number = ++decrCount;  // decrCount=6, preInc=6
+
+// 后置递增：先使用，再增加
+let postInc: number = decrCount++; // decrCount=7, postInc=6
+
+// 前置递减
+let preDec: number = --decrCount;  // decrCount=6, preDec=6
+
+// 后置递减
+let postDec: number = decrCount--; // decrCount=5, postDec=6
 ```
 
 ## 比较运算符
@@ -486,26 +506,6 @@ function expensiveDefault(): string {
 
 let provided: string | null = 'text';
 let circuitResult2: string = provided ?? expensiveDefault();  // 不执行expensiveDefault
-```
-
-## 递增递减运算符
-
-递增（++）和递减（--）对数值加1或减1，前置先变后用、后置先用后变。
-
-```TypeScript
-let decrCount: number = 5;
-
-// 前置递增：先增加，再使用
-let preInc: number = ++decrCount;  // decrCount=6, preInc=6
-
-// 后置递增：先使用，再增加
-let postInc: number = decrCount++; // decrCount=7, postInc=6
-
-// 前置递减
-let preDec: number = --decrCount;  // decrCount=6, preDec=6
-
-// 后置递减
-let postDec: number = decrCount--; // decrCount=5, postDec=6
 ```
 
 ## 可选链运算符

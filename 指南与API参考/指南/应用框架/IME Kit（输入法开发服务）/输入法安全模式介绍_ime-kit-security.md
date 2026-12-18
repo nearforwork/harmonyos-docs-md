@@ -38,7 +38,7 @@
 
    **图1** 共享沙箱
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zAFI3NiXTHu6jBDp8L6nlg/zh-cn_image_0000002805985678.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=834A29495036F0DDBF745673F054FD9E8646B70935F98172CB2C56C59A2FE9B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/humdHYObQyCq1YL9uylYSQ/zh-cn_image_0000002838524051.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD3947EE32F1D98C70F5DFE06750FE21D36E37E900480E4BE0FE2803F8505B2)
 3. 共享沙箱的配置流程。
 
    当应用主入口的[profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-releaseprofile-0000001914714796)和输入法扩展的[dataGroupIds](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#extensionabilities标签)中包含相同的data-group-id时，他们就可以使用这个data-group-id对应的共享沙箱。
@@ -54,28 +54,28 @@
 
       1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"APP与元服务"，选择要配置的应用，在应用信息中[配置应用分类、标签](https://developer.huawei.com/consumer/cn/doc/doccenter-submission/agc-help-release-app-class-tag-0000002271695234)为工具、输入法。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/vhHE7aeHSEyRHWFmSgrKAA/zh-cn_image_0000002834465361.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD447719F32CA28264A36CAF89F7BBF97A17217D8C9D2957F5A2A78B08470B0F)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/CZOXlyrGTSOLV5dGteCO9g/zh-cn_image_0000002810524150.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0C413FA79E3AC8D4C76660B860DF26834F59345F9A1DB6B5F237FD1601F071)
       2. 选择"开发与服务"，在项目列表选择项目，并在应用列表下选择需要申请共享沙箱的应用。
 
       3. 进入"项目设置 > 开放能力管理"页面，点击"输入法应用内数据共享"对应的"申请"。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zPD4tbXPSv2ipmcUhFV6WA/zh-cn_image_0000002806145612.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3212412BE7CF3E3828109D204AC79D721E879FFB18560793FD0E01B1C56AEF)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Jv259pEPT_uq6sQHyz7Beg/zh-cn_image_0000002838484083.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED49FC4528A94E7ED5209EF3B2C1A77933B9BDDC1EB878D789F5C5C94192CA8C)
       4. 参考"申请原因"中的模板，提供申请必需的相关信息，包括应用名称、应用appId、开发者Id，并参考样例提供附件材料，然后点击"提交"按钮。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/HZL--TThQzS_uglBju8Lpw/zh-cn_image_0000002834385369.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=975BFAA0FA66B5AEB4BB9D93938C9D48E002FC6BB831221CE86DF8B5E95D1FAA)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/XwyBtwMjRP21fuF83UqsFQ/zh-cn_image_0000002810364156.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAFBEBFF8AECF9162A127630267DED50657E1232E6A02EE83F5B1F03882E7FC)
 
          返回"开放能力管理"页面，原"申请"变为"申请中"，1~3个工作日内反馈申请结果，请留意互动中心的"服务开通申请"信息。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A4Gv6ogSQUK05u2devXymg/zh-cn_image_0000002805985680.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB197ED4DBCF7F2966EE4CC7F08E07930C0B380D6C8FF1CA33B45F38DDDEE7A2)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/JIsWHs0gSmWBkceb5CkKsg/zh-cn_image_0000002838524053.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE890B1EDF0337DA3B88A600475D73382FB2B3830AFCE0562E1B0B5C03854733)
 
          申请通过后，互动中心会发送通知给您，"申请中"会变为置灰显示的"申请"，同时，您将收到一个data-group-id。
 
-         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/BXbKNOmQTGW3dbvSCdT19g/zh-cn_image_0000002834465363.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9964570589D9211E6A9B029A729200D0AE1FF7CF335CD265EB89A42C9668E200)
+         ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/xzf40CavSoKn0jPkXaLoYg/zh-cn_image_0000002810524152.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34DAD6C6B330F5AB7A32B854C8ADD5C9C10170B0524C57A092C891FE6BC4AB6)
    3. 待您收到data-group-id申请成功的回复后，重新生成[应用的profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-releaseprofile-0000001914714796)，新生成的profile里面包含本次申请到的data-group-id；并使用DevEco Studio[配置工程的签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app#section945904791115)，将新的profile配置到工程中。
 
    4. 将您本次申请获取到的data-group-id，配置到InputMethodExtensionAbility所在的module.json5中的[dataGroupIds](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#extensionabilities标签)中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/nLFFdzY3SDGwbJ8VnG4nIw/zh-cn_image_0000002806145614.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=8935115D434BE22AFA25F1C9DD3B4B6111196D73877A719DBC32B7B1C7C5AE05)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/y0pna6WVT7uYC4nuvQb5UA/zh-cn_image_0000002838484085.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CE885B7502855E4C63E2BFCCC52BBD99A013CD7ED4F84A9D3E3E4EB587F9AA)
 4. 共享沙箱使用流程。
 
    a. 分别在输入法扩展和应用主入口通过[getGroupDir](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context#getgroupdir10)获取共享沙箱路径。

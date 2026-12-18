@@ -130,7 +130,7 @@
 
   场景一实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/wd09U3mMRbuCrJe1jFeygQ/zh-cn_image_0000002628567246.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=79AA2F903C72B7FAA9EC3B6A27DE4B90080D48226F29B0D698F5076FAE9CC84F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/wd09U3mMRbuCrJe1jFeygQ/zh-cn_image_0000002628567246.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=623658B2007E01718EAC1CE1E37857C83DADBBA2A3EDE737F379801C36AB912D "点击放大")
 * 场景二：如何解决PersistentStorage无法获取持久化的数据的问题？ PersistentStorage和UI实例相关联，持久化操作需要在UI实例初始化成功后（即[loadContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#loadcontent9)传入的回调被调用时）才可以被调用，由于问题代码中PersistentStorage早于该时机调用，所以会导致持久化失败。详情参考官网行业常见问题：[PersistentStorage无法获取持久化的数据如何解决](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-900)。
 
 * 场景三：如何解决PersistentStorage持久化数据无法删除的问题？ 当有页面使用@StorageLink的装饰器注册了监听时，可能存在无法删除的情况，详情参考官网行业常见问题：[PersistentStorage持久化数据无法删除](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-752)。

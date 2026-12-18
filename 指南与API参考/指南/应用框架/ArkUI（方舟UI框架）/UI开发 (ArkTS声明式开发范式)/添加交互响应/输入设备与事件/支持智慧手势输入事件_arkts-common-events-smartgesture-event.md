@@ -333,7 +333,7 @@ struct Demo1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/NqV8WPsbQ16DhBXGCwk_nQ/zh-cn_image_0000002806145148.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4FF97944D28518D7619554EE81B21ACD89248595FA5497461DD9D9C9860D38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/leQLpV-8QheMmppwyyJoFg/zh-cn_image_0000002810523684.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5454722AA5768BD5261486338718645B58A93338FDE7553DBB092A9F4BD7723A)
 
 ### 长列表场景
 
@@ -478,7 +478,7 @@ struct Demo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/OR1glB9TRFO4H_59dcsheg/zh-cn_image_0000002834384905.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD237F410417CF79005F2CFB1E3C4608CEF34F62209479DE955910274461D798)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JYU6UTuOQWGj2VkHKvmspg/zh-cn_image_0000002838483617.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BE21B1154131C1AD7EBCE6451F886F8AA2C535983D03B647DB9EC2DA025BAC)
 
 ### 多组件类型场景手动控制选中态
 
@@ -512,7 +512,6 @@ struct Demo3 {
   @State btnCount: number = 0; // 按钮点击计数
   @State textClickCount: number = 0; // 文本点击计数
   @State toggleOn: boolean = false; // Toggle开关状态
-  @State sliderVal: number = 30; // Slider滑块值
 
   // Monitor回调接收BaseGestureHandlingProposal参数，根据手势动作类型动态决策处理方案
   // BaseGestureHandlingProposal是基类，包含action(动作类型)和operateIntention(操作意图)
@@ -663,7 +662,7 @@ struct Demo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/E1q04e8VTlaR9LcwA0cJOQ/zh-cn_image_0000002805985212.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=B58BEC91339DDBC6B760BED83221F11C025EF797365A57C880677A37C58BD84C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AlaGAnjPQlSbic9rCPKMiw/zh-cn_image_0000002810363690.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4923E3DFEDA938983351BEA50F169E14B6270324EF7E62026D50E69F17811684)
 
 ### Swiper组件翻页场景
 
@@ -865,5 +864,5 @@ struct Demo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/nfURBykDQ8-hBIPh4Hj6ow/zh-cn_image_0000002834464899.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC8A3DE5E604AFB023C765CFF62DE1B60B2478E548EE3038845262BC6929858)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/iFFDmSYNRIeHEjLnk8DNFQ/zh-cn_image_0000002838523587.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63C190FA8EFE67CE5E42E8CA24BAB5180978E215594BC69C73455B2CE1C63F0)
 

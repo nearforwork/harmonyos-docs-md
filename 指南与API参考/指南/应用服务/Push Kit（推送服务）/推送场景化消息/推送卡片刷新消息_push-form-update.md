@@ -6,7 +6,7 @@
 
 面对需要实时更新信息的应用卡片，Push Kit向开发者提供了卡片刷新服务。应用通过集成Push Kit后获取Push Token，基于Push Kit的系统级通道，便可以在合适场景向用户即时推送卡片内容，从而提升用户的感知度和活跃度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/N1ZSyuwfSSKLWH8bxNQNUA/zh-cn_image_0000002805986648.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=502348FB9E169FA08B6C6A5B998CF130D550BD4D08F4E6C9470F98476182A7A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/T4F-nk-hT6eLzWyOFD0RfA/zh-cn_image_0000002838525015.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A5C0791807E933EE28C4BEFCC7FCEB9225BFFC7DF7765783E806B377A029CE)
 
 ## 约束与限制
 
@@ -233,23 +233,23 @@
 
    * moduleName：项目模块级别下的 **src/main/module.json5** 中的 **module **标签下的**name**值。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/nnTEljoJQeS6Lp5YbwYNdw/zh-cn_image_0000002834466331.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE64F3BB012B81518446A53451EFEF4E67C7C0F8D603832ED269D5CAF3B0A7C9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jk8mWuNHQE6NoeC6WsGsew/zh-cn_image_0000002810525112.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=F192CC8566AD53C394FE09BFAAB037A572931189A109D55D8D696F879E5DD91A)
    * abilityName：项目模块级别下的**src/main/module.json5** 中的**extensionAbilities**标签下的服务卡片的ability名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-zfQuKlTQ42piV3OiB8vYA/zh-cn_image_0000002806146578.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA684270C1726EA75508A230C18BD8955D3C5288A6073EC0821EF037ADCB584A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pepLmgLcTH-KeYWC2o7OtQ/zh-cn_image_0000002838485045.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D223AEF1ED7D2FB04E0B1DC2BEE4A336BFAD9DC1B7B5E70610A30C1A7D11877)
    * formName：项目模块级别下的**src/main/resources/base/profile/form_config.json** 中**forms**标签下服务卡片的名称。下图以卡片配置文件form_config为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3ZZ7jzfcTMW_tdH85lbdiw/zh-cn_image_0000002834386339.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=078A25072793DFD6CE66274B799C3A47283D1F11EE505DFC3DC2D9B1B643FDD6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fNKK5mBBQ6uEH2p-I26Z4g/zh-cn_image_0000002810365118.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=B158B0CEE88386D19052626EC5D0FAA1BC7BD8C21E64876F108DD22958C0D06D)
    * version：当前卡片刷新消息的版本号，新的卡片刷新消息的版本号需**大于** 当前卡片刷新消息版本号，否则会刷新失败。详情参见[version](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#formupdatepayload-卡片刷新消息)。
 
    * formId：服务卡片的实例ID，当卡片的[onAddForm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability#formextensionabilityonaddform)()方法被调用时（卡片使用方添加卡片至桌面）进行获取。最大值为**2^31^-1**。
 
    * formData：填写待刷新服务卡片的业务数据，该数据来源于项目模块级别下的**src/main/ets/widget/pages/WidgetCard.ets**文件下的声明式范式组件名称。下图以卡片页面文件WidgetCard为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Ob2UdIVQQC23i4cY9I5nwg/zh-cn_image_0000002805986650.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=937E2A4C726967483DB85C2B06BC79691D25F4AF61DD5E0489DDA66FB40EB740)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Qc2-5r-CRk-lLwxFuF6seA/zh-cn_image_0000002838525017.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=1605D9CD85E484BEA5D5ABB5D62D54C6D0ACD72E1A2814046C07C71D753142F9)
    * images：待刷新服务卡片业务数据中的图片数据，其中keyName为您服务卡片中图片控件的key值，url为图片的地址，下图以卡片页面文件**WidgetCard**为例：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/UPY2wMySSPqSCvIa9dHZjA/zh-cn_image_0000002834466333.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4152C98B3376844AA4D3275EA1D6FDD0A4C0C790F55A20DB33CA28FE1AFA363)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/FdtXyrhLToyyjiD84iOafw/zh-cn_image_0000002810525114.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDA52ABDF90D346D735DDCF293E50863AA752D65F7EA3119709AC711DB23D0E)
      > 说明
      >
      > Push Kit禁止推送包含敏感信息的图片。

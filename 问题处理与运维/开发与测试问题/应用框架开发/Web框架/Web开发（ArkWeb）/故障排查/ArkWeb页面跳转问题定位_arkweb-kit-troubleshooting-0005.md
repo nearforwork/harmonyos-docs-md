@@ -8,16 +8,16 @@
 
 ### 定位过程
 
-1. 使用DevEco Profiler ArkWeb模板抓取应用内各页面相互跳转的Trace，搜索关键字H:NWebImpl | CreateNWeb无结果，说明应用内各页面跳转时并未创建新的Web。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uguysEEUR86uPq8KehReKQ/zh-cn_image_0000002768118980.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF4066508037AE88384ACFC54E76A909DC1C50EBD011B49AB93313DA4EE70387 "单击放大")
+1. 使用DevEco Profiler ArkWeb模板抓取应用内各页面相互跳转的Trace，搜索关键字H:NWebImpl | CreateNWeb无结果，说明应用内各页面跳转时并未创建新的Web。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/uguysEEUR86uPq8KehReKQ/zh-cn_image_0000002768118980.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F851963B96D7725F31A93DB05A488D0FF1A257647E2105E3C28CD1C878862F "单击放大")
 
-2. 使用ArkUI Inspector发现应用从首页开始即为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JRtF-a6XRaKUEBfElT4bHQ/zh-cn_image_0000002768118982.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9AC4BADC76901F6BFD5C9E89547F0ECABE33F97FD79939505FE987C5125040 "单击放大")
+2. 使用ArkUI Inspector发现应用从首页开始即为Web页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JRtF-a6XRaKUEBfElT4bHQ/zh-cn_image_0000002768118982.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=105105B682C9627F6CC215722EF4B6D5D2015707F0965DAA02C4BF916B47C75A "单击放大")
 
    使用DevEco Profiler Launch模板抓取应用启动过程Trace，搜索关键字H:NWebImpl | CreateNWeb，可以找到应用在加载主页面后创建了Web组件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FjJmlEa4Sf6uAOOzudxS6Q/zh-cn_image_0000002797438939.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C1EEDE26842EE53104C6B03ED4F9E455785963EA9F5B64107D6E01F62A26F9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FjJmlEa4Sf6uAOOzudxS6Q/zh-cn_image_0000002797438939.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49B6DF3C32CB54856DA4B866F2B58F93C7E83BC127DCD39956C4A1A5C1B026A "单击放大")
 
    结合步骤1可以得出应用在启动时创建此Web，后续应用内的各页面跳转均在此Web中完成。
-3. 使用DevTools分析网页内各页面跳转的性能。在"性能"页签下的"网络"模块可以看到存在下载图片资源耗时1秒以上以及执行脚本耗时1.3s以上的情况。是子资源加载、脚本运行耗时导致的页面加载耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VEQOlKmsSNWc87t76MdRzw/zh-cn_image_0000002768118984.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA9F5E6068BD8CB475345EDCD3C28C43B7EE88571C7F3E779DB35379131F527 "单击放大")
+3. 使用DevTools分析网页内各页面跳转的性能。在"性能"页签下的"网络"模块可以看到存在下载图片资源耗时1秒以上以及执行脚本耗时1.3s以上的情况。是子资源加载、脚本运行耗时导致的页面加载耗时长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VEQOlKmsSNWc87t76MdRzw/zh-cn_image_0000002768118984.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D36ECCFEB3DD3FEFF55CE70576C48E745E94A20356763BFEEF3F5A544784106 "单击放大")
 
 ### 分析结论
 
@@ -33,7 +33,7 @@
 
 第一次进入Web页面之后，再次进入该页面会重新加载，造成闪烁现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/l0w3CpyqRE6Qu1CiLcs7wQ/zh-cn_image_0000002797438969.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F318B023C0A1F32E47FED9F5A9F5F59848B717DB18EF86E9E44AB44B4F0484BC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/l0w3CpyqRE6Qu1CiLcs7wQ/zh-cn_image_0000002797438969.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E71B5972A7BFFC70E52235292613FF7B6E358BDDB3027F1CF0FC9654B11680 "单击放大")
 
 ### 定位过程
 
@@ -240,7 +240,7 @@ src/main/resources/rawfile/text3.html：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/EFH-_tHhTmqB7KA8mC99ww/zh-cn_image_0000002797439231.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=908B88E5FAA644551B9B01A9A2673CB5682C9D0ACF98B93636829D389FF6B5C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/EFH-_tHhTmqB7KA8mC99ww/zh-cn_image_0000002797439231.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D32091F958E54C8B09FC37AD4AAC1C077F40F1C51EB1022169B173A8FD6BB18 "单击放大")
 
 ## 进入Web页面后，点击返回出现空白页面，再次返回正常
 

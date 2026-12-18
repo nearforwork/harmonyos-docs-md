@@ -30,7 +30,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
 ## P
 
-### permissions；数据或接口权限
+### Permissions；数据或接口权限
 
 用于判断应用是否有权限调用Account Kit接口或获取用户数据。
 
@@ -42,7 +42,7 @@ OIDC（[OpenID Connect](https://openid.net/specs/openid-connect-core-1_0.html)�
 
 ## S
 
-### scopes；应用需要访问的用户信息范围
+### Scopes；应用需要访问的用户信息范围
 
 scope列表，用于获取用户数据。开发者向华为账号服务申请不同类型用户数据的标识，比如头像昵称（profile）、匿名手机号（quickLoginAnonymousPhone）等。
 

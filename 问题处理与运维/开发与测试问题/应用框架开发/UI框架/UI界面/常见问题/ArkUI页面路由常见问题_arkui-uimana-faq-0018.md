@@ -313,7 +313,7 @@ A：对于router跳转到的页面需要使用Navigation作为根容器，才能
 
   |无法跳转到NavPageTwo|正常跳转到NavPageTwo|
   |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/dMOye7nkQgypfGm35_UJgA/zh-cn_image_0000002795488023.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B3F92BDE7BE5B1672E17EDDC1EE8CF2CE23EB397709336A98CF9EA333E6C7C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ETH2yIJdSCKhoBo7lcUtbg/zh-cn_image_0000002765929648.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1A0649EB506600EE3D60F7413DC253B2E71E7D4252E3612D29D1B9DF570020 "单击放大")|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/dMOye7nkQgypfGm35_UJgA/zh-cn_image_0000002795488023.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB3B3BBBEEC66AF608DFC10DB42BE085D75C1642B22229F1CF85160348E3C06E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ETH2yIJdSCKhoBo7lcUtbg/zh-cn_image_0000002765929648.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=19960C90331769A851A8FB3D2C988362A1EFA861C638300F8A93301DC27B0001 "单击放大")|
   |RouterPageOne使用NavDestination作为根容器|RouterPageOne使用Navigation作为根容器|
 
 
@@ -937,7 +937,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
 
 新增工程项目后，此时存在一个entry类型的HAP包（作为拉起方），再新增一个feature类型的HAP（被拉起方）。参考不同类型[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)的说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g7I3xyDKRTOJ36VjgdO3BA/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4A8B148F2CDC0899AA4424AB3AC0315785FCECBF7929DE7A0DAA07767CFF4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/g7I3xyDKRTOJ36VjgdO3BA/zh-cn_image_0000002766086698.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC047431641172D63CB3C980D5B1B37018978EBD1A4A964F696B5B86E2571BA)
 
 1. 拉起方（entry模块）的示例代码如下，请根据实际的HAP信息更新want参数：
 
@@ -1052,7 +1052,7 @@ A：在业务体系庞大或复杂的情况下，会将业务拆分成多个子�
    ```
 
 3. 按照方案的描述修改被拉起方的UIAbility文件（示例中为TargetAbility.ets）的onNewWant方法（若UIAbility文件无此方法，则参照背景知识中介绍自行增加onNewWant即可）。
-4. 分别编译target模块和entry模块，再运行entry模块即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/M4g2DMgBQ0OLDqT1kDpldA/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AFCDBDAD259EC64DFEC3E0FB5F113B87F497F71FACCE06AD00AB90AA94E350C)
+4. 分别编译target模块和entry模块，再运行entry模块即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/M4g2DMgBQ0OLDqT1kDpldA/zh-cn_image_0000002766086704.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DD354D3323AF574E0D134E96509B316C866F5961A7D632AE6C743EE45749067)
 
 **Q：热启动，如何每次启动都重新打开目标页面？**
 

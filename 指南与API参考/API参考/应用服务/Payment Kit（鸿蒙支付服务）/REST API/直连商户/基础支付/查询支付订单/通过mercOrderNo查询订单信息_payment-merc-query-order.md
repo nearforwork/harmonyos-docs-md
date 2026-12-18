@@ -56,7 +56,7 @@
 
 **请求示例**
 
-```json
+```http
 GET /api/v2/aggr/transactions/merc-orders/{mercOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151047578634337","time":1684118877557,"authId":"120291744647139***","headerSign":"FB0vzUONHsvsurnKHZhc4cCyIftOZ3vWNSIX6zPh2HqQzxy********************x674sVv4EipSsZ3oJYeLt/4Da5n3DLXlSKYFmE=","bodySign":"DDRuPlG/QFb3OQTNHLIOaNFKnQqHWru********************ZlCo2c9Ikvvni+9cVmsqHir0bRFLANqqh2zyzv4="}
@@ -100,7 +100,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151047578634337","time":
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

@@ -13,7 +13,7 @@ SPS和PPS都为H264编码中的重要数据信息。
 
 H264原始码流是由若干NALU组成的结构，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1zhbJ0YgSC2mCI7PaNgL6A/zh-cn_image_0000002658791637.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=179C6D7F9ACD3A30FFA4CCA8D41804CDAB47E3128B3BABE81E4EC26B626C9BC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1zhbJ0YgSC2mCI7PaNgL6A/zh-cn_image_0000002658791637.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60653F8A60DC27E0E8FE5610813FDFECBC7FB0918F210F70F71C624F3E4EF2D)
 
 * NALU（Network Abstraction Layer Units）：网络抽象层。 每个NAL单元是一个有一定语法元素的可变长字节字符串，包括一个字节的NAL Header（用来表示数据类型），以及若干整数字节的原始字节序列负荷（RBSP）。在实际的H264数据帧中，往往帧前面带有00 00 00 01或00 00 01的分隔符，其后跟随NAL单元数据。一个NAL单元可以携带一个编码片，I帧、P帧、B帧、一个序列参数集（SPS）、或一个图像参数集（PPS）。
 

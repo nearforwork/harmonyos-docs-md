@@ -4,7 +4,7 @@
 
 列表每次下拉刷新，只刷新了前两条内容，第三条内容无变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/1IUWL1HlSsKPzSALfrGyuQ/zh-cn_image_0000002628398916.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECEB4987DAEF42BBD1BEFACCEB782B72FA0A3E4C6258A36741F98FD116739BB3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/1IUWL1HlSsKPzSALfrGyuQ/zh-cn_image_0000002628398916.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D786A8D55646928BC831F8D389FD6B48AFCDDBA64D1DD627565D14F036D1ACA "点击放大")
 
 ## 背景知识
 

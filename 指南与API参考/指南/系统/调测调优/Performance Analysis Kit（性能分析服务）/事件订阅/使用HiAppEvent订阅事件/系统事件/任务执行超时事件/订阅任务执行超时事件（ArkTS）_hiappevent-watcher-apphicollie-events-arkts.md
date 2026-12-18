@@ -166,7 +166,7 @@
        // 将HiCollieTestTimerNdk注册为ArkTS接口
        { "HiCollieTestTimerNdk", nullptr, HiCollieTestTimerNdk, nullptr, nullptr, nullptr, napi_default, nullptr },
 
-   编辑工程中的"entry > src > main > cpp > types > libentry > Index.ets"文件，定义ArkTS接口。
+   编辑工程中的"entry > src > main > cpp > types > libentry > Index.d.ts"文件，定义ArkTS接口。
 
    ```TypeScript
    export const HiCollieTestTimerNdk: () => void;
@@ -174,7 +174,7 @@
 
 8. 编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，新增按钮触发任务执行超时事件。
 
-   引入调用C接口的头文件。
+   导入依赖模块。
 
    ```TypeScript
    import testNapi from 'libentry.so';
@@ -201,7 +201,7 @@
 
 ### 验证观察者是否订阅到任务执行超时事件
 
-应用工程崩溃退出后，再次运行可在Log窗口查看系统事件数据处理日志。
+应用触发并订阅任务执行超时事件后，可在Log窗口查看系统事件数据处理日志。
 
 ```text
 HiAppEvent eventInfo.domain=OS

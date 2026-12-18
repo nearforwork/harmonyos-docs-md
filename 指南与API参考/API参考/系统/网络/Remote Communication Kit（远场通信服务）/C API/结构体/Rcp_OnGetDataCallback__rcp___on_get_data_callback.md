@@ -23,8 +23,8 @@
 > phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|
-|[Rcp_GetDataCallbackFunc](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_ongetdatacallback) [callback](#callback)|请求过程中获取数据的回调函数。|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|
+|[Rcp_GetDataCallbackFunc](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#rcp_getdatacallbackfunc) [callback](#callback)|请求过程中获取数据的回调函数。|
 |void *[userObject](#userobject)|用户定义的对象，在回调函数中使用。|
 
 ## 结构体成员变量说明

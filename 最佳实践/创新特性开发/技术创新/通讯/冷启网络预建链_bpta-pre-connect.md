@@ -16,7 +16,7 @@
 
 使用预建链请求与未使用预建链请求时序对比图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/KSBTiK9hTGOZL1rJ5MEbHg/zh-cn_image_0000002806947688.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5338DB90C27FF285B7208ABAB85CAEE4559A53A9A66A2FB75E92665A0DD638 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cZ_qiv9FTBmbFNuGVMzcDA/zh-cn_image_0000002806947686.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB778C64689366AECC6445CA725C20FEB6CDB2716BDAAA9AE8037F1A33774BC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qqKRywI3SLmBHEUeC3NCZw/zh-cn_image_0000002810427092.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF0D1518B5A43486AE2A5E9195A19181469F8D627AF906F8C0444D2DA3A48AA8) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Q4u8h3cNSB6PQoi61uvKfw/zh-cn_image_0000002838587005.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E5B8CE5128CF233ADA5F7F3BF44A4506F86D395FC8596E727664CEFD6D71C7B)
 
 ## 冷启动网络预热
 
@@ -40,7 +40,7 @@
 
 1.与目标服务器预建链：创建HTTP请求对象，并将connectOnly属性设置为true，表示仅建立连接而不传输数据，使用[getDefaultSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp#getdefaultsession)执行预建链请求。
 
-```screen
+```TypeScript
 try {
   const request = new rcp.Request(item.albumUrl, 'GET');
   request.configuration = {tracing: tracingConfig, security: securityConfig};
@@ -58,11 +58,11 @@ try {
 
 在应用启动时，使用预建链请求与非预建链正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hC4Xug8aSRWXLYsYf5ZxZg/zh-cn_image_0000002807107596.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14B5AAAB22E5B9BE31B8B9D70C5A644F9188329C2E4A56930486618A50ADB2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/3LV5F4c9QVya5f2h_lscSA/zh-cn_image_0000002810587086.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B12B33007C5416D60BEF703E7BD99246EC849600F4A632B922F01AD56510A6)
 
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
 
-```screen
+```TypeScript
 const request = new rcp.Request(item.albumUrl, 'GET');
 request.configuration = {tracing: tracingConfig, security: securityConfig};
 // ...
@@ -87,7 +87,7 @@ try {
 
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oe1uSVwWTTykANj34whuTw/zh-cn_image_0000002835387347.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF153278AD90A1527A370FA02363A701284A83367C08EA8F06714EC8B03643B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9SI3vXidQAeHNy4w57eHRw/zh-cn_image_0000002838707021.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=10D55AC19B24DF2481314D14E5400FB800AE5F4A9DA4C638E6AE3072777C2487)
 
 ## 常见问题
 

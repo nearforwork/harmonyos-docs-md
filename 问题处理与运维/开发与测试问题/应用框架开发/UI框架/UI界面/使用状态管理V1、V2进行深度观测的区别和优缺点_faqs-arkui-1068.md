@@ -147,7 +147,7 @@ V1版本的复杂嵌套数据的深层嵌套观测相较于V2版本的深层嵌�
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ccpH0psnSdeUmvnJllD8DA/zh-cn_image_0000002628407224.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=17AAD98DCCE9A235FAF21E9510C5EAFD3A88DD4F4A85F6D40598F698B27B53E0 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ccpH0psnSdeUmvnJllD8DA/zh-cn_image_0000002628407224.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A62476D831D088339DFBA1D53A04257560976305615046E63188E91EC63B7A "点击放大")
      > 说明
      >
      > @Observed/@ObjectLink可以实现父组件修改深层属性后，刷新子组件对应属性绑定的UI的功能，但是当子组件内修改深层属性，父组件并不会刷新对应属性绑定的UI。比如上述代码中，给父组件"OptionOne"增加一段绑定深层属性的UI代码：
@@ -270,7 +270,7 @@ V1版本的复杂嵌套数据的深层嵌套观测相较于V2版本的深层嵌�
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/6pMkMIg7Se6Yf8cvcp4UKg/zh-cn_image_0000002658806487.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C004AD253A3F75BCE42637EFB997FF118520670323C0BADBCDAF1FC7B8A912BC "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/6pMkMIg7Se6Yf8cvcp4UKg/zh-cn_image_0000002658806487.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A700CC5C208C5E843B92B55A7822586C3AC2D06DE38F39C079635C15755520 "点击放大")
      > 说明
      >
      > 与方案一不同，方案二没有"子组件内修改深层属性，父组件并不会刷新对应属性绑定的UI"的局限性。

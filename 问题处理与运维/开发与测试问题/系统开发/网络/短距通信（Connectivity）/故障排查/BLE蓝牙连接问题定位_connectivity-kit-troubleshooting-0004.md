@@ -16,32 +16,32 @@
 
 首先需要了解BLE蓝牙的业务流程，确定上述故障场景可能发生的阶段：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uxNmZsphQAGrjeS1ysZO7w/zh-cn_image_0000002772519404.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBEE8D844E86C416B5EEBB166C34C9EA1A83B56D727B0F80238AF455D75AB5EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uxNmZsphQAGrjeS1ysZO7w/zh-cn_image_0000002772519404.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=B995FB483EC481C0F5E95E6B5CB9F674AAE554EE17C4CD71944A3D1A1B162D86 "点击放大")
 
 1. 由上图可知，蓝牙无法连接设备主要发生在广播/扫描阶段和连接阶段，连接后断开问题主要发生在业务交互和蓝牙断开阶段。
 2. 本文主要介绍针对连接阶段、业务交互阶段、断开阶段的排查步骤。
 
 **蓝牙连接阶段流程图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/w2LqNhg7QIuer0ROC-XqUg/zh-cn_image_0000002801759197.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A031D2B4BAC8707548B3AADA0ACBFA9966C34DF00BC7C4138E2C1AC447EA85C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/w2LqNhg7QIuer0ROC-XqUg/zh-cn_image_0000002801759197.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1527373D11CB08FE33132D1FCB052F0D993634E1E05EAF4997F3E671823D940 "点击放大")
 
 **业务交互与连接维护阶段流程图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qAqqEq7eRQebEpWp97hWXg/zh-cn_image_0000002801759199.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA2B6AC91A8398FB35B3BE2CEC47EE5DB3A34DB193F465173A555AE2D1E8A69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qAqqEq7eRQebEpWp97hWXg/zh-cn_image_0000002801759199.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=290F5DA0617568085AD3AEA93AE22CF89DB5920FEAEFDCACD830A5F78EFBE243 "点击放大")
 
 **业务交互与连接维护阶段时序逻辑：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bcRtu8BBQTaXACOYCK5AmQ/zh-cn_image_0000002801761049.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D545A97AA94AA81C113575FD7155E35A0CEB5180E6077CEC7DA3C034EF1C9E1A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/bcRtu8BBQTaXACOYCK5AmQ/zh-cn_image_0000002801761049.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F475B82ACE30221383BFCC3D7D38A5A25DA3A1217DD107D017D9586BC705661 "点击放大")
 
 **蓝牙断连流程图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/F5TPXjNQS7mQdbXD-SIMiA/zh-cn_image_0000002772359448.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A86502260DAE2C0CEDE526679CDC92B88560B953AE29EFDB1D19957024737A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/F5TPXjNQS7mQdbXD-SIMiA/zh-cn_image_0000002772359448.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=627EF1CADCCE971AB68053C0FA49894AA5C9F2895720793C5FE2354430A78A7E "点击放大")
 
 **蓝牙无法连接设备问题分析流程（连接阶段）：**
 
 基于蓝牙连接阶段流程图，给出蓝牙连接阶段排查流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/G7XEbpO6Rr-Q111hMfCutA/zh-cn_image_0000002772521454.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA76DE0BFC97D918B945E74D50123A5BD9B02EC7A6E7888B2CD51519FD10A0B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/G7XEbpO6Rr-Q111hMfCutA/zh-cn_image_0000002772521454.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C4A80ACF54E6D1BA6E25745B208645B55723E65FB63691DAAF404DAB460237 "点击放大")
 
 1. 首先根据Hilog日志和HCI日志排查是否正常连接（若连接失败，后续的服务发现和鉴权环节将无法正常进行），此时建连失败主要由未接收到广播包、信道强干扰导致。
 2. 此处的连接属于底层的物理链路连接，并不是应用层面的连接，还需要经过鉴权、服务发现等流程，应用层才会正常连接（通常表现为UI显示已连接、可进行业务交互）。
@@ -53,7 +53,7 @@
 
 由蓝牙断连流程图可知，蓝牙断开时必然会输出对应的断连Hilog日志，且该日志中会写明连接错误码reason code，因此定界流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YaZObnpYTA-NdQXkLqrRpg/zh-cn_image_0000002772521770.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2703E200F6B5BCA3BCB0886FA85DD4C04F41F8BB7C3057A65F5ED467AAA4818 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/YaZObnpYTA-NdQXkLqrRpg/zh-cn_image_0000002772521770.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=7307F172C52F69030009B856B9D5F57D13B6DF2849173EFFF5CB64499519E03C "点击放大")
 
 1. 根据断连日志中打印的reason code，结合下方的reason code对照表，预分析结论。
 2. 部分场景中，发生断连的时间点附近会打印应用调用的蓝牙接口报错日志，可以参考[蓝牙服务子系统错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-bluetoothmanager)辅助定界。此外，还可能打印应用主动调用断连方法的Hilog日志（该方法由应用自己实现和封装），也可以作为定界依据。
@@ -170,12 +170,12 @@
        198l:~WorkerThread:65 WorkerThread enter destruction
    ```
 
-2. 日志中显示断连原因编码reason 0x13，查看连接错误码得知，该问题由对端设备断开导致，确认为对端问题，具体断连原因通过Hilog日志无法定位，需要进一步分析HCI日志中的交互信息，发现断连HCI日志显示，当前全信道干扰达-110dBm，属于严重干扰：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/I-oylNCPRFykewPlwD_fKw/zh-cn_image_0000002772363028.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8312EB6F9D26B6A832E9322682840D897F67E7C7088D9F3957CF2FA0BCAE347E "点击放大")
+2. 日志中显示断连原因编码reason 0x13，查看连接错误码得知，该问题由对端设备断开导致，确认为对端问题，具体断连原因通过Hilog日志无法定位，需要进一步分析HCI日志中的交互信息，发现断连HCI日志显示，当前全信道干扰达-110dBm，属于严重干扰：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/I-oylNCPRFykewPlwD_fKw/zh-cn_image_0000002772363028.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAEB928FC6C7F6FC84D1D9886661903411D3373D0B57E5541DCACA6557DC5CCF "点击放大")
 3. 过高的干扰强度使BLE物理层解调成功率急剧下降，导致HCI指令和数据帧大量丢失，这也是断连HCI日志前5秒没有任何其他HCI日志的原因，对端不断重传未被确认的数据包，超过重传次数后，协议栈会判定链路异常并断开。
 
 **案例二（蓝牙无法连接设备）：** 车机APP一直显示蓝牙车钥匙连接中。
 
-1. 查看Hilog日志和HCI日志，蓝牙正常连接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C27s5RLNQDaMpJ17J9_REg/zh-cn_image_0000002801602883.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC48EAB2CE69C18CEBA6A8EC4B767EC46B10ECEC1B6B6DB8D77B83C70CFE0B4 "点击放大")
+1. 查看Hilog日志和HCI日志，蓝牙正常连接。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/C27s5RLNQDaMpJ17J9_REg/zh-cn_image_0000002801602883.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57DE2ED95615C7FA866450D4AFFB54B78E2E4CF8A273BBC75246086D88AD505 "点击放大")
 
 2. Hilog日志中搜索发现服务关键字，发现服务启动10秒后显示超时，查看HCI日志，发现服务流程持续近20秒，耗时过长且远超应用层10秒的阈值，进一步分析本端发包迅速，接收对端数据包越耗时1秒，时间较长：
 
@@ -187,7 +187,7 @@
        198l:~WorkerThread:65 WorkerThread enter destruction
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ane4123QQy6qEPsUHPJWFg/zh-cn_image_0000002801602885.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A295B729833BB0B7248288D970E1E308AEA92FCD79B0245B14F34674E9197D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Ane4123QQy6qEPsUHPJWFg/zh-cn_image_0000002801602885.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B12C225691EE131969DDF6ED6AA7E6210519EA7B225D53D6B36EE6F3C733D7 "点击放大")
 
 **案例三（蓝牙无法连接设备）：**
 

@@ -6,7 +6,7 @@
 
 用于半模态弹窗中使用导航组件场景。通过设置[HdsNavigationTitleMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#hdsnavigationtitlemode)为MODAL可以实现标题栏半模态样式及动态模糊。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/pl9LGGm2Qre7MYy51Nc5Lw/zh-cn_image_0000002805985700.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CE2FEFFFE94BCD2E0C1C64993042E8B0BC009E6428CB46870E26ABAB15B7ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2oitNylHSTmu3LeuZ8LAIQ/zh-cn_image_0000002838524073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=B376C1A21F1841E8A4392A5810CFB99583E9EA31A9D245045DE2378D8B410CE9)
 
 ## 开发步骤
 

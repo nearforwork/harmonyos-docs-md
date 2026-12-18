@@ -8,7 +8,7 @@
 
 **图 1** 新建Napi模块
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nGXkuKUVQ-GZWX7bbGgnow/zh-cn_image_0000002834466637.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=99F32EEDE842C20FCED71CAF0D6F7A093AB6BDF03AD0CED5A7B170C099347919)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/li2PdeXwToCBgWViFvvqpA/zh-cn_image_0000002810525416.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E67CABAEEFC5ED0EE254874144267A5BD35B8EFE5A005908740A3095CDF21D)
 
 ## 场景案例
 
@@ -155,7 +155,7 @@ ArrayBuffer是一种用于表示通用的、固定长度的原始二进制数据
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/8a9hzgrSRnmp7B52KhBU6A/zh-cn_image_0000002806146884.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3536C264CC913D3EF04B21297F0BEDC7EA58B41679F9CADD3AC42A8B36463C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DDd0VqJ0RHC9KedOtSyMsg/zh-cn_image_0000002838485349.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A6C6D88A6E28E0CD7E13DF63C59E0D963F4A665A05D13179FB9E1E7EF96E0E5)
 
 ### object类型数据交互
 
@@ -257,7 +257,7 @@ Object类是所有其他类型的基类。在C++侧接收该类型参数时一�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/2b10Ggt8TEqnwtwrSBxr1w/zh-cn_image_0000002834386645.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9660DAAA728D7A949D82AA824A47BF08FFA2EA671DF9103CA48787BC89CE7A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/WWgdlOgLSwqmr4yBUEykHg/zh-cn_image_0000002810365422.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C031D5EC481FA773FD1EDF1C0395D4DEA8782A720F1446B4F4C039D078BEE4)
 
 ### hashMap类型数据交互
 
@@ -404,7 +404,7 @@ hashMap是一种基于哈希表的Map接口实现的数据结构。在C++侧接�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/OOm2iPkNQ1eqCDrwx0GWcw/zh-cn_image_0000002805986956.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BAE212A000B1C73E16388AE72B7779C9F2C5D8756ABFAA37466DFDB03CEB1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/MOndaPODSfiebORuP1mEFA/zh-cn_image_0000002838525321.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=28F578F692F22BAAF6B35BDB6273B6FDE1884E2DB44607C9C5E6B0F7990C1D72)
 
 ### pixelMap类型数据交互
 
@@ -518,7 +518,7 @@ PixelMap是一种用于显示图像的数据结构。在C++侧接收该类型参
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/l3ml0zhFRXOZGaJfDdDHyQ/zh-cn_image_0000002834466639.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE9B194921A581B70D36E62FA66625C013996A830F96083C1EA041664E49AC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/7wm6BuDUTC6JcTbbDMkx-Q/zh-cn_image_0000002810525418.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=9166EED492950797464A871FBC29B4C8BD12931F7BE6DC0448080C2671146523)
 
 ### class类型数据，ArkTS传递至C++
 
@@ -617,7 +617,7 @@ ArkTS语言中，class（类）是用于定义对象的模板，并拥有特有�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ENbIhkTdTUq3aQKb0tQE0w/zh-cn_image_0000002806146886.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=02CB4B74C37CD03EFFB01589D3E1D4774DAE155D20CC77D6948239F6CBDE0021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xLvfsoG4SBCM6bJtidPfLw/zh-cn_image_0000002838485351.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C85704CC1E3A9B59641C2B3B1530ECE9671E14F61DA9DE234D18DB1994E463C)
 
 ### class类型数据，C++传递至ArkTS
 
@@ -817,7 +817,7 @@ ArkTS语言中，class（类）是用于定义对象的模板，并拥有特有�
 
 **实现效果**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/R9sZW1SLRI-BeXfMS0rd_g/zh-cn_image_0000002834386647.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1AE88FC0D8D1545C4726B1060F3958FEB62949B1610D7B270C6B99A1A4BABC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/7lpW9fkJQMyfoikBWankQw/zh-cn_image_0000002810365424.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA41B9ECBBE7217C62FF6D57D4C189C6457C09D62664268DC4A2763F5B975926)
 
 ## 示例代码
 

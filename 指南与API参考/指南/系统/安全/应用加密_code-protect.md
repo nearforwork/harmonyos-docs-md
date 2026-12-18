@@ -8,7 +8,7 @@
 
 为了保护应用代码安全，保护开发者的核心资产，HarmonyOS提供了端到端的应用代码保护机制，该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GkPptnEpQJmxCDDX3RaZSw/zh-cn_image_0000002805985738.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E74FA2481FDC70B3DBDD90FD1D5EA2531CD499A06B3AAC55A6EA77FD839F27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4S_1aKGERXmywf6fBe7zng/zh-cn_image_0000002838524111.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3CE2F54C04F5C85BACBBE1777BE5B62B9585B36CC25F926A4252E7C98F1E34)
 
 开发者向应用市场提交上架申请，上传应用包后可[选择是否加密](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-choose-pkg-0000002278981434)。
 
@@ -65,7 +65,7 @@
   A1：应用加密特性可以有效提高应用代码文件逆向分析的难度，但应用代码防逆向是一个持续攻防对抗的过程，如对代码文件保护有更高的要求，需要结合其他安全加固措施，进一步提高逆向分析应用的难度。比如使能混淆能力、使能三方安全加固能力等。
 * **Q2：如果不使用代码加密能力，还能采取什么手段来保护应用代码资产？**
 
-  A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design#section24320461547)。
+  A2：使能混淆能力、使能三方安全加固能力等，请参考[应用资产保护设计-保护应用代码场景](https://developer.huawei.com/consumer/cn/doc/doccenter-architecture/bpta-app-asset-protection-design#保护应用代码场景)。
 * **Q3：代码加密会对应用包产生什么影响？**
 
   A3：加密后的应用在程序启动和运行过程中可能会小幅度增加性能开销；加密后的应用相比于不加密的应用体积更大，可能会小幅度增加下载和安装时间。

@@ -9,7 +9,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/2YrxRBK1Sfi26f4fACI-2Q/zh-cn_image_0000002834466095.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD9215307940FF1E4419082A74F26CAA33935C32E1F55014CB13E8D7DC73274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NgXgxSIuSUO0ozGKvSVJ-w/zh-cn_image_0000002810524878.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=45618DB1C89580C9C64C0A0D092FD86456C4BB9B22C3651BE55C1FE05E94AE15)
 
 1. 发送端游戏调用以下接口注册监听。
 
@@ -128,7 +128,7 @@ function registerCallback() {
 }
 
 function connectNotifyCallBack(callback: gameNearbyTransfer.ConnectNotification) {
-  // 连接状态回调，接收端收到建链成功回调后，在此处调用sendPackageInfo接口发送自身文件信息，如版本信息、包信息
+  // 连接状态回调，发送端收到建链成功回调后，在此处调用sendPackageInfo接口发送自身文件信息，如版本信息、包信息
   hilog.info(0x0000, 'nearby', `connectNotify. State: ${callback.connectState}`);
 }
 

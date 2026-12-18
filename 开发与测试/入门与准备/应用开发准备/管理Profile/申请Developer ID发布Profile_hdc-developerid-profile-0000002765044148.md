@@ -20,10 +20,10 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > Profile"，进入"Profile"页面，点击右上角"添加"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/d9JWW8ImRKG6PqAB9PzI1A/zh-cn_image_0000002789796090.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=68A4CD43B886C0AD97E16FA038807DB65EF209AC66FD139F2AB079E5A9C71C2A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/d9JWW8ImRKG6PqAB9PzI1A/zh-cn_image_0000002789796090.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=517D5709A30A94716B2E3C6C4A65E1ACA085225F512AC59F5D1A9D81F3C15351)
 3. 在"添加Profile"页面，填写应用名称、Profile名称等必填信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rOZ3SuUCRd6MHjopk2U5gg/zh-cn_image_0000002789635612.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBCA88B23A89CF990D8C4661E119A6FB832243E301074E26D3282732D4A83C8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rOZ3SuUCRd6MHjopk2U5gg/zh-cn_image_0000002789635612.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=67766C36EBD1C968FAF54AA8C8905A26BBF1D3C8DD510300BF49BC88B0B91A57)
 
    |参数|说明|
    |:--------|:----------------------------------------------------------|
@@ -35,19 +35,19 @@
 
 4. （可选）如果您之前为应用/元服务申请并获取了ACL权限，还需将权限添加至Profile内，才能真正使用权限。若不涉及使用ACL权限，可忽略此步骤。 选择应用名称后，"添加Profile"页面下方将显示"申请权限"栏，选中"受限ACL权限（HarmonyOS API9及以上）"选项，应用获取的所有ACL权限都将被添加至Profile内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MiJXq61YSYm7pbh0L0aKWg/zh-cn_image_0000002789635604.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B746E4FE462890635FD83C9A9B387B674B9B67C83BF2C2DBA2EAB863460CC1AE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/MiJXq61YSYm7pbh0L0aKWg/zh-cn_image_0000002789635604.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=95163614C08BC50CC7AC711C59398A8EA417040A04739343C9B3B4FDDD3859CD)
 
    点击"查看"，可在弹出的"选择受限ACL权限"窗口查看当前应用/元服务已获取的ACL权限。 说明
    >
    > 若应用/元服务尚未获取任何ACL权限、或者您想增加更多ACL权限，可点击界面下方的"去申请"，前往"ACL权限"页面申请获取，具体操作请参见[申请ACL权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138)。获取ACL权限后，再参考本文档添加最新权限到Profile内。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OzadIh9-RteClH5fecPS8w/zh-cn_image_0000002789795538.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA32BF32D31FA2A1D39B7194957DFAB32E9CD51736FEC3C9BE5DCB104E3B83A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OzadIh9-RteClH5fecPS8w/zh-cn_image_0000002789795538.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE366B67256BF1F55A08CBFA5BE95F23A210A53F1ACB54E84E0EE04E3CDF86A "单击放大")
 5. 点击右上角"添加"。 说明
    > * Profile申请成功即为"生效"状态。若Profile状态变为"失效"或"已吊销"，表示当前Profile已不可用，您需要重新申请Profile。
    * 如果该应用的支持设备里包含PC，则Developer ID发布Profile成功。"Profile"页面展示Profile名称、状态、类型等信息。点击"下载"，将生成的Profile保存至本地，供后续发布签名使用。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/02XXR9khQ8SXFbyRPIZ-rA/zh-cn_image_0000002792744344.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81EADA4E735B295412BA5AECD1A7A278CBD77807B131D34DC87F8A3B3C7DD0B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/02XXR9khQ8SXFbyRPIZ-rA/zh-cn_image_0000002792744344.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=751423341C012111AF8E8D8053BD7E0B837D283BFF0C06D0F1CA3EFF8C4C8A16)
    * 如果该应用的支持设备里不包含PC，会弹出下图中提示框。点击"确认"后，Developer ID发布Profile可以申请成功，但无法使用，建议您选择包含PC设备的应用申请Profile。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/AS-InWeWRpuIxOWc2jlNWw/zh-cn_image_0000002789795532.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CE85FEE6819A7D1974DC6B1883410796F5B8F38EED78BB48D56F1C8F650A688 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/AS-InWeWRpuIxOWc2jlNWw/zh-cn_image_0000002789795532.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBC6189D1F526E6F7FA0F8E83925ABE08F9EDE44CB202CFE7E565397B8A7DD9 "单击放大")
 

@@ -373,7 +373,7 @@ struct MarqueeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/N-WuEOk0RtS4jpfq-qn0cA/zh-cn_image_0000002806147510.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD98672694A254B09347B7ED50DFFDDD4DAE5B2E06B21ACACE5A90C5E2F9011)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/h3HVh8ksR3GI0a10KZyMiA/zh-cn_image_0000002838485967.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=367002D46673CED6E1BE8E1B12D557F8E0C6167B2F90CB9AD199E4E9EEB43FDE)
 
 ### 示例2（设置跑马灯停止回调）
 
@@ -452,5 +452,5 @@ struct MarqueeStop4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/skQM7BF9S-WCFloMGn5f7g/zh-cn_image_0000002834387267.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C34BBCFFD836454D48C6C4DB7C7315E51562E985267694CF816C8788966137)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/dbBFGl7GSCmGNOL8axB9Hw/zh-cn_image_0000002810366040.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A39B9FF840DC8DACD92D235AB5D3C39C9241D8FFEB32A17C14E02A54D1C321)
 

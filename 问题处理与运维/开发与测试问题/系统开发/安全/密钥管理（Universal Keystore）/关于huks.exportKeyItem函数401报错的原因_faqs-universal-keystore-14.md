@@ -125,11 +125,11 @@ huks.exportKeyItem导出密钥时，总是报401，Invalid parameters.部分代�
 
   使用SM4和AES的报错截图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/JwBMLa3AR7GaU-q3cLzrwg/zh-cn_image_0000002658969105.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=33FB522074D30BAAAB3D53927F4170F886EA4B2C8FAD8CA645EC2DB7C32B9580 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/JwBMLa3AR7GaU-q3cLzrwg/zh-cn_image_0000002658969105.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6F6D3C2D107EECF11BC88EFD685A38DAC41FAC28C2160E1EC97E3F6D5C092E "点击放大")
 
   使用RSA算法输出正常：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8Hm3-6euTGK66QkMkdp39A/zh-cn_image_0000002658849155.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A89E461EDD619630E0AC90BEA30A0BE05E257992173AE026CE30EE87036C30 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8Hm3-6euTGK66QkMkdp39A/zh-cn_image_0000002658849155.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9FAB09C466E31F3AC1E9DCDCEAB1CE49081B5C6E7BC9008681007C7988E563 "点击放大")
 
 ## 解决方案
 

@@ -86,5 +86,5 @@ struct RichEditorExample {
 
 效果图为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/M5cs2fNiRsSsQ8IplCRKLg/zh-cn_image_0000002670073033.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=C24A35B9718E2E91C10417A742F0D669DDC3535B5F90E06F0736D14948171283 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/M5cs2fNiRsSsQ8IplCRKLg/zh-cn_image_0000002670073033.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1B076B0ED3917E0C58DEC7F46F9FC68501D82DAA63DF5D1B4FEFE634185F0F9 "点击放大")
 

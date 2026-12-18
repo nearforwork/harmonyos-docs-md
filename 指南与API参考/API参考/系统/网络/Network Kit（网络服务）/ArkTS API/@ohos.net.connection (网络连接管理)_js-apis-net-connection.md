@@ -26,7 +26,7 @@ createNetConnection(netSpecifier?: NetSpecifier, timeout?: number): NetConnectio
 创建一个NetConnection对象，可用于监听网络状态。[netSpecifier](#netspecifier)表示需要监听网络的网络特征；timeout是超时时间（单位：毫秒)；netSpecifier是timeout的必要条件，两者都没有则表示关注默认网络。
 > 说明
 >
-> 若需要监听网络状态，创建一个NetConnection对象后，还需调用[register](#register)注册指定网络状态变化的通知。
+> 若需要监听网络状态，创建一个NetConnection对象后，还需调用[register()](#register)注册指定网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -85,7 +85,7 @@ getDefaultNet(callback: AsyncCallback<NetHandle>): void
 >
 > * 一般情况下优先级为：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
 >
-> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](#connectiongetnetcapabilities)继续查询更多网络信息。
+> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -140,7 +140,7 @@ getDefaultNet(): Promise<NetHandle>
 >
 > * 一般情况下，优先级：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
 >
-> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](#connectiongetnetcapabilities)继续查询更多网络信息。
+> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -189,7 +189,7 @@ getDefaultNetSync(): NetHandle
 >
 > * 一般情况下，优先级：以太网（PC）|蓝牙（手表）> WIFI > 蜂窝，特殊情况以实际返回结果为准。
 >
-> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities](#connectiongetnetcapabilities)继续查询更多网络信息。
+> * [NetHandle](#nethandle)为网络唯一标识，当无网络可用时，返回0。其可用于[getNetCapabilities()](#connectiongetnetcapabilities)继续查询更多网络信息。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -293,7 +293,7 @@ getDefaultHttpProxy(callback: AsyncCallback<HttpProxy>): void
 > 说明
 >
 > * 如果设置了全局代理，则返回全局代理配置信息。
-> * 如果进程使用[setAppNet](#connectionsetappnet9)绑定到指定[NetHandle](#nethandle)对应的网络，则返回[NetHandle](#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
+> * 如果进程使用[setAppNet()](#connectionsetappnet9)绑定到指定[NetHandle](#nethandle)对应的网络，则返回[NetHandle](#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -337,7 +337,7 @@ getDefaultHttpProxy(): Promise<HttpProxy>
 > 说明
 >
 > * 如果设置了全局代理，则返回全局代理配置信息。
-> * 如果进程使用[setAppNet](#connectionsetappnet9)绑定到指定[NetHandle](#nethandle)对应的网络，则返回[NetHandle](#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
+> * 如果进程使用[setAppNet()](#connectionsetappnet9)绑定到指定[NetHandle](#nethandle)对应的网络，则返回[NetHandle](#nethandle)对应网络的代理配置信息。在其它情况下，将返回默认网络的代理配置信息。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -504,7 +504,7 @@ setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void
 >
 > 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
 >
-> 如需解除App和指定网络的绑定关系，可以调用[setAppNet](#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
+> 如需解除App和指定网络的绑定关系，可以调用[setAppNet()](#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
 
 ```ts
 connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
@@ -604,7 +604,7 @@ setAppNet(netHandle: NetHandle): Promise<void>
 >
 > 当应用不再使用该网络或者该网络不可用时，需要解除App和指定网络的绑定关系，以免导致应用无法上网。
 >
-> 如需解除App和指定网络的绑定关系，可以调用[setAppNet](#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
+> 如需解除App和指定网络的绑定关系，可以调用[setAppNet()](#connectionsetappnet9)，并传入一个netId = 0的NetHandle对象，参考以下示例。
 
 ```ts
 connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
@@ -1247,7 +1247,7 @@ let isMetered = connection.isDefaultNetMeteredSync();
 
 hasDefaultNet(callback: AsyncCallback<boolean>): void
 
-获取当前是否有可用网络，使用callback异步回调。如果有可用网络，可以使用[getDefaultNet](#connectiongetdefaultnet)获取默认网络句柄。
+获取当前是否有可用网络，使用callback异步回调。如果有可用网络，可以使用[getDefaultNet()](#connectiongetdefaultnet)获取默认网络句柄。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -1288,7 +1288,7 @@ connection.hasDefaultNet((error: BusinessError, data: boolean) => {
 
 hasDefaultNet(): Promise<boolean>
 
-获取当前是否有可用网络。使用Promise异步回调。如果有可用网络，可以使用[getDefaultNet](#connectiongetdefaultnet)获取默认网络句柄。
+获取当前是否有可用网络。使用Promise异步回调。如果有可用网络，可以使用[getDefaultNet()](#connectiongetdefaultnet)获取默认网络句柄。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -1732,11 +1732,11 @@ addCustomDnsRule(host: string, ip: Array<string>, callback: AsyncCallback<void>)
 为当前应用程序添加自定义host和对应的IP地址的映射。使用callback异步回调。
 > 说明
 >
-> 不需要时可调用[removeCustomDnsRule](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
+> 不需要时可调用[removeCustomDnsRule()](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules()](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
 >
 > 调用本接口添加自定义DNS规则后可持续生效，无需重复添加同一条规则。不需要时可按照上述方法删除。
 >
-> **网络切换说明：** 当设备从Wi-Fi网络切换至蜂窝数据网络时，配置过自定义DNS规则的应用可能出现无法访问目标系统或服务的情况。此时可开启后关闭飞行模式，或调用[clearCustomDnsRules](#connectionclearcustomdnsrules11)清除当前应用程序的自定义DNS规则后重试。
+> **网络切换说明：** 当设备从Wi-Fi网络切换至蜂窝数据网络时，配置过自定义DNS规则的应用可能出现无法访问目标系统或服务的情况。此时可开启后关闭飞行模式，或调用[clearCustomDnsRules()](#connectionclearcustomdnsrules11)清除当前应用程序的自定义DNS规则后重试。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1788,7 +1788,7 @@ addCustomDnsRule(host: string, ip: Array<string>): Promise<void>
 为当前应用程序添加自定义host和对应的IP地址的映射。使用Promise异步回调。
 > 说明
 >
-> 不需要时可调用[removeCustomDnsRule](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
+> 不需要时可调用[removeCustomDnsRule()](#connectionremovecustomdnsrule11)删除某一条自定义规则或调用[clearCustomDnsRules()](#connectionclearcustomdnsrules11)删除当前应用程序的所有的自定义DNS规则 。
 >
 > 调用本接口添加自定义DNS规则后可持续生效，无需重复添加同一条规则。不需要时可按照上述方法删除。
 
@@ -1847,7 +1847,7 @@ removeCustomDnsRule(host: string, callback: AsyncCallback<void>): void
 >
 > 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
 >
-> 可调用[addCustomDnsRule](#connectionaddcustomdnsrule11)添加自定义规则。
+> 可调用[addCustomDnsRule()](#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1900,7 +1900,7 @@ removeCustomDnsRule(host: string): Promise<void>
 >
 > 删除前需确认当前无线程正在使用该自定义规则，以避免冲突。
 >
-> 可调用[addCustomDnsRule](#connectionaddcustomdnsrule11)添加自定义规则。
+> 可调用[addCustomDnsRule()](#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1958,7 +1958,7 @@ clearCustomDnsRules(callback: AsyncCallback<void>): void
 >
 > 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
 >
-> 可调用[addCustomDnsRule](#connectionaddcustomdnsrule11)添加自定义规则。
+> 可调用[addCustomDnsRule()](#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -2008,7 +2008,7 @@ clearCustomDnsRules(): Promise<void>
 >
 > 删除前需确认当前无线程正在使用当前存在的自定义规则，以避免冲突。
 >
-> 可调用[addCustomDnsRule](#connectionaddcustomdnsrule11)添加自定义规则。
+> 可调用[addCustomDnsRule()](#connectionaddcustomdnsrule11)添加自定义规则。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -2050,7 +2050,7 @@ connection.clearCustomDnsRules().then(() => {
 
 setPacFileUrl(pacFileUrl: string): void
 
-设置PAC脚本（Proxy Auto-Configuration Script，代理自动配置脚本）的URL地址，并启动PAC代理能力，比如：http://127.0.0.1:21998/PacProxyScript.pac。可通过调用[findProxyForUrl](#connectionfindproxyforurl20)解析URL地址来获取代理信息。
+设置PAC脚本（Proxy Auto-Configuration Script，代理自动配置脚本）的URL地址，并启动PAC代理能力，比如：http://127.0.0.1:21998/PacProxyScript.pac。可通过调用[findProxyForUrl()](#connectionfindproxyforurl20)解析URL地址来获取代理信息。
 > 注意
 >
 > 1. 本接口当前在PC/2in1^20+^、Phone^23+^、Tablet^23+^、TV^23+^设备上支持解析脚本并启用PAC代理能力，Wearable设备类型上只保存脚本地址，不会启用PAC代理能力。
@@ -2127,11 +2127,11 @@ findProxyForUrl(url: string): string
 通过设置的PAC脚本，解析指定的URL代理地址，返回对应的PAC代理信息。
 > 说明
 >
-> 1. 可通过 [setPacFileUrl](#connectionsetpacfileurl20) 或 [setPacUrl](#connectionsetpacurl15) 设置PAC脚本。
+> 1. 可通过 [setPacFileUrl()](#connectionsetpacfileurl20) 或 [setPacUrl()](#connectionsetpacurl15) 设置PAC脚本。
 >
 > 2. 如果调用本接口前未设置PAC脚本，则返回空字符串。
 >
-> 3. 由于[setPacFileUrl](#connectionsetpacfileurl20)接口支持PC/2in1^20+^、Phone^23+^、Tablet^23+^、TV^23+^设备解析脚本并启用PAC代理能力，因此本接口支持以上设备获取PAC代理信息。 Wearable设备调用本接口功能不生效，返回空字串。
+> 3. 由于[setPacFileUrl()](#connectionsetpacfileurl20)接口支持PC/2in1^20+^、Phone^23+^、Tablet^23+^、TV^23+^设备解析脚本并启用PAC代理能力，因此本接口支持以上设备获取PAC代理信息。 Wearable设备调用本接口功能不生效，返回空字串。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -2165,7 +2165,7 @@ setPacUrl(pacUrl: string): void
 设置系统级代理自动配置（Proxy Auto Config，PAC）脚本地址。
 > 说明
 >
-> 只支持设置脚本地址，不支持解析和启用代理功能，如需设置脚本并启用代理，则可调用[setPacFileUrl](#connectionsetpacfileurl20)接口。
+> 只支持设置脚本地址，不支持解析和启用代理功能，如需设置脚本并启用代理，则可调用[setPacFileUrl()](#connectionsetpacfileurl20)接口。
 
 **需要权限**：ohos.permission.SET_PAC_URL
 
@@ -2898,7 +2898,7 @@ refreshGlobalHttpProxy(): Promise<HttpProxy>
 通知系统重新认证全局代理。
 > 说明
 >
-> 若当前未配置全局代理或代理配置信息有误（例如未正确配置username和password），则会抛出2100003错误码。可通过[getDefaultHttpProxy](#connectiongetdefaulthttpproxy10)接口查询当前代理配置信息。
+> 若当前未配置全局代理或代理配置信息有误（例如未正确配置username和password），则会抛出2100003错误码。可通过[getDefaultHttpProxy()](#connectiongetdefaulthttpproxy10)接口查询当前代理配置信息。
 
 **起始版本**：26.0.0
 
@@ -2961,7 +2961,7 @@ register(callback: AsyncCallback<void>): void
 订阅指定网络状态变化的通知。如需监听特定事件，确保调用on监听事件后再调用register进行注册。
 > 注意
 >
-> 使用完register接口后需要及时调用[unregister](#unregister)取消注册。
+> 使用完register接口后需要及时调用[unregister()](#unregister)取消注册。
 
 **需要权限**：ohos.permission.GET_NETWORK_INFO
 
@@ -3048,7 +3048,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netAvailable', callback: Callback<NetHandle>): void
 
-订阅网络可用事件。此接口需在调用[register](#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister](#unregister)取消订阅默认的网络状态变化通知。
+订阅网络可用事件。此接口需在调用[register()](#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister()](#unregister)取消订阅默认的网络状态变化通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3092,7 +3092,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netBlockStatusChange', callback: Callback<NetBlockStatusInfo>): void
 
-订阅网络阻塞状态事件。此接口需要在调用[register](#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister](#unregister)取消订阅默认的网络状态变化通知。
+订阅网络阻塞状态事件。此接口需要在调用[register()](#register)接口之前调用。若无需接收网络状态变化的回调通知，应使用[unregister()](#unregister)取消订阅默认的网络状态变化通知。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -3134,7 +3134,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netCapabilitiesChange', callback: Callback<NetCapabilityInfo>): void
 
-订阅网络能力变化事件。此接口要在[register](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](#unregister)取消订阅默认网络状态变化的通知。
+订阅网络能力变化事件。此接口要在[register()](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3178,7 +3178,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netConnectionPropertiesChange', callback: Callback<NetConnectionPropertyInfo>): void
 
-订阅网络连接信息变化事件。此接口要在[register](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](#unregister)取消订阅默认网络状态变化的通知。
+订阅网络连接信息变化事件。此接口要在[register()](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](#unregister)取消订阅默认网络状态变化的通知。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -3220,7 +3220,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netLost', callback: Callback<NetHandle>): void
 
-订阅网络丢失事件。此接口要在[register](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](#unregister)取消订阅默认网络状态变化的通知。
+订阅网络丢失事件。此接口要在[register()](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3264,7 +3264,7 @@ netCon.unregister((error: BusinessError) => {
 
 on(type: 'netUnavailable', callback: Callback<void>): void
 
-订阅网络不可用事件。此接口要在[register](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister](#unregister)取消订阅默认网络状态变化的通知。
+订阅网络不可用事件。此接口要在[register()](#register)接口调用前调用，不需要网络状态变化回调通知时，使用[unregister()](#unregister)取消订阅默认网络状态变化的通知。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3308,7 +3308,7 @@ netCon.unregister((error: BusinessError) => {
 
 网络句柄。
 
-在调用NetHandle的方法之前，需要先获取NetHandle对象。例如可通过[getDefaultNet](#connectiongetdefaultnet)获取系统当前默认网络的网络句柄。
+在调用NetHandle的方法之前，需要先获取NetHandle对象。例如可通过[getDefaultNet()](#connectiongetdefaultnet)获取系统当前默认网络的网络句柄。
 
 **系统能力**：SystemCapability.Communication.NetManager.Core
 
@@ -4099,7 +4099,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 type HttpRequest = http.HttpRequest
 
-定义一个HTTP请求，可以通过[http.createHttp](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httpcreatehttp)创建。
+定义一个HTTP请求，可以通过[http.createHttp()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httpcreatehttp)创建。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -4115,7 +4115,7 @@ type HttpRequest = http.HttpRequest
 
 type TCPSocket = socket.TCPSocket
 
-定义一个TCPSocket对象，可以通过[socket.constructTCPSocketInstance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#socketconstructtcpsocketinstance)创建。
+定义一个TCPSocket对象，可以通过[socket.constructTCPSocketInstance()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#socketconstructtcpsocketinstance)创建。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -4129,7 +4129,7 @@ type TCPSocket = socket.TCPSocket
 
 type UDPSocket = socket.UDPSocket
 
-定义一个UDPSocket对象，可以通过[socket.constructUDPSocketInstance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#socketconstructudpsocketinstance)创建。
+定义一个UDPSocket对象，可以通过[socket.constructUDPSocketInstance()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#socketconstructudpsocketinstance)创建。
 
 **系统能力**：SystemCapability.Communication.NetStack
 
@@ -4264,7 +4264,7 @@ UDP端口状态信息。
 **系统能力：** SystemCapability.Communication.NetManager.Core
 
 |名称|类型|只读|可选|说明|
-|:-------|:-------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:-------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------|
 |lossRate|number|否|否|丢包率，取值范围[0, 100]。例如，100表示100%丢包，50表示50%丢包。|
-|rtt|number[]|否|否|往返时间（RTT），单位为毫秒。对目的主机发送多个探测报文，探测报文数量由[queryProbeResult](#connectionqueryproberesult)接口中duration参数决定。数组元素依次为这些探测报文RTT中最小值、平均值、最大值、标准差。|
+|rtt|number[]|否|否|往返时间（RTT），单位为毫秒。对目的主机发送多个探测报文，探测报文数量由[queryProbeResult()](#connectionqueryproberesult)接口中duration参数决定。数组元素依次为这些探测报文RTT中最小值、平均值、最大值、标准差。|
 

@@ -4,7 +4,7 @@
 
 **A**：HSP生成的.d.ts声明文件缺少类型注解，因为原始文件中未注明类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XVmh2aZQSP6CJYnPp8NKEw/zh-cn_image_0000002772860978.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A9464CA18396A5868ED6E16A15FE1D97126069A11A81B9752D5FC310BACE9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XVmh2aZQSP6CJYnPp8NKEw/zh-cn_image_0000002772860978.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FAEDA17B041A3C1851CD501F729B085BFAD67BA67A2EB4098CE38D3705213CB "点击放大")
 
 在报错位置添加类型注解。
 

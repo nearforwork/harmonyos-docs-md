@@ -8,7 +8,7 @@
 
 **图1** 项目工程结构示意图（以实际为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/cpzpZefdRd2NGfoTViOtyw/zh-cn_image_0000002805984456.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3615E9158733CF79B1B9139ECEEBBEE6F25A490F84663E040056532DAE58813)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/SX7ZpXzjS1GKfhQNRpaifg/zh-cn_image_0000002810362930.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=4330977FBCEFC08709C3FB2530C006BC79DAF6491A2FA483D76BF8DB69B37504)
 > 说明
 >
 > * AppScope目录由DevEco Studio自动生成，该目录名称更改会导致当前目录下配置文件和资源加载失败，导致编译报错问题，因此该目录名称请勿修改。
@@ -29,7 +29,7 @@
 
 **图2** 开发态与编译态的工程结构视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/YAoUpc9mTIqgpRoyNcehvg/zh-cn_image_0000002834464143.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=97527841FB58A904D888EA19EE346C7B205DFB13CD8D3A42590631612E1A50AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/XM0Ufqh7RNuLdyf8YryqEw/zh-cn_image_0000002838522829.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2236D232FF81088A78FABBC6DBCA0E7A57D34FB4DAA53C544046B47EDBE56D)
 
 从开发态到编译态，Module文件变更如下：
 
@@ -49,5 +49,5 @@
 
 **图3** 编译发布与上架部署流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/SCJlZS7ZTXWoFZ6icHEKvg/zh-cn_image_0000002806144390.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA627B03CAEF35CEDAFD76F266CB5D31B98F1110A881EFE68408B6806D8535B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/OVW6XIsBQUO1pFqcHv4ytA/zh-cn_image_0000002810522924.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A250B5C93DD2AFCD7C3E5C45271190E3CD48058AE9976A8B0DE420C8063564)
 

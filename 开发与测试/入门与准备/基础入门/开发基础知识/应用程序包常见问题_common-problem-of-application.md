@@ -32,7 +32,7 @@ hdc shell
 bm dump -n com.example.myapplication | grep fingerprint
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/8AwKjqOvRVeYaGQ-aDFHsg/zh-cn_image_0000002806144404.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40E69E8A934528336A7BE8723A2D6F4DFB900BDBEFFAF6F24305B27F8B2B801)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/CAbaxfROR06uYA8oOMHM0A/zh-cn_image_0000002810522938.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ACCA1B56CB44E435B8FC499CDFD418296699C3443D40E36C5EA072710B88336)
 
 * 通过.cer证书文件获取，可以参考[APP备案FAQ](https://developer.huawei.com/consumer/cn/doc/app/50130)中HarmonyOS应用/元服务如何获取公钥和签名信息，指纹信息使用哈希算法SHA-1生成。
 
@@ -77,7 +77,7 @@ hdc shell
 bm dump -n com.example.myapplication | grep appIdentifier
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GjhDYtIXQa-Y_KpusG2kVg/zh-cn_image_0000002834384163.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=310D3DDB4B98EE4A2B2960AC9A5133D0B109C1103063FDD39A708F7270BFA1ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/MkT0VaRERfeCqMH7nfso0A/zh-cn_image_0000002838482873.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA341BB9146755F31271577D2A834C92E2E1ED990FBBF307A9CEFF3535C6697)
 > 说明
 >
 > 若因签名文件较旧等原因导致appIdentifier为空，可使用[appId](#什么是appid)作为应用的唯一标识。
@@ -116,7 +116,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep '"appId":'
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/xc-E7jkcQJ-AjMfkORpXag/zh-cn_image_0000002805984472.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6FCB56691A9B809C4C798F874F68BF6E41F7B1BBEF2081F9BDA310F88C6D66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/sqgMdeLDQjGa2ySnPG3JSA/zh-cn_image_0000002810362946.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE1126F973125ED39D9DCCAC9CD6FAA971CD975BB6BD467016B28B5C710D7D2)
 
 ## 应用的uid
 
@@ -134,7 +134,7 @@ hdc shell
 bm dump -n ohos.app.hap.myapplication |grep uid
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/mhF0Y7pASL6zb-CoAvG-7A/zh-cn_image_0000002834464159.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=38BCF653E5920D6EB891AF1FFFC50C73D696D4F130E1F6C4272491D78F3E69AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/jSelOohxRbuM4gvBZ6tNhQ/zh-cn_image_0000002838522845.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D8CD6AC0EE721963A79DCFA4C574535AE889BBFC9AEF46EC16217D75EE1F6D)
 
 * 可以调用[bundleManager.getBundleInfoForSelf](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager#bundlemanagergetbundleinfoforself)获取自身的BundleInfo应用包信息，示例代码可以参考[如何获取应用信息中的appId](#如何获取应用信息中的appid)，取值方式为bundleInfo.appInfo.uid。
 
@@ -146,7 +146,7 @@ HSP模块和HAR模块被调用时，主要的区别在Module2（HSP/HAR）模块
 
    如图所示，编译构建后，HAR模块被打包到各个模块之中，所以其入口模块仍然是HAP模块，napi_load_module_with_info中第2个参数的模块名称要填HAP模块中oh-package.json5中定义的依赖HAR的名称，而不是HAR模块的实际名称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/CcGQmFgETJS3dUxTN7psiQ/zh-cn_image_0000002806144406.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B6A3908744C707A7C47DAE6C67AA70B1077DCEB091DBF9632499DB4801F41D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/QoLvW57VSAqDckLOJGD1ag/zh-cn_image_0000002810522940.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=626619485B8EC03976C84A54A7CD3AB6E4E0ECB447C327D6B5CBFD1237C35BF9)
 2. 被调用模块Module2是HSP
 
    当被调用模块Module2是HSP，HSP是独立的模块，其入口模块就是HSP本模块，所以napi_load_module_with_info第2个参数的模块名就是它自己的模块名。

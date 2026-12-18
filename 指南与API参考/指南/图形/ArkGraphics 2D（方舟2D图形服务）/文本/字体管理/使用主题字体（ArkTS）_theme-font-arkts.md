@@ -8,7 +8,7 @@
 
 **图1** 主题字体的切换和使用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/EpB489yRRjeXk68W2WkBdQ/zh-cn_image_0000002834385841.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB96E7A595D72442227F21CC7C81F7758DB133E04C1BEF455446427534F0A8F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/KmPtewfeQy6-SDJUnGgLaQ/zh-cn_image_0000002810364624.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=2366BF5131EF1BA54988C21B5C4F17227D6D2571CAADC3B0ED187E8107640D5D)
 
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收到字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效。
 
@@ -162,9 +162,9 @@
 
 **图2** 主题字体1的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/xk68F75MSSWAn9itCuQDZw/zh-cn_image_0000002805986152.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=57422186EB4BAF9C2C78195CEBE4B97673735A5781AB3140EDC0AAE31B76E134)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/O4aNA23uReGmjtRkxEHT1g/zh-cn_image_0000002838524521.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F31109FF8B0E873DA24FBD8F32F21283040989C7E17AD48CBDA60DE7BC8EA9)
 
 **图3** 主题字体2的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kAdWJiR_TjiQeNbdKNbLzg/zh-cn_image_0000002834465835.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=A609FA9E3DEE96E1448CB2F7A6EA225DEA089584ACB451C2EEE1936E89B815DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/l3jfIi6USKqdwHyBabjCWw/zh-cn_image_0000002810524620.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF697BC022465EB9596C2F5C0C5C6DE348D04EAC4CAB3F41D955A72F1BFE7FD)
 

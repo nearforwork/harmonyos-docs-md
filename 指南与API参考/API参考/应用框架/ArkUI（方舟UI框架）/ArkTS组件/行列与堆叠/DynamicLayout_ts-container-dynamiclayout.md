@@ -244,7 +244,7 @@ interface Product {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VlhQGRrSR1m241R0r4rknQ/zh-cn_image_0000002834386915.png?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=169423A3EF5387DDA0AC20B0AE45F2D087E723080A5B242DEE044FCBB498DE02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u6SxJL0PQuGnlVVkrwh5kQ/zh-cn_image_0000002810365688.png?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73E87871F773EA0815E0C06744A0DD734CF0F4096EC56FC1ABAEE9FD8C55E01)
 
 ### 示例2（切换布局算法）
 
@@ -366,7 +366,7 @@ struct LayoutSwitchExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8i5DgElFTnaqekigcgIK7g/zh-cn_image_0000002805987224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1454654F6D4F21A81A84AFC0C9C1C4B43A426E6C8897D9CD596D906615036026)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JavB2UyxRsSNRuWxqkPGqw/zh-cn_image_0000002838525587.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A1C27C165CA090C2D03C1373252FE4BC2DFEB1BF87C21163B06281D76A121C)
 
 ### 示例3（修改布局算法属性）
 
@@ -438,5 +438,5 @@ struct PropertyChangeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ABSbbWtNQ1GaBvK2Zu_yaA/zh-cn_image_0000002834466911.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061754Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3DD164A46CDBEC6B3457A44FF11F7DEC59036C2C34537AF85AE333C5CE84A17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/sXwngD_gS7ud5MJ5ayQXzg/zh-cn_image_0000002810525684.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=F39151D7BC7F53BB520BDEE8EEC1F07C04FA5C914DB78DDCC427B11CD7EB3CCE)
 

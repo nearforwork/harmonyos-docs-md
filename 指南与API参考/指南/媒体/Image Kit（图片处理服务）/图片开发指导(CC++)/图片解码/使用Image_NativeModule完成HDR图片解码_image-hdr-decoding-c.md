@@ -71,21 +71,19 @@ target_link_libraries(entry PUBLIC libhilog_ndk.z.so libimage_source.so libpixel
 
 3. 定义HDR图片解码相关类，用于保存ImageSource、PixelMap、Picture和解码结果信息。
 
-   ```C
-   class ImageHdrColorSpaceNative {
-   public:
-       OH_ImageSourceNative *source = nullptr;
-       OH_PixelmapNative *pixelMap = nullptr;
-       OH_PixelmapNative *mainPixelMap = nullptr;
-       OH_PixelmapNative *gainmapPixelMap = nullptr;
-       OH_PixelmapNative *hdrPixelMap = nullptr;
-       OH_Pixelmap_ImageInfo *pixelMapImageInfo = nullptr;
-       OH_PictureNative *picture = nullptr;
-       bool isHdr = false;
-       ImageHdrColorSpaceNative() {}
-       ~ImageHdrColorSpaceNative() {}
-   };
-   ```
+       class ImageHdrColorSpaceNative {
+       public:
+           OH_ImageSourceNative *source = nullptr;
+           OH_PixelmapNative *pixelMap = nullptr;
+           OH_PixelmapNative *mainPixelMap = nullptr;
+           OH_PixelmapNative *gainmapPixelMap = nullptr;
+           OH_PixelmapNative *hdrPixelMap = nullptr;
+           OH_Pixelmap_ImageInfo *pixelMapImageInfo = nullptr;
+           OH_PictureNative *picture = nullptr;
+           bool isHdr = false;
+           ImageHdrColorSpaceNative() {}
+           ~ImageHdrColorSpaceNative() {}
+       };
 
 4. 创建ImageHdrColorSpaceNative实例。
 

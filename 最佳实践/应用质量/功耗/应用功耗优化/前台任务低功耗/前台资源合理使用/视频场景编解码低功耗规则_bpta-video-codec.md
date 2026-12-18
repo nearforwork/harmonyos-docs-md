@@ -23,10 +23,10 @@ OH_AVCodec *videoDecH = OH_VideoDecoder_CreateByMime(OH_AVCODEC_MIMETYPE_VIDEO_H
 
 ## 调测验证
 
-* 方法一：在命令提示符窗口中，输入hdc shell top命令，查看当前系统的top进程的CPU占用率。如果av_codec_service进程的CPU负载率超过 5%，则说明视频硬解码已启用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/x9A_TO3GSue0VsTl25m4Og/zh-cn_image_0000002835387553.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC9E7200258F299577B5C1ADB29639AA0B4DCA06223CC2FD4D0EF614F406D90 "单击放大")
+* 方法一：在命令提示符窗口中，输入hdc shell top命令，查看当前系统的top进程的CPU占用率。如果av_codec_service进程的CPU负载率超过 5%，则说明视频硬解码已启用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/YnyP1PxWT1mxfBDNd4ps0w/zh-cn_image_0000002838671705.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA7A511020C07DDA11BF25A3F9FF28C06B7BBBADF330349215288F644916C8B5 "单击放大")
 
 
 * 方法二：通过DevEco Studio Profiler抓取systrace 具体使用方法请参考[基础耗时：Time分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-time)。通过systrace确认av_codec_service进程的负载，如下图所示。业务频繁唤醒且有实际函数运行，说明视频处于硬解码状态。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Y5FEtnqaQDGIl-_DGq2WhQ/zh-cn_image_0000002835547525.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9402E1E87F49E9B8770C6DCBFFBACE844F1CD42D7862ABE3F9AA5F3CBE470593 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pL8UmQreR76GWGuQWhX7Pg/zh-cn_image_0000002838551687.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=58CD12602403A5B343C336A44F5B7223A3767AF5C3F87BF9A972CAAA10708AAF "单击放大")
 

@@ -10,7 +10,7 @@ EmbeddedUIExtensionAbility需要和[EmbeddedComponent](https://developer.huawei.
 
 **图1** EmbeddedUIExtensionAbility示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/jkkYqpJkRDCFKVmjjYVpUQ/zh-cn_image_0000002806144416.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=73214E716635066E7568AF24B63DB277DA29E92314EA2FD9F6586A49672BD059)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/Qm5ofJMjTYOBaG0dj7KvcQ/zh-cn_image_0000002810522950.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9C74C506E26A46574C6A1762D7F43D18A8240E3269820469886985AC5087A8)
 
 ## 约束限制
 

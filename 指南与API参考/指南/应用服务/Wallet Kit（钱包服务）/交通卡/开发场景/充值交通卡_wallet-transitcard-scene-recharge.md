@@ -6,7 +6,7 @@
 
 交通卡的充值过程分为：卡片展示、生成并支付充值订单和发起充值三个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/p2d4DxFoQTecnBW_b0YoAA/zh-cn_image_0000002805986738.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B2506A6547DE15D8464366DB7D9FA6834F4E3EBA248EE4227091F782485F04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/nJBjD-6-Td6hM48Tejny_A/zh-cn_image_0000002838525105.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0DBDB53B583C2F35787190806E48D013E8B74F388EFB890F9FCA978BC246E9)
 
 ## 开发步骤
 

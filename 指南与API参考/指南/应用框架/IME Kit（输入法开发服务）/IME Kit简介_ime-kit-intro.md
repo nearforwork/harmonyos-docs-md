@@ -8,7 +8,7 @@ IME Kit提供输入法框架和输入法服务两类API。用于实现输入法�
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/HsPzr6iPRhepnW9VLScUjw/zh-cn_image_0000002834385365.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4525ED34DD2E91674AAAFAA1FCB5D1941BD44D901B88DBA79B6314FF1BC13D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zvAOStfxSd2v8LUnazp-_Q/zh-cn_image_0000002810364152.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=605EBD7E0E72597AC71CD058DF2C4B81237A129CCFFEDDCF6E1E22A12AC00CF7)
 
 ## 功能特点
 

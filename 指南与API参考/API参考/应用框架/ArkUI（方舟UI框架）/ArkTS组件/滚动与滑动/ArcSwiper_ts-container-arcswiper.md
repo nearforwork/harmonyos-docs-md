@@ -808,7 +808,7 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/GgK3xUCqR6SE0FswYoi4xw/zh-cn_image_0000002834466961.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC5C79DAE7900DC3889FFC7BC23C5447B20481A04B41D56A44CCC4819375E85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/lEzYL3W8SImGX_oovIJEAw/zh-cn_image_0000002810525732.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=E593A71EC11A9D303B7075F9FBC9FF54D254227954DE4D94A0A6E2569F0C267A)
 
 ### 示例2（设置ArcSwiper自定义页面切换动画）
 
@@ -874,5 +874,5 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/b2BYubIJR-2YPwUpDc5mGA/zh-cn_image_0000002806147208.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061756Z&HW-CC-Expire=31536000000&HW-CC-Sign=722841B6B11F21A8EEA7B509578C075173174444D598C5C28B834E334E61A73B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/rsG7ES3dSY-d8Tfi-cOQ8g/zh-cn_image_0000002838485665.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B4E6C96221F03ECC0EE10C0ADED6EC30FFA6F5B43AB4AFC433D68D06E1C36C7)
 

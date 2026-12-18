@@ -2,11 +2,11 @@
 
 1. 使用需要添加白名单的华为账号登录"[华为开发者联盟](https://developer.huawei.com/consumer/cn/)"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/52pcDYQ8SP-j82_K65a74g/zh-cn_image_0000002834466569.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6108965E1ED01595B582C7BE0B1920A38EEF513EB3ECD0EC7F723810CDBAEF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xtTPsp13R3SMApiu7pt5pw/zh-cn_image_0000002810525348.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=127568D39DBD24695A438B0FA6923D169F23F3DAFC8EEC160DEFF51CFC0DF4A6)
 2. 点击右上角我的-头像进入详情页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cYZLOg-iQ9i0pm8sd_LwGw/zh-cn_image_0000002806146816.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F0D0B7FD451883FDD2D3F86F753F6043184197618A914F33333FD960DCC8C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/HyuLglQ2QyuIqIddcWsv9A/zh-cn_image_0000002838485281.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E343A4528EDD944B819578E0E980BB3944AC9BE92B1CDB3AD3D614587EBEB8)
 3. 如图开发者ID即为对应账号UID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Kv5a7XfLSFaYlrHdHCWiTg/zh-cn_image_0000002834386577.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1B874BC78C470ED2267DAEBFED2AB52204BF02FE5628704D3C36EE1A096DBD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GFA3JzuGQpW6R-gb25zyvg/zh-cn_image_0000002810365354.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC66E3D9F84D5797C1B7D6913CBDCD9498BB82E0931B1DA09871260E7C1544B)
 

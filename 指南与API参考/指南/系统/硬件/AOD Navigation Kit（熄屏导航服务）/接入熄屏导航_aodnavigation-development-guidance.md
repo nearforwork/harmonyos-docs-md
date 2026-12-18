@@ -8,11 +8,11 @@
 
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ccKosBh8QpS9Wb8tAhmnzg/zh-cn_image_0000002806145838.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4C031B2F160FFE5A9AF82840F5F0FFB725C0ED34B170F130D45F07E306604F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/5yfcDtBwQ5SfQyhCDpWwZg/zh-cn_image_0000002838484309.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=857F0FB786B154060E6171286372C60FB1278E29BD59EF9B5CA8250CA3FB13FE)
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/X5UWqOlzTHmgmqgWUyudNQ/zh-cn_image_0000002834385597.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4D2D3F57BADEFDF5FA1AD8B98D409427B8A79B10E632D739B7CFECD9DB525F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7UqBYrpzQJmNozCcEqzw_w/zh-cn_image_0000002810364382.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF9FAC1ECC7E584CA09396E0C39A0FEB857A5A5519C13BC3E4875E20554E873A)
 
 流程说明：
 

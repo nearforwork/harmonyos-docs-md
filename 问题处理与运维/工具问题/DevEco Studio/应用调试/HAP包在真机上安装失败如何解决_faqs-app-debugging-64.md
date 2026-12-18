@@ -10,7 +10,7 @@
   [Info]App install path:xxx.hap, queuesize:0, msg:error: failed to install bundle. code:9568263 error: install version downgrade.
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/xHm1aqK_SsOSaizBfqgC3w/zh-cn_image_0000002628569312.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F08BD7D41A96F5EE8E9222F9EE74026910AF48306845C87B61273A1D892ED44)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/xHm1aqK_SsOSaizBfqgC3w/zh-cn_image_0000002628569312.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=E439026DA4EE675081CA6D15733FFDA9F4A1DE66AB111D9ED2D134E56F811BD2)
 
 * **问题二** ：报9568283错误。
 

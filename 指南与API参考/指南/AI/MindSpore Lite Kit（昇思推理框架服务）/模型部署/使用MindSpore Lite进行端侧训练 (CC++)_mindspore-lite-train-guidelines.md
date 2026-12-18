@@ -31,7 +31,7 @@ MindSpore Lite是一款AI引擎，它提供了面向不同硬件设备AI模型�
 
 **图 1** 使用MindSpore Lite进行模型训练的开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/J7XrhPsXQyWF13k9vbR-NA/zh-cn_image_0000002806146818.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A3C68A4E16446B08AB5BDD47B42F743EE71CA0483303DB2D85D99BF4B40AD1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/mZD3dQbJQ3a8a7KINzb2eg/zh-cn_image_0000002838485283.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=230C4CC4F04DDD58B0C622B0A4179894D1F82EC63C813DC68420BA206A9EDECC)
 
 进入主要流程之前需要先引用相关的头文件，并编写函数生成随机的输入，具体如下：
 

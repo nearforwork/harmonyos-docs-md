@@ -437,9 +437,9 @@ static loadMovingPhoto(context: Context, imageFileUri: string, videoFileUri: str
 接口抛出错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[文件管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-filemanagement)。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
-|14000011|Internal system error.|
+|:-------|:------------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
+|14000011|MediaLibrary inner fail. Possible causes: User file client initialization failed, possible causes: (1)Database exception. (2)IPC timeout. Please retry.|
 
 **示例：**
 

@@ -16,7 +16,7 @@
 
 采用分层设计，使模块具备良好的扩展性，开发者可以根据实际需求选择合适的压缩解压缩方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/A6G9QLAIS-SxIKe9wZ1t_g/zh-cn_image_0000002834385291.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DB2CCCF403CCDC9986B7B0FCF6199778E633995D87A77C75B5D77DCFDEF311)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/1IZwggZOS_mBGRlnGtEXVQ/zh-cn_image_0000002810364078.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=35C530124E4CF004AFB2E4A82BF7B6D5B0B7E7F49CAEEE8C96B4A2026F8AD495)
 
 ## 与相关模块的关系
 

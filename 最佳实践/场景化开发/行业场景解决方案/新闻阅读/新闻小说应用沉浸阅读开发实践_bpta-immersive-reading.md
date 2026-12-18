@@ -11,33 +11,33 @@ UX设计与参数说明： 组件选型与交互设计参考华为UX设计指南
 表1：新闻首页功能与关键能力映射表
 
 |功能|关键组件/Kit/API|
-|:--------------------|:------------------------------------|
-|功能1：[顶部导航栏、底部页签栏沉浸光感]|Navigation/HdsNavigation、Tabs/HdsTabs|
-|功能2：[底部页签栏滑动隐藏]|List、Tabs/HdsTabs|
-|功能3：[底部页签栏智感握姿]|Tabs/HdsTabs|
+|:------------------|:------------------------------------|
+|功能1：顶部导航栏、底部页签栏沉浸光感|Navigation/HdsNavigation、Tabs/HdsTabs|
+|功能2：底部页签栏滑动隐藏|List、Tabs/HdsTabs|
+|功能3：底部页签栏智感握姿|Tabs/HdsTabs|
 
 表2：新闻详情页功能与关键能力映射表
 
 |功能|关键组件/Kit/API|
-|:-----------------|:------------------------------------|
-|功能1：[新闻详情页沉浸光感]|Navigation/HdsNavigation、Tabs/HdsTabs|
-|功能2：[新闻详情页滑动隐藏]|List|
-|功能3：[新闻详情页工具栏智感握姿]|Tabs/HdsTabs|
-|功能4：[新闻详情系统分享]|Share Kit|
-|功能5：[新闻详情划线分享]|Share Kit|
-|功能6：[新闻详情页边看边评]|List、Divider|
+|:---------------|:------------------------------------|
+|功能1：新闻详情页沉浸光感|Navigation/HdsNavigation、Tabs/HdsTabs|
+|功能2：新闻详情页滑动隐藏|List|
+|功能3：新闻详情页工具栏智感握姿|Tabs/HdsTabs|
+|功能4：新闻详情系统分享|Share Kit|
+|功能5：新闻详情划线分享|Share Kit|
+|功能6：新闻详情页边看边评|List、Divider|
 
 表3：小说阅读页功能与关键能力映射表
 
 |功能|关键组件/Kit/API|
-|:--------------|:-----------|
-|功能1：[小说阅读页沉浸光感]|Toggle|
-|功能2：[小说阅读页智感握姿]|TouchObject|
-|功能3：[双页模式]|/|
-|功能4：[翻页设计]|Stack、List|
-|功能5：[小说阅读系统分享]|Share Kit|
-|功能6：[小说阅读划线分享]|Share Kit|
-|功能7：[听书页面多设备适配]|Slider、Text|
+|:-------------|:-----------|
+|功能1：小说阅读页沉浸光感]|Toggle|
+|功能2：小说阅读页智感握姿]|TouchObject|
+|功能3：双页模式|/|
+|功能4：翻页设计|Stack、List|
+|功能5：小说阅读系统分享|Share Kit|
+|功能6：小说阅读划线分享|Share Kit|
+|功能7：听书页面多设备适配|Slider、Text|
 
 ## 开发场景1：新闻首页
 
@@ -54,10 +54,10 @@ UX设计与参数说明： 组件选型与交互设计参考华为UX设计指南
 表4：新闻首页 功能×机型 适配矩阵
 
 |功能 \ 机型|直板机|双折叠（展开态）|阔折叠（折叠态）|阔折叠（展开态）/三折叠（全展开态）/平板横屏|
-|:--------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|顶部导航栏、底部页签栏沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/AzkDGEgISUaVjQHCdCz_IQ/zh-cn_image_0000002807107576.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC977F479AC0F26C46C5DD8C5512AF0F293C7DE1372FD52F9E41CEF5E32A86E4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/iuhk7DIbRx-aQhWtUofehA/zh-cn_image_0000002835547343.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73BB5BF9B47881CD9F6295418840154617B69BAC1C1C1CC7A65F18F24C984A9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EcL69XYyRXSzTMtG_2sYiw/zh-cn_image_0000002807107640.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F415F372DEF3AE75BE64133001B6623D5EA732B52D879855516F97FC79B771D9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/7tWnnEtVT86v5-6aP626Eg/zh-cn_image_0000002835387389.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=01CF66AC5ED008565FBD13404E6D4A6A9425924FD8B8EC842E122C7F616D1095 "单击放大")|
-|底部页签栏滑动隐藏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RPZfp4tPTBuNiGttVtW0GQ/zh-cn_image_0000002835387349.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1152783E74D6D72404EC85E9A38578D6E0B2050F6D6FA97136D2FB9E74695E1B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0azL9XxiRi-b1H2a_452Sg/zh-cn_image_0000002835387345.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B12A6F810DC71BF76DE205C4FF1BCCF9D68740167CB74E00A1A1DF349F11ECF "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/6hil8SLCT565CeLW4hqcwg/zh-cn_image_0000002835547287.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=88103A0DA629E45F75B9BFED8273BD441B2007F93723F43B40FDF93D7FF5BB0D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Viv0maIgSquKkDio42_gkw/zh-cn_image_0000002835387319.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=552B77B578197397CCA94163281B3486C747D3615002414F8078EECF0ECD35C9 "单击放大")|
-|底部页签栏智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/kTL9F-SnTtyoUAmE1z4-6A/zh-cn_image_0000002806947698.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA666177985E65D3727EC8375F4320D4AB075AA149D2A5D1A3AFCBD01F43D4E0 "单击放大")|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rGkLxfOcSqexv6vAAa19sA/zh-cn_image_0000002835387359.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF1AB719EF3682273D650C0E5985B0216C9F2FD6EA6691D3589DAF2A584749BA "单击放大")|
+|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|顶部导航栏、底部页签栏沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/wtHxZuPjSGWIw0nEmYz7VA/zh-cn_image_0000002839206681.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2CE5562B360B5748EB906FE956AEF5E1FFBA77113C5DE46E6B796112282CA9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/jx-RncaMTYuJKOOn-vMIMw/zh-cn_image_0000002811006776.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=328535F4912EF3A4EB3FD7B3F5B2B402CBBDAC15FAFBE704BD1EA50A3CCD0FA7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/uwo5euG3SIOvPq0hm8YsaQ/zh-cn_image_0000002839126671.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAF595479A1BD1AD8694A0C835A390F32F7C226534884698BF652BA2A95B94E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/HXe9AACYS5mI4kLeOOXhgA/zh-cn_image_0000002811166762.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9EFFE7F7C999C0F5AD4CEF9969D1126854FD0DD179C7199ABEBF01E69923A43)|
+|底部页签栏滑动隐藏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/VG1HPcjWQuKgotirV1Ea-w/zh-cn_image_0000002839206683.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD730B94F6EE75EFA12B67979A54FC5AAD24970BF602124F57C7D0902C68A5D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/XmLgx6eqTjiCL9ol5afExw/zh-cn_image_0000002811006778.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4AD9437B363D5AF1120B22FDC723C0975C3D7BD364B17D2541F702B9CF3D84)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qOe7lhMzRCyfjnU4Lvv4_w/zh-cn_image_0000002839126673.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=361CE5C739951933A999DA4614ED964581397AEF8F089D0435BB2CC57ECF5887)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/LJmj3fu9SHeD3Hm-1oO7yw/zh-cn_image_0000002811166764.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3201D2F42AE63C93BA33CD622B4CEBA44D5CA9BA0E688EBF808EC9C9380C2FCA)|
+|底部页签栏智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/df3LWvmdQ-CinkmVt9aidA/zh-cn_image_0000002839206685.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5898F4F44F4997B93BC24C1B47A947D2FBE349C955CE969B7F4A99DA90E991)|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/7GgJVTLCQziZncvySeliDA/zh-cn_image_0000002811006780.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7A50EEA53159C4F2E0C7A1A1B9E1753B417A39842BD0C0DFEF4D452AFB791E3)|
 
 > 说明
 >
@@ -102,30 +102,6 @@ UX设计与参数说明： 组件选型与交互设计参考华为UX设计指南
 
 步骤1：搭建页面骨架，并开启标题栏滚动渐变模糊。标题栏取STACK样式，内容区延伸到标题栏与状态栏下方，标题高度叠加状态栏安全区。
 
-```screen
-build() {
-  if (Theme.USES_HDS_MATERIAL) {
-    HdsNavigation() {
-      this.HomeBody();
-    }
-    .titleBar(this.hdsTitleBarOptions())
-    .mode(NavigationMode.Stack)
-    .hideBackButton(true)
-    .width('100%')
-    .height('100%')
-  } else {
-    Navigation() {
-      this.HomeBody();
-    }
-    .title({ builder: this.NavTitle, height: this.strategy.navTitleHeightVp + this.topInsetVp },
-      this.plainTitleOptions())
-    .mode(NavigationMode.Stack)
-    .width('100%')
-    .height('100%')
-  }
-}
-```
-
 ```TypeScript
 build() {
   if (Theme.USES_HDS_MATERIAL) {
@@ -147,7 +123,7 @@ build() {
 
 开启标题栏滚动渐变模糊：API 26及以上经Navigation标题选项的scrollEffectOptions配置ScrollEffectType.GRADUAL_BLUR特效；API 23至API 25的HdsNavigation分支在标题栏样式里配置对应的HdsScrollEffectType.GRADIENT_BLUR特效。
 
-```screen
+```TypeScript
 private plainTitleOptions(): NavigationTitleOptions {
   const options: NavigationTitleOptions = {
     barStyle: BarStyle.STACK
@@ -156,10 +132,10 @@ private plainTitleOptions(): NavigationTitleOptions {
     try {
       options.scrollEffectOptions = {
         scrollEffectType: ScrollEffectType.GRADUAL_BLUR,
-        blurEffectiveEndOffset: LengthMetrics.vp(56)
+        // ...
       };
     } catch (_err) {
-      Logger.info(TAG, 'setScrollBlur: beta missing gradual blur, fallback common blur');
+      // ...
     }
 
   }
@@ -167,59 +143,18 @@ private plainTitleOptions(): NavigationTitleOptions {
 }
 
 private hdsTitleBarOptions(): HdsNavigationTitleBarOptions {
-  const maskExtra: number = this.strategy.headlineColumnCount === 1 ? 56 : 56;
+  // ...
   const options: HdsNavigationTitleBarOptions = {
-    content: {
-      stackBuilder: (): void => {
-        this.NavTitle();
-      }
-    },
+    // ...
     style: {
       scrollEffectOpts: {
         scrollEffectType: HdsScrollEffectType.GRADIENT_BLUR
       },
-      originalStyle: {
-        backgroundStyle: {
-          maskExtraHeight: maskExtra
-        }
-      },
-      scrollEffectStyle: {
-        backgroundStyle: {
-          maskExtraHeight: maskExtra
-        }
-      },
-      systemMaterialEffect: {
-        materialType: hdsMaterial.MaterialType.ADAPTIVE,
-        materialLevel: hdsMaterial.MaterialLevel.ADAPTIVE
-      }
+      // ...
     }
   };
-  return options;
+  // ...
 }
-```
-
-```TypeScript
-/** Gradual blur ends at 56vp to match the HDS default below API 26 */
-private plainTitleOptions(): NavigationTitleOptions {
-  const options: NavigationTitleOptions = { barStyle: BarStyle.STACK };
-  if (deviceInfo.sdkApiVersion >= Theme.IMMERSIVE_MATERIAL_MIN_API_VERSION) {
-    // ...
-      options.scrollEffectOptions = {
-        scrollEffectType: ScrollEffectType.GRADUAL_BLUR,
-        // ...
-      };
-    // ...
-}
-private hdsTitleBarOptions(): HdsNavigationTitleBarOptions {
-    // ...
-      style: {
-        scrollEffectOpts: {
-          scrollEffectType: HdsScrollEffectType.GRADIENT_BLUR
-        },
-        // ...
-    };
-    // ...
-  }
 ```
 
 > 说明
@@ -227,26 +162,6 @@ private hdsTitleBarOptions(): HdsNavigationTitleBarOptions {
 > GRADUAL_BLUR与GRADIENT_BLUR是同一类滚动渐变模糊特效在两套API中的不同枚举名，类型不同、不能互换。前者属于ArkUI的ScrollEffectType，配API 26及以上的Navigation；后者属于UIDesignKit的HdsScrollEffectType，配API 23至API 25的HdsNavigation，Hds前缀即UIDesignKit标识。
 
 步骤2：把搜索栏与频道页签放进标题栏。标题栏容器保持透明，材质下沉到内部元素。搜索栏建议采用胶囊按钮样式：高40vp、圆角24vp，内边距左右12vp、上下9vp；内部搜索图标16vp见方，提示文字字号为16fp、行高为22vp，使用次级文字色，以弱化其视觉存在感。胶囊经共享AttributeModifier实例挂systemMaterial。
-
-```screen
-@Builder
-SearchBar() {
-  Row({ space: 8 }) {
-    Image($r('app.media.icon_search'))
-      .width(16)
-      .height(16)
-    Text($r('app.string.search_placeholder'))
-      .fontSize(16)
-      .fontColor(Theme.TEXT_SECONDARY)
-      .lineHeight(22)
-  }
-  .padding({ left: 12, top: 9, right: 12, bottom: 9 })
-  .borderRadius(24)
-  .width('100%')
-  .height(40)
-  .attributeModifier(SEARCH_BAR_PANEL_MODIFIER)
-}
-```
 
 ```TypeScript
 @Builder
@@ -270,7 +185,7 @@ SearchBar() {
 
 实现面板材质修饰器：API 26及以上挂systemMaterial，低版本降级为背景模糊。降级策略与开发场景3的小说阅读页悬浮层不同：面板降级后保留磨砂表面；悬浮层覆盖密集正文，实机验证半透明背板下正文内容透出影响观感，改用不透明实底加轻阴影。
 
-```screen
+```TypeScript
 export class PanelMaterialRowModifier implements AttributeModifier<RowAttribute> {
   applyNormalAttribute(instance: RowAttribute): void {
     if (deviceInfo.sdkApiVersion >= Theme.IMMERSIVE_MATERIAL_MIN_API_VERSION) {
@@ -286,58 +201,17 @@ export class PanelMaterialRowModifier implements AttributeModifier<RowAttribute>
 }
 ```
 
-```TypeScript
-/** Falls back to COMPONENT_THICK blur below API 26 */
-export class PanelMaterialRowModifier implements AttributeModifier<RowAttribute> {
-  applyNormalAttribute(instance: RowAttribute): void {
-    if (deviceInfo.sdkApiVersion >= Theme.IMMERSIVE_MATERIAL_MIN_API_VERSION &&
-      deviceInfo.apiAvailable('26.0.0') && Theme.NAV_BAR_MATERIAL !== null) {
-      instance.systemMaterial(Theme.NAV_BAR_MATERIAL);
-    } else {
-      instance.backgroundBlurStyle(BlurStyle.COMPONENT_THICK);
-    }
-  }
-}
-```
-
 步骤3：集中预创建材质实例。创建页签栏、按钮与标题栏三档材质：页签栏取超薄（ULTRA_THIN）档并开启交互与点光源，按钮取薄（THIN）档，标题栏取超厚（ULTRA_THICK）档并关闭阴影。按钮档经按钮类修饰器挂载到标题栏按钮（BUTTON_MODIFIER等），搜索框使用共享面板材质修饰器。
 
-```screen
+```TypeScript
 export class Theme {
-  public static readonly IMMERSIVE_MATERIAL_MIN_API_VERSION: number = 26;
-  public static readonly HDS_MATERIAL_MIN_API_VERSION: number = 23;
-  public static readonly BRAND_BLUE: Resource = $r('app.color.brand_blue');
-  public static readonly TEXT_PRIMARY: Resource = $r('app.color.text_primary');
-  public static readonly TEXT_SECONDARY: Resource = $r('app.color.text_secondary');
-  public static readonly TEXT_TERTIARY: Resource = $r('app.color.text_tertiary');
-  public static readonly PURE_BLACK: Resource = $r('app.color.pure_black');
-  public static readonly PURE_WHITE: Resource = $r('app.color.pure_white');
-  public static readonly DOT_GRAY: Resource = $r('app.color.dot_gray');
-  public static readonly BADGE_RED: Resource = $r('app.color.badge_red');
-  public static readonly CAROUSEL_DOT_DIM: Resource = $r('app.color.carousel_dot_dim');
-  public static readonly COMMENT_INPUT_BG: Resource = $r('app.color.comment_input_bg');
-  public static readonly SPLIT_DIVIDER: Resource = $r('app.color.split_divider');
-  public static readonly COMMENT_BAR_BG: Resource = $r('app.color.comment_bar_bg');
-  public static readonly COMMENT_BAR_SHADOW: Resource = $r('app.color.comment_bar_shadow');
-  public static readonly CARD_BORDER: Resource = $r('app.color.card_border');
-  public static readonly CARD_SURFACE: Resource = $r('app.color.card_surface');
-  public static readonly TOAST_BG: Resource = $r('app.color.toast_bg');
-  public static readonly TOAST_SHADOW: Resource = $r('app.color.toast_shadow');
-  public static readonly GRADIENT_END: Resource = $r('app.color.gradient_end');
-  public static readonly BIG_CARD_OVERLAY_START: Resource = $r('app.color.big_card_overlay_start');
-  public static readonly BIG_CARD_OVERLAY_END: Resource = $r('app.color.big_card_overlay_end');
-  public static readonly SUPPORTS_IMMERSIVE_MATERIAL: boolean =
-    deviceInfo.sdkApiVersion >= Theme.IMMERSIVE_MATERIAL_MIN_API_VERSION;
-  public static readonly USES_HDS_MATERIAL: boolean = deviceInfo.sdkApiVersion >= Theme.HDS_MATERIAL_MIN_API_VERSION &&
-    deviceInfo.sdkApiVersion < Theme.IMMERSIVE_MATERIAL_MIN_API_VERSION;
+  // ...
   public static readonly BAR_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createBarMaterial();
   public static readonly BUTTON_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createButtonMaterial();
   public static readonly NAV_BAR_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createNavBarMaterial();
 
   private static createBarMaterial(): uiMaterial.ImmersiveMaterial | null {
-    if (!Theme.SUPPORTS_IMMERSIVE_MATERIAL) {
-      return null;
-    }
+    // ...
     try {
       return new uiMaterial.ImmersiveMaterial({
         style: uiMaterial.ImmersiveStyle.ULTRA_THIN,
@@ -350,9 +224,7 @@ export class Theme {
   }
 
   private static createButtonMaterial(): uiMaterial.ImmersiveMaterial | null {
-    if (!Theme.SUPPORTS_IMMERSIVE_MATERIAL) {
-      return null;
-    }
+    // ...
     try {
       return new uiMaterial.ImmersiveMaterial({
         style: uiMaterial.ImmersiveStyle.THIN,
@@ -365,9 +237,7 @@ export class Theme {
   }
 
   private static createNavBarMaterial(): uiMaterial.ImmersiveMaterial | null {
-    if (!Theme.SUPPORTS_IMMERSIVE_MATERIAL) {
-      return null;
-    }
+    // ...
     try {
       return new uiMaterial.ImmersiveMaterial({
         style: uiMaterial.ImmersiveStyle.ULTRA_THICK,
@@ -380,40 +250,9 @@ export class Theme {
 }
 ```
 
-```TypeScript
-export class Theme {
-  // ...
-  public static readonly BAR_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createBarMaterial();
-  public static readonly BUTTON_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createButtonMaterial();
-  public static readonly NAV_BAR_MATERIAL: uiMaterial.ImmersiveMaterial | null = Theme.createNavBarMaterial();
-
-  private static createBarMaterial(): uiMaterial.ImmersiveMaterial | null {
-    // ...
-      return new uiMaterial.ImmersiveMaterial({
-        style: uiMaterial.ImmersiveStyle.ULTRA_THIN, interactive: true, lightEffect: {}
-      });
-    // ...
-  }
-  private static createButtonMaterial(): uiMaterial.ImmersiveMaterial | null {
-    // ...
-      return new uiMaterial.ImmersiveMaterial({
-        style: uiMaterial.ImmersiveStyle.THIN, interactive: true, lightEffect: {}
-      });
-    // ...
-  }
-  private static createNavBarMaterial(): uiMaterial.ImmersiveMaterial | null {
-    // ...
-      return new uiMaterial.ImmersiveMaterial({
-        style: uiMaterial.ImmersiveStyle.ULTRA_THICK, applyShadow: false
-      });
-    // ...
-  }
-}
-```
-
 步骤4：让页签栏进入悬浮样式。Tabs经AttributeModifier挂barFloatingStyle。barOverlap为true。宽度窄屏占满全屏、宽屏收缩为内容区宽度，两种宽度下页签都保持可达。
 
-```screen
+```TypeScript
 Tabs({ barPosition: BarPosition.End, index: this.vm.currentTabIndex, controller: this.tabsController }) {
   this.TabContents();
 }
@@ -428,132 +267,41 @@ Tabs({ barPosition: BarPosition.End, index: this.vm.currentTabIndex, controller:
 .hitTestBehavior(this.hidden ? HitTestMode.None : HitTestMode.Default)
 ```
 
-```TypeScript
-Tabs({ barPosition: BarPosition.End, index: this.vm.currentTabIndex, controller: this.tabsController }) {
-  this.TabContents();   // TabContent and tabBar tab items
-}
-.attributeModifier(new BarFloatingStyleModifier(this.barFloatingOptions()))   // Version-guarded barFloatingStyle
-.barOverlap(true)                       // Floating condition: overlaps the content
-.scrollable(false)
-.width(this.ws.isSmLayout() ? '100%' : this.ws.contentWidthVp())
-.onChange((index: number) => this.vm.switchTab(index))
-```
-
 **功能2：底部页签栏滑动隐藏**
 
 步骤1：声明隐藏状态，并在列表滚动回调中驱动显隐。增量通过追踪器累积。状态变化时用显式动画更新。
 
-```screen
-List({ space: this.strategy.listSpacingVp }) {
-  ListItem() {
-    Column()
-      .width('100%')
-      .height(this.strategy.topSpacerHeightVp + this.topInsetVp)
-  }
-  ListItem() {
-    this.HeadlineBlock();
-  }
-  ListItem() {
-    this.BigCardSection();
-  }
-  if (this.strategy.textCardDisplay === TextCardDisplay.VERTICAL_LIST) {
-    LazyForEach(this.musicCardSource, (item: NewsCardViewModel) => {
-      ListItem() {
-        NewsMusicCard({ item: item, onCardClick: this.onOpenArticle })
-      }
-    }, (item: NewsCardViewModel) => item.articleId)
-    LazyForEach(this.textCardSource, (item: NewsCardViewModel) => {
-      ListItem() {
-        NewsImageTextCard({ item: item, onCardClick: this.onOpenArticle })
-      }
-    }, (item: NewsCardViewModel) => item.articleId)
-  } else {
-    if (this.strategy.musicCardDisplay === MusicCardDisplay.HORIZONTAL_ROW) {
-      ListItem() {
-        this.MusicCardRow();
-      }
-    } else {
-      LazyForEach(this.musicCardSource, (item: NewsCardViewModel) => {
-        ListItem() {
-          NewsMusicCard({ item: item, onCardClick: this.onOpenArticle })
-        }
-      }, (item: NewsCardViewModel) => item.articleId)
-    }
-    ForEach(this.textCardRowStartIndices(), (startIndex: number) => {
-      ListItem() {
-        this.TextCardGridRow(startIndex);
-      }
-    }, (startIndex: number) => `text_pair_${startIndex}`)
-  }
-  ListItem() {
-    Column()
-      .width('100%')
-      .height(116 + this.bottomInsetVp)
-  }
-}
-.clip(false)
-.padding({ left: this.ws.pageMargin(), right: this.ws.pageMargin() })
-.cachedCount(5)
-.scrollBar(BarState.Off)
-.edgeEffect(EdgeEffect.None)
-.width('100%')
-.height('100%')
-.onDidScroll((scrollOffset: number) => {
-  const hidden = this.tabBarTracker.nextHidden(this.tabBarHidden, scrollOffset);
-  if (hidden !== this.tabBarHidden) {
-    this.tabBarTracker.animateHidden(this.getUIContext(), () => {
-      this.tabBarHidden = hidden;
-    });
-  }
-})
-```
-
 ```TypeScript
-/** Tab bar hidden state (driven by list scroll direction) + scroll-hide tracker (accumulates deltas by threshold) */
 @Local tabBarHidden: boolean = false;
+// ...
 private tabBarTracker: ScrollHideTracker = new ScrollHideTracker();
-
-List({ space: this.strategy.listSpacingVp }) {
-  // ...
-}
-// List scroll callback: accumulate deltas, animate the switch
-.onDidScroll((scrollOffset: number) => {
-  const hidden = this.tabBarTracker.nextHidden(this.tabBarHidden, scrollOffset);
-  if (hidden !== this.tabBarHidden) {
-    this.tabBarTracker.animateHidden(this.getUIContext(), () => {
-      this.tabBarHidden = hidden;
-    });
+// ...
+@Builder
+NewsList() {
+  List({ space: this.strategy.listSpacingVp }) {
+    // ...
   }
-})
+  // ...
+  .onDidScroll((scrollOffset: number) => {
+    const hidden = this.tabBarTracker.nextHidden(this.tabBarHidden, scrollOffset);
+    if (hidden !== this.tabBarHidden) {
+      this.tabBarTracker.animateHidden(this.getUIContext(), () => {
+        this.tabBarHidden = hidden;
+      });
+    }
+  })
+}
 ```
 
 步骤2：页签栏随状态收起。收起时向下平移120vp并淡出，同时退出触摸测试，滚动期间不误触。
 
-```screen
-.translate({ y: this.hidden ? 120 : 0 })
-.opacity(this.hidden ? 0 : 1)
-.hitTestBehavior(this.hidden ? HitTestMode.None : HitTestMode.Default)
-```
-
 ```TypeScript
-Tabs() {
-  this.TabContents();
-}
 .translate({ y: this.hidden ? 120 : 0 })
 .opacity(this.hidden ? 0 : 1)
 .hitTestBehavior(this.hidden ? HitTestMode.None : HitTestMode.Default)
 ```
 
 步骤3：切换页签时恢复显示。"我的"页签不参与滑动隐藏。切换到该页签时重置隐藏状态。
-
-```screen
-@Monitor('vm.currentTabIndex')
-onCurrentTabChange(): void {
-  if (this.vm.currentTabIndex === MINE_TAB_INDEX) {
-    this.tabBarHidden = false;
-  }
-}
-```
 
 ```TypeScript
 @Monitor('vm.currentTabIndex')
@@ -569,37 +317,6 @@ onCurrentTabChange(): void {
 步骤1：配置悬浮样式并开启智感握姿。barBottomMargin（设置悬浮页签距离屏幕底部的边距）取底部安全区，悬浮栏与系统导航栏分离。API 26及以上的Tabs分支经barFloatingOptions把功能1步骤3预创建的材质实例注入systemMaterial，材质不可用时退化为仅保留边距与智感握姿的悬浮样式；API 23至API 25的HdsTabs分支经hdsBarFloatingStyle传自适应材质（systemMaterialEffect）。
 
 ```TypeScript
-private hdsBarFloatingStyle(): HdsTabsFloatingStyle {
-  const style: HdsTabsFloatingStyle = {
-    barBottomMargin: this.bottomInsetVp,
-    systemMaterialEffect: {
-      materialType: hdsMaterial.MaterialType.ADAPTIVE,
-      materialLevel: hdsMaterial.MaterialLevel.ADAPTIVE
-    }
-  };
-  return style;
-}
-
-private barFloatingOptions(): FloatingTabBarStyle {
-  if (Theme.BAR_MATERIAL !== null) {
-    const style: FloatingTabBarStyle = {
-      barBottomMargin: this.bottomInsetVp,
-      maskHeight: 0,
-      systemMaterial: Theme.BAR_MATERIAL,
-      adaptToHandedness: true
-    };
-    return style;
-  }
-  const fallbackStyle: FloatingTabBarStyle = {
-    barBottomMargin: this.bottomInsetVp,
-    maskHeight: 0,
-    adaptToHandedness: true
-  };
-  return fallbackStyle;
-}
-```
-
-```screen
 private barFloatingOptions(): FloatingTabBarStyle {
   if (Theme.BAR_MATERIAL !== null) {
     const style: FloatingTabBarStyle = {
@@ -647,13 +364,13 @@ private barFloatingOptions(): FloatingTabBarStyle {
 表5：新闻详情页 功能×机型 适配矩阵
 
 |功能 \ 机型|直板机|双折叠（展开态）|阔折叠（折叠态）|阔折叠（展开态）/三折叠（全展开态）/平板横屏|
-|:-----------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|新闻详情页沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Wf1PdbY4TIS-DLKy30-oKQ/zh-cn_image_0000002835547305.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3ADE46E16B0B29C8C465EFD47FCCA070C48E81E006559B70E7DC00018C5360 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/M2dSZKwEQMyk4Ve8J6lvEw/zh-cn_image_0000002835387337.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5DA2A0FC44BB76F1B830319FCA8AF0DB7A66ADF21C7778855038C989EF4390 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/OhOrpbp_SEWUT_Xf6oT8bQ/zh-cn_image_0000002835547353.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C18EFF2422BF58723FC578991AAAB6CA00EE58F5DF442CA96BDF46095C69CD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/DQnUNLZKTzSZATGeBTpo0w/zh-cn_image_0000002806947712.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F5CBCDF148FA5E55EA4F5B8941A55D909CB7966BEBD0118F12DFE917C059EA "单击放大")|
-|新闻详情页滑动隐藏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/r6_9Eq_GQtuUHAB02mZRGg/zh-cn_image_0000002806947692.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3447B718F143F2B79238CE66C89391CFAFA2599A08D09A8C5741FAA6A67D03B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/BaJADhspRwao9maKdZ2R9Q/zh-cn_image_0000002835387353.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA023082A896638A45EB888A871328A1D72B472B7F7DBC02A5D7744403F2C358 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4wYhrn9QRauA737muMJIlg/zh-cn_image_0000002806947652.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED4246932081E101E0BB1DB8A481748F9D5BDF7F54E17E674843162759889370 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eeubg4PfSHqgTMk6L6kkOw/zh-cn_image_0000002807107560.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CD72568DC3B59E16F5B4ED024812BF48AB4F1421D9DAB3BAE20312AC251A3C "单击放大")|
-|新闻详情页工具栏智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WZGk1PWyQQqufhqBE3ieVQ/zh-cn_image_0000002835547345.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A797C3C64C53A8110DDFC45A78BE5880D013146B7846D27854A99C458C702E4A "单击放大")|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/YXAQh_4OTkSiipbC-rsRgA/zh-cn_image_0000002835547337.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACDCBD160FBEF5BB1F71E4D6091E9CDD1A36A987A99919C2F997E21B9A5F518 "单击放大")|
-|新闻详情系统分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/sdNRXWZuSVeqSYwgUvTMQQ/zh-cn_image_0000002835547297.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C667D14B917DE111D90AA2E91B10447F67A0D58BA002FEE3E9AE900F9F0EFA6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/LkwLfZmmSkW2sMuJjgvUWQ/zh-cn_image_0000002835547293.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5684CFDAAE8DC0B5F843C4668767EDFB599129218C21D61D9F167B60740E7037 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VVklrgvzQS2LJ6j1VP_VyA/zh-cn_image_0000002806947726.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A297A51EB675DB80DB8A96956205CEB637B568869F0C469D43A70064644705E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/qitz88afQxCAdXzsnmjvcQ/zh-cn_image_0000002806947722.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=01AE8A55AEE26ABA9655A2665BDBD12D7863CDE256E99851CD84B7673B66E187 "单击放大")|
-|新闻详情划线分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/mJgQJHV7QfSD-ljXIpX7eQ/zh-cn_image_0000002807107598.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6AF027B2B4C0A80C4EC56A34C924CDB0B74BED5EB48A2457B5CDB45418382C6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NxH4nRWhQkGyhhUvEXoGAQ/zh-cn_image_0000002806947682.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=13522D5B63B7A040DE4C2DEF778026F4E3807756702D1CD6D5D6BDF4568131AC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/PfmFzVvLQSKUdr4rZJMzZg/zh-cn_image_0000002835387325.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1217666DD86152456B1D3E9E6C68CC5A57358BAFD2B8BA11747E7DF8A62A9208 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uWc2GXQrR7GSLs8JvY8VkA/zh-cn_image_0000002807107568.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F689BCD00AFC53824F0C0AAA69751871153985C761A88418A689C08230A2868F "单击放大")|
-|新闻详情页边看边评|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Bf9mKlqMSeybpoMscvD2xw/zh-cn_image_0000002835387365.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2BFDC543561A39FC897B06A96534F8D6FB4C6EF83CB9F5202D41E7AA7F153B "单击放大")|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/tcG47trOSdC2fy7vrBhjtQ/zh-cn_image_0000002806947696.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D52929F4492616771D2964F81DF1C69E8360FFD975FC1B14CD97D07EE8564BF "单击放大")|
+|:-----------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|新闻详情页沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/NVEw76_7Qb6KHvfhL3zEew/zh-cn_image_0000002839126675.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=994D78CD64688B9840AF5201EE06FA9F24853952CD87837A419B4D1234689959)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/gzWx0RO9Tl-gL6mGCKY9Ig/zh-cn_image_0000002811166766.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A77BDE176BCDA3CF3D16C80863A6057BA916F9885765A0EDD85EEEF7AA223023)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/n9a4hxtJQ-2d1aZLziyFfQ/zh-cn_image_0000002839206687.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3431FCE04879D3D61599CC465D4F571BD0135A49E7421EEA961B26105C6C1F73)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/5YUVp-ssTqqycFcwL6TCWw/zh-cn_image_0000002811006782.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81955861AC05D7224CA246CA09DEBCF07E10C6435862FF8EBA2AE5C101E6BFC)|
+|新闻详情页滑动隐藏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/2YqJw3GLSO2lSbA_u15UUw/zh-cn_image_0000002839126677.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F00D2562AFC18842DB42E52D283FB9665F14BB9CDE520F62AAE885F821C4C2F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ou0uL-IeSyW8b9oGMmQgCw/zh-cn_image_0000002811166768.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=190AD71E557CE26E03F94E8D813D04CC0FDAC766C3EABEE954299F25D706A55F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/u5w0l11TQtK8cUj4VGOMKg/zh-cn_image_0000002839206689.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EA9AFE98145022B7C4F851C9B9FA7127B833B696CE6E0E396964801EB78C8A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/uD9iFjzhSnS2VBdoLQqD2Q/zh-cn_image_0000002811006784.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F65FAD76E6D3DABA003B27E661E0FB59BB298B297BC233FA25A70DEB3FF79B)|
+|新闻详情页工具栏智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/xsZCeH6gStuhWzve3GuY5A/zh-cn_image_0000002839126679.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1EE11E5EA4B5C33AB7F08E2AA4572FBA413F0917C2FC7A11CAE3723A9DA9857)|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/kKHj3_e_Qu6KLCrKupAJzQ/zh-cn_image_0000002811166770.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=269C45723C044AFBACEF0AA217DF8AAB68F1B04272EB0545FC197A9135EC463D)|
+|新闻详情系统分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/iinVDudrQDuCy3cpbhK5Rg/zh-cn_image_0000002839206691.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5563C7281AD88A1A067BE9579257DC70AF005C48DA569FA762004C7032A70360)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SS0j-uvsQNWXHnUeizvNvA/zh-cn_image_0000002811006786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E211344C5984934A7EFCF2A8EFAB5DF2379B0EDBB5EA9E9E0E25F9E6AB836CD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/RvztGk4cSK6vZ-2pEPsdzA/zh-cn_image_0000002839126681.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7C29C63B65A0094EB478B6C7ABAF18A6D65A5FE93533F6E7D88CFB5B7A75CCD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/tDdE1oRkTQOCKx7aQNAl5A/zh-cn_image_0000002811166772.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=44717A4B42755BDD83C25FEBE93B457E49C6AD97809CFE34C447DDA069766EF2)|
+|新闻详情划线分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/pQ7KcJrTRxaLWvh0JspUIw/zh-cn_image_0000002839206693.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6EFF81E1115DA7A288E9DB4CF83119CBD3BE5FE0AA129B5930F0068AD1D99E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/VhGZ7nYZQNSDjGApksnxjA/zh-cn_image_0000002811006788.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0429EE3332D8B6CB7B5C5DF739FA57509A1E11591C86CFAB96493D0DD70DEFE7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/FrxTMWPcQ4mKowid29eNzw/zh-cn_image_0000002839126683.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A16620CC12BAFC6B214D8E87DB05AF6FE0CD2F174AA30CB68987DDE2A7312E48)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/EtflL1VXReCFuhsvUMT_TA/zh-cn_image_0000002811166774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=86691C5FA9D6AD61E0CBDD0CF0CA39D972487FAD5B592B6FFB52DF6512AE4F0E)|
+|新闻详情页边看边评|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/_bhpURzzRni9a5VRyR7P8A/zh-cn_image_0000002839206695.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFBFA4E77DD3F207BE138DC74C3148201A7CCA9EFE1EA08823F9B7F4A80F9BE)|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/sqme6YriSHi3QBXHiE3saA/zh-cn_image_0000002811006790.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=249D79854684171389A06EE54D79DDEA6A24D53FCD1B59EECF121FD51CF25212)|
 
 ### 实现原理
 
@@ -710,33 +427,13 @@ private barFloatingOptions(): FloatingTabBarStyle {
 
 根容器与布局分流代码如下：
 
-```screen
+```TypeScript
 Navigation() {
   Column() {
     if (this.ws.isWideLayout() && this.splitCommentMode) {
       this.SplitLayout();
     } else {
       this.FullTextLayout();
-    }
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityRole(AccessibilityRoleType.COLUMN)
-}
-.title({ builder: this.TopBar, height: DetailConstants.TOP_BAR_HEIGHT + this.topInsetVp },
-  { barStyle: BarStyle.STACK })
-.mode(NavigationMode.Stack)
-.width('100%')
-.height('100%')
-```
-
-```TypeScript
-Navigation() {
-  Column() {
-    if (this.ws.isWideLayout() && this.splitCommentMode) {
-      this.SplitLayout();      // Wide split layout: body 3 / comments 2, two independently scrolling columns
-    } else {
-      this.FullTextLayout();   // Full-width column: body + comments in a single scrolling column
     }
   }
   // ...
@@ -747,62 +444,6 @@ Navigation() {
 
 全宽单栏中的正文列表、模糊条与底部工具栏组合如下：
 
-```screen
-@Builder
-FullTextLayout() {
-  Stack({ alignContent: Alignment.Bottom }) {
-    Stack({ alignContent: Alignment.Top }) {
-      this.DetailScrollList();
-      this.TopBlurStrip();
-    }
-    .width('100%')
-    .height('100%')
-
-    DetailToolBar({
-      vm: this.vm,
-      hidden: this.toolBarHidden,
-      adaptHandedness: true,
-      bottomInsetVp: this.bottomInsetVp,
-      commentBarVisible: this.commentBarVisible,
-      onCommentBarVisibleChange: (visible: boolean): void => this.onCommentBarVisibleChange(visible),
-      onShareClick: (): void => this.onToolbarShare(),
-      onToast: (message: ResourceStr): void => this.showDetailToast(message)
-    })
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityRole(AccessibilityRoleType.STACK)
-}
-```
-
-```screen
-@Builder
-FullTextLayout() {
-  Stack({ alignContent: Alignment.Bottom }) {
-    Stack({ alignContent: Alignment.Top }) {
-      this.DetailScrollList();
-      this.TopBlurStrip();
-    }
-    .width('100%')
-    .height('100%')
-
-    DetailToolBar({
-      vm: this.vm,
-      hidden: this.toolBarHidden,
-      adaptHandedness: true,
-      bottomInsetVp: this.bottomInsetVp,
-      commentBarVisible: this.commentBarVisible,
-      onCommentBarVisibleChange: (visible: boolean): void => this.onCommentBarVisibleChange(visible),
-      onShareClick: (): void => this.onToolbarShare(),
-      onToast: (message: ResourceStr): void => this.showDetailToast(message)
-    })
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityRole(AccessibilityRoleType.STACK)
-}
-```
-
 ```TypeScript
 @Builder
 FullTextLayout() {
@@ -811,21 +452,27 @@ FullTextLayout() {
       this.DetailScrollList();
       this.TopBlurStrip();
     }
-    DetailToolBar({ adaptHandedness: true, /* ... */ })
+    // ...
+
+    DetailToolBar({
+      // ...
+      adaptHandedness: true,
+      // ...
+    })
   }
+  // ...
 }
 ```
 
 步骤2：实现状态栏滚动渐变模糊。模糊条以状态栏安全区为主体、下缘渐隐延伸；内层线性渐变遮罩经DST_IN混合淡化下边缘，外层离屏合成避免遮罩影响底层内容；触摸穿透。
 
-```screen
+```TypeScript
 @Builder
 TopBlurStrip() {
   if (this.topInsetVp > 0) {
     Stack() {
       Column()
-        .width('100%')
-        .height('100%')
+        // ...
         .linearGradient({
           angle: 180,
           colors: [
@@ -836,37 +483,10 @@ TopBlurStrip() {
         })
         .blendMode(BlendMode.DST_IN)
     }
-    .width('100%')
+    // ...
     .height(this.topInsetVp + DetailConstants.STATUS_BAR_BLUR_EXTRA_VP + DetailConstants.STATUS_BAR_BLUR_FADE_TAIL_VP)
     .backgroundEffect({
       radius: this.statusBarBlurProgress * DetailConstants.STATUS_BAR_BLUR_MAX_RADIUS_VP,
-      saturation: 1,
-      brightness: DetailConstants.STATUS_BAR_BLUR_BRIGHTNESS
-    })
-    .blendMode(BlendMode.SRC_OVER, BlendApplyType.OFFSCREEN)
-    .position({ x: 0, y: 0 })
-    .hitTestBehavior(HitTestMode.None)
-  }
-}
-```
-
-```TypeScript
-/** Backdrop blur strip with DST_IN fade tail */
-@Builder
-TopBlurStrip() {
-  if (this.topInsetVp > 0) {
-    Stack() {
-      Column()
-        .linearGradient({
-          angle: 180,
-          colors: [[Color.White, 0], [Color.White, this.getBlurTailSolidFraction()], [Color.Transparent, 1]]
-        })
-        .blendMode(BlendMode.DST_IN)
-    }
-    .height(this.topInsetVp + DetailConstants.STATUS_BAR_BLUR_EXTRA_VP
-      + DetailConstants.STATUS_BAR_BLUR_FADE_TAIL_VP)
-    .backgroundEffect({
-      radius: this.statusBarBlurProgress * DetailConstants.STATUS_BAR_BLUR_MAX_RADIUS_VP
       // ...
     })
     .blendMode(BlendMode.SRC_OVER, BlendApplyType.OFFSCREEN)
@@ -878,21 +498,7 @@ TopBlurStrip() {
 
 同帧推进模糊半径：滚动偏移在12vp内映射到0至1的进度，变化小于0.001时跳过状态更新。分栏模式下两栏独立滚动，取两栏滚动偏移的最大值推进。
 
-```screen
-private updateStatusBarBlur(): void {
-  let yOffset = this.scroller.currentOffset().yOffset;
-  if (this.ws.isWideLayout() && this.splitCommentMode) {
-    yOffset = Math.max(yOffset, this.commentScroller.currentOffset().yOffset);
-  }
-  const progress = Math.min(Math.max(yOffset / DetailConstants.STATUS_BAR_BLUR_END_OFFSET_VP, 0), 1);
-  if (Math.abs(progress - this.statusBarBlurProgress) > DetailConstants.STATUS_BAR_BLUR_PROGRESS_EPSILON) {
-    this.statusBarBlurProgress = progress;
-  }
-}
-```
-
 ```TypeScript
-/** Blur grows with scroll; split layout takes max of both columns' offsets */
 private updateStatusBarBlur(): void {
   let yOffset = this.scroller.currentOffset().yOffset;
   if (this.ws.isWideLayout() && this.splitCommentMode) {
@@ -909,26 +515,9 @@ private updateStatusBarBlur(): void {
 
 工具栏只挂一个TabContent，通过tabBar(this.ToolbarContent())注册。
 
-```screen
-Tabs({ barPosition: BarPosition.End, controller: this.tabsController }) {
-  this.TabContents();
-}
-.attributeModifier(new BarFloatingStyleModifier(this.barFloatingOptions()))
-.barOverlap(true)
-.scrollable(false)
-.width(this.ws.isSmLayout() ? '100%' : Math.max(0, this.ws.screenWidthVp - 32))
-.height(96)
-.translate({ y: this.hidden ? 130 : 0 })
-.opacity(this.hidden ? 0 : 1)
-.hitTestBehavior(this.hidden ? HitTestMode.None : HitTestMode.Default)
-```
-
 ```TypeScript
 Tabs({ barPosition: BarPosition.End, controller: this.tabsController }) {
-  TabContent() {
-    this.EmptyContent();
-  }
-  .tabBar(this.ToolbarContent())   // Single tabBar: trigger pill + fixed action zone
+  this.TabContents();
 }
 .attributeModifier(new BarFloatingStyleModifier(this.barFloatingOptions()))
 .barOverlap(true)
@@ -946,36 +535,7 @@ Tabs({ barPosition: BarPosition.End, controller: this.tabsController }) {
 
 正文滚动监听及统一处理入口如下：
 
-```screen
-Column() {
-  List({ scroller: this.scroller }) {
-    this.ArticleContent();
-    this.ListBottomSpacer();
-  }
-  .scrollBar(BarState.Off)
-  .edgeEffect(EdgeEffect.None)
-  .width('100%')
-  .height('100%')
-  .id(DetailConstants.DETAIL_SCROLL_ID)
-  .onDidScroll((scrollOffset: number) => {
-    this.handleArticleScroll(scrollOffset);
-  })
-  .onClick(() => this.closeCommentBar())
-}
-.layoutWeight(3)
-.height('100%')
-```
-
 ```TypeScript
-List({ scroller: this.scroller }) {
-  // ...
-}
-// Body list scroll callback: onDidScroll carries the per-frame delta
-.onDidScroll((scrollOffset: number) => {
-  this.handleArticleScroll(scrollOffset);
-})
-
-// Same delta drives the toolbar, the top bar and the status bar blur strip
 private handleArticleScroll(scrollOffset: number): void {
   const hidden = this.toolBarTracker.nextHidden(this.toolBarHidden, scrollOffset);
   if (hidden !== this.toolBarHidden) {
@@ -985,23 +545,43 @@ private handleArticleScroll(scrollOffset: number): void {
   }
   this.updateStatusBarBlur();
 }
+// ...
+@Builder
+SplitLayout() {
+  Stack({ alignContent: Alignment.Bottom }) {
+    Stack({ alignContent: Alignment.Top }) {
+      Row() {
+        Column() {
+          List({ scroller: this.scroller }) {
+            // ...
+            // ...
+          }
+          // ...
+          .onDidScroll((scrollOffset: number) => {
+            this.handleArticleScroll(scrollOffset);
+          })
+          // ...
+        }
+        // ...
+        // ...
+        // ...
+
+      }
+      // ...
+    }
+    // ...
+  }
+  // ...
+}
 ```
 
 顶部导航栏与工具栏按同一显隐状态收起与恢复（含状态栏安全区补偿）。
 
-```screen
+```TypeScript
 @Builder
 TopBar() {
   DetailTopBar({
-    onBack: this.onBack,
-    showSquareButton: this.ws.isWideLayout(),
-    topInsetVp: this.topInsetVp,
-    onSquareClick: () => {
-      this.splitCommentMode = !this.splitCommentMode;
-      Logger.info(TAG, `detail layout switched, splitCommentMode: ${this.splitCommentMode}`);
-    },
-    onSearch: (): void => this.onSearchClick(),
-    onShare: (): void => this.onToolbarShare()
+    // ...
   })
   .translate({ y: this.toolBarHidden ? -(DetailConstants.TOP_BAR_HEIGHT + this.topInsetVp) : 0 })
   .opacity(this.toolBarHidden ? 0 : 1)
@@ -1009,17 +589,9 @@ TopBar() {
 }
 ```
 
-```TypeScript
-// Top nav bar collapses and restores with the same state
-DetailTopBar({ /* ... */ })
-  .translate({ y: this.toolBarHidden ? -(DetailConstants.TOP_BAR_HEIGHT + this.topInsetVp) : 0 })
-  .opacity(this.toolBarHidden ? 0 : 1)
-  .hitTestBehavior(this.toolBarHidden ? HitTestMode.None : HitTestMode.Default)
-```
-
 步骤2：处理底部占位与多设备适配。占位高度随显隐状态切换并叠加底部安全区，保证正文末段能滚出工具栏遮挡区。宽屏全宽单栏下，正文图片按65%宽度居中；宽屏可切换正文与评论分栏。
 
-```screen
+```TypeScript
 @Builder
 ListBottomSpacer() {
   ListItem() {
@@ -1030,32 +602,17 @@ ListBottomSpacer() {
 }
 ```
 
-```TypeScript
-@Builder
-ListBottomSpacer() {
-  ListItem() {
-    Column().width('100%')
-      .height(this.toolBarHidden ? DetailConstants.BOTTOM_SPACER_COLLAPSED + this.bottomInsetVp :
-        DetailConstants.BOTTOM_SPACER_EXPANDED + this.bottomInsetVp)   // Narrow when hidden, inset-aware
-  }
-}
-```
-
 **功能3：新闻详情页工具栏智感握姿**
 
 步骤1：透传智感握姿开关。全宽单栏与分栏调用DetailToolBar时均传true。DetailToolBar声明adaptHandedness参数（默认false仅作兜底），写入悬浮样式的adaptToHandedness（见开发场景1 功能3）。
 
-```screen
+```TypeScript
 @Param adaptHandedness: boolean = false;
 ```
 
 ```TypeScript
-DetailToolBar({ adaptHandedness: true, /* ... */ })
-
-/** Offsets the floating bar toward the handedness side */
-@Param adaptHandedness: boolean = false;
-
 private barFloatingOptions(): FloatingTabBarStyle {
+  // ...
   if (Theme.BAR_MATERIAL !== null) {
     const style: FloatingTabBarStyle = {
       // ...
@@ -1078,7 +635,7 @@ private barFloatingOptions(): FloatingTabBarStyle {
 
 文章分享记录的构造如下：
 
-```screen
+```TypeScript
 const data = this.vm.buildArticleShareData();
 const record: systemShare.SharedRecord = {
   utd: utd.UniformDataType.HYPERLINK,
@@ -1089,33 +646,15 @@ const record: systemShare.SharedRecord = {
 this.showSharePanel(record);
 ```
 
-```TypeScript
-const record: systemShare.SharedRecord = {
-  utd: utd.UniformDataType.HYPERLINK,
-  content: data.schemeLink,   // In-app scheme link (built by SchemeLinkConfig)
-  title: data.sourceTitle,
-  description: data.selectedText
-};
-this.showSharePanel(record);
-```
-
 拉起系统分享面板：详情页仅负责获取并校验context，再委托SharePanel.show拉起面板。
 
-```screen
+```TypeScript
 private showSharePanel(record: systemShare.SharedRecord, options?: SharePanelOptions): void {
   const context = AppContext.getUIAbilityContext();
   if (context === undefined) {
     Logger.error(TAG, 'showSharePanel: ui ability context unavailable');
     return;
   }
-  SharePanel.show(context, record, options);
-}
-```
-
-```TypeScript
-private showSharePanel(record: systemShare.SharedRecord, options?: SharePanelOptions): void {
-  const context = AppContext.getUIAbilityContext();
-  if (context === undefined) { return; }
   SharePanel.show(context, record, options);
 }
 ```
@@ -1128,27 +667,13 @@ private showSharePanel(record: systemShare.SharedRecord, options?: SharePanelOpt
 
 步骤1：在正文段落上启用选择菜单并追加分享项。Text开启copyOption后长按弹出选择菜单，onCreateMenu判重后追加分享菜单项，onMenuItemClick把段落号与选区起止传给分享流程；段落id同时作为后续滚动定位的锚点。划线高亮与正文排版的富文本渲染见锚点源文件。
 
-```screen
+```TypeScript
 @Builder
 ParagraphText(index: number) {
   Text() {
-    ForEach(this.vm.getSegments(index), (segment: ParagraphSegment) => {
-      if (segment.highlighted) {
-        Span(segment.text)
-          .fontColor(Theme.TEXT_PRIMARY)
-          .decoration({
-            type: TextDecorationType.Underline, color: Theme.BRAND_BLUE, style: TextDecorationStyle.DASHED
-          })
-      } else {
-        Span(segment.text)
-          .fontColor(Theme.TEXT_PRIMARY)
-      }
-    }, (segment: ParagraphSegment) => `${segment.highlighted ? '1' : '0'}_${segment.text}`)
+    // ...
   }
-  .fontSize(17)
-  .lineHeight(25.6)
-  .width('100%')
-  .textAlign(TextAlign.JUSTIFY)
+  // ...
   .id(`paragraph_${index}`)
   .copyOption(CopyOptions.LocalDevice)
   .editMenuOptions({
@@ -1181,66 +706,13 @@ ParagraphText(index: number) {
 }
 ```
 
-```TypeScript
-@Builder
-ParagraphText(index: number) {
-  Text() { // ... }
-    .id(`paragraph_${index}`)
-    .copyOption(CopyOptions.LocalDevice)
-    .editMenuOptions({
-      onCreateMenu: (menuItems: TextMenuItem[]): TextMenuItem[] => {
-        const items: TextMenuItem[] = menuItems.slice();
-        let hasShare = false;
-        for (let i = 0; i < items.length; i++) {
-          if (items[i].id.equals(TextMenuItemId.SHARE)) {
-            hasShare = true;
-            break;
-          }
-        }
-        if (!hasShare) {
-          const shareItem: TextMenuItem = {
-            id: TextMenuItemId.SHARE,
-            content: $r('app.string.text_menu_share')
-          };
-          items.push(shareItem);
-        }
-        return items;
-      },
-      onMenuItemClick: (menuItem: TextMenuItem, range: TextRange): boolean => {
-        if (menuItem.id.equals(TextMenuItemId.SHARE)) {
-          this.shareHighlight(index, range.start, range.end);
-          return true;
-        }
-        return false;
-      }
-    })
-}
-```
-
 步骤2：构造划线分享数据。选中文字前后各取最多30字符。链接携带段落号与选区起止。
-
-```screen
-const data = new HighlightShareData();
-data.selectedText = paragraph.substring(clampedStart, clampedEnd);
-data.prefixText =
-  paragraph.substring(Math.max(0, clampedStart - SHARE_CONTEXT_MAX_CHARS), clampedStart).trim();
-data.suffixText =
-  paragraph.substring(clampedEnd, Math.min(paragraph.length, clampedEnd + SHARE_CONTEXT_MAX_CHARS)).trim();
-data.sourceTitle = this.title;
-data.authorName = this.authorName;
-data.publishDate = TextUtils.parsePublishDate(this.authorMeta);
-const extraInfo = `?hl=${paragraphIndex},${clampedStart},${clampedEnd}`;
-const linkConfig = SchemeLinkConfig.get('news', 'link_config.json');
-data.schemeLink = `${linkConfig.getSchemeLinkBase()}${this.articleId}${extraInfo}`;
-if (linkConfig.getWebLinkBase() !== '') {
-  data.webLink = `${linkConfig.getWebLinkBase()}${this.articleId}${extraInfo}`;
-}
-```
 
 ```TypeScript
 /** Build share data; undefined for invalid ranges */
 buildHighlightShareData(paragraphIndex: number, start: number, end: number): HighlightShareData | undefined {
   try {
+    // ...
     const data = new HighlightShareData();
     data.selectedText = paragraph.substring(clampedStart, clampedEnd);
     data.prefixText =
@@ -1254,6 +726,7 @@ buildHighlightShareData(paragraphIndex: number, start: number, end: number): Hig
     // ...
     return data;
   } catch (e) {
+    // ...
     return undefined;
   }
 }
@@ -1261,7 +734,7 @@ buildHighlightShareData(paragraphIndex: number, start: number, end: number): Hig
 
 步骤3：构造阅读分享拓展数据记录。webLink为空时抛错，再创建空PNG文件并转成文件URI。阅读分享拓展数据记录填入卡片类型、图片URI、来源标题、链接、前后文等字段。
 
-```screen
+```TypeScript
 private buildRevisitShareData(data: HighlightShareData,
   context: common.UIAbilityContext): systemShare.ReadingExtendedShareRecordData {
   if (data.webLink === '') {
@@ -1272,8 +745,7 @@ private buildRevisitShareData(data: HighlightShareData,
     const posterFile = fileIo.openSync(posterPath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
     fileIo.closeSync(posterFile);
   } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `create empty system poster file failed: ${error.code} ${error.message}`);
+    // ...
     throw new Error('create empty system poster file failed');
   }
   const revisit: systemShare.ReadingExtendedShareRecordData = {
@@ -1282,37 +754,6 @@ private buildRevisitShareData(data: HighlightShareData,
     sourceTitle: data.sourceTitle,
     appLink: data.webLink !== '' ? data.webLink : data.schemeLink,
     readingShareStyle: systemShare.ReadingShareRecordStyle.STYLE_HIGHLIGHT_CONTENT,
-    prefixText: data.prefixText,
-    suffixText: data.suffixText,
-    author: data.authorName,
-    publishDate: data.publishDate,
-    sharerName: data.sharerName,
-    appSlogan: data.appSlogan
-  };
-  return revisit;
-}
-```
-
-```TypeScript
-/** Empty PNG created at output path first: the system writes the generated card image there */
-private buildRevisitShareData(data: HighlightShareData,
-  context: common.UIAbilityContext): systemShare.ReadingExtendedShareRecordData {
-  if (data.webLink === '') {
-    throw new Error('revisit share requires an https webLink');
-  }
-  const posterPath = `${context.cacheDir}/share_system_poster_${Date.now()}.png`;
-  try {
-    const posterFile = fileIo.openSync(posterPath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
-    fileIo.closeSync(posterFile);
-  } catch (e) {
-    throw new Error('create empty system poster file failed');
-  }
-  const revisit: systemShare.ReadingExtendedShareRecordData = {
-    revisitShareRecordType: systemShare.RevisitShareRecordType.READING_SHARE,
-    generatedImageUri: fileUri.getUriFromPath(posterPath),
-    sourceTitle: data.sourceTitle,
-    appLink: data.webLink !== '' ? data.webLink : data.schemeLink,
-    readingShareStyle: systemShare.ReadingShareRecordStyle.STYLE_HIGHLIGHT_CONTENT
     // ...
   };
   return revisit;
@@ -1321,30 +762,7 @@ private buildRevisitShareData(data: HighlightShareData,
 
 步骤4：构造系统海报卡片记录。记录本体为文本记录，携带阅读分享拓展数据记录字段，面板中文本卡片与海报大卡并存。构建失败时不生成海报卡片，仅保留文本卡片。
 
-```screen
-private buildSystemPosterRecord(data: HighlightShareData): systemShare.SharedRecord {
-  const context = AppContext.getUIAbilityContext();
-  let revisit: systemShare.ReadingExtendedShareRecordData | undefined = undefined;
-  if (context !== undefined) {
-    try {
-      revisit = this.buildRevisitShareData(data, context);
-    } catch (e) {
-      const error = e as BusinessError;
-      Logger.error(TAG, `buildRevisitShareData failed: ${error.code} ${error.message}`);
-    }
-  }
-  const record: systemShare.SharedRecord = {
-    utd: utd.UniformDataType.TEXT,
-    content: revisit === undefined ? this.buildShareTextContent(data) : data.selectedText,
-    title: data.sourceTitle,
-    revisitShareRecordData: revisit
-  };
-  return record;
-}
-```
-
 ```TypeScript
-/** Text record with revisit data; degrades to plain text when context unavailable */
 private buildSystemPosterRecord(data: HighlightShareData): systemShare.SharedRecord {
   const context = AppContext.getUIAbilityContext();
   let revisit: systemShare.ReadingExtendedShareRecordData | undefined = undefined;
@@ -1367,29 +785,14 @@ private buildSystemPosterRecord(data: HighlightShareData): systemShare.SharedRec
 
 步骤5：以详情预览大卡拉起面板。补建划线高亮后构造展示选项，previewMode取DETAIL。
 
-```screen
-private invokeHighlightShare(paragraphIndex: number, start: number, end: number, data: HighlightShareData): void {
-  try {
-    this.vm.addHighlight(paragraphIndex, start, end);
-    const options = new SharePanelOptions();
-    options.previewMode = systemShare.SharePreviewMode.DETAIL;
-    this.showSharePanel(this.buildSystemPosterRecord(data), options);
-    Logger.info(TAG, `highlight system-poster share invoked: [${start}, ${end})`);
-  } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `invokeHighlightShare failed: ${error.code} ${error.message}`);
-  }
-}
-```
-
 ```TypeScript
-/** Open share panel with system poster record (DETAIL preview); degrades to plain text on failure */
 private invokeHighlightShare(paragraphIndex: number, start: number, end: number, data: HighlightShareData): void {
   try {
     this.vm.addHighlight(paragraphIndex, start, end);
     const options = new SharePanelOptions();
     options.previewMode = systemShare.SharePreviewMode.DETAIL;
     this.showSharePanel(this.buildSystemPosterRecord(data), options);
+    // ...
   } catch (e) {
     // ...
   }
@@ -1403,97 +806,27 @@ private invokeHighlightShare(paragraphIndex: number, start: number, end: number,
 
 在module.json5中声明可响应的技能：注册https、immnews与immreader三协议（immreader为阅读器深链），使链接可拉起应用。
 
-```screen
-{
-  "module": {
-    "name": "immersivereadingsample",
-    "type": "entry",
-    "description": "$string:module_desc",
-    "mainElement": "ImmersiveReadingAbility",
-    "deviceTypes": [
-      "phone",
-      "tablet"
-    ],
-    "deliveryWithInstall": true,
-    "installationFree": false,
-    "pages": "$profile:main_pages",
-    "routerMap": "$profile:route_map",
-    "metadata": [
-      {
-        "name": "ohos.arkui.UIMaterial.state",
-        "value": "enable"
-      }
-    ],
-    "abilities": [
-      {
-        "name": "ImmersiveReadingAbility",
-        "srcEntry": "./ets/entryability/EntryAbility.ets",
-        "description": "$string:entry_ability_desc",
-        "icon": "$media:layered_image",
-        "label": "$string:entry_ability_label",
-        "startWindowIcon": "$media:startIcon",
-        "startWindowBackground": "$color:start_window_background",
-        "exported": true,
-        "skills": [
-          {
-            "entities": [
-              "entity.system.home"
-            ],
-            "actions": [
-              "ohos.want.action.home"
-            ]
-          },
-          {
-            "entities": [
-              "entity.system.browsable"
-            ],
-            "actions": [
-              "ohos.want.action.viewData"
-            ],
-            "uris": [
-              {
-                "scheme": "https",
-                "host": "news.example.com"
-              },
-              {
-                "scheme": "immnews"
-              },
-              {
-                "scheme": "immreader"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "extensionAbilities": [
-      {
-        "name": "EntryBackupAbility",
-        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
-        "type": "backup",
-        "exported": false,
-        "metadata": [
-          {
-            "name": "ohos.extension.backup",
-            "resource": "$profile:backup_config"
-          }
-        ],
-      }
-    ]
-  }
-}
-```
-
 ```JSON5
-// module.json5: declare the skill that can be launched via link
 "skills": [
+  // ...
   {
-    "entities": ["entity.system.browsable"],
-    "actions": ["ohos.want.action.viewData"],
+    "entities": [
+      "entity.system.browsable"
+    ],
+    "actions": [
+      "ohos.want.action.viewData"
+    ],
     "uris": [
-      { "scheme": "https", "host": "news.example.com" },
-      { "scheme": "immnews" },
-      { "scheme": "immreader" }
+      {
+        "scheme": "https",
+        "host": "news.example.com"
+      },
+      {
+        "scheme": "immnews"
+      },
+      {
+        "scheme": "immreader"
+      }
     ]
   }
 ]
@@ -1501,45 +834,24 @@ private invokeHighlightShare(paragraphIndex: number, start: number, end: number,
 
 > 注意
 >
-> 上述skills仅声明应用可响应的链接类型，不代表已完成App Linking配置。若启用https App Linking，应将https单独放在一个skill对象中，并在该对象与uris同级设置"domainVerify": true，而不是写入uris数组项；同时还需开通App Linking服务，在AGC中关联实际域名，在域名服务器配置/.well-known/applinking.json并完成调试。news.example.com为示例域名，实际项目需替换；immnews和immreader为自定义协议深链，不依赖App Linking域名校验。
+> 上述skills仅声明应用可响应的链接类型，不代表已完成App Linking配置。若启用https App Linking，应将https单独放在一个skill对象中，并在该对象与uris同级设置"domainVerify": true，而不是写入uris数组项；同时还需开通App Linking服务，在HarmonyOS开发者中心关联实际域名，在域名服务器配置/.well-known/applinking.json并完成调试。news.example.com为示例域名，实际项目需替换；immnews和immreader为自定义协议深链，不依赖App Linking域名校验。
 
 在入口Ability冷/热启动路径捕获深链：冷启动暂存uri，窗口创建后按协议分流派发；热启动直接路由。
 
-```screen
+```TypeScript
 private pendingUri: string = '';
-private uiContextRef: UIContext | undefined = undefined;
-private mainWindow: window.Window | undefined = undefined;
-private windowState: WindowSizeState | undefined = undefined;
+// ...
 
 // launchParam unused but kept to match the standard UIAbility onCreate signature (review fix)
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-  try {
-    this.context.getApplicationContext().setColorMode(ConfigurationConstant.ColorMode.COLOR_MODE_NOT_SET);
-  } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `Failed to set color mode: ${error.code} ${error.message}`);
-  }
-  Logger.info(TAG, 'onCreate');
-  GlobalContext.getContext().setObject('abilityWant', want);
-  GlobalContext.getContext().setObject('abilityContext', this.context);
-  AppContext.setUIAbilityContext(this.context);
-  // Write the current system color mode on cold start (later updated by onConfigurationUpdate)
-  AppStorage.setOrCreate('immersivereading_systemColorMode', this.context.config.colorMode);
-  PreferencesUtil.createFontPreferences(this.context);
-  // Capture the deep link uri; dispatched in onWindowStageCreate on cold start
+  // ...
   const uri = want?.uri;
   if (uri !== undefined && uri !== '') {
     this.pendingUri = uri;
   }
 }
 
-onConfigurationUpdate(newConfig: Configuration): void {
-  // Write system dark mode changes into AppStorage for the reading page's 'follow system' linkage
-  AppStorage.setOrCreate('immersivereading_systemColorMode', newConfig.colorMode);
-  Logger.info(TAG, `onConfigurationUpdate colorMode=${newConfig.colorMode}`);
-  // Re-apply the status bar color so the visible page switches with the system mode
-  StatusBarUtils.applyAdaptiveContentColor(this.context);
-}
+// ...
 
 onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   // Hot-start deep link: dispatch by scheme shape (news detail / reader book)
@@ -1547,172 +859,10 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   if (uri !== undefined && uri !== '') {
     this.dispatchDeepLink(uri);
   }
-  Logger.info(TAG, `onNewWant, launch reason: ${launchParam.launchReason}`);
+  // ...
 }
 
-onDestroy(): void {
-  Logger.info(TAG, 'onDestroy');
-}
-
-onWindowStageCreate(windowStage: window.WindowStage): void {
-  Logger.info(TAG, 'onWindowStageCreate');
-  try {
-    const windowClass: window.Window = windowStage.getMainWindowSync();
-    this.mainWindow = windowClass;
-    // Immersive full-screen layout, set once per app lifecycle
-      windowClass.setWindowLayoutFullScreen(true)
-        .catch((err: BusinessError): void => {
-          Logger.error(TAG, `setWindowLayoutFullScreen failed: ${err.code} ${err.message}`);
-        });
-      // Full-screen may hide system bars (observed on tablets); keep them explicitly visible
-      windowClass.setWindowSystemBarEnable(['status', 'navigation'])
-        .catch((err: BusinessError): void => {
-          Logger.error(TAG, `setWindowSystemBarEnable failed: ${err.code} ${err.message}`);
-        });
-    // Frozen after first collection: status bar toggling must not re-layout reading text
-    let insetsCaptured: boolean = false;
-    let updateAvoidArea = (): void => {
-      if (insetsCaptured) {
-        return;
-      }
-      let systemRect = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_SYSTEM);
-      let navRect = windowClass.getWindowAvoidArea(window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR);
-      AppStorage.setOrCreate('immersivereading_topRectHeight', systemRect.topRect.height + systemRect.topRect.top);
-      AppStorage.setOrCreate('immersivereading_bottomRectHeight',
-        Math.max(systemRect.bottomRect.height, navRect.bottomRect.height));
-      insetsCaptured = true;
-    };
-    updateAvoidArea();
-    windowClass.on('avoidAreaChange', updateAvoidArea);
-  } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `Failed to setup main window: ${error.code} ${error.message}`);
-  }
-  if (this.pendingUri !== '') {
-    const detailParams = DeepLinkParser.parseDetailUri(this.pendingUri);
-    const readerParams = detailParams === undefined ? ReaderLinkParser.parseBookUri(this.pendingUri) : undefined;
-    if (detailParams !== undefined) {
-      DetailRouteState.get().setPendingParams(detailParams);
-      AppStorage.setOrCreate('immersivereading_pendingDeepLinkUrl', AppConstants.ROUTE_DETAIL);
-      AppStorage.setOrCreate('immersivereading_pendingDeepLinkParams', detailParams);
-    } else if (readerParams !== undefined) {
-      // Stash params; the home page pushes the target in onPageShow (avoids a router race)
-      ReaderRouteState.get().setPendingParams(readerParams);
-      AppStorage.setOrCreate('immersivereading_pendingDeepLinkUrl', 'pages/ReaderPage');
-      AppStorage.setOrCreate('immersivereading_pendingDeepLinkParams', readerParams);
-    } else {
-      // Unrecognized URI: keep the default home page (pages/Index)
-    }
-    this.pendingUri = '';
-  }
-  // Window size baseline collection (dependency of the news-side breakpoint layout)
-  try {
-    const displayInfo = display.getDefaultDisplaySync();
-    WindowSizeState.stashInitialSize(displayInfo.width, displayInfo.height, displayInfo.densityPixels);
-  } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `Failed to stash initial display size: ${error.code} ${error.message}`);
-  }
-  windowStage.loadContent('pages/Index', (err: BusinessError<void>) => {
-    if (err.code) {
-      Logger.error(TAG, `Failed to load the content. Cause: ${err.code} ${err.message}`);
-      return;
-    }
-    const mainWindow = this.mainWindow;
-    if (mainWindow === undefined) {
-      Logger.error(TAG, 'Main window unavailable, skip ui context init');
-      return;
-    }
-    try {
-      this.uiContextRef = mainWindow.getUIContext();
-    } catch (e) {
-      const error = e as BusinessError;
-      Logger.error(TAG, `Failed to get ui context: ${error.code} ${error.message}`);
-      return;
-    }
-    this.initWindowState();
-    Logger.info(TAG, 'Succeeded in loading the content: pages/Index');
-  });
-}
-
-/** Truncate a deep link uri for logging (full links may carry query content; keep logs lean) */
-private safeUriForLog(uri: string): string {
-  const maxUriLogLen: number = 64;
-  return uri.length <= maxUriLogLen ? uri : `${uri.substring(0, maxUriLogLen)}...`;
-}
-
-private routeToDetail(uri: string): void {
-  const shortUri: string = this.safeUriForLog(uri);
-  try {
-    const params = DeepLinkParser.parseDetailUri(uri);
-    if (params === undefined) {
-      Logger.warn(TAG, `No article marker in uri: ${shortUri}`);
-      return;
-    }
-    if (this.uiContextRef === undefined) {
-      Logger.warn(TAG, `UIContext not ready, uri deferred: ${shortUri}`);
-      this.pendingUri = uri;
-      return;
-    }
-    const router = this.uiContextRef.getRouter();
-    const state = router.getState();
-    Logger.info(TAG, `route state: index=${state.index}, path=[${state.path}], name=[${state.name}]`);
-    if (state.name === 'NewsDetailPage') {
-      const routeState = DetailRouteState.get();
-      if (routeState.currentArticleId !== '' && routeState.currentArticleId === params.articleId) {
-        const eventData: emitter.EventData = {
-          data: { 'paragraph': params.targetParagraph, 'start': params.highlightStart, 'end': params.highlightEnd }
-        };
-        emitter.emit({ eventId: AppConstants.EVENT_SCROLL_REQUEST }, eventData);
-        Logger.info(TAG, `Same article on top, request highlight scroll: ${shortUri}`);
-        return;
-      }
-      router.replaceUrl({ url: AppConstants.ROUTE_DETAIL, params: params })
-        .catch((err: BusinessError): void => {
-          Logger.error(TAG, `replaceUrl detail failed: ${err.code} ${err.message}`);
-        });
-      Logger.info(TAG, `Replaced top detail by uri: ${shortUri}`);
-    } else {
-      RouterUtils.safePush(this.uiContextRef, AppConstants.ROUTE_DETAIL, params);
-      Logger.info(TAG, `Routed to detail by uri: ${shortUri}`);
-    }
-  } catch (err) {
-    const error = err as BusinessError;
-    Logger.error(TAG, `routeToDetail failed: ${error.code} ${error.message}`);
-  }
-}
-
-/** Hot-start deep link dispatch: news article link → detail route, reader book link → reader route */
-private dispatchDeepLink(uri: string): void {
-  if (DeepLinkParser.parseDetailUri(uri) !== undefined) {
-    this.routeToDetail(uri);
-    return;
-  }
-  if (ReaderLinkParser.parseBookUri(uri) !== undefined) {
-    this.routeToReader(uri);
-  }
-}
-```
-
-```TypeScript
-// Entry Ability: capture the deep link uri on cold start (dispatched in onWindowStageCreate),
-// route on hot start by scheme (news detail / reader book)
-private pendingUri: string = '';
-
-onCreate(want: Want): void {
-  const uri = want?.uri;
-  if (uri !== undefined && uri !== '') {
-    this.pendingUri = uri;
-  }
-}
-
-onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-  // Hot-start deep link: dispatch by scheme shape (news detail / reader book)
-  const uri = want?.uri;
-  if (uri !== undefined && uri !== '') {
-    this.dispatchDeepLink(uri);
-  }
-}
+// ...
 
 /** Hot-start deep link dispatch: news article link → detail route, reader book link → reader route */
 private dispatchDeepLink(uri: string): void {
@@ -1728,13 +878,13 @@ private dispatchDeepLink(uri: string): void {
 
 > 说明
 >
-> launchParam为框架传入的默认参数，示例未在onCreate()使用该参数，故省略。
+> launchParam为框架传入参数，onCreate保留完整方法签名；与深链无关的初始化代码通过// ...省略。
 
 **功能6：新闻详情页边看边评**
 
 步骤1：在宽屏下开启正文与评论双栏。顶部右上角分栏按钮切换splitCommentMode。SplitLayout按3:2布置正文与评论，中间以0.5vp细分界线分隔（颜色取不透明度为5%的黑色，仅提示分界，降低视觉干扰），两栏独立滚动且共用同一显隐状态。
 
-```screen
+```TypeScript
 @Builder
 SplitLayout() {
   Stack({ alignContent: Alignment.Bottom }) {
@@ -1743,103 +893,53 @@ SplitLayout() {
         Column() {
           List({ scroller: this.scroller }) {
             this.ArticleContent();
-            this.ListBottomSpacer();
+            // ...
           }
-          .scrollBar(BarState.Off)
-          .edgeEffect(EdgeEffect.None)
-          .width('100%')
-          .height('100%')
-          .id(DetailConstants.DETAIL_SCROLL_ID)
+          // ...
           .onDidScroll((scrollOffset: number) => {
             this.handleArticleScroll(scrollOffset);
           })
-          .onClick(() => this.closeCommentBar())
+          // ...
         }
         .layoutWeight(3)
-        .height('100%')
+        // ...
 
         Divider()
           .vertical(true)
-          .height('100%')
+          // ...
           .strokeWidth(0.5)
           .color(Theme.SPLIT_DIVIDER)
 
         Column() {
           List({ scroller: this.commentScroller }) {
             this.CommentsContent(true);
-            this.ListBottomSpacer();
+            // ...
           }
-          .scrollBar(BarState.Off)
-          .edgeEffect(EdgeEffect.None)
-          .width('100%')
-          .height('100%')
+          // ...
           .onDidScroll((scrollOffset: number) => {
             this.handleArticleScroll(scrollOffset);
           })
-          .onClick(() => this.closeCommentBar())
+          // ...
         }
         .layoutWeight(2)
-        .height('100%')
+        // ...
       }
-      .width('100%')
-      .height('100%')
-
-      this.TopBlurStrip();
-    }
-    .width('100%')
-    .height('100%')
-
-    DetailToolBar({
-      vm: this.vm,
-      hidden: this.toolBarHidden,
-      adaptHandedness: true,
-      bottomInsetVp: this.bottomInsetVp,
-      commentBarVisible: this.commentBarVisible,
-      onCommentBarVisibleChange: (visible: boolean): void => this.onCommentBarVisibleChange(visible),
-      onShareClick: (): void => this.onToolbarShare(),
-      onToast: (message: ResourceStr): void => this.showDetailToast(message)
-    })
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityRole(AccessibilityRoleType.STACK)
-}
-```
-
-```TypeScript
-@Builder
-SplitLayout() {
-  Stack({ alignContent: Alignment.Bottom }) {
-    Row() {
-      Column() {
-        List({ scroller: this.scroller }) {
-          this.ArticleContent();
-          // ...
-        }
-        .onDidScroll((scrollOffset: number) => this.handleArticleScroll(scrollOffset))
-      }
-      .layoutWeight(3)
-
-      Divider().vertical(true).strokeWidth(0.5).color(Theme.SPLIT_DIVIDER)
-
-      Column() {
-        List({ scroller: this.commentScroller }) {
-          this.CommentsContent(true);
-          // ...
-        }
-        .onDidScroll((scrollOffset: number) => this.handleArticleScroll(scrollOffset))
-      }
-      .layoutWeight(2)
+      // ...
     }
     // ...
-    DetailToolBar({ adaptHandedness: true /* ... */ })
+    DetailToolBar({
+      // ...
+      adaptHandedness: true,
+      // ...
+    })
   }
+  // ...
 }
 ```
 
 步骤2：复用底部工具栏的评论输入框。点击评论输入框后切换commentBarVisible，工具栏区域从Tabs悬浮栏切换为内联CommentBox。发送或收起后恢复悬浮栏。
 
-```screen
+```TypeScript
 Column() {
   if (this.commentBarVisible) {
     this.CommentBox();
@@ -1876,23 +976,6 @@ Column() {
 .accessibilityLevel('no')
 ```
 
-```TypeScript
-// Toolbar build: the inline comment bar and the floating bar are mutually exclusive
-Column() {
-  if (this.commentBarVisible) {
-    this.CommentBox();
-  }
-  if (!this.commentBarVisible) {
-    Tabs({ barPosition: BarPosition.End, controller: this.tabsController }) {
-      this.TabContents();       // Same floating toolbar Tabs as feature 1 step 3
-    }
-    .attributeModifier(new BarFloatingStyleModifier(this.barFloatingOptions()))
-    .barOverlap(true)
-  }
-}
-.width('100%')
-```
-
 ### 常见问题
 
 * 问题1：工具栏隐藏与恢复时抖动。滚动回调触发频率高，不要逐帧修改工具栏位置。回调中只更新工具栏显隐目标状态，由显式动画完成过渡。用累积增量加阈值判断方向，避免小幅度滚动反复触发相反方向的动画。
@@ -1925,16 +1008,16 @@ Column() {
 表6：小说阅读页 功能×机型 适配矩阵
 
 |功能 \ 机型|直板机|双折叠（展开态）|阔折叠（折叠态）|阔折叠（展开态）/三折叠（全展开态）/平板横屏|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|小说阅读页沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nA_uNannQyijNhbrnyX_Tw/zh-cn_image_0000002835387343.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A95A784E3C8FC3097054D9B98CDE6E51ADC48B3866B225F05A079E512AE52C8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cENYzJeAQgervQJ1Q2CTxw/zh-cn_image_0000002807107586.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F27DD25C5DC40D3FD7595D99418C515C7B88220449882A76331C71995BD25C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Ltb9jrgmSGOD5BJgsAo8jw/zh-cn_image_0000002835387385.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8C294D56F8B348ED5F983A25AFBE375CDD0AF751E6B3490C427BBE7333FD05 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/c-b0PXKYSqm7v4MNmZprXA/zh-cn_image_0000002807107630.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD82C500199B7E48340E594581729D2D0743885C190387A9F63EAAEB76B8E2B "单击放大")|
-|小说阅读页智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Jyi_S4RbRXafLfzkAGIyeg/zh-cn_image_0000002835387357.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1981B44F585B33B5E8DF0DD699D2B0F46A2E902CD49C3F33C87D1443DEE85106 "单击放大")|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/XxTPaBN-QlG3VApaIVYKZg/zh-cn_image_0000002806947690.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF95026878AD9524D98D028944085DB13C646C3256E166B13D81DEE7532BFC65 "单击放大")|
-|双页模式|/|/|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/KlzWYWuXSEO4nwOAVUeQmA/zh-cn_image_0000002835547281.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=298014F42A6A19F96BEF8665CD4A9F6875558A12B46651847097EE5BD047F880 "单击放大")|
-|翻页设计-覆盖翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ZtFYLSYwQnOiXtA6EOf73g/zh-cn_image_0000002806947650.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B385007F58F9BA825CC7AE3D226B479A6C04E7FEB01B6D6763FADADEF50E5801 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/m8agC0udRi-TUaPB6BgUOA/zh-cn_image_0000002835387375.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AD03AF42689574107308B30FF8FA8DA2AEEA0DC0B864BB13F53526CEBF5DFE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/h7DIsKz3SJuluDwuKXDTyQ/zh-cn_image_0000002835387369.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF053D543A805901C14AAEA0D348008CC0D40FC0EC1E0E439300D70EB5AFD57 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/g97jfhk7S3GpOEY-F4jaqQ/zh-cn_image_0000002807107582.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E967BF2995485BF6750B2CC790C2BBD320566B96DDF5A9482BF10F1596C16F62 "单击放大")|
-|翻页设计-仿真翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/QXWWEY2PT1m4XE17VMdK9Q/zh-cn_image_0000002835387331.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48C7DC43BAC0F11D915C6D72872B93E7BFA51464317E10EC02495D9BEC92932 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/DpzOoLg-SYGzScdb--rKAw/zh-cn_image_0000002835547363.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=421D47C1B1C61C68A5E23038A0B05784AE9C1F3352DB3FC9E3992C1CA9A9ECEB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/maf90t2VQUyoBIGxxwQNrw/zh-cn_image_0000002835547359.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=889BCD560070C88D1388A5227E1C92CA0FC56FA7C4940397EA32B0063531E630 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/EiHjYRQyQz6_kGd5DjMYuQ/zh-cn_image_0000002835547315.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3136BE391264B3229EC72F2C0C5FE4120142C633CC4DEA4BFC76CD21DD660E11 "单击放大")|
-|翻页设计-上下翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Vqzc2rSaTnCqujPzTTpQnw/zh-cn_image_0000002835547311.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5240B7E22DD70A2CD1F04B029926DA1C784653B1449EF780DCFE9ACCC3EC6154 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/IvbNiXGoQ4Ck5s-bAslxHg/zh-cn_image_0000002807107574.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A521F87A50D47FD998B4E477F56F7D806FA9881252051D5815240CD334DC706 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JK9yCXfkTRC4Ht43sIo1gA/zh-cn_image_0000002806947658.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=512006AD8BA2C1CF717509B1E2B5C25733EE43EF4EB589ACF469687B14FEA3E2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/xZVv93ncQfOmxsv9NUViRg/zh-cn_image_0000002807107616.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=26E88D5C343E5202BA21B0996C1F2E1322B70CD7FA074C8D5066F23D7BC4AC52 "单击放大")|
-|小说阅读系统分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-aEcYfLiToG6xSw_NtF_ww/zh-cn_image_0000002835387363.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=774E5D55112D8E798A8B8AE0807DE35D88DD37B98A91E6E4866DBBD9AA17D08E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Kt_uYpfXQMex9pE0Dxxgaw/zh-cn_image_0000002806947680.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7D267BF99EFBDB3F31DEC99D304F67F72ECB57CD1D5A00A85669DAB1101894 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XYpmacgkTMugAflABJpmLA/zh-cn_image_0000002806947676.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C2D161F73743AF349A23FBED6B18A7204DDDF7B15E544CFF1FB6A731DCB554 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/mWHpcbynSEeF-GA3XkV82A/zh-cn_image_0000002807107636.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5323657E6674C7B7E22B8E1B8504C300BE73043CD8E92CA13323B71835843654 "单击放大")|
-|小说阅读划线分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/tLe1gY_XR-WcRA2dUpRDTw/zh-cn_image_0000002835547351.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F3EBEE6B072E1DBD77A3DBE74110C5406D50AFCF61F2432D53A281D3994EBCD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/rd71pFruT9qEDULaiT6dkA/zh-cn_image_0000002806947694.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98A021224D28E5E6E004A2EA6122BFFCE6B7BAFC893D91350D4AB57D5FEBFF0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/MLL2zgTOTACpTBvgfQBp7A/zh-cn_image_0000002835387355.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F8B38F94D03CDD2FD1BB57A92C0DCE626B8990A2544FC36101FEB0A3F5A8189 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/kK4dnkTdSIO8eILGApBV5A/zh-cn_image_0000002806947654.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A082C7927C5B2C1D6036E08BB6F8F397AE74F495B4A53E1BBB12F7D9F8294023 "单击放大")|
-|听书页面多设备适配|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NC6maIfZRDuYIRaJebN5-Q/zh-cn_image_0000002835387315.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D8C51C3A70DA03AB85DA4C14B510BCEE4F065B06DFA5CA6BCC1B8E86A72F7C3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pwhHx95-SU6IAD-vmXXyQQ/zh-cn_image_0000002835547347.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=91EF650B1E484EDA39E6D3061F9E26BD2F5FA2A69A3A11ECAAD7760CC626B095 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BuEODSv2SZ-ycNhvglL2Qg/zh-cn_image_0000002807107620.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C1C509CF791EBDD83F98B9252C5C9D36F9BAEF5A8BEC130F8695EE56575865 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nKjWAzoLTvekgLpzJBwD0Q/zh-cn_image_0000002835547299.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A02B3D309C7B50340918F9B9B83B4817B7AE1CFC27F82561ADDB8090B0750E4D "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|小说阅读页沉浸光感|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/TaYUBQXzTWWk_cvtF5jdQQ/zh-cn_image_0000002839126685.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C401FA6C297DB808D7C3B84B87D467F903CC4D86FC6D2E3DB658CEE621A3F9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qW-6j6JFSQebca6ZLQrqUQ/zh-cn_image_0000002811166776.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50589165FBD37D2C5E085E7C0A6568CB87375FBE34B5D6CFD70A4E0A5CC4FEE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/NkzBVQJJQHqrbgK6VHLBEA/zh-cn_image_0000002839206697.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6C7AEC64D767F16B472BFE552FDF086DB2A524504A52BF5E9070A41551EE37)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Y53F8qCZSc6zKEJG6h2dNg/zh-cn_image_0000002811006792.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C117758B2BF2317A1843361A946B217813DFF7C1B43ACE23938C4FE4CD73FFF)|
+|小说阅读页智感握姿|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/o7qWn_6LSzCFBGRtgDofpw/zh-cn_image_0000002839126687.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51FA8CD0A526010F1CEFD8EED40FCC87E40643EC9CD2C4C7CD2F47B43C9BA22)|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/6GgEr9aiRqSO9SIBzjJeZQ/zh-cn_image_0000002811166778.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=05074F85F48761F48347447E4A36E39B62DF4F6713C1B56EC827C5DDC2E27AFE)|
+|双页模式|/|/|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/14uzW38cSXassIi-t1k9TQ/zh-cn_image_0000002839206699.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C652AA66580069D55981E1089364612B85EC452AC86695A74CD4280C29B1B4)|
+|翻页设计-覆盖翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/_wt7H8l0QCq4rXeMwn0TeA/zh-cn_image_0000002811006794.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B31458E75B185D1D1C395189E47083210AAE181620CC71EC012A9B4E869D88)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/x-GpU0P0TMul9cGoyRQAbg/zh-cn_image_0000002839126689.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F7669000E45736FE9AD96A7815F933F4DF8E18890B01B244D6E7EFD46142AE8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/_jfr-sPPSy-2GR8HEag_YQ/zh-cn_image_0000002811166780.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=53E283B2002FA3E8426692E586BC9DF917C50106327044657357D9FE68044156)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/tbZoV__ISLaSiqKC9awY7w/zh-cn_image_0000002839206701.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=62BFA2266672DFC6A763BB669E58D3EAB97C3E93D34DD6DD0E1C390619B2F95D)|
+|翻页设计-仿真翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/BR2nPQDFSMyy-GC_emVVrA/zh-cn_image_0000002811006796.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8EFD89EBDECE79E2B9AAC5464844B0D459C8E5E07FC777CBE08D7234D9A601)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/MwnViXPVTfKSWExuxphy7A/zh-cn_image_0000002839126691.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA9C88C1D1CA4C36CE2BF2113F6C46A33265B919CFA3C61B99AD44574044ABB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/4ncaX0QeQ3WmOKOPL5kb7Q/zh-cn_image_0000002811166782.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7363C0773D2EDE6365DE16188096096416AC763FF7D767BB0BEC7166A63E4E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/M4LKSsNwTi2o8bfTSgtsFw/zh-cn_image_0000002839206703.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E15FAE1893258E80C739685CC94262BFAABA277123FEDC9D031673C0588BD05)|
+|翻页设计-上下翻页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/RGoMsnA0QaO_Eu5NTD3H1Q/zh-cn_image_0000002811006798.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FF0EE259FF39628F21B3A40E54D4BC184852B4B5C011BC944162F7F0949FD3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/iHsLuC0eSMqlDZzA_CR7dg/zh-cn_image_0000002839126693.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D3F6F7770191A6E816351E80CAFB9E77F669BF50930EE6EF9718DA22619C0E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/O23bmVUMRiCC0oAHcvzRdQ/zh-cn_image_0000002811166784.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A0D6BD677A631282E9F0E11661B2D59E4042DFDFC119AEF0315C39143F384B4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/2S9JaqJPQ9iCczE9ATN75w/zh-cn_image_0000002839206705.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4018F37EA4DE9AF520DF2048C2F237D777D9F79FCFCC3447B462A133B4A3111D)|
+|小说阅读系统分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Wfl4pjjwTmOwfshV2mfhHQ/zh-cn_image_0000002811006800.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=986E8C9FF6C615ED51929F73324AB4E89B61FD52E267AEE5B2610F3E1EE09D21)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/0S8ObKC2QfWYo8jxk6XsmA/zh-cn_image_0000002839126695.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C357133928AFCFF5EC6F09610F3B8E793EFD1260EC39B9CF492CBBB5666655)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/xol6jj8-SiOC41z4YIGkew/zh-cn_image_0000002811166786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=206F24400491D12BE317E77D027FAC43A1AF1AA741FC0F1428E4F9E1269C3708)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ajRGXVsLS3OojNl8gfEa-Q/zh-cn_image_0000002839206707.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6EC5E4AF12474D911325188C57BE47C4BE85AD79C210E46663A43910414B1B)|
+|小说阅读划线分享|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/DBJZmS2nR8uMDmcAMjmOJQ/zh-cn_image_0000002811006802.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8919F3A7F49C93D33C8C908C38A29A5D0C5DE71C9DF7DE2B3E3B0F501BB80A41)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1WMG2fgcRVGyJGKYDLbrmA/zh-cn_image_0000002839126697.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A81C2A4DB470C8E0A20ED53F71652E1CE8CBBD1EFACAC4F2EA8836DC2EFBA0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/OtrBLFpvSwenDcen53XSEA/zh-cn_image_0000002811166788.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DB2A3ECF8822C58A33BE25436E1FAB2336E0DA6BD47DC25DA146DC0CBB2DCC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rwjSZq3ZRiSoBwRQWm32pw/zh-cn_image_0000002839206709.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60FA8C089C92BFC10383558149C3F515C719A23EC52BC79E2BC22308DAF5F70)|
+|听书页面多设备适配|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/gpCliKffTz-SluFF2OkePQ/zh-cn_image_0000002811006804.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8626B1AA2C521E5BBC151E98EFE91FAE64019F9241D2AD92D066367AC2168A5F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Itk_MeNXRqGpR7dETiy_ug/zh-cn_image_0000002839126699.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E643A302B0B29F519E72D3CD0B4E770F9571A71718E9D18A00E19A0122456C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/LfSXnPXnTRmK27o5EtbAQA/zh-cn_image_0000002811166790.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=926055FDAA2F980633F3D1CBB9983016504727F3B9D9B598F98C10A6EA132435)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/q_g5fXRLRoa5pH5mrqwN1w/zh-cn_image_0000002839206711.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4733F166F10234A0D89C7E235BDD4539342B7ED2E256EABBD58229A9116EBA34)|
 
 ### 实现原理
 
@@ -1961,7 +1044,7 @@ Column() {
 
 覆盖翻页：使用[Stack](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-stack)堆叠容器构建由上一页、当前页和下一页组成的三页栈，借助[translate](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-attributes-transformation#translate)控制页面位置，通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)记录滑动方向与距离；手势结束后通过[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-explicit-animation)完成翻页或回弹，并重建三页窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/n9rFRJxxSiyKI4HwBa5g1Q/zh-cn_image_0000002807107580.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6781E06F0080320780F4601C8BBF10BD9116950C999596EB7F4000550AA44E63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/L2OLoiPERhaNLWt6qLwjjw/zh-cn_image_0000002811006806.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A18EC35672049D2D759AF198593DB3577F1C6307872028EB380424E787EF25B)
 
 仿真翻页：仿真翻页基于覆盖翻页的页面布局，使用系统接口将当前页或上一页截图保存为PixelMap，传递至ArkGraphics 2D的[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-graphics-drawing)的相关绘制接口实现当前页、背页、阴影等区域的绘制。页面绘制通过滑动手势事件PanGesture触发，获取手指在屏幕上的位置，通过该位置信息计算仿真翻页曲线所依赖的相关点位。手势结束时使用定时器模拟滑动触摸的点位并触发页面绘制，判断结束条件终止绘制。
 
@@ -1969,11 +1052,11 @@ Column() {
 
 1. 仿真翻页控制点。仿真翻页可以看作下图三个区域的组合。要绘制出其中曲线及直线，需要计算出一组特定的坐标点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ZTttI7ObTxyoC_DdaJc8TQ/zh-cn_image_0000002835387395.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1E6F66E2BB406DFD8F3DE984787D7B53AA48C4ADD7DCEF07DF6B91D2FD6F40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/pqe2YOtUSueqRKzdcJ4kRw/zh-cn_image_0000002839126701.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=186462216E8F7D4C1C89F080087318056084839B368936F90CBC725ACB85A5D7)
 
 1. 曲线绘制。为使用上述坐标点绘制出曲线，需要使用@ohos.graphics.drawing (绘制模块)的相关接口实现，如Path.[lineTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#lineto)连接线段；Path.[quadTo()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-path#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#clippath12)实现对画布裁剪等。
 
-2. 内容绘制。仿真翻页绘制的内容来源于使用[Class (ComponentSnapshot)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-componentsnapshot)的[get()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-componentsnapshot#get12-1)接口获取的组件截图PixelMap，然后使用@ohos.graphics.drawing (绘制模块)的Canvas.[drawPixelMapMesh()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-canvas#drawpixelmapmesh12)实现绘制。
+2. 内容绘制。仿真翻页绘制的内容来源于使用[Class (ComponentSnapshot)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-componentsnapshot)的[get()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-componentsnapshot#get12-1)接口获取的组件截图PixelMap，然后使用@ohos.graphics.drawing (绘制模块)的Canvas.[drawPixelMapMesh()](https://developer.huawei.ditamap)实现绘制。
 
 3. 阴影效果渲染。主要使用了@ohos.graphics.drawing (绘制模块)的[Class (ShaderEffect)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-graphics-drawing-shadereffect)着色器实现。通过为画刷设置着色器效果，并设置相关参数，完成了渐变阴影的绘制。
 
@@ -2000,171 +1083,35 @@ Column() {
 
 搭建阅读页根Stack：阅读内容层、悬浮菜单层、菜单拦截层与听书悬浮按钮按层级叠放，根容器始终扩展到顶部和底部系统安全区。
 
-```screen
+```TypeScript
 Stack() {
   // Reading content (full height is constant; HDS bar visibility changes don't reflow the body text)
   this.ReaderContent();
 
   // Floating menu layer (touches on blank areas pass through)
   ReaderHdsOverlay({
-    menuVm: this.menuVm,
-    theme: ReaderConstants.THEMES[this.settingsVm.themeIndex],
-    barWidthVp: this.controlClusterWidthVp(),
-    barScale: this.formLayout.controlBarScale,
-    barSideMarginVp: this.anchorMarginH(),
-    titleBarMarginVp: this.formLayout.titleBarMarginH,
-    anchorRight: this.anchorRight(),
-    gripMirrored: this.formLayout.gripMirrorDx !== 0,
-    topInsetVp: this.uiContext.px2vp(this.topRectHeight),
-    bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight),
-    onBack: () => {
-      this.uiContext.getRouter().back();
-    },
-    onShare: () => {
-      this.shareBook();
-    }
+    // ...
   })
 
   // Close-menu interception; above the hit-testable HDS overlay; yields to panel masks
   if (this.menuVm.menuVisible && this.menuVm.activePanel === '') {
-    Column() {
-      Blank()
-        .height(this.uiContext.px2vp(this.topRectHeight) + 76)
-        .hitTestBehavior(HitTestMode.None)
-      Row() {
-        Column()
-          .layoutWeight(1)
-          .height('100%')
-          .accessibilityText($r('app.string.reader_accessibility_reader_menu'))
-          .accessibilityRole(AccessibilityRoleType.BUTTON)
-          .priorityGesture(
-            TapGesture()
-              .onAction(() => {
-                this.onContentCenterTap();
-              })
-          )
-          .parallelGesture(
-            PanGesture({ direction: PanDirection.All })
-              .onActionStart(() => {
-              })
-              .onActionUpdate(() => {
-              })
-              .onActionEnd(() => {
-              })
-          )
-        Blank()
-          .width(72)
-          .hitTestBehavior(HitTestMode.None)
-      }
-      .width('100%')
-      .layoutWeight(1)
-      .accessibilityLevel('no')
-      Blank()
-        .height(146)
-        .hitTestBehavior(HitTestMode.None)
-    }
-    .width('100%')
-    .height('100%')
-    .accessibilityLevel('no')
-    .hitTestBehavior(HitTestMode.None)
+    // ...
   }
 
   // Topmost: the HDS overlay is hit-testable; Transparent wrapper avoids blocking below
   ListenControl({
-    theme: ReaderConstants.THEMES[this.settingsVm.themeIndex],
-    rightMarginVp: this.formLayout.listenButtonMarginH,
-    popupLeftVp: this.listenPopupLeftVp(),
-    gripMirrored: this.formLayout.gripMirrorDx !== 0,
-    bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight),
-    visible: this.menuVm.menuVisible && this.menuVm.activePanel === '',
-    audioVm: this.audioVm,
-    onOpenAudioBook: () => {
-      this.openAudioBookFlow();
-    }
+    // ...
+    // ...
   })
-    .opacity(this.menuVm.menuVisible && this.menuVm.activePanel === '' ? 1 : 0)
-    .animation({ duration: MENU_ANIMATION_DURATION_MS })
-    .visibility(this.menuVm.menuVisible && this.menuVm.activePanel === '' ?
-      Visibility.Visible : Visibility.Hidden)
-    .hitTestBehavior(HitTestMode.Transparent)
+    // ...
 }
 .width('100%')
 .height('100%')
-.alignContent(Alignment.TopStart)
-.backgroundColor(ReaderConstants.THEMES[this.settingsVm.themeIndex].bg)
-.accessibilityLevel('no')
-// Always expand into the system safe area (status bar visibility changes no longer resize/move the content area)
-.expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])
-// Listen cover: side-swipe back only collapses it; timing keeps running while hidden
-.bindContentCover(this.audioVm.audioBookVisible, this.AudioBookCoverBuilder(), {
-  // Replaces ModalTransition.DEFAULT: enter keeps the friction slide, exit is shorter (no slow tail)
-  transition: TransitionEffect.asymmetric(
-    TransitionEffect.translate({ y: '100%' })
-      .animation({ duration: CONTENT_COVER_ENTER_MS, curve: Curve.Friction }),
-    TransitionEffect.translate({ y: '100%' })
-      .animation({ duration: CONTENT_COVER_EXIT_MS, curve: Curve.EaseInOut })
-  ),
-  backgroundColor: Color.Transparent,
-  onWillDismiss: () => {
-    this.audioVm.closeAudioBook();
-  },
-  onDisappear: () => {
-    void this.restoreReaderSystemBarsAfterAudio();
-  }
-})
-// Touch hand sampling for menu wake-up
-.onTouch((event: TouchEvent) => {
-  this.onRootTouch(event);
-})
-```
-
-```TypeScript
-Stack() {
-  // Reading content (full height is constant; HDS bar visibility changes don't reflow the body text)
-  this.ReaderContent();
-  // Floating menu layer: title bar + bottom floating tab bar (transparent overlay; touches on blank areas pass
-  // through to the reading view)
-  ReaderHdsOverlay({
-      // ...
-  })
-  
-  // Close-menu interception layer: inline if block covering the body-text band (shown below)
-  if (this.menuVm.menuVisible && this.menuVm.activePanel === '') {
-      // ...
-  }
-  
-  // listen floating button: topmost layer, shown below
-  ListenControl({
-      // ...
-  })
-}
-.width('100%')
-.height('100%')
+// ...
 .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])
 ```
 
 实现悬浮菜单层：根Stack内直接调用ReaderHdsOverlay组件，传参含形态布局参数（栏宽、缩放、锚定、镜像）与回调。
-
-```screen
-ReaderHdsOverlay({
-  menuVm: this.menuVm,
-  theme: ReaderConstants.THEMES[this.settingsVm.themeIndex],
-  barWidthVp: this.controlClusterWidthVp(),
-  barScale: this.formLayout.controlBarScale,
-  barSideMarginVp: this.anchorMarginH(),
-  titleBarMarginVp: this.formLayout.titleBarMarginH,
-  anchorRight: this.anchorRight(),
-  gripMirrored: this.formLayout.gripMirrorDx !== 0,
-  topInsetVp: this.uiContext.px2vp(this.topRectHeight),
-  bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight),
-  onBack: () => {
-    this.uiContext.getRouter().back();
-  },
-  onShare: () => {
-    this.shareBook();
-  }
-})
-```
 
 ```TypeScript
 ReaderHdsOverlay({
@@ -2189,7 +1136,7 @@ ReaderHdsOverlay({
 
 实现顶部渐变暗遮罩：浅色主题菜单展开时，在顶栏背后增加一层向下渐隐的暗色渐变，将悬浮按钮与正文内容视觉分层。
 
-```screen
+```TypeScript
 Column()
   .width('100%')
   .height(this.topInsetVp + TITLE_BAR_HEIGHT + TITLE_GRADIENT_TAIL_VP)
@@ -2206,22 +1153,9 @@ Column()
   .accessibilityLevel('no')
 ```
 
-```TypeScript
-Column()
-  .width('100%')
-  .height(this.topInsetVp + TITLE_BAR_HEIGHT + TITLE_GRADIENT_TAIL_VP)
-  .position({ x: 0, y: 0 })
-  .linearGradient({
-    direction: GradientDirection.Bottom,
-    colors: TITLE_GRADIENT_COLORS
-  })
-  .opacity(!this.theme.isDark && this.menuVm.menuVisible && this.menuVm.activePanel === '' ? 1 : 0)
-  .animation({ duration: 250, curve: Curve.EaseInOut })
-```
-
 实现菜单拦截层：菜单可见且无面板展开时，在根Stack内联一层全屏拦截层，点击正文中央切换菜单显隐。由于该层位于顶栏、底部工具栏与听书悬浮按钮之上，若整层可命中会遮挡这些控件，因此外层容器与顶部（安全区+76vp）、右侧（72vp）、底部（146vp）三条避让带均配置hitTestBehavior(HitTestMode.None)穿透触摸，仅中央正文列可命中；该列用priorityGesture接管点击，并以parallelGesture空回调消费滑动手势，避免菜单态下中心滑动误触翻页。
 
-```screen
+```TypeScript
 if (this.menuVm.menuVisible && this.menuVm.activePanel === '') {
   Column() {
     Blank()
@@ -2266,63 +1200,9 @@ if (this.menuVm.menuVisible && this.menuVm.activePanel === '') {
 }
 ```
 
-```TypeScript
-if (this.menuVm.menuVisible && this.menuVm.activePanel === '') {
-  Column() {
-    // Top pass-through strip: safe area + 76 vp, the title bar keeps its own touches
-    Blank()
-      .height(this.uiContext.px2vp(this.topRectHeight) + 76)
-      .hitTestBehavior(HitTestMode.None)
-    Row() {
-      Column()
-        .layoutWeight(1)
-        .height('100%')
-        .accessibilityText($r('app.string.reader_accessibility_reader_menu'))
-        .accessibilityRole(AccessibilityRoleType.BUTTON)
-        .priorityGesture(TapGesture().onAction(() => this.onContentCenterTap()))
-        .parallelGesture(PanGesture({ direction: PanDirection.All }))   // No-op callbacks consume pans only
-      Blank()   // Right pass-through strip (72 vp)
-        .width(72)
-        .hitTestBehavior(HitTestMode.None)
-    }
-    .width('100%')
-    .layoutWeight(1)
-    .accessibilityLevel('no')
-    // Bottom pass-through strip (146 vp): the toolbar keeps its own touches
-    Blank()
-      .height(146)
-      .hitTestBehavior(HitTestMode.None)
-  }
-  .width('100%').height('100%')
-  .accessibilityLevel('no')
-  .hitTestBehavior(HitTestMode.None)
-}
-```
-
 实现听书悬浮按钮：根Stack顶层内联调用ListenControl组件，菜单可见且无面板展开时淡入，触摸对下层透明。
 
-```screen
-ListenControl({
-  theme: ReaderConstants.THEMES[this.settingsVm.themeIndex],
-  rightMarginVp: this.formLayout.listenButtonMarginH,
-  popupLeftVp: this.listenPopupLeftVp(),
-  gripMirrored: this.formLayout.gripMirrorDx !== 0,
-  bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight),
-  visible: this.menuVm.menuVisible && this.menuVm.activePanel === '',
-  audioVm: this.audioVm,
-  onOpenAudioBook: () => {
-    this.openAudioBookFlow();
-  }
-})
-  .opacity(this.menuVm.menuVisible && this.menuVm.activePanel === '' ? 1 : 0)
-  .animation({ duration: MENU_ANIMATION_DURATION_MS })
-  .visibility(this.menuVm.menuVisible && this.menuVm.activePanel === '' ?
-    Visibility.Visible : Visibility.Hidden)
-  .hitTestBehavior(HitTestMode.Transparent)
-```
-
 ```TypeScript
-// Listen floating button: called inline at the top of the root Stack
 ListenControl({
   theme: ReaderConstants.THEMES[this.settingsVm.themeIndex],
   rightMarginVp: this.formLayout.listenButtonMarginH,
@@ -2346,7 +1226,7 @@ ListenControl({
 
 底部工具栏的Toggle载体与显隐配置如下：
 
-```screen
+```TypeScript
 Toggle({ type: ToggleType.Button, isOn: $$this.barCarrierOn }) {
   Row() {
     this.ToolTab(0);
@@ -2374,34 +1254,12 @@ Toggle({ type: ToggleType.Button, isOn: $$this.barCarrierOn }) {
 .accessibilityLevel('no')
 ```
 
-```TypeScript
-Toggle({ type: ToggleType.Button, isOn: $$this.barCarrierOn }) {
-  Row() {
-    this.ToolTab(0);   // Catalog
-    this.ToolTab(1);   // Font size
-    this.ToolTab(2);   // Background
-    this.ToolTab(3);   // Page flip
-  }
-  .width('100%')
-  .height('100%')
-}
-.width(this.barWidthVp * this.barScale)              // Tri-fold/tablet landscape scale the bar by 1.15
-.height(TAB_BAR_HEIGHT * this.barScale)
-.borderRadius(TAB_BAR_HEIGHT * this.barScale / 2)
-.selectedColor(Color.Transparent)
-.attributeModifier(this.isWhiteTheme() ? IMMERSIVE_REGULAR_TOGGLE : IMMERSIVE_THIN_TOGGLE)   // theme-dependent
-.opacity(this.menuVm.menuVisible ? 1 : 0)
-.translate({ x: 0, y: this.menuVm.menuVisible ? 0 : 24 })
-.animation({ duration: 250, curve: Curve.EaseInOut })
-.visibility(this.menuVm.menuVisible ? Visibility.Visible : Visibility.Hidden)
-```
-
 步骤3：用修饰器做版本兼容。版本判断内联在applyNormalAttribute()内：先按sdkApiVersion与最小版本常量比较并短路，再以apiAvailable('26.0.0')二次校验。API 26及以上挂系统材质，API 23至API 25降级为不透明实底加轻阴影。档位、点光源与交互形变经构造参数注入。
 > 注意
 >
 > 此修饰器为通用基础接口，建议全工程仅实现一份并放入公共模块统一维护，各页面通过构造参数复用，勿在业务代码中重复实现版本判断。
 
-```screen
+```TypeScript
 export class ImmersiveToggleModifier implements AttributeModifier<ToggleAttribute> {
   private readonly level: ImmersiveMaterialLevel;
   private readonly lightEffectColor: ResourceColor | undefined;
@@ -2447,67 +1305,13 @@ export class ImmersiveToggleModifier implements AttributeModifier<ToggleAttribut
 }
 ```
 
-```TypeScript
-export class ImmersiveToggleModifier implements AttributeModifier<ToggleAttribute> {
-  constructor(level: ImmersiveMaterialLevel, lightEffectColor: ResourceColor | undefined, interactive: boolean) {
-    // level / lightEffectColor / interactive stored as private readonly fields
-  }
-
-  applyNormalAttribute(instance: ToggleAttribute): void {
-    // Bare sdkApiVersion literal guard first: apiAvailable is @since 26.0.0, never called alone on lower versions
-    if (deviceInfo.sdkApiVersion >= IMMERSIVE_MATERIAL_MIN_API_VERSION) {
-      // Official dotted-version double check on API 26+ devices
-      if (deviceInfo.apiAvailable('26.0.0')) {
-        // Resolve the local level mirror to the SDK enum strictly inside this guard
-        let style: uiMaterial.ImmersiveStyle;
-        if (this.level === ImmersiveMaterialLevel.ULTRA_THIN) {
-          style = uiMaterial.ImmersiveStyle.ULTRA_THIN;
-        } else if (this.level === ImmersiveMaterialLevel.THIN) {
-          style = uiMaterial.ImmersiveStyle.THIN;
-        } else if (this.level === ImmersiveMaterialLevel.THICK) {
-          style = uiMaterial.ImmersiveStyle.THICK;
-        } else if (this.level === ImmersiveMaterialLevel.ULTRA_THICK) {
-          style = uiMaterial.ImmersiveStyle.ULTRA_THICK;
-        } else {
-          style = uiMaterial.ImmersiveStyle.REGULAR;
-        }
-        instance.systemMaterial(new uiMaterial.ImmersiveMaterial({
-          style: style,
-          interactive: this.interactive,
-          lightEffect: this.lightEffectColor !== undefined ? { color: this.lightEffectColor } : undefined
-        }));
-        return;
-      }
-    }
-    // API 23 to API 25: opaque solid backdrop + light shadow fallback (no blur)
-    instance.backgroundColor(IMMERSIVE_FALLBACK_BG);
-    instance.shadow(IMMERSIVE_FALLBACK_SHADOW);
-  }
-}
-```
-
 **功能2：小说阅读页智感握姿**
 
 步骤1：在根容器上采样交互手。本示例只在抬起阶段采样，onTouch事件默认向上冒泡；在事件未被拦截或停止传播时，由根容器统一采样。
 
 在根容器上采样交互手：仅在抬起事件取InteractionHand，空值回退NONE。
 
-```screen
-private onRootTouch(event: TouchEvent): void {
-  if (event.type !== TouchType.Up) {
-    return;
-  }
-  let touches: TouchObject[] = event.changedTouches;
-  if (!touches || touches.length === 0) {
-    return;
-  }
-  this.lastTouchHand = touches[0].hand ?? InteractionHand.NONE;
-}
-```
-
 ```TypeScript
-private lastTouchHand: InteractionHand = InteractionHand.NONE;
-
 private onRootTouch(event: TouchEvent): void {
   if (event.type !== TouchType.Up) {
     return;
@@ -2518,93 +1322,10 @@ private onRootTouch(event: TouchEvent): void {
   }
   this.lastTouchHand = touches[0].hand ?? InteractionHand.NONE;
 }
-
-// the root Stack of the page（
-Stack() {
-}
-.onTouch((event: TouchEvent) => {
-  this.onRootTouch(event);
-})
 ```
 
 步骤2：在折叠屏展开态、平板横屏态唤醒菜单时确认交互手。识别到左手时置GripMode.LEFT并重算形态布局参数。右手或未识别时保持默认布局。
 
-```screen
-private applyInteractionHand(): void {
-  let grip: GripMode = GripMode.BOTH;
-  if (this.isFoldInnerForm() && this.lastTouchHand === InteractionHand.LEFT) {
-    grip = GripMode.LEFT;
-  }
-  if (grip !== this.gripMode) {
-    this.gripMode = grip;
-    this.formLayout = FormFactorLayout.layoutParamsOf(this.formFactor, grip, this.areaWidthVp);
-  }
-}
-
-/** Foldable inner-screen form factors: hand recognition enabled only here */
-private isFoldInnerForm(): boolean {
-  return this.formFactor === FormFactor.FOLD_INNER_LAND ||
-    this.formFactor === FormFactor.FOLD_INNER_PORT ||
-    this.formFactor === FormFactor.DUAL_FOLD ||
-    this.formFactor === FormFactor.PAD_TRI_LAND;
-}
-
-/** Sample TouchObject.hand on Up only (classification needs contact duration; Down is always NONE) */
-private onRootTouch(event: TouchEvent): void {
-  if (event.type !== TouchType.Up) {
-    return;
-  }
-  let touches: TouchObject[] = event.changedTouches;
-  if (!touches || touches.length === 0) {
-    return;
-  }
-  this.lastTouchHand = touches[0].hand ?? InteractionHand.NONE;
-}
-
-private onAreaReady(width: number, height: number): void {
-  let widthChanged: boolean = Math.abs(width - this.areaWidthVp) > 0.01;
-  this.areaWidthVp = width;
-  this.paddingTopVp = this.uiContext.px2vp(this.topRectHeight) + 8;
-  this.paddingBottomVp = this.uiContext.px2vp(this.bottomRectHeight) + ReaderConstants.INFO_BAR_HEIGHT + 4;
-  let factor: FormFactor = FormFactorLayout.detectFormFactor(width, height);
-  if (factor !== this.formFactor) {
-    this.formFactor = factor;
-    // Reset hand confirmation on form factor switch (re-confirm at next menu wake-up)
-    this.gripMode = GripMode.BOTH;
-    this.formLayout = FormFactorLayout.layoutParamsOf(factor, GripMode.BOTH, width);
-  } else if (widthChanged && this.formLayout.dualColumnWidthVp > 0) {
-    // Recalculate layout params when the reading-area width changes (dual-column width adapts)
-    this.formLayout = FormFactorLayout.layoutParamsOf(factor, this.gripMode, width);
-  } else {
-    // Keep the current layout params
-  }
-}
-
-private updateTime(): void {
-  this.nowDate.setTime(Date.now());
-  let hours: string = this.nowDate.getHours().toString().padStart(2, '0');
-  let minutes: string = this.nowDate.getMinutes().toString().padStart(2, '0');
-  this.nowTime = hours + ':' + minutes;
-}
-
-/** batteryInfo has no change subscription; polled by the minute timer (-1 hides when unsupported) */
-private updateBattery(): void {
-  if (!canIUse('SystemCapability.PowerManager.BatteryManager.Core')) {
-    return;
-  }
-  this.batterySoc = batteryInfo.batterySOC;
-  this.batteryCharging = batteryInfo.chargingStatus === batteryInfo.BatteryChargeState.ENABLE;
-}
-
-private onContentCenterTap(): void {
-  if (!this.menuVm.menuVisible) {
-    // Confirm the menu side from the waking touch before waking the menu
-    this.applyInteractionHand();
-  }
-  this.menuVm.toggleMenu();
-}
-```
-
 ```TypeScript
 private applyInteractionHand(): void {
   let grip: GripMode = GripMode.BOTH;
@@ -2616,12 +1337,10 @@ private applyInteractionHand(): void {
     this.formLayout = FormFactorLayout.layoutParamsOf(this.formFactor, grip, this.areaWidthVp);
   }
 }
-
 // ...
-
-// When tapping the body center to wake the menu, confirm the hand first, then toggle the menu
 private onContentCenterTap(): void {
   if (!this.menuVm.menuVisible) {
+    // Confirm the menu side from the waking touch before waking the menu
     this.applyInteractionHand();
   }
   this.menuVm.toggleMenu();
@@ -2632,95 +1351,28 @@ private onContentCenterTap(): void {
 
 定位容器的镜像锚定配置如下：
 
-```screen
+```TypeScript
 Row() {
-  if (this.theme.isDark) {
-    // Dark theme: self-drawn dark frosted tab bar (light frost doesn't match dark UX)
-    Row() {
-      this.ToolTab(0);
-      this.ToolTab(1);
-      this.ToolTab(2);
-      this.ToolTab(3);
-    }
-    .width(this.barWidthVp * this.barScale)
-    .height(TAB_BAR_HEIGHT * this.barScale)
-    .borderRadius(TAB_BAR_HEIGHT * this.barScale / 2)
-    .backgroundColor(ReaderConstants.DARK_SURFACE_ALPHA)
-    .backgroundBlurStyle(BlurStyle.Regular, { colorMode: ThemeColorMode.DARK })
-    .shadow({ radius: 12, color: 'rgba(0,0,0,0.15)', offsetY: 2 })
-    .opacity(this.menuVm.menuVisible ? 1 : 0)
-    .translate({ x: 0, y: this.menuVm.menuVisible ? 0 : 24 })
-    .animation({ duration: 250, curve: Curve.EaseInOut })
-    .visibility(this.menuVm.menuVisible ? Visibility.Visible : Visibility.Hidden)
-    .accessibilityLevel('no')
-  } else {
-    // REGULAR on white, THIN on other light themes; child onClick passes through
-    Toggle({ type: ToggleType.Button, isOn: $$this.barCarrierOn }) {
-      Row() {
-        this.ToolTab(0);
-        this.ToolTab(1);
-        this.ToolTab(2);
-        this.ToolTab(3);
-      }
-      .width('100%')
-      .height('100%')
-    }
-    .width(this.barWidthVp * this.barScale)
-    .height(TAB_BAR_HEIGHT * this.barScale)
-    .borderRadius(TAB_BAR_HEIGHT * this.barScale / 2)
-    .selectedColor(Color.Transparent)
-    .attributeModifier(this.isWhiteTheme() ? IMMERSIVE_REGULAR_TOGGLE : IMMERSIVE_THIN_TOGGLE)
-    .onChange((isOn: boolean) => {
-      if (isOn) {
-        this.barCarrierOn = false;
-      }
-    })
-    .opacity(this.menuVm.menuVisible ? 1 : 0)
-    .translate({ x: 0, y: this.menuVm.menuVisible ? 0 : 24 })
-    .animation({ duration: 250, curve: Curve.EaseInOut })
-    .visibility(this.menuVm.menuVisible ? Visibility.Visible : Visibility.Hidden)
-    .accessibilityLevel('no')
-  }
+  // ...
 }
 .width('100%')
-.height('100%')
+// ...
 .justifyContent(!this.anchorRight ? FlexAlign.Center :
   (this.gripMirrored ? FlexAlign.Start : FlexAlign.End))
-.alignItems(VerticalAlign.Bottom)
+// ...
 .padding({
   left: this.anchorRight && this.gripMirrored ? this.barSideMarginVp : 0,
   right: this.anchorRight && !this.gripMirrored ? this.barSideMarginVp : 0,
   bottom: this.bottomInsetVp
 })
-.hitTestBehavior(HitTestMode.Transparent)
-.accessibilityLevel('no')
-```
-
-```TypeScript
-Row() { /* bar container holding the tab bar */ }
-  .width('100%')
-  .justifyContent(!this.anchorRight ? FlexAlign.Center :
-    (this.gripMirrored ? FlexAlign.Start : FlexAlign.End))
-  .padding({
-    left: this.anchorRight && this.gripMirrored ? this.barSideMarginVp : 0,
-    right: this.anchorRight && !this.gripMirrored ? this.barSideMarginVp : 0,
-    bottom: this.bottomInsetVp
-  })
+// ...
 ```
 
 **功能3：双页模式**
 
 步骤1：按形态读取布局参数并下发。布局参数表转出正文边距、双页栏宽、控件宽度与锚定策略。双页栏宽随屏宽自适应。
 
-```screen
-let dualColumnWidthVp: number = base.dualColumnWidthVp;
-if (base.dualColumnWidthVp > 0 && areaWidthVp > base.dualMarginH * 2 + base.dualColumnGapVp) {
-  dualColumnWidthVp = (areaWidthVp - base.dualMarginH * 2 - base.dualColumnGapVp) / 2;
-}
-```
-
 ```TypeScript
-// Inside FormFactorLayout.layoutParamsOf: dual-page column width adapts to the reading-area width
 let dualColumnWidthVp: number = base.dualColumnWidthVp;
 if (base.dualColumnWidthVp > 0 && areaWidthVp > base.dualMarginH * 2 + base.dualColumnGapVp) {
   dualColumnWidthVp = (areaWidthVp - base.dualMarginH * 2 - base.dualColumnGapVp) / 2;
@@ -2729,7 +1381,7 @@ if (base.dualColumnWidthVp > 0 && areaWidthVp > base.dualMarginH * 2 + base.dual
 
 步骤2：双页能力按形态回落。形态不支持双栏时回落为切换前的单页方式。持久化值不回写，形态恢复后自动回到双页。
 
-```screen
+```TypeScript
 /** Dual-column form factors show the "dual-page" menu option */
 private dualPageAvailable(): boolean {
   return this.formLayout.contentColumns === 2 && this.formLayout.dualColumnWidthVp > 0;
@@ -2744,32 +1396,14 @@ private effectivePageMode(): number {
 }
 ```
 
-```TypeScript
-private dualPageAvailable(): boolean {
-  return this.formLayout.contentColumns === 2 && this.formLayout.dualColumnWidthVp > 0;
-}
-
-private effectivePageMode(): number {
-  if (this.settingsVm.pageMode === PageMode.DUAL && !this.dualPageAvailable()) {
-    return this.lastSinglePageMode;
-  }
-  return this.settingsVm.pageMode;
-}
-```
-
 步骤3：版式变化后按字符偏移重定位。重排分页后按当前页首字符偏移找新页码。折叠过程中参数未变不重排。
 
-```screen
+```TypeScript
 private applyLayout(reanchor: boolean): void {
   let next: PageLayout = {
-    areaWidthVp: this.layout.areaWidthVp,
-    areaHeightVp: this.layout.areaHeightVp,
-    paddingTopVp: this.paddingTopVp,
-    paddingBottomVp: this.paddingBottomVp,
-    contentPaddingH: this.contentPaddingH,
+    // ...
     columnWidthVp: this.isDualActive() ? this.dualColumnWidthVp : 0,
-    fontSize: this.fontSize,
-    lineSpacingRatio: this.lineSpacingRatio
+    // ...
   };
   let hash: string = this.paginator.layoutHashOf(next);
   if (hash === this.layoutHash) {
@@ -2790,32 +1424,9 @@ private applyLayout(reanchor: boolean): void {
 }
 ```
 
-```TypeScript
-private applyLayout(reanchor: boolean): void {
-  let next: PageLayout = {
-    // ... layout parameters built in-place (area size, insets, column width, font size, ...)
-    columnWidthVp: this.isDualActive() ? this.dualColumnWidthVp : 0
-  };
-  const hash: string = this.paginator.layoutHashOf(next);
-  if (hash === this.layoutHash) {
-    return;                             // Parameters unchanged, skip re-layout
-  }
-  this.layoutHash = hash;
-  this.layout = next;
-  this.layoutVersion++;                 // Drives the list rebuild in scroll mode
-  if (reanchor) {
-    this.curPage = this.paginator.findPageByChar(this.curChapter, this.curStartChar, this.layout);
-    this.reportPageNumber(this.curChapter, this.curPage);   // Recompute the flat page number immediately
-  }
-  if (this.childHooks !== null) {
-    this.childHooks.syncPosition();     // Sync the child flip views
-  }
-}
-```
-
 步骤4：绘制中间书缝。双页并排时在两页交界处叠加书缝阴影，模拟纸质书摊开后的中缝装订效果。书缝总宽随形态由布局参数表下发（dualSpineWidthVp，示例按形态取值，实际结合栏宽与设备宽度设计）；两条全高渐变矩形各占一半、分别从中缝两侧向内渐隐，以低透明度黑色贴合纸书装订阴影的观感（渐变色值与内缩余量均为本示例取值，仅供参考，实际按视觉目标设计）。书缝为静态装饰，上一页、当前页、下一页三个跨页各自叠加同一绘制；本示例未实现双页仿真翻页，书缝不随翻页手势变化，如需跟随翻页曲线变形可在该基线上扩展。
 
-```screen
+```TypeScript
 /** Spine half width (vp, each of the two gradient rectangles takes one) */
 private spineHalfW(): number {
   return Math.max(this.dualSpineWidthVp / 2 - 3, 0);
@@ -2851,37 +1462,11 @@ private SpineDecor() {
 }
 ```
 
-```TypeScript
-const SPINE_GRADIENT_IN: [ResourceColor, number][] = [['#00000000', 0], ['#0F000000', 1]];
-const SPINE_GRADIENT_OUT: [ResourceColor, number][] = [['#0F000000', 0], ['#00000000', 1]];
-
-private spineHalfW(): number {
-  return Math.max(this.dualSpineWidthVp / 2 - 3, 0);
-}
-
-// Static spine gutter decoration (two gradient rectangles), shared by the three spreads
-@Builder
-private SpineDecor() {
-  if (this.dualSpineWidthVp > 0 && this.areaWidthVp > 0) {
-    Column()
-      .width(this.spineHalfW())
-      .height('100%')
-      .position({ x: this.areaWidthVp / 2 - this.dualSpineWidthVp / 2 + 4, y: 0 })
-      .linearGradient({ direction: GradientDirection.Right, colors: SPINE_GRADIENT_IN })
-    Column()
-      .width(this.spineHalfW())
-      .height('100%')
-      .position({ x: this.areaWidthVp / 2 + 1, y: 0 })
-      .linearGradient({ direction: GradientDirection.Right, colors: SPINE_GRADIENT_OUT })
-  }
-}
-```
-
 **功能4：翻页设计**
 
 步骤1：定义翻页方式与设置项。四种方式：覆盖、仿真、上下、双页（仅阔折叠展开态、平板横屏态）。双页仅双栏形态在菜单显示，选择结果持久化到偏好。
 
-```screen
+```TypeScript
 export enum PageMode {
   COVER = 0,
   SIMULATE = 1,
@@ -2890,39 +1475,17 @@ export enum PageMode {
 }
 ```
 
-```TypeScript
-export enum PageMode {
-  COVER = 0,     // Cover flip
-  SIMULATE = 1,  // Simulate flip
-  SCROLL = 2,    // Scroll (vertical) flip
-  DUAL = 3       // Dual-page flip, only in two-column form
-}
-```
-
 步骤2：实现覆盖翻页。三页栈加PanGesture。回调记录位移并限制首末页边界。手势结束后调用pageAnimateTo()按位移与死区（±10vp常量）判定翻页或回弹，onFinish回调中复位偏移、重建三页并解锁动画。
 
 覆盖翻页的三页栈与手势处理代码如下：
 
-```screen
+```TypeScript
 Stack() {
   // Next page (bottom layer)
   if (this.rightPage !== null) {
     FlipPageContent({
       page: this.rightPage,
-      theme: this.theme,
-      fontSize: this.fontSize,
-      lineSpacingRatio: this.lineSpacingRatio,
-      paddingTopVp: this.paddingTopVp,
-      paddingBottomVp: this.paddingBottomVp,
-      contentPaddingH: this.contentPaddingH,
-      footerTime: this.footerTime,
-      footerProgressText: this.footerProgressText,
-      footerBandVp: this.footerBandVp,
-      footerBatterySoc: this.footerBatterySoc,
-      footerBatteryCharging: this.footerBatteryCharging,
-      selectionEnabled: this.selectionEnabled,
-      highlightVm: this.highlightVm,
-      highlightController: this.highlightController
+      // ...
     })
   }
 
@@ -2930,96 +1493,27 @@ Stack() {
   if (this.midPage !== null) {
     FlipPageContent({
       page: this.midPage,
-      theme: this.theme,
-      fontSize: this.fontSize,
-      lineSpacingRatio: this.lineSpacingRatio,
-      paddingTopVp: this.paddingTopVp,
-      paddingBottomVp: this.paddingBottomVp,
-      contentPaddingH: this.contentPaddingH,
-      footerTime: this.footerTime,
-      footerProgressText: this.footerProgressText,
-      footerBandVp: this.footerBandVp,
-      footerBatterySoc: this.footerBatterySoc,
-      footerBatteryCharging: this.footerBatteryCharging,
-      selectionEnabled: this.selectionEnabled,
-      highlightVm: this.highlightVm,
-      highlightController: this.highlightController
+      // ...
     })
       .translate({ x: this.offsetX >= 0 ? 0 : this.offsetX })
-      .shadow({
-        radius: 40,
-        color: Color.Gray,
-        offsetX: 0,
-        offsetY: 0
-      })
+      // ...
   }
 
   // Previous page (slides in from the left when flipping forward)
   if (this.leftPage !== null) {
     FlipPageContent({
       page: this.leftPage,
-      theme: this.theme,
-      fontSize: this.fontSize,
-      lineSpacingRatio: this.lineSpacingRatio,
-      paddingTopVp: this.paddingTopVp,
-      paddingBottomVp: this.paddingBottomVp,
-      contentPaddingH: this.contentPaddingH,
-      footerTime: this.footerTime,
-      footerProgressText: this.footerProgressText,
-      footerBandVp: this.footerBandVp,
-      footerBatterySoc: this.footerBatterySoc,
-      footerBatteryCharging: this.footerBatteryCharging,
-      selectionEnabled: this.selectionEnabled,
-      highlightVm: this.highlightVm,
-      highlightController: this.highlightController
+      // ...
     })
       .translate({ x: -this.screenWVp() + this.offsetX })
-      .shadow({
-        radius: 40,
-        color: this.offsetX > 0 ? Color.Gray : Color.Transparent,
-        offsetX: 0,
-        offsetY: 0
-      })
+      // ...
   }
 }
-.width('100%')
-.height('100%')
-.accessibilityLevel('no')
+// ...
 .gesture(
   PanGesture(this.panOption)
     .onActionUpdate((event?: GestureEvent) => {
-      if (!event || event.fingerList.length <= 0) {
-        return;
-      }
-      // Sliding disabled while a slide or animation is in progress
-      if (!this.isAllowPanGesture || this.isAnimating) {
-        return;
-      }
-      // Record the horizontal axis of the first sliding point
-      if (this.panStartPositionX === INVALID_PAN_START_X) {
-        this.panStartPositionX = event.fingerList[0].localX;
-        this.lastPanPositionX = this.panStartPositionX;
-        return;
-      }
-
-      let tmpFingerInfo: FingerInfo = event.fingerList[0];
-      if (!tmpFingerInfo) {
-        return;
-      }
-      if (!this.isPanGestureStart) {
-        // Determine slide direction and first/last page; out-of-bounds slides are disabled with a toast
-        if (!this.isPageValid(tmpFingerInfo)) {
-          return;
-        }
-        this.isPanGestureStart = true;
-        this.isPageForward = this.panStartPositionX < tmpFingerInfo.localX;
-      }
-
-      // Record the current gesture direction
-      this.isGestureForward = this.lastPanPositionX < tmpFingerInfo.localX;
-      this.lastPanPositionX = tmpFingerInfo.localX;
-
-      // Restrict sliding on first/last page
+      // ...
       if ((this.leftPage === null && event.offsetX >= 0) ||
         (this.rightPage === null && event.offsetX <= 0)) {
         this.offsetX = 0;
@@ -3028,71 +1522,20 @@ Stack() {
       }
     })
     .onActionEnd(() => {
-      if (!this.isAllowPanGesture) {
-        this.isAllowPanGesture = true;
-        return;
-      }
+      // ...
       if (!this.isAnimating) {
         this.pageAnimateTo(false);
       }
-      this.isPanGestureStart = false;
-      this.panStartPositionX = INVALID_PAN_START_X;
+      // ...
     })
-    .onActionCancel(() => {
-      // System-interrupted gesture: reset state and bounce back, so no residue leaks into the next gesture
-      if (!this.isAllowPanGesture) {
-        this.isAllowPanGesture = true;
-      }
-      if (!this.isAnimating && this.offsetX !== 0) {
-        this.pageAnimateTo(false);
-      }
-      this.isPanGestureStart = false;
-      this.panStartPositionX = INVALID_PAN_START_X;
-    })
+    // ...
 )
-.onTouch((event: TouchEvent) => {
-  // Selectable Text swallows onClick; onTouch re-checks taps (forwarder deduplicates to prevent double triggers)
-  this.tapForwarder.onTouch(event, (xVp: number) => {
-    this.handleZoneTap(xVp);
-  });
-})
-.onClick((event: ClickEvent) => {
-  // Tap outside the text area: record consumption for the forwarder's re-check
-  this.tapForwarder.consume();
-  this.handleZoneTap(event.x);
-})
-```
-
-```TypeScript
-Stack() {
-  FlipPageContent({ page: this.rightPage, /* theme, font and footer params */ })      // Next page underneath
-  FlipPageContent({ page: this.midPage, /* theme, font and footer params */ })        // Current page
-    .translate({ x: this.offsetX >= 0 ? 0 : this.offsetX })
-  FlipPageContent({ page: this.leftPage, /* theme, font and footer params */ })   // Previous page pre-placed left
-    .translate({ x: -this.screenWVp() + this.offsetX })
-}
-.gesture(
-  PanGesture(this.panOption)             // PanGestureOptions: direction Left | Right
-    .onActionUpdate((event: GestureEvent) => {
-      // Restrict sliding on the first/last page
-      if ((this.leftPage === null && event.offsetX >= 0) ||
-        (this.rightPage === null && event.offsetX <= 0)) {
-        this.offsetX = 0;
-      } else {
-        this.offsetX = event.offsetX;   // Only record the offset, no animation here
-      }
-    })
-    .onActionEnd(() => {
-      if (!this.isAnimating) {
-        this.pageAnimateTo(false);      // Flip if beyond +/-10vp, otherwise rebound
-      }
-    })
-)
+// ...
 ```
 
 pageAnimateTo动画及完成回调如下：
 
-```screen
+```TypeScript
 private pageAnimateTo(isClick: boolean, isLeft?: boolean): void {
   // Mark animating at entry: rejects re-entrant triggers until onFinish resets
   this.isAnimating = true;
@@ -3101,13 +1544,9 @@ private pageAnimateTo(isClick: boolean, isLeft?: boolean): void {
     curve: Curve.EaseOut,
     onFinish: () => {
       if (this.offsetX > RIGHT_FLIP_OFFSET_X && this.leftPage !== null) {
-        this.curChapter = this.leftPage.chapterIndex;
-        this.curPage = this.leftPage.pageIndex;
-        this.onPageChanged(this.curChapter, this.curPage, this.leftPage.startChar);
+        // ...
       } else if (this.offsetX < LEFT_FLIP_OFFSET_X && this.rightPage !== null) {
-        this.curChapter = this.rightPage.chapterIndex;
-        this.curPage = this.rightPage.pageIndex;
-        this.onPageChanged(this.curChapter, this.curPage, this.rightPage.startChar);
+        // ...
       } else {
         // Offset within the dead zone: flip cancelled, keep the current page
       }
@@ -3116,67 +1555,14 @@ private pageAnimateTo(isClick: boolean, isLeft?: boolean): void {
       this.isAnimating = false;
     }
   }, () => {
-    if (isClick) {
-      if (isLeft) {
-        this.offsetX = this.screenWVp();
-      } else {
-        this.offsetX = -this.screenWVp();
-      }
-    } else {
-      if (!this.isPageForward && !this.isGestureForward && this.offsetX < RIGHT_FLIP_OFFSET_X &&
-        this.rightPage !== null) {
-        // Both directions backward, not the last page: flip backward
-        this.offsetX = -this.screenWVp();
-      } else if (this.isPageForward && this.isGestureForward && this.offsetX > LEFT_FLIP_OFFSET_X &&
-        this.leftPage !== null) {
-        // Both directions forward, not the first page: flip forward
-        this.offsetX = this.screenWVp();
-      } else if (this.isPageForward && !this.isGestureForward &&
-        this.lastPanPositionX < this.panStartPositionX && this.rightPage !== null) {
-        // Forward then backward, final position left of start: flip backward
-        this.offsetX = -this.screenWVp();
-      } else if (!this.isPageForward && this.isGestureForward &&
-        this.lastPanPositionX > this.panStartPositionX && this.leftPage !== null) {
-        // Backward then forward, final position right of start: flip forward
-        this.offsetX = this.screenWVp();
-      } else {
-        // All other cases: bounce back
-        this.offsetX = 0;
-      }
-    }
-  });
-}
-```
-
-```TypeScript
-// pageAnimateTo onFinish: decide flip/rebound by the dead-zone constants, then reset
-private pageAnimateTo(isClick: boolean, isLeft?: boolean): void {
-  this.isAnimating = true;             // Lock tap, gesture and programmatic flip paths at entry
-  this.getUIContext().animateTo({
-    duration: FLIP_DURATION,            // 300ms
-    curve: Curve.EaseOut,
-    onFinish: () => {
-      if (this.offsetX > RIGHT_FLIP_OFFSET_X && this.leftPage !== null) {
-        // ... advance to the previous page (10vp dead zone)
-      } else if (this.offsetX < LEFT_FLIP_OFFSET_X && this.rightPage !== null) {
-        // ... advance to the next page (-10vp dead zone)
-      }
-      // else: offset within the dead zone --- flip cancelled, keep the current page
-      this.offsetX = 0;                // Reset the offset
-      this.updatePages();              // Rebuild the three-page window
-      this.isAnimating = false;        // Unlock the next gesture
-    }
-  }, () => {
-    // ... set the target offset (click flip / gesture release)
+    // ...
   });
 }
 ```
 
 步骤3：实现仿真翻页。手势确认方向后同步截图，自绘节点随手指绘制。手势结束后定时器步进完成剩余动画，结束清理定时器与PixelMap。
 
-手势方向确认后，先确定要截取的页面对象，再对该组件截图；截图返回后按方向隐藏当前页、创建自绘节点并挂出。
-
-```screen
+```TypeScript
 private firstDrawingInit(tmpFingerInfo: FingerInfo): void {
   if (this.panPositionX < tmpFingerInfo.localX) {
     // Forward flip: snapshot the previous page
@@ -3198,56 +1584,69 @@ private async preparePanDrawing(): Promise<void> {
   if (!ready || !this.isAlive || !this.isDrawing) {
     return;
   }
-  if (this.pageMoveForward === MoveForward.MF_BACKWARD) {
-    this.isMiddlePageHide = true;
-  }
-  this.newRectNode();
-  this.isNodeShow = true;
-  if (this.panEndPending) {
-    this.panEndPending = false;
-    this.autoFlipPage();
-    this.isDrawing = false;
-  }
+  // ...
 }
-
-private drawing(tmpFingerInfo: FingerInfo): void {
-  // Track the latest gesture direction to decide flip/cancel on release
-  if (this.panPositionX < tmpFingerInfo.localX) {
-    this.gestureMoveForward = MoveForward.MF_FORWARD;
-    this.panPositionX = tmpFingerInfo.localX;
-  } else {
-    this.gestureMoveForward = MoveForward.MF_BACKWARD;
-    this.panPositionX = tmpFingerInfo.localX;
-  }
-  AppStorage.setOrCreate('immersivereading_drawState', DrawState.DS_MOVING);
-
-  // Canvas px vs touch vp: needs vp2px
-  this.positionX = this.getUIContext().vp2px(tmpFingerInfo.localX);
-  this.positionY = this.getUIContext().vp2px(tmpFingerInfo.localY);
-  AppStorage.setOrCreate('immersivereading_positionX', this.positionX);
-  AppStorage.setOrCreate('immersivereading_positionY', this.positionY);
-
-  this.newRectNode();
-}
-
+// ...
 /** Snapshot the drawn page; page bg color is also written for drawing nodes */
 private async takeSnapshot(): Promise<boolean> {
-  this.writePageBgToStorage();
-  const version: number = ++this.snapshotVersion;
-  this.snapshotPending = true;
+  // ...
   try {
     const newPixelMap: image.PixelMap =
       await this.getUIContext().getComponentSnapshot().get(this.snapPageId);
+    // ...
+    this.pagePixelMap = newPixelMap;
+    // ...
+    return true;
+  } catch {
     if (!this.isAlive || version !== this.snapshotVersion) {
-      void newPixelMap.release();
       return false;
     }
-    const previousPixelMap: image.PixelMap | undefined = this.pagePixelMap;
-    this.pagePixelMap = newPixelMap;
     this.snapshotPending = false;
-    if (previousPixelMap !== undefined) {
-      void previousPixelMap.release();
+    if (this.pagePixelMap !== undefined) {
+      return true;
     }
+    this.cancelFlip();
+    return false;
+  }
+}
+```
+
+手势方向确认后，先确定要截取的页面对象，再对该组件截图；截图返回后按方向隐藏当前页、创建自绘节点并挂出。
+
+```TypeScript
+private firstDrawingInit(tmpFingerInfo: FingerInfo): void {
+  if (this.panPositionX < tmpFingerInfo.localX) {
+    // Forward flip: snapshot the previous page
+    this.pageMoveForward = MoveForward.MF_FORWARD;
+    this.snapPageId = 'flipLeftPage';
+    this.drawPosition = DrawPosition.DP_MIDDLE;
+  } else {
+    // Backward flip: snapshot the current page
+    this.pageMoveForward = MoveForward.MF_BACKWARD;
+    this.snapPageId = 'flipMidPage';
+  }
+
+  this.isDrawing = true;
+  void this.preparePanDrawing();
+}
+
+private async preparePanDrawing(): Promise<void> {
+  const ready: boolean = await this.takeSnapshot();
+  if (!ready || !this.isAlive || !this.isDrawing) {
+    return;
+  }
+  // ...
+}
+// ...
+/** Snapshot the drawn page; page bg color is also written for drawing nodes */
+private async takeSnapshot(): Promise<boolean> {
+  // ...
+  try {
+    const newPixelMap: image.PixelMap =
+      await this.getUIContext().getComponentSnapshot().get(this.snapPageId);
+    // ...
+    this.pagePixelMap = newPixelMap;
+    // ...
     return true;
   } catch {
     if (!this.isAlive || version !== this.snapshotVersion) {
@@ -3264,100 +1663,104 @@ private async takeSnapshot(): Promise<boolean> {
 ```
 
 ```TypeScript
-private firstDrawingInit(tmpFingerInfo: FingerInfo): void {
-  if (this.panPositionX < tmpFingerInfo.localX) {
-    this.pageMoveForward = MoveForward.MF_FORWARD;
-    this.snapPageId = 'flipLeftPage';
-    this.drawPosition = DrawPosition.DP_MIDDLE;
-  } else {
-    this.pageMoveForward = MoveForward.MF_BACKWARD;
-    this.snapPageId = 'flipMidPage';
-  }
-  this.isDrawing = true;
-  void this.preparePanDrawing();
-}
+  Stack() {
+    // ...
+  .gesture(
+    PanGesture({ fingers: 1 })
+      .onActionUpdate((event: GestureEvent) => {
+        // ...
+        // Record the first point, then confirm direction on move before drawing
+        let tmpFingerInfo: FingerInfo = event.fingerList[0];
+        if (!tmpFingerInfo) {
+          return;
+        }
+        if (this.panPositionX === 0) {
+          this.initPanPositionX(tmpFingerInfo);
+          return;
+        }
 
-private async preparePanDrawing(): Promise<void> {
-  const ready: boolean = await this.takeSnapshot();
-  if (!ready || !this.isAlive || !this.isDrawing) { return; }
-  // ... create the custom draw node (newRectNode) and show it (isNodeShow = true)
-}
-
-private async takeSnapshot(): Promise<boolean> {
+        if (!this.isDrawing) {
+          // Out-of-bounds first/last page: reject the slide and toast
+          if (!this.isPageValid(tmpFingerInfo)) {
+            return;
+          }
+          this.firstDrawingInit(tmpFingerInfo);
+        }
+        this.drawing(tmpFingerInfo);
+      })
+      // ...
+  )
   // ...
-  const newPixelMap: image.PixelMap =
-    await this.getUIContext().getComponentSnapshot().get(this.snapPageId);
-  // ...
-  this.pagePixelMap = newPixelMap;
-  return true;
 }
 ```
 
-手指滑动期间，首个触点仅记录位置；确认方向并完成首次绘制准备后，每次移动都会用最新坐标重建自绘节点。
+```TypeScript
+  Stack() {
+    // ...
+  .gesture(
+    PanGesture({ fingers: 1 })
+      .onActionUpdate((event: GestureEvent) => {
+        // ...
+        // Record the first point, then confirm direction on move before drawing
+        let tmpFingerInfo: FingerInfo = event.fingerList[0];
+        if (!tmpFingerInfo) {
+          return;
+        }
+        if (this.panPositionX === 0) {
+          this.initPanPositionX(tmpFingerInfo);
+          return;
+        }
 
-```screen
-if (!event || event.fingerList.length <= 0) {
-  return;
+        if (!this.isDrawing) {
+          // Out-of-bounds first/last page: reject the slide and toast
+          if (!this.isPageValid(tmpFingerInfo)) {
+            return;
+          }
+          this.firstDrawingInit(tmpFingerInfo);
+        }
+        this.drawing(tmpFingerInfo);
+      })
+      // ...
+  )
+  // ...
 }
-
-if (!this.isAllowPanGesture) {
-  return;
-}
-
-// If the timer has not ended at the beginning of the slide, end the timer and end the page flipping.
-if (this.timeID !== -1) {
-  this.finishLastGesture();
-  return;
-}
-
-// Record the first point, then confirm direction on move before drawing
-let tmpFingerInfo: FingerInfo = event.fingerList[0];
-if (!tmpFingerInfo) {
-  return;
-}
-if (this.panPositionX === 0) {
-  this.initPanPositionX(tmpFingerInfo);
-  return;
-}
-
-if (!this.isDrawing) {
-  // Out-of-bounds first/last page: reject the slide and toast
-  if (!this.isPageValid(tmpFingerInfo)) {
-    return;
-  }
-  this.firstDrawingInit(tmpFingerInfo);
-}
-this.drawing(tmpFingerInfo);
 ```
+
+手指滑动期间，首个触点仅记录位置；确认方向并完成首次绘制准备后，每次移动都会用最新坐标重建自绘节点。此段代码在Stack组件中实现。
 
 ```TypeScript
 Stack() {
   // ...
-}
-.gesture(
-  PanGesture({ fingers: 1 })
-    .onActionUpdate((event: GestureEvent) => {
-      // ...
-      let tmpFingerInfo: FingerInfo = event.fingerList[0];
-      if (!tmpFingerInfo) {
-        return;
-      }
-      if (this.panPositionX === 0) {
-        this.initPanPositionX(tmpFingerInfo);
-        return;
-      }
-
-      if (!this.isDrawing) {
-        // Out-of-bounds first/last page: reject the slide and toast
-        if (!this.isPageValid(tmpFingerInfo)) {
+  .gesture(
+    PanGesture({ fingers: 1 })
+      .onActionUpdate((event: GestureEvent) => {
+        // ...
+        // Record the first point, then confirm direction on move before drawing
+        let tmpFingerInfo: FingerInfo = event.fingerList[0];
+        if (!tmpFingerInfo) {
           return;
         }
-        this.firstDrawingInit(tmpFingerInfo);
-      }
-      this.drawing(tmpFingerInfo);
-    })
-)
+        if (this.panPositionX === 0) {
+          this.initPanPositionX(tmpFingerInfo);
+          return;
+        }
 
+        if (!this.isDrawing) {
+          // Out-of-bounds first/last page: reject the slide and toast
+          if (!this.isPageValid(tmpFingerInfo)) {
+            return;
+          }
+          this.firstDrawingInit(tmpFingerInfo);
+        }
+        this.drawing(tmpFingerInfo);
+      })
+      // ...
+  )
+  // ...
+}
+```
+
+```TypeScript
 private drawing(tmpFingerInfo: FingerInfo): void {
   // ...
   this.positionX = this.getUIContext().vp2px(tmpFingerInfo.localX);
@@ -3367,61 +1770,83 @@ private drawing(tmpFingerInfo: FingerInfo): void {
 }
 ```
 
-手指抬起即结束手势：若自绘节点未挂出，说明翻页未生效，取消并复位状态；否则自动完成剩余翻页。动画结束时统一收尾，停止定时器并释放截图 PixelMap。
-
-```screen
-if (!this.isAllowPanGesture) {
-  this.isAllowPanGesture = true;
-  return;
-}
-if (this.snapshotPending) {
-  this.panEndPending = true;
-  return;
-}
-if (!this.isNodeShow) {
-  this.cancelFlip();
-  return;
-}
-
-this.autoFlipPage();
-this.isDrawing = false;
-```
-
 ```TypeScript
-Stack() {
+  Stack() {
+    // ...
+  .gesture(
+    PanGesture({ fingers: 1 })
+      // ...
+      .onActionEnd(() => {
+        // ...
+        if (!this.isNodeShow) {
+          this.cancelFlip();
+          return;
+        }
+
+        this.autoFlipPage();
+        this.isDrawing = false;
+      })
+  )
   // ...
 }
-.gesture(
-  PanGesture({ fingers: 1 })
-    .onActionEnd(() => {
-      // ...
-      if (!this.isNodeShow) {
-        this.cancelFlip();
-        return;
-      }
-      this.autoFlipPage();
-      this.isDrawing = false;
-    })
-)
-
-
+// ...
 private cancelFlip(): void {
   this.pageMoveForward = MoveForward.MF_NONE;
   this.gestureMoveForward = MoveForward.MF_NONE;
   this.finishLastGesture();
 }
 
+// ...
+/** End automatic drawing, calculate page flipping, reset data */
 private finishLastGesture() {
   clearInterval(this.timeID);
   this.timeID = -1;
+
   // ...
   this.releasePageSnapshot();
 }
 ```
 
-定时器每个周期读取当前坐标并叠加步长，越过页面边界时结束动画；否则回写坐标并触发重绘。向后翻页同理，以绘制区域越出屏幕作为结束条件。
+手指抬起即结束手势：若自绘节点未挂出，说明翻页未生效，取消并复位状态；否则自动完成剩余翻页。动画结束时统一收尾，停止定时器并释放截图 PixelMap。此段代码在Stack组件中实现。
 
-```screen
+```TypeScript
+Stack() {
+  // ...
+  .gesture(
+    PanGesture({ fingers: 1 })
+      // ...
+      .onActionEnd(() => {
+        // ...
+        if (!this.isNodeShow) {
+          this.cancelFlip();
+          return;
+        }
+
+        this.autoFlipPage();
+        this.isDrawing = false;
+      })
+  )
+  // ...
+}
+// ...
+private cancelFlip(): void {
+  this.pageMoveForward = MoveForward.MF_NONE;
+  this.gestureMoveForward = MoveForward.MF_NONE;
+  this.finishLastGesture();
+}
+
+// ...
+/** End automatic drawing, calculate page flipping, reset data */
+private finishLastGesture() {
+  clearInterval(this.timeID);
+  this.timeID = -1;
+
+  // ...
+  this.releasePageSnapshot();
+}
+```
+
+```TypeScript
 private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
   // Automatically flip forward.
   if (this.gestureMoveForward === MoveForward.MF_FORWARD) {
@@ -3440,32 +1865,21 @@ private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
       }
     }, Constants.TIMER_DURATION, xDiff, yDiff, drawNode);
   } else {
-    // Automatically flip backwards.
-    AppStorage.setOrCreate('immersivereading_isFinished', false);
-    this.timeID = setInterval((xDiff: number, _: number, drawNode: () => void) => {
-      let x = AppStorage.get('immersivereading_positionX') as number + xDiff;
-      let y = AppStorage.get('immersivereading_positionY') as number;
-      // Obtain the termination condition for determining when flipping back to draw.
-      let isFinished: boolean = AppStorage.get('immersivereading_isFinished') as boolean;
-      if (isFinished) {
-        // End automatic drawing.
-        this.finishLastGesture();
-      } else {
-        AppStorage.setOrCreate('immersivereading_positionX', x);
-        AppStorage.setOrCreate('immersivereading_positionY', y);
-        drawNode();
-      }
-    }, Constants.TIMER_DURATION, xDiff, yDiff, drawNode);
+    // ...
   }
 }
 ```
 
+定时器每个周期读取当前坐标并叠加步长，越过页面边界时结束动画；否则回写坐标并触发重绘。向后翻页同理，以绘制区域越出屏幕作为结束条件。
+
 ```TypeScript
 private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
+  // Automatically flip forward.
   if (this.gestureMoveForward === MoveForward.MF_FORWARD) {
     this.timeID = setInterval((xDiff: number, yDiff: number, drawNode: () => void) => {
       let x = AppStorage.get('immersivereading_positionX') as number + xDiff;
       let y = AppStorage.get('immersivereading_positionY') as number + yDiff;
+      // Page forward termination condition.
       const limitX: number = (AppStorage.get('immersivereading_windowWidth') as number) - 1;
       const limitY: number = AppStorage.get('immersivereading_windowHeight') as number;
       if (x >= limitX || y >= limitY || y <= 0) {
@@ -3484,7 +1898,7 @@ private setTimer(xDiff: number, yDiff: number, drawNode: () => void) {
 
 步骤4：实现上下翻页。List加LazyForEach承载全书平铺页，滚动索引经全局索引定位转二维坐标（章节、页）后同步进度。
 
-```screen
+```TypeScript
 List({ initialIndex: this.curGlobal, scroller: this.scroller }) {
   // FlipPageContent cannot be @Reusable (reuse reclaiming mid-flip caused blank-page crashes)
   // eslint-disable-next-line @performance/hp-arkui-use-reusable-component
@@ -3492,126 +1906,33 @@ List({ initialIndex: this.curGlobal, scroller: this.scroller }) {
     ListItem() {
       FlipPageContent({
         page: item,
-        theme: this.theme,
-        fontSize: this.fontSize,
-        lineSpacingRatio: this.lineSpacingRatio,
-        contentPaddingH: this.contentPaddingH,
-        // Top inset on every item (bottom inset only on the last)
-        paddingTopVp: 0,
-        paddingBottomVp: 0,
-        // Fixed footer is handled by this view, not per page
-        footerTime: '',
-        footerProgressText: '',
-        footerBandVp: 0,
-        // Item takes natural content height
-        fitContent: true,
-        // AI notice line handled by this view
-        showAiNotice: false,
-        selectionEnabled: this.selectionEnabled,
-        highlightVm: this.highlightVm,
-        highlightController: this.highlightController
+        // ...
       })
     }
-    .padding({
-      top: this.paddingTopVp,
-      bottom: index === this.data.totalCount() - 1 ? this.paddingBottomVp : 0
-    })
+    // ...
   }, (item: PageData) => item.chapterIndex + '_' + item.pageIndex + '_' +
     this.layoutVersion)
 }
-.width('100%')
-.height('100%')
-.scrollBar(BarState.Off)
+// ...
 .cachedCount(Constants.PAGE_FLIP_CACHE_COUNT)
 // onScrollIndex converts to 2D coordinates and reports progress/persistence
 .onScrollIndex((firstIndex: number) => {
   let page: PageData | null = this.locateGlobal(firstIndex);
   if (page !== null) {
     this.curGlobal = firstIndex;
-    this.curChapter = page.chapterIndex;
-    this.curPage = page.pageIndex;
+    // ...
     this.onPageChanged(page.chapterIndex, page.pageIndex, page.startChar);
   }
 })
 
-// Fixed top band (cutout + AI notice): opaque background masks scrolling text; passes touches
-Column() {
-  Text(ReaderConstants.AI_DECLARE_TEXT)
-    .fontSize(12)
-    .fontColor(this.theme.secondary)
-    .width('100%')
-    .margin({ top: ReaderConstants.AI_DECLARE_OFFSET_VP, bottom: ReaderConstants.AI_DECLARE_GAP_VP })
-}
-.width('100%')
-.padding({
-  top: this.paddingTopVp,
-  left: this.contentPaddingH,
-  right: this.contentPaddingH
-})
-// Strip the bg alpha so the band stays opaque even with a translucent theme bg
-.backgroundColor(this.getOpaqueBandBg())
-.position({ x: 0, y: 0 })
-.hitTestBehavior(HitTestMode.Transparent)
-
-// Fixed bottom mask band: masks text scrolling under the footer; passes touches
-if (this.footerBandVp > 0) {
-  Column() {
-    Row() {
-      Row({ space: 4 }) {
-        Text(this.footerTime)
-          .fontSize(10)
-          .fontColor(this.theme.secondary)
-        if (this.footerBatterySoc >= 0) {
-          FooterBatteryIcon({
-            theme: this.theme,
-            soc: this.footerBatterySoc,
-            charging: this.footerBatteryCharging
-          })
-        }
-      }
-      Text(this.footerProgressText)
-        .fontSize(10)
-        .fontColor(this.theme.secondary)
-    }
-    .width('100%')
-    .height(this.footerBandVp)
-    .justifyContent(FlexAlign.SpaceBetween)
-    .padding({
-      left: this.contentPaddingH,
-      right: this.contentPaddingH
-    })
-  }
-  .width('100%')
-  .height(this.paddingBottomVp)
-  .backgroundColor(this.getOpaqueBandBg())
-  .hitTestBehavior(HitTestMode.Transparent)
-}
-```
-
-```TypeScript
-List({ initialIndex: this.curGlobal, scroller: this.scroller }) {
-  LazyForEach(this.data, (item: PageData) => {
-    ListItem() {
-      FlipPageContent({ page: item, /* theme, font and footer params */ })
-    }
-  }, (item: PageData) => item.chapterIndex + '_' + item.pageIndex + '_' + this.layoutVersion)
-}
-.cachedCount(Constants.PAGE_FLIP_CACHE_COUNT)   // PAGE_FLIP_CACHE_COUNT = 3
-.onScrollIndex((firstIndex: number) => {
-  // Convert the flat index to 2D (chapter, page) coordinates and report progress/persistence
-  const page: PageData | null = this.locateGlobal(firstIndex);
-  if (page !== null) {
-    this.curGlobal = firstIndex;
-    this.onPageChanged(page.chapterIndex, page.pageIndex, page.startChar);
-  }
-})
+// ...
 ```
 
 **功能5：小说阅读系统分享**
 
 步骤1：统一分享面板封装。面板封装为独立分享模块的SharePanel组件，核心入口实现如下。show包装单记录入口并委托showRecords。showRecords将选择模式（未传回退SINGLE）、预览模式（未传回退DEFAULT）与锚点坐标组合为同一份拉起参数后一次性拉起，锚点可与选择、预览模式叠加。阅读场景传入anchorX与anchorY，面板在分享按钮附近按窗口坐标锚点拉起。
 
-```screen
+```TypeScript
 static show(context: common.Context, record: systemShare.SharedRecord, options?: SharePanelOptions): void {
   const records: systemShare.SharedRecord[] = [record];
   SharePanel.showRecords(context, records, options);
@@ -3622,7 +1943,7 @@ static showRecords(context: common.Context, records: systemShare.SharedRecord[],
   options?: SharePanelOptions): void {
   try {
     if (records.length === 0) {
-      Logger.error(TAG, 'showRecords: empty records');
+      // ...
       return;
     }
     const abilityContext = context as common.UIAbilityContext;
@@ -3631,18 +1952,7 @@ static showRecords(context: common.Context, records: systemShare.SharedRecord[],
       shareData.addRecord(records[i]);
     }
     const controller = new systemShare.ShareController(shareData);
-    const dismissCallback = (): void => {
-      Logger.info(TAG, 'share panel dismissed');
-      controller.off('dismiss', dismissCallback);
-    };
-    controller.on('dismiss', dismissCallback);
-    const onShown = (): void => {
-      Logger.info(TAG, 'share panel shown');
-    };
-    const onShowFailed = (err: BusinessError): void => {
-      Logger.error(TAG, `share panel show failed: ${err.code} ${err.message}`);
-      controller.off('dismiss', dismissCallback);
-    };
+    // ...
     const selectionMode = options !== undefined && options.selectionMode !== undefined ?
       options.selectionMode : systemShare.SelectionMode.SINGLE;
     const previewMode = options !== undefined && options.previewMode !== undefined ?
@@ -3658,48 +1968,14 @@ static showRecords(context: common.Context, records: systemShare.SharedRecord[],
     // show() may throw synchronously (outer try-catch) and returns a promise (caught at call site)
     controller.show(abilityContext, showOptions).then(onShown).catch(onShowFailed);
   } catch (e) {
-    const error = e as BusinessError;
-    Logger.error(TAG, `show share panel failed: ${error.code} ${error.message}`);
+    // ...
   }
-}
-```
-
-```TypeScript
-static show(context: common.Context, record: systemShare.SharedRecord,
-  options?: SharePanelOptions): void {
-  SharePanel.showRecords(context, [record], options);   // Single-record wrapper delegates to showRecords
-}
-
-static showRecords(context: common.Context, records: systemShare.SharedRecord[],
-  options?: SharePanelOptions): void {
-  try {
-    if (records.length === 0) { return; }   // log and bail on empty records
-    const shareData = new systemShare.SharedData(records[0]);
-    for (let i = 1; i < records.length; i++) {
-      shareData.addRecord(records[i]);
-    }
-    const controller = new systemShare.ShareController(shareData);
-    // ... register dismiss / shown / failed callbacks on the controller
-    const selectionMode = options !== undefined && options.selectionMode !== undefined ?
-      options.selectionMode : systemShare.SelectionMode.SINGLE;
-    const previewMode = options !== undefined && options.previewMode !== undefined ?
-      options.previewMode : systemShare.SharePreviewMode.DEFAULT;
-    const showOptions: systemShare.ShareControllerOptions = {
-      selectionMode: selectionMode,
-      previewMode: previewMode
-    };
-    if (options !== undefined && options.anchorX !== undefined && options.anchorY !== undefined) {
-      // Anchor stacks with selection/preview modes instead of being mutually exclusive
-      showOptions.anchor = { windowOffset: { x: options.anchorX, y: options.anchorY } };
-    }
-    controller.show(context as common.UIAbilityContext, showOptions).then(onShown).catch(onShowFailed);
-  } catch (e) { /* ... log the BusinessError */ }
 }
 ```
 
 步骤2：实现整书分享。Hyperlink携带端内深链与书名章节。锚点取顶栏分享按钮一侧：x先经vp2px转像素再减常量，y直接传像素常量。
 
-```screen
+```TypeScript
 /** Share the in-app book scheme link (peer-device deep link) via Share Kit, anchored top-right */
 private shareBook(): void {
   const context: Context | undefined = this.hostContext();
@@ -3720,30 +1996,11 @@ private shareBook(): void {
 }
 ```
 
-```TypeScript
-private shareBook(): void {
-  const context: Context | undefined = this.hostContext();
-  if (!context) {
-    Logger.error(TAG, 'share failed: host context unavailable');
-    return;
-  }
-  const chapterTitle: string = this.progressVm.currentTitle();
-  const record: systemShare.SharedRecord = {
-    utd: utd.UniformDataType.HYPERLINK,
-    content: ReaderLinkParser.buildBookLink(this.progressVm.chapterIndex),
-    title: `《${ReaderConstants.bookName()}》 ${chapterTitle}`,
-    description: chapterTitle
-  };
-  const anchorX: number = this.uiContext.vp2px(this.areaWidthVp) - SHARE_PANEL_WIDTH_INSET_PX;
-  SharePanel.show(context, record, this.buildPanelOptions(anchorX));
-}
-```
-
 **功能6：小说阅读划线分享**
 
 步骤1：划线分享入口。选中文字与章节标题构成来源标题。预览模式取DETAIL。面板直接展示系统生成的海报卡片大卡。
 
-```screen
+```TypeScript
 private shareSelectionText(text: string, chapterIndex: number): void {
   const context: Context | undefined = this.hostContext();
   if (!context) {
@@ -3760,25 +2017,6 @@ private shareSelectionText(text: string, chapterIndex: number): void {
 }
 ```
 
-```TypeScript
-private shareSelectionText(text: string, chapterIndex: number): void {
-  const context: Context | undefined = this.hostContext();
-  if (!context) {
-    Logger.error(TAG, 'share failed: host context unavailable');
-    return;
-  }
-  const titles: string[] = this.progressVm.tocTitles;
-  const chapterTitle: string = chapterIndex >= 0 && chapterIndex < titles.length ?
-    titles[chapterIndex] : '';
-  const sourceTitle: string = `《${ReaderConstants.bookName()}》 ${chapterTitle}`;
-  const options: SharePanelOptions = new SharePanelOptions();
-  // Detail preview: the panel shows the generated poster card directly
-  options.previewMode = systemShare.SharePreviewMode.DETAIL;
-  SharePanel.show(context, this.buildSystemPosterRecord(text, chapterIndex, sourceTitle), options);
-  Logger.info(TAG, 'chapter system-poster share invoked');
-}
-```
-
 步骤2：构造系统海报卡片记录。流程同开发场景2 功能5 步骤3、步骤4：先建空PNG文件并转成文件URI，阅读分享拓展数据记录设置卡片字段，构建失败降级为文本卡片（引文、书名章节与链接行）。差异有两点：其一，webLink取ReaderLinkParser构造的https链接；其二，阅读分享拓展数据记录不带前后文与作者字段。
 
 **功能7：听书页面多设备适配**
@@ -3787,61 +2025,56 @@ private shareSelectionText(text: string, chapterIndex: number): void {
 
 步骤1：通过听书悬浮按钮打开全屏模态页。先关闭阅读菜单，再修改audioVm.audioBookVisible。退出模态页不中断计时或清空进度。
 
-```screen
-@Builder
-private AudioBookCoverBuilder() {
-  Column() {
-    AudioBookPage({
-      vm: this.audioVm,
-      chapterIndex: this.progressVm.chapterIndex,
-      topInsetVp: this.uiContext.px2vp(this.topRectHeight),
-      bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight)
-    })
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityLevel('no')
-}
-```
-
 ```TypeScript
-@Builder
-private AudioBookCoverBuilder() {
-  Column() {
-    AudioBookPage({
-      vm: this.audioVm,
-      chapterIndex: this.progressVm.chapterIndex,
-      topInsetVp: this.uiContext.px2vp(this.topRectHeight),
-      bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight)
-    })
-  }
-  .width('100%')
-  .height('100%')
-  .accessibilityLevel('no')
-}
-
-// Root container of the page: the modal is bound here
-Stack() {
-  // ...
-  ListenControl({
-    onOpenAudioBook: () => {
-      this.openAudioBookFlow();
-    }
-  })
-
-}
-.bindContentCover(this.audioVm.audioBookVisible, this.AudioBookCoverBuilder(), {
-  backgroundColor: Color.Transparent,
-  onWillDismiss: () => {
-    this.audioVm.closeAudioBook();
-  }
-})
-
 private async openAudioBookFlow(): Promise<void> {
   this.menuVm.setMenuVisible(false);
   await this.updateStatusBarVisibility(true);
   await this.applyAudioSystemBarContentColor();
   this.audioVm.openAudioBook();
+}
+
+/** Below HarmonyOS 7.0.0 bindContentCover needs a CONTAINER root node, hence the Column wrapper */
+@Builder
+private AudioBookCoverBuilder() {
+  Column() {
+    AudioBookPage({
+      vm: this.audioVm,
+      chapterIndex: this.progressVm.chapterIndex,
+      topInsetVp: this.uiContext.px2vp(this.topRectHeight),
+      bottomInsetVp: this.uiContext.px2vp(this.bottomRectHeight)
+    })
+  }
+  .width('100%')
+  .height('100%')
+  .accessibilityLevel('no')
+}
+// ...
+build() {
+  Stack() {
+    // ...
+
+    // Topmost: the HDS overlay is hit-testable; Transparent wrapper avoids blocking below
+    ListenControl({
+      // ...
+      onOpenAudioBook: () => {
+        this.openAudioBookFlow();
+      }
+    })
+      // ...
+  }
+  // ...
+  // ...
+  // ...
+// Listen cover: side-swipe back only collapses it; timing keeps running while hidden
+  .bindContentCover(this.audioVm.audioBookVisible, this.AudioBookCoverBuilder(), {
+    // ...
+    backgroundColor: Color.Transparent,
+    onWillDismiss: () => {
+      this.audioVm.closeAudioBook();
+    },
+    // ...
+  })
+  // ...
 }
 ```
 
@@ -3855,68 +2088,124 @@ private async openAudioBookFlow(): Promise<void> {
 @Builder
 private NarrowContent() {
   Column() {
-    // Header row: square cover + book info side by side
     Row({ space: AudioBookConstants.NARROW_INFO_GAP }) {
-      Column() { this.SquareCover(); }
-        .width(this.coverSize()).height(this.coverSize())
-        .margin({ top: AudioBookConstants.NARROW_COVER_TOP_GAP })
-      Column() { this.DreamInfoBlock(); }
-        .layoutWeight(1)
-        .alignItems(HorizontalAlign.Start)
+      Column() {
+        this.SquareCover();
+      }
+      .width(this.coverSize())
+      .height(this.coverSize())
+      .margin({ top: AudioBookConstants.NARROW_COVER_TOP_GAP })
+      .accessibilityLevel('no')
+
+      Column() {
+        this.DreamInfoBlock();
+      }
+      .layoutWeight(1)
+      .alignItems(HorizontalAlign.Start)
+      .accessibilityLevel('no')
     }
-    .width('100%').height(this.coverSize() + AudioBookConstants.NARROW_COVER_TOP_GAP)
+    .width('100%')
+    .height(this.coverSize() + AudioBookConstants.NARROW_COVER_TOP_GAP)
     .alignItems(VerticalAlign.Top)
     .margin({ top: this.narrowHeaderTopMargin() })
+    .accessibilityLevel('no')
 
-    Column() { this.LyricContent(); }   // Lyric viewport
-      .width('100%')
-      .layoutWeight(1)
-      .margin({ top: AudioBookConstants.NARROW_TEXT_TOP_GAP })
+    Column() {
+      this.LyricContent();
+    }
+    .width('100%')
+    .layoutWeight(1)
+    .margin({ top: AudioBookConstants.NARROW_TEXT_TOP_GAP })
+    .accessibilityLevel('no')
 
     this.ProgressBlock();
     this.ControlRow();
   }
-  .width('100%').layoutWeight(1)
+  .width('100%')
+  .layoutWeight(1)
   .padding({
-    left: AudioBookConstants.CONTENT_PADDING_H, right: AudioBookConstants.CONTENT_PADDING_H,
+    left: AudioBookConstants.CONTENT_PADDING_H,
+    right: AudioBookConstants.CONTENT_PADDING_H,
     bottom: this.bottomInsetVp + AudioBookConstants.CONTROL_BOTTOM_GAP
   })
+  .accessibilityLevel('no')
 }
 ```
 
 宽屏使用Row双栏。左侧依次放封面、进度与播控，右侧放等高的听书文本视图；书籍信息竖屏时随封面置于左列顶部，横屏时移至右列顶部。
 
+```TypeScript
+@Builder
+private WideContent() {
+  Row({ space: this.dualColumnGap() }) {
+    Column() {
+      this.SquareCover();
+      // ...
+      Blank()
+        .layoutWeight(1)
+        // ...
+      this.ProgressBlock();
+      this.ControlRow();
+    }
+    .width(this.leftColumnWidth())
+    .height('100%')
+    // ...
+
+    Column() {
+      // ...
+      Column() {
+        this.LyricContent();
+      }
+      .width('100%')
+      .layoutWeight(1)
+      // ...
+    }
+    .width(this.rightColumnWidth())
+    .height('100%')
+    // ...
+  }
+  .width('100%')
+  .layoutWeight(1)
+  // ...
+}
+```
+
 宽屏的布局代码如下：
 
 ```TypeScript
-  @Builder
-  private WideContent() {
-    Row({ space: this.dualColumnGap() }) {
-      // Left column: cover, progress and transport
-      Column() {
-        this.SquareCover();
-        // ... book info block (portrait: top of the left column)
-        Blank().layoutWeight(1)   // Spacer pushes progress/controls to the bottom
-        this.ProgressBlock();
-        this.ControlRow();
-      }
-      .width(this.leftColumnWidth())
-      .height('100%')
-
-      // Right column: equal-height chapter-text view
-      Column() {
-        // ... book info block (landscape: top of the right column)
-        Column() { this.LyricContent(); }
-          .width('100%')
-          .layoutWeight(1)
-      }
-      .width(this.rightColumnWidth())
-      .height('100%')
+@Builder
+private WideContent() {
+  Row({ space: this.dualColumnGap() }) {
+    Column() {
+      this.SquareCover();
+      // ...
+      Blank()
+        .layoutWeight(1)
+        // ...
+      this.ProgressBlock();
+      this.ControlRow();
     }
-    .width('100%')
-    .layoutWeight(1)
-    // ... alignItems(Top) and outer padding: margins interpolated per breakpoint
+    .width(this.leftColumnWidth())
+    .height('100%')
+    // ...
+
+    Column() {
+      // ...
+      Column() {
+        this.LyricContent();
+      }
+      .width('100%')
+      .layoutWeight(1)
+      // ...
+    }
+    .width(this.rightColumnWidth())
+    .height('100%')
+    // ...
   }
+  .width('100%')
+  .layoutWeight(1)
+  // ...
+}
 ```
 
 步骤3：生成并定位听书文本。切分章节文本，按播放进度计算活跃行。活跃行字号为24fp，颜色为纯白；其余行字号为20fp，使用不透明度为40%的白色；整列经translate让活跃行定位到视图约35%处。文本非空且视图测量完成后才创建列表。
@@ -3925,16 +2214,16 @@ private NarrowContent() {
 @Builder
 private LyricContent() {
   Stack() {
-    // Render only after the viewport is measured: the first frame must already compute the
-    // anchor offset with the real viewport height
+    // Render only after measure, so the initial 0 -> anchor offset correction is not animated
     if (this.lyricLines.length > 0 && this.lyricViewportHeight > 0) {
       Column() {
         ForEach(this.lyricLines, (line: string, index: number) => {
           Text(line)
-            .fontSize(this.lyricLineFontSize(index))   // 24 fp active, 20 fp inactive
-            .fontColor(this.lyricLineColor(index))     // pure white active, 40% white inactive
+            .fontSize(this.lyricLineFontSize(index))
+            .fontColor(this.lyricLineColor(index))
             .lineHeight(AudioBookConstants.LYRIC_LINE_STEP)
-            .maxLines(1)   // ... long lines ellipsized; width/alignment attributes omitted
+            .maxLines(1)
+            // ...
             .animation({ duration: AudioBookConstants.LYRIC_FADE_ANIM_MS, curve: Curve.EaseInOut })
         }, (line: string, index: number) => index.toString() + line)
       }
@@ -3946,10 +2235,15 @@ private LyricContent() {
   .width('100%')
   .height('100%')
   .clip(true)
+  // ...
   .onAreaChange((_oldArea: Area, newArea: Area) => {
     const measured: number = Number(newArea.height);
-    if (!Number.isNaN(measured) && measured > 0) { this.lyricViewportHeight = measured; }
+    if (!Number.isNaN(measured) && measured > 0) {
+      this.lyricViewportHeight = measured;
+    }
+    // ...
   })
+  // ...
 }
 ```
 

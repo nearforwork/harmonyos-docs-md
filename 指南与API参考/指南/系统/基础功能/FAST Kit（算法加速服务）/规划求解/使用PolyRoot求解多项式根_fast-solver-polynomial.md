@@ -2,7 +2,7 @@
 
 多项式零点求解器（Polynomial Root Solver）用于计算一元多项式的实数根。其接收稀疏格式的多项式描述作为输入进行零点求解，适用于计算机辅助设计、信号处理、控制理论等需要高精度多项式根计算的场景。
 
-其相关定义如下：多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/01MvORo9QXa3ACJYgAWJeg/zh-cn_image_0000002805985854.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A251356579F1E72DA356C85E26CC0651D0ED22B2323ABA0B635A3365B58688)由稀疏格式的FAST_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/_z_fNYEvTourCkLqv9q9Ug/zh-cn_image_0000002834465537.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AF669DA39813ACFADE09901B249C9CE82E4EC6790BB8500565BA21AF6A83A16)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
+其相关定义如下：多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SgTWCLhFRxKi2QMeKb-v2Q/zh-cn_image_0000002838524227.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=95FFA2B4FC37AA81D64DCAA92D92EE28D8AB041609A9E9E0C997DE3574A0A286)由稀疏格式的FAST_Poly结构体描述，其中coeff数组存储各项系数，pow数组存储对应指数，且需按指数升序排列。例如多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/N02dOWKTTBq425v1bliRFA/zh-cn_image_0000002810524326.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=62EE279ACD13C936B21C31A7C10E54DB88983CA573A7CFF554A95741EF44FDAE)可表示为coeff={1, -2, 3}，pow={0, 1, 2}。
 
 ## 接口说明
 

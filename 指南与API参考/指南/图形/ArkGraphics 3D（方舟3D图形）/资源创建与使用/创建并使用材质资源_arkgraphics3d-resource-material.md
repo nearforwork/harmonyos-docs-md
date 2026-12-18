@@ -14,11 +14,15 @@ ArkGraphics 3D支持开发者创建自定义的着色器，开发者可以通过
 
 ## 材质类型（MaterialType）
 
-ArkGraphics 3D中的材质类型通过[MaterialType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#materialtype)枚举指定，目前支持以下两种类型：
+ArkGraphics 3D中的材质类型通过[MaterialType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#materialtype)枚举指定，目前支持以下四种类型：
 
 * MaterialType.SHADER：基于Shader（着色器）的材质类型，支持绑定自定义着色器，开发者可通过自定义渲染程序实现个性化的视觉表现，适用于高级图形渲染需求。
 
 * MaterialType.METALLIC_ROUGHNESS：基于金属-粗糙度模型的标准PBR材质类型，符合glTF材质规范，适合快速构建真实感渲染效果，支持设置基础色、金属度、粗糙度、法线贴图等常见属性。
+
+* MaterialType.UNLIT：从API版本23开始支持，不受光照影响的材质类型。材质的最终颜色直接由基础色等参数决定，不参与场景光照计算，适用于UI元素、自发光标识、纯色背景板等无需真实光照响应的物体。
+
+* MaterialType.OCCLUSION：从API版本23开始支持，遮挡材质类型。该材质能够遮挡场景中的其他物体，但不会遮挡环境（即不参与环境可见性判定），适用于实现遮罩、剔除、区域隐藏等特殊渲染效果。
 
 材质的创建一般通过[SceneResourceFactory.createMaterial()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene#creatematerial)方法完成，需指定材质名称和类型。不同类型的材质支持不同的参数配置，开发者可按需选择以实现预期的渲染效果。
 
@@ -56,7 +60,7 @@ ArkGraphics 3D中的材质类型通过[MaterialType](https://developer.huawei.co
 
 ### PBR材质属性
 
-符合glTF标准的基于物理渲染（PBR）的金属-粗糙度材质，通过设置[MetallicRoughnessMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#metallicroughnessmaterial20)实现，其中各项属性采用[MaterialProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#materialproperty20)类型封装，支持绑定纹理和设置因子（factor）值。具体属性包括：
+从API版本20开始，支持配置PBR材质属性。符合glTF标准的基于物理渲染（PBR）的金属-粗糙度材质，可以通过[MetallicRoughnessMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#metallicroughnessmaterial20)配置，其中各项属性采用[MaterialProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#materialproperty20)类型封装，支持绑定纹理和设置因子（factor）值。具体属性包括：
 
 * baseColor：基础颜色和透明度，包含纹理及对应因子，用于定义材质表面的主色调。
 

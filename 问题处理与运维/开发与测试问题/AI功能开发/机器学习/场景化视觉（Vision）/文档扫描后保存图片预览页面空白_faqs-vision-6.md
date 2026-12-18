@@ -238,7 +238,7 @@ export struct DocDemoPage {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/wL2ytxj5QrSUNCsiUhkUFQ/zh-cn_image_0000002714110564.gif?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=A79CDE7ABF055BCBC38E9228A3756DBD76737DD821BE05BA24D31FE9F907E325 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/wL2ytxj5QrSUNCsiUhkUFQ/zh-cn_image_0000002714110564.gif?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=341744587FDAD4EB6D507ACA1440B26BDF6B3A976F3410D6BA7F37739EFC78A2 "点击放大")
 
 ## 常见FAQ
 

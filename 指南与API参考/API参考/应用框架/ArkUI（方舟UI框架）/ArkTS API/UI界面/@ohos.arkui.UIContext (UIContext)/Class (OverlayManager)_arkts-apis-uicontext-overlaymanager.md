@@ -250,7 +250,7 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BeAhZD18Q7ep_0M6NzPnhA/zh-cn_image_0000002805986996.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=D630442C48C94B20873629B8502D9067D3BCA28F9E7AABD3867AC732534C3F89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dFbtbA8ySkK5UlmCIjF0qA/zh-cn_image_0000002838525359.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A45DD5CBD4AECC3BDF70B3D05D0CC01832ED586BA5090815DA1F342BC4F6AD)
 
 ## addComponentContentWithOrder^18+^
 
@@ -354,7 +354,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/FkW8mDR_QzuvpOPyRlmQ4w/zh-cn_image_0000002834466677.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCEF100C6BAD4BDBD09D15C29F2E64BC54F6F3B3F3A91B9F03707D375920E17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JIeSiy6TSEu2Tdxorq1QDg/zh-cn_image_0000002810525456.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FA7DEB1D376CCB6EF69BFBC3E917A9E81641BD6E93A1A4E4C3DDD66B865190)
 
 ## removeComponentContent^12+^
 

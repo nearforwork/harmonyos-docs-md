@@ -6,7 +6,7 @@
 
 6.0.0(20)开始，支持流场图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/yRRC-FQDRwaaiQZ53ub4HQ/zh-cn_image_0000002805986564.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C61A7462B7DE7D41B32BACFC99DFA21BD8882C2FE1B617242873E35203879B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ozyllj3nSeuhTWOAPQsbYg/zh-cn_image_0000002838524931.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB8BB1D3FBFFE0537A84519C8BF855281C3FC5E413466BA741D1F68B94F4A54 "单击放大")
 
 ## 接口说明
 

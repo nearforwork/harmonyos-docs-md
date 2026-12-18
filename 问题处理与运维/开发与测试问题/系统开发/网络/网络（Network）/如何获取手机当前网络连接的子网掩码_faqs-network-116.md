@@ -85,6 +85,6 @@
 
      示例效果：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yKJyRM_bQr-Lr1l2V_EnHA/zh-cn_image_0000002658970121.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDED42862AC9836A08249E00254891644491C3449242F4C55A53CFA4B8528A1 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/yKJyRM_bQr-Lr1l2V_EnHA/zh-cn_image_0000002658970121.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EBA5184A2342EE633B614C2C8CDB9A2E7B291B142437C22C6ABDCF47956C98 "点击放大")
 2. 可以通过[connection.getConnectionPropertiesSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectiongetconnectionpropertiessync10)接口获取[ConnectionProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionproperties)网络连接信息，其中就包含routes路由信息。
 

@@ -2,17 +2,22 @@
 
 ## 概述
 
-音频播放无声问题主要体现在以下几种场景：起播无声、异常中断无声、音量异常导致无声、前后台切换和长时任务异常导致无声等。本文通过[hilog日志采集](#section1220784418913)、[hilog日志分析](#section57673159105)，并结合[典型案例](#section6541633161814)帮助开发者定位音频播放无声问题。
+音频播放无声问题主要体现在以下几种场景：起播无声、异常中断无声、音量异常导致无声、前后台切换和长时任务异常导致无声等。本文通过[hilog日志采集](#hilog日志采集)、[hilog日志分析](#hilog日志分析)，并结合[典型案例](#典型案例)帮助开发者定位音频播放无声问题。
 
 音频渲染流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hpmzMv2NRVOQX7Bz2wWYkA/zh-cn_image_0000002835386867.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F1ED076E662D535F2E2318D7E19F4457144252BC97CA10F5BC18CE3A9893C91 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/LfTHeGDaTkWrNRqoBYdnZA/zh-cn_image_0000002811166832.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50C045A89C807531060C138BA15BE94F24CDF4ACD213BC060C59EDC5BA40FFD)
 
 * 应用（Application）：用户或上层软件发起音频播放请求的起点。
+
 * AudioRenderer：应用层的音频渲染接口，负责将音频数据传递给下层模块。
+
 * Client：音频客户端模块，负责与服务进程通信。
+
 * Server：音频服务端模块，接收来自Client的音频数据。Server将音频数据分发至"音效、Mix混音"模块，进行音效处理和多路音频混合（Mixing）。
+
 * AudioRendererSink：音频渲染接收端，接收处理后的音频数据，准备向下传递至硬件层。
+
 * HDI/HDF：硬件驱动接口（Hardware Driver Interface）或硬件驱动框架（Hardware Driver Framework），负责将音频数据写入物理音频设备（如扬声器、耳机等）。
 
 ## hilog日志采集
@@ -35,16 +40,21 @@ pause
 
 这些domain ID对应的日志主要作用包括：
 
-1. 追踪音频流状态： 通过搜索关键词StreamClientState，可获取音频流的启停状态、ID及类型（如输出流或输入流）。
+1. 追踪音频流状态：
 
-2. 定位焦点冲突与中断： 通过搜索关键词ActivateAudioInterrupt，可分析音频流是否被抢占焦点，查看forceType（打断类型）和hintType（中断提示，如INTERRUPT_HINT_DUCK表示音频躲避/降低音量）。
+   通过搜索关键词StreamClientState，可获取音频流的启停状态、ID及类型（如输出流或输入流）。
+2. 定位焦点冲突与中断：
 
-3. 检测数据流异常： 通过搜索关键词underrun，可发现音频框架Server模块数据读取异常，通常意味着应用未及时向框架发送数据 。
+   通过搜索关键词ActivateAudioInterrupt，可分析音频流是否被抢占焦点，查看forceType（打断类型）和hintType（中断提示，如INTERRUPT_HINT_DUCK表示音频躲避/降低音量）。
+3. 检测数据流异常：
 
+   通过搜索关键词underrun，可发现音频框架Server模块数据读取异常，通常意味着应用未及时向框架发送数据。
 4. 监控实例初始化与释放：
+
    * 搜索StreamBuilder可确认音频流构造器创建是否成功。
    * 结合StreamClientState可分析AudioRenderer实例是否被异常释放（Release）。
 5. 辅助其他场景分析：
+
    * 结合volume关键词分析音量设置。
    * 结合current foreground APP is分析前后台切换对音频的影响。
    * 结合TASK_DETECTION分析后台长时任务取消导致的音频中断。
@@ -110,28 +120,28 @@ pause
    -05 17:41:49.396   337 61659 I C02B12/AudioRendererSinkInner: [SetAudioScene] SetAudioScene scene: 0, device: 2
    -05 17:41:49.396   337 61659 I C02B12/AudioRendererSinkInner: [SetAudioScene] SetAudioScene scene: 0, device: 2
    ......
-   6\2\hilog\hilog.271.20240605-174147.txt (19 hits)
-   -05 17:42:03.694 50587 50775 I CO2B12/AudioRenderer: [Start]AudioRenderer::Start id: 100108
-   -05 17:42:03.694  1209 23126 I CO2B12/AudioFramework: [ActivateAudioInterrupt]sessionid: 100108 pid: 50587 streamType: 1 usage: 1 source: -1
-   -05 17:42:03.694  1209 23126 I CO2B12/AudioFramework: [SendAudioInterruptEvent]OnInterrupt for active sessionId:100108, interruptType:3, By sessionId:100108
-   -05 17:42:03.694  1209 23126 I CO2B12/AudioPolicyService: [SetAudioScene] SetAudioScene: 0
-   -05 17:42:03.694  1209 23126 I CO2B12/AudioPolicyService: [SetAudioScene] SetAudioScene: 0
-   -05 17:42:03.694   637 59606 W CO2B12/AudioServer: [SetAudioScene]Capturer is not initialized.
-   -05 17:42:03.694   637 59606 I CO2B12/AudioServerSinkInk: [SetAudioScene]SetAudioScene scene: 0, device: 2
-   -05 17:42:03.694   637 59606 I CO2B12/AudioServerSinkInk: [SetAudioScene]SetAudioScene scene: 0, device: 2
-   -05 17:42:03.695  1209  1369 I CO2B12/AudioServerHandler: [HandleFocusInfoChangeEvent] focusInfoList: 0
-   -05 17:42:03.695 49093 49271 I CO2B12/AudioRenderer: [OnInterrupt]forceType 0, interruptType: 3
-   -05 17:42:03.695  1209  1369 I CO2B12/AudioPolicyServerHandler: [HandleFocusInfoChangeEvent]HandleFocusInfoChangeEvent focusInfoList: 1
+   6\2\hilog\hilog.272.20240605-174156.txt (19 hits)
+   -05 17:42:03.694 50587 50775 I C02B12/AudioRenderer: [Start]AudioRenderer::Start id: 100108
+   -05 17:42:03.694  1209 23126 I C02B12/AudioFramework: [ActivateAudioInterrupt]sessionId: 100108 pid: 50587 streamType: 1 usage: 1 source: -1
+   -05 17:42:03.694  1209 23126 I C02B12/AudioFramework: [SendAudioInterruptEvent]OnInterrupt for active sessionId:100108, interruptType:3, By sessionId:100108
+   -05 17:42:03.694  1209 23126 I C02B12/AudioPolicyService: [SetAudioScene] SetAudioScene: 0
+   -05 17:42:03.694  1209 23126 I C02B12/AudioPolicyService: [SetAudioScene] SetAudioScene: 0
+   -05 17:42:03.694   637 59606 W C02B12/AudioServer: [SetAudioScene]Capturer is not initialized.
+   -05 17:42:03.694   637 59606 I C02B12/AudioRendererSinkInner: [SetAudioScene]SetAudioScene scene: 0, device: 2
+   -05 17:42:03.694   637 59606 I C02B12/AudioRendererSinkInner: [SetAudioScene]SetAudioScene scene: 0, device: 2
+   -05 17:42:03.695  1209  1369 I C02B12/AudioServerHandler: [HandleFocusInfoChangeEvent] focusInfoList: 0
+   -05 17:42:03.695 49093 49271 I C02B12/AudioRenderer: [OnInterrupt]forceType 0, interruptType: 3
+   -05 17:42:03.695  1209  1369 I C02B12/AudioPolicyServerHandler: [HandleFocusInfoChangeEvent]HandleFocusInfoChangeEvent focusInfoList: 1
    ```
 
    当后播音频流焦点申请失败（被拒绝后），搜索ActivateAudioInterrupt关键词，可发现request rejected信息。
 
    ```screen
    08-12 13:56:00.152 43923 44000 I C02B12/AudioInterruptService: [ActivateAudioInterrupt]sessionId: 100003 pid: 45948 streamType: 24 usage: 1
-   08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]the incoming stream is rejected by sessionid:100043, pid: 49093
-   08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]OnInterrupt for incoming sessionid: 100003, hintType: 3  
-   08-12 13:56:00.153 43923 44000 E C02B12/AudioInterruptService: [ActivateAudioInterrupt]request rejected  
-   08-12 13:56:00.153   983 46090 E C02BA0/CameraDaemon.ImageStream: T:0 ImageStreamRequest<371>: Enq img(6)/frame(54)/stream(1)/cnt(54)  
+   08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]the incoming stream is rejected by sessionId:100043, pid: 49093
+   08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]OnInterrupt for incoming sessionId: 100003, hintType: 3
+   08-12 13:56:00.153 43923 44000 E C02B12/AudioInterruptService: [ActivateAudioInterrupt]request rejected
+   08-12 13:56:00.153   983 46090 E C02BA0/CameraDaemon.ImageStream: T:0 ImageStreamRequest<371>: Enq img(6)/frame(54)/stream(1)/cnt(54)
    08-12 13:56:00.153 45948 45985 E C02B12/AudioRenderer: [Start]ActivateAudioInterrupt failed
    ```
 
@@ -141,7 +151,7 @@ pause
 
    ```screen
    08-26 15:27:56.937  797  2128 I C02B83/audio_server/RendererInServer: [WriteData]sessionId: 100987 OHAudioBuffer 0size is not enough
-   08-26 15:27:56.937  797  1010 I C02B83/audio_server/RendererInServer: [StandByCheck]sessionId:100987 standByCounter_:1 standByEnable_:false 
+   08-26 15:27:56.937  797  1010 I C02B83/audio_server/RendererInServer: [StandByCheck]sessionId:100987 standByCounter_:1 standByEnable_:false
    ```
 
 5. **音频音量异常。**
@@ -182,6 +192,7 @@ pause
 **分析思路**
 
 1. 搜索音频流状态StreamClientState和音量volume均未发现问题。
+
 2. 由于该问题是不同应用之间音频流相互中断的现象，开发者可以着重分析焦点冲突情况。在日志中搜索关键词ActivateAudioInterrupt发现：
 
    ```screen
@@ -209,6 +220,7 @@ pause
 **分析思路**
 
 1. 搜索音频流状态StreamClientState和音量volume均未发现问题。
+
 2. 日志中发现打印了StandbyCheck或者0size is not enough关键词，说明可能是应用这段时间没有送数据给音频框架。
 
    ```screen
@@ -218,7 +230,9 @@ pause
    08-26 09:34:56.568   797  1010 I C02B83/audio_server/RendererInServer: [StandByCheck]sessionId:100967 standByCounter_:0 standByEnable_:false
    ```
 
-3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/5rVGBr2PSEGB_W681RE2Vg/zh-cn_image_0000002806947212.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A7C78B0BBE15CC1FE9C68F6539BB517A8F3E98FD04E7EFE8C208D6217AC8A0 "单击放大")
+3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声：
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/bXbQP4oLSTuS22IkCERECA/zh-cn_image_0000002811166832.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5B087F4B179DB5E9B231FFE1D38296DD13923AA45F46F1E268285C24EDE2B6)
 
 ### AudioRenderer异常释放导致播放无声
 
@@ -243,7 +257,9 @@ pause
    09-23 16:23:51.043 51758 51758 I C02B83/appName/AudioRenderer: [Release]StreamClientState for Renderer::Release. id: 100191
    ```
 
-2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Mg5ul6JsS6KeoRoOhXYRXg/zh-cn_image_0000002806947210.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB0B6CB187D6EA282ADD100392C2177DD74AF4AF38EC15F2C5D76AD1D7030DA3 "单击放大")
+2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/5e7eYDS1Spyw0CYbf1VArA/zh-cn_image_0000002839206753.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=913361CFBD04F323C86B0C5600D446ED4F56BF2D35E3BA9ACE741FF0918AF611)
 
 ### 焦点冲突导致设备切换后无声
 
@@ -260,7 +276,7 @@ pause
 ```screen
 D:\temp\20240815\3_扬声器打开-reject 日志\hilog.616.20240812-135450 (13 hits)
 Line 2212: 08-12 13:54:51.636 43308 43308 I C02B12/NapiAudioManager: [GetAudioSceneSync]GetRenderRateSync
-Line 4169: 08-12 13:54:52.215 43923 43995 I C02B12/AudioInterruptService: [ActivateAudioInterrupt] sessionid: 100043 pid: 43239 streamType: 24 usage: 17 source: -1
+Line 4169: 08-12 13:54:52.215 43923 43995 I C02B12/AudioInterruptService: [ActivateAudioInterrupt] sessionId: 100043 pid: 43239 streamType: 24 usage: 17 source: -1
 Line 4175: 08-12 13:54:52.215 43923 43995 I C02B12/AudioPolicyService: [SetAudioScene] Set audio scene start 3
 Line 4187: 08-12 13:54:52.215 43923 43944 I C02B12/AudioPolicyServerHandler: [HandleFocusInfoChangeEvent] HandleFocusInfoChangeEvent focusInfoList :1
 Line 4239: 08-12 13:54:52.221 43923 43995 W C02B12/AudioServer: [SetAudioScene] Capturer is not initialized.
@@ -282,9 +298,9 @@ Line 12933: 08-12 13:55:05.522 44194 44194 I C02B12/NapiAudioManager: [GetAudioS
 D:\temp\20240815\3_扬声器打开-reject 日志\hilog.618.20240812-135546 (23 hits)
 ......
 Line 15423: 08-12 13:56:00.152 45948 45985 I C02B12/AudioRenderer: [Start] StreamClientState for Renderer::Start. id: 100003, streamType: 24, interruptMode: 0
-Line 15424: 08-12 13:56:00.152 43923 44000 I C02B12/AudioInterruptService: [ActivateAudioInterrupt] sessionid: 100003 pid: 45948 streamType: 24 usage: 17 source: -1
-Line 15425: 08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry] the incoming stream is rejected by sessionid:100043, pid:43239
-Line 15426: 08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]OnInterrupt for incoming sessionid: 100003, hintType: 3
+Line 15424: 08-12 13:56:00.152 43923 44000 I C02B12/AudioInterruptService: [ActivateAudioInterrupt] sessionId: 100003 pid: 45948 streamType: 24 usage: 17 source: -1
+Line 15425: 08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry] the incoming stream is rejected by sessionId:100043, pid:43239
+Line 15426: 08-12 13:56:00.153 43923 44000 I C02B12/AudioInterruptService: [ProcessFocusEntry]OnInterrupt for incoming sessionId: 100003, hintType: 3
 Line 15427: 08-12 13:56:00.153 43923 44000 E C02B12/AudioInterruptService: [ActivateAudioInterrupt] request rejected
 Line 15429: 08-12 13:56:00.153 45948 45985 E C02B12/AudioInterruptService: [ActivateAudioInterrupt] Failed
 ```

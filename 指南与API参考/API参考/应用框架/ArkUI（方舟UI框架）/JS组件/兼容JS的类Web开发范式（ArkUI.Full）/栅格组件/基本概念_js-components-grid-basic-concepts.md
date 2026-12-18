@@ -28,7 +28,7 @@
 
    是用来辅助布局的主要定位工具，不同的屏幕尺寸匹配不同的Columns数量来辅助布局定位。Columns的宽度在保证Margins和Gutters符合规范的情况下，根据实际设备的宽度和Columns数量自动计算每一个Columns的宽度。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-ALFssJHQ6C1VB28Azjs8Q/zh-cn_image_0000002805987920.png?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBC4576C872BB736EDA4945A9F55064132611A87C45D33C14568FE42F5790FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/oKaanAH6RcGTDtA0M-xPkw/zh-cn_image_0000002838526281.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB14E73297722030F29C504284BAC337B8C37C4935B64791A29B743903016EC)
 
    **栅格断点系统**
 

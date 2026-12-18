@@ -25,7 +25,7 @@
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/-7KqIegBSFCvyRBw-CAtDQ/zh-cn_image_0000002834464221.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=7341F02D8482CABDC9168DAA19F055A88BE0F003096368DC014BCB41714ACF09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gz0qOPD7Q4Gs4q3eUKXLzw/zh-cn_image_0000002838522907.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD504F046498B796E974C84B545318C6FC4F478A17312447287E6822F8F18EB)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -45,7 +45,7 @@
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zUGdL4omRU-j7vV7qM9OjA/zh-cn_image_0000002806144468.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2DABCAD8D4C467B457A4612C6E0531561E737760207B042190B0297E759DD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/X4Ouee8ES06e43YwjFcYpA/zh-cn_image_0000002810523002.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD6850BC2B619CA4174751B3FCD1E3D0F7B4A6A7EF11CBD1500B3839128A5F8D)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的"分布式数据对象1"已经加入了session1的同步关系，所以设备A的"分布式数据对象2"就加入失败了。
 
@@ -72,7 +72,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/CW7ywCNdQd6fNoSEqXtnug/zh-cn_image_0000002834384227.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2001E9D944D02419B5208C54A4721E4C85289223486745B25C1F2DA77DBF3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rejlude9Q-2r4K6znWFb_A/zh-cn_image_0000002838482937.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC84371C88964FEE311ABCBF8BC7171F6ABEB802FC2C12EA0B06D8D5F1E0CE5)
 
 ### 对象持久化缓存机制
 
@@ -272,12 +272,12 @@ export default class EntryAbility extends UIAbility {
       // 1.4 将设置的资产或资产数组保存至迁移发起端
       this.distributedObject?.setSessionId(sessionId);
       this.distributedObject?.save(wantParam.targetDevice as string).catch((err: BusinessError) => {
-        hilog.error(DOMAIN, TAG, 'OnContinue failed to save. code: ', err.code);
-        hilog.error(DOMAIN, TAG, 'OnContinue failed to save. message: ', err.message);
+        hilog.error(DOMAIN, TAG, `OnContinue failed to save. code: ${err.code}`);
+        hilog.error(DOMAIN, TAG, `OnContinue failed to save. message: ${err.message}`);
       });
     } catch (error) {
-      hilog.error(DOMAIN, TAG, 'OnContinue failed code: ', error.code);
-      hilog.error(DOMAIN, TAG, 'OnContinue failed message: ', error.message);
+      hilog.error(DOMAIN, TAG, `OnContinue failed code: ${error.code}`);
+      hilog.error(DOMAIN, TAG, `OnContinue failed message: ${error.message}`);
     }
     hilog.info(DOMAIN, TAG, 'OnContinue success!');
     return AbilityConstant.OnContinueResult.AGREE;

@@ -61,7 +61,7 @@ ffbe9000-ffc0a000 rw-p 00000000 [stack] <- 栈地址范围，sp小于栈的低�
 
    在应用开发场景，对于应用自身的动态库，生成的cppcrash调用栈可直接跳转到代码行处，支持Native栈帧和JS栈帧，无需开发者自行进行解行号操作。对于部分未能解析跳转到对应行号的栈帧，可参考方式二解析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OcnXc-IQSTaocog_W7m0Pw/zh-cn_image_0000002807782658.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E991950F81862D4C063D1459E5F74A1C27FD7BD4BD11A704BB50F6B461891EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Q510dHW1Tj682Dgf08hLug/zh-cn_image_0000002838670963.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB86FAD5B4096A55F1530712D1CB1B18A6BD405E410B657BB51FE625405E17C)
 2. 通过SDK llvm-addr2line 工具定位行号。
 
    1. 获取符号表。
@@ -119,7 +119,7 @@ ffbe9000-ffc0a000 rw-p 00000000 [stack] <- 栈地址范围，sp小于栈的低�
 
 在分析CppCrash日志内容和定位行号后，回到代码中检视上下文，分析具体是什么业务逻辑导致崩溃。借助hilog提供的崩溃现场日志分析业务场景，找出代码中的可疑点。如下图所示，hello.cpp中的48行是一个空指针解引用的代码问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/reeD-MxeSqu_mJjqWWj8-g/zh-cn_image_0000002835662659.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D6172BA105FDD03336FE09A07CF6570581C2487E1BA17D88080B7CDBBC98B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/XRCaGfCjQDSSIgEvvrKr8g/zh-cn_image_0000002810551032.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0930FD4D530BD730B820F38EAA200CBF7A0D109C23718525F2DF897BF2AE9CAF)
 
 本场景是一个故障构造的应用，实际场景需要结合具体业务进行分析。
 

@@ -241,5 +241,5 @@ struct BackExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/r6F-ZqpeQOmpkjv--syaBA/zh-cn_image_0000002834467535.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E6F585499BA09290228D9E0419E6B58ABC8B1E670580ADA15367670671C9D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/un-Lxl1lQsSOSLqR-3lFkw/zh-cn_image_0000002810526304.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22A090D9B23E754D2B0C2AD55392C9CE56C9567A71E412DD8BC434F98453F03)
 

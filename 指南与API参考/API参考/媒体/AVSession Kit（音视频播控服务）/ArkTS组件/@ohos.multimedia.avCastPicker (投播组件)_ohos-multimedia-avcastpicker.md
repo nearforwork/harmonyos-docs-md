@@ -55,7 +55,7 @@ AVCastPicker({
 |activeColor^11+^|Color | number | string|否|@Prop|设备连接成功状态下投播组件的颜色。 未设置activeColor时，如果normalColor已设置，则使用normalColor的颜色；如果normalColor也未设置，将采用colorMode下的颜色设置。|
 |pickerStyle^12+^|[AVCastPickerStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-avcastpickerparam#avcastpickerstyle12)|否|@Prop|投播样式。 - STYLE_PANEL：显示面板样式的投播组件。 - STYLE_MENU：显示菜单样式的投播组件。 - 当sessionType是audio或者video时，默认值为STYLE_PANEL。 - 当sessionType是voice_call或者video_call时，默认值为STYLE_MENU，且不可修改为STYLE_PANEL。|
 |colorMode^12+^|[AVCastPickerColorMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-avcastpickerparam#avcastpickercolormode12)|否|@Prop|显示模式。默认值为AUTO。 - 当colorMode设置为AUTO时，跟随系统的深浅色模式的默认色值。 - 当colorMode设置为DARK、LIGHT时，使用对应模式的系统预设色值。|
-|sessionType^12+^|string|否|@Prop|会话类型，有效值参考[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)。默认值为当前应用创建的AVSessionType。|
+|sessionType^12+^|string|否|@Prop|会话类型，有效值参考[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)。默认值为'audio'。|
 |customPicker^12+^|[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#custombuilder8)|否|@Prop|自定义样式。建议使用自定义组件样式，可有效提升组件显示速度。|
 |onStateChange^11+^|(state: [AVCastPickerState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-avcastpickerparam#avcastpickerstate)) => void|否|-|投播状态更改回调。投播组件状态变化时触发，state为STATE_APPEARING表示组件开始显示，STATE_DISAPPEARING表示组件结束显示。|
 

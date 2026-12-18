@@ -260,7 +260,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/wi0cKaHKT2WrYXPzdC55Ng/zh-cn_image_0000002628606554.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE5CA7CEC532310ACC2E694E3558728BD9A2AEC521DA61A859CB713EF599BC5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/wi0cKaHKT2WrYXPzdC55Ng/zh-cn_image_0000002628606554.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=39CE19860E2EBE9065F46740E863DEF26B3C77F9F194211FBE41F8548CC27256 "点击放大")
 * 方案二：通过自定义页面切换的动画来实现图片滑动过程中的缩放效果。
   1. 创建继承IDataSource的类MyDataSource，监听滑动的图片。
   2. 图片展示时，在onChange中根据当前图片的索引，来确定前后图片的缩放值。
@@ -421,5 +421,5 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jgzfABrmRtidWRSpAO7_hg/zh-cn_image_0000002658845803.png?HW-CC-KV=V1&HW-CC-Date=20261216T093740Z&HW-CC-Expire=31536000000&HW-CC-Sign=69048490907EDCCDD7F86F43F6464317895E27DF800F7472BDA83C125B6B52CE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/jgzfABrmRtidWRSpAO7_hg/zh-cn_image_0000002658845803.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=9542ED6B06D406AB315E69EACCBD7DAED9EC754292C93F71F585E061E3BAF8B2 "点击放大")
 

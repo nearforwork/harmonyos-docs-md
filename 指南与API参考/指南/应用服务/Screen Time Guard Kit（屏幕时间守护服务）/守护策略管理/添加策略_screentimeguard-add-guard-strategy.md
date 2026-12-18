@@ -2,11 +2,11 @@
 
 ## 场景介绍
 
-当管控应用希望创建新的屏幕时间守护规则时，可以调用添加管控策略的接口。根据参数中传入的策略设置指定应用的停用时间。一旦策略被创建并启用，系统将根据策略规则对用户的屏幕使用行为进行管控。
+当管控应用希望创建新的屏幕时间守护规则时，可以调用添加管控策略的接口。根据传入的策略参数配置指定应用的停用时间段。一旦策略被创建并启用，系统将根据策略规则对用户的屏幕使用行为进行管控。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/4sEsggWNQmiHRnTegOpXug/zh-cn_image_0000002806146628.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1420C8F07640276A57DAA271646C4E04944D107660860C13EC3690A3660D45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/TFNBb-GWRACBfgzLcCbhlQ/zh-cn_image_0000002838485095.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=737B3622991C2C8D8F45D69E40D24E283C467ED84E6BA1A8E4FEA75A8CD959A4)
 
 流程说明：
 

@@ -2,14 +2,18 @@
 
 ## 概述
 
-**波轮菜单（WaveWheel）**是一种创新的交互组件，通过轻捏手写笔唤出环形菜单，为用户提供快捷操作入口。在图片编辑应用中，开发者可以通过波轮菜单快速切换裁剪、滤镜、调节等编辑模式，提升操作效率。
+**波轮菜单（WaveWheel）** 是一种创新的交互组件，通过轻捏手写笔唤出环形菜单，为用户提供快捷操作入口。在图片编辑应用中，开发者可以通过波轮菜单快速切换裁剪、滤镜、调节等编辑模式，提升操作效率。
 
 波轮菜单SDK提供了完整的波轮菜单功能封装，开发者只需简单的接入即可在应用中集成波轮菜单功能。使用波轮菜单可以实现的功能包括：
 
 * **手写笔交互**：通过轻捏手写笔唤出菜单。
+
 * **半模态子窗展示**：菜单以半模态子窗形式展示，不影响主界面。
+
 * **多设备适配**：自动适配直板机、折叠屏、平板等多种设备。
+
 * **灵活配置**：支持动态配置菜单选项、图标、回调函数。
+
 * **深色模式**：支持适配系统深色模式。
 
 > 说明
@@ -18,23 +22,23 @@
 
 本文将从以下几个方面，介绍接入波轮菜单功能的最佳实践，为开发者提供可以借鉴的实现思路：
 
-**[应用接入波轮菜单](#section2060802892311)**：讲解SDK的初始化和基本配置。
+**[应用接入波轮菜单](#应用接入波轮菜单)** ：讲解SDK的初始化和基本配置。
 
-**[配置波轮菜单功能选项](#section119243567249)**：说明如何定义菜单选项和设置回调。
+**[配置波轮菜单功能选项](#配置波轮菜单功能选项)** ：说明如何定义菜单选项和设置回调。
 
-**[生命周期管理](#section41889352252)**：介绍SDK的启动和停止。
+**[生命周期管理](#生命周期管理)** ：介绍SDK的启动和停止。
 
-**[高级功能](#section3330123122617)**：讲解菜单设置界面和深色模式适配。
+**[高级功能](#高级功能)** ：讲解菜单设置界面和深色模式适配。
 
-**[常见问题](#section64382032172616)**：解答接入过程中的常见问题。
+**[常见问题](#常见问题)** ：解答接入过程中的常见问题。
 
 ### 效果预览
 
 波轮菜单功能在各种设备类型上的实现效果如下表所示
 
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**直板机**|**双折叠**|**平板**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/8qF_nY9yT62ZBE5LsVsdmg/zh-cn_image_0000002835386577.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28910BCEE4AC1ACF818058A49FC96F1811FBFCDF83061767EBFE78DD1180574 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/hDLzCmGZSciacA4oEeKnqQ/zh-cn_image_0000002835386579.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83350C605CE1DA0640BFA11BA5DFC683801B73590A0650FECDA08993E84F4D1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7WYFzV6HSpC5qo9RyqttNw/zh-cn_image_0000002806946926.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30A5ACA2D151C9E403E4F4B1002FB2D85CCD3029B86CEE4210FF86190FDCA38 "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ysCJA9lqRDy00iQX7Q29Qw/zh-cn_image_0000002810587074.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04EBCFFC707759D960919E130E8EBE53F77BB180F79F502EA9FCD79CE2BB4322)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/eCbugTmiQl27KsZlQAlHyQ/zh-cn_image_0000002838707009.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3E3E733AA7D4327E0DF5FF7D14DA5F224D14D681D7338CF0289ED6040077A1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/1BmdKA0iTqSc2jZ-gDfoPw/zh-cn_image_0000002810427082.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=40EE951642F70E49B0C415A56248AA72887A9EF7D510DBFFF05DB52EFACEF9BC)|
 
 ## 应用接入波轮菜单
 
@@ -49,10 +53,14 @@ WaveWheelController是SDK的核心控制器，负责管理菜单选项、处理�
 >
 > 关键API介绍：
 >
-> * **getInstance()**：获取控制器单例实例；
-> * **init(windowStage)**：初始化控制器，绑定WindowStage；
-> * **setWaveWheelOptionsBySimple()**：设置波轮菜单选项；
-> * **start()**：启动手写笔事件监听；
+> * **getInstance()**：获取控制器单例实例。
+>
+> * **init(windowStage)**：初始化控制器，绑定WindowStage。
+>
+> * **setWaveWheelOptionsBySimple()**：设置波轮菜单选项。
+>
+> * **start()**：启动手写笔事件监听。
+>
 > * **stop()**：停止手写笔事件监听。
 
 ### 开发步骤
@@ -61,7 +69,7 @@ WaveWheelController是SDK的核心控制器，负责管理菜单选项、处理�
 
 在需要使用控制器的模块的[oh-package.json5](https://gitcode.com/HarmonyOS_Samples/ImageEditWithWavewheel/blob/master/entry/oh-package.json5)中的"dependencies"中引入wavewheel模块：
 
-```screen
+```json
 {
   // ...
   "dependencies": {
@@ -78,7 +86,7 @@ import { WaveWheelController } from 'wavewheel';
 import { WaveWheelSettingViewBuilder, clearTempOptions } from '../view/WaveWheelSettingView';
 ```
 
-2. 定义获取控制器实例的方法：使用getInstance()接口获取控制器单例。
+1. 定义获取控制器实例的方法：使用getInstance()接口获取控制器单例。
 
 ```screen
 private wavewheelController: WaveWheelController = WaveWheelController.getInstance();
@@ -94,16 +102,16 @@ emptyOptionDialogController: CustomDialogController = new CustomDialogController
 });
 ```
 
-3. 初始化控制器：在EntryAbility的onWindowStageCreate()接口中初始化控制器，传入WindowStage参数。
+1. 初始化控制器：在EntryAbility的onWindowStageCreate()接口中初始化控制器，传入WindowStage参数。
 
 ```screen
 const controller = WaveWheelController.getInstance();
 controller.init(windowStage);
 ```
 
-4. 配置深色模式响应：在onConfigurationUpdate()接口中更新深色模式状态。
+1. 配置深色模式响应：在onConfigurationUpdate()接口中更新深色模式状态。
 
-```screen
+```TypeScript
 onConfigurationUpdate(newConfig: Configuration): void {
   if (newConfig.colorMode !== AppStorage.get(CommonConstants.CURRENT_COLOR_MODE)) {
     AppStorage.setOrCreate(CommonConstants.CURRENT_COLOR_MODE, newConfig.colorMode);
@@ -124,8 +132,9 @@ onConfigurationUpdate(newConfig: Configuration): void {
 SDK使用SimpleWaveWheelOption定义菜单选项的基本属性，使用WaveWheelCallback定义菜单点击回调。通过setWaveWheelOptionsBySimple()方法将选项和回调关联起来。
 > 说明
 >
-> * **SimpleWaveWheelOption**：菜单选项定义，包含id、title、icon、enable等属性
-> * **WaveWheelCallback**：回调函数类型，参数为(id: string, x: number, y: number)
+> * **SimpleWaveWheelOption**：菜单选项定义，包含id、title、icon、enable等属性。
+>
+> * **WaveWheelCallback**：回调函数类型，参数为(id: string, x: number, y: number)。
 
 ### 开发步骤
 
@@ -163,7 +172,7 @@ export default class WaveWheelConstants {
 }
 ```
 
-2. 创建回调函数：为每个菜单选项创建对应的回调函数，定义点击后的行为。
+1. 创建回调函数：为每个菜单选项创建对应的回调函数，定义点击后的行为。
 
 ```screen
 private createWaveWheelCallback(key: string, mode: EditMode, adjustType?: AdjustType): WaveWheelCallback {
@@ -178,7 +187,7 @@ private createWaveWheelCallback(key: string, mode: EditMode, adjustType?: Adjust
 }
 ```
 
-3. 设置菜单选项和回调：使用setWaveWheelOptionsBySimple()方法将选项和回调关联。
+1. 设置菜单选项和回调：使用setWaveWheelOptionsBySimple()方法将选项和回调关联。
 
 ```screen
 private initWaveWheel(): void {
@@ -207,7 +216,7 @@ private initWaveWheel(): void {
 }
 ```
 
-4. 设置空选项回调：当用户未配置任何菜单选项时，可以设置空选项回调进行提示。
+1. 设置空选项回调：当用户未配置任何菜单选项时，可以设置空选项回调进行提示。
 
 ```screen
 private emptyOptionCallback = (_: stylusInteraction.SqueezeEvent): void => {
@@ -243,15 +252,34 @@ aboutToAppear(): void {
 }
 ```
 
-2. 停止监听：在页面的aboutToDisappear()方法中调用stop()方法。
+1. 停止监听：在页面的aboutToDisappear()方法中调用stop()方法。
 
 ```screen
 aboutToDisappear(): void {
   AppStorage.delete(CommonConstants.KEY_PREFIX + 'isColorInfo');
   WindowMenuHelper.release();
-  this.pixelMapManager?.destroyPixelMapManager();
-  this.imageSource?.release();
-  this.listener.off('draw', StatusBarUtil.setWindowStatusBarProperties);
+  // Drop the reference to the displayed PixelMap before the manager releases its own ones,
+  // otherwise the image component could still draw a released PixelMap during the exit transition.
+  // The preview is a clone owned by this page, so it must be released here as well.
+  const previewPixelMap = this.previewPixelMap;
+  this.previewPixelMap = undefined;
+  this.releasePixelMap(previewPixelMap);
+  try {
+    this.pixelMapManager?.destroyPixelMapManager();
+  } catch (error) {
+    const err: BusinessError = error as BusinessError;
+    Logger.error(TAG, `destroy pixelMapManager failed, error ${err.code}: ${err.message}`);
+  }
+  this.pixelMapManager = undefined;
+  this.editController = undefined;
+  this.closeUsageDialog();
+  this.releaseOverlayPixelMap();
+  try {
+    this.listener.off('draw', StatusBarUtil.setWindowStatusBarProperties);
+  } catch (error) {
+    const err: BusinessError = error as BusinessError;
+    Logger.error(TAG, `off draw listener failed, error ${err.code}: ${err.message}`);
+  }
   if (this.imageFile) {
     try {
       fileIo.closeSync(this.imageFile);
@@ -259,9 +287,35 @@ aboutToDisappear(): void {
       const err: BusinessError = error as BusinessError;
       Logger.error(`closeSync failed, error ${err.code}: ${err.message}`);
     }
+    this.imageFile = undefined;
   }
   CustomTransition.unRegisterAnimationByID(this.navDestinationId);
   this.wavewheelController?.stop();
+}
+
+private closeUsageDialog(): void {
+  try {
+    this.dialogController.close();
+  } catch (error) {
+    const err: BusinessError = error as BusinessError;
+    Logger.error(TAG, `close usage dialog failed, error ${err.code}: ${err.message}`);
+  }
+  const contentNode = this.dialogContentNode;
+  this.dialogContentNode = undefined;
+  if (contentNode) {
+    try {
+      contentNode.dispose();
+    } catch (error) {
+      const err: BusinessError = error as BusinessError;
+      Logger.error(TAG, `dispose dialog content failed, error ${err.code}: ${err.message}`);
+    }
+  }
+}
+
+private releaseOverlayPixelMap(): void {
+  const overlayPixelMap = this.overlayPixelMap;
+  this.overlayPixelMap = null;
+  this.releasePixelMap(overlayPixelMap);
 }
 ```
 
@@ -281,7 +335,7 @@ SDK支持运行时动态修改菜单选项，开发者可以提供设置界面�
 
 1. 使用@StorageLink()同步菜单选项：在设置界面和主页面中使用相同的key同步选项数据。
 
-```screen
+```TypeScript
 @StorageLink(APP_STORAGE_KEY) simpleWaveWheelOptions: SimpleWaveWheelOption[] =
   []; // Synchronize this variable on save. On initialization, read currently selected features from this variable.
 @State allOptions: WaveWheelTaskOption[] = []; // Stores all available options
@@ -289,7 +343,7 @@ SDK支持运行时动态修改菜单选项，开发者可以提供设置界面�
 @State draggedIndex: number = -1; // Tracks the index of the item being dragged during reordering
 ```
 
-2. 在主页面监听选项变化：使用@StorageLink()接收设置界面的修改。
+1. 在主页面监听选项变化：使用@StorageLink()接收设置界面的修改。
 
 ```screen
 private initWaveWheel(): void {
@@ -352,9 +406,9 @@ async onWindowStageCreate(windowStage: window.WindowStage): Promise<void> {
 }
 ```
 
-2. 在EntryAbility中监听配置变化：在onConfigurationUpdate()中调用setDarkMode()。
+1. 在EntryAbility中监听配置变化：在onConfigurationUpdate()中调用setDarkMode()。
 
-详见[应用接入波轮菜单](#section2060802892311)。
+详见[应用接入波轮菜单](#应用接入波轮菜单)。
 
 ## 常见问题
 

@@ -4,7 +4,7 @@
 
 页面展示地图服务自定义信息窗时（如下图的点击店铺显示自定义图标），返回上一页面，产生崩溃。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0pgF_g8oTFiYQETXxfwDZg/zh-cn_image_0000002658913581.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BAB89748ECE53BCFC85BFAC67007C1BD3A3997668E296F49AA4CAD46C9264A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0pgF_g8oTFiYQETXxfwDZg/zh-cn_image_0000002658913581.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC5D77DD2684E7C9E6C79914F9AB1B35A61C7BEB63B525FD0610F60EA192C096 "点击放大")
 
 ## 背景知识
 

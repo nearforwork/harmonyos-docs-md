@@ -15,7 +15,7 @@
 
 **图 1** 缓冲区原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/WmxLoiG6TyGPC8FS3ua-MA/zh-cn_image_0000002834465747.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B46C2E77A1F2F2C79BB0B168395D60460B930A2C4AFD4F143BF5E9669519B82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4JEeWfscQtSY-lcZEqhuOg/zh-cn_image_0000002810524534.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA5F6188FBFD98C81D435A1E16B353666BD8AB3E2F90357888C5AFE4B491C38)
 
 如上图所示：
 
@@ -51,7 +51,7 @@ AVPlayer的缓冲区工作原理如下：
 
 **图 2** 多码率流切换示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/FLVngCkRTh2K67noWC4OEA/zh-cn_image_0000002806145996.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=C44DBD73ED417220ABC9944C5B14BDF1FA9BF14EF8D55AC6249FCCF7422F19F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/nbZDAKsqSLC5IYMu3HniVw/zh-cn_image_0000002838484467.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42713959F6458F965AFF9963D1BF9A43A6E9B2681F540B625D54FCE88D66BBB)
 
 如上图所示：
 
@@ -137,7 +137,7 @@ public async initAVPlayer(id: string, source: media.MediaSource, strategy: media
 
 **图 3** 视频卡顿率折线图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DuIc_UsTRK64ZURnH0-DwQ/zh-cn_image_0000002834385757.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=F19E6E74A4D636E8AF401EF3EE9ED891B02D93669E5F2AE982A79D8C1260E308)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/YghtQmNESeaCCTi2A_NHJQ/zh-cn_image_0000002810364540.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C6EEA9BAF24EF18C4FB99E8A64DCD224ED4F9CA0B62117E940B5E01DC39ACB)
 
 从实验数据可以看出，当媒体文件大小超过可设置的缓冲区最大值时，缓冲区越大，视频卡顿率越低，将缓冲区设置为最大值20MB，可最大程度减少视频卡顿。
 > 说明
@@ -158,7 +158,7 @@ AVPlayer当前默认支持HLS/DASH视频流的码率自适应调节，但此功�
 
 **图 4** 码率调整策略示例流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/zfikLOMJTwOMRCA7W2DlPg/zh-cn_image_0000002805986068.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27EFBAACF36534EBBB683565E2AC45E7E6CB49F26049B59EC4FB3F43E4DC834)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/tIIF5xxPQUeBA5fNOOzC5g/zh-cn_image_0000002838524437.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=022D6DDEF5C7606E2E344C1D06B0F73C21C6D6157974EE6D51522EFA7EE22408)
 
 1. 注册码率信息相关回调，包括on('availableBitrates')、on('bitrateDone')、on('videoSizeChange')。
 

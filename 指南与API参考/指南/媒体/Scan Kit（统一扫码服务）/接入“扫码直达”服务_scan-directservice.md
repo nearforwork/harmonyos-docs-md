@@ -18,7 +18,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ac6rZxPzTsKNvkviPeBKhw/zh-cn_image_0000002834465765.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=142BB7DEBF04C4369409A4AD5918D7B5421141EB28BAF8228340079A6D41A583)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Sx3Ayu9QRPCi0Xa2bSUD2A/zh-cn_image_0000002810524552.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D487A10896B6D5C38419ACA30EF01FFD396E1EAFAB63037EFBD87264E067BC)
 
 1. 开发者参考App Linking指导完成域名注册。
 
@@ -124,7 +124,7 @@
 
 集成效果，以美团单车场景为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/s6aIMc-HQMGVz4p5G_ir1A/zh-cn_image_0000002806146014.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=797BB18B9F11CA4707C600943AC8673ED51BE89C2E08FAE445558B39BB5CCF2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/lynWNHxSSq2gppko_m2WfA/zh-cn_image_0000002838484485.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B9C5E4EF4A5976C903DA73F50CFABBD8A55B4A1E0BC351DE381456478C71D58)
 
 ## 开发后验证
 

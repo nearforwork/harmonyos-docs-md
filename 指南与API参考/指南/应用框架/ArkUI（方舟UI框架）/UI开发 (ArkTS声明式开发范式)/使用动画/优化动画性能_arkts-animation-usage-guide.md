@@ -25,7 +25,7 @@ HarmonyOS系统为开发者提供了丰富的动画能力，在实际开发过�
 
 **图 1** 合理使用动画
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/iE5_xpUDTkmX0XxQbMdLUw/zh-cn_image_0000002806145214.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3ABB6704A4A7A8DC7FAD8D6497993C68DE921D586A2C0BD5F0EA240E57FA878)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/P7txo0BoRf2Hd8gHN9lmmg/zh-cn_image_0000002810523750.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F84A9C57404EAD9567EFBF926AF0460D6262D637AAD2289C2A9C17F477769F6)
 
 ### 动效场景设计
 
@@ -39,7 +39,7 @@ HarmonyOS系统为开发者提供了丰富的动画能力，在实际开发过�
 
 **图 2** 点击特征动效示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/z48YC03ySmaG6M77LuZ8Eg/zh-cn_image_0000002834384971.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=988867E01C06561F0B42D9EC6ADD4B8822382CEB58348C21052097CED71036F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WUQ6Wd1_QGiiRZbhPYK2Xg/zh-cn_image_0000002838483685.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC01460D4DD6EF9EFDF91EB3AC2EF184F70E68191ACBAE162EFAD15BD152490)
 
 **转场动效**
 
@@ -49,7 +49,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 **图 3** 转场动效示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/UAjPcJKNRUWTK-7qv8cxPQ/zh-cn_image_0000002805985278.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=648665A5645DC84F1EDFDB103C7980A14856FAC5660FD07684B24579DFF6BAFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AvDTioEOQyunB2-H2QUnzQ/zh-cn_image_0000002810363756.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C593165D7C7E7899A96FD06B2AF0C5DADD91CD5B53A5C93E7DA831F020E5FF5)
 
 **手势动效**
 
@@ -63,7 +63,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 **图 4** 手势动效示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZdNVw-GZRGCGNiqYsfyMkA/zh-cn_image_0000002834464965.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC63A778C1561481B2D57069877E1A8ED868381F8742BC1F9EFFC08860347E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/B1l2X1diQ4GxG1tlb_P8YA/zh-cn_image_0000002838523655.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A31FAC52158DF2325B022309F2402E80562D63ECD69A99FF93584F37B8675B2)
 
 **微动效**
 
@@ -71,7 +71,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 **图 5** 微动效示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/EAdDScZXShmGjjQUjX0Mug/zh-cn_image_0000002806145216.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DEB2EDD99B37B766086FCEEC367DF96349744A583616143D2AD6AA6D554B2C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/jno_jYglSxSZsyg9Xvu0IA/zh-cn_image_0000002810523752.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB705FEA910BE596E444420060DF2F5DB3FFF7D45EA56471FEA2CF6B2332F49F)
 
 **插画动效**
 
@@ -81,7 +81,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 **图 6** 插画动效示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/Y5LplLDRSOGu9R8H-_nnfw/zh-cn_image_0000002834384973.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E10C652B35A435FDF18E2C2F060C4C31E36F02F005688DA9A5E335F815343C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Ygdn4tW9TCemrVb-uxTKLA/zh-cn_image_0000002838483687.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD34FF1C8FBE478E9A94556929C16E7B39FBDAB628A87A6638DCE0120C413420)
 
 ### 动画能力选型
 
@@ -116,7 +116,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
   **图 7** 使用显式动画实现水波纹动效
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Gg1hjgabRaSZp4euZODVig/zh-cn_image_0000002805985280.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD9277A9EE418856B624A51642F88864A99670801AB5AE998906DC8794D0C21B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/twFUy0U-Sa-Q5ZOWbtaoCw/zh-cn_image_0000002810363758.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2C1CFA6BDD351E036F456822814E633741C04FFCC17700F5BDA712505B9D890)
 * 实现原理
 
   水波圆环以圆形按钮为中心，将多个圆形图层逐渐向外扩展放大，每个圆形图层的动画开始时间稍微错开，进而形成多个水波圆环依次扩散的效果。其动效实现步骤如下。
@@ -239,7 +239,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
   **图 8** 使用关键帧动画实现左右移动提示
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Lq2DFq7rR2-jgVNaJDF7bA/zh-cn_image_0000002834464967.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04AB2442F63730BE1179E0DD77EBD830F27DC623CE6C5B185063248C86366CA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PLxvQQcgS82bvEXfKcacJw/zh-cn_image_0000002838523657.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=13DEF04D054AD272ED950C4EFD3F49AF7A14E1B0B447ED79EF630C063D90C5E3)
 * 实现原理
 
   提示框左右移动提醒是将提示框进行左移，然后再进行右移，如此往复循环多次。其动效可以分为提示框左移和提示框右移两段，可以使用keyframeAnimateTo接口实现分段的动画效果，实现步骤如下所示。
@@ -307,7 +307,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
   **图 9** 使用属性动画实现手势动效
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kUZBdOdqTVCSMoIkyji2vA/zh-cn_image_0000002806145218.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=12A55F4A13A661EB73BD05A3676F55B36E4F2E5451BCF06ADC51BDA54B7AC3AA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/MQqpq9XfS1WiQHR0mgp04A/zh-cn_image_0000002810523754.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CADADE4F917B02BE24ACFCBE1CA64B27DAD3F92522B49CFB28BF04C8AA8F3B)
 * 实现原理
 
   在实现下拉缩放详情中，主要包含了两个部分，分别是列表下拉的手势和下拉后标题和列表的动画，详细实现步骤如下。
@@ -473,7 +473,7 @@ HarmonyOS系统为开发者提供了丰富的转场动效库，使开发者能�
 
 **图 10** 同一界面多个按钮同时缩放示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/TMSKpKfcTVGTQGvslPL09w/zh-cn_image_0000002834384975.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B3FD589983459478637F7083AB0573E3D45A4493926E4424E55198055CCE4A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/YiMZwh72TyeVtrQl4LGXMQ/zh-cn_image_0000002838483689.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3051F246215854628E05353EBABAA9DFC6158D8E66804A06D9512997CBE55331)
 
 **自定义动画**
 
@@ -748,7 +748,7 @@ export struct CustomAnimation {
 
 **图 11** 同一界面多个图片同时缩放并位移示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/4HVch-mLQN-wJdp-uAMyqg/zh-cn_image_0000002805985282.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCB098C9328141600887172BA99F9E25F8BDD1070ED17BD611DE31737D1430D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Xty-CSg1RzeSz-PL9MiYkQ/zh-cn_image_0000002810363760.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D175CB6F11F7A2D7EFB2E52318D5B3D4F3EC8FF6598100DC6DA5068071408B25)
 
 **改变布局属性**
 
@@ -980,7 +980,7 @@ export struct ImageAnimation {
 
 **图 12** 多个相同组件同时修改多个属性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/OEsMBVxWS8K8ZKImEhA0nw/zh-cn_image_0000002834464969.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=6835B118BE08050D81F2EEE2A33AD59BC90621EBA51FECCE8BB937B71D818345)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_rGwmQs0SL6WW8ySEVAr2g/zh-cn_image_0000002838523659.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3812BE541A4153DA4CC131C675FCE8EAFC1F8B6F8012E516E262CED24730280C)
 
 **代码实现**
 
@@ -1187,7 +1187,7 @@ export struct ImageAnimation {
 
 **图 13** 多个相同组件修改多个属性示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/fHtJk06GRUmeONTb4Jq85w/zh-cn_image_0000002806145220.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A923B2BF52E444B1A83BAEFF5C0427B25631CC6E362F6C06260F4378D37CA2E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/9AtPmo7ISy-nQ4P8EmIVWA/zh-cn_image_0000002810523756.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA365C1DADFF7FCBBCA2F517054F4AD21E2C95DC022862B12EA62788B5EED8E1)
 
 **在多个animateTo之间更新状态变量**
 
@@ -1195,7 +1195,7 @@ export struct ImageAnimation {
 
 **图 14** 多个animateTo之间更新状态变量更新流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/WU4GDJZ1SQabPmcSPjIGgQ/zh-cn_image_0000002834384977.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC4F39D70A017C4A157561179EF2D515B0987A3F84707D18CBFDAB914CF0671)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/vHXBeU9BTuSFotM1jkZ8iw/zh-cn_image_0000002838483691.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5608AA7E0B6FF14F42278D74935441CDA0ACC6C343871AC407E2EFD533E2887D)
 
 在第一个animateTo前，重新设置了w属性，所以Row组件需要更新一次。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件又需要更新一次并对比产生宽高动画。第二个animateTo前，重新设置了color属性，所以Row组件又需要更新一次。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了4次属性。
 
@@ -1280,7 +1280,7 @@ export struct UpdateMultipleProperties {
 
   **图 15** animateTo之前显式指定属性初值更新流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-bThMijeRF2YgSKqjZ9wpQ/zh-cn_image_0000002805985284.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63FABB962E397569B1F3458E6507ABFDE5ECC954875522CF561E90231DDC67E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5I7zsY2BRry8JD24UJ1n1w/zh-cn_image_0000002810363762.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F701B6C575577AFD2ED7CBED63A78EC83582A9EED420B83A59FE3C2A060C4302)
 
 在第一个animateTo之前，重新设置了w和color属性，所以Row需要更新一次。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件需要更新一次并对比产生宽高动画。在第二个animateTo之前，由于没有执行额外的语句，不存在需要更新的脏状态变量和脏节点，无需更新。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了3次属性。
 
@@ -1362,7 +1362,7 @@ export struct UpdateMultipleProperties {
 
   **图 16** animateTo之前使用原始状态更新流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/mkhrnSCIQP-ViQC5dFchEQ/zh-cn_image_0000002834464971.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=438B43563E87AC6964EA9A6A1B0E0DBA67059270C4D883B42DD1A84BA756225C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/nbs5HGgpTYaKdFhwGghp5g/zh-cn_image_0000002838523661.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC87676C51E2F3D8D659F601B8E6091F158F199E200F51A7BB02BD7525881E6)
 
   在第一个animateTo之前，不存在需要更新的脏状态变量和脏节点，无需更新。在第一个animateTo的动画闭包中，改变了w属性，所以Row组件需要更新一次并对比产生宽高动画。在第二个animateTo之前，由于也没有执行额外的语句，不存在需要更新的脏状态变量和脏节点，无需更新。在第二个animateTo的动画闭包中，改变了color属性，所以Row组件再更新一次并产生了背景色动画。Row组件总共更新了2次属性。
 
@@ -1464,7 +1464,7 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
 
 **图 17** 组件渲染流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/kfJitczaRdqbT_r8ImoeXg/zh-cn_image_0000002806145222.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=50FCC443862EE387182F5D4F0CCC7BEE2E3082B54947ACB7FBDB28CB9C7F2A26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2BwasyZKTrS90P6mrRARNw/zh-cn_image_0000002810523758.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6FEB2A58679A035F4EA7A5EFF69929C5F066901EC9E8002257577338C9AD0EA)
 
 在进行缓存更新时，需要满足以下三个条件：
 
@@ -1479,7 +1479,7 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
 
 具体缓存管理流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/D-8jqjhsQ2WtzStYJg9zAA/zh-cn_image_0000002834384979.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6C399AFB3E09521CD5D52C03B70127E4477323B73669DC5D3AB21C25356E94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hNWRSXUfTiCtcaRYhhqXxg/zh-cn_image_0000002838483693.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3EC0CC166C8A4B9CEB8E56895690F48ECB41277FD186E1C8C620618B8CB60E)
 > 说明
 >
 > 为了能使renderGroup功能生效，组件存在以下约束。
@@ -1493,7 +1493,7 @@ renderGroup是组件通用方法，它代表了渲染绘制的一个组合。其
 
 **图 18** renderGroup案例实现图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TEcSdSzCSI2kFHoblZgwZg/zh-cn_image_0000002805985286.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=583FB166A5E09181CFD269394BDE2B86393BF3584490659A6CA4A2F3B7DC7A56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/WA_ebbpoS8y9qroogUcKuA/zh-cn_image_0000002810363764.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0BB69F7A603B8F4F026F5709EA925317F31D3367B18AAA5D57B046F516314E2)
 
 **代码实现**
 

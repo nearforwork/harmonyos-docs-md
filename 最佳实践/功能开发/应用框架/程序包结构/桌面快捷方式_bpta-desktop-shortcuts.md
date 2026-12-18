@@ -2,7 +2,7 @@
 
 ## 概述
 
-随着应用的功能越来越复杂，用户在使用应用时，找到某个功能的操作步骤也在变得更加繁琐。为了提升用户体验，可以对应用中常用的功能创建对应的桌面快捷方式，以达到快速启动应用、一键直达特定功能等目的。例如相机应用的 "快速拍照"、便签应用的 "新建便签" 和地图应用的"常用地点导航"等功能的快捷方式，用户通过快捷方式可以快速进入特定功能页面，既能大大提高操作效率，同时也增加了用户对应用的依赖性。使用快捷方式，还可以实现个性化定制的需求，创建多个快捷方式，以满足个性化的工作流程和操作偏好。
+随着应用的功能越来越复杂，用户在使用应用时，找到某个功能的操作步骤也在变得更加繁琐。为了提升用户体验，可以对应用中常用的功能创建对应的桌面快捷方式，以达到快速启动应用、一键直达特定功能等目的。例如相机应用的"快速拍照"、便签应用的"新建便签"和地图应用的"常用地点导航"等功能的快捷方式，用户通过快捷方式可以快速进入特定功能页面，既能大大提高操作效率，同时也增加了用户对应用的依赖性。使用快捷方式，还可以实现个性化定制的需求，创建多个快捷方式，以满足个性化的工作流程和操作偏好。
 
 ## 场景介绍
 
@@ -10,13 +10,16 @@
 
 快捷方式创建成功后支持以下启动方式：
 
-* 点击快捷方式入口列表中的"回家"项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9eDIta2IQdme6Rxmh-j00A/zh-cn_image_0000002806947622.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E10E0291AA4841F44BC0257B0D3AFBAF1A28A46DB390A2F46339D3471E0EDD "单击放大")
+* 点击快捷方式入口列表中的"回家"项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。
 
-* 长按快捷方式入口列表中的"回家"项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/52vAjtKxQaiESjd8BrIzWQ/zh-cn_image_0000002835387285.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF997FBA3AEB58D63C0674E22AC4A0A8D57BB531FA07F93460BF341787D3BCAE "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/iyV__0QjQreVF0kezGzcgA/zh-cn_image_0000002838605291.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3877E45595B4735BC70931F989F8481052ADEFF9A3797CAEAD062E97D0F036)
+* 长按快捷方式入口列表中的"回家"项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5QExLaj2RRKPB_aqA6LcFA/zh-cn_image_0000002838725297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED3900E08083A7EE9A97C5D307391F7D9C20165444E781DF9A75C27551BF12C)
 
 > 说明
 >
-> 本文以单[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包为场景，讲述了快捷方式的实现步骤。多[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包的场景下， 步骤与单[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包一致，都是在entry文件夹下进行shortcuts_config.json的创建和module.json5的配置。
+> 本文以单[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包为场景，讲述了快捷方式的实现步骤。多[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包的场景下，步骤与单[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)包一致，都是在entry文件夹下进行shortcuts_config.json的创建和module.json5的配置。
 
 ## 实现原理
 
@@ -25,24 +28,26 @@
 使用[shortcuts标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#shortcuts标签)来配置应用的快捷方式，其配置值为数组，包含四个子标签shortcutId、label、icon、wants。
 
 * shortcutId：标识快捷方式的ID，取值为长度不超过63字节的字符串。
+
 * label：标识快捷方式的标签信息，即快捷方式对外显示的文字描述信息。取值为长度不超过255字节的字符串，可以是描述性内容，也可以是标识label的资源索引。
-* icon：标识快捷方式的图标，取值为资源文件的索引。快捷方式图标规范详见[快捷方式图标规范](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/shortcat-0000002550987962#section1989093019508)，若使用Svg格式的图标资源，相关规格需满足如下限制：
+
+* icon：标识快捷方式的图标，取值为资源文件的索引。快捷方式图标规范详见[快捷方式图标规范](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/shortcat-0000002550987962#section1989093019508)，若使用Svg格式的图标资源，相关规格需要满足如下限制：
 
   |规格类型|限制|
   |:------------------------------|:----------|
   |构建时DOM深度，渲染时节点和内部引用的统一递归路径|256|
   |XML元素和文本节点总数|100,000|
   |XML DOM arena中受计费分配的累计字节数|64 MiB|
-  |整个文档所有 `<style>` 文本回调的累计字节数|1 MiB|
-  |单个 `<text>` 子树的UTF-8文本长度|1 MiB|
+  |整个文档所有<style>文本回调的累计字节数|1 MiB|
+  |单个<text>子树的UTF-8文本长度|1 MiB|
   |CSS style map中不同selector key的数量|10,000|
   |单条CSS规则的声明数|1,000|
-  |整个DOM中所有 `class` 属性实际展开的属性总数|1,000,000|
+  |整个DOM中所有class属性实际展开的属性总数|1,000,000|
   |单个通用list属性值的字节数|1,000,000|
   |单个polyline/polygon解析出的点数|100,000|
   |单个path解析出的非move verb数|100,000|
   |mask/filter/opacity累计设备像素消耗|500,000,000|
-  |单个 `<feMerge>` 的输入数|10|
+  |单个<feMerge>的输入数|10|
 
 * wants：标识快捷方式内定义的目标wants信息集合，[wants标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#wants标签)中可配置如下参数：
 
@@ -53,7 +58,7 @@
   |abilityName|表示快捷方式的目标组件名。|
   |parameters|表示拉起快捷方式时的自定义数据，仅支持配置字符串类型的数据。其中键值均最大支持1024长度的字符串。|
 
-shortcuts配置完成后，还需要在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置metadata字段（参考[metadata标签](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/module-configuration-file#metadata标签)）来指定应用的快捷方式配置文件，从而完成快捷方式的基本配置。
+[shortcuts标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#shortcuts标签)配置完成后，还需要在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置metadata字段（参考[metadata标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#metadata标签)）来指定应用的快捷方式配置文件，从而完成快捷方式的基本配置。
 > 说明
 >
 > 通过在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置metadata字段的快捷方式是一种在系统中创建的可以快速访问应用程序或特定功能的链接，与卡片（参考[卡片使用场景](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/formkit-overview#卡片使用场景)）的区别在于：快捷方式只允许跳转至某个具体的UIAbility，无法直接跳转至非入口页面。
@@ -115,7 +120,7 @@ shortcuts配置完成后，还需要在[module.json5配置文件](https://develo
 
 3. 在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中的[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下的metadata中设置resource属性值为$profile:shortcuts_config，指定应用的快捷方式配置文件，即使用shortcuts_config.json文件中的shortcuts配置。
 
-   ```json
+   ```TypeScript
    {
      "module": {
        // ...
@@ -147,9 +152,9 @@ shortcuts配置完成后，还需要在[module.json5配置文件](https://develo
    }
    ```
 
-4. 定义跳转到指定页面的方法。在步骤2中，通过parameters参数来指定了拉起快捷方式时的自定义数据 ，如"shortCutKey": "HousePage"。此时，可以通过获取want中的parameters里的shortCutKey来判断用户使用了哪种快捷方式，从而进行对应的页面跳转。如用户使用了"回家"的快捷方式进行导航，则获取到的shortCutKey的值为HousePage。
+4. 定义跳转到指定页面的方法。在步骤2中，通过parameters参数来指定了拉起快捷方式时的自定义数据，如"shortCutKey": "HousePage"。此时，可以通过获取want中的parameters里的shortCutKey来判断用户使用了哪种快捷方式，从而进行对应的页面跳转。如用户使用了"回家"的快捷方式进行导航，则获取到的shortCutKey的值为HousePage。
 
-   ```screen
+   ```TypeScript
    export function goToSpecifyPage(context: UIContext, want?: Want) {
      let shortCutKey = want?.parameters?.shortCutKey;
 
@@ -172,7 +177,7 @@ shortcuts配置完成后，还需要在[module.json5配置文件](https://develo
 
 5. 最后，需要在Index.ets文件中定义newWantChange()方法，并在该方法中调用步骤4的goToSpecifyPage()方法，并将want作为参数传入。其中，want需要在EntryAbility.ets文件中的[onNewWant()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onnewwant)方法中通过AppStorage存入，然后在newWantChange()方法中获取。
 
-   ```screen
+   ```TypeScript
    newWantChange(): void {
      if (this.isNewWant && AppStorage.has('want')) {
        let want: Want | undefined = AppStorage.get('want');

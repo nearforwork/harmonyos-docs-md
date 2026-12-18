@@ -25,15 +25,15 @@
 3. 点击要申请的HarmonyOS应用名称进入"应用详情"页。 说明
    >
    > 将应用申请为标准版应用后，该应用可被定制版应用关联，同时不能再作为定制版与其他应用建立关联。
-4. 点击"标准版应用"右侧的"申请"，即可进入互动中心申请页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kGV32ixySSaI76gO_y4ouQ/zh-cn_image_0000002789636900.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07132CDBC87715B250230E1230CF5CF4216E736701F805B3BD614A18EF50ED0)
+4. 点击"标准版应用"右侧的"申请"，即可进入互动中心申请页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kGV32ixySSaI76gO_y4ouQ/zh-cn_image_0000002789636900.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B452A62D051BEF5DE448E35865204DCAFE20102E67BBE5217CAB75516390925)
 
 5. 在"新建业务申请-申请成为标准版应用"页面，填写完成所需信息后点击"提交"。
    * 申请原因：必填，不超过512个字符。部分权限的申请原因需按模板填写或有特定要求，请严格按界面提示填写。
-   * 上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FbouecEySnmRsjJmGTatIQ/zh-cn_image_0000002789796832.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C17338807BF7C5E140EB3FD84BAD1E52723CD1ABE58AE6B7A30F372EE3AEF340)
+   * 上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FbouecEySnmRsjJmGTatIQ/zh-cn_image_0000002789796832.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4AC8362F32215FBEE3D8CB777DE92A2A46E81E460B09ED962BD618D931A601F)
 
-6. 在互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UmeKPbb8R_Ku_Noy-3Uj5w/zh-cn_image_0000002789636904.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E210E642E61350378EE79361DBE2D70811BF8A6200E5A28C7FFC0790DDF745F4 "点击放大")
+6. 在互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UmeKPbb8R_Ku_Noy-3Uj5w/zh-cn_image_0000002789636904.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB5F14CB6DF8A557707DF006BDCDB52C1A660EDBE96CC1A0624FCB688B45527A "点击放大")
 
-7. 审核通过后，互动中心会发送通知消息给您，同时您也会收到邮件通知。在应用详情页，"标准版应用"一栏右侧的按钮选中为"是"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/eSUMyupNTBWsCVD1r0IGhQ/zh-cn_image_0000002818836297.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F20EAEFBC4F461D20DBD49D020587E3738D98584352BC6C98FAB9DE1CA5D08D1)
+7. 审核通过后，互动中心会发送通知消息给您，同时您也会收到邮件通知。在应用详情页，"标准版应用"一栏右侧的按钮选中为"是"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/eSUMyupNTBWsCVD1r0IGhQ/zh-cn_image_0000002818836297.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=658D224FC02C3C8FD768274996A38E8FDBB8B783F9300BC8916598F70E40211B)
 
 ## 申请关联标准版应用
 
@@ -42,13 +42,13 @@
 3. 点击要申请的HarmonyOS应用名称进入"应用详情"页。 说明
    > * 一个定制版应用只能申请关联一个标准版应用，关联成功后，您可以在"ACL权限申请"页面，看到已继承的ACL权限状态为已通过。
    > * 标准版应用ACL权限更新后，定制版应用迭代将自动继承最新的ACL权限。
-4. 点击"关联标准版应用"右侧的"申请"，即可进入互动中心的申请页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/LEZ5XWjdS9aMt8mSNGZoDg/zh-cn_image_0000002789636898.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0D1AA8A4DCDC9CD08C87556507C17E3F0D4C8111F2719A3B73B4403912713A)
+4. 点击"关联标准版应用"右侧的"申请"，即可进入互动中心的申请页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/LEZ5XWjdS9aMt8mSNGZoDg/zh-cn_image_0000002789636898.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F1A7A42C26591D8E4939C7E91662F232145B4BCCED40EA3AF96EFB6D366CAF9)
 
-5. 在"新建业务申请-申请关联标准版应用"页面，填写相关信息，标准版APP ID、申请原因为必填项，可选择上传1个附件，再点击"提交"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/W4nKk-p8Q3CXyDKcg-Y-GA/zh-cn_image_0000002789796828.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D37F664C5C0F3B8EBC32BF5EA39D6ACD72D9EDF6D48955E2093391377719C54C "点击放大")
+5. 在"新建业务申请-申请关联标准版应用"页面，填写相关信息，标准版APP ID、申请原因为必填项，可选择上传1个附件，再点击"提交"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/W4nKk-p8Q3CXyDKcg-Y-GA/zh-cn_image_0000002789796828.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA0F3558EC06D3ADAE9B631FD14926F994F1A2B9F40962C4627E452618B7E950 "点击放大")
 
-6. 在互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/d3YofOXkTAuPVUzg3sVOuA/zh-cn_image_0000002818956215.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4535BC97820135CB91F597EE8D62EAB8D89AD7469AA0F2D92C1BA51E94F11C7C "点击放大")
+6. 在互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/d3YofOXkTAuPVUzg3sVOuA/zh-cn_image_0000002818956215.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F7291B39B118C14C4C14C06C4D1AE6C624E3555B5ABD5B251702093B7EEBE8 "点击放大")
 
-7. 审核通过后，互动中心会发送通知消息给您，同时您也会收到邮件通知。在应用详情页，"关联标准版应用"右侧会显示关联的标准版应用的APP ID。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/VsjteGDzTW-vCyVd4N3W6A/zh-cn_image_0000002789796836.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED923CD12C355F7E7A21E6AA489F38D9B8EAD886B0BDEF0CC9137C9966CDB25)
+7. 审核通过后，互动中心会发送通知消息给您，同时您也会收到邮件通知。在应用详情页，"关联标准版应用"右侧会显示关联的标准版应用的APP ID。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/VsjteGDzTW-vCyVd4N3W6A/zh-cn_image_0000002789796836.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5829DC61AD5615AF75BD5CC8B9073025F146262DAAC38173BA3EF58C68E38AF8)
 
 ## 标准版应用管理定制版应用
 
@@ -57,9 +57,9 @@
 3. 点击要处理的HarmonyOS应用名称进入"应用详情"页。 注意
    >
    > 标准版应用解除与定制版之间的关联后，定制版已继承的标准版ACL权限，将无法使用。
-4. 点击"标准版应用"右侧的"管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/nreZsAUOQpuOGY-EPos2Kg/zh-cn_image_0000002818956207.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F7737D47D257E0C6A5FBC4ED0FB392793C6426EABED31B8CC4EA8CD64C45621)
+4. 点击"标准版应用"右侧的"管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/nreZsAUOQpuOGY-EPos2Kg/zh-cn_image_0000002818956207.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30A0DEDF99874ED7EA251979C3CB96E546E30D4E0AAD909188D02ADE07E8582)
 
-   1. 在弹出的"管理定制版应用"弹窗中，可查看定制版应用信息，包含应用ID，应用名称、开发者ID、开发者名称、关联时间等信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/0A_CnpUURH-TKnG62Bk1Qg/zh-cn_image_0000002818836285.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A66131F9EF09196C852A014E5A00C2F3A4B872E1E7D39AED00A18CF084F21C "点击放大")
+   1. 在弹出的"管理定制版应用"弹窗中，可查看定制版应用信息，包含应用ID，应用名称、开发者ID、开发者名称、关联时间等信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/0A_CnpUURH-TKnG62Bk1Qg/zh-cn_image_0000002818836285.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1618A1CCE874799133ECF805AA1E8C6F4661A50EF99E12C015874ACB57D328 "点击放大")
 
-   2. 点击"解除"按钮，填写解除原因，即可解除标准版应用和定制版应用之间的关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/V38iQpD5TtiuYrqs4wra9w/zh-cn_image_0000002818956219.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6601A0528B12D0AE0D26ADEF7732DC0E5C3BF21A81ED4047797201FEF21453 "点击放大")
+   2. 点击"解除"按钮，填写解除原因，即可解除标准版应用和定制版应用之间的关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/V38iQpD5TtiuYrqs4wra9w/zh-cn_image_0000002818956219.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2326BEEF0C2E93AC699AFB34B8C78D73DDAA68262D459AF34705028BEA27B971 "点击放大")
 

@@ -41,7 +41,7 @@
    ```
 
    ```TypeScript
-   public CreateKvManager = (() => {
+   public createKvManager = (() => {
      Logger.info('CreateKvManager start');
      if (typeof (kvManager) === 'undefined') {
        const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -62,7 +62,7 @@
    ```
 
    ```TypeScript
-   public GetKvStore = (() => {
+   public getKvStore = (() => {
      Logger.info('GetKvStore start');
      if (kvManager === undefined) {
        Logger.info('KvManager not initialized');
@@ -120,7 +120,7 @@
 2. 使用put()方法插入数据。
 
    ```TypeScript
-   public Put = (() => {
+   public put = (() => {
      Logger.info('Put start');
      if (kvStore === undefined) {
        Logger.info('Put: kvStore not initialized');
@@ -147,7 +147,7 @@
 3. 使用backup()方法备份数据。
 
    ```TypeScript
-   public Backup = (() => {
+   public backup = (() => {
      Logger.info('Backup start');
      if (kvStore === undefined) {
        Logger.info('Backup: kvStore not initialized');
@@ -172,7 +172,7 @@
 4. 使用delete()方法删除数据（模拟意外删除、篡改场景）。
 
    ```TypeScript
-   public Delete = (() => {
+   public delete = (() => {
      Logger.info('DeleteData start');
      if (kvStore === undefined) {
        Logger.info('DeleteData: kvStore not initialized');
@@ -197,7 +197,7 @@
 5. 使用restore()方法恢复数据。
 
    ```TypeScript
-   public Restore = (() => {
+   public restore = (() => {
      Logger.info('Restore start');
      if (kvStore === undefined) {
        Logger.info('Restore: kvStore not initialized');
@@ -222,7 +222,7 @@
 6. 当本地设备存储空间有限或需要重新备份时，还可使用deleteBackup()方法删除备份，释放存储空间。
 
    ```TypeScript
-   public DeleteBackup = (() => {
+   public deleteBackup = (() => {
      Logger.info('DeleteBackup start');
      if (kvStore === undefined) {
        Logger.info('DeleteBackup: kvStore not initialized');

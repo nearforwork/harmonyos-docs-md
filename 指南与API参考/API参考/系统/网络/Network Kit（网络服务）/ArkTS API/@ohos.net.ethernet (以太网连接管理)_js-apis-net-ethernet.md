@@ -79,7 +79,7 @@ ethernet.getMacAddress().then((data: Array<ethernet.MacAddressInfo>) => {
 **系统能力**：SystemCapability.Communication.NetManager.Ethernet
 
 |名称|类型|只读|可选|说明|
-|:---------|:-----|:-|:-|:--------------------------------------------------------------|
-|iface|string|否|否|以太网网卡名称，如"eth0"。可通过[getMacAddress](#ethernetgetmacaddress14)获取。|
+|:---------|:-----|:-|:-|:----------------------------------------------------------------|
+|iface|string|否|否|以太网网卡名称，如"eth0"。可通过[getMacAddress()](#ethernetgetmacaddress14)获取。|
 |macAddress|string|否|否|以太网网卡MAC地址信息，格式为"XX:XX:XX:XX:XX:XX"。|
 

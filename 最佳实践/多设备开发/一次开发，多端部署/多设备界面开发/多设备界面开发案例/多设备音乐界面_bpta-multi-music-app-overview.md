@@ -9,15 +9,17 @@
 
 下文将从UX设计、工程管理、页面开发三个方面系统介绍音乐播放类应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](#section1496102654513)：介绍音乐播放类应用的交互逻辑与通用设计要点，开发者可直接参考同类设计要点。
-* [工程管理](#section2146193418540)：介绍"一多"工程所需配置，并推荐采用结构更清晰的三层架构。
-* [移动端页面](#section169906412567)、[电脑端页面](#section3647191712520)、[智慧屏页面](#section13448146153217)、[智能穿戴页面](#section95447563587)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](#ux设计)：介绍音乐播放类应用的交互逻辑与通用设计要点，开发者可直接参考同类设计要点。
+
+* [工程管理](#工程管理)：介绍"一多"工程所需配置，并推荐采用结构更清晰的三层架构。
+
+* [移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)、[智慧屏页面](#智慧屏页面)、[智能穿戴页面](#智能穿戴页面)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 应用的UX设计可参考[音乐听书](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples1-0000001957369849#section12973333171715)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-rrJhwk3R1uRztycC0Oh5w/zh-cn_image_0000002806948356.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C03436F8B4A4101406EF4352AEA18E9C15617A007A8522D9D2C21E881550F2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Dvw_8Q54TECJepvE5pKWqA/zh-cn_image_0000002838771641.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=97FD3AE5DF5C104C137BFEAACBC983578BC964BF0CAF6CE7F2BDD61A00A0553C)
 
 ## 工程管理
 
@@ -32,7 +34,9 @@
 多设备音乐应用采用推荐的分层架构，将代码工程按products、features、common三个层级组织。各层级设计如下：
 
 * products层：针对不同终端形态提供独立入口与页面组装。例如，products/default面向手机/平板类形态；products/watch、products/tv、products/pc分别面向穿戴、智慧屏、电脑等。
+
 * features层：包含三个核心业务模块------首页、列表页和播放页。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
+
 * common层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
 工程结构如下：
@@ -112,11 +116,15 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口方向 在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在移动端应用推荐在[module.json5](https://gitcode.com/HarmonyOS_Samples/MusicHome/blob/master/products/default/src/main/module.json5)配置文件中将orientation字段设置为follow_desktop（跟随桌面的旋转模式），具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#section714419371037)。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口沉浸式 根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section180431120426)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用[window.setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。在移动端应用推荐在[module.json5](https://gitcode.com/HarmonyOS_Samples/MusicHome/blob/master/products/default/src/main/module.json5)配置文件中将orientation字段设置为follow_desktop（跟随桌面的旋转模式），具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#为应用配置旋转策略)。
+* 窗口沉浸式
+
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页
 
@@ -125,8 +133,8 @@
 效果图如下所示：
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/8UYNQlIOT-qf3DJ4ul6rOg/zh-cn_image_0000002835547999.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE3F50AD292B784C544E737C46B2D8CF9D67FF083E0E0F3BF626E06282111B2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8GCcxqgcQO2mTA4tzTAuGQ/zh-cn_image_0000002806948360.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A97EC58F63D20E94750FB7BC649EF409C694AD0945BF173B8252D3ACF4A0F6B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/kuBtcoYRQtaXn4oWk6QPvQ/zh-cn_image_0000002807108270.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A1F7AFB6A98B7B6E8E2D43B93080AE4E1850CF85FC9C4697FB1F0AA33A046B3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MHvUlbwiRAOKw80T0NLIGw/zh-cn_image_0000002835547993.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86C1734563CE74F18B44E969995F8EB01D87AF07A7789E829886479352CF336 "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZklYhUEfQDmumAkWQ1faLg/zh-cn_image_0000002810491710.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F8679222DD8247257C5AED0419C71F2AC0432350BCACD0C32A74F915C39464)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/cOe3NTuLRXq64CtFaJIOBw/zh-cn_image_0000002810651702.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=65CE2E57D41BEAB0197FF486AA0CD3BC49697B8B67C22DA0A1250A9E9672ED1E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8davxBhgTCSGzoPoEo746A/zh-cn_image_0000002838651621.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B56CA6570D3B6B9AECEC0C31252F196BB32B5E9BC023EB724D892368988766C7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/I8Apjy9STziQVm0iHj9ddA/zh-cn_image_0000002838771643.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E829FD4E1154BB384A99FD2E9ADE2709438A7FAE482009F6AAF86AD14119CEC)|
 
 **界面开发**
 
@@ -148,20 +156,21 @@
 效果图如下所示：
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|列表页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ecR0QoS6Q8OMVa9VsA1ehA/zh-cn_image_0000002807108266.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9C51D2B1695886FBDC270D3947F556C14B397D77973BF3220067E8C06A9749 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/f9ccbzKqQi-WJPe1iM3P5A/zh-cn_image_0000002835388017.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=642B641B0C1421F96B5D94E776D91A5A02B02ED357048E41332F4C74CB536917 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/O-uglHJOREq-1ROBv8eXSw/zh-cn_image_0000002835388021.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=069FF69C1BA154DE16184B90B34B3A2FC53422084B8564BFBAE8DCED77982AA3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qLFM1dPOSNaWu_tBisgyAQ/zh-cn_image_0000002835388025.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA13F10F0ACD58E9997012DBEF1698F8A6490CD9E23E95D9E480CE4A7BA3D86 "单击放大")|
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|列表页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/ce0F2IA7QtOEIo0Tep3JbA/zh-cn_image_0000002810491712.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA17AAAD8F72F87CC67C8F9AA97564E5A9F55A03286B7E5F9D0A213394A6B96C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/BfwQV5qaS2a4_UnbtT0h0A/zh-cn_image_0000002810651704.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE992ECE9AE0DCA5A3FEC1F10AF41D77F1C9013918A79A678FBC10A1F709E5FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/rxelKYUwQueNGA-2la4DSg/zh-cn_image_0000002838651623.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7459C824474E8FB5516E2956422F522367B99F5C24DB184D55B21E9104531F6F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MZZOHuHSQkyHwQjFRAKh7A/zh-cn_image_0000002838771645.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=470293E3ECDBFEA32686A3AB30244B405A39E8FE7DDADE3C7992791E1049FCD3)|
 
 **界面开发**
 
 列表页通过栅格系统区分窄屏堆叠与宽屏分栏。
 
 * 窄屏（如横向断点sm、md下占满列宽）：封面信息区域与列表区域在[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)中均占据满列，呈现上图下文的布局。
+
 * 宽屏（如横向断点lg、xl）：同一[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)下封面信息区域与列表区按列跨度分为四列与八列，实现左右分栏。
 
 实现方案如下表：
 
-|--------|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|标题栏|使用[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)实现，并支持滚动渐变效果 (IMMERSIVE_GRADIENT_BLUR）。|
 |2|封面信息|使用响应式组件[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)实现，当横向断点为sm、md时采用水平布局，当断点为lg、xl时实现垂直布局。|
 |3|列表区|使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)结合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach)实现列表渲染，并通过lanes()属性设置响应式列数，根据横向断点为sm展示一列，md、lg、xl时展示两列。|
@@ -174,21 +183,22 @@
 效果图如下所示：
 
 |横向（/纵向）断点|sm/md|sm|md|lg、xl|
-|:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|播放页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0hfUoJ7GS_eAG23LYnuQbA/zh-cn_image_0000002807108268.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DD72DC45C2D7D1A8F7EC5FFE9B5DA37011AB9108141607313816C250303B441 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Dpxj46cdRIaSGQ3abqJvyg/zh-cn_image_0000002806948368.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=97D8633318CAFE6AEC236A52505985C1AB61E737D90D0E49ABF5CF94645AE8E1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ypDsAiukRgaSMx1b5E6mQQ/zh-cn_image_0000002835388029.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6698E44CA1213DA32696256F3E9710920280BBC9277BEFB9D73F94683CFC0283 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/IGr0G90VSvKtHsJwunCrSg/zh-cn_image_0000002806948358.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B59037D62612B4CED567A1CC24F4CF985AC12DA910BD3E92A56496A21FA687 "单击放大")|
-|歌词页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dbihhWI-Sq2O39PUvGoZVA/zh-cn_image_0000002835388015.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45635E5722295DC0AE9345C6D4C78BF65336CD02C05ABD8A8AF784EF8B25C93 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1OdKVFpkRq-xm-etfMyN_w/zh-cn_image_0000002806948364.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9978DC09128EB91F0DE750511B25ADFFEBF63A52DD54A56089C64C37A3D2C66D "单击放大")|  |  |
+|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|播放页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/PYIroCHmSbqxgDYLrc5gQg/zh-cn_image_0000002810491714.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A93DFBD7C9966D40501898D47D00CC39B3F3A0B3324245EFD89293DABBFB404A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/28TJUripQQeVGYQYk0rFcw/zh-cn_image_0000002810651706.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C09D4D677F29EC54FF5AEA5AA489FAFE4437CE4E6F6775D6D49382F86B816E63)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/pXMuWvruSJab5PmGZoHTnw/zh-cn_image_0000002838651625.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=40471C309196C3563325B3032C87F58F918117A267136C2691D7454C5F563529)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/oclQH1OVQSqMb10tEL1K1Q/zh-cn_image_0000002838771647.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1608AA26EEFA708C0CEA36158824E175AA9C6C5A31AF1E6074DA5FE49B41BCA8)|
+|歌词页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/QM2MWHWtQrSBvAzagCGGJg/zh-cn_image_0000002810491716.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4309241E00A4425A6B40E1C132A5163F08580A0FCFA27C8932A62B94D495DAA1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/kPsjMsMIRWGcUvWCDE7d0w/zh-cn_image_0000002810651708.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8968BF900386EB466CF85762203149D7DADBD3B330A08993FC48366D9E59450)| | |
 
 **界面开发**
 
 全屏播放页面综合使用[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)与[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)完成窄宽屏形态切换。
 
 * 窄屏（如横向断点sm下占满列宽）：采用[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)分页方式，分页展示封面、歌曲信息与歌词等内容区域。
+
 * 宽屏（如横向断点md、lg、xl）：使用[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)双列排布歌曲信息控制区域与歌词区域。
 
 实现方案如下表：
 
-|--------|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|顶部栏|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现，包含返回图标以及分享按钮。|
 |2|封面区域|使用[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)组件实现，并通过scale()属性实现下滑关闭缩放动画。|
 |3|控制区域|采用[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)组件实现垂直布局，进度条由[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)组件实现。|
@@ -204,7 +214,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/4_R6NHeXQ6KNWkEGrs0g4A/zh-cn_image_0000002807108278.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B015EE743686B65D0C556C33E94F80C6EA94E94688E0A92F7338ADD9DB1AB0C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K7P64OsyRbOdK1ONhfIeag/zh-cn_image_0000002838651627.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AEFFD190DB2B56732654520C39034D4AEE2C897793CCF816CC452DB0C2FDE26)
 
 **界面开发**
 
@@ -213,11 +223,11 @@
 |区域编号|简介|实现方案|
 |:---|:-------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|侧边页签|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。|
-|2|顶部页签及搜索框|同移动端[首页](#section29721612105717)对应区域的布局实现方案。|
-|3|歌单卡片列表|同移动端[首页](#section29721612105717)对应区域的布局实现方案。|
-|4|分类标签区域|同移动端[首页](#section29721612105717)对应区域的布局实现方案。|
-|5|为你推荐区域|同移动端[首页](#section29721612105717)对应区域的布局实现方案。|
-|6|音乐列表|同移动端[首页](#section29721612105717)对应区域的布局实现方案。|
+|2|顶部页签及搜索框|同移动端[首页](#首页)对应区域的布局实现方案。|
+|3|歌单卡片列表|同移动端[首页](#首页)对应区域的布局实现方案。|
+|4|分类标签区域|同移动端[首页](#首页)对应区域的布局实现方案。|
+|5|为你推荐区域|同移动端[首页](#首页)对应区域的布局实现方案。|
+|6|音乐列表|同移动端[首页](#首页)对应区域的布局实现方案。|
 |7|播放条|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现，分为封面区域和音乐控制区两部分，封面通过[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)层叠环形进度条。|
 
 ### 列表页
@@ -226,23 +236,23 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/W4NhJ_lnTUSLU_kMvlA3Kg/zh-cn_image_0000002835547995.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=17CEE438049489DCB47F072D406EEB04A1663A5E6D918EF2C7F579F11352CB8E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Odn5YqHTS_ObjPj30HRSDQ/zh-cn_image_0000002838771649.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84910011C4C9B0049857E84DC7D1FA28495393A5C041F4EA0DFDA904AF830FF)
 
 **界面开发**
 
 实现方案如下表：
 
-|--------|------|-----------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:----------------------------------------------------------------------------------------------------------------------------|
 |1|侧边页签|使用侧边栏容器[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)实现。|
-|2|标题栏|同移动端[列表页](#section15311254145716)对应区域的布局实现方案。|
-|3|封面信息|同移动端[列表页](#section15311254145716)对应区域的布局实现方案。|
-|4|列表区|同移动端[列表页](#section15311254145716)对应区域的布局实现方案。|
-|5|播放条|同移动端[列表页](#section15311254145716)对应区域的布局实现方案。|
+|2|标题栏|同移动端[列表页](#列表页)对应区域的布局实现方案。|
+|3|封面信息|同移动端[列表页](#列表页)对应区域的布局实现方案。|
+|4|列表区|同移动端[列表页](#列表页)对应区域的布局实现方案。|
+|5|播放条|同移动端[列表页](#列表页)对应区域的布局实现方案。|
 
 ### 播放页
 
-电脑端播放页面与移动端播放页面实现效果一致，可参考移动端[播放页](#section143891320165811)实现。
+电脑端播放页面与移动端播放页面实现效果一致，可参考移动端[播放页](#播放页)实现。
 
 ## 智慧屏页面
 
@@ -254,7 +264,7 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nISDHJfeQiKdfZqxF21-XA/zh-cn_image_0000002806948366.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=975823ADD36275B10A85C4A5D01D417442BFD7DF32A740402E39AC92D7C6DA55 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aeXFwJ56SK-o3tt9IF3j4g/zh-cn_image_0000002810491718.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FCB970DBDFF1F31E297D9400AB553DE8085345336FA0ACAAE79A2D3BFFE4144)
 
 **界面开发**
 
@@ -263,9 +273,9 @@
 |区域编号|简介|实现方案|
 |:---|:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|顶部胶囊导航|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现横向布局，使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件实现胶囊导航。|
-|2|歌单卡片列表|与移动端[首页](#section29721612105717)对应区域的布局实现方案一致。|
-|3|为你推荐区域|与移动端[首页](#section29721612105717)对应区域的布局实现方案一致。|
-|4|音乐列表|与移动端[首页](#section29721612105717)对应区域的布局实现方案一致。|
+|2|歌单卡片列表|与移动端[首页](#首页)对应区域的布局实现方案一致。|
+|3|为你推荐区域|与移动端[首页](#首页)对应区域的布局实现方案一致。|
+|4|音乐列表|与移动端[首页](#首页)对应区域的布局实现方案一致。|
 
 ### 列表页
 
@@ -273,20 +283,20 @@
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-23fTGCwSfaH6152nAyUjg/zh-cn_image_0000002806948362.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E831CE27A692524D1366E5EEAC91448C632C843A5B6F33337FBCB929CD5F478A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qkDALeHtTWGJFXFGBu8-Cw/zh-cn_image_0000002810651710.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F946D308087707A9087A1DEBB5CFCC19302421A344721E3EE1B15B403814C301)
 
 **界面开发**
 
 实现方案如下表：
 
-|--------|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|歌单信息|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现水平布局。|
 |2|列表区|使用[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)结合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach)实现列表渲染。|
 
 ### 播放页
 
-智慧屏播放页与移动端播放页实现效果一致，参考移动端[播放页](#section143891320165811)实现。
+智慧屏播放页与移动端播放页实现效果一致，参考移动端[播放页](#播放页)实现。
 
 ## 智能穿戴页面
 
@@ -296,12 +306,12 @@
 
 穿戴首页通过[ArcSwiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arcswiper)实现首页与歌单列表的横向切换，并在首页显示当前播放的音乐以方便用户操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/qnCnjSt0Rmyp2lOi-U94sQ/zh-cn_image_0000002835548009.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B249BFA4D23FDB2ED39EB93015C2211969AE4877ADF46B6B8BDE4BF3CFD6AE6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/g4rI5zH5RNOHkTh__-iJQw/zh-cn_image_0000002838651629.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=514825139E7D52124DDD72973116C5FE7D27EF07EF4BF8BF7F691B12C2ED12AC)
 
 实现方案如下表：
 
-|--------|------|-------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:------------------------------------------------------------------------------------------------------------|
 |1|顶部标题栏|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现标题与搜索按钮的水平布局。|
 |2|播控条|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现，分为封面区域和音乐控制区。|
 |3|推荐区域|使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件实现图片堆叠效果。|
@@ -310,24 +320,24 @@
 
 穿戴列表页主要展示歌曲列表内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/-iozfTYIQe6DxQxDC2W4fA/zh-cn_image_0000002835547991.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F3FBC79DA153409130A10ACDA68D21D40ABAF22CD144BFA8BAFDC1E446EE7F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/1Q3M-p-mTuGD0Z9w3ZN61w/zh-cn_image_0000002838771651.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=84CF757B0EA02EF36F9625847879672DE011ECAF0283BAA802AF8DABFFC03F1B)
 
 实现方案如下表：
 
-|--------|------|----------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:---------------------------------------------------------------------------------------------------------|
 |1|歌单列表页|使用[ArcList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclist)实现列表展示。|
 
 ### 播放页
 
 穿戴播放页划分为三个区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_PSKKh9zREi4AVj8JPl1fw/zh-cn_image_0000002807108280.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC4AB72525C1143AB552962BEA1629A64A295A886E5A0965EC2AD7B0DC85FCB9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nMiKo2UdTkK5UEzz0wYyeA/zh-cn_image_0000002810491720.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B427DC6C6979B5EAAE188D28BA45914395344C7554FB220FB3A93F0846B71FF)
 
 实现方案如下表：
 
-|--------|------|------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:-----------------------------------------------------------------------------------------------------------------|
 |1|歌曲信息|使用[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)组件实现歌名与歌手名的垂直布局。|
 |2|控制区域|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现上一首、播放/暂停、下一首的水平布局。|
 |3|辅助功能区|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件实现水平布局。|
@@ -336,9 +346,12 @@
 
 智能穿戴设备音乐应用因界面空间有限，在页面中直接添加音量调节功能较为不便，因此可利用表冠监听功能实现音量的调节。
 
-* 表冠调节音量 穿戴设备支持[onDigitalCrown](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-crown#ondigitalcrown)事件，当组件获焦后旋转表冠触发该事件。音乐应用可在播放页面监听此事件，通过旋转表冠调节音量大小，具体交互逻辑请参见[示例代码](#section520865982117)。
+* 表冠调节音量
+
+  穿戴设备支持[onDigitalCrown](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-crown#ondigitalcrown)事件，当组件获焦后旋转表冠触发该事件。音乐应用可在播放页面监听此事件，通过旋转表冠调节音量大小，具体交互逻辑请参见[示例代码](#示例代码)。
 
 ## 示例代码
 
 * [多设备音乐界面](https://gitcode.com/HarmonyOS_Samples/MusicHome)
+* 前往[HMOS代码工坊](https://gitcode.com/HarmonyOS_Samples/sample_in_harmonyos)APP体验更多案例效果
 

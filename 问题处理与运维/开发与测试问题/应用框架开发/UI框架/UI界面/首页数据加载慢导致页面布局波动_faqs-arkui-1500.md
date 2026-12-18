@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/vysmzzhcTfm70pgSFam9OA/zh-cn_image_0000002628606546.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E364C988B1784832915E92D4A7B2AB08F3AAE07390DC4C5ED1A4A714F5E2F933 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/vysmzzhcTfm70pgSFam9OA/zh-cn_image_0000002628606546.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FA74B21EE1238AD965A62E8039A81296151502A583C59B14C902C6E2B3296F "点击放大")
 
 ## 背景知识
 
@@ -16,7 +16,7 @@
 
 ## 问题定位
 
-1. 通过DevEco Testing的UIView工具查看页面UI结构。页面中使用了List组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/fOPNKexQTYCthhGYs8tY2w/zh-cn_image_0000002658845795.png?HW-CC-KV=V1&HW-CC-Date=20261216T093738Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6A22C70B4C0215974157D20AA3398433838F1CD92CDC9A42DE0B5D11B26733 "点击放大")
+1. 通过DevEco Testing的UIView工具查看页面UI结构。页面中使用了List组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/fOPNKexQTYCthhGYs8tY2w/zh-cn_image_0000002658845795.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE1292854C813F592CB88F9086C09B0127D8F3C2D92728E33B9A89DDE2C21D9 "点击放大")
 
 2. 筛选http以及http_exec相关的日志，确认日志中链接是页面中显示的数据（图片、文本等）来源，且网络请求耗时较长。
 

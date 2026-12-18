@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用各类APP常见页面导航布局。 * 首页底部导航包含"首页"，"商城"，"选车"，"服务"，"我的"五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。 * 首页探索页面上部是热门汽车介绍Banner轮播图，中间是汽车资讯列表瀑布流。 * 选车页面提供车辆详细信息以及预约试驾等能力。 * 首页->服务->最优站点，基于位置提供最佳充电位置服务。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/1lRdU7k1SJ6OcMeACznEGg/zh-cn_image_0000002780096428.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EA40C8079DABC4C0FC0AEC1CCC56298712DF46C712CF651466400A7EEF32E7F "单击放大")|
+|* 应用首页采用各类APP常见页面导航布局。 * 首页底部导航包含"首页"，"商城"，"选车"，"服务"，"我的"五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。 * 首页探索页面上部是热门汽车介绍Banner轮播图，中间是汽车资讯列表瀑布流。 * 选车页面提供车辆详细信息以及预约试驾等能力。 * 首页->服务->最优站点，基于位置提供最佳充电位置服务。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Ox52pX5wRWWZZDAmMii_MA/zh-cn_image_0000002780096428.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA866AFA882B09029270BC5409A9AD01DA9134298F303F3038061C3EAE6D67B "单击放大")|
 
 ## 应用架构设计
 
@@ -45,14 +45,14 @@
 
 **图1** 软件视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/lUZRbqQnRV-frA2I34dj_Q/zh-cn_image_0000002809456067.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC4A63951A69FB88C471FE8DC2A298C9B618C5E5B5BC78C6446D8E71A847BAC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/pys_t4-ZS1Ch-Y2HReL-9Q/zh-cn_image_0000002809456067.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7D3F2DE6E487E43C5C83715C89EFD677F2D38092FE8F161D1F95009301D462 "单击放大")
 
 ### 逻辑视图设计
 
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
 
 **图2** 逻辑视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/-mcLHBmIQtCG2a8MtI5lrA/zh-cn_image_0000002780136410.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EB5D56F778090EC66FA2D5F2CBE190FE419312864541E9BC84D7C7497E46C7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/aK19pNDRSsqoDBOQ-aCJbQ/zh-cn_image_0000002838424611.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5127BB642C9D95628F2864E1DA551F57DD0F757CA993328E71842275601526E "单击放大")
 
 ## 公共关键技术方案
 
@@ -67,7 +67,7 @@
 扫码充电是汽车类行业的基础能力。应用充电服务，提供最优站点列表以及路径规划。常见页面路径：首页->服务->扫码充电，功能入口如下图所示：
 
 **图3**扫码充电功能入口   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/jiIFUrZ5Su-nG_N2aFx-YQ/zh-cn_image_0000002809335963.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B3AB5E67BCD9BEE41CAA7EEB88328502DB876FED21588489BA4E73029EEBEC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/jg3P64C5T7eZhiiXKBqebA/zh-cn_image_0000002809335963.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5FF3F3188B79748C750D3AD088745F70986E07465D3EE016718686942E20E1 "单击放大")
 
 **方案设计**
 
@@ -90,7 +90,7 @@
 提供最优站点列表以及路径规划。常见页面路径：首页→服务→最优站点，功能页面如下图所示：
 
 **图4**最优充电站点功能页面   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/cRMwWKZiRyKVr3l3oP8_lA/zh-cn_image_0000002780096422.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=65D3510E161BBFD72077C6F38CB348D1F5FBC6DAC08A552FB3C42790FAAF58EC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ml1sKyxHTSOUIPqxtAbEig/zh-cn_image_0000002780096422.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC49942CB53D6CE072BF5E7D4B1C71A803F2A247BD04DB5CE5504FDA2AF3DBC "单击放大")
 
 **方案设计**
 
@@ -120,7 +120,7 @@
 利用元服务免安装能力，导航元服务（相应元服务已上架）内嵌展示在应用内。在用户没有安装导航应用情况下，也能正常打开地图导航功能，实现导航能力。
 
 **图5**元服务内嵌效果示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6m5BsDC6RHiLlbS5naSaew/zh-cn_image_0000002809335957.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8B692574B90181D994EC7FF10717E106AF6EC4802E71AD4F30239546862090 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/o02-VDb0TxamKIhg-ajzXA/zh-cn_image_0000002809335957.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEBFE4FD364CAC0573C87B583F29B3AEA84FC41A94B894D23B56749940273DE "单击放大")
 
 ## 应用框架代码
 
@@ -157,7 +157,7 @@
 整个框架代码结构分为5个HAR包，所有的HAR在同一个IDE工程中维护开发。
 
 **图6**Entry集成的HAR列表   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/brk2DEsqSY-I3E-jx-GYMg/zh-cn_image_0000002780136412.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9F96E57770AAE9B677434CF8C0155B4F243838594DFAFF1B0390A8BD65682C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Q8qceOYmStGify-5p_Lm-w/zh-cn_image_0000002780136412.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0373B69A8F9D21C3EDF65F1A9FFE2D739AD902032E29296D0D3D7D7EB0446A89)
 
 5个HAR分别为buyingCar，explore，mine，service，shoppingMall。
 

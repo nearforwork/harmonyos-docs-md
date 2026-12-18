@@ -4,11 +4,11 @@
 
 对于拥有自定义前端的第三方框架（如JSON、XML、DOM树等），需将特定的DSL转换为ArkUI的声明式描述。如下图描述了JSON定义的前端框架和ArkUI声明式描述的对应关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/J_xPYgq7Ss2vzBkpSksNXA/zh-cn_image_0000002834384981.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B0620F65B5F6878EC8EB66DF0178473E557E5990EE5561FE4231CE351BA9EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/UWkhC0LDT3afumHjwq2luQ/zh-cn_image_0000002838483695.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=041F5B9217FA4A6EB6DB7F0B50D68680683F8CBBFA7D30A82F2A762B12CC422A)
 
 上述转换过程需要依赖额外的数据驱动，绑定至[Builder](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder)中，较为复杂且性能欠佳。这类框架通常依赖于ArkUI的布局、事件处理、基础的节点操作和自定义能力。大部分组件通过自定义实现，但需结合使用部分系统组件以实现混合显示，如下图示例既使用了[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)的自定义方法进行绘制，又使用了系统组件[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)及其子组件[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)，通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode)的方式将其挂载到根节点的FrameNode上混合显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tvirBRPKT7qK6GBdlIN7eg/zh-cn_image_0000002805985288.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6E8342C52FB910CE54F4B4B727F32798528F6E4E891C7299290522BF02E983)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jv1uONb0QnW8jN2Um6o8TA/zh-cn_image_0000002810363768.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=758B8AA940C2356D6DF1655098EC98A5ADE1C906477FEDB5D0D560DCCD152B87)
 
 [FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)的设计初衷正是为了解决上述转换问题。FrameNode表示组件树中的实体节点，与自定义占位容器组件[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)相配合，实现在占位容器内构建一棵自定义的节点树。该节点树支持动态操作，如节点的增加、修改和删除。基础的FrameNode具备设置通用属性和事件回调的功能，同时提供完整的自定义能力，涵盖自定义测量、布局和绘制等方面。
 
@@ -355,7 +355,7 @@ struct Index {
 
 ## 使用moveTo移动命令式节点
 
-使用[moveTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#moveto18)接口可以将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
+从API版本18开始，支持使用[moveTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#moveto18)接口将FrameNode节点移动到新的父节点下，从而按需改变节点树结构。
 > 说明
 >
 > 当前FrameNode如果不可修改，抛出异常信息。
@@ -426,7 +426,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qz7WUc_zTjGeJqkKOVPSWQ/zh-cn_image_0000002834464975.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E66EE99485C208F7E324FB9B0CE84C92DEAFAE0E5CCF03C5498EC9F6F1536928)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/P_oJFgK-RnOU34SgHDAALg/zh-cn_image_0000002838523665.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E48DA64F5CDC88B1903F9976D87FB8A6B690A3B9C8D0984ABD92EA2E84F46DF5)
 
 ## 设置节点通用属性和事件回调
 
@@ -811,11 +811,13 @@ FrameNode提供了查询接口用于返回实体节点的基础信息。具体�
 
 ## 获取节点位置偏移信息
 
-FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移的信息接口（[getPositionToWindow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontowindow12)，[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)，[getPositionToScreen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoscreen12)，[getGlobalPositionOnDisplay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getglobalpositionondisplay20)，[getPositionToWindowWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontowindowwithtransform12)，[getPositionToParentWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparentwithtransform12)，[getPositionToScreenWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoscreenwithtransform12)，[getLayoutPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getlayoutposition12)，[getUserConfigBorderWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigborderwidth12)，[getUserConfigPadding](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigpadding12)，[getUserConfigMargin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigmargin12)）。
+FrameNode提供了查询节点相对窗口、父组件以及屏幕位置偏移的信息接口（[getPositionToWindow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontowindow12)，[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)，[getPositionToScreen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoscreen12)，[getPositionToWindowWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontowindowwithtransform12)，[getPositionToParentWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparentwithtransform12)，[getPositionToScreenWithTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoscreenwithtransform12)，[getLayoutPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getlayoutposition12)，[getUserConfigBorderWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigborderwidth12)，[getUserConfigPadding](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigpadding12)，[getUserConfigMargin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getuserconfigmargin12)）。
+
+从API版本20开始，支持使用[getGlobalPositionOnDisplay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getglobalpositionondisplay20)接口获取FrameNode相对于全局屏幕的位置偏移。
 
 [getPositionToWindow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontowindow12)，[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)，[getPositionToScreen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoscreen12)三个接口获取到的位置信息关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/VMA8_UEFTOiORXPvJlpXoA/zh-cn_image_0000002806145226.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F52B3660A9575B45393D8B3BDB3499761C8261FC805BE29FB055130904BAA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DVew58x4SrqEITWL46HaQA/zh-cn_image_0000002810523762.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD1120A243C4CF859DBF2644A6BB8D4FDE8A3D40D8F22A6A1899CA4B37FFF271)
 
 ```TypeScript
 import { NodeController, FrameNode, UIContext } from '@kit.ArkUI';
@@ -2093,7 +2095,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/WV5oLa0wTLy9QUYBTZAnFw/zh-cn_image_0000002834384983.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=148764373562129A3966C4B3EEBB3000FFBED040FF6666DBE5848A4E00C1266B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9LSkEr8tTPa6qYlJx45huA/zh-cn_image_0000002838483697.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1521FD8D585AB24CE14D9479652D96212047D21B6AF9041EC8612D9A0142F77C)
 
 ## 更新当前帧节点
 
@@ -2193,7 +2195,7 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/D8wI4ospS1WMW13tK8oEAA/zh-cn_image_0000002805985290.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DCAA046E376DE65D401C83A6D860AE67571131AB20B62029067C0992B6C83FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OJObcQTWRkK_vsi_ANRPcQ/zh-cn_image_0000002810363770.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=93534F0BE4818B39BFE50BC6666DC9652E09C1FDF6BE034E2DEE5889F87EC803)
 
 ## 判断节点是否处于渲染状态
 
@@ -2264,5 +2266,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/ts4JY_4vSDmf4_KZSSb84Q/zh-cn_image_0000002834464977.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5763BC4AD531CEA5B771DEE1318E367A973E0B46F0F1F6C1963DD490FDE3C3F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/0LZXupsqTSKV3r-I5SXsug/zh-cn_image_0000002838523667.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF63F0D25FC0EFA6D97ABB1BF385B29D64E510A2D7DDFE80CE83FAA1A1F82467)
 

@@ -283,7 +283,7 @@ NapiTaskRunner::~NapiTaskRunner() {
 
 崩溃原因如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4HKeqInpRpeo0Zr1mW7N4w/zh-cn_image_0000002807782958.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C001DFF660DD85BB9E97848E06B403AC4C96E06DCAFB53480D83143BA72D66F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/99TfWzb0RE2SyoEgRMf9Mw/zh-cn_image_0000002838672087.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D13B6B2F76318EAD6E75FCEBDF5C7AF8C994C534E2286FD0CA024B7C5A145E)
 
 解决方法：
 
@@ -377,15 +377,15 @@ Tid:13724, Name:crasher_cpp
 
 初次分配的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ZmOVLsZmTGiSaFDep2O9DQ/zh-cn_image_0000002835662959.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC25F713BBDFC4C7E6BEF255F0D15076B65DB66A6E464CA9CB8EE8ACA65F930)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oJzjvOhpQbmHGG3NT1BcYA/zh-cn_image_0000002838552073.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3124DD49AB9AD29DEEA0A7D6B179B6D772A15B3F56A0308584261FE53A9E14A3)
 
 第一次释放的调用栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TQjsP8gCQyynhJPLV5rm7w/zh-cn_image_0000002835942961.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A8AD9FCFDA2CCAECEDD9FD196FA8296BDF03AFE3B71CCB08154345CA110D03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QKGmYNhdQd2EOYw-HdieDw/zh-cn_image_0000002810392140.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A5E388ABCE1D8FDC2D199A404EC21E3C617E661CE283E92BBC54863D94698B8)
 
 经过相关开发者的反编译，定位到现场，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/0RPEJNo8Qd-vDAs0Ydra7g/zh-cn_image_0000002807502968.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9130B25214DAC85306D8243A67E4302123EB47E721D9FDB7371496BF2E0CC418)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rHSHW-GsTgS8O0P15aYr9w/zh-cn_image_0000002838552075.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB0F5BB9CB351FCA5A98B904A76C536EEB19D19F0BEDC5F5A0F0B7021D3B83E)
 
 问题结论：调用uv_work_t相关的函数时，内存的释放动作一定要放在after_work_cb里面。如果开发者没法控制好自定义对象的生命周期，就可以通过uv_work_t和自定义对象分开的方式，将uv_work_t的内存释放放在after_work_cb里，自定义对象的内存由开发者自行管理。
 
@@ -428,7 +428,7 @@ Tid:26268, Name:crasher_cpp
 
 首先，经过反编译，可以看到具体的代码行和汇编指令，如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/PWF9b1MQQ6i498UY3WMCKg/zh-cn_image_0000002807782960.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87F3921CE39BABFE6D39503D404BC56DFBE7ED1F505E3F954C9F776D5E0BBA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Qhd8hWZxS5a-C4SHzt31VQ/zh-cn_image_0000002810392158.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6808E305040319F02BF5123B0CB37B25446D34B26179D1B3CA280C006E64CD9)
 
 上图红框中的汇编指令含义：
 
@@ -454,11 +454,11 @@ struct uv_work_s {
 
 after_work_cb是开发者传入的函数指针，通常在开发者编写的代码文件中定义，并最终编译到动态库（so）中。HarmonyOS上的crash文件包含当前应用进程映射的so文件的地址范围。因此，开发者可以通过after_work_cb的地址在crash文件中找到对应的so文件，并通过起始地址定位到具体代码行。检查x0寄存器是否仍然保留after_work_cb的信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Ku8nj3K0QdetBt1f_dLwRA/zh-cn_image_0000002835662961.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7532AE6B4D6869A37EB9AE7EEA5CF1E1C5963810028E485CF4B6FF54AB4CF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZMx_edq1Q06GbnFIHhFHfw/zh-cn_image_0000002838672105.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90BCE7FE196CA23C539EC622E338ADA99FD0469C9EC5710408EA7963A1FBA63)
 
 x0包含after_work_cb的地址。根据该地址确定其所在的so文件地址范围，再用该地址减去so文件的起始地址，即可得到其偏移地址。通过反编译可以找到具体的代码行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/pub72CE5R4uK8l3P7PTBVg/zh-cn_image_0000002835942963.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F2F223D8B390F05CFC7C62B3A03B9E6EE42D2BC4321D1DA3D8602B2CEFDD3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/G8uDxMEHRvO5tyutYvLaSA/zh-cn_image_0000002810552174.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BCE59D926803E73AB30024CFBE15811F1E2935A864D58E692F830210CA0FB6C)
 
 具体的代码：
 
@@ -567,7 +567,7 @@ Thread name:OS_FFRT
 
 由于该问题场景复现极其困难，只能依赖大数据复现，因此工具的作用并不大。最终只能排查代码，将前文伪代码写法2的代码全部分离，采用自定义对象与uv对象独立创建的形式，修改完毕后，该问题不再复现。修改如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/pf0eXOD2TBSucqBPuXAtRQ/zh-cn_image_0000002807502970.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB92D290971BA84C1F4B7C0A0802822E250D4E1978AE069FBED22B05A15F23E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/ThnLquI8TOamL3mOTqMYwg/zh-cn_image_0000002810392152.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18055F4C14208385DA30652E78E2B343F046D64209FA5171140E92E8F817EAF)
 
 问题结论：参考场景一，如果不确定自定义创建的对象与UV异步任务对象的生命周期管理是否同步，建议将两者分离开来，独立进行管理。
 
@@ -678,7 +678,7 @@ Tid:61139, Name:example.pdftest
 
 首先经过反编译，看一下卡死在哪一行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/K9STEtI-TAefBacN4Ssn4A/zh-cn_image_0000002807782962.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D0CB3CFD34359C3A3EE95C2C638BD2F6463B9895A5C85666CEC9BE570773D33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ioLqDl-8SKuSDT3uvPI8gw/zh-cn_image_0000002838552085.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85F046D9EAAFDEE2D06F68F1F9E524320BA6F6A85B205D26F317181EEDFDD0E)
 
 这段代码的逻辑是依次遍历loop上的队列，判断内部的pending是否已更改。如果已更改，则往下执行传入的回调函数。
 
@@ -690,19 +690,19 @@ Freeze发生在这个循环里，一直处于死循环。造成这种现象的�
 
 针对第一种情况，可能性较低。经过加日志验证，确实不是该原因导致的。对于第二种情况，通过GDB调试，模拟出卡死时链表的操作过程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ydTYO1zaSCCbwFuZuiLvtQ/zh-cn_image_0000002835662963.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D858B62058D1B7B5E3BD2064AD62D264E8AB50DCF87EDD1538A84FDF297CDB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OgJDDCuSTVqcuV66Zo5dhg/zh-cn_image_0000002810392150.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=737A6E55AE9D82AFD3814555CBAB20448C0D53EEF7952292E9B55968B46539F1)
 
 该图显示，在卡死发生时，遍历loop上的async_handles队列会将之前取出的节点重新挂载到当前队列上，导致死循环。这种现象可能是由于同一个句柄在两个事件循环中初始化，导致两个链表互相交织。为了验证这一推断，我们再次加日志复现，日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/w5ZNfCvKSWysVTGpNucZqQ/zh-cn_image_0000002835942965.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC10060D8CC24E014624122C402355B7BEAC9400BC6DBA3B0177345B3AB8975)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mj3v73C0Qoeqnf186BejFw/zh-cn_image_0000002838672103.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=573210E36BD006AFD0DC443644409B73B0F878EA97A3C6CED04EA5BD72D460C5)
 
 该日志证明了同一个句柄在主线程的loop和TaskPool的TaskWorker线程上进行了初始化。
 
 接下来查看该SDK下的so代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/pvyG8vz8QPiUNdgBZw9eaA/zh-cn_image_0000002807502972.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=88115ABB20471396BC091F268F0196549C45664A95E41ABB1C732998FF27B2B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/0Sjp7PPUT3qVx91BCoRgCw/zh-cn_image_0000002810552160.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0A6631DC22EA60D37ADB4FF544984962B46EE6AA88F866EEB15F2D6EB58752)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/M7UTiylmQ9ud_BZ9I0mETA/zh-cn_image_0000002807782964.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E74E9E7F75F1D8D799285614B37F4D2F34990432E7E129E084756D9844E1B73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/XPJQ6TqhTeq6Nvww1iOD1w/zh-cn_image_0000002810552164.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A022326E1D5BD812EE6731A239C306399ADE8970F0D31209F99937E5711C62)
 
 该代码保存了一个普通的uv_async_t对象在静态对象中，但未进行call_once处理，导致每次导入组件时都会初始化，从而造成同一个句柄在不同的事件循环中被多次初始化。
 
@@ -768,13 +768,13 @@ Tid:39304, Name:OS TaskManager
 
 问题描述：应用存在double close导致偶现崩溃。复现步骤为退出账号后点击应用，出现crash。崩溃栈与文章第一幅图中的崩溃栈一致，主要集中在Worker线程或与TaskPool相关的线程（TaskManager线程、TaskWorker线程）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/lhyqaSCUR_Oiwv1lIAe_ug/zh-cn_image_0000002835662965.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D6E9AC3D080FA10F6E8FEC8B3C00206D3E4E32C71E95533811D3C5D939E87AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/IQqqfT1IQ7yTrshaoIHU-Q/zh-cn_image_0000002810552170.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E6F9117EB8445E5BD8873759A0DAB6454EA629CA0572E1EFC1849EE9CA5B21)
 
 问题分析：
 
 排查应用方代码，代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/tIsogVRrTsCJ2uZ-j3juWQ/zh-cn_image_0000002835942967.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5975A33D289543929F27D2DDBCB2593DBE519A8978C6CFD78225114C790D542B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/K65gqDO8RiebWzTmSNrf8g/zh-cn_image_0000002838672099.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D491673F71E5DA4CCC6D729EB0BA19FA213D628B72E38523ECD8B20E758C3984)
 
 其中rawFileDescriptor是资源管理子系统通过rawFilePath获取的文件描述符的管理对象。
 

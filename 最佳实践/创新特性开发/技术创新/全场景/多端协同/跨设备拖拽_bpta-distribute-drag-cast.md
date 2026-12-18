@@ -4,23 +4,28 @@
 
 例如，当用户拥有两台平板设备时，可以共享一套键鼠，通过跨设备拖拽，一步将设备A的素材拖拽到设备B快速创作，实现跨设备的协同工作体验。
 
-当前系统应用中，文件管理器、浏览器仅支持拖出；备忘录支持拖入拖出。用户可以体验以下场景：
+当前系统应用中，文件管理器、浏览器支持拖出；备忘录支持拖入拖出。用户可以体验以下场景：
 
 * 将A设备文件管理器中的图片拖拽至B设备的备忘录应用。
+
 * 将A设备备忘录中的文本拖拽至B设备的备忘录应用，并在B设备中使用A设备连接的键盘输入，协同操作。
 
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/006MGk4RQx2Q9dF19yLV2w/zh-cn_image_0000002806948050.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9010EF7CA8C3D3C75194678F28A7A488D3C8EB5E1F8292C4F8F4539B99BC4863 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=60832F8904A76456D55DAC3C8D05C86CD5F4CB394FE8ADB62D38C96086136976)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fGaOfxnpQW2Y0zJhghLcCA/zh-cn_image_0000002807107962.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6E5CC99B9676D7E0BC5A3A32BCBB7B34B5DCCF63B1158049176DA0EBAA3BBB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B576949D4B70F96B0BC3647DAFE73CE70E36B24D75988E3BA43AAF9A47455D5A)
 
 1. 用户使用鼠标点击组件，触发拖拽事件。
+
 2. 应用设置拖拽数据。
+
 3. 系统完成跨设备数据处理，此过程应用不感知。
+
 4. 用户松手触发拖拽松手事件。
+
 5. 目的端应用获取并处理拖拽数据。
 
 ## 约束与限制
@@ -31,6 +36,7 @@
 
   HarmonyOS NEXT Developer Preview0及以上版本的平板或电脑设备。
 * **使用限制**
+
   * 双端设备需要登录同一华为账号。
   * 双端设备需要打开Wi-Fi和蓝牙开关，并接入同一个局域网。
   * 打开键鼠穿越开关。

@@ -42,7 +42,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 POST /oauth2/v3/token?grant_type=client_credentials&client_id=<客户端ID>&client_secret=<客户端密钥> HTTP/1.1
 Content-Type: application/x-www-form-urlencoded
 ```
@@ -69,7 +69,7 @@ Content-Type: application/x-www-form-urlencoded
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

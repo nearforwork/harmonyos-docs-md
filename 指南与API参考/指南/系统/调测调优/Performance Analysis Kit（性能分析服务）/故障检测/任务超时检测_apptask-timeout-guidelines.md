@@ -7,7 +7,7 @@
 任务超时检测主要包括主线程超时检测和任务执行超时检测，二者均可使用HiCollie实现自定义时长来对开发者选择的业务逻辑进行主动检测，主线程超时也可采用默认时长进行检测。详见：[HiCollie使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hicollie-guidelines-ndk)。
 > 说明
 >
-> [AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines)相比任务超时检测，主要是由系统侧提供检测周期性检测逻辑，无需开发者感知和适配。
+> [AppFreeze（应用冻屏）检测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines)相比任务超时检测，主要是由系统侧提供周期性检测逻辑，无需开发者感知和适配。
 
 ## 主线程超时检测
 
@@ -34,26 +34,26 @@
 
    （1）第1轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集，每隔150ms采集1次堆栈，共采集10次堆栈，第11轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/t7CzOU8yT2qYmYaBIhtFZQ/zh-cn_image_0000002805985910.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=665344627B2F3169FC9E24810A54C06D1615648A0455169EC38754C51A5821B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8vhLaPgTS0CTznKa2C2ziA/zh-cn_image_0000002838524283.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA8A6F2D11AEE2C41C7C36F060D13FDE16AFF42D887F18E3C20B9FB42C10CA6B)
 
    （2）第1轮未检测到主线程处理超时（主线程处理时长 < 150ms），第2轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集流程，每隔150ms采集1次，共采集10次堆栈，第12轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/T5_NtivkRVSRW-03vS1hhg/zh-cn_image_0000002834465593.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D93EB53C8D0943DCEDC8ABD77DB0E4549DCFA220E7F28465CFE298CF571C47)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dAppkIkCT_ueeaOwpnsMYA/zh-cn_image_0000002810524382.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E7CBBB49A469877D8EB74ECF99F85997A7183498E08BCF97CD5DE39B2D1FCF)
 
    （3）前2轮均未检测到主线程处理超时（主线程处理时长 < 150ms），结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ojYkun9mRvylrcApD3poBQ/zh-cn_image_0000002806145844.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E1C13EAEDE8434CCD6C989D13DC23D6409B7897A1E89CEF28A33AB60798C93)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/sKkH94KIS-yr18mS7LhI8A/zh-cn_image_0000002838484315.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8058AA558A9FA8ED35F6A5DF5521EE3E88F84F3A97376870E4190D4DD338E2)
 2. trace采集流程
 
    当主线程处理超时（主线程处理时长 > 450ms），调用开启trace采集接口，启动周期性检测，每隔150ms检测主线程处理时长超过150ms（检测轮数 = 20）。分两种情况：
 
    （1）20轮均未检测到主线程处理超时（主线程处理时长 < 150ms），无trace文件生成，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/WXHzYp5WRxafMt7oXYDYlw/zh-cn_image_0000002834385603.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=49924000EA8CDCAB81B5C812E92FA0A3CA80E6F72C5DDE9D864726E479B8C1AD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/-xtNrJk_QxSbjVRGoiczaA/zh-cn_image_0000002810364388.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0300168310A3F1264AD79E64B477F75CB80A0F5A4265E686188230FB365778)
 
    （2）20轮检测至少有一轮检测发生主线程处理超时（主线程处理时长 > 150ms），生成trace文件并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/HLRjSlqjQTGs4WSargz67A/zh-cn_image_0000002805985912.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8A7E815CFBE3D3774130E2E54011D112B03EB948FEF10BF21A0B035D4829E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/qnprkE07QuKl6TAMRYngng/zh-cn_image_0000002838524285.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBC27F5195494A6187502F31543C9C3C8A5A21F06362DEC1389183C8074ADC5)
 
 ### 日志获取
 
@@ -67,7 +67,7 @@ HiAppEvent给开发者提供了故障订阅接口，详见[HiAppEvent介绍](htt
 
 1. 主线程超时检测采集日志老化规格
 
-   一般情况，栈文件的大小为7-10KB，trace大小为1-5MB。应用沙箱内的watchdog目录最大保存10MB内容，超出后，会自动触发此目录老化机制，按照文件名顺序最多删除100文件。目录地址：/data/storage/el2/log/watchdog/。
+   一般情况，栈文件的大小为7-10KB，trace大小为1-5MB。应用沙箱内的watchdog目录最大保存10MB内容，超出后，会自动触发此目录老化机制，按照文件名顺序最多删除100个文件。目录地址：/data/storage/el2/log/watchdog/。
 2. 主线程超时检测采集堆栈规格
 
    抓栈功能目前只支持ARM64架构，抓栈结果为解析后的混合栈信息，包含native帧和JS帧。
@@ -172,7 +172,7 @@ HiAppEvent给开发者提供了故障订阅接口，详见[HiAppEvent介绍](htt
 
 检测原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/7R_xIQGJTaGV-y44vWMCkA/zh-cn_image_0000002834465595.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=668FC55479D93D4D785DACB28A6A7FEE8B09B5EBB751AC6D605155D665FC8CD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/thU8QHJxRem7yCkoxRWJdg/zh-cn_image_0000002810524384.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE1A4907439B4F684AAA1CD0E7306DB91F7585ED73CBD994A9B2EE5013A577B3)
 
 ### 日志获取
 

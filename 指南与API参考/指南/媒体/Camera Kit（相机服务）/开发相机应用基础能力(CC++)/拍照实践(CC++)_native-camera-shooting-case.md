@@ -8,7 +8,7 @@
 
 在获取到相机支持的输出流能力后，开始创建拍照流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/wkZkPdQZTJCDYrzbPosrhQ/zh-cn_image_0000002834465719.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=422790F5EFFAD35778A538C9C263302B6658061AC2E4D63E60543ACCCCD40A09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nyGgmYWWRLmjTKudhsG4qg/zh-cn_image_0000002810524506.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F4AD15845D16EDB269356B35E01F00495D7E35C3766CE57CDE9AD338A67414)
 
 ## 完整示例
 
@@ -121,7 +121,7 @@
        Camera_ErrorCode NDKCamera::RegisterBufferCb(void* cb) {
            OH_LOG_INFO(LOG_APP, " RegisterBufferCb start");
            if (cb == nullptr) {
-               OH_LOG_INFO(LOG_APP, " RegisterBufferCb invalid error");
+               OH_LOG_ERROR(LOG_APP, " RegisterBufferCb invalid error");
                return CAMERA_INVALID_ARGUMENT;
            }
            bufferCb = cb;
@@ -481,19 +481,19 @@
            if (ret != CAMERA_OK) {
                OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_CameraManager_DeleteSupportedCameras. ok");
+               OH_LOG_INFO(LOG_APP, "OH_CameraManager_DeleteSupportedCameras. ok");
            }
            ret = OH_CameraManager_DeleteSupportedCameraOutputCapability(cameraManager, cameraOutputCapability);
            if (ret != CAMERA_OK) {
                OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_CameraManager_DeleteSupportedCameraOutputCapability. ok");
+               OH_LOG_INFO(LOG_APP, "OH_CameraManager_DeleteSupportedCameraOutputCapability. ok");
            }
            ret = OH_Camera_DeleteCameraManager(cameraManager);
            if (ret != CAMERA_OK) {
                OH_LOG_ERROR(LOG_APP, "Delete Cameras failed.");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_Camera_DeleteCameraManager. ok");
+               OH_LOG_INFO(LOG_APP, "OH_Camera_DeleteCameraManager. ok");
            }
        }
 

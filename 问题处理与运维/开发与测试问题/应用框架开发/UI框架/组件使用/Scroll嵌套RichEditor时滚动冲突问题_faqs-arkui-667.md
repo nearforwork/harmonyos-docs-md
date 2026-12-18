@@ -33,7 +33,7 @@ struct Problem {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/QhbDHX8hTACk99J1JsX8RQ/zh-cn_image_0000002658913883.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=66EEDEDC648FD67BE7BFA8DCA23C1A3E4C86058C03ECC79EF17097C7900F0965 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/QhbDHX8hTACk99J1JsX8RQ/zh-cn_image_0000002658913883.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A711141440BBF9AC2CD1B3EEDBFD6A3D0C5C6CB3D8552CA9CE8FD01C88835DE "点击放大")
 
 ## 背景知识
 
@@ -71,7 +71,7 @@ struct Problem {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/oI2GCl-vTduSjkHIFaGemw/zh-cn_image_0000002658793941.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D87D93DA17E4C8357A837F7C9828C37214D7501167EA0E55B443D395AC35A88 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/oI2GCl-vTduSjkHIFaGemw/zh-cn_image_0000002658793941.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D49D7A974824B0222648BE9453F68384B5BBF8B0C9D4429DB044502A2F3631 "点击放大")
 
 
 * **方案二** ：去掉子组件RichEditor的高度。此时RichEditor组件大小随着文本变化，超过父组件Scroll的高度后，只会出现父组件Scroll的滚动条，此时关掉Scroll组件的滚动条后就没有滚动条。
@@ -102,7 +102,7 @@ struct Problem {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/YnBJa1srR7q2Btqsr1VDIQ/zh-cn_image_0000002628394676.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=3332C8573447F11E5C9866F7A15FACFEE2983204B5BBEBDB5638FD627D08A765 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/YnBJa1srR7q2Btqsr1VDIQ/zh-cn_image_0000002628394676.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6B364BEE4A0206E9E7180CE16603FF2D872F27BA05EDD373AB683E1926686D "点击放大")
 
 
 * **方案三** ：去掉父组件Scroll的高度，此时只会出现子组件RichEditor的滚动条，RichEditor组件大小固定。
@@ -133,7 +133,7 @@ struct Problem {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/U98gHPE1SK6sH3HJ0xGR5w/zh-cn_image_0000002628554562.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=889E6FC3409AD64BEC6A101C390DA4DCB307CA9F58C41355A86848BD5B36D52E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/U98gHPE1SK6sH3HJ0xGR5w/zh-cn_image_0000002628554562.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=985F7E4CEB99BA46EF93A00D788268A0E08006B19EE514510FCF70BE45E4CBF0 "点击放大")
 
 ## 总结
 

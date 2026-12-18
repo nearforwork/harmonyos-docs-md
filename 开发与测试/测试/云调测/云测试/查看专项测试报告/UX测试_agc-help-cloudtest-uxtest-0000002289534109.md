@@ -11,9 +11,9 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要查看测试报告的项目。
 3. 在左侧导航栏选择"质量和运维 > 云测试"，进入云测试主界面。
-4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SK9hkGZrQ--gQCu3OWSSJQ/zh-cn_image_0000002763976352.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5895043BF7C90072231FC4D269C5023A88FDF195DCAFCFFFA14A0C39730B5F50)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
+4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/SK9hkGZrQ--gQCu3OWSSJQ/zh-cn_image_0000002763976352.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B013DEA4C82EB8930143EA30777AF7D29B28DAF4DD581918B433F1FE6C897884)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/bpGBpQ3tQKWlGTd07tjaSQ/zh-cn_image_0000002793455085.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DC2C9829B8B21D228BB46F7CCEC4249A72CD3C0F1A5206EB5FB905F9A7804E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/bpGBpQ3tQKWlGTd07tjaSQ/zh-cn_image_0000002793455085.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C1C3846406B1193A0CEFFF7AF76E8E47206C5EAB301D41233163EC326F6C14 "点击放大")
 5. 在总览与测试专项区域，点击"UX"页签，可查看被测应用或元服务在基础体验、系统特性适配、视觉风格、动效、大屏体验等UX方面的测试详情（包含测试总项、测试通过率、通过项、不通过项、警告项），以及问题类型、设备型号、系统版本、屏幕分辨率等分布情况。
 
    UX测试支持的检测项和检测标准见下表。 说明
@@ -42,18 +42,18 @@
    |大屏体验（支持应用和元服务）|键鼠交互|* 当光标悬浮在应用或元服务的可交互控件上，控件或者光标需要提供对应的视觉反馈。 * 支持使用鼠标和触控板选中目标，被选中目标提供被选中状态的视觉反馈。 * 可通过鼠标和触控板框选多个目标。 * 当显示的内容超出应用窗口，可通过滑动页面浏览未显示的内容。 鼠标： 左键点击窗口滚动条，拖拽滚动浏览内容。 在内容区域滚动滚轮，纵向滚动浏览内容。 在内容区域Shift键+滚动滚轮，横向滚动浏览内容 (推荐)。 在内容区域点击滚轮，移动光标离开初始位置，内容沿光标偏离方向连续滚动 (推荐)。 触控板： 单指单击窗口滚动条，拖拽滚动浏览内容。 在内容区域双指横向/纵向滑动，横向/纵向浏览内容。 * 在文本内容区域，可对文本进行多选操作。 鼠标： 在目标文本上按住鼠标左键拖拽，选择任意长度文本。 在目标文本上双击鼠标左键，选择对应的词组。 在目标文本上三击鼠标左键，选择完整的段落。 触控板： 在目标文本上单指按住触控板后拖拽，选择任意长度文本。 在目标文本上单指双击，选择对应的词组。 在目标文本上单指三击，选择完整的段落。 * 应用中的主要任务流支持键盘的焦点导航，按Tab键激活焦点， Tab键和方向键移动焦点位置，Space键激活焦点操作，Enter键进入焦点内部。|
    |大屏体验（支持应用和元服务）|2in1/平板适配|应用窗口在进行尺寸调节、形态转换、窗口获焦、失焦时应保持窗口内容的状态，如已键入的文本、已选中的文本或图片、已选中的项目（列表、宫格等）。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AgeNlJNVROGP9w1JeXSx1Q/zh-cn_image_0000002793455371.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9861CA92A8B6CE85BDFC29A7D94EC3034BAA800C990096C921828D8FB10F6EC6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AgeNlJNVROGP9w1JeXSx1Q/zh-cn_image_0000002793455371.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2467D9C0684BD9E6A09D2FD6737FEC10744391B28DF74D040658A947043C6AFB "点击放大")
    > 说明
    >
    > 测试通过率的计算公式如下：
    >
    > 测试通过率 = 通过项/测试总项。其中，测试总项包括通过项、警告项和不通过项，测试结果表格中显示"--"的未检测项不计入测试总项。
-6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的功耗问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/g8CjT7KxQ0Cg9OAhP0rfyQ/zh-cn_image_0000002763976630.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=246545926A0BFCBAFC129FDA4E62D518DE61357CD64984BB64B542D0B35FC11A "点击放大")
+6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的功耗问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/g8CjT7KxQ0Cg9OAhP0rfyQ/zh-cn_image_0000002763976630.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF088C5DEEEF49213B7E0A1E7DE52D174564A0F9C32A0676C883DC58D0951CA9 "点击放大")
 
-7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rpw3N_7qQa68yKKl-AWxog/zh-cn_image_0000002763976634.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3AA859680F463777B6E3E77FBB859F30544E25EC1BC99FD8D145C9EF3FAAE2 "点击放大")
+7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/rpw3N_7qQa68yKKl-AWxog/zh-cn_image_0000002763976634.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=319F8A760750C5625BFB5A185599050F03D96C922BFAB16A8F9A9CFB70BF9655 "点击放大")
 
 8. 点击测试设备"操作"列的"查看详情"，将打开被测应用在这款机型上执行的测试详情。该测试报告详情中包含UX测试时间、测试时长、被测应用信息、运行被测应用的测试设备、测试结果等信息，同时重点提供测试发现的问题项、问题详情、问题描述和问题截图。 当检测到应用存在UX问题时，"问题详情"页签左侧会列出所有发现的错误及警告。点击这些错误或警告，可查看对应的问题描述和问题截图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/0bbW-mqASZOPhs2GpG_Q9g/zh-cn_image_0000002764136536.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ADCA0035F2EACC605B2B97F9B28704F99B64804940F36558EE7896AF1E97BBD "点击放大")
-9. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/33FxtehUTICWk78J3VkdRQ/zh-cn_image_0000002793455089.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD3E64ED0251487741713035570007410950E727E7E13F2A4A9663D2393CF8C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/0bbW-mqASZOPhs2GpG_Q9g/zh-cn_image_0000002764136536.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=674267B856147A36FBF16ADBF3EB00BCB7873ACEE19EB6825B8D0DBBF4D8F20C "点击放大")
+9. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/33FxtehUTICWk78J3VkdRQ/zh-cn_image_0000002793455089.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F7C3988BDC062BD1C36279F7A9AEEDDC26D1960D2E65F5ED35D5FBEC144731 "点击放大")
 

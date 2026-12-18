@@ -8,11 +8,11 @@
 
 错误现象展示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/s2qWEuISRQeQ5Zd4TbMyDQ/zh-cn_image_0000002801202855.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D58237F779BB4898D16C8A46ABA17BFE7765C74C4C14C32DC9F16F282E66C48 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/s2qWEuISRQeQ5Zd4TbMyDQ/zh-cn_image_0000002801202855.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D42F5A3190464D3F081853A726E32052A1BA24CAD59E25AE7FB20280D925F5 "点击放大")
 
 正常现象展示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NRTAE2O2Szy74f82iROyGg/zh-cn_image_0000002801202857.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5DC37AF19865DAFBF5C2053D4BDE3DA6935921DF000730997961A394DAE2D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NRTAE2O2Szy74f82iROyGg/zh-cn_image_0000002801202857.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0A4351C2E809367FDED7B520CBF7D9CC4CC2E49F998EF6F76AE1BB63E6E388E "点击放大")
 
 ### 定位过程
 
@@ -51,11 +51,11 @@ struct ImageRotationProblem {
 
 左图为正常显示效果，右图为Image加载显示效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-hCvHcG4Sh2mq8q6laZZFg/zh-cn_image_0000002771763180.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D430E5EF66E9BAB6B8E0CEBC106D7C2CF06AD17ED727BE9808FD02349F5ECF9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-hCvHcG4Sh2mq8q6laZZFg/zh-cn_image_0000002771763180.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0072554BBC463AAECD83EF389D1585EC9FCD02A8260361BB1C55B90352EBDF50 "点击放大")
 
 ### 定位过程
 
-1. 使用Image组件加载其他图片，检查是否为组件问题。由于"新闻"图片正常显示，确认非组件问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-gaMctBwQ7OQSk_N7SgICw/zh-cn_image_0000002801202983.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28C78836D1845F3C697771BF994EEAA6D795765906646B09CB41038EC2CAF66 "点击放大")
+1. 使用Image组件加载其他图片，检查是否为组件问题。由于"新闻"图片正常显示，确认非组件问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-gaMctBwQ7OQSk_N7SgICw/zh-cn_image_0000002801202983.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7362182576670330240D7CF0199EC2FF73A0F8366352ED854A486E5766860348 "点击放大")
 
 2. 检查原图片Exif信息，定位其orientation属性。通过在线网站查看图片信息得知该图片的拍摄方向为逆时针旋转90度。由此，定位到图片被旋转的原因。
 
@@ -136,15 +136,15 @@ struct ImageRotationTwo {
 
 图一：无渐变色的缩略图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/nEaXovJaSHiyXcAGb5qm0g/zh-cn_image_0000002771763344.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8764DDD448D3AE298FA981205BBE52502F23ACFDC4D567397E1AC0410117DB7B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/nEaXovJaSHiyXcAGb5qm0g/zh-cn_image_0000002771763344.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=61DCD0DC37803C368E5F30CE12FC606E10D324DEF0866B70706F2209D07DB3DB "点击放大")
 
 图二：有渐变色的缩略图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/HCRRSDj9RN6vp59R94PwcQ/zh-cn_image_0000002801083191.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF4D3F9DFD72F32A1FBB6AE96F3558FAD04AB4A6E45CEB53EC1EC7E7B7CFE11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/HCRRSDj9RN6vp59R94PwcQ/zh-cn_image_0000002801083191.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BA918921B1F9384C85B1102563E76D5E6ACCBE89D3C2AA296096318659418C "点击放大")
 
 ### 定位过程
 
-1. 通过DevEco Testing查看问题组件，发现是Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9TvNo3BlQTGODT4Nvp_GNQ/zh-cn_image_0000002771923506.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AEC39A44C275D551ACB2A5B57BE0C348054BF2EDC0B45481FE6B96EE0C446A3 "点击放大")
+1. 通过DevEco Testing查看问题组件，发现是Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/9TvNo3BlQTGODT4Nvp_GNQ/zh-cn_image_0000002771923506.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FD3F9927C6908DB4E8E152A82735ED3547D4F780156B5D0CC84639246D9199 "点击放大")
 
 2. 排查该Image组件的同层组件的设置，发现没有使用linearGradient设置颜色渐变的同层组件。
 
@@ -208,7 +208,7 @@ struct ImgExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4d3uQlWDTnqapl5zB2OldA/zh-cn_image_0000002801203363.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE482DF3E7EE262EE07B9329C6A39EE230BF88D0CD52A377BB27C49D1484909 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4d3uQlWDTnqapl5zB2OldA/zh-cn_image_0000002801203363.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7D44120EB3E17D19D7E620B75F6FAFD14F0668720D46D3AACD509318983967A "点击放大")
 
 ## 页面上图片展示不完整
 
@@ -218,15 +218,15 @@ struct ImgExample {
 
 图一：完整显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/O8iHMUJaQsSOw3xyN07FBA/zh-cn_image_0000002771763596.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=543DDD891361E4BA43F0A250BBF0EA3634E590DA8E790768501682094D332417 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/O8iHMUJaQsSOw3xyN07FBA/zh-cn_image_0000002771763596.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E3F4F30244DBB53609CC8E137F74778853D2E275BAECAA15094BA018E7FA3E "点击放大")
 
 图二：显示不完整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jaOn5IYfTH65lRWFbyjjTw/zh-cn_image_0000002801203375.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=56E86458EC2D98D16FF420B5229084237296DCC07E4899BF45AEE0FD394B704E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/jaOn5IYfTH65lRWFbyjjTw/zh-cn_image_0000002801203375.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4234A78A74FC9FF2880DFBB0C0C3F35C110A51F6D3FE0E03FA6020AC6C6EDC64 "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dqM29wRmSG6Q_3AydqArNw/zh-cn_image_0000002771763600.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=761DC62502C4D2F99A14F987F9C45BC41FFE4360C3A941C938AAD6A0158894EB "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dqM29wRmSG6Q_3AydqArNw/zh-cn_image_0000002771763600.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F089E125059A3F96153E87E37D3DA267419EA9011D278EEF0B42DD4744770D "点击放大")
 
 2. 查看Image组件的objectFit属性是否正确，图片的缩放模式选用不当可能造成图片显示不完整，如果图片缩放模式设置为cover，图片会保持宽高比，并填满容器，超出部分会被裁剪。
 
@@ -279,11 +279,11 @@ struct ImgTruncation {
 
 页面图片显示空白。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/suIfxMwgRBqBCFCgAicAPQ/zh-cn_image_0000002801083537.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA22DB81A78BE0C65A987273F155792611247D2F4114661B35269A8399B50E84 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/suIfxMwgRBqBCFCgAicAPQ/zh-cn_image_0000002801083537.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE6B5494F4E823FFAA9624557A716F39E40CCB6A6C3F0B72125CC07950ACCC1 "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing查看问题组件，问题所在位置缺少Image组件，而正常显示图片组件的相同位置使用了Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/e57nHhNyQamzKS4aVXFfKg/zh-cn_image_0000002771923676.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=92558B1C084A42EC306F5C334981B79E6365BFBDFDB6ACC9534C7BD754346DB7 "点击放大")
+1. 使用DevEco Testing查看问题组件，问题所在位置缺少Image组件，而正常显示图片组件的相同位置使用了Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/e57nHhNyQamzKS4aVXFfKg/zh-cn_image_0000002771923676.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=50AE4A78DC2085FE395B5DE96305FD7AE8C57E6BB0DFB0F026FACE321FD2C741 "点击放大")
 
 2. 排查Image组件的设置，发现添加了判断图片资源是否存在的逻辑。
 
@@ -392,5 +392,5 @@ struct ImgEmpty {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cZnlH-ydQQKDN4QiG62mNA/zh-cn_image_0000002771763862.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D85E4754D7A9983F6CCF663F4840AFAFB7FF2CAE1B608B17E32C8DE1F461C728 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/cZnlH-ydQQKDN4QiG62mNA/zh-cn_image_0000002771763862.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A190DA1C679DE3C6AB5CC7C4BB120F81D39BB75416736E809E9120FBE9D951 "点击放大")
 

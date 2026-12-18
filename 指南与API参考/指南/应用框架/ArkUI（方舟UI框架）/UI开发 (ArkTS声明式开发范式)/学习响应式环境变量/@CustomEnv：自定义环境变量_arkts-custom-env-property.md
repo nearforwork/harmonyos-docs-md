@@ -43,11 +43,11 @@
 @CustomEnv和[@Env](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property)都是环境变量相关，具体能力对比见下表。
 
 |能力|@CustomEnv|@Env|
-|:------------|:--------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:------------|:----------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |起始API version|从API版本26.0.0开始支持。|从API version 22开始支持。|
 |支持参数|开发者自定义的CustomEnvKey类型对象。|[SystemProperties的枚举值](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property#env支持参数)。 API版本26.0.0之后支持[SystemProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property#env支持参数)|[SystemEnvKey<T>](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property#env支持参数)类型参数。|
-|使用形式|@CustomEnv为装饰器，可声明在@Component或@ComponentV2中，开发者通过WithEnv的customEnv接口设置的环境变量|@Env为装饰器，可声明在@Component或@ComponentV2中，直接读取系统环境变量。 API版本26.0.0之后，开发者可通过WithEnv的env接口设置[SystemEnvKey<T>](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property#env支持参数)类型参数的系统环境变量。|
-|值的来源|初始化给定默认值或通过WithEnv组件的.customEnv()方法设置。|通过WithEnv的env接口设置的系统环境变量。|
+|使用形式|@CustomEnv为装饰器，可声明在@Component或@ComponentV2中，读取开发者通过WithEnv的customEnv接口设置的环境变量|@Env为装饰器，可声明在@Component或@ComponentV2中，直接读取系统环境变量。 API版本26.0.0之后，开发者可通过WithEnv的env接口设置[SystemEnvKey<T>](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-env-system-property#env支持参数)类型参数的系统环境变量。|
+|值的来源|初始化给定默认值或通过WithEnv组件的.customEnv()方法设置。|由框架根据当前窗口状态自动提供的系统环境变量；API版本26.0.0之后，WritableEnvKey.FONT_SCALE和WritableEnvKey.DIRECTION可通过WithEnv的env接口设置。|
 |是否有响应式能力|有，当WithEnv设置的值变化时，会通知@CustomEnv装饰的变量更新，并通知关联组件刷新。|有，当系统环境变量变化时，会通知@Env装饰的变量更新，并通知关联组件刷新。|
 
 ## 限制条件
@@ -93,7 +93,7 @@ struct Index {
 }
 ```
 
-* @CustomEnv装饰的变量为只读属性，不允许开发者进行赋值操作，否则会有编译报错。
+* @CustomEnv装饰的变量为只读特性，不允许开发者进行赋值操作，否则会有编译报错。
 
 ```ts
 import { WithEnv } from '@kit.ArkUI';
@@ -151,7 +151,7 @@ struct Child {
 }
 ```
 
-* @CustomEnv不会向上查找@Component/@ComponentV2中相同Key的@CustomEnv设置的值。
+* @CustomEnv不会向上查找@Component/@ComponentV2中相同key的@CustomEnv设置的值。
 
 ```ts
 const custom = CustomEnvKey.create<string>();
@@ -193,7 +193,7 @@ struct Child {
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ueiJlJZaQ-20jM_mCgGDCg/zh-cn_image_0000002806144768.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1A9BA097BCCF52F3BA200B460D14F656DA99649485AD4A4B2A9059701EFB32B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/j9T-mwZ-RLCCaAbULBs5gw/zh-cn_image_0000002810523304.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D112B686ADD9868000196C700A9B5B04B4840693A568656312B98DFC0FD315)
 
 ## 使用场景
 
@@ -220,7 +220,7 @@ struct CustomValue {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/z7Hjo-foSXu9ntsfkHAnTw/zh-cn_image_0000002834384527.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD3BA357FF90C12315D5100842B76B44C26DCB3D0ECC09538D787A095377D55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/VB17EuTDTzG2aXXRdEnbwg/zh-cn_image_0000002838483237.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E468757347075D8C22CB4CBF981BC26C2F2B0C9BE97F0610B64EA13CE6399D)
 
 ### @CustomEnv支持多种数据类型
 
@@ -259,7 +259,7 @@ struct ClassIndex {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/u4lk_0edQ7ypZYzCpOej7w/zh-cn_image_0000002805984834.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE1A5A544F7A0A21591F891CEB76DC4D58E263397345D78D9234066EDD9A5B0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/RL0fGnX7S4uRYSBMtAULqg/zh-cn_image_0000002810363310.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D8A79B56B38D050B3A82DF292D40001768897931A1BEE030AFA12F2AB04B5E)
 
 ### @CustomEnv支持默认初始值
 
@@ -293,7 +293,7 @@ struct DefaultChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/FyZxqrzsQBWPpb8vr4r7Jg/zh-cn_image_0000002834464521.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=54B26D2BB346F3C7FE3A2590F3B29BEBC0204C1F1B702C4EA67BA9A9AC6CB1D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/sX4xgd6wSRavDgGrE2Bm3Q/zh-cn_image_0000002838523209.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8C5227D79CABEE46C0158CCC00AABF0181537572A6BDE8F8DEE2E08DA8654BE)
 
 ### 环境变量查找遵循就近原则
 
@@ -338,7 +338,7 @@ struct NearChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ujfaaxf5RmyAsHYKTpNTnA/zh-cn_image_0000002806144770.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E1B2A42060A7E4E78D69AABC881D8F6750B73CC1C5C5E24B6742A79EE6FC74B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/e6W-gt4tTZSenjw1dIF_aw/zh-cn_image_0000002810523306.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=19EEE8454CC53AFFA69AF5F43D2AAFC5B3F9427A55756D9A986CEF1BC5A1EC83)
 
 ### 响应式更新能力
 
@@ -384,7 +384,7 @@ struct UpdateChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NPkvq9ibQz64UkPo5V5tgw/zh-cn_image_0000002834384529.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A3AE03580B940E9C849B59156E19FDA83E9B3A089B74AB54B5C8FF4BE5806A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/vif1jUKuSDOl6BRnb-leig/zh-cn_image_0000002838483239.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD3665B21E38ADE7BE9CF693E541155B03B8D8A432B077294438DF9394E031E0)
 
 ### @Watch与@Monitor监听@CustomEnv装饰的变量
 
@@ -444,7 +444,7 @@ struct WatchChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/TFvyuC0dTci5GYmaMKeA5g/zh-cn_image_0000002805984836.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A724EA9DBDAC62BEC9524E4CA55EDF45C9F3C26846CB54DDF21CEE6EE1FA2CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/tM15M-fgSIS2bg0E-ogAAw/zh-cn_image_0000002810363312.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B26A70C7FD1595B1262F136D2695BC24A7020846F943B8BF12192F5E105F28C2)
 
 当@CustomEnv装饰的变量内部属性发生变化时，也会触发回调。
 
@@ -495,7 +495,7 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/btTHlEFFQoi7MNk2B0cRWQ/zh-cn_image_0000002834464523.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=8202F8EE3FF0E9306C284309656F04EB105BD483D1A1851BFF71276A5CE6A684)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/XOGPxObfSZyCAWRD0S_oaw/zh-cn_image_0000002838523211.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=585A4FA0B96BDEF073CFACF4956D0233863C4070DF10D8CFDB3A06783353749A)
 
 在@ComponentV2中，可通过@Monitor监听@CustomEnv装饰变量的变化。需要注意的是，仅当@CustomEnv装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
@@ -554,7 +554,7 @@ struct MonitorChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/rU_m2suRRFyeCA0kJZdGuQ/zh-cn_image_0000002806144772.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EF151EE3735BBD9C26E899E13773779A205E972A31B30B889ED99704BD6A66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/IEbBLXxVRM22ONq2yZZONg/zh-cn_image_0000002810523308.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3701A891BD3F89F59A95BFBC72AAA4C415AAD33147CA02D42FF77DAB6DBDC181)
 
 ### @CustomEnv支持组件冻结
 
@@ -629,7 +629,7 @@ struct FreezeChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/mJGbnvAmSt6zCFaZg4GoUw/zh-cn_image_0000002834384531.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E40F2DAC6FC55B3595CDFABB976313A19D7AFF67A518F545903CE69E077D0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_XLc76SNTj6FKZ5wQOUGJA/zh-cn_image_0000002838483241.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B59737A9CFC1DCF01B2EFBD71375F819C4DFC4122203F54F6D1501EE45FBC41)
 
 ### 装饰Array类型变量
 
@@ -690,7 +690,7 @@ struct FruitPage {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/jA0iZD67R3mUlmGoWLodNw/zh-cn_image_0000002805984838.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5826B2870E19AF21CE5E71F2BED61E7155303650888C6A402B240B4D505BCA29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/mVKcqB9ZQDi1Yl2TFQLcEQ/zh-cn_image_0000002810363314.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC624699786AE5EBD08CE368BBB3B7E8FA417DD98FFA9F1879D6F6DA6F6A4D0D)
 
 ### 装饰Date类型变量
 
@@ -743,7 +743,7 @@ struct DatePickerExample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/nW7BzOYCQciUfk2shHLZRg/zh-cn_image_0000002834464525.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF5DAA0B2BA74D95D1677B86FCE835E9A43F4BBBE0DFAE2547FEDE9756CB255)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/VUcdRb4CSOSYx1M3M70p9Q/zh-cn_image_0000002838523213.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE751ABDC1DF63DA1C640216CE9FAA8B64BAB60C6F0F5A669010483C5B9014B)
 
 ### 装饰Map类型变量
 
@@ -803,7 +803,7 @@ struct MapSample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XUyji82VT4Or2HTwCO2J_Q/zh-cn_image_0000002806144774.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B67069E05E9B4AB0BCA9DF583DA635467A19B925BAD8B8939C14D2B12BAB7CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/GrQpSklMSTuZnXwILPvz0g/zh-cn_image_0000002810523310.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF8989DD73737D2A972148AEEFD9FE2FB8BA655B6671A735331CA02FD45166B)
 
 ### 装饰Set类型变量
 
@@ -856,7 +856,7 @@ struct SetSample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/XEkmFsDNRM-lKKs3W7AQLw/zh-cn_image_0000002834384533.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=762C26423C90488184E2AC42F81C4E31B5DC01BE04C8B45CC9FF65E90632AE38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/80dvfwh0Q06UeUzVX-nl7A/zh-cn_image_0000002838483243.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A232F6F436BD2E512942CCA8CA80E9CF7FBB60EA1F2B416BEFD73B8E71AFB20)
 
 ### @CustomEnv的V1/V2混用
 
@@ -907,7 +907,7 @@ struct PageTwoChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Uwu1nMnITxywd6utunukcQ/zh-cn_image_0000002805984840.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C1A56106C0D312BD31A0BBDB770012F0B4809F8A52C4F04B0CF70713F7EEA30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/_VfYdlKRSkqF-hokCaBY3g/zh-cn_image_0000002810363316.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C59E2C53B7857C0AC8A6E723D16F5445729AE707BBD7190C65C1FC19763B24)
 
 * @CustomEnv装饰的变量传递给V2时，遵循V2只有@Param可以接收外部变量的规则。
 
@@ -954,7 +954,7 @@ struct PageOneChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Mq4o1mWdSJ6Gy4WkdY9qSw/zh-cn_image_0000002834464527.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=720DFAE40D2F5B7AEF76A2567FB4BB382D181A262EB197F7C77D2611726B606E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/9mChNkfDRWOvNeufGmwM8A/zh-cn_image_0000002838523215.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C55A8B4CCFD5DA38B7F50F98F0D4EE0206FDEE9C478050ECB6A6995F84E2D8D1)
 
 * @CustomEnv提供状态管理V2的观察能力，当@CustomEnv装饰的变量的类型被@Observed装饰时，需要调用[enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#enablev2compatibility19)使其具有观察类属性的能力，否则将无法观察类属性的变化。
 
@@ -1003,5 +1003,5 @@ struct ComponentPageChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wLS_uLt-STebWYEP7Bw_Fw/zh-cn_image_0000002806144776.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=162092E028F9A37A303D7A12009111595E4652DCCC7B33C517FD0D0CE0199067)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/UMaEC-u_RGSd9-nW-uT84A/zh-cn_image_0000002810523312.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6889353666C161E10FC407D0AB6A4E1CB8447555761019927DF2CE9D28684E1E)
 

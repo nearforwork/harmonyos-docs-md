@@ -4,7 +4,7 @@
 
 在页面上根据手指点击动态增加小圆点，1秒后自动淡出，要求可以连续点击，后面的点击不会影响前面点击的小圆点动画，这种功能需要如何实现？效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lahnAUv1SMej5ErR-4lnXg/zh-cn_image_0000002628561176.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=A06FA52D7331F6662C7C4EDA80F470754196D7D8DA4FCDDC1E3AFA2E63D8A01D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/lahnAUv1SMej5ErR-4lnXg/zh-cn_image_0000002628561176.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEEF0E57E5200BBD5281372A3A34DE5308E24E2DAB657486D6CB28E4C021BF76 "点击放大")
 
 ## 背景知识
 

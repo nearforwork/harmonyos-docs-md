@@ -14,11 +14,11 @@
 
 由于PixelMap.crop方法操作PixelMap自身而不是返回副本，一张图裁剪为多张小图时，需要将原图拷贝后再剪切的方式处理，大量的复制拷贝增加了处理耗时，参考[PixelMap深拷贝案例](https://gitee.com/harmonyos_samples/image-depth-copy)。实现逻辑如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oZmk5ip3RVaU5YVsFkwKXg/zh-cn_image_0000002658911815.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=E141EB856900B3174788FBF2A0FB857FA0AF7B7CDB1FC11F0EC693EB0F8DCFD1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/oZmk5ip3RVaU5YVsFkwKXg/zh-cn_image_0000002658911815.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1280EE3F03FB5E74F04D98F9FB08F8E6ACA72851882424C5A6C00E01CAFADB1 "点击放大")
 
 实现一张图片的高效裁剪，可以使用PixelMap.readPixels，传入area参数仅读取裁剪范围，再使用writePixels写入新图片。此时仅复制了必须的裁剪结果数据，降低大量复制消耗并且可以省略复制后的裁剪步骤，操作示意图及步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fmmZkbGoRTKurw0uQy853Q/zh-cn_image_0000002628392608.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DB67185DFA00CF798379C2E4B4201C43B87EEDAF09AC6FF028BF53EBE02254 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fmmZkbGoRTKurw0uQy853Q/zh-cn_image_0000002628392608.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2C7D23A6BD01691345244D14EF5DDD32F103889E03DD9BCDA569C2DCB4C672 "点击放大")
 
 1. 获取需要裁剪的PixelMap通过readPixels读取裁剪区域数据。
 2. 使用writePixels将读取到的数据写入空白PixelMap，生成小图。

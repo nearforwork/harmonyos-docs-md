@@ -50,7 +50,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4XS8-46ySFuMkmjQgRGEYA/zh-cn_image_0000002805985390.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9080CAFC0D460BA8A5F9EB3F6C6EEE353D0930994BFE851923627A640138871)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EWJTU9f9QIKfWh9YQtKAGw/zh-cn_image_0000002838523767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8C1B75FD79DBD7FA11E68FE6985BCD0C721A5638FFBCA86B3BEBB21BF3C2E6)
 > 说明
 >
 > swiper组件支持除<list>之外的子组件。
@@ -106,7 +106,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/zJVWzGlJQECKSzEhjwW6hw/zh-cn_image_0000002834465077.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DC6C605482C6947407D87D508E30A48DEB086D21A53D2E658822F4BA544277)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nReGTfc-S8q4VzedR31UAQ/zh-cn_image_0000002810523866.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13991E4981107193B0321F59EA2FF6E83E554FCA1CFB602D0D27A11451A3822)
 > 说明
 >
 > * 设置indicator（是否启用导航点指示器）属性为true时digital（是否启用数字导航点）属性才会生效。
@@ -169,7 +169,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ddWWiT48TF-hGaw-69r2oQ/zh-cn_image_0000002806145328.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=53C2E996F2D7801D7A7E1DCEC534007392B6810C2C35AA23FC76340521B9DCC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lmXaVK-YTfOWutLWZ-u--Q/zh-cn_image_0000002838483799.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=05F2A0A93FF183CA03747DBC41A7ECEDA10701C27688527AB873A1A75857F6CE)
 
 ## 绑定事件
 
@@ -267,7 +267,7 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/31qf527ORF6rpckFw5LOkQ/zh-cn_image_0000002834385085.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12ED1DF2A51C72E07D6E1D38B16E8D1C88A8AC75393DB325D4215E4A12C06D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/l9PwhRF2TA6FbR8PMH88DQ/zh-cn_image_0000002810363872.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=17506BA3012C4545DC01D0BF0D1610304B2D6123259F585945F2C2319A456A6F)
 
 ## 场景示例
 
@@ -344,5 +344,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/zjsphwcsRPK-38FhYb8dBQ/zh-cn_image_0000002805985392.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A799A5AE10D623FF7A87B4CCE8F1ED0B83512D8898514E765051C4FCE8FF890)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/UnlrW5x9TpKmaaBAC470Cw/zh-cn_image_0000002838523769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6341468E661BFE4DF50E5A9EBE9D2BC1D17A2781B1458A8C68DE258BAB0F44F6)
 

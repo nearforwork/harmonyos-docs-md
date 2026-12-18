@@ -27,10 +27,10 @@
 
 1. 在**entry/src/main/ets/**目录下，点击 **New > Directory** 创建**backupExtension**目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/7e21Xdx4TcyGkLi9jjzRvQ/zh-cn_image_0000002806145520.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E250E828CAEB51AC65B5E7C256535A886F90B4192DD88C180038DEFE306B677)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/WuFsK3UhSp217QzqWRNqyQ/zh-cn_image_0000002838483991.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8789BA492BD56C90B23C2E330C999E8516E7E97722FAFBAF8C037F2ABA996822)
 2. 点击**entry/src/main/ets/backupExtension/**目录，点击 **New > File** 创建**BackupExtension.ets**文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lakB8DvDTjGj5iTJpntvXg/zh-cn_image_0000002834385277.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9C3F268A2B210A4F0633F5F32BB0FE2007C68102B0C70BAAE657C35ACFF150)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/jzeTpOE9TN-f_JGXugwoJQ/zh-cn_image_0000002810364064.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD68788B12DC4FE0C64D72CF43D466245F0A06A5760A109463090EA3F81848A7)
 3. 参考示例代码实现BackupExtensionAbility，应用的数据转换和迁移逻辑，请在指定位置填充实现。
 
    终端设备从HarmonyOS升级到HarmonyOS NEXT中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](#apk应用沙箱目录与备份恢复目录映射关系)。

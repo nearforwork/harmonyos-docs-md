@@ -85,7 +85,7 @@
 
   方案一、方案二示例效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/KvIHJSV-TZumNxYd7XIo3w/zh-cn_image_0000002796034236.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D348DD6C4971DB3AB721C4927D650C8C33AC12E3658A850010BBCE0FDDEBEAD7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/KvIHJSV-TZumNxYd7XIo3w/zh-cn_image_0000002796034236.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC80A770CB52A5E7BAF57B45438AC1671CD0C583BB5D0181D94DFCFC41B57DC "点击放大")
 * 方案三：如果页面使用了NavDestination，将其模式设置为DIALOG可实现背景透明的效果。
 
   ```ts
@@ -165,7 +165,7 @@
 
   方案三示例效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/RxlqOh0LSxm6pCTFXEpf_A/zh-cn_image_0000002824674261.png?HW-CC-KV=V1&HW-CC-Date=20261216T093746Z&HW-CC-Expire=31536000000&HW-CC-Sign=86DD032C033FAF1FA6AD23134EC7AF9D937E56E4106990220D87CA72C2234547 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/RxlqOh0LSxm6pCTFXEpf_A/zh-cn_image_0000002824674261.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC2131CF2CAC16C94F80CBDAF77BE253D74D9BC3BABA4A01E63A445DE680BCE "点击放大")
 
 **Q：如何实现应用页面背景色完全透明的效果？**
 

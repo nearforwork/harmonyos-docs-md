@@ -20,7 +20,7 @@ Audio Kit（音频服务）旨在提供场景化的音频播放和录制接口�
 
 开发者可以利用Audio Kit的接口，使用音频系统提供的播放、录音及音频策略管理能力，进而访问相应的音频硬件。音频架构定义了系统如何封装和管理音频硬件能力。音频架构图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/wuAmiRfkRoSy4yPh0Ipy_Q/zh-cn_image_0000002834385637.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=6203A72E4256382DFC593DAEF287ADA43128AFEA3DB2F3C1CF466B6FB0A4003C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/JQqD73TVRTqU8AxfCJevHg/zh-cn_image_0000002810364422.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A86B53409E9432E7F59CCCFE8FACE5C093836C032AF543402474F5053617B06)
 
 **Application**
 

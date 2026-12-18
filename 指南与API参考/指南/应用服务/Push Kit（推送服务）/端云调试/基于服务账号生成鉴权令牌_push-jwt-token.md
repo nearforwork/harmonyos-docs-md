@@ -16,7 +16,7 @@
 
 **示例**
 
-```json
+```http
 eyJra*****JjNjBjMXXX.
 eyJhd*****JodHRXXX.
 BRNss*****7az5oU7-Zp5g9X2WJVXXX
@@ -28,9 +28,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 1. 创建服务账号密钥文件。
 
-   在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建"服务账号密钥"凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)。
+   在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建"服务账号密钥"凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/app/hdc-credential-0000002723016406#section3554194116341)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/gU96PBnVRmOVIRowZm_MEQ/zh-cn_image_0000002805986654.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=082849D86331BCB8822533569D01496EF662D23D107BE4C89337FFCF5DE2BF0A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7q-qnjFDTFmAJKHUEHzXSw/zh-cn_image_0000002838525021.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2B6E7D92FF17DB94FC04A8B50C4421EDE1C63F8D9181ED5807177F0F82D477)
 
    您申请后的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
 
@@ -51,7 +51,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    您的应用所属项目ID查看方法：登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"，在项目列表中选择对应的项目，左侧导航栏选择"项目设置"，在该页面获取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/EXpQ9wv0RKGYeDzt9zt8iw/zh-cn_image_0000002834466337.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=053F93B5480DD8CE2C487D7D64A5192181F07EF79DA4D0E54C8257D105C69552)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Vo_-axfSSue5TjCwT2HtXw/zh-cn_image_0000002810525118.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF4E9A12020C7B8392D939180569996AC25EB429737BFA12AC37C848AECC2E5)
 3. 生成JWT Header数据。
 
    根据服务账号密钥文件中的key_id（对应示例中的kid）字段拼接以下JSON体，对JSON体进行BASE64编码。
@@ -106,7 +106,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 **示例**
 
-```json
+```http
 POST "https://push-api.cloud.huawei.com/v3/3158882***52863/messages:send"
 Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---****
 push-type:0
@@ -130,7 +130,7 @@ push-type:0
 
 1. 完成上述[开发步骤](#开发步骤)中的步骤1创建服务账号密钥文件后，从华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件（.json文件），格式如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/g96hozz0RP-ROHeG_P1CSQ/zh-cn_image_0000002806146584.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=96DA9C73A08CBE8F0228EA8F8AD0440C5159A423C1B0582C369F16DF6E3387DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XufsZRcyRlOGBhzF8TVI8w/zh-cn_image_0000002838485051.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=B50A735C42FE86EC6ACE508ACDF9C770605B681EE69B84374A8B5BE98D1CE41D)
 2. 以上json文件复制至工程中，参考如下代码进行解析（以private.json为例，本示例基于io.jsonwebtoken:jjwt 0.11.5版本开发，该库各版本API差异较大，请根据实际依赖版本自行适配）。
 
 Java：
@@ -251,7 +251,7 @@ public class JsonWebTokenFactory {
 
 Node.js：
 
-```json5
+```js
 // 依赖：npm i jsonwebtoken
 const jwt = require('jsonwebtoken');
 const fs = require('fs');

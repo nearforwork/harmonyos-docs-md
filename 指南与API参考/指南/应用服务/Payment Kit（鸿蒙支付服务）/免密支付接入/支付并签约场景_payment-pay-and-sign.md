@@ -10,13 +10,13 @@
 
 华为支付支付并签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WMjo5ER9TVycuvMN4brazQ/zh-cn_image_0000002834466293.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1DD8DF968BE58554C34C6D1E69A2CB93AF43D86A32418E4EF982874677A6DF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ijxfxgD-SUWj0HZ6a8BzyA/zh-cn_image_0000002810525074.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F7165992E8EB7E1B1D95E3AC828822D242732FF75A2C53B6827408E598994F)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 提供的支付并签约能力，可以让用户在支付完成后快速与商户建立签约代扣的关系。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KfQF7MhsSxqTQXGtkeD3Uw/zh-cn_image_0000002806146540.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE300AC9E9FFD51BB01DE7EBA677241926B1D5EAD1BFA41B4E1D7BC421064DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/_SVDJF73Q5GBke4X-2lxwQ/zh-cn_image_0000002838485007.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=1575A3B786DADA2FA85096C9EF5FE43B98CCFCE492E77361FD53FBC1A391CF23)
 
 1. 商户客户端请求商户服务端创建商品订单。
 

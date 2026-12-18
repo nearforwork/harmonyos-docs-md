@@ -64,11 +64,11 @@ HarmonyOS如何实现资源替换的静态overlay以及动态overlay？
       }
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/f1Roj8iWRDis_swjtxWg6A/zh-cn_image_0000002658870847.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD1E0F53D87463FF6C34E03BDD36F69495ED5A46C8CF5F0C660C169036F7D3D "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/f1Roj8iWRDis_swjtxWg6A/zh-cn_image_0000002658870847.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7A6A6B99F6AB64C3475F55DF882F20CEDE55708309B083915401F21EA2F29A "点击放大")
    3. 创建静态overlay资源包staticOverlay.hsp，Resource目录中也有"bg.png"文件，路径和entry相同：
       * [使用DevEco Studio创建HSP模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hsp#section79378499185)，和正常创建HSP步骤一致，不再赘述。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gd9V-V7nRM299Xu4xkubWg/zh-cn_image_0000002628791472.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=633BB8DBA838AA4869916D03836D257766434804ECD8B3EE19E833855295C46E "点击放大")
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gd9V-V7nRM299Xu4xkubWg/zh-cn_image_0000002628791472.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=E533CBA40391BBDA9363BA71C104E1E18BF1121A92BAD6C072C70211FFC89D0A "点击放大")
       * staticOverlay.hsp中module.json5配置： targetModuleName和targetPriority标签需要单独设置。
 
         targetModuleName：字符串类型，指定要overlay的应用中的目标moduleName，这里需要替换Entry的资源，所以设置为Entry的moduleName。
@@ -95,16 +95,16 @@ HarmonyOS如何实现资源替换的静态overlay以及动态overlay？
 
    4. 编译静态overlay资源包staticOverlay.hsp： 由于静态overlay需要替换实现主Entry包中的资源，所以需要注意的是，要在DevEco Studio上Run->Edit Configurations中选中entry包进行勾选"Deploy Multi Hap/Hsp Packages"选项，打包编译时会将静态资源包编译到应用HAP中：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/NgBP8jM4RluUYaeIeiPRNg/zh-cn_image_0000002658990787.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=708690AEA5F9060802F69CC01584988FE7E4C26D8C192CC6DE43DB0A59259534 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/NgBP8jM4RluUYaeIeiPRNg/zh-cn_image_0000002658990787.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=95F54E1538302AAD9A4DFB29AC89C306718D380C2BF2D7919AC1EED9161D99A2 "点击放大")
 
       执行编译后，在静态资源包这里会看到编译生成了编译产物：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/T5dmwaCfSCGb0GiClotM5w/zh-cn_image_0000002628631570.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA642764DEF27F1D3C0135A830599ACE2581ACB3A8FE0F41AF32ECB2D150663F "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/T5dmwaCfSCGb0GiClotM5w/zh-cn_image_0000002628631570.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BF13BFAF59DDB96BAF57501CF5F781DD7D29767316F11823BD78EE26DF18CB "点击放大")
    5. 最终，应用安装后的效果为： 说明
       >
       > staticOverlay包中"bg.png"资源替换了entry包中的"bg.png"，资源文件的路径、名称要和被替换包中资源文件一致。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ofVM9SCHQBuX6IkTEIvfBQ/zh-cn_image_0000002658870849.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A851B6506556197E313CFDE66DEA45793AF2F3D70A5C773F67DBB4FE4FCA2C "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ofVM9SCHQBuX6IkTEIvfBQ/zh-cn_image_0000002658870849.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C18A2AA64284F223261D9D8907DE55B499BDB04ACFF3E72B04FC4F7B3636EA5 "点击放大")
 2. 利用动态overlay机制实现资源替换：
    1. 主应用Index页面中使用Resource目录下的"bg.png"文件:
 
@@ -144,9 +144,9 @@ HarmonyOS如何实现资源替换的静态overlay以及动态overlay？
       }
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MEFvagZoQy6rQGTFf-R-Hw/zh-cn_image_0000002628791474.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AA4729F68D6A1FDC395ED7A6BDDDD0B9393416749EAD9F299E011DB0CC8B6C "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MEFvagZoQy6rQGTFf-R-Hw/zh-cn_image_0000002628791474.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B1E49152662326655DDAE5FCA7B6B504B6E260099A9056432E7DE624E5F8F2 "点击放大")
    2. 创建动态overlay资源包dynamicOverlay.hsp，Resource目录中也有"bg.png"文件，路径和entry相同：
-      * 使用DevEco Studio创建HSP，和正常创建HSP步骤一致，不再赘述。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/J1SKGqUmQoCQOByyMNuY4Q/zh-cn_image_0000002658990789.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=057803550F24D190F472C545E8C5D7FBDC24B0D8007FC0DE13353EF8BE12AFA2 "点击放大")
+      * 使用DevEco Studio创建HSP，和正常创建HSP步骤一致，不再赘述。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/J1SKGqUmQoCQOByyMNuY4Q/zh-cn_image_0000002658990789.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=56266CBAAA88C7DDFD564A224EEB416D179DB232DC2716E2FE8EEF029FE5046B "点击放大")
 
       * dynamicOverlay.hsp中module.json5配置：（动态overlay不需要配置targetModuleName和targetPriority标签）。
 
@@ -167,5 +167,5 @@ HarmonyOS如何实现资源替换的静态overlay以及动态overlay？
         ```
 
    3. 编译动态overlay资源包dynamicOverlay.hsp，和上述静态overlay资源包编译步骤一致，不再赘述。
-   4. 应用安装后，点击图标运行效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/01koVHw1TLGIjXJ11EogDA/zh-cn_image_0000002628631572.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D94C96F441FAB522A32821E984426D04401B664BD63547381186C79A441C9176 "点击放大")
+   4. 应用安装后，点击图标运行效果预览： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/01koVHw1TLGIjXJ11EogDA/zh-cn_image_0000002628631572.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F48F155920D0CB697140EA7F93F9270F95665E94DCE17658B0EC00B12E45FF8 "点击放大")
 

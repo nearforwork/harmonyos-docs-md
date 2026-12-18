@@ -41,13 +41,13 @@
 
 通过DevEco Studio的底部FaultLog模块或触发冻屏现象时DevEco Studio右下提示框直接跳转至FaultLog。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/rXv3SK2oQI6SCo-mUL4V7g/zh-cn_image_0000002835942661.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=474004CDE950453F0FF49CC8066B1AD86AEA1E19AC4939E1ED55309F35A1BC20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2vhCEOl_QbOInk-Lt24AZw/zh-cn_image_0000002838672231.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6EB250B2BD0264FAE74FEDF97086B6AD2B9E137B1073A8B9AFBC08C08E21D27)
 
 **2.查看信息分析故障类型**
 
 进入Fault Analysis页签查看Freeze type。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/IimDzxvNTFSYdvNmCYM1ow/zh-cn_image_0000002807502668.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6A988CFF9361C8A66F7E445980F8A89C73FB53B59AFDBCBDF2BA6798636D9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Cu4zAxqvRoO7DI7_oDrCDg/zh-cn_image_0000002838552217.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0498CB3305ECD4F05E8D06ADA58834608C5B67D17E8619BA951DBA2A589E51B6)
 
 * THREAD_BLOCK_6S：应用主线程冻屏超时（前台6秒，后台21秒）。
 * APP_INPUT_BLOCK：用户输入响应超时。
@@ -66,7 +66,7 @@
 
 冻屏问题的标准化排查流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/L7Ge3-XNSW24kJoYkhokvw/zh-cn_image_0000002807782660.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=834AB39885DF81B4B04126204DE72BA6EC66A939F2D4B849957EED812EF34E3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/w2ba8FvBQHObaiOtcB-2rA/zh-cn_image_0000002838672225.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF0E109A0E186B1D718114A18D4C2D61716B152B001EE567C9B8D7E9BC89421)
 
 ## 冻屏分析案例
 
@@ -95,7 +95,7 @@
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fR6iR5rgTneoJ6iF6rVQgA/zh-cn_image_0000002835662661.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A844F78BEA15C2359AFCE5CD440FD83AC9D52AEFFC590F94237B4EA28A96FFE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/eJIyK48RRxa8Oh63ZK5PtQ/zh-cn_image_0000002810392292.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA48C7217CA06895470AC52302F92DB3FAB7B178712004A3F1567C8301969174)
 
 **3. 查看** **Fault Analysis**
 
@@ -105,23 +105,23 @@ Fault Info右侧会出现Fault Analysis页签，点击Fault Analysis页签，会
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/sTaytYcMR5yfiV7A38W7mA/zh-cn_image_0000002835942663.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8494A75327E94097CB4D746FB41C5EEBD22D330CAE8433DEC22A1545BDD55161)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pFH6KPRmQgGt3Yr9t8k4JA/zh-cn_image_0000002810552300.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B52AFCF90338DB19C40BCDD691EED37FEEA10956A0E720C7B3407ADE4C470FF)
 
 **对比3秒（Warning）和6秒（Error）的堆栈**
 
 * 3秒和6秒的栈不一致：说明线程仍在执行业务代码，可能是任务过重导致主线程繁忙，需结合采样栈进一步确认。如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/pNzRnDjwQz61oCea7mdZsg/zh-cn_image_0000002807502670.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1561953888F0B78420E1B84B170F014DC496E6E9A1B322D3E459543E793811E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ifN0OOX6RAaOIzwNsxaqAQ/zh-cn_image_0000002838552215.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A53D6C0FB2FC76F6986D60A295CEE001C8E742A103AD107DCC821C04E5D5D275)
 
 **4. 分析Sampling Stack**
 
 Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色标识）。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/QAvJup22QQ-NizxvTfCZVA/zh-cn_image_0000002807782662.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3576E79B160E4931DE2448FBD51379C5AF4C5DD5001FAE095C9F2051DADEC72B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/JyChXJPETciROGLpgSLqgg/zh-cn_image_0000002838552209.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D781BF87940E46DEF0FFCC5C08C49CB3ADBB6D519AA611D0DCC6BAC9AC4BCE1)
 
 点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型。其中红色代表异常堆栈，图中异常堆栈指向业务Page，结合前面步骤3s/6s堆栈不一致的场景，此时需要定位Page中导致主线程繁忙的业务逻辑。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YFtZTn9vRMms7mkR-a4rZQ/zh-cn_image_0000002835662663.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E6D7099BBA8D4528F378D8296646ACC823846ACED44B478A2135EFB27DBA1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/SzIuuLPXR9WuB2c3NMmOjQ/zh-cn_image_0000002838672239.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74F88CD5800B87A44C0B9D0AFE8F61A9CA1429A4E9FE796384B5B24BD8DC2B0)
 
 开发者检查对应业务代码后，可发现两处导致主线程繁忙的严重问题。
 
@@ -131,9 +131,9 @@ Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/b1q4_bIGTbOWf-j9vdhMcg/zh-cn_image_0000002835942665.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=632B4DAB1098048F038F6543AE9D148BA987D482DDF83CFA0F8586D09008C8E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/fZiwV43nSxSu8NURZ5Ohqw/zh-cn_image_0000002810552298.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=85911F4A12AF6E978F3F6DD2B11E722217D605FDC1079031CE689C0656377C32)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/4DrzQtQlSCSLtyv1uLuUsA/zh-cn_image_0000002807502672.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6CA1E8FD26E075DF4AD32A34B89918557FACBB4B4C5C0F28FA6607A96E30855)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/FSBNM4drTFyZuysKF2G12w/zh-cn_image_0000002810392288.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D999019082F8EB917638FE5A886D6E05261B601BC7E9C8E5F3127722157EE364)
 
 ### 优化修复
 
@@ -145,7 +145,7 @@ Sampling Stack页签展示应用堆栈（绿色标识）和系统堆栈（蓝色
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/K4PXaIxsQ_e2nboADZ7dgw/zh-cn_image_0000002807782664.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A9747253341FFC99BACA61E1DFEA750C2B9819871B9CCAC4FAEFD483CB892E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/0vJBSYzFTZ-SKPjBAcCRXw/zh-cn_image_0000002838552225.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACE14E869E6D62240BF337C27769A7B8378A645A940A9040EAC7A44DE41A808)
 
 ## 常见修复建议
 

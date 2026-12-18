@@ -64,7 +64,7 @@ struct WebComponent {
 
   **图1** 资源文件路径
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kLqyxnwuT962ldVdyqFqaQ/zh-cn_image_0000002805985532.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25F9DFDD2240C6782D9D4976EB1CE2A3EDFAB9455379833D49FBA8149AEA7FF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/3Fog-L30QB2YtctHSHZxiw/zh-cn_image_0000002838523907.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CAC8C2E300526281C65788DAC1E380455EF755D7E3C0364D3FF58BA19A61831)
 * 应用侧代码。
 
   ```TypeScript

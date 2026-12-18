@@ -78,8 +78,8 @@
 串口通信主要接口如下表所示。
 
 |接口名|描述|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[SerialPort.getSerialPortList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialgetserialportlist)(): Promise<[SerialPort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialport)[]>|查询串口设备列表，返回[SerialPort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialport)对象数组。使用Promise异步回调。|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[serial.getSerialPortList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialgetserialportlist)(): Promise<[SerialPort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialport)[]>|查询串口设备列表，返回[SerialPort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialport)对象数组。使用Promise异步回调。|
 |[SerialPort.open](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#open)(config?: [SerialConfigs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#serialconfigs)): Promise<void>|打开串口设备。首次打开时系统会弹窗请求用户授权访问目标串口，用户拒绝则抛出35700007错误码。授权在USB虚拟串口拔出、系统切换用户、整机重启后失效，需重新授权。使用Promise异步回调。|
 |[SerialPort.close](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#close)(): Promise<void>|关闭串口设备。使用Promise异步回调。|
 |[SerialPort.write](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-busmanager-serial#write)(data: Uint8Array, timeout?: number): Promise<number>|向串口设备发送数据，每次发送数据长度范围：(0, 4096]。使用Promise异步回调。|
@@ -313,7 +313,7 @@
    }
    ```
 
-9. 注销数据接收回调和关闭串口设备。
+9. 关闭串口设备。
 
    ```TypeScript
    try {

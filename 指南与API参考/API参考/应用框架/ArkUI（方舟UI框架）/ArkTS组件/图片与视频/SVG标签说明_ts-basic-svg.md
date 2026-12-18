@@ -118,7 +118,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/IzAZRJn0S6W8swsztctq8g/zh-cn_image_0000002834467201.png?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB035AF7C2D23BB1CA800F4B9861E7698D3025E114BD3530A8FBC2E8654F30A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/mRbOJbSsT7-jpP0SUBQA3A/zh-cn_image_0000002810525970.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4CD3E449ABA10A60E5B4CA02E8EBA559AFEC38CEA67CF2A0EEA414D021F104)
 
 ## 图形效果
 

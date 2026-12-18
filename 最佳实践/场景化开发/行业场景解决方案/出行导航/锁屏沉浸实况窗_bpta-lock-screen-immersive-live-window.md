@@ -4,9 +4,9 @@
 
 在实际应用开发中，实时信息的高效呈现始终是提升用户体验的关键。实况窗作为高效的交互组件，有助于用户聚焦并迅速查看、处理任务，具备时段性、时效性、变化性的特征。锁屏沉浸实况窗能够详细展示应用的实时活动状态，将重要信息呈现在锁屏界面上，使用户一目了然，无需解锁屏幕进入应用即可获取最新的活动状态，尤其适合于实时性要求高，需要用户及时了解状态的场景，如动态显示网约车位置的出行打车场景、实时更新外卖进度的即时配送场景、以及在锁屏界面呈现电子登机牌的航班场景等。通过[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)协助开发者快速集成实况窗功能，能轻松实现锁屏沉浸式的展示效果。
 
-**图1**用户获取实时信息界面
+**图1** 用户获取实时信息界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/NnXoXCenQV21OYKLwvEPtw/zh-cn_image_0000002807108294.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7946E947015CA055AE82B155DFC59EC933710EAD87ABD506CCC0B68536A9267B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/in3DxtQfQFWHz7kPXJ2lng/zh-cn_image_0000002811006836.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EB630D6F74FA7A49B73AF1B458C1D938E4F9BF87D87805DC5639D6DFEEE3F2)
 
 当用户退出主界面操作后，可通过下拉通知栏或点击胶囊态实况窗快速获取导航概要；当设备进入锁屏状态时，将进一步展示沉浸式锁屏实况窗界面。这种设计可实现实时获取当前信息，既保证了核心业务流的持续可视化，又实现了用户注意力资源的智能分配。
 
@@ -14,9 +14,9 @@
 
 ### 开发准备
 
-**图2**在锁屏页面点击实况窗打开锁屏沉浸实况窗
+**图2** 在锁屏页面点击实况窗打开锁屏沉浸实况窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/OzjVfH4lQ8yhEHMf3j2Aow/zh-cn_image_0000002807108296.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5246EE0BF78B6398CEC1EF45DF6E4243778D85E0925130407A8805B573883FA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/G81sPv5FSGqM4y_pa3dhLw/zh-cn_image_0000002839126731.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EF395AF3A0B21AADBE4702647B683CC5F4AE33FB978BC93DD9E87A95655419)
 
 锁屏沉浸实况窗的创建依赖于实况窗功能，用户需要点击实况窗展开完整锁屏沉浸实况窗卡片。因此创建锁屏沉浸实况窗的应用需要申请实况窗权限和锁屏沉浸实况窗权限，详情请参考Live View Kit（实况窗服务）的[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-preparations)。
 
@@ -24,27 +24,33 @@
 
 锁屏沉浸实况窗的核心功能在于实时展示关键信息和动态数据。通过高效实时更新机制，确保界面内容与最新状态即时同步，使用户能够随时获取最新资讯。这一功能不仅帮助用户高效掌握重要信息，还提升了应用的可信度和用户体验。在典型应用场景中，车道级导航可以即时更新车辆所在车道和导航信息，音乐应用则可通过更新歌曲信息和封面来提供当前播放的歌曲详情。
 
-**图3**车道级导航锁屏沉浸实况窗
+**图3** 车道级导航锁屏沉浸实况窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/xkJ8nuuHSX6HBl8dKce-xw/zh-cn_image_0000002835548023.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9726CDBE0BD4468F6E941E0A27F78F998A6A89DBD8628B5A528ACA33AB419F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/9ZvjnOLwSpeobGIc1bN8PA/zh-cn_image_0000002811166822.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B153EE1525F498EDDC73F3392D5669EB7E9AD84B390FEBFE29BA1832B9B8C112)
 
 由于锁屏状态的特殊性，锁屏沉浸实况窗通常为被动更新，因此需要有合理的更新策略。以车道级导航为例，当用户的车辆所在车道发生变化时，应更新车道信息，并定期更新导航信息，以保持锁屏沉浸实况窗内容的新鲜感和实时性，确保用户能够持续获取信息并合理分配注意力资源。
 
 ## 实现原理
 
-**图** **4 锁屏沉浸实况窗架构图**
+**图4** 锁屏沉浸实况窗架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/9SCXFzOxQz-J-OyVYAhm-w/zh-cn_image_0000002835548027.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E73EC0C35185651280885CC020E823E1C8080541EFC636E90FA4F8079FEA08 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/xhlcda2bTTm4lOBxQ6GUYw/zh-cn_image_0000002839206743.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3F371D9653C3B28305DDBB6FD8FA0EE6EE39429B2FF52642C71CAA0FE86E13)
 
 锁屏沉浸实况窗的创建和更新依赖于[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)，具体流程如下：
 
 1. 应用主进程创建实况窗：应用主进程通过调用[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)创建实况窗。
+
 2. 关联实况窗和锁屏沉浸实况窗：在创建实况窗时，需在参数中传入[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)名称，以便将实况窗与锁屏沉浸实况窗关联。此步骤需调用[Live View Kit（实况窗服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/live-view-kit-guide)中的liveViewManager模块实现，具体实现方法请参阅[开发实况窗场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-scenes)。
+
 3. 应用主进程接收数据：应用主进程通过后台长时任务接收来自数据源的数据。
+
 4. 应用主进程发布公共事件传递数据源数据。
+
 5. 锁屏沉浸实况窗更新页面：
-   1. 锁屏沉浸实况窗订阅相应的公共事件，接收数据源的数据；
-   2. 锁屏沉浸实况窗检测到数据更新后，进行页面的更新。
+
+   5.1 锁屏沉浸实况窗订阅相应的公共事件，接收数据源的数据；
+
+   5.2 锁屏沉浸实况窗检测到数据更新后，进行页面的更新。
 
 ## 锁屏沉浸实况窗创建
 
@@ -58,7 +64,7 @@
 
 1. 将[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)的名称写入创建实况窗时创建的liveView对象中。
 
-   ```typescript
+   ```TypeScript
    import { liveViewManager } from '@kit.LiveViewKit';
    // ...
        // Construct live window request body.
@@ -92,7 +98,7 @@
 
 2. 在应用module.json5中配置[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)的名称。
 
-   ```typescript
+   ```JSON5
    "extensionAbilities": [
      {
        // Keep it consistent with LiveViewLockScreenExtensionAbility name in live view instance
@@ -107,7 +113,7 @@
 
 3. 在[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)的[onSessionCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiextensionability#onsessioncreate)方法中完成锁屏沉浸实况窗页面的创建。
 
-   ```typescript
+   ```TypeScript
    // Core logic when creating UI session.
    onSessionCreate(_want: Want, session: UIExtensionContentSession): void {
      // ...
@@ -126,21 +132,24 @@
 
 在通过[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)生命周期回调创建锁屏沉浸实况窗后，为了满足用户及时获取信息更新的需求，该实况窗需要实时更新。本章节将介绍如何实现锁屏沉浸实况窗的数据实时更新。
 
-**图5**锁屏沉浸实况窗实时更新
+**图5** 锁屏沉浸实况窗实时更新
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/-uod9KLYSHW-nMJrdkMqnQ/zh-cn_image_0000002835548025.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB85F895D1802E612DC3DE6938434C95F252D7CCBBBCBFD82676769BE2FF2740 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/1hLzvtXZRNy9OThOQlX8ZA/zh-cn_image_0000002811006838.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=25C51A9341B483059CC5E7687AC9081EFEBF7C1BE61499272ED2469EC1B0E7FE)
 
 ### 开发步骤
 
 沉浸式实况窗进程与应用主进程之间的数据通信需根据不同场景兼顾实时性和初始化需求。以下是不同场景下的推荐方案：
 
 1. 公共事件方案（适用于多数场景）：通过注册公共事件和监听公共事件的方式，实现锁屏沉浸实况窗进程与应用主进程间的数据通信。
+
    * 优点：实现简单，支持跨进程广播通信。
    * 缺点：无法获取初始数据。
 2. liveViewLockScreenAbilityParameters参数方案（适用于有初始化需求的场景）：将数据携带在liveview对象的liveViewLockScreenAbilityParameters中，锁屏沉浸实况窗启动时可通过want直接获取。
+
    * 优点：启动时可立即获取初始数据。
    * 缺点：数据不可更新，更新需重启锁屏沉浸实况窗，可能导致闪屏。
 3. 文件共享方案（适用于大数据传输场景，谨慎使用）：应用主进程将数据保存至沙箱文件中，在沉浸实况进程中监听文件内容变动以获取数据。
+
    * 优点：适合大数据量传输，可持久化存储。
    * 缺点：读写文件效率较低，锁屏沉浸实况窗进程无法直接获取沙箱路径，需由应用主进程通过其他方式传入沙箱路径。
 
@@ -148,14 +157,15 @@
 
 如果开发者对锁屏沉浸实况窗的初始数据有特殊要求，可以结合使用liveViewLockScreenAbilityParameters参数方案和公共事件方案：使用liveViewLockScreenAbilityParameters参数传入初始数据，通过注册和监听公共事件的方式进行后续数据更新。下文将以公共事件方案为例，介绍如何实现锁屏沉浸式实况窗的实时更新。
 
-**图6**锁屏沉浸实况窗实时更新时序图
+**图6** 锁屏沉浸实况窗实时更新时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/SuDr7vz6RxiGnpU6gsJeeA/zh-cn_image_0000002807108298.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=723AC265DA107A1E7EB3B050C8915E2054B3C5F365C8D038E19E44A75C04E13F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/E_6rkmtxRTqXAd3mTysn_g/zh-cn_image_0000002839126733.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACAC39D2F464E962E30DA89D09E236EF410579A29FC77E6FCF6754BA00B68E0)
 
 1. 申请后台长时任务，确保在后台能够发布公共事件以传递更新数据。
+
    * 在申请后台长时任务之前，需确认应用已在module.json5中声明后台运行权限。
 
-     ```typescript
+     ```JSON5
      "requestPermissions": [
        {
          "name": "ohos.permission.KEEP_BACKGROUND_RUNNING",
@@ -172,7 +182,7 @@
 
    * 应用创建长时任务，并声明长时任务类型。
 
-     ```typescript
+     ```TypeScript
      import { backgroundTaskManager } from '@kit.BackgroundTasksKit';
      // ...
        // Internal method to manage background tasks
@@ -218,9 +228,11 @@
        }
      ```
 
-2. 发布公共事件传递更新数据到锁屏沉浸实况窗。 应用在主页面中通过[commonEventManager.publish()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagerpublish)接口发布公共事件'live_view_lock_screen'，并在[CommonEventPublishData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-commonevent-commoneventpublishdata)的parameters属性中附带锁屏沉浸实况窗的创建和更新数据。
+2. 发布公共事件传递更新数据到锁屏沉浸实况窗。
 
-   ```typescript
+   应用在主页面中通过[commonEventManager.publish()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagerpublish)接口发布公共事件'live_view_lock_screen'，并在[CommonEventPublishData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-commonevent-commoneventpublishdata)的parameters属性中附带锁屏沉浸实况窗的创建和更新数据。
+
+   ```TypeScript
    import { BusinessError, commonEventManager } from '@kit.BasicServicesKit';
    // ...
                // Prepare common event data
@@ -242,9 +254,11 @@
                });
    ```
 
-3. 订阅公共事件更新锁屏沉浸实况窗。 锁屏沉浸实况窗进程在[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)中，使用[commonEventManager.createSubscriber()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagercreatesubscriber)接口创建主页面创建的公共事件'live_view_lock_screen'的订阅者，通过[[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)将主页面传递的数据传入LockScreenPage.ets，以实现锁屏沉浸实况窗的创建和更新。
+3. 订阅公共事件更新锁屏沉浸实况窗。
 
-   ```typescript
+   锁屏沉浸实况窗进程在[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)中，使用[commonEventManager.createSubscriber()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagercreatesubscriber)接口创建主页面创建的公共事件'live_view_lock_screen'的订阅者，通过[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)将主页面传递的数据传入LockScreenPage.ets，以实现锁屏沉浸实况窗的创建和更新。
+
+   ```TypeScript
    import { BusinessError, commonEventManager } from '@kit.BasicServicesKit';
    // ...
 
@@ -293,7 +307,7 @@
 
 1. 停止数据源接收：关闭数据输入通道，停止数据采集。本开发实践为结束定时器任务，停止更新车道数据。
 
-   ```typescript
+   ```TypeScript
    // Clear periodic updates
    if (this.updateInterval !== undefined) {
      clearInterval(this.updateInterval);
@@ -304,7 +318,7 @@
 
 2. 结束界面更新：停止实况窗和沉浸实况窗的内容更新与展示。
 
-   ```typescript
+   ```TypeScript
    // Close live view.
    public async closeLiveView() {
      // Ensure that the sequence is greater than the current live window page.
@@ -324,7 +338,7 @@
 
 3. 清理后台任务：结束关联的后台长时运行任务。
 
-   ```typescript
+   ```TypeScript
    // Stop background tasks
    try {
      if (canIUse('SystemCapability.ResourceSchedule.BackgroundTaskManager.ContinuousTask')) {
@@ -345,19 +359,19 @@
 
 ### 场景描述
 
-**图7**手机折叠态和展开态锁屏沉浸实况窗对比图
+**图7** 手机折叠态和展开态锁屏沉浸实况窗对比图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Jy2B3jhfTn2OTx5gba-Llw/zh-cn_image_0000002835388047.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C142F73029E1EF08FE31A4747241C2EF3E337F4B4BB60B6C9417641B5F02A9E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lLjlpqAoTcOINmV0l49xag/zh-cn_image_0000002811166824.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8E4D44FC4F9B6D55326E9D30A52AC495150A6B3BA96884E64159099B715DF7)
 
-为了适配不同尺寸的实况卡片和多样化的设备形态，沉浸式实况展示应采用自适应的多断点布局方案，以确保在各种产品上能够实现自适应布局。可以参考[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)。
+为了适配不同尺寸的实况卡片和多样化的设备形态，沉浸式实况展示应采用自适应的多断点布局方案，以确保在各种产品上能够实现自适应布局。可以参考[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#断点)。
 
-锁屏沉浸实况窗在不同设备形态上的布局存在差异，主要体现在手机折叠态与展开态两种显示模式中。在手机展开状态下，锁屏沉浸实况窗的高宽比会减少，页面变得更宽。然而，无论是在哪种形态下，横断点都属于sm断点（[断点的定义](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section186821126131515)），因此需要使用基于高宽比的纵断点进行区分，以实现多适配。
+锁屏沉浸实况窗在不同设备形态上的布局存在差异，主要体现在手机折叠态与展开态两种显示模式中。在手机展开状态下，锁屏沉浸实况窗的高宽比会减少，页面变得更宽。然而，无论是在哪种形态下，横断点都属于sm断点（[断点的定义](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#断点的定义)），因此需要使用基于高宽比的纵断点进行区分，以实现多适配。
 
 ### 开发步骤
 
 1. 在[LiveViewLockScreenExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-lock-screen-ability)中注册页面布局变化的监听器。
 
-   ```typescript
+   ```TypeScript
    import { AbilityConstant, UIExtensionContentSession, Want } from '@kit.AbilityKit';
    import { display, window } from '@kit.ArkUI';
    // ...
@@ -375,7 +389,7 @@
 
 2. 当检测到锁屏沉浸实况窗布局发生变化时，触发纵向断点的重新计算。
 
-   ```typescript
+   ```TypeScript
    import { display, window } from '@kit.ArkUI';
    // ...
      // Distinguish page layout using vertical breakpoints.
@@ -404,9 +418,9 @@
      }
    ```
 
-3. 在 LockScreenPage中采用纵向断点监听机制，根据窗口大小动态切换布局样式。
+3. 在LockScreenPage中采用纵向断点监听机制，根据窗口大小动态切换布局样式。
 
-   ```typescript
+   ```TypeScript
    @StorageLink('verticalBreakpoint') verticalBreakpoint: string = Constants.BREAK_POINT_SM;
    @StorageProp('laneData') laneData: LaneData | undefined = undefined;
 
@@ -448,7 +462,7 @@
 
 当应用接入锁屏沉浸实况窗后，因需实时更新锁屏沉浸实况窗页面，可能会导致功耗上升。其优化策略是采用智能后台更新机制，仅在应用进入后台时触发实况窗的刷新及数据同步。可使用[appManager.getRunningProcessInformation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-appmanager#appmanagergetrunningprocessinformation)接口来获取当前应用运行进程的相关信息，并通过返回的[ProcessInformation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-processinformation)模块中的state来判断当前进程的运行状态。
 
-```typescript
+```TypeScript
 // Set up periodic state checking
 this.updateInterval = setInterval(() => {
   // Monitor application state changes

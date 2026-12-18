@@ -6,17 +6,17 @@
 
 * 场景一：系统服务在应用安装期间预加载数据成功
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/YY5X2R-jTkaDnsAypwIOGA/zh-cn_image_0000002834386073.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FEB8AC588D09B7095F8B85B43B3CB0E53794AC9E70EAAADA11ACA1D3E91E50E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Kv3u4GbPSFyAsbwUFRpsqA/zh-cn_image_0000002810364854.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=C611E07DC22362F74F0ADD4C1F2BA1E9A00ADBA2D9D0E878A9709601B8E2C0CC)
 
   预加载数据成功时日志会提示：http onSuccess code: 200，并且提示预加载的数据大小：get rsp data, len 47（单位为字节）。
 * 场景二：应用调用getPrefetchResult接口获取预加载数据成功
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/yNeeJqivQrylAWyQDx7Scw/zh-cn_image_0000002805986386.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=048DC3B13A2DAF5620E878098F8441303B3448D15625F1959C8DB6699528A3C7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/T7oeVRyiToq4NZEZin7-JQ/zh-cn_image_0000002838524751.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1A9E6CD373171A3A455A6DCD1AEA1F64B730C29287EF6243134FE6815CF94A)
 
   数据获取成功时，无Error级别日志，会提示OnGetPreloadCache: end status:0。
 * 场景三：应用调用getPrefetchResult接口获取预加载数据失败
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/e7dWJp_nTjGi1jtKs1_KLQ/zh-cn_image_0000002834466067.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA2C1E7C5964235932C512E44EF5D3F7E9DEA962581991042FE68DBDEB62B0C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ISQx2oKMTiaCpL_UWd43ZQ/zh-cn_image_0000002810524850.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E7AAB3FE8197C5995A5D79DB1D99497B0397E5B75C579CDDCF132506E8C985A)
 
   **问题现象**
 

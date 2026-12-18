@@ -4,11 +4,11 @@
 
 启动预览后，预览窗口白屏，并显示错误信息："Preview failed. View details in the PreviewerLog window."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/5dBZc2BlS1eadP2hQizpxQ/zh-cn_image_0000002654837767.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AAF8DB381FA42CBCA995C5F888E47C03AD3E5B906F64EB0244AF212EEE8F9FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/5dBZc2BlS1eadP2hQizpxQ/zh-cn_image_0000002654837767.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD02EF76ED3B6A4075F456CF671B3081B4A4C00B49B23184FD1CB5AC60EA2A6 "点击放大")
 
 此时下方PreviewLog窗口出现告警信息："There are properties not initialized."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TsvrnLXeSvGhFHVJ20qgNg/zh-cn_image_0000002624478456.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE198C2B0926768660B576299D4633B48A28B8C7206B2E989B2A416FE3E3E147)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TsvrnLXeSvGhFHVJ20qgNg/zh-cn_image_0000002624478456.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=593B1C93135D432DBAFF6EC1422F40B972E567C26F67106292983AD676A78309)
 
 **解决措施**
 

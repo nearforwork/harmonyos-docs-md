@@ -21,7 +21,7 @@
 
 **图 1** Native侧跨HAR/HSP模块调用原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/kk359WYqRpen5DzQaQqDAw/zh-cn_image_0000002806144396.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B64FAA82E5EF3DF860250F060612AB2CC2E35F0F72AC2959AC69B4DC4299B488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/u1CIYecvS32nH0M5QtWCTQ/zh-cn_image_0000002810522930.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=18719A00E211EE4809E1F8419D6DBC2B56CB707C05DA8A67F78AAF345A4059C4)
 
 ## Native侧跨HAR/HSP模块调用Native方法
 
@@ -29,7 +29,7 @@
 
 **图 2** Native侧跨HAR/HSP模块调用Native方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/JbMRT2I3RQapwg27BWckAQ/zh-cn_image_0000002834384155.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFE21636E3E04E68AE0299F85B5B12209E78E1ED71B695AF270E37273737017)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Lbz5tA3QQs2yGsEzWEcoNQ/zh-cn_image_0000002838482865.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=E123AFBB0465D54437EFBBC50BA613C57F931410C40F4D0CA603ABAA4823F654)
 
 ### 开发流程
 
@@ -161,7 +161,7 @@ Native侧跨HAR/HSP模块调用Native方法时，需要实现Module1（HAP）的
 
 **图 3** Native侧调用HAR模块的Native方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/JROMC8U6Qf29KeBWLnVQFw/zh-cn_image_0000002805984464.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE4D76F6EA6D875054A7401016EBFEBE6BCEFD2F8CF27DAABC3E46210D798B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/JqsaekYhQEaHoViICVRkGg/zh-cn_image_0000002810362938.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2879D86EB4118D3073C318CC12FAAAEC376361F1D23C491208552F6EFC29BFAF)
 
 ## Native侧跨HAR/HSP模块调用ArkTS方法
 
@@ -169,7 +169,7 @@ Native侧跨HAR/HSP模块调用Native方法时，需要实现Module1（HAP）的
 
 **图 4** Native侧跨HAR/HSP模块调用ArkTS方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/areIC7FBTDeXp76aiLZohQ/zh-cn_image_0000002834464151.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6F94A25AC252554B604556EFD7668EC895AB288B2F31B4A5C67C4596033F66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rPLhzCUbRp6WFhKK4VySdQ/zh-cn_image_0000002838522837.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D9DF685D67FABC69A46958907C0C64454FEC01567DDE7934B3766E7DBB240A)
 
 ### 开发流程
 
@@ -311,7 +311,7 @@ Native侧跨HAR/HSP模块调用ArkTS方法具体实现方法如下所示。
 
 **图 5** Native侧调用HAR模块的ArkTS方法
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/pZKgY9f8QnO6gVupf7T_jA/zh-cn_image_0000002806144398.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A8B3D193E1B3C1FE5F4F3950218517CD31E2FE45D731DC3977BDB238EF2002F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SgsqNsvKQBSmyXBsLtTXpw/zh-cn_image_0000002810522932.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB418B845FDF1B61602925B3829E1311525E0FFC57957323B536E30D51FB8C90)
 
 ## 示例代码
 

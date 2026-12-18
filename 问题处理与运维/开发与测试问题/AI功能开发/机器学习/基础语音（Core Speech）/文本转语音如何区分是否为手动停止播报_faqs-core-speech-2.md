@@ -10,9 +10,9 @@
 * [SpeakListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hms-ai-texttospeech#speaklistener)：合成及播报的回调对象，通过此对象可返回合成及播报过程的相关状态，例如开始合成及播报、合成完成、播报完成、停止播报完成等。
 * <'queueMode', number>播报模式：0：排队模式播报；1：抢占模式播报。
 * onComplete回调触发有2种情况，回调结果[CompleteResponse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hms-ai-texttospeech#completeresponse)中type为0表示合成结束，type为1表示播报结束，两者的回调时序并不固定。而onStop回调必然会在播报结束（type为1）的onComplete回调之后触发，即当调用stop接口时，可能会出现两种回调时序：
-  * 调用stop前语音已经合成结束： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Fs7YunoKSRC6_McWrUZZGg/zh-cn_image_0000002658914049.png?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A50C3E803649602AABF1A058A4DC45A2295B9E59A030C1037F6A614C51AF3B "点击放大")
+  * 调用stop前语音已经合成结束： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Fs7YunoKSRC6_McWrUZZGg/zh-cn_image_0000002658914049.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7C16E3240A4D9682B84A90AB3860FA133797F7E3AB7B404F14DE561ACF77A9 "点击放大")
 
-  * 调用stop前语音还未合成完毕： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/koiSTm-VSU6Dz0fM0A1nbA/zh-cn_image_0000002658794099.png?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBB32712D80A44FF24B2009190173AD7CC26F792BE290A970CC340F86FC671B "点击放大")
+  * 调用stop前语音还未合成完毕： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/koiSTm-VSU6Dz0fM0A1nbA/zh-cn_image_0000002658794099.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=550BE3247A1FCC9A863AC899E5C0569A742F7A67CFB3D712982F36A016C84F26 "点击放大")
 
 ## 解决方案
 

@@ -5,9 +5,9 @@
 该接口定义了支持数组连接操作的对象，并继承了ISendable接口，使其兼具高效数组拼接和跨线程传递能力。
 > 说明
 >
-> 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+> * 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 >
-> 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+> * 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 文档中存在泛型的使用，涉及以下泛型标记符：
 
@@ -55,7 +55,7 @@ readonly [index: number]: T
 |:-|:--------------------|
 |T|ConcatArray给定的元素数据类型。|
 
-**错误码**：
+**错误码：**
 
 以下错误码详细介绍请参考[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 

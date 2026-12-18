@@ -6,11 +6,11 @@
 
 基于AVScreenCapture录制音频实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/5Vov1j_tTrixHgErV7xlWw/zh-cn_image_0000002835387097.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC4AC19A8246D1A65D1EAC632D4C6FFB73AF03A15F91C4A130F408D62942B43 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LnBmpCe1R3SNHdhImAjvzg/zh-cn_image_0000002838725313.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C6105F7AC5AA27FDF6D17813432A37E8F06BD1D7E7851A1AC814C38CEF9FF4)
 
 本文的主要内容如下：
 
-[基础录制](#section20569101215108)：介绍在C/C++侧基于AVScreenCapture录制音频，包括开始录制、结束录制。
+[基础录制](#基础录制)：介绍在C/C++侧基于AVScreenCapture录制音频，包括开始录制、结束录制。
 
 ## 基础录制
 
@@ -22,7 +22,7 @@
 
 1.在CMake脚本中链接动态库libnative_avscreen_capture.so、libnative_media_core.so等。
 
-```screen
+```CPP
 target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so libjsvm.so libhilog_ndk.z.so libnative_avscreen_capture.so libuv.so libnative_media_core.so)
 ```
 
@@ -36,7 +36,7 @@ target_link_libraries(entry PUBLIC libace_napi.z.so libace_ndk.z.so libjsvm.so l
 
 * 设置音频相关参数[OH_AudioInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-audioinfo)，包括音频采集信息[OH_AudioCaptureInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-audiocaptureinfo)、音频编码信息[OH_AudioEncInfo](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-audioencinfo)。
 
-```cpp
+```CPP
 // Configuration parameters
 void AVScreenCapture::SetConfig(OH_AVScreenCaptureConfig &config) {
     OH_RecorderInfo recorderInfo;
@@ -70,9 +70,10 @@ void AVScreenCapture::SetConfig(OH_AVScreenCaptureConfig &config) {
 3.启动音频录制。
 
 * 在调用[OH_AVScreenCapture_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_create)创建录制对象后，通过环境配置[OH_AVScreenCaptureConfig](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/capi-avscreencapture-oh-avscreencaptureconfig)初始化该对象。
+
 * 然后，调用[OH_AVScreenCapture_StartScreenRecording()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avscreen-capture-h#oh_avscreencapture_startscreenrecording)启动音频录制。
 
-```cpp
+```CPP
 OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StartScreenCaptureToFile(int32_t outputFd) {
     if (avScreenCapture != nullptr) {
         StopScreenCaptureRecording(avScreenCapture);
@@ -111,7 +112,7 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StartScreenCaptureToFile(int32_t ou
 
 4.停止音频录制。
 
-```cpp
+```CPP
 OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StopScreenCaptureToFile() {
     OH_AVSCREEN_CAPTURE_ErrCode result = AV_SCREEN_CAPTURE_ERR_OPERATE_NOT_PERMIT;
 
@@ -131,7 +132,7 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StopScreenCaptureToFile() {
         } else {
             OH_LOG_INFO(LOG_APP, "AVScreenCapture OH_AVScreenCapture_Release success");
         }
-        isRunning = false;
+        isRunning = ialse;
         avScreenCapture = nullptr;
     }
     return result;
@@ -140,13 +141,13 @@ OH_AVSCREEN_CAPTURE_ErrCode AVScreenCapture::StopScreenCaptureToFile() {
 
 5.释放音频录制资源。
 
-```cpp
+```CPP
 void AVScreenCapture::ReleaseAVScreenCapture(struct OH_AVScreenCapture *capture) {
     StopScreenCaptureRecording(capture);
     if (capture != nullptr) {
         OH_LOG_INFO(LOG_APP, "AVScreenCapture ScreenCapture ReleaseSCInstanceWorker S");
         OH_AVScreenCapture_Release(capture);
-        isRunning = false;
+        isRunning = ialse;
         avScreenCapture = nullptr;
     }
 }

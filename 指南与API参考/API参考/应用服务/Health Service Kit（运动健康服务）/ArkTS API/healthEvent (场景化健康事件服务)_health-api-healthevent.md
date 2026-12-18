@@ -178,8 +178,8 @@ onEvent(eventList: HealthEvent[], option?: SubscribeOptions): Promise<void>
 以下错误码的详细介绍请参见[运动健康服务ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 
 |错误码ID|错误信息|
-|:---------------------------------------------------------------------------------------------------------------------------------|:------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed.|
+|:---------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#health-service-kit调用失败返回201)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1009100001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009100001-不支持的事件类型)|Unsupported event types.|
 |[1009104999](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice#section1009104999-通用错误码)|System internal error.|
 

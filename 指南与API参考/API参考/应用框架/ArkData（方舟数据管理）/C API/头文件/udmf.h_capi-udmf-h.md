@@ -2153,8 +2153,8 @@ int OH_Udmf_SetUnifiedData(Udmf_Intention intention, OH_UdmfData* unifiedData, c
 |:------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------|
 |[Udmf_Intention](#udmf_intention) intention|表示数据通路类型[Udmf_Intention](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-h#udmf_intention)。|
 |[OH_UdmfData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfdata)* unifiedData|表示统一数据对象[OH_UdmfData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfdata)数据。|
-|char* key|表示成功将数据设置到数据库后对应数据的唯一标识符。|
-|unsigned int keyLen|表示唯一标识符参数的空间大小，内存大小不小于512字节。|
+|char* key|表示成功将数据设置到数据库后对应数据的唯一标识符，内存大小不小于[UDMF_KEY_BUFFER_LEN](#宏定义)。|
+|unsigned int keyLen|表示唯一标识符参数的空间大小。|
 
 **返回：**
 
@@ -2499,9 +2499,9 @@ int OH_UdmfProperty_SetAuthPermission(OH_UdmfProperty* pThis, uint32_t authPolic
 **参数：**
 
 |参数项|描述|
-|:--------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OH_UdmfProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfproperty)* pThis|表示指向[OH_UdmfProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfproperty)实例的指针。 说明：此授权策略仅在拖拽场景下生效，其他场景不生效。|
-|uint32_t authPolicy|表示拖拽场景下的URI授权策略，默认值READ+WRITE+PERSIST，只对单次数据生效，优先级较低。具体策略见[Udmf_AuthPermission](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-uds-h#udmf_authpermission)。|
+|:--------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[OH_UdmfProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfproperty)* pThis|表示指向[OH_UdmfProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmfproperty)实例的指针。|
+|uint32_t authPolicy|表示拖拽场景下的URI授权策略（此授权策略仅在拖拽场景下生效，其他场景不生效），默认值READ+WRITE+PERSIST，只对单次数据生效，优先级较低。具体策略见[Udmf_AuthPermission](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-uds-h#udmf_authpermission)。|
 
 **返回：**
 
@@ -2530,8 +2530,8 @@ OH_UDMF_Summary *OH_UDMF_CreateSummary(void)
 **返回：**
 
 |类型|说明|
-|:-------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary)|如果操作成功，返回一个指向[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary)实例的指针，否则返回nullptr。调用者拥有该实例的所有权。|
+|:---------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary) *|如果操作成功，返回一个指向[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary)实例的指针，否则返回nullptr。调用者拥有该实例的所有权。|
 
 **参考：**
 
@@ -2585,7 +2585,7 @@ int OH_UDMF_GetSummaryOverviewTypes(const OH_UDMF_Summary *summary, const char *
 |:----------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------|
 |const [OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary) *summary|[入参]表示指向数据摘要[OH_UDMF_Summary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-udmf-oh-udmf-summary)实例的指针。该指针不能为NULL。|
 |const char *const **types|[出参]表示数据类型的输出数组。每个元素都是非空的、以'\0'结尾的UTF-8字符串。|
-|int64_t *count|[出参]表示输出数组中的数据类型的数量。summary为空时，count为0。|
+|int64_t *count|[出参]表示输出数组中的数据类型的数量。当summary中的overview为空时，count为0。|
 
 **返回：**
 

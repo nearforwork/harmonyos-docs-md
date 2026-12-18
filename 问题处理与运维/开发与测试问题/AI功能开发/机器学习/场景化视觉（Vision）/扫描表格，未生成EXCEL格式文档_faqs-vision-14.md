@@ -12,7 +12,7 @@
 
 用手机对准表格扫描，预览界面左下角会出现"表格提取"按钮，需要点击"表格提取"按钮后才能进入表格提取页面，生成EXCEL格式文档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/nHxywYaKS36TmqWw-PZyFw/zh-cn_image_0000002658914043.png?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=F931B84C4CB2A82788D149C74504A5766BF0D41FB37DCD8E00DECA34F55C23AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/nHxywYaKS36TmqWw-PZyFw/zh-cn_image_0000002658914043.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=61801DF4B5C59A09338A21373D9DA744BF81097764EFB731B66C64BC2AE64433 "点击放大")
 
 ## 常见FAQ
 

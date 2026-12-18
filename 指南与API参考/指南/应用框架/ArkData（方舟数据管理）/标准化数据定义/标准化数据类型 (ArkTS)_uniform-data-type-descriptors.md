@@ -14,7 +14,7 @@
 
 基于MIME Type或文件后缀名进行类型区分，存在另一个不足：即扁平化的数据类型定义。
 
-扁平或松散的类型定义难以准确描述不同类型间的兼容与继承关系，且在实际使用中，会增加应用处理数据类型时的开发复杂度。例如，在搜索场景中，用户从精确搜索动物相关的图片，希望进一步扩展搜索动物相关的图片、视频或音频资源。为了满足上述需求，我们需要在定义数据类型时，支持类型层级结构。
+扁平或松散的类型定义难以准确描述不同类型间的兼容与继承关系，且在实际使用中，会增加应用处理数据类型时的开发复杂度。例如，在搜索场景中，用户从精确搜索动物相关的图片，希望进一步扩展到搜索动物相关的图片、视频或音频资源。为了满足上述需求，我们需要在定义数据类型时，支持类型层级结构。
 
 构建标准类型的层级结构，定义层级结构中的类型归属关系，能够帮助系统、应用实现数据类型的分层、分类管理。当用户进行数据分享或拖拽时，如果数据中同时包含图片、视频、音频等内容，系统/应用可以根据层级按需对分享内容进行整理，如分享了几张图片、几条视频或几个媒体资源文件等。
 
@@ -32,11 +32,11 @@ UTD中定义的标准化数据类型在设计原则上按物理和逻辑分为�
 
 **图1** 物理标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/PmnQxhxoQDKpF2SFoNosJQ/zh-cn_image_0000002806144462.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFEF9566666B0661C60EB591AFE135AA141905CE6B703AA1C542EC4BACE6B4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pMWOoG3USzCsRI2RpDBpAg/zh-cn_image_0000002810522996.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=444A7186CB4E470F6153B8171AAC1E4226F2F83AE668703ADE78A8D3CEA7F992)
 
 **图2** 逻辑标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/oNUnrNi5TlK5qOVtPuJyLw/zh-cn_image_0000002834384221.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A17BE381B21C90DCADBCB64A28EBE4EA0E6830BB15D68E943AF6C076435C548)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/U2IE_BlBRyCa4qR_bPrrJQ/zh-cn_image_0000002838482931.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=777CF3C717B15542DB0F8820C68CBF33C683656C6AF315DB66F3AF96E027886C)
 
 ## 标准化数据类型的定义
 

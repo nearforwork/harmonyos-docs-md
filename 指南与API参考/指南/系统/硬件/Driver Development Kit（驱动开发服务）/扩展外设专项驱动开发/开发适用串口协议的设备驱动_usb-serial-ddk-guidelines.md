@@ -33,13 +33,13 @@
 
 **图1** USBSerialDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/eG_WRYYfQaC9am2EFqFqzA/zh-cn_image_0000002834385571.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D01B31DD9423F1416255316BE14B46A486F7E6C3E0CCFF2D17C07EAD057CEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/L2AoiJq4RLy9-uf6OppPog/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F51B02E90F97A4AA6AD638E63889D027DF4E4F35E72FDDECA22CBE4DE21CD2)
 
 ### 约束与限制
 
 * USBSerialDDK开放API支持USB串口接口非标外设扩展驱动开发场景。
 
-* USBSerialDDK开放API使用范围内仅允许DriverExtensionAbility生命周期内使用。
+* USBSerialDDK开放API使用范围内仅允许在DriverExtensionAbility生命周期内使用。
 
 * 使用USBSerialDDK开放API需要在module.json5中声明匹配的ACL权限，例如ohos.permission.ACCESS_DDK_USB_SERIAL。
 

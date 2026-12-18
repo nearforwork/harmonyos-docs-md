@@ -6,12 +6,12 @@
 
 如果出现类似问题，尝试以下解决方法：
 
-1. 在对应cpp目录下新建types/libxxx目录，并在该目录下新增index.d.ts用于声明native文件的类型符号；新增oh-package.json5配置文件用于校验工具的模块查询。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/eHb8egkXTOWLqNud-noDfw/zh-cn_image_0000002772705796.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB9BB35733E99397AE2A2509D4F91C3EF4953775EF821A3993C09BEEEECB014)
+1. 在对应cpp目录下新建types/libxxx目录，并在该目录下新增index.d.ts用于声明native文件的类型符号；新增oh-package.json5配置文件用于校验工具的模块查询。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/eHb8egkXTOWLqNud-noDfw/zh-cn_image_0000002772705796.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05B773508064ABE14BDBE784FD92FF6D2A6641C9DD8AB3EB7AA1F402F6C1BCF)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hR73mqVSRcOH-ILRiTrZXg/zh-cn_image_0000002802145607.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2129DBE80D13942B0C5CC3F764FD04B9F82BB31407BF8A3637BBAF9E3E6DB95D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hR73mqVSRcOH-ILRiTrZXg/zh-cn_image_0000002802145607.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=876DB06736B1779CBC1EE21D13BA26A43828D75FB49C2E87913D56D64074A5F4)
 
 
-2. 在native文件引用的模块内的oh-package.json5中添加native文件的本地依赖，并根据DevEco Studio提示点击Sync Now同步工程，下图以entry模块引用native文件为例。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ob9lWCCKS4a8VZvYR5yOXw/zh-cn_image_0000002772865762.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE32C60F6C5C210712041E533EE9EC6E6481ED280BD17C042BE7D57CF3131B3 "点击放大")
+2. 在native文件引用的模块内的oh-package.json5中添加native文件的本地依赖，并根据DevEco Studio提示点击Sync Now同步工程，下图以entry模块引用native文件为例。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ob9lWCCKS4a8VZvYR5yOXw/zh-cn_image_0000002772865762.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ECB2081DD9E5ECA811766AB2B45F23325DDD266FD076E9EB3BE72910B26F154 "点击放大")
 
 **Q：API 11 Stage模板工程编译失败，提示"Cannot find module '@kit.xxx' or its corresponding type declarations"，如何解决？**
 
@@ -30,21 +30,21 @@
 
 **A**：例如：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/PQBIZ1PDSTGzvuZX_WrUMA/zh-cn_image_0000002772865764.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C9C98F7E98C7D38E6FA5369C5BCF3D3286118F46B657F9AFDD6147C4FCC569 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/PQBIZ1PDSTGzvuZX_WrUMA/zh-cn_image_0000002772865764.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC6A74AACF3FEF0D0258A41B2356C7AA9B50D608B76E6FEAA1B9EA37027097F "点击放大")
 
 代码中这样引用：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/v5I6h_pSRfKSGzJsBGeCJg/zh-cn_image_0000002772705798.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AB21B958A5FC4A8D609139487B2C0133A075E8C2E222A9468DD2EC403FB688D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/v5I6h_pSRfKSGzJsBGeCJg/zh-cn_image_0000002772705798.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=6653F82E79D0B5BD9BD2BD38FA42ED269EC4AF705BB1345FC9FC8B45BFF648CB "点击放大")
 
 这样引用会找不到模块，导致报错。修改引用方式，采用推荐的方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/89VZ2y10Q3CiziwOi7a5JQ/zh-cn_image_0000002802145611.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A227D4DF08058CC646A9D58EC60E1E0E279B5C81C3E8A4E1512CFE7868F69C4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/89VZ2y10Q3CiziwOi7a5JQ/zh-cn_image_0000002802145611.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D48226A022B29F7A73C1DA9A1D8D1B28E91A7C17A67200DD9A178A13944CE4B "点击放大")
 
 **Q：被引用模块oh-package.json5配置有误，执行了ohpm install 并且成功地安装了依赖，但是还报错模块找不到，如何解决？**
 
 **A**：被引用模块的 oh-package.json5 中配置了错误的types字段。该字段优先于main字段。如果 types 字段配置的不存在，就会报错模块找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wnM2r2JNRLicAi9dD8c19w/zh-cn_image_0000002802145613.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F63246C97BD5EAFE9A42292D56745F6DFBDE77EDC2F629592B5BA6C338735A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wnM2r2JNRLicAi9dD8c19w/zh-cn_image_0000002802145613.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=B26746C124DE628EA488BBE2B133D053263479F17DBBBAD08B519D2951E70290)
 
 如果该包中没有d.ets声明，可以删除这个字段。配置错误或不存在会导致报错。
 
@@ -60,12 +60,12 @@
 
 **A** ：该问题源于工程引用了无对应实现文件的.d.ts声明文件。
 
-1. 在build目录搜索rollup_plugin_ignore_empty_module_placeholder定位问题模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6wdDCt7wR0OQi-T-Q-KXrQ/zh-cn_image_0000002802065529.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=1284AFE4E9ED6A8AA6B09D46583E1A798F41A7C53E53CB6446DE55D52E5CC6D5)
+1. 在build目录搜索rollup_plugin_ignore_empty_module_placeholder定位问题模块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6wdDCt7wR0OQi-T-Q-KXrQ/zh-cn_image_0000002802065529.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6FA84FA2A99209B58328B1C0A37B2853DA0504291C9AF726FBE2DCBD576807)
 
    在输入栏中输入"rollup_plugin_ignore_empty_module_placeholder"，找到问题模块的中间文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BOw8fV_TRd-sNoLBCaHpzg/zh-cn_image_0000002802065533.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28EC32749EE1BAB5E25559B84D97AD352487FA8DAD03864FBC7AF8210CE1605 "点击放大")
-2. 在引用类型文件中通过添加type显式声明符号类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rZkQzmi3Ske9s2sEy6uicQ/zh-cn_image_0000002772705800.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC47FFA4E4CE0A753E2FC879AB7F2A4132EEA97AA323A486823A57A9691AD516 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BOw8fV_TRd-sNoLBCaHpzg/zh-cn_image_0000002802065533.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EE3BC54A40A779A53E212079D84AB4487347CA6D847D837AACA9485B8CBBB7B "点击放大")
+2. 在引用类型文件中通过添加type显式声明符号类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/rZkQzmi3Ske9s2sEy6uicQ/zh-cn_image_0000002772705800.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=D64CC260022849A0BD1EB1F7709EF2A3CB3771024E3A763227E423D766085B26 "点击放大")
 
-3. 同时排查是否从d.ts/d.ets中引用值类型符号。禁止在声明文件中声明值变量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IjBCKy2ySzO9PTPOqy7_SQ/zh-cn_image_0000002772865770.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE078C5A13841C669E2A3221444043BD68FF57B33D1571A9087799FE253DE09 "点击放大")
+3. 同时排查是否从d.ts/d.ets中引用值类型符号。禁止在声明文件中声明值变量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/IjBCKy2ySzO9PTPOqy7_SQ/zh-cn_image_0000002772865770.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=488EC711F9AC843855A4E7A454ED2A7393239BD154E93907CC73968AD171169C "点击放大")
 

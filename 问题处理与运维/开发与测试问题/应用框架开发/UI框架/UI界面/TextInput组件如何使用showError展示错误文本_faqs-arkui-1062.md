@@ -6,7 +6,7 @@
 
 问题截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UI9d1scDTwmjNvji2iNd5w/zh-cn_image_0000002658806473.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82177F1E1946ADA93248A3CD5EF11B25559EE06646EC844DFDF31A107C35D11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UI9d1scDTwmjNvji2iNd5w/zh-cn_image_0000002658806473.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0041345CCEAEA53A22DD48F1ECDEEA62DD28857086B591CE6E5DE75A5538E5E "点击放大")
 
 ## 背景知识
 

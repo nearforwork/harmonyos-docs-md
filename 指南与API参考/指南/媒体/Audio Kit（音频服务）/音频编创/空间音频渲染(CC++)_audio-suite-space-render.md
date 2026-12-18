@@ -22,19 +22,19 @@
 
 固定摆位模式用于将音频源放置在特定空间的固定位置，适用于需要固定音频源位置的场景，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderPositionParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderpositionparams)对空间渲染效果节点进行参数配置。固定摆位示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Mdj31cBsTNKO7xWXPQV_7g/zh-cn_image_0000002806145892.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF5B59658DA80AF563AF24C08750FF79C55425843E939F5D7012B74416EBA085)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/f4VVpu52Q1Sm44NdIxvXfQ/zh-cn_image_0000002838484363.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEE7F417662E720389D75506C124E54725C3C9ABF0B22354A01E7354E6725461)
 
 ### 旋转模式
 
 旋转模式让音频源在指定位置设定单周环绕时间与时针方向进行动态渲染，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderRotationParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderrotationparams)对空间渲染效果节点进行参数配置。旋转模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/0ohkP4yQQdSrvMDLmyQHsQ/zh-cn_image_0000002834385651.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=010CE361F3F77C5E34F69A7D1544244B81297B9BB4D4B07E69A6F0937470D710)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/lvXAZKPoTDyXsc5cU3C9Ew/zh-cn_image_0000002810364436.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=134FFEE6A424B44240533D999E6309ABCE7A80357A56A314072776D866552DF3)
 
 ### 扩展模式
 
 扩展模式将音频源按照半径和角度进行扩展，用户可通过调用[OH_AudioSuiteEngine_SetSpaceRenderExtensionParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audio-suite-engine-h#oh_audiosuiteengine_setspacerenderextensionparams)对空间渲染效果节点进行参数配置。扩展模式示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UHaYSDnHQGuJyhBcp2lmFQ/zh-cn_image_0000002805985960.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=1710FE3ACD1D1A28605D3C1D0DC240CB2CCBA656CF48FA004565D3FB7AB9ABDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ldpDxh_ZRGG8zaJCTxedaw/zh-cn_image_0000002838524333.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=887BA48DD263105E20F899F38888096B49DD749855A2714C03D685A94A9F3BBB)
 
 ## 开发基础配置
 

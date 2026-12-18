@@ -44,7 +44,7 @@ export struct CustomKeyboard {
 
 **图 1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/7RpFAwKbQIiDIAsBEIjyzg/zh-cn_image_0000002834464763.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=709DACE47D7B151CCEF2FF74DE48605CAD4FB3F0E21A4BA38334C7DD139081DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/QzzVh9GxQ1W-wGqzsdMrMg/zh-cn_image_0000002838523451.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=233C21D7FB70F2DBB5DD8F36D7EAE06528A33B5DDAB0A588539C6CA34302314C)
 
 ```ts
 @Component
@@ -93,7 +93,7 @@ export struct NumberKeyboard {
 
 **图 2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/v08Y4WTgRkuTxCiKsdpb7Q/zh-cn_image_0000002806145014.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CEDB88CE64FEF8465FEF08719B8A649BC60D92501049544CB14637451098350)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/oj4DVe3QQn6Fh8qDadj1GQ/zh-cn_image_0000002810523548.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA6DE31D912EC7CA90A5DD87396EA022CA5FA284D79A84563E65330A86352EE)
 
 代码示例如下：
 
@@ -274,7 +274,7 @@ export struct CustomKeyboard {
 
 **图 3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/-SDrVTRFTGKxP8cmRim1Ww/zh-cn_image_0000002834384771.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF524A087790E3546A380138DABABB9F46BDF06DF6715B57456135DDF3C89A6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/9PdfkVBUR_iAmJ6zlhBx6g/zh-cn_image_0000002838483481.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=684C31AB8C34590DA4E601935FBB11BD650B661B35F08696030C28BE46F7B323)
 
 以英文键盘为例，监听EnglishButton的onClick事件，修改状态变量。
 
@@ -321,7 +321,7 @@ export struct TextInputComponent {
 
 **图 4**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/RFOo7SfFSzSTZ45Cqe23YA/zh-cn_image_0000002805985078.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0F49C4C4601C099BD7A158699F1C32399A3141AEB740CDC7A0224596F7B9BFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ZGcKqv-JRMm18Pgg28B6qA/zh-cn_image_0000002810363554.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C6E50FBA24DE5E7BB933173888A63619A63E729BB40E0F1DC27A541A0B1884A)
 
 获取光标位置：
 
@@ -357,7 +357,7 @@ onChange(value: string) {
 
 **图 5**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/cLXmRU2mReu7-dj5L-EZIw/zh-cn_image_0000002834464765.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F702702DD5B5972A5FC66B7199B9172AF60ACAEF6F1CAE5ACDE657460AF70C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4XG8uPPmQuO6gOVvQmWhYg/zh-cn_image_0000002838523453.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=85CC3F6ED40EAD56874DBA7AE7FC66DA4341AE8E5BE760976B9F001BDB594A82)
 
 ```ts
 onInput(value: string | Resource): string {
@@ -382,7 +382,7 @@ Tab栏点击"123"、"ABC"按钮，this.isCustomKeyboardAttach为true，TextInput
 
 **图 6**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/zAAvN6aJQVWepobDJO_yfw/zh-cn_image_0000002806145016.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=774384FBE63F3E6B734FECF6155F608CFECA3A8D97D8283406D4AA166324729C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/bRMPSTovRX2xJQfjF9PdyA/zh-cn_image_0000002810523550.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=39A472047A8870607D658214F85EBDD6C26C1A3B5D140E2440DC4338519B6041)
 
 ```ts
 TextInput({
@@ -402,7 +402,7 @@ TextInput({
 
 **图 7**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/XO85RbCSTM-DDQAnz9vWaw/zh-cn_image_0000002834384773.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F19F4D9A7ECBF9F74C8036D699BA3B1FD63CF58B9065D540D560039B52DD07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/JgitCv34Ta6qF5N5ZNWZkg/zh-cn_image_0000002838483483.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8812336621608EDFB5A9BC80F08ED3A2E0DE300C846C609201DDE07B40F5DE)
 
 ```ts
 TextInput({
@@ -422,7 +422,7 @@ TextInput({
 
 **图 8**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/XAiOBgVbQ7SDBcF1eXxL3w/zh-cn_image_0000002805985080.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CB574EB28DC715D4638A419CB58C6F6DE9090F68AE1F833552AD6D922803F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/k1Fjo8mvRISoV6joGwhLNQ/zh-cn_image_0000002810363556.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC18F8110823F29BE7D7B47EA8299D7F9A71C6028C784AD0189F5290D6192B48)
 
 监听自定义键盘布局的[onAreaChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-area-change-event#onareachange)生命周期，通过newValue.height获取自定义键盘弹出时的高度，根据实际业务场景计算布局避让高度avoidHeight。
 

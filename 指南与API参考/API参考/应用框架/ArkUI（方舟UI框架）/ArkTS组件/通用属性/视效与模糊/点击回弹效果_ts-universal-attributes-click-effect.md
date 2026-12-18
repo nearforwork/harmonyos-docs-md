@@ -148,5 +148,5 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/RCSWgBfzStO4uCpV_kHM0A/zh-cn_image_0000002834386827.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=69FE629F9802919D4E60D4D48BA3DA24E4C5C70B246F512766E12916A4D034C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/wvKOzgOhSwOquemPiadW7Q/zh-cn_image_0000002810365600.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5645896C4866734D56FC1A04020AC7CAB95E8F386CE4D539EB7BC1A8AE865FE)
 

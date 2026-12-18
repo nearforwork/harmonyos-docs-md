@@ -6,8 +6,9 @@
 
 本文主要介绍在电脑设备上实现异形窗口。根据窗口的形状类别，可分为以下场景：
 
-* [图形形状窗口](#section6137113512381)
-* [不规则形状窗口](#section42071254407)
+* [图形形状窗口](#图形形状窗口)
+
+* [不规则形状窗口](#不规则形状窗口)
 
 ## 实现原理
 
@@ -20,7 +21,9 @@
 ### 开发流程
 
 1. 创建异形子窗口或悬浮窗，设置窗口的位置、大小等属性，设置窗口加载的page页面。
+
 2. 根据待实现的异形形状，计算出与其对应的二维数组掩码，对目标窗口设置该掩码。
+
 3. 根据逻辑需要，显示目标异形窗口。
 
 > 说明
@@ -56,7 +59,7 @@
 
 2. 具体代码中，使用createSubWindow()创建子窗口（参考[设置应用子窗口](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-application-window#设置应用子窗口)），或使用createWindow()接口创建悬浮窗，设置窗口的位置、大小及其他属性等，然后使用setUIContent()接口设置窗口加载的page页面。
 
-   ```typescript
+   ```TypeScript
    windowStage = AppStorage.get('windowStage');
    if (windowStage === null) {
      hilog.error(0x0000, 'Sample', 'Failed to create the subwindow. Cause: windowStage is null');
@@ -82,7 +85,7 @@
 
    * 以下是以原矩形中点为圆心、直径为500的圆。最终效果见圆形子窗口效果。
 
-     ```typescript
+     ```TypeScript
      function fillCircle(array: number[][], x: number, y: number, radius: number): void {
        for (let i = x - radius; i <= x + radius; i++) {
          for (let j = y - radius; j <= y + radius; j++) {
@@ -104,7 +107,7 @@
 
    * 以下以原矩形宽为底边、原矩形高为高的等腰三角形。最终效果见三角形子窗口效果。
 
-     ```typescript
+     ```TypeScript
      function fillTriangle(array: number[][], base: number, height: number): void {
        // i < height-10 in order to remove the round corner
        for (let i = 0; i < height - 10; i++) {
@@ -125,7 +128,7 @@
 
 2. 使用setWindowMask(windowMask)接口，设置窗口形状。
 
-   ```typescript
+   ```TypeScript
    async function setWindowShape(win: window.Window, width: number,
      height: number, getMaskFunc: (w: number, h: number, picPath?: string) => Promise<number[][]>,
      picPath?: string): Promise<void> {
@@ -167,17 +170,19 @@
 
 3. 使用showWindow()接口显示异形子窗口。
 
-   ```typescript
+   ```TypeScript
    subWindow.showWindow();
    ```
 
 ### 实现效果
 
-**图1**圆形子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ZKSRq6Z-QsCWF8vrp-vFyA/zh-cn_image_0000002807108160.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4856E8E811368C128CE932606213F86A083B075D4BBDC95362FE3D610070A4 "单击放大")
+**图1** 圆形子窗口效果
 
-**图2**三角形子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/eUwNIKCNTkmmWz_SxyGPaA/zh-cn_image_0000002835387911.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=414DAAE5AEA9A409F3AC3D2170FB483C74F3CC1D01FD44B564C907F2FFEEC995 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7pUa7t1sQWqim4riwxdAIQ/zh-cn_image_0000002810605374.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B66E7C2C66056D6FFAF8BC596DFEB63C7468DCFA4E52794F6E0A7A9ACEAB79)
+
+**图2** 三角形子窗口效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/LCpgX1RLQOS7S5eBaQzI1w/zh-cn_image_0000002810445396.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F547FD7DC87453DA4A472201E6DAC6FBDF741E0210456B3D0EFB985CA7825FD0)
 
 ## 不规则形状窗口
 
@@ -185,18 +190,19 @@
 
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
 
-**图3**不规则示例图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eXHccWi1RJOobcxmt64fmw/zh-cn_image_0000002807108162.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F96482EE038CF243DDE38CEEC24E3E1ADE684403AF519F1A022EAC78342B41F)
+**图3** 不规则示例图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Y460RLq4TeKLfAVvjLtjBw/zh-cn_image_0000002838605293.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA135F15C1A0A65F62353B47493D6DB882407AE222976529A6AA1E0B5FF1B28)
 
 本节以上图为例说明不规则形状窗口的实现过程。
 
 ### 开发步骤
 
-首先同样需要先[创建子窗口](#section10343161441819)，然后再依以下步骤开发。
+首先同样需要先[创建子窗口](#创建子窗口)，然后再依以下步骤开发。
 
 1. 读取图片文件，将其转化为pixelMap数据。
 
-   ```typescript
+   ```TypeScript
    /**
     * Convert image to PixelMap object
     */
@@ -223,7 +229,7 @@
 
 2. 从pixelMap数据中取出颜色信息数组，将每个像素的透明度单独提取至allPixels，再转化生成为对应形状的二维数组掩码maskArray。
 
-   ```screen
+   ```TypeScript
    export async function getPicMask(Context: Context,width: number, height: number, picPath: string): Promise<number[][]> {
      const maskArray: number[][] = new Array(height).fill(null).map(() => new Array(width).fill(0));
      const pixelMap: image.PixelMap = await image2PixelMap(Context, picPath, width, height);
@@ -248,7 +254,7 @@
 
 3. 使用setWindowMask(windowMask)接口，设置窗口形状。
 
-   ```screen
+   ```TypeScript
    async function setWindowShape(win: window.Window, width: number,
      height: number, getMaskFunc: (w: number, h: number, picPath?: string) => Promise<number[][]>,
      picPath?: string): Promise<void> {
@@ -286,18 +292,33 @@
      height: number): Promise<void> {
      setWindowShape(win, width, height, getTriangleMask)
    }
+
+   /**
+    * Set the window with pic shape
+    * @param win The target window
+    * @param width The original window width
+    * @param height The original window height
+    * @param picPath The pic path in rawfile
+    */
+   export async function setWindowPicShape(win: window.Window, Context: Context, width: number,
+     height: number, picPath: string): Promise<void> {
+     setWindowShape(win, width, height, (w, h, picPath) => {
+       return getPicMask(Context,w, h, picPath!)
+     }, picPath)
+   }
    ```
 
 4. 使用showWindow()接口显示异形子窗口。
 
-   ```typescript
+   ```TypeScript
    subWindow.showWindow();
    ```
 
 ### 实现效果
 
-**图4**不规则形状子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/CdEpJSqXS_qTbwy9wEuuyA/zh-cn_image_0000002835547889.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A43333D100472E0A6045EE7C54BDADD01AAFD13885435E873C79AD6ADCB1CFB "单击放大")
+**图4** 不规则形状子窗口效果
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/a8MklwB6QxmZ-EWgIj5PMw/zh-cn_image_0000002838725299.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=506B84B3F5328C18CBB63C740ADE988195CC388891DAE5868DD9EFCC8095DB02)
 
 ## **示例代码**
 

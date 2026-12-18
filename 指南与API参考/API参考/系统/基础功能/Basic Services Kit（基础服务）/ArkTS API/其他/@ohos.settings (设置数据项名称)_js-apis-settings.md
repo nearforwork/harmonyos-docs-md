@@ -252,7 +252,7 @@ setValue(context: Context, name: string, value: string, callback: AsyncCallback<
 
 **系统能力**：SystemCapability.Applications.Settings.Core
 
-**需要权限**： ohos.permission.MANAGE_SETTINGS，仅系统应用可用。
+**需要权限**：ohos.permission.MANAGE_SETTINGS，仅系统应用可用。
 
 **参数**：
 
@@ -289,7 +289,7 @@ setValue(context: Context, name: string, value: string): Promise<boolean>
 
 **系统能力**：SystemCapability.Applications.Settings.Core
 
-**需要权限**： ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
+**需要权限**：ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
 
 **参数**：
 
@@ -327,14 +327,14 @@ setValue(context: Context, name: string, value: string, domainName: string): Pro
 
 将数据项名称及数据项的值保存到数据库中。使用Promise异步回调。
 
+* 写入DEVICE_SHARED、USER_PROPERTY域需要权限ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
+* 写入USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
+
 **模型约束**：此接口仅可在Stage模型下使用。
 
 **系统能力**：SystemCapability.Applications.Settings.Core
 
-**需要权限**：
-
-* 写入DEVICE_SHARED、USER_PROPERTY域需要权限ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
-* 写入USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
+**需要权限**：ohos.permission.MANAGE_SETTINGS 或 ohos.permission.MANAGE_SECURE_SETTINGS。
 
 **参数**：
 
@@ -588,7 +588,7 @@ setValueSync(context: Context, name: string, value: string): boolean
 
 **系统能力**：SystemCapability.Applications.Settings.Core
 
-**需要权限**： ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
+**需要权限**：ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
 
 **参数**：
 
@@ -626,15 +626,14 @@ setValueSync(context: Context, name: string, value: string, domainName: string):
 
 * 如果数据库中已经存在该数据项，则setValueSync方法将更新该数据项的值。
 * 如果数据库中尚未存在该数据项，则setValueSync方法将向数据库中插入该数据项。
+* 写入DEVICE_SHARED、USER_PROPERTY域需要权限ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
+* 写入USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
 **系统能力**：SystemCapability.Applications.Settings.Core
 
-**需要权限**：
-
-* 写入DEVICE_SHARED、USER_PROPERTY域需要权限ohos.permission.MANAGE_SETTINGS，该权限仅系统应用可用。
-* 写入USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
+**需要权限**：ohos.permission.MANAGE_SETTINGS 或 ohos.permission.MANAGE_SECURE_SETTINGS。
 
 **参数**：
 
@@ -678,6 +677,8 @@ let ret = settings.setValueSync(context, settings.display.SCREEN_BRIGHTNESS_STAT
 registerKeyObserver(context: Context, name: string, domainName: string, observer:AsyncCallback<void>): boolean
 
 用于在指定上下文中注册一个观察者，以便在指定域名中观察指定的数据项。当该数据项的值发生变化时，将调用注册的回调函数。成功注册返回true，否则返回false。
+
+* 监听USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -723,6 +724,8 @@ settings.registerKeyObserver(context, settings.display.SCREEN_BRIGHTNESS_STATUS,
 unregisterKeyObserver(context: Context, name: string, domainName: string): boolean
 
 同步方法，注销指定域名下对指定数据项名称的观察者。
+
+* 监听USER_SECURITY域需要权限ohos.permission.MANAGE_SECURE_SETTINGS，该权限仅系统应用可用。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 

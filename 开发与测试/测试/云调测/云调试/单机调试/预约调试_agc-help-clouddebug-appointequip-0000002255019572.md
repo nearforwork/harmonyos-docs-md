@@ -11,10 +11,10 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要调试的项目。
-3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"单机调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/C886zcQqQ4iz7_lwA5fmSw/zh-cn_image_0000002821184199.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2C5AF7ED521DA9142C4D0749C6192F2F04CA419B4820F3777D8C4B488FED47 "点击放大")
+3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"单机调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/C886zcQqQ4iz7_lwA5fmSw/zh-cn_image_0000002821184199.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D97B71C5B39B65E1521AD970FC1F14B3D270858FFD3B49FB5C9FE744D25C9B9 "点击放大")
 
 
-4. 选中"HarmonyOS 5及以上"选框后，鼠标移动至您想要预约的设备上，点击"预约测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/AWhrOfVZTsK8k4lFwGlkcQ/zh-cn_image_0000002789635776.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D8E7BD307A5C8D8A3AC829277A29305D31AE8FAFD7E08BA20D3B759B2ADCBB7 "点击放大")
+4. 选中"HarmonyOS 5及以上"选框后，鼠标移动至您想要预约的设备上，点击"预约测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/AWhrOfVZTsK8k4lFwGlkcQ/zh-cn_image_0000002789635776.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=77D940A55BCF99C42CDD4900E3F2987A73AE32C62DAF1A98051F3BE22ABFF52D "点击放大")
 
    HarmonyOS 5及以上机型为每个开发者账号提供每天360分钟的免费额度。为防止免费额度用尽无法在预约的时段进行调试，您可以[订购付费套餐包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section1554613186493)，并确保套餐内的剩余时长不少于15分钟，或[升级付费档](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section12857373426)，并确保账户余额大于15元。如果余额不足，请为您的账户[充值](https://developer.huawei.com/consumer/cn/doc/app/agc-help-topup-0000002277191065)。
    > 注意
@@ -22,15 +22,15 @@
    > 充值后状态变更可能会有一定延迟，请您耐心等待后刷新重试。
 
 
-5. 在弹出的"预约测试"框中，按照提示信息填写预约使用日期和使用时间段，填写完成后点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1utFTFJQTeuvs3Ws6DUXUQ/zh-cn_image_0000002789635770.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4C832B0944095C028657031F28EF366ED06016224942F2EA6B7078AE46F5E1)
+5. 在弹出的"预约测试"框中，按照提示信息填写预约使用日期和使用时间段，填写完成后点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1utFTFJQTeuvs3Ws6DUXUQ/zh-cn_image_0000002789635770.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E38204DC0AB94C7EB7734E2C22FE6A6F8E53751E5B99D8FCC8BB3F53C54F5B)
 
-6. 跳转至"我的信息"界面后，您可在"预约列表"下查看您预约测试时的时间、预约使用时间、设备区域、机型名称等信息。如您想要取消预约的调试，您可在对应设备的"操作"栏下点击"取消预约"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/wKQiezClTV27v_nWXecdqQ/zh-cn_image_0000002789795692.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=897F48A2F98FFC736A7C2AA6FE3567CD571624026A46C1A53F5C14B03B5CB4EC "点击放大")
+6. 跳转至"我的信息"界面后，您可在"预约列表"下查看您预约测试时的时间、预约使用时间、设备区域、机型名称等信息。如您想要取消预约的调试，您可在对应设备的"操作"栏下点击"取消预约"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/wKQiezClTV27v_nWXecdqQ/zh-cn_image_0000002789795692.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F882A90FF5C4F27DE26EE781B64026DA5D8365C474D4507AA32E516327252D "点击放大")
 
-7. 当预约的设备在预约时段空闲，设备会被锁定10分钟，系统会通过邮件和短信通知您，请您及时上线，并在"我的信息"页面预约列表下的对应设备的"分配设备"栏中，点击"申请使用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fWE8jpZ9S02Z2QDvftPDyA/zh-cn_image_0000002818955071.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=98ECF2B0C9C3A741B215E88114A9B05C03FD195FAC7924F0B25B2217BA0E37C5 "点击放大")
+7. 当预约的设备在预约时段空闲，设备会被锁定10分钟，系统会通过邮件和短信通知您，请您及时上线，并在"我的信息"页面预约列表下的对应设备的"分配设备"栏中，点击"申请使用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/fWE8jpZ9S02Z2QDvftPDyA/zh-cn_image_0000002818955071.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7863D1306955712BF64A3CB0B8998E7534EB63AE3EBD6ECF2E47ABD40A732CE4 "点击放大")
 
 8. 在弹出的"提醒"框中确认剩余额度后，点击"确定"，系统将预扣特定的时间额度。 您可以点击"购买套餐包"订购项目付费套餐或点击"开通按量计费"根据实际使用量付费。
 
    您可参考[调试应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-debugapp-0000002289629821)完成后续调试步骤。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3FNZzC_dSX2WUg8JMIchoQ/zh-cn_image_0000002818835157.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EA5DF6187FA7C916E722DEAA46956BC342AC1C5D24F2C36652B775508CCC51)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3FNZzC_dSX2WUg8JMIchoQ/zh-cn_image_0000002818835157.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AC9513CA3E586857F3BF4A9B8278154AA2363F5C368C7BD3D0F5D30AD8A7BA5)
 

@@ -5,11 +5,11 @@
 在播放音乐、播放语音消息、语音通话等场景下，经常需要切换输出设备，例如在音乐播放过程中，断开蓝牙耳机连接后输出设备将从耳机切换至手机扬声器，如果不进行设备管理，就会出现断开连接后音乐在扬声器继续播放，造成不良体验。因此，开发者需要对系统的音频输出设备进行管理。开发者可使用以下模块实现音频输出设备的管理功能：
 
 |**模块**|**应用场景**|
-|:----------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------|
-|[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)|管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口|
-|[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)|管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备|
-|[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)|管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口|
-|[AVCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker#avcastpicker)|切换音频输出设备的系统组件|
+|:---------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+|[Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)|管理全局音频输出设备，提供系统输出设备查询及状态变化的监听接口。|
+|[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)|管理应用音频输出设备，当应用不持有AudioRenderer对象时，管理应用的音频输出设备。|
+|[Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)|管理音频流输出设备，提供音频流输出设备的切换接口及设备变化的监听接口。|
+|[AVCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker#avcastpicker)|切换音频输出设备的系统组件。|
 
 本文基于上述模块提供的能力，指导开发者实现获取输出设备信息、切换输出设备、响应设备变更等场景，并对开发过程中的常见问题提供解决方案。
 
@@ -19,29 +19,29 @@
 
 在开始播放音频前，获取系统的输出设备信息并展示。当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ALlB5uc2TB2zPzXXicSgvg/zh-cn_image_0000002806946816.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E57ABBBF9C1764DC8B7302A87A40DFAC368889D02BF7574D06A348EB8BB726F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IA5LFC0aSK2wrvoV-MijuA/zh-cn_image_0000002810445424.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BF0202B61F5408A0923571203277CAB5ADFDA289A254CB4D03C8DF08C85CD9)
 
 ### 实现原理
 
-[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
+[Interface（AudioRoutingManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)提供管理全局音频输出设备的能力，包括查询设备信息、监听设备连接状态变化等。
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/P2XWYdb1Q7yTgdJQFGypCA/zh-cn_image_0000002807106730.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=448DB082FBCBA47B86A590CE60482AD62DDCD54533A537F405F689B2F380E7B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/UFsjdz1yQjmSQ4rAVDkAsQ/zh-cn_image_0000002838605321.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=559BD0A7F49BED802949C41CCC77E390D57811AE071F64E309280B61D68586FC)
 
 ### 开发步骤
 
 1. 创建AudioRoutingManager实例。
 
-   ```screen
+   ```TypeScript
    private audioManager = audio.getAudioManager();
    // ...
    private audioRoutingManager: audio.AudioRoutingManager = this.audioManager.getRoutingManager();
    ```
 
-2. 使用[getDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevices9-1)获取所有已连接的输出设备。通过[DeviceFlag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#deviceflag)设置设备类型，OUTPUT_DEVICES_FLAG表示获取输出设备。
+2. 使用[getDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevices9-1)方法获取所有已连接的输出设备。通过[DeviceFlag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#deviceflag)设置设备类型，OUTPUT_DEVICES_FLAG表示获取输出设备。
 
-   ```screen
+   ```TypeScript
    // Get all output devices and display them.
    async getDevices() {
      this.sceneType = AppStorage.get('outputDeviceType') as string;
@@ -66,7 +66,7 @@
 
 3. 使用[on('deviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#ondevicechange9)监听输出设备连接状态的变化。
 
-   ```screen
+   ```TypeScript
    // Get changes in the status of audio devices.
    watchDeviceChange() {
      try {
@@ -89,9 +89,9 @@
    }
    ```
 
-4. 使用[getAvailableDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getavailabledevices12)获取可用输出设备。通过[DeviceUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#deviceusage12)区分不同的使用场景，MEDIA_OUTPUT_DEVICES表示媒体输出设备，CALL_OUTPUT_DEVICES表示通话输出设备。
+4. 使用[getAvailableDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getavailabledevices12)方法获取可用输出设备。通过[DeviceUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#deviceusage12)区分不同的使用场景，MEDIA_OUTPUT_DEVICES表示媒体输出设备，CALL_OUTPUT_DEVICES表示通话输出设备。
 
-   ```screen
+   ```TypeScript
    // Get the current list of available audio output devices.
    getAvailableDevices() {
      let data: audio.AudioDeviceDescriptors = [];
@@ -114,7 +114,7 @@
 
 5. 使用[on('availableDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#onavailabledevicechange12)监听可用输出设备的变化，并在设备变化时更新设备列表。
 
-   ```screen
+   ```TypeScript
    // Available device connection status change events.
    watchRoutingAvailableDeviceChange(deviceUsage: audio.DeviceUsage) {
      let availableDeviceChangeCallback = (deviceChanged: audio.DeviceChangeAction) => {
@@ -133,9 +133,9 @@
    }
    ```
 
-6. 使用[getPreferOutputDeviceForRendererInfoSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getpreferredoutputdeviceforrendererinfosync10)获取播放使用的设备。通过[AudioRendererInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendererinfo8).usage参数区分不同的使用场景，例如STREAM_USAGE_MUSIC表示音乐播放，STREAM_USAGE_VOICE_COMMUNICATION表示语音通话。
+6. 使用[getPreferOutputDeviceForRendererInfoSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getpreferredoutputdeviceforrendererinfosync10)方法获取播放使用的设备。通过[AudioRendererInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendererinfo8).usage参数区分不同的使用场景，例如STREAM_USAGE_MUSIC表示音乐播放，STREAM_USAGE_VOICE_COMMUNICATION表示语音通话。
 
-   ```screen
+   ```TypeScript
    // Get default or preferred output device.
    getPreferredOutputDevice() {
      try {
@@ -156,7 +156,7 @@
 
 7. 使用[on('preferOutputDeviceChangeForRendererInfo')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#onpreferoutputdevicechangeforrendererinfo10)监听播放设备的变化，并在变化时弹框提示用户。
 
-   ```screen
+   ```TypeScript
    // Monitor the status changes of preferred output device.
    watchPreferredOutputDeviceChange() {
      try {
@@ -181,7 +181,7 @@
 
 音频流类型对输出设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输出设备。例如音频流类型是STREAM_USAGE_VOICE_COMMUNICATION时，系统使用听筒作为音频输出设备。为了提升交互的灵活性，应用可以提供主动切换播放设备的交互入口。下图中底部右侧的按钮，用于展示系统组件的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/hJH83_NqQ2GSITBZCXOwnA/zh-cn_image_0000002835386469.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0F16A5F10AEA79762243D611E9721839AC8A8A1CFAE8DB64EF4CC625DE0BAA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/VnFStBEhSyGGlsryF7lvYw/zh-cn_image_0000002838725327.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D5D9B3EA43223729CE8E0BA69D0466E179B0FC2060C55DA38D95985D8182C4F)
 
 ### 实现原理
 
@@ -189,13 +189,13 @@
 
 ### 开发步骤
 
-1. 使用[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession。通过[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)区分不同的使用场景，audio表示音乐播放，voice_call表示语音通话。
+1. 使用[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)方法创建AVSession。通过[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)区分不同的使用场景，audio表示音乐播放，voice_call表示语音通话。
 
-   ```screen
+   ```TypeScript
    // Create AVSession.
    try {
      this.AVSession = await avSession.createAVSession(this.context, 'PLAY_AUDIO', this.sessionType);
-     hilog.info(DOMAIN, 'testTag', '%{public}s', `session create succeeded, sessionId : ${this.AVSession.sessionId}`);
+     hilog.info(DOMAIN, 'testTag', '%{public}s', `session create succeeded : sessionId : ${this.AVSession.sessionId}`);
    } catch (error) {
      hilog.error(DOMAIN, 'testTag',
        `avSession.createAVSession failed, code: ${error.code}, message: ${error.message}`);
@@ -204,7 +204,7 @@
 
 2. 在需要切换设备的界面创建[AVCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker#avcastpicker)组件。
 
-   ```screen
+   ```TypeScript
    AVCastPicker({
      normalColor: this.avCastPickerColor,
      activeColor: this.avCastPickerColor,
@@ -222,18 +222,19 @@
 
 当应用不希望用户通过系统组件手动切换输出设备时，可以使用AudioRenderer API实现设备的切换。例如在应用需要根据使用场景自动切换输出设备或自动设置不同的默认设备时。下图中底部右侧的按钮，在不选择AVCastPicker系统组件时，用于展示AudioRenderer API的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8IJBy81nSkygI3ZPdM7u-w/zh-cn_image_0000002807106728.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CCA736ED1AC1A91F3FED3FD255E37D0D9FB59DE74F7770D1296C11616522F2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kI5mxURYSKSXZZuVHIiRmg/zh-cn_image_0000002810605404.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB80464D7EB694CEF8E9935B704DB51A3849808B7427DDF59751C38DB3E049B)
 
 ### 实现原理
 
-当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，可以使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的接口切换播放设备。支持听筒、扬声器和系统默认设备间的切换。
+当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，可以使用[Interface（AudioRenderer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的接口切换播放设备。支持听筒、扬声器和系统默认设备间的切换。
 
 ### 开发步骤
 
-1. 通过[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建AudioRenderer实例。
-2. 使用[setDefaultOutputDevice()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setdefaultoutputdevice12)切换输出设备。通过[DeviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#devicetype)参数指定输出设备。
+1. 通过[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)方法创建AudioRenderer实例。
 
-   ```screen
+2. 使用[setDefaultOutputDevice()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setdefaultoutputdevice12)方法切换输出设备。通过[DeviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#devicetype)参数指定输出设备。
+
+   ```TypeScript
    // Set default output device.
    async setOutputDevice(deviceType: audio.DeviceType) {
      this.audioRenderer?.setDefaultOutputDevice(deviceType).then(() => {
@@ -250,7 +251,7 @@
 
 当系统出现音频输出设备的上下线、用户主动切换设备、设备抢占或设备选择策略变更等场景，导致音频流输出设备变更时，应用可以根据需要做出对应的处理。例如，在音乐播放过程中摘下耳机，输出设备将从蓝牙耳机切换至手机扬声器，此时应暂停播放，以避免音乐外放。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/baEmonoFS4iFYT6HHt-WrA/zh-cn_image_0000002835546439.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3441430C13A98A888AB29D9C9C8AB31871259C598B60435388A3E20456A0E90 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/e_1C4gBIRd2kJ0L2lAf3dg/zh-cn_image_0000002810445426.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FA1789EAC58C0B5BE6BF0D13994ADC4D3593492E65575EDE9115F6D3AD13F4)
 
 ### 实现原理
 
@@ -260,7 +261,7 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 1. 使用[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onoutputdevicechangewithinfo11)监听音频流输出设备变化及原因。
 
-   ```screen
+   ```TypeScript
    // Monitor changes in audio stream output devices.
    async watchOutputDeviceChangeWithInfo() {
      try {
@@ -279,7 +280,7 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 2. 当监听到[AudioStreamDeviceChangeReason](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audiostreamdevicechangereason11).REASON_OLD_DEVICE_UNAVAILABLE时，如果新设备是扬声器，并且在媒体播放场景，应考虑暂停音频播放。
 
-   ```screen
+   ```TypeScript
    switch (deviceChangeInfo.changeReason) {
      case audio.AudioStreamDeviceChangeReason.REASON_OLD_DEVICE_UNAVAILABLE:
        // unavailability event, if the application is in a playback state, it should pause playback.
@@ -305,26 +306,26 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 ### 场景描述
 
-当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#section914181801319)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool (音频池)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
+当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#通过api切换输出设备)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface（AVPlayer）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool（音频池）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/E6blzsQeSkSv4qTudIvi4w/zh-cn_image_0000002806946814.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3FD13C79981B44ABC08ABB6E562AE2DD172BA7DF4ACB20DDA1C4F974789005 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/vV16h-D6QFCqOYOGp5OR2A/zh-cn_image_0000002838605323.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6740B64D290BD1292EEB20A6929DA4C03467917C75E785F913EA7B0C16228315)
 
 ### 实现原理
 
-使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)的管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
+使用[Interface（AudioSessionManager）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理应用音频输出设备的相关能力，包括切换输出设备、监听输出设备的变化，实现具体场景下输出设备间的切换。与AudioRenderer相同，仅当音频流类型为语音消息、VoIP语音通话或VoIP视频通话时，支持听筒、扬声器和系统默认设备间的切换。
 
 ### 开发步骤
 
 1. 创建AudioSessionManager实例。
 
-   ```screen
+   ```TypeScript
    private audioManager = audio.getAudioManager();
    private audioSessionManager: audio.AudioSessionManager = this.audioManager.getSessionManager();
    ```
 
-2. 使用[activateAudioSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager#activateaudiosession12)激活AudioSession。
+2. 使用[activateAudioSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager#activateaudiosession12)方法激活AudioSession。
 
-   ```screen
+   ```TypeScript
    async activeAudioSession() {
      let isAudioSessionDeactivated: Boolean | undefined = AppStorage.get('isAudioSessionDeactivated');
      if (isAudioSessionDeactivated) {
@@ -342,9 +343,9 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
    }
    ```
 
-3. 使用[setDefaultOutputDevice()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager#setdefaultoutputdevice20)将用户选择的设备设置为输出设备。
+3. 使用[setDefaultOutputDevice()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager#setdefaultoutputdevice20)方法将用户选择的设备设置为输出设备。
 
-   ```screen
+   ```TypeScript
    // Set output device.
    async setOutputDevice(deviceType: audio.DeviceType) {
      // Only the following devices are supported: EARPIECE, SPEAKER, and DEFAULT (system default device).
@@ -362,7 +363,7 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 4. 使用[on('currentOutputDeviceChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager#oncurrentoutputdevicechanged20)监听输出设备变化，当输出设备切换成功后会触发该回调。
 
-   ```screen
+   ```TypeScript
    // Monitor current output device change events.
    watchCurrentOutputDeviceChanged() {
      hilog.info(DOMAIN, 'testTag', '%{public}s', 'currentOutputDeviceChangedCallback');

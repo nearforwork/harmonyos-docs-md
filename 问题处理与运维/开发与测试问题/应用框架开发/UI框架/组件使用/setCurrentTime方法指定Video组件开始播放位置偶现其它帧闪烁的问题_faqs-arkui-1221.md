@@ -53,7 +53,7 @@ interface DurationObject {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KJbobuvRQhKVC405Z_ekNQ/zh-cn_image_0000002658953229.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF0A9FC2F6DB4D83D7EFB2AF037E0EB823EF1E5E46D450317648F5ED9C71E19 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KJbobuvRQhKVC405Z_ekNQ/zh-cn_image_0000002658953229.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=B729085F3494AFA9E41F5467066D7C88C40BDC1109CAC62F41CAD4B06BC2CAF3 "点击放大")
 
 ## 背景知识
 

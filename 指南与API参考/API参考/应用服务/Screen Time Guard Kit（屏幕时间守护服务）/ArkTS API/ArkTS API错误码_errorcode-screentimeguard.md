@@ -12,7 +12,7 @@
 
 **错误信息**
 
-Internal error.
+Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database.
 
 **错误描述**
 
@@ -188,7 +188,7 @@ This strategy has not been started yet.
 
 **错误信息**
 
-Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.
+Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed.
 
 **错误描述**
 

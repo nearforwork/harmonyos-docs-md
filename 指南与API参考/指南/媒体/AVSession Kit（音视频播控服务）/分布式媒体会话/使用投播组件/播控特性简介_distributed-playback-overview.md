@@ -27,7 +27,7 @@ HarmonyOS提供了统一的应用内音视频投播功能设计，通过使用�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/RVZpd-ALSzWEBaNZsdNfig/zh-cn_image_0000002834465677.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E60A930D1EFF6B2B8A91A9F5680190A05818BFA832FE2F56F80316EAB0EC6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/6F8aHkgWRSa8x-KnN7VepA/zh-cn_image_0000002810524466.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=6202EC1005537B80FA37E3679E4281EDEE4E6692187B337C526B5A8BA91A12FE)
 
 * **发现和连接设备**
 

@@ -137,7 +137,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V2W1TPFqS-amWw8XeJ8dfA/zh-cn_image_0000002806146910.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA655D496FB6770044F7269E68D1A284DC552FE014A3A3A35B78866DAF9DDDC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/3RHlRQcCQ1OUa7imG2L4Og/zh-cn_image_0000002838485375.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C416EAC206203018D8363F783F2034FE0076549DCF77F44A055804B8B04DA5)
 
 ## dragController.executeDrag^(deprecated)^
 
@@ -290,7 +290,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WgiCX8pmRm6P8V_5TS9eyQ/zh-cn_image_0000002834386671.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B06B069A0CB4CE91945CC11667CADF65163F8F9137D8C501E3631CAE590D3B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0oRvy4QzQlKcL24KTbIXeA/zh-cn_image_0000002810365448.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=35158257847AB43A5206587921BA0F39A4FCE65DE12206DA0711B0C994266CEE)
 
 ## DragInfo
 
@@ -589,7 +589,7 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/3UOoWXRXT-yqUj8ZxddMRA/zh-cn_image_0000002805986984.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=583D007D3A363A0A691B060E19CCFEC0CE7DA3DB291418F4CF9DD871F47CF5DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2Nft-Xu3RZuLRWVvTA4WOQ/zh-cn_image_0000002838525347.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=089D00DBB7149C5D2491FAB6CF2261C487F9A4A7F97FFF5AC96E0F73377D8934)
 
 ## DragAction^11+^
 
@@ -868,7 +868,7 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/aQhGzxcWSSKT_8uxc_gdIw/zh-cn_image_0000002834466665.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0D8214D3F0FCD7E146221D93957ABA1BC43898EEFBA530D87462F933BDF4B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/O-vESG0aTMGpaS5Ki5QPpw/zh-cn_image_0000002810525444.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C79F1BC6D6B1919120903A2D43AB2B658DCD82CDE32A3D91AEBC8912144810)
 
 ### on('statusChange')^11+^
 
@@ -1289,7 +1289,7 @@ animate(options: AnimationOptions, handler: () => void): void
              } catch (error) {
                let msg = (error as BusinessError).message;
                let code = (error as BusinessError).code;
-               hilog.error(0x0000, `show error code is ${code}, message is ${msg}`, '');
+               console.error(`Failed to animate drag preview. Code: ${code}, message: ${message}`);
              }
            })
            .onDrop(() => {
@@ -1311,12 +1311,12 @@ animate(options: AnimationOptions, handler: () => void): void
                  .executeDrag(() => { // 建议使用 this.getUIContext().getDragController().executeDrag()接口
                    this.draggingBuilder()
                  }, dragInfo, (err, eve) => {
-                   hilog.info(0x0000, `${JSON.stringify(err)}`, '')
+                   console.error(`Failed to execute drag. Code: ${err.code}, message: ${err.message}`);
                    if (eve && eve.event) {
                      if (eve.event.getResult() == DragResult.DRAG_SUCCESSFUL) {
-                       hilog.info(0x0000, 'success', '');
+                       hilog.info(0x0000, 'testTag', 'success');
                      } else if (eve.event.getResult() == DragResult.DRAG_FAILED) {
-                       hilog.info(0x0000, 'failed', '');
+                       hilog.info(0x0000, 'testTag', 'failed');
                      }
                    }
                  })
@@ -1330,7 +1330,7 @@ animate(options: AnimationOptions, handler: () => void): void
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Vu-cWIuTQ_6sc6stpMA8hQ/zh-cn_image_0000002806146912.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0210FD812A652DE070CB130373F2127692DFAD625709DEF947B21FFCB7D932E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BhxNuKp9Shqkbl_22aioaw/zh-cn_image_0000002838485377.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE289BEEE89A4782B3FACD7A15C74B7023CC29F45984E2C91308270AE8DC1C2D)
 
 ## DragStartRequestStatus^18+^
 

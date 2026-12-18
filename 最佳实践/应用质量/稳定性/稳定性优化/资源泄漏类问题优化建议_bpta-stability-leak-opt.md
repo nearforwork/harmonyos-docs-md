@@ -150,15 +150,15 @@ NATIVE层API： **[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.d
 
 修改方法示例 **：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/I5FA7_cOTpW8NKoHcbF-Nw/zh-cn_image_0000002807502952.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C607531228D2135471DCDCA5DECD097EEA26669E88467AB598E81BDE5D2466C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8pcSIQ9PTdCfnyQiDdusUQ/zh-cn_image_0000002810551724.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=059EC68798536F824E96E1C14E0A4BF39C03D47B006A9C4D525716CE1E4C1410)
 
 ashmem日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/crnUao4zSmOvvOz15fDFKA/zh-cn_image_0000002807782944.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=40413CF041ADC029B74A5631C90993E63887286A8A63BB3F9476F0FCEC0FBCC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IeimRdAmTUeh1kikUV_rdg/zh-cn_image_0000002810391716.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=919D5434EBCED2249CBB5661445D7E721AFFE939229A44688B1FB29D6804E6D1)
 
 ION日志结果示例展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/REOr5hD4Rym5C1I1WB6Tbw/zh-cn_image_0000002835662945.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D121BFC169DDAFA428A92857B66DFD6DFC472120CDC420D5AFD76AD22D49C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LYsqpoV4S9Cmv54FZjRJPw/zh-cn_image_0000002838551643.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4CF5B01396208204EE196E9F14C275D6620A0AF16972BBD5324801B56AB49A)
 
 ## 句柄泄漏问题优化建议
 

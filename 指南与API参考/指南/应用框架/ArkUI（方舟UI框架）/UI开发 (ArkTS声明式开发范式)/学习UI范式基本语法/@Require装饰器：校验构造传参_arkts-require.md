@@ -143,7 +143,7 @@ struct ParentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/dhIZFX5HS5WwYg_h8X4XYg/zh-cn_image_0000002834464329.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=48644A725BF27CAA9A6B78B72D31FE51E3CF3CDB2A85231FF81E99012287E148)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/_HYe0u4DRMm_b7RFSDxe7Q/zh-cn_image_0000002838523015.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=39CFBD5003224694FFB7566961F351ADCCD4DE809E0B53ABBC5240B46F3B5550)
 
 从API version 18开始，使用@Require装饰@State、@Prop、@Provide装饰的状态变量，可以在无本地初始值的情况下直接在组件内使用，不会编译报错。
 

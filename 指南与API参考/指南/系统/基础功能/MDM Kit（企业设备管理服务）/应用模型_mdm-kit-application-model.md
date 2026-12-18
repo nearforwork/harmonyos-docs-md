@@ -14,7 +14,7 @@ MDM应用进程模型继承于普通应用[进程模型](https://developer.huawe
 
 **图1** MDM应用进程模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/hC8A1MdLTx-ZQKOmlWotTg/zh-cn_image_0000002834465543.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC2CEB5C7D66F58D8E00BC1B7F170C876F07776D4C437B7660F8580B6EB8731)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/wGXCMGpHQOW8lGAf-B7TKg/zh-cn_image_0000002810524332.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=F33FFE05A2E5E89A1998434B3656B6D2704260EB834F6469FECDF8E21C4991D4)
 
 ### EnterpriseAdmin进程的生命周期
 
@@ -22,19 +22,19 @@ Admin组件被激活后有独立的进程，支持系统状态变更回调。与
 
 **图2** MDM应用处于前台并且已经激活时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VPZB5-_CQfWjSAF2PFw8vw/zh-cn_image_0000002806145794.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0A45FF7D23DE31F15AD1409853A365112855DEBE7793CB9D86FC75547464BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dbWMGuOXQZqEKqUT37MXvQ/zh-cn_image_0000002838484265.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF97A608A28AB25F80AC5E8B7588E0D0A60E93D304A41C94E775F3130DEBD07B)
 
 **图3** 存在MDM应用的前台进程和EnterpriseAdmin进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Zw2Ojq-CRSe4cYuH63g4Vg/zh-cn_image_0000002834385551.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C1F8B057A6CC39924A0703C504916A97C967FFB67FEE09566F022F664FF98F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/TprlToeBSvWR-lwDU7AOKA/zh-cn_image_0000002810364338.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=35BC3787806139AA3DDEC783D82E2B3D4293DFF82D66D52666AAD9138B71BF60)
 
 **图4** 应用主进程停止时，EnterpriseAdmin进程仍然运行
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/OLu2g51USoSHttVNgQVCJA/zh-cn_image_0000002805985862.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC6157B8DA5FD55D8DE33F6D42141C3BA70BDBCC7995D0232B47EA4385F037BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/l_GBz8cuQkO31j-au0wLEQ/zh-cn_image_0000002838524235.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=F128D1B9A7B4F495430E66CED2806A430C7025675E534A78596BEBCA96E01369)
 
 **图5** EnterpriseAdmin进程支持系统事件回调
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sGJkcEm4THa9Cqff0SQtZQ/zh-cn_image_0000002834465545.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8A8CED33CE67D14AEB397FDFD8AC4F6FF049B309AE033486D285BC62D3C6BDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gLCrH-G6Rk-aQ01M9vOKkA/zh-cn_image_0000002810524334.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC039910FD1416E557DB31AE90ED96AF6300951DE71C9FF1F12CD5EA27A1118)
 
 * onAdminEnabled：当MDM应用的Admin组件被激活时的事件回调。
 * onAdminDisabled：当MDM应用的Admin组件被解除激活时的事件回调。
@@ -70,5 +70,5 @@ MDM管控接口使用[ACL授权](https://developer.huawei.com/consumer/cn/doc/ha
 
 **图6** EDM服务校验逻辑
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/TNkhOk7DSC2EQGgUUQG5tA/zh-cn_image_0000002806145796.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F2E60A02468C399FBCEA637C050234A9D1991B1B78FB9591E30094C9872F62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JZeFveeRSomomYzu3ictEw/zh-cn_image_0000002838484267.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE306E211587EE32CEDE30323AAA510EA148292E73AA7B1BE27451FCCA6FF3AB)
 

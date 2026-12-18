@@ -13,7 +13,7 @@ UIContext实例对象，用于提供与当前UI实例关联的上下文能力，
 
 **示例：**
 
-以下示例展示了三种获取UIContext实例的方法，三种方法获取到的UIContext没有差异。三种方法分布在两个文件中，因此由两个互相独立的示例脚本承载：示例脚本一须完整拷贝到UIAbility文件EntryAbility.ets中，示例脚本二须完整拷贝到页面文件index.ets中，请勿将两个脚本拷贝到同一个文件。
+以下示例展示了三种获取UIContext实例的方法，三种方法获取到的UIContext没有差异。三种方法分布在两个文件中，因此由两个互相独立的示例脚本承载：示例脚本一需完整拷贝到UIAbility文件EntryAbility.ets中，示例脚本二需完整拷贝到页面文件index.ets中，请勿将两个脚本拷贝到同一个文件。
 
 **示例脚本一（EntryAbility.ets）：**
 
@@ -483,7 +483,7 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/1cN3A8MAQViXZkjhHQ2Ynw/zh-cn_image_0000002834386693.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EB6D1C6545EFBD5B4B7DA84A39B1A35271A74A9C0FA4762394BAEE8598E8E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/iX_93g_DTGuYHq8ieNAW1A/zh-cn_image_0000002810365466.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F632435F703C216ACE3B514C07EB4AF0A187408949B30C3F0789C4AB7CD5B6)
 
 ## getFont
 
@@ -920,7 +920,7 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/C4uHHwhxTtiqRdXJlA3aDw/zh-cn_image_0000002805987002.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=71FAF6D06527F02678A3E09415C717BC86BF39DB49997552E5467746985008AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/N_LMY1d8QaKSqqa0DE5aRA/zh-cn_image_0000002838525365.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=4186EBF2108D694E3EF521425AC5C675412E9488C029F43C2845FB9F994EA499)
 
 ## animateTo
 
@@ -1461,7 +1461,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iWQo6OauSL6SVNCIvXecWQ/zh-cn_image_0000002834466685.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=238FC99AAC5FCBC96AF213AD17E357D9DD578E7B7EBE0194E5FA2D8D85857465)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/HtqalNgXTgiFDWjaVRdfoQ/zh-cn_image_0000002810525462.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2337303B0573157A42F1E6C904449FB4C08A7AE9B933DB2812E826A7A0C2470)
 
 ## showActionSheet
 
@@ -1537,7 +1537,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/moU1IwytRXmyuip-fWnlRQ/zh-cn_image_0000002806146930.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3844F59F9425F06FB54D775457D8DECEA4CED1D4A008EECBB7033F10F2E3BB6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/97FvFSCrTDCdajymYFz6KQ/zh-cn_image_0000002838485395.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=2100C34A7E15F879C8AEEE6DC365AE33884FD290F2102D3F39109C7251C565D2)
 
 ## showDatePickerDialog
 
@@ -1617,7 +1617,7 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CdUryEqzQJ-Z__IO1yBZYQ/zh-cn_image_0000002834386695.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA56661968249CF22D1312FE11D1E325A10715FFDD807B4307EBB3E9F50903E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/7rLmaDrkS_Wg4viYdpjtfQ/zh-cn_image_0000002810365468.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB27812DE9B54116BB1BBCBDBBBF5EA61862F04DCF43073A8CD248988161219)
 
 ## showTimePickerDialog
 
@@ -1769,7 +1769,7 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/2A_euSMyRcCJJ9s4EaDitw/zh-cn_image_0000002805987004.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=C797DA96954360404F92F09F583BCAF0529E1356AA6712F4AFCD5AE4E0076583)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/6lLN0bl5R9moQ2xsQwGhkw/zh-cn_image_0000002838525367.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3B07CD5272E6661FB6639D521D2CFC1FD501A93699460BC12C179BB94C4723)
 
 ## showTextPickerDialog^20+^
 
@@ -3877,7 +3877,7 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/UHHs1WfsQCm3Z-g7SWmoSQ/zh-cn_image_0000002834466689.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=71585695700222A1CD9D7ABF93063674CF44549E9F30DB20B4E15964AE450B61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1FX6hYacQ1KW70X_V0RZWQ/zh-cn_image_0000002810525464.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C27013B372E38D6B5796DAB4F1A45926F04A03F36ACFEAE41F01448570C36DB)
 
 ## unbindTabsFromScrollable^13+^
 
@@ -4562,7 +4562,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/zwtOSMKBTdKOkfdMqRk62w/zh-cn_image_0000002806146932.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50718D20BA8D9962A16246D34C78C3CFEBDA859DA5325C904B684897E140843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/113qZDYDR56B8eoSyPu83w/zh-cn_image_0000002838485397.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF106631593460BF4ED818246581509AFA98DE3AC95DA16A256E00BEE22F14B)
 
 ## getPageRootNode^24+^
 
@@ -4717,7 +4717,7 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MkjsVYXQSDKgSIEgTyhIUg/zh-cn_image_0000002834386697.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061808Z&HW-CC-Expire=31536000000&HW-CC-Sign=3827FE356137464BEFB9EBA6244D80A4F308F640F9611A1B132666435518A025)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/aFD-B5zkQSWff0UjLbQxCw/zh-cn_image_0000002810365470.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121227Z&HW-CC-Expire=31536000000&HW-CC-Sign=E100F4C42B2A778A85E32E5A538BF43819D5455F1F80F572FDEF21E8A00CF671)
 
 ## isEasySplit^24+^
 

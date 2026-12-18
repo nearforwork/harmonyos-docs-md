@@ -30,7 +30,7 @@
 
 ## 开发步骤
 
-获取图片专有元数据相关API的详细介绍请参见[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource)和[Metadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-metadata)。
+获取图片专有元数据相关API的详细介绍请参见[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource)和[ImageMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-i#imagemetadata23)。
 
 1. 全局导入Image模块，根据实际需求导入对应的Kit模块。
 

@@ -77,7 +77,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    > 抓取采样栈有内存开销，影响功耗性能，只建议开发者在本地调试时使用自定义参数功能。
    >
    > 此外，Debug版本应用，采样栈每日采集次数阈值范围为：[-1, 100]； Release版本应用，采样栈每日采集次数阈值范围为阈值范围：[0, 20]，详见[CpuUsageHighPolicy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hiviewdfx-hiappevent#cpuusagehighpolicy22)。
-4. 工程中添加"entry > src > main > ets > works> worker.ets"文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下：
+4. 工程中添加"entry > src > main > ets > workers> worker.ets"文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下：
 
    ```TypeScript
    import { worker } from '@kit.ArkTS';
@@ -100,11 +100,12 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    import { worker } from '@kit.ArkTS';
       
    export default class CpuTester {
-     private workerInstance: worker.ThreadWorker = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+     private workerInstances: Array<worker.ThreadWorker> = [];
      start(threadNum: number) {
        for (let index = 0; index < threadNum; index++) {
-         this.workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
-         this.workerInstance.postMessage('msg');
+         let workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+         this.workerInstances.push(workerInstance);
+         workerInstance.postMessage('msg');
        }
      }
    }

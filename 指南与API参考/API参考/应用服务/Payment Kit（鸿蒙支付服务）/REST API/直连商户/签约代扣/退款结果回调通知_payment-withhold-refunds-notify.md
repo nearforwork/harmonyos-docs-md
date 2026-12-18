@@ -69,7 +69,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 POST /hw/pay/callback HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
@@ -113,7 +113,7 @@ Content-Type: application/json;charset=UTF-8
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

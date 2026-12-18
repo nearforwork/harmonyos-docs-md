@@ -31,9 +31,9 @@
 
 如下为图片编码调用关系图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/tztlbWWCRw6DS77PYNoFUQ/zh-cn_image_0000002805986046.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B26A2F3B1F3C0240798930705057B312594683DF1070D70A5465759118D21A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NL8UEXZ7TEeJ1sfSk48lew/zh-cn_image_0000002838524417.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=468EB23FBA43727BBD449700E4354C6104E80D965668F99053B8D933A32EFE1E)
 
-### 在 CMake 脚本中链接动态库
+### 在CMake脚本中链接动态库
 
 ```cmake
 target_link_libraries(entry PUBLIC libace_napi.z.so)

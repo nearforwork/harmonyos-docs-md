@@ -6,7 +6,7 @@ RCP进行文件下载时，如何对下载进度实时监听？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_K0DR7HFT-KMCr6dgPe81A/zh-cn_image_0000002658851747.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC99528DF7F55863B049B0E75FD11F223025AEA63DEA61AE0ECF33857A5E627 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/_K0DR7HFT-KMCr6dgPe81A/zh-cn_image_0000002658851747.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1763F0D3F2292D107C71A8A30E39B42D3E8512385908C26909A3C938A59AE33 "点击放大")
 
 ## 解决方案
 

@@ -537,6 +537,12 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
 |:----|:---------------------------------------------------------------------------------------------|:-|:----|
 |event|[KeyEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keyevent)|是|按键事件。|
 
+**返回值：**
+
+|类型|说明|
+|:------------|:---------------|
+|Promise<void>|Promise对象，无返回结果。|
+
 **错误码：**
 
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[媒体会话管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-avsession)。
@@ -549,12 +555,6 @@ sendAVKeyEvent(event: KeyEvent): Promise<void>
 |600103|The session controller does not exist.|
 |600105|Invalid session command.|
 |600106|The session is not activated.|
-
-**返回值：**
-
-|类型|说明|
-|:------------|:--------------------------------|
-|Promise<void>|Promise对象。当事件发送成功，无返回结果，否则返回错误对象。|
 
 **示例：**
 
@@ -1414,8 +1414,12 @@ isDesktopLyricEnabled(): Promise<boolean>
 |6600103|The session controller does not exist.|
 |6600111|The desktop lyrics feature is not supported.|
 
+**示例：**
+
 ```ts
-avcontroller.isDesktopLyricEnabled();
+avcontroller.isDesktopLyricEnabled().then((enabled: boolean) => {
+  console.info(`Succeeded in getting whether the desktop lyric feature is enabled, enabled: ${enabled}`);
+});
 ```
 
 ## onDesktopLyricEnabled^23+^
@@ -1959,7 +1963,7 @@ on(type: 'callMetadataChange', filter: Array<keyof CallMetadata> | 'all', callba
 |:-------|:--------------------------------------------------------------------------------------------------------------------------------|:-|:---------------------------------------------------------------|
 |type|string|是|事件回调类型，支持事件'callMetadataChange'：当通话元数据变化时，触发该事件。|
 |filter|Array<keyof CallMetadata>|'all'|是|Array<keyof CallMetadata> 表示关注Array中的字段变化。 'all'表示关注通话元数据所有字段变化。|
-|callback|Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#callmetadata11)>|是|回调函数，参数callmetadata是变化后的通话元数据。|
+|callback|Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#callmetadata11)>|是|回调函数，参数为变化后的通话元数据。|
 
 **错误码：**
 
@@ -1998,9 +2002,9 @@ off(type: 'callMetadataChange', callback?: Callback<CallMetadata>): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:--------------------------------------------------------------------------------------------------------------------------------|:-|:------------------------------------------------------------|
+|:-------|:--------------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------|
 |type|string|是|需要取消的监听事件类型，当前支持的事件类型为'callMetadataChange'。|
-|callback|Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#callmetadata11)>|否|回调函数，参数calldata是变化后的通话元数据。 该参数为可选参数，若不填写该参数，则认为取消所有相关会话的事件监听。|
+|callback|Callback<[CallMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#callmetadata11)>|否|回调函数，参数为变化后的通话元数据。 该参数为可选参数，若不填写该参数，则认为取消所有相关会话的事件监听。|
 
 **错误码：**
 
@@ -2761,7 +2765,7 @@ avcontroller.off('customDataChange');
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-getAVPlaybackStateSync(): AVPlaybackState;
+getAVPlaybackStateSync(): AVPlaybackState
 
 使用同步方法获取当前会话的播放状态。
 

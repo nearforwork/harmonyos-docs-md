@@ -77,7 +77,7 @@
            Camera_ErrorCode ret = OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode(cameraManager, &camera,
                Camera_SceneMode::NORMAL_PHOTO, &cameraOutputCapability);
            if (cameraOutputCapability == nullptr || ret != CAMERA_OK) {
-               OH_LOG_ERROR(LOG_APP, "OH_CameraManager_GetSupportedCameraOutputCapability failed.");
+               OH_LOG_ERROR(LOG_APP, "OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode failed.");
                return cameraOutputCapability;
            }
            // ...
@@ -88,7 +88,7 @@
 
    通过[OH_CameraManager_CreatePhotoOutputWithoutSurface()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-manager-h#oh_cameramanager_createphotooutputwithoutsurface)方法创建拍照输出流。
 
-   可以通过[OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-manager-h#oh_cameramanager_getsupportedfullcameraoutputcapabilitywithscenemode)获取相机在指定模式下支持的完整输出能力cameraOutputCapability，参考步骤2。在cameraOutputCapability的photoProfiles中选择支持YUV格式的profile，作为创建拍照输出流的参数photoProfile。
+   可以通过[OH_CameraManager_GetSupportedFullCameraOutputCapabilityWithSceneMode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-camera-manager-h#oh_cameramanager_getsupportedfullcameraoutputcapabilitywithscenemode)获取相机在指定模式下支持的完整输出能力cameraOutputCapability，参考步骤4。在cameraOutputCapability的photoProfiles中选择支持YUV格式的profile，作为创建拍照输出流的参数photoProfile。
 
        Camera_ErrorCode NDKCamera::CreatePhotoOutputWithoutSurfaceId()
        {

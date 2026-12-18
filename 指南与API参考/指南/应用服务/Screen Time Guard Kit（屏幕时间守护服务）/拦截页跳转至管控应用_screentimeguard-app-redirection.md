@@ -6,17 +6,17 @@ Screen Time Guard Kit支持用户通过被管控应用拦截页跳转至当前�
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/ah6FsLsJRTe_sQ-EwcEEEw/zh-cn_image_0000002834386391.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F8D3BD86FCCA3F6CD6F6D2CA9EDB095D3B974AB3A8644B63B71098C79303873)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/T7FZsU48TCil8bsaEFstfw/zh-cn_image_0000002810365170.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C3D8C81E1B7C1CCEECCF07E2DB981C1F754EE7B8AA6F1B2A1C57DA991E0148F)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/MPbzPQ-IQdyRAtGf7eseEg/zh-cn_image_0000002806146634.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C55F30C7242874E235BE2C47F777EB6A1047C24555F87F12102217E7784C1E6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Tg-dlpv5StyMg8yWXEFGkw/zh-cn_image_0000002838485101.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=1754E9714C10DC82BABF4BEA4FEB6984D5F13FA705458662FECB7862C0A28530)
 
 流程说明：
 
 1. 应用的某一管控规则生效，导致被管控应用不可用时，用户点击被管控应用，健康使用设备会拉起该应用的拦截页面。
 
-2. 用户点击拦截页面下方跳转按钮，健康使用设备查询被管控应用的token和对被管控应用生效的规则，将规则相关信息写入want自定义参数中。
+2. 用户点击拦截页面下方跳转按钮，健康使用设备查询被管控应用的token以及对被管控应用生效的规则，并将这些规则信息写入want自定义参数中。
 
 3. 健康使用设备调用[startAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startability)接口拉起管控应用，传递的want参数携带当前管控规则相关信息。
 

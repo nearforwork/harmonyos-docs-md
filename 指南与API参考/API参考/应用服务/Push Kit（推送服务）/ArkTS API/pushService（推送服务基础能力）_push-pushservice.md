@@ -8,7 +8,7 @@
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-pQ8jDuMQNuAKrSKtNnd9w/zh-cn_image_0000002805988602.png?HW-CC-KV=V1&HW-CC-Date=20261215T061748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD79CA0B4EFBAAB897A020D1DB0B4199062FEAE0A3E218D6C32DAD4CCD4B9FE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/x37ZiFZ_QU2Q6TkX0oX35w/zh-cn_image_0000002838526957.png?HW-CC-KV=V1&HW-CC-Date=20261217T121204Z&HW-CC-Expire=31536000000&HW-CC-Sign=96433DB4CA15B976025E73CEBD11003E0FC44FBB6C0CBC24AC08F2AE5A565BFC)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -24,7 +24,7 @@ Push Token一般情况不会变化，仅下列场景Push Token会发生变化：
 
 * 将设备带至海外其他国家或者地区后，Push Kit会更新设备的Push Token。更新后的Push Token通过[pushService.on('tokenUpdate')](#pushserviceontokenupdate)接口的回调返回。
 
-开发者应建立和维护好设备、应用实例与Push Token之间的关系。HarmonyOS提供[ODID](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-basics-service-kit-14)（开发者匿名设备标识符），同一设备上运行的同一个开发者的应用，ODID相同。建议使用ODID作为设备标识、[AAID](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-aaid-api)作为应用实例标识。
+开发者应建立和维护好设备、应用实例与Push Token之间的关系。HarmonyOS提供[ODID](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/basic-services-kit-faq-0004)（开发者匿名设备标识符），同一设备上运行的同一个开发者的应用，ODID相同。建议使用ODID作为设备标识、[AAID](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-aaid-api)作为应用实例标识。
 
 * **应用内多账号消息推送**
 
@@ -47,7 +47,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/LA9foFQYTfm-6WfY2K1CcA/zh-cn_image_0000002834468293.png?HW-CC-KV=V1&HW-CC-Date=20261215T061748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1549A10A4CC154A2DA46D5E46D31CEBADE5D0AF634CC57B9436C987BE15E95F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CxTFF3OQS3iShuSU3iHuGg/zh-cn_image_0000002810527054.png?HW-CC-KV=V1&HW-CC-Date=20261217T121204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1313BBBC26C51FBD1B65F7956A8BE04C1609300FF180C967757EFACCEEEB625)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

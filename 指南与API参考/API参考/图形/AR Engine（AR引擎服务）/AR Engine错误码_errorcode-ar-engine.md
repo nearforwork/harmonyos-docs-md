@@ -228,11 +228,11 @@ The number of images added exceeds the maximum.
 
 **可能原因**
 
-将图像到跟踪图像数据库超出了最大数量限制。
+将图像添加到跟踪图像数据库超出了最大数量限制。
 
 **处理步骤**
 
-排查应用在添加图像到跟踪图像数据库是否超过最大数量限制。
+排查应用在添加图像到跟踪图像数据库时是否超过最大数量限制。
 
 1. 如果使用ArkTS开发，最大数量限制可以通过[ARAugmentedImageDatabase.getCapacity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#araugmentedimagedatabasegetcapacity)获取，数据库中已经存储的图像数量可通过[ARAugmentedImageDatabase.getImageCount](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#araugmentedimagedatabasegetimagecount)获取。
 

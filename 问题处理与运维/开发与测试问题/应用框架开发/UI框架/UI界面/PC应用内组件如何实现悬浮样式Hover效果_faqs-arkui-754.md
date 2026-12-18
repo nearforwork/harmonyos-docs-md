@@ -6,7 +6,7 @@ PC应用如何实现鼠标悬停在组件上时，组件UI效果变更？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uBql9B8ETBK8sTBKxTGCrg/zh-cn_image_0000002628395472.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093741Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA03EB7B1EB52E198A1DD5C0106DAE07236A5AD7D14BA36C8094E967F5E69D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/uBql9B8ETBK8sTBKxTGCrg/zh-cn_image_0000002628395472.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF6EFC3B8489BDD21D188E5DB678A210EF62882B9E8A52F2018F6E0B1490F9B "点击放大")
 
 ## 背景知识
 

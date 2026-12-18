@@ -41,7 +41,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/BujHo9bUQLe_ywuSbm__1g/zh-cn_image_0000002834465467.png?HW-CC-KV=V1&HW-CC-Date=20261215T061735Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4F0C5BD837D88AFB6B581B1A6B2AB1C992B078708D8559BF13BF471425ED90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ajSb3tkMRt-YUmOo4Ek3dw/zh-cn_image_0000002810524256.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDEAD4EE3A725A6DDA0863B279EC089C4FDD316E517B49DD61CB4B91C8B7813)
 
 **生成应用密钥流程说明：**
 
@@ -95,7 +95,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
 
    // 生成应用密钥
    try {
-     let appSecureKey: Promise<Uint8Array> = soter.generateAppSecureKey(keyType);
+     let appSecureKey: Uint8Array = await soter.generateAppSecureKey(keyType);
      // ...
    } catch (error) {
      const err = error as BusinessError;
@@ -104,7 +104,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
    }
    // 生成authKey
    try {
-     let authKey: Promise<soter.SignedResult> = soter.generateAuthKey(keyAlias, keyType);
+     let authKey: soter.SignedResult = await soter.generateAuthKey(keyAlias, keyType);
    } catch (error) {
      const err = error as BusinessError;
      console.error(`Failed to generate auth key. Code is ${err.code}, message is ${err.message}`);
@@ -164,7 +164,7 @@ SOTER旨在提供一套生物认证平台和标准，使得业务可以采用设
    ```TypeScript
    let keyAlias: string = 'keyAlias'; // 开发者自定义密钥别名
    try {
-     soter.deleteAuthKey(keyAlias);
+     await soter.deleteAuthKey(keyAlias);
      // ...
    } catch (error) {
      const err = error as BusinessError;

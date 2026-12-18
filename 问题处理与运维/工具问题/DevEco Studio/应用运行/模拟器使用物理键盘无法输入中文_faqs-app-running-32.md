@@ -8,5 +8,5 @@
 
 模拟器不支持物理键盘输入中文。如需输入中文，点击输入框时会弹出软键盘，使用软键盘进行输入。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SaKAfxhFTZ2XzIYbmg4l4A/zh-cn_image_0000002654838079.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E83AE7893F63942B352F03C2FB179725B8C235BA039E9497DD248E29A20EAAD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SaKAfxhFTZ2XzIYbmg4l4A/zh-cn_image_0000002654838079.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=60316E3ACCBF8DB509F5F958C05CDBCF5E6FDB975CB3C94836E91FBD02BD0AFC)
 

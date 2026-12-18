@@ -516,7 +516,7 @@ user close service.
 
 **处理步骤**
 
-请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wIKKg0FRQ_ammNRG3Pag0A/zh-cn_image_0000002805988610.png?HW-CC-KV=V1&HW-CC-Date=20261215T061749Z&HW-CC-Expire=31536000000&HW-CC-Sign=47CA47097AE7B41CBC412F19AF17D1FA040FD71631ECEC804505BAEE2D6E1D25 "单击放大")，再点击"动态管理"，在"服务动态"列表找到对应的场景开关进行操作。
+请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/NcgjqMazQAKQS1HsKjCrEQ/zh-cn_image_0000002838526965.png?HW-CC-KV=V1&HW-CC-Date=20261217T121206Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D60AF7A2790D14445903FD7ACCEF7A655C4EF294D95993A34D349361DB6F07 "单击放大")，再点击"动态管理"，在"服务动态"列表找到对应的场景开关进行操作。
 
 ### 82600014 非法的图片资源ID
 
@@ -600,9 +600,9 @@ no authorization device.
 
 添加路径：
 
-* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Ws0dnBoxQlGsSPtqhylWZA/zh-cn_image_0000002805988610.png?HW-CC-KV=V1&HW-CC-Date=20261215T061749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E847A2E339158F8D945592DA1AE0F4FEBB413540215299A83A47973B35C25E8 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
+* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/H-lL3ZpOTX-XtmfilPImxQ/zh-cn_image_0000002838526965.png?HW-CC-KV=V1&HW-CC-Date=20261217T121206Z&HW-CC-Expire=31536000000&HW-CC-Sign=210E9EA38BF75400827817FF78F2A6529343C3A57CD30406DF3A9F36AB845F77 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
 
-* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/xQsFAQHSQaKO-LjWK_e0Vw/zh-cn_image_0000002805988610.png?HW-CC-KV=V1&HW-CC-Date=20261215T061749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3AE81DE562D218F8B92237AAA0B302055FB3DAEC473008C439D20F3136B1D2 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
+* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/JvlxPX13QhaAyNMf3jg3XA/zh-cn_image_0000002838526965.png?HW-CC-KV=V1&HW-CC-Date=20261217T121206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE3D7CA03CAB5B10C75F6C4665DC99493E44F7EA77B03DC50CB4718364FEF19 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
 
 ### 82600018 服务动态事件已结束
 

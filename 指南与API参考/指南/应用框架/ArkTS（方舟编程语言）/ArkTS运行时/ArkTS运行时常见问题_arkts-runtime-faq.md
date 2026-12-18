@@ -266,7 +266,7 @@ let res = str.replace(/^/, 'abc');
 
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件"Throw error:"，即可查看到Async函数内产生的异常信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2D5m1TPAQFCF-qQKO06KKg/zh-cn_image_0000002806144496.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A6BD5559BF94F1BB9F6ED34742AD6B0524496E00C0FDAADC8C385D63DC0FD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/bU9xNIMRRXGlNaBu_Shi0A/zh-cn_image_0000002810523030.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54A7D16B3180D5C0A6E94E5E5D26750EA93D0EB6D3E87BEDF41881E40A27E7C)
 
 ## Array.flatMap()接口常见问题
 
@@ -330,7 +330,7 @@ let res = arr3.flatMap(x => x);
 let res = arr3.map(x => x).flat();
 ```
 
-### Proxy的handler对象中key类型与ECMAScript规范定义不一致
+## Proxy的handler对象中key类型与ECMAScript规范定义不一致
 
 在Proxy对象的handler函数中，对于数字类型的key，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
 
@@ -420,7 +420,7 @@ let res = arr3.map(x => x).flat();
 >
 > 上述demo中部分语法，如 "3 in px", "delete px[2]", "Reflect.deleteProperty"，在ets文件中不可用。
 
-### JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
+## JSON.stringify()接口的replacer函数中数组索引的key类型与ECMAScript规范定义不一致
 
 JSON.stringify()接口的replacer函数中，对于数组索引key的类型，ArkTS当前实现是采用保持数字类型不变，但是按照ECMAScript规范，应当转为string类型。
 

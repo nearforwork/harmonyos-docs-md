@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/luKkx9boQ0KI6VTJ8d4eGg/zh-cn_image_0000002834386095.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1739F45FA0EB1A9B405516AB4E33E85AF82652CF7DD55B498023A0E4C87D23F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/4m6bCZOITZ-iTQ4gbLpkAw/zh-cn_image_0000002810364876.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=B289463200FC7AAA2E4A267BDA61855513E03A5177FEEAF9BA28EA083A8963C3)
 
 1. 游戏启动后调用[gamePerformance.init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
 

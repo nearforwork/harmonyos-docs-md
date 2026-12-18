@@ -47,5 +47,5 @@
 
 端云文件协同能力基于系统级服务构建，由 cloudfiledaemon 进程提供基础文件操作、元数据管理、分片预读等核心功能；cloudfileservice 进程则在后台自动与云端服务进行交互，根据业务需求变化触发并完成文件上下行，文件缓存，同时也提供了接口支持版本管理和主动触发同步任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AXzcOEfuQCmdc--Np-DNSA/zh-cn_image_0000002805985600.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8BE6BA7945FE82C9F96030CA6025EB0A15A7CFF24396503BC25C071AA6843A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RNJJt6mgQVS6Xt7r6FfXIg/zh-cn_image_0000002838523973.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A06CB3D366663B4C8CAC3DCAA0BF7EF9632A2B75AAC332CDA09B05F3F56608B)
 

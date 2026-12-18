@@ -52,9 +52,9 @@ import { gamePlayer } from '@kit.GameServiceKit';
 >
 > gamePlayerId、teamPlayerId、thirdOpenId的参数值要求如下：
 >
-> * 若是互通场景，teamPlayerId和thirdOpenId必须为空，需要传入gamePlayerId。
+> * 若是互通场景：必须传入gamePlayerId值；teamPlayerId和thirdOpenId必须同时保持空对象，且不能传入空串或任何默认值。
 >
-> * 若是绑定场景，gamePlayerId必须为空，需要传入teamPlayerId和thirdOpenId。
+> * 若是绑定场景：必须同时传入teamPlayerId值和thirdOpenId值；gamePlayerId必须保持空对象，且不能传入空串或任何默认值。
 
 |**名称**|**类型**|只读|可选|**说明**|
 |:-----------|:-----|:-|:-|:-----------------------------------------------------|
@@ -172,12 +172,12 @@ import { gamePlayer } from '@kit.GameServiceKit';
 **起始版本：** 5.0.0(12)
 
 |**名称**|**类型**|只读|可选|**说明**|
-|:----------------|:----------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|accountName|string|否|否|账号名。 - 若玩家选择华为账号，则返回"hw_account"。 - 若玩家选择开发者提供的游戏官方账号，则返回传入的ThirdAccountInfo.accountName。 - 若登录过程中出现异常，则返回"official_account"。 "official_account"表示目前无法返回具体的账号名，建议从开发者提供的账号中选择其中一个登录。 建议最大长度19个字符，超出的文字将以省略号进行展示。|
+|:----------------|:----------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|accountName|string|否|否|账号名。 - 若玩家选择华为账号，则返回"hw_account"。 - 若玩家选择开发者提供的游戏官方账号，则返回传入的ThirdAccountInfo.accountName。 - 若登录过程中出现异常，则返回"official_account"。 "official_account"表示目前无法返回具体的账号标识符，建议从开发者提供的账号中选择其中一个登录。 建议最大长度19个字符，超出的文字将以省略号进行展示。|
 |needBinding|boolean|否|否|玩家标识是否需要绑定游戏官方账号。 - true：为绑定场景，需要绑定游戏官方账号。 - false：为互通场景，无需绑定游戏官方账号。 游戏服务器需要根据玩家选择的登录场景进行适配： - 互通场景下，服务器需与HarmonyOS系统的渠道包策略保持一致。 - 绑定场景下/选择游戏官方账号登录场景下，服务器策略和游戏官方包保持一致。|
 |boundPlayerInfo|[BoundPlayerInfo](#boundplayerinfo)|否|否|与华为PlayerId绑定的游戏官方账号信息。|
 |localPlayer|[GSKLocalPlayer](#gsklocalplayer)|否|否|玩家信息。|
-|accountIdentifier|string|否|是|当前账号的唯一标识符，用来判断玩家选择的账号： - 若玩家选择华为账号登录，则返回"hw_account"。 - 若玩家选择开发者提供的游戏官方账号，则返回传入的ThirdAccountInfo.accountIdentifier。 - 若登录过程中出现异常，则返回"official_account"。 "official_account"表示目前无法返回具体的账号名，建议从开发者提供的账号中选择其中一个登录。 最大长度为32个字符。 **起始版本：** 6.0.2(22)|
+|accountIdentifier|string|否|是|当前账号的唯一标识符，用来判断玩家选择的账号： - 若玩家选择华为账号登录，则返回"hw_account"。 - 若玩家选择开发者提供的游戏官方账号，则返回传入的ThirdAccountInfo.accountIdentifier。 - 若登录过程中出现异常，则返回"official_account"。 "official_account"表示目前无法返回具体的账号标识符，建议从开发者提供的账号中选择其中一个登录。 最大长度为32个字符。 **起始版本：** 6.0.2(22)|
 
 ## PlayerChangedResult
 
@@ -669,7 +669,7 @@ bindPlayer(context: common.UIAbilityContext, thirdOpenId: string, teamPlayerId: 
 |:-----------|:--------------------------------------------------------------------------------------------------------------------------------------|:-----|:---------------------------------|
 |context|common.[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext)|是|上下文信息。|
 |thirdOpenId|string|是|游戏官方账号ID。 最大长度128个字符。|
-|teamPlayerId|string|是|玩家华为账号对应的teamPlayerId。 最大长度128个字符。|
+|teamPlayerId|string|是|玩家华为账号对应的teamPlayerId。 最大长度256个字符。|
 
 **返回值：**
 

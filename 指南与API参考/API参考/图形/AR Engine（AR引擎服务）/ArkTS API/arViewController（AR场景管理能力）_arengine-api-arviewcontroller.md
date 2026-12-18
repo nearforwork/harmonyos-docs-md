@@ -598,7 +598,7 @@ setBlendShapeWeight(node: Node, type: arEngine.ARBlendShapeType, weight: number)
 
 |参数名|类型|必填|说明|
 |:-----|:------------------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP齐世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
+|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP的世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 |type|[arEngine.ARBlendShapeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#arblendshapetype)|是|微表情类型。|
 |weight|number|是|微表情权重，范围是0到1。|
 
@@ -655,7 +655,7 @@ getBlendShapeWeight(node: Node, type: arEngine.ARBlendShapeType): number | null
 
 |参数名|类型|必填|说明|
 |:---|:------------------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP齐世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
+|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP的世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 |type|[arEngine.ARBlendShapeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#arblendshapetype)|是|微表情类型。|
 
 **返回值：**
@@ -978,7 +978,7 @@ abstract onAnchorAdd(ctx: ARViewContext, node: Node, anchor: arEngine.ARAnchor):
 |参数名|类型|必填|说明|
 |:-----|:--------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |ctx|[ARViewContext](#arviewcontext)|是|当前ARView的上下文信息（ARViewContext）。|
-|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP齐世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
+|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP的世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 |anchor|[arEngine.ARAnchor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#aranchor)|是|新平面对应的新创建的锚点。 **说明：** [ARAnchor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#aranchor)的位姿使用了AR Engine重力对齐世界坐标系。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 
 **示例：**
@@ -1018,7 +1018,7 @@ abstract onAnchorUpdate(ctx: ARViewContext, node: Node, anchor: arEngine.ARAncho
 |参数名|类型|必填|说明|
 |:-----|:--------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |ctx|[ARViewContext](#arviewcontext)|是|当前ARView的上下文信息（ARViewContext）。|
-|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP齐世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
+|node|[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)|是|新建锚点对应的AR场景节点。 **说明：** Node属于AGP（Ark Graphics Platform）渲染引擎能力，使用了AGP的世界坐标系，与AR Engine所使用的重力对齐世界坐标系不一致，与anchor参数一同使用时需注意区分。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 |anchor|[arEngine.ARAnchor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#aranchor)|是|更新锚点。 **说明：** [ARAnchor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-api-arengine#aranchor)的位姿使用了AR Engine重力对齐世界坐标系。具体参见[坐标系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-overview#坐标系说明)。|
 
 **示例：**

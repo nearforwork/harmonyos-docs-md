@@ -6,7 +6,7 @@
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/xR0w-9r_QSeEv2X1aB8VLg/zh-cn_image_0000002834385371.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B231C831DBC6533C6E44B48F6D3D185D71941BA3E35A39DB6545CD7A27A7BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/yg6uFWE8REOCcTQgsbv_UQ/zh-cn_image_0000002810364158.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA5B4720D92BE34366CD721EAD9FCBF240E808CF945FD318BEC60F4957CE9C4C)
 
 * 前台应用根据应用场景，设置应用期望的沉浸模式。
 * 输入法框架在拉起输入法应用时会将前台应用期望的沉浸模式传递给输入法应用。
@@ -37,7 +37,7 @@
    })
    ```
 
-3. 输入法应用设置沉浸模式[setimmersivemode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethodengine#setimmersivemode15)。
+3. 输入法应用设置沉浸模式[setImmersiveMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethodengine#setimmersivemode15)。
 
    * IMMERSIVE表示沉浸模式由输入法应用决定。
    * 输入法应用不能设置IMMERSIVE模式给输入法框架。

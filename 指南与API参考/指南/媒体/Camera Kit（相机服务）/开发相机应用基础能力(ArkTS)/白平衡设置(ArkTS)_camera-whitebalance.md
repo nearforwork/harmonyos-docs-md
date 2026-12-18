@@ -18,7 +18,7 @@
    * 方法一：通过[isWhiteBalanceModeSupported](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalancequery#iswhitebalancemodesupported20)判断是否支持该白平衡模式。再通过[setWhiteBalanceMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance#setwhitebalancemode20)和[getWhiteBalanceMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance#getwhitebalancemode20)分别设置和查看白平衡模式（只能查看当前已设置的白平衡模式）。该接口提供白平衡模式设置，目前包括：自动、手动、阴天、白炽光、荧光、日光和锁定。当同时设置白平衡模式和设置白平衡值时，仅可生效一种，默认白平衡模式优先生效。
 
      ```TypeScript
-     isWhiteBalanceModeSupported(session: camera.PhotoSession | camera.VideoSession): boolean {
+     isWhiteBalanceModeSupported(session: camera.PhotoSession | camera.VideoSession | camera.SecureSession): boolean {
        let status: boolean = false;
        let whiteBalanceMode: camera.WhiteBalanceMode | undefined = undefined;
        try {
@@ -39,7 +39,7 @@
    * 方法二：通过[getWhiteBalanceRange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalancequery#getwhitebalancerange20)接口，获取当前设备支持的白平衡值范围。再通过[setWhiteBalance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance#setwhitebalance20)和[getWhiteBalance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance#getwhitebalance20)分别设置和查看白平衡值（只能查看当前已设置的白平衡值）。
 
      ```TypeScript
-     getWhiteBalanceRange(session: camera.PhotoSession | camera.VideoSession): number[] {
+     getWhiteBalanceRange(session: camera.PhotoSession | camera.VideoSession | camera.SecureSession): number[] {
        let range: number[] = [];
        try {
          range = session.getWhiteBalanceRange();

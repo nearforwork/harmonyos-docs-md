@@ -11,8 +11,8 @@
 不同国家对文本对齐方式和读取顺序有所不同，例如英语采用从左到右的顺序，阿拉伯语和希腊语则采用从右到左（RTL）的顺序。为满足不同用户的阅读习惯，ArkUI提供了镜像能力。在特定情况下将显示内容在X轴上进行镜像反转，由从左到右显示变成从右到左显示。
 
 |镜像前|镜像后|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/cUEuWp2KSX63jP9Z5-YKlg/zh-cn_image_0000002834465005.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=5494D21727BFF155CB0EC0D34C56E9CE632F55E966697163A2108A108A4DD18C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/kju0rMb3QjaYBh69BLxVnQ/zh-cn_image_0000002806145256.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E9CDEAAFC229AB6FAC50B341FE3D697D9A203F5162D860FF40623A3A900554)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/YilIsuV1RIW2mqfOyLXZrQ/zh-cn_image_0000002838523695.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE45AB5177A1E15BDCA3BC868F4CB41D2B51A7FB00265326622A95B99B60B35)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/aK52_WVhQWmn2NXLgX_S2g/zh-cn_image_0000002810523794.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76A157D3B5AE03185FB2695C15EC896C352BD470CEF94FC339B2ADEE3FF4858)|
 
 当组件满足以下任意条件时，镜像能力生效：
 
@@ -155,7 +155,7 @@ struct CustomizeCanvasComponentDrawing {
 
 |镜像前|镜像后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/5M1ZKdZOTGmn_yDo_iUx3w/zh-cn_image_0000002834385013.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5982A91607CE39D2735DBCDE79481D73D866FCAA5A08309F51B40263B18F185)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/MPR6jZj7T7OPD8qy0wDe7g/zh-cn_image_0000002805985320.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C18E658CA7AFA947E48D5832A1E208817FDCC93A25389F43A6A02377A3324F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CBklEAmiSSuTpoPbwdwNVQ/zh-cn_image_0000002838483727.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1CE91719823568DC65506928E3851178017BC8123D0220627565F1DBCE4C162)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9VmAxaOjTJ2D8rfiF9GU4w/zh-cn_image_0000002810363800.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C125D05202EA21589FB5FF91861ABA2448D0743D9F3DF613E2D2A904B3500CF4)|
 
 ### 镜像状态字符对齐
 
@@ -165,7 +165,7 @@ struct CustomizeCanvasComponentDrawing {
 
 在LTR与RTL文本混排时，如一个英文句子中包含阿拉伯语的单词或短语，显示顺序将变得复杂。下图为数字和维吾尔语混合时对应的字符逻辑顺序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/h9r4BAXSQ1Wg2XUGYSzKvg/zh-cn_image_0000002834465007.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FFA2A5235E84C9C482982BE36D6408CEB2AC989A734D5C7052F37B57B0DA08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/cTshcSNYT5iP_mtqnCjPHA/zh-cn_image_0000002838523697.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD8C572724440BE2C9489DEC1147A9D3E1ACBA655924837E9AE5AE5A46D95D4)
 
 此时，文本渲染引擎会采用名为"双向算法"或"Unicode双向算法"（Unicode Bidirectional Algorithm）的方法来确定字符的显示顺序。下图展示了LTR与RTL文本混合时对应的字符显示顺序，确定字符方向的基本原则如下：
 
@@ -175,5 +175,5 @@ struct CustomizeCanvasComponentDrawing {
 
 3. 中性字符的方向性：中性字符无固定方向性，它们会继承其最近的强字符的方向；若附近无强字符，则采用全局方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/lZom8viqStGTu65-71b70w/zh-cn_image_0000002806145258.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF7879C39D3997FA328926DAF6F70D3516A21FCCD7F8EF892976D61018C789B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/kEsVw-o4TZWJ7tbLPdGwpw/zh-cn_image_0000002810523796.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE435B02C8CA35040DDFCF7D5B91724EB7EE215484D30BD6F157C6731A6B8DAC)
 

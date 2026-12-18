@@ -68,7 +68,7 @@ ArkUI开发框架支持在NDK接口使用滑块视图容器Swiper，提供子组
 
 显示效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8bpWPPpZTjCmH-wRedArUw/zh-cn_image_0000002805985360.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E48606C71CEB5250B6FE44E1750B2D05844761A567D5F6CC5AEF25801E559CF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/c4EnHCKzTpaELkQ70DnzmQ/zh-cn_image_0000002838523737.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D860C03225C926E9D01AB3699F85D33FF63B75ACABAB8BCAB2BA822129BC1EFD)
 
 ## 监听事件
 

@@ -2,34 +2,41 @@
 
 ## 概述
 
-在开发"一多"（参考[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-overview)）应用时，除了需要针对手机、平板、电脑、智能穿戴、智慧屏等设备的硬件差异进行适配外，还应关注其在交互方式上的差异性。不同设备的用户交互依赖于各异的输入设备，从而形成不同的交互方式，例如：手机/平板通过手指触控屏幕、电脑通过鼠标控制光标、智慧屏通过灵犀指向遥控控制光标。为确保应用在各类设备上均具备自然流畅的可用性，开发时需系统性关注并差异化适配相应的交互事件。
+在开发"一多"应用时（参考[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)），除了需要针对手机、平板、电脑、智能穿戴、智慧屏等设备的硬件差异进行适配外，还应关注其在交互方式上的差异性。不同设备的用户交互依赖于各异的输入设备，从而形成不同的交互方式，例如：手机/平板通过手指触控屏幕、电脑通过鼠标控制光标、智慧屏通过灵犀指向遥控控制光标。为确保应用在各类设备上均具备自然流畅的可用性，开发时需系统性关注并差异化适配相应的交互事件。
 
 ## 多设备交互
 
 多设备交互是指应用在不同设备上为实现同一功能，适配相应的输入设备进行交互操作。例如，在视频类应用中控制视频播放/暂停时，不同设备的交互形式各异：
 
-* 手机：单击屏幕。 通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
+* 手机：单击屏幕。
 
-* 平板：单击屏幕、外接鼠标单击左键、外接键盘按下空格键。 支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
+  通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
+* 平板：单击屏幕、外接鼠标单击左键、外接键盘按下空格键。
 
-* 电脑：单击屏幕、外接鼠标单击左键、触控板点击、外接键盘按下空格键。 支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接触控板时，支持触控板点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
+  支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
+* 电脑：单击屏幕、外接鼠标单击左键、触控板按下或点击左键、外接键盘按下空格键。
 
-* 智慧屏：灵犀指向遥控单击OK键、灵犀悬浮触控单击触控板。 智慧屏独特的输入设备，灵犀指向遥控实现光标定位后，按下OK键触发点击逻辑；配有灵犀悬浮触控，点击触控板触发点击逻辑。
+  支持多模态输入，可响应触屏点击事件；当连接外接鼠标时，支持鼠标左键点击事件；连接外接触控板时，支持触控板点击事件；连接外接键盘时，可通过监听键盘事件（如空格键）实现快捷控制。
+* 智慧屏：灵犀指向遥控单击OK键、灵犀悬浮触控单击触控板。
 
-* 智能穿戴：单击屏幕。 通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
+  智慧屏独特的输入设备，灵犀指向遥控实现光标定位后，按下OK键触发点击逻辑；配有灵犀悬浮触控，点击触控板触发点击逻辑。
+* 智能穿戴：单击屏幕。
 
-多设备交互开发需针对触控屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
+  通过触屏事件触发播放/暂停逻辑，主要依赖手指触碰触控屏输入。
+
+多设备交互开发需针对触屏、鼠标、键盘、遥控器等不同输入设备进行交互适配，在保证功能一致性的基础上，遵循各设备的交互规范，实现自然流畅的应用体验。
 
 ## 交互归一
 
-交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触控屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
+交互归一是一种面向多设备输入的响应框架，通过将不同输入设备的交互行为抽象为同一事件，来简化开发逻辑，例如：触屏点击、触控板点击、鼠标左键单击、遥控器OK键确认等统一抽象为点击事件；遥控器功能键、键盘快捷键抽象为按键事件。交互归一实现对多样化输入源的统一处理，确保组件在不同交互场景下具备一致的行为逻辑与用户体验。
 
-**图1**输入设备   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Zzfj26rdRWaMf2zAHXy1EA/zh-cn_image_0000002835548303.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA27678CD01755CD43795194C5A06273BAEC94EC8FB2076A2D924A9A633E65D "单击放大")
+**图1** 输入设备
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/XCGiA1aqTYu3hTFqI26Utw/zh-cn_image_0000002810491696.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0383041B755A2C2A20FC4D3C24273C628EA4C1A961CE5D70E4A347DA84B17AD9)
 
 交互归一并非将所有输入方式简单合并为单一事件或通过一个API处理，而是通过对不同设备的几十种底层交互事件进行语义抽象与归类，在保证交互差异可控的前提下，大幅减少事件类型数量。最终形成的是一组标准化的交互API集合，开发者仍需根据具体场景选择并适配相应的抽象事件，以实现跨设备的一致性与灵活性兼顾的交互体验。
 
-ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事件](#section151791829184110)，以及由这些事件驱动的[手势事件](#section182814229423)，同时支持[拖拽事件](#section41561332436)、[焦点事件](#section168661941154220)等复杂交互。
+ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事件](#基础输入事件)，以及由这些事件驱动的[手势事件](#手势事件)，同时支持[拖拽事件](#拖拽事件)、[焦点事件](#焦点事件)等复杂交互。
 
 ### 基础输入事件
 
@@ -37,17 +44,17 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
 根据基础事件特点总体上分为两类，指向性与非指向性事件。从"事件的目标如何确定"来理解指向性事件和非指向性事件：
 
-* 指向性事件：交互动作第一次开始时（比如手指按下、鼠标点击），用户的手指或鼠标指针碰到了屏幕上的哪个组件。这个被"命中"的组件就成为了整个交互过程（包括后续的移动、抬起）的接收目标。包括：[触摸事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch)，[鼠标事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key)，[轴事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis)，手写笔事件（参考[Pen Kit（手写笔服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/pen-api)）。
+* 指向性事件：交互动作第一次开始时（比如手指按下、鼠标点击），用户的手指或鼠标指针碰到了屏幕上的哪个组件。这个被"命中"的组件就成为了整个交互过程（包括后续的移动、抬起）的接收目标。包括：[触摸事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch)，[鼠标事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key)，[轴事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis)，手写笔事件（参考[Pen Kit（手写笔服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-api)）。
 
   场景案例：使用手写笔在屏幕上书写，当手写笔在屏幕的某个位置第一次点击的位置（例如画板），当前画板组件就是交互的目标。
 
-  **图2**手写笔套件效果图
+  **图2** 手写笔套件效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/eSs9AUjMRdGuwd5ALTfwpg/zh-cn_image_0000002807108580.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81FDFFFA0747985607CF72717511131E148C9D125565F98668526360D31C539 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/fLroPcNBS2KrDNDh1g_dZQ/zh-cn_image_0000002810651688.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE15AF2AF84A06655D393398E2D806C130BFE4C32F7DE54D1BC0D470B9A048CA)
 
   手写笔套件的示例代码如下所示：
 
-  ```typescript
+  ```TypeScript
   if (canIUse('SystemCapability.Stylus.Handwrite')) {
     // Using the canIUse interface to prevent the stylus event from not being supported by some devices
     HandwriteComponent({
@@ -72,7 +79,7 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
   >
   > 鼠标左键的事件响应，推荐使用[onClick()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick12)点击事件，其他按键通过[鼠标事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key)处理。
 
-  ```typescript
+  ```TypeScript
   .onKeyEvent((event?: KeyEvent) => {
     if (event) {
       if (event.type === KeyType.Down) {
@@ -95,9 +102,9 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 
   下图为常见基础输入事件，在不同输入设备上的触发方式。
 
-  **图3**输入设备基础输入事件触发方式一览表   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zkBwp3OiToOdIAb818ggpg/zh-cn_image_0000002806948666.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2B72002FA4707C76587D9B8AFCAFF671B26AAAD61D01262C1363CBB8CA2633 "单击放大")
+  **图3** 输入设备基础输入事件触发方式一览表
 
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/k2K_4RSfQpmqiY2YPsgwlA/zh-cn_image_0000002838651607.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC2BE872C67A48CA7B3EF32D561F9A87DE28E57BA0A669CC012BB3A8CCD1A1D5)
   > 说明
   >
   > onKeyEvent事件默认是冒泡的，在onKeyEvent事件的回调函数中，若事件已被处理，建议开发者返回true，表示已消费该事件。这可以阻止事件继续冒泡，避免上层节点重复响应，从而防止按键事件被触发多次。
@@ -111,17 +118,20 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 在ArkUI中，系统组件默认支持常见手势（如按钮支持点击事件），也可在组件上绑定一个或多个手势。默认情况下，多手势识别会按照手势注册的顺序依次进行匹配和处理：
 
 * 在希望多个手势互斥执行（仅一个生效）的情况下，可使用[互斥识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-combined-gestures#互斥识别)机制，避免冲突响应。
+
 * 在希望多个手势同时响应的场景下，可使用[并行识别](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-combined-gestures#并行识别)机制，允许多个手势并发处理，提升交互灵活性。
+
 * 在需要精细控制用户按下时哪些手势可参与识别与竞争的情况下，可以使用[手势冲突处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-gesture-events-gesture-judge)机制。
 
 下图为常见手势事件在不同输入设备上的触发方式。
 
-**图4**输入设备手势事件触发方式一览表   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/AYwGk5WmTqOMxJUqhcavlQ/zh-cn_image_0000002806948660.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C3F301976C5E0F5E63F255A31E1DDB6C33BF18D351A006FF5EC61B87EE7566 "单击放大")
+**图4** 输入设备手势事件触发方式一览表
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7v4lw--xSl6Z0ExiUKJAeQ/zh-cn_image_0000002838771629.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=60BA9BE86C3CBE97FA487CEA81E91EEA65B222CF1939025538A369EC089FBE48)
 
 如下是旋转手势的示例代码：
 
-```typescript
+```TypeScript
 .gesture(
   RotationGesture()
     .onActionUpdate((event: GestureEvent) => {
@@ -144,10 +154,10 @@ ArkUI框架提供了丰富的交互功能，支持直接处理[基础输入事�
 效果图如下：
 
 |md|lg|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/AVibgat-SFC3RLWycUEiQA/zh-cn_image_0000002835388323.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB106FD6FD2342BA4265B05128CE7B65B9B435ABF5CD17EA7C57218F154D3C4 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/dMhyCxq-RrW9GAk9rXGHZQ/zh-cn_image_0000002807108578.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A670DF02B7FB1DE31983CE7ABE64FB179A4EB1A4990433198D561C366F93D54D "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/B5MsHWWxSp2ab3SwKbJrxA/zh-cn_image_0000002810491698.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9B3D8BEDA1D233379C02D53CDB35EF074687A80692C3EFA7A74C5077B66F5F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7WL0_iOXR32l6Ufs4L58ig/zh-cn_image_0000002810651690.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A70F78130F8FCDCD0908D4542960A765785CF5F1A287E429C3989DBF53CAB174)|
 
-```typescript
+```TypeScript
 Grid() {
   // ...
 }
@@ -194,29 +204,33 @@ Grid() {
 * 获焦/失焦：通过[onFocus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-focus-event#onfocus)和[onBlur()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-focus-event#onblur)事件来监听组件的焦点变化。组件获焦时，遵循子组件优先原则。若子组件需获焦，其所有祖先组件均需可获焦。容器组件需获焦时，其子组件应不可获焦，并配置点击事件。
 
   部分组件默认可获焦，如Button、TextInput等基础组件和Column、Row等容器组件。若组件有获焦能力但默认不可获焦，如Text、Image等组件，可设置通用属性focusable(true)使其可获焦。部分组件为无交互行为的组件，通常不可获焦，例如Blank、Circle组件。组件的获焦能力总览可参考[组件获焦能力说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#组件获焦能力说明)。
-* 走焦：触发走焦时，系统遍历组件树中可走焦的组件。当前焦点框架支持三种走焦算法：线性走焦，按照子节点在节点树中的挂载顺序进行焦点导航；投影走焦，适用于容器内子组件尺寸不一的场景，通过空间位置关系计算最佳焦点目标；此外，开发者还可通过 [tabIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#tabindex9)和[nextFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#nextfocus18)灵活自定义走焦逻辑，满足复杂交互需求。详情可参考[走焦规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#走焦规范)和[走焦算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#走焦算法)。
+* 走焦：触发走焦时，系统遍历组件树中可走焦的组件。当前焦点框架支持三种走焦算法：线性走焦，按照子节点在节点树中的挂载顺序进行焦点导航；投影走焦，适用于容器内子组件尺寸不一的场景，通过空间位置关系计算最佳焦点目标；此外，开发者还可通过[tabIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#tabindex9)和[nextFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#nextfocus18)灵活自定义走焦逻辑，满足复杂交互需求。详情可参考[走焦规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#走焦规范)和[走焦算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#走焦算法)。
 
-  **图5**使用键盘走焦   
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/rzWlZoY9QBaUCedJyy_fEg/zh-cn_image_0000002835388325.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CE456026CF1896E9211559928787AF551D7703FC0B68AC3F546F5604DE8C31 "单击放大")
+  **图5** 使用键盘走焦
 
-**图6**走焦样式指引案例   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/hRgNmqllTPGjh2jERFlX6g/zh-cn_image_0000002835548299.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA63C8A08AB9C59D866C1824CD117969A626D0F6C1CF673B301D9B76D414602 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/m9jBhA-_QyKMYk85PSKfuQ/zh-cn_image_0000002838651609.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=890FAA826279F12908885AA49682B1ECDB72AF36682A32AF30BD13E39920C642)
+
+**图6** 走焦样式指引案例
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/xW-SIeRGSu6QVwAEBpbcBQ/zh-cn_image_0000002838771631.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C1211C17D8CB487CF64FED9E080B6B4048899D91E1E842C2612BB07D118ED87)
 
 更多焦点事件的能力和规范请参考[支持焦点处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event)。
 
+**表1** 走焦常用属性
+
 |**走焦常用属性**|**参数**|**描述**|
-|:----------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------|:------------------|
+|:----------------------------------------------------------------------------------------------------------------------------|:----------------------|:------------------|
 |[focusable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusable)|boolean|设置当前组件是否可以获焦|
 |[tabIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#tabindex9)|number|自定义组件Tab键走焦顺序值|
 |[defaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#defaultfocus9)|boolean|设置当前组件是否为当前页面上的默认焦点|
 |[tabStop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#tabstop14)|boolean|设置当前容器组件是否为走焦可停留容器|
-|[nextFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#nextfocus18)|Optional<[FocusMovement](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusmovement18对象说明)>|设置当前容器组件的自定义走焦规则|
-[**表1**走焦常用属性]
+|[nextFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#nextfocus18)|Optional<FocusMovement>|设置当前容器组件的自定义走焦规则|
 
 下图为不同输入设备上支持触发焦点事件的方式。
 
-**图7**输入设备焦点事件触发方式一览表   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Xkotohq5RHC81ksFMxKJhw/zh-cn_image_0000002807108582.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F6501FFAADB70D8EF204E3AD20A23109B507C609FE67EEA3D484FD5EA94281 "单击放大")
+**图7** 输入设备焦点事件触发方式一览表
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/c9L9DfrEQRyOzQverUaRLA/zh-cn_image_0000002810491700.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE414EABC43A382E739E61741260C696514E23219206F83DFFFD3BA78ECB5992)
 
 ### 拖拽事件
 
@@ -232,6 +246,8 @@ Grid() {
 
 一个完整的[拖拽事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop)，包含多个拖拽子事件，如下表所示。
 
+**表2** 拖拽方法
+
 |名称|功能描述|
 |:---------------------------------------------------------------------------------------------------------------------------|:----------------------------|
 |[onDragStart()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragstart)|绑定A组件，触控屏长按/鼠标左键按下后移动触发|
@@ -239,16 +255,16 @@ Grid() {
 |[onDragMove()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragmove)|绑定B组件，触控屏手指、鼠标在B组件内移动触发|
 |[onDragLeave()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragleave)|绑定B组件，触控屏手指、鼠标移动退出B组件瞬间触发|
 |[onDrop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondrop)|绑定B组件，在B组件内，触控屏手指抬起、鼠标左键松开时触发|
-[**表2**拖拽方法]
 
 下图为不同输入设备上触发拖拽事件的方式。
 
-**图8**输入设备拖拽事件触发方式一览表   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/QZUBUaK7Q2yvd_ZqfpDIKQ/zh-cn_image_0000002835548305.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F43E3060DFE1F02CC32DDCC04DC0052F757EC124D5D42E07B60B7E0CEEDF55 "单击放大")
+**图8** 输入设备拖拽事件触发方式一览表
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CMREjtrHShmrIhpeB8oVKg/zh-cn_image_0000002810651692.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD9AC93A2C7D4B55558947A00162972181AE377516D1043151F7DEF2280B6ADB)
 
 如下是图片拖拽的示例代码：
 
-```typescript
+```TypeScript
 .allowDrop([uniformTypeDescriptor.UniformDataType.IMAGE])
 .onDrop((event: DragEvent) => {
   try {
@@ -288,6 +304,8 @@ Grid() {
 
 下表为不同设备支持的输入设备一览表。
 
+**表3** 设备支持的输入设备一览表
+
 |设备|输入设备|
 |:---|:--------------------------|
 |直板机|触控屏|
@@ -298,17 +316,18 @@ Grid() {
 |电脑|触控屏、触控板、鼠标、键盘、手柄|
 |智慧屏|灵犀指向遥控、灵犀悬浮触控、灵犀手写笔、键盘、鼠标|
 |智能穿戴|触控屏、表冠|
-[**表3**设备支持的输入设备一览表]
 
 接下来，以实现视频播放页的暂停/播放功能为例，阐述在多设备交互适配中的开发思路与实施步骤：
 
 1. 首先，明确长视频类应用的目标适配设备为手机、平板、电脑及智慧屏。
-2. 根据[设备支持的输入设备一览表](#table87765613332)可知手机、平板、电脑和智慧屏支持的输入设备包括：触控屏、触控板（部分设备）、鼠标、键盘、手柄、灵犀指向遥控、灵犀悬浮触控（智慧屏）。
-3. 在实现播放/暂停功能时，需根据不同输入设备的交互方式，适配相应的事件处理机制。根据[输入设备手势事件触发方式一览表](#fig171915584482)可知：对于触控屏、鼠标和灵犀指向遥控，均可通过响应[onClick()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click)点击事件来触发操作；根据[输入设备基础输入事件触发方式一览表](#fig181131199359)可知，使用键盘时，则需监听[特定按键](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)（如空格键、回车键）的[onKeyEvent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key)按键事件，识别后执行对应逻辑。
+
+2. 根据设备支持的输入设备一览表可知手机、平板、电脑和智慧屏支持的输入设备包括：触控屏、触控板（部分设备）、鼠标、键盘、手柄、灵犀指向遥控、灵犀悬浮触控（智慧屏）。
+
+3. 在实现播放/暂停功能时，需根据不同输入设备的交互方式，适配相应的事件处理机制。根据输入设备手势事件触发方式一览表（参考[手势事件](#手势事件)）可知：对于触控屏、鼠标和灵犀指向遥控，均可通过响应[onClick()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click)点击事件来触发操作；根据输入设备基础输入事件触发方式一览表（参考[基础输入事件](#基础输入事件)）可知，使用键盘时，则需监听特定按键[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)（如空格键、回车键）的[onKeyEvent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-key)按键事件，识别后执行对应逻辑。
 
    * 触控屏：单击屏幕。鼠标：点击左键。灵犀指向遥控：单击OK键。
 
-     ```screen
+     ```TypeScript
      Flex({
        // ...
      }) {
@@ -325,7 +344,7 @@ Grid() {
 
    * 键盘：键盘按下空格键。空格键的键码为KEYCODE_SPACE，其他按键的键码可通过[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)枚举查询，例如回车键对应KEYCODE_ENTER。应用可根据实际交互需求，灵活适配不同按键。
 
-     ```screen
+     ```TypeScript
      .onKeyEvent((event?: KeyEvent) => {
        // If the key type is pressed, the subsequent code will not be executed,
        // and the specific key logic will be executed when released.

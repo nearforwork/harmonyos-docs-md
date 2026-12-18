@@ -5,6 +5,6 @@
 * 上传应用：点击"本地上传"区域，从本地上传HAP或APP格式的应用包。 说明
   >
   > 上传应用包时，系统会对包名、版本和SHA256进行重复性校验。允许上传具有相同包名和版本但SHA256不同的应用包。如果待上传应用包的包名、版本和SHA256与已成功上传的应用包完全一致，则无法上传并弹框提示您。
-* 删除应用：鼠标悬停在应用图框上方，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Sut5M_Z9RhiYkhKsSvpReg/zh-cn_image_0000002719089524.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A913CECB60E0B4F42ED8F415CF0818F637F18660733FF1423BF0B35BC0E70B)即可删除已上传的应用。
-* 查看应用信息：点击"更多"，在弹出框中将显示已上传应用包的大小、上传时间等信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/v5swIUK4Ttqi6hDBciLovw/zh-cn_image_0000002748609501.png?HW-CC-KV=V1&HW-CC-Date=20261217T060230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E134B4F51F59807494963D08CB919CFCCDC69C029C9E8A51B6815F09C592CFD6 "点击放大")
+* 删除应用：鼠标悬停在应用图框上方，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Sut5M_Z9RhiYkhKsSvpReg/zh-cn_image_0000002719089524.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=621BE1E01C7CE0D5CCD1453C503BD55FE54D715333E6402C4A6647FDCEA6A4F6)即可删除已上传的应用。
+* 查看应用信息：点击"更多"，在弹出框中将显示已上传应用包的大小、上传时间等信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/v5swIUK4Ttqi6hDBciLovw/zh-cn_image_0000002748609501.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDCE6B8024554BFCB6F84298CFA8B14A2F3BA7C240534CBD3D31AFEB51851C13 "点击放大")
 

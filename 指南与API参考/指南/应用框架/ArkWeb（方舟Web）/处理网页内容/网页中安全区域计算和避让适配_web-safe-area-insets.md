@@ -122,7 +122,7 @@ safe-area-inset-*是一组CSS环境变量，定义了安全区域与Web可视窗
 
 **图1** safe-area-inset-*示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2vKXv08TS8qAjNU9F2bCOw/zh-cn_image_0000002806145480.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F4F851785B78C342D42D9682907E695C13B095DAA71A9CD4CE2B59EA5F2AED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hWPSM6dLRlG2kPVKEBFgTw/zh-cn_image_0000002838483951.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=5332C92F4D91A8FBAB5C0B44F32D9BEF3BC585BCFED663708831A5B0FD7E1762)
 
 当设置viewport-fit=cover时，ArkWeb内核将持续监测Web组件及系统非安全区域的位置与尺寸，根据两者的重叠部分计算网页在四个方向上需避让的具体距离，并设置给环境变量safe-area-inset-*。在矩形显示器（如普通PC/2in1设备的屏幕）上，这些值为零。在非矩形显示器（如圆形表盘或移动设备屏幕）上，safe-area-inset-*所界定的内矩形区域即为安全区域，网页内容在该区域内可完整显示，避免被非矩形显示区域裁剪。
 
@@ -158,7 +158,7 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
 
 **图2** Web组件开启沉浸式效果时网页元素被非安全区域遮挡
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fK33lyf4Rhi31ZqM64jk-g/zh-cn_image_0000002834385237.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=094D6662BB5C9DF05A473B42C88DC14C885310E1C8920DC39E155A5FD688E813)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wpSIgCm0SrSGo-eYrEPebg/zh-cn_image_0000002810364024.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=791E0C1B5D4A8E25BEF456827B79CBA524A109492E732E9C6DF43C7DB1AC90C4)
 
 ```html
 <!-- index.html -->
@@ -240,5 +240,5 @@ Web组件启用沉浸式效果时，渲染内容可能与非安全区域重叠�
 
 **图3** Web组件开启沉浸式效果时网页元素避让非安全区域
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Vw5i6SOCR4CpaeQ-Ud4niQ/zh-cn_image_0000002805985548.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACB6B2DB1BE9BDCC2C25263037B28151D747483F58C0D90E50D9D378DBF42D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/tIuQULtzT7q--s7eHzH7uQ/zh-cn_image_0000002838523921.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77441BD6572D19EEBD7F6D76AF29DE06E5C5DEED8AD44A9949B6CD3ABC3B8D4)
 

@@ -16,7 +16,7 @@ Progress(options: {value: number, total?: number, type?: ProgressType})
 Progress({ value: 24, total: 100, type: ProgressType.Linear }) // 创建一个进度总长为100，当前进度值为24的线性进度条
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/26XZTwgsT72eqC618MiMrQ/zh-cn_image_0000002805985132.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC907962A2108E845CF321F7083A2D4E079FE40C55D39901E7063F62F215116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/9YSN6TY0RPiONGqGhs7QBw/zh-cn_image_0000002810363608.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D17E021DEF2A3FBC2D7231EE8305508383B0E77942871DEDB6B3BB6804B57912)
 
 ## 设置进度条样式
 
@@ -33,7 +33,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
   Progress({ value: 20, total: 100, type: ProgressType.Linear }).width(50).height(200)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/QMOWlK6KQgWEJn5LNNSQgA/zh-cn_image_0000002834464819.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=38181176148A99C3D66E772D6D0E5089F61880396ECBCC8EFEAB966D7C171419)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/GsTZf7KFT56q_FCJ0_HdyQ/zh-cn_image_0000002838523507.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DFDA5574467CDA21F09D4C5566E7AAC017E839F92B3BAFF041750C715EAD5A2)
 * 环形无刻度样式进度条
 
   ```TypeScript
@@ -45,7 +45,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
     .style({ strokeWidth: 15})    // 设置strokeWidth进度条宽度为15vp
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/h0Py8VsRSSehON0t6zvzOA/zh-cn_image_0000002806145070.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A6864BBAA6B057CF06078B8E936802EA2C57B0109F45218691829025F33D3D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/gStSwxpaTKShGHIBN0ae2g/zh-cn_image_0000002810523604.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=25028470C4DAF1358A1201CB6499D423B6A623BED0172B43D750ECFF75498271)
 * 环形有刻度样式进度条
 
   ```TypeScript
@@ -60,7 +60,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
     .style({ strokeWidth: 15, scaleCount: 20, scaleWidth: 3 })    // 设置环形有刻度进度条宽度15vp，总刻度数为20，刻度宽度为3vp
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/stgnZ_y8ST-CSovL-d_gzg/zh-cn_image_0000002834384827.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFB85FF447C6360E7CA38790D6268B988BE0E4B8E68F8D1043F41F8A38417AC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/DElpDj8PQweEY-r_DeEqzw/zh-cn_image_0000002838483537.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC254BCCB7627D68981748D75D8F9453CAAE76DDC5D3D322896EF0113C0AC94)
 * 圆形样式进度条
 
   ```TypeScript
@@ -70,7 +70,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
   Progress({ value: 20, total: 150, type: ProgressType.Eclipse }).color(Color.Grey).width(100).height(100)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/lIaubMe9SLWquVg9ubmqNA/zh-cn_image_0000002805985134.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D57C5A188BCE8F7007A9A75A9E5367E360586583CE2208A4E250F8C189AEDF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/nDgNgm_PT8-hy1gIa8JHYQ/zh-cn_image_0000002810363610.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B072B927B53280F67F4D935E06ADD5E80CCC4EB11AFF050A113AF9EACCC4D40)
 * 胶囊样式进度条
 
   > 说明
@@ -86,7 +86,7 @@ Progress有5种可选类型，通过[ProgressType](https://developer.huawei.com/
   Progress({ value: 50, total: 150, type: ProgressType.Capsule }).width(50).height(100).color(Color.Blue).backgroundColor(Color.Black)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kVMbgRL6Q8yZc_TE5F00QQ/zh-cn_image_0000002834464821.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4C993FA6F6E53FD694D062A621A78E0EFFC32AA0E87F6C41C9F448FF8F105E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/g-CgF3xGRcij9L4K2UbJ8w/zh-cn_image_0000002838523509.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFD9F371C3507CF9F8CD69473D5642D83FC77FCB8F93A198A8175DEB39B114E)
 
 ## 场景示例
 
@@ -116,5 +116,5 @@ struct ProgressCase1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/X_LF_MVKQ8210AZHbBj6wA/zh-cn_image_0000002806145072.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=561D2E9131744E5FD2606DB610A1562D827B1561AA35A47C36B2379065273161)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/UBuLW1e5Qdi1hlURoUH1Dg/zh-cn_image_0000002810523606.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EE21BC78295FB9F8C7C9742CB249AE59FCD9A16E0AB30918C18BD021A0B0F9)
 

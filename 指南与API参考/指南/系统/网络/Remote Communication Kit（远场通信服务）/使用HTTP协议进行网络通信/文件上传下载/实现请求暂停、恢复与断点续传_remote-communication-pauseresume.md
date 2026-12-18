@@ -20,7 +20,7 @@ Remote Communication Kit提供完善的功能支持，包括请求的暂停和�
    import { BusinessError } from '@kit.BasicServicesKit';
    ```
 
-2. 定义调试信息接口、调试信息源类型以及调试信息序列化函数，用于将调试信息序列化为StringifiedDebugInfo数组。函数首先根据infoSource的类型获取调试信息，然后使用TextDecoder将调试信息的data字段解码为字符串，并返回一个包含解码后的调试信息的数组。
+2. 定义调试信息接口、调试信息源类型以及调试信息序列化函数，用于将调试信息序列化为StringFeildDebugInfo数组。函数首先根据infoSource的类型获取调试信息，然后使用TextDecoder将调试信息的data字段解码为字符串，并返回一个包含解码后的调试信息的数组。
 
    ```TypeScript
    // 定义请求的URL（请根据实际需求调整）

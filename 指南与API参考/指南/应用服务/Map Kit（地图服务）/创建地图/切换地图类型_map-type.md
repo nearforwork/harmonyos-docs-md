@@ -18,23 +18,23 @@ Map Kit支持以下地图类型：
 
 **图1** 标准地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/x0QH3ql0RVGqPpi5IwW7Fg/zh-cn_image_0000002805986522.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=015D8F2ADF321E6DEE728A7559F5AE5ABEE224EBEDF62AF47623DFA5B96CE608 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/FudV99lDQcqwuzDFFBK5sQ/zh-cn_image_0000002838524889.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AC4182BB9F42AE4EF5286011F015A00FA5C62E40756768C2EEAB7740F6CD1D "单击放大")
 
 **图2** 空地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CL6kJTmNS3WedOTF-SMmIA/zh-cn_image_0000002834466205.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A37D4DE6DC6C7644298FBAD55A6114C6AB0921E3C2605346E8A99B72DD415C1D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4eiU98xGTreyvv0v-YCGLw/zh-cn_image_0000002810524986.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B6B05B5AC0D576DE30ABFA9E34F218AC3F8AC5D15A9B6647FA32501EE314D8 "单击放大")
 
 **图3** 地形图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/e-yA4TStRpCDu-Z6FkFMgg/zh-cn_image_0000002806146452.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=81658E2EAE8D0CC51F595CDE3F45B66AD9B092C09FC47ECE3A417A7F6D28D2F3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/GQFv1Vs3T169K14d-8Mx_A/zh-cn_image_0000002838484919.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A217364BD4E3F431F7E01E0AE6D94FCEA2B1FC54CEDBD44AED146B3954D935 "单击放大")
 
 **图4** 卫星图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/727xI8coTXy5vWWHXfWihA/zh-cn_image_0000002834386211.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7E5612183970354988F340A8BF071A2684682B109A8B2E2E919112B06BEA77 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/G3VfmOaTQZ6OfC1E5Jsqwg/zh-cn_image_0000002810364992.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A9F11F1DFB5890EFB9B020B1AA3E6BDE981FC594F7A30AA10BFA1094D3B129 "单击放大")
 
 **图5** 混合地图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/z_riks8ETg-ZCg4PqSQnww/zh-cn_image_0000002805986524.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DFBBE2914AAEEE5444D673ADE625DE6CE771E5072CD7F9FC03B5B1E4490B60 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/CyEDexcjRpSNBzfaKVKOBA/zh-cn_image_0000002838524891.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=388568A4552C8111117A5F9C99F9ACE9A439E12F96FE8C1CBFA30BE740D9CE3C "单击放大")
 
 ## 接口说明
 
@@ -81,7 +81,7 @@ Map Kit提供2种方式设置地图类型：
 
    显示效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Tgnx8qiDTdKTiOyTFTW0OQ/zh-cn_image_0000002834466207.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9EF5A7C17FE9B30E06079F598C99E458D6BC573DA5BCBBD96603E8FDD4D5CA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/WWNnHn7WQdSkD5_7m5JP1g/zh-cn_image_0000002810524988.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC14492A0EF5C9D0D8B9BF17213A578DBE9D1640FC1DE6FDD55FF19038E18A8D "单击放大")
 
    方式二：地图创建后，调用[setMapType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#setmaptype)方法设置地图类型为地形图。设置为地形图时，为了获得最佳显示效果，推荐将地图缩放层级保持在5至14之间。
 
@@ -91,5 +91,5 @@ Map Kit提供2种方式设置地图类型：
 
    显示效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/c0OtaPJHSY6hLlI3rYjJJw/zh-cn_image_0000002806146454.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=68DE8EA05C2A1C65AF2E53E38AFBC47235A403ADC7C534878EF12AB5CC5CA958 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/kvcD2YR0RnW5z5K3WyciDw/zh-cn_image_0000002838484921.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=E433A00938BD363725A826F6F3A5A787F6745034FA1D45803FD09822EA4E749E "单击放大")
 

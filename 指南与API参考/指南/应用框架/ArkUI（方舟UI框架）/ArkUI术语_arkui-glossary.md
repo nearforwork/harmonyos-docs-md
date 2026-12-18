@@ -20,6 +20,12 @@
 
 ## C
 
+### Component Coordinate System；组件坐标系
+
+以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vWqs_UNsSFyq5w4IJChKmg/zh-cn_image_0000002838523887.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=12FB055BD12658A5D9ECB68356BBA4C319E7609A7EBDE020D6CD6568522DC8DA)
+
 ### Concurrent Recognition；并发识别
 
 组合手势的一种识别模式，组内各手势同时独立识别、互不影响，直到全部识别结束。用于让多个手势在同一时段并行响应（如同时缩放与旋转）。
@@ -181,12 +187,4 @@ UI实例的抽象运行环境，UI操作在该上下文中执行并最终反映�
 ### UI thread；UI线程
 
 运行ArkUI界面处理UI事件的线程，通常情况下是应用主线程，用于执行需绑定UI上下文的ArkUI接口；包括UI上下文环境初始化、销毁通知和帧回调注册等UI处理相关的接口必须在该线程调用，否则程序会主动中止。
-
-## Z
-
-### 组件坐标系
-
-以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/RLinKBYATnOvXidVWiRQ5w/zh-cn_image_0000002805985512.png?HW-CC-KV=V1&HW-CC-Date=20261215T061726Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62F4BEF684758F690322AF1ACAE80E57C6AC3E512232BC27CA25C1D957B3DC2)
 

@@ -7,7 +7,7 @@
 1. 定义一个别名，例如jsbind_shared_lib_tracing，代表将要引入的三方so。
 2. 使用SHARED IMPORT将三方so动态引入。
 3. 使用IMPORTED_LOCATION定义引入的so文件位置。
-4. 将定义的三方so声明给目标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JoHf8ndbQTGlnHJzJmrYiA/zh-cn_image_0000002794546783.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA2B4A2E746B899DAA9A46C002420A0A2F20B6E205993ED2E172F7997B68372F "点击放大")
+4. 将定义的三方so声明给目标。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/JoHf8ndbQTGlnHJzJmrYiA/zh-cn_image_0000002794546783.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6BB064BAC2A94FE34B23A662F0CCE6233C62D05C4014D599714FAA01FBC579 "点击放大")
 
 5. 再次打包生成HAP，确认三方so已打包到HAP中。
 

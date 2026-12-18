@@ -239,5 +239,5 @@ struct NavRouterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/0sU_221ZTcmp76IazDa57g/zh-cn_image_0000002805987846.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FF0FE771014029DCFCD3EECAA51229C9706DF68F2A8BEE0359FB82B0B86724B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/JKplg2EbSTOzaXFPY1Ouhg/zh-cn_image_0000002838526207.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6872A37FE94E59AC4448D0C8E89E6F5BB8AE09B7586039765376752C18D22B)
 

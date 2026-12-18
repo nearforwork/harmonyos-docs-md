@@ -18,7 +18,7 @@ JDK25版本中JDK-8370216的接口行为变更，导致打包问题。
 
 **Q：在Mac上，通过打开DMG文件中的DevEco Studio图标启动DevEco Studio时，如果构建报错"The path XX is not writable. please choose a new location"，请选择一个新的位置。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ldZLLovgQw6ziiBdd7LL2Q/zh-cn_image_0000002772995676.png?HW-CC-KV=V1&HW-CC-Date=20261216T093752Z&HW-CC-Expire=31536000000&HW-CC-Sign=25F36F77081AC86143F7684FF43ABEA0438571F5822FF6D2AEE3761A65A33497 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/ldZLLovgQw6ziiBdd7LL2Q/zh-cn_image_0000002772995676.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECC2FBE6C6E9AE92A62A9EF3040BF73BE1495A1650E91ECAD08BA5097CCF617 "点击放大")
 
 **A**：在Mac上直接通过DMG中的DevEco Studio图标打开DevEco Studio，会以只读方式打开。内置在DevEco Studio中的文件没有写权限。
 

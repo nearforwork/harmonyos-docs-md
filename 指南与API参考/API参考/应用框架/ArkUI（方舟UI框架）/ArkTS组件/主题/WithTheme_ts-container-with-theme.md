@@ -88,7 +88,7 @@ type CustomTheme = import('../api/@ohos.arkui.theme').CustomTheme
 
 设置局部深浅色时，需要添加dark.json资源文件，深浅色模式才会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/-HIwc-jYRuylIUKx3V-9Wg/zh-cn_image_0000002834387419.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7398275895FC3021DECBFD2BD0DE26D78253376C6126722CF719DF466F3E97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/cKt7w1P1TpawIlMkiIWBtA/zh-cn_image_0000002810366192.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCFC8683059AE179617EE28E06ECC7D55F0670CF08985423593A66C44F648E4D)
 
 dark.json数据示例：
 
@@ -161,7 +161,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/861kQoRrR-2coulJyF_v_Q/zh-cn_image_0000002805987730.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0C87B98581492F8CEFCABF1B98CC30282E7E314D9F321CFD7033D2D6F38AA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iV9aP_EsR4efb9lBIw4hFw/zh-cn_image_0000002838526091.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3721EE2D3BC107EF61431C96C5E86EF8FBC87AE5C22AFDCC2EEFB0A954AAD9)
 
 ### 示例2（自定义WithTheme作用域内组件缺省配色）
 
@@ -249,5 +249,5 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QSE4uNKfQgObvYJMLcjlyw/zh-cn_image_0000002834467419.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E721CCF732781EA8739CDC9DF056A2ABC899235BD2EFCB8CD393D791366F330)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/flD8p-Q_SZStvfKEfxWNmw/zh-cn_image_0000002810526188.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC6F890AB706F80E73D94966F3D9F73A76A3E92C8117B6592787FEE225086D6C)
 

@@ -69,7 +69,7 @@ try {
 
 **图1** 打开地图应用首页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/-yLroen0QWSydPDGc5unfw/zh-cn_image_0000002834386257.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B767215C3D5ED708D2601F778B7C09074DA6AB69DC732670FD9EC6FF523D3DE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/wU9PJM7ATOelIfBG3vox-A/zh-cn_image_0000002810365038.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=510A943AB4841676F5E0E6B43571B9BFE870A312EA7C553E7DEDF81B7868B070 "单击放大")
 
 ### 打开地图应用进行地点搜索
 
@@ -88,7 +88,7 @@ try {
 
 **图2** 打开地图应用进行地点搜索
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/KMsVHadnQtWRN8BsgtDOSg/zh-cn_image_0000002805986570.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=3857E6040038CF17A22B2F52AA3CBEAC9D3E7ED062F90CAF3432103EA4AF5636 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Tc6zbYOxRIGii66U-UCgOA/zh-cn_image_0000002838524937.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8AD177B10B3D5B82925844FEF052F5DA54D205B5BB06BF548F675154DF46FCA "单击放大")
 
 ### 打开地图应用查看地点详情
 
@@ -115,7 +115,7 @@ try {
 
 **图3** 打开地图应用查看地点详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/54LnsSASSU6NFhwApJ6KjA/zh-cn_image_0000002834466253.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=419020B3586C474395F8E0185F3DCA5BDB8AA76CD6FAD5AB0C721E08EFAA55DC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/sHTdHSIARyuN_RDcD1aRFQ/zh-cn_image_0000002810525034.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF7F5B6C9C8348173A6B176974819CC7052DABF22C33BF0F7DB90DCA4F72657 "单击放大")
 
 ### 打开地图应用规划路线
 
@@ -137,7 +137,7 @@ try {
 
 **图4** 打开地图应用规划路线
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/vOKRSDpJQmam9h6AnSgRZg/zh-cn_image_0000002806146500.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6B58EF1EE35FC42F14FE9A1EED7464175E7E0D897E7891DF7475D0039155622 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/tcsbotRvQyqtptwrlitJ4A/zh-cn_image_0000002838484967.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23A3BF28622F91124EC5E7169360D5D383EEC78B99A50F22E29FF9A17198FAE "单击放大")
 
 ### 打开地图应用进行导航
 
@@ -159,7 +159,7 @@ try {
 
 **图5** 打开地图应用进行导航
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/UmiFL_OJSom5mRi5tddGLg/zh-cn_image_0000002834386259.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25CF7B0705628312629FBDA7977779AAA1C0C58EB27EEF5F2F9DEEF7798038C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/R1UUDcVZStq16CsNCpl41A/zh-cn_image_0000002810365040.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=F723A9F5CE6F6357D41CF5F963D360D2CB0E1D18445DF66AD136E538B688809F "单击放大")
 
 ### 打开地图应用打车页面
 
@@ -181,7 +181,7 @@ try {
 
 **图6** 打开地图应用进行打车
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/gz4v7Sr3RX2otDwSg45Lsw/zh-cn_image_0000002805986572.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD49A0457896FE7F49DD17639AF473F4AA3A0AA42140708E61ABD580EB1635A7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/62UDxF9CRe-5rwHZqS-56g/zh-cn_image_0000002838524939.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD389871DF3347EB50A940AC885A700344AC9140AB384DD5C5BD838565067B1 "单击放大")
 
 ### 打开地图应用离线地图管理页面
 
@@ -225,13 +225,13 @@ try {
 
 **图7** 打开地图应用手表离线地图管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/yHTY5N1TSfij_r9K1S_uKg/zh-cn_image_0000002834466255.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E726C11385A25214533016083AC00DA52C613961B42D1B744875794DFD18C2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/n_nT3NwlTu2PIKJY381KqA/zh-cn_image_0000002810525036.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=429B5D873B18168DFF940893D8031F459B102D47AD87415FA55A94D71A90002E "单击放大")
 
 **图8** 打开地图应用地图资源（手机离线地图）管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/2tAui6OTToGPhRyqtyRjdg/zh-cn_image_0000002806146502.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FF829E8C3D83C6D498580A6A9F261C27FFD96D15665A62883F908C891BFDE82 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/On3TSCDlRrS5rXQPTg_ktA/zh-cn_image_0000002838484969.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8D080797CAE06A27E91F7CC805BAFC3BAE991CAF045A01A1EC9D2B4D01D46A6 "单击放大")
 
 **图9** 打开地图应用导航语音管理页面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/RLYBd6MNQ2mkULooe-JTYA/zh-cn_image_0000002834386261.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABCAB0ECAD1F9B90F89DFAD44575B711C472D044647BE98761E22055FA6BA1D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Bayn1rLkSqSq5ROxv2ovow/zh-cn_image_0000002810365042.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=529EB77FC516331EFCFFDEA699241847F98DD2868C663EDC6207B51A0C243278 "单击放大")
 

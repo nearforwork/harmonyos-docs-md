@@ -14,10 +14,10 @@ Failed to auth, errorCode=1001500001, errorMsg=Failed to check the fingerprint o
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)查看[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-fingerprint-0000002278002933)：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5gS8P2DKRU-9Mb_q0RSUTA/zh-cn_image_0000002796158892.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=068EA5852FBF7238D297A168D4040C1B84D0BB3E81D1FC30E5A97143F6EF80CF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5gS8P2DKRU-9Mb_q0RSUTA/zh-cn_image_0000002796158892.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F2641212C8D9001AFD15658F81F2284C2206FF7003779FD8041EE06A9FD4B9A "点击放大")
 2. 使用DevEco Studio打开项目工程，打开File->Project Structure->Project->Signing Configs界面，不能勾选"Automatically generate signature"进行自动签名，需要手动配置签名。可以按照开发准备里面的说明配置：[配置签名信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#配置签名信息)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/C23xtWwXTqqTbezB2qCEyg/zh-cn_image_0000002795998944.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DAF514BB9A17257AC5E79A7B4D7C91CC02418D78FC0FC8C01E0196546F2BB1D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/C23xtWwXTqqTbezB2qCEyg/zh-cn_image_0000002795998944.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC083C28F629891C6447D5F791B0DDBA2514FA873C75254D5ABB970B66E2A2FB)
 3. 查看应用签名证书指纹，安装应用后执行：
    * Windows系统
 
@@ -189,7 +189,7 @@ GOpen.User.getInfo service is not found
 
 **Q：华为账号一键登录获取公钥指纹报错：Failed to login with LoginWithHuaweiIDButton. errorCode=1001500001, errorMsg is Failed to check the fingerprint of the app bundle.Incomplete response information from gateway.？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-zFGX5VJRKC_WhWJU0_rCg/zh-cn_image_0000002824637095.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DA4CE54FA4346397D03337924746FE46D94B66D7306169AE9F2C4BBFD67CE11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-zFGX5VJRKC_WhWJU0_rCg/zh-cn_image_0000002824637095.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8A7B3D18AD7E1596361DADDF37FBB426E2C471564E0366341B651D7BA55BD54 "点击放大")
 
 **A：**首先排查是否企业开发者，个人开发者暂不支持一键登录，再根据当前知识解决方案思路依次排查。
 
@@ -225,11 +225,11 @@ GOpen.User.getInfo service is not found
 
 **Q：登录授权模拟器时，若提示华为账号需要实名制认证，请在账号中心检查账号状态。若状态显示"已实名"，请核对相关信息。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/b9v7U5XvSNa_Kyqi1T_YBg/zh-cn_image_0000002824518945.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC05B3CD3DC29890EC63FC3DBD41B90D9CB5E2E178F06CA63FD5E0276EFD94F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/b9v7U5XvSNa_Kyqi1T_YBg/zh-cn_image_0000002824518945.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=394D7F263E9FB49DE4E0B2A158313621D5CDF38FA742D6557159529662E6F9DC "点击放大")
 
 **A：** 华为账号实名分两种，一个是账号实名认证，即上图展示的状态，还有一个是开发者实名认证。这两种实名认证方式是不一样的，模拟器的登录授权是需要开发者实名认证，请根据[实名认证指导](https://developer.huawei.com/consumer/cn/doc/app/hdc-verification-introduction-0000002752607793)进行处理。开发者实名认证后的结果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tIF1E1b0QIa3rPH_L2pg8A/zh-cn_image_0000002824638945.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E285C9BB5A5DFC3541CC02C42DA2E9D34E24C6B5462FFDFB723D02BF41E4B40 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/tIF1E1b0QIa3rPH_L2pg8A/zh-cn_image_0000002824638945.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBD0E53E65998BE0171E9E85EB235128694FC24B433FF4480B5EE22A738E6C9 "点击放大")
 
 **Q：使用浏览器登录华为账号后，如果账号已实名认证但未出现授权的"允许"按钮，界面也未跳转或提示，该如何处理？**
 
@@ -237,14 +237,14 @@ GOpen.User.getInfo service is not found
 
 1. 设置或更改默认浏览器。
    * Windows平台：以Windows 10为例，打开"控制面板 > 程序 > 默认程序 > 设置默认程序"，更改或设置默认浏览器。
-   * macOS平台：以macOS 15为例，打开系统设置，选择"桌面与程序坞"，再选择"默认网页浏览器"，更改或设置默认浏览器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8xTNOvjsTDu6pIBPnr6DGw/zh-cn_image_0000002796158916.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C256B92C789C1A02FB2DD9F3982C139A12F888C47AE342ADB55B352414DF5AB5 "点击放大")
+   * macOS平台：以macOS 15为例，打开系统设置，选择"桌面与程序坞"，再选择"默认网页浏览器"，更改或设置默认浏览器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8xTNOvjsTDu6pIBPnr6DGw/zh-cn_image_0000002796158916.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF2951DB016A892BF36E5251DFA6A038E481C647DB5386E0883B5E88600B6C2 "点击放大")
 
      使用Safari浏览器时，点击Safari 浏览器 > 偏好设置>隐私/高级，取消"防止跨站跟踪"和"阻止所有Cookie"设置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jj4vVS6bRn-lbRV5-jD9wQ/zh-cn_image_0000002795998972.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=878A6256E0966E31CF930911ED9EA1093E378199445902CDB0F5E3D17F307AA6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/jj4vVS6bRn-lbRV5-jD9wQ/zh-cn_image_0000002795998972.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB306FE39C1D9D85AA9F371C9EB0F89D7F8C1CF7604CFB259960544C87BB8A3 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vmzF6oWHQ56wVxspjiMYLw/zh-cn_image_0000002824518947.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=99589A2C42CAC69AAA6969E4370E8092E3E8D1189856F801A5307D7B115A319C "点击放大")
-2. 在DevEco Studio界面，点击Cancel按钮，然后重新登录授权。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/B14c4rw7RD6mhXDOqe8ODw/zh-cn_image_0000002824638947.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=E24B05DF33EA3DE3595699574903503820CB4EADAA5EFF92512B168960EB4209)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vmzF6oWHQ56wVxspjiMYLw/zh-cn_image_0000002824518947.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=C748A986E199D80B6D3301076A9697EA3FF83F9D220A8E5D24EB40766030A9DE "点击放大")
+2. 在DevEco Studio界面，点击Cancel按钮，然后重新登录授权。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/B14c4rw7RD6mhXDOqe8ODw/zh-cn_image_0000002824638947.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=A981FED73DD41629B088EFD6C9E413AB5B890BC96F8C9513B56C847D747C0C55)
 
 **Q：获取匿名手机号只能与openid同时使用。在获取匿名手机号时如何同时获取头像和昵称？**
 

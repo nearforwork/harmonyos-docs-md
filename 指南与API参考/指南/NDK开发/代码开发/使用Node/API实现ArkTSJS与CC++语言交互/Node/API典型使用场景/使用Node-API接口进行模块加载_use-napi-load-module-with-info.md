@@ -42,7 +42,7 @@ napi_status napi_load_module_with_info(napi_env env, const char* path, const cha
 
 1. 在模块加载过程中，若出现包内未找到对应文件或build-profile.json5配置错误等问题，返回错误码napi_generic_failure，并打印报错日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/j2tdeo6YQhaAY1WIY8Jbeg/zh-cn_image_0000002806146850.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9361DD4CF95534E1178C41FC08784955FAA23711E6BE95EF0A9CE2BA6B3935)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SMvxFAP0Tt637oz-bEdUiA/zh-cn_image_0000002838485315.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB71D62FEB4E39CC39E4644E01A968C41AA2F536F8ACD22BED6A29EBEE6F59E)
 2. 系统侧发生非预期行为导致加载模块无法正常执行，将抛出cppcrash。
 
 ## 使用示例

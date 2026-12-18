@@ -209,5 +209,5 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/M0flyv0gRbe34a-ywJ74uA/zh-cn_image_0000002805988214.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03B3DFEFB550813B404A21C15EF91C50F58B91D933B2E60496C7CD757C9192B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/slfWMpgxToSwxtRHYxrmvg/zh-cn_image_0000002838526575.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA5A774153C3FF761FA66C3208FCA272F3787BB5CA67A232583948657E4E99E)
 

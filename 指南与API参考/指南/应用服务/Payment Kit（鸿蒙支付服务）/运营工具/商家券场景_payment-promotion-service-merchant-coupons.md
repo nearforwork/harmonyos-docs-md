@@ -10,7 +10,7 @@
 
 用户在华为钱包卡包可见的商家券样式（参考下图，商家自定义）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g816QXUBSTCBdI76KlaXmA/zh-cn_image_0000002834386309.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E043F241ACFEDE3B9B63AEEC74D0250520ACCCD16FD8BD2F31D4260F88C6B2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/t2dIrRK6R_ep3u56kM6oEg/zh-cn_image_0000002810365088.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D0ECFFFC987D389073B79C45CFD98FAF5E5AC810C5C93C7C9B914D847E854A)
 
 ## 接入前置条件
 
@@ -71,7 +71,7 @@
 
 如果系统对商家券Code无特殊要求，则使用随机Code模式（HWPAY_MODE），华为在代发商家券时，随机生成券码给用户发券，发券成功后会回调通知本次发券所使用的券码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Z8LrZ70fQX-JmkFd-K4IEg/zh-cn_image_0000002805986620.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A392DE07ED7A969A2EE006D1E5D0F049BA223D844E33E9168E8B95305FFE17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Ec49Su4TQBqzLbAeYgIhmw/zh-cn_image_0000002838524987.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C93D91FCA4BD2468A664BE92E1DB3F6735EF092DA3FE11E6874FAB2C346B8A)
 
 **券批次管理**
 
@@ -143,7 +143,7 @@
 
 如果华为商家券系统中对商家券Code有特殊要求，希望华为流量场景代发券时使用自有券码，则在创建券批次时选用MERCHANT_UPLOAD模式，并把自有券码通过[上传券预存Code](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-api-common-promotion-service-merc-coup-coupbatch-upload)接口同步到华为商家券系统。华为商家券系统在代发商家券时，随机选取已上传的券码给用户发券，发券成功后会回调通知本次发放所使用的券码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-UDlNZeoSuCVaVdZHxKq8Q/zh-cn_image_0000002834466303.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=A861745391B9E997B126BB0931FE05E3253B0D9F62E938BC9F21B88F68B907FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WSzB6GfPQ0WyQRh2rbbLpQ/zh-cn_image_0000002810525084.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0178BD8466ACD91D330AB10CA370ADC635E03821ADFBBAC3116583DAA56EE94)
 
 **券批次管理**
 
@@ -189,7 +189,7 @@
 
 如果系统对商家券Code有特殊要求，仅希望在华为流量场景中展示用户在自有应用中领取到的券，则使用商户平台发券和指定券Code（MERCHANT_API）模式，在调用"发放优惠券"接口时，把券码同步到华为商家券系统。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/WTEcct9OTBe8PVoOlj2piw/zh-cn_image_0000002806146550.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B3FAF7F916B6FEDBB6F4A0CC442F4EC22FFE58B5CF996B4BF7FC7CA52CA1019)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/dRbzicHlSK6Umqr11LfZQg/zh-cn_image_0000002838485017.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8EF0A8015D1B313353B9E187EAA361E9B52BF640603DCB1BA5C036DCA3DC9A)
 
 **券批次管理**
 

@@ -4,31 +4,37 @@
 
 [Aspect](https://gitcode.com/OpenHarmony-ApplicationTPC/aspect)是面向HarmonyOS应用工程的AOP（面向切面编程）插件库，允许开发者在不修改业务核心代码的情况下，对代码进行增强。在实际开发中，开发者可以使用Aspect来模块化实现生命周期函数插桩、事件监听、API调用替换等通用功能。本文主要以实际开发中的各项场景为例，介绍Aspect插件的最佳实践。如需了解如何安装配置与快速上手，可参考[Aspect](https://gitcode.com/CPF-ApplicationTPC/aspect)快速开始章节。
 
-Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/tree/master/libabckit)方舟字节码工具库进行了封装，帮助开发者减少对字节码查找和修改细节内容的关注，提高插桩开发效率。其主要功能特性包括：
+Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_runtime_core/blob/master/libabckit)方舟字节码工具库进行了封装，帮助开发者减少对字节码查找和修改细节内容的关注，提高插桩开发效率。其主要功能特性包括：
 
 * 装饰器标记：使用装饰器标记自定义切面类和切面方法，配置插桩任务，实现字节码插桩。
+
 * 方法定义点插桩：支持方法定义点的前置和后置插桩。
+
 * API调用点插桩：支持API调用点的前置、后置和替换插桩。
+
 * UI组件交互事件插桩：支持UI组件交互事件回调函数的前置和后置插桩。
+
 * API异步回调插桩：支持API异步回调函数的前置、后置和替换插桩。
 
 在开始之前，建议了解HarmonyOS应用开发基础并准备好HarmonyOS开发环境和项目工程。
 
 本文主要内容如下：
 
-* [开发流程](#section2075611281159)：介绍所有场景通用的开发流程。
-* [不同场景的切面类开发](#section7558828115214)：通过实际开发中的场景，介绍Aspect插件的基本使用方法。
-  * [ArkUI组件生命周期函数埋点](#section111420155615)
-  * [隐私API调用监控](#section102491613819)
-  * [API调用点替换增强](#section246912551823)
-  * [API Promise.then回调函数替换](#section132056262411)
-  * [UI组件事件监听](#section1275214317420)
+* [开发流程](#开发流程)：介绍所有场景通用的开发流程。
+
+* [不同场景的切面类开发](#不同应用场景的切面类开发)：通过实际开发中的场景，介绍Aspect插件的基本使用方法。
+
+  * [ArkUI组件生命周期函数埋点](#arkui组件生命周期函数埋点)
+  * [隐私API调用监控](#隐私api调用监控)
+  * [API调用点替换增强](#api调用点替换增强)
+  * [API Promise.then回调函数替换](#api-promisethen回调函数替换)
+  * [UI组件事件监听](#ui组件事件监听)
 
 ## 开发流程
 
-开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](#section7558828115214)中详细介绍。
+开发者要使用Aspect插件对HarmonyOS工程进行插桩，需要进行编写切面类和注册切面类两个步骤。其中切面类的编写会因场景不同而略有差异，本文将在[不同应用场景的切面类开发](#不同应用场景的切面类开发)中详细介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_mB2SQNnRZOu62w6zOpqVg/zh-cn_image_0000002806948122.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=159A17A9887008F9E959589EA8F9E7AD1B5D9820B707F41D426CA071E00BF280 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/VbCfobntQGWJFV2pZVdgNw/zh-cn_image_0000002838605269.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A334565399E85E9DB0902EF51E6786F478050860250E4B788B469C3F8728F1F)
 
 ### 编写切面类
 
@@ -37,16 +43,16 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 ```screen
 .
 ├──entry/src/main/ets                 // entry模块
-│  └──... 
+│  └──...
 ├──MyAspect/src/main/ets              // MyAspect模块
 │  ├──aop                             // 各类切面逻辑实现
-│  │  ├──call 
+│  │  ├──call
 │  │  │  └──MyCallAspect.ets          // 方法调用点切面
-│  │  ├──callback 
+│  │  ├──callback
 │  │  │  └──MyCallbackAspect.ets      // Promise.then回调切面
-│  │  ├──definition 
+│  │  ├──definition
 │  │  │  └──MyDefinitionAspect.ets    // 方法定义点切面
-│  │  └──eventcallback 
+│  │  └──eventcallback
 │  │     └──MyEventCallbackAspect.ets // 事件回调切面
 │  └──AspectRegistryUtil.ets          // 切面注册工具
 ├──aspect.json                        // aspect配置文件
@@ -61,10 +67,12 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 注册流程如下：
 
 1. 在切面类文件的同一个模块下，添加文件AspectRegistryUtil.ets。
+
 2. 在AspectRegistryUtil.ets中定义一个函数aspectRegister()。
+
 3. 在aspectRegister()中，使用AspectRegistry.register()注册切面类。
 
-   ```screen
+   ```TypeScript
    // Step 1: Create file MyAspect/src/main/ets/AspectRegistryUtil.ets
    import { AspectRegistry } from '@hadss/aspect';
    import { MyCallAspect } from './aop/call/MyCallAspect';
@@ -82,11 +90,11 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
    }
    ```
 
-4. 在目标模块的EntryAbility.ets中引入aspectRegister()，并在onCreate()中调用。
+4. 在目标模块的EntryAbility.ets中引入aspectRegister()，并在[onCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/uiability-lifecycle#oncreate)中调用。
 
    这里主要是确保编译构建时未被引用的切面类能够编译进字节码文件中。
 
-   ```screen
+   ```TypeScript
    onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
      aspectRegister(); // Step 4: call aspectRegister
      try {
@@ -102,20 +110,20 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 5. 在项目根目录配置aspect.json，如果文件不存在需要手动创建。
 
    ```screen
-   . 
-   ├──... 
-   ├──build-profile.json5 
-   ├──oh-package.json5 
-   └──aspect.json 
+   .
+   ├── ...
+   ├── build-profile.json5
+   ├── oh-package.json5
+   └── aspect.json
    ```
 
    其中key值对应插桩目标模块名（通常为entry或hsp模块），value值对应切面类路径的列表。
 
    ```json
-   { 
-     "entry": [ 
-       "MyAspect/src/main/ets/aop" 
-     ] 
+   {
+     "entry": [
+       "MyAspect/src/main/ets/aop"
+     ]
    }
    ```
 
@@ -125,11 +133,11 @@ Aspect插件库底层对[AbcKit](https://gitcode.com/openharmony/arkcompiler_run
 
 **场景描述**
 
-开发者可以在目标方法的定义点插入切面方法的调用。例如，此处将对自定义组件CompA的生命周期函数aboutToAppear()方法进行前置插桩。插桩后，相当于在aboutToAppear()方法体首行前插入了MyDefinitionAspect.addBefore(joinPoint)的调用语句。
+开发者可以在目标方法的定义点插入切面方法的调用。例如，此处将对自定义组件CompA的生命周期函数[aboutToAppear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)方法进行前置插桩。插桩后，相当于在aboutToAppear()方法体首行前插入了MyDefinitionAspect.addBefore(joinPoint)的调用语句。
 
 以下是定义点ArkTS源码示例：
 
-```screen
+```TypeScript
 @Component
 struct CompA {
   @StorageLink('logList') logList: string[] = [];
@@ -151,10 +159,12 @@ struct CompA {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/-V1U5sYRS9GEA43BlnbUIA/zh-cn_image_0000002807108038.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE0A2182334D85CC7A3483A03728831DCEDF36DB1D133D1A6D9F7329AFBD5EC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/XCZk66GqSPeWN0URbIVM1Q/zh-cn_image_0000002838725275.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F98F6650FC522D2419B13B4EA5AA533202A1F6A04396DE42F2C85D58EEB9C2)
 
 1. 定义类MyDefinitionAspect，添加装饰器@Aspect将其标记为切面类。
+
 2. 在切面类MyDefinitionAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
+
 3. 配置装饰器的入参，以便在目标API方法体首行插入切面逻辑。
 
    装饰器入参配置：
@@ -163,7 +173,7 @@ struct CompA {
 
    代码如下：
 
-   ```screen
+   ```TypeScript
    @Before({
      insertType: InsertType.DEFINITION,
      scan: {
@@ -192,7 +202,7 @@ struct CompA {
 
 以下是调用点ArkTS源码示例：
 
-```screen
+```TypeScript
 getLocation(): void {
   const request: geoLocationManager.SingleLocationRequest = {
     locatingPriority: geoLocationManager.LocatingPriority.PRIORITY_LOCATING_SPEED,
@@ -217,10 +227,12 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/vWgtstClRDuO74LGutZgcA/zh-cn_image_0000002835387787.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED17FA952386C5716E83CC9AE2D5A271AB99F5869268364A2808D7467526F66F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/f5ZoxdWQRcOPnNzXV_qptg/zh-cn_image_0000002810605352.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26D4AB6CBFC22F9CE7F8FBAFCBE90F71835D37C5039A1B0C04DF87430F07621)
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
+
 2. 在切面类MyCallAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法。
+
 3. 配置装饰器的入参，以便在目标API调用前插入切面逻辑。
 
    装饰器入参配置：
@@ -230,7 +242,7 @@ getLocation(): void {
 
    代码如下：
 
-   ```screen
+   ```TypeScript
    @Before({
      insertType: InsertType.CALL,
      scan: {
@@ -264,7 +276,7 @@ getLocation(): void {
 
 以下是调用点ArkTS源码示例：
 
-```screen
+```TypeScript
 getLocationAddress(): void {
   this.logList.push(ResourceUtil.getFormatString(this.getUIContext(), $r('app.string.card_location_start'),
     TimeUtil.getNowWithHMS()));
@@ -286,15 +298,15 @@ getLocationAddress(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/0w2kh1I-ReixPNV_uG6jnA/zh-cn_image_0000002806948120.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4116CD9E5DDF13B0E8B2D4C688119506BC1CEAF0F69BC54BD6B336A11FBD4AFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HvsQG1rcTmmoomP8wcmnyA/zh-cn_image_0000002810445374.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4A118DC8DBD600799A5C267D3B0A03B39E2ECCA9084C28527219B274FF4A5C)
 
 1. 定义类MyCallAspect，添加装饰器@Aspect将其标记为切面类。
+
 2. 在切面类MyCallAspect中定义方法replaceGetLocation()，使用@Replace将其标记为替换插桩切面方法。
 
    > 注意
    >
    > 切面方法的参数和返回类型需要与目标方法保持一致。
-
 3. 配置装饰器的入参，以便将目标API调用替换为切面方法。
 
    装饰器入参配置：
@@ -304,7 +316,7 @@ getLocationAddress(): void {
 
    代码如下：
 
-   ```screen
+   ```TypeScript
    @Replace({
      insertType: InsertType.CALL,
      scan: {
@@ -343,7 +355,7 @@ getLocationAddress(): void {
 
 以下是ArkTS源码示例：
 
-```screen
+```TypeScript
 getLocation(): void {
   // Aspect will replace: entire statement in getCurrentLocation.then() with MyCallbackAspect.getAddress(location)
   geoLocationManager.getCurrentLocation(this.request).then((location: geoLocationManager.Location) => {
@@ -360,15 +372,15 @@ getLocation(): void {
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/46H_hergQ8ed_YQUjtLqew/zh-cn_image_0000002835387789.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6698A22CD9741F5E504C589949A8D73C5F5B85E5CD75EB4EB90B9736A944BD8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/72KRVhwUT6uGGOJ6rKcthQ/zh-cn_image_0000002838605271.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8177C1004F99AFAAEA4685398A750EE9C7EE85FFB1132CA8FBC7D38EB407AFE2)
 
 1. 定义类MyCallbackAspect，添加装饰器@Aspect将其标记为切面类。
+
 2. 在切面类MyCallbackAspect中定义方法getAddress()，使用@Replace将其标记为替换插桩切面方法。
 
    > 注意
    >
    > 切面方法的参数和返回类型需要与目标方法保持一致。
-
 3. 配置装饰器的入参，以便将目标异步回调函数替换为切面方法。
 
    装饰器入参配置：
@@ -378,7 +390,7 @@ getLocation(): void {
 
    代码如下：
 
-   ```screen
+   ```TypeScript
    @Replace({
      insertType: InsertType.CALLBACK,
      scan: {
@@ -421,13 +433,13 @@ getLocation(): void {
 
 **场景描述**
 
-开发者可以在基于ArkUI的组件（例如Button，Text）的事件回调函数（例如onClick()，onTouch()）内插入切面方法的调用。
+开发者可以在基于ArkUI的组件（例如Button，Text）的事件回调函数（例如[onClick()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-click#onclick12)，[onTouch()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-universal-events-touch#ontouch)）内插入切面方法的调用。
 
 示例中，此处对EventCallbackBeforePage类的Button组件下onClick()事件进行前置插桩，相当于在onClick()回调函数首行插入了MyEventCallbackAspect.addBefore(JoinPoint)。
 
 ArkTS源码如下所示：
 
-```screen
+```TypeScript
 Button($r('app.string.event_onclick'))
   .attributeModifier(new ButtonStyles())
   .onClick(() => {
@@ -439,10 +451,12 @@ Button($r('app.string.event_onclick'))
 
 **开发步骤**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/HFslLtK6Qae1GQH592cZAw/zh-cn_image_0000002806948124.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D0038A7B2CD6D06ABB0D92FF4EC7440EB980E678AF733767CB90F16662C0AE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/lD-S6wvSSUaY8TbFko2fAA/zh-cn_image_0000002838725277.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB08759C4BBEA58BE2336843527CDB6554A4B53EC053774F1E2062DE3DF41D7)
 
 1. 定义类MyEventCallbackAspect，添加装饰器@Aspect将其标记为切面类。
+
 2. 在切面类MyEventCallbackAspect中定义方法addBefore()，使用@Before将其标记为前置插桩切面方法，其中切面方法就是实际监听的业务代码。
+
 3. 配置装饰器的入参，以便在目标API调用前插入切面逻辑。
 
    装饰器入参配置：
@@ -452,7 +466,7 @@ Button($r('app.string.event_onclick'))
 
    代码如下：
 
-   ```screen
+   ```TypeScript
    @Before({
      insertType: InsertType.EVENT_CALLBACK,
      scan: {
@@ -480,7 +494,9 @@ Button($r('app.string.event_onclick'))
 本文主要介绍了开发者如何使用Aspect插件库，通过编写和注册切面类，实现不同场景下的字节码插桩。其核心在于根据不同场景的需要编写切面类、切面方法，并配置相应的装饰器入参。如需进一步了解如何使用Aspect插件库，可以参考以下文档：
 
 * [装饰器使用指南](https://gitcode.com/CPF-ApplicationTPC/aspect/blob/master/docs/AnnotationGuide_zh.md)
+
 * [常见问题](https://gitcode.com/CPF-ApplicationTPC/aspect/blob/master/docs/FAQ_zh.md)
+
 * [获取切入点上下文信息](https://gitcode.com/CPF-ApplicationTPC/aspect/blob/master/docs/JoinPointGuide_zh.md)
 
 ## 示例代码

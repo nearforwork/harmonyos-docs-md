@@ -6,7 +6,7 @@
 
 流程示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KAJoOPt_QWindcOLPvHs4A/zh-cn_image_0000002806144440.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F537D5CA91FB0B6554B4AB0F9FF6C03CC8960EE9CDCD5024C12501CA78B761)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Iae2V57zQ1O4NDWzFAILEA/zh-cn_image_0000002810522974.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EBF508DCE691812BBF80AC247B8AFD388F9A77120156BECB3B496633794045)
 
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
 

@@ -84,7 +84,7 @@ export struct ShowActionMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VgTeZ6WyT8KYzoqBOOBNNQ/zh-cn_image_0000002805985144.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CCF548F9F0F3FB3876A446D6691B7401DD6143D8CFAF69A8C60C09490F35999)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OAazWzjYQcWdGnRUL_ipvQ/zh-cn_image_0000002810363620.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F922F1C6FEFE4B691FF1ADAE41BA13AC3FEFDCE4431156A6E6CF89ABEFEC0D2E)
 
 ## 对话框 (showDialog)
 
@@ -148,7 +148,7 @@ export struct ShowDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/KL4XFvgtSkWW0yE_2pP5-A/zh-cn_image_0000002834464831.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=109D6A2BF07002C4AE387FD9F41C6A8025384259C795116B42AC72A3EB668198)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/QsEIHYsfTVWU-m0-lLty0A/zh-cn_image_0000002838523519.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4C0D8930F0D7C9D4C005ED188B6D348AFE5EB23A32A69B5F24038EF5094804)
 
 ## 选择器弹窗 (PickerDialog)
 
@@ -207,13 +207,13 @@ export struct CalendarDialog {
       .padding({ left: 12, right: 12 })
     }
     // ...
-    // 请将$r('app.string.CustomDialog_calender')替换为实际资源文件，在本示例中该资源文件的value值为"日历选择器弹窗"
-    .title($r('app.string.CustomDialog_calender'))
+    // 请将$r('app.string.CustomDialog_calendar')替换为实际资源文件，在本示例中该资源文件的value值为"日历选择器弹窗"
+    .title($r('app.string.CustomDialog_calendar'))
   }
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/JTogpNzQRrWxc1YCNQYsEQ/zh-cn_image_0000002806145082.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3102627221D471C313603411DFF9B1BCF8D37589A08DE6AC0BF99034232F4B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/T2PY3Nf-Rh-4DCHvP-pFvg/zh-cn_image_0000002810523616.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19C5DBA703BE0F0F437BCCB682FCBA4D801780417A348EEEA5075838A2317B2)
 
 ### 日期滑动选择器弹窗 (DatePickerDialog)
 
@@ -261,7 +261,7 @@ export struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/E2aNyPyYTNSTra7R4rZTFQ/zh-cn_image_0000002834384839.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=015F9432105FB8E950AD2E426AB10E58352A677A71830F062630FDD0675D1E72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/VKEJRW5TSCGoPTr5q3kp0A/zh-cn_image_0000002838483549.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E902B7A5A0770008D888B336FDC6B244BD5AD11FE08ECCE225708A88039353DD)
 
 该示例通过配置textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
 
@@ -304,7 +304,7 @@ export struct DatePickerCustomDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/aTqOcxq_Q4SWW0z6oh7mxQ/zh-cn_image_0000002805985146.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=25AAB68EEA68EC3BB2E7F5BE38DC77CCB633562F6E6FD729CAA171866D92A680)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Ndk7YEhgRtOYeoWnxCkv6w/zh-cn_image_0000002810363622.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=791FF421BA14900E744F391672B81C0658C00DB173D33EBE422BBC996A3788C8)
 
 ### 时间滑动选择器弹窗 (TimePickerDialog)
 
@@ -357,7 +357,7 @@ export struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/hjoYkB00RYq3MdIHM9YEQw/zh-cn_image_0000002834464833.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=10EB884775B905FAEADB647C934ADC6A3F68D7ECDD3869524DF016771401B01E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/GOccF8qETVeoVgVNkOC3UA/zh-cn_image_0000002838523521.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49F347882E1EB6CA9A5CAD383CF2954E2918B98C3729D78615CE50697843598)
 
 ### 文本滑动选择器弹窗 (TextPickerDialog)
 
@@ -411,7 +411,7 @@ export struct TextPickerCNDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ij3-4VprR2uKUQKYL0bBng/zh-cn_image_0000002806145084.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=279F1C4A7B1A26C4234103D35B9BE9EEB81644410191AA05B6C090B5A8997A73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T0YbLxhVQGyrX88znKu5Hg/zh-cn_image_0000002810523618.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E079874B896352003CD45A3C94DCC62D12B7B03B2FC4A0D6DFBA3A2C374A0B4A)
 
 ## 列表选择弹出框 (ActionSheet)
 
@@ -495,7 +495,7 @@ export struct showActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZZv5FskLS3WpijwGfOs0lw/zh-cn_image_0000002834384841.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4E4254B9AB19AA7659DD9848E92E4DEB2C3ED0D672B6AA6EBD3467F4FA1B9F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/eNw1usN5RtSFyYsVgSxz1A/zh-cn_image_0000002838483551.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45FF40F09015A622FD072C752634B7FBE6A02371650F3309E597CBAC6A66CFD)
 
 ## 警告弹窗 (AlertDialog)
 
@@ -569,5 +569,5 @@ export struct showAlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/lWfcTBZlQ12f1VdtgxOtxQ/zh-cn_image_0000002805985148.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B17A4CFACB3FF116EA2D5A86EE467EEF0581A0CCB3A021FA4B9C5DC0B0B4BF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/-RPf9m75SM2xmYepacz-eQ/zh-cn_image_0000002810363624.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8498EC268F1A2B2C5BAD2285B33030FF2081E1A8BF7ED5B17CF375AC49E22702)
 

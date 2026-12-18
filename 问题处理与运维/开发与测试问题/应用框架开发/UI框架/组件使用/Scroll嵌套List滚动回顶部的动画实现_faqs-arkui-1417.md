@@ -8,7 +8,7 @@
 
 点击按钮返回顶部时，Scroll和List同时出现滚动动画。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WMr0iLbNS5m8045Qd5vzxw/zh-cn_image_0000002628603272.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=F391796CA7EF099633887C532926A0661EC547CEA095B5213DEE7D5577A4B2D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WMr0iLbNS5m8045Qd5vzxw/zh-cn_image_0000002628603272.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF65458F36C18C368992B7C148E31C77FBA3633FF234D2FE16DFCE41DA145CE "点击放大")
 
 ## 背景知识
 

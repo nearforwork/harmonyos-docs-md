@@ -5,9 +5,9 @@
 BitVector是一种线性数据结构，底层基于数组实现。BitVector中存储元素为bit值，能存储和处理bit级别的操作。
 > 说明
 >
-> 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+> * 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 >
-> 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+> * 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 **装饰器类型：**@Sendable
 
@@ -23,7 +23,7 @@ import { collections } from '@kit.ArkTS';
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -39,7 +39,7 @@ constructor(length: number)
 
 BitVector的构造函数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -63,7 +63,7 @@ push(element: number): boolean
 
 在BitVector尾部插入元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -107,7 +107,7 @@ pop(): number
 
 弹出BitVector尾部的元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -147,7 +147,7 @@ has(element: number, fromIndex: number, toIndex: number): boolean
 
 判断范围内是否包含特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -196,7 +196,7 @@ setBitsByRange(element: number, fromIndex: number, toIndex: number): void
 
 将BitVector中指定范围的元素均设为特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -238,7 +238,7 @@ setAllBits(element: number): void
 
 将BitVector中所有元素均设为特定bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -277,7 +277,7 @@ getBitsByRange(fromIndex: number, toIndex: number): BitVector
 
 获取指定范围内的bit值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -329,7 +329,7 @@ resize(size: number): void
 
 若size小于等于原BitVector的长度，则将原BitVector按size长度大小裁剪。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -371,7 +371,7 @@ getBitCountByRange(element: number, fromIndex: number, toIndex: number): number
 
 统计指定范围内指定bit值的数量。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -420,7 +420,7 @@ getIndexOf(element: number, fromIndex: number, toIndex: number): number
 
 返回指定bit值首次出现时的索引值，查找失败返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -469,7 +469,7 @@ getLastIndexOf(element: number, fromIndex: number, toIndex: number): number
 
 返回指定bit值最后一次出现时的索引值，查找失败返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -518,7 +518,7 @@ flipBitByIndex(index: number): void
 
 翻转BitVector指定索引处的bit值，0翻转为1，1翻转为0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -558,7 +558,7 @@ flipBitsByRange(fromIndex: number, toIndex: number): void
 
 翻转BitVector指定范围内的bit值，0翻转为1，1翻转为0。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -599,7 +599,7 @@ values(): IterableIterator<number>
 
 返回一个新的迭代器对象，该对象包含BitVector中每个元素的值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -646,7 +646,7 @@ while (!temp.done) {
 >
 > 本接口不支持在.ets文件中使用。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -687,7 +687,7 @@ for (let item of bitVector) {
 
 返回BitVector指定索引位置的元素。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 

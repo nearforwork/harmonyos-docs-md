@@ -29,7 +29,7 @@ rating是评分组件，用于展示用户对某项内容的评价等级。具�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tl6WdNlyRWyayKIBDDKOIQ/zh-cn_image_0000002805985406.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF77375EEF6B51E478AB2934618322B9070F9E20A4027E0582862EBC6DD39CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Had5mZv5QCKWqVBChJFiuA/zh-cn_image_0000002838523783.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=197134541D3C51287C60698925119B3323B285C747750C3D1A5AE0BD7ABB320E)
 
 ## 设置评分星级
 
@@ -59,7 +59,7 @@ rating组件通过设置numstars和rating属性设置评分条的星级总数和
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/yAkVoYXHS7Ge7WcZ6MzyQw/zh-cn_image_0000002834465093.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC8D212DA4137460EBF0F77381F31C7F9118E79DA33A6ACB9433C21D4CB049F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/vGU3EO4UQDOZgJYH-Q7CEQ/zh-cn_image_0000002810523882.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9C183B4E723E22877DF0D90E4A8D2768716BF314D1681C0057BC394C5469EF)
 
 ## 设置评分样式
 
@@ -103,7 +103,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IGOygFebT8iqSr2uyIYMlQ/zh-cn_image_0000002806145344.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=27053185CBAB4FAEFBA876AA33ADEB39907CDD51D02E9AECA9F952501A38FB48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/pNBI_wODSWeJ-HwbUqZOUA/zh-cn_image_0000002838483815.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C314904ECEEAF1EBA98ADD55E478D034CF8C0B3B478F382B8C499A246C58E74)
 > 说明
 >
 > * star-background、star-secondary、star-foreground属性的星级图源必须全部设置，否则默认的星级颜色为灰色，提示图源设置错误。
@@ -148,7 +148,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/bp2gzG9rRHyoHll6LUsJ6g/zh-cn_image_0000002834385101.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B321E708837C40C7BAAB20A791AF50B0F4F3CBE43766E32B718E5541BBC8A06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qLCEAl8nTNmMngJ6QuhZNA/zh-cn_image_0000002810363888.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=59DD885741E0BC1785EAC3E687BE229D0540403A005AE76934DB9994053C5AA2)
 
 ## 场景示例
 
@@ -233,5 +233,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/tQrINzqUSwWR7B-YQf8e5Q/zh-cn_image_0000002805985408.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FBDDC6CB332F1A384897567F8F81006DDC2048A1C8449A6A1A3B87E536756C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/TWfIj1lfQLy-VINJNtR2JA/zh-cn_image_0000002838523785.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=2704B3AEF7275A4FE6FAA9387A2093362A3FF702B669E4A66D5ABFF4595961F6)
 

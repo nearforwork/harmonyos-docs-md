@@ -19,7 +19,7 @@ XComponent({ id: 'XComponentId', type: 'surface', libraryname: 'entry' })
 
 图层抓取命令为**hdc shell hidumper -s 10 -a allInfo。** 图层的信息如下，通过查看LayerInfo中的Surface个数，可以得出图层个数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/nxosJ__5QGKX7I-g8qyvvQ/zh-cn_image_0000002835547911.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E11F56143F2F0FADE59D1FE8EEC8E253E2A9D38F4B28843C9C0C06288FAE547 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/AopOBtn-STyAZvYSkGI3cg/zh-cn_image_0000002810391184.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2724204F2654F2881E16955380B9BA093C440FC03EB4C96E5389293A767E70D5 "单击放大")
 
 上图所示为一个没有弹幕的视频场景，共有4个图层，其中系统的图层2个（RCDTopSurfaceNode和RCDBottomSurfaceNode），三方应用图层2个，符合三方应用图层个数要求。
 

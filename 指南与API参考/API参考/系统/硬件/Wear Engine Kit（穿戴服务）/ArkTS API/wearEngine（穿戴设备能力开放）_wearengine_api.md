@@ -2374,12 +2374,12 @@ try {
 **起始版本：** 5.0.0(12)
 
 |名称|值|说明|
-|:-----------------------|:--|:----------|
+|:-----------------------|:--|:------------------------------------------------------------------------------------------------------|
 |REMOTE_APP_NOT_INSTALLED|200|设备侧应用未安装。|
 |REMOTE_APP_NOT_RUNNING|201|设备侧应用未运行。|
 |REMOTE_APP_RUNNING|202|设备侧应用运行中。|
 |UNKNOWN_ERROR|203|未知错误。|
-|COMMUNICATION_FAILURE|206|与设备侧应用通信失败。|
+|COMMUNICATION_FAILURE|206|与设备侧应用通信失败，具体请参考[常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-6)。|
 |COMMUNICATION_SUCCESS|207|与设备侧应用通信成功。|
 
 ## P2pResult
@@ -3225,11 +3225,7 @@ try {
 |data|[SensorData](#sensordata)[]|否|是|传感器正常上报的数据内容。|
 |errorCode|number|否|是|错误码，含义请见[SensorErrorCode](#sensorerrorcode)。|
 
-## on/off订阅事件
-
-> phone | tablet | wearable
-
-### wearEngine.on
+## wearEngine.on('serviceDie')
 
 > phone 5.0.0(12)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
 
@@ -3278,7 +3274,7 @@ try {
 }
 ```
 
-### wearEngine.off
+## wearEngine.off('serviceDie')
 
 > phone 5.0.0(12)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
 

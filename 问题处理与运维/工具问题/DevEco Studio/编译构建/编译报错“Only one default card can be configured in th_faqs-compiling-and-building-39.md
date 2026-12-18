@@ -4,7 +4,7 @@
 
 DevEco Studio编译失败。提示：Only one default card can be configured in the form_config.json file。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_zs_86DARXyHFUI03I5crA/zh-cn_image_0000002624638410.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA867458C48CAFED18A6E136D584195AF879A1F828CF39C800D4993C3B18054 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_zs_86DARXyHFUI03I5crA/zh-cn_image_0000002624638410.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FBD7ACE79C00DA673027197AEF858B4C1D6134D62C32ACE9F0011FDFD6E6201 "点击放大")
 
 **问题原因**
 

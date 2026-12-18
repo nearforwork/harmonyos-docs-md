@@ -24,7 +24,7 @@
 
 ### 设备限制
 
-本端设备：支持HarmonyOS 7及以上的Phone、Tablet、PC/2in1、Wearable设备。
+本端设备：支持HarmonyOS 7及以上的Phone、Tablet、PC/2in1、Wearable、Car设备。
 
 ## 接口说明
 

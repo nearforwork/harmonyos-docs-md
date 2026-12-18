@@ -240,7 +240,7 @@ const unsigned int VALUE_3 = 50;
 
 ## 移动节点
 
-使用[OH_ArkUI_NodeUtils_MoveTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#oh_arkui_nodeutils_moveto)接口，可以将Native节点移动到新的父节点下，从而按需改变节点树结构。
+从API版本18开始，使用[OH_ArkUI_NodeUtils_MoveTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#oh_arkui_nodeutils_moveto)接口，可以将Native节点移动到新的父节点下，从而按需改变节点树结构。
 > 说明
 >
 > 当前仅支持以下类型的[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#arkui_nodetype)进行移动操作：ARKUI_NODE_STACK、ARKUI_NODE_XCOMPONENT、ARKUI_NODE_EMBEDDED_COMPONENT。对于其他类型的节点，移动操作不会生效。
@@ -478,7 +478,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/lADHMwYTRF-_Iwfa2cxwMQ/zh-cn_image_0000002806145304.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB875A98DAEAE382D07018E62E6B6E53FFB42547E64731293981F53873DFDAB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/R1W23G-cTGSbAsg_FEo9Fg/zh-cn_image_0000002838483775.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32EFB7C1AC92C2DB4811BB42A23769853BC074C5DA2255BF6D030BCC960821B)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -673,7 +673,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/dIDbXOOqT2i7W52ofXvSZA/zh-cn_image_0000002834385061.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C478D47AF8F609D797074B3EB5CB01B87DF3B51B1F4F4ACBD0B36E66993C54)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/CYwzbq_yT7yo02hv0RSG0g/zh-cn_image_0000002810363848.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8AE46B006E03A9A23E7A6555652C7376C0471F6BE2CE07E43D05F20F872ECE)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1143,5 +1143,5 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
 
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/6-JoswoNRnqhvJH6eB8mVw/zh-cn_image_0000002805985368.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=44577B666F3BF8E5923A98FFCE115154307F1643212F15967EEFD0A924AE137F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6KAXCAlaQE66Xgggd9LiGQ/zh-cn_image_0000002838523745.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0767E6892D036A79A9B8290233EF8F416B99CE4F6B01159B970F9BE0B5ABC0A7)
 

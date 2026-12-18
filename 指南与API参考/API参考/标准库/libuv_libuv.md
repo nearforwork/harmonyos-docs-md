@@ -1281,7 +1281,7 @@ handle：线程间通信句柄。
 >
 > 2. uv_async_t的执行顺序严格按照uv_async_init的顺序，而非通过uv_async_send的顺序来执行的。因此按照初始化的顺序来管理好时序问题是必要的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qoOYA0UJTqGHJBpK5XJXpw/zh-cn_image_0000002806148550.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061814Z&HW-CC-Expire=31536000000&HW-CC-Sign=82051433962794CFB0373BC1B7C999ECD3B91D9E76E31E831DCDFA14DCB6C3E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/1StmWsoNQ8-4QQNwmAVZTA/zh-cn_image_0000002838487001.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121235Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DDAEB99E1737DA07B7345817B9A10A846161D52CE3AADE35F20F81739A30A92)
 
 示例代码：
 
@@ -1379,7 +1379,7 @@ after_work_cb：loop所在线程要执行的回调函数。
 
 下图为原生libuv的线程池工作流程，图中流程已简化，默认句柄的pending标志为1，worker线程个数不代表线程池中线程的真实数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/vT4ULWAXSuuXwfqwEVO0rQ/zh-cn_image_0000002834388311.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061814Z&HW-CC-Expire=31536000000&HW-CC-Sign=707011A636509D37B32306D614892C0D68B505864F38F83372A730F457E1E503)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/PJf78qNNQrmtwjK8aUh7fA/zh-cn_image_0000002810367074.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121235Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C6EEB97AA010053CA07612F064CAA5AD707AF2F7E08FA1EDCDEE1AA46793550)
 
 **2. 异步任务提交注意事项**
 
@@ -1401,7 +1401,7 @@ after_work_cb：loop所在线程要执行的回调函数。
 
 另外，在应用主线程中，所有的异步任务尽管最终都是通过libuv得到执行的。但是在当前系统中，libuv的线程池已经对接到了FFRT中，任何抛向libuv的异步任务都会在FFRT的线程中得到调度。应用主线程的回调函数也通过PostTask接口插入到eventhandler的队列上。这就意味着FFRT线程上的异步任务完成后不再通过uv_async_send的方式触发主线程的回调。过程如下图:
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/izZSIOFbTK6VGJnS6ZHQYw/zh-cn_image_0000002805988618.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E74E74A5C2A621D512032FDAFFCAFBD14FF1B67B7B45164A867B5456DAE6EFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/9mlm6BCaQNKhFcI1dexTwA/zh-cn_image_0000002838526973.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121235Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3AB8E8FAD757763130686CD999F27E392CBE01CBDFDA1B4B5FF6F7877961B54)
 
 我们总结了五种类型的请求任务是直接可以按照正常用法在应用主循环中生效的：
 

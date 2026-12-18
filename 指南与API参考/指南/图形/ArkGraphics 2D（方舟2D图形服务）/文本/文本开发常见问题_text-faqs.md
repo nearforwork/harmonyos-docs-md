@@ -30,6 +30,6 @@
 
 |是否开启显示优化|示意效果|
 |:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|未开启|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nulAzV6fQqqzX3-f20GN7Q/zh-cn_image_0000002834385881.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=75594DFA9B4877C060EE4CBFF443C93C8936B25AA785529BAD3A714AD393A995)|
-|开启|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/WVU15drtQIqMYpdstOMrOQ/zh-cn_image_0000002805986192.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=5439B5DD5C0A8F0527AE2F46FB63E10F89A85FBD602327D253CA5E13504F235B)|
+|未开启|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rntKn7lVSWKBWLBYlysN4w/zh-cn_image_0000002810364664.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBBCF28B6EF458B0ECAB3E2744FAA3FFE1B89B62B004A2A6524CEFD70AE656C0)|
+|开启|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/D5yzi8ACQcuoH0ysokmHAQ/zh-cn_image_0000002838524561.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA070BE75C988D7438AF71BFFA995EE049582F4A57C8A77823D249B2ED9BC99)|
 

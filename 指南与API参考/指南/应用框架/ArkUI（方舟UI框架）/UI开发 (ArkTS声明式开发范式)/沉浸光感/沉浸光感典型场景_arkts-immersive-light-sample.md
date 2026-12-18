@@ -165,7 +165,7 @@
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/XiMm9XoGTGulv3i3UV2ZWQ/zh-cn_image_0000002805985180.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01C0BEC1D7095479774B34699644A7241FDF58C33C3C26A944D102B515E6B7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aaAe0XAMT9-CYBSP6wBo1Q/zh-cn_image_0000002810363658.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5B60C08F3337E98C2F520A61DA2F8D69DA987627F0EFF02BBE83A35C7F784FE)
 
 ## 内容区标题栏开启沉浸光感
 
@@ -335,5 +335,5 @@
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/HP1WlfORRC-i7fuagqxc2A/zh-cn_image_0000002834464867.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F1B9BA15865C8404C1772504618A6A6E7B1BC998AF731838A4DE4592F7414F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tTB5SLrzQa-d449t-peixw/zh-cn_image_0000002838523555.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7220DFAA4E1F88D0E3831D364E6D51DA56A691F243B820CC4CD7461E32725155)
 

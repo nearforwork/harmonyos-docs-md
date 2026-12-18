@@ -58,11 +58,11 @@
 
   问题效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mGZmJ9WPSmu1ukiSBwDnlg/zh-cn_image_0000002628553198.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC13B26B672E46285C6D1200D59D82E776A9569DCB1B1A5325F26C41F710D3E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mGZmJ9WPSmu1ukiSBwDnlg/zh-cn_image_0000002628553198.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD54F7055AEA81496D33FB0940EDEBFC876CE487BB77711E4C96C2AA93CAF982 "点击放大")
 
   因此在计算文本坐标时要根据字体的bound做出相应调整，bound和baseline的关系如下图所示，从Top到bottom为bound垂直区域，ascent为文本的升部，decender为文本的降部。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AInbJDH0TSumnkhm7FmHIA/zh-cn_image_0000002658912515.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67B02215390C5EE9334D3F27D342FAC20DA7870ED7B9AECD4A5A71877F7F150 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AInbJDH0TSumnkhm7FmHIA/zh-cn_image_0000002658912515.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=750B0784B5716F167790E511760092CCF1AB96B045FA4C3266A45404F6792FAB "点击放大")
 
   根据bound修改后的绘制效果参考代码如下：
 
@@ -160,7 +160,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/H2ipbNDWTjqrBmjjPqzY4A/zh-cn_image_0000002658792571.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=8547AA30EA9A22162280B545A8460013CC90F3EF910D253EDBBE626B9DCA10C8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/H2ipbNDWTjqrBmjjPqzY4A/zh-cn_image_0000002658792571.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F86412EB0244A9574C1ECFB547AD7D65E49D1F63C311080DE51F9A643C5537 "点击放大")
 
 
 * **场景三** ：使用makeFromFile无法获取rawfile中文本字体文件。

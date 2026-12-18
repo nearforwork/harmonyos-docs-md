@@ -35,13 +35,13 @@ class TestDh {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/FKTsV8OzRue3HK1Jl2iiLw/zh-cn_image_0000002658849153.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=04914AB775374BAB3E8A26FDA98A0A0952DE986564E341848EFD60569CFA357C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/FKTsV8OzRue3HK1Jl2iiLw/zh-cn_image_0000002658849153.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B048A8211AD44019DE27DA3F49AB97AA1701FFC6262AF4A34E1C6891937D3E1 "点击放大")
 
 ## 背景知识
 
 [DH密钥协商算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-agreement-overview#dh)流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/nW4w8z1_StqYrtA_CcTaHA/zh-cn_image_0000002628769786.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=4479628565DD20A619536237868D2AB05A7E179BD162B79402AAEF0D54C993B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/nW4w8z1_StqYrtA_CcTaHA/zh-cn_image_0000002628769786.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8117EBF05E51588B62B0C6A002C944F780348325DA841F6F504BA4345B1FBEDF "点击放大")
 
 ## 定位思路
 
@@ -84,7 +84,7 @@ DH密钥交换算法，务必按照定位思路中的三个步骤，逐个检查
 
 协商成功的截图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Tp5JBlfsQNK7LE9RYnmzjQ/zh-cn_image_0000002628609890.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B79406A5AD34925BA5B715F6BC7F88E972519798A878FA5282BC2CB42BCE8D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Tp5JBlfsQNK7LE9RYnmzjQ/zh-cn_image_0000002628609890.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBCF9083D3D8625F7DAE6FC19032D9CEA7E12D9C58970EC23BDB9F1B77589636)
 
 这里提供HarmonyOS密钥协商的正确代码实现：
 

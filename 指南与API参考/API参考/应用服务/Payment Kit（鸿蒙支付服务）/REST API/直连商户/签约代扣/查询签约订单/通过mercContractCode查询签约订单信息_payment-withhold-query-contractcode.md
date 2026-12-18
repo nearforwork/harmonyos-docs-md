@@ -55,7 +55,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 GET /api/v2/contract/sign/merc-contracts/{mercContractCode} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth:
@@ -95,7 +95,7 @@ PayMercAuth:
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

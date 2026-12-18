@@ -26,15 +26,15 @@
 
 如下图所示，如果权限没有正确申请，则会导致权限校验异常造成报错，这里取消了麦克风权限导致报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/F30R9zbsSKyxPk_JoqB6Og/zh-cn_image_0000002658791891.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99A357F39C654FF17F1528621B4279B97440C19A370FEC2B533243C265DC2FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/F30R9zbsSKyxPk_JoqB6Og/zh-cn_image_0000002658791891.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=55932BF9EE10172F97E3FE57A06842AE5FB9CF6AAB9075F1452AD6384DDC5C80 "点击放大")
 
 如下图所示，如果参数配置不正确，则会导致参数校验异常造成报错，音频采集参数的详细信息可以查看[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiostreaminfo8)，这里配置了错误的采样率导致报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ASxpjPJvQ4etDPCwf2y90A/zh-cn_image_0000002628552524.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC87B780F3F56AAB9BF5C9E0A5FC31AD6D3C7E0BEC1A3F3875CC9F5AFCF26868 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ASxpjPJvQ4etDPCwf2y90A/zh-cn_image_0000002628552524.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=59DF7C73AAEEB0E91F7A10B7950646E2862FC044A3F5FBC14E61093C0FFE0BB2 "点击放大")
 
 如下图所示，如果没有进行正确的初始化，则会导致状态检查异常造成系统报错，这里初始化步骤在申请权限之前导致报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/tyxANRXETVSLU5_yBW0IwQ/zh-cn_image_0000002658911835.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=428B88C6EFA94A3C1634DAB8B38CF19F695EAA25FB663FC11E507847FC65C08A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/tyxANRXETVSLU5_yBW0IwQ/zh-cn_image_0000002658911835.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=949A431C2E4C58EC4E71AB105BE2FE94D71EDB7D10E0406C4A7F22A9EEC111F6 "点击放大")
 
 ## 修改建议
 

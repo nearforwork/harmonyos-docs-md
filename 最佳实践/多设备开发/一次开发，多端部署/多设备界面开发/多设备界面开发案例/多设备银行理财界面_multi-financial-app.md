@@ -11,15 +11,17 @@
 
 下文将从UX设计、工程管理、页面开发三个方面，系统介绍银行理财应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](#section99762271515)：介绍银行理财应用的交互逻辑与通用的设计要点，开发者可直接参考同类设计要点。
-* [工程管理](#section719020851716)：介绍"一多"工程所需配置，并推荐采用结构更清晰的三层架构。
-* [移动端页面](#section202931220101020)和[电脑端页面](#section5748352172710)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
+* [UX设计](#ux设计)：介绍银行理财应用的交互逻辑与通用的设计要点，开发者可直接参考同类设计要点。
+
+* [工程管理](#工程管理)：介绍"一多"工程所需配置，并推荐采用结构更清晰的三层架构。
+
+* [移动端页面](#移动端页面)和[电脑端页面](#电脑端页面)：遵循实际应用开发流程，以页面为基本单元，依次讲解窗口适配、页面开发的设计思路与实现方法。
 
 ## UX设计
 
 应用的UX设计可参考[金融理财类](https://developer.huawei.com/consumer/cn/doc/design-guides/responsive-design-examples6-0000001793536905)的多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/BjQ2jc1GTuqV4hS2DojWqQ/zh-cn_image_0000002806948382.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61E4F2C4759CCC2F9FD9E73B6DA2383765C9B605C391E981309B628E87F4083 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7e71xazASZK6ZjX7kW4ARQ/zh-cn_image_0000002810651712.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9959A2D80CDEB11BAB7E70601409DED9AC4C2584EDAF7854DDF4A59770CF7F)
 
 ## 工程管理
 
@@ -34,19 +36,21 @@
 银行理财应用采用推荐的分层架构，将代码工程按products、features、commons三个层级组织。各层级设计如下：
 
 * products层：银行理财应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备差异较大，因此单独创建名为"pc"的HAP包作为电脑设备的应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠及平板设备上的界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
+
 * features层：包含四个核心业务模块------账户（account）、投资（investment）、理财产品（wealth）和推荐（recommend）。为各模块分别创建对应HAR包，供products层按需引用。各模块相对独立，互不依赖，便于后续维护与迭代。
+
 * commons层：为实现代码复用并减少冗余，集中存放公共常量、日志工具类及窗口管理工具等基础能力，供其他模块统一调用。
 
 工程结构如下：
 
 ```screen
-├──commons/financialbase                                 
+├──commons/financialbase
 │  └──src/main
 │     ├──ets
 │     │  ├──constants                         // 公共常量定义
 │     │  └──utils                             // 工具类与窗口能力封装
 │     └──resources                            // 公共资源
-├──features                                   
+├──features
 │  ├──account                                 // 账户模块
 │  │  └──src/main
 │  │     ├──ets
@@ -76,7 +80,7 @@
 │        │  ├──model                          // 推荐模块数据模型
 │        │  └──viewmodel                      // 推荐模块视图模型
 │        └──resources                         // 推荐模块资源
-└──products                                    
+└──products
    ├──default                                 // 手机/平板设备
    │  └──src/main
    │     ├──ets
@@ -102,19 +106,23 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口方向 在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中将orientation字段设置为follow_desktop（跟随桌面的旋转模式），详情可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#section714419371037)。
+  适配设备支持全屏、分屏、悬浮窗和自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗无需特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗和自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口沉浸式 根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section180431120426)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
+  在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中将orientation字段设置为follow_desktop（跟随桌面的旋转模式），详情可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#为应用配置旋转策略)。
+* 窗口沉浸式
+
+  根据UX设计，需实现不同窗口模式（全屏、分屏、悬浮窗、自由窗口）下的沉浸式效果，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。推荐开发者使用[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#实现沉浸式效果)中的组件级沉浸方案（组件设置页面沉浸），同时进行动态安全区避让，确保沉浸式显示效果。自由窗口模式下，使用window.[setWindowDecorVisible](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)(false)隐藏标题栏，仅保留右上角三键，使应用页面延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 首页
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
 |横向断点|sm|md|lg、xl|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fmKFrqSwQ6W1tnzl9Q2Ztg/zh-cn_image_0000002835388041.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=763293DA2993737939B4DCD4AD11D94B5BC128B00C8A5D3D73BED2FDE0B12734 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jj2-c_x-Swe-Jw676kRfVQ/zh-cn_image_0000002807108272.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=95C004357B873EF479C5CADB13395CD5D0EDBC58CD59F52B2E6BB93A6374177F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/yvsZ1M-kQwiM41gPX6-dOA/zh-cn_image_0000002806948370.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA9933B553A30140572B53C10C12E953E2D900218AA68B7B7BCE732D7187534 "单击放大")|
+|:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4URoNmFpQX-uwYA_CDZHXw/zh-cn_image_0000002838651631.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=89BE1DA9629E62827A66F85B47E878819B2CA3C445E29E3EDBDF3693DDE46357)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/DMm2xje5QOqrgtd562vrqw/zh-cn_image_0000002838771653.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB8465CCC94C5499118CD58ADFB28D21C5B6814568C5230F967928EEA07E6B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Om7rY6A-TAy3y1QJnQNDww/zh-cn_image_0000002810491722.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A927DF7385570F1A88E3E740DE238DA780654BB9C151B686424BD054386F545)|
 
 **界面开发**
 
@@ -122,7 +130,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|底部Tabs|使用[HdsTabs (底部页签)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现，通过[barfloatingstyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性为页签设置悬浮样式，确保移动端底部触达优先。|
+|1|底部Tabs|使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)实现，通过[barfloatingstyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性为页签设置悬浮样式，确保移动端底部触达优先。|
 |2|顶部栏|展示城市、搜索和常用操作。结合组件的[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，实现左侧城市在不同断点下的自适应拉伸效果。小屏下搜索功能收敛为搜索图标，中大屏展开为搜索框；左右内边距随断点变化。|
 |3|主业务快捷区|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。|
 |4|业务宫格区|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。|
@@ -134,8 +142,8 @@
 账户总览页用于展示用户总资产、昨日收益概览，以及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
 |横向断点|sm|md|lg、xl|
-|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/XzRIfhIeR1-aqox0DJpBpw/zh-cn_image_0000002806948384.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0E33D72686750445A29FA5D69C3307893A9A8BF9EF91808B4C7C06BC316922 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/iytBrAfMTB-hfLIJLKVM6g/zh-cn_image_0000002806948386.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8E6B7E2A46275A1050F4449BB69F7E0767060393E58D3FAC5D6599C6FAADDD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/45LLtWYvQeu3luH2cMoPvQ/zh-cn_image_0000002807108284.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FBF2B242E58F2247A08EAF5B06C16631BB0DCC5C56711AA594A739B188FDF8 "单击放大")|
+|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|账户总览页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/wyFZTrReREizFfi1hXfM8g/zh-cn_image_0000002810651776.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A05E6FF3651CE7A0B3079E418004F48A0C67D4536C2605148392483A84D32D0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/UO4ZRl-eSk-fJuP1HicKAA/zh-cn_image_0000002838651695.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D26BD9064C216F09C1E65B633F07D51850F1F9D5EBE692CA1FD240CE6643BD8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-xLNpU3TSjmVcrxR_n7zPw/zh-cn_image_0000002838771717.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=46933F23B34FAE97FABF82F79FE9AA0A08978B00FE54AA7CFB8AA997CF2E02A4)|
 
 **界面开发**
 
@@ -143,20 +151,20 @@
 
 |区域编号|简介|实现方案|
 |:---|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|标题栏|通过[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)组件的[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination#titlebar)属性，为标题栏设置沉浸样式与动态模糊样式。|
+|1|标题栏|通过[HdsNavDestination (导航子页面容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)组件的[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination#titlebar)属性，为标题栏设置沉浸样式与动态模糊样式。|
 |2|总览面板|整体采用挪移布局，使用响应式栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现两栏布局。通过columns属性定义不同断点下的栅格列数（可参考[GridRowOptions对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowoptions对象说明)），并使用[span](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol#span)属性控制各区域在不同断点下的占比。|
 |3|产品推荐（个人养老金）|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。|
-|4|活期存款|* sm断点：使用[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)纵向堆叠显示。 * md断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向排列，中间添加垂直分割线。 * lg及以上断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向排列三个卡片，每个卡片使用[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性均分宽度。|
-|5|投资（理财卡片、基金卡片）|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。通过监听断点变化，实现响应式排列。 * sm断点：每个卡片占满整行。 * md及以上断点：两个卡片并排显示。|
-|6|负债|* sm断点：纵向堆叠显示，包含剩余应还、未出账单、可用额度三个部分。 * md断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，剩余应还和未出账单作为一组，可用额度作为另一组，中间添加垂直分割线。 * lg及以上断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，可用额度和剩余应还信息并排显示，中间添加垂直分割线，布局更加丰富。|
+|4|活期存款|- sm断点：使用[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)纵向堆叠显示。 - md断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向排列，中间添加垂直分割线。 - lg及以上断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向排列三个卡片，每个卡片使用[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性均分宽度。|
+|5|投资（理财卡片、基金卡片）|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。通过监听断点变化，实现响应式排列。 - sm断点：每个卡片占满整行。 - md及以上断点：两个卡片并排显示。|
+|6|负债|- sm断点：纵向堆叠显示，包含剩余应还、未出账单、可用额度三个部分。 - md断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，剩余应还和未出账单作为一组，可用额度作为另一组，中间添加垂直分割线。 - lg及以上断点：使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，可用额度和剩余应还信息并排显示，中间添加垂直分割线，布局更加丰富。|
 
 ### 理财详情页
 
 理财详情页用于展示理财产品的关键信息、交易时间线及产品亮点，并提供"关注/买入"的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
 |横向断点|sm|md|lg、xl|
-|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/aBwfq0nyRgKGCr0ENSgPgQ/zh-cn_image_0000002807108286.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B093579346969EC041FF4075DF5E32CC0D0B3373428FAD03FE3C652DFCA9C1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4j0U6WL-RqWbo4eUnHo-Rw/zh-cn_image_0000002835547997.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A58C5EFEB3D67A8DDCC3228B9DEBE74FBB0FAA5F486D566B25F1EE7BB5AFED0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/MbW0uNOKRsKFvAVHfs3K1g/zh-cn_image_0000002835388023.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=922F4680437E19F0F6D5BCBA043A5A63562B5B98DDF566089721A24A7496FA0A "单击放大")|
+|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|理财详情页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/M_YaUOn8SZKnzAJheIRopg/zh-cn_image_0000002810491786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE22E2203AC3B1F5FCA55789C5EA91EBAB5942F698C54277F76F1809D4324E5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/N-m0NJrrS-uuiHHBeYeBgA/zh-cn_image_0000002810651778.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5719040F3B1943B8F50E87B9124EC488F3A4A4C75138D62102C2B12039595D2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/mW0Ruh_yR8uYvE0vmZphNw/zh-cn_image_0000002838651697.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE875C3823F6BF7B9845268DFAE7731E81E2B4E9CF88F902971ED7AEB4A838CF)|
 
 **界面开发**
 
@@ -165,9 +173,9 @@
 |区域编号|简介|实现方案|
 |:---|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|标题栏|在父组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)中分别实现返回按钮及标题文字。通过[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件控制理财详情页组件的层级，确保标题栏始终显示在理财详情页的最上层。|
-|2|产品信息卡片|使用[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)布局和条件渲染。通过监听断点变化，动态调整内边距。 * sm断点：纵向排列产品元信息（产品代码、销售类型、公司名称）。 * md及以上断点：横向排列，中间添加分隔符。|
+|2|产品信息卡片|使用[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex)布局和条件渲染。通过监听断点变化，动态调整内边距。 - sm断点：纵向排列产品元信息（产品代码、销售类型、公司名称）。 - md及以上断点：横向排列，中间添加分隔符。|
 |3|时间轴卡片|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)定义4列网格，比例固定，通过监听断点变化，动态调整内边距。通过[constraintSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securitycomponent-attributes#constraintsize11)属性约束卡片最大宽度，避免在大屏上过度拉伸。|
-|4|产品亮点|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。通过监听断点变化，实现响应式排列。 * sm断点：每个卡片占满整行。 * md及以上断点：两个卡片并排显示。|
+|4|产品亮点|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。通过监听断点变化，实现响应式排列。 - sm断点：每个卡片占满整行。 - md及以上断点：两个卡片并排显示。|
 |5|底部操作栏|在父组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)中分别实现关注按钮及购买按钮。使用[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性控制不同断点下的布局权重。通过[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件控制理财详情页组件的层级，确保底部操作栏始终显示在理财详情页的最下层。|
 
 ### 购买页
@@ -175,8 +183,8 @@
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
 |横向断点|sm|md|lg、xl|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/uwbLEDuDRmWHPkWXtnYuzA/zh-cn_image_0000002835388039.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F3778AC26BF47F15D81F89F0A8F2F9C2E1A75461FD20746F4D5559C1847638B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DBfRtujDTXOvWwK5UgO1lg/zh-cn_image_0000002806948380.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A825FD0B5BFDCB4FD13B078FBC887CF1976B2662B2B3D6080461C1B89B74C14E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/U1xdNF2_TAmA3LkWbvEmEA/zh-cn_image_0000002835388027.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D429EDCDD8DE16598DDE6CE67A0B8715BE9A8F6C7B71256CB1135CFE5097AF "单击放大")|
+|:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|购买页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/lT4upqXSQ1SoM246kpqVZw/zh-cn_image_0000002838771719.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47C4EC5FA339AE472BDECC8F84C7F70568B503C053913917ED55E8C31401B2B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/i9ESC_sASSmkp5SGzD6MAw/zh-cn_image_0000002810491788.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F11104D9659C31B5745BC50D1DF40521F3BAA3A3B8A850D40AB67660A444638)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/NsxKxXAtTU-mPDFoGBqjjw/zh-cn_image_0000002810651780.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0DD6C3656C5C546A37DCF99558FD6C6E5F21676ACD6C658109EC98D7DED0183)|
 
 **界面开发**
 
@@ -199,7 +207,7 @@
 
 银行理财应用首页主要承担业务入口、消息公告、卡片内容和财富推荐的聚合展示。根据功能设计，应用首页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/A76UaGCNT5qb85c8Lakebw/zh-cn_image_0000002835388035.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0D5754719B55703FE583BD1F39F24947C0F685901A3C44387B5F93BD598412 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/AGurOfl4SLukOOoBaKepoA/zh-cn_image_0000002810651714.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=63693207D6194579A0DFBC225D7CBBE68420B77D888091A9AA5247B21406527D)
 
 **界面开发**
 
@@ -212,13 +220,13 @@
 |3|主业务快捷区|使用[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)横向布局，通过监听不同断点的变化，动态调整左右内边距。sm、md断点下，图标和文字纵向排布，lg、xl断点下切换为横向排布。|
 |4|业务宫格区|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现。通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)属性，动态调整不同断点下的显示列数。|
 |5|消息卡片、银行卡信息、个人养老金|使用响应式布局的栅格系统（[GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow)、[GridCol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol)）实现。消息卡片独占一行，银行卡信息和养老金卡片并排。|
-|6|财富精选|复用移动端设备布局方案，同移动端[首页](#section16469195751520)区域6的布局实现方案。|
+|6|财富精选|复用移动端设备布局方案，同移动端[首页](#首页)区域6的布局实现方案。|
 
 ### 账户总览页
 
 账户总览页用于展示用户总资产、昨日收益概览，及活期、投资、负债等资产模块的分区信息。根据功能设计，应用账户总览页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Mjs1KALlToenyf5Su4Bq8A/zh-cn_image_0000002835388043.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B87D5F5AA9B78C5014C6EF206EB0D722F2C8CEF2EC99B4FC09DC5281F994FF46 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WwbY4HoZSXSrN52elxy1EQ/zh-cn_image_0000002838651699.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45D1E2351793DE3F1163919B5D26D34184F07238F3ED6F570F5B3751253CD3C)
 
 **界面开发**
 
@@ -227,17 +235,17 @@
 |区域编号|简介|实现方案|
 |:---|:------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|标题栏|在父组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)中分别实现返回按钮及标题文字。通过[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件控账户总览页组件的层级，确保标题栏始终显示在账户总览页的最上层。|
-|2|总览面板|复用移动端设备布局方案，同移动端[账户总览页](#section167145014310)对应区域的布局实现方案。|
-|3|产品推荐|复用移动端设备布局方案，同移动端[账户总览页](#section167145014310)对应区域的布局实现方案。|
-|4|活期存款|复用移动端设备布局方案，同移动端[账户总览页](#section167145014310)对应区域的布局实现方案。|
-|5|投资（理财卡片、基金卡片）|复用移动端设备布局方案，同移动端[账户总览页](#section167145014310)对应区域的布局实现方案。|
-|6|负债信息|复用移动端设备布局方案，同移动端[账户总览页](#section167145014310)对应区域的布局实现方案。|
+|2|总览面板|复用移动端设备布局方案，同移动端[账户总览页](#账户总览页)对应区域的布局实现方案。|
+|3|产品推荐|复用移动端设备布局方案，同移动端[账户总览页](#账户总览页)对应区域的布局实现方案。|
+|4|活期存款|复用移动端设备布局方案，同移动端[账户总览页](#账户总览页)对应区域的布局实现方案。|
+|5|投资（理财卡片、基金卡片）|复用移动端设备布局方案，同移动端[账户总览页](#账户总览页)对应区域的布局实现方案。|
+|6|负债信息|复用移动端设备布局方案，同移动端[账户总览页](#账户总览页)对应区域的布局实现方案。|
 
 ### 理财详情页
 
 理财详情页用于展示单个理财产品的关键信息、交易时间线及产品亮点，并提供"关注/买入"的底部操作入口。根据功能设计，将理财详情页相关内容划分为5个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/4NrJYhhURSiMdAjpj2DKfg/zh-cn_image_0000002835388033.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8962F02D36D26C46CDA63E281AF978870AC702C58958DE4F86399368ABFCCD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dWw6sRSFSnipbmn2FkyS1g/zh-cn_image_0000002838771721.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D12BBEFFEF10B1F90BF3842D7589898B6968228A1E3F5681C233609CE47F5E2)
 
 **界面开发**
 
@@ -246,29 +254,29 @@
 |区域编号|简介|实现方案|
 |:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|标题栏|在父组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)中分别实现返回按钮及标题文字。|
-|2|产品信息卡片|复用移动端设备布局方案，同移动端[理财详情页](#section5658124155610)对应区域的布局实现方案。|
-|3|时间轴卡片|复用移动端设备布局方案，同移动端[理财详情页](#section5658124155610)对应区域的布局实现方案。|
-|4|产品亮点|复用移动端设备布局方案，同移动端[理财详情页](#section5658124155610)对应区域的布局实现方案。|
+|2|产品信息卡片|复用移动端设备布局方案，同移动端[理财详情页](#理财详情页)对应区域的布局实现方案。|
+|3|时间轴卡片|复用移动端设备布局方案，同移动端[理财详情页](#理财详情页)对应区域的布局实现方案。|
+|4|产品亮点|复用移动端设备布局方案，同移动端[理财详情页](#理财详情页)对应区域的布局实现方案。|
 |5|底部操作栏|在父组件[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)中分别实现关注按钮及购买按钮。购买按钮使用固定宽度，通过[justifyContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row#justifycontent8)属性设置在水平方向尾部对齐。|
 
 ### 购买页
 
 购买页用于完成理财产品的申购确认，用户在此确认金额、选择付款方式并核对产品信息。根据功能设计，将购买页相关内容划分为6个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/4lPmp1FnScq5xKefWkumWw/zh-cn_image_0000002835388045.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BEDA366A958FE296E9BAC02C959E48092A849F8864D13CE62FBFB7099B7DD2E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nlQkYRAAS0WaW5pokDvxLw/zh-cn_image_0000002810491790.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=427F333FF590B8C3E4E2B276EAAA0D073929A69061939425D81B42C0F74CC662)
 
 **界面开发**
 
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:-----|:-------------------------------------------------------|
-|1|标题栏|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
-|2|产品名称|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
-|3|购买金额卡片|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
-|4|支付方式卡片|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
-|5|产品摘要信息|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
-|6|底部确认按钮|复用移动端设备布局方案，同移动端[购买页](#section4568142153710)对应区域的布局实现方案。|
+|:---|:-----|:--------------------------------------|
+|1|标题栏|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
+|2|产品名称|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
+|3|购买金额卡片|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
+|4|支付方式卡片|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
+|5|产品摘要信息|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
+|6|底部确认按钮|复用移动端设备布局方案，同移动端[购买页](#购买页)对应区域的布局实现方案。|
 
 ## 示例代码
 

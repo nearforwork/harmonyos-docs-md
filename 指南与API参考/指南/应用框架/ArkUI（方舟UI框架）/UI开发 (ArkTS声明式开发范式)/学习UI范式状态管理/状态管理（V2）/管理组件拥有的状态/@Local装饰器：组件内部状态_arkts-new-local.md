@@ -21,7 +21,7 @@
 
 * @Local支持观测number、boolean、string等基本类型，Object、class等对象类型以及[Array](#装饰array类型变量)、[Set](#装饰set类型变量)、[Map](#装饰map类型变量)、[Date](#装饰date类型变量)等内置类型。
 
-* @Local的观测能力仅限于被装饰的变量本身。当装饰简单类型时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](#观察变化)。
+* @Local的观测能力仅限于被装饰的变量本身。当装饰简单类型（string，number和boolean）时，能够观测到对变量的赋值；当装饰对象类型时，仅能观测到对对象整体的赋值；当装饰数组类型时，能观测到数组整体以及数组元素项的变化；当装饰Array、Set、Map、Date等内置类型时，可以观测到通过API调用带来的变化。详见[观察变化](#观察变化)。
 
 * @Local支持null、undefined以及[联合类型](#联合类型)。
 
@@ -161,7 +161,7 @@ struct Index {
   }
   ```
 
-* 当装饰简单类型数组时，可以观察到数组整体或数组项的变化。
+* 当装饰简单类型（string，number和boolean）数组时，可以观察到数组整体或数组项的变化。
 
   ```TypeScript
   @Entry
@@ -259,7 +259,7 @@ struct Index {
   }
   ```
 
-* 当装饰内置类型时，可以观察到变量整体赋值及API调用带来的变化。
+* 当装饰内置类型（Array、Map、Set、Date）时，可以观察到变量整体赋值及API调用带来的变化。
 
   |类型|可观察变化的API|
   |:----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -362,7 +362,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/ioQ885RLTgWdJBf39n7m0A/zh-cn_image_0000002806144636.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=81258F09B6405F8E0AA36EEEA674FA05FCAEFCC7FA21301D7E73242D6329A62D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/e0uGLom1SPyOZYPypu0J3A/zh-cn_image_0000002810523168.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9B756F43DD57D5B7D90CD3C92C2DFFDD1F1B5CD124C1C213214B6AC40D67836)
 
 ### 装饰Array类型变量
 
@@ -426,7 +426,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/kWkTYoCMRlaAnYa6DZG5gQ/zh-cn_image_0000002834384393.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91F8D7AF05FAB18115C0E132849A919497D6C5A9E3FECE8A16C3BEDE3C10C3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/z--ggOy6TlyTKeW-pmYLAg/zh-cn_image_0000002838483103.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4DF73EB044CC508B8C295D7146882C1C639FB0F56863574022CCC4382D32FF2)
 
 ### 装饰Date类型变量
 
@@ -482,7 +482,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Dh_HOYkmRYGfyIl8KYGuVQ/zh-cn_image_0000002805984702.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0270372802B7D9BB9F3A90F288E56E4A0D349DF80DF19567A371AD3374576D6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9bkZJghxT1a6Cw4sM6HEMA/zh-cn_image_0000002810363176.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=229561A1018063E9387112549482B7EEAF292E33022E2A0E2B9DEDD9E701E0C7)
 
 ### 装饰Map类型变量
 
@@ -545,7 +545,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UFAL2052R2qbHvzzhL8n8Q/zh-cn_image_0000002834464389.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD1C60D0B412F6F4EE18BB83204AB95DB757F932D27A50B9FE842F523478B3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/RiQMqSOJT8KdVuzpPHHcdQ/zh-cn_image_0000002838523075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=639CDD66BDB56691701DD41F23FDEABD29F968E661047D2E9C1AF6EDB5AAB7A2)
 
 ### 装饰Set类型变量
 
@@ -601,7 +601,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7G4MamwKTam2ps0Rruc8oQ/zh-cn_image_0000002806144638.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC3EC2AC608CC131A1AF9E20F2F179AAF74504A044CFEF4A627B040FA7F635C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UgdtvzlqT4aBbuGTSX2csw/zh-cn_image_0000002810523170.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A3E3957B5D2B69F1945E067AB032B6E3F8F98F8BFC7F7BFBB2D5AC97CCE8EF)
 
 ### 联合类型
 
@@ -639,7 +639,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/-jw2K8iPSvCtf3SE5kyLnA/zh-cn_image_0000002834384395.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCDF9742C3369FF41131830FD7587F95AECE03CBB67FC0C1E39AFBE79D5962D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/wQQ-MDi6Sm6MO3ExG41DFA/zh-cn_image_0000002838483105.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=614E9887F87FE1C5A09A1EB46F899D1362BA3F1088D78E6DF75A3114234FD73E)
 
 ## 常见问题
 
@@ -685,7 +685,7 @@ struct Index {
 
 上述代码中，开发者预期的动画效果是：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。但由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果是：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/8u4YJUjlT6qsW5NdBj7P_g/zh-cn_image_0000002805984704.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=595F4ED2EB35591C61AAFA8726BE90EBE44B5812DBF13EE3FBABFE9F590DDAF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/KMHU2iuwSkSfobTCTuWbFQ/zh-cn_image_0000002810363178.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8680866751326F99EDE96FB3AC79E39AD8E2B1ADC8DACE6D6B8DCE72055251)
 
 从API version 22开始，可以使用[applySync接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-applysync-flushupdates-flushuiupdates)实现预期的显示效果。
 
@@ -731,5 +731,5 @@ struct Index {
 
 原理为使用applySync接口同步刷新闭包函数内的状态变量变化，再执行原来的动画达成预期的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PNlMloqZTQqYp91gqInZuA/zh-cn_image_0000002834464391.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E72C1B59601DB77B619A1F84DC2D1975F7DDDB6F613C3A96173D78ECBDBB6A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dcihRZhaQPupJpGfyDUsFQ/zh-cn_image_0000002838523077.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B5624303FA1E58BDF888A56A95479A259402615F335BA072E66C7A8A2DBC20)
 

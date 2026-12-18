@@ -18,14 +18,14 @@
 
 1. MDM应用调试、测试阶段，可以正常[申请调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-cert-0000002283256797)，MDM应用的调试证书申请流程和普通APP一致，但是一定要先完成以下操作再申请调试证书：
    * [申请企业MDM应用发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-enterprise-mdm-cert-0000002283256801)，确认开发者账号已经有了MDM应用开发权限。
-   * 申请企业MDM应用发布profile，在申请profile的时候勾选上"受限ACL权限"，然后在权限选择时选择MDM的相关权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/cINntoMtQbOW6-FRQlFQiw/zh-cn_image_0000002801611815.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD316E080B73CF35D227F33F8E28E4FB50BA2908EBF2F992CFDF8B25FED6CFEB "点击放大")
+   * 申请企业MDM应用发布profile，在申请profile的时候勾选上"受限ACL权限"，然后在权限选择时选择MDM的相关权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/cINntoMtQbOW6-FRQlFQiw/zh-cn_image_0000002801611815.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA5DADBE4DD047FAAB6A8C84ABECE50D7537BEA757E58736DF2EC0C769FE586 "点击放大")
 
 2. 使用调试证书打包出APP。由于MDM接口需要在激活企业设备管理扩展能力后使用，调试时仍需手动通过hdc命令来激活/解除激活扩展能力，因此APP安装后，需要通过命令行"hdc shell edm enable-admin"开启测试设备的MDM权限。
-3. 若设备重置后未自动安装部署，需要检查EMM控制台的配置是否正确，最常见的错误是"设备型号"填错。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1KaGte2QQ2O1GvVBfYdElA/zh-cn_image_0000002772531950.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFBAD7C56E98B8FC3AA49DACA664D1C47454B39E52A288094D0D0BCF56877A28 "点击放大")
+3. 若设备重置后未自动安装部署，需要检查EMM控制台的配置是否正确，最常见的错误是"设备型号"填错。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/1KaGte2QQ2O1GvVBfYdElA/zh-cn_image_0000002772531950.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B320522A005A8357EB8FC3DF927B890FB32EE8FA43539CF62596D7FFA5706B "点击放大")
 
    "设备型号"请填写"型号代码"，比如ALN-AL00：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ljU1n6vhT-Ch2QZ4ZrI9iQ/zh-cn_image_0000002801771731.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD648519E3534EA38CED6DA2A490A2F63614F295BFB54F81F9B97767B143FBF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ljU1n6vhT-Ch2QZ4ZrI9iQ/zh-cn_image_0000002801771731.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BF984571208C6664AA8506FB41E4023D547EE21CE5C63CE14B271160C0CFBA5 "点击放大")
 4. 完成测试后，可使用"hdc shell edm disable-admin -n 包名"去激活。
 
 **Q：为什么申请调试证书前，需要先申请发布证书？**

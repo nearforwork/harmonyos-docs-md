@@ -10,7 +10,7 @@
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建证书对象。
+2. 基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建证书对象。
 
 3. 解析证书的字段信息。
 

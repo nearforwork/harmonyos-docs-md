@@ -18,7 +18,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 不开启该功能时，ArkWeb内核的播放架构如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QpKDBGwmQxuDT-8qTrkTgA/zh-cn_image_0000002834385233.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D8AC2C8C431C25C53C27FBABF2FBE94499311308AFB2975D38147C6248E83F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EeqKTcT8Rg-UY0fFabJmpg/zh-cn_image_0000002810364020.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=0786676A59ACB92CE6A3BE4454ACF0EBF9962E3A8568A104ADF627BCEE16D8C9)
 > 说明
 >
 > * 上图中1表示ArkWeb内核创建WebMediaPlayer来播放网页中的媒体资源。
@@ -26,7 +26,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 开启该功能后，ArkWeb内核的播放架构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uj2g5jJ2TkOZ2CGxsCQWLQ/zh-cn_image_0000002805985542.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=402DDA6FB4FF7CFE2A8609066735E40EB79BAB391A57EB074161A627964838B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3zKxWdqWQuePmay9IRk50A/zh-cn_image_0000002838523917.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=043D27D66B099134F9094F3D3B0D02CA6661A84103A399A99F6B52B93BDC68B2)
 > 说明
 >
 > * 上图中1表示ArkWeb内核创建WebMediaPlayer来播放网页中的媒体资源。
@@ -34,7 +34,7 @@ Web组件提供了应用接管网页中媒体播放的能力，用来支持应�
 
 ### ArkWeb内核与应用的交互
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/SJGitJejRlWur92On8aE6w/zh-cn_image_0000002834465227.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9F77AF2CE9541942402BCBE1B317B38D9901304FB4AF48EEBAC18423CD69C76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/jUki1FSQRwq9QyDI9WdlGw/zh-cn_image_0000002810524016.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D5739AAF85E4021908CEDD4E2296FABD12D7C5B5F946565685F596567DEFA6)
 > 说明
 >
 > * 上图中1的详细说明见[开启接管网页媒体播放](#开启接管网页媒体播放)。

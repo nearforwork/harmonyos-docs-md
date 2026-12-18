@@ -1,10 +1,10 @@
 # 国际化界面设计
 
-一套有效的国际化界面布局设计规则，既可以树立产品在国际化设计中产品调性，还可以保证操作的一致性，遵循以下设计规则可有效提升应用全球化质量。
+一套有效的国际化界面布局设计规则，既能塑造产品在国际化设计中的调性，又能保证操作的一致性。遵循以下设计规则，可有效提升应用的全球化质量。
 
 ## 界面空间预留与灵活布局
 
-不同语言的译文长度存在较大差异，翻译可能造成界面文本长度增加。为了确保界面字符串翻译成其他语言后不被截断，最佳做法是使用灵活的动态布局，即UI控件根据文本内容长度动态调整，重新排版。若无法保证灵活布局，则应预留足够的文本空间。以英文为基础，相对于原始英语字符串，翻译需要预留的空间参考如表1。
+不同语言的译文长度存在较大差异，翻译可能造成界面文本长度增加。为了确保界面字符串翻译成其他语言后不被截断，最佳做法是使用灵活的动态布局，即UI控件根据文本内容长度动态调整，重新排版。若无法保证灵活布局，则应预留足够的文本空间。以英文为基准，相对于原始英文字符串，翻译所需预留的空间可参考表1。
 
 **表1** 界面预留空间参考表
 
@@ -31,21 +31,21 @@
 
 **图1** 一般布局示例（英文）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/Mj-18l-4TTiekTmAdg4duQ/zh-cn_image_0000002834465365.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=884E8A08C0AF4A29BB769BFECCE6DD4D452BA34578CBC163BE0C3DEA9B5C0EBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/xbPICYPGS-iUUiYyoO2KyQ/zh-cn_image_0000002810524154.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=262E610DA5BD27217218557A15394F87D6496C9CA38B8717B57F5C3E0BF4E8AD)
 
 **图2** 镜像布局示例（阿拉伯文）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/J0DHQ-2KQ1WidAg_VT2LvA/zh-cn_image_0000002806145616.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC4ACD5A73FC9D00C8665B2DEE14BFE685CFCECD20979A80923DDF1CAB0D016)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/EscPOAODTkiWgV2In58W2Q/zh-cn_image_0000002838484087.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC87DD27B5DE5A3B9550609E3BAEF534A2C047ECE73FB2A092B17007078ABB15)
 
 **图3** 一般图标资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vZtTwqF7Q6utGU5x-3uKaQ/zh-cn_image_0000002834385373.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=10015ECCB2EC30EDF6F143E3EA0FB32195EB9B8BDDA2EB8F02C98DBC2AC1D763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/GoVMzAfvTruhj7MFRTjXPQ/zh-cn_image_0000002810364160.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=D43751D8B0629E8A25E39D28D69529F84223B87B3BC8576796C4BC4749393D72)
 
 **图4** RTL语言系统下提供的图标资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/k2YnyQNLT0uOjXt9wI6LpA/zh-cn_image_0000002805985684.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=414F05A5327AFF904B9F1E2E34459727835702F30B1FC760EB2A74ADCD666991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BMXiXtBSQTS7su7pyZIvag/zh-cn_image_0000002838524057.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=472DA95437935D9381F3AFFCABF601C251BD567FEEE6FA3C3116512157BE8A98)
 
 **图5** RTL语言下提供的镜像控件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/x-9UMptpTxuZytxML9ADxA/zh-cn_image_0000002834465367.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C497E8C608AC166AF5CD28B0A4F7DC871FED2BE7260C5D76611760815A5C5363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2pwNLGyUSIutgeu29uZWsA/zh-cn_image_0000002810524156.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5396E663F2DB78CAF0A9F8921EFFC502F1B6407ECC3A7F00549D22BEDB928FC)
 

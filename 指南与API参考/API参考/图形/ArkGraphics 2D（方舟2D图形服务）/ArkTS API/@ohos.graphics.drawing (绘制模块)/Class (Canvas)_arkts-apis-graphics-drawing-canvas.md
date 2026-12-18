@@ -1390,7 +1390,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
 |x|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的横坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的纵坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/0LvRHUR5RB-du4KpoYNYIA/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAFE2C18F5B62C093D24D142BAEC4E696D5793A96D046A04E8CA8AA8648845D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UAfvvGExRjmfjxBme9Y6Tw/zh-cn_image_0000002810367008.png?HW-CC-KV=V1&HW-CC-Date=20261217T121153Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B17BC044DAEC1A8539C11A2C932C7CF136DC5E23D45434AD5CC339C7BDD15B1)
 
 **错误码：**
 
@@ -1501,7 +1501,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 |x|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的x轴坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的y轴坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uxUDLFmKTIaeOdF992Ey-w/zh-cn_image_0000002834388245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E6A6115E1B2E6F8A35B4869288A0832D4977D5FC0151134BE7F6A107929688)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ApIu2b9MR2KlueWNdWLemQ/zh-cn_image_0000002810367008.png?HW-CC-KV=V1&HW-CC-Date=20261217T121153Z&HW-CC-Expire=31536000000&HW-CC-Sign=3196ABC5434139CD302FD730F10C93F2569D5EB79E58FF86C8543ABBE6DBF972)
 
 **错误码：**
 

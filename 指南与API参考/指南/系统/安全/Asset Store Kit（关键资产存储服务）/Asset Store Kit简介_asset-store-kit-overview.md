@@ -10,7 +10,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yfVBEkk4T_ekv1ZC71Bgng/zh-cn_image_0000002834465421.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=82DD415A29B6D311CC7108B906A7FF6056C85AFB14AC589B08D9E888F61FB789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/R2ovM8P3TLSRUa-dm2qiIA/zh-cn_image_0000002810524210.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=25EAC16B7BC05AEB551CB7669FD3A65514965640B6A47B1E408DDE22ABEC4C64)
 
 ## 基本概念
 
@@ -61,7 +61,7 @@ ASSET数据存储结构如下图所示：
   关键资产以密文的形式存储在ASSET数据库中，以业务身份（应用的[appId](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-problem-of-application#什么是appid)） + 别名作为唯一索引。故业务需要保证每条关键资产的别名唯一。
 * 批量查询关键资产
 
-  批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，建议对查询超过40条关键资产时，进行分批查询，且每次查询数量不超过40条。
+  批量查询出的关键资产需要通过IPC通道传输给业务，受IPC缓冲区大小限制，查询超过40条关键资产时，建议进行分批查询，且每次查询数量不超过40条。
 * 业务自定义数据存储
 
   * ASSET为业务预留了12个关键资产自定义属性，名称以"DATA_LABEL"开头。对于超过12个自定义属性的情况，业务可以将多段数据按照一定的格式（如JSON）拼接到同一个ASSET属性中。

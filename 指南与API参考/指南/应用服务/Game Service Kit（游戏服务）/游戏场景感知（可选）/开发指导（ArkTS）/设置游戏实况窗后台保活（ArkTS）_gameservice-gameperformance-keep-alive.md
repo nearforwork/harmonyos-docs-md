@@ -4,7 +4,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/mTEgdvo4Qui3Rwn3BzqHkw/zh-cn_image_0000002806146342.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=241E4D2876AF5534B283A14050B0DB67E88FD308C52D1E24AB1182FA39365D4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/uf9h1pFHTW2Kcv6bmja6fg/zh-cn_image_0000002838484809.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=781D3E1C35831878C666B00E7060885FA9E73797DDF6A56DA41526A0FE2389A3)
 
 1. 游戏启动后调用[gamePerformance.init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
 
@@ -102,7 +102,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
         "enterSceneId": 1,
         "templateId": 0,
         "maxKeepAliveTime": 300,
-        "keys": ["key1", "key2"],
+        "keys": ["key1"],
         "enterTitle": {"zh": "游戏运行中", "en": "Game Running"},
         "enterDesc": {"zh": "正在%key1%", "en": "%key1% in progress"},
         "exitTitle": {"zh": "游戏已退出", "en": "Game Exited"},
@@ -253,7 +253,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
     "en": "%key1% finding a match ...",
     "zh": "%key1%开始匹配，请稍后..."
   },
-  "enterSceneId": "0",
+  "enterSceneId": 0,
   "enterTitle": {
     "en": "Matching",
     "zh": "正在匹配中"
@@ -286,7 +286,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   "enterDesc": {
     "zh": "%39%"
   },
-  "enterSceneId": "7",
+  "enterSceneId": 7,
   "enterTitle": {
     "zh": "复活中"
   },
@@ -310,10 +310,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% in game1...",
+    "en": "%key1% in game...",
     "zh": "%key1%正在对局中，请继续..."
   },
-  "enterSceneId": "3",
+  "enterSceneId": 3,
   "enterTitle": {
     "en": "In game",
     "zh": "正在对局中"
@@ -343,7 +343,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
     "en": "%key1% downloading...",
     "zh": "%key1%正在下载中，请稍后..."
   },
-  "enterSceneId": "4",
+  "enterSceneId": 4,
   "enterTitle": {
     "en": "Downloading",
     "zh": "资源下载中"

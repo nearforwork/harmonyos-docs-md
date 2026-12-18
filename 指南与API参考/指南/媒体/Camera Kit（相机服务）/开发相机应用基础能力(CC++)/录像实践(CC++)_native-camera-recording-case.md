@@ -8,7 +8,7 @@
 
 在获取到相机支持的输出流能力后，开始创建录像流，开发流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rK0asspPSaiOC64GY0F66A/zh-cn_image_0000002806145968.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A9922549CA201D74A0AD1F902FB0A29356FC036D3C475A9B5392F9684833C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/pz4IycDpQN2aK8cdnnqnKw/zh-cn_image_0000002838484439.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E24CB4EFB73FD3EA09E060457C2C8A99CEF91C93C9C5D20F128E45F8982091)
 
 ## 完整示例
 
@@ -327,7 +327,7 @@
            if (ret == CAMERA_OK) {
                OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Stop success ");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %d ", ret);
+               OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Stop failed. %{public}d.", ret);
            }
 
            // 释放相机输入流。
@@ -335,7 +335,7 @@
            if (ret == CAMERA_OK) {
                OH_LOG_INFO(LOG_APP, "OH_CameraInput_Close success ");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %d ", ret);
+               OH_LOG_ERROR(LOG_APP, "OH_CameraInput_Close failed. %{public}d.", ret);
            }
 
            // 释放预览输出流。
@@ -343,7 +343,7 @@
            if (ret == CAMERA_OK) {
                OH_LOG_INFO(LOG_APP, "OH_PreviewOutput_Release success ");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %d ", ret);
+               OH_LOG_ERROR(LOG_APP, "OH_PreviewOutput_Release failed. %{public}d.", ret);
            }
 
            // 释放录像输出流。
@@ -351,7 +351,7 @@
            if (ret == CAMERA_OK) {
                OH_LOG_INFO(LOG_APP, "OH_VideoOutput_Release success ");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %d ", ret);
+               OH_LOG_ERROR(LOG_APP, "OH_VideoOutput_Release failed. %{public}d.", ret);
            }
 
            // 释放会话。
@@ -359,7 +359,7 @@
            if (ret == CAMERA_OK) {
                OH_LOG_INFO(LOG_APP, "OH_CaptureSession_Release success ");
            } else {
-               OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %d ", ret);
+               OH_LOG_ERROR(LOG_APP, "OH_CaptureSession_Release failed. %{public}d.", ret);
            }
 
            // 资源释放。
@@ -385,5 +385,5 @@
 
 ## 示例代码
 
-* 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/CameraKit/NDKPhotoVideoSample)。
+* 录像示例代码请参考[NDKPhotoVideoSample(C/C++)](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/Media/Camera/NDKPhotoVideoSample)。
 

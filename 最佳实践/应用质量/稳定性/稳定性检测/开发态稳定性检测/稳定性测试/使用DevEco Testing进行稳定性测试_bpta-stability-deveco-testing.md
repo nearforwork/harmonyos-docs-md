@@ -2,7 +2,7 @@
 
 本文介绍DevEco Testing为HarmonyOS NEXT应用开发者提供的稳定性测试服务，涵盖稳定性基础质量测试和应用探索测试。稳定性基础质量测试依据HarmonyOS NEXT稳定性测试建议，提供应用稳定性基础检测能力，帮助开发者快速上手稳定性测试。应用探索测试采用基于专家经验的智能遍历方法，驱动测试高效执行，构建应用专属测试模型，帮助开发者有效识别应用故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CaWNnrx6RheywqTsh4LY3w/zh-cn_image_0000002807503030.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=621289BA1A20FCA938F14D0E7E8C023F726A2467B2AFDE10F94769623B2FA544)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/nbhc4icoRnOba_29BSonww/zh-cn_image_0000002810391148.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B52E39185C95B7BB24AF094B0D16536E2EA8CBAF76E06796CED7C36234AB22)
 
 ## 稳定性基础质量测试
 
@@ -12,7 +12,7 @@
 
 进入DevEco Testing客户端，在左侧菜单栏选择"测试服务"，点击"稳定性基础质量测试"服务卡片，即进入任务创建界面。按需配置任务参数，点击创建任务即开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/SGHsja_cQO6YT58zhYRynw/zh-cn_image_0000002807783022.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0A75CBF7E7AB9B0E7C7569ECC137CA8C417FF5436BA39A13E19AE7535FDBFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EYjlSxrHTv26flH-5enETQ/zh-cn_image_0000002810551150.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2DB9FAB3FFDBD2FD57F5D5F3CE18398980316BBBD4EC27B8CB629988D58AAC)
 
 任务名称：用于标识任务，工具会根据时间生成默认任务名，支持自定义修改。
 
@@ -35,7 +35,7 @@
 
 创建任务后，将会跳转到执行页，进入测试环境初始化阶段。待测试环境初始化完成，待测应用被启动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/7LjYTYKoQQqqnia8iTBpyA/zh-cn_image_0000002835663023.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A88915CEC127A8FB605CF74B173E9B392516215B1D31F9DE3981A8D5C06178)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/c8r6zruXQYK8Oeh59K2eoA/zh-cn_image_0000002838671085.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6636E066B8C3A771ED9CDAE719BE83B7417C37816C99427882E3241D764729DD)
 
 测试过程中，在测试页面可以看到测试进度、检测状态、实时投屏及执行日志。
 
@@ -45,13 +45,13 @@
 
 任务信息中，可查看当前应用信息、任务执行时长及详细的环境参数（配置信息及环境信息），点击打开目录按钮支持导出HTML的报告文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vbMtvVRVQWiaY-fvLJsFvQ/zh-cn_image_0000002835943025.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D02698DC1D36CA7716F291B3812B44EA2FD91BE4327FD1DB2629FDF365B9C86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/F-nO17bjTouYtALipP8gZQ/zh-cn_image_0000002810391144.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2A89451E3A8361C1DC87478B71318F9A55AA607E7300B4E105A0ABB022A087E)
 
 测试概览中，包含结果统计及检测规则，可直观查看本次任务中，测试项检测结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/BxsWdmqSQ2KJ5TM8L_vnvQ/zh-cn_image_0000002807503032.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E7A65A72A7F2C1B81A8C8AB01971385688B4FCC48E12086184ADC277AA46E8)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/FdNBzx6xSjuaSD4P2m_xdw/zh-cn_image_0000002838551065.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B0FA5F022F0810E365BBDB9B3FC4A452FC33B0CE0D0A171AE66452232BB97E)检测不通过或检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/c7NeVAmJTQ2jFsCRdXIzGA/zh-cn_image_0000002807783024.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=445BBFAB2BA741C061F61809371F7CEA6E638987C8D9172BFF6E2F42499131CD)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hYBVlH_oTMCbDFJOWvHvUA/zh-cn_image_0000002838671079.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=843CD6E852FD8860CD17860E34B1FD9D8EA32425166FC3525D251866BBE9673E)点击查看按钮，支持查看测试过程中的日志，用户可结合问题描述及日志详情进一步分析。
 > 说明
 >
 > 更多测试服务详情，请前往DevEco Testing客户端->专项测试->稳定性基础质量测试->任务创建页->测试指南中查询。

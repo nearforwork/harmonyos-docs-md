@@ -22,7 +22,7 @@ ArkUI提供了全面的字体控制能力，如自定义设置字体大小和字
 
 在字体设置中，点击选择字体列表中的某个字体后，页面的字体样式会发生变化。在退出应用重新进入后，默认显示退出前选择的字体样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/q7YeWk3jSU6dKEX2Djnreg/zh-cn_image_0000002806948254.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4A832D694D38BE333E1BC281964361F550D27614ABE7FC9242DB107D4C2216)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tph55_AuR0--CgWkQp4sOQ/zh-cn_image_0000002811006770.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A41F9814D799FEE61B79A9232C3557405679EC694FB6281289CE6690A5B65D2)
 
 ### 实现原理
 
@@ -38,7 +38,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
    * saveModifyFont()方法：在其中通过[putSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-preferences#putsync10)方法将传入的字体信息数据写入首选项实例中，再使用[flush()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-preferences#flush)方法将数据持久化存储。
    * getFont()方法：在其中通过[getSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-preferences#getsync10)方法从首选项实例中获取存储的数据。
 
-   ```screen
+   ```TypeScript
    export class PreferenceUtils {
      private preference?: preferences.Preferences;
 
@@ -86,7 +86,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 2. 在EntryAbility的onCreate()生命周期中，调用getTextFontPreference()方法获取首选项实例。
 
-   ```screen
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
      onCreate(_want: Want, _launchParam: AbilityConstant.LaunchParam): void {
        // Get preference instance
@@ -102,7 +102,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
    在使用时，需要通过UIContext中的[getFont()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getfont)方法获取当前UI上下文关联的Font对象，再通过该对象调用registerFont()方法注册字体。
 
-   ```screen
+   ```TypeScript
    // Register font
    export function registerMyFont(uiContext: UIContext): void {
      try {
@@ -124,7 +124,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 4. 通过@StorageLink装饰变量fontOffset，标识当前选择的字体。在页面aboutToAppear()生命周期中，调用registerMyFont()方法并传入UIContext，注册自定义字体，并通过PreferenceUtils类调用getFont()方法，获取首选项中存储的数据，赋值给fontOffset，实现退出应用再重新进入应用后显示退出前选择的字体。
 
-   ```screen
+   ```TypeScript
    @StorageLink(StorageKey.FONT_OFFSET) fontOffset: string = '';
    // ...
 
@@ -139,7 +139,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 5. 在MenuItem的onChange()事件中修改fontOffset的值，并通过saveModifyFont()方法，将选择的字体数据写入首选项并持久化存储。
 
-   ```screen
+   ```TypeScript
    MenuItem({
      content: item === '' ? $r('app.string.system_default') : item,
      endIcon: this.fontOffset === item ? $r('app.media.checkmark') : ''
@@ -152,7 +152,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 6. 通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
 
-   ```screen
+   ```TypeScript
    // Example Text Content
    Column() {
      Text($r('app.string.preview_text'))
@@ -169,7 +169,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出应用并重新进入应用后，仍会显示系统默认字体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/0m2Qp_XmTnK0jCZrAfF4WQ/zh-cn_image_0000002806948256.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF13F63263580E078650A6E82BC2780B1BD1BC764B8439689F0E958B9C45CEC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2axqLQLkQzO9a4b-aKPPGw/zh-cn_image_0000002839126665.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B98AD94DB61691517D12502B02D093F8477DAB5B00381CF87C6C066B81863B5)
 
 ### 实现原理
 
@@ -181,7 +181,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 2. 在MenuItem的onChange()事件中修改fontOffset的值，并调用saveModifyFont()方法修改首选项的值。
 
-   ```screen
+   ```TypeScript
    Menu() {
      ForEach(this.menuItemArr, (item: string) => {
        MenuItem({
@@ -199,7 +199,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 3. 通过fontFamily属性传入变量fontOffset，使用注册的自定义字体改变字体样式。
 
-   ```screen
+   ```TypeScript
    Text($r('app.string.preview_text'))
      // ...
      .fontFamily(this.fontOffset)
@@ -211,7 +211,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页面中，点击打开跟随系统按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jD6p88a9Tryb9_nQZfxVJw/zh-cn_image_0000002835547891.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A2598A37013ED5BE02B22E7A5450AC4E72A15C7FD3DAFCBAB895C2472F66FC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5VHU8RcDQ46Hrs_ubrmxtw/zh-cn_image_0000002811166756.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AAC7CA53DB50DE903AA5EA38D816C87157D3F73E893C7540BF7373567DBA5C)
 
 ### 实现原理
 
@@ -238,7 +238,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 2. 在app.json5配置文件中通过configuration标签，标识当前应用字体大小是否跟随系统配置。
 
-   ```screen
+   ```json5
    {
      "app": {
        "bundleName": "com.example.textdisplayfont",
@@ -256,7 +256,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 4. 在Toggle组件的onChange()方法中，修改变量toggleState的值。
 
-   ```screen
+   ```TypeScript
    Toggle({ type: ToggleType.Switch, isOn: this.toggleState })
      .onChange((isOn: boolean) => {
        this.toggleState = isOn;
@@ -267,7 +267,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
    当toggleState为true时，表示跟随系统，Slider不可点击或滑动；为false时，表示不跟随系统，Slider可以点击或滑动。
 
-   ```screen
+   ```TypeScript
    Slider({
      min: CommonConstants.FONT_SIZE_RANGE_MIN,
      max: CommonConstants.FONT_SIZE_RANGE_MAX,
@@ -285,7 +285,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页中点击关闭跟随系统按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体大小不会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/eEZiKqVKSV6sq5JJzDM4_Q/zh-cn_image_0000002807108164.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=358F8E65747388A0813B0FFFFE4EB972FB755651C77DFBB63C87710C95E74AC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SkEl3usARueSNaGcXbJ-1A/zh-cn_image_0000002839206677.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=142A881B89C6AD198374F2D8C2CB0B19B85CC4542A7C10CACC549AF0B60CC706)
 
 ### 实现原理
 
@@ -295,7 +295,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 1. 使用[display.getDefaultDisplaySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetdefaultdisplaysync9)方法获取display屏幕实例对象，然后通过该display对象获取设备的物理像素密度[属性](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-display#属性)densityDPI。将以fp为单位的字体大小数值传入fp2pxUtil()方法，将其转换为对应的px数值。
 
-   ```screen
+   ```TypeScript
    // Convert fp to px
    export function fp2pxUtil(fp: number): string {
      const pxStr: string = 'px';
@@ -316,7 +316,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
    * 当toggleState为true时：使用number类型的值，以fp为像素单位，页面字体大小跟随系统设置。
    * 当toggleState为false时：调用fp2pxUtil()方法，传入具体数值转为以px为单位的值，使页面字体大小不跟随系统设置。
 
-   ```screen
+   ```TypeScript
    Text($r('app.string.font'))
      .fontSize(this.toggleState ? 16 : fp2pxUtil(16))
    ```
@@ -329,7 +329,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 2. 通过[onConfigurationUpdated()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-environmentcallback#onconfigurationupdated)获取系统设置中字体大小缩放比例fontSizeScale、字体粗细缩放比例fontWeightScale等变化的信息，再通过ApplicationContext.on('environment')对系统环境变化进行监听，可参考如下示例：
 
-   ```screen
+   ```TypeScript
    // System environment change information
    const envCallback: EnvironmentCallback = {
      onConfigurationUpdated(config) {
@@ -339,7 +339,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
      onMemoryLevel(level) {
        Logger.info(TAG, `onMemoryLevel level: ${level}`);
      }
-   };
+   }
    const appContext = this.context.getApplicationContext();
    // Register to monitor changes in the system environment
    callbackId = appContext.on('environment', envCallback);

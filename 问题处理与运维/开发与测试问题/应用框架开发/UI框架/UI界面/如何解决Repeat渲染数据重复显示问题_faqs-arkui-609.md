@@ -9,9 +9,9 @@
 |场景一|滑动加载新数据，在aboutToAppear方法里处理数据逻辑，导致数据重复。|
 |场景二|Repeat与@Builder混用场景下，传参错误，导致数据重复。|
 
-1. 场景一：滑动加载新数据，在aboutToAppear方法里处理数据逻辑，问题如图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/byNnmxbKTY2lOOKFSDGDnw/zh-cn_image_0000002673095881.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=39474457851DFECAEF92B23AAF33479A92E93098DB39E94119A989690CF8DCCB "点击放大")
+1. 场景一：滑动加载新数据，在aboutToAppear方法里处理数据逻辑，问题如图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/byNnmxbKTY2lOOKFSDGDnw/zh-cn_image_0000002673095881.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CBF6F47D76D380844F6309B0BC8CAEDBA905C459FDADA2F528BD419D2A8CB1D "点击放大")
 
-2. 场景二：进行Repeat与@Builder混用场景下，传参使用错误，导致数据重复，问题如图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Z7agfcd-S4yaB1uN_2yN-Q/zh-cn_image_0000002643056034.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1EB6DF86A383DFA4885BFD2747C92287AA45A1790EF6142EAA63FEF4F47298F "点击放大")
+2. 场景二：进行Repeat与@Builder混用场景下，传参使用错误，导致数据重复，问题如图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Z7agfcd-S4yaB1uN_2yN-Q/zh-cn_image_0000002643056034.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BA38AFC50FE5D264B32DAA3B66668C73544F25579D434A593B0389638E69FE "点击放大")
 
 ## 背景知识
 
@@ -280,9 +280,9 @@
 
 场景一：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/OdK4AEGtQU2aw4a4aI-Buw/zh-cn_image_0000002673098375.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=129E16AB0B5E954CBE5BF9BEC4A7F9A49B2A64EE27479DDC9D52B6BE620B1D9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/OdK4AEGtQU2aw4a4aI-Buw/zh-cn_image_0000002673098375.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F834C0FBF56FE5AAD0A7122343CA315284DDE7E0A1505832A831B4A18EA95B71 "点击放大")
 
 场景二：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hzw3K6hST3GJqiLKDjAOEg/zh-cn_image_0000002643058520.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDDDAF58C05D37AAEAC61E43D0DF372E846150A547A7D9171B795FB00D65EC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/hzw3K6hST3GJqiLKDjAOEg/zh-cn_image_0000002643058520.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1F646FC0A409E03732785D2FAFAF682CF7E298B1BB7D3861E4AC92CCC14955 "点击放大")
 

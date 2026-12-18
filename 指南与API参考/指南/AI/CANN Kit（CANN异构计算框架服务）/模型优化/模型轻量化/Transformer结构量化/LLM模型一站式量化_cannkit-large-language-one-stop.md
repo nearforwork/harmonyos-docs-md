@@ -241,7 +241,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/g06k2f97TMOgaOa6UNnShQ/zh-cn_image_0000002834386473.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9E515B6A9263280778612AC11E6F7E6F67252CE0E8C9685AE6B21372E690BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/PqynW_vkQo6AEjroGJDWmA/zh-cn_image_0000002810365250.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE93AD0E597D72076BE579FABB2336670FAC0C598CCD47697BD6336F5C2AB8B2)
 
 ### 插件方法
 

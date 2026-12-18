@@ -1,6 +1,6 @@
 # 支持触屏输入事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0YufMYgBTn6jdg8WjDLpjQ/zh-cn_image_0000002834464885.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE51F60802B14EC117281AF855C30EB2C90DFC63F4BBCB07C0EAFBBAAAB2D2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rfAamvHbTFyWGMmlFbWdSA/zh-cn_image_0000002838523573.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A226B62B5EB90D59640E2884DCEE1D0403F63C6C90B6F4C87FC0BE78E5618564)
 
 触屏设备是最常见的输入设备，几乎所有手持类终端设备都支持用户通过触控操作。触摸事件也是应用开发者最常处理的事件类型之一。
 
@@ -68,7 +68,7 @@ struct PreventBubbling {
 
 基础事件的上报频率与具体的输入设备类型有关，但一般频率都是非常高的，如触屏一般每5~7ms即上报一个点，而对于一些高精度鼠标，上报频率最高可达到每1ms上报一次。由于对输入事件的响应是为了UI界面的变化来产生对用户操作的响应，因此将如此之高的基础事件上报给应用，多数情况下是冗余的。为此系统会对两帧之间所收到的基础事件进行重采样，只在帧内上报一次给应用。重采样是针对每个触点单独进行的，不同触点会单独进行重采样。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xi15c-UzR-GWF9U9y4ojHw/zh-cn_image_0000002806145136.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B361FC0CF07FF1C5A1D95DF66FD34272CCBC15E689455C877E339DA7CE0FC1A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/0_TM4OdARs6fc7ik__BMqg/zh-cn_image_0000002810523670.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7A08BDA9181A615CAE6871FAA920CA641309F1884264594662FDAC4FAF4C3C5)
 
 * 按下时产生的事件会立即上报给应用；
 * 帧内的move报点并不会立即下发，而是会在送显帧到来时重采样合并后上报；
@@ -76,7 +76,7 @@ struct PreventBubbling {
 
 重采样会合并同一个触点在同一帧内多次上报的move事件，并通过算法尽可能计算出一个合适的坐标上报给应用，因此经过重采样后的坐标信息，与底层设备真实上报的点会存在细微的差异，这些差异是有益的，经过重采样后的点通常具备更好的平滑性。
 
-重采样之前的所有原始点信息也都保留下来上报给了应用，如果需要直接处理它们，则可通过getHistoricalPoints(): Array来获取。
+重采样之前的所有原始点信息也都保留下来上报给了应用，如果需要直接处理它们，则可通过[getHistoricalPoints()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#gethistoricalpoints10)来获取。
 
 以下是一个简单示例：
 
@@ -172,7 +172,7 @@ struct MultipleFingerInformation {
 
 以下是上面的示例在如下操作序列时产生的日志输出情况：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2SHTBDjERhyBt14jr371OQ/zh-cn_image_0000002834384893.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=3262A1B892F4094012B087B9D54FE258316A5490E9C086B880B54E62532DE3E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/P0jgLqcuTRaSSqEqoalNIw/zh-cn_image_0000002838483605.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EF969799CF48360E0FD381EE7AD67AA22084C46E824AD2C547D35FD818603A)
 
 按下手指① -> 按下手指② -> 按下手指③ -> 抬起手指② -> 抬起手指③ -> 按下手指③ -> 抬起手指① -> 抬起手指③
 
@@ -201,5 +201,5 @@ struct MultipleFingerInformation {
 
 * tiltX：触控笔在设备平面上的投影与设备平面X轴的夹角。
 * tiltY：触控笔在设备平面上的投影与设备平面Y轴的夹角。
-* rollAngle：触控笔与设备平面的夹角。
+* rollAngle：手写笔绕笔身长轴方向旋转的角度，类似于螺丝刀使用时旋转的角度。
 

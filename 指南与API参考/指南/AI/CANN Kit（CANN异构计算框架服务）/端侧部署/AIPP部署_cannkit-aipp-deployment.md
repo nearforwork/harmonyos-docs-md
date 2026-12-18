@@ -6,7 +6,7 @@ AIPP部署是指动态AIPP推理时开发者按需配置动态AIPP参数，从�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jFVeMhXYRpaQuSJfKvsIxA/zh-cn_image_0000002834466469.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F59E2B887311359A8010BC7B7A40E899142192D6610DA24A3D19C2AEBE689C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Foc4CPP_Q2WfxkDfFY0lrg/zh-cn_image_0000002810525250.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA80DB470F345EE3F23EB59F1EE0D490262D23E5EE3611DB1DF794ED885578D8)
 
 ## 接口说明
 

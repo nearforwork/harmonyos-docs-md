@@ -70,9 +70,9 @@ onHoverMove(event: Callback<HoverEvent>): T
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:------------------|:---------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|x^15+^|number|否|是|鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的X坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
-|y^15+^|number|否|是|鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的Y坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
+|:------------------|:---------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|x^15+^|number|否|是|鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
+|y^15+^|number|否|是|鼠标光标或手写笔位置在以当前组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
 |windowX^15+^|number|否|是|鼠标光标或手写笔位置在当前应用窗口坐标系中的X坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
 |windowY^15+^|number|否|是|鼠标光标或手写笔位置在当前应用窗口坐标系中的Y坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
 |displayX^15+^|number|否|是|鼠标光标或手写笔位置在当前应用屏幕坐标系中的X坐标。 单位：vp 取值范围：[0, +∞) **元服务API：** 从API version 15开始，该接口支持在元服务中使用。|
@@ -129,11 +129,11 @@ struct HoverEventExample {
 
 未悬浮时的文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/-bGPBc7fR2-Vfc6AIkgKGQ/zh-cn_image_0000002805987078.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA626B61CA8CD84082B7171D5A230CEF5293CF1F727EAF82D37BD2910A0D545D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/I9au9hJ6TTuj87bA6s46Bg/zh-cn_image_0000002838525441.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6C3BB1008D2D9981B2EF8D84594573BE5288FC0FA788359E53CDF363A85219)
 
 手写笔悬浮时改变文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RilfoD-HSJuLwqaGYTyBbA/zh-cn_image_0000002834466763.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=11409B204795BA5DC2943516C5F5131E06FB59209FF3AB3F09733EC833AC2531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zhWj1pOjRHCJl2E5sS76jg/zh-cn_image_0000002810525538.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D7FDB3A3354C3531E6CD3392A47A10951EF93AD88248E5D0453AE0F3AF1B64)
 
 ### 示例2（使用onHoverMove）
 
@@ -168,5 +168,5 @@ struct OnHoverMoveEventExample {
 
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/wHTv3RWlQ0e65WeuihPtQg/zh-cn_image_0000002806147010.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=87DCBC36B50B70E5937DD73F3F369F8F949552D5DB198F99812C75E0E25BD011)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AaUvQeGaQvyNZxMaJc_ngQ/zh-cn_image_0000002838485471.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAFFF7CC276B8AA92435E13C086E32DD0F6B3E1E29578C76D38635BF0C7B6CA)
 

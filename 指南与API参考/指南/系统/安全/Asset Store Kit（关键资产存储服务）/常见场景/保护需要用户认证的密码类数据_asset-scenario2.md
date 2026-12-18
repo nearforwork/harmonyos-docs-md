@@ -17,7 +17,7 @@
 >
 > 由于统一用户认证（UserIAM）只提供ArkTS接口，故本场景只支持使用ArkTS语言开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Lhy75I4nTnKn8O551Y5zmg/zh-cn_image_0000002805985740.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C39DD65DC1125A3FB844C6C9C89D40C3EF6D0D7E90DABDC8CF6D9793E3F355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZDdYhDERQ1O7dlfPIacCkw/zh-cn_image_0000002838524113.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=13D4901DF98AFCB597A1FBC37836E5B097BD43A2568F0F3F21FA1E42A7D71D59)
 
 1. 业务查询符合条件的关键资产属性，根据查询成功或失败，判断关键资产是否存在。
 

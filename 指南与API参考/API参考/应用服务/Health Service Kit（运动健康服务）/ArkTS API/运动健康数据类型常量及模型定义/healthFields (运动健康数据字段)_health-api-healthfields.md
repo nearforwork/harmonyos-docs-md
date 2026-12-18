@@ -2564,9 +2564,9 @@ type WaterTemperatureSummary = Omit<QuantitySummary, 'avg'>
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:--------|:-----|:-|:------|
-|aerobic|number|是|有氧训练压力。|
-|anaerobic|number|是|无氧训练压力。|
+|:--------|:-----|:-|:------------------|
+|aerobic|number|是|有氧训练压力, 取值范围：[0,5]。|
+|anaerobic|number|是|无氧训练压力, 取值范围：[0,5]。|
 
 ## RecoveryTimeSummary
 
@@ -2842,8 +2842,8 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------|:-----|:-|:-------|
-|temperature|number|是|温度，单位：℃。|
+|:----------|:-----|:-|:---------|
+|temperature|number|是|平均温度，单位：℃。|
 
 ## SkiTechStatsSummary
 
@@ -2858,7 +2858,7 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------------|:-----|:-|:------------------------------------|
+|:----------------------|:-----|:-|:-----------------------------------------|
 |falls|number|是|摔倒次数，取值范围：[0,9999]。|
 |skidding|number|是|搓雪次数，取值范围：[0,100]。|
 |skiddingRatio|number|是|搓雪占比，取值范围：[0,100]。|
@@ -2867,17 +2867,17 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 |carving|number|是|卡宾次数，取值范围：[0,9999]。|
 |carvingRatio|number|是|卡宾占比，取值范围：[0,100]。|
 |turnRoundness|number|是|弯形圆润度，取值范围：[0,100]。|
-|turnSymmetry|number|是|弯形对称度，取值范围：[0,100]。|
-|averageParallelism|number|是|平均平行率，取值范围：[0,100]。|
-|averageEdgingSync|number|是|平均立刃同步率，取值范围：[0,100]。|
+|turnSymmetry|number|是|弯形对称度，单位：%，取值范围：[0,100]。|
+|averageParallelism|number|是|平均平行率，单位：%，取值范围：[0,100]。|
+|averageEdgingSync|number|是|平均立刃同步率，单位：%，取值范围：[0,100]。|
 |averageEdgeAngle|number|是|平均立刃，单位：°，取值范围：[0,90]。|
 |maxEdgeAngle|number|是|最大立刃，单位：°，取值范围：[0,90]。|
-|earlyMovementIndex|number|是|提前移动指数，取值范围：[0,100]。|
-|earlyWeightTransfer|number|是|提前重心变化，取值范围：[0,100]。|
-|earlyEdging|number|是|提前立刃启动动作在整个转弯周期中所占的时间比例，取值范围：[0,100]。|
+|earlyMovementIndex|number|是|提前移动指数，单位：%，取值范围：[0,100]。|
+|earlyWeightTransfer|number|是|提前重心变化，单位：%，取值范围：[0,100]。|
+|earlyEdging|number|是|提前立刃启动动作在整个转弯周期中所占的时间比例，单位：%，取值范围：[0,100]。|
 |progressiveEdging|number|是|渐进式立刃，单位：°/s，取值范围：[0,100]。|
 |outsideSkiPressureIndex|number|是|外侧压感指数，单位：kg，取值范围：[0,100]。|
-|pressureSmoothnessIndex|number|是|压力平滑指数，取值范围：[0,100]。|
+|pressureSmoothnessIndex|number|是|压力平滑指数，单位：%，取值范围：[0,100]。|
 
 ## PadelSummary
 
@@ -2892,8 +2892,8 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------|:-|:--------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -2934,9 +2934,9 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:-----------------------------------------------------------------------------------------------|:-|:---------|
+|:----------------|:-----------------------------------------------------------------------------------------------|:-|:----------------|
 |skiDuration|[SkiDurationSummary](#skidurationsummary)|否|滑雪时长统计。|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -2948,7 +2948,7 @@ G-Force统计数据字段列表，继承自统计基类数据字段列表中min�
 |incline|Omit<[InclineSummary](#inclinesummary), 'avgSlopeDegree' |'avgUphillSlope' | 'avgDownhillSlope'>|否|滑雪坡度统计。|
 |turns|Omit<[TurnsSummary](#turnssummary), 'totalTurnNumber'>|否|转弯统计。|
 |gForce|[GForceSummary](#gforcesummary)|否|G-Force统计。|
-|altitude|Omit<[AltitudeSummary](#altitudesummary), 'totalAscent'>;|否|海拔统计。|
+|altitude|Omit<[AltitudeSummary](#altitudesummary), 'totalAscent'>;|否|海拔统计，若未填写，默认为空。|
 |skiPisteRegion|[SkiPisteRegionSummary](#skipisteregionsummary)|否|雪道区域统计。|
 |temperature|[TemperatureSummary](#temperaturesummary)|否|温度统计。|
 |runwayRatio|[RunwayRatioSummary](#runwayratiosummary)|否|雪道统计。|
@@ -3019,9 +3019,9 @@ type OutdoorSkiingDetail = OutdoorSnowboardDetail
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:-----------------------------------------------------------------------------------------------|:-|:--------|
+|:----------------|:-----------------------------------------------------------------------------------------------|:-|:----------------|
 |skiDuration|[SkiDurationSummary](#skidurationsummary)|否|滑雪时长统计。|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -3099,8 +3099,8 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------|:-|:--------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -3108,7 +3108,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 |calorie|[CalorieSummary](#caloriesummary)|否|热量统计。|
 |distance|[DistanceSummary](#distancesummary)|否|距离统计。|
 |speed|[SkiSpeedSummary](#skispeedsummary)|否|滑雪速度统计。|
-|altitude|[AltitudeSummary](#altitudesummary)|否|海拔统计。|
+|altitude|[AltitudeSummary](#altitudesummary)|否|海拔统计，若未填写，默认为空。|
 |temperature|[TemperatureSummary](#temperaturesummary)|否|温度统计。|
 |skiTechStats|[SkiTechStatsSummary](#skitechstatssummary)|否|滑雪技术数据统计。|
 
@@ -3141,8 +3141,8 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------------------------|:-|:--------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -3151,7 +3151,7 @@ type IndoorSkiingDetail = IndoorSnowboardDetail
 |distance|[DistanceSummary](#distancesummary)|否|距离统计。|
 |speed|[SkiSpeedSummary](#skispeedsummary)|否|滑雪速度统计。|
 |incline|Omit<[InclineSummary](#inclinesummary), maxSlopeDegree |avgSlopeDegree>|否|滑雪坡度统计。|
-|altitude|[AltitudeSummary](#altitudesummary)|否|海拔统计。|
+|altitude|[AltitudeSummary](#altitudesummary)|否|海拔统计，若未填写，默认为空。|
 |temperature|[TemperatureSummary](#temperaturesummary)|否|温度统计。|
 |skiTechStats|[SkiTechStatsSummary](#skitechstatssummary)|否|滑雪技术数据统计。|
 
@@ -3269,8 +3269,8 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------|:-|:------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -3306,8 +3306,8 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------|:-|:------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|
@@ -3343,8 +3343,8 @@ type AnalogPowerSummary = Omit<QuantitySummary, 'max' | 'min'>
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |**名称**|**类型**|必填|**说明**|
-|:----------------|:----------------------------------------------------|:-|:--------|
-|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计。|
+|:----------------|:----------------------------------------------------|:-|:----------------|
+|exerciseHeartRate|[ExerciseHeartRateSummary](#exerciseheartratesummary)|否|运动心率统计，若未填写，默认为空。|
 |heartRateZone|[HeartRateZonesSummary](#heartratezonessummary)|否|心率区间统计。|
 |trainingLoad|[TrainingLoadSummary](#trainingloadsummary)|否|训练负荷统计。|
 |trainingStress|[TrainingStressSummary](#trainingstresssummary)|否|训练压力统计。|

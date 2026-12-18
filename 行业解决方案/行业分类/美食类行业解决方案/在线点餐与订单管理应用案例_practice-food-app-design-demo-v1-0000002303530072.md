@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |--------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Q7ICTLbYSjK341WWswN6jg/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C6F356BA26E8A95532B532B7AD27BD535B7CD3DA96406B07E545488FF15680 "点击放大")|
+|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/jwTCLoL8THeiSSL5VuiliQ/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E4E2C0C96E3889F04D2F0EF3CB5F74F9FA78C605310EE72422249CB82F4F41 "单击放大")|
 
 ## 应用框架设计
 
@@ -30,7 +30,7 @@
 |首页|堂食、外卖|
 |点餐|选择门店、菜单分类、各类目下详细菜单、点餐、支付|
 |订单|订单列表|
-|我的|账户、扫码点餐、卡券中心、收货地址、礼品卡、设置|
+|我的|账户、扫码点餐、客服中心、意见反馈、设置|
 
 ### 软件视图设计
 
@@ -44,7 +44,7 @@
 
 **图1 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/cGb0fUpPTuudXztIoJkSWA/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=93BCDB4A37802AEFBDF0E06952A7D900C6E8C3DFD1E0BC7B2E2097C5F31F81B3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/MBrQX9SDS-6zosg_ExxnDw/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6939657E5C2E83C5F89C491CC80440F6F41DC965C63F5F840428233386154B4D "单击放大")
 
 ### 逻辑视图设计
 
@@ -52,7 +52,7 @@
 
 **图2 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/VbA5AymQSFegeNkqBQMxsw/zh-cn_image_0000002827601989.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17C004556ABF62E8D0E10B2395DEB7F4F6DC9C7DD55C5C1D9500496212B3D38 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EcL08XI2S3imkCHaF0lXrA/zh-cn_image_0000002810305126.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E047119810F8768F7D5AE2111F552DC02EF91A717CF5AAB5D5BBAE174C53D7C "单击放大")
 
 ## 公共关键技术方案
 
@@ -69,7 +69,7 @@
 
 **图3 点餐功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_hrXgsxtQg2ZCjJTO-qRxw/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2775F5E4E03B212EEFA0C423A009DEFEE990A2E5BFA5554E6096131A024B172 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/hEHaVGP4S523sy5db2zC2w/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=06405B50B39CF382D386F64A4EBDD520D65791F52B010E925EFE715CA56A249B "单击放大")
 
 **方案设计**
 
@@ -89,7 +89,7 @@
 
 **图4 餐饮店地址选择功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/aMWBrU1ITJCH24Whsf6K1Q/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=00922296422325801DF6231E1308D79ACF0E3B8B6D7F9CBB91668A19942E5B19 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZM3VDOebSMqqPIDvPACz0g/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6636B29DD383917ECD96A5ECE753D1EB8F185FFBC973B0D485F3A260EFC863C2 "单击放大")
 
 **方案设计**
 
@@ -138,6 +138,16 @@
 **环境搭建**
 
 * 安装DevEco Studio，详情请参考[使用指南](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-tools-overview)。
+* 工程在module.json5中声明以下权限：
+
+  |权限|授权方式|用途|
+  |:-------------------------------------|:-----------|:-------------|
+  |ohos.permission.LOCATION|user_grant|获取精准位置，匹配最近的门店|
+  |ohos.permission.APPROXIMATELY_LOCATION|user_grant|获取模糊位置|
+  |ohos.permission.INTERNET|system_grant|访问网络，加载地图等在线数据|
+  |ohos.permission.GET_NETWORK_INFO|system_grant|获取设备网络状态|
+  |ohos.permission.GYROSCOPE|system_grant|获取陀螺仪传感器数据|
+  |ohos.permission.ACCELEROMETER|system_grant|获取加速度传感器数据|
 
 ### 代码结构解读
 
@@ -147,76 +157,76 @@
 
 **图5 features层集成的HAR列表**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/0giIHnnAS-e7bIceDKJAqg/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=728E46D43A7F8C4BC498A58CC9EA4F60BC08A9C3897AF93C2ABDD0ED10BC9488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JFIz-6RSRDK72cqygqSlDw/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91356EB58B91A8C8B683DBB6DAA5709EF236B37537C013896C599078AFAF7F1)
 
 ```txt
 ├── common
 │  ├── common_utils/src/main/ets/
-│  │   ├── constants                      // 常量类
+│  │   ├── constants                     // 常量类
 │  │   │   └── CommonConstants.ets        // 通用常量类
-│  │   ├── model                          // 模型
-│  │   │   └── OrderType.ets              // 订单类型
-│  │   └── utils                          // 工具类
-│  │       ├── BreakpointSystem.ets       // 断点工具类
-│  │       ├── Logger.ets                 //日志工具类
-│  │       ├── MathUtil.ets               // 数学工具类
-│  │       ├── PermissionsUtil.ets        // 权限工具类
-│  │       ├── PreferenceUtil.ets         // 首选项工具类
+│  │   ├── model                         // 模型
+│  │   │   └── OrderType.ets            // 订单类型
+│  │   └── utils                         // 工具类
+│  │       ├── BreakpointSystem.ets     // 断点工具类
+│  │       ├── Logger.ets                 // 日志工具类
+│  │       ├── MathUtil.ets             // 数学工具类
+│  │       ├── PermissionsUtil.ets      // 权限工具类
+│  │       ├── PreferenceUtil.ets       // 首选项工具类
 │  │       └── ResourceUtil.ts            // 资源工具类
 │  └── router_manage/src/main/ets/
-│      ├── commons                        // 常量类
-│      │   ├── AnimateMap.ets             // 枚举
-│      │   ├── NavRouterMap.ets           // 页面常类
-│      │   └── NavStackMap.ets            // 主页面常类
-│      └── models                         // 模型
-│         ├── NavRouterInfo.ets           // 路由类
-│         └── RouterModule.ets            // 路由工具类
+│      ├── commons                       // 常量类
+│      │   ├── AnimateMap.ets           // 枚举
+│      │   ├── NavRouterMap.ets         // 页面常类
+│      │   └── NavStackMap.ets           // 主页面常类
+│      └── models                        // 模型
+│         ├── NavRouterInfo.ets          // 路由类
+│         └── RouterModule.ets           // 路由工具类
 ├── feature
 │   ├── feature_food/src/main/ets/
-│   │   ├── components                     //组件
-│   │   │   └── FoodCategory.ets           //美食组件
-│   │   ├── model                          // 模型
-│   │   │   └── FoodModelData.ets          // 美食数据
-│   │   └── pages                          //页面
-│   │       └── PageFoodDetail.ets         // 美食详情页面
+│   │   ├── components                    // 组件
+│   │   │   └── FoodCategory.ets          // 美食组件
+│   │   ├── model                         // 模型
+│   │   │   └── FoodModelData.ets         // 美食数据
+│   │   └── pages                         // 页面
+│   │       └── PageFoodDetail.ets        // 美食详情页面
 │   ├── feature_home/src/main/ets/
-│   │   ├── components                     // 组件
-│   │   │   └── HomeComponent.ets          //首页组件
-│   │   ├── model                          // 模型
-│   │   │   └── TakeOutAddressInfo.ets     // 外卖地址数据
-│   │   └── pages                          //页面
-│   │       ├── PageAddAddress.ets         //新增外卖地址
-│   │       └── PageTakeOut.ets            // 外卖地址列表
+│   │   ├── components                    // 组件
+│   │   │   └── HomeComponent.ets         // 首页组件
+│   │   ├── model                        // 模型
+│   │   │   └── TakeOutAddressInfo.ets    // 外卖地址数据
+│   │   └── pages                         // 页面
+│   │       ├── PageAddAddress.ets        // 新增外卖地址
+│   │       └── PageTakeOut.ets           // 外卖地址列表
 │   ├── feature_map/src/main/ets/
-│   │   ├── utils                          // 工具类
-│   │   │   └── MapUtil.ets                // 地图工具类
-│   │   ├── model                          // 模型
-│   │   │   └── ShopModelData.ets          // 店铺数据
-│   │   └──pages                           // 页面
-│   │       └── PageShopList.ets           // 店铺选择页面
+│   │   ├── model                         // 模型
+│   │   │   └── ShopModelData.ets        // 店铺数据
+│   │   ├── pages                         // 页面
+│   │   │   └── PageShopList.ets         // 店铺选择页面
+│   │   └── utils                         // 工具类
+│   │       └── MapUtil.ets                // 地图工具类
 │   ├── feature_mine/src/main/ets/
-│   │   ├── components                     // 组件
-│   │   │   └── MineComponent.ets          //我的组件
-│   │   └── model                          // 模型
-│   │       └── MineConfig.ets             //我的数据
+│   │   ├── components                   // 组件
+│   │   │   └── MineComponent.ets         // 我的组件
+│   │   └── model                         // 模型
+│   │       └── MineConfig.ets            // 我的数据
 │   └── feature_order/src/main/ets/
-│       ├── components                     // 组件
-│       │   └── PageOrderList.ets          // 订单组件
+│       ├── components                    // 组件
+│       │   └── PageOrderList.ets         // 订单组件
 │       ├── model                          // 模型
-│       │   └── OrderInfo.ets              //订单数据
-│       └── pages                          //页面
-│           └── PageOrderPreview.ets       //订单预览页面
+│       │   └── OrderInfo.ets             // 订单数据
+│       └── pages                         // 页面
+│           └── PageOrderPreview.ets      // 订单预览页面
 └── product
     └── phone/src/main/ets
-       ├── food                            //页面
+       ├── food                           // 页面
        │   └──pages
-       │      └── FoodCard.ets             // 卡片页面
-       ├── pages                           // 页面
-           ├── Index.ets                   // 首页
-           └── Main.ets                    //主页面
-       ├── phoneability                    // 启动入口
-       │   └── PhoneAbility.ets            // 手机启动入口
-       └── phoneformability                // 卡片启动入口
+       │      └── FoodCard.ets            // 卡片页面
+       ├── pages                          // 页面
+           ├── Index.ets                  // 首页
+           └── Main.ets                   // 主页面
+       ├── phoneability                   // 启动入口
+       │   └── PhoneAbility.ets          // 手机启动入口
+       └── phoneformability               // 卡片启动入口
            └── PhoneFormAbility.ets        // 手机卡片启动入口
 ```
 
@@ -377,6 +387,37 @@ aboutToAppear(): void {
       }
     }
   };
+}
+```
+
+点击门店列表项时，地图相机移动到对应门店位置：
+
+```ts
+.onClick(() => {
+  this.preChooseShop = detail.name;
+  let gcj02Position = MapUtil.convertToGcj02(detail.latitude, detail.longitude);
+  this.latitude = gcj02Position.latitude;
+  this.longitude = gcj02Position.longitude;
+  // Create a CameraUpdate object
+  let cameraPosition: mapCommon.CameraPosition = {
+    target: {
+      latitude: gcj02Position.latitude,
+      longitude: gcj02Position.longitude
+    },
+    zoom: 16
+  };
+  let cameraUpdate: map.CameraUpdate = map.newCameraPosition(cameraPosition);
+  // Move the camera
+  this.mapController?.animateCamera(cameraUpdate, 1000);
+  this.mapController?.moveCamera(cameraUpdate);
+});
+```
+
+为已选中的门店显示选中标记：
+
+```ts
+if (detail.name === this.preChooseShop) {
+  Image($r('app.media.ic_public_choose_new')).width(50).height(50).margin({ bottom: 10, right: 1 });
 }
 ```
 

@@ -117,7 +117,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    @State message: string = 'Start To Leak';
    ```
 
-8. 编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，在build下增加OnClick功能，并调用Leak接口的示例代码：
+8. 编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，在build下增加onClick功能，并调用Leak接口的示例代码：
 
    ```TypeScript
    Button(this.message)

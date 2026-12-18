@@ -46,7 +46,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UtGRT-ELQk6teO3-8SBJ5Q/zh-cn_image_0000002835942847.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A072E96AEA7F76B1FBC9CA68DC030E60C23BB485F656E39A16109CB244C2A435)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Dn4N8qtxToCMsmEH68Cihg/zh-cn_image_0000002838671245.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB285CB2D663B02F0464D9CD373EFC84ACFF961D63A672C9F03B1A5F4A78DFEE)
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -68,7 +68,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qrnYn1esRS29MDvSiRnfmg/zh-cn_image_0000002807502854.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E30971A365863E6E85D14A69AFD22433268875EF798439AECA85E3FF805A2C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ylHRSuTETZavCTPr8NNfqQ/zh-cn_image_0000002810551314.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=925C298166E95A5FD70D79538D615CEFEB649E8BA62618F20CE75D82E9C48280)
 
 **问题现象**
 
@@ -86,7 +86,7 @@ trace分析如下图所示：
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/llbPJlWjSXmPlNW0a-FWDw/zh-cn_image_0000002807782846.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DE4FC16D4092273FC1E3AB34E6BA3FCDC14A53F93BCD2A6DBA6523B8B3970E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LAN9V422QlO4LFdXseTFBw/zh-cn_image_0000002810551312.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CAEBB2D916C91A0C315C1A737E8A61E2E797B63DBB6DECF4F277A40334FA2C1)
 
 **排查建议**
 

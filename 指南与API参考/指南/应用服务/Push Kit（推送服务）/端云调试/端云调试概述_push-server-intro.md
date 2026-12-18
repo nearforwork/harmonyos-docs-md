@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/CfFtqyPETYOXhJocbDIN8w/zh-cn_image_0000002834386343.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=59B6E7038630AC23BA2C49930FEA6D3C87663439EEEE85E7602B3926832A0F31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Z_lKAufaQj61YHUlPi1_ug/zh-cn_image_0000002810365122.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D300D4820387644A954A359B018CD6B689311AA75924F78061C960B84B576C17)
 
 Push Kit云侧主要业务流程如下：
 

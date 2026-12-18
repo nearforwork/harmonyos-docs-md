@@ -114,7 +114,7 @@
    animateApi->animateTo(context, option, update, completeCallback);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/OYqmfnkKQwO33TGyynIPFQ/zh-cn_image_0000002806145298.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=185790A4168511E373CCB5A9D589451E121C7809B6F62ACE03BA35C6EF61425F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/TQAt2NrrRAqiRqjAAIWCMw/zh-cn_image_0000002838483769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A763F3D38B1DA1463C66CE86B50EA2A22AE20A58AA460D73B5CF249A7A49EF)
 
 ## 组件出现/消失转场
 
@@ -254,7 +254,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nPL-FN7oQPWuJ8pByEdf0g/zh-cn_image_0000002834385055.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=755E9AF04A97FB0BF9BEB9609F1A45509103C0E9418BD6A088A4AB195E4B8045)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WBYVGOAuSJWiYpf-iFsw7Q/zh-cn_image_0000002810363842.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA44C76601BB054D7E948099F8BF509D349C7BB5A9CE991BB5A09F93B20B49AF)
 
 ## 一镜到底转场
 
@@ -404,7 +404,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/bBCBMnxoRCCuPd26CbISvA/zh-cn_image_0000002805985362.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=170979474D9A9E943E9807090AD1D3D81FF72660374018D759FA51E7EFA6BFE5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/y4MyE81GSpqM01I8ZUOIjg/zh-cn_image_0000002838523739.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E66353317050552F37FD064DE25EFD1F8FA8D6A11C1E92CCE3BE861F9AE44853)
 
 ## 使用关键帧动画
 
@@ -422,7 +422,7 @@ auto textNode = std::make_shared<ArkUITextNode>();
 textNode->SetTextContent("这是关键帧动画");
 // 设置宽度为120，NUM_120 = 120
 textNode->SetWidth(NUM_120);
-// 设置高度为120，NUM_120 = 120
+// 设置高度为50，NUM_50 = 50
 textNode->SetHeight(NUM_50);
 // 创建Button，后续创建的关键帧动画作用在Button组件上
 auto button = std::make_shared<ArkUIButtonNode>();
@@ -505,7 +505,7 @@ auto onTouch = [](ArkUI_NodeEvent *event) {
         auto delay = OH_ArkUI_KeyframeAnimateOption_GetDelay(option);
         auto iter = OH_ArkUI_KeyframeAnimateOption_GetIterations(option);
         auto expected = OH_ArkUI_KeyframeAnimateOption_GetExpectedFrameRate(option); // 获取关键帧动画参数的期望帧率
-        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1); // NUM_1 = 1
+        auto dur0 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_0);
         auto dur1 = OH_ArkUI_KeyframeAnimateOption_GetDuration(option, NUM_1);
         auto curves = OH_ArkUI_KeyframeAnimateOption_GetCurve(option, NUM_1); // 获取关键帧动画某段状态动画曲线
         g_keyframe_text->KeyframeAnimatetoToString(dur0, dur1, delay, iter, *expected);
@@ -519,7 +519,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/f2AljQL4S2SoDhRxfq4TsA/zh-cn_image_0000002834465049.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03FCFBA5436104C05BB83173517D2CE8855B2BD4E14216A5F26E608B9672A21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/2K6CHGJKSKiS31MdTdfdMQ/zh-cn_image_0000002810523838.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5963181F7A04737B843E91D4C27689A7DD216E08E4361F578D9F4BA764EEA74B)
 
 ## 使用帧动画
 
@@ -737,5 +737,5 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ZSBrAGfuRY6xsypUv_kWtA/zh-cn_image_0000002806145300.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C61C750291FE0188F2B052937DC9EDC7F877BA032D4AAC7EE4D82F3929D705)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/1J142gsLRdKXPhWNcwt8eQ/zh-cn_image_0000002838483771.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9120639DA1F3E5AA604662CA92723B28B880CC3958066B32E895667EA9B68993)
 

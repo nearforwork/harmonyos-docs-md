@@ -6,7 +6,7 @@
 
 **图 1** 天气卡片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gW41LNTiR_SEn8gLHBYX5Q/zh-cn_image_0000002834465347.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=95BD9C3DF1B3C7471038E46E72D2C3779B12084B7D5A8F5576B22F478813BE19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rcSVAccuTTyFcadFwULSDw/zh-cn_image_0000002810524136.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B6F93C35F4C280FA08740E6A8683DDD163903DFD0E473A31889B2F9ED3CADC)
 
 ### 卡片更新场景
 
@@ -20,7 +20,7 @@
 
 |场景类型|场景描述|
 |:---|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|主动刷新|• 添加卡片时，初始化卡片数据。 例如，从桌面添加卡片，弹出卡片预览弹窗时，进行卡片数据初始化加载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/2RdrtvuTRQ-T9fKkMtOBKA/zh-cn_image_0000002806145598.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=2055A7FDD4954BDFDE30796C0487E75E2379D0A9A3A112DE88EDCC1A6B940A51) • 卡片UI交互时，进行卡片更新。 例如，点击卡片刷新按钮，更新卡片推荐内容；音乐类卡片点击播放按钮，拉起应用至后台播放音乐，更新播放按钮状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Q5HBYgo0Tfidbrr6RwuD1Q/zh-cn_image_0000002834385355.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B3E05EDBF436B90AE6C2531D63B1D7FAB4152FBDBB4ABEBCBF00B5B3E95FED) • 应用侧交互引起变化，更新数据到卡片。 例如，在应用侧点击收藏按钮改变文章的收藏状态时，同步更新卡片的收藏状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/nJdGVKbHSOuOr1XWdFASKw/zh-cn_image_0000002805985666.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB18BC07153E9690CDD9E326C4C2CC774E567A6466898ECF7BBCAA9E5A29F87)|
+|主动刷新|• 添加卡片时，初始化卡片数据。 例如，从桌面添加卡片，弹出卡片预览弹窗时，进行卡片数据初始化加载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/xXuPXZ7SQeSGPckrHaX2fg/zh-cn_image_0000002838484069.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B492470C75BEAC6F1AC4963A9A9865A5A16E5FA7DF04156196B0E9CE7C4DA156) • 卡片UI交互时，进行卡片更新。 例如，点击卡片刷新按钮，更新卡片推荐内容；音乐类卡片点击播放按钮，拉起应用至后台播放音乐，更新播放按钮状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/856ZJVSlTcqrN71bpcHbhA/zh-cn_image_0000002810364142.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E30E37160692240ED91470DD74AED19AC84D55EDCE40D742B17197F58AA494F3) • 应用侧交互引起变化，更新数据到卡片。 例如，在应用侧点击收藏按钮改变文章的收藏状态时，同步更新卡片的收藏状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/D8O5sx9ySTG6OHpXn37_ng/zh-cn_image_0000002838524039.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF6B416BB35071D5CC941AD4C267F80A5688607B9DE790C27134187D3D1E862D)|
 |被动刷新|• 定时更新、定点更新以及指定下次刷新时间间隔更新。例如，定时更新新闻卡片的推荐内容。|
 
 ## 实现原理
@@ -31,13 +31,13 @@
 
 **图 2** 卡片提供方和使用方
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/OObRULdTQuu_J2bZRMDPyA/zh-cn_image_0000002834465349.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=37AC5353FFF8FEF8E151FCAFB44BFFD47A54DA689A12CF5C294055E2E4FDB2C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/WXwkAWJ4Qf-Xju-8Cd8a7w/zh-cn_image_0000002810524138.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F38EE91333BCA0B0D94487647E1310B603D78CB5A78F66C228BF0A20563387)
 
 以天气卡片为例，天气应用作为[卡片提供方](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/formkit-overview#服务卡片架构)，提供天气卡片的显示内容、控件布局和卡片交互处理逻辑。例如，天气卡片显示地点、温度和天气情况，点击卡片跳转至天气应用等。此时，桌面作为[卡片使用方](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/formkit-overview#服务卡片架构)，即卡片的宿主应用，控制天气卡片在桌面中展示的位置并展示卡片内容。ArkTS服务卡片的实现依赖ArkTS卡片框架的能力，卡片框架管理卡片生命周期和刷新机制，负责卡片页面的渲染。如下图所示，卡片提供方和使用方都依赖于卡片框架，天气应用提供的天气卡片，其添加、删除和刷新依赖框架的卡片管理服务，桌面展示天气卡片内容依赖框架的卡片渲染服务。关于卡片提供方、使用方和卡片框架的详细内容可参考ArkTS卡片[实现原理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-form-overview#实现原理)。
 
 **图 3** 卡片运行机制示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/AWhN5ma6TQKGfBb-IEBkDQ/zh-cn_image_0000002806145600.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A823882466BD5A0F323430C49D10CA89CDF95A0D45B5ABD2FB048371A71D1E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/vFFoSIyvR5mExP8LWgKZBA/zh-cn_image_0000002838484071.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1D177236D0ACA61AC953BBFBCB1B9A68D3912576CEE8A0C8FE7AFCA17A7D59)
 
 ### 卡片数据交互
 
@@ -45,7 +45,7 @@
 
 **图 4** 应用主进程与卡片进程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/B-bJZT7ARC2T6AxbTin6Wg/zh-cn_image_0000002834385357.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=765915CD515E9FAA6ACBF5FE63F3366824ACBAC416A46C6B2661022B93265A92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/vstrmHVyRxKAuYqgcv6oyw/zh-cn_image_0000002810364144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC13A59017FC1775B1513607483525E17402B0D2AD02158EFC12D4B2C8500692)
 
 本文主要介绍由卡片或应用UI交互引起的、由系统刷新机制定时或定点触发的[卡片更新场景](#卡片更新场景)。一般情况下，卡片实现这几种常见场景就可以满足用户对卡片信息更新的诉求。还有一类是需要实时更新信息的应用卡片，例如出行打车类卡片，用户对信息的实时性要求很高，这类场景可以通过[Push Kit（推送服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-kit-guide)的能力来实现，详细可参考[推送卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-form-update)。
 
@@ -57,7 +57,7 @@
 
 **图 5** 卡片预览页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/x95CzK7LSMyKkKGb0T9m5A/zh-cn_image_0000002805985668.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=72C276320E766F025EBB11F5F56DA573ACE92CD40B2624467EFF985E69B15F19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/2jaVsxIwTg2aXJmKhWAViQ/zh-cn_image_0000002838524041.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=14AEE5C7501E99779957B8AD8D01549AD0792FAB7A54FDB3A48E8061517DF6E5)
 
 ### 开发流程
 
@@ -65,7 +65,7 @@
 
 **图 6** 卡片数据初始化流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/jYK3LQZ_T9aWcgZVq6xdhA/zh-cn_image_0000002834465351.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1E4CEE4B00AD6ABD4D4A44F7205A3014C78FF83D605BCA47B28987E740A4F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/2QJF0YxjS4mfafRT8zzzsg/zh-cn_image_0000002810524140.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=1339C895503A557AB85EA76A43369A12E320281E5A34103481BF133909B56CF0)
 
 桌面长按应用图标待展示卡片列表时，首先触发[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability)生命周期接口onAddForm()。使用卡片参数枚举[FormParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-forminfo#formparam)可以从生命周期接口onAddForm()的入参[want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)中取出卡片的相关信息如卡片标识、卡片名称、卡片宽高等。针对必要的信息可以进行判断或者保存等操作。
 
@@ -180,7 +180,7 @@ struct WidgetCard {
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/WhgTNJeoRQinNXk5boR2BQ/zh-cn_image_0000002806145602.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9D9A6DDF927FD415E2FF87B531AADB3FA9C5E940B8D9EE28FFB0C64BF3C2AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/2u8N9wMFQEKbtbirVBJnGA/zh-cn_image_0000002838484073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D2BF06FDC4D63D5B208E6FA7A7A77B5885A9BD7E8BD430E64EF4FFB16F6921)
 
 一般情况下，简单的卡片UI交互会引起卡片更新。例如，智能家电控制类卡片，通过卡片控制家电开关时，卡片上的开关状态会随设备状态而改变；点击新闻类卡片刷新按钮，从网络获取最新数据更新推荐内容列表。这类更新场景可以通过[卡片传递消息给应用（message事件）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-event-formextensionability)实现，仅在卡片进程就可以完成卡片更新。
 
@@ -188,7 +188,7 @@ struct WidgetCard {
 
 **图 7** 卡片UI交互引起更新
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/K1WBTrk-RtWCebPfG0oiXg/zh-cn_image_0000002834385359.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38DD3EC09DBD3462802857678285080D0BF5B9D88D849B772290386C5324A71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/QMqKPzjiQa2XfJdSuf5BlA/zh-cn_image_0000002810364146.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D70FA2451C33EC0045A4FA685528CF2B3474A98FB0FFE08BB04CACED7862DC9F)
 
 在卡片页面注册onClick()点击事件，动态卡片使用postCardAction()接口，静态卡片使用FormLink组件触发事件。本文以动态卡片为例，在点击事件回调中调用postCardAction()接口，action参数选择message触发message事件。message事件未设置abilityName参数时，默认拉起FormExtensionAbility。
 
@@ -242,7 +242,7 @@ export default class EntryFormAbility extends FormExtensionAbility {
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/hcEk2GmvRCa8KsKpJ77Z7g/zh-cn_image_0000002805985670.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=878F3380CD3E361120235E361CCBD98048701CFA535608322E847814A0B1A6D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/hgeCK11DRMezxOW-yIYKSQ/zh-cn_image_0000002838524043.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D35D749A5D9FC0A6A3B542756221D9619E408A5511D813B026A62430A9DC81)
 
 卡片UI交互引起卡片更新，实现和应用在前台时相同的功能。例如，音乐类卡片，点击播放或切换按钮，拉起后台播放音乐，同时更新卡片上的播放状态。这类更新场景可以通过[卡片拉起应用UIAbility到后台（call事件）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-event-call)实现，需要在卡片进程拉起应用主进程至后台时更新卡片。
 
@@ -250,7 +250,7 @@ export default class EntryFormAbility extends FormExtensionAbility {
 
 **图 8** 拉起应用至后台时更新卡片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aWfOO_XHQRWq0B5xsLAeqQ/zh-cn_image_0000002834465353.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C60CBB5779E8DEE01852147027DB04FFFB9E5B09167ACC6D73B7D2BB11C0448)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/6uhBAS5NRbeNlwQcV1x2SA/zh-cn_image_0000002810524142.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20EEF61A38EC533F06748561FB6AA2D108589608C4E36DDC9E2F61AD745CCE3)
 
 在卡片页面注册onClick()点击事件，本文以动态卡片为例，在回调中调用postCardAction()接口（静态卡片中使用FormLink），action参数选择call并配置需要调用的方法和传递的数据，触发call事件后台拉起指定UIAbility。配置参数注意以下限制：
 
@@ -384,7 +384,7 @@ class MyParcelable implements rpc.Parcelable {
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/i5lp7i1PReCpJmrRgDp8fA/zh-cn_image_0000002806145604.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=20B867B25D38A2093B1F12EC31D48D4312498F833140BE9646A1A702E0D60293)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/kSnQtwoPTQKc8LaqVF-EzQ/zh-cn_image_0000002838484075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D7AF33172E387A48F653A8B10571333597B3135DD5197BB1AE8445F190DFF6)
 
 卡片UI交互跳转至应用后，引起卡片更新。用于定时更新类卡片手动触发卡片更新。例如，天气类卡片，点击卡片跳转至应用，应用实时刷新天气，同时更新卡片展示的天气数据。这类更新场景可以通过[卡片跳转到应用页面（router事件）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-event-router)实现，需要从卡片进程跳转至应用主进程后进行卡片更新。
 
@@ -392,7 +392,7 @@ class MyParcelable implements rpc.Parcelable {
 
 **图 9** 跳转到应用后更新卡片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/Rxc2BPWqT5-yvFx2Z8eTgg/zh-cn_image_0000002834385361.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C9A408142C87580710B503824AA9B0CCEE27C398A8DD0E634A32D5A17632DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/CWIRWwzcSOK7RSZ_FzVjpQ/zh-cn_image_0000002810364148.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=49637BEDE5E24A0FC079B49163CE61583FCF341E75600127865D4853DE50C74D)
 
 在卡片页面注册onClick()点击事件，在回调中调用postCardAction()接口，action参数选择router触发router事件。router事件拉起指定的UIAbility，使用abilityName进行配置。
 
@@ -475,7 +475,7 @@ export default class EntryAbility extends UIAbility {
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/RFVr0xqjTmeaIIZEZf9A_g/zh-cn_image_0000002805985672.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B098A5D7532617B24F6054BA4CDD2064DB4879BC5F59DFD3117F0D9BDE31A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/t4jsJ-U2Qn-BZVGaBXLVGw/zh-cn_image_0000002838524045.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2271EE4935CC3E76D7D96FD31382123DA1A88B376F00D3B284186F23CA743862)
 
 以应用点击收藏场景为例。卡片展示内容在应用内数据列表中，当点击应用内收藏按钮，收藏状态应同步至卡片。
 
@@ -485,7 +485,7 @@ export default class EntryAbility extends UIAbility {
 
 **图 10** 从应用更新数据到卡片流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Q3ubsl7kTGuf5WakYgBAKw/zh-cn_image_0000002834465355.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1DFA2326F11F5F273D78F86AF76646F6C3A9D091B97A2594C08A33FF032B011)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/WoPDPAK2RvGaCPGDmI5zwA/zh-cn_image_0000002810524144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D9B7DB5D7F1BE11513C7F9BC04229F78855101EF4245AA7ACC829DF4D89F948)
 
 图片展示卡片创建时，在onAddForm()生命周期中使用首选项保存卡片ID至卡片ID列表及卡片当前状态。
 

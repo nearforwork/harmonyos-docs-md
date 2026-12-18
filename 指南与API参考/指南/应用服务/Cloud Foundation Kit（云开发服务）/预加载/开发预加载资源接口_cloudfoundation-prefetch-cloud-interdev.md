@@ -6,7 +6,7 @@
 
 开发者需要先按照云函数接口规范开发函数，然后在HarmonyOS 开发者中心创建函数，并可测试函数运行是否正常。流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/3CMlKzKdStG3QKXgKrVuiA/zh-cn_image_0000002834386065.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DF8BE1D230ECC39AB6A56A0D013F5EB63DB14A094CB5EAD04380B66293F021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/MlYuUsqbTXKgkmNnWsS9Fg/zh-cn_image_0000002810364846.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=579B5895A849D6C53112D7BBF0E59F75663AFEBFD9EA0B9A759F595D0BBFDBE3)
 
 1. [开发函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-develop-function-nodejs)：按照云函数接口规范开发函数。
 

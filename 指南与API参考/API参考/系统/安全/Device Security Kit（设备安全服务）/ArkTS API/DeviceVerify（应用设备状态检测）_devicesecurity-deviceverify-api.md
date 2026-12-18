@@ -45,7 +45,7 @@ getDeviceToken(): Promise<string>
 
 |错误码ID|错误信息|
 |:------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------|
-|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-deviceverify#section201-权限校验失败)|has no permission.|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-deviceverify#section201-权限校验失败)|Permission verification failed. The application does not have the permission required to call the API.|
 |[1003300005](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-deviceverify#section1003300005-内部异常)|internal error. Possible causes: 1. IPC communication failed; 2. Memory operation error; 3. Access device certificate failed.|
 |[1003300006](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-deviceverify#section1003300006-访问云端服务器异常)|access cloud server fail.|
 

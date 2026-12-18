@@ -216,11 +216,11 @@
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/b5ino4w9Q9-15h9wgnJ56w/zh-cn_image_0000002805984830.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B4431EECB08008BCF5EE164B4E534858F6325F1E2E7B423BFEA8C5C11B98D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/J2PDWTt-TyatAwFVYwpUzQ/zh-cn_image_0000002810363306.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF68262ADEDD86208B60EC3C285F794F6E9C27BF8C1ACA13E15122571AE5517)
 
 基于上面流程，下面的示例中以@Env使用SystemProperties.BREAK_POINT为例，各个组件中的初始化如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/uURN8kHXRYSYrohPrLDWsQ/zh-cn_image_0000002834464517.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=9697A03B4507311F58F56B0CE0D3BF03FBC3EBFE80C1AF886C76854608DFDCD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/jdgZfhPWRD6k5hzESCyzOg/zh-cn_image_0000002838523205.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=75BB0245E9ECF0BEADE33FFF4151A813AFCDAD6868B70AB294386492C7AF566F)
 
 1. Child1初始化@Env(SystemProperties.BREAK_POINT)：
    * 递归查找直到父组件为空：向上查找父组件Index，没有@Env对应的SystemProperties.BREAK_POINT实例。
@@ -730,7 +730,7 @@ struct SubWindow {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/BwMOvs9FRF2tNgkH6ohm3g/zh-cn_image_0000002806144766.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57EDA4810064E941B6B26D94F1450BB7CAE9A53EBB56ECF1CCAB089158F3A48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zDhgJivvR-iHa5uy9vsjEA/zh-cn_image_0000002810523302.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=010E49A9088BB50C61E8FEEB7C9F0EE7E9D3E716C0E0C1EB0582D3EC0DE04B13)
 
 可以使用lambda闭包函数将ComponentUnderBuilderNode中的@Env向下传递。通过这种方式ComponentUnderBuilderNode中的@Env可以收集到子组件Comp内组件的依赖，在切换窗口实例的时候触发Comp内组件的刷新。
 
@@ -770,7 +770,7 @@ struct Comp {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/k2Yp18pBQEmnkiCAVcx9qA/zh-cn_image_0000002834384525.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1172FADA9305AD418745216A844579041A185F470B694B715E907B3CD8E2911)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/DwfjUg7QSnKSKuSbmbVGIg/zh-cn_image_0000002838483233.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B82C522271B35287212410B86CED4DE1D3C524FD3F7FC8E4DB7D190006714FE)
 
 ### @Watch与@Monitor监听@Env装饰的变量
 
@@ -821,7 +821,7 @@ struct ChildV1 {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/deyy-s6mS4WVOyWu8-AvsQ/zh-cn_image_0000002805984832.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E681A18232ABF96CCE0A59089636BAFBA3EE54F2BF77232BE573A84CF5FF5F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/3HtEVYbiT3eoK8OQpztUWw/zh-cn_image_0000002810363308.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=197FB3D0C3ECEBCDBDD0611A0152FBBBDFC484B374E3421269E2EF72E641CDE7)
 
 在@ComponentV2中，可通过@Monitor监听@Env装饰变量的变化。需要注意的是，仅当@Env装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
@@ -875,5 +875,5 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/pLzIOUAISH2YcmyC0mw1OA/zh-cn_image_0000002834464519.png?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E98635C87E7F9A156DB39E5F74FC087A35416358F57443BC7ED7D2F4E14DBAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/-JsTAJOFTjmIgZy_du0C1A/zh-cn_image_0000002838523207.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43CE93E41E57AAEE4DE1A45F10A8A7FEAE436AEE60B50A550877BDF94B638C0)
 

@@ -2,7 +2,7 @@
 
 ## 概述
 
-本文适用于K歌应用的开发，针对市场上主流K歌应用的常见场景，介绍了如何基于[Interface (AudioCapturer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer)、[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)、[Interface (AudioLoopback)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback)、[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)、[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)开发一个K歌应用。本文指导开发者实现[原唱和伴奏同步播放](#section1431816338165)、[K歌录音采集](#section5737811161413)、[人声和伴奏混音合成](#section16271239854)、[K歌音频耳返](#section728015301074)、[K歌混响音效](#section4522123111718)、[K歌设备检测管理](#section123557411719)等K歌常见功能。
+本文适用于K歌应用的开发，针对市场上主流K歌应用的常见场景，介绍了如何基于[Interface (AudioCapturer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer)、[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)、[Interface (AudioLoopback)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback)、[Interface (AudioRoutingManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager)、[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)开发一个K歌应用。本文指导开发者实现[原唱和伴奏同步播放](#原唱和伴奏同步播放)、[K歌录音采集](#k歌录音采集)、[人声和伴奏混音合成](#人声和伴奏混音合成)、[K歌音频耳返](#k歌音频耳返)、[K歌混响音效](#k歌混响音效)、[K歌设备检测管理](#k歌设备检测管理)等K歌常见功能。
 
 ## 场景分析
 
@@ -12,7 +12,7 @@ K歌各功能的实现方式如下表所示：
 |:--------|:--------------------------------------------------------------------------------------------------------------------------------------------|
 |原唱和伴奏同步播放|[OH_AVPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-oh-avplayer)|
 |K歌录音采集|AudioCapturer|
-|人声和伴奏混音合成|Native PCM混音算法，参考[人声和伴奏混音合成](#section16271239854)|
+|人声和伴奏混音合成|Native PCM混音算法，参考[人声和伴奏混音合成](#人声和伴奏混音合成)|
 |K歌音频耳返|硬件耳返：AudioLoopback 软件耳返：AudioCapturer + AudioRenderer|
 |K歌混响音效|[AudioLoopbackReverbPreset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audioloopbackreverbpreset21)|
 |K歌设备检测管理|AudioRoutingManager|
@@ -23,7 +23,7 @@ K歌各功能的实现方式如下表所示：
 
 在K歌时，单击首页中的原唱和伴奏按钮，可以实时选择播放带人声的原版音乐或者播放纯伴奏音乐。单击首页面底部的音量按钮，弹出音量设置面板，通过设置伴奏音量可以调整播放器的音量。伴奏音量设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/1uZgAeyHQC-Na3x-UkqA2w/zh-cn_image_0000002835547679.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFD49F9131F5E2F4BE321064BC347E663DD89108D63619812B741A50BDB4AAD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AW9l70tfSCOj5681jwmluw/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A59CA48C822CF7B8ABD18A6BA402EB823BA82361BEB3081209077D9944432091)
 
 ### 实现原理
 
@@ -38,15 +38,15 @@ K歌各功能的实现方式如下表所示：
 
 1. 通过[OH_AVPlayer_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_create)创建原唱播放器和伴奏播放器。
 
-```cpp
+```CPP
 // Create players
 g_originalPlayer = OH_AVPlayer_Create();
 g_accompanimentPlayer = OH_AVPlayer_Create();
 ```
 
-2. 根据播放模式，通过[OH_AVPlayer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_setvolume)设置原唱播放器和伴奏播放器的音量。
+1. 根据播放模式，通过[OH_AVPlayer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_setvolume)设置原唱播放器和伴奏播放器的音量。
 
-```cpp
+```CPP
 if (g_playMode == PlayMode::ORIGINAL) {
     originalVolume = g_musicVolume;
     accompanimentVolume = 0.0f;
@@ -63,14 +63,14 @@ if (g_accompanimentPlayer) {
 }
 ```
 
-3. 通过[OH_AVPlayer_SetOnInfoCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_setoninfocallback)设置原唱播放器的消息回调监听函数，在回调函数中获取原唱播放器的当前播放位置。
+1. 通过[OH_AVPlayer_SetOnInfoCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_setoninfocallback)设置原唱播放器的消息回调监听函数，在回调函数中获取原唱播放器的当前播放位置。
 
-```cpp
+```CPP
 // Set original player callback
 OH_AVPlayer_SetOnInfoCallback(g_originalPlayer, OnOriginalInfo, nullptr);
 ```
 
-```cpp
+```CPP
 static void OnOriginalInfo([[maybe_unused]] OH_AVPlayer *player, AVPlayerOnInfoType type, OH_AVFormat *infoBody,
                            [[maybe_unused]] void *userData) {
     // ...
@@ -84,9 +84,9 @@ static void OnOriginalInfo([[maybe_unused]] OH_AVPlayer *player, AVPlayerOnInfoT
 }
 ```
 
-4. 通过[OH_AVPlayer_Seek()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_seek)设置两个播放器跳转到相同的播放位置。
+1. 通过[OH_AVPlayer_Seek()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avplayer-h#oh_avplayer_seek)设置两个播放器跳转到相同的播放位置。
 
-```cpp
+```CPP
 if (g_originalPlayer) {
     OH_AVPlayer_Seek(g_originalPlayer, position, AV_SEEK_PREVIOUS_SYNC);
 }
@@ -102,7 +102,7 @@ g_position = position;
 
 K歌过程中需要录制麦克风采集的音频数据，用于后续人声和伴奏的混音合成、耳返以及K歌文件的保存。单击首页面底部的录制按钮，开始录音采集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/m613PESnRX2DlOAPvwigww/zh-cn_image_0000002835547675.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05DEF08E60A7271098D8D4BBAEFE6A83C8B5DDCC09BAF4209597EC6367FD910 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/K-Tt0THxRze46mCMByfAag/zh-cn_image_0000002839126757.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B2BEEF354499FE8AF565BCF132EB99BAE5944D5C1D5C05B5831A30BBDD79CE9)
 
 ### 实现原理
 
@@ -119,7 +119,7 @@ K歌过程中需要录制麦克风采集的音频数据，用于后续人声和�
 
 1. 通过[audio.createAudioCapturer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiocapturer8)创建音频采集器。
 
-```typescript
+```TypeScript
 try {
   this.audioCapturer = await audio.createAudioCapturer({
     streamInfo: {
@@ -140,9 +140,9 @@ try {
 }
 ```
 
-2. 通过[on('readData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#onreaddata11)设置录音回调，将接收到的PCM音频数据保存到文件中。
+1. 通过[on('readData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#onreaddata11)设置录音回调，将接收到的PCM音频数据保存到文件中。
 
-```typescript
+```TypeScript
 this.audioCapturer.on('readData', (buffer: ArrayBuffer): void => {
   if (!this.isCapturing || !buffer) {
     return;
@@ -161,9 +161,9 @@ this.audioCapturer.on('readData', (buffer: ArrayBuffer): void => {
 });
 ```
 
-3. 通过[start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#start8)启动录音。
+1. 通过[start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#start8)启动录音。
 
-```typescript
+```TypeScript
 // Start AudioCapturer
 await this.audioCapturer.start();
 ```
@@ -174,11 +174,11 @@ await this.audioCapturer.start();
 
 录音后将人声和伴奏混音并合成一个文件，文件可以直接预览、导出或发布。单击首页面底部的音量按钮，弹出音量设置面板，打开混录模式，可以启用混音合成功能。混录模式设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/PHE_lnlgQCyX7dF9AGWPYA/zh-cn_image_0000002835387707.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC756170303542629FAD62AB4079CC1C950EF90F2A12BA1F7BE24748B81DE19 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/bBRQOzi9Ra6MgETEKQpQxQ/zh-cn_image_0000002811006862.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=988141AA1DC422A3DCF5D4D2C8E30A1D522ACCAF0687C9BCF04BBF8A7CD9F863)
 
 ### 实现原理
 
-提取[K歌录音采集](#section5737811161413)保存的人声PCM数据，然后与伴奏的PCM数据进行混合。混合时保持人声不变，按照伴奏的音量调整伴奏PCM数据。
+提取[K歌录音采集](#k歌录音采集)保存的人声PCM数据，然后与伴奏的PCM数据进行混合。混合时保持人声不变，按照伴奏的音量调整伴奏PCM数据。
 > 说明
 >
 > 混合公式为：PCM混音数据 = 人声PCM数据 + 伴奏PCM数据 x 伴奏音量。
@@ -187,7 +187,7 @@ await this.audioCapturer.start();
 
 1. 读取人声PCM数据。
 
-```cpp
+```CPP
 // Load voice pcm data
 bool LoadVoicePcm(char *voicePath, std::vector<uint8_t> &voicePcmData) {
     std::ifstream voiceFile(voicePath, std::ios::binary);
@@ -219,9 +219,9 @@ bool LoadVoicePcm(char *voicePath, std::vector<uint8_t> &voicePcmData) {
 }
 ```
 
-2. 读取伴奏PCM数据。
+1. 读取伴奏PCM数据。
 
-```cpp
+```CPP
 RawFile *rawFile = OH_ResourceManager_OpenRawFile(g_resourceManager, wavFileName.c_str());
 if (!rawFile) {
     OH_LOG_ERROR(LOG_APP, "%s not found in rawfile", wavFileName.c_str());
@@ -248,9 +248,9 @@ g_accompanimentPcmData.assign(wavData.begin() + WAV_HEADER_SIZE, wavData.end());
 g_accompanimentLoaded = true;
 ```
 
-3. 混合人声PCM数据和伴奏PCM数据。
+1. 混合人声PCM数据和伴奏PCM数据。
 
-```cpp
+```CPP
 // Simple mixing: voice + accompaniment * musicVolume
 // Assumes both are 16-bit PCM
 for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
@@ -285,7 +285,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 耳返是指通过耳机系统将音频实时传输到耳机中，让使用者能够听到自己的声音、伴奏或其它需要的信息。在K歌类应用中，将录制的人声和背景音乐实时传输到耳机中，使用户通过反馈即时调整，获得更好的使用体验。单击首页面底部的音量按钮，弹出音量设置面板，可以在耳返模式中设置硬件耳返、软件耳返，可以调节耳返音量。耳返设置如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/r_q6h-q_R4KXb5TFtZi-dA/zh-cn_image_0000002835547673.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A763D06FDC1F6CACB418F3472F4A9D2CBB8D3698CF8B626F6D05B260C82F5C6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/V2TGOOZrS-q_lf4ohhHpZg/zh-cn_image_0000002811166848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=287711C7032FF1DFBF75C6BC80AB5157904A7B8F36815389E90CC7E0C0A200AC)
 
 ### 实现原理
 
@@ -302,7 +302,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 * 通过[isAudioLoopbackSupported()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiostreammanager#isaudioloopbacksupported20)查询当前系统是否支持音频返听模式。若支持，则调用[audio.createAudioLoopback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudioloopback20)接口创建音频返听器。
 
-  ```typescript
+  ```TypeScript
   const mode: audio.AudioLoopbackMode = audio.AudioLoopbackMode.HARDWARE;
   const streamManager = this.audioManager.getStreamManager();
   if (!streamManager.isAudioLoopbackSupported(mode)) {
@@ -315,7 +315,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 * 通过[getStatus()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#getstatus20)获取音频返听状态，当返听状态为[AudioLoopbackStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audioloopbackstatus20).AVAILABLE_IDLE时，表示返听可用，此时可调用[enable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#enable20)方法传入参数true，开启音频返听。
 
-  ```typescript
+  ```TypeScript
   const status = await this.audioLoopback.getStatus();
   if (status === audio.AudioLoopbackStatus.AVAILABLE_RUNNING) {
     return { success: true };
@@ -331,7 +331,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 * 通过[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#setvolume20)调节音频返听音量。
 
-  ```typescript
+  ```TypeScript
   try {
     await this.audioLoopback.setVolume(volume);
   } catch (error) {
@@ -339,12 +339,13 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
   }
   ```
 
-2. 软件耳返。
+1. 软件耳返。
 
-* 根据[K歌录音采集](#section5737811161413)保存录制的音频数据用于耳返播放。
-* 通过[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建音频播放器，播放参数与[K歌录音采集](#section5737811161413)的录音参数相同。
+* 根据[K歌录音采集](#k歌录音采集)保存录制的音频数据用于耳返播放。
 
-  ```typescript
+* 通过[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建音频播放器，播放参数与[K歌录音采集](#k歌录音采集)的录音参数相同。
+
+  ```TypeScript
   this.audioRenderer = await audio.createAudioRenderer({
     streamInfo: {
       samplingRate: audio.AudioSamplingRate.SAMPLE_RATE_44100,
@@ -359,9 +360,9 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
   });
   ```
 
-* 通过[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)设置播放回调，将[K歌录音采集](#section5737811161413)录制的PCM音频数据写入到回调事件中。
+* 通过[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)设置播放回调，将[K歌录音采集](#k歌录音采集)录制的PCM音频数据写入到回调事件中。
 
-  ```typescript
+  ```TypeScript
   let bufferSize: number = this.recordedBytes;
   this.writeDataCallback = (buffer: ArrayBuffer): audio.AudioDataCallbackResult | void => {
     if (!this.rendererFile) {
@@ -393,14 +394,14 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 * 通过[start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#start8)启动播放。
 
-  ```typescript
+  ```TypeScript
   // Start audioRenderer
   await this.audioRenderer.start();
   ```
 
 * 通过[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)调节音频返听音量。
 
-  ```typescript
+  ```TypeScript
   try {
     await this.audioRenderer.setVolume(volume);
   } catch (error) {
@@ -414,7 +415,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 混响是K歌核心音频美化功能，通过模拟不同的环境效果，让声音更饱满通透。单击首页面底部的音效按钮，弹出音效设置面板，可以选择不同的混响音效。音效设置面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iOqw081HSRWkqMAkosAj1g/zh-cn_image_0000002835547681.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F9AB27CEA216535364FDEF8C4BC79E577924A224B69D97D8216E382FD204BCC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zTcgcnoPTnqZKqha6aK81w/zh-cn_image_0000002839206769.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1089E923CA0F7044E09C257940E9266488EE467CEF5ADED3726545A43B0B9D8)
 
 ### 实现原理
 
@@ -435,7 +436,7 @@ for (size_t i = 0; i < mixSize; i += DEFAULT_BITS_PER_SAMPLE / SIZE_8BITS) {
 
 通过[setReverbPreset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioloopback#setreverbpreset21)设置耳返的混响模式。
 
-```typescript
+```TypeScript
 setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
   if (!this.audioLoopback) {
     return;
@@ -462,7 +463,7 @@ setReverbEffect(preset: audio.AudioLoopbackReverbPreset): void {
 
 单击首页面底部的设备按钮，弹出设备面板，用于显示设备连接状态。设备面板如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uyBhQZ_OTvup0cLWj5ZVgw/zh-cn_image_0000002807107956.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA47AC6C66B86D62FD7A1DED64B800F6642A442943EC1EA7BD81A974EF6367A2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/C3eTILtGQWOZ61kPM5lS3Q/zh-cn_image_0000002811006864.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3919C1705A74B9E1F6B11F380BA3BED4E9A3D0CE5202C747F0A95AB97CAB5E)
 
 ### 实现原理
 
@@ -472,15 +473,15 @@ AudioRoutingManager提供管理全局音频设备的能力，包括查询设备�
 
 1. 创建AudioRoutingManager实例。
 
-```typescript
+```TypeScript
 // Get AudioRoutingManager
 this.audioManager = audio.getAudioManager();
 this.audioRoutingManager = this.audioManager.getRoutingManager();
 ```
 
-2. 通过[on('deviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#ondevicechange9)监听音频设备连接状态的变化。
+1. 通过[on('deviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#ondevicechange9)监听音频设备连接状态的变化。
 
-```typescript
+```TypeScript
 const listener = async (deviceChangeInfo: audio.DeviceChangeAction): Promise<void> => {
   Logger.info(TAG, '========== DEVICE CHANGE EVENT ==========');
   Logger.info(TAG, `Change type=${deviceChangeInfo.type}`);
@@ -509,9 +510,9 @@ this.deviceChangeListener = listener;
 this.audioRoutingManager?.on('deviceChange', audio.DeviceFlag.ALL_DEVICES_FLAG, listener);
 ```
 
-3. 通过[getDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevices9)获取音频设备列表，通过设备的[DeviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#devicetype)获取有线耳机和蓝牙耳机的状态，通过设备名称获取蓝牙耳机的名称。
+1. 通过[getDevices()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audioroutingmanager#getdevices9)获取音频设备列表，通过设备的[DeviceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#devicetype)获取有线耳机和蓝牙耳机的状态，通过设备名称获取蓝牙耳机的名称。
 
-```typescript
+```TypeScript
 const allDevices: audio.AudioDeviceDescriptors =
   await this.audioRoutingManager.getDevices(audio.DeviceFlag.ALL_DEVICES_FLAG);
 Logger.info(TAG, `getDevices returned, count=${allDevices.length}`);
@@ -539,7 +540,7 @@ for (let i = 0; i < allDevices.length; i++) {
 }
 ```
 
-```typescript
+```TypeScript
 isWiredHeadsetType(deviceType: number): boolean {
   return deviceType === audio.DeviceType.WIRED_HEADSET ||
     deviceType === audio.DeviceType.WIRED_HEADPHONES ||
@@ -547,15 +548,15 @@ isWiredHeadsetType(deviceType: number): boolean {
 }
 ```
 
-```typescript
+```TypeScript
 isBluetoothHeadsetType(deviceType: number): boolean {
   return deviceType === audio.DeviceType.BLUETOOTH_SCO || deviceType === audio.DeviceType.BLUETOOTH_A2DP;
 }
 ```
 
-4. 检测到有线耳机断开后，关闭耳返并提示用户。
+1. 检测到有线耳机断开后，关闭耳返并提示用户。
 
-```typescript
+```TypeScript
 // Handle wired headset disconnect
 if (previousWiredHeadset && !state.hasWiredHeadset && this.earMonitorEnabled) {
   this.setEarMonitorEnabled(false);

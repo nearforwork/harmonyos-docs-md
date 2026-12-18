@@ -109,13 +109,9 @@ export struct Tap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/_yUDFlKzQcuVm-lRoh_cfw/zh-cn_image_0000002834464901.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B59E00A313819C58EE7A76C25573C8B5F84A5469CE9F64FB3FFC197775B656)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/tAPX90a1S3W8_3wOotnZRA/zh-cn_image_0000002838523589.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=08912DFE0F9005ACAE5A8928F948403D4FD27E49557A435B9D7859DF9B94CE69)
 
 ## 长按手势（LongPressGesture）
-
-```ts
-LongPressGesture(value?:{fingers?:number, repeat?:boolean, duration?:number})
-```
 
 长按手势用于触发长按手势事件，参数定义参考[LongPressGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-longpressgesture)。
 
@@ -164,7 +160,7 @@ export struct LongPress {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/hkK8klH2SsaiyxqFcEVClA/zh-cn_image_0000002806145152.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46EC2D56D786CECCD294BA82F43C85B93B93F021E51B05D515C5D769BAC75E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/EzkY-V5oSz2S54LM96Tbmg/zh-cn_image_0000002810523688.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A5F7DC1CA068872A2940FB2D913C8AE611EECA1F7D3B7016AAC011A0E841B2)
 
 ## 滑动手势（PanGesture）
 
@@ -172,7 +168,7 @@ export struct LongPress {
 PanGesture(value?: { fingers?: number; direction?: PanDirection; distance?: number } | PanGestureOptions)
 ```
 
-滑动手势用于触发滑动手势事件，滑动达到最小滑动距离（默认值为5vp）时滑动手势识别成功，参数定义参考[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)。
+滑动手势用于触发滑动手势事件，滑动达到最小滑动距离（手写笔默认值：8vp，其余输入源默认值：5vp）时滑动手势识别成功，参数定义参考[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)。
 
 以下以实现一个简单的音量控制为例，可以通过滑动手势的回调函数处理多种不同的输入情况下的音量值增减的逻辑。
 
@@ -265,7 +261,7 @@ export struct VolumeControlDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YHNDpxhNSRyBfUHcO0xIMA/zh-cn_image_0000002834384909.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=0692A7C005B5C998A43FAD6A4079158A09F8095C0EDCFBD96B43EDCD6A0CAA38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cdivGs6cSfCOgFL02KtTHQ/zh-cn_image_0000002838483621.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AD98D68D569530B5C6F21F4AE62BBAC036E5DD71990FBDE886A709E0EEF45E6)
 > 说明
 >
 > * 大部分可滑动组件，如List、Grid、Scroll、Tab等组件是通过PanGesture实现滑动，在组件内部的子组件绑定[滑动手势（PanGesture）](#滑动手势pangesture)或者[快滑手势（SwipeGesture）](#快滑手势swipegesture)会导致手势竞争。
@@ -338,7 +334,7 @@ export struct Pinch {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LXTgbofORoaxel1xw8SoCg/zh-cn_image_0000002805985216.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B8D79F592CF93674B64CD933625F537AA72AE2DF9D265111FD7E2A5991F312)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/G2e2bYvaSm6Y2YMBsoBTng/zh-cn_image_0000002810363694.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AB5A121863AED1FC602A760CC7B6D4A10EB1C2ADCFBDF088D67C8CF36A1BFB)
 
 ## 旋转手势（RotationGesture）
 
@@ -403,7 +399,7 @@ export struct Rotation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oMZGBYaIRoiTkp1WJLUQ8Q/zh-cn_image_0000002834464903.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DEC53BB0BFDCD013DF6818241C9A56A2954724E54051B8568378A34527B794)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/WGxfppYcSvWlPhp5UjXqRA/zh-cn_image_0000002838523591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F113E34A3C8A257B05D33DB93478EC366A8A6997826A5761F2593925F90AB6)
 
 ## 快滑手势（SwipeGesture）
 
@@ -411,7 +407,7 @@ export struct Rotation {
 SwipeGesture(value?: { fingers?: number; direction?: SwipeDirection; speed?: number })
 ```
 
-快滑手势用于触发快滑事件，当滑动速度大于100vp/s时可以识别成功，参数定义参考[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-swipegesture)。
+快滑手势用于触发快滑事件，当滑动速度达到100vp/s时可以识别成功，参数定义参考[SwipeGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-swipegesture)。
 
 以在Column组件上绑定快滑手势实现组件的旋转为例：
 
@@ -460,7 +456,7 @@ export struct Swipe {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/oqWaMRQbQ5aotzPuNZ2zoQ/zh-cn_image_0000002806145154.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B3B81CEE27A9CB64C69773A8AE4C05154EB1A35FB3FEDD8E0C9700A22E5FE63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/58XcnN5fSo-IbYu-sK7nbg/zh-cn_image_0000002810523690.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9592C23C23B03A0FADF7F26EA764C1706DF032820ED4FFF1C9554E7B09052CA6)
 > 说明
 >
 > 当SwipeGesture和PanGesture同时绑定时，若二者是以默认方式或者互斥方式进行绑定时，会发生竞争。SwipeGesture的触发条件为滑动速度达到100vp/s，PanGesture的触发条件为滑动距离达到5vp，先达到触发条件的手势触发。可以通过修改SwipeGesture和PanGesture的参数以达到不同的效果。

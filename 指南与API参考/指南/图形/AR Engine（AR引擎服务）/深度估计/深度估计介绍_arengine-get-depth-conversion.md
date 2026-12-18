@@ -8,5 +8,5 @@ AR Engine支持持续输出周围环境相对终端设备的深度信息，利�
 
 **图1** 深度渲染示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/E7dtD3KJRgCZ80jWJQXCsQ/zh-cn_image_0000002834385787.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B156B56527C02722A249ADBA8410CB6156D053353BF356DFCF26EA24CEC2E404)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6ldh1hTDT_6HhxqOuc5P4w/zh-cn_image_0000002810364570.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=505D8D1FD488C1212C7110BDAA9768F27A36A89B6FCCD71EE65697C1A6C7CB6D)
 

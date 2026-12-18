@@ -68,7 +68,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
 
    具体可参考[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-sample-code-serverdemo-java)引入华为支付提供[Maven依赖（pay-java）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-server-connect#集成maven依赖)中SignStringUtil.java类的signString方法，排序拼接结果示例如下：
 
-   ```json
+   ```http
    "allocationType=DELAY_ORDER_ALLOCATION&callbackUrl=https://www.xxxxxx.com/hw/pay/callback&currency=CNY&mercNo=xxxxxx&mercOrderNo=xxxxxx&totalAmount=2&tradeSummary=杂志报刊"
    ```
 

@@ -4,7 +4,7 @@
 
 **图1** 适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XVS2IdXkTIOVqKbGGsa6Cw/zh-cn_image_0000002805985586.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=06DA601E84AD3F7589B5C25BD1FDABEDCF345FB8A972CE44EBE07EBB37A37529)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/D9wFwc2CTy6ty8ewcOTMhQ/zh-cn_image_0000002838523959.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B403823BCCC3B2562F19FF89ECAA93041D95FA6822178D7679C6E0BE7EC488AC)
 
 ## 适配准备阶段
 
@@ -21,7 +21,7 @@
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/fchu19atQx2WIi_tbUdY1w/zh-cn_image_0000002834465269.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C316CB793FE8DA4319C04C1C661282A13F7B552317C9C05206D63E02E1E9952)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/8S_RGLi2QoOF0c7RLfqf7Q/zh-cn_image_0000002810524058.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=98476BFE3E665AE7995B3309D3E95CE9964D3BE815A4F001A8858CADB9E94E49)
 
 备份恢复目录如下表中所示：
 

@@ -4,7 +4,7 @@
 
 位置感知推荐能力支持开发者云侧共享位置信息与关联推荐的内容，结合实时位置、设备状态与习惯标签完成系统智慧决策，在小艺建议智慧推荐更符合用户诉求的内容信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fVYEs3ZFQ5GXt4k1LwTKnw/zh-cn_image_0000002834386541.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BC50A754AE879F58CAF0EFB93702C8C09B6EDE827ABC57E05C207804875100)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/-REuRFaGRSe00S6_rr6rVQ/zh-cn_image_0000002810365318.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE43374EB3156633F5C5A11D53F66CC60D640AA3B8DE843587532107354CF26B)
 
 ## 开通近场服务权限
 
@@ -12,7 +12,7 @@
 
 ## 意图声明
 
-以"搜索旅游攻略"特性为例，开发者首先要注册"查看旅游攻略"（ViewTravelGuides），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+以"搜索旅游攻略"特性为例，开发者首先要注册"查看旅游攻略"（ViewTravelGuides），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 开发者需要编辑对应的意图配置insight_intent.json文件实现意图声明。insight_intent.json文件需要放置在任意一个module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。
 
@@ -28,8 +28,7 @@
       "intentName": "ViewTravelGuides",
       // 意图所属的垂域
       "domain": "TravelDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       "srcEntry": "./ets/entryability/InsightIntentExecutorImpl.ets",
@@ -87,7 +86,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         break;
     }
     const data: insightIntent.ExecuteResult = {
-      code: -1,
+      code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
       result: {
         message: 'unknown intent'
       }
@@ -109,7 +108,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
           const entityId: string = (typeof param.entityId === 'string') ? param.entityId : '';
           console.info(`Intent param, entityId: ${entityId}`);
           const data: insightIntent.ExecuteResult = {
-            code: 0,
+            code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute succeed'
             }
@@ -119,7 +118,7 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
         .catch((err: BusinessError) => {
           console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
           const data: insightIntent.ExecuteResult = {
-            code: -1,
+            code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
             result: {
               message: 'Intent execute failed'
             }

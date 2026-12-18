@@ -5287,10 +5287,10 @@ struct WebComponent {
 
 onMonitoredBlankScreen(callback: OnMonitorBlankScreenCallback)
 
-Web组件检测到白屏时会触发回调。
+Web组件监测到白屏并完成根因归因时会触发回调。
 > 说明
 >
-> * 需配合[enableBlankScreenMonitor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#enableblankscreenmonitor)使用。未开启白屏检测时，不会触发本回调。
+> * 需配合[enableBlankScreenMonitor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#enableblankscreenmonitor)使用。未开启白屏监控时，不会触发本回调。
 
 **起始版本：** 26.0.1
 
@@ -5302,7 +5302,7 @@ Web组件检测到白屏时会触发回调。
 
 |参数名|类型|必填|说明|
 |:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------|
-|callback|[OnMonitorBlankScreenCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-t#onmonitorblankscreencallback)|是|检测到白屏时触发。事件对象包含页面URL、白屏根因、归因详情等诊断信息。|
+|callback|[OnMonitorBlankScreenCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-t#onmonitorblankscreencallback)|是|监测到白屏时触发。事件对象包含页面URL、白屏根因、归因详情等诊断信息。|
 
 **示例：**
 

@@ -12,7 +12,7 @@
 
 单字图标([TextStyleMode.SINGLE_CHARACTER](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#textstylemode))：适用于需要节省空间的紧凑布局，常用于快速操作入口，建议仅在单个文字或字母的场景使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/xaRx7gzqR9WIVx3o2yxqNg/zh-cn_image_0000002834465383.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C8475E499E513833FAB23C79EFDFDCCCE0AD451EE4A80E468FBA85049944F00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/eUtOZJa8SgKE5GpVyVRcIA/zh-cn_image_0000002810524172.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2690E68B24DCF5E906BD8093293F3D34DFE0BCF76817D9DD117F78F1A3EE280)
 
 ## 开发步骤
 

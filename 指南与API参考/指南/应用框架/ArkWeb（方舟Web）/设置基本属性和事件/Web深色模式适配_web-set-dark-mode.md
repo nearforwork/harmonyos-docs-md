@@ -57,7 +57,7 @@ ArkWeb提供灵活控制Web组件深色模式的能力，支持独立于系统�
 
   **图1** color-scheme效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/-XXS-_hFRQ-lWZkKCBDxyw/zh-cn_image_0000002834385205.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF80DE02B92406E81C4C1F9458BB9244FDFAEEF969E4157622D5CA2E6732E51F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/a7W0qmGaQ5mqQvhweCLMRA/zh-cn_image_0000002810363992.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=02FCBB263FF300569F4AF7C8D2727086FF93BCC9B18D19C7EF1A650A499F4EDF)
 * prefers-color-scheme是CSS中的一个媒体查询功能，可以检测系统的主题颜色。网页开发者可以通过该特性，为不同的系统主题颜色定义不同的网页CSS样式，以适应用户的主题偏好。使用样例如下：
 
   ```html
@@ -92,7 +92,7 @@ ArkWeb提供灵活控制Web组件深色模式的能力，支持独立于系统�
 
   **图2** prefers-color-scheme效果图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Ze6jXoQjSjKLzKtO8BE-hw/zh-cn_image_0000002805985514.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56291DA65DA6022B77ED672577F9D90B886B5EEF26A793031F7ED86B5C6085B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/oW0ynnNmQ8qmP7OE1ve3fg/zh-cn_image_0000002838523889.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=40779D338605B07C0F0346FE3A786E7F50535D5E8DB849211D8B152E079E6D5B)
 
 ## Web深色模式设置
 
@@ -166,7 +166,7 @@ darkModePage.html页面在深色模式关闭、深色模式开启及强制深色
 
 **图3** Web深色模式和强制深色模式效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Mdl3LBMiTaKi4LzqlueQoA/zh-cn_image_0000002834465199.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC4523C02024AF7E56CE05CC804D56FADFE69E22911C5EAFF607EB5F696CDB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/2sJzQazITT-fWPsv7wpgRQ/zh-cn_image_0000002810523988.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A703DA056105263D0061DB28FE27341B2603AE649F0D9F40115C3E217FFF0D)
 
 ## Web组件背景色适配
 

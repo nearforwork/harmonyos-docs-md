@@ -18,7 +18,7 @@
 
 在HarmonyOS开发中，系统和用户授权的权限需要开发者完成以下准备操作：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/2ozNqUROQiesa3Cj3daD7w/zh-cn_image_0000002678026887.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A63CC0767391BE5192918D1649142AE7FE3C816060E1A8A03747C09346FE76 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/2ozNqUROQiesa3Cj3daD7w/zh-cn_image_0000002678026887.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA3E383579F83DBD50EBC1A3F52FA84D4AD00B35F84FC3EB38EE4668F9AC416 "点击放大")
 
 1. **权限声明** ：
 

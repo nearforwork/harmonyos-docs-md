@@ -6,7 +6,7 @@ Swiper组件，在滑动时手指抬起后，怎样监听到是要显示下一�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ATTpSx8vQ1yWJQkDFCzAxQ/zh-cn_image_0000002658808973.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD868472E65F725B177435DF87FC9B83C2400602A91B9B29F8EB0D28E54A2F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ATTpSx8vQ1yWJQkDFCzAxQ/zh-cn_image_0000002658808973.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=303D429182F2B7A62578732BA537F27CA85F6F54C9FBA544B06028F5D4CBF736 "点击放大")
 
 ## 背景知识
 

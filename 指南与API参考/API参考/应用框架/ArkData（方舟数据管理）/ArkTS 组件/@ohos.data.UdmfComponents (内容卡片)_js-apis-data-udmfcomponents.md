@@ -145,5 +145,5 @@ struct Index {
 
 本例效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/smAxxeyKQeaBhux4-8HdxA/zh-cn_image_0000002834466659.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061757Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD5D2B1255036B452B9D28173937106419C4F32DD8262520CDA4D047150028FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/tNKzx0E5R6yNHH0vIFObiw/zh-cn_image_0000002810525438.jpeg?HW-CC-KV=V1&HW-CC-Date=20261217T121214Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC54ECDF54AFBD40942EEC167273958F16E779F0FD4E7E5898B369630B1D3E8)
 

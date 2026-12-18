@@ -893,9 +893,9 @@ SSL对象为空。
 
 **可能原因**
 
-1. [TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法未调用。
+1. [TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法未调用。
 
-2. [TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法执行失败。
+2. [TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法执行失败。
 
 3. SSL连接未成功建立。
 
@@ -903,7 +903,7 @@ SSL对象为空。
 
 **处理步骤**
 
-1. 确保在调用其他方法前先成功调用[TLSSocket.connect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法。
+1. 确保在调用其他方法前先成功调用[TLSSocket.connect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-socket#connect9)方法。
 
 2. 检查connect方法的执行结果，确认连接已成功建立。
 

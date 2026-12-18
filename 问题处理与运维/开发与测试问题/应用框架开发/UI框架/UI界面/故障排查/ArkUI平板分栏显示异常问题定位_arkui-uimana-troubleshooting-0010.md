@@ -8,7 +8,7 @@
 
 使用UIView查看页面组件布局，发现当前页面未采用Navigation组件实现路由控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/j4GmKGhUShin_idiIk1Weg/zh-cn_image_0000002771832192.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B972F056DE6735FBF7F72C6F4CEFDECCE2B592B7DC0D49DE5379B7EE18FB72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/j4GmKGhUShin_idiIk1Weg/zh-cn_image_0000002771832192.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=535AB97D111D0BEAE069729F70C9B45064DF3046E7929A58022EDD1507BB4E34 "点击放大")
 
 ## 分析结论
 

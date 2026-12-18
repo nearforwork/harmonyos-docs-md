@@ -908,7 +908,7 @@ struct WebPage {
         .backgroundColor(Color.Transparent)
         .onProgressChange((event) => {
           hilog.info(this.domainId, this.logTag,
-            'onProgressChange: ', (event ? event.newProgress : -1));
+            'onProgressChange: %{public}d', (event ? event.newProgress : -1));
           this.progress = event ? event.newProgress : 0;
         })
         .darkMode(WebDarkMode.Auto)

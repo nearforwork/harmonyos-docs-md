@@ -11,7 +11,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-11-30 18:35:54"
+updateTime: "2026-12-18 10:52:25"
 ---
 
 # 接口
@@ -488,7 +488,7 @@ console.info(`${strContainer.getValue()}`); // 'Hello'
 
 ### 接口作为类的类型约束
 
-接口可用作泛型参数的约束（如<T extends Comparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
+接口可用作类型参数的约束（如<T extends EquatableComparable<T>>），限制类型参数必须实现指定接口，从而在泛型代码中安全调用接口成员。
 
 ```TypeScript
 interface EquatableComparable<T> {

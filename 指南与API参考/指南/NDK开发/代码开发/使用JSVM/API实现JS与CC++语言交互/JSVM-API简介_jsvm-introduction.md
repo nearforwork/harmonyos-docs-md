@@ -19,7 +19,7 @@ HarmonyOS JSVM-API是并发不安全接口，开发者需保障JSVM-API的并发
 
 **图1** JSVM-API的组成架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/9nvy5Os3Qf-GKUCek3nEpA/zh-cn_image_0000002805986922.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F77099D366C2CA88714287AE038F0FA5D869810993D8970164C97BF1F1BCD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/I7Wxs3rBRTuQX_xVRyX_FQ/zh-cn_image_0000002838525287.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F170939B1ED8CACA57D5FDC88D4366154A33952272AD614D94BC5281FE5D66)
 
 * Native Module：开发者使用JSVM-API开发的模块，用于在Native侧使用。
 
@@ -53,7 +53,7 @@ HarmonyOS JSVM-API是并发不安全接口，开发者需保障JSVM-API的并发
 
 **图2** JSVM-API的关键交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1DSJSVR5SfendA3-cN1NDg/zh-cn_image_0000002834466605.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2E9E8A60FC3671E76981C984174B35AD268C6CF6069D146EE247CF3A75503F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/2EfFs8k-SpO1rxMJpD4BqA/zh-cn_image_0000002810525384.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFCDF18766134566BE8B518ED8264B6CACE9B2146D4632D70F4DCB2396B2C816)
 
 JSVM-API与Native模块之间的交互流程主要分为以下两步：
 

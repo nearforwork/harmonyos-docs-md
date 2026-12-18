@@ -21,7 +21,7 @@
 
 手势拖拽（手指/手写笔）触发拖拽流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/oiZsmanWRiiAXRi9KK5MQg/zh-cn_image_0000002834464909.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8E488B1EEF21BE8F6B088E1A0C33BF98D25BF62F96DBABB55530688EFF021F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/E933KuZ0SFqMgnN6Mzkjyw/zh-cn_image_0000002838523597.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4B1B55D6970F8C6B33A219EBA5DBF8FB8D728F48C3F966279689629076E3D41)
 
 ### ​鼠标拖拽
 
@@ -32,14 +32,14 @@
 当前不仅支持应用内部的拖拽，还支持跨应用的拖拽操作。为了帮助开发者更好地感知拖拽状态并调整系统默认的拖拽行为，ArkUI提供了多个回调事件，具体详情如下：
 
 |**回调事件**|**说明**|
-|:-------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[onDragStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragstart)|拖出的组件产生拖出动作时，该回调触发。 该回调可以感知拖拽行为的发起，开发者可以在onDragStart方法中设置拖拽过程中传递的数据，并自定义拖拽的背板图像。建议开发者采用[DragItemInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#dragiteminfo)中的pixelMap字段来返回背板图像，避免使用[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#custombuilder8)，因为后者可能会带来额外的性能开销。|
 |[onDragEnter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragenter)|当拖拽操作的拖拽点进入组件的范围时，如果该组件监听了[onDrop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondrop)事件，此回调将会被触发。|
 |[onDragMove](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragmove)|当拖拽点在组件范围内移动时，如果该组件监听了onDrop事件，此回调将会被触发。 在这一过程中，可以通过调用[DragEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#dragevent7)中的setResult方法来影响系统在部分场景下的外观表现： 1. 设置DragResult.DROP_ENABLED，组件允许落入。 2. 设置DragResult.DROP_DISABLED，组件不允许落入。|
 |[onDragLeave](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragleave)|当拖拽点移出组件范围时，如果该组件监听了onDrop事件，此回调将会被触发。 在以下两种情况下，系统默认不会触发onDragLeave事件： 1. 父组件移动到子组件。 2. 目标组件与当前组件布局有重叠。 API version 12开始可通过[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[setDragEventStrictReportingEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-dragcontroller#setdrageventstrictreportingenabled12)方法严格触发onDragLeave事件。|
 |[onDrop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondrop)|当用户在组件范围内释放拖拽操作时，此回调会被触发。开发者需在此回调中通过DragEvent的setResult方法来设置拖拽结果，否则在拖出方组件的onDragEnd方法中，通过getResult方法获取的将只是默认的处理结果DragResult.DRAG_FAILED。 此回调是开发者干预系统默认拖入处理行为的关键点，系统会优先执行开发者定义的onDrop回调。通过在onDrop回调中调用setResult方法，开发者可以告知系统如何处理被拖拽的数据。 1. 设置 DragResult.DRAG_SUCCESSFUL，数据完全由开发者自己处理，系统不进行处理。 2. 设置DragResult.DRAG_FAILED，数据不再由系统继续处理。 3. 设置DragResult.DRAG_CANCELED，系统也不需要进行数据处理。 4. 设置DragResult.DROP_ENABLED或DragResult.DROP_DISABLED会被忽略，等同于设置DragResult.DRAG_SUCCESSFUL。|
 |[onDragEnd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragend10)|当用户释放拖拽时，拖拽活动终止，发起拖出动作的组件将触发该回调函数。|
-|[onPreDrag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#onpredrag12)|当触发拖拽事件的不同阶段时，绑定此事件的组件会触发该回调函数。 开发者可利用此方法，在拖拽开始前的不同阶段，根据[PreDragStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#predragstatus12枚举说明)枚举准备相应数据。 1. ACTION_DETECTING_STATUS：拖拽手势启动阶段。按下50ms时触发。 2. READY_TO_TRIGGER_DRAG_ACTION：拖拽准备完成，可发起拖拽阶段。按下500ms时触发。 3. PREVIEW_LIFT_STARTED：拖拽浮起动效发起阶段。按下800ms时触发。 4. PREVIEW_LIFT_FINISHED：拖拽浮起动效结束阶段。浮起动效完全结束时触发。 5. PREVIEW_LANDING_STARTED：拖拽落回动效发起阶段。落回动效发起时触发。 6. PREVIEW_LANDING_FINISHED：拖拽落回动效结束阶段。落回动效结束时触发。 7. ACTION_CANCELED_BEFORE_DRAG：拖拽浮起落位动效中断。已满足READY_TO_TRIGGER_DRAG_ACTION状态后，未达到动效阶段，手指抬起时触发。 8. PREPARING_FOR_DRAG_DETECTION^18+^：拖拽准备阶段，正在为拖拽检测做准备。按下350ms时触发。|
+|[onPreDrag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#onpredrag12)|当触发拖拽事件的不同阶段时，绑定此事件的组件会触发该回调函数。 开发者可利用此方法，在拖拽开始前的不同阶段，根据[PreDragStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#predragstatus12枚举说明)枚举准备相应数据。 1. ACTION_DETECTING_STATUS：拖拽手势启动阶段。按下50ms时触发。 2. READY_TO_TRIGGER_DRAG_ACTION：拖拽准备完成，可发起拖拽阶段。按下500ms时触发。 3. PREVIEW_LIFT_STARTED：拖拽浮起动效发起阶段。按下800ms时触发。 4. PREVIEW_LIFT_FINISHED：拖拽浮起动效结束阶段。浮起动效完全结束时触发。 5. PREVIEW_LANDING_STARTED：拖拽落回动效发起阶段。落回动效发起时触发。 6. PREVIEW_LANDING_FINISHED：拖拽落回动效结束阶段。落回动效结束时触发。 7. ACTION_CANCELED_BEFORE_DRAG：拖拽浮起落位动效中断。已满足READY_TO_TRIGGER_DRAG_ACTION状态后，未达到动效阶段，手指抬起时触发。 8. PREPARING_FOR_DRAG_DETECTION^18+^：拖拽准备阶段，该阶段正在为拖拽检测做准备。按下350ms时触发。|
 |[onDragSpringLoading](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragspringloading20)|当拖拽对象悬停在绑定此事件的组件上时，触发回调通知。此时只有一个目标可以成为响应方，并且子组件始终具有更高的响应优先级。 开发者可以通过[SpringLoadingContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-dragcontroller#springloadingcontext20)配置回调的上下文信息，包括当前悬停检测的状态、一次悬停检测中的回调通知次数、拖拽信息和配置信息等。 从API version 20开始，支持调用该接口。|
 
 ## 拖拽事件
@@ -64,17 +64,22 @@
 |getDragSource|支持|支持|支持|支持|支持|支持|
 |isRemote|支持|支持|支持|支持|支持|支持|
 |getGlobalDisplayX/Y|支持|支持|支持|支持|支持|---|
-|behavior|---|---|---|---|---|支持|
 
 [DragEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#dragevent7)支持相关set方法向系统传递信息，这些信息部分会影响系统对UI或数据的处理方式。下表列出了set方法应该在回调的哪个阶段执行才会被系统接收并处理。
 
 |回调事件|onDragStart|onDragEnter|onDragMove|onDragLeave|onDrop|
-|:---------------------|:-----------------------------|:---------------------|:---------------------|:---------------------|:--------------------|
-|useCustomDropAnimation|---|---|---|---|支持|
+|:----------------|:-----------------------------|:---------------------|:---------------------|:---------------------|:--------------------|
 |setData|支持|---|---|---|---|
 |setResult|支持，可通过set failed或cancel来阻止拖拽发起|支持，不作为最终结果传递给onDragEnd|支持，不作为最终结果传递给onDragEnd|支持，不作为最终结果传递给onDragEnd|支持，作为最终结果传递给onDragEnd|
 |setDataLoadParams|支持|---|---|---|---|
-|behavior|---|支持|支持|支持|支持|
+
+除上述方法外，[DragEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#dragevent7)还提供了以下属性。下表列出了这些属性在相应拖拽回调中设置或读取时是否生效。
+
+|属性|onDragStart|onDragEnter|onDragMove|onDragLeave|onDrop|onDragEnd|
+|:-------------------------|:----------|:----------|:---------|:----------|:-----|:--------|
+|useCustomDropAnimation|---|---|---|---|设置生效|---|
+|autoHideComponentUniqueIds|设置生效|---|---|---|---|---|
+|dragBehavior|---|设置生效|设置生效|设置生效|设置生效|读取有效|
 
 ## 拖拽背板图
 
@@ -82,7 +87,7 @@
 
 拖拽背板图当前支持设置透明度、圆角、阴影和模糊，具体用法见[拖拽控制](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-drop)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZHYHPvYFT6ONxITYRyIItQ/zh-cn_image_0000002806145160.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=6017E9FA348355790491494603B73B6E6A144C8091AF68E2369262D85BDBB7B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/7QoTMDdBQTq2VRcSITZTWg/zh-cn_image_0000002810523696.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE84B0CF86DDB731AD52C862DDF9F02B2235A05AD1915E20DA864C970EA16190)
 
 **约束限制：**
 
@@ -463,7 +468,7 @@ export struct DefaultDrag {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/7GDFNLx3RgiYrRrHD3kl0Q/zh-cn_image_0000002834384917.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BCA6324C275FA3B7564AE6C2A4A5F420A37495FCD2353FA3FE58400EBFAA76E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/9HEWkxVKTy-c9aj0j2DbEQ/zh-cn_image_0000002838483629.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B63250EDBE02618D38E2ADE94B4F54E4B8A6F7081021428BD812D292D13E76D9)
 
 ### 多选拖拽适配
 
@@ -751,7 +756,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/d6DVgAcTRDqVSOvP37SC1g/zh-cn_image_0000002805985224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED57AFC1656179EAE4B951D2568E8748AF8B13766D3B771C7F008DFDEA2AFB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/NSEPmY1BT3ur5LGxgHIZbg/zh-cn_image_0000002810363702.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=071C708EF7CD319740933F04F45E9DCDCC0F452F65481697F69BC9A6634C286B)
 
 ### 适配自定义落位动效
 
@@ -905,7 +910,7 @@ export struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AgnaRQdOQ1eSlAfByAdjwA/zh-cn_image_0000002834464911.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AEEE0A0B6A355D1FABA68B48EC94B7AF38FBF6097154B6F328474F9AE1E27F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/BRiWJMyGRnS0hrV5JNSqAg/zh-cn_image_0000002838523599.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=375CB10EC28CDA23B1D15C1F875751E1F1259A99189919F196B22426BCF3FC01)
 
 ### 处理大批量数据
 
@@ -963,11 +968,11 @@ export struct DropAnimationExample {
    .onClick(() => {
      this.isSelectedGrid[idx] = !this.isSelectedGrid[idx];
      if (this.isSelectedGrid[idx]) {
-       let data: UDC.Image = new UDC.Image();
+       let data: unifiedDataChannel.Image = new unifiedDataChannel.Image();
        // '/resource/image.jpeg'需要替换为开发者所需的图像资源文件
        data.uri = '/resource/image.jpeg';
        if (!this.unifiedData) {
-         this.unifiedData = new UDC.UnifiedData(data);
+         this.unifiedData = new unifiedDataChannel.UnifiedData(data);
        }
        this.unifiedData.addRecord(data);
        this.numberBadge++;
@@ -983,11 +988,11 @@ export struct DropAnimationExample {
        this.numberBadge--;
        for (let i = 0; i < this.isSelectedGrid.length; i++) {
          if (this.isSelectedGrid[i] === true) {
-           let data: UDC.Image = new UDC.Image();
+           let data: unifiedDataChannel.Image = new unifiedDataChannel.Image();
            // '/resource/image.jpeg'需要替换为开发者所需的图像资源文件
            data.uri = '/resource/image.jpeg';
            if (!this.unifiedData) {
-             this.unifiedData = new UDC.UnifiedData(data);
+             this.unifiedData = new unifiedDataChannel.UnifiedData(data);
            }
            this.unifiedData.addRecord(data);
          }
@@ -1029,7 +1034,7 @@ export struct DropAnimationExample {
 
 ```TypeScript
 import { image } from '@kit.ImageKit';
-import { unifiedDataChannel as UDC } from '@kit.ArkData';
+import { unifiedDataChannel } from '@kit.ArkData';
 import { dragController } from '@kit.ArkUI';
 
 @Entry
@@ -1093,11 +1098,11 @@ struct GridEts {
             if (this.isSelectedGrid[i] === false) {
               this.numberBadge++;
               this.isSelectedGrid[i] = true;
-              let data: UDC.Image = new UDC.Image();
+              let data: unifiedDataChannel.Image = new unifiedDataChannel.Image();
               // '/resource/image.jpeg'需要替换为开发者所需的图像资源文件
               data.uri = '/resource/image.jpeg';
               if (!this.unifiedData) {
-                this.unifiedData = new UDC.UnifiedData(data);
+                this.unifiedData = new unifiedDataChannel.UnifiedData(data);
               }
               this.unifiedData.addRecord(data);
               let gridItemName = 'grid' + i;
@@ -1134,11 +1139,11 @@ struct GridEts {
           .onClick(() => {
             this.isSelectedGrid[idx] = !this.isSelectedGrid[idx];
             if (this.isSelectedGrid[idx]) {
-              let data: UDC.Image = new UDC.Image();
+              let data: unifiedDataChannel.Image = new unifiedDataChannel.Image();
               // '/resource/image.jpeg'需要替换为开发者所需的图像资源文件
               data.uri = '/resource/image.jpeg';
               if (!this.unifiedData) {
-                this.unifiedData = new UDC.UnifiedData(data);
+                this.unifiedData = new unifiedDataChannel.UnifiedData(data);
               }
               this.unifiedData.addRecord(data);
               this.numberBadge++;
@@ -1154,11 +1159,11 @@ struct GridEts {
               this.numberBadge--;
               for (let i = 0; i < this.isSelectedGrid.length; i++) {
                 if (this.isSelectedGrid[i] === true) {
-                  let data: UDC.Image = new UDC.Image();
+                  let data: unifiedDataChannel.Image = new unifiedDataChannel.Image();
                   // '/resource/image.jpeg'需要替换为开发者所需的图像资源文件
                   data.uri = '/resource/image.jpeg';
                   if (!this.unifiedData) {
-                    this.unifiedData = new UDC.UnifiedData(data);
+                    this.unifiedData = new unifiedDataChannel.UnifiedData(data);
                   }
                   this.unifiedData.addRecord(data);
                 }
@@ -1203,7 +1208,7 @@ struct GridEts {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/62QTy1IBSAOBLTD_t5dpTw/zh-cn_image_0000002806145162.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFADF3AA30688F53E1757CF38C7849B3796D726C29DDC8A2A30E97509312D6E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/MQXh5WmyRkqyPXDqCeVzQg/zh-cn_image_0000002810523698.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5739DB14DA5EF567CFBEA4FB6DCAA509D480CD69007C641CB0EAEE47E84A10C5)
 
 ## 支持悬停检测
 
@@ -1218,7 +1223,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 除了实现视图切换跳转功能，该能力也可用于特定视图的激活。例如，在用户将一段文本拖拽至按钮上停留后，可激活一个文本输入框。用户随后可将所拖拽文本移动至该输入框上方释放，触发搜索结果展示，实现单手高效完成整个操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/0Z7Aztk9SN6LUO8JXHlJbA/zh-cn_image_0000002834384919.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DCA6E75A08D0500F338B3ED81ED7D4142BCED624DE8466863A48246304E8AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gw6eNioLTYOCMenVPelvQA/zh-cn_image_0000002838483631.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B273EEAE3E7D5294FCE27BE7AF5CB9809CD990408A9EF3A65D463F5A3E93988)
 
 ### 触发原理
 
@@ -1226,7 +1231,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 Spring Loading的整个过程包含三个阶段：悬停检测 -> 回调通知 -> 结束。在结束之前，如果用户重新开始移动，会自动中断Spring Loading，并通知应用取消。如果在悬停检测期间移动，且尚未进入Spring Loading状态，则不会触发取消通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/hFqA9dXQSNOVbgwRmyGzcQ/zh-cn_image_0000002805985226.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E28C9C612B9F8F620CCE052F2F5A091A2B5729DAA8F63810BDC16E6CCD1BDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/AdJC-pXkRTCavVPpI46Vqw/zh-cn_image_0000002810363704.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA080DB73A99DCD9999BBDA1C9104CAE43CB9DBB47E036298B1BA64F08F248AF)
 
 应用通过回调接收当前的状态，动态改变UI显示，从而达到用户提醒的效果。
 
@@ -1561,7 +1566,7 @@ export struct SpringLoadingPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/49LvkHAQSM-FgwlAbq2OEQ/zh-cn_image_0000002834464913.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2317AEAEC1E81F61D2EBE496894CC5AF5C0D4E3B7584A4EA85B26C83B002700D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/x6-2mNzATxm_sgTV6mut8Q/zh-cn_image_0000002838523601.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=6492E2D04196CBF33A5F29BF894BE2B48A101256D91F307A5FDB102FDB62B7EF)
 
 ## 示例代码
 

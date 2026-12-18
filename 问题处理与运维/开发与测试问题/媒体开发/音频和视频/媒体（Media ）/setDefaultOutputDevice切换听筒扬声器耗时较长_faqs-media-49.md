@@ -25,7 +25,7 @@ AudioRenderer的[setDefaultOutputDevice](https://developer.huawei.com/consumer/c
   I C02B89/audio_server/AudioRenderSink: [SetSinkMuteForSwitchDevice]set voip mute 0 // 取消静音操作
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/fDTKZaHgSoSA8J2RwhgX-Q/zh-cn_image_0000002658792059.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EB1097C532380CE169940366EF9C75A6624D6278A9EEC826CD28920ACAC055 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/fDTKZaHgSoSA8J2RwhgX-Q/zh-cn_image_0000002658792059.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=F168402FAB178716A2D97C426DE27B941F2D25A4E8A070CE2605A997B5B07176 "点击放大")
 
 ## 分析结论
 

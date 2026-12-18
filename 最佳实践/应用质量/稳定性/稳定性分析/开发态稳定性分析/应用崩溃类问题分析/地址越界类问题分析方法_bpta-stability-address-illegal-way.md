@@ -16,11 +16,11 @@
 
 如下，由于地址越界问题在应用的故障现象通常为崩溃闪退（Crash），且Crash的栈可能不是第一现场，而是受害者的栈，因此这类问题分析难度较高，且经常依赖于天网版本复现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/BO4qf_OhTteteCjF6iJ_qQ/zh-cn_image_0000002807502664.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5207D8360D05D90875A279004CE21C0B65649B0BC6E1F671EA9A67ACDE9A5273)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/R9jW2NSET0SH8kKYp-hbOg/zh-cn_image_0000002838551515.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=25443F6694F5C3ADA6FB6B4E644466963194C23BCEDBD1987A741A18F1ACE9BF)
 
 以下为踩内存问题的通用分析流程，力求提升踩内存问题检测和定位效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GmTdPrR3QqWlBPRkzeYe3A/zh-cn_image_0000002807782656.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=05BFE11BEA42211F47EF1788352215992A291C2CAAEA76E8D2635A62C4DC129D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/GYJ-OxdsSbehFDnKaP0Icw/zh-cn_image_0000002810551596.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E306FD36AFF3ED973AFB126265239B3255FC7BAF9898C7005F23171856571C)
 
 **第一步：问题类型分析**
 
@@ -56,7 +56,7 @@
 
    如下图所示，IDA（反汇编工具）展示了一个典型的函数指针数组操作，w8是数组下标，从1开始，x9是reference解引用出来的，如果blr x8这条挂了，说明x9[x8]上面的值是坏的，而如果是ldr x8, [x9,x8,LSL#3]这条挂了，说明x9[x8]这个地址是无效的。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vV7q0T4mRSu3RhuJiZU3xA/zh-cn_image_0000002835662657.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBCFCC7439A274FFB96A1CB155157230EED546DFA6CB24292528FDE414820920)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/q8Ngdva9QjuTBPt1Ik1Lug/zh-cn_image_0000002810551598.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BD5BD7C3A7D24CE92304FD867A51D1E6E79EA8AF4E769A6C259F43CF88DC683)
 
 **找出现问题的内存大小**
 
@@ -64,7 +64,7 @@
 
 以native内存分配器jemalloc为例，内存统计布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/IOH2oc7yRA-GUNJpIhq4nw/zh-cn_image_0000002835942659.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=31037858375B1A054C0A2B651EEF974FD08A7CD795A178949B226E854BFE4DB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/k63NNyDlTU6e2NBRkHaIKA/zh-cn_image_0000002838671529.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A184D6160847F795304E4550D678BC472C09E212692A9A63F2EEA799ABF13ABC)
 
 假设踩内存大小为32，查看上图右边红框标记出来的地方表示128个32字节的内存会挤在1个page上，刚好是32*128=4096字节。同样，下面80字节的内存块，每256个都挤在5个page上，80*256=20480=4096*5。17-32字节的内存分配，都会从这个32档位sizeclass的内存页上去分配，也就是说，如果发生overflow，凶手前后多半也是32字节的，因此受害者是32字节的，如果发生uaf（use-after-free），那么free的内存会被另一个17-32字节的申请者拿走，这个申请者就成为了受害者。
 
@@ -183,5 +183,5 @@ SUMMARY: HWAddressSanitizer: tag-mismatch (/data/local/tmp/test.out+0x1ad0)
 
 对应的日志结构如下，以#0栈为例，可使用CppCrash类问题分析方法章节[步骤四：基于崩溃栈定位行号](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-cpp-way#section14952241528)中介绍的反编译工具llvm-addr2line，输入地址的偏移0x1ad0，即可解析出对应的源代码行号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IpMVw2OER8KOB8xDmig34A/zh-cn_image_0000002807502666.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD5A74554929A2973F5145E4C046A5010659CE5CC30C81BCE43434E7E0F2D796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/peSDp9WcTLqaR3OdIFfttw/zh-cn_image_0000002838671531.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74AB08EBB3C19D9AF31A9C97F942D2598641D892BE169F0B96AC5BE497BA3CC)
 

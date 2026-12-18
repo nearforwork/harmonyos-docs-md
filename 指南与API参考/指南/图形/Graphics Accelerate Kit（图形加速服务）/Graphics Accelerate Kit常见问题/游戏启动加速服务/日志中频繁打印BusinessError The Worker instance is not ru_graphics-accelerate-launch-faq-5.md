@@ -8,7 +8,7 @@
 TuanjieMainWorker Error TypeError: undefined is not callable entry|entry|1.0.0|src/main/ets/workers/TuanjieMainWorkerHandler.ts
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/XvbYtBWHRU6NRkSV5iiZdg/zh-cn_image_0000002834385917.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=F94678E47FAB5E3AC0B43DDD5875C493A2422B3E85F7CA8AD1E8A5D3A2E17464)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/J7EMwHlzSYiJHUmC--4f2Q/zh-cn_image_0000002810364700.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F6E5514AC83E2757AE128377DFECB1D372CB23ECAB196EEA059B019FDC94AC)
 
 根据worker.onerror日志排查，确认是否同时存在以下情况：
 

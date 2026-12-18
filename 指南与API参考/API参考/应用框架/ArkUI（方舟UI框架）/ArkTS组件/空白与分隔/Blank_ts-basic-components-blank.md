@@ -100,11 +100,11 @@ struct BlankExample {
 
 竖屏状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/yIbcmkTOR8ONlBPS6QbS4w/zh-cn_image_0000002805987590.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D31DB83236ACBB27817C379819AC6E4F9AA23C12A12BE1C116F81ED072FF8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/lUJvG1jNSsmd4pKzMjMHJQ/zh-cn_image_0000002838525951.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=201D707489C4E58E244B0920B60C6281D197F65FFD2C3D88134E89CB38D18ED1)
 
 横屏状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Qao1DvZ_QKCPAm4OYna_Tw/zh-cn_image_0000002834467279.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD1A116B390CB8AA8BFCEFB4F193528D2D95AF58B5B2C2BD88E44A9882F7CDB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/6o7O9h6yTZ-7N3C36xflVQ/zh-cn_image_0000002810526048.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE25A9D9ED2AC1BCA27ED985BDD1A5A58BA2FE392A1CF3C49275C6030C77052)
 
 ### 示例2（填充固定宽度）
 
@@ -140,5 +140,5 @@ struct BlankExample {
 
 Blank父组件未设置宽度时，子组件间无空白填充，使用min参数设置填充尺寸
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/g_PWSWkJQPGsWZm6bvG85Q/zh-cn_image_0000002806147524.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98E781A949C7A4572A5A953D947CE7DF904668D5BABE44B5FCD02EBC4BD72D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Tm_V-1NVSiSFdGnwmZGgSw/zh-cn_image_0000002838485981.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=35475EBE5491D96A3B5E6E705E917ED8E01C43EFA15C85DCCA4C697D5962C6BD)
 

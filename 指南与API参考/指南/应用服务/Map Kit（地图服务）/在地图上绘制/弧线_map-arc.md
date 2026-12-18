@@ -6,7 +6,7 @@
 
 弧线主要用于展示飞机、轮船等出行路线，直观呈现弧形轨迹，同时可在交叉路口等位置指示转向方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/rGMJEBw6SeCa_ukSWHGzng/zh-cn_image_0000002805986554.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDB82DE6F58E59FE60F513264FB7371603475DE2EB93E38757F5AA67121E41A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/7FYToT9bRSeQ3sPkx4sHYw/zh-cn_image_0000002838524921.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30B76904D0FD5C0AFB3683B2F1C578804D01C2426984B2EF0D394B408B0B8C4 "单击放大")
 
 ## 接口说明
 
@@ -108,5 +108,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vLjRJCZ8RGKVeDmN8gWsdA/zh-cn_image_0000002834466237.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E2555C1A8FE6FF5C6DDBA944F3FCE1A417D08D6D04DBBE84E9097338132D50E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ON_5UyudTLuGwkjGjgWPdw/zh-cn_image_0000002810525018.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC20CD9AF1666D473EE5377206461C3B7A3FDEE136274CDB3C80847F6F2D891A "单击放大")
 

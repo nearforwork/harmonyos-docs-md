@@ -78,5 +78,5 @@
 </toolbar>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qH5SZ6qBQ3Ofh-6je17Fbg/zh-cn_image_0000002834387573.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA08EAF47FDD2D20102086179FA3AA6E53CDF1A463B63977FCEDC896BA85A04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Lg4klffCQTK-nJQzFfoneQ/zh-cn_image_0000002810366346.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC4D12040579D0857BF473A55EBB074CE6E2170047A208330DBA6C05A305F186)
 

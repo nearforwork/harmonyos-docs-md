@@ -8,7 +8,7 @@
 
 例如，当前展示的网页书签被托起时，会播报"华为专区已托起"，移动的过程中，根据即将放置的位置播报"移动到华为手机服务|华为官网上面"。应用可调用主动播报的接口来进行主动播报。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/SUJLIipZRpiqY84IYfBx2Q/zh-cn_image_0000002834464213.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CE1A1360CF138F6A0EE32F60C20DA5DA29829974319AB2593B6173A497DB4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/tRbcHV3wSEu-Yt3uggYSoQ/zh-cn_image_0000002838522899.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9605152E9CB5E853997BB2BEDC0F5056D791745DBB8A6D14C48012237BDF12)
 
 ```TypeScript
 import { accessibility } from '@kit.AccessibilityKit'

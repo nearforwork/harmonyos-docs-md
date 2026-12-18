@@ -145,7 +145,7 @@ export struct ArcListShow {
 
 **图1** 显示弧形列表数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/cMeuYzG_Tt6Xg9UCHZBwAw/zh-cn_image_0000002834384645.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=5539DAA9A7A062D68CC35E94D07F32A94D9FE5547013581EA503C97AEE33094A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BpGXJmezQrukphq2xjOjqA/zh-cn_image_0000002838483355.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=54133158E6BEA90E75DE961C5907528A6A88CDCA43DA3E94F86603328FADF6AE)
 
 ## 迭代弧形列表内容
 
@@ -223,7 +223,7 @@ export struct ArcListContents {
 
 **图2** 迭代弧形列表内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IslMuhE2SGKmIP2LjSC5SQ/zh-cn_image_0000002834384661.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3BD45E1A07C3BCDCACA455671C5ED6F0E2EC8E6A6BD5C226A3E942CB42357DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/794qH2J5RJetX644GBI7zA/zh-cn_image_0000002838483371.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECA3F610556FC86FB040F0E4957974994534C2AF1305B16FDFCDF7DD720C7679)
 
 ## 自定义弧形列表样式
 
@@ -269,7 +269,7 @@ export struct ArcListContents {
 
 **图3** 自定义弧形列表标题
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/9h4TknH5SbqVPygGHk377g/zh-cn_image_0000002805984968.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E176DBB13C4BEA9B6132A4BD6F6A6D2D3927BA63D8E4C650D43086D0C49DB76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/9zx2ROGhQQSkS3nME5YQCQ/zh-cn_image_0000002810363444.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=65ADB6B4498EC83266131D02BFDF3FAD59CFEBD59122DD6A390D83B30BF1F3A0)
 
 ### 设置弧形列表项间距
 
@@ -284,7 +284,7 @@ ArcList({ initialIndex: 2 }) {
 
 **图4** 设置弧形列表项间距
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0FfYu89aTzeMMVJMWhjx0Q/zh-cn_image_0000002834464655.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=1573EC63811D2017D2A766BE3AAEA79C4E36EADA9103AAC1FEC384C99FC8D9FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/n7hlsGX-QGGFMB6QVhP5xQ/zh-cn_image_0000002838523343.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA01E91E45DB4AD863C21A450F2A046570BA426557F9CCFAA51CABD87A3DDF9C)
 
 ### 列表项关闭自动缩放
 
@@ -299,7 +299,7 @@ ArcListItem() {
 
 **图5** 列表项关闭自动缩放
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/T0HCNH5bQLW3AnKm8fsmPQ/zh-cn_image_0000002806144906.png?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D54D522447AF4C5AB9988717E6C6DADCCD004E2EED198654ADAD0EA96988BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/A7JA1A9XQKyavxOQ_ls2Cg/zh-cn_image_0000002810523440.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE15B7AE897F3D3CD917D941E31FADFB4F3FDE1D7DB9B4F6B99DE6CEBFF1CEE4)
 
 ### 添加内置滚动条
 
@@ -318,7 +318,7 @@ ArcList({ header: this.arcListHeader }) {
 
 **图6** 弧形列表的内置滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/hcYdk9cOS-WeU25-zcGrEw/zh-cn_image_0000002834384663.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4357AA7A25C610D821CAFB23BE9E3760BB0E9C940E66354BEF6AF7EE6463C0C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NmdebMMbSsuZDk2BBpCw0Q/zh-cn_image_0000002838483373.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9847662270C35AAE2E9CA4EFCC9D7C160C7C23F650553D9C99C0F500DC2B8DE7)
 
 ## 添加外置滚动条ArcScrollBar
 
@@ -348,7 +348,7 @@ ArcList({ header: this.arcListHeader }) {
 
 **图7** 弧形列表的外置滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/w7TsTzU7Qeq13t1uyJ0QWQ/zh-cn_image_0000002805984970.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF79D68D33832E44DEB43DB983F7EDE2B661C2644524BAE0A62CEFFEE75AE28E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gQxoU0iESry4jm1_M3pTug/zh-cn_image_0000002810363446.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2145D71B643893E1495B2862C86148387D97B8E0E366FA88A149B0BCD53F0607)
 > 说明
 >
 > 弧形滚动条组件[ArcScrollBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-arcscrollbar)，还可配合其他可滚动组件使用，如[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)。
@@ -427,7 +427,7 @@ export struct ArcListArcIndexerBar {
 
 **图8** 弧形列表与弧形索引条联动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/YF521Sf0S-C9EHO_Gon3cg/zh-cn_image_0000002834464657.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3109740FF0A367AF691EF78FF8427B0DAAEC9AF8BE74BBC3658E488EEBCFB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/tAb_a67PT1uKO8n9vGTdAg/zh-cn_image_0000002838523345.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2980531AD22B31B41272784AA5154B1C96DC08DB147F42EB9EA50FF88A622F8)
 
 ## 响应列表项侧滑
 
@@ -484,7 +484,7 @@ export struct ArcListArcIndexerBar {
 
 **图9** 侧滑删除列表项
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mP2qg-qST2mabnUluiWxfQ/zh-cn_image_0000002806144908.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6D4B5D1BF994C44B106EC961EAA1EA44392C00EB18052509205BE0CC8CEB71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cTIFfjBRRyOy1Z7YGC6fJA/zh-cn_image_0000002810523442.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3D9A6F63557EBDB5160DD10826C6D807335A653A35E8202F03D0F4E3F5BB0AF)
 
 ## 处理长列表
 

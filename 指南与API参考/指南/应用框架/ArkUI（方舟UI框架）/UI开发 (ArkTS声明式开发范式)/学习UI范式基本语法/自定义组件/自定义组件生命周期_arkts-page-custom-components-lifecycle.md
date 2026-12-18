@@ -14,7 +14,7 @@
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7StlHmQcSiunMFOa3MTN_g/zh-cn_image_0000002805984578.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA25F7598CEDCBC015EBF20B7F106B8A1D678AADD1C0D3448D7A12424ABDDDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hkL0KJfBQhuPH6yUDEjsCw/zh-cn_image_0000002810363052.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=7758639843F627D27A8963B9DD09CAB3D99E2B876B567AE16D1F89CF6C5DD5BB)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/lKZKFLwZSXCF_ikD2uyPIw/zh-cn_image_0000002834464265.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FDA5A63FC294AF09506807DAD2415897DAF78298C1BDE66C38294A48BA984D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/k9cqe_yXQ06QDCsWiZCIBw/zh-cn_image_0000002838522951.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E5F42F61B348EE36D3BD908F8E0556F8CAC028E57033C9747271BD3900963C)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -168,5 +168,5 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/FJ__DL5TT6eu-J00LA7Bhg/zh-cn_image_0000002806144512.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6402912753B10522C7D11BE345CDCBB89A767B3C0AE81FBD5D77FBDF3BDCF77E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/EIucSDqHQWGSH0v8woqK8w/zh-cn_image_0000002810523046.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C39BA5B84B6184161BAB61E14D3FFA15854BA7A45F9B3ADF433088ADA935A25)
 

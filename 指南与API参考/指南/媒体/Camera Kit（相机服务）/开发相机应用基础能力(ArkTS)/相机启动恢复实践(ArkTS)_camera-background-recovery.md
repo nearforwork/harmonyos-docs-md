@@ -14,7 +14,7 @@
 
 相机应用从后台切换至前台启动恢复的调用流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/v477BWIcQLOfXZ2-BcuPrg/zh-cn_image_0000002805986022.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C376C9EDF49F2B4FC47AE74073B09AEB18A8CB3B96EAE02B29A7AEA39FF8C89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/LJATP6zpRpWgd6CYbJ75XQ/zh-cn_image_0000002838524393.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA6416CA44B8F180D32816916DF93807C26FF51D191B93FFB87B614689A23F8E)
 
 ## 完整示例
 

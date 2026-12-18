@@ -13,15 +13,17 @@
 
 下文将从UX设计、工程管理、页面开发三个方面，系统介绍移动支付应用在实际开发中的最佳实践，为开发者提供可借鉴的实现思路。
 
-* [UX设计](#section329281918912)：介绍移动支付应用的交互逻辑和通用设计要点，可供同类移动支付应用开发者直接参考复用。
-* [工程管理](#section197441250917)：基于分层架构搭建"一多"应用代码工程，以清晰的目录结构明确各层逻辑，同时针对移动支付业务场景提供适配的工程配置方案。
-* [移动端页面](#section189941330999)、[电脑端页面](#section188167341083)和[智能穿戴端页面](#section188882391398)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端、智能穿戴端页面在窗口适配、页面开发、功能开发等环节的设计思路与具体实现方法。
+* [UX设计](#ux设计)：介绍移动支付应用的交互逻辑和通用设计要点，可供同类移动支付应用开发者直接参考复用。
+
+* [工程管理](#工程管理)：基于分层架构搭建"一多"应用代码工程，以清晰的目录结构明确各层逻辑，同时针对移动支付业务场景提供适配的工程配置方案。
+
+* [移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)和[智能穿戴端页面](#智能穿戴端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端、智能穿戴端页面在窗口适配、页面开发、功能开发等环节的设计思路与具体实现方法。
 
 ## UX设计
 
 移动支付应用的UX设计可参考[移动支付类](https://developer.huawei.com/consumer/cn/doc/design-guides/mobile-payment-0000001957421613)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/oQl9uocESGWhYA9wTfoSug/zh-cn_image_0000002807107546.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE5DA769EA88BBAF50F87AFD1A7AA65EAAFB73EDB653B822677B1A8B5C91A66 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/Rzv03ldaStSypGfUPcz4xg/zh-cn_image_0000002838651613.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2857AF3675E4D40F050A50E3AF4245A6C19E893A96C89A1AF15F7E6AFEEDDDC8)
 
 ## 工程管理
 
@@ -36,7 +38,9 @@
 移动支付应用基于推荐的分层架构，按products、features、common三个层级组织代码工程。各层级设计如下：
 
 * products层：移动支付应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板、电脑和智能穿戴。由于电脑和智能穿戴的界面布局与其他设备差异较大，因此在products层分别创建名称为"pc"和"watch"的HAP包，作为电脑和智能穿戴的应用入口。直板机、双折叠（Mate X系列）、三折叠、阔折叠和平板上的界面整体布局相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，因此在products层创建名称为"default"的HAP包作为这类设备统一的应用入口。
+
 * features层：移动支付应用主要包含推荐页（multimobilepaymentrecommend）、扫一扫（multimobilepaymentscan）和收付款（multimobilepaymentpay）三个核心业务模块。在features层为三个业务模块分别创建对应的HAR包，供products层按需引用。各业务模块相对独立，互不依赖，便于后续工程的维护与迭代。
+
 * common层：为实现代码复用、减少冗余，在common层创建一个基础（multimobilepaymentbase）能力HAR包。统一封装公共常量、断点工具以及窗口管理工具等多模块共用的基础能力，便于上层模块直接调用。
 
 工程结构如下：
@@ -46,10 +50,10 @@
 │  └──multimobilepaymentbase/src/main
 │     ├──ets
 │     │  ├──components
-│     │  ├──data                    
-│     │  ├──db                                 
-│     │  └──utils   
-│     └──resources                                // 应用资源       
+│     │  ├──data
+│     │  ├──db
+│     │  └──utils
+│     └──resources                                // 应用资源
 ├──features                                       // 基础特性层
 │  ├──multimobilepaymentpay/src/main              // 收付款模块
 │  │  ├──ets
@@ -85,7 +89,7 @@
    │  │  ├──pcability
    │  │  ├──pcbackupability
    │  │  └──viewmodel
-   │  └──resources                                
+   │  └──resources
    └──watch/src/main                              // 手表
       ├──ets
       │  ├──model
@@ -94,7 +98,7 @@
       │  ├──viewmodel
       │  ├──wearableability
       │  └──wearablebackupability
-      └──resources                               
+      └──resources
 ```
 
 ## 移动端页面
@@ -103,13 +107,15 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持全屏、分屏和悬浮窗模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配全屏、分屏、悬浮窗模式下的布局。
+* 窗口模式
 
-* 窗口方向 窗口显示方向通过在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下配置orientation属性为[其他方向类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation#其他方向类型)的FOLLOW_DESKTOP来实现。
+  适配设备支持全屏、分屏和悬浮窗模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中，分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配全屏、分屏、悬浮窗模式下的布局。
+* 窗口方向
 
+  窗口显示方向通过在HAP包的module.json5文件中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下配置orientation属性为[其他方向类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation#其他方向类型)的FOLLOW_DESKTOP来实现。
+* 窗口沉浸式
 
-* 窗口沉浸式 根据UX设计规范，需要实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。在推荐页中，可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。
-
+  根据UX设计规范，需要实现沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。在推荐页中，可通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式，并配合动态安全区避让，确保显示效果完整。
   > 说明
   >
   > 由于扫一扫页面和收付款页面通过半模态转场实现，无法通过setWindowLayoutFullscreen()达到沉浸式的目的，需要针对性进行沉浸式处理：
@@ -123,8 +129,8 @@
 推荐页主要展示常用功能入口与推荐产品，满足用户快速浏览信息、便捷使用的需求。按照功能设计，将推荐页相关内容划分为6个区域，效果图如下：
 
 |示意图|sm|md|lg/xl|
-|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/5NIaEXQtRh-ut5Pl_jEMnA/zh-cn_image_0000002807107552.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2749B437A8EDD0E30E1035914A64C93381BBD442E4504915501B72685844257 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/xrk9YyPPRD-2I1BTP-Dccg/zh-cn_image_0000002835387313.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FECD85AC150433B953605404CDD2F93BD41E08A8FCC87940B61668426924F8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Oz8lXUdLTcKOqgAl9oQjpQ/zh-cn_image_0000002807107558.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=162A2DBC7A92DD839667F7E993C5AB2F4BE2BF6347CA5B04C4AD0902ABDD3653 "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/M_etXlUqTcGvQ_RCgEHKbA/zh-cn_image_0000002838771635.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC8595FF462FC5D45908382414D015A228E2AFFE2CBDB74B477A51BE12B2A34)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FDBwleeRQaqDLxmoL6yjLQ/zh-cn_image_0000002810491704.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A7AAA72AA923B41AA9A9B350DA365D9CD88756E8D54EF988830F38B0EB0154)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/vuvawmeTRbG-aj09mE1NPA/zh-cn_image_0000002810651696.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BAE19DBCA4B08B4EDDBECE3AC6FA6C015A93BCF27C72F4D9A6076455943946E)|
 
 **界面开发**
 
@@ -133,25 +139,25 @@
 具体介绍及实现方案如下表所示：
 
 |区域编号|简介|实现方案|
-|:---|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:---|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|底部页签|使用[HdsTabs（底部页签）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)组件实现，通过[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#hdstabsfloatingstyle)属性设置页签栏的悬浮样式。|
 |2|城市及搜索框|通过[Blank](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-blank)组件填充中间空白区域，实现[拉伸能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#拉伸能力)。|
-|3|金刚区|通过监听[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)变化改变快捷功能的形态，在横向断点为sm时呈现上下布局，大于sm时呈现左右布局。同时结合[占比能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#占比能力)，使其在左右布局时随着窗口的宽度变化而变化。|
-|4|功能入口合集|采用[重复布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout#section381193213517)结合断点监听，在横向断点为sm，功能呈现为2行4列；横向断点为md时，呈现为2行6列；横向断点为lg或xl时，呈现为2行8列。|
+|3|金刚区|通过监听[断点](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#断点)变化改变快捷功能的形态，在横向断点为sm时呈现上下布局，大于sm时呈现左右布局。同时结合[占比能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/adaptive-layout-V5#占比能力)，使其在左右布局时随着窗口的宽度变化而变化。|
+|4|功能入口合集|采用[重复布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-page-layout#重复布局)结合断点监听，在横向断点为sm，功能呈现为2行4列；横向断点为md时，呈现为2行6列；横向断点为lg或xl时，呈现为2行8列。|
 |5|服务卡片|采用重复布局结合断点监听，在横向断点为sm，视窗内显示1个元素；横向断点为md时，视窗内显示2个元素；横向断点为lg或xl时，显示4个元素。|
 |6|财富精选|和服务卡片实现相同，采用重复布局结合断点监听的方式实现。|
 
 在实际开发中，区域1为外层页签，区域2-6为并列的推荐页内容，所以对应的开发顺序为区域1和区域2-6。
 
-在本示例中，点击扫一扫/收付款，在不同断点下呈现效果不同：在横向断点为sm时，拉起一个独立页面；横向断点大于sm时，拉起一个弹窗。此处采用[半模态转场](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition)实现，sm断点时设置半模态样式sheetType（[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#sheettype11枚举说明)）为CONTENT_COVER，即全屏弹窗；大于sm断点时设置样式为CENTER，即居中弹窗。具体实现可查看[示例代码](#section22034418521)。
+在本示例中，点击扫一扫/收付款，在不同断点下呈现效果不同：在横向断点为sm时，拉起一个独立页面；横向断点大于sm时，拉起一个弹窗。此处采用[半模态转场](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition)实现，sm断点时设置半模态样式sheetType（[SheetType枚举说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#sheettype11枚举说明)）为CONTENT_COVER，即全屏弹窗；大于sm断点时设置样式为CENTER，即居中弹窗。具体实现可查看[示例代码](#示例代码)。
 
 ### 扫一扫页
 
 扫一扫页主要功能为拉起相机进行扫码，同时提供其他相关功能入口。按照功能设计，将扫一扫页相关内容划分为4个区域，效果图如下：
 
 |示意图|sm|md|lg/xl|
-|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rr3BajzMSumH79jrAvxszw/zh-cn_image_0000002835387303.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=11626E1C40D8959EC35F776C525C9CA53C7722828BD82E7EF1EE053BCAFA208D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9Bf8kB7PQx-lnnE-y7VueA/zh-cn_image_0000002835547271.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=788B3DD24A90FECDE2A6685AD97004935D69A7081FD47B0C4117D929B98A3561 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/iNuxsB3DRKuaMr9MoE3ABA/zh-cn_image_0000002835547265.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F7FA7C4BD0A9A978F314BCEBE6CF67EC12F29FB19F2B4819CCC7D61366CF15D "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/vR_OSTA_Ry-DX5xnRzdtqg/zh-cn_image_0000002838651615.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=574259BE571B79635680EDE7DE14BC0018897DC9975313F9F127B448BD6858D3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/NcMSAlILTvOJvO2vPM2WwQ/zh-cn_image_0000002838771637.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3ABE661C0B7B536571C982D97D7E1E93D2081F029DAD1DC6F47C311FA6C832)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/f4YNgxupRH6Di08AyUXY2w/zh-cn_image_0000002810491706.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B2A443799CDB5E18C2F3D03790CBC4A8EBD0C2669BAA352F06287DEEA44539)|
 
 **界面开发**
 
@@ -161,7 +167,7 @@
 
 |区域编号|简介|实现方案|
 |:---|:----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|1|画面预览区|使用[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)组件实现，具体实现逻辑可查看[示例代码](#section22034418521)。|
+|1|画面预览区|使用[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)组件实现，具体实现逻辑可查看[示例代码](#示例代码)。|
 |2|顶部按钮区|通过[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)组件和[Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button)组件实现。若当前的半模态样式为全屏则显示，若半模态样式为居中弹窗，不显示本区域。|
 |3|功能区|通过Row组件的[justifyContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row#justifycontent8)属性实现[均分能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout#均分能力)，将其设置为SpaceEvenly，使相邻元素之间的距离、第一个元素与行首的间距、最后一个元素到行尾的间距均相同。|
 |4|扫描模式区|与功能区类似，通过Row组件的justifyContent属性实现均分能力。|
@@ -172,15 +178,15 @@
 
 扫一扫功能通过[Scan Kit（统一扫码服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scan-api)的能力实现。多设备开发时，某些设备可能不支持扫码功能，需要使用[canIUse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-syscap#caniuse)接口查询系统能力，若支持扫码，[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-user-authorization)，调用相机，打开扫码弹窗。
 
-在本示例中，仅实现拉起相机预览流并保存扫码数据信息，在实际开发时，需要根据业务逻辑进一步处理扫码数据。具体实现逻辑可查看[示例代码](#section22034418521)。
+在本示例中，仅实现拉起相机预览流并保存扫码数据信息，在实际开发时，需要根据业务逻辑进一步处理扫码数据。具体实现逻辑可查看[示例代码](#示例代码)。
 
 ### 收付款页
 
 收付款页主要功能为展示收付款二维码，同时提供其他相关功能入口。按照功能设计，将收付款页相关内容划分为4个区域，效果图如下：
 
 |示意图|sm|md|lg/xl|
-|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/siA385wvSxCm3Z9FfbeP2Q/zh-cn_image_0000002806947648.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=17CA36EAAB1AD7C775A7F07C70641B526E0CD9440E09BF66FEF34C0D9B060E5F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Gl8ElZEnSSi446Bx7Of6xw/zh-cn_image_0000002807107554.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A9F6609FA7ABC34846E1CFC9149667921C97BEC9346553C3BDCEDCEDAACDC8C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WOVTmcbORIeARsnyieUBTg/zh-cn_image_0000002835547273.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=844750B6B093AC626C10381D615FA05282923735115EC2E8EDA5D0E4F78B4AD8 "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/bRgQdU06RnC1PxUSk3iIFw/zh-cn_image_0000002810651698.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C158D979BC6E8E04BD79215D3F306BC9C7DDE4C1CBB999307303CEA39A9C56FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/tAeFb3mVSQ6I9-vUq_-2_w/zh-cn_image_0000002838651617.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E26360603B4391DC89755A59A27AF4F8367026A86D6311D49EAC77997E0CD7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3TiiZqd9TGuZ8SfRnDjJYg/zh-cn_image_0000002838771639.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25F61A3BDC5BE9E9E51055AC14D2873952B15ACFF15B373F359ECFF0FDA302E)|
 
 **界面开发**
 
@@ -207,15 +213,18 @@
 
 ### 窗口适配
 
-* 窗口模式 适配设备支持自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，即可自动适配自由窗口模式下的布局。
+* 窗口模式
 
-* 窗口沉浸式 自由窗口模式下使用window.[setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。此时，应用页面拓展至标题栏区域，实现沉浸式显示效果。
+  适配设备支持自由窗口模式，具体参见[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，即可自动适配自由窗口模式下的布局。
+* 窗口沉浸式
+
+  自由窗口模式下使用window.[setWindowDecorVisible(false)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)设置隐藏标题栏，仅保留右上角三键。此时，应用页面拓展至标题栏区域，实现沉浸式显示效果。
 
 ### 推荐页
 
 电脑端推荐页与移动端推荐页内容基本一致，差异点在于，移动端使用底部页签进行内容视图切换，电脑端使用侧边栏进行切换。按照模块，将推荐页相关内容划分为2个区域，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/KduFPyz1Sp6ar1RF00nRTA/zh-cn_image_0000002835547269.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE07134C0B3374EBA2440B554247A0FAC12484B42677AE329EAC5689F3E8517 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/38PjjxI9QfqJcbUplEM5Kw/zh-cn_image_0000002810491708.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=52BDD525D2E054C8696F78132BD8290A1668C792C4E283805FDD0B4002E25306)
 
 **界面开发**
 
@@ -226,9 +235,9 @@
 |区域编号|简介|实现方案|
 |:---|:--|:---------------------------------------------------------------------------------------------------------------------------------|
 |1|侧边栏|通过[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)组件，单独定义侧边栏内容。|
-|2|内容区|复用[移动端页面](#section189941330999)内容。|
+|2|内容区|复用[移动端页面](#移动端页面)内容。|
 
-在实际开发中，区域1为外层容器，所以对应的开发顺序为先区域1后区域2。
+在实际开发中， 区域1为外层容器，所以对应的开发顺序为先区域1后区域2。
 
 ## 智能穿戴端页面
 
@@ -239,8 +248,8 @@
 智能穿戴设备推荐页仅展示金刚区核心功能，并且，由于智能穿戴没有摄像头，不支持扫一扫能力，仅提供收付款、出行和卡包功能。效果图如下：
 
 |示意图|xs|
-|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/U_PrFIYgQc-uJ0ZT3yny9g/zh-cn_image_0000002806947636.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECD5D6B5DD9DBA5969541D85AC3067EEF7C04DCB30D259B3B15739D4F8CE156 "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/hLi1iPXFSfypEvF3UIvsaA/zh-cn_image_0000002810651700.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C62F29C85FAE9665D2CAF835FBB181D3F9E9F1A22CC3997682FDB3B56C285D1)|
 
 **界面开发**
 
@@ -251,8 +260,8 @@
 收付款页仅展示二维码，效果图如下：
 
 |示意图|xs|
-|:--|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/nAvcZceLRMe0hmmaxKubJQ/zh-cn_image_0000002807107556.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C14CDC4AE90E2EE1BE499C6F2BA123CE702A9D0866D4C54713E0915958205B "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8UF2tzapSHu8W4MLNMmI8w/zh-cn_image_0000002838651619.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1296C4B8E656CA8DECB8A71C5F8432978C331A19FF8D111F5190838BF13138)|
 
 **界面开发**
 

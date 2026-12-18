@@ -4,7 +4,7 @@
 
 在调试解码器硬解功能时发现反复拉流的时候解码器有段时间只能输入数据，但是没有数据输出。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wxgj5cekSYSBtkkPc3d3ag/zh-cn_image_0000002628552732.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=B452FA8201AA624480D8330E9F284C5FB35197646FC245BDFE4C3F6A4791374E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wxgj5cekSYSBtkkPc3d3ag/zh-cn_image_0000002628552732.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC722523BB3DD8F2AE964F25B7A5419344AEF4D61037B2D1E95FFA47D6E9986 "点击放大")
 
 ## 背景知识
 
@@ -19,7 +19,7 @@
 
 视频解码中的调用关系图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jjaNqpYOQGyM9lgzRm0kfg/zh-cn_image_0000002658912053.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=738630616EB75EF17A8CB9C5B8ABCDF6AC8C79B94AAE37CD1981C76273F7FF32 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/jjaNqpYOQGyM9lgzRm0kfg/zh-cn_image_0000002658912053.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D666AFD18DC8F936F683D211A4F84B53EF566B4B5C52012D8F7BFB138481DEA "点击放大")
 
 ## 问题定位
 
@@ -27,7 +27,7 @@
 2. 确保buffersize大小正确传入。
 3. 解码器Flush后，再次启动解码器，需要传入XPS和关键帧，否则直到传入XPS和关键帧为止，相关帧将会被丢弃。排查首帧是否未传XPS信息。
 4. 发现AVCODEC_BUFFER_FLAGS_CODEC_DATA未传准确，但是修改后问题还是存在。
-5. 再次测试，错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EhPQhhNAQt21EADY8qyA_w/zh-cn_image_0000002628392848.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99D46C0F0863006FABFB9FEED61B4B4CD652564442785B0449EF03653A44B36 "点击放大")
+5. 再次测试，错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/EhPQhhNAQt21EADY8qyA_w/zh-cn_image_0000002628392848.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCD21D3F9E377240EF6AD2F7CB51059BA0E3559A0A69FFB539CE4927E358CAA "点击放大")
 
 6. 根据解码输出出现问题的时间段定位到11:37的时间点。查看日志输出相关时间点发现报错如下：
 
@@ -80,7 +80,7 @@ void Player::VideoDecInputThread()
 
 index输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Ia1AVVjeTfG37vO0MSpSoQ/zh-cn_image_0000002658792119.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=32471EA8AD9826F2265AFD7CF90E14DC7BD1C12C099FA05EEE1292423BCD84DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Ia1AVVjeTfG37vO0MSpSoQ/zh-cn_image_0000002658792119.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F9799F5D16200371BCD54CB45ECC1FF53222D80FDC682354B0622C38F6FD45 "点击放大")
 
 完整demo可参考[AVCodecVideo](https://gitee.com/harmonyos_samples/AVCodecVideo)。
 

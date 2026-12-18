@@ -4,7 +4,7 @@
 
 如何设置在横向拖动子组件中的第三方图标时，禁止触发Tabs的切换功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yytTyIEITKq7OrRnh5Ov-A/zh-cn_image_0000002658838299.png?HW-CC-KV=V1&HW-CC-Date=20261216T093742Z&HW-CC-Expire=31536000000&HW-CC-Sign=D717EAF47516E594EB597E1176D156CBFDCF5C8D2DF45DB9AF95567E139A9C47 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yytTyIEITKq7OrRnh5Ov-A/zh-cn_image_0000002658838299.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5A336DA6332222DEF3CF11809016458C0E45D6D5DF3183AC34E67D2197725B "点击放大")
 
 ## 背景知识
 

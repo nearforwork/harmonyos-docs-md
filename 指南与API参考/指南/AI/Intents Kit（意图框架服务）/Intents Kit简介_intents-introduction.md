@@ -6,7 +6,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 系统入口、意图框架、鸿蒙生态的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Quy14Ik6SLaGFDAqTsAoNQ/zh-cn_image_0000002834466521.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CDC9FFFCAB7CD93B8AA7E317CDF8915D92D7CE31EACA1D6305231D7D3361CF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/wq1ginFcQAGLBlllW6MDZg/zh-cn_image_0000002810525302.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD695621F1288D714F472B63C663C7F3BF257F8835013E990E34D2930BB4074)
 
 ## Intents Kit优势
 
@@ -24,13 +24,13 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 |技能调用-语音|小艺对话|系统基于AI大模型理解用户显性或隐性的输入，帮用户完成应用或元服务的功能调用。比如用户在小艺对话中询问"从深圳去北京的飞机要多少钱"，可以理解用户搜索机票的意图，调用应用或元服务提供的搜索机票意图获取机票数据并向用户呈现。|
 |本地搜索|小艺搜索|应用或元服务向系统共享意图，系统对意图的实体内容构建本地索引，满足用户搜索的需求。比如向系统共享"华为开发者大会"相关报道资讯后，用户在该入口输入相关关键词，即可将应用或元服务内的资讯内容检索出来。|
 
-为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](https://developer.huawei.com/consumer/cn/doc/service/intents-ai-distribution-characteristic-0000001901922213#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+为了满足更细粒度的分发诉求，每类特性类别下提供多个具体特性，具体特性的分发系统入口、开发依赖见[各垂域的智慧分发特性列表](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-ai-distribution-characteristic-0000002733287140#section2656133582215)。具体特性开发依赖的意图相关字段见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 ## 意图的运行逻辑
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/1LqJSyYsSQSQkgVP6IkbXA/zh-cn_image_0000002806146770.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C419A30BE68B3A7E3BE077665D0B8B63EDF136CEFD6F807103571A9E7B6CAD04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/JhvkX8djQm-qlwD182xalw/zh-cn_image_0000002838485235.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=59300CA3718F75C38F0DB15D3781831B00771315F72857E4C4632D9E1263FB3D)
 
 |"**意图"运行方式**|**发起者**|**定义**|
 |:-----------|:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,13 +42,13 @@ HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用�
 ### 支持的设备
 
 |特性|支持的设备|
-|:--------|:-------------------------------|
-|意图共享、意图调用|Phone、Tablet、PC/2in1|
-|可视可说|Phone、Tablet、PC/2in1、TV、Wearable|
+|:--------|:-----------------------------------|
+|意图共享、意图调用|Phone、PC/2in1、Tablet|
+|可视可说|Phone、PC/2in1、Tablet、TV、Wearable、Car|
 
 ### 支持的国家/地区
 
-仅适用于中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
+Intents Kit仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
 ### 支持的操作系统版本
 

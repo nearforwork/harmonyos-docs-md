@@ -13,7 +13,7 @@ HarmonyOS Next应用上架应用市场后，用户在应用市场的评论数据
 
 1. 操作路径：登录[应用推广引擎](https://developer.huawei.com/consumer/cn/service/apcs/aggrowth/chassis/resources/interactiveTools)，选择"用户经营-用户互动"，即可进入"评论评分"页面。默认展示"用户评论"数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/S5H3gtupRzKcjSmBGFmZcA/zh-cn_image_0000002628394704.png?HW-CC-KV=V1&HW-CC-Date=20261216T093751Z&HW-CC-Expire=31536000000&HW-CC-Sign=6666E6AED1DFD802655A963F6FA0505E5679752F7646A657FF27A31824961C93 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/S5H3gtupRzKcjSmBGFmZcA/zh-cn_image_0000002628394704.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=449954EF863EAD18A6707B09D9A9ECD733B3026A830C315943E19FF0DCC78C2C "点击放大")
 2. 除了查看评论数据，还可以进行评论数据的导出、回复等操作。具体参见[评论与评分](https://developer.huawei.com/consumer/cn/doc/app/comment-management-0000002246992933)。
 
 ## 常见FAQ

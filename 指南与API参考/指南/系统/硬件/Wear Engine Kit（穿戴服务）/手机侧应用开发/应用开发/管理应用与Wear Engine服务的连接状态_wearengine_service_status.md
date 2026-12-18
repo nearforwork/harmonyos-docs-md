@@ -20,7 +20,7 @@
    // ...
    ```
 
-3. 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api)中的[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#wearengineon)方法，订阅监听应用与Wear Engine服务的断联事件。
+3. 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api)中的[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#wearengineonservicedie)方法，订阅监听应用与Wear Engine服务的断联事件。
 
    ```TypeScript
    try {
@@ -34,7 +34,7 @@
    };
    ```
 
-4. 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api)中的[off](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#wearengineoff)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
+4. 调用[wearEngine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api)中的[off](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wearengine_api#wearengineoffservicedie)方法，取消监听应用与Wear Engine服务的断联事件。需要传入订阅监听时的同一个回调函数对象。
 
    ```TypeScript
    // ...

@@ -80,7 +80,7 @@ struct Index {
 
 1. DevEco Studio提供了Worker创建的模板，创建一个Worker线程，例如命名为"MyWorker1"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/c3BlrfKyRY6ofTjdEfWT2w/zh-cn_image_0000002806144482.png?HW-CC-KV=V1&HW-CC-Date=20261215T061730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A5712E7C3AD06CD44BDB9F4687239D23DC8709630F31B9705A415C68992F6AD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vRz2iHXyS3KeskUl-jAAxA/zh-cn_image_0000002810523016.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE8D53998BC8135AACA49CA596A256F9655F756335AD9722A9FEADA7AAA0B38)
 2. 在宿主线程中首先调用ThreadWorker的[constructor()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-worker#constructor9)方法创建Worker对象；然后通过注册[onmessage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-worker#属性)回调接收Worker线程发送过来的消息；最后通过调用[postMessage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-worker#postmessage9)方法向Worker线程发送消息。
 
    例如，向Worker线程发送训练和预测的消息，并接收Worker线程发送回来的消息。

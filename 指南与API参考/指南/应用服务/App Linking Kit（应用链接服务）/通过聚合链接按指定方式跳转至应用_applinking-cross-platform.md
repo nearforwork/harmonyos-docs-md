@@ -32,13 +32,13 @@
 
 2. 选择目标应用后，左侧导航栏选择"推广运营 > 增长运营 > App Linking > 聚合链接"，选择"链接前缀"页签，点击"添加链接前缀"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/cNl_oTzBQxOqElvfmM1OAA/zh-cn_image_0000002806146240.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34124690FD181ADCBD0B8F990CE9A5BFECD9CF5F406C29B28C24C8B93EDA462)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/l512lRnwTzCdOtT6j3gZ6A/zh-cn_image_0000002838484707.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0AE5C9E1641544FEA725AB198A7132B0F3ACE4E8DBD24DD6A60E2318476B413)
 3. 在HarmonyOS 开发者中心提供的免费域名（例如中国站点的域名：drcn.agconnect.link）前再设置一个前缀字符串，前缀字符串仅支持小写字母和数字，且必须确保此前缀唯一。设置完成后点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/E4sJLLniSgyvW3Mcgr1qFw/zh-cn_image_0000002834385999.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B5F168492A4C76F98563AE13B13353E5F3E6F0B70909CE53DAE76EEB0478B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/IONmn4CYStm_kuxBu3m4-Q/zh-cn_image_0000002810364780.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60EE92D9F29968CA5ACD845B69845603747DFFCEABCF3C292E5747F5DA9BE4C)
 4. 等待域名地址验证通过后，页面将显示完整域名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/jN3axRIoQU6pTnsBcy1X8A/zh-cn_image_0000002805986312.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0259CA53FE0AD295998F1C84C1DB716DDED497B62FD1735EB30937963E30C35F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/MPlaiS-ORoeiduNnb9HYcA/zh-cn_image_0000002838524677.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69ED05CA077CFD6A90673DA4F984F60B6F7DCA10E995AEEB052477E9826CE9E)
 
 ### 添加网址允许清单
 
@@ -48,10 +48,10 @@
 
 2. 选择目标应用后，左侧导航栏选择"推广运营 > 增长运营 > App Linking > 聚合链接"，选择"网址允许清单"页签，点击"添加允许清单规则"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LZpDQZLsSfOiSXtQ04VS8Q/zh-cn_image_0000002834465993.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E303AF5C64FCCA7B980C063F80EFD765FC9BB7186D37924E8BA63C0A516CF1BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1okcwu8vR7OhzauJGwB2RA/zh-cn_image_0000002810524776.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D47EA4909DE4AFEB8875322EB1A79D0A389AF00DA11FEE070A50DA179C53D700)
 3. 使用正则表达式设置允许清单规则，设置完成后点击右上角的"发布"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bDhZJriJTAK2AoxRbsSxXA/zh-cn_image_0000002806146242.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4FB86E817968A3A23E1121D01E982147B627E0771697EB9D2DA62084BFC5440)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/tcEfWPr8SeKWc4mcQ6qvlQ/zh-cn_image_0000002838484709.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=3332CCC342447F4FA308DF1CF9B224EE185DD2EF05EF7E073EE5C5D53A78791B)
 
 ### 创建聚合链接
 
@@ -61,10 +61,10 @@
 
 2. 选择目标应用后，左侧导航栏选择"推广运营 > 增长运营 > App Linking > 聚合链接"，选择"聚合链接"页签，点击"创建聚合链接"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5d7KQAl8QYCuAzVLaXxxcw/zh-cn_image_0000002834386001.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=048F7EC3845F2C4FDEEA6168E2343D6092B22BB5251111053D014FD0C13FEC4F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KyYmrVDMT0S-eyzZs_K_IQ/zh-cn_image_0000002810364782.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E9B565B5918F1E920D09124B11F3CAB9ABF2266938D3AA110F86A17B83E1FD)
 3. 设置短链接，完成后点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SuXM7OA2RD-JwWT8LCoUvA/zh-cn_image_0000002805986314.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF2670018C4C15BB7FE12D6E5E5CC2DAF8CC3B6D846ED8C7769CDF032A80C6B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/bHfaksciSf-vI_eWROsQQg/zh-cn_image_0000002838524679.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC709A1111159B152C888A2CC9EE29978ECB81020F58E70766747DB3537BD459)
 
    |参数|参数说明|
    |:---|:---------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@
 
 4. 设置深度链接，完成后点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RiYUqHWZRxOr_1IfVXiRRw/zh-cn_image_0000002834465995.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F3D18CD4E9BD7F811AA8D818CB7C25E265188B9DE1755831CAACFC59B6C6D79)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Hj1Oj4aRRZ6SrK2FsqFEyw/zh-cn_image_0000002810524778.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=093DC6C23169C283FD1F5102FC92D6505FB152ABF888AC3E874F27E807193907)
 
    |参数|参数说明|
    |:---------------------------|:-------------------------------------------------------------------------------------------------------|
@@ -83,7 +83,7 @@
 
 5. 设置聚合链接在HarmonyOS系统的链接行为，完成后点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/XqPEDt3ESeaablHwHaEwSw/zh-cn_image_0000002806146244.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFBE8E25A4A0059D8903720DC125134B41D68B652C244FC42A6B4FA36A1ABA28)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0NbIHaHKR-ikZ-QYHZaChA/zh-cn_image_0000002838484711.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=66432D4E8E6158DD946F940BFD6575829C59B70C6A71781F8072257EEF5E9F9F)
 
    |参数|参数说明|
    |:---------------------------|:-----------------------------------------------------------------------------------------|
@@ -92,7 +92,7 @@
 
 6. （可选）在"设置跟踪参数"页面，设置广告跟踪参数，可用于广告、流量跟踪。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Hb_BLxiRSAiQFZihyXlsaw/zh-cn_image_0000002834386003.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=A805C96B3EA9EB07BCC99F0828096F27F869C12B3EE0F8A68D36CAB811BB2DF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HDcftbhFQmmoy0QRIIkqHw/zh-cn_image_0000002810364784.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=A759C0AF0B57ABC8DD1416BD2E5AA5F0DC5D32FDAEF30FE9CD176E4DE71FCA5A)
 
    |参数|参数说明|
    |:-----|:-------------------|
@@ -106,7 +106,7 @@
    >
    > 设置了社交分享标识参数后，可通过[社交分享标识说明](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-applinking-socialdescription-0000001055261926)了解设置效果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/c3Ef_scpT0WXFmfnowuHJA/zh-cn_image_0000002805986316.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC6764ADD3DF1971D17D59EA056C25B8BE9ED2B4CB9F610A334746ECFDCDE99)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ZoPjIq_7Qm2hYFZvMiUBdA/zh-cn_image_0000002838524681.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=726BCFE0DA0234136B505824E80A3A84E85422D8DEA21F89A92E215491F812FD)
 
    |参数|参数说明|
    |:----|:--------------------|
@@ -116,7 +116,7 @@
 
 8. （可选）设置预览页，可以将用户引导至合适的目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/10XFhpBESHKDCOPWr8yC0A/zh-cn_image_0000002834465997.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=29E0E0091CCA7163B03386233008753A98BD93B45567CDA7459045A0CB68BD71)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/q6TXVxSKR4avq_JyFuwuTw/zh-cn_image_0000002810524780.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=539B3F23BC0B651082F34191216E9C39D691FE0267C11084335DEFF27D5E8453)
 
    |参数|参数说明|
    |:------|:------------------------------------------------------------------------------------------------------------------------------------------|
@@ -127,11 +127,11 @@
 
    * 点击网址中的二维码图标，或对应操作栏下方的"二维码下载"，可以下载该聚合链接的二维码图片。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/sHoHOJaQRwS5Zk-h_RW3Qg/zh-cn_image_0000002806146246.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=36088C5FDB31D501CDF4A2E199D4FB1E51D675A9EDC1BDA64665C582074AA7BC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/I5BCTGFSSF-bvgbW2alxMQ/zh-cn_image_0000002838484713.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F95B28BEB7D5EB090026347D80570886FD85CB947AACD2DF6F734643BB6D11)
 
      点击对应操作栏下方的"链接详情"，可以查看该聚合链接的详情，包括深度链接地址、HarmonyOS应用包名、短链接地址等。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/SxFdQtcuTWO0sAWXQ8Ul8A/zh-cn_image_0000002834386005.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=763652220CB4D78D0388FAA572F53952F8116C8AD56BEC59D9CE9D0A5D191222)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ghwR_fV1TES35EBy84xgGQ/zh-cn_image_0000002810364786.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDAF13F7E3B4269641E2F4804DE51EDBDB7244F7184B5263F94C3E844E7D56B)
 
 ### （可选）归档聚合链接
 
@@ -151,10 +151,10 @@
 
    * 单条归档：在聚合链接列表，选择待归档聚合链接对应"操作"列下方的"归档"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DeNZ0N-6TheTSfXfkXeJUw/zh-cn_image_0000002805986318.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82BD9616EA0D7A4FBF3C6A0AF49BD68E580ED18E385AED3A7D8CD8024ABC070)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/afanjm2JRSChN9kNBB_hyw/zh-cn_image_0000002838524683.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93F3006C873DBD67C3FC0A0BE551FB761188629111AEA8FA974F158762CAD7C)
    * 批量归档：在列表，勾选多条待归档，选择右上角"批量操作"的下拉选项中的"归档"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IZhNYHUdS6y9oDrWNN0V8w/zh-cn_image_0000002834465999.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C71E5A45C34E357A83D879A480A6FA2C9854F92A8EC54B3AF59771E7E4F7F7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/zZx5Bm5hQs6Z4zpnkZAyfg/zh-cn_image_0000002810524782.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=065FC97839925A32A53276B35CD44AE898423FF57D82696B4AAB433F1EB175FD)
 
    > 说明
    >

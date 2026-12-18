@@ -40,7 +40,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/y6eLoploRT-ztLNHIwk3dA/zh-cn_image_0000002806145824.png?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=93F37DFFF16E1C577523B3071719C1AC5E19B887EBF04A52FDCECFAD97E806CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0EYbaF8RR_S_5Fu8cPX8SQ/zh-cn_image_0000002838484295.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=773A1345C2BE6170FD7CE3C1665C6FF658E7E5695E08F333163B79B1ADF137A5)
 
 图注：灰色代表暂未支持。
 

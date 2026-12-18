@@ -179,7 +179,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 
 6. 结合调用栈对代码进行分析，找到泄漏原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/a7DoUvLFSnOMMt6FxQPcJQ/zh-cn_image_0000002835662919.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0BF4BB585670E8EB617325CA258853D0C47B723FC3C930E972340D55681451)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Zq0qtyqiSQOD85F08GtNuQ/zh-cn_image_0000002810391472.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E01B502CBBE133B3ED436BE15C52B886BA2834979263D9D3C688E2F7FB6A4D6)
 
 ## 开发态问题分析方法
 
@@ -231,9 +231,9 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
    * 单击图6处开始执行录制。
    * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/dZYcWQhdTmWJ36xE7zxYpQ/zh-cn_image_0000002835942921.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB26429A597498A9DA7EA01A82985671AF82AD8C08007CD5672ABD788A921CC5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/PTqejRsXR9GptLuthohG0Q/zh-cn_image_0000002838671413.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=20AB8C51D7A986DC2DF25A4F12085D1F393E7FB58C0FF653B5A976E65A7E5DBB)
 2. 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/of8Sp9hJQVm0Jy7qVXjzIA/zh-cn_image_0000002807502928.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0CD592371A71C23EE4A96FFC148D0BB0B3640D08BCE989AD56FB96797FCD1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UB4-p5_1RA6YRYjEDwx9Uw/zh-cn_image_0000002838551399.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6875F4CF814841CAF4551B5A4C1A71A211A19A86311F107AB7BE91924BBCC50)
 3. 最后，发现线程数量异常，通过结合[线程泄漏调用栈日志分析方法](#线程泄漏基础日志分析方法)定位线程泄漏点。
 

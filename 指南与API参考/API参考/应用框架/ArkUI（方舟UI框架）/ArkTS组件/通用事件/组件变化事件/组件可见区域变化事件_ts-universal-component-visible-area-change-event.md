@@ -377,7 +377,7 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0dNdrjUkQJ25qXE7g6-yew/zh-cn_image_0000002834466769.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94291F539F865886D45DC138763C77CCC2C41151426EF6D90E3C6D0094B1A0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZRrnyQz7RLqsydRPHgIStQ/zh-cn_image_0000002810525544.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC17027B0B31B0ABD4B3EC7556B4C53D28982244F3CDA20BA107820127940648)
 
 ### 示例3 (设置measureFromViewport子组件超出父组件显示)
 
@@ -492,5 +492,5 @@ struct OnVisibleAreaChangeSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ALpG20LBTBO752hqsaZsBQ/zh-cn_image_0000002806147016.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFDE8F57BAE73079F0C5BAB89C151B828F2A827B3974A33EC98DBC417ED32F37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/XjZEMVxJTBSEenznqn0vgw/zh-cn_image_0000002838485477.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D3FE23847EF1B25F1F8CD9C7832AAEEE0D88136B378EC58BCB469F3BF4B2064)
 

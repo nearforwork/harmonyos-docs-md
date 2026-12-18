@@ -491,5 +491,5 @@ struct ImageComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Q9v2YfCJRMKlJAWi9l9vzg/zh-cn_image_0000002806146950.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061809Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92CD71D70E3C3AC84416AC39F300C5B6851CF5D4A7907B0FFE260808405B2C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jY8H1MFMQtel92Xzkfkluw/zh-cn_image_0000002838485413.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121213Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9B963BC802C6A4CD50B3F5E4BC251578375986B14F88ACDB1233094F32E134)
 

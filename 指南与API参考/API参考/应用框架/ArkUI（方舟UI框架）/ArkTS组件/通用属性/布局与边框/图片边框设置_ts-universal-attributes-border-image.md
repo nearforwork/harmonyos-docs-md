@@ -126,7 +126,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/80LetLLZQi2Hq9eN03SBIg/zh-cn_image_0000002806147046.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=23DFDCCDC0908419A201BD5E2AF44560474B586C979370B6938BBF4183174A07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_TIh3UxgSZGhHHMu6tVeHA/zh-cn_image_0000002838485507.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D023300486F778943277CF232D9201B5A220FB20D75D5D15219DB002B790A4)
 
 ### 示例2（动态调整属性值）
 
@@ -228,7 +228,7 @@ struct BorderImage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ylsubKVwRdOh6YPfO5JyxQ/zh-cn_image_0000002834386807.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFFCBC5862F9B433F296FBEB932567E28B41200525E4FC172355A1471603444)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Lq9dLEpPRjeTTH8JlaLUqg/zh-cn_image_0000002810365580.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CF97083CC3B76FDC3F18DD81EB21A53C6A3E642727780E3C2103D85D6D5D58)
 
 ### 示例3（使用LocalizedEdgeWidths类型值）
 
@@ -390,5 +390,5 @@ struct BorderImage {
 
 显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/-xOk_oDER-SYaF5wkwOOUw/zh-cn_image_0000002805987116.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EA8DC5395586D4A836A9CDDE012000C43D6FB545096699DC2D14DDDD221ABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/mKqULqxjRLa72JT3uklnDA/zh-cn_image_0000002838525479.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=52206E41BD0A05BEBE109CFCE659066E1F11E57E8881D7242C6EC73F8CF18D74)
 

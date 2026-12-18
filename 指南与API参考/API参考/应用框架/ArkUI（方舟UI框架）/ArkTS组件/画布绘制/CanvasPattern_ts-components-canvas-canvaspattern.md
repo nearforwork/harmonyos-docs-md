@@ -90,5 +90,5 @@ struct CanvasPatternPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/iFTD-YVvTvyVxcHkvTxcEA/zh-cn_image_0000002834387285.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D694E04564F9F202D2EBD9A3878B9786BC47B2821D5D6B9CDCFF3C02A6EEC2B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/EJChdQfrTBqpFVXEc6nGUQ/zh-cn_image_0000002810366058.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121220Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EAD4F13774D5244B960B339CE28B2299C8CEA0B79D00E0CF2159BF0C64F8507)
 

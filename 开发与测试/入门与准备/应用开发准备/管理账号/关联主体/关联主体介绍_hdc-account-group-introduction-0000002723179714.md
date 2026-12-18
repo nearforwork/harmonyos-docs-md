@@ -26,5 +26,5 @@
 
 1. 主账号创建关联主体。
 2. 主账号添加成员账号。
-3. 成员账号接受主账号的邀请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kEpTBsbCTOaoF_oSRPlIxA/zh-cn_image_0000002759683793.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4312757CE0F742E041BFF52AA91F6AD1A54ADA0C62E2DD14D1BE3ED56D436675)
+3. 成员账号接受主账号的邀请。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kEpTBsbCTOaoF_oSRPlIxA/zh-cn_image_0000002759683793.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6716CFCEEB4CFFC68B2C4C03EA677ED71B05366F7BDE7294E45E71EE5684D46)
 

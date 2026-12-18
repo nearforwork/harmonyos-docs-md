@@ -8,7 +8,7 @@
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gRaMeXPiTDeGo_AFcKMDEw/zh-cn_image_0000002807782486.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B05A5A6DF4BCCD2ED171709BA1D8411C7C48C18999958F3C81607F99D27456D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/GE2rFp5qR8CWDN9YAPghoA/zh-cn_image_0000002810551742.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE4A1CCB88F315EB8C436A83C3F369CA698D6EF5DBC84E839EA89C45FCFA83A)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
@@ -20,7 +20,7 @@
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/QK9Ni6RPSUyrjKWl8xCsnw/zh-cn_image_0000002835662487.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50A96A08812C2879E76C5A1ADF9650C9363F4CA04AB8FF0B63EA654387E8029)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GyUBiY9aQO-ZYqYntCc0lg/zh-cn_image_0000002838671679.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39E9EC7DBE7EFD6E6AED3879D5DE81164A9410D124CF701A337B54AB9060FB9)
 
 如上图所示，自定义组件创建完成之后，在build()函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build()函数后，还会有一些事件监听函数，例如可以使用onPageShow()监听页面显示事件，onPageHide()函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear()函数。
 
@@ -102,7 +102,7 @@ export function example1(){
 
 **图1** 自定义组件树变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/H747nJBOTMuoSbL-kedZ1A/zh-cn_image_0000002835942489.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B8A9A5DC8F3F67426BBCB1CA9FF75927CF7AE6B9DA0A4CD56FB3FFCBD1B3FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IWnuMiOpTgKM3qJ-3K_0NQ/zh-cn_image_0000002838671677.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D727932F321DEA3628180F3229D9AE5D63F7289189EF82544C45AFF8E8B39C)
 
 **将自定义组件的属性移至内部**
 
@@ -257,7 +257,7 @@ export struct example2 {
 
 **图2** 使用组件属性代替嵌套组件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/g-sGscTtQEi2OpbYdUDPHw/zh-cn_image_0000002807502496.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3471CA6C94C9072F5FDAF8B443DB467DC703DE1396A9EC62CB59457750CB59C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/KdSBnrYOQ0aUJA5_WX38AQ/zh-cn_image_0000002810551744.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D24FB7E544040B0D3EDBC7F9FB805707C097DF2ACB215FECE7DD6C5A1419C3)
 
 **使用overlay属性实现浮层**
 

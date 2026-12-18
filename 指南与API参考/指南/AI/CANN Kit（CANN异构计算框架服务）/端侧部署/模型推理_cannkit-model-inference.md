@@ -8,7 +8,7 @@
 
 模型推理的主要开发流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/QJuoOop7T0CqSd8zluSpsQ/zh-cn_image_0000002805986786.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3F69276BA48FD267C1EA74EC1FCB197D3105EE8AD39A65A2E73B026F6C413A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/HdX7DwAORGyBqwsXBFUR1Q/zh-cn_image_0000002838525153.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=950B18B20ED9A9366012143372038FBDB95B932C3608ABAFE741C1535082820B)
 
 ## 接口说明
 

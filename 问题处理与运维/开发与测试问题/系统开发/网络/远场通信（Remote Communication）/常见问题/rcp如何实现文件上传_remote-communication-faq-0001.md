@@ -44,7 +44,7 @@
 
    场景1运行效果：使用uploadFromFile方法上传文件content-type系统默认为'application/octet-stream'，运行日志如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/pZu5g54cRIOnjUgPUSvu5A/zh-cn_image_0000002768139480.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E50B63F6BE7053141E85EECE05F555005D6E0734BEA2A3F88E5D815FA345DD3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/pZu5g54cRIOnjUgPUSvu5A/zh-cn_image_0000002768139480.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E37C54344731844CC152BDDAC891CDA719B9DE454BA84F9A47F30091C0998F "点击放大")
 
 场景2：使用读取文件数据回调函数作为入参上传文件，具体参考官方指南[上传功能实现](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/remote-communication-filetransferfast#上传功能实现)。
 
@@ -93,7 +93,7 @@
 
 使用沙箱路径上传表单文件，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为image/jpeg，运行日志如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3U2S-T5NTS2LwBSSR7EY9g/zh-cn_image_0000002797580145.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0391C05AC40A717BACAD1516DE2F909731CB4C0475BEC8B6276A5E9AA35DE912 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/3U2S-T5NTS2LwBSSR7EY9g/zh-cn_image_0000002797580145.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F52480537A1703BB2A37DCC5322802318F2693423A450191ADED7FC791AA445 "点击放大")
 
 场景2：使用文件数据上传表单文件。
 
@@ -121,9 +121,9 @@
 
 场景2运行效果：
 
-* 如果配置参数remoteFileName，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为'image/jpeg'，运行日志如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/_U6UZuHpSrm8GQpM7sRffw/zh-cn_image_0000002797461851.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=567E8ECFD42EF34F4135E7A8DC0F46F4BFC0A522F908DD8300F27E1D0556B98C "点击放大")
+* 如果配置参数remoteFileName，系统默认会根据文件名类型匹配content-type，此为图片类型文件上传，即为'image/jpeg'，运行日志如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/_U6UZuHpSrm8GQpM7sRffw/zh-cn_image_0000002797461851.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E159A107097C2B7B8962CABCE64C05B1A71E029FF7C59B519F4C071450428629 "点击放大")
 
-* 如果不配置参数remoteFileName，或者设置为undefined，系统无法识别为图片类型文件，即使设置contentType参数为'image/jpeg'，上传数据依然无法识别，运行日志如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/W-dYYS6iRNuoK-UAld8pGQ/zh-cn_image_0000002797581829.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9830AD7F33DB859347CF0905B0741213355D60B64AFC5D3B80AE4B43ACB7C65D "点击放大")
+* 如果不配置参数remoteFileName，或者设置为undefined，系统无法识别为图片类型文件，即使设置contentType参数为'image/jpeg'，上传数据依然无法识别，运行日志如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/W-dYYS6iRNuoK-UAld8pGQ/zh-cn_image_0000002797581829.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC564A825983EA1449927F3D439EDFE47DB07369A81016BB63127DDB76185D7A "点击放大")
 
 完整示例代码：
 

@@ -1,6 +1,6 @@
 # 代码签名信息查询场景（C/C++）
 
-从6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
+从API版本6.1.1(24)开始，新增提供文件代码签名信息查询接口，可以获取设备上已签名的文件签名信息。
 
 ## 场景介绍
 
@@ -13,7 +13,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/qGGbybvlQimzYzjTV4pMYg/zh-cn_image_0000002834385463.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D62ABC697AE0284D5AA9E349AE50252E0FFA3E4E373CB2380C37533B06378B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2kcIPtzYREig718FBUwR6g/zh-cn_image_0000002810364250.png?HW-CC-KV=V1&HW-CC-Date=20261217T121149Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66D10602CA7754277ABE75287A3D50600DE68037B19F48A5EF396FBB1ACA6D0)
 
 **流程说明：**
 

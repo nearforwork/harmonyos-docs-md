@@ -146,10 +146,10 @@ struct Index {
 
 运行前请检查设备连接并配置好[Signature](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-auto?docScope=all)信息。直接点击右上角运行按钮，应用启动后设备进入"Hello OpenMP"界面，点击"Hello OpenMP"标签，打开DevEco Studio下方"Log"查看页面，即可看到并行打印的"Hello OpenMP！"消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Cmggr0_iSMGRDoCU_tQtlQ/zh-cn_image_0000002834466617.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3ED6852A26AA6E6144E89546C539A2F440D202EC0E6CA93C327E632FD936946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/wuL9lWq7SPOaRYtth6f6UQ/zh-cn_image_0000002810525396.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B926AEB059AB3E9CA998F296EAF761D9385A662F80B4574E397CEE9A384128)
 > 注意
 >
 > OpenMP程序运行时，HiLog中会输出"dlopen_impl load library header failed for libarcher.so"的报错信息（如下图）。该报错信息中提到的libarcher.so，在OpenMP程序开启Tsan检测时才需要使用。目前HarmonyOS未支持OpenMP程序的Tsan检测能力，因此该错误信息可忽略，不影响程序正常运行。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GoG7z4dDT7-GO_ykr4XxtQ/zh-cn_image_0000002806146864.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D960DF02E30C893510CD079AD83C744AA71D1F56A92BE6C3A1E0B7675678E7EF)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/ISE9CexcTeChLDuRZdC5Kg/zh-cn_image_0000002838485329.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=25244F5E872B1DC8553DF28721412E88A2BB27C333D40A466C145A1219FA43DD)
 

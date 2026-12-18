@@ -14,5 +14,5 @@
 
 了解主题中心角色与权限请参考：[主题中心角色与权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-theme-0000002761886461)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/OetYe4izSvC_sq1nSud3Dw/zh-cn_image_0000002761766989.png?HW-CC-KV=V1&HW-CC-Date=20261215T040230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7C6EAB11BD921E77D91C655C24CC2D5990BC722A0E45D88D5CBD27821D1805)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/OetYe4izSvC_sq1nSud3Dw/zh-cn_image_0000002761766989.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=529E76C8E1DC2C1A9887B397470A4C19D9823920EFAE2972392287F6438EC55E)
 

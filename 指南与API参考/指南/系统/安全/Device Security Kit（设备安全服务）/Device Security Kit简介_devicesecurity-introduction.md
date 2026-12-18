@@ -46,7 +46,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/p9Ul455YSkSUmw5czpURvw/zh-cn_image_0000002805985750.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3830173DA791CF046A2D374D066DF8ED9E7F07282123D70A34526B2BDEAF16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/6m6TmXiBSaCP_u_pX5JtUQ/zh-cn_image_0000002838524123.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA4175387A62D1F61E2AF91F80DF12C1F4FF90DEB54DA8E28B1F844C5CA1E2C)
 
 ## 约束与限制
 
@@ -74,21 +74,21 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 ### 支持的设备
 
 |场景|支持设备|
-|:----------------|:--------------------------------|
-|应用设备状态检测|Phone、Tablet、PC/2in1、Wearable、TV。|
-|安全检测|Phone、Tablet、PC/2in1、Wearable。|
-|安全摄像头（可信应用服务）|Phone、PC/2in1。|
-|安全地理位置（可信应用服务）|Phone、Tablet。|
-|安全图像压缩、裁剪（可信应用服务）|Phone、PC/2in1。|
-|数字盾服务|Phone、Tablet、PC/2in1。|
-|安全审计|PC/2in1。|
-|业务风险检测|Phone、Tablet。|
-|星盾机密风控引擎|Phone、Tablet、PC/2in1。|
-|反诈选择器|Phone、Tablet。|
-|侧载安全管控|Phone、Tablet、PC/2in1、Wearable、TV。|
-|防窥保护|Phone。|
-|病毒防护服务管理|PC/2in1。|
-|超级隐私模式|Phone、Tablet、PC/2in1。|
+|:----------------|:-----------------------------------|
+|应用设备状态检测|Phone、Tablet、PC/2in1、Wearable、TV、Car|
+|安全检测|Phone、Tablet、PC/2in1、Wearable|
+|安全摄像头（可信应用服务）|Phone、PC/2in1|
+|安全地理位置（可信应用服务）|Phone、Tablet|
+|安全图像压缩、裁剪（可信应用服务）|Phone、PC/2in1|
+|数字盾服务|Phone、Tablet、PC/2in1|
+|安全审计|PC/2in1|
+|业务风险检测|Phone、Tablet|
+|星盾机密风控引擎|Phone、Tablet、PC/2in1|
+|反诈选择器|Phone、Tablet|
+|侧载安全管控|Phone、Tablet、PC/2in1、Wearable、TV|
+|防窥保护|Phone|
+|病毒防护服务管理|PC/2in1|
+|超级隐私模式|Phone、Tablet、PC/2in1|
 
 ## 模拟器支持情况
 

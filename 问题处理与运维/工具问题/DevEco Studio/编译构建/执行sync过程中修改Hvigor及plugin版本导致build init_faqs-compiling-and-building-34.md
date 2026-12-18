@@ -4,7 +4,7 @@
 
 在配置Hvigor和hvigor-ohos-plugin的版本号后，点击Sync。如果之后再次修改了版本号，会导致重复下载引发版本冲突，表现为build init报错及日志刷屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-_HU1iH4QXesz9121-2kSQ/zh-cn_image_0000002654797863.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F746A633C8A507A05F08373D5626CADA0D27730166B16D751A23E1C777A64EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/-_HU1iH4QXesz9121-2kSQ/zh-cn_image_0000002654797863.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38B7C336A067357AC93156F4E7FB93D60042338CAF938CCCE46A1CE2CDAE281)
 
 **解决措施**
 

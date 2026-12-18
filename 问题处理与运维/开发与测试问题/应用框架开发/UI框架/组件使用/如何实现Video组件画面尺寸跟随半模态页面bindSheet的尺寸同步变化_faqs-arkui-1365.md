@@ -120,7 +120,7 @@
 
   效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/u3fpbgnzSgyqve-r5O3dng/zh-cn_image_0000002658841301.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F811634A0C983C8E9B9271D0C803B04F27A446E2DB494DF0849BCE0A7698DF3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/u3fpbgnzSgyqve-r5O3dng/zh-cn_image_0000002658841301.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF58EA56A474A8B5C2CFBDEDC891BF1EA1DECF4F5A103FD333B5B03F4A100E6D "点击放大")
 * 方案二、Navigation配合NavDestinationMode.DIALOG。可以通过以下步骤实现：
   1. 根页面使用Navigation容器，并设置为单栏模式。后续步骤需要记录弹窗高度且在页面级UI存储，使用LocalStorage创建新实例并初始化，Entry页面添加storage。
   2. Video页面使用NavDestination子页面容器，并获取内部组件高度。按钮组件跳转弹窗页面。
@@ -340,5 +340,5 @@
 
   效果图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KQaBINlTRz6EnZsgYjhB-g/zh-cn_image_0000002628602034.png?HW-CC-KV=V1&HW-CC-Date=20261216T093745Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27D237AC0C67EA63FA75924A08DCBDC799DD3C6CE2240AFC9CA58380CA278C7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KQaBINlTRz6EnZsgYjhB-g/zh-cn_image_0000002628602034.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5375B1FD8949670C759D6AD45EAE4E5D97B93599F240E5B920F3A953E8455400 "点击放大")
 

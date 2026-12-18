@@ -65,21 +65,21 @@
 
      从下图可以看出，单段式拍照方式耗时达到了3.3s。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cyWZY_ljSZSXyfVY7y78nA/zh-cn_image_0000002628395116.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=64100566ECEF3602C80D98E99ABFFBA9A179ED48635546102A4B9ACD38DEC7AA "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/cyWZY_ljSZSXyfVY7y78nA/zh-cn_image_0000002628395116.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A89BC9107A63C82E53DEE050FA859B85E350115894126C31EE57FE600ED5B0 "点击放大")
 
      分段式拍照方式拍照耗时643ms。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UwDfhUbeSj-ajw4L28JLIQ/zh-cn_image_0000002658914337.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=64B11B1ECCC77643A28D140AF9D9B9E04E7B713248C142F686E6E56E0D8360BF "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UwDfhUbeSj-ajw4L28JLIQ/zh-cn_image_0000002658914337.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF7C4B6EDDEA4CC558F5D2EF64B2ACB6976A40DCBFFB2F75E18E18FBB3585D5 "点击放大")
 2. 如果是单段式拍照方式，在拍照过程中通过多帧融合以及多个底层算法处理之后返回一张高质量图片，完成时延比较长，导致拍照慢，可更换成分段式拍照方式。
 3. 如果是分段式拍照方式，拍照慢需要分析耗时集中在哪部分。 首先使用[布局分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector)工具ArkUI Inspector抓取拍照加载过程的页面布局，确认加载动效使用的是什么组件，如下图中可看到加载动效使用的是LoadingProgress，以及组件ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SN1_UmE4S8ql-SYPRs0aiA/zh-cn_image_0000002658794385.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=804E11C9BD17B215091CD8960C2F0284627C062E479420835415A6CD09965446)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SN1_UmE4S8ql-SYPRs0aiA/zh-cn_image_0000002658794385.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B726FA6E62481AF451A2B27A619EFA88EEA493B4651FC5FEAF1EA64035DE267)
 
    然后使用[Frame分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)工具抓取拍照整体阶段的Trace信息，根据PhotoOutputNapi::Capture或HStreamCapture::Capture、PhotoListener::OnBufferAvailable确定应用调用拍照接口到获取图像数据阶段的耗时，根据LoadingProgress组件首次绘制和最后一次绘制的Trace点（H:FrameNode[LoadingProgress][id:组件ID]::RenderTask）来确定应用处理图像数据的耗时。
 
    从下图中可看到整体耗时2.2s，耗时较多的是应用处理图像数据部分，达到1.6s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/rSjYAUQGRnu7RFmN5FhVoA/zh-cn_image_0000002628555020.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EB0F793A61A6BC2D54420241F3B344968588A5CFC3CE7737A95601EC92D5C85 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/rSjYAUQGRnu7RFmN5FhVoA/zh-cn_image_0000002628555020.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D4B0AFCADD5F04850F58F31DD39381FEB0324A0D192E8A20C4EBA412B61B7E "点击放大")
 
 ## 分析结论
 

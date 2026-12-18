@@ -2,7 +2,7 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/_gME2viRR5mpLMU9rrXngg/zh-cn_image_0000002807782942.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF847CA0D408A7FD68FF140278041BFDE489B191A9F1FBF0B7FFF94C8E83E48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/zfymaqpJRSW1TPV11kU0RA/zh-cn_image_0000002810392066.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6135F3509D324EF75122F82321CDEB7BCF54DDFCE036023C58D4E6EA38673D2)
 
 本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent(应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
@@ -43,7 +43,7 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Jv2ccTFISH67E688-1GsVg/zh-cn_image_0000002835662943.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=129CFED0E82920641B59C5A964BA00DFF13F1CE7F61E22BB7F0713CC5AC743CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/bGQB6H49Q8qD-G2M-UNkAw/zh-cn_image_0000002838552001.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=615E1F9A79A61164AA7070A80E2CA6AD8514898FFB6AF127BC0E2BFBE20F80F0)
 > 说明
 >
 > 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
@@ -92,7 +92,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/PWYBD5xXQwGpPjhdukut3g/zh-cn_image_0000002835942945.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A54054D6A4D5DE8A975F745015A22E7AB83849B2AAB892A9086EF729A53F099)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/aPoQhBKBQ7666nScZ6HXMA/zh-cn_image_0000002838672013.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A81D9EAD5BB8AACEFDAEC1CD7603D0EF46B037236879B22DB8BEA091DFFC6F)
 
 1. APM代码早于业务代码。
 

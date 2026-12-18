@@ -242,5 +242,5 @@ struct Index {
 
 拍摄照片如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tFdRV0B2TUC0dLbY1139lw/zh-cn_image_0000002628552486.png?HW-CC-KV=V1&HW-CC-Date=20261216T093749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5D0288DE4BAE69E4B74887B8C67DE485B0756EC313DF9C70BFEF59744FA5C0D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/tFdRV0B2TUC0dLbY1139lw/zh-cn_image_0000002628552486.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D238835A58024E60A714C092A07DC41D360E7FBE3CF0623F2E32A484AAF697 "点击放大")
 

@@ -18,29 +18,33 @@ HarmonyOS自发布以来持续深化安全与隐私能力体系建设：从早�
 
 以下列举了防窥保护能力的典型应用场景。需要注意的是，这些场景仅为示例，开发者应根据应用的实际业务特点和用户隐私需求，灵活运用防窥保护能力，而不必局限于这些场景。任何涉及敏感信息展示的应用场景都可以考虑接入防窥保护。
 
-1. 金融类应用汇集了大量的财务敏感信息------账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 ****，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bYoP1Og9Rl23C0ZgPtGwCg/zh-cn_image_0000002807106878.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=416F0396B65E3E70D0B7319F2071E958AEED7CA63895315261115E44284694EA "单击放大")
+1. 金融类应用汇集了大量的财务敏感信息------账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 ****，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下：
 
-2. 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/x5dRwoprR4WQqZu_cjJyTA/zh-cn_image_0000002835546589.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A36DF9E07E8C8BF3097CA51A856778896CA77A944703EE5260736B785B7BED "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-a84w1Q3SOiLpcA78GG0UA/zh-cn_image_0000002838707091.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C54A03589510B1E3766F8871E36350366D351E61B2DBF510F33430BCA0CEA1F)
+2. 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下：
 
-3. 即时通讯是隐私敏感度最高的应用场景之一------消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/CcICfUVXS2eOGN9V476gqQ/zh-cn_image_0000002835546583.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96475CE573A6A0ADFBA30F5BC9C46E404353E79BF222C137DCE0EA4CB01306F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/AWdcx_9GQze-lr66jNELAw/zh-cn_image_0000002810427164.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1FFEA945153DBDAEBD070B540091F9A84DAD6C347844E52BB3FA8B963E2584E)
+3. 即时通讯是隐私敏感度最高的应用场景之一------消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下：
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Nb85yB2ERByYAFEby8zyCg/zh-cn_image_0000002838587077.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=654A384D786534EF21E12B13C01B003749732E7005453DA247098D8FAC030A0D)
 
 ## 案例实现
 
-本节以用户隐私安全的财务场景为例，介绍[DlpAntiPeep（防窥保护](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api)）能力的完整接入方案。
+本节以用户隐私安全的财务场景为例，介绍[dlpAntiPeep](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api)[DlpAntiPeep（防窥保护](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api)）能力的完整接入方案。
 
 ### 实现原理
 
-dlpAntiPeep能力属于[Device Security Kit（设备安全服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)，通过前置摄像头实时分析屏幕前的人员情况，将结果以[DlpAntiPeepStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#dlpantipeepstatus)枚举值的形式通知应用。核心优势在于系统级的实时感知与应用层的灵活响应，开发者无需自行实现人脸检测算法，只需调用少量API即可为应用添加防窥保护功能。
+dlpAntiPeep能力属于[Device Security Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)[Device Security Kit（设备安全服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)，通过前置摄像头实时分析屏幕前的人员情况，将结果以[DlpAntiPeepStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#dlpantipeepstatus)枚举值的形式通知应用。核心优势在于系统级的实时感知与应用层的灵活响应，开发者无需自行实现人脸检测算法，只需调用少量API即可为应用添加防窥保护功能。
 
 整体实现流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/-ztRnyiPQSK6EsoI5GAWrQ/zh-cn_image_0000002835546585.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B74FA307090AC47BAF89640CEB8B470AB460E03D70058FCE84E6BDC6F1FEB2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MZ7cKuIPSjCNwly-O6rXgQ/zh-cn_image_0000002810587158.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=50478B784032A4A0B962DD55530E3BD4A2DAC3FBD177BFB48D796D16A9E28279)
 
-#### 开发前置条件
+### 开发前置条件
 
-在正式接入防窥保护能力前，开发者需要引导用户授权打开防窥保护开关。防窥保护功能需要用户在系统设置中主动开启，应用才能获取相关权限并启用防窥能力。API23版本开始，可调用[requestAntiPeepOptions(context)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/devicesecurity-dlpantipeep-api#requestantipeepoptions)拉起弹窗，弹窗中开启系统设置中的防窥保护按钮，此接口避免了用户主动转到设置中开启按钮。
+在正式接入防窥保护能力前，开发者需要引导用户授权打开防窥保护开关。防窥保护功能需要用户在系统设置中主动开启，应用才能获取相关权限并启用防窥能力。API23版本开始，可调用[requestAntiPeepOptions()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#requestantipeepoptions)拉起弹窗，弹窗中开启系统设置中的防窥保护按钮，此接口避免了用户主动转到设置中开启按钮。
 
-```typescript
+```TypeScript
 // Request the system to obtain the configuration options for anti-peeping protection
 const result = await dlpAntiPeep.requestAntiPeepOptions(context);
 ```
@@ -49,13 +53,13 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
 
 1. 检测设备能力并查询开关状态：使用[canIUse()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-syscap#caniuse)检测设备是否支持防窥能力，再调用[isDlpAntiPeepSwitchOn()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#isdlpantipeepswitchon)确认用户已开启系统开关，两项条件均满足后才进行后续初始化。
 
-   ```typescript
+   ```TypeScript
    export function canUseAntiPeep(): boolean {
      return canIUse('SystemCapability.Security.DlpAntiPeep');
    }
    ```
 
-   ```typescript
+   ```TypeScript
    export async function isAntiPeepOn(): Promise<boolean> {
      try {
        if (canUseAntiPeep()) {
@@ -74,7 +78,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
 
 2. 获取当前窥视状态并注册监听：调用[getDlpAntiPeepInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#getdlpantipeepinfo)同步获取页面展示时的初始状态。
 
-   ```screen
+   ```TypeScript
    if (canUseAntiPeep()) {
      isAntiPeepOn().then(async (opened) => {
        if (opened) {
@@ -88,7 +92,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
    }
    ```
 
-   ```typescript
+   ```TypeScript
    export function getAntiPeepInfo(): dlpAntiPeep.DlpAntiPeepStatus {
      try {
        if (canUseAntiPeep()) {
@@ -105,9 +109,9 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
    }
    ```
 
-3. 根据窥视状态切换敏感信息显示：在状态回调中，当状态为[DlpAntiPeepStatus.HIDE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#dlpantipeepstatus)时将@State修饰的金额变量替换为 ****，状态为[DlpAntiPeepStatus.PASS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#dlpantipeepstatus)时恢复真实数值，ArkUI框架自动触发界面刷新。
+3. 根据窥视状态切换敏感信息显示：在状态回调中，当[DlpAntiPeepStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#dlpantipeepstatus)状态为DlpAntiPeepStatus.HIDE时，将@State修饰的金额变量替换为 ****，状态为DlpAntiPeepStatus.PASS时恢复真实数值，ArkUI框架自动触发界面刷新。
 
-   ```screen
+   ```TypeScript
    if (canUseAntiPeep()) {
      isAntiPeepOn().then(async (opened) => {
        if (opened) {
@@ -122,7 +126,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
    }
    ```
 
-   ```typescript
+   ```TypeScript
    private async handleAntiPeepStatus(status: dlpAntiPeep.DlpAntiPeepStatus) {
      if (canUseAntiPeep()) {
        switch (status) {
@@ -148,7 +152,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
 
 4. 实时监听：通过[on("dlpAntiPeep")](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#ondlpantipeep)注册监听，确保状态变化时立即响应，更新界面内容。
 
-   ```typescript
+   ```TypeScript
    private antiPeepCB: AntiPeepCallback = {
      onStatusChanged: async (status: dlpAntiPeep.DlpAntiPeepStatus): Promise<void> => {
        await this.handleAntiPeepStatus(status);
@@ -156,7 +160,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
    };
    ```
 
-   ```typescript
+   ```TypeScript
    export function listenOnAntiPeepStatus(antiPeepCB: AntiPeepCallback): boolean {
      try {
        if (canUseAntiPeep()) {
@@ -183,7 +187,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
 
 5. 触发系统防窥蒙层（可选）：当用户开启了防窥蒙层开关且检测到窥视时，在切换敏感信息显示函数handleAntiPeepStatus()中调用[setAntiPeepMaskLayer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#setantipeepmasklayer)拉起系统级蒙层覆盖整个窗口。建议开发者在检测到窥视状态后调用一次即可，频繁调用可能对用户体验造成影响。直到用户重新进入页面前不再重复触发。
 
-   ```typescript
+   ```TypeScript
    case dlpAntiPeep.DlpAntiPeepStatus.HIDE:
      if (this.isShowToggle && this.isToggleOpened) {
        try {
@@ -201,7 +205,7 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
      break;
    ```
 
-   ```typescript
+   ```TypeScript
    export function showSystemMaskLayer(windowId: number): Promise<boolean> {
      return new Promise((resolve) => {
        try {
@@ -224,9 +228,9 @@ const result = await dlpAntiPeep.requestAntiPeepOptions(context);
    }
    ```
 
-6. 页面销毁时取消监听：在[aboutToDisappear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttodisappear)生命周期中调用[off("dlpAntiPeep")](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#offdlpantipeep)取消监听，防止页面销毁后回调仍然触发导致内存泄漏。
+6. 页面销毁时取消监听：在[aboutToDisappear()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-custom-component-lifecycle#abouttoappear)生命周期中调用[off("dlpAntiPeep")](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-dlpantipeep-api#offdlpantipeep)取消监听，防止页面销毁后回调仍然触发导致内存泄漏。
 
-```typescript
+```TypeScript
 aboutToDisappear(): void {
   if (this.isListenOn) {
     listenOffAntiPeepStatus();
@@ -236,7 +240,7 @@ aboutToDisappear(): void {
 }
 ```
 
-```typescript
+```TypeScript
 export function listenOffAntiPeepStatus() {
   try {
     if (canUseAntiPeep()) {
@@ -254,9 +258,9 @@ export function listenOffAntiPeepStatus() {
 
 防窥保护效果如下所示：
 
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**正常显示**|**窥视隐藏**|**系统防窥蒙层**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/-87FYtSSRSubQ_BPxy8v6w/zh-cn_image_0000002807106874.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C54CEFF23A0CD7E531773E891549770233E0EA8D69AC325AFC2D19C1D78B06 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/UxQYpiLxTSiLIpxv686d7A/zh-cn_image_0000002806946956.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4495C0182E97E4F12530CEE562D868FCB988D4BEC0D78DCBD0DBD8FF34E850 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/gooP9TlORZCqfo-KWc7npg/zh-cn_image_0000002807106872.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CF348BC27778A7D2D6C8A181640EBFD698D5AF4AAFCC185D426A7207B21460 "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/syFwfECoQ_yUl9vDHGX5hw/zh-cn_image_0000002838707093.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=748ED62F5CFD8D258B78B9243BDF64708E14EFDEBA47F76C9B9AB3413D3ED4FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/RUJLVfWbTMi7j0_doQkzwQ/zh-cn_image_0000002810427166.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0C1759E04988E9F8003BAC927C407DF6D61CDD2252EB0F1F5B27C49D6023BE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/tSgJYPccTHG8eGTS35YJkQ/zh-cn_image_0000002838587079.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4403CC7D9E6C367B8AD20CC340F3D3948F26E41162FA204DCD74E2389F4CE830)|
 
 > 注意
 >
@@ -271,16 +275,20 @@ export function listenOffAntiPeepStatus() {
 ## 约束与限制
 
 1. API版本：dlpAntiPeep相关api接口需保证API版本20及以上。
+
 2. 防窥保护能力当前仅支持Phone设备。
+
 3. 本功能通过低功耗传感器智能判断您的周边环境，仅当机主本人浏览指定应用、并存在有他人注视屏幕的风险时，系统才会自动提示。识别过程均在设备端完成，不会泄露用户的隐私。
+
 4. 当人脸处于暗光、强光、逆光等环境，或手机与人脸位置角度过大时，识别成功率可能会受到影响。
+
 5. 如系统检测到身边有人像类物品（如：人物海报）时，可能会进行提示。
 
 ## 总结
 
 本文介绍了基于HarmonyOS dlpAntiPeep能力实现应用防窥保护的完整方案，覆盖用户隐私安全、短视频浏览、即时通讯三类典型场景。核心接入步骤为：通过isDlpAntiPeepSwitchOn()确认用户授权、getDlpAntiPeepInfo()获取初始状态on('dlpAntiPeep', callback)实时监听，并在回调中根据DlpAntiPeepStatus枚举值灵活控制敏感信息的显示与隐藏。
 
-接下来，可进一步探索[Device Security Kit（设备安全服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)中的其他安全能力，结合应用的具体业务场景设计更完善的隐私保护方案。
+接下来，可进一步探索[DeviceSecurityKit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)[Device Security Kit（设备安全服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/device-security-api)中的其他安全能力，结合应用的具体业务场景设计更完善的隐私保护方案。
 
 ## 示例代码
 

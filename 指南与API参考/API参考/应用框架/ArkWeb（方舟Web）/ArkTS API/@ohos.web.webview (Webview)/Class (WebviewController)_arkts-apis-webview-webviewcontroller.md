@@ -8926,7 +8926,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Entry
 @Component
 struct WebComponent {
-  controller: WebviewController = new webview.WebviewController();
+  controller: webview.WebviewController = new webview.WebviewController();
   uiContext: UIContext = this.getUIContext();
 
   build() {
@@ -9112,7 +9112,7 @@ struct Index {
 
 > phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-trimMemoryByPressureLevel(level: PressureLevel): void
+static trimMemoryByPressureLevel(level: PressureLevel): void
 
 根据指定的内存压力等级，主动清理Web组件占用的缓存。
 

@@ -8,7 +8,7 @@
 >
 > 注意：团结引擎1.8.1～1.9.0版本在Tablet设备上存在未捕获异常的问题，详细信息请参见[本文FAQ](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/graphics-accelerate-launch-faq-11)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/61WPiIYfQHSkc3HNczp33Q/zh-cn_image_0000002805986222.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F30584055D5986ACCF5990330CF227129B710803D2C11BD901057FA808F799F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8p4sWArQaiBaZ2cAzadIA/zh-cn_image_0000002838524591.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F3D642A2EE670DCDFB9812C5A0A6B928EF05DB45FD37A40D46CA0E6561FE48)
 
 1. 用户启动游戏。
 
@@ -36,7 +36,7 @@
 
 ## 生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EDxSJ0IXTWq8KiMnPIxkiA/zh-cn_image_0000002834465905.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A1E2B387181D1F30AF6A4F99806F41C1CA573186009F54CAC5725DA3832687)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ga8qWU4PRsuc-TbhrU1HDQ/zh-cn_image_0000002810524690.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7AD94A23E44F2199371291EEA442D155C18FC3E4416BFD9A166D75327A77519)
 
 * 游戏冷启动场景
 

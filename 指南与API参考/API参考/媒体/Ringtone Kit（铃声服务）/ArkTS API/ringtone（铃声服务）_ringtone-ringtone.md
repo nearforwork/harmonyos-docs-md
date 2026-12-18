@@ -126,14 +126,14 @@ getSupportedRingtoneTypes(mediaType: uniformTypeDescriptor.UniformDataType): Arr
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:--------|
-|mediaType|[uniformTypeDescriptor.UniformDataType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-uniformtypedescriptor#uniformdatatype)|是|待查询的文件类型。|
+|:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------------|
+|mediaType|[uniformTypeDescriptor.UniformDataType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-uniformtypedescriptor#uniformdatatype)|是|待查询的文件类型，仅支持general.audio和general.video类型。|
 
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------|:--------------|
-|Array<[RingtoneType](#ringtonetype)>|当前系统支持自定义的铃声类型。|
+|:-----------------------------------|:-----------------------------------|
+|Array<[RingtoneType](#ringtonetype)>|当前系统支持自定义的铃声类型，mediaType非有效类型时返回空列表。|
 
 **示例：**
 

@@ -12,15 +12,15 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 
 先排查服务端是否正常广播数据，以下日志表示服务端广播日志正常打印：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/UENzDqZ1TXq4_eeWTEs2tg/zh-cn_image_0000002795167129.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=84B4508DA6E3090FB47C81AFF64FEDFA928DDF2C794B2ADAAACCAB00D68AAB9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/UENzDqZ1TXq4_eeWTEs2tg/zh-cn_image_0000002795167129.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC00B932517C8233A961D8D815F24CD8A0EE493FF4AA4A7D484E36C1F78706E6 "点击放大")
 
 再排查客户端是否正常接收数据，发现客户端BLECharacteristicChanges事件回调日志打印到第30次后结束打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/KlFcaEIWSs-7x8F1kd0yUQ/zh-cn_image_0000002795167133.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E84AD94D0F93FA264174C559A39E08992F9B770B50E3A63B834DB3E08A9FB27 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/KlFcaEIWSs-7x8F1kd0yUQ/zh-cn_image_0000002795167133.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=938A05461BB542310E7E5EDEFFDAC5957DB8529C79C7EEB863E5C69D56E8FF3C "点击放大")
 
 蓝牙中的Hilog日志显示客户端NotifyCallback同样只执行30次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/er4M-L1JSninU9cBSP-NmQ/zh-cn_image_0000002765608640.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7043ECE1A9FC330635AE0EB57AEF3FB8DF0D1AF127B1BBCEFB9EF709308D18 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/er4M-L1JSninU9cBSP-NmQ/zh-cn_image_0000002765608640.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22AEAE5795836FE49C02167EF55DC25E5DAD3DD30DDF109DD73F65A169A3326 "点击放大")
 
 翻看BLE蓝牙服务端文档发现，当服务端收到写入描述符请求时，根据写入请求[DescriptorWriteRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#descriptorwriterequest)的needRsp判断是否需要调用[sendResponse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#sendresponse)进行回复。
 
@@ -36,7 +36,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 
 验证结果可以看出客户端的BLECharacteristicChange回调函数已经持续执行超过30次。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w1AYjimQTpqbxeYceaGInA/zh-cn_image_0000002765769036.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DDA337B753374B36DF2648344728BF4E6310E2896EE839E8D139A8687FD55D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w1AYjimQTpqbxeYceaGInA/zh-cn_image_0000002765769036.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF3F15825AA44BADB5FB494D78B144C486B83BA31268FE4E1A477C9A31E03CC "点击放大")
 
 ## BLE蓝牙调用setCharacteristicChangeNotification接口报错2900007或2900099
 
@@ -47,7 +47,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
 ### 定位过程
 
 * 排查server端（server端以HarmonyOS NEXT设备为例）是否创建了[on('descriptorWrite')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#ondescriptorwrite)监听。若server端没有创建此监听，将无法接收到client端发来的描述符请求，client端setCharacteristicChangeNotification接口将会处于持续请求的阻塞状态。
-* 排查server端接收到client端发来的描述符请求后，是否及时应答（检查日志是否返回OnSetNotifyCharacteristic关键字）。若server端在接收到client端发来的描述符请求后没有及时调用sendResponse接口应答，client端setCharacteristicChangeNotification接口同样会处于持续请求的阻塞状态。参考错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sGBJ_iEBRT-2NFDddK_Mww/zh-cn_image_0000002795048421.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=34E513BD1E320CD206103B6B82BEE16800FD8FF389091A947F4101692F04BCD5 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/4t3jBDahS9ujb-qNZamw2g/zh-cn_image_0000002795048477.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=275E0F662392594A91302950AAF99319ABED84149B79FC6DB8F72E7F8C386E92 "点击放大")
+* 排查server端接收到client端发来的描述符请求后，是否及时应答（检查日志是否返回OnSetNotifyCharacteristic关键字）。若server端在接收到client端发来的描述符请求后没有及时调用sendResponse接口应答，client端setCharacteristicChangeNotification接口同样会处于持续请求的阻塞状态。参考错误日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/sGBJ_iEBRT-2NFDddK_Mww/zh-cn_image_0000002795048421.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=58899E2FCC4631966D1EF84EC07C5AC1E301A00F51C20BE0B3E3A8CF6AA82FD8 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/4t3jBDahS9ujb-qNZamw2g/zh-cn_image_0000002795048477.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D6EA9FDE31E30B1E128F867EC92307356D748B5B6DC868019399811763DC891 "点击放大")
 
 * 检查client端调用setCharacteristicChangeNotification接口时，是否有其它异步接口调用未完成，导致setCharacteristicChangeNotification接口调用被阻塞。排查方式如下：
   * 通过在接口回调中设置日志打印，查看接口调用的完整顺序流程。从创建对象实例到数据传输，BLE蓝牙client端接口调用顺序参考如下：
@@ -60,7 +60,7 @@ BLE蓝牙服务端和客户端连接成功后，客户端收到服务端约30次
     7. 调用[writeCharacteristicValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#writecharacteristicvalue)接口向server端写入特征值数据。
   * 排查系统日志输出。可在问题复现后[生成hilog日志](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog#hilog日志生成)，查看日志中各接口调用开始/完成时，系统日志输出的时间点，从而判断是否出现了接口调用阻塞情况。
 
-    如：setCharacteristicChangeNotification接口调用开始时，系统日志中会打印出关键字setCharacteristicChangeNotification。接口调用完成时，可通过setCharacteristicChangeNotification接口Callback回调中自定义的日志进行判断。参考问题日志如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2bxd_5EfS8GRQDEdysohEw/zh-cn_image_0000002765769698.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E542CCA4E45053082466BBFB1626DEE8A4BC83108A3001851B310F27BB2CD185 "点击放大")
+    如：setCharacteristicChangeNotification接口调用开始时，系统日志中会打印出关键字setCharacteristicChangeNotification。接口调用完成时，可通过setCharacteristicChangeNotification接口Callback回调中自定义的日志进行判断。参考问题日志如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2bxd_5EfS8GRQDEdysohEw/zh-cn_image_0000002765769698.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1A9F3DFAA1186D63AD8595C5FE2753B35BE526810A1838A5F9F8CF6D58F016 "点击放大")
 
 ### 分析结论
 

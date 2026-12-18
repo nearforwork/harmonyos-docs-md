@@ -247,21 +247,21 @@ Failed to write the received data to the disk or application.
 
 1. 应用没有写文件权限。
 
-2. 调用[request](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#request)接口下载超过大小限制（API version 23之前限制为5MB，API version 23及之后的版本，限制为50MB），且未在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httprequestoptions)中设置maxLimit参数。
+2. 调用[request()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#request)接口下载超过大小限制（API version 23之前限制为5MB，API version 23及之后的版本，限制为50MB），且未在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httprequestoptions)中设置maxLimit参数。
 
 3. 磁盘空间不足。
 
-4. 上一次请求数据未接收完毕便调用[destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#destroy)销毁导致接收数据不完整。
+4. 上一次请求数据未接收完毕便调用[destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#destroy)销毁导致接收数据不完整。
 
 **处理步骤**
 
 1. 检查应用是否具有写文件权限。
 
-2. 若需下载超过5MB的数据，请在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httprequestoptions)中设置合适的maxLimit参数，或改用[requestInStream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#requestinstream10)接口发起流式请求。
+2. 若需下载超过5MB的数据，请在[HttpRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#httprequestoptions)中设置合适的maxLimit参数，或改用[requestInStream()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#requestinstream10)接口发起流式请求。
 
 3. 检查磁盘空间是否充足。
 
-4. 确保请求完成后再调用[destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#destroy)方法。
+4. 确保请求完成后再调用[destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-http#destroy)方法。
 
 5. 可查看日志关键词"HttpClient CURLcode result 23"定位该错误。
 
@@ -347,7 +347,7 @@ Operation timeout.
 
 4. 服务器负载过高，处理速度缓慢。
 
-5. 调用[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，导致域名解析到过期或错误的IP地址，连接无法建立。
+5. 调用[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，导致域名解析到过期或错误的IP地址，连接无法建立。
 
 **处理步骤**
 
@@ -357,7 +357,7 @@ Operation timeout.
 
 3. 排查服务器负载情况。
 
-4. 检查是否通过[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试。
+4. 检查是否通过[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试。
 
 5. 可查看日志关键词"HttpClient CURLcode result 28"定位该错误。
 
@@ -441,7 +441,7 @@ Failed to receive data from the peer.
 
 3. 对端发送数据过程中出现异常。
 
-4. 调用[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，但规则中IP地址已失效，导致向错误的地址发送请求后无法接收响应。
+4. 调用[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，但规则中IP地址已失效，导致向错误的地址发送请求后无法接收响应。
 
 **处理步骤**
 
@@ -451,7 +451,7 @@ Failed to receive data from the peer.
 
 3. 重新发起请求尝试。
 
-4. 检查是否通过[connection.addCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试，确保域名解析到正确的IP地址。
+4. 检查是否通过[connection.addCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionaddcustomdnsrule11)设置了自定义DNS规则，若设置的IP地址已过期或错误，调用[removeCustomDnsRule()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionremovecustomdnsrule11)或[clearCustomDnsRules()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#connectionclearcustomdnsrules11)清除规则后重试，确保域名解析到正确的IP地址。
 
 5. 可查看日志关键词"HttpClient CURLcode result 56"定位该错误。
 

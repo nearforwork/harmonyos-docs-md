@@ -429,7 +429,7 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/XcZ1LXwLTYuI06xk1YzVUQ/zh-cn_image_0000002805987578.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=35C9339C31F3C43ABE09614ACA71842ABC172D9BDDB25ED607A8B2565E141D0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/xBYFzvN5TfanFrD7COSFiA/zh-cn_image_0000002838525939.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=63AD25FEA015BEAEB6AA51E74CB8890BD0CE2E63323196E3FD6741116A901B24)
 
 ### 示例2（判断密码是否正确）
 
@@ -506,5 +506,5 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/dJVLJanRRLCZmIz4DXi2NA/zh-cn_image_0000002834467267.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061755Z&HW-CC-Expire=31536000000&HW-CC-Sign=93BDBDB52558F8992911C268FCAEEEB857B8A6D7B18DA6FD5586CFC65E9E86AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/LiJlgtymQ8C5kVYGMZIs6Q/zh-cn_image_0000002810526036.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3612D6FD1B07336E61B72422D408A6CFD45B1F7446F738A9BC9C28F0E3C35970)
 

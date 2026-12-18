@@ -16,7 +16,7 @@
 
 以指纹认证为例，控件使用效果如图所示。应用集成嵌入式用户身份认证控件后，用户点击左图中的指纹图标（即嵌入式用户身份认证控件），系统将自动拉起右图中的系统身份认证控件，完成身份认证。开发者无需通过接口发起身份认证请求，简化了认证流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/TquTpu-3T4miIf-sytUQJA/zh-cn_image_0000002834385487.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=046579C48663ECB2E1ABE30311D0181D4C89D659878867C813ADBE5CF7E491D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/q71EimNcQTeE--htpc4XQA/zh-cn_image_0000002810364274.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=7967FF98DF4301AB259D4FBF8435FDDF78C875E436CF6E3FB228B067220B20D1)
 
 ## 示例
 

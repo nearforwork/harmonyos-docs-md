@@ -282,7 +282,7 @@ setEthEapConfig(config: EthEapConfig): void
 
 设置以太网802.1X认证配置，配置将加密并持久化保存。
 
-多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap](#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange](#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
+多次调用本接口时，若config参数中任意字段发生变化，会触发一次自动认证流程。如果802.1X功能或自动认证已禁用，则保存配置并停止自动认证；如果当前认证由企业应用通过[eap.startEthEap()](#eapstartetheap)发起，则仅保存配置，不触发自动认证，企业应用仍保留认证控制权。认证结果通过[eap.onStateChange()](#eaponstatechange)注册的回调返回，本接口调用返回不代表认证成功。
 
 **起始版本：** 26.0.1
 
@@ -599,7 +599,7 @@ connect(action: EthEapConnectAction): Promise<void>
 
 手动触发或断开以太网802.1X认证。使用Promise异步回调。
 
-当action为ACTION_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange](#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
+当action为ACTION_CONNECT时，使用已保存的802.1X认证配置重新触发认证；未保存802.1X认证配置时，操作失败。认证结果通过[eap.onStateChange()](#eaponstatechange)注册的回调返回。若当前认证由企业应用通过eap.startEthEap发起，则本接口不生效，仍保持原有认证。
 
 当action为ACTION_DISCONNECT时，停止自动认证及重试，退出当前以太网802.1X认证，并将认证状态重置为[STATE_IDLE](#etheapstate)。
 
@@ -757,8 +757,8 @@ EAP信息。
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 |名称|类型|只读|可选|说明|
-|:-------|:------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|profile|[EthEapProfile](#etheapprofile)|否|否|EAP配置信息。通过[eap.setEthEapConfig](#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig](#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。|
+|:-------|:------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|profile|[EthEapProfile](#etheapprofile)|否|否|EAP配置信息。通过[eap.setEthEapConfig()](#eapsetetheapconfig)设置时，password、certPassword传入空字符串或certEntry传入空数组表示保留原值；通过[eap.getEthEapConfig()](#eapgetetheapconfig)获取时，password、certPassword返回空字符串，certEntry返回空数组。|
 |enabled|boolean|否|否|是否启用802.1X功能。true表示启用，false表示禁用。|
 |autoAuth|boolean|否|否|是否在连接网线或设备启动时自动发起认证。true表示自动发起，false表示不自动发起。|
 |locked|boolean|否|否|是否锁定配置。true表示锁定，false表示未锁定。锁定后，除解锁外，不允许修改配置。|
@@ -787,7 +787,7 @@ EAP信息。
 
 > phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
-以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo](#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange](#eaponstatechange)注册的回调返回。
+以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo()](#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange()](#eaponstatechange)注册的回调返回。
 
 **起始版本：** 26.0.1
 
@@ -805,7 +805,7 @@ EAP信息。
 
 > phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
-以太网802.1X认证操作枚举，用于[eap.connect](#eapconnect)。
+以太网802.1X认证操作枚举，用于[eap.connect()](#eapconnect)。
 
 **起始版本：** 26.0.1
 

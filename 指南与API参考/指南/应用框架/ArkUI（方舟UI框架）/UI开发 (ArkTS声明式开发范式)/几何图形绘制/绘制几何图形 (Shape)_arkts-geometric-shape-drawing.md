@@ -32,7 +32,7 @@
   Circle({ width: 150, height: 150 })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GKVGJsTKR0yds9Y1L26oKg/zh-cn_image_0000002806145118.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9BE0CCB6B8731193752E4D79D34EFFD6761A70AA68380027DE15C174987291)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ewd2QxPaRc6caCDvFxdtqQ/zh-cn_image_0000002810523652.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C50BB56B318F4FCD29F30B36509E5B3C89AB396641B7D59089B18A153455F276)
 
 ## 形状视口viewPort
 
@@ -112,7 +112,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/tc424_jgS4CUVa7M1qzdUw/zh-cn_image_0000002834384875.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=3943802D95995CB0FB82CF1F87DCA20CB666AED2A5AE9D6935B765FD46F6C332)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PmrawHFBTuWzPGrHZ-ciww/zh-cn_image_0000002838483587.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67487726578AFC6E8FABEA4DF7DFE0206F92C742A8FA36A7DACD676EDFD93C6)
 * 创建一个宽高都为300的shape组件，背景色为黄色，创建一个宽高都为300的viewPort。用一个蓝色的矩形来填充viewPort，在viewPort中绘制一个半径为75的圆。
 
   ```TypeScript
@@ -143,7 +143,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/kRRz895-QtO1Vvc7wR-EQA/zh-cn_image_0000002805985182.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E32162864DE9E5484CA80701E02EEC1D933334A7788FA7C17B9777F26C4B08E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1SrJMTV1T9Gk_PvqAMpg9g/zh-cn_image_0000002810363660.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD663C11B065A8927060BA0FD6B7DD6D4A318582B37C8BA8A745829081891EED)
 * 创建一个宽高都为300的shape组件，背景色为黄色，创建一个宽高都为300的viewPort。用一个蓝色的矩形来填充viewPort，在viewPort中绘制一个半径为75的圆，将viewPort向右方和下方各平移150。
 
   ```TypeScript
@@ -174,7 +174,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/LUm98SJ6Q9C8Gj4p440WDQ/zh-cn_image_0000002834464869.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FE8819370DB9D80E3D5D3A7EB3407E6014FC65C60630F16FDBD549080E93F5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/rz8ArrkLTtuiYzYatQkFXQ/zh-cn_image_0000002838523557.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D434757360D82F2EDF98CDB8F4828852C727862F4A259A99A8FC072DEB1EFD)
 
 ## 自定义样式
 
@@ -195,7 +195,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeWidth(0)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/DvycI3GpT5eqFpobyQBRpA/zh-cn_image_0000002806145120.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11E079DA6A092BD3298DB1B62B8E92D44F55E41662F3CD489B6760E50C9A853)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nrZVEMUzTW2ziP0auHu5Jw/zh-cn_image_0000002810523654.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBC819D76521C95B37771A8211BDEC3B00AFE6DD54CFD1BBCF48D1F8821AD18)
 * 通过[stroke](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#stroke)可以设置组件边框颜色。
 
   ```TypeScript
@@ -207,7 +207,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .stroke(Color.Red)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/5Syv515SRVCGSEeBkb-VcA/zh-cn_image_0000002834384877.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C507C8A3902653E90108BDFB8D08126A3BCF881E94DCB9DBFC7C8E8CD34657)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AYyxSkAXQiynHM6HTvtGLA/zh-cn_image_0000002838483589.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=862CBD1B45B8D82ED94AA95DC272C3DE10132B089BA1B8B61EB1D89A3625326F)
 * 通过[strokeOpacity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#strokeopacity)可以设置边框透明度。
 
   ```TypeScript
@@ -221,7 +221,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeOpacity(0.2)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TuH96uotQeClxpb3OO7KEA/zh-cn_image_0000002805985184.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E200670FB06E14EE2A010FD4C913B77897ADBB44AF2A57A2EB75D9F5063A7A39)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/upZ7G7a7S2O0PrNg2uhNEw/zh-cn_image_0000002810363662.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=810D71A1A00E2432AB31DD0EF1D85D1843D695F3A34F469C2E730A58FA0AB7FB)
 * 通过[strokeLineJoin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#strokelinejoin)可以设置线条拐角绘制样式。拐角绘制样式分为Bevel(使用斜角连接路径段)、Miter(使用尖角连接路径段)、Round(使用圆角连接路径段)。
 
   ```TypeScript
@@ -236,7 +236,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeLineJoin(LineJoinStyle.Round)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/CsTQfXkBRcCuFeim_uwDpw/zh-cn_image_0000002834464871.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADD2726CC6142645CE13447314DE412A3E86F3DE1C634B2CB7D79C9335BAC1D2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UTpheI6NTPiqGtZjYINqwg/zh-cn_image_0000002838523559.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FEA6F73A5FCBDDD542BFF9DD60DDD8C1A50A42C379624FDBB77C1AAB2FB40B7)
 * 通过[strokeMiterLimit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#strokemiterlimit)设置斜接长度与边框宽度比值的极限值。
 
   斜接长度表示外边框外边交点到内边交点的距离，边框宽度即[strokeWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#strokewidth)属性的值。
@@ -266,7 +266,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .strokeMiterLimit(1.42)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/je1LhGU0RKqQ0bPfAUeB0g/zh-cn_image_0000002806145122.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDA327A43671142038D4C695E85DB14AC63BDFC5341CAA4A9B8FCF0ABCDE8815)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/hXA7JytpQrWD4JxFuXpBOA/zh-cn_image_0000002810523656.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1647D597FA9F8D11C9592C61ADEBC722DD5386D02D9C89BCBE9D09A5B324CF5)
 * 通过[antiAlias](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common#antialias)设置是否开启抗锯齿，默认值为true（开启抗锯齿）。
 
   ```TypeScript
@@ -279,7 +279,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .stroke(Color.Black)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jawnFmAET1WHZA4ZhzqleQ/zh-cn_image_0000002834384879.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEFA71BF81DEF93DF228B0E0AAE40CA3A70DA994112A8539481A20D03B257111)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/X1JMl4eYSOmtpwfPyGtCzg/zh-cn_image_0000002838483591.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4194F9B3FD35E6749C1FB18897E99722FB010851284739A9B806ACFEC4D1FF4)
 
   ```TypeScript
   // 关闭抗锯齿
@@ -292,7 +292,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
     .antiAlias(false)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/XrxecNE_R-O2DaOWL50cGw/zh-cn_image_0000002805985186.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE2FF21D686DCBA1981F48D23113ABAAD49F4B4D48BE8D3FB8A5F7B475A467C3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/EQMt1EJCS7iWwFDtMeS8FQ/zh-cn_image_0000002810363664.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B87FDC96286EAEDB50840ADEDADE74720F4159A4774B422EDC4B86C77F5914B)
 * 通过[mesh](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-shape#mesh8)设置网格效果，实现图像局部扭曲。
 
   > 说明
@@ -445,7 +445,7 @@ viewPort(value: { x?: number | string, y?: number | string, width?: number | str
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/9EFZ4quJTRS0mhHH2Iwq4w/zh-cn_image_0000002834464873.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B5C9D6DDDEE739A6EB0B0922A72FEF760C8C36F8861987BE4C1EF6CC349961)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/cYxdFkE2RQCL4fS3_eT_tQ/zh-cn_image_0000002838523561.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=602A6CE9E0A9FC8D2CB07C686A7E427BECF2FD03B52CCD52910E7A4B2A641C1E)
 
 ## 场景示例
 
@@ -481,7 +481,7 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/iL1BQyG4Rs-Omh2MeGhtxg/zh-cn_image_0000002806145124.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3337E5FEE7D46487E0FE210A58D528F2A30187ABBD10B1C0A76E73E50209A9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/2ydXSESRSXyzaX9NdVC-HQ/zh-cn_image_0000002810523658.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE527B3E60C2D2F1DBE452010010C281E260E31A3D39FAE2F20C9FA70AC6F513)
 
 ### 绘制圆和圆环
 
@@ -512,7 +512,7 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Iw9Gp9h1RHyQWiQKGcbmbA/zh-cn_image_0000002834384881.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B98C6FEE9F9A38FCCF2A3C7B802CF40C7D155CF11BA3CA0CD14694C5AA5B12F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ZiUkdzdRRkWrFXsMLLJeJA/zh-cn_image_0000002838483593.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=128B853B8A5489CA19F8F73EF2B327114205E75A722221DF24CAD54D45CC764C)
 
 ### UI视觉属性作用效果
 
@@ -537,5 +537,5 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8Q6hWsMtSEOJ4eyudsNIpA/zh-cn_image_0000002805985188.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0EC373929154B369D92B5B0531CD6A1D1E213AF1D82DF381E2C1E8702279C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ucCVzIdxTPqBN4_Gwq5ZqQ/zh-cn_image_0000002810363666.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5A782CE653F1B82EBB2E410BA2875D2C2E831F2452CD816DFE8F094DF039BC)
 

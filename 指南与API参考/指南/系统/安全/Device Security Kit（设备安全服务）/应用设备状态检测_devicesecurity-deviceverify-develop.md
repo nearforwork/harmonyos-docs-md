@@ -8,11 +8,11 @@
 
 ## 约束与限制
 
-应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，从5.1.1(19)版本开始，新增支持TV设备。
+应用设备状态检测（DeviceVerify）能力不支持模拟器。支持设备：Phone、Tablet、PC/2in1、Wearable，新增支持设备：TV，从API版本26.0.1开始，新增支持设备：Car。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KBb5PzjfSUayV3o2rqe55w/zh-cn_image_0000002834465439.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF16E38256D2F09C6674D76FB0763DCBC13921B4A4D2E2688AF5F37BED65D0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0FVtajBnS2OKpcpzeDQkUg/zh-cn_image_0000002810524228.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E5CEF40FEE7F979681DCD62ED5378551251E213291176E7CD38095266F19D4)
 
 流程说明：
 

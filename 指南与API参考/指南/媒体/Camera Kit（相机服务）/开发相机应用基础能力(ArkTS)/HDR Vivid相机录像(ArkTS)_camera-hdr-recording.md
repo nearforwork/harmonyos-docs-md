@@ -134,7 +134,7 @@ HarmonyOS支持调用接口，录制HDR Vivid视频，可以拍出层次表现�
    在创建预览输出、录像输出前执行步骤2获取配置项，提交会话配置前执行步骤6设置色彩空间，提交会话配置后执行步骤4设置视频防抖，其余流程按照正常录像流程开发。
    > 说明
    >
-   > 如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-stabilization#setvideostabilizationmode11)方法4. 设置视频防抖后，再通过[setColorSpace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-colormanagement#setcolorspace12)方法完成6.设置色彩空间。
+   > 如需在提交会话配置后，设置视频防抖模式和色彩空间，为避免相机输出流配置异常，请先通过[setVideoStabilizationMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-stabilization#setvideostabilizationmode11)方法4.设置视频防抖后，再通过[setColorSpace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-colormanagement#setcolorspace12)方法完成6.设置色彩空间。
 
    ```TypeScript
    async cameraHdrRecordingCase(context: common.Context, surfaceId: string): Promise<void> {

@@ -6,11 +6,11 @@
 
 **图1** 横屏应用示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1zP7F7hYS1aPf-wSxZzqww/zh-cn_image_0000002805986718.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DFFB168E161162A047E9440ABFA969073535797D19E9F422EF0A328B6A95F6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Odb-38E5QravAQrZJpycxw/zh-cn_image_0000002838525085.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F07B8593A85AF3A797C3777332343B9F4862B33FEA96CA2D7E1997FE0D15D44)
 
 **图2** 竖屏应用示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/kCDU_c_JTTOiISXWON1eZQ/zh-cn_image_0000002834466401.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5EC42CA53B72F52DE284A8502B5AF7D0FAAF3D467D8336AB02D1663CFA8BDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/U8oXoiRtS0mvP14K1DquXg/zh-cn_image_0000002810525182.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F4D75480C27EA15A72647E6F0296310AEE8F01B7F3959C341D5B0143C55FB0)
 
 ## 注册单向分享能力
 

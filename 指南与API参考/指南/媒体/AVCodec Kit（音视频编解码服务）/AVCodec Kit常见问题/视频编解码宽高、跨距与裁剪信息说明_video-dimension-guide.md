@@ -89,7 +89,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图1** NV12格式图像的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sqlnNNLTSVWDcTzy-M_dCw/zh-cn_image_0000002806145900.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=329D54D8E1B5F8FF6F490965E65402BB514A488E104DEC8B01BB5DE8D9AB823E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/t2Z2bH2MQraJk5wutJ92XQ/zh-cn_image_0000002838484371.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7093C8A6A5F514C9491DCD0CF453CF1E60C1F0BB20607668425250492E9A217)
 
 图1中各参数含义：
 
@@ -97,7 +97,7 @@ sliceHeight = height + padding_height        （垂直方向）
 |:----------|:---------------------------|:---------------------------|
 |width|OH_MD_KEY_WIDTH|开发者配置的图像有效宽度。|
 |height|OH_MD_KEY_HEIGHT|开发者配置的图像有效高度。|
-|stride|OH_MD_KEY_VIDEO_STRIDE|Buffer中每行的实际像素数（含右侧padding）。|
+|stride|OH_MD_KEY_VIDEO_STRIDE|Buffer中每行的实际字节数（含右侧padding）。|
 |sliceHeight|OH_MD_KEY_VIDEO_SLICE_HEIGHT|Y分量区域的实际行数（含底部padding）。|
 
 **解码器侧内存布局**
@@ -106,7 +106,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图2** 解码器输出Buffer的内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/f63Qp_TMTECnedK6AIl3LA/zh-cn_image_0000002834465657.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0489A894446255806F26339B17B484533154FA97BE870A7AF4A7D8CE4E94308D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/HNCColkUTDCgFIHBmlat7A/zh-cn_image_0000002810524446.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=132F7C876D017C502B7BE143AAF061FFCFABDF2D83C3DF24A1FCA757CBCF9D8E)
 
 图2中各参数含义：
 
@@ -114,7 +114,7 @@ sliceHeight = height + padding_height        （垂直方向）
 |:----------|:---------------------------|:---------------------------|
 |picWidth|OH_MD_KEY_VIDEO_PIC_WIDTH|解码后图像的实际有效宽度。|
 |picHeight|OH_MD_KEY_VIDEO_PIC_HEIGHT|解码后图像的实际有效高度。|
-|stride|OH_MD_KEY_VIDEO_STRIDE|Buffer中每行的实际像素数（含右侧padding）。|
+|stride|OH_MD_KEY_VIDEO_STRIDE|Buffer中每行的实际字节数（含右侧padding）。|
 |sliceHeight|OH_MD_KEY_VIDEO_SLICE_HEIGHT|Y分量区域的实际行数（含底部padding）。|
 
 ### Crop（裁剪矩形）
@@ -125,7 +125,7 @@ sliceHeight = height + padding_height        （垂直方向）
 
 **图3** 含crop信息时解码器侧内存布局示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/C9QETh_mTyqqfitt254oQA/zh-cn_image_0000002806145926.png?HW-CC-KV=V1&HW-CC-Date=20261215T061717Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30AEDC5AA8FD1C2842DAF7877B40E60AB785926F62CF8A9FF8FB0B359B08445)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/uDGJnW13S0asYEh2DQGTlw/zh-cn_image_0000002838484397.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=921C42C916B18427C247A9137921B78D58763964A4857ABE4130158863B0A173)
 
 解码器特有的4个裁剪参数定义了**有效显示区域**的矩形范围。
 
@@ -205,13 +205,13 @@ picHeight = cropBottom - cropTop + 1
 
 ### 场景一：向编码器输入Buffer写入数据
 
-在编码器Buffer模式下，编码器通过OnNeedInputBuffer回调提供可用的输入Buffer。开发者需要将原始图像数据拷贝到OH_AVBuffer中。当Buffer内存跨距大于配置宽高时，必须按行拷贝有效数据并跳过Padding区域，否则会导致画面错位。
+在编码器Buffer模式下，编码器通过OnNeedInputBuffer回调提供可用的输入Buffer。开发者需要将原始图像数据拷贝到OH_AVBuffer中。当Buffer内存跨距大于配置宽高时，必须按行拷贝有效数据并跳过padding区域，否则会导致画面错位。
 
 参考代码：视频编码开发指导-[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#buffer模式)步骤3、视频编码开发指导-[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#buffer模式)步骤8。
 
 ### 场景二：从解码器输出Buffer读取数据
 
-在解码器Buffer模式下，读取数据时需根据有效图像尺寸和跨距按行读取，并结合裁剪信息跳过Padding及无效边缘。
+在解码器Buffer模式下，读取数据时需根据有效图像尺寸和跨距按行读取，并结合裁剪信息跳过padding及无效边缘。
 
 参考代码：视频解码开发指导-[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-decoding#buffer模式)步骤3、视频解码开发指导-[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-decoding#buffer模式)步骤11。
 

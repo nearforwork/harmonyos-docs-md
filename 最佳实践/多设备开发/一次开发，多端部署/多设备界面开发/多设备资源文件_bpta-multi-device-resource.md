@@ -14,15 +14,15 @@
 
 ```screen
 └──entry/src/main/resources                                  // 资源区
-   ├──base                                                   // 默认存在的目录                                
-   │  ├──element        
+   ├──base                                                   // 默认存在的目录
+   │  ├──element
    │  │  ├──color.json                                       // 颜色资源
    │  │  ├──float.json                                       // 数字资源
    │  │  └──string.json                                      // 字符串资源
    │  ├──media                                               // 媒体资源
    │  └──profile                                             // 路由资源
-   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建 
-   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建 
+   ├──en_US                                                  // 限定词目录示例，需要开发者自行创建
+   ├──zh_CN                                                  // 限定词目录示例，需要开发者自行创建
    └──rawfile                                                // 原始文件目录
 ```
 
@@ -44,7 +44,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 在element目录的各个资源文件中，以"name-value"的形式定义资源，如下所示。而在media目录中，直接以文件名作为name，故开发者将文件放入media目录即可，无需再额外定义name。
 
-```screen
+```JSON
 {
     "color": [
         {
@@ -61,7 +61,7 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 
 ### 访问应用资源
 
-在工程中，通过 "$r('app.type.name')" 的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取 color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
+在工程中，通过"$r('app.type.name')"的形式引用应用资源。app代表是应用模块内resources目录中定义的资源；type 代表资源类型（或资源的存放位置），可以取color、float、string、plural和media，name代表资源命名，由开发者添加资源时确定。
 > 说明
 >
 > 可以查看声明式范式的[资源访问](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-categories-and-access#资源访问)，了解资源访问的更多细节。
@@ -77,11 +77,11 @@ base目录与限定词目录下面可以创建资源组目录，用于存放特�
 |my_float|float|60vp|80vp|
 |my_image|media|my_image.png（太阳图标）|my_image.png（月亮图标）|
 
-在代码中通过 "$r('app.type.name')" 的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
+在代码中通过"$r('app.type.name')"的形式使用应用资源，并分别在默认设备和平板上查看代码的运行效果，可以发现同一资源在不同设备上的取值不同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/J1TW9nmRQtm2TcrYFo3csA/zh-cn_image_0000002806948062.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D5104FE2E63CA13FB189AF87B5A2FA4D2B87B92B2FA2D52825CF64C97F12D4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/iPNMXqQESwyq_jjdb0tWlw/zh-cn_image_0000002838651599.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14411C2FCA7547D5BE6ECEA1139B4C77B93B66E319DD03E173D1FE558525651)
 
-```typescript
+```TypeScript
 @Entry
 @Component
 struct ResourceQualifier {

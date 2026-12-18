@@ -6,23 +6,23 @@
 
 * **分段式拍照**是系统相机开发的重要功能之一，即相机拍照可输出低质量图用作缩略图，提升用户感知拍照速度，同时使用高质量图保证最后的成图质量达到系统相机的水平，既满足了图像处理算法的需求，又不会阻塞前台的拍照速度，构筑相机性能竞争力，提升了用户的体验。
 
-
 * **单段式拍照**是指在拍照过程中通过多帧融合以及多个底层算法处理之后返回一张高质量图片，这样导致Shot2See（用户点击拍照控件到在缩略图显示区域显示缩略图的过程）完成时延比较长。
 
 分段式与单段式拍照的全质量图输出质量一致，但输出低质量图场景下单段式更优。如果开发者不需要获取全质量图并且也不考虑Shot2See的完成时延，建议使用单段式拍照，否则的话，建议使用分段式拍照。本篇文章主要以相机Shot2See场景为例，来展示分段式拍照Shot2See的完成时延要低于单段式拍照。
 
-**图1** **分段式拍照流程示意图**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/UiMzbMypQais7LvQ-HUSQQ/zh-cn_image_0000002835546489.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A47D3067737B3369AC881415D86B61FED767345AB60B92F3F5042AAAF0A5B2 "单击放大")
+**图1** **分段式拍照流程示意图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Gg_8HBLfSoW3ke0t84KJnA/zh-cn_image_0000002810445436.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD0BFBA9F16980D0CE6B2C564B9881DCD0945BADC27DCBD40D86DF301DB9E09)
 
 ## 效果展示
 
 **图2** **单段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pPZKYN_wSbeqAGWgxM433Q/zh-cn_image_0000002807106778.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7C0C3558F960A0BD70B9A3B88FF3107E0CE3133581252D5AC1D9E4FAD1D091 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/KLge2m5cRsWsHHq7dThlXQ/zh-cn_image_0000002838605333.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDF30975885097625586FDBA2729DB8679C7337F654221D1DB2B1DE51487258)
 
 **图3** **分段式拍照效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e03sZOFnT_CeWCAZoGBi9A/zh-cn_image_0000002835386519.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE16A4B953AB2184D326228D14032680324165EFAB5B8AF347058DEDD6C9CE3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/uYy1bZXvQCiqoSmzlXgHCg/zh-cn_image_0000002838725339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC5FFACB9169C65132CB513F128B16E80A545092CD64D6C5C9462B58961C783)
 
 从上述效果图中可以看出，分段式拍照从用户点击拍照控件到在缩略图显示区域显示缩略图的耗时比单段式拍照要短。
 
@@ -34,14 +34,15 @@
 
 **图4** **单段式拍照性能数据图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/GcwEG6D0RCmIJvSxFXTB4w/zh-cn_image_0000002835386517.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98999D019ABB59E95029A65B16182E71B3992F792CBC67AF34A508556483175 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/cj0EkO6LT669Fo3qyXD1hA/zh-cn_image_0000002810605416.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=885501AE6A483EA53632C33CBB7C308B8D30A27F6EA3FDFC6090BC12536D3AEB)
 
-**图5** **分段式拍照耗时数据** **图**   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/f8tSSBiaSRmts2L5t3AcLQ/zh-cn_image_0000002835546491.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=256EB2D3CB50A2CD16E6884782EC6F23DB93806C40E4FCC38FC973B07D34B5F2 "单击放大")
+**图5** **分段式拍照耗时数据图**
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/KlbEpGiBT2GwlbJwYwq2yA/zh-cn_image_0000002810445438.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=603E8524C43BA38C1F6573153D4E73B078C483094BDF2BE232D75C676C3CA587)
 
 **性能对比分析表**
 
-|**拍照实现方式**|**耗时（局限不同设备和场景，数据仅供参考）**|
+|**拍照实现方式**|**耗时(局限不同设备和场景，数据仅供参考)**|
 |:---------|:-----------------------|
 |单段式拍照|1900ms|
 |分段式拍照|672.7ms|
@@ -58,7 +59,7 @@
 
 1.相机媒体数据写入[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)组件中，用来显示图像效果。具体代码如下所示：
 
-```typescript
+```TypeScript
 XComponent({
   type: XComponentType.SURFACE,
   controller: this.mXComponentController,
@@ -98,7 +99,7 @@ XComponent({
 
 (6) 最后调用sessionFlowFn()方法创建并开启Session。具体代码如下所示：
 
-```typescript
+```TypeScript
 /**
  * Initialize Camera Functions
  * @param surfaceId - Surface ID
@@ -185,7 +186,8 @@ async initCamera(surfaceId: string, cameraDeviceIndex: number): Promise<void> {
 
 3.确定拍照输出流。通过cameraManager.createPhotoOutput()方法创建拍照输出流，参数为[CameraOutputCapability](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-i#cameraoutputcapability)类中的photoProfiles属性。
 
-```typescript
+```TypeScript
+/**
 /**
  * Creates a photoOutPut output object
  */
@@ -206,7 +208,7 @@ createPhotoOutputFn(cameraManager: camera.CameraManager,
 
 4.触发拍照。通过photoOutput类的[capture()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-photooutput#capture)方法，执行拍照任务。该方法有两个参数，分别为拍照设置参数的setting以及回调接口，setting中可以设置照片的质量和旋转角度。具体代码如下所示：
 
-```typescript
+```TypeScript
 /**
  * Trigger a photo taking based on the specified parameters
  */
@@ -227,9 +229,9 @@ async takePicture(): Promise<void> {
 }
 ```
 
-5.设置拍照photoAvailable()回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-photooutput#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这两个接口。
+5.设置拍照on('photoAvailable')回调接口来获取Photo对象，点击拍照按钮，触发此回调接口，调用getComponent()方法根据图像的组件类型从图像中获取组件缓存ArrayBuffer，使用createImageSource()方法来创建图片源实例，最后通过createPixelMap()方法获取PixelMap对象。注意:如果已经注册了[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-photooutput#onphotoassetavailable12)回调接口，并且在Session开始之后又注册了on('photoAvailable')回调接口，会导致流被重启。不建议开发者同时注册这个两个回调接口。
 
-```typescript
+```TypeScript
 photoOutput.on('photoAvailable', (err: BusinessError, photo: camera.Photo) => {
   Logger.info(TAG, 'photoAvailable begin');
   if (err) {
@@ -259,7 +261,7 @@ photoOutput.on('photoAvailable', (err: BusinessError, photo: camera.Photo) => {
 
 以上代码中执行handleImageInfo()方法来对PixelMap进行全局存储并跳转到预览页面。具体代码如下所示：
 
-```typescript
+```TypeScript
 handleSavePicture = (photoAsset: photoAccessHelper.PhotoAsset | image.PixelMap): void => {
   Logger.info(TAG, 'handleSavePicture');
   this.setImageInfo(photoAsset);
@@ -283,7 +285,7 @@ setImageInfo(photoAsset: photoAccessHelper.PhotoAsset | image.PixelMap): void {
 
 5.设置拍照on('photoAssetAvailable')回调接口来获取photoAsset，点击拍照按钮，触发此回调接口，然后执行handlePhotoAssetCb()方法来完成photoAsset全局的存储并跳转到预览页面。
 
-```typescript
+```TypeScript
 photoOutput.on('photoAssetAvailable', (err: BusinessError, photoAsset: photoAccessHelper.PhotoAsset) => {
   Logger.info(TAG, 'photoAssetAvailable begin');
   if (err) {
@@ -296,7 +298,7 @@ photoOutput.on('photoAssetAvailable', (err: BusinessError, photoAsset: photoAcce
 
 6.进入预览界面通过GlobalContext.get().getT<image.PixelMap>('imageInfo')方法获取PhotoAsset信息，执行requestImage()方法中的photoAccessHelper.MediaAssetManager.requestImageData()方法根据不同的策略模式，请求图片资源数据，这里的请求策略为均衡模式BALANCE_MODE， 最后分段式子服务会根据系统压力以及定制化场景进行调度，将后处理好的原图回传给媒体库来替换低质量图。具体代码如下所示：
 
-```screen
+```TypeScript
 photoBufferCallback: (arrayBuffer: ArrayBuffer) => void = (arrayBuffer: ArrayBuffer) => {
   Logger.info(TAG, 'photoBufferCallback is called');
   let imageSource = image.createImageSource(arrayBuffer);

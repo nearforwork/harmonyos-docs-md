@@ -62,7 +62,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 GET /api/v1/partner/aggr/transactions/refunds/merc-orders/{mercRefundOrderNo} HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151501065647518","time":1684134066769,"authId":"120291744647139***","headerSign":"Xk8v3RllpGjzfhfKW79Tqlf0HfwSCUAUb3adn********************CGiGv7pIvq22r1v6/Xi/fp9wn95kC59Rouun3cAAckpr62PSy2n6I32uJ9WjL8K4ZvwaE=","bodySign":"bo3c++ml4oNAeByL2K7dVZ0MUuvnb+TJ9jh3BhKQot9W47mVFdDEVO1G0********************k7Vpo1kMViLCvHQqYHsjoyuXGw="}
@@ -101,7 +101,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151501065647518","time":
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

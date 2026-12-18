@@ -7,11 +7,13 @@
 本文主要内容如下：
 
 * 前置约束与限制：介绍窗口方向的含义。明确指出在设备形态多样化的前提下，如何选择更合适的窗口旋转策略。
+
 * 窗口旋转策略枚举：介绍窗口旋转策略的枚举值，并解析各值在不同设备形态下的行为映射，帮助开发者理解系统的底层适配逻辑。
+
 * 实现原理：介绍配置页面窗口旋转策略的技术实现机制与核心流程。
 
-
 * 典型场景：
+
   * 应用首页案例：通用页面窗口旋转策略。
   * 游戏应用案例：竖屏或横屏方向锁定的窗口旋转策略。
   * 图库案例：四个方向自动旋转且受控制中心的旋转开关控制的窗口旋转策略。
@@ -20,7 +22,7 @@
 
 ## 前置约束与限制
 
-在阅读本文前，建议开发者先了解[窗口管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-manager)、[窗口旋转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation)、[屏幕管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/display-manager)、[一次开发，多端部署](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)、[组件导航(Navigation) (推荐)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-navigation)等相关知识。
+在阅读本文前，建议开发者先了解[窗口管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-manager)、[窗口旋转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-rotation)、[屏幕管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/display-manager)、[一次开发，多端部署](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)、[组件导航（Navigation）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-navigation)等相关知识。
 
 横竖屏切换功能可实现应用内既支持竖屏显示也支持横屏显示的效果。对于应用内不同页面显示方向不同的情况，需在应用逻辑中动态修改窗口方向以实现该效果。例如，在直板机上具备视频播放功能的应用中，首页内容是采用竖屏方式，而全屏播放页则采用横屏方式展示。
 
@@ -28,15 +30,18 @@
 
 目前HarmonyOS系统中设备的显示方向有以下四种，对应真机实际状态如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HIFP38CHRDeEx3KFNiyMQg/zh-cn_image_0000002835547951.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A1C640EE5E0BFD7E12FDA26D73FCFA96F9E8474BA30ADE2A77DA95A7BD662F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/4T7ZYca2Q-STP5lq9VbfjA/zh-cn_image_0000002838771833.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B68CF90F9BD5F45E0302461236FF80B5717305AD4ACA471EA2BE12F928FF40)
 
 **基本定义：**
 
 以设备物理屏幕尺寸为判定依据，设备的显示方向定义如下：
 
 * 竖屏（PORTRAIT）：屏幕高度大于宽度，用户正向握持设备时充电口朝下（默认竖屏状态）。
+
 * 反向竖屏（PORTRAIT_INVERTED）：屏幕高度大于宽度，但设备倒置，即充电口朝上。
+
 * 横屏（LANDSCAPE）：屏幕宽度大于高度，用户正向握持设备时充电口朝右（默认横屏状态）。
+
 * 反向横屏（LANDSCAPE_INVERTED）：屏幕宽度大于高度，但设备倒置，即充电口朝左。
 
 **区分方法**：
@@ -69,12 +74,12 @@
 以三折叠G态为例，窗口初始方向的效果图如下：
 
 |初始方向|枚举值|设备竖屏时，应用启动效果图|设备横屏时，应用启动效果图|
-|:---|:-----------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|竖屏|PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/2JPiBq7rQoiFEVExsJNuTw/zh-cn_image_0000002835387947.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE011C94C9A4E6C9F88EBA95E3B5DF93185F6FD8483A2C11C11A3F20EF4F4B3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tGE6jHULQQSCOxTn3K4AXg/zh-cn_image_0000002835387983.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C81F596DDCF24BA856007CB0263BA51E30C39BCE9E0AB748FDA515E50471A21 "单击放大")|
-|反向竖屏|PORTRAIT_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/xhR7NSJcTI6VcrN_58BM8A/zh-cn_image_0000002807108208.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9395E984C935060387FF51480D489F066915D6A4462F9553FC6BF9CADFB059AC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/w2QWqp6uT1aEdKvkf1R10A/zh-cn_image_0000002807108224.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC5D5C623C6D3A437A54E5E39E24DAF3498E51C78D2971F09FE80EA5434B20C "单击放大")|
-|横屏|LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/bZ1DQpMjTD27eICWmTN-Ng/zh-cn_image_0000002807108210.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0D120A8528C07E66BD04747E70F0FF8A2561699BC4CAD5A51EBDE2FD5F1D8A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/XccjFH4ZS9elWIsAsgDdew/zh-cn_image_0000002807108250.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC01004C860D61BC92FBAFB95C51631ABD095321E0174BDC7505A13B9C39AC6B "单击放大")|
-|反向横屏|LANDSCAPE_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/irAEX84HTUuEOKlPA-GKJA/zh-cn_image_0000002835387991.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=921F3A7051A2E9B97025D3A5AB5674FCAC0E81358A984CB65CE778AAF820B315 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Ong_x6dPQbK3UeSRPZDXDg/zh-cn_image_0000002835388003.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=294DDDB33BC90394929BFAFA70408F3DC37D9970F307DF053DAC8551C3EF3373 "单击放大")|
-|锁定模式|LOCKED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D5km_4HPToa0bOtZqcjRPw/zh-cn_image_0000002806948322.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1186E328EDCB2EBC05E9EE4758311DA52CAA06B0D1EAE12D627F3937DB270BBB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/x1v116mtTK2ZBm4T5wKnNg/zh-cn_image_0000002835547943.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F897ED3A4999AFE0295566A20D8A2521146976E642CF1659A04391F5B52175BD "单击放大")|
+|:---|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|竖屏|PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/U0RCYLOAQlGB9siklQ0SmQ/zh-cn_image_0000002810491900.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=25E527ACC6C0F3AB2E1BD66446F0FBA2BBDFBFAC96CF879D3A165C9084CD1468)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-uVorhS2QniYPEh8LUVHhQ/zh-cn_image_0000002810651894.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F3858BF0FE54684864C806F66C955A4077AF03655B1A8D0FEF61A54F46D08C)|
+|反向竖屏|PORTRAIT_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/wAX7ZzuITmW0uiYzxd8KOA/zh-cn_image_0000002838651813.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C142710E4EB060B5F98D2530D246A590D0F54BD1C31E23F86833889FD85C241A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/5f5Tim-eRfaBi5-XbD31_Q/zh-cn_image_0000002838771835.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4628790663069EDF6882B0D0764A5E347D0FA153C6C4A30BB62C66AD007A5D)|
+|横屏|LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/TO94tUl0QSK2p18zdqbnOQ/zh-cn_image_0000002810491904.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0663AA3472BDF7AD687C896136413C28AFF32FEBAE8BDE0971D2F674F03E06D5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/q2W9TXGFT9OiJzp68At3yQ/zh-cn_image_0000002810651896.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F394B38E9B9921BE63B117735067E7642A3ABB5FE0D9CE1EDD89AF3C416740F)|
+|反向横屏|LANDSCAPE_INVERTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mcTQdgSJTUaiASAl9TQdbg/zh-cn_image_0000002838651815.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=462ED5033F5C4E63E263D8661AD1A0C3129D8CD4A27D7CC93A1F21723FFDEAA4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/nS5K2sXmQOqVvnbLgEH2EQ/zh-cn_image_0000002838771837.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2A3151DD22C50EBE132FCD7110820618479A662459167691D90DC14E82E115)|
+|锁定模式|LOCKED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/NFcb79jFSrem0reOwNGcSQ/zh-cn_image_0000002810491906.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2936322B4D60A12AAA1B31800DA003CAECB359EDE93261011C6EF77E5450DF67)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/DR2VKCxeRySkUY9cdcwRFA/zh-cn_image_0000002810651898.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E653D89D8EC2FE46611067A6AC4828FF41B6176EB94C950F609404A428793B59)|
 
 ### 自动旋转策略
 
@@ -99,11 +104,11 @@
 
 以三折叠G态为例，不受控制中心控制的自动旋转策略效果图如下：
 
-|  |不受开关控制枚举值|不受开关控制效果图|
-|:--------------------|:----------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/zoz63fowRRqAW5TL02Wwrg/zh-cn_image_0000002806948286.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=77581B6767847315F123D17A47F81231674DAE0F97477F77D790D201EDA4E202 "单击放大")|
-|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/pSTMUKmkSnKoh9MK-Li6Sw/zh-cn_image_0000002835547917.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1236B7574F8CD60D815D51F52BBCD61B285FAD8D83A51EB7C398E20071DC24A1 "单击放大")|
-|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dfnf1DxfQxabbYy133LseQ/zh-cn_image_0000002835547973.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CA61F9B0305DFC8F41E5A0BF818661C8D3B3F555B9F5559FF3A22D039CC95D "单击放大")|
+| |不受开关控制枚举值|不受开关控制效果图|
+|:--------------------|:----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/FsvagYMPTFiQiS5NTdmyJw/zh-cn_image_0000002838651817.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22B9FE46E2FA1127DDA34E91456A57910D72CFAC6DE94E8D884E084586349D1)|
+|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/26olAMTETO2my4SzLQ4QSg/zh-cn_image_0000002838771839.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F79FE843771DE5593CC092410E5D2719E885076754C6421B7293E521F2F4C55)|
+|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/lfMwUfHpRYiwu0WfZrp62A/zh-cn_image_0000002810491908.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77635D5C249420D1862204BD72A4EB46EE51B98937D3314CD840EB33CEF83E6)|
 
 > 说明
 >
@@ -126,11 +131,12 @@
 
 以三折叠G态（即三折叠设备完全展开时的三屏显示状态）为例，受控制中心控制的自动旋转策略效果图如下：
 
-|-----------------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/XTnZUHmoTYKQoStr13YrQA/zh-cn_image_0000002807108214.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=427A741D8D26378BE5AFA5E1939FB0EB99F08AFA615EA9DC14EEC556724ED6F1 "单击放大")|
-|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/42ylcFbuTW-IRh2JtbnnnA/zh-cn_image_0000002835547923.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4E8E8DFA69B6E4DBFF57628D0135DAE738922141991B7F2E6FB76B318D7A6E "单击放大")|
-|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/MpMcHwgLQV2gIavQ6qlgkg/zh-cn_image_0000002806948346.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB2D21A3750B3C3D9B27FB6C0AF8473F24AFA5EDBF20F865EDE15F1ABB926E0 "单击放大")|
-|跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。|AUTO_ROTATION_UNSPECIFIED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/pldQ31dxTnOKt2oldvoCfw/zh-cn_image_0000002807108246.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1737F0B0AEB8DE23A22BDB02BAAACAB073E6FD940BBC2075E6C067F6B4806EAF "单击放大")|
+| |受开关控制枚举值|受开关控制效果图|
+|:----------------------------------|:---------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|自由旋转（竖屏/反向竖屏/横屏/反向横屏）|AUTO_ROTATION_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vneBrGfpTou6IolRTBy99A/zh-cn_image_0000002810651900.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E4A1E6D5161C6A1ECD7915E0C24F6E71632AE11C7DD1D19A556E8CD2EF068C6)|
+|竖屏旋转（竖屏/反向竖屏）|AUTO_ROTATION_PORTRAIT_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xic7lxefT0SNyhpS4mFlTg/zh-cn_image_0000002838651819.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7179DAD03B4674E0034106E97D52CD3DCBE2799E6942B3819E67B6911FFD75B1)|
+|横屏旋转（横屏/反向横屏）|AUTO_ROTATION_LANDSCAPE_RESTRICTED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/vSULi50zTb-M3NKYWefhVg/zh-cn_image_0000002838771841.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F84EF1C1FABABDA6EE0EBBC387EA1204DAAD00CC74190713D6B81DD341919AEB)|
+|跟随传感器自动旋转，受控制中心的旋转开关控制，且可旋转方向受系统判定。|AUTO_ROTATION_UNSPECIFIED|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/8SQ1YWobQ_-ZvxSLy4BP-A/zh-cn_image_0000002810491910.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=76DB2A3E739B207FFB231473256FB57C9A8B128BE03F3AC9F37F816776A8D803)|
 
 **带首选方向的自动旋转**
 
@@ -151,7 +157,7 @@
 
 跟随桌面显示策略适用于适配多种设备形态（如手机、平板、折叠屏）的应用，使应用自动继承系统桌面的旋转策略，从而在不同设备上提供一致且符合用户预期的旋转体验。例如，在同时适配手机和平板的应用中，若希望应用在平板上随桌面横竖屏旋转，而在手机上保持竖屏锁定，可采用此策略，无需为不同设备单独编写复杂的旋转逻辑。
 
-该策略简化了多设备适配的复杂度，开发者无需针对每种设备形态单独配置旋转行为，系统会自动根据桌面状态管理应用窗口的方向。具体实现可参考"[跟随桌面的旋转策略](#section3434202623320)"章节。
+该策略简化了多设备适配的复杂度，开发者无需针对每种设备形态单独配置旋转行为，系统会自动根据桌面状态管理应用窗口的方向。具体实现可参考"[跟随桌面的旋转策略](#跟随桌面的旋转策略)"章节。
 
 |名称|值|说明|
 |:-------------|:-|:------------------------------------|
@@ -180,18 +186,20 @@
 
 上述表格也可以抽象为如下的决策逻辑，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wMVanXGtQrGs6c8_n_fcfA/zh-cn_image_0000002806948292.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=850505464086C8E394BBA5E390B71AF32EABCB974B8B02586D9D880835BEEF91 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/9lhPhcaOSsiE1d_ydkkozQ/zh-cn_image_0000002810651902.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=56338B84A59917F0D558D49ACDBEC8EE6AC2F7C1EC1078906E6D6551E856E889)
 > 说明
 >
-> 不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](#section180611396137)中的该策略。
+> 不推荐使用不受控制中心限制的自动旋转策略，故未将其列入表格。如特定场景需要，可直接使用[自动旋转策略](#自动旋转策略)中的该策略。
 
-**窗口策略工具类**
+**窗户策略工具类**
 
 为提升开发者窗口旋转策略选择的易用性，结合上述策略决策逻辑图，我们提供了一套窗口旋转策略选择工具类，支持三种使用形式。
 
-1. 通过链式属性访问直接获取策略值 若开发者需要在代码的中硬编码策略值，可通过工具类中的presets常量，采用三层递进的链式调用获取旋转策略枚举，示例如下：
+1. 通过链式属性访问直接获取策略值
 
-   ```typescript
+   若开发者需要在代码的中硬编码策略值，可通过工具类中的OrientationPresets常量，采用三层递进的链式调用获取旋转策略枚举，示例如下：
+
+   ```TypeScript
    @Component
    export struct Home {
      windowObj: window.Window | undefined = undefined;
@@ -229,9 +237,11 @@
    }
    ```
 
-2. 通过函数式选择器动态选择 若开发者在特定界面场景下已确定主行为模式，仅需根据条件细化策略，则可采用该方法，示例如下：
+2. 通过函数式选择器动态选择
 
-   ```typescript
+   若开发者在特定界面场景下已确定主行为模式，仅需根据条件细化策略，则可采用该方法，示例如下：
+
+   ```TypeScript
    @Component
    export struct PortraitModeGame {
      windowObj: window.Window | undefined = undefined;
@@ -259,9 +269,11 @@
    }
    ```
 
-3. 通过通用选择器动态选择 若开发者在特定界面场景下所有旋转参数均需动态确定，可通过select方法，利用联合参数定义策略选择器入参实现，示例如下：
+3. 通过通用选择器动态选择。
 
-   ```typescript
+   若开发者在特定界面场景下所有旋转参数均需动态确定，可通过select()方法，利用联合参数定义策略选择器入参实现，示例如下：
+
+   ```TypeScript
    @Component
    export struct VideoDetail {
      windowObj: window.Window | undefined = undefined;
@@ -356,7 +368,7 @@
 
    在工具类中，select方法的入参类型为OrientationConfig，根据逻辑选型分为三种子类型：自动旋转AutoRotateConfig、跟随桌面FollowDesktopConfig及固定方向FixedConfig。例如自动旋转分支，采用三层抽象的维度，需在配置中继续添加旋转范围range字段及首选方向preferred字段，以确定符合场景的窗口旋转策略。OrientationConfig类型定义如下：
 
-   ```typescript
+   ```TypeScript
    /**
     * Orientation Type (used uniformly for fixed orientation and preferred orientation of auto rotation)
     */
@@ -420,7 +432,7 @@
 
 其支持的参数可以参考module.json5配置项中[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下orientation的orientation枚举值。
 
-```json
+```JSON5
 {
   "module": {
     // ...
@@ -440,8 +452,11 @@
 应用可根据业务需求配置默认旋转策略：
 
 * 若应用在直板机和双折叠折叠态是竖屏应用，平板和双折叠展开态是可旋转应用，推荐配置FOLLOW_DESKTOP为默认旋转策略。
+
 * 若应用为竖屏应用，建议配置PORTRAIT为默认旋转策略。
+
 * 若应用为横屏应用（如MOBA类游戏），启动时默认为横屏，存在以下两种情况：
+
   * 仅支持横屏时，建议配置LANDSCAPE为默认旋转策略；
   * 支持横屏和反向横屏切换时，建议配置AUTO_ROTATION_LANDSCAPE或AUTO_ROTATION_LANDSCAPE_RESTRICTED（是否受控制中心旋转开关控制）。
 * 若应用为可旋转应用，建议配置AUTO_ROTATION_RESTRICTED为默认旋转策略。
@@ -454,8 +469,8 @@
 >
 > 以备忘录应用为例，当系统关闭旋转锁定后，应用页面会随手机旋转自动切换横竖屏；打开旋转锁定时，则不会发生旋转行为，此时需配置为AUTO_ROTATION_RESTRICTED。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/nNLAC9YvTn24lUCjK4JTUA/zh-cn_image_0000002835387985.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=260DBB308E5B5146C54BDB365E4AB5BAE8351FBCF607354CB5115FF769E7D38B "单击放大")
->
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/B5ST6_FBQEyxd_oKfq39jQ/zh-cn_image_0000002838651821.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=603A6BE63157E09813AD84D880D1AD5005CEAC6F4E3C5D1CF0670C52B4115A15)
+
 ### 窗口级配置
 
 它作用于整个应用窗口（window），定义该窗口的横竖屏旋转策略，并对基于Navigation组件和Router模块实现的路由跳转均生效。一旦配置，除非显式修改，否则对窗口内所有页面生效。
@@ -464,7 +479,7 @@
 
 2. 如果应用内页面的窗口旋转策略不一致，则需要执行本步骤。在页面进入时（aboutToAppear），调用window.setPreferredOrientation()定义当前页面对应的窗口旋转策略；在页面退出时（aboutToDisappear），调用window.setPreferredOrientation()恢复即将展示页面对应的窗口旋转策略。
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -490,7 +505,7 @@ aboutToDisappear(): void {
 
 视频播窗横竖屏切换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jlqH9wfWQoqw4d2WEvbF1g/zh-cn_image_0000002835388005.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D32CDC160A684ADD6FC52A10C24E95A8E773E398DCFC4CE7055C2386E6BAA0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/rxJRt5D2SyqSPCjLcw0NSQ/zh-cn_image_0000002838771843.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=512178AC0406D4A687F8145BE0567E44E31688836E3654095225DA8068F8D582)
 
 ### 页面级配置
 
@@ -502,31 +517,33 @@ NavDestination组件提供[preferredOrientation](https://developer.huawei.com/co
 
 |窗口旋转策略配置方案|优势|劣势|推荐使用场景|
 |:---------|:----------------------------------------------------------------|:-------------------------------------------|:------------------------------------------------------------|
-|应用级|* 可设置应用启动的初始方向 * 应用所有页面窗口旋转策略一致时仅需配置一次|应用内页面窗口旋转策略不一致时，无法切换，需要配合窗口级或页面级窗口旋转策略|* 应用需要设置启动的初始方向。 * 应用所有页面窗口旋转策略一致。|
-|窗口级|* 配置后同一窗口内所有页面生效 * 支持Navigation组件与Router模块实现的路由 * 版本兼容性高（API9^+^）|页面窗口旋转策略不一致时，需要在页面进入及退出时设置两次窗口旋转策略。|* 使用Router模块实现页面路由 * 应用基于API19之前的版本开发|
-|页面级|* 单独配置每个页面的窗口旋转策略，页面跳转时窗口旋转策略跟随自动更新 * 针对页面配置窗口旋转策略，使用更简单、更灵活|* 版本兼容性有限（API19^+^） * 仅支持Navigation组件实现的页面路由|* 应用内页面的窗口旋转策略多处不一致 * 基于Navigation模块实现页面路由 * 应用基于API19之后的版本开发|
+|应用级|• 可设置应用启动的初始方向 • 应用所有页面窗口旋转策略一致时仅需配置一次|应用内页面窗口旋转策略不一致时，无法切换，需要配合窗口级或页面级窗口旋转策略|• 应用需要设置启动的初始方向。 • 应用所有页面窗口旋转策略一致。|
+|窗口级|• 配置后同一窗口内所有页面生效 • 支持Navigation组件与Router模块实现的路由 • 版本兼容性高（API9^+^）|页面窗口旋转策略不一致时，需要在页面进入及退出时设置两次窗口旋转策略。|• 使用Router模块实现页面路由 • 应用基于API19之前的版本开发|
+|页面级|• 单独配置每个页面的窗口旋转策略，页面跳转时窗口旋转策略跟随自动更新 • 针对页面配置窗口旋转策略，使用更简单、更灵活|• 版本兼容性有限（API19^+^） • 仅支持Navigation组件实现的页面路由|• 应用内页面的窗口旋转策略多处不一致 • 基于Navigation模块实现页面路由 - 应用基于API19之后的版本开发|
 
 ### 应用子窗口的旋转
 
 在应用旋转场景中，应用主窗的尺寸由系统控制，而应用子窗的尺寸和位置由应用控制。因此，建议应用开发者在有应用子窗的旋转场景中，同步调整应用子窗的尺寸和位置，避免因旋转过程中应用子窗的尺寸和位置保持不变而导致如下图所示的应用子窗显示截断问题（直板机默认的旋转策略为UNSPECIFIED，旋转锁定按钮关闭的情况下不允许应用旋转，可以通过module.json5配置文件中abilities标签的"orientation"字段配置应用的旋转策略为AUTO_ROTATION，使应用跟随设备方向旋转）。
 
 |旋转前竖屏显示|旋转后横屏显示（调整前）|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BJ_49aDMQ9G2VGbRwyqBXA/zh-cn_image_0000002806948330.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C808822DA6A77D9AE329E6879CC7FA42EEE917DD12D638B33131F00A26D4FD16 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/d48uv9qpTdG5nZsMDIf_mg/zh-cn_image_0000002806948304.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5342AB2A3AFEF50D543240E762A56250ADFA68351DCFB4B11DE147DF77728B6 "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/RTsJSkK6SpGQmBgviwbngw/zh-cn_image_0000002810491912.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A1C1148A3C7ED4A40F434B064DF7CBB7EF65453D1435A11ACA014972395E1C3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TSmFvUyaQrGoDaixg-8vCw/zh-cn_image_0000002810651904.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DB41BD1993E3D640969112848F39944C2666DC20868A822ED78CFBC7FC664EF)|
 
 **实现方案**
 
 系统为设备窗口尺寸变化监听、设置应用子窗尺寸和位置提供了如下接口：
 
 1. [on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onwindowsizechange7)接口用于开启窗口尺寸变化的监听，当窗口发生旋转后，会触发其中的回调。
+
 2. [resize()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#resize9)接口用于改变当前窗口的大小，可以在窗口发生旋转后及时调整子窗的宽高。
+
 3. [moveWindowTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#movewindowto9)接口用于移动窗口位置，可以在窗口发生旋转后及时调整子窗的位置。
 
 为实现根据应用旋转方向设置应用子窗尺寸，开发者可使用on('windowSizeChange')接口监听窗口尺寸的变化，并在回调函数中通过resize()接口和moveWindowTo()接口分别调整应用子窗的尺寸和位置。
 
 需要指出的是，开发者可以使用[setFollowParentWindowLayoutEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setfollowparentwindowlayoutenabled17)接口设置子窗或模态窗口的布局信息是否跟随主窗，如果设置为跟随主窗，那么子窗的旋转便不再需要额外适配。
 
-```screen
+```TypeScript
 import { window } from '@kit.ArkUI';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -595,14 +612,14 @@ struct Index {
 根据示例代码为不同旋转方向设置不同的应用子窗尺寸和位置的实际效果如下图所示，应用子窗的尺寸和位置在竖屏显示和横屏显示下是不同的。
 
 |旋转前竖屏显示|旋转后横屏显示|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/1YkZymgXSOSPLrtYzYezHg/zh-cn_image_0000002835547979.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD914C4E41B8F2574E5E968BF7BE051A52D20EF3BAF32BE5A8C56AF58F836180 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7gmqIpqGTca8H7v70xFoBg/zh-cn_image_0000002835547955.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9307BC216B7594E8FF490ACEB0838F1D0092269F5EDD82E5E5173FB6110DFFAE "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/K-lBEmoETEKXJBzczobySA/zh-cn_image_0000002838651823.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3784ADB6898F8F2695DF739933B02883419B8D6D2C41C6B3573A58078FD0851E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Zny2x6HyQ3aTWb0OiJAf7g/zh-cn_image_0000002838771845.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCFA3CC66BA3E0FD305C4969C6EC7A4CD2EAD8DB1E06AF5511963E88315C8A1)|
 
 ### 悬浮窗的旋转
 
 悬浮窗默认是竖向的，但是对于横向游戏和视频应用，横向的悬浮窗体验会更好。开发者可以通过在module.json5配置文件中abilities标签下的preferMultiWindowOrientation属性增加"landscape"或者"landscape_auto"，配合API以声明应用支持横向悬浮窗或上下分屏模式。
 
-```json
+```JSON5
 {
   "module": {
     // ...
@@ -621,7 +638,7 @@ struct Index {
 
 该场景下多窗布局动态可变为横向，需要配合API（[enableLandscapeMultiWindow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#enablelandscapemultiwindow12)/ [disableLandscapeMultiWindow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#disablelandscapemultiwindow12)）使用。
 
-```typescript
+```TypeScript
 private windowClass = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
 
 aboutToAppear(): void {
@@ -635,11 +652,11 @@ aboutToDisappear(): void {
 
 例如：视频或者游戏类应用在横屏模式下开启悬浮窗后，页面没有适配横屏，导致内容显示不全或者观看体验不好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/06jnAapNS6eBaFYCzHfCJA/zh-cn_image_0000002835547929.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE6507FDB46B6FE274EBF874404F6C6E5162C44551A5E9F220649E6E1A1FA7C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/d0wU4jHPQISNhxFvC0LCYg/zh-cn_image_0000002810491914.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3197E09EE88CCA8B452DE65AF78768090755FF7D2EBA7F91C34EF383561B09C4)
 
 优化后效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/OkoL6xIOTq6OrFJH903ucw/zh-cn_image_0000002806948274.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE963C79D6BD6DB24CC982E35C5EDEEBA6AA74774E2FA7C33D965575CA35A57 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/1ZpQX-I_TxyxBwh68rHOkA/zh-cn_image_0000002810651906.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C590A87A50A9A07002530DDAA4D3CEDEAEAC87C766C808E3109F61EF46D5940)
 
 ## 为多设备配置旋转策略
 
@@ -647,23 +664,26 @@ aboutToDisappear(): void {
 
 ### 背景
 
-1. 不同设备对旋转策略的使用约束不同 下述特定场景下，由于产品定义与使用场景的不同，开发者自定义的窗口旋转策略可能会显著降低用户体验，因此系统配置的窗口旋转策略优先级会高于应用配置。此时，应用实际显示的窗口方向将由系统统一调度，开发者自定义的窗口旋转策略将被覆盖而不生效。
+1. 不同设备对旋转策略的使用约束不同
+
+   下述特定场景下，由于产品定义与使用场景的不同，开发者自定义的窗口旋转策略可能会显著降低用户体验，因此系统配置的窗口旋转策略优先级会高于应用配置。此时，应用实际显示的窗口方向将由系统统一调度，开发者自定义的窗口旋转策略将被覆盖而不生效。
 
    |设备场景|Pura X折叠态|电脑|智慧屏|智能穿戴|
-   |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |特定显示方向|跟随屏幕方向显示||||
-   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/bsePCH2hTK-PeNvbfn6p8w/zh-cn_image_0000002806948352.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC00A011D29BD0F2D36D0D58E86CEB27D03829B80816DEFF621D58022B4A808B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mkhwMLNnTwWhK_Pbs5exIA/zh-cn_image_0000002835547935.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F3E047094F49B3DA494F694AF7DAC698FC293569E2D5099DDD99878E695CC8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/M6U4XvYfSHawjlo3z5U0Dw/zh-cn_image_0000002835387939.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FEE4CED2FC9830B2AA41AAEDE8A8110F93BB7FC8718CD1F434CFA9631605D83 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Z4-ku1LoSAaJnPoo3wFvEw/zh-cn_image_0000002835547915.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B41BDB514D294EE083EC5D326D17A70F3AF68577C6D8BCD4AC512D7F75A0568 "单击放大")|
+   |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |特定显示方向|跟随屏幕方向显示|跟随屏幕方向显示|跟随屏幕方向显示|跟随屏幕方向显示|
+   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/FfcOZUXxTna8KqD9m4pGOw/zh-cn_image_0000002838651825.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A5D41099A88A846CA2AB8F37B9ADDD71A057C893FAEC37D5DE6FA722E92303)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qBbWlN_lSgGiJcCBsQ5U3Q/zh-cn_image_0000002838771847.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A917E128FE585D429960507B4420BAB86EB70BDC08CE444B3C7E9280EF977B9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/C1InMWhvSRmo7aAGQm2Vmg/zh-cn_image_0000002810491916.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3F8DA59078A6FE07FF283956988D12F2EC4873CCCA866D710DFEBFE81FEF12)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/P5QZ3778SJWfuSMXGRbDYA/zh-cn_image_0000002810651908.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=667E9C08F020847832C123C39D5216B2C5990EB24C60DEB1A4242EC8257E688C)|
 
 2. 不同交互场景对旋转策略的使用约束不同
 
    例如下述场景中，自由多窗不支持竖屏模式，悬浮窗默认是竖向的，但是对于横向游戏和视频应用，横向的悬浮窗体验会更好。
 
    |使用场景|分屏|全景多窗|自由多窗|全局批注|任务列表视图|
-   |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |特定显示方向|跟随传感器自动旋转，可以旋转到竖屏、横屏、反向竖屏、反向横屏四个方向，且受控制中心的旋转开关控制||跟随屏幕方向显示|手写笔点击全局批注后，锁定当前窗口方向|锁定当前窗口方向|
-   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/--VOyjFkSeGTLCsFseZlNg/zh-cn_image_0000002806948276.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C33B5A4E80F5713B2DFC48125BBC143BA2A1E5F1563A4A366669BA6A06D9313 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/_mlTeaY3RV6jqImIHOI3xw/zh-cn_image_0000002807108242.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED08918B40C218D7243DE1A754F0CBF9C20C31CE07BC68D6FEDD429C1460E2B1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/0ie2eDdsRdeycatlZmVUew/zh-cn_image_0000002806948316.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03536E9361E33D2B494CD5340AB089F7E4A1BA9ABD5F275B90EED246D0ECE0E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pQY6y6dKRPWJFQiiol1wwA/zh-cn_image_0000002806948336.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7303A25C7A76C1FDF4F129361F0E722DBE29C56F00D7800E0CE0846F7C639D41 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/glF3fJJuRxGWRAPUQpRM3w/zh-cn_image_0000002806948308.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D327B3CD5E6EA35FD92BA233F14384EB2917A3282C9E31C87A109BB01115A3 "单击放大")|
+   |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+   |特定显示方向|跟随传感器自动旋转，可以旋转到竖屏、横屏、反向竖屏、反向横屏四个方向，且受控制中心的旋转开关控制|跟随屏幕方向显示|手写笔点击全局批注后，锁定当前窗口方向|锁定当前窗口方向| |
+   |效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/SUQeRqSCQpyCCxpcqvTE-w/zh-cn_image_0000002838651827.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86E05B3BADE907DF414AF9F9E6461F729C54FAD5DE7CFAB7F2F83FAD37F6561)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/tI82gNbdSaSGknz78pYrAQ/zh-cn_image_0000002838771849.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A200C7C458C05D16029128F7605AA63458922A5397B01CDFED45D9E3BFD0E01)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/CHeu3_5jQau-6bZibp91Yg/zh-cn_image_0000002810491918.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=175B8C57613E87ECDD3BB3C06DF034D564220F490B97BA52D1C354035773DABB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/h14HTcJmTjuCGgpk7smsHQ/zh-cn_image_0000002810651910.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFC3A66560E8A45565F1E6DDF550BA6F7875FE7890FEB41064EA05E45563084)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/0G5IRgODQ_2ZOT66RgpfGw/zh-cn_image_0000002838651829.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B7750313887816D43AA3DCC126D36E66A1D6141CE5D3ED4C316888527EE790)|
 
 3. 相同的页面，开发者希望在不同的设备上，应用不同的旋转策略。例如：视频详情页应用在直板机上默认只能竖向，而在折叠屏展开态则希望能四个方向自由旋转。
+
 4. 由于设备的形态差异，应用在不同的设备上也希望有不同的启动方向。
 
 ### 跟随桌面的旋转策略
@@ -682,7 +702,7 @@ aboutToDisappear(): void {
 
 1.在应用EntryAbility的onWindowStageCreate生命周期中，通过on('windowSizeChange')方法监听窗口尺寸变化，在其回调中通过getWindowWidthBreakpoint()及getWindowHeightBreakpoint()实时获取并存储横竖断点变化信息，配合各个页面实现响应式旋转策略。
 
-```screen
+```TypeScript
 export default class EntryAbility extends UIAbility {
   uiContext?: UIContext;
   onWindowSizeChange: (windowSize: window.Size) => void = () => {
@@ -727,7 +747,7 @@ export default class EntryAbility extends UIAbility {
 
 2.在需要实现响应式旋转策略页面的aboutToAppear生命周期中，通过on('windowSizeChange')方法监听窗口尺寸变化，在其回调中实时获取设备的窗口尺寸变化信息。
 
-```typescript
+```TypeScript
 @Component
 export struct VideoDetail {
   windowObj: window.Window | undefined = undefined;
@@ -751,7 +771,7 @@ export struct VideoDetail {
 
 并在aboutToDisappear中取消监听：
 
-```screen
+```TypeScript
 async aboutToDisappear() {
   // ...
   this.windowObj?.off('windowSizeChange')
@@ -760,7 +780,7 @@ async aboutToDisappear() {
 
 3.在页面windowSizeChange回调方法中，配合全局横竖断点变化，保证页面切换时不同设备上配置合适的窗口旋转策略。
 
-```typescript
+```TypeScript
 @Component
 export struct VideoDetail {
   // ...
@@ -801,7 +821,7 @@ export struct VideoDetail {
 
 在折叠屏设备上，通过display.on('foldStatusChange', callback())方法监听折叠的状态，并通过@StorageLink('isHalfFolded')保存并实时更新全局变量。
 
-```typescript
+```TypeScript
 @Component
 export struct VideoPlayer {
   // ...
@@ -858,7 +878,7 @@ export struct VideoPlayer {
 
 旋转时，由于整窗一起旋转，会导致页面重新布局，但是实际上需要展示的可能只有播放内容，对于其他的组件可以使用自定义组件冻结功能，避免由于旋转导致的UI更新操作。例如视频播放底下的详情内容，可能是单独的组件。
 
-```typescript
+```TypeScript
 @Component({ freezeWhenInactive: true })
   // Added custom component freezing function
 struct VideoDetailView {
@@ -874,7 +894,7 @@ struct VideoDetailView {
 
 如果当前旋转页面存在一些图片，未经合理的裁剪，图片过大，可以对图片设置autoResize属性，使图片裁剪到合适的大小进行绘制。该属性是将组件显示区域作为绘制的图源尺寸，以减少内存占用。例如原图是1920px*1080px，但是显示区域是200vp*100vp，则在解码时会降低采样编码到200vp*100vp尺寸。
 
-```typescript
+```TypeScript
 @Builder
 function ImageItem(imageSrc: ResourceStr) {
   Stack({}) {
@@ -897,13 +917,13 @@ function ImageItem(imageSrc: ResourceStr) {
 
 ### 模块简介
 
-在 HarmonyOS 应用开发中，系统提供了多种窗口旋转策略（详情请参考[了解窗口旋转策略](#section7778165616124)），涵盖了固定方向、自动旋转、跟随桌面等多种模式。策略枚举数量多且分类复杂，开发者在不同业务场景下需反复查阅文档进行选型；在多设备（直板机、折叠屏、平板等）适配时，需针对各设备使用场景单独实现适配逻辑，缺乏统一的封装与动态适配能力，导致代码复杂度高、难以维护与复用。
+在 HarmonyOS 应用开发中，系统提供了多种窗口旋转策略（详情请参考[了解窗口旋转策略](#了解窗口旋转策略)），涵盖了固定方向、自动旋转、跟随桌面等多种模式。策略枚举数量多且分类复杂，开发者在不同业务场景下需反复查阅文档进行选型；在多设备（直板机、折叠屏、平板等）适配时，需针对各设备使用场景单独实现适配逻辑，缺乏统一的封装与动态适配能力，导致代码复杂度高、难以维护与复用。
 
 多设备工具模块的设计初衷是为了解决上述痛点。它内置了20种常见页面类型的预设窗口策略配置，将复杂的代码逻辑判断抽象为简洁的配置声明，开发者仅需传入对应的页面类型，即可利用模块完成窗口策略的解析与应用。同时，模块提供了响应式规则引擎，支持根据设备形态动态匹配窗口策略配置，实现一次配置、多设备自适应。
 
 下图展示了应用层、多设备工具模块与系统层之间的整体协作流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eUDn6NX5QEWaVPnghSvYew/zh-cn_image_0000002807108236.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=814DE459EED187D2FFC052F52A533A980E8FCF8A19B3772B4AC3F8024C4BDF9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/WUL-haryQM2hnATbmtxo0g/zh-cn_image_0000002838771851.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0852E1CFC1FEF6678B281304A145EF97BF3C7D92BEDD2AD75C77D94986E8B6F5)
 
 **响应式规则引擎**（responsiverule目录模块）
 
@@ -956,7 +976,7 @@ function ImageItem(imageSrc: ResourceStr) {
 |BETWEEN_OPEN|开区间|
 |NOT_BETWEEN|不在区间内|
 
-* 字符串匹配**：**
+* 字符串匹配 **：**
 
 |运算符|含义|
 |:-----------|:-----------------|
@@ -978,11 +998,14 @@ function ImageItem(imageSrc: ResourceStr) {
 ResponsiveValueResolver.getValue(context: Object | undefined, responsiveValue: ResponsiveValue<T>) 是引擎的求值入口，其内部流程可总结为如下四点：
 
 1. 短路匹配：规则按 Rules 数组顺序求值，首条全部条件命中的规则立即返回，后续规则不再执行。
+
 2. AND 语义：同一条规则内的多个条件必须全部满足，任一条件失败则整条规则跳过。
+
 3. 类型安全：引擎在求值前进行运行时类型检查，类型不匹配时输出警告并回退到defaultValue，而非静默失败。
+
 4. 兜底保障：无论context是否完整、规则是否匹配，始终有defaultValue作为最终结果返回，保证不中断业务流程。
 
-```typescript
+```TypeScript
 export class ResponsiveValueResolver {
   // Evaluate rules against the developer-defined Context.
   // Returns the first matching rule's value, or defaultValue when none match.
@@ -1067,7 +1090,7 @@ export class ResponsiveValueResolver {
 
 长视频应用的横向视频全屏视频播放页配置了完整的条件规则，是理解规则引擎的最佳切入点。横向视频在全屏播放时，不同设备形态需要不同的旋转策略，对应的预设配置定义如下：
 
-```typescript
+```TypeScript
 export class ResponsiveOrientationConfig {
   // ...
   private static getLandscapeVideoFullscreenConfigData(): ConditionResponsiveValue<OrientationConfig> {
@@ -1117,7 +1140,7 @@ export class ResponsiveOrientationConfig {
 
 当前工具模块对部分高频场景进行了预设配置，开发者调用ResponsiveOrientationConfig.getConfig()并传入PageType的场景枚举后获取响应式方向配置OrientationConfig，再调用OrientationStrategy.resolveResponsive()方法（方法实现参考下方章节）并传入OrientationConfig后，引擎自动完成求值，从而提升选型效率，使用方式如下：
 
-```screen
+```TypeScript
 aboutToAppear() {
   // ...
 
@@ -1125,7 +1148,7 @@ aboutToAppear() {
     ResponsiveOrientationConfig.getConfig(PageType.LONG_VIDEO);
   try {
     this.windowObj?.setPreferredOrientation(
-      OrientationStrategy.resolveResponsive(AppStorage.get<Object>('multidevicelibrary.context'), config));
+      OrientationStrategy.resolveResponsive(globalThis.context, config));
   } catch (err) {
     const error = err as BusinessError;
     Logger.error('VideoDetail', `setPreferredOrientation failed, code: ${error.code}, message: ${error.message}`);
@@ -1141,7 +1164,7 @@ Orientation窗口策略控制将开发者声明的抽象配置映射为系统 wi
 
 在了解策略映射之前，先看模块定义的三种方向配置类型。它们构成了一个联合类型，通过 mode 字段区分：
 
-```typescript
+```TypeScript
 // Physical orientation, used for fixed orientation and auto-rotate preferred.
 export enum OrientationType {
   UNSPECIFIED = 'UNSPECIFIED',
@@ -1182,7 +1205,7 @@ OrientationStrategy 是窗口策略控制的核心，提供了一系列静态方
 
 OrientationStrategy的三种模式如下：
 
-1. fixed（固定方向策略**）** ：
+1. fixed（固定方向策略 **）** ：
 
    固定方向策略将窗口锁定在指定方向，不随设备物理旋转而改变。
 
@@ -1197,7 +1220,9 @@ OrientationStrategy的三种模式如下：
    适用场景：
    * 需要保持进入页面时方向的场景，使用 fixed() 锁定当前方向。
    * 自定义响应式规则引擎时，直板机场景使用fixed(OrientationType.PORTRAIT)锁定仅竖屏。
-2. autoRotate（自动旋转策略） 自动旋转策略允许窗口跟随设备物理方向自动旋转，并受控制中心"旋转锁定"开关控制。通过 range 参数限定可旋转的方向范围，通过可选的 preferred 参数指定首次应用时的首选方向。
+2. autoRotate（自动旋转策略）
+
+   自动旋转策略允许窗口跟随设备物理方向自动旋转，并受控制中心"旋转锁定"开关控制。通过 range 参数限定可旋转的方向范围，通过可选的 preferred 参数指定首次应用时的首选方向。
 
    |配置|映射到 window.Orientation|行为说明|
    |:------------------------------------------------------|:---------------------------------|:----------------------------|
@@ -1210,9 +1235,11 @@ OrientationStrategy的三种模式如下：
    |range: ALL_ORIENTATIONS + preferred: LANDSCAPE_INVERTED|USER_ROTATION_LANDSCAPE_INVERTED|调用时临时切换到反向横屏，之后全方向跟随传感器旋转|
 
    适用场景：
-   * 长视频详情页 / 图库应用：autoRotate(AutoRotateRange .ALL_ORIENTATIONS)，全方向自由旋转。
-   * 竖屏游戏（也支持反向竖屏）：autoRotate(AutoRotateRange .PORTRAIT_ONLY)，仅竖向旋转。
-3. followDesktop（跟随桌面策略） 跟随桌面策略将旋转行为完全委托给系统桌面，应用窗口的方向随桌面方向自动变化。
+   * 长视频详情页 / 图库应用：autoRotate(AutoRotationRange.ALL_ORIENTATIONS)，全方向自由旋转。
+   * 竖屏游戏（也支持反向竖屏）：autoRotate(AutoRotationRange.PORTRAIT_ONLY)，仅竖向旋转。
+3. followDesktop（跟随桌面策略）
+
+   跟随桌面策略将旋转行为完全委托给系统桌面，应用窗口的方向随桌面方向自动变化。
 
    |配置|映射到 window.Orientation|
    |:------------|:---------------------|
@@ -1225,7 +1252,7 @@ OrientationStrategy的三种模式如下：
 
 OrientationStrategy的核心静态方法resolveResponsive如下：
 
-```typescript
+```TypeScript
 export class OrientationStrategy {
   // ...
 
@@ -1282,7 +1309,7 @@ export class OrientationStrategy {
 
 在模块的 oh-package.json5 中添加对 multidevicelibrary 的依赖：
 
-```json
+```JSON
 {
   "name": "default",
   "version": "1.0.0",
@@ -1309,7 +1336,7 @@ export class OrientationStrategy {
 
 在使用工具模块之前，需要先定义设备上下文类，用于承载运行时设备状态。该类将作为规则引擎的条件匹配数据源，ResponsiveContext 的字段也可根据业务需要灵活增减：
 
-```typescript
+```TypeScript
 // Developer-defined context for scene orientation resolution.
 // Maintained by EntryAbility and passed to OrientationController as Object.
 // The library's resolver accesses fields generically via Record<string, ConditionValue>.
@@ -1341,7 +1368,7 @@ export class ResponsiveContext {
 
 初始化流程的核心目标是将ResponsiveContext存入 AppStorage，使所有业务页面能够通过统一的 Key 获取上下文实例并调用ResponsiveValueResolver.getValue()。具体在 EntryAbility.onWindowStageCreate() 中完成以下三步：
 
-```screen
+```TypeScript
 export default class EntryAbility extends UIAbility {
   // ...
   private responsiveContext?: ResponsiveContext;
@@ -1373,7 +1400,7 @@ export default class EntryAbility extends UIAbility {
 
         // ...
       }).catch((err: BusinessError) => {
-        Logger.error(`Error occurred, error code: ${err.code}, error message: ${err.message}`);
+        Logger.error(`Error occured, error code: ${err.code}, error message: ${err.message}`);
       });
     });
   }
@@ -1382,11 +1409,11 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-**监听设备状态变化** **和屏幕属性变化**：
+**监听设备状态变化和屏幕属性变化**：
 
 设备状态（屏幕尺寸、折叠态、分辨率）可能在运行时发生变化。为保证规则引擎始终基于最新的设备上下文求值，需要在 EntryAbility 中注册两个关键监听，并在回调中刷新 ResponsiveContext。为了保证拿到的设备状态和屏幕属性是变化后的最终值，建议在屏幕属性变化后也更新一下相关的属性值。
 
-```screen
+```TypeScript
 export default class EntryAbility extends UIAbility {
   // ...
   onWindowStageCreate(windowStage: window.WindowStage): void {
@@ -1404,7 +1431,7 @@ export default class EntryAbility extends UIAbility {
         data.on('windowSizeChange', this.onWindowSizeChange);
         this.registerDisplayListener();
       }).catch((err: BusinessError) => {
-        Logger.error(`Error occurred, error code: ${err.code}, error message: ${err.message}`);
+        Logger.error(`Error occured, error code: ${err.code}, error message: ${err.message}`);
       });
     });
   }
@@ -1444,7 +1471,7 @@ export default class EntryAbility extends UIAbility {
 
 updateResponsiveContext() 实现从 defaultDisplay 实时计算屏幕参数：
 
-```typescript
+```TypeScript
 private updateResponsiveContext(): void {
   if (!this.responsiveContext) {
     return;
@@ -1476,7 +1503,7 @@ private updateResponsiveContext(): void {
 
 业务页面使用工具模块遵循统一的标准模式：
 
-```screen
+```TypeScript
 aboutToAppear() {
   // ...
 
@@ -1484,7 +1511,7 @@ aboutToAppear() {
     ResponsiveOrientationConfig.getConfig(PageType.LONG_VIDEO);
   try {
     this.windowObj?.setPreferredOrientation(
-      OrientationStrategy.resolveResponsive(AppStorage.get<Object>('multidevicelibrary.context'), config));
+      OrientationStrategy.resolveResponsive(globalThis.context, config));
   } catch (err) {
     const error = err as BusinessError;
     Logger.error('VideoDetail', `setPreferredOrientation failed, code: ${error.code}, message: ${error.message}`);
@@ -1513,9 +1540,9 @@ aboutToAppear() {
 应用首页通常支持横屏与竖屏显示。但是在类直板机上横屏的用户体验不好，所以直板机始终竖屏显示；在非类直板机（如平板、双折叠展开态、三折叠双屏/三屏态）支持竖屏与横屏展示。体验标准如下：
 
 |体验标准|仅竖屏|支持自由旋转，受开关控制|
-|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/2wpETVpxSvSWg_FPdmEh0w/zh-cn_image_0000002835547985.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85053B423C3A50CA70F39A9C481DB3DA19D093AE13D94C8CC51543912442B61 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YmJUtH29Qnmo04F9V8GauQ/zh-cn_image_0000002835387989.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1C7F7E9065A63A34CD3E91AC4D449684C7D4BA5190F15E18B5CC569E9760DE "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/yzV6vzywTrCuc0diBEBiOA/zh-cn_image_0000002810491920.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA1A74F417D9C67C7ED33C381BB317F9E0BB4DE586CC8A91C768DFE1BDA33CD5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/r1V-33m4QSGPE-yAD9z8yw/zh-cn_image_0000002810651912.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08B039251EB1111012C912765EFB4E74F8C9F56C6FE74CC373537FA231B97074)|
 
 对于市场上大多数应用的首页用户行为及体验，推荐使用FOLLOW_DESKTOP策略，以满足应用在不同设备上的窗口旋转策略需求。同时，FOLLOW_DESKTOP支持在同设备的折叠状态切换时，窗口旋转策略自动更新。例如，三折叠单屏态仅支持竖屏，切换至三折叠双屏态时，自动变为自由旋转，并受控制中心旋转开关的控制。
 
@@ -1525,7 +1552,7 @@ aboutToAppear() {
 
 具体如下：通过getContext获取对应的UIAbilityContext，并通过context获取对应的windowStage实例，然后通过windowStage.getMainWindowSync同步方法拿到对应的窗口实例win，然后调用[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)方法设置窗口方向。
 
-```screen
+```TypeScript
 @Component
 export struct Home {
   windowObj: window.Window | undefined = undefined;
@@ -1536,7 +1563,7 @@ export struct Home {
     try {
       this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
     } catch (err) {
-      Logger.error(`Invoke get main window failed, code is ${err.code}, message is ${err.message}`)
+      Logger.error(`Invoke set preferred orientation failed, code is ${err.code}, message is ${err.message}`)
     }
 
     // Use the WindowOrientationHelper tool to directly obtain the rotation strategy enumeration through chained calls.
@@ -1560,9 +1587,9 @@ export struct Home {
 游戏应用通常仅支持竖屏或横屏显示。例如消除类游戏仅支持竖屏显示；MOBA类游戏仅支持横屏显示。体验标准如下：
 
 |体验标准|竖屏游戏仅支持竖屏|横屏游戏支持横屏旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9ydTkiyzReeH19whwVsLlw/zh-cn_image_0000002835387933.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D13FAF25A4340D23ECE7E1CA3189BE0FCF8413852D64B746D26F92D07EBD039 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/r6fTrh1kR3qcuyvFSAwd3g/zh-cn_image_0000002806948326.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C636F3D309F645626CC738858EF64109453C800AAC0B9F2FCD6BA071663CEADC "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8Dc_KeBkSouL2L4ucKeFbA/zh-cn_image_0000002838651831.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=29F0089D2096D22E656013FE7F0DB06082B8F60280693A785018A29A79308788)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/d216CAAXS1a7ZfKGJN1isg/zh-cn_image_0000002838771853.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C61DDE37F793A8650EA4DB73AAF245645DF9A5A404E6EB8E00E9674E747E1DF)|
 
 对于游戏类应用，无论横竖屏游戏，均为固定方式或仅支持一个方向（例竖屏及反向竖屏）的旋转切换，此类应用均不需要在应用内进行开关控制，所以只需要在module.json5配置文件中进行相应的配置即可。一般有以下几种情况：
 
@@ -1579,9 +1606,9 @@ export struct Home {
 图库应用通常在所有设备上支持竖屏或横屏显示。但是在直板机上反向竖屏的用户体验不好，所以直板机只能旋转至竖屏、横屏、反向横屏三个方向，受开关控制；在非类直板机（如平板、双折叠展开态、三折叠双屏/三屏态）保持当前窗口方向，支持自由旋转，且受开关控制。体验标准如下：
 
 |体验标准|三向旋转（竖屏/横屏/反向横屏），受开关控制|自由旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/f3yg0EFsTeKmVmfSx11HbA/zh-cn_image_0000002835387945.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=752E1C3433139BF5FFC6C65E01EA2E88745E6DA0B3BDD2EBF6EAFB05CC92356D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hlubmsRQTuuN4TEtQRSAoA/zh-cn_image_0000002835387955.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35FFF8545A7A950A0776ED3CFD4943F701F39F713B9255E3D867929F238AA69 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/X_dUDywUTkeQZhnp2lcshg/zh-cn_image_0000002810491922.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2587617E1046ACAB3750597F536BBCBBC80EF91E5CA3AD4F7AD7555090E027EA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/TJKNCspPRVq_IWpsqdbC5w/zh-cn_image_0000002810651914.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=29ED1CE5C5AB2BBC58E0E5A2E7B22FFEDDDDB03CDF5AF62D96E393BC12A1612E)|
 
 推荐图库应用案例在module.json5中的"orientation"字段或页面中通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)使用AUTO_ROTATION_UNSPECIFIED策略。
 
@@ -1590,13 +1617,13 @@ export struct Home {
 个股详情页通常支持横屏与竖屏显示。但是在类直板机上横屏的用户体验不好，所以直板机始终竖屏显示，不支持旋转；在非类直板机（如平板、双折叠展开态、三折叠双屏/三屏态）保持当前窗口方向，支持自由旋转，且受控制中心的旋转开关控制。体验标准如下：
 
 |体验标准|仅竖屏|支持自由旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/qtC-wOv8SQmKctcXivBV7g/zh-cn_image_0000002835387999.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D99E3EACDAD95E951AC4A20ED15175BE25D77FA79FD8831C77E37C64596D4C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BdLO_UgvSiuET9zg556kPw/zh-cn_image_0000002806948310.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=661ED6A1285DBBFBF149480A4FC3B752739076DC9A98A704ED1ADE5EDA741BA5 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/W9IYffnpTgiwKYmXhUaBjQ/zh-cn_image_0000002838651833.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D853951BEF823C57B0435C040B18C0F5FC5266775D884D9C63BF19CDC922AFC4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/1TqabdJbQyiCqIZPU_mYyg/zh-cn_image_0000002838771855.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D951308764CB24B0A6D866801D193BF5E3314E705C32591B673E5C6300F2AF8)|
 
 在个股详情页面上，在aboutToAppear生命周期中采用window窗口提供的设置窗口方向的能力，通过[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置窗口旋转策略为FOLLOW_DESKTOP，在aboutToDisappear中恢复上级页面的窗口旋转策略。
 
-```typescript
+```TypeScript
 @Component
 export struct StockDetail {
   windowObj: window.Window | undefined = undefined;
@@ -1631,15 +1658,15 @@ export struct StockDetail {
 股票K线图页通常仅横屏显示，支持横屏旋转，且受控制中心的旋转开关控制。体验标准如下：
 
 |体验标准|横屏旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏/双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ul-Pj0pzSn-GzQB8TnyL3w/zh-cn_image_0000002806948290.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C64D694D6BE57D9CAC54A4C034F81BC1C3D3832C4F7CB4897174E5684CF01E9 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/3HGerGJETk-wcB8WboxUQw/zh-cn_image_0000002810491924.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A79BA0D955AC5B651DFC844B2D6BA2554966349C011DBD0A67A71F36D169BF)|
 
 **示例代码**
 
 在K线图页的aboutToAppear()和aboutToDisappear()生命周期中调用window.setPreferredOrientation()，设置K线图页显示时窗口旋转策略为AUTO_ROTATION_LANDSCAPE_RESTRICTED，K线图页返回时恢复窗口旋转策略为FOLLOW_DESKTOP。
 
-```screen
+```TypeScript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -1666,30 +1693,32 @@ aboutToDisappear(): void {
 视频详情页通常支持横屏与竖屏显示。但是在直板机上反向竖屏的用户体验不好，所以直板机只能旋转至竖屏、横屏、反向横屏三个方向，且横屏时自动显示全屏播放页，竖屏时自动显示视频详情页；在非类直板机（如平板、双折叠展开态、三折叠双屏/三屏态）保持当前窗口方向，支持自由旋转，且受开关控制。体验标准如下：
 
 |体验标准|三方向旋转（竖屏/横屏/反向横屏），受开关控制|自由旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|直板机、双折叠折叠态、三折叠单屏态|双折叠展开态、三折叠双屏/三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Pwm02I8QRsqwew2u7ci2Vw/zh-cn_image_0000002806948332.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=70ECC1B1661645626B6598F22B7BFCE83B2078F8786C5080447EA13899C5F527 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/ghep7PbmRGu4t8JtchR2Pw/zh-cn_image_0000002835387981.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA51C5632420B996EE53CAE01ABFC0FC81CB372E548800BB68205DD525C50FF8 "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Z2GgWKYmRhWJYGVV_qvDzw/zh-cn_image_0000002810651916.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD02C18756A191DE28E7CAADAB19ADED46E5E55D29A99F3C2214C5667CC01CEC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/q3fY-5wTTaCWzIva82NwhQ/zh-cn_image_0000002838651835.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B443D4F5AFEDD5106CEBAE8FFA296A9D99E5089978C7C227262C73E344EBAC8)|
 
 全屏播放页仅横屏显示，支持横屏旋转，并受控制中心旋转开关控制。在类直板机上，用户点击全屏按钮进入全屏播放页时，仅能旋转至横屏和反向横屏两个方向；若开启旋转开关，从横屏或反向横屏进入全屏播放页时，支持旋转至竖屏、横屏、反向横屏三个方向，并在旋转至竖屏时切换至视频详情页。在双折叠展开态（接近正方形）下，可自由旋转至四个方向，且受开关控制。体验标准如下：
 
 |体验标准|横屏旋转，受开关控制|自由旋转，受开关控制|横屏旋转，受开关控制|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |支持设备形态|类直板机|双折叠展开态、三折叠双屏态|三折叠三屏态、平板|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/cXcirjTjQAieeHAexNJcHw/zh-cn_image_0000002806948312.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=073F29841E5920E59F173EFAF866F951AF75807E82E7ED5D8F727302E5177C4B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/8fr3f2SLSka92NypVsJlWg/zh-cn_image_0000002806948334.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C71B7F3E1BF7F321B65276315C8F9BB72BA2ADC0254CB197AFA902B7B307D32 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0uJsaeTCTJ6iKBYvDEJSRA/zh-cn_image_0000002807108192.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0814DC5FCB873F13E5FB2073BB560DDD49A24AEB884995202EA44281C8DC0F "单击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/geZB0zGITQCioiApY5SdoA/zh-cn_image_0000002838771857.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB141FCE178598D7E9A3A42FBBB5C47B9B29C7CDD4BC4A00343E3FBBCBC6BFDF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Y4p4Gas5RAGnSnLvK02CzQ/zh-cn_image_0000002810491926.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=67FE0CB007EAF6E44F11F7989B18FF7395EFBDE23C77E1D5F340AC8D3644AA31)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/int87VPUQFW6H5DBscoRPg/zh-cn_image_0000002810651918.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4CBF1A9C97B7C522B8863B2B31FD73CD35C310A67A01CF7B1BC5CDD52804D4)|
 
 对于视频类应用，在具体需要实现横竖屏切换的页面上，例如视频播放页面支持横屏，但是首页的内容是支持仅竖屏的，那么就需要在进入对应的页面时，采用window窗口提供的设置窗口方向的能力，通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)将窗口显示的方向修改为横屏、竖屏的状态。应用的默认旋转策略和如何通过[setPreferredOrientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)方法设置窗口方向可参考首页案例代码。
 
 以视频播放为例，不仅可以通过系统控制横竖屏，也支持用户在系统锁定旋转的情况下，手动设置横屏状态，即需要满足以下条件：
 
 1. **应用跟随传感器旋转。**
+
 2. **受到控制中心的旋转锁定按钮控制。**
+
 3. **支持用户在应用页面中临时调用设置方向的能力，例如点击全屏按钮进行切换。**
 
 要实现上述效果，可通过窗口的 orientation 属性设置枚举类型来实现旋转功能。为支持临时方向设置，当用户点击全屏按钮时需手动触发横竖屏切换。若旋转锁定已关闭，窗口应跟随传感器旋转。因此推荐视频详情页采用 AUTO_ROTATION_UNSPECIFIED 策略，三折叠展开态及平板全屏播放页采用 AUTO_ROTATION_LANDSCAPE_RESTRICTED 策略，以实现临时调用旋转并支持后续传感器跟随。
 
 在视频详情页中，设置窗口方向为AUTO_ROTATION_UNSPECIFIED：
 
-```typescript
+```TypeScript
 @Component
 export struct VideoDetail {
   windowObj: window.Window | undefined = undefined;
@@ -1728,7 +1757,7 @@ export struct VideoDetail {
 
 监听视频详情页的全屏播放状态，在用户点击全屏播放按钮时，在回调方法onFullScreenChange()中判断当前设备的横竖屏状态，更新窗口旋转策略，并在用户返回视频详情页时恢复视频详情页的窗口旋转策略。
 
-```typescript
+```TypeScript
 @Component
 export struct VideoDetail {
   windowObj: window.Window | undefined = undefined;
@@ -1807,9 +1836,11 @@ export struct VideoDetail {
 ### display与window的区别
 
 * 屏幕（[@ohos.display (屏幕属性)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display)）指物理或逻辑的显示设备，是显示内容的整体区域。例如：
+
   * 物理屏幕：显示器、手机屏幕、投影仪等硬件设备。
   * 逻辑屏幕：操作系统虚拟的多屏幕环境（如扩展桌面）。
 * 窗口（window）是运行在屏幕上的一个可交互的图形界面区域，属于软件层面。例如：
+
   * 应用程序窗口（如浏览器、文件夹窗口）。
   * 对话框、工具栏等子窗口。
 
@@ -1819,7 +1850,7 @@ export struct VideoDetail {
 
 rotation的取值有4种，分别对应下图所示的4个方向（以直板机为例）。如果需要更精准的角度信息，则需要配合设备sensor获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/y5z1_dUTQjuc5e9xUoFECQ/zh-cn_image_0000002806948324.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=81ECD873C67C39BA6EBE86FCAA971AF5C57CF82BAEF17BD2BCCBB925B887CB14 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/FbrmJWiDRnWAav9bbiIweA/zh-cn_image_0000002838651837.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B024FAAB01DDF15DE959F999322B2ACDB791D04CA864353969BE3B91291CBF)
 
 |值|含义|
 |:-|:----------------|
@@ -1831,22 +1862,24 @@ rotation的取值有4种，分别对应下图所示的4个方向（以直板机�
 ### display.Orientation与window.Orientation的区别
 
 * display的[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10)表示屏幕当前横竖显示方向，屏幕的横竖显示方向只能获取，不能设置，客观体现了当前屏幕的显示状态。
+
 * window.Orientation表示窗口旋转策略，窗口旋转策略可以由开发者设置，系统会根据开发者的预设策略进行相应的旋转。
 
-对于开发者而言，控制应用的显示方向应该通过设置window.Orientation实现，详情请参考[了解窗口旋转策略](#section7778165616124)。
+对于开发者而言，控制应用的显示方向应该通过设置window.Orientation实现，详情请参考[了解窗口旋转策略](#了解窗口旋转策略)。
 
 ### display.Orientation与display.rotation的关系
 
-display.Orientation为屏幕当前的朝向状态，display.rotation为屏幕相对自然方向的物理旋转角度。display.Orientation和 display.rotation均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation取值为0°时，display.Orientation既可能为竖屏状态，也可能为反向横屏状态。
+display.Orientation 为屏幕当前的朝向状态，display.rotation 为屏幕相对自然方向的物理旋转角度。display.Orientation 和 display.rotation 均为只读属性，且用于描述屏幕当前旋转状态，但二者定义逻辑不同，在各类设备形态下不存在固定对应关系，开发过程中不可相互替代。若混用接口，在折叠屏等多形态设备适配场景中极易引发兼容性问题。以三折叠设备为例：当 display.rotation 取值为 0° 时，display.Orientation 既可能为竖屏状态，也可能为反向横屏状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/7YXTEwSNR76YOw9rqwL_zA/zh-cn_image_0000002807108258.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF0B1C3F01B5545A3D7661C1C4646E35767FDC83608DFD99956C70961E7EF56 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/vQTbun4OQUKco0kkXWdp8A/zh-cn_image_0000002838771859.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D980A563ABBFF4E6EAC601A241ABA08494413BED7C767467708A9B7D2E75323)
 
 ### window.getLastWindow的方式获取窗口出现延迟
 
-1. 由于getLastWindow()底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
-2. 使用windowStage.getMainWindowSync()的同步方法获取窗口实例。
+1. 由于getLastWindow底层原因，需要经过查找获取实例，一定程度上会有性能损耗，可能会出现已经发生横屏或者竖屏切换的情况下，状态栏还没切换的情况。
 
-```screen
+2. 使用windowStage.getMainWindowSync的同步方法获取窗口实例。
+
+```TypeScript
 aboutToAppear(): void {
   try {
     this.windowObj = (this.getUIContext().getHostContext() as common.UIAbilityContext).windowStage.getMainWindowSync()
@@ -1881,10 +1914,12 @@ aboutToDisappear(): void {
 在多模块多团队共同开发过程中，页面窗口旋转策略的设置可能导致预期之外的窗口旋转问题。开发者需通过查询日志的方式自行排查是否设定了非预期的窗口旋转策略。查询方法如下：
 
 1. 连接并推包到当前设备。
+
 2. 打开Log页面，依次在筛选框中选择"当前的连接设备"、"No filters"、"当前的调试应用"、"Debug"或"Info"，最后在关键字栏填写"SetRequestedOrientation"。
+
 3. 操作问题页面后，在日志中查看系统日志，找到应用包名一行的日志，lastReqOrientation表示应用最后的窗口旋转策略，target表示目标窗口旋转策略，后面的数字可参考下方对照表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nQni10a5R6anV0P-Y-OCVQ/zh-cn_image_0000002835387979.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0A33C06A797787BBDE644F1067F529B4BEA31A9E7CAE678AD48786B2B60276)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/DXIpC97gS2anPJTQoXjvIQ/zh-cn_image_0000002810491928.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E635CA62C464E39DF106A981C71E56CED519A2488B266799408C0F85620C739)
 
 日志中查看窗口方向对照表
 

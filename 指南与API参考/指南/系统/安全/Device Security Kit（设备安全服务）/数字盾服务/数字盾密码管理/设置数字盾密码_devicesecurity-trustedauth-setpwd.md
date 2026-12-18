@@ -11,7 +11,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/oI-oLB-BRMuVsxjcp7GviQ/zh-cn_image_0000002805985762.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E494E395D22D4CDDDEE9C10D0F323BCEE75C642EAB9DBC6616BC28BBAC586ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hHfqhXzsSAKPlesOdTx_tg/zh-cn_image_0000002838524135.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF558EE4B1255E83DA4EF8A02B69B08EF08C6B92AD13A0BE399AB3E38A27E92E)
 
 数字盾开通时，需由应用服务器、应用客户端、Universal Keystore Kit和Device Security Kit共同协作完成。流程如下：
 
@@ -38,7 +38,7 @@
 
 下图为开通数字盾服务时对应的TUI（Trusted User Interface）界面示例，其中密码长度、对应TUI应用图标以及当前应用场景说明均由开发者调用接口时传入，当设置盾密码长度不符合要求、密码强度低、两次密码设置不一致时，均会有对应失败报错提醒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/BEzTIJgjTUKexw1knp14Vw/zh-cn_image_0000002834465445.png?HW-CC-KV=V1&HW-CC-Date=20261215T061736Z&HW-CC-Expire=31536000000&HW-CC-Sign=035D7577DE622CBD6ECFBC02B1ED266AB1EC3B4B33E6886169CDF67F70B72487)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/seGwtYj7QAewEahw_uzjRg/zh-cn_image_0000002810524234.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EB4ACA12058DA1FBD5C46B559BA21046C35759D9A6423839CC28CA0515DF0C1)
 
 ## 开发步骤
 

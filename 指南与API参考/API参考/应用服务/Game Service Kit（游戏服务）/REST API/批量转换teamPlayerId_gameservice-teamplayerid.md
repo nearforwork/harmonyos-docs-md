@@ -32,7 +32,7 @@
 
   * 中国站点：https://connect-api.cloud.huawei.com/api/jas/open/players/player-accounts/team-player/convert 说明
     >
-    > 调用[获取Token](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-obtain_token-0000001158365043)接口时使用的域名需与本接口域名保持一致，例如本接口使用"connect-api.cloud.huawei.com"，则调用[获取Token](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-obtain_token-0000001158365043)接口需使用"https://connect-api.cloud.huawei.com/api/jas/open/players/player-accounts/team-player/convert"。
+    > 调用[获取Token](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-obtain_token-0000001158365043)接口时使用的域名需与本接口域名保持一致，例如本接口使用"connect-api.cloud.huawei.com"，则调用[获取Token](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-obtain_token-0000001158365043)接口需使用"https://connect-api.cloud.huawei.com/api/oauth2/v1/token"。
 * **数据格式**：
 
   * 请求：Content-Type: application/json

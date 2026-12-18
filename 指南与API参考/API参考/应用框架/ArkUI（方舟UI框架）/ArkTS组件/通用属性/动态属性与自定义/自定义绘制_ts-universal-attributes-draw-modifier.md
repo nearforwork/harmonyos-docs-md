@@ -51,7 +51,7 @@ DrawModifier可设置遮罩层（drawOverlay^23+^）、前景（drawForeground^2
 
 自定义层级示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/wSuZe6elTLmMMwsWR3oF4g/zh-cn_image_0000002834386889.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7C1A25085D983D176345FBF57241D910E6D91E814992F421E10783A10F74DFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/HdOV5Gg8T2e7sM5T6CX5wg/zh-cn_image_0000002810365662.png?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=2474AF16EE0AC44B1329456BEFB6E95ED9479BC8AF5931865D3C569229442519)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -457,7 +457,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/n2RCy9NSR0ihVmYTV7tsJQ/zh-cn_image_0000002805987198.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF11BEF0C829263B364A297312E8B857A2243314D5C5487A57F303379334B39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/01X7v3fvQqCkYFzE4YtMhg/zh-cn_image_0000002838525561.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6630A5328773CCD006EFE08F14716756C81FEE37A3FE71B6552226890C1360)
 
 ### 示例2（通过DrawModifier对容器的前景进行自定义绘制）
 
@@ -524,5 +524,5 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/eaQ4e78GQpWRjTVXIIniMg/zh-cn_image_0000002834466885.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AF82FCDCE94DBECCE9F858864A54E931284B76B535C6158C77B65F212D5AB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/S1tQhQutRbC79hyzzkgAGA/zh-cn_image_0000002810525658.png?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A325AAB8A4B4DBD7CFA41F5A59301D49AF7486BC1215FF3B9F219843A574CED)
 

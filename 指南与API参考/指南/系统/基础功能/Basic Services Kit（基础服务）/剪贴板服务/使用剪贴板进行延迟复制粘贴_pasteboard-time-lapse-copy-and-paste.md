@@ -48,7 +48,18 @@
 
 为了代码可读性，代码中省略了各个步骤操作结果的校验，实际开发中需要确认每次调用的成功。
 
-1. 引用头文件。
+1. 添加动态链接库。
+
+   ```Text
+   # CMakeLists.txt中添加以下lib
+   target_link_libraries(entry PUBLIC libace_napi.z.so
+       PUBLIC libudmf.so
+       PUBLIC libpasteboard.so
+       PUBLIC libhilog_ndk.z.so
+       PUBLIC ability_access_control.so)
+   ```
+
+2. 引用头文件。
 
        #include <cstring>
        #include <hilog/log.h>
@@ -58,7 +69,7 @@
        #include <database/udmf/udmf_meta.h>
        #include <accesstoken/ability_access_control.h>
 
-2. 定义OH_UdmfRecordProvider的数据提供函数和实例注销回调函数。
+3. 定义OH_UdmfRecordProvider的数据提供函数和实例注销回调函数。
 
        // 1. 获取数据时触发的提供剪贴板数据的回调函数。
        void* GetDataCallback(void* context, const char* type)
@@ -85,7 +96,7 @@
            OH_LOG_INFO(LOG_APP, "OH_UdmfRecordProvider finalize.");
        }
 
-3. 定义OH_Pasteboard_SyncDelayedDataAsync的回调函数。
+4. 定义OH_Pasteboard_SyncDelayedDataAsync的回调函数。
 
        // 3. 定义应用退出时调用延迟同步接口触发的回调函数。
        void SyncCallback(int errorCode)
@@ -93,7 +104,7 @@
            // 继续退出
        }
 
-4. 在剪贴板中准备延迟复制数据。此步骤完成后纯文本类型数据与HTML类型数据并未真正写入剪贴板服务，只有当数据使用者从OH_UdmfRecord中获取OH_UdsPlainText或OH_UdsHtml时，才会触发上文定义的GetDataCallback数据提供函数，从中得到数据。
+5. 在剪贴板中准备延迟复制数据。此步骤完成后纯文本类型数据与HTML类型数据并未真正写入剪贴板服务，只有当数据使用者从OH_UdmfRecord中获取OH_UdsPlainText或OH_UdsHtml时，才会触发上文定义的GetDataCallback数据提供函数，从中得到数据。
 
        OH_Pasteboard* CreateAndSetPasteboardData()
        {
@@ -122,7 +133,7 @@
            return pasteboard;
        }
 
-5. 从剪贴板获取延迟复制数据。
+6. 从剪贴板获取延迟复制数据。
 
        void ProcessRecordType(OH_UdmfRecord* record, const char* recordType)
        {
@@ -187,7 +198,7 @@
                ProcessRecord(record);
            }
 
-6. 应用退出时，如果剪贴板内的数据没有变化，则通知剪贴板获取全量数据，等待回调完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
+7. 应用退出时，如果剪贴板内的数据没有变化，则通知剪贴板获取全量数据，等待回调完成再继续退出，否则可能导致其他应用粘贴获取不到数据。
 
        // 15. 查询剪贴板内的数据是否变化。
        uint32_t newChangeCount = OH_Pasteboard_GetChangeCount(pasteboard);
@@ -200,7 +211,7 @@
            OH_LOG_INFO(LOG_APP, "No newChangeCount in pasteboard.");
        }
 
-7. 使用完毕后需要及时释放相关对象的内存。
+8. 使用完毕后需要及时释放相关对象的内存。
 
            OH_UdsPlainText_Destroy(udsText);
            OH_UdsHtml_Destroy(udsHtml);

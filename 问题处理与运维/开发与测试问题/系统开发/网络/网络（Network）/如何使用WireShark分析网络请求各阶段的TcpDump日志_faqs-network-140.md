@@ -10,11 +10,11 @@
 
 ## 解决方案
 
-1. WireShark网络报文提示信息的基础：WireShark在解析和呈现网络抓包文件中的报文信息时，会额外提供"专家信息"，这些信息是WireShark根据报文所属的连接结合上下文综合分析的结果。如下图所示的报文，除了解析报文的对应协议字段外，"[]"中的部分即为WireShark通过分析提供的"专家信息"，同时由于这些信息对于使用者分析网络问题比较重要，因此，整个报文的底色被特别显示为黑色或者红色以提示使用者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/n8AJq1CgRMehMt93CGTvKg/zh-cn_image_0000002628611266.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC2E7147A64D335BE85B84E8A74A7EAA33279DC6485C13F04F155CB90B9BA0E "点击放大")
+1. WireShark网络报文提示信息的基础：WireShark在解析和呈现网络抓包文件中的报文信息时，会额外提供"专家信息"，这些信息是WireShark根据报文所属的连接结合上下文综合分析的结果。如下图所示的报文，除了解析报文的对应协议字段外，"[]"中的部分即为WireShark通过分析提供的"专家信息"，同时由于这些信息对于使用者分析网络问题比较重要，因此，整个报文的底色被特别显示为黑色或者红色以提示使用者。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/n8AJq1CgRMehMt93CGTvKg/zh-cn_image_0000002628611266.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6284ADACA26B38A26E2E6B397C790BAF41D5E97E37898A7A62068B95BCA2230 "点击放大")
 
    分析TcpDump包时，如果我们需要整体分析一个网络抓包文件的所有专家信息，可以通过WireShark中的菜单：分析->专家信息来获取，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/LAsrP3XPSRazPoCKU5EghQ/zh-cn_image_0000002658850529.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD1B70411C3EBAF3B7C0A37867C70E771FA9E8194B064F72F64767D230465BA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/LAsrP3XPSRazPoCKU5EghQ/zh-cn_image_0000002658850529.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C3B80BF198BB36D095C7E777720025DEAE51C03164281AE00A19DD890ADBEB "点击放大")
 2. 专家信息：专家信息从严重程度上分有Error/Warning/Note/Chat这些常见级别，Error/Warning级别属于WireShark认为较严重的问题，需要使用者关注，Note/Chat级别属于在网络通信过程中重要的关键信息，但并不意味是问题，需要使用者进行分析甄别。从整体来看，对于专家信息，需要注意2点：
    * 专家信息来源于WireShark自身的协议分析组件，其基于网络报文的字段信息分析，但并非网络报文携带的字段信息，亦不在网络上传输，同时不同版本的WireShark甚至可能专家信息的结果也不相同。
    * 专家信息仅为参考，并非100%正确，通过WireShark专家信息的协助，再基于人的专家经验最终才能得到正确的分析结论。
@@ -22,7 +22,7 @@
    1. **专家信息TCP Previous segment not captured** 。
       * 级别：Warning，这并非是一个正常的现象，但是一类最常见的专家信息。
       * 发生的原因：由TCP报文序号的不连续性导致，也就是说此处可能发生了TCP报文的丢包或者乱序。
-      * 分析：以下图为例，观察67200行的发包，TCP报文序号为3352，报文长度为0字节，即下一个报文的连续序号应为3352，但是下一个报文序号（67201行）实际为3431，中间缺少一段TCP数据（序号区间3352~3430），因此专家信息上报"TCP Previous segment not captured"，注意，此处WireShark专家信息的描述较保守，其含义为"TCP（连续的）报文未能捕获"，因为此处导致不连续的原因可能很多，包括丢包/乱序/未从连接起始阶段抓包等原因，但是最常见的原因还是报文丢失和乱序。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6Ub-7iHwTy2RHjVqmdHdrw/zh-cn_image_0000002628771158.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DCD3F4A8E4DAFF68B66F32231A491E52D91E2B3758172E39E273D2EC3898B34 "点击放大")
+      * 分析：以下图为例，观察67200行的发包，TCP报文序号为3352，报文长度为0字节，即下一个报文的连续序号应为3352，但是下一个报文序号（67201行）实际为3431，中间缺少一段TCP数据（序号区间3352~3430），因此专家信息上报"TCP Previous segment not captured"，注意，此处WireShark专家信息的描述较保守，其含义为"TCP（连续的）报文未能捕获"，因为此处导致不连续的原因可能很多，包括丢包/乱序/未从连接起始阶段抓包等原因，但是最常见的原因还是报文丢失和乱序。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/6Ub-7iHwTy2RHjVqmdHdrw/zh-cn_image_0000002628771158.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B65ED9F75F95A568DA0E753FE4FA14DDF16CB77D6EC743766AA3857E01B826 "点击放大")
 
    2. **专家信息TCP Out-Of-Order** 。
       * 级别：Warning，这并非一个正常的现象，是一类最常见的专家信息。
@@ -30,36 +30,36 @@
       * 分析：如下图所示，观察67201行的发包，TCP报文序号为3431，而在67202行收到的报文，其TCP报文序号为3352<3431，当发生后面TCP报文的序号小于前面TCP报文的序号时，专家信息会提示"TCP Out-Of-Order"，由此可以看到，当发生报文乱序的时候，往往会触发两个告警信息：
 
       1. 报文序号之间不连续导致"TCP Previous segment not captured"。
-      2. 乱序报文到达导致的"TCP Out-Of-Order"，而如果仅发生了报文丢包，则只会出现第1个告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/906cHKIFTX-atou3OOFvNg/zh-cn_image_0000002658970481.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1B6B764DF8D1EE374B25F41FC5BC06B409910FBE2D134A544A644EDC24BCDB "点击放大")
+      2. 乱序报文到达导致的"TCP Out-Of-Order"，而如果仅发生了报文丢包，则只会出现第1个告警信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/906cHKIFTX-atou3OOFvNg/zh-cn_image_0000002658970481.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB125F267002F1BF9A1C75560324DF243FF40D0A00EE8CA586CC57947ADF54D "点击放大")
 
    3. **专家信息TCP Dup Ack** 。
       * 级别：Note，这是一类最常见的专家信息。
       * 发生的原因：重复的Ack，标识通信节点曾经收到过TCP报文，并发送了对应序号的Ack，但是由于各种原因（如报文不连续），又重复发送了相同的序号的Ack。
-      * 分析：如下图所示，观察67195行的发包，其TCP的Ack序号为3352，而在67204行，其又发送了Ack序号为3352的报文，导致专家信息会提示"TCP Dup Ack"，其中"#1"标识当前是第一次发生重复Ack序号3352的情况，如果后续继续重复发送Ack序号3352的情况，其就会标识成"#2""#3"等等。之所以关注Dup Ack的次数，原因在于TCP的快速重传机制，经典的TCP快速重传设计为当发生3次Dup Ack就会触发快速重传，因此可以用于判断报文重传的状态。此外，Dup Ack本身不会导致网络传输的性能衰减，部分Dup Ack也可能是协议特意为之，因此Dup Ack未被归入Warning级别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/BnX-Qs7sTwae9gvdCDGKiA/zh-cn_image_0000002628611268.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=367EFEAFE64A2FD21A650D976603CB30E759DB00E84E857DE9BBE0B5A8EFC8D8 "点击放大")
+      * 分析：如下图所示，观察67195行的发包，其TCP的Ack序号为3352，而在67204行，其又发送了Ack序号为3352的报文，导致专家信息会提示"TCP Dup Ack"，其中"#1"标识当前是第一次发生重复Ack序号3352的情况，如果后续继续重复发送Ack序号3352的情况，其就会标识成"#2""#3"等等。之所以关注Dup Ack的次数，原因在于TCP的快速重传机制，经典的TCP快速重传设计为当发生3次Dup Ack就会触发快速重传，因此可以用于判断报文重传的状态。此外，Dup Ack本身不会导致网络传输的性能衰减，部分Dup Ack也可能是协议特意为之，因此Dup Ack未被归入Warning级别。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/BnX-Qs7sTwae9gvdCDGKiA/zh-cn_image_0000002628611268.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1661320E305D6AE453B9D0E89332E64EFBF63315B118380E143D1BD36F1A88C "点击放大")
 
    4. **专家信息TCP Fast Retransmission** 。
       * 级别：Note，这是一类最常见的专家信息。
       * 发生的原因：TCP快速重传，WireShark通过分析认定该报文属于快速重传的报文，注意此处的分析属于推测，因此最底层的描述有个"suspect"描述，原因是，对于底层抓包来说，一个重传报文是否属于快速重传是没法100%确定的，只有TCP协议栈本身才能够确定。
-      * 分析：当看到该提示，可以认为当前网络上发生过丢包，但是很快就通过重传恢复了，因此，从网络性能角度来讲，对于网络传输速率的影响是较小的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9pDApF2DR7WNX7KUb10aAw/zh-cn_image_0000002658850531.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1793FCF859762BFEAFF1D7358CBD1A1D63B0E47806B445DF684FBA5199CCD21D "点击放大")
+      * 分析：当看到该提示，可以认为当前网络上发生过丢包，但是很快就通过重传恢复了，因此，从网络性能角度来讲，对于网络传输速率的影响是较小的。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/9pDApF2DR7WNX7KUb10aAw/zh-cn_image_0000002658850531.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F01777E469F2A7DD806A72C53C02C06A018E05A372AEB60925D5B1D7ABFE0C5 "点击放大")
 
    5. **专家信息TCP Retransmission** 。
       * 级别：Note，这是一类最常见的专家信息。
       * 发生的原因：TCP超时重传，WireShark通过分析认定该报文属于超时重传的报文，注意此处的分析属于WireShark推测，因此最底层的描述有个"suspect"描述，原因是对于底层抓包来说，一个重传报文是否属于超时重传是没法100%确定的，WireShark仅仅是通过丢包的时间和发生重传的时间间隔来进行逻辑推理，是否是TCP超时逻辑触发重传，只有TCP协议栈本身才能够确定。
-      * 分析：超时重传是TCP重传中的兜底策略，在快速重传等方案未能恢复丢包的情况下，通过超时重传来保障丢包的恢复，如果超时重传也失效，会导致TCP连接的断链，因此一般超时重传比其他的重传会造成更大的性能影响，在频繁超时重传的情况下，网络的传输性能将会有较大的衰减。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/a2GiJbHgQxCXt5hLOAAI_Q/zh-cn_image_0000002628771160.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E6830DE7009B8BAD28CF2C4CC9889AA7F51A6507C8A3844BDC11EC931594D4 "点击放大")
+      * 分析：超时重传是TCP重传中的兜底策略，在快速重传等方案未能恢复丢包的情况下，通过超时重传来保障丢包的恢复，如果超时重传也失效，会导致TCP连接的断链，因此一般超时重传比其他的重传会造成更大的性能影响，在频繁超时重传的情况下，网络的传输性能将会有较大的衰减。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/a2GiJbHgQxCXt5hLOAAI_Q/zh-cn_image_0000002628771160.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F716E47368CD35E69A2C69A8DB5B22CE581058138A995054A0365409DA9D4076 "点击放大")
 
    6. **专家信息TCP RST** 。
       * 级别：Warning，该信息提醒用户连接发生异常。
-      * 发生的原因：TCP连接接收或者发送了RST报文，该报文一般意味着连接的关闭，而且该关闭方式并非采用优雅关闭，而是采用了强制关闭。因此，WireShark会将该报文高亮提示用户当前连接发生了断链，且断链并非正常关闭。该信息也往往是造成上层业务视频播放卡顿、页面加载白块等的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/v1SBE85UTZCOtRH_rrHAsg/zh-cn_image_0000002658970483.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0BA9C7BD916A74B63E8F070EC3232B837610FB15273845BC83B0AD13D0322C "点击放大")
+      * 发生的原因：TCP连接接收或者发送了RST报文，该报文一般意味着连接的关闭，而且该关闭方式并非采用优雅关闭，而是采用了强制关闭。因此，WireShark会将该报文高亮提示用户当前连接发生了断链，且断链并非正常关闭。该信息也往往是造成上层业务视频播放卡顿、页面加载白块等的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/v1SBE85UTZCOtRH_rrHAsg/zh-cn_image_0000002658970483.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA4CE4CC8B59AADBFF034CD38119683A2B1F1824305A4AC87B7B3CA6A1E2094 "点击放大")
 
    7. **专家信息Destination Unreachable** 。
       * 级别：Note，该信息提醒用户之前发送的报文未能按预期抵达对应的目标地址。
       * 发生的原因：网络发送的TCP/UDP报文携带了目标IP地址和目标端口，当报文在中间设备转发时没有路由抵达目标IP地址，则中间设备会返回当前的ICMP error报文，并携带IP地址不可达信息，当报文到达目标IP地址但是没有对应的目标端口监听接收，则目标设备会返回当前的ICMP error报文，并携带端口不可达（port unreachable）信息，该问题往往导致报文未按预期到达对端。
-      * 分析：该错误属于发生在网络层，因此会导致连接的异常，若发生在建链时会导致连接建立失败，若发生在数据传输时，会导致数据无法到达对端。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/fZZj7fUXQTqcxdnZS9tqvA/zh-cn_image_0000002628611270.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B945EBB1CC25A6A6D019903612FC2BB21753451AC63252EEC853D32E0B77F02D "点击放大")
+      * 分析：该错误属于发生在网络层，因此会导致连接的异常，若发生在建链时会导致连接建立失败，若发生在数据传输时，会导致数据无法到达对端。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/fZZj7fUXQTqcxdnZS9tqvA/zh-cn_image_0000002628611270.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC12A857C621451206C9B125D12333C6A155653F0A2FF6481107538B16FC49E "点击放大")
 
    8. **专家信息TCP Acked unseen segment** 。
       * 级别：Warning，该信息提醒用户TCP Ack报文Ack了"未发送"的报文。
       * 发生的原因：该信息一般发生在抓包的起始位置，当一次抓包从一次连接的中间部分开始，则可能未完整的抓取到存在关联的报文（如发送的报文和对应Ack的报文），此时就会导致WireShark认为当前的Ack报文Ack了不存在的报文或者"未发送的报文"，从WireShark的分析解析即可以看出，其提示这一般发生在抓包文件的开始部分，在这种情况下，可以认为是一种正常的情况。
-      * 分析：除了上述的最常见情况外，另一种情况是发生了抓包丢失的情况，但该情况较少见。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/nZAsup0vT6SE9bze7hZtgw/zh-cn_image_0000002658850533.png?HW-CC-KV=V1&HW-CC-Date=20261216T093748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4664BE4CA9B045413D3FD599F40D4684A16B265859EC853B38DB4D97CDF054F4 "点击放大")
+      * 分析：除了上述的最常见情况外，另一种情况是发生了抓包丢失的情况，但该情况较少见。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/nZAsup0vT6SE9bze7hZtgw/zh-cn_image_0000002658850533.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F12897317041E6F2A8A43B92826853F9A4CFBE013CD42E51CC33CFC7DB80982 "点击放大")
 
 ## 总结
 

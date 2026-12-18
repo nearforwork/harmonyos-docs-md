@@ -53,7 +53,7 @@ void EGLCore::Draw() {
 
 抓取视频弹幕播放的systrace，三方应用调用RenderService进程进行弹幕绘制时，调用"H:RSDisplayRenderNodeDrawable Flush"函数，表示执行基于GPU硬件加速的渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4mMrrqVTT2Gkbt_buUfgEw/zh-cn_image_0000002806946828.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=229CADF977DEAB4E2461AF4F2369C8D4396683DF9EED19B6473CB157AA718346 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FtQNToj5Sd-kvBgsjUIneQ/zh-cn_image_0000002838552511.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F75F7C99F9858F1F7CBBDDE27BD20B0C85D174D2B21E19D3546F89B20FFEEFA "单击放大")
 
 ## 示例代码
 

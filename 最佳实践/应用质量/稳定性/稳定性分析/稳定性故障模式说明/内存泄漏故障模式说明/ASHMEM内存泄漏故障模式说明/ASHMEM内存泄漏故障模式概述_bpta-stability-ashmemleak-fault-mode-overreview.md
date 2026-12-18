@@ -143,7 +143,7 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/cG1hTge_SQmRnnx2GYkJGg/zh-cn_image_0000002807502884.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=90109E50A161C289FCA80CC336064695CEC489EFD303F68A28BA61AB6163FAE1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/Kt87z9wbSa25GiUwtPf8Ww/zh-cn_image_0000002838672269.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=287347F707B40D76C059EA4B396447AA248DCC233BA37BE118C7D50578C91FD5)
 
 ## 开发态问题分析方法
 

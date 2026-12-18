@@ -13,7 +13,7 @@ Web组件加载网页时，如何定位加载性能瓶颈，以及优化网页�
 
 想要提升Web组件加载网页性能，提升网页加载速度，首先需要了解Web组件加载网页流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jf_wT_8mSCScpRBtsz313w/zh-cn_image_0000002659258397.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D52759809D2535FD6AF2F7904AD8933A5AB9F467FC2A71900E4CDA749113FF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/jf_wT_8mSCScpRBtsz313w/zh-cn_image_0000002659258397.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA8C65C45157D01685DBEB61AB7E7C27D5E1463309051D16C3A3B36BCD1667E "单击放大")
 
 加载网页时，容易出现耗时的点有：
 
@@ -27,17 +27,17 @@ Web组件加载网页时，如何定位加载性能瓶颈，以及优化网页�
 
 可参考使用DevTools分析耗时区域DevTools->Performance工具进行耗时分析。
 
-1. 使用DevTools -> Performance选项卡中Record and reload录制Trace。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/bor6cwXWQvS6me2KNPRNPw/zh-cn_image_0000002659138439.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A92A71979726D06EE6D25957B6316C5ABE291FC00CB33BA9701A770BFFC81DB "单击放大")
+1. 使用DevTools -> Performance选项卡中Record and reload录制Trace。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/bor6cwXWQvS6me2KNPRNPw/zh-cn_image_0000002659138439.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB6F76B22487CB6FFC57D152B4CDAE5C865EF1889ACFD6D10FCFC354F86781D "单击放大")
 
-2. 录制Trace后，Performance提供了多个泳道进行性能分析数据，常用泳道如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/-aK1V7vcSZK7mVwuHK2sEw/zh-cn_image_0000002629059096.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF29577C92D21F6BFA32486F3C27FC3B7A6F23567BA999DFC83BF88CE2ADD7A2 "单击放大")
+2. 录制Trace后，Performance提供了多个泳道进行性能分析数据，常用泳道如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/-aK1V7vcSZK7mVwuHK2sEw/zh-cn_image_0000002629059096.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=9386234E5B1442CC6FC5FD9F15DBE4BF559CE9C1D850565BC036FCD48A2F6774 "单击放大")
 
    * Main（主要）泳道：显示主线程上的任务活动情况，包括脚本执行、样式计算、布局和绘制等。
    * Network（网络）泳道：显示页面在加载过程中发出的所有网络请求，帮助开发者分析页面加载性能，找出加载缓慢的资源以便进行优化。
    * Frame（帧）泳道：显示每一帧的渲染情况，包括帧率与渲染时间，可以检测到页面中的卡顿和掉帧现象。
    * Animation（动画）泳道：显示动画的执行情况。
-3. 关注Network泳道中带"红色三角标"阻塞请求、串行请求、耗时较长的请求等，可在该泳道中分析资源加载耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/aHehhsrZT5u-vTZI4bpGqw/zh-cn_image_0000002628899172.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=9704135A50B2B6657BB840966A34164BF866FE831363A3F8297CBAC82D723539 "单击放大")
+3. 关注Network泳道中带"红色三角标"阻塞请求、串行请求、耗时较长的请求等，可在该泳道中分析资源加载耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/aHehhsrZT5u-vTZI4bpGqw/zh-cn_image_0000002628899172.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D7F14818985B4C5F8F16024D83CE3676ED7082EDD2056C9DDBD13ED518C76E "单击放大")
 
-4. 关注Main泳道带"红色三角标"长任务，长任务会阻塞UI渲染，导致页面白屏或显示未渲染完成的内容。同时关注火焰图顶层宽度越大该活动越可能存在性能问题。可在该泳道分析JS编译与执行、DOM解析等耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nmFlslkWTBin6k1S3qNQWQ/zh-cn_image_0000002659258399.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=31121D6225C2738D07AFBEFDD95EE45EF7841304F5173F688FD15A4FBA50C511 "单击放大")
+4. 关注Main泳道带"红色三角标"长任务，长任务会阻塞UI渲染，导致页面白屏或显示未渲染完成的内容。同时关注火焰图顶层宽度越大该活动越可能存在性能问题。可在该泳道分析JS编译与执行、DOM解析等耗时情况。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/nmFlslkWTBin6k1S3qNQWQ/zh-cn_image_0000002659258399.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EFF112742F83869A11AC788B790D90012101A650EFE7061E6D0A5B655E9F9E "单击放大")
 
 加载性能优化：
 
@@ -100,11 +100,11 @@ Q：开发地图应用，加载地图瓦片渲染，需要几十秒才能正常�
 
 A：通过Performance抓取Trace进行分析：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/I6LNHqh7QU2cJBzkXZz8EA/zh-cn_image_0000002659138441.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A9C18FDDB05E6ADBEF320273D2C3A6D4B95D88047343BFA1630949867474C06 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/I6LNHqh7QU2cJBzkXZz8EA/zh-cn_image_0000002659138441.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FD7971C3D9E77BB422A85BBBE1A23719FC17169874739B312F31EE4A0242A1 "单击放大")
 
 跳转Network界面查看请求：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Dapc17DHRzSOH2Hm1mQiXQ/zh-cn_image_0000002629059098.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A6ACAB31D0CAD900029F4479DF078EB39EA5309993D5D39022424EFFDB11D6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Dapc17DHRzSOH2Hm1mQiXQ/zh-cn_image_0000002629059098.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A47E69FDC47980AF5C40BB98039F8262647AC3C28A5BBC5F4FC29A9E61A2708 "单击放大")
 
 从上面Trace分析，网络请求中存在串行阻塞请求，且请求不通，耗时30s，最终报502异常结束请求。请求阻塞期间，影响页面渲染，导致不能正常显示。将此异常请求修复正常后地图正常加载。
 

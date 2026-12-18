@@ -40,7 +40,7 @@ try {
 1. 通过调试定位到报错的接口为：writeAudio(sessionId: string, audio: Uint8Array): void。
 2. writeAudio的入参audio当前仅支持音频数据长度为640字节或1280字节。建议每次发送音频调用间隔为20ms（传输音频长度为640字节）或40ms（传输音频长度为1280字节），具体可以参考官方文档的[参数说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hms-ai-speechrecognizer#writeaudio)。通过打印每条数据长度，发现报错的数据长度不是640的整数倍。日志如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/VUbagldoTiOX-KDS8cZ-sg/zh-cn_image_0000002628394836.png?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=867BC9C70B18A1BCAAD5DAC422CDFF96C7154B2456A007BD1FA4060871D178DE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/VUbagldoTiOX-KDS8cZ-sg/zh-cn_image_0000002628394836.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B731425B8B4683A4F48E2D62F56B175D5FA07C9E94A59A621D25A44E995D6C4 "点击放大")
 
 ## 分析结论
 
@@ -55,5 +55,5 @@ try {
 
 补齐后日志如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/c3zMcmPiSm2CDOUy0GuVKQ/zh-cn_image_0000002628554732.png?HW-CC-KV=V1&HW-CC-Date=20261111T103304Z&HW-CC-Expire=31536000000&HW-CC-Sign=2005EB1315C961BCEB0ED51DA1E03AE52F68BA1ABD9705BFEF182C6C7746F89B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/c3zMcmPiSm2CDOUy0GuVKQ/zh-cn_image_0000002628554732.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DF6ED071FF70D52890A03915C118D0C451019A8673FC5CEEDD941C5AD5771EF "点击放大")
 

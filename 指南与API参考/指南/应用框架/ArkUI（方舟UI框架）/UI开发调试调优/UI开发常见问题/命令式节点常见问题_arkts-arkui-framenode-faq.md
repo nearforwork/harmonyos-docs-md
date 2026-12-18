@@ -8,7 +8,7 @@
 
 不规范地使用[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)后出现[JS Crash](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jscrash-guidelines)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/QbfIL8NPRYWumG9e4od0Qg/zh-cn_image_0000002806145402.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=55ACDC9B28BA84DD37EB2CE4591FA382174A80F6733B6B1769699450590496A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/U3woun3wTZO5vhUaok0ygA/zh-cn_image_0000002838483873.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8284914BB744BFC0438ACA1D03059B3AF1DAAF47E5545E8098AD05DFE8EEFFC5)
 
 **解决措施**
 
@@ -16,7 +16,7 @@
 
 **示例代码**
 
-该示例演示了FrameNode抛出[dispose](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下方的动图，跳转至具体的报错场景，发现报错的原因是调用dispose后不能调用[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
+该示例演示了FrameNode抛出[dispose](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#dispose12)相关异常的场景。运行示例代码后会出现JS Crash报错，参考下图中的故障日志，提示报错的原因是调用dispose后不能调用[getMeasuredSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getmeasuredsize12)，在本示例中，删除dispose相关代码即可正常运行。
 
 ```ts
 import { NodeController, FrameNode } from '@kit.ArkUI';
@@ -45,7 +45,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/HdWoEz7EQsa44telnIGg8Q/zh-cn_image_0000002805985468.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BCED26487C1C0D3E56B16B2A91E0A6DE6C71DF73F92525A7785EFFC943DBFB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/75c0PAAyQK6ZeZL4UWONwA/zh-cn_image_0000002838523843.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=052680EA1A16E3190AC6B41A273B2A8CF6E6E53E3F185E87543D9CC821D90E5F)
 
 ## Native侧创建的ArkUI_NodeHandle执行disposeNode后出现cppcrash
 
@@ -53,11 +53,11 @@ struct FrameNodeTypeTest {
 
 开发者对[ArkUI_NodeHandle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-node8h)执行[disposeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1#disposenode)前，未清理节点相关的资源对象（如回调、捕获引用等），导致节点下树后高概率发生程序崩溃，崩溃原因为释放后使用（Use After Free）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/bIbYFrzaQeC6GwD3Fo1hHA/zh-cn_image_0000002834465153.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B9A667C8D0CA0C922A7C65DD920432F284339719CC7C2A7E6B955D3DF57DEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NbwNHepIT_SFI5jdAMcUWg/zh-cn_image_0000002810523942.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8B34A4370014E72B2D0DA34042D675EF9B4EFFF3397B558434020CBF993A5B)
 
 下图为此类问题的典型故障日志，日志中的Reason:Signal字段为SIGSEGV(SEGV_MAPERR)，表示崩溃地址不固定，可能提示野指针或空指针解引用。此时崩溃栈内各个栈帧基本均为系统栈，如DetachFromMainTree、~FrameNode等系统函数，此类系统函数多与disposeNode接口和节点下树析构相关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NrVjAeocRjOfsSxjHH9C9g/zh-cn_image_0000002806145404.png?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B71D7E037C3E888FF4A882EFF376EF4D5930FD9669332D94511E883287528A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4k6IUSzwRgSjH7Fd2TFNdw/zh-cn_image_0000002838483875.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4D166F5DA185F0FB816B548D52FD7BCDFFA590E9698733B7DFB4FDC3494C6C)
 
 **解决措施**
 

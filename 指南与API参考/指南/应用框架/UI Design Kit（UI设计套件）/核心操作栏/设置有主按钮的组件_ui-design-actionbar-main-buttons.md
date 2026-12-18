@@ -6,7 +6,7 @@
 
 [HdsActionBar (操作栏)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsactionbar)组件支持多个按钮的样式。当应用开发者需要多个按钮并且有主按钮，支持展开和收缩的动效时，可以通过设置主按钮配置样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/b3vBImuaQW--XuSgrH8bfw/zh-cn_image_0000002834385401.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B36BABD3F3B189EA91741B5CA81F19735AD386F9A14EC5DD45143EE494C94918)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Q1ByQWUSRNuteqGfw2ofXg/zh-cn_image_0000002810364188.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=204A51B4BFA74486771F5153D560873EA95854B0DEAE7609EB5D0BCAF9B782AB)
 
 ## 开发步骤
 

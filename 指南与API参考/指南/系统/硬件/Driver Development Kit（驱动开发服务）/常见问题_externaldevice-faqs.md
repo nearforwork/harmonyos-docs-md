@@ -47,7 +47,7 @@
 
 ### 解决措施
 
-目前，ohos.permission.ACCESS_DDK_DRIVERS权限在应用市场的申请和运营流程正在维护中，涉及工程中使用了[bindDriverWithDeviceId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-driver-devicemanager#devicemanagerbinddriverwithdeviceid19)、[unbindDriverWithDeviceId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-driver-devicemanager#devicemanagerunbinddriverwithdeviceid19)接口的，可以替换为[bindDeviceDriver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-driver-devicemanager#devicemanagerbinddevicedriverdeprecated-1)、[unbindDevice](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-driver-devicemanager#devicemanagerunbinddevicedeprecated-1)接口，接口的业务功能完全一致。
+ACCESS_DDK_DRIVERS需要在HarmonyOS开发者中心的"开放能力"页面申请，请参考以下步骤申请该开放能力：[外设驱动访问权限申请指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/driverextensin-permission-request)；审核通过后，请重新下载Profile文件并重新编译打包应用。
 
 ## 使用基于缓冲区发送数据的DDK接口时，未按照指定的offset和bufferLength发送
 

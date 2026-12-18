@@ -15,7 +15,7 @@
 
 基础流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/N7cdos4HT1uZDQ-g2Iv8uQ/zh-cn_image_0000002834385761.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=20041C57BEBAAE27FB3D64366D2749934127CD42EA7F16F4E0C1A32598754C39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/3G_fl3jsSteGFF6QKv_zpg/zh-cn_image_0000002810364544.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEFD7AE8A4D7B837BE48CCF0CA335A1D8C3481CB43D8BCB4D31CA6E6CF02044E)
 
 录屏采集的内容输出方式如下。
 
@@ -33,7 +33,7 @@
 
   隐私保护弹框：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/4vNOj62pS-CyS9qp0-7K2A/zh-cn_image_0000002805986072.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=387022D19EA234A2A19BF5E58C80F271C4341A6B4E82BD4A9B304B2857A61176)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Sey4-nEeTduUzmkjrzFI3g/zh-cn_image_0000002838524441.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB34A74BB4154D5CD4C86C15191E1502BD04C19E64917F393435D5CD803AB3D)
 
 ## 通用开发步骤
 
@@ -253,7 +253,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
     void OnDisplaySelected(struct OH_AVScreenCapture *capture, uint64_t displayId, void *userData)
     {
         (void)capture;
-        OH_LOG_INFO(LOG_APP, "==ScreenCaptureSample== OnDisplaySelected displayId is %{public}uld", displayId);
+        OH_LOG_INFO(LOG_APP, "==ScreenCaptureSample== OnDisplaySelected displayId is %{public}llu", displayId);
         (void)userData;
     }
 
@@ -354,7 +354,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
 
     result = OH_AVScreenCapture_Release(g_avCapture);
     if (result != AV_SCREEN_CAPTURE_ERR_BASE) {
-        OH_LOG_ERROR(LOG_APP, "StopScreenCapture OH_AVScreenCapture_Release: %{public}d", result);
+        OH_LOG_ERROR(LOG_APP, "OH_AVScreenCapture_Release: %{public}d", result);
     }
     OH_LOG_INFO(LOG_APP, "OH_AVScreenCapture_Release success");
     g_avCapture = nullptr;
@@ -390,7 +390,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/W6aAVJVUSxyRrlDl-ZSlFw/zh-cn_image_0000002834465753.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C74C3242A7D8B37089D4B81AE5B86EACDDAEA6A15D7551422F279B6119A965)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/fDYkwwX1ROiPKT8yQQbQkg/zh-cn_image_0000002810524540.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=78291CC698E49F130B8E13DC3786E281C549C755ED2658830065850403A80A46)
 
 ### 录制主屏幕
 
@@ -446,7 +446,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
 
     // 在配置参数结束后执行"g_missionIds.clear()"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/dTpjd75tQkaFQ86uCx6NjQ/zh-cn_image_0000002806146002.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABD0B32943E3A0706C12A264A24AFF53B59CA4EAA68DFD1CDBAC06967DC930D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2RTfN6fRQ_GXNhxIdLX7Ww/zh-cn_image_0000002838484473.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB642FC6A7A14638F00B560A0AD1E8FA228FB2507E465801D4767FFF8011321)
 
 若期望同时录制多个窗口，需要传入期望录制的窗口ID列表。
 

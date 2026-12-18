@@ -323,19 +323,19 @@ Swiper() {
 
 **图1** 没有提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7-MMvJjOQaCa4tx4n_jclA/zh-cn_image_0000002835942505.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC5097E70CA4E0E5CC7FEEFE0936B4475C333DCE03F387BEDF3A13ACE4DFC7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DX9SGotxR5aN36a4_3lpEQ/zh-cn_image_0000002810551334.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D519496381F454A95F5FF15E6BDEAD614C3A1D63C1E5C68AF247235D7253B5A6)
 
 如图2所示，采用onAnimationStart回调提前加载数据，通过自定义打点标签"H:preLoadData"，可以看出SwiperItem节点的构建耗时2ms左右。
 
 **图2** 使用了提前加载数据的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/UezUwSEwRCWH0YoOvCKbzQ/zh-cn_image_0000002807502512.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA0F505199A0AA06231588E409D672003E39CD83FED72B8ACCB4247C7FEBF09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/FzUhvCRtRd2-Fuctz9FmYA/zh-cn_image_0000002838671267.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=89E73AC6BA353C2B58FCA48E4DD5B7EDB0D061494909B7FDB7A4090E7903BF3A)
 
 观察"H:noPreLoadData"时间段的详细trace图，可以发现预加载构建SwiperItem时，aboutToAppear生命周期回调加载图片资源占用48毫秒。
 
 **图3** "H:noPreLoadData"时间段的trace详细信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mLyni89oQ96aryMRBVeNnw/zh-cn_image_0000002807782504.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25F5DC5D4D403099B7C1C783D364D92A98048E4FDC7A759285BE1740BE42594)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Y2lZGfpCTmGY08m-AtcUvw/zh-cn_image_0000002838671265.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAE9C7A2653DC9E427E1FC686CE2A53229A65611CD8AC0CFFB329399D4206B3)
 
 使用onAnimationStart回调接口提前加载后续范围内子组件所需资源，能够减少cachedCount范围内子组件节点的加载时间。
 

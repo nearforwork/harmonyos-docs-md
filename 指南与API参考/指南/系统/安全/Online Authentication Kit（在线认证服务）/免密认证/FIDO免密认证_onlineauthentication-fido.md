@@ -36,7 +36,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dz_oZtQTQqeuhdlRO3xlSQ/zh-cn_image_0000002834385473.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC47D08A5C8369E7DE1B9975172E6C4C401FCD7B4DA2BB688FAD756878DEC992)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/7kfuSZKlQ5SziuP5j4Civg/zh-cn_image_0000002810364260.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=2102FB3CD3C3D2F1B7AED99A17DD7DC7BE07B96D81730DAB715C97CEE922FCEF)
 
 **注册流程说明：**
 

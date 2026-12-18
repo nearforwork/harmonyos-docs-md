@@ -55,7 +55,7 @@
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 POST /api/v1/partner/contract/unsign HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 PayMercAuth: {"callerId":"10132120***","traceId":"202305151442062977847","time":1684132926969,"authId":"120291744647139***","headerSign":"BpOBa8o+gJnKG+vHVI7u8gz7SWuCR/ZWHvhcY5a+l1C65Jl/4EECjXDdooYZoBXgpRlnzgV*******************8E+75YpdApZ/hz5MJuTp/gsuqJFgNcAAMR0dOXqKJV27fPLsl22UWFoqcG/V9OyGWdFHEwM9ZgYZo6QUDkJCtAfqUSYE2Z6uImuufUvJnLJlRqtnqpifK8h6cFIcj87bW+OU+svQhuaaM1gLDenNWKv=","bodySign":"llCc0hjneLGAr7JgEs7mTOR1cf5odyjyuKR9A8k5pH3z/xT*******************a1OqSllyTXFiHmqYaDZH0+H0hxrEid4UvYtsmmkzy95l+1ZiCv+1S3W42T9jYJWEc5C5Wz"}
@@ -95,7 +95,7 @@ Accept: application/json
 
 > phone | 2in1 | tablet | car
 
-```json
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=UTF-8
 {

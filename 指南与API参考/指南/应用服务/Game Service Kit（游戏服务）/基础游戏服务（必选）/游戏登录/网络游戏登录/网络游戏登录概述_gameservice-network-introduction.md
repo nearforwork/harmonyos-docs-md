@@ -4,9 +4,9 @@
 
 接入基础游戏服务后，网络游戏支持用户在联合登录面板选择华为账号登录或游戏官方账号登录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/yPZ9t8gRTLSjKJJ8AFq4wg/zh-cn_image_0000002834386079.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=27BFA74F75C496518EB3659E4090C0420A5CE0FE0AFC42DD2BAFA89955910D2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/3fLTwz_cRCCTPIKpny-IAw/zh-cn_image_0000002810364860.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BEB8DCCFA06B9F011F2E5D1849401500B37013A88BB8B36D8457587F19F5D3B)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/-nTT8fRSSkG6lrZN0IKNDA/zh-cn_image_0000002805986392.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F81282AAE8DBAAC1068CA511BD1BB8A368CFE71EA434C071A382E11FA9EB238)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/X7_sdzGCQQytSV-Y7vUY1Q/zh-cn_image_0000002838524757.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=C389C8D256FB3D641C60F32313C94671A7E701A303BB38968B461A84C3CCDA5E)
 
 ## 网络游戏登录场景介绍
 
@@ -29,7 +29,7 @@
 
 ### 账号关系总览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/O73QWKGmQneEy7TnJL9jgA/zh-cn_image_0000002834466073.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE0539350534113C7CEB8C3845554C248DEC60405F4656FB62454B9ADEE5C89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ZO505C_aSGeiA8um2ds3vA/zh-cn_image_0000002810524856.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=325D29B32F8624AAE493492CCF46A0FB671D8B7C92D81A910F0539FC360B5BD3)
 
 ## 网络游戏用户体验
 
@@ -39,7 +39,7 @@
 
 首次启动游戏时，向用户展示联合登录面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/QZTvxTFsSTiUPJ5w0MLg-g/zh-cn_image_0000002805986392.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=138F40065EBBBA156B608BE4762BCC235F47FB3112ECA1471DA633FCFBCD2925)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ZfLxfhGJT8y73znAn-kYRw/zh-cn_image_0000002838524757.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDDF7218F007D6D973DF1DB977027FA7F96872F3A2908E8A932FCEDC06687DF)
 
 * 点击游戏官方账号，弹出游戏官方账号的登录界面，用户正确输入账号后进入游戏。
 

@@ -39,7 +39,7 @@
 
 **图1** 初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/wOPpK7I7Rti1Jw__V09t6g/zh-cn_image_0000002834464337.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4237EBAE918E53963C4D69A4EBFC09968B688F6757657E54B65651294E1599)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/CCNvbXkLT-6fzUQ8nWGNgw/zh-cn_image_0000002838523023.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABF2440D9AF6C3DBE57846B5ED4019D95D0E35EA897420BBC776AA5FDC14A23)
 
 ## 观察变化和行为表现
 
@@ -176,7 +176,7 @@
 
 ### 装饰简单类型的变量
 
-以下示例为@State装饰的简单类型，count被@State装饰成为状态变量，count的改变引起[Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button)组件的刷新：
+以下示例为@State装饰的简单类型（string，number和boolean），count被@State装饰成为状态变量，count的改变引起[Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button)组件的刷新：
 
 * 当状态变量count改变时，只能查询到Button组件与之关联。
 
@@ -204,7 +204,7 @@
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/FzTnU2-wTSKTiQ3oxLZmow/zh-cn_image_0000002806144586.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0518546EC6877CE7C83FA0D609000BFE3DF510E745280F97304324B304EB4D01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BC51EAYYSM2oYCYCZuxQpQ/zh-cn_image_0000002810523118.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=90BADCA5510659AE170D3F60C0189C775B4ED8745F17292B78E9312B9B36ECE3)
 
 ### 装饰class对象类型的变量
 
@@ -265,7 +265,7 @@
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ORktj5-aTa2E8XNzztAkng/zh-cn_image_0000002834384343.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7F30F83F7DAC6DDE888FE25470312810EAF8D5A6FAF3201EFE20A85DC63DD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Kwvp0k7PSlOMFnauhD--kA/zh-cn_image_0000002838483053.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19BFC099748A53AB4EF635A7BBA9AD7A700BF94C6C4D443685ABF4CF4B5E36F)
 
 ### 装饰Array类型变量
 
@@ -336,7 +336,7 @@ struct ArraySample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/DIqcx0cUR52_bAJ_PboO2w/zh-cn_image_0000002805984652.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE451D6A8C89549F25374A56FDEF3976C8705EBE052B50B915014B9F6699561)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/SEz87FGHQ7q0Nfuca9VquQ/zh-cn_image_0000002810363126.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=F724A2336651571A21779C560E120218D91D17A4AA848DFAC191A75B24060ECA)
 
 ### 装饰Map类型变量
 
@@ -403,7 +403,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/a9u7VMJHQJmfGz9cvHuJGQ/zh-cn_image_0000002834464339.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=165A0D533C53D7B238346A9FB4F665372369DBFE68A45733DA1BD899245D0D7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/UtGJIWvlQiWBzRX3FizpOA/zh-cn_image_0000002838523025.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=3798CDA514596DBB456A02B43A20BC5E372FC28E151CEA208FA667C0B20A763B)
 
 ### 装饰Set类型变量
 
@@ -463,7 +463,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZeA1NwMxSG6BmjgePbPRvA/zh-cn_image_0000002806144588.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9C006F02AE69E04EB0518A6389DE37D53D83CAFC0282371EC80EA9E35DE971C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/k3cfFpx3QYm7VoPN96F3jg/zh-cn_image_0000002810523120.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=D337A882227800578F29A4D7522EC99B843C7311EEDC0B3B5C87EAC82F74CA0D)
 
 ### 装饰Date类型变量
 
@@ -519,7 +519,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/bRODrg0XSJaNutdzJva7qw/zh-cn_image_0000002834384345.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4ED7161038162E4A03D03AE93473759A6928BDB664B23D5B1B0EB62CD7D9C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/s1CdtyGlTn26aupRv1U0OA/zh-cn_image_0000002838483055.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=8710DA9F9054FD6268D8B28DDAEA0487E9A05F0660B5D630C5608E4A127440E4)
 
 ### @State支持联合类型实例
 
@@ -557,5 +557,5 @@ struct UnionTypeSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/toy2iiUWTtuxf1CZvSrkTg/zh-cn_image_0000002805984654.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=1865250B10FE871B4CEDABC711E49B71947842ACDBEF33E339EA76CD1BE0FF15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/viAq6Fo5S0qWlVI-ULXrHw/zh-cn_image_0000002810363128.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7436BABDC391966B9A08DE66326DDFAE10CD9340C810379FDC5F9A621DD5BE40)
 

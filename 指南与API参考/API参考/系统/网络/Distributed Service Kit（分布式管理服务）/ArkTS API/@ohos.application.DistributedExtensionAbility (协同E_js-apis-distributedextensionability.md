@@ -14,7 +14,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
 
 协同Extension的核心类结构及其与上下文、自定义子类的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Y7uQo5KVTs-0kUr_ylhlxQ/zh-cn_image_0000002834467913.png?HW-CC-KV=V1&HW-CC-Date=20261215T061815Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CC8F7119A17161316232A1E67A3B3CA538112BBBE441A3CC0848D851F4932A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iR2o7gCeRne2kEnhNT3rIA/zh-cn_image_0000002810526676.png?HW-CC-KV=V1&HW-CC-Date=20261217T121241Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8D15FC09FA9301985727A67C8F170352BB06343DB2A9265D98A46E531B64571)
 
 如上图所示：
 

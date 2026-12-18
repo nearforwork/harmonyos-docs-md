@@ -4,7 +4,7 @@
 
 使用ohpm publish发布包到私仓，出现了404报错信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zBBAJke-SwukDqNOvo7VYQ/zh-cn_image_0000002658808989.png?HW-CC-KV=V1&HW-CC-Date=20261216T093753Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E41A8C145D5A1AEB603758F6BC94DCD9209DD58470A4AD693910E5C0B17C1F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zBBAJke-SwukDqNOvo7VYQ/zh-cn_image_0000002658808989.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=66E26E190BCE3546674F60F5AF76411D9071476DADEE6EE912184AEE9FE2CD88 "点击放大")
 
 ## 背景知识
 

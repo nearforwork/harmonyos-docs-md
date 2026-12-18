@@ -4,7 +4,7 @@
 
 运行应用时提示"appid **** is not in white list, to skip"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/2L7lQBuLSMy6dVdio64PlQ/zh-cn_image_0000002806146316.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90734BD16371A2DA6AC3679EE5FD748DE9502551FDDFD12ECD274B9D17C328B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/LHSTpeSvS4Gffc7ACzKd6A/zh-cn_image_0000002838484783.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=21F5845D814AE4E1A2D4E784AEBACD6597E86CAF86AF7CF020AD20A65837B366)
 
 **解决措施**
 

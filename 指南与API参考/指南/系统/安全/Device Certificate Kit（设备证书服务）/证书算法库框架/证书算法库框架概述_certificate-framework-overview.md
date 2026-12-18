@@ -5,7 +5,7 @@
 开发者通过调用证书算法库框架接口，忽略底层不同三方算法库的差异，实现快速开发。
 > 说明
 >
-> 本框架具备处理已有证书及证书吊销列表数据后处理的能力，并不具备生成或签发证书及证书吊销列表的能力，签发证书及证书吊销列表的能力由证书颁发机构（CA）来完成，不由单个应用签发。
+> 本框架具备处理已有证书及证书吊销列表数据的能力，并不具备生成或签发证书及证书吊销列表的能力，签发证书及证书吊销列表的能力由证书颁发机构（CA）来完成，不由单个应用签发。
 
 ## 基本概念
 
@@ -29,19 +29,19 @@
 
 ### X.509证书的基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/erDO9bObSHyfNQ_pZCMXgQ/zh-cn_image_0000002805985744.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AFB30B6262F361CCB7AB4F13894590A8A3B0FA4600CAB2264F487881BA6F3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/IItHNxP4Qhir8u8kVkrUxw/zh-cn_image_0000002838524117.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=692A0EF26AB15A7538135ABDD3241FB187B9D91DAEA3181AB674EF9399FCCD7A)
 
 样例证书文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-EgmKzlWTAmlRu9-MpR1FA/zh-cn_image_0000002834465427.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=C266A0306B042CCD97BD12D0E5CE3C0B6F57CCEDCA32D87833CAB8DFD201D5BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QIM5X_-MQn6csqHxWYNXyg/zh-cn_image_0000002810524216.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E0098DB28E815F289739A94019C2E7C42E50AB24445139417A43CB0CAAAFB72)
 
 ### X.509证书吊销列表（CRL）基本结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ixieU0-XQiepj9AlHDK2bg/zh-cn_image_0000002806145678.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9485F92A30E158B3E839ACAA45FA6B3DA1875BB850E7D44D477A40A29CE1A8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/1HJwyJgJREebdthsHZ1P3A/zh-cn_image_0000002838484149.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E3F4D0D61F22CF2A0CB3117043D4F132DA4F4A81A39B81E3B08DAF2881E328)
 
 样例CRL文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/z8COh6fOQY-8MX84U3pkuA/zh-cn_image_0000002834385435.png?HW-CC-KV=V1&HW-CC-Date=20261215T061734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C49F22779E4271367D8F544B3DFE562181021CC83F0ED8BF62A401C72D7A66B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/PCVjsjzYTP2hyL3DF9ERuw/zh-cn_image_0000002810364222.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=5900117FA39DDF11FB5A0F0A242151477D18CD7E7301C2624EEB96B4249A54AF)
 
 ## 约束与限制
 

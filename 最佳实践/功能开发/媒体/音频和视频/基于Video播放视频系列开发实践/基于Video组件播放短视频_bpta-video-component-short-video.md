@@ -18,7 +18,7 @@
 
 通过Video组件实现视频基础播放控制能力，包括播放视频、暂停播放等操作。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/cQQBibLESaausJCdRmuP8g/zh-cn_image_0000002807107966.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BDC6D3B3234478328480FCE5038CB6876E8405F46238EF18AA52B07F3539EFB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Pi9RqNX1R3qylj_W1m9ibg/zh-cn_image_0000002810551892.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B480F62C36C52053474A02A4A617AE57F59AD6429F3E37A4462A11D4F618D83A "单击放大")
 
 ### 实现原理
 
@@ -34,7 +34,7 @@
 
 当用户需要全屏播放视频时，可以通过点击按钮全屏播放，或通过旋转设备进行横竖屏切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/j_xcFVcoTHeMdyVah6T9fA/zh-cn_image_0000002807107968.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=857A864991AD1AF49429A3284D36F9C5CF2DEE70714EC0443434C488C93D049C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/9Xh9tpjgQ22V_3q5eGXTsQ/zh-cn_image_0000002838671821.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D65E23B75689D81673FB3A1072428210EB0C3CF367367F609D8A9DFB92A3C0DE "单击放大")
 
 ### 实现原理
 
@@ -55,7 +55,7 @@
 
 在用户上下滑动时，视频能快速切换到下一个或上一个，且加载和播放流畅、无卡顿。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/cLugMfuDRaSh9wBdRdivTg/zh-cn_image_0000002835387715.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E087325634F89B982669812C98AED80F73DC96FE315129E26FAB63B03542A2F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/BXcdJee2RNaCO5siCBfagA/zh-cn_image_0000002810551888.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B2BFF8AD5705FB9763DA996807465023AE12A56782033C27F8F6D27E8B168E "单击放大")
 
 ### 实现原理
 
@@ -87,7 +87,7 @@
 
 通过长按屏幕实现视频2倍速播放。如下图所示，长按触屏时，显示"2.0X快进中"，同时视频以2倍速进行播放；抬起后，视频以默认的1倍速进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/_NWWwK0CTXWA90-ogOqQXg/zh-cn_image_0000002807107970.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F9E1544AC429CCA004AD7B611EEA23E52E010906EFBE4EC5440B309EE18921 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/e12frU7AQp6rRostJvT5eQ/zh-cn_image_0000002838551809.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=53656250715927982584D5C600EE668F7B55C56A9A10AD0CF54BB0F22FC4C6DA "单击放大")
 
 ### 实现原理
 
@@ -142,7 +142,7 @@
 
 应用从前台切到后台，再从后台切回前台时，能够保持原有进度继续播放原视频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/1JK49W5bQ0aUS8IQAngeAQ/zh-cn_image_0000002835387717.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A41FA404631736C512E2475C13A2C9C99316712D7002C0AB98BC92443A76D28 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/4KcWHtlaTJGCwhhu--nx-Q/zh-cn_image_0000002810551884.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=39BC675F8BAFF85ACB5E77AA151A7AA577EBE39298E4C2F8616850FED37F675E "单击放大")
 
 ### 实现原理
 
@@ -198,7 +198,7 @@
 
 音量设置在视频应用中是一种常见功能，允许用户在不离开视频播放界面的情况下，通过长按结合滑动手势调节音量，以获得更佳的观看体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QDe9M0b1RaS60muSJkGOJw/zh-cn_image_0000002807107972.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D6C288077C93F66FCB8F24EAF6F6FB87BEAEC73ED5B6E972F158CE2CA075C96 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ALIYX8pzTKmAn-ygWO4DUA/zh-cn_image_0000002838671825.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=86AFC28EFC44B7A0242F229AF463610D5C121C7549ADE3AAAC30FBC0F3211DBE "单击放大")
 
 ### 实现原理
 
@@ -273,7 +273,7 @@
 
 当前视频播放结束后，播放器将自动加载并播放下一个视频，无需用户手动操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/DLRVIfDuQkKDeTUwNKnzhw/zh-cn_image_0000002806948054.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CC0604DD4A379F9C7A95B91D43C7C489E6AD6D2BA311C1F26DFBA94E9BF95C7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/LtYFXeu6Qd2ecaEHJKvH8w/zh-cn_image_0000002838551805.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F9F0258A02E7FE33E0BAFCD31449F5B5F87913CADB503BD1E47AB131E5D13F "单击放大")
 
 ### 实现原理
 

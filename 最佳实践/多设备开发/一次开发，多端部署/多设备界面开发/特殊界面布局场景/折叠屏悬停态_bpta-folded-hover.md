@@ -4,17 +4,19 @@
 
 折叠屏提供独特的手持操作体验"悬停态"，用户可以将设备半折后立在桌面上，实现免手持体验。悬停态适用于不需要频繁交互的任务，如视频通话、视频播放、拍照和听歌。进入悬停态时，中间弯折区域难以操作且显示内容会变形，建议页面内容进行折痕区避让适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/w3U3tSosSseoJvnqdQT9nA/zh-cn_image_0000002835547517.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CCBE7AF01EF9945F52B4144B3BFBA5882F28AE8D0BD2F5A0D7F76DDC7C1688 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NeeehCFvQ5moF8OhLmt6jQ/zh-cn_image_0000002810492048.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A45497CEA81E8E4D38F290AB68DCF4781E8CBDD0D263F77ABEA693ACE8440A)
 
 本文提供折叠屏悬停态的三种实现方式，并根据其特点给出各自的适用场景。
 
-* [使用FolderStack组件实现悬停态](#section9671184110015)，适用于视频全屏播放等交互少的场景。
-* [使用FoldSplitContainer组件实现悬停态](#section122423387410)，适用于分栏显示内容的场景，例如游戏画面和操作区域。
-* [自定义实现悬停态](#section4691264319)，适用于页面布局复杂和悬停态触发动作自定义的场景。
+* [使用FolderStack组件实现悬停态](#使用folderstack组件实现悬停态)，适用于视频全屏播放等交互少的场景。
+
+* [使用FoldSplitContainer组件实现悬停态](#使用foldsplitcontainer组件实现悬停态)，适用于分栏显示内容的场景，例如游戏画面和操作区域。
+
+* [自定义实现悬停态](#自定义实现悬停态)，适用于页面布局复杂和悬停态触发动作自定义的场景。
 
 实现悬停态的三种方式中，FolderStack组件使用简便，无需关注设备状态，支持自定义页面布局。FoldSplitContainer组件同样易于使用，但其固定的二分栏和三分栏布局限制了使用场景。自定义实现悬停态需要开发者自行监听设备状态并调整组件布局，支持自定义布局，且由于自定义实现悬停态监听，可以限制设备进入悬停态的场景（例如仅允许在横屏下半折叠时进入悬停态）以及自定义窗口旋转策略，使用更加灵活。
 
-|  |FolderStack|FoldSplitContainer|自定义实现悬停态|
+| |FolderStack|FoldSplitContainer|自定义实现悬停态|
 |:-----------------|:----------|:-----------------|:-------|
 |展开态/折叠态是否支持自定义布局|支持|不支持，固定二分栏/三分栏|支持|
 |是否支持由其他页面进入悬停态页面|支持|支持|支持|
@@ -24,7 +26,7 @@
 
 本文以视频播放类应用的全屏播放页面为例，介绍FolderStack的自定义悬停态实现。同时，以游戏界面为例，介绍FoldSplitContainer的悬停态实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mksh2CUOQs6-FRZmmv-q2g/zh-cn_image_0000002806947878.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8062D369C013447BB5348E8C5D7CF17A738DE1DB3F51CED91D6054E3DB4E387D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/b6a6Ls_rRW6Bi5kIXKNrHQ/zh-cn_image_0000002810652042.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82AC746DD02588DD99F161FBFD9900AD4F116DCA81557750BE0D116FE700FF10)
 
 ## 使用FolderStack组件实现悬停态
 
@@ -41,7 +43,7 @@ FolderStack通过upperItems字段来实现悬停态布局，当设备进入悬�
 
 使用FolderStack组件实现悬停态的代码时，将页面的父容器设置为FolderStack，并将视频播放组件的ID注册到upperItems数组中。这样，悬停态时视频播放组件会自动调整到上半屏显示，视频控制组件和顶部返回组件则显示在下半屏。
 
-```typescript
+```TypeScript
 FolderStack({ upperItems: ['upper'] }) {
   VideoPlayView({ avPlayerUtil: this.avPlayerUtil })
     .id('upper')
@@ -54,7 +56,7 @@ FolderStack({ upperItems: ['upper'] }) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/BEsZBGQcRPizF6q3IjBFBw/zh-cn_image_0000002807107794.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A1063EE45EB0AAA375148DEBFA90528FA834D11F05DF3D81925FBC978AA502 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SCSTcG3ATTCEqXaevRLGmw/zh-cn_image_0000002838651959.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=960F51FDBEA21106473B6A340ACC51CAFF5C0B1C41164FD676CE9E64C2281B25)
 
 ## 使用FoldSplitContainer组件实现悬停态
 
@@ -64,13 +66,13 @@ FolderStack({ upperItems: ['upper'] }) {
 
 FoldSplitContainer的primary和secondary参数分别设置二分栏的上下区域的布局，extra参数设置三分栏中侧栏区域的布局；通过LayoutOptions参数设置各区域分栏的比例。当设备进入悬停态时，FoldSplitContainer会自动避让折叠屏折痕区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/raIj7RCzQ1SxjALqZ58oHQ/zh-cn_image_0000002835547521.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8558A60A7146C0F82895576C412D955F355C9FB4708C001474496A865B3165F0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ovW9S-AUQDqh5QkZC_gvzw/zh-cn_image_0000002838771983.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5678821A6794399A675310B6DB8251C6A79553522E50C570D99AB42C3E448009)
 
 ### 开发步骤
 
 使用FoldSplitContainer组件实现悬停态的代码结构是将上下屏的组件分别注册到primary和secondary参数的回调中。这样页面呈现为上下分栏布局，并且会在悬停态自动避让折痕区域。二分栏结构已实现页面布局，因此未实现extra参数对应的侧栏。
 
-```typescript
+```TypeScript
 FoldSplitContainer({
   primary: () => {
     this.primaryArea();
@@ -81,7 +83,7 @@ FoldSplitContainer({
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/mcvjSGFNTlKA1gckSE0cZA/zh-cn_image_0000002835547519.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E148A1488937073D7702DDD8D4D0807755596AA9C98F212030501B0083F523EC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/6luFT-kiQDuG-674S5L0dw/zh-cn_image_0000002810492050.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6806EBB1550FEEA8F23D40F0F6B40176261F841B4B03D9C411619A5653EC6B5)
 
 ## 自定义实现悬停态
 
@@ -90,6 +92,7 @@ FoldSplitContainer({
 自定义悬停态布局需要在折叠屏进入悬停态时通过规避折痕避让区，调整页面内组件的尺寸和位置来实现，可分为监听悬停态和调整布局两部分。
 
 1. 监听悬停态：通过[display.on('foldStatusChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displayonfoldstatuschange10)接口监听设备是否进入悬停态。同时通过[getlivecreaseregion()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#getlivecreaseregion20)接口获取折痕区[FoldCreaseRegion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#foldcreaseregion10)，通过折痕区宽高比判断折叠方向：当折痕区宽度大于高度时，表明折痕与屏幕显示方向垂直。当同时满足悬停态和折痕区宽高比条件时，即判断设备进入悬停态。
+
 2. 调整布局：当设备进入悬停态后，通过[display.getCurrentFoldCreaseRegion()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#displaygetcurrentfoldcreaseregion10)接口获取折叠屏折痕区域的位置和大小，计算并设置上下半屏组件的尺寸和位置完成悬停态布局。
 
 > 说明
@@ -100,18 +103,20 @@ FoldSplitContainer({
 
 自定义悬停态的视频播放页UI结构较自由，主要实现悬停态监听和组件重新布局。
 
-1. 悬停态通过状态变量isHover进行监听。当折叠屏的折叠状态变化时，判断当前是否为悬停态并更新isHover的值。 [多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)封装了悬停态的判断条件，并提供了isHover状态变量，开发者无需关心折叠屏设备的差异，即可高效配悬停态场景。
+1. 悬停态通过状态变量isHover进行监听。当折叠屏的折叠状态变化时，判断当前是否为悬停态并更新isHover的值。
+
+   [多设备场景库](https://gitcode.com/HarmonyOS_Samples/MultiDeviceLibrary)封装了悬停态的判断条件，并提供了isHover状态变量，开发者无需关心折叠屏设备的差异，即可高效配悬停态场景。
 
    在EntryAbility中引入多设备场景库并初始化。
 
-   ```typescript
+   ```TypeScript
    const abilityRegi: AbilityRegister = new AbilityRegister(data);
    AppStorage.setOrCreate('multidevicelibrary.abilities', abilityRegi.registerContext('defaults'));
    ```
 
    通过多设备场景库获取悬停态变量isHover和折痕区变量creaseTopVp，creaseHeightVp。
 
-   ```typescript
+   ```TypeScript
    @StorageLink('multidevicelibrary.abilities') @Watch('hoverChange') ctx:
      DefaultContext<Record<keyof string, ConditionValue>> | undefined = undefined;
    @State isHover: boolean = this.ctx?.getField('isHover') as boolean ?? false;
@@ -141,7 +146,7 @@ FoldSplitContainer({
 
 2. 当设备处于悬停态（isHover为true）时，开发者可以根据creaseTopVp计算组件高度。
 
-   ```typescript
+   ```TypeScript
    try {
      if (this.windowObj) {
        const screenWidth: number = this.windowObj.getWindowProperties().windowRect.width;
@@ -153,7 +158,7 @@ FoldSplitContainer({
    }
    ```
 
-   ```typescript
+   ```TypeScript
    XComponent({
      id: 'home',
      type: XComponentType.SURFACE,
@@ -166,9 +171,11 @@ FoldSplitContainer({
      .height(this.isHover ? this.videoHeight : -1)
    ```
 
-3. 根据isHover判断是否处于悬停态状态，并据此调整组件布局。 处于悬停态时，视频播放组件将上移至屏幕上方。
+3. 根据isHover判断是否处于悬停态状态，并据此调整组件布局。
 
-   ```typescript
+   处于悬停态时，视频播放组件将上移至屏幕上方。
+
+   ```TypeScript
    Column() {
      XComponent({
        id: 'home',
@@ -184,7 +191,7 @@ FoldSplitContainer({
 
    视频控制组件位于下半屏，无需调整。
 
-   ```typescript
+   ```TypeScript
    Column() {
      Row() {
        TimeText({ time: this.currentTime })
@@ -200,8 +207,9 @@ FoldSplitContainer({
    .visibility(Visibility.Visible)
    ```
 
-**图1**视频播放页悬停态效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/uLS8h2lZRsOywT5B-FT9kw/zh-cn_image_0000002807107800.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EBF855B1AE5A5990D71419B1A071E5BD351A4750FB5C59CF575563DDC58969 "单击放大")
+**图1** 视频播放页悬停态效果图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/5gKbmuo2S2u_F2aPiLXJPQ/zh-cn_image_0000002810652044.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=79FBA53E4DCEA405E0ECFD5A1F59FDF5931CBB4F058817174E12A48158653B54)
 
 ## 示例代码
 

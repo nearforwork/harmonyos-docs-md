@@ -4,7 +4,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/X2dTyHlbQi2j-Vlo2eBCpQ/zh-cn_image_0000002806146342.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DDC683670B04BC1588ECC28B304BAAA3EF3CDADFEE4EF20783E656A9568453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oBCOMasqQeG648MkXwEbwA/zh-cn_image_0000002838484809.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFCC95326EA3C1717E2F52B671A220B51DC172F845AE5B94FA8877AF963DFB61)
 
 1. 游戏启动后调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 
@@ -135,7 +135,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
         "templateId": 0,
         "maxKeepAliveTime": 300,
         "enterTitle": {"zh": "游戏运行中", "en": "Game Running"},
-        "enterDesc": {"zh": "正在%key1%", "en": "%key1% in progress"},
+        "enterDesc": {"zh": "正在游戏中", "en": "game in progress"},
         "exitTitle": {"zh": "游戏已退出", "en": "Game Exited"},
         "exitDesc": {"zh": "已退出游戏", "en": "Game exited"},
         "exitExtendData": {"zh": "扩展数据", "en": "Extend data"},
@@ -280,10 +280,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% finding a match ...",
-    "zh": "%key1%开始匹配，请稍后..."
+    "en": "finding a match ...",
+    "zh": "开始匹配，请稍后..."
   },
-  "enterSceneId": "0",
+  "enterSceneId": 0,
   "enterTitle": {
     "en": "Matching",
     "zh": "正在匹配中"
@@ -298,7 +298,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": true,
   "keys": [
-    "key1"
+    ""
   ],
   "exitExtendData": {
     "en": "",
@@ -316,7 +316,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   "enterDesc": {
     "zh": "%39%"
   },
-  "enterSceneId": "7",
+  "enterSceneId": 7,
   "enterTitle": {
     "zh": "复活中"
   },
@@ -340,10 +340,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% in game1...",
-    "zh": "%key1%正在对局中，请继续..."
+    "en": "in game...",
+    "zh": "正在对局中，请继续..."
   },
-  "enterSceneId": "3",
+  "enterSceneId": 3,
   "enterTitle": {
     "en": "In game",
     "zh": "正在对局中"
@@ -358,7 +358,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": false,
   "keys": [
-    "key1"
+    ""
   ],
   "maxKeepAliveTime": 1,
   "templateId": 2
@@ -370,10 +370,10 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
 ```json
 {
   "enterDesc": {
-    "en": "%key1% downloading...",
-    "zh": "%key1%正在下载中，请稍后..."
+    "en": "downloading...",
+    "zh": "正在下载中，请稍后..."
   },
-  "enterSceneId": "4",
+  "enterSceneId": 4,
   "enterTitle": {
     "en": "Downloading",
     "zh": "资源下载中"
@@ -388,7 +388,7 @@ hdc shell hidumper -s 66006 -a "<命令参数>"
   },
   "isAlarmOnExit": true,
   "keys": [
-    "key1"
+    ""
   ],
   "maxKeepAliveTime": 30,
   "templateId": 3

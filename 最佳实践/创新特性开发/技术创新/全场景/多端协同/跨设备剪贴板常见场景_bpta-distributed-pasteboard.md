@@ -16,33 +16,42 @@
 
 3. 用户在设备B读取系统剪贴板内容，粘贴来自设备A的数据。
 
-详细的使用限制可参考跨设备剪贴板[约束与限制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distributed-pasteboard-cast#section42331744172619)。
+详细的使用限制可参考跨设备剪贴板[约束与限制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distributed-pasteboard-cast#约束与限制)。
 
 **关键技术**
 
-在开发跨设备剪贴板的功能时，系统将自动完成跨设备的数据传递，应用可根据实际需求，接入跨设备剪贴板，完成跨设备剪贴板的开发，具体运作机制可参考：跨设备剪贴板[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distributed-pasteboard-cast#section111721843182510)。
+在开发跨设备剪贴板的功能时，系统将自动完成跨设备的数据传递，应用可根据实际需求，接入跨设备剪贴板，完成跨设备剪贴板的开发，具体运作机制可参考：跨设备剪贴板[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-distributed-pasteboard-cast#运作机制)。
 
 ## 开发流程
 
 跨设备剪贴板的开发流程主要包括以下两个步骤：
 
 1. 设备A复制数据，写入剪贴板服务：将需要存入系统剪贴板的数据转换为系统剪贴板可接受的通用格式，调用SystemPasteboard.[setData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#setdata9)方法，将数据写入系统剪贴板。
+
 2. 设备B粘贴数据，读取剪贴板内容：可以[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)获得临时授权直接读取剪贴板数据。或申请系统剪贴板权限[ohos.permission.READ_PASTEBOARD](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionread_pasteboard)后，使用[SystemPasteboard](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#systempasteboard)接口读取剪贴板数据。具体开发步骤请参考[访问剪贴板内容](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-pastedata-permission-guidelines#访问剪贴板内容)。
 
-下文将通过[分享直达](#section1146419501282)场景、[多样式复制粘贴](#section91711442235)场景、[进度条接入](#section58295561239)场景，详细介绍跨设备剪贴板开发过程中常见场景的开发实现流程。
+下文将通过[分享直达](#分享直达)场景、[多样式复制粘贴](#多样式复制粘贴)场景、[进度条接入](#进度条接入)场景，详细介绍跨设备剪贴板开发过程中常见场景的开发实现流程。
 
 ## 分享直达
 
 用户在任意应用（如短信、浏览器等）中复制包含特定标识的文本（如活动口令、订单号或链接等），随后打开目标应用（如商城应用、服务应用），应用能自动识别复制文本中预设的关键字或编码。应用在校验关键字格式、时效性或用户权限通过后，弹窗或直接跳转至关联的活动页面、订单详情页或其他特定功能模块。例如用户复制短信中的活动链接，打开商城应用后自动跳转至促销活动页，无需手动搜索或点击多级菜单。
 
-**构建** **数据存入剪贴板**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/RCbG4psjSIqQFzuHNTreKw/zh-cn_image_0000002838587053.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F07F834D45DAA75A89DF9D0731DEF6B803ACE676CB05B0C617CC218DA252281)
+
+**构建数据存入剪贴板**
 
 使用createData()创建一个包含单URI类型的pasteData数据。使用[setData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#setdata9)方法将pasteData数据写入系统剪贴板。
 
-```typescript
-let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_URI, 'PageABuilder');
+```TypeScript
+let pasteData: pasteboard.PasteData =
+  pasteboard.createData(pasteboard.MIMETYPE_TEXT_URI, 'scheme://PageABuilder');
 let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
-await systemPasteboard.setData(pasteData);
+try {
+  await systemPasteboard.setData(pasteData);
+} catch (error) {
+  hilog.error(0x0000, '[PageA]',
+    `systemPasteboard.setData(pasteData) failed, cause code: ${error.code}, message: ${error.message}`);
+}
 ```
 
 **读取剪贴板数据实现跳转**
@@ -51,7 +60,7 @@ await systemPasteboard.setData(pasteData);
 
 首先，应用在启动时或从后台进入前台时，在[onPageShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onpageshow)生命周期中检查系统剪贴板中是否包含URI类型数据。URI类型数据存在时检查权限ohos.permission.READ_PASTEBOARD是否已授权。确认权限授权后，使用[getData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getdata9)方法获取系统剪贴板内的数据，并使用[getPrimaryUri()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getprimaryuri7)方法获取单URI类型的数据。校验数据格式正确后，拉起弹窗询问用户是否需要执行跳转。
 
-```screen
+```TypeScript
 onPageShow(): void {
   let systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
   try {
@@ -109,11 +118,13 @@ checkPermissionGrant(): void {
 
 随着富文本数据接入不同设备，为了使复制的数据能够被更多的设备B识别，设备A需要将同一份数据的多种样式存入剪贴板中。如设备A图文混排的富文本数据可以按[纯文本类型（'text/plain'）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#常量)、包含文字样式及图片的[HTML类型（'text/html'）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#常量)、[纯图片类型（'pixelMap'）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#常量)等多种类型存入剪贴板。设备B选择需要的类型读取对应类型的数据，然后实现粘贴操作。剪贴板支持的数据类型请参考[@ohos.pasteboard (剪贴板)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#常量)。
 
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/q74AFQ8aSliU9g6Eb4BrWA/zh-cn_image_0000002810587134.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38882BACAA937E8DC36E9D2FF533FE1EE6149DBFC59CB69727E8B522E0B2638)
+
 **构建数据存入剪贴板**
 
 创建[PasteData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#pastedata)类型对象pasteData，通过PasteData.[getRecord()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getrecord9)方法获取数据条目[PasteDataRecord](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#pastedatarecord7)。本示例中使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件实现富文本数据的初始化，开发者可以选择其他富文本实现方案读取粘贴富文本数据。使用初始化RichEditor组件[RichEditorStyledStringController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorstyledstringcontroller12)控制器的[getStyledString()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getstyledstring12)方法获取富文本框内的数据。根据需要的数据类型，使用PasteDataRecord.[addEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#addentry14)方法向条目中添加多种类型的数据。最后，调用[setData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#setdata9)方法将包含多样式数据的对象pasteData存入系统剪贴板。需要注意，PasteDataRecord 仅支持单个PixelMap数据传输，如需传输多个PixelMap，需要向PasteData中存入多个PasteDataRecord分别保存PixelMap。
 
-```screen
+```TypeScript
 try {
   let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_TEXT_PLAIN, '');
   let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
@@ -151,7 +162,7 @@ try {
 
 1. 数据写入系统剪贴板后，[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)获得临时授权读取剪贴板数据。直接点击粘贴按钮，使用[getData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getdata9)方法，即可直接读取系统剪贴板的内容。
 
-   ```screen
+   ```TypeScript
    PasteButton()
    // ...
      .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -172,7 +183,7 @@ try {
 
 2. 对于存储在系统剪贴板中的多样式数据，使用PasteDataRecord.[getValidTypes()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getvalidtypes14)方法获取剪贴板中数据类型与传入参数类型的交集的数据类型数组，交集结果表示请求的类型在剪贴板中存在。遍历数据类型数组，使用PasteDataRecord.[getData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getdata14)方法获取对应类型的数据，通过不同RichEditor组件的控制器，实现不同类型数据的粘贴。请注意若剪贴板中不存在请求的数据类型，则对应类型的粘贴操作无法执行，对应RichEditor组件中内容不做更新。
 
-   ```screen
+   ```TypeScript
    PasteButton()
    // ...
      .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {
@@ -242,11 +253,13 @@ try {
 
 允许文件粘贴时，通常需要使用进度条将抽象进程转化为可视化的动态变化，帮助用户快速了解当前进展。
 
-**构建** **数据存入剪贴板**
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_tobHM6ETYC94VdbUQi6Fw/zh-cn_image_0000002838707069.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E5970BA759323625C926E9EE40CDA17E5753F52DE6F36DBEBC10B528FD75FE)
+
+**构建数据存入剪贴板**
 
 创建一个包含单样式的pasteData数据。创建一个文本文件存入剪贴板。
 
-```screen
+```TypeScript
 let filesDir = uiContext?.getHostContext()!.filesDir;
 let fileFullName = filesDir + '/test1.txt';
 hilog.info(0x0000, '[ProgressBar]', 'The fileFullName of str is:' + fileFullName);
@@ -271,9 +284,9 @@ await systemPasteBoard.setData(pasteData).catch((err: BusinessError) => {
 
 **获取剪贴板的内容和进度**
 
-[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)获取临时授权后，调用[getDataWithProgress()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getdatawithprogress15)方法获取剪贴板的内容及进度。params参数用于在应用使用剪贴板提供的文件拷贝功能时提供必要的信息，包括目标路径、文件冲突处理选项、进度条类型等。[ProgressListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#progresslistener15)是用于订阅进度数据变化的函数，可以当前获取数据的进度信息。进度数据状态变量更新后，刷新进度条Progress组件显示。
+[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)获取临时授权后，调用[getDataWithProgress()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#getdatawithprogress15)方法获取剪贴板的内容及进度。params参数用于在应用使用剪贴板提供的文件拷贝功能时提供必要的信息，包括目标路径、文件冲突处理选项、进度条类型等。[ProgressListener()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#progresslistener15)是用于订阅进度数据变化的函数，可以当前获取数据的进度信息。进度数据状态变量更新后，刷新进度条Progress组件显示。
 
-```screen
+```TypeScript
 PasteButton()
 // ...
   .onClick(async (_event: ClickEvent, result: PasteButtonOnClickResult) => {

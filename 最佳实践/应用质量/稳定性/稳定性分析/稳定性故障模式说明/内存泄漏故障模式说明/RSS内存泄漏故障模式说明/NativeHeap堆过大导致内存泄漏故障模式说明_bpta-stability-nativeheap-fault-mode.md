@@ -44,7 +44,7 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 
 * 根据[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-rssleak-fault-mode-overreview#section94641340515)找到NativeHeap内存调用栈后，计算每份内存的Bytes/Count，筛选符合可疑size范围的内存调用栈，并通过调用栈进一步确认泄漏位置。每个内存调用栈申请的总内存Bytes与申请次数count，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Xwu4MU5kTlqfXOqag8F8kg/zh-cn_image_0000002835942905.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C457A6238E86CEC8C9A60BC365DEB113504690407117C02843A56AA24FFCE77E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/bZbQRJWzS1KXxV7YTrAHRg/zh-cn_image_0000002810391830.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ACFCA8321D042ACE8B7C01473DE4EF3A2FD6C33A4580BE0BB2E16047F9DEF72)
 
 ### 开发态问题分析思路
 
@@ -144,10 +144,10 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 
   * 找到内存申请异常的内存及其调用栈，如下图⑤处框选的内容。从框选的内容中可以看出这份内存栈共申请了6次，总共申请了2.25GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JCbw8aD-Q6-L1uENS_XeLA/zh-cn_image_0000002807502912.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4ACAE1F7B171C96F1EFBF237F5CF3D76124443230C2200AAC7D860540BAE964)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/01yiWHP9STKNyJ-dZ3Fi0A/zh-cn_image_0000002838671771.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA54669D20EB0A77B5CA6692EBB2148606E0DCBA752D063EF4B72ED228B05BAC)
 * 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/U8vqdx0PSHaVthtEqk6k2A/zh-cn_image_0000002807782904.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A964C482966A7BCB0CE6A4176A970927743D7F12F86910D4F8701CE60130895F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tjVKfIHKRx-x81DYAPUOhg/zh-cn_image_0000002838551755.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=301851371A61F80D7180E866409DA609660DAB7CFB9F5C10181821489ECC8F17)
 
 **开发态分析思路**
 
@@ -155,13 +155,13 @@ NativeHeap堆内存泄漏：应用由于申请的内存未释放、过量申请�
 
 * 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/r-9ocJGhS820oQDgsZNibg/zh-cn_image_0000002835662905.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8CB5867849A437FD7E1F1BF5C637D810D965EF64966653842E0A1DFBC4FBC40)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/8g2sgnqPQ8OoX8Rz8cy5cQ/zh-cn_image_0000002810551834.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=99EEDA568CCDE079F8EF114A2AE8AD245389B0E12D0CC8C4C95CA6E706CEDADD)
 * 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Sdbfe55ZQA2ch9kEklt8tw/zh-cn_image_0000002835942907.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6381F5A42B5C425F6CE1CE933413C33771A0E0E669BB44BFB6311AA1EAAA298)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Qd6877h0TQy4_EP2RuIqAw/zh-cn_image_0000002810551838.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92654B1EBB55EBC59893F63F472F76BA2E451F1D3A0B584DBA80E0D3E837F5A)
 * 分析内存调用栈指向的代码段，可以得出应用正在循环申请一次超大内存，且未释放，最终导致了RSS内存泄漏：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/x4jWttocRnW0hleGtTV4Zw/zh-cn_image_0000002807502914.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F0ADBDBCBEB89F9F74098BA2FBBD4CFBB13E730B4C600068B6072D84392955)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hppYlRScQoG0v02ChpCv_g/zh-cn_image_0000002810391824.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=311AEB5428C2D41138AC682447950D9E12822D2252F4E777EF1F94110D9AA639)
 
 **修复建议**
 

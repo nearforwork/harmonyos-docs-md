@@ -13,7 +13,7 @@
 ## 问题定位
 
 1. 使用[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-familiar)查看页面布局，发现视频是通过Web组件中的video标签展示。
-2. 根据布局排查video组件的宽度，是否与设备屏幕宽度一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/v4eH1XB4SLGKLhe1uApzSg/zh-cn_image_0000002628551556.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF7B22A0DD0BA370865F0184E990CC530855B2655A14BE0F20220A7F206B633 "点击放大")
+2. 根据布局排查video组件的宽度，是否与设备屏幕宽度一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/v4eH1XB4SLGKLhe1uApzSg/zh-cn_image_0000002628551556.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=759CA96C30656F906D8D2EABF42EC0B82E7C47A0C9CE54A96E5F6B5FC39AD1E4 "点击放大")
 
 3. 播放视频时根据关键字"This request has been blocked"排查日志，发现应用在使用了HTTPS协议的Web页面加载了使用HTTP协议的视频。
 
@@ -73,5 +73,5 @@
 
    效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/QQzv_eNFShidQAEhBIETYg/zh-cn_image_0000002628391676.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B9AB9B9B3702E2E2C2A72CE2838DD7207576E5680A28FB99E5D1C667434230 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/QQzv_eNFShidQAEhBIETYg/zh-cn_image_0000002628391676.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=72722A031343C45EE587E529200758BB73F6395B119B8163487EF35C1C54B644 "点击放大")
 

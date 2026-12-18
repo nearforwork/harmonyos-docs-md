@@ -65,7 +65,7 @@
 侧滑未关闭弹出框，而是主页面返回上一级。
 
 1. 在日志中搜索onBackPress，可以看到onBackPress return true，说明应用重写了onBackPress方法。
-2. 通过DevEco Testing查看页面，发现页面由JsView构成。商品页和评论区在同一个根节点上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/jxNZmq1PSKaYsDMpwsNXAg/zh-cn_image_0000002628777548.png?HW-CC-KV=V1&HW-CC-Date=20261216T093737Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23AFED24229F946DD0775609D3150888D314B46637F551DA3EFBEA4C761022A "点击放大")
+2. 通过DevEco Testing查看页面，发现页面由JsView构成。商品页和评论区在同一个根节点上。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/jxNZmq1PSKaYsDMpwsNXAg/zh-cn_image_0000002628777548.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=3390752B967868C0A334C6A00C235F7707ADEB841D0B3396E08A6FD744C59FAB "点击放大")
 
 3. 在侧滑关闭弹窗前，通过日志发现焦点聚焦在了Column下的子节点，此时侧滑逻辑由主页面的onBackPress方法确定。因此是主页面onBackPress方法内逻辑错误，未优先关闭弹出框而是返回了上一级。
 

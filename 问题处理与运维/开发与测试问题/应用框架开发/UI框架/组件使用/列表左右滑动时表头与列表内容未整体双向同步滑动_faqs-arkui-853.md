@@ -434,5 +434,5 @@ struct MainArea {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/38vDbU3LSuCLzTWc_J7S5g/zh-cn_image_0000002658917861.png?HW-CC-KV=V1&HW-CC-Date=20261216T093743Z&HW-CC-Expire=31536000000&HW-CC-Sign=B064C3B423C18F4AC90367C94B7F87EE8BCF5BB7D37649FFB32BC3C696155B6B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/38vDbU3LSuCLzTWc_J7S5g/zh-cn_image_0000002658917861.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA04D1BD9F52CEFE0FB8DF4693673002EC66F81A8BA2EB77C76AD93EDE50B6DF "点击放大")
 

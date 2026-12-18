@@ -4,7 +4,7 @@
 
 **图1** 场景动画
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/Q5m1RhokRGW8nC3qJqVqWQ/zh-cn_image_0000002807502384.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=83DA13586BEEB176EAA4B5CFB55F1FB57074ABD31E347A51D16A8674D15555B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wR0NT9IfTBCy6XXIAXLVDA/zh-cn_image_0000002810551468.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DD32F14366844FCA9ACDD43F2042CB9BC4EE744D625A81A1DB4013AFA14B25B)
 
 ## 问题定位流程
 
@@ -12,7 +12,7 @@
 
 **图2** Web网页整体加载泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4HcImVnuS4Sk0o6dVh9L-g/zh-cn_image_0000002807782376.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7217E8C95BC84EB19C73457258407A5F1650AC77D3B8408ACC540C748DB7F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/J4efJxYTQQiD9bp03z_i4A/zh-cn_image_0000002810391464.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8932D9403CD7207B319FC93E8D9C336C871129A21C04FABA7CA4C3124943A70C)
 
 |Web网页加载流程拆解|关键Trace|
 |:----------|:----------------------------------------------------------------------------------------------|
@@ -35,24 +35,24 @@
 
    **图3** Trace起点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/PM2egOlsRyWTQoc0y0txog/zh-cn_image_0000002835662377.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECED16CA88CB3C3D69D9051BAACF3D0B5295474778E0EEBB485A70BCDE0F7E3C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/b_BwEAecTiWnkr-GHL2I9Q/zh-cn_image_0000002810391470.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=31113F10AFF06DC0220F5550792DB1F8C94FE750CEEA97F53637DED1E67747E5)
 2. 确认终点：选择连续稳定发出的第一帧vsync信号作为终点，而非不稳定vsync信号，是因为非连续的vsync信号不一定触发界面上的渲染行为。本文旨在分析从应用元素点击到应用界面开始变化的点击时延问题，因此选择连续稳定渲染的第一帧vsync信号作为终点。
 
    **图4** Trace终点
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Pgjs6afQS9GtrhvMq9BhOw/zh-cn_image_0000002835942379.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF4367F3B9715E197717E0091B9ADEE16F1FB1CEE25330E861B830DC065E990)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/f0rUsCpiRhmBVZhxzOImaA/zh-cn_image_0000002838551387.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6CFD21877A1F0B0E484895EF4EB6AB55404853CE680286AE37D98F41A6E46BD)
 
    从图中可以看出，后续动画已经达到最大帧率，说明无响应发生在图中区域内。
 3. 分析中途出现的H:ReceiveVsync信号可以发现，在无响应阶段出现了几帧，但每帧的耗时并不长。应用侧也是如此，说明在UI绘制过程中没有高负载。
 
    **图5** Trace帧率分析
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/icTovlVFR5meZvKR0RNQGg/zh-cn_image_0000002807502386.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6085BC7C21A35DAD48B4661A8CB966B5AC04C7CB672ACDE7153DC22DF2C3AF0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/mSz0SmARS1G339mq1gAFmg/zh-cn_image_0000002838671409.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=319C185861339E1A8063C158AA055B7A74A73E0CFB9D56FECEE3058E028C94C3)
 4. 在此过程中，应用长时间占用CPU，原因可能是进行了大量的计算。
 
    **图6** 可能耗时原因
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/cPzDuDS0Rheym5LvtRkj3A/zh-cn_image_0000002807782378.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E24F49CF1D6D7489D91A1CE344174C2F50594F474914830F5869070D38FDEC2F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/UhhF5XUfTEaiMbQ7WjOXtA/zh-cn_image_0000002810551480.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C96CDFCCFF9D88B40596986899732A0771C0B42E0A7806DF8B7429BCCE2CF20)
 
 经过前面的分析，应用侧发现Web侧可能产生了大量计算。此时，需要使用Devtools工具进行进一步分析。
 
@@ -64,7 +64,7 @@
 
 **图7** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/lBzzbPK0QUS4yjq5V3PmGQ/zh-cn_image_0000002835662379.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=846DF9668B0EED806BDEA9FFCB5D7E92D50600D12D539F32657AA1B3B320598E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Y4Uuty1CQqyyUHC2Og7mTQ/zh-cn_image_0000002838551395.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0F3A1EEEEECC8567DAD21BB21C74D74EC9E46A67D6CD3E203A88085865BFB5)
 
 * 区域1：该处为起点，输入Event搜索点击事件。
 
@@ -84,7 +84,7 @@
 
 **图8** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Hynq2N3qS7yhgRS-uISsaQ/zh-cn_image_0000002835942381.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2B8842877DF063F1D97EA75239A1C9D158745E26AEF5E441B51CBFDF1A1B10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/CXvspuO4QQSvuqymn5bRIA/zh-cn_image_0000002838551391.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=801CE03EE6442772433117C88B2E2314688DF40B20B5B711A9AD0286B4D4A7F0)
 
 当点击时会执行以下流程：
 
@@ -110,7 +110,7 @@
 
 **图9** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5O6VWgrSSbyFTWC7liTRrg/zh-cn_image_0000002807502388.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF8FA2E0FF1B07DD412F814CFE837EF7544AC035204ECA608CD88ED3E9D842E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/J2rkJCikSnuMv0_iT86GmA/zh-cn_image_0000002810391468.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01115494DD53BC397EF978544878AFCE00FAC21D8E559BC3DB8E0A7A620A091)
 
 此处异常点通常为：
 
@@ -120,13 +120,13 @@
 
 **图10** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/vk1azL0oR7G5QjoSaSkg7g/zh-cn_image_0000002807782380.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6856F6F8C9B61430752DB7A4D386A519C78B16DEAD82EED67A4F46C8FA354C5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6Nvw9wMASlm4zM2u-mSFdA/zh-cn_image_0000002810391466.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=85F9653CEA4124A2D188511F72E72E695080452629D1512096CF64E3CB962DBF)
 
 源码耗时如下图所示：
 
 **图11** 源码耗时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/eCo1jSq6SU-t30qE2588Hw/zh-cn_image_0000002835662381.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=739B2CFD65AD87E4D8668DC1762BF0BA534047A1B8F6717C5710F5637B8EF2EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2pvmdb8PRn2vTKzCHXkwIA/zh-cn_image_0000002810391462.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=523461610D206BB8BE257F2B5AAA20354367E30915B69ECDC2488931917FE596)
 
 如图所示，源码处会显示具体方法的耗时。此时可以发现myFun1()方法采用了递归，大幅增加了CPU的运算耗时，导致响应延时。将递归方法myFun1优化为循环方法myFun2，时间复杂度从O(2^n)降低到O(n)，在该场景下能显著减少耗时。经测试，myFun2的实际耗时在微秒级别，无法使用DevTools工具统计，建议使用其他方法进行函数耗时统计分析。
 
@@ -136,7 +136,7 @@
 
 **图12** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UweXf0UISWuCANdTx0Tzjg/zh-cn_image_0000002835942383.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A15EBEB86479A4A13C072C92A48D06B1E7CE0E4743DECA6FCAEF5A8728A42F73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jD16sVpgRjmvqI7_jxonBg/zh-cn_image_0000002838551389.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE19BCE59527401198A3F38E0C8369D9CA026161097D9BE73AA22C71D8765FC5)
 
 ### 动画区域异常分析
 
@@ -144,7 +144,7 @@
 
 **图13** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/42o4W5tYSOWmtRCVZb-Fiw/zh-cn_image_0000002807502390.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8492ACDDFA2F3006C9AEDC96A72E12C2F4CA91FFA849F79844F2B93F83B1DC46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/J24eeWq7QkCwf-_TpPgPxA/zh-cn_image_0000002810391460.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B887A7E2414656E54DB1CC847EEEC204C4411D1D3DCED797B0BD2AE58033D12)
 
 ### 空白区域异常分析
 
@@ -152,7 +152,7 @@
 
 **图14** DevTools泳道图区域划分
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/2YBXVy6USyGReM0MY5Rcew/zh-cn_image_0000002807782382.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7692901CBEA566AC9D177B67E872E5C9A9FF189371FDE2C13D8CC6E5BE436AB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/EhmNxD1sQ0eQT-eDiiuitw/zh-cn_image_0000002838551393.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=589D6A7C19C48D2F5414C8152E894BAB4E100752ED706477CBDB6656FF8B71C8)
 
 此处的异常点通常为：
 
@@ -166,7 +166,7 @@
 
 **图15** 优化后的泳道图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/n2PZeE6XRy-W8NmfXQZA0Q/zh-cn_image_0000002835662383.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F57CF816D32D86593BD5ADE1925B3F278EEFE5FF251B54F708A4E443CF0ABBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wjeZoUhhR42FD-gMnHHCXA/zh-cn_image_0000002838671399.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB9FCD5D3BD8A9DDA7E40E8C47A66738B264F237659D3131904708E13DAE9CAF)
 
 可以看出耗时明显减少，回归正常水平。
 

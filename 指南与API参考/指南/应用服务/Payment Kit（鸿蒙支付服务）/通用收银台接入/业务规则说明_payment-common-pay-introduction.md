@@ -32,7 +32,7 @@ Payment Kit通用收银台上可以包含多种支付方式，支持自由组合
 
 可参考如下表格格式填写配置提供：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Z51-RdmKRj6bVeEAT2ufww/zh-cn_image_0000002834386303.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=638EB3C55C1225742F0BFD245604F3489A2AE62960DEC019DE8864CD899BFE5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/7x8htKSzSGeQJ1UZRce3yA/zh-cn_image_0000002810365082.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A99264E2864CD6CEA9A4D6FE40F154B01DE0F4844E762586511E9C07D414232)
 
 ## 约束与限制
 

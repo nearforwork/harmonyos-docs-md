@@ -126,7 +126,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/z05RWnwQSH2__4bEEjAv6g/zh-cn_image_0000002661497527.png?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74BE868EC49D38A24A9A8EC91EB63B44A3533C0BC50FF8EA619EC7B8B360FC1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/z05RWnwQSH2__4bEEjAv6g/zh-cn_image_0000002661497527.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=68A59E22082458417A11C4D457BE8404FB56ED4319D3CF06F3C85F7D83D9B0F9 "点击放大")
 * 场景二：偏移量监听实现上滑唤醒按钮下滑隐藏按钮：
 
   ```ts
@@ -196,7 +196,7 @@
 
   手指向上滑动同时内容向上，为上滑；手指向下滑动同时内容向下，为下滑。实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sPkQwJxoTBGaFOTJdLWDdA/zh-cn_image_0000002631307298.gif?HW-CC-KV=V1&HW-CC-Date=20261216T093744Z&HW-CC-Expire=31536000000&HW-CC-Sign=5140D9750808DCF5D02466BD75B7BBCA5498B76C69DCA15E583886C6176BDD04 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sPkQwJxoTBGaFOTJdLWDdA/zh-cn_image_0000002631307298.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA8D00241D8BC31BE5CEDAEA649BCCD557ECF336CA41D5DB46205F54D9D756C "点击放大")
 
 ## 常见FAQ
 

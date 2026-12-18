@@ -51,7 +51,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    >
    > 开发者自测试可跳过此步骤，仅需完成应用安装后并断开充电（充电状态下测试会导致无数据上报），使用应用5分钟以上。
 
-   1）工程中添加"entry > src > main > ets > works> worker.ets"文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下
+   1）工程中添加"entry > src > main > ets > workers> worker.ets"文件，构造一个死循环，接收到主线程的消息后触发CPU高负载事件，完整示例代码如下
 
    ```TypeScript
    import { worker } from '@kit.ArkTS';
@@ -74,11 +74,12 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    import { worker } from '@kit.ArkTS';
       
    export default class CpuTester {
-     private workerInstance: worker.ThreadWorker = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+     private workerInstances: Array<worker.ThreadWorker> = [];
      start(threadNum: number) {
        for (let index = 0; index < threadNum; index++) {
-         this.workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
-         this.workerInstance.postMessage('msg');
+         let workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets');
+         this.workerInstances.push(workerInstance);
+         workerInstance.postMessage('msg');
        }
      }
    }

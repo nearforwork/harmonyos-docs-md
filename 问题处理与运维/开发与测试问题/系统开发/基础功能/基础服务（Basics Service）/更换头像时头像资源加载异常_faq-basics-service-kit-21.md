@@ -4,7 +4,7 @@
 
 点击头像更换，提示头像资源加载异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/A8MqzQPfTkWr0P7JNPdFzQ/zh-cn_image_0000002658852669.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96271E2BD0DB21F4AEF849CF05D49BC1887C5DB3B018B4E49E6FF25832BCEE5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/A8MqzQPfTkWr0P7JNPdFzQ/zh-cn_image_0000002658852669.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA01D19EBB0A62E18CF4C4D1AC0D582A2E2C488A8C648EAD299808ED704F7193 "点击放大")
 
 ## 背景知识
 

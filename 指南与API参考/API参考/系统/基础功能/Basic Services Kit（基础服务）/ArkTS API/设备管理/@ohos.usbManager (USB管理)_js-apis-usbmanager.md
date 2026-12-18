@@ -35,7 +35,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/v_RzJBtUTp-seD3Zsoi5Ow/zh-cn_image_0000002805988224.png?HW-CC-KV=V1&HW-CC-Date=20261215T061820Z&HW-CC-Expire=31536000000&HW-CC-Sign=384211C0F9F54C36D1FD4B8A71552BDB45B6DF7ADE4E53AF9CE1E0B2C1A08BE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6QhWPelARm-WHbzrv1-eiw/zh-cn_image_0000002838526585.png?HW-CC-KV=V1&HW-CC-Date=20261217T121247Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB89D1348EA80FEA1B2E184484937BF40523FA71EB86E7FB6E8AD3455851C64C)
 
 ## usbManager.getDevices
 
@@ -1761,7 +1761,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/mHdVgLD4RCeVLsJSF3y1Ng/zh-cn_image_0000002834467919.png?HW-CC-KV=V1&HW-CC-Date=20261215T061820Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DD6A3E7517D0BB55244C9D7DE58CAB58682AA914F663200BE2419642CDE72A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/mPEcKOiFR8q_SkEltcpQIw/zh-cn_image_0000002810526682.png?HW-CC-KV=V1&HW-CC-Date=20261217T121247Z&HW-CC-Expire=31536000000&HW-CC-Sign=27525BA8A77E95083533F29F971E2CD24C65016D3CD1E11EFE704851F1EBCD73)
 
 **系统能力：** SystemCapability.USB.USBManager
 

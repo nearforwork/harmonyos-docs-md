@@ -232,11 +232,11 @@ struct WidgetCard {
 
 **高级自定义控件界面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/CPDDkRclSUax7P3eE7GbTg/zh-cn_image_0000002834467475.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=153781F4023EE847AB75713CA32C37EFC85D69A0EFA3AE57C2B10EE0A8D61ECC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/TqDAeAEeTn6D3y-ElmlGoQ/zh-cn_image_0000002810526244.jpeg?HW-CC-KV=V1&HW-CC-Date=20261217T121213Z&HW-CC-Expire=31536000000&HW-CC-Sign=8965314AE2AA965E2992717FA446F0D190EC81239BE73405EEC17166695597E5)
 
 **调用高级自定义控件桌面加桌结果**
 
 左侧是formBindingData为空加桌结果，右侧是formBindingData为{ data: 'share' }的加桌结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-RNQfrvRQ5aDeh13HbjHsg/zh-cn_image_0000002806147720.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF11F35927F15206C543CD0E0DF59AA85995488E5B58411B14F265C66923B4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/CXnK1aGyT2qgijMBE-qrDg/zh-cn_image_0000002838486177.jpeg?HW-CC-KV=V1&HW-CC-Date=20261217T121213Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB6388829F3A76E4CE0769668BC57394452C339D882674F89B5D4AF66B078A30)
 

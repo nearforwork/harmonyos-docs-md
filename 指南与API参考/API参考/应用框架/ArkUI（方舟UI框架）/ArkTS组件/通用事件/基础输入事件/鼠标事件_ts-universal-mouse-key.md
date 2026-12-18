@@ -47,8 +47,8 @@ onMouse(event: (event: MouseEvent) => void): T
 
 |名称|类型|只读|可选|说明|
 |:--------------------|:--------------------------------------------------------------------------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|x|number|否|否|鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的X坐标。 单位：vp **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
-|y|number|否|否|鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的Y坐标。 单位：vp **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
+|x|number|否|否|鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。 单位：vp **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
+|y|number|否|否|鼠标位置在事件响应组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。 单位：vp **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |button|[MouseButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#mousebutton8)|否|否|鼠标按键。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |action|[MouseAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#mouseaction8)|否|否|鼠标动作。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |stopPropagation|() => void|否|否|阻塞[事件冒泡](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-basic-principles#事件冒泡)，适用于当前组件已处理鼠标事件且需要阻止事件继续向父组件传递的场景。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
@@ -254,7 +254,7 @@ struct MouseEventExample {
 
 鼠标点击时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/a8jBkRwMRVuiSdYa16uCcQ/zh-cn_image_0000002805987070.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0124FC01DC4A17DCDBA9C7DD41C96701BD3AF3F2FCB35D45449C9D7003BD4E03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Dd2yIwFlR5uFrv3MPfS34Q/zh-cn_image_0000002838525433.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF133CE41D9DD842CDA9A917058EEFA6A17083EB4712212A5806400E00B583A8)
 
 ### 示例2（获取当前帧历史点）
 
@@ -339,5 +339,5 @@ struct GetCurrentLocalPositionExample {
 
 鼠标触发事件时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/X2v3sIYzTM6UUgCe-Spaig/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061804Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FDD0764EDEE4B6B2F98B56E8014C7180B079EFF02304F0B29BF37262AD03EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/QLajoBEkR8C0rUOjfw9Hrg/zh-cn_image_0000002810525530.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=211C8358A86F36167232D9B67EBCA40967816563F65078108BE90CCF1F37D442)
 

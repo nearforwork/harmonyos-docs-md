@@ -23,7 +23,7 @@
 
 接下来会从（1）组件动态绑定埋点数据；（2）点击埋点方案；（3）曝光埋点方案；（4）页面埋点方案四部分介绍。整体方案使用全局无感监听能力[Class (UIObserver)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-uicontext-uiobserver)和[setOnVisibleAreaApproximateChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-uicommonevent#setonvisibleareaapproximatechange)属性实现埋点功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/wD4C5t-2Qq2k69u-6C7sug/zh-cn_image_0000002806947916.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAD801AC155B5EA29B271B03EA479EB3A5FBED6FDDF2DA2F7D2A6E5C93236587 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/LOCjKE-sT_u7Ru60oc1pbA/zh-cn_image_0000002838551113.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D75AD50C9BB4F7613C4E3CD617363722E7BA71C86BDE83C9BB58F27A0CCF9E7D "单击放大")
 
 ### 绑定埋点数据
 

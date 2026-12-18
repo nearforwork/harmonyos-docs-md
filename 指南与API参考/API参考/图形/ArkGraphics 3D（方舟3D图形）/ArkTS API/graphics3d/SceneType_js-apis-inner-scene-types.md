@@ -259,7 +259,7 @@ import { Vec2, Vec3, Vec4, Quaternion, Aabb, Color, Rect, RenderingPipelineType,
 
 以radius=0.5，height=1，segmentCount=20为例，生成圆柱体的网格以及UV布局如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cptB8jI2Rxm92re-mA23JA/zh-cn_image_0000002834388281.png?HW-CC-KV=V1&HW-CC-Date=20261215T061739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1258CBB801594FE033592B133B01F3FE0B5C71C16050F2C1AD21B1CE4CC792)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RUDaobxzTImqL6sTd5pYgw/zh-cn_image_0000002810367044.png?HW-CC-KV=V1&HW-CC-Date=20261217T121153Z&HW-CC-Expire=31536000000&HW-CC-Sign=44972C1EFAE45D006E123FE7E8E3ABD8C601B7E1F4DFEB6887316715FB80D849)
 
 ## Mat4x4^23+^
 

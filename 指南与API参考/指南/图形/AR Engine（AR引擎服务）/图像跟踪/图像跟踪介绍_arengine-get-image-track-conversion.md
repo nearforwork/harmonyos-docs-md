@@ -6,5 +6,5 @@ AR Engine可以检测场景中是否存在用户提供的图像，识别之后�
 
 **图1** 图像跟踪示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/wuyYp7RxQnGQn58B6QBheA/zh-cn_image_0000002834465781.png?HW-CC-KV=V1&HW-CC-Date=20261215T061716Z&HW-CC-Expire=31536000000&HW-CC-Sign=70FB39BE5599CA74201D5778D1B9E7EFF4B1BCA7119110AFB29CF81487903C2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Ra9ENT5oT0iIVP9AW0cGQg/zh-cn_image_0000002810524568.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2B0F39565D8A278B049927E76B3CFCD7CDDD7ECEBB51A98C92575A77A21768)
 

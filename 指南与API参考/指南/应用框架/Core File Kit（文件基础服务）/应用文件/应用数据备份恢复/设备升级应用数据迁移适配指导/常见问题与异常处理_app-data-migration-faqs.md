@@ -6,7 +6,7 @@
 
 在数据加载界面，应用数据迁移暂停。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3R-hEhlMSNSSQBzMWVXbLg/zh-cn_image_0000002805985596.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C857EEEE70DE48E530412B5FBA3A4D1DF76652B9DE733BB3CAB075422DE9E5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-6Wy7UGFQeWRNy_6horWtQ/zh-cn_image_0000002838523969.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82DDCBED07F96FAC7E2275DBE859CE3F0878B73810E5E448C830B6B451CC547)
 
 **可能原因**
 
@@ -16,7 +16,7 @@
 
 单击"稍后连接WLAN加载"按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/cGrgk0cUSketB0xAWAPGzA/zh-cn_image_0000002834465279.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=15051DB92CDB33D644A5512409A40CA3866E341A30F34BD65FAF6C19C9AECD0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/8G-KjRKgSDiANIvRJz7WYw/zh-cn_image_0000002810524068.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D574527DF9D030B517F73980FC28F9574D5EABDFEDF234EC503B734758EE426)
 
 **问题现象2**
 
@@ -24,7 +24,7 @@
 
 在应用加载界面，应用数据迁移暂停。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/CItzHRDBRCu8eUy_8KbaCw/zh-cn_image_0000002806145530.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC5334996216E86DF1A176C67391F74180DE7841C308245001AF373D164B4D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/mLPaWYWsTVqEbH9SHAXNLw/zh-cn_image_0000002838484001.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5903468C94EB55E67003C0B0ECBE7A6435AC9065162A24001FBA9D32D2C4AAA)
 
 **可能原因**
 
@@ -34,7 +34,7 @@
 
 单击"稍后连接WLAN加载"按钮，进入桌面后连接网络，终端设备网络可用后，恢复应用数据迁移。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ltlBMM2ORealN-mVahC_Ww/zh-cn_image_0000002834385287.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A696F100A1310858816E7A1B9E013D3551761F2698FD34F2AECB315B038517)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3d-c06OURDipZqIhVrgrZA/zh-cn_image_0000002810364074.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B12D96EF048FD9D70C0D90F037743992E2A85520742627799F79775109B8A078)
 
 ## 应用数据迁移执行十五分钟后失败
 
@@ -42,7 +42,7 @@
 
 应用数据迁移执行十五分钟后显示失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_7EVeh3mRnaKsNhchtUcCg/zh-cn_image_0000002806145528.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C086AE4C4A51068906C3743019A001C644A0BB8DF084014B583CB84271455556)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Vhut4sOCQGaNmucN5tvFCQ/zh-cn_image_0000002838483999.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ECCD69182D303C0731F78E779CCAB6560C697EFD80921AB9D9647B5A323E822)
 
 **可能原因**
 
@@ -61,7 +61,7 @@
 
 在迁移调试界面，输入应用包名后启动迁移按钮无法点亮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/lq0yy-xuQiu65JkzLK6j_A/zh-cn_image_0000002805985598.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8F1B1C9712DF4C4C9FB3E31B1CBBFA923D4483911EEB5D2973F86083DABCB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/YnB_XS8OSXuHO4UdcesaAw/zh-cn_image_0000002838523971.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4DDB0439C91A51339AEFC91DBFA4DB300A1CC76FAA63E2E73B43879E0C7996)
 
 **可能原因**
 

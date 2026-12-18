@@ -141,7 +141,7 @@ struct MaterialScopeAdaptExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/THsKtdf-Sei_d619CGqeew/zh-cn_image_0000002834384871.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FF3F025EDB14CE7C2C3A505549095E1135019FB13548F8EDBFD290B74BD740A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9ki0gQt5TDeP48Idj2egOA/zh-cn_image_0000002838483583.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCEFAB8111AA1EBE9F1B4D9006225A2F373B8E2344122979C725C233BB549AC)
 
 ### 背景色或背景模糊遮挡材质效果
 
@@ -458,13 +458,13 @@ Column() {
 
 * Checkbox可视区域为40*40的圆形，材质渲染区域为40*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Y6rMRmtAS0ahVcr5NDeVaw/zh-cn_image_0000002805985178.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0D2B63E2DFD53E437649CF7260E788786632073FCD4C8594B0B5E4372E6B61)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/pCpyzmjpRoKG08s2iyhzMw/zh-cn_image_0000002810363656.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C0E7BBBB059B15F1EEC90DD9E3AF709047F41E3B72CA3C68069268F15A4414)
 * Text组件可视区域为文本内容，材质渲染区域为100*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/UQaC78FnSTWuOCc6UwgIEQ/zh-cn_image_0000002834464865.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7498FC13A16971FBA79A69252F7A88A2B46718A022880BF3AEB02619338C40A8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GegAHIttQrq86CCiO7OkeQ/zh-cn_image_0000002838523553.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE85990A81FAD1CB819FA0DD5E640EF89CA0BFF939DA42CEACA4B36DB670E018)
 * Progress组件可视区域为胶囊形，材质渲染区域为100*40的矩形。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/PoMpuXT7S-aGd64SlYQGrQ/zh-cn_image_0000002806145116.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8BA3EDA1E27A3E857532E258A6933B24E47C4DCAA86299F8151D7A1C641E1F9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-DEUgHz8T9OzAvAqPE32mQ/zh-cn_image_0000002810523650.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F351626A809AE81C41B8A8A4D019AE91B4029A52A47C2C37AC7E5E8A02840A0)
 
 **可能原因**
 
@@ -539,7 +539,7 @@ Row() {
 
 同时给组件设置沉浸式系统材质和背景色，材质效果被遮盖。例如TextArea组件设置背景色后，会遮盖材质效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/LCHReP95SCqtPEixDG9UKQ/zh-cn_image_0000002834384873.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A613DE8A147DEB69FF3517A8A7348F0083B49B2A9CF7C0555E02C0C61D55B0B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/qb5S1SrSQlSR4p4D0uMhPg/zh-cn_image_0000002838483585.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2F3C4DDA344A0568260F5F2B802A4A6EB60E0C84BBC79A965B9F2F7501D6C9)
 
 **可能原因**
 

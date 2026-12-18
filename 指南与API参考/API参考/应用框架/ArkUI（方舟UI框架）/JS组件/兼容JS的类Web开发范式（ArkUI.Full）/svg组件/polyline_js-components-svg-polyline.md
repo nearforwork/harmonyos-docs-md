@@ -45,5 +45,5 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/r_F-Qxq8TgyI-3XXjieXeg/zh-cn_image_0000002805987924.png?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=849254A9BC281121054DF3622CE7716729CFB6C354F5C4CCEA3D36FEFAD79336)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/DzJwpDa_Sq60tv-7QvL-sg/zh-cn_image_0000002838526285.png?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9257FBAF0AD1FBEF52150D6461778CBF98FC2CE7B8BFD9F7255564EB8E1EFE)
 

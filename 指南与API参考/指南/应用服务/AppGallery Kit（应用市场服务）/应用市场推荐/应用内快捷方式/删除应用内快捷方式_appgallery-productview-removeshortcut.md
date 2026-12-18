@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/K59jP9PUSByDehWuR7iBxg/zh-cn_image_0000002805986278.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1243BEBD725509152F00590E6AF8941EB7018849E7B0322EF8883E1753858AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/QbEdHJGOQyeEO6d2GobKNg/zh-cn_image_0000002838524645.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB3A100D832F5CF4B7F4A984A8F0F2D4E586C9747A216B2F6E04D4B92287099)
 
 1. 用户需要删除桌面快捷方式。
 
@@ -42,19 +42,19 @@
 
 1. 登录AppGallery Connect，选择"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/94Y1PqH1TUaVjzcDpLbmSQ/zh-cn_image_0000002806146206.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEE174E423B6CBF78247A1F6D3A50C6D83E39E636E983389C1EC92A9D35771CD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/I7UNwq65Sdip85a4p5-zbA/zh-cn_image_0000002838484673.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=F41B3AC6B38A282B6A1CFEB9BC9EE49E6F2B31BE80A8EB6D0A0FB34E7DE76055)
 2. 在项目列表中找到您的项目，并点击选择需申请静默删除桌面快捷方式能力的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/g42gyQHhSHqpf8hTE2Sk5Q/zh-cn_image_0000002834465961.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E259684FBAEB71A6207979DF9262E137852DBF07D1AACCCFF959AC994BB75715)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BdKqH85TRpetiueaMvEM5Q/zh-cn_image_0000002810524744.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3D7E370EE4B74461807D418CB00C77C1EE7608057C9A9CBDA2E21D2F07618A)
 3. 在"开放能力管理"页面，点击静默删除桌面快捷方式对应的"申请"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/rMTQNXCVS8OM2hvnU-F6qw/zh-cn_image_0000002806146210.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=1911A0F37AFE9274E53400DA6C967F7A8695D9D9415B9CF275402E191706FF14)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/RDelkoCNRxC-ggWJSWYMRA/zh-cn_image_0000002838484677.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0337C9C1A4D6B104E2D44B8748D78704989BC0CE2524AA0B952F8061D792F06)
 4. 在"新建业务申请"窗口填写申请信息，然后点击"提交"。申请原因：必填，包括应用介绍、使用场景，不超过256个字符。上传附件：必填，提供应用的使用场景录屏，录屏中需要体现应用自己的弹框以及在弹框中显示提示用户删除桌面快捷方式，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_-pjNuzWSUCvb-U5kxdeeA/zh-cn_image_0000002834385969.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B4D22BE70AEFF3CD0B56BD6C3F085AA596DA92ADC090980C61383447F645EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cYw2SNF7QsOr2yeElMIdZQ/zh-cn_image_0000002810364750.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF32579FEC8D9EDCECCB627BDAE11140ECA410E059BBCC178F8FBC0068289BB)
 5. 返回"开放能力管理"页面，原"申请"按钮变为"申请中"，1-3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/r_cN4E2iSfq4GeAQXHEA1w/zh-cn_image_0000002805986280.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5334646EBBBB7F063493A0039CC666AB22B19E9366E9B2EFA97F49D156B02C7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/3dJX0NEsSzycUSMFc2rGfA/zh-cn_image_0000002838524647.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=229B298283E360151C11B091C66C3D9197D640BB4ACC6019EA7C4D04BBE3CDE2)
 6. 申请审批通过后，互动中心会发送通知给您，同时"申请中"按钮会变为置灰显示的"申请"。
 
 7. 能力申请通过后，勾选删除桌面快捷方式的能力开关，点击右上角"保存"。至此，您的应用已成功接入开放能力。

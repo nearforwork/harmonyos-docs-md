@@ -75,7 +75,7 @@ export class KvInterface {
 ```
 
 ```TypeScript
-public CreateKvManager = (() => {
+public createKvManager = (() => {
   Logger.info('CreateKvManager start');
   if (typeof (kvManager) === 'undefined') {
     const kvManagerConfig: distributedKVStore.KVManagerConfig = {
@@ -96,7 +96,7 @@ public CreateKvManager = (() => {
 ```
 
 ```TypeScript
-public GetKvStore = (() => {
+public getKvStore = (() => {
   Logger.info('GetKvStore start');
   if (kvManager === undefined) {
     Logger.info('KvManager not initialized');

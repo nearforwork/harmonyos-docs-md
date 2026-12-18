@@ -11,10 +11,10 @@
    * 如果已经打开了工程，可以在菜单栏选择**File > New > Create Project**来创建一个新NDK工程。
 2. 根据工程创建向导，选择Native C++工程模板，然后单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8MhTixBbQf2oxAp3GaxXIw/zh-cn_image_0000002834466581.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8B3C7B9B821EB28F3173BBB33AAD2C1A13A2F54D22D2A126F2B6E7DC17A910)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/SlgcYDDjSDOVtF4ASY34Pg/zh-cn_image_0000002810525360.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C8B772F3A1F8E356F7500CBCF5E8C3415E09F7287621311F7A660002723AFE)
 3. 在工程配置页面，根据向导配置工程的基本信息后，单击**Finish**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
    在工程entry/src/main目录下会包含cpp目录，该目录文件的详细介绍请参见[C++工程目录结构](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-structure)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/5ySclpvfQDyNKcONrwzjqg/zh-cn_image_0000002806146828.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=781A9AA36B05707618B6A7BA7DCC556CBB85E44B058B7DCB4AC96B7C672EEB76)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/g5HOdTdqTIeY4DGATRMfLQ/zh-cn_image_0000002838485293.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=E660A997098AE993CDFCF4CA43F45946398C9E31843DAD227287348CEF1D8709)
 

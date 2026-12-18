@@ -38,13 +38,13 @@
 
 ## 案例分析
 
-* 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/x57CrdqGRFefUeIyhBsRGw/zh-cn_image_0000002835547475.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1305FB4ACE343AFB45264D747A8A5E0F221EEC5CEB3E6CC9B03F9445394C6CA "单击放大")
+* 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Le9fMcKqShOGDOoxgBr7-Q/zh-cn_image_0000002838552701.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=23B15964311E7962C403D1ED871025594506554C203C9634775C36441BA4C038 "单击放大")
 
-* 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OHM4zzyZT9G-7ZizfO1RIQ/zh-cn_image_0000002806947836.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=625D2CDB7C352CCFDA1C2D67359EFE5B5DE131AA3ECC28B86DF9CCF705A6D7B1 "单击放大")
+* 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZupyGOomRFmZGuAgRJGICw/zh-cn_image_0000002810552786.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=79759E9EBAFBCF4DA7AFA2BBEC4644C9FE2E1AE7CF0A4E84BFD3EDF836A9587A "单击放大")
 
 ## 调测验证
 
-* 查看日志：在控制台输入top指令，可直接获取进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uCEmyKzdTIGvRb4iUrO94g/zh-cn_image_0000002806947838.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B196FC282C3BE276EB0211DCE77AD2CAA108E7DD7A80885DE53309791D90C55D "单击放大")
+* 查看日志：在控制台输入top指令，可直接获取进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/1sr53PExS7mjYSYLaHM9xw/zh-cn_image_0000002810392768.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=842DC598A43E8D4CBBD91872DCF88127D4FBA87A8C2A67021E70EA2DF233DBA6 "单击放大")
 
-* 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aM5Vz5ZpTl-T3F2PKzBjuw/zh-cn_image_0000002835387505.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9D297F95D31BE8C305A85F3F7C6AAB634FDD529B91AE268DBFE96E59508060 "单击放大")
+* 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/-Rojx4RTTqKm_KfLhBLFrQ/zh-cn_image_0000002838672713.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3767C13E9DAA4A189691CEA6DA025886B120F3319FF777B8C442499B817D1C0 "单击放大")
 

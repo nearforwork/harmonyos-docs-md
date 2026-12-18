@@ -214,7 +214,7 @@ Invalid input parameter value.
 
 1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在"基础信息 > 基本信息"下，找到Client ID和APP ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/hcCyAl2yTMSPuhPQiGbH4w/zh-cn_image_0000002805986244.png?HW-CC-KV=V1&HW-CC-Date=20261215T061746Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8547E1797306AFB8411ED5915A3A8A02A59197E3E6309F16037D9F78DD503E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/iFP88DQfTwaM01Xr0QGBpw/zh-cn_image_0000002838524611.png?HW-CC-KV=V1&HW-CC-Date=20261217T121202Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC17EAFA0CB0B5F7A0FEF0141099168D98A6A91244B588DDDB55431406816912)
    * 若Client ID和APP ID不同：请检查module type为entry的模块下module.json5中的client_id是否配置或配置的值是否正确，参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-client-id)。
 
    * 若Client ID和APP ID相同：可无需配置Client ID。

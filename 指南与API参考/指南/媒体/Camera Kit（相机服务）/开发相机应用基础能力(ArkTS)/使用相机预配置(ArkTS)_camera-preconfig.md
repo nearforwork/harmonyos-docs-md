@@ -6,9 +6,9 @@
 
 为了解决上述问题，优化应用开发流程，系统针对拍照（[PhotoSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-photosession)）、录像（[VideoSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-videosession)）两类场景，提供了[preconfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-photosession#preconfig12)接口帮助开发者快速完成相机参数配置。推荐仅需要自定义拍照界面的无需开发专业相机应用的开发者，使用相机预配置功能快速开发应用。
 
-在开发相机应用时，需要先[申请相关权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preparation)。以拍照（PhotoSession）为例，相机预配置（Preconfig）开发流程与[通用流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-shooting-case)开发，存在以下差异：
+在开发相机应用时，需要先[申请相关权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preparation)。以拍照（PhotoSession）为例，相机预配置（Preconfig）与[拍照](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-shooting)在参数配置上，存在以下差异：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/WtURoYB7Q9qMlFliUkO9Lg/zh-cn_image_0000002805986034.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BBAC2B9982FC7C8075D366BAED14EAE74F8224D5D54EEB295AD28477A635580)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ggQa36S4RsmrBHXZfWhdlA/zh-cn_image_0000002838524405.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=832A9F37AFDC727545A8B925462635EA3AD34B8E33760922C20B825D2D0BB328)
 
 **其他相关能力：**
 

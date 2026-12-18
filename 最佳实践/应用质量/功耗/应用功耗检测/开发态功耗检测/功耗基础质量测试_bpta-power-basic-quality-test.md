@@ -18,11 +18,11 @@
 
 测试完成后，功耗测试报告如下图所示，客观呈现了前后台功耗管控规则整体达成情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/mP8UJ26fQQStFpZkKnwsdA/zh-cn_image_0000002807502630.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B08533A3FE65B5A0128389330A00B00E0328C03233AD071DB8F6ED4E0D64B0FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/uoxntLSSQdmMHA8Zpux2hg/zh-cn_image_0000002838551485.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=25001F283E7F1D4C161CE4D1318963EA5E24F0B0AAC401974882F118C8D5853A)
 
 其中，检测未通过项和异常项可以进一步查询详细的测试数据与日志，用户可通过测试过程截图进行问题复现，查看日志进行问题分析定位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/dXHYdlSbSueKNKvmTwnB9A/zh-cn_image_0000002807782622.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C41D890FC6A454139B92BE6F0744E9D63F38D65FB074621046C0F05A750FD280)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/NQc8GmdPSpqjtlfiTM6ZIA/zh-cn_image_0000002810391558.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC68299883427E5522590BBF06B30847A04348D6C12C4356EB978350A1B7BDAB)
 > 注意
 >
 > 为了确保功耗测试准确性和稳定性，在测试前需清理设备后台应用、检查应用账号是否登录，测试过程中保持USB稳定连接不断开。

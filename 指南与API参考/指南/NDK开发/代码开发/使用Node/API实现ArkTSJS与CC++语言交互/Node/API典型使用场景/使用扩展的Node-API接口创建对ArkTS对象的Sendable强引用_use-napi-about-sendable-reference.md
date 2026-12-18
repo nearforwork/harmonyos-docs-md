@@ -1,6 +1,6 @@
 # 使用扩展的Node-API接口创建对ArkTS对象的Sendable强引用
 
-HarmonyOS的API提供进程内跨ArkTS线程共享的强引用能力。相较于napi_ref，napi_sendable_ref支持跨ArkTS线程操作，但同时也存在一些限制。
+从API版本22开始，HarmonyOS的API提供进程内跨ArkTS线程共享的强引用能力。相较于napi_ref，napi_sendable_ref支持跨ArkTS线程操作，但同时也存在一些限制。
 
 ## 场景介绍
 

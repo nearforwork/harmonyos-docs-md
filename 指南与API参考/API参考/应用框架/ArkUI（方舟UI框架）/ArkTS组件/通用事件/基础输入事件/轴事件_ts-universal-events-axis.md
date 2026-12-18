@@ -52,8 +52,8 @@ onAxisEvent(event: Callback<AxisEvent>): T
 |名称|类型|只读|可选|说明|
 |:------------------|:-------------------------------------------------------------------------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |action|[AxisAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#axisaction17)|否|否|轴事件的动作类型。 **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
-|x|number|否|否|鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的X坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
-|y|number|否|否|鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中的Y坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
+|x|number|否|否|鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的X坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
+|y|number|否|否|鼠标光标以目标组件为基准的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#component-coordinate-system组件坐标系)中的Y坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
 |windowX|number|否|否|鼠标光标在当前应用窗口坐标系中的X坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
 |windowY|number|否|否|鼠标光标在当前应用窗口坐标系中的Y坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
 |displayX|number|否|否|鼠标光标在当前应用屏幕坐标系中的X坐标。 单位：vp **元服务API：** 从API version 17开始，该接口支持在元服务中使用。|
@@ -206,7 +206,7 @@ struct AxisEventExample {
 
 鼠标滚轮滚动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/-2vM3TH4TIK7FjURANvSjg/zh-cn_image_0000002806147002.png?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9057F4AA23E792AED59D4778D7031A31960DC11DD48ADEFBE4DBEEEBF6F579)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/M8JlJMFAQuu3btsc9R_jJA/zh-cn_image_0000002838485463.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2826725BAE7C5ACA61AA8CC04251D9F6715A50AB6AE5DDE5832E83EA1FFD3E)
 
 ### 示例2（获取组件实时位置）
 
@@ -244,5 +244,5 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7JGOuzzbRlWuQLyxPTXzrA/zh-cn_image_0000002834466755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F784C23F6C35C5C3CF0D9FEA0A532726BA325A698DEFD30A3000F61E92B20087)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/abljkfHbQV-MQGZb-PYEkw/zh-cn_image_0000002810525530.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=106637CFEC1B1DB6CB8F99EE994EE64E6C42F2704C7EC11309D689A4833CDB6C)
 

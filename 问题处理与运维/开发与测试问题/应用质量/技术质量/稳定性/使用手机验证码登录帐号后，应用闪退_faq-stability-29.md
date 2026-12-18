@@ -57,7 +57,7 @@
 
 4. 在平板横屏时，最后一个验证码输入框失去焦点后，触发了组件区域变化，导致应用重新将焦点设置到第一个输入框上，发生闪退。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K2oEPYZlTeOO1L6h7D7yXQ/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20261211T092735Z&HW-CC-Expire=31536000000&HW-CC-Sign=795EA4AE3FB7569A50AE02A8E979E0350331EB019B7341DB271822DB9570FEC4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K2oEPYZlTeOO1L6h7D7yXQ/zh-cn_image_0000002658914201.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8142D4A3549B0E470EDFE4060C6FB481DA47918728F3F02C8E0546F5ED347F78 "点击放大")
 
    ```screen
    07-14 18:07:48.228   25150-25150   com.hx.example  I  [(100000:100000:scope)] TextField 653 OnBlur

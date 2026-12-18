@@ -36,7 +36,7 @@
 
 定制hvigor插件，就是在编译构建的过程中插入开发者需要的自定义任务，将这些自定义任务抽象后封装成可复用的部分，通过输出plugin插件的目标形式，实现编译构建个性化逻辑的复用和共享分发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/9vxWcMqwQn-TicKdGrkb4g/zh-cn_image_0000002807330230.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=397B600B9FB8DDA0BC8A7DDE064826A5BB0E1559305F809D735B602DD3F92E26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/oikUa8PYRpaMzZXLfLrMNg/zh-cn_image_0000002838672795.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC87DC8B15EC3E400C9F0D4570EAD1287E8705B4DDBDA8A7DF2CD2D8D39E2C52)
 
 如上图所示，hvigor插件的工作原理：
 
@@ -166,4 +166,4 @@ hvigor主要提供了两种方式以实现插件的开发：
 
 5. 执行Build -> Make Module编译，编译产物的文件名被修改为"name-version-author.har"的组成形式，同时生成路径从default目录改到了target目录下。结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/ccY4vSJVT7eMhg_kmsWEAA/zh-cn_image_0000002835449967.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=46BB75FC61F6D72650DB58A2BEFABD2FB45C8AEE5DDA3C73F95BC3CAC8C89B15)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eDF6ZeM4RF-Z5J-SNv9ICA/zh-cn_image_0000002810552860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D007E261E4503D97562F2F7A5FEA9510EF3C509A0C0E871171EC55D802FBA88)

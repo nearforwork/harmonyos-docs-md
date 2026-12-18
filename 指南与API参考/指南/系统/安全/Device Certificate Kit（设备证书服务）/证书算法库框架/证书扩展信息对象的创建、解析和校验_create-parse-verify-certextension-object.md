@@ -10,7 +10,7 @@
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 解析证书扩展域段数据，调用[cert.createCertExtension()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertextension10)创建证书扩展域段对象。
+2. 解析证书扩展域段数据，调用[cert.createCertExtension()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertextension10-1)创建证书扩展域段对象。
 
 3. 调用[CertExtension.getEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getentry10)获取指定OID证书扩展域段信息。比如，证书扩展域段对象标识符列表，根据对象标识符获取具体数据等。
 

@@ -4,11 +4,11 @@
 
 当用户在应用/元服务内使用功能时，开发者需要按照标准意图Schema向系统共享行为数据，并支持意图调用（空调用与传参调用），以实现用户点击模板卡后跳转回对应页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_trWp8vZQp2MGS5LzImtnQ/zh-cn_image_0000002806146774.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE94A37F613151725B60E7FB8BC82BD22A2BB4CA5FC5305312D0DCDA190254F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/EnrQB_XuSr-zLUqI9xbd1g/zh-cn_image_0000002838485239.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=402873214DBBEBB9EA354D47CB1E4F8703C5EA0CB861BBDA5DCF35892353458D)
 
 ## 意图注册
 
-以歌曲续听推荐特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+以歌曲续听推荐特性为例，首先要注册播放歌曲意图（PlayMusic），其他意图见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 开发者需要编辑对应的意图配置insight_intent.json文件实现意图声明。insight_intent.json文件需要放置在任意一个module下面的指定目录：src/main/resources/base/profile/insight_intent.json，并且整个工程中只能存在一个insight_intent.json文件。
 
@@ -24,8 +24,7 @@
       "intentName": "PlayMusic",
       // 意图所属的垂域
       "domain": "MusicDomain",
-      // 意图版本号
-      // 插件引用意图时会校验该版本号，只有和插件定义的版本号一致才能正常调用
+      // 意图版本号，起始值为1.0.1，用来标识不同版本的意图声明
       "intentVersion": "1.0.1",
       // 意图调用逻辑入口
       // 根据意图调用文件实际路径和实际名称进行填写，此处文件仅做示意
@@ -46,7 +45,7 @@
 
 ## 端侧意图共享
 
-构建意图对象，并且调用[shareIntent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-arkts-api-insightintent#shareintent-1)，实现意图共享。可同时构建多个PlayMusic或PlayMusicList的意图对象。PlayMusic的意图共享字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)定义，完整的意图共享示例如下所示，该示例构建了一个PlayMusic意图，并进行了shareIntent调用。
+构建意图对象，并且调用[shareIntent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/intents-arkts-api-insightintent#shareintent-1)，实现意图共享。可同时构建多个PlayMusic或PlayMusicList的意图对象。PlayMusic的意图共享字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)定义，完整的意图共享示例如下所示，该示例构建了一个PlayMusic意图，并进行了shareIntent调用。
 
 ```TypeScript
 import { insightIntent } from '@kit.IntentsKit';
@@ -117,7 +116,7 @@ struct Index {
 
 ### 意图执行组件为uiAbility的意图调用
 
-如上文意图注册，当开发者注册的意图承载的运行组件为uiAbility时，开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，PlayMusic的意图调用字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)。
+如上文意图注册，当开发者注册的意图承载的运行组件为uiAbility时，开发者需要自己实现InsightIntentExecutor，并在对应回调实现打开落地页（点击推荐卡片跳转的界面）的能力，PlayMusic的意图调用字段定义见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/doccenter-celia/intents-schema-0000002762846649)。
 
 步骤如下：
 
@@ -155,7 +154,7 @@ struct Index {
            break;
        }
        const data: insightIntent.ExecuteResult = {
-         code: -1,
+         code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
          result: {
            message: 'unknown intent'
          }
@@ -178,7 +177,7 @@ struct Index {
              const entityId: string = items[0]?.entityId;
              console.info(`Intent param, entityId: ${entityId}`);
              const data: insightIntent.ExecuteResult = {
-               code: 0,
+               code: 0, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
                result: {
                  message: 'Intent execute succeed'
                }
@@ -188,7 +187,7 @@ struct Index {
            .catch((err: BusinessError) => {
              console.error(`Intent execute failed, Code: ${err?.code}, message: ${err?.message}`);
              const data: insightIntent.ExecuteResult = {
-               code: -1,
+               code: -1, // code为0表示意图执行成功；其他code由接入应用自行定义，用于区分不同的业务错误
                result: {
                  message: 'Intent execute failed'
                }

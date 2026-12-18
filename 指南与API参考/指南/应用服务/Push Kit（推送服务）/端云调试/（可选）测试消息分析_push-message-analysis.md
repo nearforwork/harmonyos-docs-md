@@ -42,7 +42,7 @@
 
    * 过期时间：测试消息的有效期截止时间，超过该时间消息将不再下发或展示。
 
-   * 消息类型：测试消息的分类标识，用于区分不同的推送场景，例如Alert消息(pushType:0)。
+   * 消息类型：测试消息的分类标识，用于区分不同的推送场景，例如"Alert消息(pushType:0)"。
 
    * 应用包名：使用的应用包名。
 
@@ -51,7 +51,7 @@
 
    * 实际下发category：消息下发时真正生效的category值。该值可能与发送时指定的category不同，参考[典型场景](#典型场景)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cE30AxOPRfCBD7xq-UN9bQ/zh-cn_image_0000002834386355.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0DA38EF825C09C3FCC7402459145458790FF5AA98D0503BDE810CF4275130B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/AqC3mgaySwyzsGruT0G2dw/zh-cn_image_0000002810365134.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=4554BAB597424137A9196F9AD83486109F7D9BDB29D0BD51BD066C4A57A2852F)
 
 ## 典型场景
 
@@ -59,5 +59,5 @@
 
 因此，当您的请求体中需要使用某个category值时，请提前确认该category对应的权益已开通。如未开通，请前往申请对应[推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-apply-right#申请通知消息自分类权益)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/BpXY_baPRRCk0v76TW1h4A/zh-cn_image_0000002805986666.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=765A242EE7413B5A632A5D1606A77C5CC0C2B55177F95B859AE6057D28C99FB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Z6E-_GNBRY-Awq_nuiFsYg/zh-cn_image_0000002838525033.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=070723058CDBC3FE2D7A390405A20568D4AA7BCF821A674EECFFD32723EF6FBA)
 

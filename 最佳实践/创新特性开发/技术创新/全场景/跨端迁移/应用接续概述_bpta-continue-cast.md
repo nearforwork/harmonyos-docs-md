@@ -2,18 +2,22 @@
 
 ## 概述
 
-应用接续，指用户在一个设备上操作某个应用时，可以快速切换到另一个设备的相同应用，无缝衔接之前的应用体验。比如在用户使用过程中，使用情景发生了变化，之前使用的设备不再适合继续当前任务，或者周围有更合适的设备，此时用户可以选择使用新的设备来继续当前的任务。接续完成后，之前设备的应用可退出或保留，用户可以将注意力集中在被启动的设备上，继续执行任务。
+应用接续，指当用户在一个设备上操作某个应用时，可以在另一个设备的相同应用中快速切换，无缝衔接上一个设备的应用体验。比如在用户使用过程中，使用情景发生了变化，之前使用的设备不再适合继续当前任务，或者周围有更合适的设备，此时用户可以选择使用新的设备来继续当前的任务。接续完成后，之前设备的应用可退出或保留，用户可以将注意力集中在被启动的设备上，继续执行任务。
 
 如图所示，在手机上编辑备忘录，到办公室后切换到电脑上继续编辑，完成任务的无缝衔接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/C6NLa3P2SHWQBq-g6Lzmow/zh-cn_image_0000002835548109.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=29FD950CBBE21A87F6E30437CDB036817440240C44A368B5FF07386CD69D8B7D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/kjHMfQFWSjiOBKA1sL8zLw/zh-cn_image_0000002810427098.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=015E71644FB8992A58B219764E9192CAC9A52A35D176CB95FB83F1EDF5F524C1)
 
 HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等过程繁琐的开发难点，应用在接入时仅需关注数据的传输和恢复，参考如下章节完成开发：
 
-* [约束限制](#section157187257261)：应用接续使用时应该满足的设备限制和使用限制。
-* [常见接续场景体验建议](#section15231331142614)：不同垂类下接续场景的接入建议，哪些场景需要接续同步内容，以及源端是否需要退出。
-* [开发步骤](#section49581955132610)：如何接入应用接续。
+* [约束限制](#约束限制)：应用接续使用时应该满足的设备限制和使用限制。
+
+* [常见接续场景体验建议](#常见接续场景体验建议)：不同垂类下接续场景的接入建议，哪些场景需要接续同步内容，以及源端是否需要退出。
+
+* [开发步骤](#开发步骤)：如何接入应用接续。
+
 * [应用接续数据迁移](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-data)：文件以及数据量较大的场景如何完成接续。
+
 * [常见接续场景案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-continue-progess)：长列表浏览、web页面浏览和媒体浏览三个场景如何完成接续。
 
 ## 约束限制
@@ -22,24 +26,28 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
   HarmonyOS NEXT Developer Preview0及以上版本的设备。
 * **使用限制**
+
   * 双端设备需要登录同一华为账号。
   * 双端设备需要打开WLAN和蓝牙开关，或者在设置中的"多设备协同 > 高级"中启用"多设备协同增强服务"功能。
   * 双端设备需要在"设置"应用中开启"多设备协同 > 接续"功能。
   * 双端设备都需要安装该应用。
-  * 为了接续体验，在onContinue()回调中使用wantParam传输的数据需要控制在100KB以下，大数据量请[使用分布式对象迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-data#section1842122135815)。
+  * 为了接续体验，在onContinue()回调中使用wantParam传输的数据需要控制在100KB以下，大数据量请[使用分布式对象迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-data#使用分布式对象迁移数据)。
 * **模拟器支持**
+
   * 暂不支持
 
 > 说明
 >
 > * 自API12起，无需申请ohos.permission.DISTRIBUTED_DATASYNC权限。
+>
 > * API11及以前版本，需要执行如下操作:
+>
 >   1. 声明ohos.permission.DISTRIBUTED_DATASYNC权限，详见[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 >   2. 由于ohos.permission.DISTRIBUTED_DATASYNC权限需要用户授权，应用需在首次启动或进入接续页面时弹窗向用户申请授权，详见[向用户申请授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/request-user-authorization)。
 
 ## 常见接续场景体验建议
 
-应用接续一般用于用户长时间停留的页面，默认情况下，应用接续完成后，源端应用会自动退出。开发者可以参考[按需退出](#section18295174464318)进行配置。
+应用接续一般用于用户长时间停留的页面，默认情况下，应用接续完成后，源端应用会自动退出。开发者可以参考[按需退出](#按需退出)进行配置。
 
 不同类型的应用建议的配置项如下：
 
@@ -68,12 +76,13 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/H5VP423MSoOWTcNYNtHUMw/zh-cn_image_0000002807108378.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1878B76CA1E530F9D732B72EF00C91F3A68F1C8E6FA918E182D48D8F39624D4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uH-rR-0YS6eP6rgveZyAxQ/zh-cn_image_0000002838587011.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF19526086AA9B61E67FEA0925DF6AE44E21E596A6EE006A373985005CBFA060)
 
 1. 在源端，通过[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)的onContinue()回调，开发者可以保存待接续的业务数据。
 
    例如，浏览器应用实现应用接续场景，在源端浏览一个页面，到对端继续浏览，开发者需要通过onContinue()接口保存页面url等业务内容。
 2. 分布式框架提供跨设备应用界面、页面栈以及业务数据的保存和恢复机制，负责将数据从源端发送到对端。
+
 3. 在对端，同一[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)通过onCreate()/onNewWant()接口恢复业务数据。
 
 ## 主要接口
@@ -81,8 +90,8 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 以下为实现应用接续的主要接口，详细的接口说明可查阅[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)接口文档。
 
 |**接口名**|**描述**|
-|:----------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|onContinue(wantParam: {[key: string]: Object}): OnContinueResult|接续源端在该回调中保存迁移所需数据，并返回是否同意迁移： * AGREE：同意迁移。 * REJECT：拒绝迁移，如应用在onContinue中发生异常，可直接返回REJECT。 * MISMATCH：版本不匹配，接续源端应用可以在onContinue中获取到迁移对端应用的版本号，进行协商后，如果版本不匹配导致无法迁移，可以返回该错误。|
+|:----------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|onContinue(wantParam: {[key: string]: Object}): OnContinueResult|接续源端在该回调中保存迁移所需要的数据，同时返回是否同意迁移： • AGREE：表示同意。 • REJECT：表示拒绝，如应用在onContinue中异常可以直接REJECT。 • MISMATCH：表示版本不匹配，接续源端应用可以在onContinue中获取到迁移对端应用的版本号，进行协商后，如果版本不匹配导致无法迁移，可以返回该错误。|
 |onCreate(want: Want, param: AbilityConstant.LaunchParam): void;|接续目的端为冷启动或多实例应用热启动时，在该回调中完成数据恢复，并触发页面恢复。|
 |onNewWant(want: Want, launchParams: AbilityConstant.LaunchParam): void;|接续目的端为单实例应用热启动时，在该回调中完成数据恢复，并触发页面恢复。|
 
@@ -92,7 +101,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 在module.json5文件的abilities中，将continuable标签配置为"true"，表示该[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)可被迁移。默认值为false，将被系统识别为无法迁移。
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -116,11 +125,15 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 当应用触发迁移时，onContinue()接口在源端被调用，开发者可以在该接口中保存迁移数据，实现应用兼容性检测，决定是否支持此次迁移。
 
-1. 保存迁移数据：开发者可以将要迁移的数据通过键值对的方式保存在wantParam中。 说明
+1. 保存迁移数据：开发者可以将要迁移的数据通过键值对的方式保存在wantParam中。
+
+   > 说明
    >
    > 如果迁移过程中的兼容性问题对于应用迁移体验影响较小或无影响，可以跳过该步骤。
 2. （可选）检测应用兼容性：开发者可以在触发迁移时从onContinue()入参wantParam.version获取到迁移对端应用的版本号，与迁移源端应用版本号做兼容校验。应用在校验版本兼容性失败后，需要提示用户迁移失败的原因。
+
 3. 返回迁移结果：开发者可以通过onContinue()回调的返回值决定是否支持此次迁移，接口返回值详见[OnContinueResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilityconstant#oncontinueresult)。
+
 4. onContinue()接口传入的wantParam参数中，有部分字段由系统预置，开发者可以使用这些字段用于业务处理。同时，应用在保存自己的wantParam参数时，也应注意不要使用同样的key值，避免被系统覆盖导致数据获取异常。详见下表：
 
    |字段|含义|
@@ -128,43 +141,43 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
    |version|对端应用的版本号|
    |targetDevice|对端设备的networkId|
 
-   ```screen
+   ```TypeScript
    export default class EntryAbility extends UIAbility {
-     // Indicates whether target side should restore Router page stack automatically.
-     // ...
-     onContinue(wantParam: Record<string, Object>) {
-       // Read target app version to guard cross-version continuation compatibility.
-       const targetVersion = wantParam.version;
-       // Define minimum compatible version supported by the source app.
-       const versionThreshold: number = 1000;
-       // Reject continuation when target side is below required version.
-       if (targetVersion < versionThreshold) {
-         // Give user-friendly reason when continuation is rejected.
-         try {
-           this.context.windowStage.getMainWindowSync()
-             .getUIContext()
-             .getPromptAction()
-             .showToast({
-               message: '目标端应用版本号过低，不支持接续，请您升级应用版本后再试',
-               duration: 2000
-             })
-         } catch (error) {
-           hilog.error(DOMAIN, 'testTag', 'Failed to getMainWindowSync. Cause: %{public}s', JSON.stringify(error));
-         }
-         // Return MISMATCH to terminate continuation negotiation.
-         return AbilityConstant.OnContinueResult.MISMATCH;
-       }
-       // Put migration payload into want params for target-side restore.
-       const continueInput = AppStorage.get('entryAbilityContext') as string;
-       if (continueInput) {
-         // Custom field "data" carries text payload.
-         wantParam['data'] = continueInput;
-       }
-       // ...
-       return AbilityConstant.OnContinueResult.AGREE;
-     }
+    // Indicates whether target side should restore Router page stack automatically.
+    // ...
+    onContinue(wantParam: Record<string, Object>) {
+      // Read target app version to guard cross-version continuation compatibility.
+      const targetVersion = wantParam.version;
+      // Define minimum compatible version supported by the source app.
+      const versionThreshold: number = 1000;
+      // Reject continuation when target side is below required version.
+      if (targetVersion < versionThreshold) {
+        // Give user-friendly reason when continuation is rejected.q
+        try {
+          this.context.windowStage.getMainWindowSync()
+            .getUIContext()
+            .getPromptAction()
+            .showToast({
+              message: '目标端应用版本号过低，不支持接续，请您升级应用版本后再试',
+              duration: 2000
+            })
+        } catch (error) {
+          hilog.error(DOMAIN, 'testTag', 'Failed to getMainWindowSync. Cause: %{public}s', JSON.stringify(error));
+        }
+        // Return MISMATCH to terminate continuation negotiation.
+        return AbilityConstant.OnContinueResult.MISMATCH;
+      }
+      // Put migration payload into want params for target-side restore.
+      const continueInput = AppStorage.get('entryAbilityContext') as string;
+      if (continueInput) {
+        // Custom field "data" carries text payload.
+        wantParam['data'] = continueInput;
+      }
+      // ...
+      return AbilityConstant.OnContinueResult.AGREE;
+    }
 
-     // ...
+    // ...
    }
    ```
 
@@ -172,20 +185,22 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 在Stage模型中，应用在不同启动模式下将调用不同的接口，以恢复数据、加载界面。不同情况下的函数调用如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/v_HYvnN0R-WdZSW2sIB_eQ/zh-cn_image_0000002807108376.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A0CB034D9F1F78341EB7F11C316F5059E44228E160BDFF8799251A43910270 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JOdKrqs5QpeQDimuJzHjPA/zh-cn_image_0000002810587092.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=900396E0B53314468E022AB54639451D2955CE823953C43A2F7C53055E623A64)
 > 说明
 >
 > 1. 在应用迁移启动时，无论是冷启动还是热启动，都会在执行完onCreate()/onNewWant()后，触发onWindowStageRestore()生命周期函数，不执行onWindowStageCreate()生命周期函数。
+>
 > 2. 开发者如果在onWindowStageCreate()中进行了一些应用启动时必要的初始化，那么迁移后需要在onWindowStageRestore()中执行同样的初始化操作，避免应用异常。
 
 在对端设备UIAbility中实现onCreate()与onNewWant()接口，恢复迁移数据。
 
 * onCreate实现示例
+
   * 目的端设备上，在onCreate()中根据launchReason判断该次启动是否为迁移LaunchReason.CONTINUATION。
   * 开发者可以从want中获取保存的迁移数据。
-  * 若开发者使用系统页面栈恢复功能，则需要在onCreate()/onNewWant()执行完成前，调用restoreWindowStage()，来触发带有页面栈的页面恢复，如果不需要迁移页面栈可以参考[按需迁移页面栈](#section1924112387418)部分。
+  * 若开发者使用系统页面栈恢复功能，则需要在onCreate()/onNewWant()执行完成前，调用restoreWindowStage()，来触发带有页面栈的页面恢复，如果不需要迁移页面栈可以参考[按需迁移页面栈](#按需迁移页面栈)部分。
 
-  ```screen
+  ```TypeScript
   export default class EntryAbility extends UIAbility {
     // Indicates whether target side should restore Router page stack automatically.
     // ...
@@ -228,11 +243,12 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 > 说明
 >
 > * continueType在本应用中要保证唯一，字符串以字母、数字和下划线组成，最大长度127个字节，不支持中文。
+>
 > * continueType标签类型为字符串数组，如果配置了多个字段，当前仅第一个字段会生效。
 
 设备A：
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -250,7 +266,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 设备B：
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -271,8 +287,12 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 同一开发者名下的某款应用，可能在不同设备类型上使用了不同的BundleName。如果该应用需要支持跨端迁移，则需要在该应用的不同Bundle对应的module.json5配置文件中进行如下配置：
 
 * continueBundleName字段：分别添加对端应用的BundleName。
-* continueType字段：必须保持一致。 说明
+
+* continueType字段：必须保持一致。
+
+  > 说明
   > * continueType在本应用中要保证唯一，字符串以字母、数字和下划线组成，最大长度127个字节，不支持中文。
+  >
   > * continueType标签类型为字符串数组，如果配置了多个字段，当前仅第一个字段会生效。
 
 示例如下：
@@ -281,7 +301,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 在设备A的应用配置文件中，continueBundleName字段配置包含设备B上应用的BundleName，com.demo.example2为设备B上应用的BundleName。
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -289,7 +309,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
       {
         "name": "EntryAbility"
         // ...
-        "continueType": ['continueType'], 
+        "continueType": ['continueType'],
         "continueBundleName": ["com.demo.example2"],
       }
     ]
@@ -299,7 +319,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 在设备B的应用配置文件中，continueBundleName字段配置包含设备A上应用的BundleName，com.demo.example1为设备A上应用的BundleName。
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -307,8 +327,8 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
       {
         "name": "EntryAbility"
         // ...
-        "continueType": ['continueType'], 
-        "continueBundleName": ["com.demo.example1"], 
+        "continueType": ['continueType'],
+        "continueBundleName": ["com.demo.example1"],
       }
     ]
   }
@@ -325,40 +345,51 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 > 操作步骤中的界面截图在不同版本中可能存在差异，请以实际网站效果为准。
 
 1. 接入HarmonyOS开发者中心，详细介绍参考[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html)介绍章节。
+
 2. 为应用A申请接续服务。
-   1. 进入A应用详情页找到接续服务，点击"申请"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/lAUe8G0vTsah-354WfOPcQ/zh-cn_image_0000002807108370.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2458802D5CE33AD6347D9D43B5675E82631B3328539752869C050B2BE4910C5 "单击放大")
 
-   2. 在"新建业务申请"页面填写如下字段，填写完成后点击"提交"。
-      * "接续应用AppID1"：填入"APP ID_B"
-      * "接续应用AppID2"：填入"APP ID_A"。
-      * 申请原因：按照模板填写。
-      * 附件：可上传介绍应用的相关信息。
+   a. 进入A应用详情页找到接续服务，点击"申请"。
 
-      应用接续支持配置多个不同的AppID，配置顺序决定了在接续目标端设备上匹配应用的顺序。填写对应设备类型的AppID时务必包含自己的AppID。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/7Co1cxijRve1OpHueuAfDQ/zh-cn_image_0000002838707027.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D537EFC0E8A5F8D107B02B79E603D547CA70F7A8DC5AD87DB43F44345BA866)
 
-      AppID配置次序建议如下：
+   b. 在"新建业务申请"页面填写如下字段，填写完成后点击"提交"。
+   * "接续应用AppID1"：填入"APP ID_B"
+   * "接续应用AppID2"：填入"APP ID_A"。
+   * 申请原因：按照模板填写。
+   * 附件：可上传介绍应用的相关信息。
 
-      |应用接续发起端|应用接续目标端|发起端A应用AppId配置优先次序（从高到低）|
-      |:------|:------|:----------------------------------------|
-      |移动端|TV端/电脑端|① TV版A应用AppID ② 电脑版A应用AppID ③ 移动版A应用AppID|
-      |TV端|电脑端/移动端|① 电脑版A应用AppID ② TV版A应用AppID ③ 移动版A应用AppID|
-      |电脑端|TV端/移动端|① TV版A应用AppID ② 电脑版A应用AppID ③ 移动版A应用AppID|
+   应用接续支持配置多个不同的AppID，配置顺序决定了在接续目标端设备上匹配应用的顺序。填写对应设备类型的AppID时务必包含自己的AppID。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/m38wcRE0S5eeHyjDv1cygA/zh-cn_image_0000002835548103.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE7AB548C8F1F824B4FA753B84B8237B492E917BD9F38FBA8ABF8A889FB5BD3 "单击放大")
-   3. 进入互动中心页面，可看到申请已提交的消息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/bwz4kzlfSRCVSLqzBHEqXQ/zh-cn_image_0000002807108372.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A9255E1C474060CB123BCBB70D6FFB686E9F24E3233DC0AD52D9C4480892D9 "单击放大")
+   AppID配置次序建议如下：
 
-   4. 返回"开放能力接入"页面，原"申请"按钮变为"申请中"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/GM8x-HoPR5a7IxOik72tqA/zh-cn_image_0000002835548101.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5761402C28FD63B2FB17BDE33DE146C00DD9218AE6865F33EDD13E4CD91492E "单击放大")
+   |应用接续发起端|应用接续目标端|发起端A应用AppId配置优先次序（从高到低）|
+   |:------|:------|:----------------------------------------|
+   |移动端|TV端/电脑端|① TV版A应用AppID ② 电脑版A应用AppID ③ 移动版A应用AppID|
+   |TV端|电脑端/移动端|① 电脑版A应用AppID ② TV版A应用AppID ③ 移动版A应用AppID|
+   |电脑端|TV端/移动端|① TV版A应用AppID ② 电脑版A应用AppID ③ 移动版A应用AppID|
 
-   5. 申请审批通过后，互动中心会发送通知消息给您。"申请中"按钮会变为"申请"，同时对应的能力开关会为您自动开启。至此，您的应用已成功接入接续服务能力。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CrzraireRfiZIhiD0t0NGA/zh-cn_image_0000002835548105.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=75EFFD91417113FEB2765351EE70CF691FA376F4D472ED2224C035944AE48160 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Pu_UymyCQlSAcSyn0Mkw0g/zh-cn_image_0000002810427100.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=18E4A1EE33FCF81F2F9F0FC9EFE775500862E161D2EF9A87A8DE47227B1BAFAD)
 
+   c. 进入互动中心页面，可看到申请已提交的消息。
 
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/QPcbKT-7TnSn1Il71y94BA/zh-cn_image_0000002838587013.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8EE5993017DD4E59C83821AE27EABF27BA92BB43461EAFB387B9EAC0A01BED)
+
+   d. 返回"开放能力接入"页面，原"申请"按钮变为"申请中"。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/4akNjnEcQly5yOwBf5h8RQ/zh-cn_image_0000002810587094.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6A7D937498A6AAAB602F4883816FA717ACC7CB559473BACC7060873D4B3DF9E)
+
+   e. 申请审批通过后，互动中心会发送通知消息给您。"申请中"按钮会变为"申请"，同时对应的能力开关会为您自动开启。至此，您的应用已成功接入接续服务能力。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ABnj1uLOTMqMJT-PQp1yGg/zh-cn_image_0000002838707029.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=037BF57AB97D98CC6998C26AA3C54D22B6803168DA036A9CD1F325D254F02A8E)
 3. 为应用B进行接续服务申请，详细步骤同第2步。
+
 4. 重新分别申请并下载对应的Profile文件以供后续打包使用。
+
 5. 在A应用和B应用的module.json5配置文件中，分别进行如下配置。
 
    在设备A的应用配置文件中，continueBundleName字段配置包含设备B上应用的BundleName，com.demo.example2为设备B上应用的BundleName。
 
-   ```screen
+   ```JSON5
    {
      "module": {
        // ...
@@ -366,8 +397,8 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
          {
            "name": "EntryAbility"
            // ...
-           "continueType": ['continueType'], 
-           "continueBundleName": ["com.demo.example2"], 
+           "continueType": ['continueType'],
+           "continueBundleName": ["com.demo.example2"],
          }
        ]
      }
@@ -376,8 +407,8 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
    在设备B的应用配置文件中，continueBundleName字段配置包含设备A上应用的BundleName，com.demo.example1为设备A上应用的BundleName。
 
-   ```screen
-   // In the configuration file on device B, the continueBundleName field contains the BundleName of the app on device A.
+   ```JSON5
+   // 在设备B的应用配置文件中，continueBundleName字段配置包含设备A上应用的BundleName。
    {
      "module": {
        // ...
@@ -385,8 +416,8 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
          {
            "name": "EntryAbility"
            // ...
-           "continueType": ['continueType'], 
-           "continueBundleName": ["com.demo.example1"], 
+           "continueType": ['continueType'],
+           "continueBundleName": ["com.demo.example1"],
          }
        ]
      }
@@ -397,7 +428,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 默认情况下，发起迁移后不会立即启动对端的目标应用，而是等待迁移数据从源端传输到对端后才会拉起应用。若应用希望在用户发起接续后立即被拉起，减少等待时间，提升体验，可以在module.json5文件的continueType标签中添加"_ContinueQuickStart"后缀，配置快速启动目标应用能力。示例如下：
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -405,7 +436,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
       {
         // ...
         "name": "EntryAbility"
-        "continueType": ['EntryAbility_ContinueQuickStart'],       
+        "continueType": ['EntryAbility_ContinueQuickStart'],
       }
     ]
   }
@@ -419,7 +450,7 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 |第一次启动请求|onCreate(冷启动) 或onNewWant(热启动)|AbilityConstant.LaunchReason.PREPARE_CONTINUATION|
 |第二次启动请求|onNewWant|AbilityConstant.LaunchReason.CONTINUATION|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/NRznBmmLTSKt17yUZRO3Ow/zh-cn_image_0000002807108374.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B76A9877AA44A9271A25478A2A91D1E529AED0405FAA3EB0B5AF2A77B2D437 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ugaKYcIuRHu1X1ezPxdJlA/zh-cn_image_0000002810427102.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7568AD6F4C0C7ED66DB9BFD6F7122F50073993491393951284902EB6C4547305)
 
 如果没有配置快速启动，则触发迁移时只会收到一次启动请求：
 
@@ -429,44 +460,39 @@ HarmonyOS底层解决了应用接续过程中设备发现、连接、组网等�
 
 配置快速启动后，对应的onCreate()/onNewWant()接口实现可参考如下示例：
 
-```screen
-export default class EntryAbility extends UIAbility {
-  // ...
+```TypeScript
+import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
+import { hilog } from '@kit.PerformanceAnalysisKit';
+// ...
+const TAG: string = '[MigrationAbility]';
+const DOMAIN_NUMBER: number = 0xFF00;
+
+export default class MigrationAbility_quickStart extends UIAbility {
+  storage : LocalStorage = new LocalStorage();
+
   onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-    try {
+    hilog.info(DOMAIN_NUMBER, TAG, '%{public}s', 'Ability onCreate');
+
+    if (launchParam.launchReason === AbilityConstant.LaunchReason.PREPARE_CONTINUATION) {
       // ...
-      if (launchParam.launchReason === AbilityConstant.LaunchReason.CONTINUATION) {
-        // Restore migration payload and stack snapshot from continuation parameters.
-        this.context.setMissionContinueState(AbilityConstant.ContinueState.ACTIVE, (result) => {
-        });
-        // ...
-        // Restore window stage so UI can reconstruct previous continuation state.
-        this.context.restoreWindowStage(new LocalStorage());
-      }
-    } catch (err) {
-      hilog.error(DOMAIN, 'testTag', 'Failed to set colorMode. Cause: %{public}s', JSON.stringify(err));
     }
-    hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onCreate');
   }
 
   onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
-    try {
-      // Keep system color mode unmanaged by the app.
+    hilog.info(DOMAIN_NUMBER, TAG, 'onNewWant');
+
+    if (launchParam.launchReason === AbilityConstant.LaunchReason.PREPARE_CONTINUATION) {
       // ...
-      if (launchParam.launchReason === AbilityConstant.LaunchReason.CONTINUATION) {
-        // Restore migration payload and stack snapshot from continuation parameters.
-        this.context.setMissionContinueState(AbilityConstant.ContinueState.ACTIVE, (result) => {
-          hilog.info(DOMAIN, 'testTag', 'setMissionContinueState');
-        });
-        // ...
-        // Restore window stage so UI can reconstruct previous continuation state.
-        this.context.restoreWindowStage(new LocalStorage());
-      }
-    } catch (err) {
-      hilog.error(DOMAIN, 'testTag', 'Failed to set colorMode. Cause: %{public}s', JSON.stringify(err));
     }
-    hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onNewWant');
-    // ...
+
+    if (launchParam.launchReason === AbilityConstant.LaunchReason.CONTINUATION) {
+      let continueInput = '';
+      if (want.parameters !== undefined) {
+        continueInput = JSON.stringify(want.parameters.data);
+        hilog.info(DOMAIN_NUMBER, TAG, `continue input ${JSON.stringify(continueInput)}`);
+      }
+      this.context.restoreWindowStage(this.storage);
+    }
   }
 
   // ...
@@ -490,7 +516,7 @@ export default class EntryAbility extends UIAbility {
 
 1. 封装函数通过调用[setMissionContinueState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#setmissioncontinuestate10)接口对迁移能力进行设置。
 
-   ```screen
+   ```TypeScript
    private setContinueEnabled(isOn: boolean): void {
      const state = isOn ? AbilityConstant.ContinueState.ACTIVE : AbilityConstant.ContinueState.INACTIVE;
      this.context.setMissionContinueState(state, (result) => {
@@ -501,7 +527,7 @@ export default class EntryAbility extends UIAbility {
 
 2. 进入页面时开启接续，可以在该页面的onPageShow()函数或者组件的aboutToAppear()中设置。
 
-   ```screen
+   ```TypeScript
    aboutToAppear() {
      // Ensure continuation is active when this page is visible.
      this.setContinueEnabled(true);
@@ -510,7 +536,7 @@ export default class EntryAbility extends UIAbility {
 
 3. 在Toggle()组件中绑定接续开关。
 
-   ```screen
+   ```TypeScript
    Toggle({ type: ToggleType.Switch, isOn: true })
      .selectedColor($r('sys.color.icon_emphasize'))
      .switchPointColor(Color.White)
@@ -524,7 +550,7 @@ export default class EntryAbility extends UIAbility {
 
 由于迁移加载时，对端启动的应用可能执行过自己的迁移状态设置命令（如：冷启动时目标端在onCreate()中设置了INACTIVE；热启动时对端已打开了不可迁移的页面，迁移状态为INACTIVE等情况）。为了保证迁移过后的应用依然具有可以迁移回源端的能力，应在onCreate()和onNewWant()的迁移调用判断中，将迁移状态设置为ACTIVE。
 
-```screen
+```TypeScript
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   try {
     // ...
@@ -558,7 +584,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
   } catch (err) {
     hilog.error(DOMAIN, 'testTag', 'Failed to set colorMode. Cause: %{public}s', JSON.stringify(err));
   }
-  hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onNewWant');
+  hilog.info(DOMAIN, 'testTag', '%{public}s', 'Ability onCreate');
   // ...
 }
 ```
@@ -569,6 +595,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 > 说明
 >
 > 1. 当前仅支持router路由的页面栈信息自动恢复，暂不支持navigation路由的页面栈自动恢复。
+>
 > 2. 如果应用使用navigation路由，可以设置不进行页面栈迁移，并将需要接续的页面（或页面栈）信息保存在want中传递，然后在对端手动加载指定页面。
 
 应用在源端的页面栈中存在Index和Second路由，而在对端恢复时不需要按照源端页面栈进行恢复，需要恢复到指定页面。
@@ -576,7 +603,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 * Router页面栈迁移
   * 配置wantParam[wantConstant.Params.SUPPORT_CONTINUE_PAGE_STACK_KEY]
 
-    ```screen
+    ```TypeScript
     onContinue(wantParam: Record<string, Object>) {
       // ...
       wantParam[wantConstant.Params.SUPPORT_CONTINUE_PAGE_STACK_KEY] = AppStorage.get('ifContinueRouterPage') as boolean;
@@ -585,9 +612,9 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
     }
     ```
 
-  * 获取迁移设置，以onCreate()生命周期为例，是否需要在onNewWant()中获取设置参考[对端恢复数据](#section12346113618453)。若在对端恢复时不需要按照源端页面栈进行恢复，需要恢复到指定页面，在本示例中恢复到Index，接入能力时按需恢复。
+  * 获取迁移设置，以onCreate()生命周期为例，是否需要在onNewWant()中获取设置参考[对端恢复数据](#对端恢复数据)。若在对端恢复时不需要按照源端页面栈进行恢复，需要恢复到指定页面，在本示例中恢复到Index，接入能力时按需恢复。
 
-    ```screen
+    ```TypeScript
     export default class EntryAbility extends UIAbility {
       // Indicates whether target side should restore Router page stack automatically.
       SUPPORT_CONTINUE_PAGE_STACK_KEY: boolean = true;
@@ -619,7 +646,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
     }
     ```
 
-    ```screen
+    ```TypeScript
     onWindowStageRestore(windowStage: window.WindowStage) {
       // If Router stack migration is disabled, force fallback landing page.
       if (!this.SUPPORT_CONTINUE_PAGE_STACK_KEY) {
@@ -640,7 +667,7 @@ onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void {
 
 示例：应用迁移设置迁移成功后不退出迁移源端应用
 
-```screen
+```TypeScript
 onContinue(wantParam: Record<string, Object>) {
   // ...
   // Export Router/source-exit switches for target-side behavior control.
@@ -664,8 +691,11 @@ onContinue(wantParam: Record<string, Object>) {
 在打开系统浏览器、已有内容的备忘录笔记界面或新开发的应用界面后，对端均未出现接续图标，可以按照以下步骤进行排查：
 
 1. 检查蓝牙是否已开启；
+
 2. 检查接续功能是否已开启：设置->多设备协同->接续；
+
 3. 检查是否已登录相同的华为账号；
+
 4. 通过命令行检查组网是否成功；
 
    ```screen
@@ -674,7 +704,7 @@ onContinue(wantParam: Record<string, Object>) {
 
    执行完成后，RemoteDeviceInfo中列出的设备即为已成功与当前设备组网的设备。如下图所示，该设备已与两台其他设备成功组网。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/5odqRRubSNeSGhRJY10FcA/zh-cn_image_0000002835548107.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=208F7A297A7CDC81C7E6ECC61808315035EEF3FDE5F8260BCAF6417090F243BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/_ateRdYmTBeRINCSdDLAbw/zh-cn_image_0000002838587015.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED239DEFF203854D1C2F3B451FE3E5EB4119821A65E14EEC16CF63DC0D0F2FD9)
 
 ### 1分钟以上无任何操作，图标将自动消失；再次操作应用时，图标将重新出现
 
@@ -697,6 +727,8 @@ onContinue(wantParam: Record<string, Object>) {
 仅当应用配置了continuable标签，并且处于获焦且可接续状态时，才会发送接续广播，使得对端显示接续图标。可以按照以下步骤排查：
 
 1. 确认两端均已安装应用；
+
 2. 检查应用是否已将continuable标签设置为true；
+
 3. 确认应用是否已调用setMissionContinueState()接口将自身的迁移状态设置为true。
 

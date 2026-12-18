@@ -6,7 +6,7 @@
 
   单元测试debug运行时卡住：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/IBZm20Y1Qjyx_3ITGl6hsg/zh-cn_image_0000002688438687.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2874786692B24B6A7EB09BF58BFB69274C5C4944E8798F8340C1614FCF913DD6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/IBZm20Y1Qjyx_3ITGl6hsg/zh-cn_image_0000002688438687.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=19F7425D8051C0EDC37CC11896040E0992A20928B4DBFD899B9B37D8A8D1EF0A "点击放大")
 * **问题二：**
 
   使用Instrument Test调用getContext()报错"Error in xxx, Parameter error. The context is invalid."。
@@ -41,7 +41,7 @@
 
   单击工具栏help->Show Log in Explorer，跳转到previewer.log所在路径，找到previewer.log并打开，发现报错提示"module name not exist"：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/THagsTg9RaiYabkHMJ6JrQ/zh-cn_image_0000002658559890.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB34E19819491043FD42C2FDC20A1AA56F9BCCBBC7AF55D1659DEE151840032 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/THagsTg9RaiYabkHMJ6JrQ/zh-cn_image_0000002658559890.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=79ACB268DA39A46B7EF30BC24ED0B51BC7DC9C9E3D4CD4CA2CD29FB39890534C "点击放大")
 
   即用户引用了不存在的模块，建议用户排查工程中引用的模块，把报错模块的编译产物删除，再重新编译。
 * **问题二解决方案：**
@@ -66,7 +66,7 @@
 
   方案一：在DevEco Studio中Run/Debug Configurations中修改用例执行超时配置参数，避免用例执行超时。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/7cZSPGQjT_6sh-kyh-Gi0A/zh-cn_image_0000002688559699.png?HW-CC-KV=V1&HW-CC-Date=20261216T093754Z&HW-CC-Expire=31536000000&HW-CC-Sign=53EF1768ADBD33D7CD05FDBC040B45967FAA6AAE34BD5E4F03CDFEFC98E91A1E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/7cZSPGQjT_6sh-kyh-Gi0A/zh-cn_image_0000002688559699.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BB690EEB801C80F592D7629D1D1E051FD2D049F05FD5499061434208C63E007 "点击放大")
 
   方案二：用例执行超时时长配置参考以下命令，timeout为测试用例执行的超时时间，正整数（单位ms），如不设置默认为5000ms：hdc shell aa test -b xxx -m xxx -s unittest OpenHarmonyTestRunner -s timeout 15000。
 

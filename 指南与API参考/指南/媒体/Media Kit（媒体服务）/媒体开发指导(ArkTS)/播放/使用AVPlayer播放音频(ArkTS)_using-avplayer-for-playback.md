@@ -8,7 +8,7 @@
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mz0pLqwKRteqBQzHIqu09g/zh-cn_image_0000002806145980.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF9CBA44F00458E5069945846429B6DA02B88B0A57379BE9C285AD81B225782)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/jegJxIzTTRedHGi326afHw/zh-cn_image_0000002838484451.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E4C5B59CE7C9E19D4B07B79D54C8590A942739E7939FC325996A57617507D6)
 
 状态的详细说明请参考[AVPlayerState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-t#avplayerstate9)。当播放处于prepared / playing / paused / completed状态时，播放引擎处于工作状态，这需要占用系统大量的运行内存。当客户端暂时不使用播放器时，调用reset()或release()回收内存资源，做好资源利用。
 
@@ -229,12 +229,13 @@
    let fdPath = 'fd://'; // 此处仅为示意，请替换为真实资源文件URL。
    let path : string = `${this.context?.filesDir}/${this.fileName}`; // 此处仅为示意，请替换为真实的应用沙箱文件路径。
    let file = await fs.open(path);
-   try {
-     fdPath = fdPath + file.fd;
-     this.avPlayer = await media.createAVPlayer();
-     this.avPlayer.url = fdPath;
-   } finally {
-     fs.closeSync(file);
+   if (this.avPlayer) {
+     try {
+       fdPath = fdPath + file.fd;
+       this.avPlayer.url = fdPath;
+     } finally {
+       fs.closeSync(file);
+     }
    }
    ```
 

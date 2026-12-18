@@ -8,7 +8,7 @@
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Fk1NOxsKQ-ifQl-FkopOgA/zh-cn_image_0000002834465733.png?HW-CC-KV=V1&HW-CC-Date=20261215T061719Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFA999F431C4F743606481088C0926EB591E1EAB83E562959D300A02C89112B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JcqDUdYfTtqiBIUEcFAYTA/zh-cn_image_0000002810524520.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=0693961215D1D17FF93CEEE9D385CD2BCC812C235B9857555D558213564B47D1)
 
 状态的详细说明请参考[AVRecorderState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-t#avrecorderstate9)。
 

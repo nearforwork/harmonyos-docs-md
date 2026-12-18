@@ -354,17 +354,17 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BmBehW-ZQ7Cu1raeSPd9Gg/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AE638124A6E5377E2F7086A945A081F6156E42C9C08CD15A3A79660FFB94796)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/VjRcKNH2SKOFrxxFrsUZdw/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A58E07FFFA709D8B18F2630C8E1CDFDEE08D058FB66EFF88AC45D06D8435EA9)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/Nit95IkWTXSB4qZXyJJ0dA/zh-cn_image_0000002807782932.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA36E825C2BCE1296BF30F779EBF4B115F8F1CC8AEB1F0AC548A66555BAE899)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/7JItUYj7Sc2h1MATzJs-Yg/zh-cn_image_0000002810551516.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D24E329C496B89C8B9E99E9984C1665F8DECFBEFBFCE8183F0AA1538AA244EE)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/M97eonxST4e1qBi_KXNVDQ/zh-cn_image_0000002835662933.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E0B8E53F351DF7865BE22835ABE6BC316AD6955CFBCFC4583409B7EEBD1EDF)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/hwwRT6OhRxa8ktOa6oH9JA/zh-cn_image_0000002810391506.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B231D3E9938873F41D9194B85F45B7518E6E19EC2A3B6BB038A48E5A7CBFDD39)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FjLGMWbvSHu31PTZjiPqTw/zh-cn_image_0000002835942935.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F00D3D0AAFCC4BEBA15989C8E02130C4A86D2BB28FA88953BBE0DC48461276D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/pXSAJyI7QDaS-tKjN95ntQ/zh-cn_image_0000002810391510.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66421B7C65A26D122067E619FFA26EE1759C44B0988DEA7DE721C7FCB956146)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/h1WKAPBKQ_e4thWHZm9r8Q/zh-cn_image_0000002807502942.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=97CAEE928490F0CFC0079C58924FCC8A445B3A8654F121EE1F497721F0C28C3E)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/nLPRGoywT_-BJsj9DVVM9w/zh-cn_image_0000002810391512.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E581B143648A5FE26523571C3330815C5B7F4C625AD31AB6500D597C61A04F4)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -537,7 +537,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WxdL7CKSRF6xo8oHdVp1bQ/zh-cn_image_0000002807782934.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D899D522C9E32F118352EDAD3409B9F5478166F82E1D08F01641F21CE2338D)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/Nuec72DATDOvaSYbNP9SPQ/zh-cn_image_0000002838551435.png?HW-CC-KV=V1&HW-CC-Date=20261218T073836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D35AE6077E4EF7CF54CEE001E25673B326EF854F85317955D9E904447ED05D3)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 

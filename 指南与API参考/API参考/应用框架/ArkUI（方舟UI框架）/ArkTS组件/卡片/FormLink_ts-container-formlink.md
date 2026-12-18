@@ -135,7 +135,7 @@ struct FormLinkDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/c8W9QzBET6aJLsY8VtsO2A/zh-cn_image_0000002806147658.png?HW-CC-KV=V1&HW-CC-Date=20261215T061801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6E41F291064B7B2EE09D7C6EAFA5CD0284F8708BA173271E0C58CB434EE8B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HoNG82jLQCKPUCuKQYfmlw/zh-cn_image_0000002838486115.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=9937E50F0BD4BFB01942D4EBB468210400D10273B0BE0FAB5718B2D76739C9EB)
 
 **待跳转应用 [module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#skills标签) uris 配置示例：**
 

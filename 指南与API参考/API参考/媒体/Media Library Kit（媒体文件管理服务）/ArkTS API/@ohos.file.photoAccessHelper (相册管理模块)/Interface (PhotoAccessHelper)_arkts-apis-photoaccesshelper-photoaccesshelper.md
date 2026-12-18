@@ -118,11 +118,11 @@ getAssets(options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 在API version 13及之前的版本，无相关权限返回错误码13900012；从API version 14开始，无相关权限返回错误码201。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------|
+|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |201|Permission denied. 适用版本：20+|
 |13900012|Permission denied. 适用版本：10-19|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|13900020|Invalid parameter. Possible causes: 1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. 2. The number of arguments is invalid. 3. The argument list is empty. 4. The object is not a valid instance. 5. PhotoAccessHelper object is not a valid instance obtained through the proper API. 6. The callback parameter type does not match, expected AsyncCallback. 7. Invalid fetchColumns: contains unknown column name.|
+|14000011|MediaLibrary inner fail. Possible causes: 1.The FetchOptions parameter is invalid, the predicates property is not a valid data predicates object. 2.The predicates in FetchOptions contain invalid content or operations, please check if the predicates are valid. 3.The fetchColumns in FetchOptions contain invalid column names, please refer to PhotoKeys for valid column names. 4.Database query failed, possible causes: (1)Database exception; (2)IPC timeout. Please retry and check logs. 5.Query returned an empty result set.|
 
 **示例：**
 
@@ -253,12 +253,12 @@ createAsset(photoType: PhotoType, extension: string, options: CreateOptions, cal
 在API version 13及之前的版本，无相关权限返回错误码13900012；从API version 14开始，无相关权限返回错误码201。
 
 |错误码ID|错误信息|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
 |201|Permission denied. 适用版本：11+|
 |13900012|Permission denied. 适用版本：10|
-|13900020|Invalid argument.|
-|14000011|System inner fail.|
+|13900020|Invalid parameter. Possible causes: 1. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. 2. The number of arguments is invalid. 3. The argument list is empty. 4. The object is not a valid instance. 5. PhotoAccessHelper object is not a valid instance obtained through the proper API. 6. The callback parameter type does not match, expected AsyncCallback. 7. Failed to get the photoType parameter, please check the parameter type. 8. The photoType parameter is not a valid number type. 9. Invalid file type, must be IMAGE or VIDEO. 10. Failed to parse the extension parameter, please check if it is a valid string. 11. Failed to get the options parameter type, please check if it is an object. 12. Failed to parse CreateOptions, please check the options parameter. 13. Server returned an invalid argument error. 14. Failed to get the photoType parameter.|
+|14000011|MediaLibrary inner fail. Possible causes: 1. The photoType parameter is not a valid PhotoType enum value, must be IMAGE or VIDEO. 2. The extension parameter is not a valid string, please check if it is a valid file extension. 3. The options parameter is invalid, please check if it is a valid CreateOptions object. 4. Failed to create the asset, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs.|
 
 **示例：**
 

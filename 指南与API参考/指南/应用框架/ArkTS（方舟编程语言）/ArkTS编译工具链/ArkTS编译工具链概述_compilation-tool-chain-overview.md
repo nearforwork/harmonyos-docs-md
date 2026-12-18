@@ -20,5 +20,5 @@ ArkTS编译工具链目前主要包含以下功能：
 
 ArkTS编译工具链参与构建HAP的流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/J8CKvqtdSTu6D0hz4ML2Hw/zh-cn_image_0000002834384255.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5733A6A13E3F960E636B4F1C8B335E219445D718AB4291AD4F013FFFA54D3DD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7aUGnIuMTCm3ONQr88jfdQ/zh-cn_image_0000002838482965.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=188771BD08A62A6AA5548968D3CC02C80085D945183762FEF39AA9BD789C1F43)
 

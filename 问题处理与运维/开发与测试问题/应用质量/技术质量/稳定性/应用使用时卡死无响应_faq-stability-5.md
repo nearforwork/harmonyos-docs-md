@@ -229,7 +229,7 @@
 
 3. 使用[HiSmartPerf](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/smartperf-tool-0000001873208929)工具抓取该过程的Trace信息，观察该操作的执行耗时。
 
-   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iESlxKpWQrG23BjGEOxQGQ/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261211T092734Z&HW-CC-Expire=31536000000&HW-CC-Sign=739E7B8A700E253336C53691BFBDE9D45E475724AF5378D833F865EE0D839786 "单击放大")
+   当前任务运行时间Duration已达到7s，长时间占用主线程。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/iESlxKpWQrG23BjGEOxQGQ/zh-cn_image_0000002658555527.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=12AFFEF31705BA8D68769BCB87323546040A28C21F1C0FA723E72FC64A3437D4 "单击放大")
 
 ### 场景七
 

@@ -75,7 +75,7 @@
 
 ### 开发步骤
 
-1. 参考[图片开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-source-c)创建OH_ImageSourceNative实例。
+1. 参考[使用Image_NativeModule完成图片解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-source-c)创建OH_ImageSourceNative实例。
 
 2. 设置desiredSize参数执行下采样解码。
 
@@ -125,7 +125,7 @@
 
 ### 开发步骤
 
-1. 参考[图片开发指导(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-source-c)创建OH_ImageSourceNative实例。
+1. 参考[使用Image_NativeModule完成图片解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-source-c)创建OH_ImageSourceNative实例。
 
 2. 同时设置cropRegion、desiredSize和cropAndScaleStrategy参数。
 
@@ -169,6 +169,6 @@
 
 ## 注意事项
 
-* 同时设置cropRegion和desiredSize时，建议设置cropAndScaleStrategy为IMAGE_CROP_AND_SCALE_STRATEGY_CROP_FIRST，以保证解码效果一致。
+* 同时设置cropRegion和desiredSize时，需要设置cropAndScaleStrategy参数，参数值推荐设置为IMAGE_CROP_AND_SCALE_STRATEGY_CROP_FIRST，以保证解码效果一致。
 * 对于原始像素内存超过2GB的图片，建议使用下采样解码避免内存溢出。
 

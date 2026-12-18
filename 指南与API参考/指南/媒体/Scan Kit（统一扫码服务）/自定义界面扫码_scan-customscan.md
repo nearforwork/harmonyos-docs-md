@@ -13,7 +13,7 @@
 
 扫码页面UX设计规范：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/4VUAkDUbTzWZBS3IrZyX5Q/zh-cn_image_0000002834465767.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=8376841D315F5ADA001BBA900ACD77DB88644C3464D2A7ED3A6A5ABFBD42BE27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LQASe6k0TJ6jUT-pZUR3qw/zh-cn_image_0000002810524554.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE325E7AC0F70E9A5291807DE5BDA5762BBC5F1230F1164A8C06518147DD983)
 > 说明
 >
 > YUV（相机预览流图像数据）适合于扫码和识物的综合识别场景，开发者需要自己控制相机流，普通扫码场景无需关注。
@@ -30,7 +30,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/C4f3eeqmT8yc4Bie1Ll4pg/zh-cn_image_0000002806146016.png?HW-CC-KV=V1&HW-CC-Date=20261215T061718Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38856444FBDD43B5D9202EBFC3809DA09A66475BB863C2E08AF281B177BC6F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/1FjiN6ivSmKYiK8nYnS5tw/zh-cn_image_0000002838484487.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23F118BF16A488B58EE1CD4477BADE39067BA0FD6D218AD0B600BA9420C9864)
 
 1. **发起请求：** 用户向开发者的应用发起扫码请求，应用拉起已定义好的扫码界面。
 

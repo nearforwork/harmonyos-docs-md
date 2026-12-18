@@ -26,7 +26,7 @@
 
   登录[开发者联盟网站](https://developer.huawei.com/consumer/cn/)，单击进入"HarmonyOS 开发者中心"。在应用服务中，单击Health Service Kit卡片申请Health Service Kit服务，同意协议后，进入数据权限申请页面，确保使用权限scopes已勾选申请，应用内使用申请权限对照[权限说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-permission-description)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/4VtgXDy1S5mmriZAgh9YCg/zh-cn_image_0000002661377573.png?HW-CC-KV=V1&HW-CC-Date=20261216T093750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D222E5B59203CA050B6F7F310C0E5FF5FA173872A63DE2DCE34F337A70B6AD5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/4VtgXDy1S5mmriZAgh9YCg/zh-cn_image_0000002661377573.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A8BA36FC63E673388120754E6B03B33A41267100BDF3D1452F52FF5275B7A2 "点击放大")
 
   更多错误码请参考[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-healthservice)。
 * 问题二：说明没有正确配置client_id，将client_id(xxxxxxx)配置到'\entry\src\main\module.json5'文件中再次尝试，参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-configuration-client-id)。

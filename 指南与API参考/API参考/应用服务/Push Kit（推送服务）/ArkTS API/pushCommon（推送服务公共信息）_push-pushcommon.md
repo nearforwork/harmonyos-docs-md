@@ -81,6 +81,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
   ```json5
   {
+      "callId": "18273**",
       "data": "extraData", // 详情参考VoIPCallPayload.extraData
       "header": {
           "token": "MA**"

@@ -30,7 +30,7 @@
 
 要评估应用在坚盾守护模式下的受影响程度及兼容性，可前往"设置 > 隐私和安全 > 坚盾守护模式"开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/QpsIDEHVQbeUGNx-YAaWsQ/zh-cn_image_0000002834385223.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D0D49A97F6BA48332441F7F9B4CDF984FC60B0756D7E29EDABFAC55557E0CC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XxxltwLURimidOLgzk3AEg/zh-cn_image_0000002810364010.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=715EFF26A912F8A03B216F52554831ADC5C901DFB216F1BDFA7A464CFEEDD6A8)
 > 说明
 >
 > * 如果需要评估调试版本（未上架应用市场）应用的兼容性，先开启开发者选项，然后开启坚盾守护模式。

@@ -76,5 +76,5 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Kjw-GTvkRluvaanhvwGZKg/zh-cn_image_0000002806144518.png?HW-CC-KV=V1&HW-CC-Date=20261215T061731Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADF78626407B758A52484AC6B20EABAB3979F46EE1C049D6261ECFF6C2F7D07A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/R3lkcAOsQoGpPhXaxKqF3g/zh-cn_image_0000002810523052.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E60D90E2FC51A3065E3CD3E310357E180151420B9F54915FCF1857D33FD8ADF)
 

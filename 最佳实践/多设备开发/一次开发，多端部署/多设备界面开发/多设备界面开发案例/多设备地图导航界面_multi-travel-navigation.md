@@ -2,7 +2,7 @@
 
 ## 概述
 
-本文从当前常见的多设备应用场景中，选取地图导航应用作为典型案例，详细介绍"一多"在实际开发中的应用。
+本文从当前常见的多设备应用场景中，选取地图导航应用作为典型案例，详细介绍"一次开发，多端部署"在实际开发中的应用。
 
 地图导航应用的核心，是实现地图画布、地点搜索、路线规划与导航状态这四大模块间的流畅切换与稳定协同。既要保障用户在不同设备上打开应用时，获得连续一致的搜索与导航体验，避免搜索面板遮挡地图Logo、定位按钮和路线信息，同时也要充分利用折叠屏、平板和电脑的大窗口能力，获得更好的视觉观感与交互体验。
 
@@ -12,30 +12,38 @@
 > 开发者在开发地图导航应用前，需要进行前置开发准备：
 >
 > * 申请位置权限，可参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)；
-> * 开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-config-agc)；
+>
+> * 开通地图服务，可参考Map Kit指南中的[开发准备](https://developer.huawei.ditamap)；
+>
 > * 若需体验实况窗功能，可参考Live View Kit（实况窗服务）中的[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-preparations)。
 >
 > 在阅读本文前，建议开发者先了解[ArkUI（方舟UI框架）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui)和[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)相关知识。
 
 下文将从UX设计、工程管理、页面开发三个角度，详细介绍地图导航应用在多设备开发中的最佳实践，为开发者提供可参考的落地思路。
 
-* [UX设计](#section73614881015)：介绍地图导航应用在不同设备上的交互逻辑和通用设计要点，可供同类地图导航应用开发者直接参考复用。
-* [工程管理](#section1220019261104)：推荐"一多"应用采用分层架构，通过清晰的目录结构组织地图容器、地点探索、实况窗和产品入口。
-* [移动端页面](#section141711741141)、[电脑端页面](#section65701625122313)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
+* [UX设计](#ux设计)：介绍地图导航应用在不同设备上的交互逻辑和通用设计要点，可供同类地图导航应用开发者直接参考复用。
+
+* [工程管理](#工程管理)：推荐"一多"应用采用分层架构，通过清晰的目录结构组织地图容器、地点探索、实况窗和产品入口。
+
+* [移动端页面](#移动端页面)、[电脑端页面](#电脑端页面)：按照实际应用开发流程，以页面为基本单元，分别讲解移动端、电脑端页面在窗口适配、页面开发、交互开发及功能开发等环节的设计思路与具体实现方法。
 
 ## UX设计
 
 出行导航类场景通常包含查询地点信息、路线建议、导航、打车等核心功能，用户可以通过悬浮面板体验到面板与底层地图间的交互，围绕此核心场景，此类应用有如下特点：
 
 * 手机使用底部半模态面板，其他设备上使用侧边半模态面板。
+
 * 面板支持多档位高度滑动调节。
+
 * 面板默认高度，需要依据屏幕尺寸的不同而有所区分，充分发挥屏幕尺寸优势。
+
 * 折叠屏&平板上侧边的半模态面板支持用户自行拖拽至左侧或右侧位置。
+
 * 建议折叠屏和平板等宽屏设备上，Tab放置在半模态面板内。
 
 地图导航应用的UX设计可参考[出行导航类](https://developer.huawei.com/consumer/cn/doc/design-guides/travel-and-navigation-0000001957391017)多设备响应式设计指南，设计参考图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/HgonliSlQieJVGAyXPdixw/zh-cn_image_0000002835547371.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=35552D3AEFE27DD5512F32EF53E5DEDDF8C3547ABF2544B5D9EF6D6568BEB0EA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/HtKUK5GSQDukjbtsvDNWcw/zh-cn_image_0000002838771781.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09CC8053493012D149A67B444AC0DE3A98028759244E023BFD801787B3AC637)
 
 ## 工程管理
 
@@ -55,8 +63,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * commons层：集中存放窗口管理、断点工具、定位状态、地图状态和公共常量等需要被不同页面依赖引用的内容，实现代码复用并减少冗余。
 
-
 * features层：地图容器、地点探索和实况窗能力相互独立，根据业务职责划分为三个业务模块：地图容器（mapcontainer）、地点探索（poiexplore）和实况窗（maplive）。
+
 * products层：多设备地图导航应用需要适配的设备包括直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板和电脑。由于电脑界面布局与其他设备有一定差异。因此单独创建"pc"的HAP包作为电脑设备应用入口；直板机、双折叠（Mate X系列）、三折叠、阔折叠、平板界面布局整体相似，部分差异可以通过"一多"的[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)进行适配，为此创建名为"default"的HAP包作为这些设备的应用入口。
 
 工程结构如下：
@@ -120,35 +128,37 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 ### 窗口适配
 
-* 窗口模式 多设备地图导航示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口模式
 
+  多设备地图导航示例，根据适配的设备，涉及全屏模式、分屏模式、悬浮窗模式、自由窗口模式，可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。其中分屏模式与悬浮窗通常无特殊设计，可通过系统方式进入。应用监听窗口尺寸变化，[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#通过断点刷新ui)，将自动适配全屏、分屏、悬浮窗、自由窗口模式下的布局。
+* 窗口方向
 
-* 窗口方向 通过设置[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置应用窗口方向，在地图导航应用中，[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)参数设置为FOLLOW_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#section714419371037)。
+  通过设置[setPreferredOrientation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setpreferredorientation9)设置应用窗口方向，在地图导航应用中，[Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-e#orientation9)参数设置为FOLLOW_DESKTOP，使应用跟随桌面的旋转策略。在该旋转策略下，在类直板机上推荐仅竖屏显示，在双折叠展开态、三折叠展开态、平板等大屏幕场景下推荐四方向旋转并受控制中心的旋转开关控制。具体说明可参考[为应用配置旋转策略](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-direction#为应用配置旋转策略)。
+* 窗口沉浸式
 
-
-* 窗口沉浸式 为了更好的视觉观感，地图导航应用通常将底部的地图画布设置为全局沉浸。根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
+  为了更好的视觉观感，地图导航应用通常将底部的地图画布设置为全局沉浸。根据UX设计，需要实现不同窗口模式（全屏、分屏、悬浮窗）下窗口的沉浸式，可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏、分屏和悬浮窗的沉浸式均可通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现，并进行动态安全区避让。
 
 ### 地图容器页
 
 地图容器页是地图导航应用的基础页面，负责承载地图画布、操作按钮和业务内容面板。多设备效果图如下：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
-|地图容器|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/7tKX8BWcQ565FliDTxN8tg/zh-cn_image_0000002807107664.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=900E538636F8F903CDE2E1BEABFA7ADD7712B19E476F9092797D196042F7B555 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/3Cba1jXYSH2pAP9pqzSF8w/zh-cn_image_0000002806947742.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A67B3137829D56910C103CB25489AF264E5C96C6EC0814ADFCBB81DEEA8F824 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/iK8nXIG0QuKbesoRaWDmmg/zh-cn_image_0000002835547327.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=88EAD1732E877B8B50D5C8E7D0A7AE29BDA2508D1B8E228B4F7F41FDF26B6C6B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/W5-fGBH0Q_WuIdDLFBiztA/zh-cn_image_0000002835547333.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD6BCD7446E8C7536035F542671DB8FE8E029B9F05F7609FB1602B67EA1BB7F "单击放大")|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|地图容器|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/NHf1G_rYQcmVu19xZjGDfA/zh-cn_image_0000002810491848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B5B9C1D77CDB6C0CBDBE7B6A55B100B71CBC55AC799913C871F3B23D1A352D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ASdMPkTVQcaSJRazwHyVGg/zh-cn_image_0000002810651842.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C31E3AA569E2BA91D798A1EE4046395EC7A9B1C1C389FC2FE0866A7162770E2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/yaQjiynLTfSfWKGh2AeLNg/zh-cn_image_0000002838651759.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFB6575CAC63A3E9CC313E0AB48BC551A260EB2002840CF4F319D81CD05A645)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/v-G-NZR0TO61SFLASXtaSQ/zh-cn_image_0000002838771783.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=12CB23A074E7A5F328E1EC3B8A48D66B8A932147AFA84B17F135ABFFF4212D31)|
 
 **界面开发**
 
 在移动端的地图容器页，信息面板覆盖在地图画布上，主要包含以下区域：
 
-|--------|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|地图画布|使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-kit-guide)的[MapComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-mapcomponent#mapcomponent)创建地图，并通过[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#mapcomponentcontroller)更新定位、标记和路线。|
+|:-------|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|1|地图画布|使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图，并通过[MapComponentController](https://developer.huawei.ditamap)更新定位、标记和路线。|
 |2|信息面板|自定义信息面板承载业务内容，使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件覆盖在地图上展示。|
 
 在不同设备形态下，可以将设备的窗口断点映射为地图面板不同布局，屏蔽业务对设备类型的直接感知。覆盖式布局再根据断点细分为底部面板、底部Mini面板和悬浮面板。
 
-|------------|-------------|----------|-------------------------------|
 |**设备或窗口场景**|**横向（/纵向）断点**|**内容面板形态**|**设计说明**|
+|:-----------|:------------|:---------|:------------------------------|
 |直板机、Pura X内屏|sm/lg|底部面板|三档高度，地图横向空间有限，面板从底部展开，保留地图主要信息。|
 |Pura X外屏|sm/md|底部Mini面板|两档高度，小方形屏需减少面板遮挡，优先展示核心信息。|
 |双折叠、三折叠、平板|md、lg、xl|悬浮面板|面板悬浮在地图侧边，可同时查看信息面板与地图点位。|
@@ -159,16 +169,16 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 * 面板档位/位置切换：底部面板支持上下拖动切换高度档位，悬浮面板除了支持高度档位切换外，还支持左右拖动切换吸附位置。面板交互完成后，地图容器根据面板高度、侧边位置和可见状态重新计算地图可视区域，使地图Logo、定位控件和路线内容避开面板区域。
 
-底部面板通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用Map Kit的MapComponentController.[setPadding()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#setpadding)更新地图可视区域。
+底部面板通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)监听上下拖动，悬浮面板通过PanGesture监听上下和左右拖动；面板高度或位置变化后，地图容器重新计算地图Padding，并调用MapComponentController的[setPadding()](https://developer.huawei.ditamap)更新地图可视区域。
 
 面板档位/位置切换示意图如下所示（以首页为例）：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
-|低档位|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/MtWbt63ZReSfS2Zg3EMWeA/zh-cn_image_0000002807107642.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE713FF347D9B808CE72D1A8725A47DBFE9803A94C2701DADE4761B68B98333D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/UE71iprTS-2ZZn2tuJWWgA/zh-cn_image_0000002835547387.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=90843DD4E65498EBF6C0044CE35AC77FCBD28BAD3FFF3728B10BECA1AC5D9EE3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KR4yZ09zQPW_Xu74MsBf0Q/zh-cn_image_0000002807107626.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4DCD494A26099428A84F5336AB808A671D0F6A6B94C38C8738DFD66666F861 "单击放大")|
-|中档位|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/r175UPEoSTWu8gu_rAZhkA/zh-cn_image_0000002835387383.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5993D7AEEA8F61B84CE8512A91EBA566E6865C485171096ECBDD6B92E7FDEBF "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/30fBqxmQRRaOljHsAft-7g/zh-cn_image_0000002807107656.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF65647DD50DF021C5D5E15D20331906F58A4F8DED51D879B9B3BD1F8FB257F8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wL6FMo8cTBGwcQzOUM_4Xw/zh-cn_image_0000002835387373.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5939218E64EC48628A6A1E73CFCF7274A1D0C610760ACBC18C2559A9D4D711D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/uFkHhtK6TLecxGUpQ-l1-w/zh-cn_image_0000002835547367.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A60A26B099FB7746B975DF378D53050B03C868A693A8A05D2B892CAE72BEEC2A "单击放大")|
-|高档位|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/xJF-ISM4QYmME83jr7JyPg/zh-cn_image_0000002835387403.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E09F4BDFF17DF3FB764D77B1AAEF60666188ECE741EFAD8BE5DF121A1A5D63F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/EbhDmzoBRx-tjSeX4Qai2w/zh-cn_image_0000002807107618.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD082B3A3117A839A19CAA68CA9EA8FF28B2DDB0DDC19942C371053B23BE7335 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/MzRnTtdQTzyNfSbHlvT-gw/zh-cn_image_0000002807107660.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8F5A8A258051208E1C2086AADA55A58AD528DFD1005FC7FF89F35C86CFC644 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4aAcg-ziT6eUsqyXxGUZHg/zh-cn_image_0000002807107608.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D86FCB2A1A3B34F7FA44FD21112571CCFD029E66A2E328FFE4122473F33C75D1 "单击放大")|
-|位置切换|/|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dAzqYjrrRHGPEU2hSIctRA/zh-cn_image_0000002807107662.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF14CA4EDC6FC27F1C52A4CBFF70EBFA405EBA663CFA52C5662FC1A8EF59D5E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/jytu1Ks0QCavaMqN5TA9Aw/zh-cn_image_0000002806947718.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6ECFD3168FCE80D40FC08AA1C81FC963D72E9D8771DE55BEE3F161535D4527 "单击放大")|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|低档位|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/plw_oK6MSdew1vW9kDREMQ/zh-cn_image_0000002810491850.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=268C37A29090763B83AAF5FF6AA3D16027B5547589E65BBE050AE72D3566A272)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/LSGW8DNhTnWwsH0yPittYg/zh-cn_image_0000002810651844.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E356D69626481EF10B538C089092D76783CE5C9728CC951502908E36F09F386C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uSpAFCspQEOkDdYoiv9Ecw/zh-cn_image_0000002838651761.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=180C25B371079AB50517EF7CE01E05FC391FE3CDD276D7983390259FCC6061E2)|
+|中档位|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/xl8r9DvnT4OQjNCyLiJiuA/zh-cn_image_0000002838771785.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B2AC27C1E656F2FD38FC25AC7AE052462AAAAFA2871F81D6BD051700A206C9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/o6oL3wJqQwGDgXd2kS6p4w/zh-cn_image_0000002810491852.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=981FBD93716D4AD3E7E3B81E0B40D43D530ECF43EC8A1F3452CE92DA2303B034)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/XObS_9COQma9AhKpTq5F0g/zh-cn_image_0000002810651846.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D01D44D0802E027C0A0756B83DD9210F4DE643F37B66F420A268DD05CF6E347)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/wJ9VEf0XTH2RJIR3N7p0kQ/zh-cn_image_0000002838651763.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=791EC3FDC33BAA3ED77651BBE60DA84808928877D6179D1C5EB4141895895765)|
+|高档位|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/610wFtN7R2W97kLdP8j4uQ/zh-cn_image_0000002838771787.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=123D38C59DCEEBD19C5D95E5E45741945582C0B040EC67A76FCD655AC8667912)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dvfRS-v9Rhq1jfDmVT7SUg/zh-cn_image_0000002810491854.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=75BA0B96905B876ACC1417472A62A2EC1A2A349DD876FBC30C85D12A46645125)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/aV1NrXLiRlaHlDMrqjXN1A/zh-cn_image_0000002810651848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BCFBD5FBC00980EEA6EDF005B7DBBCD1CB5CD9FF88F74E8A2330518FDEF33AB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cAe8QIKDS5-EAsCQbVawug/zh-cn_image_0000002838651765.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5784E4316FAF7D01B83AFEFF33A9F57ABABDF3F8253219FC85A13E0EEC07E7)|
+|位置切换|/|/|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/LPC80uALS92iwIixzBk47g/zh-cn_image_0000002838771789.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAF6DF1F19D63284707FCEB3522F88A3C208D0EBFC62B1E053693ABFEC8D354)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Gj6zkif8Rj2maIbpdJbHGQ/zh-cn_image_0000002810491856.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=284B6B867030A549FFC8EB1A6B13464BE7442D23B9093849BA7CFE8A2188BB99)|
 
 **功能开发**
 
@@ -176,23 +186,26 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地图容器页功能开发流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Nkc5C64aSwe36WDua9uypw/zh-cn_image_0000002835387419.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=804D577745BCE9A3927FBAA3BAA359A1BCFEC84598CEACF4833906409C3E0FF2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kZaTngrHSSW8xsBctXpNgA/zh-cn_image_0000002810651850.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC36285D1CAECE3EB7DE95666659C5A4725F5D81A4D5C8E3DA37CFCCB793FF2)
 
 地图容器页主要包含以下功能：
 
-* 创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-kit-guide)的[MapComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-mapcomponent#mapcomponent)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/map-map-mapcomponentcontroller#mapcomponentcontroller)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
-* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#setmylocation)设置当前位置，并在坐标转换后通过MapComponentController.[animateCamera()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#animatecamera)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
+* 创建地图组件：使用[Map Kit（地图服务）](https://developer.huawei.ditamap)的[MapComponent](https://developer.huawei.ditamap)创建地图实例，并通过回调获取[MapComponentController](https://developer.huawei.ditamap)，为后续定位、标记、路线绘制和地图避让提供控制入口。获取MapComponentController后，开启我的位置、复位按钮、实时路况和建筑物显示等地图基础能力；其中，复位按钮用于快速回到当前位置，底部面板场景下可隐藏缩放控件，避免控件与面板重叠。
+
+* 设置当前位置：定位成功后，地图容器通过MapComponentController.[setMyLocation()](https://developer.huawei.ditamap)设置当前位置，并在坐标转换后通过[animateCamera()](https://developer.huawei.ditamap)移动地图镜头，保证用户进入页面后能快速看到当前位置附近的地图内容。
+
 * 更新业务状态：业务页面更新当前地图状态、选中地点、搜索结果和路线数据，地图容器监听状态变化，并统一触发地图内容刷新。
+
 * 刷新地图内容：地图容器根据当前业务场景区分首页、搜索结果、地点详情和路线规划等场景。
 
 ### 首页
 
 首页是用户进入应用后的默认业务面板，主要承载搜索入口、常用出行功能、地点推荐和快捷操作。该页面的目标是让用户快速发起搜索或选择目的地，同时尽量不破坏地图浏览体验。多设备效果图如下：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |面板类型|底部Mini面板|底部面板|悬浮面板|悬浮面板|
-|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TuLcTd47Si-Ea6OIiGBSKA/zh-cn_image_0000002806947714.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=005CE2275EED648DF4C4BD7D20006780B90A2E34D186543A045029467FC11019 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/i6vVBQrQTqKNn97I5j7j-g/zh-cn_image_0000002806947700.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=734620004E7E6A08BE986BD8794B385FF399818A0F11A987F9C6FB018811E43A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/79EoVASiQbe_DA9y9XHXlg/zh-cn_image_0000002806947728.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EFE1CF511AE2B06CAE8E7B7A6AE91ECFB5BA3B69C1B2FFD976A1E8802751FA "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/bCTuxJBeRUKzZm3_-4yfuQ/zh-cn_image_0000002807107624.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=72293F1D877C09F470279C566850E348D1A87F632A8C4B48B2E7FE18A0495845 "单击放大")|
+|首页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mWPSwBpAQYGctlguIHNd_g/zh-cn_image_0000002838651767.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2647752F07AEB33FCBDE3993E52EF2764D68A8F7D982264201952DCD880D7F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/yKm5LFpCQHKpBOnZSy3h_w/zh-cn_image_0000002838771791.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A803619E1351ABD18B80DE0CCFC13C051F6C1253ABEF2FE8B34D106D65204FDD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zLWWTZDETCGVdREG61md2g/zh-cn_image_0000002810491858.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7484B35628FC4E97E27F48837A80EC8552641A262E1472C24541C72C1FD2FB6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/nOdPy7YIQQqdGNFxO9rjJg/zh-cn_image_0000002810651852.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=32E6C70D612A0C95D48E55B615537EDAC356AE46D4AE4540FF2B9BCE85BAFEDE)|
 
 **界面开发**
 
@@ -200,8 +213,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 首页主要包含以下区域：
 
-|--------|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|搜索入口|使用[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)组件实现搜索框，结合搜索图标、清除图标和提交事件完成地点搜索入口。|
 |2|出行功能区|使用网格容器[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)实现，展示出行功能入口，通过[columnsTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnstemplate)设置宫格列数。同时，根据面板的档位切换缩略展示或者全部展示。|
 |3|常用地点区|使用响应式组件Column组件实现，以卡片形式展示。|
@@ -212,35 +225,37 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 首页主要包含以下交互：
 
-* 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BNhj7Ct0SNCbsk_t0uhl4Q/zh-cn_image_0000002807107638.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=29CE475DCEA0E016041411BC09183D6D7784CC6C80DBADD201B40F8FD76C62CA "单击放大")
+* 搜索入口交互：用户点击搜索框时，通过点击事件触发回调自动将面板提升到高档位；以直板机为例，点击搜索框面板自动升高示意图如下：
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/o8I_zEGFSX-OqHU0cRnuBg/zh-cn_image_0000002838651769.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9807B6550AB70F049452C935E0664263159464C369B1DBEEF9FF9678B2D579)
 
 ### 地点搜索页
 
 地点搜索页用于承接用户输入关键字后的结果展示。地图导航应用中，搜索结果列表和地图标记须保持一致：列表展示的地点需要同步显示在地图上，用户选择列表项后，地图也应聚焦到对应位置。效果图如下所示：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |面板类型|底部Mini面板|底部面板|悬浮面板|悬浮面板|
-|默认面板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Cjx4RVFAQuiGgt-O9XgPOw/zh-cn_image_0000002806947724.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A92A17B4117CCC315416571862EBDDC6BFD5A89AB3F1762FAF02A64C4786ECE8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/BFUa7OW5RYWrr3OYQYp-1g/zh-cn_image_0000002806947750.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3DAF41153764159747671D4DCB122F701B068101702CF8B47861F845BA9C1A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MIhlgcT1R7q8wIlZzW2i9Q/zh-cn_image_0000002807107646.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8344EAC0BE4062E3620A33CEFF95BA00B0219077F60057FDD7BC5235FD2B3E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/HpGltwe3Rq-gKVrG_b4AXw/zh-cn_image_0000002835547331.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B47E7D66F2E0C02B5F946A165B5446DC60590782AF3126D0E12316F2D77E315 "单击放大")|
+|默认面板|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/unf29SvqR_SCAWxBiRZsBg/zh-cn_image_0000002838771793.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=55491206772AE80547515D4018540E8307245F168B595DEAE63B10BCB7C9AC04)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/dJ4xHNmgSyyTANdihq4s3A/zh-cn_image_0000002810491860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F41D8CCD17BB3DF53FCC3E4AE88661C7AFB9C8EDBC1548EEA5A6C282510AF96)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/P4mPJ_-MRNy8bAkT3vv4JQ/zh-cn_image_0000002810651854.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D642E04F4D25621E8FD87C92337A07D28F6D78ACAC34C60BF7A2E6253D7230)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/cOdZX6-DTESklo21TjSGrg/zh-cn_image_0000002838651771.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1708C3D63DEC80C9EF4F23C092A5102A50E649EC354B0ABCE98A81161E7B8ADB)|
 
 **界面开发**
 
 在底部面板场景中，搜索结果随面板档位展开：中档位下展示主要结果，高档位展示更完整的列表。在Mini面板场景中，结果信息应简化，避免类方屏上地图被过度遮挡。在悬浮面板场景中，搜索结果列表固定在地图侧边，用户可以同时查看列表和标记点。地点搜索页主要包含以下区域：
 
-|--------|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|搜索输入区|复用搜索栏中的[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)展示搜索词，并通过提交事件重新发起地点搜索。|
 |2|结果列表|使用List组件展示搜索结果，高档位中支持纵向滚动浏览。|
-|3|地图标记|使用MapComponentController.[addMarker()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addmarker)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-common#markeroptions)配置标记的图标、位置和标题。|
+|3|地图标记|使用MapComponentController.[addMarker()](https://developer.huawei.ditamap)添加搜索结果标记，并通过[MarkerOptions](https://developer.huawei.ditamap)配置标记的图标、位置和标题。|
 
 ### 地点详情页
 
 地点详情页连接地点搜索和路线规划，是用户确认目的地、查看地址信息并发起导航的中间页面。该页面应在有限空间中优先展示地点名称、地址和导航入口，在宽屏空间中补充更多详情信息。多设备效果图如下：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |面板类型|底部Mini面板|底部面板|悬浮面板|悬浮面板|
-|地点详情页（含长截图）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/xn2Ml2_vRDuCPLeeeV-NrQ/zh-cn_image_0000002835387405.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CD20670BD170D503D147098061B4A3092490672B7DD948DB371A070030040C6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/g3ymV_UESvyvCyC9Cem_Fw/zh-cn_image_0000002806947704.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=571E009D5DF1FD89AEA1EC9197D958256FA03635B8A5A4C187B8DBF7239D642D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/BNTv4omZQZeXIP8FewVbIw/zh-cn_image_0000002835387411.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EFEC850079C53443A9CC0E361328457C1A6E4F3C8597C025C59C3634B2EDA5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/B0jjvjA6RNGhotuZGpyM3g/zh-cn_image_0000002806947716.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD78D6170BB1D943D05B258DF406F6AF24D4A25A9F40CBB17D7E5F261E2A446E "单击放大")|
+|地点详情页（含长截图）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/sLcR3Br0T8K9Ey3P1MYsVA/zh-cn_image_0000002838771795.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=655B89191081D2C8239723A48FE4F34284B607C93227AE915791A87AB83EEB25)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FZqTOCifR-GHnGAVtm1IBw/zh-cn_image_0000002810491862.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7973F742E7C004367A22E360A47454C052FAC1CBD6A5630593FA2AAA8F1F3083)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MjGpsQl1RmucArvbMp9koQ/zh-cn_image_0000002810651856.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B090B6C4F1672C033326A01B5DF48A38730C6924D4EA32787D6859C5BC88782)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/w5RrLEQrRoWDX6S-3bM-eA/zh-cn_image_0000002838651775.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=743FFC446B7DAC57D7545B2FD5A7D66029555B1187433722ACA8E0F42D6F3518)|
 
 **界面开发**
 
@@ -248,8 +263,8 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 地点详情页主要包含以下区域：
 
-|--------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|地点基础信息区|将地点名称、营业状态、距离、地址、入口标签和地点图片组织在详情内容顶部，通过固定内边距、固定行高和[maxLines](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#maxlines)控制首屏信息密度，保证底部面板、悬浮面板和侧栏中都能优先展示核心地点信息。|
 |2|扩展内容区|将门票推荐、问答和推荐地点等内容放在同一个[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)容器中；当面板为高档位或电脑端侧栏时允许纵向滚动，非高档位时关闭内容滚动，将上下拖动优先交给面板档位切换。|
 |3|底部操作区|将收藏、分享、路线和导航操作固定在页面底部，详情内容区通过[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)占据剩余高度，底部操作区保持固定高度并结合安全区避让，保证关键操作始终可触达。|
@@ -258,10 +273,10 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页是地图导航应用的核心业务页面。用户选择目的地后，页面需要展示起终点、出行方式、路线方案列表，并在地图上同步绘制路线。该页面既要保障路线信息清晰，也要保留足够地图空间观察路线走向。多设备效果图如下：
 
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**横向（/纵向）断点**|**sm/md**|**sm/lg**|**md**|**lg、xl**|
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |面板类型|底部Mini面板|底部面板|悬浮面板|悬浮面板|
-|路线规划页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/2J746p2yTT2or6I8RRxErA/zh-cn_image_0000002835387367.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=789925CB521D79B2B6223F718CA8DA4A60A4956A8104D76AEF3C130CB2660EDE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/zXlHFLMDRkiD9uZB7Fidyw/zh-cn_image_0000002835547365.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D228DEB7ED6987D76C27AD8FCF93A218403D379793F1B509E5E333E88AF4C1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ehpVoYpASiKBrL7GCff4_w/zh-cn_image_0000002835547349.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=474B91F34A3DC0A923271DBA0C7127001F5D896B66439F334CE2B3A7B60DE3F5 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/_0xSnMPqQL-C-9Wkw61z3g/zh-cn_image_0000002835387399.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F2450CE08F7C6BF9D5E4427A2E57F55275AFDB6134D3C85710B7AD1FB8DFF17 "单击放大")|
+|路线规划页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/y36Z2_enRnCYQSxOXOiA7g/zh-cn_image_0000002838771797.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF33D29F32D233A587067FE59C9C25577595EDEFB7F47E002B62D8B9D0E8C129)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/maNZbB83Sa2DEC9IAvkDVw/zh-cn_image_0000002810491864.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA40C519A47BAC9488AAF34B2409A70852DFDB3117DCEED8D4EA49567A98CBEB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/dNi3RQEbSO-d68ZStW5bEw/zh-cn_image_0000002810651858.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=25A1161B3FE64F6A5F3D7A9B61EB457958D5041D0C4699B20A97A18C74F34391)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/UKTUaquhSimNXnulMr5-XA/zh-cn_image_0000002838651777.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3B252BBAE0B6C8D2294DDC6994248D50FDD37237C5BC7BDE3D1E406242A052)|
 
 **界面开发**
 
@@ -269,9 +284,9 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页的具体信息和实现方案如下表所示：
 
-|--------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|地图路线区|调用MapComponentController.[addPolyline()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addpolyline)绘制路线折线，并通过MapController.animateCamera()将地图镜头聚焦于路线图。|
+|:-------|:------|:---------------------------------------------------------------------------------------------------------------------------------------|
+|1|地图路线区|调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)绘制路线折线，并通过animateCamera()将地图镜头聚焦于路线图。|
 |2|起终点信息|使用[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)组件展示起点和终点，其中终点回显当前选中的地点名称。|
 |3|出行方式区|使用[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)容器横向展示出行方式入口，并通过选中态区分当前出行方式。|
 |4|路线方案列表|面板处于高档位时使用List组件纵向展示路线方案，面板处于中档位或Mini面板时使用横向卡片展示前3条路线。|
@@ -282,19 +297,21 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 路线规划页主要包含以下交互：
 
-* 返回地点详情：用户点击返回按钮时，页面通过按钮点击事件触发返回逻辑，调用路线清理回调并将地图状态恢复为地点详情状态，同时通过页面路由退栈NavPathStack.[pop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#pop11)返回上一页。路线清理后，地图侧重新展示当前地点标记，避免路线折线继续停留在详情场景中。
+* 返回地点详情：用户点击返回按钮时，页面通过按钮点击事件触发返回逻辑，调用路线清理回调并将地图状态恢复为地点详情状态，同时通过页面路由退栈[NavPathStack.pop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#pop11)返回上一页。路线清理后，地图侧重新展示当前地点标记，避免路线折线继续停留在详情场景中。
 
   以直板机为例，返回清除路线并恢复地点标记的示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/gmopVn-iTjGUA5yvXPSJdg/zh-cn_image_0000002835547361.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=03365D7482C0FA91117C72D07210E018915F6C25E3D7E2378549D4C11269BB1D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/gcc9e0qzSBqvYxuzasB6Pw/zh-cn_image_0000002838771799.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=571F8A235BABAC007E760D5C6289BE65E5658170EF0F94D0565D9A82E51F3B12)
 
 **功能开发**
 
 路线规划页主要负责路线请求、路线结果处理和地图路线同步：
 
-* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-functions#convertcoordinatesync)完成坐标系转换，再使用Map Kit的navi.[getDrivingRoutes()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-api#getdrivingroutes)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-api#drivingrouteparams)传入起点origins、终点destination等参数。
-* 路线结果处理：路线规划成功后，页面保存路径[RouteResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-api#routeresult).routes，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-api#routeroad)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
-* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将RouteRoad传递给地图容器。地图容器将[RouteRoad](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-navi-api#routeroad).polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addpolyline)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-common#mappolylineoptions)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-functions#newlatlngbounds)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#animatecamera)将路线完整展示在当前地图可视区域内。
+* 路线请求：页面进入时将地图状态切换为路线规划状态，并清理旧路线；随后优先使用当前定位作为起点，如果当前定位尚未就绪，则等待定位结果。起点坐标会通过map.[convertCoordinateSync()](https://developer.huawei.ditamap)完成坐标系转换，再使用Map Kit的[getDrivingRoutes()](https://developer.huawei.ditamap)发起驾车路线规划，通过[DrivingRouteParams](https://developer.huawei.ditamap)传入起点origins、终点destination等参数。
+
+* 路线结果处理：路线规划成功后，页面保存路径[RouteResult.routes](https://developer.huawei.ditamap)，并从首条路线的信息steps中提取[RouteRoad](https://developer.huawei.ditamap)数据，用于地图侧绘制路线；同时通过路线步骤中的duration和distance汇总总耗时与总距离，并在路线列表中展示不同路线方案。
+
+* 路线地图同步：路线道路数据准备完成后，页面通过路线就绪回调将[RouteRoad](https://developer.huawei.ditamap).polyline传递给地图容器。地图容器将RouteRoad.polyline转换为路线点位集合，调用MapComponentController.[addPolyline()](https://developer.huawei.ditamap)接口绘制路线折线，并通过[MapPolylineOptions](https://developer.huawei.ditamap)配置折线样式和箭头纹理；随后根据路线点位计算东北角和西南角边界，传入map.[newLatLngBounds()](https://developer.huawei.ditamap)生成镜头更新对象，并调用MapComponentController.[animateCamera()](https://developer.huawei.ditamap)将路线完整展示在当前地图可视区域内。
 
 ### 实况窗
 
@@ -307,14 +324,14 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 实况窗页支持卡片和胶囊两种形态，卡片形态的实况窗展示在通知中心，状态栏的实况窗表现为胶囊形态。点击实况胶囊后，可展示实况卡片。在直板机和折叠屏上，可以进行以下设计：
 
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |场景|实况卡片|实况胶囊|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/vLXYfVIBTFmwGshlXYnR3Q/zh-cn_image_0000002806947706.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DA0DD166F6239AD816EE15F3BF4201EA3C890A33A8983538253CC9FF3208B2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/u9ebEmYURziD3A-fMIrDUw/zh-cn_image_0000002835547381.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6EF6598A019DE7C9CE8F3B9279B69D4BF767CE2E73759F299773C2DA6817BD4 "单击放大")|
+|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/m3IZw9yeSzus8rzuABJ7xA/zh-cn_image_0000002810491866.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B9050DCB71B3E6FBCD59DE977BFFA2FA021453B47C60D3AC4B83CB19B0EC5D6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fWoNv_5JQm6a0tozzDMyQQ/zh-cn_image_0000002810651860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08E8119A98DA7258F62F91A7C7E3A1C2723B5C115219D5667040C86E794B3EF4)|
 
 实况窗各场景的具体信息和实现方案如下表所示：
 
-|----|----|---------------------------------------------------------------------------------------------------------------------------------------------------|
 |区域编号|简介|实现方案|
+|:---|:---|:--------------------------------------------------------------------------------------------------------------------------------------------------|
 |1|卡片形态|实况窗默认支持多端效果，本应用实现效果为[导航模板](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/liveview-create-locally#导航模板)，实况窗拉起时展示在通知中心，点击实况胶囊后展示在状态栏。|
 |2|胶囊形态|实况胶囊默认支持多端效果，本应用实现效果为文本胶囊[TextCapsule](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#textcapsule)。|
 
@@ -324,27 +341,30 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 ### 窗口适配
 
-* 窗口模式 地图导航应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内使用响应式组件，即可根据窗口大小，自动适配全屏和自由窗口模式下的布局
+* 窗口模式
 
-* 窗口沉浸式 据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过window.[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过向[window.setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)传入false隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
+  地图导航应用在电脑端上支持全屏和自由窗口两种模式，具体实现可参考[窗口模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode)。应用内使用响应式组件，即可根据窗口大小，自动适配全屏和自由窗口模式下的布局
+* 窗口沉浸式
+
+  据UX设计规范，需要实现全屏和自由窗口下的沉浸式效果，具体实现可参考[窗口沉浸式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive)。全屏模式下，通过[setWindowLayoutFullscreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现沉浸式。自由窗口模式下，通过设置[setWindowDecorVisible()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowdecorvisible11)为false隐藏标题栏，仅保留右上角三键，使页面内容延伸至标题栏区域，实现沉浸式显示效果。
 
 ### 地图容器页
 
 电脑端地图容器页与移动端功能一致，信息面板固定在侧边栏，面板右侧承载地图画布和电脑端装饰工具栏。效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Hl1NtMZMSZShB2ABG047zQ/zh-cn_image_0000002806947746.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B16E5A1E558FC3611ADDE2CCE0DFB32AA2A5C0DD0F23E411F63A811F200E763 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FumRYQfJQsW0ene_dGoWQw/zh-cn_image_0000002838651779.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A392AB464E8756BDEDC758B3276A30B47F0A3B2A69E2454BC71B5CB281E95658)
 
 **界面开发**
 
 电脑端地图容器页使用嵌入式布局组织侧边栏、地图画布和工具栏，主要包含以下区域：
 
-|--------|------|------------------------------------------------------------------------------------------------------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
+|:-------|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------|
 |1|固定侧栏|使用[SideBarContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer)容器固定侧边栏宽度，容器内部复用信息面板承载业务页面。|
-|2|地图画布|同[地图容器页](#section1728173982316)地图画布区域的布局实现方案一致。|
+|2|地图画布|同[地图容器页](#地图容器页-1)地图画布区域的布局实现方案一致。|
 |3|地图操作区|使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件，在地图主区域叠加工具栏区域。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/hJytAtjAQV63h_pfzit35A/zh-cn_image_0000002835387413.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=25775ADA744D656B919FCCB14DB74989205E88F04D76EE3117D31D20A07340A7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/t3PswLyhRMe2RyHVCIIjHA/zh-cn_image_0000002838771801.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E1840FDDB1C67E6600FE9F4C214438FA39D4F338D5974923EE62C49D74BCBA)
 
 ### 首页
 
@@ -354,58 +374,58 @@ HarmonyOS的分层架构主要包括三个层次：产品定制层、基础特�
 
 电脑端首页固定展示在侧栏中，主要包含以下区域：
 
-|--------|------|-----------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|搜索入口|同移动端[首页](#section1813183410226)的布局实现方案一致。|
-|2|出行功能区|同移动端[首页](#section1813183410226)的布局实现方案一致。|
-|3、4|地点推荐区|同移动端[首页](#section1813183410226)的布局实现方案一致。|
+|:-------|:-----|:----------------------|
+|1|搜索入口|同移动端[首页](#首页)的布局实现方案一致。|
+|2|出行功能区|同移动端[首页](#首页)的布局实现方案一致。|
+|3、4|地点推荐区|同移动端[首页](#首页)的布局实现方案一致。|
 
 ### 地点搜索页
 
 电脑端地点搜索页在侧栏中展示搜索结果列表，在地图主区域同步展示搜索结果标记。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9HPoMrGxT9mk-32YaJb_Vg/zh-cn_image_0000002806947720.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=416FEB133A3AF49453710D6AEDC0AEC7EEA09295BCA832E868EB587218D3117E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/g10sRDmSQz6g5FFdjVbaeg/zh-cn_image_0000002810491868.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2CB9FB8308815E7B243B595B29240E64A8437ADB665C76DF6FB4AAD81A42BE)
 
 **界面开发**
 
-|--------|------|---------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|搜索输入区|同移动端[地点搜索页](#section12545345162216)的布局实现方案一致。|
-|2|结果列表|同移动端[地点搜索页](#section12545345162216)的布局实现方案一致。|
-|3|地图标记|同移动端[地点搜索页](#section12545345162216)的布局实现方案一致。|
+|:-------|:-----|:----------------------------|
+|1|搜索输入区|同移动端[地点搜索页](#地点搜索页)的布局实现方案一致。|
+|2|结果列表|同移动端[地点搜索页](#地点搜索页)的布局实现方案一致。|
+|3|地图标记|同移动端[地点搜索页](#地点搜索页)的布局实现方案一致。|
 
 ### 地点详情页
 
 电脑端地点详情页固定在侧栏中，用户可以在确认地点信息的同时查看地图中的目的地位置。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Ef4Uk1LwTSaS4Zs5XLBjvQ/zh-cn_image_0000002835387387.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0299C1FAE921C96FF2E76DDA876412F759758F1DF3BBE9A6BFBE8ACC929C2BF "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/dQktF1L-TZG33fuq695K6g/zh-cn_image_0000002810651862.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=230871BDCA9A2982ED7DC123460A26EF6BD73CCDCA5374EB09F9A6FCF56DB1A7)
 
 **界面开发**
 
 电脑端地点详情页主要包含以下区域：
 
-|--------|-------|--------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|地点基础信息区|同移动端[地点详情页](#section6685652152210)的布局实现方案一致。|
-|2|扩展内容区|同移动端[地点详情页](#section6685652152210)的布局实现方案一致。|
-|3|底部操作区|同移动端[地点详情页](#section6685652152210)的布局实现方案一致。|
+|:-------|:------|:----------------------------|
+|1|地点基础信息区|同移动端[地点详情页](#地点详情页)的布局实现方案一致。|
+|2|扩展内容区|同移动端[地点详情页](#地点详情页)的布局实现方案一致。|
+|3|底部操作区|同移动端[地点详情页](#地点详情页)的布局实现方案一致。|
 
 ### 路线规划页
 
 电脑端路线规划页在侧栏中展示起终点和路线方案，在地图主区域展示完整路线走向。运行效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/r0U8rHQWSLOCHM-MC7VyDQ/zh-cn_image_0000002807107610.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0AC2C48198AEF33D5D68FF6EDC2083C0C01FB73C0A8016F7988E7413BE9383 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/EpPxmzvrQiiR1O7_QRt3Fg/zh-cn_image_0000002838651781.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=706709ABAA1B5CD2B96065B608255B335B3E6BC8242A6F6CF966E65AC0AB87EC)
 
 **界面开发**
 
 电脑端路线规划页主要包含以下区域：
 
-|--------|------|---------------------------------------------------|
 |**区域编号**|**简介**|**实现方案**|
-|1|起终点信息|除返回按钮的位置，同移动端[路线规划页](#section35318452315)的布局实现方案一致。|
-|2|出行方式区|除返回按钮的位置，同移动端[路线规划页](#section35318452315)的布局实现方案一致。|
+|:-------|:-----|:-------------------------------------|
+|1|起终点信息|除返回按钮的位置，同移动端[路线规划页](#路线规划页)的布局实现方案一致。|
+|2|出行方式区|除返回按钮的位置，同移动端[路线规划页](#路线规划页)的布局实现方案一致。|
 |3|路线方案列表|使用纵向List列表展示路线方案，展示路线策略、总距离和总耗时。|
-|4|地图路线区|同移动端[路线规划页](#section35318452315)的布局实现方案一致。|
+|4|地图路线区|同移动端[路线规划页](#路线规划页)的布局实现方案一致。|
 
 ## 示例代码
 

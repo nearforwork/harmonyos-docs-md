@@ -12,7 +12,7 @@
 
 **图1** 用户首选项运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/N8R2KCx6RZeWL_Kha_RRmw/zh-cn_image_0000002805984530.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=2405DE1B63725D94C1EB4E2971A29397C4CC8B6BA481D97C133223CEE6AC5FBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/1AGFQshjRFyZ6LqV5CIxJg/zh-cn_image_0000002810363004.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F22FEBD9036015E8A4908F19B0D02C226D205E6E4289912FA47EB891FB7A5D)
 
 ## 存储模式说明
 
@@ -92,8 +92,6 @@ GSKV是从API version 18起提供的一种存储模式，数据以二进制的�
 
 3. 获取Preferences实例。
 
-   针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
-
    context的定义如下：
 
    ```TypeScript
@@ -103,37 +101,15 @@ GSKV是从API version 18起提供的一种存储模式，数据以二进制的�
    针对默认的XML存储模式，使用getPreferencesSync()方法获取Preferences实例。
 
    ```TypeScript
-   import { UIAbility } from '@kit.AbilityKit';
-   import { BusinessError } from '@kit.BasicServicesKit';
-   import { window } from '@kit.ArkUI';
-
-   let dataPreferences: preferences.Preferences | null = null;
-
-   class EntryAbility extends UIAbility {
-     onWindowStageCreate(windowStage: window.WindowStage) {
-       let options: preferences.Options = { name: 'myStore' };
-       dataPreferences = preferences.getPreferencesSync(context, options);
-     }
-   }
+   let options: preferences.Options = { name: 'myStore' };
+   dataPreferences = preferences.getPreferencesSync(context, options);
    ```
-
-   针对GSKV存储模式，使用getPreferencesSync()方法获取Preferences实例。
 
    若希望使用GSKV存储模式且当前平台支持该模式，可以通过以下方式获取GSKV存储模式的Preferences实例。需要注意的是，当选择某一存储模式后，不允许再对存储模式进行切换。
 
    ```TypeScript
-   import { UIAbility } from '@kit.AbilityKit';
-   import { BusinessError } from '@kit.BasicServicesKit';
-   import { window } from '@kit.ArkUI';
-
-   let dataPreferences: preferences.Preferences | null = null;
-
-   class EntryAbility extends UIAbility {
-     onWindowStageCreate(windowStage: window.WindowStage) {
-       let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
-       dataPreferences = preferences.getPreferencesSync(context, options);
-     }
-   }
+   let options: preferences.Options = { name: 'myStore', storageType: preferences.StorageType.GSKV };
+   dataPreferences = preferences.getPreferencesSync(context, options);
    ```
 
 4. 写入数据。

@@ -8,7 +8,7 @@
 
 图1 效果示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/JdtLSHpkTvCQc1M--LTo_g/zh-cn_image_0000002834384199.jpeg?HW-CC-KV=V1&HW-CC-Date=20261215T061729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E8E6531E094B5F95A826C8314D2DAC30608B02B056AECB53895E0D1A2EA9A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/tIAKOKuITbqDGS2K8l6N5Q/zh-cn_image_0000002838482909.jpeg?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=95EB9778B59F1BE312AA10B57B477DDB1B70C2463B25DD25D7ED713C8A492612)
 
 ## 接口关键参数说明
 

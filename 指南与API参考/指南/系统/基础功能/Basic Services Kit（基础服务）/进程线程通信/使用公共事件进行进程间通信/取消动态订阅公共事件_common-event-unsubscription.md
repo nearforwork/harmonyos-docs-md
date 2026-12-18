@@ -24,7 +24,7 @@
 
 2. 根据[动态订阅公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-subscription)章节的步骤来订阅某个事件。
 
-3. 调用CommonEvent中的[unsubscribe()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagerunsubscribe)方法取消订阅某事件。
+3. 调用CommonEventManager中的[unsubscribe()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagerunsubscribe)方法取消订阅某事件。
 
    ```TypeScript
    // subscriberCustom为订阅事件时创建的订阅者对象

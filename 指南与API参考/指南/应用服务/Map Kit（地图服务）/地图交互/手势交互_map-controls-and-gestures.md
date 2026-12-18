@@ -6,7 +6,7 @@
 
 Map Kit提供了多种手势供用户与地图之间进行交互。如缩放：双指捏合操作以放大或缩小地图；滚动：单指拖动以平移地图视图；旋转：双指旋转操作以改变地图方向；倾斜：双指上下滑动以调整地图视角。这些手势默认开启，如果想要关闭某些手势，可以通过[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类提供的接口来控制手势的开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yl1fu8uKRwOSdV__xqGzBA/zh-cn_image_0000002806146468.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=51ADD5F8F775ED7FE3E967CA3D73A971089E54658E1F7ADAB078711944CC9F2E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6EM_HjxzSZumgiRk5W2MTA/zh-cn_image_0000002838484935.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A49ADB72FFFE04F437C51E142CFF68DFB84C3FCE78FC68794D71E0377D62CC "单击放大")
 
 ## 接口说明
 

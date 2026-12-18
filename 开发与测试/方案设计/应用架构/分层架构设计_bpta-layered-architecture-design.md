@@ -10,7 +10,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图1** 分层架构逻辑模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/8dFREgeKQx-z4tDCvDRypw/zh-cn_image_0000002835449705.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=97F21BD28A2997B32E8D84C796578BBCC42F1086CBED396D6F1D1B2B10A85BA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Qqjxgf06Qe-unzj4-9n6Xw/zh-cn_image_0000002810391818.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AAC42FF21E496548B9E36E0F8F212AB4BFE02DA9D5A503381F6EB6B86842875)
 
 * **产品定制层**
 
@@ -42,7 +42,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图2** 分层架构开发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/jq9UsC4KR2uv-AAP2bu-oA/zh-cn_image_0000002807329970.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C465691983B80A48344D83B6713A0FCB252990C32696169ACC9BBF63B8A3E45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WKz5uQ5kSpmj-J3dx5rUxA/zh-cn_image_0000002810551830.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55CF2F64AD49EDEC39FC1320A406A0321CBE4E864FFF2573271116880FEBC84)
 
 * **产品定制层**
 
@@ -63,7 +63,7 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 **图3** 分层架构部署模型（不同设备的定制）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QNtnpmbyTBeVPBfD99eH2g/zh-cn_image_0000002807170024.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE91BB66F129911C819022484AF007811FB249FEED63C8F4F8C62E57C08C87D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BYboWrVFQhOAOp8hZG5UrA/zh-cn_image_0000002838551745.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0614E054E0130CB8A37C6B00E04AA9E3E485E472EEB112EF7C550551E9F75A75)
 
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
 > 说明

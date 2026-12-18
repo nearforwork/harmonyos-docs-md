@@ -40,7 +40,7 @@
 
 ## 窗口截图
 
-窗口截图主要提供单窗口截图、多窗口截图。通过对应监听能力可以在窗口截图时，接收到截图监听回调。
+窗口截图主要提供单窗口截图、多窗口截图。通过[on('screenshot')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onscreenshot9)接口能力可以在窗口截图时，接收到截图监听回调。
 
 ### 单窗口截图
 

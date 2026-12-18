@@ -60,7 +60,7 @@ LRUCache通过LinkedHashMap来实现LRU。LinkedHashMap继承于HashMap，HashMa
 
 **图1** LRUCache的LinkedHashMap数据结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/dMi-Vv3tRIGt4bm2frSh2w/zh-cn_image_0000002835942527.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE12DF96D269BBEAA669A347FEA5D919738D88CBFFA2C4C1774BD3EE9C99FEF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/kUfaNqemQquTCh4fBoTvbg/zh-cn_image_0000002838671329.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A4A3C31E0A92D77A78C545C39FB93B219BB7A10C829228E1176BA182AAFF96)
 
 LruCache中将LinkedHashMap的顺序设置为LRU顺序，链表头部的对象为近期最少用到的对象。常用的方法及其说明如下所示：
 
@@ -411,13 +411,13 @@ struct Index {
 
 **图2** Purgeable内存访问流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fcgX34uDTf-UuDBsWhtxZg/zh-cn_image_0000002807502534.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F859F30D120FB9594A98939089CC3BD1B84A3FE0E97A6AFBF1AF00101F3947)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Y5Ppw8V8R8KSwK8sXei_Sw/zh-cn_image_0000002838551319.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27779C224C3736DEA633DA8AFAC1D3010CA926428475B10A66068BE6023E782)
 
 Purgeable内存回收流程图如下所示。当引用计数为0时，丢弃Purgeable内存中的数据，并标记为已回收。
 
 **图3** Purgeable内存回收流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/arVTGEGhTXCcr8asKo_Wjg/zh-cn_image_0000002807782526.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F4125259C96F4312118F323D2D133F938E69A62F755A6955799E7078C5D8F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5RQr18PrSUicMFNQ2UGznA/zh-cn_image_0000002810551394.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4A1B76CBFF88581B530B29CDCD237BA209C02C61F6CB513A76FBAFC05C6A43)
 
 ### 参考案例
 
@@ -529,7 +529,7 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 
 一张全屏的图片，不同分辨率的内存占用大小如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/4rYhchSwQM2gGYM-f8WZCA/zh-cn_image_0000002835662527.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9F290F3478B82663580547FD93DAD1DDFDA112D6A1FB5106B3DBA736A26E8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/5Oa_YfQYSaqG1XC-amwZiQ/zh-cn_image_0000002810551392.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82024711ABBBC5AA9C630877D6BBD9CDED0C9692CE49F077271164F10F720DED)
 
 由上图可以看出，对于页面多、图片多、效果丰富的资源密集型应用，内存容易达到较高水平。当应用的内存占用超过系统设定的阈值（例如4GB，不同系统的阈值可能不同）时，系统可能会认为应用存在严重的内存问题，并可能强制终止该应用进程，以保证设备系统的稳定性和性能。为了避免应用被系统终止，开发者可以考虑以下两点：
 
@@ -555,7 +555,7 @@ Column() {
 
 组件实际需要的尺寸为500*500，所需内存约为1M。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/puYITgEHQSCFgLqihPkL_A/zh-cn_image_0000002835942529.png?HW-CC-KV=V1&HW-CC-Date=20261215T110836Z&HW-CC-Expire=31536000000&HW-CC-Sign=551DE500CC835EC4BA585ADA48299544BA77FFCA8FF9F6D224DC436C87D765B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BhaTz1lfSgCpWWmtaGIYHg/zh-cn_image_0000002810391388.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8EA68CBB694E4EE8E90AEC8E12CE01A84590F6496E642123E2A6BDA87F2267C)
 
 当图片尺寸超过控件显示区域时，图片会被裁剪或缩放。频繁的裁剪和缩放不仅会降低视图效果，还会浪费内存，增加功耗。为了节省内存，开发者可以手动调整源文件的尺寸，使其与组件大小一致。这样可以避免不必要的内存浪费，并提高应用程序的性能和效率。开发者可以使用图像处理工具来调整图像尺寸，进一步节省内存空间。
 

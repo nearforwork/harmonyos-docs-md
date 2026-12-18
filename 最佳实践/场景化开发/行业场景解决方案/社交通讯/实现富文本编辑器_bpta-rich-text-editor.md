@@ -6,19 +6,21 @@
 
 本文旨在探讨如何使用[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件，在内容发布场景中实现自定义表情、@好友、添加话题等功能，并提供示例代码详细拆解细节逻辑，如@好友如何被视为一个整体，编辑器中内容如何获取并归一化处理等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/6NMpPQTNQda-YcuhbaJ-yw/zh-cn_image_0000002835546969.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=75741944186399F37DCB9154BE37428681748C99B42C6CA7A08D506DD4A85568 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/qqwEwi7aT_im6BVokPSOrg/zh-cn_image_0000002811006834.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2400FD8623BD90564BEEA99409BF4E39AA40F5E9A442B3607060A50846913D44)
 
 ## 实现原理
 
 ### RichEditor组件内容管理方式选型
 
-[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorstyledstringoptions12))接口创建基于[属性字符串（StyledString/MutableStyledString）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-styled-string)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
+[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件提供两套内容管理接口，方式一使用RichEditor(options: [RichEditorStyledStringOptions)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-components-richeditor#richeditorstyledstringoptions12)接口创建基于[属性字符串（StyledString/MutableStyledString）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-styled-string)进行内容管理的组件，方式二使用RichEditor(value: [RichEditorOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditoroptions))接口创建基于Span进行内容管理的组件。在本文内容发布场景中需要频繁进行输入文字、添加表情、@好友、删除等操作，且无需复杂的样式操作，选择使用方式二基于Span进行内容管理更为合适。
 
 * 方式一：基于属性字符串管理
+
   * 进行内容样式更新，更加灵活便捷。
   * 序列化困难，需手动提取属性存储，增加持久化逻辑复杂度。
   * 动态内容维护成本高，不适合频繁增删操作。
 * 方式二：基于Span管理
+
   * 使用便捷，通过直接操作独立的Span来动态构建和修改内容。
   * 支持增量式操作，适合需要频繁交互、动态修改（如插入表情、@好友）的场景。
 
@@ -27,12 +29,14 @@
 编辑区域支持输入文字、表情、@好友等内容。
 
 * 使用系统键盘可输入文字，通过[setTypingStyle()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#settypingstyle11)方法可以设置默认的文本样式。
+
 * 添加自定义表情图片可使用[addImageSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addimagespan)方法实现。
+
 * @好友可使用[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addtextspan)和[addBuilderSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addbuilderspan11)两种方法实现。
 
-  通过如下对比分析可知，使用addBuilderSpan()方法实现更为便捷，但是无法规避折行问题，具体实现可参考[编辑区功能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-comment-reply-pop-up-window#section1318482323916)。本文使用addTextSpan()方法实现，提供@好友等自定义内容需要折行显示的开发指导。
+  通过如下对比分析可知，使用addBuilderSpan()方法实现更为便捷，但是无法规避折行问题，具体实现可参考[编辑区功能](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-comment-reply-pop-up-window#编辑区功能)。本文使用addTextSpan()方法实现，提供@好友等自定义内容需要折行显示的开发指导。
 
-  |  |使用addBuilderSpan()方法|使用addTextSpan()方法|
+  | |使用addBuilderSpan()方法|使用addTextSpan()方法|
   |:------|:-------------------------------------------------|:-------------------------|
   |内容长度|默认作为一个整体，长度视为一个文字|以文本形式添加，长度为文本长度|
   |光标与删除逻辑|默认作为一个整体，无需额外处理|需手动处理光标变化、删除规则|
@@ -49,7 +53,7 @@
 
 需要定义一个数据结构能将自定义的textSpan维护起来，value用于存储显示的文字内容，spanRange记录内容在编辑区的起始位置和结束位置，以便查找，type用于区分不同类型（例如是@好友还是添加的话题）。data用于携带结构化数据，如好友id、头像等。
 
-```typescript
+```TypeScript
 interface TextSpan {
   value: string;
   spanRange: [number, number];
@@ -60,7 +64,7 @@ interface TextSpan {
 
 通过维护一个textSpans数组记录所有自定义的textSpan，涉及编辑区域添加或删除内容的操作都需要去更新当前光标后所有textSpan的位置信息（spanRange字段）。
 
-```typescript
+```TypeScript
 private textSpans: TextSpan[] = [];
 // ...
 // Update the textSpans range that come after the current offset
@@ -80,13 +84,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击下方表情按钮，系统键盘切换为表情面板。点击表情图标，会在编辑区域光标后方添加对应的表情内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/tcs2xWlXQYKfsmnsABg4nQ/zh-cn_image_0000002806947336.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=088171FD277EF2590FD845CA14D7788FA7951374826DE78E228D52590B1906EE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/g49KkF4aS3KFiLlV50m5bg/zh-cn_image_0000002839126729.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D986E92380CACB11D221765AB06444D5260623079DE90109009D18A48254120)
 
 ### 开发步骤
 
 1. 使用[customKeyboard](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#customkeyboard)属性给编辑区域绑定自定义键盘，通过状态变量isEmojiKeyboard控制系统键盘和自定义键盘（表情面板）的切换。并设置[KeyboardOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#keyboardoptions12)参数中的supportAvoidance属性值为true，使自定义键盘也支持避让功能。
 
-   ```typescript
+   ```TypeScript
    @Link isEmojiKeyboard: boolean;
    // ...
    build() {
@@ -106,7 +110,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
    当前光标位置可通过[getCaretOffset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getcaretoffset10)方法获取。后文类似的插入操作都遵循此规则。
 
-   ```typescript
+   ```TypeScript
    addImageSpan(value: ResourceStr) {
      const controller = this.richEditorController;
      const curOffset = controller.getCaretOffset();
@@ -129,7 +133,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 添加话题、标题与@好友逻辑一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/tcW6e68oQi2zyvLlHfXTzw/zh-cn_image_0000002807107254.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=29A9C2C130618D3422E00E79DD4A664410D7E3A1ADD5EC49108DBE759C6B1C68 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/c5ByCWNPTdqsmDBkjrnwuQ/zh-cn_image_0000002839126725.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82192262C226F66092CABA73CB9C70F25E2487A81AAB53E7914A08856508B39F)
 
 ### 开发步骤
 
@@ -137,7 +141,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 1. 点击下方工具栏@图标，跳转到好友列表页面，选择好友后，使用[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addtextspan)方法将@好友作为文本内容添加到编辑区域。通过offset属性和style属性分别控制插入的位置和样式。可通过添加一个空字符和其他内容做视觉上的分割。
 
-   ```typescript
+   ```TypeScript
    addTextSpan(value: string, type: string, data: ESObject, style: RichEditorTextStyle) {
      // ...
      const controller = this.richEditorController;
@@ -156,7 +160,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 2. 维护自定义textSpan数据。更新在当前光标后面所有的自定义textSpan的位置信息，起始位置往后移动的距离为新添加内容的长度，并在textSpans数组中添加该自定义内容textSpan的信息。
 
-   ```typescript
+   ```TypeScript
    addTextSpan(value: string, type: string, data: ESObject, style: RichEditorTextStyle) {
      // ...
      this.updateTextSpans(curOffset, value.length + splitChar.length);
@@ -169,9 +173,11 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    }
    ```
 
-3. 在编辑区域添加了@好友内容后，在其前后输入的文字会拥有@好友内容的样式，并与其合并成一个textSpan。 在RichEditor组件[onReady()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#onready)事件回调函数中，为键盘输入内容设置默认样式，这样就能与@好友等自定义textSpan内容隔离开。
+3. 在编辑区域添加了@好友内容后，在其前后输入的文字会拥有@好友内容的样式，并与其合并成一个textSpan。
 
-   ```screen
+   在RichEditor组件[onReady()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#onready)事件回调函数中，为键盘输入内容设置默认样式，这样就能与@好友等自定义textSpan内容隔离开。
+
+   ```TypeScript
    RichEditor({
      controller: this.richEditorController
    })
@@ -185,9 +191,11 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 * **键盘输入@符号跳转好友列表**
 
-1. 通过键盘输入@符号的方式跳转好友列表，键盘默认行为会先在编辑区添加@符号，在选择好友后需要先删除默认行为添加@符号，再将@好友作为整体通过addTextSpan()方法添加。 通过状态变量isKeyboardTriggered标志是否为键盘输入触发。在[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#abouttoimeinput)键盘输入事件的回调函数中，判断插入字符是@，则更新标志位为true，并跳转联系人页面。在添加@好友内容时如果是键盘输入触发，则删除光标前一个字符，并将标志位重置为false。
+1. 通过键盘输入@符号的方式跳转好友列表，键盘默认行为会先在编辑区添加@符号，在选择好友后需要先删除默认行为添加@符号，再将@好友作为整体通过addTextSpan()方法添加。
 
-   ```typescript
+   通过状态变量isKeyboardTriggered标志是否为键盘输入触发。在[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#abouttoimeinput)键盘输入事件的回调函数中，判断插入字符是@，则更新标志位为true，并跳转联系人页面。在添加@好友内容时如果是键盘输入触发，则删除光标前一个字符，并将标志位重置为false。
+
+   ```TypeScript
    @State isKeyboardTriggered: boolean = false;
    // ...
    deletePrevChar() {
@@ -215,7 +223,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    }
    ```
 
-2. 后续步骤与[点击工具栏@图标跳转好友列表](#li4151245711)方式的开发步骤中的1、2、3步一致。
+2. 后续步骤与[@好友](#好友)开发步骤小节，点击工具栏@图标跳转好友列表方式的开发步骤中的1、2、3步一致。
 
 ## 处理光标位置
 
@@ -223,13 +231,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 光标不可落入@好友文本的内部。当用户点击或选中@好友这种自定义内容时，光标应自动跳转到内容的开始或结束位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LaYqmJDAQE6i1j0Q7hDuuQ/zh-cn_image_0000002835386999.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B274D4508F6F5678874670C8A47F285CD1177DDFFF6EB08915BEB953B461D96 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7bvheifyS22gVl0OHXA51g/zh-cn_image_0000002811166820.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51237E15285E87B42596F62C5AFFEAF1C0D28A098511253415C0BE47702512C)
 
 ### 开发步骤
 
 1. 判断当前光标位置是否在自定义内容的textSpan中间，是则根据就近原则返回textSpan的起始位置或结束位置，否则返回当前光标位置。
 
-   ```screen
+   ```TypeScript
    snapCaretToTextSpanBoundary(caretOffset: number, type?: 'start' | 'end') {
      const textSpan = this.textSpans.find(textSpan => {
        return caretOffset > textSpan.spanRange[0] && caretOffset < textSpan.spanRange[1];
@@ -246,7 +254,7 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 2. 当用户点击@好友内容时，在[onSelectionChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#onselectionchange12)事件的回调函数中重新计算并使用[setCaretOffset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#setcaretoffset10)设置光标位置。
 
-   ```screen
+   ```TypeScript
    onSelectionChange: (range: RichEditorRange) => void = range => {
      // When start and end values are the same, it indicates a cursor position change triggered by a click, with no selected area.
      if (range.start === range.end) {
@@ -257,12 +265,13 @@ updateTextSpans(insertOffset: number, insertLength: number) {
    ```
 
 3. 当选中内容发生变化时，在[onSelect()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#onselect)事件的回调函数中获取选中内容的起始位置和结束位置。
+
    * 当它们处于同一个自定义内容的textSpan中间时，更新两个光标的位置到该textSpan的起始位置和结束位置。
    * 否则，更新两个光标的位置到各自就近的textSpan边缘。
 
    最后通过setSelection()方法设置计算后的选中区域。
 
-   ```screen
+   ```TypeScript
    public onSelect: (selection: RichEditorSelection) => void = richEditorSelection => {
      const caretStart = richEditorSelection.selection[0];
      const caretEnd = richEditorSelection.selection[1];
@@ -291,16 +300,19 @@ updateTextSpans(insertOffset: number, insertLength: number) {
 
 点击软键盘删除按钮，光标前待删除的是@好友等自定义内容时，则作为整体删除。其余内容删除时无需额外处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YnLuP824R3SCGMMxzLl8Bw/zh-cn_image_0000002806947338.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3477F4E4CD7DF0C6576F99CD99B359D1E851C874A975A308FC0FA8B9BDED70 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/tj6fQWyRQQ6cxSlqX5qJDA/zh-cn_image_0000002811166816.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7C8B87F5CDB45AD983E7839D8BC7DF27617B3FA53253E41BEC1B52FB0D2DDD1)
 
 ### 开发步骤
 
 1. 在[aboutToDelete()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#abouttodelete)事件的回调函数中，获取将要删除内容的起始位置和结束位置。
+
 2. 若起始位置在自定义的textSpan中间，则更新起始位置为该textSpan的起始位置。若结束位置在自定义的textSpan中间，则更新结束位置为该textSpan的结束位置。
+
 3. 使用[deleteSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#deletespans)方法删除编辑区域中的内容。
+
 4. 更新自行维护的textSpans数据，删除起始位置和结束位置中间所有的textSpan数据，并更新在删除内容后所有的自定义textSpan的位置信息。
 
-```screen
+```TypeScript
 aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
   // when enables pinyin preview on the screen,each input triggers the aboutToDelete Event.
   // in this case,the default deletion logic is directly applied.
@@ -337,7 +349,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
 
 1. 实际开发中编辑区域不同类型的内容往往需要一种统一的数据结构来表达，方便传输和存储。这里定义为CustomSpan，其中value表示文本内容，resourceValue表示表情图片资源，type用于区分不同类型的textSpan，例如是@好友还是添加的话题，data用于存储携带的信息，例如好友id等。
 
-   ```typescript
+   ```TypeScript
    export interface CustomSpan {
      value?: string;
      resourceValue?: ResourceStr;
@@ -346,9 +358,9 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
    }
    ```
 
-2. RichEditor组件提供[getSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getspans)方法来获取内容，但是例如@好友中一些结构化信息仍需要根据位置信息去手动维护的textSpans数组（参考[维护输入内容](#section153701489425)）中去查找。最后将[getSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getspans)方法获取的[RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditortextspanresult)和[RichEditorImageSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorimagespanresult)转换成CustomSpan。
+2. RichEditor组件提供[getSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getspans)方法来获取内容，但是例如@好友中一些结构化信息仍需要根据位置信息去手动维护的textSpans数组（参考[维护输入内容](#维护输入内容)）中去查找。最后将[getSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getspans)方法获取的[RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditortextspanresult)和[RichEditorImageSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorimagespanresult)转换成CustomSpan。
 
-   ```screen
+   ```TypeScript
    getData(): CustomSpan[] {
      const customSpans = this.richEditorController.getSpans().map(span => {
        const textSpan = span as RichEditorTextSpanResult;
@@ -376,7 +388,7 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
 
 3. 图中内容通过getData()方法生成的数据序列化后的数据如下，如何与服务端交互或使用这些数据，根据业务需求调整即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/k7zxW-pUQPC4EQnPGSqWLA/zh-cn_image_0000002835546973.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3E78D1148A73D19ECCE3B797586C102526A8312E1DAD6FA940A4B9BF93321F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XX671ax7SdG1TQ9FvSAhpQ/zh-cn_image_0000002839206741.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1319D3B94F1CBD6E98A790B385D04FADF3FE3A271F53D306B4D1E4044E80A19B)
 
    ```json
    [{
@@ -408,11 +420,11 @@ aboutToDelete: (value: RichEditorDeleteValue) => boolean = deleteValue => {
 
 ### 使用addBuilderSpan自定义内容时，折行显示与光标异常
 
-对折行显示有硬性需求可使用addTextSpan()方式实现。参考[添加不同类型内容的方式选型](#section0845456185414)。
+对折行显示有硬性需求可使用addTextSpan()方式实现。参考[添加不同类型内容的方式选型](#添加不同类型内容的方式选型)。
 
 ### 发布内容时如何处理富文本数据
 
-通过维护自定义textSpan数据的方式实现。参考[获取内容](#section13583102185219)。
+通过维护自定义textSpan数据的方式实现。参考[获取内容](#获取内容)。
 
 ### 如何自定义选择菜单
 

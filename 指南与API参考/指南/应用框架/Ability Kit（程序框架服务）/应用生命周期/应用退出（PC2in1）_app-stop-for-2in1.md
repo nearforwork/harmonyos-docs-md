@@ -8,16 +8,16 @@ PC/2in1设备上常见的应用退出场景主要包括：
 
 * **关闭按钮退出**：用户点击主窗口三键区中的关闭按钮，关闭当前应用窗口。这是最常见的窗口退出方式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Jc2lpjpnTxuBYEJNL7SgYA/zh-cn_image_0000002805984498.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8BE35A16D74AFA3E3CBB50986DBDD4340C432927BBE226B12FB2992F34B128)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yA3zI4oHSVOD_auuF98Wvg/zh-cn_image_0000002810362972.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5B6D7233C6EEF76A2FEFE7BA9670C041ED9D2C90E3C20687C8BD3533636ABBA)
 * **快捷栏退出**：用户在快捷栏右键点击应用图标，并选择"退出"或"关闭所有窗口"，触发应用级别的关闭流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/S3afuf0oR_CNg1qo_xzniA/zh-cn_image_0000002834464185.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4CB741FF03BF8A868896E4A577265A103FD47A367484E93A1092B6EF79A0A8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/P_85v_p4RGiLKILtcBW2Jw/zh-cn_image_0000002838522871.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F71DC28EFF0FDED863E8CC7CDADF608AC38465F1E6FC8F95146A635261BAA2A)
 * **托盘退出**：用户在系统托盘区域右键点击应用图标，并选择"退出"，触发应用级别的关闭流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/O_6BPr2nR1WvclR8DH7WeQ/zh-cn_image_0000002806144432.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=314BDEBDE29C51040288A53B5C1D320A52A558C30D6D8C7DF418D8AB4C97AD6C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/G6Ops4KBQTG2jb8QI7ESDA/zh-cn_image_0000002810522966.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=99318F0D05723B1C6A85384402319001C25C7FF154E7B75E0E7F2E835DF93E96)
 * **关机退出**：用户执行系统关机、重启等操作时，系统会依次关闭所有应用，并触发应用退出流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-A1FXc14TFKKL1ZABFM1-A/zh-cn_image_0000002834384191.png?HW-CC-KV=V1&HW-CC-Date=20261215T061724Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E59AE4F34B11305F6082BAA707A98D4964AB19AF7F94DA3C59CB702EA8D3135)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/JE3YLgTlT9-rO4aYauQc3Q/zh-cn_image_0000002838482901.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=538F0E20D918DAC28130C988CD6C6808123591AEFC965A15FB8B1A8990519B39)
 
 不同退出场景触发的回调机制存在差异。开发者可根据应用需求选择合适的监听方式。本文将介绍单主窗退出、应用进程退出以及预关闭机制，帮助开发者了解PC/2in1设备上的应用退出开发方式。关于应用退出流程的通用机制，请参见[应用退出流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-stop#应用退出流程)。
 

@@ -30,7 +30,7 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
 
    业务流程如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_KxxDxU0R7GkY4wwtfVSxQ/zh-cn_image_0000002834386019.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC90C1D6FE99028738260ACF32F93BEBA2B7D4695050B0F5316F6439A67C4CB8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/XNaxRTGfRa2IDUSZi3YolQ/zh-cn_image_0000002810364800.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3D5886EB31D3F071AFAF5370CFD03DF06B2044B34072948496402998BBF71E8)
 2. 来去电时，通过对端手机号隐私查询对应的企业服务信息，依赖[Data Protection Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/dlp-overview)提供的隐私查询能力，保证查询号码以及返回数据的隐私和安全。
 
 ## 约束和限制
@@ -40,10 +40,10 @@ Call Service Kit（通话服务）是HarmonyOS为开发者提供的应用内通�
 本示例仅支持标准系统上运行，不支持模拟器。
 
 |能力|支持设备|
-|:--------------|:-----------------------------|
-|来电场景|Phone、Tablet、PC/2in1、Wearable。|
-|去电场景|Phone、Tablet、PC/2in1、Wearable。|
-|外设VoIP通话控制|Phone、Tablet、PC/2in1、Wearable。|
+|:--------------|:---------------------------------|
+|来电场景|Phone、Tablet、PC/2in1、Car、Wearable。|
+|去电场景|Phone、Tablet、PC/2in1、Car、Wearable。|
+|外设VoIP通话控制|Phone、Tablet、PC/2in1、Car、Wearable。|
 |企业联系人信息来去电页面显示|Phone、Tablet、PC/2in1、Wearable。|
 |企业服务信息来去电页面显示|Phone、Tablet、PC/2in1、Wearable。|
 |应用跳转陌生号码和信息识别页面|Phone、Tablet、PC/2in1、Wearable。|

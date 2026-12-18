@@ -219,7 +219,7 @@ ARM64架构函数栈帧的结构如下图所示：
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/aIpjE3c0SwyqEX4OXLl8eA/zh-cn_image_0000002834385609.png?HW-CC-KV=V1&HW-CC-Date=20261215T061733Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B54712BCAEC7BDCC10ABDF79279636A7254CAD82BAE25FA259832DD7597D196)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qXbdiX3ZSJ2omtWnEF4jSg/zh-cn_image_0000002810364394.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF83C4E3267D31EB754E32D9C782602AC405636F4A184F37787542B30502A6B)
 
 FP：栈顶指针，指向一个栈帧的顶部，当函数发生跳转时，会记录当时的栈的起始位置。
 

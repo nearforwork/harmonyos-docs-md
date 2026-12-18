@@ -59,9 +59,9 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 代码中GlobalHandle()函数申请100MB的数组对象，箭头函数使用该数组对象，并传入自定义Native接口create_but_no_delreference()。箭头函数传入Native接口后，napi_create_reference()创建的GlobalHandle持有传入的函数对象未释放，该函数对象即为GlobalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/lyT2J-kWS-a2eFkqlev9Lg/zh-cn_image_0000002835662863.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D62B87098A6257D90245A686F426F3007641C2639130D272603C3A7FAA52FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rV8bCiQhTB2w_3lZHuC6XQ/zh-cn_image_0000002838551747.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D390866DEFD79A9E0D4003744377F1E662AD765A43E60E0A25329A806D98CE)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Bu8jBIwiTSull6imSNFwXQ/zh-cn_image_0000002835942865.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26DC1245A0D206594B755CEC062ADE50CAB1D577DCDEF6B9DC7F69C40BCF321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SbFuE-JTSK2ffSPQpmAS5Q/zh-cn_image_0000002810551832.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B7990003EB274980DE8C68AB287ED420331BEDBCA90F3EBE3A60F6F16A4CEB)
 
 **问题分析思路**
 
@@ -71,11 +71,11 @@ GlobalHandleRoot：C++代码为了长期保留ArkTS对象引用创建了持久�
 
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有三个内存占用100MB的array对象，在内存快照中占用了最多的内存。查看array对象的根节点为匿名函数，根节点类型为GlobalHandleRoot，说明是GlobalHandle持有导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0ncLNqrCRBmU9MacV6-7Pw/zh-cn_image_0000002807502872.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC9BF2DCC56424E52BEFD1BA6BEB6F692BB71972376B2B44F551ECC201DBC26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hrNB4TgHS_WN5nTnJhcs_Q/zh-cn_image_0000002810391820.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=10591FB594E5372D5573493CBF6950E4123184CE0098E373E95D8AE28F90379B)
 
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建GlobalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ciYNpb95QnWvjkrt8WGD7A/zh-cn_image_0000002807782864.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB1429C52ACB558AE9C9CCF63C1D12076833806F0799F14D8489A4E3055825F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/PmRwOh2nRG6CuWq-sk1t-w/zh-cn_image_0000002838671767.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=111417AD6FDBF6C41DDC729632ABEF54F66E6D80D61660EA7E6F351BBEC0618E)
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_delete_reference()合理管控napi_ref的生命周期导致内存泄漏。
 

@@ -6,13 +6,13 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
 
 本文是音频播放系列文章的第5篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/nnO5FAFPQb6uPLwZd7hfzA/zh-cn_image_0000002807108200.png?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B8A733415795A2BA3A6B4B40E18C338E951F3A2D2587C657A779EDC7A750C1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fpRVr8sWRBCsr4KIjlR71Q/zh-cn_image_0000002810605386.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64073913A454530DFB295C45DA96FDF88DC2EBF1E64145943F8D44929C90B2C)
 
 ## 规格与限制
 
-* 支持的文件大小： SoundPool当前支持播放解码后1MB以下的音频资源，解码后大小超过1MB的音频将截取前面的1MB数据进行播放。
+* 支持的文件大小：
 
-
+  SoundPool当前支持播放解码后1MB以下的音频资源，解码后大小超过1MB的音频将截取前面的1MB数据进行播放。
 * 支持的协议如下：
 
 |协议类型|协议描述|
@@ -38,13 +38,13 @@ SoundPool提供短音频的播放能力，当需要播放一些急促简短的�
 通过创建SoundPool实例，加载和播放对应的音频资源。支持设置音频流的播放速率、音量、循环模式等播放参数。
 > 说明
 >
-> 使用SoundPool播放短音频，且[StreamUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#streamusage)指定为Music、Movie、AudioBook等类型时，其申请焦点时默认为并发模式，不会影响其他音频，若开发过程中涉及焦点管理的问题，请参考[短音中断先播音频不恢复问题](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focus-management#section8811136185118)。
+> 使用SoundPool播放短音频，且[StreamUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#streamusage)指定为Music、Movie、AudioBook等类型时，其申请焦点时默认为并发模式，不会影响其他音频，若开发过程中涉及焦点管理的问题，请参考[短音中断先播音频不恢复问题](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focus-management#短音中断先播音频不恢复问题)。
 
 ## 开发步骤
 
 1. 创建SoundPool实例。
 
-```screen
+```TypeScript
 // The parameter 'usage' in audioRenderInfo takes the values of STREAM_USAGE_UNKNOWN, STREAM_USAGE_MUSIC, and STREAM_USAGE_MOVIE.
 // When STREAM_USAGE_AUDIOBOOK is used, the SoundPool plays short sounds in the mixing mode and will not interrupt the playback of other audio.
 let audioRendererInfo: audio.AudioRendererInfo = {
@@ -55,67 +55,67 @@ let audioRendererInfo: audio.AudioRendererInfo = {
 this.soundPool = await media.createSoundPool(14, audioRendererInfo);
 ```
 
-2. 设置[on('loadComplete')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onloadcomplete)回调，用于监听"资源加载完成"的状态。开发者应在监听到"资源加载完成"的状态后，方可执行后续的播放操作，否则系统会抛出异常。
+1. 设置[on('loadComplete')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onloadcomplete)回调，用于监听"资源加载完成"的状态。开发者应在监听到"资源加载完成"的状态后，方可执行后续的播放操作，否则系统会抛出异常。
 
-```screen
+```TypeScript
 // Loading completion callback.
 async loadCallback() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   this.soundPool.on('loadComplete', (soundId: number) => {
     this.soundId = soundId;
-    hilog.info(0x0000, 'SoundPool', `load soundPool soundId: ${this.soundId}`);
+    hilog.info(0xFF00, 'SoundPool', `load soundPool soundId: ${this.soundId}`);
   })
 }
 ```
 
-3. 设置[on('playFinished')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onplayfinished)或者[on('playFinishedWithStreamId')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onplayfinishedwithstreamid18)回调，用于监听"播放完成"，以便于在播放后处理对应的业务。
+1. 设置[on('playFinished')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onplayfinished)或者[on('playFinishedWithStreamId')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onplayfinishedwithstreamid18)回调，用于监听"播放完成"，以便于在播放后处理对应的业务。
 
-```screen
+```TypeScript
 setPlayFinishedCallback() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   this.soundPool.on('playFinished', () => {
-    hilog.info(0x0000, 'SoundPool', `Succeeded in playFinished`);
+    hilog.info(0xFF00, 'SoundPool', `Succeeded in playFinished`);
   })
 }
 ```
 
-4. 设置[on('error')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onerror)回调，进行错误类型的监听，以便遇到播放问题后，进行快速定位。
+1. 设置[on('error')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#onerror)回调，进行错误类型的监听，以便遇到播放问题后，进行快速定位。
 
-```screen
+```TypeScript
 // Set error type listening.
 setErrorCallback() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   this.soundPool.on('error', (error: BusinessError) => {
-    hilog.error(0x0000, 'SoundPool',
-      `error happened, error code is ${error.code}, error message is ${error.message}`);
+    hilog.error(0xFF00, 'SoundPool',
+      `error happened, error code is :' ${error.code}, error message is ${error.message}`);
   })
 }
 ```
 
-5. 调用[load()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#load)方法，加载音频资源。
+1. 调用[load()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#load)方法，加载音频资源。
 
-```screen
+```TypeScript
 // Load audio resources.
 let context = this.getUIContext().getHostContext();
 let fileDescriptor = await context!.resourceManager.getRawFd('test.ogg');
 this.soundId = await this.soundPool.load(fileDescriptor.fd, fileDescriptor.offset, fileDescriptor.length);
 ```
 
-6. 调用[play()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#play)方法，播放音频资源。
+1. 调用[play()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#play)方法，播放音频资源。
 
-```screen
+```TypeScript
 async playSoundPool() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   this.soundPool.setPriority(this.soundId, 999);
@@ -124,18 +124,18 @@ async playSoundPool() {
 }
 ```
 
-7. 开发者可以通过配置播放参数PlayParameters实现不同的播放效果，也可以通过单独调用[setLoop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setloop)、[setPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setpriority)、[setVolume](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setvolume)、[setRate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setrate-1)等函数来实现不同的播放效果。下面以设置短音频的循环模式、播放速率为例，其他设置方法的调用方式相同。
+1. 开发者可以通过配置播放参数PlayParameters实现不同的播放效果，也可以通过单独调用[setLoop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setloop)、[setPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setpriority)、[setVolume](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setvolume)、[setRate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#setrate-1)等函数来实现不同的播放效果。下面以设置短音频的循环模式、播放速率为例，其他设置方法的调用方式相同。
 
-```screen
+```TypeScript
 if (!this.soundPool) {
-  hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+  hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
   return;
 }
 // ...
 await this.soundPool.setLoop(this.streamId, 2);
 ```
 
-```screen
+```TypeScript
 if (!this.soundPool) {
   hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
   return;
@@ -144,12 +144,12 @@ await this.playSoundPool();
 await this.soundPool.setRate(this.streamId, audio.AudioRendererRate.RENDER_RATE_DOUBLE)
 ```
 
-8. 停止播放，取消监听，释放SoundPool实例。
+1. 停止播放，取消监听，释放SoundPool实例。
 
-```screen
+```TypeScript
 async setOffCallback() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   this.soundPool.off('loadComplete');
@@ -158,15 +158,15 @@ async setOffCallback() {
 }
 ```
 
-```screen
+```TypeScript
 async release() {
   if (!this.soundPool) {
-    hilog.error(0x0000, 'SoundPool', `soundPool is undefined`);
+    hilog.error(0xFF00, 'SoundPool', `soundPool is undefined`);
     return;
   }
   // Terminate the playback of the specified stream.
   await this.soundPool.stop(this.streamId);
-  // Unload audio resources.
+  // Uninstall audio resources.
   await this.soundPool.unload(this.soundId);
   // Turn off the monitoring.
   this.setOffCallback();

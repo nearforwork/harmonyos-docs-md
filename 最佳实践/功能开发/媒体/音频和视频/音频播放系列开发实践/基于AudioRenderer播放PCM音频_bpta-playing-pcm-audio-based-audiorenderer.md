@@ -6,23 +6,22 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 
 本文是音频播放系列文章的第1篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/7CE4rcEUQaWBmYh5oc67MA/zh-cn_image_0000002835548133.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD32A358384866BF30736E55C123B85BA8DF9B3073A6EC5AE0DD1CE1D8F1210E "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Epkte7aXRZGKSEUISRs8KA/zh-cn_image_0000002835388159.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5EA785FAAC0E7897E1EE3BD7EE5469CA5BC41D12A98109F94546916DDC9F50B "单击放大")
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KJFSpevXQPCNrOu47d_25w/zh-cn_image_0000002835548129.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D673D698E58C14D8C67358EA0085D4FC44E33A89694FF634D19BE9B70145DA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/57dUGoHqQkuKu7wMJ_-D3Q/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA71C5890EC396AB75AC082D1ECFA4EBEB3ECA243C349F4AB5C2C44F721DF90D) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zrpWI6oyQmq7PnhOzZw-DA/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9DDCB7DBD01CBFD9A0136B37B916E3E0845C1FB4B473CA248132B7AEF64C5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/CLRXxe4KSTWNEg4UOh14Jw/zh-cn_image_0000002810445404.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA62E204B773DDCC9D2991D069B2ECB818AD48F1959966AB861AA8C50D0DB80F)
 
 ## 场景分析
 
 |场景名称|描述|实现方案|
 |:-------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[基础播控](#section1764813377511)|音频资源的加载、播放、暂停、退出等操作。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)接口实现。|
-|[跳转播放](#section16920851193717)|滑动进度条精准跳转到指定时间进行播放。|使用[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)实现进度条，在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中触发进度调节。|
-|[静音播放](#section125715278533)|点击按钮设置静音播放。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setsilentmodeandmixwithothers12)方法控制静音状态。|
-|[切换歌曲播放](#section590418431566)|点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。|在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。|
-|[倍速设置](#section189460361122)|选择不同档位调节播放速度。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setspeed11)设置播放倍速。|
-|[音量设置](#section88718617116)|滑动音量调节面板调节播放音量。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)设置播放音量。|
-|[接入播控中心](#section06660114245)|通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式|通过[AVSession Kit（音视频播控服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-kit)实现音频应用接入播控中心。|
-|[后台播放](#section1749719114143)|音频切换到后台播放。|接入播控中心，在此基础上申请后台运行权限并创建长时后台任务，从而实现音频在后台持续播放的功能。|
-|[接入播控中心冷启动和历史歌单](#section476545143517)|应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。|注册并适配后台启动模式的[接入方案](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-habit-rec-access-programme)，即可实现接入。|
+|[基础播控](#基础播控)|音频资源的加载、播放、暂停、退出等操作。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)接口实现。|
+|[跳转播放](#跳转播放)|滑动进度条精准跳转到指定时间进行播放。|使用[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)组件实现进度条，在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中触发进度调节。|
+|[静音播放](#静音播放)|点击按钮设置静音播放。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setsilentmodeandmixwithothers12)方法控制静音状态。|
+|[切换歌曲播放](#切换歌曲播放)|点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。|在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。|
+|[倍速设置](#倍速设置)|选择不同档位调节播放速度。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setspeed11)设置播放倍速。|
+|[音量设置](#音量设置)|滑动音量调节面板调节播放音量。|使用[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)的[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)设置播放音量。|
+|[接入播控中心](#接入播控中心)|通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式|通过[AVSession Kit（音视频播控服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-kit)实现音频应用接入播控中心。|
+|[后台播放](#后台播放)|音频切换到后台播放。|接入播控中心，在此基础上申请后台运行权限并创建长时后台任务，从而实现音频在后台持续播放的功能。|
+|[接入播控中心冷启动和历史歌单](#接入播控中心冷启动和历史歌单)|应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。|注册并适配后台启动模式的[接入方案](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/intents-habit-rec-access-programme)，即可实现接入。|
 |[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/power-saving-for-playback)|低功耗音频播放是一种通过软硬芯协同设计实现的音频渲染方案。其核心机制是增大音频渲染器的内部缓存，使系统能够一次性填充大量音频数据，从而允许主处理器长时间休眠，减少频繁处理音频数据的功耗，显著降低系统级功耗负载。|具体介绍和实现方案参考：[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/power-saving-for-playback)。|
 
 ## 基础播控
@@ -30,8 +29,7 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 ### 场景描述
 
 通过[Interface (AudioRenderer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer)实现基础的音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/MuHPS1kXSGWzJMLKUnvOWA/zh-cn_image_0000002807108406.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9744FD0E7405BA15F081253DE2DBDB64E403F3499AC06228E2D45CD73BF2A6F4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/iy2Z9odbTxyDYXLzCQX8Qw/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0223570F56A40AFB50E1BED88F894AA5888479A58B8C8542B8D2472FBD71BDD3)
 
 ### 实现原理
 
@@ -43,7 +41,7 @@ AudioRenderer是用于音频播放的ArkTS API，仅支持PCM格式的音频。�
 
 1. 创建AudioRenderer实例。
 
-```screen
+```TypeScript
 public async initAudioRenderer() {
   if (this.audioRenderer) {
     await this.audioRenderer.release();
@@ -77,9 +75,9 @@ public async initAudioRenderer() {
 }
 ```
 
-2. 加载歌曲资源。
+1. 加载歌曲资源。
 
-```screen
+```TypeScript
 public loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
   if (!songRawFileDescriptor) {
     Logger.error(TAG, `loadSongAsset failed: songRawFileDescriptor get failed`);
@@ -94,9 +92,10 @@ public loadSongAsset(songRawFileDescriptor: resourceManager.RawFileDescriptor) {
 }
 ```
 
-3. 设置[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调，将获取的歌曲资源写入回调事件中，实现资源加载。
+1. 设置[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调，将获取的歌曲资源写入回调事件中，实现资源加载。
 
-```screen
+```TypeScript
+// Set the data read retrieval call function
 // Set the data read retrieval call function
 private setWriteDataCallback() {
   if (!this.audioRenderer) {
@@ -152,9 +151,9 @@ private setWriteDataCallback() {
 }
 ```
 
-4. 开始播放。
+1. 开始播放。
 
-```screen
+```TypeScript
 // play music.
 public async play() {
   if (!this.audioRenderer) {
@@ -179,9 +178,9 @@ public async play() {
 }
 ```
 
-5. 暂停播放。
+1. 暂停播放。
 
-```screen
+```TypeScript
 // Pause music.
 public async pause() {
   if (this.audioRenderer) {
@@ -197,9 +196,9 @@ public async pause() {
 }
 ```
 
-6. 停止播放。
+1. 停止播放。
 
-```screen
+```TypeScript
 // Stop music
 public async stop() {
   if (this.audioRenderer) {
@@ -219,9 +218,9 @@ public async stop() {
 }
 ```
 
-7. 释放实例，退出播放。
+1. 释放实例，退出播放。
 
-```screen
+```TypeScript
 // Release audioRenderer
 public async release() {
   this.isStopped = true;
@@ -252,11 +251,11 @@ public async release() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kqUVEjMtS8CeSHwjFr_zow/zh-cn_image_0000002835388157.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B199C0E53B60DE258557114463E54006D9EEAF6C4F753F64D1BCD149187774E6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Cbwq9FEjR4iwT-FXcB3xgA/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=738E3C89298B9917C866A3670D1959BC5EF60243FDA2FC419EC47DD921C272B1)
 
 ### 实现原理
 
-在pcm文件中，每1秒时间对应的音频帧数是固定的，并且每音频帧的字节数是固定的，所以歌曲在不同时长对应的资源起始位置也可以计算出来。当用户拖动进度条到指定时间后，计算出当前时间对应当前资源的起始位置，在AudioRenderer的on('writeData')回调中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。另外一种方案可以参考[基于OHAudio播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio#section16920851193717)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio#section5752111843915)一节。
+在pcm文件中，每1秒时间对应的音频帧数是固定的，并且每音频帧的字节数是固定的，所以歌曲在不同时长对应的资源起始位置也可以计算出来。当用户拖动进度条到指定时间后，计算出当前时间对应当前资源的起始位置，在AudioRenderer的on('writeData')回调中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。另外一种方案可以参考[基于OHAudio播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio#跳转播放)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-ohaudio#实现原理-1)一节。
 > 说明
 >
 > 音频帧大小 = 通道数 * （采样位深 / 8），单位为字节。
@@ -264,10 +263,12 @@ public async release() {
 > 每1秒PCM对应的字节数 = 1秒包含的音频帧数 * 音频帧大小 ，单位为字节。
 >
 > * 采样率：等于每秒帧数，采样率为48000代表每秒包含48000音频帧。使用[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)接口创建AudioRenderer实例时，通过配置[AudioRendererOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendereroptions8)属性，设置音频流信息[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiostreaminfo8)中的采样率[AudioSamplingRate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audiosamplingrate8)来设置。
+>
 > * 通道数：决定音频帧大小，1帧 = 所有声道各取1个采样点。使用[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)接口创建AudioRenderer实例时，通过配置[AudioRendererOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendereroptions8)属性，设置音频流信息[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiostreaminfo8)中的通道数[AudioChannel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audiochannel8)来设置。
+>
 > * 采样位深：决定音频帧大小，单位为位（bit)，1字节 = 8位。使用[audio.createAudioRenderer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)接口创建AudioRenderer实例时，通过配置[AudioRendererOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendereroptions8)属性，设置音频流信息[AudioStreamInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiostreaminfo8)中的采样格式[AudioSampleFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audiosampleformat8)来获得，其对应关系如下表格。
 >
-> 按照[基础播控](#section1764813377511)的[开发步骤](#section167679401369)1创建AudioRenderer时配置的音频流信息是采样率48000，双声道，采样位深16bit。可以算出：
+> 按照[基础播控](#基础播控)的[开发步骤](#开发步骤)1创建AudioRenderer时配置的音频流信息是采样率48000，双声道，采样位深16bit。可以算出：
 >
 > 音频帧大小 = 2 * （16 / 8）= 4 字节；
 >
@@ -285,21 +286,21 @@ public async release() {
 
 1. 计算每1秒PCM对应的字节数。
 
-```screen
+```TypeScript
 export const SECOND_BUFFER_WALK = 48000 * 2 * (16 / 8);
 ```
 
-2. 计算跳转的目标时间对应的字节数。
+1. 计算跳转的目标时间对应的字节数。
 
-```typescript
+```TypeScript
 static getOffsetFromTime(curMs: number) {
   return (curMs / 1000) * SECOND_BUFFER_WALK;
 }
 ```
 
-3. 执行seek，结合文件的初始偏移值，算出目标时间对应的数据偏移位置。
+1. 执行seek，结合文件的初始偏移值，算出目标时间对应的数据偏移位置。
 
-```screen
+```TypeScript
 // Seek play music.
 public seek(ms: number) {
   if (ms < 0) {
@@ -311,9 +312,9 @@ public seek(ms: number) {
 }
 ```
 
-4. 在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中，从对应的数据偏移位置开始获取歌曲资源并写入回调中。
+1. 在AudioRenderer的[on('writeData')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#onwritedata11)回调中，从对应的数据偏移位置开始获取歌曲资源并写入回调中。
 
-```screen
+```TypeScript
 // Set the data read retrieval call function
 private setWriteDataCallback() {
   if (!this.audioRenderer) {
@@ -375,7 +376,7 @@ private setWriteDataCallback() {
 
 通过界面按钮快捷切换音频播放静音模式，实现一键开启或关闭静音模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/hx3--ZphTG6pEppCDUeewg/zh-cn_image_0000002806948488.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE630983B23051407BACD6B09CC5E26C6D571031ED58D66D7A9D9E1762A97B07 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/NPxzOvLOTlKR8q6DfV9vEg/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F27CC142CEAF1116976924140A481B0E0F0010E2938A6DE67D3005D229027C)
 
 ### 实现原理
 
@@ -385,7 +386,7 @@ private setWriteDataCallback() {
 
 调用[setSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setsilentmodeandmixwithothers12)接口，开启或关闭静音模式。
 
-```screen
+```TypeScript
 // Set the silent mode
 public setSilentMode(isSupportSilent: boolean = false) {
   if (!this.audioRenderer || !this.context) {
@@ -402,7 +403,7 @@ public setSilentMode(isSupportSilent: boolean = false) {
 
 点击上一首或下一首或歌单列表中的歌曲进行不同歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/OGo0EBxhQduC68OX-ivfVQ/zh-cn_image_0000002835388161.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3393376E47CACBD2999E4710904AE8BF509B91FC02B0CDA416132F22E02D0E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ZUhXCrTMR0OrZ6yO1P3D1A/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7658F0D1E0CFF7BCDEA58E0CB6C0975010DCBD028F7248D52C99ED2779F552F6)
 
 ### 实现原理
 
@@ -412,7 +413,7 @@ public setSilentMode(isSupportSilent: boolean = false) {
 
 1. 停止当前播放的歌曲，并且清空缓存，防止杂音。
 
-```screen
+```TypeScript
 // Stop music
 public async stop() {
   if (this.audioRenderer) {
@@ -432,9 +433,9 @@ public async stop() {
 }
 ```
 
-2. 根据切换模式，获取下一首歌曲的资源后，执行播放。
+1. 根据切换模式，获取下一首歌曲的资源后，执行播放。
 
-```screen
+```TypeScript
 public async playNext() {
   if (this.isSwitching) {
     Logger.info(TAG, 'playNext skipped, already switching');
@@ -475,8 +476,7 @@ public async playNext() {
 ### 场景描述
 
 选择不同档位调节播放速度。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/0y3xGC4rQP2SJD1TUy-qPQ/zh-cn_image_0000002806948504.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA5732CBED2F6676A140E7D09D65E08127C695376051AAD40F70F938C420596 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ZamPPpvXTbChTNqqINM2UA/zh-cn_image_0000002810445404.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A361A8E8E92E41EE9F648345E7413EA5411CDFA202A1B0D2C68EF905DF37F9)
 
 ### 实现原理
 
@@ -486,7 +486,7 @@ public async playNext() {
 
 1. 通过选择不同档位获取速度值，传入[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setspeed11)接口中。
 
-```screen
+```TypeScript
 @Builder
 speedBuilder() {
   Menu() {
@@ -514,9 +514,9 @@ speedBuilder() {
 }
 ```
 
-2. 根据支持的倍数范围，通过[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setspeed11)接口设置播放的倍数值。
+1. 根据支持的倍数范围，通过[setSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setspeed11)接口设置播放的倍数值。
 
-```screen
+```TypeScript
 // Set the playback speed
 public setSpeed(speed: number) {
   if (this.audioRenderer) {
@@ -535,7 +535,7 @@ public setSpeed(speed: number) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XNXjszGXQaeMO0Ygyerdvw/zh-cn_image_0000002806948502.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98C01D3E9F22D8740330CECB8B767F4420630B873BDF4CEEA4DC6BF57E5C119 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Vd2UQ93vTHW314SzTTrtZA/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1B4B3506D7A6D2156DFBAB80813E23AB16013A7798F9C69484295F2406D07B)
 
 ### 实现原理
 
@@ -545,7 +545,7 @@ public setSpeed(speed: number) {
 
 1. 通过调节面板获取音量值，传入[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)接口中。
 
-```screen
+```TypeScript
 Slider({
   value: this.volume * 100,
   min: 0,
@@ -562,7 +562,7 @@ Slider({
   })
 ```
 
-```screen
+```TypeScript
 @StorageLink(AppStorageKeyConstants.KEY_CURRENT_VOLUME) @Watch('currentVolumeChange') volume: number = 0;
 // ...
 currentVolumeChange() {
@@ -570,9 +570,9 @@ currentVolumeChange() {
 }
 ```
 
-2. 通过[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)接口设置播放音量。
+1. 通过[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)接口设置播放音量。
 
-```screen
+```TypeScript
 public setVolume(volume: number) {
   if (!this.audioRenderer) {
     Logger.error(TAG, `audioRenderer is undefined`)
@@ -588,7 +588,7 @@ public setVolume(volume: number) {
 
 通过播控中心，控制播放、暂停、切换上一首或者下一首音频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/kAK-XtAQTBSA2A2jZ0sVGA/zh-cn_image_0000002835548131.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91D55BAB94E87581E7E2E29103C8A9A3A85BD57146280C88A7B6FAB19B1DB75 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/mXmKtYqXScKxnqGpTzLW8w/zh-cn_image_0000002807108404.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E1D6100E6DE80C84F06385A31A700E6C40871E597582BCE5E24B2D3AB59092D "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/PAbbvCxhQpaOdEMQwr4pqQ/zh-cn_image_0000002806948500.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A41462074078885630182CA985A82221261D51F5ED4130E885278771A8084AEE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/HGWGf8bYSEeCjJMQNmyRbQ/zh-cn_image_0000002838605301.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEB28BE5F4801C751960F7D21FE0547176BD9D1B22C1AB2281FE8496BD79F37) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xjBjwDopTE-XB_EIafonDQ/zh-cn_image_0000002838725307.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED701C3EE57CD9030706E9D905E9A54991C3955763551967EAE7410A7FD5C06C) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/4lZk899xSvKZPEnAkKPvkw/zh-cn_image_0000002810605384.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C92701BB9ACA0193BB8E73CE03C89277E4A27DF7DA720A555823622D9C18838)
 
 ### 实现原理
 
@@ -598,7 +598,7 @@ public setVolume(volume: number) {
 
 1. 通过[avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建AVSession实例并激活媒体会话，[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)设置为audio。
 
-```screen
+```TypeScript
 public async initAVSession() {
   this.context = AppStorage.get(AppStorageKeyConstants.KEY_UI_ABILITY_CONTEXT);
   if (!this.context) {
@@ -621,9 +621,9 @@ public async initAVSession() {
 }
 ```
 
-2. 通过[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)把会话的一些元数据信息设置给系统，从而在播控中心界面进行展示。如媒体ID（assetId）、标题（title）、播控中心显示的图片（mediaImage）、媒体时长（duration）等。
+1. 通过[setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)把会话的一些元数据信息设置给系统，从而在播控中心界面进行展示。如媒体ID（assetId）、标题（title）、播控中心显示的图片（mediaImage）、媒体时长（duration）等。
 
-```screen
+```TypeScript
 // Set metadata
 public async setAVMetadata() {
   this.musicIndex = AppStorage.get(AppStorageKeyConstants.KEY_SELECT_INDEX) ?
@@ -678,9 +678,9 @@ public async setAVMetadata() {
 }
 ```
 
-3. 设置播控中心拉起的UIAbility。
+1. 设置播控中心拉起的UIAbility。
 
-```screen
+```TypeScript
 // Set LaunchAbility.
 private setLaunchAbility() {
   if (!this.context) {
@@ -708,9 +708,9 @@ private setLaunchAbility() {
 }
 ```
 
-4. 注册播控命令事件监听，便于响应用户通过播控中心下发的播控命令，比如播放[on('play')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplay10)、暂停[on('pause')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onpause10)、上一曲[on('playPrevious')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplayprevious10)、下一曲[on('playNext')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplaynext10)等。
+1. 注册播控命令事件监听，便于响应用户通过播控中心下发的播控命令，比如播放[on('play')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplay10)、暂停[on('pause')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onpause10)、上一曲[on('playPrevious')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplayprevious10)、下一曲[on('playNext')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onplaynext10)等。
 
-```screen
+```TypeScript
 // Set listening events
 setListenerForMesFromController() {
   if (!this.aVSession) {
@@ -730,9 +730,9 @@ setListenerForMesFromController() {
 }
 ```
 
-5. 应用状态上报播控中心，当音频状态发生改变时，需要通过[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavplaybackstate10)向播控中心上报音频状态，来达到播控中心与应用的状态同步，包括播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等。
+1. 应用状态上报播控中心，当音频状态发生改变时，需要通过[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavplaybackstate10)向播控中心上报音频状态，来达到播控中心与应用的状态同步，包括播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等。
 
-```screen
+```TypeScript
 // Set favorite state.
 private setFavoriteState(isFavorite: boolean) {
   if (this.aVSession) {
@@ -788,7 +788,7 @@ public setPlayState(isPlay: boolean) {
 
 音频切换到后台播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/4tCmPoFaQ3KewIUPGKB_uQ/zh-cn_image_0000002806948496.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=80A3321DD5F631E3165F17DFF795406D21BC2862F12F7003C47D46145CBDF231 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/W8NSK2mCTsmuyli7oTHTFw/zh-cn_image_0000002810445406.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39F2FA11D0F36D3F197995DE92F533F19451849D028282172B7590A93F5EEE8)
 
 ### 实现原理
 
@@ -798,7 +798,7 @@ public setPlayState(isPlay: boolean) {
 
 1. 在module.json5配置文件中配置[ohos.permission.KEEP_BACKGROUND_RUNNING](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissionkeep_background_running)权限和后台模式audioPlayback。
 
-```screen
+```JSON5
 {
   "module": {
     // ...
@@ -819,9 +819,9 @@ public setPlayState(isPlay: boolean) {
 }
 ```
 
-2. 创建后台任务管理类，通过startContinuousTask申请后台长时任务（长时任务类型[BackgroundMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundmode)设置为AUDIO_PLAYBACK，以实现音频后台播放），并通过stopContinuousTask取消长时任务。
+1. 创建后台任务管理类，通过startContinuousTask申请后台长时任务（长时任务类型[BackgroundMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundmode)设置为AUDIO_PLAYBACK，以实现音频后台播放），并通过stopContinuousTask取消长时任务。
 
-```screen
+```TypeScript
 export class BackgroundUtil {
   // Start background task.
   // @param context
@@ -877,7 +877,7 @@ export class BackgroundUtil {
 
 3.在播放和暂停时，分别申请和销毁后台长时任务。
 
-```screen
+```TypeScript
 public async play(index: number = this.musicIndex) {
   Logger.info(TAG, `index is ${index},musicIndex is ${this.musicIndex}`)
   if (!this.mediaControlCenterHandle) {
@@ -913,7 +913,7 @@ public pause() {
 
 用户在应用内播放后，上滑结束应用进程，再进入播控中心，点击播放键拉起应用播放，或者点击历史歌单拉起应用播放，播控中心正确显示当前播放信息及播放状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/oLEMJyriTcym5BbsRbmnKA/zh-cn_image_0000002835388155.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6092F2CBA83A0B01883FFC60DDE564169871EE4461EFEE93B969F519CE4A7BA "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Qpc-jLNJRgajGB2c3fNMmQ/zh-cn_image_0000002806948498.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2EDDD5A22FC07E117F32262CD82D5D5053938E952D4BF4AE5E0EBC902729C6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/v0flXWEwS4e3k46X2rXr6A/zh-cn_image_0000002838605303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4262736C502801098AA474DA7C1DD2BAF1B8BB4B22796D43F90E1C0B0EFD34) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Tc4hvJDhRwOBc8Ex3ve0pg/zh-cn_image_0000002838725309.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DE7E06697DEA24ADF7B7999D9F3CDC5B51F3CB41D6FAC8C75FA36E0BA1151A)
 
 ### 实现原理
 
@@ -925,7 +925,7 @@ public pause() {
 
 2. 注册成功后，在配置文件中设置歌曲播放方法，即可实现一键冷启动播放。触发播控冷启动播放时，系统会在意图参数intentParam的歌单id为空，即解析出的entityId为空字符串时，由应用决定播放内容。触发歌单播放时，系统会将歌单的唯一标识id传回应用，应用可以在意图调用接口中，通过解析意图参数intentParam中的entityId，获取到歌单的id，实现对应歌单的播放。
 
-```screen
+```TypeScript
 export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
   onExecuteInUIAbilityBackgroundMode(intentName: string, intentParam: Record<string, Object>):
     Promise<insightIntent.ExecuteResult> {
@@ -953,9 +953,9 @@ export default class InsightIntentExecutorImpl extends InsightIntentExecutor {
 }
 ```
 
-3. 设置歌单信息，通过[setAVMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)接口设置当前播放的歌单信息，系统媒体信息根据应用上报实时刷新，若应用接入歌单功能，则确保在[AVMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)中一直携带歌单数据。
+1. 设置歌单信息，通过[setAVMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)接口设置当前播放的歌单信息，系统媒体信息根据应用上报实时刷新，若应用接入歌单功能，则确保在[AVMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)中一直携带歌单数据。
 
-```screen
+```TypeScript
 // Set metadata
 public async setAVMetadata() {
   this.musicIndex = AppStorage.get(AppStorageKeyConstants.KEY_SELECT_INDEX) ?

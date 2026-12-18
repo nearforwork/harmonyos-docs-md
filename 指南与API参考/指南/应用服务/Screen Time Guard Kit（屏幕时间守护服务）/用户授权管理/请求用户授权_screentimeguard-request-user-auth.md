@@ -2,15 +2,15 @@
 
 ## 场景介绍
 
-Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因此在功能启用前，必须获得用户的明确授权。应用可以调用请求用户授权接口，系统会弹出授权请求界面，明确告知用户功能的作用和必要性，并在用户允许之后，才可正常访问。如果用户未同意授权，则无法再提供相关管控能力，此时如果继续调用管控相关接口，会抛出用户未授权使用的错误码。
+Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因此在功能启用前，必须获得用户的明确授权。应用可以调用请求用户授权接口，系统将弹出授权请求界面，向用户说明功能的作用和必要性。用户授权后，方可正常使用相关功能。如果用户未同意授权，则无法再提供相关管控能力，此时如果继续调用管控相关接口，会抛出用户未授权使用的错误码。
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/O0evP8F0S2qpg7vnnlhLIw/zh-cn_image_0000002805986694.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF92208DA1C277E6B7733ECAC7D0CE24968A27DA1F0868DA93437E78F299B827)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Prr1uFvrRNmCLGiNE8x3Tg/zh-cn_image_0000002838525061.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9477B94CAB5A8013F4EF2A942ED94E95E485F84149A993880BCA2B26A6CC59)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Gwvx4_jvSDCuKXR4vP95Sg/zh-cn_image_0000002834466377.png?HW-CC-KV=V1&HW-CC-Date=20261215T061721Z&HW-CC-Expire=31536000000&HW-CC-Sign=16DDE9E3EE19B39E0F1C397D75699E2EF53CB857A132EF2272E20A64A7D9BD17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/I_aQcw-zTjSCYqcZv0eXEw/zh-cn_image_0000002810525158.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=B104C99940CC88142E321A4C9E221A4247337186A1E7C932177463CCE928F17D)
 
 流程说明：
 

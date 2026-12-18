@@ -8,11 +8,11 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/e1shqk_rSwCY0Gg_DTNhcA/zh-cn_image_0000002834466383.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D79799F7B3521FE1144A16BA7ECDF49C47F5C6D424F60644D7ECC60A7BCF9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/aAS0K9OETKexVuKBQpQI5w/zh-cn_image_0000002810525164.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=63572E2FDCE738DD6A86FBA1FEA4BB4F10CABCF286579575CE6C3D036D66584D)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jE13d_1HRzqjTNGqzmU5Rw/zh-cn_image_0000002806146630.png?HW-CC-KV=V1&HW-CC-Date=20261215T061722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CA84AF4E86323856379A77F56DB3011E47D0E1183B851C6217439BE4F95B9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/onW3f4KfS9GL8lLR_JXgJg/zh-cn_image_0000002838485097.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=63DEC60CACEED5DAA93A2CA1781BCBCE03D5FE8863394C828A6FEB918E254E61)
 
 流程说明：
 
@@ -28,7 +28,7 @@
 
 6. 若参数传入了启动时间，则在该时间启动管控策略；若参数没有传入启动时间，立即启动管控策略，并记录启动状态。
 
-7. 策略启动后，系统时间被设置为不可修改，若管控发起应用在[请求用户授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimeguard-request-user-auth#接口说明)时没有设置应用配置信息或应用配置为不可卸载，会被设置为不可卸载。
+7. 策略启动后，系统时间被设置为不可修改。若管控发起应用在[请求用户授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/screentimeguard-request-user-auth#接口说明)时未设置应用配置信息或应用配置为不可卸载，则该应用将被设置为不可卸载。
 
 8. 当到了管控生效的时间，管控开始生效，拉起extension进程，执行TimeGuardExtensionAbility的onStart回调。
 

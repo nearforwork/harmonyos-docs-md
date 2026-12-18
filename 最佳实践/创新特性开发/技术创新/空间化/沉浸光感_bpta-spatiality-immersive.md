@@ -6,7 +6,7 @@
 
 [沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/7tQRq_8xQeetmFzJAmouaw/zh-cn_image_0000002835546581.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCDB18C31AD2D44C117E931F28ECB1B3F542827EF2E113FB4C8C6C5F9460971B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/6P1mkBnSSge77e75hmSfMA/zh-cn_image_0000002838707099.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=77099D1C8A213BC6E6D6124E3F3750EE1287AE96551639F4033AB0A5F633A24F)
 
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
 
@@ -27,7 +27,7 @@
 
 沉浸光感视觉示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/sZdCJHkqS5ylKEpO3TQaEw/zh-cn_image_0000002835386603.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E828FEC66F75934C510638AF8046447AB0C6CC36BE213BAE3948434FD22EA91 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/C1AfCUwlR-quNHXPW9_JHQ/zh-cn_image_0000002810427172.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D1A76828C2098127D0688145C80541BB4A0D75FE07B8FBD52F75EC5CC30491)
 
 ### 沉浸光感的档位
 
@@ -43,53 +43,63 @@
 > 说明
 >
 > * 推荐使用默认值ADAPTIVE档位。该模式下，系统会根据当前设备的算力动态调整组件的材质效果，兼顾性能与显示效果。
-> * 若未采用系统自适应能力，请先调用[getSystemMaterialTypes()](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsmaterial#getsystemmaterialtypes&from=https://gitcode.com/self_dev/BestPractice/blob/dev/zh_CN/innovation-feature-development/technical-innovation/bpta-spatiality-immersive.md&lang=zh&theme=white)接口查询当前设备支持的材质能力，再根据查询结果选用相应的材质效果枚举：
+> * 若未采用系统自适应能力，请先调用[getSystemMaterialTypes()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ui-design-hdsmaterial#getsystemmaterialtypes)接口查询当前设备支持的材质能力，再根据查询结果选用相应的材质效果枚举：
 >   * 如果查询结果显示当前设备支持IMMERSIVE材质类型，可选用EXQUISITE或GENTLE效果。
 >   * 如果查询结果显示当前设备不支持IMMERSIVE材质类型，则建议使用SMOOTH效果，以降低卡顿和发热风险，保障用户体验。
 
-沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种"稀缺"视觉资源使用，具体参考[沉浸光感功耗优化](https://link.gitcode.com/?target=https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-constraints&from=https://gitcode.com/self_dev/BestPractice/blob/dev/zh_CN/innovation-feature-development/technical-innovation/bpta-spatiality-immersive.md&lang=zh&theme=white)。
+沉浸光感效果由材质滤镜、折射、高光、阴影等多层效果叠加而成，渲染时需要消耗GPU资源，不合理使用会显著增加功耗。在实际应用中，总体原则是将沉浸光感效果作为一种"稀缺"视觉资源使用，具体参考[沉浸光感功耗优化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-immersive-light-sense-constraints)。
 
 ## 沉浸光感适配方案
 
 沉浸光感的适配要从框架层面整体规划，核心策略是：
 
 * 采用HDS系列组件替代传统组件以直接获得沉浸效果，具体请参考[UI Design Kit（UI设计套件）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-kit-guide)下的[沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-component-material)。
-* 普通ArkUI组件通过应用级开启或者组件级开启方式[开启沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-enable)，具体请参考[UI开发（ArkTS声明式开发范式）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-development)下的[沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense)。
+
+* 普通ArkUI组件通过[应用级开启](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense#应用级开启)应用级开启或者[组件级开启](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense#组件级开启)组件级开启方式开启沉浸光感[开启沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-enable)，具体请参考[UI开发（ArkTS声明式开发范式）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-development)下的[沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense)。
 
 为有效实现沉浸光感效果，应遵循"从整体到局部"的适配原则：首先通过整体框架适配确立应用的基础视觉规范，为后续工作奠定基础；在此基础上，针对标题栏、底部导航及内容区域组件进行针对性调整，以确保视觉风格统一与交互体验连贯。
 
 ### 整体框架适配
 
-1. 采用HDS系列组件 应用需要将传统的Navigation、Tabs等组件替换为HDS系列组件：
+1. 采用HDS系列组件
 
+   应用需要将传统的Navigation、Tabs等组件替换为HDS系列组件：
    * **HDS导航（[HdsNavigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation)/[HdsNavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)）** ：通过设置[TitleBarStyleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebarstyleoptions)的systemMaterialEffect参数，可为标题栏按钮设置沉浸光感视效。
    * **HDS底部页签（[HdsTabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)）** ：通过设置[HdsTabsFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#hdstabsfloatingstyle)的systemMaterialEffect参数，可为底部页签设置沉浸光感视效。
 
    已采用HDS系列组件的应用，即可通过systemMaterialEffect属性配置沉浸光感效果，且始终跟随最新规范，大大减少了适配工作量。
-2. 普通组件开启沉浸光感 组件开启沉浸光感可以查看[组件适配沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-component-adaptation)，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
+2. 普通组件开启沉浸光感
 
-   本文通过组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
-   * 通过通用属性设置 通过设置组件的[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)属性来开启新材质效果。该属性本身是一个开关：
+   组件开启沉浸光感可以查看[组件适配沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-component-adaptation)，系统介绍各组件如何通过应用级开关与组件级配置开启沉浸光感，涵盖沉浸光感的视觉效果、设置方法及适配要点，帮助开发者快速完成沉浸光感的组件适配。
 
+   本文通过组件级开启组件级开启方式设置沉浸式系统材质，设置方式分三种方式开启：
+   * 通过通用属性设置
+
+     通过设置组件的[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)属性来开启新材质效果。该属性本身是一个开关：
      1. **开启效果**：.systemMaterial(new uiMaterial.ImmersiveMaterial())或者.systemMaterial(undefined)
      2. **关闭效果**：.systemMaterial(uiMaterial.Material.empty)
-   * 通过组件专属接口设置 当前支持设置的组件包括：Select下拉菜单的[menuSystemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-select#menusystemmaterial)、Navigation标题栏的[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navigationtitleoptions11)。
+   * 通过组件专属接口设置
 
+     当前支持设置的组件包括：Select下拉菜单的[menuSystemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-select#menusystemmaterial)、Navigation标题栏的[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navigationtitleoptions11)。
    * 弹窗类组件通过options参数中的systemMaterial字段设置。
 
    > 说明
    > * 开启沉浸光感，要确保应用的[targetAPIVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)不低于26.0.0。如果低版本适配，适配指导请参考[ArkTS API兼容性保护](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/arkts-api-compatibility-warning-elim)。
-   > * 沉浸光感开启后，除了弹窗类组件或方法、Slider、Toggle，其他组件仅在以下区域中生效：Navigation/NavDestination标题栏，或横向Tabs中barPosition为BarPosition.End的底部TabBar中。 弹窗类组件或方法包括：Popup、Tips、Menu、BindSheet、showActionMenu、AlertDialog、CustomDialog、ActionSheet、CalendarPickerDialog、DatePickerDialog、TextPickerDialog、TimePickerDialog、Toast、Select、AlphabetIndexer气泡弹窗、Text设置copyOption后长按或双击触发的文本菜单、SelectionMenu（结合bindSelectionMenu一起使用）。
    >
+   > * 沉浸光感开启后，除了弹窗类组件或方法、Slider、Toggle，其他组件仅在以下区域中生效：Navigation/NavDestination标题栏，或横向Tabs中barPosition为BarPosition.End的底部TabBar中。
+   >
+   >   弹窗类组件或方法包括：Popup、Tips、Menu、BindSheet、showActionMenu、AlertDialog、CustomDialog、ActionSheet、CalendarPickerDialog、DatePickerDialog、TextPickerDialog、TimePickerDialog、Toast、Select、AlphabetIndexer气泡弹窗、Text设置copyOption后长按或双击触发的文本菜单、SelectionMenu（结合bindSelectionMenu一起使用）。
    > * 沉浸光感开启后，需要大量GPU资源，具体的使用指导请参考[沉浸光感功耗优化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-constraints)，其余开启后的常见问题请参考[沉浸光感常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense-faq)。
 
 ### 标题栏适配
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/Hd6grXCBSNSM51NuWAcInA/zh-cn_image_0000002835546565.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14E136CE312311163B4A07889BF05A72A5C5AD57A646FDCE9CA1E93E2718905 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Xg4xNB8YRNelpV-Zi7kn2Q/zh-cn_image_0000002838587085.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=782EE8C7D87EA749980EE86A8C53B14DD48E240E932099113B4D4E7A035A78B7)
 
-* 标题栏使用材质 通过HdsNavigation或HdsNavDestination的[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性，可以配置标题栏的滚动效果与材质效果。
+* 标题栏使用材质
+
+  通过HdsNavigation或HdsNavDestination的[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性，可以配置标题栏的滚动效果与材质效果。
 
   关键属性值说明：
 
@@ -103,42 +113,51 @@
   >
   > 渐变模糊效果对比：
   > * IMMERSIVE_GRADIENT_BLUR（沉浸光感渐变模糊）：标题栏从完全透明渐变到模糊，模糊区域更大，过渡更自然，沉浸感更强。配合材质效果，呈现通透的视觉体验。
+  >
   > * GRADIENT_BLUR（渐变模糊）：标题栏从半透明渐变到模糊，过渡相对克制。配合材质效果，在通透与信息密度之间取得平衡。
   >
   > 两种效果都需要配合systemMaterialEffect材质属性使用，才能呈现完整的沉浸光感效果.
-* 标题栏和状态栏适配滑动显隐 在沉浸光感页面中，标题栏和状态栏支持滑动隐藏，具体可参考[标题栏动态显隐](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-navigation-dynamic-display-and-hiding)。具体实现方案如下：
+* 标题栏和状态栏适配滑动显隐
 
+  在沉浸光感页面中，标题栏和状态栏支持滑动隐藏，具体可参考[标题栏动态显隐](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-navigation-dynamic-display-and-hiding)。具体实现方案如下：
   1. 通过[dynamicHideTitleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#dynamichidetitlebar)属性的hideTitleArea和hideStatusBar分别启动标题栏、状态栏的动态显隐功能。
   2. 通过[dynamicHideTitleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#dynamichidetitlebar)属性的mode设置动态显隐模式，[HideMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#hidemode)支持三种模糊模式（SCROLL_UP_TO、SCROLL_UP、SCROLL_DOWN）以及混合模式（SCROLL_UP_TO_BLEND_SCROLL_UP）。
   3. 通过[bindToScrollable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#bindtoscrollable)属性绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
 
 ### 底部导航适配
 
-* 设置悬浮导航 设置[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)(true)以启用悬浮模糊背景，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)配置悬浮样式，可将HdsTabs切换为悬浮胶囊形态，并通过barBottomMargin调整与内容区域的间距，增强视觉轻盈感。
+* 设置悬浮导航
+
+  设置[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)(true)以启用悬浮模糊背景，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)配置悬浮样式，可将HdsTabs切换为悬浮胶囊形态，并通过barBottomMargin调整与内容区域的间距，增强视觉轻盈感。
 
   悬浮导航示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/b8bqS6b_Ttaia8Oiah3A-Q/zh-cn_image_0000002807106856.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEF3546E262FA4DD8B424CC61377B5BAF0AC9C2608388124FE1E53A47C48450 "单击放大")
-* 设置沉浸光感效果 悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/JXX5AF2HSNO-DkQYGCNLmA/zh-cn_image_0000002810587166.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BC82BC829126AE703DFF7E16ECBB5D53AC02356B85162F6077450F6EC89D72)
+* 设置沉浸光感效果
+
+  悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
 
   沉浸光感示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/_GZrcTcaQKe0LqO-m_4LHw/zh-cn_image_0000002835386591.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBDCB32D5916ADCB6B430A67879CBD769B668FD892371D748DB3BD274EFB422D "单击放大")
-* 沉浸式MiniBar 针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/qsNk8ahYROmV9A-SHTyJhw/zh-cn_image_0000002838707101.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FED6A8DD0F6AD2A7B4F2FB4D2BA371ABC76A66B19B52334ECA1F2BBC8690A70)
+* 沉浸式MiniBar
 
+  针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)。
   1. 设置HdsTabs布局位置[barPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barposition)和层级叠加[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)之后，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)方法的miniBar属性允许开发者自定义一个悬浮于屏幕底部的迷你控制中心。
   2. miniBarBuilder的配置通过[@Builder装饰器：自定义构建函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder)来创建自定义的迷你栏。
 
   MiniBar示意图如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/te3ctL0eQECZ_Yz9RFYllA/zh-cn_image_0000002835546559.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3721891AC832B8B7E754898A9E99407F429085FF7F9DB0FA21AB93D7FA3D774)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/EFLNH5S9SCK8GEJv3oGAMw/zh-cn_image_0000002810427174.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=325191BC0152A7C32F4AF811E8C39D59B26ADF519AEC946CB66812FEAA7050F2)
 
 ### 内容区域组件适配
 
 对于内容区域中的普通组件，可通过设置其[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)属性为ImmersiveMaterial实例来启用新材质效果。支持三个关键参数配置：
 
 * **style** ：用于定义材质视觉样式，可选值详见[ImmersiveStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uimaterial#immersivestyle)枚举。
+
 * **interactive**：控制是否启用交互形变效果。
+
 * **lightEffect**：用于配置光感交互反馈效果。
 
 > 说明
@@ -147,21 +166,23 @@
 
 效果示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/FttNoSfKRIOjdiFJVc73pw/zh-cn_image_0000002835386595.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=539841FB9F679CAA8AD10E70755A9C6E06EC5D0F476162068866B0DF2FC4C4A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ZUK0WoZYRhageNdK__rxqA/zh-cn_image_0000002838587087.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEC6F3C486F29D4E47467892FCA8B24050520382A7D29E55BAA46DC8FCDAAE6C)
 
 ## 场景一：应用首眼沉浸光感
 
 应用首眼是用户打开应用的第一印象，沉浸光感能让首眼效果焕然一新。基于HDS提供的HdsNavigation与HdsTabs组件，通过配置沉浸光感材质，即可打造精致的首眼视觉效果。
 
 |**首眼沉浸效果-强**|**首眼沉浸效果-均衡**|**首眼沉浸效果-弱**|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/0R4aUa_eQn6Qhv7fRahhyw/zh-cn_image_0000002807106862.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC7C248812AAAB079169A178E056F357EC8778090787A16B250F2AC118D7F203 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/4gCMHDHzSVSoWtInNwF9iw/zh-cn_image_0000002835546571.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7495CEDBDAE76BE96626DFF40A4B3F8627ECD4E50A5AC0A887F5AB00B9235CEC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/qEitK19CRrWmLTfQANoPxw/zh-cn_image_0000002835386587.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=583736AEC5793A902C9D7CCCDB612C2A103A071761304509A9CA0656DE302F75 "单击放大")|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/oJqo4IDvRM6VJfyPUfyDdA/zh-cn_image_0000002810587168.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7D38AFF5C7897611C66D0B9FE78EB5C00BC42BACD31BAC1284681A76779A64)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/tT720KXUTayePKn7kSSpog/zh-cn_image_0000002838707103.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A72B1EA038B775338061D03EB69CE2487E62311C82FDD2C9824632B43FA651FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/luvb_KSaRSOrOtSFZnlqwQ/zh-cn_image_0000002810427176.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B95470F625006EC6C3A7D801A49D2C1BB85A1DE9B86E631A5674EDEB52CBF6AF)|
 
 ### 列表标题栏适配光感
 
-* 标题栏使用材质 沉浸光感标题栏的实现通过设置titleBar.style.systemMaterialEffect以启用材质效果，设置titleBar.style.scrollEffectOpts以配置标题栏的滚动效果。
+* 标题栏使用材质
 
-  ```typescript
+  沉浸光感标题栏的实现通过设置titleBar.style.systemMaterialEffect以启用材质效果，设置titleBar.style.scrollEffectOpts以配置标题栏的滚动效果。
+
+  ```TypeScript
   import {
     hdsMaterial,
     HdsNavigation,
@@ -197,13 +218,14 @@
   > 说明
   >
   > [MaterialLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsmaterial#materiallevel)使用了this.customMaterialLevel.level，这意味着用户可以通过菜单动态切换沉浸光感的强度档位。
-* 标题栏和状态栏适配滑动隐藏 实现方案如下：
+* 标题栏和状态栏适配滑动隐藏
 
+  实现方案如下：
   1. 通过[dynamicHideTitleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#dynamichidetitlebar)属性的hideTitleArea和hideStatusBar分别设置为true，以启动标题栏、状态栏的动态显隐功能。
   2. 通过[dynamicHideTitleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#dynamichidetitlebar)属性的mode设置为HideMode.SCROLL_UP_TO，上滑到固定位置隐藏，下滑到固定位置显示。
   3. 通过[bindToScrollable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#bindtoscrollable)属性绑定内容区滚动组件，实现标题栏和状态栏模糊度与透明度的同步变化。
 
-  ```typescript
+  ```TypeScript
   .hideBackButton(false)
   .titleMode(HdsNavigationTitleMode.MINI)
   .dynamicHideTitleBar({
@@ -217,9 +239,11 @@
 
 ### 首页底部导航适配
 
-1. 使用悬浮导航 首页底部导航可通过HdsTabs悬浮模式实现，配置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性可自定义悬浮栏样式，包括圆角、背景色及位置偏移等参数，适配多设备布局需求。
+1. 使用悬浮导航
 
-   ```typescript
+   首页底部导航可通过HdsTabs悬浮模式实现，配置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性可自定义悬浮栏样式，包括圆角、背景色及位置偏移等参数，适配多设备布局需求。
+
+   ```TypeScript
    HdsTabs({ controller: this.controller }) {
      // ...
    }
@@ -248,9 +272,11 @@
    > 说明
    >
    > [MaterialLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsmaterial#materiallevel)使用了this.customMaterialLevel.level，这意味着用户可以通过菜单动态切换沉浸光感的强度档位。
-2. 适配新材质 悬浮导航栏的材质效果通过统一配置systemMaterialEffect的参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#systemmaterialparams)，让标题栏与悬浮导航栏呈现出协调一致的光感视觉风格。
+2. 适配新材质
 
-   ```typescript
+   悬浮导航栏的材质效果通过统一配置systemMaterialEffect的参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#systemmaterialparams)，让标题栏与悬浮导航栏呈现出协调一致的光感视觉风格。
+
+   ```TypeScript
    HdsNavigation() {
      // ...
    }
@@ -262,7 +288,7 @@
        systemMaterialEffect: {
          materialType: hdsMaterial.MaterialType.ADAPTIVE,
          materialLevel: this.customMaterialLevel.level,
-       },
+      },
      },
      // ...
    })
@@ -273,11 +299,11 @@
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-BC8RGXcSBaAbUCZi0lJQg/zh-cn_image_0000002835386607.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=98DB6743E17A0369A410510F9C85259BDD26817EC2E88BAAC0D7B57285C86371 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/mB4cQ9E5RS-F7AF0RICM9Q/zh-cn_image_0000002838587089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2325E235BECA9062AAA4ACDA7D4FDAA16B0766DAF5281DA8CF07D749D0FCAE8B)
 
 * 材质工具类封装
 
-  ```typescript
+  ```TypeScript
   import { uiMaterial } from '@kit.ArkUI';
   import { deviceInfo } from '@kit.BasicServicesKit';
   import { hdsMaterial } from '@kit.UIDesignKit';
@@ -304,10 +330,9 @@
   }
   ```
 
-
 * 菜单栏具体实现
 
-  ```typescript
+  ```TypeScript
   private menuId: string = 'MaterialLevelMenu' + this.currentIndex;
   private menus: HdsNavigationMenuContentOptions = {
     value: [
@@ -342,21 +367,25 @@
 自适应悬浮导航作为空间化核心交互能力，可通过HdsTabs的悬浮模式和MiniBar配置快速实现多设备适配，提升用户操作效率。效果示意如下图：
 
 |**自适应悬浮-展开**|**自适应悬浮-折叠1**|**自适应悬浮-折叠2**|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/BUYpPgsWQaWmvUWTw7ZMEQ/zh-cn_image_0000002807106866.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B09BCAE09EF48715DC8FF59FBD974992CF7BB87703D9AF0C6CDE938FAA87415 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/e7hetU9GRRG2xiXRwmkORQ/zh-cn_image_0000002806946950.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD345B9AE19CDD9854CFA3FE76C48FD21EE9C2E6CBF98B912EA5868F1D885EB "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/umY8doA9Rfe3_E6tPrJr_w/zh-cn_image_0000002807106858.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A30F69947056431DE7B8695F8CB47BD8A8A2D39590D1EC977190EF62CFEC28 "单击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/4e4MC0wtRNaHH8yBs_tybA/zh-cn_image_0000002810587170.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=84598A620445C097B50D42C1C267CE91CA087BA95E13118530BC304E0D9C0669)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ne3-CfOVQA62XQhZ_2SfHA/zh-cn_image_0000002838707105.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2F2F1D328D26DDEAF9AE618BEBB2C386785872016DF96883B2A4387A6772AC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/sKXsiV9vTw2wfualzok3FQ/zh-cn_image_0000002810427178.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4EFCBD3DB1EF4FA833F5F5B21B5641F5703DCA36C826E9584725EDDBB3702FB)|
 
 ### 沉浸式迷你栏
 
 在音乐播放场景中，采用主HdsTabs与可折叠MiniBar的组合方案。MiniBar作为嵌入HdsTabs的迷你控制栏，可灵活切换折叠/展开状态。示例效果折叠时呈现紧凑播放控制条，展开时展示完整播放信息与控制按钮，实现空间高效利用与操作便捷性的统一。
 
 1. 设置悬浮导航布局位置与层级叠加
+
    * 设置[barPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barposition)为BarPosition.End且[vertical](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#vertical)为false，使页签栏置于容器底部。
    * 设置[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)为true，使页签栏悬浮于内容之上。
-2. 设置沉浸光感 设置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)的materialType材质效果与materialLevel材质等级均为自适应（ADAPTIVE）模式。
+2. 设置沉浸光感
 
-3. 设置迷你栏 通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)方法的miniBar属性自定义迷你栏。
+   设置[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)的materialType材质效果与materialLevel材质等级均为自适应（ADAPTIVE）模式。
+3. 设置迷你栏
 
-```typescript
+   通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)方法的miniBar属性自定义迷你栏。
+
+```TypeScript
 import {
   HdsBarStyle,
   hdsMaterial,

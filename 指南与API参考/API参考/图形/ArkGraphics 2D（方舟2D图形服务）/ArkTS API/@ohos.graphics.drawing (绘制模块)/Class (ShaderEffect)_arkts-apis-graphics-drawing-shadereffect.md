@@ -196,7 +196,7 @@ static createLinearGradient(startPt: common2D.Point, endPt: common2D.Point, colo
 |pos|Array<number> |null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起点和终点之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/BuYxP4Q-SvWstCBTfnTEJw/zh-cn_image_0000002805988552.png?HW-CC-KV=V1&HW-CC-Date=20261215T061740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C858B119E42C7D87F35D0D026375887403B5CA7172AE066427FE70612584FE45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/A_-jQNKJQO2-aWTkD2V8ig/zh-cn_image_0000002838526909.png?HW-CC-KV=V1&HW-CC-Date=20261217T121154Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B2034BCCFF1376944E08F6D343CC67760B52FBC703B0D336A06103E7577681)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色的起始点和终点之间的相对位置，颜色之间使用渐变填充。
 
@@ -245,7 +245,7 @@ static createRadialGradient(centerPt: common2D.Point, radius: number, colors: Ar
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在圆心和圆边界之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/-GfjR7VSQreYVDigXav7nA/zh-cn_image_0000002834468245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061740Z&HW-CC-Expire=31536000000&HW-CC-Sign=4730146F340A617C2308667B1420203A3E8E98EC7D51A6B9A25810137D01E5B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9FpEKYNRRySmyKekc62YZQ/zh-cn_image_0000002810527006.png?HW-CC-KV=V1&HW-CC-Date=20261217T121154Z&HW-CC-Expire=31536000000&HW-CC-Sign=E26F0D038794199CA78043D832B6EB938CE46E5407C0FE9E2095250DACC47605)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色所在圆心和圆边界之间的相对位置，颜色之间使用渐变填充。
 
@@ -294,7 +294,7 @@ static createSweepGradient(centerPt: common2D.Point, colors: Array<number>, mode
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始角度和结束角度之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/o798k-mWQqGomg7-K1SmLw/zh-cn_image_0000002806148488.png?HW-CC-KV=V1&HW-CC-Date=20261215T061740Z&HW-CC-Expire=31536000000&HW-CC-Sign=33203D780CFA89D4ACE4BB3755C0E9444FE83D4995B8EE605B4AFB08203791EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/hongHNcKSkW-Umcrq_miEA/zh-cn_image_0000002838486939.png?HW-CC-KV=V1&HW-CC-Date=20261217T121154Z&HW-CC-Expire=31536000000&HW-CC-Sign=215E8852908E1DAC7611991B27FA32A1DC3DA6FB9A654F1F9BF674351F655ADE)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0，起始角度设置为0度，结束角度设置为180度后的显示效果。0.0对应0度的位置，0.75对应135度的位置，1.0对应180度的位置，颜色之间使用渐变填充。
 
@@ -344,7 +344,7 @@ static createConicalGradient(startPt: common2D.Point, startRadius: number, endPt
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始圆和结束圆之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/iV8Kh8OCQySwf00BbXW1SQ/zh-cn_image_0000002834388249.png?HW-CC-KV=V1&HW-CC-Date=20261215T061740Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D1FB3FFB0DE1002ADE2C181BD78800966BE2090AEC5A0487DAFD4AD8A05470)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NSqVy11oQ6aXlOuWZE8v-g/zh-cn_image_0000002810367012.png?HW-CC-KV=V1&HW-CC-Date=20261217T121154Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC658FE900456533F66424941AA08DD592584EF41B6BD1B693C7EBFC45A9FFB)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.5和1.0的绘制结果。左侧为起始圆不在结束圆内的绘制结果，右侧为起始圆在结束圆内的绘制结果。
 

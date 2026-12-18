@@ -38,13 +38,13 @@
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/1HcxCxO9TOSDi4MkPNTIiQ/zh-cn_image_0000002834385763.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A6FAE3907EDB4352D92DC68F66B91BF49A3F53A1332BEFC86FD689C3A78920B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Wvg5YrKsSuuyohz8RCq0jw/zh-cn_image_0000002810364546.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED486F569C1404C2576F86AB3A324EF9243FAAE751F55A0DBC62C2FF4377EF6)
 
 ### 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/zlLxCQmtT52LxBYdSrkHOg/zh-cn_image_0000002805986074.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA99FA4CACDA44A4C621C1C336DA26B201F6EA14F61334FEFAD5D0927BD3B48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/0ifyasLcQ3mQDbHU_eVICA/zh-cn_image_0000002838524443.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4FE9CF6323DF0EBA8F226016E6DF54DF4B64637853C8681DF6E80D62784AEFB)
 
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
 
@@ -370,13 +370,13 @@
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/t7ox3qOOSAGLBljmhvPepQ/zh-cn_image_0000002834465755.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2821E385469858E73777843CEB0BCBBE61D5529D9D7017F9AC2C32662B038A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xMEcvHsOQYaory-jrFJstg/zh-cn_image_0000002810524542.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A3E6A0E550A58235946B50245A08D8C28DFFEC2C3E9475DAFB21E4E2D8089F)
 
 ### 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/RtxR3WZrSD60S19SapFAyg/zh-cn_image_0000002806146004.png?HW-CC-KV=V1&HW-CC-Date=20261215T061720Z&HW-CC-Expire=31536000000&HW-CC-Sign=17326D83546C57841E538AEED413DE3A34D565E25647B39A9E3930B2A1323A37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1s2o6tysRjO_weqvLfGIwg/zh-cn_image_0000002838484475.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2BE52B1377AE075467C756A085982C7B8087FBB26CEE31FF8CF6C0F9CFAF03F)
 
 当点击录制按钮时，系统会调用异步方法来执行屏幕录制。关键过程如下：
 

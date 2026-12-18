@@ -3203,7 +3203,7 @@ GamePerformance_ErrorCode HMS_GamePerformance_UpdatePackageInfo (GamePerformance
 更新游戏包信息。
 > 说明
 >
-> 调用HMS_GamePerformance_UpdatePackageInfo前，必须已调用[HMS_GamePerformance_InitParameters_SetBundleName](#hms_gameperformance_initparameters_setbundlename)接口和[HMS_GamePerformance_InitParameters_SetAppVersion](#hms_gameperformance_initparameters_setappversion)接口，分别设置bundleName和appVersion。
+> 调用HMS_GamePerformance_UpdatePackageInfo前，必须已调用[HMS_GamePerformance_PackageInfo_SetBundleName](#hms_gameperformance_packageinfo_setbundlename)接口和[HMS_GamePerformance_PackageInfo_SetAppVersion](#hms_gameperformance_packageinfo_setappversion)接口，分别设置bundleName和appVersion。
 
 **起始版本：** 5.0.2(14)
 

@@ -27,7 +27,7 @@
 
 **图1** 同层渲染和非同层渲染区别
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FtQirSiQTYiDkwQ-GkBy-Q/zh-cn_image_0000002834385249.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3436C02EDE1D1DFB481E1B1E8EA931A6A05208ED6649D9F4B506A3F7091900E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/KbVcL293Sa27m1TT-lsjlg/zh-cn_image_0000002810364036.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC300E4331628AC51DFF5BE8BB3B2EBC292853F455C1B94B6A499A9299C73A0)
 
 ## 场景示例
 
@@ -35,7 +35,7 @@
 
 **图2** 页面效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/A9H7g_iJTOud8TTiOgKUkg/zh-cn_image_0000002805985560.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE377142873250B7E25474E0240E582B1837F819D7AAE4EFF67735B8414BC65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/UvafdycBRoOKsbhaIczDig/zh-cn_image_0000002838523933.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BB42B33A135B37980AFE588B5A917D22544D52DFF16574C95D51087E59CB49)
 
 提供承载的H5页面代码如下：
 
@@ -537,7 +537,7 @@ struct SearchComponent {
 
 **图3 **非同层渲染的Trace图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/kfzqdBhPQPCrwwAWc6ls_w/zh-cn_image_0000002834465243.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C356F7AC71363E6F3267F0C0DE48DF7A4083D0B7EC2BAFE97DCEC1C2F855DF0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/M5O8CS-BTJy3d94x6YlpJw/zh-cn_image_0000002810524032.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAA1FA3AF01F8C33AF252E3793053D5A8A0160A85066CF50A3D7BA832E50FC0C)
 
 非同层渲染的分析：
 
@@ -548,7 +548,7 @@ struct SearchComponent {
 
 **图4** 同层渲染的Trace图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NI_MA3V0SE-EaD_4xou-6A/zh-cn_image_0000002806145494.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51E7FC373B65B81F0C161EFA15AE6258AB3B90470C590A55FB8F0812D1D3F9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/d6PFSoXwTrSqxnHex0YPwA/zh-cn_image_0000002838483965.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=F188852EA201D9014751C0BD5914E006E074CEF6A857628F8365955EEEE7A645)
 
 同层渲染的分析：
 
@@ -559,7 +559,7 @@ struct SearchComponent {
 
 下表为各种方法完成原生组件加载（蓝线）前后几帧render_service侧的耗时对比（-1为完成前一帧，1为完成后一帧，以此类推）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/pKrjs1wrQO2_Yi3AKQyiJA/zh-cn_image_0000002834385251.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D68AB6D60F4641C6D4349C2FA0371CF8CA7FB7E73B345680F0F4FAC9D12807)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2aBAVjWLTYuEe6e7u0XWDw/zh-cn_image_0000002810364038.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=121191387EA8F6FBC6510CED24B47DD3D7FC9223BBCD82DDF7243B1BF745A2AE)
 
 从此表格可以看出，非同层渲染会导致render_service侧每帧耗时大幅提升，同层渲染相比起非同层渲染，并不影响render_service侧的每帧耗时。
 
@@ -571,7 +571,7 @@ struct SearchComponent {
 
 **图5** 非同层渲染滑动时单帧图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ohgkdy9eQRyZndR7dnb2kg/zh-cn_image_0000002805985562.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D0C1C4BB9A3F24D15D7274D1104A92039DF6373B3C23032DB58199D47A1C65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/mhFBvZHaR8OZBSPmReCrVQ/zh-cn_image_0000002838523935.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B30290F04F3987B01001D40A5D9297D432677B32FA996F9119307C1F2A972B)
 
 非同层渲染的分析：
 
@@ -582,7 +582,7 @@ struct SearchComponent {
 
 **图6** 同层渲染滑动时单帧图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/IRGGSEkGSIu8KZdfQN6rvQ/zh-cn_image_0000002834465245.png?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9394246A07A513A8412CFBDB2D653CEC1B9C9E01FE9AC93B4765354F7095445E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/r1T7CLBQRoSJZ9fVK5U-Bw/zh-cn_image_0000002810524034.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=075DAFCFA89DF3DF7D46D841FFF7E23DC59997285726A141E833B8EA00C6116C)
 
 同层渲染的分析：
 

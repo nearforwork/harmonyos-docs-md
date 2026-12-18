@@ -18,7 +18,7 @@
 
 ### 数据跨设备同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4lCJN-VPT3yT0gAuoy1iQw/zh-cn_image_0000002806144466.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3852584A71EB08712DC43445792B82CBA0262F95525A7BA0366997D4B7CAC2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/qydgsVo4SqiDGbGCdsQyFg/zh-cn_image_0000002810523000.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC0246E2729629A02AFC93C94B210AB2B56ED75688C796B42A2A4A5DD9F344B)
 
 业务将数据写入关系型数据库后，向数据管理服务发起同步请求。
 
@@ -44,7 +44,7 @@
 
 需要注意的是，该模式下不支持对其他设备同步过来的数据进行修改。这一限制旨在保障数据一致性与同步逻辑的稳定性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/A18ZP7zHRQaK6kvdy-zPSg/zh-cn_image_0000002834384225.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5171D5DF1DC564FAEC9341E9CA0E1CC94DE36E6537F48B13D85F8936BD8849)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/sZymVFoJQbyd_U7NBefp5w/zh-cn_image_0000002838482935.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=70D43CCF7DE62AF004C990CDAC18A637F0647677D1E36321A6E101690C1B5650)
 
 **单版本表模式**
 
@@ -52,7 +52,7 @@
 
 使用单版本表模式跨设备同步，需要配置schema文件，指定所需同步列以及解冲突列；单版本表模式同步数据支持修改对端设备同步过来的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ql6j8hEuQeCzXJ0bHyN7xw/zh-cn_image_0000002805984534.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061727Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF607E1CF6791ED70C0D6DA6F55DA47F248E477450FD7DC32BCE16792A7B7953)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/-impTMbOSeGikam-N-ldCw/zh-cn_image_0000002810363008.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=96064618DE56CCCEB0BE2E89BB3475DE318B70C58A3CA0C4046BCDD7ADA19802)
 
 ## 约束限制
 

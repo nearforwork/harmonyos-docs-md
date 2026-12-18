@@ -38,7 +38,7 @@ struct WebComponent {
 
 ### 启用/禁用手势强制缩放
 
-通过属性[forceEnableZoom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#forceenablezoom21)控制网页强制缩放功能，当设置为true时，手势缩放行为不受minimum-scale和maximum-scale以及user-scalable=no的限制。
+从API版本21开始，通过属性[forceEnableZoom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#forceenablezoom21)控制网页强制缩放功能，当设置为true时，手势缩放行为不受minimum-scale和maximum-scale以及user-scalable=no的限制。
 
 ### 启用/禁用网页键盘鼠标缩放
 
@@ -199,7 +199,7 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/y2w4sIuJQZa4F_bJcOiZlQ/zh-cn_image_0000002806145462.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=07115B8436B9C4C45591D6E7376399C52A45CE7E5228CFDEBCD7FC3630C85BB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/IWbj9LSiRh6ycdbbywZJlg/zh-cn_image_0000002838483933.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F8068B55D95F7AD624D0D3E05D0F6092C2FA40F9E4D88ED97D838CDF4D858D)
 
 ### 缩放页面到目标比例:
 
@@ -250,5 +250,5 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/tcnaT2sEQE2qLfTzkIbUgQ/zh-cn_image_0000002834385219.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061725Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6176B62807C23576B75CE83AA7D8325D9770824C7C7611E77A12D75BEE8414)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7W4F-hWtQXSLwZvRY6wpug/zh-cn_image_0000002810364006.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A29BB88DE847CFBDE2431A97BC4E10FC9292E492B724278357B70021461043)
 

@@ -15,7 +15,7 @@
 
 **图1** 算子工程编译示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/uTa63-UZQQq5jNvEDsW75g/zh-cn_image_0000002834466497.png?HW-CC-KV=V1&HW-CC-Date=20261215T061714Z&HW-CC-Expire=31536000000&HW-CC-Sign=5200575A7459CAA4AB47D87326F8CBA382DF32675410044B85D4E5887A5F82BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/B_srBF08T2aHGIw0J1RY0w/zh-cn_image_0000002810525278.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A650A13C160744E90E1F369CF56EC1FB35EB0A82C738F57CD944B7E4F65EA0)
 
 ## 编译步骤
 

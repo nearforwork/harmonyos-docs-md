@@ -6,21 +6,21 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 本文是音频播放系列文章的第2篇，实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LJNh96P5QpiK5FwlVLeOoA/zh-cn_image_0000002835546621.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32D41B6379A9772083C15756ED84C9BFF3D6A487E7A67DB3C8760249725D37F "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/85iZDrK5QSmkaVn00VXODA/zh-cn_image_0000002835386643.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6DA4191640BFDB53D61B71F3D02FA04AE63A04798F02979B28A131B4DC36117 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Ak30eMo5RN-UCWDC5whYHw/zh-cn_image_0000002806946988.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E524C678BF14244AA0FFA90896CA910F45BC09B003DC5CC821E74644B010A14A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/qGyz5NiuTBShTwDOtj_KRg/zh-cn_image_0000002838605297.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E511CA3419530FB248E43282C006B39989A6A51E8D89E372A566C52A33C2FD0F) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/YrhuqfGbQEClZ7kpSEVMkg/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D55DA59831AD20EFF0286C6CCAB914468ADB999FF835D35968C8FF4D46432D7) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/t9X-u2P3TzaB4j2i0qsqHw/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B654018B10AF235D7E1A2DDD8554FD72C24839F9F288173DB43588B42FC08B)
 
 ## 场景分析
 
 |场景名称|描述|实现方案|
-|:-------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[基础播控](#section1764813377511)|音频资源的加载、播放、暂停、退出等操作。|使用[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)接口实现。|
-|[跳转播放](#section16920851193717)|滑动进度条精准跳转到指定时间进行播放。|使用[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)实现进度条，在[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从跳转的目标位置开始获取歌曲资源并写入回调中，从而实现跳转播放。|
-|[静音播放](#section125715278533)|通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。|使用[OH_AudioRenderer_SetSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setsilentmodeandmixwithothers)方法控制静音状态。|
-|[切换歌曲播放](#section590418431566)|点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。|调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。|
-|[倍速设置](#section189460361122)|滑动倍速调节面板调节播放速度。|使用[OH_AudioRenderer_SetSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setspeed)设置播放倍速。|
-|[音量设置](#section88718617116)|滑动音量调节面板调节播放音量。|使用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)设置播放音量。|
-|[接入播控中心](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section06660114245)|通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式|具体原理、方案和开发步骤参考[接入播控中心](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section06660114245)。本篇文章不再赘述。|
-|[后台播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section1749719114143)|音频切换到后台播放。|具体原理、方案和开发步骤参考[后台播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section1749719114143)。本篇文章不再赘述。|
-|[接入播控中心冷启动和历史歌单](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section476545143517)|应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。|具体原理、方案和开发步骤参考[接入播控中心冷启动和历史歌单](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section476545143517)。本篇文章不再赘述。|
+|:--------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[基础播控](#基础播控)|音频资源的加载、播放、暂停、退出等操作。|使用[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)接口实现。|
+|[跳转播放](#跳转播放)|滑动进度条精准跳转到指定时间进行播放。|使用[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)组件实现进度条，在[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从跳转的目标位置开始获取歌曲资源并写入回调中，从而实现跳转播放。|
+|[静音播放](#静音播放)|通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。|使用[OH_AudioRenderer_SetSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setsilentmodeandmixwithothers)方法控制静音状态。|
+|[切换歌曲播放](#切换歌曲播放)|点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。|调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中， 将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。|
+|[倍速设置](#倍速设置)|滑动倍速调节面板调节播放速度。|使用[OH_AudioRenderer_SetSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setspeed)设置播放倍速。|
+|[音量设置](#音量设置)|滑动音量调节面板调节播放音量。|使用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)设置播放音量。|
+|[接入播控中心](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#接入播控中心)|通过播控中心，控制播放、暂停、切换音频、调整播放进度、切换循环模式|具体原理、方案和开发步骤参考[接入播控中心](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#接入播控中心)。本篇文章不再赘述。|
+|[后台播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#后台播放)|音频切换到后台播放。|具体原理、方案和开发步骤参考[后台播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#后台播放)。本篇文章不再赘述。|
+|[接入播控中心冷启动和历史歌单](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#接入播控中心冷启动和历史歌单)|应用退出后，播控中心显示历史歌单，点击播控中心播放按钮拉起应用播放，或者点击歌单拉起应用播放。|具体原理、方案和开发步骤参考[接入播控中心冷启动和历史歌单](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#接入播控中心冷启动和历史歌单)。本篇文章不再赘述。|
 |[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/power-saving-for-playback)|低功耗音频播放是一种通过软硬芯协同设计实现的音频渲染方案。其核心机制是增大音频渲染器的内部缓存，使系统能够一次性填充大量音频数据，从而允许主处理器长时间休眠，减少频繁处理音频数据的功耗，显著降低系统级功耗负载。|具体介绍和实现方案参考：[低功耗音频播放](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/power-saving-for-playback)。|
 
 ## 基础播控
@@ -28,8 +28,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 ### 场景描述
 
 通过[OHAudio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio)接口实现核心音频播放控制能力，包括音频资源加载、播放、暂停、停止及退出等操作。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ixOgrwlDTVupvjM200JrTQ/zh-cn_image_0000002806946992.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B13D83E30000FF1BACFA60E243C928DF58588CE7939453481A88D7BE5112F5B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/7MR-Y188ReaPFDklvWKdfw/zh-cn_image_0000002810445402.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB2B5A07B109E6F8E608B6372AF906DE7273ACFBFECE6A3603FA7445213AC35)
 
 ### 实现原理
 
@@ -39,7 +38,7 @@ OHAudio是用于音频播放的Native API，仅支持PCM格式的音频。指导
 
 1. 创建音频流构造器实例。
 
-```screen
+```CPP
 void OHAudioPlayer::InitPlayer() {
     // Check the residual status of the previous player
     if ((audioRenderer != nullptr) || (rendererBuilder != nullptr) || (audioFileOprInfo != nullptr)) {
@@ -95,9 +94,9 @@ void OHAudioPlayer::InitPlayer() {
 }
 ```
 
-2. 加载歌曲资源。
+1. 加载歌曲资源。
 
-```screen
+```CPP
 void OHAudioPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_t songDuration,
                                  uint32_t songFileOffset) {
     if (audioFileOprInfo == nullptr) {
@@ -122,9 +121,9 @@ void OHAudioPlayer::LoadSongInfo(uint32_t songFd, uint32_t songFileSize, uint32_
 }
 ```
 
-3. 调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口设置写入音频数据的回调函数，将获取的歌曲资源写入回调函数中，实现资源加载。
+1. 调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口设置写入音频数据的回调函数，将获取的歌曲资源写入回调函数中，实现资源加载。
 
-```screen
+```CPP
 // Custom data write function
 static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
                                                                   void *userData, void *audioData,
@@ -153,9 +152,9 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 }
 ```
 
-4. 播放音频。
+1. 播放音频。
 
-```screen
+```CPP
 void OHAudioPlayer::PlaySong() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -172,9 +171,9 @@ void OHAudioPlayer::PlaySong() {
 }
 ```
 
-5. 暂停播放。
+1. 暂停播放。
 
-```screen
+```CPP
 void OHAudioPlayer::PauseSong() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -191,9 +190,9 @@ void OHAudioPlayer::PauseSong() {
 }
 ```
 
-6. 停止播放。
+1. 停止播放。
 
-```screen
+```CPP
 void OHAudioPlayer::StopSong() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -214,9 +213,9 @@ void OHAudioPlayer::StopSong() {
 }
 ```
 
-7. 释放实例，退出播放。
+1. 释放实例，退出播放。
 
-```screen
+```CPP
 void OHAudioPlayer::ReleasePlayer() {
     if (rendererBuilder != nullptr) {
         OH_AudioStreamBuilder_Destroy(rendererBuilder);
@@ -243,11 +242,11 @@ void OHAudioPlayer::ReleasePlayer() {
 
 通过点击或拖动进度条精准跳转到指定时间进行播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/9Dv7l5vUQl2_Th-zA7L4Sw/zh-cn_image_0000002806946994.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7494B6B4A3A13CCE96F4772F332EFB109C9D3E323AAB0F3A189B180E08991B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/WgzYTl9bTAK_lSmslG3h4Q/zh-cn_image_0000002838725303.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C68388AF844C242A99FF37EE1CD2B2DB44B249CBDE25B37C58DC5BC16D896A8)
 
 ### 实现原理
 
-在[基于AudioRender播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section16920851193717)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section5752111843915)一节中，介绍了通过每1s走过的字节数来判断对应资源起始位置的方法来实现seek，本章节将介绍另一种实现方法，通过计算目标时间和歌曲总时长的比例，来计算目标时间对应的音频帧的起始位置。音频本质上是连续的采样流，无论采集、编码、播放、网络传输等均无法逐字节处理，必须按音频帧分块处理。
+在[基于AudioRenderer播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#跳转播放)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#实现原理-1)一节中，介绍了通过每1s走过的字节数来判断对应资源起始位置的方法来实现seek，本章节将介绍另一种实现方法，通过计算目标时间和歌曲总时长的比例，来计算目标时间对应的音频帧的起始位置。音频本质上是连续的采样流，无论采集、编码、播放、网络传输等均无法逐字节处理，必须按音频帧分块处理。
 > 注意
 >
 > 通过比例计算要注意，计算出目标时间对应的目标字节位置后，下一步要计算目标字节数对应的目标音频帧的起始位置，以音频帧的起始位置为准，不能随便以目标字节数为此次的播放起始位置，否则会因为当前播放的音频帧不完整，从而产生杂音。
@@ -256,13 +255,13 @@ void OHAudioPlayer::ReleasePlayer() {
 >
 > 目标音频帧的起始位置 = 跳转的目标字节位置 - （跳转的目标字节位置 % 每1秒PCM对应的字节数）。
 >
-> 每1秒PCM对应的字节数的计算方法参考[基于AudioRender播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section16920851193717)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#section5752111843915)。
+> 每1秒PCM对应的字节数的计算方法参考[基于AudioRenderer播放PCM音频](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer)中[跳转播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#跳转播放)的[实现原理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-playing-pcm-audio-based-audiorenderer#实现原理-1)。
 
 ### 开发步骤
 
 1. 根据配置信息，计算每1秒PCM对应的字节数。
 
-```screen
+```CPP
 // Configure audio parameters
 // Set audio sample rate
 (void)OH_AudioStreamBuilder_SetSamplingRate(rendererBuilder, 48000);
@@ -274,9 +273,9 @@ void OHAudioPlayer::ReleasePlayer() {
 SecondBufferWalk = (48000 * 2 * 16) / 8;
 ```
 
-2. 计算目标时间对应的音频帧起始位置。
+1. 计算目标时间对应的音频帧起始位置。
 
-```screen
+```CPP
 // Get audio file offset value by seek timeStamp
 static uint32_t GetAudioFileOffset(uint32_t songDuration, float targetTimeStamp, uint32_t fileSize) {
     uint32_t fileOffset = floor((targetTimeStamp / songDuration) * fileSize);
@@ -289,9 +288,9 @@ static uint32_t GetAudioFileOffset(uint32_t songDuration, float targetTimeStamp,
 }
 ```
 
-3. 执行跳转方法，计算出对应的起始位置。
+1. 执行跳转方法，计算出对应的起始位置。
 
-```screen
+```CPP
 void OHAudioPlayer::SeekPlaySong(uint32_t timeStamp) {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -321,9 +320,9 @@ void OHAudioPlayer::SeekPlaySong(uint32_t timeStamp) {
 }
 ```
 
-4. 在[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。
+1. 在[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)设置的回调函数中，从对应的起始位置开始获取歌曲资源并写入回调中，从而实现跳转播放。
 
-```screen
+```CPP
 // Custom data write function
 static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
                                                                   void *userData, void *audioData,
@@ -358,7 +357,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 通过界面按钮切换音频播放静音状态，实现一键开启或关闭静音。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/OTSbhKxYRc6IaxeJqmi_ug/zh-cn_image_0000002807106908.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=319B9EA25B2EF5B5CDDA3B8FE6D7E4B3E2E9537499D26690893DED703713C131 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/pYDJkYHeS6eYyZm-hwXZrg/zh-cn_image_0000002838605299.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC39C09B4BB2E225028C76661C9DDB4DB2DB7315F6AEB1449051606890847F74)
 
 ### 实现原理
 
@@ -368,7 +367,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 调用[OH_AudioRenderer_SetSilentModeAndMixWithOthers()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setsilentmodeandmixwithothers)接口，第二个入参中传入true，即可设置成静音播放模式。
 
-```screen
+```CPP
 void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -391,7 +390,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 点击上一首、下一首或歌单列表中的其他歌曲来进行切换歌曲播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wrOSKAAUR8GeiOIMGp4oow/zh-cn_image_0000002806946980.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8DC08913D89EB74B831687ECAA9815DB2572A280DFAC266F8870CD7400FFE5A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/9h6re8MxTgu8yJN2K926cg/zh-cn_image_0000002838725305.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEDE3A840EFD867BF19EE91A8D96E02D69238262E5D8B4818F3142DC72B9B4DB)
 
 ### 实现原理
 
@@ -401,7 +400,7 @@ void OHAudioPlayer::SetSilentMode(bool isSilentMode) {
 
 1. 停止当前播放的歌曲，并且清空缓存，防止杂音。
 
-```screen
+```CPP
 void OHAudioPlayer::StopSong() {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -422,9 +421,9 @@ void OHAudioPlayer::StopSong() {
 }
 ```
 
-2. 根据切换模式，获取下一首歌曲的资源后，执行播放。
+1. 根据切换模式，获取下一首歌曲的资源后，执行播放。
 
-```screen
+```TypeScript
 async playNext() {
   await this.stop();
   let nextIndex = this.musicIndex;
@@ -445,15 +444,15 @@ async playNext() {
       break;
   }
   this.updateMusicIndex(nextIndex);
-  await this.loadSongAsset();
+  await this.loadSongAssent();
   Logger.info(TAG, `nextIndex is ${nextIndex}`);
   await this.play();
 }
 ```
 
-3. 调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。
+1. 调用[OH_AudioStreamBuilder_SetRendererWriteDataCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostreambuilder-h#oh_audiostreambuilder_setrendererwritedatacallback)接口，设置写入音频数据的回调。在回调函数中，将获取到的不同的歌曲资源写入数据缓冲区，实现播放不同歌曲的功能。
 
-```screen
+```CPP
 // Custom data write function
 static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused]] OH_AudioRenderer *audioRenderer,
                                                                   void *userData, void *audioData,
@@ -488,7 +487,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 滑动倍速调节面板调节播放速度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q9AsEKlXTRq4rjvB83aVzw/zh-cn_image_0000002835546609.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE9DB3B52D9FC696A586E5084B196F0AEA0D6BA98E58402A3FE8DD346A513C6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/sfT1qwsZQ-61YyyQnh3log/zh-cn_image_0000002810605380.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F73CC06EC584AB158428D58E5D0E68FC9AE26C728D76CAEC517C8C291BF72CF)
 
 ### 实现原理
 
@@ -498,7 +497,7 @@ static OH_AudioData_Callback_Result OnAudioRendererWriteDataEvent([[maybe_unused
 
 1. 通过调节面板获取速度值，传入[OH_AudioRenderer_SetSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setspeed)接口中。
 
-```screen
+```TypeScript
 Slider({
   value: this.speed,
   min: 0.25,
@@ -516,9 +515,9 @@ Slider({
   })
 ```
 
-2. 根据支持的倍数范围，通过[OH_AudioRenderer_SetSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setspeed)接口设置播放的倍数值。
+1. 根据支持的倍数范围，通过[OH_AudioRenderer_SetSpeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setspeed)接口设置播放的倍数值。
 
-```cpp
+```CPP
 void OHAudioPlayer::SetPlayingSpeed(float speed) {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");
@@ -540,7 +539,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 滑动音量调节面板调节播放音量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/o8xSrD5nS-CxWzrYn0advg/zh-cn_image_0000002807106890.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE178D51DD9658D138AD7DCB820BA9CA26D5992B9BD1ABF42A73AB4BB03F4D11 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/k4TjeGKBQCO-uvyhS0FTDQ/zh-cn_image_0000002810605382.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F9171308C6FBC34C7F4EFF4673A18384134048ACAE5ECF477EDEDF6D0EB239)
 
 ### 实现原理
 
@@ -550,7 +549,7 @@ void OHAudioPlayer::SetPlayingSpeed(float speed) {
 
 1. 通过调节面板获取音量值，传入[setVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#setvolume9)接口中。
 
-```screen
+```TypeScript
 Slider({
   value: this.volume,
   min: 0,
@@ -566,9 +565,9 @@ Slider({
   })
 ```
 
-2. 调用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)接口，第二个参数中传入设置的音量值，设置当前音频流音量。
+1. 调用[OH_AudioRenderer_SetVolume()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_setvolume)接口，第二个参数中传入设置的音量值，设置当前音频流音量。
 
-```screen
+```CPP
 void OHAudioPlayer::SetPlayingVolume(float volume) {
     if (audioRenderer == nullptr) {
         OH_LOG_ERROR(LOG_APP, "The audioRenderer is null.");

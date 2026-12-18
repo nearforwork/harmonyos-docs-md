@@ -7,9 +7,9 @@
 当需要在ArkTS上并发实例间传递Array时，可以通过传递Array引用提升传递性能。
 > 说明
 >
-> 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
+> * 本模块首批接口从API version 12开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
 >
-> 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
+> * 此模块仅支持在ArkTS文件（文件后缀为.ets）中导入使用。
 
 文档中存在泛型的使用，涉及以下泛型标记符：
 
@@ -29,7 +29,7 @@ import { collections } from '@kit.ArkTS';
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -45,7 +45,7 @@ constructor()
 
 创建一个ArkTS Array的构造函数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -71,7 +71,7 @@ constructor(first: T, ...left: T[])
 
 ArkTS Array的构造函数，通过开发者提供的元素进行初始化。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -104,7 +104,7 @@ constructor(...items: T[])
 
 ArkTS Array的构造函数，通过开发者提供的元素进行初始化。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -137,7 +137,7 @@ static create<T>(arrayLength: number, initialValue: T): Array<T>
 
 生成一个固定长度的Array，其中，每个元素的初始值为initialValue。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -176,7 +176,7 @@ static from<T>(arrayLike: ArrayLike<T>): Array<T>
 
 从一个实现了ArrayLike接口的对象创建一个新的ArkTS Array。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -222,7 +222,7 @@ static from<T>(iterable: Iterable<T>): Array<T>
 
 从一个实现了Iterable接口的对象创建一个新的ArkTS Array。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -265,7 +265,7 @@ static from<T>(arrayLike: ArrayLike<T> | Iterable<T>, mapFn: ArrayFromMapFn<T, T
 
 从一个实现了ArrayLike接口或Iterable接口的对象创建一个新的ArkTS Array，并且使用自定义函数处理每个数组元素。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -298,7 +298,7 @@ static from<U, T>(arrayLike: ArrayLike<U> | Iterable<U>, mapFn: ArrayFromMapFn<U
 
 从一个实现了ArrayLike接口或Iterable接口的对象创建一个新的ArkTS Array，并且使用自定义函数处理每个数组元素，接口对象的元素类型可以和数组元素的类型不一样。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -331,7 +331,7 @@ static isArray(value: Object | undefined | null): boolean
 
 检查传入的参数是否是一个ArkTS Array。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -363,7 +363,7 @@ static of<T>(...items: T[]): Array<T>
 
 通过可变数量的参数创建一个新的ArkTS Array。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -394,7 +394,7 @@ copyWithin(target: number, start: number, end?: number): Array<T>
 
 从ArkTS Array指定范围内的元素依次拷贝到目标位置。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -437,7 +437,7 @@ lastIndexOf(searchElement: T, fromIndex?: number): number
 
 返回ArkTS Array实例中最后一次出现searchElement的索引，如果对象不包含，则为-1。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -481,7 +481,7 @@ some(predicate: ArrayPredicateFn<T, Array<T>>): boolean
 
 测试ArkTS Array是否存在满足指定条件的元素。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -521,7 +521,7 @@ reduceRight(callbackFn: ArrayReduceCallback<T, T, Array<T>>): T
 
 对Array中的每个元素按照从右到左顺序执行回调函数，将其结果作为累加值，并返回最终的结果。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -562,7 +562,7 @@ reduceRight<U = T>(callbackFn: ArrayReduceCallback<U, T, Array<T>>, initialValue
 
 与 [reduceRight](#reduceright18)方法类似，但它接受一个初始值作为第二个参数，用于在Array从右到左顺序遍历开始前初始化累加器。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -605,7 +605,7 @@ pop(): T | undefined
 
 从ArkTS Array中移除并返回最后一个元素。如果Array为空，则返回undefined，且Array不发生变化。
 
-**元服务API**：从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -639,7 +639,7 @@ push(...items: T[]): number
 
 在ArkTS Array的末尾添加元素，并返回新的Array长度。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -679,7 +679,7 @@ join(separator?: string): string
 
 将ArkTS Array的所有元素连接成一个字符串，元素之间可以用指定的分隔符分隔。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -719,7 +719,7 @@ shift(): T | undefined
 
 从ArkTS Array中移除并返回第一个元素。如果Array为空，则返回undefined，且Array不发生变化。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -753,7 +753,7 @@ reverse(): Array<T>
 
 反转ArkTS Array数组中的元素，并返回同一数组的引用。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -788,7 +788,7 @@ unshift(...items: T[]): number
 
 在ArkTS Array的首端插入元素，并返回新的Array长度。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -828,7 +828,7 @@ toString(): string
 
 ArkTS数组转换为字符串。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -863,7 +863,7 @@ slice(start?: number, end?: number): Array<T>
 
 返回一个新的Array，该Array是原始ArkTS Array的切片。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -904,7 +904,7 @@ sort(compareFn?: (a: T, b: T) => number): Array<T>
 
 对ArkTS Array进行排序，并返回排序后的Array。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -945,7 +945,7 @@ indexOf(searchElement: T, fromIndex?: number): number
 
 返回在ArkTS Array中搜索元素首次出现的索引，如果不存在则返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -986,7 +986,7 @@ forEach(callbackFn: (value: T, index: number, array: Array<T>) => void): void
 
 对Array中的每个元素执行提供的回调函数。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1022,7 +1022,7 @@ map<U>(callbackFn: (value: T, index: number, array: Array<T>) => U): Array<U>
 
 对Array中的每个元素执行提供的回调函数，并返回一个新的Array，该Array包含回调函数的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1066,7 +1066,7 @@ filter(predicate: (value: T, index: number, array: Array<T>) => boolean): Array<
 
 返回一个新Array，其中包含通过指定回调函数测试的所有元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1106,7 +1106,7 @@ reduce(callbackFn: (previousValue: T, currentValue: T, currentIndex: number, arr
 
 对Array中的每个元素执行回调函数，将其结果作为累加值，并返回最终的结果。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1146,7 +1146,7 @@ reduce<U>(callbackFn: (previousValue: U, currentValue: T, currentIndex: number, 
 
 与 reduce方法类似，但它接受一个初始值作为第二个参数，用于在Array遍历开始前初始化累加器。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1188,7 +1188,7 @@ at(index: number): T | undefined
 
 返回Array中指定索引位置的元素。
 
-**元服务API**：从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1228,7 +1228,7 @@ entries(): IterableIterator<[number, T]>
 
 返回一个新的可迭代对象，该对象包含Array中每个元素的键值对。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1263,7 +1263,7 @@ keys(): IterableIterator<number>
 
 返回一个新的可迭代对象，该对象包含Array中每个元素的索引。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1300,7 +1300,7 @@ values(): IterableIterator<T>
 
 返回一个新的可迭代对象，该对象包含Array中每个元素的值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1337,7 +1337,7 @@ find(predicate: (value: T, index: number, obj: Array<T>) => boolean): T | undefi
 
 返回Array中第一个满足指定测试函数的元素的值，如果所有元素都不满足，则返回undefined。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1377,7 +1377,7 @@ includes(searchElement: T, fromIndex?: number): boolean
 
 判断Array是否包含指定的元素，并返回一个布尔值。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1418,7 +1418,7 @@ findIndex(predicate: (value: T, index: number, obj: Array<T>) => boolean): numbe
 
 返回Array中第一个满足指定测试函数的元素的索引，如果所有元素都不满足，则返回-1。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1458,7 +1458,7 @@ fill(value: T, start?: number, end?: number): Array<T>
 
 使用指定的值填充Array中指定范围的所有元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1500,7 +1500,7 @@ shrinkTo(arrayLength: number): void
 
 使Array收缩到指定长度。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1537,7 +1537,7 @@ extendTo(arrayLength: number, initialValue: T): void
 
 使Array扩展到指定长度，扩展的部分使用给定值填充。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1575,7 +1575,7 @@ concat(...items: ConcatArray<T>[]): Array<T>
 
 拼接两个或多个数组。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1618,7 +1618,7 @@ splice(start: number): Array<T>
 
 删除Array中指定位置(start)以及之后的所有元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1658,7 +1658,7 @@ every(predicate: ArrayPredicateFn<T, Array<T>>): boolean
 
 测试ArkTS Array中的所有元素是否满足指定条件。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1698,7 +1698,7 @@ toLocaleString(): string
 
 根据当前应用的系统地区获取符合当前文化习惯的字符串表示形式，让每个元素调用自己的toLocaleString方法转换为字符串，然后使用逗号将每个元素的结果字符串按照顺序拼接成字符串。
 
-**元服务API**： 从API version 18开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1734,7 +1734,7 @@ splice(start: number, deleteCount: number, ...items: T[]): Array<T>
 
 删除Array中指定位置的元素，需要时在Array的指定位置插入新元素。
 
-**元服务API**：从API version 12 开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1785,9 +1785,9 @@ containsAll(elements: Array<T>): boolean
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1833,9 +1833,9 @@ containsAll(elements: readonly T[]): boolean
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1881,9 +1881,9 @@ retainAll(elements: Array<T>): boolean
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1932,9 +1932,9 @@ retainAll(elements: readonly T[]): boolean
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1979,9 +1979,9 @@ retainAll(predicate: [ArrayElementPredicateFn](https://developer.huawei.com/cons
 
 **起始版本：** 26.0.1
 
-**模型约束**：此接口仅可在Stage模型下使用。
+**模型约束：** 此接口仅可在Stage模型下使用。
 
-**元服务API**：从API版本26.0.1开始，该接口支持在元服务中使用。
+**元服务API：** 从API版本26.0.1开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2026,7 +2026,7 @@ console.info("predicateArr = " + predicateArr.toString()); // bar,bar
 >
 > 本接口不支持在.ets文件中使用。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2062,7 +2062,7 @@ for (let item of array) {
 
 返回Array指定索引位置的元素。
 
-**元服务API**： 从API version 12开始，该接口支持在元服务中使用。
+**元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2078,7 +2078,7 @@ for (let item of array) {
 |:-|:--------------|
 |T|Array给定的元素数据类型。|
 
-**错误码**：
+**错误码：**
 
 以下错误码详细介绍请参考[语言基础类库错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-utils)。
 

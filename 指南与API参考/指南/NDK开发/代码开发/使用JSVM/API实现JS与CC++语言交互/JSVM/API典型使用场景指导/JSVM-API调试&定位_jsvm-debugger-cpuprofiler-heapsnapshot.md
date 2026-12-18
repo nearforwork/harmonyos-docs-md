@@ -192,19 +192,19 @@ static void EnableInspector(JSVM_Env env) {
 
 1. Chrome浏览器中打开 chrome://inspect/#devices，勾选以下内容：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Pb8vyVP2S92j-sIBID0-qA/zh-cn_image_0000002834386613.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AA2E41F628735861902D61BD4AD241C29512F0E660FFFA92F083979912E9E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-oOLjis0Qo6l3jRPbfQb5Q/zh-cn_image_0000002810365390.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=E021080151367DC57634B59837B48ECF3AF5780D08369586633B7CF062F4372F)
 2. 执行端口转发命令：hdc fport [开发者个人计算机侧端口号] [端侧端口号]
 
    例如：hdc fport tcp:9227 tcp:9226
 3. 点击Port forwarding按钮，左侧输入开发者个人计算机侧端口，右侧输入端侧端口号，点击done。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/9EpZxJ1NSeeDJ-IA0EP-BQ/zh-cn_image_0000002805986924.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D7E6FA4AF1269A2449945F1E181B463544FE9C3B7A64B43FC61C9E82F399177)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/vR1XeySkRaa1sLV-M99fzA/zh-cn_image_0000002838525289.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64404B9FF122AA4A38C58B780BB23B2140958D9C799B5DF716FFA37521A5317)
 4. 点击Configure按钮，输入开发者个人计算机侧的端口号，如localhost:9227。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/BG9XQAutTHWLdMjiEOMlhA/zh-cn_image_0000002834466607.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3C41B4494CDB5F26E1267BD26EFA0B0A96201C49A5BCD37AC1906FE319027E7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eS2ruuQ1TXWDw9Cx9pv3Ww/zh-cn_image_0000002810525386.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=1997842B2C9CEF6C9D49F5ECCF88DFCCC9E9C4362DF4D9714328DDC8B71C6014)
 5. 稍等片刻，会在target下出现调试的内容，点击inspect即可调试。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/GX3MgB23SOuldzxEvrCbEw/zh-cn_image_0000002806146854.png?HW-CC-KV=V1&HW-CC-Date=20261215T061715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B36EB8F69501594535878B05D88F972A4FDFE6CE07F342DEECA4FF0B4F1904C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ygOKbitETqCMiFt3_a_mkA/zh-cn_image_0000002838485319.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A77E1ECB94FC146D4F2202DD9EF34B0F5168DAF642F9E19480F26D777F83F79)
 
 ### 使用 websocket 端口进行调试
 

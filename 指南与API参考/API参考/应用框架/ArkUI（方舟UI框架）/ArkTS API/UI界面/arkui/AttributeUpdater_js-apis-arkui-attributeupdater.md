@@ -8,6 +8,20 @@
 > * 从API version 12开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
 >
 > * 本模块接口仅可在Stage模型下使用。
+>
+> * 当与属性方法同时设置，或在AttributeUpdater中实现applyNormalAttribute等方法时，AttributeUpdater会与状态管理更新机制同时生效，易出现混淆。因此，不建议在同一组件上同时使用属性方法（状态管理机制）和AttributeUpdater属性直通更新两种方式设置相同属性。
+>
+> * 当与属性方法同时设置时，属性生效的原则为：后设置的生效。若先进行属性直通更新，后通过状态管理机制更新属性方法，则后更新的属性方法生效；若先通过状态管理机制更新属性方法，后进行属性直通更新，则属性直通更新生效。
+>
+> * 一个AttributeUpdater对象只能同时关联一个组件，否则将出现设置的属性只在一个组件上生效的现象。
+>
+> * 开发者需要自行保障AttributeUpdater中T和C的类型匹配。比如T为ImageAttribute，C要对应为ImageInterface，否则可能导致使用updateConstructorParams时功能异常。
+>
+> * updateConstructorParams当前只支持Button、Image、Text、Span、SymbolSpan和ImageSpan组件。
+>
+> * AttributeUpdater不支持深浅色切换等状态管理相关的操作。
+>
+> * 在[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的场景中调用[AttributeUpdater](#attributeupdatert-c--initializert)对象的接口时，建议使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)的[runScopedTask](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#runscopedtask)接口明确UI上下文，参考[执行绑定UI实例的闭包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#执行绑定ui实例的闭包)示例。
 
 ## 导入模块
 
@@ -16,26 +30,6 @@
 ```ts
 import { AttributeUpdater } from '@kit.ArkUI';
 ```
-
-> 说明
->
-> 1. 当与属性方法同时设置，或在AttributeUpdater中实现applyNormalAttribute等方法时，AttributeUpdater会与状态管理更新机制同时生效，易出现混淆。因此，不建议在同一组件上同时使用属性方法（状态管理机制）和AttributeUpdater属性直通更新两种方式设置相同属性。
->
-> 2. 当与属性方法同时设置时，属性生效的原则为：后设置的生效。
->
->    若先进行属性直通更新，后通过状态管理机制更新属性方法，则后更新的属性方法生效；
->
->    若先通过状态管理机制更新属性方法，后进行属性直通更新，则属性直通更新生效。
-> 3. 一个AttributeUpdater对象只能同时关联一个组件，否则将出现设置的属性只在一个组件上生效的现象。
->
-> 4. 开发者需要自行保障AttributeUpdater中T和C的类型匹配。比如T为ImageAttribute，C要对应为ImageInterface，否则可能导致
->
->    使用updateConstructorParams时功能异常。
-> 5. updateConstructorParams当前只支持Button、Image、Text、Span、SymbolSpan和ImageSpan组件。
->
-> 6. AttributeUpdater不支持深浅色切换等状态管理相关的操作。
->
-> 7. 在[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的场景中调用[AttributeUpdater](#attributeupdatert-c--initializert)对象的接口时，建议使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)的[runScopedTask](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#runscopedtask)接口明确UI上下文，参考[执行绑定UI实例的闭包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#执行绑定ui实例的闭包)示例。
 
 ## Initializer<T>
 
@@ -156,7 +150,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/2dn9FQf4RtiKh34sTuG4xg/zh-cn_image_0000002805987064.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E0898E4A1B7838285A4632504318D0767CB5EB8086473B2FA2826E78E3C749)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/d1yICFZrQGu7r8npBOG_Pg/zh-cn_image_0000002838525427.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=98662F8D1BA9D577B823CF2664E8BAF89BF607E3C0E205A238D014D7F5B657A2)
 
 ### attribute
 
@@ -213,7 +207,7 @@ struct UpdaterDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/79lzOQD4QVqA0zH2bRbgrQ/zh-cn_image_0000002834466749.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D4F29683B6632EFD958BFD3634B43FEFBB1743EF4DB2F4FE43FC1C3E99D4F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/E7yV5KcvRL6YtMeVqo6EOw/zh-cn_image_0000002810525524.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD37EF687DE62D53E9ED7DAC9FBD524119AF9E9B70ED41EC0491B70AC97D40F7)
 
 ### 属性
 
@@ -264,7 +258,7 @@ struct AttributeDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1Z7nZE4KTsWhTp7IbtNFmw/zh-cn_image_0000002806146994.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E4418269D99A5FF50F97848AD76FBE14C6378CAA7EAE60010B5659FF723CCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/12H9KdMdQq2tbYBKfFoafg/zh-cn_image_0000002838485457.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=88263A47FE840FEE1EE0B340B125DE5E0EAE3366174EE7C799BDE427A09D3347)
 
 ### onComponentChanged
 
@@ -333,5 +327,5 @@ struct UpdaterDemo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/kunFbiaxR7SS4bJT6oHczg/zh-cn_image_0000002834386757.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061806Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7710E6BBFF3726F4A96836D53A4D5689E53E89F9EDA184784899FBC322C2A93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Fe9ZNF4XTKGMEXX-ThbS_w/zh-cn_image_0000002810365530.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=93DACB90CD3655044BAD6DAC27D6C7F703A37BF05517C3FAD4F88B149FCF05EE)
 

@@ -95,7 +95,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/WmDzuYmSSdWCYClEmocR6Q/zh-cn_image_0000002806147872.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A526CB909D6845A217D2712232CBD7CCCFD3F6B27E4BCEA04A6F5D09CB784EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/aBN5oHwKSHuRN7D4e2QL-Q/zh-cn_image_0000002838486325.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC9D21B733CE4D691C56DCC2F98FF4819EC9A54E843404892883E993843685C)
 
 动画叠加
 
@@ -150,7 +150,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/Su1neQJSQp65hmOEydFG9w/zh-cn_image_0000002834387625.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D97A3D3C92CD320F71F3049AB1C74D7F8B9A303EAA3D10A38791DE48A765826)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/zcbRyINGTUihOhslpTV6SA/zh-cn_image_0000002810366398.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=C495D09F012496CCFBEAE478C55833AC0F09EEDE13396BFA505113E3866B85BB)
 
 涉及组件示例
 
@@ -218,5 +218,5 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sBk2f67FRdqqYbvKh4LFYw/zh-cn_image_0000002805987936.gif?HW-CC-KV=V1&HW-CC-Date=20261215T061807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A0DD993F5586D5D6DBB7F6AC98028471B11A3D03E72A26C0DE6B50F0DC155B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wgIOhkb2Rf-YW_l7CfVHPg/zh-cn_image_0000002838526297.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=A941FDFDEF99DE2D7B93317172F86B4EA930A78FFAB2FCDF3067E5ACF1F7E54D)
 

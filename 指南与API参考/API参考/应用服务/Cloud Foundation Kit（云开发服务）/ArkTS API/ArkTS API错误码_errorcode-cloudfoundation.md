@@ -72,11 +72,19 @@ Server error.
 
 **可能原因**
 
-云函数服务器出现异常，或认证失败。
+1. 真机场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是签名方式错误。
+
+2. 模拟器场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是未注册模拟器调试凭据。
+
+3. 云函数服务器出现异常，或认证失败。
 
 **处理步骤**
 
-请结合错误信息，参考[云函数服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/errorcode-nodejs-0000001733038624)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)两种方式。
+
+2. 请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-emulator)进行排查。
+
+3. 请结合错误信息，参考[云函数服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/errorcode-nodejs-0000001733038624)进行排查。
 
 ## 1008220001 云存储网络连接错误
 
@@ -144,13 +152,21 @@ Server error.
 
 **可能原因**
 
-云存储客户端请求的服务器侧文件不存在，服务器侧安全规则配置不正确，或认证失败等。
+1. 真机场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是签名方式错误。
+
+2. 模拟器场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是未注册模拟器调试凭据。
+
+3. 云存储客户端请求的服务器侧文件不存在，服务器侧安全规则配置不正确，或认证失败等。
 
 **处理步骤**
 
-1. 请参考[云存储模块常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-faq-1)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)两种方式。
 
-2. 请结合错误信息，参考[云存储服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/0000001057683679-0000001056723660)进行排查。
+2. 请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-emulator)进行排查。
+
+3. 请参考[云存储模块常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-faq-1)进行排查。
+
+4. 请结合错误信息，参考[云存储服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/0000001057683679-0000001056723660)进行排查。
 
 ## 1008230001 云数据库网络连接错误
 
@@ -266,11 +282,19 @@ Server error.
 
 **可能原因**
 
-云数据库服务器出现异常，或认证失败。
+1. 真机场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是签名方式错误。
+
+2. 模拟器场景下，如错误信息中包含"hmos auth app doesn't have permission"，可能是未注册模拟器调试凭据。
+
+3. 云数据库服务器出现异常，或认证失败。
 
 **处理步骤**
 
-请结合错误信息，参考[云数据库服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-clouddb-error-code-0000001117436042)进行排查。
+1. 请确认应用的签名方式正确。当前Cloud Foundation Kit支持[关联注册应用进行自动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-auto#section6333421192714)和[手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)两种方式。
+
+2. 请参考[使用模拟器调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-emulator)进行排查。
+
+3. 请结合错误信息，参考[云数据库服务器侧错误码](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-clouddb-error-code-0000001117436042)进行排查。
 
 ## 1008240009 预加载客户端内部错误
 

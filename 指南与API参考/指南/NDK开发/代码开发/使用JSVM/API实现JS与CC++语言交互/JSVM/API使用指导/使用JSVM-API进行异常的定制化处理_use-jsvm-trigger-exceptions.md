@@ -2,9 +2,7 @@
 
 ## 简介
 
-JSVM-API提供了一组用于处理JSVM异常的接口。通过这些接口，可以向JSVM注册回调函数。当JSVM触发异常时，会调用已注册的回调函数。
-
-这些接口提供对JS引擎错误的定制化处理，帮助开发者管理运行时错误和异常。
+从API版本18开始，支持通过[OH_JSVM_SetHandlerForOOMError](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_sethandlerforoomerror)、[OH_JSVM_SetHandlerForFatalError](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_sethandlerforfatalerror)、[OH_JSVM_SetHandlerForPromiseReject](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_sethandlerforpromisereject)为虚拟机设置内存溢出（Out of Memory，OOM）、致命错误与未捕获Promise拒绝的定制化处理函数，帮助开发者管理运行时错误和异常。
 
 ## 基本概念
 

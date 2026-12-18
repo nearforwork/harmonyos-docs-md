@@ -6,10 +6,13 @@
 
 本文将结合实际案例，详细介绍如何高效利用系统投播组件和接口实现视频投播，帮助开发者提升开发效率，包含如下关键步骤：
 
-* [接入播控中心](#section198061041155312)：播控中心是系统提供的播放管理模块，可以后台管理应用播放任务，是投播接入的必备条件。
-* [本端控制远端设备状态](#section1850441982916)：手机端实现遥控器功能，直接控制远端设备的播放状态、进度、音量等。
-* [远端视频状态回传本端](#section13876193232918)：能够实时同步播放进度至手机端显示。
-* [视频资源切换](#section1133113013013)和[设备切换](#section6237193134112)：支持投播过程中集数的切换及投播设备的切换。
+* [接入播控中心](#接入播控中心)：播控中心是系统提供的播放管理模块，可以后台管理应用播放任务，是投播接入的必备条件。
+
+* [本端控制远端设备状态](#本端控制远端设备状态)：手机端实现遥控器功能，直接控制远端设备的播放状态、进度、音量等。
+
+* [远端视频状态回传本端](#远端视频状态回传本端)：能够实时同步播放进度至手机端显示。
+
+* [资源切换](#资源切换)和[设备切换](#设备切换)：支持投播过程中集数的切换及投播设备的切换。
 
 > 说明
 >
@@ -21,80 +24,111 @@
 
 **体验视频**
 
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/DMHo-MS8RVC36vIpx3QzAg/zh-cn_image_0000002838707077.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7AEB38BE11DBDA0AF80927E576AAABA6BA545988A3B488FF8801D5A5F7B62F6)
+
 **用户体验路径**
 
 本文案例提供本端播放和视频投播两种播放模式，体验路径和交互流程图如下。用户可以在本端和远端播放视频，在投播模式下，用户可以通过遥控界面实现快进/快退、切换上下集、音量调节（支持物理键控制）、进度条拖动跳转、选集切换控制功能，应用接入时，可根据实际需求参考本文实现，并按照[应用接入播控自检表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/playback-control-access-checklist)完成基础功能验证，确保应用基础体验。
 
-|用户操作阶段|1、本端视频播放与控制|2、播控中心控制本端视频|3、接入投播|4、应用遥控远端设备|
-|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|用户操作阶段|本端视频播放与控制|播控中心控制本端视频|接入投播|应用遥控远端设备|
+|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |预期行为|1、本端视频的正常播放。 2、本端视频的控制（切集、倍速、音量、进度等）。|1、播控中心状态与本端视频一致。 2、播控中心控制本端视频播放（切集、倍速、音量、进度等）。|1、初次链接认证。 2、选择设备。|1、本端状态与远端状态一致。 2、本端播控中心遥控远端设备播放（切集、倍速、音量、进度等）。 3、应用遥控远端设备播放（切集、倍速、音量、进度等）。|
-|  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/ZvzJ65v1RAivOEkbEYLwkA/zh-cn_image_0000002806948536.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C531EC0B99C443BDDDD7297C53A466A5C31974EFEF009F4E71E9F5C97E6497D "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/6JU1nT1nSgusuHbBVIATPw/zh-cn_image_0000002835388187.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=26874236C19514ECCDC7B627222C8887BC46668DA0AC4C917E79B83781105A4B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/_TQiZYyRT9ecwC7Pp4T0xA/zh-cn_image_0000002835388185.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC1EB71E5FA849392DDA8CC7E4266B12D765F5C74DF2A98EE97028177C2A657 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/auNngDOYTX6zZxzkUE-o1w/zh-cn_image_0000002835388193.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DEA013A35F1DA31A09B27FF3B24E1D57F3FB462FE6D0C486F3541F8E8FC0913 "单击放大")|
+| |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/aR6tZgJKSm2C5ZNgbhmwyA/zh-cn_image_0000002810427150.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A673BDFA5464DB86C44CFE4F838766F7B9F42C2B0611C59B07851C4D904EAB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/LYFt0ZNlS6G33zbvWxiDwg/zh-cn_image_0000002838587063.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01003A0A6D9A0CB895E1839CE19CF9A793F7680DCD77698D2976142C273D308)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/0R5AsLlXQL-N8XJKKmprHQ/zh-cn_image_0000002810587144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5F8833DB0EC3A80E4E5D676CCA7F823F3B264F8B501EB6DF9C792F143511F7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/LTRFMsLzQy-kUXuAzP_Isw/zh-cn_image_0000002838707079.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=50567E6AB69BA87F9C9B910D58705E44E08153E9219E016E5A1FA392041DB831)|
 
 ## 实现原理
 
 **名词解释**
 
 |概念|解释|
-|:-------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**媒体会话（AVSession）**|音视频管控服务，用于对系统中所有音视频行为进行统一的管理（参考[Interface(AVSession)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession)）。|
-|**投播组件（AVCastPicker** **）**|系统级的投播组件，可嵌入应用界面的UI组件。当用户点击该组件后，系统将进行设备发现、连接、认证等流程，应用仅需要通过接口获取投播中相关的回调信息（参考[@ohos.multimedia.avCastPicker (投播组件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker)）。|
-|**投播控制器（AVCastController** **）**|在投播后，由应用发起的用于控制远端播放的接口，包括播放、暂停、调节音量、设置播放模式、设置播放速度等能力（参考[Interface(AVCastController)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller)）。|
+|:--------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|**媒体会话（AVSession）**|音视频管控服务，用于对系统中所有音视频行为进行统一的管理（参考[Interface (AVSession)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession)）。|
+|**投播组件（AVCastPicker）**|系统级的投播组件，可嵌入应用界面的UI组件。当用户点击该组件后，系统将进行设备发现、连接、认证等流程，应用仅需要通过接口获取投播中相关的回调信息（参考[@ohos.multimedia.avCastPicker (投播组件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker)）。|
+|**投播控制器（AVCastController）**|在投播后，由应用发起的用于控制远端播放的接口，包括播放、暂停、调节音量、设置播放模式、设置播放速度等能力（参考[Interface (AVCastController)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller)）。|
 
 投播功能通过AVSession建立设备连接，由AVCastController控制远端播放。详见[运作机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-playback-overview#运作机制)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bSZQEszQSnWntkSnVi0RPg/zh-cn_image_0000002806948544.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F00C245E44BA08E13D5C9EC884DBAA4ABE742A182B44F345C30E2AFFED0E7F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/6uvgB33rQmyNe2LL9ERHHQ/zh-cn_image_0000002810427152.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46870D475651CF9028D1D59CF6AA48052CE9EE1BDAF76919D58B739AB836EE2)
 
 ## 模块设计
 
 建议应用封装三个模块：
 
 * VideoPlayerController：应用封装的本地视频控制器，控制本端视频资源的暂停、播放、进度、音量、倍速。
+
 * VideoSessionController：应用封装的媒体会话控制器，本端视频播放时用于本应用与播控中心的同步、切换设备发起投播、结束投播。
+
 * VideoCastController：应用封装的投播视频控制器，控制远端设备视频资源的暂停、播放、进度、音量、倍速。
 
-完成投播功能，建议参考如下流程接入，其中本端视频显示和控制可参考[视频播放（Video）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-common-components-video-player)组件、[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-playback)、[使用AVPlayer播放视频(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avplayer-for-video-playback)等视频实现方案根据功能诉求自行实现，本文从接入播控中心进行介绍。
+完成投播功能，建议参考如下流程接入，其中本端视频显示和控制可参考[视频播放 (Video)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-components-video-player)、[使用AVPlayer播放视频(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-playback)、[使用AVPlayer播放视频(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avplayer-for-video-playback)等视频实现方案根据功能诉求自行实现，本文从接入播控中心进行介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oYvp-ZbkQymLhg2mGCKS5w/zh-cn_image_0000002835388197.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=183B30C66E034AC7DBDC6F5F1295B5B6CBA021FCB01A3B86849DD64AD18065A0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ji8NveYQTmaO3MCxeQel-A/zh-cn_image_0000002838587065.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C679DBCBF072EBFEE24468AA909D6DD67792235D4A93F476F7B905F7024A3E)
 
 ## 接入播控中心
 
 投播功能依赖于播控中心，因此必须接入播控中心才能实现投播功能。播控中心不仅能够控制本端设备的播放，还能控制远端设备的播放。本章节将简要介绍应用接入播控中心的开发流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/z8C7_8pxQF6ynwtCTAvgdg/zh-cn_image_0000002806948542.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEB89817634EB84EC42BAA146AD0EED6245FA190B498A6CBB82DF77396729F2C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/uJDaA-TkRXykSe8WKYeo5g/zh-cn_image_0000002810587146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=139F3486CA283A693DD2D3DCBF0F2E056A80B2B11800335B9C5A7EDAD8976707)
 
 ### 媒体会话初始化
 
-1. [avSession.createAVSession()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)创建avsession，类型为video。
-2. 设置后台长时播放任务，确保应用退至后台后播放不会停止。
-3. [videoSession.setLaunchAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setlaunchability10)设置一个WantAgent用于拉起会话的Ability。
-4. [videoSession.activate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#activate10)激活videoSession。
+1. [avSession.createAVSession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-f#avsessioncreateavsession10)()创建avsession，类型为video。
 
-```typescript
-let videoSession = await avSession.createAVSession(context, 'VIDEO_SESSION', 'video');
-// Set up a background task.
-BackgroundTaskManager.startContinuousTask(context);
-const wantAgentInfo: wantAgent.WantAgentInfo = {
-  wants: [
-    {
-      bundleName: context.abilityInfo.bundleName,
-      abilityName: context.abilityInfo.name
+2. 设置后台长时播放任务，确保应用退至后台后播放不会停止。
+
+3. [setLaunchAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setlaunchability10)()设置一个WantAgent用于拉起会话的Ability。
+
+4. [activate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#activate10)()激活videoSession。
+
+```TypeScript
+try {
+  let videoSession = await avSession.createAVSession(context, 'VIDEO_SESSION', 'video');
+  // Set up a background task.
+  BackgroundTaskManager.startContinuousTask(context);
+  const wantAgentInfo: wantAgent.WantAgentInfo = {
+    wants: [
+      {
+        bundleName: context.abilityInfo.bundleName,
+        abilityName: context.abilityInfo.name
+      }
+    ],
+    operationType: wantAgent.OperationType.START_ABILITIES,
+    requestCode: 0,
+    wantAgentFlags: [wantAgent.WantAgentFlags.UPDATE_PRESENT_FLAG]
+  };
+
+  let agent = wantAgent.getWantAgent(wantAgentInfo).catch((error: Error) => {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `get want agent failed, code: ${err.code}, message: ${err.message}`);
     }
-  ],
-  operationType: wantAgent.OperationType.START_ABILITIES,
-  requestCode: 0,
-  wantAgentFlags: [wantAgent.WantAgentFlags.UPDATE_PRESENT_FLAG]
-};
-let agent = wantAgent.getWantAgent(wantAgentInfo);
-videoSession.setLaunchAbility(agent);
-videoSession.activate();
-return new VideoSessionController(videoSession);
+  });
+  videoSession.setLaunchAbility(agent).catch((error: Error) => {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `set launch ability failed, code: ${err.code}, message: ${err.message}`);
+    }
+  });
+  videoSession.activate().catch((error: Error) => {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `activate failed, code: ${err.code}, message: ${err.message}`);
+      }
+  });
+  return new VideoSessionController(videoSession);
+} catch(error) {
+  let err = error as BusinessError
+  if (err.code) {
+    hilog.error(0x0000, TAG, `create video session controller failed, code: ${err.code}, message: ${err.message}`);
+  }
+  return;
+}
 ```
 
 ### 设置媒体会话元数据
 
-[videoSession.setAVMetadata()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)上传元数据，从而在播控中心界面进行展示。如媒体ID（assetId）、标题（title）、播控中心显示的图片（mediaImage）、媒体时长（duration）。
+[setAVMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)()上传元数据，从而在播控中心界面进行展示。如媒体ID（assetId）、标题（title）、播控中心显示的图片（mediaImage）、媒体时长（duration）。
 
-```typescript
+```TypeScript
 let metadata: avSession.AVMetadata = {
   assetId: `${curSource.index}`,
   title: curSource.name,
@@ -102,7 +136,14 @@ let metadata: avSession.AVMetadata = {
   duration: duration,
   filter: avSession.ProtocolType.TYPE_DLNA | avSession.ProtocolType.TYPE_CAST_PLUS_STREAM
 };
-await this.videoSession.setAVMetadata(metadata);
+try {
+  await this.videoSession.setAVMetadata(metadata);
+} catch (error) {
+  let err = error as BusinessError
+  if (err.code) {
+    hilog.error(0x0000, TAG, `set AVMedia failed, code: ${err.code}, message: ${err.message}`);
+  }
+}
 ```
 
 ### 本应用播放状态同步到播控中心
@@ -111,10 +152,15 @@ await this.videoSession.setAVMetadata(metadata);
 
 以下是videoSession状态更新的示例代码，特别注意的是，在更新进度状态时，需要传入当前时间戳updateTime和视频播放的时间进度elapsedTime。
 
-```typescript
+```TypeScript
 await this.videoSession.setAVPlaybackState({
   state: state === 'playing' ? avSession.PlaybackState.PLAYBACK_STATE_PLAY :
   avSession.PlaybackState.PLAYBACK_STATE_PAUSE,
+}).catch((error: Error) => {
+  let err = error as BusinessError
+  if (err.code) {
+    hilog.error(0x0000, TAG, `set AVSession state failed, code: ${err.code}, message: ${err.message}`);
+  }
 });
 ```
 
@@ -122,7 +168,7 @@ await this.videoSession.setAVPlaybackState({
 
 当用户在播控中心进行操作（如播放、暂停、停止、进度跳转、快进、快退等）时，这些操作不会自动同步到应用端，开发者需要主动通过avSession.on()监听这些事件，并在回调函数中主动更新应用播放器的状态以保持同步，例如在收到播放指令时调用本地播放器的play()方法，在收到跳转指令时调整播放进度等，确保播控中心与应用端的操作状态完全一致。
 
-```typescript
+```TypeScript
 this.videoSession.on('play', () => avPlayerController.setAVPlayerPlaying());
 this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 ```
@@ -133,31 +179,39 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 
 ## 投播基础功能
 
-为确保投播功能正常使用，应用在发起投播前需要完成播控中心[媒体会话初始化](#section15774202314195)。如未完成此关键步骤，投播功能将不可用。
+为确保投播功能正常使用，应用在发起投播前需要完成播控中心[媒体会话初始化](#媒体会话初始化)。如未完成此关键步骤，投播功能将不可用。
 
 ### 创建投播
 
 在完成创建投播后，远端设备即可正常播放视频，本端会停止播放并页面跳转。
 
-创建投播时需要setExtras()告知系统可投播、绘制AVCastPicker、videosession监听设备改变事件，用户点击AVCastPicker组件后会弹出设备选择半模态，在选择设备后，应用需要设置投播媒体信息，调用prepare、start启动播放。时序图如下，具体实现见开发步骤：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Z2rGdFdYT2yXBBq-ec-CaQ/zh-cn_image_0000002838707081.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B45421497E97DDB4CD28BBD30317BD9F4DD1DCDEEBE4A929DB63BEE222533CF)
+
+创建投播时需要setExtras()告知系统可投播、绘制AVCastPicker、videosession监听设备改变事件，用户点击AVCastPicker组件后会弹出设备选择半模态，在选择设备后，应用需要设置投播媒体信息，调用prepare()、start()启动播放。时序图如下，具体实现见开发步骤：
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jPWDOy0lRteJskVufn25Pg/zh-cn_image_0000002806948530.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE173EF67147C59EC849168AEBF2209F5BD59904278807FD456E83070008CA0C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Z7PmU5YxS_2Pvm7_N72CNg/zh-cn_image_0000002810427154.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=05158B4F2BB505FA33F619648CB26A1E8AD751F70E8A6E33386B44CF284A9763)
 
 **开发步骤**
 
 1. videosession创建后，创建投播前，声明当前应用支持投播。
 
-   ```typescript
+   ```TypeScript
    await videoSession.setExtras({
      'requireAbilityList': ['url-cast']
+   }).catch((err: BusinessError) => {
+     if (err.code) {
+       hilog.error(0x0000, TAG, `set extras failed, code: ${err.code}, message: ${err.message}`);
+     }
    })
    ```
 
-2. 绘制AVCastPicker，AVCastPicker是投播组件，点击后系统会弹出设备选择半模态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/pL9zvOy3SaaIMnZ3rXZytA/zh-cn_image_0000002806948538.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C426F4008C7E61C5EC52B06A8972444BB86C4CAD5F8FDFD412A8018A37AF838 "单击放大")
+2. 绘制AVCastPicker，AVCastPicker是投播组件，点击后系统会弹出设备选择半模态。
 
-   ```typescript
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1MDLiww8SZmEvxE6B3L04w/zh-cn_image_0000002838587067.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF418831D7091789D0A22D39A38D295F261DC9C01148CBE957139F85D3899C5C)
+
+   ```TypeScript
    AVCastPicker({
      normalColor: Color.White,
      pickerStyle: AVCastPickerStyle.STYLE_PANEL,
@@ -166,9 +220,9 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
    })
    ```
 
-3. 当用户选择设备并设备切换成功后触发[videoSession.on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onoutputdevicechange10)事件，应用可选择停止本地播放并跳转到遥控页面（或保持本端继续播放），此时播控中心会自动接管远端设备的播放控制，开发者无需额外设置。
+3. 当用户选择设备并设备切换成功后触发[on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onoutputdevicechange10)事件，应用可选择停止本地播放并跳转到遥控页面（或保持本端继续播放），此时播控中心会自动接管远端设备的播放控制，开发者无需额外设置。
 
-   ```screen
+   ```TypeScript
    try {
      videoSession.on('outputDeviceChange', async (connectState: avSession.ConnectionState,
        device: avSession.OutputDeviceInfo) => {
@@ -212,17 +266,20 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
    } catch (error) {
      let err = error as BusinessError
      if (err.code) {
-       hilog.error(0x0000, TAG, 'init AVCast picker failed, code: %{public}d, message: %{public}s.', err.code, err.message);
+       hilog.error(0x0000, TAG, `init AVCast picker failed, code: ${err.code}, message: ${err.message}`);
      }
    }
    ```
 
 4. 设置avCastController资源，完成以下三步后远端设备即可投播视频，以播放网络资源为例。
-   1. 构建[avSession.AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)。需要传入assetId（播放列表媒体ID，应用自定义）、title（媒体标题）、artist（媒体专辑作者）、mediaUri（媒体URI）、mediaType（媒体类型）、mediaImage（媒体图片像素数据）、duration（媒体播放时长）。
-   2. [avCastController.prepare(playItem)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#prepare10-1)准备播放媒体资源，即进行播放资源的加载和缓冲。
-   3. [avCastController.start(playItem)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#start10-1)启动播放媒体资源。
 
-      ```screen
+   1. 构建[AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)。需要传入assetId（播放列表媒体ID，应用自定义）、title（媒体标题）、artist（媒体专辑作者）、mediaUri（媒体URI）、mediaType（媒体类型）、mediaImage（媒体图片像素数据）、duration（媒体播放时长）。
+
+   2. [prepare](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#prepare10-1)()准备播放媒体资源，即进行播放资源的加载和缓冲。
+
+   3. [start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#start10-1)()启动播放媒体资源。
+
+      ```TypeScript
       let playItem: avSession.AVQueueItem = {
         itemId: videoIndex,
         description: {
@@ -249,7 +306,7 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 
    若需要投播本地资源，需要打开沙箱文件，并在fdSrc中传入文件fd实现。
 
-   ```screen
+   ```TypeScript
    let file = await fileIo.open(context.filesDir + '/' + this.videoDataArray[videoIndex].url);
    let avFileDescriptor: media.AVFileDescriptor = { fd: file.fd };
    let playItem: avSession.AVQueueItem = {
@@ -278,19 +335,21 @@ this.videoSession.on('pause', () => avPlayerController.setAVPlayerPause());
 
 ### 设备切换
 
-设备切换依赖于videosession监听设备改变事件，可以通过stopCasting终止投播切换设备，也可以通过[avCastPicker.select()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastpickerhelper#select14)进行切换。均会触发[videoSession.on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onoutputdevicechange10)事件，当切换到远端设备播放，本端应该跳转到遥控器界面，当切换回本端设备播放，应当停止投播并跳转到视频播放页面。应用时序图如下，具体实现见开发步骤。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/9F6P0Gj4TqKTKtmG2EdqFw/zh-cn_image_0000002810587148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=18631D1A0F6C9824542102581E0C8C3C3E509343DA09C3E0EF9B6AAEB0B504A4)
+
+设备切换依赖于videosession监听设备改变事件，可以通过stopCasting()终止投播切换设备，也可以通过[select()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastpickerhelper#select14)进行切换。均会触发[on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#onoutputdevicechange10)事件，当切换到远端设备播放，本端应该跳转到遥控器界面，当切换回本端设备播放，应当停止投播并跳转到视频播放页面。应用时序图如下，具体实现见开发步骤。
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/JEjnrcCwTIi8NhfiBMdENA/zh-cn_image_0000002806948532.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EBED7B8200456DDDA2E965B61CB5D4F580577C10749EF72CA4B5D11AE778F6D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Kh6yPt4qTPCWM8XKAI81JQ/zh-cn_image_0000002838707083.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB3BD5BD657413D603E4B2AA9B0B141D91BE5C86E17B3F774E33ED1AADFC194B)
 
 **开发步骤**
 
-可以直接使用AVCastPicker切换设备，系统会自动弹出设备选择半模态弹窗，用户可直接选择目标设备完成切换。开发者无需额外处理弹窗逻辑。也可以使用[avCastPicker.select()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastpickerhelper#select14) 接口切换设备。
+可以直接使用AVCastPicker切换设备，系统会自动弹出设备选择半模态弹窗，用户可直接选择目标设备完成切换。开发者无需额外处理弹窗逻辑。也可以使用[select](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastpickerhelper#select14)()接口切换设备。
 
-当设备切换时，[videoSession.on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsessioncontroller#onoutputdevicechange10)事件将被触发，开发者可在回调中处理设备切换逻辑：若切换至远端设备则跳转至遥控页面，若切回本端设备则恢复本地播放，实现播放控制的无缝切换。
+当设备切换时，[on('outputDeviceChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsessioncontroller#onoutputdevicechange10)事件将被触发，开发者可在回调中处理设备切换逻辑：若切换至远端设备则跳转至遥控页面，若切回本端设备则恢复本地播放，实现播放控制的无缝切换。
 
-```screen
+```TypeScript
 try {
   videoSession.on('outputDeviceChange', async (connectState: avSession.ConnectionState,
     device: avSession.OutputDeviceInfo) => {
@@ -334,26 +393,28 @@ try {
 } catch (error) {
   let err = error as BusinessError
   if (err.code) {
-    hilog.error(0x0000, TAG, 'init AVCast picker failed, code: %{public}d, message: %{public}s.', err.code, err.message);
+    hilog.error(0x0000, TAG, `init AVCast picker failed, code: ${err.code}, message: ${err.message}`);
   }
 }
 ```
 
 ### 远端视频状态回传本端
 
-当视频在远端设备播放时，为了控制远端视频的播放，应用需要监听远端视频播放状态并同步显示本端，通过远端设备或本端播控中心控制，都会直接改变远端设备的播放状态，并触发[avCastController.on('playbackStateChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#onplaybackstatechange10)。应用时序图如下，具体实现见开发步骤。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/0rt8X0HtSr2wBUpERjDoXw/zh-cn_image_0000002810427156.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8972F009EF9260F30E31EEF8C6FF125726AE12B19859C8D42A411A0139B64EB)
+
+当视频在远端设备播放时，为了控制远端视频的播放应用需要监听远端视频播放状态并同步显示本端，通过远端设备或本端播控中心控制，都会直接改变远端设备的播放状态，并触发[on('playbackStateChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#onplaybackstatechange10)。应用时序图如下，具体实现见开发步骤。
 
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/jI_j2uSxToadgX_aZH7thw/zh-cn_image_0000002835388199.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3B134CD9BF1695E382AE73B6ECC8CB39C98DDE9282DAB0B4FE5897E7672E4E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/wvOb95JaRmiy-adAR0boag/zh-cn_image_0000002838587069.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33CA63A3DBA93A5A06608FD20441D8C4118F56C6D3E86107DDA81D83B4F4371)
 
 **开发步骤**
 
-当需要在本地遥控界面同步显示远端视频的播放状态时，可通过[avCastController.on('playbackStateChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#onplaybackstatechange10) 监听状态变化，并使用过滤器筛选目标状态。
+当需要在本地遥控界面同步显示远端视频的播放状态时，可通过[on('playbackStateChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#onplaybackstatechange10)监听状态变化，并使用过滤器筛选目标状态。
 
 建议使用@Track修饰器标记这些经常改变的状态变量，以便页面自动响应数据更新。该机制可统一获取播放状态（如播放/暂停）、音量、总时长及倍速等信息，以下代码以获取播放状态为例：
 
-```typescript
+```TypeScript
 @Observed
 export class VideoCastController {
   @Track state: avSession.PlaybackState = avSession.PlaybackState.PLAYBACK_STATE_INITIAL;
@@ -363,12 +424,19 @@ export class VideoCastController {
    * Handles playback completion, position updates, volume changes and errors.
    */
   setAVCastCallback() {
-    this.avCastController.on('playbackStateChange', ['state'], async (playbackState: avSession.AVPlaybackState) => {
-      if (playbackState.state) {
-        this.state = playbackState.state;
+    try{
+      this.avCastController.on('playbackStateChange', ['state'], async (playbackState: avSession.AVPlaybackState) => {
+        if (playbackState.state) {
+          this.state = playbackState.state;
+        }
+      });
+      // ...
+    } catch (error) {
+      let err = error as BusinessError
+      if (err.code) {
+        hilog.error(0x0000, TAG, `set AV cast callback failed, code: ${err.code}, message: ${err.message}`);
       }
-    });
-    // ...
+    }
   }
 
   // ...
@@ -377,37 +445,67 @@ export class VideoCastController {
 
 ### 本端控制远端设备状态
 
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nnG_mUHUQGKf8r4REeQL6Q/zh-cn_image_0000002810587150.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E28260FDB9DA2698D597DD5128C58E7FAB6458B4C214F83A39093DDCF3D61B64)
+
 **时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jUFlHog4RC6rtltL86C8Ag/zh-cn_image_0000002806948540.png?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0207D3EB06C54471EAC94CA96C0835381EE52A51FD628E4957C095287897A52E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/NaLo0S6aQq6Ky-CNbjCkKQ/zh-cn_image_0000002838707085.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF4E01B602DA5EF7D64BB7C421B7385CF9F208D03398A0E8382661AA68E19A4)
 
 **开发步骤**
 
-控制远端设备状态可通过[avCastController.sendControlCommand()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#sendcontrolcommand10)接口实现，支持多种播放控制命令，包括：暂停、停止、下一首、上一首、快进、快退、跳转、音量调节和倍速设置。只需修改command字段即可切换不同功能，具体命令与功能的对应关系请参考[AVCastControlCommandType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avcontrolcommandtype10)。
+控制远端设备状态可通过[sendControlCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#sendcontrolcommand10)()接口实现，支持多种播放控制命令，包括：暂停、停止、下一首、上一首、快进、快退、跳转、音量调节和倍速设置。只需修改command字段即可切换不同功能，具体命令与功能的对应关系请参考[AVControlCommandType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avcontrolcommandtype10)。
 
-```typescript
+```TypeScript
 public async setAVCastPlay() {
   let avCommand: avSession.AVCastControlCommand = { command: 'play' };
-  await this.avCastController.sendControlCommand(avCommand);
+  try {
+    await this.avCastController.sendControlCommand(avCommand);
+  } catch (error) {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `set AV cast play failed, code: ${err.code}, message: ${err.message}`);
+    }
+  }
 }
 ```
 
 在控制跳转、音量调节和倍速设置时，需要传入时间（单位ms）、音量、倍速参数。
 
-```typescript
+```TypeScript
 public async setAVCastSeek(timeMS: number) {
   let avCommand: avSession.AVCastControlCommand = { command: 'seek', parameter: timeMS };
-  await this.avCastController.sendControlCommand(avCommand);
+  try {
+    await this.avCastController.sendControlCommand(avCommand);
+  } catch (error) {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `set AV cast seek failed, code: ${err.code}, message: ${err.message}`);
+    }
+  }
 }
 
 public async setAVCastVolume(volume: number) {
   let avCommand: avSession.AVCastControlCommand = { command: 'setVolume', parameter: volume };
-  await this.avCastController.sendControlCommand(avCommand);
+  try {
+    await this.avCastController.sendControlCommand(avCommand);
+  } catch (error) {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `set AV cast volume failed, code: ${err.code}, message: ${err.message}`);
+    }
+  }
 }
 
 public async setAVCastSpeed(speed: media.PlaybackSpeed) {
   let avCommand: avSession.AVCastControlCommand = { command: 'setSpeed', parameter: speed };
-  await this.avCastController.sendControlCommand(avCommand);
+  try {
+    await this.avCastController.sendControlCommand(avCommand);
+  } catch (error) {
+    let err = error as BusinessError
+    if (err.code) {
+      hilog.error(0x0000, TAG, `set AV cast speed failed, code: ${err.code}, message: ${err.message}`);
+    }
+  }
 }
 ```
 
@@ -415,15 +513,17 @@ public async setAVCastSpeed(speed: media.PlaybackSpeed) {
 
 在完成本集播放/用户触发集数切换时不需要断开连接，重新设置资源即可。
 
-1. 构建[avSession.AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)。
-2. [avCastController.prepare(playItem)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#prepare10-1)。
-3. [avCastController.start(playItem)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#start10-1)。
+1. 构建[AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)。
 
-   ```typescript
+2. [prepare](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#prepare10-1)()。
+
+3. [start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avcastcontroller#start10-1)()。
+
+   ```TypeScript
    let playItem: avSession.AVQueueItem = {
      itemId: videoIndex,
      description: {
-       assetId: 'VIDEO-' + JSON.stringify(videoIndex),
+       assetId: 'VIDEO-' + JSON.stringify(videoIndex) + '-' + JSON.stringify(token),
        title: this.videoDataArray[videoIndex].name,
        subtitle: 'video',
        mediaUri: this.videoDataArray[videoIndex].url as string,
@@ -433,8 +533,15 @@ public async setAVCastSpeed(speed: media.PlaybackSpeed) {
        duration: this.videoDataArray[videoIndex].duration
      }
    };
-   await this.avCastController.prepare(playItem);
-   await this.avCastController.start(playItem);
+   await this.avCastController.prepare(playItem).catch((err: BusinessError) => {
+     hilog.error(0x0000, TAG,
+       `avCastController prepare failed, errCode = ${err.code}, errMessage = ${err.message}.`);
+   });
+   // ...
+   await this.avCastController.start(playItem).catch((err: BusinessError) => {
+     hilog.error(0x0000, TAG,
+       `avCastController start failed, errCode = ${err.code}, errMessage = ${err.message}.`);
+   });
    ```
 
 ## 扩展功能
@@ -443,11 +550,11 @@ public async setAVCastSpeed(speed: media.PlaybackSpeed) {
 
 建议应用集成悬浮球快捷控制功能，便于用户快速返回投播页面进行操作控制，实现效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Cc2L1zILTIy3-kRdbYQxtA/zh-cn_image_0000002807108438.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F0561412BBC7F98CF02C9A3190A3D3DE02F57CA2E3E452098C254915EB373EC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/FTftf9s_TyGrim73YI_Ivg/zh-cn_image_0000002810427158.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8648438DA105DE01A5F6A9A2CE326A26F5D5C12534480C782196BDB499A39C)
 
 可以通过为页面设置浮层实现。
 
-```typescript
+```TypeScript
 .overlay(this.OverlayNode(), {
   align: Alignment.BottomEnd,
   offset: { x: -24,
@@ -455,7 +562,7 @@ public async setAVCastSpeed(speed: media.PlaybackSpeed) {
 })
 ```
 
-```typescript
+```TypeScript
 @Builder
 OverlayNode() {
   // ...
@@ -466,7 +573,7 @@ OverlayNode() {
 
 音量同步需要通过遥控器页面的焦点管理和按键监听实现，具体流程为：当遥控器页面获焦时，监听音量加减按键事件，在事件回调中调用音量调节函数并同步更新播控中心状态。典型实现示例如下：
 
-```screen
+```TypeScript
 let upOptions: inputConsumer.KeyPressedConfig = {
   key: KeyCode.KEYCODE_VOLUME_UP,
   action: 1,
@@ -482,7 +589,7 @@ try {
 } catch (error) {
   let err = error as BusinessError
   if (err.code) {
-    hilog.error(0x0000, TAG, 'testTag', 'set AVCast volume failed, cause: %{public}s', JSON.stringify(err));
+    hilog.error(0x0000, TAG, `set AVCast volume failed, code: ${err.code}, message: ${err.message}`);
   }
 }
 let downOptions: inputConsumer.KeyPressedConfig = {
@@ -503,7 +610,7 @@ try {
 } catch (error) {
   let err = error as BusinessError
   if (err.code) {
-    hilog.error(0x0000, TAG, 'testTag', 'set AVCast volume failed, cause: %{public}s', JSON.stringify(err));
+    hilog.error(0x0000, TAG, `set AVCast volume failed, code: ${err.code}, message: ${err.message}`);
   }
 }
 ```
@@ -528,9 +635,9 @@ try {
 
 **参考链接**
 
-[远端视频状态回传本端](#section13876193232918)
+[远端视频状态回传本端](#远端视频状态回传本端)
 
-### 投播时AVCastPicker无法搜索到设备
+### 投播时AVcastPicker无法搜索到设备
 
 **问题现象**
 
@@ -539,14 +646,22 @@ try {
 **解决措施**
 
 1. 确认远端设备状态，锁屏、息屏时无法搜索到设备。
+
 2. AVSession接入。
+
 3. 应用是否设置媒体信息。
+
 4. AVCastPicker显示期间AVSession没有销毁重建。
+
 5. AVSession接入后告知当前应用支持投播。
 
-   ```typescript
+   ```TypeScript
    await videoSession.setExtras({
      'requireAbilityList': ['url-cast']
+   }).catch((err: BusinessError) => {
+     if (err.code) {
+       hilog.error(0x0000, TAG, `set extras failed, code: ${err.code}, message: ${err.message}`);
+     }
    })
    ```
 
@@ -588,7 +703,7 @@ A视频投播成功后，在B视频播放的页面点击AVCastPicker切集，调
 
 **解决措施**
 
-在本应用正在投播时，应用可自绘制AVCastPicker按钮，在点击事件中调用[资源切换](#section1133113013013)函数实现。
+在本应用正在投播时，应用可自绘制AVCastPicker按钮，在点击事件中调用[资源切换](#资源切换)函数实现。
 
 ## 示例代码
 

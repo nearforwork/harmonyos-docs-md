@@ -4,7 +4,7 @@
 
 如何实现旋转验证码的效果，具体演示如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Yb-0K-JORnq8D8ipKAeEAA/zh-cn_image_0000002658966207.png?HW-CC-KV=V1&HW-CC-Date=20261216T093736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9B5C7A7839F4DB078F068692C7ED66DE14405B30F917C6CCDBCE7AF35ACF77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Yb-0K-JORnq8D8ipKAeEAA/zh-cn_image_0000002658966207.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F43575AAC2B051A36342733CE457887EDADDEC92C11BBB020FFD21DC2908A6 "点击放大")
 
 ## 背景知识
 

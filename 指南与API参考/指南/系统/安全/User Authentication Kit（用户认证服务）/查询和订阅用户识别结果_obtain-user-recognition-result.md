@@ -18,9 +18,9 @@
 1. [申请权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/prerequisites#申请权限)：ohos.permission.ACCESS_USER_PASSIVE_RECOGNITION。
 
    该权限授权方式为system_grant，在module.json5中声明即可获取。
-2. 调用[getUserRecognitionMgr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#userauthgetuserrecognitionmgr)获取实例。
+2. 调用[getUserRecognitionMgr()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#userauthgetuserrecognitionmgr)获取实例。
 
-3. 调用[getUserRecognitionResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#getuserrecognitionresult)获取最新识别结果，或调用[onUserRecognitionChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#onuserrecognitionchange)订阅变化事件。
+3. 调用[getUserRecognitionResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#getuserrecognitionresult)获取最新识别结果，或调用[onUserRecognitionChange()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#onuserrecognitionchange)订阅变化事件。
 
 ```TypeScript
 async obtainingUserRecognitionResult(): Promise<string> {

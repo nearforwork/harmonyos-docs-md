@@ -14,7 +14,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-11-30 18:35:54"
+updateTime: "2026-12-18 10:52:25"
 ---
 
 # 函数
@@ -196,7 +196,7 @@ function paramsGreet(name: string, title?: string): string {
 paramsGreet('Alice');           // "Hello, Alice"
 paramsGreet('Alice', 'Dr.');    // "Hello, Dr. Alice"
 
-// 可选参数必须在必需参数之后
+// 可选参数必须在必选参数之后
 function buildMessage(
   content: string,
   prefix?: string,
@@ -1063,7 +1063,7 @@ doubleThenAddOne(5);  // 11
 
 ### 常用高阶函数（map、filter、reduce）
 
-map对每个元素变换生成新数组，filter按条件筛选元素，reduce将数组归约为单个值。
+map()对每个元素变换生成新数组，filter()按条件筛选元素，reduce()将数组归约为单个值。
 
 ```TypeScript
 // map：映射每个元素
@@ -1169,11 +1169,11 @@ function customFind<T>(arr: T[], predicate: (item: T) => boolean): T | undefined
 
 ## 函数的可选链调用
 
-可选链调用（?.()）在函数可能为undefined时安全调用，避免运行时错误。
+可选链调用（?.()）在函数可能为null或undefined时安全调用，避免运行时错误。
 
 ### 函数的可选调用语法（func?.()）
 
-func?.()在func不为undefined时才执行调用，否则返回undefined。
+func?.()在func不为null或undefined时才执行调用，否则返回undefined。
 
 ```TypeScript
 // 可选调用函数
@@ -1276,7 +1276,7 @@ response?.data?.items?.forEach(item => console.info(`${item}`));
 
 ## void返回类型的赋值兼容性
 
-void返回类型的函数类型有一个特殊规则：返回值为void的函数类型可接受返回任意值的函数实现。返回值会被忽略。此设计允许返回值的函数（如push返回number）用于期望void回调的场景。
+void返回类型的函数类型有一个特殊规则：返回值为void的函数类型可接受返回任意值的函数实现。返回值会被忽略。此设计允许有返回值的函数（如push()返回number）用于期望void回调的场景。
 
 ```TypeScript
 type VcCallback = () => void;

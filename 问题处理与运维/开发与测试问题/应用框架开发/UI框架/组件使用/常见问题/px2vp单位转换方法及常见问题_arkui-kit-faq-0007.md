@@ -75,7 +75,7 @@ struct Example {
 
 运行结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/pIjZ5QgjRfK-QQWxEfLM4g/zh-cn_image_0000002834862961.png?HW-CC-KV=V1&HW-CC-Date=20261216T093747Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A12C474D2039243CA01E487C7CCEFD4DB52BA0998028DB960C20CB243E04C0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/pIjZ5QgjRfK-QQWxEfLM4g/zh-cn_image_0000002834862961.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=78F82A3057E68ECA376D8A7453119584E5D3A8DB7FF0BDF5B9929AD8DFEC72A2 "单击放大")
 
 **Q：既然推荐使用vp，那lpx和designWidth有什么用？**
 

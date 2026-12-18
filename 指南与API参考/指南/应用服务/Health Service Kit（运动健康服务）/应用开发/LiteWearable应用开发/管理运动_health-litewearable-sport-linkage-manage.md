@@ -34,8 +34,8 @@
 1. 导入运动健康服务功能模块。
 
    ```javascript
-   import healthService from '@hms.health.service'
-   import healthStore from '@hms.health.store'
+   import healthService from '@hms.health.service';
+   import healthStore from '@hms.health.store';
    ```
 
 2. 配置运动。
@@ -52,12 +52,12 @@
                }
            ]
        };
-       this.showResult1 = 'config begin'
+       this.showResult1 = 'config begin';
        try {
            healthService.workout.config(workoutOptions);
-           this.showResult1 = 'config success'
+           this.showResult1 = 'config success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -66,13 +66,13 @@
 
    ```javascript
    start() {
-       this.clearResults()
-       this.showResult1 = 'start begin'
+       this.clearResults();
+       this.showResult1 = 'start begin';
        try {
-           const ret = healthService.workout.start()
-           this.showResult1 = 'start result: ' + JSON.stringify(ret)
+           const ret = healthService.workout.start();
+           this.showResult1 = 'start result: ' + JSON.stringify(ret);
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -83,12 +83,12 @@
 
    ```javascript
    pause() { // 暂停运动
-       this.showResult1 = 'pause begin'
+       this.showResult1 = 'pause begin';
        try {
            healthService.workout.pause();
-           this.showResult1 = 'pause success'
+           this.showResult1 = 'pause success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -97,12 +97,12 @@
 
    ```javascript
    resume() { // 恢复运动
-       this.showResult1 = 'resume begin'
+       this.showResult1 = 'resume begin';
        try {
            healthService.workout.resume();
-           this.showResult1 = 'resume success'
+           this.showResult1 = 'resume success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -111,16 +111,16 @@
 
    ```javascript
    onData() {
-       this.showResult1 = 'onData begin'
+       this.showResult1 = 'onData begin';
        const callback = (sampleReals) => {
-           this.showResult1 = JSON.stringify(sampleReals)
+           this.showResult1 = JSON.stringify(sampleReals);
        };
 
        try {
            healthService.workout.onData(undefined, callback);
-           this.showResult1 = 'onData success'
+           this.showResult1 = 'onData success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -129,7 +129,7 @@
 
    ```javascript
    sendData() {
-       this.showResult1 = 'sendData begin'
+       this.showResult1 = 'sendData begin';
        let sampleReal = {
            dataType: healthStore.healthDataTypes.WORKOUT_REALTIME,
            time: new Date().getTime(),
@@ -140,9 +140,9 @@
 
        try {
            healthService.workout.sendData([sampleReal]);
-           this.showResult1 = 'sendData success'
+           this.showResult1 = 'sendData success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -151,16 +151,16 @@
 
    ```javascript
    offData() {
-       this.showResult1 = 'offData begin'
+       this.showResult1 = 'offData begin';
        const callback = (sampleReals) => {
-           this.showResult1 = JSON.stringify(sampleReals)
+           this.showResult1 = JSON.stringify(sampleReals);
        };
 
        try {
            healthService.workout.offData(undefined, callback);
-           this.showResult1 = 'offData success'
+           this.showResult1 = 'offData success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -191,13 +191,13 @@
                smash: 23,
                highClear: 15
            }
-       }
-       this.showResult1 = 'saveData begin'
+       };
+       this.showResult1 = 'saveData begin';
        try {
            healthStore.saveData(healthSequence);
-           this.showResult1 = 'saveData success'
+           this.showResult1 = 'saveData success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -220,14 +220,14 @@
        };
 
        const callback = (samplePoints) => {
-           this.showResult1 = JSON.stringify(samplePoints)
+           this.showResult1 = JSON.stringify(samplePoints);
        };
-       this.showResult1 = 'readData begin'
+       this.showResult1 = 'readData begin';
        try {
            healthStore.readData(sequenceReadRequest, callback);
-           this.showResult1 = 'readData success'
+           this.showResult1 = 'readData success';
        } catch (err) {
-           this.showResult1 = JSON.stringify(err)
+           this.showResult1 = JSON.stringify(err);
        }
    },
    ```
@@ -236,12 +236,12 @@
 
     ```javascript
     stop() {
-        this.showResult1 = 'stop begin'
+        this.showResult1 = 'stop begin';
         try {
             healthService.workout.stop();
-            this.showResult1 = 'stop success'
+            this.showResult1 = 'stop success';
         } catch (err) {
-            this.showResult1 = JSON.stringify(err)
+            this.showResult1 = JSON.stringify(err);
         }
     }
     ```

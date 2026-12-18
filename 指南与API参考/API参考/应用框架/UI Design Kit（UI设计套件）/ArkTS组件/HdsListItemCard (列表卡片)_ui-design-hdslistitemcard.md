@@ -1112,8 +1112,8 @@ SuffixArrowIconText继承自父类[SuffixItem](#suffixitem)，C区（列表右�
 **起始版本：** 6.0.0(20)
 
 |名称|类型|只读|可选|说明|
-|:------|:--------------------------------------------------------|:-|:-|:-------------------------------|
-|options|[SuffixArrowIconTextOptions](#suffixarrowicontextoptions)|否|是|C区（列表右侧）Text、Arrow和Icon组合元素的配置项。|
+|:------|:--------------------------------------------------------|:-|:-|:--------------------------------|
+|options|[SuffixArrowIconTextOptions](#suffixarrowicontextoptions)|否|是|C区（列表右侧）Arrow、Text和Arrow组合元素的配置项。|
 
 ### constructor
 
@@ -1940,5 +1940,5 @@ struct HdsListItemCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/LScXyxm5QfqWXZo6mZ1wSw/zh-cn_image_0000002806148150.jpg?HW-CC-KV=V1&HW-CC-Date=20261215T061759Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04C13D8ACBBA3ED0D287F0C57FD7507F9B49C9821F9B2B6D5B35CBBEA3109D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/GmhZXwtURneHJp3o7S91WQ/zh-cn_image_0000002838486603.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121216Z&HW-CC-Expire=31536000000&HW-CC-Sign=00A4BFD53282091E2B7ED9C0648399EA5CC2D021DC028C619CE6D9793ECA6B50)
 

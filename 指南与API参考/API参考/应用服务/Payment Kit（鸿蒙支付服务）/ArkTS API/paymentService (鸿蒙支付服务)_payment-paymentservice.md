@@ -400,7 +400,7 @@ import { common } from '@kit.AbilityKit';
 struct Index {
   context: common.UIAbilityContext = this.getUIContext().getHostContext() as common.UIAbilityContext;
   requestContractCallBack() {
-    // 请使用开发者真实的回调函数（contractStr）
+    // 请使用开发者真实的签约入参信息（contractStr）
     const contractStr = '{"appId":"***","preSignNo":"***"}';
     paymentService.requestContract(this.context, contractStr, (error: BusinessError) => {
       if (error) {

@@ -4,7 +4,7 @@
 
 图片预览器是常见的开发应用场景。在诸多日常使用的软件中，图片预览器都是提升用户体验的关键组件。它允许用户在上传、分享或编辑图片之前，先对图片进行预览，从而确保图片的质量和效果符合预期。 本文将深入探讨实现图片预览器过程中的几个复杂场景，具体包括：图片如何"跟手"，如何计算并合理限制图片的边界，以及如何解决[Swiper](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-container-swiper)组件与滑动手势之间产生的冲突问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ax7jzZnnThSm2ICp9TgbhQ/zh-cn_image_0000002835388113.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE2BDE787EECD708015BF9A23EA975C7043581881B023DC4508D6E33BCC3D6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/B95BzG5oSWyrtaxUdhFIpg/zh-cn_image_0000002811006870.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B03E8A78C5415B204E2965723FDA1455C2724C5035BD8F7011C71D4EBD7371)
 
 ## 实现原理
 
@@ -32,11 +32,11 @@
 
 在平移"跟手"中，无论用户的手指如何在屏幕上滑动，其触摸点相对于图片所保持的百分比位置始终保持不变。缩放"跟手"则是在用户手势缩放图片时，保持手势中心点相对屏幕坐标不变。同时，该中心点相对图片内容的百分比位置也保持不变。屏幕是蓝色区域，初始图片是橙色区域，放大后的图片是灰色区域，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/5IiY2ZSYRvGgLhI7w75edQ/zh-cn_image_0000002807108364.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEADA1A29D0C98F12134F01C080A5786B80985BE7ABE1343DF1D04DFEF954A97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/z4kmGgwWT3uYLDJVkFGRIQ/zh-cn_image_0000002839126765.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76CA9B05F3FE65CB8EE30D4171A3E48D60171B02640ED3B8E760C151CA1F555C)
 
 假定当前图片位置是<lastScale, offsetX, offsetY>，组件原始宽高为<w, h>，本次缩放图片的缩放值为scale，缩放的中心点百分比位置为<centerX, centerY>，偏移为<offX, offY>，计算终点位置设为<scale', offsetX', offsetY'>。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/PY4irfktSi2by1qH2UwujA/zh-cn_image_0000002835388115.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C9A10BE6433FBCDA12864C26B3ED65A09B78ECBF8F107D5FCEEA7C52FE75CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/qbQNiGQQTCmqKbYjInErKQ/zh-cn_image_0000002811166856.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE151EA8CBE732B855F1FA23B6B734778CEE68A8F7F977D6E570D6446FEFBB9B)
 
 如上图所示，假定缩放时未发生偏移。蓝色表示交互开始时的组件，橙色表示交互后的组件。若缩放中心位于图片中心（图1），组件最终的offset保持不变；若缩放中心位于最左边缘（图3），放大过程中整个组件的中心向右偏移。由此可计算图片的最终位置。其中，图2、图3中的问号代表图片的偏移量，图中橙色圆点是图片缩放操作的中心点。在以下计算公式中，0.5表示图片中心点的百分比位置，即50% = 0.5。
 
@@ -58,7 +58,7 @@
 
   缩放中心百分比位置<centerX , centerY>计算。橙色为手机屏幕，触摸点反馈的坐标(x,y)是相较屏幕左上角的（假设组件布满全屏），如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/jox1xTKAThqPVz4n_jK-Bw/zh-cn_image_0000002806948454.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BB8DFD3FF3FE3E9F6E47FF0B55E604C122B4F7260FA61E6DBF11AC61D06E51)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/jC5j4PZySr2ItfKrd94N4w/zh-cn_image_0000002839206777.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2519A6B5BBAB153553EDC937088F5DA6F1A313C5F72CF6E187FBF8B6B1608B)
 * centerX = ( x - imgX ) / imgWidth
 
   = ( 触摸点坐标x- X方向图片左上角的坐标）/ 图片的宽度
@@ -82,13 +82,13 @@
 
 如下图，当X方向offset到达上界时图片上边缘x坐标等于0：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/0wlSTcgUSnSrlEa4F7S8MA/zh-cn_image_0000002835548095.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF8E6B3AF08B7D267890458392DEC6346325229055C7987144566781184F2E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/rHIBL64QT_CdOnyjDIU1tA/zh-cn_image_0000002811006872.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A5526D9BD99B0C17F1D9B91E5D52383E2478B225C43FB1E6080773F4791884)
 
 到达下界时，图片右边缘与显示区域右边缘重合：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/b6qoRJ7pRE6N6rXJ9F5utQ/zh-cn_image_0000002806948456.png?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=66598539C2B674EC46E6845915F242483C221C2A74EF78EEE72A8147B66D0374)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-3WvAvtTTtOfOPxrQDIYEA/zh-cn_image_0000002839126767.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F1A50BB2518A573A59621F53F0712B33EB6FABE6E6F0EF814299FDECA930CA)
 
-```screen
+```TypeScript
 // Calculate the actual display size of the scaled image.
 let scaledImageWidth = this.imageWidth * this.curScale;
 let scaledImageHeight = this.imageHeight * this.curScale;
@@ -109,7 +109,7 @@ if (scaledImageWidth > this.componentWidth) {
 
 Y方向同理，上下界为：
 
-```screen
+```TypeScript
 // Calculate the actual display size of the scaled image.
 let scaledImageWidth = this.imageWidth * this.curScale;
 let scaledImageHeight = this.imageHeight * this.curScale;
@@ -136,11 +136,11 @@ if (scaledImageHeight > this.componentHeight) {
 
 跟手技术细分为两大类别：平移"跟手"与缩放"跟手"，接下来，将对这两者进行讲解。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/pnsurXg9ShulXcGDP6TfrQ/zh-cn_image_0000002806948452.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FC94F6972CA585B71913F4D117D5EAD7369000C490BE78904E712ABAA126E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/wffhtCP9RZuREpaHAjmOGw/zh-cn_image_0000002811166858.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B261BA76FF930691DBE2A4ACE8132D5E819141B8CAC416403108C3E20CFFE4DD)
 
 1. 响应平移手势：使用[PanGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pangesture)接口实现滑动手势控制，为了实现单指滑动效果，需将参数fingers设置为1，当图片拖动后，即可获取当前图片的偏移量，具体为event.offsetX与event.offsetY。
 
-   ```screen
+   ```TypeScript
    // Slide picture
    // Swiping left and right under the default size should switch images
    PanGesture({ fingers: 1, distance: this.isDisableSwipe ? 3 : 50 })
@@ -155,7 +155,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 2. 图片平移：在onScale()方法中，算出图片经过拖动后，在X轴方向和Y轴方向上的新位置，分别为curOffsetX和curOffsetY，即为平移"跟手"后图片的位置。
 
-   ```screen
+   ```TypeScript
    // Pan gestures callback during movement.
    panGestureUpdate(event: GestureEvent): boolean {
      this.onScale(event.scale, event.offsetX, event.offsetY);
@@ -184,7 +184,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 3. 响应缩放手势：使用捏合手势[PinchGesture()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/ts-basic-gestures-pinchgesture)接口，将参数fingers设置为2。当捏合手势识别成功时，适时触发onActionStart()回调，在这一过程中，会计算出当前图片缩放中心百分比位置。手势移动过程中会触发onActionUpdate()回调函数，在onActionUpdate()回调函数里计算出当前图片的缩放值以及图片在X方向和Y方向的偏移量，并实时更新图片的位置。
 
-   ```screen
+   ```TypeScript
    // Two-finger scaling
    PinchGesture({ fingers: 2, distance: 1 })
      .onActionStart((event: GestureEvent) => {
@@ -215,7 +215,7 @@ if (scaledImageHeight > this.componentHeight) {
 
      = Math.max((捏合手势中心点的Y轴坐标 - ((组件屏幕的高度 - (图片的高度 * 上次图片的缩放值)) / 2 + 上次图片Y方向的偏移量)) / (图片的高度 * 上次图片的缩放值), 0)
 
-     ```screen
+     ```TypeScript
      // Calculates the percentage position of the current zoom center relative to the picture
      evaluateCenter(centerX: number, centerY: number): [number, number] {
        let imgDisplayWidth = this.imageWidth * this.lastScale;
@@ -240,7 +240,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 5. 图片缩放：捏合手势移动时，调用自定义onScale()方法计算当前图片的缩放值，以及由双指缩放动作引起的水平偏移量curOffsetX和垂直偏移量curOffsetY。随后调用matrix4.identity().scale()对图片进行缩放。至此，图片的缩放"跟手"操作已完成。
 
-   ```screen
+   ```TypeScript
    // General picture scaling value method.
    pictureScaling(scale: number): void {
      this.matrix = matrix4.identity().scale({
@@ -297,7 +297,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    调用自定义initCurrentImageInfo()方法，计算出当前图片的宽度this.imageModel.imageWidth和高度this.imageModel.imageHeight。
 
-   ```screen
+   ```TypeScript
    /**
     * Set information about the current image: uri, whRatio, pixelMap, defaultSize, maxScaleValue
     * Obtain the Image information in advance for the size setting of
@@ -340,7 +340,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    最后，调用自定义evaluateOffsetRange()方法，在图片缩放后，计算出图片在四个方向上的边界值：具体包括最大水平偏移量this.maxOffsetX、最小水平偏移量this.minOffsetX、最大垂直偏移量this.maxOffsetY以及最小垂直偏移量this.minOffsetY。
 
-   ```screen
+   ```TypeScript
    // Get window size.
    windowSize(): void {
      const uiContext: UIContext | undefined = getUIContext();
@@ -401,9 +401,9 @@ if (scaledImageHeight > this.componentHeight) {
 
    当图片滑动至左边界或右边界时，将this.isDisableSwipe设置为false；此时，Swiper组件将激活滑动切换功能，允许用户切换图片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Rfn2mj6OR7Srcjk0DfLf9A/zh-cn_image_0000002835548097.gif?HW-CC-KV=V1&HW-CC-Date=20261215T110835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB587DCC08AB1735CA60FA6B2F6424D658117D54970580B063EA6AA263F9F80)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/4pMDHfZZRl69Sbd8NPwLgA/zh-cn_image_0000002839206779.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF0C38007EE2AA02EB757DC1564006BDA06FBBA8E065DB9AA2362EB46CCEFC2)
 
-   ```screen
+   ```TypeScript
    // Picture Boundary Restriction
    pictureBoundaryRestriction(): void {
      // X-axis boundary restriction
@@ -453,7 +453,7 @@ if (scaledImageHeight > this.componentHeight) {
 
    当图片处于默认尺寸，或是已滑动到左右边界之时，应将this.isDisableSwipe的值设定为false；当图片处于放大状态且尚未滑动至左右边界时，应将this.isDisableSwipe的值设定为true。
 
-   ```screen
+   ```TypeScript
    @Builder
    PhotoSwiper() {
      Swiper(this.homeSwipeController) {
@@ -476,7 +476,7 @@ if (scaledImageHeight > this.componentHeight) {
 
 2. 使用PanGesture()接口实现滑动手势控制，其中参数distance需根据变量进行动态设置与判断。具体而言，当this.isDisableSwipe为true时，Swiper组件将禁用滑动切换功能。此时为保持拖动图片的流畅性，需将distance的值设为较小数值（如3）。相反，当this.isDisableSwipe为false时，Swiper组件则启用滑动切换功能。此时为便于用户触发切换，distance的值需适当增大（如50），以优化交互体验。至此，Swiper组件与滑动手势之间的冲突问题便得到解决。
 
-   ```screen
+   ```TypeScript
    PanGesture({ fingers: 1, distance: this.isDisableSwipe ? 3 : 50 })
    ```
 

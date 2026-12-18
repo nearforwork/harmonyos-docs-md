@@ -17,7 +17,7 @@
 
 订阅是指用户在购买自动续期订阅商品后，可以在一段时间访问应用的增值功能或内容，并且会在订阅周期结束后自动续期购买下一期服务的能力。如果期间用户取消订阅，则订阅在当期结束后将不再自动续期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/_v1cRZ9tSC-7_6P1lMqzXw/zh-cn_image_0000002806146202.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51757B330CDFFD33AAAC12EFA0D53DBC0D9F75948F049E7C494BAF363E2FDC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Kx8FOsEhT-21DNwEsEGYfg/zh-cn_image_0000002838484669.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DACF794D639AC5F2103108D05F7250A7778B31332890DFAD08D87301F7687A1)
 
 ## 配置自动续期订阅商品
 
@@ -36,7 +36,7 @@
 |已到期|订阅处于失效状态，用户无法享受商品的服务。最近一次的续期扣费没有成功、用户取消订阅、用户不同意涨价或者是扣款账户发生了异常等均可导致订阅进入该状态。 失效的订阅最长有180天的保留期，在保留期内，用户无法享受自动续期订阅商品的服务，但可以在恢复订阅后再次享受应用提供的服务。|
 |待生效|订阅还未开始生效，用户暂时还无法享受该自动续期订阅商品的服务。 当用户在订阅组内进行切换订阅时，如果切换到一个下周期生效的订阅时，则新切换的商品处于待生效状态，需要等原订阅到期后才生效。在用户的切换操作完成后，原订阅会变为到期状态，而新切换的商品为待生效状态，并且会在原自动续期订阅商品的编辑订阅页内显示新切换商品的开始时间。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_6ezLeC6QXG2p2SquwcFuw/zh-cn_image_0000002834385961.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=693CAE8B1D99AFA03D942597923B58A36D19E4FF1AE6BB9B89909704A315AB58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BpveoK-LSgi0urTqmYYi1Q/zh-cn_image_0000002810364742.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B3127D93FAC68FC13F54F4AEA55FCC1F2BAAB3C1C7C83FCDB5F5E0683787C7)
 
 用户在成功购买自动续期订阅商品后，订阅会变为续期状态。当发生如下操作时，订阅的状态会随之改变：
 
@@ -57,7 +57,7 @@
 
 数字商品服务为接入订阅型商品购买能力的应用提供[跳转到订阅页或订阅详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapshowmanagedsubscriptions)的能力，让用户管理订阅，包括查看订阅、取消订阅、切换订阅、恢复订阅等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/cFV0VygBS6Cc2xfvbTJf9g/zh-cn_image_0000002805986272.png?HW-CC-KV=V1&HW-CC-Date=20261215T061723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B3E1631A52EFBA8067CA88C14955DA9E6BE2BC543B4331AF2C0233B0B25F4AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZWsuefJmS0C74AuGIOs1RQ/zh-cn_image_0000002838524639.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009F076FB7315F81C5035D9526E01F077ECDFF014BED934C38D70F79B63B1F3)
 
 ## 订阅续期处理
 

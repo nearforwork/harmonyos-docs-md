@@ -250,7 +250,7 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 
 * 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CALmnpxLTsS5tpJbqevrFg/zh-cn_image_0000002807782906.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3ABDDF602EFE536B5C5FFEB4EB644A985232D43E37B4605C8B99B9116453F4A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/CReflIAxS5CjMl9guj2y9g/zh-cn_image_0000002838672291.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE4195B9C2EBEFC10262196C4AE094F895F9F740CBCD61B3C98E31118C45348)
 * 结合调用栈对代码进行分析，找到泄漏根因。
 
 ## 开发态问题分析方法
@@ -350,12 +350,12 @@ RSS内存泄漏的运维态维测仅包含轻量化Smaps作为基础维测，如
 
 * 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"RssThresholdKiller"如下图④所示，说明应用在调试过程中发生了RSS内存泄漏故障。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4ay8qMcfRo2GPbYGk4oXzw/zh-cn_image_0000002835662907.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5AE6E87EC3D6534DC8EAFB3B72CD7410FAAA6FBDC8A89B19984E1415282257)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aE2v96j3TJaRC8YwZV2SEg/zh-cn_image_0000002810392348.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D2E7B159BB97C4BC2686C8E2F04C3197AD9605DE47A90E3967DD96025994E4)
 * 确认问题为RSS内存泄漏后，开发者可以使用DevEco Studio中Profiler工具的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。如果发现应用内存占用超出开发者预期，那么可以初步断定存在内存泄漏问题。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/VRQ2Q8FDSSK1mRaWb4wy3Q/zh-cn_image_0000002835942909.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6782C0C33DD4FD0ED07E5BEE6BCB3E183BCEB872A3A739D0857015279AB301)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ZicJo1uIQjm3zE-jWeWqMA/zh-cn_image_0000002838552277.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84DF2D0E5D9E67BDF4B2706CCBD034F6C86402D963A480485A4D8BE6F03C85C)
 * 展开Memory泳道，如果发现Native Heap、AnonPage Other、Dev、Guard、.so、.ttf、Stack等泳道增长明显，那么可以初步定界为RSS内存泄漏问题，并且能精确到是哪种二级根因。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/2DFjEWDUR8SOn1LXxjsXug/zh-cn_image_0000002807502916.png?HW-CC-KV=V1&HW-CC-Date=20261215T110837Z&HW-CC-Expire=31536000000&HW-CC-Sign=E437D69C13ADB6BE80FEF61AA50B4ABD2C874A6156F4C7A5FAC0A1DCB6C40C2C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/rwIZ1ZFWSyGoY716rkjDgg/zh-cn_image_0000002838552279.png?HW-CC-KV=V1&HW-CC-Date=20261218T073837Z&HW-CC-Expire=31536000000&HW-CC-Sign=76950FA45A1875EFF7CF3D68500982063A8EA65244056B3733F88FBE4341757D)
 * 最后根据二级根因，结合[内存栈日志分析方法](#内存栈日志分析方法)定位内存泄漏点。
 
