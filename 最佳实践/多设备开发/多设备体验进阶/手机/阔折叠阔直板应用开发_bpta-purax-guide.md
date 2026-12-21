@@ -24,9 +24,9 @@
 
 |产品名称|示意图|
 |:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Pura X**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/iQxvSyAiSZWEQ4eYbVo_9g/zh-cn_image_0000002810651148.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D872FF1443B2E96394ECFC867DEAC6DD0B6E499A5E4123D7F6507666115FA54)|
-|**Pura X Max**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/gKTf2A7ZRB6pRDQza8DGnA/zh-cn_image_0000002810491148.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD61AD527B6A64296D27CF08797CD5F5012F33E533D0A7EA6C375EB23BB4CD10)|
-|**Pura X View**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9-3EptmeSYCb193H4c7GpA/zh-cn_image_0000002838651069.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C2A60BAB8B900F88D5CB6E62D8603C3ED14B7A92275BAD00C652F3123590B0)|
+|**Pura X**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/iQxvSyAiSZWEQ4eYbVo_9g/zh-cn_image_0000002810651148.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=85E251A76ED40692C895504A4AB8B2AC3DDAB5E96436049DEFB03D59AD0A2D65)|
+|**Pura X Max**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/gKTf2A7ZRB6pRDQza8DGnA/zh-cn_image_0000002810491148.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B916148508FD4ACE0ED634219468BD43778C27A6201410FA2847F1398F7A0EE)|
+|**Pura X View**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9-3EptmeSYCb193H4c7GpA/zh-cn_image_0000002838651069.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=814AECFB5356E2831987E79356737485DD8734800BB0935532163D6E6C8F6D8C)|
 
 > 说明
 >
@@ -42,19 +42,19 @@
 
 |产品名称|设备形态|屏幕比例（高宽比）|屏幕规格信息（宽*高）|示意图|
 |:--------------|:------|:--------|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Pura X**|折叠态(横向)|1:1|分辨率(vp)(向下取整)：326*326|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/wGwVfRpnQWSbVFDP7twGAg/zh-cn_image_0000002838771081.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=588D2F80FDA65EA65F3506B01D5D1FB5FAA28B1F7C566B24F8BF1EEC1C9A4F5B)|
+|**Pura X**|折叠态(横向)|1:1|分辨率(vp)(向下取整)：326*326|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/wGwVfRpnQWSbVFDP7twGAg/zh-cn_image_0000002838771081.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14319E083459D04413C89E2B0A192AEB7A7A47D426CCEE6F34FBA5D2833E450)|
 |**Pura X**|折叠态(横向)|1:1|分辨率(px)：980*980|同上|
 |**Pura X**|折叠态(横向)|1:1|横纵断点(横向*纵向)：sm*md|同上|
-|**Pura X**|展开态(竖向)|16:10|分辨率(vp)(向下取整)：440*707|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VGnaMVpBRXCdCsAfKNqNQw/zh-cn_image_0000002810651150.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7003188548A9D1826483711D8A39F73FADBC81E1100848A0A509E8D83D7B4B02)|
+|**Pura X**|展开态(竖向)|16:10|分辨率(vp)(向下取整)：440*707|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VGnaMVpBRXCdCsAfKNqNQw/zh-cn_image_0000002810651150.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD106D7232AB33548C8AC172AE9BEB60A04D0CBE45309166FFB9B98735624ECF)|
 |**Pura X**|展开态(竖向)|16:10|分辨率(px)：1320*2120|同上|
 |**Pura X**|展开态(竖向)|16:10|横纵断点(横向*纵向)：sm*lg|同上|
-|**Pura X Max**|折叠态(竖向)|14:10|分辨率(vp)(向下取整)：459*672|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/8SQRJnOzRxeY87MN3qdbBg/zh-cn_image_0000002810491150.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8356FCDDDDCC0CDB7C12CCDBE146B6542CFCE1058DB4B3BC324B844D3AE94E3A)|
+|**Pura X Max**|折叠态(竖向)|14:10|分辨率(vp)(向下取整)：459*672|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/8SQRJnOzRxeY87MN3qdbBg/zh-cn_image_0000002810491150.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=652594EF533520D867F37E44D887BB4B9697AF3272E09A59C8B5218A5CA19AFB)|
 |**Pura X Max**|折叠态(竖向)|14:10|分辨率(px)：1264*1848|同上|
 |**Pura X Max**|折叠态(竖向)|14:10|横纵断点(横向*纵向)：sm*lg|同上|
-|**Pura X Max**|展开态(横向)|10:14|分辨率(vp)(向下取整)：939*664|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/5Gy0-2pqTz-QGFZGh26B1A/zh-cn_image_0000002838651071.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FF3BD0198C8C02A92A785E04B1CCAED724069497A3BEE0CA8C29E790F60AEF)|
+|**Pura X Max**|展开态(横向)|10:14|分辨率(vp)(向下取整)：939*664|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/5Gy0-2pqTz-QGFZGh26B1A/zh-cn_image_0000002838651071.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=524641644B7744501789C9544DA402677CFAD437D75303FCB959B524FD784D93)|
 |**Pura X Max**|展开态(横向)|10:14|分辨率(px)：2584*1828|同上|
 |**Pura X Max**|展开态(横向)|10:14|横纵断点(横向*纵向)：lg*sm|同上|
-|**Pura X View**|/|16:9.5|分辨率(vp)(向下取整)：440*744|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UKwi-qAOTJusHb37JFoHug/zh-cn_image_0000002838771083.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEA7F48BB0831B2A6FA55D1252C4DABA456DA8135B736C0D172900CA205EF92)|
+|**Pura X View**|/|16:9.5|分辨率(vp)(向下取整)：440*744|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/UKwi-qAOTJusHb37JFoHug/zh-cn_image_0000002838771083.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E696573BD680E72A4AABC0873722809B49B1E0E81E765845F7936161457FBD50)|
 |**Pura X View**|/|16:9.5|分辨率(px)：1320*2232|同上|
 |**Pura X View**|/|16:9.5|横纵断点(横向*纵向)：lg*sm|同上|
 
@@ -64,17 +64,17 @@
 
 |产品名称|设备形态|相机硬件信息|相机硬件信息|示意图|
 |:-------------|:------|:------------|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Pura X**|折叠态(横向)|前置相机安装镜头角度|270度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u6EormXsQiiw-qJchFbjbQ/zh-cn_image_0000002810651152.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ACB2D37F0181AC0AC11B7E35C4F6ED6AEC81420FFD036673C1CE35B3433ECFD)|
+|**Pura X**|折叠态(横向)|前置相机安装镜头角度|270度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u6EormXsQiiw-qJchFbjbQ/zh-cn_image_0000002810651152.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=77BCBACF70D299EE58CA46B82433D0159CCF28F0195DFEBDF5802721D365229B)|
 |**Pura X**|折叠态(横向)|前置相机拍摄预览流旋转角度|180度|同上|
-|**Pura X**|展开态(竖向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/QcS0YRklQLqbVk3bj3utwQ/zh-cn_image_0000002810491152.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E755463A81D3EBC136F765B8ACAABE11F5AEB71E9BB5A913125A5166FC986C)|
+|**Pura X**|展开态(竖向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/QcS0YRklQLqbVk3bj3utwQ/zh-cn_image_0000002810491152.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=64FA502512DCD1A407D4BA07DB99F416CDBF6311757BB8C93603BA0B48DEED48)|
 |**Pura X**|展开态(竖向)|后置相机预览流旋转角度|90度|同上|
 |**Pura X**|展开态(竖向)|前置相机镜头安装角度|270度|同上|
 |**Pura X**|展开态(竖向)|前置相机预览流旋转角度|270度|同上|
-|**Pura X Max**|折叠态(竖向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hiUO1zOJRqOTNFMNPWqaBQ/zh-cn_image_0000002838651073.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F6A9CEC5E02695A7FC36FAD4204DBF0AC37C800715E864FEA1D21229926CD3)|
+|**Pura X Max**|折叠态(竖向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hiUO1zOJRqOTNFMNPWqaBQ/zh-cn_image_0000002838651073.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76E130C6CE4757F42AD7A696B468CA398AFA54A48FA03628DDBB7F5CADE7288)|
 |**Pura X Max**|折叠态(竖向)|后置相机预览流旋转角度|90度|同上|
 |**Pura X Max**|折叠态(竖向)|前置相机镜头安装角度|270度|同上|
 |**Pura X Max**|折叠态(竖向)|前置相机预览流旋转角度|270度|同上|
-|**Pura X Max**|展开态(横向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zMfPoaRRSSqRom7rcvdk_A/zh-cn_image_0000002838771085.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=08304EC7C8F9D0289CB589E68AB54680BF8FD798D914DEA1CE8E0B93ECB3CC73)|
+|**Pura X Max**|展开态(横向)|后置相机镜头安装角度|90度|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zMfPoaRRSSqRom7rcvdk_A/zh-cn_image_0000002838771085.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0686C6FC967CDDBD6FEBE8115D023333604A33ACD26FF2EFD6EE429D53B97CD)|
 |**Pura X Max**|展开态(横向)|后置相机预览流旋转角度|0度|同上|
 |**Pura X Max**|展开态(横向)|前置相机镜头安装角度|270度|同上|
 |**Pura X Max**|展开态(横向)|前置相机预览流旋转角度|180度|同上|
@@ -93,7 +93,7 @@
 
 | |折叠态|悬停态|展开态|
 |:-------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**示意图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TzOgLoRpTE-QKKyadx-iDg/zh-cn_image_0000002810651154.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C790013FD61D58697681E6A1401E1A848C5EBC2E5B46C60D61EAC1D1DF269F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/My04HPJ2QGGI5F7sB-hnCg/zh-cn_image_0000002810491154.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB014AD7EEFCF09DF54C02222FD454A93BC0CD3E153838BA2E9CE015517579A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/XK-4V2dbRwapEZ0m-TL1sg/zh-cn_image_0000002838651075.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2A1B0C377FE1E72108070ED7C749A7B66EFF7AD2C305B30CA2928B7C34A2E0C)|
+|**示意图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TzOgLoRpTE-QKKyadx-iDg/zh-cn_image_0000002810651154.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0B4C1956D6C0B59661C15CA900D70F9F61E9EA89748D4C2333A53923E3257B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/My04HPJ2QGGI5F7sB-hnCg/zh-cn_image_0000002810491154.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F48CCF0FBC72B23BAB337D0511B8E9D5419C531E2C8F15805112D5690BB726)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/XK-4V2dbRwapEZ0m-TL1sg/zh-cn_image_0000002838651075.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=672A205E6E0A46069042F4AD5C3CB51E823C0CCA7712C773EFE22363FF05C849)|
 |**isFoldable**|true|true|true|
 |**FoldStatus**|FOLD_STATUS_FOLDED|FOLD_STATUS_HALF_FOLDED|FOLD_STATUS_EXPANDED|
 
@@ -103,7 +103,7 @@
 
 以Pura X Max产品为例，该产品外屏高度小于直板机，在用户滑动浏览内容时，自动隐藏底部导航栏与顶部标题栏，可最大化可视区域，提升有效信息的呈现面积。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/5uepETGXSSiXosSXeBLl_w/zh-cn_image_0000002838771087.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F96AE0F3BB5D36D171C1B64547F26E44B4D7753CDFA8C22C3E770A519B9A915)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/5uepETGXSSiXosSXeBLl_w/zh-cn_image_0000002838771087.gif?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F976D1ABED64E2EDA6C4B1730CC8B38BCC86F2CFA5A9DB6EE473702EBB109E25)
 
 将导航栏与标题栏的高度、透明度设为变量，通过监听滑动动作并根据交互实时改变变量值，即可达到预期效果。详细实现可参考小方形屏[布局设计与实现](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-screen-layout#布局设计与实现)的沉浸式浏览章节。
 
@@ -121,13 +121,13 @@
 
 **1.智感握姿**：系统提供感知用户当前握持手信息的能力，应用可依据获取的手部信息，自适应调整核心交互组件的显示位置，有效提升用户单手操作便捷性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xDQ6uVOyRRyyzJO-p9hzLg/zh-cn_image_0000002810651156.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D7CBAC45F5DFE25C91F74C1C58B7A0BF05101B5B6C4479C580638B31A5FD95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xDQ6uVOyRRyyzJO-p9hzLg/zh-cn_image_0000002810651156.gif?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=227D95BF67C1227557938346609EE85BE68AFC4CB993CAD3834096022A6F069C)
 
 通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 
 **2.跟手弹框**：设备展开状态下，屏幕中间的弹窗组件手指不易触达。采用跟手式弹出设计，让弹窗在点击位置就近唤起，可降低操作难度，提升交互效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/P0cB9BeCTxC3-ojg3xXH2g/zh-cn_image_0000002810491156.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4AAFA0619A58DD4ACA0F8211E199E4045C210CAFE558CF8BC0B9482C192E83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/P0cB9BeCTxC3-ojg3xXH2g/zh-cn_image_0000002810491156.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF3A70B21EE811335D0EF4F32984FE26638E342BF72B0EE2BB4A64B9EB991555)
 
 构建UI布局时，可通过条件表达式判断：当横向断点为sm时，使用普通居中弹框；否则，使用跟手弹框[PopoverDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-dialog#popoverdialog14)，提升大屏设备的操作效率。
 
@@ -139,7 +139,7 @@
 
 以Pura X Max产品为例，该产品悬停态支持设备平稳放置于桌面，实现免手持体验，常用于视频通话、视频播放、拍照、听歌等不需要频繁交互的场景。这种状态下，应用需要对中间折痕区域进行避让，并对上下两个界面进行悬停态布局适配。开发详情请参考[自定义实现悬停态](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-folded-hover#自定义实现悬停态)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KwJLDj_ySl2Y9DtKwfaOTg/zh-cn_image_0000002838651077.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=762353864BB1BD667504D441902624CDD7A251AA16D4046FD8FFA1A85DCCCF50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KwJLDj_ySl2Y9DtKwfaOTg/zh-cn_image_0000002838651077.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A864C573D06D4699676E5A2A3D7B8998990086C1224577F70396C7B02BB08E4A)
 
 ### 开合适配
 
@@ -151,19 +151,19 @@
 
 借助[HdsTabs(底部页签)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，并通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，能有效提升可视区域面积。此外，为增强界面的可玩性与功能延展性，可接入[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#hdstabsminibar)组件，在导航区增设一个可扩展迷你标签栏。该组件可在不占用过多空间的前提下，提供额外的导航维度或快捷功能入口，丰富用户交互路径，进一步提升界面操作的灵活性和趣味性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/srrAH8sTTkO97XscMaTHlQ/zh-cn_image_0000002838771089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80387132C5BB75F72AB4E570EAC895B49D9485212AE723A5FF30DAEBF667B6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/srrAH8sTTkO97XscMaTHlQ/zh-cn_image_0000002838771089.gif?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1662EFD4862067C71DDB819044D3AEE0A13D23BA13F190A3333DBB806CCFA21C)
 
 ### 视频自适应沉浸
 
 以Pura X Max产品为例，该产品外屏高度小于直板机，为避免视频播放画面出现异常拉伸、过度裁剪等问题，可通过自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，让用户聚焦视频画面，有效提升观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-screen-diff#视频适配不同尺寸屏幕)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59E7A9aaT0yfydp8GI99Nw/zh-cn_image_0000002810651158.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D5CF4180AC7E8FEE0E32088F052BCA006633CB7C7769700D91E862E15CAD13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59E7A9aaT0yfydp8GI99Nw/zh-cn_image_0000002810651158.gif?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C5A7C24BF0EA44CF2EAC648E63D36B19090A010021E3FE55A4973A89C2391C)
 
 ### 全景多窗
 
 [全景多窗](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-intro#全景多窗)旨在帮助用户高效处理多个任务。通过全景多窗，用户可以突破物理屏幕局限，在同一屏幕内并行运行多款应用，实现应用间快捷切换，提升操作效率。以Pura X Max产品为例，该产品展开态横屏状态下拥有更大的显示视野，具备更强的信息展示与内容承载能力。该产品可依托全景多窗能力，充分利用大屏空间优势，最高支持三个窗口同屏并行运行，助力用户一边浏览资讯、一边编辑内容、一边沟通办公，多任务同步处理、互不冲突，实现办公、娱乐、日常操作一站式协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/btoQLnsYR-efgUifULERKw/zh-cn_image_0000002810491158.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B23B4203E893F4F6C1539B28CE05AE285B560256F4051D527438C793EC047BC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/btoQLnsYR-efgUifULERKw/zh-cn_image_0000002810491158.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=29485961EEDF6AC1BA4B45C141FBB0BC0740624DA662E5AF4D3A985DE527E5E3)
 
 ### 手写笔适配
 
@@ -175,7 +175,7 @@
 
 以Pura X View产品为例，游戏类应用横屏布局时，需要关注四边圆角变大导致的视野或按钮遮挡问题，如下图所示。推荐使用display.[getRoundedCorner()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#getroundedcorner23)方法获取屏幕的圆角信息。应用需要结合UI布局局部遮挡的情况，调整视野/按钮控件与屏幕边缘的边距，避免因圆角变大导致的布局截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/uL3lAInmT9SBmt-Va3_fDg/zh-cn_image_0000002838651079.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1833E1F27F4760843FF0278AB0072E2E0174A95CAE373B415A96DD5C1D5B06AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/uL3lAInmT9SBmt-Va3_fDg/zh-cn_image_0000002838651079.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C4D65422CB1B3EAB22F49E0B4B032E9F3F39367A1F1DC2371B7BB3A9C1EE2D)
 
 ## 设备常见适配问题
 

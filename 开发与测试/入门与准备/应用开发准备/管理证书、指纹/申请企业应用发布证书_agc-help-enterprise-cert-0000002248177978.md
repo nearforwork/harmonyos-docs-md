@@ -45,9 +45,9 @@
 > 每个账号仅可申请1个企业应用发布证书。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/O8ZpQj4xTAWSEl7e158rFQ/zh-cn_image_0000002789636624.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0DDE27A58BE4FDBFB1BE8E6EC715AEA3FD0B825064066C411679703F6D9D78)
+2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/O8ZpQj4xTAWSEl7e158rFQ/zh-cn_image_0000002789636624.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2695BB127EA1185DC86B30C53B625D227269B2DC082346F0B649BB8CCCF0D873)
 
-3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/f1C_m6k4RW2Hx9mcmUaqJw/zh-cn_image_0000002789636628.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6030ABF0CE6B45AD04045EF4570556BBF4A0AEFAC077D00FABDE9AE3A73EDF8)
+3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/f1C_m6k4RW2Hx9mcmUaqJw/zh-cn_image_0000002789636628.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A6A47758FB89A0B832F5D62B3BA4F8AFD351B6BC282BCE771B89F0A73D6C0DA)
 
    |参数|说明|
    |:------------|:-----------------|
@@ -55,7 +55,7 @@
    |证书类型|选择"企业应用发布证书"。|
    |选取证书请求文件（CSR）|上传准备好的证书请求文件。|
 
-4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/yDxeZpKfSmyoU88vm6ppLw/zh-cn_image_0000002818836023.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=779EF6F6B4C9D7F41A49C4C88CD6894CFEE2B7E4D6DFA6280912DB7A2C16F67D)
+4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/yDxeZpKfSmyoU88vm6ppLw/zh-cn_image_0000002818836023.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C71A6658A7F64467D9BAD419B9E70B6D8B9B992C468CFBAFD4D685E2304A7DE9)
 
    > 注意
    > * 证书申请成功即为"生效"状态。若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，且通过此证书申请的Profile也会全部失效或吊销。您需要重新申请证书与Profile。

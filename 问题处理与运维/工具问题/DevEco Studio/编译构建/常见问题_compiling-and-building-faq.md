@@ -33,3 +33,4 @@
 * **[HAP/HAR/HSP包编译常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0032)**   
 * **[构建任务与文件冲突报错](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0033)**   
 * **[如何解决编译报错" Error: 'icon' value `$media:icons` invalid value."的问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0034)**   
+* **[HAP安装与元服务缓存清理常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/compiling-and-building-faq-0035)**   

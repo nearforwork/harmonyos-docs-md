@@ -10,3 +10,4 @@
 * **[HAR包使用常见问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structure-faq-0008)**   
 * **[应用Debug与Release包判断常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structure-faq-0009)**   
 * **[HAP/HAR/HSP包常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structure-faq-0010)**   
+* **[如何解决HAR包资源被覆盖问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/package-structure-faq-0011)**   

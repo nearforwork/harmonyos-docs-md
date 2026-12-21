@@ -13,9 +13,9 @@
 ## 操作步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/OGUpyD9dRiOCnFYmO_teog/zh-cn_image_0000002723940160.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A5147AD858DAEC6B341CF9F23FB5C5096701C22EEC41ABC45E96DF1B69E5D6)
+2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/OGUpyD9dRiOCnFYmO_teog/zh-cn_image_0000002723940160.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C39C539FA3163DB89F8E0D55F86F29206D1D2B9B19439BB7286643AD6F3843C)
 
-3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/BNSV4OZjQkSykeDcqaIZOw/zh-cn_image_0000002719089796.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4C5E9BECB71641F520E071A8E80B6B2D2373047F580A1AD3A76059C84AFC74)
+3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/BNSV4OZjQkSykeDcqaIZOw/zh-cn_image_0000002719089796.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C52B4809DC657F7AAC1840EE2B61E932CCF75A08D737E724895327EF2BB8FDB)
 
    |参数|说明|
    |:------------|:-----------------|
@@ -29,13 +29,13 @@
    >
    > 若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，且通过此证书申请的Profile也会全部失效或吊销。您需要重新申请证书与Profile。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/JnrjLXOPS9aFoHljKpeeew/zh-cn_image_0000002748609777.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=186A8CA579580904A04351A7C7068435E3C6BED8EA018ABBD0DE22B3F66ECA74)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/JnrjLXOPS9aFoHljKpeeew/zh-cn_image_0000002748609777.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=97800722FEAB3993525D16D9AD97B2395551F4BEFAD30AF1F09C2466199A997B)
 
    * 点击"下载"，可将生成的证书保存至本地，供后续发布签名使用。 说明
      > * 在发布阶段，如果您更新发布证书，则需要[同步更新发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
      > * 更新版本时您需要使用同一个CSR文件生成的证书，并使用新证书更新Profile文件。
    * 点击"废除"，可删除证书。**证书一旦废除将不可恢复，且通过此证书申请的Profile也会全部失效，请谨慎操作。废除证书目前暂不影响在架应用。**
-   * 点击"备案信息"，可获取证书的公钥和指纹，方便您完成备案。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8Lksnk05SAiZyyAp7me0-w/zh-cn_image_0000002719089800.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B631AAB2061A83EC192AAE403F4989B6B9514B79111AFA23D289CF20D0D655)
+   * 点击"备案信息"，可获取证书的公钥和指纹，方便您完成备案。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/8Lksnk05SAiZyyAp7me0-w/zh-cn_image_0000002719089800.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=215183D09452E12B1DA7CCE7ACE8A9C6040B6DC0AA2B2525CF83A213BD88B552)
 
 5. （可选）如您之前使用调试证书配置过公钥指纹，上架前需要将调试证书指纹更新为发布证书指纹。申请发布Profile时，HarmonyOS 开发者中心会自动将Profile关联的发布证书对应的指纹添加到应用/元服务，无需您再手动配置，建议您在上架前确认指纹已更新。
 

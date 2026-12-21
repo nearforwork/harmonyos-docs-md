@@ -17,9 +17,9 @@
 ## 操作步骤
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FEprFLVxTLCvsLIAjW3JGQ/zh-cn_image_0000002818835315.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=81B515B185CE862982A3054A4DB2E25FB55A29414843F9BAD75C329840E22DA8)
+2. 左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/FEprFLVxTLCvsLIAjW3JGQ/zh-cn_image_0000002818835315.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=712491E51D4BFFF058DB7EE601D0DE38DD8C7D22FBCDA90B95EF989FEC9C8344)
 
-3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/tyv85IZ0QW6jnHmKEDKZqw/zh-cn_image_0000002818955241.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EF960EE4B2E21A85DAB6BEC3530A9660F30E5DCD01B137B4C44D18E5FE17EE5)
+3. 在弹出的"新增证书"窗口填写要申请的证书信息，点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/tyv85IZ0QW6jnHmKEDKZqw/zh-cn_image_0000002818955241.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C490D7B73A36CAB2912025CE17748E1D94EAFF2FA75D98AFCD89BD022C3BE4F9)
 
    |参数|说明|
    |:------------|:-----------------|
@@ -27,7 +27,7 @@
    |证书类型|选择"二进制证书"。|
    |选取证书请求文件（CSR）|上传准备好的证书请求文件。|
 
-4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Yg2t_KBQRpyGWuttTbVPVg/zh-cn_image_0000002789795852.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=51DF032594752A3DC31A099E84134EE5F1AB558CE00149E1A407765D48238C84)
+4. 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续发布签名使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Yg2t_KBQRpyGWuttTbVPVg/zh-cn_image_0000002789795852.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3927E6C57DE41EC12C684372D54A9A0652B344427ECDA770975DD14316B652B)
 
    > 注意
    > * 证书申请成功即为"生效"状态。若证书状态变为"失效"或"已吊销"，表示当前证书已不可用，您需要重新申请证书。

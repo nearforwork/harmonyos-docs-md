@@ -6,44 +6,44 @@
 
 1. 点击头像下拉框中的"[去认证](https://developer.huawei.com/consumer/cn/verified/enrollment)"，进入"实名认证"页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/E8ltP2sNTMeqcD7FL8RKPA/zh-cn_image_0000002793454089.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=66C96F1DEE4E87DB6630D791E4DC882B0FE12E7A003274A60330B1F83CB417B8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/E8ltP2sNTMeqcD7FL8RKPA/zh-cn_image_0000002793454089.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3E6E119CAFD3FEBF1A2ECB3CFC6489C86EBDEF2341A9F41557FF6345546480 "点击放大")
 
 
-2. 点击"企业开发者"图标或"下一步"，进入开发者类型选择页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/H7SMfwtzSeCdWtOIeO-vKQ/zh-cn_image_0000002763975764.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3C9048DD3364888AEC110651BBBB18B9D5EE9ADF6963C3DC05650CCC62D51F "点击放大")
+2. 点击"企业开发者"图标或"下一步"，进入开发者类型选择页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/H7SMfwtzSeCdWtOIeO-vKQ/zh-cn_image_0000002763975764.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBE2B1443AD3AF7A6AAC03B7EDB150239F105FD5C3D1DD90B4D1E8F80FD3C2B "点击放大")
 
 
-3. 选择对公银行打款认证，进入打款认证页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/FFs6F3ezSTKH0v-X7PzFeA/zh-cn_image_0000002763975774.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3187F9017D2519EEDFB391F92A51B2368F1963E63BA011DF0A28A0F880FD7C65 "点击放大")
+3. 选择对公银行打款认证，进入打款认证页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/FFs6F3ezSTKH0v-X7PzFeA/zh-cn_image_0000002763975774.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA9E1B02C15A792EA30B77506FD1B225EC6C2E4812461E5E9033A467112B0F8 "点击放大")
 
 
 4. 完善企业的基本信息和企业银行账户信息。
-   1. 企业的基本信息：企业的基本信息需要和企业营业执照上信息保持一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/f1Bj7LsgTZ-3S1VSnmM_rw/zh-cn_image_0000002793374305.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D42DD870E162EC0B0FDBFFCFC103F7B403F7AB86CFC45DBE3102EC029FB8E07E "点击放大")
+   1. 企业的基本信息：企业的基本信息需要和企业营业执照上信息保持一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/f1Bj7LsgTZ-3S1VSnmM_rw/zh-cn_image_0000002793374305.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=552B889E532A04C9E9F4D32FED73675572A1FB3B3B55802FA9DEE0CF18220895 "点击放大")
 
    2. 企业银行信息填写有2种方法。 方法一：在"开户银行"输入框里输入关键字，系统会匹配出含有关键字的银行信息，在下拉菜单中选中您的企业银行后，系统自动把银行名称填充到输入框内（如建设银行，请输入"建设"），银行信息填写完成。填写支行信息操作同开户银行一致。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/UPuXGWAVT2qvejJiJ4hb5w/zh-cn_image_0000002764135674.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0E9B022F2C2A6759F83F02360847B970FB1198E634F3A8B550EA0E48ED5B6C9 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/UPuXGWAVT2qvejJiJ4hb5w/zh-cn_image_0000002764135674.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=48621E4F5560FAC9F0E411BCA3BDC7EF1E4A00318C9B7E6A84A7D7456BC09F44 "点击放大")
 
       方法二：点击"开户银行"后面的搜索按钮（如上图），进入银行搜索页面。输入支行号点击查询，选中查询出的支行，点击"确认"系统自动把银行名称填充到输入框内，银行信息填写完成。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/P7r2Xj5WQ_6PmcMzJGg7oQ/zh-cn_image_0000002793374301.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F8000BF80F80037374C362B938E7EB754853EA5A2611EAF80167F1A2970C110 "点击放大") 注意
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/P7r2Xj5WQ_6PmcMzJGg7oQ/zh-cn_image_0000002793374301.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2860214911FF05FAD1648A0E40088D681E6E3363A359908E9E9CFC8E6B41C97 "点击放大") 注意
       >
       > 如果没有找到贵公司对公银行账户的银行或支行信息，可以[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)反馈或者选择人工审核的方式。
 
       系统自动填充银行信息：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ZjP_T5sAQTaVBT3Lyg9jfw/zh-cn_image_0000002763975770.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D884948905F2B674650666A38FE460DE455F7A1BE0A51CC9F3A88EBDFB83CDE6 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/ZjP_T5sAQTaVBT3Lyg9jfw/zh-cn_image_0000002763975770.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB5A2BDD90ADFE3558240D1A8A002F620E09B5D18EABD5F0D545C6B5AC855BB "点击放大")
 
       企业的基本信息和企业银行账户信息：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/It69YzHLTV6JhvCYYRgRWQ/zh-cn_image_0000002793374307.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A63B7BFBC243AB1E9F1812EA5955F2E6F167678300400F7DAE8A06C0228BEDB7 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/It69YzHLTV6JhvCYYRgRWQ/zh-cn_image_0000002793374307.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7971D8849B9D26D46758D32CC1F04F904B5B388E03226C17C708ECBE5B96E1D7 "点击放大")
 
       企业的基本信息和企业银行账户信息填写完成后，签署[《华为开发者服务协议》](https://developer.huawei.com/consumer/cn/doc/start/agreement-0000001052728169)，点击"下一步"，系统会同步验证企业的法定代表人信息，若验证通过后，系统会发送邮件和短信通知您已发起打款申请。通知发出后30分钟~3工作日内，银联账户将向您提供的银行账户打一笔小于1元的款项，且将在打款附言中提供随机的6位数随机码。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-ZtNnpJTQ2C2b91SKAVauA/zh-cn_image_0000002793374309.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF0FFF61DE4674FB2445A05FB08FC4FBF14B2FF4CBEC5DF6218A02E6F5E5B0A "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-ZtNnpJTQ2C2b91SKAVauA/zh-cn_image_0000002793374309.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD65010F194D634B60252068E85644C12F127B0A621E9E3AF09B83EAF79DBB6 "点击放大")
 
 
 5. 输入打款金额及打款附言（随机码）。 在收到打款通知后的1个工作日内，请关注对公账户。收到打款后，登录开发者联盟进入"[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)"，输入打款金额和打款附言（随机码）后，点击"提交认证"，系统自动审核。如您填写的金额和打款附言（随机码）正确，实名认证通过；如填写的金额或打款附言（随机码）错误，实名认证被立即驳回。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/PANaBbKuTaeQhCvzrIwHrw/zh-cn_image_0000002763975768.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=213CD6ABE41F6BED92DCA102EB366508E2425549C78C3B5614637C382007708A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/PANaBbKuTaeQhCvzrIwHrw/zh-cn_image_0000002763975768.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A276DE1C1BEEF6278DDDF8AAC311B11C15BE27215156A7A1E4E047B046876B "点击放大")
 
 ## 对公银行打款方式认证注意事项
 

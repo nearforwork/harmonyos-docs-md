@@ -14,9 +14,9 @@
 
 |产品名称|示意图|
 |:---------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|WATCH 5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/QktIxUAvS2qKZ3ySYuEiZg/zh-cn_image_0000002838771105.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E12D4584A1497129DE1D880F347C8A0A35D1B03F611D28E03F5E584806D1935)|
-|WATCH Ultimate 2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-HPFl6O9SZytho6wdlSMEQ/zh-cn_image_0000002810651176.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C05B7327538C0341E12C95992196832FCAD23ED27D86254DCE093ECF4267065)|
-|超新星 X系列（图示为超新星 X1 Pro）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UK9cyFm3TWuSMlITW0-uDQ/zh-cn_image_0000002810491174.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=719817B7CD631C2B57DFC4DB828CF4739013DF374B0B697602F6BDD164A87C58)|
+|WATCH 5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/QktIxUAvS2qKZ3ySYuEiZg/zh-cn_image_0000002838771105.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA742545AC61EE61A49DA5A3AB2ED584AF05D388067AA99E7258BBB1DFDB9DD1)|
+|WATCH Ultimate 2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/-HPFl6O9SZytho6wdlSMEQ/zh-cn_image_0000002810651176.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7F12800B7BFA5EC172A235FD4738B9FD8B65254C0E032BF3C5186483BCC5D8)|
+|超新星 X系列（图示为超新星 X1 Pro）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UK9cyFm3TWuSMlITW0-uDQ/zh-cn_image_0000002810491174.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B231651D20483F8790ADD6CD2F65ED9BCE57E169C10638876AC1A23DBA9A8F15)|
 
 > 说明
 >
@@ -32,9 +32,9 @@
 
 |产品名称|屏幕规格信息（宽*高）|示意图|
 |:---------|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|WATCH 5|分辨率(vp)(向下取整)：233*233|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/B98mvXP2TterxXqUmpTWgQ/zh-cn_image_0000002838651095.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19FBA78D9BEA5CEE0C6F9CF406DE509E3DE5B47C3CE4B7557DECC9A460FF5D2)|
+|WATCH 5|分辨率(vp)(向下取整)：233*233|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/B98mvXP2TterxXqUmpTWgQ/zh-cn_image_0000002838651095.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D66FF89B4426EB711A2CD7E707DE61CE5CD7B84451F549EAE17BB4A396567A)|
 |WATCH 5|分辨率(px)：466*466|同上|
-|超新星 X1 Pro|分辨率(vp)(向下取整)：240*204|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3fbuTeXrTieRpbKKP-7Ugw/zh-cn_image_0000002838771107.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D69D3612EB63B311EC2C39A83CDE153A1636FE0D7C7E6AFF9FCDDD244D1456)|
+|超新星 X1 Pro|分辨率(vp)(向下取整)：240*204|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/3fbuTeXrTieRpbKKP-7Ugw/zh-cn_image_0000002838771107.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41543648EEBFE9C17FE892BE485749ED18D2D2811084A5967E613302146E456)|
 |超新星 X1 Pro|分辨率(px)：480*408|同上|
 
 > 说明
@@ -47,13 +47,13 @@
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|前置相机示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0aPXIF2qSMavorju3sFM_A/zh-cn_image_0000002810651178.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=874A899A96B3E7D1E5E280CB15FE8790DCC8C7774738137F4C899F3C9FDD61AF)|不支持|不支持|不支持|
+|前置相机示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0aPXIF2qSMavorju3sFM_A/zh-cn_image_0000002810651178.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1E8B0BF2702210B51C5B27AAA88064E79AE525819C5CE75B5D377B53CA255D4)|不支持|不支持|不支持|
 |前置相机镜头角度|0度|不支持|不支持|不支持|
 |前置相机拍摄预览流旋转角度|0度|不支持|不支持|不支持|
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|后置相机示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4EwUEBLhQbieCmZbRX6t1A/zh-cn_image_0000002810491176.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C95621CD4E0012A13D5AB951418A00D9656C9414A995B51B7E005851304F0FE)|不支持|不支持|不支持|
+|后置相机示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4EwUEBLhQbieCmZbRX6t1A/zh-cn_image_0000002810491176.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D45023AB7C4D8F425141E2D26E5743B043EFF7B58ADDE267699FB03A46CA4387)|不支持|不支持|不支持|
 |后置相机镜头角度|0度|不支持|不支持|不支持|
 |后置相机拍摄预览流旋转角度|0度|不支持|不支持|不支持|
 
@@ -130,7 +130,7 @@
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fGwQ05QMTp2-FaXFwhbR3A/zh-cn_image_0000002838651099.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C7396B6DB0BBEFD53062F691FE3C9CBAB9A91F837DD84790EE1F793DFE68DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/fGwQ05QMTp2-FaXFwhbR3A/zh-cn_image_0000002838651099.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=81A09ABA1ABA5EB652D98C9A8B325CDF7CC9E415ED6C40CBC6B64353A3A9DA73)
 
 * 滑动切焦：切换当前焦点，以确认下一步操作，通过将拇指沿食指第二关节向指尖快速滑动两下切换焦点，后续再进行确认操作，可以用于切换到取消按钮，或切换到播放下一首按钮上，用于取消消息、切换歌曲等操作场景。
 
@@ -150,7 +150,7 @@
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qgS9f-EQJK_PX6mHZpi4A/zh-cn_image_0000002838771109.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9D7E2BE2C96A71AC9CF0F78DA99DC22780404C725E37BA0CF50DAFC6C7F2FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-qgS9f-EQJK_PX6mHZpi4A/zh-cn_image_0000002838771109.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3E26AD96960140D5B18EEBFB9FC6C736A9F3E2A2FD2F571A52AD294BB11846)
 
 智慧手势交互的前提是组件获焦。首先使用[activate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-focuscontroller#activate14)激活当前界面的焦点激活态。
 
@@ -181,7 +181,7 @@ aboutToDisappear(): void {
 
   1. 默认启用深色主题模式降低显示能耗。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XarYLFesTj62rE78squgVg/zh-cn_image_0000002810651180.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2B632130E2E962766E63F23263F39A3C2A6B532E881E68A70BC2CE4E339740)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/XarYLFesTj62rE78squgVg/zh-cn_image_0000002810651180.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC1964ED51717770D880F37AE8CDCD7A2482F8ECA7A5B0FF323A1F402CFB9559)
   2. 仅允许视频、游戏、导航等必要场景保持屏幕常亮。
 * 后台应用管理
 
@@ -610,14 +610,14 @@ aboutToDisappear(): void {
 
 1. 手表应用在发布时，仅可选择"手表"设备，无法对智能穿戴与轻量级智能穿戴做区分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hXLCMhKpQMSUILa1gfC1Gw/zh-cn_image_0000002810491178.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95018AE9E90EEC3B925D990C7279EACDACDA0C462CE1A903B786F8D74128A73)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hXLCMhKpQMSUILa1gfC1Gw/zh-cn_image_0000002810491178.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0373C4EE888753691D5A333DDB10957A5E743EC8686740A1812710B9590D470)
 2. 应用涉及两种穿戴设备时，应用发布是否需要上传两个对应的发布包。
 
 解决方案：
 
 1. 点击确认后跳转至发布页，可在发布页具体选择设备类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ADEW7PNYSk2G0-Ym9Tr00g/zh-cn_image_0000002838651101.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B21C228E9866F0025755BE02DDBE7AB69E7C6149B77D2AE4CF3EBA3879D1E2C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ADEW7PNYSk2G0-Ym9Tr00g/zh-cn_image_0000002838651101.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB31AF7333AB41BB42BD28D7657A2768FC599A89C2D5CDD7948D27DCABDE9D8E)
 2. 智能穿戴支持ArkTS与JS，轻量级智能穿戴仅支持JS，若应用发布包支持在智能穿戴与轻量级智能穿戴上运行，则无需对应用发布包做区分，若应用发布包仅支持某一种穿戴设备，则需要分别为智能穿戴设备与轻量级智能穿戴设备创建AppID，并上传其对应的发布包。
 
 3. APP创建流程可参考[创建HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-create-app-0000002247955506)。
@@ -705,16 +705,16 @@ try {
 
    儿童智能表应用开发完成后，提交应用时选择智能手表选项，儿童智能表应用在智能手表选项下。发布应用的通用配置和流程可参考[发布HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-0000002271695230)。在提交时，忽略以下弹窗，点击确认或关闭按钮以继续下一步操作：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XDYRLHltSQuSSSf3-YTXkA/zh-cn_image_0000002838771111.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E402863A50D5A83AA9A182BA40FF842188746F70B174DE5E39FAFDD50413E8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/XDYRLHltSQuSSSf3-YTXkA/zh-cn_image_0000002838771111.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EBFDF98749A608B788DD7E97D211D11734D82CF6DE1C1FEF74C7660986EDA2)
 4. 选择应用分类标签。
 
    **应用分类**：根据应用特性选择相关分类（如音乐、休闲娱乐、儿童等），"应用/儿童"为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ypK7TpprQSqabLkB_i8CPg/zh-cn_image_0000002810651182.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7BCF7CB4C2A3D6E772833D910CEDD18D48959F36F876B380C9D5920D7D90D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ypK7TpprQSqabLkB_i8CPg/zh-cn_image_0000002810651182.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C29E48F30E63A2DEC75F1CDBCDB6015B40ACA1714451C76C6EC0E61FCFF4160)
 
    **应用标签**：至少选择一个标签作为应用主标签，同时可以再选择一个或多个其它标签作为补充（非必须）。根据应用特性选择标签，"儿童"为非必选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8UQe93i7TSqWeU8r16Ln0Q/zh-cn_image_0000002810491180.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C1039401E08547BC422C451E0861BD9F01078FB1EADBE7B551D166B646BFB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/8UQe93i7TSqWeU8r16Ln0Q/zh-cn_image_0000002810491180.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB479678780C79AF12FA9251C233F9DD8B99E69FA6EF921BB04F6369880D583)
 
 ## FA工程迁移
 
@@ -724,41 +724,41 @@ try {
 
 1. 使用DevEco Studio创建项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Gzy-tiFhSWyHuUbtbRyE9Q/zh-cn_image_0000002838651103.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21214143ADF7DC76726A724DD0007AF1402CCF281C03919CCF2373F7E13A9D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Gzy-tiFhSWyHuUbtbRyE9Q/zh-cn_image_0000002838651103.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=17EC13A74CDF131A253FDC1E8AE46A4FF22BDAEFB27F7E74EAC09934BBDBB4E8)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2dJijpv4Q72ts8Ioo4oj3Q/zh-cn_image_0000002838771113.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AD989830F6CF377283ECD47881E43A00E3117CA2DC8765E400C0F00C8EBE18)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2dJijpv4Q72ts8Ioo4oj3Q/zh-cn_image_0000002838771113.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F35907F4959236527CBA2C7FD86D7D3D2834B28FE59E8AF8C9DB5A965F597E)
 
    工程名目录右键选择"New"->"Module"创建模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qHyvUBQQVCgz3HAIGdbGA/zh-cn_image_0000002810651184.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D1AD539CD6D0C45D3E83F704ADFB5B4B1BAF64FA1F529D6585694AFB32BC783)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8qHyvUBQQVCgz3HAIGdbGA/zh-cn_image_0000002810651184.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A3AA90625A7C5C32552A29AA09AB6C56E960EE3936A919285D7CDA536FB5F1E)
 
    选择"Empty Ability"，点击"Next"进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ViWZy5GhRUmJMKtsSrd6tQ/zh-cn_image_0000002810491182.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A621D999E49912B657C265C3DD05A2E1869BA2B0DE3F81DFF1758E9D57BA4D40)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ViWZy5GhRUmJMKtsSrd6tQ/zh-cn_image_0000002810491182.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E55FC1C27550E60D29E914392022F49F46F5EC5A3B8648BEE3BF540CDF25700)
 
    默认配置无需修改，点击"Next"进入下一步。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PjOkoOAzSYObk9NqYNGm6w/zh-cn_image_0000002838651105.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA4A525F46DBD185B96A52A3D7C6A0983F45898C825F51471E160842B45455F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/PjOkoOAzSYObk9NqYNGm6w/zh-cn_image_0000002838651105.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC08A530EF11CD9A7218222AE606979845E1D67A630100CEAF5DB32E6187C895)
 
    为了兼容智能穿戴，需要修改Ability name为"HiWearMainAbility"。点击"Finish"完成智能穿戴兼容模块创建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JaLdDH53StGxZII8NpYDWA/zh-cn_image_0000002838771115.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=32939460534C33710995EB242BF81552E23AF5464A79785515493F4659D1E1D7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/JaLdDH53StGxZII8NpYDWA/zh-cn_image_0000002838771115.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3B08AD8E46EC3B7384608AD12220FE4CE365BD98520B61231DEB7C0FE121C4)
 
    删除工程默认创建的entry模块，此时实现轻量级智能穿戴项目迁移的基础框架创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4bd6u734SGKcgofksnuMwQ/zh-cn_image_0000002810651186.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7CB13ABC78216383596D7BCC3054521073E6B351BE3AD87452C39BBABF1EBD7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/4bd6u734SGKcgofksnuMwQ/zh-cn_image_0000002810651186.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C847CA334A43E739F4F0F354D5A2342CE45AC3E30D0EC815710F22B5B96791A)
 2. 将原轻量级智能穿戴项目/entry/src/main/js目录下的代码文件及资源文件按对应位置迁移至新工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7RpPQvFnTs6LxWnuFCroDw/zh-cn_image_0000002810491184.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=58724979B9EAFED3EFD4D29EFC2B3C2B255E99DA43BA49E7CDF342F51511B908)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7RpPQvFnTs6LxWnuFCroDw/zh-cn_image_0000002810491184.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5135F2CBEAA1E13DAE1B3977F7F059814D555C7E620279EC8254D42B91DFAF7)
 3. 修改适配智能穿戴所需的配置文件。
 
    文件迁移后需要修改config.json。修改资源文件的引用；pages目录下如果有新页面文件需添加至config.json；修改页面设计基线宽度为466。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5usdN_lSzSDUsoHlGs0nA/zh-cn_image_0000002838651107.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B4D99D1CC0D73C5B6359D00DFAE885F41E34D181193F8CB1F54C3E37CC26BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/-5usdN_lSzSDUsoHlGs0nA/zh-cn_image_0000002838651107.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=61499BD85A701B2ECC3D575AF1FD8700DB39F2B3905C5123F158F79B96FC0A48)
 
    config.json文件中补充所需的权限。如果原项目中使用了震动功能，需添加震动权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzVIkkSfTwSwkyiFmmfAGg/zh-cn_image_0000002838771117.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=895A529002EE763DB6170286A0FD5E7E8391F2B129105A9D7196830A886AE8CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzVIkkSfTwSwkyiFmmfAGg/zh-cn_image_0000002838771117.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66E8DDAF80377AF83F2CE76C8D383FD0ED394B520BD1A738DAB3B3F6C7BAECC)
 4. 代码适配。由于轻量级智能穿戴和智能穿戴的同步/异步机制不同，因此在迁移时，需要对相关接口进行修改。以Huks接口为例，说明如何进行这些修改。
 
    ```TypeScript

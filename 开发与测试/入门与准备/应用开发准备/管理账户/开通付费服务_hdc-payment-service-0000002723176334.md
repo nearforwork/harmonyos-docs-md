@@ -2,7 +2,7 @@
 
 当您希望在自己的应用内集成并使用华为开发者联盟某项需要付费的开放能力（如超出免费额度的地图资源服务调用等）或使用平台推广服务（如应用市场应用推广、流量变现等）时，您需要开通付费服务并维护对应的发票信息。开通付费服务后，您可根据需要使用的业务类型进行费用的充值、使用及结算开票等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_9SxGBglSVOecdIJbgcJcw/zh-cn_image_0000002758383353.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D304D79D5C278279F717BB00F4BF9C161A69222029520C52714079CCA66CE311)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_9SxGBglSVOecdIJbgcJcw/zh-cn_image_0000002758383353.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CB50952E31C1D70F9016781DBC6E49F0D81C97870A5564788536E489D441E81)
 
 付费服务开通时填写的税务信息，用于给推广账户充值后申请开具发票所用。
 
@@ -14,12 +14,12 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/)，选择"开发者管理 > 财务结算 > 费用 > 发票管理 > 发票信息维护"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AIZkwK14QnqN_Dk7rivtYg/zh-cn_image_0000002759657521.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1CF462D9C6566B3349B4AD55F12D18C597E92818D61D5DBA6AFCED1A3FB105)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AIZkwK14QnqN_Dk7rivtYg/zh-cn_image_0000002759657521.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C2CE4CC040DB1F7B8DEEF277338AC9CBA7544A42A4148C3ADED36A4BDF013E)
 
 
-2. 点击"编辑"，完善发票信息和发票邮寄信息，并点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/pM8U_syoTM-uMbCddNwjjQ/zh-cn_image_0000002761765827.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D0CDFAFE7CACC233BE281E89B484E18EDA04266B38D20498F6FC24FCDDF115)
+2. 点击"编辑"，完善发票信息和发票邮寄信息，并点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/pM8U_syoTM-uMbCddNwjjQ/zh-cn_image_0000002761765827.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=069959B89CFF1ADCF3702942B90644891A4562E84735630BB3BFC1ECAEE0337A)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZQ9j4JW_SSi2hP3zbWalxw/zh-cn_image_0000002761765923.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA08A90454EB75711E58D97E63E9D1942163A2811837EB14F82BE690E512D751)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ZQ9j4JW_SSi2hP3zbWalxw/zh-cn_image_0000002761765923.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D13D10BA4678FD4CC76B1648FB46895FEF361A8C48393C2768418CAAB1CD8A3A)
 
 注意事项：
 
@@ -35,7 +35,7 @@
 
 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，选择"开发者管理 > 财务结算 > 费用 > 发票管理"，完善您的联系人姓名、联系人电话和发票发送邮箱，阅读并同意《华为合作伙伴付费服务协议》后勾选复选框，进行提交。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/s9S78y7sTBSgk_51dEeWHA/zh-cn_image_0000002730065364.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=78BBBBCFB70974C5F483244F77724D235947096D3BCFC3E32490E4A9BC923E82 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/s9S78y7sTBSgk_51dEeWHA/zh-cn_image_0000002730065364.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=922A91CAFD6AE04587C00347AEED324F70AC3F2E1447B89AB694B3592D99BB0D "点击放大")
 
 注意事项：
 

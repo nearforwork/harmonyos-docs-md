@@ -45,14 +45,14 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要订购付费套餐的项目。
-3. 在左侧导航栏选择"质量和运维 > 云测试"，点击云测试服务页面右上角的"购买套餐包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_NVxDxzUTUiMfcxZJX9-CA/zh-cn_image_0000002789636700.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A53AD1E6A315C920988183B0FAF5F50931B86F74A19CB975A4B5FB25F818D4C "单击放大")
+3. 在左侧导航栏选择"质量和运维 > 云测试"，点击云测试服务页面右上角的"购买套餐包"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/_NVxDxzUTUiMfcxZJX9-CA/zh-cn_image_0000002789636700.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D46DC5639E9E9F704241CEC411F24F72D2C3F20FC61F99CFDFDBE1DB0B2AFE1 "单击放大")
 
 4. 在弹出的"购买"窗口中，"售卖方式"选择"一次性资源包"，并选择所需规格、套餐配额和有效期，配置"购买数量"后，点击"购买"。 说明
    > * 实际套餐配额以页面展示为准。
    > * 购买的套餐包，只能在当前项目下使用，其他项目无法使用该套餐包。
    > * 如您尚未维护账户付费信息，系统会提示您，请您根据提示前往联盟付费服务处完善付费信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/s1VaOYxZSZKb-t0Ebq7b8A/zh-cn_image_0000002818955981.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5191B281CB0925384F83D72BD77D51458FCC6137C1CA93878A78B9D913EC0FD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/s1VaOYxZSZKb-t0Ebq7b8A/zh-cn_image_0000002818955981.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A345526D15595CFC24F28B6EC3ED2EA18D298797A5FAD077F508882FA0D940F)
 5. 在服务支付页面中，您可以选择"账户余额支付"，或第三方支付方式，有优惠券时，可选择[使用优惠券](https://developer.huawei.com/consumer/cn/doc/app/agc-help-coupon-0000002242112062#section1565242035812)，确认金额后点击"确认并支付"。 说明
    > * 账户余额不足时，请您尽快[充值](https://developer.huawei.com/consumer/cn/doc/app/agc-help-topup-0000002277191065)。
    >
@@ -60,22 +60,22 @@
    > * 如您尚未签署华为付费服务协议或签署的协议非最新版本，请您阅读并勾选服务支付页面底部的选框，完成协议签署后才能订购付费服务。
    > * 购买的一次性资源包支持退订，详情请参见[申请退款](#section09801652524)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/58zQ5tFLTfeylHMn2gqzgA/zh-cn_image_0000002818836077.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=737AF6210DAB28EEAD92B7F54325951C8D94B744CA7D9F35351D2B4368BF926B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/58zQ5tFLTfeylHMn2gqzgA/zh-cn_image_0000002818836077.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA212A1519AD9BD5202958D89C7815898D82B6BDD72BC924D11996B86ACB86C)
 6. 如您当前因余额不足或其他原因无法立即支付，可以点击"稍后支付"。后续可进入"订单管理"页面选择该订单完成支付，具体详情请参见[管理订单](https://developer.huawei.com/consumer/cn/doc/app/agc-help-order-0000002277191077)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/t-AVhVSVSvaMMlGDUSk1uA/zh-cn_image_0000002789796610.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B6ABB525CD7E3853133D40D8DBBAFA07E9FE2BEFB0524C87730BC188061A57)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/t-AVhVSVSvaMMlGDUSk1uA/zh-cn_image_0000002789796610.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B2A94381D5C0E439E6578A9C90DA465C302C9EC823DB78688A14927F2A5232)
 
    您也可以在云测试服务页面右上角点击"订单查看"，进入"订单管理"页面完成支付。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7V6qiXLHSz2hHcT69xeTPA/zh-cn_image_0000002818956015.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D8BB3A82F860F65DE9A09FBF29674D1948CD45DFF3D2C5FA2ED3E9B0B2524B "单击放大")
-7. 支付完成后您即可使用套餐内的配额，如需查看项目配额，请点击"开发者管理 > ID、证书和Profile > APP ID > 项目配额"查看配额。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ZqVsfz8CTsyR8LunXGFtrQ/zh-cn_image_0000002818836067.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DB5ACF30DAD841EF6375287225186B20CF0B07790AE1ABCD23D8F8C8CB975B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/7V6qiXLHSz2hHcT69xeTPA/zh-cn_image_0000002818956015.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E9749E23959182F1DC17057D05803E67AA87D7E96ACB3467ABF3451A73915F "单击放大")
+7. 支付完成后您即可使用套餐内的配额，如需查看项目配额，请点击"开发者管理 > ID、证书和Profile > APP ID > 项目配额"查看配额。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ZqVsfz8CTsyR8LunXGFtrQ/zh-cn_image_0000002818836067.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35B921E58A632E22046A27FAA0229B789A6E0CAB5369CF301BC7D439E127FC1 "单击放大")
 
    您还可以返回云测试首页查看剩余的今日赠送时长和套餐包时长。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/RZHcWrvTQdClg_VSpSDZ_w/zh-cn_image_0000002789796644.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FBA4733FEECF05C8C91546F8FE9E31FED1536FE29A74F62560CD892CBCC35F "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/RZHcWrvTQdClg_VSpSDZ_w/zh-cn_image_0000002789796644.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD9470D01E50C7B5D0D123A7DE61A9794E51C8FAAC3211AE30C51A6A06E0B32 "单击放大")
 8. 如需开具发票，请点击云测试服务页面右上角的"订单查看"。然后在左侧菜单栏中选择"财务结算 > 费用 > 发票管理"，进入发票管理页面对已购订单申请开票。 发票开具周期为华为财务工作人员收到发票申请或您确认结算金额后的次月10号前开具完毕，如遇节假日则顺延。例如，您在11月1日提交发票申请，华为财务工作人员最迟将在12月10日前为您开具发票。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/76wysuKuRAOPm3LL5segYg/zh-cn_image_0000002789636674.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5DE658F5B25A6872F7A4B26EF65874D47AAFD8384C56B175E4DB08D9D7F65EE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/76wysuKuRAOPm3LL5segYg/zh-cn_image_0000002789636674.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=18ED85C0FC10D95AEF29C13678D2932953D67242CD2D1676372DDA6E2B6879D8 "单击放大")
 
 ### 升级付费档
 
@@ -88,16 +88,16 @@
      > * 如您尚未维护账户付费信息，系统会提示您，请您根据提示前往付费服务处完善付费信息。
      > * 如您尚未签署付费服务协议或签署的协议非最新版本，请您阅读并勾选"确认升级"页面底部的选框，完成协议签署后才能升级到付费档。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VF0fxltlQ0-VZulFNtWYmg/zh-cn_image_0000002818836081.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF93758DE1B9BC08275B0FE220E557484CF28BF2A025BC883DA1ECF53F90BC00 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VF0fxltlQ0-VZulFNtWYmg/zh-cn_image_0000002818836081.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3EE61A9F1D49A2956D3EFE7CF4EAA2810B42862285A10DFAAC3B6739269BDB "单击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/h_7XoPzXR0-ZH1LS-Q3O-w/zh-cn_image_0000002818836087.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA7ABD2C0CBB69C941C9A2A1E3BA016AC92A15919C8C3CF565A1EEA69ABBD0EB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/h_7XoPzXR0-ZH1LS-Q3O-w/zh-cn_image_0000002818836087.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4394A996B88F4CA73E4E772D27BFF2B3A2CAF0348977AA312D86325180D5378F)
 
      如弹出"变更套餐成功提醒"提示框，表示已成功升级到付费档。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4RydywruRhmqJIH2F3biTg/zh-cn_image_0000002789796640.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8233BE614F93311857E6013B9BBE47679B8CBA45988D3448B74E15CD4336BB0)
-  4. 升级成功后，您可以在"开发者管理 > ID、证书和Profile > APP ID > 项目套餐"页签查看开通结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CUpMMm5ZTNWZ7T8pYQsdrA/zh-cn_image_0000002789636692.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=326C177028A4C97EE7293C7258015E34FEF9C728560715B75CBDD1E1700C9180)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4RydywruRhmqJIH2F3biTg/zh-cn_image_0000002789796640.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=72B7B0D8FA6B5E4ADB007C2853A2422CCF183B5E5AE5F7E8BFC3FD57EAE46380)
+  4. 升级成功后，您可以在"开发者管理 > ID、证书和Profile > APP ID > 项目套餐"页签查看开通结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/CUpMMm5ZTNWZ7T8pYQsdrA/zh-cn_image_0000002789636692.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BECE96F9902D00B9F010EEC67A28D6C5D321923B247F553CA7725B19DC391B6)
 
-* 方式二：在云测试服务主界面，点击"购买套餐包"，在"购买"弹出框中选择"按量付费套餐"，然后点击"开通"升级到付费档。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fM-058sfRauxm1AvF4QYNg/zh-cn_image_0000002818955995.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B19B098C9EC399D215F79E83B2FBD3EBD8317B1D4737D24D81A1AEDE6ADFEDE "单击放大")
+* 方式二：在云测试服务主界面，点击"购买套餐包"，在"购买"弹出框中选择"按量付费套餐"，然后点击"开通"升级到付费档。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fM-058sfRauxm1AvF4QYNg/zh-cn_image_0000002818955995.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=84C80C81E4B7B1792EE452F029212396AC39ABFB70E7A0A3458331529866B30F "单击放大")
 
 ## 费用查询
 
@@ -106,7 +106,7 @@
 >
 > 充值成功后，金额到账有一定延迟，请您耐心等待。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/b4qzaQOtSJGB2XktJHuZEg/zh-cn_image_0000002789636698.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B426FAEA2929DDC250FD4FEA188DECF030CC729B64B08E69D534AA34DF958A84 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/b4qzaQOtSJGB2XktJHuZEg/zh-cn_image_0000002789636698.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A97F1B323D1A541C7489D2F4FD214539E179902D5C3A78FB3A38A1EE51A3B6 "单击放大")
 
 ## 申请退款
 
@@ -125,7 +125,7 @@
 
 成功退款后，您可在云测试服务主界面，查看"套餐包时长"是否已被扣减。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/c9nBx8EwRtCCbKrJsVyfkA/zh-cn_image_0000002818956017.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA5281868C0B6BDC355FE4E0771FDAEC3E340C7140AA91129C3A90AFEB15AA3 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/c9nBx8EwRtCCbKrJsVyfkA/zh-cn_image_0000002818956017.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=81EBB9CDD4149E46360884FF4D1356CC82E2A9A77D9540925D314DAE75803618 "单击放大")
 > 说明
 >
 > 若您在退款成功后再次购买一次性资源包，您仍然能够享受购买折扣。

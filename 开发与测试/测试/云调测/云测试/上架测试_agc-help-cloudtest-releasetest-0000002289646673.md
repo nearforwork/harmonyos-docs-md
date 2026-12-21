@@ -18,10 +18,10 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要测试的项目。
 3. 在左侧导航栏选择"质量和运维 > 云测试"，进入云测试主界面。
-4. 选择"测试任务"页签，点击"创建测试任务"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/e-a5YLYHQrehsFckledm2w/zh-cn_image_0000002764135826.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEE37B02F86C4DBF9DA2B27C8B7C18395F37A13D24B071DD7A29FD36C669231 "点击放大")
+4. 选择"测试任务"页签，点击"创建测试任务"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/e-a5YLYHQrehsFckledm2w/zh-cn_image_0000002764135826.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B16C064C118ECF67E1D8944088A21D09E28AB93433D1B82EB176F2405B7B49 "点击放大")
 
 5. 进入"配置测试任务"页面，在"测试对象"区域，上传新的应用软件包或选择之前已上传的应用软件包，并配置应用分类。
-   * 上传新应用测试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/K7j057DaTj6oSXbNPJwtfg/zh-cn_image_0000002764135834.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC799EBC9EBE41F2B576B7381E84987A400714376601173AFB2D7B7E975E72E)
+   * 上传新应用测试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/K7j057DaTj6oSXbNPJwtfg/zh-cn_image_0000002764135834.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E85B881497DC96EF1E618C48A12BD42669F860788A9D880C0441B2BB0C92082A)
 
      |配置项|**说明**|
      |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -29,7 +29,7 @@
      |选择应用|点击"选择文件"，上传您准备好的应用release包。应用包需满足以下条件才可成功上传： * 已配置签名，且打包时选择"release"编译模式。 * 应用包为HAP或APP格式，且大小不超过4GB。 当应用包的包名和版本与已上传的应用包相同，或者为In-house应用时，将不允许上传。如上传应用包时遇到其他错误，请根据弹框提示信息或[FAQ](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-faq-0000002255036920#section1685818203510)进行问题定位。 每个开发者账号每天最多支持上传500次，上传成功与否均累计计数。|
      |应用分类|应用类别分三级展示，请根据实际情况配置应用的一级、二级和三级分类。|
 
-   * 对已上传应用测试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/23Is_36jQZinAlSnuph5Rw/zh-cn_image_0000002793374479.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D4E57224E8E03909275C4B527C78B55A6009BC2C0ABA3C1789EC3A48311E38 "点击放大")
+   * 对已上传应用测试 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/23Is_36jQZinAlSnuph5Rw/zh-cn_image_0000002793374479.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8720557C96333710E264B09C92233018DFD9FB6115E3A426F87D5866E859F6DA "点击放大")
 
      |配置项|**说明**|
      |:-----|:-------------------------------------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
      |可选应用|应用列表分页展示您已经上传的应用软件包，每页展示15个应用。 可以翻页查找待测应用，也可以在搜索框中输入应用的名称、包名或版本号进行筛选，支持模糊查询。 点击应用列表中某个应用"操作"列的"删除"，可以删除该应用软件包。|
      |应用分类|应用类别分三级展示，请根据实际情况配置应用的一级、二级和三级分类。|
 
-6. 在"测试任务"区域，配置任务名称、测试场景和测试范围。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/60RaNBATTjCbQT_08fOAqQ/zh-cn_image_0000002764135856.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4E02AF07ABF94F0950759FFE7DCB8D5BCD88F2ABAC59E007C4AE3A2CDCBB26)
+6. 在"测试任务"区域，配置任务名称、测试场景和测试范围。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/60RaNBATTjCbQT_08fOAqQ/zh-cn_image_0000002764135856.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B9CF9298B5F3CF558A954C242A0380CF210E3E185F24BCD64262B2F4994A99)
 
    |配置项|**说明**|
    |:------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -50,26 +50,26 @@
    * 如果您的应用需要账号和密码登录后才能正常使用，或者您想在测试过程中自定义某些特定指令，可以参考[预置条件](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-presetcontent-0000002254933880)进行配置。配置完成后，点击页面右上角的"下一步"。
    * 如果您的应用不需要账号和密码登录，也不需要自定义特定指令，则无需配置预置条件，直接点击页面右上角的"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/4lOJ8HN9QdSjryNamzEOBw/zh-cn_image_0000002793374467.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C880B6782024BB35349220AD5C7388CA1D4EB398FB18EA8727A1382E3E0F7650 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/4lOJ8HN9QdSjryNamzEOBw/zh-cn_image_0000002793374467.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=49527CCEE6E5CE8AB1428C0DEBD7DD2BA25B22B28B15C2621EC9AEFB2F77E269 "点击放大")
 8. 在"选择测试设备"页面，您可以在搜索框中输入机型名称筛选机型，也可以根据设备形态、系统版本、API Level以及我的收藏、是否空闲机型、是否优惠机型等维度筛选您所需的机型。选择完成后，点击右上角的"提交"。 说明
    > * 系统根据您当前设置的测试场景及测试范围，判断设备是否支持本次测试。仅当设备完全支持您选择的测试场景和测试专项时，该设备卡片才会被高亮显示并支持选择；如果有1类测试专项（如性能测试）不支持，该设备卡片左下角将显示"当前设备不适配"字样，且该设备将被置灰不支持选择。如果无适配设备，您可以点击页面右上角的"上一步"，返回至"配置测试任务"页面，修改测试场景和测试范围后重试。
-   > * 点亮设备卡片右下角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/y9OlKtkGTUyOQW3ze01mmA/zh-cn_image_0000002763975946.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=76189D4915F4209A452C6305EE3256B0FDE03B18991F4C3B58A180B110DCF3BA)可以收藏该设备。后续创建相同测试场景的测试任务时，通过"其他信息"过滤项中的"我的收藏"即可筛选出已收藏的设备。
+   > * 点亮设备卡片右下角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/y9OlKtkGTUyOQW3ze01mmA/zh-cn_image_0000002763975946.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A785418061B6DE3C9C3C3A874A7DF38F4BDFAD8DC16CB48085A1ACA75C4864B3)可以收藏该设备。后续创建相同测试场景的测试任务时，通过"其他信息"过滤项中的"我的收藏"即可筛选出已收藏的设备。
    > * 当前HarmonyOS 5及以上设备数量有限，为避免排队，建议您错峰在8点~12点期间进行应用软件包测试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YnR-eXEUQy605Ia5or4RIA/zh-cn_image_0000002793454679.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F92880871FEAA8EFE2572E5AF98EC9EE65BA4B6F92E17AA29A999A65B588246 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YnR-eXEUQy605Ia5or4RIA/zh-cn_image_0000002793454679.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=773DD9FFEF648AB1860C0B0641E06B840CB24DDF67D7CCED27A92B4FAA8650B2 "点击放大")
 
    如果被勾选的机型处于繁忙状态，您将在页面右侧已选择设备区域看到红色的提示信息。建议您根据预计排队时长，合理安排测试时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/j5dgF6HCRoeYaGwnEho_8Q/zh-cn_image_0000002793454687.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F43D7FB1128B8244E5D2603B10FC5B416D3CEB321DFBCE350F6DF34EFBD0BC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/j5dgF6HCRoeYaGwnEho_8Q/zh-cn_image_0000002793454687.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=282FCB5C2FB3EE12B1F430372843B6BBF68862FD9FA7C3CA7B035DAF350BC084 "点击放大")
 9. 在弹出的"使用详情确认"提示框中，点击"提交"。
-   * 未开通按量付费且余额充足时，您可直接提交测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/HzDp55mvSpWZTeqtV5PHzA/zh-cn_image_0000002793454669.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=81F5F4B646895104B2D6568DF630EEF71353A0B9179DDF41EC1EE095F12A2F94)
+   * 未开通按量付费且余额充足时，您可直接提交测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/HzDp55mvSpWZTeqtV5PHzA/zh-cn_image_0000002793454669.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=227DEC84D9F8EFCC284529A3FDA80BF90A9872AEA99816F11B1F738C38C28BAA)
 
    * 未开通按量付费且余额不足时，建议您点击页面中的"购买套餐包"订购付费套餐，或者点击"开通"升级到付费档。具体请参见[订购付费套餐包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-price-0000002254933346#section1973751217156)或[升级付费档](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-price-0000002254933346#section14462147149)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Eed8iayjTx665mwgNqemlQ/zh-cn_image_0000002793374481.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF8FD36417729410F8C9C75FE3BDF7761A210EA04BCF5BC8619E0882B3E11A6)
-   * 已开通按量付费且余额充足，您可直接提交测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Mu1QYLJcSzSe4KKh3m04Jg/zh-cn_image_0000002793374461.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A1250095006555600A0D4916C0008BC4556197F4E9E3A77943240F197B3297)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Eed8iayjTx665mwgNqemlQ/zh-cn_image_0000002793374481.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=50330290D69B81E03A70E062AD57F93F1330E35115DAC70678E1F2FE7CB8C13D)
+   * 已开通按量付费且余额充足，您可直接提交测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Mu1QYLJcSzSe4KKh3m04Jg/zh-cn_image_0000002793374461.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=114B6FFCEAC38CBC5838C7B1F86854E38CBE155EC700D482C313705438104989)
 
-10. 系统返回至"测试任务"页签，测试任务列表默认按创建时间倒序排列，最新创建的测试任务展示在列表最上方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2NZ_jD1HR9Chg8edx5QCmQ/zh-cn_image_0000002763975936.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED6F26CD3085AC668C2D10B4448C7444996A7A7AF20B4688D534A360E36C2CD "点击放大")
+10. 系统返回至"测试任务"页签，测试任务列表默认按创建时间倒序排列，最新创建的测试任务展示在列表最上方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2NZ_jD1HR9Chg8edx5QCmQ/zh-cn_image_0000002763975936.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D2FD7976038120AE5A46C15CFE771F659EB7DE7C8D2D9BE09F2750FC1DBA701 "点击放大")
 
 ## （可选）终止测试任务
 
@@ -81,19 +81,19 @@
 
 ### 终止"排队中"状态的任务
 
-1. 在"测试任务"页签，通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/UbpAHz8HR9WYIUqpSNjW6g/zh-cn_image_0000002793374487.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D8599F5B55672F93F60477940EDECB23E66E856842CF3527D065555B126FD9)筛选出"排队中"状态的目标测试任务，然后点击"操作"列的"终止"。
+1. 在"测试任务"页签，通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/UbpAHz8HR9WYIUqpSNjW6g/zh-cn_image_0000002793374487.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B26CF50CACF5BD8C441C6B0CFDA1C45317CCC11E36777DC2136A9802F386F1B7)筛选出"排队中"状态的目标测试任务，然后点击"操作"列的"终止"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/lDVCNc8yTK6wQOUcGG5zfw/zh-cn_image_0000002793454685.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C78326FF3D99B5EA1CD5BF21D4B95A73099EAEB092C703BE33AB8A4F94EF441 "点击放大")
-2. 如确认无误需要终止该测试任务，请在弹出的对话框中点击"确认终止"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6x8D2cCLQaKiCOw2jkpaJw/zh-cn_image_0000002793374473.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=62082E426E44E036EFAD8A2DCC20A150EB4C8A097EE6C7B1089320CF47347FA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/lDVCNc8yTK6wQOUcGG5zfw/zh-cn_image_0000002793454685.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F50B923DCADCFF13DE5B2300A4D3F68B00534F735E40410F2C6B1B1BA9E568 "点击放大")
+2. 如确认无误需要终止该测试任务，请在弹出的对话框中点击"确认终止"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6x8D2cCLQaKiCOw2jkpaJw/zh-cn_image_0000002793374473.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B5E1170A4B20BC0D7EDA7F7E75CD84730E162162A01D54290A576D3F9DE588)
 
-3. 测试任务的"测试状态"将立即变更为"已终止"，系统将全额退还本次任务预扣的配额时长。由于"排队中"状态的测试任务尚未开始执行，故排队过程中和被终止后均不提供测试报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/WlikBuppRHaYlg65TOxuww/zh-cn_image_0000002763975958.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3859F3F9E047CC0762172F99BDE81360E81090F0924C18B836A78F15FE6BD7E1 "点击放大")
+3. 测试任务的"测试状态"将立即变更为"已终止"，系统将全额退还本次任务预扣的配额时长。由于"排队中"状态的测试任务尚未开始执行，故排队过程中和被终止后均不提供测试报告。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/WlikBuppRHaYlg65TOxuww/zh-cn_image_0000002763975958.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5119AC31B4191EA7DC2132792C3B37E2273DA64F58C8706069CF7453EC13C00 "点击放大")
 
 ### 终止"测试中"状态的任务
 
-1. 在"测试任务"页签，通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CJl-tB5xRBmT9UNrFIXlpg/zh-cn_image_0000002793374493.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFB1B3EDA1CC258E9A208AC462FC442F31AA64E2101DD4065FE781223D5F9A0)筛选出"测试中"状态的目标测试任务，然后点击"操作"列的"终止"。
+1. 在"测试任务"页签，通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CJl-tB5xRBmT9UNrFIXlpg/zh-cn_image_0000002793374493.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=994AB5F8B33CBD1725CB71C999A4E01E02E3BA420059040BEDA5AA22DF6DF83C)筛选出"测试中"状态的目标测试任务，然后点击"操作"列的"终止"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/JRatsynFS2OssN4D3Pqo_g/zh-cn_image_0000002793374475.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DB10E23D412760856B76AA94A1677733E76EE0C37399AB156B40376678F307 "点击放大")
-2. 如确认无误需要终止该测试任务，请在弹出的对话框中点击"确认终止"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PAE2eJBhTQSckwSr3z3qjQ/zh-cn_image_0000002793454671.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A261FD5CEFFE2221E64276622A216CA8771E2DE83B5FA3EF3FE3C2AE6C7E4316)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/JRatsynFS2OssN4D3Pqo_g/zh-cn_image_0000002793374475.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C1D95FA294FAE38C10E99C0E42DE3D8BEEE24127FF68270A0BA5CDE2BC6E10 "点击放大")
+2. 如确认无误需要终止该测试任务，请在弹出的对话框中点击"确认终止"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PAE2eJBhTQSckwSr3z3qjQ/zh-cn_image_0000002793454671.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8AED141F27BD5C0032C0146FE2CF1B597978C195DC5F38D3575BE577666379A)
 
 3. 任务的"测试状态"将变更为"终止中"。随后，系统将对下发该测试任务的远程真机进行APP卸载、环境重置和计费结算。 说明
    >
@@ -101,31 +101,31 @@
    >
    > 实际扣除的配额时长 = 点击任务"操作"列"终止"按钮的时间 - 各测试专项测试报告详情页中的测试开始时间，然后向下取整相加。例如，任务的测试范围包含兼容性测试、稳定性测试、功耗测试、性能测试和UX测试，20:00:56点击终止按钮时，兼容性测试、性能测试、UX测试尚未启动测试，稳定性测试的测试开始时间为19:37:18，功耗测试的测试开始时间为19:36:16，则实际扣除的配额时长为：[20:00:56 - 19:37:18] + [20:00:56 - 19:36:16] = 47分钟。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/6_D_EcrxTmCxycFRuhCXww/zh-cn_image_0000002764135864.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E4A6ED33A0F71099DCA28B90B1A534599BE598EBDA19B582A6E8CB99ED74E8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/6_D_EcrxTmCxycFRuhCXww/zh-cn_image_0000002764135864.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91BDE65B69332A5D7148EBFF04270395AFCD09CCE502A3A6ADAE2E56200C658 "点击放大")
 
    任务终止过程消耗的时长，系统不会扣减时长额度，终止完成后任务状态将变更为"已终止"，并提供已执行测试专项的测试报告。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Lqtjbw-YRYKB1kwO4q_Z8Q/zh-cn_image_0000002793454665.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE8FAC961EB6C16C87B46CACD51F49F2DB0EAF132721F8513550816290A2192 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Lqtjbw-YRYKB1kwO4q_Z8Q/zh-cn_image_0000002793454665.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA41B23E08B5DE5E01CD083C77D87D8E0E2CADB4BD785B638AF0668C67586AE "点击放大")
 
 ## 查看测试报告
 
 1. 测试任务创建完成后，非"排队中"状态下，您可以随时进入测试报告页面查看任务执行情况。
    * 测试任务执行过程中查看测试报告 测试任务未完成时，在云测试主界面，选择"测试任务"页签，点击待查看测试任务"操作"列的"查看报告"，即可进入测试报告页面。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/a6uLNcz7RjGyimY5OqzFPA/zh-cn_image_0000002763975948.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEE5B52994B9694F84F7B8D3315BB623A3E676BDE6C78995182ADC2D4D2B0D03 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/a6uLNcz7RjGyimY5OqzFPA/zh-cn_image_0000002763975948.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5712D32272068205408511AE5B2104C8AE3963F8A7122AF84D0F6C09E504C0F "点击放大")
    * 测试任务执行完成后查看测试报告 测试任务执行完成后，系统会发送邮件通知您。您可以点击邮件中的"云测试"链接返回"测试任务"页签，根据邮件中的测试场景、任务名称信息定位到具体的测试任务，然后点击该任务"操作"列的"查看报告"进入测试报告页面。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/AMyVDiz9QLei71J5J0eSJg/zh-cn_image_0000002763975952.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2580B88D7218A7AF0EF0704022E59FD292C90F73064438FDC6ECC44F5D3F4CCC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/AMyVDiz9QLei71J5J0eSJg/zh-cn_image_0000002763975952.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2259EDF1E7CE12B10EE0196CF2FF5FF13C01F0F019E7FFD28E1363594448107)
 2. 上架测试的测试报告页面默认以总览维度展示被测应用的测试执行情况，包括应用基本信息、各测试专项执行结果以及问题汇总。 测试报告总览页面的信息分布如下：
 
    * 测试报告信息区域 展示测试报告ID、测试时间以及测试时长信息。点击该区域右侧的"下载应用"，可将该被测应用的原始应用软件包下载至本地。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/nbJeIC0kTnCqk8vzV7Av4g/zh-cn_image_0000002793454703.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=409AA92A6CCF4F76D5688339CB33A052494B46FF84F8E8CF7C0992A13EA0F60C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/nbJeIC0kTnCqk8vzV7Av4g/zh-cn_image_0000002793454703.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A5B4BA24D2F5AD11C951F2E6B9E1C715E4B57A03DC2C9A303865ABB19AFAAAD)
 
 
    * 应用与测试信息区域 展示被测应用的名称、版本、API Level、大小、适配设备等应用基本信息，以及测试设备详情、该测试任务的测试场景和测试结果信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nXfMyJDZSLyzJ6g9v05Q-Q/zh-cn_image_0000002793374471.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC722ABEEC58438ED6E8324E80EF729E212D453CACE9A06C7CD9A60ACD86865 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nXfMyJDZSLyzJ6g9v05Q-Q/zh-cn_image_0000002793374471.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7551756CFF7E57FA962F14CC4AC36B0006369DD4C7B76900F70DCCB3B47B9733 "点击放大")
    * 测试总览区域
 
      展示该测试任务总体执行情况以及所选测试专项的测试结果。当测试任务未完成时，系统会在每个测试专项完成后自动刷新测试总览的统计结果。
@@ -133,14 +133,14 @@
      * 中间区域逐行展示各测试专项的统计结果，点击"不通过项"或"警告项"的统计数值可跳转至对应的测试专项页签。
      * 右侧提供问题总体分析与建议。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/PRsZiwFZR2O1AQhllRk3Hw/zh-cn_image_0000002764135868.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4D4D45925EA00F3BED7FB2E42A69CD051A70426B7A3FADB93DD6641865FAF9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/PRsZiwFZR2O1AQhllRk3Hw/zh-cn_image_0000002764135868.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F598E18AABA4A0CE4E0F0931FB09AA09295D35E37C29031D386612D76D2CC3F6)
    * 问题总览区域 问题总览列表汇总展示各测试专项中的"不通过"和"警告"类问题，并支持通过"测试结果"下拉框进行问题筛选。
 
      * 点击"影响机型"列的机型名称可打开被测应用在该机型上的测试报告详情页面，重点提供测试发现的问题项、问题详情、问题描述、异常日志和问题截图。
      * 点击"操作"列的"说明文档"可查看该检测项详细的检测标准。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yPRcpP1mQKydE6-RB7mtGQ/zh-cn_image_0000002793454667.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF1FEB31B39F995DAA39EBCD1B2C73F8ACED4F265A156426A867E1640E3ABD55 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yPRcpP1mQKydE6-RB7mtGQ/zh-cn_image_0000002793454667.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D91DD6B5A18A4614428A5B9EE7DB75A1386D72B892172A30092C6D4FAE76A5F "点击放大")
 3. 在测试总览区域，除"总览"页签外，每个测试专项均对应一个TAB页签。每个TAB页签内展示对应测试专项的测试详情（包含测试总项、测试通过率、通过项、不通过项、警告项）、问题类型分布、设备型号分布、系统版本分布和屏幕分辨率分布情况。点击不同测试专项页签，可查看被测应用的测试专项执行情况。各专项的测试报告详情请参见：[兼容性测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-compatibilitytest-0000002289534101) | [稳定性测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-stabilitytest-0000002254933876) | [功耗测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-powerconsumptiontest-0000002255036916) | [性能测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-performancetest-0000002289647209) | [UX测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-uxtest-0000002289534109) | [隐私测试](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cloudtest-privacytest-0000002465035109)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/tC1Su9ITRpOd-mtjsuzJkA/zh-cn_image_0000002793454683.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7F2830FE61EA07E0E3C7F61DC9813677AF77AFB160B291DA112FBF4A4F654B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/tC1Su9ITRpOd-mtjsuzJkA/zh-cn_image_0000002793454683.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9061A62D2363436B5490266611184808AC82B0137A051464BF5BE65C77F0E504 "点击放大")
 

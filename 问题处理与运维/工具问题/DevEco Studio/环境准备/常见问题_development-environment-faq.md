@@ -9,3 +9,5 @@
 * **[ohpm命令行使用与环境变量配置常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0008)**   
 * **[DevEco Studio启动问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0009)**   
 * **[DevEco Studio环境配置常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0010)**   
+* **[DevEco Studio无法登录成功](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0011)**   
+* **[DevEco Studio快捷键配置与使用常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/development-environment-faq-0012)**   

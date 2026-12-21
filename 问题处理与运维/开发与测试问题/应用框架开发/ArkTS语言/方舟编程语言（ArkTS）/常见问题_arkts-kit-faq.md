@@ -13,3 +13,10 @@
 * **[ArkTS-Array数组操作常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0011)**   
 * **[ArkTS-JSON数据解析与对象转换常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0012)**   
 * **[ArkTS语法使用与错误排查常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0013)**   
+* **[常见数据格式与ArrayBuffer的互相转换](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0014)**   
+* **[如何使用泛型定义接口数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0015)**   
+* **[异步接口如何以同步的方式进行调用](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0016)**   
+* **[URL参数解析与哈希路由参数获取问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0017)**   
+* **[编译时class-transformer中-Type报错该如何解决](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0018)**   
+* **[ArkTS随机数及安全随机串生成常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0019)**   
+* **[ArkTS断言与JSON反序列化问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkts-kit-faq-0020)**   

@@ -16,3 +16,12 @@
 * **[获取设备已安装应用列表数据常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0014)**   
 * **[Extension类进程崩溃是否会导致主进程崩溃](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0015)**   
 * **[多设备API版本兼容性适配常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0016)**   
+* **[自定义文件类型关联与打开方式问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0017)**   
+* **[HarmonyOS深色模式关闭常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0018)**   
+* **[鸿蒙媒体库受限权限申请全场景常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0019)**   
+* **[应用图标名称包名来源覆盖与显示常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0020)**   
+* **[应用签名与标识信息获取及排查常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0021)**   
+* **[HAR/HSP环境变量监听订阅常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0022)**   
+* **[如何判断应用是release包还是debug包](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0023)**   
+* **[包信息、已安装应用与MDM权限常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0024)**   
+* **[生产和调试签名的appIdentifier/fingerprint是否相同](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-faq-0025)**   

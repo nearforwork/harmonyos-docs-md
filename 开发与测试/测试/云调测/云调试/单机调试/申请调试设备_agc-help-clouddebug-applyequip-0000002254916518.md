@@ -8,23 +8,23 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要调试的项目。
-3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"单机调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3dSEd9JeRpi0_VRE-Smv0w/zh-cn_image_0000002719090154.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA4278F304625E76EFF9810B1AD419371BD17CF1C9F989CFC7DD35AAE7B8E4E5 "点击放大")
+3. 在左侧导航栏选择"质量和运维 > 云调试"，进入云调试主界面，点击"单机调试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3dSEd9JeRpi0_VRE-Smv0w/zh-cn_image_0000002719090154.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D5AD052E7D4CF69D42C5E0BDD130188D901363D3929305EA473472950BC1522 "点击放大")
 
 
-4. 根据实际需求选择设备页签（默认选中"全部"设备类型），点击"筛选条件"，您可以从品牌、系统版本、设备形态、分辨率、上市时间、API Level、是否优惠机型、是否热门机型和是否HarmonyOS 5及以上机型等维度筛选出待调试的机型，鼠标放置在状态为空闲（设备名称后有绿色标志）的设备上方，点击"开始测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/XLmI3cgbQCOKZYaZ-eFuRw/zh-cn_image_0000002748530061.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF0D4438EB4DB1AC22EDDB5FC168A1184C166A803CAF999B1D6BD74FA27E209 "点击放大")
+4. 根据实际需求选择设备页签（默认选中"全部"设备类型），点击"筛选条件"，您可以从品牌、系统版本、设备形态、分辨率、上市时间、API Level、是否优惠机型、是否热门机型和是否HarmonyOS 5及以上机型等维度筛选出待调试的机型，鼠标放置在状态为空闲（设备名称后有绿色标志）的设备上方，点击"开始测试"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/XLmI3cgbQCOKZYaZ-eFuRw/zh-cn_image_0000002748530061.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BD403A8DF025CB2597057F72B7419E197FBF285CA57E4FD1AA67DB61F662017 "点击放大")
 
 5. 在弹出的"提醒"框中确认剩余额度后，点击"确定"，系统将预扣特定的时间额度。如果设备调试提前结束，则按实际使用量进行扣费结算。 说明
    > * 系统按照"优惠时长 ＞ 套餐余额 ＞ 按量付费"的优先顺序扣除调试时间，详见[计费优先级说明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section14889225364)。
    > * 如果剩余的优惠时长额度不足，您可以点击"[购买套餐包](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section1554613186493)"订购项目付费套餐，或点击"[开通按量计费](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568#section12857373426)"根据实际使用量付费。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ew0mZnfZRcSUdo6WIRAAMw/zh-cn_image_0000002719090162.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D8AD8587B802DE78C1AF82253F937C09CCA9DEB4429F9FF4F33A77315016E6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ew0mZnfZRcSUdo6WIRAAMw/zh-cn_image_0000002719090162.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CE56C4D5AD6DE405CBBF4E7D6B2A490CF4F8AE51E6442EC130605958AF87903)
 6. 使用优惠时长进行设备调试时，单次调试时长不得超过20分钟。当20分钟调试时长即将用尽时，系统会弹出如下提示框询问您是否需要延长调试时间。
    * 如需延长调试时间且剩余优惠时长额度充足时，请点击"延长一次"，系统将在20分钟基础上再增加20分钟调试时间，您可以继续调试。
    * 如无需延长调试时间，则点击"不需要"，当20分钟调试时长用尽时，系统将释放调试设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qk4PSJiTTW6IAj0ivXKnDw/zh-cn_image_0000002718930238.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BA2A8A9BCCD7DADE21AA46BEFD55F47396F37240F74FC3EEB4C6463317CE75)
-7. 如您点击了"延长一次"，当40分钟调试时长即将用尽时，系统会再次弹框提示您。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/aTgYXaw5S3mCGfH5gJQAnw/zh-cn_image_0000002719090158.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF78406B2F8C8E376485C7D307FEE628784B100B05988B650789AB2D68E62CAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qk4PSJiTTW6IAj0ivXKnDw/zh-cn_image_0000002718930238.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2140ED2FED6A254BCE18E6AEDF30E227C3BFD6DBB3262D223318109736B7D748)
+7. 如您点击了"延长一次"，当40分钟调试时长即将用尽时，系统会再次弹框提示您。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/aTgYXaw5S3mCGfH5gJQAnw/zh-cn_image_0000002719090158.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD9A8AE66C8AEE0465BF068453CDA714CBCCB97D938C4567C66D4C9C3F8C3EA)
 
    * 如您点击"我知道了"，当40分钟调试时长用尽时，调试设备将被释放，您需要重新申请设备才能继续调试。
-   * 如您点击"购买套餐包"，则可以在弹出的"购买"窗口中购买付费套餐包或开通按量付费。当40分钟调试时长用尽时，调试设备将被释放。您可以重新申请调试设备，并在调试时长即将用尽时，如下图所示，根据实际调试情况选择是否使用付费套餐额度继续进行调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Xn-JzAkfSYCGU3g5gDxgZQ/zh-cn_image_0000002748530065.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=509823CF06204CB9C45E37AE06F19AA8512FF10896F589B91B3A3BF919597594)
+   * 如您点击"购买套餐包"，则可以在弹出的"购买"窗口中购买付费套餐包或开通按量付费。当40分钟调试时长用尽时，调试设备将被释放。您可以重新申请调试设备，并在调试时长即将用尽时，如下图所示，根据实际调试情况选择是否使用付费套餐额度继续进行调试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Xn-JzAkfSYCGU3g5gDxgZQ/zh-cn_image_0000002748530065.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A9D322379A6084B4A1ED968056EA17BBCC66279C2286FAF3A3042D782B17C6)
 

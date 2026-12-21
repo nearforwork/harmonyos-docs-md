@@ -13,9 +13,9 @@
 3. 在左侧导航栏选择"质量和运维 > 云测试"，进入云测试主界面。
 
 
-4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Rmj80MrUQ9eNwEsYdCJ_uw/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7945D20E589BDA33FB79CC613B0F4D5260C5C0E5ACBAF3DFC24217B5F02F0127)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
+4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/Rmj80MrUQ9eNwEsYdCJ_uw/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0411D79882A079EA9425B01B0A3EFAE047D55A530D280FCEC927605749775A14)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/gjMIFkfUT2elNUhKs4Tqow/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C106FD4935DFEB7BBD7B950D0A87581E7F034DC1B5E3A527CC859483BD2719E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/gjMIFkfUT2elNUhKs4Tqow/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=02CBE27FBFF74723ED03B451BE002A47150647DC07757C123CBAB05B0AF98DFB "点击放大")
 5. 在总览与测试专项区域，点击"兼容性"页签，可查看被测应用或元服务在兼容性方面的测试详情（包含测试总项、测试通过率、通过项、不通过项、警告项），以及问题类型、设备型号、系统版本、屏幕分辨率等分布情况。 兼容性测试支持的检测项和检测标准见下表。
 
    |**检测项**|**说明**|
@@ -35,21 +35,21 @@
    |2in1设备兼容|检测支持2in1设备的应用或元服务使用鼠标、键盘、触控板操作时是否出现功能异常和兼容性问题。若出现，则判断为不通过；反之，则通过。|
    |华为支付|检测集成华为支付能力的应用或元服务在以下场景是否满足要求： * 在商户基础支付场景下，支付页面需包含金额、余额、其他付款方式和确认支付等内容。 * 在免密支付/代扣场景下，支付页面需包含金额、余额、其他付款方式和签约产品等内容。 > 说明 > 仅自定义测试场景下的兼容性测试支持该检测项。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uCQlHSw9R6OxLjWRMOKxNA/zh-cn_image_0000002748529103.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1601450111CF7560A71B64120DA50014C99056C64E728454602B2DB511F67A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uCQlHSw9R6OxLjWRMOKxNA/zh-cn_image_0000002748529103.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4369C96704849732A84142B9D58FCC8968300958498F4ACA168863C531418A7E "点击放大")
    > 说明
    >
    > 测试通过率的计算公式如下：
    >
    > 测试通过率 = 通过项/测试总项。其中，测试总项包括通过项、警告项和不通过项，测试结果表格中显示"--"的未检测项不计入测试总项。
-6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的兼容性问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/u3iveRY6SkqeSQm_zgne4g/zh-cn_image_0000002719089204.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C9238FE5EADA8EE78EE951B16CB3E4B3DB27BA243C63F8466A0435B73A200AE "点击放大")
+6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的兼容性问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/u3iveRY6SkqeSQm_zgne4g/zh-cn_image_0000002719089204.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2EB37BE5AA49A6843054FEF83E34F8242AE19A8E5BC176BE0A728E7C863BB5 "点击放大")
 
-7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-u3RIhL8RLmYSFrvUZTr4w/zh-cn_image_0000002748609187.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4855547239CD3B495AC43AC412DAF089EC509C7C7E6751026446510F21F4DB3 "点击放大")
+7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-u3RIhL8RLmYSFrvUZTr4w/zh-cn_image_0000002748609187.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A47A64E4FC9B84C1B014F2BB19F620905164275CDF1F09F7307A09F7F94560 "点击放大")
 
 8. 点击某款测试设备"操作"列的"查看详情"，将打开被测应用在这款机型上执行的测试详情。该测试报告详情中包含兼容性测试时间、测试时长、被测应用信息、运行被测应用的测试设备、测试结果等信息，同时重点提供测试发现的问题项、问题详情、问题描述、异常日志和问题截图。 点击页面右上角的"下载录屏"，可将测试过程录屏文件下载到本地进行查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Sc0I4OM1QzqpGjtLLYjMmw/zh-cn_image_0000002719089202.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6127E4CB4E5F980FF9D052F8D06A239FCD798BE5C02E5B9770F5E098F44232A9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Sc0I4OM1QzqpGjtLLYjMmw/zh-cn_image_0000002719089202.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=61EAB8F35F6C3A0A2D3BD9AB07646F9718358EE2224D1867F608639984B4BE92 "点击放大")
 9. 当检测到应用存在兼容性问题时，"问题详情"页签左侧会列出所有发现的错误及警告。点击这些错误或警告，可查看对应的问题描述和问题截图。 例如，下图中检测到该应用出现了安装失败异常，点击左侧的"安装失败"错误，页面右侧"问题详情"区域将显示该错误的详细说明。点击"质量标准"处的"详情"，可查看兼容性体验建议或相关说明文档。如果存在异常信息，点击错误或警告后，"异常日志"处也会展示异常堆栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jOs3wUPURQGSGZXTHs-NPg/zh-cn_image_0000002718929280.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FBCE18B1FA4D1D97217694D4E84863267922B2D1756FFA393701A80EA44C7C5 "点击放大")
-10. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/mTe0UAzlREyZqK2MXic6Cg/zh-cn_image_0000002748529101.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D5C03D5FE50F2314B62AAC51DD853F3EE09B2885CD1B6758D5DDC67BF72E8FC "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/jOs3wUPURQGSGZXTHs-NPg/zh-cn_image_0000002718929280.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=679D4E9261D30866A60E396C3BFDA3F556904DD3938C7B900D4186A4A90A9CDE "点击放大")
+10. 点击"日志文件"页签，测试过程中生成的日志片段以表格形式列出。您可以点击某个日志片段"操作"列的"下载"，将其下载到本地查看。存在多个日志片段时，可点击"全部下载"一次性下载所有日志片段。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/mTe0UAzlREyZqK2MXic6Cg/zh-cn_image_0000002748529101.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABBC3D2520163F8209A4E1C6BAFD93F63C49B5657B347971F35EC99495DD2D86 "点击放大")
 

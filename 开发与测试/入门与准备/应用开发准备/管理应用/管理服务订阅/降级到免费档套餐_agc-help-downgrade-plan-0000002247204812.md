@@ -4,9 +4,9 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"开发者管理"页面。
 2. 左侧导航栏选择"ID、证书和Profile > APP ID"，点击"项目套餐"页签。
-3. 在"项目"下拉框选择您的项目，找到您需要降级的套餐，点击"升级到付费档"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/areDHm7CT_6Z0Pb7oO4Wbg/zh-cn_image_0000002723910202.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0A3EB48D42F54AC9E4B69B72FB649316D204BD185BE46838432F1AE5B62C39 "点击放大")
+3. 在"项目"下拉框选择您的项目，找到您需要降级的套餐，点击"升级到付费档"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/areDHm7CT_6Z0Pb7oO4Wbg/zh-cn_image_0000002723910202.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9FE43C154FAEEB411BE4180E5A6729B101D1C953BDE7596037B2AF9FDFBEC5 "点击放大")
 
-4. 仔细阅读"确认降级"提示后，点击"确认"，即可完成套餐降级。套餐降级立刻生效。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9O4kfoMaQZiooxSLe586qw/zh-cn_image_0000002748529401.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9936600FA3E7CDE3C6D4ACCE9C34377492DBC014C07B66B21EA1F43CC9A35F)
+4. 仔细阅读"确认降级"提示后，点击"确认"，即可完成套餐降级。套餐降级立刻生效。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9O4kfoMaQZiooxSLe586qw/zh-cn_image_0000002748529401.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=47400C73C33CD6B3023E2C7B8B416D819BBC75F0053FB77982F3D41C551EA28F)
 
-5. 返回项目套餐列表，可看到套餐名后缀已变更为"免费档"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/s1l8hMuqTOuaNANBhApR7g/zh-cn_image_0000002723910536.png?HW-CC-KV=V1&HW-CC-Date=20261218T081830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDF75A05CCDF9B805035B784A10BF53C6251C4F78D6D8FBE52CD31034589AE26)
+5. 返回项目套餐列表，可看到套餐名后缀已变更为"免费档"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/s1l8hMuqTOuaNANBhApR7g/zh-cn_image_0000002723910536.png?HW-CC-KV=V1&HW-CC-Date=20261221T093630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05A850E140F3BCB9D4D11E57D009A046AC3F32C87A783B51D9E51953D2810F2)
 

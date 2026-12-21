@@ -10,7 +10,7 @@
 
 |产品名称|示意图|
 |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Mate TV|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PA-fcrKaQimmB3mvjoR1-w/zh-cn_image_0000002838771103.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F203602E6A1CADD56A07C1ABB22D2AD2B474E6894077DDBB7D6EE9447C0755C)|
+|Mate TV|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/PA-fcrKaQimmB3mvjoR1-w/zh-cn_image_0000002838771103.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E389C678CCA54624CE7B3B5B8804B2BDAA5C6A9846907B4A6417EA0A4345738B)|
 
 > 说明
 >
@@ -26,7 +26,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:-------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ohKkS8SSS-OGkEFpxUfVvw/zh-cn_image_0000002810651174.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F294AA2F589DF02777814A92E7CFC78024DD6712734E186B7BC9B652604EC62C)|不支持|不支持|不支持|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ohKkS8SSS-OGkEFpxUfVvw/zh-cn_image_0000002810651174.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AC6E76B9CCFCD38CCA5A2EE182AE3D7B760913CA3E5A8F6FF7BA705BA41E23)|不支持|不支持|不支持|
 |屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))|横屏LANDSCAPE|不支持|不支持|不支持|
 |屏幕ID|0|不支持|不支持|不支持|
 |分辨率(vp)(向下取整)|1280*720|不支持|不支持|不支持|
@@ -39,7 +39,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:---------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/AlV8Ol6MSx6O2wgUZgbxZQ/zh-cn_image_0000002810491172.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B1EBBBAD1AF2FF6E215CF3BCF068508C64F91E04321A6990FA64A081B035A39)|不支持|不支持|不支持|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/AlV8Ol6MSx6O2wgUZgbxZQ/zh-cn_image_0000002810491172.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=90FD9C90346E8E2C42D740948BC47688611A49AFC406F395527A732DE74D25BB)|不支持|不支持|不支持|
 |后置相机镜头角度|0度|不支持|不支持|不支持|
 |后置相机拍摄预览流旋转角度|0度|不支持|不支持|不支持|
 |前置相机镜头角度|不支持|不支持|不支持|不支持|
@@ -57,7 +57,7 @@ Mate TV的屏幕不支持旋转，屏幕旋转角度为0°，屏幕方向为横�
 
 采用光标指向交互时，使用的是灵犀指向遥控器，相比传统的焦点导航遥控器，点选方式更加轻松自如。操控方式如同激光笔，可精准指向并选中目标，无需逐级切换图标，所指即所得，高效便捷、操控流畅。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZXnesSCSRLyiyhstOzG6-Q/zh-cn_image_0000002838651093.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6346B39F6522826B10A5202D2A93D57A0090CD99FDD4F3281F3246F3BF1B13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZXnesSCSRLyiyhstOzG6-Q/zh-cn_image_0000002838651093.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B9885F302807A7F7F60C5D29CA04082FF5888C3B2D1762960A63E8D1AF5D49)
 
 以下是对灵犀指向遥控按键的说明：
 

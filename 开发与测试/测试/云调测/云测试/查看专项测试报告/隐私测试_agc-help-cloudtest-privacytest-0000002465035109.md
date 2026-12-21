@@ -11,9 +11,9 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
 2. 在左上角的应用列表中点击"切换至项目"，选择需要查看测试报告的项目。
 3. 在左侧导航栏选择"质量和运维 > 云测试"，进入云测试主界面。
-4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/rsQTuP9QRvSyhm6INr9aeA/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD7DEC487595F7AEAC7538215EE555D84F879F2EB0DAB1EA5169BF8ED664411)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
+4. 选择"测试任务"页签，您可以通过搜索框或测试任务列表中"应用类型"、"测试场景"、"测试状态"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/rsQTuP9QRvSyhm6INr9aeA/zh-cn_image_0000002748609185.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5AEB292BA2F6B71847B86780278522F6E6CEBE2275105BA4B1E56D6FD7920DC)筛选出您要查看的测试任务，然后点击"操作"列的"查看报告"进入测试报告页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3OBh-cC1RdOOQek2VKkdYw/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=713BA59D5EBF475F965B4E628956F8FB9160B4BA166C057C2FC5659929A260A7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/3OBh-cC1RdOOQek2VKkdYw/zh-cn_image_0000002718929286.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=543F6F90198A2A9115A1B69EFA6EA6CFC68647E239783A0BF8683069EEF099CC "点击放大")
 5. 在总览与测试专项区域，点击"隐私"页签，可查看被测应用或元服务在隐私方面相关指标项的检测结果是否满足要求。 隐私测试支持的检测项和检测标准见下表。
 
    |**检测项**|**说明**|
@@ -40,15 +40,15 @@
    |玩家变化事件监听|暂不支持。|
    |设备合规|检测游戏是否集成Game Service Kit的[verifyLocalPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameplayer#gameplayerverifylocalplayer)接口。若已集成，则通过；反之则不通过。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fjcl_Z2sRtCQ73BqicJUUQ/zh-cn_image_0000002719090298.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=972F424DE0FBE145F66B1AFC12DDDE2979833CED8F92C4F7AE98FD56608580B5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/fjcl_Z2sRtCQ73BqicJUUQ/zh-cn_image_0000002719090298.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AFACCBD556738A62766EFBA6ADDA69D593BD8A7BED7B127B18EC8E12844C5A9 "点击放大")
    > 说明
    >
    > 测试通过率的计算公式如下：
    >
    > 测试通过率 = 通过项/测试总项。其中，测试总项包括通过项、警告项和不通过项，测试结果表格中显示"--"的未检测项不计入测试总项。
-6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的功耗问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KcoyFbq7RRq_gop8flmuGg/zh-cn_image_0000002748610281.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3030EF3716118FCB7BA2B146C4622C85FD6BFA6431E3C3253FE605DDA49B0E7A "点击放大")
+6. 点击问题汇总区域的"按问题"页签，可查看被测应用存在的功耗问题列表，并支持通过"测试结果"、"问题类型"下拉框进行问题筛选。点击对应问题"操作"列的"说明文档"可查看该检测项详细的检测标准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KcoyFbq7RRq_gop8flmuGg/zh-cn_image_0000002748610281.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF0F606E1224A41E8A5A382587CD6902A268C7C0BB35A53ADC340FB802D8935 "点击放大")
 
-7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ibDK0wgySh2ESmPHjw0aVw/zh-cn_image_0000002719090296.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D5B13104E394A9B0379C82593A7B98D9B32922A8393D21587F3A9C9B00DEC99 "点击放大")
+7. 点击问题汇总区域的"按机型"页签，可查看被测应用在所选测试设备上各检测项的具体执行情况，并支持通过"测试结果"、"系统版本"或"设备类型"下拉框进行筛选。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/ibDK0wgySh2ESmPHjw0aVw/zh-cn_image_0000002719090296.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC130D17100A6A7D642D87A24052142D1A2812A4914308CB2666D6A7DF3F5F4 "点击放大")
 
 8. 点击测试设备"操作"列的"查看详情"，将打开被测应用在这款机型上执行的测试详情。该测试报告详情中包含隐私测试时间、测试时长、被测应用信息、运行被测应用的测试设备、测试结果等信息，同时重点提供测试发现的问题项、问题详情、问题描述和问题截图。 当检测到应用存在隐私问题时，"问题详情"页签左侧会列出所有发现的错误及警告。点击这些错误或警告，可查看对应的问题描述和问题截图。
 
@@ -56,5 +56,5 @@
    > * 隐私测试与设备机型无关，单个隐私测试任务只会下发到一个设备上。
    > * "日志文件"页签不提供隐私测试日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/F9atoo0FTqu7TJUsuswn_g/zh-cn_image_0000002748610279.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0106BBA538B4D92D4DECC5AF67EFB9FE64D5D7F49B897D662C3FAD9CF7A060 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/F9atoo0FTqu7TJUsuswn_g/zh-cn_image_0000002748610279.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75BEAC21F53A5FE82A0938DA21B8EF29103B4C17D8E1019CF558522B38A758C "点击放大")
 

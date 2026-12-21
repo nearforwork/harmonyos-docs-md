@@ -26,3 +26,17 @@
 * **[深浅色模式切换页面渲染失败](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0024)**   
 * **[状态栏颜色设置与适配常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0025)**   
 * **[面包屑导航效果实现常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0026)**   
+* **[多设备与折叠屏布局适配问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0027)**   
+* **[动态缩放与宽高伸缩动画实现常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0028)**   
+* **[粒子动画播放恢复与跟手抖动问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0029)**   
+* **[商品切换与3D图片轮播动效常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0030)**   
+* **[导航Web组件侧边返回与侧栏手势常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0031)**   
+* **[Video组件控制器定制与显示问题排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0032)**   
+* **[如何实现九宫格抽奖](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0033)**   
+* **[FormLink如何使用if/else进行渲染控制](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0034)**   
+* **[适老化与主题切换适配常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0035)**   
+* **[@Consume和@ObjectLink的核心差异是什么](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0036)**   
+* **[输入组件输入控制与排查常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0037)**   
+* **[实现横屏分栏模式下视频全屏播放](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0038)**   
+* **[Tabs预加载与切换生命周期常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0039)**   
+* **[Navigation页面切换与事件监听常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/arkui-uimana-faq-0040)**   

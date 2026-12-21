@@ -4,7 +4,7 @@
 
 云调试为华为第三方应用提供在线真机调试解决方案，每天以账号为维度针对部分机型提供360分钟的优惠时长，适用于"优惠机型"的远程测试和应用调试，帮助您及时发现问题并解决问题，从而提升应用质量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XfYWYGQmRMel3Bp_P2uW8Q/zh-cn_image_0000002789635702.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A645B51EE65BA43BDDDAD54E5585C8926001F890D50177F29F036170765A01 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XfYWYGQmRMel3Bp_P2uW8Q/zh-cn_image_0000002789635702.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=971A244EE7E371D81BEFB3C61D84B10750225E27E1C8BB58D1443A3A8E09BD9E "单击放大")
 
 超出优惠时长上限后，您可以订购付费套餐或升级到按量付费档，详见[计费说明](https://developer.huawei.com/consumer/cn/doc/app/agc-help-clouddebug-price-0000002255019568)。
 
@@ -47,7 +47,7 @@
 
 ## 使用云调试时如何查看手机的基本信息？
 
-为了方便用户查看正在使用的手机信息，云调试在单机调试界面提供了手机信息查看功能。您只需将鼠标悬停在设备图框顶部的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/y7N_sSVQRQO96auRCxcqRQ/zh-cn_image_0000002789795622.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=668D11293B526DD605BDFF70736F6725DFB969B08462AD4F0E4D8D5A9A3F9E02)按钮上，即可查看手机相关信息。
+为了方便用户查看正在使用的手机信息，云调试在单机调试界面提供了手机信息查看功能。您只需将鼠标悬停在设备图框顶部的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/y7N_sSVQRQO96auRCxcqRQ/zh-cn_image_0000002789795622.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C364E659ACC17665497387C6E6B03486791C882F30090AF56AC02D657A45E034)按钮上，即可查看手机相关信息。
 
 ## 云调试线上提供哪些设备？
 
@@ -79,5 +79,5 @@ HarmonyOS 5及以上系统的设备展示为"HiLog"页签，详情请参见[查�
 
 发票开具周期为：华为财务工作人员收到发票申请或您确认结算金额后的次月10号前开具完毕，如遇节假日则顺延。例如，您在11月1日提交发票申请，华为财务工作人员最迟将在12月10日前为您开具发票。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/23dsKvZvTCmrrLsTmYwT1g/zh-cn_image_0000002789795628.png?HW-CC-KV=V1&HW-CC-Date=20261218T022430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3C133254BF4D6343A663F7A0F0A29A58E6C2EF658BE9ED7C0E950A3F0D70BC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/23dsKvZvTCmrrLsTmYwT1g/zh-cn_image_0000002789795628.png?HW-CC-KV=V1&HW-CC-Date=20261221T025430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D023B9CD871A40CDC4BA34CEFB706543C37B5F51C0D2EE42EA74CD566DE0073)
 
