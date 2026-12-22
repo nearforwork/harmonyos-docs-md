@@ -2,7 +2,7 @@
 
 除去传统的云函数，您还可在端云一体化云侧工程下开发云对象。云对象是一种特殊的云函数，本质是对云函数的一种封装，客户端可通过导入一个云对象来直接使用这个对象的方法，为您提供在端侧直接调用云侧代码的开发体验。相比普通云函数方式，云对象代码更精简、逻辑更清晰，大多数场景下推荐使用云对象代替传统云函数。开发流程大致如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ZtFZ9i8PTTCZa_Ku3jlrfA/zh-cn_image_0000002314475725.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF36EBF74AB1F562D1349CE58B7FB46F6D939E5A99D5E8DC1AD46B05711EA8B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/oAd1N8FgSaG-95D5OtVM7g/zh-cn_image_0000002314475725.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF86B5686686CE79AA9CA5552C8FD731B675D4CFECE6361185429DC03BC232F "单击放大")
 
 1. [创建云对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-createcloudobj)：您可直接在DevEco Studio创建云对象。
 2. [开发云对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-cloudobj-coding)：云对象创建完成后，您便可以开始编写云对象业务代码了。

@@ -16,7 +16,7 @@ UITest支持采用ArkTS API与命令行两种方式，为界面自动化测试�
 
 支持通过命令行直接实现多元化测试操作，包括获取当前界面截图、获取控件树、录制界面操作流程、便捷注入UI模拟事件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rQjdV3WqQ8GU80En2TmVGg/zh-cn_image_0000002731520235.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE709A22391592397B12D3715A169D00ACC2D42B864128291B92D511C3B91659)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/rQjdV3WqQ8GU80En2TmVGg/zh-cn_image_0000002731520235.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50CD7BB94DE1BB95C93B6095DFF4A747CD53F428811FDE6850840FCDD1D00EA)
 
 UITest分为客户端和服务端。
 

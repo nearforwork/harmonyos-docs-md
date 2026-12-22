@@ -22,7 +22,7 @@ HarmonyOS系统上的"设置"包含开发者选项的界面，用于辅助Harmon
 
 * **无线调试** ：通过Wi-Fi进行设备连接从而实现设备的调测，在开启无线调试后，可以查看设备的IP地址和端口，通过[DevEco Studio或hdc命令](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device#section9315596477)进行设备连接。使用过程中需要确保您的设备与计算机在同一个Wi-Fi网络中，初次连接需要进行设备授权确认。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WIqYpMk1Rv-gEcqT51DTPQ/zh-cn_image_0000002821743427.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A71279EC0E116E9836D63BDF9E38D43D367353A53278A499DAA43CFDF5E2A7 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/P7HyBCCLSoeGKCiokU9uYw/zh-cn_image_0000002838711231.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B59789C5716A598625A18B7F731654C035B41481F68D21FA4BFD17B4E1FD2C1 "单击放大")
 * 清除受信任设备：针对之前授权过的所有计算机，撤销USB/无线调试的访问权限。
 
 DFX稳定性配置选项包括：
@@ -35,10 +35,10 @@ DFX稳定性配置选项包括：
 
 * **意图框架调试** ：方便开发者在设备上验证意图框架，可以关闭部分校验机制并直接显示最近使用的意图。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ICmOlvhgT1eBSOzdueU42Q/zh-cn_image_0000002792863522.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B7F09C64FE9766CF37F50E0F3B39A02F13D89DCDB2089A87F0EBD4D21ABB3C5 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/DxTPT-qmRIK_q5ftzS7Xnw/zh-cn_image_0000002838591199.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFBF8A1F650014B4C70E0201027208E53ED2D9B40ACD008042BDFBCA3364E4B "单击放大")
 * **显示刷新频率** ：刷新频率是指显示器每秒钟更新画面的次数，可在屏幕左上方显示刷新率档位和RenderService实时帧率，更好地了解设备性能和屏幕表现，从而进行针对性的优化或调整。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/hsdxa2eqRCSYXV4Vj9I2Rw/zh-cn_image_0000002821823441.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=296EC31FC78E6ED37F9B549C535FB8E772DF92F86775B1CB0E0E7745E0996A23 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GuujIKD6QoK2GBgFbH2lUw/zh-cn_image_0000002838591201.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=90ABB213004E33EFCD21C8FC7F2C5D9BA946FCDBCC8906A2C199F792B14576B2 "单击放大")
 * **关闭充电**：连接USB后默认充电，如果开发者希望不充电，需手动打开开关，插拔USB后可恢复默认充电状态。
 
 ## 网络
@@ -50,21 +50,21 @@ DFX稳定性配置选项包括：
 * **显示触摸操作：**开启开关后，当用户触摸屏幕时, 会有一个小圆点跟随手指移动，显示用户的触摸动作。
 * **指针位置：** 开启指针位置后，屏幕上会出现十字准线，可以显示指针（点按）位置。屏幕上方会显示一个条形，用于跟踪十字准线的坐标。移动指针时，该条形中的坐标会跟踪十字准线位置，且屏幕上会绘制出指针路径。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Y1GhTjDRS5Gkc5CI6gKomw/zh-cn_image_0000002792863500.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=16805FC2042D43600F1F27D1737EB2FA5533682D7003636C03E1A3DFBD9699FC "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_dzeIzovRmeVYYBjDxCkjg/zh-cn_image_0000002838711213.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C0E554812EC0915477AF572B06DF2348751A951E6D0F5BBAF99C6A8A3A7073 "单击放大")
 
 ## 绘图
 
 * **显示布局边界** ：开启后可以显示应用的裁剪边界、外边距和设备上的其他界面结构，方便开发者查看控件布局、空白空隙及控件重叠等问题。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/JihwXuvdSlmhs5gx524sxg/zh-cn_image_0000002792863504.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=E101C1B60FE003C268A72BC9824958D9983194DE05500E223E733A7FC42FA586)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/O5KHxxNNSpOchdf_oBjNsQ/zh-cn_image_0000002810591298.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBFF7EAB9F5B66A6F1F1BAAEF9A40649B25B9958B46253A70532891375146C1)
 
 
 * **显示重绘刷新区域** ：当点击、滚动屏幕或者系统自动刷新使得屏幕上的某块区域重新绘制时，该区域突出显示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/0xJGMsQhTNiNj4OG0-z9ig/zh-cn_image_0000002821823423.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6D896CBFF11E5809D8D4BACCE2598B90AE91E008E1CB401A66F96A514A68A4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/TLOaCOvqTfW5fiWnQPHOyw/zh-cn_image_0000002810431300.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97EBA3839C55C6FA9F6D178447E6491805596EA6F0144AC2D5BC657F75EDF44)
 * **缓存是否命中检测** ：在一些属性动画的场景下，您可以使用renderGroup缓存提升属性动画性能；开启选项后，检测缓存未命中的场景，通过颜色标识。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/uNYF1LkJTcKUyDYfXwS2lg/zh-cn_image_0000002821743425.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE01C5BED73B56080B0F8FB963DC7B775ED5EEDC4E23927DA71291FA647CFFFA "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/tuP_H9fHTPeDGuxgw8hJ7g/zh-cn_image_0000002810431290.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D801F19C84BB3A226E9CFE5757EC2CF913953543CF9A26C017CCFB89BC1ED37 "单击放大")
 * **过度绘制检测**：显示设备上的颜色编码，以便可视化相同像素在同一帧中绘制的次数，可视化会显示应用可能在哪里进行了不必要的渲染。过度绘制的程度可以通过颜色来表示。
 * **过渡动画缩放**：设置过渡动画播放速度，便于开发者查看不同速度下的性能。缩放越小，速度越快。
 

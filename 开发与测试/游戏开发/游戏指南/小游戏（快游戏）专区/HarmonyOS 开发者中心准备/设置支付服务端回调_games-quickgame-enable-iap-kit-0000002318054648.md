@@ -5,14 +5,14 @@
 ## 配置回调地址
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要查询信息的快游戏。
-2. 选择"盈利 > 应用内支付服务 > 配置"，在"应用配置"页面打开"订单/订阅关键事件通知"开关，在弹出"开启订单/订阅关键事件通知"的窗口中填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Pe6pKtE0QNiIYF5dzeG_Eg/zh-cn_image_0000002399803489.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A44DCFF19C4ECEBA45D1B1C4F73D53753984B93773290A9B4FEDE191607DA0)
+2. 选择"盈利 > 应用内支付服务 > 配置"，在"应用配置"页面打开"订单/订阅关键事件通知"开关，在弹出"开启订单/订阅关键事件通知"的窗口中填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Pe6pKtE0QNiIYF5dzeG_Eg/zh-cn_image_0000002399803489.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA410503E28907C1279E94FE601A487D444229B3286B24A95F3688D17389C252)
 
    |信息项|说明|
    |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
    |通知服务版本|请选择**V2**版本的关键事件通知类别。|
    |通知接收地址|华为应用内支付服务器将发送此接收地址告知V2版本的关键事件，将作为[关键事件通知V2版本](https://developer.huawei.com/consumer/cn/doc/HMSCore-References/api-notifications-about-subscription-events-v2-0000001385268541#section1943932814710)的接口URL。请填写具备商业域名机构颁发证书的**HTTPS**地址。 > 说明 > 建议所有的关键事件均配置在同一个接收地址，以便更好、更及时地为玩家提供服务。|
 
-3. 成功配置回调地址后，通知版本和接收地址均会展示在下方。您可以点击"编辑"修改通知内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/JPDc-CH3R5aV3-eUU--OIQ/zh-cn_image_0000002366163696.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E9F6FD1052B4757C47E33ACC64FB0FC8AE69A56B763A1CC676C991B90B2E69)
+3. 成功配置回调地址后，通知版本和接收地址均会展示在下方。您可以点击"编辑"修改通知内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/JPDc-CH3R5aV3-eUU--OIQ/zh-cn_image_0000002366163696.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F04AB0D1C28841536153F5B90445921573118E055130F39826E9B7568CDEB6)
 
 ## 选择签名算法
 
@@ -21,5 +21,5 @@
 * 关闭状态：默认状态，签名**推荐** 使用**SHA256WithRSA**算法。
 * 打开状态：签名使用**SHA256WithRSA/PSS**算法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wBn0OXSWQDaKEvR7cIs8nA/zh-cn_image_0000002399683589.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=62541E1ECA2F884641F2F9CE16E015F584B70EBBAA4273189E303921413F1074)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wBn0OXSWQDaKEvR7cIs8nA/zh-cn_image_0000002399683589.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D98D816FF1A02CCC445DB02B586145CCEB092820D89B14E18425FAA992034D8)
 

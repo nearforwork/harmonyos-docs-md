@@ -6,7 +6,7 @@
 
 使用DevEco Studio在端云一体化云侧工程下开发云函数，总体流程如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/CE0tgePUTzCkxSqX44Tgig/zh-cn_image_0000002279816360.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E889F59B5856DE33BEC68962FA61E98BCDEC70F6CE78D88E725FA9AEEBB67AB "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/3Mt8jr51QIWbgcXeA2LkEg/zh-cn_image_0000002279816360.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0619872A22C7414FC70A7F0FBC3CDD5FB21EEFB953A2952E0FEA5A03DDDB7D3 "单击放大")
 
 1. [创建并配置函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-createfunc)：您可直接在DevEco Studio创建函数、为函数配置入口以及调用的触发器等。
 2. [开发函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-funccoding)：函数创建并配置完成后，您便可以开始编写函数业务代码了。

@@ -10,7 +10,7 @@
 
 |锁屏|通知中心|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bZctyBSHQ1KZqy-c4fMlhg/zh-cn_image_0000002789321495.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CF065DA78B0AB48C3EA3D0822D6A200102D28ADBC30BFAFDA3C2ABC0576896)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CDmWr13cQwSscU8NvRD16Q/zh-cn_image_0000002789481291.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C04E9A96890A4A3A6221D15FA9501CC91AA3E901B685CF22501613FB35CA284)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bZctyBSHQ1KZqy-c4fMlhg/zh-cn_image_0000002789321495.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D27B8832831148D3EF27D02E577F78E9A14AB20ED51F5F3F289CE0888EBBE6E3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CDmWr13cQwSscU8NvRD16Q/zh-cn_image_0000002789481291.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1AD039B826717885CCF35C966790FA2A579064839402A0D28714BBE529C42B)|
 
 ## 服务通知订阅消息分类
 
@@ -20,7 +20,7 @@
 
 玩家订阅界面示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/oqS8OfCFRfCS52MniegurQ/zh-cn_image_0000002760082576.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=886F0CDC28A4F9D9D905DF20E4831A91057AFC1713AD8026E888FD3513ECAF2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/oqS8OfCFRfCS52MniegurQ/zh-cn_image_0000002760082576.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C7CACF9B538B3FA7BFECE0C60FF5A1E906141CEC4482CF59FFAB182461F43D)
 
 ### 长期订阅消息
 
@@ -28,7 +28,7 @@
 
 玩家订阅界面示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/FCzq5PWtRFaYpPb189xXMg/zh-cn_image_0000002624500543.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F0F08A94B3D0E3ACC898EDF6B37BA272A24FEF85AFF0809747BBA6167249E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/FCzq5PWtRFaYpPb189xXMg/zh-cn_image_0000002624500543.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BDBA26F531F870D01080C4D88D5355264CD3366E7AC3A86ACFDE828314F02BD)
 
 ## 前提条件
 
@@ -41,7 +41,7 @@
 
 ## 开发指导
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RpEwJ8SsSXSHmPA9L0l1Lw/zh-cn_image_0000002594220938.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3B04AC1AA3A336436E3AE18D06A61B0197BE662E37E4FDE053836FFC2F03FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/RpEwJ8SsSXSHmPA9L0l1Lw/zh-cn_image_0000002594220938.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1290FBCDFB795B0163206EBA038ED395130382CE3E886CE5020F75DC6FC2DFE)
 
 1. 快游戏启动时调用[qg.gameLoginWithReal](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-account-0000002365996984#section73325514166)发起防沉迷登录，玩家登录后返回playerId。
 2. 调用[qg.canIUse('MiniGame.SubscribePushMsg')](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-sysinfo-0000002399676789#section165771434195617)判断当前客户端是否支持订阅消息能力。

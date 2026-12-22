@@ -5,7 +5,7 @@ HarmonyOS 5.0及以上系统游戏无需集成SDK，用户**必须**在启动游
 >
 > 请勿在游戏过程中关闭"用户体验改进计划"开关，否则将不采集游戏性能数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BRN2_I-vSEOH85zhYWE7mg/zh-cn_image_0000002780878317.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=736BC18F05E1681164D3D08A8137150D870A49ECF5EE1B7A6874D427CEF4668E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BRN2_I-vSEOH85zhYWE7mg/zh-cn_image_0000002780878317.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=352B3940626F32CE5149367F6A3BDCBFB8A0136756BE3D726F56A626E2392484)
 
 若想采集大厅、团战等不同游戏场景下的性能数据，需要集成游戏场景感知功能。场景感知功能通过接口调用的方式快速获取游戏的场景信息，并将信息整合上报至HarmonyOS 开发者中心。游戏场景感知的详细介绍请参考[游戏场景感知](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-gameperformance-dev)。集成游戏场景感知的开发步骤如下。
 

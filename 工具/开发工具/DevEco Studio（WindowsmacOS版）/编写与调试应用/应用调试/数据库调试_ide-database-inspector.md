@@ -27,11 +27,11 @@
 
 1. 点击菜单栏**View > Tool Windows > Database Inspector**，打开Database Inspector。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HGrQmSq7QQ-4-_MzCPnMtw/zh-cn_image_0000002821742973.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=B156D61D99E27EDD555084C3CBFD2A8C74CC2F44404BBB2FCF9991F91967361E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EDpQChaMR-O-IajxcMPkWg/zh-cn_image_0000002810431032.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE8D3D235E3F460AEBA5AD18CC050948AF8DEAEF2E3B049E7C0EC6D3C43345C)
 
    Database Inspector打开后，页面各区域作用如下：①选择设备，②选择应用包名，③数据库和表信息展示，④SQL执行和数据查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/31QcvSYaSKKapIPRLYy9sQ/zh-cn_image_0000002821742975.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E6BB7A00D04B5081144D7390CAEA60E8B32C68970DB81654A806EB6745A0B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Nzu-9k4sQKmFV-gkQkK6Rg/zh-cn_image_0000002810431036.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E46521E4A8682EE9D8CC8C467311B08ABBB2DEA40BA229B79575FAE2BECE7DE)
 
 2. 从设备下拉列表中选择设备（设备需已连接）。
 3. 选择包名，点击右侧的**Connect to Databases**按钮，即可查看数据库相关信息。
@@ -40,13 +40,13 @@
    >
    > 设备系统版本低于API 22时，Database Inspector会将数据库下载到本地计算机，界面上显示的是本地计算机路径，设备系统为API 22及以上版本时，界面上显示的是设备上的数据库路径。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/4eY7M2qsSNqQ7qfRwMAhIA/zh-cn_image_0000002792863064.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D77AAEA3E2A0BF24482380D1FDFF8C3681B738FCABC44202D709511A25AEC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4nc4o7AdQ3CyiKAvY8Tv6Q/zh-cn_image_0000002838710959.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E923691882FD7EA8364213FE3E2C1102C24C03DC09E542141D0566AA4419C47E)
 
 4. 双击数据库表名，右侧区域展示表数据，默认按照20条/页展示。
 
    从26.0.0版本开始，支持可视化修改表中的数据（仅支持常规基础数据类型：字符串、数值、布尔等，不支持二进制数据类型）。双击单元格，输入数据后，按Enter键或点击其他区域提交。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/YXC8isRZT7uDSjCNqn439A/zh-cn_image_0000002792863056.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C698D1754531B10F514344787E1FD762220312F794C276D4E833056F32500DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/iNByyu16TTm-dlI5ihNEFQ/zh-cn_image_0000002810591030.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EFF3A17EF48CED0C87A96FE4E5DC47C7CA7AAAD406C7232989727E0B61D42FA)
 
 5. 左侧区域点击**New Query** 后，右侧会出现**SQL Editor** 页签，根据需要选择数据库，并输入SQL后，点击**Execute**按钮即可查看或修改数据。
 
@@ -55,5 +55,5 @@
    > * 通过SQL修改数据或应用更新数据后，数据展示页面不支持自动刷新，需要重新执行查询语句或者点击刷新按钮。
    > * 数据展示页面不支持可视化修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/UGnu2JenT1uudq_QP0Ut6w/zh-cn_image_0000002821822975.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D7C7B6BCEFCBA3FD7AF4919013F9349F78D42C16F349241EED2FA5E487F258)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/IT9JG_MmQtengb0avLIaHQ/zh-cn_image_0000002838590947.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D40C7490A1DBF598FC1795E8DBB5DC0C72D95C78E116367DAA57451672FB80B)
 

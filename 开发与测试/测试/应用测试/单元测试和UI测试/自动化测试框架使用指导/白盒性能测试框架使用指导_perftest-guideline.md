@@ -8,7 +8,7 @@
 
 PerfTest功能设计图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Ukuvzu_QTPip-eHPszl2XA/zh-cn_image_0000002701641038.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=34429D3528713EA71012005756D649DDCAEE6DB65261DCAF7C189BCD7D9A5693)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Ukuvzu_QTPip-eHPszl2XA/zh-cn_image_0000002701641038.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3425D3FD8789DDD35F6FF9B4BA30076FEE84038FD86A85F97D754227151CBA2)
 
 PerfTest对外提供ArkTS API，包括性能测试策略设置、性能测试执行、测试结果获取等能力。具体请参考[API文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-perftest)。
 
@@ -24,7 +24,7 @@ PerfTest服务端负责白盒性能测试框架的主要功能处理，包含以
 
 使用PerfTest接口进行白盒性能测试流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oPFZ-6dWSNiTo_r3fRroRw/zh-cn_image_0000002731360257.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C92CC2A834C750C759D3064371D62A09123EE345D28D1CA5221419ED65FC68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oPFZ-6dWSNiTo_r3fRroRw/zh-cn_image_0000002731360257.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B79C5CCF779C2C3944B8F0A925DED1655E264F7AA1C4051D7A18935139D7B8)
 
 1. 定义性能测试策略，明确测试指标列表、被测代码段、环境复位代码段、被测应用包名、测试迭代次数、代码段单次执行超时时间等，后续白盒性能测试中将依照此策略执行测试。
 

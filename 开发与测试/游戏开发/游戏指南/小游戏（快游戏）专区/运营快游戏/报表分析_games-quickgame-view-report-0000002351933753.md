@@ -8,8 +8,8 @@
    > * 操作系统可选择"HarmonyOS NEXT"和"EMUI & HarmonyOS"。
    > * 起始时间和结束时间的时间跨度不能超过31天。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Jc2mrzNwSMipfOydCSRXNw/zh-cn_image_0000002366174914.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E787195039544B15B1543E0DAA26009EAC7451654346B04AFF00096552237DD)
-4. 如需将报表数据保存到本地，可点击"下载表格"，将统计数据以Excel形式下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VgmGVTX1R9qm_Ln3ga3CYw/zh-cn_image_0000002399694721.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA44957EA5F13DDD6C1D9676A20CCA79D95DF288D81EA7331AB73D8809F45FBD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Jc2mrzNwSMipfOydCSRXNw/zh-cn_image_0000002366174914.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7885D8DEBA6C84110468EB5BE3370DC8002DD8475183A395E62DDA56607624D)
+4. 如需将报表数据保存到本地，可点击"下载表格"，将统计数据以Excel形式下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/VgmGVTX1R9qm_Ln3ga3CYw/zh-cn_image_0000002399694721.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23D72BD7BC5D1CE0A6ECEA1EFF96941E458032CB1871D930AE51A985D729A18)
 
    统计项说明如下表所示。
 
@@ -35,8 +35,8 @@
    > * 操作系统可选择"HarmonyOS NEXT"和"EMUI & HarmonyOS"。
    > * 起始时间和结束时间的时间跨度不能超过31天。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DgJ1WIsVS4CLZBIlfSl0JA/zh-cn_image_0000002366334798.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0FF6BBEA04F04985164841B81DD15D9C2B0BC396B5B38D601C836B8629EBA7)
-4. 如需将报表数据保存到本地，可点击"下载表格"，将统计数据以Excel形式下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aQ0ANbb5SweKlJsoY6fvsw/zh-cn_image_0000002399814609.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=003A3D1B0981BE82CE78B109DF691CDFC371BB157ECB9594B40D57AC4FDF01B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/DgJ1WIsVS4CLZBIlfSl0JA/zh-cn_image_0000002366334798.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86C736E19616D06713530BB80ACC892979B2FD82EBDD21054668D2B365BE75F)
+4. 如需将报表数据保存到本地，可点击"下载表格"，将统计数据以Excel形式下载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aQ0ANbb5SweKlJsoY6fvsw/zh-cn_image_0000002399814609.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F3666BA1D67D6489657E84BD26D82D14DE3E165EC27698D14C4FAF5EC5BB7F)
 
    统计项说明如下表所示。
 

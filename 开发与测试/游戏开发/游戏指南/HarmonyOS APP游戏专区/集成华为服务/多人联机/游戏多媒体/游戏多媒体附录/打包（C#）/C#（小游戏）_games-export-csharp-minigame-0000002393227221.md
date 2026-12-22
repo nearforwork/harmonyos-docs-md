@@ -14,7 +14,7 @@
 2. 使用微信开发者工具导入该项目。 说明
    >
    > 游戏集成游戏多媒体SDK后，如需发布到微信小游戏平台，还必须进行服务器域名配置，跟指定的域名进行网络通信，具体域名请参见[FAQ](https://developer.huawei.com/consumer/cn/doc/games-guides/games-gamemme-faq-0000002304632344#section1890854563118)。
-3. 将游戏多媒体SDK中的GMMEForMiniGames.js文件（获取路径：Plugins > js > GMMEForMiniGames.js）放在微信小游戏项目的根目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/zyKPiGYgRX6Y-_pDD9pO_w/zh-cn_image_0000002372037726.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFB7F338F71FF35BB4DAC8730C9AED1853D199F9280890755E1913C58D3A26F)
+3. 将游戏多媒体SDK中的GMMEForMiniGames.js文件（获取路径：Plugins > js > GMMEForMiniGames.js）放在微信小游戏项目的根目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/zyKPiGYgRX6Y-_pDD9pO_w/zh-cn_image_0000002372037726.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2FEE14E72DB33FFA75C0FD1445C2492DC8412C384A995DACB54743AE5C8217F)
 
 4. 在项目的game.js文件头部新增如下代码。
 
@@ -28,7 +28,7 @@
 1. 使用Unity完成游戏多媒体功能开发后，[导出为WebGL项目](https://github.com/Petal-Gaming-Services/UnityToQuickGame/blob/main/doc/第二步-发布WebGL项目.md)。
 2. 使用[快游戏开发者工具](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-developer-tool-0000002351933781)导入此项目。
 3. 在工具主界面的顶部菜单栏选择"构建 > Unity游戏转换快游戏"，填写信息完成转换。
-4. 将游戏多媒体JS SDK中的GMMEForMiniGames.js放在快游戏项目的根目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Y0TC22eARlOc3viZLLviTg/zh-cn_image_0000002405717365.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D14ED95B3B522682DE9EB903BA6B68D0160BDFE573F9C738E738D97C7E227A4)
+4. 将游戏多媒体JS SDK中的GMMEForMiniGames.js放在快游戏项目的根目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Y0TC22eARlOc3viZLLviTg/zh-cn_image_0000002405717365.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D25135FD739177979D17C159474AB2F4C167328E65FAAD80311C8C94F92B6D)
 
 5. 在项目的game.js文件头部新增如下代码。
 

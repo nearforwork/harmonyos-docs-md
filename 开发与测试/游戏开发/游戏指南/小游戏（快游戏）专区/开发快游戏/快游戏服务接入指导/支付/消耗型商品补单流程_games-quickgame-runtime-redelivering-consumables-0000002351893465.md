@@ -8,7 +8,7 @@
 
 补单机制的详细流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1nr1t5QnQz2mKqgaDBdyDA/zh-cn_image_0000002366004248.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=606EBB0135228E521E156720B501FDACF98A26412A39F09CFB532F3B939A968E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1nr1t5QnQz2mKqgaDBdyDA/zh-cn_image_0000002366004248.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F275E0493EF5CF4CF9C4AA3091CF47CD7C0547DFF1124C58CAF277CD481F3006)
 
 1. 调用[qg.obtainOwnedPurchases](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-payment-0000002399676809#section3284913305)查询用户已购未发货的商品信息。
 2. 构建请求参数[ownedPurchasesReq](https://developer.huawei.com/consumer/cn/doc/games-references/games-api-quickgame-runtime-payment-0000002399676809#ZH-CN_TOPIC_0000002399676809__zh-cn_topic_0000001453629405_p15827154893318)并指定**priceType**为0。

@@ -198,7 +198,7 @@ struct KeyboardAvoidExample1 {
 
 * 变更后：XComponent组件上使用renderFit接口后，可以正确显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4pr3V6yMQNSs4aIPDHQ4zg/zh-cn_image_0000002295394565.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E014350FB0F75C0D5645D81B9229C422EBDE31843182FE23F8E2335D06A9D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/4pr3V6yMQNSs4aIPDHQ4zg/zh-cn_image_0000002295394565.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=089652AB36A3868550927C164E7F2578633081AF1706B4A7AA639B18DA50ED52)
 
 **起始API Level**
 
@@ -245,7 +245,7 @@ struct enableAnalyzer {
 
 在白名单的内置组件属性与自定义组件重名时，编译拦截报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/geUk1P2mQfetxWVMyCPeow/zh-cn_image_0000002260714460.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=011A23B3184DDB97BF3A518CB531DB8DB0080D6B4B3453FC055A7E9021B3A2F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/geUk1P2mQfetxWVMyCPeow/zh-cn_image_0000002260714460.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7A1C25ED56B93E6EE170003063290940F8E2ABF67C98C5231CA2DD72A8EB687)
 
 **起始API Level**
 
@@ -328,7 +328,7 @@ CanvasRenderingContext2D绘制路径时，若存在方法的number类型参数�
 
 |示例|变更前|变更后|
 |:------------------------------------------------------------------------------------------|:----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|context.moveTo(100, 100) context.lineTo(NaN, 100) context.lineTo(200, 200) context.stroke()|无绘制内容|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Z0ibxUbHTUGyU3wxK9hD1Q/zh-cn_image_0000002260817538.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAB599F586CC016BB869EB47A663C87239235F750DA7EB7EC9F1EAE93B10C3B)|
+|context.moveTo(100, 100) context.lineTo(NaN, 100) context.lineTo(200, 200) context.stroke()|无绘制内容|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Z0ibxUbHTUGyU3wxK9hD1Q/zh-cn_image_0000002260817538.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=36695D2ACA131FC9E2BFC1B056C9C048D8A65A4C2AB8641477A655B966B71DE2)|
 
 **起始API Level**
 
@@ -366,8 +366,8 @@ Path2D
 
 |  |变更前|变更后|
 |:---------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|第2至第5个参数以vp为单位传入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cQ8qgGTbQie5BbRTMuokrg/zh-cn_image_0000002295507621.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=95CB66B879DA5998E46FDF7E7CF41EF6DBFE16CA91E22220B9BA1D64D816F498)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/XZh40lKRQcOR3VuZOpXjJA/zh-cn_image_0000002295394569.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F85DD3AE63984843D2E5827420542BE836E226365D77B82C961EFF4FEC32C54)|
-|第2至第5个参数以px为单位传入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oA7vYlAoTI2kJrcvw6vCVw/zh-cn_image_0000002260714464.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=138538341B74C8AB7A1ACCB4F1555D94FC690E753E15B45DCEF9501EFCF4D01D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/sz65165fRSewWs7BoBkOIA/zh-cn_image_0000002260817542.jpeg?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=8724A665E675E5D0B024C854072B71E257FBAB152EA2BB955EBF14BE0581329A)|
+|第2至第5个参数以vp为单位传入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/cQ8qgGTbQie5BbRTMuokrg/zh-cn_image_0000002295507621.jpeg?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=4275A3772A5BBD1B51C74C751BAD75E3E476E381CE0E640F1FA006974B510F1C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/XZh40lKRQcOR3VuZOpXjJA/zh-cn_image_0000002295394569.jpeg?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=7197C1518FB4788548EF03BB1B6BB9F04F91C813FBC5D0087842E80D95909ABD)|
+|第2至第5个参数以px为单位传入|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/oA7vYlAoTI2kJrcvw6vCVw/zh-cn_image_0000002260714464.jpeg?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=618B9938838C594C400DEA7CF2B1076B9A553B53EC1336BDE5BA37F288E35D11)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/sz65165fRSewWs7BoBkOIA/zh-cn_image_0000002260817542.jpeg?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F553C62E9DAFE366451BB81A4B2DD55563B6CD67848A7626C931AFF90E632C)|
 
 **起始API Level**
 
@@ -435,7 +435,7 @@ blendMode离屏模式与不透明度属性（opacity）同时使用时，组件�
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cWDH_vGMQUqmTywAcksF-g/zh-cn_image_0000002295507625.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D07B5678DAD0EC002762B25B8C9F267FB8743ABF87481B2779A174AF63DAC2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/t7VSme8gSsO74NjwUZ6KzA/zh-cn_image_0000002295394573.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12F7492D272F91817C3D34583A64A7186B2764FD1A0DC7CC574F1D585D2AFDF)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cWDH_vGMQUqmTywAcksF-g/zh-cn_image_0000002295507625.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=04FE21CEC68B99897EAE56544C31DEFAC01DCBBD865B351BC344AE5B5EA563C5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/t7VSme8gSsO74NjwUZ6KzA/zh-cn_image_0000002295394573.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1591A36E9F1F1BE0DEB5973479AF1414931A4616BB3A0C9327CBD874C45960)|
 
 **起始API Level**
 
@@ -556,8 +556,8 @@ struct Index {
 
 |混合类型|变更前|变更后|
 |:-------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|BlendMode.XOR|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/TFSzhMbPRfauUGWuplevmg/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF2A5C45A7F692E53F929A6BD76E3C6462D43DC8B2E057F147250F25C4BB657)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/L84vl1h8RLy9UM-GxEAtBQ/zh-cn_image_0000002260817546.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F454655497F97EC5139EE74A9EA4C7D09CAB4CE366B77C7EA0F4896BE37A0F9)|
-|BlendMode.NONE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/6L25ZDYLQD2LLLocz8CC8w/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=59835AAC5731A1CA05F050A8B26A141D036A226CA5768EF76069EF4923930C89)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/W1OqKPX0RjiTrcICAK-ARg/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261209T015631Z&HW-CC-Expire=31536000000&HW-CC-Sign=B802CE3E2574CBCB5DC2648633DAF569C65619838294BED368B4EDB690F37561)|
+|BlendMode.XOR|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/TFSzhMbPRfauUGWuplevmg/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E5E67D78C2CF88D345C08152DF25008DB217F3B6516C4A88D98AAC8E282C0E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/L84vl1h8RLy9UM-GxEAtBQ/zh-cn_image_0000002260817546.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB293398BCE4AC62B445BA3528213492BFC243294282B24880F43CBBAFA4E44E)|
+|BlendMode.NONE|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/6L25ZDYLQD2LLLocz8CC8w/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C78704883D846D3B1140410194737124CB8F473412878261BB2A8E3837F9FFA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/W1OqKPX0RjiTrcICAK-ARg/zh-cn_image_0000002260714468.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=0430F5E542E9CC93A74E0A1C6EF52C36017BB02106F698DAEAB0F3FD2F460C0A)|
 
 应用若需保持变更前行为，XComponent组件上的blendMode接口使用BlendMode.None入参即可。
 

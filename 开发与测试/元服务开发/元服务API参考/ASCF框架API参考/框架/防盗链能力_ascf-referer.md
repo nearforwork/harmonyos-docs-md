@@ -27,7 +27,7 @@ ASCF元服务的referer值为：https://hoas.huawei.com/{appId}/ 。
 
 5. 在防盗链配置模块，单击"编辑"，系统弹出"配置防盗链"对话框。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fvxdbrfORT2zmFYXqw4ekw/zh-cn_image_0000002807143290.png?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7FAF3747C2FF32154448662C7E9D06C3A48A08331B12DD134C86C43E41CB74E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/OEzvnXuLTmaYopW6XPX0oA/zh-cn_image_0000002811165690.png?HW-CC-KV=V1&HW-CC-Date=20261221T030430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB0590206715C03DE5E2990D0D8AB721FC7B6A2D45EFA7A3670971DB77558E4E)
    * 打开"状态"开关按钮，开启该配置项。
    * 选择"类型"，选择referer白名单，根据业务需要配置referer相关参数。
    * 填写"规则"，填入ASCF元服务referer：https://hoas.huawei.com。

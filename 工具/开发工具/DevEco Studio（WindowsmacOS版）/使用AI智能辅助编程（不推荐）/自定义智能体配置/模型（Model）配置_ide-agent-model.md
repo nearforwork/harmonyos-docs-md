@@ -10,11 +10,11 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
 
 ## 操作步骤
 
-1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fsHlmz2_QKiztCN2WxkFeg/zh-cn_image_0000002792863202.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E001A0A0F9B5E3BDFF7DE03197009DD7DB79D212F048AF6683A6CB33D658811 "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/z39FKxYsSG-_gi7TRWyrjQ/zh-cn_image_0000002792863214.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=7079B93D88629962C58B591BA2F9D12ED2F7B5C7D47F31A34BDFF395D797E268)按钮，选择**Model**，进入配置页面。
+1. 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/fAWCTBNcT1qMGJ7QE5wX0g/zh-cn_image_0000002810591150.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6B923646C92BF80A349F589745B7433F6367CAB154B9EDA8C9CD0D9663B62F9 "单击放大")按钮，或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Zv-iEaAvQaWNl-sZ5bVqoQ/zh-cn_image_0000002838711079.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=827FF069D0C4AB91061C3B434F0EDDC1843D4D459E87796C03A58C6C0C5F923E)按钮，选择**Model**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Pu4nuLgBTdWo07z1fUgqng/zh-cn_image_0000002792863208.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABB56AA488063661DD29C80A81E509B2C749BC54541EE3C08B5D0B50FDB4E28 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/kElzzhqeS26UMBIdFwIGVQ/zh-cn_image_0000002838711087.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=AABC5DAC50D2E331FBE13D7CEE122E19E0738BF2E4EB2FE6DCD288F9FF53ADEC "单击放大")
 
-2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/C6iPY89XQXO_xkDWKix_XA/zh-cn_image_0000002821743123.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=F810E60F1864D15A756FABC172243C5F2B74DF49B2362C4A05374A7FD5044877 "单击放大")按钮添加模型，当前支持通过Service Provider（服务提供商）和URL两种方式添加，推荐使用Service Provider方式。
+2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/D1-hJwd6RlmBSgUZ1OfQ2g/zh-cn_image_0000002810591154.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B9FAEB709EF5F66D3BFFF74BACF76C219798B04B6152CB673B4B8CE6392FD2 "单击放大")按钮添加模型，当前支持通过Service Provider（服务提供商）和URL两种方式添加，推荐使用Service Provider方式。
 
    * 通过服务提供商添加。CodeGenie已预置主流模型服务商的配置信息，填写API Key即可快速接入。
 
@@ -24,7 +24,7 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
      * **API Key**：模型的访问密钥，在提供商网站申请。
      * **Model**：模型的标识。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Ya7XRsDhSjOvkcaM4svQmA/zh-cn_image_0000002821743115.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=348B33B0F1C95C17EDDBE7DEEA6241B9B20ACDAAE864F95503F0A4CF09A46AC6 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/8z4Li0EoQA6SEz3nYZ6eGw/zh-cn_image_0000002810591158.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E1539A23AD969CB216746D062DE906304E9E5B3EB783978E6889A83320E42F "单击放大")
 
      不同Service Provider的API Key和支持的模型如下：
 
@@ -46,14 +46,14 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
      * **API Key**：模型的访问密钥，在提供商网站申请。
      * **Model**：模型的标识。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/uRdOCz7aQ1G-V3NmIagiLw/zh-cn_image_0000002792863206.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C361798B6EF33085F6CA5285A40986874B3A99BA1517049EEE7E8A17C7973A "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7e3-hi3NRga2c98BXZ9icg/zh-cn_image_0000002810431164.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=345D74EB11BD837009B9FEA164A8FBF09C295222CDB8D9853FAD017A41A1A53A "单击放大")
      > 说明
      >
      > 配置说明、URL配置示例等内容请参考[通过URL添加模型](#section1684210554158)。
 
 3. 在**All Models**下展示所有添加成功的模型，Built-in Models为内置模型，Custom Models为三方模型（自定义模型）。将鼠标悬浮在三方模型上会显示两个操作按钮：编辑、删除，方便开发者管理三方模型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Vy8DrWJxT2ufoGNkFQW7pw/zh-cn_image_0000002821743117.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2ED732B9902991A25CA5C8FC2317C071D2CDE2D0BA5746CD3F99BBE5D880E33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/n7jMNy3OTxKOV9i0eiuykA/zh-cn_image_0000002810591156.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA884E9E5CC58433D8E9675490212EFE6DCD61AFED081E21FB4BB3BF50EC435)
 
 ## 附录
 
@@ -75,8 +75,8 @@ CodeGenie支持通过Gemini-API和OpenAI-API协议接入第三方模型，为自
 
 **配置示例**
 
-* 添加本地Ollama部署的模型 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/cOvf9TPbQk6zXeQ2WTwJvQ/zh-cn_image_0000002792863210.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=111A712C2EC7CF5B3DEC3E3EFC6486C938845E03303F96DBC10C7981BF51DFCA)
+* 添加本地Ollama部署的模型 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MY3X0JcfQYKYHV6wS0icWg/zh-cn_image_0000002838711085.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64811136BAE4BF464115597C1594E12E1E7CAAE2939A670964CDCB95C51F3B9)
 
 
-* 添加DeepSeek模型（OpenAI协议） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/UuP8WyIHQ7mP267wP5WBLQ/zh-cn_image_0000002821743121.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=48BB6E32DE351ABA88B58B939F8E806033B66DB25D6016CB4CF1637E78D009BF)
+* 添加DeepSeek模型（OpenAI协议） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/j7npok-YSPa3CUUDbf-pNw/zh-cn_image_0000002838711081.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5073AF4D215178F7AF7AC123E10F181C700FF2435227B59ED005DF0B8E0BF3B)
 

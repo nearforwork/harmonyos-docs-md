@@ -1,5 +1,25 @@
 # ASCF运行时
 
+## 2.0.7
+
+**发布日期**：2026/12/11
+
+**该版本新增和增强特性如下所示：**
+
+新增keyboard-accessory组件能力。
+
+新增支持Car设备。
+
+**对其他组件的依赖关系：**
+
+|组件|最低版本号|发布时间|
+|:----------------------|:--------|:---------|
+|ASCF Plugin|1.0.4.300|2025/07/18|
+|ASCF Toolkit|1.0.18|2026/09/30|
+|HarmonyOS 6.1.0 Release|6.1.0.830|2026/04/20|
+
+**开源软件声明：** [ASCF Open Source Software Notice.docx](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyManage/011/111/111/0000000000011111111.20260310142400.71927638780298033959454046508349:50001231000000:2800:49CECEB6E175DFDBF3C5AE2BE829E0AEFFF1002E00083BEFBF6849899AB9B3FB.zip?needInitFileName=true)
+
 ## 2.0.6
 
 **发布日期**：2026/11/12

@@ -93,5 +93,5 @@ ohpm unpublish demo@1.0.0 -f
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/L3bSmuV6TmWb-EhVME3H6A/zh-cn_image_0000002793023772.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D905A4A37A26662241C5ACDE3A09779E7894733C2771D07B5E5742F021970B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PYmPtT0qSVGAUR95spBpag/zh-cn_image_0000002838591821.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C3071B3EDBDCA0701F8FFBB0428A9D1073FB85E0ABAD6D644C53ABD9A2BEF22 "单击放大")
 

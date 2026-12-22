@@ -39,7 +39,7 @@ ohpm root
 
 项目结构为：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/J_Nlja9DR8KSEdCxl2ieQQ/zh-cn_image_0000002793022500.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F152839BFEB8FA888CF4A6434B9729F90EEE070DF767FC1752B5B88F09CF6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/LnUaqAUhQZitifMZNORPPA/zh-cn_image_0000002838711871.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F48E06DCFE649755C0F11B16BA0949A57FB4DF6C0ECF268259F23E08A97F4EF)
 
 在entry模块的src目录下执行：
 
@@ -49,5 +49,5 @@ ohpm root
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/3sFtzn_RQpe7tgl_rAiMHQ/zh-cn_image_0000002792862528.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F51FE641C3A402FD5B829002D2F3AD2DFDAE445AA556C72A35ED95552FA06FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/I5TJQyUoTRuWx88hmvgWbA/zh-cn_image_0000002838591857.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA1D8F1620D50A8A4E487378C55D72A026D270C02596716928242C4A1BDA345F)
 

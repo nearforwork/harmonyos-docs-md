@@ -22,15 +22,15 @@ API version 12及以后，TOP_MOST模式弹出的Toast的层级发生改变，�
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/UogC6LHBQmaxU6jnvnLG-Q/zh-cn_image_0000002087445937.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3466D9D9915E109DBD083CB55796709EE230A2CE09A10E68AC550A1A1384C300)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AzlZdhWERq2Lu2KlywZryA/zh-cn_image_0000002051328526.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8F688974292AC37BB20B11C5716C0BBE39C745FEF4A5A5F126E0B6F5D01E87)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/UogC6LHBQmaxU6jnvnLG-Q/zh-cn_image_0000002087445937.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C85108CEAB9D34A957681857602B0F388455B130930FE57F76FE296F58B2E63)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/AzlZdhWERq2Lu2KlywZryA/zh-cn_image_0000002051328526.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5083FEBEA43EB258590C3BCC1F23865ED887E3F38BCEF2A47189ACF49012A2C)|
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/5sgcc8LuQHG6TS-QMGgsew/zh-cn_image_0000002087327329.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F168D218FA12C8AEB4CEB660500A5CBBCDD917D6AAE5D81552ECE943F3EBD1E7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/d400vazjRwqT9dND1uOZyg/zh-cn_image_0000002051486834.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A870CD77F8C69FC3241C143D2921AB6D6E211ABB2A637F06002D04E28EFCD7D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/5sgcc8LuQHG6TS-QMGgsew/zh-cn_image_0000002087327329.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=55699A464A2B7F272731F025DB6D169E64B2BB440BA339EF40191C818EED0D53)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/d400vazjRwqT9dND1uOZyg/zh-cn_image_0000002051486834.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CABFEBA2D37BA5DDC8CAB62C794084084D5634FC3EC8C339FBE0F50AA957E2)|
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/bGkBCaOMQt6f9cx-Xts9gA/zh-cn_image_0000002087445941.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=1696854623EE4EE7D43F7312EE117479AB5DD38CFF111A93B1EF89B3CFCDD3D2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/XrA0syl0TiSW9RlpiZRZag/zh-cn_image_0000002051328530.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D4484907CDD0F22B48D68824E4AC0C663C7B3B17CEF2A92CE3FA2376DC0C8D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/bGkBCaOMQt6f9cx-Xts9gA/zh-cn_image_0000002087445941.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2F6EA64A47547BE8286A05645AF115BA6E7D0B414D71B8A2B9EA39DF1A633D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/XrA0syl0TiSW9RlpiZRZag/zh-cn_image_0000002051328530.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C2DF25D6114E26CC36C97975D0EA704149D521D8A725CA6C1EF55C829C4E14)|
 
 **起始API Level**
 
@@ -82,13 +82,13 @@ showToast接口
 
 图中的分享框就是一个模态UIExtension，该组件弹出后，带有"Sub Window"字样的子窗不会被隐藏，并且盖在分享框的上面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/BdU69R4SSWeHr94z7g2L2Q/zh-cn_image_0000002078063544.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8D0B7D8F0A425B378CC27034014901B8CEC3F571DF8EC8B3345244BC3E40AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/BdU69R4SSWeHr94z7g2L2Q/zh-cn_image_0000002078063544.gif?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3DBBDEE570BD0C61DE0D49B35BDDA114552FF5993AE64B5F4512B10C140CF7 "点击放大")
 
 **变更后**：
 
 图中的分享框就是一个模态UIExtension，该组件弹出后，带有"Sub Window"字样的子窗被隐藏，关闭分享框后这个子窗重新展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/pfzjUYPLQqCT5D0IdxpN3w/zh-cn_image_0000002113588317.gif?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCAA442A40EE21DDCB6CC5D7FC63B463A66A812C09CEF6348A4DDE554600408 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/pfzjUYPLQqCT5D0IdxpN3w/zh-cn_image_0000002113588317.gif?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5458262AB709118B70344992635FAB4E218778F97E764BF5A0D9DB6AE94B64C "点击放大")
 
 **起始API Level**
 
@@ -133,7 +133,7 @@ showToast接口
 
 安全控件设置offset属性后被父组件裁剪不能完整显示时，安全控件仍可响应点击授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/31NeSj-qT7KqklpiB2G_vg/zh-cn_image_0000002087445945.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=764800B85F655A67C0498A8C42F1D6C0D1E6CA452F7D8B9EDFC9D72D3291DE88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/31NeSj-qT7KqklpiB2G_vg/zh-cn_image_0000002087445945.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D35810D8D436F1E5B46E68DA9DD21E1F79DE416804B7BA860145296E7AB29C)
 
 变更后：
 
@@ -159,5 +159,5 @@ showToast接口
 
 安全控件设置offset属性后被父组件裁剪不能完整显示时，可通过调整offset({x: value, y: value})中x或y值，使得安全控件完整显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YMJRrje5Rqi0YPbDev6SiQ/zh-cn_image_0000002051328534.png?HW-CC-KV=V1&HW-CC-Date=20261209T015637Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DA8720E501F4486CCC2CD57FC55253E68D8EA2A53AC4AFB3F47ED092EC43AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YMJRrje5Rqi0YPbDev6SiQ/zh-cn_image_0000002051328534.png?HW-CC-KV=V1&HW-CC-Date=20261222T091034Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A63E46A90466267780C26200047A7D153D0F1DC013A9D58C2CB1749EC7CFEBD)
 

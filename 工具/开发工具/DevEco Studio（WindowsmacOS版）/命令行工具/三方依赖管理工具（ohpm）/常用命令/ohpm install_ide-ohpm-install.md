@@ -254,7 +254,7 @@ ohpm install @ohos/lottie
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/d5N9pKjKTGCnaWsCobXO-g/zh-cn_image_0000002821743865.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA25F43A8389816584736E65088C74ECDC34A57158AD6DFA91806CB7D7952E4A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/zqzH6vlCR1u_gohV4dToWQ/zh-cn_image_0000002810432260.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=410594F12F48CCE35E851838B5F3F98A1F6AC3C9D6B3314765C5B97BC88BFC3B "单击放大")
 
 ## oh_modules
 

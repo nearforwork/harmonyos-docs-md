@@ -16,7 +16,7 @@
 
 2. 在**New Project Module** 界面中，选择需要创建的模板，单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/lPbszi66TpuEsVWumL_SaA/zh-cn_image_0000002821822983.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5813E96154DE1CE9B6A1B10F8FED5CB028FB29B14E93BB390C06FF7B6CC43D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/_2mnydL0Q82iisGuvQ-KaQ/zh-cn_image_0000002810431628.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6B0647255340DB03A52F6B67FDFDA965177C2901F27227026E2C82810B72E13)
 
 3. 在模块配置页面，设置新增模块的基本信息，然后单击**Next**。
 
@@ -28,7 +28,7 @@
    * **Enable native**：仅Library模板存在，将创建一个可以调用C/C++的共享包。
    * **C++ Standard：**C++标准库，取值包括：Toolchain Default、C++11、C++14。从DevEco Studio 6.0.1 Beta1开始支持。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/vfeKhZDCQpatQNexSMo71Q/zh-cn_image_0000002792863068.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C297B28FBDA21E6C5BD742CEA6E7B49C37F5DA17C82ACA19DB770A45648752)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/MFOxupTFQTOltVIK1csdQQ/zh-cn_image_0000002838711551.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B594003A68E525FBEA480CE1D7B221D19DA483BA190DFB7096AE333371F6D6)
 
 4. 若该模块的模板类型为Ability，还需要设置新增Ability的**Ability name** 和****E** **xported**** 参数，**E** **xported**参数表示该Ability是否可以被其它应用/元服务所调用（FA模型下为Visible参数)。
 

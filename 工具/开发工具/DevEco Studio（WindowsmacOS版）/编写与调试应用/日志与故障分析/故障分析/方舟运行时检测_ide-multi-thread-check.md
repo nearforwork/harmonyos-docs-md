@@ -2,7 +2,7 @@
 
 ## 方舟多线程检测
 
-在JS运行时环境中，多线程的安全问题是一个重要的考虑因素。由于JavaScript主线程是单线程的，在主线程中创建的JS对象（尤其是DOM相关对象）只能在主线程上进行操作。如果违反了这一规则，就会导致多线程安全问题。针对该场景，DevEco Studio集成多线程检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。关于多线程检测的原理请参考[原理介绍](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ark-runtime-detection#section18515155816101)。
+在JS运行时环境中，多线程的安全问题是一个重要的考虑因素。由于JavaScript主线程是单线程的，在主线程中创建的JS对象（尤其是DOM相关对象）只能在主线程上进行操作。如果违反了这一规则，就会导致多线程安全问题。针对该场景，DevEco Studio集成多线程检测能力，并通过FaultLog展示错误的堆栈详情及导致错误的代码行。关于多线程检测的原理请参考[原理介绍](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection#原理介绍)。
 
 开启多线程检测会有较大性能损耗，请开发者按需开启。
 
@@ -14,7 +14,7 @@
 
   点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/0QcJOnpHSwmgKhCrTKk29w/zh-cn_image_0000002821743875.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5454AEC4A2C09B4C126BD42AE393C1ED02D0543F71FFB8B21E3118F7634A249)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/D06gqc6RTZiWf2fSZY8Cgg/zh-cn_image_0000002838712099.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED73D6985DF4C3D170C18048F0EBB937CE1D3C647F35FFE54C1E27DB2BCE95FB)
 
 
 * **方式二**
@@ -36,7 +36,7 @@
 
    如果是通过方式三调用setMultithreadingDetectionEnabled接口开启，发生多线程安全问题时，该接口支持应用崩溃和不崩溃两种场景。若设置为崩溃，则应用退出并生成cppcrash日志；若设置为不崩溃，应用不会退出，同时生成arktsenvsan日志，此时应用可通过[hiAppEvent订阅地址越界事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-address-sanitizer-events-arkts)来感知多线程安全问题，并生成hilog日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/tfrYEcUvQOKDDzwBQ4sMsA/zh-cn_image_0000002821823883.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57B2678C775E48BB6FF06E578735F48D35B34607E84690EC49846F67F859FD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VYkTBkCpT8SSwnLE1qdICw/zh-cn_image_0000002810592168.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE3F0ED7D1B4F74C4CD182882947A80A482A5BB81925DE6AE08A233DE401AA27)
 
 ## 方舟native模块加载异常信息增强
 
@@ -48,7 +48,7 @@
 
 * 方式一 点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Enhanced Error Info**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/y6IQYTkYRdKFGk-WEYJvUA/zh-cn_image_0000002821743873.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=9331B91DD21E613FED06C9B916EE7B5E572E659D0664C80AA9A8ED6594F89535)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/sB-sGjLIQNariaDaIDPhaA/zh-cn_image_0000002838592083.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A8AC28C26D25EB1C01675ED7C8C47943E8FE874FF7FD9CD0FE7921E7009BA5)
 
 
 * 方式二 通过命令行开启。
@@ -62,5 +62,5 @@
 1. 运行或调试当前应用。
 2. 当程序出现因native模块加载导致的报错信息时，会显示更详细准确的错误信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0nrACYI_T6KAMgqVaQd0Pw/zh-cn_image_0000002792863970.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF2F6CE5C6B8D76D96D86EA2098C7023A8CFBB3952EE76B78210E1CD05AE355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2UwABIgtQH2IICl41u-Iog/zh-cn_image_0000002810432168.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C68AE6E941B699116CA2399054D3C894577B8453BAA64640E7B5F5EA03C3429)
 

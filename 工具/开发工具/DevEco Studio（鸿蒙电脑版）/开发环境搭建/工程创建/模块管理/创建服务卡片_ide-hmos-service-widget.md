@@ -26,7 +26,7 @@
    **Static** **Widget** ：静态服务卡片。**form_config.json** 文件中**isDynamic**参数配置为"false"。静态卡片内存占用较小，有助实现整机内存优化，可实现静态信息展示、刷新和点击跳转。
 2. 选择卡片模板，单击**确认** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/R15kSXH3RF2OEEbu_1kw4A/zh-cn_image_0000002838366857.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9DFCC8EAC7ECF3FBE7768494EDB80E34224CE31A51FF5DC1958BD9B22C62F7 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/dbhpUOBfSJinEDTs4peJfw/zh-cn_image_0000002838366857.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDEB6ED6AB8123F91FA879ABDE77759CE26DA097E72EA7F1E55F710FA6AA0E3 "单击放大")
 3. 在界面中配置卡片的基本信息，包括：
    * **服务卡片名**：卡片的名称，在同一个应用中，卡片名称不能重复，且只能包含大小写字母、数字和下划线。
    * **显示名**：卡片预览面板上显示的卡片名称。
@@ -37,7 +37,7 @@
    * **Ability名称：**选择一个挂靠服务卡片的Form Ability，或者创建一个新的Form Ability。
    * **模块名：**卡片所属的模块。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qZBL8hOdTdiygXml6741AA/zh-cn_image_0000002810166936.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DD07676050FAF188E4CAA9A1EA039014636EA8045B2BB66CE8231798427CAAD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/fGjhdaZxRhSQZ8nvwqlbXw/zh-cn_image_0000002810166936.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F8200D5A81E442822D09F786A3EADB365D8A8DB966A3BEF95C61A54130D5C43 "单击放大")
 4. 单击**确认** 完成卡片的创建。创建完成后，工具会自动创建出服务卡片的布局文件，并在form_config.json文件中写入服务卡片的属性字段，关于各字段的说明请参考[配置文件说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget-configuration)。
 5. 卡片创建完成后，请根据开发指导，完成服务卡片的开发，详情请参考[服务卡片开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-widget)。
 

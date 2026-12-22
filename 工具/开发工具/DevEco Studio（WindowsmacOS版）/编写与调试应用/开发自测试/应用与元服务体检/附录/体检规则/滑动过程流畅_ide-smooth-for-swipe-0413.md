@@ -13,15 +13,15 @@
 
   H:WEB_LIST_FLING
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/3YIuc-giRfGbjcLyChLT_A/zh-cn_image_0000002793022476.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB31AC9C840415348A79AB419F5EF76CD70A78F190F5200B9F0839D72F123E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/6enqhTwOS5Ot5TE6Faw5lg/zh-cn_image_0000002838711633.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4ABF708ADD2D027DBAEB37D4CB41A97C03236477736BFFCFAA31F47F12B2527)
 
 * 查找滑动泳道：H:APP_LIST_FLING，如果是web页面，找H:WEB_LIST_FLING。
-* 刷新率：查找关键词H:RSHardwareThread::CommitAndReleaseLayers rate，如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/hXTLIJ3PQ9Wg5LriKzqxcA/zh-cn_image_0000002821742425.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C8B464CD0E69406C93691B542EFB45D3680BF24EC94D7FE3FA95A3337F650B)
+* 刷新率：查找关键词H:RSHardwareThread::CommitAndReleaseLayers rate，如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/d8anSn4pQSWoJTGiUwY2Ow/zh-cn_image_0000002810431706.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=162C4B62654297A903DE6CE1BC9538A9778461CF0100F0D048615D3B1D5F8D72)
 
 * 每帧标准时长(ms)：1000ms/刷新率。 总时长(s)：在以上泳道时间范围内，总时长 =【最后一个"H:Waiting for Present Fence xxxx" 时间（如图标记2）】 - 【第一个"H:Waiting for Present Fence xxxx" 时间（如图标记1）】。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/I8hvr8HWSB-YXE7HzTer-g/zh-cn_image_0000002821822417.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF888C812274AEE1B1A56E6D52A09D3CE61DFE91747101EE214A6DB3B28A4DF5)
-* 实际每帧时长：【下一个H:Waiting for Present Fence xxxx的起始时间（如图标记2）】 - 【当前H:Waiting for Present Fence xxxx的起始时间（如图标记1）】。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/S5vGpOpZQ-CysTaIb8FBfQ/zh-cn_image_0000002821822419.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=A08FDF2CD8429FC46F03E8F180D911C25F3AB1B8763A98D95C8EF70CE879ACEF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5JXMDK5PRMSHCaon9Lqypg/zh-cn_image_0000002810591702.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4091EEEA994B7D2C46E872411A9E57EAABFE7959ED8C037EC96D1886909EA38)
+* 实际每帧时长：【下一个H:Waiting for Present Fence xxxx的起始时间（如图标记2）】 - 【当前H:Waiting for Present Fence xxxx的起始时间（如图标记1）】。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/GA2hk-RiSOOsoGN9cQ-rrA/zh-cn_image_0000002838711629.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A95CB1316F7536CC06CE5860481F823E844BAB36138C30E8033029342415950)
 
   每帧丢帧时间(ms)：max（【Waiting for Present Fence实际时长(ms)】- 【每帧时长(ms)】 * 1.5 , 0）；即每帧耗时大于标准耗时1.5倍时则判定为丢帧。
 

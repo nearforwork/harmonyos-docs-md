@@ -12,13 +12,13 @@
 >
 > 该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
-1. 选择预置模拟器：在设备选择框中，选择预置的模拟器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/sd7JJkVESf2cs16dbH65Wg/zh-cn_image_0000002821822081.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDF29370D91ACD5E48DA51B9EA4065EC1A6A9E7A2ADBD538C6B551B5E4A70B9)
+1. 选择预置模拟器：在设备选择框中，选择预置的模拟器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gQyBQrTaRei0byr1421hOQ/zh-cn_image_0000002838589713.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=01DA3CF63DFF2000BD7ED386B88CF6132BD7A4D6B1177C23163D6A511180E89A)
 
 2. 下载镜像：首次使用时需要下载模拟器镜像，可通过以下任一方式完成。
-   * 方式一：点击运行按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/6i3khHZjTTKhN_yUtY50Eg/zh-cn_image_0000002792862202.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2771262A252F466BD98496CE842483D6D77B2CC42EDADB097F7DAC6923B787)，根据界面提示下载镜像。
-   * 方式二：点击菜单栏**Tools > Device Manager** >![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/wsO9LrGlTEqf-FCJqZSBhw/zh-cn_image_0000002821742089.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7024F54B7C6CE74D0BFB3FAAB015C372C0EDBD4EFB2F2462865BEDFB0F49A9)下载镜像。
+   * 方式一：点击运行按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KbhsPEddQc-cmK9wk15Y5A/zh-cn_image_0000002838709639.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA89A04FFE29B122D421245E0525F029926DFCA6CB4378BDB921BAC19082B155)，根据界面提示下载镜像。
+   * 方式二：点击菜单栏**Tools > Device Manager** >![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0qnv-di0Qtm9l_l6AqnlxQ/zh-cn_image_0000002838709625.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D3C09945882C35F61B24D42D9A221F458F4B1558DE164F628AE12872E3FD53)下载镜像。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/q3mqzVhNQ16zJj8QAaKEcQ/zh-cn_image_0000002821742125.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F988A485CA87390AFD61C68EAE93DA97E1C802E88FF201FE0BEDEC14ECA0B2 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/HHuilcUqRBW8gCzwge2RTQ/zh-cn_image_0000002838589653.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87E4457A744553001E7E99457B31DF9DD7B946F3E0B41F74C91D0587E7110A5 "单击放大")
 3. 运行使用：镜像下载完成后，点击运行按钮，即可一键完成启动模拟器、编译构建、推包运行操作。
 
 ## 创建新的模拟器
@@ -29,18 +29,18 @@
 
 1. 点击菜单栏的**Tools > Device Manager** ，点击右下角的**Edit** 设置模拟器实例的存储路径**Local Emulator Location**，Mac默认存储在~/.Huawei/Emulator/deployed下，Windows默认存储在C:\Users\xxx\AppData\Local\Huawei\Emulator\deployed下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/aYlV2MGiRyK-7ZwWQ_BnAA/zh-cn_image_0000002792862124.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBCFB162341630B4531F336AC8EF1C48AF96A3E28A5A3FD9FB3387FD98B273FB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/arQJxcb7SVqP3PT1k3Rutw/zh-cn_image_0000002838589631.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6267DA943020FF913BA021384F45C52B9ED843B7C559ABCCDD3B9878C2AE47D "单击放大")
 
 2. 在**Local Emulator** 页签中，单击右下角的**New Emulator**按钮，创建一个模拟器。
 
-   在模拟器配置界面，可以选择一个默认的设备模板，首次使用时需点击设备右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/RLPJ2cfVTpygAmZQ7gLcaQ/zh-cn_image_0000002821742061.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=79011424E839EA36B2A021CDF417D0B3EE880AAEAF794835D7470115A0468FFC)下载模拟器镜像，您也可以在该界面更新或删除不同设备的模拟器镜像。
+   在模拟器配置界面，可以选择一个默认的设备模板，首次使用时需点击设备右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/VrJ-D0NMTJeMv4I_kYJt-A/zh-cn_image_0000002838709711.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB62A7A09A1EA5B8BB731AAB2DEAD8F3C38CCEB73CEFA8D04F236642D2577564)下载模拟器镜像，您也可以在该界面更新或删除不同设备的模拟器镜像。
 
    单击**Edit**可以设置镜像文件的存储路径。macOS默认存储在~/Library/Huawei/Sdk下，Windows默认存储在C:\Users\xxx\AppData\Local\Huawei\Sdk下。
    > 说明
    >
    > 如果配置界面显示异常，例如设备列表为空等，可先关闭DevEco Studio，并进入~/Library/Huawei（Windows路径为C:\Users\xxx\AppData\Local\Huawei）目录，删除DevEcoStudiox.x文件夹（如DevEcoStudio6.0，具体文件夹名称和安装的DevEco Studio版本相关）以清理缓存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/auZtLcITRFqkbn_JPi3UPQ/zh-cn_image_0000002793022168.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5922DCC6D6123FBF5F685A7609C564C44D24C8C6277E69827493D33E325C94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/i2mlLkiVRCyqbXD2V3rLHg/zh-cn_image_0000002810589740.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA5CC4EAFB9EEF09E16B47A87DBD741868C850F148D9C6FDBBFDEEEEAD17B06)
 
 3. 单击**Next**，设置设备相关的参数。
 
@@ -59,22 +59,22 @@
 
    确认所有参数后，点击**Finish**创建模拟器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/jqzkCYgoS56qh1rx1BhlAA/zh-cn_image_0000002821742101.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64BBF79A24DAD13DA9EF86BF1260D9BFD5E56F02C221226ADFD66298A7BBB1D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DW2iJ3KhRTie9qxWErtNbA/zh-cn_image_0000002838589617.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45F8D7D7851DE2B776CB876771424E80AEA37860079F7114B888097D25DDF02)
 
 4. 启动模拟器，有两种方式。
 
-   * 从DevEco Studio 6.1.0 Beta2版本开始，创建后的模拟器会展示在设备列表中（最多10个），选择模拟器后，点击运行按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/55KI6wC1T9eSqGMlOLZiEA/zh-cn_image_0000002792862214.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A0ED1345C8B9FC37EB2E4C7AB1E3B2BA06C37FC9806BF5DFDEA64C4ED23B7A)，即可一键完成启动模拟器、编译构建、推包运行操作。
+   * 从DevEco Studio 6.1.0 Beta2版本开始，创建后的模拟器会展示在设备列表中（最多10个），选择模拟器后，点击运行按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/tTUzRqWDTdqcnGdGDBXwVQ/zh-cn_image_0000002810589776.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CEE16C00E3AEE1D0F1E1A9C10985886E01529A8069F30C210385507402E7BD)，即可一键完成启动模拟器、编译构建、推包运行操作。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/jPkKSutKRu-zCtOUNduLXA/zh-cn_image_0000002821822069.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E37011470613720F7C317F5DF795B46A482AB8E7F03DB574F5D24B7E306000F4)
-   * 在设备管理器页面，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/3v3y1VN2TgSS-djYVLSkxQ/zh-cn_image_0000002792862092.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8AA48870984BCE9DB7DB2EE10DF33E34F0E7DE4FD57D34F56A3750AED16352)启动模拟器。
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/OWcL2VkvT2uKXmJvsKZnGQ/zh-cn_image_0000002838709693.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=9937B5E92E10ECB8E7A0DDD1E5A192A360C2E29A63184313C1D2A0F1D0621325)
+   * 在设备管理器页面，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/tjLB4X_2R-6vKIdcE-5EmA/zh-cn_image_0000002810429792.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=87CFE2AB40EA49430F02D6CBF6AB649E2EB5C5F0AA307A3A1A83364F33E8F845)启动模拟器。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/549vaMn9ReCCv40ovbIwjw/zh-cn_image_0000002793022156.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61D8699FDF2F7C3DBEC7DEEC180D85E29B9683FF470D643435095EC24F9B943 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/nDV3MUH9QueEdREVM2zxSQ/zh-cn_image_0000002838589639.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C909A97879178309326494C23AA904D79630E9E1CC96761DB40F6561EE18643 "单击放大")
 
-5. 单击DevEco Studio的**Run > Run '模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/R_-R09hbTjS8P9OtgUNkeQ/zh-cn_image_0000002821742015.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A264BE288C66DBE4F550FDA5268B0E270E3513D4CBDB5B6B0D9330AA64599FD0)。
+5. 单击DevEco Studio的**Run > Run '模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/ZiGubhnFTcOXDsNn8GIUlQ/zh-cn_image_0000002810429748.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CA2449F724A40CDB59C1DAD606E58A222EA55C70E95295C16CA0E4499BEB00C)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/E_T-m1f-Rce-tvIVwfPkYg/zh-cn_image_0000002793022096.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8BD5432D0052EF977731BE380561E07FB2A4D8F134A971431896928DDF9510)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VtF1GLRqQ4udeXh3nZJ13A/zh-cn_image_0000002838589671.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D13D0C41043849CB68C8E6D6DFFB66A09E681CDCA4F983E9B7425282A01DF05)
 
 6. DevEco Studio会启动应用/元服务的编译构建与推包，完成后应用/元服务即可运行在模拟器上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/OsYUrEpFRkWSdLOmlqA8hA/zh-cn_image_0000002793022060.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5689CFCCF36B06E488698F3973C926BB26A755382242AFD505D67ACD855FA39)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XGCYvFaVTjaMGBPObu_70w/zh-cn_image_0000002838589701.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=D67F06FEA9F1FF04A3E73CD1E64FD2DC453783091973A78DFB33383ECAC0EA05)
 

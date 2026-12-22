@@ -1,0 +1,9 @@
+# HarmonyOS中如何使用SSE方式请求大模型流式数据
+
+**Q：HarmonyOS中如何使用SSE方式请求大模型流式数据？要求如下：**
+
+* 使用SSE方式请求。
+* 请求类型为POST类型。
+
+**A：** 可以使用官方提供的[EventSource](https://gitcode.com/openharmony-tpc/openharmony_tpc_samples/tree/master/eventsource)三方库实现。
+

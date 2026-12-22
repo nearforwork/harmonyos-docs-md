@@ -9,7 +9,7 @@
 1. 执行hdc shell。
 2. 执行hidumper --mem <进程pid>命令，获取如图Pss字段。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/bz8hBueBQCW_HH_NRzQgow/zh-cn_image_0000002793022480.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65BD04A45D90475BDF1D1AAF6D635E5AAF1CA140560ED48CF6AFB4D51F52ED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/swhhcMJpTJGcIDr-x6hDpQ/zh-cn_image_0000002810591034.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC727B6507263D6D3D1C6E556A0112CE508F514476C52B2E810137C166DBD494)
 
 ## 计算逻辑
 

@@ -26,12 +26,12 @@
 
   如果您希望将试玩分包投放至激励广告位，您需要先上架您所制作的试玩分包。当您的试玩分包完成上架审核后，您可以前往[鲸鸿动能广告平台](https://ads.huawei.com)创建试玩投放任务。试玩投放任务创建成功后，您所创建的试玩内容将会被投放至激励广告场景。详情可咨询快游戏运营：QQ：2851508950。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/RdB6ZyICRbmfUuIX0uHkNQ/zh-cn_image_0000002399684057.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E58768BC95C59F24C3241315814D4E8C2FC3798186F1D5E19B1B860C8115EC14)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/RdB6ZyICRbmfUuIX0uHkNQ/zh-cn_image_0000002399684057.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C65256B707436E14BDCEFB06A2E25397EBDADAD84033A9941B08D43FA726A7C)
 * 视频流 试玩分包的视频流是将试玩内容嵌入至视频流内，视频流内展示试玩包对应的推广视频，用户点击"点击进入试玩"后进入游戏试玩。
 
   如果您希望将试玩分包投放至视频流，您需要先上架您所制作的试玩分包。当您的试玩分包完成上架审核后，请联系快游戏运营：QQ：2851508950，配置视频流。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/wkFCLT1MQd-8MQCjHKWbgg/zh-cn_image_0000002366164136.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71B321D468E09EE5D2E5F8D3D845405784A9351EA5EDE4BB19433B6A40B64AE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/wkFCLT1MQd-8MQCjHKWbgg/zh-cn_image_0000002366164136.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEB06906440859C931DAFF218C218E1ACAD12A2FE0F9BA3885F8B12ED1581DD7)
 
 ## 开发指导
 

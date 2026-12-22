@@ -32,11 +32,11 @@
    该命令中127.0.0.1:5555为模拟器B的HDC服务端口号，可通过hdc list targets命令查询。
 4. 在模拟器A上，设置客户端连接到10.0.2.2:<localPort>，其中10.0.2.2为模拟器的默认网关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/XLr8ZwIyRcGiGBG13_UE-Q/zh-cn_image_0000002821741939.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B6420A99C7A227B8D10C3F60B174C9BA37070052850286737025F2E26807C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vrYZAWAsRqmrZHCjQxOJLg/zh-cn_image_0000002810429968.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD12249EBAD4318EEC68EE93F8EE0E18AA6EF84CFC72A488928B5D966BBB6F69)
 
 ## 断网模拟
 
 从26.0.0版本开始，模拟器支持断网模拟。启动模拟器后，下拉控制中心，打开飞行模式，即可模拟断网场景，调试应用在断网状态下的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/WvMfwB7PS-a3tRTZ1Q5h4g/zh-cn_image_0000002793021988.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=545E1B9FCCFC9AF14B27E6ADB8A700B5607F67C97966E71A67A63FEC1777A846)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FXgSyB7JS_a5EEtkXrfeDQ/zh-cn_image_0000002810429972.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F6D7693E378300C7CD15B04C1BCD045DBFEBD0A7F89E020AD606C78C5137AB)
 

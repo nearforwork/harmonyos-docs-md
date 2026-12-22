@@ -263,7 +263,7 @@ Animation.matrix(number a, number b, number c, number d, number tx, number ty): 
 
 各参数在matrix3d的4×4变化矩阵中的位置如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/FK5uXX86T4yXRGEJYfCmzQ/zh-cn_image_0000002807143294.png?HW-CC-KV=V1&HW-CC-Date=20261214T074031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D405E58C254D60EA3FDC27FA1496775A4BB43D39EB00D43383ED893816B7A6F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/shWtGxrjQtyVoWl0AGYSeA/zh-cn_image_0000002811165694.png?HW-CC-KV=V1&HW-CC-Date=20261221T030431Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8479B053F7970F0A727C8FAB86DF00B463DA154A92E2CC8DF34CB617F71C32)
 
 |参数|类型|默认值|必填|描述|
 |:-|:-----|:--|:-|:-------------|
@@ -314,7 +314,7 @@ Animation.matrix3d(number a1, number b1, number c1, number d1, number a2, number
 
 各参数在matrix3d的4×4变化矩阵中的位置如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/AH9Nuk75QU6K28W5ccBROw/zh-cn_image_0000002807303228.png?HW-CC-KV=V1&HW-CC-Date=20261214T074031Z&HW-CC-Expire=31536000000&HW-CC-Sign=931F468A08B6042247D74D3838CC91AEFFE8DB58807A1745C1569438A52592C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/PE8_DUewTQavY5xUZ0WwVg/zh-cn_image_0000002839125611.png?HW-CC-KV=V1&HW-CC-Date=20261221T030431Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ED2EFE19A53663E7608AAC3C9C4C538C3C61350BA610B612003973FCB2FF126)
 
 |参数|类型|默认值|必填|描述|
 |:-|:-----|:--|:-|:-------------|

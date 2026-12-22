@@ -17,14 +17,14 @@ HarmonyOS是一款面向万物互联时代的、全新的分布式操作系统�
 
 元服务上线后可在服务中心搜索并长按后，您可在快捷菜单选择不同的功能：
 
-* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=0651A7C7403C1C0260ECD8A091A8D6429C60BDBFFBEF71470508C2F596FBD6F4)
+* 点击"添加到桌面"，可在手机桌面固定展示服务卡片。点击手机桌面的服务卡片可直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/RU6ma0OhQNeNU8x2pNquRw/zh-cn_image_0000002399695429.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB3D620F740FFDCDB0AE19F7F276790ADECCB1A53A5B9E3623F07AA5214CDB0)
 
 
-* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=154F3D81E9E477B6F029EF719EB70F78CBA30CDB1D2FCB39898E7D640A11BEEA)
+* 点击"更多服务卡片"，跳转至服务卡片预览页；在预览页右上角点击"进入服务"直接打开对应的快游戏。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/c22qXJuSSAu4DAr3JXMzfw/zh-cn_image_0000002366175606.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD16907BA8475FC11E25434A4E905C32F5185B9E39EDA65987B7888DEDEB3CD8)
 
 ## 服务卡片资源位
 
 服务卡片可以常驻在手机负一屏、手机桌面、小艺建议等流量阵地，为您的快游戏拉新促活。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=219BAD4297E3C2A91B3CB31737813A42B1219745396F16B695C6627D6B09CD32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/m9GZVGhKSr2RQfmOGBZaCw/zh-cn_image_0000002399815317.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F0F8BF4E626D85F0E0A43CC53AB43A975337A53FFF4AC4CD6DB7EC40F1089CD)
 

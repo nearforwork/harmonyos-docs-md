@@ -2,7 +2,7 @@
 
 为满足用户在飞机/高铁等无网络环境下有游戏可玩的诉求，华为快游戏在花瓣轻游客户端内新增"无网专区"，将无网络环境下可玩的游戏以无网专区合集的方式呈现给游戏用户。如果想要在无网的情况下游玩无网快游戏，需要玩家先选择对应的快游戏缓存，缓存完成后才可在无网的情况下进行游玩。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/R1QlNorzRJ-16Ppedi60cA/zh-cn_image_0000002399803965.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D6B08D66AB4F7BA3B9F1F648239B5B8F284EE8BC5D0138A813B3CABB61850E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/R1QlNorzRJ-16Ppedi60cA/zh-cn_image_0000002399803965.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FB4D2086473E58933B2C3356E01691497AD77055184F3A9646ED700FCE6A33)
 
 ## 注意事项
 

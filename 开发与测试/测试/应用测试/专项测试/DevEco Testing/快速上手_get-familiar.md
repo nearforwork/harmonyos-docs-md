@@ -41,24 +41,24 @@ DevEco Testing是一款专项集成测试工具，提供了多项测试能力。
 
 选择应用时，支持选择测试设备上已安装的应用或者安装新的应用，即在测试设备上安装新的应用包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/CpSyTzYeSQy7PGePVGtYbw/zh-cn_image_0000002633533158.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F7D762EBF2B23D9A95F1763B52644C433F4D96E0D29E53C7083C56D0851488 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/CpSyTzYeSQy7PGePVGtYbw/zh-cn_image_0000002633533158.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=82FEB37A6E11050AC1ACC35CF56E8086E5043DAD6E7992C4B7E43BB772A4ADE8 "点击放大")
 > 注意
 >
 > Q1：HarmonyOS 5.0及以上版本设备已连接，DevEco Testing为什么无法识别设备？
 >
 > A1：请在cmd窗口中执行hdc list targets，确认设备正常连接。正常连接如下：
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/jLjNrHixTBGOt0aE54oiww/zh-cn_image_0000002633533152.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=21EE77C15BB739F8155A0FC9000A0B99F16D5157BDEAE31A5AD6451233A9850E)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/jLjNrHixTBGOt0aE54oiww/zh-cn_image_0000002633533152.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E5230944BD081A21B5A916ACAB3508CDEB0615E12DC8EEE2C33EE53BA81A50)
 >
 > 如返回为空，则表示USB连接没有建立，需排查PC机USB驱动、USB线缆连接、手机是否开启USB调试模式。
 >
 > 若hdc list targets能识别到设备，DevEco Testing未识别到设备，请将DevEco Testing安装路径中的hdc路径配置至PATH环境变量中，即可正常识别。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/b2TVZ7N3Qm6O1WyPS8EZyQ/zh-cn_image_0000002664012281.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=292D9FE6C9B87231663378B01E0DED8B5DA5C90484713EBA620836E114CE6D09 "点击放大")
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/b2TVZ7N3Qm6O1WyPS8EZyQ/zh-cn_image_0000002664012281.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA1DA090863524527CC7780261C6D259A524C9DE2E86DA66BCA96109C8F4FA9 "点击放大")
 
 **测试任务**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hU3sSIMUQ5SkKTOjSJq6GQ/zh-cn_image_0000002664012287.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=692B4D9EF91C6BEB23B6A8D834F7F87655CB6EA7BD975CF5C1C0B71C8B7563CC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hU3sSIMUQ5SkKTOjSJq6GQ/zh-cn_image_0000002664012287.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD81E4374E7792FA12E87CA2B9C7F665D34E21E48CE0979546D1C85C2B779881 "点击放大")
 
 1、用户在DevEco Testing工具导航栏 ---【测试任务】中可以查看当前正在执行和历史执行的测试任务。用户可通过顶部操作栏，按任务名/备注、服务类型、任务状态筛选测试任务。
 
@@ -84,13 +84,13 @@ DevEco Testing执行测试任务结束后会生成测试报告，测试报告整
 
 1、测试报告概览包含应用信息、参数配置、执行日志等，可点击查询相关信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ykOuB0x0TkKyUoO62STfsw/zh-cn_image_0000002633693070.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=491895E24AC78C00E69D7C72011B7C42F22E335C02B794AEEE2E619B4A0AE732 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/ykOuB0x0TkKyUoO62STfsw/zh-cn_image_0000002633693070.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C30DD06E08AA44410712BE407647AD0C5284DAADB62602DDCDA3C10AF8E284 "点击放大")
 
 2、不同的测试服务报告详情不同，以下图的应用上架预检（本地）为例，测试报告详情由应用信息、测试总览、各项检测数据组成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/PP2alS_tTq2PIW-T0eiGlg/zh-cn_image_0000002633693064.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC31AB4E37B7F23A2B9AB226199E4A54ADC06CE2AF9F8F0EB872B61235134201 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/PP2alS_tTq2PIW-T0eiGlg/zh-cn_image_0000002633693064.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E27F815C92B42469EFB4FA2719A9264DD58147D5992F44F45D3548AE27A2F7 "点击放大")
 
 3、测试报告支持手动备注，方便测试人员标记任务，并提供报告导出功能，点击报告页面"打开目录"按钮，可导出html格式的报告文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FWQ-UVwwSs2eAaxAmEG0Rw/zh-cn_image_0000002663932229.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EE8D52F625265A9C3D939CCABE01CE4DF0D48902AD22850D7620E811652982 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FWQ-UVwwSs2eAaxAmEG0Rw/zh-cn_image_0000002663932229.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=75216096A6088B2BAE01DE968224FB10B32E6C2979BB9A56054B2F112D280C0A "点击放大")
 

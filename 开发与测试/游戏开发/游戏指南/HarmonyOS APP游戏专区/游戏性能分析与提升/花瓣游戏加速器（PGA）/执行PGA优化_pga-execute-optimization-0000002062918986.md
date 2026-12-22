@@ -4,5 +4,5 @@ PGA内部使用了自研的毕昇编译器，可以在开发态就将IL格式的
 
 将IL格式的DLL文件转换成架构相关本地代码的流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/M6hEVnxhRTWbfYY_RCc7HQ/zh-cn_image_0000002063077346.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3AB1E7FEF31D693DB49F2916CDA9AADF381860F9212A5A6FB334A465FD3BE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/M6hEVnxhRTWbfYY_RCc7HQ/zh-cn_image_0000002063077346.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B6F2967DB7B2E5B088A91675DCD3425F79F652618EB21D97EE282E1A7993DD1)
 

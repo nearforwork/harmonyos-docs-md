@@ -9,7 +9,7 @@
 
 ## 接入步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hcbDr6Q7SDqY0gIeYjlKVA/zh-cn_image_0000002394133057.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C80ECF980017D1144F468A0604D7D847A12342DFB4053FE1E579BF444CB896E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/hcbDr6Q7SDqY0gIeYjlKVA/zh-cn_image_0000002394133057.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6801571F9DCA0FA16EB43BD8841ED824F5862E58A245A6223CDD3F3CF2EC36C2)
 
 |No.|接口|说明|
 |:--|:--------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|

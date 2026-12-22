@@ -10,7 +10,7 @@
 
 在您获得玩家授权（如适用）的前提下，该SDK通过游戏引擎收集游戏场景信息，另外还通过系统能力收集HarmonyOS系统的环境光、陀螺仪、触控等系统信息，将系统和游戏状态信息输入到SDK内部的场景识别模块，识别玩家所处的游戏场景和设备所处环境，再根据场景识别结果返回给游戏引擎建议的分辨率、帧率和屏幕亮度，由游戏引擎根据实际情况修改游戏渲染分辨率、帧率和游戏应用的屏幕亮度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9GCetB1CTz25SIVCLHi6Mw/zh-cn_image_0000002723345119.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4324C6689406F619087C3232D4191C70C4A3F0CDEC816BC49AD083FD8901B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/9GCetB1CTz25SIVCLHi6Mw/zh-cn_image_0000002723345119.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B94E38CB4E67E330E57CCBF984034DC581F18113BCFDA39CD49914EC47CCD57)
 
 ## 典型应用场景
 
@@ -27,9 +27,9 @@
 
 |平台|是否已支持|
 |:-----------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|HarmonyOS 5.1（API 18）及以上|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/XHBhPh66SfuSwomusCGEtQ/zh-cn_image_0000002689269785.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BBAF481FD781A3E8CB28BD908F241D4295D77D780AA7DEFB030430EB7CD33C)|
-|HarmonyOS 5.1（API 18）以下|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LfnK1C3QRpyssMA7xGZkJw/zh-cn_image_0000002659111742.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E85135437D9405329D1BBDAED9E9D838FACB048A2787630B075354DCAD20D8EE)|
-|iOS|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/q0adwcxnSEqLvxofRxbahQ/zh-cn_image_0000002624994780.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4BCDA8BF0610C6F487804EFEF6F5AEA43096AF509A6F81125C5E1D51195DA69)|
+|HarmonyOS 5.1（API 18）及以上|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/XHBhPh66SfuSwomusCGEtQ/zh-cn_image_0000002689269785.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=16E228C879FBAC2F730B7B26110785720B8DBD5D32E24B53FBDAE90A336F13CA)|
+|HarmonyOS 5.1（API 18）以下|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LfnK1C3QRpyssMA7xGZkJw/zh-cn_image_0000002659111742.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=888EE963E57F7D8506C2173C1F3D92B0B33E73CB631AB0AF06549F48C091F57E)|
+|iOS|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/q0adwcxnSEqLvxofRxbahQ/zh-cn_image_0000002624994780.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6991CBAC94F2C22374A497360CAAB564E539CEF570B2DB56C6E92409648406)|
 
 ## 开发语言限制
 

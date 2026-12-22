@@ -18,17 +18,17 @@
 
 1. 点击菜单栏**View > Tool Windows > Device File Browser** ，打开Device File Browser。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/TK0Ro0iUSd2OQfVfwTiCAA/zh-cn_image_0000002792863358.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=5574DAA2D659BBDC518CEA63D350BC6B288418D657ECF004DFFCE43E500D2A1E)
-2. 点击图示按钮，打开位置模拟窗口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/jstanbjuTuC03rnzSL7VBQ/zh-cn_image_0000002792863356.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5839DE22EF4BF603E404418A87E3F2D4531665C67099F4922B8F9EE3B5AAC4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/l42_x_JKSQmPOk1VVr-mBA/zh-cn_image_0000002810431928.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EB72EB6A33EA8D5EC71EBB0A7B2AA22AF5D5D22445D766264C26AFBC64ADEB9)
+2. 点击图示按钮，打开位置模拟窗口。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/8gSHneOYQHCfNRGcbaWuIA/zh-cn_image_0000002810431924.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E296F36D006D59BF688B7EC74B3465860A99F4E28946DD6CD248F8E45A84CD1)
 
 3. 设置位置信息，提供两种模式。
    * **Manual** ：适用于模拟静态位置。手动输入此时所处位置的经度、纬度、海拔以及方位角。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/0J_qE-_tTwGiTIqnAqQxig/zh-cn_image_0000002821823263.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D5143ECC023A89C24D19B11FF08CE2339139B2F9DF685295A0AF7985D8EDF5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XBSLGbr_QvyNLGO2MOduLQ/zh-cn_image_0000002838591839.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD1B12175B8E0B10C64CEA2BDE54110FFCF481193C06FA675A42309EDCE8DAF)
    * **Replay** ：适用于模拟移动轨迹或连续位置变化。点击**Open** 导入本地的GPX文件，设置时间间隔后，点击**Apply** 即可按设定的时间间隔上报GPX文件中的轨迹信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ao1Lw5o6TuWsOaBmhzh_Ng/zh-cn_image_0000002821743263.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=F175D3D25BEA41DBADFB1F3E3B3F9EC96E21B01AEE4CF9FBF8ACBEB9CF01A0A1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/W5SRK-pmQ9S_oSEVEzhKvg/zh-cn_image_0000002810431926.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2BECA5D0133527C5E094F15FC5F96D94F6A677E5A65A14EC3793DFCC38E4E8)
 4. 如需取消位置模拟能力，将**Virtual location** 去勾选，即可恢复使用设备的真实地理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/DcSGusITSyu--lOYT1Bx7A/zh-cn_image_0000002793023318.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DE8081E1A6B7B308BA5955063A1BFDFA55046EF76160F48CE4D991FA3FE48A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bUc2AWJUSL-A4k85fVAN0w/zh-cn_image_0000002838591841.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F063510173D619324D1D90217EF5B2F3BB65F44C1161E5A49991426E137FE743)
 

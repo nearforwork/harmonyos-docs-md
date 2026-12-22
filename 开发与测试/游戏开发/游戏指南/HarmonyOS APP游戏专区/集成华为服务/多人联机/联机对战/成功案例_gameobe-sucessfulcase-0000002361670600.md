@@ -8,5 +8,5 @@
 
 华为游戏中心推出的联机对战服务，则为开发团队解决了这一难题。推出"联机"模式后，《火柴人战争》玩家之间可以通过联机的方式进行竞技，加入联机对战玩法后的用户平均单次游戏时长提升了19%，平均单日时长提升了20%，次日留存也提升了21%，社区热度也有明显提升。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Xe_o0PvjTbyT90R_DL6yMg/zh-cn_image_0000002361670908.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDE42AAE4E3ED51EE31CEAE311D9E6CA2FCF7036E36FBAFF1FF6A2773AA50B59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Xe_o0PvjTbyT90R_DL6yMg/zh-cn_image_0000002361670908.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F19E4F7B77C107B5C8066D0BD8492123A05EF7E5F97F470AA1A4EF2821A5384)
 

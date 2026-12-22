@@ -10,9 +10,9 @@
 
 ## 操作步骤
 
-1. 在模拟器关闭状态下，点击模拟器的修改按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Cz1mLjSES9ekGAZ91b-RIQ/zh-cn_image_0000002821821977.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BA1E0408FAE2741EE98EABF1EE1437F4FACB588FDA93A30A1AB8174A00A4DC)，进入Virtual Device Configure界面。
+1. 在模拟器关闭状态下，点击模拟器的修改按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/2chOu63iTbSi3jjYbdCdgA/zh-cn_image_0000002838589867.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=819163BE122F2BB71D6F2F0FF915657F984A88003623D6C9363D8AF4ED78460F)，进入Virtual Device Configure界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/Y9qT9LquTtGqNbEFRGWLVQ/zh-cn_image_0000002793022026.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=5031C26D05517F1A7E3516E65A6FA40C140A4E31C95E05ABE38C4D433C1F0C4B "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Tn1w1dwhSUeKBpaUFX_ynQ/zh-cn_image_0000002838709877.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=18390423367531EBFCD9B14FB52426348FF9BF77FA122AC2CE0A4C9C8BB1425D "单击放大")
 2. 点击**Customize** 按钮，可以自定义设备的屏幕尺寸、分辨率和DPI配置，取值范围参考界面提示。
    * **Screen size：**屏幕的对角线长度，单位为inch。
    * **Resolution**：分辨率，宽度和高度，单位为px。
@@ -20,5 +20,5 @@
 
    确认所有参数后，点击**Finish**完成修改，并保存为新的预置配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/MlmHgd32TJOXmZvZVJ3KUw/zh-cn_image_0000002821741983.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=321AEE5A1746F4DF35006CB060503DAC0C5C1B12410302D8F3113F131B2DA600 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/am6rGAigTVK2p3K8W-HqFg/zh-cn_image_0000002838709883.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F9090C612306A3A0A64A6C05FE0BCB0B2B8BE2083308C5CCFE933FBA31D16DA "单击放大")
 

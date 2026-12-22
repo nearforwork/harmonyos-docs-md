@@ -6,9 +6,9 @@
 
 ## 操作步骤
 
-1. 在华为云App的"ICP备案"界面取消快游戏接入。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/5GgGrKVOR5qS0OShyLXRSQ/zh-cn_image_0000001885072261.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=615733FC6AB4962DE66FFBC3D98B995507EEBE77B38D7091857DFC6C2F37F3FE)
+1. 在华为云App的"ICP备案"界面取消快游戏接入。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/5GgGrKVOR5qS0OShyLXRSQ/zh-cn_image_0000001885072261.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3043F5814ED0EA3175ED7E23F6D7789192890D44764491E35FBCA1FC1A99F6B)
 
-2. 验证负责人的手机/邮箱，选择取消接入原因后点击"提交初审"，在弹出的"确定要取消接入互联网信息"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/wyvn_41PR3OSqNE6bWfvOA/zh-cn_image_0000001838911434.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=058376EA736C6B84FC05BACE44090D00B0C734E5B03A0A51263AF09CE202F410)
+2. 验证负责人的手机/邮箱，选择取消接入原因后点击"提交初审"，在弹出的"确定要取消接入互联网信息"窗口点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/wyvn_41PR3OSqNE6bWfvOA/zh-cn_image_0000001838911434.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7023F93E6476B8EA8E714671D333A6005FD835BA0ED24D76292069DEEC840584)
 
 3. 提交申请后，华为平台将自动审核您的申请，您需耐心等待通管局的审核。
 

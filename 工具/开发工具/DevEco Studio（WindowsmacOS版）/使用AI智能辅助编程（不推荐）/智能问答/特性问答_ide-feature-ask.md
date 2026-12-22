@@ -4,5 +4,5 @@
 
 选择**HarmonyOS Ask** 智能体，在对话区域输入"/"后，在弹出的菜单中选择"**Feature**"，在对话框中输入本地工程的功能特性问题（如释放音频资源的方法如何实现的），点击发送后等待回复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/E56C7ImnSRaJTHgusZ-JCg/zh-cn_image_0000002821823779.gif?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF0C216F2B51498B1115F0F1B8426D0D2E7C095CCA5350D93F1BDBB8ED187220 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/DwWogynSTpaHE8UoeFAitQ/zh-cn_image_0000002810592200.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B231C6F2299B3D8D591A31EDC1D082A1CF9F78884652EC26E5F57BBC611188D "单击放大")
 

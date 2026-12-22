@@ -23,7 +23,7 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 
 点击****Run > Edit Configurations >** Diagnostics** ，勾选**Undefined Behavior Sanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dK7Nb-8GSt28vxQEbZ7F4g/zh-cn_image_0000002793023242.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=3710071D01BE38A361D6571E322B3ACB71E1E11B7907F409D334292410E6F31E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TnAzA9lMTn6ZkMrIdbWTiA/zh-cn_image_0000002838711281.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA41A93572C73C5B478B08DAA3B24AEFA92EE3920553118C990246A6A544AC22)
 
 ### 方式二
 
@@ -33,14 +33,14 @@ ASan、TSan、UBSan、HWASan不能同时开启，只能开启其中一个。
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/nvUwifq5R7G0eGuDR0klCg/zh-cn_image_0000002793023240.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57CFE5A376FDBF92CB8D7A9CE0FFE2D8A0210CDD270918B9AEA60E45C2B27FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/z_krC6jJS4Kf6vXXSIkBHw/zh-cn_image_0000002838591269.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=186A3810EFBF341D0C32B450516CE8ED3485E2BAC7929E59B614FAB0ADB0CC94)
 
 ## 使用UBSan
 
 1. 运行或调试当前应用。
-2. 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ubsan-detection#section124211321406)。 说明
+2. 当检测出未定义行为时，弹出UBSan log信息，点击信息中的链接即可跳转到未定义行为的代码处。日志中的异常检测类型请参考[UBSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ubsan-detection#ubsan异常检测类型)。 说明
    >
    > 无论[编译模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)是debug或release，均有链接可直接跳转至源码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/P7YXNZCfT76p2KEoDoob3g/zh-cn_image_0000002821823189.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B653729C189C857E016BDD69A8067B38AE7ED4304FC69BA2EFF9330F1CEF401)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jdOSc08PQROp36FrjiFuKA/zh-cn_image_0000002810431354.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=324E0EE8E141E0A988CF467050A371BF29231AB02E9B56B3A4A6EED98F8FCF32)
 

@@ -6,7 +6,7 @@
 
 快游戏首发后展示在"花瓣轻游"客户端"新游必玩"榜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dFX6Dk1BSgSdsuQSinFNGQ/zh-cn_image_0000002366174930.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE135295C10C77A3B13D350A51375861DD5F5DAF662751AB83D350013B34C7E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dFX6Dk1BSgSdsuQSinFNGQ/zh-cn_image_0000002366174930.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A6F2E0661C1D0B817ED8F6F3C8CE64452D302C007D1BA7E08EA071CB8BBC5F)
 
 ## 前提条件
 
@@ -22,9 +22,9 @@
 > 请至少提前7天提交首发申请。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要提交首发申请的快游戏。
-2. 选择"分发 > 更多服务 > 首发申请"，在页面右上角点击"申请首发"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/InqfL3gvSD-WbpNG551e9Q/zh-cn_image_0000002399694741.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B76446ED8DE46AE50015D1BA7D4CBAA1FCFA183A38ABF03EBD9DBD0448315DA1)
+2. 选择"分发 > 更多服务 > 首发申请"，在页面右上角点击"申请首发"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/InqfL3gvSD-WbpNG551e9Q/zh-cn_image_0000002399694741.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1861B459AD8FB8E5C077E1BAC1132867F8862727BA5C79B9445291A289F4F682)
 
-3. 在"首发申请"页面根据提示填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/hsxwGdXsR9GyQI3dhgs4EA/zh-cn_image_0000002366334814.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B928F4F0764BFA293941EEC022914639C1E37B16B749C6148704CD650F3E332C)
+3. 在"首发申请"页面根据提示填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/hsxwGdXsR9GyQI3dhgs4EA/zh-cn_image_0000002366334814.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A86BFC11335C595B17637D3DCCBA4C922ECB823F7F400D2C6DAE9E7C92E8633)
 
    |字段信息|必填(M)/选填(O)|说明|
    |:-------|:----------|:------------------------------------------------------|
@@ -42,9 +42,9 @@
    |玩家客服联系方式|M|请根据模板填写联系方式。|
    |备注|O|您可以补充额外信息，不超过200个字符。|
 
-4. 成功提交首发申请后，华为工作人员预计需要1~2个工作日完成审核，请耐心等待，审核结果可在"状态"栏查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/3cJolA79RZuGgl9SNTxbfA/zh-cn_image_0000002399814625.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD24495FDE7D96CD4446A701103917852F4B0BCEE137BD837FF2BE3C6D08C3B)
+4. 成功提交首发申请后，华为工作人员预计需要1~2个工作日完成审核，请耐心等待，审核结果可在"状态"栏查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/3cJolA79RZuGgl9SNTxbfA/zh-cn_image_0000002399814625.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E790D2233DE80250A2FA72A33AE329412A10D4233672FD313AA9DE754B14549D)
 
-5. 快游戏的首发申请通过审核后，将在指定的"首发时间"正式上架。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/nFV_Jvl6SfiDpTt7vvX_sQ/zh-cn_image_0000002366174934.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA05D85A10F8E41101FF3B7C2D13DAF5ACFC5D6D63554E028ADC1A96B2444D4)
+5. 快游戏的首发申请通过审核后，将在指定的"首发时间"正式上架。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/nFV_Jvl6SfiDpTt7vvX_sQ/zh-cn_image_0000002366174934.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B54F8AFE6CAFF60BD555FB0E114392D18F81C5E3FA08C8208B94201FB23BD8F)
 
 ## 提交首发包
 
@@ -53,7 +53,7 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要提交首发包的快游戏。
 2. 选择"分发 > 应用上架 > 版本信息"，配置快游戏的版本信息，详情请参见[发布应用（RPK）](https://developer.huawei.com/consumer/cn/doc/distribution/app/agc-help--release-fastapp-0000001099836868)，完成后点击"提交审核"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NUN_xiLXQpC7LGPDpYsGZg/zh-cn_image_0000002399694745.png?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE557E6AB3467553F1A3360C8EC12B1DFF1F53780D1B07EA080FECE24274654E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/NUN_xiLXQpC7LGPDpYsGZg/zh-cn_image_0000002399694745.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD53EEA93291DF20C3E83BBA32F0EC230D648EA0B1C6B9F070D2021FD6D8EFD5)
 3. 成功提交快游戏的首发包后，华为工作人员预计需要1~3个工作日完成审核，审核结果可在版本信息页面或[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)查看。审核通过后，将根据设定的首发时间上架快游戏。 说明
    >
    > 若快游戏临时出现突发情况，可以申请加急审核，您需要在[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)详细描述加急审核的原因，华为工作人员将尽快安排审核。

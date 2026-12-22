@@ -5,7 +5,7 @@
 * 在鸿蒙电脑DevEco Studio图标上右键，选择**调优**，打开DevEco Profiler。
 * 打开DevEco Studio后，在菜单栏点击**运行** > **调优**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/1iEIQ_OgSKWkLa5DcguyoQ/zh-cn_image_0000002838366979.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=19E621A7935425E91A93E14AE96D2650F194F401E83924FA050579E620143D22 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/TfGEY3ltRduohwdeHxfPbw/zh-cn_image_0000002838366979.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A41A4EED883139A36B4A2150A5CB74B7D93B7EBF03D002EEDFEC5439013BC8D1 "单击放大")
 
 DevEco Profiler工具的首页分为两大区域：
 
@@ -15,5 +15,5 @@ DevEco Profiler工具的首页分为两大区域：
 
 ②[数据区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-profiler-data)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/OCFs6M-oQE6jHbpFqMaMMA/zh-cn_image_0000002838446991.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=C73297BC8CB32066DAB9155CB3C867335A008C7948A882991A62C41CC8848D93 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nBp2hzgMRUiILgDpQtip6w/zh-cn_image_0000002838446991.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=673E85CBBC43184A6DEBB8D1E347CD38614DF25A337B228F1D9A962A0136B860 "单击放大")
 

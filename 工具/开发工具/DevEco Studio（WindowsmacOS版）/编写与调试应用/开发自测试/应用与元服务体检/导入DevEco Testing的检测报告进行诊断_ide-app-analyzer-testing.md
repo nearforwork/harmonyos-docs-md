@@ -16,10 +16,10 @@
 
 1. 点击菜单栏**Tools >** **AppAnalyzer** ，打开AppAnalyzer页面，点击底部**History** ，点击右上角的**Import > Testing Report** ，根据界面提示，确保即将导入的检测报告满足相关要求。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/giq8o6AtRAeMSi8Ty7CE0w/zh-cn_image_0000002793022926.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=7567BDB3998D886526E5D1B734C0DB7625EAFE4E8CB86CA086243103044779C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tP-TzPHNTTSdopNQ9eIyvg/zh-cn_image_0000002810591440.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCDFD2023E9B2787959E0CED57A5071D23F5830B6F250C46547BD6E13B7E4808)
 2. 选择从DevEco Testing导出的报告（zip文件），点击**OK** 后，等待AppAnalyzer导入数据并对问题进行诊断分析。AppAnalyzer仅支持对DevEco Testing中的部分指标进行诊断，具体请参考[检测指标](#section16156317171913)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KqMIF4g1QF6Ph7uVGjw5HA/zh-cn_image_0000002821742863.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=5033C8140B22D9288EA4554CCB578D22DD26B00ABE203819187BCD57FC12CC42)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/N07i4cCBRUeWnwZ9kLnDjw/zh-cn_image_0000002810431438.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C561F3B33EC9328BE663DDAE037E57A75D61247E79BBE10264B9EF545AAE39)
 3. 诊断完成后，查看测试报告如下。
    * **源文件、调优文件（包含trace文件和调用栈文件）或snapshot文件、时间戳等**：点击源文件可跳转到问题源码，点击调优文件或snapshot文件支持直接拉起性能分析工具Profiler并导入性能检测的问题数据进行调优分析，点击时间戳可以打开Profiler并定位到问题发生的时间范围。
    * **分析文档**：点击链接可跳转至官网文档，参考文档对检测出来的问题进行分析。
@@ -27,27 +27,27 @@
 
    从DevEco Studio 6.0.2 Beta1版本开始，如果在体检中遇到问题，可点击报告右上角的**User Feedback**向我们反馈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/bmE3HUFnRg6AmvDMnMlKRw/zh-cn_image_0000002821822863.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=7727838BE63B74B749AEFAF90084B49316D22297B371272FDF62695962C3EAFA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/uwqdsYuBTu-23jkykqGPzg/zh-cn_image_0000002810431444.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=9062B3673B2EEE1E042DBE0A171F039F23B045596C804402AB19AB5951A5338B)
 
 ### DevEco Studio 6.0.1 Beta1以下版本
 
 1. 点击菜单栏**Tools >** **AppAnalyzer** ，打开AppAnalyzer页面，点击底部**历史记录**按钮，进入历史记录页面。
 2. 点击右上角的**检测报告导入** 按钮，首次测试时，请根据AppAnalyzer的指引，下载Python及三方库，并根据界面提示，确保即将导入的检测报告满足相关要求。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/oV7ViI-fRxCgxkPsDm7ohQ/zh-cn_image_0000002793022920.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFCDF1B3B87260DBA14B3EBF378A757E66FDEC3EC02BEEFF7FB0D9F503683213)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/rrNyYI8wQP2eoJd4mifU5A/zh-cn_image_0000002810431436.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAB8099004F2F4214C4F1837EF1F71ECFCC3D10FA3543D0637F73292548FA388)
 3. 选择从DevEco Testing导出的报告（zip文件），点击**确认** 后，等待AppAnalyzer导入数据并对问题进行诊断分析。AppAnalyzer仅支持对DevEco Testing中的部分指标进行诊断，具体请参考[检测指标](#section16156317171913)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Ztn-jEWRTu2IyZNQUcQmPg/zh-cn_image_0000002821742865.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=E148D8C6442BBF994D7ACCD223219F992C864323EBE5D80608AF6F2794E3EB0A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/Fyjan0a2Tp-YBpOmyosDig/zh-cn_image_0000002838711371.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=02208D2B7DCF54A532B9F38731E8B78798E14BB97BDE7C8B73D88719949E2029)
 4. 诊断完成后，查看测试结果如下。
    * 测试报告：测试结果的汇总信息，点击**详情链接** 可跳转到对应场景的详情报告。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/utgvV4UPTjihTBDbxzQWXQ/zh-cn_image_0000002821742857.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2D47A2479CB157F0ABABF29BB92D4771E3E0F41D97B2A0CF6F567C1B417B24)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/AONHxjvqS5mrsEPBuQFfUw/zh-cn_image_0000002838591359.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3FFB4EDBBF5FC5B37B60BA6DA2060ED7C8BD9EF135D0E0ABC31A0916A6686B1)
    * 详情报告：给出详细的测试结果、可能的故障原因和对应的优化建议。
      * **开始/结束页面、时间戳、调优文件（包含trace文件和调用栈文件）或snapshot文件等**：点击开始/结束页面可跳转到问题源码，点击时间戳可以打开性能分析工具Profiler并定位到问题发生的时间范围，点击调优文件或snapshot文件支持直接拉起Profiler并导入性能检测的问题数据进行调优分析。
      * **分析文档**：点击链接可跳转至官网文档，参考文档对检测出来的问题进行分析。
      * **优化建议**：针对可能的故障原因，给出对应的最佳实践，点击链接可跳转至官网文档。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/hNxw5YsuTay_DFdoJV33Xg/zh-cn_image_0000002792862960.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=379E02C3B3A1E2CD4A06BFF73284B5AB0B0A7FB2C132147371481E91B1E0B4E1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/dj9s_RtpSRqKycb_Pe78lw/zh-cn_image_0000002838711363.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FD7B6C2E06C6C2775E11C90A7056AACEF31D5B1960C9A495005D90C267AC80)
 
    > 说明
    >

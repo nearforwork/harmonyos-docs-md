@@ -17,7 +17,7 @@ HiSmartPerf Device是一款性能功耗测试工具，支持监测性能、功�
 
 下图展示了HiSmartPerf Device工具的主要功能组成。Device hap端设置好采集项和采集参数后，启动应用，FPS、RAM、Trace等指标通过消息发送给Device daemon端，Device daemon端进行数据采集、数据持久化和数据分析，将生成的报告回传给Device hap端，Device hap端进行可视化显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/mdk79_w-RSmOPGMhgbxI9w/zh-cn_image_0000002806111839.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9F8BBA2C44FCF09B0D695F57EE4FBFB85E3193EC6FF59C869BD89CAC683D06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/mdk79_w-RSmOPGMhgbxI9w/zh-cn_image_0000002806111839.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=20B67278796FAFE476CE204380F9334FE31F942485E05DF98087F17A192F1747)
 
 ## 约束与限制
 

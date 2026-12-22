@@ -8,7 +8,7 @@ Component窗口支持展示工程中所定义组件在被选World下的实时信
 
 ## 界面布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SlCMpmGuS-O77w80lLdHvQ/zh-cn_image_0000002494381806.png?HW-CC-KV=V1&HW-CC-Date=20261214T084233Z&HW-CC-Expire=31536000000&HW-CC-Sign=010DA2CD909A09E9334855C8EFF38AC0C5A16A5AD86FB38968811E10E7E35664 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SlCMpmGuS-O77w80lLdHvQ/zh-cn_image_0000002494381806.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=55AA3B08D1AC8825077EEF4891F3E6986479E722626C2739934F4EE08CB5BF34 "点击放大")
 
 |界面|说明|
 |:-----|:---------------------------------------------|

@@ -36,7 +36,7 @@ HarmonyOS 5.0及以上提供资源包后台下载、秒级启动、AI超分、AI
 
 游戏如果将游戏内容或玩法与全场景产品软硬件创新特性深度融合创新，同时积极进行游戏服务和方案设计，并配合华为方完成验证、测试、调优，即可获得如下支持和推广资源：
 
-* 专属资源推广：可获得鸿蒙游戏中心和应用市场端内推荐资源，包含精选内容、创新专区、创新标识 、直播推荐和活动推荐等。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ayjePP3_SwG8_zY3IZWzUg/zh-cn_image_0000002531257072.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0CD28FE0012C20F1245FD32D2EF8F92237801EA5DF865BBD4759B91279591BF)
+* 专属资源推广：可获得鸿蒙游戏中心和应用市场端内推荐资源，包含精选内容、创新专区、创新标识 、直播推荐和活动推荐等。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/ayjePP3_SwG8_zY3IZWzUg/zh-cn_image_0000002531257072.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061830Z&HW-CC-Expire=31536000000&HW-CC-Sign=904859F4F797BD21CAA617CA709C35DD7082B0CE65BF8B7D5D1A94F4B3C5BA8F)
 
 * 品牌营销宣传：有机会获得发布会露出、媒体宣传、门店合作等营销资源。
 * 联运服务支持：可获得VIP加分、技术赋能、货架管理和HGS服务等支持。

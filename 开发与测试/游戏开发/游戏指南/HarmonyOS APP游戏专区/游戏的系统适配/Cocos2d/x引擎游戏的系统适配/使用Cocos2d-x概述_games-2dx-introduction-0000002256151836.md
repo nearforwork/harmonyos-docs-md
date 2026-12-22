@@ -6,7 +6,7 @@
 
 Cocos2d-x引擎适配HarmonyOS 5.0及以上系统的工作主要集中在下图所示的Cocos2d C++ Engine，C++ APIs，Lua Engine，Lua binding，JS VM（SpiderMonkey），JS Binding、Native Platform（Open Harmony平台）等模块以及三方库适配上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/GoDQn8djQ4S3-Ky1-N_oow/zh-cn_image_0000002382054801.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FFF3DE1B661E8887903B0B68D929D3C9507B2F179F9127B3FB6070C618AFE3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/GoDQn8djQ4S3-Ky1-N_oow/zh-cn_image_0000002382054801.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97A371305891A6278C062A9E01757C651BD9C0BD87F8F3B9688A52647E3F024)
 
 主要模块和原理参见下表：
 

@@ -13,39 +13,39 @@
 
 1. 登录[华为云核准（备案）系统](https://beian.huaweicloud.com/?utm_source=HUAWEI%2BDeveloper&utm_adplace=AdPlace099034)，在右上角的下拉窗中点击"统一身份认证"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1Gjogo7NQyWc-4hNJC7ggg/zh-cn_image_0000001935815372.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=78BA8741554F1FD08EA7F4CFB5D11EA4D0FDF0BF9F4F1C7F70DB1E998738ADC4)
-2. 在"统一身份认证服务"页面创建用户组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/B9nOuX1UQXS-lCgPezxzsQ/zh-cn_image_0000001886214344.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF07C053D003D849C9040B5C942BC5EA241436FBE8A003572B72323E8E4392FE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1Gjogo7NQyWc-4hNJC7ggg/zh-cn_image_0000001935815372.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D8150D7B8A86086ED5B43C32E0F48D7769CD8708C5F6E7E87F8DCF2035608A)
+2. 在"统一身份认证服务"页面创建用户组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/B9nOuX1UQXS-lCgPezxzsQ/zh-cn_image_0000001886214344.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD15125ABB8FA6F0E1B2E114604D0B55DB35834D076D2C09EB4AA15C531BB85)
 
-3. 填写用户组名称后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/1xRDC_eaTnaJkk4wNOJKhA/zh-cn_image_0000001932014289.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ECBEBE8902675803B81BC05A870522F6D70111F06D1BDFFD22A3F4AB8C4D0A1)
+3. 填写用户组名称后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/1xRDC_eaTnaJkk4wNOJKhA/zh-cn_image_0000001932014289.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=84087657193669FC5E04A23324F6B011A9C7C27E16A5D90294E154D4B607CCB7)
 
 ### 第二步：授权用户组
 
-1. 在用户组右侧"操作"列点击"授权"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/SnTFn1xoTe2WdY9ckuqBbA/zh-cn_image_0000001886054428.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EE1EA6F85649C378A74BFAC681A53F1D6DC2409B2686D0D16935B128D216EA6)
+1. 在用户组右侧"操作"列点击"授权"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/SnTFn1xoTe2WdY9ckuqBbA/zh-cn_image_0000001886054428.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD3C381D741C48D89D887382DC6EFFCAD8386051C80669673FA584E30B440B8)
 
-2. 为用户组授权对应的权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Gk0CpYEqRsW6giqlFP-V_Q/zh-cn_image_0000001886214348.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B27724A499227758441F7655B68AB16EDB3196B48BDB78A96E2E0C2CFDBE956)
+2. 为用户组授权对应的权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/Gk0CpYEqRsW6giqlFP-V_Q/zh-cn_image_0000001886214348.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2509AB377D6E3BC181CA0CF7A05836F3A590D2B24D5DF4B9DAE26A3FBB296A9B)
 
-3. 设置最小授权范围后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/9jooFnS9QfOTdSV5tNQPlQ/zh-cn_image_0000001932014293.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6155765C2E3F83CC584589BB90E0C0DE09795A8C584FC4CAB5D8EC0C3698BD53)
+3. 设置最小授权范围后，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/9jooFnS9QfOTdSV5tNQPlQ/zh-cn_image_0000001932014293.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4AD2A47850298293D70EA8EA372ECEF5F51DA8597C3DF10338B5081DC9CBD94)
 
-4. 授权成功后，点击"完成"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Pl-zJTESRVa0-z-sBizcXA/zh-cn_image_0000001886054432.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=4943B5C738F4B361E6EB3C354D43EC987E52D2694FAA3ED68DA6BE699AF0A6C0)
+4. 授权成功后，点击"完成"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/Pl-zJTESRVa0-z-sBizcXA/zh-cn_image_0000001886054432.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03C53273D89D6C28A83FAB37193FFCF4E75E7D73E9BF886ACCFBC9522AE560E)
 
 ### 第三步：在用户组添加用户
 
-1. 在"统一身份认证服务"页面创建新用户。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TpN4mHW1SnWbqgC8uns65g/zh-cn_image_0000001886214352.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C5D9CB0E5CEA2FDA5052F989D59276588D18D1E9B6B470E4C87DD8CEC42025)
+1. 在"统一身份认证服务"页面创建新用户。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TpN4mHW1SnWbqgC8uns65g/zh-cn_image_0000001886214352.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D014C70E4DAB042F3EB53EFA4134B6DF80E8794C15CB1E13C52E6EEF49AF649)
 
-2. 为新用户配置基本信息，例如用户名、密码，完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RbUwd1L9Ql6RrXH4EvMktg/zh-cn_image_0000001932014297.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=098CB0D7E271085834E82D6191562C7AD348A3E259A23DF6917FC7D978D76FD6)
+2. 为新用户配置基本信息，例如用户名、密码，完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RbUwd1L9Ql6RrXH4EvMktg/zh-cn_image_0000001932014297.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0A639C0F385D67535864ED7F2E9B11B90550CB950261A70FA73EADC47CE0D4)
 
-3. 为新用户选择用户组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_Af-tl3WROmlMcrl3t8MxQ/zh-cn_image_0000001886054436.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F04AE4EFA6C69063D7CC7B4C51BAEECC6D0CBB4718820F77AEC063E39D5CC6)
+3. 为新用户选择用户组。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_Af-tl3WROmlMcrl3t8MxQ/zh-cn_image_0000001886054436.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0715800200B5BCCFFACAB056A0821110E475635834AECDE53C6A4F2DA0A8E8)
 
-4. 新用户创建成功后，点击"返回用户列表"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/w3lyX1HHTjqRl3SiZGNu6g/zh-cn_image_0000001886214356.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=49E6B64C44714F8381327B2DA558E7E5394BF89688A15A9F0C4D273577B7C187)
+4. 新用户创建成功后，点击"返回用户列表"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/w3lyX1HHTjqRl3SiZGNu6g/zh-cn_image_0000001886214356.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D17CF3825C7F6DA8B116BD6D7836BA0667B52575A08A3C2697405CA1826797DC)
 
 ### 第四步：为用户配置权限
 
-1. 回到华为云核准（备案）系统，主账号打开"账号管理功能"开关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/hqZshljbTdeALXgoKYrStA/zh-cn_image_0000001935656196.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F41D347DAC985E0AE0BA190684D86F2A5A8E1E4019D5F3F96794CDFCC802AA)
+1. 回到华为云核准（备案）系统，主账号打开"账号管理功能"开关。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/hqZshljbTdeALXgoKYrStA/zh-cn_image_0000001935656196.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D77506C2BA1315F0D322BAC98C27911BA99A1A5726513B4231FFC028335D2A7)
 
    > 说明
    > * 主账号和主账号下所有子账号中均无正在进行中的核准（备案）订单，主账号才允许打开/关闭"账号管理功能"开关。在主账号变更开关状态后，子账号新增的核准（备案）订单不受开关影响。
    > * 若主账号关闭"账号管理功能"开关，具备核准（备案）权限的子账号将与主账号具备同等的核准（备案）权限，即所有的核准（备案）信息均可操作。
-2. 若主账号和待配置权限的子账号均无正在进行中的核准（备案）订单，主账号可以为子账号用户配置权限。完成配置后，对应子账号用户仅具备授予可操作的互联网信息权限，以及后续该子账号创建的互联网信息权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/68hGObPGRJ-DbPE7Zq63kw/zh-cn_image_0000001963014781.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=E00C298E6F7BA175A0CE2B9AB6D850A9D1B51CCDA4C8713B354558B27657B967)
+2. 若主账号和待配置权限的子账号均无正在进行中的核准（备案）订单，主账号可以为子账号用户配置权限。完成配置后，对应子账号用户仅具备授予可操作的互联网信息权限，以及后续该子账号创建的互联网信息权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/68hGObPGRJ-DbPE7Zq63kw/zh-cn_image_0000001963014781.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8C442B31EA5EA447875018063E1B99D73847DEC15FAC27172C6A8BA56D64EC3)
 
-3. 权限配置后，您可以查看用户的权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nUJcqoyfQ0y8MfFsYUJyVQ/zh-cn_image_0000001935657204.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=499910F4197609EE10B439C265F4FC964E7CADEA4DFCD30D2D522EBE3A7EBD22)
+3. 权限配置后，您可以查看用户的权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nUJcqoyfQ0y8MfFsYUJyVQ/zh-cn_image_0000001935657204.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7181E400D42B665A630ABEED4C3047CC517247EB7B57EDE5C063D4C4090E205)
 

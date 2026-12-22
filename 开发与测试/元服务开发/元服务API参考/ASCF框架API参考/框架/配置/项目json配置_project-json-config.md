@@ -9,12 +9,12 @@
 
 **依赖关系**：ASCF Toolkit版本≥1.0.4
 
-1. 可以在项目根目录下新建ascf.config.json和ascf.private.config.json文件对项目进行配置。
+1. 可以在项目根目录ascf/ascf_src文件夹下新建ascf.config.json和ascf.private.config.json文件对项目进行配置。
 
 2. 可以在ascf.config.json 文件中配置公共的配置，在ascf.private.config.json配置个人的配置，可以将ascf.private.config.json写到.gitignore避免版本管理的冲突。
 
 |属性|类型|描述|
-|:------------------------------|:---------------|:-----------------------------------------------------------------------------------------------------------|
+|:------------------------------|:---------------|:--------------------------------------------------------------------------------------------------------------------------|
 |packOptions|Object|打包配置选项。|
 |swc|boolean|默认使用babel编译，开启后使用swc编译，提升编译构建性能。 **依赖关系**：ASCF Toolkit版本≥1.0.9|
 |templateHoist|boolean|类Taro框架（采用了base.hxml模板技术）情况下设置为true，可减少重复的编译代码，减少包体积。 **依赖关系**：ASCF Toolkit版本≥1.0.9|
@@ -29,6 +29,7 @@
 |emptyJsonpName|Array|当存在多个Taro包并开启热更新时需要配置为对应Taro包中Webpack配置的output.jsonpFunction。 **依赖关系**：ASCF Toolkit版本≥1.0.16|
 |enableDevtools|boolean|是否开启ASCF Console调试工具，可根据项目实际情况，控制在不同环境下是否开启。默认关闭 **依赖关系**：ASCF Toolkit版本≥1.0.17|
 |[launchOptions](#launchoptions)|Object|元服务启动参数。仅ascf.private.config.json配置有效。 **依赖关系**：ASCF Toolkit版本≥1.0.17|
+|obfuscator|boolean | Object|参考webpack-obfuscator混淆配置。selfDefending、debugProtection、disableConsoleOutput属性建议关闭，会造成代码无法运行。 **依赖关系**：ASCF Toolkit版本≥1.0.19|
 |[experimental](#experimental)|Object|实验性功能配置。 **依赖关系**：ASCF Toolkit版本≥1.0.9|
 
 ## packOptions

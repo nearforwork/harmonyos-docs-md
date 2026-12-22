@@ -21,12 +21,12 @@
 
    若查询结果为6及以上，则对应HarmonyOS 2.0及以上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EOGzZbNHTY6Ay3lr6rxcyA/zh-cn_image_0000002458773873.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39970807046778C7CC043933BA311F3003071696E8BEC2631EB6B1413DDA527)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EOGzZbNHTY6Ay3lr6rxcyA/zh-cn_image_0000002458773873.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0461684CA5947C8B7017054A9209536C0AB58EFFCCB2D569511D5F5920AF7177)
 
 ## 运行样例工程需安装API Version 6下哪几种语言和工具？
 
 1. 在DevEco Studio顶部菜单栏中选择"File > Settings"。
-2. 在弹出的窗口中点击"HarmonyOS SDK"，在窗口右侧请勾选"API Version 6"下的"Java"、"JS"、"Toolchains"后，点击右下角的"OK"即可安装所选语言和工具。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iLBIRlw_QkOrbH7Y6mB2Ug/zh-cn_image_0000002425135158.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A81FCBF5D8588F75A0635C2686846604861511DE1C5AC2A45CD538428BE4A60)
+2. 在弹出的窗口中点击"HarmonyOS SDK"，在窗口右侧请勾选"API Version 6"下的"Java"、"JS"、"Toolchains"后，点击右下角的"OK"即可安装所选语言和工具。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/iLBIRlw_QkOrbH7Y6mB2Ug/zh-cn_image_0000002425135158.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2DAE5AA39C9A6DAFE8FA4782C75A2E0CABD0A933E207DA554B685B703C5C921)
 
 ## HarmonyOS 3.0 Mate50手机调试方式
 

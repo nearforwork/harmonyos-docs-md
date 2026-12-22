@@ -6,7 +6,7 @@
 
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/UJl3kz8jQs-o3uac-Q4Zqw/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=A287C4DDCD539C21639E7CBABE0C343E079C7C2835D39566E88CC2BAD3B8C846 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b-gN6igiRUuvSPa1s4Pk2Q/zh-cn_image_0000002838711207.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=216027C9165A441D6C46309BD354AD1811AABE2A27A0BE007D6288FD8DFF8810 "单击放大")
 
 **可能原因**
 
@@ -22,7 +22,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/LFsry0tXQIq1l9LkYBZ5Qg/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EF8127CA435092E832A5235DEA3A4676A03C47D26F65D29859AEE762C6D782)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HgOZWk1aRw6MkBPmEnKDWw/zh-cn_image_0000002810591280.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2241088FE54EBC395A708FAD7B9F74B5B0A3D3E7F90151692C2B3A65C60BD74)
 
 **可能原因**
 
@@ -42,7 +42,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/di_ilruUR0iiKixdOhKgvA/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=106C565E4E675A52CEB797184ED01AB808720302C301890344C77E9AE21CB75D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_JhKmQdlT0i1NoJDoxUj9Q/zh-cn_image_0000002810431284.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E11F7A5123CCD55E9BB0A00AF5375D5046D458EBC1E8E2D156AEE0336FC66FD)
 
 **可能原因**
 

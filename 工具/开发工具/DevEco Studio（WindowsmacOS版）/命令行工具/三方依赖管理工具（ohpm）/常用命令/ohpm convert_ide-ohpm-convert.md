@@ -90,13 +90,13 @@ ohpm INFO: A total of 9 packets are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712127991590" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/9MZTQaxCSOOAEWFWksH5JQ/zh-cn_image_0000002821823867.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D25F950F2A1820CE02AC06597E99C63C7DA2B68A4E78C679CBA5E3D2B7C947D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/wgyiz16PSaiKOpzXPgH6Nw/zh-cn_image_0000002810592014.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E284B00D5D921518F1992BCF5DD4CDAC30EA575FB29198D18D0B204C933C3F "单击放大")
 
 **转换本地node_modules目录中的包**
 
 执行npm install uuid后，转换本地node_modules目录中的包，执行以下命令：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0xnjJmpEQAew-PYbKumpQw/zh-cn_image_0000002793023918.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=88ADBD3A24E4982AC41DC8F81288EC1A3BE93379B4834D1ADD9FE37549642918)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/ubFSUTkfRTmM8wsaMijahA/zh-cn_image_0000002838711945.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C9599B85119B99D64696FE257AFA7324E9B5DFE3E52D022795836CB81FB5960)
 
 ```screen
 ohpm convert C:\Users\xxxxx\Desktop\uuidInstallDir\node_modules
@@ -112,5 +112,5 @@ ohpm INFO: A total of 1 package(s) are converted successfully.
 ohpm INFO: Converted packages are saved to the "C:\Users\xxxxx\Desktop\convert_1712128912583" directory.
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/LLokyFeGTe-cIFjr3N2AEg/zh-cn_image_0000002793023916.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DAAF2499FAB43B8F160D6A2D207A5D5ECA91806A83131C76641E4F934405157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/G73BrnVOSUO7H5kfASux5g/zh-cn_image_0000002810592012.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA026B0EEDE12AA92B493796BD9D0F87AB70B6EEA55E86920CEB2CA99F6DB34)
 

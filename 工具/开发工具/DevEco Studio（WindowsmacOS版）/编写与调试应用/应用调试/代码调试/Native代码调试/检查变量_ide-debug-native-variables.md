@@ -12,27 +12,27 @@
 
 ## 变量监视
 
-在"Watches"列表中输入表达式，然后点击Add to Watches 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/jq1Ew1EtSliDHV0CtQvK8A/zh-cn_image_0000002821823885.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=619D3C67BC3054E291DF4400F2300E69D2F46CCD28CBE91DE471C0C3750B133A)，或在某个变量右键菜单中的"Add to Watches"添加监视的表达式，在每次程序停住之后会计算表达式的值。
+在"Watches"列表中输入表达式，然后点击Add to Watches 图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tLkXMzb6Tv2sjA3SzihMZg/zh-cn_image_0000002810432136.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=19670BAFD86A3FDFD97FC74562DFD4D4289032AF556F7D9035E508C7F7D2730A)，或在某个变量右键菜单中的"Add to Watches"添加监视的表达式，在每次程序停住之后会计算表达式的值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/ZELyu095TY2nNQDniqv43w/zh-cn_image_0000002793023940.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F90EF80DE10E9FF58D7829DB8A63D5D6D227EC18121FFA8FE4EF0BA8DB4C21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/y2bjhV2NTaWwSC7hl86uFA/zh-cn_image_0000002810592130.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBEBB185B1AF58C08E27288C3290AABEAC4B07FDED1D16E82D283FAC426F62B7)
 
 ## 表达式求值
 
 通过点击"Evaluate Expression..."按钮，或Watches 页面中的输入行中，输入表达式进行计算。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/gOiPXm6CTaK4FOl1WrQ8UQ/zh-cn_image_0000002821743879.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=F49F54E2E093C6707C832B63156DCC379F98F6E744AC26046A0C80318519DD0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/poQXEpsMTpW1SGAhQi5HPQ/zh-cn_image_0000002838592049.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD60060AA45FD1839738E881E4524FCE9A1267111B9F0BCBA2FA6944A28CEC8)
 
 ## 查看十六进制视图
 
 在"Variables"页面点击鼠标右键，弹出框中选择"Show As Hex Values"，此时页面中的整型变量会以十六进制进行展示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_vVzJq12TVitS0xOl5Ojww/zh-cn_image_0000002792863978.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04F59C339074DACACA5686A8C291BA55427166C626865F7F7DAECA3EC1C7D02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Zdrkkr1MST22guwPBQ7tgQ/zh-cn_image_0000002838712067.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F35E213B54C606174A44DC74800FB50D0245252ACDF5DAF0E7679DE99C1126)
 
 ## 查看函数返回值
 
 当使用"Step Out"从一个函数内步出后，变量列表中的"ReturnValues"会展示所步出函数的返回值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_VnFKebyT_S_7e3M79YYzA/zh-cn_image_0000002793023936.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=5054226B41FF112405C4AF34131162EC2A352DAAF5BCB8496DAA6FB868E80D57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zDIKJuWcRVaVe0gW8QgOAQ/zh-cn_image_0000002810432138.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FFF5111EC6DB3BD61B36CB67A7C7B170E837DD02E887DF8E0DCC37CB234C45A)
 > 说明
 >
 > * 无法查看长度超过64位的数据结构。
@@ -48,5 +48,5 @@
 
 * ...View：支持展开查看较长的字符串。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/8JvHGQbZRUSLT8tXez7fTg/zh-cn_image_0000002821743881.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E127511E579F70CB07BB66146BE1A263258977DEA1AEDE806E2CC89EBAD666)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/nQdC2-OXS_mvwhzUd4ge5A/zh-cn_image_0000002838592047.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=600E4042876840CE36B4358F7F85C737D87D32B190200783D4E210876C554DEA)
 

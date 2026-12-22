@@ -8,12 +8,12 @@
 
 1. 可以通过如下两种方式进入Agent配置页面。
 
-   * 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wtCswgkfQeq9j69-ARGVdg/zh-cn_image_0000002793023144.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=F32BA8A34567FA8C425E27C62BB65FC0F83D622A2238A9C0C8412DCFE1C8A91F "单击放大")按钮或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BIiPQntiRxW9BpZyk6qVOw/zh-cn_image_0000002821823099.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F4DA5E26946729F7A63CB5835AB858BFB7D652E4D7006D75F8D340094D8285)按钮，选择**Agent**。
+   * 点击界面右上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/H10hKcULQc6Ck2OMGykvLg/zh-cn_image_0000002810592266.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0953268C2C4975996E9B3A75D2CF89006404BCA6FB5E3F284E18268169C6FD23 "单击放大")按钮或者点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/i2hKT9bATryPViIisUrrqg/zh-cn_image_0000002810432272.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B05DF51DA7FAC9A60B66E0A567611D18C9A5D6BE1E75A6F85363CEF06AD07A0)按钮，选择**Agent**。
    * 在输入框左下角下拉框选择**Create Agent**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qefETwsWRTWnVy0YN-DWmQ/zh-cn_image_0000002793023152.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C33E351A3CF2393043BA81B29C58DD9391381F484151561BAEC225850F8C87 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/xZook6OUQqCKZs08KW2Rqw/zh-cn_image_0000002838592185.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B661946BDF90269C72F39F3C83E8BABA0152C8F3FF486ECABD8FED96301E2B31 "单击放大")
 
-2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BkvH_uo4QB6qqcgzHTLSlA/zh-cn_image_0000002821823107.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D788F1696E2D3A82B0976020D4B550A790B9E74E03AE4B3BAA4332B1D90759 "单击放大")按钮，填写自定义Agent的相关信息。点击**Add**，将创建自定义Agent。
+2. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/0cCt9COJRrSQktqkdx6sXA/zh-cn_image_0000002838592191.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=00A0356CB416D14EE7777902CDFCD06191607CC98D9C18705E51C8A78B9DF80C "单击放大")按钮，填写自定义Agent的相关信息。点击**Add**，将创建自定义Agent。
 
    * **Name**：必填，自定义Agent的名称。
    * **Prompt Description**：可选，自定义Agent的提示词。
@@ -32,26 +32,26 @@
 
    * **Select Model** ：必填，选择需要使用的模型，具体请参考[模型（Model）配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-agent-model)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GOfCTaZvQqOqVgFZ00nCHA/zh-cn_image_0000002821743107.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B6600F117C48D4841DAFE56BA6C106E69E5F42889DE0C7C68B8EC418D665388 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zh2JoqrGQTCbrIcWImnomg/zh-cn_image_0000002810432278.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4244364E8C84CE7BADE267152FFEDC7F4A8EC9760EA428686081D15FA17B6687 "单击放大")
 
 3. 在**All Agents**下展示所有智能体。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jtVvSrrHSqWY15oAaF5qdw/zh-cn_image_0000002821743105.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C634E55DE1B2E598E163782B8FBC8BAE05DE45810C5510C4305D3B8FCD08B193)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Qx4upIcRSHW52LyUbKBx-w/zh-cn_image_0000002838592183.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A9F3FECFB0E7BE5CD4B3D2D8F69B033D248BCECD93F0F4A7A1C03D4A57A1AC)
 
 4. 设置自动执行开关和白名单列表。
 
    * **Auto Run**：DevEco Studio 6.0.2 Beta1新增，内置工具（命令行工具除外）和MCP工具被调用过程中，自动执行的开启开关。开启时，工具被调用可自动执行和输出内容；关闭时，工具被调用需开发者授权。默认关闭。
    * **AllowList** ：DevEco Studio 6.0.2 Beta1新增，白名单列表，开启Auto Run后，白名单中的命令同样会自动执行。点击**Enter Command** 中输入命令，点击**Add**可将命令添加至白名单列表；点击命令后×，可将命令从白名单列表中删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/8CI2ecoMTHuP7Ilqlo_vlg/zh-cn_image_0000002793023154.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDD8C4F36A272DAC06B7BA43BC2D555C0E59DF9D41935A6E424538372E55F312 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/_9qXqqZbRuS1VLw_mRUkDw/zh-cn_image_0000002810432276.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0182E0805B6718A4A2A0CF9E9432847D0CAF8C51C67467F5B3D91499664CD3E "单击放大")
 
 5. 选择自定义智能体后，开发者可以切换模型，包括内置模型/默认模型（deepseek-v4-flash、glm-5.2）和三方模型（如deepseek-v4-pro）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hwc0gZ9gSPyxE0c0Z7fuVQ/zh-cn_image_0000002792863184.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=C59988EDFE5BF1D91AC7369A3B0B4842F4E9DDDCFEFD6353A3C0D520B4D97980)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/w8PzeYzMTPOAUTRObFxl9g/zh-cn_image_0000002810592270.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBCECA20800999569682BFA021BDA1920B1C9467E4DFF0B4D2C8C8C6F1E5EB7)
 
 6. 点击置灰的三方模型会跳转到Service Provider配置界面（如**deepseek-chat** ），填写**API Key**字段即可添加模型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/e_twNsWXSeC_fj98u3-hQA/zh-cn_image_0000002793023148.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=123B9C21D3601B17182C46BEE761DF1C612CF2E4D10D92B4CAB4A4AEA7356D04 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/FwHYrMpFQ5yzAx9EAZKSHw/zh-cn_image_0000002810432270.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E996BD3697A6CEBA4E60A92D50F7AD58EE21936C30986F5F5CC51E308FAEF18E "单击放大")
 
 ## Agent调用
 
@@ -60,11 +60,11 @@
    * 在对话区域输入"/"调出命令，选择自定义的Agent（如**figma2code**）。从DevEco Studio 6.1.0 Beta2开始不支持。
    * 在输入框左下角HarmonyOS Ask处下拉框中选择自定义的Agent（如**figma2code**）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/q6OdWIZIQUSX2FO22hFpHA/zh-cn_image_0000002821823093.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=585F89E643D5B9ABE5036FCC67513C6BCA6A8F83E62A1783C09DA00B94AD58CE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/7vtlG6oeSf6jgQ20Aay8kg/zh-cn_image_0000002810592274.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7182F21C198E4B94FD702509AC0ADBDE81FCE4067788B56A978579B55355820)
 
 2. 选择自定义Agent后，在右侧可以切换模型，默认使用配置Agent时添加的模型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/SZdJLnDBRQqjSPBEWmr74w/zh-cn_image_0000002821823097.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA78568A1C459AB6B5B9A48E19F8688E22A7D89EE1E5F39E5A8C2C9B8BADDB4C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/kscwQcsyQAiGZDtTN22Z2g/zh-cn_image_0000002838712199.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=399F7083B23D256D26AA2F8C36830C14129CF8F93BBC2BB47351790160C32274)
 
 3. 根据业务需要，进行智能问答、代码生成、代码智能解读等，CodeGenie将会调用自定义Agent和选择的模型生成内容。
 

@@ -17,11 +17,11 @@
 
 1. 框选Frame泳道，窗口下方的**Statistics**区域中会以进程维度对选定时间段内的Frame信息进行统计，当Jank Count大于0时，说明存在卡顿帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/0saUSI5eSYadWIl8HPF_DQ/zh-cn_image_0000002793023586.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=26FADA8C12D7C86A3C879086F0066E39B518F763273EC7543A22689FAF0C3945 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/bjYA83OtQQi1VuJrOTwiIA/zh-cn_image_0000002810590880.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=106F8DC6976A156F105FEC3217609D94448644A23783BBBF8A4A41EA002FE510 "单击放大")
 
 2. 找到**Statistics** 区域中存在卡顿帧的进程，点击进程名称后方跳转按钮，跳转到**Frame List**区域。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/AQfAobQ5Rl6qfleJAsNLtw/zh-cn_image_0000002793023588.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC9C00DB5C2E09D5746FF63702081B024C50647154405AAE01CC4B7177AFD64 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GpSpvSjXTQCyXfsdB6iHEg/zh-cn_image_0000002838710801.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B735C898D91DA596D70DA28B1EB919B4DA9439C87EC8A8AF5C275FBAA995C66 "单击放大")
 
 3. Frame List区域会展现该进程对应的Frame列表。在Frame List区域中对卡顿丢帧类型（Jank Type）进行升序排序，单击Frame List页签中任意一卡顿帧，直接跳转到该帧且泳道上该帧被反选。
 
@@ -29,7 +29,7 @@
    > * 在带**RS Frame** 和**App Frame**标签的子泳道中，正常完成渲染的帧显示为绿色，出现卡顿的帧显示为红色。
    > * AppDeadlineMissed：App侧的卡顿。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/LjjOlg8wSq-JTD8qgGTL3Q/zh-cn_image_0000002821743523.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3564DD1ABCE09B56CBDFB48739221EEFB7AEA1659A4383BA3B111757FC3793FD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QtUjD-LkTgGHPm6LM3C2Rw/zh-cn_image_0000002810430880.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D844B69FEB6A7AAC9EF33B1BC8C49F466C7AAE6102F038D9E70E6E7783339D "单击放大")
 
 4. 点选该卡顿帧，窗口下方的**Details**区域中显示卡顿帧的关键信息。右侧应用进程前方跳转按钮可以跳转到应用进程Trace。
 
@@ -38,7 +38,7 @@
 
    如下图，可以看到该帧的期望耗时为8ms 330μs，实际耗时为44ms54μs，远远超过了期望耗时，因此被识别为卡顿帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/3f-sq87LRi-RQteHk8BtGg/zh-cn_image_0000002821743535.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB62DE4BF2A67704D9FBFD3DD326E60341B7CEE8ADEF3FC4A8B138BCA231A39A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3owYP6lyR1m4ol3CN5J31w/zh-cn_image_0000002810590876.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B53D0C285D6A0440EE6545B7811D066B18A9C0D762E681C31028C52A3C18F3A "单击放大")
 
 5. 框选该异常帧时间范围，结合**ArkTS Callstack** 泳道、**Callstack** 泳道和**Trace**等信息进一步分析异常点。
 
@@ -49,7 +49,7 @@
 
    (program)代表程序执行进入纯Native代码阶段，该阶段无ArkTS代码执行，也无ArkTS调用Native或者Native调用ArkTS情况，一般很难通过这里分析出有效的信息，需要切换到Callstack泳道看具体的调用栈信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/5uh-L4u8Q7OzzHlhd6M6Gw/zh-cn_image_0000002821823541.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2FAFDF21CD862893714763DFD97FE86A9A9993890569B7924A4EEB7CA4CFB7D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/1S8sEEq7REm2gUaM44FW4w/zh-cn_image_0000002838590789.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE4590B5707BDDC0ADA9711097CCF4C88B0C0B9E4B502988E2B46CB819997028 "单击放大")
 
 3. 切换到**Callstack**泳道，查看Callstack泳道的主线程（线程号与进程号一致）子泳道，滑动观察下方Heaviest Stack区域"%"列中占比最大的函数调用栈，Category中亮色代表开发者调用栈，灰色代表系统调用栈，可以看出下图中耗时主要在系统侧的so，无法识别具体异常原因，接下来进一步分析应用进程Trace。
 
@@ -57,19 +57,19 @@
    >
    > 也可通过底部的"Call Trees"选择框来隐藏系统调用栈，减少干扰信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/PEvllCNUQnGrKT97ysrVpQ/zh-cn_image_0000002793023592.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FAE5B720711812F95BC0C2D0D33EC7C735DDFAC66D529C15A04E995A4764B0 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uusSnMy-ToehgifOQfCEEg/zh-cn_image_0000002838590793.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=34480BAEE4D0181351272DB6E31A7034C5380BA3ABA95D0A250CB0166ABACC5D "单击放大")
 
 4. 切换到应用进程Process泳道，查看主线程（线程号与进程号一致）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/nt77-36NR6WgcNowVQLkYw/zh-cn_image_0000002821823531.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA5CEB765B9502AC753BEC403A00E6451062C202F9F17FA2D5125AE754D5210 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/AM7_e5uqTfGODkBk2Fw5KA/zh-cn_image_0000002810430884.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFF2EB329A7D1C0359D65C2C23C3197170CE5113EDD3DD09AC3082BA805B558 "单击放大")
 
 5. 窗口下方详情区可查看到Trace统计信息列表，逐层展开耗时最长的Trace，定位到主要耗时是在3次H:CreateImagePixelMap。接下来进一步分析这3次H:CreateImagePixelMap耗时的原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LSo_urfBSIu_FVUVeuuANQ/zh-cn_image_0000002792863624.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BDFDA4E4922D281193C157CD61FCBC2E2682261AD848E68F1D9B87CB8905FCD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Y7-I6RALTQeCHEofKZQJkQ/zh-cn_image_0000002838710809.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA7552475DB033240AC4C42343BF5C8D786C48107868F4341981512EEF86570 "单击放大")
 
 6. H:CreateImagePixelMap和图片加载相关，再结合业务代码查看，可以看到是因为同步加载网络图片，建议修改为异步加载。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/9qGY4M8zS7ObuEuN48Lh2w/zh-cn_image_0000002793023598.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A109FD64A524EF94E7E3B0826D2CE09EB476CE5DC73A9E56756F0A9B44FFDBBA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/prsN2ZFDRkSVj79R6jVFdQ/zh-cn_image_0000002838710805.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDD5E9987C8BBF54C7E6FD9EB8405451C5CA1D81E8A0E22EE6FAE54575274AB "单击放大")
    > 说明
    >
    > 一般情况下，图片加载流程会异步进行，以避免阻塞主线程，影响UI交互。不建议图片加载较长时间时使用同步加载。

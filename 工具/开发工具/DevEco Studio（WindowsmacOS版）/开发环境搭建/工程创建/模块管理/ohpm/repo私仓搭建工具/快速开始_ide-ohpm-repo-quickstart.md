@@ -17,7 +17,7 @@
 
 3. 解压ohpm-repo私仓工具包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/rkDDJV3KQmCYTGU1CM6m1A/zh-cn_image_0000002821823405.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90A5E63A986A15A7D2A511F10695286672C27C3F88A0BCC25149C3D00EADCE6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/yxZqbCl8QcG7aruOurUNVA/zh-cn_image_0000002810430060.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=378D40100D9E85624D869ADE264DFCAB0A3C88798E39013A79B4D50546CE4C1E)
 4. 请将ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-faq#section1270373714319)path中，执行如下查询命令:
 
    ```screen
@@ -63,7 +63,7 @@
 
     结果实例：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/06OlUgjuRB61dC1IrIh6WQ/zh-cn_image_0000002821743409.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F9BDFE055C9285A13CA39861FFF2BE29DAEB7EF6A198EBF30925FCCE152EFA "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/T6Ped86KRii6g2NQw6eUJg/zh-cn_image_0000002838709989.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D6672F4DDE09107EFA0433FF573D9C073748971547D53B20E70608A4DBEE99 "单击放大")
 11. 安装成功后，**必须** 根据给出的提示信息刷新部署目录的环境变量，针对Windows系统和Linux/Mac系统，有不同处理方式：
     * Windows系统：关闭当前窗口，重新开启一个窗口。
     * Linux/Mac系统：在命令行中执行刷新命令：当shell为bash时执行*source ~/.bashrc* 或者.*~/.bashrc* ；当shell为zsh时执行*source ~/.zshrc* 或者.*~/.zshrc*。
@@ -78,7 +78,7 @@ ohpm-repo start
 
 启动成功，将会出现以下日志信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yw-SU3nDSs-msnSdeYgaFg/zh-cn_image_0000002821743389.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5C51B00032A74BB1DCB456427FFE4C35A0C4AAAD422A6491EA3F4263E161C8 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/69r9GYAnQcuCjVjHei68Cw/zh-cn_image_0000002838589971.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF689192200900C56662AAF5F7BF673D4C235389049BD4558ECDF8C2AA349EF "单击放大")
 > 说明
 >
 > ohpm-repo首次启动时，默认创建一个管理员账号，账号名称：***admin*** ，密码：***12345Qq!***。该账号在首次登录时，需要修改其密码，请修改密码后，重新登录该账号。
@@ -132,7 +132,7 @@ ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repo
    > 公钥和私钥存储在D盘的path目录下，公钥和私钥名称分别为my_key_path.pub和my_key_path。
 
 
-2. 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心 > 认证管理，新增公钥，将公钥文件（<your_key_path>.pub）的内容粘贴到公钥输入框中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/oqKnOxWmS4KOkewZFEpWHA/zh-cn_image_0000002821743393.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A44AB0A6728966C3087B529EC546F2E1494FF79E9E6896905EF9C009692B3F "单击放大")
+2. 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心 > 认证管理，新增公钥，将公钥文件（<your_key_path>.pub）的内容粘贴到公钥输入框中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/33u7WX3aTAKHnhRmnPuHgw/zh-cn_image_0000002810430064.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=462A5FB9FBF9495E3E52A0EC62398B4978513DE1B07CD87C3A4F793441F3743C "单击放大")
 
 
 3. 打开命令行工具，执行如下命令设置私钥路径。
@@ -142,7 +142,7 @@ ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repo
    ```
 
 
-4. 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心，复制发布码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ibogmO8ERL25va2izAiVlQ/zh-cn_image_0000002792863498.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=834892CB8947C57ABD272A01F5D4DD997AC68AFB85D37E0097C2F0A6DC611C2E "单击放大")
+4. 登录ohpm-repo私仓管理地址，单击主页右上角的个人中心，复制发布码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/MPQLMGtLSPyQxUpUD6mHYw/zh-cn_image_0000002810590052.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3091AC626A25DCF9527FA0D73AA4F75CB0BA5CEE03FE444A427881C53915B8 "单击放大")
 
 
 5. 将发布码配置到.ohpmrc文件中，可执行如下命令：
@@ -192,7 +192,7 @@ ohpm install @ohos/lottie --registry <配置的ohpm-repo私仓服务地址>/repo
 
 在Web页面用管理员账号登录ohpm-repo私仓管理地址，在个人中心 > 仓库管理中，点击管理三方包 > 上传三方包，包的后缀名必须为.har或者.tgz。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/ICJd1YK2Qd6YLp8R2nL2lA/zh-cn_image_0000002792863484.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=83178F1DF7D2376EB9947A52F724829C54FB0D46DDB8570CAF7CB3329BE65F2E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VefNcTHbQIiXUOuwnMwXOg/zh-cn_image_0000002810430054.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=C83F65ADF3FFB72D760EB53DDAD8E97C34D5C825E0FA549EA361F0BCA813FAD0 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/DXR_oH85QySLp2TnXnkGbA/zh-cn_image_0000002821823409.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC41964DF1D2786A386E26701F9CAF03EA8499065EBA1307B73203879920B633 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/DOfq8h6iTdC9ZznuSziFVA/zh-cn_image_0000002838589967.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2970B2E6F91A55C61E64EBDB1ACAF2A1426250E1029C0D110225EAC5847AC87 "单击放大")
 

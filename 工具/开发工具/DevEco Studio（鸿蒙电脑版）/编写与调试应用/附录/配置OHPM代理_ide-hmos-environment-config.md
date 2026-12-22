@@ -23,14 +23,14 @@
 
    填写并勾选以上信息后，点击确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/c6Lku8xfT0e6Ok_XqsXxwQ/zh-cn_image_0000002838446869.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=059C9FBA8BFB45493C7EE64A6D111607A12CDFDF3CFB61ACC79509AB0BD609FE "单击放大")
-3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/-VD5iTulQmSC6wRp7BQfQw/zh-cn_image_0000002810166938.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA6A6F648360DAB04DA477B1D30069AAA0AD1A8B59E1C2BD5A744634774C73F)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/2WZtPhhcTCOWDVSq-39TXw/zh-cn_image_0000002838446869.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8020110AA93C7374CBD70A4945AF7715C84C5EC8BBD922A99F2F1E9E353B806B "单击放大")
+3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/21ThYdZYQdO_65IMfFA5TA/zh-cn_image_0000002810166938.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7FE9876B5A30EB7D77A0A82AC6D3A3707E80BDB8BF85F847F7A259A11BE11B)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
 
    ```screen
    ohpm info @ohos/lottie
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/u8FCFBdgRf6HJIE79mPGKw/zh-cn_image_0000002838366859.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9F0D795A2CE294285DE41DA58D1C47AED9DECB9EF526B92C07E220B477C2DA "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/RfFfKTgxQsCdNX9lwOqNFw/zh-cn_image_0000002838366859.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B4F1E68CF1E688E852ADA42D910EFD7C9A6A76578DE2777BDB33F42091A4C05 "单击放大")
 
 > 说明
 >
@@ -79,5 +79,5 @@
 
    执行结果如下图所示，则说明代理设置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JzIlYa0vSj2HJOJoR5H60A/zh-cn_image_0000002838446871.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=4177D6811FD4B379FD8CF93DACA6E88ECEF30FF22B25D674236AD048A752A9BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/vH0v-px5QZmgre8VuXtIFg/zh-cn_image_0000002838446871.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1971993B007FDA009330434B7DCE05B0B14E01F752A70F820BE90C2995BA5E7)
 

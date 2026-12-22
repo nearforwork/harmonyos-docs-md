@@ -113,7 +113,7 @@ ohpm-repo**2.2.0**版本开始支持数据迁移功能。在ohpm-repo配置文�
 ohpm-repo install --config <配置文件路径>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dAOcslyHSSmaL4bp-7YLxg/zh-cn_image_0000002793023666.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=A96F6CD829071AB58A672A60C8FC6CE55D3E59DB5F002E5EFEE7A40707CBF77E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Vj1cpx__TiWXDXslC1zRRA/zh-cn_image_0000002838589919.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0363F640BE363A68B64E4CA642860969C2996C8D8074DC7A83D1300612890088 "单击放大")
 
 根据提示信息刷新环境变量，然后重新启动ohpm-repo。
 
@@ -121,7 +121,7 @@ ohpm-repo install --config <配置文件路径>
 ohpm-repo start
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/9UxdZmYbSZmjjiynHfCJQA/zh-cn_image_0000002821743613.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9B0FC12D1D7A9191B2689532CDE7DECBFDE1F96AFFB132E170F4C74BA4BCB6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/UHV_-W71QvONtjXZRkUu5A/zh-cn_image_0000002810590006.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C55A23F0FBF274E8860448B296C2CEADFF49AE06752D219DBF3909482A1916AE "单击放大")
 
 ## 使用迁移命令导入数据
 
@@ -156,7 +156,7 @@ ohpm-repo start
 
    数据导入成功后，可启动ohpm-repo服务并登录管理页验证。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/30UJSIkkSSmAOv72rauKyQ/zh-cn_image_0000002821823613.png?HW-CC-KV=V1&HW-CC-Date=20261217T034403Z&HW-CC-Expire=31536000000&HW-CC-Sign=2546EEE114C3F28A085DA5FEC5F526C1E8A809C7B359798C0E25FA2DC610FB5D "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Qv-1WtqPRk6c1ZlMoCplKA/zh-cn_image_0000002810590010.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=95597873A42F2AB69080949FB2F18752A2E4E76368A90DF56F1BD983E10185E4 "单击放大")
 
 3. 批量上传包到ohpm-repo配置的store目录。 使用[batch_publish](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-batch-publish)命令，将批量下载生成的batch_download_xxx.zip中的包依次发布到ohpm-repo。
 

@@ -7,7 +7,7 @@ DevEco Code提供终端用户界面（Terminal User Interface，TUI）和DevEco 
 * **DevEco Code TUI**：完整保留OpenCode的终端对话及Model、Provider、MCP、Skill配置能力，无需启动DevEco Studio，即可直接进行对话式开发与调试。
 * **DevEco Code Plugin**：需先在DevEco Studio中打开代码工程，提供可视化操作与配置能力，可在开发、调试环节与DevEco Studio深度协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/TWDliHTxQ_S2QKemRdnimA/zh-cn_image_0000002792863112.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0430B51A3E60A5B6F3DD4B54BA3091AB99514B1B5938BD11133D088135E00C4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EslJZBJjS-CbHi3ckMd2zg/zh-cn_image_0000002810431194.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=79891F98FE696F4D117859AD7F317C5C99E4A0849901E65BE4BF102256A3A1CC "单击放大")
 
 ## 约束与限制
 

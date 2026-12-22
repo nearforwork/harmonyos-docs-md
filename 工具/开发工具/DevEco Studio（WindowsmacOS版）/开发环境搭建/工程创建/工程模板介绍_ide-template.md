@@ -2,7 +2,7 @@
 
 DevEco Studio支持多种品类的应用/元服务开发，预置丰富的工程模板，可以根据工程向导轻松创建适应于各类设备的工程，并自动生成对应的代码和资源模板。同时，DevEco Studio还提供了多种编程语言供开发者进行应用/元服务开发，包括ArkTS、JS和C/C++。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KiD-SmIUQ1qRA9JUIe7-4Q/zh-cn_image_0000002793022606.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB8B286B1E4FBDA98F73070A18DFE17FCDDCB411CBE0CB551F85CF1F31732D7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/UwGMhxsTTe-qjt8AH74JnQ/zh-cn_image_0000002810431746.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFB09F883177793BA544FB597F4F5114F591F08EE82E8C6AFEBC5F5CBAEB2CC)
 
 工程模板支持的开发语言及模板说明如下表所示：
 

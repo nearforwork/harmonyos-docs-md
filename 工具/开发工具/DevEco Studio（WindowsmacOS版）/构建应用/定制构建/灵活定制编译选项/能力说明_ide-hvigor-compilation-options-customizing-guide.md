@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/v2t5Q8OCRpqSVC5oY5YSTA/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3F4513983A7A7982EAF41E13345E12971492C061EA33160EA307E650361CFB)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Hg724h8ETU6tERE5qMQ0pQ/zh-cn_image_0000002838592153.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=5227AB293F6E014BA21CB05F522131462DD3EF659861D55FF9EFEE0A6522AB39)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/CJC5jjKeTpWVrs7H2xpRww/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC78649DE795B2B5D1A1540378873512CF1800598E39C416882D884C857F14EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/76SleWeBQ2q1zFWX2Pe6Gw/zh-cn_image_0000002810432240.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD7AA677042D949A445D4E5EC62BD8C1FA858DF4CCC304064948B088CF68E54)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vDy8MXqGRniuqYwcdE_RYw/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EECB4B5FBE3F6E9FA24328BE0F865BFF9D2787465F0D7131F6E02C55FBB84A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RpOJAIUbTy-PuwM5p-oRrg/zh-cn_image_0000002838592151.png?HW-CC-KV=V1&HW-CC-Date=20261219T031101Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A75F9B136566CF254BC4FA84265605DD4FB0145EB75605F57252173FA6D031)
 

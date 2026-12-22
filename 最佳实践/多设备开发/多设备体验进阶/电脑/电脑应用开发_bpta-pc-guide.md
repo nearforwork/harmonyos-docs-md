@@ -16,9 +16,9 @@
 
 |产品名称|示意图|
 |:-------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**MateBook Pro系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Yg4yl0CCTC6nAb0-bjm0Bg/zh-cn_image_0000002838651025.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAD81E667E903240D46721A9B28390347AD78331F641009D00199039696883A6)|
-|**MateBook Pro S系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/1t9LesfUQmi94U_IZ9iBxw/zh-cn_image_0000002838771037.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A029897A15282811B3705E2BF28F21279E7D2A5BE30F4B251912DC0FE12718)|
-|**擎云HM650系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/uXoX7Qe4SYC8fqESMAyf2g/zh-cn_image_0000002810651108.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A10F40E01B6B8D0A7E71CB9B77D38E63604FB3C7B02FEAD14F79D445973DE9)|
+|**MateBook Pro系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xn5PDUnpQci9CdW7PNaG-g/zh-cn_image_0000002838651025.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE915D0ADABD7E93B08C6456BF70580DCA9938DAB378CB9E8B21E0CE7D23641)|
+|**MateBook Pro S系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/uYqbNVhFRAutTIF7bbX_wA/zh-cn_image_0000002838771037.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3545635C02B3AD76334780B1E6BEB5DFC9AA6B62CAFE652A1AA01833888513D9)|
+|**擎云HM650系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/p6QDWyI3TMW6qP8mb-Wixw/zh-cn_image_0000002810651108.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D134326A534CF3FA6695C47527140A4561D38614358BBD8A06F4A45740DCB3)|
 
 > 说明
 >
@@ -32,9 +32,9 @@
 
 以MateBook Pro设备为例，其效果图、分辨率以及横纵断点等参数如下表所示：
 
-| |MateBook Pro（笔记本形态）|外接显示器|
+|  |MateBook Pro（笔记本形态）|外接显示器|
 |:-------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/7hpPWPeyTSysgxqHSQtlzw/zh-cn_image_0000002810491106.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A9F25034F7C7A01421E619C0F2A46AC9791444F97298E90E0A3D4291FF03F0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/zHn9EzdCSDC8ElNQ6zhOHQ/zh-cn_image_0000002838651027.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=514C0655490116709D98F155125B681BD5110F5EF53BA2FFD5DD3AB6B163F0F1)|
+|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rIHXX_dUR1OS53u4QzM6-w/zh-cn_image_0000002810491106.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=654D0F0E12771E53348FDEEFB0E38729B1984EEA6BC1DF0B52937EDA73E0DAE2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZeMD-nGrRRSC-ntsB41nSg/zh-cn_image_0000002838651027.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2E7445C2AE969CAFE240FD29E364FBF3C66BCF443FC3AABD430F0FF2A14E127)|
 |**屏幕ID**|0|主显示器：0 外接显示器：与连接的MateBook Pro端口有关|
 |屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))|横屏LANDSCAPE|NA|
 |**分辨率(px)**|3120*2080|主显示器：3120*2080 外接显示器：取决于外接显示器的分辨率|
@@ -56,7 +56,7 @@
 
 |屏幕旋转角度（rotation）|0(0度)|1(90度)|2(180度)|3(270度)|
 |:------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xUE0iDz1RpWV6DCRkGTKdA/zh-cn_image_0000002838771039.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9027754EA8706BA028F32857F0CC418B7471D90AB2AC6CCD26206B06D8222B)|NA|NA|NA|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/5knExotgR0aeXcpvrfDWig/zh-cn_image_0000002838771039.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=030327B6B864D98099CA623E7E104C67EDE26EB9D0E3B042B9B85B3DB03ED34D)|NA|NA|NA|
 |前置相机镜头安装角度|0°|NA|NA|NA|
 |前置相机[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)|0°+0°=0°|NA|NA|NA|
 
@@ -64,7 +64,7 @@
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/EzcNwNOwQceQ5qAq1vhb6g/zh-cn_image_0000002810651110.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2172D0D5194789D6C9C81110FDD7EA5B6545B0A8036CDF30E371A371928A407)|NA|NA|NA|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/j-I_zTseRF2kdonPimmRrQ/zh-cn_image_0000002810651110.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B664FE61F185F96EF5358D097DB98063DB9420E7E45BA2D503271272290AF0)|NA|NA|NA|
 |前置相机镜头安装角度|0°|NA|NA|NA|
 |前置相机[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)|0°+0°=0°|NA|NA|NA|
 |后置相机镜头安装角度|0°|NA|NA|NA|
@@ -75,50 +75,6 @@
 > * 台式机默认无内置摄像头。
 
 ## 创新与体验提升
-
-### 窗口适配
-
-电脑设备默认以自由窗口模式运行应用，开发者需关注窗口启动配置、标题栏沉浸、窗口模式监听等以提升窗口化体验。
-
-* **设置窗口启动模式、尺寸和位置**
-
-  推荐开发者在module.json5配置文件中的[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)中配置窗口尺寸、位置、启动页和启动模式：
-  * 静态配置窗口尺寸和位置：应用首次启动的窗口和位置通过module.json5配置文件中的[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)静态配置，避免冷启动时在[onWindowStageCreate()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-abilitylifecyclecallback#onwindowstagecreate)中调用[moveWindowTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#movewindowto9)/[resize()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#resize9)调整布局而出现窗口跳变。
-  * 静态配置启动页，实现应用秒开：通过配置[startWindowIcon](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)字段和[startWindowBackground](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)字段，定制启动页图片和背景色。
-  * 配置全屏启动：在module.json5配置文件中的[abilities标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#abilities标签)下，取消supportWindowMode字段支持的floating，仅配置[fullscreen]或[fullscreen, split]。
-
-  开发方案请参考[设置应用启动时的窗口模式、大小与位置](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode#设置应用启动时的窗口模式大小与位置)。
-* **自由窗口标题栏沉浸**
-
-  在电脑设备的自由多窗模式下，窗口默认显示系统标题栏（含应用图标、应用名称及三键：最大化/还原、最小化、关闭）。开启沉浸式标题栏可以让应用页面延伸至标题栏区域，提升视觉一致性。具体适配要点包括：
-  * 隐藏标题栏并控制三键区大小；
-  * 将应用工具栏与窗口三键合一显示，右侧做避让处理。
-
-  实现方案参考[自由窗口标题栏沉浸](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#自由窗口标题栏沉浸)。
-* **开启窗口尺寸记忆**
-
-  通过setWindowRectAutoSave()可启用窗口尺寸记忆，应用下次启动时自动恢复上次关闭时的窗口尺寸和位置。开发方案请参考[设置应用启动时的窗口模式、大小与位置](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode#设置应用启动时的窗口模式大小与位置)中的窗口尺寸记忆部分。
-* **监听窗口尺寸变化**
-
-  用户拖拽缩放窗口、最大化/还原、分屏、横竖屏切换等操作均会触发窗口尺寸变化，应用需及时响应以保证内容正常展示：
-  * 调用window.[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-window-window#onwindowsizechange7)接口监听窗口尺寸变化，根据窗口大小刷新布局。开发方案请参考[监听窗口尺寸变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-mode#监听窗口尺寸变化)。
-  * 电脑设备屏幕尺寸、比例的跨度较大，推荐开发者结合[自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)和[响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)协同适配。
-
-### 外接显示器
-
-电脑设备支持外接显示器，可实现扩展桌面、镜像显示等多屏场景。外接显示器通常工作在扩展模式，应用可在副屏上创建窗口；镜像模式下副屏与主屏内容一致，无需额外适配。应用在外接显示器场景下，需关注分辨率、DPI差异，热插拔与显示模式切换响应，及跨屏创建窗口、拉起应用等操作。实现方案参考[适配多屏共存](https://gitcode.com/yangxueli_sylus/BestPractice/blob/master/zh_CN/multi-device-development/develop-once-deploy-everywhere/multi-device-feature-development/bpta-multi-device-screen-diff.md#适配多屏共存)。
-
-### 键鼠适配
-
-电脑设备支持键鼠交互，键鼠交互事件的适配应包含：
-
-* 鼠标悬浮效果：电脑设备中，应用内可交互UI组件建议适配鼠标悬浮效果。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-interaction#交互归一)进行适配。
-
-* 键盘快捷键：应用需支持常用快捷键响应，提升用户操作效率。开发方案请参考[交互归一](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-interaction#交互归一)进行适配。
-
-> 说明
->
-> 外接键盘时，系统默认提供ESC按键事件，若应用未监听ESC事件，则返回上一页。onKeyEvent事件是默认冒泡的，若按键事件已完成处理，建议在回调方法中返回true完成事件消费，避免事件继续向上冒泡，造成上层节点重复响应，导致按键事件被触发多次。
 
 ### 性能优化
 
@@ -250,10 +206,10 @@
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aYodaPi4RbO034KdD1n3Zw/zh-cn_image_0000002810491108.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D6E5F5A15C9D8C8B3BF4A69D3EAE3096B29B28B7873610B732EFC2121D329E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/qQ7-IYHhQUeTkGxqNyS01A/zh-cn_image_0000002810491108.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B4A3B6181E03A19D036050C2D9AAE94AE315B4869B2DF53E35E218FF5AF3D8)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/9rJnbu9LTVO_sc88zcCfRQ/zh-cn_image_0000002838651029.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=12A5364D16DEC763F58139B7F60CB9904FBA57A744CCD512E588AD1E742E0E89)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/wAzyFa9UTOSuOt4i863izw/zh-cn_image_0000002838651029.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=323655B2579E98984ABFE2ABCD61BD94796F4CFF21D1E453F6BCA63C272C94F9)
 
 > 说明
 >
@@ -285,13 +241,13 @@
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FOQl-X2URAaQzEshtZjFEg/zh-cn_image_0000002838771041.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2EC37F101BA06358F77FE606936F530E118FEAFB5E09FCBFDF523258CC3183F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oKAXWnd8Q6qUJsqWZUVHIw/zh-cn_image_0000002838771041.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E50CF5C85A92D9D11510C6766F894DCBD16AEBF2066CCFB592E18AB3CAF597)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选"兼容分发到PC/2in1的AppGallery"选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/7DXL1_o7RfWAjUk7_wO8LA/zh-cn_image_0000002810651112.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF8E4397A37DE04303944937420923D112532D96BB087C224060B9AAE68CCEE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/xfqDAT7cRIWvE0LOsuQjgQ/zh-cn_image_0000002810651112.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF7DF392DF280E29C152CC89C9D31D202F1784A404CC54C9D480293E346B77F7)
 > 说明
 >
 > 若在支持设备处选择"PC/2in1"上架，应用将不会进入兼容运行模式，系统兼容能力不会生效。
@@ -324,7 +280,7 @@
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/c_di6dLdSJaRLKaVl7G6nA/zh-cn_image_0000002810491110.png?HW-CC-KV=V1&HW-CC-Date=20261218T073834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0150BA60B6316297DE26C6BA2C795E040C3AB175A2948A8EA93F8B7F02ABA2E0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/zmCAUagIQxKParjUu7KDAw/zh-cn_image_0000002810491110.png?HW-CC-KV=V1&HW-CC-Date=20261221T123430Z&HW-CC-Expire=31536000000&HW-CC-Sign=813822501087ADAA8540078A2D1EC7D99793D173173A982B4E897EFAA28674E6)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。

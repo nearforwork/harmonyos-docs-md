@@ -11,5 +11,5 @@
 |Graphics Profiler|专为图形分析和优化提供的一种调试分析解决方案，可帮助OpenGLES游戏或Vulkan游戏以及其他图形类应用提升性能及解决绘制问题。|
 |二进制优化|运用程序的时间/空间局部性原理、结合处理器动态运行信息对C++编译的二进制程序（加壳/加密程序除外）进行优化，解决手机运行CPU负载高导致动作不流畅、画面卡顿等性能、功耗问题，具体可参见[业务介绍](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/binary-optimization-overview-0000001484225980)。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hnjsE6iWQL6RzuouP6Y07A/zh-cn_image_0000002497162154.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=884F01258745AE13F582D5B0E046F3FDE146A1AAC2158EA5EFAC7E24EA6601CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hnjsE6iWQL6RzuouP6Y07A/zh-cn_image_0000002497162154.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EFFECAAC979034AF01170058744108D262CE66B7E649F3C70007F2A0E53AEE8)
 

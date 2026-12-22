@@ -18,7 +18,7 @@
 
 参考[生成Client Model](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-modelclass#section1037851593420)生成云数据库对象类型的端侧模型，如下图初始化代码中的Client Model示例"ets/pages/CloudDb/Post.ts"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wL2ycttKQFS5eWzB9iID6w/zh-cn_image_0000002295988348.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1D3B1B66C8C1A0AF8FD66BBD200E0DD9D3C48F2396871C85E8B97A525A2215)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/MQ-q5xPiRGu5vBfdPBaoFg/zh-cn_image_0000002295988348.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC8970614DE1C03DA0994B882BD97033C2EF01D57C69BCF7E35CB51CC1194ED)
 
 ## 访问数据库
 

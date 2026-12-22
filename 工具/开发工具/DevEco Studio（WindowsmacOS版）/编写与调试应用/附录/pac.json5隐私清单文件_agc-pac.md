@@ -11,10 +11,10 @@
 
 ## 创建pac.json5文件
 
-* 开发App情况下，选中AppScope目录新建pac.json5文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UZZ4sgHLSW-j3NPcViLlyA/zh-cn_image_0000002821742919.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB25F43225F603D0B242BD009A2522EAB5A0C65113B9056BAC6200D0BF152D96)
+* 开发App情况下，选中AppScope目录新建pac.json5文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/34Pgxb6LSpqxy2vd0FYHjA/zh-cn_image_0000002810431864.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4CEC7BAD5F7E0405655ACD47A23E527E658251688E590CCE43081E3625452A)
 
 
-* 开发HSP或HAR情况下，选中HSP或HAR模块目录新建pac.json5文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/9RJ-1GdiSAy-Q5sAqvFFlQ/zh-cn_image_0000002821742921.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=048FD994DE00ACBBAF70B550C259D9305C2EA3B788035E13B791FB33F19EE289)
+* 开发HSP或HAR情况下，选中HSP或HAR模块目录新建pac.json5文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/tboTB0HkQveIEk74E7s30g/zh-cn_image_0000002838591777.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=12DF1BBCC341AB79F9F16E1DC1E1F50C837C0D0D96361C42F6872DEA9BE01B69)
 
 ## 配置文件结构
 

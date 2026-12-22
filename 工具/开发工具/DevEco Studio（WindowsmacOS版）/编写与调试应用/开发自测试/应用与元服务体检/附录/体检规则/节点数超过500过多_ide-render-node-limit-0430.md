@@ -27,7 +27,7 @@
     H:APP_TABS_FLING
 * 以H:APP_LIST_FLING泳道为例，如下图： 在泳道时序范围内，每一个RenderFrame为一帧，找到这一帧所有的ProcessedNodes字段，提取节点数累加求和（每一帧可能对应多个ProcessedNodes，所以需要累加求和），即每帧渲染的节点数 = Σ ProcessedNodes。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Rxt2el-MRdWpuAfcfIEeeg/zh-cn_image_0000002821743669.png?HW-CC-KV=V1&HW-CC-Date=20261217T034404Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC5AD1C2804A054B45CA587FECA9E6B8B77786A43D0C2A534B76143B996B0E1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WeL_f1dRQF2laJoGX_E46w/zh-cn_image_0000002838712037.png?HW-CC-KV=V1&HW-CC-Date=20261219T031103Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F31629737B602ED7AF2C1352EADEDE414F6B48707BE4C9966A31ECF3333D8D0)
 
 ## 计算逻辑
 

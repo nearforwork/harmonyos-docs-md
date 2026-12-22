@@ -6,8 +6,8 @@
 
 1. 选中ets文件夹下的pages，单击鼠标右键，选择**新建** **> Page** **s >** **Empty Page** ，创建一个普通页面，展示基础的Hello World功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/KfDdKtfAS26REg1Xvf-ctA/zh-cn_image_0000002810327024.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F95611A59C0CEF9C28A8EF0A74297959A5C2C8245266B35D594F3025055F3E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/T25m8ztDS4qAfF-Tv2FMSw/zh-cn_image_0000002810327024.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB6F98C400BA380CBF9AEA66CC3B2848A0C39F6FF808FE447AF4FE920C6389B2)
 2. 输入**Page** **名称** （由大小写字母、数字和下划线组成），单击**确认** 完成添加。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/rbDpXgFVQ1SxyUAkmB_Hpg/zh-cn_image_0000002838366957.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=77E2CF971747F1713C5520576F14BFDA9C90F77B13A1B46E28AD287E983B79F1 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/IbeiS4aUQzadfRMnGBcazg/zh-cn_image_0000002838366957.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E597C59803B761B8FFD2EF8890491E3551E2EB8B040C3D972BFF9C3D382E474 "单击放大")
 

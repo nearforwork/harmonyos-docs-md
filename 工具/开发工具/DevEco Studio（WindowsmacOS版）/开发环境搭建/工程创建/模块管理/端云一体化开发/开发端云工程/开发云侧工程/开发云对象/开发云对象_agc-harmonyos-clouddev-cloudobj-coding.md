@@ -15,7 +15,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XQvVeRjbS3-l3t1CFBs5lQ/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=514920E68D1B979CA14926CF24A5E1322B67D782FE3AB2A16FC866D33843473A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/BhwwERlST9e9cjnCUUheqg/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3C967EAC4036645FEB6018DF6A4FDFDD92E85ABDD925035BBE5ECC9FE3B9FB1)
    > 注意
    > * 云对象是无状态性的。云对象部署至云侧后，每一次调用都可能是不同的后台节点，因此在云对象上定义类成员变量是无意义的。从一个Method中对一个类成员属性赋值，然后期望从另一个Method去获取类成员属性，这样的做法是错误的。
    > * 云对象无需编写构造函数。云侧在收到对云对象的某一个函数的请求时，会调用云对象的默认的无参构造函数。
@@ -30,9 +30,9 @@
    >
    > 右击"package.json"文件，选择"Run 'npm install'"菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/BBnF9fXORWS_FnC2cHFqTA/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF249B6FF4060B6ABEFD16E430C1354A1BAB8219D7B5DE5EA02534E7482A99A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bYTdz2RaQHWQtYBAckvK_w/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6428266D6EA43DA8B7AB6F4E754B88D74D39E6FFAD0676DF2EA1D007E01E4754)
 
    所有安装的依赖包都会存储在当前云对象的"node_modules"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/_VoUqce-SlyesFeiik9TDg/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6704EE1B5C046A57963061432D14A01205C65476B4C35DBDC225FDF1620D1D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CqzUWIrUTH2iGx8-VEpzNw/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B240421BFB9A4290EFE3E70B9952DEB1D44D6E33DE4375FB06D02E7970D6F62)
 

@@ -71,51 +71,51 @@ python -m pip install hypium-6.1.0.210-py3-none-any.whl
 
 Ⅰ. 访问华为开发者联盟官网[下载页面](https://developer.huawei.com/consumer/cn/download/deveco-testing-hypium)下载DevEco Testing Hypium安装包，下载后解压该安装包，找到其中的hypium-pycharm-plugin-6.1.0.210.zip（该版本号仅做示例，请以实际版本号为准），此文件为插件的安装包，无需再进行解压。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ZuaCiI3VSVmXDhDCYWg2DA/zh-cn_image_0000002633533148.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2F2CB56356A090B606F9227DABFA76C1ECA0F2AE7C0435D13DA5C5B79C63D99 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ZuaCiI3VSVmXDhDCYWg2DA/zh-cn_image_0000002633533148.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2051711995459FA1E5F7DED1016E349300FB7CB8ABB0CFDAFEC032E76B258C8F "点击放大")
 
 Ⅱ. 打开PyCharm后，点击File -> Settings -> Plugin -> 齿轮图标 -> Install Plugin from Disk。在弹出的文件选择器中，选择第一步下载的hypium-pycharm-plugin-6.1.0.210.zip（该版本号仅做示例，请以实际版本号为准）离线安装包，完成安装。安装完成后，重启PyCharm即可使用新安装的Deveco Testing Hypium插件。
 > 说明
 >
 > 在6.0及以后的版本中，DevEco Testing Hypium插件在下载包中的名称由"DevEcoTesting-Hypium"修改为"hypium-pycharm-plugin"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NlW5fyQLSTm7qTiHvWZFxg/zh-cn_image_0000002633533186.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16B6A1053DD21D53C905C4108E8FEACE56BB1A107A1EDF6426D650026E1958C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/NlW5fyQLSTm7qTiHvWZFxg/zh-cn_image_0000002633533186.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDEF2BB182A374050F0E398B92087FD91E5692ED50C610660933B4FB5FAE2B63 "点击放大")
 
 安装完成后在Plugins界面可以看到DevEcoTesting-Hypium插件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7A3jcaNKQxWrhuvWM75QSQ/zh-cn_image_0000002633693104.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD39E1FFF2E30F655694530AE86A1F26A5F33987EC047AA0A233FCF1F584E99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7A3jcaNKQxWrhuvWM75QSQ/zh-cn_image_0000002633693104.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=034833E15CFF7175274166D12D333B4E97E80356FA3E492DA85F56EE0FC1345E)
 
 * **插件功能**
 
 PyCharm有三个主要的开发功能区，如下图所示。DevEco Testing Hypium插件在不同的开发功能区提供了对应的用例开发辅助功能，在PyCharm的设置面板中提供了插件的设置功能，在PyCharm的工程新建面板中提供了用例工程模板创建功能，下文分区域介绍这些功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gpGkrxMKQBy_HoWQWfMrKg/zh-cn_image_0000002633693072.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F7EFC2AA03BB84A5EC174E69BBF994F41D1D624C99B215CB1174132F581FD5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gpGkrxMKQBy_HoWQWfMrKg/zh-cn_image_0000002633693072.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECBBD692F1B580304882576C95AF77DBD0CCCBE8525A4F2C44DD0DCD50793B4C "点击放大")
 
 **Ⅰ. 项目文件区域**
 
 在项目文件区域右键点击项目目录或者文件，选择DevEco Testing Hypium，弹出对应的功能菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1oB7QyWUTAWinGEASyrHVw/zh-cn_image_0000002633533204.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF11A1F9E34A6A398446DBE619F6AAE57A46588F6601DB5B58F2E6B20F9F106A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1oB7QyWUTAWinGEASyrHVw/zh-cn_image_0000002633533204.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D73841A14136E3CB59978808D3CB2DBBB2250897CCE38AA609142862C06F478)
 
 功能菜单根据选择的目录和文件不同存在区别，详细参见下表：
 
 |序号|功能|图片|说明|注意|
 |:-|:--------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|
-|1|执行当前目录|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/nigAXodVSbmu6HCLnW0bIg/zh-cn_image_0000002633693078.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A5A64158CCE058C574AB66A91FCC1F9B4AB6CD5F5C021760F371DBC6BBD75C "点击放大")|执行当前目录中的所有测试用例。|此功能仅右键选中文件夹时可用。|
-|2|一键执行当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/MeoHNrYvRJaTjr4aN2qGiA/zh-cn_image_0000002633693086.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B574080317A636742BFE5482C44BDD3266D113258F123E17E0E8485F9DB11A9A "点击放大")|执行当前选中的测试用例文件。|此功能仅右键选中测试用例对应 Python 或 JSON 文件时可用。|
-|3|生成 Hypium 模板用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Er9gUtz1R6eWxs7zPIGc0A/zh-cn_image_0000002663932259.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=746BE17528C8042C7C3D965B65B211E496A860F81C25A9696F71BE840BCC2BD3 "点击放大")|在当前选中的目录下生成测试用例模板文件。|  |
-|4|生成 Hypium 模板测试套|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Er9gUtz1R6eWxs7zPIGc0A/zh-cn_image_0000002663932259.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=746BE17528C8042C7C3D965B65B211E496A860F81C25A9696F71BE840BCC2BD3 "点击放大")|在当前选中的目录下生成测试套模板文件。|  |
-|5|生成测试服务包|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/wl8TUF7PTSevkId4P92NNA/zh-cn_image_0000002664012329.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACCF314A77D7F2B370036BFB8B03E0B827927BC563A221E40C303BC74EAF962 "点击放大")|该功能支持生成"回归测试"和"场景化性能"两种类型的测试服务包模板，用户可根据实际需求填写配置项，完成设置后即可生成对应的测试服务包。|1. 该功能仅在右键点击项目根目录时可用，选中其他目录无法触发此功能。 2. 项目根目录下需要包含 testcases 文件夹。 3. 项目根目录下需存在 setup-sceneperf.py 或 setup-regression.py 文件之一，以支持相应测试服务包的生成。|
+|1|执行当前目录|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/nigAXodVSbmu6HCLnW0bIg/zh-cn_image_0000002633693078.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F4D240A61408F0BAEA957312D0FFB83CD9F9C3026ED07D838CB21503E20344 "点击放大")|执行当前目录中的所有测试用例。|此功能仅右键选中文件夹时可用。|
+|2|一键执行当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/MeoHNrYvRJaTjr4aN2qGiA/zh-cn_image_0000002633693086.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E42B2726682B90ACFCD59660D9FA08A39A0B272FA5762605F12EF0F57BF4F6E "点击放大")|执行当前选中的测试用例文件。|此功能仅右键选中测试用例对应 Python 或 JSON 文件时可用。|
+|3|生成 Hypium 模板用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Er9gUtz1R6eWxs7zPIGc0A/zh-cn_image_0000002663932259.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46AC543943E9939A841D7E530765F64A03F31C7AAE33B06FB4CF686B66D6F70 "点击放大")|在当前选中的目录下生成测试用例模板文件。|  |
+|4|生成 Hypium 模板测试套|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Er9gUtz1R6eWxs7zPIGc0A/zh-cn_image_0000002663932259.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46AC543943E9939A841D7E530765F64A03F31C7AAE33B06FB4CF686B66D6F70 "点击放大")|在当前选中的目录下生成测试套模板文件。|  |
+|5|生成测试服务包|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/wl8TUF7PTSevkId4P92NNA/zh-cn_image_0000002664012329.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A75D77873CBD120C0A09EEBACFB6541EF183C6AB7B0B77EA185EA34769B017 "点击放大")|该功能支持生成"回归测试"和"场景化性能"两种类型的测试服务包模板，用户可根据实际需求填写配置项，完成设置后即可生成对应的测试服务包。|1. 该功能仅在右键点击项目根目录时可用，选中其他目录无法触发此功能。 2. 项目根目录下需要包含 testcases 文件夹。 3. 项目根目录下需存在 setup-sceneperf.py 或 setup-regression.py 文件之一，以支持相应测试服务包的生成。|
 
 **Ⅱ. 代码编辑区域**
 
 |序号|功能|图片|说明|注意|
 |:-|:-----------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------|:------------------------------------------------------------------------------------------|
-|1|一键执行当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3914F89A55001F3604F83A54BF37E396B8230ACCA79A62D8370F6E44F20DEDE "点击放大")|执行当前文件对应的测试用例。|此功能仅在当前项目根目录下存在config文件夹时可用。|
-|2|一键调试当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3914F89A55001F3604F83A54BF37E396B8230ACCA79A62D8370F6E44F20DEDE "点击放大")|以调试模式执行当前文件对应的测试用例|此功能仅在当前项目根目录下存在config文件夹时可用。|
-|3|选区快速执行|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3914F89A55001F3604F83A54BF37E396B8230ACCA79A62D8370F6E44F20DEDE "点击放大")|快速执行选中的代码片段，无需运行整个用例。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。|
-|4|选区快速调试|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3914F89A55001F3604F83A54BF37E396B8230ACCA79A62D8370F6E44F20DEDE "点击放大")|以调试模式快速执行选中的代码片段。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。|
-|5|生成Hypium模板代码|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/b1sgCsEtQsOYoahXccaixA/zh-cn_image_0000002664012297.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CEB9CC89CEB43FF736041C8ED6F1717E9990AE7E10A107D3D6FA5CE9A91D28 "点击放大")|快速生成内置的模板操作代码。|  |
-|6|函数快速执行|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YT9ISWcWQO6FF3us2mQHfw/zh-cn_image_0000002633693114.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1847B8FE2E115558D7BBCE2D1D009E072B37BC7A58802535D0D7777BF73FC878 "点击放大")|快速执行测试用例中的指定生命周期函数。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。 3. 此功能仅在当前编辑的文件为Hypium测试用例Python文件时可用。|
+|1|一键执行当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164AFDCD2DC3837D99BAB6439AF9B951C6B37EA43FBE72926B4EAB576324D77 "点击放大")|执行当前文件对应的测试用例。|此功能仅在当前项目根目录下存在config文件夹时可用。|
+|2|一键调试当前用例|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164AFDCD2DC3837D99BAB6439AF9B951C6B37EA43FBE72926B4EAB576324D77 "点击放大")|以调试模式执行当前文件对应的测试用例|此功能仅在当前项目根目录下存在config文件夹时可用。|
+|3|选区快速执行|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164AFDCD2DC3837D99BAB6439AF9B951C6B37EA43FBE72926B4EAB576324D77 "点击放大")|快速执行选中的代码片段，无需运行整个用例。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。|
+|4|选区快速调试|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Iglq4kCbTwOquc7lzlA3aQ/zh-cn_image_0000002633533150.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D164AFDCD2DC3837D99BAB6439AF9B951C6B37EA43FBE72926B4EAB576324D77 "点击放大")|以调试模式快速执行选中的代码片段。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。|
+|5|生成Hypium模板代码|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/b1sgCsEtQsOYoahXccaixA/zh-cn_image_0000002664012297.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B607B7B765C092898C8977B8B7FCF9240123828EE7A1DDF2934515CE961863CA "点击放大")|快速生成内置的模板操作代码。|  |
+|6|函数快速执行|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YT9ISWcWQO6FF3us2mQHfw/zh-cn_image_0000002633693114.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F68484D7278C00E7FF946FE11FF715800C99892357B2D03B6368170063E9550 "点击放大")|快速执行测试用例中的指定生命周期函数。|1. 此功能仅在正常连接被测设备时可用。 2. 此功能仅在当前项目根目录下存在config文件夹时可用。 3. 此功能仅在当前编辑的文件为Hypium测试用例Python文件时可用。|
 
 **Ⅲ. ToolWindow区域**
 
@@ -130,7 +130,7 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 设备选择界面如下图所示， 若首次进入该界面，或设备状态发生变化，需点击"刷新"按钮以更新设备列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dmCoba57Rd2fALTl9DFjbA/zh-cn_image_0000002663932235.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3DBBAFC0BE732B035F1948DC88F573BD46D67CBFE533D9385DD19BE1650EC07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dmCoba57Rd2fALTl9DFjbA/zh-cn_image_0000002663932235.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9616371868BD28F6CD637F6365C1212C880755BE0E389B0DE4C480530E29886)
 
 设备信息说明见下表：
 
@@ -140,8 +140,8 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 |2|设备类型|该参数为设备连接通道类型，仅支持 hdc 连接，对应设备类型显示为 HDC。|  |
 |3|设备状态|该参数显示当前设备是否支持使用 UiViewer 工具："OK" 表示该设备可用；"NOT_SUPPORT" 表示设备不可用。|  |
 |4|设备编号|该参数用于在多设备同时投屏时配置各设备的显示位置，用户可手动进行调整。 在双设备投屏界面中，默认情况下，设备编号为 dev1 的设备显示在左侧，设备编号为 dev2 的设备显示在右侧。|  |
-|5|添加远程设备|点击后会弹出远程设备IP添加面板，可以在此填入远程设备所在电脑的IP和hdc端口，以此来发现远程电脑上所连接的hdc设备。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lJZOa_W6TnuxDwnStzU6gQ/zh-cn_image_0000002633693108.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B343B4A29F639D991D506E384C0FAF0E349C05A4E11D6BE46F425BDA16384C "点击放大")|
-|6|删除远程设备|在管理远程设备面板中，可以在之前添加的远程 IP 对象上右键，点击删除按钮进行删除|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/o4iL_8ssSzSWNtEIujytrQ/zh-cn_image_0000002663932251.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B126963DE93D2400A6B61D33C115E3FF49906A21CFD1C5A9D62DF58815D1BC "点击放大")|
+|5|添加远程设备|点击后会弹出远程设备IP添加面板，可以在此填入远程设备所在电脑的IP和hdc端口，以此来发现远程电脑上所连接的hdc设备。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lJZOa_W6TnuxDwnStzU6gQ/zh-cn_image_0000002633693108.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=38DE0EB46FC3108FBD3BDE936E72BD108FBB3BCF805F7046388FD63FFD376ACB "点击放大")|
+|6|删除远程设备|在管理远程设备面板中，可以在之前添加的远程 IP 对象上右键，点击删除按钮进行删除|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/o4iL_8ssSzSWNtEIujytrQ/zh-cn_image_0000002663932251.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=49547F39D222637FC93CAC650539BF7A8630763BD8D5C0270DB94B4C8287512E "点击放大")|
 
 设备选择界面最多支持同时选择两个设备进行投屏。
 
@@ -150,7 +150,7 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 **单设备投屏界面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/WuKv7du8TOyqZ8_wO6Ubwg/zh-cn_image_0000002633533184.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C696DF902FDD871CEFD0CA5CBFD74D9884A99D08325F1E893CAE3F86C64E41D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/WuKv7du8TOyqZ8_wO6Ubwg/zh-cn_image_0000002633533184.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA770EE1AE3033E49BDA735B151D719ACFBAC1126525C2D0D0728CCEF5309741 "点击放大")
 
 **功能说明：**
 
@@ -164,10 +164,10 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 |序号|图标|功能|说明|
 |:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------|:-------------------------------------------------------------------------------------------------------------------------------|
-|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T-_jiv0oTXaovI7oZ9dvKQ/zh-cn_image_0000002664012305.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0DB895E44036F52DCA45600279E4309720131077D20F63DFEA8513CDD5DFD1)|查看控件|点击该按钮进入控件查看模式，插件会读取设备当前的控件树和屏幕截图，并显示到界面上（此过程需要一定时间，在鼠标光标处于转圈状态时，请勿点击其他按钮，以免操作冲突或导致异常）。在控件查看模式下再次点击该按钮，可退出当前模式，返回实时投屏模式。|
-|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/kbcOYzKtRTmpIDPuwnrLNg/zh-cn_image_0000002633533166.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E748C3B21C8BA97E0E704DF2E14AF8E5DFBCBF194D4CB801D98ADAF19868A0)|进入高级控件查看模式|点击该按钮进入高级控件查看模式，系统会根据鼠标移动实时高亮对应控件，并持续展示其控件信息。点击某一控件信息后，将自动切换到普通控件查看模式，并定位显示该控件在控件树中的详细信息。 处于高级控件查看模式时，再次点击该按钮，可退出当前模式，则返回实时投屏模式。|
-|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Bmdj7xzLQU6dnfEbt2PxyQ/zh-cn_image_0000002633533194.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03E4E4856D281F9BE1476A816A1D3C813FB6EF6A7DA99128648AD3961F00F84)|录制 Hypium 测试用例脚本|点击该按钮进入操作录制模式，在此模式下，用户点击或操作投屏画面中的控件时，系统将自动识别操作行为，并在编辑器当前光标位置生成对应的 Hypium 自动化测试脚本代码。 处于操作录制模式时，再次点击该按钮可退出当前模式，返回实时投屏模式。|
-|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dRlVs-4HSZ6jJJ362fsorg/zh-cn_image_0000002633693112.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D4DFFA717A04F27CBBE5EAC9AB97BB1A7C37149224DC41134755EFC26D6158)|刷新控件|如果设备界面发生变动，可点击此按钮重新获取当前页面的最新控件信息。|
+|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T-_jiv0oTXaovI7oZ9dvKQ/zh-cn_image_0000002664012305.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A40557FFF173CF29BD754583E24DD5005AF852AB37B725331DDAB6D45A7442F7)|查看控件|点击该按钮进入控件查看模式，插件会读取设备当前的控件树和屏幕截图，并显示到界面上（此过程需要一定时间，在鼠标光标处于转圈状态时，请勿点击其他按钮，以免操作冲突或导致异常）。在控件查看模式下再次点击该按钮，可退出当前模式，返回实时投屏模式。|
+|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/kbcOYzKtRTmpIDPuwnrLNg/zh-cn_image_0000002633533166.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F46C3DF4E1DD31E0A77A3AE761BD2FF04665FAF5300658750A667A804225A56)|进入高级控件查看模式|点击该按钮进入高级控件查看模式，系统会根据鼠标移动实时高亮对应控件，并持续展示其控件信息。点击某一控件信息后，将自动切换到普通控件查看模式，并定位显示该控件在控件树中的详细信息。 处于高级控件查看模式时，再次点击该按钮，可退出当前模式，则返回实时投屏模式。|
+|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/Bmdj7xzLQU6dnfEbt2PxyQ/zh-cn_image_0000002633533194.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF1E21F76F57DCEF598224E6A292F401098F5580BBC83A3EE0ADCA994FE8D65)|录制 Hypium 测试用例脚本|点击该按钮进入操作录制模式，在此模式下，用户点击或操作投屏画面中的控件时，系统将自动识别操作行为，并在编辑器当前光标位置生成对应的 Hypium 自动化测试脚本代码。 处于操作录制模式时，再次点击该按钮可退出当前模式，返回实时投屏模式。|
+|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dRlVs-4HSZ6jJJ362fsorg/zh-cn_image_0000002633693112.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30161B23E2A593F9E3969E1EC574EE85FA65D169E59C72C9D64ACE9F2A45E67)|刷新控件|如果设备界面发生变动，可点击此按钮重新获取当前页面的最新控件信息。|
 
 **工具区2：**
 
@@ -175,12 +175,12 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 |序号|图标|功能|说明|
 |:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------|:-------------|
-|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/a9pkw91RS9-O1qIVS2yGDA/zh-cn_image_0000002664012315.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=057A2D838AE702BA6D2144E3485BE7C72630351B5543E663F6CB1DE8DC3097D3)|提高音量|点击后对设备进行音量加操作。|
-|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FAPUZ_A9RKCPhjzaG94FzA/zh-cn_image_0000002633693096.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=885987411B29D9B557FC226CE4B1431B7C51BD237BD85C44B6B94655329CC5A6)|降低音量|点击后对设备进行音量减操作。|
-|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/abDtyoekTGC6OBLPVqQPtw/zh-cn_image_0000002664012311.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8018E2DBF190B84279C28D07D569DEB182FC1D19FAABF9A354AF43CFB2E8A5)|触发电源键|点击后模拟按下设备电源键。|
-|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_CZ5c5fiSXyTpKU8Ogd-KQ/zh-cn_image_0000002633693106.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6829CB8C753B6EF46C8AC1687EF6C5369BAE27C7D1A5642411F3B95EB17C472)|执行重启操作|点击后重启设备。|
-|5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Ac7wkkLMQ12ck9r1ZUHsNg/zh-cn_image_0000002663932273.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=354C49F769B4257A32431382B42D032D15F2B98EACDB9120F1E783F6A716F7D5)|触发返回键|点击后模拟返回键操作。|
-|6|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/m6bGGHaOSCy9RwYJpSza0A/zh-cn_image_0000002633533202.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A6D04010002D07ECF5C6243D6132E38336A1034A9136C276CEAB59A047D38F)|触发返回桌面操作|点击后模拟返回桌面操作。|
+|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/a9pkw91RS9-O1qIVS2yGDA/zh-cn_image_0000002664012315.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=67CDDF9766DFD7B4925D8EB51D62CBA5D18BDB1CA1F2A765344FB3B51541AA9B)|提高音量|点击后对设备进行音量加操作。|
+|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FAPUZ_A9RKCPhjzaG94FzA/zh-cn_image_0000002633693096.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CCAC92D2F453CAD7596F8A058E09DE0251343C836554CD3565BA5105C3C4F58)|降低音量|点击后对设备进行音量减操作。|
+|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/abDtyoekTGC6OBLPVqQPtw/zh-cn_image_0000002664012311.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DE3B2C16901C8AACFB0AF54035126C2FEB32C5B1105F15564C7307FBF8A2EA)|触发电源键|点击后模拟按下设备电源键。|
+|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/_CZ5c5fiSXyTpKU8Ogd-KQ/zh-cn_image_0000002633693106.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E294233CB2B6BEE21E0950E53013B8A3B9421873F35DD519DCDCD8116D50C2)|执行重启操作|点击后重启设备。|
+|5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Ac7wkkLMQ12ck9r1ZUHsNg/zh-cn_image_0000002663932273.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4FABEDA17D2C0451E80A3DB35C93D3237A81617B138C21CCC4FCD70FA882FA)|触发返回键|点击后模拟返回键操作。|
+|6|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/m6bGGHaOSCy9RwYJpSza0A/zh-cn_image_0000002633533202.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=682A0910B0B584D88B0B10B2DC8B861543DC0863E4843F8CE063A1F00A23388C)|触发返回桌面操作|点击后模拟返回桌面操作。|
 
 **工具区3：**
 
@@ -188,16 +188,16 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 |序号|图标|功能|说明|
 |:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:----------------------------------------------------------------------------------------------------------------------------|
-|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bKiJPwrMThWuySEESu1KUA/zh-cn_image_0000002664012285.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7D8D5EDF178DF636A4D834A186261089DBE50A66333BC307D3D59EF3B6DB7E0)|查看设备信息|点击后在"设备信息展示区"显示当前设备的信息。|
-|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iX7vZ4CbRxKkMKFqk6hQQg/zh-cn_image_0000002664012309.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=90FFB0B178732C5E83B267628278FE4F61092F3B1329B0D5F1DADA458F2F5770)|执行全屏截图|点击后会将当前屏幕画面保存至当前项目的"resource"文件夹下的"Hypium"目录下。|
-|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/G5VxyOAkRKuz2WPzgRRKEA/zh-cn_image_0000002633533156.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F744F0C2706517C26257C3CF3289AE62391BDB345B1C741C7FC07EF9BB79025D)|执行区域截图|点击该按钮后，设备显示界面将进入区域截图状态。此时，在设备画面中按住鼠标左键并拖动，可自由框选需要截图的区域。松开鼠标后，系统将对选定区域进行截图，并自动保存至当前项目的 resource/Hypium/ 目录下。|
-|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/YAED4JS_QpGRytlACumvsg/zh-cn_image_0000002663932227.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=44EBDDC6B1CC84F45A0D869189DF8ACD92627009B673FDFF392DAC0673818D48)|切换竖屏|将设备屏幕方向设置为竖屏（Portrait）状态。点击该按钮后，设备将旋转显示方向至竖屏模式。此操作会向设备发送系统指令，实际效果取决于当前应用是否支持方向控制。|
-|5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/A7qmlAc5Qbq62zY3Vf506A/zh-cn_image_0000002633533196.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF2EBE930232A3B2306BFF9B42E42230ECA9A647E792899DB75654D23741796A)|切换横屏|将设备屏幕方向设置为横屏（Landscape）状态。点击该按钮后，设备将旋转显示方向至横屏模式。此操作会向设备发送系统指令，实际效果取决于当前应用是否支持方向控制。|
-|6|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/sa-TKZLOR6maNMVa6CyAAg/zh-cn_image_0000002633693068.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=08281875AD32F4BDDF032EE18197ECA8CDBF957ACAE65D531765C349C521E9D3)|安装应用|点击该按钮后，用户可以从本地计算机选择一个 HAP 文件安装到连接的设备中。|
-|7|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1A35t6ErSEe7udnrBHIVLQ/zh-cn_image_0000002633533188.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2A55D381EC54D5B072B091EEF02757D81435F223EF70EB709D3A5FDBF8DCCD)|卸载应用|用户可对当前连接设备上已安装的应用程序进行卸载操作。点击该按钮后，系统将获取设备上已安装应用列表，用户可从中选择目标应用并执行卸载。|
-|8|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/01DmeDjDTv219SlaOMehlw/zh-cn_image_0000002663932245.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=19876652AAC9BCF2A564EAA5A0CD3BD62D60C2FCD5864535E8635F48DC3DFE86)|发送文件|用户可以从电脑本地选择单个文件或整个目录，通过此功能将其发送至设备端指定的存储路径。|
-|9|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bs0YeJlAQayBil-PRkG-Tw/zh-cn_image_0000002633693100.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F8DAB7A3A55018335699B9BA6B6A7C4D71FE20A06C0BBF40D598F2C727E8E3)|管理应用|点击该按钮后将打开一个独立的应用管理界面，用户可以在应用管理界面安装和卸载应用。|
-|10|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UEGaXYm7RemjeXkjmDUG3Q/zh-cn_image_0000002664012291.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8CCDB4994842263876922BF24F2F76642D060AC1F612830C276C06DDF390BF9)|录制文本输入|此按钮在进入录制状态后才能够使用。点击此按钮后将进入录制输入状态，此时点击界面上要进行输入的文本框控件后，会弹出一个输出框；用户在输入框中输入要插入的文本后点击确定，此时工具便会在代码编辑区光标处生成录制出的文本输入语句，同时设备侧也会自动输入文本。|
+|1|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bKiJPwrMThWuySEESu1KUA/zh-cn_image_0000002664012285.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD8309934E6A8E641F545739FFB2B7E962DB2D592CEA31B71E6288A893E62E3)|查看设备信息|点击后在"设备信息展示区"显示当前设备的信息。|
+|2|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iX7vZ4CbRxKkMKFqk6hQQg/zh-cn_image_0000002664012309.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6668E6FC8EF558767A5B56A9DD2FF662B12BDF5F151CE61D59F49A1F0B56DB29)|执行全屏截图|点击后会将当前屏幕画面保存至当前项目的"resource"文件夹下的"Hypium"目录下。|
+|3|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/G5VxyOAkRKuz2WPzgRRKEA/zh-cn_image_0000002633533156.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4B2F51739C915645100423F6068F042D5CA0C74AEE0B1A2ED1CB303A4336097)|执行区域截图|点击该按钮后，设备显示界面将进入区域截图状态。此时，在设备画面中按住鼠标左键并拖动，可自由框选需要截图的区域。松开鼠标后，系统将对选定区域进行截图，并自动保存至当前项目的 resource/Hypium/ 目录下。|
+|4|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/YAED4JS_QpGRytlACumvsg/zh-cn_image_0000002663932227.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7F19DF23B99A8FF839BE88D87676AAB7332747A244E6C11DF2AAE25A1826FEE)|切换竖屏|将设备屏幕方向设置为竖屏（Portrait）状态。点击该按钮后，设备将旋转显示方向至竖屏模式。此操作会向设备发送系统指令，实际效果取决于当前应用是否支持方向控制。|
+|5|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/A7qmlAc5Qbq62zY3Vf506A/zh-cn_image_0000002633533196.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F4E8AD369E87D48169680FD19A7A6A14AB3598649721CED8B5134793D76609)|切换横屏|将设备屏幕方向设置为横屏（Landscape）状态。点击该按钮后，设备将旋转显示方向至横屏模式。此操作会向设备发送系统指令，实际效果取决于当前应用是否支持方向控制。|
+|6|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/sa-TKZLOR6maNMVa6CyAAg/zh-cn_image_0000002633693068.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9B8F30965519FE4D4B3B4109658F926B2F17607CAB63CA8206A3706D319834)|安装应用|点击该按钮后，用户可以从本地计算机选择一个 HAP 文件安装到连接的设备中。|
+|7|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1A35t6ErSEe7udnrBHIVLQ/zh-cn_image_0000002633533188.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9091BFADC75CE5D6BF4C6F9187B24377220DBF2EFA3AD7D60C2A85A889B99297)|卸载应用|用户可对当前连接设备上已安装的应用程序进行卸载操作。点击该按钮后，系统将获取设备上已安装应用列表，用户可从中选择目标应用并执行卸载。|
+|8|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/01DmeDjDTv219SlaOMehlw/zh-cn_image_0000002663932245.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AC0F6B64DC543CC9E661A075196B498F58BD440233449F57F33EC09A352FD1C)|发送文件|用户可以从电脑本地选择单个文件或整个目录，通过此功能将其发送至设备端指定的存储路径。|
+|9|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/bs0YeJlAQayBil-PRkG-Tw/zh-cn_image_0000002633693100.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E592BCDA0065C072F011D45572F802FFF03BF925C15A1D0C3C5E4560C851F2)|管理应用|点击该按钮后将打开一个独立的应用管理界面，用户可以在应用管理界面安装和卸载应用。|
+|10|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/UEGaXYm7RemjeXkjmDUG3Q/zh-cn_image_0000002664012291.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40046C635C73FB0796DB79D7E03BDBE57831C3EA68D49AA203BEE65688EB7ED)|录制文本输入|此按钮在进入录制状态后才能够使用。点击此按钮后将进入录制输入状态，此时点击界面上要进行输入的文本框控件后，会弹出一个输出框；用户在输入框中输入要插入的文本后点击确定，此时工具便会在代码编辑区光标处生成录制出的文本输入语句，同时设备侧也会自动输入文本。|
 
 **双设备投屏界面**
 
@@ -205,19 +205,19 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 当需要对某一设备进行控件查看时，插件将自动退出双设备投屏模式，切换至单设备控件查看界面，以确保控件信息的准确展示与操作体验。完成控件查看后，用户可手动返回双设备投屏视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rnnp1GSoTliG6lpEuocY2g/zh-cn_image_0000002633533192.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=092676DA177A44AFA065406796F1857368DE862814A838E0349A3F3D8205DC54 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/rnnp1GSoTliG6lpEuocY2g/zh-cn_image_0000002633533192.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BAB982BB987606E889A9B957EAF22163FFB5CB1E6773EA8866C7F5D597A135 "点击放大")
 
 **执行结果报告展示功能**
 
 使用"一键执行当前用例"功能完成测试用例执行后，插件将在控制台旁边自动生成执行结果标签。点击该标签，即可查看本次用例执行过程中各步骤的截图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/q6uHGHSoS5-3Z9sRN51-Ww/zh-cn_image_0000002663932253.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=778C0FE74C93EC78A4B2D06B97A4FA8A5478650497E54D7F18BB90F52A298514 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/q6uHGHSoS5-3Z9sRN51-Ww/zh-cn_image_0000002663932253.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDB8B3974BEFF02E98EF9A20F666FCB84DCBAF318F814B8382AC656F4C2B8592 "点击放大")
 
 **Ⅳ. 设置面板区**
 
 打开PyCharm设置面板，选中左侧的DevEco Testing Hypium选项，可以进入DevEco Testing Hypium的设置面板，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ZPqiXQ0oSVCybMG_i3wzZA/zh-cn_image_0000002633533200.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=554DEBF02BDF5319C43A9CA513375263525BE86BF796C673B095ABDE750C31D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/ZPqiXQ0oSVCybMG_i3wzZA/zh-cn_image_0000002633533200.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC81C2E56341B8D4F932C9D9223C2EADCCEA915EE13C0282CC03B62C3CFCE394)
 
 各个配置项的详细说明见下表：
 
@@ -239,17 +239,17 @@ DevEco Testing Hypium插件会在PyCharm界面右边缘的ToolWindow区域生成
 
 在PyCharm顶部点击File -> New Project进入模板工程创建面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/rCxKjGzaQRGUerwnM97BOg/zh-cn_image_0000002664012293.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22FA2BB6A2370AC5E32220212C06C5C3BBFB747B9930AC565D328E436E534A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/rCxKjGzaQRGUerwnM97BOg/zh-cn_image_0000002664012293.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D7819AEB5169B733D5FF85F2CAEFAA1EAE3598C52A0A776F7257C787665705)
 
 点击左侧的DevEco Testing Hypium，可以创建Hypium用例模板工程。共有两种类型的Hypium模板工程，分别对应单设备和双设备的测试场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/A9KzlTWISpyK22UxuZ5FNQ/zh-cn_image_0000002664012327.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C7171AA3EDC8C53E799BA96DBE2CC1591870774D5A4A76ADDF2DD75D47729D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/A9KzlTWISpyK22UxuZ5FNQ/zh-cn_image_0000002664012327.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=316F47890BA5A7D2D21CFE811A94CAD49B6030D2226201B0FF7C7E511A0BF2C6 "点击放大")
 
 选择对应模板，配置工程路径以及Python环境参数，点击Create即可创建Hypium测试用例工程。工程目录中包含一个模板用例和一个模板配置文件user_config.xml。
 
 以单设备工程为例，创建完成后的界面如下图所示。连接被测设备后，可右键点击模板用例文件代码编辑区域"执行hypium用例"来运行当前用例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BS_KgaEDRyyMMm6XsOd4YQ/zh-cn_image_0000002633693110.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C2C18518C544C3A050EC76F8287B1BB5E662481F46A1635AA52A1A607797D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BS_KgaEDRyyMMm6XsOd4YQ/zh-cn_image_0000002633693110.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=053C1D6961D936C90F1F407B6C3BCDF6DFF65EBBD5B224571B0D3C771E2B9F57)
 
 ## 测试脚本开发快速入门
 
@@ -684,7 +684,7 @@ driver.swipe(UiParam.LEFT)
 
 通过 DevEco Testing Hypium 插件中的 UiViewer 工具，可以查看界面控件的各项属性，有助于在后续测试用例开发中准确定位控件。具体使用方法请参考本文档的**"安装向导 -> DevEco Testing Hypium插件安装及使用方法"**小节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/G_pPi4dgSuOGEkY27YOwXQ/zh-cn_image_0000002633693118.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=963D3E7B23682151A24B61C59AF5EF268330A4F3F1BD66E9A88D53055169EB92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/G_pPi4dgSuOGEkY27YOwXQ/zh-cn_image_0000002633693118.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=46607F6F12743A5873FD1CD969FFC79C3CECB00D803C1A77F892946A20DA4BF1 "点击放大")
 
 * **控件查找**
 
@@ -781,7 +781,7 @@ component = driver.find_component(BY.text("蓝牙").type("Button").key("bluetoot
 
 相对位置通常和控件的属性结合使用来定位控件，以下图场景为例，界面上存在多个按钮，用户需要点击显示通知图标之后的按钮，定位方式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pBT4XyyhQoKKmnpXetWn_g/zh-cn_image_0000002633693102.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE91FC68A58B306D142BA33D5D7B0CDEA0BFAE87C51859568C6D9F8279D3BB4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pBT4XyyhQoKKmnpXetWn_g/zh-cn_image_0000002633693102.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A6EF046C09904B12ECB9F8A31FF85287D0597E6C303EEE0F5526C42003A70C "点击放大")
 
 1. 首先选择一个可以通过属性唯一定位的锚点控件。例如**BY.text("显示通知图标")**
 2. 然后找到需要操作的目标控件，选择该控件的一个不唯一属性，通常为type属性。例如**BY.type("Button")**
@@ -822,7 +822,7 @@ BY.xpath匹配器支持通过XPath语法来查找控件。部分控件没有唯�
 
 在如下场景中，用户需要找到红框标识的图标，然而该图标没有唯一定位的属性，推荐使用XPath语法描述该控件相对其他可定位控件的路径关系来定位该控件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/46BKEh-zQwmbsMBfmgAqdQ/zh-cn_image_0000002633693116.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02C698900EBB1CF77E26576FE09D6531BDBD53C69D90C2B3E4794D4964546C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/46BKEh-zQwmbsMBfmgAqdQ/zh-cn_image_0000002633693116.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EBD395871FA6C7CFFB035EDEDEC47F04059AC71D78E0BCE8CAB6D4A826C12C "点击放大")
 
 该页面上，"可用 WLAN"是一个固定的可唯一定位的文本，用户可以首先通过XPath定位到该文本**//*[@text='可用 WLAN']** ，然后定位到该文本控件所在的List控件**/ancestor::List** ，然后从该List控件开始找到对应的Image控件**/ListItemGroup/ListItem[1]//Text/following::Image**。
 
@@ -851,7 +851,7 @@ driver.touch(BY.xpath("//*[@text='WLAN']"))
 
 以如下场景为例，界面上存在多个Button，用户需要点击第2个特定的Button或点击所有Button时，可以使用**driver.find_all_components**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/w60WBQqDSMK7ib3BQSkTuA/zh-cn_image_0000002663932271.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA420CD6B7F12892E9D96359C850C0A0B7E9E0B8F8F6804904F07F8BACF34B3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/w60WBQqDSMK7ib3BQSkTuA/zh-cn_image_0000002663932271.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D546572FE53353ED5A50AF487FCFF0BAABB95A9AC56D0392FF16EDE208CB2D0 "点击放大")
 
 **示例代码**
 
@@ -871,7 +871,7 @@ driver.touch(component[1])
 
 以如下场景为例，若红框中的控件没有可以唯一定位的属性，也无法通过与附近控件的相对位置定位，用户可以尝试使用图片匹配的方式定位控件，定位方式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/gFtauFZkRH-CphEZiW7v1w/zh-cn_image_0000002663932237.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A25C9983B99D4C318141A11F8FD657652E9164D38CB34AB3D4805ECC20DC6B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/gFtauFZkRH-CphEZiW7v1w/zh-cn_image_0000002663932237.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=32879D5A1280A3D72A1A1860352005CA940E89EEEDA3EEF75B637220E7B98189 "点击放大")
 
 1. 截取红框中图片保存到为template.jpeg（文件名根据需要定义）。
 2. 调用driver.touch_image，传入template.jpeg图片的路径。
@@ -909,11 +909,11 @@ print(bounds.top, bounds.left, bounds.bottom, bounds.right)
 
 以下图场景为例，如果红框中的控件无法通过上述方式定位，用户可以采用比例坐标的方式点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/thaz4J7UTHqsH4yKBffGpQ/zh-cn_image_0000002633533174.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9295F356521C09080652704323F67D3E7B7318FE6D57267C209B68427DC4C990 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/thaz4J7UTHqsH4yKBffGpQ/zh-cn_image_0000002633533174.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE67C466540E32224A1894188EF525E6F514A7E640B9F94736BDF1BC48A889E6 "点击放大")
 
 用户可以通过 UiViewer 工具的控件查看模式获取控件的比例坐标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EYTOhw2tQUGxyl3pax1Byg/zh-cn_image_0000002663932255.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4903A6DD8E86C47AB0B799EEEB068E30C21F21716913DC66C9D488E5492E229 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EYTOhw2tQUGxyl3pax1Byg/zh-cn_image_0000002663932255.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=51F70AC6FC10C91814D6B218F45C8343FF1800457F6CB339A1275AFA20BE19BF "点击放大")
 
 ```screen
 # 点击屏幕上(0.52 * 屏幕宽度, 0.98 * 屏幕高度)的位置。

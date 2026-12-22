@@ -31,7 +31,7 @@
 
 打开DevEco Testing客户端-测试服务-性能测试-性能基础质量测试卡片，在任务创建界面按需配置任务参数，点击创建任务后开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/cA59viPgQGGASzrcGBNdEw/zh-cn_image_0000002663932283.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC34F12A973963018BCF1A0D3B9BB7624AF8F1339EE86C5B8CD7D44580FD5D4F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/cA59viPgQGGASzrcGBNdEw/zh-cn_image_0000002663932283.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2E7F576FAE7701B1F86628608FF177854D347E3675B49A6A48D7FF59E2C1C1 "点击放大")
 
 性能基础质量测试支持选择已安装的应用，或选择待测应用的安装包后进行测试。
 > 说明
@@ -46,31 +46,31 @@
 
 （1）已安装的应用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FqI6YRV8TuCo4mZy9iClyg/zh-cn_image_0000002716047331.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0F0DE56215F58F1A08CEE956F95127D06CB48D66E05ADB0D46B541CC1821CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/FqI6YRV8TuCo4mZy9iClyg/zh-cn_image_0000002716047331.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CFDE3C7357E880289BC101EEAFD8353F3B32DDA1257EDF1F9ED6FBBD371EDEF "点击放大")
 
 （2）安装新的应用
 
 点击按钮，在弹窗中选择应用安装包，支持.hap、.zip格式安装包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0cyuObpHTZeyn8zKBWjNgQ/zh-cn_image_0000002633693128.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBED7EE6ADFEAC7D26877393717F76060BE48D497A2BCE6C07372826A942E3F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/0cyuObpHTZeyn8zKBWjNgQ/zh-cn_image_0000002633693128.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01B6339C356FE45361C2B6830D81C7689C2454E29FF8915CD42A61636771BCC "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/qoqO5PjaSO6iutEOKLkQoA/zh-cn_image_0000002633533206.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F71C3452816EEDB4F457F0EF1EE73497013D15C231BD7733BE481A7DFB3C2F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/qoqO5PjaSO6iutEOKLkQoA/zh-cn_image_0000002633533206.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFE72870C212373BD6A74780E247A8604C8BAE92A49834F7905FE0A3C9072D0 "点击放大")
 
 **启动测试次数**
 
 执行冷启动操作的次数，自动化测试过程中会重复执行应用冷启动和退出操作，用来评估应用启动的性能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/GDd1IUaLS4W2p7w4C3Ii7g/zh-cn_image_0000002633693130.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09431E3C31653050EB59576638BFDD8B8DACF18D098E6D7A9B02A6763E526BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/GDd1IUaLS4W2p7w4C3Ii7g/zh-cn_image_0000002633693130.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B612E07C430E6DEF30BB46ACA6CA6C9DF6BA426A28F4C4949CC44F281D0921C)
 
 **遍历时长**
 
 应用内点击、滑动等操作的总执行时长，用户可根据需求自定义遍历时长，默认为1小时，最大支持120分钟。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6J34F3eZQ-qKzu3OrRuuIw/zh-cn_image_0000002663932295.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D58DABFA22E8E0CE7EB39F0CAF3A49D8276457EB851EA1A62DBA72E2185ADD0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6J34F3eZQ-qKzu3OrRuuIw/zh-cn_image_0000002663932295.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A6DB5FE20A5162B3BE50629322D9E378B2FFE85EB91925A2ABAE0402C470FA "点击放大")
 
 **高级配置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FoUIzmuuS_WitXBmr50hFg/zh-cn_image_0000002633533208.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=05057A3E99B0100224C37E3CF5500990A4C637CD86398E9BA60E2093A6EA20FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FoUIzmuuS_WitXBmr50hFg/zh-cn_image_0000002633533208.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0683E734ADC1383AE08BF3CF9EFEA05DA4523EC75BD287FDBA40C50BD157D255)
 
 **检测标准**
 
@@ -92,7 +92,7 @@
 
 **测试执行**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/11RoRsokQoinBabIFaHnyw/zh-cn_image_0000002633533220.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F524A22DEFEAC3534900B679B2D3996800D55DCD6201666DB3E4249A833F1903 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/11RoRsokQoinBabIFaHnyw/zh-cn_image_0000002633533220.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D530754F23B163BEF23B984DF0B0BFDEF6292790C56554C239724A45EB73B21D "点击放大")
 
 **①：**实时显示任务的整体进度。
 
@@ -102,7 +102,7 @@
 
 **查看报告**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sCzLoG8IQRCZacQ1eUU-EA/zh-cn_image_0000002664012357.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=67738142D8B15BA76CFA9781140708E4EA737D688CEDB729F13713CF2631AE44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/sCzLoG8IQRCZacQ1eUU-EA/zh-cn_image_0000002664012357.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C4AF116B47098506775F60ACBB43DC2A19BF28DCB4FD96299566EB8B734BA49 "点击放大")
 
 **基础信息**
 
@@ -115,7 +115,7 @@
 
 **整体评估**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_YhVcjTBTVWkWdPOII5-OQ/zh-cn_image_0000002664012333.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31447F270E4E826F5CF70156A599AC095F153E731027A8817A27D32133521192 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/_YhVcjTBTVWkWdPOII5-OQ/zh-cn_image_0000002664012333.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=277D21F9C45F34C74F489D4C8C18DAF6DEE336F09E4E0CE9CB117D3CE29D63D5 "点击放大")
 
 整体评估报告部分会展示本次的测试结论，包括如下部分：
 
@@ -130,16 +130,16 @@
 
 整体评估表格中的红色数字表示当前体验标准下的问题次数，支持点击查看问题步骤列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ed9tvyviRlqLhphJKcGF9A/zh-cn_image_0000002633533218.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5DB9FE34F3167A8F1998E659DF486AA326208D832B1C7D13DD5315E2D3F055 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ed9tvyviRlqLhphJKcGF9A/zh-cn_image_0000002633533218.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96B93358A4DE2B92B5E04326B63DF3568FB12A29EC88105D59447057D208181 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZGx-1OxvSSO--nIOutkBIQ/zh-cn_image_0000002663932303.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3CC85601328EC945DF583734FF8DFC9D1C72FFA5A1352678B7A8E4DA0CD0B04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZGx-1OxvSSO--nIOutkBIQ/zh-cn_image_0000002663932303.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4F17EF42DCFC5DA469D6BC176D0D235B378238F07997A21842A95B40D40246 "点击放大")
 
 * 维测数据：点击打开按钮，自动打开该操作的数据文件夹，汇总当前操作的trace、视频、图片等维测数据，协助用户进行问题定位。
 * 查看详情：点击展开按钮，呈现该操作的帧图片集，点击视频时间数字，能直接定位到具体的图片。
 
 **遍历统计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NomRgPuhSdezEO2zu4BsuQ/zh-cn_image_0000002633693140.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8218D5D090F71355472FC801D7301547B500250FB29CD292DD838B5F3DBF9625 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NomRgPuhSdezEO2zu4BsuQ/zh-cn_image_0000002633693140.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A1595E8274BAB9A2C1026BF6B358CBEFA319CB84B6D22158A37B6CA98DE9AE "点击放大")
 
 **遍历统计会展示应用遍历过程中的操作步骤信息，包括如下信息：**
 
@@ -152,7 +152,7 @@
 
 **资源数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/sP94EK7QQwutOB46USnLQw/zh-cn_image_0000002633693122.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=883A7F7D4FEEE7E55D856B883EF01531F86F04C4759070A8B6FA5B5E6069ABF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/sP94EK7QQwutOB46USnLQw/zh-cn_image_0000002633693122.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=98499A84E3F26512A9A0A9E6DC528A02A06FC91E0A204EC8D51BE79D147A3350 "点击放大")
 
 资源数据报告部分呈现的是应用在遍历过程中的资源占用情况。
 
@@ -166,7 +166,7 @@
 
 * 应用启动测试：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/atdsBXtXRHuz2fObw9iY_A/zh-cn_image_0000002664012339.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCFF2ACDB067142D9205E7EEB353ED5A2EBAF04CD9DF75D4E944462044E89C91 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/atdsBXtXRHuz2fObw9iY_A/zh-cn_image_0000002664012339.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C973C62C79DD47AF74BB16C4E87C234A14CCCDA37E19B78A5F192D3E33CC2C1 "点击放大")
 
 展示应用启动测试的步骤信息，包括操作前后截图、测试数据以及维测数据。
 
@@ -178,7 +178,7 @@
 
 * 应用内遍历测试：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/83yEGndZQXukV8l_BOqB-g/zh-cn_image_0000002664012351.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5AC9C6D2C3D22E2BAB98DA76743B601F69A3C47E0FBC96AD1DF822CD942B94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/83yEGndZQXukV8l_BOqB-g/zh-cn_image_0000002664012351.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF4C05EE151CB2CB7D0BCD9DC91FC1A81C2C303AE3F15F9E9BF77DF3C38BC95 "点击放大")
 
 展示应用内进行遍历操作的步骤信息，包括操作前后截图、测试数据以及维测数据。
 
@@ -192,7 +192,7 @@
 
 对于超标的检测结果，可以通过点击超标项，查看该步骤的详细信息，展示内容如下图所示（以响应时延为例）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/07P4iVc-QSWcyH7ar8qbGw/zh-cn_image_0000002663932281.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77B8B10C338A428EF4618EE6AAD395B7D96C30EE2906ACD3B8CD3463AA1CC7D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/07P4iVc-QSWcyH7ar8qbGw/zh-cn_image_0000002663932281.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C7451527459395A7A81D35322AF76A856441973C9F3C468B7ECC4A01E74EF4 "点击放大")
 
 测试值：表示该步骤的响应时延测试值。
 
@@ -208,17 +208,17 @@
 
 点击打开按钮跳转到问题步骤对应的资源文件目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/580CejMkRqiKqQfaSiBEvg/zh-cn_image_0000002633693124.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E3DF0968DA59A52CDE3A041309BC55E33F34D8F5F935DA2B9B55AC8ED910B25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/580CejMkRqiKqQfaSiBEvg/zh-cn_image_0000002633693124.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=49D4A95AF55C60B0A5CD0670A06FAA6E21E3252BCE1870ACDB3F6188357220F5 "点击放大")
 
 用户可查看步骤执行全过程的图片和视频，如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Or9AdXx5TKCvFV9uFL_a2A/zh-cn_image_0000002664012349.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D13180A4B9BA9C43A54A2BF24C501A53F6CC495EE34C35E753AAE66772AA1FC9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Or9AdXx5TKCvFV9uFL_a2A/zh-cn_image_0000002664012349.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9CA649D1772BD9D1E80EF45CB2162AB0C4D7C5DCAD662B9EB0CDEAA97248A9D "点击放大")
 
 **perfdata数据**
 
 可使用[DevEco Studio](https://developer.huawei.com/consumer/cn/download/deveco-studio) 5.0.3.300及以上版本中的场景化调优工具DevEco Profiler打开及查看该文件，内含步骤执行过程中的trace打点和调用栈信息，也可使用压缩软件解压为单个的trace文件和调用栈文件，解压后的文件可使用[SmartPerf](https://gitcode.com/openharmony/developtools_smartperf_host)工具打开。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/H8ziMBdaQnyP9C3leCJSFw/zh-cn_image_0000002664012343.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3BB7E41DDB58B457D49F893C3F50A4D81A0E126C1325792DBDA65FF98481443 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/H8ziMBdaQnyP9C3leCJSFw/zh-cn_image_0000002664012343.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF7F9E02D7A9E98B9FAB6D339B7BFED388F175DC7C3903B32D69ED46E27F556 "点击放大")
 > 说明
 >
 > 更多测试服务详情，请前往DevEco Testing客户端->测试服务->性能测试->性能基础质量测试->任务创建页->测试指南中查询。
@@ -248,7 +248,7 @@
 
 打开DevEco Testing客户端-测试服务-性能测试-场景化性能测试卡片，在任务创建界面按需配置任务参数，点击创建任务后开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/W81AOkEgSl2jbWTOKRb5RQ/zh-cn_image_0000002663932275.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFFB3B57D384B5965ABFB20A31E70EFCFB38FF86118F107DA2987635D758C9B2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/W81AOkEgSl2jbWTOKRb5RQ/zh-cn_image_0000002663932275.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FFD938D026312AF326B62E95892289853229F28D8C1F564514CFA3EA5D8A969 "点击放大")
 
 **配置项说明**
 
@@ -256,7 +256,7 @@
 
 用例可重复执行多轮提升测试结果的可靠性，最多测试10轮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L6jFfgEhTcK5DFZnjNjCAA/zh-cn_image_0000002633693120.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=95B5EF7FDA6C10B485CCD9997BE9325FF91A6968E0FA52796870CF51FC8114CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/L6jFfgEhTcK5DFZnjNjCAA/zh-cn_image_0000002633693120.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=637CF61A1AD9FC2014B510DFE9D8F2A9B0E4CD67313989BDA00E0F876FC30330)
 
 **用例工程路径**
 
@@ -264,13 +264,13 @@
 
 如果已有用例脚本，可点击创建工程模板，将脚本文件存放到工程根目录的testcases目录下，用例工程路径请选择工程根目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/BjPYn19iTaWPeJfw1GZ-JQ/zh-cn_image_0000002633693136.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F08BA3A25493D67C87953695C24D6287ED3DC0D8D3E973A86FB1FF383807D08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/BjPYn19iTaWPeJfw1GZ-JQ/zh-cn_image_0000002633693136.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=767AB8C6D85ECA20B8347AC7526CAABB052EE47DD9567B8B62FB545F12BC4F25)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/RXgT4jC3RaS2iYONqbL6_A/zh-cn_image_0000002664012345.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B633FDE39AF9305B53A9ADEDCBED0E39A1095B34A16CA9AE7C16C1B5BCC126D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/RXgT4jC3RaS2iYONqbL6_A/zh-cn_image_0000002664012345.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3218546BDC3A8A81DEAE24972CA316DFC681EC8A8A03E2EDBAAABE2717FE9A6A)
 
 **高级配置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Bdcu4SkETB2qRRC4D_cMeA/zh-cn_image_0000002663932291.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6613D76D4082B80698E00AA16B4B51DA09D4A93B0989601A59B6E1B02E1EE99F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Bdcu4SkETB2qRRC4D_cMeA/zh-cn_image_0000002663932291.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4203DC970CF45B873C31C8F26D1803D5139A48084EB204B7E0DEC49EAF837F27 "点击放大")
 
 **检测标准、** **指标监控**
 
@@ -286,7 +286,7 @@
 
 所有用例按照顺序和轮次依次执行，并行分析；任务完成后，会自动生成报告页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vfxZksGrTE-Fp4Y8anp_uQ/zh-cn_image_0000002663932285.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4205D5FEB0D31D59D1D548DA6BE0D4AB51FB33B3B61A760F21BF090AFAA202B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vfxZksGrTE-Fp4Y8anp_uQ/zh-cn_image_0000002663932285.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D75856946A1D262526BC96F9DD2BE05F94863E65725042D160CFE1792FCA5E1 "点击放大")
 
 ①：实时显示任务的整体进度。
 
@@ -298,7 +298,7 @@
 
 测试完成后，自动生成测试报告。报告包含基础信息、整体评估、资源数据、用例详情等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/H3FxDKg-SX2453JECR_r5A/zh-cn_image_0000002664012335.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=806651980963957620FF0CF716EBDEF503FFC0F48B259F9B1D234CA39678D828 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/H3FxDKg-SX2453JECR_r5A/zh-cn_image_0000002664012335.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8ECAE03B6A1D90358C378CD30CD0647BE754C129538838A8F2038095BBB547 "点击放大")
 
 **基础信息**
 
@@ -314,7 +314,7 @@
 
 **整体评估**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bO-kdTEZSxee2MgRoqZAgA/zh-cn_image_0000002633533224.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE605F7DCB68D092C41956F3B2289502272846A7A408CD9F3ABDB66CA2ED294B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bO-kdTEZSxee2MgRoqZAgA/zh-cn_image_0000002633533224.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DBCF1A2C721ADB42AFAFCF0761D81B4628A7DA5D4DFFBE0904B6023CEC5061 "点击放大")
 
 整体评估包括如下部分：
 
@@ -336,11 +336,11 @@
 
 整体评估表格中的红色数字是当前体验标准下的问题次数，支持点击查看问题步骤列表：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/RlJWcFwhQYuDd5cPeUBpvg/zh-cn_image_0000002663932279.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1434917AF7E5FA3F7859E5DB3F368F7910FFFFAF3C48F6365C1FD4397004A039)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/RlJWcFwhQYuDd5cPeUBpvg/zh-cn_image_0000002663932279.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81832DD490C7E932695ACA8BD03A8DE7475CF3A8922D7FC0432A6F1B3B01E5D)
 
 展开后呈现问题的详细信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/O00P_cjnTR6HoOSNdr6S2g/zh-cn_image_0000002633533212.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD6FAE2613AD89CCBA6863DB42D68AA084F9EF4C83FC02EAEB74D5ADC1D1BE3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/O00P_cjnTR6HoOSNdr6S2g/zh-cn_image_0000002633533212.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5580AF63243F661A8FE137870B3EAF7CFA5DE6818FDF8DA8146DF70F24E09C00 "点击放大")
 
 维测数据：点击打开按钮，自动打开该操作的数据文件夹，汇总当前操作的trace、视频、图片等维测数据，协助用户进行问题定位。
 
@@ -348,7 +348,7 @@
 
 **资源数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Svec7mfnTbOTIxE47r7uMw/zh-cn_image_0000002664012337.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F49E8FED666ADEDAE77A690B9CABAFB87785C2F21ADA566533AAC4807B0D230A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Svec7mfnTbOTIxE47r7uMw/zh-cn_image_0000002664012337.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7181B823E6303E6C34634B64AE92DB0494E2F6E598E32B72F7A9079DD6F1AEC "点击放大")
 
 资源数据报告部分呈现的是应用在遍历过程中的资源占用情况。
 
@@ -359,7 +359,7 @@
 
 用例详情会展示用例的执行轮次和执行步骤的信息，整体呈现内容如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/BBsdrHncSTaVp4sohwg05A/zh-cn_image_0000002633533216.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E41A560A7CB631CD6EE6083D9207132DE2AAC3D3DF93ED6F8DA64A97EC7973 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/BBsdrHncSTaVp4sohwg05A/zh-cn_image_0000002633533216.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B7EFC2AC29182EC8225826D248613E8EAF7B3B8487097A8CF4698B86AA748C "点击放大")
 
 OH_XXXX：代表用例名称，由脚本进行指定。
 
@@ -369,17 +369,17 @@ OH_XXXX：代表用例名称，由脚本进行指定。
 
 点击步骤左侧的箭头，展开该步骤的详细轮次信息，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/sQoErGHrQWOXRvtmPAUPFA/zh-cn_image_0000002633693126.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C93445F04D97F71AEA5C6BEB7BE4DD57E29D6F8BD7C25C326E76D9F2D3A7DAF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/sQoErGHrQWOXRvtmPAUPFA/zh-cn_image_0000002633693126.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=16AD5A1970A871BEDDF76AAFF251935087E7DB8580C5091793DFDB8C3D7575DE "点击放大")
 
 操作前&操作后：展示该步骤操作前后的信息，用户可以通过前后截图了解操作的场景。
 
 指标项：展示每轮的指标检测结果信息，如果测试值超标，字体标红显示，支持点击查看问题详情。若不涉及，则显示"-"。
 
-维测数据：点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/svLc1XKWSpKYacus9OdlCQ/zh-cn_image_0000002664012355.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF9136D378EF96EF88F01232DF03C6B3E1E275FC02574B15EFB10B534C5EB05C "点击放大") 按钮，自动打开该操作的数据文件夹，汇总当前操作的trace、视频、图片等维测数据，协助用户进行问题定位。若该步骤所有测试数据都达到标准，则不会出现该按钮。
+维测数据：点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/svLc1XKWSpKYacus9OdlCQ/zh-cn_image_0000002664012355.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0440D4EED5C2662E4FB1BD2B4C7E25B0B8B92FB16FD0C0601C1334354AAD1A14 "点击放大") 按钮，自动打开该操作的数据文件夹，汇总当前操作的trace、视频、图片等维测数据，协助用户进行问题定位。若该步骤所有测试数据都达到标准，则不会出现该按钮。
 
 对于超标的检测结果，可以通过点击超标项，查看该步骤的详细信息，展示内容如下图所示（以滑动占位符加载指数详情为例）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/VtfeHlPmTTGBIQ93X9lKJQ/zh-cn_image_0000002633533222.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=88460F546BD9060A39CE4DFB20710AF4198A1E8D490DA58BA3D118194926D395 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/VtfeHlPmTTGBIQ93X9lKJQ/zh-cn_image_0000002633533222.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69CBC8917B9D014FBE63D1D1CF0D21AE2EBE2058E88FAAA0B0D412EA15F6223 "点击放大")
 
 开始时间：从3299这一帧开始，页面中出现占位符。
 
@@ -393,17 +393,17 @@ OH_XXXX：代表用例名称，由脚本进行指定。
 
 点击打开按钮可以跳转到问题步骤对应的资源文件目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/83koR05nSx-MXE7naD9_AQ/zh-cn_image_0000002663932289.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E6475E3ED210FBA24985C821D78ED8123A4803837CEA983435E95F4AD78C62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/83koR05nSx-MXE7naD9_AQ/zh-cn_image_0000002663932289.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=388D6219A3CC69E60EDADD956FE58A232B4560B6F4B5EBA96BA313720CC5084F "点击放大")
 
 测试步骤执行全过程的图片和视频如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N1DConn6R0mf2P7KLsL4Lw/zh-cn_image_0000002663932297.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BEA49D7803404B402D1D29ACCA69A742C4F8CD23565CA58BA1C25786B380E29 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/N1DConn6R0mf2P7KLsL4Lw/zh-cn_image_0000002663932297.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5A8CFD026E966C2B5B46C4B7F62BF3037C7AE025DFC73C8DBD47DA1FF9309C "点击放大")
 
 **perfdata** **数据**
 
 可使用[DevEco Studio](https://developer.huawei.com/consumer/cn/download/deveco-studio) 5.0.3.300及以上版本中的场景化调优工具DevEco Profiler打开及查看该文件，内含步骤执行过程中的trace打点和调用栈信息，也可使用压缩软件解压为单个的trace文件和调用栈文件，解压后的文件可使用[SmartPerf](https://gitcode.com/openharmony/developtools_smartperf_host)工具打开。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/j5auyQWDT9-zm6LQ0gd4og/zh-cn_image_0000002664012353.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D609DDDFA7B8F042321D675FA19F3D6A4950C225BC913EE2149025565C712A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/j5auyQWDT9-zm6LQ0gd4og/zh-cn_image_0000002664012353.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB97AFD220D8357CE870EF5BA0C289C084FD9FD51FD0736CC2CE575CB5D7032 "点击放大")
 > 说明
 >
 > 更多场景化性能测试报告解读及常见问题，请前往DevEco Testing客户端->测试服务->性能测试->场景化性能测试->任务创建页->测试指南中查询。
@@ -418,7 +418,7 @@ OH_XXXX：代表用例名称，由脚本进行指定。
 
 打开DevEco Testing客户端-测试服务-性能测试-性能指标监控测试卡片，在任务创建界面按需配置任务参数，点击创建任务后开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KSW4ZoXpQ6Gv4WA5t_Ruhg/zh-cn_image_0000002633533210.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1EC451D34C65F53E48BC7CCCA12614E214C314CA7AE321385BFBFDFE4E6618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KSW4ZoXpQ6Gv4WA5t_Ruhg/zh-cn_image_0000002633533210.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F49048C6D28FC6302CEEA96DA0C61BF4BFC89AB18E142897552631E5323C71F)
 
 任务名称：用于标识任务，根据时间生成默认任务名，支持自定义任务名称。
 
@@ -436,23 +436,23 @@ OH_XXXX：代表用例名称，由脚本进行指定。
 
 创建任务后，跳转到执行页，执行测试环境初始化操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/lIOMu_LSQN-43JrKQGpfPw/zh-cn_image_0000002633533214.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=38EE5673398DFDFE790DF30E7925217D0A5801429A8025A2DC9CEAB3C79910C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/lIOMu_LSQN-43JrKQGpfPw/zh-cn_image_0000002633533214.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B30C2463090543CDE986BD12D57491A590F352DE9347806FE1E2989A4FADDD1 "点击放大")
 
 等待测试环境初始化完成后，待测应用启动，自动跳转至监控页面，并启动监控，在手工测试场景准备好后，点击右上角的开始图标按钮，出现"开始采集"标识线，开始统计分析数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/8y7k1iT2R-q9ncJprN9AqA/zh-cn_image_0000002664012359.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C5986A24DC255A7B930EEA60ABB44AE4307F6A70FD0E663A765F34C09C9850 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/8y7k1iT2R-q9ncJprN9AqA/zh-cn_image_0000002664012359.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=207B0B018F2A0C8C30BED51068FFDD4C37B49C96A996ABCB0492D08F7D1A2F01 "点击放大")
 
 开始采集后，点击开始图标右侧的"记录"图标，可标识场景，并提示"场景开始"。待测场景结束后，再次点击，完成标识场景。概览中单独计算被标识的场景数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bLsvVtJhR7-QWjpzfJyKYg/zh-cn_image_0000002633693138.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2955381A437B45DF2B6987656AD9593DF4D2C6765536BC3644F68B40DC1513BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bLsvVtJhR7-QWjpzfJyKYg/zh-cn_image_0000002633693138.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=678559C0DD40EEF75F8A54C27B1CC8B4F7651A67E7208372DAC67B36D395BF09 "点击放大")
 
 在测试过程中，可随时点击"采集 trace"按钮，采集连续30 秒的 trace 信息，单次任务只保留最近10 个 trace 文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/47JwZjihRXyxfDI1kMbGxQ/zh-cn_image_0000002663932293.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F293201573533DEC9E799EEB85F97046E5B29F71B8E03200B30FF76F3697AAAC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/47JwZjihRXyxfDI1kMbGxQ/zh-cn_image_0000002663932293.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B25601273F9BBE1958D255E0F2216D1CDDA4185269107D4FD363F7C8425A088 "点击放大")
 
 结束采集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/INQc0Iu4SL22AB0i0cT7EA/zh-cn_image_0000002664012347.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=040844C2EE7732FA01A6D20019BFC9FF01D17C3916E81B7F65E8D500131BA341 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/INQc0Iu4SL22AB0i0cT7EA/zh-cn_image_0000002664012347.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E77935E132D00E4D823D03B9A7508E5054ECED38E31D1650325596596DA7219 "点击放大")
 
 **查看报告**
 
@@ -460,7 +460,7 @@ OH_XXXX：代表用例名称，由脚本进行指定。
 
 指标数据：包括 FPS、设备 CPU/GPU 的频率、负载监控等信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9Y7HfhTvTd6-PNAyuk6W3Q/zh-cn_image_0000002633693134.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=12A6A00527FE2212C7E0E98234CC8FC6D779D2B0BD57304556837F8C205681C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/9Y7HfhTvTd6-PNAyuk6W3Q/zh-cn_image_0000002633693134.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=035A634250DB964AC3E1129EF9AD6DC1610CE5B673961E79C79D40BCF05B063A "点击放大")
 
 指标数据介绍：
 
@@ -482,7 +482,7 @@ GPU 负载：GPU 的当前负载。
 
 Trace：可以通过报告底部的"打开Trace文件"按钮跳转到trace文件目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TrjFSgRcQay5mzvzJ7KUDA/zh-cn_image_0000002663932277.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF7F4A5AAD79F8DB06D1DF67F31DF53CC2EE546E406CEE81B086E5F70ED24B72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/TrjFSgRcQay5mzvzJ7KUDA/zh-cn_image_0000002663932277.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB745707FA1BBB51B4B9B5663E7815BB9B0E3F5EB8430828A0035B170A4BA9A "点击放大")
 
 > 说明
 >

@@ -10,13 +10,13 @@
 
 1. 选择**Ask** 模式。Ask的具体介绍请参考[Agent模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-deveco-code-agent)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/usB4yal1Rg-0g_9jhs3BYg/zh-cn_image_0000002796861810.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A442C194FE7C36E0DE4A80485065E2FC6F8ED091C0C333FCB02565AFA4A20E7)
-2. 在对话框中输入问题描述，按**Enter** 或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/qiYtR13aTVeDKqma5tOWXw/zh-cn_image_0000002821743159.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=C69A101596F6C11B426F58D9B40341CFEEEB0EE0A910CE12D26C4ACD70539FF0)发送。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/S7eN-KvgSl20fUsfhTysMA/zh-cn_image_0000002838592161.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAAC4EAE81DF7C3A7A10469706F4BB6BC8B903B542F238156D460C58149EB35)
+2. 在对话框中输入问题描述，按**Enter** 或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/dqsiUpyZTk20GZNOSf-AHA/zh-cn_image_0000002810432250.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAA49C402CB30E1EDDEEF84F08F18B41982D6E95329F8BACB265A99E06BE5B3)发送。
 3. 等待Agent自主执行，输出整合后的回答。
 
 ## 示例
 
 ArkTS如何实现多线程？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/O3HyrqSKQ7CPPyqdjlAOIQ/zh-cn_image_0000002792863246.gif?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=13440A6B6BAB9B739203EA34EE731A12DC1866DE129110FA320C1E4671E6B03D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PtA2NoB2TNW_ENPF64Dg5g/zh-cn_image_0000002810432248.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C836415E332762B186D4D6FAF51F78708E444DBD559D8A150725AFDDDBA6F692 "单击放大")
 

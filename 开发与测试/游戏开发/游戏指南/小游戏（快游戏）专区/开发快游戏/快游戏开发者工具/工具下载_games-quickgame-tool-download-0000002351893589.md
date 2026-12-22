@@ -2,7 +2,7 @@
 
 > 说明
 >
-> 仅15.0.2.300及以上版本的小游戏服务支持快游戏开发者工具运行调试。如需查看当前设备内小游戏服务的版本号，请打开手机"设置"APP的"应用与服务"页面，点击右上角四点![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Hr99ssMsQQ-9J-BUt8XspQ/zh-cn_image_0000002513285615.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=261E8D4432A1AF6DA87692F7DEB669F056E7228F39CAADFEBC9E71DC27472294)打开"更多应用"页面，查找并点击"小游戏服务"即可查看小游戏服务的版本号。若版本号低于15.0.2.300，请更新小游戏服务版本，若无法手动更新，请打开"应用市场"APP的"闲时更新"功能或更新手机系统，小游戏服务将会自动更新至新版本。
+> 仅15.0.2.300及以上版本的小游戏服务支持快游戏开发者工具运行调试。如需查看当前设备内小游戏服务的版本号，请打开手机"设置"APP的"应用与服务"页面，点击右上角四点![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Hr99ssMsQQ-9J-BUt8XspQ/zh-cn_image_0000002513285615.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7C5D3855E3C840CAFC4AAC1B9E660631988D10E1D3096E8A27882369CF52A2C)打开"更多应用"页面，查找并点击"小游戏服务"即可查看小游戏服务的版本号。若版本号低于15.0.2.300，请更新小游戏服务版本，若无法手动更新，请打开"应用市场"APP的"闲时更新"功能或更新手机系统，小游戏服务将会自动更新至新版本。
 
 ## Windows
 

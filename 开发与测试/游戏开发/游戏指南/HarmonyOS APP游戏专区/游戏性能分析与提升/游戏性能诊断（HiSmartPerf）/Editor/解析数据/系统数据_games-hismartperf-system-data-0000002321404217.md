@@ -8,7 +8,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看FPS总览数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OD7slqExQT6IXI43BV44Sg/zh-cn_image_0000002348453868.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=550ED0692B92837428C064DAC31D7E2101AC9521E1875A74C790A7592AADA58E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/OD7slqExQT6IXI43BV44Sg/zh-cn_image_0000002348453868.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=623D2479B515DE1753116E4B1CCE7599175404F9A4B54D5AFDBA65FA45396E08)
 
 |数据指标|单位|含义|说明|
 |:----------------|:--|:---------------------------------------|:-----------|
@@ -32,11 +32,11 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看FPS详细数据。
 
-* FPS ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/l3XRvH4oSJS5n-2SAF2rvQ/zh-cn_image_0000002382054577.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD75DFC6F7321EC98B432E834EFC4698276C571ABDBC75E471ED7B671FC6DB9C)
+* FPS ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/l3XRvH4oSJS5n-2SAF2rvQ/zh-cn_image_0000002382054577.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3854BA6DDC19B131FB944795F84BDEA857A5FA327D58B32CE6D6E3B35BBE1327)
 
   * 观察fps数据指标的整体情况。若数据普遍偏低，您需要优化游戏的整体性能。若出现较大波动、或某一点波动较大，您需要复现、分析、解决问题。
   * 观察jank/big_jank的整体情况。若数据普遍偏高，您需要优化游戏的整体性能。
-* Frame Time ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iO5XsD61T021uDbiTTtziQ/zh-cn_image_0000002348453860.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=610BC15FD00E818D6EBCAD4AAAD26074426F16076EDB7542AFB8F8ED413BB709)
+* Frame Time ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iO5XsD61T021uDbiTTtziQ/zh-cn_image_0000002348453860.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=93775A2FC7022B646A72C3245865B1802A210A1C724AA75967D96E7CF07ACDAB)
 
   Frame Time指帧时间，平均帧时间越短，流畅度越高。观察Frame Time的整体数据，您需在花费帧时间较长的游戏场景处优化代码，或调整游戏画面质量。
 
@@ -48,7 +48,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看CPU总览数据。
 
-* CPU信息 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WZDS2q83RpCua5C7fkiRQw/zh-cn_image_0000002348453832.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=40A6E72E7F75264C26221A888156E305DCB6712DFA102B431EE5F68D0EF56B79)
+* CPU信息 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/WZDS2q83RpCua5C7fkiRQw/zh-cn_image_0000002348453832.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=82DF49FE9B679698AC07D3CB7E6EE7EBD9DD580AF5EB2CC39B84A1AB5FF34D3A)
 
   |数据指标|单位|含义|
   |:----------|:--|:----------------------|
@@ -56,7 +56,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
   |Cluster平均频率|MHz|各CPU实际工作频率的平均值。|
   |Cluster使用率|-|各Cluster内所有CPU核使用率的平均值。|
 
-* CPU使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/R44IpZumRR-7Xh7G8vX0Qw/zh-cn_image_0000002382174245.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5486D554C62FDC2BAE32B66810BFAA57780414A71990FAD2B8A78046F32F6A08)
+* CPU使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/R44IpZumRR-7Xh7G8vX0Qw/zh-cn_image_0000002382174245.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9EB49EF591C6092E4BE7BE9B31A4302FBEC985786E639B6A79312DB1791D3B)
 
   |数据指标|单位|含义|说明|
   |:------------|:-|:-------------------|:------|
@@ -72,17 +72,17 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看CPU详细数据。
 
-* CPU频率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/SjN8vbu-R6afB276YEm9DA/zh-cn_image_0000002382174249.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCDF820457A753B9823E56AC13E12B3B2CFE07C975F3124800AEC0A54D7990E)
+* CPU频率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/SjN8vbu-R6afB276YEm9DA/zh-cn_image_0000002382174249.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=005C43020D2B0A56B30364FFDD3D59F0C08D628681A8D800972DE11F8EE625C8)
 
   CPU频率表示CPU运行时的繁忙程度，频率越高越繁忙，需观察各CPU频率的波动情况。若出现长时间频率波动较大的现象，建议按照时间点去复现问题，再排查各CPU问题。
-* CPU使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zdfPWgpyRM6TWc9RkgmC5w/zh-cn_image_0000002382174265.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D000DE31D7749E46BADCB27F43746402DAA583ACD71DC8A3AA09E9F65D4D3D7)
+* CPU使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zdfPWgpyRM6TWc9RkgmC5w/zh-cn_image_0000002382174265.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=D429AFB1F0E3A55C1AA2A2089BEFF4266F51235C390C5E1DFAC0F0FF97B32C95)
 
   观察当前被测试应用的CPU使用率，以及手机设备中所有程序在各CPU的工作负载情况。若有使用率长时间超过70%的CPU，建议优化该CPU的调用程序。
-* CPU归一化使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/_6adrEjJRBiaZM2kAfm1vw/zh-cn_image_0000002382054553.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABDFEA567D7AA796D4A9BE79127E8EB6C9B2D5C43613B3F7BE9DBDB8DC4D9E50)
+* CPU归一化使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/_6adrEjJRBiaZM2kAfm1vw/zh-cn_image_0000002382054553.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=98DA4A9CD08D776273A74A44974AE5412950941D031936D3FC5AFED2553B9A5B)
 
   CPU归一化处理是为了获取不同CPU的核心使用率。按照如下计算公式归一化处理即可获取单核/整个CPU的核心使用率，以便对比和分析CPU的核心使用率：
-  * 单核CPU归一化使用率= ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/m8F8pfcnTi-0rlTNKPR4gQ/zh-cn_formulaimage_0000002348294076.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8CBB7E0BA9C124908F646440FE833B43866CDFFED07D9A7462341D481706D0)（i表示CPU核数）
-  * CPU整体归一化使用率= ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/tjd3a35QTEW_74KbDQ6T8g/zh-cn_formulaimage_0000002382054557.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94909599F692209394912C0B5A3A129C40156AAE12C6FBBD04068892383CF7B)（n表示CPU总核数，i表示CPU某核）
+  * 单核CPU归一化使用率= ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/m8F8pfcnTi-0rlTNKPR4gQ/zh-cn_formulaimage_0000002348294076.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7FD2B9B8AA98FF2FD20DA34CB70177EC919FFC3354D7268C6CEA9AAFDE2400)（i表示CPU核数）
+  * CPU整体归一化使用率= ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/tjd3a35QTEW_74KbDQ6T8g/zh-cn_formulaimage_0000002382054557.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8AD7188ACFA88A6196B91266C102973EF86DC99014E36B4550041D95574BF28)（n表示CPU总核数，i表示CPU某核）
 
   若CPU的核心使用率长时间超过70%，建议优化该CPU的调用程序。
 
@@ -94,7 +94,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看GPU总览数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qsFzjwz7Svy05D4IQAH5jA/zh-cn_image_0000002348294092.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3AF9174A6647EC95A21FB01E3817B4F8CB331F05E02E665E4F30C100D34B645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qsFzjwz7Svy05D4IQAH5jA/zh-cn_image_0000002348294092.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7810A23A00C938F308A5644311AC8E34D20DBA129436F223E263AAEDE9FAE18)
 
 |数据指标|单位|含义|说明|
 |:----|:--|:------------------------|:-------------------|
@@ -107,7 +107,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看GPU详细数据。
 
-* GPU频率&使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/bkp-AjeRTzOR-C8D8pGiKQ/zh-cn_image_0000002382054545.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=23E86E836C28B653901E1F34DBA2327555F57543D4DD1BFD7C06D564487622E0)
+* GPU频率&使用率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/bkp-AjeRTzOR-C8D8pGiKQ/zh-cn_image_0000002382054545.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E22EDE31BA49833AE4F059CA9AF16EBED9AC9072EAB79701F14EE637AB6D7D)
 
   * 观察GPU频率波动。若存在长时间接近最大频率的现象，建议复现、分析、优化该区间的游戏问题。
   * 观察GPU的使用率。若存在使用率超过70%的时间段，建议调整该区间内的GPU使用情况。
@@ -120,7 +120,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看内存总览数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/P5iRS83cT6-MA8vt8HDtbw/zh-cn_image_0000002348453864.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2F1312641ACF8A508F7AEF8DA18AD86A7D0E22AB94A26CA873927278772ED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/P5iRS83cT6-MA8vt8HDtbw/zh-cn_image_0000002348453864.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01BA90F13BA134F903D50594EEB1A1C5B473CF14EDD7AE117FF35E1CDDA0918)
 
 |数据指标|单位|说明|
 |:------|:--|:---------------|
@@ -132,10 +132,10 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看内存详细数据。
 
-* DDR频率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/MjUHVBC0TZ6g_yVTkNoZrA/zh-cn_image_0000002348294080.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=2041D117F7F0CE666D24560DB1C9FD436DE19DAD1E0577D0340CB73CFC1E71CF)
+* DDR频率 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/MjUHVBC0TZ6g_yVTkNoZrA/zh-cn_image_0000002348294080.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=61070C9EC0313D0046A6F75F8442D55305E7CAEC72D92AEFF04E75764A92D4AF)
 
   观察内存的频率波动。若出现长时间高频率的工作，认为程序的内存消耗存在隐患，应优化内存的调用情况。
-* 内存使用 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TGPlt1egSXqD6roYHPKSzg/zh-cn_image_0000002382054549.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=85FDB85748DB72642CD77490D335087ABBCB900F4BC515B96EFD9886B07E4A6F)
+* 内存使用 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TGPlt1egSXqD6roYHPKSzg/zh-cn_image_0000002382054549.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E18E6493DD6FEBD4A88FF62314FC35A6C65EF12AB23D620320D14C9E0930E8B8)
 
   > 说明
   > * HarmonyOS 5.0及以上游戏不支持采集**JavaHeap**数据项。
@@ -151,7 +151,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看温度总览数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4wiM-N09TlaemlGOFN-05Q/zh-cn_image_0000002348294088.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=671A4E444CFC1E91207AC7CE0CEAD5CC14975326F3CC703915E3BD3D4A7FD813)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4wiM-N09TlaemlGOFN-05Q/zh-cn_image_0000002348294088.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F3E69013E8174E9FFF5044570A4A5B431A11D61FC66AE817EA0C116850EA72)
 
 |数据指标|单位|含义|说明|
 |:------|:-|:--------------|:-------|
@@ -167,7 +167,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看温度详细数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vseI2qreQ0GtHudanLUO5g/zh-cn_image_0000002348453852.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EC5E5514B739FB065F5927768BD9A688CD78710555A1B310032B64F39B428A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vseI2qreQ0GtHudanLUO5g/zh-cn_image_0000002348453852.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEDB51B50183B5E38B0E246B89422596B240A0DB072B4CFCC603588AAD5DF1DE)
 
 * 观察整机温度。若整机温度长时间超过42℃，需复现之前采集过程中的游戏操作，分析并解决问题。
 * 观察其它部件温度，若长时间处在高温下，需结合同时间段内CPU、GPU的频率、使用率共同定位问题。
@@ -182,7 +182,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 * 功耗数据
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/UArWFxZxRw-mWVFZgpfdHg/zh-cn_image_0000002382174253.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8C55F71ED3C7D1A9A0E41D55C5E3BC01D61BF5E75CAE72614A0524E7F27AED5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/UArWFxZxRw-mWVFZgpfdHg/zh-cn_image_0000002382174253.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB174B14D9CB0D9DA4A52D9AEE1BD054C3117D76F17D87B7848D4C9FD36013C2)
 
   |数据指标|单位|含义|说明|
   |:----|:-|:------------------------|:---------------|
@@ -196,13 +196,13 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 * 功耗拆解-拟合 监测整机功耗状况，同时展示器件耗电排名，耗电占比前30的应用。若出现较耗电的器件，建议优化对应的进程。除当前测试游戏外，若出现耗电超过50%的应用，建议下次采集数据前先终止运行该应用。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/dU2YKfz1SDe6_U_QbWyxKg/zh-cn_image_0000002382054581.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B2126C0EC8403A311B37CF377F8E399C2059B409C71CAAEA3E7ECB1508AA08)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/dU2YKfz1SDe6_U_QbWyxKg/zh-cn_image_0000002382054581.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=041C8A57CBCB7F5E8B6686A2E0A586838CEB1CF0C4FBC17811B302A557C93123)
 
 ### 详情
 
 在"测试详情"栏查看功耗详细数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s62vaBVQRJaSU0osheY_AA/zh-cn_image_0000002382174281.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4365B2EF975C6CDE6C0C74787F413521EA9CE6CA22856A4AB920CC7E35EDC2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/s62vaBVQRJaSU0osheY_AA/zh-cn_image_0000002382174281.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBE0B80A3F7893FE8AFBD8F5442F7931566B3CF83F388C26E84646643F30E78)
 
 * 观察功耗波动。若功耗明显偏低或出现负值，有可能正在充电，若长时间电量消耗较多，建议优化耗电量较大的线程。
 * 观察电压/电流数据。若电压数值不稳定，建议检查设备或换手机设备重新采集数据。若电流数据偏大，建议优化游戏程序。
@@ -215,7 +215,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试总览"栏查看带宽总览数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qTBhRx23RxK11iyg4c241g/zh-cn_image_0000002382174257.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5178DF3CC9ABD52872C8F15D51D416B77739C0E9E71E4B6CBAA6967F0C29CC34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qTBhRx23RxK11iyg4c241g/zh-cn_image_0000002382174257.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F63E91B8EA346CDE36F2834E36E59672434AF73AC57ED809FB500095497037)
 
 |数据指标|单位|说明|
 |:-------|:-------|:-----------|
@@ -230,7 +230,7 @@ FPS（Frames Per Second）即每秒能显示的画面数量，用以衡量游戏
 
 在"测试详情"栏查看带宽详细数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/m9VUNW9wS6Cw6HZTvIya1g/zh-cn_image_0000002382054561.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D4561D3A8465E38472CAC106473B81F9888267A2522972B80917254FE2BD49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/m9VUNW9wS6Cw6HZTvIya1g/zh-cn_image_0000002382054561.png?HW-CC-KV=V1&HW-CC-Date=20261222T061833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37ECC24406948A04EB5067DFB2D9DC1DAB54057D24A3D32DB7E7DF5889923F5)
 
 观察带宽波动，若出现较大幅度的波动，即发生了突发的大流量，建议复现、分析、解决游戏问题。
 

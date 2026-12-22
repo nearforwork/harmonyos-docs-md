@@ -6,7 +6,7 @@
 
 Cocos Creator引擎运行时向下对接HarmonyOS 5.0及以上系统层能力，向上对接游戏应用层逻辑，为游戏提供图形、动画、声音、界面等功能集。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/24EJ-drhR0aSXspx7eOcqQ/zh-cn_image_0000002682648733.png?HW-CC-KV=V1&HW-CC-Date=20261214T084231Z&HW-CC-Expire=31536000000&HW-CC-Sign=79FD5A46E882072B4696D715DBC56764AD61FFFAF86794D0F0CA640EA0D41F82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/24EJ-drhR0aSXspx7eOcqQ/zh-cn_image_0000002682648733.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE1A372C37F8D9CF69222EA9A37F8F79D0F5773762950FF1DD94E7F4DCD35B0)
 
 ## 适配流程
 

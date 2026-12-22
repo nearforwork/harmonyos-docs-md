@@ -12,10 +12,10 @@
 
 2. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入应用管理页面，在左上角筛选需要新增核准的快游戏，点击"推广运营 > 内容运营 > 国产游戏小程序核准 > 新建核准"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5668CFA3F2D68BC9DE5E637096528565F77DB30E417DCD87AB19AF6F2A874A82)
-3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4556D585341BF30CAE7965C2B3B5FC72EF1DECF9A27CE7B42C08A3A6FA4CA9E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ME3WBAmnRpuHXlptVuRI0A/zh-cn_image_0000002573266187.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8FB08299151018FB1C1BC2E93DA2C7B46D4D74EC5710C864F2C495D7482BAF)
+3. 在"国产小程序核准"页面填写信息，完成后点击"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3ANFQ_izQJumKzw5FRj2xw/zh-cn_image_0000002542745930.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=71DF9EDF0D0FFAA80DC2D0B08601715061CCE7E25A95CAD29283C1E658A7D89D)
 
-4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5583DCEAE34590071361159CA4C05050C7EB4B3DCF70347E539BBFFABFBED501)
+4. 您提交的申请需华为工作人员与管局共同审批，完成审批大概需要20~30个工作日，请耐心等待。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Jz0IxD6URpSuBrNHo-anHA/zh-cn_image_0000002542586280.png?HW-CC-KV=V1&HW-CC-Date=20261222T061832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAE803E23D2E1679F05BC2C6824A655C0A3A3B0A01B69CCCED927E74209F2E10)
 
    > 说明
    >

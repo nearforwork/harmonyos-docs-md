@@ -6,7 +6,7 @@ HarmonyOS通过数字证书与Profile文件等签名信息来保证应用/元服
 
 开发者完成HarmonyOS应用/元服务开发后，需要将应用/元服务打包成App Pack（.app文件），用于上架到AppGallery Connect。发布应用/元服务的流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/t7DarozaSMSDrBZsmg8Y2Q/zh-cn_image_0000002810166958.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=361436F1BED4B0AF94EABFB7E5D4A6DE79755F95B401E110ED2EE9FE3A6A9DCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/sXHi6GMJR9uJkR3uyp00Kg/zh-cn_image_0000002810166958.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B869FC6263D11B6E08C0738FC646E9AD25CB88CF498D6E11AD91CD724B2D7D00)
 
 关于以上流程的详细介绍，请继续查阅本章节内容。
 
@@ -26,7 +26,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 1. 在主菜单栏单击**构建** **> 生成密钥和证书请求文件**。
 2. 在生成密钥和证书请求文件界面，可以单击Keystore File后的文件图标选择已有的密钥库文件（存储有密钥的.p12文件）。若没有密钥库文件，单击**新建** 进行创建。下面以新建密钥库文件为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/agIhsD-CSlm6aiKZdn4FeA/zh-cn_image_0000002838446889.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=9809829A7741012AB94A65D04DDCE324C2FAA8CCAE0FB162CDE7DDEC7282452F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/JxgaAuGaReqFJxuAi2Xvpw/zh-cn_image_0000002838446889.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5BE2F81893AAB526F581C2100F05E240F1970A2708E028FE575E889B7535CA2)
 3. 在**创建密钥存储文件** 窗口中，填写密钥库信息后，单击**确认** 。
    * **Keystore File(*.p12)**：填写p12文件名，仅允许包含字母、数字、下划线（_）、中划线（-）、句号（.）。
    * **Keystore File**：设置密钥库文件存储路径。
@@ -34,11 +34,11 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    * **Confirm Password**：再次输入密钥库密码。
    * **Key Alias**：密钥的别名信息，用于标识密钥名称。请记住该别名，后续签名配置需要使用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/46rtR2lBTb-1aFxLjVZ--Q/zh-cn_image_0000002838446891.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0916A3BEB6160290C26AB56151CFE2241CA73F002DBA0C1410FA3AA9EE4C0FD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/nN1I9sGWRMuH5NFAk3503g/zh-cn_image_0000002838446891.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=582A8A8046ED115ADC1CEB38CC049422BD8C018F414F7A79AB3FEB8A192F7E09)
 4. 在**生成密钥和证书请求文件** 界面中，确认信息后点击**生成** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/MxG9ntvSTNa9Sspyj42GSg/zh-cn_image_0000002838366879.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=158C9975F21BE01F31DAD81F0D4F6D3EB18707A3A6234B59AA155BD5CF855948)
-5. 创建CSR文件成功后，可以在存储路径下获取生成的密钥库文件（.p12）和证书请求文件（.csr）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/pJQ4oNWURRSDhxlL3EHpHw/zh-cn_image_0000002810166960.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC77F56CCD34D732FE62B7A70A03957D45629BA0EFB160C10D2C40E4C09D5136 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/vGOe76TlRhOlpRC29-xfgw/zh-cn_image_0000002838366879.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D442DCC561D4EB32AEEC55AB4B195A1DD173B63039D02F1664C247ED7CC1930)
+5. 创建CSR文件成功后，可以在存储路径下获取生成的密钥库文件（.p12）和证书请求文件（.csr）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ztsM5nyXSjmkmiqthtitsA/zh-cn_image_0000002810166960.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F628CAF41FAC09E70E5A344A10DC5795C8A2B0A9013D960DE3E71EE5AA3BFB "单击放大")
 
 ### 申请发布证书和Profile文件
 
@@ -62,7 +62,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
 * **Profile File**：选择申请的发布Profile文件，文件后缀为.p7b。
 * **Certpath File**：选择申请的发布数字证书文件，文件后缀为.cer。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/tPOpnOjgRjWF6ANW41G9CA/zh-cn_image_0000002810326946.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=456778CDF48B4DBC239067D607FE734D2EEE77A5D49EEDB7D7E461386EEA3031)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/emd0IeNuRDalr2mTOFxa_Q/zh-cn_image_0000002810326946.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C37F58146238C14F38CE3A3BF811E6D6800F0120DADC21BC2FDB80C6006F1803)
 
 然后使用DevEco Studio生成APP，请参考[编译构建.app文件](#section1992513343374)。
 
@@ -79,7 +79,7 @@ HarmonyOS应用/元服务通过数字证书（.cer文件）和Profile文件（.p
    > 当未指定[构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-compilation-options-customizing-guide#section192461528194916)时，构建APP包，默认Release模式；构建HAP/HSP/HAR包，默认Debug模式。即Build APP(s)，默认构建的APP包为Release类型，符合上架要求，开发者无需进行另外设置。
 2. 编译构建完成后，可以在工程目录**build > outputs > default** 下，获取带签名的应用包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/t-jQveZKQkGF5l8hRXRc1Q/zh-cn_image_0000002810326944.png?HW-CC-KV=V1&HW-CC-Date=20261217T034407Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AFD89C1F8840623737A4A3D92E61D3AFAF89EC2C871BCB10703E2F0C58C10E2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Tj_5bRlWSJ-qKgZOmxv5Wg/zh-cn_image_0000002810326944.png?HW-CC-KV=V1&HW-CC-Date=20261219T031106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97C290CF6EC5E25E7C7D697EA7E8975D0F7F2128F23343EF63C549210455938)
 
 ## 发布.app文件到应用市场
 

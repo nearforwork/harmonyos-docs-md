@@ -14,14 +14,14 @@
 > * 不支持调用C++库的预览。
 > * HAR在被应用/元服务使用时真机效果有区别，真机上实际效果应用不显示menubar，元服务显示menubar，但预览器都以不显示menubar为准。若开发HAR模块，请注意被元服务使用时预览器效果与真机效果的不同。
 
-* **实时预览** ：在开发界面UI代码过程中，如果添加或删除了UI组件，您只需**Ctrl+S** 进行保存，然后预览器就会立即刷新预览结果。如果修改了组件的属性，则预览器会实时（亚秒级）刷新预览结果，达到极速预览的效果（当前版本极速预览仅支持ArkTS组件。支持部分数据绑定场景，如@State装饰的变量）。实时预览默认开启，如果不需要实时预览，请单击预览器右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/49-Lc4lDTSOiJcOfvv9NXQ/zh-cn_image_0000002821742751.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B95BBF8B97A04D02C866F4F259D10B6EF363CA7CA4B899CAF92C2C39CC5C5B)按钮，关闭实时预览功能。 说明
+* **实时预览** ：在开发界面UI代码过程中，如果添加或删除了UI组件，您只需**Ctrl+S** 进行保存，然后预览器就会立即刷新预览结果。如果修改了组件的属性，则预览器会实时（亚秒级）刷新预览结果，达到极速预览的效果（当前版本极速预览仅支持ArkTS组件。支持部分数据绑定场景，如@State装饰的变量）。实时预览默认开启，如果不需要实时预览，请单击预览器右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/56ygKYuIQ8OJm_uFNeDWZw/zh-cn_image_0000002810432032.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B1DFABDF9DF54694A2A070F494D62CA724CE9E1E6FA2660CED8F229F9BF660)按钮，关闭实时预览功能。 说明
   >
-  > 开发者修改resources/base/profile目录下的配置文件（如main_pages.json/form_config.json），不支持触发实时预览，开发者需要点击重新加载![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/KDOWMQFHTQSzIcb06Hy5PA/zh-cn_image_0000002821822751.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=844BB69A39C2755E34E544D76DDE57FF3BF6750A0A73860C8D512192D337C345)。
+  > 开发者修改resources/base/profile目录下的配置文件（如main_pages.json/form_config.json），不支持触发实时预览，开发者需要点击重新加载![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Dc9gNZOGRAu0TrpQrETDvQ/zh-cn_image_0000002838591947.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C64949AE5105FE4564D736E784C55AF253880EBF5A8B8AED0F6A8D629CC289)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Ug3tr303TGC8JGl2zNhOWw/zh-cn_image_0000002821742747.gif?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E53FB584D7EA55D620E5186565B721C92E725AFCA59B7F01C926C8FE828A9D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/HS9VHjAdTZC3gMPFQKonTw/zh-cn_image_0000002810592030.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7EB643C7E55E484FE387B33553E7E0F9F38E37A8EE8A0D561368441D013236 "单击放大")
 * **动态预览** ：在预览器界面，可以在预览器中操作应用/元服务的界面交互动作，如单击、跳转、滑动等，与应用/元服务运行在真机设备上的界面交互体验一致。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/g2cp5luxSfecFmUtryIzMQ/zh-cn_image_0000002792862850.gif?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB3A5C20D6ED963291788619574174278E87BC07A8D0A7E07AAD37BFB8A5D0C "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/SjXm-z_0QvSz1NGcSxE2fA/zh-cn_image_0000002838591945.gif?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2F46C5ABDDFEFD4BD89B53A42CDED521DD4E8E08C2513B0B26F198E1DFBEE7 "单击放大")
 
 以ArkTS为例，使用预览器的方法如下：
 
@@ -32,7 +32,7 @@
    * 通过菜单栏，单击**View > Tool Windows > Previewer**打开预览器。
    * 在编辑窗口右上角的侧边工具栏，单击**Previewer**，打开预览器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/OR5EgtXdS8i5SiJ97jp8-g/zh-cn_image_0000002793022808.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7FCA676CA21A290E974EA27F2F6BF86B3F1DB963E17430A53E304F5E54EB34 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8D0CKHRFRsi2Go4HKKcHog/zh-cn_image_0000002838711961.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=460D846098AE409C752B32EC14FA26E73A9F6DCC7F566E0E0F514335E8C7E3D0 "单击放大")
 
-4. 点击按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/qpSOydaNTniyPTh3E0jRPQ/zh-cn_image_0000002821822757.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C0E5C908923C0739D55F87E7BCF85A9F5A03A3509625571ABCDEEC2916EE0E)，停止预览。
+4. 点击按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/L8O4hFymTTG9rEHLmwZeRw/zh-cn_image_0000002838711963.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=31962FBB993D7E42633D7DAC26EE0D6A40B233D3D72C5AAFA8B7478ED220446A)，停止预览。
 

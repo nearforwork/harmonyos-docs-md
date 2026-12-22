@@ -10,7 +10,7 @@ PGD通过给系统添加内置定时器，支持灵活控制系统的调度时�
 
 例如SetTickRate(2)表示系统每2帧更新一次。该模式仅跟帧数有关，跟帧时间长短无关，因此更新间隔不是固定时长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zWI60Ub2S2qf3WJV2Fx7Ww/zh-cn_image_0000002450562524.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BCC72C47614A682D045CD6EC956F474BC26241C223E7602999AC16081E80639 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zWI60Ub2S2qf3WJV2Fx7Ww/zh-cn_image_0000002450562524.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3119073207C86F055C8905B6DE93168968806C4346537C084BA4BC2F430466BC "点击放大")
 
 ### 设置System更新间隔
 
@@ -18,7 +18,7 @@ PGD通过给系统添加内置定时器，支持灵活控制系统的调度时�
 
 例如，SetTickInterval(0.033)表示系统每0.033s更新一次，即33ms更新一次。该模式是固定时长更新，从而达到FixedUpdate效果。对于设置更新间隔，PgdTimer内部有几个关键参数：fixedInterval记录设置的更新间隔；TimeElapsed记录累计时间，当累计时间超过fixedInterval，PgdTimer激活状态置为*true*，后处理时将TimeElapsed按照fixedInterval取余；lastTime记录前一帧的时间，用于更新TimeElapsed。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/vsfkJC9SRJaQikdpd7dqnw/zh-cn_image_0000002483642153.png?HW-CC-KV=V1&HW-CC-Date=20261214T084232Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD71F8350229054AB66D5A951BAB08ADEE6FE06987FD75B7D71DC23FA0129214 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/vsfkJC9SRJaQikdpd7dqnw/zh-cn_image_0000002483642153.png?HW-CC-KV=V1&HW-CC-Date=20261222T061831Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D652FE143AF8CDFDEA009BC1036556E6917D363F0A8259B994790270C9AF0C "点击放大")
 
 |帧数|说明|
 |:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

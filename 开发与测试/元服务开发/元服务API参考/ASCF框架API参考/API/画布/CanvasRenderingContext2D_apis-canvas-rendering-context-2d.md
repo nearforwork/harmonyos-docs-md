@@ -640,7 +640,7 @@ CanvasRenderingContext2D.getTransform(): Object
 
 返回一个DOMMatrix对象。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/g4P7micfSJiJ4otGadp6KQ/zh-cn_image_0000002835422959.png?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CA514CE0CCF2482611CFA0CB0A1B0EADA8EC1CB82F45B4E1D86CD9ACA2976A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/OJARCGznSNKPYd8YgF62Qw/zh-cn_image_0000002839205629.png?HW-CC-KV=V1&HW-CC-Date=20261221T030431Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFAB9A9473D39157DA68D321EB5C6619D7EA0B9D18DEC7D1F16B34CF66ABA16)
 
 **示例：**
 
@@ -1076,7 +1076,7 @@ CanvasRenderingContext2D.setTransform(number a, number b, number c, number d, nu
 
 使用矩阵重新设置（覆盖）当前变换。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2kNBb2ynQra2tnhlIFF_IA/zh-cn_image_0000002835422959.png?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=249BB86402ED94ADDD607F3237641A5637C9E1184D35C8CB5CD5AEAFA14F3032)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/dR1-JBaTSPWDRg8wXlMZKA/zh-cn_image_0000002839205629.png?HW-CC-KV=V1&HW-CC-Date=20261221T030431Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD01997DB273A427176B37458FE202581C213C930206E6F967D0D44688982C94)
 
 **起始版本：** 2.0.2
 
@@ -1199,7 +1199,7 @@ CanvasRenderingContext2D.transform(number scaleX, number skewX, number skewY, nu
 
 叠加变换矩阵。变换矩阵的描述如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/vmukZkTiR1OK1dGd3Thz2A/zh-cn_image_0000002835582941.jpg?HW-CC-KV=V1&HW-CC-Date=20261214T074030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDCBE71CE5383ED11C57E1B58AC0EAE45016A6629EA98C242994730A9741556)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/3YZC0XWdRr2R5YgjxHktOA/zh-cn_image_0000002811005726.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T030431Z&HW-CC-Expire=31536000000&HW-CC-Sign=31D85BE467B76BF23E94E4DABA5DDC4F7D620070FD44507C53FCFB4D2C50F2EE)
 
 **起始版本：** 2.0.2
 

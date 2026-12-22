@@ -33,7 +33,7 @@ ohpm-repo export_userinfo
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/3nAYmmGxQlabav-TPfefbw/zh-cn_image_0000002792863628.png?HW-CC-KV=V1&HW-CC-Date=20261217T034406Z&HW-CC-Expire=31536000000&HW-CC-Sign=5052CAA14C12A26E9C081197EA1AA4A72C4C4B88B8027942498A409F62E37015 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/m2Fh3BDYTWaS0pWON7Kbhw/zh-cn_image_0000002810590116.png?HW-CC-KV=V1&HW-CC-Date=20261219T031105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D96AE9A6F5509411F1E236DFD173174B0E304A03D18C307053387C52B26F64A "单击放大")
 
 ```screen
 PS D:\> ohpm-repo export_userinfo

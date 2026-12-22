@@ -17,22 +17,22 @@ Graphics Profiler（图形性能调优）是专为GPU分析和优化提供的一
 
    此处为可选配置，配置与否均可直接点击Launch APP拉起应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/SH8_s7ctSnC8oJy3nlBiRA/zh-cn_image_0000002821823837.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FF8E71CE31C73F42B11C788E960C5E3F5948756D603526DF2CCCC5178C5DB1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LLRaB9f8R5uubiMoKxLCzw/zh-cn_image_0000002810431836.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EEC38DB26CE6B0B0E9E8851B853E30DBDD6C56DB5184C88BF9BAD49E58A2F6)
 
 4. 在帧捕获界面拉起应用，成功建立连接后，Capture按钮点亮。设置抓帧数量，点击Capture按钮，等待帧捕获完成。
 
    * Scope：不可修改，默认为Frame。
    * Count：抓帧数量设置，范围为1-10帧。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/oR7TNNclQSeRYBAc6V-skA/zh-cn_image_0000002792863928.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=218FE7A9D0D4ED5BAA0F481C34ADA3E29978B09C98679FD1CEB7DFB9415F26B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Cko4ZW5IQnSFNDuM7Mi3Sw/zh-cn_image_0000002810431838.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E9459899348AA149DA81602A2843874001C40901884A4013B00296411082452)
 
-5. 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/iNqzNAcATbGqqrJVkyJ6Ow/zh-cn_image_0000002792863926.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA35C69645E069E273CBD6C8528188AE7B74953615A67683662BADF9A06545E)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
+5. 抓帧完成后，在下方显示界面中选择一条捕获帧，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/iP20kVanSgmmfEBGA3jv3A/zh-cn_image_0000002838711769.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=863981DBDC185B470140F138621D62DA351286F61BEFB4484E321E5B8C023A88)按钮，可自动打开Graphics Profiler工具解析捕获帧信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8BJ4OexTSlSsG8HHR4ZFDg/zh-cn_image_0000002821743831.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6B10602C24E1DE8A0353139DDEC59DF213B9670D2D13A9C53F5C3CAA0A714E "单击放大") 说明
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CreN3dezRqCy6gj1C0iwkA/zh-cn_image_0000002838591751.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC22B7E7088D0411422A4F8F9538EC1635A30DE72B086D356F7D0BC83A19814 "单击放大") 说明
    > * 抓帧文件名格式为：[应用包名] _ [抓帧时间] _frame [帧号].rdc。
    > * Graphics Profiler工具一次只能解析一个rdc文件。
 
 6. 若首次使用，需根据界面提示下载Graphics Profiler执行工具，并在菜单栏**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> Tools > Graphics Profiler**中配置工具路径。默认路径为：工具安装路径/frame_profiler/FrameProfiler.exe（macOS中为工具安装路径/Contents/MacOS/FrameProfiler）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/DWWl9yAoRnS18boKONbnxg/zh-cn_image_0000002821743829.png?HW-CC-KV=V1&HW-CC-Date=20261217T034405Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E6EC877A6F493BAA90264BF460652CFE8B9C70132430E699F2A90C87F9F5E3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/g3nbWHOYQ7m4mAEZqJEt2A/zh-cn_image_0000002810591838.png?HW-CC-KV=V1&HW-CC-Date=20261219T031104Z&HW-CC-Expire=31536000000&HW-CC-Sign=596B4DB6428447A88747939AC32916D62B9AD91E6D6DCCE8927CCD630D3DA319)
 

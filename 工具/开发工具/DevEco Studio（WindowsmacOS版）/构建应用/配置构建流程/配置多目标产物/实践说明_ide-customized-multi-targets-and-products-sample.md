@@ -8,7 +8,7 @@
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/_pKKa7NVRbuuXpMH_t6UEQ/zh-cn_image_0000002821743149.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=19046067E18CC5886D779F562B37DFD82C039E5C681059FF738A5975C97205A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/htB2R6znTW2JZsTfSR8FtQ/zh-cn_image_0000002838711547.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28F937AB7AB4433741CCDC7793B5B7C40DC5F5EE20A127EA4696BC8463B0E87)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -160,9 +160,9 @@
    * target：free被应用至product：default、Community中。
 4. 在实际构建中，可通过可视化窗口灵活选择product-target的关联关系以构建出需要的APP/HAP包。 例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，点击**Apply**执行构建。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/TG9Ml9kRRHakfnbNBByJUw/zh-cn_image_0000002793023206.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=31647DAC402CC6D438843D54001C70BEFE5868C45F8888F6CF628171991BCC86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zkoVE8O9QZyBtlfQ4OjnGw/zh-cn_image_0000002810591618.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C844884C75949C2FDC020D2A4530D0A5F1D8F80B7C994F3DB53F6AEF86F9DE6)
 
    查看构建产物：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/m-zSKJdsQpKatlKzd2iKEA/zh-cn_image_0000002792863240.png?HW-CC-KV=V1&HW-CC-Date=20261217T034402Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7E4EA1BDC6B0851A2F3837144507EB6D3695E85D956BA7DA1258D3A4426B3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Kaqr7xsuS6SbpzXLkV5nBg/zh-cn_image_0000002810591622.png?HW-CC-KV=V1&HW-CC-Date=20261219T031102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E90496470D1261FAC96395D377A17CA633BB3994EC8E648FBCDC5CD9F23FA3A)
 

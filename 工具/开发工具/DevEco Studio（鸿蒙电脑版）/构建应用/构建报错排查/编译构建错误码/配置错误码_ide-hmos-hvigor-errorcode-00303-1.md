@@ -1951,7 +1951,7 @@ hvigorfile.ts中模块的名称是空字符串。
 
 检查hvigorfile.ts文件，确保模块名称是非空字符串。
 
-## 00303139 hook必须是beforeNodeEvaluate或afterNodeEvaluate（
+## 00303139 hook必须是beforeNodeEvaluate或afterNodeEvaluate
 
 **错误信息**
 

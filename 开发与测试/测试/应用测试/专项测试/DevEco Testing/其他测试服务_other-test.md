@@ -8,11 +8,11 @@
 
 报告包含任务信息、执行结果、检测规则。支持查看当前应用信息、任务执行时长，及详细的环境参数（配置信息及环境信息），支持导出 html 的报告文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LQT3yF5ERIyM3MJza_X1AQ/zh-cn_image_0000002633533140.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=950E12CB89EF8C5ECB5886BD2652DBC77EA2E3BE1DCAA1FEDEF78FE369EA7FF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LQT3yF5ERIyM3MJza_X1AQ/zh-cn_image_0000002633533140.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FBA5E71A7CE032E651739E920195F34F5548FD90A7BD911648C213293BD6DF4 "点击放大")
 
 对于检测不通过及检测异常的规则项，点击查看详情即可查看异常问题详情，包含检测项概览、测试截图、问题列表。对于异常问题，可根据测试截图、问题描述，针对性优化异常问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/H1s1rAHUS26K7J9RHDR76w/zh-cn_image_0000002663932183.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=426F965FEEC9E0A5D558F23866AB5B723D0272B9358D4AEA87A20B62F5AA0547 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/H1s1rAHUS26K7J9RHDR76w/zh-cn_image_0000002663932183.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDCD71972A889A0FED5A6CECEB43F3A5A424D15B7259E660971BEB1336AE0850 "点击放大")
 > 说明
 >
 > 更多检测规则详情，请前往DevEco Testing客户端 ->测试服务 ->其他 ->UX基础质量测试 ->任务创建页-测试指南中查询。
@@ -25,13 +25,13 @@
 
 安全基础质量测试报告如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7wkP--WxRY2Iwijz40X-Rw/zh-cn_image_0000002663932191.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CEEC09C143B2F80D76296051E77ECB7C8D41651197A829F5546ACAFAA70C8A6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7wkP--WxRY2Iwijz40X-Rw/zh-cn_image_0000002663932191.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=298D399B082A9BEDF70E5339F4E1104EAD7A0F451D0A3FB0A924CC586132ABF5 "点击放大")
 
 在测试报告中，包含执行结果、问题统计及检测规则。用户可直观查看本次任务中的测试项检测结果。
 
 对于检测不通过的规则项，点击查看详情即可查看异常问题详情，包含执行设备信息、执行过程信息和问题列表；问题列表中有序号、问题描述和修复指南。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/BSlLeRm9R624qaBOSWxx2w/zh-cn_image_0000002633533136.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=04AA49430CAA07625B161B1783BCEA97A8AB83904CC24755E03A8B7C9E7C5443 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/BSlLeRm9R624qaBOSWxx2w/zh-cn_image_0000002633533136.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDCB22F836E043A2F8326F34854D26625A0188196A6EA8E5F917E1123BC0DE53 "点击放大")
 > 说明
 >
 > 更多测试服务详情，请前往DevEco Testing客户端->测试服务 ->其他 ->安全基础质量测试->任务创建页->测试指南中查询。
@@ -42,11 +42,11 @@
 
 测试完成后，自动生成测试报告。报告包含任务信息、执行结果、问题统计、检测规则。支持查看当前应用信息、任务执行时长及详细的环境参数，点击打开目录按钮可导出 html 格式报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/f9qoBnHrTLul0OqCsOUmtQ/zh-cn_image_0000002664012245.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFCBE95E405B30F0B6DF544604AA209C6CCD243029E58D4557857681D0AE9973 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/f9qoBnHrTLul0OqCsOUmtQ/zh-cn_image_0000002664012245.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F36F1DF3E15A7D92D71250FF3C0634696FDF37EF7E60D282952DAC54907F5A "点击放大")
 
 检测不通过的规则项，点击查看按钮查看问题详情，包含执行设备信息、执行过程信息、测试截图、问题列表等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zpKKD9v8TeSlhA-urWFG5g/zh-cn_image_0000002633533128.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB9A69D6C695A2B43AAA7E59ADD5FB99980838517CBC147CF52CA479C893467 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/zpKKD9v8TeSlhA-urWFG5g/zh-cn_image_0000002633533128.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=659BCE05C7214CEC9460002ED6C2903D32660FCC0890000E51079F71A83BCD84 "点击放大")
 > 说明
 >
 > 了解更多测试服务详情，请前往DevEco Testing客户端->测试服务 ->其他 ->功能体验基础质量测试->任务创建页->测试指南中查询。
@@ -57,11 +57,11 @@
 
 测试完成后，自动生成测试报告。报告包含任务信息、执行结果、问题统计、检测规则。支持查看当前应用信息、任务执行时长及详细的环境参数，支持导出 html 格式报告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/_59DBE6mRWCSbBKdH6UHxw/zh-cn_image_0000002633533134.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=555CFF8BB83461A73F2333DF39D3833BC80CC222B36C4F2CBC2DFC8A222EF8B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/_59DBE6mRWCSbBKdH6UHxw/zh-cn_image_0000002633533134.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF1D9C865607D29F85B7E23B887AD8724DC830A21225A7F681CFE33890E5A4A "点击放大")
 
 检测不通过的规则项，点击查看按钮查看问题详情，包含执行设备信息、执行过程信息、测试截图、问题列表等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jjBOIwr0RZSMk5raWSfWUQ/zh-cn_image_0000002664012237.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6833C830FD363D67352B1BA1703C6DF898326D27239362099AAB1E3174E030E3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jjBOIwr0RZSMk5raWSfWUQ/zh-cn_image_0000002664012237.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2D0E41154900F74EE3E9BBEAB5EEE79DE8901EFB1E4157EF889565B0E723B4 "点击放大")
 > 说明
 >
 > 了解更多测试服务详情，请前往DevEco Testing客户端->测试服务 ->其他 ->功耗基础质量测试->任务创建页->测试指南中查询。
@@ -141,9 +141,9 @@ include resource/images/*
 
 **步骤四：**在根目录下右键选择"DevEco Testing Hypium"-"生成测试服务包"，出现下图弹窗，选择"回归测试"，用户需填写待测试应用的名称及测试场景，信息填写完毕后点击"OK"即可在指定目录下查看测试包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/eiplzxqhQeyqwcS7I5PGPQ/zh-cn_image_0000002633533122.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D9876197D2DC3FA04FF1D2794AB537E006612452552BE7F0062CDE36ED140D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/eiplzxqhQeyqwcS7I5PGPQ/zh-cn_image_0000002633533122.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BBE4F9EFEA64312FCB4CC4B7CB156B8313D1C0C2D40DABBC09DAE8F9869164)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/qux0UUdESDG5iujxWknztw/zh-cn_image_0000002664012243.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F842BCE4886E938903D939A7C17FD06129032409BCA0861BAD409A2E34C7114 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/qux0UUdESDG5iujxWknztw/zh-cn_image_0000002664012243.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=987197DA84629EA145ED9F3EB55DA39417FA2E979090EAAD43528C61ABB4A713 "点击放大")
 
 生成回归测试测试包，打包好的测试包支持在回归测试服务中本地执行。
 
@@ -151,7 +151,7 @@ include resource/images/*
 
 进入DevEco Testing客户端，在左侧菜单栏选择"测试服务"，点击"回归测试"服务卡片，即进入任务创建界面。按需配置任务参数，点击创建任务即开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RS1l8qmCS8ObnEcDpuqSjg/zh-cn_image_0000002663932177.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E5FF8D9D7D6CFA25539F61D9EA722A94A44B33768A4980B7009E4529008A44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RS1l8qmCS8ObnEcDpuqSjg/zh-cn_image_0000002663932177.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C2CC9CFDB6162283DBD8AE507D3D9EC31E634628C84DE2AF5CDFF49C9A02683 "点击放大")
 
 配置服务参数：
 
@@ -165,7 +165,7 @@ include resource/images/*
 
 **测试包详情：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/xT8yUE8pRo2m0PJCZM1B-A/zh-cn_image_0000002633533144.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=50FD6424270949F01789E0BED0C8B54CD7D5F4561FAC46B818E833FD19B709AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/xT8yUE8pRo2m0PJCZM1B-A/zh-cn_image_0000002633533144.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9173E9F92FF53E639C02999949B6A4215E7A1912AEF26EB50B77C1A1AD22CBF1 "点击放大")
 
 点击查看测试包详情，即可查看测试包基本信息。
 
@@ -175,13 +175,13 @@ include resource/images/*
 
 任务创建后即进入测试执行页面，测试过程中，在测试页面可以看到设备实时投屏、设备截图、测试步骤结果上报以及指标数据上报。执行过程中如果脚本执行失败，任务会立刻停止，生成的报告中仅包含任务失败前的数据信息。手动停止查看报告时，报告中仅包含报告停止前的数据信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_4JrYm0-Q3ehHrqT1GAYjQ/zh-cn_image_0000002633693044.jpg?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0614E88FE46233855AF6B7550193312A0ACE96E477D7EA23FAE5FD274154C613 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_4JrYm0-Q3ehHrqT1GAYjQ/zh-cn_image_0000002633693044.jpg?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=51396AD22A5722D464076E54115A02C831AFBD51181BD8B56771D43142CFC7BA "点击放大")
 
 **查看报告**
 
 测试完成后，将自动跳转到报告界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/rNSTt_czR2KO47-DqkQXPQ/zh-cn_image_0000002633693038.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62F41AA6D071506B062FB17FC506717EB6EE7E29665DEB728764E4DFD75B941 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/rNSTt_czR2KO47-DqkQXPQ/zh-cn_image_0000002633693038.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=07DE198934A0A0018EA60B2376D5CA4C525276F04F57D5385B47DC10740F288E "点击放大")
 
 任务信息：在报告的最上方可查看本次任务的应用信息，运行时间，环境参数和执行日志，点击"打开目录"按钮，可以导出html格式的报告文件。
 
@@ -208,7 +208,7 @@ include resource/images/*
 
 进入DevEco Testing客户端，在左侧菜单栏选择"测试服务"，点击"应用探索测试"卡片，进入任务创建界面。按需配置任务参数，点击创建任务开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/nT61pTCZTV6K5E2OTgD31A/zh-cn_image_0000002664012263.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E0BC848BAF3C085507158C63639DDBD8266FE3EFA5E7597E9B066FED24ADCC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/nT61pTCZTV6K5E2OTgD31A/zh-cn_image_0000002664012263.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CD1A6EAD7A494E332AE19B9A5312FB066161A0269CCE45E6AA5FB99BE2CD24 "点击放大")
 
 任务名称：用于标识任务，系统会根据时间生成默认任务名，支持用户自定义修改。
 
@@ -231,7 +231,7 @@ include resource/images/*
 
 图谱选择（非必选项）：选择应用后，将提供该应用在应用图谱管理工具中的图谱以供选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/HJPVqRCESEi09wIr5J6fwA/zh-cn_image_0000002633693022.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7ABE7605A0AB1EDA4C306723FEB3E2FEA4993F589192C70054BB6489D484F4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/HJPVqRCESEi09wIr5J6fwA/zh-cn_image_0000002633693022.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A47BE90A5465107F00DC616C5F6DB13AD3567C376747A93BE2524AC6A16240A "点击放大")
 > 说明
 >
 > 不选择图谱文件：探索测试将进行随机遍历，在设置的时间内遍历应用页面，并生成图谱文件。
@@ -246,7 +246,7 @@ include resource/images/*
 
 场景选择：选择在应用图谱管理工具中创建的场景路径。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dTk3lwT_T3WAJTCTYf092w/zh-cn_image_0000002663932197.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2F198418DB0DFC9A0A76E860C342820C53251D5B0A76D4DB70B8EFFC2D19CB3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/dTk3lwT_T3WAJTCTYf092w/zh-cn_image_0000002663932197.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E4BC84FDFE8DDADE75B9B5B827848569D5744F9C8DE100A983817DC1932707 "点击放大")
 > 说明
 >
 > 创建场景压测任务前需要自定义创建场景路径，可查看[应用图谱工具场景路径管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/tool#section1567145619114)指导文档。
@@ -261,7 +261,7 @@ include resource/images/*
 
 参数配置完成后，点击"创建任务"即开始测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NWP3PAgwRYSMdSpbMvlMzw/zh-cn_image_0000002633533108.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD351779EF9192EF12E070BD714C10E0E0AC9BF3921023CC8CF901768040832D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NWP3PAgwRYSMdSpbMvlMzw/zh-cn_image_0000002633533108.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE0B0E089F64655CFC28B5474357861B11588E0C09963F57E7DAAA801F5AB59 "点击放大")
 
 **测试执行**
 
@@ -269,11 +269,11 @@ include resource/images/*
 
 探索测试执行页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Fueb6ItIRT-y86PgWtCErQ/zh-cn_image_0000002633693052.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7474B98FF83BD29A73275B40BD9B0FE6EEDFEE058D8C973AB8670AAD5E46962D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Fueb6ItIRT-y86PgWtCErQ/zh-cn_image_0000002633693052.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D442920A653D15C389FBF76D340111027E008E3B1F15E1AB4A98E6DC821DAB37 "点击放大")
 
 场景压测执行页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9PCfySvRT_OcTSAJZwfwsQ/zh-cn_image_0000002664012251.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C92F76D5AF176ACD3F054A32A6872FC912D7E8EE499F8BFA9755A6E92F9C94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9PCfySvRT_OcTSAJZwfwsQ/zh-cn_image_0000002664012251.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A694A61E33ED354B03B788CAF1659EE7BCCF06E8275CDF5AB2E8DAC3740DFCBC "点击放大")
 
 AI语义分析：智能AI结合用户操作习惯，为界面控件归类排序，测试过程参照排序执行。测试过程中支持用户暂停或启动语义分析，语义分析暂停时，任务会继续计时，直至任务时间结束。
 
@@ -291,7 +291,7 @@ AI语义分析：智能AI结合用户操作习惯，为界面控件归类排序�
 
 测试过程中可实时查看故障数据，点击页面上故障红色提示数字，查看问题列表与详细信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/MzTzHSvbQSe-rIktd3TTlQ/zh-cn_image_0000002663932209.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE21530081A188DEE8D074EB4018FA0130C99F54B94D31C44FF08736FD334B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/MzTzHSvbQSe-rIktd3TTlQ/zh-cn_image_0000002663932209.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5E36115421975DCC62686D7BD46933542CEA545FC6E3709FAA9DC0E43D79B2 "点击放大")
 
 执行过程中如果发生设备断连、重启等情况，遍历暂停，但任务会继续计时；当设备重新连接（或重启完毕），遍历任务继续执行，断连（或重启）前的测试信息依然存在；若设备断连，且在测试任务完成前都未重新连接，则会导致生成的报告数据不完整。
 
@@ -299,11 +299,11 @@ AI语义分析：智能AI结合用户操作习惯，为界面控件归类排序�
 
 探索测试报告页面:
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jGSI2QI-RYajxTQXeeWWOQ/zh-cn_image_0000002633693030.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AFF1D1C4B2FD0532E33F4D1079FE5D71D546C21E1AA932F524E2E664CA7EFAD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jGSI2QI-RYajxTQXeeWWOQ/zh-cn_image_0000002633693030.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=838266A20BC9FC17D65905BD2AA774F6CB44AB43EAB791131050C0D22D05C34A "点击放大")
 
 场景压测报告页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/a9sBVEv2S7Ce2-3iQev_AA/zh-cn_image_0000002645417376.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B57CE948CB07AC94C92A5D4A2DBCBAACE7B2BC8930BD960AA63023A9D57BC96 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/a9sBVEv2S7Ce2-3iQev_AA/zh-cn_image_0000002645417376.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F1775FBD19752FEF7EE6E04511A0215C975AA5F2B6F2D7ED0B287D9547C7783 "点击放大")
 
 任务信息：在报告的最上方可查看本次任务的应用信息，运行时间，环境参数和执行日志，点击打开目录按钮可导出html格式报告。
 
@@ -317,19 +317,19 @@ AI语义分析：智能AI结合用户操作习惯，为界面控件归类排序�
 
 压测详情：选择场景压测模式，压测的节点以及次数等信息可显示在报告页。点击失败次数显示失败的页面截图。
 
-问题列表：对测试过程中产生问题信息的分类统计。点击列表中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Br0Lly5nQWisOlyyvd4vfQ/zh-cn_image_0000002663932203.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=79BB3976DACECFB224687350DD179C9D0C9F934A22E76EDE6510A795574CF84D)符号能够对指定列的数据进行筛选，点击列表中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AwDIAlErQSGbRKGg4sk-gQ/zh-cn_image_0000002664012273.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A8952253E033E6A04B4D12A022516C098C4F24D461B6908A7BCC901F79169A)三角符号可以对指定列进行正序或倒序的排序，默认按照发生时间的正序排序。点击概要信息列查看按钮对应故障的概要信息，点击定位日志列查看按钮跳转到存放faultlog日志及故障发生时段hilog日志的文件夹。
+问题列表：对测试过程中产生问题信息的分类统计。点击列表中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Br0Lly5nQWisOlyyvd4vfQ/zh-cn_image_0000002663932203.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E91BBF9DB77E274F959FEED0AEFE1AC1E34FE0CB59FC491433D1468649A4511)符号能够对指定列的数据进行筛选，点击列表中![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AwDIAlErQSGbRKGg4sk-gQ/zh-cn_image_0000002664012273.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF971B1F063E9F8FC03A49DF3DE81CAD78EE76AA7004DB1034425FA1CF3C6D7B)三角符号可以对指定列进行正序或倒序的排序，默认按照发生时间的正序排序。点击概要信息列查看按钮对应故障的概要信息，点击定位日志列查看按钮跳转到存放faultlog日志及故障发生时段hilog日志的文件夹。
 
 问题详情：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zZMe-S7cS0K429x1G_tB2g/zh-cn_image_0000002664012257.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31E07C4465572120AA384E99B767DB165A179F8B3675DA4B75996870B9FF1B6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zZMe-S7cS0K429x1G_tB2g/zh-cn_image_0000002664012257.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7AC0F953375E1D398F8FC48CDBB29700BC664BB258F52BA925DEA283A216E7B "点击放大")
 
 故障概要信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/eOAy5tUEQgGMrVZ4UIUGYw/zh-cn_image_0000002633533116.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D44691F50C8B5CE5C90E0A8058C9ACD7A426FDE042E98B896458F88E6F8B5D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/eOAy5tUEQgGMrVZ4UIUGYw/zh-cn_image_0000002633533116.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43664351282488CB5FBF92B8951A2CA4CD48843563ABA2510A64936FB3DDFD9 "点击放大")
 
 定位日志：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/W9QUbwcWTaS1v_DchUi4NA/zh-cn_image_0000002663932211.png?HW-CC-KV=V1&HW-CC-Date=20261127T101230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64F2820816DEE15E0C1350816A0218CF946E195448D3E75D128698E3B4532CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/W9QUbwcWTaS1v_DchUi4NA/zh-cn_image_0000002663932211.png?HW-CC-KV=V1&HW-CC-Date=20261222T090830Z&HW-CC-Expire=31536000000&HW-CC-Sign=31AAB4A2D77DC129320B33115801D80BFA4F67DB89A7630FF01C47E7E6023A79 "点击放大")
 
 *更多应用稳定性体验优化建议及问题定位，请查阅：[应用稳定性体验建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/experience-suggestions-stability) 及 [稳定性概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-overview)
 

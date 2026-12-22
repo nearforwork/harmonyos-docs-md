@@ -4,7 +4,7 @@
 
 DevEco CLI是一款面向各类AI Agent使用的AI产品，将HarmonyOS工具集、HarmonyOS知识库和精品Skills封装为适配AI调用的命令行接口，全面开放给各类通用AI开发工具（如Cursor、OpenCode等），使这些工具具备HarmonyOS应用开发能力，显著降低开发门槛，提升研发效率。在开发阶段，开发者可使用自然语言或命令行交互，实现高效协作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/EZGLYnVPSN-ppUgSFB_XGQ/zh-cn_image_0000002821822783.png?HW-CC-KV=V1&HW-CC-Date=20261217T034408Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBFF48AB3F17E573A790B03FF7D6A8695A7FC4673C002EF87314466BAE0D0EDA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/SuBDgUJHSi2q_8fGeLKMpQ/zh-cn_image_0000002838591471.png?HW-CC-KV=V1&HW-CC-Date=20261219T031107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5142258050D7D1A8C334E7D99CA02FC0761D7CB66F99E7677B1F2FEF68A8AFBB "单击放大")
 
 ## 约束与限制
 
