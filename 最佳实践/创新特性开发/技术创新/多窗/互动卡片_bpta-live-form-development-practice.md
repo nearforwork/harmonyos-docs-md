@@ -32,7 +32,7 @@
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/RaxP4z8aT3Sw6l3cvujGoA/zh-cn_image_0000002810427160.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=37BC96FF625FB2A9FAB01CEDB3A429C2DEA40D55CA8E2E39455805E032956C3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/RaxP4z8aT3Sw6l3cvujGoA/zh-cn_image_0000002810427160.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE3DFF7C42F81A117F58D1427F4208EA2056F78849C2550A88F60EB16622AB9)
 
 ### 快递卡片
 
@@ -46,7 +46,7 @@
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5my0EnqzRmOtOBt7U-Xrkg/zh-cn_image_0000002838587073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=205500814A0B0E9C2FFF12B2D84539F3B967CFD7CFFDF2A9C24682CB5E4E0A10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5my0EnqzRmOtOBt7U-Xrkg/zh-cn_image_0000002838587073.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F03B1A2374A8D1C93D1F1AE95FF48ABA3B0375B02872BDE690B323549A59CC6)
 
 ### 运动卡片
 
@@ -64,10 +64,10 @@
 
 * 开始运动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0G7BaujhSzGUtUMdbK9mgA/zh-cn_image_0000002810587154.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6EE6ED02FD625801F588AADD122B5B03EBFDA1A8514F29B9B1648F12A76735C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0G7BaujhSzGUtUMdbK9mgA/zh-cn_image_0000002810587154.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC51D45FEC3476D95F481CE66D8CA38C3701C583564A23DD9FEAF34BFA83B668)
 * 结束运动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/SavZHMfaTqWCknVw9uHWSA/zh-cn_image_0000002838707089.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4E4F44D9345AC1752523CE1C1A3960BC24082E20C733083434788B0C9AF2B4E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/SavZHMfaTqWCknVw9uHWSA/zh-cn_image_0000002838707089.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D44E6C668DA98FA68A6A8AA00584066D82FA6F9515D9051BB3D482189A82C8C)
 
 ### 音乐卡片
 
@@ -85,10 +85,10 @@
 
 * 播放：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ymUIRoePQXyauAOuzzu1ww/zh-cn_image_0000002810427162.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6075A6A577FB642D58A1D6707EC9EB96925FDA657E4EDC2B87C437B74E41E30)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ymUIRoePQXyauAOuzzu1ww/zh-cn_image_0000002810427162.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=91DFC0D312F3C6771FCBCEBD742CE27B8660C57D58E5D888002A905D44C982EE)
 * 切歌：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/JzMDFbWOQneHmEpRs_T74w/zh-cn_image_0000002838587075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63E5C07843ABA9AC361985CEF05B1EDEC900E6066D4231BAB721807DCA3C29C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/JzMDFbWOQneHmEpRs_T74w/zh-cn_image_0000002838587075.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5B509698978B5DC9D95B5497A20E162943987D32F5BC54AC51FCCECA22693D)
 
 ## 整体方案
 
@@ -169,7 +169,7 @@
 
 以快递卡片为例，演示完整的互动卡片开发流程。快递卡片需要实现点击触发出框动画、陀螺仪交互驱动憨憨移动、摇一摇激活等功能。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JdHsPZuGQaKDkLOZvz_2BQ/zh-cn_image_0000002810587156.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=885E2948BE74ED283729035C904E0EEE201FB90D3FBF4A279B097323E7F81974)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/JdHsPZuGQaKDkLOZvz_2BQ/zh-cn_image_0000002810587156.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCD4391E5B844DF16C3F57C0ECB53F43C6662DF366FCA2D9A3F1D710AE98C34)
 
 ### 实现原理
 

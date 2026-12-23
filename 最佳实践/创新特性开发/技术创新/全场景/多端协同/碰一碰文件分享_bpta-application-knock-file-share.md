@@ -2,7 +2,7 @@
 
 ## 概述
 
-随着消费者终端设备不断增加，不同设备间进行文本分享（链接、文本等）和文件分享（图片、视频、文档等）已成为用户日常生活中不可或缺的需求。HarmonyOS通过[Share Kit（分享服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-kit-guide)提供便捷的分享功能，其中"碰一碰"分享功能使用户能够轻松实现跨设备分享。API版本26.0.0及以上的电脑设备可以支持碰一碰精准分享。本文将重点介绍应用如何实现碰一碰文件分享。
+随着消费者终端设备不断增加，不同设备间进行文本分享（链接、文本等）和文件分享（图片、视频、文档等）已成为用户日常生活中不可或缺的需求。HarmonyOS通过[Share Kit（分享服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-kit-guide)提供便捷的分享功能，其中"碰一碰"分享功能使用户能够轻松实现跨设备分享。API版本26.0.0及以上的电脑及平板设备可以支持碰一碰精准分享。本文将重点介绍应用如何在手机和电脑设备上实现碰一碰文件分享。
 
 ## 特性体验
 
@@ -13,18 +13,18 @@
 >
 > * 电脑设备在API版本26.0.0及以上可以进行碰一碰精准分享。
 
-| |手机碰手机|手机碰电脑|
+|  |手机碰手机|手机碰电脑|
 |:---|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|手机发送|通过手机顶部的相碰触发，文件被设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/8vNTlz7FRZmzpMl7N2bWHw/zh-cn_image_0000002810427122.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A94AB80F5D4BC11DDF348215428BDF53092C32AFBE70E4864A4445D6F4412AC)|**碰一碰：** 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview)使用约束章节，文件应被窗口所属的应用接收，统一存储入沙箱文件中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/u2JzcvdkRYuGazrHY1tk_g/zh-cn_image_0000002838587035.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCDA0ACF9F73E17F75AF0668387C19AF3B540E023B7CB8EF427CBDBB677CF51F) **碰一碰精准分享：** 手机向电脑碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置： 若触发点位置存在展示图片或视频，接收的新文件自动插入到该位置； 若触发点位置无任何图片或视频元素，接收文件默认追加到文件列表末尾。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/u1BkWExgQX-xg6zgjxSAyg/zh-cn_image_0000002810587116.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CD424F9ABF382A8662C23767D75318979A4BCD310A25EDD55F7FC5E04D8E03)|
-|手机接收|同上|**碰一碰：** 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview)使用约束章节，文件被手机设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/YykW5LIeTDipHpcqPOztXQ/zh-cn_image_0000002838707051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D4E344C6AA4E4F98874D4A46249659B50CDCBB87D4EAF62061E0E9A590CC01) **碰一碰精准分享：** 电脑向手机碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置： 若触发点位置存在展示图片或视频，则分享该文件； 若触发点位置无任何图片或视频元素，则不发送任何文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/TlBECnZ0Q3aVvHVcySj-ug/zh-cn_image_0000002810427124.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC50A45D13CAD3F024E3398509045FD1EC51531A6F69F894B042004533F843B3)|
+|手机发送|通过手机顶部的相碰触发，文件被设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/W4qgPow5RleNzE8WQKefIg/zh-cn_image_0000002810427122.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FBCAE641B8A6029C4B3F728DD50B484754DE40C4C200ED595BFF05B6B528C4B)|**碰一碰：** 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview)使用约束章节，文件应被窗口所属的应用接收，统一存储入沙箱文件中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/lrn18L1vRFK6INgoUEfW5g/zh-cn_image_0000002838587035.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=19B9B256CE3197D63C106034E528B22DD930985F43676267F6BDC00EB6390FC7) **碰一碰精准分享：** 手机向电脑碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置： 若触发点位置存在展示图片或视频，接收的新文件自动插入到该位置； 若触发点位置无任何图片或视频元素，接收文件默认追加到文件列表末尾。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/xCGBJg6qTmCuIRwZv-ps2g/zh-cn_image_0000002810587116.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3EA1B2E533F1F6779D891D9E0F67E95376050B209D2DD2A9AEB8EE786A380F)|
+|手机接收|同上|**碰一碰：** 通过手机顶部与电脑窗口的相碰触发，使用约束详见手机与电脑碰一碰分享[概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview)使用约束章节，文件被手机设备接收，接收端将媒体文件存储到图库中，非媒体文件存储到文件管理器中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/Yr4OrqCpSCuqDdXUEulvsQ/zh-cn_image_0000002838707051.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C4EE3EEDFDA73B155604AD6106BF12C0A8B7B41540ED9E2CF2AD58E8E2578C) **碰一碰精准分享：** 电脑向手机碰一碰传输文件时，系统自动识别电脑屏幕触发点坐标位置： 若触发点位置存在展示图片或视频，则分享该文件； 若触发点位置无任何图片或视频元素，则不发送任何文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/zZ7CB7-fRfiWoDBGhjdEaA/zh-cn_image_0000002810427124.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=78EE1966241860805A6A10C444A103646D6A676D6D4187458B79A524D7189FCA)|
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PZju0zXkSMO9WCssdTOOig/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE61D905239AFE0991F0D778EA3B495EB9A2E524A492AE965BC8D0874ECB588C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/LRHMGSbxRzilZbVbLia2Ug/zh-cn_image_0000002838587037.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D168981265918DA90930ADF7284344E0746024FC369D1DF10498B8A98EB87513)
 
 碰一碰文件分享基于华为分享服务，通过手机与手机碰一碰或手机与PC/2in1屏幕碰一碰实现文件的跨端传输。应用需实现监听方法[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#onknockshare)，用户触发碰一碰后即可分享文件至对方设备。文件接收则由分享服务按照[目标设备接收分享数据一步直达体验](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-access-one-step)处理，存储于图库或文件管理中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/TP9_XfU9R0Oext6NmurqBw/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51C05CFCA08A11CDEF146829DEC171D5689D11B44FDCA853E23CD4D9E43D471)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/szX-1fn2SouiIUPsuletzA/zh-cn_image_0000002810587118.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B5B57DD9084B7EC976C3C97CB1CE3EEF8866F1F76DCDA118E2208D3EE3893C5)
 
 PC/2in1设备除了可以默认碰一碰将文件保存到文件管理中，应用还可以注册监听文件接收接口[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ondatareceive)方法，手机分享的文件将存储于应用沙箱目录下。详情可参考[手机与手机碰一碰分享](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-between-phones)、[手机与PC/2in1碰一碰分享](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones)。
 
@@ -303,7 +303,7 @@ dataReceiveListeningPC() {
 
 1. 设备版本校验
 
-   开发时需优先增加双重校验：判断设备是否为电脑，同时校验系统API版本≥26.0.0，不满足条件时禁用碰一碰精准分享逻辑，降级为普通碰一碰分享。
+   开发时需优先增加双重校验：由于精准碰一碰只支持电脑及平板设备，以电脑为例，首先需要判断设备是否为电脑，同时校验系统API版本≥26.0.0，不满足条件时禁用碰一碰精准分享逻辑，降级为普通碰一碰分享。
 
    ```TypeScript
    public immersiveCallback(target: harmonyShare.SharableTarget) {

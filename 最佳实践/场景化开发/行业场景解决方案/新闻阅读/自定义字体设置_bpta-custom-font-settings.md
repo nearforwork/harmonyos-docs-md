@@ -22,7 +22,7 @@ ArkUI提供了全面的字体控制能力，如自定义设置字体大小和字
 
 在字体设置中，点击选择字体列表中的某个字体后，页面的字体样式会发生变化。在退出应用重新进入后，默认显示退出前选择的字体样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tph55_AuR0--CgWkQp4sOQ/zh-cn_image_0000002811006770.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A41F9814D799FEE61B79A9232C3557405679EC694FB6281289CE6690A5B65D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tph55_AuR0--CgWkQp4sOQ/zh-cn_image_0000002811006770.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AA775D2FE78739E92D02403A04D08601E76A17707B00D8A0E5ACF13BFC80C1)
 
 ### 实现原理
 
@@ -169,7 +169,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在应用设置页面的字体设置中，点击选择系统默认字体，首页和设置页顶部的字体样式变为系统默认。退出应用并重新进入应用后，仍会显示系统默认字体。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2axqLQLkQzO9a4b-aKPPGw/zh-cn_image_0000002839126665.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B98AD94DB61691517D12502B02D093F8477DAB5B00381CF87C6C066B81863B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2axqLQLkQzO9a4b-aKPPGw/zh-cn_image_0000002839126665.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B8B6C259676D5885B5414CB6FAE8383067BA8419CAADE75B663BBFD722CBE1)
 
 ### 实现原理
 
@@ -211,7 +211,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页面中，点击打开跟随系统按钮，使页面字体大小跟随系统设置发生变化。此时，自定义字体大小和字重的Slider将被禁用，无法滑动或点击。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5VHU8RcDQ46Hrs_ubrmxtw/zh-cn_image_0000002811166756.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1AAC7CA53DB50DE903AA5EA38D816C87157D3F73E893C7540BF7373567DBA5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/5VHU8RcDQ46Hrs_ubrmxtw/zh-cn_image_0000002811166756.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3FAE067003FF6FC641EF86CBD458B7B3AC2B113951869DF5FF62DCD6EB3A388)
 
 ### 实现原理
 
@@ -285,7 +285,7 @@ registerFont()方法可以在字体管理器中注册自定义字体，支持注
 
 在设置页中点击关闭跟随系统按钮，通过Slider组件可以调整页面字体大小。在系统设置中调整字体大小，页面字体大小不会发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SkEl3usARueSNaGcXbJ-1A/zh-cn_image_0000002839206677.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=142A881B89C6AD198374F2D8C2CB0B19B85CC4542A7C10CACC549AF0B60CC706)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SkEl3usARueSNaGcXbJ-1A/zh-cn_image_0000002839206677.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B02FE5AFB7A8109839AE07530B0FFEFD41768E8FBA447B189A7614DF1259FD45)
 
 ### 实现原理
 

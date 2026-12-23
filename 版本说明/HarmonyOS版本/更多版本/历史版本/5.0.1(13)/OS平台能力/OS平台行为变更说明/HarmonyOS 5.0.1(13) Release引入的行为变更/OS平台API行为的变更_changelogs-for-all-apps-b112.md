@@ -332,7 +332,7 @@ Openharmony SDK目录下toolchains/modulecheck/app.json scheme文件。
 
 升级SDK版本后，如果DevEco Studio编辑器中提示如下报错，请按照新规则修改应用的bundleName。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M6gp22ORSF-kMIzRIWitvw/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261222T091033Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E424C0A2993C3761ED47C065C3245719368C52DE08393AABD25A9ECF1BC153A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M6gp22ORSF-kMIzRIWitvw/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=230966B4C25F9A07547920F554F5F4E20BE671B92518BF85915DBC9BB4F53626)
 
 ## 工具
 

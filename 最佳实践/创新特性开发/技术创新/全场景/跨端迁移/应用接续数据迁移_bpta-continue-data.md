@@ -11,7 +11,7 @@
 
 ## 实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF20AE8A7819DC38081D6A0D56AC26E7B9106E49A1EF4CD2537BD5F139614A9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/cbes6u4YQTSRGJqF6wDKrg/zh-cn_image_0000002810587096.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0724B224A0B38CB50615B75CDEE98899037663E5F81B088DB8CCC981ED3F2326)
 
 实现原理见[运作机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#运作机制)。
 
@@ -19,7 +19,7 @@
 
 接入应用接续需要[启用应用接续能力](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#启用应用接续能力)、[配置应用启动模式类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#配置应用启动模式类型)、[源端保存迁移数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#源端保存迁移数据)和[对端恢复数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#对端恢复数据)，具体开发流程见[应用接续概述](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast)，本文只关注在不同场景下迁移数据方案的选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7FE5D67A2D644750FD75B501826A24FD8FDBE38C4307D464D9909E508038718)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jn_JoRhpRcqdcAw3c-0VDw/zh-cn_image_0000002838707031.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2EF2675C4297166C697A8B4787FC12EF648BAF31B68BFC9823AFB8B1121BD9E)
 
 ## 使用want.param数据迁移
 

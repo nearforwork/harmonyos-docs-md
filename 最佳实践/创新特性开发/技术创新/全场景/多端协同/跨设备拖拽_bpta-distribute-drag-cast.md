@@ -12,11 +12,11 @@
 
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=60832F8904A76456D55DAC3C8D05C86CD5F4CB394FE8ADB62D38C96086136976)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/FPE-CoU8SGKVNhrzHJap0g/zh-cn_image_0000002838587051.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB2D1E92B34A89D1279B5CFD8843710176CB88117005DFEB0CE54DDAC973E78)
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B576949D4B70F96B0BC3647DAFE73CE70E36B24D75988E3BA43AAF9A47455D5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/lxQcCw-SThmnHQnX87vIuQ/zh-cn_image_0000002810587132.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=44AC87A1C1D28F8DAE05E438BB6E7882F1A3EAA719DB37E8F7B7E38B965AAF22)
 
 1. 用户使用鼠标点击组件，触发拖拽事件。
 

@@ -18,13 +18,13 @@
 
 以将图库中的图片转换为MP4文件为例，本场景展示使用图片和编解码的基础能力来实现图片合成视频的功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tMZtrgteTlWrRQG_7a2k3w/zh-cn_image_0000002839206765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEC242D8E1052F9DE438A996485F3ED6373D83EEE481B8B45FB7B50DA703071)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tMZtrgteTlWrRQG_7a2k3w/zh-cn_image_0000002839206765.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B5B58E2A52BBF6FF1C779EF8B7560C8DE2636045E4752488D48898B1E4FE9F)
 
 ### 实现原理
 
 [Image Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overview)中的[Interface (PixelMap)](https://developer.huawei.ditamap)是用于读取或写入图像数据以及获取图像信息的图像像素类。在图片合成视频的过程中，首先将图片解码为PixelMap，然后使用[Buffer模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#buffer模式)编码，将PixelMap中保存的图像数据复制到编码器的输入buffer中，未压缩的YUV输出成已压缩的视频码流H.264，编码完成后封装成视频文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/eVy_UQP0T62HcJUQO8O2Rg/zh-cn_image_0000002811006860.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F645AB5CC4C55E79C46BCF965A0FB0D49C90D92FBA85D4EDD84616F1DD7986F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/eVy_UQP0T62HcJUQO8O2Rg/zh-cn_image_0000002811006860.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EC9103D67C52A5E2EC6471B5741A10B76AC9E9111004D09AC6C2E251489256C)
 
 如果需要使用[Surface模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#surface模式)编码，将图片解码成PixelMap后，需要先从编码器的NativeWindow申请buffer，然后将PixelMap中保存的图像数据复制到申请的buffer中并提交buffer，编码完成后再封装为视频文件，具体实现可以参考[NativeWindow开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-window-guidelines)。
 

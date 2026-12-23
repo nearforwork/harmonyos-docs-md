@@ -448,13 +448,13 @@ initialIndex仅支持设定起始index，并默认将列表头部对齐，这使
 
 |变更前|变更后|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|List首次布局将从index为0的ListItem开始布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/qyC6eIyPQHyl-Pm48dR0_Q/zh-cn_image_0000002300492516.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9888672872995CBEA876E03344893EDB93A2509F26ADF34CFB126193A409DF8)|List首次布局将从index为1的ListItem开始布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hqEViG8HRbCQln07ITRaEw/zh-cn_image_0000002334331985.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FED80368C775DADECA949AC9805E72F0989C07FB8F70D3FFA557AB65B18AEB9)|
+|List首次布局将从index为0的ListItem开始布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/qyC6eIyPQHyl-Pm48dR0_Q/zh-cn_image_0000002300492516.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8340827DF9397C73D4C17E1C90BF9FD3CDFAA17701C975BE77DA9C44677F002)|List首次布局将从index为1的ListItem开始布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hqEViG8HRbCQln07ITRaEw/zh-cn_image_0000002334331985.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=691656D3D7F2A37EA9A3A64E8ECD4A4C18287CC2E2F127D7AB794BFBF4CB3759)|
 
 场景2：List设置initialIndex为0（默认也是0），并在首次布局前调用scrollEdge(Edge.Bottom)。
 
 |变更前|变更后|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|List首次布局将展示在顶部，即index为0的ListItem处于顶部。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/R3zI2i2uQYiUqss0OnREOg/zh-cn_image_0000002334331989.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=104D73CD5FA26CBC4FFB5F6E5B359BE81518AF1EE130E50827A74DFBD42DBBB8)|List首次布局将展示在底部，即index为最大值的ListItem处于底部。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/HdMoommlTzSVNn7WiWbt_A/zh-cn_image_0000002334372177.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=66636B22F86AF2073CA2818B90144ECA9EA9BA88CEF77780CDAC903D790633F1)|
+|List首次布局将展示在顶部，即index为0的ListItem处于顶部。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/R3zI2i2uQYiUqss0OnREOg/zh-cn_image_0000002334331989.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=D568D922D9274ADCF426A693F0745DF0C750D4DB12F25164DC1081F4F4EDEBA0)|List首次布局将展示在底部，即index为最大值的ListItem处于底部。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/HdMoommlTzSVNn7WiWbt_A/zh-cn_image_0000002334372177.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D5A3476A791343284C665BBA896D63650D3B58571DB8FF178775120C5260F1)|
 
 **起始API Level**
 
@@ -487,7 +487,7 @@ List组件的initialIndex接口和Scroller控制器的跳转接口（scrollToInd
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pBee_wNvSCm8qk8RmEf0MQ/zh-cn_image_0000002334372169.gif?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=350863899F7EA089BF92820B9BC72699914ABCEB18F98F8B5BBDA8E8BEBE5FD2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/qJqD9YBeRbmn6tApeKX1Hg/zh-cn_image_0000002334372181.gif?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6AE3165A406E57E1C27A6E2E295850C20B39DC3560780B8AED909BA0AC2550)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pBee_wNvSCm8qk8RmEf0MQ/zh-cn_image_0000002334372169.gif?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=62244982CD7C753A2BB8EF5FDB1F356EFD385A580018E23830CB198552BB5AA5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/qJqD9YBeRbmn6tApeKX1Hg/zh-cn_image_0000002334372181.gif?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=9929FDE51903AA78DDD20DD663562072624B22FADE8F07C5F847075FE4391C04)|
 
 ```ts
 // xxx.ets
@@ -583,7 +583,7 @@ zIndex接口在3D变换场景与translateZ耦合，导致zIndex值的改变会�
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/pJ5AHzoJTtSrcXtVpv8_TQ/zh-cn_image_0000002300332840.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2472170C6481B73715E8275170634CE5A14EBFD615257D9855B2BC249469BD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/UbOQbOgpQuevhkeS-SeD1A/zh-cn_image_0000002334331993.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEAE8D77439F25F8050A32ED43EC3955311DA13321E20104B0D8A5E640661723)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/pJ5AHzoJTtSrcXtVpv8_TQ/zh-cn_image_0000002300332840.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C928F8E7B5EDCB8F095ED683243C0259646298AA7BCBD6720D4D23F13666A57)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/UbOQbOgpQuevhkeS-SeD1A/zh-cn_image_0000002334331993.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C38CCE12DC67361EFEB176433B00BB7A3614DD4E2EEF088230C589C0AEF630)|
 
 **起始API Level**
 
@@ -628,7 +628,7 @@ struct zIndexTest {
 
 实现效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Z0G-l2uhRoqKDNNerOH-_w/zh-cn_image_0000002300492512.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC2A3493151E5E73166ED4A9140EAA546D588603065102DC99AF9820AF863AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Z0G-l2uhRoqKDNNerOH-_w/zh-cn_image_0000002300492512.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F7D57AD4985BAA103712F6B7CD2E4144A1AF473A9802903B9B1E7C3F89D5F9C)
 
 ### 屏幕Display对象rotation和orientation属性变更
 
@@ -649,10 +649,10 @@ struct zIndexTest {
 
 |设备旋转方向|平板变更前|平板变更后|手机|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:-------------------------|:-------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/myeRuNXnR4SxKxQ895FqOA/zh-cn_image_0000002300492508.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=D24DF6625C3995F08201A7D94C5C94E414C57D587E469D00852B239E00E3BF01)|rotation: 1 orientation: 0|rotation: 0 orientation: 0|rotation: 0 orientation: 0|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Aaj2hItgTcCB8ttERd9z9A/zh-cn_image_0000002300332844.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=01DCF2704D7A6FD4795AC19194E960395D619F6FB736DDB4C76F9CD00CE8ECE0)|rotation: 2 orientation: 3|rotation: 1 orientation: 1|rotation: 1 orientation: 1|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/U2GmQCH6TFuUO2HjLY6i-g/zh-cn_image_0000002300332836.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE51500CA4AF4733FB6C0ACC7FAF222617299E22B4400CD97B657B4F6AB9519)|rotation: 3 orientation: 2|rotation: 2 orientation: 2|rotation: 2 orientation: 2|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jY8JfLYdRwC-0d_Ys1DYzQ/zh-cn_image_0000002300492504.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7588862917909B205114B2A6FBC632C06DF3AAB1B45BE035C4A4022FEDD5421)|rotation: 0 orientation: 1|rotation: 3 orientation: 3|rotation: 3 orientation: 3|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/myeRuNXnR4SxKxQ895FqOA/zh-cn_image_0000002300492508.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=9544BC7345D1EE4291E57219C2D80219DE61E505F5901665E9AE12680D5493D0)|rotation: 1 orientation: 0|rotation: 0 orientation: 0|rotation: 0 orientation: 0|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Aaj2hItgTcCB8ttERd9z9A/zh-cn_image_0000002300332844.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=225F7FFA8245D5C42D143B4F87EEC7EC2039488B82E1C188A670C7B81CA1AA9E)|rotation: 2 orientation: 3|rotation: 1 orientation: 1|rotation: 1 orientation: 1|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/U2GmQCH6TFuUO2HjLY6i-g/zh-cn_image_0000002300332836.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=352AF885D960C9D2D2CAB469B34DF45E6447352B881ECAD554D582115482AEB7)|rotation: 3 orientation: 2|rotation: 2 orientation: 2|rotation: 2 orientation: 2|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jY8JfLYdRwC-0d_Ys1DYzQ/zh-cn_image_0000002300492504.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D37B48AB0F9A3018DB15D932739B80D33FD8CE3521A1F8EB8A58F6A9565B077)|rotation: 0 orientation: 1|rotation: 3 orientation: 3|rotation: 3 orientation: 3|
 
 **起始API Level**
 
@@ -1689,7 +1689,7 @@ hdc命令行工具
 hidumper --mem `pidof render_service_`
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dXTLBm_1QxubA5v0p94ulg/zh-cn_image_0000002334331997.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C104874C0B65F3579393A8C9B009EB344C9856C2FE0686261EA607F653F541F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dXTLBm_1QxubA5v0p94ulg/zh-cn_image_0000002334331997.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=33381858A3E9FAEEE62F276B04239AC07DBB25FF8D140B6E4C15CBBC3BE62E3D)
 
 变更后：每一列数据后新增一个空格
 
@@ -1697,7 +1697,7 @@ hidumper --mem `pidof render_service_`
 hidumper --mem `pidof render_service_`
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/eAF6XaBxQTiP--Fe_uVB8w/zh-cn_image_0000002334372173.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=358547ADE521F80D199BAD7FF2526DAC6856BFEB234A55A02DF81AA3B5BE9568)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/eAF6XaBxQTiP--Fe_uVB8w/zh-cn_image_0000002334372173.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0F12759C2628626ACC2E3CED9D823514ADDBDCA0A6F0DA4876A83952307A6E6)
 
 其中hidumper、hidumper --mem、hidumper -c [system]变更效果与hidumper --mem [pid]命令效果一致。
 

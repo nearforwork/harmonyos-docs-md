@@ -43,7 +43,7 @@
 
 * 变更后：组件默认触摸热区高度最小为32vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vBxVymbnRP6FpuCWB4zPMQ/zh-cn_image_0000002607653205.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=096DDCBC46EA56B8A15106AB2F5EFE519D9043AACA62CFE31E43486D4997CD54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vBxVymbnRP6FpuCWB4zPMQ/zh-cn_image_0000002607653205.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=F174159983B6D7813366D0AE7C12D5018B2A767E332533FB6B1E89DCDBA6DAFA)
 
 **起始 API Level**
 
@@ -97,7 +97,7 @@ struct ButtonExample {
 
 孤字换行变更前后效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hC67nvaHQxq4zABVJUM4Lg/zh-cn_image_0000002577173246.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D5D68BC051802FE803D05A024ECA52224FB324BEECE7CE0D4681E4DB4A4919)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/hC67nvaHQxq4zABVJUM4Lg/zh-cn_image_0000002577173246.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D112F35188DC51EC791A703AD7E55F4F8BA20861A7D5A20B0FB8E4D67E427A5)
 
 **场景二：小语种行高优化**
 
@@ -107,7 +107,7 @@ struct ButtonExample {
 
 小语种行高优化变更前后效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/-iGHaXLhSMmBrG2Q1GqEYQ/zh-cn_image_0000002577333224.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=9406A21FA59D2552115E652F3508036F23B176A8B167EBE673491447A5E8A58C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/-iGHaXLhSMmBrG2Q1GqEYQ/zh-cn_image_0000002577333224.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDC939F41EADB4F733DEA2D2FD1D68DC4DE5D5EF7BF7AA26704B4ED51D8ECAE)
 
 **场景三：单词换行改为音节换行**
 
@@ -117,7 +117,7 @@ struct ButtonExample {
 
 文本按单词换行改为按音节换行变更前后效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/q3iR4_PfQSutgo3V_aZ1bQ/zh-cn_image_0000002607733199.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=4781B81ACA0BACD5347FCE4837D581226AE364A0B225AD01AA07943B94CBB8BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/q3iR4_PfQSutgo3V_aZ1bQ/zh-cn_image_0000002607733199.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1094B17361E3B3B46E22D31FC6DBC5C7A62C625B320934015DD24682D49EB85)
 
 **起始 API Level**
 
@@ -177,19 +177,19 @@ ArkUI组件支持对接沉浸式系统材质功能，为减少应用适配成本
 
 Dialog变更前后的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/z5ZH6-g8Q5-PPcVVV3-Ipw/zh-cn_image_0000002607653207.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=462BE0693F0784EBA4CC3AC148821D03D7F310C5EA5C7A239D87C66009E4733A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/z5ZH6-g8Q5-PPcVVV3-Ipw/zh-cn_image_0000002607653207.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E51967C350291A57006E9D475346635CEFFAB63697CADF7C9EB77A98477E81)
 
 Toast变更前后的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-XlIcETSRSeCdMtLxwGsbA/zh-cn_image_0000002577173248.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=121853673968F7080F2F7C55015D6CCE37DFAC24F0153CD199902CF218CC6CA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/-XlIcETSRSeCdMtLxwGsbA/zh-cn_image_0000002577173248.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED9BFC8CC8473EF30DC6CCBF446155ADA98D9ACBA9A51752B3FBAE0DC8F7359)
 
 AlphabetIndexer变更前后的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ae2ScreMR5acF-znC3o2Sw/zh-cn_image_0000002577333226.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA573E262EB2C2801D0A95A91A7626CECD734C3D619FE4FD503171BC9381324D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ae2ScreMR5acF-znC3o2Sw/zh-cn_image_0000002577333226.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A5729944CA7C0EA9FB5FB20BB64958C1335D340EC3967697126C2BD96F6F20)
 
 文本选择菜单变更前后的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/_uTMNej4QcWklGpBXSjQPg/zh-cn_image_0000002607733201.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=0957DB0F08FAB2EB5E4CE4E419EB665E2F6C6BC05158AFB606B9557AF771A7EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/_uTMNej4QcWklGpBXSjQPg/zh-cn_image_0000002607733201.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=5576F79A59BEE1943F167527C8B381C8095871595E09128D784DF6A2B0846050)
 
 **适配指导**
 
@@ -246,13 +246,13 @@ UX规格变更，当前半模态最大高度限制为窗口短边长度的90%，
 
 半模态居中弹窗最大高度：取"短边长度*90%"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/A1kXEajhQhy5lHLthG74sw/zh-cn_image_0000002607653209.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ADDB7BB23C5C7B68B182F0066736862CD3193ECC686B796FC1838D138C7CF29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/A1kXEajhQhy5lHLthG74sw/zh-cn_image_0000002607653209.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=072D8F34486BCAA02D2B4058F7AE06DE5FB4CFC0FBB884B4C125AE47289C4390)
 
 变更后：
 
 半模态居中弹窗最大高度：取"短边长度*90%"、"窗口高度-信号栏高度*2"两者中的最小值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XYnQ_jLGRsa4xqejKJxkGQ/zh-cn_image_0000002577173250.png?HW-CC-KV=V1&HW-CC-Date=20261222T091037Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2947E30E0C1E7504C83A8E2801F17D0081B93DE7A0EE20498218149489ADF82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XYnQ_jLGRsa4xqejKJxkGQ/zh-cn_image_0000002577173250.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4C6D2E5C31D0F4F83CD561EC0DE0EB368D7E0E0100D93AC5B2C3A34CECBFBF)
 
 **起始 API Level**
 

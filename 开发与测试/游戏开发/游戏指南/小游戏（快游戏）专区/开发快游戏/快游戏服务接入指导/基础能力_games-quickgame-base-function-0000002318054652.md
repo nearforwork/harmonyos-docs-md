@@ -5,3 +5,4 @@
 * **[音频播放](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-audio-play-0000002351893457)**   
 * **[多线程Worker](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-worker-0000002318054656)**   
 * **[独立分包](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-independent-subpackage-0000002351933645)**   
+* **[启动优化](https://developer.huawei.com/consumer/cn/doc/games-guides/games-quickgame-start-optimization-0000002791206156)**   

@@ -24,8 +24,8 @@
 
 |手机侧页面|效果图（手机）|效果图（智能穿戴设备）|
 |:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bGIljq6FQEKTohljOleO6g/zh-cn_image_0000002838707045.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B06B3313B8BE4CA74D76C0439AF379955B056ECD6B7034EA53C9B1A7FBE05FA)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Siyf-gaPRoG73eNDdQBHDw/zh-cn_image_0000002810427118.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD4B68453F331EB1C0C43F13872BC87F52209EB67359D3CC1E0FE61ACEB4018)|
-|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5io90HFTQ1CuaFIAnkx3KQ/zh-cn_image_0000002838587031.png?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BECE18B848B3CC033CB39A5806DC4F97FE7CA6E68C53B2F788EF39B9AC60C2)|
+|首页（地图展示页）|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/bGIljq6FQEKTohljOleO6g/zh-cn_image_0000002838707045.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABBA6FD67C8D071783DADECDF665DE4AD0889A81E7FD70DA966ABDC6811A2F4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Siyf-gaPRoG73eNDdQBHDw/zh-cn_image_0000002810427118.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF42926BC1D1A6A1C2133E47A5B5B1AFEB4B4B4F44A9CB2B1FF10B481D97ECF)|
+|导航页|不涉及|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/5io90HFTQ1CuaFIAnkx3KQ/zh-cn_image_0000002838587031.png?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C377DBE035442B8CCCE4DE91EB10EF3E8C50302B82FE1593B323CC56FD53F33)|
 
 ### UI交互
 
@@ -45,7 +45,7 @@
 
 ### 实现方案
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78410F701F019BB637CB2D5C44ADE2271EB461179B62079CDDCC1278FB593F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/66Nnv9sFRpC8rahI2Av59g/zh-cn_image_0000002810587112.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE6C2F6CF9E25ACF507D4AE7E1617D9506965BC454274B7D1BA8B380441A174)
 
 ## 界面开发
 
@@ -91,7 +91,7 @@
 
 **图1** 地图点击操作时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A12853FD227693B3F58C7D520CAE5F00189D8365A1A959916A78BF6AEE423EFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/wos80kYYQoeKGQWGcG5mZQ/zh-cn_image_0000002838707047.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEAECCC3C1C0896FEF9A60EAC5637887DDD9C2E1B025D49F3066DCCBC94FB56F)
 
 开发步骤如下：
 

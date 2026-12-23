@@ -4,7 +4,7 @@
 
 音频波形动画是音频数据的线性波形显示，其中，水平X轴用于衡量时间，垂直Y轴用于衡量振幅，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59hrkmEUQp2XUrD8IQZa7g/zh-cn_image_0000002811006848.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1C06A6EBF50511E299530D21C4B2B0341BA7DEF6A1ED937169CFF4FB50EB14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/59hrkmEUQp2XUrD8IQZa7g/zh-cn_image_0000002811006848.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F045BABCEBD6D065DCCF1A9A5BDBD9C6BE1BD060EBE80E8F478352BCFFA681C)
 
 由于音频波形可以清晰地显示振幅变化，因此非常适合于直观显示声音、音乐等的音量大小变化，常用于用户在录音或播放录音过程中实时展示音量大小的场景。
 
@@ -18,7 +18,7 @@
 
 dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示中，通常使用dBFS衡量数字音频中的信号强度。其计算公式如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bQadJESqSA6_Pa0byjcbdw/zh-cn_image_0000002839126743.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=79285BCF633F243CD49E58145EE9A384173D77620988B58807C7322707508D15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bQadJESqSA6_Pa0byjcbdw/zh-cn_image_0000002839126743.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F503E69E2E77C10C92959A7D7CA7CD933D63702990DD5A5C71FCB9AFEAB13E)
 
 其中，A表示当前采样点的振幅值（即该时刻音频数据的瞬时数值）。Amax表示在当前位深下，系统所能表示的最大振幅值。
 
@@ -30,7 +30,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发录音播放等场景时，为了体现当前播放音量的大小，需要实现音频播放波形，下面将介绍如何基于AudioRenderer实现音频播放波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1U8S832fTxmmQiH44rQCHQ/zh-cn_image_0000002811166834.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=42019206DF1A73CE4B661935FD33D905B0770A3285E388320A52E8A1BE5422A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/1U8S832fTxmmQiH44rQCHQ/zh-cn_image_0000002811166834.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85204A6F1529F6A8132655F7823A02BBC962082C44530FF49ABA00624361B0D)
 
 ### 实现原理
 
@@ -119,7 +119,7 @@ dBFS是描述音频信号在数字系统中的幅度的单位，在波形显示�
 
 开发者在开发通讯软件的语音录制发送、音乐录制等场景时，为了体现当前录制音量的大小，需要实现音频录制波形。下面将介绍如何基于AudioCapturer实现音频录制波形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/EGn5CJBcRHq6X8AF6evIOQ/zh-cn_image_0000002839206755.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D2CA21D2C3EE6DC009C04EB4B6BBADC733C8706302C19A554A6C746C29AD7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/EGn5CJBcRHq6X8AF6evIOQ/zh-cn_image_0000002839206755.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E6B1E4301A7B11296E2417DA32B394BC8FE2F75E70732E7E18F4F353A68249)
 
 ### 实现原理
 

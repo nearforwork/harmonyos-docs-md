@@ -21,7 +21,7 @@
 
 **图1** **在线短视频滑动切换效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9915BB2B416E7AA910D214A9C9B60365EAD7EE4ABEF7F6318F02C7AD5251C17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/nQtTQFChR7ipaGZG1c1vvg/zh-cn_image_0000002839206789.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0C033780CF4B18A86FBC697447815D9BC1580C4B2A2DD783172D6291C88B15)
 
 ## 场景说明
 
@@ -93,13 +93,13 @@ AVPlayer：
 
 **图2** **功能时序图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5859B56A72EAF96017F84E6D79C1E9567827D258CAE329D8B59DE52913D43885)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/hLCxBrcCR2SQG-JPXIKejg/zh-cn_image_0000002811006884.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E099D409CA34E30C8346616A4E66ED4D0F6FE55CA4F90E787661BBBD690B69)
 
 ### 在线短视频快速切换
 
 **图3** **实现流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=444815E61DFA4B27FE77367995C7676C7592237913EB310ED5AA460BD9BB1460)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/vHsRdfSeTxuKCGE3fK0CaA/zh-cn_image_0000002839126779.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=987D57BDAC4EB1D40DB0AB61A9974463D270C721285A849298028BCB169F49F2)
 
 **关键点**
 
@@ -117,7 +117,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图4** **视频懒加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C710F69684A762639A1B701EC5AE2F27F20965A85DB448E902010041BA9424E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3wXn0Sj9T4mXIr12EN0OXw/zh-cn_image_0000002811166870.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=14489D4600D0F14C33D29F6EA2C7595695B32EBC5BF17EC292B14C213B8E4FE7)
 
 **异步视频预加载**
 
@@ -127,13 +127,13 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图5** **单视频加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F922D92B42BD9B771798CB4FD9D5C4FAA135C9477CEDB42F9D69A7BB726482)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/p3N5naddSI-DWkEQmdUjfg/zh-cn_image_0000002839206791.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93B6E2B8A37C36FCA807299DE429A15C66ECBF2523C4586B990FA901855D85D)
 
 （2）播放视频A时，提前预加载视频B。切换短视频时，可以立即播放已预加载的视频B，从而减少切换时间，提升切换性能。
 
 **图6** **异步视频预加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF6B5F01BBDA798251E508116CFAA8680346B7D936AF82F092F825A905F5F24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/ZOznpQQzQPayxu0Yf32irw/zh-cn_image_0000002811006886.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BDCC15EA9189121DAB221054FEA0775DDE2F880A070C2FAE9EF6EFD9F07C34)
 
 **视频播放预启动接力**
 
@@ -147,7 +147,7 @@ LazyForEach懒加载可以通过设置cachedCount属性来指定缓存数量，�
 
 **图7** **视频播放预启动接力示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDAC216CC354AA40F8D6FD51303E013B0B1007B1F8C7A58D2F7A1867A9584B2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/9xtYTQ6pQLOlZneFBY7Mkw/zh-cn_image_0000002839126781.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=043250F2F344C8FF00DB86828F539EE116258482FFA778653834FED4B21D7D15)
 
 **开发步骤**
 

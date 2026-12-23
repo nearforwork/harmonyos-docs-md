@@ -24,7 +24,7 @@
 
 某个页面背景上添加水印文字，实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6fd5z6hNTlaR4KnpHQlE-A/zh-cn_image_0000002839126739.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E7DBFA2BAB8DBE10CD01C9A523C6567679E1CA286E6040861B5E15D0D1668BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/6fd5z6hNTlaR4KnpHQlE-A/zh-cn_image_0000002839126739.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4CC90ECD86D6DB3940CFE2D30D4B7698C284507B5D3CB17868D164D47DB976D)
 
 ### 实现原理
 
@@ -63,10 +63,10 @@
    1.2 实现绘制水印draw()方法。绘制的起点默认为坐标轴的原点（画布的左上角），通过坐标轴的平移及旋转，实现在画布的不同位置、不同角度绘制水印。如果水印有一定旋转角度，想保证第一个水印能完整显示，需要对绘制的起点做平移，平移距离通过旋转角度及水印宽高计算。
    * 旋转角度大于0，由下图可知，水印沿x轴方向平移距离positionX = tan(θ) * 水印高度，即绘制起点为(positionX, 0)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Mraa056RRfuNPcZk43sv-w/zh-cn_image_0000002811166830.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=17459EB62F9D7C8D74249E14A63E86BC39FA5D8AF06C1DFA924C40568E528FAC)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Mraa056RRfuNPcZk43sv-w/zh-cn_image_0000002811166830.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=71323F17133769FAA5302E9BB31DF1C1E3EAE0AD80F95B845573978F4917222C)
    * 旋转角度小于0，由下图可知，水印沿y轴方向平移距离positionY = tan(θ) * 水印宽度，即绘制起点为(0, positionY)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/XVz1QZzfQJOC6E5Pah7RdA/zh-cn_image_0000002839206751.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6064E8C75D33928F18B2C089E896D62ACF4B2245E0F53A0101146E9646655702)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/XVz1QZzfQJOC6E5Pah7RdA/zh-cn_image_0000002839206751.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=339FB6998A384E78DEC29F2E2FD194E2E12AA062D09D0B0EAF95BEBF21A9BE0B)
 
    最终通过CanvasRenderingContext2D.[fillText()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#filltext)方法进行水印文字的绘制。
 
@@ -152,7 +152,7 @@
 
 保存的图片、拍照生成的图片等场景，需要添加水印。实现效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/h50-Xs6oQZqltm4FSQ0bzw/zh-cn_image_0000002811006846.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9BC61A44AE0EC3638EC9676ABDDBA53321D9D069A0D11D6EE2B25EB25BDD3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/h50-Xs6oQZqltm4FSQ0bzw/zh-cn_image_0000002811006846.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC28FB4501DE41C0D5E9CA93AFF4E6DB934A092472F4BFE4FDCC643698C0E823)
 
 ### 实现原理
 
@@ -299,7 +299,7 @@
 
 在PDF预览页面点击添加水印按钮，生成带水印的PDF文档，并显示在预览页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sze-xcThQgS9iHBhna7dag/zh-cn_image_0000002839126741.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0447BB1C9AD4BBDF2212BC2EE35D337232B5BEB3CBBDB38F155530E21015D48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sze-xcThQgS9iHBhna7dag/zh-cn_image_0000002839126741.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAD6FC611173D59B8DE5270E1EBD77ACC9A6B6C217A672CD09918DA1CA30B03E)
 
 ### 实现原理
 

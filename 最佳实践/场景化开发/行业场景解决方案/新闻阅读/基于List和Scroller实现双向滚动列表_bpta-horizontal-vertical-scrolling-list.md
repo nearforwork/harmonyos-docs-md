@@ -6,7 +6,7 @@
 
 然而，当表格需要同时支持纵向和横向滚动（下文简称为双向滚动）时，单一列表组件无法满足需求。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/sRAFcM3pSmykZES5YBKb-g/zh-cn_image_0000002839126667.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11A37E453301E48B95B653D8135BDA7420AC992954D7FAE529787D361DE6DE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/sRAFcM3pSmykZES5YBKb-g/zh-cn_image_0000002839126667.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A813B018428FA713F75423606537148AC339B29119D08CA2751361C840E1F3DC)
 
 本文基于List组件和Scroller控制器，封装核心组件[DualScrollTable](https://gitcode.com/HarmonyOS_Samples/DualScrollList/blob/master/tableview/src/main/ets/components/DualScrollTable.ets)（双向滚动列表组件）。提供满足基础功能的双向滚动列表解决方案，助力开发者快速实现表格双向滚动功能。
 
@@ -34,7 +34,7 @@
 
 列表整体布局结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OyuPL-PNQTqilLNAtAN8vQ/zh-cn_image_0000002811166758.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=719237056AA90BE61F949D0F2A64C0836D1BDB66E6F11214222908BEBA03E95F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OyuPL-PNQTqilLNAtAN8vQ/zh-cn_image_0000002811166758.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4ABEBD28DF4C66BD9A74C301A6E0C5B34491B9F8BB33926B07958833378157A)
 
 ### 关键API和模块介绍
 
@@ -52,7 +52,7 @@
 
 同步滚动时序图，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SHdIjqFpQgy5OIbB7XtVtg/zh-cn_image_0000002839206679.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE2505FD1914964622EC0A9ACCA34BCEEEA340FBDC90D56BE29089E745431454)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/SHdIjqFpQgy5OIbB7XtVtg/zh-cn_image_0000002839206679.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C12B0BCF795E105E6114365DE794A931EACE905F720DA7784ECFA081DD62FE2)
 
 * 横向滚动TopList时，通过[onScrollFrameBegin()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#onscrollframebegin9)回调方法拦截滚动偏移量，调用RightList的[scrollTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrollto)方法同步横向滚动。
 
@@ -507,7 +507,7 @@ export class BaseTableViewModel {
 
 在股票行情场景中，多只股票的最新价、涨跌额、涨跌幅等指标需要横向排列展示。该场景不启用分组标题和列分割线，表格布局尺寸更紧凑。股票信息表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yoV1APhtTaaX9-oA3DNtsA/zh-cn_image_0000002811006774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68389EBDB8F186CD5C5DF4083D5956B67BE64AE2865FBEB3D7A256EF81B128F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/yoV1APhtTaaX9-oA3DNtsA/zh-cn_image_0000002811006774.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF775FC52C912661553810035741D8182CE3D8E78615900824E0FADC279707C)
 
 ### 开发步骤
 
@@ -644,7 +644,7 @@ export class BaseTableViewModel {
 
 左侧参数名称与右侧数据行纵向同步滚动，顶部车型名称与底部数据列横向同步滚动。汽车参数表如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Jo2xCVopSrKH4iM9yBWPDA/zh-cn_image_0000002839126669.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D96423CDA162AF8374B4A61500777194A6D5BF32BF6ADFE397E58B6C3BCAD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Jo2xCVopSrKH4iM9yBWPDA/zh-cn_image_0000002839126669.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4A333CA384D3E06E766292169A0BE43C9DCB344ECDE46DE2B90FA33AF1D8AE)
 
 ### 开发步骤
 
@@ -751,7 +751,7 @@ export class BaseTableViewModel {
 
 本示例通过Frame分析结果显示，卡顿帧数为0，滚动过程流畅，无卡顿或掉帧现象。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QFsr3i8cS4-sBs2WqT_2Eg/zh-cn_image_0000002811166760.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9081D74B243058711D529C1935DF67E79D9B7CC43586CECC89449AB50685D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QFsr3i8cS4-sBs2WqT_2Eg/zh-cn_image_0000002811166760.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D1AE439A72C59105324647A83449A478F39A151F38C4B90F64B40B1EF34495)
 
 ## 示例代码
 

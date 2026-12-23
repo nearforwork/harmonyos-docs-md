@@ -26,7 +26,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 
 **图1** 时间-像素映射示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GULYz8o-SlycNYiUs1Ot1A/zh-cn_image_0000002839126755.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59C44AC7751A79046E1075AB2D9C131A6F8B2917EF0D58EFA0AECB5F70A818B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/GULYz8o-SlycNYiUs1Ot1A/zh-cn_image_0000002839126755.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF97F45953EF93D2230F800A8418886BEA395365F618907BDCEF6E4397FD9749)
 
 ### 开发流程
 
@@ -220,7 +220,7 @@ TimeBarView组件采用分层绘制，依次为刻度线、中间线、视频区
 
    **图2** 缩放时间轴示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CRBfeElRTdaR_K94PlOhqQ/zh-cn_image_0000002811166846.png?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6B20C5D34FF76F869D8F05284BE19E99A3B669F7C2660DA3403B8AD21B83EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/CRBfeElRTdaR_K94PlOhqQ/zh-cn_image_0000002811166846.png?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=99F8B1440F50350E4E8607CCC4C67712953AF6673AF47151EC05E57157FA3BBB)
 
    ```TypeScript
    // Update per-division width
@@ -313,7 +313,7 @@ TimeBarView时间轴与视频播放联动，滑动时间轴可快速定位至目
 
 **图3** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ms2-QmhURVaYwfHRU1MbKw/zh-cn_image_0000002839206767.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB68999C6B05DBE6ABAFF32B1D563419EFE9AB3434151F212D9B680D19DD1AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Ms2-QmhURVaYwfHRU1MbKw/zh-cn_image_0000002839206767.gif?HW-CC-KV=V1&HW-CC-Date=20261223T065830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5980C097166C60758CB391CD5C219C94BF9B2ACFE795170F53D332058D6CF9)
 
 ### 开发步骤
 

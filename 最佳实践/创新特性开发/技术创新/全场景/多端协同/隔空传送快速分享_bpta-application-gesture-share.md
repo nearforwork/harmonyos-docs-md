@@ -6,14 +6,14 @@
 
 |场景|效果图|
 |:-------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|隔空传送分享文件|通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/uLqbkPTSTqGKnapgdjWHmg/zh-cn_image_0000002810427120.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=896BCF8FA4D41A78769577972FE3A01B9606186434C73707CD3D3310AA09F2C4)|
-|隔空传送分享链接|通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/H6lzYnvWQGWhs2DXKClVjA/zh-cn_image_0000002838587033.gif?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C487160FD3BA73AA8DCC95F0804D170B1A4AA8355E38329FE75CDF808E2964)|
+|隔空传送分享文件|通过隔空传送手势触发文件分享，接收端为手机、平板设备会将媒体文件存储至图库，非媒体文件存储至文件管理器，接收端为电脑设备则会将媒体以及非媒体文件存储至文件管理器。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/uLqbkPTSTqGKnapgdjWHmg/zh-cn_image_0000002810427120.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=169BB6BF108403790813D4573B26BF0CE1CD8C8EFBDEFEDE0919C1D8BAE0D2EE)|
+|隔空传送分享链接|通过隔空传送手势触发分享App Linking链接，接收端已安装应用可直接打开应用查看内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/H6lzYnvWQGWhs2DXKClVjA/zh-cn_image_0000002838587033.gif?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=952A9231D4C9FE66397D4FA0DA7B7FB6F8B5EC15800658B23FBAF4FA6A744225)|
 
 ## 实现原理
 
 ### 关键技术
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JFc1jnM3RweGP6RMnkRZXg/zh-cn_image_0000002810587114.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C75BA83253973DB2C17BAF6525A9D50435C598500FC533040979B76EB175E71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/JFc1jnM3RweGP6RMnkRZXg/zh-cn_image_0000002810587114.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DF0D032A20B1AE3BED3FC958FBDE98C16EB671A44BBFC44709C32ECB71D49D0)
 
 隔空传送基于分享服务，允许用户通过简单的"一抓一放"手势实现跨设备分享，当前支持手机、平板、电脑，使用体验一致，应用接入只需监听harmonyShare.on('gesturesShare')方法。
 
@@ -29,7 +29,7 @@
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/o95bWhpyRwme32lKyoWcqA/zh-cn_image_0000002838707049.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T073833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F18568B581BBD938060EAD93DE530D2120CB6FB7D3B7D2EF63B2020286C7D1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/o95bWhpyRwme32lKyoWcqA/zh-cn_image_0000002838707049.jpg?HW-CC-KV=V1&HW-CC-Date=20261223T071230Z&HW-CC-Expire=31536000000&HW-CC-Sign=27EE514D870FAFB69789476D62CE4C8FDA02BB3AE3C980CFA47C08B2C073F281)
 
 1. **分享注册监听与取消监听**：在分享页面的生命周期函数（如aboutToAppear或onPageShow）中，注册harmonyShare.on('gesturesShare')事件监听，以监听隔空传送事件。当页面即将隐藏或应用退至后台时，通过harmonyShare.off('gesturesShare')取消该监听。
 
