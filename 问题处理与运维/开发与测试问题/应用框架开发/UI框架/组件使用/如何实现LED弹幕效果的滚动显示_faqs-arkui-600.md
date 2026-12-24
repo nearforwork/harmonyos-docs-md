@@ -4,11 +4,11 @@
 
 ArkTS如何实现点阵屏背景样式的弹幕滚动？效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/gi6IvgSzTW6HKXsFKqI68A/zh-cn_image_0000002658791977.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB8F25801CE634B010A4309E8ED8DDF84C0B04A8F1BEB754D346A731FF34E6F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/gi6IvgSzTW6HKXsFKqI68A/zh-cn_image_0000002658791977.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=71E70BCD56317B85EA4FF0679E691A273D0062D92C50003CEE373DB2868BE393 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Hfgot8PMTTON3S12rgVyFw/zh-cn_image_0000002628552602.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=4265AFA0334A888D0554D30342FA5161B3EE997730FA1ED3C6C36EF7BFE11B42 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Hfgot8PMTTON3S12rgVyFw/zh-cn_image_0000002628552602.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D1F7BA8D6D0E776C8674C2EFC356AA3DDD2BC12EB508A2915BC8BC5D24C0CF "点击放大")
 
 ## 背景知识
 

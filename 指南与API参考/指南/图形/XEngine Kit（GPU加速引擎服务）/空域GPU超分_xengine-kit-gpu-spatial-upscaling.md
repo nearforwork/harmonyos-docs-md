@@ -39,7 +39,7 @@ XEngine Kit提供空域GPU超分特性，其基于单帧输入图像，使用空
 
 * 下面是基于OpenGL ES图形API平台集成空域GPU超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/rZIqDhK-TuWTIp1gFf-wlA/zh-cn_image_0000002810364702.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C96B42689A404F06F3A4A8DE4206F65E4DF8EEB7F595A1DDA95FB07931997D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/7cqxMLHTS2SIxoh8l7vSUA/zh-cn_image_0000002840625703.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65B03C3B6145FABFB00FC0EB166F588432D876E3A8DA8E44296C0E328C8E572)
 
 1. 用户在进入游戏初始化场景时调用[HMS_XEG_GetString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_getstring)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG_SPATIAL_UPSCALE_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_spatial_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS_XEG_SpatialUpscaleParameter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_spatialupscaleparameter)接口配置超分参数。
@@ -50,7 +50,7 @@ XEngine Kit提供空域GPU超分特性，其基于单帧输入图像，使用空
 
 * 下面是基于Vulkan图形API平台集成空域GPU超分的主要业务流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/IKHCmvyOStGRjT7LObcvng/zh-cn_image_0000002838524599.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62B5AA8F64898E4C4041379E7820E224190CA358DC46045FCA145AE6E354ADF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/67NSjNfARzO6gpH5xOFb1A/zh-cn_image_0000002812585846.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D6E5106936E386D76B6C50F0E7C86AAC1CA045F35594575B1B1542AF04FF0F)
 
 1. 用户在进入游戏初始化场景时调用[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性。检查返回列表中是否包含[XEG_SPATIAL_UPSCALE_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_spatial_upscale_extension_name)。若不包含，则当前设备不支持此特性，流程终止。
 2. 调用[HMS_XEG_CreateSpatialUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_createspatialupscale)接口创建超分实例。

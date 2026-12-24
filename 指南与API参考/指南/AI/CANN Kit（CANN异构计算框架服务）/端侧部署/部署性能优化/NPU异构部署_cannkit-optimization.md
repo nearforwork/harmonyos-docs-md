@@ -6,7 +6,7 @@
 
 异构的原理如下图所示，指定OP1、OP2、OP5~OPn在CPU上进行推理，OP3、OP4在NPU上进行推理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/kpYZlfDxTb2vsFo7N10rmg/zh-cn_image_0000002838485183.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=22280A038545A5D91FC98C87F7155C76B03EE0F3B0C6E20986A27A6DE7B401A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ITKsWmkkSTeEUpfYZNOBww/zh-cn_image_0000002840746247.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=B578708CEE69339D1DACC7965D8088D5B281E97AE74E4E9792044F2CD347F599)
 
 实现异构可以通过在线调优方式，以下为在线调优参数设置接口，接口使用见[在线调优开发步骤](#在线调优开发步骤)。如要使用更丰富的设置和查询接口，请参见[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit)。
 

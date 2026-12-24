@@ -412,7 +412,7 @@ onUpdate(formId: string) {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mn7Bd-0RTHuYGN2ugkEpvg/zh-cn_image_0000002838484079.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7EF6898D29FCAB19DCA4BC9E848717EA4D4E55E3B3C65BF6B65FE05273CEAB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/uP9xoNXyQKWIY5L3dC3NjA/zh-cn_image_0000002840745141.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D947EE208C965200151DB8FB450E135947AC6C862D472EED43DEC601C160B3)
 > 说明
 >
 > FA模型当前仅支持JS扩展的类Web开发范式来实现卡片的UI。

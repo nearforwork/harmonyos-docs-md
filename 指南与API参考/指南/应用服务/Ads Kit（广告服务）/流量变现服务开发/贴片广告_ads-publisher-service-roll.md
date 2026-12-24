@@ -4,7 +4,7 @@
 
 贴片广告是一种在视频播放前、视频播放中或视频播放结束后插入的视频或图片广告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/IwgrxpWwTk6wyr1_uYGp9g/zh-cn_image_0000002838524637.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C09BB78AFD5D6598AC4FEA9D3939C90DD85A20C9BD1F2D7C566E977636FAFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rBhGGDCSRuqm2ZlhcCuzjA/zh-cn_image_0000002812585884.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F31A4633A54749CDAACA9D3B533F44BE5E48624BBEE687D6B49C692BFF9DFE1)
 
 ## 约束与限制
 

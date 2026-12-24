@@ -123,7 +123,7 @@ Check Parameter Partial Success.
 
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]** /messages:send）中的**projectId** 与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的"项目ID"一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w4CUcoXKQP2RvMJtWukKcA/zh-cn_image_0000002810527060.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=500F6929AAADDCE59B773CCAFF6F09216B1BA4CC38E87FD4034BBDC0656F8235)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/w_hO9lvjQe2_WMj-3woCfQ/zh-cn_image_0000002812748228.png?HW-CC-KV=V1&HW-CC-Date=20261221T083139Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07601EC8F16DA76C797551C95CC9883C0E24DB490ABFE5EEF1AB1ACC025A7F2)
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。
 
 4. tokenFormatError：请检查Push Token格式是否错误，并重新[申请Push Token](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-get-token)。
@@ -358,7 +358,7 @@ All the tokens are invalid.
 
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]** /messages:send）中的**projectId** 与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的"项目ID"一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/vVAYfQwDRD-XwNi8s7KvpA/zh-cn_image_0000002838486993.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=E85C547917133E29D8632FE42ED2CB394372651FA6D3E6AFBA3B604748FC7829)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/LEgjtYUrS3m4ghi6BEGtjQ/zh-cn_image_0000002840748071.png?HW-CC-KV=V1&HW-CC-Date=20261221T083139Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A7EAE4811E9E654A96D2EF0E9EB75A084B047F9B03484E53F5EE9159AC3338)
 
    若终端设备升级至HarmonyOS NEXT版本后，需重新生成对应的Push Token（建议您在应用启动时调用getToken接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token）。并使用[请求体参数说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param)、V3版本的请求URL（https://push-api.cloud.huawei.com**/v3**/[projectId]/messages:send）发送REST API请求。
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。

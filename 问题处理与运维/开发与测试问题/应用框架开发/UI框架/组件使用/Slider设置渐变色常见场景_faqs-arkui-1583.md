@@ -12,15 +12,15 @@ Slider组件设置渐变色效果可能遇到以下场景：
 
 预期效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/e2fxyghWR0yWqpdn0AlL2A/zh-cn_image_0000002658969517.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8CC1889AE77A75CBD1E5187B6EB7506AC5713A05192A30CC404E23992F373A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/e2fxyghWR0yWqpdn0AlL2A/zh-cn_image_0000002658969517.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4C09E73B9BB0C209E8CFB7DC6DF7607A1C922B8F12E5BDD951EB6097CF7D5A)
 
 实际效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ZQ_l_eljSXWF43_hacJcMA/zh-cn_image_0000002628610298.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F1D459F5C25E624143ECF2F6B80F8CA2F37CE11244657D7F6E21D9D54FED61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/ZQ_l_eljSXWF43_hacJcMA/zh-cn_image_0000002628610298.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F7123D3833E7CD4C058687E9122A66CEA2C7D98545D2C557C9D482487ED2D7)
 
 场景四：如何实现Slider组件滑动条颜色为渐变色时，滑动条颜色不压缩？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xYqgV71IQ3CSot6ZssG8Fw/zh-cn_image_0000002658849561.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=297669DACF1B0EB12CF59E793830B2EB47DF8B67775FD97A660F6C6726D17468 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xYqgV71IQ3CSot6ZssG8Fw/zh-cn_image_0000002658849561.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C399B6351E8B5DBD059469886BEAC303A31960B6491644B9791DD27E7A5ECF4 "点击放大")
 
 ## 背景知识
 
@@ -64,7 +64,7 @@ Slider组件设置渐变色效果可能遇到以下场景：
 
   效果如图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/o2f_0_NCTzegU6Q6rwHkMQ/zh-cn_image_0000002628770196.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B15EF5691CEC43FB3EBA4DA4A17D70C27227BA135F967A00DC69E01E78F79FB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/o2f_0_NCTzegU6Q6rwHkMQ/zh-cn_image_0000002628770196.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=B01370906FFBECADD63F55D4D811339BAAE8EF9EB83621FFE34C0A229C40ACDB "点击放大")
 * 方案三：将滑轨的背景颜色及已滑动部分颜色均设置成渐变色。示例代码如下：
 
   ```ts
@@ -97,7 +97,7 @@ Slider组件设置渐变色效果可能遇到以下场景：
 
   效果如图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/SNbBgk_yTpqgvik0VXk_Rw/zh-cn_image_0000002658969519.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FA46F974E68BEA99AC73417C5879EFFF73C417FB4DB3DEDE15FCF03B6FE883 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/SNbBgk_yTpqgvik0VXk_Rw/zh-cn_image_0000002658969519.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E762225602BD4653ED725EA9E78A2E5790FBDA8B8BBB35FCBE8D8A83DFD8B2C "点击放大")
 * 场景四：当滑轨的背景颜色为渐变色时，滑块滑动过程中未选择部分的颜色渐变不会产生压缩效果。因此，为了实现滑轨已选择部分为渐变色且不压缩，可以将滑轨的背景颜色设置为渐变色，并通过设置reverse属性为true来将滑动条取值范围设置为反向，从而将已选择部分和未选择部分替换，实现渐变色不压缩的效果。
 
   ```ts
@@ -142,5 +142,5 @@ Slider组件设置渐变色效果可能遇到以下场景：
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kax6yLVcQLCotPax0d7gBQ/zh-cn_image_0000002628610300.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA8454EC5B9FF52C819164EA4F8A1A41E00A0FA1B228725B33F8EFBDC5C6E6B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/kax6yLVcQLCotPax0d7gBQ/zh-cn_image_0000002628610300.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=0994B6229CBF89E7308015D44EDFC99E643BAD04946CA96F545DA2F23F16CC41 "点击放大")
 

@@ -129,7 +129,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/gKihosgkQdWwR-1j2iutaA/zh-cn_image_0000002658907833.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D4901D51751C3ABB515F620B877E5942951994FD30BBCA94F4D7E074142344 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/gKihosgkQdWwR-1j2iutaA/zh-cn_image_0000002658907833.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8CC452D5E623C6FB49A5644CE0CF45846E171B6EC8A9306D4532B3B012947E9 "点击放大")
 
 * 场景二：在不同组件下如何实现复用相同的属性。
 
@@ -210,7 +210,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WrhkpemgSfmbN5nprxQ6EQ/zh-cn_image_0000002658787895.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C011D47946E5EDC9BEC9365F363DEBDC280E95BDCE93537F7E8B7B66CD439B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/WrhkpemgSfmbN5nprxQ6EQ/zh-cn_image_0000002658787895.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC507B236BF87982721EC31B8A50BF9C07E5F08891EF5E19671F2BFB8539EBC9 "点击放大")
 
 ## 常见FAQ
 

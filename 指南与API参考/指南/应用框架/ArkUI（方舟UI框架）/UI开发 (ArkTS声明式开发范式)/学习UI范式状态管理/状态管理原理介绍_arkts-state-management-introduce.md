@@ -67,7 +67,7 @@ struct Index {
 
 UI渲染的流程主要有以下几个步骤：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/Acjtvr6wRZSKYmJ0u5132w/zh-cn_image_0000002810523112.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DBD49C51D42D1763C050EEAA7F3D61712B5018BD4F9B3660899A7A64A369D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/FCFHR15JQrigl22CgVaOAg/zh-cn_image_0000002812744270.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DE0A4040D8393417851FE620CFB525AF3266EBF2B4EE878CE8005B5AA8FBEF)
 
 1. 事件触发状态变量发生改变，执行状态变量的set方法，将自定义组件和系统组件标脏，并请求一个刷新信号。
 2. 刷新脏节点：刷新标脏的自定义组件和系统组件。
@@ -75,7 +75,7 @@ UI渲染的流程主要有以下几个步骤：
 
 同样以上述示例代码为例，使用DevEco Studio的[Profiler工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#状态管理profiler调优能力)，点击Button1，抓取状态变量的变化打点，trace如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/YbqoXcBWSdu6UsMMr2sL6g/zh-cn_image_0000002838483047.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6A69167779669BCF6BDEA071E4516A2EB69AEBDBE6EE67ACB47EC5AD2E3DCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6JZCp4eNTiqUw7GFbE0HlA/zh-cn_image_0000002840744113.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E05002BA7B2FF40384B474ACEE589E35900F0E1928CA90E8150592C7F9392C0)
 
 对上图中的标记点进行逐一介绍：
 
@@ -89,7 +89,7 @@ UI渲染的流程主要有以下几个步骤：
 
 其中，状态管理的基本流程如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jZBkAY0FSfyGEc2j0hZqPw/zh-cn_image_0000002810363120.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA10E303F8D9715B9E51B723D77CC943061F98766534C39305B57B2E14EECAE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/99fZ0GykSCyMZSRFPv9oHQ/zh-cn_image_0000002840624121.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D9FEB9A1CFBBBBB98CD56F262FB3D738415E76A19C76DF3B35F4D25B66118F5)
 
 状态管理循环执行两大步骤：收集依赖和触发更新。收集状态变量与组件之间的依赖关系。当状态变量发生变化时，执行标脏，刷新对应的UI，同时更新依赖关系。
 

@@ -110,11 +110,11 @@
    }
    ```
 
-3. 在未构建前，可以看到目前rawfile文件夹中没有文件： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mkV7DQXlRgSnHbmKIbmDRQ/zh-cn_image_0000002658928503.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B115F5B6AE19A5903124E8E7AEC16D105A1CA5C27C4008321AFD236AAAAE52 "点击放大")
+3. 在未构建前，可以看到目前rawfile文件夹中没有文件： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/mkV7DQXlRgSnHbmKIbmDRQ/zh-cn_image_0000002658928503.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A50EF7E8254970C2F7F91048C8F695E4BBDACC817AB16D8B38B5F58049E93F4 "点击放大")
 
-4. 在构建打包之后，可以看到rawfile文件夹中多出来了一个文件，而且通过查看APP包的内容也能看到Entry模块打出来的Hap包的rawfile文件夹中，包含了之前下载好的文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CQFOAAN_T9eqHBu-FLBZZQ/zh-cn_image_0000002628409284.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A321D1EC4D2A8C441908F4DCD303C4FD2DB9F389CCDBE21A4ACF38FA4CB33C "点击放大")
+4. 在构建打包之后，可以看到rawfile文件夹中多出来了一个文件，而且通过查看APP包的内容也能看到Entry模块打出来的Hap包的rawfile文件夹中，包含了之前下载好的文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/CQFOAAN_T9eqHBu-FLBZZQ/zh-cn_image_0000002628409284.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=02012B7335C99A0AE5D5E0CEE7CCB2EE236D0E6A2AC9DE5F7BA9E96A957BA67E "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RWUI3_-JSbGSJGOBPQdBRA/zh-cn_image_0000002658808555.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9838AC5ED55847DE30B5914900CE10EF4B45457E4EA7E1C2390A28D25E25689 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/RWUI3_-JSbGSJGOBPQdBRA/zh-cn_image_0000002658808555.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE0864F1A8D4822484C12A5C7D94A7F2F5C7295779BEC59C4C19CF0E9AEADD5 "点击放大")
 
    以上运行结果说明脚本执行成功，可以通过自定义构建任务获取云端文件新增或更新到rawfile文件夹中。
 

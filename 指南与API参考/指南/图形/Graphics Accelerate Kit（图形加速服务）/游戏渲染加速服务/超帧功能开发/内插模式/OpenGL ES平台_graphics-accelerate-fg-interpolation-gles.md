@@ -4,7 +4,7 @@
 
 基于OpenGL ES图形API平台，超帧内插模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/fsiMfeK2SyCZyVQF3sm2zw/zh-cn_image_0000002810364672.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A676D03B65A986AB3BE7F76A95D66F0A580C4A41B42B560AEF746105B07E7B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/i3fa_D2OSaaVAoIJkTPK8Q/zh-cn_image_0000002840625673.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2D7A1CFFAC72464CC41BC74282F22CBF81D3D3B233A3CA92DBDCA4A66C2055)
 
 1. 用户进入超帧适用的游戏场景。
 

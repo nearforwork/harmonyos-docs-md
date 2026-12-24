@@ -10,13 +10,13 @@
 
 用户再次打开登录界面时，应用/浏览器可以从ASSET中查询用户密码，并将其自动填充到密码输入框，用户只需点击"登录"按钮即可完成账号登录，极大地提升了用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qskF3w92QZWPMshU8bh6ng/zh-cn_image_0000002838484143.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F347ED915F31F584AE864EBFC112B8BFA3D68830FC948E9775E444ACC75E52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GMhv-BMuRyyvdhWEay3A3w/zh-cn_image_0000002840745205.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DEA1545E18CDCA16489F06E713B672898E11932DE101E7773C06995AF44CB6)
 
 ## 关键流程
 
 业务调用ASSET保护密码类数据（后文统称为"关键资产"），可以参照以下流程进行开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/YbLANPvJRvumwH8hfkoT3A/zh-cn_image_0000002810364216.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFE935A8ECA2F3156232DD165A33F523676B2DEC82E8D984D06EE384DD04614)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/rw-0d-CDTAy7OdupSVUo1A/zh-cn_image_0000002840625215.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=511411688920FD4572EE71AB5858577469AE342BBBFD2CF5957C0C0B7F70289C)
 
 1. 业务查询符合条件的关键资产属性，根据查询成功/失败，判断关键资产是否存在。
 

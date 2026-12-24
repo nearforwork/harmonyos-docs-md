@@ -8,10 +8,9 @@
 
 ### 开通新圈子
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/56a365ZcRga8WK7vEH3ujQ/zh-cn_image_0000002733416188.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB37C06CDEF0ED5BE93C7C48C49E43F48F1CDFB5D1027BDB417F126D734E5BA2)，在筛选列表中选择需要开通游戏圈的游戏。
-2. 选择"推广运营 > 用户运营 > 圈子"，点击"开通新圈子"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/hiXfTbl1S36CpgQLHOglFA/zh-cn_image_0000002733256264.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD25119987A61996E28331A46A857D4F7762EFB09EF794C71D778AA3A2E76FA2)
-
-3. 配置基本信息和联系人信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/OzM8bOacT8Oyo-eaqXcUeg/zh-cn_image_0000002630405742.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9D5443DCF122315DC4E0F817826B6E773C3AF18AC6D01A37E5FF6DB79817C5)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/W51KynXUQcmIyV6EojN7AQ/zh-cn_image_0000002733416188.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F6FDACB92F84B9A558CB03025FD6C4C444CEAA57A22FBD8C189FEA8F6DA3D51)，在筛选列表中选择需要开通游戏圈的游戏。
+2. 选择"推广运营 > 用户运营 > 圈子"，点击"开通新圈子"按钮。
+3. 配置基本信息和联系人信息。
 
    |分类|参数|说明|
    |:----|:----|:-----------------------------------------------------------------|
@@ -23,7 +22,7 @@
    |联系人信息|邮箱|1~100个字符。|
    |联系人信息|QQ|1~20个字符。|
 
-4. 新增版主信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zpyeE67PSBWWySvpfj-G-Q/zh-cn_image_0000002660644995.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0513378F3D24781286181C25CD8EF46D8D701CB3BD1BD3FA92E44D7D5BC94F05)
+4. 新增版主信息。
 
    |参数|说明|
    |:---|:------------------------|
@@ -33,25 +32,22 @@
    > 说明
    > * 游戏开发者版主信息不能为空，否则无法提交。
    > * 华为帐号必须为联盟[实名认证](https://developer.huawei.com/consumer/cn/doc/app/hdc-verification-introduction-0000002752607793)帐号，否则无法完成认证。
-5. 提交审核。点击页面右上角"提交"提交审核后，华为工作人员审核圈子申请预计需要1~3个工作日，请耐心等待。审核通过即开通圈子。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jqlX_6zJROipGiMR-lqBWQ/zh-cn_image_0000002630245834.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E10FA2479312BADCD5A03FF3D341799F23D9DCEA63148E4DF7213295EC5E180)
-
-   审核不通过情况需根据不通过原因修改配置重新提交。
+5. 提交审核。点击页面右上角"提交"提交审核后，华为工作人员审核圈子申请预计需要1~3个工作日，请耐心等待。
+   * 审核通过即开通圈子。
+   * 审核不通过情况需根据不通过原因修改配置重新提交。
 
 ### 关联老圈子
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/lJ9eUwesQM2M2uM5ls1_zQ/zh-cn_image_0000002762816573.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF23E7A26B671F60597770976C5916B96CBEA5EDF63060300AE27FC0DC150E3C)，在筛选列表中选择需要关联老圈子的游戏。
-2. 选择"推广运营 > 用户运营 > 圈子"，点击"关联老圈子"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/iqcNuSGeQVGSowIItwAolw/zh-cn_image_0000002762977067.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F345012E530F025963842CECDBD7D769CBAF55A28CC0FA39995B43E71C077AF)
-
-3. 输入版块名称，点击查询，查找需要关联的版块。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/NFpOH7pSSES5CV5h0T4n-Q/zh-cn_image_0000002733417800.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21BF3574255E072CD3A887C65FAC01E5D1A3081A1D2A73EC7A13E8321BC04E0)
-
-   > 说明
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/LQy2dIutQ2CQ3tmpmf5sIg/zh-cn_image_0000002762816573.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=156BAFDC23AB6761B1564F19C84C3B804F4E0A6920A1591A4D43A48700974958)，在筛选列表中选择需要关联老圈子的游戏。
+2. 选择"推广运营 > 用户运营 > 圈子"，点击"关联老圈子"按钮。
+3. 输入版块名称，点击搜索，查找需要关联的版块。 说明
    >
    > AppID已关联的游戏，才可以关联老圈子，不关联的游戏不支持关联圈子。
 
 ## 管理圈子
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nsitfbBoQIOfnevRQ96ssw/zh-cn_image_0000002762817819.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1898EF817BA960106F211E96372F55B36CFA8F41F33D77B69C419FCD59E8F2)，在筛选列表中选择游戏。
-2. 选择"推广运营 > 用户运营 > 圈子"，进入游戏圈详情页。可查看游戏统计数据或修改配置信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/lNMatgP0SuOqBUpEfAEPzw/zh-cn_image_0000002660644997.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6102D80C3263509BEEDF1DBDC6927E3401C7B4F6E96C8788B7F78223F68C56A3)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/RuEDDig_Qjmi-DsK5pICUQ/zh-cn_image_0000002762817819.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A0F93E638C1CC435A8F01AE95E5E4602E0BD75620454346624F11117CD50F4)，在筛选列表中选择游戏。
+2. 选择"推广运营 > 用户运营 > 圈子"，进入游戏圈详情页。可查看游戏统计数据或修改配置信息。
 
    |数据指标|说明|
    |:----|:------------------------|
@@ -65,13 +61,8 @@
    |净涨粉|统计时间内实际增长的粉丝人数，新增关注-取消关注。|
 
    点击"日常内容管理"可跳转[社区管理](#section15753746132520)。
-3. 点击右上角"配置"按钮，进入"圈子配置"页面，选择"自定义标签"页签可新增标签，管理已有标签。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iC7RdZxHRxiI145-kWTNlg/zh-cn_image_0000002630245836.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E802FA46912D3625E0719985E10420456919B6FEDFD8E0A9EBC3E1CA894186)
-
-4. 在"圈子配置"页面选择"推荐位配置"页签可以配置圈子详情页推荐位。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/eElA3OpfRxunEV9YHwLqVg/zh-cn_image_0000002630405746.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A9CD4C20E809A916807969A40C325F6EB35499C66E80FE8E5322FC531BCB96)
-
-   点击"新增推荐位"，按照提示填写信息，填写完成后点击"确认"自动提交机审。
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/9munzmyvQw-3950WeaSv3A/zh-cn_image_0000002660644999.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F56EA575054DE37FBB43C2A693694E0A7A6D51D552E2F69110B2B359D7D96A77)
+3. 点击右上角"配置"按钮，进入"圈子配置"页面，选择"自定义标签"页签可新增标签，管理已有标签。
+4. 在"圈子配置"页面选择"推荐位配置"页签可以配置圈子详情页推荐位。点击"新增推荐位"，按照提示填写信息，填写完成后点击"确认"自动提交机审。
 
    |参数|说明|
    |:---|:--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -82,7 +73,7 @@
 
    审核通过后，即可在游戏中心客户端游戏圈子详情页展示推荐位。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/iJoG0BFmRTKRJasQihpOSA/zh-cn_image_0000002630245838.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7ADB2C2ABDACCA102A3D7975BD835885E0C32B9B6258DA754C97A2789321F49)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/fyf0vgLHRDWM_QSwPzn3Cg/zh-cn_image_0000002630245838.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=940F532ED867A042A14C23371E054D87ABF818023690CD45FAA30695F7C4A381)
 
 ## 社区管理
 
@@ -104,28 +95,32 @@ HarmonyOS 开发者中心社区管理后台主要分为"社区详情"、"我的�
 2. 社区详情页操作简介：
    * 论坛：请选择"中国游戏中心"。
    * 进入版块：进入版块管理页面，详情见下文。
+3. 点击进入版块：
+   * 精华：设置为精华帖子的汇总。
+   * 视频：视频帖子的汇总。
+   * 反馈：移入反馈区的帖子的汇总。
+   * 去游戏内容创作发内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/KgcnlSKzTX-A3H_hHnbeMw/zh-cn_image_0000002765214472.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C6D36B934486B363975BA7528B0517AC5E498F4D6FB86D178DF6791FD38DE1)
-
-   点击进入版块------
-   * 精华：设置为精华帖子的汇总
-   * 视频：视频帖子的汇总
-   * 反馈：移入反馈区的帖子的汇总
-   * 去游戏内容创作发内容
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/kQdL8wsTQFmC1FxlCjaG4w/zh-cn_image_0000002729533409.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E655995B2185A6A2A2BA5F62C6B8E4275058DCA29AAE8FC42CEE3E6A8A8B8A8 "点击放大")
-
-   点击进入帖子------
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rbaklIYYSMO-HxOE54GzGA/zh-cn_image_0000002729533409.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6EADB7F8B619CCEA510E081F8880606599D2F7EEE65573AD062D8A37D05DE7E "单击放大")
+4. 点击进入帖子：
    * 展示帖子点赞数、评论数。
    * 支持用户禁言、评论屏蔽。
+5. 我的社区页操作简介：
+   * 我的提醒：回复内容、点赞情况、系统通知。
+   * 我的帖子：自身发帖和评论记录。
+   * 我的关注：自身关注的版块总览。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/tWZJYAGfQpGkhv0FLSXZfA/zh-cn_image_0000002765796106.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F804CBF9774DDEB8D406179F07F905E575AD2C00BC89DBF9BEDDDF973FBD732)
-3. 我的社区页操作简介：
-   * 我的提醒：回复内容、点赞情况、系统通知
-   * 我的帖子：自身发帖和评论记录
-   * 我的关注：自身关注的版块总览
+### 圈子贡献值介绍
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/9YillOsjSWWU96fPNPC3Rw/zh-cn_image_0000002660525073.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F3E663821D39880D510FA06366630FA04C97BDE90A5AE11D8A11F51E210EB7)
+圈子成长系统是以鼓励圈子玩家发帖、互动为目的的系统。开发者选择开通后，需提供[游戏礼包](https://developer.huawei.com/consumer/cn/doc/app/game-center-next-setup-gifts-0000002788732460)等奖励，用来刺激论坛玩家进行互动活跃。
+
+1. 圈子成长系统展示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/G15ZYD1ET6SR9XQUyjPbNQ/zh-cn_image_0000002793636196.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB36E74951E4270D7D3E263DF10E59C90EB641E97EAC879731ACC7376AE46780 "单击放大")
+
+2. 圈子贡献值系统开通方式：游戏上架后默认开通。
+3. 圈子成长系统规则：
+   * 每个游戏版块的贡献值单独计算，每周日晚结算排名；玩家在所有版块的圈子行为，能提升玩家的圈子等级，等级提升可加速版块贡献值获取。
+   * 玩家在版块内的圈子行为，能获取对应的版块贡献值（例如每次回帖可以获取5点贡献值，每日上限40点；发帖、点赞、被回复等均有对应贡献值点数与每日上限）。
+   * 开发者需要设定贡献值排行榜的等级区间，以便按周排名向排名靠前的玩家发放对应的贡献值排行奖励礼包；各游戏可根据实际情况灵活设置区间与奖励的对应关系（例如：第1-5名领取礼包A，第6-15名领取礼包B，第16-30名领取礼包C）。
 
 ## 社区维护要求
 

@@ -4,7 +4,7 @@
 
 如下图所示，当Window弹窗不关闭的时候，跳转页面，通过侧滑手势返回无法触发页面的onBackPress进行页面返回：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/w9rt8DwQQJqScM9bb3eKtg/zh-cn_image_0000002628409708.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=16936267DEB96E38D6DF7B0340A9B8E257AF5AFF43F6F37E244AD46C8353C674 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/w9rt8DwQQJqScM9bb3eKtg/zh-cn_image_0000002628409708.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=83FCBB2D0F3B8E2BA9CBBB84C56D6B67C26DBC57EC3159DD004D8273766E8232 "点击放大")
 
 问题代码示例参考如下：
 
@@ -74,7 +74,7 @@ export class NYWindowDialog {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/YU-ff_4BTNaNu0UNqFLEhw/zh-cn_image_0000002658928929.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6B8A3B958AAB24E79A8DF8C9FB7352BC69C47E9BC5EE93D619C3401CE8E8136 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/YU-ff_4BTNaNu0UNqFLEhw/zh-cn_image_0000002658928929.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB0D48A26FBB22A5B045C94218A27CA20DCE118EB84B5B1A0AA1A4C8FBE3DE6 "点击放大")
 
 ## 背景知识
 

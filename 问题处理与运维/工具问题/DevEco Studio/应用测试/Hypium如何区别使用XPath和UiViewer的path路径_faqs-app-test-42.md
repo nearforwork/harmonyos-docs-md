@@ -12,7 +12,7 @@ XPath中的下标（索引）从1开始，而不是从0开始。但是Hypium插�
 
 XPath是W3C标准，节点是从[1]开始。UiViewer提供的path下标是从[0]开始。两者不等同，不同的API使用的路径也是不同的。如图点击选中框位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IW9ge_J-SJ-nq_JMxkwCwQ/zh-cn_image_0000002628569544.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=272EC2CF6BE3256B1D881D1D653205D2B7DE3BE113488F2328FD615BF978B7E4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IW9ge_J-SJ-nq_JMxkwCwQ/zh-cn_image_0000002628569544.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D3EC2AC1442445BB6676DEB1DDE46BCF30A670DCDC0EA6878F0711A5A9CD48 "点击放大")
 
 * XPath语法定位控件。 使用BY.xpath匹配器可以支持通过XPath语法来查找控件。注意XPath不能和其他匹配器一起使用。
 
@@ -49,7 +49,7 @@ XPath是W3C标准，节点是从[1]开始。UiViewer提供的path下标是从[0]
 
 * UiViewer提供的path路径定位控件。 UiViewer提供的path路径定位控件可以在不同的API中使用，API参数path为UiViewer查看的路径。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PctGAAo1RiaXZclyr7ioeg/zh-cn_image_0000002658928869.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=644F93BAFF38802850FC61E2CD83A3F2D5348948DEA7879A140F6AA3BDA7959D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/PctGAAo1RiaXZclyr7ioeg/zh-cn_image_0000002658928869.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB787DDB7F8CC48BE1C090DCEBDB687CDC1D7D5AB3F59558783C27DD4A1CCE24 "点击放大")
 
   ```python
   # -*- coding: utf-8 -*-
@@ -89,7 +89,7 @@ Q：如何通过UiViewer插件中生成的非标准绝对路径查找控件？
 
 A：可以通过self.driver.touch(BY.abspath("/root/Navigation/**"))方式，使用绝对路径查找控件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/iQZTlz8cS4eCrT6tiXEvJQ/zh-cn_image_0000002628409654.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=935BA2E33BA03EA01566DC071F3DD8B8646E4AF8AFB47E63F81F819C586183D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/iQZTlz8cS4eCrT6tiXEvJQ/zh-cn_image_0000002628409654.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=967E1C6A767D7BAB633C0BC3F56C46709E75BE0C42D73C0B5C0B85ABBA7940D9 "点击放大")
 > 说明
 >
 > abspath不能和其他查找方式同时使用，通过XPath查找的控件对象只支持读取控件属性以及click/longClick/doubleClick/inputText/clearText操作。

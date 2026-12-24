@@ -10,7 +10,7 @@
 问题效果如下：
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/In1WxtOuSqmzPPSQp5NZaQ/zh-cn_image_0000002628399652.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB04062563D29408D469AED0F2518B440F59CC00A2F8585782F279FFCE4E5BB1 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zy-3tb2XQpew9KP-lWd3XQ/zh-cn_image_0000002658798919.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=1987A71B9DD33A060B13312951238752B56FB673552EF4258F5CEEE1BFE5B112 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/In1WxtOuSqmzPPSQp5NZaQ/zh-cn_image_0000002628399652.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FBE50653182439310C86611F55E40EDCF30ADD53C08B98498023AECB1D5493B "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zy-3tb2XQpew9KP-lWd3XQ/zh-cn_image_0000002658798919.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F4E4E2CEEEDD59C8ACE7FE9B301BD96BCB8901EEB1809B6FEF6659BCE4BC47 "点击放大")|
 
 ## 背景知识
 
@@ -203,7 +203,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1SOErmf_RxeCrzhc8cQgXA/zh-cn_image_0000002628559558.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=83B0483E4A228E8AA17FE8D0CA90DEB925F507FF6B2D9776BB9ECE309DF7C020 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/1SOErmf_RxeCrzhc8cQgXA/zh-cn_image_0000002628559558.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=40CFB7AF8BB681872F3B9C4B9DDE914058238A5DF91F9AE3B77F1BE5E381EC55 "点击放大")
 
 
    * 在FullScreen模式下，Navigation的TitleBar会被顶部状态栏遮挡，底部Tab组件会被系统导航条遮挡。可以通过设置padding来手动避让，设置padding后子页面也会受到影响，需要更新Navigation根页面中设置的padding才生效，使用AppStorage可以设置此padding值。 **代码示例如下：**
@@ -369,7 +369,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/PMkF4hhwQi-OEPb4qmcEyQ/zh-cn_image_0000002658918873.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCEBB06B01B3BF1273883CC391C099DE497D156A69B8F563A5E07F0A8B34706 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/PMkF4hhwQi-OEPb4qmcEyQ/zh-cn_image_0000002658918873.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=945C02E1DF74A24E2FDFB6E0E39621E6EF1ED4E2808CF3BAEBBB29B510208D42 "点击放大")
 2. **不设置FullScreen** ：
 
    当应用中大多数页面需要避让系统顶部状态栏和底部导航条时，可以不使用FullScreen模式，使用组件的扩展安全区域方式。当组件布局不需要避让时，可以通过expandSafeArea属性让组件渲染到非安全区。List组件还可以通过contentStartOffset和contentEndOffset设置内容顶部和底部的空余高度。
@@ -425,7 +425,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OowW7QcjQDWKbCDsZDgjTA/zh-cn_image_0000002628399654.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B1FD4506B67F2AA015A0214DB70F834069D6726716F568BA85A4815FC089778 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OowW7QcjQDWKbCDsZDgjTA/zh-cn_image_0000002628399654.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=E547A444827CD74FC3DA58716980B0B708DFCDE29CA42DA6B53CDE0CCD571C55 "点击放大")
 
    这种方案特别需要注意的是，默认摄像头挖孔区域不为非安全区域，页面不避让挖孔。在不设置FullScreen时，竖屏状态下摄像头挖孔区域会因为导航栏非安全区域的存在避让，但在横屏状态下不会主动避让。如果要实现横屏状态下页面默认避让摄像头挖孔区域，需要在module.json5中添加配置项，具体请参考[安全区域](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area)章节开头说明部分。
 

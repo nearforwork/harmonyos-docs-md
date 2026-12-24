@@ -440,5 +440,5 @@ struct ArcSliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tJlY83I3QyOC-hu9U0d5Jg/zh-cn_image_0000002810525834.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121212Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D632CF7694B1F1371062A938B7C515190FC077140AA21B3817D542245031F0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/2M5wsOP-Qs2sseOVFkdWQg/zh-cn_image_0000002812746996.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA482D43D6341B8B6850CD7BA6C80F7D2425D7E568EDFD46EA75DA75430E2B97)
 

@@ -795,7 +795,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/tKpJo-yzQXmtdiATrqHOtw/zh-cn_image_0000002810366026.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0567BC5136BAA9C0E00706BB9F2CB8DC69AD90AFC3F3056A23769D9B4E165E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/FjSHauBGQgaGYilzJ2_wBA/zh-cn_image_0000002840627039.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AFB395363FA159703F5EBAD5E175D3F8D528C81C994C1A960490AAE5378B1A9)
 
 ### 示例2（开启自适应折叠模式）
 
@@ -939,7 +939,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/WFHYlBNySSCl5V-pM0wndg/zh-cn_image_0000002838525925.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD2BF5A85843B000FE7D81D325616C647C715B47A2BB49AFE59D3C7FC8F2AEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cc7XVTSJRfSjR7wo3f2Ofw/zh-cn_image_0000002812587184.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D8B463869C1E7E464741972DD9F6117CD15A5145F8B558DE6E3CF3B1FD99C36)
 
 ### 示例3（设置提示弹窗背景模糊材质）
 
@@ -1072,7 +1072,7 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/pBJ_tUVkSFCg36DdpUstWA/zh-cn_image_0000002810526022.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ED0C0589AB405FA7DAC7ADE9DE9470EEDABCC0D6B8C160A82C1688232316439)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/BcelwBYaSoaxHLDnPcnibA/zh-cn_image_0000002812747188.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA231991E397D0ED92577E649776904876AF510483B6E807D09D71E49C1DFCAB)
 
 ### 示例4（设置提示弹窗的沉浸光感效果）
 
@@ -1190,5 +1190,5 @@ struct AlphabetIndexerSample {
 
 |效果对比|未设置系统材质时|设置系统材质后|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/XUQPvz0rRU25yEqe31oDTA/zh-cn_image_0000002838485955.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBF6CFC77433AFE4CFCDC27C6BFE7FF6689A4DA3A165F24D2E3814BF276B2A7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vqqm-6atQ2yWJMzDBSrMtQ/zh-cn_image_0000002810366028.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E013A748757D3E26ED01438D4BA8B957103C02BCCE357636DAD8090F076A8BC)|
+|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/dS9aXGlpTEWJlkWh9itRCA/zh-cn_image_0000002840747031.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=C325D0CD87105C8EAF9EFB8CA3BF5833BECF51D0F01DFAD97D423F60345B729C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/A2DWr4WMQaGxYkpTtBferQ/zh-cn_image_0000002840627041.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=025ED2434964839F3E9F365882FCC02E3812BF5F72E54EF17810E82853336647)|
 

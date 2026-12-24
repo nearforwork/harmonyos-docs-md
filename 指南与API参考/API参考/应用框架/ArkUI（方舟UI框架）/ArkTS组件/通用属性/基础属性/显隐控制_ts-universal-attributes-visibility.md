@@ -64,5 +64,5 @@ struct VisibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/CBhx09lTS92uDr0Z6AnxgA/zh-cn_image_0000002810365550.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE3536EB3DF3EE2B45F2BC8E432128CC06CC01DC8706A68D01D65F7AB0B1392)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/A00Zyx6UQ4u1GoI14dDazA/zh-cn_image_0000002840626553.png?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F211C2E8FFB34E0EF8A7AD45840B3A4F12A7577BDE8166BD7AB991C8E7C86F)
 

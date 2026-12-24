@@ -19,7 +19,7 @@ Surface分为生产者ProducerSurface和消费者ConsumerSurface。NativeWindow�
 
 Surface轮转流程如下所示，生产者先申请到一块Buffer，填充数据后将Buffer返回给BufferQueue。在触发回调函数后，通知消费者Buffer已经被生产者填充好数据。之后，消费者可以获取填充好数据的Buffer，直到不再需要该Buffer后，释放对应的Buffer。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/t-R4ith0Rka8L85PynMTvQ/zh-cn_image_0000002810364468.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EF81811A35E493B71E676BB3147BC403676E4A0072698276B4527469C6CCAE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MO1E7x3QQPiR3Lr4jWt-ZA/zh-cn_image_0000002840625469.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=073482D3F75AA40C9B6B93AA37FDF655B79FA2249B1C391492CB2045239A91B2)
 
 视频编码器提供了获取NativeWindow的接口，通过NativeWindow可以将相机产生的数据与视频编码器进行对接。视频编码器作为消费者，将Buffer数据进行消费编码，从而实现视频编码的操作。下面我们将通过相机录制和屏幕录制，介绍基于Surface模式进行视频编码。
 
@@ -41,7 +41,7 @@ Surface模式是通过NativeWindow包含的Surface传递录屏数据进行视频
 6. 创建并启动编码输出子线程。
 7. 将从编码器中获取的NativeWindow对象设置给AVScreenCapture，启动屏幕录制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/1fWoO83cSki6yYwunwXMHA/zh-cn_image_0000002838524365.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCB07C4E9D9FC48277FD9E2E7D1EDB0971171D366D2E9F27C79A51515D8DBF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/IoihwFhERQW2PJQn48oiAw/zh-cn_image_0000002812585612.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE543E32806B6F7BF9622041E9947AE2101FA89AE9E5E0B80DAB49A543A4E550)
 
 ### 开发步骤
 
@@ -291,7 +291,7 @@ Surface模式是通过NativeWindow包含的Surface传递录屏数据进行视频
 5. 启动视频编码器。
 6. 创建并启动编码输出子线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SQkXtbYlStOmwYnw0i_YIw/zh-cn_image_0000002810524464.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DC78346A02769DA535ADA938BA5000C70476879228C81E9C1DD98FDEF0785A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ycZP3MsaQsuhO8ByVBwZAA/zh-cn_image_0000002812745616.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA49EF90825C16DD63D1754D859D0B4DFD645D312C144213ACD30E5ECDCBBDD6)
 
 ### 开发步骤
 

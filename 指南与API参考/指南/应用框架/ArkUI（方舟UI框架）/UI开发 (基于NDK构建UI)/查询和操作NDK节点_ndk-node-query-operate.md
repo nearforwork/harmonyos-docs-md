@@ -478,7 +478,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/R1W23G-cTGSbAsg_FEo9Fg/zh-cn_image_0000002838483775.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32EFB7C1AC92C2DB4811BB42A23769853BC074C5DA2255BF6D030BCC960821B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8GOIicOiTEqxkW3MDgyRdg/zh-cn_image_0000002840744837.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FE034A335BCD341FB2F7941BBD89E6C2971AC6A5AD40DCFBB606D8531A3DE9)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -673,7 +673,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/CYwzbq_yT7yo02hv0RSG0g/zh-cn_image_0000002810363848.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8AE46B006E03A9A23E7A6555652C7376C0471F6BE2CE07E43D05F20F872ECE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8Yp3vFfxSDK7aqwHwHOVaQ/zh-cn_image_0000002840624845.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B74950E8B230806D8C3A29DAB940EE7E66F3A1A403143C33D63BC9F9BEE5417)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1143,5 +1143,5 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
 
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/6KAXCAlaQE66Xgggd9LiGQ/zh-cn_image_0000002838523745.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=0767E6892D036A79A9B8290233EF8F416B99CE4F6B01159B970F9BE0B5ABC0A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5IZ-MsZSRNuJDeEQiOCMcA/zh-cn_image_0000002812584992.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF791D01A8ADC869CB1054E400C1A7162790F9B571154925532BF1A2AB3A42CC)
 

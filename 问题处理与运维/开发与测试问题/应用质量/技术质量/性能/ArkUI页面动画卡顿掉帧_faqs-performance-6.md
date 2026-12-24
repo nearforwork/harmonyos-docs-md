@@ -8,12 +8,12 @@
 
 * 屏幕刷新率：显示设备每秒钟更新屏幕内容的次数，其决定了Vsync信号周期，120Hz对应8.33ms，90Hz对应11.11ms，60Hz对应16.67ms。
 * Vsync信号：垂直同步信号，设备的屏幕通过固定频率发送Vsync信号来控制每一帧绘制操作的时机。
-* 下图为90Hz刷新率的渲染流程，首先应用侧在收到Vsync信号后会响应用户的屏幕点击等输入事件，确定UI元素的位置、大小、资源、动效属性等，提交绘制指令给渲染服务(Render Service)，渲染服务会根据绘制指令进行相应的图形计算和渲染操作，将渲染结果写入到帧缓冲区（存储用于显示器输出的图像数据）中，将数据送到屏幕上显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/mZK47d0MSZGobz5ARHRMFg/zh-cn_image_0000002628554956.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC31390F26A27496CC1EED06AA4D6DE665E670E905FFE08C97BF5F8391A3792 "单击放大")
+* 下图为90Hz刷新率的渲染流程，首先应用侧在收到Vsync信号后会响应用户的屏幕点击等输入事件，确定UI元素的位置、大小、资源、动效属性等，提交绘制指令给渲染服务(Render Service)，渲染服务会根据绘制指令进行相应的图形计算和渲染操作，将渲染结果写入到帧缓冲区（存储用于显示器输出的图像数据）中，将数据送到屏幕上显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/mZK47d0MSZGobz5ARHRMFg/zh-cn_image_0000002628554956.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC6FDF5EAD904275E417EE0DCAF18C87A23A4DEBFDBADD35D4C0DE083BDE988 "单击放大")
 
   按上述流程中，应用侧和Render Service侧都可能因为处理时间较长，超过了Vsync信号周期，导致界面送显的频率低于屏幕刷新率，出现卡顿丢帧的情况。前者可能是应用业务逻辑、组件复杂，执行耗时逻辑等导致，后者可能是界面结构过于复杂、GPU负载过大等导致。
-  1. 应用卡顿导致丢帧的故障模型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/97i4Y03xTJCawJtROJTYBQ/zh-cn_image_0000002628395056.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=09F42632C505439EDDA10F792109B700E17F3CD229D15C00DCE02D759D7613D3 "单击放大")
+  1. 应用卡顿导致丢帧的故障模型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/97i4Y03xTJCawJtROJTYBQ/zh-cn_image_0000002628395056.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF608AC4F6FC410F3A0F978786AA684E32CD7192D6CFE183283E4B6FCA39E7F "单击放大")
 
-  2. Render Service卡顿导致丢帧的故障模型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pjFPDnJDS6-eXG9NkQ0ljw/zh-cn_image_0000002658914277.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D6B1C892CE93E23F675D248E9860CB86E87D409342D55F96DD9C19B14CF24B "单击放大")
+  2. Render Service卡顿导致丢帧的故障模型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pjFPDnJDS6-eXG9NkQ0ljw/zh-cn_image_0000002658914277.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F3FBED9DAFCAAA809DF7FEAABCD1A1C7E2FE34E8A3BDD3A2C15557B67C797C "单击放大")
 
 * [Canvas](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvas)组件可以用于绘制静态图形，还可以通过不断更新图形来创建动画效果。通常可以通过以下步骤实现动画效果：
   1. 设置定时器：使用定时器（如setTimeout或setInterval）来定期更新画布的内容。
@@ -37,7 +37,7 @@
 
   在Trace中可以通过框选渲染服务（render_service）主线程Trace信息查看被框选的这段时间内的平均帧率，如下图所示，平均帧率为120fps。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BJ6Qyn0LRWOu0CPHj9c5WA/zh-cn_image_0000002658794323.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D911F5F85AFE58B59F6F67B66B606E444D19DED785828212C868D9B6FB77F1BE "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BJ6Qyn0LRWOu0CPHj9c5WA/zh-cn_image_0000002658794323.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5257043AEE5BDD56774E2F5EB097A4D8BAF218A34F4F82320C4339D6197E7C7 "单击放大")
 * DevEco Profiler目前是集成在DevEco Studio中的性能调优工具，提供场景化的性能调优功能体验，目前版本提供六大特性解决快速定界、效率提升、内存分析、内核分析和卡顿分析相关问题，帮助应用开发者定位到问题代码，更多详细内容可查看[使用Profiler进行性能调优](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-introduction)。
 
   [Time分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-time)是DevEco Profiler提供的应用基础耗时分析工具，可以查看应用执行的ArkTS代码以及相应耗时。
@@ -46,31 +46,31 @@
 
 ## 问题定位
 
-1. 使用Smartperf抓取动画卡顿场景的Trace信息，找到查看render_service泳道中的H:PreferredFrameRate子泳道确认问题场景屏幕刷新率，如下图中屏幕刷新率为120Hz，则Vsync信号周期为8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iSghaWMjTVOytVb6lYBYkA/zh-cn_image_0000002628554958.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A17B873079D3A531F84B52C5CBD2F4AA1E1C3E798CBC29CE0D3AB9CA4B735DE "单击放大")
+1. 使用Smartperf抓取动画卡顿场景的Trace信息，找到查看render_service泳道中的H:PreferredFrameRate子泳道确认问题场景屏幕刷新率，如下图中屏幕刷新率为120Hz，则Vsync信号周期为8.3ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iSghaWMjTVOytVb6lYBYkA/zh-cn_image_0000002628554958.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5832001E9B0BA853C088B619624FFD7933E2423B380A8D3EBD1AAF7A5A598544 "单击放大")
 
-2. 找到render_service泳道中的render_service子泳道，框选问题场景中的Trace信息确认该过程绘制帧率，如下图为25.6fps，绘制帧率远小于屏幕刷新率。根据H:ReceiveVsync关键字在Slices页中查看相关Trace信息，发现render_service线程在接收Vsync信号处理时耗时最多为7.6ms，未超出8.3ms，因此render_service未出现卡顿，推测是应用进程问题导致卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/gupWw8sCT7uCccGRN_EiAw/zh-cn_image_0000002628395058.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0C4400CA09F203BC2266EDBBD723081F4B973D153EF9CEB1CB632EF6D074DB "单击放大")
+2. 找到render_service泳道中的render_service子泳道，框选问题场景中的Trace信息确认该过程绘制帧率，如下图为25.6fps，绘制帧率远小于屏幕刷新率。根据H:ReceiveVsync关键字在Slices页中查看相关Trace信息，发现render_service线程在接收Vsync信号处理时耗时最多为7.6ms，未超出8.3ms，因此render_service未出现卡顿，推测是应用进程问题导致卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/gupWw8sCT7uCccGRN_EiAw/zh-cn_image_0000002628395058.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E07FBF4A44C8A6B126903CF8C09356CB4D43CCC24192C165082BB8E6B158CB "单击放大")
 
-3. 找到应用主线程泳道，根据H:MarshRSTransactionData关键字查看应用发送绘制相关数据给图形服务进程的频率，如果发送绘制指令相关数据的周期大于Vsync信号周期，则是应用进程发送绘制指令较慢导致动画卡顿。如下图中发送绘制指令相关数据周期为42.9ms左右，远大于8.3ms，需要排查应用进程发送绘制指令较慢的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/75jxUBoGR02_CxPa3o4Dew/zh-cn_image_0000002658914279.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F915AE0209EDEE4E4FB9AEC296EDBDADC7DD6CC461DEFC128087AD3AE5A8C3 "单击放大")
+3. 找到应用主线程泳道，根据H:MarshRSTransactionData关键字查看应用发送绘制相关数据给图形服务进程的频率，如果发送绘制指令相关数据的周期大于Vsync信号周期，则是应用进程发送绘制指令较慢导致动画卡顿。如下图中发送绘制指令相关数据周期为42.9ms左右，远大于8.3ms，需要排查应用进程发送绘制指令较慢的原因。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/75jxUBoGR02_CxPa3o4Dew/zh-cn_image_0000002658914279.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=853F1E09CC6B8BBAB4348582E126474E480047F26E5B20E1C981B803FB777F11 "单击放大")
 
 4. 分析H:MarshRSTransactionData关键字间应用进程Trace信息和运行状态确定应用进程发送绘制指令较慢的原因，具体如下：
    * 情况一：
-     1. 如果在应用主线程两次发送绘制指令间，主线程大多数时间处于sleeping状态、应用接收Vsync信号处理耗时未大于8.3ms，如下图所示，该情况下可能是应用进程中执行动画的组件渲染周期较长，应用送帧较少导致动画卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qZfXPqRBTsW2G76STVv88Q/zh-cn_image_0000002658794325.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5D50E05CC261B58683C737ED297F2D628FB0BFE7C32CFE0F8722AB68B2197D "单击放大")
+     1. 如果在应用主线程两次发送绘制指令间，主线程大多数时间处于sleeping状态、应用接收Vsync信号处理耗时未大于8.3ms，如下图所示，该情况下可能是应用进程中执行动画的组件渲染周期较长，应用送帧较少导致动画卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/qZfXPqRBTsW2G76STVv88Q/zh-cn_image_0000002658794325.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C967D2C7464C04A3D0898026D8A71CE1E8DCE835C27C591885A09E68E78C27 "单击放大")
 
-     2. 使用ArkUI Inspector确认执行动画的组件的id为317，在Trace中搜索执行该组件渲染任务的Trace关键字H:FrameNode[Canvas][id:317]::RenderTask，可看到执行该组件渲染任务的周期为42.9ms左右，远大于8.3ms，可知应用动画本身帧率较低，送帧较少导致卡顿丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/85IauNIgT6WV-kfvoXPoGg/zh-cn_image_0000002628554960.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC41C470C4331909FC98E5BA953787EEC8E3F92FB79A39EFAB04AC177875FB9A "单击放大")
+     2. 使用ArkUI Inspector确认执行动画的组件的id为317，在Trace中搜索执行该组件渲染任务的Trace关键字H:FrameNode[Canvas][id:317]::RenderTask，可看到执行该组件渲染任务的周期为42.9ms左右，远大于8.3ms，可知应用动画本身帧率较低，送帧较少导致卡顿丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/85IauNIgT6WV-kfvoXPoGg/zh-cn_image_0000002628554960.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F4B098C2B47717A37DF04E3F2E9172BED3D2A751FF5E08D8FA85ACB5D74AB3E "单击放大")
 
 
    * 情况二：
-     1. 如果在应用主线程两次发送绘制指令间，应用有执行耗时操作，如下图所示中在Napi complete部分耗时长（达到44ms），该部分是由于complete回调函数或await之后业务逻辑耗时较多导致，需要排查JsGetComponent执行后的业务代码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0euRYdqnR3uhv_ufmNYdEw/zh-cn_image_0000002628395060.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2252555D7453815930A11A67E1A04D31E59A17A3C8FD6CE45B26AFEB941B91F "单击放大")
+     1. 如果在应用主线程两次发送绘制指令间，应用有执行耗时操作，如下图所示中在Napi complete部分耗时长（达到44ms），该部分是由于complete回调函数或await之后业务逻辑耗时较多导致，需要排查JsGetComponent执行后的业务代码。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/0euRYdqnR3uhv_ufmNYdEw/zh-cn_image_0000002628395060.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=013DB3D736F73E22CAF3B14D88A05F92FF7EE94620D3C1120FFB86E7D223A139 "单击放大")
 
-     2. 使用DevEco Profiler Time分析Napi complete耗时原因，从Callstack泳道中的应用主线程泳道中可看到该部分耗时主要集中在应用so文件业务代码部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ABxG4nTzTq62U7DTej_KZA/zh-cn_image_0000002658914281.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B2E7EBAD67F8EA7C35FDD8B54605EE03A70FC6E94A8D65487187E02265826D "单击放大")
+     2. 使用DevEco Profiler Time分析Napi complete耗时原因，从Callstack泳道中的应用主线程泳道中可看到该部分耗时主要集中在应用so文件业务代码部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ABxG4nTzTq62U7DTej_KZA/zh-cn_image_0000002658914281.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=08767C572834E10C38AF94CDA696F73C1E3FAE6DDEAC5B55CD16BAE0137CBE6E "单击放大")
 
 
    * 情况三：
-     1. 如果在应用主线程两次发送绘制指令间，主线程大多数时间处于running状态、应用接收Vsync信号处理耗时大于8.3ms，如下图所示，该情况下是应用进程执行耗时操作导致动画卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/R4XXjydAR_OPmI0T2HFUSQ/zh-cn_image_0000002658794327.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C0D41EAD4A35B11A7E5C67B1A0BEA62BCD78C9727EA0ECBF80D7042B8940B9 "单击放大")
+     1. 如果在应用主线程两次发送绘制指令间，主线程大多数时间处于running状态、应用接收Vsync信号处理耗时大于8.3ms，如下图所示，该情况下是应用进程执行耗时操作导致动画卡顿丢帧。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/R4XXjydAR_OPmI0T2HFUSQ/zh-cn_image_0000002658794327.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8389BEB40D20EB14AD437687E1BAAE66187991D5355782FB925A8B10C55FBB0A "单击放大")
 
-     2. 排查上图中Trace点H:ReceiveVsync下Trace信息，发现耗时较长为H:RSModifier::Draw，推测该应用是通过不断修改组件的属性值，触发绘制来实现动画效果，但没有看到组件相关的Trace关键字，因此使用Ark Inspector查看应用当前页面的组件树，发现该页面通过XComponent组件渲染显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/vfybIYGLRcSwXfvl3SeNWA/zh-cn_image_0000002628554962.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C207688C0C7953C8A7A386C11A96911C35FA187A1B5DE37F0F29F1407A58FF5 "单击放大")
+     2. 排查上图中Trace点H:ReceiveVsync下Trace信息，发现耗时较长为H:RSModifier::Draw，推测该应用是通过不断修改组件的属性值，触发绘制来实现动画效果，但没有看到组件相关的Trace关键字，因此使用Ark Inspector查看应用当前页面的组件树，发现该页面通过XComponent组件渲染显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/vfybIYGLRcSwXfvl3SeNWA/zh-cn_image_0000002628554962.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=44A91F308BC8B1534947EDFCE124FE812427BA1A251A4A25FC733EF0D824BD8A "单击放大")
 
-     3. 使用DevEco Profiler Time分析应用绘制时的大致流程，得知其在动画启动时首先执行了onDrawChild函数，在Canvas上绘制显示的内容，然后调用flush2Surface函数，从Canvas中读取数据传递到XComponent组件渲染，之后则不断在Canvas上绘制当前页面，从Canvas中读取数据传递给XComponent组件更新当前页面的翻页过程状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VhxCjEYQRKW9e-CLR6kf0Q/zh-cn_image_0000002628395062.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C43BAB82A982AD43FC28EA50870F6B78368299BB383E69754AD3BAEF9CC980 "单击放大")
+     3. 使用DevEco Profiler Time分析应用绘制时的大致流程，得知其在动画启动时首先执行了onDrawChild函数，在Canvas上绘制显示的内容，然后调用flush2Surface函数，从Canvas中读取数据传递到XComponent组件渲染，之后则不断在Canvas上绘制当前页面，从Canvas中读取数据传递给XComponent组件更新当前页面的翻页过程状态。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VhxCjEYQRKW9e-CLR6kf0Q/zh-cn_image_0000002628395062.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA107CF415B02ACCA58B1C3958F541B84B6B8C96E1733A5EB110A073AA561690 "单击放大")
 
         从上图中可看到在动画执行过程中，耗时主要在从Canvas中读取数据（12ms），超出了Vsync信号周期（8.3ms），导致动画卡顿丢帧。
 

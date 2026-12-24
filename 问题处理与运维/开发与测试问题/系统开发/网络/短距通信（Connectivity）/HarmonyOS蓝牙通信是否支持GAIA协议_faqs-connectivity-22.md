@@ -8,17 +8,17 @@ HarmonyOS蓝牙通信是否支持GAIA协议，请介绍一下当前支持的蓝�
 
 [蓝牙](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bluetooth-overview)是一种无线通信技术，在通信过程中，蓝牙设备会发送和接收数据包，并且使用不同的蓝牙协议来控制通信流程和数据传输。
 
-* GAIA（Generic Application Interface Architecture）：应用层协议，它依赖于多种传输协议，包括RFCOMM、SPP和GATT，支持RFCOMM和SPP并不一定支持GAIA。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bPOH9NxgQSeyPVe8BNVpZw/zh-cn_image_0000002648107542.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A734548458997A91744AC53CD28EBD23BD5610498C548D231B40CA0B1F6A44 "点击放大")
+* GAIA（Generic Application Interface Architecture）：应用层协议，它依赖于多种传输协议，包括RFCOMM、SPP和GATT，支持RFCOMM和SPP并不一定支持GAIA。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bPOH9NxgQSeyPVe8BNVpZw/zh-cn_image_0000002648107542.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=E942D5844C6B97AA474E5C52C4D85CC95D73E33107F59444F8BAC78151EB1375 "点击放大")
 
-* RFCOMM（Radio Frequency Communication）：是一种基于串口仿真的协议，常用于模拟RS232串口通信，支持点对点通信，适合简单的数据传输。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OFNOCc0aSlGTKxo2iS9tyA/zh-cn_image_0000002678347741.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E1B4C5CF90CEC0B70DE31C0BA63AAC2A2E94E5EF280C6B58DF76499BEE4944 "点击放大")
+* RFCOMM（Radio Frequency Communication）：是一种基于串口仿真的协议，常用于模拟RS232串口通信，支持点对点通信，适合简单的数据传输。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OFNOCc0aSlGTKxo2iS9tyA/zh-cn_image_0000002678347741.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=525192042360249EC68B4A996A8F945602AB96458E45CEB840915809E441EB52 "点击放大")
 
-* SPP（SERIAL PORT PROFILE）：基于RFCOMM协议，用于实现蓝牙设备间的串口通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/EVDT2niUQ1iQE2P7QtOSiQ/zh-cn_image_0000002648268612.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=962D67F59AC8B3BA8928E1090A893A21A5CD1A4CF7DB61C14C2B127F3181291D "点击放大")
+* SPP（SERIAL PORT PROFILE）：基于RFCOMM协议，用于实现蓝牙设备间的串口通信。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/EVDT2niUQ1iQE2P7QtOSiQ/zh-cn_image_0000002648268612.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF2B68DE47A3F18A75117B7B398158FADB50EFD636759FAE4A08AEC9BAC6AF6 "点击放大")
 
-* A2DP（Advanced Audio Distribution）：高级音频分发协议，旨在实现高质量音频数据的无线传输。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-Y1FYwt8Rs-JOf8llC2UkQ/zh-cn_image_0000002648109348.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=5207654A4D0FB4F60E137D2F86741BFB8E4C6587205B5121BC2386156E0BDBA2 "点击放大")
+* A2DP（Advanced Audio Distribution）：高级音频分发协议，旨在实现高质量音频数据的无线传输。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/-Y1FYwt8Rs-JOf8llC2UkQ/zh-cn_image_0000002648109348.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8CF64EE1A2DEFEFFE1AA4A457C4386AF7799A5416598F2E08851C0A21AC690 "点击放大")
 
-* BLE（Bluetooth Low Energy）：低功耗蓝牙，是一种能够在低功耗情况下进行通信的蓝牙技术。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/K1kSZVpERVKX4tMMZjDnxg/zh-cn_image_0000002648270016.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC9C9AB5CE4B4697811367CC43B66D337C5A887100131D1FD49D2CC1C168E2B7 "点击放大")
+* BLE（Bluetooth Low Energy）：低功耗蓝牙，是一种能够在低功耗情况下进行通信的蓝牙技术。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/K1kSZVpERVKX4tMMZjDnxg/zh-cn_image_0000002648270016.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=54AD922FF4FF9D2966AACF888405C190A67F829BC21702B08F989B5FBDA05AC5 "点击放大")
 
-* HFP（Hands-Free）：蓝牙技术中用于实现免提通话的核心协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/knVc5w-MS9mB7qk7juv-Cg/zh-cn_image_0000002678190677.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=70DF47F1F198FF0D6B70704D732D0CF85339A961F281C28017CC3D63D76392E1 "点击放大")
+* HFP（Hands-Free）：蓝牙技术中用于实现免提通话的核心协议。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/knVc5w-MS9mB7qk7juv-Cg/zh-cn_image_0000002678190677.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8ACD6D2D65F3EDDC7944B1DD59568F936FBEE7CEF21DE2DE1D7C8F0B8F927BB "点击放大")
 
 ## 解决方案
 

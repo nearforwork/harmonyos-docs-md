@@ -21,7 +21,7 @@ CES（Common Event Service，公共事件服务）为应用程序提供订阅、
 
 **图1** 公共事件示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/kT08etv5TueXHG_oBJ0ocg/zh-cn_image_0000002810524316.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=445505C685FF50EB7CE8CF9C8EAE1A8980BD2EB00C5D72215073CCA34CA1AE99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/vvIqliDmQKmUMNxgqUI7-w/zh-cn_image_0000002812745468.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=1526AFD304E610F672316210B0D5BAA5AC8F1B97A1104917856B0F181A83A29A)
 
 ## 安全注意事项
 

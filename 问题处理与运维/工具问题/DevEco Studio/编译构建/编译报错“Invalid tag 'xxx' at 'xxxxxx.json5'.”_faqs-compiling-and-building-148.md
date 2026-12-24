@@ -8,7 +8,7 @@
 
 在项目根目录的oh-package.json5文件中定义parameterFile参数配置文件的配置版本号时，使用的tag标签包含不符合要求的字符。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/PCPWqBPTQ0KPshVS1zEnoQ/zh-cn_image_0000002624478632.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=48278423F43D94BBE51DC8DA904D75125729B42C002D8F2D63CC4511876BC6E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/PCPWqBPTQ0KPshVS1zEnoQ/zh-cn_image_0000002624478632.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=63A9349CA9E37231B322640E7D1CE2DE128813DFB8F955E4944EF7ECB2CFFAF6)
 
 **解决措施**
 

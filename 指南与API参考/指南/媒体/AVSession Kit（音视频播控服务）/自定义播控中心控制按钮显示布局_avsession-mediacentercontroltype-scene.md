@@ -8,11 +8,11 @@
 
 * **五元组**：显示五个控制按钮，如播控中心二级界面会使用五元组进行显示。如下图所示，五元组从左到右显示的位置分别称为4号位、2号位、1号位、3号位、5号位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/WQ54kwjrQWO3TGIF2hZXEw/zh-cn_image_0000002838484409.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE1E46B352C6748DDFB582FEC41E13D23A5510FDDE2BF4EB1F2F2DFCE7F905C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/p81rfEQZSKavNrVclEJZaQ/zh-cn_image_0000002840745471.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=8183390E5016A2D0C38B1FFB7BE9C96EC08FADADEB8C4355A65A54557E18BE94)
 
 * **三元组**：显示三个控制按钮，如播控中心一级界面会使用三元组进行显示。如下图所示，三元组从左到右显示的位置分别称为2号位、1号位、3号位。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aFEBWxMsSTagQ361QR8Zpw/zh-cn_image_0000002810364482.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87485B347F87BB3E2532579C0D524EBB283152447867348EEA04485BB831192)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/gSvl5dO7RkKQ4TPR0Un3DQ/zh-cn_image_0000002840625483.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=510E5CA7FACAB610A856F786D0C1A2B3C14FF5F4BD1986F1CA3F5DA72AF06F46)
 
 播控中心根据应用设置的[AVSessionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-t#avsessiontype10)会话类型（本文提到的会话类型均指应用设置的AVSessionType）决定三元组/五元组控制按钮的显示：
 

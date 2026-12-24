@@ -36,11 +36,11 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/6tB5KeJ6Stiw5Jnsn1BEbA/zh-cn_image_0000002838524305.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=728055D3651763217F6AD3D113DA78C2B30FAE7E005236B3ABEB5A2841D8D6A0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/e5dFqjlSSWGcxbanbxKbjA/zh-cn_image_0000002812585552.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=13CEBAAE5DA75B0C1F203CE842D95AE8906A2C37BB2B6ABBBCB1440035CECA82)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/dp6WPVTXSJaqmLXtET8LOg/zh-cn_image_0000002810524404.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=6431437500C2BB1A9753A4CF9827A61B857F5556FE30BB7608876440F1E5E101)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/iFFKnZJISliXeR1T1CUAgg/zh-cn_image_0000002812745556.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF557CB062899434B7EE1F1D5D914FCE85DC5FC16355B111BB0255C077575AFA)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/u1kI9UIBQH-3FIBY211-eg/zh-cn_image_0000002838484337.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=755D9FB9405FE88522D2158F98728DE22A4E33F1D097D27A94A979DCD76FF76E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/AOsoJAgbTVyIV40OtlvQ9A/zh-cn_image_0000002840745399.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=76C0F7065C1C22AA947E7BCAF7CF996083E791F47F2E063C000BE5F594BF815B)
 
 ## 获取系统参数的值
 
@@ -52,7 +52,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/heI0VHkmSEWeK4ndKcqIAg/zh-cn_image_0000002810364410.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4FA9E7F4F651DF9A5ADB9F0EE499BAC4437BE791EB77F27B068D95F38CE8D22)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Uzj2CUdyRM-mcuDMd8PP4g/zh-cn_image_0000002840625411.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=705BA9FAD9FCA169F8E3198B082753AA09EDD67CE71E8D1D85DC20E19E310C93)
 
 ## 设置系统参数的值
 
@@ -64,7 +64,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5LHDR8QTTkqHG7l0mBxkaQ/zh-cn_image_0000002838524307.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D6329F5596A02AF8D2EA897386966A9F3E4B38DFAA05BE1C9B96011D716380A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/_GX4L8ylSAiytLU1YGh8ww/zh-cn_image_0000002812585554.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=717DBE58F81ECDF4ABC967953C6711DD3F837F26EE472FEE02D4C8213DA68A4F)
 
 ## 等待系统参数值匹配
 
@@ -76,7 +76,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/p-GjuOZzTGGGaflxFTCT2g/zh-cn_image_0000002810524406.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F810B6AD3D02EA170C3572A95B14151EE0A892BDC71E32E4AFCD9C799039755)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/WIFDWVtMTB2cvF87YOiTzA/zh-cn_image_0000002812745558.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=45C08FE7F6415B39D104C56FABAF619B4CC6A53A84D6758CF7EA169BBF72B9D8)
 
 ## 保存persist(可持久化)参数
 
@@ -88,7 +88,7 @@ param是为开发人员提供用于操作系统参数的工具，该工具只支
 
   **示例**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/yJ-Pdl95QtqbIRt8ReLSeQ/zh-cn_image_0000002838484339.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A325E3D2C3B903F6F3D2A0CACF8F662542F6DF60CFD4076514ADBA328DFAED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ytKou_3lQkaJ-d3-PVybbQ/zh-cn_image_0000002840745401.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE09864757F20CA589CFC3404ED27518B8B6C5FD72E90A76A0C18E3BE9EB8B7)
 
 ## 系统参数错误码说明
 

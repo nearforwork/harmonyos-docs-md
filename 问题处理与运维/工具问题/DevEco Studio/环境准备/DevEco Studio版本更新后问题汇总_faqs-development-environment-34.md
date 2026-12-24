@@ -24,14 +24,14 @@ DevEco Studio不支持自更新，需要开发者前往[官网链接](https://de
 
   报错如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PCAcFJDoQuaO8F66DU9yNw/zh-cn_image_0000002658804377.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=701CE8913F04F44EAC11DFDE44A6825FAAA28BADAAB384563DC9E4E24A179DB3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PCAcFJDoQuaO8F66DU9yNw/zh-cn_image_0000002658804377.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B67DDF1EB20B4472431F14E4B761A5ACDD5794F11681D4AB93AD8C73D9E01A "点击放大")
 
   根据报错信息可知：问题原因是当前hvigor的开发态配置版本与IDE能支持的开发态配置版本不匹配。
 * **场景二：项目运行失败，报错"A page configured in 'test_pages.json' must have one and only one '@Entry' decorator"。**
 
   报错信息：A page configured in 'test_pages.json' must have one and only one '@Entry' decorator。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ouTQImwVRhWIrAvqeUunNw/zh-cn_image_0000002628565014.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85C54C0CC6609789EE5BEE93EF03F864B7742443A7014B27595B58F8127C6F5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ouTQImwVRhWIrAvqeUunNw/zh-cn_image_0000002628565014.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6081446229E303F586BD754150CCD72B4F0A8DA458086027F0829BB82237F79 "点击放大")
 
   根据报错信息可知：问题原因是配置在test_pages.json里的页面必须有且只能有一个'@Entry'装饰器。
 * **场景三：执行测试任务失败。**

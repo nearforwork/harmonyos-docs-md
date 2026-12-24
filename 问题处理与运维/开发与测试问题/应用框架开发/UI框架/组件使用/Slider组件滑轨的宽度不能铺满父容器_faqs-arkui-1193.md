@@ -4,11 +4,11 @@
 
 如图所示，当Slider组件的style属性设置为SliderStyle.OutSet时，随着滑块大小的增加，Slider组件中滑轨的宽度会相应减少，从而无法填满其父容器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/31OzAw7ZSKyMteuE-znsDg/zh-cn_image_0000002628592974.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7167B26B7115E1D83617C4E6DD5DBD8AC2EDBDEBFFA5DF5E6CB7F2D958C8BFE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/31OzAw7ZSKyMteuE-znsDg/zh-cn_image_0000002628592974.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=C65A8765047F214D417F02CD0D94F1E1722911A7CC19FA84984764CF9351BD2A "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/u6kJ6PTnTRqRypZq4Y6QOQ/zh-cn_image_0000002658832229.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C031A033FB76EA45A571A8FB1AE16930B01B8CF6AD62C05E57977AD5DFA5817 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/u6kJ6PTnTRqRypZq4Y6QOQ/zh-cn_image_0000002658832229.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAB1E9CBC45230F3E5FCF6EA0E43D489CA2C66614BAA5070A78AEE485E64C234 "点击放大")
 
 ## 背景知识
 

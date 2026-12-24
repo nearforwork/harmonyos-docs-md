@@ -146,7 +146,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/odUG3zs6TVGef_JTFfq5iA/zh-cn_image_0000002810526394.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7865F44628F90A2B34F022AB4A30D8C960F8490A86AF31B7301CA5D9F48A1525)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/R4I_u0ACRhu2jwR5KuItNA/zh-cn_image_0000002812747562.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D8FBBA91A7594DE85034522A09132D468783811DE042758811C1DA7FA7729F)
 
 ## 自定义组件数据
 

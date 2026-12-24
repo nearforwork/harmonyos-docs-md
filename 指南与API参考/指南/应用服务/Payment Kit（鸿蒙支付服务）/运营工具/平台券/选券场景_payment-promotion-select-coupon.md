@@ -12,7 +12,7 @@
 
 选券场景效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/LJOY7U0SQBaitX7P81e2xg/zh-cn_image_0000002810525086.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B744FAD70FD05CF79BC7484B4A7CA930DEAA00C67A19ED3451583D8F747FBA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/bq8KgSDOTN2l-H6b9B1pKA/zh-cn_image_0000002812746240.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B047F584A800E0D17C14B417621101E288D1476E263B5A48ECA7DC7BD0B8C14)
 
 ## 接入流程
 
@@ -25,7 +25,7 @@
 
 关于选券场景的业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ODiIve55SwSU-zT7LYwWTg/zh-cn_image_0000002838485019.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AED0F13BA0A5C8D782C6BDCB62DA53BB8ED8E4612583695850EB7DB773FDFF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/CrR08134R0SGRD9W8nE1Xw/zh-cn_image_0000002840746083.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADB71FE0B84B72EDC83D3D7D61BC748AE608EBEF0D16426BE960AD8779E3A207)
 
 1. 用户选好商品后进入商家服务结算页。
 

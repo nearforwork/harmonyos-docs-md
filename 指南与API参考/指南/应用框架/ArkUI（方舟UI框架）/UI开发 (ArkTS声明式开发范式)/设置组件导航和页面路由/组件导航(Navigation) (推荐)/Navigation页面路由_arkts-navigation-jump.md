@@ -182,7 +182,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](https://developer.hu
    ```TypeScript
    let DOMAIN = 0x0000;
    this.pageInfo.pushPathByName('temp4-pageTwo', 'temp4-pageTwo Param', (popInfo) => {
-     hilog.info(DOMAIN, 'testTag', 'Pop page name is: ', popInfo.info.name, 'result: ',
+     hilog.info(DOMAIN, 'testTag', 'Pop page name is: %{public}s %{public}s %{public}s', popInfo.info.name, 'result: ',
        JSON.stringify(popInfo.result));
      // ...
    });
@@ -194,7 +194,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](https://developer.hu
    const DOMAIN = 0x0000;
    this.pageStack.pushDestination({
      name: 'pageTwo', param: 'PageTwo Param'}).catch((error: BusinessError) => {
-     hilog.error(DOMAIN, 'testTag', '[pushDestination]failed', 'error code = ', error.code,
+     hilog.error(DOMAIN, 'testTag', '[pushDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
        'error.message = ', error.message);
    }).then(() => {
      hilog.info(DOMAIN, 'testTag', '[pushDestination]success.');
@@ -204,7 +204,7 @@ NavPathStack可以通过Push相关的接口（如[pushPath](https://developer.hu
    ```TypeScript
    const DOMAIN = 0x0000;
    this.pageStack.pushDestinationByName('pageTwo', 'PageTwo Param').catch((error: BusinessError) => {
-     hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed', 'error code = ', error.code,
+     hilog.error(DOMAIN, 'testTag', '[pushDestinationByName]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
        'error.message = ', error.message);
    }).then(() => {
      hilog.info(DOMAIN, 'testTag', '[pushDestinationByName]success.');
@@ -250,7 +250,7 @@ const DOMAIN = 0x0000;
 // 带错误码的替换，跳转结束会触发异步回调，返回错误码信息
 this.pageStack.replaceDestination({ name: 'pageTwo', param: 'PageTwo Param' })
   .catch((error: BusinessError) => {
-    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed', 'error code = ', error.code,
+    hilog.error(DOMAIN, 'testTag', '[replaceDestination]failed %{public}s %{public}s %{public}s %{public}s', 'error code = ', error.code,
       'error.message = ', error.message);
   }).then(() => {
   hilog.info(DOMAIN, 'testTag', '[replaceDestination]success.');
@@ -704,5 +704,5 @@ export struct PageTwo {
 
 2. 工程配置文件[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置{"routerMap": "$profile:router_map"}。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-exjFmtHTf-fyGGyaK-0Lg/zh-cn_image_0000002810363324.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=41A43BAB01E8DC1E5C469EB8CCC9EEBFF49D42289877ED1F29A0BC87AB88F29F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/9gBUynW3Q16ZHunROWGnBg/zh-cn_image_0000002840624323.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7735C7C2A109E499D9A7A5943B6D5044AF1769DE22B8DB1ACBCB2E8282C084D6)
 

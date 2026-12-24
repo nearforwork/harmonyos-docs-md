@@ -47,7 +47,7 @@ iap支付出现错误码1001860003无效的商品信息提示，如何解决？
 1. 排查确认应用的client_id和app_id是否正确配置，可参考官网链接：[配置应用身份信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-config-app-identity-info#配置应用身份信息-1);
 2. 传入的商品ID或者商品类型是否正确，请登录[应用市场](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，在"我的应用>运营>商品管理>商品列表"检查对应商品是否存在其他的必填信息未填写，或者商品类型有误，并确认已经提交审核的商品是否审核通过。如未审核通过，可使用沙盒账号来测试(参见[沙盒测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-sandbox))；
 3. 排查是否使用手动签名，并配置公钥指纹，详情参考官方文档：[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#条件必选添加公钥指纹)；
-4. 应用内购买服务开关是否开通，可参考官方文档：[打开应用内购买服务(HarmonyOS 5) API开关](https://developer.huawei.com/consumer/cn/doc/app/switch-0000001958955097)；Q：调用iap.finishPurchase报错误码1001860052如何解决？A：由于未拥有该商品，发货失败。处理办法请参考[1001860052](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-iap#section1001860052-由于未支付该商品发货失败)。
+4. 应用内购买服务开关是否开通，可参考官方文档：[打开应用内购买服务(HarmonyOS 5) API开关](https://developer.huawei.com/consumer/cn/doc/app/switch-0000001958955097)；
 
 ## 调用iap接口报1001860001内部错误
 

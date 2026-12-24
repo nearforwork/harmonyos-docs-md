@@ -65,5 +65,5 @@ HTML示例代码如下：
 
 打印结果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lE0SjmieQmW3k_QRhp1zjw/zh-cn_image_0000002659138435.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C80C64F4407CD537DE82352438EC3D2473788C1DBF86D6C15BCF9D2542C8BC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/lE0SjmieQmW3k_QRhp1zjw/zh-cn_image_0000002659138435.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4E8B3FEA6D1BD4DC5B8AE12C4ACF3CDAA82344EF665446E71E4E8A3CE05D64 "点击放大")
 

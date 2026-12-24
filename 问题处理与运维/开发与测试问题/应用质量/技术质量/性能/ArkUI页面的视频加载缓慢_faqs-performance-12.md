@@ -28,16 +28,16 @@
 
 以某应用视频加载时间长问题为例，定位过程如下：
 
-1. 使用ArkUI Inspector抓取应用页面布局，得知应用使用Video组件进行视频播放。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/gNGW5PaST2WA9TbeEYcu6g/zh-cn_image_0000002628395104.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1996AB3243D0071BF9F1381AB9F89B94EF9D738536E50A3B9E42F615A2FC96 "点击放大")
+1. 使用ArkUI Inspector抓取应用页面布局，得知应用使用Video组件进行视频播放。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/gNGW5PaST2WA9TbeEYcu6g/zh-cn_image_0000002628395104.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBCB36DD0B7A4FD094ECF0396F5F4EAD440D2CF3408FFC323D66366ED823572C "点击放大")
 
 2. 使用Profiler Frame抓取视频加载播放过程的应用Trace信息，然后搜索应用收到手指离开屏幕的事件、Video组件创建、播放器准备、播放器播放相关Trace点。
-   * 应用收到手指离开屏幕： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-Ox8VwKoT8GOpTKRyOXG-w/zh-cn_image_0000002658914323.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D76B906B883183C7E4B4D64F071A9A70125349E25F2B94915E31EF0D650A4B "点击放大")
+   * 应用收到手指离开屏幕： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/-Ox8VwKoT8GOpTKRyOXG-w/zh-cn_image_0000002658914323.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A8161D18C2B334A14F12021A6228620F2F1DC0BAF6092BE35DB59B46AB08AF "点击放大")
 
-   * Video组件创建： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dZB7usFhRSmAmlQ95sm0-A/zh-cn_image_0000002658794371.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=41848ACAA3C42524002F0B92FAE2046D48982D8906A7D8B70FE4AF6A462A72ED "点击放大")
+   * Video组件创建： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/dZB7usFhRSmAmlQ95sm0-A/zh-cn_image_0000002658794371.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=778753FE12C4BCF37C1DA38B6FBC43D294792F827698D92B65F1DDB009AB4958 "点击放大")
 
-   * 播放器准备： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9EIduKE0Qf-qka3b2c4RQg/zh-cn_image_0000002628555006.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50210FECEFB7BB696E57A3FA27C02F0A8D64BEA43064D45C89C733FF8699699 "点击放大")
+   * 播放器准备： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/9EIduKE0Qf-qka3b2c4RQg/zh-cn_image_0000002628555006.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCC4A9FB397B3E420489324CB70197D4D5684A02636E5EA7EE384C8FD5F5E38 "点击放大")
 
-   * 播放器播放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vEsktDiFSUGyHQmSSXuZFg/zh-cn_image_0000002628395106.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=34BA6C062261CB882AFFF83D4F2D50B632BDA9C625E2E81ED3824C6DCA71D140 "点击放大")
+   * 播放器播放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vEsktDiFSUGyHQmSSXuZFg/zh-cn_image_0000002628395106.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B8C831EA95CE8C0DF9D69DBAF20C788160507D9EC9561C44B8B8520AC3AA60F "点击放大")
 
 
 3. 计算上述Trace关键字之间的时间，分析其中耗时最多的部分，具体情况如下：
@@ -47,15 +47,15 @@
      |:---------------------|:--------------|:------|:------|
      |10s|41ms|314ms|25ms|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4L_FIh2OQji8GsSF6Bu43w/zh-cn_image_0000002658914325.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D63E4CCC59C3C1F570BB68876C0F188CEAB7495D16D8886AE4272D6037832BD "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4L_FIh2OQji8GsSF6Bu43w/zh-cn_image_0000002658914325.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0F2C5D638F2F9ACC650EC41AD1BE496E172C23F95FE4DD6988726486CCDA71 "点击放大")
 
      查看上图中应用收到手指离开屏幕事件到Video组件创建阶段，应用主线程并无长时间Running的情况，在Video组件创建前可以看到状态变量有刷新，怀疑应用刷新该状态变量后会触发Video组件创建，而状态变量刷新可能与http请求有关。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/OgnjjrwhT9OYpZ88nzpQ1w/zh-cn_image_0000002658794373.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0880BACFFDE805A86C33F5182E44EF19E5AD747CABDCEDA543F88597EC9B31FE "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/OgnjjrwhT9OYpZ88nzpQ1w/zh-cn_image_0000002658794373.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E30EDEB9C73595B4A7527B4F6D09A738B0959994D87B6CA08BAB2EE0EEAB59 "点击放大")
 
      排查应用H:HttpRequest泳道信息发现应用有进行http请求，耗时接近10s，由此可知应用在加载视频前会进行http请求，从服务器获取数据后刷新组件的状态变量，创建Video组件开始播放视频。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/d9vs7lDQQRKufPc466wO7A/zh-cn_image_0000002628555008.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=05DC35CDEE7D9F947CDA1E8DA75D5FEEAFEA6A5C8AC0BCBF14644A57A09C12CA "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/d9vs7lDQQRKufPc466wO7A/zh-cn_image_0000002628555008.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DDD3D4F9AB107AF329DDD48C2EF7A702AFDBD511A166D1DDB1089DCCC267E2 "点击放大")
 
      搜索应用包名/NETSTACK日志关键字，查看http请求时的相关耗时参数，发现此处http请求耗时集中在firstRecv部分，应用服务器响应应用请求时，处理耗时较多。
 
@@ -69,7 +69,7 @@
      |:---------------------|:--------------|:------|:------|
      |394ms|18.1ms|12.4s|44.4ms|
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Zal5EhUSTqqr739ZUaX7TA/zh-cn_image_0000002628395108.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=10920A7A7609F640DF7BD8D66312B63B2082DFB80D95F987D74872346E258EF6 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Zal5EhUSTqqr739ZUaX7TA/zh-cn_image_0000002628395108.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF14B58382A5D7DA5990B7EF7B5A29392D1F669B23B9CB96D1BEA8805C05D6DF "点击放大")
 
      在日志中搜索BUFFERING_START PAUSE|BUFFERING_END PLAYING|HTTP Buffer is enough|bitrate =找到视频缓冲的起始点、结束点、起播水线、数据下载速度和视频码率，如下图中看到视频缓冲的时间为11.415s（BUFFERING_START PAUSE和BUFFERING_END PLAYING时间间隔），起播水线为5773077字节，下载速度为4209738bit/s，视频码率为9236923bps。
 

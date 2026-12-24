@@ -31,7 +31,7 @@ svg{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/9W3la49CSu-Vh6nxZsvmqQ/zh-cn_image_0000002838483841.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F825FD191E8E90415D10AFDBEDBD1F62A445BBCEB1756FE87738B47D2790F2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5TE47zc1S2yj1zR1_e59SQ/zh-cn_image_0000002840744903.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E3187B947B23CB96F87DEA3EF1F400D0239BF4E2C08C4F6E1681B7D91770B3B)
 
 ## 设置属性
 
@@ -65,7 +65,7 @@ svg{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/4mY_WHckT4KANeRmwIgVCw/zh-cn_image_0000002810363914.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=972CD7DD6521FDCCB6BE3C352BFFEAB172B6946C294500939800E7F82748F8CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/sui-Gk5XTVSMLpyA_B87Yg/zh-cn_image_0000002840624911.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=628BFEE805F5EFFF0BBACC4CA055368486FA4DD15405E4F2510D5EA1C764BD4A)
 > 说明
 >
 > * x和y设置的是当前svg的x轴和y轴坐标，如果当前svg为根节点，x轴和y轴属性无效。

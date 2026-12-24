@@ -2,7 +2,7 @@
 
 NDK通过CMake和Ninja编译应用的C/C++代码，编译过程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ULgl7l4pSs-q5RaGhJyGRQ/zh-cn_image_0000002810365366.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=10CF0BAEC7DA12A8046FAA31D366CCD0D67DF6F381C092443063B70B6D97C8DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/S19yNuCIQ5m7F4Oh8wY_9g/zh-cn_image_0000002840626367.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06E03AD009C3B2FD26863FFD23CF02A5CC46C5EAE2E0D8886366FCF9A603C56)
 
 核心编译过程如下：
 

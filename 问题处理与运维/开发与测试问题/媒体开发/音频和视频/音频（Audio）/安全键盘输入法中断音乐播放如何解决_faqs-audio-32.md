@@ -12,7 +12,7 @@
 
 ## 问题定位
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/cgmCbnktSfOhMxvLVEmTmQ/zh-cn_image_0000002639837502.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D266AB58CBA6C1D47ECA3F2484F2F0C63C0433DE700577C0DA6417AC8DE94C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/cgmCbnktSfOhMxvLVEmTmQ/zh-cn_image_0000002639837502.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8ED058E07CC0CF96D28A66873CE6EDE2CCF48DA4F0DFFFED8166DFA8633C359 "点击放大")
 
 打开被中断的音乐播放器，可以看到提示"允许同时播放提示"，音频焦点被抢占。安全键盘启用时（如银行/支付场景），系统会强制获取音频焦点，导致音乐被暂停。
 

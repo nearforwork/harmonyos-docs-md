@@ -30,7 +30,7 @@
 
 **图1** 默认启动页示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/sD-rH2iYTECvxrkPOs9ugA/zh-cn_image_0000002838523885.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=35909B81C2195587321F87C5DFB1B741E0D60531F2592379BD1665606EF6745F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/HwtQF_ZATfOUWQZ_VdUi2Q/zh-cn_image_0000002812585132.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E8A9829DB9E9A34278C8558946D349F75670A19FED3923A3CC0F703EFDEB13)
 
 开发者可以根据应用需要，配置使用自定义设计的图标资源和颜色资源。
 
@@ -70,7 +70,7 @@ startWindow字段提供了增强的启动页配置能力，可用于元素更复
 
 **图2** 增强启动页示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VEhORxmOST2pvqITJyfGVQ/zh-cn_image_0000002810523984.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C36171C79537A3E72F9B53FC259437653E3F039FF3D7EBD8FD3C71A363717B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/oDLakh81SmqzlsODLAlQ2Q/zh-cn_image_0000002812745134.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=139CE0613E030430FE439EC0CA34C39B114135E29C66D8EC18BA5D6583A81307)
 
 示例如下：
 

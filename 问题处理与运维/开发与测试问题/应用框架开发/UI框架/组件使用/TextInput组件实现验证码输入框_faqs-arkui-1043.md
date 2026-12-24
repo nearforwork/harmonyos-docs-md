@@ -6,7 +6,7 @@
 
 效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ffwYcCK4T26W2gaPy-C4Gw/zh-cn_image_0000002628565450.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=056BB1C241C0E3EEB06CE262D5BD89279452B656B0EB3ACF415B357966724A3B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ffwYcCK4T26W2gaPy-C4Gw/zh-cn_image_0000002628565450.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE045A37AB2357FBCCB2C0BC9B92179A908F827DE6DD9BA7AF5D293E3932A1C8 "点击放大")
 
 ## 背景知识
 

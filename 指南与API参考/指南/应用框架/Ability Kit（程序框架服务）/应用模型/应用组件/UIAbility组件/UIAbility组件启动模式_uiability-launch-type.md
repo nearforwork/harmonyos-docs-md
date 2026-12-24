@@ -20,7 +20,7 @@ singleton启动模式为单实例模式，也是默认情况下的启动模式�
 
 **图1** 单实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/1wDxHVgxS-CBNCu4L9gHnA/zh-cn_image_0000002810522946.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B976D8711066C3185F24524348BEF285AED3832B3C915E95440DD0DA344B499)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/4gARLtwGTQWRUVY04lGl1A/zh-cn_image_0000002812744104.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78D35F1B2DD9D6D1ED1F9123472B63A7A5CDDAD9507C4E581AB7622F7E5521B)
 > 说明
 >
 > 应用的UIAbility实例已创建，该UIAbility配置为单实例模式，再次调用[startAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startability)方法启动该UIAbility实例。由于启动的还是原来的UIAbility实例，并未重新创建一个新的UIAbility实例，此时只会进入该UIAbility的[onNewWant()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onnewwant)回调，不会进入其[onCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)和[onWindowStageCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onwindowstagecreate)生命周期回调。如果已经创建的实例仍在启动过程中，调用startAbility()方法启动该实例，将收到错误码16000082。
@@ -49,7 +49,7 @@ multiton启动模式为多实例模式，每次调用[startAbility()](https://de
 
 **图2** 多实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/4amq1Fi2Tnq_CQtUJP6fkw/zh-cn_image_0000002838482881.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=67084DDF146BF701DD1DA20ADF4B5161665B4A8DA5B38DCFC2F50C5B0DAF6E50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/xQbWRhckQ3ec2YmtOi5CMg/zh-cn_image_0000002840743947.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF9DF861B3DA83226661C228BE511039324AD30FEABA3E873B9C3BCE81667CB)
 
 multiton启动模式的开发使用，在[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中的launchType字段配置为multiton即可。
 
@@ -75,7 +75,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
 
 **图3** 指定实例启动模式原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/e30L4uQKT26jMFDCJFoi3A/zh-cn_image_0000002810362954.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=789D27E5CE60AF09D76F9E93563D2505A3042C381FFF65F87133974F1F897344)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ze2p_WhSS36tknlKW7nqVw/zh-cn_image_0000002840623953.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06468F4F9480A54443B0111FE1189CFFEA5AC2406580B347AA8A5015D07D96F)
 
 假设应用有两个[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)实例，即EntryAbility和SpecifiedAbility。EntryAbility以specified模式启动SpecifiedAbility。基本原理如下：
 
@@ -87,7 +87,7 @@ specified启动模式为指定实例模式，针对一些特殊场景使用（�
 
 **图4** 指定实例模式演示效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Nl9ZanVoR6eLDFHIBUaZDg/zh-cn_image_0000002838522853.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D586A6B5C219F98FCBE309911A1CC88C922D4C4328C7153DB41FB1B369CFB6D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/QVA87CwRRX2ofbLWx2Jnog/zh-cn_image_0000002812584104.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=A32E8C1160E85325A47EDFD6E4C837D54412A6704FB87AA0690E5723862E14F5)
 
 1. 在SpecifiedAbility中，需要将[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)的launchType字段配置为specified。
 

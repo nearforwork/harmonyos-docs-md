@@ -8,7 +8,7 @@
 
 同时，选择密码时也会将关联网站/应用的密码展示为推荐密码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/k6vDnGqmQuiY_7tnBapZYA/zh-cn_image_0000002838484141.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=26BEC6EEFB85F072ACF13EFF62FA37F067AFCEE6DA7ECF753686B725C8D1D9F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/yeMEz3AXROum3i3ShCvyaw/zh-cn_image_0000002840745203.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78EC3FDD3451C3D3C9E4C267CB196672210B36A9006EF4F17FFC08F18963AE0)
 
 ## 适用场景
 
@@ -16,7 +16,7 @@
 
 ## 接入方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/SeIETSO4RUa5hk7PHMRywQ/zh-cn_image_0000002810364214.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=8918872FA99E337E184CF7A1E1C0B34E11B3DF976611F997690F92BFF8621163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/Sf6XMi0NT_Ghz2aQICyFMw/zh-cn_image_0000002840625213.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=155B92806B0C64FAC8F36E1FB102D5603591A625F85050D34E91F9CC42A71673)
 
 应用及网页接入App Linking后绑定关联关系，密码保险箱将基于这个关系完成识别。
 

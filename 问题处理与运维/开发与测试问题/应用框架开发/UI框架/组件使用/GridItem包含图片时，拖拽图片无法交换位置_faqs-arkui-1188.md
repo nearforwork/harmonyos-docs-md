@@ -6,7 +6,7 @@ Grid拖拽场景中，如果GridItem中包含图片，则在拖拽图片时只�
 
 现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/u1thvR3hTtWTWQLxG7sHLA/zh-cn_image_0000002628592956.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A4533AA9AA4D730ACC0851156AC785C2417525CEA50C29E63598BB74E3C457)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/u1thvR3hTtWTWQLxG7sHLA/zh-cn_image_0000002628592956.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BCD746B143024B3531FAEB8C05DCFAC9940EA19B587A78B0C7812243D6CBCE)
 
 ## 背景知识
 
@@ -103,5 +103,5 @@ struct Second {
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EatSkm6fSYK4tLvcr-yksA/zh-cn_image_0000002658832209.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA3D94973A429B680FECB4667FD163791557CE4F98FC723CE8CE85ED3C753C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EatSkm6fSYK4tLvcr-yksA/zh-cn_image_0000002658832209.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=F202B3AFDBD63767D472A8E8352ADBA3C3CDCEEB6D68258CE049F47DCE2B204C)
 

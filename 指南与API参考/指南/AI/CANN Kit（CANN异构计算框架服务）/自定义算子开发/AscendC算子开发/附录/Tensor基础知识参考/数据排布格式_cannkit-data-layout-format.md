@@ -18,7 +18,7 @@ Format为数据的物理排布格式，决定了如何解读数据的维度，�
 
 如下图所示，以一张格式为RGB的图片为例，NCHW中，C排列在外层，实际存储的是"RRRRRRGGGGGGBBBBBB"，即同一通道的所有像素值顺序存储在一起；而NHWC中C排列在最内层，实际存储的则是"RGBRGBRGBRGBRGBRGB"，即多个通道的同一位置的像素值顺序存储在一起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/gRzDtuPUQYqxJ8GnV2dmow/zh-cn_image_0000002810525280.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6E871414F30791555C69897C1A423530667ADE5E1F2D752A473D4C5168CDA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/E-JY2q5VT96mD2sANqy2Dw/zh-cn_image_0000002812746436.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0C0C0971B1CA3B576CF9D8EC718A858A50D8AA2EFF505B0B98CFD5BB743CF7)
 
 尽管存储的数据相同，但不同的存储顺序会导致数据的访问特性不一致，因此即便进行同样的运算，相应的计算性能也会不同。
 
@@ -30,7 +30,7 @@ C1=(C+C0-1)/C0。如果结果不整除，向上取整。
 
 NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变成C1份NHWC0/NC0HW，再将C1份NHWC0/NC0HW在内存中连续排列成NC1HWC0，其格式转换示意图如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/HYsME0HWQkGKbLOODfqeTg/zh-cn_image_0000002838485213.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA21A16E43E1FC0C7C785F50F2E0C7387ED421F121E07458A2CD8AAE4CA0B8AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/i4ukAmnOQVSFYGb3-OIPPw/zh-cn_image_0000002840746277.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC10F46F06FF20DA95A63CE5F6413FF3129A3279794618ABD0B26333E3B8FFA)
 
 * NHWC -> NC1HWC0的转换公式如下。
 
@@ -48,7 +48,7 @@ NHWC/NCHW -> NC1HWC0的转换过程为：将数据在C维度进行分割，变�
 
 FRACTAL_NZ是分形格式，如Feature Map的数据存储，在cube单元计算时，输出矩阵的数据格式为NW1H1H0W0。整个矩阵被分为（H1*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0*W0）个元素，按照row major排布，形状如z字形。考虑到数据排布格式，将NW1H1H0W0数据格式称为Nz（大N小z）格式。其中，H0，W0表示一个分形的大小，示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/haD1pVTrT3yHMctITcAoNg/zh-cn_image_0000002810365286.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5A4EFD90D70543F18474B621EEE4F49C20269AF3BF86BC7E8F70077F9250FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/o1WroZRCRYatdJd3umomsA/zh-cn_image_0000002840626287.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=A36A26BF4A2E7247A7925F9C51D52D7146A9B18231AF4EF6A65DA01179CED891)
 
 ND --> FRACTAL_NZ的变换过程为：
 
@@ -62,7 +62,7 @@ FRACTAL_Z是用于定义卷积权重的数据格式，由FT Matrix（FT：Filter
 
 数据有两层Tiling，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/cQQOu3fPTkmyIWn-aEPniw/zh-cn_image_0000002838525185.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B836E1BD6D1DAE1B2F5745377B2DB9444FD5ED8EFAB808E3825A7F0B5D5EB52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HsQ6qFMoRt2UO4DJ_IfuSQ/zh-cn_image_0000002812586432.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EC6858FB7187ACF1ECFCDC36DDC0EDE5D37DD56CDB5F9B1158AB2B66C1D1EB)
 
 第一层与Cube的Size相关，数据按照列的方向连续（小n）；第二层与矩阵的Size相关，数据按照行的方向连续（大Z）。
 

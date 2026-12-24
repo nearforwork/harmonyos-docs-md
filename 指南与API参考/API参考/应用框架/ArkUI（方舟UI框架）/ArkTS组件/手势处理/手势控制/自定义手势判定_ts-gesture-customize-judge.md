@@ -137,7 +137,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/9R_C64iNTpq8MDj34pgW4w/zh-cn_image_0000002810365672.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF843C983027270CFAE85F2A7C3A840C72E484FDEFCACC56B0AAE05304AE69E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/ekOOVtHnTYCQGHWACGTrRA/zh-cn_image_0000002840626679.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9F698D74E385EE4F0F6C7567F942960DD87F1A8C51ACCCAEC0752A155A4972)
 
 ### 示例2（自定义区域手势判定）
 
@@ -217,7 +217,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/kJxyQCFTRci8dA7SfKwXVA/zh-cn_image_0000002838525571.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB325F7576FECC7423E05DF18DD72D9BF190FFBC16DA138D38E6E715F64B2DF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7oNsrwOeT7KsL7yZn8MjnQ/zh-cn_image_0000002812586822.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68BDDE63E1492FA41571826B77B4CF47AA8A6431E7047B082836A670D2772EC)
 
 ### 示例3（实时监测参与手势的有效触点的数量及其简要信息）
 
@@ -307,5 +307,5 @@ struct GestureDetectorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/jotnGdlcQAS7gqapzkFbXw/zh-cn_image_0000002810525668.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B390D94573AE810BAB72F38679B07D42AC8B912C5416D219900A18A4D01F02F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/hnQ-Qh_NTb2LKjr_2864Zw/zh-cn_image_0000002812746828.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=D813AF6A2644F1D3604EF3C72C878F218B0D0816706E11D647A957C2C3BB466D)
 

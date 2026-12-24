@@ -51,7 +51,7 @@
 * **[UserAuthInstance](#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/AxOo0HtzRC64IgQjvML4Kw/zh-cn_image_0000002838526577.png?HW-CC-KV=V1&HW-CC-Date=20261217T121237Z&HW-CC-Expire=31536000000&HW-CC-Sign=496FC4F74269D514DCE5FF711EC101841831D3BE614B6E036F9F0749D28B86A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/bIv-KdMqT3iCZKVQ6_48CA/zh-cn_image_0000002812587838.png?HW-CC-KV=V1&HW-CC-Date=20261221T083230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A94AFC0DFEEDC0D7332D96CDD5AD074A2C4ACB861CD980AC91EF92F30291DE)
 
 ## API组合使用关系说明
 

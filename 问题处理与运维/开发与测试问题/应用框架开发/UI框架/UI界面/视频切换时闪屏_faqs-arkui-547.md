@@ -4,7 +4,7 @@
 
 视频切换后，视频页面会短暂黑屏，之后才播放视频。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/dnW69PxZR_eJQW655uqySQ/zh-cn_image_0000002628551522.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD53DF92B7BB83616BE4769E557FA54FE8F279E9781EAECEA7DAF11985515C9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/dnW69PxZR_eJQW655uqySQ/zh-cn_image_0000002628551522.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AE023C02524C8EB3A30BC82051886B9907E9B7F5BA7C4538FD45E129AC46C52 "点击放大")
 
 ## 背景知识
 
@@ -15,7 +15,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该问题组件为Stack组件下的Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8LdCX8-nRK-J1QsRJA1MDg/zh-cn_image_0000002628391626.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B89FE7332208A80CDA843DA61BA295CAF202AB04A34A3A4B768C2506448BCB "点击放大")
+1. 使用DevEco Testing查看问题组件，该问题组件为Stack组件下的Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/8LdCX8-nRK-J1QsRJA1MDg/zh-cn_image_0000002628391626.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04F9CB2D0C662331EAD9592F19677834C1233F7B4EA8F6375C891C7450C9BB4 "点击放大")
 
 2. 通过该Video组件查看该页面的设置，该页面还设置了Image组件，视频切换时使用预览图片进行展示，切换完成后视频加载完成前不显示该预览图片，视频页面无内容，出现短暂黑屏。
 

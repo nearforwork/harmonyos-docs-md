@@ -6,7 +6,7 @@
 
 您可以将已停用的用户进行重新启用，用户便可重新登录应用。
 
-1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在状态为"已停用"的用户的"操作"列点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8u9T9S_5SlWSTt0QRxpucg/zh-cn_image_0000002748530043.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCE84B1611B4FCF67BDFC6891A260096E5E8C64E5FDFEADE392E200EF715274)
+1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在状态为"已停用"的用户的"操作"列点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/8u9T9S_5SlWSTt0QRxpucg/zh-cn_image_0000002748530043.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DC537EEB69199FF37114E37A6E1D1EA8FD0D4C83FA415437E0A145154C34C1)
 
 2. 在系统弹出的对话框中点击"确定"，用户状态变更为"正常"。
 
@@ -19,7 +19,7 @@
 >
 > 如果用户使用"手机号码"认证方式登录时被锁定，该用户的其他认证方式（如邮箱账号）依然可以正常登录。
 
-1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在状态为"已锁定"的用户的"操作"列点击"解锁"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/z5qNp7MmRgq_wywwLeb9jw/zh-cn_image_0000002748610123.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F457EC4A58DB1EA42FC60315A35B9906EB0ABB8FE33FF30F30037E11565C9310)
+1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在状态为"已锁定"的用户的"操作"列点击"解锁"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/z5qNp7MmRgq_wywwLeb9jw/zh-cn_image_0000002748610123.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5184B2EDBC0B085A916B59290E2DE5C07306157DCFAE7452AB229CA1CB8BF2B8)
 
 2. 在系统弹出的对话框中点击"确定"，用户即可解锁，状态变更为"正常"。
 
@@ -27,7 +27,7 @@
 
 您可以将暂时不需要登录的用户进行停用，停用后，用户需要重新启用后才可以登录应用。
 
-1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在需要停用用户的"操作"列点击"停用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Yf0bNNFbTSK-HJVIDDjWPQ/zh-cn_image_0000002719090136.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=42456946D5A9ED0628B1BEA2E32538F4BA6913BAA5745F400928113E08A6E10A)
+1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在需要停用用户的"操作"列点击"停用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Yf0bNNFbTSK-HJVIDDjWPQ/zh-cn_image_0000002719090136.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=38E1C91A30A34E4D45183E38EBEEFFDB4A6488C778DC2D00B542190DB53BC22D)
 
 2. 在系统弹出的对话框中点击"确定"，用户状态变更为"已停用"。
 
@@ -35,7 +35,7 @@
 
 如果用户不需要继续使用您的应用，您可以在此将用户删除，删除后若想再次登录，需要重新认证登录。
 
-1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在需要删除用户的"操作"列点击"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/JSYXKzimSZqtFh5N8lNPzg/zh-cn_image_0000002748610121.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=935143F8D4A3739C3D81837A367F19F241882392BA63FF2ACA751F81BC6E1FCB)
+1. 在认证服务页面，点击"用户"页签，在搜索框中输入UID、手机号码、邮箱地址、三方ID或自有账号ID查询用户，在需要删除用户的"操作"列点击"删除"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/JSYXKzimSZqtFh5N8lNPzg/zh-cn_image_0000002748610121.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CB1F3C98D966D2AC2F400803937F4F40EFA5C3B5E023D30A9888F96D5A815A)
 
 2. 在系统弹出的对话框中点击"确定"，用户从列表中删除。
 

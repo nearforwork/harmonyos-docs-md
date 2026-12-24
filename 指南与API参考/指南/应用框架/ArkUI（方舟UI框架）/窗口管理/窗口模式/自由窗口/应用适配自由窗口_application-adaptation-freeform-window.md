@@ -326,7 +326,7 @@
 
 示意图中，windowRect为窗口尺寸，类型为[Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#rect7)；drawableRect为可绘制区域尺寸，类型为[Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#rect7)；decorHeight为标题栏高度，类型为number，单位为vp；density为本窗口所处屏幕的系统显示大小缩放系数，类型为number；w为窗口宽度，类型为number，单位为px；h为窗口高度，类型为number，单位为px。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/l7qlf5X5RLGxWfPu6-204g/zh-cn_image_0000002838523873.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A04121F1BC9E85E5FEDF82F1B61973CFA0040CBC2ADEAE1D7F38436581D80B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_MsADtUpSB2byyKXj3Nlng/zh-cn_image_0000002812585120.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A93CB9E038C978CE29D72806F5896AD5B3A795967DE983BA9CE3240D7C18F747)
 
 典型场景及对应方案如下：
 
@@ -344,7 +344,7 @@
 
 如果应用希望在窗口内有更大的可绘制区域，可以通过隐藏标题栏，并适配窗口三键的位置和尺寸。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/dgE1OvuCQ12BKopE5vix8A/zh-cn_image_0000002810523972.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=687D8DEF4AD60BE3636A9B1FC2C7AF82CC7F50DB87DAAB4795383DF6C2EBC3A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/BjMjF7KrSvGJstad9wGkCA/zh-cn_image_0000002812745122.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B99A5AE25B1831E84CF06276DAFABFAE971E5BF192EE19FDDE0E305F4D6835)
 
 典型场景及对应方案如下：
 
@@ -477,11 +477,11 @@
 
 下图表示不隐藏标题栏时，应用最顶部的布局区域（粉色区域）只能在标题栏之下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/tK6_o0RJSHG3IiaiezNypA/zh-cn_image_0000002838483905.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8A7E6AC23B4D9A5DCD721B458B891E0A97B45F1A25EC530A8010F85AB39BF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/JBD_BT9VQOKAja0YVEI9jg/zh-cn_image_0000002840744967.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BEB16EA09BBBE01A749A544B0D834BB304426B948074D30264C223B906363FE)
 
 下图表示隐藏标题栏时，避让窗口三键后，应用最顶部可用于布局的区域（粉色区域）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ljyP0OokQReQAaDJcQIbqA/zh-cn_image_0000002810363978.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F09D517A0E96F502900A281E8FD65B57A71A211C6895D3AD095ED3EB12D337)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/jdp-gRGATFG6c3GUehLscw/zh-cn_image_0000002840624975.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=28E0CB52D217781D3ABBE2713F899082FE483355EA095DD75A7974BD3DF6F4C3)
 
 ## 自由窗口状态下窗口进入全屏显示
 

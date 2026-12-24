@@ -544,7 +544,7 @@ CBRHQ码控模式示例如下：
 
 根据视频高度计算最大视频宽度的公式如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/DyQzh4D7Siq6OfJyTnOFPw/zh-cn_image_0000002838524335.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=105DAEAC334852114E54A6B8C8A941AB04EF9C1C539D4D42277332D640EDA488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/c9ClEPDtRJuY0zPLIsoiTw/zh-cn_image_0000002812585582.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9584E755AE8E1632A22FD3795F340189AA8D04F679F26DA0505451BE8C6DB5A)
 
 MaxMBsPerFrameLevelLimits表示协议限定的编解码器最大每帧宏块数，MaxMBsPerFrameSubmit表示编解码器上报的最大每帧宏块数，实际生效的每帧最大宏块数（MaxMBsPerFrame）取这两者的最小值。在此基础上，结合给定的视频高度（height）以及单个宏块的宽和高（MBWidth和MBHeight，通常为16），即可推算得出该高度下所支持的最大视频宽度（maxWidth）。
 
@@ -646,7 +646,7 @@ MaxMBsPerFrameLevelLimits表示协议限定的编解码器最大每帧宏块数�
 
 根据视频的宽度和高度，计算最大帧率的公式如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bVyzhh0rQQWSblf3B9rxUA/zh-cn_image_0000002810524434.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9CA84C2172BCC8B692CAB8087F7F254AC7CDEDE49133BEDEB08A2600874010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/VZhaheEHR2CN9sB6HnQZIA/zh-cn_image_0000002812745586.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A415A3BED5DE8A021014FAE17994D94C4FF0703AB491C29A815805505AC505)
 
 MaxMBsPerSecondLevelLimits表示协议限定的编解码器最大每秒宏块数，MaxMBsPerSecondSubmit表示编解码器上报的最大每秒宏块数，实际能力取这两者的最小值。
 

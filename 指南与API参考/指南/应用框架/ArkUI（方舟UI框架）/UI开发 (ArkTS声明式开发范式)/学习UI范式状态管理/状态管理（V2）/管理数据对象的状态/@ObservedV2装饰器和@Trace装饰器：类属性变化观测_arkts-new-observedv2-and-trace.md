@@ -70,7 +70,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/D7vkmgoeRv6RPXLVhicMhw/zh-cn_image_0000002838523091.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E194C243B626D1283B74850333930F8457C41C304233CBAA7B129DD1ABED972)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/0vi_24Z5T6eGLUSIWwluMw/zh-cn_image_0000002812584342.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F2AFE10DF326814885F9E0B8F5CDF8D1A2E0857529A7003FCFA61B574E1BE7)
 
 在上述代码中，点击Text组件增加age的值时，不会触发UI刷新。原因在于现有的状态管理框架无法观测到嵌套类中属性age的值变化。V1版本的解决方案是使用[@ObjectLink装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink)与自定义组件来实现观测。
 
@@ -131,7 +131,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/lGPDjUo2QOWd3dZPhwJD2Q/zh-cn_image_0000002810523186.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=44ACCD24AA8C7948262B9C6FC99CF7B55628E692EDA0E9EB3BC8AA2B10FD6F59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/_3hj2fpVRSOWR9bc7Slh_w/zh-cn_image_0000002812744344.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91FC2CE98632F3BBD547F2AFE7409466AB2B34E031DB0317587931BA329789C)
 
 通过这种方式虽然能够实现对嵌套类中属性变化的观测，但是当嵌套层级较深时，代码将会变得十分复杂，易用性差。因此推出类装饰器@ObservedV2与成员变量装饰器@Trace，增强对嵌套类中属性变化的观测能力。
 
@@ -183,7 +183,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/6K4-aITBTGS3JDeY23Ea3Q/zh-cn_image_0000002838483121.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D2F17587CB9ABD81889B6F390CF991113C884F15936C8B82775CB6E542E741E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/QDd1lrkuQ7q2wdfWKtvzxQ/zh-cn_image_0000002840744187.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2E11F0E889FF908A6B73B47AE3FF80C8C69C29A9798A3BA5464A62D85688DD)
 
 * 在继承类中使用@Trace装饰的属性具有被观测变化的能力。
 
@@ -216,7 +216,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/Hf1iY0oaQ_6OQlrrgWMZ8Q/zh-cn_image_0000002810363194.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE08B7FEEDC89C8E52711B572D6918B4A7D2325E0B0E8234CAC0AC3F7225DEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/lj37t_1ETsqrzQt9vF4NLw/zh-cn_image_0000002840624195.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=30FABD0425AF17F3E17BB79EC027AEE8227E7B5DD885428612404182988B2195)
 
 * 类中使用@Trace装饰的静态属性具有被观测变化的能力。
 
@@ -244,7 +244,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/NZvh_9bVRnO4o_4BVp5QAQ/zh-cn_image_0000002838523093.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=828C998D71B3DC67386BF2AF0DB93139D8842C44AB139643D06344FC1814DD89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6rDltD9nStmKqMpbdhOVXQ/zh-cn_image_0000002812584344.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5FA7D1A86FB65A1A114BC41F894E589C12C93BBD946E12EA7C985AED83786FB)
 
 * @Trace装饰内置类型（Array、Map、Set、Date）时，可以观测各自API导致的变化：
 
@@ -295,7 +295,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/thTRXVTySBm89s33EZp2vQ/zh-cn_image_0000002810523188.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED832A8B60A080F4C2FC22B249B29AE2B50BCD89B9BBF4AAE85E4D3E17FD9162)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Tp7JCurUSyimDdBFswhp0w/zh-cn_image_0000002812744346.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0431DD3145C3C8C022E4D30F7EA3E5ADBB35433D82F5C7CAF56176886E351B2)
 
 * @ObservedV2仅能装饰class，无法装饰自定义组件。
 
@@ -393,7 +393,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uZo6p1TCRDGrHxepRRp0wA/zh-cn_image_0000002838483123.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=227C4C8C237DAA56CD8B229F278B8FD306D5488B6E41AD2F6C75B704B433CE63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/kG6qVvqRRKmynyVGF859oQ/zh-cn_image_0000002840744189.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADF8826A2CE6A6C0C9D6575ECFA1F42816E93550154068F73DDBD5D39A07939)
 
 * 继承自@ObservedV2的类无法和@State等V1的装饰器混用，运行时报错。
 
@@ -527,7 +527,7 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/798MSPRyQuq_l9O0NfloIQ/zh-cn_image_0000002810363196.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A4AECBF34B03C51E3B2E876D6530A715E7DB6D463350A888D3444D70EF12C2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/BsDEjf4GQpeo-Hb9L57kIA/zh-cn_image_0000002840624197.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89409F5855001A3EABDA85A7C036BD86848A154CE9456A9F04DA24153CB30C2)
 
 ### 继承类场景
 
@@ -535,7 +535,7 @@ struct Page {
 
 以下例子中，声明class GrandFather、Father、Uncle、Son、Cousin，继承关系如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/_KNk2pfZSLazTg6agCNFFA/zh-cn_image_0000002838523095.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=44ACFF75805FCEAAB951416EB5005A7FFA0889D0A717C81A3AFF08838652BF27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/2hp1V1xcS62sZerWj8ibZg/zh-cn_image_0000002812584346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B0883EDC27F537EB4F32F4615D5ED24F4FF7EA509FDD31B80B47FA250CC46A)
 
 创建类Son和类Cousin的实例，点击Button('change Son age')和Button('change Cousin age')可以触发UI的刷新。
 
@@ -623,7 +623,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/bTRwM2ylRdiI9Xkdo0cNwA/zh-cn_image_0000002810523190.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=112F276DD7652F3E112B7E285E90987C6E2F254A95DD15AD3572915E550A2618)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9TpJmaFXTbeMsSFUP-m05g/zh-cn_image_0000002812744348.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4B0FCE0A892D1EDBCCE67A49B454FC05E64D789B2B6D3E95841C873E2DC633)
 
 在继承场景中，不建议在子类中重复声明与父类同名的@Trace属性，否则可能导致非预期的依赖收集。详情请参考[延迟加载场景下父子类同名@Trace属性导致非预期的依赖收集](#延迟加载场景下父子类同名trace属性导致非预期的依赖收集)。
 
@@ -757,7 +757,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/k_b9iTvXQTSs14tqYpa0rA/zh-cn_image_0000002838483125.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CDBEC50B4B26223BC5B3A094F5C6FCCA00A1EAA4CD52095AA80333007BD3A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ksEa4vb6QfyWYKko3Nfc0w/zh-cn_image_0000002840744193.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF190B5B018E87DC7AD7F00F1318EE932CC91F49B59627B5E0CADCD7C86F120C)
 
 ### @Trace装饰对象数组
 
@@ -835,7 +835,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/gyvUyOI-RdCKddZMD9JL3A/zh-cn_image_0000002810363198.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=F37DD0A76C0CF135FDC0426225008EC6481EE18307A2E99724038195EF4B9330)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/gFtLR-37QPiYfFMDY52hCQ/zh-cn_image_0000002840624199.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDA92A586D60530A74D84AF5CB47E3FE1EB6AF188DD093504845E00AA2709DE)
 
 ### @Trace装饰Map类型
 
@@ -904,7 +904,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/SYDOrU9QTF2Mc-wkbSflXA/zh-cn_image_0000002838523097.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=458B57BFADE24CC72284EEC7AAD3732FA6B4EAF4E9479348264E29B7AACF2A0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HlaTcEzOSf6x1i50kimNGw/zh-cn_image_0000002812584348.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=759A455BD961589CAEF92A601E1A31DC1D4E47CB74F177A41D1798F586E7859A)
 
 ### @Trace装饰Set类型
 
@@ -964,7 +964,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/o5CPjFTJS6eV_cvdH_UsSw/zh-cn_image_0000002810523192.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C8FEDB7FBEE11476B5F85BD100D0F065F8BDE184C071ED6A4E62AB509F58443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Eln4dKRnQFa8SweXKPapbw/zh-cn_image_0000002812744350.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=79971BF4212030F644A473C60C2653CD80A02A7461264A991326D7DBABBFEAF2)
 
 ### @Trace装饰Date类型
 
@@ -1020,7 +1020,7 @@ struct DateSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/MabTt8jZSZGu9GwHmeIFiQ/zh-cn_image_0000002838483127.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B95FF8D75FC0EF8011C6E5244EC89900312EB99CF84B0B78D686C066C1FD47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Sizi-j7bRaiN9S5n4n7dhA/zh-cn_image_0000002840744195.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11D5B3423C844A86B4AD7040062D7B4E29AE24F765CD357D7AEE2F32E66117C)
 
 ## 常见问题
 
@@ -1220,7 +1220,7 @@ struct SerializationAndDeserialization {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2iB07pqUReSpmLTUloLh1Q/zh-cn_image_0000002810363200.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F5268AFAB959CF67A9FEABEECA2716498C0AE59827537BD23325AB6220AA1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/s_u5OEjaTcaFJYX4E-7vTA/zh-cn_image_0000002840624201.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F990690D4D83E6664CF7E6F19FF3C3D8A3C835DFE84412876BF7C712D8010763)
 
 ### router传递的@ObservedV2类型显示异常
 
@@ -1365,7 +1365,7 @@ struct Detail {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/a198E-PnTCGNt5mL56mOOQ/zh-cn_image_0000002838523099.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=883136FAFAF01E7212D3B42C637A6ADFD226001C29109F5BAE341CA1998B5182)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/LFQz3HM3S4SAPxAtpOX7Nw/zh-cn_image_0000002812584350.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E14A0E5CBC62D79BD0DB486939220F5C64D286D7E4745A6B442FCB24866EB1)
 
 ### 延迟加载场景下父子类同名@Trace属性导致非预期的依赖收集
 
@@ -1451,5 +1451,5 @@ export class Child extends Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/PjrDJFrYQiuDIvK8ntOdjA/zh-cn_image_0000002810523194.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BBEB113C04B16DE45C8636D75570A7DF9D3677B3DB7503E0BF1263631C9013F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VOPdxvo-QpmYg2VUnEevFQ/zh-cn_image_0000002812744352.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=55EDFA9AD6F7DC13BCB0B917FDF833FB89B594893083BF65F09A7B4F40F88AAD)
 

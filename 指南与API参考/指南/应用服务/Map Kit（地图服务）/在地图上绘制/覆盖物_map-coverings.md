@@ -6,7 +6,7 @@
 
 覆盖物是一种显示在地图表面的图像图层，它不会遮挡地图上的文字和图标标注，这种图层类型允许图片随地图操作自动调整位置和大小。通过[ImageOverlayParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-common#imageoverlayparams)类来设置，开发者可以通过[ImageOverlayParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-common#imageoverlayparams)类设置一张图片，该图片可随地图的平移、缩放、旋转等操作做相应的变换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/roMQD4rISI2mzIyuM_yFkA/zh-cn_image_0000002810525024.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC59A7B26F40716C7F9A6BCB64FC3714A70119D4D1286A6107CB479A89B2817 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TATZwsGvTAGt81Zwp8zAag/zh-cn_image_0000002812746178.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84EFCC3CCDFC9AF3C2290AE61DE6DCB960D4679D1529954E22A1D9D70BED6DB "单击放大")
 
 ## 接口说明
 

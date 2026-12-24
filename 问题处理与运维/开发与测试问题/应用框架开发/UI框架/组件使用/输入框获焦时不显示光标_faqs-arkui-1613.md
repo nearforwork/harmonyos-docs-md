@@ -4,7 +4,7 @@
 
 打开应用，点击搜索，输入框没有光标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/a0KT0iOPSuS4wXdOVmvlLg/zh-cn_image_0000002658852643.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=423C924A5C661F87A09575C6E7424F83A73FEB7653E59919F610357621BDC7B1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/a0KT0iOPSuS4wXdOVmvlLg/zh-cn_image_0000002658852643.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC3FE10F0EE41B037CC42EFC9FAA6363E81F32AB80C54EAFE25326949985185 "点击放大")
 
 ## 背景知识
 
@@ -24,7 +24,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5_n0Gn7FSDWzVTmpmKX-Vg/zh-cn_image_0000002628773280.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=0905F3AFA8467AF9BFEF7A6D69010F5ECD0F8F5C45C80444A8A1A456C60F5FB9 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为TextInput组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/5_n0Gn7FSDWzVTmpmKX-Vg/zh-cn_image_0000002628773280.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=8841198E8B5D3C7902D9982A08892441D591684257AA6D2EA12B32D525FA3FDD "点击放大")
 
 2. 全局搜索caretColor，排查输入框光标颜色设置。
    * 颜色设置为#0C000000，与搜索框背景色一致。
@@ -119,5 +119,5 @@ struct TextInputCaretColor {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/01_F-g-FTRCvRZo5fVeRWg/zh-cn_image_0000002628613386.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D5660DAC6202F79AE9B9AB9A1F283625EE48FDA5E2BE8152BA9363B33640D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/01_F-g-FTRCvRZo5fVeRWg/zh-cn_image_0000002628613386.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E80C476EA17EC2CC76936FE6DB5CE4C7A630589878A0B787205C08B60F72E9F "点击放大")
 

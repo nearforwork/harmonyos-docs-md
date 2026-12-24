@@ -25,7 +25,7 @@ ArkUI的UI开发模式就属于MVVM模式，通过对MVVM概念的基本介绍�
 
 ArkUI的UI开发模式即是MVVM模式，而状态变量在MVVM模式中扮演着ViewModel的角色，向上刷新UI，向下更新数据，整体框架如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Qjc-0OHeSB6-iE2C-3Eugw/zh-cn_image_0000002810523114.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90EB9B95B82B242C6A185C3A46B4E881193A8069E786A21E8BA08A11A7EF861)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/L8Wt1kZzQW6bKl1B5fS6xA/zh-cn_image_0000002812744272.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=26CDD0FD9ABD210113C679DA83FD09D3485F3404E0A87EDC66DA5C4E23B1FF66)
 
 ### 分层说明
 
@@ -136,7 +136,7 @@ struct StateIndex {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/aWG3E6vbSpC0mP-JsBXhZA/zh-cn_image_0000002838483049.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=77863C85E2624ED53D9E752B24BA0DCF02F414D482E002CEAD09E60F835D982D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/olm5A-YdSeKzU7YeJsi-ug/zh-cn_image_0000002840744115.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A411FF1E85CA3480AD35EF5B073014A8379F218C56D9D9A4ECEB500401F5B3C1)
 
 ### @Prop、@Link的作用
 
@@ -276,7 +276,7 @@ struct PropLinkIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ehIjZ5TgQGmEM9gZKv4uVQ/zh-cn_image_0000002810363122.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=192810B49043C5510737191FC9054F5F23F5EDC48FCBC0A02CEF77B5CF0C7A97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-lbH0LTjRQeXv_UmdKL-lg/zh-cn_image_0000002840624123.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EC1B08B1F08CF7524EE17DDA75DF37DA8C8AEC3C2DEA57413089175627EDC7)
 
 ### 循环渲染组件
 
@@ -410,7 +410,7 @@ struct ForEachIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_rE8lZlVRtuV06ko0nJEhA/zh-cn_image_0000002838523021.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A68EAC6863B9E7FD9187063906D1E10179293B6EBA8B30947A328A28CCF97E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/htoYj_TDSo6oVI-xcImyng/zh-cn_image_0000002812584272.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E508A4F26F8393FC6BEE80B807403266351A5EDA13F525EA1A2D125E88111352)
 
 ### @Builder方法
 
@@ -556,7 +556,7 @@ struct BuilderIndex {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/gBfuGyrJSfS3l11HFZZpAg/zh-cn_image_0000002810523116.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B926B7C1F17BABB8EED0773D5443B2B34407E79A03B9DDC0025CB3CF89EC70FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/keRjRYgbSUiHmutXDaGRFw/zh-cn_image_0000002812744274.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=517EB916050353BFAA9A6AE0D0D1A1C19CE7BC313B27955C6C1CD414DFF2F7F0)
 
 ### 总结
 
@@ -924,5 +924,5 @@ MVVM模式拆分后的代码结构更加清晰，模块职责更明确。新页�
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ilmXkxiCTYKupWQqtStVwg/zh-cn_image_0000002838483051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3669982297AF1A9A26202B8F7050FAEF1A0F28FB8A2BDDDBD887110D694B84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/DLZKu0rAQS22A9TtI1f5VQ/zh-cn_image_0000002840744117.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=775141A35CD8BBF33781CCB3FDEFA01824EF2DD3B6E2C2DC0C9D1F5E4758588A)
 

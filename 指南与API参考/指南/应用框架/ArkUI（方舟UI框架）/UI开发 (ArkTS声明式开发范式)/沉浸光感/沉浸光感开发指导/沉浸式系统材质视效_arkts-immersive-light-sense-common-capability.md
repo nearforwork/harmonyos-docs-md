@@ -76,7 +76,7 @@ struct PageMaterialReverse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/OFfQ2dp0RDuVzX6GBG-xrg/zh-cn_image_0000002838483581.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=414A74C15F7FDB823F02EC4FE6C55B22D84CB5B006D7FB115996583496FB6066)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/n0NicHjsS_6_F6Og5PNTHQ/zh-cn_image_0000002840744645.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=8212E5404916446201274F4548805F58D2EFD3B8D157DAE6F97DD5C05AF63224)
 
 ## 为沉浸式系统材质赋色
 
@@ -134,7 +134,7 @@ struct MaterialColorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/owh1W0BYSPC3j9G3NOODWQ/zh-cn_image_0000002810363654.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0E3B3DF9670F2E7FB800A32746690A7858DBEBC05BC92DC9E862AEAC97C9364)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fnSfEbNsTvi2MiOnMKThhA/zh-cn_image_0000002840624653.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D803DBE52F29D30D5B79F52931712FB1A92C921E4E04D381C6E29CE72D0D79C8)
 
 ## 设置沉浸式系统材质交互效果
 
@@ -192,7 +192,7 @@ struct MaterialInteractiveLightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/uQPpFbgsTU6ItXiAO4i-TA/zh-cn_image_0000002838523551.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8BF035FD6C89CDF88AFCF0981FE372F026AC7772901BB03FAC5358BB0D44D54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/lyf1UuAoSECWTJi8eiUJrg/zh-cn_image_0000002812584800.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7CC3623B75E294D8E4F81F60ED7683CEC8328E29ECF573F534D695D0DB6EADB)
 
 ## 设置沉浸式系统材质阴影效果
 
@@ -248,5 +248,5 @@ struct CustomShadowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/nTIGOT6gTBu5cQIZ1Ho52Q/zh-cn_image_0000002810523648.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=569872339FBB498A4B4BAB7C66062FE9D6784F17790A7BDAD7844304800F2E2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/8txhzv-pTBmhZjqhrZMtkg/zh-cn_image_0000002812744802.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C08B60F352187BA9A4BDA21A0D226043554012455F8F36272E83761EE251948)
 

@@ -27,7 +27,7 @@ OH_LOG_ERROR(LOG_APP, "Pure a:%{public}d b:%{private}d.", a, b);
 
 结果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qClshGSgRpCZYIYwAQy7Lg/zh-cn_image_0000002624475902.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=670C66BF6D35825A53421D947C831E65D916251B6F161AFADAC018C049B4824C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qClshGSgRpCZYIYwAQy7Lg/zh-cn_image_0000002624475902.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B17A0B53A4EB299775910C1C47B8F19BCCD9EA97C4C5D68CAD9740F8E75A74 "点击放大")
 
 **参考链接：**
 

@@ -56,7 +56,7 @@ build() {
 
 根据Mapkit开发地图，先获取定位，然后再用获取到的定位作为mapOptions的position参数来初始化地图；此时我们预期的展示是当前定位处，但是打开地图页面过后直接蓝屏，左右滑动也是毫无反应。经过日志分析：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zQ1IHFgGQaywu9C67MsEdA/zh-cn_image_0000002628554260.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B44070D645A3FACFB6B233F7068693CDFE1DFEBCBCF822559CF288E70861B3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zQ1IHFgGQaywu9C67MsEdA/zh-cn_image_0000002628554260.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=505C7B7F11B4B95F85D59CF12C83055B0605F9782F14C71A70C0610904A0AAEC "点击放大")
 
 发现定位并没有偏差。
 

@@ -6,7 +6,7 @@
 
 当应用界面触发账号密码自动保存时，若密码保险箱中不存在同应用下的相同账号，系统将弹出账号密码保存提示框，用户点击"保存密码"按钮后，本次使用的账号和密码将被保存至密码保险箱。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/GluBsg3US7CqEIc6cYk69A/zh-cn_image_0000002810524196.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBCB8401368849EC017C140E7B708F23AC211A71273BEC4F60268CF9A4B7A9BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ywT1Tu2tTvC8p3GRcQR0LQ/zh-cn_image_0000002812745346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=7628FF6769CB74B946A26B4931EC42F4940AE990C4C4C3510320C2D1F24DA23A)
 
 当应用触发账号登录或注册时，均可触发保存功能，以下分别介绍两种布局的标准适配场景。
 
@@ -33,7 +33,7 @@
 
 ## 账号密码登录
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/VSlkINx4SEWMqzJ_zkw7Vw/zh-cn_image_0000002838484129.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7079F6957E044E8D632CC2751BBC209F93D3CD6581E9A7B33CEF8E6C8DE99E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/8cly0BpbQMyexND3N_O6_Q/zh-cn_image_0000002840745191.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=964E019EF77A34798B89FA62A75AECBA11A5C05D7440AF2932B09DDFB9B0E20C)
 
 示例代码如下：
 
@@ -131,7 +131,7 @@ function commonButtonStyles() {
 
 ## 账号密码注册
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/2w2V5eecRS6U9iLnT4hZHA/zh-cn_image_0000002810364202.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=0107086C27634B51CBAAC86342251E100809094EEE48B92A80A4653ACE3BF6CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/QWVj3ZfhTrepeL3gnGCW0g/zh-cn_image_0000002840625201.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=645C8B21980BACD797B06F7BE2C0ADBC5FF16893DBECE2B68BF906D2C90FE884)
 
 示例代码如下：
 

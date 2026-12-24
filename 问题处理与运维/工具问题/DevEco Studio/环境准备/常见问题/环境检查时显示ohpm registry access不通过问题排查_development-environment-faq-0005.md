@@ -4,7 +4,7 @@
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1OUfJHxCRoK48PkQVci00g/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1BA3D671BD567030A22D5D8F855C1283FD495C1F19D361C08BA5155A1A34AC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/f7Bp3AJ5Swi0JBWYrtizAg/zh-cn_image_0000002802143089.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1EA99D7B449D7253E47D653CE5A1EAAE80C3F434DBBB675F426F3959659A205 "单击放大")
 
 ohpm registry access不通过可能有以下几种情况：
 
@@ -37,15 +37,11 @@ ohpm registry access不通过可能有以下几种情况：
      ohpm info @ohos/lottie
      ```
 
-     执行结果如下图所示，则说明代理设置成功。
-
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/EXb1Uf57T3aRMaMJH_ogDg/zh-cn_image_0000002772863250.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C5F2806D3560299357E92C23B1B54B44232AA05FF387F896210B8422D80B14 "点击放大")
-
 **Q：环境检查时显示ohpm registry access不通过，registry证书地址校验不通过，详细信息提示"UNABLE_TO_VERIFY_LEAF_SIGNATURE"时如何处理？**
 
 A：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FuvZ8Su8SvS6-vsFJC13zA/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A6C1A4EEC7DA6AF918789BAC896D02E363D0E555AA39F7BDA3AC8DE9119BE5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9qsG_s3_TWWTWnfbReX-1A/zh-cn_image_0000002772863252.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=25ACB59F5740B36AFC68E7422724BB3D4458E65852D6A9C395E233A20D0F39A2 "单击放大")
 
 该问题可能是校验registry证书时出现问题。
 

@@ -11,7 +11,7 @@ KirinX90/Kirin9030处理器不支持结构化稀疏功能，并且Mmad左矩阵�
 
 Mmad左矩阵分形格式变换修改适配方案：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JD6AtUclRmqYaphoskmJ1w/zh-cn_image_0000002838525187.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1B804DDE06E1DC46F5B8B0CAB5192EA3BE146DFD4630E15E9F46E0F61E9BCFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/lKOhw3uRRfuKIB6oynsW0w/zh-cn_image_0000002812586434.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE67D1242D93A4139DDEC4FCE787944EB82AE9B35019D0D5E3023D3C27CC912)
 
 ```cpp
 // 示例代码

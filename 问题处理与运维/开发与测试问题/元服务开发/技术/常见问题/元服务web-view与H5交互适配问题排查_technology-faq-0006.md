@@ -834,7 +834,7 @@ struct AtomicPage {
 
 方式三：通过src传递参数。
 
-在ArkTS页面执行完方法后，将结果通过src参数传递给H5页面，具体请参考[通过src传递参数](https://developer.huawei.com/consumer/cn/doc/atomic-guides/web-upgraded-to-atomicserviceweb#section122027399717)。
+在ArkTS页面执行完方法后，将结果通过src参数传递给H5页面，具体请参考[通过src传递参数](https://developer.huawei.com/consumer/cn/doc/doccenter-atomic-service/web-upgraded-to-atomicserviceweb#通过src传递参数)。
 > 说明
 >
 > src不支持通过状态变量（例如@State）动态更新地址，参数需在AtomicServiceEnhancedWeb组件构造时一次性给定，结果变化时应重建组件。请勿在url参数中传递敏感信息，敏感信息建议通过服务端对接的方式获取。

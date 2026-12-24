@@ -236,5 +236,5 @@ struct BindContentCoverDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/7TyaawyMRZut8yWI9tsqaQ/zh-cn_image_0000002810523636.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EC830FB05CC6003793E6E981C0BB28BFDB1CFDD49AC5213F95F038B63F307E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/y5-DDpLsTkiJnkpq6ZFa3Q/zh-cn_image_0000002812744790.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=251A72B103205112705C7CF77A1BB778E8345A858DDF4AE4FE4843C8C8C8C233)
 

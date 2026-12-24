@@ -41,7 +41,7 @@
 
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/CjpQ1VEATI-BIWTDFoITGw/zh-cn_image_0000002810524258.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDEF569124AC6ACFBE86F0F1384EB844A919D3CC52CB79EDFE194AC23FBBA69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/jopeB1lOT4az0SM4iS2oow/zh-cn_image_0000002812745408.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A76E77D1EFA2089A06C575CDAF8AAD83D535E8C9DE8E04A0C18B3A9E8788A72)
 
 流程说明：
 
@@ -55,7 +55,7 @@
 
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/M-yZuQ1mRFy8-2gY1YXN_w/zh-cn_image_0000002838484191.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D7264541E89C3488A352CC0F8FE647FDF7DC98F0F0ADD180240D5985558FC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zOkN_F59RwCSJvmFpyweEQ/zh-cn_image_0000002840745253.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=418AA4AF00FF47ABA267F6EDB4325C210AEB251837CFF3A3ACC2964CB7DE1114)
 
 流程说明：
 
@@ -67,7 +67,7 @@
 
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dMEYZWItTL6kqh8XbYNMnQ/zh-cn_image_0000002810364264.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=80122A6AE8ED44CB1858561412B85B4016EF6AB79D85C7925B6FA74C54208AE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/AqduLOPEQLuxghfR2uwXvA/zh-cn_image_0000002840625263.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=228C6BAEDBE3815F4DE9D75C842BC72E77D50D4C576D20107F9CC68A421961C5)
 
 流程说明：
 

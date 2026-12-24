@@ -10,16 +10,16 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/igz8xkhES36xA_rj4I5J1A/zh-cn_image_0000002628558478.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=F275765369F1688DF951A42B8BAC68512F552FAD1387104722AE1741E6D13B6F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/iNJyzTLpREW8-HBGC0uLOA/zh-cn_image_0000002628558478.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DDF90DB307240C25428A7E9E12886CEEADB54435AEFC520731831540AFCC99E "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/fr7AEgGaTLKz6SARjCa5wQ/zh-cn_image_0000002628398564.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=253EB9CB15DB55DC08FCD5135F709AD54A8C9809611EEBBE62CD8FFA597540A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/IYvdP5e7QvOtO5lxp1Wd9g/zh-cn_image_0000002628398564.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A902EC0B3F37528FB32556E17D3CFC81FE3076A6208FB0A535036A32A8A0CC6 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/v9GgUrrrRDKQWHGgpmZgRQ/zh-cn_image_0000002658917783.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC103AC315642093BC5695605A940CF536B5F862DB01696285EC0E736E7F3B01 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/v3Cmjj50RPC8VFpCznAhpw/zh-cn_image_0000002658917783.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7178A62F1B3CD056D295C9AE8F2B3F08C01044A356EE15AF2AF27BF834EFEB1 "单击放大")
 
 ## 背景知识
 
 * [元服务 UX 体验标准](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-standard-overview-0000002019655177)中详细介绍了沉浸式设计的标准。如开发者需使用头部以及底部导航栏，建议开发者直接调用元服务官方提供的导航栏([AtomicServiceNavigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atomicservice-atomicservicenavigation)以及[AtomicServiceTabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-atomicservice-atomicservicetabs))控件。
-* [实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section180431120426)中的窗口设置沉浸式显示：调用窗口强制全屏布局接口[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)设置窗口为沉浸式布局。页面布局范围从安全区域扩展为整个窗口（包括状态栏和导航条），所有页面均开启全屏模式，需要开发者在各页面进行[避让处理](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section1014820221441)，例如使用[Window.getWindowAvoidArea()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowavoidarea9)方法获取避让区域的高度，设置应用页面内容的上下padding实现避让状态栏和导航条。
+* [实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#实现沉浸式效果)中的窗口设置沉浸式显示：调用窗口强制全屏布局接口[setWindowLayoutFullScreen()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)设置窗口为沉浸式布局。页面布局范围从安全区域扩展为整个窗口（包括状态栏和导航条），所有页面均开启全屏模式，需要开发者在各页面进行[避让处理](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#避让处理)，例如使用[Window.getWindowAvoidArea()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowavoidarea9)方法获取避让区域的高度，设置应用页面内容的上下padding实现避让状态栏和导航条。
 * 在元服务中可以先通过[getAtomicServiceBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getatomicservicebar11)获取AtomicServiceBar对象，再通过[getBarRect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-atomicservicebar#getbarrect15)获取到胶囊的大小和位置。
 
 ## 解决方案

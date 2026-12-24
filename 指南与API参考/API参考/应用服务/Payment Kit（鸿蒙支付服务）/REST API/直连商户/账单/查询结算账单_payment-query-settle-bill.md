@@ -11,7 +11,7 @@
 >
 > 1. 获取结算账单API接口能力需要管理员先在"[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)"的"功能设置"中开启"结算单接口获取开关"，开启后**次日开始生成**前一日的账单。
 >
->    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/MMOUqShiTH6EkaqRWEYzYQ/zh-cn_image_0000002838486985.png?HW-CC-KV=V1&HW-CC-Date=20261217T121206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8140B70A10D0051A408610D53E79C18A070D745FAA4ED18D3B2FAF368AF2C25)
+>    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/vgS_78zWSzeoZPVcEOz7cA/zh-cn_image_0000002840748063.png?HW-CC-KV=V1&HW-CC-Date=20261221T083140Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E9D74FA88A19F1C6BF7B42CA09B4BFF623342147C61E9EAC0D952EA1A42A214)
 > 2. 无论是否产生交易，每日自动生成账单。如果查询日期超限或未生成，则不返回文件下载信息。其他情况会返回。
 >
 > 3. 账单下载后，建议遍历附件目录以获取".csv"后缀的文件进行解析。

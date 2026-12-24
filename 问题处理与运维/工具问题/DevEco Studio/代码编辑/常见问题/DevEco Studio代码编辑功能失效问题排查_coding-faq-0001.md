@@ -11,7 +11,7 @@
 |ArkTS语言服务异常终止|工程代码量较大超出启动内存(默认为8GB)或多次执行git pull或切分支等大量修改代码的操作时，编辑器的Node进程内存峰值超过上限（默认为8GB），来不及回收内存导致OOM。|
 |扫描文件并建立索引失败|编辑器启动时会扫描工程代码，当开发的工程代码量超过一定大小时，可能导致编辑器的Node进程超出内存上限（默认为8GB），从而导致编辑器启动失败。|
 
-1. 场景1： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WC8qlYO7SjWRjxIv4GsVkQ/zh-cn_image_0000002802200939.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A42912326D0E23587E47BD9B1625F80B8F3EA8B4A5EA1FA79979B2F3B71295)
+1. 场景1： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WC8qlYO7SjWRjxIv4GsVkQ/zh-cn_image_0000002802200939.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=53A61169A735F0C2B9906DCB42AA0FDC72850332ABFEDE67BBF980885AEB4803)
 
    解决措施：
 
@@ -19,8 +19,8 @@
 
    以配置内存上限为12G举例，打开DevEco Studio，通过菜单栏的Help > Edit Custom Properties...，打开idea.properties配置文件。在文件中新增一行 arkts.server.max.old.space.size=12288，然后重启DevEco Studio。编辑器Node进程的内存上限将设置为12288M（即12G）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qTk2w7iITh-puoo3sLOLcw/zh-cn_image_0000002773081074.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA24184FB92DE06DAEB40AD13195371832DDBD115971A278D0EE66CA4B27DA78 "点击放大")
-2. 场景2： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/2JxqdRxQQ0qh1HBrK_tPTA/zh-cn_image_0000002802280843.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ECBF794E4D2D4338900487015811EF24765F582FA1E17ACE1BFDFD90CAD6DA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/qTk2w7iITh-puoo3sLOLcw/zh-cn_image_0000002773081074.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=463FC90BF5182A68669AF4AEE117BACE39846E37A1766917DA331F60D90B0ECE "点击放大")
+2. 场景2： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/2JxqdRxQQ0qh1HBrK_tPTA/zh-cn_image_0000002802280843.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=06EA77D3312F8581FE97E968FBE1559120E3DA3AE87310D367BE5C1C37822E87)
 
    解决措施：
 
@@ -28,15 +28,15 @@
 
    点击配置内存（打开DevEco Studio，通过菜单栏的文件>设置... 打开，搜索内存设置）增加ArkTS语言服务最大内存大小的值。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HSOyMvESTQWYit0SbMYJZw/zh-cn_image_0000002773081076.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCB81DF15ADF3C6B996A65C8D5E3890BF9AD95D58ECFD2CF44DA934E99F3FFD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/HSOyMvESTQWYit0SbMYJZw/zh-cn_image_0000002773081076.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C3D8E49613E919CC99BCF978DE7B8DD2DFAF595EE50259359618B09A43062D9 "点击放大")
 
    默认值通常为8G，如果在idea.properties中配置了arkts.server.max.old.space.size值则默认值等于该值。ArkTS语言服务最大内存大小是工程独立配置，配置后不会影响其他工程。idea.properties中的arkts.server.max.old.space.size值为全局配置。
-3. 场景3： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/deJzlO4sTaK3P5BR8DXydA/zh-cn_image_0000002802200943.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF4BB2960E259A689498350A0EE53A715A893181F16C70CA3CD8CCD6FAD0A385)
+3. 场景3： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/deJzlO4sTaK3P5BR8DXydA/zh-cn_image_0000002802200943.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC1BB0315E507EDF52235E90A1690BDB652B935B10AED233F29136C39BF1968A)
 
    解决措施：
    * 措施1：设置当前工程编辑器Node进程的内存上限同场景2。
    * 措施2：可配置部分模块不加载[卸载和加载模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-load-unload-modules)。
-4. 场景4：问题现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/SnAKgW7sRmmCMhBhO8_v9g/zh-cn_image_0000002773081078.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FE99FA7B0F5DD952CA65507CF090632F45B55153EF1E88EC7D57EB1735F8E09)
+4. 场景4：问题现象： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/SnAKgW7sRmmCMhBhO8_v9g/zh-cn_image_0000002773081078.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC30537170DEB21097C30E7DCF01D6B731FCA9BE1BC92E3A582C8893C6EE70D)
 
    解决措施：
 

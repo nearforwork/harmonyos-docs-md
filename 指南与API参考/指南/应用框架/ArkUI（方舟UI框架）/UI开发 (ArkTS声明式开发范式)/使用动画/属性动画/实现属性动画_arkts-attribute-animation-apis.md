@@ -77,7 +77,7 @@ struct attrAnimateToDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/7QqZnc9ZQ8-jafZSsFwP8g/zh-cn_image_0000002838523615.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6DCDC48C5E0707EAF0B41AA92498F8D174283987373E723C525721FD315D14C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kahP6BqKSZOvcMzWeH315Q/zh-cn_image_0000002812584862.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9408FDC8B05355FA91934E4A5CF9BFBACC378F71DB4CE796991B40ED51362865)
 
 ## 使用animation产生属性动画
 
@@ -140,7 +140,7 @@ struct attrAnimationDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/M8QJJmHrSgCxw4yk9_RU_g/zh-cn_image_0000002810523712.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6E959E45995348CC694EAEF8CC2A2739783C056119B2568C2AB70C021E5BC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KhhiiQy3TEqg9pR9zFWZng/zh-cn_image_0000002812744864.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E3F566F7490B3579CBEDB1DFDFF65199819D1C0D637532A1D1C540E931618A)
 
 ## 使用keyframeAnimateTo产生属性动画
 
@@ -217,7 +217,7 @@ struct KeyframeAnimateToDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/lKMHh6aZRw-by_PbJ4mUGQ/zh-cn_image_0000002838483645.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=31AB027C5CB2CB49EDE85F33FC48BE582936280AC643A65C80DA924426A1FA7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2UvPXJzcSTy-d6uKsvL4qA/zh-cn_image_0000002840744709.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48F8F9041220898B7FD197B4A91036182E1C56A8D17751790CEB642DA13A6D8)
 > 说明
 >
 > * 在对组件位置大小变化做动画的时候，由于布局属性的改变会触发测量布局，性能开销大。而[scale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-transformation#scale)属性的改变不会触发测量布局，性能开销小。因此，在组件位置大小持续发生变化的场景，如跟手触发组件大小变化的场景，推荐使用scale。

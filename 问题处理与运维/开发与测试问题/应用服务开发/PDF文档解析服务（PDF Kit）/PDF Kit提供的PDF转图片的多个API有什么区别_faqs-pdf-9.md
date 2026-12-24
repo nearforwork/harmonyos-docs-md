@@ -6,7 +6,7 @@ PDF Kit中的pdfService和pdfViewManager都提供了PDF转图片的API，它们�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B775BAEDB1FC80969AB45202E302ACE35F00BB9EC29C86562817A61650897A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/pNqoCNzcSSKcZFcnlTB8vQ/zh-cn_image_0000002628554246.gif?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC5ED156ACC1741018564817CBAE956B632EA49FF325B881A7126DE8A872309 "点击放大")
 
 ## 背景知识
 
@@ -261,9 +261,9 @@ struct Index {
 
 效果预览图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=29810D2E631323DC21A747E73EA1C26883FE2B3E1E53417AC5DE0CB67A9A8769 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hagzvrfLQdW-eoQdECilpw/zh-cn_image_0000002658913563.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F69729CCCB5564C0FF1CB7C0A749F0067F0DF7382873CB2D7127949B9296C71 "点击放大")
 
 参考Device File Browser[操作步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer#section165192211111)查看生成的图片：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBEF08304DD8B545A646CA9BC494C9EF8681F9339D6B8E7A2F8853E03AA82648 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/78sdCRb8RJi8UXvTtNGFDA/zh-cn_image_0000002628394350.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67001276AF6F28988AF318E922FCA6319C614EB9673A4CC5A8B0D6CD7ACC28F "点击放大")
 

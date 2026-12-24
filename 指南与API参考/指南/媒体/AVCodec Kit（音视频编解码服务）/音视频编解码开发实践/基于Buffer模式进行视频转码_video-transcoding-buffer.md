@@ -12,11 +12,11 @@
 
 视频文件格式是视频保存的格式，常见的格式有MP4、AVI等。在视频文件（以MP4文件解码为例）解码时，首先需要将视频进行解封装，解封装会将一个封装好的音视频文件（如MP4、FLV等）中的音频和视频数据流分离出来。然后，从数据流中取出视频的媒体样本sample，通过视频解码器将媒体数据解码成YUV数据，流程如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/OKBGxyimRJG9boVlBq2DPg/zh-cn_image_0000002810524460.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE1A385186CDB0C1DFCF738F0032E3D66F86B24711E2984E5D619BBC932AB8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/uUfZfHoERv-a60cEpC9tqA/zh-cn_image_0000002812745612.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6F1A0A18F1E6922853770D18D2E66759603B5F6870C1696692D2263223B7C0)
 
 在视频文件编码（以MP4文件编码为例）时，首先会通过视频编码器对YUV数据进行编码，将未压缩的视频数据YUV压缩成视频码流H.264，然后，将编码后的媒体数据按一定的格式封装存储到MP4文件里，流程如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/pHUtbU3SRDKVR5iywfHigg/zh-cn_image_0000002838484393.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3D11D885E4A39734EEFFFD948853A9885E17B2FC66673B22006607DA7FFE5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/kIugsQNJQAuwrrZXUZV38A/zh-cn_image_0000002840745455.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=76132BA0B736F1706C017FBDBA52990D4F23F3870E613476B6CFE40FD6177F8D)
 
 关于视频文件编解码支持的格式，详情请参考[AVCodec支持的格式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avcodec-support-formats)。
 
@@ -28,7 +28,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 以I420格式为例，其跨距对齐后的格式如下所示。其中，w_stride是数据填充后的宽跨距，h_stride是数据填充后的高跨距，height是实际的高度，width是实际的宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EOe1P2rhQpqqJ7zawi0Uhw/zh-cn_image_0000002810364466.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3CB4D4B545EDFFB92D5D7668DDB99B84B476095932A65216084B46DD8060D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/uL83HjUBRGeUjt7aK1Y0qA/zh-cn_image_0000002840625467.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A07A0FDBC00287218687CE66FF5F92762FAC2EEBE5BFF6B1D768FB8F85EBC6)
 
 ### 视频编解码原理
 
@@ -36,7 +36,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频解码的过程中，主要包含两个部分，分别为输入数据流转和输出数据流转。开发者需要通过输入数据流转将需要解码的数据填充给解码器，解码器再进行解码处理。在输出数据流转中，解码器会将解码完成的数据返回给开发者使用，在开发者使用完毕后，需要通知解码器释放视频数据，从而实现整体的Buffer循环，详细原理流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/mzvUL96mRN2ialuJeoTfHA/zh-cn_image_0000002838524363.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC49B4FE7A1C3835A7B6C8891C66974679A5B404AD86B027DDD4E15CF89D9B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/oqkp5KjbQXSE8YUvuK8Adg/zh-cn_image_0000002812585610.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=4278F1F4FC27770467BBDEA586AE3CBFA67CB3E8BF47F14E3B406212C0688E0B)
 
 输入数据流转的步骤如下所示。
 
@@ -64,7 +64,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频转码的场景中，视频文件会经历解封装、视频解码、视频编码和视频封装的步骤，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/wApSNRCaSMGEXcOgdhKvmg/zh-cn_image_0000002810524462.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8B0BE652B0CBB31CC67E733B68B70B03EFD673F0159809E5055D005F8E56CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/KQVDsrkHRECDkpBB8NO-ZQ/zh-cn_image_0000002812745614.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=33862BA3630BC0535F9FE939FB8494D35116578768F317CCB28A9E0DC02B954D)
 
 其主要包含三个大步骤。
 
@@ -86,7 +86,7 @@ YUV是一类真彩色（true-color）颜色空间（color space），Y'UV、YUV�
 
 在视频文件解码中，主要包含两个步骤，输入缓存处理、输出缓存处理。在OnNeedInputBuffer()回调函数中，维护了一个空Buffer的缓存队列，在实现输入缓存处理时，需要解封装、填充视频数据。在OnNewOutputBuffer()回调函数中，维护了一个已解码视频数据的缓存队列，在实现输出缓存处理时，需要处理视频数据，其调用顺序如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/2OWc6-1oQ56sBMGHinhvgQ/zh-cn_image_0000002838484395.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=340F5DBFACC28C9109CB001238A826721D58E8C709E5C77EC541F7425EA1A324)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/_uhsUx1OS4-tlyaleZREPg/zh-cn_image_0000002840745457.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B4EA667EFE8455098DE6F1F2024B4C8D7171275A68B5DB4F2B31662D5DAD4B4)
 
 **视频文件解码**开发步骤如下所示。
 

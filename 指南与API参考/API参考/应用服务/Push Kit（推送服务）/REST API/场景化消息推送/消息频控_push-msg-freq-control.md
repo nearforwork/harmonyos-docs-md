@@ -43,7 +43,7 @@ Push Kit消息频控包括场景化消息频控、设备消息频控、测试消
 
 消息推送速率是指应用QPS（每秒推送的设备个数），当应用QPS超过阈值时请求会返回[HTTP响应码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-response#http响应码) 503。应用QPS与应用类型相关，并且随着应用在华为终端上的月活跃用户人数增加而增长，您可以登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)查询到应用QPS阈值，查询路径："开发与服务 > 推送服务 > 配置 > 选择应用"，选择需要查看的应用，下方即可查到对应的QPS阈值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UEIaRv3DSWGWoQyPWqAF5A/zh-cn_image_0000002810367066.png?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=F115827E3705FA0E4C7BB85BAE2CC0575A1AA27482D18F96C166008BC1ADFD6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/DkFcpuHPTBiDHgteKJpwXg/zh-cn_image_0000002840628085.png?HW-CC-KV=V1&HW-CC-Date=20261221T083139Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D5E44E54CA94ABFEAF18269E890A8EA01D3E540E981143E09A47BF3E0E54B4E)
 > 说明
 >
 > 全网流量较高时，会出现系统级流控，请求也会返回[HTTP响应码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-response#http响应码) 503。

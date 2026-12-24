@@ -6,7 +6,7 @@ ListItemGroup如何使用三元运算符，渲染不同的组件？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/5J_G-H78SHKUYfg5BU37aA/zh-cn_image_0000002658794589.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC06D82B7A4AE20062B83710112BD213143CF4C0831F5BB630234C72A21249D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/5J_G-H78SHKUYfg5BU37aA/zh-cn_image_0000002658794589.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=890E55BB9D430A8354F089BEA63E0208FC290AF7B2A0B241329D39717B03BA60 "点击放大")
 
 ## 背景知识
 

@@ -36,44 +36,44 @@
 
 ## 问题定位
 
-1. 使用SmartPerf抓取或打开问题场景Trace文件，通过滑动Trace点H:APP_LIST_FLING确定应用滑动操作区间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/F9HYbVSEShGhlBruO-WHEQ/zh-cn_image_0000002658914265.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=32348FB968648FFDD1250C83FBA87E17E6034BBAEBFCE308477CA72FC8BA9C9D "单击放大")
+1. 使用SmartPerf抓取或打开问题场景Trace文件，通过滑动Trace点H:APP_LIST_FLING确定应用滑动操作区间。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/F9HYbVSEShGhlBruO-WHEQ/zh-cn_image_0000002658914265.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD8B86876012E3644671DA6ED9F1CB2F2DC5CCE703170E87DC3C39DAADB8F4E "单击放大")
 
 2. 确定滑动区域内卡顿点。 针对不同屏幕刷新率，Vsync信号的周期不同，120Hz对应8.33ms，90Hz对应11.11ms，60Hz对应16.67ms，滑动卡顿问题需要先确定Vsync信号的周期。
 
    查看滑动操作区间内的屏幕刷新率（找到render_service泳道中H:PreferredFrameRate对应的位置），如下图为120Hz，则在滑动区间内应用主线程接收Vsync信号周期（两个Vsync信号的起始点之间的间隔时间）为8.3ms，超出8.3ms的地方为卡顿点，需要分析排查其中耗时部分。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VmdLzNmETu-NASbVMLmEuA/zh-cn_image_0000002658794313.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6B42F85AAD6F5A63DC9BD97897EAFDE72F2973A3E30A0C46C303ED3F8BCCDC "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/VmdLzNmETu-NASbVMLmEuA/zh-cn_image_0000002658794313.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=210878E59B53F8BB61180E5AA180EC84AC12C918AF9180CD7522C9783D436B5C "单击放大")
 3. 卡顿点可能存在以下情况：
    * 应用执行耗时操作： 应用在两侧接收Vsync信号处理存在长时间的Running，如下图所示，此处应用在执行耗时操作，会导致卡顿。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/nKJmE9b5QCGyw6bTBNeL4w/zh-cn_image_0000002628554948.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DAC777BE74AD14D1D5E1AD90FF988B8235CBA4085E70B0A25884182E3B87A16 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/nKJmE9b5QCGyw6bTBNeL4w/zh-cn_image_0000002628554948.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC063DF0C78F407A57EEBC3035DBDDC5E8384D57B77B7337ABDEB4FD719ACAB0 "单击放大")
    * 应用执行耗时的ArkTS业务逻辑： 如下图所示，应用在接收Vsync信号处理时耗时20.1ms，远远超出了8.3ms，耗时主要在H:ExecuteJS，运行ArkTS业务逻辑。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kw8duuhFSHGkhgBpIiekoA/zh-cn_image_0000002628395048.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2439234B7614072ADCCF81A3BA60D50B851BA4A3425BDF692845A376202F8447 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kw8duuhFSHGkhgBpIiekoA/zh-cn_image_0000002628395048.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E24159769B350DB3B8FCAD2A50B17D33FA48C47A82939373259B87ABD722B37 "单击放大")
    * 应用组件复杂，测量、布局耗时： 如下图所示，应用在接收Vsync信号处理时耗时10ms，超出了预期时间8.3ms，耗时主要集中在组件ListItem测量部分。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dhKJqx4KTiWQH_mjQkU5Dg/zh-cn_image_0000002658914267.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=23CEA0D3EB1D4A48979FA37C775F3AC7B0CE8E01CB96F1F366C2FB51A1C67482 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/dhKJqx4KTiWQH_mjQkU5Dg/zh-cn_image_0000002658914267.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71F01843C79B4113380CA2B2F2855CD255CE9867352582ED2FE824EBCF121C2 "单击放大")
 
      使用ArkUI Inspector工具查看该组件的层级，可看到该组件层级达到了10+，组件层级较多。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/8JsxG0eSR-eeGCZW5lNxTA/zh-cn_image_0000002658794315.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8858C9B7574EF0EC06DFB95F05F6D0A896176630D76BDAC0758A71DC43E3FE0D "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/8JsxG0eSR-eeGCZW5lNxTA/zh-cn_image_0000002658794315.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C48ABF8BC70E6C0F4F0AA9E8B0A40A37117E68B08EF406F9D38AA7AD8F9373 "单击放大")
    * 应用以独立的帧率绘制更新UI页面： 如下图所示，应用在接收Vsync信号处理时耗时14.3ms，超出了预期时间8.3ms，耗时主要集中在H:DispatchDisplaySync，推测应用进行了降帧率。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7H-BPQn7QECOfH5Gdfo_ww/zh-cn_image_0000002628554950.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F57F905944051CA014CCA55C83AEDC77D303950FD72FD6BA005F1BECBC435FF "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7H-BPQn7QECOfH5Gdfo_ww/zh-cn_image_0000002628554950.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=097C17AC9A50ED8D4E2A80089EF72D8EFD927B016BDB365A4611CB6C961D7571 "单击放大")
 
      可以使用DevEco Profiler [Frame分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-frame)工具抓取该过程Trace信息，查看DispatchDisplaySync部分应用的调用栈，如下图可看到耗时集中在应用so文件的帧回调函数，应用有[请求自绘制内容绘制频率](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/displaysync-xcomponent)，该频率较低导致滑动卡顿问题。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/4DriSIfhRHOtSh6VSoryYQ/zh-cn_image_0000002628395050.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=77449A492740236A62EE7CCDADE7864F269E2F97D05B82FC46A4151153920F77 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/4DriSIfhRHOtSh6VSoryYQ/zh-cn_image_0000002628395050.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9939B0B55CB883A4691DB65EDFEA687A58DEBE6E8DA63C0927C280D7FFDA1958 "单击放大")
    * 滑动期间binder调用过多： 如下图所示，应用接收Vsync信号的周期超过90ms，远大于预期的11.11ms，耗时主要集中在大量binder调用。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/p6_xSiF2SlCioxruX5KjMA/zh-cn_image_0000002658914269.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99750EC75CB545A4BA52C495A1DC6B118E9320858C784BE997A53743872727B "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/p6_xSiF2SlCioxruX5KjMA/zh-cn_image_0000002658914269.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6DE174C24290D86DEB39B276A007F7FD3511C9216B5A960CE6F3148A570B74 "单击放大")
    * 状态变量变化，组件更新耗时多： 如下图所示，应用在接收Vsync信号处理时耗时10.1ms，超出了预期时间8.3ms，耗时主要集中在H:FlushDirtyNodeUpdate，状态变量变化，组件更新耗时多。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/0Ojx_-r5Qe2vpz4IMa4W5Q/zh-cn_image_0000002658794317.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17E7D657B78C4571F99C9C91436B3DA9D5EC1DBA7B5D458FD6749FDF0176820 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/0Ojx_-r5Qe2vpz4IMa4W5Q/zh-cn_image_0000002658794317.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DE14DA60066EDFEB2DF156CB26EB84A49B0A22EBD43B12C9D5B920E7A9087B "单击放大")
 
      查看滑动过程中Trace信息，发现有大量状态变量更新、节点刷新，同时在日志中可以看到有大量State variable 'xxx' has changed during render日志打印，这是由于组件渲染绘制时有更新状态变量，一直触发节点刷新，导致滑动卡顿丢帧问题。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Dg7bYsBDQpKyUvk8QryXqA/zh-cn_image_0000002628554952.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=53193398A956A68BAD01222A77E374D508E5CBEA496655C1F4C367B690292D17 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Dg7bYsBDQpKyUvk8QryXqA/zh-cn_image_0000002628554952.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB1A1752CC1C3509E2959CB8D4122B68E2CED5F2504D166B95DE62202F9ABF91 "单击放大")
 
      ```txt
      11889-11889  C03947/com.exam...AceStateMgmt com.examp...lication  E     [(100000:100000:scope)] FIX THIS APPLICATION ERROR:  @Component 'XXXXXX'[11248]: State variable 'XXXXXX' has changed during render! It's illegal to change @Component state while build (initial render or re-render) is on-going. Application error!
@@ -88,7 +88,7 @@
 
    * List组件多次测量布局： 如下图所示，在滑动过程List组件有多次进行测量布局，测量布局耗时较多导致滑动卡顿。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qEftY5KURC2c9bTOSOQ15g/zh-cn_image_0000002628395052.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=76825C7FF345E2A83B9279004075805D36E813E487D9C4D6B21E0E59CC7F2FA8 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qEftY5KURC2c9bTOSOQ15g/zh-cn_image_0000002628395052.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4ED643AB874067D50CA6CA33C3654329C2A0C74C8731B10C8E859BF5513EBA2 "单击放大")
 
 ## 分析结论
 

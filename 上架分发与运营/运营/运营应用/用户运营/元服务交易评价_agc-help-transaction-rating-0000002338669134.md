@@ -13,8 +13,8 @@
 
 ## 操作指导
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，点击"应用管理"，在左上角应用卡片处点击"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/iVWPTjHSS3WJSsVzWALvUQ/zh-cn_image_0000002732433834.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB3A98819D51B430932ECC1B972B32644BC1DF1BC41909DE0018A2D19074E425)"，选择要配置地址的项目及项目下的元服务。
-2. 选择目标元服务后，左侧导航选择"支付与交易 > 交易评价"，进入交易评价页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/S67_RbmVSb-2uwBm8exObA/zh-cn_image_0000002761757429.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B996FA125ADBAFF077D309191F99992BBEBF17E4DC5BF718E39CE7D6FA40C1FC)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，点击"应用管理"，在左上角应用卡片处点击"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/iVWPTjHSS3WJSsVzWALvUQ/zh-cn_image_0000002732433834.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC574B0CF0A036C18328354D59BB400943B99E5401C6C2EB0FF3F78BDF5A8FE5)"，选择要配置地址的项目及项目下的元服务。
+2. 选择目标元服务后，左侧导航选择"支付与交易 > 交易评价"，进入交易评价页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/S67_RbmVSb-2uwBm8exObA/zh-cn_image_0000002761757429.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD73E50395D535C227774A937B462F5255C8C67DF5E2F008DA51094C81B354CF)
 
 ## 查看评论
 
@@ -24,7 +24,7 @@
 
 您可以在"用户评论 > 操作 > 详情"的详情弹框中对评论进行回复。每条评论仅有一次回复机会，回复带有开发者标识。已发布的回复内容支持删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HM4ZTCLAS8qxNOIcDgK-yw/zh-cn_image_0000002719089736.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E1334748BD8D1E0FDF762C8EB36DE24107CF27621270C2ADEA73B513E8CEC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/HM4ZTCLAS8qxNOIcDgK-yw/zh-cn_image_0000002719089736.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD08ED48E947A7620855BB7AA2C826F6D515CF5BA498E9463748D2A2759E7A90)
 
 ## 评论原则
 

@@ -4,7 +4,7 @@ PDF文档在预览时，可以对页面的矩形区域或文本设置高亮显�
 
 [setHighlightText](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfviewmanage#sethighlighttext)可以同时高亮多个不同的文本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/E4-iZ7h9QX6Gw2AynZJ2Uw/zh-cn_image_0000002810525092.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=D16179AF83AFFE56C444E71611DC09F5ADE9F3FDB1B510A4E9359C3A6374792D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Elo-q62gSKmjMNWocwjtqw/zh-cn_image_0000002812746246.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=D812C9B93B2B59FFFA039FE74F09CAC3FA51A9B335D4E734FF5B23C67CBABD63)
 
 ## 接口说明
 

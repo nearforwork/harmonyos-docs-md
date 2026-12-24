@@ -138,7 +138,7 @@
 
 代码运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YBPHqBDHQr-MM2xMLFDIrA/zh-cn_image_0000002628612498.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7BEC4BD12DDF1E674C9CCA0CD6572C4017C90638861F998131651A1BB92E548 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/YBPHqBDHQr-MM2xMLFDIrA/zh-cn_image_0000002628612498.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=706C90BEE43ED3CA27F3D8D719A6F80AA067C7B1A298565F5C3C476E3480F91A "点击放大")
 
 ### 场景二：在TaskPool中进行实现RCP网络请求
 

@@ -24,7 +24,7 @@
 
 **图1** 调用作用域原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7zqpvd6GTnavvphipVB00A/zh-cn_image_0000002810363824.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E1456DE0DD552CDBE73955DA66634113BB03BB49799A03F24AEAF059DF67C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/fJipY_MHQlm097PQAYxcvA/zh-cn_image_0000002840624821.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CB46A0FD28C6862423E5B8AB977D4E08ABCAEC3A2514AABE049935B2FF2CE7)
 
 ## UI上下文不明确
 
@@ -40,7 +40,7 @@ UI上下文不明确是指调用ArkUI全局接口时，调用点无法明确识�
 
 **图2** 多实例关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3Cw91YEQTrCIESFsR0B6Fg/zh-cn_image_0000002838523721.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=96B6C1A8EF69F64CAA44307C9DC30F975F7012724BB0916971A4567E3E055123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/b1GvBUz5SnKb5nvKS_Vbbg/zh-cn_image_0000002812584968.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1487B2429A128B95A196B9AB5CB69ECB818DDFF741DC999884A25F2CEB4DB5E)
 
 ## UIContext接口替换全局接口的关系
 

@@ -86,7 +86,7 @@ export struct ADialogParamTwo {
 
 问题代码运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ovIObIuCSn6WXmN5sgxcGA/zh-cn_image_0000002628557640.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2067ABF53879E5B746EA8AD7DCE4D664E130D7CB2E765B44DCF22F3FC8F1A6FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ovIObIuCSn6WXmN5sgxcGA/zh-cn_image_0000002628557640.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D65DF58A554B5DD99659F6C0ACE120C4575E3A0C5A149829D3FDD954A3D494D "点击放大")
 
 ## 背景知识
 
@@ -218,5 +218,5 @@ export struct ADialogParamTwo {
 
 运行效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vK1cbPV3SRqkTgFE59AI8A/zh-cn_image_0000002658916953.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95484660F6D461404A7A868196A298D29E6438A62E205350B66B7DFC4446556 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/vK1cbPV3SRqkTgFE59AI8A/zh-cn_image_0000002658916953.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3BE8F7CEC6E3A2019FA1E606E4F9E3E3DE2572CAAC2241DC6BA7442996F0B62 "点击放大")
 

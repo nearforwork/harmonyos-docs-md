@@ -79,5 +79,5 @@ export default {
 
 运行效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/swwSbMesQxeHcWCoZZX3lA/zh-cn_image_0000002838483787.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E508BD969CCC39409C70EACB0E89CB6AF46A22B1AA65283F3514354BF9F637)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dJV5XF4FRz-oCUTSIkR-GQ/zh-cn_image_0000002840744849.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2183B8DCAE0612CE5808B7215B3C6317D652FCA920EF1CBE9938D9160703803)
 

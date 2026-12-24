@@ -28,7 +28,7 @@ HTTPS校验主要包括以下几个步骤：
 SSL劫持原理：第三方攻击者会先接入请求方和接收方之间，通过伪造的证书与请求方交换数据，再以请求方的身份与接收方进行数据交互。SSL劫持通常发生在用户安装了未经权威CA认证的证书时，因此需要进行证书校验。
 
 **图1**SSL劫持   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/BPw_6zI_R2Gauenej1KdLw/zh-cn_image_0000002773114580.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B5A87D79AFA7B27638501ACC9A9F7CFCDCB9A9AC948B927E08B0B6DF55E3FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/BPw_6zI_R2Gauenej1KdLw/zh-cn_image_0000002773114580.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=107401D77D556C7FA88656A84C804B9FBAE45B2CCC5D4621A1C31906F2539AC1)
 
 SSL剥离通常发生在HTTP请求中，现代网站多强制使用HTTPS。
 

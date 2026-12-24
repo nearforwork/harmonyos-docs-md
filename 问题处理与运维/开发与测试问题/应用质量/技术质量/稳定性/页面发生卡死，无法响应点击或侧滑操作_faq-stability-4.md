@@ -33,7 +33,7 @@
 ### 问题定位
 
 1. 当faultlogger目录下没有卡死日志生成时，可以结合trace进行分析。
-2. 使用HiSmartPerf工具抓取该过程的trace信息，查看应用主线程，排查卡死阶段有没有耗时特别长的函数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XK9kg8OSSUCVk5eZCdWeWA/zh-cn_image_0000002628316232.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0169E813EAEC7BE9FEAB099257ADFFDEDD9FB3A7D8EA29D5B3C8927DBF50CE5 "点击放大")
+2. 使用HiSmartPerf工具抓取该过程的trace信息，查看应用主线程，排查卡死阶段有没有耗时特别长的函数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/XK9kg8OSSUCVk5eZCdWeWA/zh-cn_image_0000002628316232.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FEBDF1FC1E6E8AD796C44FD8BECCD4B88D5F272F70CAB147AB923E9763485E6 "点击放大")
 
 3. 从trace日志中看出，OnBackground函数执行时间超过了20s。
 
@@ -64,7 +64,7 @@
 
 ### 问题定位
 
-1. 当faultlogger目录下没有卡死日志生成时，使用HiSmartPerf工具抓取该过程的trace信息，结合trace分析，查看应用主线程，可以看到部分时间段无内容加载，进一步发现http请求执行时间过长，持续时间36s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G_U9_TH1RXKUvYl8t5iwVQ/zh-cn_image_0000002658675469.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE32E441DDD0C227EDAC4970BAD843FC7747A1CA5F80A4A67A5E473934DEC52B "点击放大")
+1. 当faultlogger目录下没有卡死日志生成时，使用HiSmartPerf工具抓取该过程的trace信息，结合trace分析，查看应用主线程，可以看到部分时间段无内容加载，进一步发现http请求执行时间过长，持续时间36s。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G_U9_TH1RXKUvYl8t5iwVQ/zh-cn_image_0000002658675469.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=641610EF7CDCF58CCBAC3F2FA65BD387D1EFCED6327B2BF0B401F3D2E2F28E18 "点击放大")
 
 2. 记下TaskId=-2147483648，在hilog日志中查找对应网络请求日志。 发现http请求报错，错误码为2300028，查询文档[HTTP错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-net-http)。
 

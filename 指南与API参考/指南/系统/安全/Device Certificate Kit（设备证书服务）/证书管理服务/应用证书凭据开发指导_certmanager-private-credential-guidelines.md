@@ -6,7 +6,7 @@
 
 您的应用可以读取已安装应用证书凭据的证书链，及使用对应私钥进行签名，但不能读取私钥数据（保护私钥数据的安全）。应用证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-overview)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/HfWbDI0OTYe8U3QqWoCNHg/zh-cn_image_0000002810524220.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=35940CF73C4F66DACC9871E313B52DC68DA96E0D49FBBEFCB23A95954C56487D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Rw-Po0orRZ-NOmx9C9ghRg/zh-cn_image_0000002812745370.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE531474EED6F5F71410EB03451B04E0588D6A2F33E0B28E13E967ECC0F1D572)
 > 说明
 >
 > 本开发指导需使用API版本11及以上版本SDK。

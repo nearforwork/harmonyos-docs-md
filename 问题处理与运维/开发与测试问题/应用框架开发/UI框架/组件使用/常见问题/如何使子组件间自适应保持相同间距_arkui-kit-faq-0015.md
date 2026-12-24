@@ -90,9 +90,9 @@ struct MeasureTextDemo {
 
 子元素（如Text组件）宽度之和小于父组件（如Row组件）宽度时，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9D7vBAgCSUa954u5bHj36g/zh-cn_image_0000002767982782.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0DDF75154E66848A669B7F5162E28C6A281445F3F7CAAC6FF437F0A881DF92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9D7vBAgCSUa954u5bHj36g/zh-cn_image_0000002767982782.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E2FE33768B6901B5280EA6B9015C5ACC6FE1F934F6B3A680B90E3146B0ACE1F "点击放大")
 
 子元素（如Text组件）宽度之和大于父组件（如Row组件）宽度时，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/T0JIibjXSSWAqJkp8LHhYg/zh-cn_image_0000002767822816.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A007E1706FD92012CCB2A002AAF4B4999611D83118B84F918EC5134F2DD2BCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/T0JIibjXSSWAqJkp8LHhYg/zh-cn_image_0000002767822816.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FD451B22544D650E7167DF95867AC5EBC087A35B0E703ECE79B0021487B91F "点击放大")
 

@@ -177,7 +177,7 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/h2VIGp-TTyaLddECOfZUUQ/zh-cn_image_0000002810366208.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA2A4629519ACAD7C140C5D96F5A5D8BDE7AF923EA4D1C373F151EEB090687A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/-vl_W2ojQz2mul_9R0h6rg/zh-cn_image_0000002840627223.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE1A248B9DA3815D91C849786C02BD36AEF25EE1D766532ED1CD385CBC5FCB36)
 
 ### 示例2（折线的动画效果）
 
@@ -300,5 +300,5 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_j62mwQ2T5KTwzGt7PcmNQ/zh-cn_image_0000002838526107.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF3575661F11702E373EA23F66EA28FE8BA2831D2B9A72BEB58A58B99D5BE07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/E9dmFELTS9WHLmTmD3OI5Q/zh-cn_image_0000002812587368.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE36270BAC2ED13BF13935A7BC359C618485AF170C1B29783C58A9710C326AF)
 

@@ -6,7 +6,7 @@ OHAudio是系统在API version 10中引入的一套C API，此API在设计上实
 
 OHAudio音频播放状态变化示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/NbqIekcsTAqXY2W9Pl7KAw/zh-cn_image_0000002838484351.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDBF656A9C92CBF04B3BAFB523111BFC72CB79A9EFDFF8027C35CAAF6585D4D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/dsHGwHpLR-Sliz4sd1qRsA/zh-cn_image_0000002840745413.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2CAE7DDC6ACBDFE9466CC48566716869AB02E57081A0036E8BDC9B6C2C4892)
 
 ## 使用入门
 

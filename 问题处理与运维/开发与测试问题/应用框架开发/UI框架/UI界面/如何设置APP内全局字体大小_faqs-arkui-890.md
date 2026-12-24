@@ -61,7 +61,7 @@
 
   效果预览图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E47F3AA1ABF4E74ADC21572DA86B02C05898679FBEDB7C6692497071D76BFC7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hZO0odKaSp2jWC5ygUW5zQ/zh-cn_image_0000002658798907.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=404016EA5E067536B6AB77BE46A9C34E4B94FC469C466FE981C336F6D45D0A41 "点击放大")
 
 * 方案三：使用ApplicationContext接口实现设置应用内全局字体大小。 通过setFontSizeScale方法设置应用字体的全局缩放比例：在entryability/EntryAbility中调用ApplicationContext接口，并使用setFontSizeScale方法，即可设置应用内全局字体比例大小。页面代码为默认Hello World页面，EntryAbility示例代码如下：
 
@@ -164,11 +164,11 @@
 
   正常字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F134028A89BC6AB41BAAF2B5819FE169DEB7294B402FF298A9241616831505 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/xaE_CWduQTe3MPqAmkZ9uw/zh-cn_image_0000002628559546.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE567A3E0428FBD8A423D9687E43962DB4B5021E429EB0459B1D3C4EBEC8BB80 "点击放大")
 
   设置setFontSizeScale(2)方法的字体大小：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFC7B80A6A0C7E2F9AF1827A0952A48CCBDF476BD6AF4162282D3BBFA1112D74 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/peB4ZdVNSYiDEa7dC-sgbQ/zh-cn_image_0000002658918857.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEF96C15EF8A1984D6E2F80E6B133556D38A99FD333DFE39DF017C105C08705F "点击放大")
 
 ## 常见FAQ
 

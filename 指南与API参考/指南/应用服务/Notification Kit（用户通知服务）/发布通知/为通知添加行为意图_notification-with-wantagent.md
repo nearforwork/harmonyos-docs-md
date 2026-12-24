@@ -4,11 +4,11 @@
 
 携带了actionButtons的通知示意图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BTzBcSYZTTKys8covdtSEw/zh-cn_image_0000002838484977.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=A10C14DE6ED339E7DC6A194A3767E67542981098C55DB576345FC7CDDF45A282)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/ULB9W4WkQwq36TYtPowSoQ/zh-cn_image_0000002840746041.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=640BAB4BB900E940D5A99F6CB7D53486B7969F9A6870E3F106B5D75A2A80E52E)
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/8mn6wgeyTtScmVDcWOQBGQ/zh-cn_image_0000002810365050.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A77C84232968FAB3857C21BF1F43B4C6FF5BB1911194F661303A0DD3FAC5E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/9r6pus7YQn-3CkA1xgw5gQ/zh-cn_image_0000002840626051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=24270C0032F3F11957DBA80966F4D0083DEED2A1318709787DC158220912E3C5)
 
 ## 接口说明
 

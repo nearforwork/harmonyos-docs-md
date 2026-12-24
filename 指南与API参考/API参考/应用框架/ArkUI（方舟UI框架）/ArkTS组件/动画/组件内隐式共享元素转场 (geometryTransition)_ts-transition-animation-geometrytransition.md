@@ -142,7 +142,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/QSDJE-QqSZ6vgnkVnKfGBA/zh-cn_image_0000002838486065.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE3A40296D85A93F40775B7C44B317C50464990F6BC59461E7A9F9CF8B746C63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/LHMKjfPBRwiLIzd2vqWj8g/zh-cn_image_0000002840747143.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=748AA0217655C858CF70B1D31808D10C801C3510993751FCF2166CD34F437354)
 
 ### 示例2（if范式下使用follow实现跟随效果）
 
@@ -230,5 +230,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/HBXXoeZ5S6GXCNSIusn60Q/zh-cn_image_0000002810366138.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB629F31D645655570B63263AED274AB24D39AC7F3EC235CE408781D0E2892A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/cufGcxXLTaqaw3bZ_zv4SA/zh-cn_image_0000002840627153.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=8241D43D3D525772F8F24A3FD90032DFD80EB054128610AC4B5A623FD5FE256C)
 

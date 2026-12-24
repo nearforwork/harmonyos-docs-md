@@ -44,7 +44,7 @@ struct S20250403171354570182 {
 
 change1()函数未执行，change2()函数被执行，问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/AcBDaqO4QjWUItAMN4bSyQ/zh-cn_image_0000002628770192.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B3C71B5A7715CEBE5CE8F5189E24BE2C7829095B70154534D45AF958E00E8A9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/AcBDaqO4QjWUItAMN4bSyQ/zh-cn_image_0000002628770192.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7854E10EF23331E58AC0F9160486C8017F28F19FDC26CF4B383E794A9224C74 "点击放大")
 
 ## 解决方案
 

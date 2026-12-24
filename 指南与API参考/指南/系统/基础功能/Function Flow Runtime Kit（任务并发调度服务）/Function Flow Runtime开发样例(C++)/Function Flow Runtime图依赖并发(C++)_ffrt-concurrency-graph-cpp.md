@@ -57,7 +57,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/TR6QFt9dQ2yktcgbn2sIHA/zh-cn_image_0000002810364334.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=B881E7FBEBB568FE4CB22D7154D6DD9AFA315A62B2838DD2D715551B48D95D6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_VTgjW93Rt6OsjM3x8a5yQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F469DE6B1E96EAFFF6AD17BFCEDE87C2546219BCBF9E454F872D4FD53C3B037)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -71,7 +71,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pwoqXi5JR66bh0eJ4W4nZQ/zh-cn_image_0000002838524231.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6D3AD8CE9DA9ECD09E1C7FB8FBE400FA706A79371298307FAFB0BA75326421)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Wf5X5a3LQuuEUGhVJzUYCg/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=425B74A6088575E37BE1F821E24355F118317F2AFDCB49576C1FF69A1D638E16)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -161,7 +161,7 @@ Fibonacci(5) is 5
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TYRe_8Y_Trid65TDgbBMlg/zh-cn_image_0000002810524330.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BB4A7FB9C85ED62C5D2138B13BDCFFB99A5A805236EACEB72E4807EA6FD808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FOiklMKoSi2sB-ER3yDZMw/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E713E0983757051E6C1FA83F02EDED0B367F991E211B8ED092F2E551724463)
 
 ## 接口说明
 

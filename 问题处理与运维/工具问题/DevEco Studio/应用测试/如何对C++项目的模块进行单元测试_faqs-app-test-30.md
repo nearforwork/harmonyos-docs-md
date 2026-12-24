@@ -10,9 +10,9 @@
 
 * [创建Native C++工程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-napi-process#创建native-c工程)：在DevEco Studio中New > Create Project，选择Native C++模板，点击Next，选择API版本，设置好工程名称，点击Finish，创建得到新工程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qADZuNK8SYuPIpO1tIcfuQ/zh-cn_image_0000002628569516.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=5307B67497F5D46C7CB9F1DC74606C177ABA0ADA3FA095DC4D87C3D8C8F51564 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qADZuNK8SYuPIpO1tIcfuQ/zh-cn_image_0000002628569516.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C536A61CC76A057FF0C08448A8D9B333FA748F14040CFB43DB8407A01B845E1D "点击放大")
 * [创建](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp#创建)HSP模块：鼠标移到工程目录顶部，单击鼠标右键，选择New > Module，选择Shared Library，并在"Configure New Module"页面中输入模块名，图中为library，启用"Enable native"选项。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/bf9KlmFRTYKGmZPNHLpDDA/zh-cn_image_0000002658928839.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFABA9C8F40DEAEF867B25B7A087388EBB8373C123E38F787165438868A68B1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/bf9KlmFRTYKGmZPNHLpDDA/zh-cn_image_0000002658928839.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3CA5DB7458FF75B1F8BB5EC8F0EC6A84503E5CB1D24587C69049794C11ED5BB "点击放大")
 * 在HSP模块library中进行C++测试，参考测试C++代码，鼠标右键单击工程目录"\library\src\ohosTest"目录，选择New > C/C++ File(Napi)，在ohosTest下生成cpp测试目录，在工程目录"\library\src\ohosTest\ets\test"下实现单元测试代码。
 

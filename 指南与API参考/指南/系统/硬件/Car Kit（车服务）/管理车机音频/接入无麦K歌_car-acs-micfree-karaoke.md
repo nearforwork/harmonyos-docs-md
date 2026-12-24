@@ -27,9 +27,13 @@
 * 硬件依赖：无麦K歌依赖车载音响系统及特定硬件支持，部分车型可能不支持，建议先通过[音频能力查询接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-acs-audio-capability)查询MIC_FREE_KARAOKE能力值确认设备是否支持。
 * 权益约束：无麦K歌功能可能需要付费并订阅权益，调用前可通过[needPay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#needpay)()和[isLicenseSubscribed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#islicensesubscribed)()接口查询。
 
+### 权限限制
+
+需要申请权限[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissionaccess_car_audio)。
+
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/klh0SbGSRXixfMrjuO3VwQ/zh-cn_image_0000002810524348.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C28C7563E2F3587A4753069CA139F56FB34254624AE8A80DE4A340D9AC996A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/7smcoOipT5uF6ktRqDLavA/zh-cn_image_0000002812745500.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=03B909FFC5480E86CBB4BF915FAA15EEDE883E56FFF0884CFFD732F23903CB88)
 
 1. 获取MicFreeKaraokeManager： 调用[getMicFreeKaraokeManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudiogetmicfreekaraokemanager)()获取到MicFreeKaraokeManager对象。
 2. 查询是否可用： 应用使用无麦K歌功能之前，需要查询该功能是否可用，包括车辆是否支持无麦K歌、无麦K歌是否需要订阅、无麦K歌是否已经订阅。只有在可用的情况下，后续操作才会生效。

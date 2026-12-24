@@ -14,7 +14,7 @@
 
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)、[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aBGOvdRiQD2rUIAUAL6NPA/zh-cn_image_0000002810363012.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BCE482EB203318247452E37401AAD172D18CD4163EC4DE6D92BC55502D19BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/UPsjK7MPSnSonmhtN5LqZA/zh-cn_image_0000002840624011.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=194DED10C8F115CFF0623AE3BF85408E6C8719726FFDCCE3448DE8A78F42C1CD)
 
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
 
@@ -137,7 +137,7 @@ taskpool.execute(correctConcurrentFunc)
 
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0MpJtWeUQx6YTReC0ejsOQ/zh-cn_image_0000002838522911.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DC983F6C71C1D69BD6B09C288B55684F14F48609DD57D97794E988353CFD24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/OgniP6kURGC3OYzaWMrHsw/zh-cn_image_0000002812584162.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF4D058F0F85446248066A0087180801267DDF399B8578CCF6573CD3AF47FFF)
 
 **反例**
 
@@ -229,7 +229,7 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
 
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yyuhjuPvR7OhSbVjhEJhTw/zh-cn_image_0000002810523006.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0A17CF628C90F1BF934961D57B32C45412D200F33EA8E9081320FACCCAE6B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Ii9FrwaORe2UbEOJfh5GFw/zh-cn_image_0000002812744164.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF7FD80A676DBA0EED894CA248053DE57D717D61802009537ED12F1C747EBD9)
 
 **反例**
 
@@ -320,7 +320,7 @@ taskpool.execute(task)
 
 在合适的场景下也可以使用[SequenceRunner](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-taskpool#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/gFMFB5J0QkW90-GRbbsuTA/zh-cn_image_0000002838482941.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=02D7475A0792F56E9E0184AB1D52C5175EA6F78491A9F6A0A9F77961880CEAB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/HPgHie2NS4KBPTpeAbR4Rw/zh-cn_image_0000002840744007.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CE4BCFA7EC10226FE6E36EF1169ADE035EBBEE1C1DCD4223CC66DE2481A58D9)
 
 ```ts
 // Sample5.ets
@@ -612,7 +612,7 @@ ArkTS的执行是在单线程中进行的，这意味着异步函数不会自己
 
 一般来说，对于异步任务，开发者在ArkTS线程调用接口，对应接口会返回promise并挂起，异步逻辑则在工作线程中执行。异步逻辑执行完成后，通过线程间通信机制把结果返回到ArkTS线程。回到ArkTS线程后对应的Trace表示为Napi complete，在这一阶段会调用napi_resolve_deferred。
 
-当Promise状态变为fulfield之后会执行微任务队列，即执行开发者定义的await之后的逻辑或者then的逻辑。这段耗时和微任务的逻辑和数量密切相关，Napi complete的Trace也会统计这段耗时。这段耗时并不是系统造成的，而是开发者自己的代码的耗时。如果耗时较长，例如在forEach里对返回的数据做复杂的加工处理、渲染UI等，可能会有掉帧的风险。
+当Promise状态变为fulfilled之后会执行微任务队列，即执行开发者定义的await之后的逻辑或者then的逻辑。这段耗时和微任务的逻辑和数量密切相关，Napi complete的Trace也会统计这段耗时。这段耗时并不是系统造成的，而是开发者自己的代码的耗时。如果耗时较长，例如在forEach里对返回的数据做复杂的加工处理、渲染UI等，可能会有掉帧的风险。
 
 ## 示例代码
 

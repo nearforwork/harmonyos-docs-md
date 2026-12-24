@@ -47,7 +47,7 @@
 
 新增全局复用能力后，在最上层组件Index上声明全局复用池，可以提升子组件的复用效率。在if切换组件时，ChildComponentA下的复用组件ReusableComponent能存入Index上的全局复用池，然后在ChildComponentB中的ReusableComponent创建时从全局复用池中取出并复用，避免重复创建复用组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Y-GHF5_zRwSc6AstVTrVXQ/zh-cn_image_0000002810363064.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF55A084CF6FCAE5648F14E4E7435C851DF6047895D235893B1D6C1FDE986C27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/7AO6_AlcQUWTVGb4J_1Lng/zh-cn_image_0000002840624063.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D6370B94B224E8BEFD187FA0F120F8562D200F943D3C18E465A2E29B186BC6)
 
 默认复用池实例代码：
 
@@ -178,7 +178,7 @@ struct ChildComponentB {
 
 **"shared"**：拥有@Component/@ComponentV2类的所有实例共享单个复用池实例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/3iOSyB6aScuelQZ40BwXIg/zh-cn_image_0000002838522963.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8B241645A8FA0A650DCEDCA61D3EBF185AC6EE62085B2410BCB833457E3183)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/BTCoE1fiRySuZr2bxIJsbg/zh-cn_image_0000002812584214.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A117B3D676DEE872C3FB8640BEB85B683C1EE38753D1CA6F0EBABE67524E46)
 
 shared复用池的生命周期：
 
@@ -195,7 +195,7 @@ shared复用池的生命周期：
 
 **"perInstance"**：拥有@Component/@ComponentV2的每个实例都有自己的复用池实例。复用池的生命周期与其拥有组件实例的生命周期相同。当拥有组件被销毁时，其复用池和其中的所有回收组件也被销毁。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/wB-bnd0mQAyqF96D2qATSQ/zh-cn_image_0000002810523058.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71F09A9818DFCB6483976DFBB7D9998493FC2AB119AF7CBDE4DF7370AED8A63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/x0X7wHbkR-aCcbIsfs36aQ/zh-cn_image_0000002812744216.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=B974D35F651440E82DA36D3D4A1C3C20B2F1373F4933F71C7DA6D2E7D5B62255)
 
 具体perInstance复用池示例代码，参考使用场景：[使用@Provider/@Consumer的独立复用池](#使用providerconsumer的独立复用池)。
 
@@ -332,7 +332,7 @@ struct CompA {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uLrNKGLOQCGx0LkqkgPOhg/zh-cn_image_0000002838482993.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7798BA7F11B77D7A67F44D1541F02647C79C016C8EC71E015A2F07F582852051)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Noabv3SRQEuBv-UYdObTkw/zh-cn_image_0000002840744059.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=38561FDA917271C0A77E1B9EB296CEE96C2697A188A7E6EAC490487B2606D5B2)
 
 **启动** --- 6个ReusableCompA子组件被创建：
 
@@ -475,7 +475,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/xCQJxJzTSZGZOUO-WmyIEA/zh-cn_image_0000002810363066.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF3A548EAB173836FD790ECFC312C7060EF18A6858F7F4F954671104411DBE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/0MEo6zGpSHaM5NI5gdbbJw/zh-cn_image_0000002840624065.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=52C66D52CD6688EDDE19FDD7E784E574F93F92B0007467C407A3E4B9BCB23D75)
 
 **从ReusableChild切换到Child**：
 
@@ -670,7 +670,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/L5FRqlfrSLmydVfrH7qJbA/zh-cn_image_0000002838522965.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=77E752C6FF1304046BE0BC9F7F736D5F081F4688DB1ACDAF1E3E919B2E2E5AA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8ndY-dMwTyKek-yUWIQZYQ/zh-cn_image_0000002812584216.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=B80EE7A7571C9075E7AD49E4E11D19467B48298AEF416A55C350D2C9FA61C117)
 
 **启动**（GlobalChild可见）：
 
@@ -829,7 +829,7 @@ struct PoolOwner {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/eF9RW4POR5OlVuV-0_tcyQ/zh-cn_image_0000002810523060.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF592C37C172977438733A81570AE61E738957E7EF20AAE62094D12E0A8C83B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dOlh51rrRoCsysqF1De8ZA/zh-cn_image_0000002812744218.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=23807ED82E90CD92FC3AE9B75A943192099691EE24D78FFBF4455ED344F4222D)
 
 当所有3个都被关闭时，getReusableInfo(TestChild)（不带reuseId）返回一个数组：
 
@@ -962,7 +962,7 @@ struct ParentA {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/doVzwCpoQw62hRZEwWa2nQ/zh-cn_image_0000002838482995.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=82187D27EC42CF9EC8CD161B7C208D050F80ED6CE89574301D171423D52F64C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/5b7echvyQU2kZaUwQuCD-Q/zh-cn_image_0000002840744061.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CFD83E49499F91709C1146E6CA5504177E3106F47681A6A7414E448206C44C0)
 
 * ChildA使用EntryComp上声明的全局复用池，因为EntryComp复用池配置poolAccepts接受ChildA。
 * ReusableLeaf和它的父组件ChildA一起进入EntryComp的复用池中，不会进入ParentA上配置的全局复用池。因为父组件和子组件被一起回收时，父子组件都会进入接纳父组件的复用池，子组件不会脱离父组件存入全局复用池中。
@@ -1068,7 +1068,7 @@ struct CompA {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/g85g-TfPQOCgmP9uwahMsA/zh-cn_image_0000002810363068.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E8B910AEAEBE691F94613E2F0F88E1A5AD26FE2A5173FD079023C906421D208)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/oi9F5mzISPySscVMwbOntA/zh-cn_image_0000002840624067.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9CDC872C0EB597F9B5430F8FE9E0F62E3AE8DBBD1D57A639F24860E2D13A89)
 
 执行序列：
 

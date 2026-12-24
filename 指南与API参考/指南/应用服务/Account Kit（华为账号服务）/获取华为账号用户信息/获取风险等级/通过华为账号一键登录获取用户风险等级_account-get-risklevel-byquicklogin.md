@@ -12,7 +12,7 @@
 
 **图1** 华为账号一键登录（用户首次登录应用）获取华为账号风险等级流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vwUVnoxFSyqxHvob8fFF9Q/zh-cn_image_0000002810364728.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F87074AF9D451619A46C82755C16C8A58C859622D77CE90C58F8F49756DF7C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/nUTUv6FETV-_nkOTokTlUw/zh-cn_image_0000002840625729.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE1FACE5236CF36EFDDCE4D1AA6F04C76CE76B7D7AFBCD2FAED9CC27B9CF856)
 
 1. 参考[华为账号一键登录业务流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone-unionid-login#业务流程)，确保系统账号已登录，匿名手机号获取成功，且用户首次使用华为账号登录应用。（如用户非首次使用华为账号登录，可通过[华为账号其他方式登录获取用户风险等级](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-risklevel-on-demand-acquisition)来查询华为账号的风险等级）
 

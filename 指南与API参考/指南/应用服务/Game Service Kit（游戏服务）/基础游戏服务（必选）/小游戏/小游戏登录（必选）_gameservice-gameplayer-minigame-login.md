@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/--NgTL_fRTOS97w0HPvbbA/zh-cn_image_0000002838524773.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52B9AF0DBE8CDF5C38B0342096431DC9E18E811BAB5DC08348C54DB6B9A25D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ZhSU-jieQyenmXl2Bkz8VA/zh-cn_image_0000002812586020.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF308978FB3BB7A438AF5A3956099B7066FE8F8343645872A1A20BA1EBD7DE48)
 
 1. 玩家启动小游戏。
 

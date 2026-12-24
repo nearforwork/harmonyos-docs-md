@@ -2,7 +2,7 @@
 
 ## 问题现象
 
-1. 创建新工程时，Create Project为空白。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/PPRJ7XJySHySKfLJDV8FdQ/zh-cn_image_0000002628405062.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=268C9ADD527592CC5E660D57F4E39F54BB9FAF034B6DAEED99E8CED702037FDD "点击放大")
+1. 创建新工程时，Create Project为空白。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/PPRJ7XJySHySKfLJDV8FdQ/zh-cn_image_0000002628405062.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4344FE4DF4FF474286A7A960771B4A31B19F4CBD799E1B79C6BCD4A56041089D "点击放大")
 
 2. 环境变量JAVA_HOME没有指向有效的jvm。
 
@@ -10,7 +10,7 @@
    The environment variable JAVA_HOME with the value of does not point to a valid JVM installation。
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Mk6EaMRgSvGoQMupPDfQpQ/zh-cn_image_0000002658924283.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2793FFF176B967CF6AD33E4232E7F639106DDA91F2F3C09B0FBB0B1D667F95F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Mk6EaMRgSvGoQMupPDfQpQ/zh-cn_image_0000002658924283.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=D17426B8FAA72786DE7992677944519BD5E04548700EA15586E5B833E40E0DF2 "点击放大")
 
 ## 背景知识
 
@@ -20,15 +20,15 @@
 
 解决问题的核心思路就是jcef有没有打开，按照如下步骤进行排查：
 
-1. 检查DevEco Studio是否存在报错：Too many restarts of GPU-process (jcef)。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_G5EQmxCTuSVhdKYRcAA4Q/zh-cn_image_0000002658804333.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B78D30EB0C1CBE11D88B2FEF4A3CBAD69B77FC296F962F2C643ECABC97E5C79 "点击放大")
+1. 检查DevEco Studio是否存在报错：Too many restarts of GPU-process (jcef)。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_G5EQmxCTuSVhdKYRcAA4Q/zh-cn_image_0000002658804333.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FC10DD4AA54B86A7CADCCECAB14FDF13CB7C6CBD170BDEA1C78A834413351D3 "点击放大")
 
 2. 查看DevEco Studio依赖的jbr路径下，jvm.dll与chrome_elf.dll是否存在，如果不存在很可能是被杀毒软件误删除了。 jvm.dll路径：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/aFwbXIhYRDOO_Ay4_0UchA/zh-cn_image_0000002628564972.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC647ABE34C9E35B9135A5CD92F2A93EFC0C97E1E472EA6B12D83AD3D70FEDF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/aFwbXIhYRDOO_Ay4_0UchA/zh-cn_image_0000002628564972.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F1DB4F15D0763667740272E74E112FE0FA09144D46D5000B81E5612F213BF41)
 
    chrome_elf.dll路径：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/4IH5h1XJS0qMahlU0njtEA/zh-cn_image_0000002628405072.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=136FAD87A76A72BB83D3E3AFDF1F96A6F49E4EEC1AFA0F402754D76A9E1AB592)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/4IH5h1XJS0qMahlU0njtEA/zh-cn_image_0000002628405072.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B64C4666FF80373DA9A744AE4F35A909577CCF8BBAFEE1E31655993BC75087E)
 3. 开发者的环境可能和沙箱环境是否冲突，检查ide.browser.jcef.sandbox.enable=false是否勾选。
 
 ## 分析结论
@@ -41,7 +41,7 @@
 
 根据如下建议修改，查看是否能解决问题（不是所有选项都要改掉）：
 
-* 按照图示开启jcef.gpu.disable：help->find action，输入registry，点击生成registry界面；registry界面中勾选jcef.gpu.disable选项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/H6nUji8PROCJEOIzCsI57w/zh-cn_image_0000002658924287.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFF65C2EB4EC6A803BF7FF27EAD57D8B309BCBAA0917B8A726732811AD08A27 "点击放大")
+* 按照图示开启jcef.gpu.disable：help->find action，输入registry，点击生成registry界面；registry界面中勾选jcef.gpu.disable选项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/H6nUji8PROCJEOIzCsI57w/zh-cn_image_0000002658924287.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2AFDE7E7FEAD0DADE25A2D1F2DC598EE84A02011C2836F3CF1C47E7AF665907 "点击放大")
 
 * 找杀毒软件，将文件添加到白名单并恢复文件。或者重新安装应用，在杀毒软件提示拦截的时候放行。
 * 直接添加ide.browser.jcef.sandbox.enable=false，通过Help -> Edit Custom Properties...打开对应的配置页面，在后面添加ide.browser.jcef.sandbox.enable=false即可。

@@ -2,11 +2,11 @@
 
 ## 获取NFC标签数据
 
-1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰一碰标签点击"查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Jd0XBjovTISY4igdrs1BZQ/zh-cn_image_0000002719089056.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C677C0192B26C2AD9A5D2CA51050F49A94D78A92F016124AFBBA07927E52E1A0)
+1. 在标签服务的"HarmonyOS标签"列表中，对已生效的碰一碰标签点击"查看"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Jd0XBjovTISY4igdrs1BZQ/zh-cn_image_0000002719089056.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=28571DFE5AD3A4287C6A884557CF99FCE7ED00B155A20480A787BB01C82DCBB4)
 
-2. 进入"标签详情"页面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/PbeudAmdSv6-0biR2Epr2A/zh-cn_image_0000002718929136.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0357EC5C9B826E57C3B68B317474030160BBC09CCA1D699D8E2E9312A667DC4B)，获取NFC标签数据。
+2. 进入"标签详情"页面，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/PbeudAmdSv6-0biR2Epr2A/zh-cn_image_0000002718929136.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FB55EFD8ED546A7FF515487D9A372B52402B2CA4863FEE812A4476F23AB067F)，获取NFC标签数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/4nXAF9sTTZaqSl3zJzK72A/zh-cn_image_0000002748528959.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE5B5F87E3196AB22CCA255D5F304D81E9CDC4C5EA7205C77F6D21A213C1CF0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/4nXAF9sTTZaqSl3zJzK72A/zh-cn_image_0000002748528959.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=505815D57EE2D104EAB70E642C2EE373AE103E72BCF98E1BB6E0B49B3B92CAB6)
 
 ## 烧录NFC标签
 
@@ -32,6 +32,6 @@
       * 标签内容：填入NFC标签数据。
       * 自定义Uri、额外包名：若需兼容其他自定义软件包，可配置自定义Uri及额外包名。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KnHBBp6qT3aR4fvvAdFB5A/zh-cn_image_0000002748528961.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9541EC376EE70661ACED239C11CA34EF36AB9F99CBEC675D10663FE90D0C056)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KnHBBp6qT3aR4fvvAdFB5A/zh-cn_image_0000002748528961.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB994733018E62AD24F91B092DAB2C1F1E7ACF5EA6087C38627A482E03C3D840)
    2. 将标签物料贴近手机NFC感应区域，点击"写入标签"，等待提示"已成功写入标签"即可使用HarmonyOS 5设备验证碰一碰体验。
 

@@ -15,27 +15,27 @@
 
 1. 开发者登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，点击"应用管理"，在左上角应用卡片处选择待处理退款订单的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/kfMuY1coT3-MsJX4Oycujw/zh-cn_image_0000002838484845.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=445B294122B562821C2C8EC16AD48D15A9B60EB119CC1D64E3EDC2F28BF01B81)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/87W3maJLQ4-G4TTKR3mDgA/zh-cn_image_0000002840745909.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB4C59C1A59CE89B802B4B5A9E0C38B8CD5736B7EE2E74D084809C030AC96D54)
 2. 在"推广运营"页签下，点击"产品运营 > 退款管理"，查看用户提交的退款申请，处理退款订单。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/8HK8t8zuSsa6vOlxZGlKOw/zh-cn_image_0000002810364918.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE47606CBFF2A545F8A48D188494DA15E3A7837EF72B0F73970F72CBA56A9542)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Zw-tTH7bQgOPi6xbQO1lkA/zh-cn_image_0000002840625919.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=809A88CADD86BD4F6A86981104ADEF51F16523B76EDBDA44D6E2244E95D8CEE2)
 3. 审核或查询退款订单。
 
    **同意退款**：如果开发者同意退款，可在"退款金额"下输入可退款金额，点击"同意"。在弹窗中点击"确认"，即可完成退款。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/nRG9M4l2RmOJSKsRNTuRCQ/zh-cn_image_0000002838524817.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C13B7523860FD9ED54E27EA0F91E96F4E79540D9218BF36641F2E3C936B01C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/bIVhQ98wQEyNs1aPF8Jk2w/zh-cn_image_0000002812586064.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFA5EC1A911ADA6931EAE64CE7B10D505D26097C8732AF7326006613D158C57)
 
    **驳回退款**：开发者不同意退款，可点击"驳回"，输入驳回原因，点击"确认"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/OmpDKUvHSeOkJlcMBgoSZA/zh-cn_image_0000002810524914.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C0F66522DF4C300BD3D7957A0DE750CD38406EF5B8D7E602FF93371FA7048BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/-ABb9GF8QcC-V5b2hcsZPQ/zh-cn_image_0000002812746068.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2729FC462CEFB21766718656A82904F351DFEEBE68A2738B21024530FF74413A)
 
    **退款详情页面审核退款**：开发者也可以在退款详情页面审核退款，输入退款金额后选择"同意"或"驳回"，点击提交，完成审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/z2WZdtYHRkKvrt-js4fvgw/zh-cn_image_0000002838484847.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6582A591CAB214387FB2F2834D17205A620F3C78B0F3292E162158747113D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/xwlGfP2JSkiDb8rduegxWg/zh-cn_image_0000002840745911.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A25FFFECA4052AA9614C41A0FC0B5963B80627E531BADBC894D27C66881C84)
 
    **查询退款订单**：点击"已完成"页签，开发者可以按退款单的"申请时间"由新到旧或者由旧到新的排序，展示已处理的退款单。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/M_HWjJ6USO-JzXapVZ6jUw/zh-cn_image_0000002810364920.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3D10A938E87405F304DF9E5E27DBAE23D13F682A3744B94137E2982683420F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/KSWFHyzUSbm0zsnQ8NeFPQ/zh-cn_image_0000002840625921.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCBFA7D7D1F3C9BC430CD70BE70A4ABBFCDDCA0F4171DF26A75ECC92A128DD28)
 
    退款订单状态如下：
 
@@ -61,14 +61,14 @@
 
 1. 在"手机设置 > 华为账号 > 付款与账单 > 购买记录"中点击待退款的订单，跳转至详情页面，点击"对订单有疑问"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/M-bVS7eXT8Kj6jKp1c6K4A/zh-cn_image_0000002838524819.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=193238CAE7E3FDAB7A306E6684FF9D2F58DA6F6C79E60467A891FA7589497013)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ke21QM6wQi-uLmEIC-lFxg/zh-cn_image_0000002810524916.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F01486AA08DFE4411246DCCFAD2A80BC843407F098B0B41F8AC8FDB23F29A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/md1NzlYAQLaulg0R3ccVJA/zh-cn_image_0000002812586066.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF556066EEB8E446758E5FEE63C3AE7EA457597CA93B21BF8C447DA10A0A7BE)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/JvDEKVrqTM69uYuQjFJDgg/zh-cn_image_0000002812746070.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=60426850E14C8F48980D95BDF1169F6239B81AF2AE9D209222544D917BCC798A)
 2. 在"对订单有疑问"页面，点击"申请退款"，选择退款原因后，提交退款申请，提交后等待应用审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/5tiHlVeqTSWtf_UumYTCTg/zh-cn_image_0000002838484849.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=CACB13C0CAC4329B7E162300F67AD6FABE9740C35A9667859191D901322BB849)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/4EUONb3tTmessHjksPaUeg/zh-cn_image_0000002810364922.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C070319FE3AA36DB2A652E825D8226C22D0D4C5CF3BDBDD061DC31317EA720D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/cXn9x72jTIaGIQT7swMg8w/zh-cn_image_0000002840745913.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=C86BB28CE49FE31F0B5D590A18E14CFB349547E92B2FCBD2A9BB65531B83F3AC)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/3lVQBFkuTHyk7SZDIUQPzw/zh-cn_image_0000002840625923.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9451D4E46C610E978DD84D7E0ABBDA53A74993AAA90B237E0D4B0AE654B2ACFF)
 
    用户提交退款后，可点击"查看退款记录"，在"退款记录"查看所有退款订单的退款状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/XCHWk7WyT6S2DS4FECMhJw/zh-cn_image_0000002838524821.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D22C24DEEF2535CEAB866360870EFF5BBC10B426D50B18D046799D45C491B23)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/uTz-SnJLQM-QDRU5C3ULuw/zh-cn_image_0000002810524918.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3076AD8D14811029032BE8D7105F6D900B011773EB5BB236ACC530120C8475D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/fhjrTAfiQkq6fm2of84xhA/zh-cn_image_0000002812586068.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=4156D1FBD7B21E0F33135646B9563A1E65DD0FC3EAB4CCCC274D10DE3CDBE516)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/L1VjBVBUSlerjThtfRwk-w/zh-cn_image_0000002812746072.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=F74FE0725AF72A7D6D7AB78201E594CB63DC9458CACFA329454C28488B5B48CC)
 
 ## 应用内接入退款入口
 

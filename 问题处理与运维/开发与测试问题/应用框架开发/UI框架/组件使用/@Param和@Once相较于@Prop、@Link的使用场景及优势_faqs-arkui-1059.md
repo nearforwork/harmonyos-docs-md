@@ -44,7 +44,7 @@
 
   场景一问题现象如下（当传递普通变量时，在父组件修改不会触发子组件刷新）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TZdJ_9i5SNW6gn6KJMEqXw/zh-cn_image_0000002658806467.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE72D40124E8236ACF9F9D9C754931BB966E5D2A0D444389C53C71D18CCCE899 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/TZdJ_9i5SNW6gn6KJMEqXw/zh-cn_image_0000002658806467.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FAC1967119E1F093E677231D7A0E0A3022A15A89FCA9C213371ECFE2C57DB49 "点击放大")
 * 场景二：如何将V1的@Prop、@Link迁移至V2的@Param？
 * 场景三：状态管理V1中由于@State、@Prop、@Link、@Provide等装饰器均能接收参数，当多人协作开发时，复用他人组件的过程中若存在过多的参数，应该如何分辨哪些@State、@Provide装饰的参数需要传递？问题代码如下：
 
@@ -216,7 +216,7 @@
 
      场景一实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PDNuXXeyTkKRTCCYq_8NnA/zh-cn_image_0000002628567114.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3B8AA2AE20B8C3E1E0B701B0E73994BD88CC9FC34B92EA0624312F3A734EF8 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PDNuXXeyTkKRTCCYq_8NnA/zh-cn_image_0000002628567114.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E238E26EB765B4C7BFA02A070B0187384572798C3BA5C89AEDE863044CD87B "点击放大")
 
 * 场景二：V1版@Prop、@Link迁移至V2版@Param的方案。 @Param与@Prop、@Link的差异与迁移方案详见官网：[@Prop->@Param](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-migration-inner-component#prop---param)、[@Link->@Param/@Event](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-migration-inner-component#link---paramevent)。
 

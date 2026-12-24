@@ -220,7 +220,7 @@ struct AppStorageV2ChildPage {
 
 以上示例效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/dKFyCesyRqKfn7xRp2RMyQ/zh-cn_image_0000002659060263.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9EFE746A6CEDF751D032791B5E34A26C5BDE165AD79A457A62007579036C259 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/dKFyCesyRqKfn7xRp2RMyQ/zh-cn_image_0000002659060263.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9E1E83E0CAF5BDCBA43AD0EBFA530AB92CC2B77BA6223F787280B9DC79C58E "点击放大")
 
 ## 总结
 

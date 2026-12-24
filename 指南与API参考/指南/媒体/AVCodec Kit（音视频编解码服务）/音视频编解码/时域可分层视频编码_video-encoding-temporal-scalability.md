@@ -10,13 +10,13 @@
 
 **时域可分层视频编码**，是指能编码出时域分层码流的视频编码，下图展示了通过参考关系构建的4层时域分层码流结构。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/2BFPAqPaQXqfOMwgYor6uA/zh-cn_image_0000002838484373.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=6862B367AE56C0BB31F77E240BE0DAA7E5E28A7B3E25CA9B732BE278A10333D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/M6EE_MLrQuKp-w1JtrbYvg/zh-cn_image_0000002840745435.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC57351791FE3B02FD9E947D6474BF1DC46FA47F71D8C6BA6B729E1973F4568)
 
 从高到低逐层丢弃部分层级的码流（丢弃顺序L3->L2->L1），能实现不同程度的帧率伸缩，以满足传输和解码能力的变化需求。
 
 如下图所示，这是上述4层时域分层码流结构丢弃L3后组成的新的码流结构，能在解码正常的情况下实现帧率减半的效果。其他层的丢弃同理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/5KIPdhzDTPu5o-TM58uewg/zh-cn_image_0000002810364446.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=94C44B414D13B996E052B7B9E8324F099EFD4E35D0612BD07F94F3A2B12375DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ECPlE4hJQSuWMExNzHWX8g/zh-cn_image_0000002840625447.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFE7C1C1A029CB4CD05ADD28FFCAEBEF1AEE170C06EAFEF3AD69FAF47E73DB4)
 
 ### 时域分层码流结构介绍
 
@@ -90,15 +90,15 @@
 
 使用举例1：TGOP=4时的相邻参考模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/CorHnrjITOqjaBwyeA6KHw/zh-cn_image_0000002838524343.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4EFA2D92EFF8F33C480562F03AACE4FBC8D62B40CCDA21D43991DF90BBA9EF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/bYrF8iB6SnWRM4UFCng2Aw/zh-cn_image_0000002812585590.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=57189D78FEAD2B22F84747570B03F4F2F312DB7C879FDFA8E4D2C657FEAEE947)
 
 使用举例2：TGOP=4时的跨帧参考模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bl46rrlfQVeCi_kd1u0akA/zh-cn_image_0000002810524442.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8AEF058AA3B811EB4EFCBC4E41FFDC2294D28C471BB6D810EA3BF9F3F6E662)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/m3WpKBxfT-udRiwjiUjQKg/zh-cn_image_0000002812745594.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF181CFACED4871A2F888538B2789D49E14EF76E72B051FBE76F4DB230E7E839)
 
 使用举例3：TGOP=4时的均匀分层模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/m9Rs0SrpQOa3DA0f0SKt0A/zh-cn_image_0000002838484375.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C0E028101E1F2E983B4ABF6623BD7B499647009114E708413319ED3CFAD7B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/h8oNw8jHT1qe1jNxYUMqDA/zh-cn_image_0000002840745437.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6276309A9F032590066E3FD679F387CF40C1A255E557A584ED45CD7BBADB2A)
 
 ### 开发指导
 

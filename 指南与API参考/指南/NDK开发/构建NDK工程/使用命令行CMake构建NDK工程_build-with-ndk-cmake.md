@@ -43,11 +43,11 @@
 
      右键点击我的电脑，在下拉框中选择【属性】，然后点击【高级系统设置】，进入【环境变量】，找到【Path】并点击【编辑】，接着点击【新建】添加路径，保存后退出。其中添加的路径为SDK目录下的 native\build-tools\cmake\bin。最后打开cmd（若下一步不能够实现，请重启电脑尝试）。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/cZBOvethRHewkTl78K9wkg/zh-cn_image_0000002838525265.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8A325652AFAF44ED00364C7E642E26DF8C04ACF1C01894FA0C43B5019B708E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/SuhsRtbrT7qXK6fG7HyCTA/zh-cn_image_0000002812586512.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCC2FB550E99DD46E88442948756D091BD84C1DD34D18459FDB44CD473AA368)
 
      打开命令框，输入cmake.exe -version，命令行正确回显cmake的版本号，说明环境变量配置完成。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/aNmEJ9-YTwWaMU4kyN19oQ/zh-cn_image_0000002810525362.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6F763F4B5D374875E626B96B97B58C5F6C433F2CB01BAD5659560186F52865)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/x6Bt0a5NRkKYb23utnlTqA/zh-cn_image_0000002812746518.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=193773ECA2DE83C835B11EB90B15FFC70575C2ACE6A1270A8B119A89794F6EB7)
 2. 查看CMake默认路径。
 
    * linux 和 mac 系统环境下
@@ -183,11 +183,11 @@ sum.cpp源码
 
 在windows下使用cmake进行编译，与linux下不同的是，使用cmake要加入参数 -G 选择使用的生成器，直接回车会列出下面的生成器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/vWq7ef0hT1ap0ICm_Bw0DQ/zh-cn_image_0000002838485295.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F210D915E0BCC004820BA2690807811228324A95912322C2AEDD84AEB1ADA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/iBktKPDbQAK1djcu8xUqnw/zh-cn_image_0000002840746359.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E706203DD95E407E82AC3D44DA980F57E08177386C5D6F5DFCB0A99FDA0C970A)
 
 这里使用的是cmake .. -G "Ninja" 引号里面跟的参数就是上图查看的环境所支持的生成器，这里ndk中自带的生成器是Ninja。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/5DNn_F92QEKtYgKU23u-kg/zh-cn_image_0000002810365368.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=27AB52F53775396AF9FFB1729540C53F9A31D6AE8B2DDE4AB22FE39DC5C022E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/SG0WUtL7T7iDDzj9T86_dA/zh-cn_image_0000002840626369.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93CA4EAE3BDC4BFE9D126E0A3BA7D851947F9B76E621402C9CFD374CD44E146)
 
 1. 同样在工程目录的模块目录下创建 build 文件夹，进入build目录并执行以下指令：
 
@@ -201,16 +201,16 @@ sum.cpp源码
 
    执行结果如下图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6L5eZEYVSiSXG_tQv2E8NA/zh-cn_image_0000002838525267.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F6BCEE6CD59983DBF48B9173E348A31FA4392271386E50927596DF3BD30682)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/mydvOpWPRbmVukXabY8Nsw/zh-cn_image_0000002812586514.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6774EF246FA004F9B7E117C3D9730E0F96A5579F931BEF33ED273F6CF19FF058)
 
    这里生成的build.ninja文件就是我们需要的。
 2. 执行ninja命令编译生成目标文件，产物位置如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Y8k2XZbPR2qduXyjMPRy8g/zh-cn_image_0000002810525364.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE5BEFC79B775FDA2DEC162778B81AC8E984E1D99645662D0C5FFC47153C6DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/-jNIEmcbTSypuOYjE5DL1w/zh-cn_image_0000002812746520.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=1508ECE23D7410D2BF9238808E2F31E773CA86F7D8195E5472D0A115843FC0ED)
 
    ninja -f build.ninja 或者用 cmake --build . 执行结果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ErRQzL_oRMis9khBJU9HSw/zh-cn_image_0000002838485297.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF797401545C8FE93996E32CBF42B06081507998BC6A1BC7120D23D66A52369)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6EQg0VcTT6yyEo8rdPVB0g/zh-cn_image_0000002840746361.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=5975AD90559733507B3D6211BE3505CC16BDD7426D3F0E1817FFA5AF0231DFCF)
 
    编译生成的可执行文件位于创建的build目录下的src目录中。
 

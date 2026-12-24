@@ -4,7 +4,7 @@
 
 DevEco Studio热重载启动应用报错：JSONException。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/2y9d9Y8bT1qB4Sb20nNp5A/zh-cn_image_0000002628554894.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=609FF51DCA4D18AFE7AEC60EBB17459E2640AE3F7FDE16F17223BD42D8EC706B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/2y9d9Y8bT1qB4Sb20nNp5A/zh-cn_image_0000002628554894.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1767E34008BF0DBADACED4CACA8FDB127C62C6882EB3D552444C1273886EC90 "点击放大")
 
 ## 背景知识
 

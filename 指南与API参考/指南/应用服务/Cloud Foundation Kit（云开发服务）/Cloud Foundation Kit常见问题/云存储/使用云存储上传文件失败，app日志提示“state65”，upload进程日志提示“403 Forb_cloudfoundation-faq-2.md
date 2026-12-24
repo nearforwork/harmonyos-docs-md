@@ -6,10 +6,10 @@
 
 * app日志提示""state":65"
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BMMKAsbRSlKi8u0OllSfBA/zh-cn_image_0000002838524749.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB42E25DF475246FB91172874180102209750B56C162417A3A1962886FD60346)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/XOM3N2UQSeCas_kptDlUuw/zh-cn_image_0000002812585998.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F9BCCB67CC930EB48FC836F31DEF63CE948CC93520C3FC05E050F0A04A123B5)
 * upload进程的日志提示"403 Forbidden"（通过设置"No filters"模式、过滤"C01C50"关键字查找）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8-6ZBiiJQXa4cTya-7fcrg/zh-cn_image_0000002810524848.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3D49D999FDCB5C26FCCFD7970BA11CAFEA77679C55E846F593AB53CC3F63F4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/0gWrhiJcT8OkSnEmlO1A9w/zh-cn_image_0000002812746002.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B260BEB58B19A3E156AA9CC87DFC94BECD00552021535E302E18A97DCD758AE)
 
 **解决措施**
 

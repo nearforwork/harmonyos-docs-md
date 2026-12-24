@@ -9,7 +9,7 @@
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Jt3CYmI8SlOTj9XprbZuOg/zh-cn_image_0000002748609227.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB57971281DC1DC38FB9A5450D8F825C22F4A370E19B20646001D060C210750F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Jt3CYmI8SlOTj9XprbZuOg/zh-cn_image_0000002748609227.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=346022C0ADB88F8F2DA45BF4934153FE029B5E137A2D56D4B65E80499F1E7779 "点击放大")
 
 1. 自有账号登录，并获取自有账号的用户授权信息。 当用户登录开发者的服务器后，将其登录信息（例如用户名、头像信息等）发送给开发者自己的身份验证服务器，身份验证服务器对用户的身份进行验证，验证通过后，用于身份验证的服务器会产生一个自定义的令牌（例如Json Web Token），开发者将此令牌传递给HarmonyOS 开发者中心。
 

@@ -15,16 +15,16 @@
 3. 左侧导航栏选择"推广运营 > 增长运营 > 远程配置"。
 4. 选择"配置项管理"页签，点击右侧"添加配置项"，添加新的配置项内容。 配置项的名称需与应用中对应的配置项保持一致。配置项可以配置多个条件值，即不同条件下，设置不同值，条件值设置请参见[配置条件管理](#section68961021184118)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/lzD99PTTSM2f3LvQc5xCSQ/zh-cn_image_0000002748610053.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=88847EA4AF2248C46C648313438120008FB48F3FEB1A20EB46BF989F7A980C26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/lzD99PTTSM2f3LvQc5xCSQ/zh-cn_image_0000002748610053.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7334622E227710950780C8D8E9E47A6BD10281623009679AFEB9A209A38282E2)
 
-   若您的参数需要配置为复杂实体，HarmonyOS 开发者中心提供了一个JSON编辑工具，供您在编辑远程配置参数时使用。使用控制台时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/pGFDDmTNS5ex6rWSwTh9Jg/zh-cn_image_0000002719090068.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE191A266EA186A886AFA521E1EB0B6F77037B0B3F9A5B4984A080C6005C8327)即可打开编辑器。
+   若您的参数需要配置为复杂实体，HarmonyOS 开发者中心提供了一个JSON编辑工具，供您在编辑远程配置参数时使用。使用控制台时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/pGFDDmTNS5ex6rWSwTh9Jg/zh-cn_image_0000002719090068.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B038573FFF6F909D9EF42D3FB63CA0C5CC97550A2D0AE51BE4E5260A83E65A2)即可打开编辑器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lhJk1c8xRLuDr0_iOc5XNQ/zh-cn_image_0000002719090074.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7807BE2A20DFCBA021A09333DF00FD9058F34C0BAED58452C6365FA0A2B11B56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lhJk1c8xRLuDr0_iOc5XNQ/zh-cn_image_0000002719090074.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9A007E2CAC936E7FE520223E446DF6CEE0CFEC4FC3AC3B397540EA590EBF4E2)
 5. 点击"保存配置项"保存当前配置。
 6. 点击"发布"使当前配置和条件生效，若点击"取消"将舍弃对配置和条件的更改。
-7. 在"配置项管理"页签下，可以查看所有配置项列表。 点击配置项右上角的"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/XO0eQBJ1RSyh4FQHBqftHA/zh-cn_image_0000002719090060.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C4F0113B459670FFF8FD7C6437016D91B01C74CFA3C00788AB1C1FE45907F2 "点击放大")"：您可以查看、修改、删除配置项，还可以通过复制方式快速添加配置项。
+7. 在"配置项管理"页签下，可以查看所有配置项列表。 点击配置项右上角的"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/XO0eQBJ1RSyh4FQHBqftHA/zh-cn_image_0000002719090060.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9445EDA45A0EFBCA66E0F851E4E77BEB6C80854A0FB6B06CA745661755F1DC58 "点击放大")"：您可以查看、修改、删除配置项，还可以通过复制方式快速添加配置项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Y4C_j13nSzGNYVGoQyYbpg/zh-cn_image_0000002748529963.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82E3F0A1800A200822AFA6D4A2D934F8FC566D4C8C5DA284859F0FAF38231F7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Y4C_j13nSzGNYVGoQyYbpg/zh-cn_image_0000002748529963.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDEDB1607AD7E9AFAF443188613B4FABE1DFF1CBF871C47BBD11F6C405FCAB9)
 
 ## （可选）配置条件管理
 
@@ -48,13 +48,13 @@
    |自定义参数|文本： * 包含 * 不包含 * 等于 * 包含正则表达式 数字： * < * <= * = * != * >= * > 日期： * 早于 * 晚于|选择参与实验的自定义参数。 如需使用"自定义参数"条件，请先创建[自定义参数](#section762714105268)。|* 关于文本运算符的具体说明，请参考"[应用版本](#ZH-CN_TOPIC_0000002748608855__zh-cn_topic_0000001056587179_p89421715163518)"条件的说明，输入值要求1~128个字符。 * 当采用数字运算符作为条件时，我们会把相应自定义参数的值转换成整数/浮点数后再进行比较。 * 当选择日期类型作为条件，需要传入的是时间戳，精确到毫秒。|
 
 5. 点击"保存配置条件"保存当前条件。
-6. 在"配置条件管理"页签下，可以查看所有的配置条件列表。 点击配置条件右上角的"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/TFgnd8EwQaeZBM8fIDC9aA/zh-cn_image_0000002718930148.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=90209551E9EA6FD5969BC475DA10AC4C6DD3A64889BE98FFEBA53A9C403A1CEB "点击放大")"：您可以查看、修改、删除配置条件，还可以通过复制方式快速添加配置条件。
+6. 在"配置条件管理"页签下，可以查看所有的配置条件列表。 点击配置条件右上角的"![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/TFgnd8EwQaeZBM8fIDC9aA/zh-cn_image_0000002718930148.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD641980F49D2BE4A6A1DA425C21967539D85F2880BAE0BE20D1F81D0B622E58 "点击放大")"：您可以查看、修改、删除配置条件，还可以通过复制方式快速添加配置条件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/YCK2zyvDSwGgFepT3M5B2w/zh-cn_image_0000002748529975.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D72D920347627E69C467C3D0EA9EC10F5F250A7D089D7BA29BA48F5F2A79938)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/YCK2zyvDSwGgFepT3M5B2w/zh-cn_image_0000002748529975.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B295294A606C4146D9916E124C6686A044A4F6130E23B1A26C6AF1838A36F1)
 
-   配置条件排列顺序影响配置条件的优先级，排序靠前的配置条件优先级更高，存在多个条件时，鼠标悬停于![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8QeFIesaQNGdkVQeh7RoRA/zh-cn_image_0000002748610055.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BEBA986F0633D7687BDE56543842098936A77A7043C11A846EDFD3ACFAF82D4)，可以拖动条件卡片，调整条件顺序。
+   配置条件排列顺序影响配置条件的优先级，排序靠前的配置条件优先级更高，存在多个条件时，鼠标悬停于![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/8QeFIesaQNGdkVQeh7RoRA/zh-cn_image_0000002748610055.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9A7BB87E11015FCA530E87BE346E10F70AD723DD653A2077D22A1FC75FEC95C)，可以拖动条件卡片，调整条件顺序。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-HaN7v8kQUesMzrYC5cK1w/zh-cn_image_0000002748529969.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=07066D1BFACF7027D5DD2631A31CC445A8780207C43E8CD34FB7EB1244F40FC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-HaN7v8kQUesMzrYC5cK1w/zh-cn_image_0000002748529969.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A8121BCC3881BE374580FD51C421B38C7A36DFFBC0FC011558AEE2C4435DD99)
 
 ## （可选）自定义参数
 
@@ -67,8 +67,8 @@
    >
    > 最多可添加255个自定义参数项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/xSyVZlrmTe2X_H4REMI23A/zh-cn_image_0000002718930140.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A11EDE63A3C38F908E666507BA6AAE60C5A0FA1934C4020186E906396D200B36)
-5. 设置完自定义参数内容，点击"确定"保存当前自定义参数项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Y8DFl_dDTlmhj-VSbo79yg/zh-cn_image_0000002719090072.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A379A3E3A7623096899458A3390F3AB66850E6E410FAF5007524C49AF3B225DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/xSyVZlrmTe2X_H4REMI23A/zh-cn_image_0000002718930140.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3932AF6B68AD3CDBCAFEBE36D5D0CF53345B55F4FF4EA00A0C7EFF8E449E8362)
+5. 设置完自定义参数内容，点击"确定"保存当前自定义参数项。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Y8DFl_dDTlmhj-VSbo79yg/zh-cn_image_0000002719090072.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8A8933C8C87B6592DCEAE2A1053B02D30354208EB26453D44D007461BE97D35)
 
    |参数|说明|
    |:---|:-----------------------------------------------------------------------------|
@@ -78,12 +78,12 @@
 
 6. 在"自定义参数"页签下，可以查看所有自定义参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/d9CHKjB5RBq-Z1JHn9Afqw/zh-cn_image_0000002748529981.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6337A7B97B2841F0C4FC3D0E0D55F432C778EA6EC48A5179F691A195FED49E1B)
-   * 您可以点击右侧操作列中的"编辑"，对已创建的参数进行修改。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FFcwU4tvT_GJJf_X-K42aA/zh-cn_image_0000002718930142.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D516B5CB9B638EF7D816728AD419C24528B265CCC4FF3F728B89F7A9E70542F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/d9CHKjB5RBq-Z1JHn9Afqw/zh-cn_image_0000002748529981.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CC0131A4A17AC224E40AA95D74A7F3E890CEFCA7E2B46E1A359F6DF99441A2B)
+   * 您可以点击右侧操作列中的"编辑"，对已创建的参数进行修改。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FFcwU4tvT_GJJf_X-K42aA/zh-cn_image_0000002718930142.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FAA50C70BAE196185E168B815C388491D66AF0AB34AE5FFA71120051654D8A2)
 
      > 说明
      >
      > 当前仅支持修改参数说明。
 
-   * 您可以点击右侧操作列中的"删除"，并在弹出的"删除确认"对话框中，点击"确认"删除已添加的参数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/6QEaJw0CRRula8y0xxJrMA/zh-cn_image_0000002748610047.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=94EA4E9FF3ECAE844291B7B06ED7A00E137588057DF4325418E962374E13CDCD)
+   * 您可以点击右侧操作列中的"删除"，并在弹出的"删除确认"对话框中，点击"确认"删除已添加的参数。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/6QEaJw0CRRula8y0xxJrMA/zh-cn_image_0000002748610047.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC2FE4476C51729A1AE298EE47EC088EE1D64E4ED460CFFE5A7920DC58766B0F)
 

@@ -73,7 +73,7 @@
 
 2. 指定类型的应用被拉起时免跳转弹框：正常情况下，拉起指定类型的应用时，都会弹出确认是否打开应用的弹窗。如果您的应用有向其他应用提供登录/分享/支付的功能，可以在应用中声明对应的LinkFeature（取值参见下表）。应用通过上架审核后，当其他应用拉起您的应用时将不再弹窗提示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/RxKDCcCPRuO6p1xc0BJ4QQ/zh-cn_image_0000002838482903.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77EB1FE66A69010834FE183B98DB511733A9D6E422AC85AE40535450C6A89CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/fxeqomFhTk-wuaAwYPWJMA/zh-cn_image_0000002840743969.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E5E59383624996C066F54F45BD0B09181D8F441840B7C3C31B0646C6E41DA5)
 
    |值|说明|
    |:----|:-------------|
@@ -123,7 +123,7 @@
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/ICQnTK8sSQehw0njtoe87A/zh-cn_image_0000002810362976.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BBD1D7F15F8D7BF5A8906D31C44E7EC73DA4BE75E7E1C1DB3031414311D526C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/6cN5OhCuTqi4gtctgE5JEA/zh-cn_image_0000002840623975.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=5600ECC76C2F2797E93A6BA1B006E2938D06B9104A428774E8C71B3210DD7BAF)
 
 ### 指定类型的应用被拉起时免跳转弹框
 

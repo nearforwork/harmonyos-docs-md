@@ -1,6 +1,6 @@
 # 游戏接入
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/uvdHlc1BT52fGb7ibyVBMQ/zh-cn_image_0000002736248069.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=43AE56F035433A8976D42F435D2F437701315440D21571A6DE038A3B21D0777D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/2Ntv-eUPRHewjEOYkJFJOw/zh-cn_image_0000002824288725.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E875D46C9268EC2213D07D9E55F1FE4275E3EBDA0507BF5D13256D7FF03E9752)
 
 ## 成为开发者
 
@@ -30,8 +30,8 @@
 游戏上架后，通过日常的内容运营、用户运营，可以提升用户活跃、留存以及收入，同时良好的日常运营动作有助于获取更多的曝光资源，因此强烈建议您在上架之后，关注游戏全生命周期运营。
 
 * 活动运营详细说明与指南请参见[活动运营指南](https://developer.huawei.com/consumer/cn/doc/app/game-center-next-setup-activities-app-0000002111387918)。
-* 内容运营详细说明与指南请参见[内容运营指南](https://developer.huawei.com/consumer/cn/doc/app/game-center-next-content-operation-app-0000002629889460)。
 * 用户运营详细说明与指南请参见[用户运营指南](https://developer.huawei.com/consumer/cn/doc/app/game-center-next-user-operation-app-0000002630049358)。
+* 内容运营详细说明与指南请参见[内容运营指南](https://developer.huawei.com/consumer/cn/doc/app/game-center-next-content-operation-app-0000002629889460)。
 * 游戏结算详细说明与指南请参见[自助结算指南](https://developer.huawei.com/consumer/cn/doc/app/hdc-manage-revenue-0000002723176336)。
 
 ## RPK游戏接入

@@ -18,8 +18,8 @@
 
 |交互诉求|效果图|交互诉求|效果图|交互诉求|效果图|
 |:--------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|是否允许**侧滑手势关闭弹窗**，由交互决定，不让用户太轻易退出。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dYt058WvTpKxSODD-cz8XQ/zh-cn_image_0000002838483575.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0364E750F87039D51A6537DF8E1A5F509A15FC2F57D1ABCF2CBA4D95F1DF779)|**点击弹窗外是否关闭弹窗**，弹窗内容比较关键或重要时，为确保用户关注并处理，可能不允许点击弹窗外关闭。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/dbMHn6LUR0C36zO7vWlIVA/zh-cn_image_0000002810363646.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A98B60AE7E753E2FDAAD137E434209018E9C2D3D430C5090B1314F8A5E8DC57)|是否需要**自定义配置进出场动画**以及动画类型。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/nTjsq3rrSPyGDWHYg2fKdQ/zh-cn_image_0000002838523545.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0338C1D3B9E59916E0F1D352C48382424606C24BC3DF91BF0CEE925BD4279339)|
-|弹窗的内容是否需要在**跳转后，保留在之前页面**，如隐私弹窗。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KYMR13IoS3iaToumAlmnVQ/zh-cn_image_0000002810523642.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D61C78D400E7A78B2E8E7FC522AADBFFC293BC84C02A6BC238EE4478164B1D6)|是否抢占焦点，部分使用dialog实现的自定义弹窗在**弹出时会抢占焦点**，导致键盘被收起再弹出。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/airS87VDQY6sg6cuPNi0wA/zh-cn_image_0000002838483577.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4EFF23BB93C9A6218E25C106D6BCA4B231F110F61EB128CBD9BB5E1BFE8B6AE)|是否需要弹窗**与键盘避让**，为了确保在键盘弹窗时，弹窗及其内容不会被遮挡，也有不需要避让的场景，例如评论回复弹窗。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4yWlcQNUQmqLxttkJzIdcg/zh-cn_image_0000002810363648.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=360FC9D0C23D443768BB4AD6E812D5266FCD7C2C097D124F78C564AD512F292B)|
+|是否允许**侧滑手势关闭弹窗**，由交互决定，不让用户太轻易退出。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/IQFrQwhUS1mhR3pmoacI-g/zh-cn_image_0000002840744639.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B161D80557FEB20381954D1AF0F14223464995D451C5A9C144A295706E6AED11)|**点击弹窗外是否关闭弹窗**，弹窗内容比较关键或重要时，为确保用户关注并处理，可能不允许点击弹窗外关闭。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/MZiPkfbjSvGI4fZmL07-wA/zh-cn_image_0000002840624647.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3C9772AB7EF813DE1563FD458492EF42400DFBC87F4D271AB35F4BF1557AA01)|是否需要**自定义配置进出场动画**以及动画类型。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/x-e_k16NSSmhdH12pw4Jfg/zh-cn_image_0000002812584794.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=A742511E8142FC34D5CFD44E9F78F574EE7BCFDBA1E9D82478EC3BAD423E4DC8)|
+|弹窗的内容是否需要在**跳转后，保留在之前页面**，如隐私弹窗。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Ey23RRHMTL68ZA7kinf0oA/zh-cn_image_0000002812744796.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B225ACF601840D627FA6FA46F194E6E65C64137D41BFFA205C9378B3FF2A83F8)|是否抢占焦点，部分使用dialog实现的自定义弹窗在**弹出时会抢占焦点**，导致键盘被收起再弹出。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/XDpaixGcTyKwXjKkvWwWrQ/zh-cn_image_0000002840744641.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7A8E8E670A217A6C45FB80C2D4C1F9C8BA213D5C2BB77459AA1A9E27297948B)|是否需要弹窗**与键盘避让**，为了确保在键盘弹窗时，弹窗及其内容不会被遮挡，也有不需要避让的场景，例如评论回复弹窗。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/4oZuJp54S-COWU0L4vywrQ/zh-cn_image_0000002840624649.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0F775E16765C2A5CE26D96B772206F6E3236D08CD44E8F2D943DEE7D4FF2CE)|
 
 ### 能力支持情况
 
@@ -78,7 +78,7 @@
 
 图文提示弹窗常用于显示用户操作的结果，如成功或失败提示，也可以在等待系统响应时展示加载动画等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/YehrxAVaSBaIi1w1-Pj8hg/zh-cn_image_0000002838523547.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A8B429C8DE4697D75E1BFFEFE5E183670C6A47A1CF56C9DCE43AB2C346CFA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/sm9b4zOnTxaarSKsUFon8A/zh-cn_image_0000002812584796.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC23E96447B3CCDB00F3F83D6057AC0D6EC2590B2D0D2D9B05D82D6BCB0A8E6)
 
 **实现方案**
 
@@ -141,7 +141,7 @@ PromptActionClass.setOptions({
 
 隐私弹窗主要用于确保法律合规性，要求应用在收集用户数据前必须获得用户的同意。当用户打开隐私弹窗时，可以通过点击弹窗内的超链接跳转至详细的隐私协议页面。返回后，隐私弹窗依旧保持显示状态，确保用户能够在充分了解相关信息的基础上做出选择。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/cWEvoaj-SPKkgnkivg0w3g/zh-cn_image_0000002810523644.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B99105D3EFD475F466562061264750851FC756FDE1FC2C8346EB0628C3CA73F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/qxB0c5HpTSe1vnJ6mX0vWQ/zh-cn_image_0000002812744798.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D22834D99354B550A29DA1DE7AC013A44E6AA32EC991E38EDA029185CD6259F)
 
 在隐私页面中，需要关注的点主要有两个：
 
@@ -265,7 +265,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
 
 展示进度条的弹窗是一种常见的弹窗组件，用于在耗时操作中向用户反馈任务进度，此类弹窗中主要涉及的特点在于弹窗与页面之间的数据交互，刷新弹窗的内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/yzqpzUb3RYSErh2GlTAIRA/zh-cn_image_0000002838483579.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49022A824F075D0742053013941CFE7255446639A78881327C0BE2169A88870)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/NdzSKTfUSg6W_e8tRNGG1Q/zh-cn_image_0000002840744643.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B10E4AB9585A9C4E16A87F33ACC966113FC0A86C5019BFEA2164F015B1CA12D3)
 
 **实现方案**
 
@@ -332,7 +332,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
 
 操作栏弹窗通常是指在应用界面中，用户点击操作栏（如右上角的"更多"按钮）后触发的半模态菜单，通常具备分享、增删改查类功能。操作列表弹窗的内容主体是列表，分为固定高度，可变高度两种。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/6EapsdXjR6evmqKhnzqQqA/zh-cn_image_0000002810363650.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3A03A94DE14E1981FF0C2BE985C6EDC96121BCBEF56ACDC51096AA271C1F1A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oyDYKFV4Sk-SQ1L0XGPnUQ/zh-cn_image_0000002840624651.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=91D56CEA5EBDF34BEF84D748B1103305F0C27147F4ADC3E31E173EA3B3A05B72)
 
 **实现方案**
 
@@ -387,7 +387,7 @@ API version 16之前的版本，可以使用NavDestinationMode.DIALOG弹窗实�
     })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/lAPf3ch6SFy96f-64wUDlg/zh-cn_image_0000002838523549.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6237B0FEF607A039AD695E1241CA1F155163086190F41163682F07C43FF2774A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/Cvb9EembSA2dtPx33DeI7g/zh-cn_image_0000002812584798.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=79C9AB711A1077D9CB5C22176C70610CFAE0A239D0E71FE4F893435D7308902D)
 
 ### 实现评论回复弹窗
 

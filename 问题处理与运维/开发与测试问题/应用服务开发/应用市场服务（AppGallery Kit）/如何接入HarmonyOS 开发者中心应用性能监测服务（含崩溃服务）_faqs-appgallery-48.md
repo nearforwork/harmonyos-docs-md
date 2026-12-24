@@ -65,7 +65,7 @@ Q：APMS报错信息是混淆的，能否还原至原始代码？
 
 A：点击"还原堆栈"页签，可将混淆后的业务堆栈信息还原成用户可读信息。请确保已上传对应符号表文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vFVRkBb_RDihaKzo6AQ0tA/zh-cn_image_0000002675224017.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=526E754B35E77DDD0F5B0B5D52588A4237B990394043A06ED96DABC283521BF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vFVRkBb_RDihaKzo6AQ0tA/zh-cn_image_0000002675224017.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=176E6BA37338635F02C04086F90CCB5EF68CCFDA59D9B25EDD3B857ED2AB9A46)
 
 Q：在APMS中为什么最新型号手机信息没有，导致异常日志搜索不到。
 
@@ -75,7 +75,7 @@ Q：本地调试的Debug版本崩溃日志也会上传APMS吗？是否能够设�
 
 A：应用接入异常管理后，可通过设置调试版本和发布版本的不同版本号进行区分。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UpaosywmR9Cvgub7HsAcJA/zh-cn_image_0000002645184080.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5633916B70C9D101E11251295FD513AD21ED156CD50BFDABFBAAB2ED1FC02CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UpaosywmR9Cvgub7HsAcJA/zh-cn_image_0000002645184080.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F84BB9265BFFFC6DA32E9BFBB3B77E5B8B8C0F56E5F124323571F314459BCC)
 
 Q：为什么收集到的崩溃信息的行号与源代码不一致？
 

@@ -28,8 +28,8 @@ const SyncMonitor: MonitorDecorator
 以下错误码的详细介绍请参见[状态管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-statemanagement)。
 
 |错误码ID|错误信息|
-|:-----|:-------------------|
-|130001|The path is invalid.|
+|:-----|:-------------------------------------------------------------------------------------|
+|130001|@SyncMonitor failed to initialize, path type not valid, path(s) must be of type string|
 
 **示例：**
 

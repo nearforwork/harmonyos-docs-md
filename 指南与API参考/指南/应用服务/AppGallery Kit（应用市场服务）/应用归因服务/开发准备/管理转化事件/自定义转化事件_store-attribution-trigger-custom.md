@@ -10,13 +10,13 @@
 
 1. 在左侧点击转化事件管理菜单栏，进入自定义转化事件页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5swktKysTMGnGizHGQ-5-A/zh-cn_image_0000002810524752.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2019BF23AAA017C8B9BD6D34AF1ABADC2BA66711688C1620C6341648DD8325)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/WD6OOYGoRSu7ih0Qx_Xajg/zh-cn_image_0000002812745904.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ABC43E790F9134BA25D3E7C26055E344E03FEEF506B2E027C6A8CC54B38FB5C)
 2. 点击右上角"新增"按钮，进入新增自定义转化事件页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/AfxcEzTHQb6WK43Lzq5FWw/zh-cn_image_0000002838484685.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6118156BEB2F54196A627A901AFC34FF5A80085A7A65CD9F5B1391C2E75BEC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/3U4iEhtDQC2KPgxVtlnCLw/zh-cn_image_0000002840745749.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7D4B4A0F8743C1299B6175E26F245CA55F41924311D80AFD314CB98E4E6D2B)
 3. 填写"转化事件名称"、"转化事件编码"、"含义说明"信息，点击"确认"按钮后会生成一条状态是"新建待审核"的自定义转化事件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YBul7fPRSRSXOqKsWLDm3g/zh-cn_image_0000002810364758.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A5358E7BE56FC4B954E4F5766867D5579C9B40363BD7C62EC7D2DC72740D07)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/xX8YDcvDQ2S_zh2scEUnNg/zh-cn_image_0000002840625759.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=E31E4EB0F285EE1ECC88B7ACE2B613001C8D4FFCA30328F996A95BDC142E6F44)
 
 > 说明
 >
@@ -28,13 +28,13 @@
 
 1. 点击处于已生效或者驳回状态的自定义转化事件列表右侧"编辑"按钮：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/eJvTrqAfS0qWXhPos-Ebnw/zh-cn_image_0000002838524655.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=9195894E099FA27FD0C12E29560F06A0EE2D840DF57B8FCB8443DB88DA71B3F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9TX4WaOHRKGlN1QXM0VkfA/zh-cn_image_0000002812585902.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=331D152C04BCA3E62A4B7ED3D4B8299FC38A7FCCF7270659FD7E7B14C48B7C89)
 2. 进入编辑页面，修改"转化事件名称"、"转化事件编码"、"含义说明"信息后点击"确认"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Tx7iis5VRxGW-wdxSYsKWQ/zh-cn_image_0000002810524754.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C38395C886F7133F03FD0DD1C9D8E40709993479CAD3CD93567BE55998761C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xRAPvND8TQ6tK-FV3lxgJQ/zh-cn_image_0000002812745906.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=97379A9B78301B2504A44EB1956AE2E47ADED919910AF5FD55830EE157FAB8ED)
 3. 修改后的数据状态为"修改待审核"或者"新建待审核"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/OjACgy5MSDu-rTLjLVMUPw/zh-cn_image_0000002838484687.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=4552B426EF4648E5384E31A6B8616BEE8C12A2E6A105880F82C9D1C733D83859)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/K__XzhnUQuaN7N6237mk0w/zh-cn_image_0000002840745751.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD1935F23ED33B593E8119C3AAB1315981955D06FB2F249BD40C9F0B6E3D1763)
 
 "修改待审核"状态的自定义转化事件被审核通过后才能生效，如果被驳回，则维持修改之前的转化事件名称和转化事件编码值。
 > 说明
@@ -53,11 +53,11 @@
 
 删除待审核的自定义转化事件需要审核人员审核通过后，才会被删除。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/e3fG-U6nRuKI1lyppv1p9w/zh-cn_image_0000002810364760.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=025B6DEACD72D3FF4F919B937C6716ABBE061764C132D8E6830164777CC18B25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IuXgruiDQPq3qmKZ_qHNAA/zh-cn_image_0000002840625761.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=C62C03FB92D7746A24B4CD4E3EA20AC01128588FA95172FE06ED93ADCBC46780)
 
 ## 查看
 
 点击左侧转化事件管理菜单栏，进入自定义转化事件页面查看自定义转化事件信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/VZO3jxrgT5y_VO9h0L6FAA/zh-cn_image_0000002838524657.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF1A4C34EE5DE97210F75D47CB7FD475335D5B6FD70B875D65BBC686CC42DF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IxNDeluaRi2K57sE0XrIfg/zh-cn_image_0000002812585904.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=A762408D4574C18BD028BC8025367A69CC1AAA5B9A99DAD48426B83A3E750960)
 

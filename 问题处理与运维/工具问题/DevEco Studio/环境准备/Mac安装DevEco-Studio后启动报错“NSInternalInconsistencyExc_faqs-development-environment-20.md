@@ -4,11 +4,11 @@
 
 Mac环境下，安装DevEco Studio后启动报错：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/WpSiU82MQTW68uZMaIVbWA/zh-cn_image_0000002658924269.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8ED1D82BF4F21D46D973C5C81D2673CFA8D9A678E64D6A92805CF0BF38BE1F1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/WpSiU82MQTW68uZMaIVbWA/zh-cn_image_0000002658924269.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=56320A4F91C5AB760F7E7D491109935704B36E611AEBD43CD128B4DD550B171E "点击放大")
 
 报错信息如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/XY1P2FWYQpaGUeagPQiTBg/zh-cn_image_0000002658804323.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=056C3A288C0A530E11C664122F9CDED08EDD07D0F9125937C8BC95F06EE9A974 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/XY1P2FWYQpaGUeagPQiTBg/zh-cn_image_0000002658804323.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83C9873A20FE5F9E37FF15086FE850D256223E76E4FBA3FC69FFBF33BDB292E "点击放大")
 
 ## 背景知识
 
@@ -18,7 +18,7 @@ Mac环境下安装DevEco Studio[操作指导](https://developer.huawei.com/consu
 
 对于启动报错可以按照如下步骤处理：
 
-1. 找到DevEco Studio安装目录，用命令行sh bin/inspect.sh启动DevEco Studio，分析终端打印的错误日志。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/tOnlTHQFQqym0wQWMantiQ/zh-cn_image_0000002628564966.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=20A2E22408B9B680EE58C311A2769A1E3DA9AFC8820A4671F48F05E6056E8F99 "点击放大")
+1. 找到DevEco Studio安装目录，用命令行sh bin/inspect.sh启动DevEco Studio，分析终端打印的错误日志。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/tOnlTHQFQqym0wQWMantiQ/zh-cn_image_0000002628564966.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=655C3574E1AD13EFD1B69476DE9600917ECBEB9B36FDA25DC90E5EEB43B5B718 "点击放大")
 
 2. 根据报错内容DEVECOSTUDIO_VM_OPTIONS = /Users/{USER_NAME}/Downloads/jihuo.live/jihuo-tool/vmoptions/devecostudio.vmoptions，可以判断启动脚本被修改了。
 3. 删除启动脚本，启动脚本默认路径为"/Users/{USER_NAME}/Library/LaunchAgents/jetbrains.vmoptions.plist"，删除后重启Mac即可。

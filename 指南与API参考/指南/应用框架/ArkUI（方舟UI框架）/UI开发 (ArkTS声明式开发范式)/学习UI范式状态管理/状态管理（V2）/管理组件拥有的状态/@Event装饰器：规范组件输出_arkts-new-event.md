@@ -113,7 +113,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/t8dqGzZVQoePYvUtHeZ9VA/zh-cn_image_0000002838483113.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC96374BB5E86C26AE08F2F26CEA537C9DB45709B7545868AC0A847BE22BBD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/u9SCPbObRW6sw0Cnff-2QQ/zh-cn_image_0000002840744179.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5F9EEFEFB2FA4567C5390788B0AED5C362C6AE93BE8286B4946BBB51B85B84)
 
 值得注意的是，使用@Event修改父组件的值是立刻生效的，但从父组件将变化同步回子组件的过程是异步的，即在调用完@Event的方法后，子组件内的值不会立刻变化。这是因为@Event将子组件值实际的变化能力交由父组件处理，在父组件实际决定如何处理后，将最终值在渲染之前同步回子组件。
 
@@ -161,7 +161,7 @@ struct Index2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/MjG0R4YHTW6MB1MJP_A7SQ/zh-cn_image_0000002810363186.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B14B28BD8C42806AD00F4998837A150A5F600139BC6D3FD50E995B657AC744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1dD8xjC7S1qXCI8qnDwFZA/zh-cn_image_0000002840624187.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=9503593A60A51F0243D1DD8057E5434842DF080E78CB76F285002F75804E2EA4)
 
 在上面的示例中，点击文字触发@Event函数事件改变子组件的值，打印出的日志为：
 

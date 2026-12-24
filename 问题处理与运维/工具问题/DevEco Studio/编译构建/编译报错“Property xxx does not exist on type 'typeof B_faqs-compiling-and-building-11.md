@@ -4,7 +4,7 @@
 
 使用自定义参数BuildProfile时，编译过程中未出现异常，但编译构建失败，提示"Property xxx does not exist on type 'typeof BuildProfile'"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/w5OFAGYrSxq0XYXedO054A/zh-cn_image_0000002624638386.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C54D43426A4D5F2A1115545552CA4C2B0D4D1F5666585A6AEA3622B42565A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/w5OFAGYrSxq0XYXedO054A/zh-cn_image_0000002624638386.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1847FBBD286E18949117994B9B7E6836170220B47E8DB6A31E217C3FDF9AF97)
 
 **解决措施**
 
@@ -47,7 +47,7 @@
 
 使用了自定义参数BuildProfile并且编译器标红且构建失败，提示"Property xxx does not exist on type 'typeof BuildProfile'."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/yZV2orZLSFSAnNM-8PHpmw/zh-cn_image_0000002654837791.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=2584160D3AC00D8D2D207858C674A7883176A6E7A8BF41595CD4637E89784C9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/yZV2orZLSFSAnNM-8PHpmw/zh-cn_image_0000002654837791.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5FDAF81D3AF8C08AFBC674A58B6C7433B8E77CF2F1566AFC293F14DD500E0AF)
 
 **解决措施**
 

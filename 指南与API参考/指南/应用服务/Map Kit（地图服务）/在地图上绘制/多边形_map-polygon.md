@@ -6,7 +6,7 @@
 
 多边形主要用于标识小区、学校、商圈等封闭区域范围，同时可呈现省、市、区县等行政区域边界。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/oD82ucE6RPiWb2pH3ol-NA/zh-cn_image_0000002838484951.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABAE6B6E7208D299772F59D2A8F6CA3B228C7CBA4FDA4E2FE37F2C1893EE97A7 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/-gXbE4qsQfuVftyOApwkjg/zh-cn_image_0000002840746015.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=6102AA79302422601B124DC34CD47757BE7751103FA41E49593EDE4AE99BBF70 "单击放大")
 
 ## 接口说明
 
@@ -95,5 +95,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PiOiSkK7TyWvfFjkUFzS3w/zh-cn_image_0000002810365024.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C259048F6FC7C4E141368E2FA2E5B1E5B626921542BC5027BE792E5B5149E41 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/cJHx2OVXRr6LIXFvQJ-0jg/zh-cn_image_0000002840626025.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=10766E2E3D97DF2641E7518A6B59DBF4B82ED591D1CD15A72255AB00471F8D6B "单击放大")
 

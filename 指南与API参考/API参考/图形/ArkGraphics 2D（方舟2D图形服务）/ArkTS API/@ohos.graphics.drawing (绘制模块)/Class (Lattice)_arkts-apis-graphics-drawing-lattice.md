@@ -72,7 +72,7 @@ class DrawingRenderNode extends RenderNode {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/vb6G8SYjS3aneUXqEp9Lfw/zh-cn_image_0000002838526907.png?HW-CC-KV=V1&HW-CC-Date=20261217T121154Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DEE00B07C4D13A51252E4D0F508D287F64AE5BCB56E5091325A89BC13E03A59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/u-v257dhTVWgGcA90fH_Pg/zh-cn_image_0000002812588168.png?HW-CC-KV=V1&HW-CC-Date=20261221T083123Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4515842AF258ADC5DED9D7D5F4C7190E361EB75BEA8F6DFB5A302C834AD32A6)
 
 ## createImageLattice^18+^
 

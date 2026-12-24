@@ -6,7 +6,7 @@
 
 **用户手动输入手机号的方式收集用户手机号，并完成账号关联的最佳设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ySPx02gGQ2a0wm2G3NezUA/zh-cn_image_0000002655652271.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6BB03A6DEE12A004F365DD479DE7DB66FCB39829E6B653EFB49526EE934E11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ySPx02gGQ2a0wm2G3NezUA/zh-cn_image_0000002655652271.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B6891F8DACDAA04B776DB90B1560CB84D5C2CF71D5CF946A84C9A2AE4CA912 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YNuOYcsjRA-tZg8-cKW8Ig/zh-cn_image_0000002625212930.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=A394440EFA6ECE000E480A2AC02C58569D79DAED248F61E84F821666C4C169AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YNuOYcsjRA-tZg8-cKW8Ig/zh-cn_image_0000002625212930.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDAA4EFDBEAB8EEAE40DA9E97B18266EE18849C13B4A9FE1F41E4BFE55280F0B "点击放大")
 

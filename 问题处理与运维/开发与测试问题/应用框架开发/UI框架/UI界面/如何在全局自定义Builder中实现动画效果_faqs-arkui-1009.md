@@ -139,7 +139,7 @@ function bottomViewBuilder() {
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vNpeT2B_SJSt1lcxjq0vHA/zh-cn_image_0000002658804043.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=606DD46464A3410C8F9FF15BFE677A3882DCF2B22C4F1E96A3282B92A464ADCD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/vNpeT2B_SJSt1lcxjq0vHA/zh-cn_image_0000002658804043.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2514248B61DE5C80FEC75A3F50E49C165D68046E58EBDC87B4E8BFA217ADBA5 "点击放大")
 
   由于全局自定义函数的Builder的父容器Column组件没有设置宽高限制，导致Column组件自适应子组件大小，所以Text组件也跟随移动。
 

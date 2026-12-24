@@ -6,7 +6,7 @@
 
 授权弹窗如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/i6_88pVZT0aopeYnD1YNhw/zh-cn_image_0000002810364196.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=097B56D8E9E169AC77954DDA3C6E26687A17171755FAD34C30D0326C8E362F51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/YM9nJEA3QFm1oHwYmmF4Aw/zh-cn_image_0000002840625195.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EDD238B6FCB297808F64496B11E9F58D3B6796BE6FF724A2A69CDE91474076)
 
 同时，用户可以在"设置"中修改授权。修改路径：设置 > 隐私 > 权限管理 > 应用 > 目标应用 > 位置信息。
 
@@ -32,6 +32,6 @@
 
     如下图样例所示，小艺建议处于卡片可见状态：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/P6ZkWYyuSGqep-C7V1PO6Q/zh-cn_image_0000002838524093.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2B2F68245C2D9CAB57991E668524A741B224188765A0165AE2DF7148BD0AC1C)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/oMJr4nDMQKi08lIosYugmA/zh-cn_image_0000002812585340.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=A402437053873E8642C0BF151EB0B04FF182422492FAA56226CBC16ED50D7C7F)
 * 当用户在权限设置中选择"每次询问"时，应用将获得模糊位置和位置临时权限。取消临时授权的操作与此相同。
 

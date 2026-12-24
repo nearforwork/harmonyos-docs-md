@@ -67,7 +67,7 @@
 
 **Q：企业MDM应用如何申请调试证书？**
 
-**A** ：企业MDM应用可以正常申请调试证书，前提是开发者账号已有MDM应用开发权限。申请流程参考[申请调试证书和调试Profile文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing#section15151840123413)，关键需要在申请Profile时勾选"受限ACL权限"，然后在权限选择中选择MDM的相关权限，具体需要哪些权限可以根据项目中使用的API到[MDM应用权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-mdm-apps)文档中查询。也可参考[证书和Profile类型及使用场景](https://developer.huawei.com/consumer/cn/doc/architecture-guides/common-v1_26-ts_c118-0000002550004637)。
+**A** ：企业MDM应用可以正常申请调试证书，前提是开发者账号已有MDM应用开发权限。申请流程参考[申请调试证书和调试Profile文件](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-signing-manual#section294112511046)，关键需要在申请Profile时勾选"受限ACL权限"，然后在权限选择中选择MDM的相关权限，具体需要哪些权限可以根据项目中使用的API到[MDM应用权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-mdm-apps)文档中查询。也可参考[证书和Profile类型及使用场景](https://developer.huawei.com/consumer/cn/doc/architecture-guides/common-v1_26-ts_c118-0000002550004637)。
 
 **Q：一个账号最多可以创建多少个In-house发布证书？In-house发布证书废除之后，线上已安装应用还能继续使用吗？废除证书之前签名的应用还能继续安装吗？**
 

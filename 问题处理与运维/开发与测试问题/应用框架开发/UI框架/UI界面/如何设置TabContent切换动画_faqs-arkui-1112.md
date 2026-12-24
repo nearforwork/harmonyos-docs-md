@@ -151,7 +151,7 @@ struct FadePage {
 
 效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Gx-G6pqcQ5mE9SUbxneXLA/zh-cn_image_0000002658926707.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=14436A67C83D0AB8E45325DB072BAD3B70D310077036F9ED38D56BE64D8F28C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/Gx-G6pqcQ5mE9SUbxneXLA/zh-cn_image_0000002658926707.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E1F77DC5768B0D74558D5980295C39E4759A56F6A2EB39ADE28CD03E1190CEF "点击放大")
 
 * **场景二：点击页签，TabContent有左右切换效果，A、B、C三个页面，B页面居中，左滑A宽80%拼接B左侧20%，右滑同理。**
 
@@ -283,7 +283,7 @@ struct FadePage {
 
   效果图如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ED84uA9pQz2XZq3PjqHu7A/zh-cn_image_0000002658806749.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1D7F46987154D713EC7AE69BC0032ACB068071C4CD14EB084643E3EDD6447E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ED84uA9pQz2XZq3PjqHu7A/zh-cn_image_0000002658806749.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C666319FCD6E14E19300C2102D1BDF5C7C9077F976690F66093531198250D11 "点击放大")
 
 ## 常见FAQ
 

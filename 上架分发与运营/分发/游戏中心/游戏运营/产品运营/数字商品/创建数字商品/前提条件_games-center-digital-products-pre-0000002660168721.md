@@ -2,7 +2,7 @@
 
 * 请您确保当前登录的账号，拥有"APP管理员"、"管理员"、"运营"的其中**任意一项** **[角色](https://developer.huawei.com/consumer/cn/doc/app/hdc-team-account-rolepermission-0000002752609129)** 。若您想查询账号角色，请登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，进入"开发者管理>用户与访问 > 用户 > 个人信息 "，即可看到当前账号的角色信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/gyFlp-aBSLKWOazO0aI96Q/zh-cn_image_0000002765477497.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8BB46AC3E0A1ED66E6044AF64A84C990DEA562701376E2C8926A115A586D1B6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/qVjfkoewR52Z9PYsLLnpqg/zh-cn_image_0000002765477497.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A4F1DA92DB8B32944C27304776CE6223CA8721019AD96EDCA4919D5C82A4D6B)
 
 * 推荐您使用Google Chrome浏览器访问商品管理服务，最低版本为62.0.3202.62。
 * 您需要先设置好应用分发国家/地区。

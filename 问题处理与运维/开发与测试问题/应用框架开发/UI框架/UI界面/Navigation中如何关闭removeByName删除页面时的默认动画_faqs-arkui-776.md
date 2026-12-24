@@ -6,7 +6,7 @@ Navigation中使用removeByName删除页面时存在从底部滑出的动画，A
 
 目前效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/SvkbWhK9SBmTviCeb12ygQ/zh-cn_image_0000002658915025.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC4FF6C217AAC23BF81A6B5CA891F20ECF9DF8B8861B568352B3263398481826 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/SvkbWhK9SBmTviCeb12ygQ/zh-cn_image_0000002658915025.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4891DBF371510EB1585913B6398348183379CA0FA17B723ACD473D451EC4430 "点击放大")
 
 ## 背景知识
 

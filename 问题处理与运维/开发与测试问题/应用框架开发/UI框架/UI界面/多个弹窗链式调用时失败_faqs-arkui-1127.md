@@ -90,7 +90,7 @@ struct DialogTest {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Cz3NcawCQ8a_f-rkjPqOOA/zh-cn_image_0000002658808785.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=A663D75E917539FA2343D02C348E4BA8DF8706160E8095E73EF01D61919BDE7F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Cz3NcawCQ8a_f-rkjPqOOA/zh-cn_image_0000002658808785.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=0023E222518FC29EE6ED59C9D32874D6993B7F508652C6F08AB96B2D49964349 "点击放大")
 
 ## 背景知识
 

@@ -14,7 +14,7 @@
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hkL0KJfBQhuPH6yUDEjsCw/zh-cn_image_0000002810363052.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=7758639843F627D27A8963B9DD09CAB3D99E2B876B567AE16D1F89CF6C5DD5BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wFEw0gUXTput2gDepmDTRg/zh-cn_image_0000002840624051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BDDD8290876C3688EE30528DBC8667133465C820F08EC7BA4D5F0BE552BB86)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/k9cqe_yXQ06QDCsWiZCIBw/zh-cn_image_0000002838522951.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E5F42F61B348EE36D3BD908F8E0556F8CAC028E57033C9747271BD3900963C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gme1q-dVQMK26nSyWxQl6A/zh-cn_image_0000002812584202.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FCF0904B6DBB5F79B4AEC940691ACDE722E4E7208FA3FB2C4424DF0F1DF4D96)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -168,5 +168,5 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/EIucSDqHQWGSH0v8woqK8w/zh-cn_image_0000002810523046.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C39BA5B84B6184161BAB61E14D3FFA15854BA7A45F9B3ADF433088ADA935A25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/b8FvRYBwSVC1fc_7xVav8g/zh-cn_image_0000002812744204.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD40C6B7A906248744E71D1069BD9B1C5665A03CFA97A154EBD6B7876F5CBC3A)
 

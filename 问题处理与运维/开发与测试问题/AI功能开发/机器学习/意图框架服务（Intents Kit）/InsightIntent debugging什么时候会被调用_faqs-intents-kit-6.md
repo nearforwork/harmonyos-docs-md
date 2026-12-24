@@ -4,7 +4,7 @@
 
 通过小艺建议拉起应用时，提示"InsightIntent debugging"，这个提示是什么情况下会被调用呢？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/PDlkHUBPQuS5O4ngf7W-CA/zh-cn_image_0000002628554736.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B8A1635223801D6A1801D76F8C4CEDE698A420DBBDF16A8703142B0885CC08B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/PDlkHUBPQuS5O4ngf7W-CA/zh-cn_image_0000002628554736.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDF64C1A4ABCABF807E8AFBC248B7570DE82EA96A2BE4095509811152E36208 "点击放大")
 
 ## 解决方案
 

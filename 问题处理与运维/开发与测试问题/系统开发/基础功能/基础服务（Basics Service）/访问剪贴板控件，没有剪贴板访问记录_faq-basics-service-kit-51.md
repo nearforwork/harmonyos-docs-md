@@ -4,7 +4,7 @@
 
 在系统设置->隐私和安全->剪贴板->访问记录，没有问题应用的剪贴板访问记录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/askljKZoRUOV4HPC1N4_tw/zh-cn_image_0000002658973157.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=0674019AC036AAB9E49227DDDE293DDB3C7BF8A228F938DA437056F6836178E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/askljKZoRUOV4HPC1N4_tw/zh-cn_image_0000002658973157.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=4169D43522858255CA37A3F274A8C9B0678305E2621FF0388DC3DCF68106D861 "点击放大")
 
 ## 背景知识
 

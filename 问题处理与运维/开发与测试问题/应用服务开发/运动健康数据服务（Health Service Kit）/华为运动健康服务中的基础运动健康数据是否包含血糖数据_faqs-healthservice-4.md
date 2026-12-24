@@ -4,7 +4,7 @@
 
 应用接入运动健康服务后，在后台健康数据中未看到血糖数据的选项，官方基础运动健康数据介绍也未包含血糖数据，目前应用是否支持将血糖数据上传至华为健康？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/WhMoTl8ERISkzCNVlW8Ckg/zh-cn_image_0000002628394738.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0FB9EDA0118123F18A0B8EFE17D93EB6DD2A86908BA793B167795DB0629F8A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/WhMoTl8ERISkzCNVlW8Ckg/zh-cn_image_0000002628394738.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E023309A8DEC199D8D02C85FA7FFDC7B0CDF3C11A50F9D88D50CBEDA1929F5 "点击放大")
 
 ## 解决方案
 

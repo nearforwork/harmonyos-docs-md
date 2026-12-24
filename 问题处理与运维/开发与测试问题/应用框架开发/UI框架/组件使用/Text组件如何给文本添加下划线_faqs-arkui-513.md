@@ -57,7 +57,7 @@ Text组件本身支持decoration属性，设置文本装饰线样式及其颜色
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fU0vXbi1REqG8DSx2kpcGA/zh-cn_image_0000002658907835.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F728C35DB59465666FDE3ADDED50CDB88D2F2DB1EF9BA3A7B65CC9805205781 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fU0vXbi1REqG8DSx2kpcGA/zh-cn_image_0000002658907835.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=685EC34BADF0F27C94AA8111F9FB5B97CEA4FBD663FB90C9CF255A0845BAA64B "点击放大")
 * **方案二** ：通过Text组件的decoration参数直接设置基础线条样式。
 
   ```screen
@@ -158,7 +158,7 @@ Text组件本身支持decoration属性，设置文本装饰线样式及其颜色
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G3nPOxFTRqekeA_FhR_K7g/zh-cn_image_0000002658787897.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=370A565BA5077E0733807F9A20E2D6B9B0B0336374011A602FFA87133C8F0174 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G3nPOxFTRqekeA_FhR_K7g/zh-cn_image_0000002658787897.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BBAA7465BF8B2CE0182DFB2C2E8E4DB02C88F563B69DCF75A267C21DDD52BE "点击放大")
 * **方案三** ：通过border属性给Text组件添加下边框来实现文字下划线的效果。
 
   ```screen
@@ -255,5 +255,5 @@ Text组件本身支持decoration属性，设置文本装饰线样式及其颜色
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3XUtvzH8TsibkWVSyuO34Q/zh-cn_image_0000002628388624.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=954BF9B2AA845EE44759E5B8695AAC47DCBAADE4D24D44FBD42D2FE9486D8550 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/3XUtvzH8TsibkWVSyuO34Q/zh-cn_image_0000002628388624.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F874B1F9122E740F83039C0A18A4D6F311EE353A24BC903848DBD8B4A150A9 "点击放大")
 

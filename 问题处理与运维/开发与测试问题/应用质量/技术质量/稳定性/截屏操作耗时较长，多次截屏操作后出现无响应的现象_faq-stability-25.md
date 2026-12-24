@@ -56,7 +56,7 @@
    05-10 13:31:55.509 16610 16610 I A03D00/com.hx.example/JSAPP: screenshot happenedundefined
    ```
 
-4. 使用HiSmartPerf工具抓取该过程的Trace信息，在连续截屏的情况下，单个业务执行时间平均0.85s（见顶部时间轴），累计就导致了主线程阻塞。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2f5C25AnQg2PxnAuL5cCJQ/zh-cn_image_0000002628394982.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=32523B9FE5865AED17A42880951FFF08D2EDB1FC50A60F8F39C185CBAB533ABD "单击放大")
+4. 使用HiSmartPerf工具抓取该过程的Trace信息，在连续截屏的情况下，单个业务执行时间平均0.85s（见顶部时间轴），累计就导致了主线程阻塞。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2f5C25AnQg2PxnAuL5cCJQ/zh-cn_image_0000002628394982.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEEB4902C07EB7FCFE968E136EC62C7AF377E57E173BFAD85F50806D77D511A1 "单击放大")
 
 ## 分析结论
 

@@ -6,7 +6,7 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/UXlEQJAbRqa39shXmc738w/zh-cn_image_0000002838484629.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=1772CB1416288847A8BDD328B4AC4CDEBF9BFA79C68483F36AC46EB0CDAACAF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ihhDdcPNRIWAJpEgQ0wM0w/zh-cn_image_0000002840745691.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C95F4A0F97D1B4A674765031ADDA1890A9D83696460D9632DD1E178C668D60)
 
 ## 接口说明
 

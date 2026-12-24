@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/WoHLQzpjSu6fcGlgHAbNkA/zh-cn_image_0000002838524755.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C4876693E0536E38559B6E2D70424CF363332212553B555A4E3ED0A6746B09E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/BONaZGZ4Qsia0IhvIvECKw/zh-cn_image_0000002812586004.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E2DFBFE78C52D5FE4EF9BB82DE332FB5C9EA515398F5958A2F1BC75967E18A)
 
 ## 约束限制
 

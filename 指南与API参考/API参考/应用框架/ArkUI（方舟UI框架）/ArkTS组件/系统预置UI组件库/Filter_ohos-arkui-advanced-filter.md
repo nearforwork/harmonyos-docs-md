@@ -168,5 +168,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/w-ia15ZtS-2hwAWn8zpAsA/zh-cn_image_0000002810366240.png?HW-CC-KV=V1&HW-CC-Date=20261217T121212Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B9E214747E79550D3938729F46F9ED19E06B2F8B66807628BB0EAD4295A536)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/wy3WM5AxSKGU51XaCZMAdw/zh-cn_image_0000002840627257.png?HW-CC-KV=V1&HW-CC-Date=20261221T083209Z&HW-CC-Expire=31536000000&HW-CC-Sign=315B4D08D7E3028324FD12A37A5C7824C67E4D169C9272D810BA96411EDAB521)
 

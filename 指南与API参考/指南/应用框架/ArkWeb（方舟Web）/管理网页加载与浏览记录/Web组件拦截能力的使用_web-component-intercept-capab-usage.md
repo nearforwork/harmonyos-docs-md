@@ -73,7 +73,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
 
 **图 1** 基于onLoadIntercept()的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/KX9g3l-dTmiZQwn4X5bMpw/zh-cn_image_0000002810524006.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F4F761608D1EEFB1F6722E6378AE4C08F8E96E50CA9503EFD56EB8124022E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/b8_7irJJQAeNRpHMkoNjig/zh-cn_image_0000002812745156.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA152DD979E59D1DA3997F56412E7E92A650EE567799424456BA09EB60A36E9)
 
 ### 请求重定向
 
@@ -83,7 +83,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
 
 **图 2** 请求重定向
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/nPtNVQ8yTgCHmGZn1kCiUA/zh-cn_image_0000002838483939.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=926BB01D34D886A716FAA98CCF0EA7F5271E10343C4220C3143F688C11ECDC5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sujwUDY-SZmfr2b01CWU9w/zh-cn_image_0000002840745001.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C822A001B45F1037B12B3476B4BA3FCD75B1120D6FECC306B750CF82F2BCB779)
 
 **实现原理**
 
@@ -173,7 +173,7 @@ Web组件在加载URL前会触发[onLoadIntercept](https://developer.huawei.com/
 
 **图 3** 页面白名单配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Iw2-16IbSJmi7oEMCx7XAw/zh-cn_image_0000002810364012.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FBC9371CB50AF62DC914B35566E37124C8CC25943F0AE940AE743513F7A687)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/K9Z9sTtfSQ-81Ov2XtPoHg/zh-cn_image_0000002840625009.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4013C34282574FAE1A3D9C8502A6C0EB6F26A50FAEC98A697052F7653CBB5F3)
 
 **实现原理**
 
@@ -302,7 +302,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
 
 **图 4** 基于onInterceptRequest()的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/eQwQIfkdSRKPWNocFWv_oQ/zh-cn_image_0000002838523909.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=B33BC26613C03788E5DE92A6387BE4E50D4F8512DCFDBCA4892F3AFA9A1BE652)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Awf3Y8ieTy6IHDhtRugQDA/zh-cn_image_0000002812585156.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C674592FC6CD67190FAF3CD8609778D984EC9CD13F11E6768F54EEEA00412BF)
 
 ### 本地资源替换
 
@@ -312,7 +312,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
 
 **图 5** 本地资源替换
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/SqQKbUNrSKiSyyScY6FijQ/zh-cn_image_0000002810524008.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2932205B07C88247404A3FBC543A8E27781F99EB149D39636BC61DB993B933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/g2twe_TTS6GCgXv3vGf5xg/zh-cn_image_0000002812745158.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B5566E620DF81968899A778EF58C868E8A53D2124944330446BFABFEB0B202)
 
 **实现原理**
 
@@ -472,11 +472,11 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
 
 **图 6** Wi-Fi网络环境下加载图片资源
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5IV_KRHRS4W_m7u8vGYzyQ/zh-cn_image_0000002838483941.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6267930AFBF0D2DCFB72C2F81DCF9E8A0CDA670238BB7A5FD7CB73ADD1E0ABD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hVaHJAlSS5qp4crr-8K_ig/zh-cn_image_0000002840745003.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4443DB61E00F8297DC8BA0AEBE4318E031A7B343D4560E60B0D460B25A85DCD9)
 
 **图 7** 非Wi-Fi网络环境下加载本地占位图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/rha06iYgR-G0_P70HRzLrw/zh-cn_image_0000002810364014.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1CF5DAC9E69A6EAA4136E795986E34E188A23497BB79CA39C200942E8D0160F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/6CM7VqqpS6idHh_xe1icgQ/zh-cn_image_0000002840625011.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4809BF2B7C0C9D512A4540B52913DAB6A9348393D77C97B90D98F0569844A6AE)
 
 **实现原理**
 
@@ -603,7 +603,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
 
 **图 8** 基于WebSchemeHandler的请求拦截流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/83DE1y-_TO-7hxuWqLzNJg/zh-cn_image_0000002838523911.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4ED6D3BCCBC690FE7BEE2237AD229A7B7717DC26F4B39D24F4B7A3471F5055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/yGGgc2ntQzeC8MLxir4OZw/zh-cn_image_0000002812585158.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=F710E86A0D4CF9C80165BBB4FDB4CE2A633EFCB34BA37C54D517639A8116F124)
 
 ### 配置公共请求头
 
@@ -613,7 +613,7 @@ Web组件在加载URL之前会触发[onInterceptRequest](https://developer.huawe
 
 **图 9** 配置公共请求头
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/V5FKWZ0ZT5CJZK_QxOFdYQ/zh-cn_image_0000002810524010.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=92EA30FB9054DA57A5DEBBF04D4106D23BF0F3ADF5F5CA719C67EA12ECF95215)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/NHDQBykrQlC2QM6ytN9VMw/zh-cn_image_0000002812745160.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=D831D104C0802BC9FA36084F8C0531822F824A5128D967D9CEF407BCFAA19511)
 
 **实现原理**
 

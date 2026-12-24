@@ -12,19 +12,19 @@ stss box（Sync Sample Atom）：标识媒体流中的关键帧，提供了随�
 
 stss box具体内容如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Lvob9U2vTU-KQrybrvq1xw/zh-cn_image_0000002628552688.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6E32BBB1CD94AA34F84C880A93ED36456159581800EFF5288398BE64ED97E22 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Lvob9U2vTU-KQrybrvq1xw/zh-cn_image_0000002628552688.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FB1D570B3D511247F5D36829E0AB447C836C26D2AB2ADAE0FBBBBE15A4D58F "点击放大")
 
 ## 问题定位
 
 1. 排查MP4文件资源及其关键帧信息是否正常。
-2. 排查MP4文件的stss box信息是否正常。使用MP4解析工具查看stss box信息，正常MP4文件的stss box信息如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QG0LaHFLQb6yhKgn1bfT7g/zh-cn_image_0000002658912005.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=1071899F3E30677DDF722778EA21EB76EB6578AF6F9F6278964FB6061FA48578 "点击放大")
+2. 排查MP4文件的stss box信息是否正常。使用MP4解析工具查看stss box信息，正常MP4文件的stss box信息如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/QG0LaHFLQb6yhKgn1bfT7g/zh-cn_image_0000002658912005.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=64B07E84462FA0D8C56FB5942105AE60B2BE9D2EA51AF27E29F35722CA9816E0 "点击放大")
 
 3. 排查业务代码里封装媒体数据的逻辑中，关键帧是否正常标记。
 
 ## 分析结论
 
 1. MP4文件资源正常播放，但解析该资源发现仅有一个关键帧信息。
-2. 解析MP4文件资源，发现缺失stss box信息，具体信息如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/4oIeIoOqSxqQJ9q_6BvPJA/zh-cn_image_0000002628392798.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8957C911867E18F2BA72C09D38BE2BCE35A3557416B4508EF92E60C1E28FEBB "点击放大")
+2. 解析MP4文件资源，发现缺失stss box信息，具体信息如下图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/4oIeIoOqSxqQJ9q_6BvPJA/zh-cn_image_0000002628392798.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5DDF47801975F5D2044943F9CCF15851049F082714D1C6603228E7F252F9BD "点击放大")
 
    缺失stss表中的数据信息导致预览组件seek就近位置的帧。实际上seek到一个非关键帧的位置，解码失败导致预览出现绿屏。
 3. MP4文件缺失stss box信息的原因是封装关键帧数据时，没有标记AVCODEC_BUFFER_FLAGS_SYNC_FRAME的标识。

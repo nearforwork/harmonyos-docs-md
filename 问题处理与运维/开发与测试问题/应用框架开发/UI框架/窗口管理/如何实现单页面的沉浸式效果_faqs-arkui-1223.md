@@ -6,7 +6,7 @@ A页面没有设置沉浸式模式，B页面设置了沉浸式模式。在A页�
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/bLOSnUBxTQmF1-OESJBJSQ/zh-cn_image_0000002628594024.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBC100972CA971F3EE5B3FE30115F604CDC8E90DAED9449AD7DE83A851894CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/bLOSnUBxTQmF1-OESJBJSQ/zh-cn_image_0000002628594024.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=27924F870178DC6B98AE8B054A0CD5D89A5407F504A5B7856DCACD8FA99C85B3 "点击放大")
 
 ## 背景知识
 
@@ -97,7 +97,7 @@ A页面没有设置沉浸式模式，B页面设置了沉浸式模式。在A页�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1aC-DU_bTJGKXOmT93f11A/zh-cn_image_0000002628753920.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=81BED4D09158863EAB368731428C4BA4C530C54EBA2F8CE7B52DB355541A1BDF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/1aC-DU_bTJGKXOmT93f11A/zh-cn_image_0000002628753920.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF81BE9C74DE6E602F286DC7DEC8D6B1FC0FCCACCAF3F18DB453507911DCBA9D "点击放大")
 * **方案二** ：使用expandSafeArea属性扩展安全区域的方案实现：
 
   单个页面实现沉浸式，优先考虑使用expandSafeArea属性扩展安全区域的方案实现，该方案只会影响当前组件的布局。PageThree页面：
@@ -155,7 +155,7 @@ A页面没有设置沉浸式模式，B页面设置了沉浸式模式。在A页�
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MK07FreIQt2Tlg89vC7faA/zh-cn_image_0000002658953231.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=5161D6EFCF15CD8783EE3B4471E9CEE1AAB0E51672B36F7DC163F77B557FF026 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MK07FreIQt2Tlg89vC7faA/zh-cn_image_0000002658953231.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC23CCF48DB8A52A9C553BF4F9A64B48AA52E10970093FB3051282036342AF6 "点击放大")
 
 ## 常见FAQ
 

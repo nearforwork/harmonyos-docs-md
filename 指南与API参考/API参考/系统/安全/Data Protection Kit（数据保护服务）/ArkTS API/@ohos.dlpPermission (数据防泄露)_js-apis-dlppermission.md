@@ -53,7 +53,7 @@
 
 * **DlpConnManager**：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/7ESY9JcLS069TvJu5aC2ig/zh-cn_image_0000002838486605.png?HW-CC-KV=V1&HW-CC-Date=20261217T121237Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F3F5E7663ABABEC494FE892D02085FC4E907CED23A0779CFF2C08E4305A926)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/JxQ_JAKYTLeJztZOXAwk5g/zh-cn_image_0000002840747683.png?HW-CC-KV=V1&HW-CC-Date=20261221T083231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81E867084039270713ADA9D8FDE2696BEE01DF83A72EF7D51914B5BB56E9BC1)
 
 ## API组合使用关系说明
 
@@ -881,7 +881,7 @@ getRetentionSandboxList(bundleName: string, callback: AsyncCallback<Array<Retent
 ```ts
 import { dlpPermission } from '@kit.DataProtectionKit';
 
-dlpPermission.getRetentionSandboxList('bundleName', (err, sandboxList) => {
+dlpPermission.getRetentionSandboxList('com.example.app', (err, sandboxList) => {
   if (err) {
     console.error(`Failed to get retention sandbox list. Code: ${err.code}, message: ${err.message}`);
   } else {
@@ -1254,7 +1254,7 @@ import { dlpPermission } from '@kit.DataProtectionKit';
 dlpPermission.isDLPFeatureProvided().then((isFeatureProvided) => { // 查询当前系统是否提供加密保护特性。
   console.info('isFeatureProvided', JSON.stringify(isFeatureProvided));
 }).catch((err: BusinessError) => {
-  console.error(`Failed to check if DLP feature is provided. Code: ${(err as BusinessError).code}, message: ${(err as BusinessError).message}`);
+  console.error(`Failed to check if DLP feature is provided. Code: ${err.code}, message: ${err.message}`);
 });
 ```
 

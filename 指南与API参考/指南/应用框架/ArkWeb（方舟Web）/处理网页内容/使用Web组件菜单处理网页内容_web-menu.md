@@ -100,7 +100,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/5BxJA6XyS8CREEFbgGjNkg/zh-cn_image_0000002810524020.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=78427311DADD8CB084E92B403C70EFC6AA77941C709342E70D1AE3FCB0E9BA92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/j55LQrQZQI2wjRelwUUXQQ/zh-cn_image_0000002812745170.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5672410B2A116FFB518C89B65665D23F81F4C68AB86A6145F59264B61FA07D)
 
 ## 上下文菜单
 
@@ -248,7 +248,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/uu51AVcXRMeDXagwypjJqA/zh-cn_image_0000002838483953.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=36017804E3C288CC0A11353F38F02CD13282529D0E71A1A2B7F46C3D8012A4C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/g6t-nWQkQgSPI33cb9NdRA/zh-cn_image_0000002840745015.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=69606DCF8EF3DDBD3A2287C3DE946B4698D0AFAAEF3D143E86E93E67A4AD9868)
 
 ### 关闭上下文菜单
 
@@ -361,7 +361,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Lf1NgtZ8SmSEmxHnj5sqkw/zh-cn_image_0000002810364026.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA48A5F2D1BB79999DF204C2306EE023CD9EB3C3C46B23FEA0E2ED5FD956B39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/whekInfkSoWvwBXJvhHyAg/zh-cn_image_0000002840625023.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28184AE08F712B18441549781BA514C458DC05A6769351E57CF3F0C35F9B89E)
 
 自API version 20起，支持绑定长按超链接菜单。可以为图片和链接绑定不同的自定义菜单。
 
@@ -561,7 +561,7 @@ html示例
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/TPl26cGUT8Cqm1d1KTDZmA/zh-cn_image_0000002838523923.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=23DCD90141569592109574BE04F760C81DA5A99622774727A9CDE6C11DBC9CAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/zCOXhL5nSmGkvUbgpGxbFQ/zh-cn_image_0000002812585170.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EEAECE08947EEA24EED711E96A00E076C447392A9F75EE22F76F01142DCBC5B)
 
 ## Web菜单保存图片
 
@@ -717,7 +717,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rBd2wucFTfioFCrNDG1oNw/zh-cn_image_0000002810524022.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0872D74DBE7777762477493B7B1EC623E904A417CEE8139E8EC1E00F3D9C4C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/lfY74_luS_ivysb8csA_Nw/zh-cn_image_0000002812745172.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E92C205DEC84035D8256DEF236D77DDA016D2AD0A79810FC17A1A58946913F6)
 
 ## Web菜单获取选中文本
 
@@ -814,7 +814,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/MLjer7-vRVKN5nQjpmoVQw/zh-cn_image_0000002838483955.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=25E7FF55D98E6B6036B3E61150A51159F14507CBD15574E43AA38E7BF2E6DAA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/EiGZrIlVQSKNy3r2Z7r2Pw/zh-cn_image_0000002840745017.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEB91C6F1C393D6733A3A5043BFDA3E2D3BD78DF3EC2E88237097EA6E1A3D56)
 
 ## 常见问题
 
@@ -867,7 +867,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/EhJF9vhLRiC7ZibmmyJpyA/zh-cn_image_0000002810364028.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFBE81080A1FB3FFB7AF67C17430D57818CD5A6766B5E819D94D742622048A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/SLPP-IE-Q0mRmZRR7eotKA/zh-cn_image_0000002840625025.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54D8E6D3A11944CBBB6B9F309486B565F5BC57FCD085B94D41CAD33ACD97835)
 
 ### 出现选区时手柄菜单不显示
 
@@ -1018,5 +1018,5 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/JUDe871XQbuqB62OWSd2Lw/zh-cn_image_0000002838523925.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=D876DEE091E4C389A425AB7284DA0A9CD334E3AE51247B927D799EDCBB3C5381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/KSk0_NuDQqiGYy4Vcx5vjQ/zh-cn_image_0000002812585172.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8B66E4F8760A72C930D7FE4F78D60348F006502791F3C8B2F799880106CDA4)
 

@@ -568,5 +568,5 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/t9XU-W9eQJqnPFopXy-4Tg/zh-cn_image_0000002838525349.png?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B71F2B0952CDF42BF349284C8EA85B011BA8148AEBC60468DCDA4B10550A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wgjgepExStO2dp3yHqqLQQ/zh-cn_image_0000002812586596.png?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=872B63504880C50D450E61F1D723D78AEF1E30FFF942135625A5160CC0DF8C64)
 

@@ -6,17 +6,17 @@
 
 * **视频编辑**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iCVFw7vtTBmy2IY5j4g4aQ/zh-cn_image_0000002810524544.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA1B9B6BD606CB6B8B6FFDDA32CD3CDEA5ED9CC87F7C76C72D1CBC36F517DD8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/-qcbAQvIRViQrCRaCecibw/zh-cn_image_0000002812745696.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=E58D97778D778E008ADA8F700A0D288E72C0D757AA5370136825BB598C55E3A7)
 * **视频分享**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vybQ8IMdS_6e-1bsB0sa6Q/zh-cn_image_0000002838484477.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C1DD95E88C3774D88C04720FADDF54451FD0DCCE3F183C0101FB14C5960DC4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MC_XxIjKRHGVUUYD6dOjGQ/zh-cn_image_0000002840745539.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ECAFEC768CDF7458026A8BB8D21ABFB52ECF7AC18331598B1DE7B22BF5F6C22)
 * **视频直播**
 
   **支持以下场景使用：**
 
   使用HDR Vivid视频直播连麦，且对端不支持HDR Vivid视频录制场景。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uxozPuTRRC6Gan3eClURVg/zh-cn_image_0000002810364550.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=85862C153C13AE1EB5881DCEC3A2FCB8588C6647D64303E47500F01262898AD2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/5jZDIC9QR8K1GIVy1rxL-g/zh-cn_image_0000002840625551.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCF06B1AF2C46E1F99B83A636ECE4BF84903CE7D19F8F38B10865FEDB36509EB)
 
 ## 规格说明
 

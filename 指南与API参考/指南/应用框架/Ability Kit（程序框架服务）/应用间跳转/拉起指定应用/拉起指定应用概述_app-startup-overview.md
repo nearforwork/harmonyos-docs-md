@@ -58,11 +58,11 @@ Deep Linking与App Linking均可以使用[openLink()](https://developer.huawei.c
 
 通过App Linking方式拉起指定应用的示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/cNxDyEivTNiQ2EA7a9FARg/zh-cn_image_0000002810362974.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F78DAE18E80EB8FC14303EBAE708F8D276CFD33D9E69024337BBA25656642BD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/fwb6KETsSLW13N-Ygab6TQ/zh-cn_image_0000002840623973.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=79403E58A8DFAC0F731353F183605DE4E7E6CFC74CD9F1502B06F4011AFD0352)
 
 通过Deep Linking方式拉起应用时，如果存在多个符合条件的应用，需要用户选择后方可跳转到指定应用。示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/4Xw3qXHPTCevtlbT8ZALBQ/zh-cn_image_0000002838522873.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=733C9A68A1EC7A6AB168A10492FBC298F9AF4AB8DF5B4512035216531DBB9DB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rOBNxZ8OTgeSvQjKiSeeAA/zh-cn_image_0000002812584124.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C750D0FF1A19AC86770BFDAE0D8CEAB2E5D98F1655ECBC03D8B5328733CF585)
 
 ## 常见问题
 

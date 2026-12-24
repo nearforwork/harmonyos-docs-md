@@ -4,7 +4,7 @@
 
 ExternalCpp视图中显示SDK的系统API。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LWUR3s7vSv-MtjKefUpvsA/zh-cn_image_0000002624478440.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4A8CE203B8D3E041D13665A4CB9FDBE4BD8A3554897717A77E03285B4B3A4E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LWUR3s7vSv-MtjKefUpvsA/zh-cn_image_0000002624478440.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=D186CA8393D21ACC824502DB1D91099B92E5ABBE55263B4CFA4B991084F30F08)
 
 **可能原因**
 

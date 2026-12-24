@@ -15,7 +15,7 @@
 
 **图1** 快启启动流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NBODKGthSMmmfRyt8geRlw/zh-cn_image_0000002810525436.png?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=934B10EAD09F31D362D253069C6110B4A6FA0405CB3ABCDD6ED6E090A740C1BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/_zTGMrhpTjSjcgmFcTfVSQ/zh-cn_image_0000002812746592.png?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4780F12481B6D8EA49A70B5780D60AF7833F3FDCDBC73F6D78827BBF23055899)
 
 ## 导入模块
 

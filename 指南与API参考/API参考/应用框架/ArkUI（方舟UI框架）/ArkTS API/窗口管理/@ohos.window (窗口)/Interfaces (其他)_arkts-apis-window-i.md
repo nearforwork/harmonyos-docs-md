@@ -151,7 +151,7 @@
 >
 > 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/XusXJENkTD21346ctRntNA/zh-cn_image_0000002810525526.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C26F04DD54AB4F88E259100F7A6182CA2DCF0F57F5024A0BF9308D2912F409)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fU9EBkg5R_CM6a64r7_-2Q/zh-cn_image_0000002812746684.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F26C73DEB0005CFF66C2C62AD7E802C1E7D7EB9F997EF4BB6A478FF27A3B798)
 
 ## UIEnvAvoidAreaVP^23+^
 

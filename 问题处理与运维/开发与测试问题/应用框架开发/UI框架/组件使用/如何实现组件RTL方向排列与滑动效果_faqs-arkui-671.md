@@ -6,7 +6,7 @@ List组件横向排列，要求RTL方向排列与滑动并且内容靠右显示�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/E54vkNa-QmqUX1mJ4iaTYg/zh-cn_image_0000002628554564.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA654DF50791E5F36199680A3DDDB3A4AFEC465746127C924EFEB16C6C678F95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/E54vkNa-QmqUX1mJ4iaTYg/zh-cn_image_0000002628554564.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=142E0897514AD6C4A12CCB593BC074F9D953D94D7E3EDAA2342E8933609594DF "点击放大")
 
 ## 背景知识
 

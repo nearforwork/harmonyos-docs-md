@@ -4,7 +4,7 @@
 
 ## 编辑器界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/HaqVXCw9RM6UQxeNf0EQcw/zh-cn_image_0000002765097631.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5321D505FFAE32FFDC2FBC6C25803DDE3C3F33813124BB818452E6230FCDB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/K-BdwSr_TYCinFOCWl9j1A/zh-cn_image_0000002765097631.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2A4FA16282023A3BBDB19095C6917BC2E5ACE0E796D65E586696796AA177E0)
 
 ### 左侧组件导航
 
@@ -47,16 +47,16 @@
    * 您可以复制历史页面。
    * 您可以使用空白页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/B_FTDT8USF-PzAWlIsyIGw/zh-cn_image_0000002702153114.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0A4AD8C2B17D42C1938488C3B0D737D5AA23AFC5C80833053EC70EAA025938)
-2. 根据需求使用网站组件并设置对应的组件属性，点击"保存"随时保存已完成的页面设计。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/weFhmWmCRJqGX0u8kQUraQ/zh-cn_image_0000002764938729.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14314ACB4A657AE3BC525A11FAF1BED93E3EF64894C768057C4A1CAB16E4390)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/-OpXbCsFQqC_1j_z4XK61w/zh-cn_image_0000002702153114.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5598550BA42D256EBA2A9744F912C729F7A7931C2D46A6086D9C1AA64F7DDE)
+2. 根据需求使用网站组件并设置对应的组件属性，点击"保存"随时保存已完成的页面设计。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rVnRWV1bQiycEahplC5NVA/zh-cn_image_0000002764938729.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A0DA1351A5E1C35B5A3C53003B92285A11377D7A303C73860F04DF63E03AE2)
 
 ## 预览H5页面
 
 页面编辑过程中可点击顶部菜单导航"预览"对页面效果进行预览，魔方创意提供多种方式预览：
 
-* 您可以点击 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fpnhbpNeTUii_AaM4fPOgA/zh-cn_image_0000002701993192.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=666E77B6444AD96281D6D9C02AD3850AFACC9AE98CE16D71147CB48A885DE617) 或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/nGzE4N59Q_GqaYKBE9Z4Ww/zh-cn_image_0000002731712423.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=66433E0D74FE400C3D2534E46F85B4D63F511382CC4C7AF9256C09D621051C89) 直接查看手机模拟器中的展示效果。
+* 您可以点击 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/sYUZU-EuSVqLaNmzirnzeQ/zh-cn_image_0000002701993192.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=706BC27A18ACB495DF21DD6416D77154E2E7206CDC53961C63291048B58E1724) 或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/4f5olCt5SWmZ33zvwEdW-g/zh-cn_image_0000002731712423.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4E56ACCE1EAEDEDD24088D41BC75697BBF31582940EE2A702BCFD75A0A5DE9) 直接查看手机模拟器中的展示效果。
 * 您可以复制一键生成的链接，前往移动端查看展示效果。
-* 您可以直接扫描二维码查看展示效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/6_cCBnDFSJieNT3cahl2jg/zh-cn_image_0000002702153116.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=76286F6819A08977DB1A83D0E73478F5BDFF58A528A4BB39AE6C0F2EB09DF8DA)
+* 您可以直接扫描二维码查看展示效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/dNADkqq3RW6j2debO8FZrg/zh-cn_image_0000002702153116.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2AD1445793CC783263108AE7CF29B0D7ED76B81503ACE922E29E4DCA5D9AA19)
 
 ## 提交审核
 
@@ -66,12 +66,12 @@
 
 ### 顶部Banner
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/FL9Zx6uRTD2nqQgO1Wc4lQ/zh-cn_image_0000002731872339.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AABC9F3BBF52507F40318BE1E68D18A8DBE6AD046F1C19A6DA40A165B4C52CB)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/0ogt9ZCNQTuqIgj6lxiJiQ/zh-cn_image_0000002731872339.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=561A1300402BC2369E91D622D2D7C204B5A336DC79DAA803B23E6C1C5EEE9F24)
 
   当版本更新时可以使用，展示最新资讯。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/PxdD6wkOQU2BYnsR0R792w/zh-cn_image_0000002701993194.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D03B1340B518BC190868E542831A127CB965CF4E7DEF6F6DB70C33231E75181)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/44ei5jvMQxOvlpBxoThOTg/zh-cn_image_0000002701993194.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D399DEBFA17AB237A8B6E4430F404D32F29B0B9BA5D051D9216268B31B81948)
 
   |参数|说明|
   |:---|:---------------------------------------------------------------------------------------|
@@ -83,12 +83,12 @@
 
 ### 工具栏
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/US6BBXCWTeqW3qYfPAy8Rg/zh-cn_image_0000002731712425.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5998CEA73A1936E3220CF5914D348AA620FFD53E4E52A48DE41825D6A7501F)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Qf_A2gY9S9Wv9y4diW04cw/zh-cn_image_0000002731712425.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=950E502416B923B7B11D09E47D6C4370221AC16C1C07E093B563DBE661EB0E66)
 
   可配置多个图标，默认4个，只能在3~5个之间。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/mMF7ouyzStmsfEIDWTRv4g/zh-cn_image_0000002702153120.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=6685B014FC41D7F37EC8265A8CC40A8243B3B03B06F89873ED8E36F2EC7D7EE5)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/kKogygTpRKGZrGvTEFi_bA/zh-cn_image_0000002702153120.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE5E465D075EB5D13B2435D7F5A996BF5734A48796B86745376DAAE6803CF52)
 
   |参数|说明|
   |:---|:---------------------------------------------------------------------------------|
@@ -99,12 +99,12 @@
 
 ### 穿插Banner
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/aI3-5saQR_eccaxDl3FTKQ/zh-cn_image_0000002731872343.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8EC056BDF1A3D9BC435A488EE5D5DC34FBDF59B55E910A477F92C3B2E7C2EE3)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3vnuof1xQRa4hClyQg6QlA/zh-cn_image_0000002731872343.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=84FC357EC86DB473280D8AB504A1CFBEFB37D6E8DBEFC0B8F6DDBA969DE17D7B)
 
   穿插Banner组件是一种支持配置单个宽型Banner的组件。穿插Banner位置较为灵活，可以穿插在组件之间丰富页面样式。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/-h4sn1tQTCme4KOgX_rz0Q/zh-cn_image_0000002701993196.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEA23F0092C627CEB7788372DDE1EA34A9771499E81335AAEA03948B32B0395D)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/sS5dCWXnREex9XYZ825uiQ/zh-cn_image_0000002701993196.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDDF15EF6ADAE19BF99FDCBD71657EDB3205A2AFB9A295B3CE843A7670E50320)
 
   |参数|说明|
   |:---|:------------------------------------------------------------------------------------------------------|
@@ -113,12 +113,12 @@
 
 ### 内容平铺
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2pt6uFSPRF235d_aFsvVnw/zh-cn_image_0000002731712429.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA39A8F0C140239333BC6636BCEC44304F7FC56772B402F44294F234EA5B3234)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/HvhKMwjyQ1WnNYa8xLpJCg/zh-cn_image_0000002731712429.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A26426CE4E1BF85B98F7A054C93820BCBD56861309D366A6866FA0851674E5)
 
   该组件可平铺展示多个内容。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/5yM9FH0sRpGgcKBp6b1YUA/zh-cn_image_0000002702153122.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F11BFE843645DBC6C3136FF1AA62A6428F3355CC112B17F6161A5A2C1AFD6FA7)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6DiAFd01RrCzxnoAM-WYKw/zh-cn_image_0000002702153122.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CBCDF63EA49203BA78768158CE631219859DF16F3993B70B6A988AB4224C6CF)
 
   |参数||说明|
   |:---|-------|:---------------------------------------------------------------------------------------------------------------------------------|
@@ -135,12 +135,12 @@
 
 ### 页签容器
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/wIOYO4SOSQW8WtzHwal91A/zh-cn_image_0000002731872347.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1765795E4367EC41A1019FC6536D3F98055FB3D48E85E35A62083F7C49A234C4)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/BzaFanjtTHyowc5h9J06bw/zh-cn_image_0000002731872347.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A276BA3CC1D3E4EAB5F638E5FCCB26C53372E23F1C8FB8E31ACF632EFFB2C115)
 
   页签容器可配置多个页签图标。必须与内容平铺搭配使用。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/pS31UGKYQt-aKgOq4vqVkA/zh-cn_image_0000002701993198.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAD6AFA35017E18C414EB59A9FCC2E0AED49A0BB88AB880EC85807CFCFB4473)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/0dTHsoBLQgCPYHPOeCWKnQ/zh-cn_image_0000002701993198.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3526B470C7A6F806B1AD6193CE9129A6F9FFC850D86D0B2297873CE3D3FD8FF)
 
   |参数|说明|
   |:------|:----------------|
@@ -152,23 +152,23 @@
 
   编辑预览区域已放置页签容器和内容平铺组件后，选中内容平铺组件，可拖拽入页签容器，页签容器边框高亮时可放开鼠标，弹窗提示"是否拖入当前容器？"，点击"确定"即可将该组件放入该页签。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_QIAK-HEQwihmv_4wjzvJQ/zh-cn_image_0000002731712431.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E687132A59BFF007F9DED866CBB84C01967B23D1786937DF26DB1D027A0198BB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/s2LTp6QxThqCaxArEgqZNQ/zh-cn_image_0000002731712431.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD70B6D4B2292302B0F8C0972715E390D96B3C1FF3E0C2B60513332E85FAC84)
 
   多个页签需点击对应页签分别配置关联内容平铺组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/pmgz1aA2RDWCARVkV1xzIA/zh-cn_image_0000002724720876.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DB79E7904A10CEB67197F35FA8F8BCEB6257EA7E0C881DE6B2FC63A3B8E642)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/6K1ELZL7R_GcJoNyG9QhEQ/zh-cn_image_0000002724720876.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=94363329D35B117916813C114E0B8A3109EE93804C3790A07F40DE4165BC1965)
   > 说明
   >
   > 不同页签下的内容平铺组件的行数要保持一致，不然页面底部会出现留白。
 
 ### 瀑布流卡片
 
-* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/KbHNI51nQZ21f8KCMiCW2Q/zh-cn_image_0000002731872349.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19AD43C8AEF41512CBCC39BDDB68DE0FCE1001730F460D2D5FC119A1D9496F6)
+* 组件介绍 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/iUKVbRHSSmipgyEAe5T33A/zh-cn_image_0000002731872349.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=905D8D307CD7E0364261F47585FDEF61B88B8B2BDB55E529340037841FC04340)
 
   瀑布流是由多个单卡片组成的竖滑组件，每个卡片承载一个内容，放置在页面底部。
 
 
-* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/TPmz7UvQREWsH3UlGChdxA/zh-cn_image_0000002701993202.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B327D9A88A94421FA8B9FE93EDCB55115D0BA6FB886BF18AAB8984AF00A265)
+* 组件配置 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/d_i_e2maRy6zqdMJKfpxug/zh-cn_image_0000002701993202.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=002BAE34A727869FFDF7B873F922C854D8CD6CB2347261D4E6DD8AB740013EE3)
 
   |参数||说明|
   |:---|----|:---------------------------------------------------------------------------------------------------------|

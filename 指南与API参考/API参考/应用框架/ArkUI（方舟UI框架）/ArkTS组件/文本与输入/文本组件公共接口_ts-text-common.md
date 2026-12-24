@@ -433,7 +433,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 |autoFill^23+^|[TextMenuItemId](#textmenuitemid12)|是|否|自动填充，为一级菜单项。点击后会展开二级菜单项"密码保险箱"，仅支持[Search](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-search)、[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)或[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)。 **元服务API：** 从API version 23开始，该接口支持在元服务中使用。|
 |passwordVault^23+^|[TextMenuItemId](#textmenuitemid12)|是|否|密码保险箱，为二级菜单项。点击该菜单项后会拉起密码保险箱应用，该应用提供自动填充账号密码能力，仅支持[Search](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-search)、[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)或[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)。 **元服务API：** 从API version 23开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 
-### of
+### of^12+^
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
@@ -457,7 +457,7 @@ static of(id: ResourceStr): TextMenuItemId
 |:----------------------------------|:-------------------------|
 |[TextMenuItemId](#textmenuitemid12)|根据传入id创建的菜单项标识对象，用于识别菜单选项。|
 
-### equals
+### equals^12+^
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 

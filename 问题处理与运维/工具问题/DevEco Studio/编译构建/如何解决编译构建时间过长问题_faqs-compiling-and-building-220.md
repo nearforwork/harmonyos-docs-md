@@ -6,7 +6,7 @@
 
 场景示例：HAP+20个HSP混合打包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/KH8J6eNsRhCN9f5HGum8iQ/zh-cn_image_0000002658808635.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=C547A03E845F3C8FE4D58001CABBC9BDE66C6FB2800C8BC0AB683D199624D014 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/KH8J6eNsRhCN9f5HGum8iQ/zh-cn_image_0000002658808635.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=350643A486DB5A839871D4388C9C913788A186066676ED998F46EDA8B82B6166 "点击放大")
 
 ## 背景知识
 
@@ -18,7 +18,7 @@
 
 分析代码，发现应用使用了过多的HSP包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ysejUC-LSQqqIgqsIsWa1w/zh-cn_image_0000002628569270.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E8EABDAE75E3A0E1151817A01CAAE17039BBA6DC782D6178C7D8B8CF8D7101 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ysejUC-LSQqqIgqsIsWa1w/zh-cn_image_0000002628569270.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=160631EC81245016C68404A6DABFB1BC40156B6A0302D89D91E9BC4428870441 "点击放大")
 
 ## 分析结论
 

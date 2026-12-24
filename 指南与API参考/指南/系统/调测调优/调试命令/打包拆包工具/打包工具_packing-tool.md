@@ -1325,7 +1325,7 @@ Check shared App mode invalid.
 
 1. 存在两个以上的[HSP包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp)。例如下图使用DevEco Studio构建App时，工程中包含了两个HSP包library和library1，此时打包APP包失败。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/pDYn5mMlRIyh1BQ7qOsd4w/zh-cn_image_0000002838484335.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD3C52B2B16E63F24F3409521BFAEE95D6BDB088E6E7798C90575A31A274322)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/8sixRwcOQtq6F5Q8uaz1kw/zh-cn_image_0000002840745397.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D888A5FACB001416ADEA1FF6F1B457381562C28F420761D53E40346BF973D46B)
 2. HSP包在module.json5中配置了dependencies。
 
 **处理步骤**

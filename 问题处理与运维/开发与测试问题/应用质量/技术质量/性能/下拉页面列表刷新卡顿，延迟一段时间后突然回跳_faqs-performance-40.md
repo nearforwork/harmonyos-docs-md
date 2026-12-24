@@ -22,9 +22,9 @@
 
 ## 问题定位
 
-1. 使用DevEco Profiler Frame分析工具抓取该过程的Trace信息，通过Trace关键字H:touchEventDispatch和H:APP_LIST_FLING找到下拉列表后手指离开屏幕的时间点，通过Trace关键字H:APP_SWIPER_FLING找到列表开始上移的时间点，从下图中可看到两者时间间隔2.9s，同时可看到在该过程应用接收Vsync信号处理时耗时较长，导致长时间未渲染绘制，因此出现卡顿延迟的现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/A_f392b_SfSAxbbmn21HIA/zh-cn_image_0000002658794551.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C152818AB893951FC880A9272BCAF21BC38F27DECA1CF6ABF9F23E652C52FB07 "点击放大")
+1. 使用DevEco Profiler Frame分析工具抓取该过程的Trace信息，通过Trace关键字H:touchEventDispatch和H:APP_LIST_FLING找到下拉列表后手指离开屏幕的时间点，通过Trace关键字H:APP_SWIPER_FLING找到列表开始上移的时间点，从下图中可看到两者时间间隔2.9s，同时可看到在该过程应用接收Vsync信号处理时耗时较长，导致长时间未渲染绘制，因此出现卡顿延迟的现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/A_f392b_SfSAxbbmn21HIA/zh-cn_image_0000002658794551.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=75CDFCD9EF8E6CDAEB6379954379985EE15F6BBC5A347E48439285E982C69802 "点击放大")
 
-2. 查看应用接收Vsync信号处理部分的Trace信息，发现应用主线程有下载多张网络图片，总耗时达到2.5s左右，推测应用采用了同步加载方式，导致界面刷新时耗时较长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Ig0MBEMIQZuZniU7vTpN4Q/zh-cn_image_0000002628555188.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AC8B5D190C8D919465C07FA3558A9EB74565DA1368295C759184FD33D67B019 "点击放大")
+2. 查看应用接收Vsync信号处理部分的Trace信息，发现应用主线程有下载多张网络图片，总耗时达到2.5s左右，推测应用采用了同步加载方式，导致界面刷新时耗时较长。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Ig0MBEMIQZuZniU7vTpN4Q/zh-cn_image_0000002628555188.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E656F53E825E287A397D4B61B139238CA98781E8AF926695A25199249C7F0DA "点击放大")
 
 3. 使用ArkUI Inspector抓取页面组件树，查看Image组件的syncLoad参数值为true，确认是同步加载方式。
 

@@ -294,7 +294,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/VDTun_iASbqSCdkEWi8u4Q/zh-cn_image_0000002810365838.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121212Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA3CB18EE6E4B9DCE2F6697E8B597DCA5864DBAB27043AC604E3F1E9D5DCE15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/SNbgqyvGT6eg5Gq2i4tUug/zh-cn_image_0000002840626847.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083209Z&HW-CC-Expire=31536000000&HW-CC-Sign=264BA19C8162124B219D3EBF8DE64645540AB375B26877195B9061B09B61E87E)
 
 ### 示例2 (设置设备进度条按钮)
 
@@ -388,5 +388,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/-E3qV_iiSx61SjgcQ1OsSw/zh-cn_image_0000002838525737.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121212Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2267273B75DE4A39EFB48BC283C93082C31C93DE0B5713597130969B841C157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/rDCf3XUKRBucejE8iPl70Q/zh-cn_image_0000002812586992.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083209Z&HW-CC-Expire=31536000000&HW-CC-Sign=783BB7BDE8C00D7260B522DE4B22F8D369DAC6BC3F860DE9B174C5C9742A31F3)
 

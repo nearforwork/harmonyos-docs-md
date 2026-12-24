@@ -34,8 +34,8 @@
   Push Token一般情况不会变化，仅下列场景Push Token会发生变化：
   * 卸载应用后重新安装。
   * 设备恢复出厂设置。
-  * 应用显式调用[deleteToken()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/api/push-pushservice#pushservicedeletetoken)接口后重新调用getToken()接口。
-  * 应用显式调用[deleteAAID()](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/api/push-aaid-api#aaiddeleteaaid)接口后重新调用getToken()接口。
+  * 应用显式调用[deleteToken()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-pushservice#pushservicedeletetoken)接口后重新调用getToken()接口。
+  * 应用显式调用[deleteAAID()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/push-aaid-api#aaiddeleteaaid)接口后重新调用getToken()接口。
   * 将设备（仅涉及Wearable设备）拿到海外其他国家或者地区后，系统会更新设备的Token。更新后的Token通过pushService.on('tokenUpdate')接口的回调返回。
 
   因此，建议在应用启动时调用getToken()接口，若设备的Push Token发生变化，及时上报到应用服务器更新Push Token。

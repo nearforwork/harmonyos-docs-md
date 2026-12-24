@@ -6,11 +6,11 @@ JS FA应用的JS模块（entry/src/main/js/module）的典型开发目录结构�
 
 **图1** 目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fnw2zqX0TkO-eI_jQz-VGQ/zh-cn_image_0000002838483777.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F12285EAF1C465C558433BB6B52AB5C7C3235190ED4CB940DC3F5A53E252EB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/el2JK1HxQtCSher8z4kgWQ/zh-cn_image_0000002840744839.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C05B09F58AEB2237D7347F5A1AC52B2226915682F15B837B5FBB7AE929CF95)
 
 **图2** [多实例](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/pageability-launch-type)资源共享目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/27ebuLfVTtWARfSfNctZqw/zh-cn_image_0000002810363850.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC349E529F1AED909E7CD8BC334ADD867DDDA6836C8A998E03E2B2879BF8644)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/fB1DmL-jQluGhXWSijnq_w/zh-cn_image_0000002840624847.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D48F2C7A648BC94C18D1EFCD4E131AA6FF8A4CCB7611DE41B4E2B8AA5022CBD2)
 
 目录结构中文件分类如下：
 

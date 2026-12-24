@@ -145,5 +145,5 @@ export struct DialogBoxLayer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Mv8f8tg2Sj2nQBEFePeBUQ/zh-cn_image_0000002838483553.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8379642972750C793DB13B645F5732CE72909CF7E18ADC129763E7FCB0E886D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/YN-NNgAyS4m3xPRXsMOxxg/zh-cn_image_0000002840744619.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=95BC7CF5E89D4CEFEF2A0DDF9D33B197BC247F775E8A46C474C96DD081A03800)
 

@@ -8,7 +8,7 @@
 
 粘贴控件效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/7uDrpEmKTdK0yDMoq0c0YQ/zh-cn_image_0000002838484127.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E1CDF195485A4034497EA7ED5CDBD926AF457EE71459336C3CA2094502AB4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5yc5EnAGQ969uDDXHxV7fA/zh-cn_image_0000002840745189.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=184D1FF45EE9702270B3D1A01279F1AD1C1C38CBCCF45DCF0531DA8815393875)
 
 ## 约束与限制
 

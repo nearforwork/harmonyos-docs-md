@@ -6,17 +6,17 @@
 
 1. **通过手机号进行账号关联**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/VeCB8JkGRG6SRh0SVlrySg/zh-cn_image_0000002655572217.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=515D36C28EBE714A6D135F2C896CD4A5DAFC9E6A37A1C7860C7B4A4A03F8AB18 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/VeCB8JkGRG6SRh0SVlrySg/zh-cn_image_0000002655572217.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=469C6EC76B58EC8EA326FFA2F71BBFE3D5C7F7DF6777247B730EB65CF2DC0F3B "点击放大")
 
 2. **开发者账号存在手机号、邮箱、工号等多种体系时，优先以手机号进行账号关联**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YNuFyAs-RZGbgsLmnDrpOA/zh-cn_image_0000002655652269.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=223ED548CE77C4114CDD37BC131B886DD44EE44AD6C451D4002F8F4C75F21D3C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YNuFyAs-RZGbgsLmnDrpOA/zh-cn_image_0000002655652269.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3470E9899129A7A6B3241CEA8B01341F7ABA3CD5F78B47407D9567BD229CEE8 "点击放大")
 
 **注：元服务的华为账号体系下，开发者须规范账号相关界面用语，须避免使用"注册"、"登录"、"退出"等字样** ，避免用户对多账号体系的理解产生歧义，**须对应使用"创建"** （如，在账号相关文档中可描述"用于同步安朴酒店会员账号数据资产，或创建安朴酒店会员账号"）**、"关联"** （如"关联安朴会员"、"关联猫眼账号"）**和"退出关联"字样。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/4Q2mkCxvRiaQjDpW6qW3ew/zh-cn_image_0000002625212928.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=C260E05161FEA8A211EAB6B89D9DC8EB1AF00E6E9FD84A948E5DD8111918B8DB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/4Q2mkCxvRiaQjDpW6qW3ew/zh-cn_image_0000002625212928.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEA7C291ADD42EE8416FDA43098182F4EDF56925E01AED4A8304E62259791B5 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/g5c5SL4kRdGS_y-1xYTH2g/zh-cn_image_0000002625372824.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=537D91B015E70419E6480BA4A13D8D809EB6E9077B8C1E7CFDA2E7353DA968B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/g5c5SL4kRdGS_y-1xYTH2g/zh-cn_image_0000002625372824.jpg?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=928B27BC0033870AD15F4B59886C6B2E5F4806713DD3F545249C02D48AFB1A26 "点击放大")
 
 相关术语使用可查看下表：
 

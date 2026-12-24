@@ -131,5 +131,5 @@ struct SwipeGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NnuHW04uQKK-9kT6rVt-Tw/zh-cn_image_0000002838525569.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7578F5CD8F94CAECF3ADB8AFA4C12D7962F29B0B041D002BF90385FF745DC47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Q1jG4RlwQnuhdZh9xBtN4A/zh-cn_image_0000002812586820.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E5772229B38343DA9B7A062C7AAD12B60624C0601FD0854B3810499C43CA5F)
 

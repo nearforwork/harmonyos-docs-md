@@ -15,7 +15,7 @@
 
 ${el1-el5}指的是[el1，el2，el3，el4，el5目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory#应用文件目录与应用文件路径)。${moduleName}是模块名。日常业务中，用户的缓存主要在el1，el2目录下，如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_B41LG_sRzGGJlBbNYfArQ/zh-cn_image_0000002824354753.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C92D31D0BEEDAF3B196464F7332D7DB58B18ACCD67F98908BECA6896400E0BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/_B41LG_sRzGGJlBbNYfArQ/zh-cn_image_0000002824354753.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=F318CC08A950F6FA7E4BB7F734168EB0E54D2F87C9823E19799AB917BAE01346 "点击放大")
 
 实际情况还是以应用业务为准，应用可以通过[切换应用文件加密分区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取和修改加密分区)，获取所有的包含缓存文件的目录。
 

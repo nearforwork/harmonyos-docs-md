@@ -22,13 +22,13 @@ HarmonyOS提供了用于实现录屏功能的ArkTS接口，能够支持屏幕录
 
 **案例展示图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6uxcxQejSGS60dnNl24zgg/zh-cn_image_0000002810364542.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=91BB9DD452382088E08A71306A477D691CFF9CD96A75850CD57E8E7C4B8008A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/8s7NKtGVR2COX9ebF2F7Bg/zh-cn_image_0000002840625543.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8770795A5B26A6E47E105C8931320ABB1CF4BB13FE6FD5311FC575B49383F73C)
 
 ## 实现原理
 
 **调用流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OMhgI5p-Qw2V8kDMzCZcgA/zh-cn_image_0000002838524439.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD58D2554977563A630B9C5D8766FD76F5F0DDE97900844BE8F8824E5295C1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/cee0nUdhQwS8UdZB2Mvu4w/zh-cn_image_0000002812585686.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E8CE5C6DC947511BC8A212366CD83D497896672BD3312FDF8D22C291AB2E98)
 
 当点击录制按钮时，会调用异步方法进行屏幕录制。关键过程如下：
 

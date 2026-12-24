@@ -130,7 +130,7 @@
 
 * **效果图：**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/QI-5R21wQ-StsuCi7kFkVw/zh-cn_image_0000002631345224.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=47883474A6C98EF3FDB47579969CE9F31E33BAC18D9CCA92E6F9FC878D92C3C7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/QI-5R21wQ-StsuCi7kFkVw/zh-cn_image_0000002631345224.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AB779CE728F1AB478FF979669F736939CC34DDCA0BE7507B42D46ABCFA92F7 "点击放大")
 * **可能会遇到的问题：** 成功提取音视频文件首帧图像后，无法对原始音视频文件执行压缩操作。
   * **问题根因：**应用默认只能访问自身沙箱目录，其他目录的文件无法直接操作。
   * **解决方案：** 若音视频文件存储在非沙箱路径，应用无法直接读取或修改，需通过fs接口将文件拷贝至沙箱目录后才能处理。实测：7.76M左右原视频，COMPRESS_QUALITY_LOW下为1.9M左右。
@@ -249,7 +249,7 @@
 
   * **效果图：**
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Mnf9-lzBT2S-71qZYkYGJg/zh-cn_image_0000002661544457.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=923FE0B8A6C08F34DEF7CB64E9D25419C4D75B1277F29A2315612D9C2B15C4EE "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Bj28MA6GQhe7t_7zA_dO1w/zh-cn_image_0000002661424517.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8F1B82B7EB6F1AF8E997DBC770F91F9D0143E431A3C59DDBB96CD7917BF34B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Mnf9-lzBT2S-71qZYkYGJg/zh-cn_image_0000002661544457.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C812D1F642F9739EF3D1F85A39004216D49C229CA77AF21FF4DB6C4FC296027 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Bj28MA6GQhe7t_7zA_dO1w/zh-cn_image_0000002661424517.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AA0117DCAC94AF287BB8E6AC9532D68DE8992B612D6E3C0415611672BAF2AB "点击放大")
 
 ### 方案二：下载网络视频到沙箱，然后获取视频特定帧图片
 
@@ -394,7 +394,7 @@
 
   * **效果图：**
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/23tVaiEeQq6eMc5e6INzMQ/zh-cn_image_0000002631185318.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=5823FA818A103EE3F7EC821D5F3142465268B5BAD5817A50054F936F07570C01 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/23tVaiEeQq6eMc5e6INzMQ/zh-cn_image_0000002631185318.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=3292B46E02A5BDC56DA86611A425FAA292D867E728A120AA371AC5C78311D2A6 "点击放大")
 * **业务场景二：** 对于大数量的大视频文件，如何展示所有视频的封面图。
 
   **解决方案** ：缓存视频资源过多容易因为内存占用过多导致应用崩溃。API 17起，用户可以通过[setMediaSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer#setmediasource12)预下载流媒体资源，并通过设置[PlaybackStrategy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#playbackstrategy12)中的showFirstFrameOnPrepare实现封面图展示。当参数设置为true时，Prepare之后便显示视频起播首帧，参考如下。
@@ -616,7 +616,7 @@
 
 * **效果图：**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SjmHEauASe-1FUw3F8S5Og/zh-cn_image_0000002631345226.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=802C8CA12BAB2CE6978F69B2534E66216A66541573144DFF775D5EBA7A60C7B4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SjmHEauASe-1FUw3F8S5Og/zh-cn_image_0000002631345226.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A8FE137A3EE9CF95C1E5289640A8C20A7D5847CA60E8EA0DD72720B1D19143 "点击放大")
 * **可能会遇到的问题：** 无法从系统相册中读取视频文件的帧序列数据。
 
   **问题根因：**
@@ -655,7 +655,7 @@ let param: media.PixelMapParams = {
 
 输出结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/z4nj1PVpRmihhXmY0KwG4w/zh-cn_image_0000002658792049.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCDB66DC8C943C5D5154675D4F465E8AF4BF222FE80ADCFBC1DEF6EFD35FC09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/z4nj1PVpRmihhXmY0KwG4w/zh-cn_image_0000002658792049.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C790687226081FCC00A90BDAED02141BED2C70D2D8103571893AF6D3AEB92D "点击放大")
 
 Q：为什么相册选择视频后,获取到视频缩略图并转成PixelMap,封装成对象msg：{thumbnail: pixelMap},传到另一个组件@Prop msg无法展示?
 

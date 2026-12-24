@@ -48,7 +48,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * build目录：放置预定义的toolchain脚本文件[hmos.toolchain.cmake](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-ndk-overview#hmostoolchaincmake简介)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aKET-6pIQNqxsdYb7KTlAA/zh-cn_image_0000002810365364.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7C66C2B5D9E34E70854EE6B7CF61DA499BBD7BF005D590DD127AE9F7C14230)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/t6Q7E2KPRcyMJx9C8JMfVg/zh-cn_image_0000002840626365.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEBD8DE46AD09FC78BD7AE7DB3979892610C503131C2EDCC2F48D78FE2D906FF)
 
   CMake编译时需要读取该文件中的默认值，比如编译器架构、C++库链接方式等，因此在编译时会通过CMAKE_TOOLCHAIN_FILE指出该文件的路径，便于CMake在编译时定位到该文件。
 * build-tools文件夹：放置NDK提供的编译工具
@@ -63,7 +63,7 @@ NDK（Native Development Kit）是HarmonyOS SDK提供的Native API、相应编�
 
 * llvm文件夹：放置NDK提供的编译器
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/WtfqGotbSP6Y6eeHj7P0OA/zh-cn_image_0000002838525263.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BFFAD72D4C64A1A8FAE1F6DD1DFC2171F1CA777A392EF0EDA623E4F8D9B8BDD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/gRCIhyFwTjmnKcTU3iMBfw/zh-cn_image_0000002812586510.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=427E2F73286D7E13E9E3C3434514FD58CE57DE48A6A46119B83BEC452B1EBB85)
 
 ## NDK常用模块
 

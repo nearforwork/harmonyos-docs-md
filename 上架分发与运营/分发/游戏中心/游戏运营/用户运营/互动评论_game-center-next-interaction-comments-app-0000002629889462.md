@@ -8,8 +8,8 @@
 
 ## 进入互动评论
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Iii-S702TXKXTS8LxPLy8g/zh-cn_image_0000002733407160.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84D5C325B67D935EFA632D3E621DBC9BC892345B0D6816290B01DE879CA002C)，选择需要查看互动评论的应用。
-2. 选择"推广运营 > 用户运营 > 互动评论"，进入互动评论页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/4okeiE7yStSa2-yz9UDiyg/zh-cn_image_0000002733407866.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDFB4DA9243787FF17EBBCCD29AA922B65F0D8167AF07480574B3D6256D15E06)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ikIqnh48SxaK8IJPYHi7Pw/zh-cn_image_0000002733407160.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2261B098F9B1536FE02E1818F4E379D3E896ECC11D4A19B8C02B4822EE4980A3)，选择需要查看互动评论的应用。
+2. 选择"推广运营 > 用户运营 > 互动评论"，进入互动评论页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/nSS5CLBjTVm7B-hf9ulNqg/zh-cn_image_0000002733407866.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1C487BE0EE07F3C3EACB3A84FF3A427BC1B112E6B859606EBF6552E6E23E3D)
 
 ## 常用功能
 
@@ -17,27 +17,27 @@
 
 您可在查看弹窗对评论进行回复，可针对一条用户评论进行多次回复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/HX9bPGe8TguTW-XUHAD_JA/zh-cn_image_0000002660208735.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF3B687FA4469CF4D684BB2E035010AB1902A703AC830F2C60B9E1237D5E574)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mBtTVOTSRBaqrJre8ipJrg/zh-cn_image_0000002660208735.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4478B87D2C05D166442E6D2436E038EDC2793719BB459F957D69CFA97CF5BF23)
 
 ### 发表/更新评论
 
 您可以主动发表评论，同一应用的每个版本只能发表1条评论。发布成功后，再次点击发表评论，可修改原评论并重新发布。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/PZFYwkcpS7aSs4CdtoSMkg/zh-cn_image_0000002629889554.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=78205B94BC0B9DD28717447A04BD38B75010F5D4A8C40605BB32BA9BA08E7C47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8re3uIVEQcCys5lsyHxl9A/zh-cn_image_0000002629889554.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC749E829520A4B2518F941D84D25D03012F9009F8EA8C2C107D449CD4617D5)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/w1nSDxCUQZqz8v-zHRvoHQ/zh-cn_image_0000002660168795.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8158B7E0DEAB076928DA25B2D4F52CCFFE9552824650EDD41DEEC25078AFC21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/zQAs-yfBT3CRi5s5-nomGQ/zh-cn_image_0000002660168795.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF6F77E7113C4BB91359B5077B41E65A707385A22A892EB9AED3D99FA8FB1B2)
 
 ### 评论举报
 
 您可针对审核通过的评论进行举报，由华为运营人员进行审核。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/bjGB3iiUSCa2V11y3cPyKQ/zh-cn_image_0000002630049460.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1FD40ACDCC97B7F693245CBDDF87AF6928E22B52CD505D583EE3A16B2189F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/YGZ12pUxR8idhIutNBfBrA/zh-cn_image_0000002630049460.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE35693029B2CCCC91E76A55BF2EA439DBF8855ED4240B5447E235C41EEC191)
 
 ### 评论导出
 
 您可对用户的评论进行导出分析，可选择一个月内最多10万条评论进行导出，导出内容与筛选结果页面展示内容一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/2SBU_VRNSkC2vdwXuG1QPQ/zh-cn_image_0000002660208741.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=968299340049B1854A86CBB431F820916ABF32CF4EC25211E4CDC9F686C8DE14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/tJnIeXaGTxyloW9r8Ahamw/zh-cn_image_0000002660208741.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7098608BF4E1F6FD7DAD190D40B5A9B24F67DB4CC52A824FE8163E3DAE9AF62C)
 
 ## 评论显示
 

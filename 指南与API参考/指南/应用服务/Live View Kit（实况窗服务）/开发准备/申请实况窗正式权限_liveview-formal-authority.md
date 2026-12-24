@@ -4,24 +4,24 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5RkNCk8eQtasTBlZvHkh5Q/zh-cn_image_0000002810364952.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D2F24235E8D617C8B650A4B2C927137F7A913D7F693BA6D7C0DF20AC7EE61D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/dhHSvLnmR6qrimtS7hQu0w/zh-cn_image_0000002840625953.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=C24DF65FD069D046A9F37B96432C7D42B84F304422F91CD902C10B0BFB1EF9D2)
 2. 在项目列表中找到需要开通实况窗的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/CUFcb4tAQzu67TPO-SWdAg/zh-cn_image_0000002838524851.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE300A5CB3B8201C2777E2DDF94625C88C6F855DA4AD26D5A678E967C61AE036)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/jrNCszhVTNKgNhpHa6jDpA/zh-cn_image_0000002812586098.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1C181C2E255586E5BF2925808615ED75082A2ADE6B90A7AFE96A5CD7CE549C)
 3. 通过"增长 > 推送服务 > 配置"导航到"配置"页签，选择需要开通实况窗的应用，并点击"实况窗"的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pYzZifFMS4yZXv35sLWB6w/zh-cn_image_0000002838484885.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=259AF034B7F9D3A4E83343C777D7BBBFB438D65E8D14345D92F35AF2B1F57F50)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/jtnKKj69QreVS_PMtloudA/zh-cn_image_0000002840745949.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39F99185FDBE9ABE42F5DECFB24144544B4DB80EBF9F6E85CECBEA90CB4E348)
 4. 开发者可点击开通实况窗权限，进入实况窗介绍页面，点击"立即申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/mUPwzPy8QhidGbMOmGTG8w/zh-cn_image_0000002810364958.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F5604A07258CECF3A3AAB7A52A920160FFC4E7B0BC478D6349AA8F6A949884)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WUTy8Tr5QO2AHIJqWaI6ig/zh-cn_image_0000002840625959.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=86F0D3E2102B3C09063155FE6B141FE82C49F0B52CF42619438C80F4226F5A21)
 5. 点击"立即申请"后进入实况窗页面。可点击"应用场景"列表中各场景的"申请"按钮，按需申请开通实况窗权益。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PayuZ_F4RBiwvSo47AWHow/zh-cn_image_0000002838524857.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DCA7D73CD250AB38883D113906CE01ABFCEE53A92091F21539722067DC91F9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/D-HE3u-8TiyIOdKEgcVGYw/zh-cn_image_0000002812586104.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A2F238AA1C75D549A7E48EBB98DBB2B0CBA013561C21673CB65EDFBE6AAA052)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Vl0nNLARRQKu9qVbE0EEhA/zh-cn_image_0000002810524954.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEE3FF9F19DC0A0D6205DF1B7F9CBE20B0C7D17EE36EA36D357E7C5752860AD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EZ69ri8UT6-KAr0HPJtTJA/zh-cn_image_0000002812746108.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=936450EB6EB2B7BD713B3B83B9DE96C055B6D470A6D0B9932438B8C3DCC3A37A)
 6. 按要求填写场景的描述信息、场景接入方案和备注信息后提交申请，等待审批结果即可。可参见[实况窗权益申请填写要求](#实况窗权益申请填写要求)进行申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/SjXpo1lcQ-eWunpEOCjcGw/zh-cn_image_0000002838484887.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=72FC1A055481FE5BE3320BD1E3D8E5A4DFB469F71E6CD833BB0F2FBEEE845947)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/TzzMMIQPQMC2GB3QwVppBg/zh-cn_image_0000002840745951.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DD25890CAEAD118EE6D82D2C7A0B6503872584730D41597F75D00E72DBEE51)
 
 ## 实况窗权益申请填写要求
 
@@ -52,7 +52,7 @@
 
 示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_Xkr6uM4TFWxUTd283pdzw/zh-cn_image_0000002810364960.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E8A5214D9F794769476BA451687D17D14F0BD19738C3425C0E6F0A28968588)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/eZb0XSL1Qj2JE4cN9HyX-g/zh-cn_image_0000002840625961.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C612C37A0AD86EA3A89638FC3DC6A124B38D40EC9E126BAC25A1D143EC208F)
 
 实况窗接入方案请需满足《实况窗设计规范》中的要求，开发者可按照模板进行设计。
 

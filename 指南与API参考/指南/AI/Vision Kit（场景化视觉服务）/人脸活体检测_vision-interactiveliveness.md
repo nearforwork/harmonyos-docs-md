@@ -13,11 +13,11 @@
 
 **图1** 权威认证**增强级**检测报告
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/MKOpQM6mTmChEVQMdCZA8w/zh-cn_image_0000002810365362.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=0234A35FA64FA7E55EEFFA1B92D67C38601BB1BFA2B6A513F82EF27846A7A17F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/J6h7cmA6S2euvom3GFGTmg/zh-cn_image_0000002840626363.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E170C3083233CE92E3A86433D0ADFCAF1524CD6987B29839DBCD593B78D9ED8)
 
 **图2** 活体检测示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oE4uONy-QwOugmR4CCdkig/zh-cn_image_0000002838525261.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=97075D5AEF6285F5BA1CDD9787DFEAFC5508BDD63B3EE9FBE40088F2C99DC3E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Ro9_RQ1nRpKFylV9H4LhKg/zh-cn_image_0000002812586508.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F8049C778087FA7636833D7786D4EC22F4F17862C78CC133207FD142E922E8)
 
 ## 约束与限制
 

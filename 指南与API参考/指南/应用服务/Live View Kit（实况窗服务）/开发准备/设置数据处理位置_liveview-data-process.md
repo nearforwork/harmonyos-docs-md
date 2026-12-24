@@ -12,7 +12,7 @@
 
 4. 在"是否已启用"栏勾选"中国"，并在"是否设为默认"栏将中国设置为默认数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/OJq5MUGESeWzpn90Q-w94w/zh-cn_image_0000002838484879.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=06B555A1EA2954F9817BB0E0879F5817E1BEAE7FA064D39CA0C7DFC271A1E722)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/u6dclwnvRJmAEdUBzBaFew/zh-cn_image_0000002840745943.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26EEF3F3B4103F6CD0AE02E86727CDCA2055D8F9FE1A214F1960D2A00B6D100)
 5. 设置完成后，点击"保存"。
 
 > 说明

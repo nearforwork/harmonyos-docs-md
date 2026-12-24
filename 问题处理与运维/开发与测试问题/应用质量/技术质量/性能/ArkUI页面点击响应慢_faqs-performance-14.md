@@ -38,33 +38,33 @@
 
   借助DevEco Profiler Time工具可以查看应用执行的ArkTS代码以及相应耗时，如下图所示，更多详细内容可看[基础耗时分析：Time分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-time)。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/kEUHyOHmST2xihYu3KjUUQ/zh-cn_image_0000002658914331.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B6CE405BF70259F41BC643FFE489A68EEE3AE831176E9FC3EE51A62CD6C02B "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/kEUHyOHmST2xihYu3KjUUQ/zh-cn_image_0000002658914331.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=934B1B5689959DE370F83FE9E3FF3AD685028CD96A2CB054BDAC4A57FD811123 "单击放大")
 
 ## 问题定位
 
 以点击某应用首页跳转到详情页，点击响应慢问题为例，按整体流程拆分总耗时，确定各模块耗时，具体如下：
 
-1. 多模输入模块耗时为手指离开屏幕到应用收到该事件的时间。用SmartPerf打开Trace文件，在上方搜索框中输入H:originEventHandle code:501找到手指离开屏幕的地方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/3oGDB75bRzml-phQuuJ2Ag/zh-cn_image_0000002658794377.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E305EDF8B860FF2A134AB27F1F4430B6EB2016E1BE10972AF08D1476C5B0434A "单击放大")
+1. 多模输入模块耗时为手指离开屏幕到应用收到该事件的时间。用SmartPerf打开Trace文件，在上方搜索框中输入H:originEventHandle code:501找到手指离开屏幕的地方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/3oGDB75bRzml-phQuuJ2Ag/zh-cn_image_0000002658794377.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=344D5096C63391914A5EBEA11E28C69CF700502A5D38DD077197A588437FF3D1 "单击放大")
 
    接着以该点为起始点，在应用包名泳道中往后查看几ms范围内的Trace关键字H:DispatchTouchEvent XXX type=1，找到应用收到该事件的地方，得到该部分耗时为1.5ms。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zWJIlIsNSMqjicBkR2na_Q/zh-cn_image_0000002628555012.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B8877FA4A571586FCAF58986AA50962B719E2D36B80BECF2BA01279BE59CB2C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zWJIlIsNSMqjicBkR2na_Q/zh-cn_image_0000002628555012.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E36993D086CB284AB4746AB3B34DBDED50683F8ACCCFD863BB5F8A22F3F7FC2 "单击放大")
 2. 应用模块耗时起点为应用收到手指离开屏幕的事件，终点为应用从当前页面开始跳转到新页面时第一次发送绘制请求的结束点。 手指离开屏幕事件的地方为上述多模输入模块耗时的结束点。应用第一次发送绘制请求的地方可以通过应用收到手指离开屏幕的事件后第一次接收Vsync信号（Trace关键字为H:ReceiveVsync）中发送绘制请求（关键字为H:SendCommands）的结束点来确定，同时该点会在页面切换Trace关键字H:ABILITY_OR_PAGE_SWITCH的起始点附近。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/J84uADWZR4GB672huR0WxA/zh-cn_image_0000002628395112.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2962F60CDCBC94DD94E96D3EBE33056CB37E3102A1301107C1C843C8A7F2AF4C "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/J84uADWZR4GB672huR0WxA/zh-cn_image_0000002628395112.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0C3CF34F5128C1A94DEA955922746521AF2ADF96B9BB0C8AA5A0948D06269B "单击放大")
 
    计算应用收到手指离开屏幕的事件和该点之后应用第一次提交绘制请求的时间可确定应用模块处理耗时142.5ms。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/pj0aSX1bRhCwOSqORW6MUA/zh-cn_image_0000002658914333.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=024ECC6E4B6FC3E0020C0F0DE0603DBE4B0130E1B2B6FEB132C65D8CFB8B73EB "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/pj0aSX1bRhCwOSqORW6MUA/zh-cn_image_0000002658914333.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6697F395C64F463CC77C0FB57EA248EC0641913E83F913777415E1AAD15C701D "单击放大")
 3. 渲染服务模块耗时为渲染服务处理应用发送的渲染请求到将GPU处理的渲染结果提交到显示硬件的时间。 渲染服务处理应用发送的渲染请求可以通过应用模块耗时的结束点来确定。在应用包名泳道上方有个Actual Timeline泳道，在应用接收Vsync信号、提交绘制请求处会有对应的一段Trace点（以数字呈现），点击后在下方显示框中点击render_service右侧的跳转箭头可以找到渲染服务处理页面有变化第一帧数据的地方。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/L3s8x7xLSmqWcN1AZEM16g/zh-cn_image_0000002658794379.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFFEA3BC0660BC23DE2A51D67D0C53A1639D55BBDED90D0E831DD02CE99CBD9 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/L3s8x7xLSmqWcN1AZEM16g/zh-cn_image_0000002658794379.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD1BED49478846A3763D7625A34DC2B4AF7CDC1CB4B333EE7825311F1CA17F4 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/UOO5JipmQMqiQLlQgUo2wQ/zh-cn_image_0000002628555014.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A8CFFC3DF9EB351930F7B2DE3ADEB7FB982D2E5917B2C0710AFC59A880AADD "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/UOO5JipmQMqiQLlQgUo2wQ/zh-cn_image_0000002628555014.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=87328313F56DD9F728709D44A9504EAC31A24A9F5C47AED0BC9720B83BFC4582 "单击放大")
 
    然后以render_service这次处理Vsync信号为起点，根据now（时间戳），在RSHardwareThread泳道中找到render_service将该帧GPU处理的渲染结果提交到显示硬件的地方，最终得到渲染服务模块耗时15.7ms。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Prn8LxtpT4yKJl28fKHEvw/zh-cn_image_0000002628395114.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6DB0F94DFF99E643738C30F802957B515D671D996713C588B07A623EBB1674 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Prn8LxtpT4yKJl28fKHEvw/zh-cn_image_0000002628395114.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E76ECDE03AEDEA4F5DB834C0CDAF14B4FD5FDC999E199A7A35280567027159 "单击放大")
 
    最终得到如下耗时拆分结果，耗时主要集中在应用模块。
 
@@ -75,14 +75,14 @@
 4. 分析耗时占比较多的模块，按上述步骤分析，耗时最多的部分在应用，应用侧耗时场景可能有：
    * 场景一：执行业务代码耗时： 框选Trace中应用主进程该阶段的运行状态，发现耗时主要在Running部分，查看该阶段的Trace信息，得知其中一部分是加载NewsPage页面，还有另一部分没有Trace点，无法看到在执行什么业务流程。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/tJ14g2dvTbyin0nvjUtz7w/zh-cn_image_0000002658914335.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E205ED9CE79D6EEAB61DBDBF086ED2CC0BB26FD45E2D29573DB7ECBF79A9328D "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/tJ14g2dvTbyin0nvjUtz7w/zh-cn_image_0000002658914335.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=828FE29D04D069F25C10BF25B72A3441F2A9991E2F71C11D3029C2D6D0648E85 "单击放大")
 
      使用Profiler工具抓取该过程的Trace信息，发现应用在执行dispatchJson方法，该方法耗时占比较多。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CbR5NajvR_CG35A1F9j5Xw/zh-cn_image_0000002658794381.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7251B809A3CE45F7F5A55F969DD9E54E0003AD35F6C17BC981638D6A6EDBB65A "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CbR5NajvR_CG35A1F9j5Xw/zh-cn_image_0000002658794381.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2577953A1026071D416E3BC9DE60BC1A2CD161966A0A511F068199C23BF4033 "单击放大")
    * 场景二：http请求耗时： 查看该阶段应用包名泳道Trace，发现耗时主要在http请求部分。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/oVielbO1ReCTFHMr0QFxng/zh-cn_image_0000002628555016.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7DD0D4EED16EA0445B744FE101A3ED41D6D339B8E18A3D2218B38A6E64EFF6 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/oVielbO1ReCTFHMr0QFxng/zh-cn_image_0000002628555016.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEA1C208D5A965AA98537C80566F8961A0933831F00870965906E86C1F6C7EFC "单击放大")
 
      结合问题发生时的Hilog日志，根据Trace信息中的TaskID可以看到问题发生时http请求总耗时7.237秒，因此点击响应慢。
 

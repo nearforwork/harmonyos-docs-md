@@ -25,7 +25,7 @@
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gz0qOPD7Q4Gs4q3eUKXLzw/zh-cn_image_0000002838522907.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AD504F046498B796E974C84B545318C6FC4F478A17312447287E6822F8F18EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vHMXnqLbTvG5Lb4Fo3_QIw/zh-cn_image_0000002812584158.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED27E81DB145C49FD2581DE1239A6D9E9022603D5CEB3556A1A4704391C8C1E)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -45,7 +45,7 @@
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/X4Ouee8ES06e43YwjFcYpA/zh-cn_image_0000002810523002.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD6850BC2B619CA4174751B3FCD1E3D0F7B4A6A7EF11CBD1500B3839128A5F8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/d9kEl5JQQuiW9sKbbG-0yw/zh-cn_image_0000002812744160.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C22D4FB3E2A06102A79E621CE9978763ED79712E8EC702008E6EB8FF9A2792)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的"分布式数据对象1"已经加入了session1的同步关系，所以设备A的"分布式数据对象2"就加入失败了。
 
@@ -72,7 +72,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/rejlude9Q-2r4K6znWFb_A/zh-cn_image_0000002838482937.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEC84371C88964FEE311ABCBF8BC7171F6ABEB802FC2C12EA0B06D8D5F1E0CE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/g9jngCvlTbGDCdzUjhtgQw/zh-cn_image_0000002840744003.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FDBF800FEA44B33DF17D91A88B14556FAB36B6C3872A222B9515CE7B2C1F83)
 
 ### 对象持久化缓存机制
 

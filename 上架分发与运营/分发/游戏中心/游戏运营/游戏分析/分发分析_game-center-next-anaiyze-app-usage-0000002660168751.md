@@ -13,10 +13,10 @@
 > * 下载安装数据包括应用市场、游戏中心等华为应用客户端下载的数据。
 > * 下载安装报表仅支持查看2024年8月30号以后的数据。
 
-1. 在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/l4-A9Fs_RF2pByzhEKFWgg/zh-cn_image_0000002768213145.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=788C244EB59148509F8E2DB21AA04642966046C78A232073610BCD5EB296201C)。
+1. 在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/z5Bx5KSYTteWwwGsrfjYGQ/zh-cn_image_0000002768213145.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A14C9291389F061A561EC5ACA7413489337AEFAE0C411DECCB5B9870927612CF)。
 2. 从筛选列表中选择您的应用，点击"分发分析 > 下载安装"。 "下载安装"报表默认展示当前应用的"有效曝光次数"、"详情页转化率"、"新下载成功次数"、"更新下载成功次数"、"卸载次数 "等重点指标概览数据和环比值、图表及详细报表数据，并提供表格下载功能。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KrK3dF-5Tz-g3xX5PK5OfA/zh-cn_image_0000002630405646.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7824C7EFFDBF0C8C7DFB0C0DA2887D33CBA2EB6D468E3DF25C3842386F92EF6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/jlxDBHMMSjaJXhdSUIWb3g/zh-cn_image_0000002630405646.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DF81606E1041591AD216FC8CA83B5C37AEF991312DD6774944B251792C6D58)
    * 点击"展示依据"，选择"应用版本"、"机型"、"国家/地区"、"省份"、"城市"，下方列表将展示对应维度的详细报表数据。
    * 在"添加过滤器"中：
      * 点击"国家/地区"，可选择不同国家或地区查看对应的数据。 说明
@@ -54,10 +54,10 @@
 >
 > "游戏新增与留存"报表只支持游戏类的HarmonyOS应用。
 
-1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/mSq3KUwFTgeHd24uXJLSXA/zh-cn_image_0000002769468253.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F310441AF93C0F106F11AA944DB1ED7635E04B041A68F88CC6A36B8E4C314EDD)。
+1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/7rLjSM67SIa98w5Rkysucg/zh-cn_image_0000002769468253.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=34E1C846217A2820BD5C81AE3B9A99BC966096114C991C7D4E6722CFC976EDF9)。
 2. 从筛选列表中选择您的应用，点击"分析 > 分发分析 > 游戏新增与留存"。 "游戏新增与留存"报表支持按账号或设备维度展示统计数据，下文以选择"账号维度统计数据"为例进行说明。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/k6EJ-efkTd6c5KL7aHkGQQ/zh-cn_image_0000002660524969.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB94D70976BAE0DE83D4462D72F36E5B20CB81C4AB3634990D0359B0E70C8EF3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JLU8lAXQSS-BWZR2sJUZHg/zh-cn_image_0000002660524969.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8446842BDA6D42C3B77EAC54BC9BA42EFAE1AC2A590D375C4C0A638B5FF60F9C)
    * 选择"账号维度统计数据"，报表展示"活跃账号数"、"新注册账号数"等指标概览、图表及详细数据。
 
 
@@ -86,14 +86,14 @@
 
 ## 用户分析
 
-1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IrkEBmxkReSDqQm-s0mnDw/zh-cn_image_0000002739750188.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F34CE5D6970F94F5247E8BA2FC0531C4598AA2B964ABBA44B8F331A7ABAB3F0D)。
+1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/uall_zvxQQiiFC_EaqkZgQ/zh-cn_image_0000002739750188.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=43551ECB0FFF837C450AE424285BFD635356DFF1D304E73605AEEB1BD34EA914)。
 2. 从筛选列表中选择您的应用，点击"分析 > 分发分析 > 用户分析"。 "用户分析"报表默认展示用户分析模块的重点指标概览、图表及详细数据。您可以点击左上角的"[核心数据](#section468102418239)"、"[新增留存](#section105551824142310)"、"[活跃留存](#section47242512312)"页签，切换不同的模块查看数据。
 
 ### 核心数据
 
 "核心数据"模块支持按账号或设备维度展示统计数据，下图以"账号维度统计"且"按天"查询为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/NSESqINDQCCyawkPPfosfA/zh-cn_image_0000002630245740.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DB594586FF496EA88A617126E136BACBA5AA8F9F06FDF3AEC6F635AE15911F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/TOMgwbh0T86tJwrmyROqFg/zh-cn_image_0000002630245740.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A67B509D8554ED1140917AC0224C1FC1346D7B5839AC795725E7001B0AD798)
 
 * 选择"账号维度统计"，报表展示"新增用户数"、"活跃用户数"等指标概览、图表及详细数据。
 
@@ -143,7 +143,7 @@
 
 "新增留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/iddMpESsQu6v5uvStyPzRw/zh-cn_image_0000002630405648.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2629188E06378B9DF8E3C3FD7DD7BAAC12686F0BD052587D1C75FEFED1875B11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/m9S5QG1AQz6PJhBEhVCTcQ/zh-cn_image_0000002630405648.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D845D6B506B32CFD77C9B30C14EF6177A04208CE080376FE1E757E7ED2047597)
 
 * 选择"设备维度统计"，报表上方展示新增设备留存率的数据统计图；报表下方按日维度展示当天新增设备以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增设备留存数和新增设备留存率。
 * 选择"账号维度统计"，报表上方展示新增用户留存率的数据统计图；报表下方按日维度展示当天新增用户以及第1、2、3、4、5、6、7、14、30天新增留存明细，包括新增用户留存数和新增用户留存率。
@@ -158,7 +158,7 @@
 
 "活跃留存"模块支持按账号或设备维度展示统计数据，下图以"设备维度统计"为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/vKl9M-1mQDGmIC3rIQaHfg/zh-cn_image_0000002660644901.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF91225BF12D188F3290DA6DB39B6828FD5F772637171A5F1A6B113C40D93B38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/cxi8xr3rSzOGx_w6F0y99w/zh-cn_image_0000002660644901.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B81D09581EF1865AE85449B6AF452F0460B17E26AC3C07175C30075A86B91BED)
 
 * 选择"设备维度统计"，报表上方展示活跃设备留存率的数据统计图；报表下方按日维度展示当天活跃设备以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃设备留存数和活跃设备留存率。
 * 选择"账号维度统计"，报表上方展示活跃用户留存率的数据统计图；报表下方按日维度展示当天活跃用户以及第1、2、3、4、5、6、7、14、30天活跃留存明细，包括活跃用户留存数和活跃用户留存率。
@@ -172,7 +172,7 @@
 
 ## 行为分析
 
-1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/y_ylFdRcT2WmhCP1iBhOLg/zh-cn_image_0000002769350483.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C45F18AAB73AAB1E7191C3E427F1253620D6ADCBBD2BD7298E9AB8CEB345C8)。
+1. 打开[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/DnS86UkFQNuwhoCubiL7Qw/zh-cn_image_0000002769350483.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=378F9EB53ED4C5F8831642E865DCBB7F04F26F21BFCC04DA88DDE54BB8E15BFC)。
 2. 从筛选列表中选择您的应用，点击"分析 > 分发分析 > 行为分析"。 "行为分析"报表展示"[启动](#section12707182117231)"、"[访问时长](#section17266181514268)"模块的图表及详细报表数据，帮助您了解应用的使用频次、使用时段、使用时长等，以及评估应用内容对用户的吸引力。
 
 ### 启动
@@ -182,7 +182,7 @@
 >
 > 用户打开应用一次就会上报一次，不涉及打开应用的时长。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/_I_OEQyuT8KCYC6kIWbO0g/zh-cn_image_0000002630245742.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=742A95364375C1189B0BB696FC6CFB0B3B7322F0D3FE5E03EC233ABE58C6175D)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/JkUPDjpgQUGmadoyDMGvIA/zh-cn_image_0000002630405650.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=324D79962A00140DC9748D9876468A5ABD8FCD3814B7BE0683F6787CD1554010)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Eual0GfcR-Gx1HFz4lD2Jw/zh-cn_image_0000002630245742.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBBDCCBFA044D4F623D33FC28C7F111E62B30D7B3CDF3818DDFFFED4BDF417D6)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/aj9dlMuJTqyKqUZzwwPdWQ/zh-cn_image_0000002630405650.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=58521C3C68053E13C00ED71A0DF0CDD9162AAF300104102C80C16848CA856AE3)
 
 * "启动次数明细"表示启动应用的次数所对应的启动人数明细，包括启动应用1/2/3/4/5/6/7/8-12/12+次的用户数和百分比数据、启动应用的总次数、人均启动应用的次数。 说明
   >
@@ -205,7 +205,7 @@
 
 "访问时长"模块展示"访问时长明细"的指标数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1tDUlaVDR7KNqc657FCoJA/zh-cn_image_0000002660644903.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09E8F674C463FD2DEBEDFFBB49AB152E8B1AA10F56155697218DCD03FDFC216)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/e7yOle-qTn25cKa46YHsFg/zh-cn_image_0000002660644903.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B60D09EB324A92C1ED38B91C00127B3F07912A5B4E2C6104736A482D4CDB25)
 
 * "访问时长明细"包括应用访问时长在0-3s/4-10s/11-30s/31-60s/1-3min/3-10min/10-30min/30+min内的设备数和百分比数据、访问总时长、人均访问时长。 说明
   >

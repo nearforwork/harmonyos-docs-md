@@ -8,11 +8,11 @@ Slider的滑块与滑轨显示样式[SliderStyle](https://developer.huawei.com/c
 
 SliderStyle.OutSet模式下，滑块的中心与滑轨的端点对齐，示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/LQAhtt5PTgaExQd2v-7BpQ/zh-cn_image_0000002838523835.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=14BB302C67265EC2B11FE5F716D12115EBBC35F4AA0064A702D820D36B0D70C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Iz2PoLP1S5SBmPVsZxcmfA/zh-cn_image_0000002812585082.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=625647892AC86699AE0299EB6DCCD6BBE354175BB325A964A8BF844EDC44CADC)
 
 SliderStyle.InSet模式下，滑块与滑轨的中心对齐，即距离端点滑轨高度的一半的位置，示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/9BCRq5m3S5W01dxOyY3J0w/zh-cn_image_0000002810523934.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2B52E6A39931A80E13118A5E84C644870BC41D3DFA52798078205073A68BF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/bOHOVJ1ASm-s8tcEij_sFg/zh-cn_image_0000002812745084.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5029E170A19A5D82B524EEACE12663B4511B048DC5127FDFE8DDBDE721E69F1)
 
 **示例**
 
@@ -109,7 +109,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/rKmbGjWaRrOBqepsxO_4Cw/zh-cn_image_0000002838483867.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6AC24D1ECD7C8ABB3E9D669FD537EED42BC16CC5B0C27D0097F04FCAC5646B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/zeiPOjkYRTCwW_BZN37pDA/zh-cn_image_0000002840744929.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EA6AE7B5AD48CF2C18F4E675B607D20290F092D44E828427F402B75315F2F55)
 
 ## Button组件设置type时，ButtonType枚举值与数字值不一致
 
@@ -178,5 +178,5 @@ struct ButtonTypeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/rY00QBU7QzOFnnWrzhskyw/zh-cn_image_0000002810363940.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0413F37988BC9A9F3AE956445519B85014B3297D2F7F8158AFCC37383CFBF06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/29hHI09lQ_mePVwloOWmZg/zh-cn_image_0000002840624937.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE3BD3C91234190489674244A6E9CADB979ED479454AD11E7949E2C6B77ABAC)
 

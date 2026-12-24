@@ -22,7 +22,7 @@ Button('click for Menu')
   ])
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nNgmj6ijQZufQA5MfUVdSw/zh-cn_image_0000002810523626.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=C301052CB6040C924E7EA19588903722567A3937B6CD93FC0ABD59C91896A9F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/0U52ANagTyCiyhW2LjrMQg/zh-cn_image_0000002812744780.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=68FDA24ED75E5DB9290D169E219FDE60FDE09C40F1AC722ACDC856169906ADBF)
 
 ## 创建自定义样式的菜单
 
@@ -121,7 +121,7 @@ Button('click for Menu')
   .bindMenu(this.MyMenu)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tY1xujAiStqB_HHG2f7Cuw/zh-cn_image_0000002838483561.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD0C93BCF9786F1C09A7B18E6D2CC7DDDBDF70D26A7CB0B309902F6BEEEFDB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/4HwbhKvKRTuxSMgYQSH8Bw/zh-cn_image_0000002840744625.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D41BE07B29BAB64E8F163029DC9EC7733CB9CDA0A795382986508E99018981E)
 
 ## 创建支持右键或长按的菜单
 
@@ -238,7 +238,7 @@ export struct SupportAvoidCentralAxisMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/55rRsIRESaGolgDqCl0AWw/zh-cn_image_0000002810363632.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=592B2F0EA451DA2E91134768C9B8C82342C6C55483B25461A0A97C3B91334A78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/ALS0K7uAS0io_5xc3NNdCw/zh-cn_image_0000002840624633.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A44E888AC5D872155EA2C92B42D610EE9186009AA17200F9C175AB20D19234C)
 
 ## 控制子窗菜单的事件透传
 
@@ -278,7 +278,7 @@ export struct EventTransSubWindowMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/W2bl33wPSZSPSUUScyEQhQ/zh-cn_image_0000002838523531.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F445EA353381257C004BBDF5CCC088D08D91C08B12583F682F13BF6C1EDE0DCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/rSG8eWrHS4aYRsV6_13eLQ/zh-cn_image_0000002812584780.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6100D6D02FED80B75171E21BD5BB24BC982274571851EF9B1F55BEDA1190DE33)
 
 ## 基于绑定组件指定位置弹出菜单
 
@@ -334,5 +334,5 @@ export struct BindComponentMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/dRzPFwl-S4K-rhni0YGAgQ/zh-cn_image_0000002810523628.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96E6C928338B8D5950B1E69775599A74B01F59DB4A9FE4AF1E01B6EB5BD167F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/EFCM45haTfKSZoGxyffmgg/zh-cn_image_0000002812744782.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D45508871C7BF4FC42CFFCBFFE23D6D6C9E64A52919F07D96594EF1C60D390D)
 

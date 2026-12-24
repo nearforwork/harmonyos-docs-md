@@ -23,7 +23,7 @@
 
 ### 整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/IxyrNmOgR5qZ3U6P7nPJRw/zh-cn_image_0000002810364396.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=420C28BA37F1F6F9C74B5C0EFDA93D7B694AC2C60A108CE225F464F48DB5AA3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/-oWi1P6nT0W0OsuVo14bww/zh-cn_image_0000002840625397.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=A794A7F02F4305A5C225971966583072533ED05737125F7D0949795079894AAC)
 
 ### 集成步骤
 

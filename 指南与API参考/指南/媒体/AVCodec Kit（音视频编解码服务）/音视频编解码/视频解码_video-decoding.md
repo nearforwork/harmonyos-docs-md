@@ -45,7 +45,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
 
 **图1** 状态机调用关系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/od609QXmSCeGVYUYawTogA/zh-cn_image_0000002838524339.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=18729ACE3B44ACF8D1F58BF9561BC5BCDCF9D6057494C48540D1CC4A9070E63E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/_Q2auCK5TZW4Uu-s4SEzMQ/zh-cn_image_0000002812585586.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3828218CA2F01620F84FBB7C0F2AB13562FCC3433F8F2E0148D0E4A85CEE1ED)
 
 ## 开发指导
 
@@ -59,7 +59,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
 
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/-LaG5JbkS_Ct7v1TXZMnYg/zh-cn_image_0000002838524347.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A7CB106136B4A6782FC12667C0E17E7D5B892D7D244D739C54C22A5CEC7966)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/0-Bx8t7AQsKWdyY_YtOURw/zh-cn_image_0000002812585594.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=D723E96E1876622E85A1573C07DAF815AD7B65316664F913529C649FA1FCF0B2)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -1072,7 +1072,7 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
     * OH_MD_KEY_VIDEO_STRIDE表示wStride；
     * OH_MD_KEY_VIDEO_SLICE_HEIGHT表示hStride。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Ecc_kVY4RJC61XG9Q36q7A/zh-cn_image_0000002810524446.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=082D9A8B938FD52F39B5E804650DA9A3224982D7AFF3883BB5B5EEB4A8777B57)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/R7LCg-0AQxudSe8XNoaPqg/zh-cn_image_0000002812745598.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72F39D12561D23E84E5A03441B80AAF1DB2B3F42BE8CF00C75497F68510256A)
 
     添加头文件。
 

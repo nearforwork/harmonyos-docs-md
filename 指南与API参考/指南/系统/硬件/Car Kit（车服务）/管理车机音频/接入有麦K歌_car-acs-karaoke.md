@@ -16,12 +16,18 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/iVRnYweFQxOxzv7HleomaQ/zh-cn_image_0000002838524249.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=62BDA08CF318A149A15220B08B35BE31E1B883F68E64F571F4A5ECB6A8A63821)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/CaDMvZfRSL-ZGCCVIjqFfw/zh-cn_image_0000002812585496.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED2F35110B176B001EEBDB2691D76DF18FD8B89DAAE1AD2D77923779BFBB9F5)
 
 1. 获取KaraokeManager：调用[getKaraokeManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-car-service-audio-control#autoaudiogetkaraokemanager)()方法获取到KaraokeManager对象。
 2. （可选）订阅开关状态： 应用如果有同步其他来源的相关操作结果的需求（例如小艺语音操作），需要订阅有麦K歌开关状态变化的回调。
 3. 设置开关状态： 应用响应用户操作，发起开启或关闭有麦K歌的请求。
 4. （可选）处理开关状态回调： 应用如果订阅了K歌开关状态变化的回调，当K歌开关状态发生变化时，音频控制服务会执行相应的回调函数。应用需要处理回调函数，进行界面同步或者执行其他操作。
+
+## 约束与限制
+
+### 权限限制
+
+需要申请权限[ohos.permission.ACCESS_CAR_AUDIO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissionaccess_car_audio)。
 
 ## 接口说明
 

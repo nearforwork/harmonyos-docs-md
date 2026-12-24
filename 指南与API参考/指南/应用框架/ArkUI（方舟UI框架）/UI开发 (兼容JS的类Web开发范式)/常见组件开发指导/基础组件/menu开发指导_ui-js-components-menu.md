@@ -34,7 +34,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fZVsMjODSIS2RjOb_n5DpA/zh-cn_image_0000002810523892.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C362B22D70EC0350F750188485C3538120A10BC793470EC44CFACED0F5003C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/GPRmwdd-S3SBp7xiF7FqoQ/zh-cn_image_0000002812745042.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D580EBEDCA21799138B94608DE33CB1CD0F7FA2B8E7C5F69697598EB0A8F7E)
 > 说明
 >
 > * menu仅支持[option](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-basic-option)子组件。
@@ -88,7 +88,7 @@ option{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/F9d-Y0KDRGKy3IBC4cXALA/zh-cn_image_0000002838483825.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A384A5FFB898940D3ECBF379524F70FD491F1E3BC9BE95E43B81978B08DD4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/eBbtHV_yQfO1GSCXBwL-rg/zh-cn_image_0000002840744887.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CFA235925059CA3DC960C996B2E0C0AB603C2BD713994FEFC2788ACBA5E2925)
 
 ## 绑定事件
 
@@ -151,5 +151,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/vVvT4H4uSoa5Rcy1h_iI1A/zh-cn_image_0000002810363898.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E7F8B1DFE8CE7BB97D2FB12E9C493212C688FCE7578B21257E30A59D20F1BE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ISgfeAyeTwq2Wg4b8-T2Uw/zh-cn_image_0000002840624895.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C736B149DF7260AB120C1E460B68FDA7E31C6389034610549D147AFB7DF343FC)
 

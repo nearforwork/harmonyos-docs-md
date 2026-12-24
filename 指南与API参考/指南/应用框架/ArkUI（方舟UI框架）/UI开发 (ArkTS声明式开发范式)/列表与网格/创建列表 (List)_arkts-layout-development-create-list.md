@@ -20,7 +20,7 @@ ListItemGroup用于列表数据的分组展示，其子组件也是ListItem。Li
 
 **图1** List、ListItemGroup和ListItem组件关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/mqYT_LZWSXqK10szEAuh1g/zh-cn_image_0000002838523327.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E202CC3F2E73CEA643609C9CBBC5B08132516DE400CBFE08D90F55D02D6F15E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/IRAyPAYlQSWOw96yBtEjwA/zh-cn_image_0000002812584576.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BA5AD6B2B9D88985C3C1812709018266B79705605CDC88DD14FECF9F244555)
 > 说明
 >
 > List的子组件必须是ListItemGroup或ListItem，ListItem和ListItemGroup必须配合List来使用。
@@ -33,13 +33,13 @@ List除了提供垂直和水平布局能力、超出屏幕时可以滚动的自�
 
 **图2** 垂直滚动列表（左：单列；右：多列）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/lPvqTW-zQz-O-GUEajz7Dg/zh-cn_image_0000002810363426.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FDD42DFBEF92CF917532BE26C597F3E38304D80CF59BCE9B36EE16B086E4D69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/4iFXZSVXQUOqMK_R0fvl9A/zh-cn_image_0000002840624425.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0CFE4100FD71CA1BE590C6CA919BD08AE1D5D8880AAB7A0B50FA629E00B10B8)
 
 利用水平布局能力可以构建单行或多行水平滚动列表，如下图所示。
 
 **图3** 水平滚动列表（左：单行；右：多行）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/0wtc6VdLRyu46EiWSZyINg/zh-cn_image_0000002810523424.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=316699250533890E23FB60CF467B6ECB3FCE9C4FB226BE0A80184FACA021AEF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/PzsLcqHiT8W64frWD4mzhQ/zh-cn_image_0000002812744578.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1ECB427BFB7EF12C6A99AE22A45460F9B464FAEDA25C29A7D6BFD67D42A2B8B)
 
 Grid和WaterFlow也可以实现单列、多列布局，如果布局每列等宽，且不需要跨行跨列布局，相比Grid和WaterFlow，则更推荐使用List。
 
@@ -51,7 +51,7 @@ Grid和WaterFlow也可以实现单列、多列布局，如果布局每列等宽�
 
 **图4** 列表的主轴与交叉轴
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/dGoNIJM0Qc6qGKIxrC4H0g/zh-cn_image_0000002838483357.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2EE5F9B2F38B8706F7641D36F9AFD9E3417B011BFC6D06E230205113260EBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/HHL7xApiQEOOX0hVPjp0cg/zh-cn_image_0000002840744423.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=49FD76FB60281480A7C1CC2CE167863CF2CD6150752003900327DE0E6F413D56)
 
 如果List组件主轴或交叉轴方向设置了尺寸，则其对应方向上的尺寸为设置值。
 
@@ -61,7 +61,7 @@ Grid和WaterFlow也可以实现单列、多列布局，如果布局每列等宽�
 
 **图5** 列表主轴高度约束示例1（**A** : List的父组件; **B** : List组件; **C**: List的所有子组件）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Tq1egTzeRLe2eXtC_KRJng/zh-cn_image_0000002810363430.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8A8FC9821A93B8C202A40A64BC53A3781DA8EB594E88A1C747A0AD3E888BD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/QepcWyDRTzaaV-pZAuky9A/zh-cn_image_0000002840624429.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B51F19284C227747DD7F03C3225DBD7174625185C1865796EA2E12B507CA68)
 
 如果子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸。
 
@@ -69,7 +69,7 @@ Grid和WaterFlow也可以实现单列、多列布局，如果布局每列等宽�
 
 **图6** 列表主轴高度约束示例2（**A** : List的父组件; **B** : List组件; **C**: List的所有子组件）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/TcjvJ_5DT6iLL2CMv944ug/zh-cn_image_0000002838523329.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=51688AB0D0746B065947026C5EB7674FAE98755BEBDF412A15625A7D0BDEF601)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/-0Z0RGrtSGi1EdLwhuU8QQ/zh-cn_image_0000002812584578.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B4340BEA33C318CDFD8B9F974DE3144F29B7A0721B06A4FEF86B54EF4D9F09)
 
 List组件交叉轴方向在没有设置尺寸时，其尺寸默认自适应父组件尺寸。
 
@@ -153,7 +153,7 @@ List组件创建时，所有ListItem将会被创建。显示区域内的ListItem
 
 **图7** ForEach创建ListItem的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vPPQYrglTLG2wZl0JpLWWQ/zh-cn_image_0000002810523426.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBF821A7D07B3A9F37ADB778A291614F8FABE7DB94472FA13041BE5F81374237)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/nV9-5carRMCLQfrh_vDpOg/zh-cn_image_0000002812744580.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DAD4C7B3CD3C07D9FFD2A5E7A9AE9912FD9281CC02F1F23CC3CC4E763A3FF2C)
 
 ### 使用LazyForEach创建ListItem
 
@@ -163,7 +163,7 @@ List组件创建时，显示区域中的ListItem会被创建与布局。预加�
 
 **图8** LazyForEach创建ListItem的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/EbjNUmlGSKmc28JNSaXiqQ/zh-cn_image_0000002838483359.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB97CDBA063D4C02F84BFAEF6D60455013F0195826065983D920449452C41D38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/7g591wJpRxiOVOEpq1IjFw/zh-cn_image_0000002840744425.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=85048928081E821D456B85EAF96644B5BCCE812473DDAF269216E08A4C5208A8)
 
 ### 使用Repeat创建ListItem
 
@@ -175,7 +175,7 @@ List组件创建时，使用设置了[virtualScroll](https://developer.huawei.co
 
 **图9** Repeat使用virtualScroll创建ListItem的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/bMLCNGltQ4C_pq-aXKhOWw/zh-cn_image_0000002810363432.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D5F09AC94ECA289E1A6D74C9C5222E4677B2FBB311B7CF886EF07921A378EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/eML-0sNZRlauezb_DR6Psw/zh-cn_image_0000002840624431.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=75E7CF644DCCB11EF7ADD8EB2EFF140072E3D3828AE400AC7200D68AB4E67847)
 
 **不使用virtualScroll**
 
@@ -185,7 +185,7 @@ List组件创建时，所有ListItem均被创建。显示区域内的ListItem在
 
 **图10** Repeat不使用virtualScroll创建ListItem的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/csELN2VsRsOb4S9y_wR4zw/zh-cn_image_0000002838523331.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D306C009F4DFC79700FC61C36D8C01FDFE6F46DFC9A84917D888BF7E914963D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/8FgM8xtEQCKRq5fRcAtc_w/zh-cn_image_0000002812584580.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=91321B312631C851F471477C11559B422DC3FDACF7931D4AC51EE0FB84E34F04)
 
 ## 在列表中显示数据
 
@@ -193,7 +193,7 @@ List组件创建时，所有ListItem均被创建。显示区域内的ListItem在
 
 **图11** 城市列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/pyq8VB_FTGejlb4BrUjCfA/zh-cn_image_0000002810523428.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D2D42A1710CCDA3623EB4B5CCCD3DF628A189C9B914BC2D04D4CB5167BF2C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/luZLZpipTUGd-3_4ioH0-Q/zh-cn_image_0000002812744582.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=970F80F33A563C98870FFA383AB37EC39C2E15B100F3F07A53F973AD26D9B0E6)
 
 ```TypeScript
 @Entry
@@ -231,7 +231,7 @@ export struct DataInList {
 
 **图12** 联系人列表项示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QzqVIyN5SuKJ31qx1LIeBQ/zh-cn_image_0000002838483361.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=35428A7F123F589018BED8E6D640FDB9DBEBBC528AAA5F38207FB508E6B14378)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/H2LfGXUtRU6mVciJXqtWfQ/zh-cn_image_0000002840744427.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=727153F36232720CD0974A9D510029D96F8BA80CF0B517749DBDDC45C394644C)
 
 如上图所示，联系人列表的列表项中，每个联系人都有头像和名称。此时，需要将Image和Text封装到一个Row容器内。
 
@@ -341,7 +341,7 @@ List({ space: 10 }) {
 
 **图13** 设置列表分隔线样式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/LNpRG9v2SfKL4YiSlepGjg/zh-cn_image_0000002810363434.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=9469BE39C2E79D848A59A35516CEFB489BC88F8B9EEEE78095B8C99FA6A7BF0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iX-1qoIEShySJiuPd8Xhpg/zh-cn_image_0000002840624433.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=8504A2D789E892DB2615C02DECCBA639479491F7734C75588E01E38FE65D4164)
 
 List提供了[divider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#divider)属性用于给列表项之间添加分隔线。在设置divider属性时，可以通过strokeWidth和color属性设置分隔线的粗细和颜色。
 
@@ -397,7 +397,7 @@ export struct CustomListStyle {
 
 **图14** 列表的滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uC7Fiv4ITBmsB6WZyvIKjg/zh-cn_image_0000002838523333.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC9A63103393D7E9AFB5A7742158DD14C89D2CAFB81CD1DB52608933103E082)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/kXmE-MFmSV2hnGoEXeZg7g/zh-cn_image_0000002812584582.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=416B17A1C7AB39FDA5F610961D4A1B60380FB2F08EE00D8151A0742AC8968112)
 
 在使用List组件时，可通过scrollBar属性控制列表滚动条的显示。scrollBar的取值类型为[BarState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#barstate)，当取值为BarState.Auto表示按需显示滚动条。此时，当触摸到滚动条区域时显示控件，可上下拖拽滚动条快速浏览内容，拖拽时会变粗。若不进行任何操作，2秒后滚动条自动消失。
 
@@ -441,7 +441,7 @@ List(
 
 **图15** 列表的外置滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/po86vHKYTnKfnTOyUcgAIQ/zh-cn_image_0000002810523430.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFB50EC353F78CAB0F55E8939D3F195A8BD8A16606824A3DB1C49CA59FC78CE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/KNkQQjRvRCuHxAMRp0S8tg/zh-cn_image_0000002812744584.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7DC4E5FCD81E77E02CDD176EA4EC3911202D82C75ADBE1665E157953303E8B7)
 > 说明
 >
 > * 滚动条组件[ScrollBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-scrollbar)，还可配合其他可滚动组件使用，如[ArcList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclist)、[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)。
@@ -453,7 +453,7 @@ List(
 
 **图16** 联系人分组列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/g8d7HAbJRN2cyRT4uOT5tw/zh-cn_image_0000002838483363.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6886759859782998910CFB72EDC765E25F2511B763ECD6C2212F819377D32B1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Huau2vCcQHOQHYz5VpGbAQ/zh-cn_image_0000002840744429.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=313E89E6E6BE5ABD1A852ABA77DB988FB4BBAFF544C69CF3270B606DB80D2DF9)
 
 在List组件中使用ListItemGroup对项目进行分组，可以构建二维列表。
 
@@ -503,7 +503,7 @@ export struct GroupedList {
 
 **图17** 粘性标题
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/HBa4CLLDRRWNIxSf06Swuw/zh-cn_image_0000002810363436.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0783B0BC84E0D336836278F61A3A1FD991CE765CA5EDD06E0C7EE26D5927A736)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ABH1s12uQh-iW87m6l1gLg/zh-cn_image_0000002840624435.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCBDC983543389E2B7C87F6A733A3A30B30098EE03631F9957C5E9290BDC3CAF)
 
 List组件的[sticky](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#sticky9)属性配合ListItemGroup组件使用，用于设置ListItemGroup中的头部组件是否呈现吸顶效果或者尾部组件是否呈现吸底效果。
 
@@ -625,7 +625,7 @@ export struct StickyHeaderList {
 
 **图18** 返回列表顶部
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/aaZPKmh5RDidPGTHvK_Vjw/zh-cn_image_0000002838523335.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C2CCC897654E53646BE83C75D0490296421107C4691409B0DD37D9604B45F89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/RdGE_qpoTR2k62iyAbaoAg/zh-cn_image_0000002812584584.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D390D04D5F4347DB0B98844445FD8433F82B9040AD5B7CA04C17AC40E9C8EA43)
 
 List组件初始化时，可以通过scroller参数绑定一个[Scroller](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scroller)对象，进行列表的滚动控制。例如，用户在新闻应用中，点击新闻页面底部的返回顶部按钮时，就可以通过Scroller对象的scrollToIndex()方法使列表滚动到指定的列表项索引位置。
 
@@ -663,7 +663,7 @@ Stack({ alignContent: Alignment.Bottom }) {
 
 **图19** 字母索引响应联系人列表滚动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/2YDIzHpWRsm_8vyhRXvS8Q/zh-cn_image_0000002810523432.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=4205A8FE22C00664817A6B9BF753B92EE655E6BAFD8485953E7ADA4A0AD74EEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/gY0TmHlJQoSoP_it_AlbeA/zh-cn_image_0000002812744586.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA030FC90EAC29FA0992007B94E8AA1F89AB7771A81F53109C601B5E8C6B23C8)
 
 如上图所示，当联系人列表从A滚动到B时，右侧索引栏也需要同步从选中A状态变成选中B状态。此场景可以通过监听List组件的[onScrollIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#onscrollindex)事件来实现，右侧索引栏需要使用字母表索引组件[AlphabetIndexer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-alphabet-indexer)。
 
@@ -717,7 +717,7 @@ export struct ResponsiveScrollPositionList {
 
 **图20** 侧滑删除列表项
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/3IRtZrNATTGj11pQjEk_0Q/zh-cn_image_0000002838483365.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2281165AB86BE7579F21B796512F13A1E0D1012763E6B94FCB52BA43D8027B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/BHvqHw3KQQ2Qd8EDwBYUOQ/zh-cn_image_0000002840744431.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45677C7D9FA93C10D06800F45174B30FC9DE430444EE83BBE5865A9C046CB72)
 
 ListItem的[swipeAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem#swipeaction9)属性可用于实现列表项的左右滑动功能。swipeAction属性方法初始化时有必填参数SwipeActionOptions，其中，start参数表示设置列表项右滑时起始端滑出的组件，end参数表示设置列表项左滑时尾端滑出的组件。
 
@@ -765,7 +765,7 @@ ListItem的[swipeAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-
 
 **图21** 给列表项添加标记
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/qNDSWXvKQLCjkPLMphWvqQ/zh-cn_image_0000002810363438.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01B9D20C154636E012C722B89739D258E9B9FB9B8A4B497C5463AE554C08261)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vvhEiLDSRqGikbgaHjC9mQ/zh-cn_image_0000002840624437.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1076E357F5A05A4ACF02E6903543A37687C820BEBC4CA5B5AC44F6D029A30606)
 
 在ListItem中使用[Badge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-badge)组件可实现给列表项添加标记功能。Badge是可以附加在单个组件上用于信息标记的容器组件。
 
@@ -816,7 +816,7 @@ ListItem() {
 
 **图22** 新增待办
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/59te8oxZTtCFp_eROil4qg/zh-cn_image_0000002838523337.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F1B269FDAE8BA2A8635269FE04B5B8EFF354DDEED62EDDC35AD173D91244BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/neMzvzlIR3e8lDcAhJRQnQ/zh-cn_image_0000002812584586.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=271FCC448B4978DB135D41A51894052B890F2EEA58BE31ECC03F5744924B507B)
 
 添加列表项功能实现主要流程如下：
 
@@ -989,7 +989,7 @@ ListItem() {
 
 **图23** 长按删除待办事项
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/SUCqEairTg-bQoqWQ90c-w/zh-cn_image_0000002810523434.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB0233277712951360F9D747F0CCAC5F273374341946F08BCE2AD3485507F727)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/3e_4AsW0Qli8-zejvoNTrw/zh-cn_image_0000002812744588.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA22EAAA01B5FC09C594DB87C5BEC58D46447190AC0ED452DC16904CC644C353)
 
 删除列表项功能实现主要流程如下：
 
@@ -1133,7 +1133,7 @@ List(
 
 **图24** 列表项的折叠与展开
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/xnSqFAQ9QTOfaVgtD4OhVQ/zh-cn_image_0000002838483367.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29749ABE102ACEC7347F4BB786187A020DB2FCA68330E8818FC589E17F2F0EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/IjU4b3gKQ2KjfNvdg9Lh1Q/zh-cn_image_0000002840744433.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E58625EDD2EDFE2ACC9FAA5DB37BFB0DF9FA5088C36E014E8064C81932BB7760)
 
 列表项折叠与展开效果实现主要流程如下：
 
@@ -1323,7 +1323,7 @@ List(
 
 **图25** 实时消息滚动显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/E9EQTuvJTkuMY19H554XrA/zh-cn_image_0000002810363440.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=354ABA3A003DEFFA18581280627ED454F314EB0C816A0D6BC67A1BDDF2A999A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/fPxlksQbSGutoFng4Gf2kA/zh-cn_image_0000002840624439.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE58CD5698D6F51B6E501BDE856BA14988723D3F51ABD33FC18424AFFB46788C)
 
 1. 定义列表项数据结构。
 
@@ -1401,7 +1401,7 @@ List(
 
 **图26** 自定义限位滚动效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1kMoK_eCSKie3ggecufH_w/zh-cn_image_0000002838523339.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DB75299D694595F3E49E61B0A3585EF27AF23DABE1D2E21D3AF9C93AD17211C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/goQeZKJ7Sv-195rlMTxKww/zh-cn_image_0000002812584588.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=D713EDA47162C135E94DDFB183994FC812C0144C5F7F7F22CB90AE461D613B44)
 
 1. 定义新闻条目数据结构。
 
@@ -1504,19 +1504,19 @@ List(
 
 **图27** 边缘回弹效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/8SokSnGeSOGvIJZImIOKIw/zh-cn_image_0000002810523436.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=217F89EC96BC717555F92813915EBAA0F1EB1C5E53C7819ACD026EEA0B056E27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ym8qGOoYTgKYRFPO5eBDKg/zh-cn_image_0000002812744590.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB55C11EE6E10B132BB1EC0BA06D7110DA1779B2D822D083EF154E4B6641AA7F)
 
 设置.edgeEffect(EdgeEffect.None)时，List无边缘滑动效果，如下图所示。
 
 **图28** 无边缘滑动效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/cW34MK60TD61Regj4_GINg/zh-cn_image_0000002838483369.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=600CAA7548E1FF3745BD00E247753E73C8137C2E894495C44A428F3F0683A285)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/_fDiL6EiTQ2qinoCYXqVhQ/zh-cn_image_0000002840744435.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9CA0C2A446A62231291B20FC61FD9695CEC655E24E22E678DA46EBE4775B0B)
 
 从API version 18开始，List还支持只设置单边的边缘滑动效果，如设置.edgeEffect(EdgeEffect.Spring, { alwaysEnabled: true, effectEdge: EffectEdge.START })来实现起始边有边缘回弹效果，末尾边无效果，如下图所示。
 
 **图29** 单边边缘滑动效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/JPlw0KI2TVK0HI2CKZULXA/zh-cn_image_0000002810363442.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3E2220FB5277C37EEB38304EB4BDF7EE1580B83D46BDE79F44B53F20D40E97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Q2M4183ITDyXfRun2M42ZA/zh-cn_image_0000002840624441.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E73160C43FC6E65954C53765133CABA9DD4E20D303AAB1C9AF13AC359F32513)
 
 需要注意的是，当List组件的内容区小于一屏时，List默认无边缘滑动效果。若要启用边缘回弹效果，可以通过设置.edgeEffect(EdgeEffect.Spring, { alwaysEnabled: true })来实现。
 
@@ -1526,7 +1526,7 @@ List(
 
 **List手指滑动多选示例效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/jz_9c1qwT4i4LmoUCMEmzQ/zh-cn_image_0000002838523341.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A5AFF15C85F91D7613C797071570ED31F1D177679ED7112393832F1AEC37D9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/oGouU9E4RPmH6cPm4lFivA/zh-cn_image_0000002812584590.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE6C7307AF0B03884E6BD97842E1CAAD7DC3CDDD9D73215F00296B7DDD3AD74B)
 
 ### 设置编辑模式
 
@@ -1598,7 +1598,7 @@ ListItem() {
 
 在[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件中，当用户手指从上往下滑动列表时，如果此时在列表底部动态新增数据或追加内容，页面会出现抖动现象------列表内容短暂地向上跳动一下再恢复，视觉上表现为不稳定的闪烁/抖动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/GbbWAQGcRpKSwHIFn0mlrA/zh-cn_image_0000002810523438.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F13B7273D0BEF94767E34749DCDC6B250869E1D1B8CDF05DE19494F404B2B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/2FRsxY_fTEOTDg5v_xVqeQ/zh-cn_image_0000002812744592.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E144238B825633A0BD289167F94440B8A2A0B2FE80D9E645042227CADC309FA)
 
 **可能原因**
 

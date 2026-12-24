@@ -15,7 +15,7 @@
 
 **场景一：网络图片存储到相册中发生报错** 。
 
-* 问题现象：使用fs.copyFile复制文件时报错，报错信息如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/fcYcmaYvTgCkzr4ImQfZwA/zh-cn_image_0000002659258339.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=57956A67E1EAE641DF2B9DA3EEF2F90AB34F104D259C276A13B0B345572898E6)
+* 问题现象：使用fs.copyFile复制文件时报错，报错信息如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/fcYcmaYvTgCkzr4ImQfZwA/zh-cn_image_0000002659258339.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A636A939CD14A9F6F85709F43C932415A1E43DBA7A204C8E6C84F9187656D4)
 
 * 原因分析：fs.copyFile的dest参数（目标文件路径或目标文件描述符）不支持uri。
 * 解决方案：使用openSync打开获取fd后再使用fs.copyFile，示例代码如下：
@@ -34,7 +34,7 @@
 * 问题现象：保存图片到相册后，有部分图片保存后相册显示白板，有部分正常显示。
 * 原因分析：根据日志得出失败原因是打包大小超出限制，使用[OffscreenCanvas](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-offscreencanvas)绘制的图片过大，压缩图片时用了[packing](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagepacker#packing13)接口，该接口只能压缩25M以下图片，导致保存相册为空白。日志如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/58H_niVRRziu7inQDmXNkg/zh-cn_image_0000002628899120.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD22245324060EA99BF792C3D9A93090D7BE8B36E4807A0F7C819C7D286242C7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/58H_niVRRziu7inQDmXNkg/zh-cn_image_0000002628899120.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EACF4E76C172D0B798D944A4D6FE9FEEEDA11487E09BFCD4D0420A7CB6B29CD "点击放大")
 * 解决方案：压缩25M以上大图时请使用[packToFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagepacker#packtofile11)代替，示例代码如下：
 
   ```ts
@@ -134,9 +134,9 @@
 
 **场景三：无法显示预览图片或视频**。
 
-* 问题现象：弹出框没有预览图或视频。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/QC9fuTn9QAKSyFZZycun1g/zh-cn_image_0000002659138389.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D387770AE36CCCCE7FE438AAA15D46900FC489FE07CF6D3CFF3EF7D7E2872F8)
+* 问题现象：弹出框没有预览图或视频。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/QC9fuTn9QAKSyFZZycun1g/zh-cn_image_0000002659138389.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=4580762B9ACED874A42FF04F6D2F924DF62A151B2D0D0907E73C05B666ED0860)
 
-* 原因分析：根据日志分析showAssetsCreationDialog的入参srcFileUri为沙箱路径。当传入uri为沙箱路径时，可正常保存图片/视频，但无界面预览。日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Tbs-eTfoTu2GBRT_sQ52Kw/zh-cn_image_0000002629059038.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B38A202BB5E00E0CBAC6B0AD9D71E17645CE3D0DAEFB6F084BB06C277E1A388 "点击放大")
+* 原因分析：根据日志分析showAssetsCreationDialog的入参srcFileUri为沙箱路径。当传入uri为沙箱路径时，可正常保存图片/视频，但无界面预览。日志如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Tbs-eTfoTu2GBRT_sQ52Kw/zh-cn_image_0000002629059038.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=08852B7418951F3F4A83C84DA0C9F26A5977673C383914889B6AED6D7F281BA4 "点击放大")
 
 * 解决方案：showAssetsCreationDialog的入参srcFileUri里的uri需要使用fileUri.getUriFromPath获取沙箱文件的全路径，示例代码如下：
 

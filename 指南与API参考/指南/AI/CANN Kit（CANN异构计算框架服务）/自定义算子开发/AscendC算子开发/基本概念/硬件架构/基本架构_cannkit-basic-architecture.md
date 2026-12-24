@@ -2,7 +2,7 @@
 
 如下展示了总体的硬件基本架构。其中，基于AscendC开发的算子经由数据总线传输，最终在AI Core上运行，从而与其他基本单元协同工作。下文的编程模型基于硬件架构的抽象进行介绍，了解该内容能够更好的理解编程模型；对于需要完成高性能编程的深度开发者，更需要了解硬件架构相关知识，最佳实践中很多内容都以本章为基础进行介绍。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/lYwb0M3gTvuiFss-MKI8hA/zh-cn_image_0000002810525254.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=7916F83D8836641CEA507ACAB09E923C553151C8C62D51C34234B82482D4F5AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/hf7QvLuVQR68S_T-4Y7Vpw/zh-cn_image_0000002812746410.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E6BAA518B4636DC6C680460CF098C84DF38695ACCD7AB3A233E68A196880E8)
 
 AI Core负责执行标量、向量和张量相关的计算密集型算子，包括三种基础**计算单元** ：Cube（矩阵）计算单元、Vector（向量）计算单元和Scalar（标量）计算单元，同时还包含**存储单元** （包括硬件存储和用于数据搬运的搬运单元）和**控制单元** 。硬件架构根据Cube计算单元和Vector计算单元是否同核部署分为**耦合架构** 和**分离架构**两种。
 
@@ -12,7 +12,7 @@ Kirin9050/Kirin9020/Kirin9030/KirinX90系列处理器：耦合架构
 
 耦合架构是指Cube计算单元和Vector计算单元同核部署，架构图如下图所示。下图中列出了计算架构中的[存储单元](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-storage-unit)和[计算单元](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-computing-unit)，箭头表示数据处理流向，MTE1/MTE2/MTE3代表[搬运单元](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-storage-unit)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/F4OstaslQFWUquSarR7paQ/zh-cn_image_0000002838485187.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=2582D916B1B9FA9A8015274691DFB241F47CAAAD1EFA9052125CC5376F7BA558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/AuRoiPKeR3Kd9vz7GF0o7g/zh-cn_image_0000002840746251.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BED28258DFB64C312A3B6E2D6C76760A397C98EAC5235FB813BD8EC37C04D5)
 > 说明
 >
 > 图中的虚线箭头表明Kirin9050/Kirin9020/Kirin9030/KirinX90系列处理器支持Scalar直接读写GM数据。
@@ -21,7 +21,7 @@ Kirin9050/Kirin9020/Kirin9030/KirinX90系列处理器：耦合架构
 
 如下图所示，分离架构将AI Core拆成矩阵计算(AI Cube、AIC)和向量计算(AI Vector、AIV)两个独立的核，每个核都有自己的Scalar单元，能独立加载自己的代码段，从而实现矩阵计算与向量计算的解耦，在系统软件的统一调度下互相配合达到计算效率优化的效果。AIV与AIC之间通过Global Memory进行数据传递。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NzM5_ZwXRBK_kU7DUvq2aA/zh-cn_image_0000002810365260.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=953121C61F4335E884FA6A61727EEA41507F2ADADC02C55A22179C6722A4B83A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/bITuvQGuTEWBdb5tnWrYUg/zh-cn_image_0000002840626261.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7CC43206D0F9DD9733E966BA5ACFCCE155565BA2EBF28252D2347AEC8B211B)
 
 * AIC架构
 

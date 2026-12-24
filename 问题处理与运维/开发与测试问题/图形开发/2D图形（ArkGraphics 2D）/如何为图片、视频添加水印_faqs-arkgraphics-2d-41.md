@@ -19,7 +19,7 @@
 
     **注**：OffscreenCanvas默认单位是vp，而PixelMap宽高是px，在创建OffscreenCanvas的时候将OffscreenCanvas宽高按vp和px比例缩放转换单位，即可避免绘制后的图片内存变大。
 
-    完整示例可参考[官方文档](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-add-watermark#section580010194206)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
+    完整示例可参考[官方文档](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark)及[示例demo](https://gitee.com/harmonyos_samples/watermark/tree/master)。
 
   两种方案对比：
 

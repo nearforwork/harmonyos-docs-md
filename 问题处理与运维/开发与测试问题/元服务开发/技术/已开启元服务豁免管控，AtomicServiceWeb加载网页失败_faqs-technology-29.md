@@ -27,14 +27,14 @@ AtomicServiceWeb({
 
 * 非主页面和iframe页面的http和https协议请求，走域名黑名单管控，不在运营后台统一配置的黑名单内，都可访问。
 
-* 非主页面和iframe页面的其它协议请求，放通管控。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hKrVf9j-SYCJpWBqdB0yZA/zh-cn_image_0000002628398428.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9A60E1210DAA1604B71319CCC7E5C7791885F2FBCCA1D715EE868CD9C274AF "点击放大")
+* 非主页面和iframe页面的其它协议请求，放通管控。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hKrVf9j-SYCJpWBqdB0yZA/zh-cn_image_0000002628398428.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=8953A549A7E34BD2472BFCB9B3366786D189CD58AC86E9314E2FA2424327AD02 "点击放大")
 
 ## 问题定位
 
 1. 本地调试运行，执行命令hdc shell "hilog -b D"打开debug日志开关。
-2. 查看日志，过滤"AtomicServiceWeb"关键词，可查看域名白名单和黑名单校验日志。checkUrl代表走域名白名单校验，checkUrlNew代表走域名黑名单校验。ret=true表示放通，ret=false，表示被拦截，url为访问的请求地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HWYQtBErSLyytiVf2eZ-SA/zh-cn_image_0000002658917655.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=D43C3FC27EFC10B1C3F537E4A1074DF9465E48D3BAD1D10DAE17C906E0CC8FD7 "点击放大")
+2. 查看日志，过滤"AtomicServiceWeb"关键词，可查看域名白名单和黑名单校验日志。checkUrl代表走域名白名单校验，checkUrlNew代表走域名黑名单校验。ret=true表示放通，ret=false，表示被拦截，url为访问的请求地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/HWYQtBErSLyytiVf2eZ-SA/zh-cn_image_0000002658917655.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=80362DE77732BF4812215655E06613AFBDA17AFDC1036933A4DD1DCD30CA42C8 "点击放大")
 
-3. 继续过滤ret=false的日志中，发现存在url被黑名单校验拦截，导致网页加载失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/it6QAlGcTUKdr5OocLhWpA/zh-cn_image_0000002658797711.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=514F04E078A6F45659D5A1B481A986C0DC37DA4E689D69346CFE0813AFFD22FC "点击放大")
+3. 继续过滤ret=false的日志中，发现存在url被黑名单校验拦截，导致网页加载失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/it6QAlGcTUKdr5OocLhWpA/zh-cn_image_0000002658797711.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=84DA90E960105B81D3FAC9785B814190D39F241BB28DEB8F8275DD7AEA8AF503 "点击放大")
 
 ## 分析结论
 

@@ -4,7 +4,7 @@
 
 编译构建Native C++模块时，出现报错"failed with:Exit code 0xc0000043"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Cxfz2o8bQZaBp8waRqFJqw/zh-cn_image_0000002654798087.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D8CCC24D9F851679AD18A788A6BE68A8396F558728D248805BABA16A83B5CA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Cxfz2o8bQZaBp8waRqFJqw/zh-cn_image_0000002654798087.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA34205B5DA537DC1799BEC7619AB1F03FFF48A5AF9FB78B2B1032601C6CA741)
 
 **问题原因**
 

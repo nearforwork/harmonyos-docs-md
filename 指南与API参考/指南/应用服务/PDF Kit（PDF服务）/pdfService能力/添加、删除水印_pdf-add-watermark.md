@@ -6,7 +6,7 @@
 
 * 图片水印可以设置缩放、旋转、透明度和位置等属性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/jznEAgBwQ4CHW1EKkk8t-g/zh-cn_image_0000002810525090.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3023CD3DF78957F2EFA9633036DB6F6360C3F6D8127EAFDF80ED1561E4B7F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/0ssGp6HrQeuBv9p9exi1JQ/zh-cn_image_0000002812746244.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=36095C19472D1D21A0D11DD6D74693945FFB9F4E2A442CB9BCE1891E2D31AB49)
 
 ## 接口说明
 

@@ -59,11 +59,11 @@ struct SwiperTextTest {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9Sdc2ZYbT-qKstQsIBHZ_g/zh-cn_image_0000002658920485.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=133577F9F6832297EB4051F028CCBDDF1D6D3A1A2FC9B1897DF3CEF4BE5AD368 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/9Sdc2ZYbT-qKstQsIBHZ_g/zh-cn_image_0000002658920485.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=D132A851AC4FDC8AE57F29564D4A7BFB7B697A9D526D3A7FA190197B4D0DB1D5 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l8-ofpusQBWkb-ApihYSDQ/zh-cn_image_0000002628401272.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=415585BF7D00D4B72ADDA663D8C49C2D735ED6F94AEAC197B6E877D3E7B708D1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/l8-ofpusQBWkb-ApihYSDQ/zh-cn_image_0000002628401272.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=41363055054037F076C5D5C242CA374E7F7DC38CEAF388531EBEDE8EE30FB819 "点击放大")
 
 ## 背景知识
 

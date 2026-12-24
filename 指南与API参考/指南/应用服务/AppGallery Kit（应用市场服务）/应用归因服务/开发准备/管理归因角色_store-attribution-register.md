@@ -45,7 +45,7 @@
 
 4. 点击右上角"去注册"，进入"归因注册"信息填写页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F_aGtheTR2OAcWF5L16GIg/zh-cn_image_0000002838524651.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC357C8F795AA19032F6611A720C63867E9AF527FA26A8E1C2DD6437438427F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/bWopnLqHSC-IpoU8Uo2ohQ/zh-cn_image_0000002812585898.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF1B18514B496D215CADBE0FBAE97ACADD1D7222F353DD34789916101E6CEEB)
 
    参数填写说明如下：
 
@@ -58,7 +58,7 @@
 
 5. 注册信息填写完毕后，点击"提交"，生成一条状态是"新建待审核"的注册信息，后台运营人员进行审核，审核生效后，完成注册。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/3pwGyT00SE2PiKGdjT5lOg/zh-cn_image_0000002810524750.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=EABBD6C3EAA55457F0D95AB8B7BA9F1F1605103B6E11F229F7BBEE02A621BA93)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wh0-e1HRStyRiTMsnqQMQQ/zh-cn_image_0000002812745902.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F9D02F05C5C9E11D8CA47E2A02314A96454EB5E47F3F90FB8A011BF20FE697)
    > 说明
    >
    > 状态为新建待审核，表示未完成注册。不能编辑、删除该条注册信息。
@@ -68,5 +68,5 @@
    > 状态为驳回，表示未完成注册。编辑该条注册信息，需要重新提交运营人员审核；删除该条注册信息，无需审核。
 6. 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/5CrUr3S7R0uhtaFuJPGj1w/zh-cn_image_0000002838484683.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=197077BEA49D71F519ABE4103C7B164E626C8D1219B633A36381BC81A62C7883)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pSYXCbwdTGOqq4skeUJiNQ/zh-cn_image_0000002840745747.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA2CA9A4F8FA3D4628DF17DC9617C3F3F775E3732DD148CC661352593739FC7)
 

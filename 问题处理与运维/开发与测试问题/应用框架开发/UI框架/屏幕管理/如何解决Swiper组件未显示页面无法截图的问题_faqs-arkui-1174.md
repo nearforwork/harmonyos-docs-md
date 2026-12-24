@@ -40,7 +40,7 @@ buildPreviewContentItem(item: string, index: number) {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/XePKTFtFTXKayRgNs5T2zQ/zh-cn_image_0000002658809147.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8D859E06A2059AC1DAF11AB28633ED35E5F33964B45B377BD6BFB7D5B4BB87 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/XePKTFtFTXKayRgNs5T2zQ/zh-cn_image_0000002658809147.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA40E37A2C47319E75D849BE5235C2A98459FC513C2052BDDADADADF36D38E20 "点击放大")
 
 ## 背景知识
 

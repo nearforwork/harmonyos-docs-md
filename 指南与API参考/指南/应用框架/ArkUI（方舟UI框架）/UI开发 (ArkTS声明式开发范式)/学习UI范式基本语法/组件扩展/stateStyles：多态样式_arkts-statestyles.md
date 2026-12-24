@@ -71,7 +71,7 @@ struct StateStylesSample {
 
 **图1** 获焦态和按压态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/s4h4_kkhQOCPyzZMropIpQ/zh-cn_image_0000002810363114.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=996DB1B4134285E944E2D3606B9EF66E5890BFCBEE857F351AA67E90C31A09B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/pgumH5nMTwuseLPstOhpfQ/zh-cn_image_0000002840624115.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD1CAD9AA1C036DC9633FE082D69876ED33FD4F39E9DB8D540B68A627CB6059)
 
 ### @Styles和stateStyles联合使用
 
@@ -104,7 +104,7 @@ struct MyComponent {
 
 **图2** 正常态和按压态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/5_TlMdkMRoeHLVFCX7EHeA/zh-cn_image_0000002838523013.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBDD726D81892ECC0C48D2B56427802ECCC5892B06FB51545174EEC2E760B7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Q1WTLqe7ThiUjJuWo-ORqA/zh-cn_image_0000002812584264.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D084002A430FEA5ED30D0D4FA12DC4981079FFF8B74CDE1ADEA51E765996DC)
 
 ### 在stateStyles里使用常规变量和状态变量
 
@@ -143,5 +143,5 @@ Button默认normal态显示蓝色，第一次按下Tab键让Button获焦显示�
 
 **图3** 点击改变获焦态样式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/szqEnXLQROGZnmpHDZ9Ohg/zh-cn_image_0000002810523108.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=53604B23039EF90C1B7191E381A4E8F1E9E5F9509B990C1FDB6F80A83143157A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/CUERn1EvS0eYZKHp-_7Qlg/zh-cn_image_0000002812744266.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0082AAB368D2BC573FEFB6F17C44C6B1FAC7DF3927CE5EB4640326D60F5FBBA8)
 

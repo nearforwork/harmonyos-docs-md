@@ -9,7 +9,7 @@
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jZJBjTiKTpWCEys0LnqyAg/zh-cn_image_0000002748609843.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=522DC1C9E007915DC2521083396C04F58C88D0EFB1BA63AF4E8449FBBC57E6B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/jZJBjTiKTpWCEys0LnqyAg/zh-cn_image_0000002748609843.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=051FD525EDDDD9520AE28DB43513827AC10B37CDEE6C9FD3862AEB902028028E "点击放大")
 
 1. 在应用的登录界面，初始化[Auth](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-auth-0000002273777093)实例，获取HarmonyOS 开发者中心的用户信息，检查是否有已经登录的用户。如果有，则可以直接进入用户界面，否则显示登录界面。可通过[AuthUser.isAnonymous](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-authuser-0000002273781645#section15810340163512)判断是否是匿名登录用户。
 

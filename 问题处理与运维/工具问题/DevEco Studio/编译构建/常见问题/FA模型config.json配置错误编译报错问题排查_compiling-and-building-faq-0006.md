@@ -6,7 +6,7 @@
 
 可能原因：在FA模型中，config.json文件中的module/distro/moduleType字段缺失或配置错误。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/swafKztiR8mub1Vv0ss6Tw/zh-cn_image_0000002793773235.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D16091E2D69FF4FB036B87C5DDA8F1DBD378DE56243E9EA367883E207D8F90 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/swafKztiR8mub1Vv0ss6Tw/zh-cn_image_0000002793773235.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EB4A180E66EDDDC6D760ABF6F320D2C7CAA7E2CE85AADE5660B044591E35C9 "点击放大")
 
 解决措施：确保在FA模型的config.json文件中，module/distro/moduleType字段存在且配置正确。
 

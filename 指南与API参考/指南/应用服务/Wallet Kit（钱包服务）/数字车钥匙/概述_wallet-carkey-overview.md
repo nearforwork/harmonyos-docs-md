@@ -4,7 +4,7 @@
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ewZFIxfMRgeWxX1GFLkaHQ/zh-cn_image_0000002810365194.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B9AB1D5E3FA17A0B03AC97143C41BBCB8EB6FDC1BCBFF9A90087C8E2304016)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/HvGKkhK5SxumQF5d7aDRYw/zh-cn_image_0000002840626195.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8FBA3A2CC17EC9932B97196903B2E4DF5C46C32CA61BCA432AAD165776E7F7)
 
 |角色|说明|
 |:------------|:---------------------------|
@@ -21,11 +21,11 @@
 
 ### 车钥匙开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dgoxrMb2TBud1Q_rIFPuMQ/zh-cn_image_0000002838525093.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=446B0EFA44BB74B1AD60FBB32EBEE4A61560E99E51DF5132E8830C452F661FAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/t2Mj3fW_RBuUe1znn35Y6g/zh-cn_image_0000002812586340.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=385ACA233EA35A47A681357C9557D225C89FA6FD663F41D28944489000218C60)
 
 ### 车钥匙展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xiW6Qk92QFW__jBH4Jrugw/zh-cn_image_0000002810525190.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=5579AEC9684D5BC68D722F135B391BEBC5CFC225544CE7C041D9EBF1C69DBA0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/r8LLgqb9RVyq3_L7UbYiTA/zh-cn_image_0000002812746344.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6516F73AE332B3A05239172CEE72721044579D98AE9935116640240288418B7)
 
 ## 典型交互场景
 

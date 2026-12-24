@@ -16,7 +16,7 @@
 
   **图1** 短时任务配额计算原理图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/nmVU2klDTSKP397XwwNsdQ/zh-cn_image_0000002838523947.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A172FAA830D77790D3AD19840D5F2E73A621097455B574A89159226D2D6A99)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9UYQmmySReKy1PIC9hI9Pw/zh-cn_image_0000002812585194.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F3744568AFEB01253E04E15DD6A8A00D6592BA57A304A8A3996890568D561F)
   > 说明
   >
   > 任务完成后，应用需主动取消短时任务，否则会影响应用当日短时任务的剩余配额。

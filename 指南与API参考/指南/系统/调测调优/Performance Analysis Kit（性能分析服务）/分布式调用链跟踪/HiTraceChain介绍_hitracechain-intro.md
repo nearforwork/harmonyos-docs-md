@@ -24,7 +24,7 @@ HiTraceChain是基于分布式跟踪调用链思想，在端侧业务流程（�
 
 4. **信息记录**：对于启用HiTraceChain的业务流程，其输出的各类信息中（包括HiTraceMeter打点、应用事件、hilog日志等）都会记录该跟踪标识，开发者可以通过HiTraceId将这些信息关联起来，从而实现端到端的调用链跟踪。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/iETwtuRNTki4zK0nlQX7UA/zh-cn_image_0000002838484321.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0D639D4EE7B9F80A51592CCE1E19AD40B562B12CF918D8BA4506505B23C435)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/12eSYp9nQd-zy3RP2pceHw/zh-cn_image_0000002840745383.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0ED4160DB37410B94DCA597DEF36F4F6C1D2E8DD236121ACCBEBD6AF5F6758D)
 
 ## 约束与限制
 

@@ -138,11 +138,11 @@ struct AspectRatioExample {
 
 **图1** 竖屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1iO2gt5nRL2tWs6pqCAISg/zh-cn_image_0000002810525564.png?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=618D2E24E29F96DD558FB1DC88EEC055A63A8C96B7C563CC51A967E4F823266E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/DSKGlktgS-y9ntWPEza4fw/zh-cn_image_0000002812746722.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4FDA0F1B097EBD337759339071E4D1DA5E1DC5494494AF893D885BC0736981)
 
 **图2** 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sMejuqIwTWKTSJuvAcAYYQ/zh-cn_image_0000002838485497.png?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0B831DB6AD4DF8A6C19FAE56562960779AF5BF32513D1D6A8B6F1BCA8C0957)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/pxZ0eRMOSBqxsR8c-TKXAA/zh-cn_image_0000002840746563.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BE5BEB13A6A0482C495D2B152E1B2B782AC5B06192ABABB1DB08178BFD81E9E)
 
 ### 示例2（设置组件显示优先级）
 
@@ -208,5 +208,5 @@ struct DisplayPriorityExample {
 
 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/dNtTT8WITtyq1UWH-otMDw/zh-cn_image_0000002810365570.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBDEFB0550C27EE95608D9192303C2C39627F1995621FD42DA8DFCD7F60F33C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/EJg777B4QNWn7fgRRo0WmA/zh-cn_image_0000002840626575.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=D21EFE4F99412889863C72721395489B1F5F33A3B53DEC66027438C4C2480A7E)
 

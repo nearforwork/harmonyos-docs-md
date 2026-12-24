@@ -1,6 +1,6 @@
 # 支持鼠标输入事件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/8h9poC0YSVqxlSWwc9s5Aw/zh-cn_image_0000002810363678.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B3AA68A8F1DA22AEE762351DEDEDF229FF34DFA06ACA2BA31DB285E4DB80E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/4fvgt1qtSpq-Qc7-asW4Ng/zh-cn_image_0000002840624677.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4D05C8A33FBB9DE6BC952DD9F57BF5C481EC6EAF017E83AC7CB5CB0BE339BC7)
 
 鼠标设备是PC/2in1、Tablet类型设备必不可少的输入设备，其特点是可以通过按键达成点击或滑动操作，也可以通过滚轮触发滑动，另外还有一些按键，这些分别通过[MouseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key#mouseevent对象说明)及[AxisEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis#axisevent)上报给应用。
 > 说明
@@ -90,7 +90,7 @@ struct MouseMove {
 
    右键点击时：button = 2（MouseButton.Right的枚举值），按下时：action = 1（MouseAction.Press的枚举值），抬起时：action = 2（MouseAction.Release的枚举值）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/IsK8zM6iSKK-jFH44xljaA/zh-cn_image_0000002838523575.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B68F81D64EEF400D6AD36FE4264BB5284D961EB60CCE378E08382A0724C258)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/wNGFfxcQRYG0_Q76N9cMkg/zh-cn_image_0000002812584824.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=279CF8A90AC8FC3FA2D7848E1CCAA0378D79D868F891B9E0EDD9775A5A2DA476)
 
 如果需要阻止鼠标事件冒泡，可以通过调用stopPropagation方法进行设置。
 
@@ -146,7 +146,7 @@ struct StopPropagation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/sumfLbo9RE2W-omGfm6mBQ/zh-cn_image_0000002810523672.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=660C1AF4078788452E76007D2032334394AFC9BB75ACFADE74BC1AD10F562592)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/BYb_iPpDQLiU3VtT07z2UA/zh-cn_image_0000002812744826.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAA3F312C26939CEE8B78209F33D6FE83D04990A489675F406B7A1288A6AD1F0)
 
 在子组件（Button）的onMouse中，通过回调参数event调用stopPropagation回调方法（如上）即可阻止Button子组件的鼠标事件冒泡到父组件Column上。
 
@@ -194,7 +194,7 @@ struct OnHover {
 
 当鼠标从Button内移动到Button外的瞬间，回调响应，isHover值等于false，又将组件变成了初始的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qoMh73TqTYKG0mE9GpqHyg/zh-cn_image_0000002838483607.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=14F4C3C76F41F45F3E338773FF5659601AC7FDDF44C16FC44E4C775BD054597C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/cQ-6nEDGT7yoSFWLD14z5g/zh-cn_image_0000002840744671.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A44DB9E0084554A515D56F97A5ACB0A6C9330805F5C1601A6FA7B19CB36042)
 
 ## 处理鼠标按键
 
@@ -334,7 +334,7 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/G-TZEI2bSkWR9sUHYZPgKA/zh-cn_image_0000002810363680.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=184FE14887CFF9943289729288C361C89114CCD9CE62E04498D1C535758CC9EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/lYLtiGstQ-6Whu_QUnP2xQ/zh-cn_image_0000002840624679.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C6A77FDAA5040D6B2425D0951AFA065F791E6C138ABA4482695FE7EAC060F29)
 
 ## 处理滚轮
 
@@ -477,7 +477,7 @@ struct MouseWheel {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/L7qtKCQSTGO4_sAfHaadqw/zh-cn_image_0000002838523577.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=914EDA4E68F119E03579CBD07905685FC7B6EACE56B70A8497E0C84D1A1ABB56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/id4MIggJRq2NOdIJkr4gjw/zh-cn_image_0000002812584826.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C18BA945A48E11D4AD82CA662040290219206F2B366AAC79AE6816E6BADCBB)
 
 ## 鼠标事件转换
 
@@ -487,7 +487,7 @@ struct MouseWheel {
 
 在应用的entry/src/main/resources/base/profile目录下创建配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)配置文件中添加easyGo字段，并指向引用的easy_go.json配置文件。easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层。第一层配置[鼠标事件转换生效的设备类型](#配置鼠标左键或轴事件转触摸)；第二层可在对应设备类型下配置[鼠标左键或轴事件转触摸](#配置鼠标左键或轴事件转触摸)、[鼠标右键转长按](#配置鼠标右键转长按)的相关参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/p2d0d58cSWeLOn9_ti5MsA/zh-cn_image_0000002810523676.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EEE6197E7361D65826F5DAEE5FD123306E7D70F6B3930ED1F67A58AB44A79D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/qtN9GKecQbmCurL32_yvYw/zh-cn_image_0000002812744828.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EC2F85441ACC94C2BA58D8817726AE1A7BFBE915602B3BB25D3BA3341416B2A)
 
 ### 配置生效设备类型
 
@@ -511,7 +511,7 @@ struct MouseWheel {
 
 ### 配置鼠标左键或轴事件转触摸
 
-通过配置easy_go.json第二层multiModalInputOptions字段，将对应设备类型下的鼠标左键事件、轴事件转换成触摸事件发送给应用，从而达到类似手机上点击和滑动的效果。
+从API版本26.0.0开始，支持multiModalInputOptions字段。通过配置easy_go.json第二层multiModalInputOptions字段，将对应设备类型下的鼠标左键事件、轴事件转换成触摸事件发送给应用，从而达到类似手机上点击和滑动的效果。
 
 在PC/2in1设备上，配置为鼠标左键事件不转换成触摸事件，示例如下。
 
@@ -526,7 +526,7 @@ struct MouseWheel {
 }
 ```
 
-第一层的2in1表示在PC/2in1类型的设备上鼠标左键事件或轴事件可转换成触摸事件。2in1第二层的multiModalInputOptions字段，用来设置事件输入选项。内部字段说明如下。
+第一层的2in1表示在PC/2in1类型的设备上鼠标左键事件或轴事件可转换成触摸事件。2in1第二层的multiModalInputOptions字段，用来设置事件输入选项。因为当前Phone设备不支持鼠标左键事件或轴事件转换，所以common和phone的第二层不可配置multiModalInputOptions字段。内部字段说明如下。
 
 |字段名|类型|说明|可选|
 |:-------------------|:-----|:---------------|:-|

@@ -6,7 +6,7 @@
 
 华为账号登录按钮包含文本、标志和文本、标志三种样式，以满足应用对界面风格一致性和灵活性的要求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/qaYmqC4zT4GlUfZ9n0RxKg/zh-cn_image_0000002810364720.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=3716D35E8E9F6F395138B72B5A60EF44B2DF235A4CA4BC005C2072A6E1F0F702)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/MIuCe-zqT3CrX3TkMsf5qg/zh-cn_image_0000002840625721.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB62C23FDD6173E9E3FC9836B2A2F13A07B7989A0D0493B0BBCB22EA53578B0)
 
 ## 约束与限制
 
@@ -14,13 +14,13 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/97AQvx00TAukiUD1DioIQQ/zh-cn_image_0000002838524617.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE886E08D52C638DBD447CB5588B84007950F8F60EBFC802E2692A752B2DFA0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/qu5I6mkeQ5qXUZRZ16wboA/zh-cn_image_0000002812585864.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F90F34648BBB7DEF86CB131C79C508CC19D76703A0A7BB76CDB5927BAE70E2)
 
 账号登录按钮的用户体验和UX设计需符合[【华为账号登录】按钮](https://developer.huawei.com/consumer/cn/doc/design-guides/id-0000001880001344#section2624430102713)规范，不符合规范的UX设计可能会对应用上架和用户体验带来影响。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/mNO0TJYOTruQGYd7V0Y-EA/zh-cn_image_0000002810524716.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=45308DCD4CC2A0B70CFC26013E1BB091F01BE49DDEAD6C7AFAAFA57558DF51B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/j8i2bXpxRDyYnemtmAcD5w/zh-cn_image_0000002812745868.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=4761D993DBA9180998580BECC286B329A6302557BA7D6C9356BA0F121A2914EC)
 
 流程说明：
 

@@ -15,7 +15,7 @@ HarmonyOS应用签名需要使用p12文件、cer文件和p7b文件。p7b文件�
 * **场景1：p12文件存在，Alias和Password存在，csr文件丢失；**
 
   如果仅仅丢失csr文件，可以通过IDE工具使用p12文件重新生成csr文件：
-  1. 在主菜单栏单击Build > Generate Key and CSR，单击Choose Existing选择已有的p12文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fMjKM8krRJuGFfOcT5yfaw/zh-cn_image_0000002628554588.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8FF4CF4756198E9AD5D6EA735C8A2CE12E234F51ED07C1E5B22476685A86A8A)
+  1. 在主菜单栏单击Build > Generate Key and CSR，单击Choose Existing选择已有的p12文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fMjKM8krRJuGFfOcT5yfaw/zh-cn_image_0000002628554588.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97275468F937A0EE2FA8390C25B73360FDED1C9F9777E77C416DA6CF4A1E831)
 
   2. 输入Key store Password和Alias后，即可重新生成csr文件。
 * **场景2：p12文件和csr文件存在，但Password或Alias丢失；**

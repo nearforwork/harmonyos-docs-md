@@ -4,9 +4,9 @@
 
 **A：**方法一：通过命令行：
 
-* bm dump -n [bundleName] |grep appProvisionType：判断应用程序签名证书文件的类型来判断release还是debug。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xNDePR9zTluT0Mj8e_LDOA/zh-cn_image_0000002827867417.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BD1D152EC3CC9813B26F80E7FAB89E8460CA7EFFD32535C64120E2A9ACF375)
+* bm dump -n [bundleName] |grep appProvisionType：判断应用程序签名证书文件的类型来判断release还是debug。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xNDePR9zTluT0Mj8e_LDOA/zh-cn_image_0000002827867417.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9A42C15E25CE405250534A4C06021F6E28933529B87AAF4894BC6D6B84EA76)
 
-* bm dump -n [bundleName] |grep debug：标识应用是否处于调试模式，取值为true表示应用处于调试模式，取值为false表示应用处于非调试模式，以及应用程序签名证书文件的类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/KIOrtGcPRWiX1XsdG3io1A/zh-cn_image_0000002827867421.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=9005D22833A0E8487CE3A0B7C9922B25E20C37B471B8907626CB5B961D92C307)
+* bm dump -n [bundleName] |grep debug：标识应用是否处于调试模式，取值为true表示应用处于调试模式，取值为false表示应用处于非调试模式，以及应用程序签名证书文件的类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/KIOrtGcPRWiX1XsdG3io1A/zh-cn_image_0000002827867421.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDB55D61BD19A2AF63B27F61A9FE93EE8031BED13D8675FC493657929A81AB5)
 
 方法二：通过bundleManager.getBundleInfoForSelf获取自身的应用程序信息：
 

@@ -12,7 +12,7 @@
 
 **错误信息**
 
-The target is not a custom component instance or V2 class instance.
+addMonitor/clearMonitor failed because the target is illegal. The target must be an instance of @ObservedV2 (with at least one @Trace inside) or @ComponentV2.
 
 **错误描述**
 
@@ -29,7 +29,7 @@ The target is not a custom component instance or V2 class instance.
 
 确保addMonitor/clearMonitor的目标对象合法，详情请参见[addMonitor/clearMonitor开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-addmonitor-clearmonitor#限制条件)。
 
-## 130001 addMonitor/clearMonitor非法路径
+## 130001 addMonitor/clearMonitor/@SyncMonitor非法路径
 
 > phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
@@ -39,7 +39,7 @@ The path is invalid.
 
 **错误描述**
 
-addMonitor/clearMonitor的路径参数不合法。
+addMonitor/clearMonitor/@SyncMonitor的路径参数不合法。
 
 **可能原因**
 
@@ -47,7 +47,7 @@ addMonitor/clearMonitor的路径参数不合法。
 
 **处理步骤**
 
-确保addMonitor/clearMonitor的路径合法，详情请参见[addMonitor/clearMonitor开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-addmonitor-clearmonitor#限制条件)。
+确保addMonitor/clearMonitor/@SyncMonitor的路径合法，详情请参见[addMonitor/clearMonitor开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-addmonitor-clearmonitor#限制条件)和[@SyncMonitor装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-syncmonitor)。
 
 ## 130002 addMonitor/clearMonitor非法回调方法
 

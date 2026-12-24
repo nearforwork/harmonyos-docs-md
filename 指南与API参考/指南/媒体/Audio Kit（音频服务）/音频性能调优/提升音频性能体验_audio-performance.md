@@ -69,35 +69,35 @@ HiSmartPerf工具完整的介绍可参考指南：[HiSmartPerf](https://develope
 
 1. 进入CPU Trace。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/274bnWIWTIiEpMnH_7HVYw/zh-cn_image_0000002810524424.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9156DB2335295C3A78532BCEF5526FC5E5D7249B0D3B0C5FCD56BA9AE59DB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/838ggOXaQ46YYxg_J8EXbw/zh-cn_image_0000002812745576.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=18150E986AB67D32FE5A1ECA65D3D4B52A83552B2C7DC89D50B0B4728110B311)
 
    打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
 2. 抓取配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dPeWMPxHT2mFB4HPHYrzig/zh-cn_image_0000002838484357.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F9BE1A722324A6B77B050BFDF885A945B328DADEEB30542ED4ABB8A320AB54D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/0Iw0H84qQiOYcfM6_I9a1Q/zh-cn_image_0000002840745419.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D9EB325DC512334C2BAB6B4002FDB8B323FF4E70EE8BC09A63CDCAAEEB39D65)
 
    配置项主要有数据文件名、缓存容量、最大文件大小、数据项和采集时间。要抓取系统音频相关的数据项，需要勾选zaudio。采集时间可以按测试场景进行调节，需要注意，测试时长和勾选的数据项数量会影响文件大小，往往需要同步调节。
 3. 开始采集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/Ufs4R1WNQVye1LxfNj3s4g/zh-cn_image_0000002810364430.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7ECE0FC8C0F7C3633FC6A5EDBC6FCDCCD94CF8B1907B12513C2B7CD9551674)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Yn5SwODtTTaTm1uNY6qwlg/zh-cn_image_0000002840625431.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E7ECF492B09F7B286C662FE9802C377A251603CA5656CA3E850F447DC024E82)
 
    采集完成后将提示文件回传，当文件较大时请耐心等待。
 4. 查看Trace。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/k8a17sV1RFKcjgET45Tx-Q/zh-cn_image_0000002838524327.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=95FE4014442405F5F5F080BB99DBE3967074D53D5D93E27D5B5A3E9D582F756A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/aSRxJLBPQBCceYNhYSUBOg/zh-cn_image_0000002812585574.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=9232F2FD8C36AE50388B30E43A8D265A5B5F3BF0E8CB23D3B115AF6CF9880767)
 
    采集时间内的cpu性能分析结果。
 5. 找到音频数据处理线程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/waeGbBw6QAqjjrrUP7PClQ/zh-cn_image_0000002810524426.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA125B10C9A651AE30F4FD10946C0BB971780263C4892E01D632D61C4B74C63)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/rVFGwTu5SJCKnfz_i6Dpog/zh-cn_image_0000002812745578.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A03FAA36D12C42760F43C2990568A07F65CF2CA78832C6BB4C1C80DDB3F1F24)
 
    对于音频播放业务，可以通过OnWriteData搜索目标测试应用为系统输入播放数据的位置，进一步分析数据的生产来源的性能情况。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/NG-u7NeVQU6yNhcUEMT-LQ/zh-cn_image_0000002838484359.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=975A288142B75DC109D09357F8C6ADAE06E3D2677FF868BFC6EEF34E4ED30431)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/6_gln5aHS_GuRdfXATu_4w/zh-cn_image_0000002840745421.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ECD68416F034850D4DDF513DD8BC340F82AA8A20DDFD0FBA5090C40259954F5)
 
    Runnable表示线程在等待调度，当存在由于过长的Runnable导致数据未能被及时写入的情况，包括应用自身的数据生产线程，则需要考虑接入音频工作组，以提升线程的优先级并保障CPU资源分配。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/sZdoFp1sTRCgYx_cnjDf-w/zh-cn_image_0000002810364432.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=86043E12D0797CA9773CECD58054CC8C989446FC87AFF52308E2353DC91E9EE1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/AicEkwBMQ4OKPzwmbOD7ww/zh-cn_image_0000002840625433.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=059AF70C0026733DA21200190FDF50182ED96F1955640DEE2BF29DD6E5C323B4)
 
    在CPU Usage中可以查看每个任务的CPU占用情况。
 

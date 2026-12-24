@@ -4,7 +4,7 @@
 
 开启路径：设置 > 系统 > 快捷启动和手势 > 隔空传送。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/OIcXwN-ASuqQBzhm0OefwQ/zh-cn_image_0000002810365192.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A16B9875723842073029477187F53D811DB196C16FDCBFEB8701ADA7D5158B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fxPPQ8n9Q52yUlELgVOLfg/zh-cn_image_0000002840626193.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA79B942439D8F6E5C80AAB41BD32A1BAC9B1F446F7D6DF20F599CAD7814FED1)
 
 ## 隔空传送与隔空截屏的联动
 
@@ -18,5 +18,5 @@
 
 用户可手动勾选"保存截屏至本机"，则传送的同时截屏图片会被保存至图库。系统会记录本次选择结果，并作为下次操作的默认值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/PbBPlLTnQQ683OaZtsNLpg/zh-cn_image_0000002838525091.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=14AEED84F37664D229C626B32AD3639FECC05E3BE98F98C464135CF02A2914F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/AzztogeyReCPuyUPYkKyIQ/zh-cn_image_0000002812586338.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=5595D6A5781D1B150FCFAEB660BB7BD035423F110F0824CBAE41642DEBEA47E9)
 

@@ -4,7 +4,7 @@
 
 在不同的文件中声明相同变量、interface、enum等类型，DevEco Studio不报错，但编译时会报错。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/G9m5Oq25QFG_fyEkX1Rsfw/zh-cn_image_0000002624478606.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=237E48C47DF1773911C28FE87E6C17C8B91AF3D793DC54DB2E4208FBD602D030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/G9m5Oq25QFG_fyEkX1Rsfw/zh-cn_image_0000002624478606.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C6089F1FFAF178FCA5FA718AA9A76B31AACD3D33221FF6CBFAA4A97016754E)
 
 **解决方案**
 

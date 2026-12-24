@@ -4,5 +4,5 @@ AR Engine可以检测并识别不同的平面类型。当前支持的平面类�
 
 **图1** 平面语义示意图（蓝色表示地面，绿色表示桌面）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/0djanBNXSAaV8zs4ZqwTeQ/zh-cn_image_0000002838524465.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA2965CF27505AD3A66E6C054F3EC7AE0009C0B923ACD3DF968747B25AE7904B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/HPZigye1RFOTIJ8IF7tJEQ/zh-cn_image_0000002812585712.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D3AFAC202DEA3F378A4CDE1F5DAC2A9A542F8D28D31E08B5971B9564844F935)
 

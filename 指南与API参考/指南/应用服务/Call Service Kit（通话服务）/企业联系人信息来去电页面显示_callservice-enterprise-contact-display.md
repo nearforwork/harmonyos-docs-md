@@ -27,11 +27,11 @@
 
 3.进入"项目设置 > 开放能力管理"页面，点击"企业来电显示"对应的"申请"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/gnJGIgzuTCeKm3JYomAxBg/zh-cn_image_0000002810524804.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6C297A9FA53F93C06BE05A148A3256FF38257A20945B3DE11F31124EBFC838)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/jB7qt4WXRQCzEMOQMexOcg/zh-cn_image_0000002812745956.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1411AD03FEDB7A4382715CC5BDDB2CF496A67B2E8ED65F7AE8AF2132D5AB84)
 
 4.请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角"提交"，提交后将在3个工作日内回复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/9ffwYBukRWmTuUVS3DRoJQ/zh-cn_image_0000002838484737.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D70CDEA0C92F964080EEC6EB4DCD6D1220AC96E29EB3A30AFF96D7B67CE67EEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/39jGSAfJSkW6VMxY50qTbg/zh-cn_image_0000002840745801.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8EBFBC69B41215350ABB46E1B39C16FAB6374A89948581F723767098A55890A)
 
 ## 替换调试Profile
 

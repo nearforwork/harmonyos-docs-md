@@ -158,7 +158,7 @@ OH_ArkUI_GetModuleInterface(ARKUI_NATIVE_NODE, ArkUI_NativeNodeAPI_1, arkUINativ
 
 **图1** Native文本列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n9bKxYYzQIG67nuRM4hgFg/zh-cn_image_0000002838523729.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BDBEB1ABA81B72A73EF1D1C3826462082B8CB3041DFB4F5BBB7BFF843119D3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/V-heAYL8TUeKL6M4t0DtAA/zh-cn_image_0000002812584976.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=4932D7D4EE86A32977BCB3CB62A90F16AEF6EF6D931D50D537C694BECB23A692)
 
 1. 在ArkTS页面上声明用于Native页面挂载的占位组件，并在页面创建时通知Native侧创建文本列表。
 

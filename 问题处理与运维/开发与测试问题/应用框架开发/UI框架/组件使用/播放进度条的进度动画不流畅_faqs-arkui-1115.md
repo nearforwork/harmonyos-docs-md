@@ -4,7 +4,7 @@
 
 视频播放进度条动画卡顿，如何解决该问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/M4EgsTtbSqankA5cnsKPaw/zh-cn_image_0000002658926709.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=499D2F7E668C6F0329A5C33B26D8BB20DBAC0657FBDC44DDFC3B51B0D27CF04E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/M4EgsTtbSqankA5cnsKPaw/zh-cn_image_0000002658926709.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD1BF8022167EC8E38C1174D5D26641BAFB9F2A3EF1CCDF8338BD657C866C3ED "点击放大")
 
 ## 背景知识
 

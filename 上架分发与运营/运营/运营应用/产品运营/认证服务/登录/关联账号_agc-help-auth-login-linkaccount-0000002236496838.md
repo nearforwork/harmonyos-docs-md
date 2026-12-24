@@ -14,7 +14,7 @@
 > * 关联账号前，需要为应用增加对两个或多个身份验证提供方（可以包括匿名身份验证）的支持。
 > * 关联的认证方式只能有一个账号，例如手机账号关联邮箱账号，只能关联一个邮箱账号，不能关联多个。另外被关联的账号需要没有登录过应用，例如已经通过认证服务登录过的邮箱账号也无法进行关联。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mPPBxi6VRM6M20vzlPNTXw/zh-cn_image_0000002748529889.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF1A4C2DA073FD28E1EF77064774E80B94DBA0BF510CBBCD397536AF5B15FC0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/mPPBxi6VRM6M20vzlPNTXw/zh-cn_image_0000002748529889.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4E0CF4250B0DFED69F2A1AF357F9C65B8DF311C81F982125C96D7048897877 "点击放大")
 
 1. 使用任意身份验证提供方让用户登录，如使用手机号的认证方式进行登录。
 2. 调用[AuthUser.link](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-api-authuser-0000002273781645#section27316362445)关联用户新的认证方式。关联成功后，即可以使用任意一个提供方的凭证来登录相同的HarmonyOS 开发者中心账号。

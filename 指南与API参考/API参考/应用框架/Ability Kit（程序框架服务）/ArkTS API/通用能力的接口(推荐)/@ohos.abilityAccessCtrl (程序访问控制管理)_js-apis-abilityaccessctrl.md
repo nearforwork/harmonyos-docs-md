@@ -42,7 +42,7 @@
 
 * **[AtManager](#atmanager)：** 程序访问控制管理类，提供权限校验、权限弹窗申请、设置页授权引导和权限状态监听等能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JYtFYFX5Q5y_sCPeaD7Ktw/zh-cn_image_0000002810525434.png?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4827684D6222470515C9A259B1D9183BD82E4E2EAA4F2119D7A9D1696371375)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/My0iiTWkTJGm0BtUVrzYmw/zh-cn_image_0000002812746590.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FD7A48D73E8356262FA7693FABEB5FAD37957263EFC63B58D8DFC547C215A2)
 
 ### API组合使用关系说明
 
@@ -411,7 +411,7 @@ requestPermissionsFromUser(context: Context, permissionList: Array<Permissions>,
 
 如果用户拒绝授权，将无法通过此接口再次拉起授权弹窗。开发者可引导用户前往系统设置界面手动授权，或调用[requestPermissionOnSetting](#requestpermissiononsetting12)拉起权限设置弹窗，引导用户完成授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/F5gfzy5PSwWd2phuCjgN6w/zh-cn_image_0000002838485367.png?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C3B418DB272E90154A6E0983D91C499C7D5B51A26DBE405158A0AB6D805374)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-0d2dnDOTuOz1986EnomSA/zh-cn_image_0000002840746431.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2A12D302205729E55B6067EA83E9ABD1590BAB995A6E5EC6AEFD0D8ED182F04)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -544,7 +544,7 @@ requestPermissionOnSetting(context: Context, permissionList: Array<Permissions>)
 
 在调用此接口前，应用需要先调用[requestPermissionsFromUser](#requestpermissionsfromuser9)。如果用户已在首次弹窗中授权，则调用当前接口不会拉起授权弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/wu8hYWU8RYa0WVjHRDvwxQ/zh-cn_image_0000002810365440.png?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=31993E206F37DC86121B8B2CDE3D57E9CBDC215DBA2892A21CB4393E68EF5098)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Ceonb7RZS42voR-A-kUbjg/zh-cn_image_0000002840626441.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB4D50A5FE9226FE1888EA17EE56143BC594218991E3B5FE7EF62BA8BE0448F0)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -610,7 +610,7 @@ requestGlobalSwitch(context: Context, type: SwitchType): Promise<boolean>
 
 当应用需要使用相机、麦克风或定位等需要全局开关管控的功能时，如果对应的全局开关被关闭，应用可拉起此弹窗请求用户开启对应功能。如果当前全局开关的状态为开启，则不拉起弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/E6YipnGfScCSPR7qJFgNPg/zh-cn_image_0000002838525339.png?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=89773E05A8DC297D16C6B65B1AE199663032715A2B13E33C3DFF227A390B2E3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/klkLWGAzRbqtQHIK4APefw/zh-cn_image_0000002812586586.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75B2597EDFEAB2BD5A45E3C5861B3500C15C7FA1E230ABDECCA819C686ACB14)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 

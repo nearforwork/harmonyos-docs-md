@@ -627,7 +627,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/6MfxfY_cQACXRZ1Z0PgpEg/zh-cn_image_0000002810366260.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=458A4B1169193D5CA158D3A3ED6C76D04C3F8735E867943E3D3C871C729C1A10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/reBy8TREQ5uSK1qvyvccsg/zh-cn_image_0000002840627277.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D37420B234AF23E8FC64A9424E5178EA4BE7739939BD3859732B136DDC1AC8)
 
 ### 示例2（单选的胶囊型分段按钮）
 
@@ -759,7 +759,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rv8waqnPTKqvSdJXJTFdYw/zh-cn_image_0000002838526159.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=2177743C0E725098B14FCA4B9DA18C71E289393853270E7DB718AE576551964D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/njyms867R_irxz2aJD5AOw/zh-cn_image_0000002812587420.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=8995D21071FBEA21D8CB7657B907E32FDACA2735EC43B10B3F21201D7F7EBE3F)
 
 ### 示例3（多选的胶囊型分段按钮）
 
@@ -891,7 +891,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/wqt983JsQRet21ip9YnbEw/zh-cn_image_0000002810526256.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=E578D63DD01DF5D8268C1C53A7654009C5FF8FEC9E6157BEC3DB926FC2D63FC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/4iuhxRmrRpSAWoVwCkzEWA/zh-cn_image_0000002812747424.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=189ABC119CC523E2CBB65FEF911DC29D4C709DD0118EE67D14FE77F9CDFFB4EC)
 
 ### 示例4（分段按钮Modifier的基本用法）
 
@@ -988,7 +988,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/EDfwdsZaQUOJPj-9zZeCPQ/zh-cn_image_0000002838486189.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=06570168081BA174B26BAD5E8F414B6506C9D6F971B97727D734FFA9656C8ED3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/RywSWQq1QZyS_9DGgxKm1A/zh-cn_image_0000002840747267.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=B918291B603FC405E040C5B48D2CFCDC6C06013BE1053D23EFFABFFF24ABF48C)
 
 ### 示例5（开启SegmentButtonV2的属性动画）
 
@@ -1085,7 +1085,7 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/AEK4_nJTTq-VVMfsNiOJfg/zh-cn_image_0000002810366262.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=3614CDE3A881982743B677ACB16B59EFF5FC5C50FC2F8B2ED96A1BB34326718D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/REgC-R83R3Os72hBF8Pj6A/zh-cn_image_0000002840627279.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EA2D8C33C079EF0FA0826F706C6E4EFD699DA259DA4DC07FBCD62264FFF811)
 
 ### 示例6（设置背景板材质）
 
@@ -1207,7 +1207,7 @@ export struct VCard {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/U05mZUGTQOS3o0dTdJZl2Q/zh-cn_image_0000002838526161.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=770A0AE4058DC60943ABDB282F1C4CCE2B551CB0377D2E7665FDAA459BEC614D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XmhUIJTERDWdZBrhGr8kAQ/zh-cn_image_0000002812587422.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC89543363619772293C65DE43E2F70719E69494ACD3387DDC1C2DC444ED226)
 
 ### 示例7（监听对象类型属性内部属性的变化）
 
@@ -1256,5 +1256,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/BoErQzhDRO-6Xy_MFcsDng/zh-cn_image_0000002810526258.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E873EFCE7098D40CA7AA8C5D284D7E7BB309EC18D26D730DE879D0DD974EC60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/cSl_0ccxT1a9n9xtOhmElw/zh-cn_image_0000002812747426.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=E38E62C84DAF2CFB862601806E0A1431E98D0131F26093589A9E761746BF0627)
 

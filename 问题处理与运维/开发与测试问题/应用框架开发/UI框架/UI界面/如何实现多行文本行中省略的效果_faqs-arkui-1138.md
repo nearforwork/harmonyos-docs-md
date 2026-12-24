@@ -6,7 +6,7 @@ Text文本多行时，可以利用[textOverflow](https://developer.huawei.com/co
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jOzMf4djSgehZFA1OT6hqw/zh-cn_image_0000002628569602.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=43341293610A3B04BB3F86823934934E4439BF9A22AF504675615AA11EC51B81 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jOzMf4djSgehZFA1OT6hqw/zh-cn_image_0000002628569602.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=3701E4EC3CAEAA230A155535076897538665231B3A0578E34DCF129D73FD4EBC "点击放大")
 
 ## 背景知识
 

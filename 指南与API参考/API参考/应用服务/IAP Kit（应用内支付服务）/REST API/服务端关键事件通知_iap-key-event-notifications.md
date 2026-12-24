@@ -68,7 +68,7 @@
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/njq8gqCuTs6z6NQ6cu2bpA/zh-cn_image_0000002838526943.png?HW-CC-KV=V1&HW-CC-Date=20261217T121205Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CDFA28AC19F2E78B37707B07B1D59A25975B46E006F22A4F222C44BC58A011)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SBkuV2gSSOakb2JTn3Jwsg/zh-cn_image_0000002812588204.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=617B49F3E12D1635840A0A151FF9699639AF0F98C8BCE4CB8DC0259BEA5390C8)
 
 1. IAP服务器发送订单/订阅关键事件通知。
 

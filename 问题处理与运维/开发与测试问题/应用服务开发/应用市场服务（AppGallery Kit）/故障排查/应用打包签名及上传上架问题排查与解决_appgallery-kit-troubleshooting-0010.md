@@ -18,9 +18,7 @@ hvigor ERROR: BUILD FAILED in 12 s 170 ms
 
 * 检查证书是否过期，是否误用了已吊销的证书。
 * 检查证书文件和调试Profile文件是否配套使用。
-* 检查调试证书和调试Profile文件的文件名是否包含中文。 参考内容：
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/G926tTUkTZaHe0kwuvigKw/zh-cn_image_0000002835064475.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB959E46066D0B4F112A71588B8A03683E0A9BB05E82C3F35CFB66BD290B5FC "单击放大")
+* 检查调试证书和调试Profile文件的文件名是否包含中文。
 
 ### 分析结论
 

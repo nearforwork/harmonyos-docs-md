@@ -46,7 +46,7 @@
     this.options.position.target.longitude = lon;
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QpbG5FasSCmNKIqWstQWeg/zh-cn_image_0000002629058992.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=4126799F37E5058390C626A88C2C0E57934BFA4375A0EF64670A0B5DF8DD6F73)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QpbG5FasSCmNKIqWstQWeg/zh-cn_image_0000002629058992.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69CD4C593DB9A37DD965DB00B62A97DD38D13D8EFA10A3DEE454BE7A5A5361A)
 * **场景三：** 对对象类型使用类型断言，DevEco Studio静态检查报错Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) ：
 
   ```ts

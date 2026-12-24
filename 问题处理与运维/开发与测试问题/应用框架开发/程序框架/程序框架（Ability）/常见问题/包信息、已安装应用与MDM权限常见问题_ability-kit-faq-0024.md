@@ -155,7 +155,7 @@
 * 方式四：借助Hvigor编译构建生成的配置文件【BuildProfile.ets】动态获取（此种方式前提：项目构建成功，BuildProfile.ets文件正常生成）； 此种方式可以获取应用包名即Bundle名称、Bundle类型，应用版本号，Product名称，Target名称，编译模式（debug还是release），是否可调试等；
 
   * 已有的系统构建参数查询：针对hap、hsp包，BuildProfile文件中自动生成系统默认参数有：应用包名即Bundle名称、Bundle类型，应用版本号，Product名称，Target名称，编译模式（debug还是release），是否可调试等；针对har包，BuildProfile文件中自动生成系统默认参数有：har版本号、编译模式、应用是否可调试、目标名称等；
-  * 自定义构建参数查询：如果开发者需要的包信息或者构建信息，在上述方式中都取不到，可以自定义在模块级、工程级的build-profile.json5文件中，构建完成后这些自定义参数会生成到对应的BuildProfile文件中，导出后代码里面即可直接获取；其中Hvigor编译构建生成的BuildProfile类文件如图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CtfhqgEjSIGE0kF3qLsWgA/zh-cn_image_0000002828282893.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=044839EFF846C9A010FB713A54B84FB87B05DF1A228FB27CBB482F6838F4418F "单击放大")
+  * 自定义构建参数查询：如果开发者需要的包信息或者构建信息，在上述方式中都取不到，可以自定义在模块级、工程级的build-profile.json5文件中，构建完成后这些自定义参数会生成到对应的BuildProfile文件中，导出后代码里面即可直接获取；其中Hvigor编译构建生成的BuildProfile类文件如图： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/CtfhqgEjSIGE0kF3qLsWgA/zh-cn_image_0000002828282893.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE9DF9FD96D7897B36E1E616CF24C1A1F0F807BBBA94B87E876128D8ED96468 "单击放大")
 
   对于自定义构建参数，详细调用示例：[动态获取自定义构建参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-get-build-profile-para-sample)。
 

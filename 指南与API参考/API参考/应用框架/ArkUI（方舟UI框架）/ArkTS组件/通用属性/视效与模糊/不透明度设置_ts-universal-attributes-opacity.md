@@ -91,5 +91,5 @@ struct OpacityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/hpMT5TJ_RWi6xPBhianCrQ/zh-cn_image_0000002810525576.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=514C4A48D484AF1C4134961470C9E24D9A0E7D746D23B37848410F0E46CECBCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/49a64z3BQF6Xuhb24YSgng/zh-cn_image_0000002812746734.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=275D3F831EBEAA5D705681AA9977BEBE329B1AE6A659498D38760E45CC26A547)
 

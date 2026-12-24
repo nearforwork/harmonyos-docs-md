@@ -397,5 +397,5 @@ inline std::shared_ptr<ArkUIWaterflowNode> CreateWaterflowExample(napi_env env)
 #endif // MYAPPLICATION_CREATEWATERFLOWEXAMPLE_H
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/HnEgDn9HSa-lST1g7VhH8A/zh-cn_image_0000002838483765.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17198FF61D86CFB365B37E0B6D351919D783698645C1D4FC0CE6B84D9CBE5F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/F-yAafR0TNOgSJtqw8UGaA/zh-cn_image_0000002840744827.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B11DBC4340765DBA1DC5729DA9B2A30763E82B017B7708888E0B9CA74B5857)
 

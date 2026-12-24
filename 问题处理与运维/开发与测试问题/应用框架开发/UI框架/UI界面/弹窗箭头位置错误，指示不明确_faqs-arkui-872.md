@@ -4,7 +4,7 @@
 
 弹窗提示"点击图片可放大"，但是箭头并未指向图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/n_j2c8__TDSEdvj-73X4WA/zh-cn_image_0000002658798189.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3054E54ED03364DAFB90AD5B3841AE3505E4AC1A3BD9DE5B3602D76C7D3B2D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/n_j2c8__TDSEdvj-73X4WA/zh-cn_image_0000002658798189.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=4007999E536B367FCD8432CAB0E24A175E7E0054A8894BE181A48A66FFC46B25 "点击放大")
 
 ## 背景知识
 
@@ -12,7 +12,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该弹窗组件为Popup气泡弹窗组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zQREtwktSjClnJYRFXgBQg/zh-cn_image_0000002628558818.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=39118D73AE059016137E211F93E1D4B546AC2DB876F31A25CE1052971DDE6AC8 "点击放大")
+1. 使用DevEco Testing查看问题组件，该弹窗组件为Popup气泡弹窗组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zQREtwktSjClnJYRFXgBQg/zh-cn_image_0000002628558818.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=84742CF647A6A90FCB812AE93F5433207B82781551B5729FB219638BA661A9CA "点击放大")
 
 2. 查看该Popup气泡弹窗组件的设置，该组件并没有绑定在图片组件上，而是绑定在列表组件List上。
 
@@ -125,5 +125,5 @@ struct ScrollExamplePop {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/iTYuNS2nQTWsDOGhlHHrVg/zh-cn_image_0000002658918135.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FDBACFAE1FFCB60AAD405AA52D87BB7CC7480994B02AF91F98041D6E8805D2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/iTYuNS2nQTWsDOGhlHHrVg/zh-cn_image_0000002658918135.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBED6D82B434609C3327211F2CEE56C5DFCB31F70F8FD196205F0517FEEA4705 "点击放大")
 

@@ -8,13 +8,13 @@
 
 **图1** 应用程序包安装和卸载流程（开发者）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/B0kLr7HjQYy84XpksLr18w/zh-cn_image_0000002838482859.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EEF30A63793EAA25F2CDECB512CF83CC2FE55A674B7DDFAE15BD86201D37381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/XcLUSB6WQmixDkedxbwnmw/zh-cn_image_0000002840743925.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=8561F5C8A1F6D9C0D80A53DC9C2DF2799AC0E3255F71FD6FEC6B1A098C03FFDF)
 
 应用上架应用市场后，终端设备用户可在设备上通过应用市场安装应用。
 
 **图2** 应用程序包安装和卸载流程（终端设备用户）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/mvgmI6D7Tt-yUGFAodOeQQ/zh-cn_image_0000002810362932.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB3A6182BC6B864AF8485F293A571EB76BDA0DC004CC44E58A78AE82890B290)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/TokLZZzvSr6jGBhajb8Y-Q/zh-cn_image_0000002840623931.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F61DDA20939DBB35E4AB8B39237BFB873EFDDEC8691ED3D4B424AF39DD400D)
 
 ## 应用程序包的更新
 

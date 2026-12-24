@@ -8,10 +8,10 @@
 
 3. 在左侧导航栏选择"开放能力配置 > 云存储"，进入云存储页面，点击"立即开通"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/kgW-giMnT6-4guPfmsIhDQ/zh-cn_image_0000002810524810.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE9C1FF221361A8E013F37A72C94EE436BDB2321647AEF15B65814DA91B5E2BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kI0YwHbeTeaO27pfNt4iwA/zh-cn_image_0000002812745964.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CF630AF2BA6229B62EC7148ED1A64436FE36BD7E0F9AA305259AAD97F5C219)
 4. 在引导界面输入存储实例名称并设置默认数据处理位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/02DFXf80TtqusO7YEXn4Rw/zh-cn_image_0000002838484743.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=46D3EF99857EF1BB50D6A04F3B7F778D33BF89CEC9A2A21A49EE7367E1620A9A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/mcJHs4jMRESx76_r2pJLpw/zh-cn_image_0000002840745807.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=46191F460DE3267A099470F529D9098EA9ACF7EADC9D137E9C86910803DAF049)
 
    |参数|说明|
    |:-------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -20,7 +20,7 @@
 
 5. 点击"下一步"，进入默认安全策略展示界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Uc9wIr8jQZm6M1yEcNt2-g/zh-cn_image_0000002810364816.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F9BCAE6BF4CE134A97192E21C6A2BAEA2452FEA7A71F3D1AC5EEA87ADCE433)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0WOis3MbQWGxqEZxWaOqtA/zh-cn_image_0000002840625817.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=0661E56340081D1526C3D27F1315C7070DDEB344F0DDFBABEA271486B0962238)
    > 说明
    >
    > 默认安全策略将允许经过身份验证的用户执行所有读写操作，开通服务时无法修改安全策略。服务开通后，开发者可制定更合适的安全策略来保护其用户数据。关于如何修改安全策略，请参见[安全规则](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-cloudstorage-securityrules-overview-0000001054966859)。
@@ -29,5 +29,5 @@
    服务开通成功后，HarmonyOS 开发者中心将为开发者创建一个默认存储实例，默认存储实例的名称即为步骤4中配置的存储实例名称+"-五位随机数字字母"的组合，如"bucket001-2wezr"。
 7. 如果开发者已启用多个数据处理位置，当需要在不同的数据处理位置管理云存储时，可在云存储页面选择"数据处理位置"下拉选项进行切换。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/yl_U4zvxRsyezzB8iJhVxQ/zh-cn_image_0000002838524713.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBDE955F2E12D5E749D316139D71158229C9FA16F3D18B093757C73E8A2133F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/5ETxoPXMRaWnf0ButSbbrw/zh-cn_image_0000002812585962.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C04763444ADE0E304BDE7B13EB396E33543F461A67162A60026002DA9376FC6)
 

@@ -24,7 +24,7 @@
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EGl6Q5cESliMPp7Uqd4K3g/zh-cn_image_0000002810364978.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6843B045A16C67490ED2BE57E800D6A901E7BFD69F57603E52520A95F30254)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rlSOhgz6T1W0WPA3nZpQ5g/zh-cn_image_0000002840625979.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4D169C171CAD5BBEA099EB54A59B462C768A5186D2D242EC2EBF7670D2EC670)
 2. 获取设备的位置信息，需要有位置权限，位置权限申请的方法和步骤见[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)。
 
 3. CMakeLists.txt文件中引入动态依赖库。

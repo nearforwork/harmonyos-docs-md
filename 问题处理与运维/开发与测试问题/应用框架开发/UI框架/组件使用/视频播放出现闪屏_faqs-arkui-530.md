@@ -4,7 +4,7 @@
 
 当视频播放组件的生命周期开始时，界面短暂闪烁，出现其他视频中不期望出现的颜色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=7421DC071D445A29C7EB340F32E4C90A0B2374B405D5DE8CD6C6EAAFE5BCEF95 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Tpx3jaH1Q9eQl08Cz_evng/zh-cn_image_0000002658790425.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD63F089EFD9469A9AB34BAE6C40BCC1FDF737C861D47F54AC2E94DABFFFAC56 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC861DB3E0440D3E6ABF85C3A5BD5E5ED4AC93D47F22C0E0CB4952B3F7954FA "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Video组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/VosjsfXjSLS_mEjmKWv75g/zh-cn_image_0000002628551064.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F84333E9ABB7C8DE237F81BDED1CE76D766A5D8103D90C9C17EDEEF44221672 "点击放大")
 
 2. 查看该Video组件的设置，该Video组件未设置previewUri参数显示预览图。
 
@@ -219,5 +219,5 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2C10EBB3CF50FBA950F1AF57275D3A1B4E8FA429EE3001BDFCE1C2DA1921D4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/SYz-cFwMTbWMdGS74ZUgYg/zh-cn_image_0000002658910381.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=F97D1E30F7A29188A8FE1D60BCC57D6AABA0F6A9FA5D957ABE040F22811226DC "点击放大")
 

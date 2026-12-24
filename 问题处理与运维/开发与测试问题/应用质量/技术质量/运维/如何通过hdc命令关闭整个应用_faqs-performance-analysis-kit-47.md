@@ -14,7 +14,7 @@ hdc shell aa force-stop <bundleName>
 hdc shell aa force-stop com.example.myapplication
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/rxjMinKiQTWMdsdUcTA7uw/zh-cn_image_0000002654835777.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=76048C4D0D4B20A07F5FD8BE96D87113318A92C210CE5D7D12570B1F683900AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/rxjMinKiQTWMdsdUcTA7uw/zh-cn_image_0000002654835777.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CD75B9AD8B21CF5DDB7A709A9F530039BEFE53400FFBF3BBA0569F9269F5C72 "点击放大")
 
 **参考链接**
 

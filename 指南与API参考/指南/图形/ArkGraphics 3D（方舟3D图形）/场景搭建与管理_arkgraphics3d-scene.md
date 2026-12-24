@@ -8,7 +8,7 @@
 
 模型加载后，可以通过ArkUI的[Component3D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-component3d)渲染组件呈现给用户，Component3D负责将ArkGraphics 3D场景渲染到界面中。在自定义场景模式下，开发者可以使用ArkTS API创建并管理相机和光源节点，从而设置合适的观察角度和光照效果；在自动场景模式下，框架会根据模型自动创建基础相机和光照。ArkTS API可通过napi调用AGP中由C++实现的相应能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/V6af40UWShCdW6UTk7UCLw/zh-cn_image_0000002810364668.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=180080C2A23179BA3F2C1EE297A4E338769ECCB5866FA85892EF83E8B0D8723F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ODqi76c4T5CYIpnWuDkg1Q/zh-cn_image_0000002840625669.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=25CFA2DC44AC9254ED2CC6BD1B59A66ECA42CA759D321DCEB3F694496FEEF864)
 
 ## 模型的加载及呈现
 

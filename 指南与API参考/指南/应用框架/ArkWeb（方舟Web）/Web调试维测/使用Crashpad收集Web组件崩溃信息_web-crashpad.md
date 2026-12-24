@@ -61,7 +61,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
 
    这个路径可以利用DevEco Studio查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/m8wrc0ncRLa0QK6JvgUjPA/zh-cn_image_0000002810364048.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDA55CF653D311FF3E1589623D535C08017C20EDC78EC80975CF93A8DF7E892)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/YwtU_FYNSXC0dDryQULbyw/zh-cn_image_0000002840625045.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B97E34720B54A88BD8B7DF41B34C5BDC3BB76BEED600A76EAB5A0CF3FF40CA4)
 3. 获取dmp文件后进行解析，具体步骤如下：
 
    * 通过minidump_stackwalk工具解析dmp文件，可以得到上述dmp文件对应的进程崩溃信息（崩溃的原因、线程信息、寄存器信息等），示例如下（Linux环境）：

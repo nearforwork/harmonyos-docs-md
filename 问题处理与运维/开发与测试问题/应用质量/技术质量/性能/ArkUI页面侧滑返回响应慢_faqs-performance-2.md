@@ -33,24 +33,24 @@
 
 以某应用侧滑返回首页响应时延267ms问题为例，按整体流程拆分总耗时，确定各模块耗时。
 
-1. 多模输入模块耗时，为检测到手指离开屏幕的事件，与事件分发到SceneBoard应用（返回手势窗口所属的应用）的时间间隔。用SmartPerf打开Trace文件，在上方搜索框中输入H:originEventHandle code:501找到手指离开屏幕的地方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qMgHajIeQ0ab7VUV1RYVWw/zh-cn_image_0000002628395038.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=366A4F0E27130A0695D87B3CEF92E2227492CE2D9BC5FEFAFD243E325DA0C063 "点击放大")
+1. 多模输入模块耗时，为检测到手指离开屏幕的事件，与事件分发到SceneBoard应用（返回手势窗口所属的应用）的时间间隔。用SmartPerf打开Trace文件，在上方搜索框中输入H:originEventHandle code:501找到手指离开屏幕的地方。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/qMgHajIeQ0ab7VUV1RYVWw/zh-cn_image_0000002628395038.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF8B0CD742BC9F37A0286E5D513ED131572114DD3791F7E938149E5DC9EBB1A4 "点击放大")
 
    接着以该点为起始点在ohos.sceneboard泳道中找到ohos.sceneboard应用收到该事件的地方（Trace点H:DispatchTouchEvent xxx type=1），根据两者之间的时间间隔得到多模输入模块耗时为3.3ms。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rns0UkhPRCCPGYCxgTYC4Q/zh-cn_image_0000002658914257.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C754F04CB8CABB3D1C7DC30F8C4C88C06B877B120613236ABCD1C23DA370DF "点击放大")
-2. 返回手势窗口模块耗时，起始点为ohos.sceneboard应用收到手指离开屏幕的事件（Trace关键字为H:DispatchTouchEvent位置type=1），终点为该事件处理完成的结束点，在返回手势结束点（Trace关键字为H:[Gesture]backGesture）的附近。从下图中可以得到该部分耗时为5.1ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/38OE5qRSTPuq9QMObUlZWg/zh-cn_image_0000002658794303.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=261C0AFB990546DB0A58573234E694E0EDF588C75D6B27A8D24762A46FC980D6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rns0UkhPRCCPGYCxgTYC4Q/zh-cn_image_0000002658914257.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D7FF0E65046A62797500B7C1C55D74AEB76EB9E88A4B6DAF887EE43B75AB6C4 "点击放大")
+2. 返回手势窗口模块耗时，起始点为ohos.sceneboard应用收到手指离开屏幕的事件（Trace关键字为H:DispatchTouchEvent位置type=1），终点为该事件处理完成的结束点，在返回手势结束点（Trace关键字为H:[Gesture]backGesture）的附近。从下图中可以得到该部分耗时为5.1ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/38OE5qRSTPuq9QMObUlZWg/zh-cn_image_0000002658794303.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23473448F7AAEC70EDE97FE2CE170687AD220EB0F49808ED194CFD37A593F7E "点击放大")
 
-3. 应用模块耗时，为返回手势结束点（Trace关键字为H:[Gesture]backGesture）到页面切换（Trace关键字为H:ABILITY_OR_PAGE_SWITCH）的起始点之间的时间间隔，从下图中可看到该部分耗时为12.9ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/b9N3R1HcRhG4b_y7_BSeEA/zh-cn_image_0000002628554940.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=460839D7C3DB32F2B767F18775CA4CB72046CC66A04C8B7EE8BDE4FC3E06EBBD "点击放大")
+3. 应用模块耗时，为返回手势结束点（Trace关键字为H:[Gesture]backGesture）到页面切换（Trace关键字为H:ABILITY_OR_PAGE_SWITCH）的起始点之间的时间间隔，从下图中可看到该部分耗时为12.9ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/b9N3R1HcRhG4b_y7_BSeEA/zh-cn_image_0000002628554940.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21679868455CBEB78E45AA9AE0E780D640966F6461A41B6F0A730C92DFE3FBE "点击放大")
 
 4. 渲染服务模块耗时，为渲染服务处理应用发送的绘制请求到将GPU处理的渲染结果提交到显示硬件的时间。 找到应用页面切换起始点、接收Vsync信号处，点击上方的Actual Timeline，在下方显示框中点击render_service右侧的跳转箭头可以找到渲染服务处理该绘制请求相应的Vsync信号接收点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EMt41UQaSP23jbL5_Gtqww/zh-cn_image_0000002628395040.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB616C8657017BBA6CCC99E1346417FF5819902A4BF7EF49CD4116F979C8CE4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EMt41UQaSP23jbL5_Gtqww/zh-cn_image_0000002628395040.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B4C40BFCDBC76FE8628DDCAE0EA3459ACFED618EFBCB77AF1802115B7AFAEC "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gAhwy6ZqSqqR4YddlBkpsw/zh-cn_image_0000002658914259.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=89FB9B9C927B72CD9D4E042AF1169D576E1F05FE646FA569C57FF20E5BEB452D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/gAhwy6ZqSqqR4YddlBkpsw/zh-cn_image_0000002658914259.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=12AD0D40C7B666099B2A37AAAB8BD702391CCC36F988C581A71AF89348CA5103 "点击放大")
 
    然后以render_service此处Vsync信号接收点为起点，根据now时间值，在RSHardwareThread泳道中找到render_service将该帧GPU处理的渲染结果提交到显示硬件的地方，最终得到渲染服务模块耗时14.6ms。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/DB_hxnJ7Q9uUwV0pLQTBjg/zh-cn_image_0000002658794305.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F684613835CA9541E0CE42FCDEFA20F59CAEC4B2B69F967CCADBB41BF2BB7D6C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/DB_hxnJ7Q9uUwV0pLQTBjg/zh-cn_image_0000002658794305.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49D8208D49E2A70BD303B727294C8EA901168A8821FE8099C4D0F7DC83E08D2 "点击放大")
 
 最终得到如下耗时拆分结果：
 
@@ -60,15 +60,15 @@
 
 按上述步骤分析得到总耗时为46.9ms，与问题反馈的总耗时267ms相差甚远。需要对各模块逐个分析、排查异常点。
 
-1. 多模输入模块仅接收用户触发事件进行分发，并无其他逻辑处理。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hpAFcphiQ4GvJeOVtuBaCw/zh-cn_image_0000002628554942.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=257C4A67D5E4485C59343949CB6BA35B857AFF9F8706DC08383531CD70F90881 "点击放大")
+1. 多模输入模块仅接收用户触发事件进行分发，并无其他逻辑处理。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hpAFcphiQ4GvJeOVtuBaCw/zh-cn_image_0000002628554942.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC5057B9B419D3F371F893FBD155047BD2FFF68F6ADF8F9698ED53E17E18992 "点击放大")
 
-2. 返回手势窗口模块仅执行ArkTS业务逻辑，并将返回事件分发给应用，无异常点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lgKbRIFhRb-wv4K25wFYDQ/zh-cn_image_0000002628395042.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE58998082C9A2A9D17D5895509C8EE6DE40A5A453645542A1FA58FA97207A74 "点击放大")
+2. 返回手势窗口模块仅执行ArkTS业务逻辑，并将返回事件分发给应用，无异常点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/lgKbRIFhRb-wv4K25wFYDQ/zh-cn_image_0000002628395042.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=490DE797832B8FA3FB8F8E427C4EAB2848663DD77FB3D3D4219EC34704A127D3 "点击放大")
 
-3. 应用收到返回事件后执行自身业务逻辑，然后启动页面返回，提交绘制指令。排查应用在提交绘制指令前有启动动画，动画延时了210ms执行，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/m0_8RXM8TQWhxW2xMUXrbg/zh-cn_image_0000002658914261.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=67DA1006AB2298E726B02D95E628D48F685B41E525EDCF715EF4DD66D248C3B7 "点击放大")
+3. 应用收到返回事件后执行自身业务逻辑，然后启动页面返回，提交绘制指令。排查应用在提交绘制指令前有启动动画，动画延时了210ms执行，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/m0_8RXM8TQWhxW2xMUXrbg/zh-cn_image_0000002658914261.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C3F118AFCE433F2682E1D174E7667E0BDCDBC2A9C1BCB77EBF411145F06FD96 "点击放大")
 
    框选animateTo中的Trace关键字，在下方Slices中搜索viewPropertyHasChanged查看有状态变量刷新的组件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6wYrUUKrSdiCjD3-ikEO-Q/zh-cn_image_0000002658794309.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=188A3DE4CD0FC657FA6BA4017297654C8AB30F41CEC7C98106D95D53F9A18BE7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/6wYrUUKrSdiCjD3-ikEO-Q/zh-cn_image_0000002658794309.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED99FFCECF37AED24E3836FD11EC52981D1DBBFC84350ACD0BB7C291A087D9E "点击放大")
 
    使用Ark Inspector查看该组件，该组件为侧滑退出的页面，可知在侧滑退出时应用对当前页面执行了延时210ms的X轴位移动画，该延时动画导致侧滑返回的响应时延增加。
 

@@ -73,6 +73,6 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/B4EKl8VBQUyydSgSbhiGnQ/zh-cn_image_0000002772075044.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=873B9A5E4BF452752E4C75D29859098B9AEF1354426DC2ECB9CD11EF2CABB3A5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/B4EKl8VBQUyydSgSbhiGnQ/zh-cn_image_0000002772075044.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B88D1C12539C506E10C28488ABCE9B368D863FB4A0EE817A06175E9F49EA30D "点击放大")
 * 方案三：设置事件独占控制：在其中一个组件上设置[monopolizeEvents](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-monopolize-events#monopolizeevents)属性，并赋值为true，该组件就将独占所有事件，包括触摸、点击和手势事件，当该组件响应事件后，其他组件将不会响应任何事件，直到事件结束，达到隔离其他触摸事件的效果，具体实现可以参考官网[示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-monopolize-events#示例)。
 

@@ -80,5 +80,5 @@ struct MotionPathExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/59xjpeWrQoyzInXP_HEQPQ/zh-cn_image_0000002838526037.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E998F905D89EF708C0BCE57A02F312345A239170C652512AF5C5C51DE9F754F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/oha3qentT5mBFcDN8TNJ5A/zh-cn_image_0000002812587298.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA354BFF7B7F32EC427090260A7734013F8AA33A51DB47EDC63B33B1F25617E)
 

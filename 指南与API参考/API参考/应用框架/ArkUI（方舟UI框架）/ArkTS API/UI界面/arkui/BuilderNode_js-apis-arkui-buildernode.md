@@ -646,7 +646,7 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
 
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ERNnAcGxT96oH-aWJbWwLg/zh-cn_image_0000002810365498.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=51EEBD780E13501AAA354D3ECD6915AF2A09C5CA6DB6C5591180662A98903A14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8IRGQbVPTgW8Cz_ce7kn9A/zh-cn_image_0000002840626501.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=2968D9FEF7806BD161181815C26B83B0B9B706650AFFFEB99BC4FB08D459F7C4)
 > 说明
 >
 > * 传入的坐标值需要转换为px，如果builderNode有仿射变换，则需要再叠加仿射变换。
@@ -1567,7 +1567,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/QxXXwH79Ry6g3vE9vEqOqA/zh-cn_image_0000002838525397.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7426FE112FFC0054F34E6BD7E48839FFDEDB91143814C2E127E6CAA713E4197C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/1bgtxwH5QLmVgt8QUIyf5w/zh-cn_image_0000002812586646.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B03B53538EB44585017CB438FC099CDB8A61F799DD4D706CC8B2387BEBEF6E)
 
 ### postInputEvent^20+^
 
@@ -1579,7 +1579,7 @@ postInputEvent(event: InputEventType): boolean
 
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent中的window信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/j13D57C_TyaB-BVDhtCP_A/zh-cn_image_0000002810525494.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC6A243BF4232513A61E389EDF21AF9C68E9FB58942E4391946EB05F4F56E98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/-vb2v1jpQeKYiFDvzk6plg/zh-cn_image_0000002812746650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D2F1DBF99679AFAA8C85634920B50FB240C1B6BF94CCF55DC9E596D8EFBD32)
 > 说明
 >
 > * 传入的坐标值需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -1628,7 +1628,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示builderNode相对于父组件的偏移量，offsetB为命中位置相对于builderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/gCgSv9H_R7SNzq3GDcK0JQ/zh-cn_image_0000002810525494.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=723ECE06803BA963967FD5A260960FECEAD41BA3E471C63FA47F1670D61D1E5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/datHd4fVQ0y_SlBIgIbSjg/zh-cn_image_0000002812746650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D137F180BEBF8F3DD2DEA41A80B4368B516035332B1EB4AA186C25E885A89C6)
 > 说明
 >
 > * 传入的坐标值单位需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -1894,7 +1894,7 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/eIM8VEFnRuCRYtVHUayuiw/zh-cn_image_0000002838485427.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D40FB4FA6A2189360EEEE08798537CDA0AD8ADCE48792FBAFD07B3AEEAD6A8C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/FjOyNnvvT1OZumc7Nyw57g/zh-cn_image_0000002840746491.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=376A258B77B4400912A25D11DF9965A7EBF10362FF114E4CCFB1827AB4F4B567)
 
 ## ReactiveBuilderNode^22+^
 
@@ -2015,7 +2015,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/1mx62XNyQT2cZ1YGkmefDg/zh-cn_image_0000002810365500.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1EE71F089655801071633807E63CAD2A39872662240C9E42B86AD518E69C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Vf2TKdCoSHSzbbByPFDPrA/zh-cn_image_0000002840626503.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B41C2CDC3B46D13DF816AED4A460400260AC8E932D9571879949187BA47150)
 
 ### getFrameNode^22+^
 
@@ -2130,7 +2130,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/bvhPr_FrR7aAY4J30swggQ/zh-cn_image_0000002838525399.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D08BFB1F8C4883AC771E94F4F67A422A5F4561F1AFE3066EB1C9C4E30C1D93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qk-3TczMRv2KaxhxRRzPDg/zh-cn_image_0000002812586648.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4268968CF55986B414AE45671171A35CE8816BFE119F2ADA1E9E05C4C30377E)
 
 ### postTouchEvent^22+^
 
@@ -2144,7 +2144,7 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
 
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Vyd9K_wMTH6p5sv6KFHxdQ/zh-cn_image_0000002810365498.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=391DE2A0E4B513BFD3BA6630F4AB92F4499B89F761B60AF1854E9660F3212D1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/sN9ZHcX-TlWNYj4ea4doAg/zh-cn_image_0000002840626501.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=76972963BE05DC92F5C705D71F34B9BFA48BC0618BEDCCB59B797FA2BADAFD3A)
 > 说明
 >
 > 传入的坐标值需要转换为px，如果builderNode有仿射变换，则需要再叠加仿射变换。
@@ -2263,7 +2263,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/LKSfvKx4QvGuP54H6OcMtA/zh-cn_image_0000002810525496.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E565765A6E905CB019A2270A9883ED6259A5693B69624C9E5F9F87C75844BF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/3F1w7ZXQTyOMiHVuJ_U6Zg/zh-cn_image_0000002812746652.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2FE543E8D27C34ADCE0A7537A84E50477669DFDFB55A22EE3A832865135B86E)
 
 ### dispose^22+^
 
@@ -2377,7 +2377,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/YsP2n5kkQpu_XwhF9K7Zuw/zh-cn_image_0000002838485429.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC5181E5A6EE60460F30F37E7F530828A8EB3403E4B2400603F8CB03CA21078)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/futQHtYiSRKHty6KRRt0Sg/zh-cn_image_0000002840746493.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E58D5D3A76F8C769160D175459C139DC1F82174AD15FBE773964AFCA7B69D115)
 
 ### reuse^22+^
 
@@ -2608,7 +2608,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/l7OCO9_uQPuUFrX50qCSbA/zh-cn_image_0000002810365502.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B9A0A6169F397752B78727CD5B49B23D0487E35BDFF7FDC39D8FD2F54B7E4B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ToPZT673Q6-UUJLTTJpfmA/zh-cn_image_0000002840626505.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EEEBC0C23054551132DE4130195C81B5FF2D4861FFC692DCA414EB62778CCC)
 
 从API版本26.0.0开始，ReactiveBuilderNode中的自定义组件支持V2组件复用。
 
@@ -2965,7 +2965,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/HMd-KRNGQpGf_yoI9wPWxA/zh-cn_image_0000002838525401.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB6E53F4DDA13941D60E872D7231E23E203268FAD9373895A2E8129185FB2FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/id9uRw_GQh-aSCZ5YjsQqQ/zh-cn_image_0000002812586650.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=349166277F41C362B4A2E686E40886FF7D7B97D94A688436F35F3B6F7DF315D0)
 
 ### flushState^22+^
 
@@ -3077,7 +3077,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/q8UWkj6qRGiGDItHOjP0bQ/zh-cn_image_0000002810525498.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BCC33F3C821E07052F77EEFAB6440C362E33A7E199616AAC3F96EB6C3DEDCC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/YEy_9rZkS_mCdO_9SwLkEA/zh-cn_image_0000002812746654.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F9F24D6B0CEDF979E4EA2BD88F05B26EF9BFC2CC1DE74D33EBCCCFF59CC247)
 
 ### postInputEvent^22+^
 
@@ -3089,7 +3089,7 @@ postInputEvent(event: InputEventType): boolean
 
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent当中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/t-B-lkC0QRuocSLfOa5jXw/zh-cn_image_0000002810525494.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA84D516DE312759DE9F5A1892DB975229DD289DF92EDA7702D097D3CD656FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/SPLd2WGNT1mZBvNLt1yyPw/zh-cn_image_0000002812746650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=C281DC50DFFC528B9725608BE797FDB94794E284B0EF52AAFB6991E5CBF71C7F)
 > 说明
 >
 > 传入的坐标值需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -3138,7 +3138,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示ReactiveBuilderNode相对于父组件的偏移量，offsetB为命中位置相对于ReactiveBuilderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/H9Gc0GNkR_K9nnL9QBeyKw/zh-cn_image_0000002810525494.png?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C6A6AF6DBD8D8B28B87C8FD3C6732864A94D8468E564574031D2CEC18554F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/4j7lSKRgRo2qlL2jaBD5vg/zh-cn_image_0000002812746650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E355FC86A376F1F00552A9437D62EBD7D9092A8F8E504A4499AE28A4F6F0280)
 > 说明
 >
 > * 传入的坐标值单位需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -3426,7 +3426,7 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/mGTykKzMRlKrUq3NgTqMGw/zh-cn_image_0000002838485431.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=81B516E26039E1CB9928308FCB7C3D66601C2E10E29CDFCF9310C8806FF445B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/adTorGdyTpK4New7CdfizA/zh-cn_image_0000002840746495.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFFFE0C6846D7267939E60C661C8FDDCB58DFA5FBB6C1FB451DE3161C4D7E8F)
 
 ### isDisposed^22+^
 
@@ -3565,7 +3565,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/ZvDkjZ8VRaisEv62_KpiZw/zh-cn_image_0000002810365504.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7BA11E22EA615991D475BC13698AE9FA00C693C8A7E9DEC8B304C922165A00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/i_GLMWeGRRmsXVL65TtoMA/zh-cn_image_0000002840626507.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0DD42858CE4F9C1C16D1ED444E9A46949F52DECEE30DE7FDFBB52F373128E0)
 
 ## 示例
 
@@ -3713,7 +3713,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/2kIjPe9lT4mwBoYTe3Q6dw/zh-cn_image_0000002838525403.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CAF1A5700650F9906B4F83B69F8E5EA5FF46187F692065EC835EB2328CE26A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hYnlz2HQS8uQJlZyf0k2tA/zh-cn_image_0000002812586652.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD210C4C8469643A73AB7520AD7090FF5E200F966A111419733970FF04B687D)
 
 ### 示例2（BuilderNode中触摸事件）
 
@@ -3829,7 +3829,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Uv3zNz77RTaaCFM-IAJCgw/zh-cn_image_0000002810525500.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=656DEFA121BFA290AC28403C24E46613F71EF0DDA7AA24A99266A15E6653A9E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/BaFd5v_gQaCNR6HnaDPMyg/zh-cn_image_0000002812746656.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AAEFB788CC62AFCDC927C98AC8E5F8E4EB23CD43A8D22C15082A674C3A57A14)
 
 ### 示例3（BuilderNode中轴事件）
 
@@ -3931,7 +3931,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KUBbm3bsSw2B0BPt3Eknww/zh-cn_image_0000002838485433.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF1742EC0768AADF05859809A1098A7729372DDFF9DD4B9AA35962DC30126328)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3WY7cyuDR1KB6W4_bHNDog/zh-cn_image_0000002840746499.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD7A8F1951CFB9A8DF3CE8502E0A59ACDE35D35BED2F956C303B2EEFFCBD4277)
 
 ### 示例4（BuilderNode共享localStorage）
 
@@ -4098,7 +4098,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/ezEm5c_BSBiiWl9lL5zO6w/zh-cn_image_0000002810365506.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=8615FA761DA5E56430F445B3D10530A7FC2F6F5C5E21CCB7F85D5F1AD26E0189)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/_Vb_d_GmS3C1aiX912wBBw/zh-cn_image_0000002840626509.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=3405D34AA5925358E5C36C5CB0826F1BA822E1318DBF41F4DF17321718970EAB)
 
 ### 示例6（BuilderNode支持内部@Consumer接收外部的@Provider数据）
 
@@ -4190,7 +4190,7 @@ struct AddChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/mnjYRtzAR1K2GiGSmmAbDQ/zh-cn_image_0000002838525405.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3EB79405D0D7F31B2CADBCBFF556DAB47F2520FABF2F84EF79513F019F012F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/sNZY899GT1K3n10kH4iWkw/zh-cn_image_0000002812586654.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36242ECE517F0D1638F9A8771CCEAB7B5F966E7FCB09C614E86550AE2C31BFE)
 
 ### 示例7（BuilderNode上下树时的同步关系变化）
 
@@ -5214,7 +5214,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/3hdDEJ2iQe6C-TxTR-NLWg/zh-cn_image_0000002810525502.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DFEFAE9CC6B93CE27DBA12A293307CCAF00CE6F4F10160E2D2408D953B601F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/EH_jD1YDRCmmLNTwJgQ5Tw/zh-cn_image_0000002812746658.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=E791F001C95E3F78FD519FE36176E4BEDAE368BC185FE2FF304C9E755D9A40AE)
 
 ### 示例14（ReactiveBuilderNode中触摸事件）
 
@@ -5330,7 +5330,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/bstNBaXWTlywhv2w1d921g/zh-cn_image_0000002838485435.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=149CDE0B5E81415A754C4A68F923121B1486B6169608DD6178F43598BD7FBFE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/aWjZo7QeR561Pf6uf6cPTg/zh-cn_image_0000002840746501.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=828E52DB3E62755E209126D0788F583297B90B8FD9588D4609933B7362C7561E)
 
 ### 示例15（ReactiveBuilderNode中轴事件）
 
@@ -5433,7 +5433,7 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/cWRiKdf7RqKBp5Jx3ORD8g/zh-cn_image_0000002810365508.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121231Z&HW-CC-Expire=31536000000&HW-CC-Sign=630545C0D47145FB5F9424F912C8B03291BF30D963587C387FEEB70B59DC2B00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Fvvj0oC8TQG8VqrASZFSnQ/zh-cn_image_0000002840626511.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D40DC7E8FD564269242A4494B8372AC4D454A3C5D5FC3CDF8A9D29906F10AB1)
 
 ### 示例16（BuilderNode中带竞争策略的鼠标事件）
 

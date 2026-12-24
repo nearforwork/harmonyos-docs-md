@@ -9,7 +9,7 @@
 3. 在"运营"页签下的左侧导航栏中，选择"产品运营 > 商品管理"。
 4. 在"商品列表"页签，找到要下架的数字商品，并点击"下架"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2imierm3SYqOPtsRKHAO-A/zh-cn_image_0000002735804510.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3FB377CF0CBA485DE38C4D80B3462579373630C9C710164DB7994F17D2F861D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/w5qyZrVRRUSEOayHT2TmwQ/zh-cn_image_0000002735804510.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2632C9270A815B9D389771A3F446EFCAFC71017B55DE9682CDBF960BD148A00)
 
 ## 批量下架数字商品
 
@@ -18,7 +18,7 @@
 3. 在"运营"页签下的左侧导航栏中，选择"产品运营 > 商品管理"。
 4. 在"商品列表"页签，找到要下架的数字商品，勾选要下架的数字商品，点击"批量操作>下架商品"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/jTNi5fzwQd6xd80DeyHTnA/zh-cn_image_0000002765323787.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA12D9D1D15B21BB04F0E41E0FF4C95D7965B222EDCB206E32C311A0B54D0C60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/m3xXJ7ACS-WWAVrSUDF43g/zh-cn_image_0000002765323787.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B771EA859FDD3B0438ACA38BC2B08EC4C512D0564DAB81DF4E982F83AA4D6934)
 
 > 说明
 >

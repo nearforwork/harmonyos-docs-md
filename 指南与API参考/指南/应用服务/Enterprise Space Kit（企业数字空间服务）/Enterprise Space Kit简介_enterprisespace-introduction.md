@@ -8,11 +8,11 @@ Enterprise Space Kit（企业数字空间服务）为企业[MDM](https://develop
 
 **空间互传：** 企业数字空间专属应用，支持跨空间文件共享。企业可自主管控数据流转，保障数据安全，实现高效共创。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Z6pT5IMLSpO5dR1kJVh-qQ/zh-cn_image_0000002838524753.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=140983ADA662FE74BB7F9A22D4CB651C3380BF6CFE63667A92D49A031C19A633)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/OfXSvZQIThan57Q6z5IgFg/zh-cn_image_0000002812586002.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=9840D1CABC0DB28920379E29C83C18140384741B2484C8D0B9028CD4CEA4C2D6)
 
 **空间切换：** 通过四指横滑、快捷键等多种便捷方式在两个空间之间丝滑切换，切换时身份、网络、数据整体切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/vGWYvUoRSx6rtTrFRUrItw/zh-cn_image_0000002810524852.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=66418A527EE1C1F3BD5FADE8D37B4474DB6C2215778D525DE94D69C030AD0664)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WFfckxbWQhu10nxegmPCig/zh-cn_image_0000002812746006.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=28E76E53903F66F6ADFB437DC57D6038756AC601F6F69571DD8C956E7DEB2760)
 
 **空间开启：** 企业可通过HEM或MDM开启企业数字空间。HEM开启的具体操作步骤请参考[PC企业版配置](https://developer.huawei.com/business/cn/doc/HEM/hem_user-guide_add-reseller_management-devices-ot-0000002307766441#section1177603005511)。
 

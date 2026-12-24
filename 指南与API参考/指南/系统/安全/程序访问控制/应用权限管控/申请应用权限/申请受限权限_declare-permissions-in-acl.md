@@ -11,7 +11,7 @@
 
 ## 申请步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/bx3rW9iASV2ztnQCd3H5Ww/zh-cn_image_0000002838524095.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5449CEB9A54DACEBA0EC33B01C6D34048F8024C5251AAAD0C3A5C4D0540F0035)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ItiwXxE6S2y3m4U9XMK4uQ/zh-cn_image_0000002812585342.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D5A08D75C6EC350427C2107AD4BCFA6D1E87AEE35E07DA5EAE07E17BADF222)
 
 针对上图中的数字标注，补充说明如下：
 

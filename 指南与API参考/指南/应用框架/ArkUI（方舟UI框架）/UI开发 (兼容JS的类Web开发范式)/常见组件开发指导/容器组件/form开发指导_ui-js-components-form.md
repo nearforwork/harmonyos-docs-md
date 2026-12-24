@@ -27,7 +27,7 @@ form是一个表单容器，支持容器内[Input](https://developer.huawei.com/
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/BgE0463TT9291OWb2_k8Kg/zh-cn_image_0000002810363864.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F392A66644127C12AD1054D8475F9A8B94B66A5EDD862240D4CCD86274154EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kOxlQ12yQimsVp9qeO1fRQ/zh-cn_image_0000002840624861.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1417580FF9D790A81A7409319A591CCA31F53F01713A51ECF41768BCDEED6D)
 
 ## 实现表单缩放
 
@@ -64,7 +64,7 @@ form是一个表单容器，支持容器内[Input](https://developer.huawei.com/
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/NFXODcroTtKJPNBOQyFCFw/zh-cn_image_0000002838523761.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B65B614004CAE0DC23D155F88468C5BDC37D93CC51715AA186A3E3630FB9FED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/hY2NHGbvQFm56eKB3BwRhw/zh-cn_image_0000002812585008.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=212C311DE7F45254C00E5C34B6276D85D52A7FE08D9309932528958A099775D3)
 
 ## 添加响应事件
 
@@ -126,7 +126,7 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FV7QW-VTQQuUqfobJKqBFg/zh-cn_image_0000002810523860.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B9945410A0492161E160A02C816DBEEBD105D73A028013287861B1563DA50E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dscq3JnnTeK-fNIo1nbOYw/zh-cn_image_0000002812745010.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3D87F2C845A5A24A6B519620F9A33013891D62B24BDFC53DCB6A0AD1AC60DD)
 
 ## 场景示例
 
@@ -205,5 +205,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/UkMhGZ-MTQGP3td2maeFTA/zh-cn_image_0000002838483793.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ECFE40CB93D162727B3AB3D1C6A0C2D03B4A5C117A4E0A1D3BA2881ED9AB4FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/2g1j_Sf6QB2KeH1zIKkEQw/zh-cn_image_0000002840744855.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D037211155EE7D9A717803185049DFFBDCE66BB53E20908FA011C9A246A9C3)
 

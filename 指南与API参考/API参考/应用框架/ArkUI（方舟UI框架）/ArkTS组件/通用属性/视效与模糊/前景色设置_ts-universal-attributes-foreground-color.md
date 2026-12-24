@@ -83,7 +83,7 @@ struct ForegroundColorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Mh9Zyz7CRpGGm4yIwDKs8A/zh-cn_image_0000002838525493.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E82D54E9C030239C2F798BB5EBF6B03DD8DFDFE6B1AFA676500C49EF3AF0739)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/yXms0iczQKmIljH7_ilT1g/zh-cn_image_0000002812586744.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7360793035FFF60A8209DE20B1C4E2215491217FFCACAA0CF76520038B1B0223)
 
 ### 示例2（设置前景色为组件背景色反色）
 
@@ -109,7 +109,7 @@ struct ColoringStrategyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/1XsjpzebSs69n_iRboRm1A/zh-cn_image_0000002810525590.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=832E502614068F1B50EE2EAE585D9B95E2291B4D5BF74B49AC94C4E6D8508E69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/HGrYwLOzRXecugOZKo1X6Q/zh-cn_image_0000002812746748.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=80BF3B0792B5DA4F36B1B73D6E8C5EF00EE58029B7E720F02DA478FA4A28E085)
 
 ### 示例3（前景色未继承父组件）
 
@@ -132,5 +132,5 @@ struct ForegroundColorInherit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/2OkQsQIEQhOQC5TIJ5iOpQ/zh-cn_image_0000002838485523.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF8AC4E92F421D63655B829CF3C671396E134C527CF6ECAAE364EA3281FEFFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/UUqdI2qrTzmOZkqe8oAa2A/zh-cn_image_0000002840746589.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=31306FD8BF37268232817F60D5A934180AB745F6745F802D79D3EC967CDD0737)
 

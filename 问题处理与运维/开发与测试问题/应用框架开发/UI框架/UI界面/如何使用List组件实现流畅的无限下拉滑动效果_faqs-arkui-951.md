@@ -101,7 +101,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3QZkdU7TKO42Z3ZMw5kTw/zh-cn_image_0000002628401248.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D88EC3804841FDBE9AC5F2F6814B1A0CDE47842E23EA0C97371C4ADFCCB6ED "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/q3QZkdU7TKO42Z3ZMw5kTw/zh-cn_image_0000002628401248.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FE3D1D85BE7CDD4DD90D95E3514ACE3E129A3E9C0F712FF01E4C14C4A1587F "点击放大")
 
 
 * 场景二：在状态管理V1场景中实现，具体实现方法与场景一相似，示例代码如下：
@@ -300,7 +300,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QrdJinBgSgm0RxORfIzJGQ/zh-cn_image_0000002658800515.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A588EA686EACE4466EFCB276B2F52C5D916794F580953DD47436275292E12D6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/QrdJinBgSgm0RxORfIzJGQ/zh-cn_image_0000002658800515.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08876423FD87E411D79C6CCEDDFAE4274A76725F9E1308875D6BA361B131DD0 "点击放大")
 * 场景三：当ListItem类型不同时，在[onScrollStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#onscrollstart9)触发时通过滚动偏移量和ListItem的高度进行比较，提前加载更多数据。
 
   ```ts
@@ -390,5 +390,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bS5ddgqZSjCtT_kT6xStEw/zh-cn_image_0000002628561156.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2268F26CCDF1F5FACDA554D6E40479A642D7CCC143D9E6C0813F27B23504B8F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bS5ddgqZSjCtT_kT6xStEw/zh-cn_image_0000002628561156.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB8031FD3A857911735D0C913C78B1EFD44D527974CE3B30838B5B1357E1D402 "点击放大")
 

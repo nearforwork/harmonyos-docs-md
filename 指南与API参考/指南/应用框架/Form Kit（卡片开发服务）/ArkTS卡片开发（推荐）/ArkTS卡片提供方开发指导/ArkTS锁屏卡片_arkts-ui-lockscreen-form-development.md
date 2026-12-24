@@ -22,7 +22,7 @@
 
 4. 删除卡片：在锁屏编辑态，点击卡片右上角的减号即可删除卡片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wwcHCtn4QAqI_QOHo0PFVQ/zh-cn_image_0000002810364104.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=38116E03DBECB3D5DDB2C6F8D9E73DABD1C7DF2EAC382F4408ACF4486359C52F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/UD82vPKeTKOngAEpyf999A/zh-cn_image_0000002840625103.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDE717EE909930F04269C00F9655A8A62890BCED13CBAC91C0D33AB9182EAD1A)
 
 ## 约束和限制
 
@@ -109,17 +109,17 @@
 
 1. 在"开放能力接入"页面，点击锁屏卡片对应的申请按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SzIv7tIQTpiPAxT0u36GcA/zh-cn_image_0000002838524001.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F95E2FF4CB2DB75F9E892F668C8E1EBF272727605D6B6ADA8B1341804C34149)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/rhlclZI3QmyGbKiXujs5jw/zh-cn_image_0000002812585248.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E81FB947CFE46E4EBFC1E997B0574B100A296433051B7A37D34EC627631189)
 2. 在"新建业务申请"窗口填写申请信息，然后点击"提交"。申请原因：必填，不超过256个字符。上传附件：选填，仅可上传1个附件，大小不超过500MB。支持文本、表格、图片、视频、压缩包格式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7jB50KbuRhq1cXLHBPjtjw/zh-cn_image_0000002810524100.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C8671025E244FC42717282715F313BBE77A1A24F2BA7CFFFA6C05A2D131DA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/rwQX7jKoRum4ZwnHkh5lJA/zh-cn_image_0000002812745250.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0652BB27D5F9B046B4BD517091C14FAE3CC2863A62FBE5F34B50FA4B61B681D)
 3. 返回"开放能力接入"页面，原"申请"按钮变为"申请中"，1-3个工作日反馈申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/FLxUFFoOSOK3BujEgOPX7g/zh-cn_image_0000002838484033.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9790B231FED13FCE7F7BAA9BF0B7929BD9B69EF9FC18CE2C3A82D61282871D10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/1IsaSHhJT72K7HMaGQZnlA/zh-cn_image_0000002840745095.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=52FA9973CE2A16C80A39B0A657369CA6AF392021AEA472123D6BEF04788AEBC1)
 4. 申请审批通过后，互动中心会发送通知给您，同时"申请中"按钮会变为置灰显示的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/P4egBZIZSqmiMVvFf6yzXA/zh-cn_image_0000002810364106.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B81D9CB060FECAFDA7E2D02F4C03A560F6F39F8338ACA88121E7AFBE4234BE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/BhE80Q57SMSakf9Ya_xzDQ/zh-cn_image_0000002840625105.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=91BB071C1169685E6CD920D6745A7B1A168677C706E89CA314682FD9317C8DB0)
 5. 能力申请通过后，勾选锁屏卡片的能力开关，点击右上角"保存"。至此，您的应用已成功接入开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/xryCRPZ0SzaI8QZAGiK-nA/zh-cn_image_0000002838524003.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=618FC55CBADF1F3E2CAF5B3B0772C829D1B0B2D0971749F7D4EAB5ED00D3C1DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/D3-KxVVFQpy-w3-nbZ22sA/zh-cn_image_0000002812585250.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=E21B12BBFE0AB9053295135DDA04BFD5161A8A418B6DAC1D1FDCB60698DE3E54)
 

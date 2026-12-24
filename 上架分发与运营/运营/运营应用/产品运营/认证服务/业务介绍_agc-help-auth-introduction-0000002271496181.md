@@ -40,7 +40,7 @@
 * 认证服务提供了控制台，您的开发和运营人员可以在控制台上配置认证服务和管理用户。
 * 如果您向用户提供华为账号认证方式，那么认证服务会帮助您的应用完成在云侧与第三方认证系统的交互。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x1y5LgmMROSItmh8EcMGIg/zh-cn_image_0000002763975528.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=647125B32101CEEB07ADB345F3CBED95C18C7FA38CE089403CA7C31D35EC06D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x1y5LgmMROSItmh8EcMGIg/zh-cn_image_0000002763975528.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=407A234B809CC946EF4CB2EB00281B6F34466593333CB55B92B6E5CD0358974C "点击放大")
 
 ### 登录流程
 
@@ -67,7 +67,7 @@
 
    * 应用可以访问和操作其他Serverless服务中的受安全规则保护的数据，参见[认证服务与Serverless](#section11147103935719)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5NvQ6l8BSbWFlaE0MSXGow/zh-cn_image_0000002793374065.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD2C6C48B4A64154C6BB3C75A1E2679C490663ECF9BDB206321A205FE37442E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/5NvQ6l8BSbWFlaE0MSXGow/zh-cn_image_0000002793374065.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85E969E5B069342ECF827F371F8CFC7410FF6FDCB6D1C0C090CAECB8702984C)
 
 ### 认证服务与云开发服务
 
@@ -78,7 +78,7 @@
 * 您可以直接从云函数的参数中获取用户信息并在您的函数逻辑中使用它。
 * 您也可以在云数据库和云存储中直接基于用户信息来编辑安全规则，实现基于用户和用户属性的数据和文件访问安全控制。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qUeY3qhdQgGT24JVhfbxjw/zh-cn_image_0000002793374063.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD45BEACF15E6F18E9D3E713ACE6ABD7E86CA740E926247ED1C327B3F4E5BB34 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qUeY3qhdQgGT24JVhfbxjw/zh-cn_image_0000002793374063.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=061076BCAEC2F53EE2E636E7514FDA3DD4C71711202ECC1AA089A7FD1C67685D "点击放大")
 
 ## 实现流程
 

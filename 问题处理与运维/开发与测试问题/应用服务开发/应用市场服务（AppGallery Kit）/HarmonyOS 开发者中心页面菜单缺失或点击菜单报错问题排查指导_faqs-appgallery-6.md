@@ -4,13 +4,13 @@
 
 登录HarmonyOS 开发者中心页面进行操作时，有些菜单看不到、按钮点击无响应，无法进行下一步操作。比如邀请测试无法找到对应的"测试用户"菜单、发布应用时没有"提交审核"按钮、点击某些菜单会未知错误、点击某些菜单无响应等。
 
-* 缺少提交审核按钮： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/X9cqNjIYTdSWbMM3pgkSNw/zh-cn_image_0000002690046132.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=363A934233379D1363709F6115C3FD8F0440040E6F364B643BE78ED5B010CABE "点击放大")
+* 缺少提交审核按钮： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/X9cqNjIYTdSWbMM3pgkSNw/zh-cn_image_0000002690046132.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=B246BB58CB670912DE4914BA37F9FD4DFF8E461401EB1C699E4DC96B1636E4F4 "点击放大")
 
-* 缺少"测试用户"菜单； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QDhOHDwGQMuZfOxs9C3ewg/zh-cn_image_0000002719885699.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=A620541B614FED0611538F2F193FBF79AB91D9ECEEC8FE04BD46E66F356732E4 "点击放大")
+* 缺少"测试用户"菜单； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QDhOHDwGQMuZfOxs9C3ewg/zh-cn_image_0000002719885699.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3CC8C6566104295C7AC1CAB001033DA6DADAE5EBC6A852411B4E4707ABB3FE "点击放大")
 
-* 点击菜单报未知错误： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZJtqttMaQYWimGijEvmAjQ/zh-cn_image_0000002690206004.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB41D73DB1894253854EB964EB76E8C01FBD0D5B23B647F4610010BF7F52CD6 "点击放大")
+* 点击菜单报未知错误： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZJtqttMaQYWimGijEvmAjQ/zh-cn_image_0000002690206004.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8BA98E240516C9D39939FAAF62600B37080BC9C41CA7CE72E4D7B6794470CE0 "点击放大")
 
-* 点击"应用分类"设置按钮无响应： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/t-2JRudcTiCALXqn18R6Ig/zh-cn_image_0000002719885701.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=64AFF514EC1871467E0E1AD439FA1838AE60862CAF2BE6CBDB013C0BF28010A2 "点击放大")
+* 点击"应用分类"设置按钮无响应： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/t-2JRudcTiCALXqn18R6Ig/zh-cn_image_0000002719885701.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=44223698402000D081801DE7DCE21E8029A9EF255F1C71DE003CED0FD794D0E0 "点击放大")
 
 ## 背景知识
 
@@ -22,12 +22,12 @@
 
 1. 排查是否团队账号权限问题。
    * 可以登录HarmonyOS 开发者中心，进入"用户与访问-个人信息"可以查看当前是否是团队账号，是何种角色，拥有哪个项目和应用的权限。
-   * 登录的账号角色是"账号持有者"，即主账号，拥有最高权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/3KXkQR87SWCZxpB-ouy8xg/zh-cn_image_0000002719768367.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9DDF87C80123CC9D47FF5231690C43EDF1673FB3C2A0ABBBF51F06686160A4 "点击放大")
+   * 登录的账号角色是"账号持有者"，即主账号，拥有最高权限。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/3KXkQR87SWCZxpB-ouy8xg/zh-cn_image_0000002719768367.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8F192CA4426514BCCDF8EAA0E0448A1B0C15AEE67E27E79C2E03DCA402BC71 "点击放大")
 
-   * 登录的账号角色是"运营"、"开发"和"客服"，只能进行数据查看，不能进行应用上架。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TGY6PMCfRsa8s5ZGwUs6CA/zh-cn_image_0000002719769101.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=B89772F5318E218DF99191D6961B2E3627FC120B2A09D2861BA7EF63C1B16C83 "点击放大")
+   * 登录的账号角色是"运营"、"开发"和"客服"，只能进行数据查看，不能进行应用上架。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/TGY6PMCfRsa8s5ZGwUs6CA/zh-cn_image_0000002719769101.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF4B239C747ECC51014C541864C8E283962F412EBBFF00ED68C85A1F09F93046 "点击放大")
 
 
-2. 排查是否进行了自定义菜单权限。HarmonyOS 开发者中心左下角有自定义菜单功能，选中的菜单右边的图钉时会展示菜单，不选中不展示。如"测试用户"菜单未选中时，左侧菜单栏不展示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/jWxzkM1ZQJOCVqHrRFxa7Q/zh-cn_image_0000002690049642.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=73DA2FD36D4711D93B74E7AAA94E082E8C0A38CACEF347CB1DC6A52DBC990765 "点击放大")
+2. 排查是否进行了自定义菜单权限。HarmonyOS 开发者中心左下角有自定义菜单功能，选中的菜单右边的图钉时会展示菜单，不选中不展示。如"测试用户"菜单未选中时，左侧菜单栏不展示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/jWxzkM1ZQJOCVqHrRFxa7Q/zh-cn_image_0000002690049642.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC35CD0A6680C664223483332220315B4841B072C7A05C5B95E3FC5ACE0BB8E "点击放大")
 
 3. 出现未知错误时，可以通过浏览器日志来获取具体的报错原因，打开浏览器日志（一般是按F12）->进入Network->选中报错的接口->查看报错信息描述。
 
@@ -39,7 +39,7 @@
 ## 修改建议
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，通过右上角个人账号位置点击[个人信息](https://developer.huawei.com/consumer/cn/personalcenter/myInfo/personalInfo)，在"角色管理"页签查看当前是否为团队账号，是何种角色，拥有哪个项目和应用的权限。建议至少"APP管理员"以上才具备应用管理权限，拥有上架测试、应用分类设置等权限。
-2. 在HarmonyOS 开发者中心左下角自定义菜单功能，查看是否没选择对应的菜单，如"测试用户"，如没选中，选中即可。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/anmVpusHTuqujUpDxQx16Q/zh-cn_image_0000002719893471.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=525078CC23CB9E499DAE55A8C3FF21621D41384F5012D4DFEE8B4F7BF139C94D "点击放大")
+2. 在HarmonyOS 开发者中心左下角自定义菜单功能，查看是否没选择对应的菜单，如"测试用户"，如没选中，选中即可。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/anmVpusHTuqujUpDxQx16Q/zh-cn_image_0000002719893471.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=7099DF14364DFDAA8B500F5248E7FF67D1B1611CB1FB04D7269EEB85EB8C7B8D "点击放大")
 3. 若出现未知错误，也可以通过浏览器日志查看是否是当前登录用户没有权限导致，如果使用了团队账号登录，登录的角色可能是开发或者运营，建议联系账号持有者提高权限，一般至少需要提高至APP管理员角色。然后退出账号重新登录再试一下。
 
 ## 常见FAQ

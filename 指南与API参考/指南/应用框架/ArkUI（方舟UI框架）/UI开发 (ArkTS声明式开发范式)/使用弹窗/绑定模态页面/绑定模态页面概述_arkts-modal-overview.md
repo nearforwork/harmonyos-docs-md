@@ -4,10 +4,10 @@
 
 * **​半模态：​**开发者可以利用此模态页面实现多形态效果。支持不同宽度设备显示不同样式的半模态页面。允许用户通过侧滑，点击蒙层，点击关闭按钮，下拉关闭半模态页面。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/tD3WfsLDRKSaOMf1o1KM6w/zh-cn_image_0000002838523537.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D87CED71C302B011DE0CA4B3629C20285F700355BCC13F58B43C5A20102E3A1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/FJDfZJZET_2oOVfeTpGdIw/zh-cn_image_0000002812584786.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=12066958D86DA9520AB16C967F72C333381597396813572F2149F38B161A00A7)
 * **全模态：​**开发者可以利用此模态页面实现全屏的模态弹窗效果。默认需要侧滑才能关闭。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Onr9sybnR0iWDFJEQSZQ1w/zh-cn_image_0000002810523634.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ECA75D6BBFEEE9B207483B0F33FDEBE5EAB2AB17E21AC06C64293FA157CF492)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1vGeeEj4RaCsV_rCXuwDcg/zh-cn_image_0000002812744788.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC665B3BAE54315E80493D549DF233E4BFB141172FDD10AF8FA580A1D4D88B8)
 
 ## 使用场景
 

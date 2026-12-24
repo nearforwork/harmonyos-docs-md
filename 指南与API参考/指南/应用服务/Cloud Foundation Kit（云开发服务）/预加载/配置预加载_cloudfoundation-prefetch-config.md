@@ -26,7 +26,7 @@
 
 3. 在左侧导航栏选择"开放能力配置 > 预加载"，进入预加载页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/zDpUtPgTS4CbCGtriQf2aw/zh-cn_image_0000002838484769.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94C18B1B7D256524D1F87090EE4D7A2479A9C9EBCF018E6F1E1FB517FA35101)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/1CJOj2fTRFuykwDkBy2Bcg/zh-cn_image_0000002840745833.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2DC469B8DB7E02E53EA9E7EC4A9B15239570B54F402E035E26D1EFEEFA1637B)
 4. 根据实际需要，在"周期性预加载"、"安装预加载"或者"跳链安装预加载"区域，"数据来源"选择"云函数"，然后点击"函数名称"后的"修改"。
 
    > 说明
@@ -34,18 +34,18 @@
    >
    > * 由于跳链安装预加载功能需要使用App Linking Kit提供的延迟链接能力，因此在配置跳链安装预加载之前，请务必先完成延迟链接的开发。具体请参见[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/c0iOD26DRniViA40RoIUwA/zh-cn_image_0000002810364842.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77181455AC762E0D6FDD53C98C8A683FEAA7BF7D2AC819E57B13BAE2C38AC10)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Znaq5MsVRTa8LJRzHTTCpQ/zh-cn_image_0000002840625843.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7C01D8123E0E8CEF2EE06ADAE0BEBE1C112A9911DE4C540ADDDC95BDDD9850)
 5. 以"周期性预加载"为例，在"函数名称"下拉框选择实现周期性预加载的函数名称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/1o_ydlD2Tm6Njn3jsgdCkg/zh-cn_image_0000002838524739.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=742B7684C4B31C2FE6030FFB149EBE533DC4D3C3338F5DA86E14EFA0BADC74D8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/gkfsn0P-SQKHEdXROxrOkQ/zh-cn_image_0000002812585988.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=952E208632FA363DCCCB94CC092A691C272B499BC8688A0F9E6E2022321515A4)
 6. 点击"保存"完成周期性预加载配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/MCGPY6P5TOCd_ndWUPy9Ng/zh-cn_image_0000002810524838.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=E621A582245571015BEC774C2106000F95E4D73C513A6E93F3CB9DE46CD9BE1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/x4QePnMPR2qZVsLpiDot9A/zh-cn_image_0000002812745992.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=D251463EA8AAC56867A4DC97F629406C26B069333671C60462882EA196BFE589)
 7. 若配置"安装预加载"或"跳链安装预加载"，重复步骤4-6即可。
 
 8. （可选）若后续需要修改绑定的云函数，只需点击"函数名称"后的"修改"进行更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Mj8NGoHcQ8iFWOCnB8gxnA/zh-cn_image_0000002838484771.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=887AF827129CEC216B01722C9DD8CB0143642252952D94CCF94ADD6572605FF1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/mOj167AmQbGqiUEKSpkGSw/zh-cn_image_0000002840745835.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F52CFBAED6AB273F49B2035A1ECFDF403CEFDE36C80D2EAD758A0E96CC650B7)
 
 ## 数据来源为开发者服务器
 
@@ -61,7 +61,7 @@
 
 3. 在左侧导航栏选择"开放能力配置 > 预加载"，进入预加载页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/c1q3kFYLQ3SYtm9yduWq7Q/zh-cn_image_0000002838484769.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BBB2E9A7297237248502AAE92C478CB1F5C7A08744CDD5053564AAD6610B732)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/WXlRcVFTSNii96Q_-MaYUg/zh-cn_image_0000002840745833.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=9934BCA81FEC6404F1D1C3D143A147A0BFBF4185436ACB6299F5D35DC5F1B01C)
 4. 根据实际需要，在"周期性预加载"、"安装预加载"或者"跳链安装预加载"区域，"数据来源"选择"开发者服务器"。
 
    > 说明
@@ -69,10 +69,10 @@
    >
    > * 由于跳链安装预加载功能需要使用App Linking Kit提供的延迟链接能力，因此在配置跳链安装预加载之前，请务必先完成延迟链接的开发。具体请参见[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/cet3k3oQQdCrJtUBhS6XEA/zh-cn_image_0000002810364844.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECFBC87B53A30E8E3F12A7B25EE34302233D0B9BC72D970B7C155E99FC75461D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/8VtTeHwLQa2AVlnSCppDHQ/zh-cn_image_0000002840625845.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA67E92237C84E1C874DEBE316FBAB1CD2D82108544A91F4D350143D4E0BE32)
 5. 点击"下载地址"后的"修改"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/jiWqk2u7TOa3qEcbe4gJyg/zh-cn_image_0000002838524741.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=F025209DD273B1CDBE167168F74A6EB203AED967D305F0ACE01EEBB3DBC3B0CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JSRA5shWT3GecigZpYvQ2g/zh-cn_image_0000002812585990.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4108B9BE4E75129ED103490B0E225948C60C604620E4BE5A9AC827491445AF2)
 6. 以"周期性预加载"为例，"下载地址"以"https://"开头，输入框中输入服务器地址，配置完成后点击"保存"。
 
    需要注意以下几点：
@@ -84,7 +84,7 @@
 
    * 端口号：如果要指定端口号，可在服务器地址后面以冒号分隔，例如https://www.example.com:443。HTTPS协议的默认端口号（443）可以省略。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/RBDYCJsuTXSmpbZLb-Y59g/zh-cn_image_0000002810524840.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFE0E2E4838D4AA3E44E1BDA4BDFA98920FE1EA5769B1445548C6AD340C5245)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Ymn2rhFZTiiJUhzdAVTBVA/zh-cn_image_0000002812745994.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0FFF9629BCFB2713366601780F52109EED7D14BF53720211F1E02C82F170F38)
 
    后续HarmonyOS 开发者中心会周期性地向该处配置的开发者服务器（即下载地址）发起一个HTTP GET请求，其中包含的query参数请参考[开发者服务器接口规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-prefetch-cloud-interdev#开发者服务器接口规范)，获取到数据后会将整个HTTP body缓存在本地。
    > 说明
@@ -96,5 +96,5 @@
 
 8. （可选）若后续需要修改下载地址，只需点击"下载地址"后的"修改"进行更新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/hvXQ0EfMTy2Tc7iJCGLqIg/zh-cn_image_0000002838484773.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=D06B56EA0C41B7E437F812D502E9A47BEBAB3011047B234ED5B37F4BBEF90975)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/yD7h8hxYTYCd3uffwlT9UA/zh-cn_image_0000002840745837.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=31407DF6DA01324ADC612E3F8746DC10790283BFFB6E8E5DBB5E7199192C22D5)
 

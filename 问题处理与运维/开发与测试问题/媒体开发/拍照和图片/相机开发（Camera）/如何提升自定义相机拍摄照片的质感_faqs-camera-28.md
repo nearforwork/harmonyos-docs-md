@@ -14,7 +14,7 @@
 
 应用中全局搜索setColorSpace，判断应用有无使用HDR Vivid的拍照功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/zPAjuX5qRpy4gRudXM1Xiw/zh-cn_image_0000002628392570.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=14895AE698A93AE4620DDF0AEBE6C9FE40E87E63B9F851F5685284BC34ECBB68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/zPAjuX5qRpy4gRudXM1Xiw/zh-cn_image_0000002628392570.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D46D586A283C38F9B17EA24F5130EBF9805B886807322405483205E70FF56E8)
 
 ## 分析结论
 

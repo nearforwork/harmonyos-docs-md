@@ -27,8 +27,8 @@
 > phone | 2in1 | tablet | tv
 
 |名称|typedef关键字|描述|
-|:-------------------------------------------------------------------------------------------------------------------------------------------|:------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[GameDevice_AllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-gamecontroller-gamedevice-alldeviceinfos)|GameDevice_AllDeviceInfos|定义[OH_GameDevice_GetAllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口的调用结果。|
+|:-------------------------------------------------------------------------------------------------------------------------------------------|:------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[GameDevice_AllDeviceInfos](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-gamecontroller-gamedevice-alldeviceinfos)|GameDevice_AllDeviceInfos|定义[OH_GameDevice_GetAllDeviceInfos()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-h#oh_gamedevice_getalldeviceinfos)接口的调用结果。|
 
 ### 函数
 
@@ -94,8 +94,8 @@ GameController_ErrorCode OH_GameDevice_RegisterDeviceMonitor(GameDevice_DeviceMo
 **参数：**
 
 |参数项|描述|
-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[GameDevice_DeviceMonitorCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-event-h#gamedevice_devicemonitorcallback) deviceMonitorCallback|回调函数[GameDevice_DeviceMonitorCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-event-h#gamedevice_devicemonitorcallback)，不能为空。|
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[GameDevice_DeviceMonitorCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-event-h#gamedevice_devicemonitorcallback) deviceMonitorCallback|回调函数[GameDevice_DeviceMonitorCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-device-event-h#gamedevice_devicemonitorcallback)，不能为空。|
 
 **返回：**
 

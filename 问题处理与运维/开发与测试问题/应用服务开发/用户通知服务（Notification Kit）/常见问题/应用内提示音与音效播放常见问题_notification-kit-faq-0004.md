@@ -12,5 +12,5 @@
 **A：**处理方式如下：
 
 * 推荐优先使用SoundPool，若应用使用SoundPool开发音频播放功能，且[StreamUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#streamusage)指定为STREAM_USAGE_MUSIC、STREAM_USAGE_MOVIE、STREAM_USAGE_AUDIOBOOK等类型，播放短音，则其申请焦点时默认为并发模式，不会影响其他音频。
-* 若应用不希望使用SoundPool，并且当前使用的流类型会打断其他音频播放，推荐使用[音频会话策略（AudioSessionStrategy）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-playback-concurrency#音频会话策略audiosessionstrategy)相关接口，指定为CONCURRENCY_MIX_WITH_OTHERS策略。
+* 若应用不希望使用SoundPool，并且当前使用的流类型会打断其他音频播放，推荐使用[音频会话策略（AudioSessionStrategy）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/audio-session-management#音频会话策略)相关接口，指定为CONCURRENCY_MIX_WITH_OTHERS策略。
 

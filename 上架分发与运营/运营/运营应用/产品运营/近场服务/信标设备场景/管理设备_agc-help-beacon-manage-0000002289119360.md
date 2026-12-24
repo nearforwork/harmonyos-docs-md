@@ -4,7 +4,7 @@
 
 信标设备状态包括草稿、待激活、激活中、已激活4种。状态流转图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YoWjAog2RmCl5RQJANWWAQ/zh-cn_image_0000002718930540.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CD6DE7B0D547C41908D58C50F1FFAD5C8B981E801C97A10D3ACC738F8245F1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YoWjAog2RmCl5RQJANWWAQ/zh-cn_image_0000002718930540.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FDA403DEACB60B5CE708D0E063271A214AABFEE6ADDE15F651062528D5F625B "点击放大")
 
 ## 设备不同状态下的操作权限
 
@@ -21,17 +21,17 @@
 
 设备列表会展示所有设备的类型和可执行操作，您可以在设备列表管理您的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/R7xw1Bz9S22ifuupZwKFBQ/zh-cn_image_0000002748530361.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A24EB202AC0263EEE5F1700E5528A3686A342C67197096A65A7703D74703E0E5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/R7xw1Bz9S22ifuupZwKFBQ/zh-cn_image_0000002748530361.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F9C538F4FFE95FB6093BC7605F6561529D24C9B6886BFCC67FBD659ABD82D88 "点击放大")
 
 ### 查询设备
 
 在设备管理主界面，您可以在搜索框中输入设备名称、设备ID、设备关联的服务名称，模糊筛选设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ip1_WSOnTKuCpAg0OokyKQ/zh-cn_image_0000002754801161.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=87704F4E539DA332205F1255C4417D46B5DC56852AA4D5CF6D997280981544B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ip1_WSOnTKuCpAg0OokyKQ/zh-cn_image_0000002754801161.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD91C2BE219DE3BE6CB8DE6560D75D8B064CD718E28933D580912007B051C10)
 
-也可在设备列表中点击"设备类型"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_2J1k1ikS2CQd9An8l4seQ/zh-cn_image_0000002719090454.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=171E08FDB4DE9ED7FC5B120593FBC0C07B397E2E8FB3584DF9BE82AFCCA81FD1)，筛选您需要查询的设备类型。
+也可在设备列表中点击"设备类型"右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_2J1k1ikS2CQd9An8l4seQ/zh-cn_image_0000002719090454.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F666DE4A2B54073268A0B49E649F569F641E875071EC16C68E2B9E5326B3E8B0)，筛选您需要查询的设备类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qMHLcjgRTV6AriiLghG-Lw/zh-cn_image_0000002725401570.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D246B557FA708A20367AA5DED6620CE49227786A348925972A73A69602E392)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/qMHLcjgRTV6AriiLghG-Lw/zh-cn_image_0000002725401570.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=077FEE93BD771EF6E94CD613ADE02E18FD018746A0101584B012C63672E46D6F)
 
 ### 编辑设备
 

@@ -8,7 +8,7 @@
 
 图1 序列化反序列化原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uqVcJc7PSficsBJB3wonlg/zh-cn_image_0000002838522917.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FC42B694B806CD3C131265B5FEB4D192ED8D474D370CDFA9F525D27B4C00DD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/x4VlQkPNRo627vKZrL78Yg/zh-cn_image_0000002812584168.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CAC18BCF2CB5A32E7AFDEE85E38A09596965696CD7AE58D5A12D72CD65922F1)
 
 ArkTS目前主要提供两种并发能力支持线程间通信：TaskPool和Worker。
 

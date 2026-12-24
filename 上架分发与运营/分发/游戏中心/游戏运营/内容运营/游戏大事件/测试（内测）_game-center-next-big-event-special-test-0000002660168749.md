@@ -9,18 +9,18 @@
 
 ## 操作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ufgaknGCRFODaBKZT7SLCA/zh-cn_image_0000002630405734.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=684E50856D8E99845A04DFE3DE36C356D91AC70498BB5C231E8F95ACA72408E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/UbawfOSuQDCjYqkCrDGCnw/zh-cn_image_0000002630405734.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B499D0358EEE43507DC77BF6D4120454762D0CA441EF65890BEDB6AB8368458)
 
 ## 创建大事件
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/e5reFd9WSc2mpHXhC4UFPQ/zh-cn_image_0000002754775071.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A13463F8329053FB6B2783ACF8A1029DAB96BB6076F498EFCF3DC02D991275E9)，在筛选列表中选择需要创建游戏大事件的应用。
-2. 选择"推广运营 > 内容运营 > 游戏大事件"，进入游戏大事件页面，点击"新建大事件"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/skFxwNuERP-viTi__54eNw/zh-cn_image_0000002763184531.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACFFE47FB39BBF55E9DC72A9071CDD34D6C0D94C71E29968B566F5E45B1B3500)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sYXML9HJROOElN81_Kdarw/zh-cn_image_0000002754775071.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1759991F544BA5D6D221030380BE1FA5212FA37255845265E61DF6A8D5EEDCBD)，在筛选列表中选择需要创建游戏大事件的应用。
+2. 选择"推广运营 > 内容运营 > 游戏大事件"，进入游戏大事件页面，点击"新建大事件"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/UtgzgvlTRF-_yikHkoDz-g/zh-cn_image_0000002763184531.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A8C1D24B1FB0027B410D44FB885A5E7ACAE5A51940A4330852899C18DF36A6)
 
-3. 填写基本信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/tMVJzQZdSDScyVB3txMDMA/zh-cn_image_0000002763344439.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=65244E21BBB8E66329A578F46ABB7904141BC53F4B56309A6F5B1EB805096DFF)
+3. 填写基本信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/J-xC1ROqRT-F_7W4t1hBWg/zh-cn_image_0000002763344439.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2CCE8836A09D749DAE1B20547AE9C258D44D795DA3FA60ED76A37F6B533D515)
 
 4. 配置落地页。 落地页是大事件的详细介绍页，用户点击事件标题后可跳转。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/4ypmjDuATHWxYQRh99BPHQ/zh-cn_image_0000002763344591.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8736E93B5A48B5687252A62077503AFFA78A1DD1C6299080884909E20BAE25F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/R0tac3clQfScZ2bBDMv5DA/zh-cn_image_0000002763344591.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C60A1843D5E9DDC313E20574D287AF5BB74230ADD99EE62CCBEF7C0DFDD3B3)
 
    相关参数如下表所示。
 
@@ -33,12 +33,12 @@
 
 5. 上传外显素材（可选）。 外显素材是大事件的宣传海报，会在详情页、推荐榜单等场景展示给用户。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/gz0N16R2SVSef0F6w7LfYw/zh-cn_image_0000002630405736.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=320E4061C1A7299615000EDE6FA446B141AE9A273F832B13B1F1F5EBA7F36418)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/W9Z-2md_Q9mKUe-T5dMCug/zh-cn_image_0000002630405736.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=36127473EA40052F2AA2F4785253AAA4D3BCFD636AEF446C560DD0BECBE1B6EC)
    > 说明
    > 1. 大事件需配置相应内容的封面图片和落地页，审核通过后可获得尝鲜专区/新游专区展示位机会。
    > 2. 为了最佳展示效果，封面图片需为纯图，不得出现任何文字/logo。（如图涉版权等必须说明情景请备注说明）
    > 3. 封面图片不得重复使用，封面图片应与提交的大事件主题有关。
-6. 填写完成后点击"提交审核"。提交审核后，华为工作人员审核大事件申请预计需要1~3个工作日，请耐心等待。审核结果可在游戏大事件列表内"任务状态"列查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/vy9tP7I9S3iGpDC5Pw91tA/zh-cn_image_0000002660644987.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80A1301F0935AEBEF60FEE332AD9A5F8E2F87F1E01B667CC516EE2D3292D433)
+6. 填写完成后点击"提交审核"。提交审核后，华为工作人员审核大事件申请预计需要1~3个工作日，请耐心等待。审核结果可在游戏大事件列表内"任务状态"列查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nyiYyqlISP-goTSkOTYxdw/zh-cn_image_0000002660644987.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=67520E8147499A9BA5F1A52E5FDC7B5387205D7BC4B881EF3A8F1EE4D3C9D659)
 
    > 说明
    > * 填写过程中可选择"保存草稿"，已填写信息会保存。可以在游戏大事件页面中查看草稿并继续编辑提交。

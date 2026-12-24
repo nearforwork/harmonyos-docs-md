@@ -9,11 +9,11 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标应用后，左侧导航栏选择"推广运营 > 增长运营 > 近场服务 > 标签服务"。
-3. 在标签服务主界面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AIkNfG0GT8S59T-SYmQW0g/zh-cn_image_0000002748529391.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=564E114C3F9445F19DB6E7D0DF911B817DA0E6AB19FE5AB92E61C410F556BB5E)
+3. 在标签服务主界面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/AIkNfG0GT8S59T-SYmQW0g/zh-cn_image_0000002748529391.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA41F706B0DA2FFCA73CA68236CC402CE917414243CCD7A26C6572812DE18346)
 
 4. 进入"新建标签"页面，选择"碰扫合一"标签类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Ax3H83slSKip9MpYA7nx5A/zh-cn_image_0000002748529389.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=3535B75432713DC7A1C3BFF0C0335268DDC2E3E06D0130D46CE53678658B80EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Ax3H83slSKip9MpYA7nx5A/zh-cn_image_0000002748529389.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C698699DD885C319F5A30F985E441F87FC72FDC324A2BDD89EFA2240419BA64F)
 
    |模块|配置项|填写说明|
    |:-----|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -22,7 +22,7 @@
    |基本信息|域名|当您选中具体的应用链接名称后，系统会自动显示该链接的域名。|
    |基本信息|服务路径|如果您需要实现碰一碰该标签，打开应用内指定页面，可以在此输入自定义域名路径，长度为0~256个字符。 例如：/path1/path2/path3|
    |基本信息|自定义参数|如果您需要实现碰一碰该标签，打开应用内指定页面，可以在此输入自定义参数，长度为0~256个字符。 需要按key=value的键值对形式输入，多个键值对之间以"&"分隔。 例如：key1=value1&key2=value2&key3=value3|
-   |基本信息|跳转链接预览|* 当您录入域名、服务路径、自定义参数时，系统会实时拼接完整的跳转链接，服务路径与自定义参数间以"?"相连。 * 您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-tMp7C_bQWSSdU67l_Co2w/zh-cn_image_0000002719089494.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=16902BE0E6AE8922D7363F1C75A353AD97A0EF4022EC4BD51034DEDD5347E246)，复制完整的跳转链接。|
+   |基本信息|跳转链接预览|* 当您录入域名、服务路径、自定义参数时，系统会实时拼接完整的跳转链接，服务路径与自定义参数间以"?"相连。 * 您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-tMp7C_bQWSSdU67l_Co2w/zh-cn_image_0000002719089494.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FAC715C33D61D38E7893FC871C8ECAF1F20BA1ACCC2BC8DD178015AB3D59AAC)，复制完整的跳转链接。|
    |基本信息|标签类型|请选择"碰扫合一"类型。|
    |标签信息|标签预览|当您选中具体的应用链接名称后，标签信息会自动显示该应用的Logo。|
    |服务卡片信息|Logo|选择作为卡片Logo的图片。 图片为JPG/JPEG/PNG格式，小于100KB，长宽比1:1（推荐尺寸为200*200）。|
@@ -33,24 +33,24 @@
 
 5. 配置完成后，点击页面顶部的"提交"后等待审核。可在标签服务列表中查看已创建的标签状态。 若审核通过，标签状态会由"审核中"变更为"已生效"；若审核未通过，标签状态会由"审核中"变更为"驳回"，请检查服务卡片配置是否完整、有效，重新点击"提交"等待审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ICyRqXwzTrq7hWYoFyqo-A/zh-cn_image_0000002748609473.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB50DFDCB5DB11140B7C101052E4132777CC5F28249AED700B9D210F67319FD1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ICyRqXwzTrq7hWYoFyqo-A/zh-cn_image_0000002748609473.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC8E7BF6B574057B9D73B1A390E8FE6276D8F922C7D7D3ACCAEB2ECF25CBB6B)
 
 ## 创建元服务标签
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 选择目标元服务后，左侧导航栏选择"基础服务 > 近场服务 > 标签服务"。
-3. 在标签服务主界面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/SzWp1DdtTQKV1_Lau1EVxw/zh-cn_image_0000002748609475.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C6E458971C9AE1AEB02DA8EA118DF7B98F21E691AAE41E1531E56C12BBF469)
+3. 在标签服务主界面，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/SzWp1DdtTQKV1_Lau1EVxw/zh-cn_image_0000002748609475.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F59899ED4DB3800721CF534165CA212A821043C903A99AECFC15094ED9236E88)
 
 4. 进入"新建标签"页面，选择"碰扫合一"标签类型。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PLIkK8usSJiwZeALVWnaXw/zh-cn_image_0000002719089498.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=7454CA1F02785FE23DB029E55F29BAB788181D12EF0D64041DC197AA2BBFE39A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/PLIkK8usSJiwZeALVWnaXw/zh-cn_image_0000002719089498.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD0DDFD2FBEF87AD598E8BBDDFFA4438062947120A5E2F9A1F9E9D98A35B8DE)
 
    |模块|配置项|填写说明|
    |:-----|:-----|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
    |基本信息|标签名称|填写元服务标签的名称，长度为0~128个字符。|
    |基本信息|选择链接名称|* 您可以选择在App Linking中已生效且关联本元服务的元服务链接。如果链接数量较多，您可以输入关键词进行模糊筛选。 * 如果您还没有成功发布元服务链接，可点击页面的"去创建"跳转至"基础服务 > 元服务链接"页面，[创建元服务链接](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-applinking#section48651523147)。|
    |基本信息|自定义参数|当您选中具体的元服务链接名称后，系统会自动显示您在创建元服务链接时[设置的自定义参数](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-applinking#section125451919568)。 以key=value的键值对形式展示，多个键值对之间以"&"分隔。 例如：key1=value1&key2=value2&key3=value3|
-   |基本信息|跳转链接预览|* 您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/4t8I0IftTGOIJAvs-zK-dQ/zh-cn_image_0000002748609471.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA3526F271A2768BFFF5502E893015477AF9D4857780A2D92F367B578F562B0)，复制跳转链接。 * 新增元服务标签成功后，元服务链接的有效期将变更为长期有效。|
+   |基本信息|跳转链接预览|* 您可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/4t8I0IftTGOIJAvs-zK-dQ/zh-cn_image_0000002748609471.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA7B698F68272F67C94990F7178653A51B748E16A7A71026A5EAF590D3E2965)，复制跳转链接。 * 新增元服务标签成功后，元服务链接的有效期将变更为长期有效。|
    |基本信息|标签类型|请选择"碰扫合一"类型。|
    |标签信息|标签预览|当您选中具体的元服务链接名称后，标签信息会自动显示该元服务的Logo。|
    |服务卡片信息|Logo|选择作为卡片Logo的图片。 图片为JPG/JPEG/PNG格式，小于100KB，长宽比1:1（推荐尺寸为200*200）。|
@@ -61,5 +61,5 @@
 
 5. 配置完成后，点击页面顶部的"提交"后等待审核。可在标签服务列表中查看已创建的标签状态。 若审核通过，标签状态会由"审核中"变更为"已生效"；若审核未通过，标签状态会由"审核中"变更为"驳回"，请检查服务卡片配置是否完整、有效，重新点击"提交"等待审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tEfOcCBASPaErCPQyDBJbA/zh-cn_image_0000002718929568.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E52B5FA7857F265A94BEC913615062FE246987B0749C4D5D5ADDFCFAB036B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tEfOcCBASPaErCPQyDBJbA/zh-cn_image_0000002718929568.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6771237115A77DA496C41023E1166D1474A9B0BEF632321CF7255F9167614DE8)
 

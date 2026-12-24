@@ -14,11 +14,11 @@
 
 图1：服务面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7yybPga7Tie7TS0J3mUcSw/zh-cn_image_0000002634212098.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9FA1CC93B68974BFC6699DF465B9C0F8B5F379EEE694EFB22A3885395AD7672 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7yybPga7Tie7TS0J3mUcSw/zh-cn_image_0000002634212098.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=670929AEDD744790359BC39E1E53A3375D6B20C6BB11D776ADE4CE643C099EC3 "点击放大")
 
 图2：档案页与分享按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mlitAsmGSfe3IdllNDiOFQ/zh-cn_image_0000002664371315.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=80759FB2CF20F0A490CB0BDB5A3FBA09D5D5499E527DCB6B8F01ADDA899CF5DB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mlitAsmGSfe3IdllNDiOFQ/zh-cn_image_0000002664371315.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=A28BC4DCA77874428405260979F881AEFF2E82943F967BEAF85743251E6278D4 "点击放大")
 
 ## 解决方案
 

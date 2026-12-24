@@ -8,7 +8,7 @@
 
 卡片模板设计通过固定区、辅助区、扩展区的三分区布局，实现实时活动信息的高效展示和交互逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xuPXB06JQq67K87wxst8uA/zh-cn_image_0000002810524966.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA8607392C35A8B6ADE137EC838BE0B49C5F22399271BE0F9CFACBA8C576596)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/QfWcNuAMRVOCtdrylJcqJQ/zh-cn_image_0000002812746120.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F58945336459521F2635975BEAD6CEB7B2F21E42EC209578E8646C385B5267)
 
 ### Fixed area；固定区
 

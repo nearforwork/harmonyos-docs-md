@@ -191,7 +191,7 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EffNWzMeSI65XMEcfjES5w/zh-cn_image_0000002838486043.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=156F49D3970FB7C0AA39B0956A0170CF3ED438A74F8AB947F8A5ED4F11EDC5EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/dv7kHhahRqODvRr4KB4jZg/zh-cn_image_0000002840747121.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A40E11360DF307B80FCFAEC52BC8C1399D388C3933863AD93385E2E003E23C)
 
 ### 示例2（线条端点绘制）
 
@@ -242,7 +242,7 @@ struct LineExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/ErSRgCgpSu2FSLNfGuE59Q/zh-cn_image_0000002810366116.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=484B4E0AA548D92CBBBF8C301280235A333765691770DB857793C194F023C19E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/BHfO8F-kTcGBsy5KXnF2Bg/zh-cn_image_0000002840627131.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B31A3E8D49CF4EEB9F254DC5A67DBA129528B31BE0E42216F0CBE976ED0FC3)
 
 ### 示例3（线条间隙绘制）
 
@@ -305,7 +305,7 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/gLHGqBm_S067zJSgJRPFHA/zh-cn_image_0000002838526015.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C2963D7917851EA113F7DAAD082CA380EDF6C33D45D65C1CCC34C16F6E28EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/v8r-DNZrSWysHiJVmyhBnw/zh-cn_image_0000002812587276.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFD37B08191EC60D3BF52543A13A19FEBED71856F4726942298CB8F25D6B4251)
 
 ### 示例4（宽和高使用不同参数类型绘制直线）
 
@@ -349,7 +349,7 @@ struct LineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/hLP3y6XlTm29nmHNrSl-hQ/zh-cn_image_0000002810526112.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=C34372775137644734737285AF37D4C6B9EA49CDA8229C5410D8E2B4C48046C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/qXaCV_IvR8C7SFv-GCf3CA/zh-cn_image_0000002812747280.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD2F2BB60F9BAE0552672078FA8E4F0AA5C2D4E195308F60BC6B7A8E1AAA283)
 
 ### 示例5（使用attributeModifier动态设置Line组件的属性）
 
@@ -389,5 +389,5 @@ struct LineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ScdzXSNCTdK4XQNgJW3Fhw/zh-cn_image_0000002838486045.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E3DA453213235230E663E950C6EA180D5321DC8E6912B6322E087A11BC79CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/_eS5dzBBSWem8Y33Po4LRg/zh-cn_image_0000002840747123.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE89A600022A4C4039567A1713E71B775AC35BC3E0D951B344E59DEC7FFEAA46)
 

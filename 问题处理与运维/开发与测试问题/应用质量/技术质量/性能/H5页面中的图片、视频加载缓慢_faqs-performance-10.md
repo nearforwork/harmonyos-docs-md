@@ -10,7 +10,7 @@
 * [图片资源加载优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-texture-compression-improve-performance)：在应用开发中，当图片资源数量或大小超过特定阈值时，由于图片资源的格式需要通过CPU解压缩为纹理格式才能直接被GPU读取，将增加CPU的处理时间，导致图片加载延迟，此时应采用图片资源加载优化方案优化图片资源的处理。
 * ArkUI Inspector：DevEco Studio提供的[布局分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkui-inspector)工具，开发者可以借助它预览真机或模拟器中的UI效果，快速定位布局层级问题，也可以观察组件属性、不同组件之间的关系等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UfZ9HJ0fRvSi3TCatMT9BQ/zh-cn_image_0000002628395078.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DABBF1A96067E04662DA6EB8FC074CFD14DC5BEF9263BD60C53BD6D70F739D "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/UfZ9HJ0fRvSi3TCatMT9BQ/zh-cn_image_0000002628395078.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD885D0109140F4F0A997843236CBDE570302C517FE1C978AF890EA98C4FB90 "单击放大")
 
 
 * [ArkWeb分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-arkweb)：DevEco Profiler提供的ArkWeb加载和丢帧等问题分析模板，可以结合ArkWeb执行流程的关键Trace点来定位问题发生的阶段。如果问题发生在渲染阶段，可以结合H:RosenWeb数据，线程运行状态以及帧渲染流程打点数据，进一步分析丢帧问题。
@@ -35,7 +35,7 @@
 
 * Web页资源加载全流程： 不同于HarmonyOS ArkUI页面，Web页面的所有信息均是通过URL链接获取，在本地解析成DOM结构后渲染为适配当前设备屏幕比例、可操控的页面。全流程分为三大部分：浏览器控制流程，资源下载流程，渲染送显流程。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s7yAUWuxSVWbkhjgE5EjcA/zh-cn_image_0000002658914299.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB0054A2D5B14E089ED6252D2FEC74C2D71E8A994925ED151AD203C38FE899B4 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s7yAUWuxSVWbkhjgE5EjcA/zh-cn_image_0000002658914299.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=68AFB468D6F361DCB570CECE6C2CC22E3BDA77B68E86611AD464132E2D28F479 "单击放大")
   * 浏览器控制流程主要负责处理用户输入、创建Web组件、管控资源下载流程和渲染送显流程：
     1. 接收并处理用户输入： 接收用户点击跳转Web页的指令，根据相应的触摸事件逻辑或指定跳转命令，获得目的URL地址、渲染坐标等信息，初始化Web组件。
 
@@ -47,7 +47,7 @@
 
   * 资源下载流程：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/qqYnBVHdSVC3byUgpmEmyQ/zh-cn_image_0000002658794353.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=48BC84C23C151BBE674EA268F9174D4298EE0ACBDC8BFB2F0AD6F1F1E68ED149 "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/qqYnBVHdSVC3byUgpmEmyQ/zh-cn_image_0000002658794353.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DE522E384C81B1CB06EEA338F54D420D75747A551DF822A994F2DAA77170A9 "单击放大")
     1. 启动请求，创建URLRequest： 网页加载管理器URLLoader将初始化一个含有当前网络参数的URLRequest，它将驱动一次完整的网络请求任务。
 
     2. 检查缓存项： URLRequest将从网络请求中拿到cookies并检查是否存在缓存项，如果不存在则会新建。
@@ -71,11 +71,11 @@
 
 ## 问题定位
 
-1. 使用Ark Inspector查看应用布局，该页面布局为Web页面。在右侧搜索框输入content确认该网页地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/LeMKjVwkTN-BS1nfwhJNnQ/zh-cn_image_0000002628554986.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B69B6AB831161432D5025CCD501CBF78E51CB63F9FC19891E502A822C371C6 "单击放大")
+1. 使用Ark Inspector查看应用布局，该页面布局为Web页面。在右侧搜索框输入content确认该网页地址。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/LeMKjVwkTN-BS1nfwhJNnQ/zh-cn_image_0000002628554986.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=0591B535418D725F971F13853A5D9E420C85DBC6E7345A87E0F4B25503DC2177 "单击放大")
 
    在浏览器中输入该网页地址，然后打开网络(Ctrl+U)，可以看到图片/视频资源地址为"https://xxx"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/TvVcuIivQmemGYTtlK8dmg/zh-cn_image_0000002628395092.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8872A2D7AEC79EEE056B3078A0BCF0264534888C43F27C365390E87CBF2E9FDE "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/TvVcuIivQmemGYTtlK8dmg/zh-cn_image_0000002628395092.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3770D4D192B3ADB0E5F57FE8D4DE81E12CB07FFE434904AC890D11C833448EFD "单击放大")
 2. 使用DevEco Studio Profiler的ArkWeb分析抓取该图片/视频资源加载过程的Trace，再根据加载流程中的Trace关键字表拆分该图片/视频资源加载过程，可找到其加载过程及耗时。 以图片举例，具体步骤如下所示（对应图中红点标识）：
 
    首先将Trace关键字表中的对应关键字放入搜索框，例如"发送请求"：H:HttpNetworkTransaction::DoSendRequestComplete| url=https://xxx （改为对应的图片URL）。
@@ -84,21 +84,21 @@
 
    最后放大该时间轴比例，直至可以清晰显示该线程的运行时长及其具体运行时间点。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pHPuOCSFQtm-q5tkWL2hCg/zh-cn_image_0000002658914313.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25B582B4D5341EAD832EC6EC5E1E3FD8EE2FEB08C718DC758A94FAB768A2398 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/pHPuOCSFQtm-q5tkWL2hCg/zh-cn_image_0000002658914313.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C775873B3E5F7EBCE2AAFDD21FA8740134DE2C2316468C29972CE721448E920 "单击放大")
 
    重复以上步骤，依次搜索"应用收到点击事件"、"发起请求"、"开始接收资源下载数据"、"资源下载完成"、"绘制"、"渲染完成"的Trace关键字，获知以下加载流程全景图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tWREw_htQm2piHYon6jjhQ/zh-cn_image_0000002658794361.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A5C69CFEB7566D7F739E16E6C745ADC5CC0BFCBF4C3F3D6D32B9C4E20FF834 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tWREw_htQm2piHYon6jjhQ/zh-cn_image_0000002658794361.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=117033C91F908B7D33544C6E7AB4EC572C67D5BAFC6087C97F61E2461C02EA85 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1PDiV0axSFuuB2LrzFsBNw/zh-cn_image_0000002628554996.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F2E499347D4EF66990F011125D3B2A47BFCC9A3FA5281E3EB91BCA4FBB8AEF "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/1PDiV0axSFuuB2LrzFsBNw/zh-cn_image_0000002628554996.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82D187CFE0B57629920278A8770CC3CDF646B23C6676DD7ABC81D8CE8A88E8B "单击放大")
 
    选中A点时间坐标，拖向B点的时间坐标，即可标记该时间段，并显示其时长。依次标记所需时间段，可知：总时长2s，应用收到点击事件到开始接收响应体耗时137ms，下载全程耗时1.5s，渲染流程单独耗时337ms。由此可知，总时长过长的主要原因是过长的下载耗时。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/XfOKopYxQZmoR12aqsrwMQ/zh-cn_image_0000002628395096.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C77928EDF9C4298A2D80BEAA250F47E4E2AFB7E708FA68B07339C4886A57198 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/XfOKopYxQZmoR12aqsrwMQ/zh-cn_image_0000002628395096.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=222AE69916F676945FD21CD6710430E3E7039EB514BBA0D7343BB8C0F1A1ACC3 "单击放大")
 
    复制URL到浏览器，可打开下载该图片资源，发现该图片大小为3.2M，明显超出该场景表现所需的图片资源大小，在未经充分加载优化的情况下会导致加载耗时过长。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/DABF2VQuTCCo_-NjyVcD6A/zh-cn_image_0000002658914315.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=66BC1BC05D85863EBFA761353B5B9A49BA6D61FBA88F27D17539F1CD0A269034 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/DABF2VQuTCCo_-NjyVcD6A/zh-cn_image_0000002658914315.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=406F79218F923D665451E35C9DB5C5975025E18F9197DA14033E5C7B640FCB1A "单击放大")
 
 ## 分析结论
 

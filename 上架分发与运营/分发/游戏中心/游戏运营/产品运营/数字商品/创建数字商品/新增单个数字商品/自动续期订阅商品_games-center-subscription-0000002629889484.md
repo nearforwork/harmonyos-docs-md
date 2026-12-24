@@ -9,9 +9,9 @@
 1. 登录HarmonyOS 开发者中心，选择"应用管理"。
 2. 在应用列表中点击需要新增订阅组的应用。
 3. 选择"运营"页签，在左侧导航栏选择"产品运营 > 商品管理"。
-4. 选择"订阅组列表"页签，点击"添加订阅组"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_AWPPNC7RiSaUmWJjgCO-w/zh-cn_image_0000002765323647.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E4F7E09C922984904A2E81901FF08CBD343E7E8A828A036DE062CD91B3956CB)
+4. 选择"订阅组列表"页签，点击"添加订阅组"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/TnD59-rEQPi86ZJcS6OSZA/zh-cn_image_0000002765323647.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=89DAF4FE28F0ABA4EC5A867DA71335F6D99237B553BBED14FCCDCAA06ACAAEA2)
 
-5. 在对话框中输入订阅组名称，完成后单击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/iaxhiNtATVSQPU6VQSmQEA/zh-cn_image_0000002444145861.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=A55A8DFFB6332B54DD47BE67FB60D533F84F85A6025519AC1729671750B61A1C)
+5. 在对话框中输入订阅组名称，完成后单击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/K3B3LJTrRXObO2iK1KI3yg/zh-cn_image_0000002444145861.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E44F545FF31708BF95652A236ADBA1DDDD7F076AA182DDE045EDB602FB271F)
 
 ## 管理订阅组内的订阅等级
 
@@ -21,9 +21,9 @@
 
 1. 点击"查看"进入订阅组。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/774pauYNS2Cku5qrTs5-xA/zh-cn_image_0000002735964078.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE89A5E11C79335C90CB0828C9F944E4B1C17EA4E5AFB3951A5B5486FF72378)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8YRSkOMHQSuypm-Pmyj2Og/zh-cn_image_0000002735964078.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E470B8031BD4EB2A95CF53EEF07C622447C0E604AACBF795ECF53F097425B5E0)
 
-2. 点击"设置等级"来编辑订阅等级顺序。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/dUw_ruVBR2mw0ronASddkg/zh-cn_image_0000002765323677.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97D6B1494435411E11EED7017AE351C1CCBC2E7CF28DC072D36BB92AF149E29)
+2. 点击"设置等级"来编辑订阅等级顺序。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/oqCALc3xTsGhqMkFU4L_AA/zh-cn_image_0000002765323677.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=63507E63C8A929ED3CC4BF76A2C5031687C6E54964B3888B15061CBAE12062B2)
 
 3. 按住订阅等级顺序列表中对应订阅商品名称左侧的排序控件进行上下拖拽，调整顺序等级。拖动覆盖其上方或下方的订阅商品时松开，则该订阅商品的等级顺序与其覆盖的订阅商品一致；同一等级顺序的订阅商品拖动覆盖彼此时不会调整等级顺序。编辑完成后点击保存。
 
@@ -66,7 +66,7 @@
    * 商品销售范围：决定商品可供用户购买的国家/地区，销售范围至少选择1个销售国家/地区。
    * 新国家或地区：鸿蒙应用市场会对未来新增的国家或地区自动提供您的商品，届时以您设置的全球商品定价为准，您可以选择是否在新国家或地区销售。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/oWC4yyr0SsSR-7ijdFpbiA/zh-cn_image_0000002735804240.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C42F3075E4D57436920A8B090F485FAF0FFB3AC4BDCDA35111ADFF15D8DCFE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/qwCdtBrvRoykr-UUoVQnlA/zh-cn_image_0000002735804240.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=723B123C833CE9B6DD96C42547D87CC92B1670E100D1C26551BD8279A20C724A)
    > 说明
    >
    > 当前鸿蒙应用数字商品服务的销售范围仅支持中国大陆，如后续新增国家或地区时，您希望商品自动支持在新国家或地区销售，请保持勾选"新国家或地区"选项。
@@ -80,7 +80,7 @@
    > * 华为汇率每日刷新，但是不会更改您已经保存的商品价格，如果您需要刷新商品价格，可以手动根据当前最新汇率刷新。
    > * 税率只与不同国家/地区相关，如果某国家/地区没有税率，则表示税率为0，不含税价即等同于含税价，页面展示为横线"-"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CR_QX2CVRKiFjsFkQnIOqw/zh-cn_image_0000002410670690.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2470BB01FCB05D07C2650C1329BBADF19EDC78099DB6390ED610CA552813EA6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/-78l0ot4TuSUtiVJeZVCKg/zh-cn_image_0000002410670690.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDE2F4A8A6002EED8C9727C388D87D2884EE14231D8C9DB0DD59412C665BF43)
 
    相关参数如下表所示：
 
@@ -93,7 +93,7 @@
    特殊币种要求国家/地区详见[商品管理国家/地区、语言、币种表](https://developer.huawei.com/consumer/cn/doc/app/games-center-countries-overview-0000002629889502#ZH-CN_TOPIC_0000002629889502)。
 8. 添加审核信息 审核信息包括应用内截图、应用内路径与备注信息，有助于审核人员审核数字商品。此信息仅用于审核，不会在 AppGallery 中显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BsjviSoHQMyAHBkkxq1Yow/zh-cn_image_0000002500451433.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B2D46E977E7F01DCFA42BCFA10C65DD9AF7DF0C0C1AB554B7D6CF35D46DA0A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/m7MXz5I1Q-GU9y-rmAyntg/zh-cn_image_0000002500451433.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E65C0E21EFD085C1B16A354C30D6A51A8951A3AFA7757995661E6F88F3E5B17)
 
    |**参数**|**说明**|
    |:-----|:---------------------------------------------------------------------------|

@@ -72,11 +72,11 @@ struct ZIndexExample {
 
 Stack容器内子组件不设置zIndex时，默认按照声明顺序显示，后声明的组件会覆盖在先声明的组件上方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/V9ZYksgnTZaX4gQ_S0oItA/zh-cn_image_0000002838485485.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=C609B20B031D362C48F864E2D8204C0BBB8FD82D6D2536E021BAEE78D3DB5F2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/PhM_rcC-R3ynyK1uchEEUQ/zh-cn_image_0000002840746551.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=9612860212C49560521ED188BDF75730AE64C0BC864D9D3B9459CB2C47BC4B5E)
 
 Stack容器子组件设置zIndex后的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Tmc4_rCfQCaYZtp8qiT8mw/zh-cn_image_0000002810365558.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8AD4389439FB9201ED57B64C39F0746DDD37DCC66BCE89843AA580FCC49814E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/3a8lA9OZRfi7byn6Q5N6Tg/zh-cn_image_0000002840626561.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3BF94F4C7F7302594703658E27A6B5BE78DC2069BDE0469FE7204AA5A1DAA6)
 
 ### 示例2（动态修改zIndex属性）
 
@@ -115,15 +115,15 @@ struct ZIndexExample {
 
 不点击Button修改zIndex值的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ar50uS8MQRuoYxDdUoOQWA/zh-cn_image_0000002838525457.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9C009501585DF3C5A49857043D2C9F03833D4F985926B5E6B117C32F1C526C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FAr-rdTuR8ORzXa03-jkgA/zh-cn_image_0000002812586706.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B347180E498B4F83868A96A5593C3926741D0C149E5276D7A98168067C5D89A7)
 
 点击Button动态修改zIndex，使Text1和Text2的zIndex相等，因为在点击Button前的层级顺序上根据zIndex进行稳定排序，层级顺序不发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/WHTBFKK5QICHB7dwr6Ga-w/zh-cn_image_0000002810525554.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DEA2935548780D9828906B1D9EA64E8C67EC6E9983A9BD7361002736357FC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/li8p0dBGSJqOpuXQjkiBfQ/zh-cn_image_0000002812746712.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EBA8395553606B00BD7BE458C7B8D1FF813599C3509402646BD923B3BEBE35A)
 
 点击Button动态修改zIndex，使Text2的zIndex大于Text1，层级顺序发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SOLZHMpQQ7eXEeYtHHJ74Q/zh-cn_image_0000002838485487.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6D05F91D491B53DFF82F83200D918C4858F7C69F63779D9859904EB1AFDC3DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/8_70ZgT2QB2vTrHDy386kA/zh-cn_image_0000002840746553.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF1E04B1131F7BD940545B0080893F6906CAE38587561439962B1F6CF17CF27)
 
 ### 示例3（设置不同容器内组件的zIndex属性）
 
@@ -161,5 +161,5 @@ struct ZIndexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/av0_yIbnReKpuLP4Zqa0SA/zh-cn_image_0000002810365560.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA743F7A9AEC46F0994171DCE9C9DF78FD8CCE203E0B87060599F7D426FDFBA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vWI_fvTnSaemnJ4k2pPBqw/zh-cn_image_0000002840626563.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=792180395F8F32847C7350C12F3A8038EB0200F3DC66B6631A10B4165779A30C)
 

@@ -179,7 +179,7 @@ export struct CustomDialogComponentWithTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/_2sw8rUnT_GQq7A_Ehjpgg/zh-cn_image_0000002838523513.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=322F925DE982AD62EF213D1B0BDE96DF93B4DE9FBB9C21058B99D4F724862582)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/1vCeBEO0RzKhm08p_Sv22Q/zh-cn_image_0000002812584762.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8886C5D9FF08345AFCFE25115A91285CDEE585A33FA38EB2D415185B6540C6E)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -236,12 +236,12 @@ export struct CustomDialogWithKeyboardAvoidDistance {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/b48V0tTQRyuqAa5qQ_jbTA/zh-cn_image_0000002810523610.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FECB09E1731A2CF3211273799784B0C4F2E919F35465A8F9B4DBCCED8AF2929)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/a-6sOn1GSBGPRv3lbdlYVg/zh-cn_image_0000002812744764.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E150654088F37058383340523B341DACB684F52D3966A8B9D46AA8B10F0D82)
 
 ## 完整示例
 
 ```TypeScript
-// PromptActionClassNew.ets
+// PromptActionClassNew.ts
 import { BusinessError } from '@kit.BasicServicesKit';
 import { ComponentContent, promptAction, UIContext } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -388,5 +388,5 @@ export struct OpenDialogAndUpdate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/APybaWm_TY6UGU-aUCqLaw/zh-cn_image_0000002838483543.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=50DCA43B8BF5A9E2797E9B71FDF96CD705C9FCB522BD609E5BF8E277690FACC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5PHiaLW-SH6csK63mwIuIg/zh-cn_image_0000002840744609.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB927D60DD4B1091730DF1F285F71B532B8E45EA0CF770B2B85E357C080EB6E2)
 

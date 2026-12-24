@@ -40,19 +40,19 @@
 
 以打开某新闻类应用的新闻信息过程中，显示加载时间长问题为例，定位过程如下：
 
-1. 点击页面内容开始加载新页面后，长时间显示加载页，使用ArkUI Inspector工具抓取加载过程的布局，发现加载页是一个Loading组件。当该加载页消失后会显示出应用新闻详情页，因此该加载流程的起始点为手指离开屏幕、加载页显示，结束点为加载页消失。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/crMg3sPVR822N2Ecmo8Y_A/zh-cn_image_0000002658794341.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=3982DAE18F016F6320C3ABE647A43A71269CFF97B908AF151EA5EE283C94636B "点击放大")
+1. 点击页面内容开始加载新页面后，长时间显示加载页，使用ArkUI Inspector工具抓取加载过程的布局，发现加载页是一个Loading组件。当该加载页消失后会显示出应用新闻详情页，因此该加载流程的起始点为手指离开屏幕、加载页显示，结束点为加载页消失。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/crMg3sPVR822N2Ecmo8Y_A/zh-cn_image_0000002658794341.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F93FDC1C3EE4F747982221E2C928B3CD9AD751DE1FE097C5FC5F4B8076B29C8 "点击放大")
 
 2. 在Trace中搜索加载页创建、销毁或完成加载的Trace关键字来确定问题分析的范围。 首先搜索创建Loading组件的Trace关键字H:CustomNode:BuildItem[Loading]，可看到应用在收到手指离开屏幕的事件中加载了DetailPage详情页面，之后创建了Loading组件显示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tpoyxVc8RcKaBgxEeCPw5g/zh-cn_image_0000002628554974.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2473E508DCEB497A07323DFD180C9B6EF42D090574E70C2C4FAC1E8A490A4E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tpoyxVc8RcKaBgxEeCPw5g/zh-cn_image_0000002628554974.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D773238307AEF7DD79C2E1A9BDC0BCCF8F3F62342CCDF1679B70E0E4A64B099 "点击放大")
 
    然后搜索销毁Loading组件的Trace关键字H:CustomNodeBase:Destroy[Loading]，最终划定的分析范围如下图所示。可看到应用在加载详情页面时，会触发页面跳转动画，然后发起http请求从云侧获取详情页的相关数据，最后将详情页面内容刷新显示出来，移除加载页，整体耗时1.0s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/emHa0IkoRsC0Zb871J5Qcg/zh-cn_image_0000002628395076.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=24200C80267B128CE135A2CE445A6BC6C7128D2B1A8A26CAF93FCA5EE11CF15F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/emHa0IkoRsC0Zb871J5Qcg/zh-cn_image_0000002628395076.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E35D92DA7B5B04DB4B49C477D9E4C42A6F73BDB5C8451DF15DE1F8EFB327376 "点击放大")
 
    或者搜索Loading组件完成加载的Trace关键字H:ViewPU.viewPropertyHasChanged Loading loadingComplete 1。划定的分析范围如下图所示。可看到应用在创建组件后会发起http请求从云侧获取详情页的相关数据，请求完成后loadingComplete状态值改变为1，整体耗时16.3s。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SDCHDwByQW2nNMiag7MBSA/zh-cn_image_0000002658914297.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=499363DF159CA7A03B6B3E8DA44F42437B2C8C9061D257D0880D4C1A9A5CC048 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SDCHDwByQW2nNMiag7MBSA/zh-cn_image_0000002658914297.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6448CB943593EEAED46B135026E655101F406F023392E5E6463E0F8B715270E6 "点击放大")
 3. 从上述分析中，可看到页面加载完成耗时主要集中在http请求以及页面内容刷新。
    * http请求：在日志中搜索应用包名/NETSTACK关键字去分析http请求耗时，可看到耗时部分主要集中在服务器响应处理部分，服务器处理请求、数据传输耗时较多导致。
 
@@ -60,11 +60,11 @@
      07-08 20:44:39.812   34907-35118   C015B0/应用包名/NETSTACK  应用包名    I     [Http_exec.cpp:418] taskid=-2147483634, size:183, dns:0.170, connect:0.000, tls:0.000, firstSend:0.533, firstRecv:315.032, total:702.878, redirect:0.000, errCode:0, RespCode:200, HttpVer:3, method:GET, osErr:0
      ```
 
-   * 页面内容刷新：通过查看该部分Trace关键字得知耗时集中在页面测量，主要在创建和测量ImageItem组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/MjHhwbLBSZC0ErKNlxFyVQ/zh-cn_image_0000002658794343.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=1213CFED6E3799CD27595E82AB16FD883CDFF7356C48C4A057CBB4D98BC0DEBD "点击放大")
+   * 页面内容刷新：通过查看该部分Trace关键字得知耗时集中在页面测量，主要在创建和测量ImageItem组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/MjHhwbLBSZC0ErKNlxFyVQ/zh-cn_image_0000002658794343.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE2D51092E5AA8C9623167D9D0C67F81725C1CD4436C4154D5C2DCD57935C10 "点击放大")
 
      通过ArkUI Inspector查看发现是推荐阅读列表，数了下该列表一共有80个ImageItem。ImageItem是应用的自定义组件，用于显示一则新闻的概要信息，该组件个数较多导致应用页面测量确认组件宽高耗时较多。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/LoDJQ6UzQE-xri9XlgiPDw/zh-cn_image_0000002628554976.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=021C31B4DDDD5CE97B4A2F310020C7E72D4EDCECB426A14B4C75CAF2974BDF67 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/LoDJQ6UzQE-xri9XlgiPDw/zh-cn_image_0000002628554976.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD694AA253C07F3A0B3EC46F2AB2910726EE16E87B1900991C6B8E3F08AE47F4 "点击放大")
 
 ## 分析结论
 

@@ -6,7 +6,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4BqVaiSKQJCJgMB_U_gAHw/zh-cn_image_0000002810524742.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA819170D15F8DD7F84BAB3E0CC8C68033CC1E7A995CAFE62F310EAB79F47BFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/eBWR_0MIRaGf7EBefCuVAg/zh-cn_image_0000002812745894.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D2F74A6448FD76007369596A6608E88D01B6E4E2549F6ED0F1F93432E414C49)
 
 1. 用户使用元服务卡片加桌功能。
 

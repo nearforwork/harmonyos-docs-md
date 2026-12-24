@@ -6,7 +6,7 @@ TextInput组件支持输入任意文字内容，某些场景下，为了提升�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/oXYXtok6QduBvHBjz8Whvg/zh-cn_image_0000002659060257.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=70AE4C7F3F2F0A41C551A27883D184DC565467853D68F23C37AA9C78E9060C60 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/oXYXtok6QduBvHBjz8Whvg/zh-cn_image_0000002659060257.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=5083224B0EFB404FA3A9A81FE4EA6711452F473AD4A20B0D8FEB87911C2DC8DD "点击放大")
 
 ## 背景知识
 

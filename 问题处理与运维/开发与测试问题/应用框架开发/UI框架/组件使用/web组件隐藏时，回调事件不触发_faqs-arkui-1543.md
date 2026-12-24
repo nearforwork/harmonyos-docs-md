@@ -22,7 +22,7 @@ Web({})
 
 通过ArkUI Inspector工具，可以看到出问题的组件并没有被渲染出来。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/v-YuNiphTreCoTuTJfOBcA/zh-cn_image_0000002658968439.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F7923D7CCD732E22901B067B44204350C636D04D5554A71FE98903BA80AC11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/v-YuNiphTreCoTuTJfOBcA/zh-cn_image_0000002658968439.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=558C0F238DCBDA3CB219139788B657D4460186245FECED74E60FB6B3DFEDFFB1 "点击放大")
 
 ## 分析结论
 

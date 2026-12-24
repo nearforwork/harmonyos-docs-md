@@ -378,7 +378,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/5Pty1hCmT-q9Yhm0_jLHlQ/zh-cn_image_0000002838486987.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE11B71D7592E0D4A0EB805F87908F484D6D0C56912E20B48D0E19B1E24BE442)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/gj4GInBbQBWX1QQAmp_naA/zh-cn_image_0000002840748065.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=56EB82D3AF41F88961B74CFE1EB43EA99ECCB35103F7FB38C04D4FECD619243D)
 
 * 1 实况卡片辅助区类型，对应type字段：
   * 当辅助区类型为1时，辅助区显示普通文本，使用API字段text传入文本内容。
@@ -399,7 +399,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/XM45UgSUQk-dU1w2Flxa8w/zh-cn_image_0000002810367060.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=20BF066F818EDDFA11AE552F860718B02C124D97690EFA439F2BA3A0EBD4EEA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/4MqjdD7bR0C6WbgZ4HFKJg/zh-cn_image_0000002840628079.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66BAA05EB1A768BD4C7B1E0844D9AE249D7EF79FC5F028D2EC1357BF7424535)
 
 * 1 左侧队伍名称，对应host中的[name](#team)字段。
 * 2 左侧队伍图标，对应host中的[icon](#team)和[iconUrl](#team)字段。
@@ -454,10 +454,10 @@
 
 |图示|说明|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/sLQ8vJ_iRSuoqssi1eoBPA/zh-cn_image_0000002838526959.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB4217623710B8A2FABC4AA444C77DB5F29CE70A763725EFE7EB830CF377E6C5)|定义实况胶囊基本属性的基类： · 1 胶囊布局类型，对应type字段。 · 2 实况胶囊的图标，对应icon和iconUrl字段。 · 3 实况胶囊的尾部图标，对应tailIcon和tailIconUrl字段。 · 4 实况胶囊副文本是否展示，对应isContentDisplayed字段。 · 5 实况胶囊尾部图标是否展示，对应isTailIconDisplayed字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/09G8EqbiQECPtryJ6nfQ_Q/zh-cn_image_0000002810527056.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC78FEF957E085507C5DA1D40B84BE0598EEA8F9A715822C0B27204074C80FE)|type为1时展示该内容： · 1 胶囊状态主文本，对应title字段。 · 2 胶囊内容，对应content字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9BoXFTTgSgGB2CXdqZ0k8A/zh-cn_image_0000002838486989.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=8461F98A1CEA6E1838A2047EC556E61F6CC0C5349C700649ED7B8F2C31CC31CB)|type为2时展示该内容： · 1 胶囊内容，对应content字段。 · 2 胶囊计时器初始值，对应capsuleTimer中的[time](#capsuletimer)字段。 · 3 是否倒计时显示计时器，对应capsuleTimer中的[countDown](#capsuletimer)字段。 · 4 胶囊计时器是否暂停，对应capsuleTimer中的[pause](#capsuletimer)字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Vo_1Ih2OSNqUvN8CikvFeQ/zh-cn_image_0000002810367062.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=62ED48F8D21305EDA8EB5658291D88AD6F67968ED23B4D59DBF43F0455CDF524)|type为3时展示该内容： · 1 进度最大值，对应progress中的[max](#progress)字段。 · 2 进度当前值，对应progress中的[progress](#progress)字段。 · 3 进度显示类型，对应progress中的[indeterminate](#progress)字段。 · 4 胶囊内容，对应content字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/rKA4uMNRQ4qOj891PjVmqg/zh-cn_image_0000002812588220.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC4575BD868CFE52C4C05B8314DB514E477AE3C42EEB59A594B6640106CBC5BA)|定义实况胶囊基本属性的基类： · 1 胶囊布局类型，对应type字段。 · 2 实况胶囊的图标，对应icon和iconUrl字段。 · 3 实况胶囊的尾部图标，对应tailIcon和tailIconUrl字段。 · 4 实况胶囊副文本是否展示，对应isContentDisplayed字段。 · 5 实况胶囊尾部图标是否展示，对应isTailIconDisplayed字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/cKkg_w4hQ6uhx-5HITRWmQ/zh-cn_image_0000002812748224.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A0BBB488FD265E48D8CCA66B7E453D647AFA2B450CEA892FE523B9212EC907)|type为1时展示该内容： · 1 胶囊状态主文本，对应title字段。 · 2 胶囊内容，对应content字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Ic0U0KXnTOC49DvZLkir0Q/zh-cn_image_0000002840748067.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F0330E05BB8243C2B037FE11F9E96D53AF8D1054C347C1E950399C1EAE2CF4)|type为2时展示该内容： · 1 胶囊内容，对应content字段。 · 2 胶囊计时器初始值，对应capsuleTimer中的[time](#capsuletimer)字段。 · 3 是否倒计时显示计时器，对应capsuleTimer中的[countDown](#capsuletimer)字段。 · 4 胶囊计时器是否暂停，对应capsuleTimer中的[pause](#capsuletimer)字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/heGVFGs_SdqQbroHEiXMmA/zh-cn_image_0000002840628081.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=31DF71B638C4FBC3A584009A8990E72DCD3A6EBAF33F8D5D37D8B595B2F0EC09)|type为3时展示该内容： · 1 进度最大值，对应progress中的[max](#progress)字段。 · 2 进度当前值，对应progress中的[progress](#progress)字段。 · 3 进度显示类型，对应progress中的[indeterminate](#progress)字段。 · 4 胶囊内容，对应content字段。|
 
 |参数|是否必选|参数类型|描述|
 |:------------------|:---|:-----------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -490,7 +490,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zaAxYyRmQEqPwmd6ndPJ4g/zh-cn_image_0000002838526961.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BDF98FD58B34C932FE7DA640F7569C89FFE64EC211C306233D12B63A45763B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/XXbV2qpbTdif61TGr_tP3w/zh-cn_image_0000002812588222.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0760550839F42BE78353CDBCFEC8B429E311D05E524AC9C8354C2C3310CF499)
 
 * 1 辅助标记文本，对应firstLine字段。
 * 2 强调文本内容，对应secondLine字段。
@@ -507,7 +507,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/jE2dVgXtTqKMNDuK8e02Ow/zh-cn_image_0000002810527058.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B79419D7D069BF4F01C9DC59B58BC0DA7AC71DF744B882023511240F2FB992)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0jsZBLrVSwCO_lsVoMkFVA/zh-cn_image_0000002812748226.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B568685F32F6451C1CA83CE69BE1553A14D1E799433A96943659C2B0AB6F382)
 
 * 1 左侧首行文本，对应firstLine字段。
 * 2 左侧次行文本内容，对应secondLine字段。
@@ -524,7 +524,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4bTTwhZFTS6eAW8hOONSAA/zh-cn_image_0000002838486991.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F3FD6F467603D9C0F022405A4AFECAB5C9A29124AAE9DFEF4EAB12CC1351AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/XXkPuF7JTPegKXrz61vOGQ/zh-cn_image_0000002840748069.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=338EF2F0FB74DD623B571B49A73E50A700F845F89353AAFFBA02100E71D15F3D)
 
 * 3 右侧首行文本，对应firstLine字段。
 * 4 右侧次行文本内容，对应secondLine字段。
@@ -546,7 +546,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/gym14ascTdO2kcwBLEyW3Q/zh-cn_image_0000002810367064.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=368FC5EFDC988C3320C01470B66AA22BCAF6F21C36A0709DADE2E0AC64C1713E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/A7QnuA1yQI-qqDA6laQyCA/zh-cn_image_0000002840628083.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=981B14E5A04D02B616AFA857888D0396F29114A766EFBCFEB9BFC9CEA0EF6073)
 
 * 1 进度百分比，对应progress字段。
 * 2 进度指示器左侧的进度点及节点图标的颜色，对应color字段。
@@ -578,7 +578,7 @@
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Gng9xBDHTam2uGxJaW50PA/zh-cn_image_0000002838526963.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65AABA494F98CF59B5DC3A3A0F91FF580D7A74AD77926ED1A9E47BEDA53CF82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/N9hojS3CT12unnAF7b7aFw/zh-cn_image_0000002812588224.png?HW-CC-KV=V1&HW-CC-Date=20261221T083138Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FB482BFE7EED9999F9850AB1ABEA817D46181A7E18AE1883B9F9AF64B8B01F)
 
 * 1 自定义的外屏通知标题，对应title字段。
 * 2 自定义的外屏通知内容，对应body字段。

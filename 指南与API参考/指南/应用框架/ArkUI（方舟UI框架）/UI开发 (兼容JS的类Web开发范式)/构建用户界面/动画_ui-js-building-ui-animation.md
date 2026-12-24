@@ -59,7 +59,7 @@
 
 **图1** 静态动画效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/eU2y-i-nRNKKj7rtt4tWlA/zh-cn_image_0000002810363858.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D07F80418BCE23BC71BD01B203831DE68210A67E9E37DF9545562BEB0337C3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IK--l2-ST3WcMCa7ZAvrGQ/zh-cn_image_0000002840624855.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=01FB3FC7DC74E904FA71B5942673AFA416427489710D0C18751CFB6D2D26520C)
 
 ## 连续动画
 
@@ -157,5 +157,5 @@ export default {
 
 **图2** 连续动画效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bo6reaWSRYqsv446kVKh1g/zh-cn_image_0000002838523755.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=356DDD2C3FD1E356D8030733A5485922D488FFE949F87D7BA2EC4CD023B01E9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/47oURwm8T0-OepwBvnIetw/zh-cn_image_0000002812585002.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D52720DF184EF65844A5081C7FCAB90DE17FB0B461043FFCF8159DB15E44B5C)
 

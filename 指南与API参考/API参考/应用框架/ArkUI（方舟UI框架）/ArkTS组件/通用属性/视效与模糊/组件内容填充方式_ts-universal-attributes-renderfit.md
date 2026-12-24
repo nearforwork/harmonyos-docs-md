@@ -122,5 +122,5 @@ struct RenderFitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ljtl1kJIQuq7wXcVCtMPiQ/zh-cn_image_0000002838525499.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=F695BD22E6CAC0CE2A2461F0199E16CE2F88D5913D8E6220E479CD5C3EC4F899)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/IF_NDJESTQ646pzy4yue9w/zh-cn_image_0000002812586750.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C9F3E5356CAEDD6CD61E07E17C73EFA78B6752748BAD5538420188DB6DE1E48)
 

@@ -64,7 +64,7 @@
 
 2. KeyboardController.ets文件。KeyboardController中除创建输入法窗口，设置输入法事件监听，实现文本插入、删除之外，还可以使用Panel对象的[getSystemPanelCurrentInsets](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputmethodengine#getsystempanelcurrentinsets21)获取输入法键盘与系统面板的偏移区域，输入法系统面板在不同设备上存在差异，当设备有系统面板时，输入法软键盘相对系统面板的偏移区域如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Hs2G4o86T9euMSYE-DJFOQ/zh-cn_image_0000002838524049.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F8351D2A83330DBD4F656FD876F5E9A8F86AD4E0804F2C8BD47E0BEE5AB5283)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/E-C6TFI-Qg2xhn9I68QGjA/zh-cn_image_0000002812585296.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03D551248B68B28721A89EBE471D043474A724DCD6F798414749D605A37BDB8)
 
    ```TypeScript
    // 定义输入法的两个子类型
@@ -954,5 +954,5 @@
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-yN_0YBiS-2jhzFkw0Wq9Q/zh-cn_image_0000002810524148.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF9A8936DB940BD8F9424139C7C0ED3557202DE0844E8746B375CF4E49C1A4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/u2GAEdWGTty5mYlBl7iV4w/zh-cn_image_0000002812745298.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C0ACE20499E7924C8C5E0D7D188EE9DE7DE727609A1168EFC33066D4A3BE0E)
 

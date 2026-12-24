@@ -20,19 +20,19 @@
 
 在Profiler数据分析过程中，如果DevEco Studio卡顿或停止响应，并显示"Low Memory"告警，说明内存不足。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/CPY8egBWRc-k_riasumRmA/zh-cn_image_0000002800175559.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F6AC2E2EB58E387CE0A038D788218D9776A362FC1EB0E75C4EBA88B927057D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/CPY8egBWRc-k_riasumRmA/zh-cn_image_0000002800175559.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A13EB1880284A71259DDAD6C146B5F7B7C2C4298DF01305E1E9603CE980A633)
 
 问题现象二
 
 在Profiler数据分析过程中，Profiler功能无法正常使用，并显示"The IDE is running low on memory"告警。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wA6KlZt_Tx2OPNHfREE3Ng/zh-cn_image_0000002800295483.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=679FE8980F89232209EDF3601209FCA94FBD9F8A169A0CE143B3ED2A59AD1F2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wA6KlZt_Tx2OPNHfREE3Ng/zh-cn_image_0000002800295483.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=6915D95A3DBA283AA1902CFCCFB69E8750498E5000A9DBFCF88B2A142C657140)
 
 解决措施
 
 可在DevEco Studio的配置文件中手动修改虚拟机可使用的最大内存。
 
-1. 在DevEco Studio工具栏中依次选择"Help > Edit Custom VM Options..."，打开配置文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/qFNPtEtnS5KCQyl5bOFntw/zh-cn_image_0000002800295485.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1AC0D9F2D873571EBEEB5794F4E2C3A34EEE12AA896B87AF7729FCB59D1449)
+1. 在DevEco Studio工具栏中依次选择"Help > Edit Custom VM Options..."，打开配置文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/qFNPtEtnS5KCQyl5bOFntw/zh-cn_image_0000002800295485.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD58A67B90AA6B4740557788730FB0F97543BD1D8F36C474F8D6A66C7A8A8C5)
 
 2. 根据实际需求调整"-Xmx"参数后的值。如果配置文件中未包含"-Xmx"参数，请手动添加，例如：-Xmx2048m。2048m 表示虚拟机可使用的内存量，如需增加，可修改该数值。
 

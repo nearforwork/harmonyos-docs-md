@@ -20,7 +20,7 @@
 
 * [customScan.start](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanstart-1)：启动扫码相机流，使用Callback异步回调获取扫码结果、相机预览流（YUV-图像格式NV21基于4:2:0采样）。
 * [customScan.rescan](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/scan-customscan-api#customscanrescan)：触发一次重新扫码。如果扫描结果不是预期结果，可以调用此接口触发下一次扫描。本接口必须在启动相机流start接口后，stop接口之前使用，未启动相机流调用会抛出内部错误的异常。仅对start接口的Callback异步回调有效，Promise异步回调接口无效。
-* 自定义持续扫码时序图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/y4OOxGBjRem9dj1DE8nctQ/zh-cn_image_0000002658911829.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CCB8E320ACDE0533CC2A613612E2E3D7C9B35EDC89DA30050DA98A7E4BD92B "点击放大")
+* 自定义持续扫码时序图如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/y4OOxGBjRem9dj1DE8nctQ/zh-cn_image_0000002658911829.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F226624843B15965D419747844FDA51C68C13082A53DE47BEA04447D7A0E32 "点击放大")
 
 详情请参考：[自定义界面扫码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-customscan)。
 

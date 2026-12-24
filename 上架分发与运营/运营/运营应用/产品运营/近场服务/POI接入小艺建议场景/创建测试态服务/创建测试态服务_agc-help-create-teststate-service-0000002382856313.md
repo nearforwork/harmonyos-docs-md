@@ -9,13 +9,13 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 在左上角的应用列表中选择您的应用/元服务。
 3. 若应用类型是HarmonyOS应用，则在左侧菜单栏选择"推广运营 > 增长运营 > 近场服务 > 近场管理"；若应用类型是元服务，则选择"基础服务 > 近场服务 > 近场管理"。
-4. 在近场管理主界面，选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qaneUaF6RpGMk3I0LzKtBA/zh-cn_image_0000002754461883.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F304FBB6197E5A570AB2763324AEF98FE4D774F8E61FD0FD47E6ACE5103309)
+4. 在近场管理主界面，选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/qaneUaF6RpGMk3I0LzKtBA/zh-cn_image_0000002754461883.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E30113DCBE74B4B69AEA97C70B3E4F8860B80191A38C329E65674C8D2FFA7F)
 
 ## 配置服务基本信息
 
 进入"新建服务"页面，在"基本信息"区域配置服务基本信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/T6zk4S6sRmKp3c3PF3yAag/zh-cn_image_0000002718929786.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE246C52C4A70BB510A9C8021571EB12A4F96DACC387D88EA5386840F33A01A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/T6zk4S6sRmKp3c3PF3yAag/zh-cn_image_0000002718929786.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27BB3705D7D1330FABB3C40E37842F638299E94E8C7580E54B1377D0482A174)
 
 |配置项|说明||
 |:-----|:-|-|
@@ -41,7 +41,7 @@
 > * POI列表中仅展示状态为"已激活"且使用场景为"测试"的POI。
 > * 被其他已上线全网态近场服务使用的POI，不展示在POI待选列表中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/_JaR5nv8Qdyrp7m-etkppw/zh-cn_image_0000002748529611.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AEEFCF9AE33D06BC5631E98A564B1CD6CDEBD0216B1497F2F39481B4B62E4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/_JaR5nv8Qdyrp7m-etkppw/zh-cn_image_0000002748529611.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7245A6D3F0EDA02E02E29B3D46F50AA6D0F103814A1B6FC6508D60DF96B78D)
 
 ## 配置服务提醒内容和提醒时段
 
@@ -55,7 +55,7 @@
 
 当前支持2*2格式的图文版、双按钮版、单按钮版模板卡片和预置卡片。其中，预置卡片权限需单独申请，请参考[预置卡片权限](https://developer.huawei.com/consumer/cn/doc/app/agc-help-location-sense-apply-permission-0000002382902149#section562916152116)发送申请邮件。请根据您的实际使用场景选择合适的卡片类型。
 
-* 模板卡片-图文版（适合信息量少，有1个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/pcxR0BaDT16HYwR8rHVd0w/zh-cn_image_0000002718929790.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B7E89F8E30C5845C7565FF451AA9EBE4E25B2209411F75A60FE043673C8CDA)
+* 模板卡片-图文版（适合信息量少，有1个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/pcxR0BaDT16HYwR8rHVd0w/zh-cn_image_0000002718929790.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7CBB02163FB852BED2812984A2B2AD47F5EFCAB2472B35238AA5F2F34208B84)
 
   |配置项|说明|
   |:---|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -67,7 +67,7 @@
   |意图名称|下拉框选择您已在应用程序包中定义的意图名称。 **若您切换了应用程序包，需重新选择意图名称** **。**|
   |跳转参数|可选，[意图调用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-call-intents-0000002443081421)时定义的意图参数，通过该参数可跳转指定页面，不超过128个字符。 需要按key=value的键值对形式输入，多个键值对之间以"&"分隔，填写样例：parameterA=valueA&parameterB=valueB。 点击卡片任意区域将跳转指定页面。|
 
-* 模板卡片-双按钮版（适合有2个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Eu_ztOjkTXSQokIC1Dse6g/zh-cn_image_0000002748529601.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8598EAB3F88CA1738CA95CE4A550919D18151DB627AAA109AA088BAB04D8CCAE)
+* 模板卡片-双按钮版（适合有2个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Eu_ztOjkTXSQokIC1Dse6g/zh-cn_image_0000002748529601.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=545E69C93E81E9ABB4C1594BF5D1FC4C2CF771AB3C446FB7ECA2AFDEF5067FF7)
 
   |配置项|说明|
   |:------|:---------------------------------------------------------------------------------------------------------------------------------------------|
@@ -82,7 +82,7 @@
   |热区2跳转参数|意图调用时定义的意图参数，通过该参数可跳转指定页面。不超过128个字符。 需要按key=value的键值对形式输入，多个键值对之间以"&"分隔，填写样例：parameterA=valueA&parameterB=valueB。 点击热区2将跳转指定页面，热区外点击则跳转指定页面首页。|
   |意图名称|下拉框选择您已在应用程序包中定义的意图名称。 **若您切换了应用程序包，需重新选择意图名称** **。**|
 
-* 模板卡片-单按钮版（适合有1个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-VaG_kIaToO08ApBYgaBJg/zh-cn_image_0000002719089694.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F450D2E3D5B30BA88057132865F2EECF3B67B0AA76BA130FF24844FF91D5682)
+* 模板卡片-单按钮版（适合有1个跳转热区的卡片） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-VaG_kIaToO08ApBYgaBJg/zh-cn_image_0000002719089694.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A7A7819195DE8367429546556CBCE655BDAE174BD154000180D47D810EEAEF)
 
   |配置项|说明|
   |:-----|:--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -95,7 +95,7 @@
   |意图名称|下拉框选择您已在应用程序包中定义的意图名称。 **若您切换了应用程序包，需重新选择意图名称** **。**|
   |热区跳转参数|意图调用时定义的意图参数，通过该参数可跳转指定页面。不超过128个字符。 需要按key=value的键值对形式输入，多个键值对之间以"&"分隔，填写样例：parameterA=valueA&parameterB=valueB。 点击按钮将跳转指定页面，按钮外点击则跳转指定页面首页。|
 
-* 预置卡片 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/D3aRyzwyRxWlkPfEXKji_Q/zh-cn_image_0000002748609677.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=116C11E7266DC64E72088A694E02710490F769115397E47917DE47A26A87DFEC)
+* 预置卡片 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/D3aRyzwyRxWlkPfEXKji_Q/zh-cn_image_0000002748609677.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CBB7FAAF8AB6EA0A91500ED0B982851799DE4892E9079DB8A6170B303E62448)
 
   |配置项|说明|
   |:----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -108,19 +108,19 @@
 
 提醒内容配置过程中，可以在页面右侧预览卡片效果。
 
-* 模板卡片-图文版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/gV3Yc-8rRz-MRzdb01MUJw/zh-cn_image_0000002719089708.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F82A7B4CBDBA2D5F751D8FCC9E2B8FADBF319945841F6C043A5E7A9BC7506B)
+* 模板卡片-图文版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/gV3Yc-8rRz-MRzdb01MUJw/zh-cn_image_0000002719089708.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=00375D94BF8714E68B8F045BDF84CF73EAF52512F4F6E42D4667F863FBFF1703)
 
-* 模板卡片-双按钮版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/N8BUv51zTxSiKEaMuKiNLA/zh-cn_image_0000002719089702.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84E093BD3288C4BEFAABD955F9010B21F12D055C05AD9C03970CB13A37390DD)
+* 模板卡片-双按钮版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/N8BUv51zTxSiKEaMuKiNLA/zh-cn_image_0000002719089702.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4763D9FF9E4A6EA08850C361941F5283A2FBE7286D0DC56BAE16D91F0FCAC49)
 
-* 模板卡片-单按钮版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/M2wDMdr1Rq63KegD_7qW9w/zh-cn_image_0000002748529605.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E167BEB14425FE7CFD340B03ACB255E5A6E11181308BA843D5FE4820C74E63EB)
+* 模板卡片-单按钮版 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/M2wDMdr1Rq63KegD_7qW9w/zh-cn_image_0000002748529605.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=254BDCBEA105E12BDB66B970F2452357D4FADF6B775EB6FBB8670FB54C3ECE02)
 
-* 预置卡片 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xh970NnTSDiHQ2Tm3z0iKg/zh-cn_image_0000002748609683.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A7F274174C38C624700B881E354F209AE64EF1F6952B267DA5A76CB550567A)
+* 预置卡片 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xh970NnTSDiHQ2Tm3z0iKg/zh-cn_image_0000002748609683.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5C6961D6FD4968DD84EAA9EA19BDAF4736D757246C7FAEE2CC254B98C536B0)
 
 ### 时段设置
 
 默认选择"不启用"，全时段推送服务内容。如果您希望根据用户行为习惯，在指定的时间段内推送服务内容，可以选择"启用"前的单选框以开启定时推送功能。这样，在非指定时间段内，系统将不会向用户推送服务内容，从而避免打扰用户。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/E8pepu_xQJ6_Q8TkKtW9KQ/zh-cn_image_0000002748529615.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B3997C4B0CFEA9EE47B6FAD2EC48D1E1FB00B163303F5B33461037796712F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/E8pepu_xQJ6_Q8TkKtW9KQ/zh-cn_image_0000002748529615.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B7B08661AADCA0B1808ED5635D874AC10AE943B6EE9D5F8E46A174D043B686)
 
 |配置项|说明|
 |:--|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -133,7 +133,7 @@
 >
 > "开放范围"为"测试"的近场服务自更新时间起，若超过90天，将自动下线，且该服务关联的测试任务将被全部删除。
 
-1. 服务配置完成后，点击页面顶部的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/TxtvhqNFRGy3ELGmBC0QNA/zh-cn_image_0000002748609675.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D9C36F7221E191EE2AF90C11764B5C7ACFCA7D8D42A4AA48303A8D4642DFFB)
+1. 服务配置完成后，点击页面顶部的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/TxtvhqNFRGy3ELGmBC0QNA/zh-cn_image_0000002748609675.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A4BF6B3CFAF499042D7862BBF5C555C5993284E832E3ED9E5264173777C93A)
 
-2. 测试态服务不需要审核，服务状态为"已上线"，点击"前往测试"即可进入近场测试服务界面开始测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WeqN93ZvRTOhOHglrbIwxA/zh-cn_image_0000002748529609.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E1E792ED0DC2CBAC89DC96B97685F36FC49A889F16B5E98E7E50C7FE3039313)
+2. 测试态服务不需要审核，服务状态为"已上线"，点击"前往测试"即可进入近场测试服务界面开始测试。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WeqN93ZvRTOhOHglrbIwxA/zh-cn_image_0000002748529609.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1281176E32EA9CF1168ED7A8400C6B27CF90D6ED13B9B977D73C6E49183740A6)
 

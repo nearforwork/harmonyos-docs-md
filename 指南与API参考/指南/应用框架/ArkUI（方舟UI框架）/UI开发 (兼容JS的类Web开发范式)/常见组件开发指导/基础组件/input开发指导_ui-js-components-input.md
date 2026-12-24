@@ -27,7 +27,7 @@ input是交互式组件，用于接收用户数据。其类型可设置为日期
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/qCoBcBdaRtaGACHkQrejkA/zh-cn_image_0000002810363876.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8510D7435CED402D3F76397FBDEC121ECB6E2CCD96BDF2EAB8FB82C388BAA752)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/P_bstF4SQcCpcMvpvcq4Ew/zh-cn_image_0000002840624873.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=FACF3C1ED69853B31D9D0E2837D0C4C4971BFCABD63A513AD6ADE7EE65343FB0)
 
 ## 设置input类型
 
@@ -96,7 +96,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/-bu8WVxDRiKxikctvKrcwQ/zh-cn_image_0000002838523773.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E44DA3963F27D265D5039788FE4DEF8FD7CFF540893FDCDFF4F2581F626E063)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/dUBreiUITbOSdP-1MVLqVw/zh-cn_image_0000002812585020.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6656A6A04C0FCAB44340E8ABB95EF3147B3B76354A98E5FD5125B7EC7066F106)
 > 说明
 >
 > 仅当input类型为checkbox或radio时，当前组件选中的属性是checked才生效，默认值为false。
@@ -151,7 +151,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/cyecIf9ISkSsbjYHtq0Iag/zh-cn_image_0000002810523872.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=06B2103521D442F074196E3C527608829CDFE61251F829D66C830D31C65E737F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/OL5eMq1cRN-MCy6M4JbZVQ/zh-cn_image_0000002812745022.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF28794C6783549233D5479DF11BC88199BF42967BA099CF27243653B9CBA98)
 
 ## 设置输入提示
 
@@ -218,7 +218,7 @@ import promptAction from '@ohos.promptAction'
  }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/Zdn0qiv3QhuqkezgOSINCQ/zh-cn_image_0000002838483805.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B96A48BF8D56EA1FB56FE3570A17AB1FF5A7893738B989DDFBCDA5EA9952DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/-BmTRy4xT16xkL-umNgaRg/zh-cn_image_0000002840744867.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C175E4716C5F68FBA7DC4BF449C4DDEC668A046FF2CA22954C94089D5E1D4940)
 > 说明
 >
 > showError方法仅在input类型为text、email、date、time、number和password时生效。
@@ -299,5 +299,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/M9ZlI8KySneGxkiV51tbcw/zh-cn_image_0000002810363878.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=735CEB2E5275474ADB9C9E4E4D29C557C4DC1FD2A115F4B8669A18E83C854843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/mM01PaUnQtKbm2GhSGQbEw/zh-cn_image_0000002840624875.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36B813AAB6A200DD48917A5B72AB4B6CCA15D9C13D3E0682ABDFDF174C3670B)
 

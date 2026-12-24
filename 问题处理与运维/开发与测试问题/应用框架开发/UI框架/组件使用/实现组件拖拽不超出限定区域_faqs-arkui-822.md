@@ -67,7 +67,7 @@
 
   问题效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6fxqQh85RpqbFlhYBHVmvQ/zh-cn_image_0000002658917663.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=2712D9FDD4ADD275FA6260A5BE786279011F92866DCFBA31ED8A3C9DF1518BED "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6fxqQh85RpqbFlhYBHVmvQ/zh-cn_image_0000002658917663.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE4151817D38D68E66F4E3DB4447546FB65E535CF3D79FED5646272C356CC71 "点击放大")
 * **场景二** ：
 
   可拖拽组件的初始位置(Stack({ alignContent: Alignment.End }))不在屏幕左上角的场景时，如何限制组件拖拽范围？在代码中给Stack组件添加了拖动事件，设置了任意方向可拖动，当前发现组件会拖动到屏幕以外的区域，期望能够实现组件只在屏幕内拖动的效果。
@@ -123,7 +123,7 @@
 
   问题效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uM7bvwJKSESMddH1HEJjjQ/zh-cn_image_0000002628398436.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=B205A0384260AE2C9A2E216E1D8C05AC563492661A812B25E5E24180B8F2AFEF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/uM7bvwJKSESMddH1HEJjjQ/zh-cn_image_0000002628398436.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B82EB97C433CA046894402C59E1538E80D4D7A1CF96FB2AF97DFF6327BEA4D5 "点击放大")
 
 ## 背景知识
 
@@ -225,7 +225,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/V_I2KsDVQL24ByftnfPGTw/zh-cn_image_0000002658797719.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A3B8D7632E3B371CE0E3DC55A4CE2CC61BAACE9422DDDD8FCF5563C75DE6AD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/V_I2KsDVQL24ByftnfPGTw/zh-cn_image_0000002658797719.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59812AFEC6A544F7B276D7B8A0F9F28A7244EB93E00B680BD5109C46D136171 "点击放大")
 * **场景二** ：
 
   设置Stack({ alignContent: Alignment.End })后，布局为尾端纵向居中，此时，坐标(0，0)不在屏幕的左上角，而是在方块右上角向左平移100vp，向下平移(xx)vp的位置。此时，整个屏幕被划分成了四个区域，左上角为(x<0,y<0)，右上角为(x>0,y<0)，左下角为(x<0,y>0)，右下角为(x>0,y>0)。
@@ -312,5 +312,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/JwNlhPipStCQNCEMqz-Xig/zh-cn_image_0000002628558354.png?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B245FA5C7CF61A5A5D0EE70EA966B757304BFC6D5887479B2A03DE723243CB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/JwNlhPipStCQNCEMqz-Xig/zh-cn_image_0000002628558354.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED0C812BFD0DCDED3B96E5C35DC4C40E5A644C9EBC323D24BB6852BECFBCF85 "点击放大")
 

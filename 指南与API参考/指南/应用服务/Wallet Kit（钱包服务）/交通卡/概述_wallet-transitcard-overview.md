@@ -6,7 +6,7 @@ Wallet Kit中的交通卡服务向开发者App提供NFC交通卡的开通、卡�
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XZt1ceBqR0-hRFZv6Ub_yw/zh-cn_image_0000002838485133.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=C018402C77FA8F3326A9908F3BA78A49BA716CFB125E074816A1D5D2A174F242)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/gXGMUi4mTx27m988XqshnA/zh-cn_image_0000002840746197.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2310E4473364CC54F35EBAC03C6B461E17426064D6E22C41F05328613ECB5FC4)
 
 ### 角色分工
 

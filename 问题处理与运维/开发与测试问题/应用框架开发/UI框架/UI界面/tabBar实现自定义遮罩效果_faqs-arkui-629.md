@@ -4,7 +4,7 @@
 
 使用Tabs组件时，当tabBar内容过长，仅为Tabs添加backgroundColor背景颜色会导致用户体验较差。现要求为当前组件添加遮罩效果，提升用户使用体验。具体演示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EI4nCasiTnO8vutTLmTAsQ/zh-cn_image_0000002628394272.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6FAB5F6807B92A6E6E89D7DBCF483B7395270582D039451A8D0B800DC29256 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EI4nCasiTnO8vutTLmTAsQ/zh-cn_image_0000002628394272.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F8EF53DF2A045749C50784CDB517D17BAB457CBBAFE761502C427F4A373AD8 "点击放大")
 
 ## 背景知识
 

@@ -2,7 +2,7 @@
 
 SharedArrayBuffer内部包含一块Native内存，其JS对象壳被分配在虚拟机本地堆（LocalHeap）。支持跨并发实例间共享Native内存，但是对共享Native内存的访问及修改需要采用Atomics类，防止数据竞争。SharedArrayBuffer可用于多个并发实例间的状态或数据共享。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Fap9NPQZRmqZ4C3EzhhFFA/zh-cn_image_0000002838522919.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DCCB9AEB6DB6362DB74E327A23B3864D7E7A52642921D9315B80C90CFBAA6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/LBP3A2HZQeuHIpLkDCRSJg/zh-cn_image_0000002812584170.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C046DDD629822D2AC17C5EAF2D88A6294F5522D44620EC8A49E35774539C006)
 
 ## 使用示例
 

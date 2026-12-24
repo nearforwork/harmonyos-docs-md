@@ -25,7 +25,7 @@ marquee为跑马灯组件，用于展示一段单行滚动的文字。具体用�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/AFymplr6Qh6yrJbAht6lig/zh-cn_image_0000002838523795.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8788841F07806B2D1ABB3B3754EA4C14F9854A0987193593D422B525712F1B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/hRNouUchRoKimgHvRck2rQ/zh-cn_image_0000002812585042.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B34B46F88257DFD3D2E162CD0AAC45C78692A7510258FEA3B6AE364F9F520C)
 
 ## 设置属性和样式
 
@@ -62,7 +62,7 @@ marquee通过color和font-weight属性设置跑马灯中文本的颜色和字体
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/gN7KGriKRTWV7ahXmuvi9Q/zh-cn_image_0000002810523894.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA6D53FBFCD71963D037A0FAF284A6C207B4CEB5E0437B3E5F4AD919E058C1C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Ru7Vh-NETNSSWlF5uwS-6Q/zh-cn_image_0000002812745044.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D75450146F0AD20751884F8B76CDF6C811DF0813584A61EC2216924E2355FA)
 
 通过scrollamount、loop和direction属性实现跑马灯滚动时的移动距离、滚动次数和文字滚动方向。
 
@@ -140,7 +140,7 @@ export default {
 >
 > 当loop的值小于等于零时，跑马灯marquee将连续滚动。如果loop未指定，则默认为-1。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pZhei_O1R2GD5nSHAcSzcg/zh-cn_image_0000002838483827.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB74490E67859D9222FEDA60ACE9EC8FE35A2621FDCA4D5255A3E3A58CCCFC07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/M8PD4TM7QVWmtFeWUh_r8g/zh-cn_image_0000002840744889.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E525453B3991756033EA7A192E2321F86392CA378216DFFC0C5D7A2CC477B4D4)
 
 ## 场景示例
 
@@ -221,5 +221,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YHVoS5J2SoCZg5YXcyjpjQ/zh-cn_image_0000002810363900.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=05858EE123D5D2D0367E023BB4C3C603D28CE65C68585FC5D60376C1B943B927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/DJgV4_q6RyO291Npq7y9IA/zh-cn_image_0000002840624897.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=F858C3E08683EA42E728ED7C1EB5FC514E9C8750B4647713381494B8CBA2E184)
 

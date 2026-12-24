@@ -909,5 +909,5 @@ struct Index {
 
    使用[复杂类型使用方法](#复杂类型使用方法)中应用侧和前端页面之间传递Array作为示例，调试结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/QQocE0ZKRii9leX1HB_sVg/zh-cn_image_0000002838483925.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=537A8AD3E0DB1B035FA85C94BFCC431CFC7232FC54E6BAC288AB2D698E1EA26F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hAb0wgooSuC30RLMvBhHCw/zh-cn_image_0000002840744987.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA1D3E58304C44E465814948E0601955EFB2BAB1DE5238F7576283B1F280C0A)
 

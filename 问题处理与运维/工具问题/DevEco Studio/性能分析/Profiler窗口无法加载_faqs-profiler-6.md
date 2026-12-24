@@ -4,7 +4,7 @@
 
 Profiler窗口提示"There is already a Profiler running."。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/JKaBmeU3SumNMsaypFe19Q/zh-cn_image_0000002624478812.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5CD8B8766B671243B329C4795D08FC304265A7536475EC87B2B39D1BFB5765 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/JKaBmeU3SumNMsaypFe19Q/zh-cn_image_0000002624478812.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60E7B0CEF32DC471D8B7AEE2A63D8A07F0B3AA04175CC0C01612338C841F7D7 "点击放大")
 
 **问题原因**
 

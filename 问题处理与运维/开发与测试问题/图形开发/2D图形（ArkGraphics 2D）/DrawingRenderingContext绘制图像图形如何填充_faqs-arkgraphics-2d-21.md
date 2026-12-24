@@ -33,7 +33,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/PffkeVY7RxmVguBtk0m6pw/zh-cn_image_0000002628553238.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=B134583349D875C4399D27DCB2ED9AECC922690925E6A005E016BC0EBD38799B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/PffkeVY7RxmVguBtk0m6pw/zh-cn_image_0000002628553238.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=1559A0BA5E25D9B922E1F40138678EB7E368C1C4960F1E47B0A158901F31F7F1 "点击放大")
 * 绘制实心图形： 设置画刷样式，使用attachbrush将画刷应用到画布绘制中，关键代码如下：
 
   ```ts
@@ -48,7 +48,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/k0XlAcB6SNaTzjieSW76uA/zh-cn_image_0000002658912553.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=047F5CEAEE98E2360BC09519EDD9A7D0CA301D0AB73374D0BD1F54B6DEA50FC6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/k0XlAcB6SNaTzjieSW76uA/zh-cn_image_0000002658912553.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=27315DF3702472CE485C1CA281791DD0CE0A95A597B28B662E7B647D3D15D500 "点击放大")
 * 绘制带描边的实心图形： 绘制图案时若既要描边又要填充，可以将画笔和画刷样式都应用到画布绘制中，以绘制带描边的同心圆为示例，代码如下：
 
   ```ts
@@ -70,7 +70,7 @@
   this.context.invalidate();
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/CJQoBC0tRNWHDada28S7sw/zh-cn_image_0000002658792613.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=310BB6997EDE459161D5137487682A64CD1223DCA20FCA6FD5A6DBA8B9CA49B5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/CJQoBC0tRNWHDada28S7sw/zh-cn_image_0000002658792613.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9BE0180A30C39418009EEE5C38066DB7919DE5E0D919AACE459B4F865A52220 "点击放大")
 
 完整运行示例代码如下：
 

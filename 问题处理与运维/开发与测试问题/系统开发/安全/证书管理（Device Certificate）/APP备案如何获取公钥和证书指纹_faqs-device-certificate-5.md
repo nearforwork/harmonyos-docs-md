@@ -4,7 +4,7 @@
 
 移动端应用在各大平台使用云资源时，需要在对应的平台进行应用备案，平台会要求提供应用对应的公钥和证书md5指纹的信息。示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/yfzd9pi1Tjqy6jviH8uUkQ/zh-cn_image_0000002679828592.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D702018A37FEC8B4B892B69ABEFAD2096D6995EED19A04DBC77A3D09E1D8A10 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/yfzd9pi1Tjqy6jviH8uUkQ/zh-cn_image_0000002679828592.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=593BD95BC8CD51D335823A004E6B792671B46A3ECFF24D30A9EF46F60E9EA7F9 "点击放大")
 
 ## 背景知识
 
@@ -12,12 +12,12 @@
 
 ## 解决方案
 
-1. 登录HarmonyOS 开发者中心，点击"证书、APP ID和Profile"，在页面左侧点击"证书"，下载需要备案的HarmonyOS应用的发布证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oC6YdhEIQvGVd_c7JQPcvQ/zh-cn_image_0000002679988488.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5126F8735D9E1F7F904579461318E71153F57053630F002C617C9C74E15EDAB7 "点击放大")
+1. 登录HarmonyOS 开发者中心，点击"证书、APP ID和Profile"，在页面左侧点击"证书"，下载需要备案的HarmonyOS应用的发布证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/oC6YdhEIQvGVd_c7JQPcvQ/zh-cn_image_0000002679988488.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB715BB4F4162452DEA353D668B5751227F348480C99BD9240670C63C78A32C7 "点击放大")
 
 2. 使用文本编辑器（如记事本）打开已下载的证书，删除前两段证书（根证书和中间证书），只保留最后一段证书（叶子证书），点击保存。
-3. 双击打开已保存的证书，点击"详细信息-公钥"，获取APP的公钥信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LVBJb0UgQJCL_PhgzitRvw/zh-cn_image_0000002709668373.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=23479A2482E28EBBBDBF4F1E0201C4E8BECD05F518CA63C800AA567EBB90E998 "点击放大")
+3. 双击打开已保存的证书，点击"详细信息-公钥"，获取APP的公钥信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/LVBJb0UgQJCL_PhgzitRvw/zh-cn_image_0000002709668373.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=534E64C4D442420633DDB58AE5E956C5458D1A604CAB493B8B2AB892790E89F9 "点击放大")
 
-4. 双击打开已保存的证书点击"详细信息-指纹"，获取APP的指纹信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lGNs3SDzSJCZnTLoJEDbBQ/zh-cn_image_0000002679828768.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEBD586A30C936A22F1FADF7BE977ED6D17DA3CB4E38C28ECB70A80CFCEBC746 "点击放大")
+4. 双击打开已保存的证书点击"详细信息-指纹"，获取APP的指纹信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lGNs3SDzSJCZnTLoJEDbBQ/zh-cn_image_0000002679828768.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1E0FB5D046975647842B144E7C91D8CE53FE95AAF52557F01CA9D8C6B48A56D "点击放大")
 
    > 说明
    >

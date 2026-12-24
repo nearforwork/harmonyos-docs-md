@@ -14,10 +14,10 @@
 ## 问题定位
 
 1. 使用ArkUI Inspector抓取隐私政策界面布局，发现隐私政策采用Web组件显示，因此隐私政策内容加载涉及Web网页加载。
-2. 使用DevEco Profiler ArkWeb工具抓取隐私政策内容加载过程的Trace信息，查看ArkWeb泳道的信息，可知加载耗时主要集中在网页子资源下载和渲染部分。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/di9Wt8yMRsGtnlM75VoVQw/zh-cn_image_0000002628395172.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF324A03CD9DE947E3281F0177D2DC73C99F43CE70DF5D3A5B6356E0098600F "点击放大")
+2. 使用DevEco Profiler ArkWeb工具抓取隐私政策内容加载过程的Trace信息，查看ArkWeb泳道的信息，可知加载耗时主要集中在网页子资源下载和渲染部分。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/di9Wt8yMRsGtnlM75VoVQw/zh-cn_image_0000002628395172.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8515271F819A7E6E6219C3893C32B4BDCD47A048677331468BC5E0118A6D14C7 "点击放大")
 
-   查看应用的Web渲染线程，发现耗时集中在H:EvaluateScript和H:v8.callFunction，网页加载时JS编译与执行耗时较多，与网页有关。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/FagnQm14QTmiknHi4Zkp0w/zh-cn_image_0000002658914401.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=8419EF18829707CB2AAEDEA56296E45C2AD3AF887521EC2877420A27B0CC53F0 "点击放大")
-3. 使用DevTools录制隐私政策内容加载情况，可看到隐私政策页面加载的JS、CSS文件较多，脚本编译和执行耗时达到1.2s，脚本代码逻辑复杂，导致隐私政策内容加载慢。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/M9v_mbfwQ1u3ytOVHmvtMQ/zh-cn_image_0000002658794443.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=61143352D1424E17E05AEF820EE3CB5D2B5B91DB21705B433246CEBA32F80773 "点击放大")
+   查看应用的Web渲染线程，发现耗时集中在H:EvaluateScript和H:v8.callFunction，网页加载时JS编译与执行耗时较多，与网页有关。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/FagnQm14QTmiknHi4Zkp0w/zh-cn_image_0000002658914401.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4A7102E9072BC28D3B425042C36133290988E9F827DAFFF437324EB623C0D3 "点击放大")
+3. 使用DevTools录制隐私政策内容加载情况，可看到隐私政策页面加载的JS、CSS文件较多，脚本编译和执行耗时达到1.2s，脚本代码逻辑复杂，导致隐私政策内容加载慢。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/M9v_mbfwQ1u3ytOVHmvtMQ/zh-cn_image_0000002658794443.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8F4A1A2C704F7C1F904E11901FC9FB3B72AC9EAC09CE512832AD1A8EFECBCD5 "点击放大")
 
 ## 分析结论
 

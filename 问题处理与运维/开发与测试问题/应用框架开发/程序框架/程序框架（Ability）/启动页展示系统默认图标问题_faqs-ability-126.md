@@ -4,7 +4,7 @@
 
 应用启动页图标展示的是系统默认图标，如何修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/e7-KogJaT8e0sv206ATeuw/zh-cn_image_0000002628629222.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1EDCB7860709D1D2884F73F7E75E25502D8FC48D1BD0380B90F96B0C4EF301 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/e7-KogJaT8e0sv206ATeuw/zh-cn_image_0000002628629222.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=80FE2AE5F5D2C9BB7AB6AC2C92A6D583ECE758BED96228CCDD6A49CFBB5F5CBA "点击放大")
 
 ## 背景知识
 

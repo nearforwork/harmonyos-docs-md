@@ -6,7 +6,7 @@
 
 1. 应用如何备案？
    * APP主办者需要在接入商备案系统提交备案材料，由接入商代为备案。常见的接入商有：华为云、阿里云、腾讯云、移动云、天翼云、联通云等。关于如何选择接入商具体还需要根据您所选择的服务器提供商而定。一般来说服务器选择的是哪家接入商，备案可以在同一个接入商网站完成。
-   * 一般通用的流程如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jkEbcCtXQOSS_p3O6PnscA/zh-cn_image_0000002789452703.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ABE545056246EFB4572394B689631351F440916A3A0063342412DE3D470B477 "点击放大")
+   * 一般通用的流程如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jkEbcCtXQOSS_p3O6PnscA/zh-cn_image_0000002789452703.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3CE94A55BB4A7163BB2033C090CA8078737D4A3BD75E58045552D17060B022F "点击放大")
 
    * 具体根据不同接入商备案流程不一致，可以参考各大接入商具体流程：
      * [华为云备案指引](https://support.huaweicloud.com/usermanual-icp/zh-cn_topic_0000002127712329.html)
@@ -17,20 +17,20 @@
      * [联通云备案指引](https://support.cucloud.cn/document/127/593/756.html?id=756&arcid=1063)
 2. 应用备案特征信息中的公钥和签名怎么获取？
    * 登录HarmonyOS开发者中心，点击"证书、APP ID和Profile"，在页面左侧点击"证书"，下载需要备案的HarmonyOS应用/元服务开发者证书。
-   * 使用文本编辑器（如记事本）打开已下载的证书，可以看到直接下载的证书链有3段，分别：根证书、中间证书和服务器证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yT87PmW8QHuOIjNflznY6Q/zh-cn_image_0000002760053992.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=09ACEB437468A7F93C306211B8BFD14182464DA75A068EF27B2DB9A1F240AF90)
+   * 使用文本编辑器（如记事本）打开已下载的证书，可以看到直接下载的证书链有3段，分别：根证书、中间证书和服务器证书。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/yT87PmW8QHuOIjNflznY6Q/zh-cn_image_0000002760053992.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F38747A3087EDB1856E657B4D4E89E3FD11DE5C3FB29A0A26BA3FE687D6BBA5)
 
-   * 删除根证书和中间证书，保留服务器证书后，点击保存。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Ja2JkuoqQmGhhh-I-_45wg/zh-cn_image_0000002759894086.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B5E7E282BF8387D3CBA06E6C521BA398C524531097E6879A9F71F732A65192 "点击放大")
+   * 删除根证书和中间证书，保留服务器证书后，点击保存。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/Ja2JkuoqQmGhhh-I-_45wg/zh-cn_image_0000002759894086.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FBC25716A9ED2D90B7AC238D606A628D13B41C1204F515F5C724837372E3901 "点击放大")
 
-   * 双击打开已保存的证书，点击"详细信息-公钥"，获取APP的公钥信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/MATG9jtXT9eo2X_CSrq8Sg/zh-cn_image_0000002760055944.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2FF881E041FB45ED1870DF7EE4B61F2E89B203052912FEC43889E84206DA2F "点击放大")
+   * 双击打开已保存的证书，点击"详细信息-公钥"，获取APP的公钥信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/MATG9jtXT9eo2X_CSrq8Sg/zh-cn_image_0000002760055944.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AA160C11737C8EE32E7279CB33ABB96E602F889D4B56E79E821F1B9B7B1F028 "点击放大")
 
-   * 双击打开已保存的证书点击"详细信息-指纹"，获取APP的sha1签名信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/hv01L-e5S1m3Ch3CnmrRrA/zh-cn_image_0000002759897164.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD200B4419AB5CD2CBB6DAE2C6C792A8BEB822CA899F901C49B75653695BB9A "点击放大")
+   * 双击打开已保存的证书点击"详细信息-指纹"，获取APP的sha1签名信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/hv01L-e5S1m3Ch3CnmrRrA/zh-cn_image_0000002759897164.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D80C353DD0A4D04A74F8FC9CF84F0B27A834DD127A8AA217F40EB0DCE22617 "点击放大")
 
 3. 如何校验应用已经完成备案？
    * 接入商网站查询。可以登录接入商网站查询备案进度和结果。
    * 短信通知。备案完成后一般也会通过短信通知给备案信息填写时提供的主办者手机号。
    * 工信部网站查询。可以登录[备案管理系统](https://beian.miit.gov.cn/)查询备案号和域名等信息。
    * HarmonyOS开发者中心网站备案校验。登录HarmonyOS开发者中心网站，左侧导航栏选择"应用上架>版本信息"，右侧页面进入"备案信息"区域，根据备案信息如实填写后，点击"校验证件号"查询。
-4. 上架备案信息如何填写？上架备案信息涉及的信息如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/sOaOaSz9QzOoXfM3ZnSTRg/zh-cn_image_0000002789292951.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB5D6D86476CCE714A8E3EEFB158B347862A9B256C4830B98E9F214AAD2E3DA "点击放大")
+4. 上架备案信息如何填写？上架备案信息涉及的信息如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/sOaOaSz9QzOoXfM3ZnSTRg/zh-cn_image_0000002789292951.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C3B245DF64B558F6EE287F3E2A2C7CDC24CEC69182F7AFE50F835AC9999FA3 "点击放大")
 
 5. 应用需要备案：APP服务器在中国大陆，且APP需要上架应用市场。
    * 选择APP类型信息选择"您的APP服务器在中国大陆"。
@@ -39,10 +39,10 @@
    * 确保提交审核时填写的应用名称、包名与备案时填写的应用名称、包名完全一致。
    * 在填写"主体证件号"时，要区分"数字5"和"字母S"，"数字1"和"字母I"，"数字0"和"字母O"。
    * 备案信息填写后，可以点击"校验证件号"查询。
-6. 应用不需要备案：APP服务器不在中国大陆（境外应用）。备案信息勾选"您的APP服务器不在中国大陆"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xXot222VTx-qQRv7PQOufA/zh-cn_image_0000002789292955.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0146E71E50E8C7E559AC9AE0F8934352A9F098EC854AC1E22C743C892389059 "点击放大")
+6. 应用不需要备案：APP服务器不在中国大陆（境外应用）。备案信息勾选"您的APP服务器不在中国大陆"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/xXot222VTx-qQRv7PQOufA/zh-cn_image_0000002789292955.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BA9B53BDC258287B2731F5C96B81F2429FB9442095923D9A4F9A575B39D84C "点击放大")
 
    境外应用定义：由境外主体运营且服务器仅放置在境外的移动互联网应用程序。
-7. 应用不需要备案：单机应用。备案信息勾选"您的APP为单机APP"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3xa7oz6vS0-hfHK-K9QIiA/zh-cn_image_0000002760054036.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=45FD490D061CF09DC8840FB5624B64B29AB173CA89CCA75579514B0982E661F1 "点击放大")
+7. 应用不需要备案：单机应用。备案信息勾选"您的APP为单机APP"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3xa7oz6vS0-hfHK-K9QIiA/zh-cn_image_0000002760054036.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63E2F74403E97C82DE1986B8CB40C798CF38919F6B061DF9C91B6B7CFF133C3 "点击放大")
 
    单机应用定义：未通过连接公共互联网提供互联网信息服务的移动应用程序。
 

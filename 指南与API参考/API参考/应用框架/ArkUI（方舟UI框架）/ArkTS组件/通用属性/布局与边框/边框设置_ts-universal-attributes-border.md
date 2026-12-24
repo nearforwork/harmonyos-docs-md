@@ -258,7 +258,7 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ljlb3mVOSI-UCnRJqsitsg/zh-cn_image_0000002810525572.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=53ACBDD24BDDD700883378C3D4CC4EC3DDC9DEF652E2686297C50BD6683B63C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/m4hiudr3QUuMFBDAYCm9Uw/zh-cn_image_0000002812746730.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3B2640C4D917E6A8B0133229CE5A4465CCF8D81723344C65261317CE780622)
 
 ### 示例2（边框宽度、圆角半径和颜色类型）
 
@@ -339,11 +339,11 @@ struct BorderExample {
 
 从左至右（LTR）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/ijGhQgRlSq2gXbK3qJuJnA/zh-cn_image_0000002838485505.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C6D10162BAC1B2F4231BD4DA2B24E7807267743592103545695B52A96D2698E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/p61pzGMFR_WRK1WQpBabAw/zh-cn_image_0000002840746571.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3AAB723558E086ACECD29DEF2E9034FBB4CA6A452D3878A160C5D45416CB55C)
 
 从右至左（RTL）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Sw65iGAUTNObi5Llk6y_dg/zh-cn_image_0000002810365578.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D07546A33F36509369AA52764818A28C2B2188D11A512FBD1D01B987FE7BF72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XQRnPbL7ScKiMbA7FH4VWA/zh-cn_image_0000002840626583.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECCDD74BA29BC300D12AFB9ECC05B2A66300EC885D7C45ABF8010416DB55CDA)
 
 ### 示例3（设置离屏圆角）
 
@@ -426,7 +426,7 @@ struct RenderStrategyExample {
 
 快速绘制模式（RenderStrategy.FAST）通过GPU硬件加速进行实时绘制，适用于普通圆角场景；离屏绘制模式（RenderStrategy.OFFSCREEN）将组件先绘制到离屏缓冲区再合成，适用于包含模糊、滚动等复杂内容的圆角场景，可避免圆角裁剪异常。设置在线绘制模式（上方）以及离屏绘制模式（下方）的示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Pj-Prp4WRXaJCcIF2JvGIw/zh-cn_image_0000002838525477.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=A256992E75B11EFF66B64DCA05021A34BB1DA26011E3B81062067B858CB2F36C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/9MrwZ9Z5T7GquqPzmLbjkA/zh-cn_image_0000002812586726.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81F815890EC28A6D7058334BEC60E33A60A5F7E20EF3A3ACEF145434077D072)
 
 ### 示例4（设置异形圆角）
 
@@ -462,5 +462,5 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ixirqjnfR_mFfPmn1SpCLw/zh-cn_image_0000002810525574.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B4D68C31983AED52B606810AAB1133D3CC656F09B7CEA68A3F26B21738EE0A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/xtVB3eBpTFSZavZDAeN3eQ/zh-cn_image_0000002812746732.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F195BFD3E4B5B2023E50003F8AE52C3C8BB3F36A00B7E9F690E89C538A4040B)
 

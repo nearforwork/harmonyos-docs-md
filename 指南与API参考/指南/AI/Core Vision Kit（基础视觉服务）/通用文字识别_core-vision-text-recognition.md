@@ -12,7 +12,7 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/lEeETFm3TWC8pNafiPwiqw/zh-cn_image_0000002838525201.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22C84BC8E1981DAF434360D6CF9CB5E78AE2EF61AEC98FED57070FBAFCD0531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/IQtnbleQSaazmJ3oqIMFig/zh-cn_image_0000002812586448.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=077A30E2D8504921704E6FD29B77982400E92BCE9226D9F9BF8A25E31DFA5587)
 
 ## 开发步骤
 

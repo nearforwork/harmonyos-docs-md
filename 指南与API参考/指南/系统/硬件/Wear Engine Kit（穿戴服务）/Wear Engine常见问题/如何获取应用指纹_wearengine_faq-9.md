@@ -37,7 +37,7 @@ Android手机侧应用开发时，应用指纹信息是SHA256指纹，操作如�
 
 3. 获取SHA256指纹，下图为Windows示例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zIOiIMhmQQypBexGdntq0w/zh-cn_image_0000002810364374.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=76BB9243EC1A12883A403FA8A2FBAF3F5E101D5061AB8DA4E03B59D749E0B12C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/VHPKTt8ST3uiDkFZqBi2gg/zh-cn_image_0000002840625375.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7B82046AE752F302BA8E5FBB05B86202F0D081A34622BDF4AF8B37E390E5662)
 
 ## HarmonyOS 5.0之前版本手机侧应用
 
@@ -49,21 +49,21 @@ HarmonyOS 5.0之前（如HarmonyOS 2.x/3.x/4.x）版本的手机侧应用开发�
 
   登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在"开发与服务"中选择目标应用，获取"项目设置 > 常规 > 应用"的APP ID。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/1mk0xS05S1alyJ_fPiftkA/zh-cn_image_0000002838524271.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3D1E2556E91500E55A93AE8F99EB4569E4E1052BB34221644F58560D1F9430)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/YhybnnExTam1d0zXLEe_Lw/zh-cn_image_0000002812585518.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD440D6DB0C54E26511C5299451D73C1A93737BB1CD3441089D496E1C7005DF4)
 * Lite Wearable设备的应用，应用指纹信息是应用包名_base64Encode(公钥)，操作如下。
 
   1. 用文本格式打开[数字证书.cer文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)，将最后BEGIN CERTIFICATE、END CERTIFICATE以及中间信息复制到新的文本，创建一个新的.cer文件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/yl6Y--IPTUav0sZTrXxq3g/zh-cn_image_0000002810524370.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA9D2CF97B0B67C37D9618A175303800F536914A38D5A86434CAA9F2A64CAFD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/6H68OxLfRBWkAxBBSBLuSw/zh-cn_image_0000002812745522.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=F60FBC3C5403F7049632DACD4A7F5603AD2FA95199419B4B6AC9950B3F2513AB)
   2. 获取公钥信息pubKey。
 
      **Windows系统** ：打开新的cer文件，点击"详细信息"，点击"公钥"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9_1vhINlQBqNP-5uNqK0Fg/zh-cn_image_0000002838484303.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6A45904B8A11A2A9C1F31B4A80CFBD461A9437F85D2BB385A6CE355C0C115C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xgqNU0QZQJuz0fNKvrPjTw/zh-cn_image_0000002840745365.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=E303F445C4607DB6E5BEAC040BECAAB69E766CB546C0C23E659C909D6A4C048F)
 
      **MacOS系统**：执行openssl x509 -in test.cer -text -noout命令，其中test.cer替换为新cer文件的名称。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/MiqtYof2Sp-LO_546OZH4w/zh-cn_image_0000002810364376.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=74E6605BE6529E9912752385D854B64FB8ACE7426387C69FE94E6BE3A8C9CB78)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CDn01KMLRc67L2jnelXd_Q/zh-cn_image_0000002840625377.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCBA6580881CC0E6B5E7FF744013281F0E0B11B331E1A51CCEA806F158FBA825)
   3. 将pubKey进行base64Encode编码。
 
      删除前一步获取的证书公钥信息中空格/冒号，删除后如04d929a057d784d95dcf7a15dcdea9d88aeb0a7b86fdafdf5b83bc5435917f2a3dcaa6f97b355462bc5301e00c4ed8aa4165e2111ec77f4b03abca02b06a212b，然后进行base64编码，结果为BNkXKaBX14TZXc96FdzeqdiK6wp7hv2v31uDvFQ1kX8qPcqm+Xs1VGK8UwHgDE7YqkFl4hEex39LA6vKArBqISs=。开发者可以通过第三方网站（如[tomeko.net](https://www.tomeko.net/online_tools/hex_to_base64.php?lang=en)）进行转码。

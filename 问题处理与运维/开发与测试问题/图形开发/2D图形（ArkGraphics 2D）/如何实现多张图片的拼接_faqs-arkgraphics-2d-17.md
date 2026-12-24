@@ -27,7 +27,7 @@
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/7Mpy67cNRKm0WrdUqeFLLQ/zh-cn_image_0000002628393350.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BE141AE6F97F3E22DA01B9B59E075CA4EC9EBBBDF677AE40D5E75205A59F2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/7Mpy67cNRKm0WrdUqeFLLQ/zh-cn_image_0000002628393350.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=4024FF06C99DE56C0DD27975A5F43972E18D04510F88EB190465E47BC887BAD3 "点击放大")
 
 绘制图片会根据drawImage设置的图片绘制区域进行等比例缩放，常用的图片像素处理格式有ImageBitmap和PixelMap，两者的使用优劣对比如下表所示：
 
@@ -93,7 +93,7 @@ struct CanvasDrawing {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3nfsZFZMQDqoiVPFDPyw8w/zh-cn_image_0000002628553232.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=FACD8F2DB610F2B87ECBADFDFEFEF6C88E462FB858621F2EA38FC55CABD51F15 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3nfsZFZMQDqoiVPFDPyw8w/zh-cn_image_0000002628553232.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BC58F3F1EE1DEAF800466FDE03178E5BD5B5667C6FF7D55A08D48F2383D4910 "点击放大")
 
 离屏绘制的相关代码如下：
 
@@ -149,7 +149,7 @@ struct OffScreenDrawing {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/nYva38XRSruy0vByCIxHjA/zh-cn_image_0000002658912551.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=D286C0834D493DE864DE01252FB023577A8AA58FA3CDEBEABE027DDE48BB8B09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/nYva38XRSruy0vByCIxHjA/zh-cn_image_0000002658912551.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=D300DCD67B790D4D5266F13EBF4CE7C23757C98ED84B4AA4ED8125423639390B "点击放大")
 
 对于相册图片或沙箱图片，可以在获取图片的ArrayBuffer数据后，创建PixelMap实例绘制长图。参考代码如下：
 
@@ -232,7 +232,7 @@ struct AlbumImageData {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xiyWpfJiQcmQaV4C_ZnRMA/zh-cn_image_0000002658792609.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=542DCB5F9F4C3F689830CE3F6C79DF2BC3D264E88E62101C73A1FFE097C81E4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xiyWpfJiQcmQaV4C_ZnRMA/zh-cn_image_0000002658792609.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=630C44AD5673E7418C3D8B0EC30A8FB900C8F92C6AC33CEB1DC8CCF5F97E7677 "点击放大")
 
 **方案二**：使用writePixels实现长图绘制。
 

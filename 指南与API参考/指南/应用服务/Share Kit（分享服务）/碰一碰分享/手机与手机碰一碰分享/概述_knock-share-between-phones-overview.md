@@ -8,11 +8,11 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
 
 * 宿主应用可以分享多个内容，如选中的多张图片等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WzQdpSlfRhONbgOHZn5v0g/zh-cn_image_0000002838525073.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28BB7196E5AE3DDCFA4540E47AE88F80C9EE97EFACD7AC74E599EB295C4CCFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/8Y9SXLJJTzCAODceQC9D4g/zh-cn_image_0000002812586320.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=1198D43A5588088D89425797FBC42B7333EF8E3FE0C73F9129C7BD4B49674188)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/P5E9gXeWQwSdQEoNbKJ6Vg/zh-cn_image_0000002838525079.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=220B0929E066708F0C70CF766F3109D5EFDDA377C86034141E81FF48CB7D0457)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SmN_NlE8RoGtG4zxlG943A/zh-cn_image_0000002812586326.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=456EC43755443613689A6A28B601A1CD6100777327CA84F2840138F1475F1488)
 
 流程说明：
 
@@ -28,7 +28,7 @@ Share Kit推出碰一碰分享，支持用户通过碰一碰发起跨端分享�
 
 手机应用发起碰一碰分享时，双端设备需要在**亮屏、且解锁**的状态下并且都已开启华为分享服务（系统默认开启），设备顶部轻碰即可触发。如果用户已手动关闭华为分享服务开关，轻碰事件触发时，用户会接收到系统通知提示开启。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/aymTriYhSTOEeUkSmmvmnw/zh-cn_image_0000002810525176.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=651A58BE82949951A10D5E67A9FA75D930AB331E0EF61C86FC7C3A3AD0C22645)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Eb0evJbFRsmOK6gBrPNt0A/zh-cn_image_0000002812746330.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=41965DF5FDE51B9F37679BD9FB1082AEBD9D7AA919689FD3B484078D56463C2C)
 
 Share Kit的处理机制：
 

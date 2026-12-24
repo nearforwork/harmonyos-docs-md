@@ -9,6 +9,23 @@
 * 通过[ignoreLayoutSafeArea](#ignorelayoutsafearea20)属性扩展组件布局时的安全区域，组件布局位置及大小可能改变。
 
 页面中有标题栏等文字不希望和避让区重叠时，建议对组件设置expandSafeArea属性实现沉浸式效果，也可直接通过窗口接口[setWindowLayoutFullScreen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowlayoutfullscreen9)实现全屏沉浸式效果。
+
+从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
+
+```json5
+{
+  "module": {
+    // 其他配置项省略
+    "metadata": [
+      {
+        "name": "avoid_cutout",
+        "value": "true"
+      }
+    ]
+  }
+}
+```
+
 > 说明
 >
 > * 从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -16,20 +33,6 @@
 > * 本模块接口仅可在Stage模型下使用。
 >
 > * 摄像头挖孔区域不属于避让区，页面默认不避让挖孔。
->
-> * 从API version 12开始，可在module.json5中添加以下配置项，摄像头挖孔区域会视为避让区，实现页面默认避让挖孔：
->
->   "metadata": [
->
->   {
->
->   "name": "avoid_cutout",
->
->   "value": "true",
->
->   }
->
->   ],
 
 ## expandSafeArea
 
@@ -255,7 +258,7 @@ struct SafeAreaExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/L1ZpORr-SkqovZHYQoY4xw/zh-cn_image_0000002810525566.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CE4B151D4AFE0E8391F1AC658C41D44037508172889B6248BCA3E8113EE20B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/777OxNCNQ9-0_FzVdqiVAA/zh-cn_image_0000002812746724.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9AB865D0D25AF1B6B6C7E2FE6DC64AA5A7AAAEA946B3F151FB3BD9DB85EB19)
 
 ### 示例2（同时设置固定宽高和expandSafeArea属性）
 
@@ -289,7 +292,7 @@ struct SafeAreaExample2 {
 
 如下图：Column组件扩展至了顶部状态栏[SafeAreaEdge.TOP]，未扩展至底部导航条[SafeAreaEdge.BOTTOM]，扩展后的组件高度维持设置值不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/HSN3MITASYuQsmpToKSr1A/zh-cn_image_0000002838485499.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9DB9443020D348C9D7503C2B64370E7C4CB5F54305E64273CF17D385BA6A46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/aW2F0xAnSv6mmmksjyodiw/zh-cn_image_0000002840746565.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC7A5512F8AC6D7F7B6C6C820948F9B55CCB489F1F2228DA6027DB5E3252F33)
 
 ### 示例3（键盘避让时固定背景图位置）
 
@@ -335,7 +338,7 @@ struct SafeAreaExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/7eKUdsnJQ9y5ZqQo-F5yzw/zh-cn_image_0000002810365572.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=53CDB8F544C8AF8756242508833AD2B99F5F90A22DDDB9351C21A532501A1E8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aetoOl5bT1OlQ-qAgqY0jQ/zh-cn_image_0000002840626577.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E748AEE85888F5AE557D3A6AF3F066D153208FD008B2E28462B5FBE965948CF)
 
 ### 示例4（设置键盘避让模式为压缩）
 
@@ -387,7 +390,7 @@ struct KeyboardAvoidExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GXTj42AeQwC6qV3V24U3nw/zh-cn_image_0000002838525471.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=C727F77F86A017AA5090A2C5BA9D4882F42B0EBFEC6C5F97646A4F69ABE9DF44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/BW8Fz-SBQs60qTVNRZtaQQ/zh-cn_image_0000002812586720.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D13619B9858CA52B642E9A90F06EC1EFA43DC37050C5AE75F951A5A71F2E6A8)
 
 ### 示例5（设置键盘避让模式为上抬）
 
@@ -439,7 +442,7 @@ struct KeyboardAvoidExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uo4t6KgdTRekncDFyeQhpw/zh-cn_image_0000002810525568.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3CE0D1451918FC062FAB42F7B7C3EFAF4CE4199962C7AE072D15F3D7DDED876)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/fIUdBZM0RCWDvny9K-wkiA/zh-cn_image_0000002812746726.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6178CC03FC98632AA44BD2B575F1C228648B7211BCE0F7F072E3D71A146D297D)
 
 ### 示例6（切换避让模式）
 
@@ -500,7 +503,7 @@ struct KeyboardAvoidExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/j5W3myiUTJKy0FYxHLpTKg/zh-cn_image_0000002838485501.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53B6331DDFCCDA9001979F95CB5D91C4A4E53A1EB1E6B9F38E16095DB78DD78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/dF2rJeibRcSkDw_4W_h7mA/zh-cn_image_0000002840746567.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0E14C3ACEA71C0D5CF7505804BD327E09C61656DD26D6465A7BBEE068AFFBA2)
 
 ### 示例7（滚动类容器扩展安全区）
 
@@ -568,7 +571,7 @@ struct ExpandSafeAreaTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/FcwBfSMTR4OflpgfK9ME2Q/zh-cn_image_0000002810365574.png?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A25EDD3617E12811B25F6733602E7799C11D1EDE9EFB4E1BABC84AB0CB94BE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/RWNPpuMHS9i6soWlnVS6hA/zh-cn_image_0000002840626579.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96EBF35652463754DC0ABDEE40541FD0291CACACB35E2037140229B0684D7C1)
 
 ### 示例8（ignoreLayoutSafeArea延伸组件布局范围）
 
@@ -611,7 +614,7 @@ struct IgnoreLayoutSafeAreaTest1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/uCB5W8qYTc27Xj62PA7png/zh-cn_image_0000002838525473.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=D67A171551548028D9F437F2C9B0B23D3BE308F7D7DC8A71488D53212BADFE08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/c0idVFA1TfeeQQf1YQNwbA/zh-cn_image_0000002812586722.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF2378D7826C139B3477523C45D4203017F44F33E94EBEE0CF2A0FBAAC0D3894)
 
 ### 示例9（ignoreLayoutSafeArea配合LayoutPolicy.matchParent延伸组件布局范围）
 
@@ -652,7 +655,7 @@ struct IgnoreLayoutSafeAreaTest2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/G6oRFhmRQYGMaldrkBPmjQ/zh-cn_image_0000002810525570.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=1342F3CBF2B431C886154B996748E12E9F8AF49260D37FEC33BCD7C18A1FDBA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/yw3CONI9TGu6dUO0y_kN9w/zh-cn_image_0000002812746728.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72C3F98BC93BDD7B5EB79AB09037A780118BD6AE170E0B244C215FE31558565)
 
 ### 示例10（expandSafeArea与ignoreLayoutSafeArea的区别）
 
@@ -726,5 +729,5 @@ struct IgnoreLayoutSafeAreaTest3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/kOuiKetUTC2QoAH8o0U4Ew/zh-cn_image_0000002838485503.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121234Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D7B1DE5D2FC0DDF7370C037F3A72BBDA11EB4BD29038DA055D3056FA379866)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/C4wg6jW_RjCz5WFjCYcHGQ/zh-cn_image_0000002840746569.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=76045A66D788C206ED4D5425C0C40E88B145A69265CE8077B03254C2C8C9D41F)
 

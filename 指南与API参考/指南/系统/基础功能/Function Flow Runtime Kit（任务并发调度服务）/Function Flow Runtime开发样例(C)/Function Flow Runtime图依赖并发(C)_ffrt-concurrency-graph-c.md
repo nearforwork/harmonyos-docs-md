@@ -57,7 +57,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/BMwKNEQlTkekekf0jhk1mg/zh-cn_image_0000002810364334.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=D51A31DF48A403704564FEFFC8881362EB243A38F9C3416A0CD0059DC5E93EF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6i9XICDSQiOfuO93hz-6IQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7408E0BDDDF52C100C87772B2C39772C9452D4601475965986909D93352FCA5)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -71,7 +71,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/2R5hyLkXTDyzlKFk9JcTWg/zh-cn_image_0000002838524231.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D9EDA94FDE31C6B45C95CD7E54CED50E522DB24B3126DBEC52F7F938A229BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kvobD9yzTACVguLuClBCbA/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=727EE45FB4AC92C372AF2E22080BA0A6BD0D0E49E205CE4035EF2CFEE18C2E31)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -240,7 +240,7 @@ Fibonacci(5) is 5
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/MYq4pnxZRlCdmN75x4aMGQ/zh-cn_image_0000002810524330.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DFFD3ACB3BE409726A0EB81169C4F6185D1D314099459DF81B95F8F0476EB6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/2gApc_zoQWue7Fa_FVJK0w/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB48300DE8C0FA73D41E17CC8E8B269A769A6F44ED78148D7BD3136A3CA2803)
 
 ## 接口说明
 

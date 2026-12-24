@@ -8,7 +8,7 @@
 
 不规范地使用[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)后出现[JS Crash](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jscrash-guidelines)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/U3woun3wTZO5vhUaok0ygA/zh-cn_image_0000002838483873.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8284914BB744BFC0438ACA1D03059B3AF1DAAF47E5545E8098AD05DFE8EEFFC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/qkO-jLQYQ-SAcEjwA3JoVQ/zh-cn_image_0000002840744935.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D93813BE7BDF81F5F7D4999F9092B316C6EB1105FEDD309F477B2CD223222E64)
 
 **解决措施**
 
@@ -45,7 +45,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/75c0PAAyQK6ZeZL4UWONwA/zh-cn_image_0000002838523843.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=052680EA1A16E3190AC6B41A273B2A8CF6E6E53E3F185E87543D9CC821D90E5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/QOe2DZZBSlCJSlJpryJXZA/zh-cn_image_0000002812585090.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8187C1B6ABFD2AFFF1ECB408C5FE15F84AE1412F18C9B136A2BB725BDC708D)
 
 ## Native侧创建的ArkUI_NodeHandle执行disposeNode后出现cppcrash
 
@@ -53,11 +53,11 @@ struct FrameNodeTypeTest {
 
 开发者对[ArkUI_NodeHandle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-node8h)执行[disposeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1#disposenode)前，未清理节点相关的资源对象（如回调、捕获引用等），导致节点下树后高概率发生程序崩溃，崩溃原因为释放后使用（Use After Free）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/NbwNHepIT_SFI5jdAMcUWg/zh-cn_image_0000002810523942.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8B34A4370014E72B2D0DA34042D675EF9B4EFFF3397B558434020CBF993A5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/nbRkYRYQR2WsK6TKkat-PA/zh-cn_image_0000002812745092.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B543D3330CBEED7AB9B31067AEFAB9C472221A2C53B74C8E76A8287F034E8D)
 
 下图为此类问题的典型故障日志，日志中的Reason:Signal字段为SIGSEGV(SEGV_MAPERR)，表示崩溃地址不固定，可能提示野指针或空指针解引用。此时崩溃栈内各个栈帧基本均为系统栈，如DetachFromMainTree、~FrameNode等系统函数，此类系统函数多与disposeNode接口和节点下树析构相关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/4k6IUSzwRgSjH7Fd2TFNdw/zh-cn_image_0000002838483875.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4D166F5DA185F0FB816B548D52FD7BCDFFA590E9698733B7DFB4FDC3494C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/IY1OKFjJQFinVFG5FqBE9Q/zh-cn_image_0000002840744937.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=683559486EA6DF3869AA6147E6D9C4FBCF7C61EC05473D813F4CC951533D953E)
 
 **解决措施**
 

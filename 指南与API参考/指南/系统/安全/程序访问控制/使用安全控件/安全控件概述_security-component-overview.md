@@ -39,7 +39,7 @@
 
 开发者调用接口时，运作流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OMUOxKKBQNalyACAknjWFQ/zh-cn_image_0000002810524194.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA4720D9F568A742E52DAB30D75A19191DE3719A6813E6BA0753F0F115B3A762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/BxzP2f20TRWxqVin-1R8kg/zh-cn_image_0000002812745344.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDE42A6F6C0C2D2988C5AA8415B8BBBBDA4244CB12517B345B75F82418094E1)
 
 1. 应用开发者在ETS文件中集成安全控件，通过JS引擎解析后，在ArkUI框架中生成具体的控件。
 

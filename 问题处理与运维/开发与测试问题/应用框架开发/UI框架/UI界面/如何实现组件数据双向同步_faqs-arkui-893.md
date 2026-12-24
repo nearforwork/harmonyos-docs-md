@@ -74,7 +74,7 @@ ArkUI[状态管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guide
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ccOQ7vlqRp2fzbvmG45mnw/zh-cn_image_0000002658798915.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1CB716DB38C4DB15B0F620F69E288925A0A9FAF709404937897897CD93AF48D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ccOQ7vlqRp2fzbvmG45mnw/zh-cn_image_0000002658798915.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB0CA97F7B1FFC62AAD49EFE1100699703B3112F218F4159A4243525A8E0766 "点击放大")
 
 
 * **状态管理V2：**
@@ -213,7 +213,7 @@ ArkUI[状态管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guide
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kdUi9LvoR9eoLtaL4HcU5Q/zh-cn_image_0000002628559554.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F61380874F79DA342EDDCD9CA5B69F1AC20C97A8E27AB624CA7534327B3F4E5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kdUi9LvoR9eoLtaL4HcU5Q/zh-cn_image_0000002628559554.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9F1F94C421B82BF71FECF0C05F783CBD38688DDCDF583378B1565742025E2E "点击放大")
 * **状态管理V2：**
 
   可以通过[@ObservedV2装饰器和@Trace装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)装饰类以及类中的属性，使得被装饰的类和属性具有深度观测的能力，具体示例可参考[@ObservedV2装饰器和@Trace装饰器使用场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace#使用场景)。

@@ -76,7 +76,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/FlJ-RYF8TkWlhYid3fCchA/zh-cn_image_0000002810524000.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A251807046803499EF81D5866B2650A5480463F72688F4A8CF46DCEFF365355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ANe_GEjnSnaldOV3mIlLNg/zh-cn_image_0000002812745150.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF8168F583476A1A72F25EBBB93A89660EE13BDF84731E5214A13704C8DB8FC)
 
 ## Web组件的手势拦截
 
@@ -134,7 +134,7 @@ struct Index {
 }
 ```
 
-### 为什么Web组件加载后网页无法交互？
+### Web组件加载后网页无法交互的原因
 
 网页可能基于其他平台的User-Agent进行判断。为解决此问题，可以使用[setCustomUserAgent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setcustomuseragent10)在Web组件中设置自定义User-Agent，例如：
 

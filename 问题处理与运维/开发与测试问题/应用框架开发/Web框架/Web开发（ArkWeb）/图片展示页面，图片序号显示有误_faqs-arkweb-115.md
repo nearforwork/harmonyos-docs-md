@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YSYbw2FFTXCgiCjlG8_9_w/zh-cn_image_0000002659258349.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEBCF2A1A4B74E4D8A11696F8C256D1D6387AC7BC4730D78E9EC1BE98FCA3EB7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YSYbw2FFTXCgiCjlG8_9_w/zh-cn_image_0000002659258349.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E22122FC3ABCFAD9304F52253640E1B5B90BD4A03D4E7F351ADA8B56E9A77B9 "点击放大")
 
 ## 背景知识
 

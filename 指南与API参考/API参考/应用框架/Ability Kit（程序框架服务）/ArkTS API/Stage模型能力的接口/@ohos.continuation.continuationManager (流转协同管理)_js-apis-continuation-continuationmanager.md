@@ -1006,22 +1006,6 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState,
 |status|[DeviceConnectState](#deviceconnectstatedeprecated)|是|设备连接状态。|
 |callback|AsyncCallback<void>|是|回调函数。当通知设备成功，err为undefined，否则返回错误对象。|
 
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-
-let token: number = -1;
-let deviceId: string = "test deviceId";
-continuationManager.updateConnectStatus(token, deviceId, continuationManager.DeviceConnectState.CONNECTED, (err) => {
-  if (err.code != 0) {
-    console.error('updateConnectStatus failed, cause: ' + JSON.stringify(err));
-    return;
-  }
-  console.info('updateConnectStatus finished. ');
-});
-```
-
 ## continuationManager.updateConnectStatus^(deprecated)^
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
@@ -1050,23 +1034,6 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState)
 |类型|说明|
 |:------------|:-----------------|
 |Promise<void>|Promise形式返回接口调用结果。|
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-continuationManager.updateConnectStatus(token, deviceId, continuationManager.DeviceConnectState.CONNECTED)
-  .then(() => {
-    console.info('updateConnectStatus finished. ');
-  })
-  .catch((err: BusinessError) => {
-    console.error('updateConnectStatus failed, cause: ' + JSON.stringify(err));
-});
-```
 
 ## continuationManager.updateContinuationState^(deprecated)^
 
@@ -1106,26 +1073,6 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 |401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
 |16600001|The system ability works abnormally.|
 |16600002|The specified token or callback is not registered.|
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-try {
-  continuationManager.updateContinuationState(token, deviceId, continuationManager.DeviceConnectState.CONNECTED, (err) => {
-    if (err.code != 0) {
-      console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-      return;
-    }
-    console.info('updateContinuationState finished. ');
-  });
-} catch (err) {
-  console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-}
-```
 
 ## continuationManager.updateContinuationState^(deprecated)^
 
@@ -1170,27 +1117,6 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 |401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter types; 3. Parameter verification failed.|
 |16600001|The system ability works abnormally.|
 |16600002|The specified token or callback is not registered.|
-
-**示例：**
-
-```ts
-import { continuationManager } from '@kit.AbilityKit';
-import { BusinessError } from '@kit.BasicServicesKit';
-
-let token: number = 1;
-let deviceId: string = "test deviceId";
-try {
-  continuationManager.updateContinuationState(token, deviceId, continuationManager.DeviceConnectState.CONNECTED)
-    .then(() => {
-      console.info('updateContinuationState finished. ');
-    })
-    .catch((err: BusinessError) => {
-      console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-    });
-} catch (err) {
-  console.error('updateContinuationState failed, cause: ' + JSON.stringify(err));
-}
-```
 
 ## continuationManager.unregister^(deprecated)^
 

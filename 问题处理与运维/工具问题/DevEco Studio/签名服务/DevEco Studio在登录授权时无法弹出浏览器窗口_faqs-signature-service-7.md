@@ -9,5 +9,5 @@
 可以参考如下操作换一个浏览器：
 
 1. 可以在"Settings > Tools > Web Browsers and Preview"中找到浏览器设置。
-2. 点击图中红框的按钮将Edge置于顶层，也就是把默认浏览器设置为Edge等电脑内已经存在的浏览器，即可解决该问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/PqDaUTDVS-ahPysZ2T3zJg/zh-cn_image_0000002624638644.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8EA5DDB8DC8979445D21C4470747829BC0A90DF541AED1C334C82273E1C190 "点击放大")
+2. 点击图中红框的按钮将Edge置于顶层，也就是把默认浏览器设置为Edge等电脑内已经存在的浏览器，即可解决该问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/PqDaUTDVS-ahPysZ2T3zJg/zh-cn_image_0000002624638644.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=82337D2C1DE34C4E17142890545D1B173FBEBD21C7B175D5B936513B83654773 "点击放大")
 

@@ -26,7 +26,7 @@ extern "C" __global__ __aicore__ void add_custom(__gm__ uint8_t* x, __gm__ uint8
 
   **图1** 核函数（device侧执行）、host侧执行函数、device侧执行函数（除核函数之外的）调用关系
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ByL9APNNQgu5SoJZv6dUzw/zh-cn_image_0000002838485191.png?HW-CC-KV=V1&HW-CC-Date=20261217T121125Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F1A3981D7613E4B89BCF7567E6623B46857D45EDE1889BE4471BA74E82B733)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Wao_EGRtSamtLzpKF_RSpw/zh-cn_image_0000002840746255.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEAFC46D8324A9594FFA1E71CA198EE330D34C847C147A080B217E3C40CE66F8)
 * **使用变量类型限定符**
 
   指针入参变量需要增加变量类型限定符__gm__，表明该指针变量指向Global Memory上某处内存地址。

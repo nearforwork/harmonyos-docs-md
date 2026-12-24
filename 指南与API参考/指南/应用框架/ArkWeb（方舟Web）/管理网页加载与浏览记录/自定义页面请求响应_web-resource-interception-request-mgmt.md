@@ -68,7 +68,7 @@ Web网页上发起资源加载请求，应用层收到资源请求信息。应�
 
 * 被拦截后的页面
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/67vBBXURQwmAYLwrMjpV9g/zh-cn_image_0000002810364016.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E3AB5495D6A68332CA49001F9CBF113F0969129AF767CF56976B7D1ADECF4F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qde0QlHZSgeiBCanLbCvoQ/zh-cn_image_0000002840625013.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=380EA185C3A5DA1153749D1F6E1594CE077B9996EAAE5F4C852B10871AED9B9A)
 
 为自定义的JavaScript请求响应生成CodeCache：自定义请求响应的资源类型如果是JavaScript脚本，可以在响应头中添加"ResponseDataID"字段，Web内核读取到该字段后会为该JS资源生成CodeCache，加速JS执行，并且ResponseData如果有更新时必须更新该字段。不添加"ResponseDataID"字段的情况下默认不生成CodeCache。
 
@@ -164,5 +164,5 @@ Web网页上发起资源加载请求，应用层收到资源请求信息。应�
 
 * 被拦截后的页面
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/tZFKJl7JRBS99paWoEfpKA/zh-cn_image_0000002838523913.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8111F79387DB1E9D07527D6CF48EEA7D171D7F3C547D117DA778F06C85A194)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/xMxtFFaQR_SF1s54eB4chQ/zh-cn_image_0000002812585160.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE018D0DF27A9993ADFF5F75129F6F23BC558045610EE3A09871851B1D215B44)
 

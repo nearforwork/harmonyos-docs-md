@@ -118,5 +118,5 @@ struct DragDemo {
 
 实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Y28hdmWsTuaMjPgxEiRXKA/zh-cn_image_0000002658793779.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=119462CE9FE19C735749852CDCC7CC635A24E9E99CE06F1CCA780C6F089E8BAE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Y28hdmWsTuaMjPgxEiRXKA/zh-cn_image_0000002658793779.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBED8FB65FCDFA91CE49A1A9124DFB7F193DB95C64908D850DDC0A13B27F616 "点击放大")
 

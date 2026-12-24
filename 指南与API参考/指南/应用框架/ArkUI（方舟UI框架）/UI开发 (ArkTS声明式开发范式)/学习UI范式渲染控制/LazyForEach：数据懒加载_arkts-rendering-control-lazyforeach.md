@@ -122,7 +122,7 @@ struct InitialRendering {
 
 **LazyForEach正常首次渲染**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/SlxpsZX1S6q7PP-9b4cRRg/zh-cn_image_0000002810523278.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=803996D60AE4FFD7D1B33FF21586E8321408419B1368ADAF319AB69C1C48CAAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/BvjhWn7bR6Sy1Hc4Ve-3HA/zh-cn_image_0000002812744432.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=76D504A44ADDF312477DEDA3C8DD0CCBE1D3846A1B8B61A73695A0239719BCFE)
 
 **错误案例：键值相同导致渲染异常**
 
@@ -183,7 +183,7 @@ struct MyComponent {
 
 **LazyForEach存在相同键值**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/GcGuh6-ORbG0JM3-TT4PEg/zh-cn_image_0000002838483209.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52DC15C4FA3EF20FE50FCBCF8D0519357E74187869646B20D24A0500D193574)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/khcIpVrpTay3kQiFJQcbhQ/zh-cn_image_0000002840744277.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=046DFAC44949BF81DCF7633D9A84A35B4CCB123F23A2BDE9D601EF034E8D23E8)
 
 修改上述示例中LazyForEach的键值生成函数，使每个数据项生成唯一的键值，保证渲染效果符合预期。
 
@@ -204,7 +204,7 @@ LazyForEach(this.data, (item: string) => {
 
 **LazyForEach生成唯一键值**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KrL1pihBTvmvSJl1NY9kBA/zh-cn_image_0000002810363282.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3453872D93319B3CB9026901EFC5A1CA5D960DD4B3E1DD3770CA458A61D27EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/69HfjavEQ5iaP_v9A5F0Eg/zh-cn_image_0000002840624283.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C1CFDC8EF8FD66695B5C311BB26131C3DBF4FF26F156247133064D448862D04)
 
 ### 数据更新
 
@@ -275,7 +275,7 @@ struct AddingData {
 
 **LazyForEach添加数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/YRsoTfm2QQWIJvrsd9zKWg/zh-cn_image_0000002838523181.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC341D797BD2CC77A4CA8625DEC267E6DFDED4F252A8BECEEA5339292A846E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/PpcSssttQR6PzjXQshFj3A/zh-cn_image_0000002812584432.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=631CEEB8ACC6EC3899C0B174FCDD15AE54A22F9E3CA814F7123DC8E750C670E6)
 
 **删除数据**
 
@@ -352,7 +352,7 @@ struct DataDeletion {
 
 **LazyForEach删除数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qsVPL7YLTWaQ7B_JblLHRA/zh-cn_image_0000002810523280.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEADB257E170BD24175EBBE5CDF4B8583CFEBC9E93482F818BD9B0CAE4D662A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Y6u_a6T1RumBWEcMUxVtfg/zh-cn_image_0000002812744434.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6212BE720492C0C11196D495BDA7BD2FA15A191D55C36C9E70F4D78162F29D85)
 
 **交换数据**
 
@@ -436,7 +436,7 @@ struct SwappingData {
 
 **LazyForEach交换数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/l0Ol5X9wQLWybr6efqypxA/zh-cn_image_0000002838483211.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=275D52530498572DCF7FA01F98589D80F1AB71A150E08A849DA74165EE6E1B47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/MWRbMsw0TU2xYoEP1U6kag/zh-cn_image_0000002840744279.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9708B5A877DF0131FE02C47F2AD59F88D5055BA94D8374BB4AA0B94F351275B5)
 
 **改变单个数据**
 
@@ -508,7 +508,7 @@ struct ModifyingIndividualDataItems {
 
 **LazyForEach改变单个数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8oXs_1-TRHGR180GhZ_ONw/zh-cn_image_0000002810363284.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F419D1D593CBC985FF40AB07C0D6ECC18628DCA09BF62CAFE6412E905E49CF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/NjJKsH_oRw6n3mBFf_Ecsw/zh-cn_image_0000002840624285.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B08A62762C8A626E6F124379CCB3C7D414CA1CAC6FB771E8DA212CF0079CAE4)
 
 **改变多个数据**
 
@@ -586,7 +586,7 @@ struct ModifyingMultipleDataItems {
 
 **LazyForEach改变多个数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/xdZaY3oETMmL0w3dKD2oyA/zh-cn_image_0000002838523183.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B125BCE032AD93BD5AC73018491CAB2D2E13120B3FE5F83CB88C6B96E39479)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/2ZWBI_UrS-y0M2hRrnv-5g/zh-cn_image_0000002812584434.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=900548619A961D0E6D86C7D3F55517EF2B79F187681A13B37702E79364DD1167)
 
 **精准批量修改数据**
 
@@ -674,7 +674,7 @@ onDatasetChange接口允许开发者一次性通知LazyForEach进行数据添加
 
 **LazyForEach改变多个数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/8mmEyto-S3-ojTjmdBK6Iw/zh-cn_image_0000002810523282.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=126508EBDEAE892DD3989049C301B029F45DC5524F30478FD2A1AE7EA8138D22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/BYu-j9cOTBOSvOPotX6WLg/zh-cn_image_0000002812744436.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=1069DA71DA9A97C7FE9F44C40A90D3446A045AFB2F62777EC0AC2B09A1F60CBC)
 
 第二个例子，直接给数组赋值，不涉及 splice 操作。operations直接从比较原数组和新数组得到。
 
@@ -753,7 +753,7 @@ struct PreciselyModifyingDataTwo {
 
 **LazyForEach改变多个数据**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GT6-lvHaQcuL_EHqThbcJg/zh-cn_image_0000002838483213.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6B17C09980E2F967A035960C36C85329D8C7AB3CEE8809D085ABB7FE31BC51C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/IbhjROstRuqQkyRJTU8DxA/zh-cn_image_0000002840744281.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB2643E5F2317998ABE20EAB18A0D1A30AF4D9EC8FF6129D4DEE4D2AC699E3B)
 
 使用该接口时请注意以下事项。
 
@@ -865,7 +865,7 @@ struct ChangingDataSubpropertiesChildComponent {
 
 **LazyForEach改变数据子属性**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/1hy9EBMQSOyb8vTs4PE7pQ/zh-cn_image_0000002810363286.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E98FAD3766E1B2E7BF7905B723686CCAF03B798E4F563FF601302B05F31973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/FQmkkgnJSru27pl5XQt3YQ/zh-cn_image_0000002840624287.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C0FF3D06F43AE77C6AECE81E6C08B3C002A2724017560A15F5384C6EE3B498)
 
 ### 使用状态管理V2修改数据子属性
 
@@ -1184,7 +1184,7 @@ struct DragandDropSorting {
 
 **LazyForEach拖拽排序效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UL_apVaMS_-RYAmqQMiAEA/zh-cn_image_0000002838523187.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AE9A10CCE133B51B524A54F0E44A981468D417214D8F051B3BEDD4329E3CB07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/K6pqAuU0SSu3zjKboIS8Ng/zh-cn_image_0000002812584436.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=08C439CC5E12CA042D62FF86A37856C0A01449ED586735DF34DC97F63AACE54D)
 
 ## 常见问题
 
@@ -1252,7 +1252,7 @@ struct MyComponent {
 
 **LazyForEach删除数据非预期**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/FJYjJLLVSEe7Dl92EJ4tYA/zh-cn_image_0000002810523284.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4117EE8096CBCAA05BCC3D902F28B402496EC3742301300730C38423F2214471)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_Am7F7MZQqWqT-1TASby7g/zh-cn_image_0000002812744438.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EDD58C811DE3209A3FAC8CC43F3B359AA728269D21B5CA1DF5FA7430829DAB)
 
 多次点击子组件时，发现删除的不一定是点击的那个子组件。原因在于删除某个子组件后，该子组件之后的数据项的index应减1，但实际后续数据项对应的子组件仍使用最初分配的index，itemGenerator中的index未更新，导致删除结果与预期不符。
 
@@ -1332,7 +1332,7 @@ struct UnexpectedRenderingResults {
 
 **修复LazyForEach删除数据非预期**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/2SYOKjIJRHq9C--Z_idp5g/zh-cn_image_0000002838483215.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ABAF19DDBBE4A29D7B45CE042FFB2B908A6B25D5C59B4D7F132DD36518B5168)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7aMgmzQLQyadO3Kn-bgDBA/zh-cn_image_0000002840744283.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=1262EC3CFA2D24E7B1DDF4BDBE45BD704659B461145CBDEC51C53B20F8C5C6E1)
 
 ### 重渲染时图片闪烁
 
@@ -1412,7 +1412,7 @@ struct MyComponent {
 
 **LazyForEach仅改变文字但是图片闪烁问题**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/Eu9eWOyVRQeqIDD8GQ9YPA/zh-cn_image_0000002810363288.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=365F68F3C5DCD4CD8316C829C8A5F16DBBEC8462F8A5ECB41C4AECAA02F0F655)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/o99r3tw-TCiK5tvkWSQ0aA/zh-cn_image_0000002840624289.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C0516A616BA65A9548736A7F64E7782727C7B6A73F664814F852E26AD87F0B)
 
 单击ListItem子组件时，只改变了数据项的message属性，但因为键值发生变化，导致整个ListItem被重建。由于Image组件异步刷新，视觉上图片会闪烁。解决方法是保持键值不变，并使用@ObjectLink和@Observed单独刷新子组件Text。
 
@@ -1504,7 +1504,7 @@ struct ImageFlickeringChildComponent {
 
 **修复LazyForEach仅改变文字但是图片闪烁问题**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/hmg-u_F_RnOUnd69RIor2Q/zh-cn_image_0000002838523189.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6085F956E851A55AEC8149446B8AEDAA838C0EB36BC1156796172FA698687F9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/mnI9LWBsStGc5dNsshZr0A/zh-cn_image_0000002812584438.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35518F40126F6205151221D8807CA66414E54A0EA92ED9CEE50B8B8FD1B411B)
 
 ### @ObjectLink属性变化UI未更新
 
@@ -1592,7 +1592,7 @@ struct ChildComponent {
 
 **ObjectLink属性变化后UI未更新**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bZyze7SgQ1qJV7dA1tyHDg/zh-cn_image_0000002810523286.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0148432B15B14A9D8F05D5DAD605151B4ED97E595740CA68FD5620549007748)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IGGN5f_ySciME9X1Nyu17Q/zh-cn_image_0000002812744440.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D87D18F830D138F107EAFBB20792AC8F735C309102E1181E5D1F62EACA16698)
 
 @ObjectLink装饰的成员变量仅能监听到其子属性的变化，无法监听深层嵌套属性，因此，只能通过修改子属性来通知组件重新渲染。具体请查看[@ObjectLink装饰器与@Observed装饰器的详细使用方法和限制条件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink)。
 
@@ -1681,7 +1681,7 @@ struct UINotRerenderedChildComponent {
 
 **修复ObjectLink属性变化后UI更新**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/kXKH68kFTgWK9m0U_VFL7g/zh-cn_image_0000002838483217.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=926648944E112890CBD834781A6E11715893070F484BDCCDE85F5B2F875E102E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/vikEoq_2QKCffx_R8ydlaQ/zh-cn_image_0000002840744285.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED86DB4F2974B10B793C68D4D561980104865DB227E88EEADF487EF6783FC0EC)
 
 ### 在List内使用屏幕闪烁
 
@@ -1759,7 +1759,7 @@ struct MyComponent {
 
 **当List下拉到底时，屏幕闪烁**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/gD1Ys5qTQGOXdh-90SvbMg/zh-cn_image_0000002810363290.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E208753D1F487E51805DEC2E7B7EA76CECAD1E6FF10DB1EC23F40AFDF5A26753)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jFH3WNQGQmS4p-EbCciFJA/zh-cn_image_0000002840624291.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=14BC1001BA55579161B6B8B595384656C794A5D3EC970752443B70A133FB4132)
 
 使用onDatasetChange代替onDataReloaded，不仅可以修复闪屏问题，还能提升加载性能。
 
@@ -1839,7 +1839,7 @@ struct ScreenFlickeringInList {
 
 **修复后，当List下拉到底时，屏幕不闪烁**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/We_JRU6bRFylMfVP8BtDzw/zh-cn_image_0000002838523191.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E3C1EB97EDA54D5F7249B6D27257B0E977899EF8F958915A088919C5B4DEC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/UGUL0xRKRCOvn9jWq7DWcA/zh-cn_image_0000002812584440.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B7CB69E3C120D29D1BDC2B04A66E636A177772437CFE89947892733BB9D73E1)
 
 ### 组件复用渲染异常
 
@@ -1996,7 +1996,7 @@ struct MyComponent {
 
 **点击按钮更新数据，组件不会刷新**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wV0MFTasS3yfwNP8RCLjGg/zh-cn_image_0000002810523288.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A0A2887EA861A67EA36BE3A6E5717CAD0B94D5D3586CE2E3752431FE2E0E9D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/fzyVc-lLTaOi1u8iG13xRg/zh-cn_image_0000002812744442.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6CB7AE81E1D8E8CFAC6B4534A14A6CC8ABB1F47C331E4576A1AAD5362369E2)
 
 LazyForEach依赖生成的键值判断是否刷新子组件，如果更新的数据没有改变键值（如示例中开发者没有定义键值生成函数，此时键值仅与组件索引index有关，更新数据时键值不变），则LazyForEach不会刷新对应组件。
 
@@ -2010,7 +2010,7 @@ LazyForEach(this.data, (item: string) => {
 
 **定义键值生成函数后，点击按钮更新数据，组件刷新**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/3t-HzgWyRvOhP0YIewOQ3A/zh-cn_image_0000002838483219.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DC6056E554F771611A53753FD111B239A89511CFF6D3A4E88E12D549628338)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/kIXHTDf0RVqZJKws1RP7Qw/zh-cn_image_0000002840744287.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=51908050B34C797797BB7F7E18FDBFD70581EEC90BC98F253AF4EA0155D48FFC)
 
 ### 子组件尺寸缺失导致懒加载失效
 

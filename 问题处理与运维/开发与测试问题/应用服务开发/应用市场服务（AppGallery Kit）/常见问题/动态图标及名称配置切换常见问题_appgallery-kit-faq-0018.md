@@ -40,7 +40,7 @@
 
 1. 开发前准备： 使用图标管理服务之前，请先[申请开通服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-manage#申请开通服务)。
 
-2. [通过HarmonyOS 开发者中心配置应用图标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-manage#通过appgallery-connect配置应用图标)：
+2. [通过HarmonyOS 开发者中心配置应用图标](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/appgallery-appinfo-manage#通过harmonyos-开发者中心配置应用图标)：
 
    登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，点击"APP与元服务"，在应用列表中选择已经开通图标管理服务的HarmonyOS应用，选择"分发 > 服务 > 图标管理"，进入图标管理页面，就可以管理HarmonyOS应用的个性化图标，包括[创建图标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-manage#创建图标)、[编辑和更新图标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-manage#编辑和更新图标)、[删除图标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-manage#删除图标)。
 3. [实现应用图标动态切换](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appgallery-appinfo-use)：

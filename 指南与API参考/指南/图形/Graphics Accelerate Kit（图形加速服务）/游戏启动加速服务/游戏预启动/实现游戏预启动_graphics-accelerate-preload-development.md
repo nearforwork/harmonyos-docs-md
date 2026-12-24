@@ -2,7 +2,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/JvB8EuF5Qf2lf8Cmu492nw/zh-cn_image_0000002838524593.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=D30951B0D83F9286920F4757FE2FD03E530E15930E4DED3D897D72B9A98D4EBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/YeJQKHo8TraCoSo7wXbiow/zh-cn_image_0000002812585840.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95C8175EEA5F1708C864B924798B5A836CAB2D331E2ECA4F97F8B255C230833)
 
 1. 游戏启动加速服务根据用户的使用习惯，在系统资源充足时提前加载游戏。
 

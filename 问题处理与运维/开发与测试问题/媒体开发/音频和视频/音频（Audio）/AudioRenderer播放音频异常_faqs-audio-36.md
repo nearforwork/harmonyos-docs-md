@@ -31,7 +31,7 @@
 
   AudioRenderer会调用[AudioRendererWriteDataCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-t#audiorendererwritedatacallback12)方法来写入音频数据，如果数据未能填满回调buffer的长度就放入队列里播放，则会导致杂音、卡顿等现象。如下图所示，因为部分buffer未填满导致存在脏数据影响播放：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tthpNCYSTECGB9-LxmsWCA/zh-cn_image_0000002631174054.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CAE5DCEF4577E0CE571D967D042521566FC9B8D97BFBC5C3C33F46E3DAB19D2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/tthpNCYSTECGB9-LxmsWCA/zh-cn_image_0000002631174054.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F0A980BF1A1608A7A83A73215251D967796320FE31880AE7019FB0D8EBFE169 "点击放大")
 
   此时可以将buffer长度和写入数据长度打印出来，比较大小，相关日志如下：
 
@@ -62,7 +62,7 @@
 
   在没有写入新的音频数据也没有停止AudioRenderer的情况下，则会循环播放缓冲区的历史数据，导致不断输出杂音，影响播放效果，如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eQ5yiM2kSyuXfw3Z1D5kaA/zh-cn_image_0000002661413249.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC55226A8A3E69B8D465417A03DB653972D656232AED65C9BB6BEA90BB3D98C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/eQ5yiM2kSyuXfw3Z1D5kaA/zh-cn_image_0000002661413249.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=06DB437BB037602BC59BB367BB6AFFBD86475F9626E6B3D5CE7C4D602067D082 "点击放大")
 
   打印出日志如下图所示，在没有新数据写入也没有停止的情况下，会不断循环播放缓冲区数据：
 

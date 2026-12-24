@@ -415,7 +415,7 @@ setMarkerAnchor(anchorU: number, anchorV: number): void
 
 设置标记的锚点位置。锚点是标记图标接触地图平面的点，图标的左顶点为（0, 0）点，右顶点为（1, 0）点，左底点为（0, 1）点，右底点为（1, 1）点。例如，在标记X（0.5, 0.3）处的锚点坐标如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/2Qj8VbRZSwKM0jTTuvtU3Q/zh-cn_image_0000002810527046.png?HW-CC-KV=V1&HW-CC-Date=20261217T121207Z&HW-CC-Expire=31536000000&HW-CC-Sign=57394BB6AF3D976AA332FDD263CD0A106886304D5B958FF257F3309B29BEF70A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/NC6uESFpQMyXv944oz69gQ/zh-cn_image_0000002812748214.png?HW-CC-KV=V1&HW-CC-Date=20261221T083139Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC824F04FF023F14B7DF208AE3A3B2B8C958824A56764E539004B6D45274BFC5)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

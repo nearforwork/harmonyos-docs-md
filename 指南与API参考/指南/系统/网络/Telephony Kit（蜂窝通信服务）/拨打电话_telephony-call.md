@@ -28,14 +28,14 @@
 
 > 说明
 >
-> 为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API均提供了callback和Promise两种方式，以下示例均采用callback函数，更多方式可以查阅[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-call)。
+> 为了保证应用的运行效率，大部分API调用都是异步的，对于异步调用的API均提供了callback和Promise两种方式，以下示例均采用callback函数，更多方式可以查阅[@ohos.telephony.call (拨打电话)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-call)。
 
 |接口名|描述|
-|:------------------------------------------------------------------|:-----------------------------------|
-|hasVoiceCapability(): boolean;|判断是否具有语音功能，默认false。 -true：是 -false：否|
+|:------------------------------------------------------------------|:---------------------------|
+|hasVoiceCapability(): boolean;|判断是否具有语音功能。 -true：是 -false：否|
 |makeCall(phoneNumber: string, callback: AsyncCallback<void>): void;|转到拨号屏幕，显示被叫号码。|
 
-observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[接口文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-observer)。
+observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[@ohos.telephony.observer (电话服务状态监听)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-observer)。
 
 |接口名|描述|
 |:------------------------------------------------------------------------------------------------------------------------|:--------|

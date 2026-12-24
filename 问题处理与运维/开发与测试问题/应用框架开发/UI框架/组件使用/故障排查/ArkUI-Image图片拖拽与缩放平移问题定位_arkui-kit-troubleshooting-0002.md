@@ -6,11 +6,11 @@
 
 某些场景下的图片，如PC自由多窗模式下，左侧导航页签图标可以拖动，与使用习惯不符合。异常效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/cI37zz2hR8Ssyk9pcDhO-Q/zh-cn_image_0000002759883744.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=97EE4A388A493E152C45E404CA820D1BA1EDCA760CEDDE1105A7BF3942A35CCD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/cI37zz2hR8Ssyk9pcDhO-Q/zh-cn_image_0000002759883744.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28C9D2EF71374D4F5CECE4033A59595D5C1DEE2C205F8C3DF06DE024533D896 "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，发现菜单栏Tabs组件下使用了Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jisLvs5ZRsCyOkRnZV2VNA/zh-cn_image_0000002789283017.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF5008160592B8F46FFF17955329CCA731A086CC04568393179AB5EA18D85D2C "点击放大")
+1. 使用DevEco Testing-实用工具-UIViewer查看页面布局，发现菜单栏Tabs组件下使用了Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jisLvs5ZRsCyOkRnZV2VNA/zh-cn_image_0000002789283017.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2036DB485D822B6FADA6374A552AE1903C5618188E6528F10BFA04B352637EB "点击放大")
 
 2. 排查代码Image组件中draggable属性值是否为可拖拽状态。Image的draggable设置为true或者未设置，图片都是可拖动。示例代码如下：
 
@@ -98,7 +98,7 @@ struct TabImageExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/LXmMH0A4Sn-iSsopEsw20Q/zh-cn_image_0000002759884290.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A82702CF76984F41D3D0BC4A94B7E3A87A0327038310BF4D390F69B2119EF04 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/LXmMH0A4Sn-iSsopEsw20Q/zh-cn_image_0000002759884290.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3E292C9FAFA7473CEF2E851FDC81494856B98F0145080F6B7A318B7CB7F43D "点击放大")
 
 ## 使用matrix4缩放图片后无法平移至边缘如何处理
 
@@ -246,7 +246,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/MnQviTQDSb-aLbiJZnTrhA/zh-cn_image_0000002760048634.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A45FC39D4E9BD5C3731A6861FBA45D0E8FCCEBC21BB0189E32D4204A79401067 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/MnQviTQDSb-aLbiJZnTrhA/zh-cn_image_0000002760048634.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=A982DCE90A973B1C1AD8EA9D952239BE6BF543C086B58B9935730CBB73106B0C "点击放大")
 
 ### 定位过程
 
@@ -416,5 +416,5 @@ struct Index {
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/7z-cjgcUTLCkl9AtgeO5hQ/zh-cn_image_0000002759888086.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F33C2B357BFD570330CC0982695985251B878EC8D3AC9DB69F2C275D7BD09FCF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/7z-cjgcUTLCkl9AtgeO5hQ/zh-cn_image_0000002759888086.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F10E2510232E0CE263BEE05A948C8BE65A3F19ECA74D731083149D2ED0AE2E5 "点击放大")
 

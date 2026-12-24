@@ -12,7 +12,7 @@ hmdfs在分布式软总线动态组网的基础上，为网络上各个设备节
 
 ## 分布式文件系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/FpaAjMTGSXqtEjqMVBwSBw/zh-cn_image_0000002810364076.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E100921782FCEF4075A94AD3E6752F73011304374F09710F3B5B465DD23422)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/6JLUjoaWR6iZxA0nNkZkrA/zh-cn_image_0000002840625073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82F90275C7F7CA020FA0ACFCB53B4B9964883D35E4B6699D62A5069A211BE75)
 
 * distributedfile_daemon：主要负责设备上线监听、通过软总线建立链路，并根据分布式的设备安全等级执行不同的数据流转策略。
 

@@ -4,5 +4,5 @@ Screen Time Guard Kit中的应用访问限制功能，支持根据接口传入�
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bjOFzH3jRu28jVgkteQVCg/zh-cn_image_0000002810365172.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D939649EEAE6225FE46AF8B379A59CB2E7B969CF8D32F514D5A334942FE42CD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/c1s4MOCITxKmGLF67obfoA/zh-cn_image_0000002840626173.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3A2B12F737132462CE17489FAF08FFABC5E22CE8B5D4A7275B822BE02522D5)
 

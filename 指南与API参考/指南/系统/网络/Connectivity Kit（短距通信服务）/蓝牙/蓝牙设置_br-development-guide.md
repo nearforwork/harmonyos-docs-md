@@ -76,7 +76,7 @@ try {
 
 系统弹出对话框并提示应用"想要开启蓝牙"，如下图1。若用户同意授权，将开启蓝牙。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/rBIhgtMPSI2VHAqrw_vH0g/zh-cn_image_0000002838524173.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE25069B5A45E7E1743C06980B879746B0519FD1314A1270F5CCD6D37B2FED89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/qp0KOZHrTS2R1p1yAeNF8Q/zh-cn_image_0000002812585420.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=803879E5D29EFAE46E4A2959896EE267C16717C0AB3E64C96BD3381CE332D4D4)
 
 **图1** 开启蓝牙对话框
 
@@ -99,7 +99,7 @@ try {
 
 系统弹出对话框并提示应用"想要关闭蓝牙"，如下图2。若用户同意授权，将关闭蓝牙。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/zlwSd7vlQ-qDtHIZL_K8Jw/zh-cn_image_0000002810524272.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D5536865FE17867CB54ABECD983428F835DDBA20F6DD86B4A49584124AC75D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KD6oQ7X5Sgeak4fE--rIKg/zh-cn_image_0000002812745422.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF641E3A37644966AB23A1E21845716DB8A6940AF0F39A3B8C5009DBAB45527)
 
 **图2** 关闭蓝牙对话框
 

@@ -48,8 +48,8 @@
    #14 at initialRender (entry|common|1.0.0|src/main/ets/components/BillComponent.ts:45:1)
    ```
 
-3. 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eKWulqAESSy8LWvSIXsqcA/zh-cn_image_0000002628316280.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=2713F7C66C68787ED7EDE4554A79CEC7E215304A4E4EC3A066F6A8AF6C61A273 "单击放大")
-4. 框选主线程29310中preload任务所在的泳道，其中绝大部分时间都在执行MeasureListItem节点布局任务。过滤MeasureListItem任务，节点布局任务执行总时长达到6.8s，任务数量达到823个。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yB92R3j5TkquOY8wNc8Kqg/zh-cn_image_0000002658675509.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D419ED5C0E8B43AB8D41916A684058EF7FE49E8EB4DD205F3DDE934D316A575 "单击放大")
+3. 使用HiSmartPerf工具抓取该过程的Trace信息，从Duration可以看出preload任务执行时间达到9s。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eKWulqAESSy8LWvSIXsqcA/zh-cn_image_0000002628316280.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4A61739EA705E76AF961933363FFB379484EBF672BD0CA042B9AA85221D42E "单击放大")
+4. 框选主线程29310中preload任务所在的泳道，其中绝大部分时间都在执行MeasureListItem节点布局任务。过滤MeasureListItem任务，节点布局任务执行总时长达到6.8s，任务数量达到823个。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yB92R3j5TkquOY8wNc8Kqg/zh-cn_image_0000002658675509.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C1AE1EB1A3F0575B0CFC20D5CC55C9E1C456369880B53C03219CFA8FF94693 "单击放大")
 
 5. 部分节点布局复杂，布局时间达到525ms，且节点数量过多，结合ListItem的使用场景可知应用在加载列表项时没有采用懒加载的方式。
 

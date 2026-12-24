@@ -10,7 +10,7 @@
 >
 > 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/QtvvIDj4QBGBfTrgbjSDJw/zh-cn_image_0000002838484835.png?HW-CC-KV=V1&HW-CC-Date=20261217T121134Z&HW-CC-Expire=31536000000&HW-CC-Sign=07082C35C1A0ECC317C49438B2728DD51BD56413E08853F445274A872DA617E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/gTNKIna2TemTFzHOBTc33A/zh-cn_image_0000002840745899.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF2EE9294DA14C2A1C8B6B32602D42189C16177A3DB10178B697B13F3C7FEEC)
 
 **展示商品**
 

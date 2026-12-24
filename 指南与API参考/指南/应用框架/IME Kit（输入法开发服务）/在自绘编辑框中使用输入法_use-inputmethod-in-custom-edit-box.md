@@ -135,7 +135,7 @@
 
    在应用的entry/src/main/resources/base/profile目录下创建配置文件easy_go.json（示例文件名，可自行命名）。在[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)配置文件中添加easyGo字段，并指向引用的easy_go.json配置文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/oLsK-sftSQ-IbftaZJe-mg/zh-cn_image_0000002838484081.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C05A9AF50E7C16ECEADEC197E69691FBF42A18A10BEF7EC3B5F395B502C4DCB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/4thkF9mhRqef7X5fbL6Rrg/zh-cn_image_0000002840745143.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=473A36D0708FD03AA4DE3D2DCFB42C4C0C5B07241B76069246F880C3F70DB114)
 2. 增加物理数字键转换配置
 
    在easy_go.json配置文件中，配置自绘编辑框接收数字物理键盘输入能力相关属性。
@@ -206,5 +206,5 @@ easy_go.json是一个标准的Object类型JSON文件，整体结构分为两层�
 
 ## 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Qrp93T_ySVmZ49ybDlzHfw/zh-cn_image_0000002810364154.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50FA2B40A62B4923F96E31DDEBA124BB2A3A2CC9F01228EA912A02EEB87F8D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/nfOmDYyeRlCmg-srQdotUQ/zh-cn_image_0000002840625153.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71AF4A37A21D1697CA676620A72926EE625DD6345B90059AA9B1AD958123DDD)
 

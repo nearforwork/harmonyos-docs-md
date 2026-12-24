@@ -24,7 +24,7 @@
 
 自定义组件生命周期受状态机限制，每个生命周期回调函数仅在特定的状态转换阶段才会被调用，比如@ComponentReuse的限制条件是从CustomComponentLifecycleState.RECYCLED到CustomComponentLifecycleState.BUILT阶段触发，@ComponentAppear仅在组件处于CustomComponentLifecycleState.INIT状态时触发，流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Mfe0xc3fSGGEDsyHlZC-ig/zh-cn_image_0000002838482981.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF580EFC8EDF91E4C4C1CD2B55AC146403CB2CBD11C76983D9809B7C15AF83E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4rkGWzC8Q1qMG51lwd-bGA/zh-cn_image_0000002840744047.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F652F38E9690F26EEEC5CC107F776BB25B1E7F1F57F332BB5B088CC9A2E142D9)
 
 ### 自定义组件的创建和渲染流程
 
@@ -124,7 +124,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/rHkOspFWTBSSH1VwdAu_qA/zh-cn_image_0000002810363054.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5698D276CB947345E9E0CD812B134A7AC64A0BC6E72E1F341AB1476EC55971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1COXUjSzQjCGOnfVF9TkcA/zh-cn_image_0000002840624053.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC2103C0D8D339DBA42087A3586267502E6CB5D8B7D18B034EA5F60641068A2)
 
 上述代码建议按以下步骤执行。
 
@@ -368,7 +368,7 @@ struct TabsComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QsYVa1QtRLao98q962xgiw/zh-cn_image_0000002838522953.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B960CB4986B2E7B0BB2B14E8D917F1FAB405DE938B64B6165A37ACE8BA923CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/DP9_inP2QUSXGTtCyKu_lg/zh-cn_image_0000002812584204.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0BC5424C117CE81F5AF897F72DB9B839C7D0719C7706B6D9D5B4A7AD0C9D72)
 
 **场景说明与日志输出：**
 
@@ -528,7 +528,7 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/mK9W2EAmQU-gkTvohFayPA/zh-cn_image_0000002810523048.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=C38A1309BE4E54EDCBB27B80EF1246AD9FFA18511203938D0B8D0838F9787F06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/NLW9fv7sRT-xV3RNF9gFmQ/zh-cn_image_0000002812744206.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=32BD42ABF1200864335ED4D1DFA3E28083F5DDE6DD178DA6C245B8A610F47849)
 
 **场景说明与日志输出：**
 
@@ -590,7 +590,7 @@ struct MyActiveSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/iVk37mGeT6KXGp-CRJ3PCQ/zh-cn_image_0000002838482983.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=094103A31F03385EED615662358C270696793ECCACFCDAB8552EAF200DEA4D31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/-bGZmLV8QFKZI0IbvJxiXg/zh-cn_image_0000002840744049.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36529372A5962466F04D395D40F75723EFCF1A883CD969BF3E28656C2D7302D)
 
 **场景说明与日志输出：**
 
@@ -738,7 +738,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MSz6gHXQRIyp5PplcQGigg/zh-cn_image_0000002810363056.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=653A9B838D8AC3D89C882DF73BB5F9B2EF2974CF98E00DBAB48D15FD4459B118)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/4A2lPGo5QdqS4KBsHlG8JA/zh-cn_image_0000002840624055.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD78B0271E28EF998543D7C90E5990CC0093848AF6D135C586D1B77955B38AF)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期装饰器装饰的函数（myAppear / myBuilt / myDisappear）。
 
@@ -780,7 +780,7 @@ Child myBuilt
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/S1xudaqUT_yl8BDQcUDCkw/zh-cn_image_0000002838522955.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC98F167B7F228307E89F509854AB53FC6B1F290384B7768920CDF418C61EA62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/VfUU4LLjRvyAdcEvVWg8ag/zh-cn_image_0000002812584206.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACB9A78953A912861723CB395DB208F4E55597179EAC5F819DB5BBE99CA467CA)
 
 ### 自定义组件回收复用
 
@@ -927,7 +927,7 @@ struct GrandChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/qeSYz8hsQ_OrnuC7acp5gw/zh-cn_image_0000002810523050.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3ACD0D4504728E23279681FCF7AA6AAD3D5331145EFCCB067B53A26BCDD6A0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/KyWx4U45QK-eL4X12WreUQ/zh-cn_image_0000002812744208.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4FDD334E2474B61882C2C376F34EAE64DA6601C5197AF01BE0D4BC7BDC3D1A3)
 
 以上示例中，Index页面包含自定义组件Child，Child组件包含自定义组件GrandChild。Child和GrandChild分别声明了各自的自定义组件生命周期装饰器装饰的函数（myInit / myAppear / myBuilt / myRecycle / myReuse / myDisappear）。
 
@@ -1042,7 +1042,7 @@ export function unRegisterObserver(lifeCycle: CustomComponentLifecycle) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/m-7kWHA4TSalsV2_lzKRTg/zh-cn_image_0000002838482985.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C3EBE4FFE853B8CB91FA7B8A9113CD19240D8431F1802E08CBDB281A1A3BA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/pvAr9C3_TQ6BmKH_p9BVAw/zh-cn_image_0000002840744051.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=812F25E84E1299B76AC855554BFEA872C1FBA2A057CF83036102D3AA200A6AAC)
 
 在@ComponentDisappear装饰的函数中解除注册监听，所以监听器无法监听到aboutToDisappear。
 
@@ -1221,7 +1221,7 @@ export struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/7xZBardOTw-1GB-z2H_hWQ/zh-cn_image_0000002810363058.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0859E6C7B4FDC9C14C54D677717B7745E65AF0B5DE27D1107D297DFD388672B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/fSzKbLBITiymoAYqcUYvkQ/zh-cn_image_0000002840624057.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1E173278220E18795B12E11462C48E0DE4E04BAEB2C76EBB50A0D680077F0C)
 
 启动程序后，先按start按钮，此时只有Swiper缓存的五个节点开始执行aboutToAppear和myAppear，非缓存的节点未触发aboutToAppear和myAppear。
 
@@ -1349,7 +1349,7 @@ struct ReusableComp3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/c1PIRQCGTtef1wVqrnUVYQ/zh-cn_image_0000002838522957.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50585650E76A4FD1713848D0A1A97A2BD50D43EC6D51C66FF47874EBAD61FF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/xieT6IjCQZqnOOcK9Y4kSA/zh-cn_image_0000002812584208.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=10DF1290869BFFF0A91ABB5F18AC1996F99B202C7AE6F5536F5C84E46770C5D5)
 
 按下change flag 1按钮，此时ReusableComp2进入回收状态，再按下change flag 2按钮，此时ReusableComp3第一次被创建，此时日志输出信息如下：
 

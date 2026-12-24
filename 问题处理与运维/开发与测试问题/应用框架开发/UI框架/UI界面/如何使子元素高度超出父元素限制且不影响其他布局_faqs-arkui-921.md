@@ -11,13 +11,13 @@
 
 示意图如下，下图中的图集描述需要点击向上展开，并且遮盖上方元素而不是把上方布局压缩：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FSrlFLs4RFGUye33Ik31zg/zh-cn_image_0000002658799559.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9E188D75519B795BFF0903D625B689331C66B08514B00CB9669198839050453 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FSrlFLs4RFGUye33Ik31zg/zh-cn_image_0000002658799559.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=493A8649FC4FA4F8299FF75F2C78B48BE29715649A67B3A2A3C3BA6C635C8380 "点击放大")
 
 ## 效果预览
 
 |文案内容少，点击Add按钮之前|点击Add按钮后子组件高度扩展到父组件，布局不变|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/I_V580hQQgmDpxBWoM6Lbg/zh-cn_image_0000002628560202.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA37E2725B0C8C4C23361C560EA5471A1C742980C479E87183BF035D3107256 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Mz9zMhblR3ydQs8eS-XcBw/zh-cn_image_0000002658919507.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB4F1A5C4802AE7249134A68422C775F844D60C3EA7CAF1073415B29370CA00 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/I_V580hQQgmDpxBWoM6Lbg/zh-cn_image_0000002628560202.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=285B600E1E4EA40E98DB18CB66A7B453F9CE40921027C5855CEFCA71FBEF9A84 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Mz9zMhblR3ydQs8eS-XcBw/zh-cn_image_0000002658919507.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=56ECB3944D836C9639AB6374AA23EF80D2F485C295BE0E7E959342E049C06493 "点击放大")|
 
 ## 背景知识
 

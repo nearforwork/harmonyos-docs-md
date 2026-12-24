@@ -10,7 +10,7 @@
 
 应用/元服务后端构建典型场景：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gvJPQdGCQ1G_vjHO4r8xag/zh-cn_image_0000002658794005.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDAFA22FF6D3AE8D9CEC5BB854EC6F7C292856EFC89B184EF33F706A343AF508 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gvJPQdGCQ1G_vjHO4r8xag/zh-cn_image_0000002658794005.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=74532BDEDDDA332F84977DD9ADF5CECC80AC5E6181D0011FC5A60F4081A9B855 "点击放大")
 
 ## 解决方案
 

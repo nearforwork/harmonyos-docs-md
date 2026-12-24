@@ -4,7 +4,7 @@
 
 进入应用时状态栏颜色由白色突变为黑色，退出应用时状态栏颜色由黑色突变为透明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vEgwXpXHSzCN-WxrvjZ9lQ/zh-cn_image_0000002628661000.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D895F81BEB12172160966068B210BF7C33B418A894A56341E7B8FE1B9102CBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vEgwXpXHSzCN-WxrvjZ9lQ/zh-cn_image_0000002628661000.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF03C024968B4934902DBE2905E89B9923FA8CBC4BBD17AB8B2720E2C2BD7E50 "点击放大")
 
 ## 背景知识
 
@@ -100,5 +100,5 @@ struct Index {
 
    效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ja6xzplQQGWK8cCZZ1kh1w/zh-cn_image_0000002659060261.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=87234AB834856FE2B636647882198C6CCC4530869F812CDEC779D2E4FD532E82 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ja6xzplQQGWK8cCZZ1kh1w/zh-cn_image_0000002659060261.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43ECAA0FB5E2A53E83D49B9115128BA1C7FC0D0BE7FD78D1B48C0A3BEE03425 "点击放大")
 

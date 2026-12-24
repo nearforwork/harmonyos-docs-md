@@ -23,10 +23,10 @@
 
 ### 新增游戏道具
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/sd9tpvBWRwiqaULg9vKnTg/zh-cn_image_0000002768083025.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=880CCEA2F92FE657AB150D7758F80E971A7D5FBFA5109C9ABF9704A93BDE1CAB)，在筛选列表中选择需要新增道具的游戏。
-2. 选择"推广运营 > 产品运营 > 游戏道具商城"，进入游戏道具商城页面，点击"道具管理"页签的"新增道具"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/K7aJ8lUXQ-Cd0E8xPW5pbw/zh-cn_image_0000002746826934.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9057FA6C89CA72988202A1A83DF71A320829539AED595555DD5D1F1BCFA509FD)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/sEy4HPRMRD20dFxqlJU5NQ/zh-cn_image_0000002768083025.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5497EE2AAED18D51F165618308300628C578C3FA28D4B0AFC5ACDE2F5ED3176E)，在筛选列表中选择需要新增道具的游戏。
+2. 选择"推广运营 > 产品运营 > 游戏道具商城"，进入游戏道具商城页面，点击"道具管理"页签的"新增道具"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Gf29YnUdTfGIAfgTdCq1jQ/zh-cn_image_0000002746826934.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1535739415A22CD31A19A67DA652BB9E4A0CCFC36100C3DA0E0A408816B176EE)
 
-3. 在道具商城详情页填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yeFLOm2STNuwY-EaoYgb0A/zh-cn_image_0000002660525093.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=143BE35AACBC44C105B30D0CE5150C36D3B30A669F24B698D31F1230D0E73EFF)
+3. 在道具商城详情页填写信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/BWS1jgr1RMi0axzYpOjrtg/zh-cn_image_0000002660525093.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A585A98A44FB7EE7078FDBCEAE9C8A182A1742D9A77DD43F4B656C9A19B300E)
 
    相关参数如下表所示
 
@@ -47,7 +47,7 @@
    |用户限购信息|限购周期及数量|选择限购周期： * 全局 * 每日 * 每周 * 每月 填写限购数量时，请输入正整数。|
    |道具生效信息|生效时间|下拉选择生效时间指定方式，并设置道具生效时间： * 审核通过立即生效：将在审核通过后立即展示。 * 仅指定开始时间：已审核通过的道具，将在指定时间后才展示。 * 指定开始和结束时间：已审核通过的道具，将在指定时间段内展示。 * 仅指定结束时间：已审核通过的道具，将在指定时间后不展示。|
 
-4. 填写完成后点击"提交审核"。提交审核后，华为工作人员审核游戏道具申请预计需要1~3个工作日，请耐心等待。审核结果可在道具管理列表内"道具状态"列查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/S1bBI4roQ76pEf-BZm9sQA/zh-cn_image_0000002630245864.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=74770164CDFACB792380E2E67117968C65F465AD5BAE2AF85EDD2A8D62B2A482)
+4. 填写完成后点击"提交审核"。提交审核后，华为工作人员审核游戏道具申请预计需要1~3个工作日，请耐心等待。审核结果可在道具管理列表内"道具状态"列查看。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Amq5zs42TN-lXvJ9ekrVdA/zh-cn_image_0000002630245864.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=494C25986F71B0A9C9BB14C7DF010F8516C77DABBBC3A56EB3ACAAECE0C197AA)
 
 ### 管理游戏道具
 
@@ -59,21 +59,21 @@
 
 * 下架游戏道具 处于"已上架"状态的游戏道具支持下架操作，在"操作"列点击"下架"，在下架确认弹窗内，点击"确认"，道具状态变更为"已下架"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/VBzBURWhTaylvigQBkx_yQ/zh-cn_image_0000002630405772.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6733ABDD0F45EE436A6564609E327AD3701788D8FFE2B597F1312000511BD7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/zSWAxf-WSpKm255tKBemMg/zh-cn_image_0000002630405772.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFE5B756EBDFE85C905CB961A34751CD6D569F6D4FCB13A97F35E3DFD2B1947)
 * 上架游戏道具 处于"已下架"状态的游戏道具支持上架操作，在"操作"列点击"上架"，在上架确认弹窗内，点击"确认"，道具状态变更为"已上架"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YP_XbBceT4uIqEIry-5x5A/zh-cn_image_0000002660645025.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E292301C3E93B2E243B270F2445767F9F1FA73F67FED05254D7C38A1DE43CB41)
-* 查看审核意见 处于"审核未通过"状态的道具，点击道具状态列![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/GqMPUNArTG6RUMPq-xSteA/zh-cn_image_0000002660525095.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=76FCC10E4BF0E181B3B939907B082681D5717EA7BE646C5036E1DE1528894A3C)查看当前游戏道具的审核意见。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nCkaQdZlTOuWHckt0O6gBg/zh-cn_image_0000002660645025.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1992BDE7968BED4EFA964136163DA6C2CA9B84A9A66DC3C6CA491C24A7A6EE01)
+* 查看审核意见 处于"审核未通过"状态的道具，点击道具状态列![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2arV5HxuQBq7C--9SsYq4g/zh-cn_image_0000002660525095.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=76D61C429035FDB2B96440BFF4F5935FB03FA4B29BCA075BE4224C08428A553A)查看当前游戏道具的审核意见。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/f39A-uPIQre4n719CDGejw/zh-cn_image_0000002630245866.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC94BDBA5B8479B2FAC27E315385AB289EB216CAF526EA5FE5105DEA97B7C3B)
-* 调整游戏道具顺序 已创建的游戏道具支持调整顺序操作，点击右上角"修改顺序"按钮，在弹出的全量道具弹窗页面对所有道具进行顺序调整，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/mzMTsEOcRtqlOfyvLMRe4Q/zh-cn_image_0000002630405774.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=390B17F50E81D6DCEC61A5FC88C9D463209D5BFA6E873D21939A7C4C3219C7C0)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/TOCdZ3fRTKq90e055cWbQg/zh-cn_image_0000002660645027.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=164809EC848872438BE14382BE686BA4DE4F890E53759CC07AE30781BF771B4F)上移或下移游戏道具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/t_uJXjEIRReY9MJX_0k5JA/zh-cn_image_0000002660525097.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44FD89CDAB6F84A243D64FFCBF511001A2B62752316ACEBDD761F908113D550)拖动道具至列表任意位置，并点击确定，道具将在HarmonyOS 开发者中心道具列表页以及客户端游戏店铺页按调整的顺序展示。
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/d6vm0v6wQ0SJyZ8jZKLOmw/zh-cn_image_0000002630245866.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C76CADD8CA81D6EBD9C85BA617DACB4D6C5B5A4C3B85C12BB92771905B2AB3F)
+* 调整游戏道具顺序 已创建的游戏道具支持调整顺序操作，点击右上角"修改顺序"按钮，在弹出的全量道具弹窗页面对所有道具进行顺序调整，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9il5Md3nSlisENvww0TKUQ/zh-cn_image_0000002630405774.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A6E0EC2DC93F2352E0A04DBD76AAC6DF4D7D45914C93E751C481869DB18738)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/xpnlXpLfQ2i0xuSfn9PJvw/zh-cn_image_0000002660645027.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=46433E78A08C1FB62E0FAA205176DF1969A63557EAE24C7D2B8D22D279E7F3A1)上移或下移游戏道具，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/IXxEVa-MR7i4m8FNNMfO2g/zh-cn_image_0000002660525097.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=226A3CDAB691A7D5CCE34ABA3D0B770643CC98011D8326B14988C12FC4D0D6C5)拖动道具至列表任意位置，并点击确定，道具将在HarmonyOS 开发者中心道具列表页以及客户端游戏店铺页按调整的顺序展示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_6GxXdYZQDu0QBAswvZGNw/zh-cn_image_0000002630245868.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82C015383EF8970303FD604F20C2A030D14208C8198AFC9259A07D34574390F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/P3RfihVSRMi9wuutpoC5Cw/zh-cn_image_0000002630245868.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CDED4FB6546E9F1C6EB762104B7AE8CC3C003DD1E5A8154DA9AE713684D1653)
 
 ## 接入配置
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/wbIvhapxTlS5Cl7FMmNsrA/zh-cn_image_0000002738605388.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=470668E5CDDB5EA2532073BCAB3DB59856E81567CCD8E4F3E7B0D12AF5674936)，在筛选列表中选择需要新增道具的游戏。
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/jnyxiEjnTFiPo5hsTdMOBA/zh-cn_image_0000002738605388.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=670200F6AEB7126DA0A24D67E7D2C6ECC4D268805672AFFC5DAAE6E502CDA11E)，在筛选列表中选择需要新增道具的游戏。
 2. 选择"推广运营 > 产品运营 > 游戏道具商城"，进入游戏道具商城页面，点击"接入配置"页签，配置查询区服角色的地址以及用户下单后用于查询用户下单信息的地址，供华为服务器调用[查询玩家区服角色接口](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-propapi-getroleinfo-0000002355255377)和[下单接口](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-References/agcapi-propapi-order-0000002321296666)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/4gMZB14eQmKzj5o0KLjD9w/zh-cn_image_0000002746667240.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5880F59177B30C76F484C0844ABEC48B8AADB974A5883829ED7472FAD4A53E8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QFO4HmdaQdyj3IGNSJ1aKQ/zh-cn_image_0000002746667240.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FAA78EDB51007E9BCF4D2BC9C5F6D6EF6BB5EB8F561BAE46735AB2811F449C8)
 

@@ -1,6 +1,6 @@
 # 意图注册
 
-1. 确认需要使用的意图之后，工程中右击"entry"目录，选择"New > Insight Intent"新建意图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Y-GUyYtiQ4mDwVC1GSI6cw/zh-cn_image_0000002719090430.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D40528E4A1B18AC2A1450F5C440CCF5674E187AEF8E574588EBEE576FD11136)
+1. 确认需要使用的意图之后，工程中右击"entry"目录，选择"New > Insight Intent"新建意图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Y-GUyYtiQ4mDwVC1GSI6cw/zh-cn_image_0000002719090430.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6255B42DCE8BBBE41D83BB1A25926E9EADF932735B2BBCDE678CD5DF4854E3F)
 
 2. 在配置文件（#PROJECT_HOME/entry/src/main/resources/base/profile/insight_intent.json）中配置意图。以"旅游"垂域下的"查看旅游攻略"意图场景为例，"insight_intent.json"文件配置示例和说明如下。 说明
    >

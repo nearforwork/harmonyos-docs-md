@@ -4,7 +4,7 @@
 
 在进行元服务开发时，新建初始工程或启动元服务后，DevEco Studio的HiLog控制台中会出现连续的错误或警告日志，核心报错信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/TC3EbYwtQx2MDD1kIAuWgw/zh-cn_image_0000002658797845.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=934B3AFFAFDD3893CFA060BED492FB32AD900467DD5330A788B5035291009F9E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/TC3EbYwtQx2MDD1kIAuWgw/zh-cn_image_0000002658797845.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5EE32193F709F58B3EE4924686F8CB8B6194B7A57044C7FCD3DF578B3B133B1 "点击放大")
 
 同时，日志中通常会伴随多条底层状态同步的回调打印（如setCustomCallback notifyBgColor、setCustomCallback notifyMenuSafeArea等）。
 

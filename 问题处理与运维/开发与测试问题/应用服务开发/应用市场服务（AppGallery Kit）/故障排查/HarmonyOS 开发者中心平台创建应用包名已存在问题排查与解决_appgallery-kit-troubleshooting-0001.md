@@ -28,7 +28,7 @@
 
 1. 确认当前HarmonyOS应用包名与其他平台的市场应用包名不一致，可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)确认其他平台的应用包名。
 2. 确认当前账号下是否存在同包名，可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)确认是否存在相同包名的应用。若同包名应用为同账号下尚未上架的HarmonyOS草稿应用，且该包名已用于其他平台应用备案和电子版权证书，需要优先保留该包名，可参考如下方式处理。
-   1. AppGallery Connect平台规则不允许HarmonyOS应用与其他平台应用共用包名，无法通过关联、认领或后台处理在保留HarmonyOS应用的同时让其他平台应用使用同一包名。
+   1. HarmonyOS 开发者中心平台规则不允许HarmonyOS应用与其他平台应用共用包名，无法通过关联、认领或后台处理在保留HarmonyOS应用的同时让其他平台应用使用同一包名。
    2. 放弃该HarmonyOS草稿应用（不删除，仅搁置），新建一个使用不同包名的HarmonyOS应用。
 3. 当前预发布账号为企业账号，但开发过程中由个人账号创建了相同包名，则参考如下步骤执行：
    1. 在个人账户下[删除应用信息](https://developer.huawei.com/consumer/cn/doc/app/agc-help-maintain-delete-0000002271413701)，包括APP ID。

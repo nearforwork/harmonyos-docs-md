@@ -37,7 +37,7 @@ struct PageOne {
 
 场景一问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g1dMnOJ0RpeHrTR-3Wz8iA/zh-cn_image_0000002628407346.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D0E7EF4C4989842CE15A569761FCE8A83FBE18FCD4CE042A07D059E2E4A8B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/g1dMnOJ0RpeHrTR-3Wz8iA/zh-cn_image_0000002628407346.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=D079E00E5F0B620C1152C85E795E311D0268F3B470F5C25F1F9881F173BB05A0 "点击放大")
 
 ## 背景知识
 
@@ -99,7 +99,7 @@ struct PageOne {
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ShgoZWYGSxKLV-HY9oKd9w/zh-cn_image_0000002628567244.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=B123D4F7CC75926333FBAE7DA7CAFEB01BE372D544114163167155E1F8E4F5A9 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ShgoZWYGSxKLV-HY9oKd9w/zh-cn_image_0000002628567244.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D15E3477BEE7F890369A9D8FE0B0AE83D22F2E96AA34C4D0CBF819D482B97C "点击放大")
   * **方案二** ：为value属性添加一个初始值。
 
     ```ts
@@ -133,7 +133,7 @@ struct PageOne {
 
     效果预览：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WwUkWjlbT-OZZvgye9gtMg/zh-cn_image_0000002658926557.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC979913769399A7B0D5D0BED079536F734A14005CE2FF33FFF5AA6BA881A6F "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/WwUkWjlbT-OZZvgye9gtMg/zh-cn_image_0000002658926557.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC324F228B64F2B93684ABC9E3E4FDA5C710A43BFC1FB3EC7D7A2BCF42DFB24 "点击放大")
 
 ## 常见FAQ
 

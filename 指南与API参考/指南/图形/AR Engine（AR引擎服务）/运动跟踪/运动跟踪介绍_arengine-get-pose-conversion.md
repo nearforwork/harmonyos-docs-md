@@ -6,7 +6,7 @@ AR Engine通过获取终端设备摄像头数据，结合图像特征和惯性�
 
 **图1** 6DoF运动跟踪能力示意图（红色线代表设备运动方向）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/5b0yDGZFS-aGpLK29kFLEg/zh-cn_image_0000002810364564.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1BBCF0C966669A977BC4AC679309070DB59199BB01994147D80AC15137857F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/G_JzJhPiQauLMXyMbxglsw/zh-cn_image_0000002840625565.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A7D51929F986FAC20F2F9F6D92AB19A57D98DEA39BE9C4E416F0301265FF26)
 
 ## 世界坐标系与位姿示意
 
@@ -14,15 +14,15 @@ AR Engine通过获取终端设备摄像头数据，结合图像特征和惯性�
 
 **图2** 世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_Dtu_s_RRHKee03fQcyX4w/zh-cn_image_0000002838524461.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FC7976144EF8BD2BC3FABFDAEE5A5F3928BA9BC7273B0740F6A61C0AF79FC12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/lnNRBS8wSMWlSOgSYtxqmA/zh-cn_image_0000002812585708.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B26558773881CD7C595C5064AE5D8CFE7B83F72F92C9FBDB839589D9FEE61BF)
 
 AR Engine会自动完成世界坐标系初始化。
 
-在AR Engine中，设备位姿由一个7维向量描述，包括旋转量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/R_NfTdyVSla61jgZOw0PyQ/zh-cn_image_0000002810524560.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCEDDAD29C47F3382CB5243862384CF59FFDDFAB2D9DF88857C142687D572B36)和位移量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Nn1rpJpVR3Kc2rMnTkfQcg/zh-cn_image_0000002838484493.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=1735556B52480E2EB06A0B9D7A5390C6749EEFDA244DBF41C27D90F667181C6E)。其中旋转量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/euh6kUpXQXuufh79SU18uQ/zh-cn_image_0000002810364566.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=680E85CD7931DE76FC0DE818C67DC69AA1DC14DAF7A8A27AA7C99044C8FD6FAE)是一组四元数，描述了设备相对于坐标原点的旋转状态；位移量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/75t8XIFjSaaExh6rI2HK4A/zh-cn_image_0000002838524463.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C64F247A0DE9F641C5BF0F3729626BAE99F32AE6F32FF7A01C0BDCF0FB31E6)是一组三维向量，描述了设备相对于坐标原点的平移状态，如下图所示。
+在AR Engine中，设备位姿由一个7维向量描述，包括旋转量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/FF2PcNS2TWmf3x0PoISnKA/zh-cn_image_0000002812745712.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B233E31A915E5EB900768E09CFA04B68E6584D1EAD456D679D2EF009BBC4253)和位移量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/50pYArWaTyWfdSBneGC7GA/zh-cn_image_0000002840745555.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4674567F54D7F2CB5ADA17E4AFE1C55DDE6FAEAC7EF0AAEC5B4A71C3EF365AE)。其中旋转量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/SVAuEr2JRSi9b_v5n2S74w/zh-cn_image_0000002840625567.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE637CD780F42F8EA5F08D51454991A710C4FC325B9CB4F56EAB8E01607244CA)是一组四元数，描述了设备相对于坐标原点的旋转状态；位移量![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/OOgJHkhQTc68gJ_svr2LoA/zh-cn_image_0000002812585710.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=20B71B4C718B0FFB8A04C88F426769D38070DD3AF01980A919A95A6072A459F6)是一组三维向量，描述了设备相对于坐标原点的平移状态，如下图所示。
 
 **图3** 设备位姿的旋转和平移变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/KWADB0dYT5iAGovp8DeykQ/zh-cn_image_0000002810524562.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=53ECF1A8D101A7111400E5A8CCD79FE300348696EE6FB819FC25F567D90AB59F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/3cL_fpKlQB-jdYKglXDA8g/zh-cn_image_0000002812745714.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=778FE95B4291709EC997243D739B2F44249276521F62F30D3DF9920CF2CC30FD)
 
 通过旋转分量和平移分量，可以描述设备在空间中任意时刻的位姿状态。
 

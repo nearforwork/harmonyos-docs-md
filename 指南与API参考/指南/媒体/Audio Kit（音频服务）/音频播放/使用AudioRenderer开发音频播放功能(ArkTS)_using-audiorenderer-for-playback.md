@@ -22,7 +22,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
 
 **图1** AudioRenderer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/hmtpuc-cSMO7vK_srosFRA/zh-cn_image_0000002810364424.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9BB850A5150BF6056A360D2CF504F0ABC06E1B849008C890CDB5DFD01E784E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/zuImD7reTn-YRFzUNNuw-Q/zh-cn_image_0000002840625425.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=620BEB90E6CC44D25B554777193F816CC08ABD461992893033BC37E4568DF91E)
 
 ### 开发步骤及注意事项
 

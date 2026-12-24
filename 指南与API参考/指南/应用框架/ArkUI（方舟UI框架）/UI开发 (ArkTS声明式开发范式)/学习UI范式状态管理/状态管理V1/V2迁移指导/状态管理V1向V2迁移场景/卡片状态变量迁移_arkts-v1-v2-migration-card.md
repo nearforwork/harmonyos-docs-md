@@ -160,7 +160,7 @@ onFormEvent(formId: string, message: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/5XTQPiOzTjKWf7cZ-P-eow/zh-cn_image_0000002810523248.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E330C4C1FAE386CBABB4423E309F0F0B30C8EEB9BE87A235177A772693EE25E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y-BKVa5GTXy7U-a1O5H0JA/zh-cn_image_0000002812744406.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F510855D1A62133E4FE41DF70C8E57F3AADFDC89C6C9A31075F7290D19FFEF)
 
 ## 卡片跨组件数据共享迁移
 
@@ -291,5 +291,5 @@ struct ChildComp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/wjQbuyMIS0iZZG2n6MGcpg/zh-cn_image_0000002838483183.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD25139FA027B0AD7269819490565A7ABF02D72ABB79C7CB9148A97C0EC9F85A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/7MFaWXTGQl6_pTQ91BsT0A/zh-cn_image_0000002840744251.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3A171589A0B5CB321AB86E0C74383E3D60B98650676490AA8982C8A2F929D2)
 

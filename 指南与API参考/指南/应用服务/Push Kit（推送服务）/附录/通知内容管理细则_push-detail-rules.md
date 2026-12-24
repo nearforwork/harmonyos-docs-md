@@ -12,7 +12,7 @@
 
 推送各元素的定义：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/zzLeAfphSSWiHQPb_kSQ0w/zh-cn_image_0000002810525134.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70571C8953CA9F2F962F9C8CAC0768B494C4C3005A219F2E0C2F05F5989795D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/JEzBjo6OQMORDP77aWuKSQ/zh-cn_image_0000002812746288.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=F13F2390FA11F712A006B9641B3671C1F4D6583818B0B44ECC3EDF74A2B2503F)
 
 * 消息框：消息推送的整体边框、背景、布局样式。
 

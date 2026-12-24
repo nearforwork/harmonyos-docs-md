@@ -48,7 +48,7 @@ struct Index {
 
 下面是字符显示不全的效果图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/y9JduYy6Q8CcOcdxUa53jw/zh-cn_image_0000002628401232.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5FC7F0A721992B89F354F2E3D777BA380A0F0740FA1312F7792917F89648DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/y9JduYy6Q8CcOcdxUa53jw/zh-cn_image_0000002628401232.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4ECBF6A7922225F5AFB99CB324E7F8FA3DCE8B0D3E5401839C66CBE74ACF41 "点击放大")
 
 ## 背景知识
 
@@ -113,5 +113,5 @@ struct StretchDemo {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/j1K4DI9kTyGwXAGXw0MlLw/zh-cn_image_0000002658800497.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D7C6240C9B341DD4525F088836A1C4419BBF13AE390378AE2D767D59D9C4E7D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/j1K4DI9kTyGwXAGXw0MlLw/zh-cn_image_0000002658800497.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=D42CEC2BD18A5D3FF2832EF9C591E9DCAA5FD8E8FA24F2E4E15B1F1C2357A8D4 "点击放大")
 

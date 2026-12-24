@@ -8,7 +8,7 @@
 
 为函数添加触发器时，可以选择认证服务触发器，请参见[创建认证服务触发器](https://developer.huawei.com/consumer/cn/doc/AppGallery-connect-Guides/agc-cloudfunction-authtrigger-0000001658717860)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/c571nh_8TyuCDyTbZitdEQ/zh-cn_image_0000002719089604.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E0AF04B7D6E1009AF739E42CB511C1E29855BDC0EFF0A9983D2C3616B60FCCE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/c571nh_8TyuCDyTbZitdEQ/zh-cn_image_0000002719089604.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=082AC84192649FBAB43BC76C1D44C1F4BD36217B1AAC0EC18CFAB6228769CDC8)
 
 认证服务触发器提供了四种事件类型：
 

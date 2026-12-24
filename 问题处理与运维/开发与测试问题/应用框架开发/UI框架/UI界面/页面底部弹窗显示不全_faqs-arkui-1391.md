@@ -4,7 +4,7 @@
 
 页面底部的弹窗内容显示不全。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/TdEGo29qQgeFCFQdcp0Riw/zh-cn_image_0000002628762566.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFB614B2FBA494BDD421F90CC2F368C2BDABF27F84E96B4B3ADDBF25719AA93 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/TdEGo29qQgeFCFQdcp0Riw/zh-cn_image_0000002628762566.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=E58237FA47DFA41CCFBAD7CDF85AD279C3BEC64A7DDA6E3726B8C7C315F33401 "点击放大")
 
 ## 背景知识
 

@@ -296,7 +296,7 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/wTz5R5ORT1OJF5aGCyDEcQ/zh-cn_image_0000002810525806.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=C224019E145106AEDBA18F28F10A5C45EA46F67DBC0F9395D72DA7C0FBCA536C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Xv_W-ySvTTCJSy63nY73pQ/zh-cn_image_0000002812746968.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=258375071D8BDA2639D2327C1BAF932567D08A3ED7EF6487EFA42E5474531C1A)
 
 ### 示例2（设置开始日期和结束日期）
 
@@ -331,7 +331,7 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Lob2dC_YTJeyZp3ts7B8oA/zh-cn_image_0000002838485739.png?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=36CC9048DD5010CA0145587DED822AC1BE359E2DFA219A66A1BB00242A813101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PRh0H3LRQICuDwQcO_5I5Q/zh-cn_image_0000002840746811.png?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E1FBA0BC11C67E85171ECF51BC6A142070742DD81AFE49BA6E568AFAFCD122)
 
 ### 示例3（设置日历选择器在系统当前日期时，保持高亮显示和禁用日期区间）
 
@@ -367,5 +367,5 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/9NlqWFfXQtWohbKUI-yeHw/zh-cn_image_0000002810365812.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=491F082C69B53299149F6C4E7F10E9491A3897A26F3619D1EEE7027F43F149A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vBDS98dRRMGWu6kQWfXuEQ/zh-cn_image_0000002840626821.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC12F318CC2AA4E2EAE3EA40A46A9CB2A3A0CF52FD12DE2D0FAAA944E703229)
 

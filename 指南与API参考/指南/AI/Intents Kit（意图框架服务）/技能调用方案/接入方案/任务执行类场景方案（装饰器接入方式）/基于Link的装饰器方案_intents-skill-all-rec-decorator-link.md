@@ -107,26 +107,26 @@
 
    1. 打开CodeGenie插件：在DevEco Studio右侧边栏点击CodeGenie或输入快捷键Alt/Option+U，可以进入DevEco CodeGenie。若使用非最新版本的DevEco Studio，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie#section18337533718)。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/nKi9siQcQyW14fUMTnppwQ/zh-cn_image_0000002810365320.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68AFCF9B72D9953B11089A5C2741F986F92A8DF64690F07F69574BF3030B079)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Sq4c1-w0SPewgISQCya1VQ/zh-cn_image_0000002840626321.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A6DE86AF825AB893C166166FAF233B66BF951537CE465AFD2576BF602CD77B8)
    2. 框选想要接入意图框架功能的代码。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/KxSxJvqNSYqlokANpQAZww/zh-cn_image_0000002838525219.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D696D6AC549B555BBF056B9FCE9004A712E27F27F7E2DAD1D1C411B6DA27EAF)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/oloDGzNjTaKOT54CRaQonQ/zh-cn_image_0000002812586466.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=24E8EA7B97659B68D817AAD09D497FAE4778C5E17BA486D3F6B9D80C5F379F52)
    3. 在选中的代码块上右键CodeGenie > Insight Intent，选择适合的装饰器。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/pUGJuFclSnO5r6a5uUx4tw/zh-cn_image_0000002810525316.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCC345484D4DE3683380538A2B4CCB69A70974DBCCAA1709F11C2E21B02B004)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/mTzWASEDSdmoxrBM8qppBw/zh-cn_image_0000002812746472.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC649D938B0C9C82B2C63191B7E23FE63755D99F3F1276C064AE9851D1311F4)
    4. 在DevEco CodeGenie对话框中对意图定义、功能和参数等进行描述。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/99gHZlVcQcqU8BrL8uUxCQ/zh-cn_image_0000002838485249.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=351AC49005545559C7DFD6FA7FDE14E2CE7DAFEA4C59756325437F472A888293)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/oNduQ0XuSqi8E8czAA7mpQ/zh-cn_image_0000002840746313.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2E94E3B5C367A3C682EBC82B34F5DBBED9D937E1B71A3B8FC08ECA4073E172)
    5. 回车或者点击发送按钮，即可生成对应的装饰器内容。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/-F9-LeboQ0yetlQoNYaydQ/zh-cn_image_0000002810365322.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFBBF18AB2E7C7F95416AE42CEF0AB9FF71275E925F3998C672D666909B76DE)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/a10GFBA7S_i6l-XLfD3zwA/zh-cn_image_0000002840626323.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=C60CA4ADEBEF77DA608A90C46FB21A903861A9D0D8253EBF49826FFD928F6E48)
    6. 将光标放置于要插入装饰器的位置，点击插入图标，即可在对应位置插入装饰器。
 
    插入前：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hndYl-GeRQi42qYu7YlRiA/zh-cn_image_0000002838525221.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF0035E650DAE217961A8F000A8ABDE2ADC89051160B5F30190EB9BA26062BF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/CvijZoFcS3GWislBepC__w/zh-cn_image_0000002812586468.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=A312D16E73B4B96C7229310C3E1F7EE4B90C39B7B465A7989CFCD41BAE72895E)
 
    插入后：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/HAKCL6BxSqucgWjck3D7sg/zh-cn_image_0000002810525318.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE687F7E79FE2EECC74D2A83BDEE64118933CD8A93885416001547C3D5DD1A3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/FUYlX88eTsyK2NbmCVwFDg/zh-cn_image_0000002812746474.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D6A7DF21896D2C22FC279998235C9AD8A4A92FBCB9B8172F62D8AED65A91A3)
 

@@ -167,5 +167,5 @@ Web组件可以实现点击前端页面超链接跳转到其他应用。
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/Wur0xaq8QqOYduIEHmcDXg/zh-cn_image_0000002838483943.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7047AEDE02DB8198F1EA5D09ED5282B633B47F5194DB24BF1897775E4914315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/WNRsBlxYTlGSVRAVmigMyw/zh-cn_image_0000002840745005.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA89C25A73C3AE3AAF0B2F11FC0D468CD5F03F35CEBF51927180C608C8C2B1D)
 

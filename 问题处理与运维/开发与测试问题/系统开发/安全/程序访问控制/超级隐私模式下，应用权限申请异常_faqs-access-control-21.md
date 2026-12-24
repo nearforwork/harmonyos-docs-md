@@ -16,11 +16,11 @@
 ## 问题定位
 
 1. 点击相应需要申请权限的功能后，未拉起权限弹窗，而是未响应或提示未开启/无权限/失败等内容。
-2. 检查设备的状态栏，有盾牌外形锁孔图标，代表开启了超级隐私模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tvC8C1inT4iyO1TTOeROFA/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4DF1CD9937D2EABDDFC590F7D8783D05BA0994ED9F97047890A0869CF12179E "单击放大")
+2. 检查设备的状态栏，有盾牌外形锁孔图标，代表开启了超级隐私模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/tvC8C1inT4iyO1TTOeROFA/zh-cn_image_0000002628608466.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4922D9299E030A1A5BEB4D5D7603C306C84634216A2DF9610D41699AEC3DEF9 "单击放大")
 
 3. 查看权限申请时的代码，检查是否存在校验全局开关的方法，以及是否调用了[requestGlobalSwitch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#requestglobalswitch12)方法提醒用户打开。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iwvyaftWS_GPYE8s9oqgCQ/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB7A8593AFDF552BFA15190F1234E2CEB912F87ECBE7778FF03C5566C06EB29A "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iwvyaftWS_GPYE8s9oqgCQ/zh-cn_image_0000002658847725.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F21B1FD872FCE42209C26A3BF44C612749848CE7999D2367E70546BC703392 "单击放大")
 
 ## 分析结论
 

@@ -10,7 +10,7 @@
 
 证书使用如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/M_LVIR3tRwiNFn7D6ptsZA/zh-cn_image_0000002810365072.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D7104E0114B30B805EA4D93F16B92D9AA2EF1F4DDC7322BB10C1E147AD76E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/1ry9l0wVT_SDw24ZJLESUQ/zh-cn_image_0000002840626073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=38AAC33B002E538ECD32BE763591CDD99C63EF82610CB3D650A78C88D25DF322)
 
 ## 商户证书
 
@@ -36,7 +36,7 @@
 
 * 证书上传（参见[上传商户证书](#上传商户证书)）后，可以在"商户中心 > 证书管理 > 上传商户证书 > 证书ID"处获取。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/GJLVpsVETBOXI4Qpv6J2FA/zh-cn_image_0000002838524971.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=F56892783CBF45DBDDB49752E50A5A9CA32D82ACBA74219ADAF21152E8C34888)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/SYcjbN_hQYKTqExFExsl4Q/zh-cn_image_0000002812586218.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F39BEDE65F3BC2A40558B6071AB3635A0DA322D6C6DD7DE8D8E15E96A6F6507)
 
 ### 生成商户证书
 
@@ -46,7 +46,7 @@
 
    登录[Node.js](https://nodejs.org/en/download/)官方网站，下载Node.js软件包。请选择LTS版本，并根据电脑操作系统选择对应的软件包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/sOIgbbZxRDi85SlJIiWmTQ/zh-cn_image_0000002810525068.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=43AEB3C28457B63FDD53A40B3846B343AFD3AEEE2EF204855408465E8DA37486)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/PODuyVcFTAS9fQ_jf0TwHA/zh-cn_image_0000002812746222.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=78B7E7FDFB6F930B071A9750CC05BECAF742FE9E7598041359BAC44FC175B6E6)
 
    双击下载后的软件包进行安装。全部按照默认设置点击"Next"，直至"Finish"。安装过程中，Node.js会自动在系统的path环境变量中配置node.exe的目录路径。
    > 说明
@@ -55,7 +55,7 @@
 
    打开命令行工具，输入**node -v**命令，能正常查询Node.js的版本号，说明Node.js执行环境配置完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/opVhyMycRJmJKS2D5MqEHg/zh-cn_image_0000002838485001.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=064848A0FF6251691AE61726824701250694501246F428C940CF8DD1347FFD62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/GVJDHS52SSikbK2Y1bD8rQ/zh-cn_image_0000002840746065.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=00B70AF8B68B256960A3A64282755A5513E05458604822C46E436FABCE92D959)
 2. 使用文本编辑器新建文件（编码为UTF-8），拷贝以下代码到文件中并保存命名为"generateKeyPair.js"。
 
    ```typescript
@@ -82,7 +82,7 @@
 
 4. 从结果中拷贝生成的公私钥并保存。结果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/p7g-JB2FR6ebF5m0yzSbjA/zh-cn_image_0000002810365074.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E53936BB9CC28A4D68D38D73307D0916616DC90829A78528C22989B1ADD1DD9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/neEJnDkPQhWSJvsF7EVAnw/zh-cn_image_0000002840626075.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=922DDB4F169FE3634F76EDCE1E81DE4A02EC26E242CAB1CC0F1ADC947DEDFED5)
 
 **方式2：使用在线工具生成**
 
@@ -134,5 +134,5 @@ DQIDAQAB
 
 登录[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)后，通过"商户中心 > 证书管理 > 华为支付证书"页签进行华为支付证书下载，该证书用于校验华为支付给商户业务系统发送的信息，如支付结果信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/KXr6tN4eTeqobQiQwPwbPg/zh-cn_image_0000002838524973.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CFEFA4DF09B8CFE52CE2533B1C8118EDFBA6DBC23E513F175290829AEACBD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PghRlPP9R_Oo8kye-ZLNzA/zh-cn_image_0000002812586220.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=251CA43B55DAD587EC80AF1C394B116811E11538E2F2FB6B5472C85A60580D56)
 

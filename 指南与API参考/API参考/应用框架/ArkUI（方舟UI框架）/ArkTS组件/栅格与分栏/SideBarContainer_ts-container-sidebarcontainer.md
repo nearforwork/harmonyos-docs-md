@@ -541,5 +541,5 @@ struct SideBarContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/KCbjMyDjRw2Xi0tl-htKrw/zh-cn_image_0000002810365694.png?HW-CC-KV=V1&HW-CC-Date=20261217T121223Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA6614BCB3FC5C1CA8AF832FC49EE5D7812005AB1A196E9D398615A41900454)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/mk8j1mdjQhmjsTVebPhd3g/zh-cn_image_0000002840626701.png?HW-CC-KV=V1&HW-CC-Date=20261221T083147Z&HW-CC-Expire=31536000000&HW-CC-Sign=920B343704EA37E733B261228F3ADAA253E687FC08F6F7BB095F29263D5593D2)
 

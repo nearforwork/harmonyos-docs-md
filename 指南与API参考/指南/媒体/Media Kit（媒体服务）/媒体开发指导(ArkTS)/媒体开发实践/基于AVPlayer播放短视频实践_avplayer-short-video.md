@@ -16,7 +16,7 @@
 2. 起点时间：松手时的时间。
 3. 终点时间：视频内容开始播放，画面首次变化的时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/qTOxBtlvQWeR3MGfUh6mSw/zh-cn_image_0000002838484461.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=A975938E14E595C105AB23BA00EC6754A14E4794139AF93570BC1DA1E719561D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/6r-praEgScOtPRnK9lDQ6Q/zh-cn_image_0000002840745523.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=973D324C5EDC7DEA9CFB3E4C2770D4B4D13A617C9D3DAF9F27D4E2F33B762009)
 
 ### 场景体验指标
 
@@ -42,7 +42,7 @@
 
 **图 1** **流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/3nXufqtlTCGAFA-QDhX00g/zh-cn_image_0000002810364534.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B4E4228378B80DCCDE391A345BE7A64051FBD4D95959E5E5F2C8FB2E1E8A1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/b5b6kCRoSQ-K61BoeIpAjA/zh-cn_image_0000002840625535.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE35E13BAF4A082E98513379DEDA308122661799262A372C771FF3354B6279F1)
 
 1. 使用视频播放框架AVPlayer可以将Audio/Video媒体资源（比如mp4/mp3/mkv/mpeg-ts等）转码为可供渲染的图像和可听见的音频模拟信号，并通过输出设备进行播放。
 
@@ -55,7 +55,7 @@
 
 **图 2** **异步加载示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/nO8b8gF3TD-SiAtMAAByCA/zh-cn_image_0000002838524431.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=786D085437E27C7026DC98E79BD88BE10724F1CFA717747671BD23E9A34B8B5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/p4lHUpC1TqOJXoUExtoTEg/zh-cn_image_0000002812585678.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=77AE688D02428738968D4B876D90B12BA0DF47F7362E148978CBA206A57B56DA)
 
 在缓存池中有多个播放器实例，播放视频A时，提前预加载视频B并进入prepare状态；切换短视频时，可以立即播放已预加载的视频B，减少切换时间。手势上下滑动的时候，在动画开始时就更新当前索引值，最终实现短视频快速切换，综合起播时间≤230ms。
 

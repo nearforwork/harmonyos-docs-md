@@ -10,7 +10,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/R2ovM8P3TLSRUa-dm2qiIA/zh-cn_image_0000002810524210.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=25EAC16B7BC05AEB551CB7669FD3A65514965640B6A47B1E408DDE22ABEC4C64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_RAHjQ4PT7aEdySKrmouFg/zh-cn_image_0000002812745360.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B08761B1D563209E2BA06B0650EE3B31C0DC53B5BD92911D1CB899EB9DF658F1)
 
 ## 基本概念
 

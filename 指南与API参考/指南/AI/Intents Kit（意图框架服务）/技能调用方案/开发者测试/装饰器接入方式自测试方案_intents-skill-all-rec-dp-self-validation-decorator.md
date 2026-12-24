@@ -8,19 +8,19 @@
 
    1. 登录[华为开发者联盟](https://developer.huawei.com/consumer/cn/) ，选择"管理中心 > 生态服务 > 智慧服务 > 小艺开放平台"，在管理中心找到小艺开放平台。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/p4piw-oLQwiuWfOc0yUlxw/zh-cn_image_0000002810525326.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C9EF385DA6E691E452051904B57D8E89EF7877BB913F21E93C59F76E7DB44F)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_O1GZ9pKR4aNAWAaLirRhA/zh-cn_image_0000002812746482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=3461DB6DF4ACE124FD391EF5B349DA4891042E38747FDAF8AFB503DCBE7B2B33)
    2. 点击"立即体验"按钮，进入项目管理页面。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ynFUZvTVSjG2MfkP8sY66A/zh-cn_image_0000002838485259.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=F89EBD2694DC3EE4438B754EF4B240568275D5F9BB0158EF99FF098DDB9970BA)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/yb5FvzEITSamadYxky01Cw/zh-cn_image_0000002840746323.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E43545AF6A0AC5449ECB5D4798DB5E896824E5EF31BEAEBAEDB799F5B6D1AE72)
    3. 在资源库中点击"意图框架"页签，即可到达意图注册配置操作入口。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/u-0j4Gp8SA-cPGAvUyBmyw/zh-cn_image_0000002810365332.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E02B75AB7BA389C93EB525866FE040F590554BFE44C5E5E5BEF8DB5B773C39)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/c3Si6xTURAukZpe3Zy0f1g/zh-cn_image_0000002840626333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6187B55CC4DB3DC563C27626EA2D83CD36B012DA5F6499994451FA10CA4B00D4)
 2. 点击"注册意图"，新增意图集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/1Y8i0ea2TW-wkD1zRvvLHg/zh-cn_image_0000002838525231.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD90E07CEED496CB383291DED0068308D76FB5E79A5BDC62B6D5152A2DBB4D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/imsCAqVzQOehwKVoTZ-JuQ/zh-cn_image_0000002812586478.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FC67FE3A92EF49944D9061BA22CF4E6FCFB064AD7DDDDA9329C0F5E38A537E)
    1. 填写意图注册信息，点击"创建"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/eI3jzOWLSHeDmiWB_MBlXw/zh-cn_image_0000002810525328.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=689AA90068A522855F7D6D55C355FB001D83A477D6E24BF523C82564480E6ECA)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eQcDjSf1Q7-6-CvkaHOaDQ/zh-cn_image_0000002812746484.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0849FDEB5AD77B3A15AD4D374A3B8E9AEB0E3E197EB8CBD159A4904FB7DC0D7)
 
       |名称|描述|
       |:--------|:----------------|
@@ -30,7 +30,7 @@
 
    2. 编辑意图集基本信息并保存。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AP2gzMGSRbicQsLpq0e0Ig/zh-cn_image_0000002838485261.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE85FFD8659A1962E76957A7C75110EDF307FC7E2178676B1632B06F4DD6EAC)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/f9R1e2n6RK-A0GhBETXdYg/zh-cn_image_0000002840746325.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB5D79FBBA364688D3CBFFDEB4BB20C845EEB3283AD90A7E8FB336AC42007284)
 
       |名称|描述|
       |:------|:----------------------------------------------|
@@ -46,13 +46,13 @@
 
    1. 切换至意图页签，点击"添加"，进行添加意图。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_aGRGEHXTfu-9jAX_kTIiw/zh-cn_image_0000002810365334.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=85BCF214F8E013D18EC12C2E33EB6A16934A29C1E0F6C1347F81BF751690F3A4)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/AM0rYtG-S1KPb80sYot6-w/zh-cn_image_0000002840626335.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2DF36E37EDE3B4B11EA36852817C25DB738BC42C003718288542E8446E5B63)
    2. 选择自定义意图并填入意图信息（根据接入方案进行填入），填写完成后点击"确定"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Mf8KN1FvQKiZ7pZmCvj2Ig/zh-cn_image_0000002838525233.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6F213B3B1C954C2BCD9FFA4B7C25039716BA13E271E9554029E22FCA43EBA4)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/K4nPCKJkQuuGUB2MgIncOg/zh-cn_image_0000002812586480.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC4D5BD7B217C72C7251C8CF3ED0D78E9D5B01FAFA18FCB231E87C69490DC18)
    3. 展开已创建的意图，新增自定义意图输入参数和自定义意图输出参数，新增完毕后点击"保存"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/rVHxMmn4TkGyZtF6N-CFoA/zh-cn_image_0000002810525330.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B36D6A40C83CC700FD4EA05C2C6351D12B68048CD58295C5CD553872B976012)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/PgRLuDq-SCmKK4cSXf5u1A/zh-cn_image_0000002812746486.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A7C431022E9790BA949302931CF024299B3C3C8661446976D250B15808A267)
 4. （可选）新增/批量导入意图使用样本，用于提升模型对意图识别的准确率。
 
    ```screen
@@ -63,19 +63,19 @@
 
    1. 切换至测试页签，点击"编辑用户组"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/bDy7ztlJRASFCXL1RVWSIg/zh-cn_image_0000002838485263.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED7FC5E7F2E9D79CD8D564F15E3B98BBBFE7CC71160FFD378893939722437551)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/JByvRM2GRye9n_7XrL1aGw/zh-cn_image_0000002840746327.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3AC5292F309C4E01E0834CD90BAE547F9FE197C2F7192ABCDA82A7980A5432)
    2. 点击"新增用户组"，填写用户组名称，填写完成后点击"确定"。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/evB7VXX2REaw0bc9BXYQVA/zh-cn_image_0000002810365336.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=728187A303F1F50DB9EFE2550A5BE67B0642F3923756394040F9E9BD847163D3)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Tb1GR58jQRKzyYgc7a9Fyg/zh-cn_image_0000002840626337.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=120801965685CDBD815A92E5DEAD310E7E23B252D1E4507691CA98F9B326F557)
    3. 选择已新增好的用户组，点击"管理用户"进入。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/nDr3yVgdTOe_8-cs-7zDuQ/zh-cn_image_0000002838525235.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D87B9C6A58DEFBF7DE1C604C3783023B7D4BF4B98FA5E46CE3354E8092B95E)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/AvqueAgUSvOopFsgdZKn7Q/zh-cn_image_0000002812586482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=B340F00E49F5B480B592CB0CDF61BB4F30AFC478937C6439E605CCAC3CDE657F)
    4. 点击"邀请用户"，填写测试用户的账号信息，账号类型支持选址邮箱或手机号码，填入后点击"确定"（测试用户须为该项目团队下的成员）。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/iu-tSAO8TUO62-DBP8rzUw/zh-cn_image_0000002810525332.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=21CC282312FD706252FC2F8AF6B73FC4A3ACA577B58AFD685BF3F724A7B67449)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/wswuSKRVTGyJ6u1nLcz3qA/zh-cn_image_0000002812746488.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BA18F7F549F3D0DBCD675D7750D9A610B37C9D5C42E2A9594E31697BF6D09A8)
    5. 返回测试页签，选择所创建的真机测试用户组进行保存，点击开始测试准备，开发者即可通过HarmonyOS 6.0.0(20)版本及以上的设备在小艺进行端到端测试。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/wIzQNWa5T2CasOd8WvUfzg/zh-cn_image_0000002838485265.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=66FBF510EA1B5395EF82B25EE9128795E487540D88FF529A36BE3E086E4A1C08)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/cvWvKzJhQKGag1g6MgtmWw/zh-cn_image_0000002840746329.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=252D41FA32D71E2177ECE8354D6062BC91C030046C1817EDEEC9C8921B0B88B1)
 
 ## 联调验证
 

@@ -37,12 +37,12 @@ authClient.requestAuthorization(request).then(result => {
 
 * 调用Wear Engine服务前，需要在开发者联盟接入Wear Engine服务能力：[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_apply)。
 * [配置Client ID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/configuration_client_id)。
-* 需要用户授权的权限枚举如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/n3QwgUNPS0OJCsJiZrcg-g/zh-cn_image_0000002628775058.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F075D8456C0535DEF0F073298A9161BEA7EEBD98670126451A864D94F7960C "点击放大")
+* 需要用户授权的权限枚举如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/n3QwgUNPS0OJCsJiZrcg-g/zh-cn_image_0000002628775058.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DD7B6CFE2E1EFBA4F2B6174B813B662553D0060ADD585EEFFE2981F92BD967 "点击放大")
 
 ## 问题定位
 
 1. 日志显示报错，The app does not have the required scopes or permission.no scope permission。
-2. 确认申请的Wear Engine服务权限仅勾选了"设备基础信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IaJgUOuyRtWBaa8SrUKYFQ/zh-cn_image_0000002658974375.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=906E1548FD4B8573A96860EDA99A591756967345E967F6B85ECDFEEFA4677742 "点击放大")
+2. 确认申请的Wear Engine服务权限仅勾选了"设备基础信息"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IaJgUOuyRtWBaa8SrUKYFQ/zh-cn_image_0000002658974375.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29CCEDD11C2F1BF6D53158F2E2176A09A120548683771E9A506CA5139CCB8AD "点击放大")
 
 3. 查看USER_STATUS对应的服务权限为"获取用户状态权限"。
 

@@ -7,7 +7,7 @@
 应用市场搜索"花瓣地图"并安装，然后按照如下步骤反馈位置信息：
 
 1. 进入花瓣地图首页，点击"反馈"按钮。
-2. 在页面下方的"问题反馈"弹出框中，点击"新增地点"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IoSW69TTRmOcMHkiWxVE2g/zh-cn_image_0000002748609259.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=04AB5F5040066A8F3CD10F3C22662B3E66671236A9535DE47989F9B30CF26E99)
+2. 在页面下方的"问题反馈"弹出框中，点击"新增地点"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IoSW69TTRmOcMHkiWxVE2g/zh-cn_image_0000002748609259.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB42B0B259B0DDF828AED4803E275A3DDA578A863E484EE290025EED68E935D)
 
 3. 在"新增地点"页面，按照提示填写相关位置信息，然后点击"提交"即完成位置反馈。
 

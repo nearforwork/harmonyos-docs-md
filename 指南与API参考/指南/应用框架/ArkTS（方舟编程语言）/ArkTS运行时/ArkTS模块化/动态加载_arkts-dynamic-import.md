@@ -688,11 +688,11 @@ import(packageName).then((ns: ESObject) => {
 
 当应用包含多个HAR包，HAR包之间的依赖关系比较复杂。在DevEco Studio中配置依赖关系时，可能会形成循环依赖。这时，如果HAR之间的依赖关系中仅有变量动态import，可以将HAR包之间直接依赖关系转移到HAP/HSP中配置，HAR包之间无需配置依赖关系，从而达到HAR包间依赖解耦的目的。如下示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/gl3I-r66QLugQJrCS_QU_w/zh-cn_image_0000002838522927.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B0BF3F4A6F16BE84527D03B048D86955A9F02F7217B8F2B3687BFBD284601A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/9jJtFOFPSmKnrQ6ecubICQ/zh-cn_image_0000002812584178.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=0579EEFA4ACD461507430700370563F044B3FC19A6AEFF53AD6A3ABDCE714393)
 
 HAR之间的依赖关系转移至HAP/HSP后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/eViA6vcVQwqIE034sLProA/zh-cn_image_0000002810523022.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0A0B22543A31CAD32426909B34928DFB3FFD6EB695E07000D51977AB8BBB60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/RTWxVd30T7eQjIM8IkD-EQ/zh-cn_image_0000002812744180.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57478A7EF4DC0B70F8DCB6DDE17A758DA7B62411609CCC3A4D1FF9ABC5E1C3F)
 
 **使用限制**
 
@@ -707,7 +707,7 @@ HAR之间的依赖关系转移至HAP/HSP后：
 
 下面的实例通过在单向依赖HAP->HAR1->HAR2->HAR3之上增加依赖HAR2->HAR1、HAR3->HAR1，形成了循环依赖。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aquGPmKcR2KMtKZ7jmwcLg/zh-cn_image_0000002838522927.png?HW-CC-KV=V1&HW-CC-Date=20261218T083434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E448306310DB1572A98AF36B46F7C222378112BD512E43CBEF0F1721866886FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/9DgmSn0VRv6FGwuoAeoQTQ/zh-cn_image_0000002812584178.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B820F4C9B95E38C8A5CAEFBD11629DB5BC625875A976394A0B38AF4CBFF41AD)
 
 ```TypeScript
 // HAP's src/main/ets/pages/Index.ets

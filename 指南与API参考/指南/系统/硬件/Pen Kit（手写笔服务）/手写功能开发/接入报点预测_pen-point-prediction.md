@@ -6,7 +6,7 @@
 
 在应用的自定义界面中，获取到界面的触摸事件，通过调用报点预测的接口，可以得到预测的下一个报点的位置信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/dg6DpoxMQIG6PmTUjeK7Mw/zh-cn_image_0000002810364362.png?HW-CC-KV=V1&HW-CC-Date=20261217T121148Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF75438797C54F6CCF24401365A1DF93D12700568B48844AA2482B9891EF49A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/FPZPjxDcSBi91tE-ZTPjmw/zh-cn_image_0000002840625363.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1DDE76E091FC51A71DDD8BBFE80B1277D9F55FF4082E534C79BE97E2AF37904)
 
 ## 接口说明
 

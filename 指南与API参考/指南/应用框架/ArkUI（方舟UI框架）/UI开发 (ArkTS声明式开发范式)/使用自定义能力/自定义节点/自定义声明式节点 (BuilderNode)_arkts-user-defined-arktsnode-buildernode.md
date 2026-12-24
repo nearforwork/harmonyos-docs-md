@@ -8,7 +8,7 @@
 
 此外，BuilderNode还提供了组件预创建的能力，能够自定义系统组件的创建开始的时间，在后续业务中实现动态挂载与显示。此功能尤其适用于初始化耗时较长的声明式组件，如[Web](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web)、[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)等，通过预创建，可以有效减少初始化时间，优化组件加载效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WH5CEafhTOOBcgjQ_hEBQg/zh-cn_image_0000002838523671.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CFEDFA901DB9D99C8756E47F909792267A66D3F7A949ECE1F90FC43F6EE951D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/d896mkpeQcGK_siBEv_1tQ/zh-cn_image_0000002812584918.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2E413026970C38BC09AB8CD551913AEFC92D4E3895CEAFC920D9AC6C342F43)
 
 ## 基本概念
 
@@ -294,7 +294,7 @@ struct WrappedBuilderPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/R2uUFVwEQDepZkjXe7NvVQ/zh-cn_image_0000002810523768.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCDBDA1A25FBFA86B75178850F70462F8825CFD6F9464838D713B73232E516BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/lsEXSiP8Q4GMPdnuKaMLXw/zh-cn_image_0000002812744920.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDB205A1860A0DCCE52F1C440F25B2309E01210156E83F4B1A8B53B3B38D43E)
 
 ## 解除实体节点引用关系
 
@@ -396,7 +396,7 @@ struct postTouchEventPage {
 
 在以下示例中，Column和Row绑定了触摸事件，同时Column设置了[hitTestBehavior](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-hit-test-behavior#hittestbehavior)属性为[HitTestMode.Transparent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#hittestmode9)。然而，由于生成了BuilderProxyNode，且BuilderProxyNode无法设置属性，因此在触摸Column时，Column的触摸测试无法传递到Row上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/2H-3jifaRhq-ePwqxz-hcw/zh-cn_image_0000002838483703.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DBFBA8750D6DA8368DD5D23742EBD23E7AE7D7400262FD666C6FA5021E97615)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/zTcwmQI7TnmjYnaAB2eXsQ/zh-cn_image_0000002840744765.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1980836FED6A977FA511ECFD425D8DA28919BC0F0F55D47D020560F1AF73ED1)
 
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -478,7 +478,7 @@ struct BuilderProxyNode01 {
 
 在上述场景中，若要实现触摸测试的传递，可以使用一个容器组件包裹语法节点或自定义组件，以避免生成BuilderProxyNode，并将容器组件的hitTestBehavior设置为HitTestMode.Transparent，从而向兄弟节点传递触摸测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0S8vASJ_RdS1rL2anqiiKQ/zh-cn_image_0000002810363776.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BC34D3E68E1F264ABD4B97DB3011140DCFAFED35E9D708B979D052E1E79FF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/S7XnaQ5LQniQDuXvWEUIjw/zh-cn_image_0000002840624773.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=5337C6EEDB772F52C1333D1B885D87E111D8ED22CE69C0985E183E4EC4CF2F8E)
 
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -563,7 +563,7 @@ struct Index {
 
 此外，对于自定义组件，可以直接设置属性，此时将额外生成节点__Common__，自定义组件的属性将挂载于__Common__上，同样能够实现上述效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/79yh17M4QOq5Tu_g-H1rzw/zh-cn_image_0000002838523673.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADB8CE02F0FB01E836895905F604439DB6AEEEEDBD4015340CEEF28C03744A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/qFyQ74VfR0iMl6O1UNVgmw/zh-cn_image_0000002812584920.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD1DE6ED7132629A05EBE83A3FFE71188C804DBA9C1B4517101A9559E439794)
 
 ```TypeScript
 import { BuilderNode, typeNode, NodeController, UIContext } from '@kit.ArkUI';
@@ -649,7 +649,7 @@ struct Index {
 
 以下面的Demo为例，被复用的自定义组件ReusableChildComponent可以传递复用和回收事件到其下的自定义组件ChildComponent3，但无法传递给自定义组件ChildComponent2，因为被BuilderNode所隔断。因此需要主动调用BuilderNode的reuse和recycle接口，将复用和回收事件传递给自定义组件ChildComponent2，以实现复用效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/KS2NcxpNQRqFWXROzxDdvQ/zh-cn_image_0000002810523770.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F144FA7E2AFF17DA359D0BE3CFDA47BBD1B863C4CE6900F3265F6820D69F0946)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jKIf446aQEuq_OIAls8Ylw/zh-cn_image_0000002812744922.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D5948D0AF95B265C58ADE5BAFC2F66C1C98284621AC276685295AFB6F3E0460)
 
 ```TypeScript
 import { FrameNode, NodeController, BuilderNode, UIContext } from '@kit.ArkUI';
@@ -837,7 +837,7 @@ BuilderNode节点的复用机制与使用[@Reusable](https://developer.huawei.co
 
 在下面的示例中，ReusableChildComponent作为BuilderNode的子自定义组件，无法标记为@Reusable。通过ChildComponent2对其包裹，ReusableChildComponent可以使用@Reusable装饰器标记。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Shrc3httRNGZaZ9gHNbD4A/zh-cn_image_0000002838483705.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF4550733A2995C47049684110F812D10CF2DDAEA00EBAB1D5ACD9B44F2F5BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3ITU9Ce7SEyY-MbCv8SrTg/zh-cn_image_0000002840744767.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BB0540BE0E1B836833E8723E9EFD41701E054A8D5946C1DDCF628CF9FF8C791)
 
 ```TypeScript
 import { FrameNode, NodeController, BuilderNode, UIContext } from '@kit.ArkUI';
@@ -1192,7 +1192,7 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SpLr6LsYRWGYJUxtJZbPNA/zh-cn_image_0000002810363778.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED7F473515EF6879D8BDA953E7531EC0856A139769147C5C39793C9E6268C2A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/QHw1ZOPPRAGZo4qTJRa9NA/zh-cn_image_0000002840624775.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E583E0A5E596832F93072D1967EAD84FE7378EB42202AAA25A6CEC91FEAF578A)
 
 在API version 16之前，解决该问题的方法是在页面销毁时，将页面上的BuilderNode从缓存中移除。以上述例子为例，可以在页面跳转前，通过点击事件将BuilderNode从[AppStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)中移除，以此达到预期效果。
 
@@ -1666,7 +1666,7 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/w_9K_2rhTzyu3seNXNEbxw/zh-cn_image_0000002838523675.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6951A79DBA5F18C69EB951E7B2957777D8B5FD1C46D2892A66F1A4840D4D808C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/neeVQ9VdTuextYiIoPc4LA/zh-cn_image_0000002812584922.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A05F3F0E9F6F071696F8459B85AB49C9B448F7F637EFFB657503D18A25D07A)
 
 ### BuilderNode常用冻结场景（状态管理V2）
 
@@ -1676,7 +1676,7 @@ struct TextBuilder {
 
 当BuilderNode节点开启冻结（即[inheritFreezeOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode#inheritfreezeoptions20)设置为true）并且继承父自定义组件的冻结策略设置为开启组件冻结（即freezeWhenInactive选项设为true）时，页面1调用router.pushUrl接口跳转到页面2时，页面1为隐藏不可见状态，此时如果更新页面1中的状态变量，不会触发页面1刷新。图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/l-oKWFIUQt64u-4UufzUtQ/zh-cn_image_0000002838483007.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6AC083E7AC7D0300576B2707ECC8C9C72FA162749E180A1FCE6EB8C5C98499)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/SClNW0esRlKvap9gQMpj4Q/zh-cn_image_0000002840744073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9615F8B2581DC9B7A4069DED94AA6D1C4E4459E942A3D3A60E256BA371A551)
 
 页面1示例代码如下：
 
@@ -1778,7 +1778,7 @@ struct Page2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/sS7Vn4dvRqyYwza5hG-npQ/zh-cn_image_0000002810523772.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=526280A16A4557A643E9F667F913F778E1E9A0415BD690B068B00B018521C194)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/-W-TTVDATs-LoHktZzYA8Q/zh-cn_image_0000002812744924.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB990F9F22C9DEB8E37026ECDCF92B8850110514D536DA3A76059B48B8073450)
 
 在上面的示例中：
 
@@ -1794,7 +1794,7 @@ struct Page2 {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_BxnsxJBR7CsLWV-BD8ZzA/zh-cn_image_0000002810363080.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3DA32A47892CDEEA42D405B8EB78FBCEFCE409135625F2620018600B7C27A3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/sbxGG-99QsaMFBS7Ln-puQ/zh-cn_image_0000002840624081.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=945F3922717E73427D70E0E8A18E9DF46F73606C3FA62D7F3351C8626DFA2C8B)
 
 ```TypeScript
 import { BuilderNode, FrameNode, NodeController } from '@kit.ArkUI';
@@ -1911,7 +1911,7 @@ struct buildNodeChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Ow4Am3bwQxyYQL2Z7EJYVg/zh-cn_image_0000002838483707.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A208CF5C6A687F26CEF3039D36D531218F1C0E3AF7B9770F31831641185A54C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/zbhYzWKTSgW3-CQdwN2G_w/zh-cn_image_0000002840744769.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A41DC121885A529CD525B556D125055B7AAACA56BF3548D04F1FF8893588EEE)
 
 在上面的示例中：
 
@@ -2117,7 +2117,7 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Tv3UtTQ6SjiTT27qpHI8JA/zh-cn_image_0000002810363780.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=62968EEEF8497FEC692CC59AA9FC284D493D3E06387B1F41531F4C4D89978263)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/MktgZ8qBSFOfXNPwijLBYw/zh-cn_image_0000002840624777.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF76F298FA9B966E4D9DE47D75C18B45704FE2B6F32B0CFF189C43EC2D8DAAC5)
 
 在上面的示例中：
 
@@ -2266,7 +2266,7 @@ struct BuildNodeChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/4uAB1w1lShGOpigtjHd5Tw/zh-cn_image_0000002838523677.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9C6A6B6C1A008CED3AC7A30919726502BEEE49C18EF5A09DF73C11A9218089F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/wR6oRcbhQ_6GFL88M80UsA/zh-cn_image_0000002812584924.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB25625731BAD7121D34BF863FE2FDF180EAC49C76097EA818BCF401CBDF4C65)
 
 在上面的示例中：
 
@@ -2405,7 +2405,7 @@ struct FreezeBuildNode {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/FkHAHOSbRL2dmWutMImJxw/zh-cn_image_0000002810523774.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D588068B4AC3EE434236CFA1451AEBF43CCD0DC9D728B374DC0C07A01A4E274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/SwijOuD1TXa2sCpMNO6UKQ/zh-cn_image_0000002812744926.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=766723EF3730C8D0A08BA2B02FB8BF484B035747B74A4A2F71048E38CD1F1A32)
 
 在上面的示例中：
 

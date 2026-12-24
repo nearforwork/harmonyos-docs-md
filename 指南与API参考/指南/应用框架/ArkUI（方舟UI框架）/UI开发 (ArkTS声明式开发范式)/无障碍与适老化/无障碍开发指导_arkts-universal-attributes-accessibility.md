@@ -655,19 +655,19 @@ export struct AccessibilityFocusDrawLevelCase02 {
 ```TypeScript
 @Entry
 @Component
-export struct MailItem {
+export struct AccessibilityCustomsActionsCase01 {
   @State private mailTitle: string = '重要通知';
-  @State private mailContent: string = '这是一封重要的邮件内容';
+  @State private mailContent: string = '这是一份重要的邮件内容';
   @State private isRead: boolean = false;
 
   build() {
     Column() {
-    Text(this.mailTitle)
-      .fontSize(18)
-      .fontWeight(FontWeight.Bold)
-    Text(this.mailContent)
-      .fontSize(14)
-      .margin({ top: 8 })
+      Text(this.mailTitle)
+        .fontSize(18)
+        .fontWeight(FontWeight.Bold)
+      Text(this.mailContent)
+        .fontSize(14)
+        .margin({ top: 8 })
     }
     .padding(16)
     .backgroundColor(this.isRead ? Color.Gray : Color.White)
@@ -696,45 +696,45 @@ export struct MailItem {
 ```TypeScript
 @Entry
 @Component
-export struct MailItem {
-    @State private value: number = 70;
-    private gradientColor: LinearGradient = new LinearGradient([
-        { color: '#87BDF9', offset: 0.5 },
-        { color: '#3662F0', offset: 1.0 }
-    ])
+export struct AccessibilityCustomsActionsCase02 {
+  @State private value: number = 70;
+  private gradientColor: LinearGradient = new LinearGradient([
+    { color: '#87BDF9', offset: 0.5 },
+    { color: '#3662F0', offset: 1.0 }
+  ])
 
-    build() {
-        Column({ space: 15 }) {
-            Text('Linear: ')
-                .fontSize(9)
-                .fontColor(0XCCCCCC)
-                .width('90%')
-            Progress({
-                value: this.value,
-                total: 100,
-                type: ProgressType.Linear
-            })
-            .width(100)
-            .style({ strokeWidth: 20 })
-            .color(this.gradientColor)
-            .accessibilityCustomActions([
-                {
-                    name: 'IncreaseValue',
-                    onAction: () => {
-                        this.value += 10;
-                        // 其他业务能力实现
-                    }
-                },
-                {
-                    name: 'DecreaseValue',
-                    onAction: () => {
-                        this.value -= 10;
-                        // 其他业务能力实现
-                    }
-                }
-            ])
-        }
+  build() {
+    Column({ space: 15 }) {
+      Text('Linear: ')
+        .fontSize(9)
+        .fontColor(0XCCCCCC)
+        .width('90%')
+      Progress({
+        value: this.value,
+        total: 100,
+        type: ProgressType.Linear
+      })
+        .width(100)
+        .style({ strokeWidth: 20 })
+        .color(this.gradientColor)
+        .accessibilityCustomActions([
+          {
+            name: 'IncreaseValue',
+            onAction: () => {
+              this.value += 10;
+              // 其他业务能力实现
+            }
+          },
+          {
+            name: 'DecreaseValue',
+            onAction: () => {
+              this.value -= 10;
+              // 其他业务能力实现
+            }
+          }
+        ])
     }
+  }
 }
 ```
 

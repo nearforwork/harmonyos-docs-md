@@ -42,13 +42,13 @@ Worker拥有独立的运行环境，每个Worker线程和主线程一样拥有�
 
 **图 1** Worker工作原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/szxcj9F0Sh-LAysqJy1Nsg/zh-cn_image_0000002838522913.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=0122678C0907656168F31604ADF9302A94DEECD4D3023F78B73B4F6C10BC6B8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CIuyUzn4Scew6ZS6yx9yXQ/zh-cn_image_0000002812584164.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=556DD0F29655AF7C769E29890A62E6D89DED051548CA982197E5CB75B202FCA7)
 
 在多核的情况下（下图中的CPU 1和CPU 2能同时工作），多个Worker线程（下图中的Worker thread1和Worker thread2）可以同时执行，因此Worker线程做到了真正的并发，如下图所示：
 
 **图 2** 多核CPU下Worker并发原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ReedQx8OTvaWxYD8bT4AzA/zh-cn_image_0000002810523008.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B61C2243F8265496C4BF9FF1269FF6DDAB20029F03F0CFDB2580134D0815712)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GwKZUdcvQ6anXjP2lDyKjQ/zh-cn_image_0000002812744166.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0031ACD180A8D08408A14A9B2804D4DD3B32717A682FE250B59C31736E318844)
 
 ### TaskPool工作原理
 
@@ -56,7 +56,7 @@ TaskPool在Worker之上实现了调度器和Worker线程池，无需管理生命
 
 **图 3** TaskPool工作原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/sM7mXJMPTayx42x95l4wHQ/zh-cn_image_0000002838482943.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=607667CDBDF5BE1A452EF04471EBDFA18922D39BD7327D2BCABD662BED0D156C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-LukQfYISeO6t2dO0MSqxg/zh-cn_image_0000002840744009.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6083B85F22088B175CF25174F95F1014E3889C065D0C88F7419D11642C22BF)
 
 ## 适用场景对比
 
@@ -110,7 +110,7 @@ Worker适用于需要长时间占据线程，并由开发者主动管理线程�
 
 **图 4** ArkTS图片编辑效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/oNfVA9HRQSOTWqH3sBbhjw/zh-cn_image_0000002810363016.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B0CE64F8099C75BE9E7EE2ED94917B9C83D9402D2246747FBAFB7F53355F37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tdlw5x2ASSyDH4S5TIxHOA/zh-cn_image_0000002840624015.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=82671C0B0F4B211E36FB512BEDDED010C0FDA44A461AF18C915D7FC8DBF969BC)
 > 说明
 >
 > * 本文中对TaskPool的实验均是在配置了高优先级（taskpool.Priority.HIGH）模式下进行的。
@@ -389,11 +389,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
 
 **图 5** 中载模型下Worker与TaskPool耗时对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/lfEMUQ_1TM2wD_FAQrYU0A/zh-cn_image_0000002838522915.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17787AB2DC3D6A12BCB523A0D2FF11B4A8D3B993765D12285CC28A50F06F856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JPWV6MumT4Wm1VMRI70Mcg/zh-cn_image_0000002812584166.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6EDF9DC6D04184D9E0D0BB665B5F2819A29E94CA9DEA816E0DC387292DFEE23)
 
 **图 6** 重载模型下TaskPool与Worker耗时对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/Y8L8GyFNRFav3CenyGD2DQ/zh-cn_image_0000002810523010.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F035894DBB3E6697C7A840C9A54A8E8CE184D79CEA95C26F102109203777B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/mJ09kQcIRpuQB9mSnRohmA/zh-cn_image_0000002812744168.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0BC51635884E0024E12767FED814404AE1D8646FE89AE5DE0D3651C0AE3DCC)
 
 从模型实验数据可以看出：
 
@@ -417,11 +417,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
 
 **图 7** 中载模型下TaskPool与Worker运行时内存占用对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/9ZvFOzUJSxeLtKwtOX8Q7w/zh-cn_image_0000002838482945.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5959C22C7D33D998FAB7A00200E110D8A706D8859DFD923695AE2DCCF9C081F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/U7I4VfJ-RwaVpFVfFTSAng/zh-cn_image_0000002840744011.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A488B385AD2F3B3C10C0032CB3D4B2A2C58F1867850B38D53C6046D839D2E0AD)
 
 **图 8** 重载模型下TaskPool与Worker运行时内存占用对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/OHKgYOVSSI62fIH_KkgPxw/zh-cn_image_0000002810363018.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=259BA98E92B8F8EC00083C75925C43CCB2604BBCE8791790B40F5D068B3056C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/dLuvXN2YRQCgXcjjrfDcPA/zh-cn_image_0000002840624017.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D339439DA9C507AADAC2D321A54FF93FC1D6879B1E52A984A540C9D82944074)
 
 从以上实验数据可以看出：
 

@@ -54,7 +54,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/OhPGn6DDTx-t7JZFYBAqng/zh-cn_image_0000002810523390.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=616F23B1FD99EDF88DA1BC61C4AF5E705DB9CF9F6091FC61C577EC3666A9510F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/_z8ih-geRO6yJL4N74iNvA/zh-cn_image_0000002812744544.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F40FEEBC9E233D3A8BB821873FFD8F82BDB87026C7488EDC052E01EB3432AE)
 
 [ContainerReader](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-containerreader)作为Flex、Row或Column的子组件使用时，会优先为非ContainerReader类型的子组件测算尺寸，再结合父容器剩余空间与开发者设置为ContainerReader组件分配空间。这在固定内容与自适应内容并存的场景中较为适用。
 
@@ -96,7 +96,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/pu2fMsKZTd2_YNE1XeUBdA/zh-cn_image_0000002838483323.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=44BB2A6FD6DCDA68AC4A547AC65601D0B529DF4F2063AB20F3651513174792F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/CJWn8QssT8CDrg9s73YsWg/zh-cn_image_0000002840744389.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DDD14F3D1DD3D7252B9547B5910FDD7DFE9137D3C56C2F9CFD17E464FCD197)
 
 当Flex、Row或Column容器中有多个[ContainerReader](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-containerreader)子组件时，按开发者书写顺序第一个ContainerReader会撑满剩余空间，此时其余ContainerReader组件的主轴大小为0。但开发者可以通过layoutWeight属性使多个ContainerReader平分剩余空间。
 
@@ -160,7 +160,7 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/MWXwQZT2Rjq0lkQ01AVJqA/zh-cn_image_0000002810363396.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BE8F92245E39D619E230EC77554DAB1FB162B81C52FC0B5348FE86C09DA05C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/1B8yRqWQQvek5L-6oDsoZA/zh-cn_image_0000002840624395.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=B886E6428AB10D3A53818E1375BD989A00273FC2DDE0A7325763CB546EC53C30)
 
 ## 约束与限制
 
@@ -302,7 +302,7 @@ ContainerReader的主要接口和属性包括ContainerReader和breakpointConfig�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/JfJsUK6MRy2ePg47_3r3fA/zh-cn_image_0000002810523390.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6377B928FE4BAF619093A11CE34D50EF7FF10EB262AE2301150C33C2224235E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/XXaYxgKCT8a6j3R-IanA3g/zh-cn_image_0000002812744544.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E0CD6F7D1901E71692C31BD2C5B2CB648D4042AD89A9566297220D3541A341)
 
 ## 实现独立断点
 
@@ -365,7 +365,7 @@ struct MultiContainerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UKZnzlwvT3-sy1__j8rvcw/zh-cn_image_0000002838523295.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF3B8F3B94499FC72DE675E6725E07265D4EDF102D9037FB96D003A7CAC47DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/TjwjXTw2TD6YWVyUWUCObw/zh-cn_image_0000002812584544.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E33A85B003863D99C45A78959A7585D0F5C3CC9C11799012E3E786F702DE9F6)
 
 ## 网格组件根据自身容器断点设置列数
 
@@ -442,7 +442,7 @@ struct GridBreakpointExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/2zA0LzyHQ7imcpx4Z-IRxg/zh-cn_image_0000002810523392.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABBCD3AE59CDF39566B751F2176FE7D43F2974851A0493DFE66731D4C1D378B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8JbgXfTzQhOSCBa_J8rUYw/zh-cn_image_0000002812744546.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1EC30DEE11E192C513AB9EBD418FCD684D1FFFB68564015CF2C82B3ACDB791)
 
 ## 自定义组件根据容器断点自适应布局
 
@@ -513,7 +513,7 @@ struct AdaptiveCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/4vQ3AnzaQE6-iaUhD_n3rw/zh-cn_image_0000002838483325.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=FABD7142BCDA85C1A677CED2EF0F4C356871E418594096E3FE13229520EEA709)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/FXaDnaR0TBKBKqph8OmMjw/zh-cn_image_0000002840744391.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0A3BA8807194FE19BDDC618FCED09823641FD3E0548FFEDEB7DF98F87D22A8)
 
 ## 左右分栏布局自适应
 
@@ -630,9 +630,9 @@ struct SplitLayoutExample {
 
 窄屏时上下排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/TWmJ9UiOQdqyP5Yy214q5Q/zh-cn_image_0000002810363398.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7B3FB5DBCA0E10B4F45923FC0C03C6522EEABD9028BD12A2717DB4D71D2740)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/d0qX52sySvOfMOimf3NCKg/zh-cn_image_0000002840624397.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E995F6C059E6570A4239C7F368D5D85264F6FC656F2DD90CBD0E805267CCBFCB)
 
 宽屏时左右排列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/L8rD7ucxQBmghSQtiJGJDA/zh-cn_image_0000002838523297.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD0031BE71537EE85F16185866919C240F57F5E794971D0E70462831E57EB8C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NVcOBoE3TD6cmcSWk-dmRQ/zh-cn_image_0000002812584546.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=2942843F600D68BAE645C91BE76C5E55B60CE366F17AB772DA7916E549EAD8C7)
 

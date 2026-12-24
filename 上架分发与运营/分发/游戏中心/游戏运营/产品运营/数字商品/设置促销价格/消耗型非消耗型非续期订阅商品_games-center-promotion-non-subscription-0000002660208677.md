@@ -31,11 +31,11 @@
 
 7、看到如下弹窗，请继续点击"设置促销优惠"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/53EYxo4eRd-bxd0PXxTRxw/zh-cn_image_0000002366483272.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAB817D46C4160E9EF1F2F765B916EB6B1AF24E8C558AE1BA63287594A4FED8E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/wT9IEEGARTOXH3QkdA4KVw/zh-cn_image_0000002366483272.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B7ED04808241920A3753F25C62B9F8CD216AACD25F09634B10A470905CC519D "单击放大")
 
 8、继续设置促销活动名称、促销优惠标识符以及开始/结束时间，完成后请点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/znneXy9DRnWKRpM3ITmM8Q/zh-cn_image_0000002366483460.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E07244C3427A27955D3064224C64FBDD01E81A3B0A503B5F6D85D958B451C5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HPrLpM3gSoS7qD4lnAhwqg/zh-cn_image_0000002366483460.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C55115F185FDA31F3CE240C5BBB3B6E89BEA7FEACABDDD2723D64AE9A96FF15A "单击放大")
 > 说明
 >
 > * 最多支持设置10个有效优惠标识符。
@@ -44,11 +44,11 @@
 
 9、设置参与促销活动的国家/地区，设置完成后点击"下一步"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/lntsJMohTymfq2zR0V8j3w/zh-cn_image_0000002399966761.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C844891D62AE413605BE190DFA83E266013CE029589CFD5C46721881FCBF6AA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/MJIqS7nJTUKWdi3OtXS-qg/zh-cn_image_0000002399966761.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C909F3A13D0FE44249B6908B57F0C4D5DBDA525F76369B26A7020BD0023AB54 "单击放大")
 
 10、可对所有区域的价格进行确认或修改，确认后点击"完成"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/uZ83cRDvTvWuIj_NaouW-A/zh-cn_image_0000002405570077.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=580015E1B78CA7413CCE163A9FD55AFD1D8C168C0D56F30A3438B49BF1AA6C9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/zWO9VQcuQeCkzsKvk-hyTA/zh-cn_image_0000002405570077.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A7A72205B7E6793DA687B970FA45C3FB64DD53540E677259491B62E7956C62 "单击放大")
 
 > 注意
 >
@@ -56,15 +56,15 @@
 
 11、点击"完成"后，跳转回活动列表页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/mUo04kXrTEGDLt-xAKEb2A/zh-cn_image_0000002405690281.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=33022537CF4F0C2D680A08271C14EA93BC66B27242C0D942D6E0CBB505735699 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/v8gg80DzTqutmc1eYLfrlg/zh-cn_image_0000002405690281.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C558114D52003E208B04A5A43797EE33052844E4815EA391058D8320F5B2CC4 "单击放大")
 
 12、可查看促销详情信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/GDPBTkmVQyKhp3n1kPgLFg/zh-cn_image_0000002405570981.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=325567AC3D0E23C261E8B527D697ABF58D82485688398692768737091A7F5037 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/bYsxB-DxQmu3LVdpGHvGdg/zh-cn_image_0000002405570981.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B7F5D5F77F64F94D789717A9F5FD10466E283C23E5CFEED9E2033F5FA458616 "单击放大")
 
 13、如需结束促销活动，点击"立即结束"按钮，弹出确认结束弹窗，点击"确认"即可结束商品促销活动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/iyvFtaLYSMSIUaUmhwkf5w/zh-cn_image_0000002372012544.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC5630D72B6B56695EEFDC97564DC22729C3A7D891172EDE30537A152FD2FC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/IULEFn0lQqSy4CMQgAz3AA/zh-cn_image_0000002372012544.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0538C8898DA655580B0271F6270FA2E66B64B151AFC1E3369A90EC9472BB367D)
 > 注意
 >
 > 如有冲突时间段、国家、价格，可通过修改促销价或删除冲突的未来价格调整计划。

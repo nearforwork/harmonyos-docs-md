@@ -14,7 +14,7 @@
 ## 问题定位
 
 1. 首先排查是否是网络问题。
-   * 使用UIViewer查看页面布局，发现显示气压数据的页面非H5页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/redGjxB3RVq8KCQ10t7tyg/zh-cn_image_0000002628615112.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7CC2A1A696D8293287A989B08FB98100F39A80F9C997D2BF24C7713A84E4E8 "点击放大")
+   * 使用UIViewer查看页面布局，发现显示气压数据的页面非H5页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/redGjxB3RVq8KCQ10t7tyg/zh-cn_image_0000002628615112.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2C2E95BFDE94B28EDB56960990CE183E4846B17BA07CF0AFA3F6EB0253C535 "点击放大")
 
 
    * 查看HiLog日志，搜索"sensorId"、"SubscribeSensor"和包名等关键词，日志如下，发现应用调用了传感器获取相关信息，因此排除设备网络或请求异常导致的问题。

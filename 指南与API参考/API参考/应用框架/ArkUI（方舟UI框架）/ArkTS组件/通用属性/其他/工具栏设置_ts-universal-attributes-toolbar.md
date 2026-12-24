@@ -166,5 +166,5 @@ struct ToolbarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/pYmVKu9KS7e76alUeYWZiw/zh-cn_image_0000002810525660.png?HW-CC-KV=V1&HW-CC-Date=20261217T121233Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB3777718EE602113061FB7AECAF2DC8A059B6CC6DFFC8C84074AA6E01419CFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/rsm_4jT0TUaeQn0TKJ4Nzg/zh-cn_image_0000002812746820.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=557C4A7E23C90E5624FAC472460DC566AC90F175BC48722502A818925FF4E479)
 

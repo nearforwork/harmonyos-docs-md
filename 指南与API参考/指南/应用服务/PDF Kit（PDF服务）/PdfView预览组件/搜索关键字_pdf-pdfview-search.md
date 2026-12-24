@@ -4,7 +4,7 @@
 
 使用[getSearchIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfviewmanage#getsearchindex)方法获取当前高亮的索引，可以使用[clearSearch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfviewmanage#clearsearch)方法清除所有搜索结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/i-X1jcJGSaqbJi4njmoP4A/zh-cn_image_0000002838524995.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CBF9989E320C36C4D00F0B3D7680848CF9C2593EFD042D6105F79185A3915F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/AHLO2N1VSLGQtBWCGab8Eg/zh-cn_image_0000002812586242.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=540D3DC743DFA21B290356C8F478B58DA5634A6C402C939244EC9E889A0F8E7F)
 
 ## 接口说明
 

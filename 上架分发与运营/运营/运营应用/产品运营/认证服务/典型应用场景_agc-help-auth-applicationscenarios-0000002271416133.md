@@ -6,7 +6,7 @@
 
 通过认证服务来构建相关能力，相比传统开发模式，可以大幅降低您的工作量 。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/WS6HQPToTga6zlBcCj2sGA/zh-cn_image_0000002719089572.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EAA5F0275B23D27CFBDAE2721AF8E8FB04176AF2C7AFE66A7A291FE66608635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/WS6HQPToTga6zlBcCj2sGA/zh-cn_image_0000002719089572.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFC5DF1749E4F96C387C1477EB3D23C38B820714CF3279567857532507DA6DA)
 
 ## 验证码方式登录
 
@@ -14,7 +14,7 @@
 
 认证服务的手机账号和邮箱账号都提供了验证码的支撑。对于发往中国大陆的手机验证/通知短信，您需要自行购买第三方短信服务完成发送，认证服务可对接您提供的短信发送接口，来进行后续短信的正常下发。对于邮箱验证邮件，您无需自行对接邮箱代理，认证服务会帮您完成验证邮件的发送。认证服务内置了78种语言的验证邮件模板，能够根据用户设备的语言自动匹配邮件语言。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/FwYm8C5IQ4imWpUKTo9sIw/zh-cn_image_0000002748609551.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A4757F7E64AC55C7EEDDD4EF677B432D466743D5CD958EFFA9D4E7AA19B6DCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/FwYm8C5IQ4imWpUKTo9sIw/zh-cn_image_0000002748609551.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FD427FF55F56EA828CBBFCEB0AE3B7BA015F0D773FBF23C4984D4B07BA6098)
 
 ## 游客模式
 
@@ -22,5 +22,5 @@
 
 您可以方便地使用认证服务的匿名账号来实现这一场景。当用户选择游客模式时，您为用户进行匿名登录，此时用户会隐式注册成为一个匿名用户。当匿名用户改用其他登录方式登录应用时，您可以将其他登录账号关联到匿名用户，以便匿名用户转化为正式用户，正式用户会继承匿名用户的用户标识，以确保其业务连贯。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rc7m50vOSj6MvbMxCSsQDQ/zh-cn_image_0000002719089574.png?HW-CC-KV=V1&HW-CC-Date=20261105T092031Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE93DF94F8F58DFAE5A7BAEEB52533D4612790FB8BC72B64D1A6009C948F48F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/rc7m50vOSj6MvbMxCSsQDQ/zh-cn_image_0000002719089574.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5310BB83D99CB870E80B3D4A9DE6C1B7558D89D24BC3BA617AB2A89C6AEF2886)
 

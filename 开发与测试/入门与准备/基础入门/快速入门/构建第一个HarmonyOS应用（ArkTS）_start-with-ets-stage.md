@@ -12,15 +12,15 @@
 
    若开发者需要进行Native相关工程的开发，请选择**Native C++** 模板，更多模板的使用和说明请见[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-template)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ajefzY9mSnyN9TvqQ6_2Lg/zh-cn_image_0000002838522823.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=3845D3F0DBAA713DDE17B4A733D729AB2DB623FC055B0AE5DDC942C8BF66782A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vM5vp7lgQpS49HUQxRCocw/zh-cn_image_0000002812584074.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=44ABFCB4F6D0ECE4EEEAD5E7E75995096F95FFED4595511208B90500496F3DD7)
 3. 进入配置工程界面，**Compatible SDK** 表示兼容的最低API Version，此处以选择**26.0.1** 为例，其他参数保持默认设置即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/thgqSCClTSi9DJF_-IWhKA/zh-cn_image_0000002810522918.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=92851F0E7DAF0A3033266674E6796E966035BA67340217149C80D0F870EDCEE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Z76m3WwUTRWZN0pyH_3zFw/zh-cn_image_0000002812744076.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC35049F3111CE6DEBEE8C25CB4F958CE3734C8892B56DE6189D6472888C39B)
 4. 单击**Finish**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
 ## ArkTS工程目录结构（Stage模型）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/cgAKXb2xQoiBUGrwyf6-Kw/zh-cn_image_0000002838482853.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AC0ADAC6CA3FEDE7945363C1D8276EDD72618416020B9BD9C3F6C6B461067E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9OsN3BzDRFKHjUPttHcVnA/zh-cn_image_0000002840743919.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE7B5718E1E7E830615401B4EFE261B21B13D31519B4D8DCFB911F8D0C94F15)
 
 * **AppScope > app.json5** ：应用的全局配置信息，详见[app.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)。
 
@@ -125,7 +125,7 @@
 
 3. 在编辑窗口**右上角** 的侧边工具栏，单击**Previewer**，打开预览器。第一个页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/LiywLLS6TPGW61gcpY26mg/zh-cn_image_0000002810362926.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=621688526638F51F0F65D5684584EFA03BE20BC437126E4EB3C65C7DC068C4AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hsk5J4C7Rt2aSgzGscH1ng/zh-cn_image_0000002840623925.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7E27839636CC4CD2EE94F9EBC19818E156E53A9FAAEC187BC536517F06F6086)
 
 ## 构建第二个页面
 
@@ -133,7 +133,7 @@
 
    * 新建第二个页面文件。在**Project** 窗口，打开**entry > src > main > ets** ，右键单击**pages** 文件夹，选择**New > ArkTS File** ，命名为**Second** ，单击**回车键**。可以看到文件目录结构如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/P2eRyqXhSg6IZme0CHndSQ/zh-cn_image_0000002838522825.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA954265BE964EE3A6B45F47E70FFC1039756841F0D0D18E750712048215F09B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/o-FNY02qQxmBzWBEDzSl1g/zh-cn_image_0000002812584076.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAEDA9ECB650365117F9DAD549EB5169E39B32F3BC2974EE38018EF1DA9AE1C7)
      > 说明
      >
      > 开发者也可以在右键单击**pages** 文件夹时，选择**New > Page** **> Empty Page** ，命名为**Second** ，单击**Finish**完成第二个页面的创建。使用此种方式则无需再进行下文中第二个页面路由的手动配置。
@@ -300,9 +300,9 @@
    }
    ```
 
-3. 打开**Index.ets** 文件，单击预览器中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/rgsGs2L3SDSuPVzd6Hxvmw/zh-cn_image_0000002810522920.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=017B64B032879ABB4DA546DF06BDB0BD5BB97D9573B3C41EC145782B7BF524F3)按钮进行刷新。效果如下图所示：
+3. 打开**Index.ets** 文件，单击预览器中的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TcD0e-7GTqi9qHHsMrM3OA/zh-cn_image_0000002812744078.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC042CB41B9262AE1369D2B82F92722497D992CF84B965BB5973A2178F2F6B5)按钮进行刷新。效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/fl1M_iH6SaGmTr8tnXbALw/zh-cn_image_0000002838482855.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9FB5FFCBA63C62F9F5505E0EE55AC40775BAA00A3034653C47EDC3E1BD0CF4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/VL8aI6sqQPah0s_EHY4qgQ/zh-cn_image_0000002840743921.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFE16E562DADE2659F3B8135C806DD4B97268E84C75AC8ED1DAC6D21E94E9808)
 
 ## 使用真机运行应用
 
@@ -310,10 +310,10 @@
 
 2. 进入**File > Project Structure... > Project > Signing Configs** 界面，勾选"**Automatically generate signature** "，即可完成签名。如果未登录，请先单击**Sign In** 进行登录，然后自动完成签名。具体请见[配置调试签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-auto#section1172562862811)。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/in2rWXLnSrmLHHBsSW0-aQ/zh-cn_image_0000002810362928.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F5DBA9ABEA6E0CB3927C7CFFD185D75D5F85CCE5E32AB9CEC4FCCC5994F928)
-3. 在编辑窗口右上角的工具栏，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/w1I8JBKoTfWN-sYWGEiXYA/zh-cn_image_0000002838522827.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=9985B8DD1045F0C41D2E9D0BAAB175849F5FB36DCE55ECEB6031C135202D0DFF)按钮运行。效果如下图所示：
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zxZxrpvJS4uWyQ6c-iCOWA/zh-cn_image_0000002840623927.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=87F6C8AD0524B4580563AAFA10E8C841A57D0D61E34E515312E0BD1B4F925346)
+3. 在编辑窗口右上角的工具栏，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/qSazAz1xSyum7mCQZiYBmQ/zh-cn_image_0000002812584078.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=F652B1F3684B3DB4BC0CEFFD8ED29053512B07564A58664B5491FB7B564F79F6)按钮运行。效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/LUct6StkQaea5YhxRIPsGA/zh-cn_image_0000002810522922.png?HW-CC-KV=V1&HW-CC-Date=20261217T121126Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E6069094209248E9A74D56153B19B67180A6513AF29821AF6C322D708259DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pnVySqPpSzidgK2gfac14Q/zh-cn_image_0000002812744080.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D1393C64E19A96A63661F844D26B9B0D4DCD2597475DF1D37660AD9B67BB2E3)
 
 恭喜您已经基于ArkTS语言构建完成第一个HarmonyOS应用，快来探索更多的HarmonyOS功能吧。
 

@@ -51,7 +51,7 @@ C/C++开发建议搭配[OH_AudioStreamBuilderStruct](https://developer.huawei.co
 启动接口为非阻塞接口。等待用户操作弹框和系统返回异步回调期间，应用不应通过循环等待、同步锁等待等方式阻塞当前线程。C API启动接口返回AUDIOSTREAM_SUCCESS仅表示启动请求提交成功，不能作为最终授权结果。
 
 **系统弹框示意图：**
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/bybGbehGTjuGxl-tgnkv_A/zh-cn_image_0000002838484355.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA0C2AC1ACDC368E807B1E9B172026BCBD7E677BA328968F63AF58E4C4F330E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hHXTnRV3S6qWjIO_2A6nZA/zh-cn_image_0000002840745417.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AF219744AEAD37FD66DE7C10348A2D94DEEFBDD88895F05B4C0E4F4A661344 "单击放大")
 
 ### 开发步骤及注意事项(ArkTS)
 

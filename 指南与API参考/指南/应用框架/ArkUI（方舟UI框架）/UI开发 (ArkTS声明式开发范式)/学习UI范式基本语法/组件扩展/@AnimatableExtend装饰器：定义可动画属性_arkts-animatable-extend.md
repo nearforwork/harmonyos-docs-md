@@ -69,7 +69,7 @@ struct AnimatablePropertyText {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/nKn_vHCDTMChDJJk7NcQWQ/zh-cn_image_0000002838483043.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=929F5027A0B461B76A5D96899605E75914D0E76A8D0913EC30460ED66E64DF46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/_QjYoaqVSVqhHN8EhrzIYg/zh-cn_image_0000002840744109.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=19605B2C7ADF02946BB6648602FF63260D9FD3246FB3805C9D5DC537870F0427)
 
 以下示例实现折线的动画效果。
 
@@ -194,5 +194,5 @@ struct  AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/gWrbsW7wTUWe2ktwVjzm8g/zh-cn_image_0000002810363116.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5EAB4169BFAA28A21FD64FC41D74C9BFBFD9B8312A633B005351AD67AF58A7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ArFjkWPLSLWfaIwjz4lDcg/zh-cn_image_0000002840624117.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B22E0F96805E44227474E0726F7DBC99FAED208400995993105605AA0CC5628)
 

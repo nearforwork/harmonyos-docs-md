@@ -8,7 +8,7 @@
 
 为了保护应用代码安全，保护开发者的核心资产，HarmonyOS提供了端到端的应用代码保护机制，该机制以系统安全为基础，构建内核级应用生命周期内的代码安全保护能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/4S_1aKGERXmywf6fBe7zng/zh-cn_image_0000002838524111.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC3CE2F54C04F5C85BACBBE1777BE5B62B9585B36CC25F926A4252E7C98F1E34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/nCZIJOR_QsyM8kLNqWa6Ww/zh-cn_image_0000002812585358.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEE18BEF5ABCEA4D28D32EC21D6F3488B6D418B9F73D9BFBA4B51EB61ED7EDB)
 
 开发者向应用市场提交上架申请，上传应用包后可[选择是否加密](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-choose-pkg-0000002278981434)。
 

@@ -109,7 +109,7 @@ export struct Tap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/tAPX90a1S3W8_3wOotnZRA/zh-cn_image_0000002838523589.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=08912DFE0F9005ACAE5A8928F948403D4FD27E49557A435B9D7859DF9B94CE69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ODJz49bVTo-ZGSFCZiazNw/zh-cn_image_0000002812584838.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39EC6D68596209656FEF1FD99386A82E6ED4B6317EA1954259F28D790FE0BEA)
 
 ## 长按手势（LongPressGesture）
 
@@ -160,7 +160,7 @@ export struct LongPress {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/EzkY-V5oSz2S54LM96Tbmg/zh-cn_image_0000002810523688.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A5F7DC1CA068872A2940FB2D913C8AE611EECA1F7D3B7016AAC011A0E841B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/CePnGp8LS4uXKLhVl8-Y3w/zh-cn_image_0000002812744840.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CF80FBCF8E983089AD4E3BD83D2B846016762CA7B80DE25CFB92AAFF3E36C7)
 
 ## 滑动手势（PanGesture）
 
@@ -261,7 +261,7 @@ export struct VolumeControlDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cdivGs6cSfCOgFL02KtTHQ/zh-cn_image_0000002838483621.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AD98D68D569530B5C6F21F4AE62BBAC036E5DD71990FBDE886A709E0EEF45E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/seClZRBlRBmkamwa0D3SjA/zh-cn_image_0000002840744685.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=705D99836A6B5E600DB589E8C7467A9A57794DE312B0678F86551EC8F12F86D0)
 > 说明
 >
 > * 大部分可滑动组件，如List、Grid、Scroll、Tab等组件是通过PanGesture实现滑动，在组件内部的子组件绑定[滑动手势（PanGesture）](#滑动手势pangesture)或者[快滑手势（SwipeGesture）](#快滑手势swipegesture)会导致手势竞争。
@@ -334,7 +334,7 @@ export struct Pinch {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/G2e2bYvaSm6Y2YMBsoBTng/zh-cn_image_0000002810363694.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AB5A121863AED1FC602A760CC7B6D4A10EB1C2ADCFBDF088D67C8CF36A1BFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XOLTQgTRRU2_4Cv46ztOqg/zh-cn_image_0000002840624693.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4F91BCB0B2A6D20A3FFC766005B6CBEE333492008C7B2EA54DEBA207C91329)
 
 ## 旋转手势（RotationGesture）
 
@@ -399,7 +399,7 @@ export struct Rotation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/WGxfppYcSvWlPhp5UjXqRA/zh-cn_image_0000002838523591.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=36F113E34A3C8A257B05D33DB93478EC366A8A6997826A5761F2593925F90AB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/aBgUQpTtTy-j273N73uqDw/zh-cn_image_0000002812584840.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=939B969B9C730DF1EAF0C9E187ADE8EF19173C26AD1627ADD5C78CF77C4BE5D5)
 
 ## 快滑手势（SwipeGesture）
 
@@ -456,7 +456,7 @@ export struct Swipe {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/58XcnN5fSo-IbYu-sK7nbg/zh-cn_image_0000002810523690.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9592C23C23B03A0FADF7F26EA764C1706DF032820ED4FFF1C9554E7B09052CA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/N-GTZGRvSS-qKaZPSwy0vQ/zh-cn_image_0000002812744842.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D04B99E5CAC80EE139D59AC19C7C92CDF02358B2D2564DD953452C0D16193AB)
 > 说明
 >
 > 当SwipeGesture和PanGesture同时绑定时，若二者是以默认方式或者互斥方式进行绑定时，会发生竞争。SwipeGesture的触发条件为滑动速度达到100vp/s，PanGesture的触发条件为滑动距离达到5vp，先达到触发条件的手势触发。可以通过修改SwipeGesture和PanGesture的参数以达到不同的效果。

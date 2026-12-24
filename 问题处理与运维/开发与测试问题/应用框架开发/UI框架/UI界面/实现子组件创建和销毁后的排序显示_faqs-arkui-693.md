@@ -4,7 +4,7 @@
 
 视频会议场景下，邀请的成员中有人挂断或者超时未接听后，将其显示在已入会人员区域最后，当成员重新进入后，将其显示到已接听人员最后，如果有人点击离开会议，则将其显示在下方为未入会人员区域。效果如下图所示，如何实现这种排序显示效果？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/hP8M7JoHRca1lN2eCQLorQ/zh-cn_image_0000002628554752.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49B7509B49118781E42C6C028251DC2BF0D68BF11E19A52E1D7CCE2467652F9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/hP8M7JoHRca1lN2eCQLorQ/zh-cn_image_0000002628554752.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68A804E363F9728A67CF65303868CB68C44A029F112AAA331952F24B0C4C369 "点击放大")
 
 ## 背景知识
 

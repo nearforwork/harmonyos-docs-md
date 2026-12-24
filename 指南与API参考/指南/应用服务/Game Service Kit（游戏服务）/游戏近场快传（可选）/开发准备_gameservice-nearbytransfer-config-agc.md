@@ -16,7 +16,7 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)平台，在"开发与服务"中选择目标应用，获取"项目设置 > 常规 > 应用"的**APP ID**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/dTD55U18S8qMsIvRfKys_g/zh-cn_image_0000002838524781.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=702F9C1C7307C9BD1F1FE686059AA42732FACB5DD17F2D28EEBD26A88469BA6E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/w8sMnA8ERB-Q_baC0N1b_A/zh-cn_image_0000002812586028.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=99D6B03091C196869D59394D460B53EE737B069CF827AA3287DF797BFE3DFCA0)
 2. 在工程的entry模块module.json5文件中，新增metadata并配置app_id，同时新增requestPermissions并配置如下权限。
 
 ```JSON5

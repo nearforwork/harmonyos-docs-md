@@ -27,7 +27,7 @@ AI识图是通过聚合OCR（Optical Character Recognition）、主体分割、�
 
 **图1** AI识图示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/sTO2l46-R_idUEWWR63Ilg/zh-cn_image_0000002838485291.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=4718A9330C2E2C4EBF831C1A32CCDD873E3D3AE43096832D17897AF60EF9F63E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/_102mdf8Ra2Oiagf5tIR1Q/zh-cn_image_0000002840746355.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE1875594C7347A0C61715651543852BBB5411FCB49D114992594AA7B3F68E3)
 
 ## 约束与限制
 

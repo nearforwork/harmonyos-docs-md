@@ -4,7 +4,7 @@
 
 编译报错"arkts-no-any-unknown"和"Cannot find module 'xx' or its corresponding type declarations"。常见于图片中两种错误同时出现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iuN-v8b9QyebK2JVicuq6g/zh-cn_image_0000002624638516.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=59C386E77B6D9DD736336E1857E562FF7699D6FB870EFE6A9A49EA193B977F5D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/iuN-v8b9QyebK2JVicuq6g/zh-cn_image_0000002624638516.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE940C59AF101F1677D805F9993FF004FDAD709B42619BBBE134DFCB63D4770 "点击放大")
 
 **问题** **原因**
 

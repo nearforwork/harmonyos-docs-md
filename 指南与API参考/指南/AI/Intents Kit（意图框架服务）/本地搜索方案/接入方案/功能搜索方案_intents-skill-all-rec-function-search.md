@@ -4,7 +4,7 @@
 
 从5.1.0(18)开始，新增功能搜索接入方案，可通过该方案实现快速打开应用内功能页面。开发者将应用内的功能在意图声明文件中声明，并实现对应的意图调用，即可实现用户在小艺搜索入口直接搜索到应用内功能，点击后可直接拉起应用，直达功能页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/K7yq2H9rRqSbAIbtkQLbbQ/zh-cn_image_0000002838485267.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92DA61AB973A78EF4A22B8F46C9EB037B2095BF196E31E8B3182E4D1A92573C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/YzGkzkDXTgO_DmPlBBk9Qg/zh-cn_image_0000002840746331.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE00257F01195A3C11309F649DBAC5DA131329B542653F769DF9AB0290771845)
 
 **意图名称：跳转App功能页 JumpFunctionPage（端侧前台意图调用）**
 

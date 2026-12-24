@@ -4,7 +4,7 @@
 
 使用TextAlign.Justify或TextAlign.Start均未实现两端对齐的效果，不同字符间距大小不一。如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CO0KkSAyQZKfLD_oiiGrVQ/zh-cn_image_0000002658911365.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2F01B4960609DFE9636A6196D2521C89C566FC7A2838AE975E71F811B221FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CO0KkSAyQZKfLD_oiiGrVQ/zh-cn_image_0000002658911365.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF1B94CC51921F79F1745C7C39CAC65C51FCEF1F57AE0941DB3F3D5B76BFA90F)
 
 ## 背景知识
 

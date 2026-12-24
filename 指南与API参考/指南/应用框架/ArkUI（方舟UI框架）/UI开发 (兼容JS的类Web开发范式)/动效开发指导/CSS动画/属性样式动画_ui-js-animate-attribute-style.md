@@ -80,7 +80,7 @@ text {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/B6lYKkYJS7uutre4c8lj4w/zh-cn_image_0000002838523813.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5468064F506B10C0083A58B2D612A973E20616A851C1B513B4E54CBBEDABEA6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/h2tMPb0AQx-qlnyAdFW0AQ/zh-cn_image_0000002812585060.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5891ACC3C6700A939AF545770B772085F004A566A99F7736448952507E6C263)
 > 说明
 >
 > * animation取值不区分先后，duration （动画执行时间）/ delay （动画延迟执行时间）按照出现的先后顺序解析。

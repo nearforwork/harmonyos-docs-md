@@ -19,7 +19,7 @@ AppGallery Kit为使用动态图标的应用客户端提供查询动态图标信
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/epWXe4edRIS1hwR-tQkZ1w/zh-cn_image_0000002838524663.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=7844F3E04268767CCCDC3BE269B0B940E47087C6CDAB49DB9EAB708AE87AF491)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_DgehAg_TG2rt6HpOTL_2w/zh-cn_image_0000002812585910.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6AE93EFC4069D2093998F55BC9B6D523B5BA58C1E73639B05810D8010AC4BA7)
 
 ### 查询动态图标信息
 

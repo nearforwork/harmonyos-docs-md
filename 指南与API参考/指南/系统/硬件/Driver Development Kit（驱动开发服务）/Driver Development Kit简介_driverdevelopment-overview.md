@@ -39,7 +39,7 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
 
 **图1** 扩展外设驱动原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/cztpw93HRUSmhws5Zn7rDA/zh-cn_image_0000002810364354.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=1481527CF229F5450198F5B5C55FBB4461D1BF1B7C41D8F85D9855156A12730F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Iwa_8OJHSCWpM9qpRd0_GA/zh-cn_image_0000002840625355.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=5727B506725292EA10FB8BC03289A2AD96734297F33FA3A143B13D05CA08FE4D)
 
 ### 运作流程
 
@@ -47,13 +47,13 @@ HDF扩展驱动框架为扩展外设驱动开发，提供稳定统一的外设�
 
 **图2** 非标外设与对应扩展外设驱动应用匹配的时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8b5a5bykQs67rMLiAVHhHA/zh-cn_image_0000002838524251.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A0A44D55BB9320459A3FC8D9ABC8A487776668B2E29DA623A127097CB70080)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wOHFQMOYSKWs2oOu9YIEoA/zh-cn_image_0000002812585498.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B938C1027FC3FE4E0FF0129F06459D2F66673D0A2AECC61220DF646CED3E6F3)
 
 用户使用扩展外设驱动客户端时，扩展外设驱动客户端与扩展外设驱动的绑定流程如图3所示。
 
 **图3** 扩展外设驱动客户端与扩展外设驱动绑定的时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LqFEn3H5T8KJSuI4Q5jcFw/zh-cn_image_0000002810524350.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBC8D99F5B37D134C92EE4D68833C41B1E524FC670FCFF26931FDD1BBCF2D1AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ZFMP4cMFSSOnwflvvv45IQ/zh-cn_image_0000002812745502.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B4FD87AA6D0A333A9203170C33EE7C86B172E1D0B6A3A2F201D1912D0D7F75)
 
 ## 约束与限制
 

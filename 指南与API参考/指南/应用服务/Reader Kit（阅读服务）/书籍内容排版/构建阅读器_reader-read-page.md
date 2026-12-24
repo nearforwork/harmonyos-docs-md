@@ -4,7 +4,7 @@ Reader Kit提供的阅读页组件ReadPageComponent，支持对标准的txt和�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6mMY0uUmRziEiZTr1CHWPw/zh-cn_image_0000002838525039.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A65544189DA9B467558BB187E2E80688D515CF33553E0270040D6D5E6E09C11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Vw89OdsETnqSyfmHUPXYvw/zh-cn_image_0000002812586286.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D90D820A929EE6158EF6333D5C263C1D287D61923F411EBC632446800A67B80)
 
 ## 接口说明
 

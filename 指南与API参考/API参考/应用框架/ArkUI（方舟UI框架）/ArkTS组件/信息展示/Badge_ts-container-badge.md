@@ -334,7 +334,7 @@ struct BadgeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/K1EUpFOmTiWRiHJa9OYhVQ/zh-cn_image_0000002838485957.png?HW-CC-KV=V1&HW-CC-Date=20261217T121220Z&HW-CC-Expire=31536000000&HW-CC-Sign=226E1BD528922D57D9851621ED10C73610598C483FCDD803CA7F880A1DC15EC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ei31NQtaQB2hOELRLianyA/zh-cn_image_0000002840747035.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48DFD141D2B05AECB980EEA92B23AD8DABB79342DE739714EAC6DCE3A225F64)
 
 ### 示例2（设置数字控制标记显隐）
 
@@ -373,7 +373,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/t33hNhtkRSe7d0rkfOyj4A/zh-cn_image_0000002810366030.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121220Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB9FD94E16646C681B20C00CE0EBF1EF014B19B68CC5D0BDB83B4DDF64B70C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jDPPHShhR0WxbttDm2jF8g/zh-cn_image_0000002840627043.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=21970E66668339F3108B6B63E36515743C295366949A9F10B97BB931E7CB8909)
 
 ### 示例3（设置外描边和文本延伸方式）
 
@@ -425,5 +425,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wn6ooqijST6BPc-eW8jqaA/zh-cn_image_0000002838525929.png?HW-CC-KV=V1&HW-CC-Date=20261217T121220Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A9062200D272F67EC37B1E8415D9A4F4CB13BCB64C2FB28FF000DCF722C784)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/T0AXtfScQZiLytFQrJvr6g/zh-cn_image_0000002812587188.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=951D3F84531C38CB4845D8AE865486C13C3A80B4D2A8BC78C8ADE0FC1C3CEAF2)
 

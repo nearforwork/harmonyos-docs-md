@@ -355,3 +355,13 @@ struct Index {
 
 **A：**暂不支持在应用内展示被限制应用的图标和应用名等信息。建议使用已有功能，根据tokens拉起许可应用跳转页。
 
+**Q：Screen Time Guard Kit是否支持跨应用用屏达到阈值后仅提醒？**
+
+**A**：不支持。Screen Time Guard Kit只能对选定范围内的应用进行立即生效的允许/禁止管理，跨应用用屏阈值回调不在Kit的实现范围内，当前不支持该场景。
+
+若尝试以下替代方案，均无法实现该需求：
+
+1. 动态订阅公共事件：可订阅亮屏（[COMMON_EVENT_SCREEN_ON](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/commoneventmanager-definitions#common_event_screen_on)）、锁屏（[COMMON_EVENT_SCREEN_LOCKED](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/commoneventmanager-definitions)）、解锁（[COMMON_EVENT_SCREEN_UNLOCKED](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/commoneventmanager-definitions)）等事件，但动态订阅不支持后台服务，无法在后台计时。
+2. 静态订阅公共事件：支持后台服务，但仅限系统应用，普通上架应用不可用。
+3. [长时任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task)：当前长时任务支持的类型中不包含计时类，若开放计时类长时任务存在恶意保活风险，因此不支持。
+

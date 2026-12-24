@@ -6,7 +6,7 @@
 
 如下图所示，应用需要的数据，包含云端服务器中的数据，本地应用沙箱中的数据和本地公共媒体库中的数据。为了应用的数据可以继承，开发者需要保证云端数据定义兼容APK应用和HarmonyOS应用，确保系统升级后同一账号下的数据可识别。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/diA-6uS2SRiaH4-ZXCZ9fA/zh-cn_image_0000002810524056.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BDEF023A5D815CA8E7ED9759185767E815E7DD2AC936DD162750B85025657F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TE-eEy0nRp2_WZIp6i_nSg/zh-cn_image_0000002812745206.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EB0E807CF43F07140AEF9FB0996CE0A0265AE6D90A7B9427CA4F6AD4E97850)
 
 ## 数据迁移机制
 
@@ -32,11 +32,11 @@
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/svw6qg3KR0yjsPn1pTQ2pA/zh-cn_image_0000002838483989.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2F8227BD054BE102A93FF2AD945F1466EDC16572ACFDEB4E510379B5BC0881)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/kudiUQFxQoqTqw1A0zNeJw/zh-cn_image_0000002840745051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2682FA575BF474A529474D12FACF24EAAE10D1D7A20E8A862369D9FF1E43D219)
 
 ### 公共媒体库中数据迁移机制
 
 公共媒体库中的数据，在终端设备从HarmonyOS升级到HarmonyOS NEXT后，会整体搬迁直接继承。应用可以使用HarmonyOS NEXT提供的API，访问公共媒体库中的数据。媒体库的使用指导可以参考：[媒体文件管理服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshelper-overview)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/uMyoOAMIQlqeL-PG-Mc3Dg/zh-cn_image_0000002810364062.png?HW-CC-KV=V1&HW-CC-Date=20261218T083436Z&HW-CC-Expire=31536000000&HW-CC-Sign=52ACB36B46367803124FE1D3EFC73AEB5F6CF5EAC56E2165E28A240EF05E6626)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/PkYoRSerSqSIa6dX0pW6zQ/zh-cn_image_0000002840625059.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5EC63CD123B7E5260E3290DE0E7BD0B56060914E719F6F6AD7D272ADD4D486)
 

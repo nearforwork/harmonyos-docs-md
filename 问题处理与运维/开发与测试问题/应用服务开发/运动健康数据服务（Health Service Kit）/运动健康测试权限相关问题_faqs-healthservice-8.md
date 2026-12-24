@@ -21,5 +21,5 @@
 2. 当前测试阶段有用户数量的限制，仅限前100位用户使用您申请应用中的华为运动健康服务。为解除用户数的限制，请在应用完成开发测试验证后，参考[申请验证获取正式权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/health-verification)，提交验证申请。
 3. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/#/home/)，点击左侧菜单栏中应用服务，选择Health Service Kit，查看测试人数是否已达上限，若上限已满会返回异常。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/UjmGP-N4QFOHgI9UxpY8cg/zh-cn_image_0000002658913951.png?HW-CC-KV=V1&HW-CC-Date=20261218T061635Z&HW-CC-Expire=31536000000&HW-CC-Sign=33D4A5F54A2AB93E8BE922476E6B26DB0529A5E04311B810F0E1E2230656C1C8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/UjmGP-N4QFOHgI9UxpY8cg/zh-cn_image_0000002658913951.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=E694D1EDA09CA48D32899D02CF0A9ED634CFEB7A4281CE513C619D673E32F215 "点击放大")
 

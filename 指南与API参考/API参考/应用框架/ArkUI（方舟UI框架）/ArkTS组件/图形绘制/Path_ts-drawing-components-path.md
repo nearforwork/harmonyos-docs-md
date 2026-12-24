@@ -218,7 +218,7 @@ struct PathExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qWJf8cp9QSWtMHv607DbCw/zh-cn_image_0000002810526116.png?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F3D140F31BF80FB9B0F3D6E7C183F775415257A0CD80472D4E8388ACD4332C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/k3xu8K3WTOWhFMFBtOyqOQ/zh-cn_image_0000002812747284.png?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED5171480C60E8A1E02A22C0C9CA45E374D37C35D7FB1B3515F6BB09228FAFD)
 
 ### 示例2（使用不同参数类型绘制路径）
 
@@ -257,7 +257,7 @@ struct PathTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/lRvw74rrRVu0l6A1B2uzpQ/zh-cn_image_0000002838486049.png?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB0085AAB9EBE5D9EC55ECE05D81E99D1D7CB0C627EEE32283804D2C1DCF043D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/uly4TihWTUm9c_04tA1TBg/zh-cn_image_0000002840747127.png?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B22B445299FC24F974BCE6D83E4171C7088F2F47ACB0ACE44B6716FB7901A7)
 
 ### 示例3（使用attributeModifier动态设置Path组件的属性）
 
@@ -300,5 +300,5 @@ struct PathModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UCBZgdIlTxiP2qsnzuo85g/zh-cn_image_0000002810366122.png?HW-CC-KV=V1&HW-CC-Date=20261217T121208Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF32E9AD77108B2DEB2EA6A4BDDB73B15B5B0CD71709923B695D096CA8DB92B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/0_imo2qUQ-Gcj9UVruU8wA/zh-cn_image_0000002840627137.png?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=81222F371353227450EEFECDF34A695EB4FCD9D0AD8934AC50BCA489D75D6E8F)
 

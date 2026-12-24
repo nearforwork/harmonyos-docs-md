@@ -9,14 +9,14 @@
 * [UIContext.createAnimator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#createanimator)：创建AnimatorResult动画类，通过设置动画帧回调时对组件属性修改来实现动画效果，可对组件动画做播放，暂停，重置，反向播放，取消等操作，可以设置对动画的完成，取消，重复状态回调。
 * [keyframeAnimateTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-keyframeanimateto)：在UIContext中提供keyframeAnimateTo接口来指定若干个关键帧状态，实现分段的动画。同属性动画，布局类改变宽高的动画。
 * 贝塞尔曲线原理：
-  1. 如下图所示，P0为曲线的起始点，P1为曲线的终点，Pt为曲线中的各个坐标点，t为P0到P1的进度百分比。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2geGm38RSzGr4b5xYBGK0A/zh-cn_image_0000002658804077.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AADB56815D70DBCB1273B5DB9A8DBE312F4F3D3402289F85CB72161385C5C70 "点击放大")
+  1. 如下图所示，P0为曲线的起始点，P1为曲线的终点，Pt为曲线中的各个坐标点，t为P0到P1的进度百分比。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2geGm38RSzGr4b5xYBGK0A/zh-cn_image_0000002658804077.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABBFF8E48E9793DF36525DB5784741690DDD68036921335697370073AB83DF2C "点击放大")
 
      Pt的坐标点可以通过起始点P0的坐标，加上(P1-P0)*t + P0计算得出。
 
      计算公式：
 
      Pt = P0 + (P1 - P0)*t = (1 - t)P0 + t*P1
-  2. 下图所示是二阶贝塞尔曲线，共有P0，P1，P2三个控制点，P0和P1构成一阶P11(t)，P1和P2构成一阶P12(t)，在由P11(t)和P12(t)的基础上，计算得出二阶贝塞尔点P2t。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wvmK9EvNRWaKaId9SKCUdg/zh-cn_image_0000002628564714.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1EDE0B66BA66A69B94221364FAE33F19B0378D0AB9321D41E56A7D9302D739E "点击放大")
+  2. 下图所示是二阶贝塞尔曲线，共有P0，P1，P2三个控制点，P0和P1构成一阶P11(t)，P1和P2构成一阶P12(t)，在由P11(t)和P12(t)的基础上，计算得出二阶贝塞尔点P2t。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wvmK9EvNRWaKaId9SKCUdg/zh-cn_image_0000002628564714.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA180B39CFD141CCD4214665FA17D8C425B75F8BC00ECC52CB30808380A1CDF "点击放大")
 
      计算公式：
 
@@ -25,7 +25,7 @@
      P12 = (1 - t)P1 + t*P2
 
      P2t = (1 - t)P11 + t*P12 = (1 - t)²P0 + 2t*(1 - t)P1 + t²P2
-  3. 下图所示是三阶贝塞尔曲线，共有P0，P1，P2，P3四个控制点，计算降阶得P11，P12，P13得到一阶贝塞尔点，再次计算降阶得P21，P22二阶贝塞尔点，最终计算得到三阶P3t贝塞尔点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/sfXjtfcFRkmTn8URp_3ncQ/zh-cn_image_0000002658924019.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=B963EE404A58885A702A19DB8383326712F2A2C29374486A91EBA051890BFFB7 "点击放大")
+  3. 下图所示是三阶贝塞尔曲线，共有P0，P1，P2，P3四个控制点，计算降阶得P11，P12，P13得到一阶贝塞尔点，再次计算降阶得P21，P22二阶贝塞尔点，最终计算得到三阶P3t贝塞尔点。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/sfXjtfcFRkmTn8URp_3ncQ/zh-cn_image_0000002658924019.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25F34160F5DEE2390185BD071543011C7D28B3277313EE1DFA66C32DF84E24E "点击放大")
 
      计算公式：
 

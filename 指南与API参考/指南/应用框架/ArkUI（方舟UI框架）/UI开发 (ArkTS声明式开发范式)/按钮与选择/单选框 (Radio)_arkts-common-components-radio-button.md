@@ -21,7 +21,7 @@ Radio({ value: 'Radio2', group: 'radioGroup' })
   .checked(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/upNLR9M_QWKefYSw6fc6VA/zh-cn_image_0000002810363600.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=54FFE3B593E9A77739BE976D6C7DFD2D7CE7D140DB67A18907C571FA4B0F1A57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KNhFyUvuRviT5jGrc88e7w/zh-cn_image_0000002840624599.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2BCBFBDBE50BD1DC02EE4A29C77FD1462654E09D3929F6D87066B09C7E08BA)
 
 ## 添加事件
 
@@ -118,7 +118,7 @@ export struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/sXIF_sQgT6aM4Ul5nltg2Q/zh-cn_image_0000002838523499.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E299C7DBC76959C60E26EDDC006B69566A6ADC32542AC78C26246C1156A9F1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/becBIDJORD6NlOQ28SXqBQ/zh-cn_image_0000002812584748.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C263B8E979C2200443865C66689F78F37552E328338EEADA4018C7CE219DEDD7)
 
 为不同Swiper页中的Radio设置独立的group值，实现各季节活动选项的隔离与独立选择。
 
@@ -194,5 +194,5 @@ export struct RadioSwiperSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ynoomzvSQo-kfx8I_jW1yw/zh-cn_image_0000002810523596.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C25CF714977F89472DC945ED6FA33A597527AB80B95F58C57E1D0E3F2EDF3B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/9lIUoAfqQtu6IOIkVTYuRg/zh-cn_image_0000002812744750.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=02B414E078AB504095EFCE84578610B82447DD1E31770478AA3CF52E879BC659)
 

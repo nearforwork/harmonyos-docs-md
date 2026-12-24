@@ -22,7 +22,7 @@ Core File Kit（文件基础服务）为开发者提供一套访问和管理应�
 
 **图1** 文件分类模型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SNP0F7dfSvOtKvoiHhRZxw/zh-cn_image_0000002810364056.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCFC5C55D5B2910D4CB1089D0E1AD17086EEBF7CC9020F573D2FE64C67721E16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/xuPexLXjRsKfzWuKZl3_nA/zh-cn_image_0000002840625053.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E4FAB0B611B1BC565DABA69BFDDA9E9716A98416EFE54604B04E42C3330BC3)
 
 在Core File Kit套件中提供高性能的[压缩解压缩能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/archive-overview)，按照使用场景的不同分为以下类型：
 
@@ -90,7 +90,7 @@ Core File Kit常见的使用场景：
 
 **图2** 用户文件访问框架示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/EYmODmxzT2O2LlelGDDokg/zh-cn_image_0000002838523953.png?HW-CC-KV=V1&HW-CC-Date=20261218T083431Z&HW-CC-Expire=31536000000&HW-CC-Sign=8284F594E3838F4236458EFCC6AA6F5584C186589F1C42A959105A4984A1A3EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/6RMfvCymReuvUIuegBQz3w/zh-cn_image_0000002812585200.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=450FE592609BE1EF7B31727CB2D696BEE506DC1AD98DBE2C61BA5E826EAA8C46)
 
 * 系统应用或三方应用（即图中的文件访问客户端）若需访问用户文件，如选择一张照片或保存多个文档等，可以通过拉起"文件选择器应用"来实现。
 

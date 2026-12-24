@@ -6,7 +6,7 @@
 
 **典型使用流程：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/QqsHD1jwTCGjH40W_kOJxw/zh-cn_image_0000002838486615.png?HW-CC-KV=V1&HW-CC-Date=20261217T121247Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC22CA9CFBBE66B2EE245121F5452E080EA8D91EC8DEF57C5B2C264CAA867A4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/3C2UzzzkTH-jROrm8NAiAA/zh-cn_image_0000002840747693.png?HW-CC-KV=V1&HW-CC-Date=20261221T083229Z&HW-CC-Expire=31536000000&HW-CC-Sign=4737779D1815707827915DC46EFB9A8DBC68D6C1F0ED87787ABE95EDBA43CC1C)
 
 **使用场景**：
 

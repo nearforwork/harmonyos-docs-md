@@ -40,7 +40,7 @@ this.myBuilderFunction()
 
 跨组件传递局部@Builder函数时，会使用.bind(this)更改函数上下文，但这可能会导致组件的父子关系与状态管理的父子关系不一致。而@LocalBuilder无论是否使用.bind(this)，都不会改变组件的父子关系，即@LocalBuilder中定义组件所属的父组件是确定的，无法被改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/to_RTbOuRiyDJfAydJHMew/zh-cn_image_0000002810523092.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BC914159A1291C9F624097D8868BB20FDDAA136D93873F000FCE5051590F4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/eEJIkoy8SH6wFwx9DALsSw/zh-cn_image_0000002812744250.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=936696ABA6FF60F14D5F92D0D331AF6D124CE4FB701EF57242639A649CA07A3E)
 > 说明
 >
 > bind()方法创建一个新的函数，称为绑定函数，当调用者绑定bind()时，该绑定函数会以创建时传入的第一个this作为原函数的this。
@@ -95,7 +95,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/yvZMK11HSWiSLZ_iiz_FYA/zh-cn_image_0000002838483027.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BACC0C3129E4A939D28A3BFA5DA97513835B5F621F08A710AA020D601A147F1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_5RoawMBTxC2fWISf8FSsg/zh-cn_image_0000002840744093.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E7B20AB34A6691058FF4D6DC251C524CDAC559DD81AF4C62EFC2AACC4B9039D)
 
 ## 限制条件
 
@@ -153,7 +153,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/zSDLSybwTcS83HwJAC2isg/zh-cn_image_0000002810363100.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B25FDF548B3E53B485EEA8B14B7E9EAE3AEEBB2EBAD588E181C70D36FA8380CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Rf2wFR-UTXypclyxO3w9Eg/zh-cn_image_0000002840624101.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3825142351F347D851EBE610E1948500EACB94ECE8D7FC7C984CCD498C20971F)
 
 ### 按引用传递参数
 
@@ -199,7 +199,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/AutAzr2-RT2eTDe88YT2Og/zh-cn_image_0000002838522999.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D90CB0D8731B6487E3DB116C934EB7B631A2ADDD076E529A820BF3AB95D44A46)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/QaGE7thuTA2Y-IxmXvntvw/zh-cn_image_0000002812584250.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=597763D0B69D994EE77BF58C7BD2C7E76A6B9F438E32E4A9EEA25615A9CF200E)
 
 按引用传递参数时，如果在@LocalBuilder函数内调用自定义组件，ArkUI提供$$作为按引用传递参数的范式。
 
@@ -257,7 +257,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/zG0gARVhQD-b8U0nrOLWdg/zh-cn_image_0000002810523094.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=163C30EE882BF0D148E1C673844D33979C6A1E0F4DE72FD91AECAE0AE064B54C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/R2r7OiyTQdaZ_rtmLEHmRQ/zh-cn_image_0000002812744252.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C5261C0B4EA779BA6FDE1A7A6ED5BE23B4434DCF1D66ED0D2B74F0582309DBB)
 
 当子组件引用父组件的@LocalBuilder函数并传入状态变量时，状态变量的改变不会触发@LocalBuilder函数内的UI刷新。这是因为调用@LocalBuilder装饰的函数创建出来的组件绑定于父组件，而状态变量的刷新机制仅作用于当前组件及其子组件，对父组件无效。而使用@Builder修饰函数可触发UI刷新，原因在于@Builder改变了函数的this指向，使创建出来的组件绑定到子组件上，从而在子组件修改变量能够实现@Builder中的UI刷新。
 
@@ -359,7 +359,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/v7LNdLCXRmi9UylvPORAxA/zh-cn_image_0000002838483029.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C8FA9FAB0E00236519E761D49250F602F67E264C9E20D6053BD04AA50E5531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/h5ZUNQs-S46nReEUjkh13A/zh-cn_image_0000002840744095.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=099D8C9635ABBF20E0C679DBBB4CAB417515D42559B33C43080BFD2FE8AA599D)
 
 ### 按值传递参数
 
@@ -394,7 +394,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/T7v99p2CR5-OC0KL7sV7bA/zh-cn_image_0000002810363102.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D833C6C4CADA14293C04B38478FB6221A65EBE5431D785F93948F8DAF15C6D0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/0Jk8IHoITN2EkUO4-Y7ctg/zh-cn_image_0000002840624103.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=743D0B59B6BABC5DCD5CE8D36D985A6EA80BF8187E00A17CEF908D6A52E7B22F)
 
 ## 使用场景
 
@@ -486,7 +486,7 @@ struct ParentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/uabRkM-BTRG4pEntyI7RXg/zh-cn_image_0000002838523001.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0ADD2AAC150B12B7F82C4B161FEDD87AD165B575CB9B721844E9B4E7A90EBA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qIqeIV8mSpqS8Dop6VOi9w/zh-cn_image_0000002812584252.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1869F0D78825340FC0B23026949F200CF2023583BF9F59B3DC9F4E59B85C67CE)
 
 ## 常见问题
 
@@ -590,7 +590,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/wGIcpkOyRrCP62ffsjRr9A/zh-cn_image_0000002810523096.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=74677DA08B7E0FB44CE0E517D01569C26609AC82F54E30E31E3B6F375972A8A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/WsbSR47kSTST-obAgg0LiQ/zh-cn_image_0000002812744254.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93800D3D04929E922639ACD16CF9C7DCDD4D3E035C61D3E2AA8B44DFC96C01D)
 
 ### @LocalBuilder函数在参数处直接调用出现布局错乱
 
@@ -630,7 +630,7 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/tY8KHPg8QJ-zTqo6hsUJ_w/zh-cn_image_0000002838483031.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF18277A7199BDDAE08EC63A3199C1C8B8740347E7DB5765E1BD96506C95B380)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/_5VlvNgFRy2UNlh1bFLKZg/zh-cn_image_0000002840744097.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B96678FFBC2B221D879AB719465662D22E2D42F17CD59E21D74D6008FEF87D)
 
 【正例】
 
@@ -668,5 +668,5 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2GX-idPRTiicsfE31BheMQ/zh-cn_image_0000002810363104.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8719E94F7486C4AB90407E02D4B5C4988EF800BBC678D3FEB742B0D604998BE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/vnekxNm1TSeldjYPmaaEEw/zh-cn_image_0000002840624105.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C24D9B0B37D818EC921BCE5E65F508C3F721EEADF81231504D296F4371D1D1A)
 

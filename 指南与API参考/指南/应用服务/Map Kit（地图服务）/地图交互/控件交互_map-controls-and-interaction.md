@@ -6,9 +6,9 @@
 
 本章节将向您介绍如何使用地图的控件。
 
-控件是指浮在地图组件上的一系列用于操作地图的组件，例如缩放按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/14AtGi3OQkamOhUP8yMLUw/zh-cn_image_0000002810365002.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB8F25D5EE39AE2DE7C84D371955442EA9C5DC06F5A46D0CE9D6F12229BB12A)、定位按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MC-Pq9U1R4S0HuRw2fSrpg/zh-cn_image_0000002838524901.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA744F45CF6CD79D8F90272424E8B8705D5C98978A6F8811B9DD7B26DD944960)、比例尺![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/upXSy9RnRP2D8EX0DkAKWg/zh-cn_image_0000002810524998.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=458EF75E656408429A499FAE8AD249F55355F3A6F080B110E35CCDFB23EFBDF7)等。
+控件是指浮在地图组件上的一系列用于操作地图的组件，例如缩放按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/8NzYDQp8T-uisTcJGdr_Sw/zh-cn_image_0000002840626003.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BF01E041558D479DA955962203A0690D54AEA936F5B6F4FBED34D322130947)、定位按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RT0d9y2QQB2gSni9peM3Dw/zh-cn_image_0000002812586148.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A2A0A564A2B877F5ABAE04EF481EF8FE2AEDBF8A2CE343FDCF34167860CFB7E)、比例尺![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/5W1FWLIXTHOGVpxHb98lsw/zh-cn_image_0000002812746152.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8285185E9CF306C2485A3ED9F215C0750F2A80CEEFEED628990F2E57C69FB6E4)等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/uzSsLHXzSG-t0vpT9LM-1g/zh-cn_image_0000002838484931.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=72B8299E4F238DAC4539AC68908227BD7492FACF7E7D211305231C48084C6C26 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/SiqcfpIoTDSgC5nhMSYr9w/zh-cn_image_0000002840745995.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3C9B3E9C63AFC00412B432883D1B71BA787CE25075F3EE814724338A983E9C "单击放大")
 
 ## 接口说明
 
@@ -43,7 +43,7 @@ Map Kit提供了内置的缩放控件，默认情况下是开启的。
 this.mapController.setZoomControlsEnabled(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/a5K-BT3wQ1ipRiKKjknkvw/zh-cn_image_0000002810365004.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B759C156F56C663F41526E6306989CE0C4603B7366C50234610977FEF554153 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/WSJNpCbmRgiznNEbrNl0Fg/zh-cn_image_0000002840626005.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=366F2085D1BE5524BF7B4C40EE6762A5E3D1B0910082B290CA3B90FB814CC1A3 "单击放大")
 
 ### 比例尺
 
@@ -54,7 +54,7 @@ Map Kit提供了内置的比例尺控件，默认情况下是关闭的。
 this.mapController.setScaleControlsEnabled(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/BBeLH9m9R9C8yMu80-gTyQ/zh-cn_image_0000002838524903.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A03C12B1D25D510947C197922E6BABF842D49A590D072D5E6A26415D3AE88D9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Lkosd8s8QtK5xnTz8XSmEg/zh-cn_image_0000002812586150.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA5C1176FFC3C375F5D5ACE9E7130563DBEB10A794FB055943B318DE56AA540C "单击放大")
 
 **调整比例尺位置：**
 
@@ -70,7 +70,7 @@ let point: mapCommon.MapPoint = {
 this.mapController.setScalePosition(point);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ZYoeZuLURMifAMs4s1DRJA/zh-cn_image_0000002810525000.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E064889432A9AA4F9E463BA4BE61AF6FBA468C210F951A820DAB022569F93AC "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/rooFAzdoSl2rIQmBJmz2WQ/zh-cn_image_0000002812746154.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=B53B9DFCC7ED9F87487F24D05579D3AA0B43996E86F30727982F53C9F819C78E "单击放大")
 
 **获取当前层级的比例尺大小：**
 
@@ -111,7 +111,7 @@ Map Kit提供了内置的指南针控件，默认情况下是开启的，控件�
 this.mapController.setCompassControlsEnabled(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/NsNGj6IDSA2ldfvTwfbgYA/zh-cn_image_0000002838484933.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E5757D21D3E107C3FB2B8007C7E4851604074A149BC86CED06B38465851353 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/pfaHJyDySeirTGd46wMRZQ/zh-cn_image_0000002840745997.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC387B0F465B1A5C23354E6174031100DF16882551F6011A17E00EDE7130A656 "单击放大")
 
 **调整指南针位置：**
 
@@ -127,7 +127,7 @@ let point: mapCommon.MapPoint = {
 this.mapController.setCompassPosition(point);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/RsvhDUElTXaGYGtenDvrxA/zh-cn_image_0000002810365006.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=0869DA17C2E4D983078ADBA93DEF0F5DE0E7E443EB0995F3A3C13C79354E14A9 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pIJ3zRbgQFiwOf2HTCHLUA/zh-cn_image_0000002840626007.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=05507AC45BC025D2EF9F0C3F657CB0A69248BCD09D63FCF0543B62F8724A9645 "单击放大")
 
 ### 地图Logo
 
@@ -144,7 +144,7 @@ let padding: mapCommon.Padding = {
 this.mapController.setLogoPadding(padding);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/xXsuNY1WRIqmQ3NZIiBECw/zh-cn_image_0000002838524905.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=960F9E1DD0DB33B34AD7ECE36C1408642720DE0741DB5DE803607AD043879AAE "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bRFLY3WWQLaFQXB8RRIILA/zh-cn_image_0000002812586152.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BE386FCB23B1F454DB89A8ED6D484DC38ED3E110D8D3BBBE96D769A054BF069 "单击放大")
 
 ### 审图号
 
@@ -157,5 +157,5 @@ Map Kit通过方法[setApproveNumberEnabled](https://developer.huawei.com/consum
 this.mapController.setApproveNumberEnabled(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/_cVrrgDPT4GRPtGYF8rbPg/zh-cn_image_0000002810525002.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A47D254CB99E3BC34666C02184EBE4BFF900A08A965982F70731E9DD8D1E0D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wYGj9rCjSlihFIGWcysGUw/zh-cn_image_0000002812746156.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEC6C8F838A451E8830D04ABF9C54945D40AF8B0D6BF335C28B810B4016EBE74 "单击放大")
 

@@ -4,7 +4,7 @@
 
 使用自动化签名功能对HarmonyOS进行签名时，提示"Provision number exceeds limit"信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UgZqccUkTLazICOQkYumfg/zh-cn_image_0000002654838095.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C3C4C5A25A213990A7C93F0077640B6C655ACA8411430A89DEFE4C22E78D98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UgZqccUkTLazICOQkYumfg/zh-cn_image_0000002654838095.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2AC0F071F1DF6F70AC63D4D8B51FF736FDF3121FB7D312BF31BB3A62BF7A76)
 
 **解决措施**
 

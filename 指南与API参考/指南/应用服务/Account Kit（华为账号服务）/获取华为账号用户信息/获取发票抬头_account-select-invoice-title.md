@@ -4,7 +4,7 @@
 
 当应用需要获取用户发票抬头时，可使用Account Kit提供的发票助手能力，打开发票抬头选择页面，帮助用户快速选择或管理发票抬头。以下对Account Kit提供的发票助手能力进行介绍，获取发票抬头功能还可使用场景化控件[选择发票抬头Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-invoice-title)进行实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/RfLJnYVlRwu3Sny_aoXOzQ/zh-cn_image_0000002810524722.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=C764F34C6C1AB7C68B6AEDCBE43C52CA456800C5FFED8F16A7ABEB67DB04677E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/bGnymRLIT3KBzdyEuJnv1A/zh-cn_image_0000002812745874.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=42C04561C639A0DBF0922FCB93ABA4ACF9A3F3727E0F156D11102CB774E4CE7C "单击放大")
 
 ## 约束与限制
 
@@ -12,7 +12,7 @@ Wearable、TV设备暂不支持使用获取发票抬头功能。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zzOwLAhuQAGkkFVDQg3Dpw/zh-cn_image_0000002838484655.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=858512787BAC642C25D975BF31EFB71829ED3A41BF02A0BDEB98BAF43E77715D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cYYHeBAXQV2DTmuRLS1gYw/zh-cn_image_0000002840745717.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=04081AC1E6C9C5FBA6AF6126D32BFB331FBE465936CA8982282E82D07239A77E)
 
 流程说明：
 

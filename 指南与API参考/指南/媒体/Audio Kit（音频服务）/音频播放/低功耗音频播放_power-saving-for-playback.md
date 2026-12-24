@@ -14,13 +14,13 @@
 
 **数据周期示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/E3EBua_8S26Q3OcwxnSpaw/zh-cn_image_0000002838524321.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=959ED690E60689042E42F6286745F6C9D8F2211FC2D4F87521C8890816405C04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/KaAF5SGCSUK38phjeUl-2g/zh-cn_image_0000002812585568.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=86AF35A4216EBA90DEF5B37080E36EC85CBC1115966F9793931C2F1A528B50CC)
 
 在数据周期内，快速请求数据写满缓存时，进入休眠状态。当缓存数据消费完后，会触发下一个周期。
 
 **播放进度示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/EWeG-ZRGRoeJsxlXuP-P2w/zh-cn_image_0000002810524420.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DF9C0730339AD7FEA538E4BDC386A5EBF749778481691B7E51F3BFB920FCEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1kOJOpmnSbGHgpLh9GgieA/zh-cn_image_0000002812745572.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=403B48108E0BA33B9B9131BDEF831B926F1B629F621065509AF1DCDA6FB467FC)
 
 在数据周期内，快速请求数据写满缓存时，播放进度按实际播放量计算。当缓存数据消费完（即播放进度到达写入数据量）后，会触发下一个周期。
 
@@ -44,5 +44,5 @@
    * 获取时间戳接口调用频率建议大于200ms一次，以免影响系统性能。
    * 应用程序调用接口[flush](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiorenderer#flush11)或[OH_AudioRenderer_Flush()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiorenderer-h#oh_audiorenderer_flush)后，播放的数据量会重置为0。
    * 播放数据量均会小于写入数据量。由于系统帧长与时延机制，已播放的数据量不等于写入数据量。
-   * 写完数据后获取时间戳，如果2个周期内时间戳不变，即为播完；或者根据设置的倍速推算剩余播放时长，超过相应时长，即为播完。（如：记总写入数据量p~1~，写完后获取时间戳p~2~，设置倍速α且α>0，音频采样率f~s~且f~s~>0，剩余可播时长t。公式：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/u7mobvorSFqgwpFkKRUTew/zh-cn_image_0000002838484353.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC7B60948BC01BCFE3D0D3B49D78524C144EF66322B2FF7DE1311B00D5FB712)）
+   * 写完数据后获取时间戳，如果2个周期内时间戳不变，即为播完；或者根据设置的倍速推算剩余播放时长，超过相应时长，即为播完。（如：记总写入数据量p~1~，写完后获取时间戳p~2~，设置倍速α且α>0，音频采样率f~s~且f~s~>0，剩余可播时长t。公式：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/xGcK07dtRJCT9GHBVhvbtg/zh-cn_image_0000002840745415.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A04CC3C259677594AABF45A5B6276712382F37886E7C708E79F04FE9998882B)）
 

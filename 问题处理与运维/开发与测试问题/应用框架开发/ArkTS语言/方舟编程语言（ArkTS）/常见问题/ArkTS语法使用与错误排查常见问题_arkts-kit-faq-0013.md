@@ -52,9 +52,9 @@ struct Index {
 
 报错信息：
 
-1. ERROR: ArkTS:ERROR File: C:/Users/... ,Use"let"instead of"var"(arkts-no-var) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9hLLjX2RRyixccjQSsTJqA/zh-cn_image_0000002774075424.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E515C5BD1CE6DC0A6743033F9A7AC92C7A72F4F8133069076FF6811ED6C7A17D "点击放大")
+1. ERROR: ArkTS:ERROR File: C:/Users/... ,Use"let"instead of"var"(arkts-no-var) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9hLLjX2RRyixccjQSsTJqA/zh-cn_image_0000002774075424.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FDEA12C38C704BAAB2C309624E8D3133280684A5DADD39E5309AC6A50AA2FC1 "点击放大")
 
-2. ERROR: ArkTS:ERROR File: D:/DTS/MyApplicationAPI12/... ,The"@Sendable"decorator can only be used on"class","function"and"typeAlias"(arkts-sendable-decorator-limited) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uPvEFmj6QH-jw1-K70SSbQ/zh-cn_image_0000002773914854.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB59E71AF0802FFA3CA8EC4257B3D7643C998E340AA98574C4E8F6616816713C "点击放大")
+2. ERROR: ArkTS:ERROR File: D:/DTS/MyApplicationAPI12/... ,The"@Sendable"decorator can only be used on"class","function"and"typeAlias"(arkts-sendable-decorator-limited) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/uPvEFmj6QH-jw1-K70SSbQ/zh-cn_image_0000002773914854.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF18E80F689EE1112874429C77F43737919D336A66C228B19CE15043A437791B "点击放大")
 
 **Q：ArkTS是否支持TypeScript中的闭包函数？**
 

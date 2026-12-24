@@ -35,7 +35,7 @@ private getSecureCameraDevice(cameraManager: camera.CameraManager): camera.Camer
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/HqhXFxJQQhW5qZzsoFD8GQ/zh-cn_image_0000002810364236.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=270E83196536B70B371CD782794E30F9234A40EE58ABC1761DE6EDE6154AFB99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Lxn16pU0SNuxXfWEJbs3dg/zh-cn_image_0000002840625235.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61FA9E4A8A56EF4191727057E382897BE32FA19866BBB760197E08985F80195)
 
 ## 接口说明
 

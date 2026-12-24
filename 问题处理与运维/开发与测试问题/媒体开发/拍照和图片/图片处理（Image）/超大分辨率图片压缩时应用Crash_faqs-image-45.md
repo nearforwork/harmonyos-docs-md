@@ -34,7 +34,7 @@
 4. 分析日志，写入数据超出最大值"write data:[29144176] out of max size:[26214400]."；
 5. [DevEco Profiler工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler)分析，packToData压缩图片时内存溢出。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/nCyHiaJySeGkTpBHPe9uQA/zh-cn_image_0000002738075238.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=11EC7069EEBC4EEE8E09021FECD1F9DDCF6AC116C33627BA962D7B7E12EC1852 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/nCyHiaJySeGkTpBHPe9uQA/zh-cn_image_0000002738075238.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1C11DF3A8D210B3DFECD0920D38DA1F9853A199E265C716D577EC8B58A6B980 "点击放大")
 
    PrivateDirty持续增长，存在内存泄漏风险。
 
@@ -42,7 +42,7 @@
 
 超大分辨率图片通过packToData编码时存在内存溢出问题，需要在解码前对图片进行优化处理，通过desiredSize属性提前设置缩小后的分辨率，避免内存溢出且提高压缩效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/zcWEuUbIStyBJMOeytFQxQ/zh-cn_image_0000002767595137.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F515A6D8DFD37F9B3F42C6911BEEC136E8FFEBE8DAB0358CB04D352FB4F91C7E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/zcWEuUbIStyBJMOeytFQxQ/zh-cn_image_0000002767595137.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A87FDBDBA5F2E31134764AD8C80A534D2C77EBA048C7D01CE2AF679EBB1CE0C "点击放大")
 
 ## 修改建议
 

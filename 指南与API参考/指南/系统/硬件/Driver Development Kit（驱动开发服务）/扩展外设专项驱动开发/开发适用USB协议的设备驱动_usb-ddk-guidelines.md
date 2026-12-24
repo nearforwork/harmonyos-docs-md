@@ -23,7 +23,7 @@ UsbDdk（USB Driver Development Kit）是为开发者提供的USB驱动程序开
 
 **图1** UsbDdk调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YJxfVFmnTVuAr-IlyQfx3A/zh-cn_image_0000002810364358.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F35D387275A885B4ADF41EEA827E76C0BC6E79A41999DBC4FAD140F255640CA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/kUB_cUNTRoGWQ6eHAc2aAA/zh-cn_image_0000002840625359.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BBD14667F2DDFB2BF6CE527FE30E0EDFCFEB46CA5B8B3B6128ACB5232B9BD3)
 
 ## 约束与限制
 

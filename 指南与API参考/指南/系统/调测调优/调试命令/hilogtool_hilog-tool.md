@@ -98,19 +98,19 @@ hilogtool parse --input xxx --output xxx --dict xxx
 
 在当前日志所在目录，通过cmd进入shell窗口，在shell窗口直接执行hilogtool parse，即可进行解析操作，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_cVW81CcSWKHfUHe3xRJdQ/zh-cn_image_0000002810364412.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=85AE3AFF069AC8F466FB53A1985C341C286A313756EE4B9C62648C0F3FF65690)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/8DJoTxJwT7SRyrFImBhd1g/zh-cn_image_0000002840625413.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F8F07402D62E946537320FF42117D5D4B1534D5AF3A3FCEED6CDDA35C1F4C3)
 
 ### 解析指定目录下的hilog文件
 
 hilogtool parse -i D:\09-temp\dict-test -d D:\09-temp\dict-test
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/OIkNWZv_S6i-QcrsCJ6I-Q/zh-cn_image_0000002838524309.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=5423F9C7EDBB06397D147672504288C6735E458181822D6A4442F755431512B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ubu8NSmZS_-YW3v1LkAnQg/zh-cn_image_0000002812585556.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D1A68EBC6CA50E3EA899B09B05CDBE736D0776A0B0C41CF1454E0B20EB5C03)
 
 ### 解析单个hilog文件
 
 hilogtool parse -i D:\09-temp\dict-test\hilog.025.20231020-154659.gz -d D:\09-temp\dict-test
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/AcoxcfhBSGu9oLKggdcQGQ/zh-cn_image_0000002810524408.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE1D6C762C6B33054DDDF23FA498C9AAC95C8663E341191D7B57EC44DEB1481D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/QyVLM4IJTYK76gZTbbW9IA/zh-cn_image_0000002812745560.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FE400CE0B26D99956A8E4F9E8FA972B9251F79AEFCC6CD8E06CD9DDA84BE35)
 
 ## 自动化脚本
 
@@ -132,7 +132,7 @@ pause
 
 脚本运行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/B9mkJqHVS9OidPHa3PACkw/zh-cn_image_0000002838484341.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BC03BC651A2D7A0A04BC14D44F5D61CAA2FCF129299C7DD4C8570D6C0B61CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/suOzm2XYRhq-A12GWUhYxg/zh-cn_image_0000002840745403.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C636CA6F3FB4904AE1B5CE4F9B49A09146951C071C2370B2389C8B974108E4)
 
 ### mac平台脚本
 

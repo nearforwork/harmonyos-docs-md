@@ -34,7 +34,7 @@ constructor(webTag?: string)
 >
 > 传入参数为空：new webview.WebviewController("")或new webview.WebviewController(undefined)，该场景下参数无意义，无法区分多个实例，直接返回undefined，需要开发者判断返回值是否正常。
 >
-> Web组件销毁后会解绑WebViewController，之后调用WebviewController的非静态方法会抛出[17100001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview#section17100001-webviewcontroller没有和具体的web组件关联)异常，应注意调用时机和捕获异常，防止进程异常退出。
+> Web组件销毁后会解绑WebviewController，之后调用WebviewController的非静态方法会抛出[17100001](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview#section17100001-webviewcontroller没有和具体的web组件关联)异常，应注意调用时机和捕获异常，防止进程异常退出。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -6301,8 +6301,8 @@ static setRenderProcessMode(mode: RenderProcessMode): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:------------------------------------------------------------------------------------------------------------------------------|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|mode|[RenderProcessMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#renderprocessmode12)|是|渲染子进程模式。 可以先调用[getRenderProcessMode()](#getrenderprocessmode12)查看当前设备的ArkWeb渲染子进程模式，枚举值0为单子进程模式，枚举值1为多子进程模式。 手机默认为单渲染子进程模式，平板和PC/2in1默认为多渲染子进程模式。 如果传入RenderProcessMode枚举值之外的非法数字，则默认识别为多渲染子进程模式。|
+|:---|:------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|mode|[RenderProcessMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#renderprocessmode12)|是|渲染子进程模式。 可以先调用[getRenderProcessMode()](#getrenderprocessmode12)查看当前设备的ArkWeb渲染子进程模式，枚举值0为单子进程模式，枚举值1为多子进程模式。 手机默认为单渲染子进程模式，平板和2in1设备通常为多渲染子进程模式。 如果传入RenderProcessMode枚举值之外的非法数字，则默认识别为多渲染子进程模式。|
 
 **错误码：**
 
@@ -9572,7 +9572,7 @@ struct WebComponent {
 
 getAttachState(): ControllerAttachState
 
-查询当前WebViewController是否绑定一个Web组件。
+查询当前WebviewController是否绑定一个Web组件。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -9580,11 +9580,11 @@ getAttachState(): ControllerAttachState
 
 |类型|说明|
 |:--------------------------------------------------------------------------------------------------------------------------------------|:----------------------------|
-|[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)|WebViewController与Web组件的绑定状态。|
+|[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)|WebviewController与Web组件的绑定状态。|
 
 **示例：**
 
-点击Button可以获取当前WebViewController的绑定状态并输出日志。
+点击Button可以获取当前WebviewController的绑定状态并输出日志。
 
 ```ts
 // xxx.ets
@@ -9622,7 +9622,7 @@ struct WebComponent {
 
 on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState>): void
 
-注册WebViewController绑定状态事件，通过Callback方式获取WebViewController绑定状态的变化通知。
+注册WebviewController绑定状态事件，通过Callback方式获取WebviewController绑定状态的变化通知。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -9630,8 +9630,8 @@ on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState
 
 |参数名|类型|必填|说明|
 |:-------|:------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------------------------------------------------|
-|type|string|是|表示注册WebViewController绑定状态事件，固定为"controllerAttachStateChange"。|
-|callback|Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)>|是|WebViewController绑定状态改变时的回调函数。|
+|type|string|是|表示注册WebviewController绑定状态事件，固定为"controllerAttachStateChange"。|
+|callback|Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)>|是|WebviewController绑定状态改变时的回调函数。|
 
 **示例：**
 
@@ -9643,7 +9643,7 @@ on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState
 
 off(type: 'controllerAttachStateChange', callback?: Callback<ControllerAttachState>): void
 
-取消WebViewController绑定状态事件的注册，取消后将不再接收Callback通知。
+取消WebviewController绑定状态事件的注册，取消后将不再接收Callback通知。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -9651,8 +9651,8 @@ off(type: 'controllerAttachStateChange', callback?: Callback<ControllerAttachSta
 
 |参数名|类型|必填|说明|
 |:-------|:------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------|
-|type|string|是|表示注册WebViewController绑定状态事件，固定为"controllerAttachStateChange"。|
-|callback|Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)>|否|WebViewController绑定状态发生改变时的回调函数，默认情况下不填写回调函数。如果填写了Callback，将仅取消注册该特定的回调。如果不填写Callback，将取消注册所有回调。 传入null或undefined时会抛出异常错误码401。|
+|type|string|是|表示注册WebviewController绑定状态事件，固定为"controllerAttachStateChange"。|
+|callback|Callback<[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)>|否|WebviewController绑定状态发生改变时的回调函数，默认情况下不填写回调函数。如果填写了Callback，将仅取消注册该特定的回调。如果不填写Callback，将取消注册所有回调。 传入null或undefined时会抛出异常错误码401。|
 
 **示例：**
 
@@ -9715,7 +9715,7 @@ struct WebComponent {
 
 waitForAttached(timeout: number):Promise<ControllerAttachState>
 
-异步等待WebViewController与Web组件绑定完成，绑定完成或超时触发回调，通过Promise方式返回当前[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)状态。
+异步等待WebviewController与Web组件绑定完成，绑定完成或超时触发回调，通过Promise方式返回当前[ControllerAttachState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#controllerattachstate20)状态。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -9733,7 +9733,7 @@ waitForAttached(timeout: number):Promise<ControllerAttachState>
 
 **示例：**
 
-在初始化阶段设置WebViewController等待绑定完成，超时时间为1000ms。若绑定完成或者超时则会触发回调。
+在初始化阶段设置WebviewController等待绑定完成，超时时间为1000ms。若绑定完成或者超时则会触发回调。
 
 ```ts
 // xxx.ets
@@ -10252,7 +10252,7 @@ struct WebComponent {
 
 getBlanklessInfoWithKey(key: string): BlanklessInfo
 
-获取页面首屏加载预测信息（详细说明见[BlanklessInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-i#blanklessinfo20)），并开始本次加载过渡帧生成，应用根据此信息确定是否需要启用无白屏加载。必须与[setBlanklessLoadingWithKey](#setblanklessloadingwithkey20)接口配套使用，并且必须在触发加载页面的接口之前或在onLoadIntercept中调用。需在WebViewController与Web组件绑定后才能使用。
+获取页面首屏加载预测信息（详细说明见[BlanklessInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-i#blanklessinfo20)），并开始本次加载过渡帧生成，应用根据此信息确定是否需要启用无白屏加载。必须与[setBlanklessLoadingWithKey](#setblanklessloadingwithkey20)接口配套使用，并且必须在触发加载页面的接口之前或在onLoadIntercept中调用。需在WebviewController与Web组件绑定后才能使用。
 > 说明
 >
 > * 持久缓存容量：默认大小为30MB（约30页），可以通过接口[setBlanklessLoadingCacheCapacity](#setblanklessloadingcachecapacity20)设置缓存容量，具体见该接口说明。超过容量时根据LRU（Least Recently Used，淘汰不常用缓存的策略）机制更新缓存。自动清理超过7天的持久缓存数据，缓存清除后第三次加载页面开始有优化效果。
@@ -10592,7 +10592,7 @@ export default class EntryAbility extends UIAbility {
 
 > phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
-setWebDestroyMode(mode: WebDestroyMode): void
+static setWebDestroyMode(mode: WebDestroyMode): void
 
 设置Web组件的销毁模式。当Web组件销毁时，销毁模式会影响Web内核资源释放的时机，例如JavaScript运行上下文、渲染上下文等。默认值：[WebDestroyMode.NORMAL_MODE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#webdestroymode20)（普通模式），由系统决定销毁时机。应用可设置[WebDestroyMode.FAST_MODE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#webdestroymode20)（快速模式），以立即销毁资源，从而提升特定场景的性能。
 > 说明
@@ -10636,7 +10636,7 @@ static setScrollbarMode(scrollbarMode: ScrollbarMode): void
 >
 > * 根据滚动条模式，改变当前应用所有web滚动条模式为常驻滚动条或非常驻滚动条。
 > * 若[forceDisplayScrollBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#forcedisplayscrollbar14)接口与当前接口同时设置，forceDisplayScrollBar接口设置不生效。
-> * 该接口需要在WebViewController绑定Web组件之前调用。
+> * 该接口需要在WebviewController绑定Web组件之前调用。
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -10917,7 +10917,7 @@ struct WebComponent {
 
 > phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
-setSiteIsolationMode(mode: SiteIsolationMode): void
+static setSiteIsolationMode(mode: SiteIsolationMode): void
 
 设置站点隔离模式。站点隔离机制将不同源的网站隔离在不同的渲染进程中，减少跨域攻击面。例如：PC等设备上，在未启用站点隔离模式时，原有进程模型是每一个Tab对应一个渲染进程，开启站点隔离后，一个Tab下不同源的Iframe可在独立的渲染进程中运行。
 

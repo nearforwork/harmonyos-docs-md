@@ -6,7 +6,7 @@ List组件里面嵌套TextInput组件，如何实现滚动时隐藏键盘的效�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/R3REJkPsSBKWafA7NKl6bw/zh-cn_image_0000002628593592.png?HW-CC-KV=V1&HW-CC-Date=20261218T030519Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C405571352655535D51BCB91970507FCF52C88190BDC9E538580A0856645619 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/R3REJkPsSBKWafA7NKl6bw/zh-cn_image_0000002628593592.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34DCE6D97BA1D40A557A32D13CED3859A3D5DB7C86A6CFD89BBEFD5152545DE "点击放大")
 
 ## 背景知识
 

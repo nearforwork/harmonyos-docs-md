@@ -1,14 +1,14 @@
 # 更新服务卡片
 
-1. 在标签服务页面，点击"更新服务卡片"跳转到AirTouch服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/N82jWQHKTBCM7dUXBmX33w/zh-cn_image_0000002748529303.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70DCF5C5D47E64793ED0724D2BAA4C609491493CEA7C9531FBE8A8F3A5467E7)
+1. 在标签服务页面，点击"更新服务卡片"跳转到AirTouch服务页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/N82jWQHKTBCM7dUXBmX33w/zh-cn_image_0000002748529303.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=334BD203EC9C01FBE65255D0D8C1200F31364176F7DC33830AF58B876B94752E)
 
-2. 在AirTouch服务页面，点击"申请直达服务"进入"直达服务列表"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IO3z6IfJRO2JymOjPo_wXw/zh-cn_image_0000002719089392.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ACAF346EBD2821B644FFEF932C6EA9270CEDE457A432ED7E6647C9973AD4734)
+2. 在AirTouch服务页面，点击"申请直达服务"进入"直达服务列表"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IO3z6IfJRO2JymOjPo_wXw/zh-cn_image_0000002719089392.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68A6FB70EE50A98ED6F7E1CA61D7A329F950AFB1197EF3ACC57453B29E3D86C)
 
-3. 从"直达服务列表"中找到需要修改的服务，点击"修改"，进入"修改商家服务"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2r3DU1dmRSConl2KARchAA/zh-cn_image_0000002718929470.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B45CEDDF3BE5E11F6E71A84CCB90C9483461635DFB0E6675AD6A672E7C36BBFD)
+3. 从"直达服务列表"中找到需要修改的服务，点击"修改"，进入"修改商家服务"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2r3DU1dmRSConl2KARchAA/zh-cn_image_0000002718929470.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6D4AD5C8E3AC7BD1AD4E5CC6D6EFB3E6BE7F91F1BCBD560FE3E688C96CACC1)
 
-4. 在"修改商家服务"页面，"设置安全校验方式"步骤直接点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7hScdvbqRpC514osNdjchA/zh-cn_image_0000002748609375.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B109A63079DF28A9E9DA8F33C5A964D01D8155A93FFE401577E28ED37E19CD)
+4. 在"修改商家服务"页面，"设置安全校验方式"步骤直接点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/7hScdvbqRpC514osNdjchA/zh-cn_image_0000002748609375.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2613F1CB3FE2AF23D012D6240095A476582672D7D9D3158425616FDD715D5C22)
 
-5. 设置AirTouch Card样式 ，并查看预览效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vjt0T3YaRIOc9x0UWVttEQ/zh-cn_image_0000002719089400.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4290676ED538DB6B8FC2284A28A15785CF4A5E04AA52315407A82866ADEC35BB)
+5. 设置AirTouch Card样式 ，并查看预览效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/vjt0T3YaRIOc9x0UWVttEQ/zh-cn_image_0000002719089400.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=82266375DAA0B9AF3BF584542479515B8CC49DF5E3F072638E8D973A7C1B79C0)
 
    **服务跳转地址设置**
 

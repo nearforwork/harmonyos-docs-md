@@ -90,7 +90,7 @@
 
   代码运行效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/oCPzUOekSweiZMqecD3C3A/zh-cn_image_0000002628599030.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E2BD9744E3305A389707B3F7CC481242A248CAFD5505E8D570442114D68296 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/oCPzUOekSweiZMqecD3C3A/zh-cn_image_0000002628599030.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66D0095FDDBDA3512C527D4D061899249DF044A5559FF9CF1749B3FEA5F84A2 "点击放大")
 * Swiper滑动一页的宽度为子组件宽度中的最大值：SwiperDisplayMode枚举说明中表示AUTO_LINEAR类型（Swiper滑动一页的宽度为视窗内最左侧子组件的宽度）从API10开始支持，从API12开始不再维护，建议使用Scroller.scrollTo代替。目前未能完全使用Scroll替代Swiper功能，仅提供两种场景的实现方式。
 * 方式一：通过使用scrollTo，搭配gesture手势，只能实现手动轮播，且循环衔接效果差。 代码如下：
 
@@ -185,7 +185,7 @@
 
   实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8p0hMsuUTNSIG2NidwrRaA/zh-cn_image_0000002628758928.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5BDE744C49B0B7603B22C5A20BBC692607FD44C4A02144267864FAF395998E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/8p0hMsuUTNSIG2NidwrRaA/zh-cn_image_0000002628758928.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A66C336CB332190CADC48C06A6BB599D522C4D0D2255CC7EA2C326CA7FE6EC9 "点击放大")
 * 方式二：通过scrollBy可以实现自动循环轮播但未能同时实现手动轮播，[scrollBy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrollby9)为滑动指定距离。
 
   代码如下：
@@ -270,5 +270,5 @@
 
   实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/IapoRs6QTT2n0mQvFgNEaw/zh-cn_image_0000002658958253.png?HW-CC-KV=V1&HW-CC-Date=20261218T030520Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA80C887058A19943B81C2EF6DBF235D6336F413F68C31343B3D1F5444B224A0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/IapoRs6QTT2n0mQvFgNEaw/zh-cn_image_0000002658958253.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=81958E5B4F20ABAEEDC6E898A810F0B21DF0D914BE3087729C92E6D50F1884A1 "点击放大")
 

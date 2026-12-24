@@ -15,6 +15,23 @@
 >
 > 不同车辆控制功能取决于车型的硬件能力。当前车型不支持的分区或硬件状态信号（方向盘角度、油门或制动踏板位置、剩余油量），调用对应的getXxx()或receiveXxx()方法时会抛出错误码1022620000。氛围灯仅开放自定义模式，分区颜色或亮度设置仅在自定义模式下生效。
 
+## 约束与限制
+
+### 权限限制
+
+在申请权限前，请保证符合[权限使用的基本原则](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-permission-mgmt-overview#权限使用的基本原则)。然后参考[配置文件权限声明指导文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)声明对应权限。
+
+以下权限受限开放。权限申请方式请参见[申请使用受限权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions-in-acl)。
+
+|权限名|说明|
+|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|
+|[ohos.permission.vehicle.CONTROL_INTERIOR_LIGHT](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehiclecontrol_interior_light)|允许程序调用设置氛围灯相关接口。|
+|[ohos.permission.vehicle.INTERIOR_LIGHT_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehicleinterior_light_info)|允许程序调用订阅或获取氛围灯相关接口。|
+|[ohos.permission.vehicle.STEERINGWHEEL_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehiclesteeringwheel_info)|允许程序调用订阅或获取方向盘旋转角度相关接口。|
+|[ohos.permission.vehicle.ACCELERATOR_PEDAL_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehicleaccelerator_pedal_info)|允许程序调用订阅或获取加速踏板相关接口。|
+|[ohos.permission.vehicle.BRAKE_PEDAL_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehiclebrake_pedal_info)|允许程序调用订阅或获取加速踏板相关接口。|
+|[ohos.permission.vehicle.DRIVE_INFORMATION_INFO](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/restricted-permissions#ohospermissionvehicledrive_information_info)|允许程序调用订阅或获取剩余油量相关接口。|
+
 ## 接口说明
 
 车辆控制使用接口如下：

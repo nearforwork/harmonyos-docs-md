@@ -32,7 +32,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/T9JuBzN6TYyP2BBV22apCA/zh-cn_image_0000002762492350.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA7583E35C6FB9126D1B5C6B43214352907F1CB42202179D1968C62F577A4B0 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/T9JuBzN6TYyP2BBV22apCA/zh-cn_image_0000002762492350.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8000C1004D57472BE6F69A7A2FC3FC7C67027B648399D9EBF1E6EDF781FB34 "单击放大")
   * 方案二：使用[图片编解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-decoding)创建新的PixelMap实例对象，并通过创建一个图像效果实例Filter，将高斯模糊效果添加到效果链表当中，最后使用[getEffectPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-effectkit#geteffectpixelmap11)获取已添加链表的源图像，示例代码如下：
 
     ```ts
@@ -89,5 +89,5 @@
 
     实现效果图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V1GV4zr_TYO1X3gWKH3Cdw/zh-cn_image_0000002809740730.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CFBE1EF09BA87ACE9C096698895D9B710E9C2CE4A3D807AB22C8A34F924D40A "单击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/V1GV4zr_TYO1X3gWKH3Cdw/zh-cn_image_0000002809740730.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BCCB6826E4FC5AB32E80D5A35CE4200681574F4FB7830F98D69879C0AA51D1F "单击放大")
 

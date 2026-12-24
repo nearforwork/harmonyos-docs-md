@@ -13,7 +13,7 @@
 
 使用DevTools录制页面加载情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dntlhfSBRKOxeJVSXf6lIA/zh-cn_image_0000002659138397.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=92BD3B932491F16E10716EC580C7C704ABFCC6A9ABEAC4C209813B0958C7905F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dntlhfSBRKOxeJVSXf6lIA/zh-cn_image_0000002659138397.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F332884390F7DD054D9E94DF433D6ECC2063FFB45DAC5804F19131733847F11 "点击放大")
 
 可看到网页加载时的地址出现ERR_NAME_NOT_RESOLVED错误（域名无法解析），IP地址不正确，资源请求超时。
 

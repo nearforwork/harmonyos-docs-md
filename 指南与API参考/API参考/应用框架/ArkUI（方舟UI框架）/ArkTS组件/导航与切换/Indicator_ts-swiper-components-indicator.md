@@ -327,7 +327,7 @@ struct DotIndicatorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/gKgYfJCQQ0GCcWQ4i6OV4Q/zh-cn_image_0000002810525752.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C881F6C8307C3E44CB84395803AD4DDC830F6C216A1E6A1ECB5D1FE9C5A6CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/oYiLyFK8SpaLhu0SRJDilA/zh-cn_image_0000002812746914.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=2511C751A1A1AF5E11308B0C2311DDFAB87FD650003139F5BFD74749C1BABE79)
 
 ### 示例2（数字单独导航点与Swiper绑定使用）
 
@@ -391,5 +391,5 @@ struct DigitIndicatorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/4nB_cst8SA6kme-MFpN7sw/zh-cn_image_0000002838485685.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121217Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AFED04BBE76842369FB8643A8E8D6CC75A9942C992A5888515886859393F177)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/y3nW1sTGS1KOxE7CAz6fGw/zh-cn_image_0000002840746757.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=4247E8C57CFD964C03AF513A86AE75BC9BE53E07DF6A6FBE194B14A2F2B7EE4B)
 

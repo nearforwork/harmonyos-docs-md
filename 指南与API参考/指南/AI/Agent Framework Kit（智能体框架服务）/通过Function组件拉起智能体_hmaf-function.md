@@ -4,13 +4,13 @@
 
 * Function组件分为图标组件和按钮组件，无标题时默认显示图标组件，有标题时默认显示按钮组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/neOelZN9QUuKikaChu-4wA/zh-cn_image_0000002838525141.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F30E503524EE2306243644FEBA34F14A305EE007868D26A7038AECFED735B4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QaITr5BgQfea_vdvnjnEvw/zh-cn_image_0000002812586388.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=487FB29DD067A5E79BB482E6228D714532E906D9487F7C7CC5CF43A463BFC704)
 * Function图标组件效果：综合型入口。不带用户意图，可作为应用内智能体主入口。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/xRCFaYitQY2DN9S9wjlimw/zh-cn_image_0000002810525238.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=979CD246B14206D74C2F231F762CC930C2CAB8E88D4AB9F0339A30A4168EE8FF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Le3G5bNCQNyOQWbGkLPZHA/zh-cn_image_0000002812746394.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=5854E9A9760052BF6160D87158D929D0E06549C5B232052186D1CECE6CCF7CF4)
 * Function按钮组件：允许应用自定义功能描述的组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/JUIk2NBCSJCkRBE6tQ1BQA/zh-cn_image_0000002838485171.png?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=6737C451945B7E9C36326D6DCE12555FD74D0CFB8CB45B34A1CB830F06E9830F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/p0YEz7ooTfuWi0pQscUalA/zh-cn_image_0000002840746235.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AFC275D6B87884E7108382F0F13B15B39FF2705640158E89A3460794208E3B4)
 
 ## 开发前准备
 

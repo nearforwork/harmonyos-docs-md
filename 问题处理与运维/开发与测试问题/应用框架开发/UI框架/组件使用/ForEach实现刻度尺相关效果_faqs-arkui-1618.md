@@ -2,9 +2,9 @@
 
 ## 问题现象
 
-* 场景一：如何使用ForEach循环渲染实现刻度尺的效果，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Mea5BajbTFCXYd8goMgEwA/zh-cn_image_0000002628617570.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A692C2C0803DC764CF5C98760E06A2DFA81F3F953BF233D2D6168BACFFFBD67 "点击放大")
+* 场景一：如何使用ForEach循环渲染实现刻度尺的效果，如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Mea5BajbTFCXYd8goMgEwA/zh-cn_image_0000002628617570.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=C17A03FDF506065416401D31F4DC45740C68DC95828B8134E20CA2CCEA75C083 "点击放大")
 
-* 场景二：如何实现一个横向的刻度选择器，支持横向滑动的效果？ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/JyvrGl2FRBiiPllk4HLkFw/zh-cn_image_0000002628777466.png?HW-CC-KV=V1&HW-CC-Date=20261218T030514Z&HW-CC-Expire=31536000000&HW-CC-Sign=75CAAFAC854BBE2A2F2A9BEAE84370D0D8ACF198E52FEADAD3F448B583458A09 "点击放大")
+* 场景二：如何实现一个横向的刻度选择器，支持横向滑动的效果？ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/JyvrGl2FRBiiPllk4HLkFw/zh-cn_image_0000002628777466.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=06E8062EAD536A853735295B0DB6598465BEE00B35C9165FF25252AD5D1DE505 "点击放大")
 
 ## 背景知识
 

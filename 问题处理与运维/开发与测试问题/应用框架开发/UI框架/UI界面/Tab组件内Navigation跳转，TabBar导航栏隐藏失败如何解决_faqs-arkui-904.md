@@ -4,7 +4,7 @@
 
 在"我的"页面点击"跳转设置页"按钮跳转到设置页面，底部的TabBar导航栏仍然存在。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/byVzUIx4R-Wd1O_6LmaDvA/zh-cn_image_0000002658918977.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=44658BA829E606DB62EA48D6100D479CC67890DAF3E2D124B3D306FCD1CE79C8 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2uh3MueAQDi6amfVNwfA8w/zh-cn_image_0000002628399756.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DCDBADA44012D5CB2A4DAF2F970C7D2BE21543DF76420403C342251C26CA825 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/byVzUIx4R-Wd1O_6LmaDvA/zh-cn_image_0000002658918977.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F5B0A12C44397FDB658873A31D1093EA0DB5EE130C16294BFF324AC769E23C "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/2uh3MueAQDi6amfVNwfA8w/zh-cn_image_0000002628399756.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B3268706E05E97E836958306A5D345EA24096621DDBD62EC124784F23304E7 "点击放大")
 
 主页面有"首页"、"我的"两个Tab页面，部分代码如下：
 
@@ -72,7 +72,7 @@ struct Settings {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/fx0FehJRTkWJV4K0sp_zRQ/zh-cn_image_0000002658799025.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=46B64EE4A86F9A68B4C350F13037F12FF0771297F44387594E9C618630646657 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/fx0FehJRTkWJV4K0sp_zRQ/zh-cn_image_0000002658799025.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C4EC25FE8359296209F9C6C68151E93EF3C76F13431C8F07C47CE299BBE1A94 "点击放大")
 
 ## 背景知识
 

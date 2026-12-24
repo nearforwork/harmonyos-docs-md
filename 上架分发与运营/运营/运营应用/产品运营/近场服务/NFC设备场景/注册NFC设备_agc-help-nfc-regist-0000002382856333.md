@@ -8,9 +8,9 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 在左上角的应用列表中选择您的应用/元服务。
 3. 若应用类型是HarmonyOS应用，则在左侧菜单栏选择"推广运营 > 增长运营 > 近场服务 > 设备管理"；若应用类型是元服务，则选择"基础服务 > 近场服务 > 设备管理"。
-4. 在设备管理主界面，点击"新增"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/9U5PqFafR-ufbfeZfNQ9uQ/zh-cn_image_0000002754513343.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CA08495642D3E9F181E9D5FD20496559FF7C58240979A76287DA11A948A8F2 "点击放大")
+4. 在设备管理主界面，点击"新增"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/9U5PqFafR-ufbfeZfNQ9uQ/zh-cn_image_0000002754513343.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=922BF1E4C9E0B0778808B515C0350A023906210CA4156A875A72C06C35C22761 "点击放大")
 
-5. 进入"新建设备"页面，"设备类型"选择"NFC"，并选择设备型号，然后按照页面提示配置设备信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/SFtQRFXrSwG9ip-iT7Fkog/zh-cn_image_0000002748529837.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3D0A5540899AEB2025769851C68192B99D86AC84503B92BCBD6BC07ADD934F "点击放大")
+5. 进入"新建设备"页面，"设备类型"选择"NFC"，并选择设备型号，然后按照页面提示配置设备信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/SFtQRFXrSwG9ip-iT7Fkog/zh-cn_image_0000002748529837.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEB91B0E73FBFBAC52FEAF33499BB18FA511E0638A64EA16B84FCC0D962F186 "点击放大")
 
    |区域|配置项|定义|说明|
    |:-----|:-----|:-------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -24,5 +24,5 @@
    |业务属性配置|场景分类|设备应用的场景分类，包括： * 文旅 * 酒店 * 政府机关 * 医疗保健服务中心 * 交通运输 * 教育机构|选择场景分类，默认为"文旅"。|
    |业务属性配置|备注|设备的附加说明，由开发者自定义，例如可补充设备特性信息。|可选，长度为0~30个字符。|
 
-6. 配置完成后，点击页面顶部的"提交"，则提交设备注册申请，NFC设备状态为"待激活"，可在创建近场服务时选用。若点击"保存"，并未发起设备注册申请，NFC设备状态为"草稿"，将无法被近场服务关联使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FsLfe1rQQzyMOu2C0HP09g/zh-cn_image_0000002718930014.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9969526FF7F1DE975E40C8501BCF173C76CBA734B89EEAF876A63A808173B35 "点击放大")
+6. 配置完成后，点击页面顶部的"提交"，则提交设备注册申请，NFC设备状态为"待激活"，可在创建近场服务时选用。若点击"保存"，并未发起设备注册申请，NFC设备状态为"草稿"，将无法被近场服务关联使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FsLfe1rQQzyMOu2C0HP09g/zh-cn_image_0000002718930014.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B99B09B70D30462B4655442F201C27159B2AE05B887CADB06684A3F9022CF5 "点击放大")
 

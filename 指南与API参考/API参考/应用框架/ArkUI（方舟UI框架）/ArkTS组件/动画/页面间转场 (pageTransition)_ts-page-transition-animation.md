@@ -398,7 +398,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KLN3jo-CSFOk9t5ZlMtWQw/zh-cn_image_0000002810526128.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=324DEB0EE3D4F67AF29337272629D223F927CFA4A7615604A2D4B48A4F392E6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/fCpaGkHITSGB00m-3RC0Pg/zh-cn_image_0000002812747296.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9577CD45D3E3B62A10A973605A16E6060414BC3FB3795772511C337E3A3626B)
 
 自定义方式2：配置了当前页面的入场动画为从左侧滑入，退场为平移加透明度变化。
 
@@ -458,7 +458,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/G9aGpmvCQiWhcFn8Bu3EXQ/zh-cn_image_0000002838486061.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=1944ADDED3129D38B294CB836A837BE4E5FC83D932871F4AAC6B87ECBF1C1371)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/pjDwEvjxT9eedS_ST-Yg-A/zh-cn_image_0000002840747139.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BC8E9A70EC292294BB7AFF50671ADC5F63799B167F503FCF75EF5EBDA41BD4)
 
 ### 示例2（设置退入场平移效果）
 
@@ -546,7 +546,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/eY4anJeFS_SSZuzL5Id2Cw/zh-cn_image_0000002810366134.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=53259EDE0C3A485F5A4E555D46510B67DE9A184E1FA020AD42AC1BBC692913F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/LuPloeQfRwicb1neo4OL2w/zh-cn_image_0000002840627149.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED6C502A38841EBE7C9D86F18CF28B4AA6C4268B3A2AFE5E135D8ECEC1F0A11)
 
 自定义方式2：使用系统默认的退入场效果，将系统语言排版模式改为RTL。
 
@@ -606,5 +606,5 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/1OGHxknOThmgNvBvx-jpoQ/zh-cn_image_0000002838526033.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121222Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A1B146D0E366F0240B855F896EBC1506C2D9F84108CDF92A5B86275F23C332)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/oVOcSNClQtiu1Uq5BlZnFw/zh-cn_image_0000002812587294.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=E484E38C4D62E98F3E3439A93F4A9DEA26B2BA4B9648354C6F69FAAABFC54B2C)
 

@@ -16,7 +16,7 @@
 
 ## 运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/t7J6svepSeGkCWSvz-LN2Q/zh-cn_image_0000002838522895.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2AE7B80CAD451D531D318098C7E4BFFCE4B8C5E5806B252215DEB9C2F2C9D44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KysgVYGxTh27EKE-hoPrLQ/zh-cn_image_0000002812584146.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF94CE57039BA2DF8508EA604913DC2AD804AB559CB8EB8A46E1B9910AB9898)
 
 ModularObjectDispatcher的调用流程分为以下几个阶段：
 

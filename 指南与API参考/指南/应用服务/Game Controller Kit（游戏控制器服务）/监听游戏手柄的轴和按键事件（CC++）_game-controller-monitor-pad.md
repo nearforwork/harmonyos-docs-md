@@ -12,7 +12,7 @@
 
 Game Controller Kit支持的手柄键位参考图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/m_ieOzL_R8SWaIx38dRw9w/zh-cn_image_0000002838484787.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68C1EB4AA082709BD38EDB6201002734CF72B7225126673D76D8C191033D097)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/3qHBl5s-QdOHgnIzJYm67A/zh-cn_image_0000002840745851.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=57714A3DFC66E67C6E319F68537BFE3EC9C6ECA7396B8BA1FFC725948073C9F5)
 
 ## 接口说明
 
@@ -63,14 +63,81 @@ target_link_libraries(entry PUBLIC libohgame_controller.z.so)
 物理轴及其对应的轴值获取接口如下：
 
 |物理轴|轴值获取接口|
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|LeftThumbstick|通过[OH_GamePad_AxisEvent_GetXAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getxaxisvalue)获取X轴的轴值。 通过[OH_GamePad_AxisEvent_GetYAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getyaxisvalue)获取Y轴的轴值。|
-|RightThumbstick|通过[OH_GamePad_AxisEvent_GetZAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getzaxisvalue)获取Z轴的轴值。 通过[OH_GamePad_AxisEvent_GetRZAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getrzaxisvalue)获取RZ轴的轴值。|
-|DPAD|通过[OH_GamePad_AxisEvent_GetHatXAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_gethatxaxisvalue)获取HatX轴的轴值。 通过[OH_GamePad_AxisEvent_GetHatYAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_gethatyaxisvalue)获取HatY轴的轴值。|
-|LeftTrigger|通过[OH_GamePad_AxisEvent_GetBrakeAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getbrakeaxisvalue)获取Brake轴的轴值。|
-|RightTrigger|通过[OH_GamePad_AxisEvent_GetGasAxisValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getgasaxisvalue)获取Gas轴的轴值。|
+|:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|LeftThumbstick|通过[OH_GamePad_AxisEvent_GetXAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getxaxisvalue)获取X轴的轴值。 通过[OH_GamePad_AxisEvent_GetYAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getyaxisvalue)获取Y轴的轴值。|
+|RightThumbstick|通过[OH_GamePad_AxisEvent_GetZAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getzaxisvalue)获取Z轴的轴值。 通过[OH_GamePad_AxisEvent_GetRZAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getrzaxisvalue)获取RZ轴的轴值。|
+|DPAD|通过[OH_GamePad_AxisEvent_GetHatXAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_gethatxaxisvalue)获取HatX轴的轴值。 通过[OH_GamePad_AxisEvent_GetHatYAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_gethatyaxisvalue)获取HatY轴的轴值。|
+|LeftTrigger|通过[OH_GamePad_AxisEvent_GetBrakeAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getbrakeaxisvalue)获取Brake轴的轴值。|
+|RightTrigger|通过[OH_GamePad_AxisEvent_GetGasAxisValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-game-pad-event-h#oh_gamepad_axisevent_getgasaxisvalue)获取Gas轴的轴值。|
 
 以LeftThumbstick轴事件为例。
+
+    int32_t GamePad::LeftThumbstickRegisterAxisInputMonitor()
+    {
+        GameController_ErrorCode errorCode =
+            OH_GamePad_LeftThumbstick_RegisterAxisInputMonitor(GamePad::LeftThumbstickOnAxisEvent);
+        if (errorCode != GameController_ErrorCode::GAME_CONTROLLER_SUCCESS) {
+            OH_LOG_ERROR(LOG_APP, "LeftThumbstick_RegisterAxisInputMonitor Failed, %{public}d", errorCode);
+            return static_cast<int32_t>(errorCode);
+        }
+        OH_LOG_INFO(LOG_APP, "LeftThumbstick_RegisterAxisInputMonitor Success");
+        return 0;
+    }
+
+    int32_t GamePad::LeftThumbstickUnregisterAxisInputMonitor()
+    {
+        GameController_ErrorCode errorCode = OH_GamePad_LeftThumbstick_UnregisterAxisInputMonitor();
+        if (errorCode != GameController_ErrorCode::GAME_CONTROLLER_SUCCESS) {
+            OH_LOG_ERROR(LOG_APP, "LeftThumbstick_UnregisterAxisInputMonitor Failed, %{public}d", errorCode);
+            return static_cast<int32_t>(errorCode);
+        }
+        OH_LOG_INFO(LOG_APP, "LeftThumbstick_UnregisterAxisInputMonitor Success");
+        return 0;
+    }
+
+    void GamePad::LeftThumbstickOnAxisEvent(const struct GamePad_AxisEvent *axisEvent)
+    {
+        std::string val = "X";
+        double xAxisValue;
+        OH_GamePad_AxisEvent_GetXAxisValue(axisEvent, &xAxisValue);
+        val.append(std::to_string(xAxisValue)).append("_Y");
+        double yAxisValue;
+        OH_GamePad_AxisEvent_GetYAxisValue(axisEvent, &yAxisValue);
+        val.append(std::to_string(yAxisValue));
+        OnAxisEvent(axisEvent, "LeftThumbstick_OnAxisEvent", val);
+    }
+
+### 注册按键事件的监听和取消注册
+
+调用相应接口注册或取消注册按键事件回调，从回调函数中获取按键值。
+
+以下是按键名称与对应按键值：
+
+|按键名称|按键值|
+|:---------------|:---|
+|LeftShoulder|2307|
+|RightShoulder|2308|
+|LeftTrigger|2309|
+|RightTrigger|2310|
+|LeftThumbstick|2314|
+|RightThumbstick|2315|
+|ButtonHome|2311|
+|ButtonMenu|2312|
+|ButtonA|2301|
+|ButtonB|2302|
+|ButtonC|2303|
+|ButtonX|2304|
+|ButtonY|2305|
+|Dpad_UpButton|2012|
+|Dpad_DownButton|2013|
+|Dpad_LeftButton|2014|
+|Dpad_RightButton|2015|
+
+> 说明
+>
+> 非标准按键的按键值请参见[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)。
+
+以LeftShoulder按键事件为例。
 
     int32_t GamePad::LeftShoulderRegisterButtonInputMonitor()
     {
@@ -142,72 +209,5 @@ target_link_libraries(entry PUBLIC libohgame_controller.z.so)
         temp.append(" ,pressedButtonCodes:").append(pressedButtonCodes);
         OH_LOG_INFO(LOG_APP, "%{public}s", temp.c_str());
         Log::GetInstance()->PrintLog(temp);
-    }
-
-### 注册按键事件的监听和取消注册
-
-调用相应接口注册或取消注册按键事件回调，从回调函数中获取按键值。
-
-以下是按键名称与对应按键值：
-
-|按键名称|按键值|
-|:---------------|:---|
-|LeftShoulder|2307|
-|RightShoulder|2308|
-|LeftTrigger|2309|
-|RightTrigger|2310|
-|LeftThumbstick|2314|
-|RightThumbstick|2315|
-|ButtonHome|2311|
-|ButtonMenu|2312|
-|ButtonA|2301|
-|ButtonB|2302|
-|ButtonC|2303|
-|ButtonX|2304|
-|ButtonY|2305|
-|Dpad_UpButton|2012|
-|Dpad_DownButton|2013|
-|Dpad_LeftButton|2014|
-|Dpad_RightButton|2015|
-
-> 说明
->
-> 非标准按键的按键值请参见[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)。
-
-以LeftShoulder按键事件为例。
-
-    int32_t GamePad::LeftThumbstickRegisterAxisInputMonitor()
-    {
-        GameController_ErrorCode errorCode =
-            OH_GamePad_LeftThumbstick_RegisterAxisInputMonitor(GamePad::LeftThumbstickOnAxisEvent);
-        if (errorCode != GameController_ErrorCode::GAME_CONTROLLER_SUCCESS) {
-            OH_LOG_ERROR(LOG_APP, "LeftThumbstick_RegisterAxisInputMonitor Failed, %{public}d", errorCode);
-            return static_cast<int32_t>(errorCode);
-        }
-        OH_LOG_INFO(LOG_APP, "LeftThumbstick_RegisterAxisInputMonitor Success");
-        return 0;
-    }
-
-    int32_t GamePad::LeftThumbstickUnregisterAxisInputMonitor()
-    {
-        GameController_ErrorCode errorCode = OH_GamePad_LeftThumbstick_UnregisterAxisInputMonitor();
-        if (errorCode != GameController_ErrorCode::GAME_CONTROLLER_SUCCESS) {
-            OH_LOG_ERROR(LOG_APP, "LeftThumbstick_UnregisterAxisInputMonitor Failed, %{public}d", errorCode);
-            return static_cast<int32_t>(errorCode);
-        }
-        OH_LOG_INFO(LOG_APP, "LeftThumbstick_UnregisterAxisInputMonitor Success");
-        return 0;
-    }
-
-    void GamePad::LeftThumbstickOnAxisEvent(const struct GamePad_AxisEvent *axisEvent)
-    {
-        std::string val = "X";
-        double xAxisValue;
-        OH_GamePad_AxisEvent_GetXAxisValue(axisEvent, &xAxisValue);
-        val.append(std::to_string(xAxisValue)).append("_Y");
-        double yAxisValue;
-        OH_GamePad_AxisEvent_GetYAxisValue(axisEvent, &yAxisValue);
-        val.append(std::to_string(yAxisValue));
-        OnAxisEvent(axisEvent, "LeftThumbstick_OnAxisEvent", val);
     }
 

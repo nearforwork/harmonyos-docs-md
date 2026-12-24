@@ -265,7 +265,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/eyrk6Z7pTWK1kfuAqLMRWA/zh-cn_image_0000002838526229.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6E4B8942529EB0936E3CC7BA13B362FFCFCAF5F897A98D5804145E86E0A99B6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/4dlzG6vRQMKo3R0kOltwhw/zh-cn_image_0000002812587490.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=7617F9D96B103D942BA796711F40DAEF8F6810A7987F43FE2899E70D5DF682E5)
 2. 柱状图
 
    ```html
@@ -333,7 +333,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/_KB3aFEAT9O5FhzRP0EYvg/zh-cn_image_0000002810526326.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1E485309E6080C46FECEF47762E6073DFB0D11482E96EF341C0AF7AB31A63A0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/0lY3qhLoTUOOMSRkrGUDRA/zh-cn_image_0000002812747494.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=39342F8BCF73CC52F43029DF4D449E9E9DA68FEA7A4191CF3FCDEC4CC5F8D6BE)
 3. 量规图
 
    ```html
@@ -362,7 +362,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/6RaQ9WP_QQybILfJHbS-Bw/zh-cn_image_0000002838486259.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE6256943A145CA666DB8570E22671A0EEA96532BC4F122DBED25733234B0F8D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Wer3ARcvRqysvAYbiD1ogw/zh-cn_image_0000002840747337.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=8464204C8AA5DE4566E96606810C116AA14DF583ACC3109DC5186C1245FB10DF)
 4. 进度类、加载类、占比类圆形图表
 
    ```html
@@ -438,5 +438,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/E8Dj-WEiRh2FEUnePQPMyQ/zh-cn_image_0000002810366332.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AD5424EE80A2DE97E4FA800E27750D3B201BC420D0F6CCE342AA671D57133B4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/d8qz3_yBR5aunvCULTuMyw/zh-cn_image_0000002840627349.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7D336FB824EC6664BCECDC537D06D452217C261483F7A820894D2AB3FE8AA7)
 

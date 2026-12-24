@@ -38,9 +38,9 @@
 服务账号凭证是用于管理使用Service Account鉴权方式访问API的身份凭据，您可以给不同角色创建不同的服务账号凭证，使不同角色可以访问对应权限的API。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 凭证"，选择"项目级凭证"页签，在"服务账号凭证"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/q4EAF50vSYq19rVsyXMsZQ/zh-cn_image_0000002735784398.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=55CF2F205BCE0303ED8872BB0B778C2D7574A58A1CE08159190C971B3434AAD2)
+2. 左侧导航栏选择"ID、证书和Profile > 凭证"，选择"项目级凭证"页签，在"服务账号凭证"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/q4EAF50vSYq19rVsyXMsZQ/zh-cn_image_0000002735784398.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=83427F34644BECC0530FF6FDA91BFB5963CAA236FC1FF9FB2AB4387DCF2D8EA7)
 
-3. 在"创建服务账号凭证"页面，配置相关信息后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/kN7KVuA_SMmTCHjdhf8cUA/zh-cn_image_0000002735944264.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=98C13AD5E7FE9B82094AA473D6F5BB6D8D408A3C3AA030757A05A0DA3F756509)
+3. 在"创建服务账号凭证"页面，配置相关信息后，点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/kN7KVuA_SMmTCHjdhf8cUA/zh-cn_image_0000002735944264.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E66B6D0895074ADD4742DAD5A291C97728F476A12913E12EFAB172335B53A1)
 
    |参数|说明|
    |:---|:------------------------------------------------------------------------------------------------------------------------------------|
@@ -52,7 +52,7 @@
    |公钥|点击下方"生成公私钥"，平台会为您生成公私钥。公钥信息会填充至"公钥"文本框，私钥将包含在凭证文件中。 > 注意 > 如果不点击"生成公私钥"，后续下载的凭证文件中将不包含私钥信息。|
 
 
-4. 服务账号创建成功，平台将自动下载对应的"******private.json"格式的凭证文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LH3xkivMS6iSmDG8neflZQ/zh-cn_image_0000002735784638.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE61583F5140FC587BD33F49D485A85A68D2CE8F5E41E9A7E398DBBE08C6E66)
+4. 服务账号创建成功，平台将自动下载对应的"******private.json"格式的凭证文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/LH3xkivMS6iSmDG8neflZQ/zh-cn_image_0000002735784638.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27AD1B646F2E45097C8E6FE5FEF3399053C6E14777630FA57713578DA680187)
 
    凭证文件信息如下，请妥善保存。
 
@@ -69,7 +69,7 @@
    }
    ```
 
-5. （可选）每个服务账号凭证最多可以添加10对公私钥，可点击服务账号凭证所在行的"添加"增加新的公私钥。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Vfb5BczQT6a9y9lhvDcfiA/zh-cn_image_0000002735945978.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E00480A5F5CE315682D20FCA89D43F59E225AE8155F0079499B32BC0C2121425)
+5. （可选）每个服务账号凭证最多可以添加10对公私钥，可点击服务账号凭证所在行的"添加"增加新的公私钥。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Vfb5BczQT6a9y9lhvDcfiA/zh-cn_image_0000002735945978.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=800A0FE4E0FCFFDF2A814F480F6851DAE12856735877CE797B21207A047562A5)
 
 **获取鉴权令牌**
 
@@ -210,9 +210,9 @@ Host: connect-api.cloud.huawei.com
 API客户端凭证是用于管理使用API客户端鉴权方式访问API的身份凭据，您可以给不同角色创建不同的API客户端凭证，使不同角色可以访问对应权限的API。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"开发者管理"页面。
-2. 左侧导航栏选择"ID、证书和Profile > 凭证"，选择"项目级凭证"页签，在"API客户端凭证"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/nkx5yxt9R4-PhzOyJ1n0zQ/zh-cn_image_0000002765467031.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5F7B5AF2AE3453B28035861DF3A07D8C4C117D6C6BEA0ED0834559BCA16AA3)
+2. 左侧导航栏选择"ID、证书和Profile > 凭证"，选择"项目级凭证"页签，在"API客户端凭证"栏点击"创建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/nkx5yxt9R4-PhzOyJ1n0zQ/zh-cn_image_0000002765467031.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1FD6730EA73D55ADD1EFED5AEFCD24617A304AAA33A5734B47BD330B64305B)
 
-3. 在"创建API客户端凭证"页面，配置相关信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/H5FRYqBaRySGMnocKNJjxg/zh-cn_image_0000002735947612.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=B147F02DD9905F90300B912C75FA240C47190C8A72BBFB39408526C359090819)
+3. 在"创建API客户端凭证"页面，配置相关信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/H5FRYqBaRySGMnocKNJjxg/zh-cn_image_0000002735947612.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53900066254158534ED9060F7652F206A83400AD59A529BE0334BC26798B2BD)
 
    |参数|说明|
    |:---|:------------------------------------------------------------------------------------------------------------------------------------|
@@ -220,7 +220,7 @@ API客户端凭证是用于管理使用API客户端鉴权方式访问API的身�
    |项目|选择服务所属的项目。|
    |角色|选择的角色决定了该API客户端具有的权限，具体角色对应的权限请参考[角色与权限](https://developer.huawei.com/consumer/cn/doc/app/hdc-rolepermission-admin-0000002732287028)。|
 
-4. API客户端凭证创建成功后，可获取"凭证ID"和"密钥"。后续需要使用凭证ID和密钥获取访问API的Token。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6VDSiAzjThidlsLQ-ysOcA/zh-cn_image_0000002765467255.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=070EE3E0D5DE84693ADF14D598B879D2FEEF925ABE22A4BDBDB7E934FD9CF049)
+4. API客户端凭证创建成功后，可获取"凭证ID"和"密钥"。后续需要使用凭证ID和密钥获取访问API的Token。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/6VDSiAzjThidlsLQ-ysOcA/zh-cn_image_0000002765467255.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A6D3FD93BBD349D912E42DAAA4B5EC2B55980B17578B8FA9A61B2712D316F4)
 
 **获取访问API的Token**
 
@@ -246,9 +246,9 @@ API客户端凭证是用于管理使用API客户端鉴权方式访问API的身�
 使用位置服务前，需要您先在HarmonyOS 开发者中心打开位置服务。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"开发者管理"页面。
-2. 在左侧导航栏选择"ID、证书和Profile > APP ID "，点击"开放能力管理"页签下的"API管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/I_d4zkPRQqGdJIkRzlOYjA/zh-cn_image_0000002793375713.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E74758652FB204B51E6C2C6945FE9E05160EA77D09B502D6C304138DB29D237 "点击放大")
+2. 在左侧导航栏选择"ID、证书和Profile > APP ID "，点击"开放能力管理"页签下的"API管理"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/I_d4zkPRQqGdJIkRzlOYjA/zh-cn_image_0000002793375713.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A61F6E757970D94F3F5BD8ADFAE57D1174604F3A9D219862ACFFEE75D377FA "点击放大")
 
-3. 在页面顶端选择需要开通位置服务的应用，在搜索框输入"位置服务"，打开"位置服务"右侧的开关即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DovuDXh3SEaWTwXkzTWDIQ/zh-cn_image_0000002764137086.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3D58751C7DF13DA665AD28219AE48BE16A3BFB10F3F489C855C70B9CCFD2217)
+3. 在页面顶端选择需要开通位置服务的应用，在搜索框输入"位置服务"，打开"位置服务"右侧的开关即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DovuDXh3SEaWTwXkzTWDIQ/zh-cn_image_0000002764137086.png?HW-CC-KV=V1&HW-CC-Date=20261224T071831Z&HW-CC-Expire=31536000000&HW-CC-Sign=543B6F94BD4F4E90097CF8D5FCBED2B8C0DDBEB8CAE833D66F9E62FA07216526)
 
 ### 调用"关键字搜索"接口查询设备位置
 

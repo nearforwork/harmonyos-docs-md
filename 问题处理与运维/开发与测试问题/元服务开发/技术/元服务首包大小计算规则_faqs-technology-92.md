@@ -18,18 +18,18 @@
 
   Navigation[跨模块页面路由](https://developer.huawei.com/consumer/cn/doc/atomic-guides/atomic-inter-module-page-routing)支持首包Navigation跳转的目标NavDestination在不同的HSP分包且该HSP包未被首包依赖。由于未被直接依赖，打包时HSP大小不会统计到首包中，首包HAP加上间接依赖的HSP1和HSP2大小（压缩后）虽然超过2MB，依然可以打包成功。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/C0bR-YLKQS2Rl9dx54BJIg/zh-cn_image_0000002628398628.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=A87EE30158E9408662346EAD61D18AB5B6E1617408F5AB40DD4B598FAFC09FC7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/C0bR-YLKQS2Rl9dx54BJIg/zh-cn_image_0000002628398628.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CC912527D7F440C240344B9612C81188389C85E787DEEB1B1697A279EB29D7 "点击放大")
 * **场景二：首包HAP直接依赖HSP包**
 
   首包直接依赖HSP包，指在entry模块的oh-package.json5中dependencies字段直接声明了依赖的HSP包。
   1. 压缩后首包HAP+依赖的HSP小于2MB，打包成功： 通过DevEco Studio直接打开APP包，发现首包HAP加依赖的HSP1和HSP2虽然大于2MB，但通过压缩软件打开发现，压缩后的首包加依赖包的大小是小于2MB，所以能够打包成功。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4KpF4_dKS1-Gf0u5-ut5PQ/zh-cn_image_0000002658797905.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C9EB5D6BB9A3C47FA1875D75AD3DFACACFB9DAD2899AF22D5C8AF318740113 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/4KpF4_dKS1-Gf0u5-ut5PQ/zh-cn_image_0000002658797905.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C5A6D85C5CD841AC16D761E855ECC4E06C19A471AD5ED5C5843801DB06C040 "点击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zLRD77OzTJ6EDUBWJluMmg/zh-cn_image_0000002628558536.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7FA434FA35E07178387814F4B88497C57E8862AEAB1FC5635450BDC316577C "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/zLRD77OzTJ6EDUBWJluMmg/zh-cn_image_0000002628558536.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4622EBE11BC44C0DFB3EA83F4D0680C365B16A5758320AE0D934B098441E9B "点击放大")
   2. 压缩后首包HAP+依赖的HSP大于2MB，打包失败： 选择场景一的HSP1和HSP2，并在entry模块的oh-package.json5中dependencies字段直接声明了依赖的HSP1和HSP2，由于压缩后的首包HAP加HSP1，HSP2大小超过2MB，打包失败，报错内容符合预期：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ac3-n1iwSbiykhGfIm22RA/zh-cn_image_0000002658917845.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4981098F51409F8F8E8243720939C29936140DFCE9FB37A5A237458D8143A3A "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/Ac3-n1iwSbiykhGfIm22RA/zh-cn_image_0000002658917845.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B88BB23EA70607C7ED9D592E24635B616185C13CA2C4DB7C3325EFA972203E "点击放大")
 
 ## 总结
 

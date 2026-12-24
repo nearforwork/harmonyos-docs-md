@@ -2,7 +2,7 @@
 
 **Q：应用在进行自动签名时，签名失败，提示"The signature does not take effect or has expired. The current system time may be inaccurate. Please calibrate the system time and sign again."。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/rr6IXVGXQ1-IZCr3KHylWQ/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=C146C04EEFA8F37748452883613870EFAB92C5265FA386F3EE6B3605C625450F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8bPN-Gh5T6uYRO_Ve8epRg/zh-cn_image_0000002772993956.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D57755DFA4FD56BCBAAD9843E4AD260F8E4882EB2D70FBFFF2C453D6A26C03F "单击放大")
 
 **A**：出现报错是因为电脑的系统时间与北京时间不一致。请在系统设置中将时间设置为北京时间。
 
@@ -46,6 +46,5 @@ Detail: Please check the message from tools.hvigor ERROR: BUILD FAILED in 4 s 59
 A：出现该问题的原因一般是签名过程中，DevEco Studio与查询协议链接通道异常导致。请尝试通过如下两种方式解决。
 
 * 方式一：该问题可能是由于DevEco Studio的HTTP代理问题引起的，请参考[配置代理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-environment-config)。
-* 方式二：进行开发者实名认证，具体指导可以参考[实名认证指导](https://developer.huawei.com/consumer/cn/doc/app/hdc-verification-introduction-0000002752607793)。
 * 方式二：进行开发者实名认证，具体指导可以参考[实名认证指导](https://developer.huawei.com/consumer/cn/doc/app/hdc-verification-introduction-0000002752607793)。
 

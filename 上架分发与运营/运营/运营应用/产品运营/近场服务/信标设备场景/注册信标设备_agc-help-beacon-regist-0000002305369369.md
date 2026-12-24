@@ -8,10 +8,10 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 在左上角的应用列表中选择您的应用/元服务。
 3. 若应用类型是HarmonyOS应用，则在左侧菜单栏选择"推广运营 > 增长运营 > 近场服务 > 设备管理"；若应用类型是元服务，则选择"基础服务 > 近场服务 > 设备管理"。
-4. 在设备管理主界面，点击"新增"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/J4yuJjngRBeN9Od17sXAmg/zh-cn_image_0000002754513343.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=190B0FEE32E675BA920E99010F4A32E258348DCEEC65B6378C56FAF800A7DDFB "点击放大")
+4. 在设备管理主界面，点击"新增"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/J4yuJjngRBeN9Od17sXAmg/zh-cn_image_0000002754513343.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B645EFA14683C698CB9C7E01D2EBA84098DCA6C72DEA73CFF184ADED9F13B7 "点击放大")
 
 5. 进入"新建设备"页面，"设备类型"选择"信标"，并根据实际需求选择"设备型号"。不同设备型号所需配置的设备信息存在差异，请按照页面提示进行配置。
-   * 设备型号：YLWL_Beacon_BLM5210 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/wEvTk84FQaisQPLNsbvEdQ/zh-cn_image_0000002748610431.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7CF4F652F4B52F589860FC75FE9274A2930F313D7B9B46ED9487979D385C623 "点击放大")
+   * 设备型号：YLWL_Beacon_BLM5210 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/wEvTk84FQaisQPLNsbvEdQ/zh-cn_image_0000002748610431.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABCC29FEB4190ABC2B2395A3789D59FEA62D5562ACCFD2F2D60F6C0F00F88469 "点击放大")
 
      |区域|配置项|定义|说明|
      |:-----|:----|:------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -24,7 +24,7 @@
      |业务属性配置|场景分类|设备应用的场景分类，包括： * 文旅 * 酒店 * 政府机关 * 医疗保健服务中心 * 交通运输 * 教育机构|与现有小艺建议定义的场景分类选项同步。请根据实际业务场景进行选择。|
      |业务属性配置|备注|设备的附加说明，由开发者自定义，例如可补充设备特性信息。|可选，长度为0~30个字符。|
 
-   * 设备型号：YSYF_Beacon_MBM02 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/2KGuTrrSS3-pxQfijFFOUw/zh-cn_image_0000002748530353.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=615942F3C8E6BD4A6C62248CC45467144F7757F06BBAEE4A60F90AD73B331B52 "点击放大")
+   * 设备型号：YSYF_Beacon_MBM02 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/2KGuTrrSS3-pxQfijFFOUw/zh-cn_image_0000002748530353.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E56C90E960D398E0A915980241DF25815E5E9BC69A43A2F5361CC793C18D7A4F "点击放大")
 
      |区域|配置项|定义|说明|
      |:-----|:----|:------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
      |业务属性配置|场景分类|设备应用的场景分类，包括： * 文旅 * 酒店 * 政府机关 * 医疗保健服务中心 * 交通运输 * 教育机构|与现有小艺建议定义的场景分类选项同步。请根据实际业务场景进行选择。|
      |业务属性配置|备注|设备的附加说明，由开发者自定义，例如可补充设备特性信息。|可选，长度为0~30个字符。|
 
-   * 设备型号：KT_Module ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3-AyYzqHRBqwQVIAyjLtqA/zh-cn_image_0000002719090450.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=974DCA0DCE5F1920741E7E64BC50DA195CE4533712C3A8431B0FF984F91812FC "点击放大")
+   * 设备型号：KT_Module ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3-AyYzqHRBqwQVIAyjLtqA/zh-cn_image_0000002719090450.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=912B210EF7589837BF1F363D6CEEC8F55449FA258A657CA4A784F3F93395CF47 "点击放大")
 
      |区域|配置项|定义|说明|
      |:-----|:----|:------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -52,7 +52,7 @@
      |业务属性配置|场景分类|设备应用的场景分类，包括： * 文旅 * 酒店 * 政府机关 * 医疗保健服务中心 * 交通运输 * 教育机构|与现有小艺建议定义的场景分类选项同步。请根据实际业务场景进行选择。|
      |业务属性配置|备注|设备的附加说明，由开发者自定义，例如可补充设备特性信息。|可选，长度为0~30个字符。|
 
-   * 设备型号：其它 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/mGcVi9sORO6nOfPgvHIgog/zh-cn_image_0000002748610429.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=74BC572C2FDDC5ED1F2457C753FC1B89B1CC3E84CC7C2C881B9787543ADB9BDB "点击放大")
+   * 设备型号：其它 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/mGcVi9sORO6nOfPgvHIgog/zh-cn_image_0000002748610429.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC7181200013CAE849CA4FDEB20997E8F37463439095319EA31AA293BD7D3A3 "点击放大")
 
      |区域|配置项|定义|说明|
      |:-----|:----|:------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -65,5 +65,5 @@
      |业务属性配置|场景分类|设备应用的场景分类，包括： * 文旅 * 酒店 * 政府机关 * 医疗保健服务中心 * 交通运输 * 教育机构|与现有小艺建议定义的场景分类选项同步。请根据实际业务场景进行选择。|
      |业务属性配置|备注|设备的附加说明，由开发者自定义，例如可补充设备特性信息。|可选，长度为0~30个字符。|
 
-6. 配置完成后，点击页面顶部的"提交"发起设备注册申请，该信标设备为"待激活"状态，可以被近场服务关联使用。若点击"保存"，该信标设备为"草稿"状态，将无法被近场服务关联使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/YCVZGwutTUufdFW5ulehRw/zh-cn_image_0000002718930536.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E3E750277D81073EF95EE107524A36C04386C9550A5C9A85519CD408C96487 "点击放大")
+6. 配置完成后，点击页面顶部的"提交"发起设备注册申请，该信标设备为"待激活"状态，可以被近场服务关联使用。若点击"保存"，该信标设备为"草稿"状态，将无法被近场服务关联使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/YCVZGwutTUufdFW5ulehRw/zh-cn_image_0000002718930536.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA68B383271A1049312BD9FEFDCBBAAC01EAE8FBF42F5E4CBBD2BE9DC7107FA "点击放大")
 

@@ -6,7 +6,7 @@
 
 [HdsSideBar (侧边栏)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdssidebar)提供可以显示和隐藏的侧边栏容器，通过子组件定义侧边栏和内容区，第一个子组件表示侧边栏，第二个子组件表示内容区，通过设置[sideBarContainerType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-sidebarcontainer#sidebarcontainertype枚举说明)的值为SideBarContainerType.Embed，使得当前HdsSideBar为嵌入样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/4MyIFCUpTpKVdYnah2881g/zh-cn_image_0000002838484107.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7D916FBD555C50229668E8B74A36B2689601A04C76BBDAA6CC35026952F9EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/tvnpRhHuTMee69G2UckVgA/zh-cn_image_0000002840745169.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91E5EDB917F127845C2FB6C377F8E620BD7C51CE4AD03522B9A3FCBDAC4EAC9)
 
 ## 开发步骤
 
@@ -20,7 +20,7 @@
 
    将图片资源，放到entry/src/main/resources/base/media下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/6e6u0S36Rpuls27vupozSw/zh-cn_image_0000002810364180.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=71582D410E13A026758AD1239EB59D4CAF84371688456FBF9F80BB6D33F6137C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/9cDtn_HeScO8XIIIh6Xoyw/zh-cn_image_0000002840625179.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=E869B5A0EE03C19FCADC23127B5BFA34FF0811274CC5036D18024652727F0A74)
 3. 创建HdsSideBar侧边栏组件，设置展开模式为embed。
 
    ```typescript

@@ -6,7 +6,7 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/zvjUM54pS2mQhiUTSMfzVg/zh-cn_image_0000002810365304.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=A533FE70702D9430D9A1CA48671EE0231AB762CD8E4D48526FAD590662671BFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/e7o9hbvfRiyztT_eNf6eQA/zh-cn_image_0000002840626305.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=D553F499930974ED48A3301C7E6FB60B8EE92D9041388D73A467794E2276A7E5)
 
 ## 开发步骤
 

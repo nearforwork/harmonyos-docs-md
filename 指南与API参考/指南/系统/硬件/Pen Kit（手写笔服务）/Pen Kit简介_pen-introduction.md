@@ -20,13 +20,13 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
   * 手写波轮：从API版本26.0.0开始，新增环形工具栏，支持笔刷、笔宽、颜色、不透明度等属性的快速调节。通过轻捏手写笔笔身，隐藏原本工具栏，展开环形工具栏，再次轻捏笔身，隐藏环形工具栏。
   * 其他功能：撤销、重做、禁止手指书写。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/RO887ry1T_e532uLwrZKAA/zh-cn_image_0000002810524354.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA028DB296A4E872D0D92D8BF8785DCF190E2E27DFC6FDA7C8024F1E24AD3870)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/9WtPzwNjTfucRF6q8vXzeg/zh-cn_image_0000002812745506.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C982FD749AB6B0B016AF8030646034D8855580A6D48AEEE9714C04142955D4C)
 
 ## 报点预测
 
 根据书写轨迹预测报点提前进行绘制，提高手写跟手性，手写套件已默认开启报点预测，您也可以在应用中单独集成报点预测功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/QTYFoc18Ruq3muarpKIzaw/zh-cn_image_0000002838484287.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B828398957AD8D17113C2C181AE39DE391D3FEDE911C2D7537CDE8C8F1FF3B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/aWp_A5djQVG_LFHnGqEpaw/zh-cn_image_0000002840745349.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA82D5C5B3777282F819A48126748BC86D04092383016D32590299D610E436D)
 
 ## 一笔成形
 
@@ -39,13 +39,13 @@ Pen Kit（手写笔服务）是华为提供的一套手写套件，提供笔刷�
 |多边形|三角形、矩形、平行四边形、菱形、正五边形、五角星形|
 |曲线|抛物线、带箭头抛物线（单向、双向）|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/eV__IAXdR_WIbXeaLDuXRA/zh-cn_image_0000002810364360.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B8F6112A90128EE63C33E7297FD26877FF95CF5D38C9EE0A87B8BE62BAFD5B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/vsCBiALGSYm5gRSj9FsywQ/zh-cn_image_0000002840625361.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=A803B1D4D029F74053A00DFDA97D027174F3DDC66DC6BAAE343FDF855DF97B3B)
 
 ## 全局取色
 
 提供全屏取色基础能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/2HFyj7r0TC-JkrXmyEnevA/zh-cn_image_0000002838524257.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD0D6F51B1CD4657E8DFAD8F17A3835EE36D2C131FAA7A9EB29A376D9F1F53B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/C1T7QKTeTQOR-H96Ljt4NQ/zh-cn_image_0000002812585504.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=936E966847DB35A82D8261A242C51F9D7AC1769475BAC6054CFA93E4D238CAA6)
 
 ## 手写交互
 

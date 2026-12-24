@@ -8,7 +8,7 @@
 
 **图1** 创建密钥确立可信凭证流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/xrULfb3wSZe9kT-Qzp_PSQ/zh-cn_image_0000002810364268.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B492EAC439EF01107E0B596A53D71561A539425953522F82D42795B919C1170)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ltdMgb6uQ9abDhYup1N7FA/zh-cn_image_0000002840625267.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2DCE9AAA02CFA5639BB00395C9CC34FCBE21EAB9CF22B1597B74C19E26FE9A)
 
 ### 创建密钥确立可信凭证流程
 

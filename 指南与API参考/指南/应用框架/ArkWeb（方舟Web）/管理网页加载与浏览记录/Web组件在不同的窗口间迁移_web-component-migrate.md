@@ -6,7 +6,7 @@ Web组件在不同窗口间迁移，是基于[自定义节点](https://developer
 
 在以下示例中，主窗口Ability启动时，通过命令式的方式创建了一个Web组件。开发者可以利用common.ets中提供的方法和类，实现Web组件的挂载和移除。Index.ets则提供了一种挂载和移除Web组件的实现方法。通过这种方式，开发者能够实现Web组件在不同窗口中页面的挂载与移除，即实现了Web组件在不同窗口间的迁移。下图是展示了这一迁移过程的示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mv7DZ8AdRjadW5hq_hm4pg/zh-cn_image_0000002810524012.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=F04524E6B14166432ED5ABF7D94C077E6AA66AE0CF5BF1B610321946D0D3A2F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yG-Ohh6oTSWOYrbQxTdw_Q/zh-cn_image_0000002812745162.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1135C6CADD8CE04EE4966ACCC097C56BA2FBFE07A014E8052A561E17DAC0946)
 > 说明
 >
 > 不要将一个Web组件同时挂载在两个父节点下，这会导致非预期行为。

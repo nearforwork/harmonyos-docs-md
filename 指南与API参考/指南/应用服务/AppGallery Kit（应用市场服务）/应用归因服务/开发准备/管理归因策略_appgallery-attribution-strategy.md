@@ -8,7 +8,7 @@
 
 点击左侧归因策略管理菜单栏，进入归因策略管理页面，开发者基于推广应用、转化事件等维度进行归因策略的维护，所有的归因策略都是基于开发者下具体某个推广应用配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/f2teNwuOTMya2csTj4k1rQ/zh-cn_image_0000002810524756.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC33279222C7544C7757993B4DD0F8281046B43088EA2AFB6CB3CB4E7DC1BF3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/TgVegsrQQb6XGAB5cf4Pgg/zh-cn_image_0000002812745908.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84054A28D8B8C4D9465FEB07199F10E49DDE85F1ACB92579548571C9D161011)
 > 说明
 >
 > 支持在列表点滑块左右切换表示"暂停"和"启用"。
@@ -17,7 +17,7 @@
 
 在归因策略管理页面点击"新增"按钮，进入"新增归因策略"页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/IShbDDRIQJ-RF2b6O_fVng/zh-cn_image_0000002838484689.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B0A2BFBD763F120C579F1DB7DD373198B8AC9E4371B916DD7854B74F71BECA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/eRq2Y_mzQ6a5s5ZMpni6_Q/zh-cn_image_0000002840745753.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=948E359E3ABD6C8ABF238A4EC6C6E23491478B7D80EF1AE67A4B513CF46081DD)
 
 参数填写说明如下：
 
@@ -43,7 +43,7 @@
 
 在归因策略管理页面点击右侧"编辑"按钮，弹出窗口期维护页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/9OtqOKQGTqGAJZYkX3rDng/zh-cn_image_0000002810364762.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF7054A5E1303A417C7EE2A466192B22E69F389A4B3347CC70AC47E0082E83EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/O-nNj7m7Q5ibaIIZxogYkQ/zh-cn_image_0000002840625763.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CD1356EBFBE36673473BDC9C913B97F7CF9B2852CAF4420A84B2DC4EE05C45)
 
 维护完成后，点击"确认"即可生成有效记录，若点击"取消"，则不创建相应记录。
 
@@ -51,7 +51,7 @@
 
 在归因策略管理页面点击右侧"查看"按钮，弹出归因策略查看页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2MtI6T1QQuC7xSHCAf76Yg/zh-cn_image_0000002838524659.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B27E36F0725B17D6A5FF33E1A3467C849F40AE3F003BB84D4CE597AFEE6F383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/X7eMyDFTQXeHa-ICQ4Sn5Q/zh-cn_image_0000002812585906.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=70C144C6AF7B6BC556388C4B3634E4C2AA86178B6948D3FD0A151C5ABDE50EA6)
 
 可点击"编辑"按钮进入编辑页面，或点击"取消"关闭当前页面返回列表页面。
 
@@ -59,7 +59,7 @@
 
 在归因策略管理页面点击右侧"删除"按钮：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FFSwMKnCS9iwD3lPGBMGfg/zh-cn_image_0000002810524758.png?HW-CC-KV=V1&HW-CC-Date=20261217T121135Z&HW-CC-Expire=31536000000&HW-CC-Sign=F57D3ACA3C8591C14E3B4FBEB4C294F850936BD1EC8D8C92136AF99EBFB1F12D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AajnC-wnQRifYiQP6xlGGg/zh-cn_image_0000002812745910.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB728AAF4DFACFEEAD2CC869C57FC53DA28EEA0581B28FA52518AAA904D88F66)
 
 点击确认该记录状态变为"删除"，删除状态的记录仅可查看。
 > 说明

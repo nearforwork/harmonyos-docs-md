@@ -10,7 +10,7 @@
 
 音乐类媒体内容应提供比例为1:1的方形封面图片，建议分辨率为800px * 800px（如果应用提供的图片分辨率更大，将被压缩到800px * 800px 显示），最小分辨率是300px * 300px。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/uqltXTu2TJqFovj0i6WZQQ/zh-cn_image_0000002810364472.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C77CA2B177DF12911487C557873B4D2781C65425966E4D39E474B11FFF7A9B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/AHQwG0HcTzm7cyQiNsmFhw/zh-cn_image_0000002840625473.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=549C72B2C1608D57FB63F0C52079EC0D453D2E867AF7DFE2EE06CE69D4FADF4E)
 
 视频及其他类型的媒体内容除了上述建议分辨率的方形模板外，还支持纵向及横向的矩形封面模板。
 
@@ -18,7 +18,7 @@
 
 横向矩形模板的宽高比为16:9，如大于此比例，将会被自动缩放、裁切到该比例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ENcfbAhLQvO54IWyWrQO6g/zh-cn_image_0000002838524369.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9F840BC49B4D40921598AF59CDB1A95B44C9F52C20EAB951890D9E64EB55F21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/a2q9-ym3RjqLTEJnK9zcbg/zh-cn_image_0000002812585616.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABFA24F9F69AFF00199D633C93BF9B75C509AE3E3D9828BE6E81F46FB4126DB0)
 
 ## 主标题
 
@@ -28,7 +28,7 @@
 
 主标题（[AVMetadata.title](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)）用于显示歌曲名、影片名等内容名称，直播应用也可设置直播间名等，用于向用户展示当前正在播放的媒体内容，建议采用简短的字符串。字符串超长时会从右向左滚动显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/A2g2avw0R_OCOa38oMzbXQ/zh-cn_image_0000002810524468.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4A72300E42589902B606963041E2BCF6CBEA09E7CE2082EDFF2B40A1C05B3E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/WV07iC2ARe-WcD4StKqUow/zh-cn_image_0000002812745620.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA098B885A7713391B580C2F0516CF125119468AACA2293E93726862D6F64E8C)
 
 ## 进度与时间
 
@@ -46,7 +46,7 @@
 
 3. 应用内本身不支持进度调节，且无法获取媒体内容播放时长（如直播），可不提供媒体播放时长，不注册进度控制。播控显示第三种进度条，告知用户当前进度条不可使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/QnH7O0DiTwKfJXEOerquzQ/zh-cn_image_0000002838484401.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED3F9666F4B575E085FC75D8671C2B48855532CC3ACBEF209F823A1BB7A3FEA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TetjhP9EQaG0eA2_NXNY_A/zh-cn_image_0000002840745463.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EA41A5B9F89FA009EC60845C6575BBA94B89314EFFFAA7CB72C294F56AC752)
 
 **进度的控制**
 
@@ -84,7 +84,7 @@
 
 副标题用于显示媒体内容的辅助信息，如歌曲的歌手名、影片的发布者信息、剧集/综艺节目的选集信息等。可通过[AVMetadata.subtitle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)或者[AVMetadata.artist](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)，选其一设置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/g1C65IUsTC2dGojud4S83A/zh-cn_image_0000002810364474.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A813A3F6B6AF78E9E17B070F638B324E66DDA63EA199D290C646DF575F77361)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/erTltfrxSoyGVS__2A71Ow/zh-cn_image_0000002840625475.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D18DAB55334A5798FB75B2BDE206075D167AC7F0FEF6EF7B84997AB4EB891DF)
 
 ## 滚动歌词
 
@@ -94,7 +94,7 @@
 
 歌曲类媒体内容如有歌词信息，可以选择在副标题区域显示歌词。将当前播放歌曲的全曲歌词内容，按照标准lyric格式拼接为字符串，如[00:25.44]xxx\r\n[00:26.44]xxx\r\n，通过[AVMetadata.lyric](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)设置给播控中心。播控中心会自动按照进度，在副标题位置刷新显示，应用不需要实现其余功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/g9jjkKSBQnSLdqDMSeipxA/zh-cn_image_0000002838524371.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A7DC9EC5EE22426AD95D15B151817C327B483B1253479AB2CC06ADB6DC91B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/1qMdo5mLT06rYkZmr91aAA/zh-cn_image_0000002812585618.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FEECCD27550F3EAC4CBA12249679D3E13C2C9185816473C9C01C21C18F7C45B)
 
 ## 媒体音源特殊标识
 
@@ -104,7 +104,7 @@
 
 应用可以提供当前播放的媒体内容的资源标签信息（[AVMetadata.displayTags](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avmetadata10)）。根据媒体资源的属性，应用可用提供标签信息以体现该媒体内容的特殊性，如：AudioVivid。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/aUfJchMkTfuAz0m-KoNCiA/zh-cn_image_0000002810524470.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C578EA063354FBDDC59F46CBBAA51599936B5712DE2E5C98EF1103440FE5E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/yLgSGy2RTkmLp9gAtIueiQ/zh-cn_image_0000002812745622.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE14AA7FC898D9F76742ED9CF4AD0F65A0F529B242D903CC85FA2B246E5D9B68)
 
 ## 播放/暂停
 
@@ -114,7 +114,7 @@
 
 应用需支持播控中心播放暂停，在接收到播控的播放/暂停回调，或者用户在应用内播放暂停，需上报当前的播放状态与进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PYWIIu-YRvWJQHLG034TcQ/zh-cn_image_0000002838484403.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=95FF2009269C9515780C5C7F7B431D3819682F7E18B01C6E4EA9F1A7CB06781B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/SRZTvSuvQSOfBlvjX2kjng/zh-cn_image_0000002840745465.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=962E3244319693CCD0644E28051B260E3BA7FC6EE17C3E8D1B6E72C9C7FFB98A)
 
 ## 上下一首/集
 
@@ -124,7 +124,7 @@
 
 应用按照内部实现，接入上下一首/集，在接收到播控的上下一首/集回调，或者用户在应用切歌切集时，需上报切换后新的媒体信息，播放状态、进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/a2v3-R1jTLmjZ5dsg9SQmw/zh-cn_image_0000002810364476.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74FA5FD14F6DE73AA83FF9D8ECB9869AB17366BADABAD0D7982340016F33923)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/TjJ96QcyQJyL-n8Lg0GCdg/zh-cn_image_0000002840625477.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A27BB85F12688742F7B60B81BBD1C179B9CA055832579530FC026DFF9327FB)
 
 ## 按钮置灰
 
@@ -132,7 +132,7 @@
 >
 > **自验证关注点：** 播放过程中，进入播控中心，查看不支持的功能按钮是否已置灰。请按照自检表按应用类型接入必需的控制指令，以保障用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/jsriQAgtTQmkcBcwYA6hXg/zh-cn_image_0000002838524373.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C647D10B5D94DDCE84E00EC1131C91655E1D71FA0E6BB102E84AC949B52195B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/yKPUnQCmSbywa3FXhrqDuA/zh-cn_image_0000002812585620.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4673E79D1FDB1044DF24596DCD136803E7BD3D17CE9D298188508066229FE9D)
 
 应用按照内部实现，按需注册支持的播放控制指令。对于未注册的播放控制指令，在播控中心会显示为上图置灰样式，明确告知用户当前指令该应用不支持。具体实现可参考[处理不支持的控制命令](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#处理不支持的控制命令)。
 
@@ -144,7 +144,7 @@
 
 用户通过点击播控卡片，应跳转到应用的具体业务页，如：音乐/听书/视频的播放详情页，直播间页，新闻阅读播放页，浏览器具体tab页。具体实现可参考[媒体会话提供方-开发步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avsession-developer#开发步骤)的第3步。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/bcQDS-elQk-esEzLlJ40EQ/zh-cn_image_0000002810524472.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BFF0E9813E50C0EF54671ACD842257DDCFFD3E8229A8311F9198BF500E41A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/piQ8ApbhRN61c0aGAnBrRw/zh-cn_image_0000002812745624.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E092528E044D691168233D788DF081EF045B159B9300A10EA4272619131E20)
 
 ## 收藏
 
@@ -154,7 +154,7 @@
 
 音乐/听书类应用，如应用内支持收藏/喜欢功能，可按需适配播控的收藏功能，用户播放过程中可以通过播控中心点击收藏/取消收藏。应用适配收藏功能，接收到播控的收藏/取消收藏的回调，或者用户在应用内点击收藏/取消收藏，均需上报当前播放内容的收藏状态，保证应用与播控的显示一致。具体实现可参考[实现收藏功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#实现收藏功能)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/NzF0F9dlTk-g4W5F87kuZA/zh-cn_image_0000002838484405.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9DC5D1AB3A52C34D6C7C7E4E2001D1431868BE1C0304D712F500F7AEDB29F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/3QYw7lBeSVGOhIc4ksOr7Q/zh-cn_image_0000002840745467.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A85E2E6A8D508955040CD0D2897ACEC5FA5A5C109248A83C92002847530562)
 
 ## 循环模式
 
@@ -174,7 +174,7 @@
 
 例：收到播控切换循环模式回调参数为列表循环，表示当前的循环模式，应用内下一个循环模式为心动模式，可上报为随机播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/r6bHXQYVQTG97JEUFj1XkA/zh-cn_image_0000002810364478.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=8656E4203F241C5C2EDBBA40C80F172F82D5AB43017D2C2DC5E958F9FF91D604)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/9kcmLpLYSkKgdE-pjTwvcA/zh-cn_image_0000002840625479.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0839F960AED4A9B95C7BA2870F6BA480FCF73D170F7716BA160555D76FBC7A)
 
 ## 快进/快退
 
@@ -186,5 +186,5 @@
 
 可选择快进快退的时间长度：[10s、15s、30s](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-e#skipintervals11)。如下图显示。用户通过播控中心快进/快退，或在应用内快进快退，应用都需要通知播控当前调节完毕的状态与进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/z31EQcDnQq2AGKUSiSrmXQ/zh-cn_image_0000002838524375.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=721F7B472D9A827BD1B429E7F8E6867BB3CF428FBF8ED0F3749CA268C56CA7D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/rSj0WkI8TUukJM0D37kBGQ/zh-cn_image_0000002812585622.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=F893C7469A4AB704805BD1BBC93857EA095A9F247D28EFACBE0D0BD45678B41E)
 

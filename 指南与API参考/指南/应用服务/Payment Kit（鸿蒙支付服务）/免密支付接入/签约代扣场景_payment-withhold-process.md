@@ -10,13 +10,13 @@
 
 华为支付签约页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/gb6ztDPFSyWJU4LHDu76rA/zh-cn_image_0000002810365080.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A2D462170EEE123F013E2B029701C4E304A2983B7549F38B335404C04864BA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/TAssh9obR9qzN2QUyceOvA/zh-cn_image_0000002840626081.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=305308D6B02AAF4AFB975F181B7EF31F654F0CA3C0656302A519092BB617A446)
 
 ## 业务流程
 
 开发者通过接入Payment Kit 签约代扣能力，在获取用户签约授权的前提下，可以向用户的华为支付账户发起支付扣款，无需用户输入支付密码就可以优先使用签约的支付方式完成扣款。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/LPFpZ-29SB6c0rDx8RWgZQ/zh-cn_image_0000002838524979.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=156AE9804261AB11CAFC082BE350B10932ABD2F6D09AD636CD646FB16D1AC32C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/IEVku4eWTFmTFRAr77psQg/zh-cn_image_0000002812586226.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=A163638C348674ACF08CCC39D6D879AD753943838DFDB7735956CB917BCC1A44)
 
 1. 商户客户端请求商户服务端创建签约订单。
 

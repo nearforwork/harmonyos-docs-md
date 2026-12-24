@@ -11,5 +11,5 @@
    > * 您也可以在下载JSON文件前打开"不包含密钥"开关，配置文件中将不包含密钥信息，客户端密钥和API密钥需要由您自行调用基础SDK的接口手动配置。
    > * 如果您的套餐升级到了付费档，为避免被冒用产生异常账单，建议您打开"不包含密钥"开关，将密钥存储在您自己的服务器，并妥善保管。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/p8ZyZ03ZTCaOufyJkOWzvw/zh-cn_image_0000002753877607.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=010243D41ADA75B58BF251DABE61FA07B791AF56A309F196422A7BA17F82675F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/p8ZyZ03ZTCaOufyJkOWzvw/zh-cn_image_0000002753877607.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=771319F6EC1418FD8F34F82DA1FF72EB7ED9C43DB756D98A80AE1E19EA501C3A)
 

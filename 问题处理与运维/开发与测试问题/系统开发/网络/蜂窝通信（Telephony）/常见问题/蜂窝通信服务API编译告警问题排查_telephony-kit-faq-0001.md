@@ -37,7 +37,7 @@
 
 * 方案二：在module.json5可以移除未使用的设备类型： 由于DevEco Studio默认创建的项目会包含phone，tablet，2in1三种设备类型：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/6cy6HzeuTfmHGeNZd1SZyQ/zh-cn_image_0000002801599181.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BC124396FF363DE2331F4B1C67FCE089E6069C1D622624F490A393D6ADD923 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/6cy6HzeuTfmHGeNZd1SZyQ/zh-cn_image_0000002801599181.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED17C8A546215FBD1521C41C94836E7EE88C6FA96A707D4BDFE287C1348438A7 "点击放大")
 
   tablet和2in1不具备SystemCapability.Applications.Contacts能力。所以默认没有修改设备类型时，会提示编译告警。移除下例代码中tablet，2in1后则不会再出现告警：
 

@@ -16,7 +16,7 @@
 
    在相机预览流渲染这一开发场景下，我们可以将Surface和XComponent想象成两个矩形区域，XComponent组件区域就是前端页面上绘制并显示的区域，Surface区域是预览流渲染的区域。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/quZAEpuwR-ecidD3YUTSqQ/zh-cn_image_0000002628392588.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=D90F580AEF7DF3FAE6993077BA424C3427A2E97F0A70824BD131A2CD34016F69 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/quZAEpuwR-ecidD3YUTSqQ/zh-cn_image_0000002628392588.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05603BD23B2DAEE83235D35659D2C0CB92BCC321F88CC4D99D99B6914465BCA "单击放大")
 
    以上图为例，用户实际上能看到的XComponent区域的内容，因为Surface的范围超出了XComponent组件范围，所以预览流的帧画面中只有灰色部分的画面能被看到，而白色部分的画面将被裁切掉。
 
@@ -28,7 +28,7 @@
    这里分辨率的宽高指的是照片横纵两个方向上的像素数量，在分辨率宽高比不改变的情况下，分辨率的变化不影响画面视角范围，只影响画面清晰度。因为分辨率越高像素块越多，能表示的色彩也就越多，所以画面也就更加清晰。
 3. 组件宽高与分辨率宽高的关系： 如上所说，相机采集到的帧画面最终是送到Surface渲染，如果帧画面的分辨率宽高比与Surface宽高比不一致，那么帧画面在被渲染到Surface区域时，帧内的像素格无法保持其原本的显示比例而在某一个方向上出现"排列拥挤"，也就会使最终画面发生拉伸或压缩变形。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/xWeWii6rRl63eMWTP8z9dw/zh-cn_image_0000002658791859.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C67CB14D38DB2BDC7EF0D9D7C1019809AB446C6B8052A706D5DC0D2E410A969 "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/xWeWii6rRl63eMWTP8z9dw/zh-cn_image_0000002658791859.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=577A815B8140261BC85312959D990E8D65D99F71E100A994B8E0DF9D5AF431E9 "单击放大")
 
    以上图为例，假设原始帧画面是2*3的像素排列，由于帧的宽高比和XComponent区域的宽高比相差较大，所以画面渲染到XComponent之后，每一个像素格都由原先"瘦长"的比例变成了"短胖"的比例，最终呈现出来的效果就是画面在纵向上的压缩变形。
 4. 如何处理画面拉伸/压缩变形？ 基于前文所述画面拉伸/压缩变形的原理，为了处理这种变形，就必须让分辨率宽高比与Surface宽高比保持一致，具体的实现思路大致包括如下两种：
@@ -37,13 +37,13 @@
 
    * 调整Surface区域的宽高比： 如果业务的页面布局限制严格，无法调整XComponent组件宽高，且XComponent组件宽高比并不在16:9、4:3、1:1之中，则可以将XComponent区域与Surface区域解耦，然后使Surface区域的宽高比与分辨率宽高比保持一致，这样一来就可以防止预览画面产生形变。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/3PxAUG7CSNaKJpLzbEfmIQ/zh-cn_image_0000002628552480.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6EBC24442080021B5BF38655C74EBEBAB81C4C3F7543F2EE189FF4CFF568C6 "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/3PxAUG7CSNaKJpLzbEfmIQ/zh-cn_image_0000002628552480.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=5291E2A9DC6E05E1D79830AF1D2CAE71A21663FC5F53CC987DF089BDC7B01FD1 "单击放大")
 
      从上图可以看到，因为Surface的宽高比与帧画面的宽高比一致，所以在渲染时就不会产生拉伸/压缩变形，但是由于Surface的实际大小超过了XComponent组件的大小，因此在最终显示时阴影部分的画面将被裁剪掉。
 
      如果不希望预览画面被裁剪，也可以通过调整Surface宽高，使Surface区域包含在XComponent区域内，在这种情况下Surface未覆盖的部分将以黑色填充，如下图所示：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ezFWlwJmRTilsA7xLXbPOw/zh-cn_image_0000002658911801.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=82DCC05E1C3023F08E4501FD0921911964AAE240A259E6EB8EC99BB2326D441A "单击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ezFWlwJmRTilsA7xLXbPOw/zh-cn_image_0000002658911801.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53C0F3FA40E5D62A90FF35564B6083D660E8ABA0CFE56833D87A9ED6E55F875 "单击放大")
 
      该思路的实现方案可以参考[自定义相机预览开发步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preview#开发步骤)第3步中的setPreviewSize()方法，通过setXComponentSurfaceRect()设置Surface的宽高，将XComponent组件区域与Surface区域解耦，完整代码可参考[自定义相机预览示例代码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preview#示例代码)。
 
@@ -59,7 +59,7 @@ A：切换前后的分辨率宽高比不一致导致的。出图的时候系统�
 
 Q：使用XComponent渲染组件搭配Camera接口实现拍照功能时，页面拍照区域显示过小，如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1OdrxIBBTd2PhaiGqLWusw/zh-cn_image_0000002628392594.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=4476F0C463EC133A98BF8218C46FE2A26EDD120E87E869867E5C11292EF4E45E "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/1OdrxIBBTd2PhaiGqLWusw/zh-cn_image_0000002628392594.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA832D39258E6F70870970C7D6AAB8AD35C4DABD70FDBD051B53A57842C0B60 "单击放大")
 
 A：使用[ArkUI Inspector](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-optimization-overview#arkui-inspector)工具查看可知，XComponent本身区域就很小，导致预览区域也小。另外从图中可以看到不只是预览区域范围小，图片的视角也很小（画面中只能看到键盘的一角），这种情况主要是因为Surface区域的大小远超XComponent组件的大小，导致最终渲染出来的画面只有Surface中的一小部分。
 

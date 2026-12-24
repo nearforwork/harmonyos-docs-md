@@ -46,7 +46,7 @@ Internal error.
 **处理步骤**
 
 1. 尝试通过重试解决IPC传输失败问题。
-2. 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-perftest#create)创建PerfTest对象。
+2. 判断PerfTest对象是否已被销毁，若已销毁需要重新使用[PerfTest.create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-perftest#create)创建PerfTest对象。
 
 ## 32400003 参数校验失败
 
@@ -127,7 +127,7 @@ Failed to obtain the measurement result.
 
 **处理步骤**
 
-首先保证[PerfTest.run](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-perftest#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
+首先保证[PerfTest.run()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-perftest#run)接口已执行完成且未抛出异常，确保测试数据已采集完成，再获取指定数据。
 
 ## 32400007 接口不支持并行调用
 

@@ -333,7 +333,7 @@ struct Demo1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/leQLpV-8QheMmppwyyJoFg/zh-cn_image_0000002810523684.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=5454722AA5768BD5261486338718645B58A93338FDE7553DBB092A9F4BD7723A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/HiLPA3KfTB2VgduB-S4lkg/zh-cn_image_0000002812744836.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=08C3F0ECCF827829F0307E30F67DE7694BB1C706936944D4F0B3BA74671012DB)
 
 ### 长列表场景
 
@@ -478,7 +478,7 @@ struct Demo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/JYU6UTuOQWGj2VkHKvmspg/zh-cn_image_0000002838483617.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BE21B1154131C1AD7EBCE6451F886F8AA2C535983D03B647DB9EC2DA025BAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/CfJpEt-QQEOK81q6xab3zQ/zh-cn_image_0000002840744681.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB8F076F3479BC711AA68C63B5A63ED9DB96865EAC14A4EAD8920A653D134F1)
 
 ### 多组件类型场景手动控制选中态
 
@@ -662,7 +662,7 @@ struct Demo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/AlaGAnjPQlSbic9rCPKMiw/zh-cn_image_0000002810363690.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=4923E3DFEDA938983351BEA50F169E14B6270324EF7E62026D50E69F17811684)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/zSCi7x1qQamIL-VmQM_ggw/zh-cn_image_0000002840624689.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=B573F498F1558ADF21743E0BB8EFBB266729A2F959B00E3D9580E1DB8F410E08)
 
 ### Swiper组件翻页场景
 
@@ -864,5 +864,5 @@ struct Demo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/iFFDmSYNRIeHEjLnk8DNFQ/zh-cn_image_0000002838523587.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63C190FA8EFE67CE5E42E8CA24BAB5180978E215594BC69C73455B2CE1C63F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/1ScoICGfR1q7tSVituI6Gw/zh-cn_image_0000002812584836.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8907C2104A6EC23403C227A4F7A862B42222ED4F6E78D9DBA8FBCABE9BAE38E)
 

@@ -15,7 +15,7 @@
 
 以下为一入二出架构图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/KBqohmCaTIyMVx-Qj57xzw/zh-cn_image_0000002810364450.png?HW-CC-KV=V1&HW-CC-Date=20261217T121129Z&HW-CC-Expire=31536000000&HW-CC-Sign=44AB057ED2E5C98B7F8E8F7DA5B866F2D1CEEC505879E8CFB258AD8349116467)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4W9Bdz0TShGC_C58VhEBSg/zh-cn_image_0000002840625451.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD5B17A46799EB32AEDD1DD1FD28978FC3DDB3FD7673A69BB45889A62F52A19)
 
 ### 使用场景
 

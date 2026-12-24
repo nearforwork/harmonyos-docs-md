@@ -4,7 +4,7 @@
 
 当应用需要获取用户收货地址时，可使用Account Kit提供的获取收货地址的能力，引导用户添加或选择已有的收货地址，并最终获取用户的收货地址。以下对Account Kit提供的获取收货地址能力进行介绍，获取收货地址功能还可使用场景化控件[选择收货地址Button](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-button-ship-to)进行实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9M0iIrOGT5aBr-owdZ7Xag/zh-cn_image_0000002810364726.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBFFDD538BEF9BFF0EBAF7AB3CA3B3DC71965E086BBC965D8B4CA5382A8501E1 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/OmyGkkZ5TtaDA8w2lvLoaQ/zh-cn_image_0000002840625727.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=9990BAEB62920B1FE4EB1BABFE0B34F595EC0EDC1744EE3BF750D9C67365D3AC "单击放大")
 
 ## 约束与限制
 
@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UAFiTPoxQiGLD0B_SgTnOg/zh-cn_image_0000002838524623.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA40CC2011111DB30DE25761297901B4A5B9F2B396EB6862334CCB16D875789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZeLpfylbRBm-Pdlysi-8gA/zh-cn_image_0000002812585870.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=95A1F9A3501BF22E56197736968E651FF98FBAC26386ABA97C9F91108F59FDD8)
 
 流程说明：
 

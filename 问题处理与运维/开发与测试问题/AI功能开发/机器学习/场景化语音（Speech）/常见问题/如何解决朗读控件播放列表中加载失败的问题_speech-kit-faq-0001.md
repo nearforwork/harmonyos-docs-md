@@ -2,7 +2,7 @@
 
 **Q：参考[官网](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/speech-textreader-guide)示例，实际运行时，点击朗读控件的播放列表时，会展示"加载失败"字样，如何解决该问题？效果图如下所示：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SIHFQrbqQGiPWdCN69-LTA/zh-cn_image_0000002764471196.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF37FB0FCE37075AC7028CBC3E88F0E80551B3EE7E397FEBA8E79E7C0426F2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SIHFQrbqQGiPWdCN69-LTA/zh-cn_image_0000002764471196.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=61F403B7E5236CADDA22890F97A09D57F5F5212FE4898334CEE147840BB30CCF)
 
 **A**：案例中展示"加载失败"是由于未自定义设置请求更多文章回调函数导致的，需要补充请求更多文章回调函数，并添加空列表项即可。示例代码如下：
 
@@ -121,5 +121,5 @@ struct Index {
 
 修改后效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8ucOUcQnTB2xmOs-p0rRDw/zh-cn_image_0000002793710131.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BF6E18B6E75636C0266F5A7BF14CC9738E255DCDDFFE0DF25C1B07ED134DA7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/8ucOUcQnTB2xmOs-p0rRDw/zh-cn_image_0000002793710131.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A5DA9E95D39333211A5C6BFF1DB073389955EA5BE6B9EE1EFD0325C36A9E26 "点击放大")
 

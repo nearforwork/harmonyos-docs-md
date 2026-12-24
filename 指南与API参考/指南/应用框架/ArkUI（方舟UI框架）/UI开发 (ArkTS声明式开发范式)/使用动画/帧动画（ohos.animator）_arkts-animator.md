@@ -11,9 +11,9 @@
 
 如图所示，帧动画在动画过程中即可实时响应，而属性动画按最终状态响应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/OharK0RPTLCxolkOScJq_g/zh-cn_image_0000002838483683.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A5D9C7CEBB764440C788B498140EEE308FCCA18ECA3B1EB15A4E1E559E72F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/xpvm_foQRKmzxx4zcXpvZw/zh-cn_image_0000002840744745.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=452A536D58B748DC0390984E299CBFE12E33A650BBD3FEF992718FFF573EC313)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/vfVm-lopQviC7V1pMBswmA/zh-cn_image_0000002810363754.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61DF385EFD7D718A83FFA17372FC8AF6CCDD60896221E3FDA7E2DB22A789FB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/VNQz6kw5QM2pFeq-k9myZg/zh-cn_image_0000002840624753.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=55AE6D853146E8746001CE47F8C2B68D33E472A0EDD4E07A09075DCA9EA4EA77)
 
 ## 使用帧动画实现动画效果
 
@@ -241,5 +241,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/Db9U1rzEQ7SmMfqDUYJFWg/zh-cn_image_0000002838523653.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F77C360104983866069A29484CDF74A0754E61987AC44AE90EAA38DDDB01095)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/FdKi2lXmQxGorxLLUYPfoA/zh-cn_image_0000002812584900.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2FC240B08984CF2DD0C8415855BFF5BDFD3E729DCA370FD444143219CB1BDA8)
 

@@ -42,7 +42,7 @@ struct BlurEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CLiY18r-QWeBvecC4jutCw/zh-cn_image_0000002810523736.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=30AF02CFD78A57E95A04F141BD24D112BB4A332A11F71A960818FA5FFB32A9AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/MALyR5lISdm8XOTu8Tbdaw/zh-cn_image_0000002812744888.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DA69032E2253E8BDB462B338E92216189334B139A94C734CD855E77058B4777)
 
 ## 使用blur为组件添加内容模糊
 
@@ -104,7 +104,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/jJ9UbfzeRBapkME9rxD_jA/zh-cn_image_0000002838483669.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBB660F3C28A95E621E82589664C6DE6927425AF330790C4060AC4B55E953FA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/GMW_CCTdTgydr1kz5DIEFQ/zh-cn_image_0000002840744733.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5C1F63F8FE32C291E38DD3A0F941CEF92C350F8BAAB973FED50C242F466BEA8)
 
 ## 使用backgroundBlurStyle为组件添加背景模糊效果
 
@@ -374,7 +374,7 @@ struct BackDropBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/yYMTBfdmQeaZ4g4U6aDYlg/zh-cn_image_0000002810363742.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB4251B9DE1ED23AEF1F55B0E05524A6998DFF51ED8696B9E5E25BED9970387)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/uWrXMR8dTvaPVWv4WBszCQ/zh-cn_image_0000002840624741.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0047C96E64DA27018A889457F2BCB85E71CB96BE318B4BA20A8129BCCDA1F7)
 
 ## 使用foregroundBlurStyle为组件添加内容模糊效果
 
@@ -642,7 +642,7 @@ struct ForegroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/uNgiJl1MRxuECLKuxXQ7zA/zh-cn_image_0000002838523641.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3FFCBC7ABCE2C71B1CB56AC62DB6522C3297C33E23F87F29B8964165C223F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/D1MogefeTbKHnjcfG8nWAQ/zh-cn_image_0000002812584888.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A066A0C8365E52E3753F7860B5D482705007070B5B692EE192049E89797C73D)
 
 ## 使用motionBlur为组件添加运动模糊效果
 
@@ -688,5 +688,5 @@ struct MotionBlurTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/HeLf4QBoRcGkwus9iav0lg/zh-cn_image_0000002810523738.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=545CD93508373A4EBE27CBF7824829BB4593A123A836E063374036C83627CBA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/n00j0PBbQrWg2p0NhxxLQg/zh-cn_image_0000002812744890.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA996783C3C529080CD64F7CBCDAC5E32DF92EED9C18A04F9A65509171331777)
 

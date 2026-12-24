@@ -4,7 +4,7 @@
 
 页面加载时，先出现一个背景为黑色的视频播放组件，等视频预览图加载完成后，切换成和预览图宽高相同的视频播放组件，页面出现闪跳。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/BFXc51iaQ72z67cF5uAcDA/zh-cn_image_0000002629059046.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8BE1A4ADE676E7847600F2EF1EA3724E7FA29D943D92750E422574F3776CF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/BFXc51iaQ72z67cF5uAcDA/zh-cn_image_0000002629059046.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD0F8E9DF1C59D3AA99E0F57D5C1424850F681DF2569BC024695D84D3AF72A79 "点击放大")
 
 ## 背景知识
 

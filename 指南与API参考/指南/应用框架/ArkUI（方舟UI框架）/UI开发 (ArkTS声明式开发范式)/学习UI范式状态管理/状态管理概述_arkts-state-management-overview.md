@@ -4,7 +4,7 @@
 
 **图1** 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Q1_gct5KRySh7x0n1bCK7w/zh-cn_image_0000002838482975.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FBE9A74024BC2769D239E07736AD29CF203F54C28357CC7A399DB3984F3C4E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/qcupfgC3RXaWO3uHydqMAQ/zh-cn_image_0000002840744041.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B633C6D96DBF7DEC23C8437D19887E456826AC729B84A22B0391391DB24E1217)
 
 上面的示例中，用户与应用程序的交互触发了文本状态变更，状态变更引起了UI渲染，UI从"Hello World"变更为"Hello ArkUI"。
 
@@ -12,7 +12,7 @@
 
 自定义组件中的变量，必须使用装饰器装饰，才能成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View（UI）之间的关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UnALDcSeQhKH89QDPc6SCA/zh-cn_image_0000002810523110.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE2A984F50EC7F772952EC66EC50CB6B0447E415F49E68F643F50AA9805F9F2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/B09tNmsGSkis--nPqqPzXQ/zh-cn_image_0000002812744268.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=807E3CE22CD33D428630F8DD0FB228562EE5450BE245515DF47725ACFFA4EDEA)
 
 * View(UI)：UI渲染，指将build方法内的UI描述和@Builder装饰的方法内的UI描述映射到界面。
 
@@ -31,6 +31,8 @@
 2. 对于新开发的应用，建议直接使用V2版本范式来进行开发。
 3. 对于已经使用V1的应用，如果V1的功能和性能已能满足需求，则不必立即切换到V2。
 
+有关V1向V2的迁移可参考[迁移指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-migration)，有关V1与V2的混用可参考[状态管理V1和V2混用场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/v1v2-mixing)。
+
 ## 状态管理（V1）
 
 开发者可以选择使用状态管理V1版本进行应用开发。
@@ -47,7 +49,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 图示如下，具体装饰器的介绍，可详见[管理组件拥有的状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-component-state-management)和[管理应用拥有的状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-application-state-management)。开发者可以利用这些能力来实现数据和UI的联动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/vKE4lYntTbSteU7kLBKa-Q/zh-cn_image_0000002838483045.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=4994131FA66D40E4352DACD8881E124071D59FB4AE57BEA1D97A8F37750BB311)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/DddmxwUrTfi6KHE_nBDU2Q/zh-cn_image_0000002840744111.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F90B9F7137CDB4336E2CA1AC2A862D0123F812A5B6AF099C4C64A02C9D2EF02)
 
 上图中，Components部分的装饰器为组件级别的状态管理，Application部分为应用的状态管理。开发者可以通过[@StorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage#storagelink)/[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstoragelink)实现应用和组件状态的双向同步，通过[@StorageProp](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage#storageprop)/[@LocalStorageProp](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstorageprop)实现应用和组件状态的单向同步。
 
@@ -96,7 +98,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 * 在更改对象中属性以及更改数组中元素的场景下存在冗余更新的问题。
 * 装饰器间配合使用限制多，不易用。组件中没有明确状态变量的输入与输出，不利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/2vFBlQI7TvCHPnBJoXJ1jQ/zh-cn_image_0000002810363118.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF8867151D50B8C384B3072383E1A2C0E428CB99BD4B427EF1CEFAA25AD5ADC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/E2fA_aWuRoqM3LDNNomsrw/zh-cn_image_0000002840624119.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9012F33191627ACFD8BE987A688E58B281FC20932499862FB8F18C535A8E64DE)
 
 状态管理V2增强了数据的观察能力，使数据本身可观察。更改数据时，会触发相应视图的更新。相较于状态管理V1，状态管理V2有如下优点：
 
@@ -108,7 +110,7 @@ ArkUI状态管理V1提供了多种装饰器，通过使用这些装饰器，状�
 
 * 装饰器易用性高、拓展性强，在组件中明确输入与输出，有利于组件化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/6xfSW3S2Q1-5GpOAgLvWhA/zh-cn_image_0000002838523017.png?HW-CC-KV=V1&HW-CC-Date=20261218T083433Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A7775E31B642309B2AC136080DA650F539513E8FC03692822A4E3B59E882806)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Q-JouE2jQ-KThN4w31wu0A/zh-cn_image_0000002812584268.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9E112065CD5DCDDA122F0BC10CC99CAD32C35A0A836651B30CFE475F8C243C)
 
 ### 装饰器总览
 

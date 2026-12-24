@@ -6,7 +6,7 @@
 
 在主模块下的obfuscation-rules.txt文件中配置-disable-obfuscation选项关闭混淆，确认问题是否由混淆引起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Cxq6lyZRTRK4KAQ8lHS_AA/zh-cn_image_0000002765026946.png?HW-CC-KV=V1&HW-CC-Date=20261218T061638Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6598B846BE09EF96048F7F25DB4DF2E3B0354C666598134A1198DCEB2887F3E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Cxq6lyZRTRK4KAQ8lHS_AA/zh-cn_image_0000002765026946.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=83AF8C3B8D1731BB2579F832DD0358A620EAA23EBAFA64CA10E4EC92881D7C2B "点击放大")
 
 如果关闭混淆后，功能恢复正常，可以使用DevEco Studio的混淆助手来辅助配置混淆白名单。
 

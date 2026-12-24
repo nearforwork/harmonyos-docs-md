@@ -10,7 +10,7 @@ Scenario Fusion Kit提供服务号关注组件功能，调用该接口可以在�
 
 * 用户关注服务号失败，则会出现错误提示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nKQt-PubSbaVU7g1pB-1DQ/zh-cn_image_0000002810525138.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=151C9B350C0E79526A666F240BF407AD55C3B4580E8DFD3D725F36A61755D063) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/9O5AuEGdT_CKnYKqS5fJPA/zh-cn_image_0000002838485071.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9788B7ED26DF79125F0366E539C47F6F261D05E0CBC9C9FA38929A9200FECD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1O1-r84MTXe7rF9wr4lmLw/zh-cn_image_0000002812746292.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C58C3877BAE9C43BF181F537A676698B6916932A7F32C780A99CAC3E0E376C3) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/4pE0hlj2Rc2_IRcjB3OTgw/zh-cn_image_0000002840746135.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFBD9DE9485453A9CE05C9B8AE4190760284700C95BBCE35C5966DB1B821AC9)
 
 ## 前提条件
 

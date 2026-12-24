@@ -4,7 +4,7 @@
 
 横竖屏切换时，画布中的内容被清空。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/4T7kzMcQRVCwI4DvpfJioA/zh-cn_image_0000002658792623.png?HW-CC-KV=V1&HW-CC-Date=20261218T030524Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7A6AC692688AA1886ED2CB4FD12DE9D526CB26CA24EEA50C5BE1A8A628AB4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/4T7kzMcQRVCwI4DvpfJioA/zh-cn_image_0000002658792623.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE5C6315274997D440FD62E287A90E7AADF674085C5E2F61C07FDC37FA49C8C5 "点击放大")
 
 ## 背景知识
 

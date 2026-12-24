@@ -17,7 +17,7 @@
 
 广告跳转的流程图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/dH5invL6RLSprZRF3xQsrw/zh-cn_image_0000002838482917.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2DBAE63B1DEE213F8274D0096C421F29C6057D8955C7E082A331E4B99C2E2AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/gm1gmhg_RrC13428jlArtw/zh-cn_image_0000002840743983.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA2A0E69FE2B3DC9C3D10B8CCCAD04BFEA2437D7C8795D0164F3C23CB7A2FCB)
 
 跳转过程基于App Linking能力，分为几种情况：
 

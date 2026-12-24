@@ -4,7 +4,7 @@
 
 在macOS上使用Profiler录制数据时，可能必现trace相关泳道显示"No Data"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/5CkfPO7GR46LxzjS-CQFfw/zh-cn_image_0000002624478814.png?HW-CC-KV=V1&HW-CC-Date=20261218T061637Z&HW-CC-Expire=31536000000&HW-CC-Sign=235C9654FE514D9B6BD8ADA6F5A833FECE0607353A3E6F7CBC7B4CBD95E2C54A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/5CkfPO7GR46LxzjS-CQFfw/zh-cn_image_0000002624478814.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF8F5838F78A3F1F44DABDEA73423584C06D3C453393A5FA25B44D14AD23BD1 "点击放大")
 
 **问题原因**
 

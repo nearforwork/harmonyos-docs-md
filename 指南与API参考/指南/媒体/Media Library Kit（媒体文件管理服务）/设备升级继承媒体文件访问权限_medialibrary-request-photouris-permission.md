@@ -6,13 +6,13 @@
 
 本指南将帮助开发者了解如何在升级后，继承媒体文件的访问权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/sLBMOcIJT_iHS5AT3biy8w/zh-cn_image_0000002810524550.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E2F245A8662BEA7C9CCDA4ECD6F67867470ADCB3AF9C3D4F7915252BB68FBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/RR-vLS_gSniuCZB_Jr819w/zh-cn_image_0000002812745702.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB12AC8437FECDCF1B961D866ADDDCDB7A311EE88023858ACC129C65A33653F)
 
 应用在启动或是进入对应的业务界面之后，从应用数据中获取在HarmonyOS 3.1/4.0版本的应用上已有权限且需要继承权限的媒体文件uri，调用Scenario Fusion Kit的接口[convertFileUris](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/scenario-fusion-fileuriresult#convertfileuris)，获取转换后的HarmonyOS 5.0可访问的uri。再调用Media Library Kit的接口[requestPhotoUrisReadPermission()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoaccesshelper#requestphotourisreadpermission14)，输入需要继承访问权限的媒体文件uri，拉起授权界面。在授权界面，根据应用输入的uri，将显示对应图片/视频缩略图。用户可以勾选对应的图片/视频，并同意授权，此时应用将获取该图片/视频的访问权限。
 
 在用户界面的效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/TC71s-M9SJiHLqRQVfr4Wg/zh-cn_image_0000002838484483.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA673CAD02CA5CCD8FE4287EC13717AEEEE1B505BC9FF7AA3F8FDD0EFDFF5612)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mfszL0q7QyCPQdnQ9kVuBQ/zh-cn_image_0000002840745545.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C4991845E68A57421E8FF243F6FFC83327BD282AD46A61207A9B65EFE38C568)
 
 ## 开发步骤
 
@@ -26,10 +26,10 @@
    import { photoAccessHelper } from '@kit.MediaLibraryKit';
    ```
 
-2. 初始化输入的uri列表。
+2. 获取PhotoAccessHelper实例。
 
    ```ts
-   // 用于初始化时接口类实例
+   // 用于获取PhotoAccessHelper实例
    // 请在组件内获取context，确保this.getUiContext().getHostContext()返回结果为UIAbilityContext
    import { common } from '@kit.AbilityKit';
    let context: Context = this.getUIContext().getHostContext() as common.UIAbilityContext;

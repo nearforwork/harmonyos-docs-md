@@ -4,7 +4,7 @@
 
 在使用自定义相机进行拍照时，预览界面的左侧有黑边，影响使用体验，异常界面如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uLUKG31kQ8SW7bhAUgQ-EQ/zh-cn_image_0000002628552472.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A5E72A90B6AED00AEA4E45C798179B7F2CF6F0906D42163F0C82EDD9B5C8D2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uLUKG31kQ8SW7bhAUgQ-EQ/zh-cn_image_0000002628552472.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=450C2066899B2E847409AA8B5885A617169F1FFC196CC5F89D53DF18A89F6834 "点击放大")
 
 ## 背景知识
 
@@ -305,5 +305,5 @@ struct Index {
 
 修改后的正常界面如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/L2DmfwzyQMaRpko6sXYooQ/zh-cn_image_0000002658911795.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBAC0081AD374CD05CB5ABF6D65A75C7ED0420DDAF63098998639F565C245BC5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/L2DmfwzyQMaRpko6sXYooQ/zh-cn_image_0000002658911795.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D33B3155958F050AF580C7B37480A5CDE87526872B3D78B271EC1EADFD6059F "点击放大")
 

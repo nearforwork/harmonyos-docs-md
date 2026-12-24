@@ -24,7 +24,7 @@ AI推理框架和应用开发者也可以无需调用NNRt构图接口，直接�
 
 **图1** Neural Network Runtime架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/V8moGNPQRQe45o_6k7aCOA/zh-cn_image_0000002810365360.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121123Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4BF7BDA7196A6CF3207D5802009A9DCBD47C22C6A6F45457823ABAC8E520F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/d_MsFjCfSsSe5Xj4Wavtyg/zh-cn_image_0000002840626361.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=BABCA851EFEFB73FECF897336CA6D503574E6FB3785CCD51B9ED7AEF20E2AE29)
 
 ## 亮点特征
 

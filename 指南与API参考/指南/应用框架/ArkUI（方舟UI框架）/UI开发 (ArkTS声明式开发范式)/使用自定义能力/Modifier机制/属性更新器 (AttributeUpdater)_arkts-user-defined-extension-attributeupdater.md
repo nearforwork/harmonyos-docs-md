@@ -74,7 +74,7 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/u4JCgpIhRXCmh91RyQjnHQ/zh-cn_image_0000002838483725.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EA4835EFDC2A996259BF160075574D2F25F4C970281E807ADC8F4C46F52B7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/X8na6Cm3SMGUltQF8JPtMw/zh-cn_image_0000002840744787.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E68347C2E3ACB920BAD9E18F4C9357D817B5D5798FBA89C6C9008BF5027D5DFA)
 
 ## 通过modifier更新组件的构造参数
 
@@ -118,5 +118,5 @@ struct updaterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3ynsLUYrRwGqoZXKR4oW7Q/zh-cn_image_0000002810363798.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A544FD452A569A25E2664BEC6B6EDCA1FEF0694158C5980027661F43C1B18257)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/gg6AINrWQGCFLbd68zhOlg/zh-cn_image_0000002840624795.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B5A0DCC775D0F804A0823077F4E8070E96F8325A8D4C0C14EEF37C81BEF519A)
 

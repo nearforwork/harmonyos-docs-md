@@ -28,7 +28,7 @@ Text() {
 }.textVerticalAlign(TextVerticalAlign.CENTER)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/uDy_GQm4S5OnZMBCkH0QqQ/zh-cn_image_0000002838523437.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCCBEC1CD4BB29BBD6B5BF20B373790DCCB3FEE45F8D8F873CEC752363421F25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/aUDjRvwPTvKBNqtuk-mZTw/zh-cn_image_0000002812584686.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=634178D0454604A3B19984808636B3821161F27CC114E7B0DCBCEC684C0B82BD)
 
 ## 使用属性字符串实现图文混排
 
@@ -216,5 +216,5 @@ struct styled_string_demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6n8DztLaQJKzscpqbwmDng/zh-cn_image_0000002810523534.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=281CAD342149AA3FB30BDF4A799263C2890D3CFD11F2D73D8851BCCD401A110C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PYxz5ZM9QX-XXHJMljoVag/zh-cn_image_0000002812744688.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4A9E44657CDC4147653C9762E0182888E833B7BD5910158F53F8E46E9F221C)
 

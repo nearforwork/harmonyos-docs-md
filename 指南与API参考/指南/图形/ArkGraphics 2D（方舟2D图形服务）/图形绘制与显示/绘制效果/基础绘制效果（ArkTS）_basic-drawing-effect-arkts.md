@@ -123,9 +123,9 @@
 
      |线帽样式|说明|示意图|
      |:---------|:---------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-     |FLAT_CAP|没有线帽样式，线条头尾端点处横切。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/R7vwLh4lQdO3xnN-kObvcQ/zh-cn_image_0000002810524582.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E750F5C501ED795FB5F5FAEE7186B010C5FFC88E34DC2C601DB280304C807A)|
-     |SQUARE_CAP|线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/wtZwT4JuT2alRjkigdjVbw/zh-cn_image_0000002838484515.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A65DAB872B8C7811B067152A631FB21C5FF39E29B3CB22FC0365B888E78F1C0)|
-     |ROUND_CAP|线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/iiwgkGVZTzK4HhG1WERH2A/zh-cn_image_0000002810364588.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFF4E0FC9AFEECBEA080A1ECA0B852369C4EC47D07CB7FE664D714D3E0E1415)|
+     |FLAT_CAP|没有线帽样式，线条头尾端点处横切。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/bEayIDjHTrKLYyktQM-bYA/zh-cn_image_0000002812745734.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A24330319CCCF8BE071AEDC350DABCA54198A3D3CBCA63C0AAC233508C81DDA)|
+     |SQUARE_CAP|线帽的样式为方框，线条的头尾端点处多出一个方框，方框宽度和线段一样宽，高度是线段宽度的一半。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/pdQCslgdQmiM1bNOloBpzg/zh-cn_image_0000002840745577.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=9285E21FB606C38E32BBCEAD6A409625288FD0EE24BB47589FC49E6044B2B2BC)|
+     |ROUND_CAP|线帽的样式为圆弧，线条的头尾端点处多出一个半圆弧，半圆的直径与线段宽度一致。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/IixZGljkQxanP13DY7KbLg/zh-cn_image_0000002840625589.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7951B17E6517FA77CBA1D0D93250C1F500688467DA4B7C113C1E3BC07278912C)|
 
    * 可使用setJoinStyle()接口设置画笔转角样式。
 
@@ -138,9 +138,9 @@
 
      |转角样式|说明|示意图|
      |:---------|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-     |MITER_JOIN|转角类型为尖角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/LANlboAaSWiPov00u3Cfvg/zh-cn_image_0000002838524485.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB891D70F12D5DC3A5576CEA9A27E990C8B2F188144DDD62E6A23996BF104CD)|
-     |ROUND_JOIN|转角类型为圆角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8KjPL0HgRk6UxgFtw6XAsQ/zh-cn_image_0000002810524584.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF785FBD56E3BE34622C4036E52C41B07C951FEEAE9B08DABB6DF5B273086EC)|
-     |BEVEL_JOIN|转角类型为平角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/fIakcnxBRLSyeH8C3mhI2Q/zh-cn_image_0000002838484517.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E9D0F751D642B0C4B69439476C97BC2C19E589AEC5A74C269AA8B0054946AD)|
+     |MITER_JOIN|转角类型为尖角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/oGCPbt2PT5mNyQ191qhM5w/zh-cn_image_0000002812585732.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=798964FBDCB342A0F3C67F9EEFE068D2C055D9BCF1E54AB01D4ED7A24195E659)|
+     |ROUND_JOIN|转角类型为圆角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/w5_AZT8LShGr-rKkmr49Iw/zh-cn_image_0000002812745736.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=568C4150F103C80485AFAD2CDA8B7AA9043FF55B1A06EB7D23EE0654007EC947)|
+     |BEVEL_JOIN|转角类型为平角|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/Obz5e42yTzSQTgJ0DAHDJQ/zh-cn_image_0000002840745579.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5917CEF5DAEC29F4D9A4EAFCEA2C00FD2D24001CA9AA735F3A43A3E7F62398)|
 
 3. 使用attachPen()接口给Canvas画布设置画笔。画布将会使用设置的画笔样式和颜色等绘制图形轮廓。
 

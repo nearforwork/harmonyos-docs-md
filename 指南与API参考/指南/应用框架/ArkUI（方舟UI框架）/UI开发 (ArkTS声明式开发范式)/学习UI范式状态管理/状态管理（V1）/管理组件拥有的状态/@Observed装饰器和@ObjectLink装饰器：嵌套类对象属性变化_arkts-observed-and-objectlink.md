@@ -61,7 +61,7 @@ this.objLink= ...
 
 **图1** 初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/73tQDWsYS3-qGBuC_6B5rg/zh-cn_image_0000002838483071.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B25F087F91414984D7DCA761648197D9C9F3D5CD9D42DBC77E3DB81EA32978E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/8FUIgtLPRq-Kg4MP81df3w/zh-cn_image_0000002840744137.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2183B046DE9EF662A47D67697155CE98E1BD2DBB8085F337540985C19AE905)
 
 ## 观察变化和行为表现
 
@@ -149,7 +149,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/829oRi-NQCuNi43qj48wqA/zh-cn_image_0000002810363144.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DDFFBA7B9C4A9309BD5F86B6995F69F9A96DAE85AB9BBF2DB45B80025B3A8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/L497tuDdSG67HMyVFomv9Q/zh-cn_image_0000002840624145.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CCB9C4B437FEF99F931E60F7FABD324665FA28A01746F2EC3F54AE466CF9A76)
 
 @ObjectLink装饰继承于Map的class时，可以观察到Map整体的赋值，同时可通过调用Map的接口set, clear, delete 更新Map的值。示例请参考[继承Map类](#继承map类)。
 
@@ -322,7 +322,7 @@ struct Parent {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/4ZoO2KZaTYeD7D6GuoE-9w/zh-cn_image_0000002838523043.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=47854CB8999F48707AB78DDFD55F9E6C58B5CEA7884164CEC7AA1BEE0C24C28B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5CBCo5nmTOaZRAKY3DVwyQ/zh-cn_image_0000002812584294.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E930A3E4A2C27E5DD3237241BB9FDC50A3CF97511EDA325AAECC9803D605727)
 
 ## 使用场景
 
@@ -375,7 +375,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/MUC8LojFS6yfEjl4vbsEIA/zh-cn_image_0000002810523138.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=66B16C5AECB893262DCB2D4BAB46CCD9674E94796636655BA4EC75B2974B8CB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9QkAku0yQJaLR4oyRuSFYA/zh-cn_image_0000002812744296.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E250AB6E5F11A3D48E1E443B5717123390D05F9624E5AC7497EA20E1E991AD8)
 
 ### 嵌套对象
 
@@ -444,7 +444,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/H22f8Ee2TSmQqgjlZd9Kyg/zh-cn_image_0000002838483073.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4C884B132C81809CB697C64E1C7B0E3F852E0E3569EB8A056A4659A42CF1CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/ifO1oqU7TAK103ySnjbiCA/zh-cn_image_0000002840744139.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E9F984F26B1A41C543C58FDF33169EAC3FA3B99CC17CFA2EF7B4B9B649288BF)
 
 上述示例中：
 
@@ -552,7 +552,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/PtUjrjkGR_y10bwytij49g/zh-cn_image_0000002810363146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA53C939CE8D5D8C2C21E9412754FE19D8DA87A96BF47D169232CB65353C9208)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/7Gju5h4LSwKcBME2XJRAGA/zh-cn_image_0000002840624147.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91C1395C2143779E7CE383B430889FAA5A5E704DA326B67525087AAA269701C)
 
 * this.arrA[Math.floor(this.arrA.length/2)] = new Info(..) ：该状态变量的改变触发2次更新：
 
@@ -651,7 +651,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9VI1aPZSS2uEOACI9rqXyA/zh-cn_image_0000002838523045.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=780DB3E9B1E4C6B390EEC2434E828981B616D89654963D07734D76E534267221)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/e7DBsFsCQviRQHrFd-VwIA/zh-cn_image_0000002812584296.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBC1C4FB37EB6DFD4323687C4F70E5ECC16D1328E8E97759863D587708A409B)
 
 API version 19及以后，@ObjectLink也可以被[makeV1Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makev1observed19)的返回值初始化。所以开发者如果不想额外声明继承Array的类，也可以使用makeV1Observed来达到同样的效果。
 
@@ -718,7 +718,7 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Gbjxrs5QQBWMN9xzN7PRjw/zh-cn_image_0000002810523140.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A67C03CD1DDACBB36B78B414FBB97C4EFE123967B66640EF7858F90F6A30683)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/IsP0GKP6Q6atV0cfRxY7MA/zh-cn_image_0000002812744298.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=731B653619C30D17439309B2F3C89BE3967B8443A5294661B7688D00019E919F)
 
 ### 继承Map类
 
@@ -814,7 +814,7 @@ struct MapSampleNestedChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/HxrxiovsQb-_eVlptpxgNg/zh-cn_image_0000002838483075.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05CF6A57B58686810E27D39094B06D7AFC61C6E5085F478BB1E1288726FFEC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/yd160RJyRgqcP1qkY4uRuQ/zh-cn_image_0000002840744141.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DE5CD76581F8A3E74821E8DEC315FD0BAC98188BB7A0339454551A316522F2F)
 
 ### 继承Set类
 
@@ -902,7 +902,7 @@ struct SetSampleNestedChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/SEuncn7GS4GnnREM27B1yg/zh-cn_image_0000002810363148.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A6444904070EB9EDA71C937530CC1481CAABE4B70353D2809ADA12081D19B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/zsQqdu7FToOdTOUjjkA_xA/zh-cn_image_0000002840624149.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8404F76CBC53C61CE07AA4916E36AA5AD771741C697C9CEC3F4DDE62E494477)
 
 ### @ObjectLink支持联合类型
 
@@ -996,7 +996,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/sAUWx_LXQk6HrG6CFmAUZA/zh-cn_image_0000002838523047.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4C7AFFF2566719CC7986E929D10E7759905EFC1E3FD330050CA67B9AC4AF12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/x7SNsTJwSFWgD8BCFKlocg/zh-cn_image_0000002812584298.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FE4DD09FBCEDD583E4B7C5750200A38AAB0EBF728BEFD86EECAC8C30E1171A8)
 
 ## 常见问题
 
@@ -1232,7 +1232,7 @@ struct MyView {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/L0m1-p4xR9mFY4Ajth5m6g/zh-cn_image_0000002810523142.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B25F7A9AB7E8B61DC7943408FCA85D2B835AD1F223D3D50412D4BCCA68A535)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/bp7O9imtQC6oJG8qkkWkkA/zh-cn_image_0000002812744300.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBF089D595705BDDA6F53C299807DA92A645EA323426E4E5C87283A3D72C0550)
 
 ### 复杂嵌套对象属性更改失效
 
@@ -1415,7 +1415,7 @@ struct CounterChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/B2oHSK2_TgKYFE900Uy5Eg/zh-cn_image_0000002838483077.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DB1476C1E44C39A8005D24D0FA2DD2309850FBC38D4A412BBE3C618DA9F12A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/8t9eY36AQRe73Nf-mWdl_Q/zh-cn_image_0000002840744143.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE213629AC0E0C9C6D13562D7FE8439FA1C882F068CE47A556CB3E12B89790F)
 
 该方法使得@ObjectLink分别代理了ParentCounter和SubCounter的属性，这样对于这两个类的属性的变化都可以观察到，即都会对UI视图进行刷新。即使删除了上面所说的this.counter[0].incrCounter()，UI也会进行正确的刷新。
 
@@ -1538,7 +1538,7 @@ struct ParentComp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5ZUQvEAeTBCeWJpb7ALXHA/zh-cn_image_0000002810363150.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AD3570EB48E293A1AD13CFCB7BFE431BEC63096D12DEA6180B2BF7E52756811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/xzLaXzeSRUOG3BqyEXIbCA/zh-cn_image_0000002840624151.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=671DBECC733D4119812525A9B722EDA930BBD7C92F9AFFB35018A4346B7E27A9)
 
 ### @Prop与@ObjectLink的差异
 
@@ -1609,11 +1609,11 @@ struct UserChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/19sOj8LJQI6FpnLLgWiK_Q/zh-cn_image_0000002838523049.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9CC9B07D354FF48E10FF5E86B3AA0A0E1CD52365E4E25059290B524FC1AE0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/B-bIcHRlSZOa8iRJ3R0DQg/zh-cn_image_0000002812584300.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C022B2D61A7682E73BAEC9DB470BA9DEE738B9C50EB1BF9EF8072DE03C797C8)
 
 上面的示例关系如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/imRkG_ATQUyRwP1yoTnCxg/zh-cn_image_0000002810523144.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0D438FE0CCADD40217EC9BFDBC486F02A1EE0D9A0B7304C1DC335C0C15EF771)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/PQZvg56YT32b0q_7uI8uWA/zh-cn_image_0000002812744302.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F5CA330537438C335307AB713A7544B06CBBC4493198F3AB6E9CD3F0FD0404)
 
 ### 在@Observed装饰类的构造函数中延时更改成员变量
 
@@ -1711,7 +1711,7 @@ struct DelayedChangeIndex {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/GuNEP58bSZCmnCy1dtXAcQ/zh-cn_image_0000002838483079.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1E486FD600DB5CAB6BF89F32B8E7DF54ED1471FC5CC32DD09ADB5BF136BFEB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/FJ767zFOQJChnoz7CkrYpA/zh-cn_image_0000002840744145.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6BE3D628AAC084E4F7A02F763205435B07465EC702BB569CEA4D95CDA1AAC05)
 
 上文的示例代码将定时器修改移入到组件内，此时界面显示时会先显示"The value of renderClass is: false"。待定时器触发时，renderClass的值改变，触发[@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)回调，此时界面刷新显示"The value of renderClass is: true"，日志输出"The value of renderClass is changed to: true"。
 
@@ -1806,7 +1806,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xVUuJeyLSWykWlT_P2asQQ/zh-cn_image_0000002810363152.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A3BFEA17B8FEF8FD9930ED8B73058034F5A12A75342B8F8C228FE804C480E8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/wc8877NaRFmmaRdxkwkBdw/zh-cn_image_0000002840624153.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=18157533DEA27AA434817F791E3D48159B746D9E700F89FA2614788F4EAA90A0)
 
 @ObjectLink的数据源更新依赖其父组件，当父组件中数据源改变引起父组件刷新时，会重新设置子组件@ObjectLink的数据源。这个过程不是在父组件数据源变化后立刻发生的，而是在父组件实际刷新时才会进行。上述示例中，Parent包含Child，Parent传递箭头函数给Child，在点击时，日志打印顺序是1-2-3-4-5，打印到日志4时，点击事件流程结束，此时仅仅是将子组件Child标记为需要父组件更新的节点，因此日志4打印的this.per.name的值仍为Bob，等到父组件真正更新时，才会更新Child的数据源。
 
@@ -1911,7 +1911,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/2Ws_q3HqQh6TXaZz9o5RvQ/zh-cn_image_0000002838523051.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD92A716A58DCF7A8CFC70EEEB3FDE3185959F56027020BF356E692E1D1D0A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/WiJ39ozSRsyWbDWDIQaNYw/zh-cn_image_0000002812584302.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9E23B06E560C0ABA7DE46C48DF61229757B826AE3CFF8549BB972C80836C18)
 
 ### LazyForEach和@ObjectLink一起使用时，替换数组数据后UI不刷新
 
@@ -2196,5 +2196,5 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/GThu19f0RWGaenuZj82BXQ/zh-cn_image_0000002810523146.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DEBC6CA9DDBAA5EB2786A13EAAA1525C7D0B518CB47457EE1792E15C7075E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/DX8BIfnFS6mcr0noG59ZZQ/zh-cn_image_0000002812744304.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6255BFF3F9213D474F1BE18849D777B9B1033EDD384DC18D84DFFD852658B0)
 

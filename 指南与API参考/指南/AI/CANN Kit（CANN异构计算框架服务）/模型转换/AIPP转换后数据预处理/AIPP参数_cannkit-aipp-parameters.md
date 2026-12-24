@@ -97,22 +97,22 @@ RB/UV通道交换丰富了输入图片的格式，开启RB/UV通道交换后，A
 
 * YUV转BGR
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/OaMIFsazRHOiEemfgkPbSw/zh-cn_image_0000002838485179.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=81535A708E1AB10C6D3EBA7B3B54FAE7BCD4A76BA96749FA115330B8AF217C43)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/_fxu4FZGS428E9XU55lQNQ/zh-cn_image_0000002840746243.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0DB4D66C4E96261FEC167E35A8C3A8021B450F5E4881C2B11F621B8DA07C32)
 * BGR转YUV
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/-nyUEjNJTOyyzbszEHVroQ/zh-cn_image_0000002810365252.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=3958E981C77F2F7572AD9C5855EF33B77F7D6C0F48F1E23F1EA4B5AFDA6D5BB0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/fHn-lZMtTyyaJKFF3-74xw/zh-cn_image_0000002840626253.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD78080AFAA4C00FC109C1DBF8D8E5CB0DBBEA55581F82D7BA33AE9A591EC50)
 
 参考2：BT-601 narrow、JPEG和BT-709 narrow三种类型图片的转换公式。
 
 * BT-601 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/bSrg2fFXQfS5CUS6QRnWBw/zh-cn_image_0000002838525151.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8AA16E3C54A74AB04C931B0A8DAF122D574712DFCB7B4A13A9564817FAC7AD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/4jRbCn7xTsStvyNaRWPDkg/zh-cn_image_0000002812586398.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F461D0DBF990496B87ED49A108C916CE24A0D9B1ABFB1CCBF9E60BA0E662600)
 * JPEG
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/S9zudohtQhuxfm-i4qXYWg/zh-cn_image_0000002810525248.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1BC3EB265A82DAC722C232C02DB2285E0D3FE8D855CB672A8E6F6A18410ACDB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vKYNlXyPSfys-V0V6WE8tA/zh-cn_image_0000002812746404.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0137BD8FE0EC529FF0CDC8379A069F5006EC1207A082FE178CA5610201545FC)
 * BT-709 narrow
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/h6CDnQ0PT3q3fUgAG6OGjQ/zh-cn_image_0000002838485181.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8558D9FB85ACC21451A6A963938CA6C2D0699AACF8F6DE3DFA9704A5332493)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cnEEUtl5QHGm9Ez1aV7v9Q/zh-cn_image_0000002840746245.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB8DB933504CFD47FE78D4A16075873E65965ECA5786B043B81D13AFF270B3E)
 
 使用配置文件生成静态AIPP模型时，需要根据以上的公式配置CSC矩阵以及"input_bias"或者"output_bias"的值。使用IR定义AIPP CSC功能算子，以及使用CANN Kit接口配置CSC参数时，支持传入目标类型，由系统来填充CSC配置参数。
 

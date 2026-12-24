@@ -4,7 +4,7 @@
 
 多网并发是系统提供接口可以建立多个网络通路，应用发起多网请求后，系统依据业务场景决定并发组合和实施相应的并发管控，并对并发做收益度量。使用多网并发功能的原则是应用申请（受限权限）、系统管控、最小化使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/FOP5uUD9Rq-LswUW2gfCSg/zh-cn_image_0000002838484231.png?HW-CC-KV=V1&HW-CC-Date=20261217T121147Z&HW-CC-Expire=31536000000&HW-CC-Sign=65FD519144DFA29388D47EE767C370CE067A6BD0FA10EEC77D61144117DE31D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/WhfYOdimTneM_KaLxY_G7Q/zh-cn_image_0000002840745293.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=4461A656A18997980C232224EEFAE59DAF306BC9950B53C800D88B1EAF00974F)
 
 其中各步骤功能如下：
 

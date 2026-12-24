@@ -12,7 +12,7 @@
 
 使用AVPlayer播放直播流，错误日志信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jL3c6rVMQdSZNHfZhgmung/zh-cn_image_0000002628392786.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C51DEDF30747B8886FFCF2164CBD13C999E3B73F66BBDCD91B3E50E8143B62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jL3c6rVMQdSZNHfZhgmung/zh-cn_image_0000002628392786.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=31BFC8C0B12424F22ED63E0FE7BA2E6339454EB98F65B7AB31A04E44A6B6A324 "点击放大")
 
 根据错误日志信息可以知道，当前媒体流为直播流，直播流不支持循环播放。
 

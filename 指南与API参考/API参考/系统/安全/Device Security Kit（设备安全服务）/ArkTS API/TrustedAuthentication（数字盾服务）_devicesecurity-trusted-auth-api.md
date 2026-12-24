@@ -91,7 +91,8 @@ try {
     image: buffer as ArrayBuffer,
     title: "开通数字盾",
   }
-  const authToken = await trustedAuthentication.enableTrustedAuthentication(challenge, passwordInfo, label);
+  const authInfo: trustedAuthentication.AuthInfo = await trustedAuthentication.enableTrustedAuthentication(challenge, passwordInfo, label);
+  hilog.info(0x0000, TAG, `authID: ${authInfo.authID}`);
 } catch (err) {
   let e: BusinessError = err as BusinessError;
   hilog.error(0x0000, TAG, 'enableTrustedAuthentication failed: %{public}d %{public}s', e.code, e.message);
@@ -831,7 +832,7 @@ try {
  const remainTimes = await trustedAuthentication.getRemainAuthTimes(authID);
 } catch (err) {
   let e: BusinessError = err as BusinessError;
-  hilog.error(0x0000, TAG, 'getRemainAuthTimesfailed: %{public}d %{public}s', e.code, e.message);
+  hilog.error(0x0000, TAG, 'getRemainAuthTimes failed: %{public}d %{public}s', e.code, e.message);
 }
 ```
 
@@ -889,7 +890,8 @@ const TAG = 'TrustedAuthenticationJsTest';
 
 try {
  const authID: bigint = 1687413472599354502n;
- const remainTimes = await trustedAuthentication.disableTrustedBioAuthentication(authID, trustedAuthentication.AuthType.AUTH_TYPE_FACE);
+ await trustedAuthentication.disableTrustedBioAuthentication(authID, trustedAuthentication.AuthType.AUTH_TYPE_FACE);
+ hilog.info(0x0000, TAG, 'unbind biometric authentication success');
 } catch (err) {
   let e: BusinessError = err as BusinessError;
   hilog.error(0x0000, TAG, 'disableTrustedBioAuthentication: %{public}d %{public}s', e.code, e.message);

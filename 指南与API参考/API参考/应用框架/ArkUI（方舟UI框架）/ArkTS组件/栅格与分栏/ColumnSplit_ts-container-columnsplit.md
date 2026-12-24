@@ -141,7 +141,7 @@ struct ColumnSplitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Pj7-bJNlSJCALrPvr9imhQ/zh-cn_image_0000002838525591.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6644FE6A375CCF77596DB1BF319B8D7BFCAF376AD315A5504AC32FA115B76A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/FvtF21TBT6qG7P1QfZgWWA/zh-cn_image_0000002812586842.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=9557F518D32DA8E75E861C3A8C0F1DDF93789D983FC1B3A0339B12652C216CAC)
 
 ### 示例2（设置带有间隔的ColumnSplit组件）
 
@@ -173,5 +173,5 @@ struct ColumnSplitDividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/5GRGAIAQSt21w6f5rzF4ow/zh-cn_image_0000002810525688.png?HW-CC-KV=V1&HW-CC-Date=20261217T121221Z&HW-CC-Expire=31536000000&HW-CC-Sign=C86004E7057F7078925CC0B96300BB8AAB94D47143E992D5EE253E25FD457DE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/rg46ZsyAQsSiaitzq9UoPw/zh-cn_image_0000002812746848.png?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=72A116EB23B2C6C668029A5FC358E2DD880E6FA07806B9FD99F3280F34C5D186)
 

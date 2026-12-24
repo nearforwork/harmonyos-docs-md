@@ -8,7 +8,7 @@
 
 使用AttributeModifier对组件进行[动态属性设置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier)，设置某些属性后出现[JS Crash](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jscrash-guidelines)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/lE0GUZfcTdOGQzCJ7k1SgA/zh-cn_image_0000002838483873.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F78DF3E8AD1776DD7B12949775331F180BDD3A03E594AC7A4E3DBA0CF4D5E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/NSOEBMPJQ76EIlxUaJTlvQ/zh-cn_image_0000002840744935.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=10E70084E822C00A55AAED8695F06C2C0F95D865FAF28F85E4998882E9FDE115)
 
 **解决措施**
 
@@ -47,5 +47,5 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OIJcQUYRQSef3inlou_8mw/zh-cn_image_0000002810363946.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E077F7E547C06213E7ADEE601EC011B4C5E09006EA0A7839BB03215BB7B1DEDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/G0B7M9RzRpGEdM2nMIxI6A/zh-cn_image_0000002840624943.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=991D3B9E00DFD4234B0A6BC6D626189B99AB16AE853709FA08680F53678B3C5D)
 

@@ -124,7 +124,7 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/RKlAcpZOTJqk__vjkNgr9g/zh-cn_image_0000002810364730.png?HW-CC-KV=V1&HW-CC-Date=20261217T121131Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D1F791869466329C9F8F3D5B56B4DE6F5A58E269894E6FCE665EE57ADB3426 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ZQgJEapkSRO1k7LeUeYs_Q/zh-cn_image_0000002840625731.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F58DE87C1597D637A069AD0DF7E0886D6375B2B0E38193407CCC138D99C1B0 "单击放大")
 
 当应用开启未成年人模式后，建议应用主页样式参考以上UX设计，保障用户体验的一致性。
 

@@ -284,5 +284,5 @@ struct TestSnackBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/sJyz0AVJRPWsxYgkHapcAw/zh-cn_image_0000002810366670.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121215Z&HW-CC-Expire=31536000000&HW-CC-Sign=874D960849630E720778E6CA9139F04B47C7B82B8241B27D10E9225AFAAFF322)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Aq1TkQ67QVmSEEvEjcyN5g/zh-cn_image_0000002840627687.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083153Z&HW-CC-Expire=31536000000&HW-CC-Sign=D34923DAE7503E45AD55ED71EAF6DEC32802EBE09490316598FAAACA08F8F53E)
 

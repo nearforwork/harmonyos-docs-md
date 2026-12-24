@@ -23,7 +23,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
 
 在图形学中，像素由RGBA（红色、绿色、蓝色以及透明度）四个通道组成。颜色转换矩阵的定义公式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PEm8opS7RAWQlOteLUEJGA/zh-cn_image_0000002810363574.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A995D6B8BF4627B27B7127504004EF344A39852016931887AB7E6B2DD82D17E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/l7THR8UATR-B-IDM7vEPWQ/zh-cn_image_0000002840624573.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B6230DE0464B20879965A80937971C9E1EF2C15FB3BCA7082964BAA1C8B2A2)
 
 其中：
 
@@ -38,10 +38,10 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
 
 |行 （Row）|决定输出的通道|计算公式|
 |:--------|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**Row 0**|**红色（Red'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/_RJozN-2SvmuXIlmKVhlfA/zh-cn_image_0000002838523473.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=57D21A9CD827852EC123574D852DBC462D7A74EB361B070B0F541F9EE74B23AF)|
-|**Row 1**|**绿色（Green'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Nmdjb7iYQXmYynaSQvLRdg/zh-cn_image_0000002810523570.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF38295137EE0430256BD28D9C29706E488C79BA9DB27E6795F86EA2ED59F64F)|
-|**Row 2**|**蓝色（Blue'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/VLAgiVDvS5aj_eOrsg6TVA/zh-cn_image_0000002838483503.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EDDCF67E380C87DF05CA2CD46904D4D15A1CA098211905CF460A44877667EEA)|
-|**Row 3**|**透明度（Alpha'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/AclE-QsqT7C3YqGCAqNtYw/zh-cn_image_0000002810363576.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2E98DB15818C93055CA0CAEFDF57A0FBEAAE456CE84C4A32152C91E89A05E9)|
+|**Row 0**|**红色（Red'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/zXiLZbXdQ5qDAn9aIQcaqA/zh-cn_image_0000002812584722.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=8724FA03F6C1D6A6534AB3A6C8F246CE9DB4C1DE375BF433344C414557F20B67)|
+|**Row 1**|**绿色（Green'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/XoHz0nYPRzqajP2jfiU0ZA/zh-cn_image_0000002812744724.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C6914FC8564FFB6AAA9C3FE92D4E814A14F13ED630B6DA03342C4F4795C0CD)|
+|**Row 2**|**蓝色（Blue'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/IPZ34mL5TCeVAjBYXTe4lA/zh-cn_image_0000002840744569.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4538BDC18093F80D0150A459FB3DE11E6E8317273D0A7F5647A1384F1A577996)|
+|**Row 3**|**透明度（Alpha'）**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Hdmfv6i-TUau6YTG5LB5fg/zh-cn_image_0000002840624575.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=619CCF331F7493116DE29C7E8BBA79674396B4EF07D8E64CE8628622BBFDDEF7)|
 
 * **对角元素（m~00~，m~11~，m~22~，m~33~）** ：控制对应通道的缩放。例如，m~00~ = 1表示保留原始红色值；m~00~ = 2表示红色加倍。
 
@@ -53,7 +53,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
   |滤镜效果|移除红色通道 (m~00~ = 0)|减弱红色通道 (m~00~ = 0.5)|保持原色 (m~00~ = 1)|增强红色通道 (m~00~ = 2)|
   |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   |**矩阵值**|[ 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|[ 0.5, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|[ 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|[ 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|
-  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/BzPzWr3iS0yKDoHq5tExXA/zh-cn_image_0000002838523475.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0A4478B7ED60A4100D37A1576D121E12CEF6C1695CA76DF79B9F8C163E1321)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/B6FHEQk0QBCx3z7dPjYNQA/zh-cn_image_0000002810523572.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=053FF916E1E2866937C6A4DC43F8F8373B4D13D61B6A1170D69CB0019B9C8CFC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/lgQR7aJgTduQMJeaaE_b_w/zh-cn_image_0000002838483505.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01A813D4293BF5418DCA782B7A86642CD8F6DC79812AF42EA043858734AACA5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/pnuMVbH2RJ6lQxvJIWhzEg/zh-cn_image_0000002810363578.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9D0387B7782C0999AF5A152847FE0007324F06321B2E47DE6D80FEB94A9A1D)|
+  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/rQLeEt7QSPWxhXroPez0Sg/zh-cn_image_0000002812584724.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=97320B6B776F96B78FCAA9DDE407D61F3BB1CEBE1F8E1425BB49E09E05FF244A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/hmQReSMLRC6sTp9xs5zUYQ/zh-cn_image_0000002812744726.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=181465E8E04B78974C594FBDD1632B503689FCE391D10FC03E38285375A6E301)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/cwSC8yOlSmq4zFr5hwUlfg/zh-cn_image_0000002840744571.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A37FF7F59845E92D8A8EC5B8678E1247DF70E766EA0930A2FFBCB7124110C129)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/IBumNxPNQBSwrnyCM3nuBA/zh-cn_image_0000002840624577.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FCD6EC3CABB833274B109C8CC028A86A243E208E0BB91DEFF12CB4392081DC)|
 
 * **非对角线元素** ：控制**通道混合** ，用于实现色相偏移、去色等效果。例如，在红色行（Row 0）设置 m~01~（绿色列）的值，表示"将源像素的绿色分量添加到输出的红色通道中"，这是实现灰度滤镜的基础。
 
@@ -63,7 +63,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
   |滤镜效果|原图|黑白胶片（利用人眼对绿色的敏感度（BT.709标准），将 RGB 混合，消除色相，只保留亮度）|红蓝反转（红色的东西变蓝，蓝色的东西变红）|
   |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   |**矩阵值**|[ 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|// Classic grayscale blending coefficients [ 0.213, 0.715, 0.072, 0, 0, // R' blends r, g, b 0.213, 0.715, 0.072, 0, 0, // G' blends r, g, b 0.213, 0.715, 0.072, 0, 0, // B' blends r, g, b 0, 0, 0, 1, 0 // A' (alpha channel) remains unchanged ];|// R row reads B value, B row reads R value [ // R' = B (R channel takes the value of the blue channel entirely) 0, 0, 1, 0, 0, // G' = G (Green channel remains unchanged) 0, 1, 0, 0, 0, // B' = R (B channel takes the value of the red channel entirely) 1, 0, 0, 0, 0, // A' = A (Alpha channel remains unchanged) 0, 0, 0, 1, 0 ];|
-  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/122jg9lbQ9WL3dORr14Q4Q/zh-cn_image_0000002838523477.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C7866664F2B23349A71074FE8659B9D684586BF2D6EB20AEF00889FF2F24AB8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/SV4AGGDQQxSPCulOKVmc5g/zh-cn_image_0000002810523574.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAAE661DE4CFF9C6F5656920006E5E1A2A38C23CB4CF1FCC4B8152009276E20)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/yTgpsU3-RxO6Rlv34TpD0Q/zh-cn_image_0000002838483507.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC8932C31000767869C8A2425CCFA8401368FBD0FE7B68B977FE61DEE0DAC1D)|
+  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/x1SwFIwQQsC_FaOQFvMREA/zh-cn_image_0000002812584726.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=098FCD17E54770819BE268C5A9C7B9AA632162933F5B72856F3A1B779E6EEEB5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/at0FaPELRquvMNtoVkwShA/zh-cn_image_0000002812744728.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADC20A541094B4EC0A0C35921B400CCC0327CD472AD6084EE259F5ABE42525F6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/sXaUiEZiRnahWdH5lVVuzg/zh-cn_image_0000002840744573.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E290CFEFA3715EBE5A1BE7BCE158EE12A9AAE4F9862501C3D4FCA117E402B15E)|
 
 * **第5列（m~x4~，0≤x≤3）**：控制色彩偏移，用于整体提亮、压暗、色调偏移等。在HarmonyOS中，该值已归一化，范围为[0,1]，例如反色滤镜示例中的值1表示255/255（完全偏移）。
 
@@ -72,7 +72,7 @@ ArkUI框架在[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
   |滤镜效果|原图|通过对所有通道添加固定值（如0.1），以增强图像亮度，产生泛白或雾化的效果|通过增强红色通道并适度提升绿色通道，模拟暖黄色滤镜效果，同时保留原始图像结构|
   |:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
   |**矩阵值**|[ 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0 ];|// Add 0.1 to each RGB channel (approximately 25.5 brightness value) [ 1, 0, 0, 0, 0.1, // R' = R + 25.5 0, 1, 0, 0, 0.1, // G' = G + 25.5 0, 0, 1, 0, 0.1, // B' = B + 25.5 0, 0, 0, 1, 0 ];|// R increased by 0.2, G increased by 0.1, B unchanged [ 1, 0, 0, 0, 0.2, // Enhances red channel for warmer tone 0, 1, 0, 0, 0.1, // Subtle green enhancement creates orange-yellow balance 0, 0, 1, 0, 0, // Blue channel preserved as-is 0, 0, 0, 1, 0 ];|
-  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/wjzBoYAUS5W1x_KEeAudcw/zh-cn_image_0000002810363580.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED68EC0F23C0B6087D1D0FAB4F68E3B39879465E679C0397363C65A72ED45F2F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ON3BgXmCR96EkoQ1CCz81A/zh-cn_image_0000002838523479.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B07F85B018D6CB30AB89C70AE57F56F6FB2AC200BEB06C4CABBDEDF1C917E0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/b7vVB1URSsC9CAZQoWicfg/zh-cn_image_0000002810523576.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=78204F32FD7B48CD269BD29E9E8D6BD03D4F66C004569936C75639B332D42421)|
+  |**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/EmKCSXG6R7-XxBEj-ndFEA/zh-cn_image_0000002840624579.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A06A4CDDDE8846B7F897152303F0FEEE920038280E59996DCFE58A613EB5BE35)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/9-JY8NMjR1GW6zT-k4LMxw/zh-cn_image_0000002812584728.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C56DA213FD88153AEE6D610FA5E3031B90C6F3D284ECC616A633837F833C9EDE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/wU0g457vQemLwRc6cXiJ5g/zh-cn_image_0000002812744730.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BA3C308637BDE6C3E57017825269C18A9D3A005ECDE0869C659A7238856CFA)|
 
 ### 颜色滤波器
 
@@ -125,7 +125,7 @@ export const ORIGINAL_MATRIX: number[] = [
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-EbsDIrvRQ-fNQf9WOxQ3w/zh-cn_image_0000002838483509.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=9290B59C323569C073FF2EDC3AF76B740FBFA689AE9F993E11A1645EB90B2366)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/h_eLvIIgTka3cDJG6XElPw/zh-cn_image_0000002840744575.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=83B40B34F5FD5049854E85C652C765E999638AC0E06533B59CDC0B8CC45CCEDD)
 
 ### 实现复古灰度滤镜功能
 
@@ -144,7 +144,7 @@ const RETRO_COLOR_MATRIX: number[] = [
 
 * RGB三通道使用相同的权重系数（0.213, 0.715, 0.072），这是标准的灰度转换系数，源自ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/M_YIS70lQbq8YqCtDKY7WQ/zh-cn_image_0000002810363582.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C3D79F97200B6753E5BD9C910B144B3879F9651645C01B0F7A8061A6F386E30)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/u0Ar5a5aRvW3Pu8LfTreQA/zh-cn_image_0000002840624581.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BC0025F0FE9935789E0DB54D779F7852828D92DF0DC2CE056D03E66031282C0)
 
   灰度图的特点是每个像素的R、G、B值相等，因此通过转换矩阵使R' = G' = B'时，图片颜色将失去色相，仅保留亮度。基于此原理，使用上述灰度值转换公式，将R'、G'、B'均设置为L即可实现复古灰度滤镜效果。
 * 每个通道都基于相同的亮度值，产生单色调的灰度效果。
@@ -169,11 +169,11 @@ const RETRO_COLOR_MATRIX: number[] = [
 >
 > 转换后的像素颜色分量（取整后）为：rgba(237, 237, 237, 255)
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/wQQAdBQDSlqqVNTd5sTAvQ/zh-cn_image_0000002838523481.jpg?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A77987B4E5D5527CF801A4363254A98A53F53144461D6A8E8199BF47806475)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/-ApE5bKiQAqqbJtSxqFPKA/zh-cn_image_0000002812584730.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F063BAD6FB1642FDAC95DDBA759C205A6355A26085EC2F5FE711F0F3D761A0)
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/JVlV7EhsRxWty4lR3IU-3A/zh-cn_image_0000002810523578.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=9802AF0FAACE799B04B306C5388232F48D05FD69355E01643B14886907A478F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/g333vKkqRUKi9vD1wnzpqw/zh-cn_image_0000002812744732.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FEE350EE9A4F6874694C7445CA5C9066CFACC86F7C9C51EF5E7D0C7E210374A)
 
 ### 实现反色滤镜功能
 
@@ -196,7 +196,7 @@ const REVERSE_COLOR_MATRIX: number[] = [
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QzlcPanmRCegY1FLOQ29sQ/zh-cn_image_0000002838483511.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C6EFB9EF2CF9B98812B13CEC5E1DADC30F8AD2D0482EB965D2A9068A6D34EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/e7HgXaRESSmT4D6Jo_hEwQ/zh-cn_image_0000002840744577.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=359DC5448D9B8B1B9B7DE5D94728753ED07D94CA940327BDE9CF840BF2DB598A)
 
 ### 实现饱和度增强滤镜功能
 
@@ -223,21 +223,21 @@ const ENHANCE_COLOR_MATRIX: number[] = [
 >
 > * **核心算法**：基于线性插值原理，在"灰度图像"与"原图"之间进行加权混合。公式为：
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wOccptJnQySKOC8j3_h3lg/zh-cn_image_0000002810363584.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0762DCE2590D38A20AAE70646536E450AE042A9489CF6CB75852D875AEC273)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/vunSystiQxelZvD0vA6TmQ/zh-cn_image_0000002840624583.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FFCE58D4A27B16716A3FABA79A3D8B250DEB98384E340A092B63B1477A26D93)
 >
 >   其中，S表示饱和度系数，本例中S ≈ 1.8，即提升饱和度约80%；Gray表示像素的亮度值，基于ITU-R BT.709国际标准（高清视频色彩空间标准）中的亮度计算公式，具体公式见上文[实现复古灰度滤镜功能](#实现复古灰度滤镜功能)中的原理解析。
 > * **系数推导** ：以红色通道的主对角线元素（1.63）为例：
 >   * 公式展开：
 >
->     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kpOUPPxlSqCXphdL-fWMQg/zh-cn_image_0000002838523483.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E205B04CDF185DEB8BC249B2C63D886C7C45B08F9565D28705FEAD2FD3181B8)
+>     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/S94PEX5HRA6vLi5utrNxTQ/zh-cn_image_0000002812584732.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=10D89DB72A2D0414310D4C8204AA003C0337F324BA0C4870B29A10705D9038AD)
 >   * 合并系数：
 >
->     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hPQu3fm6RLCxLbaFIRUvDg/zh-cn_image_0000002810523580.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=907831B0F2EBDF3453D4BBC3E556C5E7A095798A441F0B0E5CA6CF588660878E)
+>     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/zTmkv5LAQh26H_ub7O0UQg/zh-cn_image_0000002812744734.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CC6CFDD66C28E05515E31CA06F29C617CAECF24B30C794508E7B7108B46CCD)
 > * **效果**：通过公式计算出的矩阵，既保留了图像的亮度信息，又显著增强了RGB通道的差异，从而实现色彩鲜艳通透的效果。
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/EhfDm5sITaanpKK75HC-IQ/zh-cn_image_0000002838483513.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4EFB56132E571AFBAE8F7AC052068BC26DFCD32F9BDA2278F41F1F708B1D7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/0-gEfLxfT16LoP2oyW-8PA/zh-cn_image_0000002840744579.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=431D886E1264976D3929E5F152AEE08539AE32BC41691E3312BBA57CF25E60B3)
 
 ### 实现美白滤镜功能
 
@@ -264,7 +264,7 @@ const WHITENING_COLOR_FILTER =
 
 **效果图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/noXOdb7sR9e8GFtPQnP1QA/zh-cn_image_0000002810363586.png?HW-CC-KV=V1&HW-CC-Date=20261218T083439Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5E3870A49BDEDC1E9EB2251639800D14D24509B47EF96948CA8B4C3EAE6FA3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/aOkcA44BTjO5zR3hCSqi3A/zh-cn_image_0000002840624585.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7DEE02D45E601CEC91F7AE60ECFB9680597F6864275329EFE94C2387ADB7395)
 
 ## 开发步骤
 

@@ -14,7 +14,7 @@
 
 |锁屏|来电横幅|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/W50FMgMcThGeb19SWV_0TQ/zh-cn_image_0000002810525116.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=8700D921D9B080FD5F42238712C0EB860A1CC4FE24C6604B3CC60F5FAA7CB7A9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Rm9kGUG3TNmLnN0Xlkhxhg/zh-cn_image_0000002838485049.png?HW-CC-KV=V1&HW-CC-Date=20261217T121133Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B4386F960FF7DDDE21CD99AE55910848BB6CB6AE2D6AFDA2CA3D2C50737C1D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/wUAP7jzuRTuTFUywyS1yZw/zh-cn_image_0000002812746270.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F43B41E23E2285019697D9F1A15C347D20AB5E002719E85D027A5D9D726FF7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/2qevAvHgSNaMWUsExC_GEA/zh-cn_image_0000002840746113.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=977E5E93CE585FEBDEB9EE687B021E8C4D0395AB2D18F3DE66E0179E3FD8504F)|
 
 > 说明
 >

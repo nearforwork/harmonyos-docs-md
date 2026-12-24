@@ -54,17 +54,14 @@
        return;
      }
      console.info('Succeeded in moving the window.');
-     if (!floatWindowClass) {
-       console.error('float_windowClass is null');
+   });
+
+   floatWindowClass.resize(600, 900, (err) => {
+     if (err?.code) {
+       console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
        return;
      }
-     floatWindowClass.resize(600, 900, (err) => {
-       if (err?.code) {
-         console.error(`Failed to change the window size. Cause code: ${err.code}, message: ${err.message}`);
-         return;
-       }
-       console.info('Succeeded in changing the window size.');
-     });
+     console.info('Succeeded in changing the window size.');
    });
    ```
 

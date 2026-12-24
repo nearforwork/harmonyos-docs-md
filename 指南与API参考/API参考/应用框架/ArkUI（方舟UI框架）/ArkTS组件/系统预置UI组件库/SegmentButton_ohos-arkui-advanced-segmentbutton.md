@@ -826,7 +826,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/HRBONLa7Q1u3qil-6XkWGg/zh-cn_image_0000002838486183.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E6EF2EF28A3935B30927A850B88D4A1D9DEB3263CA5013E45143A700E6C07C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/WfpJnDEtTRuDgx-HYx94pw/zh-cn_image_0000002840747261.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6746B1095A8549E299608DAA8A202D0CF5E4C55B0CE4E17A8D263ACAFA28C4)
 
 ### 示例2（设置分段按钮样式）
 
@@ -936,7 +936,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/yRhCFKUTTX--lKf4stlPtQ/zh-cn_image_0000002810366256.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=79EB3BF47CE2202F3D912DFB203D4191C3A6BE456032DA5E6431B13E87287DBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/C040J612Rqy71bvj67sDRw/zh-cn_image_0000002840627273.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB973951C1CAD01E3169267C1AA4C11332A2E74F43ACC5E0C69FD1FE5E1BAC4E)
 
 ### 示例3（分段按钮数组处理）
 
@@ -1015,7 +1015,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eEHercKVRhyiVYs-7j6fIQ/zh-cn_image_0000002838526155.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA97E96FB7D99F94072AB12B0F611FEDCF7FD547E4651C15D561EAC79BFFB2CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/yGqM_FhRQou_vLaUnIAPUw/zh-cn_image_0000002812587416.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=D10C63930D5F96F1CF92BCF1718E7DD44E2ADEE9A2906FDE23A443A236C48979)
 
 ### 示例4（设置镜像效果）
 
@@ -1127,7 +1127,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IUHjbovHQyayzQ8KRBFL-w/zh-cn_image_0000002810526252.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=84987FCE8401DC350A0FBCD1D718568C9F1C60E0BB99C48C6EF8DBA842CF163E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uHlFJFzFRP6rhgSXmDRfxg/zh-cn_image_0000002812747420.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8C37C6F8D7D186C3AC206242016D6782C97AA88A04AA5EBCB5EE5334F3BCAA)
 
 ### 示例5（设置无障碍朗读）
 
@@ -1276,7 +1276,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/gSYjLzRhTAqr_ZqRgKHQgQ/zh-cn_image_0000002838486185.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=84510F38EBE443BC0307A9BB7E062AF5673F19ADAFB73BF9564748018EB4BA25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Mkansu2xTve3wCgdqVWKAg/zh-cn_image_0000002840747263.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2C9B482F8C791F6F9CBC7AF73B07417948926C245F77F194614FCA57B93C90)
 
 ### 示例6（设置自定义圆角）
 
@@ -1323,7 +1323,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dQ8skv0nRK6fU5cXoQHzSw/zh-cn_image_0000002810366258.png?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B1C411D96E22C372988716FEF5B7D3287382CA812956A63E4DE8EA2C70122F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/BLewoPnzRMqZBc9Tz5GPAQ/zh-cn_image_0000002840627275.png?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFB2A8C0798A79F3FA16C10ABE5D5C7D884796AD3E8643C0D590A66C59B25EB6)
 
 ### 示例7（开启SegmentButton的属性动画）
 
@@ -1401,7 +1401,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ughAwWibSyWKFwIWCqS83w/zh-cn_image_0000002838526157.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=F217A1341756D3E8D20F6180CD96BAE09C42B0E4CCF13264DC97DC920B440212)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3F4pE4v8R8eOIDLAghYE0g/zh-cn_image_0000002812587418.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=0734D3D241448299C5052E1AAF63460D7B0476B88B1E2EC213650515A6ECAF3D)
 
 ### 示例8（设置背景板材质）
 
@@ -1475,7 +1475,7 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/XnOLr-lYSjmp3TAfZJr6EQ/zh-cn_image_0000002810526254.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB63191202839C5FF6CD887D057C0654A0304B22C61BE01B9A37B262741D1152)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Vt7mJhjkSxGlbvGfJsBQyQ/zh-cn_image_0000002812747422.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=B771AAEDD72641606BFCAFE943D26243EE56612D702FFB9B010633A438D6E9EC)
 
 ### 示例9（监听SegmentButtonOptions内属性的变化）
 
@@ -1541,5 +1541,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/w0-71mibSYis3eoG2Ku-Fw/zh-cn_image_0000002838486187.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121229Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BEEF8F09B32E9E5E09ABF5E1AB3A0B43D945017F222C5F10F430C10CD8FA550)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/PhfXmOewRk6MDcAgq_vcSg/zh-cn_image_0000002840747265.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083213Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52357BCE78FD831ECFF7737FADDA1035D3CA25C1072E0A7273F951A47C5B66B)
 

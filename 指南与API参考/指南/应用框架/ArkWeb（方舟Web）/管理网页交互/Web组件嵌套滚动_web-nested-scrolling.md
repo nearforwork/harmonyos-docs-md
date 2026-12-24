@@ -95,7 +95,7 @@ struct NestedScroll {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/U91IMtDmQzac5LxbCzn6_w/zh-cn_image_0000002838483927.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=20648A4E0A28177A300CB0CAB69B4089B494070DDB71039540787138BF210567)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/RBDo3rg4RHiz15-cBfxDZg/zh-cn_image_0000002840744989.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA39D5D556BF29A8F6622CE3B3C6D4B60F1E9794B0F553374A27104E881533C)
 
 ## 使用nestedScroll常见问题
 
@@ -332,7 +332,7 @@ struct Index {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/pvJnU9kvTvuchknOVigUFg/zh-cn_image_0000002810364000.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=03591E0E789735B91A48D51AE4486D859DFABA7784A6B32ABF85FF4EEA8D1E69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/nAh-oGRHTpePZn8X0vxtyg/zh-cn_image_0000002840624997.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F5D179236DD377EBA5BFF1AAA7EE163CCEACF0707E5C02AFFD662568D28573)
 
 ## 示例代码
 

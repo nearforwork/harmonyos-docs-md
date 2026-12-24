@@ -19,7 +19,7 @@
 
 您的应用可以通过调用Universal Keystore Kit相关接口，并在您的服务器上完成对应的校验，以验证应用请求的真实性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gZSEa-1bQIexq0S09UkelQ/zh-cn_image_0000002838484195.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=611ED50249D0537EB52DFBD746D9ECD3E0F5F58EA90EBF3A652DB0D9AA5C9CB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zXNcdzleSeudUQ4WakCFJQ/zh-cn_image_0000002840745257.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=9041AB1438739CB17D7EEAD94D09C6130BC9E413356654AB181C9767210DB44D)
 
 本文介绍如何在您的应用和应用服务器上验证应用请求真实性，使用过程为：
 

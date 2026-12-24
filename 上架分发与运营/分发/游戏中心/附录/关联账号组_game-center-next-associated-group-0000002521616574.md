@@ -19,7 +19,7 @@
 
    具体操作请参见[创建账号组](https://developer.huawei.com/consumer/cn/doc/app/hdc-account-group-guide-0000002723019802)。其中：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hJntBfWORq6TKNCuamOCWw/zh-cn_image_0000002793360453.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=F877A67E3B9F7FD4F41D21C6CD91BE76E9F1261503704ED2E08441156A242F26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/iqLpwooWQFqWM2s9pqjRuw/zh-cn_image_0000002793360453.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B56F65B4DA10F42C7BC3C2FAFC022599A1DF3C20720567F6EE342E9535A168)
 
    |参数|说明|
    |:--------|:---------------------------------------------------------------------------------|
@@ -45,7 +45,7 @@
 
    具体操作请参见[创建账号组](https://developer.huawei.com/consumer/cn/doc/app/hdc-account-group-guide-0000002723019802)。其中：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/MijdNHKRQgmIxWyXw0-Iqg/zh-cn_image_0000002764121842.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=05C3F581CF52DE66D3FA93F90ED3A4C0BE4F1A2D9254814D8E33E2E71C13D2B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/6sHCZZyuRRqOsyMTBAbduA/zh-cn_image_0000002764121842.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4A4A3F85D3290671A168A73FE1408E41320915A291AFBA66B5546B207F35DD8)
 
    |参数|说明|
    |:--------|:---------------------------------------------------------------------------------|
@@ -77,11 +77,11 @@
 
 1. 使用管理员账号登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"开发者管理"，在左侧导航栏选择"用户与访问 > 关联主体"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/tj2cj7suRqOv7UXq5MGyIg/zh-cn_image_0000002794525717.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=753646FBEC0AB31B29684C19C54E2A2331232F643CA2E4878651E5A8AF77685A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/64QyaZL8RoGlQcyMRikL9g/zh-cn_image_0000002794525717.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3663B148C7F83FE2FA94B269F0EC862400B4E992747F361960D4BB52DF92084)
 2. 在"关联主体"页面选择"**游戏激励** "页签，查看账号组信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/EUZ5P8ZYT1-siyKY-7BoNA/zh-cn_image_0000002765019020.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5D031134C539BDFA07CD40B5BBDAC38BAA8ED0EA8F610B537DD753AA6339D4)
-3. 在"关联主体账号组成员信息"列表中，找到"草稿"状态的开发者账号，点击"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/jQnaTglnQXiaJD3-PxQBKg/zh-cn_image_0000002794537643.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=354177E91C5B93BFA3CA284BFE3D2993074C9A691DBC406BDA628D42475B9881)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xyinsrhfRjW4IT1q7uUR0A/zh-cn_image_0000002765019020.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ED6BF0C197B95DF0272A4F4A8B41F98A82864F83FCE244FD9A36B1D7DA08B11)
+3. 在"关联主体账号组成员信息"列表中，找到"草稿"状态的开发者账号，点击"编辑"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/PcpDtWbmRCSpC8SegURG7w/zh-cn_image_0000002794537643.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB580E722834251D55CFC206450195D4AC94028C58EAEE7659277B71862410F7)
 
    不同状态的开发者账号说明如下：
 
@@ -93,11 +93,11 @@
    |待同意|表示正在邀请该账号成为账号组的成员账号。 若邀请期限已失效，您可以点击"重新邀请"，重新邀请该账号加入账号组。 开发者账号接受邀请的具体操作请参见[第二步：开发者账号接受邀请](#ZH-CN_TOPIC_0000002521616574__zh-cn_topic_0000002552782474_zh-cn_topic_0000002521616574_p821116131816)。|
    |已加入|表示该账号已成为账号组的管理员账号或成员账号。 若想移除已加入账号组的账号，您可以点击"删除"。|
 
-4. 在账号详情页继续编辑账号信息，其中"**关联邀请函** "请下载[模板.docx](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261105204210.48615812236107848369305746023477:50001231000000:2800:24AF36D63D3234AC860F8B4153B472E4A9BF4422DF39FD676AC27F40AE510BE2.docx?needInitFileName=true)。
+4. 在账号详情页继续编辑账号信息，其中"**关联邀请函** "请下载[模板.docx](https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyPub/011/111/111/0000000000011111111.20261223102609.62239861171612038012341993683327:50001231000000:2800:00B94B1790CFBCA16052EE4B2FAF7E357D47704815D6BBA480318376941821B0.docx?needInitFileName=true)。
 
    完成后，点击"提交"，提交账号审核。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/xHbkIgD5THWzQhMNq4BhGA/zh-cn_image_0000002763961926.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C2C51DFF857320BABDE991CE5B1849DD42497BB738FAACC24DD989B830E9AD3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/2yp_fDwbSFe-lOWzPMlZPA/zh-cn_image_0000002763961926.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=96D2ED30D46A0047AE25526F605C01DC373C0DB3084C502A2E58BE1CA2772B5F)
 
    开发者联盟的审核周期预计为1-3个工作日，请耐心等待。
 
@@ -115,11 +115,11 @@
 
    若同意加入账号组，点击"加入"，即可成为账号组的成员账号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/n4HkbG8TSHWkfibOxV6Q9w/zh-cn_image_0000002793440677.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=23AF3871F10B2D3BF976D58E59A4F2973406B2DA425C54E6F26E716137F00DC8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-XZbNMaET-G3ihQiQijq7A/zh-cn_image_0000002793440677.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7029F72FC85744748F27447F7BBD777E2F97F00C27E3D8395DD45B46E4A4830B)
 
    账号状态变更为"已加入"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ilkcgDEzTQe46GJFPIL1_Q/zh-cn_image_0000002765019232.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=78495C25D7BB428B12F623B8CF259CA64DC9E68A71DA3011C5D9E19904DA0E70)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/pZKgudVmTridaOCzHgmJNg/zh-cn_image_0000002765019232.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=398EC79B2983BAF0249AC8EEE1DB42C2B71B29F7A91A4AAF07847B1EFA4440D5)
 
 ### （可选）管理账号组
 

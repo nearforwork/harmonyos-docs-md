@@ -8,7 +8,7 @@
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/x37ZiFZ_QU2Q6TkX0oX35w/zh-cn_image_0000002838526957.png?HW-CC-KV=V1&HW-CC-Date=20261217T121204Z&HW-CC-Expire=31536000000&HW-CC-Sign=96433DB4CA15B976025E73CEBD11003E0FC44FBB6C0CBC24AC08F2AE5A565BFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MTrILdfnTcy4gdqTLfDANQ/zh-cn_image_0000002812588218.png?HW-CC-KV=V1&HW-CC-Date=20261221T083135Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B38C62ACD3CDBD5A6BF230014814431F255606F74FC9DAAF15BDD8DDFE94A12)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -47,7 +47,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/CxTFF3OQS3iShuSU3iHuGg/zh-cn_image_0000002810527054.png?HW-CC-KV=V1&HW-CC-Date=20261217T121204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1313BBBC26C51FBD1B65F7956A8BE04C1609300FF180C967757EFACCEEEB625)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/AuAMsZmIQ6Sf1Aj3mI8zCg/zh-cn_image_0000002812748222.png?HW-CC-KV=V1&HW-CC-Date=20261221T083135Z&HW-CC-Expire=31536000000&HW-CC-Sign=D696209DB7159E676440BD4FB7E5D495F7704BC6DFFB0CAB4CC9B2AB271EE468)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

@@ -231,7 +231,7 @@ async function onAudioInterrupt(): Promise<void> {
 
 **规格图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/o_N5oi-VQF24YIaILS8toA/zh-cn_image_0000002810524418.png?HW-CC-KV=V1&HW-CC-Date=20261217T121128Z&HW-CC-Expire=31536000000&HW-CC-Sign=486670C88E031A2742710FE25965825082AAFA7CF3058063519777076E5F640A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/MUbEHc6DSSyliR9nnxNhJQ/zh-cn_image_0000002812745570.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92A805282ADDDB56C06112926B9EABB57264F76BACC45CF18A7B240B2BFAFF2)
 
 推荐使用共享焦点模式（SHARE_MODE）。应用可按需自行管控各流的播放、暂停、恢复等操作，避免系统默认策略（如STOP）导致音频流无法恢复。
 

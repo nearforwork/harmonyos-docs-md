@@ -199,7 +199,7 @@ export struct pageTwoTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为"返回值"
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -220,7 +220,7 @@ export struct pageOneTmp {
     .onBackPressed(() => {
       const popDestinationInfo = this.navPathStack.pop(); // 弹出路由栈的栈顶元素
       // $r('app.string.returnValue')需要替换为开发者所需的字符串资源文件，资源文件中的value值为"返回值"
-      hilog.info(DOMAIN, 'testTag', 'pop', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
+      hilog.info(DOMAIN, 'testTag', 'pop %{public}s %{public}s', this.context!.resourceManager.getStringSync($r('app.string.returnValue').id),
         JSON.stringify(popDestinationInfo));
       return true;
     })
@@ -345,7 +345,7 @@ export struct pageOneTmp {
 
    **图1** HSP、HAR编译产物示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O8PHebL4QomCNxMeonzOlQ/zh-cn_image_0000002838523223.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB93C186DC40BB8F95F37DD9634F7A17FD64FB1D5B67F2B7AB2A154AA86A3F1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PgUJsOcHQ3Kkvle0BZogxQ/zh-cn_image_0000002812584472.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0F8C258B8409FA5C4F0788E1567ECFDC1907E3367FE7D566EE56B0F80106E5)
 
    在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
 
@@ -368,5 +368,5 @@ export struct pageOneTmp {
 
    **图2** Navigation跨包跳转示例
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/0yeodz-xS6y8J-Sqd7Mx6Q/zh-cn_image_0000002810523320.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=00767A335FA8938D17D88CC51C8FEB3A222593715E890CF9D79BAE2822FECDA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/x5CdC4vhS8KzRC6tpQuJng/zh-cn_image_0000002812744474.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91F1DC7DA4C187F1E6D7FE009384F708130B9E2B877557BB987F478BB5E8FA5)
 

@@ -42,7 +42,7 @@
 
 效果展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/UCQ9TEI0THumRDrbpaVGpw/zh-cn_image_0000002810524190.png?HW-CC-KV=V1&HW-CC-Date=20261217T121150Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBBD6550DB1A3AC17C630B5CD9D7274D0BE0486E8EE42746787CF715063CF222)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AM5luHyxQi2_Z6yN7RoTNw/zh-cn_image_0000002812745340.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=68849DBED25ECF606102FF36518647C4E816516F526F57D6F015033706E3BDA8)
 
 1. 申请ohos.permission.LOCATION、ohos.permission.APPROXIMATELY_LOCATION权限，配置方式请参见[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 

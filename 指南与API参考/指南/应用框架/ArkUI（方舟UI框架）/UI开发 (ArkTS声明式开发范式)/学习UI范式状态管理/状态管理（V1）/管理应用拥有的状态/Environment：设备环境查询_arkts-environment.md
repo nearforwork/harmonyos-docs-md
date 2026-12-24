@@ -88,7 +88,7 @@ struct UiEnvironment {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/GH5-FAuySia011cxFGzRWQ/zh-cn_image_0000002838523073.png?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=278AB7D30CAFA81D5B1D50313D0F22BFA05DEA363C05EACF3BB83EADBACA3193)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/5yvtgb_dTmGYIbfx0Ww31A/zh-cn_image_0000002812584324.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=669CF51041AB2759ACFD7D2C19E94491F6F6C117FB2CAE31503FFF92420B1D4A)
 
 ### 应用逻辑使用Environment
 

@@ -71,7 +71,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/FcGsv7NXSOmWm8TP57Dw4w/zh-cn_image_0000002838484541.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=772F584260ECD23C28A8C113F7EAF7D30B2621A976A701FF2A4DBB9329DD39EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/RGa1ssPFRoy6qApXYvOJvQ/zh-cn_image_0000002840745603.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=30BF57F5F8E2E1A23925C8FCF1ED0CC3214D2D41D29A559E89DD54216572C95D)
 
 ## 绘制圆弧
 
@@ -107,7 +107,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/hjTbp2xWShOSCqTYXF4QrQ/zh-cn_image_0000002810364614.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=066528181F704325B3480B1D0477C4BC3670F9C3594F6CD042733A2CDBB55579)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/SWZavUQqTpuCjum0k9HbNQ/zh-cn_image_0000002840625615.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D48D328B4D1BA1C698FE94381876649144FC4D5C56A2F109595E7818601B2A9)
 
 ## 绘制圆
 
@@ -141,7 +141,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/kdVvRPdGSRiNETWcmwYKOg/zh-cn_image_0000002838524511.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=384C55890EFB1D7152FAF128F5BF4E9AF63B21979E457EC103225F1CE47F1341)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/EV_n7TNtQhmuL0iqfDXV7w/zh-cn_image_0000002812585758.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE9550E1A69432C19B8F972E624B0C29D34C965442452779FD20A624C51AD918)
 
 ## 绘制路径
 
@@ -206,7 +206,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/pxwYdAWNQguqM_0iOqngZw/zh-cn_image_0000002810524610.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BB3503F23CC74A5BC5BCA67241C7934C03ACDE63B5ABD3745B4741EE288115)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/kQrDOuGwSF-SIdGoSlQPiA/zh-cn_image_0000002812745762.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D639F52574C32C5258B7271FF1E80744AF9F8008CD5F1EEF8278CD983C3DB0)
 
 ## 绘制区域
 
@@ -244,7 +244,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qqgEc-WvQUy4ufSilZGKiA/zh-cn_image_0000002838524501.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A0FA40A8DB2869E71295715A57171D8F2B82A0DA65799439EE779F989561A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/aWNx8O0_SJyfzJ7q14rRzw/zh-cn_image_0000002812585748.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38AD8643C15024B949E82432B1490F8E12DE4C230B1F1DD6CDDB101CD05CE48)
 
 ## 绘制矩形
 
@@ -269,7 +269,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/lzu8QYw5QT2MpgV4rqdkIw/zh-cn_image_0000002838484543.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E69F790563B0A84A120F385B225FAF5F9F0D70D76A029706FDCA2DDD84231C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Vt_N80T2ToK5AnTp81koqw/zh-cn_image_0000002840745605.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=5805E71B826DBBD805B204FD453A37826ED627E0A4F0346243AFAB43D3D7A0C2)
 
 ## 绘制圆角矩形
 
@@ -304,7 +304,7 @@
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/52c3Iqg4R1G1d7pKxThOGw/zh-cn_image_0000002810364616.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=398B9ED19126966EA42B10931B35AC365C95EF4F1CA08B41E5FE909A3A93FBB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/8AsbzkocSLWakmWX7jM4dw/zh-cn_image_0000002840625617.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FDD629778DCFF5D58A87BFBD69954A8A6DE7E64DA54FBC9D945FA2A5492569)
 
 ## 示例代码
 

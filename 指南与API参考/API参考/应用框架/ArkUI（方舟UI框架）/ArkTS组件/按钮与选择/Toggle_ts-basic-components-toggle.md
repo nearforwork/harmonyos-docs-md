@@ -312,7 +312,7 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/TgqMx0f-TJGIXtmpYvQ8_g/zh-cn_image_0000002838525697.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BDF8E41BEFF3B08D48E5C6CF76CA5BDEEBADC5FCFBB1BE82C7A8BA001A4AA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/BWtcCYvJThqb6nxBbmHnXA/zh-cn_image_0000002812586950.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=950521A3AE4B10284201EE3D9C38BE0B10AAF6F411E28B809711A655E145DAA1)
 
 ### 示例2（自定义开关类型的样式）
 
@@ -356,7 +356,7 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/240dBQl9S52gdbw8v0OuNQ/zh-cn_image_0000002810525794.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDFF3BBE712163D09C0866E08EE9C34E0B3A5A5529CA426B6FDD4E0B1E69E971)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jU5vo_90Sd-TFuibD-8-Aw/zh-cn_image_0000002812746956.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=6663B7D11680335F2B51B15C8A773A0661D7FA376C9F437A5628115F96573254)
 
 ### 示例3（自定义Toggle样式）
 
@@ -418,7 +418,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/IOJFi--TR4-pO0yRHnJJXg/zh-cn_image_0000002838485727.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E26A4D5F92BE0E283AF8743AD9631802D201C9A7965B3A336279C0052CAF9F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/H4kpr-TyTRC2XZQuiExqhg/zh-cn_image_0000002840746799.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=2222BB1127FE286C9CCA8E6FC2D5C6C7FAB8B612DBB36D19C90E69191FC49116)
 
 ### 示例4（Toggle沉浸光感效果）
 
@@ -454,9 +454,9 @@ struct ToggleMaterialTest {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/8K7BmyZOQkGDav-Dme9maA/zh-cn_image_0000002810365800.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C5F515776EE07DDCD2F8791DEA21CDB5BFBE6AE73DA96691458489AC454AE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/DhIbFekWQxi7tOX5iWlVMg/zh-cn_image_0000002840626809.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52200771BEDCAE825971ED9CC3A4C05C70332345F1E06A9B555F107771C0215)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/nCUSuLjjRZ2Xxc08mD2Fqg/zh-cn_image_0000002838525699.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=E449104EAD3A7B3085D36B1FDF08234C667378CCE64C201C5946F874AA29A8D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/jbwlpS2MQ6atOKxxp5gvVw/zh-cn_image_0000002812586952.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F3D5FC0CBE61C0E1D0DDEA84695B1684F1E5C192FF3A9C52351D9A77EEB1164)
 

@@ -10,7 +10,7 @@ Input Kit除了提供基础的输入事件服务之外，还提供了获取输�
 
 多模输入能力作为系统为应用提供的一种基础服务，通过处理上报的输入设备驱动事件，完成输入事件管理、接收、预处理、分发，通过inner SDK与JSkit上报应用，具体运行机制如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/jXVeJcahR5mXUagkmW9uDw/zh-cn_image_0000002810364336.png?HW-CC-KV=V1&HW-CC-Date=20261217T121146Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE161588DB799E173D83E352037AD90FC8FFE928943A99AE6CB8E14AF77FDF37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/1scDYmsvQgCaoa5ashuQlg/zh-cn_image_0000002840625335.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4CF0788AE46D5494D17880180DAAC4EE3F1475869B80B7DF009BDBC86CA50DD)
 
 ## 模拟器支持情况
 

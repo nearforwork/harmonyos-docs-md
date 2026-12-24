@@ -14,10 +14,10 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 
 * 不同类型Context的继承关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/a6XKGwc_SNSW2eJ5tVrRUw/zh-cn_image_0000002838485369.png?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=473F71F65019A1DEA1DBB98B8D312292B71520574F964D6A1BA7C9FA4667E825)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/U8jXm8_NS1ihpDLGufDpug/zh-cn_image_0000002840746433.png?HW-CC-KV=V1&HW-CC-Date=20261221T083206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7685F11AEC15D3F7F5E8CE8A857C423E9D96254C83BF3B51BE656797F94341BA)
 * 不同类型Context的持有关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/XNITHty4SW6aGNNP8n39_g/zh-cn_image_0000002810365442.png?HW-CC-KV=V1&HW-CC-Date=20261217T121226Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7E0362D460F9B1E8F0D1BEA2BF0A494C86F1C93F2366E6B03A01D9DB716207)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/yyZToVsxS5O07B9lqPwxPQ/zh-cn_image_0000002840626443.png?HW-CC-KV=V1&HW-CC-Date=20261221T083206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D050C0F87F8FB0AE9A70CEB675107461CBFE719D81960B34108B3DB514572086)
 
 > 说明
 >

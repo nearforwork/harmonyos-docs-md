@@ -6,7 +6,7 @@ Canvas绘制一个数字列表，需要添加滑动手势才能实现滑动，�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AKzqPAiBRaSo12IN7zVIgg/zh-cn_image_0000002628401810.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFE0CAD84A1C34A9ADC0E72E14E46321D7AFACC326B3F171FB52E9F1E0842F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/AKzqPAiBRaSo12IN7zVIgg/zh-cn_image_0000002628401810.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D9028FF5D64241D9666D553DF42C8E5C183D2BBAF2673EDD751F56622D905B "点击放大")
 
 ## 背景知识
 

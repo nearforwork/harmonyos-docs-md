@@ -5,7 +5,7 @@
 > * 当前平台支持的认证方式请参见[主要功能](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-introduction-0000002271496181#section1910774920157)。
 > * 当您的应用需要支持多数据处理位置时，请在"数据处理位置"选择其他存储地后再分别进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nernR8gzSUyV6W3NjUfrPQ/zh-cn_image_0000002748610217.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99EE84677D975A2AD99B8721CEC348FE751ABFD4D84171495D3F8A015695B7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/nernR8gzSUyV6W3NjUfrPQ/zh-cn_image_0000002748610217.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C246C2275427A08BA836F30EF56F2F71687215DC1EF0C4B384082147F4F11961)
 
 ## 启用手机号码
 
@@ -21,7 +21,7 @@
   >
   > 仅当账号注册地为中国，且项目的"数据处理位置"设置为"中国"站点时，才支持通过云函数对接第三方短信服务。如果设置为非中国站点，"短信请求接收地址"处将不会显示"云函数"选项。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/HQEnJ17BRYSWSDs47s_G7Q/zh-cn_image_0000002748610227.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=38AC4D8BF76609B88D28E5DC2B86FADD92EE79A9A94AEAA0ED3E833564E2FC2C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/HQEnJ17BRYSWSDs47s_G7Q/zh-cn_image_0000002748610227.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4656C5C3CA9F8F5F8852E4B17AF3E31CDEE253F545ECB454121BB3D71E3FA7E8)
 
   "短信请求接收地址"选择"云函数"，系统将自动同步当前项目中已存在的云函数供您选择。配置完成后，点击"确定"。
   * 如果尚未创建云函数，您可以点击"去创建"，进入云函数服务界面[创建函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-create-and-config-function)。创建完成后，再返回此处进行设置。
@@ -50,7 +50,7 @@
   module.exports.myHandler = myHandler;
   ```
 
-* 服务器（如果您搭建了自己的服务器，可选择此方式） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hrXZv5rTScK2iL3bc7n5Rw/zh-cn_image_0000002718930324.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C7EA17742C3169C0BFCD4DC16EEE9748B602335A1B55BBFA67F3617E337DAE)
+* 服务器（如果您搭建了自己的服务器，可选择此方式） ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/hrXZv5rTScK2iL3bc7n5Rw/zh-cn_image_0000002718930324.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B503CD6A0ED609C80DCF50CD88A34212CA29F286DD1E66723C1E2E36BA09098)
 
   "短信请求接收地址"选择"服务器"，在文本框中输入您的服务器地址，须以"http://"或"https://"开头，且不可包含"@"字符。配置完成后，点击"确定"。
 
@@ -345,7 +345,7 @@
 
 为了便于您与第三方短信服务器进行对接和联调，认证服务提供了发送验证码/通知模拟测试消息功能。您可以手动触发以下几种测试消息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/mouLLslSSBW7MGklgeBxeg/zh-cn_image_0000002718930322.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3AE834125090E316DD4AD20FEA46D2D92CF378040D2C13EDF25D4DB6C8C55D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/mouLLslSSBW7MGklgeBxeg/zh-cn_image_0000002718930322.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=452BC0B5BCCE684859A9CBEEF00D3C6DBD383E600241947E4FA1EBDB57231E14)
 
 * 验证手机号码 选中"验证手机号码"，文本框中输入11位手机号码，点击"发送"。
 
@@ -355,12 +355,12 @@
 
 发送模拟测试消息（以验证手机号码为例）后，下方将显示返回结果：
 
-* 正确的响应结果类似下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/CqaVLNxxRRGZRo8lp-s4LQ/zh-cn_image_0000002719090246.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12D693C31ED969C67B77C033A5532939065CB1C556670C5D999D9841B2BC424)
+* 正确的响应结果类似下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/CqaVLNxxRRGZRo8lp-s4LQ/zh-cn_image_0000002719090246.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=75EB4C64479480591A3CD48204A0768246824FE6B948AA3C88EAC4F1430082A1)
 
 
-* 如果响应结果为空，则表示您的接口实现未按照code、message、requestId结构体返回，或code、message、requestId均为空。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FRkBhGjsTOyUNC1Zwwm8PQ/zh-cn_image_0000002719090236.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1F79A2E9E4ED1B1F99166DDF2FC5FDB1C42FFE970E2DA00F8704DD76A8D542)
+* 如果响应结果为空，则表示您的接口实现未按照code、message、requestId结构体返回，或code、message、requestId均为空。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/FRkBhGjsTOyUNC1Zwwm8PQ/zh-cn_image_0000002719090236.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE684573BF2C5084E23E187CBAA2E09DD42B566C478D72A34791249162565C9E)
 
-* 如果返回其他结果，请按照message提示进行相应处理。例如下图中，返回结果显示Read timed out，则表示超过10s仍未收到响应。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ies_SgyYRICEvMLrhnrX5Q/zh-cn_image_0000002748530147.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA2C05907B77F2A355A906823C2222CFADC8333FCF9534C8C796D1FDB2DAA14B)
+* 如果返回其他结果，请按照message提示进行相应处理。例如下图中，返回结果显示Read timed out，则表示超过10s仍未收到响应。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ies_SgyYRICEvMLrhnrX5Q/zh-cn_image_0000002748530147.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ABEAFFF6B11389F71998BBDEB01289C3F60C1A32ABE976277F1FF9508DC086F)
 
 ## 启用邮箱地址
 
@@ -368,7 +368,7 @@
 >
 > 您默认配置的邮箱服务器是默认数据处理位置的配置，当您的应用需要支持多数据处理位置时，请在"数据处理位置"选择其余存储地后再分别进行配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ALmRRrXbTNKuEAzT2NZ5rw/zh-cn_image_0000002748530141.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D9770B17348D94B23A84F2316329CBCE4AE8B3D062BE325EF3B701C8FBC17B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ALmRRrXbTNKuEAzT2NZ5rw/zh-cn_image_0000002748530141.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8E72760BCF7514B7DE50E4F6CCBFD5C3020A99F44F0EFE37766103604D4F87)
 
 您可以选择使用"内置SMTP"或者"自定义SMTP"。
 
@@ -379,7 +379,7 @@
   * SMTP服务主机：提供SMTP发件服务的主机名称，例如：QQ的企业发送邮件服务主机为smtp.exmail.qq.com
   * SMTP服务端口和SMTP安全类型：端口和安全类型存在对应关系，TLS对应465端口
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/RbsYKfU3RPyOdHaeGEO1jA/zh-cn_image_0000002748530139.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB623EFA64EE94B00D672B9E24320B814C408C7908605404522C6A112E3EDE8A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/RbsYKfU3RPyOdHaeGEO1jA/zh-cn_image_0000002748530139.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DA697C8C3D513070BD0EE8E41E53AE615CD6D441BB204B8A5211B051987F6C)
 
 ## 启用手机号码、邮箱以外的账号
 
@@ -387,6 +387,6 @@
 
 |认证方式|获取信息|获取方式|
 |:---|:----------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|华为账号|Client ID和Client Secret|您可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面，在左上角选择要查询的应用后，在"基础信息 > 基本信息"页签即可找到应用的"OAuth 2.0客户端ID"信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/CjbEHE29Rs6Kf8NwS7SHFA/zh-cn_image_0000002753968315.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=1254DB65795623137BC0CA24ADCD668381ADB4B940FCF0C736E128BB64773E3F)|
+|华为账号|Client ID和Client Secret|您可以登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面，在左上角选择要查询的应用后，在"基础信息 > 基本信息"页签即可找到应用的"OAuth 2.0客户端ID"信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/CjbEHE29Rs6Kf8NwS7SHFA/zh-cn_image_0000002753968315.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0C541B8574E5D32BE83A263D5EF26988A96B94D4BDA2CC092305E7CD8EDBAF)|
 |自有账号|签名公钥|[获取JWT](https://developer.huawei.com/consumer/cn/doc/app/agc-help-auth-login-self-0000002271496193#section16952720551)|
 

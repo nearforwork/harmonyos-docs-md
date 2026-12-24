@@ -4,7 +4,7 @@
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-WTB6LI6Saq6XcslNtDQXw/zh-cn_image_0000002810365156.png?HW-CC-KV=V1&HW-CC-Date=20261217T121132Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2E3B3CAB91F60E9634F9D8C24EE72D683713627CE0A7B6858CF95D9562BF42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/s3q-Atx1R9OXwnMG7SeFhQ/zh-cn_image_0000002840626157.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF67BFB9802019528D59B854E59C1CBBCFCB7B389BE57EF1C1C45BE178044388)
 
 ## 示例代码
 

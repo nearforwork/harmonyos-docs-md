@@ -4,5 +4,5 @@
 
 系统送显模式是相较于游戏送显模式，能减少开发者集成复杂度的方案。在游戏送显模式下，系统完成预测后需要游戏应用主动调用图形API来完成预测帧的送显。 系统送显模式下游戏虽仍需要触发插帧任务，但不再需要负责预测帧送显，系统会完成送显。当前系统送显模式仅支持内插模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/z0D50WlkQGueX6Riv2Z2nA/zh-cn_image_0000002838484603.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A7DD35903F6B025D5766480FE08BECC31C60FDE4AC3B9D66A7EA553C69D0472)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/teeFiVmWQvayBJeu7evmYw/zh-cn_image_0000002840745665.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22F69270C698C900435CE5D01E6BE041F72EEFC5A637B83E4F091EFF4AB6ABF)
 

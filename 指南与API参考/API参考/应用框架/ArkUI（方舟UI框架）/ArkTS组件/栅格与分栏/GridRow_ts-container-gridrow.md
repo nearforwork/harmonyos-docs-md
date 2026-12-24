@@ -193,7 +193,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 >
 > * 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/F5iCCxYBQMW16leb0WNOGQ/zh-cn_image_0000002810525686.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66217F5B1239017CCEF4F7B5989D9CAC2B16DF1AB55778FFA25327672CBD1C5)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/cK9kSpcrQzql2VIIuhZh8w/zh-cn_image_0000002812746846.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=C655A2B4C7471DECCC7E897D3A6296CAD7A9A0BCEF9889368592387C5DEE0B33)
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -305,7 +305,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/qqJKDidUQm6EQLL7vTfJJg/zh-cn_image_0000002838485619.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=42ACE0E3FA90E905688A8CA8C460B2ECAEC6689560F1CC9C4D6286C62DC3900E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1hKI3eHQRB2HXdTbBwRh1Q/zh-cn_image_0000002840746687.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A83C51C5D2986298A871E41D4D525FEEA1768111C7F33144A1D807FDFCC8F56)
 
 ### 示例2（AlignItems的基本用法）
 
@@ -375,5 +375,5 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/19usCGxNS9qfCUWRXvVENA/zh-cn_image_0000002810365692.png?HW-CC-KV=V1&HW-CC-Date=20261217T121218Z&HW-CC-Expire=31536000000&HW-CC-Sign=0904CDD1C358A2697E3209DB4582CAC1BD12338C39E3D69E7C7C941C1C880A96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Xh_mgxQhQk6-t8ITx5d7rg/zh-cn_image_0000002840626699.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC40183B6031E7EBF118296E8A662CDB44745794B9429A097D9CB35E108A24B)
 

@@ -4,7 +4,7 @@
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/BaJPEvkqRLegE4ksbiR9FQ/zh-cn_image_0000002838484399.png?HW-CC-KV=V1&HW-CC-Date=20261217T121130Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA6CE01DCECB42AB149CBC3EDD1D730B88AB822DD0183E44808BF0D09E251C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/B4kMCZ-JRvWIRKI9djXOnQ/zh-cn_image_0000002840745461.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B7D35E9D209F6A9BDDB05293BC0977EB9D0A47FD8A50B8F5A3E25E12E6962F)
 
 * **虚拟扩展屏**
 

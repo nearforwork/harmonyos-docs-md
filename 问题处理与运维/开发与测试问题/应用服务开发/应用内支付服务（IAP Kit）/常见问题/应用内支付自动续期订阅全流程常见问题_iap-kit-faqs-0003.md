@@ -84,3 +84,10 @@
 
 **A** ：续费通知中的orderId、lastOrderId、payOrderId是当前续订周期的订单号，每次续订都会重新生成，与首次购买时的值不同。developerPayload在续费通知中被脱敏处理，无法直接读取用户标识。[subscriptionId](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-faq-20)在订阅生命周期内不变，建议以subscriptionId为核心键建立用户关联表。首次购买通知（[NotificationType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-key-event-notifications#notificationtype)为DID_NEW_TRANSACTION）到达时将subscriptionId与用户ID绑定，后续所有续订通知均通过subscriptionId匹配用户。若需追溯历史续费通知对应的用户，可通过服务端调用[订阅状态查询](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-query-subscription-status)接口获取历史订阅列表，或检查首次购买时间前后的通知日志获取完整的developerPayload用于关联。
 
+**Q：应用内支付自动续期订阅商品下架或删除后有什么影响，应如何处理？**
+
+**A** ：参考[处理自动续期订阅商品下架](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-subscription-functions#处理自动续期订阅商品下架)，当前规格如下：
+
+1. 商品管理中下架商品后，可防止新用户订阅商品，但仍需对存量用户提供订阅权益。
+2. 商品管理中删除商品后，可防止新用户订阅以及存量用户续期。建议删除数字商品一段时间后再正式停止提供订阅权益，该时间需与其续费周期一致，保障存量用户体验到完整时限的商品服务。
+

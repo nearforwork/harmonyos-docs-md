@@ -10,13 +10,13 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"应用管理"页面。
 2. 在左上角的应用列表中选择您的应用/元服务。
 3. 若应用类型是HarmonyOS应用，则在左侧菜单栏选择"推广运营 > 增长运营 > 近场服务 > 近场管理"；若应用类型是元服务，则选择"基础服务 > 近场服务 > 近场管理"。
-4. 在近场管理主界面，选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8cp00i-ETKGRdBOH6hOq6w/zh-cn_image_0000002754461883.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CCF857D44E9328024F371DECE3F8DCB3ED0914F27BE39EB8ADD5CA19B0B3F1F)
+4. 在近场管理主界面，选择"服务管理"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8cp00i-ETKGRdBOH6hOq6w/zh-cn_image_0000002754461883.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF20C9F60D198738AB8A1442999CDCF821FCAE4A0000A502F180F99EA560FF2E)
 
 ## 配置服务基本信息
 
 进入"新建服务"页面，在"基本信息"区域配置服务基本信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kVBSET3SQMK0q-kndsjeIw/zh-cn_image_0000002748530157.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95999CA91DCF352AD76DBD4610A6B92463B2E337061DFFE9BBC99E4EF444277)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/kVBSET3SQMK0q-kndsjeIw/zh-cn_image_0000002748530157.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B3EE9DFD4272D6AA26EF93ACA540DB65DD35C7985BB36BC89DB825177B9E6A)
 
 |配置项|说明||
 |:---|:-|-|
@@ -38,7 +38,7 @@
   > * 设备列表中仅展示"待激活"状态的设备。
   > * 被其他已上线全网态近场服务使用的设备，不展示在设备待选列表中。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/y1rovVp8QK-3rFHFYPVT0A/zh-cn_image_0000002718930330.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=F62E0D8138BB8A826425CF9E15BD0E1B6AFAC11627D988F37690A6F7D7DF34BB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/y1rovVp8QK-3rFHFYPVT0A/zh-cn_image_0000002718930330.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AC4C87FE0B5BF05848254D26DE8D678217AF6843A9222B9358C681579E80011)
 
 ## 配置服务提醒内容
 
@@ -46,7 +46,7 @@
    >
    > 为了确保输入内容的正确性和合规性，防止出现涉黄、涉政、涉暴等敏感信息，近场服务已接入风控系统。在配置或查看近场服务内容时，如果页面提示"输入内容可能存在风险"或"输入内容不合规"，建议您修改为合规内容，以避免服务申请被驳回。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/lZQYNufaSjyuC0vkvhBOSg/zh-cn_image_0000002719090258.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCE349A74FE55FAED7A40B8EF0FB6CF5E20A21C892103DDB246D15AEF1BEEA78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/lZQYNufaSjyuC0vkvhBOSg/zh-cn_image_0000002719090258.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E52471B0273E0E9B3F3F4E97195C9FA9FF2B79B5D56609FA0C01779A6E15C5A7)
 
    |配置项|说明||
    |:-----|:-|-|
@@ -63,7 +63,7 @@
 
 ## 提交服务申请
 
-1. 服务配置完成后，点击页面顶端的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZC51Rr8CTCm_adoHgWaqgw/zh-cn_image_0000002719090256.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE9197467462BAAA4EFC3798B3AADF46FEBEBA2B204E1407F7CF08C853E8B5C4)
+1. 服务配置完成后，点击页面顶端的"提交"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZC51Rr8CTCm_adoHgWaqgw/zh-cn_image_0000002719090256.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=551580391375ECE61B428D61143F1E476C3DC8A70B30DF89B1D43F95D854E4BD)
 
-2. 返回服务列表，全网态服务状态变更为"审核中"，华为运营人员会及时处理审核，并邮件通知您审核结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/3wCVUfPLS2qgT8jgeYYFRA/zh-cn_image_0000002719090250.png?HW-CC-KV=V1&HW-CC-Date=20261105T092032Z&HW-CC-Expire=31536000000&HW-CC-Sign=8788F810838BEFAD85EC6798451EFF230712B7FFBA3621A360D3EF93AC47041E)
+2. 返回服务列表，全网态服务状态变更为"审核中"，华为运营人员会及时处理审核，并邮件通知您审核结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/3wCVUfPLS2qgT8jgeYYFRA/zh-cn_image_0000002719090250.png?HW-CC-KV=V1&HW-CC-Date=20261224T071830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF952DF67E46B0D74F6B2DA2E66A034A6B9C64A326053C2FD94E469081181DE5)
 

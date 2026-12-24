@@ -8,5 +8,5 @@
 
 将工作流模式结束节点中的流式输出打开，即可显示markdown格式文档。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/oiHGOmihTBOVwYJ6odThMA/zh-cn_image_0000002628394850.png?HW-CC-KV=V1&HW-CC-Date=20261218T061636Z&HW-CC-Expire=31536000000&HW-CC-Sign=5663AB7C4D64986FC19C0CD895597582EC1D11783CC5B0E4C0918831D6AFEC49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/oiHGOmihTBOVwYJ6odThMA/zh-cn_image_0000002628394850.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA88828FED63290E5F727DDDA3B4738022E750393E51468E7FFD1B07AA2998F "点击放大")
 

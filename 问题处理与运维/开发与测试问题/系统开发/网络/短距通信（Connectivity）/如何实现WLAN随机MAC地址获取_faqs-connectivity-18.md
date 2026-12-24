@@ -43,7 +43,7 @@ struct Index {
 
 成功获取到WLAN随机MAC，输出结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/nh24xpUjQ2m44fVYD2ms9w/zh-cn_image_0000002628772524.png?HW-CC-KV=V1&HW-CC-Date=20261218T030522Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0C4E7573EAD851691715491D2C40023720A59B723902473F800EC7E0006C03 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/nh24xpUjQ2m44fVYD2ms9w/zh-cn_image_0000002628772524.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E01B9E8DE61DAEC91A22A5935F0D0C423B26F2434FFAA20134E9AB87ABF8EF6 "点击放大")
 
 ## 常见FAQ
 

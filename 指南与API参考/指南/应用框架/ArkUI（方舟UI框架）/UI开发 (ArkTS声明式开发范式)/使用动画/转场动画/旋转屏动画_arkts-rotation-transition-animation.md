@@ -36,7 +36,7 @@ struct RotationTest {
 
 布局切换的旋转屏动画，会对同步旋转的窗口与应用视图做大小和位置的过渡。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/MklktND0QYmx8x8wFVpzCg/zh-cn_image_0000002810523726.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAFBF9594B7C15B3B63ADC38FFC1BEF37395A9586FABFC72DD24106385544A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/qf2NaecvS6mzYJ_wrl7Pzw/zh-cn_image_0000002812744878.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DC0CEECE410BF9383C5694A30B2DCBED72B56F1B313171BE259181C247BD3E)
 
 ## 透明度变化的旋转屏动画
 
@@ -139,5 +139,5 @@ const TAG: string = 'EntryAbility';
 
 透明度变化的旋转屏动画，会对窗口做大小和位置的过渡，并同时对应用视图做切换过渡，且为消失隐藏的应用视图做渐隐效果，对新出现的视图做渐显的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/GIN1v3a-REyuspEiCrwidQ/zh-cn_image_0000002838483659.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCE6EDF959DC91D0A23394BEDF1D151E5388547263435AF7F77A566BCBD447C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/vFEcifgUTcGXq-_n6xSg8A/zh-cn_image_0000002840744723.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B15C68AD90A08C3E048EC6C6C5AD5AB2159B5D9230AF12600048AA0B8F8CE8)
 

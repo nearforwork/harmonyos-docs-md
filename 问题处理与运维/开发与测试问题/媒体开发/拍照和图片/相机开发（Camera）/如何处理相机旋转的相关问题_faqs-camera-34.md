@@ -19,7 +19,7 @@
 * **场景二：使用ImageReceiver接收图片旋转。**
   * **问题现象：** 使用[ImageReceiver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagereceiver)接收相机预览流图片，将获取到的YUV数据buffer解码成RGBA_8888的图片并进行实时送显，角度与实际拍摄角度不一致，如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/yfwSgRb_RVG9lhWIBIQaig/zh-cn_image_0000002658911793.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF2720867C595299E86DA355732AD9F328392049ED06F8A58DAD47F5EEA121D "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/yfwSgRb_RVG9lhWIBIQaig/zh-cn_image_0000002658911793.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=476EFFBB942C8A05C4120A9D4F17DC00E08DA88972B5153AF971CE2559858B3E "点击放大")
   * **解决方案：** 目前预览流角度固定后置摄像头得到的YUV数据顺时针旋转270度。可以对buffer数据再顺时针旋转90度，使用旋转后的buffer创建[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource)，再进行解码等操作，核心代码见rotateYUVDegree90()方法，完整参考代码如下：
 
     ```ts
@@ -242,7 +242,7 @@
 
     旋转之后的预览图像如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/C3QzaVnwSly8NGF4sNEgWA/zh-cn_image_0000002628392580.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2B99050CA773165CCE278A04D09925DF6D81DAAA0F2BBA58B8D5C95AEE3F910 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/C3QzaVnwSly8NGF4sNEgWA/zh-cn_image_0000002628392580.png?HW-CC-KV=V1&HW-CC-Date=20261224T071149Z&HW-CC-Expire=31536000000&HW-CC-Sign=B42439C81CB0E15370EE18335DC463097BF1232EEEDAB16BD4A6B858F25783AE "点击放大")
 * **场景三：视频通话旋转。**
   * **问题现象：** 两个设备之间进行视频通话，存在设备间持握方向不一致问题，导致一端看到的另一端画面是颠倒的。
   * **解决方案：** 在本端将画面转正，再通过网络发送到对端，可以使用libyuv三方库进行自绘制场景预览角度的归一化处理。

@@ -58,7 +58,7 @@ await customScan.release();
 
 customScan模块的扫码全流程包含：初始化（init()）、启动相机流扫码（start()）、暂停相机流（stop()）、释放资源（release()），状态图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/X5vi5qM_QdOTVJhqMuwUXw/zh-cn_image_0000002810367002.png?HW-CC-KV=V1&HW-CC-Date=20261217T121157Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63ABB945571775F662DF1F060A92A2D74E257CA7A0580B112C622DF2F6576B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/bScu-XQrSDiS4qeUQbhoNQ/zh-cn_image_0000002840628021.png?HW-CC-KV=V1&HW-CC-Date=20261221T083126Z&HW-CC-Expire=31536000000&HW-CC-Sign=8604DBCFBA2F6C76634B975FE7D678441970D2EFBF7F96055EF2E0B0CDD26E90)
 
 **状态说明**
 

@@ -84,7 +84,7 @@
 
 **Q：In-house应用通过Deeplink在PC端安装报错10009，如何处理？**
 
-**A：** 在应用描述文件的deviceType字段中添加2in1设备类型，然后重新上传描述文件即可。安装报错可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-0000002281532696#section13508931122415)进行排查。
+**A：** 错误码10009表示modules字段值不符合规则，即实际安装设备与描述文件不符。可先排查问题设备是否为PC，而不是MatePad Edge类二合一平板（deviceType为tablet而非2in1）或其他非PC设备。排查时可让用户提供"设置>关于本机"页面的截图，根据截图中的型号名称等信息确认设备类型。若问题设备为PC，在应用描述文件的deviceType字段中添加2in1设备类型，然后重新上传描述文件即可；如需支持手机、平板设备，需在modules配置文件的deviceTypes字段中进行添加。安装报错可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-0000002281532696#section13508931122415)进行排查。
 
 **Q：In-house账号能否用于定向应用发布？**
 
@@ -120,4 +120,22 @@
 
 1. In-house发布（企业内部分发）：应用包上传至企业自有服务器或第三方云，员工通过Deeplink下载安装。该路径需要提前完成In-house发布资格申请（专用开发者账号+权限审核），使用"[组织内部发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-cert-0000002248337770)+[组织内部发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-profile-0000002283340021)"签名。
 2. MDM分发（企业管理分发）：通过EMM控制台向受管设备推送应用（可按设备SN指定，支持设备重置后自动下载部署）。该路径使用"[企业MDM应用发布证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-enterprise-mdm-cert-0000002283256801)+[企业MDM应用发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-enterprise-mdm-profile-0000002248341094)"签名，无需In-house发布资格。应用选择MDM分发方式时，按企业MDM发布证书体系签名即可，与In-house发布资格无关。
+
+**Q：In-house应用通过Deeplink下载报错10006，如何处理？**
+
+**A**：该问题由应用描述文件中的字段名称及取值格式不符合规格导致，可按以下方式处理：
+
+1. 将应用描述文件中的compatibleSdkVersion写成minAPIVersion，两者基本等同，key值变化后原字段无法被识别，正确配置示例：
+
+   ```json
+   "minAPIVersion": "5.0.5(17)",
+   "targetAPIVersion": "26.0.0"
+   ```
+
+2. 自动生成的targetAPIVersion字段值格式为"26.0.0(26)"，不符合规格要求，需去掉其中的(26)，写成"26.0.0"。
+3. 上述修改需在基于应用信息生成的应用描述文件中进行，而不是直接修改build-profile.json5文件中的参数，具体可参考[构建Deeplink实现下载应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-internal-test-release-app-0000002260691994)。更多错误码信息可参考[下载错误码](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-0000002281532696#section13508931122415)。
+
+**Q：In-house发布安装时经常出现安装失败报错10020，但是重试就可以成功安装，是什么原因？**
+
+**A** ：该问题由云侧服务器在处理In-house分发下载安装请求时出现瞬时异常导致，并非应用包本身问题（如签名、Profile、包格式等）。重试即可恢复。若重试仍失败且packageHash配置正确，则可能是网络问题导致安装包下载不完整，可再次重试下载安装。详细的错误码描述可参考[安装错误码](https://developer.huawei.com/consumer/cn/doc/app/agc-help-inhouse-0000002281532696#section1569344319598)。
 

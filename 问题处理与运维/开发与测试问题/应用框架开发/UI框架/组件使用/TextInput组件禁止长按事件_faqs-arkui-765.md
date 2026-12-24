@@ -6,7 +6,7 @@ TextInput组件长按输入框内文本时会自动选中文本，如何实现�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/1N3j4sM6T4KNyZIPBdhStA/zh-cn_image_0000002628555694.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030517Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BADDE82B59ECAC67F47146C5D7B4126B81991807855FFFEAFC510C92526B25C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/1N3j4sM6T4KNyZIPBdhStA/zh-cn_image_0000002628555694.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0C4E0EE56B7CF854110A3DE6338E5C0D25EF65A6571E83053461E1951DBB97F "点击放大")
 
 ## 背景知识
 

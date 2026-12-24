@@ -4,7 +4,7 @@
 
 AscendC是CANN Kit针对算子开发场景推出的编程语言，遵循C和C++标准规范，匹配开发者开发习惯；通过多层接口抽象、自动并行计算、孪生调试等关键技术，提高算子开发效率，助力AI开发者低成本完成算子开发和模型调优部署。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/b7JXU7lOSHa12Uctk8cnCw/zh-cn_image_0000002810365258.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=7301EF9037143A0FE3FCBE74F420D2DA647E7CD99B84D9C083B23D29DF6DA3CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/M4UOVxrLT4qqh1bKIDV5sw/zh-cn_image_0000002840626259.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=022FBE0634FD06A6743632D626B690CD95E20F27F9F2035E31B19BEBB7974D29)
 
 使用AscendC进行自定义算子开发的突出优势有：
 

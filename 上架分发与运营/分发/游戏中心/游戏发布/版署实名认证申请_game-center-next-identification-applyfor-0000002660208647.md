@@ -15,21 +15,21 @@
 
 * 您已在[网络游戏防沉迷实名认证系统](https://wlc.nppa.gov.cn/fcm_company/index.html#/login?redirect=/)上勾选"实名认证"和"数据上报"权限，填写渠道商名称为"华为软件技术有限公司"，并获取"bizID（游戏核准（备案）识别码）"，bizID为6-14位的整数。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Yw6C1Za3RCy2Eu6cldV6yA/zh-cn_image_0000002764121364.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=C191536E59C3686A3BCED8EE07FE94189764B5CE81871400C4679EACF8D55293)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/HqG9-CUKQzuMMwKvF7_Hyw/zh-cn_image_0000002764121364.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4BC3DDD3DA81F0185CC01848575AC9EE5CF0A933CCD56B5EE760A52943DBC4)
 
 
-* 您的游戏处于"准备提交"状态，且已配置应用分类。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/DZ77VmbiQE6uIYitb-2Bjg/zh-cn_image_0000002763961446.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=725C68C655ECECB799395EDE6ECFD0D4BFEB78BFFBBC834B63722B6B09D2D2B3 "点击放大")
+* 您的游戏处于"准备提交"状态，且已配置应用分类。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/V5MceplVTKybQ3aKrTbRVg/zh-cn_image_0000002763961446.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBB742514783C13F5A46425450A35E1A6C7BBB1104EA89C0F35451B5AAAB1FD)
 
 ## 操作步骤
 
 在华为HarmonyOS 开发者中心提交bizID信息的操作步骤如下：
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/uuxugsk_RdO69V4S5_7KzA/zh-cn_image_0000002793440191.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE15ACBFB385CCF4A46AB913DA8C58BA55F8C2B8B81F0E4373A83B7DBBCB411)，在筛选列表选择需要申请版署实名认证的游戏。选择"推广运营 > 产品运营 > 版署实名认证申请"，在页面右侧点击"创建申请"。
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/EtPWp3rwRK-ltKQ-Xh57TQ/zh-cn_image_0000002793440191.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B35696E1DD36BE46621231FFF6BB0942C7D9330ACB006975208632BBF5B8B3)，在筛选列表选择需要申请版署实名认证的游戏。选择"推广运营 > 产品运营 > 版署实名认证申请"，在页面右侧点击"创建申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/d6UT8COkR9i1R_PcgXSsIw/zh-cn_image_0000002793359999.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D7A50DB0C4EA8809CA14131F9D6F283A18DCF97BD7D710856B46C98179061A0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/3tK0VTfKTL-0C0uHVlUbFQ/zh-cn_image_0000002793359999.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2910DCDB5A96B2DF2AAAF979878440D8CB27EA5C3F481249E7DE746DF0834330)
 2. 在"创建申请"窗口中根据提示填写信息，完成后点击"提交"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/i7Q92yqvQIezblXOj5iBtA/zh-cn_image_0000002764121366.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FAB1C962F75E1DF008E4BBA17742C4A89C3B84B2CBD951412081BCB7BD92DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/FJYz8KbqSrS5QbKwIrEEAg/zh-cn_image_0000002764121366.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E243BD0E9DCC27326BDD8C5EFBD14F88684CEC80C49AD2BE720C57F0F989F8)
 
    |配置项|说明|
    |:-----|:---------------------------------------------------------------------------------------------------------------|
@@ -43,5 +43,5 @@
    >
    > 游戏在HarmonyOS 开发者中心提交上架前，您需要提交版署实名认证申请并通过审核，否则该游戏的上架申请可能会被驳回。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/aQOrxBgLQL69mKfCAGQkqg/zh-cn_image_0000002763961448.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF39B91648032F06CF94FA63B7A4BA959989D0B5DAF9E959EA9203FA2DA2F29)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/4pnXsBLPQ4aWMKbGgcsHxg/zh-cn_image_0000002763961448.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE40FA6DF95A380A53B6DABE87F7CFE4F62AA41D370406860B4E3C1FD69F6C2)
 

@@ -12316,7 +12316,7 @@ convertOrientationAndRotation(from: RotationInfoType, to: RotationInfoType, valu
 >
 > 示意图和表格展示了直板机窗口方向、屏幕方向和屏幕角度的关系。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/4bLUZRGBQGSnG10Q3UCj7A/zh-cn_image_0000002838525429.png?HW-CC-KV=V1&HW-CC-Date=20261217T121232Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3C6D2E727988A57AC556399DDA64009845577C4EF806EAE029BD2FC4368C1B)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ii2OGlGFRUSShdqxfQpXDA/zh-cn_image_0000002812586678.png?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF1ED706A9665EB37BA0FB28A8CAC36BE8F9F2362AB1E98330B5CEC0DBD7FE3)
 
 |value|WINDOW_ORIENTATION （窗口方向）|DISPLAY_ORIENTATION （屏幕方向）|DISPLAY_ROTATION （屏幕角度）|
 |:----|:------------------------|:-------------------------|:----------------------|

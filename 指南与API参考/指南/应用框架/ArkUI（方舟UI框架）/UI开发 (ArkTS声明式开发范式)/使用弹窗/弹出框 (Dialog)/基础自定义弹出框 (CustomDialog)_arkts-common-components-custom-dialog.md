@@ -74,7 +74,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/JLWrsaE0Q7W6FNS4GOxdsQ/zh-cn_image_0000002810363616.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EFB1B36DB4926D3E9592423393A42749CF47E7D3BC879B3438886D81B328E54)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Wr9joIhJRHK1VCm8FxTKyQ/zh-cn_image_0000002840624615.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED1E681663923233AE5A65331E88ADD7E4C33B35D7CC7021AF54D6A10D81419)
 
 ## 弹出框的交互
 
@@ -150,7 +150,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Om9jDmCbShyh0L9m7EwRjQ/zh-cn_image_0000002838523515.png?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D06B5F11296CFB873ACE9FDE9F149F78A7DA6AEEF3A47AC39E551DF8B24F21)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MOgyYrIbRT6sJ3j3CnULTA/zh-cn_image_0000002812584764.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4925DC6648566FC5969D293FC8E09CDBCA15EAB8822261EE25FCC124C18B84)
 3. 可通过弹出框中的按钮实现路由跳转，同时获取跳转页面向当前页传入的参数。
 
    ```TypeScript
@@ -260,7 +260,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    @Component
    struct IndexNew {
      // 请将$r('app.string.click_and_return')替换为实际资源文件，在本示例中该资源文件的value值为"点击返回"
-     @State message: string = $r('app.string.click_and_return');
+     @State message: ResourceStr = $r('app.string.click_and_return');
 
      build() {
        NavDestination() {
@@ -281,7 +281,7 @@ CustomDialog是自定义弹出框，可用于广告、中奖、警告、软件�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/sLFW0vtfRLWuiwj6EjT16g/zh-cn_image_0000002810523612.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAADF1650FEE43ED600A83EC946C0BD4C30C5FA484B5DF5C15D520EAAEF36165)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/v_JWKmk5S9OaxQSNMxECXQ/zh-cn_image_0000002812744766.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E5DC915635BE96EA651795F2DD6E7667E061E66022C2CDFD3EB09D9C9951CF)
 
 ## 弹出框的动画
 
@@ -345,7 +345,7 @@ export struct DialogAnimationNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/v2c2puLCQiiIsUmkGktz7g/zh-cn_image_0000002838483545.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F46E4EF7383A3B630ADA916C9B267138D2D67C835AC3B4BE6F34ACDA2D4AA69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/-CoShXMLSM-8q99o48xEYg/zh-cn_image_0000002840744611.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=948E9E7454BE3B962E924E80DCA582993C9D6C36641B7842A9FD34EB6DEF1300)
 
 ## 弹出框的样式
 
@@ -410,7 +410,7 @@ export struct DialogStyleNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Xsl-BpnrSEGttiB883noRQ/zh-cn_image_0000002810363618.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1871EB0B93615B97EA4ED74ABB283328B7CFE5477CEB037BA7A86CCEE37B0BFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/_yDIo9PcS5e076v2v2sJSg/zh-cn_image_0000002840624619.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F98CFE6AC02A75E951CACEFBD43ED1EDDF9D6822D43AC4DA61362C7165F173)
 
 ## 嵌套自定义弹出框
 
@@ -522,7 +522,7 @@ export struct NestDialogNew {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8d4KUPa7QYisoj9ArvWq0g/zh-cn_image_0000002838523517.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0B3953517E3EF2294769CE659C8D492D02A5D74C80B1598A2F85C1E1C822EE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/tfAy5TVzR5q0ghh3Ca67hA/zh-cn_image_0000002812584766.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=F63042D2693E96D024DA036E595CF32DB02A07DE38B691808BAD6541FD604A29)
 
 由于自定义弹出框在状态管理侧有父子关系，如果将第二个弹出框定义在第一个弹出框内，那么当父组件（第一个弹出框）被销毁（关闭）时，子组件（第二个弹出框）内无法再继续创建新的组件。
 
@@ -629,7 +629,7 @@ export struct DialogWithPhysicalBack {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/IKI_b-YJS3usQaVMqFz0ZQ/zh-cn_image_0000002810523614.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=D73EEAB0CDF052CEBD2FC2EE4F5743C019EA698669EA71EEEB0B1BBE717FFD0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1FYlVAfmTHCgWxUAz6u3iA/zh-cn_image_0000002812744768.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EEDD8E1E17B8A4B042FAFECB80A05BB3C99D8BB6165771C328F05C09B0075BE)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -694,7 +694,7 @@ export struct DialogAvoidSoftKeyboard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2JV3SES_RYeSNwJwHgEYzQ/zh-cn_image_0000002810523610.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F3E675C693458D7CE6AB2DE1206D57D87330BD14693765B764413BF5F74697)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/NU2YAizcRYucZDVbBJ2lYg/zh-cn_image_0000002812744764.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1709F2F6D633AC3AB494CF4A99B7284964C27A94A3797541E208901F087F1F4F)
 
 ## 获取弹出框的状态
 
@@ -762,5 +762,5 @@ export struct GetDialogStatus {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/3imc7Xj2T-KZHIC4dEFvQw/zh-cn_image_0000002838483547.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1512C4AD1249516106D82EDE17B330F9D061CC9ACCC585346EE24075917F6F60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/EV3CaVODQNiiFn7BlwG9Vg/zh-cn_image_0000002840744613.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=522B892990F5FEFECBAC1531CDB6293409B2D1CD414A26CC2F2890F79A4A269E)
 

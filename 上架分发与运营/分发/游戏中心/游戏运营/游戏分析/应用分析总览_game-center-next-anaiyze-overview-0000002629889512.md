@@ -4,8 +4,8 @@
 
 ## 应用分析总览
 
-1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DINvFXN2Q6aJMm-T1LKxvw/zh-cn_image_0000002738452876.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8962D7C340C430008E470B0F378E93DE791EAC10BF05BA5B6D86C46EFE1A0A9)，选择需要分析的应用。
-2. 选择"分析 > 概览 > 所有应用概览"，页面默认展示所有HarmonyOS应用的分析总览数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/jZ8bs_EZQYOeunHavjoojw/zh-cn_image_0000002739902016.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82D1F8DAD614D5646BFC0DDFAFAE54624B14709D61F1EEB0BF69376EC0B19E7)
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，选择"应用管理"，点击应用名称右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NQPRJ1q-TTOvqF2uwYmRlQ/zh-cn_image_0000002738452876.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB42B94E2373DA086AF3FF82033E17202DBCA3B8BFF734111A619B54FE632C8D)，选择需要分析的应用。
+2. 选择"分析 > 概览 > 所有应用概览"，页面默认展示所有HarmonyOS应用的分析总览数据。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KO74FZewS6uAhR8hBrMWQA/zh-cn_image_0000002825376137.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B257F9EC290565BAAF2BFE7D9E05D79FCF8936DC88DD1C72A8DC6E12F24CEC09)
 
    * 点击应用名称，可以查看该应用的概览页面；点击指标数据，可以查看该指标所在的报表页面。
    * 指标数据的上方显示当前时间周期的数据，下方则显示与上一个时间周期相比的数据增减百分比。
@@ -22,10 +22,10 @@
 
 APP核心指标默认展示"有效曝光次数"、"详情页访问次数"、"新下载成功次数"、"详情页转化率"、"安装成功次数"、"安装失败次数"、"卸载次数"、"付费金额"的汇总数据，以及各个数据的环比值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/TuOlLefORBWuGe3vCKBzqQ/zh-cn_image_0000002660644893.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=689507B8F74620F4E0195489B6061812D277ACB592755592D301BAE7879155D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/DnV6J3tXQuCyoQuiS8MxpQ/zh-cn_image_0000002660644893.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9F0F23C775848EC10A3438CFEE35BD214A98A65EE8FDDCFC88BEACD01799E0)
 
 * 点击右上角选择日期范围，时间跨度不得超过180天。您可以选择预定时间段（支持"昨天"、"过去7天"、"过去14天"、"过去30天"、"本周"、"上周"、"本月"和"上月"）或输入自定义范围，界面默认展示过去7天的时间段。日期时间为"北京时间UTC+8"。
-* 点击"选择指标"按钮，可选择展示关键指标，必须选择8个。保存后，下次登录时，会展示上次保存的效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/D4Xm0ZvCRz-cTEtzG-SE5Q/zh-cn_image_0000002660524963.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5062A601238223AA5400F96D9EA3DC0DAA54E4C1D1EAA34756111FF8D7F8E6D9)
+* 点击"选择指标"按钮，可选择展示关键指标，必须选择8个。保存后，下次登录时，会展示上次保存的效果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/d5eggBKpQVWQ2hEvGUGyBg/zh-cn_image_0000002660524963.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F8507873CC42F365BD0EA5FFA4C948EE9A8F26475B63D6B9A7F31542165F2C)
 
 * 每个指标下方都会呈现对应的数据曲线图，曲线图上展示选中的时间内每天的数据，且支持展示环比值。
 * 点击指标数据，可以跳转到该指标对应的报表页面，查看详细数据。
@@ -36,13 +36,13 @@ APP核心指标默认展示"有效曝光次数"、"详情页访问次数"、"新
 
 下拉列表框可选择"有效曝光次数"、"详情页访问次数"、"总下载成功次数"、"新下载成功次数"、"安装成功次数"、"卸载次数"共6个指标。点击"指标说明"可跳转详细介绍各项指标的页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/xRqYm2KSReyAkMY5cbfvbw/zh-cn_image_0000002660524965.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9519004C8A4507727340AF8F6035B5D67C84A776A342B51CB8EEB4141C572DC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/9FpOseIeRc2Ch2w08sc48A/zh-cn_image_0000002660524965.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFE4BA6D3638E29084AC0ADFC04473D8E9262B139BDFDA22B36EBBE7DBC0B42D)
 
 ### TOP5数据
 
 TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展示该指标TOP5名称、数据百分比（当前指标占总指标数的比例）、数据。点击"查看全部"可跳转到指标所对应的报表页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/u0OwzA7TTsKtgc8_12UXyw/zh-cn_image_0000002739745008.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB1809B64A26EAE5CF61CEC71DA75243F77AA941B61C4B76F2E1FBA944C96704)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-Thm3hrCQYW_zlZEqiL_pA/zh-cn_image_0000002739745008.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE9204E7AF8EF1DD27CA3F01A2E3595B4062DDAFFB9275A07E6536F24AB8808)
 
 ### 概览报表当前支持的核心指标
 
@@ -83,7 +83,7 @@ TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展�
 
   您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/SKR1W0RFQTGUWxD4RfH56Q/zh-cn_image_0000002630405644.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBCA8995EC291EC3D8E4F8713C6257E7DE570328D52016C68DEA5FA4D06C101E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/JfrA5X3ZTrC7ZxFlWxwGFg/zh-cn_image_0000002630405644.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F098270FF418BC29CE25091CEC7F89C911B087EA7737FB001DB66796AD471F34)
 
   |指标名称|指标说明|
   |:------|:----------------------------------------------------|
@@ -99,7 +99,7 @@ TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展�
 
   您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/iMPRJz04SOKBH1NyxAtM3w/zh-cn_image_0000002660644897.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAA8DBB57F4102607FB785AC4788CB9DFF725A04B1701BD02007E07648E83588)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/prGil0E4RNq1HKyijTQ6Hg/zh-cn_image_0000002660644897.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6C20D0B1DC5E810B4AFC941074FF58026970D771F3BE0210F858405AE5751F)
 
   |指标名称|指标说明|
   |:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -116,7 +116,7 @@ TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展�
 
   您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8yGDsuJiTyqnC9ZbnznQIw/zh-cn_image_0000002660524967.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=E59D4BF2698BA9F99865475265B5545E235BFC5FB2B9D5541AE186C88A599000)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/EhZAm6tHRq6kczBXjq3PLQ/zh-cn_image_0000002660524967.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B058A7C96566BF4CDCEACBF06C3F4F155C5BBA2C1F09795D18DEE93E09F073)
 
   |指标名称|指标说明|
   |:------|:---------------|
@@ -129,7 +129,7 @@ TOP5数据支持筛选单个指标，按省份、应用版本、机型维度展�
 
   您也可以点击右上角选择预定时间段（例如，过去7天）或输入自定义范围（时间跨度不得超过180天），界面默认展示过去7天的时间段。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/8bddYWJxRmOU3AlWCVIjSA/zh-cn_image_0000002630245736.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=773C811954C4E26B8A7DBFB00D2A85D14EB8DDCCFACA64323ADA9E12ED811786)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/IyR3KvxqSlOrSMHWFYHvrA/zh-cn_image_0000002630245736.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3152C88DB52465B3ACC9F320678F8D16CB5055B01CDA3520E140034BCAC1717)
 
   |指标名称|指标说明|
   |:-------|:-------------------|

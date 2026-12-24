@@ -102,8 +102,8 @@ ChipV2Options定义ChipV2的样式及具体样式参数。
 |名称|类型|只读|可选|说明|
 |:--------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |label|[ChipV2Label](#chipv2label)|否|否|ChipV2文本属性。 **装饰器类型：** @Trace|
-|prefixIcon|[ChipV2Icon](#chipv2icon)|否|是|ChipV2前缀图标。 默认值：不显示前缀图标。 值为undefined时，按默认值处理。 图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。 **装饰器类型：** @Trace|
-|suffixIcon|[ChipV2Icon](#chipv2icon)|否|是|ChipV2后缀图标。 默认值：不显示后缀图标。 值为undefined时，按默认值处理。 说明：当suffixIcon有传入参数时，allowClose属性不生效。 图标为Symbol类型时，非激活态下图标颜色fontColor默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色fontColor默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。 **装饰器类型：** @Trace|
+|prefixIcon|[ChipV2Icon](#chipv2icon)|否|是|ChipV2前缀图标。 默认值：不显示前缀图标。 值为undefined时，按默认值处理。 图标为Symbol类型时，非激活态下图标颜色默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')，fillColor和activatedFillColor对颜色的解析与Image组件保持一致。仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效；非SVG图片不应用默认值。 **装饰器类型：** @Trace|
+|suffixIcon|[ChipV2Icon](#chipv2icon)|否|是|ChipV2后缀图标。 默认值：不显示后缀图标。 值为undefined时，按默认值处理。 说明：当suffixIcon有传入参数时，allowClose属性不生效。 图标为Symbol类型时，非激活态下图标颜色默认值为[$r('sys.color.chip_usually_icon_color')]，激活态下图标颜色默认值为[$r('sys.color.chip_active_icon_color')]。fontSize默认值为16。 图标为Image类型时，fillColor默认值为：$r('sys.color.chip_usually_icon_color')，activatedFillColor默认值为：$r('sys.color.chip_active_icon_color')。fillColor和activatedFillColor对颜色的解析与Image组件保持一致，仅在图片格式为SVG时，fillColor与activatedFillColor属性才生效。 **装饰器类型：** @Trace|
 |allowClose|boolean|否|是|关闭图标是否显示。 当suffixIcon有传入参数时，allowClose不生效；suffixIcon没有传入参数时，allowClose决定是否显示关闭图标。 默认值：true true：关闭图标显示；false：关闭图标不显示。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |closeIcon|[ChipV2CloseIcon](#chipv2closeicon)|否|是|关闭图标的配置，包括无障碍属性配置。当需要自定义关闭图标的大小或无障碍属性时设置此属性。 默认值： - 尺寸默认值：size为ChipV2Size.SMALL时，默认值为$r('sys.float.chip_small_font_size')；其他情况默认值为$r('sys.float.chip_normal_font_size')。 - 无障碍默认值：无无障碍描述。 fontSize不支持百分比设置，传入百分比时按默认值处理。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
 |enabled|boolean|否|是|ChipV2是否可用。 默认值：true true：ChipV2可用；false：ChipV2不可用。 值为undefined时，按默认值处理。 **装饰器类型：** @Trace|
@@ -1109,7 +1109,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/y2RsWSuER46sbdTPf57s8w/zh-cn_image_0000002810366214.png?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D16B782F755FEBECEA244A9293602C33AAA9194FAB9BA3D040AFBBEC91FB20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/IPDoR1c3RBWO_Qno_DAvoA/zh-cn_image_0000002840627229.png?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A381FBB0AC722A5C78350430CA0FFC282BFF77C9EA670E6A2F070455974138F)
 
 ### 示例2（设置ChipV2激活状态）
 
@@ -1176,7 +1176,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/vGZNQcM6T3qT6sFqgoGIyQ/zh-cn_image_0000002838526113.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F27C112C1E5F88D62C316626FB1AFC18660C4CCB8B0E26CCB61327A65B60C1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/gJqa_P3wTB-Ds5395XTejg/zh-cn_image_0000002812587374.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BA7713B4FBF6B1F67C3335D145C5D7FD4AB5FD3A8AEADB28D75910828B9437)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -1237,7 +1237,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/7r98airsQaS8qwR4mp1DMg/zh-cn_image_0000002810526210.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD55069FAFF2275D4BCB96AFDAB36A63AEE74D8599CAF60E10307E52ADDF962F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/u9r-osRcQ_6yN4GVOrmVtw/zh-cn_image_0000002812747378.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C409E5CC0E7346AFA72B5102776880E2E53C6C32705307DD6BDC07E653C9C2C)
 
 ### 示例4（监听ChipV2Options内对象类型属性的内部属性变化）
 
@@ -1282,7 +1282,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ErTufSn5SgyB_PnyxOB1EA/zh-cn_image_0000002838486143.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19377D782180C2EC5F90B7771891F0D5A38DFC4C634623EE2700BE404ACD1E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/MSc8ZfWuQKiyxWv5yWW1dw/zh-cn_image_0000002840747221.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=816495012CCD2558DB370F4CC3D3A3FC5202A180BFEA98449D89AB34B51B54AE)
 
 ### 示例5（设置系统材质样式）
 
@@ -1342,5 +1342,5 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/jqVZ7XDlQ8-6GSwJ-VYShw/zh-cn_image_0000002810366216.png?HW-CC-KV=V1&HW-CC-Date=20261217T121219Z&HW-CC-Expire=31536000000&HW-CC-Sign=9558027DD09A7312B567B36B0E7A70D99DFFFC83B7C371A1D31AE4F00E64FC8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/LSzy4ll9QiWAqK16_bugnQ/zh-cn_image_0000002840627231.png?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED132430243AABF0A6FFBF8DCBDB5E4F1D29D46D8C5CC5AAAAA211B4E5E32B97)
 

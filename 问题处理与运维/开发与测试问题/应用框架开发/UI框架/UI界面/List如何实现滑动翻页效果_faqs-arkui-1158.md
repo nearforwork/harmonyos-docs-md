@@ -61,7 +61,7 @@ List有无enablePaging类似的方法？Scroll嵌套List后的enablePaging会失
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/glRUpfg2SqCKn_hA_KOpRw/zh-cn_image_0000002628569770.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DF6A3F6C44856F4299F20B9B1952929DDBAFD47062A19BAB1E2B5CC364BEE4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/glRUpfg2SqCKn_hA_KOpRw/zh-cn_image_0000002628569770.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=B92BE3187736C44AE26EF9A688CD609D77E6451160B8345D0629685907ECBFF8 "点击放大")
 * **方案二** ：自定义实现List翻页效果。通过onAreaChange获取List的高度，在onTouch回调中实现滑动翻页逻辑，手指按下时，获取当前List的滚动偏移量，手指抬起时，根据手指滑动方向决定向前或向后滚动一个List高度的距离。示例代码如下：翻页判定条件为手指滑动List的距离超过List高度的三分之一。
 
   ```ts
@@ -135,5 +135,5 @@ List有无enablePaging类似的方法？Scroll嵌套List后的enablePaging会失
 
   效果如下：实现整页滑动以及点击Item自动移动至屏幕中间：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/1oEhZbSZRCeOhyBhzFzPJg/zh-cn_image_0000002628409866.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=A912A1A4324874955E6231C929E734387AA9C0AE3D5F82F6259C5AE2C576D559 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/1oEhZbSZRCeOhyBhzFzPJg/zh-cn_image_0000002628409866.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E87CD2129E2CF083F24D9400A68B943955FA4C3C3C5CEDAF9DBEF8EDD0E6C7 "点击放大")
 

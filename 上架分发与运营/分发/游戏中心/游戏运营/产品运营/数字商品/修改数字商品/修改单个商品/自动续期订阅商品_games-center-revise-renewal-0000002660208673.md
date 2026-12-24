@@ -27,14 +27,14 @@
    > * 如果对商品进行涨价，且对当前订阅者生效，系统会对已订阅用户发送涨价通知，如用户未进行确认将不再自动续期。降价则不需要用户确认。
    > * 当华为数字商品服务新增上线国家后，如果开发者未重新确认保存商品价格，新上线国家的价格会受到汇率变动而变动（已上线国家价格不受影响）。只有当您重新确认保存商品价格后，新上线国家的价格才会固定下来，不再受汇率变动影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/HJ3T_0agRz21ByCqDkVDQQ/zh-cn_image_0000002449418293.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE308CDD8A7257E0AE886DF9FD2B185779DB9BBA0A3C65953A5B167027C398D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/D0tmCrzeTGG_YtLV7yl7sw/zh-cn_image_0000002449418293.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A07D94E4AC58867EF69DAE2094B1E7136EF73A9D1D3AE9E6317E0F893449A19)
 
    c）点击"保存"后，需在如下弹窗中确认新价格的生效对象，默认选择只针对新用户生效（对已有订阅老用户保持原价）。你可选择将涨价后的新价格应用于已有的订阅用户。
    > 注意
    >
    > 将涨价后的新价格应用于已有的订阅用户将触发系统涨价通知消息，如果用户没有进行确认，将自动取消订阅。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/hYwvOfAoRfyPh-F6bSu1WA/zh-cn_image_0000002415979308.png?HW-CC-KV=V1&HW-CC-Date=20261110T023231Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1F60DF1011FBB2C55D02DE98E2C53A5CC835CB48A1C60E0AEC0C338FCACEC11)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/fsuFmnajTMiOehmuUpnRNg/zh-cn_image_0000002415979308.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F167EC1C4EB0679111F5986F7A027EB26F7DCDFF5D7CBD49B70E471B43AF40)
    * 商品促销价格
 
    您还可根据您的促销策略设置商品促销价，详情请参见[设置促销价格](https://developer.huawei.com/consumer/cn/doc/app/games-center-promotion-renewal-0000002629889496#ZH-CN_TOPIC_0000002629889496)。

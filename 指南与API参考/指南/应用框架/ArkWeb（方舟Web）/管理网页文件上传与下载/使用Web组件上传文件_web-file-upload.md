@@ -60,7 +60,7 @@ struct WebComponent {
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/jE842ujZQJ2ts9KT057Y5A/zh-cn_image_0000002838483945.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=6387576BF93B192FED0963303517B607D2E515160E4675D9C585E225259CC8F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/_Psbfj5lQP-CPyRiks_pAw/zh-cn_image_0000002840745007.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DDEFB6B2B20B91C7A9B1AACA1C569E0A14FC991F70796C33812ADD4C30E2A3C)
 
 ## 使用onShowFileSelector拉起图库
 
@@ -122,7 +122,7 @@ struct WebComponent {
   </html>
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/pq7s5-ugR_CYXp7s_oPn9Q/zh-cn_image_0000002810364018.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=974707958FC70CA2066AD087787A00A710D40CE15C918FE1918DFC2C8527DC95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/IvvQzze1SG2dgTjmLwZ3Ug/zh-cn_image_0000002840625015.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C088A31C9DC17057A4E0966818BE13002658A02E955EB943664DBD60D00A83E3)
 
 ## 使用onShowFileSelector拉起相机
 
@@ -220,7 +220,7 @@ HTML页面代码
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/YYrQtMJyQxCOiV1sR8oxrw/zh-cn_image_0000002838523915.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D63BE74C6580F8BFC2E9F57DB10C872988BBE9E059509D511A74BC481A54C4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/nFX6T0OmQX6JyCBoQ4yZhg/zh-cn_image_0000002812585162.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB019B6FC7E038E3BC1FDFAC5592306918F7BA72D9D9024DAC89361427CD3A1E)
 
 ## 使用ArkWeb默认的方式处理文件上传请求
 
@@ -315,7 +315,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/MpbQtAtNT7ub4SJVqUXSaQ/zh-cn_image_0000002810524014.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=71411C264B3996D83F3CAD13DA870843D1A7E9DE8BE566C5417E04ADCF6A2CDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8F7HEhl_T6ObUiB0nzDb7Q/zh-cn_image_0000002812745164.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE21BD3C54DB751949C67CDACD90B41BB5BDF5102E1453023D5D62A2367999D9)
 
 ## 自定义处理JS接口拉起的文件请求
 
@@ -467,7 +467,7 @@ struct WebComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/HfuDukm0Ty2HlPi0R3KFGQ/zh-cn_image_0000002838483947.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB281CF8977071A05434D7A26AF0BF01F4384BD600307347215D49745E7965DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/vw56KiJcQC6xyOBaxPbx3g/zh-cn_image_0000002840745009.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=1176121C8D61F141D99A2682FEF1F417052E0349952D506558FBBADE403C5992)
 
 样例以HTML中的showSaveFilePicker()配合ArkTS中documentViewPicker.save()方法为例。
 

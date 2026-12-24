@@ -10,4 +10,3 @@
 * **[窗口开发术语](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-terminology)**   
 * **[窗口开发常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-faqs)**   
 * **[窗口开发常见日志问题与定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-log-faqs)**   
-* **[ohos-window CLI工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/window-cli)**   

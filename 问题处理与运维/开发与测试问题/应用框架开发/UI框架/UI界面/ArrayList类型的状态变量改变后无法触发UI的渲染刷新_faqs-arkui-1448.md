@@ -54,7 +54,7 @@ struct ArrayListPage1 {
 
 运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mjr-xtjjSxi1bRVDo63jDQ/zh-cn_image_0000002628604260.png?HW-CC-KV=V1&HW-CC-Date=20261218T030516Z&HW-CC-Expire=31536000000&HW-CC-Sign=D61B7D8511BB9835DD57A5BF92B0DAC027767A9F97654F48C76B18ACC97A5242 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/mjr-xtjjSxi1bRVDo63jDQ/zh-cn_image_0000002628604260.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFE0BC5B91D6D57D90BB3F2CFE193A60AA450B12832E401A13B02971A8BDC4C "点击放大")
 
 ## 背景知识
 

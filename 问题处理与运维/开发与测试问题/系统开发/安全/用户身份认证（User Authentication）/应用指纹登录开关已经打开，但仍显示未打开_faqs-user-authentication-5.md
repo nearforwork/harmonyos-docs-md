@@ -4,7 +4,7 @@
 
 APP内开启指纹登录功能，验证指纹和登录密码之后返回到设置界面，设置界面显示为关闭状态，但功能实际已启用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/dhHunOKQSJSNUTWkKlbJgA/zh-cn_image_0000002628769788.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D47603B8092EADAE8262FC34EB137CA9E5796315176125759731E6AD684B119 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/dhHunOKQSJSNUTWkKlbJgA/zh-cn_image_0000002628769788.png?HW-CC-KV=V1&HW-CC-Date=20261224T071147Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE699FB2FA6FA775F73FF40859EA88977545DF602AD21AD3C362FE7574700963 "点击放大")
 
 ## 背景知识
 

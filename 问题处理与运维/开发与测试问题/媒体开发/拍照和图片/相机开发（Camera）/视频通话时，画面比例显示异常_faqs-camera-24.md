@@ -4,7 +4,7 @@
 
 视频通话时，画面比例显示异常，画面明显被拉长了。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/J-Z0cXhoQg6h5bnClUZzUw/zh-cn_image_0000002658911779.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=77FB48F1C30BEE9B39FEAD0BD6508FF270043B2463BE2ADBD5F6B112425D802D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/J-Z0cXhoQg6h5bnClUZzUw/zh-cn_image_0000002658911779.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A24E7D5E433474C8BEF30D8626FD22C191FDA697EF44CEFE304DAA309DBF26 "点击放大")
 
 ## 背景知识
 
@@ -257,7 +257,7 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/5LdqytFTTJKMOqIHLi_hsw/zh-cn_image_0000002628392564.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D6FC46E2B7773192D0B82E337D916960C18C8E67FDFB4E4FF1A7BD83E0731D7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/5LdqytFTTJKMOqIHLi_hsw/zh-cn_image_0000002628392564.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B79788798C3BEA62D7DD7F0233343F1EC02021B8382000A85352B52FF68C284 "点击放大")
 * 方案二：根据XComponent的宽高比调整使用的Profile。
 
   ```ts
@@ -430,5 +430,5 @@
 
   效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NYeoaDLSSASBXIrk-tTseA/zh-cn_image_0000002658791841.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=0607C3EA6C6E6C1033F2D0DAF07C7494DC4E548589685C0F14E163DB5E657EB6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/NYeoaDLSSASBXIrk-tTseA/zh-cn_image_0000002658791841.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD492FF5EA29FDF434B347970D0465127E110EC4D54B5B0539A3699006E22303 "点击放大")
 

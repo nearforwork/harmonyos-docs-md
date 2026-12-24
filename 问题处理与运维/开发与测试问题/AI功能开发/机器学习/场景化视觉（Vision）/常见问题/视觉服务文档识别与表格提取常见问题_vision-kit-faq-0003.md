@@ -66,3 +66,11 @@ struct DocScanPage {
 
 **A：** 调用[DocumentScannerController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-document-scanner#documentscannercontroller)的[isSheetDetectionSupported](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-document-scanner#issheetdetectionsupported)方法检测当前设备是否支持表格提取。若返回false，则当前设备不支持表格提取功能，无法生成Excel格式文档。文档扫描控件仅支持手机和平板设备。
 
+**Q：应用接入文档扫描控件[DocumentScanner](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-document-scanner)后，扫描页偶尔加载不出来、界面一片白，如何解决？**
+
+**A** ：根据[文档扫描开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/vision-documentscanner)的约束与限制，文档扫描控件不允许被其他组件或窗口遮挡，扫描页面上叠加半透明引导遮罩、悬浮按钮、Dialog等，都会导致底层[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)加载失败、界面一片白。扫描页保持控件区域干净即可。控件仅支持手机和平板设备，接入前可用[canIUse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-syscap)('SystemCapability.AI.Component.DocScan')兜底校验设备是否支持。
+
+**Q：文档扫描控件扫描完成、点击"完成"按钮后，onResult回调一直不触发、扫描结果拿不到，如何解决？**
+
+**A** ：文档扫描控件底层是[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)，承载控件的页面一旦从导航栈pop，UIExtensionAbility会跟着销毁，[onResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-document-scanner)回调随之丢失。点击"完成"按钮的瞬间如果业务侧立即pop()，就会出现收不到结果的情况。正确做法是把退页动作放进onResult回调里，拿到uris处理完再退。code为-1表示用户主动取消（无结果返回），不是异常，可以在这个分支执行退页。onResult返回的uris是临时文件，需要立即复制进应用沙箱，否则下次启动文件就失效了。saveType可区分结果是JPG/PDF还是表格的Excel，DOC和SHEET的保存选项互相独立。
+

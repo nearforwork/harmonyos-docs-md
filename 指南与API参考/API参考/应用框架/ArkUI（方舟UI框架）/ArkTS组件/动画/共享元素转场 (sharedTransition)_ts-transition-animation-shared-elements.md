@@ -111,5 +111,5 @@ struct PageBExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qDcr_v9lR_imFSPYyeeWHw/zh-cn_image_0000002810526132.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121224Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A8C230904717F2DA6073F8600F2853F5426687F6F1C0B9DA6141AC53BB9A7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Cx-ERa9DR66dg6wi2D1XhA/zh-cn_image_0000002812747300.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3608FC8E4A77F254C740CCB3D2DD39814B589CF933794FC8655C5742D702CBD)
 

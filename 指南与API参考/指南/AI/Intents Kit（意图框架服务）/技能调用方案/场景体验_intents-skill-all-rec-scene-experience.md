@@ -28,5 +28,5 @@
 
 开发者将应用内的功能声明接入意图框架后，用户可以通过小艺直接打开相应功能页面，比如"打开XX视频的会员中心"，可直接拉起对应页面，实现一步直达。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/UWE-qdWwTIekgKf0Iw4npQ/zh-cn_image_0000002838525217.png?HW-CC-KV=V1&HW-CC-Date=20261217T121124Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36832CA0593C1E47647F21EF1651ADB208EBAD90CF9FC25A42BAF0AAAFC37F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Bfn1vJU3SEmLIFstro9uUQ/zh-cn_image_0000002812586464.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D514D4C0C46B420FA8A9C81ADC820A30B5B70276189CBEDC3C46F8039109D9B)
 

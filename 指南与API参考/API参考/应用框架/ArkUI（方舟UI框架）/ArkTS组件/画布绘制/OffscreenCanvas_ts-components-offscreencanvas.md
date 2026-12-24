@@ -117,7 +117,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/CxDfaCysSmeUIIcfUG6Piw/zh-cn_image_0000002838485997.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=752ACED381D1837F3C44656B1F578F5F262A365BF9126BA77AFC7D073309A5C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/7XGBjzKpSd2dtEGtZjx7uw/zh-cn_image_0000002840747075.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDEE2310D761EB356A98433321D17E5A7CA6D9D3C3A2922962F29AFDE63EC5FA)
 
 ### height
 
@@ -157,7 +157,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/PZjzzWG-SXuRpJT7fLwimg/zh-cn_image_0000002810366070.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C556340089502F9115016F06D6712641DBAF80E2EBEA4ABA1D5B506BEE0F21C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/60KjGd_NQYqQErar_Q1kwg/zh-cn_image_0000002840627083.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=20713733C979FC3FCD9D8316BA867D0E790E465E2D9A83BDDB07CC9DC5A584C8)
 
 ## 方法
 
@@ -222,7 +222,7 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ITbIdvKETh6epxUp7Bf2UQ/zh-cn_image_0000002838525969.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7569C949DDDC86656DC13B36DB7D7831D101668E2F76402F320C9E9FF809EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/WdHhw6JDQpComRV0rCMOlA/zh-cn_image_0000002812587228.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=906345E36D8D7402E7DC78FC7A0A998DF3E13CCE43A7EA16069D22E17603E369)
 
 ### getContext^10+^
 
@@ -305,7 +305,7 @@ struct OffscreenCanvasExamplePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/2rjlwppGQu2NkZa4xAHWNw/zh-cn_image_0000002810526066.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5C3218A19F789E78B5ACFBDBAC69AD7E387FF07C160C9D6C0A208CCA9B763B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1Lts-PpPQS2bgzvun3ilYQ/zh-cn_image_0000002812747234.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC42ACD72B1C8C5212E7063F7B0E1A69E5B9D15270220072EF653B5910D60839)
 
 ## OffscreenCanvas支持并发线程绘制
 
@@ -419,5 +419,5 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/CdB4bExjSWKL37ZWeGTF2g/zh-cn_image_0000002838485999.png?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4135A392FD539E9D901D7E6838701494AFB7E58F8EB67F883D4E8A746CC3897E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Seu5LzeERY6laiY5qsymHA/zh-cn_image_0000002840747077.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FA0E69B7960C4CF7F3955A7A85280F68AFBE7406B8E9073B2D1F493E9D27D7)
 

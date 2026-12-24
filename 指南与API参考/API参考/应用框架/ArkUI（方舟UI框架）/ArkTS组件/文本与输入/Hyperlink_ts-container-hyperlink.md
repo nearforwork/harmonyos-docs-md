@@ -91,5 +91,5 @@ struct HyperlinkExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/eIfAMmfNR6WmxgrYmxDWUQ/zh-cn_image_0000002810525938.png?HW-CC-KV=V1&HW-CC-Date=20261217T121211Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC9D16F75220F1B934D31B3059431CF0B411CD3E5E5BF2514E39684FB654A41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/QC6pepLPTE6gBYDR4xjOfw/zh-cn_image_0000002812747102.png?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=66488074B1FC710FD5E682445CD25712347E74584FF2DBDB16BFE427A7C4195E)
 

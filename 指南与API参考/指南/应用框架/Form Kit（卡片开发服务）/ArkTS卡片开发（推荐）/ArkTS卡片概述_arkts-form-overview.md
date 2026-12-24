@@ -10,7 +10,7 @@
 
    **图1** 卡片工程结构对比
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/fzSEO_DtRO-5Ei10GvqalQ/zh-cn_image_0000002810524082.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6CC3801D93CD70B9AA37BEF443827C4738A21DF98157F9EC6E90E69DF6A2AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/J80SSoO7TxyIcMdhAXDYnw/zh-cn_image_0000002812745232.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=871FBD3C4CBA7E9D97064E1862A0011FD3F9BA45626BF62A3494EA13F6369BA7)
 2. 卡片能力增强
 
    * 新增了动效的能力：ArkTS卡片开放了[属性动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animatorproperty)和[显式动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explicit-animation)的能力，使卡片的交互更加友好。
@@ -29,11 +29,11 @@
 
 **图2** ArkTS卡片实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/gv8uxjb7QV2PnUGtOsT55Q/zh-cn_image_0000002838484015.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8F32C4EE4206E8F13F491EE8DF72470968EB1C7958ECA02CB863AB496AE7D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/is1xgTBARLWISoZhkSN2hQ/zh-cn_image_0000002840745077.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFC006FB12BB5EFF410A3B4683A1949F066977CD18BF13706AF7B20A9148DB4)
 
 **图3** ArkTS卡片渲染服务运行原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/LHlwUEC8TNqL82nPNqM3MA/zh-cn_image_0000002810364088.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D91CC663690643884147940DA268A5A5E26348F6E10F4FF19C3DF6A117BAFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/6wP0ARW6TcKsWnbw1krwEQ/zh-cn_image_0000002840625087.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=55531C9FC7B3266D4EB0E7BC09F85BB8061C210499B354E98BA99E616E91D244)
 
 与JS卡片相比，ArkTS卡片支持在卡片中运行逻辑代码，为确保ArkTS卡片发生问题后不影响卡片使用方应用的使用，ArkTS卡片新增了卡片渲染服务用于运行卡片页面代码widget.abc，卡片渲染服务由卡片管理服务管理。卡片使用方的每个卡片组件都对应了卡片渲染服务里的一个渲染实例，同一卡片提供方的渲染实例运行在同一个ArkTS虚拟机运行环境中，不同卡片提供方的渲染实例运行在不同的ArkTS虚拟机运行环境中，通过ArkTS虚拟机运行环境隔离不同卡片提供方卡片之间的资源与状态。开发过程中需要注意的是globalThis对象的使用，相同卡片提供方的卡片globalThis对象是同一个，不同卡片提供方的卡片globalThis对象是不同的。
 
@@ -55,7 +55,7 @@ ArkTS卡片中提供了[postCardAction](https://developer.huawei.com/consumer/cn
 
 **图4** ArkTS事件交互实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/1Vi-wzLYTGa4o-yVCAc-LQ/zh-cn_image_0000002838523985.png?HW-CC-KV=V1&HW-CC-Date=20261218T083432Z&HW-CC-Expire=31536000000&HW-CC-Sign=000A9DEECBE8C2460D2B80DC3636AB5B80DD9BB7AF77FA8CFA773BED57F0F425)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/kQdaI_WzSnms-SSUVTZ-tg/zh-cn_image_0000002812585232.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF01EC5E980052A495E083C7857F467955C94CA5B9DEB2B7F43037478413F10)
 
 动态卡片事件的主要使用场景如下：
 

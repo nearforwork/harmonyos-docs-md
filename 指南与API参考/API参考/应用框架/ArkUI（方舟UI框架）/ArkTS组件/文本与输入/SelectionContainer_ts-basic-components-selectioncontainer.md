@@ -522,7 +522,7 @@ struct SelectionContainerExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/t-r0e-GDR6W5dPR8Br5GXQ/zh-cn_image_0000002838525835.png?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F293E17CCC675A5D2D04EA05E1C7FB4544DFDD54EC9303C85BC0AACD65144A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9vtkbE_FSn2uSWvaBJ8PEg/zh-cn_image_0000002812587092.png?HW-CC-KV=V1&HW-CC-Date=20261221T083149Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A09C982FBA3D792A1B93646E5F4CECFBE65D1C89225CD167BC1A34D6AC8A51)
 
 ### 示例2（绑定自定义选择菜单）
 
@@ -623,7 +623,7 @@ struct SelectionContainerExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/W4XTRIm-QVW1qSLqCT331Q/zh-cn_image_0000002810525932.png?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE21B73BD0EB63278A120756A9C16CE6B404E096615E6F855A73CB2CFDF712C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/eR4OH0VKRoCAF7tJkAwudw/zh-cn_image_0000002812747096.png?HW-CC-KV=V1&HW-CC-Date=20261221T083149Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B3AB6B9002E1E2A5B697EB65135126066F7C0B1997B742A8AA3E70E6F5DDCF)
 
 ### 示例3（扩展菜单选项）
 
@@ -768,7 +768,7 @@ struct SelectionContainerExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/LIlpVOscQ0e_4zEb1OEnWQ/zh-cn_image_0000002838485865.png?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2B7C8228D3F1B0EB95CCE27A47362C803CD207109FA4437C917B2930C19AEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/X2W4smfVRKOLku3f36JV8A/zh-cn_image_0000002840746941.png?HW-CC-KV=V1&HW-CC-Date=20261221T083149Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ED0F409AC85980AD054526220817C730E0A06BC02D0B68BF2D58F862135E15E)
 
 ### 示例4（通过控制器关闭选择菜单与清除文本选中）
 
@@ -827,5 +827,5 @@ struct SelectionContainerControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/MesPcOIWQdm-5SaX80GjQg/zh-cn_image_0000002810365938.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121209Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACCEDD0A3ED368724C96ADAC7F7AEA16F51CCC40EE2C0429300DEFE44E3E3959)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/DOhKaRKIQVqP3ke_4PLXOQ/zh-cn_image_0000002840626949.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083149Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEF8FE522E34D1A826B8932D73502D61F080B20AB67A4FB8FB510F36CC93D4B)
 

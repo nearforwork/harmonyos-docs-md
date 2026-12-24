@@ -8,16 +8,13 @@
 
 ## 客户端展示效果
 
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-|**游戏中心首页**|  |
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/ty_q0oduS32KTbT58cyzhA/zh-cn_image_0000002630405638.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=48DBF930954927D3089E35228F82E35511C7BAF44BE9DFC58C954518CF76C528)|  |
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/LmXCwl-6RWaCFhIQeBxr4w/zh-cn_image_0000002820174767.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64A6BEDD882FAA06908E7AAE0E0D77E524CD3DB380642E114B93FD4228DA758)
 
 ## 个人中心入口
 
 畅游个人中心入口在" 游戏中心 > 我的 > 常用服务 > 畅游"，玩家可以在此处查看自己的剩余时长信息。
 
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7YTHKRpZSy-0kuaI25RnuA/zh-cn_image_0000002660644891.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF251E5C952A532891A77FD61E242C549572128124B7A1C1EBC71FEEEA100FBC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/LWiJ7911T9qZ6i5h8olqBw/zh-cn_image_0000002630245730.png?HW-CC-KV=V1&HW-CC-Date=20261110T023230Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E3020F9F55D537CDC50FC02F5B117EABCA30316115C193AA5A3750074D15DD)|
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/AwT8eQ9xS0GIXXEHc5Lvrw/zh-cn_image_0000002820175637.png?HW-CC-KV=V1&HW-CC-Date=20261224T140030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8708D958929738BCC904BF72DF9BB48DFD4528FAF003DDEEF3DA4A4E09A211)
 
 ## FAQ
 

@@ -33,7 +33,7 @@ UserAuthIcon是一个ArkTS自定义组件（@Component struct），封装了认�
 * **onAuthResult**：认证结果回调。
 * **onIconClick**：图标点击回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/19rdJhUKQsGlc5WydJJGZg/zh-cn_image_0000002810526674.png?HW-CC-KV=V1&HW-CC-Date=20261217T121238Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC4206077CFC76E4E91DB64E4F8B3536272429B07DF6A29182C34DDBEB0CD30A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/LSkkHeTEQN2xFyvo8Vdtbg/zh-cn_image_0000002812747842.png?HW-CC-KV=V1&HW-CC-Date=20261221T083231Z&HW-CC-Expire=31536000000&HW-CC-Sign=5489EFCD47A61AA2697C3A46BFC48C5837B8CAD5B0214C5CDCB59BA37B705CB7)
 
 ## API组合使用关系说明
 
@@ -179,9 +179,9 @@ struct Index {
 
 **人脸认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/_OPxHzmOTMWUxowBrLf_sQ/zh-cn_image_0000002838486607.png?HW-CC-KV=V1&HW-CC-Date=20261217T121238Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFBDFAA49205D6D2045A798AAE905402F7187C1B97662FF154A0A2D0BD94C81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/q-fLYoHXRvWYrLu_OZ08hQ/zh-cn_image_0000002840747685.png?HW-CC-KV=V1&HW-CC-Date=20261221T083231Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC4A078659C9B4D437DF96C6AED76F06FD642D14A367D9E6DAF0C00DFB63F07)
 
 **指纹认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/uGMp3b7bRmqfjduRLlZYNg/zh-cn_image_0000002810366680.png?HW-CC-KV=V1&HW-CC-Date=20261217T121238Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82015454E7706F6D0E56A6F30BE10D5BF0C439449E9C50F1466B79F9C8AA320)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/aMWBw8SORy6e_i63oCv4dg/zh-cn_image_0000002840627699.png?HW-CC-KV=V1&HW-CC-Date=20261221T083231Z&HW-CC-Expire=31536000000&HW-CC-Sign=9641FAE0E4ECBB702328F71850465318BEB0C3324E4B9B9FAD6095AA78CDB275)
 

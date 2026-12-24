@@ -202,7 +202,7 @@
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IJRI_vutTN2M1hpQSDzrUw/zh-cn_image_0000002628398424.png?HW-CC-KV=V1&HW-CC-Date=20261218T061634Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D2D0C6810904ED91BD8D6669C0FFD3FFB2812F7E2E7ED25F40995988EB9E92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IJRI_vutTN2M1hpQSDzrUw/zh-cn_image_0000002628398424.png?HW-CC-KV=V1&HW-CC-Date=20261224T062303Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BAC8D7CEA0D7EF530B037A98843AD815D715DEDBD3E11EED2F3DCDCBB53AC57 "点击放大")
 
 ## 常见FAQ
 

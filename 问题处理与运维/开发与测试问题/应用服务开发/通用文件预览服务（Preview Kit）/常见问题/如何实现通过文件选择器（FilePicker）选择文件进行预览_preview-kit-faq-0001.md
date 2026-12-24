@@ -50,7 +50,7 @@
    }
    ```
 
-3. 通过filePreview.[canPreview](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/preview-arkts#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/api/preview-arkts#openpreview)打开预览窗口。
+3. 通过filePreview.[canPreview](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/preview-arkts#canpreview)判断文件是否可以预览，通过filePreview.[openPreview](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/preview-arkts#openpreview)打开预览窗口。
 
    ```ts
    // 根据文件的uri判断文件是否可以预览

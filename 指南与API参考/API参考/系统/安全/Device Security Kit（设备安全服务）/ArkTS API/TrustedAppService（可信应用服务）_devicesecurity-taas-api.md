@@ -382,9 +382,9 @@ import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
 // device_id 需要指定为 Bigint类型
-let device_id_tt = 12581;
+let deviceId: number = 12581;
 // userdata的长度需要超过16个Bytes，最大长度为127 Bytes
-let user_data = "test_user_data_0000"
+let userData: string = 'test_user_data_0000';
 let properties2: Array<trustedAppService.AttestParam> = [
   {
     tag: trustedAppService.AttestTag.ATTEST_TAG_DEVICE_TYPE,
@@ -392,13 +392,13 @@ let properties2: Array<trustedAppService.AttestParam> = [
   },
   {
     tag: trustedAppService.AttestTag.ATTEST_TAG_DEVICE_ID,
-    value: BigInt(device_id_tt)
+    value: BigInt(deviceId)
   },
 ];
 let options2: trustedAppService.AttestOptions = {
   properties: properties2,
 };
-await trustedAppService.initializeAttestContext(user_data, options2).then(
+await trustedAppService.initializeAttestContext(userData, options2).then(
   (returnResult: trustedAppService.AttestReturnResult): void => {
     let chains = returnResult.certChains as Array<string>;
     for (const item of chains) {
@@ -707,39 +707,41 @@ import { trustedAppService } from '@kit.DeviceSecurityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
+async function compressSecImage(): Promise<void> {
+  const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
 
-let properties: Array<trustedAppService.SecImageProcParams> = [
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
-    value: trustedAppService.SecImageProcOperation.SECIMAGE_COMPRESSION,
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_JPEG, // 安全图像压缩命令返回的图像格式为：JPEG 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_COMPRESSION_QUALITY,
-    value: 90, // 实际使用请替换为业务场景需要的压缩质量
-  },
-];
-let procParams: trustedAppService.SecImageProcParamsArray = {
-  properties: properties,
-};
-await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
-  (returnResult: trustedAppService.SecImageBuffer): void => {
-    let returnSecImageBuffer = returnResult.secImage;
-  }
-).catch(
-  (error: BusinessError): void => {
-    let err = error as BusinessError;
-    hilog.error(0x0000, 'testTag', `Failed to process secureImage compression, code:${err.code}, message:${err.message}`);
-  }
-);
+  let properties: Array<trustedAppService.SecImageProcParams> = [
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
+      value: trustedAppService.SecImageProcOperation.SECIMAGE_COMPRESSION,
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_JPEG, // 安全图像压缩命令返回的图像格式为：JPEG 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_COMPRESSION_QUALITY,
+      value: 90, // 实际使用请替换为业务场景需要的压缩质量
+    },
+  ];
+  let procParams: trustedAppService.SecImageProcParamsArray = {
+    properties: properties,
+  };
+  await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
+    (returnResult: trustedAppService.SecImageBuffer): void => {
+      let returnSecImageBuffer = returnResult.secImage;
+    }
+  ).catch(
+    (error: BusinessError): void => {
+      let err = error as BusinessError;
+      hilog.error(0x0000, 'testTag', `Failed to process secureImage compression, code:${err.code}, message:${err.message}`);
+    }
+  );
+}
 ```
 
 **安全图像裁剪示例：**
@@ -749,39 +751,41 @@ import { trustedAppService } from '@kit.DeviceSecurityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
+async function cropSecImage(): Promise<void> {
+  const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
 
-let properties: Array<trustedAppService.SecImageProcParams> = [
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
-    value: trustedAppService.SecImageProcOperation.SECIMAGE_CROPPING,
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像裁剪命令返回的图像格式为：YUV420 NV21 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_CROP_REGION,
-    value: { x : 0, y : 0, width : 320, height : 240 }, // 实际使用请替换为业务场景需要的裁剪区域范围
-  },
-];
-let procParams: trustedAppService.SecImageProcParamsArray = {
-  properties: properties,
-};
-await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
-  (returnResult: trustedAppService.SecImageBuffer): void => {
-    let returnSecImageBuffer = returnResult.secImage;
-  }
-).catch(
-  (error: BusinessError): void => {
-    let err = error as BusinessError;
-    hilog.error(0x0000, 'testTag', `Failed to process secureImage cropping, code:${err.code}, message:${err.message}`);
-  }
-);
+  let properties: Array<trustedAppService.SecImageProcParams> = [
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
+      value: trustedAppService.SecImageProcOperation.SECIMAGE_CROPPING,
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像裁剪命令返回的图像格式为：YUV420 NV21 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_CROP_REGION,
+      value: { x : 0, y : 0, width : 320, height : 240 }, // 实际使用请替换为业务场景需要的裁剪区域范围
+    },
+  ];
+  let procParams: trustedAppService.SecImageProcParamsArray = {
+    properties: properties,
+  };
+  await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
+    (returnResult: trustedAppService.SecImageBuffer): void => {
+      let returnSecImageBuffer = returnResult.secImage;
+    }
+  ).catch(
+    (error: BusinessError): void => {
+      let err = error as BusinessError;
+      hilog.error(0x0000, 'testTag', `Failed to process secureImage cropping, code:${err.code}, message:${err.message}`);
+    }
+  );
+}
 ```
 
 **安全图像压缩并裁剪示例：**
@@ -791,43 +795,45 @@ import { trustedAppService } from '@kit.DeviceSecurityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
+async function compressAndCropSecImage(): Promise<void> {
+  const srcSecImageBuffer = new ArrayBuffer(461844);// 实际使用请替换为Camera Kit获取到的安全图像buffer
 
-let properties: Array<trustedAppService.SecImageProcParams> = [
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
-    value: trustedAppService.SecImageProcOperation.SECIMAGE_COMPRESSION_AND_CROPPING,
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
-    value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_JPEG, // 安全图像压缩并裁剪命令返回的图像格式为：JPEG 格式
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_COMPRESSION_QUALITY,
-    value: 90, // 实际使用请替换为业务场景需要的压缩质量
-  },
-  {
-    tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_CROP_REGION,
-    value: { x : 0, y : 0, width : 320, height : 240 }, // 实际使用请替换为业务场景需要的裁剪区域范围
-  },
-];
-let procParams: trustedAppService.SecImageProcParamsArray = {
-  properties: properties,
-};
-await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
-  (returnResult: trustedAppService.SecImageBuffer): void => {
-    let returnSecImageBuffer = returnResult.secImage;
-  }
-).catch(
-  (error: BusinessError): void => {
-    let err = error as BusinessError;
-    hilog.error(0x0000, 'testTag', `Failed to process secureImage compression and cropping, code:${err.code}, message:${err.message}`);
-  }
-);
+  let properties: Array<trustedAppService.SecImageProcParams> = [
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_PROC_OPERATION,
+      value: trustedAppService.SecImageProcOperation.SECIMAGE_COMPRESSION_AND_CROPPING,
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_SRC_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_YUV_NV21, // 安全图像压缩、裁剪命令输入的原始图像格式都为：YUV420 NV21 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_DEST_IMAGE_FORMAT,
+      value: trustedAppService.SecImageProcFormat.SECIMAGE_FORMAT_JPEG, // 安全图像压缩并裁剪命令返回的图像格式为：JPEG 格式
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_COMPRESSION_QUALITY,
+      value: 90, // 实际使用请替换为业务场景需要的压缩质量
+    },
+    {
+      tag: trustedAppService.SecImageProcTag.SECIMAGE_TAG_CROP_REGION,
+      value: { x : 0, y : 0, width : 320, height : 240 }, // 实际使用请替换为业务场景需要的裁剪区域范围
+    },
+  ];
+  let procParams: trustedAppService.SecImageProcParamsArray = {
+    properties: properties,
+  };
+  await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).then(
+    (returnResult: trustedAppService.SecImageBuffer): void => {
+      let returnSecImageBuffer = returnResult.secImage;
+    }
+  ).catch(
+    (error: BusinessError): void => {
+      let err = error as BusinessError;
+      hilog.error(0x0000, 'testTag', `Failed to process secureImage compression and cropping, code:${err.code}, message:${err.message}`);
+    }
+  );
+}
 ```
 
 ## SecImageProcParamsArray
@@ -939,7 +945,7 @@ await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).the
 |width|number|否|否|裁剪区域的宽度，即横向的长度，取值范围在 0 到 640 之间的偶数，且需满足 x 与 width 的和不大于 640。单位：像素（pixel）。|
 |height|number|否|否|裁剪区域的高度，即纵向的长度，取值范围在 0 到 480 之间的偶数，且需满足 y 与 height 的和不大于 480。单位：像素（pixel）。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jLbUBY54QeqBVH0hBUQ39A/zh-cn_image_0000002810366678.jpg?HW-CC-KV=V1&HW-CC-Date=20261217T121241Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FF6794535A497280730CEB79DD4E199BEEF595DF946B088CB91556F04B886B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/iOIP82ESTBWa50lpJdaZjw/zh-cn_image_0000002840627697.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F20E71CDBEFD1220A8DC039DC2766EA6A06588F22A5A855EBCC0395C47F320A)
 
 ## SecImageBuffer
 

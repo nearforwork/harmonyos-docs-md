@@ -4,7 +4,7 @@
 
 stateStyles多态样式，父组件和子组件都设置了stateStyles，子组件满足stateStyles状态时，父组件也同样满足，也会跟着改变，效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/nmFGL23ESsyhNaV709kumw/zh-cn_image_0000002663716957.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=73DD8881AD971827E71E01F1076746DC6A7F28E7894AAC611909A438279B099D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/nmFGL23ESsyhNaV709kumw/zh-cn_image_0000002663716957.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=259C4990D2BD939D850C11D97026DDC628A94A2D89B04566CBE21AA7A29CE11D "点击放大")
 
 * 蓝色背景为父组件，绿色背景为子组件。
 * 子组件常态（normal）为绿色，按压态（pressed）为黄色。
@@ -91,7 +91,7 @@ struct StateStylesDemo {
 
 按压子组件后，不会触发父组件stateStyles的按压设置效果，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ya2O8rfoToO8aS-VX-2i6w/zh-cn_image_0000002663797649.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=C54780C17A554925BD3A7FF2C7BCF6D168EA2947695085068F9CC9B50E758B4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/Ya2O8rfoToO8aS-VX-2i6w/zh-cn_image_0000002663797649.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=85CA483514197402664AD3B62986BCB4E8D6327EEC40A3E2B4AAC7045C771F2D "点击放大")
 
 ## 总结
 

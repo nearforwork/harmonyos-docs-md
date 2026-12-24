@@ -66,13 +66,13 @@
 4. 实现效果：
    * 点击**查看U盘文件并导入到沙箱** 按钮后，拉起了DocumentViewPicker。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GE6-XgGcQ7KhCiYOPbIuUg/zh-cn_image_0000002659258327.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=50488E24A76AA929B693355E7009987C10DB78236FF67AEE4088B2610D75FC38 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/GE6-XgGcQ7KhCiYOPbIuUg/zh-cn_image_0000002659258327.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC69475005895FA9F36EAC14935F98A8AE5229F18817E5FD70BBD4A7FCB5FEB "点击放大")
    * 点击**MyUSB** 后可以浏览我的U盘。选中要拷贝的文件。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/iQdWOOyMQJy0fVwkM-JstA/zh-cn_image_0000002628899108.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9844B8CDC7F7CBBF9571104AFDF52DE0A93A757811DEE014483E2174509A86D "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/iQdWOOyMQJy0fVwkM-JstA/zh-cn_image_0000002628899108.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FFE95047110744E0E3BCB85A5B7A189B0FB7D99565907CB76623AAB8B7A4252 "点击放大")
    * 点击**完成** 后，成功将U盘中的两个文件拷贝到了沙箱。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tQp2BxdHT562h6Gh_XqcrQ/zh-cn_image_0000002659138377.png?HW-CC-KV=V1&HW-CC-Date=20261218T030512Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C3F72F1528896BE0E0E12B81287B0A5019C2F8F623BDCD410AC003A2C441A2 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tQp2BxdHT562h6Gh_XqcrQ/zh-cn_image_0000002659138377.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF9AEFACE231266DF148E58CD323EBB7ABE23AF6C07ABF7D27F441A42AC66A2 "点击放大")
 
 二、**拷贝文件到外置存储设备的文件**
 

@@ -4,7 +4,7 @@
 
 基于OpenGL ES图形API平台，系统送显模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/oRB53hF7ReeTXtXguB4snw/zh-cn_image_0000002810364676.png?HW-CC-KV=V1&HW-CC-Date=20261217T121127Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD9C2EBF6D4B174107A5C069AD9C9CC3E6D91861065B124CB61311EF4073E37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/eAnErIaFTniI659G3OueQw/zh-cn_image_0000002840625677.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BBA0E338AFB5EFD26DE64DEE4632D09F28A015731EDC4CFF735CA3DEF3C80A)
 
 1. 用户进入超帧适用的游戏场景。
 

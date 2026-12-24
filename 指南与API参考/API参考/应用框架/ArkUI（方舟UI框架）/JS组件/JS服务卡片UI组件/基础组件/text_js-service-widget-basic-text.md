@@ -115,5 +115,5 @@
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/D2v7qa-bScioxrPjxtiOIw/zh-cn_image_0000002838486503.png?HW-CC-KV=V1&HW-CC-Date=20261217T121225Z&HW-CC-Expire=31536000000&HW-CC-Sign=643D1882B0DFD1DB3A2002FD1BF8BE07727794C7EC48BEAE69D18E172883E5A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/aRPdH7wdTxiYwShJIbjkMQ/zh-cn_image_0000002840747581.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B8ACD91AB2B3557AC6319520911CB43D4451C26E3667A19E6ED29BA5F0C77E7)
 

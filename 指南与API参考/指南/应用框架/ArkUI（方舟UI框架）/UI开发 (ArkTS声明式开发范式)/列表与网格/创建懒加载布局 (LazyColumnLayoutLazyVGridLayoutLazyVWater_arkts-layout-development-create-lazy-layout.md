@@ -33,7 +33,7 @@ ArkUI提供了[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-re
 |监听可视区域子组件索引变化（[onVisibleIndexesChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#onvisibleindexeschange)）|从API版本26.0.0开始支持|支持|支持|
 |嵌套懒加载布局容器|不支持|不支持|支持|
 |布局模式|垂直网格布局|垂直瀑布流布局|垂直线性布局|
-|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/c6GYHzHvSB6YnylCchlElg/zh-cn_image_0000002810523458.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFE1C8479573C2738DDF28D842146BB06A5855F9A01C383E23D7BDA64FBB457)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/NruHqvT7SYKu9QIWfEeklg/zh-cn_image_0000002838483391.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=A080F5AED86BFB7BAC6DB95262DFC18F3ADA74A2D6518D15A08BA8D066DEFB88)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/6Inkk1VrReqoiRrHuAOr5g/zh-cn_image_0000002810363464.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3681329C21DBA5A4749A7519D0EA9CD507E7B92D38B8E9A749E3105D3D7F6457)|
+|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/HsLUPl_KQTG8VXXNH8uJLg/zh-cn_image_0000002812744612.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEE4F8D88CF676E8EACA254959DD7A3CCACAAF1BA77B669158958293C226F413)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/kE-Hq9jYR5SdufU-asongw/zh-cn_image_0000002840744457.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=4454F64125326ADB98DD1BF6A253299FD160562C5740A50324064FBC42751E24)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/6C1Z39tlQsSFoIBncp8a_w/zh-cn_image_0000002840624463.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=A18031580811D7FE09FA5DB66BD57D257307E9C3AD54947AB7EF462820642BFA)|
 
 ## 约束与限制
 
@@ -80,7 +80,7 @@ columnsTemplate属性值是一个由多个空格和'数字+fr'间隔拼接的字
 
 **图1** 列数占比示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/G7Qum30BRZaQwlPcc_lNiw/zh-cn_image_0000002838523363.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=34C570F95AC8091234626E231E9F1058A0E8BBA6323F2DF4F1F0D60099505F87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9K94nPfVQSuLc71gok4fxw/zh-cn_image_0000002812584612.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC1262D78C6592A6E317AE378F4220B65AC6A34FA4CCE66A6A4995615225454B)
 
 如上图所示，构建的是一个三行三列的网格布局，其在水平方向上分为四等份，第一列占一份，第二列占两份，第三列占一份。只要将columnsTemplate设置为'1fr 2fr 1fr'，即可实现上述网格布局。
 
@@ -112,7 +112,7 @@ columnsTemplate还支持通过repeat关键字自动计算列数，格式为'repe
 
 **图2** 网格的行列间距示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/HzMa9HgrRqCukccL4cRnPw/zh-cn_image_0000002838523349.png?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8F4087A8547B2586081008959ACC2331B4E1B0E40785D4176FB1A1BA141C5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/S299LR27SNiz3avdqSoQ-Q/zh-cn_image_0000002812584598.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=574E42029FA89F453CAACE857F4B46A8AFD9FE4409E2668291D57082B6093A98)
 
 LazyVGridLayout组件提供了[rowsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#rowsgap)和[columnsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazyvgridlayout#columnsgap)属性分别设置行间距和列间距。默认值均为LengthMetrics.vp(0)，设置为小于0的值时按默认值显示。
 
@@ -522,7 +522,7 @@ export struct ListNestedLazyLayout {
 
 **图3** List嵌套懒加载布局容器效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_Fh__F9ETzm2elWIBFlqaw/zh-cn_image_0000002810363428.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5F00456914CDED9FD86D5474C3AEB8788CD1E340EA23FF92E464AC615DC72E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/HYjk-WzZT5qR80zVZTTPew/zh-cn_image_0000002840624427.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B165F33718227DFBA8E7E4AEA6E491130360090FCAC2EE54AE51FF02996EC834)
 
 * 通过LazyColumnLayout嵌套组合多种懒加载布局容器
 
@@ -752,7 +752,7 @@ export struct LazyColumnLayoutNestedLazyLayout {
 
 **图4** LazyColumnLayout嵌套懒加载布局容器效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/s-Np-nGHRPengEAyvA45Mw/zh-cn_image_0000002810523460.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=13ABB17A8BE9AE829D812DD40E685505A1648C76BB223A193DD465DD31160818)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/szso3lprRQ67DixPLSTrLw/zh-cn_image_0000002812744614.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D768EF0C2CB6308E74E7ECE1C2B57A4C4AB76184D67C234FEF5DC545614A015)
 
 ## 分组展示与粘性标题
 
@@ -848,7 +848,7 @@ build() {
 
 |StickyStyle.Header|StickyStyle.Footer|StickyStyle.BOTH|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ygM_bT6ORSO0AELsrMrprw/zh-cn_image_0000002838483393.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=668FC876DB1A7C494AD17D51D8D9FE9BB52B4CD8340132E628FCAF54164A0E7F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/37RrmyFeQTqxbLP5EdxRLg/zh-cn_image_0000002810363466.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C22D8F50E4508C26891F9FEE91BCA41E4129500DB3B0365954FF6550B43457A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dYUZReEYT_iyxKpCParwtA/zh-cn_image_0000002838523365.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=082C97A2838FD8457CAF587069C779F8559C24FC51367D13A41C7973F4CBFC13)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/kGyluhWISRCP9xogSGCL6A/zh-cn_image_0000002840744459.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=E02D8C0E254244317AD3216894C528431451BB998DA406E9EBAFADD14F036F9D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Jt0aPa60RQG7NKIifUwdXA/zh-cn_image_0000002840624465.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9ED5BB63359C48D361429B4D9F64C95F110A864B8519625970B86EE2C566EE)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Yvb-W7cVSSudHibu2pPuYg/zh-cn_image_0000002812584614.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=45541F4348FDDA1018B61B331C3453750C71909F95050C585FD3B0DCD67B5542)|
 
 由于浮点数计算精度，设置sticky后，在滚动过程中小概率产生缝隙，可以通过[pixelRound](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-pixelroundforcomponent#pixelround)指定当前组件向下像素取整解决该问题。
 
@@ -1061,5 +1061,5 @@ export struct LazyLayoutGroup {
 
 **图6** 分组展示与粘性标题效果示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/oSnzG7G6RQeioK73snUuYQ/zh-cn_image_0000002810523462.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083435Z&HW-CC-Expire=31536000000&HW-CC-Sign=39817C8069710248A27C130743FACB1B35C76A588DAA0D226885E74716CE52D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/DlohSO95QqqP7rq1FnuN6Q/zh-cn_image_0000002812744616.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A213E8637DFBC60536922C347608B5530B2913A143AEC4168647FB60FC5999F)
 

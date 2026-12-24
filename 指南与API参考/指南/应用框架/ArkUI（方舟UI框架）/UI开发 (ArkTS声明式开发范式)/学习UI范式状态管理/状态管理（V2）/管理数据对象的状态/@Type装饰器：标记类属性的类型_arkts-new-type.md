@@ -100,7 +100,7 @@ struct TestCase {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fOltPxWCT_WapsXWTcyNvA/zh-cn_image_0000002810523212.gif?HW-CC-KV=V1&HW-CC-Date=20261218T083438Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA67B9AA2C5F388C0E7E0E9E74D0B4E6BE2BD1F0D3F01E68F923E5CB9A9FF2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/GNUFKIILQMOApNqA-X0fjw/zh-cn_image_0000002812744370.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B7167B76557F2350C25561CA63CF954E6C9CEDE06BC7A8DE34DF10FACED8B18)
 
 ## 常见问题
 

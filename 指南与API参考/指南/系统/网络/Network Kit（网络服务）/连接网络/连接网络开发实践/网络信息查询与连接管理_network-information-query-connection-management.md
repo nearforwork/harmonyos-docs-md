@@ -18,13 +18,13 @@
 
 **图 1** 连接到指定网络效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/rhLpaox5QTWSTP1G56keJw/zh-cn_image_0000002838484225.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=66C3AC1740E6A33ED7036740ADF4BD07128DEFBBB3D939B2762F1A2636A6C6BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/P9jkif4mSd--JSJQcQxu3w/zh-cn_image_0000002840745287.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=97822B9B099EF0ED04D35431B9452434BE61A5E40CA1C28A93DFA88D70F97376)
 
 ### 实现方案
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-wifimanager)模块结合[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/kgglbn0OS9Oyu3SD3CKO4g/zh-cn_image_0000002810364298.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAB9A548F07618C1557696C2785BE3ADD6D3542E10A32932780144357EB2252)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SXIyXYtkQ6eRrDMZFwZYaw/zh-cn_image_0000002840625297.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67C145234B631B389B76B60818929979D23ACEAB526DD85D087F7C5280507A4)
 
 ### 开发步骤
 
@@ -275,7 +275,7 @@
 
    从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/RWIHD-KhSnmjzGXdtMLVBQ/zh-cn_image_0000002838524195.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C150C0E49172D34C97695899923EB7966A484BA9E40AED0A56D603C107B361)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Dz02werTRvWY9JaTm2QISQ/zh-cn_image_0000002812585442.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE62FF26426EDA59E10C2BC9CC6CF9C23E7D3BDC095FFAC3AB7B85985D24C6E6)
 3. 订阅网络丢失事件。
 
    通过[on('netLost')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#onnetlost)方法可以订阅网络丢失的事件通知，使用Toast提示用户网络已断开。
@@ -291,7 +291,7 @@
 
    网络断开时效果图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0OZT-76DRPeAesJU_rJtmg/zh-cn_image_0000002810524294.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DEBE03BDA50787362248852959706013275885D31E1418C4D38ABBA30DD7B90)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/VZKYWhJLTfu714Z-uNAXLA/zh-cn_image_0000002812745444.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=404BB9F13643167558015BD125D8970E37DE9657842BB3904AC32D7627663AD8)
 
    当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
 
@@ -310,7 +310,7 @@
 
    播放错误时效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/y6rwtp_5RHCcWowLWHIfnA/zh-cn_image_0000002838484227.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBFCA3457246DEBB6DACBCA7E9FBEAA8C62523362111C4422F8DBBCB75A40070)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gkECpnRmTGyZAjaqM35ZeQ/zh-cn_image_0000002840745289.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=1414660AB71703F68983E90100C9A952746C831A468DE020C124712D40D11208)
 4. 订阅网络状态变化通知。
 
    接下来需要调用[register()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#register)接口，用来订阅指定的网络状态变化通知，该接口需在on()方法调用之后使用。例如，若指定的网络可用，将触发on('netAvailable')、on('netCapabilitiesChange')回调；若超时时间内网络不可用，将触发on('netUnavailable')回调。若断网，将触发on('netLost')回调。
@@ -374,7 +374,7 @@
 
 **图 2** 获取Wi-Fi MAC地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/M3rKVaDeR-SxlibocCpoOg/zh-cn_image_0000002810364300.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=140B90F52092D494F741165C6119A199B98BD2C4970C07C3C209D8CB5607F716)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fOHiBiq9QT2S2Y87wtkyDQ/zh-cn_image_0000002840625299.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7821EE5459D4F5D5F40A1D3E0B3370A2CE26F61296E6596B381A5C7035478A8)
 
 ### 实现方案
 
@@ -527,7 +527,7 @@
 * 蜂窝网络信号强度
 * 网络时延
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/pI9hEtB1Sc2T8LSWRmMJeA/zh-cn_image_0000002838524197.png?HW-CC-KV=V1&HW-CC-Date=20261217T121145Z&HW-CC-Expire=31536000000&HW-CC-Sign=114F5835F1BF4378313E371DAC813F700BCD054742E50D08F5665B0C4A3648B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uGV2BSI8RwiN9TKMy_eryw/zh-cn_image_0000002812585444.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF1E01DCB985C03D33B7280ED26A011067382F8E79AC103C0BE00CDBB4BD159)
 
 ### 实现方案
 

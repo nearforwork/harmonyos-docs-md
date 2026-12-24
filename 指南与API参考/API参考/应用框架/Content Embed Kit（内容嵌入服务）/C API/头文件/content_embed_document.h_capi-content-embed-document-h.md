@@ -47,20 +47,20 @@
 > phone | 2in1 | tablet
 
 |名称|描述|
-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, ContentEmbed_Document **document)](#oh_contentembed_createdocumentbyoeid)|使用提供的标识符OEID创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFilePath, size_t length, bool isLinking, ContentEmbed_Document **document)](#oh_contentembed_createdocumentbyfile)|从源文件创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFilePath, size_t length, ContentEmbed_Document **document)](#oh_contentembed_loaddocumentfromfile)|通过已存在的OE格式文件加载[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
+|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, ContentEmbed_Document **document)](#oh_contentembed_createdocumentbyoeid)|使用提供的标识符OEID创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFilePath, size_t length, bool isLinking, ContentEmbed_Document **document)](#oh_contentembed_createdocumentbyfile)|从源文件创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFilePath, size_t length, ContentEmbed_Document **document)](#oh_contentembed_loaddocumentfromfile)|通过已存在的OE格式文件加载[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。 开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Document_Read(uint8_t *buffer, size_t length, ContentEmbed_Document *document, size_t offset, size_t *readSize)](#oh_contentembed_document_read)|从OE文档对象的指定偏移位置读取原始二进制数据到缓冲区。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetOEid(const ContentEmbed_Document *document, char *oeid)](#oh_contentembed_document_getoeid)|从OE文档对象获取标识符OEID。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Document_IsLinking(const ContentEmbed_Document *document, bool *isLinking)](#oh_contentembed_document_islinking)|OE文档是否以链接方式创建。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetNativeFilePath(const ContentEmbed_Document *document, char *nativeFilePath)](#oh_contentembed_document_getnativefilepath)|从OE文档中获取客户端沙箱目录下存储的被嵌入源文件路径。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document *document, ContentEmbed_Storage **storage)](#oh_contentembed_document_getrootstorage)|从OE文档对象获取根[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Document *document, ContentEmbed_Storage **storage)](#oh_contentembed_document_getrootstorage)|从OE文档对象获取根[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Document_Flush(const ContentEmbed_Document *document)](#oh_contentembed_document_flush)|将OE文档中数据落盘至OE格式文件。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)](#oh_contentembed_storage_createstorage)|根据OE文档父Storage对象和名称创建子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)](#oh_contentembed_storage_getstorage)|从OE文档父Storage对象和名称获取子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)](#oh_contentembed_storage_createstream)|在OE文档父Storage对象和名称创建[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。 开发者可通过[OH_ContentEmbed_DestroyStream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)](#oh_contentembed_storage_getstream)|从OE文档父Storage对象和名称获取子[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。 开发者可通过[OH_ContentEmbed_DestroyStream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)](#oh_contentembed_storage_createstorage)|根据OE文档父Storage对象和名称创建子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Storage **childStorage)](#oh_contentembed_storage_getstorage)|从OE文档父Storage对象和名称获取子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。 开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)](#oh_contentembed_storage_createstream)|在OE文档父Storage对象和名称创建[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。 开发者可通过[OH_ContentEmbed_DestroyStream()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *parentStorage, const char *name, ContentEmbed_Stream **childStream)](#oh_contentembed_storage_getstream)|从OE文档父Storage对象和名称获取子[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。 开发者可通过[OH_ContentEmbed_DestroyStream()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_DeleteEntry(ContentEmbed_Storage *parentStorage, const char *name)](#oh_contentembed_storage_deleteentry)|从OE文档父Storage对象删除指定名称的子Storage对象或子Stream对象。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_DeleteAllEntry(ContentEmbed_Storage *storage)](#oh_contentembed_storage_deleteallentry)|从OE文档Storage对象删除所有条目，包括子Storage对象和子Stream对象。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_DestroyStorage(ContentEmbed_Storage *storage)](#oh_contentembed_destroystorage)|销毁OE文档[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象实例并回收内存。|
@@ -73,7 +73,7 @@
 |[ContentEmbed_ErrorCode OH_ContentEmbed_DestroyDocument(ContentEmbed_Document *document)](#oh_contentembed_destroydocument)|销毁[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)对象实例并回收内存。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetOEid(ContentEmbed_Storage *storage, char *oeid, size_t oeidSize)](#oh_contentembed_storage_getoeid)|获取OE文档Storage对象的标识符OEID。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_SetOEid(ContentEmbed_Storage *storage, char *oeid, size_t oeidSize)](#oh_contentembed_storage_setoeid)|设置OE文档Storage对象的标识符OEID。|
-|[ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements **storageElements)](#oh_contentembed_storageelements_create)|创建并初始化[ContentEmbed_StorageElements](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storageelements)实例。 开发者可通过[OH_ContentEmbed_StorageElements_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。|
+|[ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_StorageElements **storageElements)](#oh_contentembed_storageelements_create)|创建并初始化[ContentEmbed_StorageElements](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storageelements)实例。 开发者可通过[OH_ContentEmbed_StorageElements_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Destroy(ContentEmbed_StorageElements *storageElements)](#oh_contentembed_storageelements_destroy)|销毁[ContentEmbed_StorageElements](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storageelements)实例并回收其占用的内存。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetElements(const ContentEmbed_Storage *storage, ContentEmbed_StorageElements *storageElements)](#oh_contentembed_storage_getelements)|获取OE文档Storage对象中的元素列表。|
 |[ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_GetCount(const ContentEmbed_StorageElements *storageElements, size_t *count)](#oh_contentembed_storageelements_getcount)|获取[ContentEmbed_StorageElements](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storageelements)实例的元素数量。|
@@ -101,7 +101,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByOEid(const char *oeid, Co
 
 使用提供的标识符OEID创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。
 
-开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -130,7 +130,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_CreateDocumentByFile(const char *srcFileP
 
 从源文件创建一个新的[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。
 
-开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -161,7 +161,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_LoadDocumentFromFile(const char *srcFileP
 
 通过已存在的OE格式文件加载[ContentEmbed_Document](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-document)实例。
 
-开发者可通过[OH_ContentEmbed_DestroyDocument](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyDocument()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroydocument)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -302,7 +302,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Document_GetRootStorage(ContentEmbed_Docu
 
 从OE文档对象获取根[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。
 
-开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -357,15 +357,15 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStorage(const ContentEmbed_
 
 根据OE文档父Storage对象和名称创建子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。
 
-开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
 **参数：**
 
 |参数项|描述|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[const ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage) *parentStorage|指向OE文档父Storage对象指针。 当需要从父Storage对象删除指定的子Storage对象时，可以调用[OH_ContentEmbed_Storage_DeleteEntry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteentry)。 当需要从父Storage对象删除所有的子Storage对象时，可以调用[OH_ContentEmbed_Storage_DeleteAllEntry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteallentry)。|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[const ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage) *parentStorage|指向OE文档父Storage对象指针。 当需要从父Storage对象删除指定的子Storage对象时，可以调用[OH_ContentEmbed_Storage_DeleteEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteentry)。 当需要从父Storage对象删除所有的子Storage对象时，可以调用[OH_ContentEmbed_Storage_DeleteAllEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteallentry)。|
 |const char *name|要创建的子Storage的名称。该参数不能为空字符串，名称长度应不超过31个字符且不能包含非法字符，如：'/'、'\'、':'和'!'。|
 |[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage) **childStorage|输出参数。调用成功后，该指针指向新创建的OE文档子Storage对象。|
 
@@ -387,7 +387,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStorage(const ContentEmbed_Sto
 
 从OE文档父Storage对象和名称获取子[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage)对象。
 
-开发者可通过[OH_ContentEmbed_DestroyStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyStorage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystorage)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -417,15 +417,15 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_CreateStream(ContentEmbed_Storage
 
 在OE文档父Storage对象和名称创建[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。
 
-开发者可通过[OH_ContentEmbed_DestroyStream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyStream()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
 **参数：**
 
 |参数项|描述|
-|:----------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage) *parentStorage|指向OE文档父Storage对象指针。 当需要从父Storage对象删除指定的子Stream对象时，可以调用[OH_ContentEmbed_Storage_DeleteEntry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteentry)。 当需要从父Storage对象删除所有的子Stream对象时，可以调用[OH_ContentEmbed_Storage_DeleteAllEntry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteallentry)。|
+|:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|[ContentEmbed_Storage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storage) *parentStorage|指向OE文档父Storage对象指针。 当需要从父Storage对象删除指定的子Stream对象时，可以调用[OH_ContentEmbed_Storage_DeleteEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteentry)。 当需要从父Storage对象删除所有的子Stream对象时，可以调用[OH_ContentEmbed_Storage_DeleteAllEntry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storage_deleteallentry)。|
 |const char *name|要创建的Stream的名称，用于标识和查找该Stream。该参数不能为空字符串，名称长度应不超过31个字符且不能包含非法字符，如：'/'、'\'、':'和'!'。|
 |[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream) **childStream|输出参数。调用成功后，该指针指向新创建的OE文档Stream对象。|
 
@@ -447,7 +447,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_Storage_GetStream(ContentEmbed_Storage *p
 
 从OE文档父Storage对象和名称获取子[ContentEmbed_Stream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-stream)对象。
 
-开发者可通过[OH_ContentEmbed_DestroyStream](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_DestroyStream()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_destroystream)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 
@@ -803,7 +803,7 @@ ContentEmbed_ErrorCode OH_ContentEmbed_StorageElements_Create(ContentEmbed_Stora
 
 创建并初始化[ContentEmbed_StorageElements](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-contentembed-contentembed-storageelements)实例。
 
-开发者可通过[OH_ContentEmbed_StorageElements_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。
+开发者可通过[OH_ContentEmbed_StorageElements_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-content-embed-document-h#oh_contentembed_storageelements_destroy)销毁实例，以避免内存泄漏。
 
 **起始版本：** 24
 

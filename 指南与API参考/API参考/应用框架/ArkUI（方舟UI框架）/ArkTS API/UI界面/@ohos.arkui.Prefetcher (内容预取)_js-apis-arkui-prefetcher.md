@@ -443,7 +443,7 @@ function create10x10Bitmap(color: number): ArrayBuffer {
 
 演示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Mv5JSuJqR_mCgmQWn9AEZg/zh-cn_image_0000002810365450.gif?HW-CC-KV=V1&HW-CC-Date=20261217T121210Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DFEA2299B59CB053AC7134B0F85D5F464AEBBF65F957FBDCDD7A65F737BEAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ldneSqNjTh2dr0Ij3fna2Q/zh-cn_image_0000002840626453.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3AB82736F92ECA9CFAAAD3AC37A96357189CD93B897DD6EC8B6EA3137C8559)
 
 ## 补充说明
 

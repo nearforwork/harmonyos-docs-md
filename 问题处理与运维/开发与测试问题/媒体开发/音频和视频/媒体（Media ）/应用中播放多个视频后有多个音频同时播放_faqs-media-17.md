@@ -15,9 +15,9 @@
 
 ## 问题定位
 
-1. 应用中全局搜索AudioSession音频会话，查看是否配置了CONCURRENCY_MIX_WITH_OTHERS并发模式或者CONCURRENCY_DUCK_OTHERS降低音量模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/xyxuJzVQS0OfLem4RdLwpA/zh-cn_image_0000002628392754.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64B09259CE538F2FDF1BCF7E9741F31A41E5256A77264D9C933584BC6910658)
+1. 应用中全局搜索AudioSession音频会话，查看是否配置了CONCURRENCY_MIX_WITH_OTHERS并发模式或者CONCURRENCY_DUCK_OTHERS降低音量模式。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/xyxuJzVQS0OfLem4RdLwpA/zh-cn_image_0000002628392754.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC6EC9432ED32B627AA8E1B6637F35693626563A08D454FF3A23F0F56CC7776)
 
-2. 应用中排查视频播放返回首页后，应用有无调用AVPlayer实例的stop接口，停止播放音视频资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MsI_VrsKRamj-DuqcRDGGg/zh-cn_image_0000002658792025.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5AC9A5897F30E2695BE7F5341ED6937C22A4EF044168F7544DF107CC351157F)
+2. 应用中排查视频播放返回首页后，应用有无调用AVPlayer实例的stop接口，停止播放音视频资源。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/MsI_VrsKRamj-DuqcRDGGg/zh-cn_image_0000002658792025.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7A1AC8679C66AA2333863552A9AA0361A125DB624B2FB31F4DA2F8E7431ABE)
 
 ## 分析结论
 
