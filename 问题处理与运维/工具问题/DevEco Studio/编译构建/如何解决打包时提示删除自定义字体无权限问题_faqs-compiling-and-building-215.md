@@ -18,7 +18,7 @@ Detail: Please check the message from tools.
 
 自定义字体业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Ajuw477mQ8SZFI6n1Tb1MA/zh-cn_image_0000002628569180.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CD9BBAF0B3BD29F4732730A70FD483EF69547EC4B7F00808F69B090C287614 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Ajuw477mQ8SZFI6n1Tb1MA/zh-cn_image_0000002628569180.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=1324741E03699BE65D4CD2A3D08C3B861692741E88BB809266ABF05554A28F6C "点击放大")
 
 ## 问题定位
 
@@ -26,7 +26,7 @@ Detail: Please check the message from tools.
 
 ttf属性截图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/DOjvoIRdTrqlqkvd7TFtbQ/zh-cn_image_0000002658928505.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4127C2C1047F2F2E66B21F6590B8746571E325EBA48D9D74E0A297AB8200D065)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/DOjvoIRdTrqlqkvd7TFtbQ/zh-cn_image_0000002658928505.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=96927E6059C203C667EB47A890C0418C749336AA329956173351462A8C0A2F51)
 
 ## 分析结论
 

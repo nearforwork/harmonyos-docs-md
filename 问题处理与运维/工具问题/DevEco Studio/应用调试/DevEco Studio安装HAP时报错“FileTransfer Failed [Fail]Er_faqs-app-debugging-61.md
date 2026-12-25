@@ -4,7 +4,7 @@
 
 DevEco Studio安装HAP时报错"FileTransfer Failed: [Fail]Error opening file: operation not permitted"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/bUZCye27RtOW0HdKP6cY1Q/zh-cn_image_0000002654838121.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F72F22006EC050CEF5FED2AC14014312D55D1A147D7EEC4B43F54A3AA88B1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/bUZCye27RtOW0HdKP6cY1Q/zh-cn_image_0000002654838121.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=E385816868FEF1474033000E72A9A2A343A83F6DEE149F90D279AEA5FC910AD2)
 
 **解决措施**
 

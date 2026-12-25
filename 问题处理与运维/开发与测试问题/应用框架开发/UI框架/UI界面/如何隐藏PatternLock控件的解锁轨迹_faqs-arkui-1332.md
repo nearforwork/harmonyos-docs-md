@@ -6,7 +6,7 @@ HarmonyOS如何隐藏图案锁PatternLock控件的解锁轨迹。
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/A3FyO1IdRFSptYk5LiEFHg/zh-cn_image_0000002628599896.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=299F0991750B8635FDCE590E83923ED1C1608049EF58EE8D01802EE793A43063 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/A3FyO1IdRFSptYk5LiEFHg/zh-cn_image_0000002628599896.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=1179756FCD548289CCCE7E2211F59AC78DAB699BF4E0899301B40A239D3C3F37 "点击放大")
 
 ## 背景知识
 
@@ -30,7 +30,7 @@ PatternLock()
 
 解锁效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/DXJocjL-QmS-QrtKdBUQEQ/zh-cn_image_0000002628759800.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=AECEA10E146D5C3EA0010041B516CC1BEB82D625C61B565A6A8391BE5CB81278 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/DXJocjL-QmS-QrtKdBUQEQ/zh-cn_image_0000002628759800.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2B6DDCB0021C1E2B8848B6253B8C3EDDFE2995D4E438E1F163E62D23C78AB3 "点击放大")
 
 ## 解决方案
 
@@ -86,7 +86,7 @@ struct HiddenPatternLock {
 
 在日志中会打印出选择的数字，截图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Jlxetj7FQS2kzZ81GIVtPg/zh-cn_image_0000002658959115.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=224634A3B004000B7E8EB2533CE7C409932D3E1B37A750E6A5162B84FFC4CF59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Jlxetj7FQS2kzZ81GIVtPg/zh-cn_image_0000002658959115.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=606CBBF0D6DC862B7425F145502EE74957A42702113FCE1DEB559DF73A0CB333 "点击放大")
 
 ## 常见FAQ
 
@@ -135,5 +135,5 @@ struct SelectedPatternLock {
 
 运行效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/h1YCS8e4TY-A6QWXv6u2eQ/zh-cn_image_0000002658839165.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A1E7A1531555056358A5842EC3BC2509722796EF4C8668AE7D3D641FE4F63F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/h1YCS8e4TY-A6QWXv6u2eQ/zh-cn_image_0000002658839165.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E15979AFC50B71802285DB9C17F81724321825FCB8770EC8F260BC10D591BF9C "点击放大")
 

@@ -3,5 +3,5 @@
 1. 通过"Build"窗口进行编译构建时，默认"Build Hap(s)"为debug模式，"Build App(s)"为release模式。用户也可以自主选择编译模式为debug或release。
 2. 开发者可以在DevEco Studio中选择相应的编译模式。选择后，系统将按所选模式进行编译，所选模式的优先级高于默认模式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/AKLpBRFHQsar0s6RcvRKJQ/zh-cn_image_0000002624638414.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CA6F88DABF962103CE45FD4F1F02E5EA67FAF17F37CF5C11273ED565C7B2ABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/AKLpBRFHQsar0s6RcvRKJQ/zh-cn_image_0000002624638414.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4773E2E6AAE57812BD61E3DA1B058D6B0ED93FACA9CAF9233ECF4A1A03A1D2)
 

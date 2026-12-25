@@ -88,17 +88,17 @@
 
 点击"Change PlayInfo"文本时，希望文本"没有播放"更新为"正在播放第XX首"，问题现象如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yJCoLeMkS5Ggl7UouZR0hQ/zh-cn_image_0000002628392140.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=335ABCBC5426ED790BD6F6C7A451D0D3EF9D34961C39C61993153A4D3A30BC72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/yJCoLeMkS5Ggl7UouZR0hQ/zh-cn_image_0000002628392140.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC9A573DB39EF578AF9687CB8A91CB27772DB8F09C9E0C514CD99DB97C281EED "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/E9AIJ_FTRlWyMBt3VP-06Q/zh-cn_image_0000002658791421.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=46CC5A45361A4FE4A70C8C4B0C21F8D174E25ABCF2A2D9D0CB46E9C682D12F72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/E9AIJ_FTRlWyMBt3VP-06Q/zh-cn_image_0000002658791421.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1714597FB6045CFB58E48BD5C09F03C716BC76FBBD83BE1C554C84F6A6EC081 "点击放大")
 
 ## 背景知识
 
 * [状态管理概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview)：在声明式UI编程框架中，UI是程序状态的运行结果，用户构建了一个UI模型，其中应用的运行时的状态是参数。当参数改变时，UI作为返回结果，也将进行对应的改变。这些运行时的状态变化所带来的UI的重新渲染，在ArkUI中统称为状态管理机制。自定义组件拥有变量，变量必须被装饰器装饰才可以成为状态变量，状态变量的改变会引起UI的渲染刷新。如果不使用状态变量，UI只能在初始化时渲染，后续将不会再刷新。下图展示了State和View(UI)之间的关系。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/W9M_mhLLQSyyLww5pZcfwA/zh-cn_image_0000002628552036.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FD25EF98A4D48535FDCD2436643C0F7D5E1B445F0D2323189847AE5A68A94A5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/W9M_mhLLQSyyLww5pZcfwA/zh-cn_image_0000002628552036.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=D87BB0984A45389036D4D7576DC9F36D5F7C11437ECA5DCE4313C13944A443A5 "点击放大")
   * View(UI)：UI渲染，是指把build方法内的UI描述和@Builder装饰的方法内的UI描述映射到界面。
   * State：状态，指驱动UI更新的数据。用户通过触发组件的事件方法，改变状态数据。状态数据的改变，将引起UI的重新渲染。
   * 状态变量：被状态装饰器装饰的变量，状态变量值的改变会引起UI的渲染更新。示例：@State num: number = 1，其中@State是状态装饰器，num是状态变量。

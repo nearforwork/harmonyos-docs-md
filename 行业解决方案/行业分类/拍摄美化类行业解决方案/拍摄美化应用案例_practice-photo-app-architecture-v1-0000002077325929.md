@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |----------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用拍摄美化类APP常见页面宫格导航布局 * 首页宫格包含"拍照"、"图片精修"、"照片裁剪"、"拼图"、"会员尊享"、"我的"五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。 * 首页上部是Icon广告位介绍Banner轮播图。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Brwf9RVhTe2kRS7z15dN5g/zh-cn_image_0000002780136332.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03F6AAFB31984CE6BD30E46C731E47E67610163EA5D60BE83555A19C90345BB "点击放大")|
+|* 应用首页采用拍摄美化类APP常见页面宫格导航布局 * 首页宫格包含"拍照"、"图片精修"、"照片裁剪"、"拼图"、"会员尊享"、"我的"五个功能入口，分别对应五个功能模块（模块划分详见本实践软件视图）。 * 首页上部是Icon广告位介绍Banner轮播图。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Brwf9RVhTe2kRS7z15dN5g/zh-cn_image_0000002780136332.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C3012424DBDB95115A90563A50C7A036C00758BCEDFFFB291A1082BC1BAF90 "点击放大")|
 
 ## 应用架构设计
 
@@ -48,7 +48,7 @@
 
 **图1 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/o5fF9fJpR9S36kH8ryCPcQ/zh-cn_image_0000002809455989.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA1591E073074C7B64217897419210AEC685FA108458224C233E678C3AE06D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/o5fF9fJpR9S36kH8ryCPcQ/zh-cn_image_0000002809455989.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3DD6521F3065BCD871A259DDD562C353714A19BDF1ACCD7553348DF6F551239 "点击放大")
 
 ### 逻辑视图设计
 
@@ -56,7 +56,7 @@
 
 **图2 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/i7B32QzZRWGFUfFWIUX03w/zh-cn_image_0000002780096344.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA8624D2C34FE85EA4F40B9D665F6F383E96C2E08F29468EC076044E90769FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/i7B32QzZRWGFUfFWIUX03w/zh-cn_image_0000002780096344.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C5E6615B231A89330145271F621CA0F39B409CE500CDB488420699C535B597 "点击放大")
 
 ## 公共关键技术方案
 
@@ -78,7 +78,7 @@
 
 **图3 生态应用相机功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/FCsqblPNRLulPqUy9_Ml7g/zh-cn_image_0000002780096342.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DE4E8556BF1D1A8C6C451D64E5757C020B292EDAECF237AF61D306AD1D081B4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/FCsqblPNRLulPqUy9_Ml7g/zh-cn_image_0000002780096342.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=25719299957B9CC1BB4F5C2A0B7FEC7E2C90891EB541EF347A5FCC9A1132EA06 "点击放大")
 
 **方案设计**
 
@@ -98,11 +98,11 @@
 
 **图4 图片裁剪功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/eEQL0I8DRJqb9F2PbCN39A/zh-cn_image_0000002809335881.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD6983392183E000D5C596DDE1143F8E4CA278BB83DBBFFE577639D76AB7564 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/eEQL0I8DRJqb9F2PbCN39A/zh-cn_image_0000002809335881.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BD11E6DC8178CF3FD94C299DA4919E446E1D376682BFF8C1ECF7D822E1DC7A "点击放大")
 
 **图5 图片订单功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1XGv3gy1ROqLfeKr3gK_SA/zh-cn_image_0000002780096350.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9FBFE94788B7A74397A3FCD6DA075A925ACE9565673CF16F84279FFD9B47AAA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/1XGv3gy1ROqLfeKr3gK_SA/zh-cn_image_0000002780096350.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4152EEA8EE175CEFDEBAD4846EBA6BB901F23AAAB3991A9A695472937618622 "点击放大")
 
 **方案设计**
 
@@ -126,7 +126,7 @@
 
 **图6 拼图功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DdJTGPX2Sk2yKr3SHkzGUA/zh-cn_image_0000002780136336.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C1C26504C49075F15B23DDDE8C37BF2325CCE4C2FE7393AC40A36AEE03834F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DdJTGPX2Sk2yKr3SHkzGUA/zh-cn_image_0000002780136336.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=29382AF1BEC65D612F7C9B955CA177875B0D4943D668BB798D7CFB4CA6F4A32B "点击放大")
 
 **方案设计**
 
@@ -163,7 +163,7 @@
 
 **图7 照片精修功能**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/drnHvo1cQi-H584BbSrpTw/zh-cn_image_0000002809335873.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=682F29DF396CF3888795415D2415233536CD7AD5EE4859B197879A89E1834E14 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/drnHvo1cQi-H584BbSrpTw/zh-cn_image_0000002809335873.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A959A14485CC7E784445C8F0AE78EF08148FA346CB17191129954534850F27 "点击放大")
 
 **方案设计**
 
@@ -209,7 +209,7 @@
 
 **图8 features层集成的HAR列表**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/3BDURLHXTZ-q-qUWUmryUA/zh-cn_image_0000002780136328.png?HW-CC-KV=V1&HW-CC-Date=20261117T061330Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB48AE2E7FCBA28A06F73D73AEFF2CBF9B57E9971B4BF63AC9294FC03CE73C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/3BDURLHXTZ-q-qUWUmryUA/zh-cn_image_0000002780136328.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5010C9E4A3BA57905736307F64C3691B8F601B256F660745E89300A623069EA)
 
 ```ts
 ├──common/base/src/main/ets                     // 公共文件

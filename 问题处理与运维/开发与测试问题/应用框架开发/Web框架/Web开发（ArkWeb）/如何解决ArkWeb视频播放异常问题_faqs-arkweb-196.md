@@ -135,7 +135,7 @@ Web加载视频播放出现异常问题时，可按如下步骤进行定位排�
    </html>
    ```
 
-5. 涉及到跨域的话，请参考[Web页面跨域解决方案](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-domain-solutions-for-web-pages#section6164167185112)。
+5. 涉及到跨域的话，请参考[Web页面跨域解决方案](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages)。
 
 ## 常见FAQ
 

@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用常见页面导航布局，首页页面上部是搜索框及商品Banner轮播图，中间是快捷入口和商品列表瀑布流，瀑布流以卡片的形式展示，应用底部导航包含"首页"，"消息"，"购物车"，"我的"四个主要的功能入口。 * 点击商品列表中的商品卡片可以展开卡片，进入商品详情页。商品详情页整体由轮播图、商品信息、底部按钮栏组成，通过响应式布局能力的栅格布局，实现不同设备类型显示不同的效果，并通过自适应布局的拉伸能力，设置flexGrow属性使按钮位于底部。 * 购物车标签页，由购物车列表和商品列表组成，商品列表实现逻辑同主页的商品列表，购物车列表使用自适应布局的均分能力实现。 * 我的标签页主要由个人信息、我的订单、文字图片按钮，使用自适应布局的均分能力，Flex布局设置主轴上的对齐方式为FlexAlign.SpaceAround。|**图 1 应用主要页面与布局** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MsNpL5WrSEGxpIpfynQTBw/zh-cn_image_0000002786509064.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=23239C23EF51FABB116A4B8116402BB3F4C8ED343CAEB4F0A59B513F91C89BB2 "点击放大")|
+|* 应用首页采用常见页面导航布局，首页页面上部是搜索框及商品Banner轮播图，中间是快捷入口和商品列表瀑布流，瀑布流以卡片的形式展示，应用底部导航包含"首页"，"消息"，"购物车"，"我的"四个主要的功能入口。 * 点击商品列表中的商品卡片可以展开卡片，进入商品详情页。商品详情页整体由轮播图、商品信息、底部按钮栏组成，通过响应式布局能力的栅格布局，实现不同设备类型显示不同的效果，并通过自适应布局的拉伸能力，设置flexGrow属性使按钮位于底部。 * 购物车标签页，由购物车列表和商品列表组成，商品列表实现逻辑同主页的商品列表，购物车列表使用自适应布局的均分能力实现。 * 我的标签页主要由个人信息、我的订单、文字图片按钮，使用自适应布局的均分能力，Flex布局设置主轴上的对齐方式为FlexAlign.SpaceAround。|**图 1 应用主要页面与布局** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MsNpL5WrSEGxpIpfynQTBw/zh-cn_image_0000002786509064.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=47442D2E0488904959366C5E33ACBE34300A0FF70574A058CB4C005E5A62EE7B "点击放大")|
 
 ## 应用架构设计
 
@@ -46,7 +46,7 @@
 
 **图 2 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/NsXOIA-8S3O5AesUfU7NCQ/zh-cn_image_0000002815549745.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB30D47A6E61E9285C3CBAC62D88F75DCA94A9B669D7CC50469EF71ABC07DDA0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/NsXOIA-8S3O5AesUfU7NCQ/zh-cn_image_0000002815549745.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=759AF6EC2FA9B92CEC525E63AB06493BB5C59058E0BC4ABA4F05B8F7ADB2B328 "点击放大")
 
 ### 逻辑视图设计
 
@@ -54,7 +54,7 @@
 
 **图 3 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_S5lPEhHToSTIyh21WVQgA/zh-cn_image_0000002815389951.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=187290F0B3B4E4404D52DDF8B7F8D5C2F9A7170055149A742539E2F2F6CF5881 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_S5lPEhHToSTIyh21WVQgA/zh-cn_image_0000002815389951.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=22A1590808A4E65C6EA309C2403C78A6634B8E9078D2BD9F4CF86AF8237A66FE "点击放大")
 
 ## 公共关键技术方案
 
@@ -70,7 +70,7 @@
 
 **图 4 购物比价类应用扫码功能入口**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/tHxGkiiLRAmT71vXX_w2lA/zh-cn_image_0000002815550021.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3003E21FEB0122670056C5A449CDE7D9005845A4CF258B864CBC0F854ABFB039 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/tHxGkiiLRAmT71vXX_w2lA/zh-cn_image_0000002815550021.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8900BF2B255604DD5544F1323429411AF6A9300ECCA4493235C4EA57E6B28B1 "点击放大")
 
 **方案设计**
 
@@ -95,7 +95,7 @@
 
 **图 5 以图识物功能页面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/9_uo5TjSTdGUu52vmnTkfQ/zh-cn_image_0000002815390515.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4EB54C925D4DABFC99554D12826C6559DEE33F59B63FB5608F29E6EC3AED69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/9_uo5TjSTdGUu52vmnTkfQ/zh-cn_image_0000002815390515.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7901CE45047566EB64FD785538107AE0593B6B18EABBE45DF84B862AABDA4385 "点击放大")
 
 **方案设计**
 
@@ -113,7 +113,7 @@
 
 **图 6 消息消除功能页面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/x08CX5DTSy6iDa2VeqM7OA/zh-cn_image_0000002786511348.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFAC0B66C427584855F23793FD0F20525A1F7BAC6D764F52F6B7B54FA3AC3186 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/x08CX5DTSy6iDa2VeqM7OA/zh-cn_image_0000002786511348.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC5170624B84D1A6313F23ACCF00B48D8156E73137FC7F04B74BBB285C242AD "点击放大")
 
 **方案设计**
 
@@ -175,7 +175,7 @@
 
 **图 7 包结构图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s54lKUGFSQujZ0aj5Ku5PQ/zh-cn_image_0000002815392381.png?HW-CC-KV=V1&HW-CC-Date=20261201T084700Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF8836E4B5CFDB7984F7ABDEDA7DD076887AAC695144E8CAADAC606D907B6EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/s54lKUGFSQujZ0aj5Ku5PQ/zh-cn_image_0000002815392381.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=702605DF2F1CFF59FC0A2A8D7F6586751F1C39431465CCB7E49CDD07B8D209C2)
 
 9个HAR分别为common，camera，commoditydetail，conversation，home，orderdetail， personal，search，shopcart。
 

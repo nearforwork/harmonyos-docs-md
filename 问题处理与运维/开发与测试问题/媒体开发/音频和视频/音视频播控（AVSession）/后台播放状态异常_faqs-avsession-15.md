@@ -10,7 +10,7 @@
 * [BackgroundTasks Kit（后台任务开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-kit)：当应用需要实现后台播放等功能时，需要使用后台任务管理的能力，申请对应的长时任务，避免进入挂起（Suspend）状态。
 * 接入AVSession的目的是让应用接入[播控中心](https://developer.huawei.com/consumer/cn/doc/design-guides/broadcasting-control-0000001957017133)，应用上架前需进行[应用接入播控自检](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/playback-control-access-selfcheck)，以确保应用的基础体验。
 * 只有使用了媒体会话服务（AVSession）的音视频应用，才能申请长时任务实现后台播放。对媒体类播放来说，需要申请[AUDIO_PLAYBACK](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resourceschedule-backgroundtaskmanager#backgroundmode)的长时任务。
-* 播控中心与应用的交互，详情可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast#section769314507911)。
+* 播控中心与应用的交互，详情可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#播控中心控制应用播放)。
   1. 注册播控中心通知回调：当用户在锁屏或者其他界面时希望通过播控中心控制应用的播放状态，比如播放、暂停、下一首等，需要设置监听回调来对播控中心的通知做出对应的调整，只有设置了回调，播控中心侧的按钮才会亮起来，否则按钮将会置灰。
   2. 应用状态上报播控中心：当应用内音频信息发生改变时，如用户手动在应用内操作或应用响应播控中心通知进行调整后，通过[setAVPlaybackState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavplaybackstate10)方法可以上报媒体播放状态，如暂停、播放、进度调整、循环模式、收藏状态等。
 
@@ -38,7 +38,7 @@
 
 1. 确定应用需要创建的会话类型，[创建对应的会话](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#创建不同类型的会话)，不同类型决定了播控中心展示的控制模板样式。
 2. 按需[创建后台任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#创建后台任务)。
-3. [设置必要的元数据（Metadata）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#设置元数据信息)，以在播控中心展示相应的信息，包括不限于：当前媒体的ID（assetId），上一首媒体的ID（previousAssetId），下一首媒体的ID（nextAssetId），标题（title），专辑作者（author），专辑名称（album），词作者（writer），媒体时长（duration）等属性。
+3. [设置必要的元数据（Metadata）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/avsession-access-scene#设置元数据信息)，以在播控中心展示相应的信息，包括不限于：当前媒体的ID（assetId），上一首媒体的ID（previousAssetId），下一首媒体的ID（nextAssetId），标题（title），专辑作者（author），专辑名称（album），词作者（writer），媒体时长（duration）等属性。
 4. [设置播放相关的状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#设置播放状态)，包括不限于：当前媒体的播放状态（state）、播放位置（position）、播放倍速（speed）、缓冲时间（bufferedTime）、循环模式（loopMode）、是否收藏（isFavorite）、正在播放的媒体Id（activeItemId）、自定义媒体数据（extras）等属性。
 5. 按需[注册不同的控制命令](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-access-scene#控制命令的处理)，包括不限于：播放/暂停、上下一首、快进快退、收藏、循环模式、进度条。
 6. 应用退出或者无对应业务时，注销会话。
@@ -49,5 +49,5 @@
 
 ### 场景三
 
-检查音频状态和AVSession状态的实现逻辑，保持一致，可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast#section769314507911)。
+检查音频状态和AVSession状态的实现逻辑，保持一致，可参考[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast#播控中心控制应用播放)。
 

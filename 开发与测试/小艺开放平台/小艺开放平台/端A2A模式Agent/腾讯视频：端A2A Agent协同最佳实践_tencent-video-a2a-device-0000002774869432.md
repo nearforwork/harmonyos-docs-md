@@ -12,15 +12,15 @@
 
 登录[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/agentHome/square)，选择【新建项目】-【端A2A模式】；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/uIFG9famTHqGBIRsYHL8-g/zh-cn_image_0000002804454731.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D7C597F08AEA4F5F84DA7CC6009287063AA942C4996DCDFABAB093A2C03918C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/uIFG9famTHqGBIRsYHL8-g/zh-cn_image_0000002804454731.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1CED8E06FF49838F52A7A018619C2FC04F2A337A1106AD90E57A12DDCDC66F "点击放大")
 
 关联在鸿蒙开发者平台注册的鸿蒙应用，并绑定在应用侧声明的AgentExtensionAbility（module.json5）；
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/G1R6TuOvR0S5z4YUreK1wA/zh-cn_image_0000002775135410.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95DCCB3350BD1BF919ED57B04215A6DD337B041E8A0E8862FA35D85BBA4A12F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/G1R6TuOvR0S5z4YUreK1wA/zh-cn_image_0000002775135410.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1325A5A7F6808E606D71A639881E551E852675FF1A9D9726B8D009A0F3308409 "点击放大")
 
 导入AgentCard，完成端A2A Agent初步创建；进入Agent后，可以根据业务需要，配置Agent的开场白&引导语，如需要更新Agent描述重新上传AgentCard即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/LS2eDcQBQxW3CDJ8zG_3Jw/zh-cn_image_0000002775135474.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E183D468965F6FFE156156AB6AA27E98AF6986143155B1DBAA577F0643D94AD7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/LS2eDcQBQxW3CDJ8zG_3Jw/zh-cn_image_0000002775135474.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B2878B9E0F8B0CF79327EE9C0BD323C3919E99641517FD834A9195D9779104 "点击放大")
 
 ### **AgentCard**
 
@@ -126,7 +126,7 @@ description写清能力边界：既说明能做什么，也说明不做什么，
 
 端侧Agent运行在**独立的** **Agent进程**，与主App进程隔离。这是鸿蒙端A2A的基础进程模型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rMCB2x4lT-GB4eVz011few/zh-cn_image_0000002804227017.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C866FCF4516D3B58F2AF7DEFFFE9704F198767D89A0EE809311E9D1C39EC494 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/rMCB2x4lT-GB4eVz011few/zh-cn_image_0000002804227017.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=852C98D47C4C5E941E74E9965653193649C42E56B32EDC1DAAF1CE444D3301FC "点击放大")
 
 **设计原则**
 
@@ -177,7 +177,7 @@ description写清能力边界：既说明能做什么，也说明不做什么，
 
 动态订阅是**基于系统公共事件广播，属于轻量指令通道**。当应用在运行状态时对某个公共事件进行订阅，在运行期间如果有订阅的事件发布，订阅了这个事件的应用将会收到该事件及其传递的参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/w3onFuEVSnq8DBt7aqxZLA/zh-cn_image_0000002775074630.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9EB489D0EF901BA28AD3AA9AAE5C8AE0FF1CD35560F37221F5682B73ACE5C4D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/w3onFuEVSnq8DBt7aqxZLA/zh-cn_image_0000002775074630.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA4D62303C33A81434D0DE7EA4337039FCB6DD810A276A09E3245BCDFBC3777 "点击放大")
 
 * 优势
   * 系统能力，不需要自建通道；
@@ -192,7 +192,7 @@ description写清能力边界：既说明能做什么，也说明不做什么，
 
 共享文件的思想是指**应用内多个进程共享同一个沙箱路径**，生产者和消费者共同维护一个沙箱路径，生产者负责往此路径写入文件，消费者通过创建Watcher对象，用于监听文件或目录的创建、删除、修改等变动事件，取出对应的文件消费，并负责清理被消费的文件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/AeAp4ME6Sq6Qpmglv_nOgA/zh-cn_image_0000002774915074.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00C60A7A6A3B147D494D83984EAE7DF9B530DFFF83DA4EDA12A862252AC29AB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/AeAp4ME6Sq6Qpmglv_nOgA/zh-cn_image_0000002774915074.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C1535A2F7F7F9F4ADB995C9FA5873FE84D0C0528A6C7EF3DBEC2F97F3993FD "点击放大")
 
 * 优势
   * 顺序完全可控，文件名通过时间戳 + 序号控制，不需要额外排序逻辑；
@@ -214,7 +214,7 @@ description写清能力边界：既说明能做什么，也说明不做什么，
 
 这里腾讯视频与鸿蒙进行深度合作，在Agent请求期间，Agent进程通过发送backgroundLaunch A2A报文给小艺，小艺通过意图框架在后台拉起App进程，保证在流式输出的过程中，App进程始终处于活跃状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pEA-n1QwTLeIY46y_aeRZA/zh-cn_image_0000002804237433.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F71E88D0AD481938D29507A9C5B777A8791EB6DDED8F574D0452048A213945B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pEA-n1QwTLeIY46y_aeRZA/zh-cn_image_0000002804237433.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DA9B9D458145466A0A90C3C8CDF58406A9B46C88801240FD43E42B882F6BADA "点击放大")
 
 主进程需要在profile/insight_intent.json中注册意图，并创建意图入口函数，保证主进程可用性。
 
@@ -264,13 +264,13 @@ A2A请求从小艺侧下发，端A2A接收请求消息在AgentExtensionAbility #
 
 从用户消息的首个文本片段提取Query文本，通过公共事件将具体请求发送至App进程，腾讯视频侧Agent服务通过意图识别决策，完成响应数据流式下发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/RlvQPlVyTHC3K6xfv-_lfw/zh-cn_image_0000002775296344.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D1D241B7BB7F644031053A2C38FCFDC0D1E7C56E2EC1A77770955C066FF62D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/RlvQPlVyTHC3K6xfv-_lfw/zh-cn_image_0000002775296344.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=420F22BA4CA7FCB4E3E28E24EA2179290D7B17C7FBC1B7E5C7B6AF580280B809 "点击放大")
 
 ### **Suggestion**
 
 Suggestion是系统侧的"感知建议"操作，触发时机是**在宿主** **App处于前台时唤醒小艺，给用户推荐腾讯视频特色SUG**。端A2A在接收到推荐词请求（getSuggestions）时，由腾讯视频侧SUG服务基于页面上下文信息进行推荐生成和排序，并通过A2A报文将推荐词发送至小艺侧渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/zfV6l_byR8iPeSZUz7zleQ/zh-cn_image_0000002774922512.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DE4A6698FACF7F3C13DA7FCC241D9398A6836D30BFCD40926888DD82079F3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/zfV6l_byR8iPeSZUz7zleQ/zh-cn_image_0000002774922512.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E759D0FEEBCC1AD279C3A21A2603470A2AE77DBCD78377CDE21E6FCF8070F1C "点击放大")
 
 ### **其他**
 
@@ -287,7 +287,7 @@ Agent流式下发响应数据，每一次回包可以看做一帧，主要分为
 
 状态帧用于驱动对话界面的阶段呈现。一轮对话被建模为一个任务（Task），以taskId标识；腾讯视频Agent维护该任务状态机从发起请求到回包上屏的完整状态流转，并在状态发生变化时通过状态帧回传给系统Agent。**状态帧需要做到少而准，只在任务状态真正改变时才刷新**，不需要每个数据分帧都刷新一次，避免造成UI持续抖动，且只回答"现在到哪一步了"，不承载任何内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Df_NFzoFSPa7_3kDaWIR9g/zh-cn_image_0000002774925358.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F9F012F858C11E825E33FF6645823374D56ABB88BF7F6B5B73E1B559938444 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Df_NFzoFSPa7_3kDaWIR9g/zh-cn_image_0000002774925358.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2055E7090EF94C626B4AA695C3BD0430668558E3D45E9421146C1FB21A1733 "点击放大")
 
 **实践要点**
 
@@ -313,7 +313,7 @@ Agent流式下发响应数据，每一次回包可以看做一帧，主要分为
 
 服务端以SSE分帧下发，每个分片落到A2A part的文本字段，每帧带两个关键标记：追加标记（append）决定是拼接还是重建，最后一帧标记（lastChunk）用于结束打字效果，客户端按帧追加而非整包替换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/p6CFNt5GQwSdy2WAIGrZVg/zh-cn_image_0000002804245417.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0AEFB6D0437773EECEA3D6A607A1C3DF28373DC6108FC8404399A5148D774C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/p6CFNt5GQwSdy2WAIGrZVg/zh-cn_image_0000002804245417.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5B3C589E6053780DD4316752C235DEFEF399B4C52A3890E35A2F8BA5644AD3 "点击放大")
 
 文本渲染以及打字机效果由小艺实现，端A2A Agent只需要将文本帧透传至小艺即可。
 
@@ -325,13 +325,13 @@ StepInfo一般代指文本在系统胶囊中渲染，**需要区别正文** **Ar
 
 目标应用不在前台则原生操控走端A2A的jump指令，即jump.overlayMode = "capsule"，可以通过设置DeepLink跳转至宿主App。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/6CMkJtQPTTmKTGV6FDbdHg/zh-cn_image_0000002804405547.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA41385F904B3B76711433726D10750603FEE6124EC8D2B2518E078BC12E021 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/6CMkJtQPTTmKTGV6FDbdHg/zh-cn_image_0000002804405547.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B613D906EC22D4B915267D00A76F8F854C1FE1971B1284D2B5DE499C2E475201 "点击放大")
 
 * 宿主App在前台
 
 当宿主App在前台时，某一帧文本需要在系统胶囊中渲染，首先需要发送displayPanel原生操控报文，告知系统下一帧要在胶囊中渲染，系统准备好之后，会通过端A2A 链路发送readyReceive事件给到端侧Agent，后续所有StepInfo中的文本内容都会渲染在系统胶囊，如果再次发送普通文本消息，则小艺面板会再次展开。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2UEMBO_TS86rmoV6VcmFrA/zh-cn_image_0000002804246117.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8BE748CB41D8E6FAD56AD9820206325483157285FE0E401BD316304D835793C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2UEMBO_TS86rmoV6VcmFrA/zh-cn_image_0000002804246117.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=22EAF82BC5ADA1FC7A704D9B5A820ECFD3C00FBA4BD8070DD283654F25FB6879 "点击放大")
 
 ### **卡片帧渲染**
 
@@ -382,7 +382,7 @@ override onSessionCreate(want: Want, session: UIExtensionContentSession) {
 
 建议开发者在设计渲染引擎时，将解析和渲染分类，AgentUIExtensionAbility只负责解析和分发渲染数据，页面侧负责具体渲染，便于扩展新的卡片类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/q56K0fR9TK68ngDQ9cZozA/zh-cn_image_0000002804406943.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6312A0462D788687EBD600255A796ED22A08B42B329996C092C15B18DD9AC76A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/q56K0fR9TK68ngDQ9cZozA/zh-cn_image_0000002804406943.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=746435D6B71585CC22F87D6A0A440981EA80B0B281489C102AC6FCCA3E6809FB "点击放大")
 
 **AgentUI 卡片配置**
 
@@ -414,7 +414,7 @@ AgentUIExtensionAbility对应的Agent UI卡片，需要在profile/main_pages.jso
 
 腾讯视频Agent作为端A2A中的服务端，需要将腾讯视频端侧自建数据模型，转换为状态帧和数据帧，即openJiuwen A2A协议中的TaskStatus与Artifact，通过其A2A Server接口下发至小艺，用于更新页面状态以及内容上屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/x6881gEYSNiJB2xgdaMc7Q/zh-cn_image_0000002774930198.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C96411802F10F5E38D7AEA2B79C7F78988E772F31A43174DDD1494EAE52AB14 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/x6881gEYSNiJB2xgdaMc7Q/zh-cn_image_0000002774930198.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E032877AB1B6CA394E8AB74B3A3B0D4C70CC0B5797966B8B3C61D70A1CA36D "点击放大")
 
 整个A2A协议转换是双向的，既要把腾讯视频侧Agent响应转换为系统能消费的帧数据下发，尤其涉及到卡片数据帧的转换，需适配uiExtensionCard动态卡片指令；也要把系统下发的A2A请求翻译成业务可执行的指令和请求。
 

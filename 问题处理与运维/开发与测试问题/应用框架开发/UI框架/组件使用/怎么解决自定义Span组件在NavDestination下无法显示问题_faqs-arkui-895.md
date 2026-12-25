@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/-RWIawDPQzuIa-4DxBHgpQ/zh-cn_image_0000002658918867.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDCFBB7D1C4A66ED8CB8A4800819559D0A9B1283D748B041A19A0D90EC07BE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/-RWIawDPQzuIa-4DxBHgpQ/zh-cn_image_0000002658918867.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9BA5282C6AEBF4A6883CE5E6B3354F243EE449938D71356E8BD14ABE56D2BD "点击放大")
 
 ## 背景知识
 
@@ -75,7 +75,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/tvAZPw64Qjq5ijtCpOCNzA/zh-cn_image_0000002628399650.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=94443E70C445B0BF8215DDFB43B46DC5E17ADDDA56E5CF1938F9E15417966ECB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/tvAZPw64Qjq5ijtCpOCNzA/zh-cn_image_0000002628399650.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E3E18B08B8327C3F0F354D2CB6C3E52AE062202DB79E459159BB1CFA9075FA8 "点击放大")
 2. 如果Span组件是一组公共的特性，则可以通过@Builder装饰器把公共的部分抽取出来。
 
    ```ts
@@ -131,7 +131,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zbh9D9m1QcWvM9IuD-fa1A/zh-cn_image_0000002658798917.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89BC3A49F685C54F14B37B3DD323ECCF20B6A48C2E22631554DC72EBE1898D1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/zbh9D9m1QcWvM9IuD-fa1A/zh-cn_image_0000002658798917.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2F50E0FD503F458C4CFE18FFBA9AB0C0E2F242DBCB9879608C116C36864320 "点击放大")
 3. 如果需要使用自定义组件，应该选择支持自定义子组件的组件，比如Column组件。
 
    ```ts
@@ -194,7 +194,7 @@
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PHywAtG1SMmRi_gEKfJEDQ/zh-cn_image_0000002628559556.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50B0014CBFBFB868E561FB6CDCD33C86F70015C7ED06F115BAAB46E40F59F7E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/PHywAtG1SMmRi_gEKfJEDQ/zh-cn_image_0000002628559556.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE616FA05E2FCAB00EA9BD55C62A516EE350FD9C0B792BCE58138F57ECE5752 "点击放大")
 
 ## 总结
 

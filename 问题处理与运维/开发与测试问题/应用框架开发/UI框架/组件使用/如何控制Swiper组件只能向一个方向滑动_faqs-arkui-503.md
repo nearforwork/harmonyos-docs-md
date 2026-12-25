@@ -6,7 +6,7 @@
 
 期望只能向右滑动，实际在使用onGestureRecognizerJudgeBegin拦截滑动手势时，先向右滑动不松手，再快速向左滑动Swiper组件会向左滑动并翻页与预期不符。具体现象如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hVoSkTIlRTmyzJAcVVqECQ/zh-cn_image_0000002628388618.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=253ABBECF0D1D88C7B55D75EE91BC4847BA203F39FB81A5C6E40961278EBE09A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hVoSkTIlRTmyzJAcVVqECQ/zh-cn_image_0000002628388618.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD278A594E7AFA02A47F6864BFF55131719BE604D7D02B08D3B7BAA18432F428 "点击放大")
 
 问题代码如下：
 
@@ -62,7 +62,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/V71KjdIERfmyu2PIdI8vMA/zh-cn_image_0000002628548518.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=45243913A263770698C6F8072EA89F51D9E5B0E4CA1B1A47E646E33A119DFEC8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/V71KjdIERfmyu2PIdI8vMA/zh-cn_image_0000002628548518.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE735AEED99B6D8F57A9C0CF688732C1CAF6565B50679A70B59F79B0B350A6C3 "点击放大")
 
 ## 背景知识
 

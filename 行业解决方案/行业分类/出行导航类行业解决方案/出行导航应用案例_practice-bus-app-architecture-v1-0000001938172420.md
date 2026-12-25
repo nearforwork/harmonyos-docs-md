@@ -14,7 +14,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |---------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 首页采用各类APP常用的页面导航布局，底部通过Tabs组件设置导航样式。 * 行业特色功能页面，如：乘车码、路径规划、爱心乘车等功能。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/PBHx2gG1TKqG2354jsxLLQ/zh-cn_image_0000002820113583.png?HW-CC-KV=V1&HW-CC-Date=20261117T070830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9473E947BAF4170A3427E8189013DBE0C6E882572F23B2CCE4B8E88F4EA384C "点击放大")|
+|* 首页采用各类APP常用的页面导航布局，底部通过Tabs组件设置导航样式。 * 行业特色功能页面，如：乘车码、路径规划、爱心乘车等功能。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/PBHx2gG1TKqG2354jsxLLQ/zh-cn_image_0000002820113583.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D644B9DDF49F647F1CCCEB88A0FCFCCC2F93EADF54B9AFF580D34B1C39C4CD "点击放大")|
 
 ## 应用架构设计
 
@@ -41,14 +41,14 @@
 组件间依赖说明：上层组件可依赖下层，不建议跨层依赖、反向依赖、横向依赖。
 
 **图1**软件视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/51ahQcWQTK6SYDl1s7Vkfw/zh-cn_image_0000002820196183.png?HW-CC-KV=V1&HW-CC-Date=20261117T070830Z&HW-CC-Expire=31536000000&HW-CC-Sign=308653EDA151C44C03626286259AA8E599EBD4E74FA10898E11C1A0D4A875921 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/51ahQcWQTK6SYDl1s7Vkfw/zh-cn_image_0000002820196183.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08D784731BC4CB3500DC76F267C5E881964A61DFB2CF76353DF95A5312C58F9 "点击放大")
 
 ### 逻辑视图设计
 
 根据本应用功能的模块以及依赖，分解对基础服务以及三方的依赖，逻辑视图如下：
 
 **图2**逻辑视图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/65I8No-xQraQPWS3E9tsqQ/zh-cn_image_0000002820196609.png?HW-CC-KV=V1&HW-CC-Date=20261117T070830Z&HW-CC-Expire=31536000000&HW-CC-Sign=099CF1D37CDAD82DFE16944C6B54C1959354B381016F1E791D03B14698F9CC01 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/65I8No-xQraQPWS3E9tsqQ/zh-cn_image_0000002820196609.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DC1C6755696EAA0E3D72AA164F9B718416CF18201DFF0979F7FA164BB96648 "点击放大")
 
 ## 行业关键技术方案
 
@@ -104,7 +104,7 @@
 可以通过HarmonyOS提供的HSP实现按需加载，参考按需加载模块，在包结构可参考下图，将城市A提供的特有的HAR模块封装成HSP，其他城市提供的模块参考处理，如果有可复用的公共依赖模块，可以将公共模块用HSP模块壳封装，供按需加载模块城市HSP集成使用。
 
 **图3**按需加载包结构设计示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/-bBsqswQS2ycPi6BWTw1bA/zh-cn_image_0000002791400146.png?HW-CC-KV=V1&HW-CC-Date=20261117T070830Z&HW-CC-Expire=31536000000&HW-CC-Sign=41260764AB6D675B7E5728A452CD3B0C2B216E25D2F896E8B882B4929D1456F0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/-bBsqswQS2ycPi6BWTw1bA/zh-cn_image_0000002791400146.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC4348FF6D8C75DF69D589201D81291BA9F4BCCF049C910964BC27BE815DC994 "点击放大")
 
 ## 行业创新设计
 

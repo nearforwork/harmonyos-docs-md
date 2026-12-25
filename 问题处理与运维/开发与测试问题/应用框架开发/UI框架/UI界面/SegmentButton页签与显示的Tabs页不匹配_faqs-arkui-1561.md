@@ -4,10 +4,10 @@
 
 * 场景一：页面切换时，顶部按钮的突出显示未跟随页面滑动进行切换。 问题现象如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/lQVyWjfKQDSHXYmb9pBv6g/zh-cn_image_0000002628769748.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=0782615F89658130DF0B19E892F98810528605D1EDF05F14B8DDC4DF7775F9F4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/lQVyWjfKQDSHXYmb9pBv6g/zh-cn_image_0000002628769748.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=92337203D24EFC0258CCBEB90B841B2A8F9913DF8330855D97DFF3F85B92BC41 "点击放大")
 * 场景二：拖动顶部页签按钮进行滑动切换时，Tabs页面未同步切换。 问题现象如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/OXD6Td50TsWC1iEXVMISRw/zh-cn_image_0000002658969069.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=205294D5043F1B64709959F1CDDF83344129D423BEA2F958ADDD1C8EFFB2E8E3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/OXD6Td50TsWC1iEXVMISRw/zh-cn_image_0000002658969069.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6357D02FE19EFAE27AE348B5A98E72505C21F8275E22E10D59AFB4C872ACCD "点击放大")
 
 ## 背景知识
 
@@ -18,7 +18,7 @@
 
 通过[DevEco Testing](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/deveco-testing)的UIViewer工具查看页面结构。确认顶部页签按钮不是Tabs组件本身的TabBar。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/MeN_XKChRI2pGHS5qLnm4A/zh-cn_image_0000002658849113.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E63CF43A487CE153249CD39226F38220412C90DA589DC5F39545C3E6A5CC98 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/MeN_XKChRI2pGHS5qLnm4A/zh-cn_image_0000002658849113.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE7D4D222A6D663A7E6C98DC62DD3BF85A2999EB8668E8654DAF5C49ED35FB33 "点击放大")
 
 * 场景一：查看Tabs组件绑定的onChange/onAnimationStart事件。确认页面切换时事件中只改变了currentIndex，但没有更新分段按钮的选中项绑定的segmentIndex变量，导致页面切换时，顶部页签未跟随切换。问题代码如下：
 
@@ -252,5 +252,5 @@ struct TabPage {
 
 运行效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/r-iGR5rXT96MF5vdokqrSQ/zh-cn_image_0000002628609854.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1DF96A6A02A602DF258F8630D9E73CBFF3B2ACFFA45E05498B311DCC0BC027 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/r-iGR5rXT96MF5vdokqrSQ/zh-cn_image_0000002628609854.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A8F81286B41F1BF45BBC4EDAC9F2866D14864E23CC7B5F27D9DF8FE5498AE1 "点击放大")
 

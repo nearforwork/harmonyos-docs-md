@@ -37,7 +37,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/cg3DEdjuR9KSAC9D0SXVtQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE73E466B344BE9D3A19A53650DB3B1A0D6EB330B0FF8AE2EF54C37F4134AA10 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/-ifd03PMSaGFgUhGxFwQQQ/zh-cn_image_0000002793760225.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2B32CEDC234BC784EFFCAABE2225C7306652FFB3A8A6E5BDB67587A496DE28 "单击放大")
 
 可以观察到，当第二个子组件为长文本时，后面的其他子组件都无法显示出来。
 
@@ -259,10 +259,6 @@ struct PageOne {
 }
 ```
 
-问题效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/m4RR6BBeTK67khHOJk7Pjg/zh-cn_image_0000002793680765.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F508D58FB004FDDD7A4C962135F442A99B2653EC624325F42173D63A616EB769 "点击放大")
-
 **A**：针对padding属性未生效问题，给TextInput组件设置layoutWeight(1)属性即可。详情请参考如下示例代码：
 
 ```ts
@@ -290,8 +286,4 @@ struct PageTwo {
   }
 }
 ```
-
-效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/EV49kK-zRqm1QSP4N0ElSQ/zh-cn_image_0000002764442424.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D3D3C7C58B5D5835B9B3F73AF9BE5344A8412705904545068689CA6ED0F110 "点击放大")
 

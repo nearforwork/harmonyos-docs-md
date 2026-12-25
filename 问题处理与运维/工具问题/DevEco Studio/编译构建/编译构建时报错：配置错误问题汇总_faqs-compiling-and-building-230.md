@@ -17,7 +17,7 @@
 
 * **场景一：构建报错：hvigor ERROR: 00303038 Configuration Error Schema validate failed.**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/i1LtlQsnQCKNX4D0iJRDyg/zh-cn_image_0000002658928591.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9AAC41378651BE1B71F8711310D797C31572CA2650C792E7FB6FEA89833285F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/i1LtlQsnQCKNX4D0iJRDyg/zh-cn_image_0000002658928591.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B1521C14A05D58D3F56F44907C28F93CFC86C9A63E0CE9725D96353E3CDF42E "点击放大")
 * **场景二：构建报错：The type of the target device does not match the deviceType configured in the module.json5 file of the selected module.**
 * **场景三：构建报错：hvigor ERROR: EINVAL: invalid argument.**
 

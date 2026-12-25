@@ -71,7 +71,7 @@ struct Index1 {
 
 验证图示和桌面APP图示如下:
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ahEeskD8QJasn1cjLRMwLQ/zh-cn_image_0000002658988569.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56E6878C910B477D7216F33AAB7E1CB2407690F99AF20D44C65FF7D0D3E2031 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VzvKJZw1R4aKEnmTNXSKGw/zh-cn_image_0000002658868625.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=6480DE8AA6F02F8DE1E5A06B62714D8BC8B84F76FEAEA67EC11D5BAC0C7A690B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ahEeskD8QJasn1cjLRMwLQ/zh-cn_image_0000002658988569.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8848D19CDD2441D9D09A93B4514F68E194DBE9CEAAA1E217EDBAB041E814DF7 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/VzvKJZw1R4aKEnmTNXSKGw/zh-cn_image_0000002658868625.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=10839C1AA86436178AE72DAED7477B5CA41F75F208FAADBE9F6EFAB9E9B68AC9 "点击放大")
 
 ## 常见FAQ
 

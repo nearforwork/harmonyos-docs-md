@@ -4,7 +4,7 @@
 
 PageA通过pushPath跳转到PageB，PageB通过replacePath方式跳转到PageB，如何在PageB回到PageA的时候把数据返回到PageA。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hNZ97LLBRK-aeFvjBc3yTQ/zh-cn_image_0000002658797159.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F633FC8C712BA93CA246E3609569AD2983DE2A70723A4F950C5FB6AEDBA7A9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/hNZ97LLBRK-aeFvjBc3yTQ/zh-cn_image_0000002658797159.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5827397E22C99ED2E8AEA908780E414CBB1F950943B46C2CBB7E189E1685D9C "点击放大")
 
 ## 背景知识
 

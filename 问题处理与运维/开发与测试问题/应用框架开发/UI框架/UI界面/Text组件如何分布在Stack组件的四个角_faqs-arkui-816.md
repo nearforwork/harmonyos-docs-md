@@ -6,7 +6,7 @@ Stack组件中有四个Text组件，如何使子组件分别分布在Stack组件
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/uXS2Thz9R7e3sYmQ1F5p_w/zh-cn_image_0000002628557804.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46C364FE21337CC36840EE811199B7335C366829C450673E0440E42658E7716 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/uXS2Thz9R7e3sYmQ1F5p_w/zh-cn_image_0000002628557804.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=86030C0DA3EEC04CAEDB2A616C429FFE3E565031D90EE31A44EABE7A2F981BA0 "点击放大")
 
 ## 背景知识
 

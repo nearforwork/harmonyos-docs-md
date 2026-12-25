@@ -8,7 +8,7 @@
 
 使用ArcList组件时，编辑器报错，错误信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/N5An75uXT22jmEZAi1EDig/zh-cn_image_0000002665790183.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7292BCD50DF735E3F0BCC79746D37C8AB110DF755543BE3A34686F69627974 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/N5An75uXT22jmEZAi1EDig/zh-cn_image_0000002665790183.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA0E3F1508EA7B323E602C2527125F208B37CFE5A77AA3AB01A39E55AA69536B "点击放大")
 
 **解决措施**
 
@@ -22,7 +22,7 @@
 
 使用被@test标注的api或组件属性时，例如通用组件属性key时，编辑器会报错，错误信息如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YvPMLGJbQUiFyUmUFUr-tQ/zh-cn_image_0000002635896056.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD04C11DC4ED22FAC8AFED1394917D6BF3F2F4BE9ADDB58F02FF2C4BFEF6EF4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/YvPMLGJbQUiFyUmUFUr-tQ/zh-cn_image_0000002635896056.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11AD3D20302C96664919920C67A5981CF2E4697549432D7BE3310341C9F1C78 "点击放大")
 
 **原因说明**
 

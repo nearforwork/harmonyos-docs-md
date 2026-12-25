@@ -31,7 +31,7 @@ Web组件中onLoadIntercept、onInterceptRequest、WebSchemeHandler、onOverride
 * onInterceptRequest可拦截所有跳转请求并返回响应数据，但无法访问POST请求体（Body）内容，且不支持分片缓冲（buffer）类型数据获取。此类场景需改用[WebSchemeHandler](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webschemehandler)实现。onInterceptRequest常用于拦截请求进行本地资源替换，提升加载速度；解决本地资源跨域等问题。实现方式可参考：
   * 拦截请求进行本地资源替换，提升加载速度，参考文档：[资源拦截替换的JavaScript生成字节码缓存](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#资源拦截替换的javascript生成字节码缓存code-cache)。
   * 解决本地资源跨域问题，参考文档：[本地资源跨域问题解决方法#方法一](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-cross-origin#本地资源跨域问题解决方法)。
-* WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-domain-solutions-for-web-pages#section1281615241211)。
+* WebSchemeHandler用于拦截指定Scheme的请求，常用于处理代理请求、解决请求跨域问题，实现方式可参考文档：[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages#远程请求跨域)。
 * onOverrideUrlLoading常用于页面内导航请求的拦截，判断是否阻止url加载。实现方式可参考接口文档中示例代码：[onOverrideUrlLoading#示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#onoverrideurlloading12)。
 
 ## 常见FAQ

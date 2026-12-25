@@ -8,7 +8,7 @@ Skill检索是小艺开放平台为Skill开发者提供的智能模板推荐功�
 
 Skill图谱是以可视化方式展示检索结果的界面组件，开发者可以直观地看到检索到的Skill检索总量、相似度排序以及Skill详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qKjTFrSNSRyxbDYZGCEvJg/zh-cn_image_0000002733262404.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E42A34D59C657EA09470F868C145E19987C70981A35A33822B4DE21D687147C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qKjTFrSNSRyxbDYZGCEvJg/zh-cn_image_0000002733262404.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F9A5553D479FE3C4D007476E6A87944161F027D2C10E82D15B659B240D2D15D "点击放大")
 
 ## 常见问题
 

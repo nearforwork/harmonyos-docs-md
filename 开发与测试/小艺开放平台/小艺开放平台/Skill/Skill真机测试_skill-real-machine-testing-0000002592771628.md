@@ -12,15 +12,15 @@
 
 注：每个团队最多可创建100个用户组，每个用户组最多可添加100个用户。每次发布真机测试后有效期为15天，每次最大勾选10个用户组。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/uMWnrF-2QT-SDRmDmVn-FA/zh-cn_image_0000002733262550.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=319F2EB8DF99A26C7800EF112E192742A139B118AEB97128C8D1EC14141A3373 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/uMWnrF-2QT-SDRmDmVn-FA/zh-cn_image_0000002733262550.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1452A2D644607B7574475BB8E5AADFCE1387AA8DFD80D470FDBE99D038C4EF9E "点击放大")
 
 **步骤二：在小艺主对话/小艺Claw中发布真机测试**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/u9sLACrSRTiuMcwl57SyRw/zh-cn_image_0000002795441711.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2368FF3103ACCFA7D2974B9615FADA5AA98C552CBD584088EAA46702021129A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/u9sLACrSRTiuMcwl57SyRw/zh-cn_image_0000002795441711.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5D477878B3252065078E09928041FF2634B2DCAFB590A31D0E2D6797E90CC7 "点击放大")
 
 **步骤三：取消/重新发布真机测试**
 
 再次点击真机测试按钮，即可选择重新发布或取消真机测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Jtr2e7QJTXOipzNItk_S2Q/zh-cn_image_0000002766043174.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B4CA56A1DA4900182E9172B43E99D2D8E94A886961E8B8504BF84A3710455E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Jtr2e7QJTXOipzNItk_S2Q/zh-cn_image_0000002766043174.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B31E528147F2BAE8DB75F3D674309306DD99F1982322EA67E271C8BA53F6EB1 "点击放大")
 

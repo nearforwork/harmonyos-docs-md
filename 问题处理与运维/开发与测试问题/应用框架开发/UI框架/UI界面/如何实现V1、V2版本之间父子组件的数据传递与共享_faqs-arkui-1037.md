@@ -103,7 +103,7 @@
 
        实现效果如下：
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UIM8uBxoSruGLz3TRXfkJQ/zh-cn_image_0000002658924035.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2E598F6866FE0710DEF299954896C14A5F163435E71E53C4574EAB12FE4869 "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/UIM8uBxoSruGLz3TRXfkJQ/zh-cn_image_0000002658924035.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=2661E29940F4B6CAC546B0CAC5723AF2B281041E9A1FEE6A820BBA50FE00F031 "点击放大")
 
 
   * 方案三：传参方式，该方案一共三种传递形式，适用于API19以前，API19以后建议使用方案一。
@@ -250,7 +250,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ns_7VHp9T4KCsPavkSKZzQ/zh-cn_image_0000002628404826.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7C87AD7D97300D24FD933EB638E1F81B84D7EA4CD49208661667E87F6F6DD5C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ns_7VHp9T4KCsPavkSKZzQ/zh-cn_image_0000002628404826.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=783D451FB2FE872CC0777459947074F11770E9BAB258F716FD5C901233B1DD3F "点击放大")
 * 场景二：实现V2版本组件向V1版本组件传递与共享数据。
   * 方案一：API19之后，使用UIUtils.enableV2Compatibility方法，详情可参考官网链接：[V2中使用V1的自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-mixusage#v2中使用v1的自定义组件)。
   * 方案二：全局获取方式，通过AppStorage/AppStorageV2实现，适用于API19以前，API19以后建议使用方案一。 该方案与场景一中方案二实现思路基本一致，额外补充如下：
@@ -319,7 +319,7 @@
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/2yUdsyC2Th27wejKb3KAxQ/zh-cn_image_0000002658804093.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=3535A8A949F2182DB611CB31B72E31438B4F570B055C3BACDCE0F2F52B834BE2 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/2yUdsyC2Th27wejKb3KAxQ/zh-cn_image_0000002658804093.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=6105F622107A0AD257A83EF816BFB0BF86541395726B3AB32A57590AD1D85FB8 "点击放大")
 
 
 * 方案三：传参方式，适用于API19以前，API19以后建议使用方案一。
@@ -465,7 +465,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/y7aCN_68T_6FQMrUab1i0Q/zh-cn_image_0000002628564732.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A0A4A2DA1ABB92867B71052EECDE246DE40DA91D2FA24D1057BF9C2412F270 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/y7aCN_68T_6FQMrUab1i0Q/zh-cn_image_0000002628564732.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=168CF69B79F7E38178D0D137D955C765B3204B5F3BDA60047B29559D14B64ECB "点击放大")
      > 注意
      >
      > @Observed/@ObjectLink可以实现父组件修改深层属性后，刷新子组件对应属性绑定的UI的功能，但是当子组件内修改深层属性，父组件并不会刷新对应属性绑定的UI。所以除了通过方式三以外的方式一、方式二不会刷新父组件绑定的对应属性的UI。

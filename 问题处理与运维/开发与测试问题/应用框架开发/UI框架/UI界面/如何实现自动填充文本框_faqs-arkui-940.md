@@ -6,7 +6,7 @@ HarmonyOS如何实现输入关键字，下拉框有提示项内容，点击自�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/etBnEJRISPyLG0QKIP_1lA/zh-cn_image_0000002628401198.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9AEE7C9FBD12133598C116ADAD815C0785D09A9D43D9C182C942C7B815E01C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/etBnEJRISPyLG0QKIP_1lA/zh-cn_image_0000002628401198.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=696292A08A6698BDFF8735028912827CA853DE389452583EB9FA8C90B856D29F "点击放大")
 
 ## 背景知识
 

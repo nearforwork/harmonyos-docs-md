@@ -423,5 +423,5 @@ struct BuilderComponent {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NGXo-gMKStixtVC3EdwX-g/zh-cn_image_0000002628554166.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E20D2617F94B6C852D5248503DA94430C797B8E4C6A0746A722D7ADC088431 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NGXo-gMKStixtVC3EdwX-g/zh-cn_image_0000002628554166.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=981CC02BB978C0B88E34C66603ECF92331A255F99ECF83D2764E4E801B4C788C "点击放大")
 

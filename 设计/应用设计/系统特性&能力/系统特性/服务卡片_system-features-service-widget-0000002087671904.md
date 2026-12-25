@@ -8,13 +8,13 @@
 
 将 HarmonyOS 应用和元服务的重要信息以卡片的形式展示在桌面，用户可通过快捷手势使用卡片，通过轻量交互行为实现服务直达、减少层级跳转的目的。卡片的核心理念在于提供用户容易使用且一目了然的信息内容，将智慧化能力融入到服务卡片的体验中供用户选择，同时满足在不同终端设备上的展示和自适应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/tjTr2xNGS3eazEU2irXTcA/zh-cn_image_0000002087512012.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9FED60AC1AC322DEE542962207D9B0266212FDAED377536E86C9CA5181ED9DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/tjTr2xNGS3eazEU2irXTcA/zh-cn_image_0000002087512012.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E31822051D82A35130CE0CCD2E42BC85DE68619AAE806A8BA04AD26C3B2D055 "点击放大")
 
 ### 卡片的添加入口
 
 用户可以轻松查找和管理卡片，HarmonyOS 中提供多种入口供用户发现和添加
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/k-btgneORv2pOUyvP4nSlg/zh-cn_image_0000002123191649.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8BC62E7C54CCD1DB755B69AB726A29B1B74B7BAA51A42FBDC3A514389245D6C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/k-btgneORv2pOUyvP4nSlg/zh-cn_image_0000002123191649.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1878BEC9E7BC8EF6DEAD7BB125A5C05D9E2761C458817EDA1EA82400EFB7BF18 "点击放大")
 
 * **从待机屏保中添加**
 
@@ -54,7 +54,7 @@
 
 卡片的显示主要由内容主体、归属的应用/元服务名称和卡片名称构成。开发者应该借助卡片内容和卡片名称清晰地向用户传递所要提供的服务信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/reEeSDbdTBu6zJbszHhQDg/zh-cn_image_0000002123111369.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA7308C6DD5241D2D306585DB9A4BD22FFE43E2F078811D60A57D2373632108 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/reEeSDbdTBu6zJbszHhQDg/zh-cn_image_0000002123111369.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D727A043532C575F6FCA24DC8F6BACE244E2526F4301B4BEFFBA2BA6846E9E4 "点击放大")
 
 * 卡片在卡片中心显示的名称为应用/元服务名称，不可更改此名称的展示规则。
 * 同一个应用还支持多种不同类型的卡片，不同尺寸与类型可以通过卡片管理界面进行切换和选择。
@@ -68,9 +68,9 @@
 * 中尺寸（图例）用于桌面
 * 大尺寸（图例）用于桌面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/00ucwhH3RpaynMFP1IadNg/zh-cn_image_0000002087671912.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B50C81DB34AAF878A368FA0EDFC7198F6FBA8EDBD8B9B119F76984BA6A255405 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/00ucwhH3RpaynMFP1IadNg/zh-cn_image_0000002087671912.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAFDA3FB0883F0475B36112EAD49C93F00F3B78CFFA074A3D964E7CADA0B2E78 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XhKNs0h7TDW5fFejkNWY7A/zh-cn_image_0000002087512016.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9DC4166D17E7FA77C4CDF7AC1FA1EC4B7FE5DACF95A98E22AB431661EB1AE46 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XhKNs0h7TDW5fFejkNWY7A/zh-cn_image_0000002087512016.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF3964F0F93636A54F8820F61EE7B9C5C270ACE4A43A435095ADEF1DF9F2228 "点击放大")
 
 ## 卡片交互
 
@@ -84,7 +84,7 @@
 
 不要在卡片内设计整张卡片响应的左右滑动；如非必要，也不要提供上下滑动操作；不要在卡片内设计多指、多次点击等复杂手势交互。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/PyY8rqETS6mueBWqPlZp5Q/zh-cn_image_0000002123191653.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8B2E03893F39A0CB74A6DFD7096462C950DCD1464D93C9A529A934B9E701A9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/PyY8rqETS6mueBWqPlZp5Q/zh-cn_image_0000002123191653.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6510932F781351B67D2867F61C5E875FA0D6CE5CBA2E5D820B2CD0D557CDA2DD "点击放大")
 
 * **避免冲突**
 
@@ -98,21 +98,21 @@
 * 不要在卡片内通过点击或其他操作后出现弹窗、半模态等其他操作界面，卡片是拉起服务的主要入口，避免不一致的交互行为；
 * 元服务或应用提供的卡片，点击后只能进入卡片对应的元服务或应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/CkYmYdfBSa2WGCQJdTkfVA/zh-cn_image_0000002123111373.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A350182E16D9D2CA8BCA7C1DBE741F093FA3E196E8751CC616CFACC38C1D9BF2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/CkYmYdfBSa2WGCQJdTkfVA/zh-cn_image_0000002123111373.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9661ABE423BEF8FFA3E3BF1FE7DD7DB2DDAB44CA593CC5996223B3C30BA2C4 "点击放大")
 
 |---------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**全局手势返回** 当点击卡片后进入对应服务界面，若使用全局返回手势，则返回上一次用户使用界面，即回到卡片本身。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-syGhTZqRYWl_EM9iqUCgg/zh-cn_image_0000002087671916.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F120C73F4784F9320B0FE6A3703573CC5A465595A5596032687864CBA8739190 "点击放大")|
-|**界面内返回** 若用户在界面内点击左上角返回，则回到该界面的上一级内容（应用本身界面），直到没有返回键头。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/4ZYmcRjIToy_sd79kQzR9Q/zh-cn_image_0000002087512020.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87A6E16B413672DE9BFEB32210642C8EC57855AF438E80C536403438690890A "点击放大")|
+|**全局手势返回** 当点击卡片后进入对应服务界面，若使用全局返回手势，则返回上一次用户使用界面，即回到卡片本身。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-syGhTZqRYWl_EM9iqUCgg/zh-cn_image_0000002087671916.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A8DF9160D9592C5FAA494F908DDAD3AA98303102C105F432118D54036EF7DFB "点击放大")|
+|**界面内返回** 若用户在界面内点击左上角返回，则回到该界面的上一级内容（应用本身界面），直到没有返回键头。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/4ZYmcRjIToy_sd79kQzR9Q/zh-cn_image_0000002087512020.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=806C77C2D7BB9DD4EC60C8CC2BE04F892D6BB709E17212372DCBB163ACE33335 "点击放大")|
 
 ### 卡片热区定义
 
 开发者需要保证可操作热区与界面内容的交互逻辑一致，否则可能影响用户对卡片可操作内容的判断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MCPnXIvCTBSeRbdy7ES61A/zh-cn_image_0000002123191657.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=562467BE9ABA6B513D63F5272C53A9524F15F5B6196AAD23B07C05F505DB9483 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MCPnXIvCTBSeRbdy7ES61A/zh-cn_image_0000002123191657.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CA5C7C6F91D134E43490070EBDC73F4D8926E64DC1025C15B27762C9053430 "点击放大")
 
 * 建议整张卡片为一个热区，降低用户操作成本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Qc__82a2RJ2mtcqS93TaUg/zh-cn_image_0000002123111381.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE13F48D34D3BFB1930E1A1B5753132E49CB7C40E0F77B1B285807365420531 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Qc__82a2RJ2mtcqS93TaUg/zh-cn_image_0000002123111381.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1E991A9311DEB6C01F4256DD91EFE0815436D302A291C73B1933AB9AC1C94E "点击放大")
 
 * 若要在卡片内展示多个热区，需要明确进行划分，防止用户误触。
 
@@ -125,7 +125,7 @@
 系统提供桌面、负一屏、应用内等多个卡片添加至桌面的入口，适用相同的交互规则，在添加过程中会显示卡片的应用/服务名称、卡片名称、卡片描述，开发者在上架过程中必须配置上述字段，以确保用户查询和浏览卡片时能快速了解卡片的提供方和所提供的功能。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/n_lfz1QwRl64nyXJpoH_QQ/zh-cn_image_0000002087671920.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=20E1C9DBAC34A3A6721BCB23B3B2ECEF54191E24BBB46FCAFA5250E0856DDBC3 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/jH8qoY_8TZek6UF2W9S1vg/zh-cn_image_0000002087512024.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0BE90A7A3895057CFAEB793D99AB3FB3B98ECBF77B6537E6FF6F5F27AF8EB2 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/n_lfz1QwRl64nyXJpoH_QQ/zh-cn_image_0000002087671920.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=407CA5FBC6BE22820D76CD4E57D185377EA9AE7A1ED8BB3FD043A7713F9C399B "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/jH8qoY_8TZek6UF2W9S1vg/zh-cn_image_0000002087512024.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FF38B0C2664945C02C47E76D3B79C327901D26E29D9CF0BC1080C59D919CA18 "点击放大")|
 
 请在卡片名称和描述中简洁、清晰的呈现卡片的功能和作用；卡片名称 2 - 7 个字符为最佳，最长不超过 30 个字符；卡片描述支持换行，最长不超过 255 个字符。
 
@@ -133,7 +133,7 @@
 
 若应用中包含支持添加至桌面的卡片，在界面中长按对应卡片后可展开卡片菜单。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/YSzgXzd7SdmUdZSblVVI3w/zh-cn_image_0000002123191661.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=263995CBDDFB6EF3F772D83473C643578228CD0D11DEA32E042083D1D45D013C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/YSzgXzd7SdmUdZSblVVI3w/zh-cn_image_0000002123191661.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=214C9821BB637459A134E212216B634AD291BBE8BED7EECD5086DC26A623DFC6 "点击放大")
 
 卡片菜单包含 2 部分：
 
@@ -149,7 +149,7 @@
 
 每个应用可以配置多个服务卡片，开发者可根据业务需要来设计不同的卡片。同时，每个卡片也支持多种尺寸选择，可根据展示信息的多少来匹配适合的尺寸，建议包含小尺寸卡片，以在不同设备上获得最佳兼容性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jyNiGaiwSvGGM7xI8MzLiw/zh-cn_image_0000002123111385.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4582FE72A7EECD5BD064A251C867ECD4B4DD66AB6C16C477529C33732362FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jyNiGaiwSvGGM7xI8MzLiw/zh-cn_image_0000002123111385.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB57A32EF8015BC79438BB2A3567076A53F93785774BFC1382B1AC1EFA7021B "点击放大")
 
 此外卡片支持多实例选择，例如：用户手动添加了当地天气的服务卡片，可以通过对单个卡片的重复添加来实现多个实例。
 
@@ -157,7 +157,7 @@
 
 开发者可以根据业务需求为卡片设计简要的编辑能力。请调用系统提供的卡片编辑模板，保证在 HarmonyOS 上用户体验的一致性，不要在服务卡片上直接使用"编辑"字样或图标进行暗示，避免不同的编辑方式混乱用户的使用逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/CIG9obCUQSeeehPyql0Efg/zh-cn_image_0000002261786657.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A63F01558C2CC05F8C6754657A79B52DF5F0DBAE4F6F43E7502F82484DFFC058 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/CIG9obCUQSeeehPyql0Efg/zh-cn_image_0000002261786657.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B54ABC7299E6644B3AAFBD9CA6987D010C14DC5701C019451423865D31B04A3 "点击放大")
 
 用户在桌面 icon 长按卡片即可发现编辑选项，点击后进入编辑界面。编辑流程的最长操作路径不要超过 2 级界面。
 
@@ -167,17 +167,17 @@
 4. 点击直接生效配置，通过系统返回或左上角图标回到上一级，请在半模态面板中完成所有操作和跳转，请勿使用多级半模态交互；
 5. 设置编辑流程时请同时考虑多端效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/s4dlW8WoTwyXhH3aY91IYA/zh-cn_image_0000002226932986.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=36868C57C32F67717DC1788DE055B470B659A7B267F5D1192996A4AE3D98BDE5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/s4dlW8WoTwyXhH3aY91IYA/zh-cn_image_0000002226932986.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC26416B5FE4B87E80F2AF738069D9B2C8337D0F55F5D4FB20255FA2C1A675F4 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/fOt0FGcNSZC33QrHHPj9GQ/zh-cn_image_0000002226935100.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD2FDF8390653A9491CB71616F1F1EE24AE3C273145C961427F2A29A7E53CC1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/fOt0FGcNSZC33QrHHPj9GQ/zh-cn_image_0000002226935100.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6AA45E9CB6EB5E077558F92E38F23694573FEB261BF9E9735C36FC65AEC135 "点击放大")
 
 ### 卡片的刷新机制
 
 卡片提供自动刷新机制，开发者可以定义卡片自动刷新时间和频率，让用户时刻享受最新的服务内容，有规律的内容变更也更符合用户的心理预期。但频繁的内容刷新并不能带来显著的流量增益，甚至会引起用户对信息真实性的质疑以及使用体验。因此，开发者可以根据业务属性对时间的依赖性进行配置，例如消费类卡片，根据就餐时间刷新卡片内容。让卡片的内容刷新更贴近用户使用的自然规律。
 
 |---------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**主动刷新** 由应用主动发起或事件更新后执行的内容刷新行为。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Mp5yqztgQU-uDpLHrMGrig/zh-cn_image_0000002087512028.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E7EA87F17B10D4F914A1ACA315F389CBC92747FEA7EBD14855012937CCF727 "点击放大")|
-|**被动刷新** 在没有在后台运行的服务内容仍然需要保持最新状态，可定义固定时间或间隔对卡片进行更新。卡片刷新时间的频率以 30 分钟为基础，开发者可根据业务性质向上叠加时间长度。例如，影音娱乐类的卡片没有在后台运行时，用户可以每隔 2 小时获取到最新的数据信息，以减少系统后台运行的功耗开销。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qCY-xCslT0asWK_Yub1KOw/zh-cn_image_0000002123191665.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B3F956CBE49385124E9358F0F68202C549D6CA8A2DA8C1982C21FA69F17453 "点击放大")|
+|**主动刷新** 由应用主动发起或事件更新后执行的内容刷新行为。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Mp5yqztgQU-uDpLHrMGrig/zh-cn_image_0000002087512028.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5364DA60E729314684F95FE2364E4643DB00C181358B19470AFDCFB4F20DD985 "点击放大")|
+|**被动刷新** 在没有在后台运行的服务内容仍然需要保持最新状态，可定义固定时间或间隔对卡片进行更新。卡片刷新时间的频率以 30 分钟为基础，开发者可根据业务性质向上叠加时间长度。例如，影音娱乐类的卡片没有在后台运行时，用户可以每隔 2 小时获取到最新的数据信息，以减少系统后台运行的功耗开销。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qCY-xCslT0asWK_Yub1KOw/zh-cn_image_0000002123191665.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F7DE43ACFEE1D810F75AD7D85BC13B2A1A25F3BB0463DB2E437F57BD444077 "点击放大")|
 
 ### 卡片刷新的动效过渡
 
@@ -199,29 +199,29 @@
 
 卡片按照桌面宫格布局，以手机 4*6 宫格为基础分为 4 种尺寸；在锁屏上还支持 1*1 圆形卡片尺寸。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/8wGAvegCTWWhBWzD99vmmw/zh-cn_image_0000002123111393.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E477800998B42ED9A502DD533BC67AA9F726D8FCF4851952EED52F09DA843309 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/8wGAvegCTWWhBWzD99vmmw/zh-cn_image_0000002123111393.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=834D20123BB439B597714138D821C7112E447C8E2AC05D7C4FB5B1B20A7712C9 "点击放大")
 
 ### 卡片圆角
 
 卡片内容尽可能保证在安全范围内，在圆角剪裁时避免对内容造成影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/pGj9tY0GRrm8EaBP3BHUTg/zh-cn_image_0000002087671932.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C54E9B86FC4516651D4425A7E38C251A679A6544F8C95694B63582351AC404 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/pGj9tY0GRrm8EaBP3BHUTg/zh-cn_image_0000002087671932.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EFFD4EDC86649387FD4026430108B6DB43E18E8229AA421D4F690B82EE6809 "点击放大")
 
 设计师在进行设计时如果需要保证最终效果，可以在设计工具里使用 1*2、2*2 宫格 18vp，2*4、4*4 宫格 22vp 圆角预览效果，交付时确保直角即可。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4MdzLRDlTwmlYC6X5Fh26w/zh-cn_image_0000002087512036.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B14CA211A02BE1E91468B919870835A1D8C2C113A7B23A6B050AB5EB3B35DFE "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/bPw_FBujT3mLhQgRY9n_8w/zh-cn_image_0000002123191677.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB7F10C8A313438AB9E1788DD54FCE92AC2251FCE321EF6C1A36C1961D4FBAAD "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/4MdzLRDlTwmlYC6X5Fh26w/zh-cn_image_0000002087512036.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7D04CB299501B5E0B809D26BA38B1E4C59EDC9D0F84874D57FAB38E380D74F5 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/bPw_FBujT3mLhQgRY9n_8w/zh-cn_image_0000002123191677.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD3D0DD07343C22AE690A246E4933E2772EA054F0D923894E622BFE9AECC9CB "点击放大")|
 |1. 在交付卡片时请保证背景是直角矩形，服务卡片的宿主会提供对应的圆角剪裁，保证在不同设备上卡片圆角效果一致。 2. 因卡片圆角会根据场景动态变化，不建议使用大量卡片内嵌套圆角矩形的设计方式，确保卡片整体精致度。|1. 锁屏场景下 1*1、1*2 卡片按最大圆角裁切为圆形、胶囊形，请在设计中注意圆角裁切的位置。 2. 若使用图标，建议不要嵌套几何形背板，直接展示图标图形可避免非同心圆的裁切问题。|
 
 ### 卡片布局
 
 卡片的布局应当追求秩序感、整洁度以及特征性。秩序感是对卡片内容布局的规则性约束，要确保内容是有序的，对齐的，阅读流畅的。整洁度以内容质量为主，除核心信息外，不要附加格外的，确保一定留白，保证用户的首眼体验。特征性可以考虑以卡片垂类或是自身品牌特征作为体验，例如品牌色和品牌纹理的使用，特征图形和布局的呈现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VVFcKz7uQJ2gdyNKd4b3wg/zh-cn_image_0000002123111397.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF24A1452547F168815971E59EC5087B0FE60B1C7C1FD874CE80E79F3375CED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/VVFcKz7uQJ2gdyNKd4b3wg/zh-cn_image_0000002123111397.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=900927BDAE03ABAD4900FFD1502C3EDD9CCA46520CAD96AB36E0A524FF2C0B9D "点击放大")
 
 当卡片内容布局在不同场景下都是固定时，建议默认以左对齐为主。卡片内容需要保证距离边缘 12vp 的安全边距，以免在圆角剪裁时对内容展示造成影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/CKaw7AdMSfKezQD1hquCGw/zh-cn_image_0000002087671936.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC73F1A7B6720E1B26B87B8A641FE26F90100C3A095C25821F7A605E6C21742B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/CKaw7AdMSfKezQD1hquCGw/zh-cn_image_0000002087671936.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7DB0936308123DF8FED92B3FD2545AB84A8549FE6917FF5942B57F688578AD4 "点击放大")
 
 在特殊布局下，也依然要遵守卡片的基础对齐、留白、间距等原则。
 
@@ -230,13 +230,13 @@
 **色彩模式**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/0yLPyhCzRDeIgvnsmczFdA/zh-cn_image_0000002123111401.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4AB41FDCDD5F5F8EB4B36DB9FCAE785BA4AB7F1820DD75A6AB4553425671BC6 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yesPPEi6TdKjyFV3T3ultQ/zh-cn_image_0000002087671940.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F5BC571435255D9CB504AD257B6CA2FB20CD429693B99CCC08B758A4AABA394 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/0yLPyhCzRDeIgvnsmczFdA/zh-cn_image_0000002123111401.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CA13FEED40E9EB24CD8AB30B3B29CCDF34C145E1297CFB712BEDDF110994B3F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/yesPPEi6TdKjyFV3T3ultQ/zh-cn_image_0000002087671940.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E274F1CA1F2F9F608711C0B2670560E2FAE211BC0110FC33DAD6835F019A70A1 "点击放大")|
 |* **全彩模式** 一般场景下均使用全彩显示。|* **单色模式** 锁屏场景下使用单色模式，通过透明度和模糊区分元素，不使用任何色相。|
 
 **卡片默认背景色**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/aLNK_j50TLW-2ZBQd7yK2w/zh-cn_image_0000002087512044.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78F91D91AC20D064280825541FA249AEA0A12AA2C6163850A4867F6421F93C1 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Co7n9ULTTN6wp6MrwpbuRQ/zh-cn_image_0000002123191689.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA425B1005EDDFCBE01C9F2D5915C69EAFD1C7508EDEB8B4049E441AE991EE29 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/aLNK_j50TLW-2ZBQd7yK2w/zh-cn_image_0000002087512044.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C15D14AAB74FB15C71D809A7560BB08B37E580BCFD468D46A995F71D7E6CFF72 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Co7n9ULTTN6wp6MrwpbuRQ/zh-cn_image_0000002123191689.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DAF13D8CA0298BB172C7A0CC07F0587C1792E618B867B408A76BBBA8617F4AA "点击放大")|
 
 1. 常规富信息卡片的背景色尽可能保持干净整洁，不使用过度激烈的颜色，避免引起用户的视觉疲劳。
 2. 如果需要体现品牌色特征，请控制在合理范围内，保证用户阅读性和心理感受。
@@ -247,15 +247,15 @@
 
 包含图片或用色丰富的沉浸式卡片，背景色可考虑吸取内容图中的色彩，此场景下在深/浅模式下共用一套颜色，可不随系统深/浅模式切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hFSeYZW_T_m8kPtk2Vlapg/zh-cn_image_0000002123111405.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=902CA71E629B321E3525BE3B0E31186C81C512F3B8B7998F36D9E3742594DA5A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hFSeYZW_T_m8kPtk2Vlapg/zh-cn_image_0000002123111405.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=385AB7ECCE719471C09975945E59933C66B8927C93E79097B342441AD91C9B9C "点击放大")
 
 **深色模式**
 
 卡片背景若不使用模糊效果，在 Light 模式下默认使用背景色#FFFFFF，Dark 模式下默认使用#2E3033 。
 
 |----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**场景1** 局部元素使用透明度为 0 的 png 资源，保证深色模式下不会渗出底色。 文本对应系统色板，使用分层参数匹配色彩值。 图片本身不处理深色模式，不用搭配多套资源。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uTZeQinwQ_alQnNOZ09Urg/zh-cn_image_0000002087512048.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=35056D7250F49ECA2A775FA4F097AFABD121B73D5947EE4C76E51C9EBA47A0C8 "点击放大")|
-|**场景2** 多彩色的使用对应系统参数。若使用品牌色调，请按照业务自身的 VI 色彩处理深色模式。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/knQMcc4WSL2KdcdfyuywIQ/zh-cn_image_0000002123191693.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E694A2EECDF69C88919BA15D8F03B7CFCA782EAC8B33A15C5566C6EB51E28CB "点击放大")|
+|**场景1** 局部元素使用透明度为 0 的 png 资源，保证深色模式下不会渗出底色。 文本对应系统色板，使用分层参数匹配色彩值。 图片本身不处理深色模式，不用搭配多套资源。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uTZeQinwQ_alQnNOZ09Urg/zh-cn_image_0000002087512048.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8833804F9BF748F1B909384484FC96EE7F7B60C7BAF689A9FAC9B6811B05EFBB "点击放大")|
+|**场景2** 多彩色的使用对应系统参数。若使用品牌色调，请按照业务自身的 VI 色彩处理深色模式。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/knQMcc4WSL2KdcdfyuywIQ/zh-cn_image_0000002123191693.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6753F420E0853349D48BF134ADD02ABE2019736ED8F3DF806B150845FE82B247 "点击放大")|
 
 ### 卡片字体
 
@@ -263,7 +263,7 @@
 
 合理运用 Regular、Medium、semi-bold、bold 字重在卡片内的关系，帮助用户在阅读相对复杂的信息卡片时能够及时做出筛选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/fJ-C3m72RAiLPnfJ4cOb-w/zh-cn_image_0000002123111409.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E22D9BE1203D2542F18A954282479FEAFF4FB737F61E80336486A410F8D83E6C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/fJ-C3m72RAiLPnfJ4cOb-w/zh-cn_image_0000002123111409.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E53FCFD81FFAD38A71E58A46D04D1F7159282F897C576BE823892585A7D5C38B "点击放大")
 
 **文本组合**
 
@@ -274,40 +274,40 @@
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |  |  |
 |  |  |
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/w2aidyNVSUGm0BcFHxjUKg/zh-cn_image_0000002123191697.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5CED1DC2160411A1E44D93D2D0EF558CEDFF12C664CBEB23CAF71F21DCACBF7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/okzaZt2OQy6da9Xj-QWNdw/zh-cn_image_0000002123111413.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDF58E1F63185DDC6FCB1E39710009ED78F6C440F5D89FDDF242265D0718877 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/w2aidyNVSUGm0BcFHxjUKg/zh-cn_image_0000002123191697.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1640128D85B56DF3202CDC3AA5C8FF995F154D84991E986FF018A52B5CDD710 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/okzaZt2OQy6da9Xj-QWNdw/zh-cn_image_0000002123111413.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2541AF5689B4D0BB06E32F67BE09E6EDF1FD116F9A20AB9A5B1C30DA9C7477EE "点击放大")|
 |桌面 1*2 卡片字号 * 主标题：14fp * 副标题：12fp|桌面 1*2 卡片字号 * 数字：20fp * 副标题：12fp|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PuKEhGcPRmOYyM6YoOsE1w/zh-cn_image_0000002087671960.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=70226747E70CBB09470DAF6E5FDECD846B74371273867E0D7A7449CE89187CC5 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/b9MLgmcuQwCq5UE6t17_CA/zh-cn_image_0000002087512056.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA578D83F65FA99FCECD332A4D0F186DC4B4850CD90830F07D4EB440DB5FFB31 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PuKEhGcPRmOYyM6YoOsE1w/zh-cn_image_0000002087671960.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=291EAC77F091702DF9040BCA8C862F8FAA1297BA1005AE17DAF1056D08F2BE28 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/b9MLgmcuQwCq5UE6t17_CA/zh-cn_image_0000002087512056.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C28FC00B41591E6D1AA298D9061DC8A854F3DB0428CCE755E010589ABB464A4 "点击放大")|
 |桌面 2*2 卡片字号 * 主标题：14、18fp * 副标题、辅助信息：12fp|桌面 2*2 卡片字号 * 数字：32、40fp * 副标题、辅助信息：12fp、14fp|
 
 **默认文本色**
 
 卡片内的多彩色参照 HarmonyOS 的色彩标准，可用于高亮文本和图标予以提示作用，突出卡片核心信息。多彩色的饱和度较高，请不要过度使用，例如将多彩色直接用于整张卡片的背景或整段文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/5_HYE_NqR-CseKr1M-ssWg/zh-cn_image_0000002123191701.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D8BFC64BA9AFF1612030245747CE433D38581DA676411B0EB5E5897BBE7B069 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/5_HYE_NqR-CseKr1M-ssWg/zh-cn_image_0000002123191701.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E9ECDCEF49678D26C6E2A6D90AEE53AB3EFC731AF17150FE7217A0333EFFF36 "点击放大")
 
 **提供一定程度的字体放大适配**
 
 卡片显示的尺寸有限，适老化大字体对内容阅读影响较大，可能影响卡片内容的整体布局。因此在放大比例上定义了最大放大比，以保证卡片内容整体的正常使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/9Ko0lM-6Ssi7k36bIyV7hQ/zh-cn_image_0000002123111417.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE502E125D6366F19CE53F38B9A879144BDC12CF45920749C531B59A7CDF6453 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/9Ko0lM-6Ssi7k36bIyV7hQ/zh-cn_image_0000002123111417.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFD370F9FC237AA7DC56449E052DD155C78492D6CA9684AF6076B35A8D25137 "点击放大")
 
 **定义最大和最小适配比例**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bY4YXYwgQpCWeBpp2eJL8A/zh-cn_image_0000002087671964.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0185D2B9897ADEF3442B7DDC8707EA30F9765ECD6E152C26B2066280184ED4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/bY4YXYwgQpCWeBpp2eJL8A/zh-cn_image_0000002087671964.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CA200D7825064FE38F60821ECD9B1FDCCDF24700469C45CFCCF13A3E7194EE "点击放大")
 
 * 按照手机字体大小适配调节规则，从 0.8 倍到 1.45 倍及适老化最大字体不等，卡片适配控制在最大 1.3 倍以下。
 * 排除不需要做适配的部分以外，针对需要自适应的文本定义最大放大比例，例如最大到 1.15 倍或 1.3 倍，更大比例的伸缩则不再响应。
 * 当手机切换字体到 0.8 倍时，服务卡片内字体也会做对等的字体缩小。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/TzEbtkauQfq9xOLeXsuelw/zh-cn_image_0000002087512068.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=760E44D045B1D1661B0F12B2896E7529E53367009C61ADB06164F8FED10C8ADB "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WPwmzesfTb6js7sOB_xkLw/zh-cn_image_0000002123191713.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6551CD7312E6AA03780955B9715CCAF3C3BAAA9C5F93E002894F5A3C1D1FB118 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/TzEbtkauQfq9xOLeXsuelw/zh-cn_image_0000002087512068.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F16976DD3B78BA5F6F60D75CEF874F625B3D1AAA0005012750AFA3D760ECF488 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/WPwmzesfTb6js7sOB_xkLw/zh-cn_image_0000002123191713.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=703D34CB4F36808B2890212C8D415E6011BA712F066E8BA31F091CF3A856DD6E "点击放大")|
 |* 超过 20fp 的字号不响应大字体和适老化 大号数据文本对卡片布局影响较大，且已经能够满足正常视力阅读，不建议在卡片内再进行适配。|* 锁屏卡片的文字字号不响应大字体和适老化 锁屏卡片的信息呈现区域有限，不建议在卡片内再进行适配。|
 
 **选择性对卡片内的文本进行适配**
 
 在卡片中，受布局影响，并非所有文本都需要做尺寸适配。针对性的对一些关键信息作响应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/n0LV1P6jRriGyRiZbQUFNA/zh-cn_image_0000002123111429.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=728485D59C3624C45CF09D62BD403DC82E0FC5C07C00212AE37890E248A8BEA7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/n0LV1P6jRriGyRiZbQUFNA/zh-cn_image_0000002123111429.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF4B2570233C57447EDAA68EF799D57454B751CD85B38548A81079293049ADF7 "点击放大")
 
 ### 按钮使用原则
 
@@ -315,7 +315,7 @@
 
 卡片中需要点击操作的元素，为确保用户点击的准确性，要求视觉尺寸不得小于 24vp，热区大小不得小于 40vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kZUCTBB6RhCsDoFqJCeTaQ/zh-cn_image_0000002087671972.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=360466824A53BA0E0555765DFF23B69AF9FF03027FFDB73FCA04756FB1AB0E4C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kZUCTBB6RhCsDoFqJCeTaQ/zh-cn_image_0000002087671972.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB3220F217A75856220037A012D200713907EDA6EC182EDE9999BA6329A91CDA "点击放大")
 
 按钮一般分为圆形按钮和胶囊按钮，按钮尺寸可根据业务场景和卡片尺寸灵活选择使用，按钮颜色根据主题色搭配或使用系统高亮色。
 
@@ -328,7 +328,7 @@
 
 开发者设计元服务卡片时需要提供对应的卡片快照。快照是系统中分发卡片时提供给用户的卡片预览图，用户在系统内负一屏、应用市场、智慧搜索等场景预览未使用过的服务时，用来让用户直观的理解到卡片所提供的服务内容、功能和样式。请参照下表提供对应尺寸的卡片快照。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nhO9-Gv3TNOhf6m173IzGw/zh-cn_image_0000002087512076.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9DA0265DEF17B42DC2F0B1A588103AF26FB712F0E6D70DAFCEC8E3AE4077D78 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/nhO9-Gv3TNOhf6m173IzGw/zh-cn_image_0000002087512076.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=9174A697C80EAECFA5765CB9D35C7047767B41B57734F2D0D9C323F91E071949 "点击放大")
 
 1. 快照与服务卡片展示内容应当一致，或快照应当属于卡片多种状态中具有功能代表性的布局之一。
 2. 若部分图片资源敏感或资源不确定性较高，可以考虑使用抽象图形进行代替，突出卡片关键的内容信息即可。
@@ -338,27 +338,27 @@
 
 卡片快照必须提供直角图片且适配深浅模式，提交时请不要提前进行圆角剪裁。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/dEz-kkFYTxyRPk0n14pBig/zh-cn_image_0000002123191717.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7604D97A26A50723A0D33812F248C396ECB160650FAD66A044CF0084E6F560BF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/dEz-kkFYTxyRPk0n14pBig/zh-cn_image_0000002123191717.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FEA24F063B1622EEF71E2666F12D494A828DFE45B83F6D5F79C945FCBC16EE1 "点击放大")
 
 * **推荐**
 
 快照与用户实际使用卡片一致，部分数据涉及刷新，符合预期。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NFRstYP9RySWAHupvSyf2Q/zh-cn_image_0000002123111433.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4192C2F23C5F742053DED1EF50353F36553196DCA5ED34FF6D59FB04E2376AE "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WrDtxu8rQhG9dKOXqsDtJw/zh-cn_image_0000002087671976.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=0606559215B5BE6B6F75319A2BBFB9B5C06B600438E0ACA347D06CD0536D80E5 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/NFRstYP9RySWAHupvSyf2Q/zh-cn_image_0000002123111433.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EF329DEA8A1DE033BEB80AF2D8537AFA71A4D9FEA33F8B94E97E37DFCBF0A6C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/WrDtxu8rQhG9dKOXqsDtJw/zh-cn_image_0000002087671976.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D54B3F15211C6E3121CB046D99B58AADCBA7FE078A18281AA9F1580168E12E "点击放大")|
 |* 数据类型 主体为显示信息或用户数据的卡片，快照布局与样式与实际卡片一致，填充虚拟的数据内容。|* 内容类型 主体为在线内容或图像的卡片，快照可使用同类型内容的固定预置图像资源填充。|
 
 * **不推荐**
 
 快照与卡片真实布局完全发生变化，且不属于卡片所有状态中的形态之一。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/CpQSI2XmSMKAb8_elfI6DQ/zh-cn_image_0000002087512084.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=89587ED1B04D0C52916771593141C3A249743BF2EFC59BF3AEB49E39B586C185 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/CpQSI2XmSMKAb8_elfI6DQ/zh-cn_image_0000002087512084.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F13A9CE8A1A6C1F0157B692D1D762E9DC3DE97B7E142D1D4469E8C0534941B "点击放大")
 
 ### 提供预览占位图
 
 满足用户的合理预期，请考虑在网络连接不畅的情况下，卡片内容的预览样式。给予用户一个合理的预期，了解卡片即将展示的内容。可以提供占位文字或统一颜色的色块来代替未能及时显示的内容，保证占位图或符号与展示卡片的一致性。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZpU3ggp1QdaA_qDgMWPi0g/zh-cn_image_0000002123191721.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE337C93B08DCB16305EFFBB656772B0D09F1F9A5520C95F7B7C5D45EB5A1DD1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/ZpU3ggp1QdaA_qDgMWPi0g/zh-cn_image_0000002123191721.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=783060B47DD7433E7A07375150F8528FA26F58F3CB56F13E37C19E51F62D8BC6 "点击放大")
 
 **文本占位**
 
@@ -368,7 +368,7 @@
 
 图标以及标签内容可以使用几何图形替代图案，颜色根据图标参数进行适配，如纯色图标则使用纯色几何图形，可叠加透明度；复杂或写实图标，根据图标最大面积颜色进行填充。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/dnU-FXmsR_WEuFR1RpQGEQ/zh-cn_image_0000002123111437.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDCF4AB438A37E37A04BDF2D994F0BD4E00811E805831C03AAA94E1926F28E7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/dnU-FXmsR_WEuFR1RpQGEQ/zh-cn_image_0000002123111437.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C7AA1D89CE55BCE5346C893EB1FE065BE4E3C038C9CFB6F757276BFD14C56E8 "点击放大")
 
 **尺寸**
 
@@ -391,15 +391,15 @@
 
 卡片内不建议再出现应用名称，在 HarmonyOS 出现卡片的场景都会伴随着服务名称或所归属的应用名称，因此珍惜卡片内有限的空间用来展示更重要的信息内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/_9iYUnmFT4-PoYezRLgKZg/zh-cn_image_0000002087671980.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=7934FC101C5DEA9D0EB6B4E89B2FBB947ACF791932641BD6A359F73BC002AA8A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/_9iYUnmFT4-PoYezRLgKZg/zh-cn_image_0000002087671980.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=18FA027B3A7D06711BBD891E256B6A08E6DD499073385EFF9D487E54282EF350 "点击放大")
 
 你可以使用文字 LOGO 或有效的服务信息名来作为卡片标题，服务信息名称并不等同于应用名称，请统一放置在左上角。若使用纯图标，请统一放置在右上角。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/BA1dlKoUSfyoBgp2Fn7low/zh-cn_image_0000002087512088.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=65642BCFA8C863BECDF95F48414A0123390C3E16A940B088E8A596823AF3B30D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/BA1dlKoUSfyoBgp2Fn7low/zh-cn_image_0000002087512088.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6A021BE7DFBA46A5E5246D3F00BD134E4D8C3FD667837263E2CFF759712080 "点击放大")
 
 为了方便凸显应用的品牌形象，可以选择在卡片右上角露出应用图标，或可以选择使用其他的异形图标作为点缀。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RanVcndtQ6GAzcO1CWqOMA/zh-cn_image_0000002123191725.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2394B5AB976952F4BB1BE6A92AC3C8C09F128F970E7F7F3157F53F293E1F8D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/RanVcndtQ6GAzcO1CWqOMA/zh-cn_image_0000002123191725.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=6764FC8956649A7B9BB0A746CC56E495296F4F5DB6011B767746107204FF1B31 "点击放大")
 
 文字 LOGO 一般运营属性较强，通常形状上较长且不规则，在布局上建议以左对齐为主，符合用户的阅读和视觉动线。
 
@@ -414,26 +414,26 @@
 **设计原则**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JT6xJxSPScujDzsPNjaXOg/zh-cn_image_0000002554090975.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=052CB99553B947CDC9091D63EC783DCCF748D31EF5547D529A07859FA461E88E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dk5ENyH-TliqIvuHi83ePw/zh-cn_image_0000002554253509.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F8B5DAA7E0BABB71B9D053BEB3A2E3E3CCE602FDAC5702FA870294FFC1537E "点击放大")| |
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JT6xJxSPScujDzsPNjaXOg/zh-cn_image_0000002554090975.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=997E5C540A87CFB303695D6CD63C1FF0082C27FC800B59D95014AB722EB42806 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/dk5ENyH-TliqIvuHi83ePw/zh-cn_image_0000002554253509.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=44041387617845E8EBA3992D2EDFA60385D581E2830C1FAA9D38445604304FB8 "点击放大")| |
 |**清晰可见** 用户的使用场景主要集中在中远场浏览，请注重信息呈现，确保信息可从较远距离轻松浏览。|**沉浸视觉** 合理使用丰富的多色彩搭配，使卡片内容无缝融入环境，给用户带来沉浸式体验。应避免大面积使用明度过高的浅色导致视觉割裂感。|**轻量交互** 支持轻量级交互，并合理运用动效来让体验更优。|
 
 **清晰可见**
 
 待机屏保下出现的卡片建议通过放大和重新排列文本来充分利用展示空间，让用户可以从较远的距离轻松浏览卡片内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JbxaCpztT6WdDwXTuCWOAQ/zh-cn_image_0000002523054998.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6A39FE167ADAA1D2A31783FA310955AB9756BD2CA6800581EB8A6F2648E236 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JbxaCpztT6WdDwXTuCWOAQ/zh-cn_image_0000002523054998.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=79CC7193E647325C90F60293D00FD7D033D2FE5E575B385132239CB77A59A460 "点击放大")
 
 **沉浸视觉**
 
 待机屏保下出现的卡片应避免大面积使用明度过高的浅色给用户造成视觉上的割裂感，应合理运用色彩的对比度来提升内容的识别度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/PQYT-wEAS7uuGgXZKabHJA/zh-cn_image_0000002554215267.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=79715F19DE69641186A1132FCD38E340DB6CB554CD39FE46A1A2AABDCEC035AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/PQYT-wEAS7uuGgXZKabHJA/zh-cn_image_0000002554215267.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54ADC50911315005500A329B835CD50E25875BD09512AC2C65EA2B5CBFD6B8D "点击放大")
 
 **轻量交互**
 
 待机屏保下出现的卡片也应遵循简单交互的基本原则。用户在待机屏保下，通过双指捏合/长按进入编辑态，可选择增加/移除卡片。为了避免与待机屏保的系统交互手势相冲突，请不要在卡片内设计左右滑动和上下滑动操作，也不要在卡片内设计长按、拖动、多指、多次点击等复杂手势交互。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/3eSnNG2pQuiGglGrPL9bgg/zh-cn_image_0000002523215538.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA0D722F7105AA9B1A9F0D41BDC6396D9F3B353FDF22E9727B83300C4E54D54 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/3eSnNG2pQuiGglGrPL9bgg/zh-cn_image_0000002523215538.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5CBB20F5998526083CAE49ECAB9ABCD28D9E02D46CD817B57CA8CD4CDAFC2B "点击放大")
 
 **刷新动效**
 
@@ -451,35 +451,35 @@
 
 卡片支持圆形 (1*1) 和微尺寸 (1*2) 用于锁屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/sYeE52jRSrSCkXCR7Pbnrg/zh-cn_image_0000002513838632.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=153A82564AEBFC857D191A0BB58E97543EC338E02AB20902482B4F045D6343C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/sYeE52jRSrSCkXCR7Pbnrg/zh-cn_image_0000002513838632.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5568D9ED94DC8A485E45B0204FDCDAAB1D28E0C2110C49203B83C93866A76355 "点击放大")
 
 **卡片热区**
 
 建议整张卡片为一个热区，降低用户操作成本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ThDqKAvSS460CaN_ODxw4w/zh-cn_image_0000002545598523.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6505DE6487EEBEF254A47D72DD7DD03E4B37BCD1ED0B39CD73884233DD8E42 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ThDqKAvSS460CaN_ODxw4w/zh-cn_image_0000002545598523.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=495D2EEC2D95284251676F22ABCE07B7DEFD19627765757F2F705CDA0A30534E "点击放大")
 
 **卡片布局**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/TrLrIyhKR2WWYehcqab9oQ/zh-cn_image_0000002545562675.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=31A23A84DAEA91CBF339F4C339966FBBE6A28B21CBA3ED7B78DE90E19FC0773C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/9Bha5KUxQNWrOLyUPeUMPg/zh-cn_image_0000002545642667.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=037CA2E4625C6D2224C006B1FE10020C1D0155E38F649FCAB491F9A91FD3049B "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/TrLrIyhKR2WWYehcqab9oQ/zh-cn_image_0000002545562675.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5295FE000D626CF9B8583430C97A466CE782AE56F605119647C852D88DCA92B5 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/9Bha5KUxQNWrOLyUPeUMPg/zh-cn_image_0000002545642667.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C667B1BA58E92E7DC1F5A684BBD6F7B4C314CCB4997A150A4E44345D6AD5817A "点击放大")|
 |**锁屏 1*1 卡片** 数据进度型、数据刻度型数据条粗细：6vp 数据进度型、数据刻度型图标大小：16vp 图文结合型图标大小：28vp 图标表意型图标大小：32vp|**锁屏 1*2 卡片** 图文结合型图标大小：32vp 清单列表型图标大小：10vp|
 
 **文本组合**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/UesklYB3Q5K-O1w4r9j9Gw/zh-cn_image_0000002514202706.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7057B63CD863A06CBA0C56EA44274E8C9BE60F9404FF1579F6077098E09664 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/IzkWufgMTzSJ_xmsX9Kt7A/zh-cn_image_0000002514042792.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D26724DA531C671ACB250261F0A62ECD5EE080A37F9A3DD98F1A90F94D30C53 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/UesklYB3Q5K-O1w4r9j9Gw/zh-cn_image_0000002514202706.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C2206F282D412E4AE05FA4E63886331317DB0C21EAF8F06CD4FCE92B1C47D2 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/IzkWufgMTzSJ_xmsX9Kt7A/zh-cn_image_0000002514042792.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6E6DD01D7F3F699CDDD78B067C6CFEEF740AE6BF49DC73BCF79CA6D5BD8F59 "点击放大")|
 |**锁屏 1*1 卡片字号** 数据进度型：16fp 数据刻度型、图文结合型：12fp|**锁屏 1*2 卡片字号** 图文结合型：10、14、20fp 清单列表型：10fp|
 
 **卡片圆角和适老化规则**
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ho7-G2aDROihn7NF7v8-wQ/zh-cn_image_0000002545562677.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=996988608820FC07289CC9A3C0259375BC6AC68D38EE11E59A86901981918CA6 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/nx3Umu7nRGWzU7tpA5kU8A/zh-cn_image_0000002545642669.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4517E828DDC963262BE9D9C00ED34C3B461BF0B206B68D1D8E42BD0E88130357 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/ho7-G2aDROihn7NF7v8-wQ/zh-cn_image_0000002545562677.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5DF1B82DEBC607C3616B874D79EE45202EB76AD3D6CC1B2A97BBC521C0B79A7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/nx3Umu7nRGWzU7tpA5kU8A/zh-cn_image_0000002545642669.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ADDFC2204EFBA3EEE981A077F79399C54DE0D7A25B506AA23E9B4E61C3C083C "点击放大")|
 |**请在设计中注意圆角裁切的位置** 1. 锁屏场景下 1*1、1*2 卡片按最大圆角裁切为圆形、胶囊形。 2. 若使用图标，建议不要嵌套几何形背板，直接展示图标图形可避免非同心圆的裁切问题。|**锁屏卡片的文字字号不响应大字体和适老化** 锁屏卡片的信息呈现区域有限，不建议在卡片内再进行适配。|
 
 **资源提供规范**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oAdmwsKDSsWatkJeiaehoA/zh-cn_image_0000002513998880.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BFF0F8AA9C9CB1DD4F00692231C2BBA666EDAB183BA223112F01ED08BF05AE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/oAdmwsKDSsWatkJeiaehoA/zh-cn_image_0000002513998880.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B301197B3864299E3C36A21181B42BFD56B06957730F5EA21D85A3F3E04222C "点击放大")
 
 1. 卡片由前景和背板组合而成，开发者只需要提供前景内容即可，背板由系统锁屏统一添加。
 
@@ -489,13 +489,13 @@
 
 在 HarmonyOS 中支持桌面服务卡片元素超出服务卡片宫格的能力，支持开发者设计和开发效果更丰富、互动感更强的服务卡片，但在设计和开发中对 UI 元素和动效使用的要求更高，请按需选择互动卡片能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_SIviijNRS29sFLwIlws4A/zh-cn_image_0000002545598855.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92931D2D9B3BC893FE354D1D910CC54980BB86A26A80804AAD1D405159984FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/_SIviijNRS29sFLwIlws4A/zh-cn_image_0000002545598855.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=547CB41D45D57A5364EB7B449E96F079CA8AE1740FFF84DDFABDBB36A1D6BDF7 "点击放大")
 
 **互动卡片的显示场景**
 
 在卡片中心、分享等非桌面场景，互动卡片仍然以常规服务卡片状态显示，禁止元素出框，请使用常规布局的卡片填充相关场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/N14GLVg6QeeQbsZMubhLfw/zh-cn_image_0000002545518921.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E675D14865DF1EF12E8E9028F9FD5D04C1E1BE695203A6BE461BEDD83E226D68 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/N14GLVg6QeeQbsZMubhLfw/zh-cn_image_0000002545518921.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=575CCEC810B7B6D2BA55D917D180C8C1EFBEFCDBA25D6B0D14BDD00B348FCB7A "点击放大")
 
 **互动卡片类型**
 
@@ -513,11 +513,11 @@
 
 为了保证桌面元素不被干扰和遮挡。稳定态展示范围顶部不超过 16vp，底部和左右两侧不超过 8vp。过程态展示范围建议四周不超过 56vp。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/lUWEddbMQ-uEo6m5aPcF6g/zh-cn_image_0000002513839316.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8153F95E8B5ED3C38ECB8BB4D9C18F042A66F298A89EC07EB3C760028A8B39E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/lUWEddbMQ-uEo6m5aPcF6g/zh-cn_image_0000002513839316.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=371C4501E24F1862C770631ECA2441637FDAAE10428F9A90407FD2B6B0A93A6B "点击放大")
 
 无论使用哪一种出框能力，都应限制出框内容的占比，避免出框内容占比过满，保证卡片的整体感和精致度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/kEsJeBlVTemIEmNbPBpKxw/zh-cn_image_0000002545519299.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C446F92EFF6D46748FE8920206EDADA657F9512DB62806A8C86DC6D984F7D0E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/kEsJeBlVTemIEmNbPBpKxw/zh-cn_image_0000002545519299.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAE22DBCE7C7F0A1804618C0A81EE0C5064DAD7FD9EF20C9F25A0828E3500AC8 "点击放大")
 
 ### 卡片多设备适配
 
@@ -525,13 +525,13 @@
 
 在卡片开发过程中请考虑多设备的适配性，特别是在泛手机端设备上，设备屏幕对卡片尺寸的改变直接影响了卡片内对数据信息的展示。请发挥想象力设计适合不同尺寸的卡片，避免在卡片内容不做任何处理的情况下直接适配成较大尺寸，原则上尺寸越大呈现的信息、内容成分要越丰富，可交互的范围也越大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/SBWWl8tIS5mj_Ck2LtFSIA/zh-cn_image_0000002513655158.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68BAE81FCEC536A54B86BD5A0963C1F6406B57D1386D6629EBD09B2029C9F2B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/SBWWl8tIS5mj_Ck2LtFSIA/zh-cn_image_0000002513655158.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=C343BB4E8B29C8388936963036660FF53FB05D2523CD30617609B6C5B36480DB "点击放大")
 
 **使用百分比方式配合标注**
 
 由于设备尺寸的不确定性会导致卡片的尺寸发生变化，设计师在交付卡片布局的过程中，可以适当的使用百分比进行标注。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zN3alQ_ySSCKr42kPr8jRw/zh-cn_image_0000002545255119.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72E0413F73CC45F50671BBB079D344172EA4DCEA3082FB1556E5BF85483B2ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/zN3alQ_ySSCKr42kPr8jRw/zh-cn_image_0000002545255119.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B950B0DD3C090CC38A70C0874FD5EBAE34E5DA0A1AD940D06E2D73F054A53A "点击放大")
 
 **多端适配尺寸**
 

@@ -6,7 +6,7 @@ HarmonyOS的Toast接口，不支持设定圆角样式。如何实现类似其他
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WcEZ23e-TViVRZ94yyqEZA/zh-cn_image_0000002628555228.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DCDDE18B1B5063A706682F419042C6B4730A9D66FA8451E5ED1861C77C7A82 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/WcEZ23e-TViVRZ94yyqEZA/zh-cn_image_0000002628555228.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8F6DF6085AFE016AB1B2421572727F058E560091C1C71777FF6DA75BD1EB58 "点击放大")
 
 ## 背景知识
 

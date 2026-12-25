@@ -15,7 +15,7 @@
 
   应用可通过配置合适的音频流类型[StreamUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#streamusage)，根据系统默认的音频焦点策略，达到降低音量或同时播放的效果。
 
-  例如先播放STREAM_USAGE_MUSIC音乐音频，后播STREAM_USAGE_NAVIGATION导航音频可实现降低先播音频音量效果，详情可参考[系统默认焦点策略表](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-focus-management#section2888185819153)。
+  例如先播放STREAM_USAGE_MUSIC音乐音频，后播STREAM_USAGE_NAVIGATION导航音频可实现降低先播音频音量效果，详情可参考[系统默认焦点策略表](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-audio-focus-management#自定义焦点策略设置)。
 * **方案二** ：
 
   当系统默认焦点策略不满足应用焦点需求时，可通过[音频会话（AudioSession）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-playback-concurrency#音频焦点策略)自定义本应用的焦点策略。

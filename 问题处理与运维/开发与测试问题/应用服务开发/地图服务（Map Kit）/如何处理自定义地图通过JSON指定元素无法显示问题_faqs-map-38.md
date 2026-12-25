@@ -33,7 +33,7 @@
 ]
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/z9KRty4WSDGTlIuPnH75HA/zh-cn_image_0000002658793645.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DAC4B3BE933A41ABD3FCFAF861F1F3AD76A9D0BEBFBDB5ECD1D908C370E2DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/z9KRty4WSDGTlIuPnH75HA/zh-cn_image_0000002658793645.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=1116EC4163B3CB99A42A42650C7418CA67E9E1B4BDC00E43F6B9769AC82082BB "点击放大")
 
 ## 背景知识
 
@@ -83,7 +83,7 @@
   ]
   ```
 
-* JSON文件放入..\entry\src\main\resources\rawfile下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/itvxUlv9QzCwmd1e-dS3og/zh-cn_image_0000002628554280.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A072D374D6A436B2B8BD68124339DB2B7FBC2C052647B10E4F2759CB56FA9D5)
+* JSON文件放入..\entry\src\main\resources\rawfile下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/itvxUlv9QzCwmd1e-dS3og/zh-cn_image_0000002628554280.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=C897DD51B43BD2AA85641C57B8397D9DFDAB20D88BB0087C878997C816390845)
 
 * 代码示例如下：
 

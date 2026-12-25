@@ -87,7 +87,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/O1BYQ0d1QGK6ErA3X7AcGg/zh-cn_image_0000002658962477.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B95DF012B5920F75DB4A32C8CA5593E25BF7066A038F9252F9C58E7E776A3F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/O1BYQ0d1QGK6ErA3X7AcGg/zh-cn_image_0000002658962477.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE137CD422A2A7DF3B2806A63E156039F6A7B7DE26E4736D6C3496AAFB012070 "点击放大")
 * 实现List组件吸顶的效果。
 
   ```ts
@@ -195,7 +195,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Vd8KJUrzTHSjyGTIfyABvg/zh-cn_image_0000002628603266.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EEA5CB36B2EE2E6718271D52470D09C16F98F1ED71AD84F7350FA7974633741 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Vd8KJUrzTHSjyGTIfyABvg/zh-cn_image_0000002628603266.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ABB85ED8DAD99B1CDB232D85A64466CE8E9A30164E444945DEE0052A3D284BF "点击放大")
 
 ## 总结
 

@@ -116,7 +116,7 @@ TaskPool和worker的多线程方案都是基于Actor并发模型实现的。每�
 
    **结果如下图所示：**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/v4X5P3_XTeSfL8DUDeQHbQ/zh-cn_image_0000002629058996.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=D155AF4C0791F609A86A8117829CE3E75B87EBCDAC8685E982DEBD327A5FA5A0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/v4X5P3_XTeSfL8DUDeQHbQ/zh-cn_image_0000002629058996.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A00665641458B49AB07C2B474835ADA6B542224551D01BB013BE8C8B1EDEA98 "点击放大")
 
 ## 常见FAQ
 

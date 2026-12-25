@@ -4,9 +4,9 @@
 
 **A：**根据穿戴设备类型不同，采用不同实现方案进行应用开发：
 
-* 智能穿戴：支持HarmonyOS 5及以上的智能穿戴设备主要有[Watch 5](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch#section0753201313919)，使用ArkTS语言开发，可以参考[穿戴侧应用开发](https://developer.huawei.com/consumer/cn/doc/connectivity-Guides/watch-dev-0000001119195134)。
+* 智能穿戴：支持HarmonyOS 5及以上的智能穿戴设备主要有[Watch 5](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch)，使用ArkTS语言开发，可以参考[穿戴侧应用开发](https://developer.huawei.com/consumer/cn/doc/connectivity-Guides/watch-dev-0000001119195134)。
 * 轻量级智能穿戴：如HUAWEI Watch GT系列、Watch D系列、Fit系列，可以参考[兼容JS的类Web开发范式（ArkUI.Lite）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkui-js-lite-comp)进行开发。
-* 智能穿戴设备兼容FA模型，可以将使用JS构建的轻量级智能穿戴项目迁移到智能穿戴设备上继续使用，实现功能的延续与适配。详细参考[FA工程迁移指导](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch#section14111733132515)。
+* 智能穿戴设备兼容FA模型，可以将使用JS构建的轻量级智能穿戴项目迁移到智能穿戴设备上继续使用，实现功能的延续与适配。详细参考[FA工程迁移指导](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch#fa工程迁移)。
 
 **Q：ArkTS是否有支持手表类的特有显示效果的UI组件？**
 
@@ -26,7 +26,7 @@
 
 **Q：如何将使用JS构建的轻量级智能穿戴项目迁移到智能穿戴设备上继续使用，实现功能的延续与适配？**
 
-**A：** 以轻量级智能穿戴开发实践同源工程为例，按照如下步骤，可以将使用JS构建的项目迁移到智能穿戴设备上：[FA工程迁移指导](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-smartwatch#section14111733132515)。
+**A：** 以轻量级智能穿戴开发实践同源工程为例，按照如下步骤，可以将使用JS构建的项目迁移到智能穿戴设备上：[FA工程迁移指导](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-smartwatch#fa工程迁移)。
 
 **Q：智能穿戴设备上可以开发哪些场景的APP功能？**
 

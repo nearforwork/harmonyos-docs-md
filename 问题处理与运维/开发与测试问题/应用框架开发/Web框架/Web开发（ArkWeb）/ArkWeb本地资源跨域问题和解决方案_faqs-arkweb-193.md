@@ -37,7 +37,7 @@
 * 针对问题一加载本地资源跨域的问题，解决方案如下： 方案一：通过[setPathAllowingUniversalAccess()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setpathallowinguniversalaccess12)设置一个路径列表，当file协议访问该路径列表中的资源时，允许跨域访问本地文件。
 
   设置路径列表时，有以下注意点：
-  1. 如果设置跨域的路径为resourceDir，对应静态资源目录为应用resources目录下的resfile目录（与rawfile目录同级）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/3F6n_0R2Tg-j0fLof_kyxA/zh-cn_image_0000002659138445.png?HW-CC-KV=V1&HW-CC-Date=20261218T030509Z&HW-CC-Expire=31536000000&HW-CC-Sign=339F26D850A0FBCAEF713BA2985CA88EC84F6FAC2B9EC28E1329861C99F79C1F)
+  1. 如果设置跨域的路径为resourceDir，对应静态资源目录为应用resources目录下的resfile目录（与rawfile目录同级）； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IXuXt_u6SBaH5_2zrhp-qA/zh-cn_image_0000002659138445.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FA8D83EC5ED960205544768CB3B6831BBED78CF16702D3F975CC004FA19A8CD)
 
   2. 如果设置跨域路径为应用文件目录的子目录，不能直接指定应用沙箱目录，需要指定应用沙箱目录的子目录。例如不能直接指定沙箱文件目录/data/storage/el2/base/haps/entry/files，需要指定文件目录下的子目录，如：/data/storage/el2/base/haps/entry/files/example。
 
@@ -46,5 +46,5 @@
 
   方案二：使用http或https协议替代file或resource协议的方案，需要注意的是，加载自定义构造的URL需要与服务端URL一致；
 
-  方案三：可参考[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-cross-domain-solutions-for-web-pages#section1281615241211)中的代理请求方案，通过设置拦截器如[setWebSchemeHandler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setwebschemehandler12)拦截H5中的http请求，并通过[RCP](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp)作为跨域请求的代理请求，请求完成后将结果和响应头设置到[resourceHandler](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webresourcehandler)中通知Web组件被拦截的请求已经完成，实现代码demo可参考：[基于ArkWeb拦截器和Cookies管理能力实现Web页面跨域](https://gitcode.com/HarmonyOS_Samples/WebCrossDomain/tree/master)。
+  方案三：可参考[远程请求跨域](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-cross-domain-solutions-for-web-pages#远程请求跨域)中的代理请求方案，通过设置拦截器如[setWebSchemeHandler()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setwebschemehandler12)拦截H5中的http请求，并通过[RCP](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-rcp)作为跨域请求的代理请求，请求完成后将结果和响应头设置到[resourceHandler](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webresourcehandler)中通知Web组件被拦截的请求已经完成，实现代码demo可参考：[基于ArkWeb拦截器和Cookies管理能力实现Web页面跨域](https://gitcode.com/HarmonyOS_Samples/WebCrossDomain/tree/master)。
 

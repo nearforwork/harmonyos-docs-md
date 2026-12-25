@@ -69,7 +69,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R3AdPfOoRWu_oFBHIWwlfw/zh-cn_image_0000002628609226.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CE1669741CA2E2C6FD5AA96C863FD0EE6C327D40E03719A8C63D03268402E7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R3AdPfOoRWu_oFBHIWwlfw/zh-cn_image_0000002628609226.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DDF9A73BF3B82B555A170BC4A8EDC5E37AB97E51C88889ACC21FCD1FC6ED914 "点击放大")
 * 场景二：实现Slider滑动切换图片的效果，通过[overlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-overlay)为Slider绑定图片，并监听onChange事件，根据滑动返回的value值动态切换对应图片。完整代码如下：
 
   ```ts
@@ -122,7 +122,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/byrkKAAgQxmK9H3nqBAgdw/zh-cn_image_0000002628769124.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D2B3738F471B6FA8DA91FA7EDF19A757F9438FB020C697B363158DC2EBAE39 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/byrkKAAgQxmK9H3nqBAgdw/zh-cn_image_0000002628769124.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2264F5F52BDBD80F65EE492AD3AD01EB6ED9B1C5CB95E3B299BBA21DC8CDCF4 "点击放大")
 * 场景三：监听Slider组件的onChange事件，获取滑动条的数值用[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)显示出来，再通过offset属性使Text位置和滑块的位置一致，使用[animation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animatorproperty)设置Text位置改变时的动画效果。完整代码如下：
 
   ```ts
@@ -216,7 +216,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pI9OXj1IRROE78trv56PXQ/zh-cn_image_0000002658968443.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A4FAB837DD9744787FE804877BB8F33CCD99FD8191CED110A9FA5FFF15E3775 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/pI9OXj1IRROE78trv56PXQ/zh-cn_image_0000002658968443.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF7C8F41BC6780990DC481B045B432886CCC1F23ED38D50B72E6D5A12D0F3D1 "点击放大")
 
 ## 常见FAQ
 

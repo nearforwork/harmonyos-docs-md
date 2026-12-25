@@ -685,10 +685,6 @@
    }
    ```
 
-   方案一和方案二实现效果如下：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qmvjSoKETyu6OLdHq2frHw/zh-cn_image_0000002795290405.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F4D43AB5F333A752731A2FAD600AD478E70C6B7ED6E7BF13AAE3162E338DF8 "点击放大")
-
 **Q：除了状态管理是否还有其它实现页面间数据共享的方式？**
 
 **A** ：可以使用[Emitter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-emitter)的能力。在所有需要数据共享的页面使用emitter.on订阅同步数据，在其他界面中通过emitter.emit发布数据变动的事件，实现各界面更新数据。但是该方式操作不当容易造成内存泄漏。
@@ -766,10 +762,6 @@ struct ChildComponent {
   }
 }
 ```
-
-实现效果如下：点击父组件中的Button时，触发了子组件的弹窗效果。
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/0M-gPBKMRayc0bMj3e_vNQ/zh-cn_image_0000002795289405.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35A5BE018C8BFAB15D0ADA9CB003F506699E18DFE824A5EE3308F278F51D0DC "点击放大")
 
 方案二：父组件通知子组件调用子组件函数。
 
@@ -1286,8 +1278,4 @@ struct SecondPage {
   }
 }
 ```
-
-效果图：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/w1khMdSRTzmRwgDqtvMNqA/zh-cn_image_0000002766052340.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=533D5B383F35C39D82F24DCCAF4524E7083372B3DB321712F844A1E67EF48A24 "点击放大")
 

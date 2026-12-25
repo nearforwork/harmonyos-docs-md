@@ -160,5 +160,5 @@
 
 ## 修改建议
 
-程序需要正确管理分配的资源，使用完毕后需立刻释放。相关分析方法参考[gpu泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section10302163291714)和[gpu_rs泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section174311514174111)。
+程序需要正确管理分配的资源，使用完毕后需立刻释放。相关分析方法参考[gpu泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#gpu泄漏)和[gpu_rs泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#gpu_rs泄漏)。
 

@@ -150,7 +150,7 @@ struct OutFrame {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/63MM80-WTlW5JhFVCDuN3A/zh-cn_image_0000002628407368.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6F34264BDAF025EA5E8541384E941D3C9724851D1E2CE955202100FB47A3321 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/63MM80-WTlW5JhFVCDuN3A/zh-cn_image_0000002628407368.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F921D477C48B5BC2B80A217F81BCB4D803B0506AA7FA65C828CDF0BE01D8DD "点击放大")
 
 ### 场景二：点击空白区域实现Tab栏下滑隐藏动效
 
@@ -220,7 +220,7 @@ struct HideTabBar {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/RVR3ayV1QW-Dv6ulIcZwzw/zh-cn_image_0000002628567264.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EFE95899981ECCCAB9B2BAF47AEEDFF66B2F85E973BA79877C311AC6B968DC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/RVR3ayV1QW-Dv6ulIcZwzw/zh-cn_image_0000002628567264.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F40454862CF9EC0D5352D2C8FFC977381FAC090E53D97B40E501FF29B6F15A "点击放大")
 
 ### 场景三：实现背景跟随手指拖动效果
 
@@ -358,7 +358,7 @@ struct DragAction {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/gKIjGy2XR9-tBVK8qxpBMg/zh-cn_image_0000002658926577.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=6841F8BF4E41D6C327F310D564262530A8B6740AC013BD8161BABE314BA89275 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/gKIjGy2XR9-tBVK8qxpBMg/zh-cn_image_0000002658926577.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F7054DA5E3BAF0497D811F125DFBB6737090E925824877C04CD0A1FD5CBE83 "点击放大")
 
 ## 常见FAQ
 

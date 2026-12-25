@@ -5,8 +5,8 @@
    * 没有勾选任何商品时，点击"导出"可导出全部商品。
    * 勾选了商品时，点击"导出"仅导出已勾选商品。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/KhbtkjGpTF6EVoNusN_vEg/zh-cn_image_0000002752561113.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8A8B7CB96F5A6688FF5C029009F744498C9914C9A88B45283854D41045EC5B "点击放大")
-3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/Uhk9It6hRJq5swsYBKKdIQ/zh-cn_image_0000002752561115.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DCA341A22FF2EF8D67F3092415059AB1CBED6A8AC8DCC252393138E1F5ECE8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3J-mfm1vQwO32VmINDEf7g/zh-cn_image_0000002752561113.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0469921B628ADD3B42BC160794BF66412085EAA99E17ABE94B45762FDE962E "单击放大")
+3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/Ohn11UczTCmtZcMJfVInaQ/zh-cn_image_0000002752561115.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=33A654C901E9AD8B0BAD9C6243976C6D63CC8392835F8DCAB4773147B12B1F04 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/P6eESTLoSuCURqmrPRKPPA/zh-cn_image_0000002722801414.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4200E46E57F0FD0555A33CCEF90477A94EF3CDC112EB38C9D6940138C8CD34A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/1iZBZjiWSm-e6z0b6v9kVw/zh-cn_image_0000002722801414.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=65967423AD911A401E9488363BF6AC748B7C7206CB27712E8EE382C0B9F38390 "单击放大")
 

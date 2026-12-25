@@ -8,9 +8,9 @@
 * 工程机版本：5.0.1.130(SP8C00E130P5P4patch03)。
 * SDK版本：API17。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/g1z1_VbcSQa_nUzw7v2iWA/zh-cn_image_0000002628409542.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C39AA6AD145F3922B3D42B2DF51EB806E7C706A65E5B740D12D71F7B643FC1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/g1z1_VbcSQa_nUzw7v2iWA/zh-cn_image_0000002628409542.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0610B855955DF13FCF24B9C46619B312D5B6B49E752A9DF6B7AF8E70A2B48D "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/do6obL1cTGuppaYVNx_A8Q/zh-cn_image_0000002628569440.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=81BD2BA05DAAB7D3C9355705A362E388594BD4665DFF2581B85DA7F2F66EFB5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/do6obL1cTGuppaYVNx_A8Q/zh-cn_image_0000002628569440.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDE0009AFDEAB9673402392F96BFE1C9506135E6D44EBBBB1484AD9B9367DF0B "点击放大")
 
 ## 背景知识
 

@@ -6,7 +6,7 @@ CanvasRenderingContext2D对象中的drawImage方法是否可以绘制GIF动画�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/TuVGjDM4RiGRAC9SYMWG8A/zh-cn_image_0000002628599106.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CBAD1B8565A4B1F48FBCA20EEFBCB78491F4262FF4D3A8AB47BE72FC772C53 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/TuVGjDM4RiGRAC9SYMWG8A/zh-cn_image_0000002628599106.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E7EA71F15E16D4467B01C20586B78E23B62B6487D7130539FB3E2F5DD6DED61 "点击放大")
 
 ## 背景知识
 

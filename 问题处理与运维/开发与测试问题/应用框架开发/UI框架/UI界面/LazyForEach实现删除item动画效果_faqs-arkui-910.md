@@ -8,7 +8,7 @@
 
 LazyForEach删除item：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1wbE4_TpTZGlecaTy2My2Q/zh-cn_image_0000002628399760.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C68DF585B7228C236F45518B3F2630524426F5BD6215E243DDC764F4C6E16DD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1wbE4_TpTZGlecaTy2My2Q/zh-cn_image_0000002628399760.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC5940C73AE68AFAD219967C77B7CB1E3E74214020EECB178279A54F45BA8D16 "点击放大")
 
 ## 背景知识
 

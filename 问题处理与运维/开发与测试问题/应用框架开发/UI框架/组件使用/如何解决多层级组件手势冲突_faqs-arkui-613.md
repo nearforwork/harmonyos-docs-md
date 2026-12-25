@@ -111,7 +111,7 @@ struct StackExample {
 
 效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/LsxuIe6NQ3m2b0sqihJwfQ/zh-cn_image_0000002658792003.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=25914DC4888FB99BC628D65313E2FA39D399803B20744E622975A069AAC69963 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/LsxuIe6NQ3m2b0sqihJwfQ/zh-cn_image_0000002658792003.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=2387372E1F4176773F8F2798B14415E4FF6D362C915768EA54A5D8A426A44828 "点击放大")
 
 ### 场景二
 
@@ -154,7 +154,7 @@ struct TouchExample {
 
 效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/RWhQ_WwcRquS0O__AETCiQ/zh-cn_image_0000002628552626.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DAF47D9B087C7E5E227D0ED5E31177EDCF9E906E79765777E7CAFD8F1536D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/RWhQ_WwcRquS0O__AETCiQ/zh-cn_image_0000002628552626.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C8ABD8CDFB54BBA86A647C2FF9C8A66C633C1EA2018DA003EB98607928669A9 "点击放大")
 
 ### 场景三
 

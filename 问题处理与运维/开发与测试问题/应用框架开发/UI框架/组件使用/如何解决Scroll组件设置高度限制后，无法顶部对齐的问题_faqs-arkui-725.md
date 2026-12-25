@@ -13,7 +13,7 @@ Column() {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/tS7HZIZcT9u1IY1xvIaxZg/zh-cn_image_0000002658794587.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E9C46808B0FD36B1288DDF33F0F601D7545421ED810941174EF1C9417EBC398 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/tS7HZIZcT9u1IY1xvIaxZg/zh-cn_image_0000002658794587.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=8878F13E57FD4FE08494FEA0D87790EE64450E8E674F8D039434478758128962 "点击放大")
 
 ## 背景知识
 
@@ -27,7 +27,7 @@ Column() {
 
 * Scroll未设置layoutWeight时： 若此时没有设置Scroll组件的其它高度限制，比如.height属性，则Scroll组件会自适应内部子组件的总高度（最高为屏幕显示高度，也就是0~100%的高度）。此时若是Scroll的父组件为[Column组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)，由于Column组件默认自上而下排布，所以Scroll组件会从Column的顶部开始布局。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/P_Cu931GTMCu-gjiY4xdbg/zh-cn_image_0000002628555220.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=F81E7F486BA3B467160BFFC2C9ED19B72C6450A20C1F8FB9F4678B377E6D3614 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/P_Cu931GTMCu-gjiY4xdbg/zh-cn_image_0000002628555220.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=38485587B9DD0840C2951955162AED9BA35F4DB8A03F12FF1A7C3E7A9BECF909 "点击放大")
 
   由图片现象可知，Scroll组件没有高度限制时，高度随子组件高度变化。当Scroll背景颜色与页面背景颜色一致时，布局满足列表从顶部开始排列。但是数据过多时，由于Scroll组件高度会被子组件撑到屏幕高度的100%，若Scroll组件上方有其它兄弟组件，会导致Scroll展示不全，底部被挤出显示区。滚动列表展示不全的相关问题可参考行业常见问题：[List展示不全](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1126)。
   > 说明
@@ -37,7 +37,7 @@ Column() {
 
 * Scroll设置layoutWeight时： 此时相当于给了Scroll组件的高度限制，其高度为父组件除去其它子组件后的剩余高度。Scroll子组件的布局尺寸小于Scroll组件的尺寸时，其子组件默认居中排布，问题复现如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/C1i0xMI4R2qb_35cYWBSAg/zh-cn_image_0000002658914541.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=475AAE29F1461CA22F84B310E11D20B85FA648E21756A3ED5821232E0F99935E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/C1i0xMI4R2qb_35cYWBSAg/zh-cn_image_0000002658914541.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CBFBA792FA0B16FC3463F0DA7FACFDE11EA65FD8AA239EA255E14D9AC74B40 "点击放大")
 
   由图片现象可知，Scroll组件设置高度限制后，当其内数据较少时，默认居中排布。
 

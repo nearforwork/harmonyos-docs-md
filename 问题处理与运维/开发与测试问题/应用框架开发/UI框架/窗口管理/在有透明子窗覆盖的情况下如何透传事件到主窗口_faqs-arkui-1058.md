@@ -150,7 +150,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NWjO-G8aScmub0UgP8qRlw/zh-cn_image_0000002658926413.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E912FB112122EB54F7FE9711240068A030D38E4FBE0C5444188C85C1BE5E3B4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/NWjO-G8aScmub0UgP8qRlw/zh-cn_image_0000002658926413.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF533ADD2CBC6E869128BF64929DD5DB96CF225F39EF354F2BEE377F3273887 "点击放大")
 * **场景二** ：实现子窗口仅响应侧滑事件，需要在主页面重写[onBackPress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onbackpress)方法，实现子窗口的销毁。
   1. 在EntryAbility下的onWindowStageCreate方法中使用AppStorage存储windowStage实例，用于创建子窗口。参考场景一步骤一，加载PageTwo页面。
   2. PageTwo.ets：创建透明子窗口，设置子窗口不可触、不可获焦并重写onBackPress，达到第一次侧滑时关闭子窗口的效果。
@@ -288,7 +288,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MWmrsV4kTxGZoRWYxPl7SA/zh-cn_image_0000002628407208.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3635CDFF361683051E8C8096393679FDA390B46CD2D33C61A96C5EBD7D7399C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/MWmrsV4kTxGZoRWYxPl7SA/zh-cn_image_0000002628407208.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63E9106C72ABF21FD9AB9EF095E96745A1841E18A6A2CAFD78382F42FBEB4FF "点击放大")
 
 ## 常见FAQ
 

@@ -8,5 +8,5 @@
 
 在工程目录右上角点击Select Opened File图标，定位到当前打开的文件在工程目录中的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XvboKQHTTeOs4Ro9xWvtzQ/zh-cn_image_0000002654837749.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=51EBBD60267CF78A7B2C099A3DBDF14BACFA02A22774B2E1CC20A0BF85373419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XvboKQHTTeOs4Ro9xWvtzQ/zh-cn_image_0000002654837749.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B2D4375FFC997C11CF8914290128696EE7D18E8AE9EDA51E9A3766D2FB1CB4)
 

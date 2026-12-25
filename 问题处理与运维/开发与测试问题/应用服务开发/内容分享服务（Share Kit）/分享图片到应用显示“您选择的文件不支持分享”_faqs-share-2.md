@@ -6,7 +6,7 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vRnx7gokRh2M0fA1pld_CQ/zh-cn_image_0000002658913741.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=460811CA1D75B2E51A368F5BD2E650FFACD62ABDBC51B923F5F2A377182E6348 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vRnx7gokRh2M0fA1pld_CQ/zh-cn_image_0000002658913741.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3951AAFA3AB635F06A11276E5B779B3FCB2FE7CD085F199FB8DBB4BE55ABD93 "点击放大")
 
 ## 背景知识
 
@@ -33,7 +33,7 @@ let shareData: systemShare.SharedData = new systemShare.SharedData({
 
 此分享数据无法分享到应用，复现问题，复现场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-va4zARjQMyStGOBdYkUFw/zh-cn_image_0000002658793793.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F76D7C7EBFC2276D76F41FA613D3E63FD9961EF31047AB42363EF321B40849 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-va4zARjQMyStGOBdYkUFw/zh-cn_image_0000002658793793.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC861D941F60AA667CA1C8B92D2B320FB2096F40902C105F9AA2A0A56AC11A3 "点击放大")
 
 再将SharedData中参数uri换成content。
 
@@ -52,7 +52,7 @@ let shareData: systemShare.SharedData = new systemShare.SharedData({
 
 此时选择任一应用可以进行分享（此示例选择备忘录），分享成功如图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nRmsgW5_S56l2Ti592G22w/zh-cn_image_0000002628394526.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=C76E7DB44F80E1AEE22403324B731F049450041A0BE60D71A2FA0E72D356AAC6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/nRmsgW5_S56l2Ti592G22w/zh-cn_image_0000002628394526.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A4046B846AB6B5F29664A7FF9A920C335A882D96A7B0F3A44DA8EDCA08BD01 "点击放大")
 
 ## 分析结论
 

@@ -1,4 +1,4 @@
-# 应用卡死问题定位
+# 应用卡死全场景故障排查与解决
 
 ## 问题现象
 
@@ -758,7 +758,7 @@ WebviewController还没有和具体的Web组件关联，无法进行相应的操
 
 * 异常信息是：Parameter error. xxx。 参考[堆栈轨迹分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-release-app-stack-analysis)解析堆栈后结合具体代码进行分析，传入正确的参数类型。
 
-* 异常信息是：Error message:unterminated entity ref。未正确转义特殊字符。 检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&。
+* 异常信息是：Error message:unterminated entity ref。未正确转义特殊字符。 检查解析的XML/HTML中是否包含特殊字符，对特殊字符进行转义，例如：&字符需要转义成&amp。
 
 * 异常信息是：Syntax Error. Invalid Url string。 检查URL格式是否则正确，可参考接口文档[parseURL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-url#parseurl9)中的示例。
 

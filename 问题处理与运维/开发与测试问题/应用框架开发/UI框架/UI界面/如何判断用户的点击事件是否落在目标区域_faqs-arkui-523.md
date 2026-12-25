@@ -4,7 +4,7 @@
 
 如下图，一个圆形区域被分为四个区域，如何判断用户点击在相应目标区域？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/G59BBblyRLqdekSI66OSVA/zh-cn_image_0000002658910377.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2ACC0F977C2F833BC6E7547D030DAA91BBDBDCE9B618AC2D3492EEA1022C3C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/G59BBblyRLqdekSI66OSVA/zh-cn_image_0000002658910377.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=A815AFB8EAB1995AD468303BAEE16B1783383466E4CC0868784754152DF3D477 "点击放大")
 
 ## 背景知识
 

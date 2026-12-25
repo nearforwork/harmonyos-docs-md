@@ -15,7 +15,7 @@
 
 输出示例："今天天气晴天，风力三级"
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_z9LMH8dRM-0g_hi4lIyOw/zh-cn_image_0000002733262524.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8152380ADA6C861E1E76468FAE181E1845C9C40A584275A8CEFCB37C63934B12 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_z9LMH8dRM-0g_hi4lIyOw/zh-cn_image_0000002733262524.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3520F34E9031B1AB567A20DD048ADC72849166B96D2ADBDDDF2AD396438D178E "点击放大")
 
 字符串分隔示例：
 
@@ -23,5 +23,5 @@
 
 输出示例：[ "小刚", "28岁", "南京人", "篮球、看书"]
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-QK5tzimSgq5JM16ROfPgA/zh-cn_image_0000002733422398.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=722BF42E9279E5E5367FFEE25DCEFF6EE4FED1E6D8623FFC0AF6771D8F4063CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/-QK5tzimSgq5JM16ROfPgA/zh-cn_image_0000002733422398.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=36C42939C413C4A06C0EA30E2D69EDD495F2DBD1E394BA6FDBE29B245295E085 "点击放大")
 

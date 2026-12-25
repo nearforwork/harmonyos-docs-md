@@ -2,7 +2,7 @@
 
 变量节点是工作流中用于修改和存储用户变量值的节点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4u6nFi1TQKuNFsQfpwbiZg/zh-cn_image_0000002762981631.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFFC348385E3EC8E80B2BEBF024965FB582A021270994807DF6081894B94DF42 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/4u6nFi1TQKuNFsQfpwbiZg/zh-cn_image_0000002762981631.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EE5E1376EF294CDD659428376147427D14BF9C64B8526FF4EAEBA173AF4F4C3 "点击放大")
 
 ## 节点说明
 

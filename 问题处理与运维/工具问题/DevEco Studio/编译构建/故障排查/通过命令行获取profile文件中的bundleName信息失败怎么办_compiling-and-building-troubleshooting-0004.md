@@ -4,9 +4,9 @@
 
 搭建流水线时通过cat命令行查看获取profile文件中的信息为乱码，没办法校验bundleName（包名）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CR8HdEe9Qn6B2uU99zukXA/zh-cn_image_0000002829616553.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=855EA059866AC4E7FAC32EB3C56346A8F7CDC9E5300798A8C81E80CE08D5BBA0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CR8HdEe9Qn6B2uU99zukXA/zh-cn_image_0000002829616553.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ECC2BA703D949D26C86396DB2F655E73D0B0B2202748640355AD605A4AF467F "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/dPs61aUgSOe1sH3AaM_0uQ/zh-cn_image_0000002829616555.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D51152AC1C528E18B5D84DA681EE2CB1C7FFED70F638AA9CEF33739D94CAC63 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/dPs61aUgSOe1sH3AaM_0uQ/zh-cn_image_0000002829616555.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BEDD796F34AFC30D50578E44A381FAA75E3F9C5D041D0C2C503BD51102C46F "单击放大")
 
 ## 定位过程
 

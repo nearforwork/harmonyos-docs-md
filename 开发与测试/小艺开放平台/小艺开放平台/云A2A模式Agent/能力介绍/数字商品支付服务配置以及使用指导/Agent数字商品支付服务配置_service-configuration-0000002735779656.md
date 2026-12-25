@@ -6,7 +6,7 @@
 
 在Agent（仅**A2A模式** 和**工作流模式**支持付费Agent）编排界面下可以看到【付费Agent】模块，打开付费开关即成为付费Agent，根据文档后续的指导完成相关配置后即可支持用户在付费后使用Agent相关付费功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZskzRE3cSZCJmOl9-tUnPw/zh-cn_image_0000002765459143.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D5FBD6B71D935BE8AC321EA6FCFD408CEF90F219333504AAE9C93C36B7E4F15 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ZskzRE3cSZCJmOl9-tUnPw/zh-cn_image_0000002765459143.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C419E33D8280337C259FB3901D4E8B0172C85476AADDD6F6664B992BBF7B23A5 "点击放大")
 
 ## 1.【开通商户服务】
 
@@ -26,7 +26,7 @@
 
 如下图所示，用户点击订购即可拉起商品展示页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/z5FzKD6ZRva_vhjAtMZ9Sg/zh-cn_image_0000002757675424.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA2056E31668850A5C51A3E01AE9D58BE8F0722A28039A5FB54DB5468E7AE2C1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/z5FzKD6ZRva_vhjAtMZ9Sg/zh-cn_image_0000002757675424.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8779670BF6F0D512F739E85070DA27F25256F39C31CFA70002DBE8A83BE8DDCE "点击放大")
 
 **markdown样例：**
 
@@ -42,11 +42,11 @@ transBuffer：透传字段，通知开发者发货时会透传给开发者服务
 
 通过端插件方式直接拉起商品展示页，可以在工作流等场景下识别到需要用户付费使用时，触发该端插件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/vN6Wf0_ZTQeFn9DzF-BjGg/zh-cn_image_0000002735779816.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51A4ADDAADA8D8F25763EF9F9C9D937EE5C5091D0EDA4F4374C10D4266BA42A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/vN6Wf0_ZTQeFn9DzF-BjGg/zh-cn_image_0000002735779816.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A74FF3A2E08740354722C9F3313DEABFEB0EA6684586E6653F73F33CA5E01AE7 "点击放大")
 
 如下图所示，当用户的输入匹配上工作流中配置的拉起端插件的意图时即可拉起商品展示页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Slj_P3p4Qu2inq0blwbmuw/zh-cn_image_0000002787271145.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D94DDE0706EE661D0140C31F1F759AB868A7ED51273BE86C5D2E824CC1184F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Slj_P3p4Qu2inq0blwbmuw/zh-cn_image_0000002787271145.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3961952C9C6CCA4812045EF01EED4CC4BCC4FD57E3ED92B19FA29EF4331134 "点击放大")
 
 字段含义：
 
@@ -58,11 +58,11 @@ transBuffer：透传字段，通知开发者发货时会透传给开发者服务
 
 **[权益查询接口](https://developer.huawei.com/consumer/cn/doc/service/privilege-query-0000002735779658)：**在收到用户付款成功的通知后，根据用户购买的商品为用户发放对应的权益，为了让用户可以随时感知权益发放情况，开发者需要实现一个权益查询的接口，主要为用户展示购买的权益名称、剩余数量、购买时间、到期时间等权益信息，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/yp6-hJkpSHCCZwmV6JWHpQ/zh-cn_image_0000002778307717.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFA1BBD796011F0C0B9C941AA03649C581D418E5E48623F91D676A0E122F070 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/yp6-hJkpSHCCZwmV6JWHpQ/zh-cn_image_0000002778307717.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B15C55ED3C5BA9A3A75906E20B7D1846EEF68833E8AB7FE97E23CE31A4EB82 "点击放大")
 
 接口开发调测后，将接口相关信息配置到订单服务对接配置页面，具体路径为【配置】-【商品管理】-【订单服务对接配置】，配置提交给华为侧审核，华为侧运营审核人员审核通过后在【已生效接口】TAB页下可查看当前生效的接口信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/m0PuIG7ORKOB2rGXS7wM2Q/zh-cn_image_0000002735939690.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B01D78B44968D77B557AC25CA8A69C68A0C0000F72E9E6E9DFCA6F65CD20BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/m0PuIG7ORKOB2rGXS7wM2Q/zh-cn_image_0000002735939690.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F1BD5AA347C1309BC09E9B4366E5BD74EEDFE606836918D972C90BAC5ED213 "点击放大")
 
 ## 5.【配置商品并上架】
 
@@ -70,13 +70,13 @@ transBuffer：透传字段，通知开发者发货时会透传给开发者服务
 
 只有团队管理员或运营才能发起商品编辑、提交审核（审核周期预计2-3个工作日）、下架、撤回等动作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/hOQ2LmHAQlumJQFtquNJLA/zh-cn_image_0000002735779818.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF2ACD7FDFA9D6270AE26F02AF86900440C823FB6BCD7DF4B33445EC877066DC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/hOQ2LmHAQlumJQFtquNJLA/zh-cn_image_0000002735779818.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=296080EC8C74048978F98B3347E7EB47192268E5ACE76A0A827D840816716ECA "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5RKabL9FT_qLcnz6J1ZOvw/zh-cn_image_0000002765299265.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC854696A3534AC023460CCA6FFEE0D3624420588AEFDE3D53A7C87BCAFE4FFB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5RKabL9FT_qLcnz6J1ZOvw/zh-cn_image_0000002765299265.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F0A6D6BA96ED2A1E1995F3E96D22DFA976E38B04225197CB382E11C48B2168 "点击放大")
 
 具体配置路径为【配置】-【商品管理】-【商品配置】，点击新增商品，在页面弹窗内左侧根据自身业务需求填写配置，右侧可以预览手机端的商品展示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/D6aFfiPtRRyr8Gy2OxmFIg/zh-cn_image_0000002765459147.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=935CF937AC12EDEF195B77139C60A175F7F3BFDDE01B7F88EE315F2456DD3A59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/D6aFfiPtRRyr8Gy2OxmFIg/zh-cn_image_0000002765459147.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6A98FD53E71189647E419C0CF8EEDA2051D294682F8A76696497B5EC55C1226 "点击放大")
 
 **①类型（必填项）：可根据商品类型勾选对应类型。**
 
@@ -114,13 +114,13 @@ transBuffer：透传字段，通知开发者发货时会透传给开发者服务
 
 具体配置路径为【配置】-【商品管理】-【端侧展示配置】，此处仅展示已上架的套餐，可以通过最右侧的操作箭头调整商品在端侧展示的先后顺序。点击商品名称可查看商品的详细信息。最新审核通过的商品默认展示在最后。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fvDQjiEJQPq_3JKu39vlBg/zh-cn_image_0000002735939692.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=79BAB65C3731AE09C277BC7FB289DC692717CEE6DE9384E40F0A36519C5D2567 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fvDQjiEJQPq_3JKu39vlBg/zh-cn_image_0000002735939692.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE57B31884766D8F5E379EEF735A8C6E2A390386191DA067A7A738C6678FC75 "点击放大")
 
 ## 7.【完成收费自测】
 
 开发者配置商品后在非上架状态，可以通过真机测试完成付费流程的调测，购买不会产生真实费用，仅验证订阅流程，步骤详情参考[数字商品支付服务收费调测](https://developer.huawei.com/consumer/cn/doc/service/service-debug-0000002765299103)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/x_YzKn4CSR6WvYlXzmqndA/zh-cn_image_0000002778150461.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDAC7F8F4710A0B5CE26E13F12C6F53E351C61B6187DB23E5C91ED3D8DF902EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/x_YzKn4CSR6WvYlXzmqndA/zh-cn_image_0000002778150461.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F486A5C5ACAA3C2A3E543DBCC7B2072E88BD3AF0A70C343BDE41F9D4AF5805D3 "点击放大")
 
 ## 8.【上架成为付费Agent】
 
@@ -136,7 +136,7 @@ b. 普通用户在生成PPT大纲或通过模板生成PPT的免费次数（每�
 
 c. 用户在触发下载或使用生成的PPT文件时
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ZKKPEOIARM6uHGlf38_0kw/zh-cn_image_0000002765299267.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C9CDAAF81EE9AB0C2CB0DD20813B18FDC9C21A0DA511BB8A1265D8BA3F1B70 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ZKKPEOIARM6uHGlf38_0kw/zh-cn_image_0000002765299267.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAC175EF769A3ED9DCC1099C6FF6D6876553C2D62757303C694304644EF37F4 "点击放大")
 
 ## 9. 支持查看交易明细与收益结算：
 
@@ -150,11 +150,11 @@ c. 用户在触发下载或使用生成的PPT文件时
 
 同时支持开发者下载交易明细到本地，方便二次编辑查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kndPksphSs2HJVTsXSywaQ/zh-cn_image_0000002765459149.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1747C776A07FA3EC24A11B9B1FAB451354F89C54D1FDE1A3C0D89F6CB95524 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/kndPksphSs2HJVTsXSywaQ/zh-cn_image_0000002765459149.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E37CA69CB8000F8B56B5BD7E23C8D96DB4DAD968A12ECB5551E3D5BB8F8CA782 "点击放大")
 
 **b.【收益结算】**
 
 具体查看路径为【配置】-【商品管理】-【收益结算】，点击后可跳转到管理中心的账户收益界面查看Agent收益结算。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/acB6o1AyTOicdM79r-Y9eA/zh-cn_image_0000002735939694.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=191903DF3615E2AA0061F681D8B53F999532634443C6BB6963235E0EF4DCB980 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/acB6o1AyTOicdM79r-Y9eA/zh-cn_image_0000002735939694.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=30EDE0F801024FB56F4936AF1E83F865ECF665463E6A2ED82994BA74701E5589 "点击放大")
 

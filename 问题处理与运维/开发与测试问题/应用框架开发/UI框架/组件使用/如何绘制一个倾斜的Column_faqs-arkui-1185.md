@@ -6,7 +6,7 @@ UI开发中，如何绘制一个倾斜指定角度的Column？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/bMSAe4wkTdyxmiESKXo_WA/zh-cn_image_0000002628752850.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=73A169E2A32FF68CF216F79331908A5854B2B882B6C147D85767A07BE578AB07 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/bMSAe4wkTdyxmiESKXo_WA/zh-cn_image_0000002628752850.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=721264151447C7F1C074FE0BBB530CEA2A750737C94C74AB87CCEF7A960BA00A "点击放大")
 
 ## 背景知识
 

@@ -4,7 +4,7 @@
 
 视频切换到横屏全屏时，页面顶部短暂显示标题栏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/K4cN4rtgR0G-vdUt2qXLkQ/zh-cn_image_0000002658840789.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=644D83C1AE2C66B2506F22D5DDFABD89F6E499F039E0F85EC90420020234F318 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/K4cN4rtgR0G-vdUt2qXLkQ/zh-cn_image_0000002658840789.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A70111862954D88D8367CE72AE6CEE5EEC402D3F09795E95AD967A0EB9444FC "点击放大")
 
 ## 背景知识
 
@@ -14,7 +14,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，问题组件为XComponent组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-fhf8zZBRLaJdy8FFxGU9w/zh-cn_image_0000002628761412.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA310BE66FED88E8518968A3410D7FAB10B00068F9474593A3E0F06A691CFD7 "点击放大")
+1. 使用DevEco Testing查看问题组件，问题组件为XComponent组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/-fhf8zZBRLaJdy8FFxGU9w/zh-cn_image_0000002628761412.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=55599983D39E21DD823827426CE19EBC95ABC4E6A57BE885A8CEC195D647D1CF "点击放大")
 
 2. 排查该XComponent组件的相关设置，全屏时XComponent组件的尺寸重新变化后才触发去除视频上方的标题栏。
 
@@ -622,5 +622,5 @@ struct XComponentTranslation {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ujZ8rvdwSiSyjt8iz7mNgg/zh-cn_image_0000002658960737.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D98FF06D1C6BC027810526D2FAB27BDDD8E78CC441DE00DC95B01DB240D3A0E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ujZ8rvdwSiSyjt8iz7mNgg/zh-cn_image_0000002658960737.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC6A2A06388CDEA837F8469704EA0F20C773B3AF3FB80ECE91F6AC2F41AD9A4 "点击放大")
 

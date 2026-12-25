@@ -8,11 +8,11 @@
 2. 使用[集成态HSP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/integrated-hsp)来完成bundleName字段的解耦。
 3. 关于后续演进，请参考下面场景： 场景一：业务工程不涉及改动，但基础工程需要演进（功能增强/修复bug等）。只需要修改基础工程中的versionCode、minAPIVersion（如果涉及的话）。其他业务工程后续迭代时，增加对应业务工程的versionCode版本，使之与基础工程中的versionCode版本一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/8d_TblAmTIGsk1HGtKlkDw/zh-cn_image_0000002772029372.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=06DD6E5E3FB2E7C5D987E62171CF91D6E2FB348225CBC47E59B53E7E7E5A0221 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/8d_TblAmTIGsk1HGtKlkDw/zh-cn_image_0000002772029372.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB9FE495A420CA59E07A52C11B40A508BD2044486A360E9239AD21CADB0C7A1F "点击放大")
 
    场景二：基础工程不涉及改动，业务工程需要演进（功能增强/修复bug等）。不仅需要增加业务工程中的versionCode，同时需要修改基础工程中的versionCode。如果涉及到minAPIVersion改动，同理，也需要两者一起修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/IWH3JSueR--SuwuV07cZow/zh-cn_image_0000002801429155.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B6749A6F30FC5A3337D7CAADB688035B271B3DC7584C1C80BD0A8835E90608 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/IWH3JSueR--SuwuV07cZow/zh-cn_image_0000002801429155.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=58DC201FD89E81F4DAF747781958E2790F606C51C98D6732BE69A3A44181C3B9 "点击放大")
 
 **Q：安装HAP包时提示错误码10024？**
 

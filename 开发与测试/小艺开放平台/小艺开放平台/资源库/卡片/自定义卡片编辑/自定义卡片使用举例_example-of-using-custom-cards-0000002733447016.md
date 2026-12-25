@@ -4,73 +4,73 @@
 
 构建思路：将卡片分为顶部栏和商品栏上下两部分依次绘制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RFiLXRl0SX-OVB8JO1KEnQ/zh-cn_image_0000002733447130.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCDFD8D99F65D005899FE12F99F5EBAAF0430068BE50F336D198D1A185B1A69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RFiLXRl0SX-OVB8JO1KEnQ/zh-cn_image_0000002733447130.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F67EF789BA9C772DFA498CAA48B78F44C30AF4CED4F6D95FE1F205CD10DB153 "点击放大")
 
 **顶部栏效果实现**
 
 框架搭建效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Two5oWAnRJGQ26kJalowYQ/zh-cn_image_0000002733287256.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E47333FCAD0085336D966CD55F889E7B69B7DF508B7E190429A61148DA06513 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Two5oWAnRJGQ26kJalowYQ/zh-cn_image_0000002733287256.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3866F095456FCF0A63CC04F6CD01DD08BC035AD7D3B1320D3D20813D20278ABA "点击放大")
 
 框架搭建实现步骤
 
 1、选择外层行布局（将元素横向排列的容器），在右侧属性栏中内部组件位置找到水平对齐方式，选择两端对齐。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/3xXh-lvcQg2k-68mlZ6D0Q/zh-cn_image_0000002762846773.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F42B657A956CE6C7E09980ABECBBD3E857F51D54D7297B29613C23E4D4552C8 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/uAf5DwIiTC2ISAXWhkZ51A/zh-cn_image_0000002763006659.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2790079BFFAD5C3067ADC277EFC0BEE25ACC00CC9C1F61BFE022A93F7D2E332F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/3xXh-lvcQg2k-68mlZ6D0Q/zh-cn_image_0000002762846773.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=84AEB35569E524213C48C9551A16BDB08B638D05548104A602E834280EC9D19B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/uAf5DwIiTC2ISAXWhkZ51A/zh-cn_image_0000002763006659.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ADB5A746020267530C1F74C595D15A8417F24C5DB6178D5F8851B23CAAB90C6 "点击放大")
 
 2、插入新的行布局，在其内依次插入图片组件和文本组件后，宽高设为自动。再次插入新的行布局，依次插入文本组件和图标组件，将其宽高设为自动。
 
 （将行布局作为容器，把两个基础组件绑定为一个小单元）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iGun2rXxTuKjZUN1Bz1R6w/zh-cn_image_0000002733447132.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4066F515BAB5C6B43ABDB658635D779D9C40A53694581233AE57D0B647E32C "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/KZJ62bjgSpqgdlNOVxguGQ/zh-cn_image_0000002733287258.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=80E6442830585F5A968094B7CD589AEEBFB1E3187E3CE3F87F6FDA44A8E6D83E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/iGun2rXxTuKjZUN1Bz1R6w/zh-cn_image_0000002733447132.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EEF59FC88A409D5D01D8319BBD2684FBE5B6BE5B92D22058E7EC4AA6C4F5C93 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/KZJ62bjgSpqgdlNOVxguGQ/zh-cn_image_0000002733287258.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE857F02BD8D31C6DABDABDF6157ACBC367AEC8D31B5B4CC14C30EAEEA201E8 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/yOvwOsNNRJSuQk05CbSJMg/zh-cn_image_0000002762846775.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A839F5D22CD67C54803BDCCF1FC94B28439F251D1B20E0A1D4E556524EFED48 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/yOvwOsNNRJSuQk05CbSJMg/zh-cn_image_0000002762846775.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A7DA587F80325727460F8C6829D0001E6DD398812DE74A11F4AAC4CE11D18CF "点击放大")
 
 3、然后将上述三个行布局内边距设为0。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mrAPZprhRvy_xdyXi_Y88g/zh-cn_image_0000002763006661.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD4379D6EEE515D4BA4AE526B85DD77B17BF608B71FC2B17CBC6088E1DD4D7B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6nQqzVNgRTiNB5M0L2io5Q/zh-cn_image_0000002733447136.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=006437C891633B8C6DFB2EA0D9F6323E70B02F46D518AA8CEC0A44D574506354 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mrAPZprhRvy_xdyXi_Y88g/zh-cn_image_0000002763006661.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD4ACE71C936B20892C63C45CE055BE7AB50F71990DBD3D50CFA67AB331DDBF "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/6nQqzVNgRTiNB5M0L2io5Q/zh-cn_image_0000002733447136.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1F51BB27EC1752D67781D3516347705E6BAEB64CB370F40BA3185D1F25548EF "点击放大")
 
 样式配置效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/WANUdooyQm-yHAfzXdKLVQ/zh-cn_image_0000002733287260.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA895A45D56142DD4B9859212DF10DAE530DF27524716FFB32F0CCE1A7408E42 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/WANUdooyQm-yHAfzXdKLVQ/zh-cn_image_0000002733287260.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB91A5EB289CF07D4DFFA56F4B7AE7A218F07E6157D098D64B35B761954CDA99 "点击放大")
 
 样式配置实现步骤
 
 1、通过变量绑定的方式，给图片组件绑上变量globalContent.logo对应的图片地址
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qemNBJIRTxOc8nGoc5vHgg/zh-cn_image_0000002762846777.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6136753D7727FC03C5D124BB3C111545F7C0C5E776A27B5C9FC4801FA512E210 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qemNBJIRTxOc8nGoc5vHgg/zh-cn_image_0000002762846777.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C805E657EE3B3800687361BA8A4F2565ADE78D0BEFDC711B1ABFD01045F2AB59 "点击放大")
 
 2、进行样式配置，图片尺寸选择自定义、宽高比选择1:1、宽度设为20px、图片缩放类型为等比缩放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Y3UH8oedRF2mmKagTaOR3w/zh-cn_image_0000002763006663.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B36A0B22EB7F9F106DBBB80619AE9337BBE39BECDE52A1B0A0FAC71A211AFD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Y3UH8oedRF2mmKagTaOR3w/zh-cn_image_0000002763006663.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB7618CA7B65513BC4E3A8C533D2FC192DB43F5169446E5DCC123F35B8D8C4B "点击放大")
 
 3、文本组件"商城"：字体大小：12、字体粗细：700、不透明度：100%；文本组件"更多"：字体大小：10、字体粗细：500、不透明度：60%。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Pj_0_8oAT5uYfW5HA-ltsw/zh-cn_image_0000002733447138.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=777FDC3B4837B1E6E813FCBF1A2861F1D865F6CF9111014504E82FEB3A7B1BF7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Pj_0_8oAT5uYfW5HA-ltsw/zh-cn_image_0000002733447138.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2EA68EB86EA78316A445C41AF1B3C57ADE9F960273E4279045D19720855947 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QQYY6gXMS3SBc_h8V2hc-w/zh-cn_image_0000002733287262.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=39DCF660866EDDA51F11F13073CE0E880757FA131BC934902B753929E5435E7B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/QQYY6gXMS3SBc_h8V2hc-w/zh-cn_image_0000002733287262.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DB2ED94751AB8BE475C2DFA3EC453C05B5E55164818535C0E9E53CEF1C81C97 "点击放大")
 
 4、图标标签："向右"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/uDSGIScgT4GvXuZJUnJx1w/zh-cn_image_0000002762846779.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCCE84652C052FC38745C71285857CFC5969E9503EF1278D7C5C650CAB56CFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/uDSGIScgT4GvXuZJUnJx1w/zh-cn_image_0000002762846779.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=058856E6D3185729BC23D21E7C42B0FC38017443950E7F95EEA51E260246185F "点击放大")
 
 **技巧：组件间距设置方法**
 
 1、在行布局组件的默认设置下，可能会出现这种组件间距过小而影响视觉体验的情况：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/-I_Rei_ERz6FmbYKpY4aOA/zh-cn_image_0000002763006665.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C868682DA39CECF456BA6EE2D28B1AB373B40B8D36BED9A8C2E0A901F6C58305 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/-I_Rei_ERz6FmbYKpY4aOA/zh-cn_image_0000002763006665.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=910DB55C2A53AF1647EC1CC19BC6ED8EE8655BDE0A7A7A1BD51ECEEE0B19F600 "点击放大")
 
 此时，您可以通过改变该行布局组件的组件间距属性来调整相关效果。首先，在画布或结构页面中选中该行布局组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/91Bew1apTYSLL2Xkqulvbw/zh-cn_image_0000002733447140.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B1441B22636EC13808392F70F2B14454A7BC635015EA973DE84820381975A1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/91Bew1apTYSLL2Xkqulvbw/zh-cn_image_0000002733447140.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DAC5CE5C392044B8E56169F163401B752063942CF5A9BBDB1EC5023A32E9505 "点击放大")
 
 行布局设置组件间距为4，图片组件和文本组件外边距设为0，即可改善视觉效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ZYLq6Yw8RNOzyaNBQTIF6w/zh-cn_image_0000002733287264.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D18EE0A111BD8E51D917899EF1F4918649F63351E4D05906CFC61E2D8F4444ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ZYLq6Yw8RNOzyaNBQTIF6w/zh-cn_image_0000002733287264.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB63F8A7D46BC2537C44649EBCA058EB878DAD937F6A0BEB07AB0954833A615 "点击放大")
 
 2、类似的，将右侧的行布局组件设置为组件间距为0，图片组件的右侧外间距设为2，或者文本组件左侧外间距设为6（由于标签组件左右有留白，间距为2的效果大于第一点间距为4的效果）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_ZbN_pmtSGi1jwqfgqwevA/zh-cn_image_0000002762846781.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=20715423A5D008B51DFA18B2FC3A3683FF43DDBEFF6E19A39E002EFB3DA6DEB5 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IpM-Vo_PRDKIjxihTd3KlQ/zh-cn_image_0000002763006667.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=09137B01B34389AD6CF9609C3C3178D3DF52930A7FAD752FD608C24282A70973 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/_ZbN_pmtSGi1jwqfgqwevA/zh-cn_image_0000002762846781.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBDA4D07C9926269F4B35F1BFC093B85CF88A5BDA2CD67479F85E2D33099E11 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/IpM-Vo_PRDKIjxihTd3KlQ/zh-cn_image_0000002763006667.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5B508A29404FAB68F02B2A19C28A7EE7352649BFB8B597A7C6312D46CC97E1 "点击放大")
 
 **商品栏效果实现**
 
@@ -113,25 +113,25 @@
 
 然后为动态列表组件绑定该数组变量，系统便会自动遍历数组并绘制对应的动态列表组件，其中动态列表的区块数量与数组长度相同：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tEOQy-b3QGW-oH2SEgFLUw/zh-cn_image_0000002733447142.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEC8461DF7F964819151AC9319BF1F9C825F90ABB195D4EF009F1A7CFEF74252 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/tEOQy-b3QGW-oH2SEgFLUw/zh-cn_image_0000002733447142.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC14D19F8CFC8A7D1337E7027AFAADCE99A4069BE1A74985F2FD66FF6DFCC582 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7dJUoneUSGuNFcZfVz4QuQ/zh-cn_image_0000002733287266.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=447F8BB31CEDECF3191C71C518B5642481D14A078DB91A1D7C6B524AE9333039 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/7dJUoneUSGuNFcZfVz4QuQ/zh-cn_image_0000002733287266.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B6A257DDF62BDB5F792F2893C9C1397F60A69A72211CADAD6DD5D55283E7539 "点击放大")
 
 2、给图片组件绑定对应的变量，由于listContent数组中，每项的listLeftImage的内容不同，因此系统生成卡片时，每一区块中的图片组件会对应地根据不同的图片地址生成对应的图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XIXQLbbeS2uN-9qYtQpTqQ/zh-cn_image_0000002762846783.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=361A1CB6F8001BA072DD0E98CD190D8251D734287B93EAAFF87996191B311DC0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XIXQLbbeS2uN-9qYtQpTqQ/zh-cn_image_0000002762846783.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC1CDF868BE41E2013C93500BB035CB5C190306ADAF3A202858A11160824C13 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uKNj8J00QxqeauggWMFqeQ/zh-cn_image_0000002763006669.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F14139F0B4D3834E85B4C84CBA4C1FEECDE3C82FD3827A213F3D990DBD3E9D80 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uKNj8J00QxqeauggWMFqeQ/zh-cn_image_0000002763006669.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5BE146FEBB4BAD05BE76F1CE386985C59677417B0B973285838075FE8389859 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/nbUHPtKsR223hEgMDrXi0g/zh-cn_image_0000002733447144.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=856E4E89E012748DC35ED33B9CC6E504351CFDF7813F2029F0B0CF6018BADB3C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/nbUHPtKsR223hEgMDrXi0g/zh-cn_image_0000002733447144.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E431FF258AC97360EF41819326EC2BF2C56977D16DD10BDB0BB24EB5F8FE69C3 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/L-tTSpSVQy6I4GXCQMIfTw/zh-cn_image_0000002733287268.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=E503142FDBCBFAE69502D5F0793F242770487F926BC7FA54ACFA275368A463D7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/L-tTSpSVQy6I4GXCQMIfTw/zh-cn_image_0000002733287268.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D94730AEAC445041D468FC82412B437EC64087018A1E5205B61BEC209344A602 "点击放大")
 
 3、标签组件可设置圆角大小，左上和左下圆角为20、右上和右下圆角为4，根据需求来调整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PLo9ENjqREmVG_DkQD_aAA/zh-cn_image_0000002762846785.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EADFF41A0BCC18ED5849D74C47443A5BD35E63FE38EFA449203C7A3958CA9FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/PLo9ENjqREmVG_DkQD_aAA/zh-cn_image_0000002762846785.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8A017E6765C60BFE67D71B8767B613EFE075A485CF7A3FB934D5A6E40F7FB2 "点击放大")
 
 4、选择需要复制的组件，点击+按钮，再更换文本内容，能够提高开发效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/wbqObv0QTv-1WrASCXzGGQ/zh-cn_image_0000002763006671.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80E28FC748D99664A26E91140DCAE37572239C11EAFECF60D68F01AE88C17F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/wbqObv0QTv-1WrASCXzGGQ/zh-cn_image_0000002763006671.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BACE2DE4283EAC5EE9913D5FEADC49BB01208DC16120517B615744808D8B9A4 "点击放大")
 

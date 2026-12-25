@@ -6,12 +6,12 @@
    * 在"子服务"页签中的操作栏点击"编辑"。
    * 在"子服务"页签中的操作栏点击"查看"后，再点击"编辑"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/sf2RD_1wTOWxhrSH39KGeA/zh-cn_image_0000002752481247.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B181EB3A52F6EC9748B3328179FB16E5838F8BD172514D0BCC47246B7D333F11 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/rPjYJXQOS-WD_nDhy1Dh-g/zh-cn_image_0000002752481247.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E62F38C37B2BA5867691AB143FDC110D4D094F111C40502AE8D05F11BA3D7B "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/25MeuV_5T5CE-rQvrNqD_w/zh-cn_image_0000002752561149.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC56A97096D7BC939F707669B30C2555AC36FD0E4C41D61B664CDE87D1FF5A83 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WgEXdlNfTq2sSE6LNTiMNA/zh-cn_image_0000002752561149.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=492A695F563C079929D35DDA1E9C55249FB8E36C09CCC2DEF89F54CF423CD750 "单击放大")
 
 
-2. 点击"编辑"后进入编辑页中，开发者可以对子服务的信息进行更新。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/sPfbpOtnRQeI_xVv-ZwVkw/zh-cn_image_0000002722801448.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C89BE5D41662C1FDE7A66FB0EC65D9C3ACB4661F97262BDFB5A2FC7E050BADD "点击放大")
+2. 点击"编辑"后进入编辑页中，开发者可以对子服务的信息进行更新。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-W0jhu_qRPeqezY5XB2qqQ/zh-cn_image_0000002722801448.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=872F29AB5AE6BFF6BB5AC6009991CC0FAEA9006E4379ACF2FA5DC51B9DE597FE "单击放大")
 
 
 3. 更新完成后，点击"上架"，将更新后的子服务进行重新上架操作，由平台进行审核，子服务状态由"已上架"变更为"待审核"。 说明

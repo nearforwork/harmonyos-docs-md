@@ -2,9 +2,9 @@
 
 **Q：调试运行时，安装HAP失败并提示"设备未找到或未连接"；或DevEco Studio设备列表显示"No device"（未识别设备）。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/yNeqfmrCQFCd25V2XqvNRw/zh-cn_image_0000002802269993.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6BB2A4990A58EBFE9634A5C82B41091C0377FCF9021054D20AF2DEE851D590 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/yNeqfmrCQFCd25V2XqvNRw/zh-cn_image_0000002802269993.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=D29E6762D689625493D25F29C93404DD21CAFCDB4F9E4BD3393F5D307F92F992 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/5N4EEFmBQ8qmGWzM8hK8nw/zh-cn_image_0000002802186559.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=21EB66E27B6259D0485EC6BFF0344C0C0DCEA1C4CCC17814AEE1717B9A6CD000 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/5N4EEFmBQ8qmGWzM8hK8nw/zh-cn_image_0000002802186559.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=86121B6C2E3BD73E0F92AAE8FE695E3C7F58FB249A659E23A23A18BD5196D585 "点击放大")
 
 **A**：先执行hdc list targets -v检查设备连接状态。
 
@@ -16,13 +16,13 @@
 4. hdc工具的进程或设备异常，以及驱动异常，比如查询到设备状态为unknown。
 5. 场景一：关闭"USB调试"开关，断开USB连接，然后重新打开"USB调试"开关。此时无法识别到设备。 场景二：打开"无线调试"开关后，进行无线调试连接。随后，关闭"无线调试"开关，并打开"USB调试"开关，进行USB调试。此时，设备无法被识别。
 
-6. hdc客户端和服务端版本不一致时可能存在功能异常。启动ide时会检查当前hdc客户端和服务端版本，ide会自动尝试关闭当前hdc，重新拉起sdk中的hdc，并弹出如下提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ELTSvkU7TaarblRY1fNa4Q/zh-cn_image_0000002772910248.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B60ACB262260B64334D44431F7C9F788C75EB694E94AA3081ECAD32A25A2839)
+6. hdc客户端和服务端版本不一致时可能存在功能异常。启动ide时会检查当前hdc客户端和服务端版本，ide会自动尝试关闭当前hdc，重新拉起sdk中的hdc，并弹出如下提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/ELTSvkU7TaarblRY1fNa4Q/zh-cn_image_0000002772910248.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EFA488A8AF56061D40BA92BF9B8EACC306F926A9E4329BBCE5D9756D0545861)
 
    如果有在使用其他需要hdc的工具并有保活hdc的行为，可能会导致ide重启hdc失败。
 7. 注册表中设置终端自动执行任务可能导致ide和hdc建立连接失败。
-8. ide内存达到分配堆内存上限，导致查询设备任务异常，通常会伴随有以下提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0fAkoIlWTHWHFaLL6Au--A/zh-cn_image_0000002802190081.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=4458C6AE5E0DDC3142994D1886F223279E58AA0F7A41F2D645044EF6FEB5F614)
+8. ide内存达到分配堆内存上限，导致查询设备任务异常，通常会伴随有以下提示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/0fAkoIlWTHWHFaLL6Au--A/zh-cn_image_0000002802190081.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF00AD05A7FC1C5E0D2F161A82162FEBEA21E764F7B3B0EA7F67FB7A92EAA845)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ZAUMpp5XTzuLulHIKWgrcw/zh-cn_image_0000002773070220.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=937BFA82B4F44A84776C5B6A5F57928223ABE865A6E064BBA4B86D5EEFAD4035)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/ZAUMpp5XTzuLulHIKWgrcw/zh-cn_image_0000002773070220.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=803E244E74D2BB15D70A95D6E8CE92DBE3DE133A7CF82A1B7E8B0783F44679E6)
 
 解决措施：
 
@@ -31,7 +31,7 @@
 
    并确保连接调试的设备在支持列表中，详细请参见[各版本支持设备型号清单](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/support-device)。如无真机设备，可使用Device Manager模拟器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/goSRxAAjRAukCjtVYK5eLA/zh-cn_image_0000002802269997.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=6187FBC1F47A1E899B7E79AAFDBB1E7CA43E4F613B90B80EAE81B67E1BB56A1E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/goSRxAAjRAukCjtVYK5eLA/zh-cn_image_0000002802269997.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=1585B52FDA68F8F3F5D3FCA57480437167FDE2150E4F5D93D8E8C2EAE63851D3 "点击放大")
 3. 请更换为符合USB2.0标准的数据线；建议直接连接，不要使用拓展坞。请更换USB数据口后重新尝试，并检查端口驱动是否正常。
 4. 执行如下命令，结束hdc进程，然后重新连接。
 
@@ -163,7 +163,7 @@
 
       打开zadig（[zadig官网](https://zadig.akeo.ie/))/（[zadig仓库下载](https://github.com/pbatard/libwdi/releases)），插入设备，Options里面打开List All Devices，下拉框找到HDC Device，然后点击Reinstall Driver。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/72JHnv4ZRH-c4q87O5qfFw/zh-cn_image_0000002772910252.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D3D736A12CB7DF7FA86A7CC9959782E110789FF3BE0F39997FD75EC7E47628)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/72JHnv4ZRH-c4q87O5qfFw/zh-cn_image_0000002772910252.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB6AB89D33BB67182755E67C4BA3C4C6AB64FE8629C2670192111112929EA193)
    2. Linux环境： 在命令行执行"lsusb"，查看是否存在HDC Device或HDC Interface。如果没有该命令，通过"apt-get install usbutils"安装usbutils。
 
    3. Mac环境： 使用"系统信息"或"系统概述"来查看MacOS是否识别连接到Mac的USB设备。
@@ -180,7 +180,7 @@
 
 2. 清除设备告警
    1. 打开本地注册表（regedit），导航至：计算机\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class{88bae032-5a81-49f0-bc3d-a4ff138216d6}。
-   2. 在右侧列表中找到【UpperFilters】键，右键点击并选择修改，清空所有字符数据（建议在清空前备份数据）。最后，刷新或插拔设备，或重启PC，即可正常显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/26hEWuNbRA2HW1jXPKsF6A/zh-cn_image_0000002773066702.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=C715F4FDC6E5F5CF06ED2D9EBE71FF81FF041BB6D6E620FEDC539C72721D7687 "点击放大")
+   2. 在右侧列表中找到【UpperFilters】键，右键点击并选择修改，清空所有字符数据（建议在清空前备份数据）。最后，刷新或插拔设备，或重启PC，即可正常显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/26hEWuNbRA2HW1jXPKsF6A/zh-cn_image_0000002773066702.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=799E303E947341282FC510A70BB93FDEC279A07CE7AFF7F3A97A1ABEEB1DAAA2 "点击放大")
 
 3. 进入【设置>系统>开发人员选项>usb调试】重新关闭、打开USB调试；
 4. 若连接设备时出现"[Fail] Failed to communicate with daemon"：

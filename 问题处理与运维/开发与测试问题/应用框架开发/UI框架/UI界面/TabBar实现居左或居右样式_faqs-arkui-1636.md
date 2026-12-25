@@ -12,11 +12,11 @@
 * 自定义页签可以利用容器组件的排列方式实现TabBar居左显示，以下提供两种方法：
   * 将页签按Row（横向从左往右）的方向放置在弹性布局[Flex](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-flex-layout)容器内，利用Flex容器实现TabBar居左的效果。Flex容器内子元素的布局方向如下图所示：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/QvqgGGzcTM6QI2Xjknu09Q/zh-cn_image_0000002658976865.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B7A9782373D9C6D2E625B92C1E06338FE62183445216587C38DB9E6518F1DAB "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/QvqgGGzcTM6QI2Xjknu09Q/zh-cn_image_0000002658976865.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E85AFD603580BDC33B7E408B5F55510F3D0924DB9EED8BCC65A984E347BD1EA "点击放大")
 
     因此使用Flex容器实现问题描述中的期望目标可以拆解成如下结构：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M3Ak6YQHTR6ggwMWoC1Dkw/zh-cn_image_0000002658856923.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=096E2F81B8140A6E7E113B643CA9A76E6BD5D4FE4962B9FF111E8CEA15CC642F "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M3Ak6YQHTR6ggwMWoC1Dkw/zh-cn_image_0000002658856923.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0D48688623CB3F62AEE7CC936BC5197D320B38D64AFB5D8D14BEB06989279C "点击放大")
   * 通过横向的Scroll组件实现自定义TabBar。
 
 ## 解决方案
@@ -113,7 +113,7 @@ TabBar实现居左或居右的方式类似，本文以居左为例。
 
   参考图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4aWkDcTzTgS0T5Zh6PKQ3Q/zh-cn_image_0000002628617652.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DD7348EE4D731EF5C0BDC630125890CC6FE31225E47285982E796B5F2744EE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/4aWkDcTzTgS0T5Zh6PKQ3Q/zh-cn_image_0000002628617652.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6185271DE830AB868F3411D2FFC8393F962DCF89CE3BDA1495629A850D18AB8 "点击放大")
 * **方案二：Scroll容器实现自定义TabBar居左样式。**
   1. 自定义TabBar样式。
   2. TabBar放置在Scroll中，Scroll设置50%宽度，Scroll外部Row的reverse属性设置为false，可实现居左对齐。如果设置reverse为true，可实现居右对齐。
@@ -226,7 +226,7 @@ TabBar实现居左或居右的方式类似，本文以居左为例。
 
   参考图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IyoyvARiQ12RUHmPRG-jew/zh-cn_image_0000002628777550.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=134B8A2BC88559948C801764DFAF0BF7E36193D4E68F34C1721DB22EA3CD2069 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/IyoyvARiQ12RUHmPRG-jew/zh-cn_image_0000002628777550.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB21D2BA4CB043437E2C6B3CBEEA04AF9D7D24889A5F530BCD55839661F9CB8E "点击放大")
 * **方案三：行列与堆叠容器实现自定义TabBar居左样式** 。实现方式参考demo[基于Tabs组件实现常见导航样式](https://gitee.com/harmonyos_samples/multi-tab-navigation)。
   * **Flex容器实现自定义TabBar居左样式。**
     1. 自定义TabBar样式。
@@ -310,7 +310,7 @@ TabBar实现居左或居右的方式类似，本文以居左为例。
 
     参考图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/yvZclQjrRt-NNb2Fl_tGNw/zh-cn_image_0000002658976867.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6104BA298B2BBCF26353344421A91A29A425A3DF1F6DC3D71911D8DC32EDC4 "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/yvZclQjrRt-NNb2Fl_tGNw/zh-cn_image_0000002658976867.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=F344F7D204D0F62CE0782ABDE99A92EE46EB76736F906A388D218D129D64CC7F "点击放大")
 
 
   * **Stack容器实现自定义TabBar居左样式。**
@@ -401,7 +401,7 @@ TabBar实现居左或居右的方式类似，本文以居左为例。
 
     参考图如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/e7-O5efoSKOuOJnnHcBmLg/zh-cn_image_0000002658856925.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDFE457D100A38D817A643BFBCE72A97009B8E1C11CC4224DA9476A73665FF4C "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/e7-O5efoSKOuOJnnHcBmLg/zh-cn_image_0000002658856925.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0B79ECFC7A1C9706DC094AC9E6DB803E1D2612240E8105E0FEFA99728B3983 "点击放大")
 
 ## 总结
 

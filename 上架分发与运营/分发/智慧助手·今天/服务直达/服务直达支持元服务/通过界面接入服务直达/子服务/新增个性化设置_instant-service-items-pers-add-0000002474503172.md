@@ -1,8 +1,8 @@
 # 新增个性化设置
 
-1. 如果您已下架子服务关联的个性化数据，您可在"个性化设置"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/IIToyT_vQsyHNW4QT1yb1w/zh-cn_image_0000002752561203.png?HW-CC-KV=V1&HW-CC-Date=20261030T090631Z&HW-CC-Expire=31536000000&HW-CC-Sign=29ECAB2C86EEC44B8C6DFE7ADA0D3E5178BDA233CD288803D4FC8562E667B0B9 "点击放大")
+1. 如果您已下架子服务关联的个性化数据，您可在"个性化设置"页签，点击"新建"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Ygb4K_QKQreuttifdK6gZA/zh-cn_image_0000002752561203.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=399F1C5CBAC4171ED22298462FE746BA659DD7DD49EFE2BB85DDE91F62EEBEFB "单击放大")
 
-2. 在个性化设置中，开发者进行模板选择并输入信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/zQYA8JEhQdaISfaGg5JEmw/zh-cn_image_0000002752481301.png?HW-CC-KV=V1&HW-CC-Date=20261030T090631Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA409F629A968E64717232E01428A86D052DBE0210D0F7689AD5590DEEBD2602 "点击放大")
+2. 在个性化设置中，开发者进行模板选择并输入信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/N2fphxjLRgKu_mim_gfC5Q/zh-cn_image_0000002752481301.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CF1D8E0CF5C6D2CAA4401A1A115CCC778AFCFCF24E5A2198465C024480D2B4A "单击放大")
 
    > 说明
    >

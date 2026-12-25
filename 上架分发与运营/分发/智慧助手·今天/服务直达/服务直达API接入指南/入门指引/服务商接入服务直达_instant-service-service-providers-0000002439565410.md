@@ -2,7 +2,7 @@
 
 如图为服务商代商家接入服务直达的流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/2pX91XrAR9uMyqTTIe0r5Q/zh-cn_image_0000002722961402.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=33CB31BCFC8A25E26F3D72615B5F7AFF6A229B144F1D18B78BCBB252B0501F13 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jACd257VSvCzJcZCz7xDnQ/zh-cn_image_0000002722961402.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4663657202BB93AFC62E3051A6674B848BAF17DAA0849A2E06CEF71844D0957 "单击放大")
 > 说明
 >
 > 为了实现对用户精准推荐，本地生活类的商品，需要先提交门店，再提交商品。电商类的商品，则无需传入门店信息，可直接提交商品。

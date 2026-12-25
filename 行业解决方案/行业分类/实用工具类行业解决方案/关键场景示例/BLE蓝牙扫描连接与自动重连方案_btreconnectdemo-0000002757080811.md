@@ -19,7 +19,7 @@
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4yEMQmgaSFWudouocCfPeQ/zh-cn_image_0000002777036814.gif?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=432C6A23AA1ADD8F9C2AE3825BE097A503D08B7058F29449A6ABF3A3DB032054 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4yEMQmgaSFWudouocCfPeQ/zh-cn_image_0000002777036814.gif?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7152992268BBE628D8D21FD48EDF12C442A25902B7FCE30801216DEE707F7D52 "点击放大")
 
 ## 实现思路
 
@@ -27,13 +27,13 @@
 
 **流程图:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RZmP2IjYR5GcDeRDTmff0w/zh-cn_image_0000002776806740.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD64F5D7B25BCBD96C7FB1F49EE4B341004A95233DF89932B8525ADB5840CF8F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/RZmP2IjYR5GcDeRDTmff0w/zh-cn_image_0000002776806740.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D26FA3997E69801272F9A37D198C6110BEB7B9E85D3888F5D407EA16F1453987 "点击放大")
 
 ### **扫描发现方案**
 
 本模块解决 BLE 设备从发现到展示给用户全链路的问题，分为扫描和结果过滤两个子模块：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KN20eDDuTFm4oThXTf1etQ/zh-cn_image_0000002776966906.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=232745A1E4D6C7B2D1FA18FC2811EF1E97D03F6790360F6C054B45AD908019A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KN20eDDuTFm4oThXTf1etQ/zh-cn_image_0000002776966906.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDFFFD9FACDD69E02118A6A143C1788B28D39D0DE0CF1FC6EBF641E27F9B9D3A "点击放大")
 
 1. **扫描**
 
@@ -49,7 +49,7 @@
 
    **流程图**：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/18VvswInSbCiABbkxcTO_Q/zh-cn_image_0000002776806944.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A63DC80A42C181E405A2D5A428CBFE62B7EEEEFF0C7E2A302B6A5EBA218305 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/18VvswInSbCiABbkxcTO_Q/zh-cn_image_0000002776806944.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=822B6F1BF4D79E38866D35E1201F8705BB17F5AFEF47C5D28C8E4B1432AE5B65 "点击放大")
 
    **生产环境优化建议**：
 
@@ -168,7 +168,7 @@
 
    **过滤链路流程图：**（BLEDeviceFind回调中，信息提取后逐级过滤）：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/P7MamEdYRK2Dhu3rkSpf-A/zh-cn_image_0000002806087581.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C05B20D4799A2516A50F29852FEA8F699D2A897CFFED0BDAA6E37328F6A99BB "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/P7MamEdYRK2Dhu3rkSpf-A/zh-cn_image_0000002806087581.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B8A0CD80C88E261A062B3B4C0DE1161009642556761FB8086B8C41A5DC3B79 "点击放大")
 
    **无名称设备过滤**：两级提取后名称仍为空的设备，直接跳过不加入扫描列表。
    > 说明
@@ -238,7 +238,7 @@
 
 **流程图**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4_NJiuSdR2GX3cVAOkfjFQ/zh-cn_image_0000002806172179.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C138CC55B9E1D165177A2B0145C11984592EFEE796B1FA6EB3349850AF89788 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/4_NJiuSdR2GX3cVAOkfjFQ/zh-cn_image_0000002806172179.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D008903B107954E6B266B82BA69C57BB4ED5F71A6D2A2646AE077827FD81535E "点击放大")
 
 **使用注意事项**：
 
@@ -413,7 +413,7 @@ connectDevice(deviceId: string, deviceName: string): void {
 
 **流程图**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/V3QJK3uXQL2VNC13K997Ww/zh-cn_image_0000002806092935.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=48824D2A98C200BEA2AD55018A915F2C967B27131AC118FFE2F31A8BB87F9A71 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/V3QJK3uXQL2VNC13K997Ww/zh-cn_image_0000002806092935.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5AA4CF1D9BB796E5D0093BD97F7957C0C18CACC8B72009C61AE2F94646D8C3E "点击放大")
 
 **使用注意事项**：
 
@@ -477,7 +477,7 @@ private persistDeviceId(deviceId: string): void {
 
 **流程图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NpIASlT1TKmo79GKHjEIUQ/zh-cn_image_0000002806092999.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C0E8B199F6307DDB53366A77623FC18AFF6D9827B1C55F6A192094CA9C0B4F5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NpIASlT1TKmo79GKHjEIUQ/zh-cn_image_0000002806092999.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3E005152DD992C5AAC7FE53D23CB391FC0EF6C32C7BB561E183E5A56DD97537 "点击放大")
 
 **使用注意事项**：
 
@@ -586,7 +586,7 @@ gattClient.on('BLEConnectionStateChange', (state: ble.BLEConnectionChangeState) 
 
 **启停策略**（连接状态驱动）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dh_-3elBSaq-PBP1N2kC2A/zh-cn_image_0000002776973484.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=10AF72FBD71AA0C32799463C4CB402FCCEF8926F73430E08D01F32C8ADEEF11B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/dh_-3elBSaq-PBP1N2kC2A/zh-cn_image_0000002776973484.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=E240C6CD01E91B688AFD014997AC8B884500979BC7C93BA12AE825EE82EDEC76 "点击放大")
 
 **使用注意事项**：
 

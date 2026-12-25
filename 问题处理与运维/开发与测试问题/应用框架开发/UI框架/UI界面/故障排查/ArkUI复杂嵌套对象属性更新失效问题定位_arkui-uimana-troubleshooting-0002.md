@@ -92,7 +92,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KF35G7zzRxC3CLFVHYXtpg/zh-cn_image_0000002760048578.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=D61B7F4A08799072674154800DDC0D5A6FC821AEC988100266C20CCDC47153EE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KF35G7zzRxC3CLFVHYXtpg/zh-cn_image_0000002760048578.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCFD877A51F235AD8E5C9D42376EB57E527CA9CC4424C5263633A334A37ED49 "点击放大")
 * 场景二：违背装饰器作用规则第二点和第三点，@Observed/@ObjectLink搭配使用不正确，导致复杂嵌套对象不刷新。 @ObjectLink装饰器仅能观察其代理的属性，无法观察到代理属性的嵌套对象属性，所以每一层被嵌套的对象都需要封装一个子组件并用@ObjectLink接收。详情可参考官网链接：[复杂嵌套对象属性更改失效](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-observed-and-objectlink#复杂嵌套对象属性更改失效)。
 
 * 场景三：违背控制渲染规则，以ForEach为例，参数更新时，key值未改变，导致复杂嵌套对象不刷新。 在ForEach组件进行非首次渲染时，它会检查新生成的键值是否在上次渲染中已经存在。如果键值不存在，则会创建一个新的组件；如果键值存在，则不会创建新的组件，而是直接渲染该键值所对应的组件。此时，若未注意控制渲染组件刷新规则，则可能造成UI不刷新的情况。
@@ -197,7 +197,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LaYPCTF-SQOYhiwRomDIfA/zh-cn_image_0000002789287511.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D29D9143824F7C9F176241F96A9F9C4BA846B4832FCD4413212FC19E42BDF6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/LaYPCTF-SQOYhiwRomDIfA/zh-cn_image_0000002789287511.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEE76770EBE4858BF6648C2DBAD4E4813D69F078B0E0FC015DDCF263C9A22DD0 "点击放大")
 
   除引用传递与回调传递外，还可以通过以下方式避免@Builder值传递导致的UI不刷新：传单个对象参数而非多个普通参数、传整个[RepeatItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-repeat#repeatitemt)，或使用[UIUtils.makeBinding](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makebinding20)绑定可变值。
 

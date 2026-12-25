@@ -87,7 +87,7 @@
 
 * 异常信息是：Signal:SIGSEGV(SEGV_MAPERR)@000000000000000000 probably caused by NULL pointer dereference。 栈顶so库使用[hstack](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-line-hstack)解析崩溃栈后结合具体代码进行分析，排查是否访问了空指针，在访问变量前进行非空校验。
 
-* 异常信息是：SIGSEGV(SEGV_ACCERR)@0x0000000000000000 current thread stack low address = 0x0000000000000000, probably caused by stack-buffer-overflow。 [使用Asan检测内存错误](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection)，修复引起内存错误的代码，参考文档[stack-buffer-overflow](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection#section1842052044614)。
+* 异常信息是：SIGSEGV(SEGV_ACCERR)@0x0000000000000000 current thread stack low address = 0x0000000000000000, probably caused by stack-buffer-overflow。 [使用Asan检测内存错误](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-asan-detection)，修复引起内存错误的代码，参考文档[stack-buffer-overflow](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-asan-detection#stack-buffer-overflow)。
 
 ## SIGABRT信号崩溃排查
 
@@ -251,7 +251,7 @@
 
 * 异常信息是：CFI check failed. Function Address:XXXX0IStandardAudioManagerListener。 请确保OH_AudioRenderer_Callbacks的每一个回调都被自定义的回调方法或空指针初始化。详情参考[OH_AudioRenderer_Callbacks_Struct](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ohaudio-oh-audiorenderer-callbacks-struct)。
 
-* 异常信息是：ecma_vm cannot run in multi-thread! thread:XXXX currentThread:XXXX。 启用[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ark-runtime-detection#section7199344111510)，运行或调试当前应用，当程序出现多线程安全问题时，会弹出Crash log信息。点击信息中的链接，可以跳转至引起多线程安全问题的代码处。
+* 异常信息是：ecma_vm cannot run in multi-thread! thread:XXXX currentThread:XXXX。 启用[方舟多线程检测](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-ark-runtime-detection)，运行或调试当前应用，当程序出现多线程安全问题时，会弹出Crash log信息。点击信息中的链接，可以跳转至引起多线程安全问题的代码处。
 
 * 异常信息是：resolveBufferCallback get hsp buffer failed, hsp path:/data/storage/el1/bundle/com.huawei.hmos.walletkit/walletKit/walletKit/ets/modules.abc, errorMsg:hap path error: /data/storage/el1/bundle/com.huawei.hmos.walletkit/walletKit/walletKit.hsp。 在使用钱包服务前需要判断当前设备是否支持NFC能力，将NFC能力加入[自定义syscap](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/syscap)中。
 

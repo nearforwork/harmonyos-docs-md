@@ -8,7 +8,7 @@ requestPermissions下的权限必须是SDK中预定义的值，或在definePermi
 
 在module.json5文件的requestPermissions中配置name时，使用了不存在的权限名称或者使用了当前版本不支持的权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/v94nEkafSkmCwv_GDYcd_g/zh-cn_image_0000002624638552.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F7D33D327654246757D0CEAB0375C07335EF952E9862581D5DE8A7AC4E04C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/v94nEkafSkmCwv_GDYcd_g/zh-cn_image_0000002624638552.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28640963B8879214FAE707DDE46153D9ECD2860D446CE547D311FC59BEB0EEA)
 
 **解决措施**
 

@@ -481,7 +481,7 @@ struct Index {
   }
   ```
 
-目前系统未提供直接判断折叠态的单一API，需通过屏幕尺寸变化监听或断点机制间接判断折叠/展开状态。另外，推荐使用断点作为折叠展开态布局判断条件。系统侧设计了横向和纵向断点分别代表窗口宽度和窗口高宽比，页面布局的一多要求使用横向和纵向断点进行判断实现，更多详情请参考[一多断点开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section1532120147301)与[折叠屏开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-foldable-guide#section7379849135810)。针对Pura X如何判断折叠展开态，可参考[Pura X开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide)之【内屏适配】。
+目前系统未提供直接判断折叠态的单一API，需通过屏幕尺寸变化监听或断点机制间接判断折叠/展开状态。另外，推荐使用断点作为折叠展开态布局判断条件。系统侧设计了横向和纵向断点分别代表窗口宽度和窗口高宽比，页面布局的一多要求使用横向和纵向断点进行判断实现，更多详情请参考[一多断点开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#断点)与[折叠屏开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-foldable-guide)。针对Pura X如何判断折叠展开态，可参考[Pura X开发实践](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide)之【内屏适配】。
 
 **Q：三折叠设备类型标识为手机，是否会因展开态而变成pad？**
 
@@ -489,5 +489,5 @@ struct Index {
 
 **Q：内屏（锁屏或非锁屏状态）切换到外屏时，默认显示和解锁后的应用界面接续规则是什么？**
 
-**A：** 内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide#section1159145510419)。
+**A：** 内屏（锁屏或非锁屏状态）切换到外屏，默认显示为锁屏的亮屏状态。用户解锁后，如果应用已适配外屏，应用界面将接续到外屏。详情参考[开合接续规则](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-purax-guide#开合适配)。
 

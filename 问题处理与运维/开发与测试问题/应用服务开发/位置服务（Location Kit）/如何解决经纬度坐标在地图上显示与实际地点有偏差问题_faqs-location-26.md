@@ -18,7 +18,7 @@
 1. 检查代码中是否使用Location Kit获取位置后，直接使用位置坐标在Map Kit地图上进行了标记绘制，未进行[坐标纠偏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-convert-coordinate)。
 2. 将获取的坐标通过[setMyLocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#setmylocation)接口在地图上显示"我的位置"，如果"我的位置"与真实位置一致，说明坐标是WGS84坐标系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kJN_1CWHQl2znXakWeK5-Q/zh-cn_image_0000002628394540.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF6CEDF4F9EA1A54074E14A231AB68C8C1BFC4ABB5F099787A2CD3AB9EEA90A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/kJN_1CWHQl2znXakWeK5-Q/zh-cn_image_0000002628394540.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=854397287BB74DD05499BC6A9C1354904BA014C6086AA6980AA0FF2028389A51 "点击放大")
 
 ## 分析结论
 

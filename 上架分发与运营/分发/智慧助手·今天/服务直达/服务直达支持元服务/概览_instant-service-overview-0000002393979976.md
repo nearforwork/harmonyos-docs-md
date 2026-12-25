@@ -15,13 +15,13 @@
 
 下图为子服务直达的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/DK-S7RVHQzGKoORW47DU6A/zh-cn_image_0000002752481285.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=54747F930D61E5C94B50DB635435D3124DEB5BC323D31FA6077BC015C5189E19 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/o0ri5V2IThKs8puHsSmbWw/zh-cn_image_0000002752481285.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7F82983CA6D7D7D8AA88DFE22ADA35FA71AA5C1C75626CEB4091FB81BC9C870 "单击放大")
 
 商家提审商品、子服务、门店等信息后，平台将对提交的内容进行审核，审核成功后商品的状态将修改为"已上架"。在HarmonyOS公域流量推广期间，平台将持续对商品、子服务、门店信息进行巡检，如发现违规或页面异常的情况，平台将冻结商品、子服务、门店等信息的显示。
 
 ## 子服务管理运营流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/akmXRMDvTnGpES2tRjo4ig/zh-cn_image_0000002722961404.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1018592B2A34FBFC2D701ED60F3D4F37A4E410FFB9F1C8B570E9DCBDFC91C953 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/g1O1ch6zQ-6eji_tguDT-g/zh-cn_image_0000002722961404.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDB172433A1B81230307B582D4CAC65B3007E1AE802B69A46FD93C72F8F12DA2 "单击放大")
 > 说明
 >
 > 如果是本地生活类商家，为了更加精准的推广，请上传门店信息至平台。非本地生活商家无需上传门店数据。
@@ -33,7 +33,7 @@
 
 ## 商品管理运营流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/fUtEe7OMQ4GOnE3LQXpIAA/zh-cn_image_0000002752561185.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8535B2C789DBC5E62E579C7647D37AC6BF0F14A8F3E42176926AF6CF58FD8F54 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/I_hdXgvcQ6y9gmd0qjlgTA/zh-cn_image_0000002752561185.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C015137310F58A16A3AC04F0FA545B01EA004FA1AF0B46E2758FCE17C371514 "单击放大")
 
 ### 准入条件
 

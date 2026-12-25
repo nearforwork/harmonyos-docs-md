@@ -4,7 +4,7 @@
 
 使用textRecognition对图片进行文字识别，需要对图片上识别到的文本增加边框描边的效果，如下图所示，该如何实现？
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/muL7lxcnQE2l5bUu0pR8IQ/zh-cn_image_0000002628554728.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3819FF0D1852ABC34A85DC2EF5AE982C5672444AAED18218B002F9208704FCA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/muL7lxcnQE2l5bUu0pR8IQ/zh-cn_image_0000002628554728.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C06F2B9A91939A00CF672BA588C099C694EBB443DEC1179A4A7F8366FDE1F70 "点击放大")
 
 ## 背景知识
 

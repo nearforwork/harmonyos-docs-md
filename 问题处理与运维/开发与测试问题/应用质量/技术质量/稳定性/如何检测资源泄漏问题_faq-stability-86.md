@@ -23,21 +23,21 @@
   1. 有明确的测试场景：执行测试场景相应的测试步骤，通过工具或命令确认应用是否有资源泄漏问题。
      * 内存泄漏： 方式一：通过hidumper命令查询是否存在内存泄漏。
 
-       1. 打开应用，通过hdc shell "hidumper -s WindowManagerService -a '-a'"获取当前应用的pid，如下图中可以看到pid为7066。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/C63BUWHmRkiYX7lSAfItcQ/zh-cn_image_0000002628395024.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19518C292257C6964CE7D32D7BA37CDDE5030D118A61759BB3587A1EF005C45 "点击放大")
+       1. 打开应用，通过hdc shell "hidumper -s WindowManagerService -a '-a'"获取当前应用的pid，如下图中可以看到pid为7066。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sUWg9a0TS1KBs_55TuGZbA/zh-cn_image_0000002628395024.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F3354135A7A155D889AC51A3A06B96F3D14FFD49739CF8F230984D28219B37 "单击放大")
 
-       2. 输入hdc shell "hidumper --mem [pid]"查看应用的内存信息，在测试过程观察Pss（实际使用物理内存）Total一列的数据，是否存在持续增长未回落的情况。如下图中可以看到应用占用3494411KB的内存，主要为Native堆内存（3439852KB），存在Native堆内存泄漏问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/eC4iy0d7QFO5xlcnSnwCGA/zh-cn_image_0000002658914243.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE004EF24219064E25946539D6BD01CFA32004DCC6DFFD255E363836707F99D1 "点击放大")
+       2. 输入hdc shell "hidumper --mem [pid]"查看应用的内存信息，在测试过程观察Pss（实际使用物理内存）Total一列的数据，是否存在持续增长未回落的情况。如下图中可以看到应用占用3494411KB的内存，主要为Native堆内存（3439852KB），存在Native堆内存泄漏问题。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/-hRCoEJOQAODyyrvXchmYg/zh-cn_image_0000002658914243.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B387F7F9AF6888B3C49D6CFB738F009B85DFA38847BB990CB9D80B125C0C4FB "单击放大")
 
        方式二：使用DevEco Profiler检测是否存在内存泄漏问题。
 
        启动应用，打开DevEco Profiler工具，选取应用后启动[实时监控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/realtime-monitor)功能，执行测试步骤，查看Memory泳道应用内存变化情况，当一段时间内存不断上涨无回落或者内存占用增长多（比如达到3GB及以上），则可初步判断应用存在内存泄漏问题。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/aTeDMJ7-Que6SQuKz0Z6ng/zh-cn_image_0000002658794291.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7CF255126E950C3C7B64BC9DE8D1E4AF822394A6CCA872EAB66FAD00EE83C5B "点击放大")
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/I0a9HjoZTZ6uhdUu5x1HPQ/zh-cn_image_0000002658794291.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C596C6D7FACAE14A7CF3B94FC2CA742982D034BD893A33D46776527D8B621F "单击放大")
      * 线程泄漏：
-       1. 打开应用，通过hdc shell "hidumper -s WindowManagerService -a '-a'"获取当前应用的pid，如下图中可以看到pid为7066。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/gmn2JP6uQlizAOLK3jPduw/zh-cn_image_0000002628554930.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83958EE83F4A2DCAFDCC90538E7B7E5790E1D1966B8EFBC075C9541CA54E590 "点击放大")
+       1. 打开应用，通过hdc shell "hidumper -s WindowManagerService -a '-a'"获取当前应用的pid，如下图中可以看到pid为7066。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/zT3l4rkUTUaMf31cevyDEQ/zh-cn_image_0000002628554930.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1E7565906112760191748AF3E0604BBFEF0B4045E5FD8550382F5D93A6150E "单击放大")
 
-       2. 通过hdc shell ps -T [pid]命令可以查看应用进程的线程信息，通过hdc shell "ps -T [pid] | wc -l"命令可以查看应用进程的线程总数，如下图中可以看到应用进程的线程总数为1619，超出了线程泄漏检测的阈值（700个）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/yWaGUpOFSueIESNgt8dH7Q/zh-cn_image_0000002628395030.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C7ABCD620D322BA07339975EDF65359CD678F06C46D8A39A1DEEF2D408A7A2 "点击放大")
+       2. 通过hdc shell ps -T [pid]命令可以查看应用进程的线程信息，通过hdc shell "ps -T [pid] | wc -l"命令可以查看应用进程的线程总数，如下图中可以看到应用进程的线程总数为1619，超出了线程泄漏检测的阈值（700个）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qRDPVs07S0CpsD_n53WSgQ/zh-cn_image_0000002628395030.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E2619CCF677DA82F2E98749580627AE97D23A8222D52568F973BA034E9B7E5 "单击放大")
 
-     * 句柄泄漏： 如检测应用是否存在文件句柄泄漏类问题，可参考文件句柄泄漏类问题检测方法中的[检测步骤](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-file-handle-detection#section10763954174218)。
+     * 句柄泄漏： 如检测应用是否存在文件句柄泄漏类问题，可参考文件句柄泄漏类问题检测方法中的[检测步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-file-handle-detection#检测步骤)。
 
   2. 无明确的测试场景：使用DevEco Testing进行[探索测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/other-test#section3638191433115)或[稳定性基础质量测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/stability-testing#section1661194962815)，检测是否存在资源泄漏问题。
 * 运行态检测：可以使用HiAppEvent订阅资源泄漏事件，检测资源泄漏问题，相关开发步骤如下。
@@ -89,7 +89,7 @@
           }
           ```
 
-       2. 启动应用后连续点击按钮多次，应用会闪退，重新打开应用后可以看到如下日志打印，resource_type字段为js_heap。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/vMlQe2MQT_qTxu_9XRJ4BA/zh-cn_image_0000002658914247.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB13D8F92599285E70C6A9B60C9F4E1F4A6DB55081BB46877A35EC29D36544A1 "点击放大")
+       2. 启动应用后连续点击按钮多次，应用会闪退，重新打开应用后可以看到如下日志打印，resource_type字段为js_heap。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/dmWxGokTT_OoNwe-CU3_Sw/zh-cn_image_0000002658914247.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D181FEE66D6DD538E861BBD6902BA0DE5752C80A3E613938C6FCBCBA062E688 "单击放大")
 
      * Pss内存泄漏：
        1. 编辑工程中"entry > src > main > cpp > napi_init.cpp"文件，新增TriggerPssLeak函数，在函数中启动一个线程去申请内存构造Pss内存泄漏。
@@ -149,11 +149,11 @@
 
        4. 启动应用后点击按钮，使用Profiler的[实时监控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/realtime-monitor)功能，通过Memory泳道确认应用当前占用内存3.3GB。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/OE1nnZGURsOTk9sjRH-4mA/zh-cn_image_0000002658794295.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9602FACD6CBDB2B821850BC79DC845CA5592F29273348638BA8BD887C5E37AA "点击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/6xf21epnT86pMWiOcOeV9A/zh-cn_image_0000002658794295.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=A88442B382732C55539370741D6B923D6170C4019FCFFF197596C7C686B86FDD "单击放大")
 
           等待15到30分钟左右，可以看到有如下日志打印，resource_type字段为pss_memory。同一个应用，24小时内至多上报一次资源泄漏事件，测试时可以通过重启设备来实现短时间内二次上报。
 
-          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/8SMhhfThToChrWfr9ajsNw/zh-cn_image_0000002628554932.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3E828C901F264AD15E6CD061348525FDD21BF30AE1C51FA397013027B77D035 "点击放大")
+          ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/zdkd_Q6FTaWYnXZ5ghLBWA/zh-cn_image_0000002628554932.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AF35C9A24B1F3CCA21928D2BA93138713ADDE9AC0DF7B4A4328B806080673E9 "单击放大")
      * Ion泄漏：
        1. 编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，新增triggerIonLeak函数，创建多个像素图来构造Ion泄漏，添加按钮并在onClick函数中调用triggerIonLeak函数。
 
@@ -172,7 +172,7 @@
           }
           ```
 
-       2. 启动应用后点击按钮，等待几分钟后可以看到如下日志打印，resource_type字段为ion_memory。如果长时间未看到相关日志打印，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/jE2VcPBURXaXnYndenzbIw/zh-cn_image_0000002628395032.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=291E689E259622365F1F121A38339AE009868B2C26C2EE806951BAA5798C265A "点击放大")
+       2. 启动应用后点击按钮，等待几分钟后可以看到如下日志打印，resource_type字段为ion_memory。如果长时间未看到相关日志打印，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uHQAkSgvQ4aw--Bdk_Hsvw/zh-cn_image_0000002628395032.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FAF7501B543BA1A1220AC2B338010CBADFCB9F9E67BAD3EDB7E02128A2E243F "单击放大")
 
      * 句柄泄漏：
        1. 编辑工程中的"entry > src > main > ets > pages > Index.ets"文件，新增triggerFdLeak函数，打开多个文件来构造句柄泄漏，添加按钮并在onClick函数中调用triggerFdLeak函数。
@@ -194,7 +194,7 @@
           }
           ```
 
-       2. 启动应用后点击按钮，等待几分钟后运行hdc shell ls -l /data/log/reliability/resource_leak/fd_leak命令查看是否有应用进程的句柄泄漏日志生成（文件名为进程pid_fd_leak.txt）。如果有日志生成，将应用退出后重启，可以看到有如下日志打印，resource_type字段为fd；如果长时间未看到句柄泄漏日志生成，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SmZFqIQtQvGhfXxYts5taA/zh-cn_image_0000002658914249.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=3314B317B3ED7BB3E31B1C75478E7DC2643A5FEC774F17AA544DE8D8CC83A173 "点击放大")
+       2. 启动应用后点击按钮，等待几分钟后运行hdc shell ls -l /data/log/reliability/resource_leak/fd_leak命令查看是否有应用进程的句柄泄漏日志生成（文件名为进程pid_fd_leak.txt）。如果有日志生成，将应用退出后重启，可以看到有如下日志打印，resource_type字段为fd；如果长时间未看到句柄泄漏日志生成，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/-ZJNlZJ1TWeJznpasUw7mQ/zh-cn_image_0000002658914249.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=D322443893C858AF56D94CD69C186D78E9DEB959ED3B9F7C9ED5856D814BC970 "单击放大")
 
      * 线程泄漏：
        1. 编辑工程中"entry > src > main > cpp > napi_init.cpp"文件，新增TriggerThreadLeak函数，启动多个线程构造线程泄漏。
@@ -252,7 +252,7 @@
           }
           ```
 
-       4. 启动应用后点击按钮，等待几分钟后可以看到有如下日志打印，resource_type字段为thread。如果长时间未看到相关日志打印，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/U9eXDklxQQee6MtmmIYoMA/zh-cn_image_0000002658794297.png?HW-CC-KV=V1&HW-CC-Date=20261218T030521Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA1C2676B277ADD39B952CD28F458DB82589E42BD9C76783D86149EA626D96F "点击放大")
+       4. 启动应用后点击按钮，等待几分钟后可以看到有如下日志打印，resource_type字段为thread。如果长时间未看到相关日志打印，可以重启手机后重新执行该步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/tKkb-m-fTUacpoVxzlAkBg/zh-cn_image_0000002658794297.png?HW-CC-KV=V1&HW-CC-Date=20261224T071150Z&HW-CC-Expire=31536000000&HW-CC-Sign=6519D08DA8151B4A8B1C23D0AE7D8B27C51CC46FB51224361EF02007B20B8233 "单击放大")
 
 完整代码如下：
 

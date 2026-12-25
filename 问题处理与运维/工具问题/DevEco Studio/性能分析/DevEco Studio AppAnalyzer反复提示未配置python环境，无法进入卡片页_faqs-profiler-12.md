@@ -7,7 +7,7 @@
 1. 反复提示配置python环境，无法进入卡片页（6.0）。
 2. 场景化自动无法遍历（5.1）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/oSeLSJ5wQPqZn1vKBg7gDg/zh-cn_image_0000002654838131.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5BACD3B113B42CD7830F5EDED00683E629EF24905CDBBE10A04766726BDE439)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/oSeLSJ5wQPqZn1vKBg7gDg/zh-cn_image_0000002654838131.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE3A1359D3471D7118116107338EDEFB1482D1A4C0C357D426BE2029FAAE31B)
 
 **可能原因**
 

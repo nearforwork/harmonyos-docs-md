@@ -17,7 +17,7 @@ onReady(() => {
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Q5ogDJtRTAqv8zL1CMTEIQ/zh-cn_image_0000002658928735.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF60557DAF437639F765ED19333F276B1061DF080868E61F23B6C25F3080BD1E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Q5ogDJtRTAqv8zL1CMTEIQ/zh-cn_image_0000002658928735.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE0D0B2BBADD2828DCE53562F0CD45C088B24BF6B19733BF2CC2328FF5689B81 "点击放大")
 
 ## 背景知识
 

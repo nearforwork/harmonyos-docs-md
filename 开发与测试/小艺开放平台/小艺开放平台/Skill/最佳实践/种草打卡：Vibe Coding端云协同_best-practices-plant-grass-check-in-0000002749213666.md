@@ -57,17 +57,17 @@
 
 开发者登录**小艺开放平台**，点击【Skill】→【新建Skill】，选择【Vibe Coding】开发模式，进入可视化Skill创建编辑页面。在Vibe Coding对话编辑框内，完整填写本Skill的核心基础信息，包含：Skill名称、功能描述、触发语音意图、适用场景等关键信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/e3c4iRaXQYWqi6NsTjgSQQ/zh-cn_image_0000002778813127.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B8206754D678B28F70000C9E5EE022DC05AB5074B9BDE682C3BC8468FC18C50 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/e3c4iRaXQYWqi6NsTjgSQQ/zh-cn_image_0000002778813127.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9959A97BB01E2FF7EAF5C3EB7C9DE0BF925A56D3A94D47B47F5788BC6E05458 "点击放大")
 
 ### 步骤二：开发交互与问题澄清（核心选型）
 
 Vibe Coding会基于开发规范自动生成核心疑问，需结合业务场景与环境现状完成选型确认，明确技术落地标准。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/SFZRZsiFRBmzrcY3b99u5Q/zh-cn_image_0000002749374056.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7314B5057A4407EF6A814395F034EC5E5BE7F5E2F30D6E354C814A4110E9B24 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/SFZRZsiFRBmzrcY3b99u5Q/zh-cn_image_0000002749374056.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=72D130C560FEE868F2580E34E89258344E2B365BBE8B90828F6DA8E026FF5C62 "点击放大")
 
 ### 步骤三：Skill自动打包
 
 以上所有配置、生成、测试、优化步骤全部完成后，系统自动触发Skill打包流程，完成代码整合、资源压缩、权限封装、合规校验，生成可上线部署的Skill安装包，至此门店种草打卡Skill全流程开发完成。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/t-BLUVviR2OVxXx1OTcqYg/zh-cn_image_0000002749214176.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C21F07083810E2CE867536E31F1C26A58141DBBC5245B54ADC55B2679E9760 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/t-BLUVviR2OVxXx1OTcqYg/zh-cn_image_0000002749214176.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B21D3C2EE687E0FC189C1B3AC33E296FB09C066A602DAF0C1C90CA6FE96D76 "点击放大")
 

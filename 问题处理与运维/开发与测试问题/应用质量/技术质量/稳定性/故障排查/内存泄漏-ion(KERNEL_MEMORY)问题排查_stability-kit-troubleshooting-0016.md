@@ -68,7 +68,7 @@
    ```
 
    * 从LOGGER_MEMCHECK_MEMINFO整机内存统计信息中排查使用情况IonTotalUsed。
-   * 从LOGGER_MEMCHECK_PROC_INFO泄漏内存节点信息的MM_DMABUF_INFO中，排查相同内存块size_bytes的大小和数量，总内存的占比是否过大，并结合buf_name和leak_type分析使用场景是否合理，具体含义可见[ION泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section5493141412410)第五点。
+   * 从LOGGER_MEMCHECK_PROC_INFO泄漏内存节点信息的MM_DMABUF_INFO中，排查相同内存块size_bytes的大小和数量，总内存的占比是否过大，并结合buf_name和leak_type分析使用场景是否合理，具体含义可见[ION泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#dmaion泄漏)第五点。
 3. **结合业务代码分析泄漏点。**
 
    排查方向：

@@ -6,7 +6,7 @@
 
 预期效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/QJaHaDrjQd6SGMPBs8A6xg/zh-cn_image_0000002628595510.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC94F16FA3C4C6FEE773EA14AF54FAD5048CFEF9D3BA34848BBFC4265E97633 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/QJaHaDrjQd6SGMPBs8A6xg/zh-cn_image_0000002628595510.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=74312A6B43469D3E7C95552E32CDEBA76653ECBD9224EFC7E89EDDB9E7C6858D "点击放大")
 
 ## 背景知识
 
@@ -20,7 +20,7 @@
 
 1. 实现可拖动Text组件： 为了使Text组件可拖动，可以使用Scroll组件嵌套Text组件。原理如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/H9eyNC_2Ti66PRwjsJ2qXQ/zh-cn_image_0000002628755404.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=A910E6D896C25BEA7FDEB276F3970441B5B75BFE20850EB5CF6747F2671DE216 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/H9eyNC_2Ti66PRwjsJ2qXQ/zh-cn_image_0000002628755404.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=539989521E3939AAAA503A1C8752DB8A40093C2768A036D2358EB461E574A082 "点击放大")
 
    在Text组件中文本量较大的情况下，如果设置了宽度，Text组件会自动拉高，将所有文字展示出来。同时，背景知识板块中提到：**当子组件的布局尺寸超过父组件的尺寸时**，Scroll组件内容可以滚动，因此可以给Scroll组件设置固定高度，且该高度要小于Text组件高度。
 
@@ -58,11 +58,11 @@
 
    实现效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ctOt4LZfTrG3iJQW0eWHwQ/zh-cn_image_0000002658954727.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=035144D7DAB055D0A925D39CD7CD6D3E160DD11FB515E70483564F714F8DDEB8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/ctOt4LZfTrG3iJQW0eWHwQ/zh-cn_image_0000002658954727.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=783672CA815AAE5FE02A4FCDDA7E8E26DBE9FEC998E168EA79144A18E38A8542 "点击放大")
 2. 滑动时添加边缘虚化样式：
    * **方案一** ：Text组件没有直接设置边缘虚化的属性，因此该效果需要自定义实现。边缘虚化原理如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/130cfOeoQdKCIXp2I5ttJA/zh-cn_image_0000002658834767.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD955E9F3B6E444895438FBF54CEAB7AD79132C288FA1597BD538D2F4CA79D0 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/130cfOeoQdKCIXp2I5ttJA/zh-cn_image_0000002658834767.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFECBC6821C929A2A8C5E2EE98529E914DA22526FA4AB869F25BAC6C3A2541C9 "点击放大")
 
      在Scroll组件的上下两侧分别添加两个Row组件，并将它们设置成渐变白色（图示为了清晰，把渐变白变成了黑白渐变色）。
 
@@ -149,7 +149,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/DV_A5bU3STeQA80yOkpY9A/zh-cn_image_0000002628595512.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82ED201E8E5EF071FF5C8722BE000C8950BA89F23814C5595A40404860258F8 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/DV_A5bU3STeQA80yOkpY9A/zh-cn_image_0000002628595512.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=E47F8097C29609C20E25F647DBCB057AD0EA7D06D8D1BFF34F74CB1F6D90812C "点击放大")
    * **方案二** ：添加属性fadingEdge(true, { fadingEdgeLength: LengthMetrics.vp(20) })。
 
      完整示例参考如下：

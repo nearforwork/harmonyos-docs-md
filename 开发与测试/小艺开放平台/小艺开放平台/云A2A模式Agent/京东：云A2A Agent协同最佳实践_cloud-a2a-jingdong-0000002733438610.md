@@ -2,7 +2,7 @@
 
 本文档为**云** **A2A** **Agent三方接入标准开发案例** ，以京东A2A Agent为开发范例，面向三方开发者提供完整的Agent创建配置、会话交互、账号授权全流程开发指引。文档遵循[云A2A协议技术规范](https://developer.huawei.com/consumer/cn/doc/service/agent2agent-comments-0000002733438608)，明确接口协议、鉴权规则、消息格式、会话机制及授权流程，帮助开发者快速完成合规、稳定、可上线的云A2A Agent接入开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BelpfEOkQ9uVgbyVK0oMyw/zh-cn_image_0000002778315695.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93DF419939F04812B6A0EBDEA232E2FFC2C9AB3110125029370552CA46F5339 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/BelpfEOkQ9uVgbyVK0oMyw/zh-cn_image_0000002778315695.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D63F163B71086E05711422D4E8C73386B3E519239A14D1088F46686586DD91EC "点击放大")
 
 ## 云A2A Agent创建与配置
 
@@ -10,7 +10,7 @@
 
 **登录[小艺开放平台](https://developer.huawei.com/consumer/cn/hag/hagindex.html?isInFrame=true&lang=zh_CN#/agentHome/square)，选择【新建项目】-【云A2A模式】，依次** **填写Agent名称和头像、Agent描述及支持的设备和系统。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zUIUIbYFSeCloz9KewtMBQ/zh-cn_image_0000002748644662.gif?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6CBC98C492313533E918A75895D57701CEF20D4384687FD57E8F690456FAA6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zUIUIbYFSeCloz9KewtMBQ/zh-cn_image_0000002748644662.gif?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73E4AE895B7F3406FAA60C55812699AB993368C6CDAC6A8945DE2EA94904308 "点击放大")
 
 ### API与鉴权方式配置
 
@@ -33,7 +33,7 @@
 
 **开场对话规则**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/vbHUkMq3R3amSHAT2WXDzg/zh-cn_image_0000002763024851.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B8E7DC96F4181CB7C6600E239CC944FAE3B5B88208AB9E9F5D02F4F1E74F01 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/vbHUkMq3R3amSHAT2WXDzg/zh-cn_image_0000002763024851.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A0E2A076268600EB51FB137CF0E3D74FE979074D4EB2F34383992F5C122236 "点击放大")
 
 开场对话为用户首次进入Agent页面、发起首次对话前，系统自动展示的引导文案，核心设计目标：
 
@@ -41,7 +41,7 @@
 * 告知用户交互方式、可咨询/可操作的业务范围；
 * 简洁易懂，避免冗余专业术语，适配APP展示场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/f1hYHLR-TLOG5MODvA_S0A/zh-cn_image_0000002733465326.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=924EFD67D365D5EAABE7439C8B36494925B6CB3CDBCE6DC01696BB071E36DF2B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/f1hYHLR-TLOG5MODvA_S0A/zh-cn_image_0000002733465326.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=526033C36D49AC60CEEDCEAB4983297190C5831F7C70E57E27C63F071FE879CE "点击放大")
 
 **预置引导问题规范**
 
@@ -51,7 +51,7 @@
 * 内容要求：优先选取高频使用、核心场景、代表性强的业务问题。
 * 交互逻辑：用户点击后自动触发对话请求，调用三方Agent流式接口，返回对应响应内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4rvR4RFQc60rNTl5sqbjw/zh-cn_image_0000002778161453.gif?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=02BE0568AA036331317B2219F0715715E337B9B62FE9ED521473055952A986E5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4rvR4RFQc60rNTl5sqbjw/zh-cn_image_0000002778161453.gif?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9521880CE0A2C01972EBA72E0F59C878A85FB017F38BCE14E2C84C5AEEBC34CC "点击放大")
 
 ## 会话状态与消息交互
 
@@ -61,7 +61,7 @@
 
 **会话分配与维持机制**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/w9b73_LHTMO7COqrA3y38A/zh-cn_image_0000002762864953.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9742E3F8085720BA8C5B83AB1491411F9B9BECBBD3DA804AB7120F07701EEBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/w9b73_LHTMO7COqrA3y38A/zh-cn_image_0000002762864953.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=354A1AB13521959ACC406379438D5C90120368C00AC07F0BEBEFBB4CA1BB86FD "点击放大")
 
 云A2A Agent支持**两种客户端与服务器间会话维持方式**，开发者可根据自身服务架构选型适配，两种模式相互独立、配置规则不同。会话核心标识为平台分配的唯一sessionId，用于区分对话会话，具体两种维持机制规则如下：
 
@@ -74,7 +74,7 @@
 
 平台支持AK/SK认证、OAuth认证、APIkey认证三种鉴权模式，开发者可根据业务安全等级、服务场景选择适配方案，所有鉴权参数均在请求Header中携带。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-IxJuJwXQpak2gP9WgliTw/zh-cn_image_0000002763024853.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=01EC53E80ACE0FDC2CA80ED1E244654E9F15B34AD9FAB0C58688B6F244849758 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-IxJuJwXQpak2gP9WgliTw/zh-cn_image_0000002763024853.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9286DA58EB2B1CA475EA29FFA80439E944BF24AE0B4A9C44F8A68F0C2AC28F06 "点击放大")
 
 **1. AK/SK** **认证（推荐首选）**
 
@@ -142,7 +142,7 @@
 
 **授权触发与会话生成流程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Q4qYau0FR3aKfWRe6Ei6kA/zh-cn_image_0000002733465328.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4D2DFA71460997FBF7C2F663415AC9FE9600ADFD55E3A2D0BC3FCDD0144E85 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Q4qYau0FR3aKfWRe6Ei6kA/zh-cn_image_0000002733465328.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=92F7CD7B90823B93EF6B446D3C96DB234C9E88A1E3DFAFDC01D74791326DC960 "点击放大")
 
 1. 小艺APP加载三方Agent页面时，自动从小艺开放平台拉取已注册的Client ID，完成页面初始化授权配置。
 2. 用户在Agent内主动点击**账号授权**按钮，发起授权流程。
@@ -155,7 +155,7 @@
 
 完成账号授权后，小艺Client Agent与三方Agent的上下行交互消息体中，会自动携带授权相关字段（agentLoginSessionId、授权码、用户身份标识等），用于三方服务校验用户授权状态、关联用户账号信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/bS4PjW6JQm6XTV0s_CrjxA/zh-cn_image_0000002733305464.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA0F1E762C64EF778FADB32DC995BF9DCE10D96FE64BA85A802516FBF15D331 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/bS4PjW6JQm6XTV0s_CrjxA/zh-cn_image_0000002733305464.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2628BDACBBDF2D8BB74115FA6E3073777B68D784B3E63AA9AFAB15337CEA86 "点击放大")
 
 具体消息字段结构、必填参数、数据格式、异常处理规则，可参考[云A2A协议消息指令定义](https://developer.huawei.com/consumer/cn/doc/service/agent2agent-define-0000002733278740)。
 

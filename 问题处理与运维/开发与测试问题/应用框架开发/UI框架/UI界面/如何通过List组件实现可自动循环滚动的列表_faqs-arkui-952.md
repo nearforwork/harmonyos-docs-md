@@ -299,7 +299,7 @@
 
   纵向循环滚动效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/N-Q13GR5TVSOY6gSLvSHkg/zh-cn_image_0000002658920467.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=67DC7C68DB58B35EAB9BEB41DFB7B1BDF013044237DBBEBD9587F5F38B75F043 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/N-Q13GR5TVSOY6gSLvSHkg/zh-cn_image_0000002658920467.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA881DF55979AF8431CB8EEDCCA71C50618DBD4F0FA1D6B02084EF4851EDD7F "点击放大")
 
 
 * **场景二** ：在横向实现循环滚动列表。横向滑动与纵向类似，完整代码如下（BasicDataSource.ets和MyDataSource.ets与场景一相同）。
@@ -438,5 +438,5 @@
 
   横向循环滚动效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/m6vyCNPaSYyToz37hnOJSg/zh-cn_image_0000002628401258.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EA57093A6525354FC2224B6B4EAE54BAA4F18A28F2E4795152D5668FDDA914 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/m6vyCNPaSYyToz37hnOJSg/zh-cn_image_0000002628401258.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27C0476F87768948A04AC72C3CE01031983C21125B5E436919EC7D524015C7D "点击放大")
 

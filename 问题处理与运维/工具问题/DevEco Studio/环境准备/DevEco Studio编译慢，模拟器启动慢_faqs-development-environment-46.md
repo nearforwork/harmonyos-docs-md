@@ -12,7 +12,7 @@ DevEco Studio编译项目慢，模拟器启动慢，是什么原因？
 ## 问题定位
 
 1. 获取模拟器运行日志，可参考此文档：[模拟器的使用和日志获取](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-start-and-close)。
-2. 检查到问题日志： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9qdJmWdsR8u2AfeGTe711A/zh-cn_image_0000002628565368.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C60EED368D69CC8D4FBEBBE55042A4D20BA38A6F3824889C71B7040FCE8642D3 "点击放大")
+2. 检查到问题日志： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9qdJmWdsR8u2AfeGTe711A/zh-cn_image_0000002628565368.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEBF0E1AD8640E8D7BBF7C5058B1BB87367C6BCBCE6E44D8983AB2423920CA4D "点击放大")
 
 3. 通过在Windows系统做启动时长测试，配置越好，启动越快。 参考配置：Windows 10+32G内存(i7+10700)，启动时长在35s左右。
 

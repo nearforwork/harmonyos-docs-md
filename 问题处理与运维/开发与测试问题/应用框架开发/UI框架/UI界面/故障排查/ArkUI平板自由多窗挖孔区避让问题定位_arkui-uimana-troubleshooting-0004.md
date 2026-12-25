@@ -14,5 +14,5 @@
 
 ## 修改建议
 
-在module.json5文件中增加配置项metadata，将挖孔区域视为非安全区，实现页面默认避让挖孔，具体可参考官方文档安全区域顶部的[说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area)，或参考官网[挖孔避让案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section35561799107)。
+在module.json5文件中增加配置项metadata，将挖孔区域视为非安全区，实现页面默认避让挖孔，具体可参考官方文档安全区域顶部的[说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area)，或参考官网[挖孔避让案例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#挖孔避让案例)。
 

@@ -93,7 +93,7 @@
 
    效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/KXIZEsFtTx-NbCusgpAX8g/zh-cn_image_0000002766078502.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55077F13CB77B8FB567122F3011A271CF25572C0EA2526F6ECA8E10D3FDDE78 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/KXIZEsFtTx-NbCusgpAX8g/zh-cn_image_0000002766078502.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CEF422AAD37956BB1F5F1488E7D4756A6F143F9826EBF495A9954ADE2C51D5D "点击放大")
 
 **Q：服务卡片中是否可以加载GIF图？**
 

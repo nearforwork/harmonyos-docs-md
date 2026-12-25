@@ -95,5 +95,5 @@ struct HitTestBehaviorExample {
 
 运行结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZfauHQQNRR66yU_YfFnQTQ/zh-cn_image_0000002631375376.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC2E1098E6AA12F6A805FC93B1656ED64881E3894330B156A0A80C7A0DAC1BD3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ZfauHQQNRR66yU_YfFnQTQ/zh-cn_image_0000002631375376.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=B08A88C95D1E7BDE238DC4B44000A54B7BD91CA230A927365A9B12CF8F34413A "点击放大")
 

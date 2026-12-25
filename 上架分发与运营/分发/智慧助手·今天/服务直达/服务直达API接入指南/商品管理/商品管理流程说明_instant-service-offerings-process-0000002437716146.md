@@ -2,7 +2,7 @@
 
 商家可通过开放接口对商品进行全生命周期管理，涵盖创建、更新、下架及删除等操作。所有商品变更均需经平台审核生效，确保合规与体验一致。接口调用流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/qdx5ykKPRFaA9VYQ7KwriA/zh-cn_image_0000002769673963.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCBE71EB699CCFCB279F039ED34B59C63B9608C930BDB0F252C0587266694BB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MGob-B_pR8eRaGRFHmVIuA/zh-cn_image_0000002769673963.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8701D7D9890CD5738049AA44C9E73AF8A47BD8DC1240C7B133AE07C551C85853)
 
 ## 场景介绍
 

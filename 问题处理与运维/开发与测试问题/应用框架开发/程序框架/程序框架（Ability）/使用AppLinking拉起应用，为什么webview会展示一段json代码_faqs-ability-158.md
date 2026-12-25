@@ -15,7 +15,7 @@ function deepLinkApp() {
 
 问题现象如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/H2di0blJRR-ezVL-7kPFmw/zh-cn_image_0000002628789250.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC3E26D721D19A797B128F06A8B09ACBDF40B0E3E27E33F8576376361A05F88 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/H2di0blJRR-ezVL-7kPFmw/zh-cn_image_0000002628789250.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=67031B2C145DE6E92B35A96E60633BE58ABBB7F7D188A1B8B3EB27689E481C36 "点击放大")
 
 ## 解决方案
 

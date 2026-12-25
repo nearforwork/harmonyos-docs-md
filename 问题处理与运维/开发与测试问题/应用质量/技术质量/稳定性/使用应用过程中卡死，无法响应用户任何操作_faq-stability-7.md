@@ -58,7 +58,7 @@
    Total dmabuf size of render_service: 5513801728 bytes
    ```
 
-3. 目前因为采用了统一渲染机制，大部分ION内存都是在render_service进程分配使用的，如果发现应用使用ION超标了，那么按照历史经验，高概率怀疑是PixelMap C++对象泄漏。需要排查是否存在PixelMap C++对象泄漏，参考文档[ION泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section5493141412410)。
+3. 目前因为采用了统一渲染机制，大部分ION内存都是在render_service进程分配使用的，如果发现应用使用ION超标了，那么按照历史经验，高概率怀疑是PixelMap C++对象泄漏。需要排查是否存在PixelMap C++对象泄漏，参考文档[ION泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#dmaion泄漏)。
 
 ### 场景二
 
@@ -80,7 +80,7 @@
    46069784    2969996     2942807     126900      2860        186740      2653496     113136      81977       6437                          Summary
    ```
 
-2. 从内存映射文件中可以看到，anon_inode:dev/ashmem/EXTRawData(图片共享内存)占用的Pss内存最大，应用出现ashmem内存泄漏，根据EXTRawData关键字基本可以断定是PixelMap对象泄漏，排查方法参考[ashmem泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section2825227501)。
+2. 从内存映射文件中可以看到，anon_inode:dev/ashmem/EXTRawData(图片共享内存)占用的Pss内存最大，应用出现ashmem内存泄漏，根据EXTRawData关键字基本可以断定是PixelMap对象泄漏，排查方法参考[ashmem泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#ashmem泄漏)。
 
 ## 分析结论
 

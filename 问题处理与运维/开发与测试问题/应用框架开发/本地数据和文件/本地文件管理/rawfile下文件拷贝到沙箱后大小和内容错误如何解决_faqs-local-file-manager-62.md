@@ -39,7 +39,7 @@ function copyRawFileToSdcard(context: common.Context) {
 
 原始文件与拷贝后文件对比如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ucChzzyUQT6ChiMIullg5Q/zh-cn_image_0000002659138375.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CEC2F6F0EDC3EEA9B76C4D83DEE56CBCCE93AD4D86ABA9AE1A4F739A3A27CE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ucChzzyUQT6ChiMIullg5Q/zh-cn_image_0000002659138375.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C98E5F314C35B1CFB04FE9D00F73FCB6D6C2A784E8551C23DC4107E16063D3E5 "点击放大")
 
 ## 背景知识
 

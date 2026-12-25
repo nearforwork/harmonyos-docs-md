@@ -30,7 +30,7 @@ struct LinearGradientDemo {
 
 问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/iKiHWeQ8SQmFHULhNyaeLg/zh-cn_image_0000002628752868.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6FB8EE707C6854EC5FB4787F7CBD66124F00CDC785B8E9FE38D390DD048547E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/iKiHWeQ8SQmFHULhNyaeLg/zh-cn_image_0000002628752868.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4581243784213C6D70AF84F600EB72E6B65F5F7B03335D78126DE5237A8E3B "点击放大")
 
 ## 背景知识
 
@@ -79,7 +79,7 @@ struct LinearGradientDemo {
 
 效果图如下，第二个渐变色中间无黑色。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tN80K0Q9QkS22qU9tOyEQA/zh-cn_image_0000002658952187.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EDD1D69800E0685DD8D9C1A4E349FAE1B3E117F7DB9635CA25D2476B8AAFB69 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/tN80K0Q9QkS22qU9tOyEQA/zh-cn_image_0000002658952187.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE94CC0ECDC6AB1EFB1064FC1034B6F426AD064E0E27E52536ACC6207FA4E515 "点击放大")
 
 ## 常见FAQ
 

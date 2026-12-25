@@ -4,7 +4,7 @@
 
 进入Web页面时，页面顶部的标题内容快速变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FAInoCP4QsiPt3ndeuB-NQ/zh-cn_image_0000002628899130.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BDC9C71CF966E7F79CE210EFDC33008E0D56B6D2B377B4FF2274AEA80CE468 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/FAInoCP4QsiPt3ndeuB-NQ/zh-cn_image_0000002628899130.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0064B5B4734B1923F1BFC395ED4660E0DB827501A599DC990444731911116C83 "点击放大")
 
 ## 背景知识
 
@@ -142,5 +142,5 @@ resource://rawfile/title.html：
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Bb3WQzQBT5ClmgR_NzIfGA/zh-cn_image_0000002659138399.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E679F3D2E4DF243E13EC786A8CCCE529D7488105800C7392285D89E88277AE6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Bb3WQzQBT5ClmgR_NzIfGA/zh-cn_image_0000002659138399.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D378592E54C4ADC1C9B07DE76A5AD266FF142146298E7F4B70D329AE482457AF "点击放大")
 

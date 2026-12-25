@@ -4,11 +4,11 @@
 
 使用Tabs组件嵌套Web组件的布局，当左右滑动时，Tabs组件不能切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/IKko4hqTRkGoCN1_cbB3Tw/zh-cn_image_0000002629059056.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=83D74585543250110B3F070D51DFC57EE4E425A7DCF750FBFC2B56A45C9B6C9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/IKko4hqTRkGoCN1_cbB3Tw/zh-cn_image_0000002629059056.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=0912694C069630E9A9CA8507895D114D7AF3D7DD88FCDD02529844A74B30CCC4 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HPUAKzbuQBOQ0z9Mw-0PAA/zh-cn_image_0000002659258359.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A42D3BD0ABE1E92F57593D5A0C95CC1466EE3B458903A9BD3799DFAA54A4093 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/HPUAKzbuQBOQ0z9Mw-0PAA/zh-cn_image_0000002659258359.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=A79077B565C550FA9B555B9FD5F106639619CDE19EAB9EC766756AACD24213EA "点击放大")
 
 ## 背景知识
 

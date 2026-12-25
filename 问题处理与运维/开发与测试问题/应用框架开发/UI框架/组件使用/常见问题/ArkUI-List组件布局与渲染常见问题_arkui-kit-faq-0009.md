@@ -1,8 +1,6 @@
 # ArkUI-List组件布局与渲染常见问题
 
-**Q：如何实现每列Item的文字水平居中？问题展示：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/tX5yl0WqQZqUOV9Pmpm-oQ/zh-cn_image_0000002764472192.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B9FD82B243240CF6D14CA96802ED4D9A4476C93645D6B23EF73E321A074AFA)
+**Q：如何实现每列Item的文字水平居中？**
 
 **A**：当List组件设置listDirection(Axis.Horizontal)和lanes(2)时，内部的ListItem自身会均匀分配父List的高度，只可以设置每个ListItem垂直方向的位置；而此时ListItem宽度由自适应撑开，故无法设置每列Item的水平居中，因此需要给ListItem一个固定宽度，在每个ListItem同宽的情况下设置子组件的水平方向位置。代码如下：
 
@@ -62,13 +60,7 @@ export struct TwoLine {
 }
 ```
 
-代码运行结果：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/pRteWknbSAG1_7dRM3Damg/zh-cn_image_0000002793791337.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0643EEF347F3E369699D0A924EC1B89EB56FE3A61EE10A12661FCD140CFD040 "点击放大")
-
-**Q：在同一行中有多个ListItem时，ListItem中显示的文本高度不一致，导致各ListItem高度不一致，由于文本的长度不确定，无法通过设置height属性来固定ListItem的高度。问题图预览：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/alPMzJKKQZ26zEwCUOzOWQ/zh-cn_image_0000002793791951.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=620FE29932E6AA91A8AABE4A462545634CCA9306CDFF3ECE2BFD9812222DE4A5 "点击放大")
+**Q：在同一行中有多个ListItem时，ListItem中显示的文本高度不一致，导致各ListItem高度不一致，由于文本的长度不确定，无法通过设置height属性来固定ListItem的高度。**
 
 **A** ：方案一：使用Flex容器组件，修改FlexOptions的wrap和alignItems的参数，实现多行多列显示，且子组件在交叉轴方向拉伸填充。示例代码如下：
 
@@ -152,10 +144,6 @@ struct Index {
   }
 }
 ```
-
-修正效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BGh9bsDsS4u9trAtlRuJzA/zh-cn_image_0000002764473744.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=58873BFEFA7E79E89371C89FF2E5713FD3829727F6BD94509C7278917E0439FD "点击放大")
 
 方案二：通过onAreaChange获取各ListItem高度并判断行内最大高度，通过状态变量变化和if/else条件语句，刷新页面布局，将组件高度设置为行内最大高度。
 
@@ -358,13 +346,7 @@ struct Page {
 }
 ```
 
-修正效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-IkNWF89RAuqIl7vSBXimw/zh-cn_image_0000002793793197.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=36512B590CD28506037A40EBDF514AB9A95A0B528F204F8FF0AFE88E663B2DD1 "点击放大")
-
-**Q：列表如何实现树视图折叠交互，并支持展开/折叠父项查看子项？示例图如下：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Kp-4q2ymQI2nBzutlujCng/zh-cn_image_0000002764474434.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=54634908EEFD0A57FA08938886244464B4E53B48E65B824C53EAA237D05D1BEA "点击放大")
+**Q：列表如何实现树视图折叠交互，并支持展开/折叠父项查看子项？**
 
 **A** ：方案一：
 
@@ -439,10 +421,6 @@ struct Page {
      }
    }
    ```
-
-   效果图如下：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ArqMMRZZQAaeOU19ib_ptw/zh-cn_image_0000002793713461.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=931CD0B9DDCC00E743EA71C50FCAE3FA0F33366A36EF20097D8E8FB7810B9E9D "点击放大")
 
 方案二：
 
@@ -528,10 +506,6 @@ struct Index {
   }
 }
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Bn2mhtPFSxm5tZUhL9EDKw/zh-cn_image_0000002764475246.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=98D65EC4C3391A0E0519989ACA130301BE35623D732A1D07CF12EAB4A37A096D "点击放大")
 
 **Q：如何使用List嵌套Grid实现内容分类展示效果？如何实现这种组合布局？**
 
@@ -861,17 +835,11 @@ A：实现步骤如下：
    }
    ```
 
-   效果图如下：
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/gD2mX4PPQ6CmJmn-hU4NfA/zh-cn_image_0000002764476642.gif?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=15AB7F65F00C4718243408E0B9DA96AB1322DF218D06858245DF5EA665F14074 "点击放大")
-
 **Q：怎样在此场景上实现下拉刷新功能？**
 
 **A**：下拉刷新可以使用Refresh嵌套List来实现，刷新逻辑在onRefreshing回调方法里面执行。
 
 **Q：如何实现朋友圈效果，如下图所示（仅涉及UI，不涉及具体功能）？**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/4fTJ-2bCS2OeoZ-It2fLaQ/zh-cn_image_0000002764316046.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF0382729AB335AC54A43D8702714B8262F4BE8B88798E573C44520127E2BD6 "点击放大")
 
 A：实现步骤如下：
 

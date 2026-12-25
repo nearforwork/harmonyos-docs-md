@@ -42,7 +42,7 @@
 
 **A**：不能。AbilityStage与HAP包一一对应。具体关系可见下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oHkOL-APT_GNg8fQid1H3g/zh-cn_image_0000002803284281.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=57378E53F235D8580FBFB4851F052283CBD026DF5CF840DDF15743ED8755ADC3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/mEIoWDfmT2iRts8vcteJNw/zh-cn_image_0000002803284281.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=88FADA4DA0529B0C62962FAD618E050598D731FC5602CCB6AC91356DFEA13F57 "单击放大")
 
 **Q：HAR转HSP后，编译报错，该怎么排查？**
 
@@ -121,7 +121,7 @@
 
 **A**：在使用DevEco Studio推包到设备进行调试时，如果遇到jscrash报错，FaultLog中显示"Error message: cannot find record '&XXX/src/main/ets/YYY&x.y.z'，请检查请求路径 'ZZZ.abc'"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/OzTQZqfrTn6sk9o7D-cknQ/zh-cn_image_0000002773924892.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5C1EEEE2FF5A768446DDD15CA16272356A352936CA401B7357753E6B9AA5A3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/kjmHt1wQSA-zbhKRArbU3w/zh-cn_image_0000002773924892.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E24B6493B5946D1C959F2918CE489AFECD3A2FF1CF16EB0D887C19897671C4E0 "单击放大")
 
 问题原因及解决措施如下：
 
@@ -153,7 +153,7 @@
 
 措施2：在工程级hvigorfile.ts文件中增加插件来修复。
 
-1. 在工程根目录下新增plugin.ts文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UUFhH0UKTJO2mHeG2XZJ6A/zh-cn_image_0000002803284691.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=6326C593074BC1FA594C7A0B468BBE16B18288FDC454634187119A07852A860A "点击放大")
+1. 在工程根目录下新增plugin.ts文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/caQFRGTLQlmUWO7gfJNgbA/zh-cn_image_0000002803284691.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBE953F155C8EA3AD72C4C0D7167B9A66EA82AA5D8D199C06E713F6C6173AA8 "单击放大")
 
    plugin.ts文件内容：
 
@@ -294,7 +294,7 @@
    }
    ```
 
-2. 在工程级hvigorfile.ts文件中增加两个插件，并执行Sync。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ZzgrR5VFRpecOI3GG-0Q8A/zh-cn_image_0000002773925252.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=2301C46FEAA9806C1234B53054A54CF9EC90F6186631CCB4415DF8AC3E231B11 "点击放大")
+2. 在工程级hvigorfile.ts文件中增加两个插件，并执行Sync。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/w93h_XlqQrqswQrv_M6bfQ/zh-cn_image_0000002773925252.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=73E47D2A7E917C0FC593C15EEC61C7270AFA3458FAB486C93F35DD9E5CECD9F2 "单击放大")
 
    hvigorfile.ts文件内容：
 
@@ -314,6 +314,4 @@
    ```shell
    hvigorw --stop-daemon
    ```
-
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/i3Xui2T3SoaV_NY0nIPuUw/zh-cn_image_0000002803245341.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB395992D208707F2FED1619CDC641A1CECB90DECBEC30DBD1A2DB8394EE7644 "点击放大")
 

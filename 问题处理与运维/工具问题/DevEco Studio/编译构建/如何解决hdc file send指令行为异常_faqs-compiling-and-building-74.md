@@ -4,7 +4,7 @@
 
 使用hdc file send向手机发送hap包和hsp包，文件被转换为3.4KB的文件夹。执行install命令时提示解析错误。点击DevEco Studio右上角的绿色小三角按钮，当应用构建成功后，在项目根目录下执行hdc file send "./entry/build/default/outputs/default/entry-default-signed.hap" "data/local/tmp/app/entry-default-signed.hap"命令，最终推送到手机上的仍然不是单个hap包。目录结构如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bp6U3PYhSdOTF-SB4Fi-NQ/zh-cn_image_0000002624478536.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=37234739F0134777ECD83FC5421659011C94F6748F6F6A88072CFDFE9F5F5B01 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/bp6U3PYhSdOTF-SB4Fi-NQ/zh-cn_image_0000002624478536.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=16BDB5AE5D5CAE644F088EFDB2FCCBC59F07413FA620CAE1C57344E65DDAB776 "点击放大")
 
 **解决措施**
 

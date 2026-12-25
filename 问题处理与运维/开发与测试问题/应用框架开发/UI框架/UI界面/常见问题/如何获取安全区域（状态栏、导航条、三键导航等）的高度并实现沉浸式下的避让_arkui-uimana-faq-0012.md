@@ -191,7 +191,7 @@ class NavigationButtonInfo {
 }
 ```
 
-导航条、状态栏、挖孔区沉浸式方案参考链接：[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-window-immersive#section180431120426)。
+导航条、状态栏、挖孔区沉浸式方案参考链接：[实现沉浸式效果](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-immersive#实现沉浸式效果)。
 
 **Q：如何获取屏幕顶部状态栏、底部导航栏和导航条的高度？**
 

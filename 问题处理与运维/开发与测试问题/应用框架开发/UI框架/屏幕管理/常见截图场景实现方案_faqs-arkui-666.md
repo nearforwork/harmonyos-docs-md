@@ -74,7 +74,7 @@ HarmonyOS开发中有三种截图方式，分别是组件截图、窗口截图�
 
   实现效果展示如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_uaT32scQ96Z7HvFA6QZBg/zh-cn_image_0000002628554546.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=E97A95F580193A49FB381477A6A53F0FA56DE772C41AC557775FDB3BE6656D41 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/_uaT32scQ96Z7HvFA6QZBg/zh-cn_image_0000002628554546.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E4A0A54A2508238FB410F3A953CE91207F451741823E99337D487C5C355166 "点击放大")
 * 截图后保存到相册。 三种截图方式在调用API后都会返回image.PixelMap数据，这时可以利用SaveButton实现图片保存到相册，完整示例代码如下：
 
   1. 在EntryAbility.ets中保存windowStage。

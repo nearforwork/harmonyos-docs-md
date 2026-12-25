@@ -12,7 +12,7 @@
 
 在ohpm中，可以通过配置文件.ohpmrc文件来配置多个私有仓库和公共仓库。
 
-1. 打开项目的ohpm配置文件，可以通过IDE的settings查找文件所在位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/tDsmUgdAQvKNcl8ePExluQ/zh-cn_image_0000002628409724.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=B122C9427CF7E3BB0EB5D4D6CDB6DB962AB7A3F396613BB8BD7BC6E9E1A801AF "点击放大")
+1. 打开项目的ohpm配置文件，可以通过IDE的settings查找文件所在位置： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/tDsmUgdAQvKNcl8ePExluQ/zh-cn_image_0000002628409724.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D7EA1E3FF0E4E9CB4964CDD6EAAF21CF4806A5FD25D6E6B96BE622E8380ACD "点击放大")
 
 2. 添加仓库地址配置： 通过@group:registry语法，为特定作用域的包指定专属registry。
 

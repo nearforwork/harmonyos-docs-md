@@ -26,7 +26,7 @@
 
 ## 工作流中的意图分类节点配置示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6Q3iw9p1TECg3Fnlye5jLg/zh-cn_image_0000002733262490.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFD1EC49D3559F197C88ADE3B49C1497B9595365647ABFBA50387A4D64B81D08 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/6Q3iw9p1TECg3Fnlye5jLg/zh-cn_image_0000002733262490.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=40AF79DF9C1FD10FF4FAE444590836EAB1C7F202BD172E47C07C8B23270200EE "点击放大")
 
 配置完成后，将意图分类节点与其他节点连接，形成完整的调用链路。
 

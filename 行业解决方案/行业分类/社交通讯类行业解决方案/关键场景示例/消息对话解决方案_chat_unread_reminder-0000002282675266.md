@@ -18,7 +18,7 @@
 
 用户可将重要会话置顶，便于快速定位；置顶区域支持折叠与展开，保持列表整洁。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/b-VobqWLQM2qYbDogqaQhg/zh-cn_image_0000002825383597.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2561569DEB3D4BE3E6745F09F4BFBC90AB577A33BDF178329C1D87FF202FC8F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/b-VobqWLQM2qYbDogqaQhg/zh-cn_image_0000002825383597.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7556BBE45CDC55DBE6A2926E0965DF707025AC555647CA07A55CB742F253B862 "点击放大")
 
 ### 实现原理
 
@@ -66,7 +66,7 @@
 
 对特定会话开启免打扰后，未读消息不再显示角标提醒，减少不必要干扰。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iRMFPpwCSlq7NOcFppgxBQ/zh-cn_image_0000002796705718.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FF4F9F11C06D4217C3037497971FCB27653BE5B9896761CF1FB2691E55E388 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iRMFPpwCSlq7NOcFppgxBQ/zh-cn_image_0000002796705718.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A6D5A0D5EE831598FC2DBA4B521AE4DA19CE423C5ED4915B86A07EFE1CE90F "点击放大")
 
 ### 实现原理
 
@@ -97,7 +97,7 @@ if ((this.reminders.get(item.receiver) as number) > 0 && !this.mutedSessions.has
 
 提供语音通讯功能：长按录音、松开发送，接收方点击语音消息可播放；接收语音消息后，可一键将语音转为文字，识别结果展示在语音消息下方的独立气泡中，适合不便听语音的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/k1FaTZ9aRg25VfkfgtyxBA/zh-cn_image_0000002825308177.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A48B07D5E1E6D9DFE81F0501741594D722498519F4C38C6C19CA32CC0AD0A1BA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/k1FaTZ9aRg25VfkfgtyxBA/zh-cn_image_0000002825308177.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBFDB7ACF459E0B6C0E22384CDA80DDF36F2D6F0A7CEF5CC1D895DB682CF9A9 "点击放大")
 
 ### 实现原理
 
@@ -245,7 +245,7 @@ if ((this.reminders.get(item.receiver) as number) > 0 && !this.mutedSessions.has
 
 支持文本和表情混合发送，满足多样化的表达需求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JgKL8gcJQYGnu0an7oAKAA/zh-cn_image_0000002825309915.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA926AA57A9D171F62C144AD9A86DD31E66C785FCC12E54982236DB4921CCEA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/JgKL8gcJQYGnu0an7oAKAA/zh-cn_image_0000002825309915.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D07BD59E00975E4F07D1AA516DA8CDEFEE020FD43B3B024707495A375B6658CA "点击放大")
 
 ### 实现原理
 
@@ -329,7 +329,7 @@ if ((this.reminders.get(item.receiver) as number) > 0 && !this.mutedSessions.has
 
 长按任意消息，弹出表情选择面板，快速以表情对消息做出反应。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5EZVe43-SwWIXIVDrVWDMg/zh-cn_image_0000002825310777.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F12A36CD4AD75888AFEFA69EA0DD94F08D5CF0FD7223C5A03021982F42AACDB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/5EZVe43-SwWIXIVDrVWDMg/zh-cn_image_0000002825310777.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF795A80324DFA159A5F4D2668633C6F3F78744E16AA671EAC9AC5637053A02 "点击放大")
 
 ### 实现原理
 
@@ -461,7 +461,7 @@ if ((this.reminders.get(item.receiver) as number) > 0 && !this.mutedSessions.has
 
 发送图片时生成压缩预览图并在聊天中展示，压缩图同时存入应用沙箱并建立文本搜索索引，供查找聊天记录功能检索；点击缩略图可查看大图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Apk8vVCNT2Kw6h591BqZyA/zh-cn_image_0000002796871364.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B383959807D88BEBF008C2727897FE6301F72E1762FA9415FBF803105F8528E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Apk8vVCNT2Kw6h591BqZyA/zh-cn_image_0000002796871364.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EDC0B94B818C734BB8136B5984AA5E99EE97F805A209D54AAC2A3D6FF292032 "点击放大")
 
 ### 实现原理
 
@@ -530,7 +530,7 @@ private async sendImageMessage(uri: string): Promise<void> {
 
 在聊天设置页点击"查找聊天记录"进入搜索页。按关键词搜索当前会话的文本和图片消息，文本匹配不区分大小写，结果按时间倒序展示；点击搜索结果可跳转回聊天页并定位到对应消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/xNXiLJd_QOmrUFDyZgsIqQ/zh-cn_image_0000002796712192.png?HW-CC-KV=V1&HW-CC-Date=20261126T032630Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A7477A4FB8EBC7F1989E06F63CF3AE116F1DBE0888CB6E5D19F8D817FA9A03 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/xNXiLJd_QOmrUFDyZgsIqQ/zh-cn_image_0000002796712192.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C28792A40F252C6F04C4535A17FA2D2518EB2F751FD7DD48D10942DF87ADD8 "点击放大")
 
 ### 实现原理
 

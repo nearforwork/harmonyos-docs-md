@@ -8,7 +8,7 @@
 
 进入小艺开放平台，点击【小艺罗盘】-【观测】-【运营看板】，选择Agent后即可查看数据面板。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/MnPO1zbESf-4Xr3LrOxtHg/zh-cn_image_0000002733422440.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=41880D60E7D1502B830A14E45D9C960F9562C94616A3A47F3EC9540F8BA34288 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/MnPO1zbESf-4Xr3LrOxtHg/zh-cn_image_0000002733422440.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E78A15BD64BB248E71C74A0D2D38C754AFCE5B79BD61878F4970B9F1CE2C3BD "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ehzbtdKnTMiitdtIOmjg3Q/zh-cn_image_0000002762822069.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=60A55EE435F0549866BA932A2900DBFC3D690CBE5FF9880C4CC70BE0999F6651 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ehzbtdKnTMiitdtIOmjg3Q/zh-cn_image_0000002762822069.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F46878D152AD4912758198F2A0FD3C2579DF56076750AE291538BDF7C4340D "点击放大")
 

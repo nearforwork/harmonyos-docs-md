@@ -4,7 +4,7 @@
 
 如何实现类似Slider组件，且要求滑块和进度解耦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Dwws-CQmRB2AD_EK2BubbA/zh-cn_image_0000002628820888.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE0DFD1915E0F83051EE8237AC6F293694946D84E98C25BE76C2BEEE8E70672C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Dwws-CQmRB2AD_EK2BubbA/zh-cn_image_0000002628820888.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB270BA4861F7B6AF9537B3965648A306161482BD8E9EE0F40CB023FA96C6DC "点击放大")
 
 ## 背景知识
 

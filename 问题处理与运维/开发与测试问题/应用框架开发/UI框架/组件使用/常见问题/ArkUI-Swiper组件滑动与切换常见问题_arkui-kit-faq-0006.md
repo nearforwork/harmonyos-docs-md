@@ -1,8 +1,6 @@
 # ArkUI-Swiper组件滑动与切换常见问题
 
-**Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？效果预览：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/sRAlt7wYTpu2o80gUhgrbg/zh-cn_image_0000002793586631.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B4659115A8235F61ABB20EEDB71A40BC2205852AD3000240958418C40AFBD39 "点击放大")
+**Q：如何在Swiper最后一项的尾部设置一个添加按钮，并自定义按钮的大小？**
 
 **A** ：在外层使用Scroll组件，内部依次排列Swiper组件和添加按钮，设置Swiper优先滑动。当Swiper滑动到末尾时，继续滑动的为外层Scroll组件，显示出添加按钮。
 
@@ -176,10 +174,6 @@ struct StageDemo {
 }
 ```
 
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Q0Zmqc7TTi-WGjykqPIYjg/zh-cn_image_0000002793507491.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=1574A3590BBC54078EB8ABC22E5703F8C23558AD23274B851EFB078FD8D481B8 "点击放大")
-
 **Q：Swiper里嵌套不同的视频，滑动Swiper时（比如从第一个Item滑动到第二个Item），如何让之前的Item暂停视频播放？**
 
 **A**：Swiper滑动时触发onChange事件，在onChange方法里调用VideoController的pause方法即可实现滑动过程控制视频暂停播放，代码示例如下：
@@ -237,7 +231,7 @@ struct demoExample {
 
 **Q：使用Swiper组件的DotIndicator构建导航指示器，并将导航点底部相对于Swiper的位置属性bottom设置为0，该指示器无法完全贴底，具体演示如下：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/B_0wsaC0RjeUCYg4ZeYryw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33B1BA9AE7EA40D1EABDC31167D4DB715F7BB8A9412C0EB39CB476BC419F2AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/C-Br-Az1RL-c8LO1-wNeIw/zh-cn_image_0000002764029006.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4CB0AFADDAB5B3568F058F82BFCC29362907857BEAAFA6E5D395D72926D9DE "单击放大")
 
 **上下左右存在留白，如何实现可以去除内边距的导航指示器效果？**
 
@@ -300,7 +294,7 @@ struct demoExample {
 
   方案二运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hKwEB2pqSuy8IBZR9FxgdA/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E58CE6D9ECCFB73FBB56E91E62308B73422FDF8D240CE1067D97B0ADBE3E09D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/p6x5Lf2ZQeWgrDxXkrBI1g/zh-cn_image_0000002793588067.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC101FA50803F6F9E37AE96A25652D7CCD912988649E64E0B6AD471B931D5C6 "单击放大")
 
 
 * 方案三：采用API15中Indicator组件。Indicator组件采用的依旧是Swiper中的默认指示器样式，一样有32vp的交互高度限制，不过该组件将Swiper与指示器单独分割，可以通过Column组件单独封装指示器，再通过clip属性裁剪，控制Indicator组件高度，其它的与方案二类似采用Stack组件封装。 具体参考代码如下所示：
@@ -351,7 +345,7 @@ struct demoExample {
 
   方案三运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/jbXXHJTeQXieAShseiaUzg/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D83781002AFEA82527CF1A61E904D4093DC66410557003347B689839CDF7D5 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFvLn0eNTT6jiWuF9O0s0w/zh-cn_image_0000002764190976.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6800E3E63FEFA76FFD3367DF6B655180DB799689C50C72A32C657FBC0CF4AA "单击放大")
   > 注意
   >
   > 若方案三指示器背景为透明，不使用clip裁剪也可。同时若背景颜色为透明，也可采用margin属性，设置底部为负值达成类似消除内边距的效果。
@@ -404,10 +398,6 @@ struct demoExample {
     }
   }
   ```
-
-  效果如下：Swiper初始化显示最后一页内容，滑动Swiper会改变showIndex，改变showIndex也能滑动Swiper。
-
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/w5MbMXBQRxu5iM_-AL5SNw/zh-cn_image_0000002764196330.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE238BC5CD2A0EF1FB029E9133FFA7B2F28494D6413FBAE7EE85455B437D209F "点击放大")
 
 **Q：Swiper的index方法显示指定位置无滑动动画，期望和手动滑动动画一致。**
 

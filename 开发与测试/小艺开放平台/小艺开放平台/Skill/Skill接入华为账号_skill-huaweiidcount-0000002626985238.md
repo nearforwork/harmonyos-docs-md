@@ -12,15 +12,15 @@
 
 （1）与小艺Claw对话，使用到Skill时，若账号未授权或授权已过期，对话中会弹出授权卡引导用户登录授权，用户点击"同意并绑定"时，发起账号绑定授权流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Qq-dx6ahTKylHM3r7HAW8A/zh-cn_image_0000002762981943.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0699DB350132749ED19B176B1C3A6BDA660CFA7EEC6C2919E156A53EC5D3E0B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Qq-dx6ahTKylHM3r7HAW8A/zh-cn_image_0000002762981943.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFD376700C83258B3930CCE4E71EF17405D481FC6DE9717AD20C22D1CC078F8 "点击放大")
 
 （2）可通过小艺Claw账号管理页绑定/解绑账号
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/AFMyZKTzTyGBpv_Jehq9yA/zh-cn_image_0000002733422420.jpg?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=329B4D5FF254E56CBBEB37D3CDC380D26FF1CAD5CDDAF751F00856D055C89B62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/AFMyZKTzTyGBpv_Jehq9yA/zh-cn_image_0000002733422420.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A47859D7AE5DFE43BF07BA71490453E971187CB18974FF6902BFBC75D921FC84 "点击放大")
 
 ## Skill凭证获取流程与开发者适配
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LOL6wRzPRqyqQMmu6DTOfQ/zh-cn_image_0000002733422424.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE616EE2A15B5D6B5B19964CA143DDC4664EB4870A4AB7E4223895DB933D786 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/LOL6wRzPRqyqQMmu6DTOfQ/zh-cn_image_0000002733422424.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90C11C99DF3CE5E43B2972C6F8EBCFDA6B836D5215546ED7EA50F0943C9B5F2 "点击放大")
 
 **开发上架说明：**
 
@@ -51,7 +51,7 @@
 
 在HarmonyOS开发者中心（简称：开发者中心）上，参考[创建项目](https://developer.huawei.com/consumer/cn/doc/distribution/app/agc-help-createproject-0000001100334664)和[创建web应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-createweb-0000001912720988)完成HarmonyOS应用的创建。创建完成后将拿到clientId（OAuth 2.0客户端ID）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/OFDP7tPJSfCiLjxB-K6e2A/zh-cn_image_0000002762822047.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BDDA89065E1B72071D4EC36712A91C1805F541CF34EA3FEC2935841695262AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/OFDP7tPJSfCiLjxB-K6e2A/zh-cn_image_0000002762822047.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=457B117706DCFB8E88E46DEF39ED7D59EB400B1E46C8CD5D343447FF8EF17867 "点击放大")
 > 注意
 >
 > 应用logo也需要配置，在出授权卡时会对用户呈现出来。
@@ -88,13 +88,13 @@
 
 * 提交申请成功后会显示待审核状态，待审核完成即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/vcBxMDMJQXy1DzOGPaWZPA/zh-cn_image_0000002733422422.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=851523F13806DEA2D10677FF81691B59BC25166E484522A7A0A37E03EC55354B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/vcBxMDMJQXy1DzOGPaWZPA/zh-cn_image_0000002733422422.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=A039565001C1C847404EBEA32BE68361E0871DF43B4CBCBB04BD71A249C44369 "点击放大")
 
 ### 配置账号凭证
 
 开发者可以在小艺开放平台中配置账号凭证。【授权管理】→【账号鉴权】→【新建账号鉴权】。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/AQ3RXRtHT72_lzWm1lPF2w/zh-cn_image_0000002762981939.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=235DBE9F20FFFCCF5C706A83C367154FD5AD9B2EC0611277D3E735FF98B430BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/AQ3RXRtHT72_lzWm1lPF2w/zh-cn_image_0000002762981939.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6AEF0CA8C3F41AEF95719EE71A91DFB21BC13A5A041E8049B98F16150DD36D "点击放大")
 
 |字段|说明|
 |:------|:----------------------------------------------------------------------------------------------------------------|
@@ -106,7 +106,7 @@
 
 ## 接口开发
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SMFkRsZPTCKoaoUftTTi2A/zh-cn_image_0000002762822051.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F123C437F6DED6CCBF9E5AE09E3A4D4ECFDEFDD1D55F21963A05FE57E10BEA35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SMFkRsZPTCKoaoUftTTi2A/zh-cn_image_0000002762822051.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7DAFB44AC9D1E1E1DEF0BE64036592EC2919A81122AB2B0743D8EF0DC604BC "点击放大")
 
 开发者需要实现以下回调接口，供小艺Claw在授权、刷新、解绑账号时调用。
 

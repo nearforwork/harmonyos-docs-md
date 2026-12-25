@@ -127,7 +127,7 @@ static napi_value TestPromise(napi_env env, napi_callback_info info) {
 
 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/m-Nh_mCrQjGuvWxW4r3ejg/zh-cn_image_0000002624635810.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FA95DDF2E612EE7A9E6C6081D8115D8A21F2A9852B85F708363C4D7B9391CEF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/m-Nh_mCrQjGuvWxW4r3ejg/zh-cn_image_0000002624635810.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C894098FF90ACCE6F3334A343090CA5FEF787F2DCB0121084F433A93968D4A "点击放大")
 
 * 结果（1）：表示ArkTS侧调用Native接口后，Native侧运行未阻塞，直接返回。
 * 结果（2）：表示ArkTS侧调用Native接口后，等待2秒（异步计算）。如果异步操作中生成的随机数小于或等于50，通过Promise对象的reject接口传入异常信息到Native侧，并通过catch回调进行处理。

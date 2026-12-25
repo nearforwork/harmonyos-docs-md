@@ -147,21 +147,21 @@ struct Example {
 }
 ```
 
-### 系统对单应用最大创建UIAbility数量限制变更
+### 系统对单应用最大创建任务数量限制变更
 
 **变更原因**
 
-系统防护机制增强，系统会针对设备上单应用最大创建UIAbility数量进行限制，如果数量超过限制，系统可能会将最早未使用的任务删除。
+系统防护机制增强，系统会针对设备上单应用最大创建任务（一个任务对应一个UIAbility）数量进行限制，如果数量超过限制，系统会将最早未使用的任务删除。
 
 **变更影响**
 
 此变更需要适配。
 
-变更前：单应用最大创建UIAbility数量限制为128。
+变更前：单应用最大创建任务数量限制为128。
 
-变更后：手机及平板单应用最大创建UIAbility数量限制默认为10，具体限制数由产品配置。
+变更后：手机及平板单应用最大创建任务数量限制默认为10，具体限制数由产品配置。
 
-当单个应用创建UIAbility数量超过限制时，再次启动新的任务系统可能会将最早未使用的任务删除。
+当单个应用创建任务数量达到限制并再次启动新的任务时，系统会将最早未使用的任务删除。
 
 **起始API Level**
 
@@ -173,7 +173,7 @@ struct Example {
 
 **适配指导**
 
-系统针对单应用有最大UIAbility数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的UIAbility任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
+系统针对单应用有最大任务数量限制机制，应用开发需保证正常使用情况下任务数量不超过系统限制；如果超过，再次启动新的任务时系统会将最早未使用的任务删除，该情况下需保证删除最早的任务不影响应用正常功能。
 
 ### Video组件不再默认解析并自动播放拖拽信息中的视频资源
 
@@ -332,7 +332,7 @@ Openharmony SDK目录下toolchains/modulecheck/app.json scheme文件。
 
 升级SDK版本后，如果DevEco Studio编辑器中提示如下报错，请按照新规则修改应用的bundleName。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/M6gp22ORSF-kMIzRIWitvw/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=230966B4C25F9A07547920F554F5F4E20BE671B92518BF85915DBC9BB4F53626)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/exoBOrJlTdyXOcM9ZQvoxQ/zh-cn_image_0000002143569014.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=208550932C20A3527D3E6544CB49EC63DC0061A349576E5A3E176B0BE6379ED4)
 
 ## 工具
 

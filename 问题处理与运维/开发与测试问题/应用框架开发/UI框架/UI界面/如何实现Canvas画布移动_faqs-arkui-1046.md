@@ -157,5 +157,5 @@ struct RenderTest {
 
 运行效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/FFXJvUNXRmy5I8_ZS81T8w/zh-cn_image_0000002628405550.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F9F138534E3477F39C945185A4F221DB3722B194C7D480E186C9AD9F4AD883 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/FFXJvUNXRmy5I8_ZS81T8w/zh-cn_image_0000002628405550.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=89531B8BC69E78FC1ED778D4A139739C1BB61A49E9B9DFA093492472ACAB883F "点击放大")
 

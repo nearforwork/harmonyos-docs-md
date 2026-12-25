@@ -8,25 +8,25 @@
 
 进入Skill开发界面，点击【+】创建新标签页→【上架】→【+】。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/WX6baRkEQGidkwrubAVdUQ/zh-cn_image_0000002765883656.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=333003DA34D29DF231DC6F5087A2F171170985809978A720B9E340CF0868D1CF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/WX6baRkEQGidkwrubAVdUQ/zh-cn_image_0000002765883656.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C78894F3DBE8567CFE48FFAC6D4DFF28FBD3E3D157861CC6C1C278C00DE55BB "点击放大")
 
 **步骤2：**填写Skill基础信息，点击【上架】
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/gMk_4oPpTamx1jYBcrG3OQ/zh-cn_image_0000002795284575.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=43B9852C4B55A234F2487FB0AD894CE277CC6A0CD873000E2B69C3D4C74B8DC5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/gMk_4oPpTamx1jYBcrG3OQ/zh-cn_image_0000002795284575.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=22C170AFAF21D2D1FBE4EBA7B6FFCCBFECEDDC60949D9C51BB8DDD3F9CEF1410 "点击放大")
 
 **步骤3：**若内容完全合规，则上架成功
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8qq1hbUdRsWqvc0bdcVavw/zh-cn_image_0000002733262556.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D6D3F05BC62CC19A4CAA1891DB20262ABEC94F51FF799A7FF0F870739B0BFD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/8qq1hbUdRsWqvc0bdcVavw/zh-cn_image_0000002733262556.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECAEBBC052149B08279D8C8797A1B8647DC180AD457C8F72A16DBCE2435CEA0 "点击放大")
 
 ## 升级操作流程
 
 若需要对已经上架的Skill进行内容修改，则需要再次进入上架总览页面，修改相关信息后提交升级。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/LjX3FQX2QSuBpB2NCZQQrQ/zh-cn_image_0000002766052232.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2BAEF53BFBA57328F74AE26376F4BE341B688CC1770641111A8772498CD54A2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/LjX3FQX2QSuBpB2NCZQQrQ/zh-cn_image_0000002766052232.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B034BCD669158F5857A74B56CE42B36908DC2BFA66F6F8E58E17A559F91B5DE "点击放大")
 
 ## 上架记录
 
 用户可以在上架记录中查看历史上架记录及记录详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/e0_vY4A7QUOcdDPPeyn4Og/zh-cn_image_0000002762822057.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3AD3527B2FF123EF54BA02B82B616D587A882EB3D3DD0519867C41381DAA6E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/e0_vY4A7QUOcdDPPeyn4Og/zh-cn_image_0000002762822057.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3DA95797EA9D5125C9D863BC1BF6814E5712024DA787F55A6963541DE199D5 "点击放大")
 

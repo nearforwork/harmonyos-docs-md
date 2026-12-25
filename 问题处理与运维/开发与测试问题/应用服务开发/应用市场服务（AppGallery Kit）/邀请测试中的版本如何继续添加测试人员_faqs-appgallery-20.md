@@ -6,10 +6,10 @@
 
 ## 解决方案
 
-1. 在HarmonyOS 开发者中心平台上，已开启的测试版本支持新增测试人员。当测试邀请任务启动后，若向测试群组添加新的测试用户，该用户并不会自动接收测试邀请链接。需要手动选择"重新邀请"用户： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/f9-_j0_mRBKhVBt4nAZsKA/zh-cn_image_0000002628554472.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=810A7D7D1EA02F6528B58A4B16BF1A3358F60A4B4A75A03304D260036CA91744 "点击放大")
+1. 在HarmonyOS 开发者中心平台上，已开启的测试版本支持新增测试人员。当测试邀请任务启动后，若向测试群组添加新的测试用户，该用户并不会自动接收测试邀请链接。需要手动选择"重新邀请"用户： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/f9-_j0_mRBKhVBt4nAZsKA/zh-cn_image_0000002628554472.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=63AA7A93B3965DDEFBB4BBEBDA20558BC07A32DF0A537804F130932EF8330B68 "点击放大")
 
    或者通过分享邀请测试链接给新添加的用户：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/H89TVm3zRVafAJX2KL-eaA/zh-cn_image_0000002658913797.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E66B8FC8FAA5FD6260EC17CECCDA73918C943847E01C82C1AB293DA646EAF98 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/H89TVm3zRVafAJX2KL-eaA/zh-cn_image_0000002658913797.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA75E20B4B0FE2B722E87B0D052A2C3226D52217B2F65FD8CECE06A36E6B672 "点击放大")
 2. 推荐[通过"分享链接+邀请码"邀请用户](https://developer.huawei.com/consumer/cn/doc/app/agc-help-appgallery-invite-testuser-0000002292624413#section8765163593316)，该方式不需要手动添加测试用户，拥有该链接的用户可以直接点击链接加入测试计划。
 

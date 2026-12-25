@@ -132,7 +132,7 @@
 
      实现效果如下：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/J3OJJZs9Q5G5V0ObIRzdIQ/zh-cn_image_0000002628567132.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2EF2332A3C52E850D1BB3F6D3542ED2377A8FFC5402C580DA58CC0C9AA2E07 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/J3OJJZs9Q5G5V0ObIRzdIQ/zh-cn_image_0000002628567132.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B3B4A6FF2C8DFBF50A8D836F8F5AAB7960C1811C85F37FD8E208C5B20EAD0E "点击放大")
 * 方案二：应用登录页面需要保存账号信息到密码保险箱中，在HarmonyOS 5.1.1及以上版本中，通过将CustomDialog、openCustomDialog、showAlertDialog、showActionSheet等弹窗类组件的showInSubWindow属性设置为true（showToast、openToast需要设置showMode: promptAction.ToastShowMode.TOP_MOST），可以使其显示层级高于系统密码保险箱弹窗（如果是密码保险箱自动填充账号信息的场景，请参考方案三），代码示如下：
 
   ```ts

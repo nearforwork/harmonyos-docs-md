@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-[深色模式](https://developer.huawei.com/consumer/cn/doc/design-guides/dark-mode-0000001823255497)（Dark Mode）又称之为暗色模式，是与日常应用使用过程中的浅色模式（Light Mode）相对应的一种UI主题。当系统切换到深色模式后，例如状态栏、弹窗背景色、系统控件等没有进行[深色模式适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-adaptation#section1755912412277)，会导致应用内页面效果错乱。
+[深色模式](https://developer.huawei.com/consumer/cn/doc/design-guides/dark-mode-0000001823255497)（Dark Mode）又称之为暗色模式，是与日常应用使用过程中的浅色模式（Light Mode）相对应的一种UI主题。当系统切换到深色模式后，例如状态栏、弹窗背景色、系统控件等没有进行[深色模式适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation)，会导致应用内页面效果错乱。
 
 为应对上述情况，需要对应用进行深色模式下的内容适配，目前该适配主要依靠资源目录。当系统对应的设置项发生变化后（如系统语言、深浅色模式等），应用会自动加载对应资源目录下的资源文件。
 
@@ -23,7 +23,7 @@
 
 方案一：
 
-参考[深色模式颜色资源适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-adaptation#section1292642062514)，取消页面根组件的背景颜色设置，在资源路径，dark目录中定义同名的资源，实现深色模式下的显示效果。
+参考[深色模式颜色资源适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation#颜色资源适配)，取消页面根组件的背景颜色设置，在资源路径，dark目录中定义同名的资源，实现深色模式下的显示效果。
 
 方案二：
 
@@ -85,5 +85,5 @@ export default class EntryAbility extends UIAbility {
 
 |方案一|方案二|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/pIX721JaQMqaScrWRNnIOQ/zh-cn_image_0000002628629224.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=4241DE52019947DD0FF44B279CE7F9864EEAD1A18B5313B5C860AEA7A06A7C2A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/UlqDPx_xSgGtGuF2kdhUIg/zh-cn_image_0000002658868501.png?HW-CC-KV=V1&HW-CC-Date=20261218T030513Z&HW-CC-Expire=31536000000&HW-CC-Sign=C01D65BF2C6F20D61821A96501CEF24C8719466B0C42ED98F4AA7125E86FDEB7 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/yW1hV9NYR1i8IaS8-1Vgug/zh-cn_image_0000002628629224.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5420C6601A07804965934BCD0B530A0C2F396A99B7769372EA36D2631A8C4F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/oHIkiNlCQHyQ6992CJSkAg/zh-cn_image_0000002658868501.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF724683CB62E6D4F462F1FA63FE2B6ACFE8FDD1273227CD61F78D49979C5371 "单击放大")|
 

@@ -1,4 +1,4 @@
-# UIAbility生命周期与启动问题定位
+# UIAbility启动退出问题排查与解决
 
 ## 应用二次侧滑退出到桌面，背景声音还在继续播放
 
@@ -92,8 +92,6 @@ struct Index {
 
 应用启动后，在页面内容出现前显示黑屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/eIu9tVXuRWSNn30zBScVow/zh-cn_image_0000002797578507.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BD8F6676F12B66180F9F219D8A6DCC68B1DC2E4ED6E2BB43AA9975038345E75 "点击放大")
-
 ### 定位过程
 
 查看启动页在资源加载完成前，是否使用过渡动效或页面。若没有使用过渡动效或页面，启动页资源加载完成前无显示内容，导致黑屏。
@@ -135,7 +133,7 @@ struct StartDemo {
   build() {
     Column() {
       if (!this.loading && this.isShow) {
-      // 加载好的页面内容
+       // 加载好的页面内容
         Stack() {
           Text('Hello World')
             .fontSize(20);
@@ -144,7 +142,7 @@ struct StartDemo {
         .height('100%')
         .backgroundColor(Color.White);
       } else {
-      // 未加载好页面内容时使用图片替代
+       // 未加载好页面内容时使用图片替代
         Stack() {
           Image($r('app.media.beauty')) // $r('app.media.beauty')需要替换为开发者需要的图片资源文件
             .width('100%')
@@ -162,7 +160,101 @@ struct StartDemo {
 }
 ```
 
-效果图如下：
+## 退出应用时的动画效果异常
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/PhL60ugTRUCLWIBUUxSl0w/zh-cn_image_0000002768139012.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0CD7241937BAC5B38FBF2668E60557FCE3DA6E18D118AA9391238B23AEFFF2 "点击放大")
+### 问题现象
+
+退出应用时，退出动效像闪退一样，而非由大变小的退出动画效果。
+
+### 定位过程
+
+1. 排查应用的退出方式，直接采用killAllProcesses()方法会导致应用退出时动效异常。
+
+   ```ts
+   import { UIAbility } from '@kit.AbilityKit';
+
+   export default class MyAbility extends UIAbility {
+     onBackground() {
+       let applicationContext = this.context.getApplicationContext();
+       applicationContext.killAllProcesses();
+     }
+   }
+   ```
+
+2. 排查应用是否重写了onBackPress()方法，若应用在onBackPress()方法中采用同步退出方式会造成退出动效异常。
+
+   ```ts
+   @Entry
+   @Component
+   struct IndexComponent {
+     @State textColor: Color = Color.Black;
+
+     onBackPress() {
+       new process.ProcessManager().exit(0);
+       return true;
+     }
+
+     build() {
+       Column() {
+         Text('Hello World')
+           .fontColor(this.textColor)
+           .fontSize(30)
+           .margin(30)
+       }.width('100%')
+     }
+   }
+   ```
+
+## 分析结论
+
+1. killAllProcesses()方法会杀死应用所在的整个进程，立即结束应用的所有活动。这种退出方式无动画过渡，会造成退出时像闪退一样的动效异常。
+2. 应用重写了onBackPress()方法，但在onBackPress()方法中采用同步退出方式，造成退出时像闪退一样的动效异常。
+
+## 修改建议
+
+修改应用退出方式，建议使用terminateSelf()这种退出方式，它用于停止当前Ability自身，提供了动画过渡，用户体验较好。
+
+```ts
+import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
+@Entry
+@Component
+struct IndexComponent {
+  @State textColor: Color = Color.Black;
+  private context = this.getUIContext().getHostContext() as common.UIAbilityContext;
+
+  onPageShow() {
+    this.textColor = Color.Blue;
+    console.info('IndexComponent onPageShow');
+  }
+
+  onPageHide() {
+    this.textColor = Color.Transparent;
+    console.info('IndexComponent onPageHide');
+  }
+
+  onBackPress() {
+    this.textColor = Color.Red;
+    console.info('IndexComponent onBackPress');
+    this.context.terminateSelf((err: BusinessError) => {
+      if (err.code) {
+        // 处理业务逻辑错误
+        console.error(`terminateSelf failed, code is ${err.code}, message is ${err.message}`);
+        return;
+      }
+     // 执行正常业务
+      console.info('terminateSelf succeed');
+    });
+  }
+
+  build() {
+    Column() {
+      Text('Hello World')
+        .fontColor(this.textColor)
+        .fontSize(30)
+        .margin(30)
+    }.width('100%')
+  }
+}
+```
 

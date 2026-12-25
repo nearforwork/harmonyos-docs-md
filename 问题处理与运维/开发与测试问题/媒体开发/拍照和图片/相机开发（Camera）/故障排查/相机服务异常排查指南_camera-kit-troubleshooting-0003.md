@@ -48,5 +48,5 @@ start()、stop()等方法均是异步执行，在前后台频繁快速切换的�
 
 ## 修改建议
 
-相机资源申请和释放的异步函数增加await关键词约束，确保资源的申请释放均能按序执行，代码可参考[预览开发完整示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preview#完整示例)。
+相机资源申请和释放的异步函数增加await关键词约束，确保资源的申请释放均能按序执行，代码可参考[预览开发完整示例](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-preview)。
 

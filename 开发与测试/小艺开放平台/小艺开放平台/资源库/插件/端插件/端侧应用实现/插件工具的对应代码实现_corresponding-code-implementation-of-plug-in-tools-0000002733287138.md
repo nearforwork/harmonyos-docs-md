@@ -163,7 +163,7 @@ onExecuteInUIAbilityBackgroundMode方法参数intentName对应意图名称（插
 
 通过工程模板，创建serviceExtension后台服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PwdKWmcDSLa-RgaKCdsuvA/zh-cn_image_0000002763006621.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34DCBB39BB8A7AF31985F875168C0B8222F96987C825337126F608435FF53FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PwdKWmcDSLa-RgaKCdsuvA/zh-cn_image_0000002763006621.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2CEE9E1967E852B8BADC3CE18B2BF02BB8C2DC29C4D4F6D797E3FAE8BAA7EAD "点击放大")
 
 insight_intent.json文件配置
 
@@ -336,11 +336,11 @@ import Want from '@ohos.app.ability.Want';
 
 **在端侧新建卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/37-ejWJJRGq1nR7KY0Nmkw/zh-cn_image_0000002733447098.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B91E3D366DC88634A31965EA804462F6C904484BE16494865A0EED5320F9B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/37-ejWJJRGq1nR7KY0Nmkw/zh-cn_image_0000002733447098.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3C6FD54606438ECF110590C6CAA9C7E0BD7AD9DDCAD3E40A2C6162D41E0C51 "点击放大")
 
 **生成卡片配置文件**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iZAev2pyQmGkmYy3EeUSpg/zh-cn_image_0000002733287224.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=924402B52DFF6B928A78B39A8E8C6CF574382A01E34F9D89D075C279700562A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iZAev2pyQmGkmYy3EeUSpg/zh-cn_image_0000002733287224.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9214D19BB06DB7D4792F64529DFFF9E1A13A10B82A64834102CA56D098C1A5 "点击放大")
 
 **insight_intent.json文件配置**
 
@@ -527,11 +527,11 @@ srcEntry参数在卡片执行场景下仅为占位文件、无实际逻辑关联
 
 **新建EmbeddedUIExtensionAbility**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1QYLcVLDTCCk2sO6ZbzgIg/zh-cn_image_0000002762846739.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC18F8731D511ED1DF4C670C579E2B9E51509737EABCAFB015599BD86472F23 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/1QYLcVLDTCCk2sO6ZbzgIg/zh-cn_image_0000002762846739.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C28E807A7613D0B8779269552573D2DEE578C09C6706B34340CCFFA359ED1290 "点击放大")
 
 **修改对应模块中的module.json5文件中对应的type字段值为sys/commonUI**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/mTWlkpJXRSWHxidkl8iAzw/zh-cn_image_0000002763006627.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=24BF6DF08C5EDE44A176E0C4D6059571919F8B0E988B48B89E2ADAB61544A146 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/mTWlkpJXRSWHxidkl8iAzw/zh-cn_image_0000002763006627.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A9E62C236581E56BFFFF53106FA76ED71ABE2113C1026DD8EE5458A383617A "点击放大")
 
 **insight_intent.json文件配置**
 

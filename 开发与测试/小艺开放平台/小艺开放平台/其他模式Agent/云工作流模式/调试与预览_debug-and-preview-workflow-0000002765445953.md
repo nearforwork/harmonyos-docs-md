@@ -10,7 +10,7 @@
 
 进入调试台页面后，默认展示当前消息的响应过程，你可以筛选或选择查看之前某次对话的响应过程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_2A-07IcTDmKnOKzBXaMfw/zh-cn_image_0000002735766662.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F391D2D8CB26EF2D6A46E06DEE47598BEF92EBBAF75DEEC28CD6C34919656882 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/_2A-07IcTDmKnOKzBXaMfw/zh-cn_image_0000002735766662.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8905EC038714EEA3FCF3D69A42046933F48B596379B36063F5D4A9183EBCB786 "点击放大")
 
 ## 调试信息说明
 
@@ -20,7 +20,7 @@
 
 页面默认展示当前会话的信息，开发者也可以通过会话时间来筛选会话，例如查看某一天所有运行的会话。会话详情区域用于了解会话的概览数据，例如会话整体耗时、消耗的token数量是否超出预期等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/0nY5yvqFRE2dOwYAb7av-g/zh-cn_image_0000002735606800.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B3082588899A28E108525A2B4D039544773FDC71EE39F4742AB5BE465784139 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/0nY5yvqFRE2dOwYAb7av-g/zh-cn_image_0000002735606800.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F466A586C3D643AD07F599B89C1625AB205675C75BE0A5C55183832E92BED4 "点击放大")
 
 |**参数**|**说明**|
 |:----------|:------------------------------------------|
@@ -33,9 +33,9 @@
 
 在排查和定位问题时，往往需要查看请求的完整调用链路，平台采用可视化方式展示请求响应的完整链路及各节点的执行情况（包括输入、输出、耗时等），帮助开发者快速定位问题和故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/YzpIpLRbQkCXtQb2MR3JMQ/zh-cn_image_0000002765286237.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8705551252A0D8652FE126D6541224AC7B63144EB97EFAB0AB8DCDAE90A6515 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/YzpIpLRbQkCXtQb2MR3JMQ/zh-cn_image_0000002765286237.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9EAD2429E2F3D11E3426C51E3A8F8F5C3A113A3BA880298A72158E090BC400 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ucqvsl9YR2CAtDZhEyaizA/zh-cn_image_0000002765446123.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=363F8C9BABC94521C95B13EB5E928E4CB9B26998BD7F41EF6111ED022E617DA3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ucqvsl9YR2CAtDZhEyaizA/zh-cn_image_0000002765446123.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6255B851D84925AA53601C823FC83E5F4204259378903EA6069BB76C88743A1A "点击放大")
 
 **查看请求响应链路**
 
@@ -53,13 +53,13 @@
 
 除了通过上述的调测树，也可以通过火焰图直观查看各个流程耗时，点击进度条可查看节点的具体调用情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/J91xfucrTcCCpKFVrQemTw/zh-cn_image_0000002735766664.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=576EAEABF20707E88934EDB1B4AB2614E612C70AD2C24C8D9BCAFD190C10F82B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/J91xfucrTcCCpKFVrQemTw/zh-cn_image_0000002735766664.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC09B2CC0F2D57D7AE6AE94F34717CB241D132606145001794F9D13799CB2AE5 "点击放大")
 
 ## 指定对话调试
 
 支持在调试与预览页面打开指定的对话调试详情信息，点击回复内容下方的调试图标即可查看右侧本地调试的内容详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/nrM1O-zkQV6by2TvG7oXuA/zh-cn_image_0000002735606802.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFC20F71EE96E281EFBB4C8801D1DBAE3A1933E9021EEA3E7548E8632E326A44 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/nrM1O-zkQV6by2TvG7oXuA/zh-cn_image_0000002735606802.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EEC7C066122FF6C4185763E6252744271EAF1B0CE84ECE658AD4570838839B4 "点击放大")
 
 ## 使用调试工具场景
 

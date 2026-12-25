@@ -39,7 +39,7 @@
     })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0hwJxOLMTaGnhhd3Keuoqw/zh-cn_image_0000002658793653.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=4585D7D43A70972F7E483664BD198FA1DD6C29106D12866E40C3B40CF2F234BE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0hwJxOLMTaGnhhd3Keuoqw/zh-cn_image_0000002658793653.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=9242D8E96AAB45AFF8C07911030F74CA72847E0AD2A557CF871023C10B0FF072 "点击放大")
 * 场景三：切换地图为浅色模式。 配置调用setDayNightMode接口配置DayNightMode为DAY。
 
   ```ts
@@ -49,7 +49,7 @@
     })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Is3SbDO0QfO2dIgTa0ctDQ/zh-cn_image_0000002628554286.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=322D9A39D3745FD97BA8B559B89EE88ED197B19FDFDEAC3715EAA4FB4424DEA0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/Is3SbDO0QfO2dIgTa0ctDQ/zh-cn_image_0000002628554286.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA185CB7EA08EF5FB491AC174D62BB5673B54A7F6B0357AA2E6400C799305A0 "点击放大")
 * 场景四：地图颜色跟随系统深色模式配置。 配置调用setDayNightMode接口配置DayNightMode为AUTO。
 
   ```ts
@@ -59,14 +59,14 @@
     });
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8tA6RPc9TgO4akMFEdyIjg/zh-cn_image_0000002658913609.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=790C1D4E887A45EAB41A40CF1EA9819EAF728B23CC217911C4E413C6341988BA "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/8tA6RPc9TgO4akMFEdyIjg/zh-cn_image_0000002658913609.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E6B93F1505F91F1EBF37F1A40B4331AD116DD87F987759626C018E2C89427D "点击放大")
 * 场景五：配置地图为自定义颜色。
   1. 登录[Petal Maps Studio](https://developer.petalmaps.com/console/studio/)网站，点击首页中的"Start"按钮。
   2. 点击页面右上角的"Create map"按钮，在新页面中点击预设的"Standard"、"Simple"、"Night"三种地图样式。
   3. 在地图样式配置和预览页面，左侧选择需要配置的地图元素，依次选择"Feature type"、"Element type"、"Stylers"，通过配置Stylers中的Color来自定义对应元素的颜色。
   4. 点击页面"SAVE"按钮后，参考产品文档中显示自定义地图的[开发步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-style#开发步骤)进行自定义地图加载。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/VbEehOm-SOuLJpRrRBwxBg/zh-cn_image_0000002628394392.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDFFE2596D2D70E1E1B4856314CDBF5B7B21D767DD8A197C1B8C4769DFA90CA5 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/VbEehOm-SOuLJpRrRBwxBg/zh-cn_image_0000002628394392.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=E334CE43537EA5396E20F3EC948008DEFE718338B177646E1AE904A4D73D8960 "点击放大")
 
   完整代码：
 

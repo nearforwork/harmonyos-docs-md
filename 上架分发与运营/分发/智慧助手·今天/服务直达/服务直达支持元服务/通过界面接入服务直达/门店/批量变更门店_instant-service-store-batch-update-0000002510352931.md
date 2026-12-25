@@ -5,13 +5,13 @@
    * 没有勾选任何门店时，点击"导出"可导出全部门店。
    * 勾选了门店时，点击"导出"仅导出已勾选门店。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/bOeMp9tHQm2qC-2J-obczw/zh-cn_image_0000002722801430.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EAD395B0417129AC4AB27D00DD7325B508E71B0A239EDAB9613B02AA94E5B65 "点击放大")
-3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Logi942zRjG9RtQG4Endqg/zh-cn_image_0000002752561129.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE437554BF36A0A8BDD62F0534BE7EE24FE37AD99AE97F7C1D108F2F8B8EDF77 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/SOH98-JGT4O_YmOklWcyoQ/zh-cn_image_0000002722801430.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CF48C1B59198E9B64A05DC112E3D7345B0E13AA7DCB5937C1F51FC2C535E60 "单击放大")
+3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/oOQ-gd_OSF2YYEfBQ2FZ3Q/zh-cn_image_0000002752561129.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=92A5BCCC8BB8D3B1C41EBB224F47B70962F397D7E801AC33EAFE96E909F2EFFA "单击放大")
 
 4. 编辑导出的表格，修改门店信息。
-5. 点击"服务直达",返回"门店"页签。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DmHF5dfsSfGtdx1bYfNONA/zh-cn_image_0000002722961356.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=657E227D73FADFBA1AB09B7BF337861B2EEA903CDC0E9495C880068FAF5A84AF)
+5. 点击"服务直达",返回"门店"页签。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/MI0A8sGHTZuAGzM0iVwU-w/zh-cn_image_0000002722961356.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6120E59802F67C417AF3448AD769E7FA7AA5A48FA49FCE04D35DBC0B3FE1878)
 
-6. 点击"批量变更"，上传编辑后的表格文件，点击"上传"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/d5MwPb00QPi_E-gxYjMetA/zh-cn_image_0000002722801426.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ECC276BD17490790FFD2A3C954ADA3A38DFC90386BDBEF30ADC04F256FC1365 "点击放大")
+6. 点击"批量变更"，上传编辑后的表格文件，点击"上传"按钮。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/6XqEwBBgTrK0x7wI1d5QrA/zh-cn_image_0000002722801426.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=38292F3454F5C85F7447BEBAC09323D8C662A083E23760580ED467E1C187593B "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/pjq4Pz27TcK4WVLqkmaJkA/zh-cn_image_0000002752481231.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=49772A987807154D63D2D67CE7EAE4FDA6AFE33194A8D6C00952B5D4A007BDDE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/5YyhgQS2To6kABHfowdttg/zh-cn_image_0000002752481231.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03CFCE1D478A54B3039ECAC7BE4298C8D5FD32EF5A7AF904D5E10C02C535738 "单击放大")
 

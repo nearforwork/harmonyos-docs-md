@@ -114,7 +114,7 @@
 
     实现效果如下：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/RHhJut8xTQKVuMbD5rjoew/zh-cn_image_0000002658926415.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB7D5D26A27E212595EF2C6CDC642B8B3376BFB0E6E2C429A94ACD7F48C6F7B "点击放大")
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/9HUr92QJSpCZH4XycA2YJw/zh-cn_image_0000002658926415.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F2D27AEC674F78ADBD6807028D60AD5D275DE0D8C437EB6E852AD4E24045DC "单击放大")
 * 场景二：撤销绘制的路径。 在一些签名场景，如果用户绘制错误需要重新绘制，直接使用clearRect方法清空画布体验不够友好，需要仅撤销最新的绘制路径，这时可以使用数组来存储绘制过程中的路径，然后点击撤销时移除最新路径，最后重绘剩余路径，这样即可实现撤销绘制功能。示例代码参考如下：
 
   ```ts
@@ -210,7 +210,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Xz_z4S4OQpW1fBxZU4m9Xg/zh-cn_image_0000002628407212.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7D7000E2D0D87883F621AE0ADD896C1DA70A6CF3158070A033FCC5007ED9E7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Ff1OUp7QSIeQSdQAJefACw/zh-cn_image_0000002628407212.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC2E3F3611C396A5A2B1AAD24B46ACED50972F6006272A6EFF544E714BD888D2 "单击放大")
 * 场景三：擦除部分绘制内容。 在一些绘图场景，可能需要在原有的线条基础上进行擦除而不是撤销，这时就需要globalCompositeOperation实现。Canvas是增量绘制，在原有的基础上进行擦除，可以通过设置globalCompositeOperation属性为destination-out来实现，示例代码参考如下：
 
   ```ts
@@ -275,7 +275,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/clXwIUpcRVK9zFIbqdxi7Q/zh-cn_image_0000002658806469.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=017187676EF6DB80D67414B1E52C0D17977032075841A3DB00CA8A0C3F2F1288 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/cKekcAtnRrSNKxuY2J0jsQ/zh-cn_image_0000002658806469.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=90F4869523ACA690CD128A1B5327B35956106FB246BFB5CA15BE1737ACB6F851 "单击放大")
 
 ## 常见FAQ
 
@@ -288,5 +288,4 @@ Q：在Canvas上实现涂抹效果是否有相关参考案例？
 A：可以参考官网示例：
 
 * [实现Canvas的橡皮擦效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-1542)。
-* [刮刮乐抽奖效果](https://developer.huawei.com/consumer/cn/doc/architecture-guides/scratch_effect-0000002320935777)。
 

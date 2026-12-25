@@ -12,11 +12,11 @@
 
 在Native侧集成三方库Curl：
 
-1. 将移植后的Curl的so库放到Native工程的entry/libs/目录下，并将移植后生成的、包含头文件的include目录放到entry/src/main/cpp目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/htkAUiNbSU6UU8fPP2Y0hA/zh-cn_image_0000002802039455.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6DB50980E07E8D5FAAB718D67DD9D6FBE715CF9BFCBEB6F93B67EEF6C18B8A9)
+1. 将移植后的Curl的so库放到Native工程的entry/libs/目录下，并将移植后生成的、包含头文件的include目录放到entry/src/main/cpp目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/htkAUiNbSU6UU8fPP2Y0hA/zh-cn_image_0000002802039455.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C185AF77709290D5C5748FEC1D9C60560B177BC869BE4C3DE37091559281EBF)
 
-2. 在CMakeLists.txt文件中链接Curl对应的so库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3l43tPqlQ62QmV93jHf24w/zh-cn_image_0000002772839700.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=2816523354A655D172424B07399319BF76447484B81FD888DE76125E7A2FE2DB "单击放大")
+2. 在CMakeLists.txt文件中链接Curl对应的so库。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/3l43tPqlQ62QmV93jHf24w/zh-cn_image_0000002772839700.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA9757BEF7FB2A2259265806D422703F9C8F4C04CDE8D245EDBDB40B840DBF4 "单击放大")
 
-3. 在Native侧.cpp文件中通过引入头文件curl.h来使用Curl的相关能力。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yQmmE3h_RgOw_S2N_4OCnw/zh-cn_image_0000002772679724.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=78128B682C7F808BB9F43E75557B1C62D99B74456FBE1AF3638F2C753FF7398C)
+3. 在Native侧.cpp文件中通过引入头文件curl.h来使用Curl的相关能力。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/yQmmE3h_RgOw_S2N_4OCnw/zh-cn_image_0000002772679724.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE1932DA313A4EF05B07FC0AD26C1CD86E39A717661A4EED84CBDE823E652DF)
 
 参考链接：[在NDK工程中使用预构建库](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/build-with-ndk-prebuilts)。
 
@@ -57,7 +57,7 @@
    ```
 
 4. Native侧使用dlopen动态加载so库。需要调用liba.so中的add函数。
-   * 将liba.so文件放到libs/arm64-v8a/路径下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-Ny8Ye2xSH-GwM2CmJGpyg/zh-cn_image_0000002802119551.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB6909586F84BFEB7CA51BCB137D7D996138DC263E861DDF72F46224E9F3E0FA)
+   * 将liba.so文件放到libs/arm64-v8a/路径下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-Ny8Ye2xSH-GwM2CmJGpyg/zh-cn_image_0000002802119551.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=430C1A838F487D952B37EF7778F16844558849D2C243777ED408E2B281808415)
 
    * 需要在ArkTS侧传递so库路径信息到Native侧。
 
@@ -125,9 +125,9 @@
 
 **A**：解决措施：在ArkTS中引用三方库so需要具备以下三个文件：xxx.so、Index.d.ts和oh-package.json5。其中，Index.d.ts和oh-package.json5在C++模板中自带，也可以手动创建。在需要调用的模块根目录下的oh-package.json5中声明so库的根目录路径。然后在代码中使用import语句引用oh-package.json5中声明的依赖名称。此方案仅适用于已经适配了Native的so库。因此，在编译生成so库时，需要实现功能函数并注册其Native侧接口，同时提供对应的Native侧接口声明文件Index.d.ts和配置文件oh-package.json5。
 
-1. 将so文件移动到libs文件夹下对应架构的目录。如果在纯ArkTS工程中，还需将编译三方库时生成的libc++\_xxx.so移动到该目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hRKswGIZQB-z1STwoyuD8g/zh-cn_image_0000002802039461.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=376406890B922ED73DE1B774389BB422409DAB125A0AD7CB0C93513C6AA77551)
+1. 将so文件移动到libs文件夹下对应架构的目录。如果在纯ArkTS工程中，还需将编译三方库时生成的libc++\_xxx.so移动到该目录。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/hRKswGIZQB-z1STwoyuD8g/zh-cn_image_0000002802039461.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC0E8B59C8F46417EC31D188826DEDEC7EC2E9E1F1098045E0DDA1364081CA01)
 
-2. 在src/main/cpp/types目录下创建新目录，并将Index.d.ts和oh-package.json5文件移动到该目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9WDIU1c-R3u8rxmaZcntmg/zh-cn_image_0000002772839704.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D47458BCD52D3107DFA7969F85FF68F4A34AFE1980AB6C8FE5FC6551F9A772E)
+2. 在src/main/cpp/types目录下创建新目录，并将Index.d.ts和oh-package.json5文件移动到该目录下。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9WDIU1c-R3u8rxmaZcntmg/zh-cn_image_0000002772839704.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3187BBFFE54FA68B4FAFDC00D38813094A3149606F64768706CCFCE91420432)
 
 3. 在模块级的oh-package.json5文件中声明该 so 库的根目录路径。
 
@@ -169,7 +169,7 @@
 
 运行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/-fIy01zKT26DAyGEmXm25Q/zh-cn_image_0000002772679730.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=131209BB16444654B5AE66B9C7CE0C3E8847C38D4BE0FFD0C7CF33E6898A4EEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/-fIy01zKT26DAyGEmXm25Q/zh-cn_image_0000002772679730.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D143510E571240B060C4810A7A14A5D29AD932A43FC11A8D245C5C405C73C1B)
 
 参考链接：[在ArkTS侧引用三方so库](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/integrate-third-party-dlls#在arkts侧引用三方so库)。
 

@@ -51,6 +51,10 @@ Module not found:Error: Can't resolve '@system.wearengine' in 'D:\Demo\entry\src
 
 **A：** HarmonyOS应用申请Wear Engine权限不需要先在账号服务页面创建产品，也不需要填写回调地址。账号服务页面的产品类型仅面向其他平台移动应用，找不到HarmonyOS应用对应的产品类型是正常现象。HarmonyOS应用申请Wear Engine权限的前置条件为[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)（创建项目+创建HarmonyOS应用），华为账号能力通过HarmonyOS开发者中心开放能力统一管理，对HarmonyOS应用默认开启。回调地址是其他平台特有的授权回调机制，HarmonyOS应用通过系统级Ability跳转机制完成授权回调。
 
+**Q：其他平台手机侧应用接入Wear Engine时，在完成"其他平台应用"的创建后，需要在项目的应用配置中填写Wear Engine接入专属的回调地址，该回调地址应填写什么地址？是服务端能收到信息的地址，还是文档示例的地址？**
+
+**A** ：填写官网给出的示例地址，即Wear Engine接入专属的回调地址：https://h5hosting.dbankcdn.com/cch5/healthkit/oauth-h5/oauth-callback.html，具体可参考[注册申请账号](https://developer.huawei.com/consumer/cn/doc/connectivity-Guides/registering-applying-account-ios-0000001893544118)文档。
+
 **Q：申请Wear Engine服务时，若某个文档无法填写但必须上传，如何处理？**
 
 **A：**若该文档不涉及相关内容，可以不填写文档内容，或在申请表格中说明该文档不涉及即可。

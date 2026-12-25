@@ -63,7 +63,7 @@ class Person {
 
 截图如下，渲染结果值依然为初始值，没有变化，点击change也没有变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/OK2oGJaFShayT4itOFZXiw/zh-cn_image_0000002628777468.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB823BE4ECF2F21BFF54900A707D6822FAE9F767698F5AA34BB443370A09FFF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/OK2oGJaFShayT4itOFZXiw/zh-cn_image_0000002628777468.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=B79F7B757470040D5339AF4EEEF55387B2B3AB3D1FE3728D31BA85891556E071 "点击放大")
 
 ## 背景知识
 

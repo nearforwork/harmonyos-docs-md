@@ -53,7 +53,7 @@
 
   运行效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/AnD88gxFRU6MovaxOyRaDw/zh-cn_image_0000002658924031.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=332A0000A5DF6C275284919B773117F0B642DF8367C18C2B7172766D14AAA357 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/AnD88gxFRU6MovaxOyRaDw/zh-cn_image_0000002658924031.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE54F728EBCBFC4FD0A39F517C65D8FBDEBC84259ABF9BC46D97F72E0B98F8F "点击放大")
 * 方案二：使用shaderStyle，通过Text组件的shaderStyle属性直接设置线性渐变参数。（仅支持API20+）
 
   ```ts
@@ -78,7 +78,7 @@
 
   运行效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/L-PuFz4qRCyCFzWX7BA_iA/zh-cn_image_0000002628404820.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5CB735E57441CB9CB4AC4D1216C188E3B250ED94ADE310DA38A0E57831F007 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/L-PuFz4qRCyCFzWX7BA_iA/zh-cn_image_0000002628404820.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=23CB92F3E6C00703E4B410393D7CA058F06A93C13DB69410436F9FFAAA109125 "点击放大")
 * 方案三：拓展功能实现。为背景渐变色添加动画，实现动态流光效果。
 
   ```ts
@@ -138,7 +138,7 @@
 
   运行效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zsh2ZjkcTsmcUAiRLhUDQw/zh-cn_image_0000002658804089.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A276D2DBB0F76B3B147548930379607190F2FF982946A93F1E4B0C98BC9EAE3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/zsh2ZjkcTsmcUAiRLhUDQw/zh-cn_image_0000002658804089.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=F947D91BE1DB00D8E967006420F4D9BAD7B2DD9B88AF8400CB0B82C6E623948F "点击放大")
 
 ## 常见FAQ
 

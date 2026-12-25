@@ -16,7 +16,7 @@
 
 1. 登录[开发者联盟](https://developer.huawei.com/consumer/cn/)，进入"HarmonyOS 开发者中心"，在"我的报表>支付报表"中可以查询到已售出的商品订单信息，通过该方式能直观的看到用户的支付金额、支付方式、订单状态和是否退款等信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/yl1l5-eKQ4qmtEdj27oDTg/zh-cn_image_0000002628554464.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=69AD63D7B6F7FBA8F5A831C9B0FF4642D57DB13608562B706110E354E59DFDA4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/yl1l5-eKQ4qmtEdj27oDTg/zh-cn_image_0000002628554464.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=753BB06571F5F6E9E6FD970FC13961CE97550A764E78D54A21E59A37897E44E2 "点击放大")
 2. 应用服务端查询订单信息，IAP KIT提供了三种API供开发者接入来查询对应的信息：
    * [查询用户的历史购买记录](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order-info-query-by-order-history)：开发者可以通过此接口查询用户的历史购买记录，来判断是否给用户展示促销价格、是否已完成权益发放等场景。该方式支持开发者传入购买订单号purchaseOrderId后查询对应的购买记录，查询时间范围不超过365天。
    * [应用购买记录相关支付订单查询](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order-query)：开发者可以通过查询指定时间范围内的付款和退款订单。该方式开发者仅需在应用购买记录相关支付订单查询接口的[Request Body](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-order-query#request-body)中传入startTime和endTime两个参数，接口请求成功后返回的orderInfoList中即可看到对应时间内的付款和退款订单。

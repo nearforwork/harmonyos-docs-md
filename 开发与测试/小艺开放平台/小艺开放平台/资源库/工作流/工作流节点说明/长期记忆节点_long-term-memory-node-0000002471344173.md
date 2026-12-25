@@ -17,5 +17,5 @@
 |**输入参数**|输入参数固定为query，表示需要从长期记忆中匹配的关键信息，例如查询用户的喜好、性别、名字等信息。以生活助手的工作流为例，query可以固定为"你的性别是？"，基于用户性别推荐生活建议。 query可指定为引用或输入： 引用：引用上游节点的输出参数。 输入：指定为某个字符串。|
 |**输出参数**|输出参数固定为memory，格式为Array<Object>，Agent会列举和query相关的长期记忆。如果下游节点引用了这个参数，Agent会总结长期记忆中的内容，并将总结内容作为下游节点的输入。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MI1BsLbHQ5aa1Ya5JFtaqA/zh-cn_image_0000002733422304.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B255776B1837DCE2C78E0BD60FC7F72EC5940614FB9E568E22B8EEFEA95CBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/MI1BsLbHQ5aa1Ya5JFtaqA/zh-cn_image_0000002733422304.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7131D83422EDD6DBA2D484D6EE4520262F78916EF5CE1B2A00626BAA71AAD2E "点击放大")
 

@@ -16,14 +16,14 @@
 
 文件分享时按设备的不同类型，文件接收的策略存在差异。
 
-* 手机接收文件 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LquRYGN0TBKYu1jYRZCQtw/zh-cn_image_0000002658793795.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA43463A960C4B3FADDB4CCDB21971323BA04FE524F9F9DF4D652DE96D6ECBA "点击放大")
+* 手机接收文件 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/LquRYGN0TBKYu1jYRZCQtw/zh-cn_image_0000002658793795.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F1F2E1EC420CD6A12202C9CFCB224246F53418F89F4079ACBE41FB5A3BC7AD "点击放大")
 
   接收端将媒体文件存储到图库中，图库大图预览；非媒体文件存储到文件管理器中，单文件使用文件预览，多文件在文件管理器中高亮显示。
 * PC/2in1设备接收文件：
   1. 手机碰一碰PC/2in1设备桌面时，可以默认碰一碰将媒体以及非媒体文件保存到文件管理中，文件管理中文件高亮显示。
   2. 手机PC/2in1设备应用窗口碰一碰时，应用可注册监听文件接收接口[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ondatareceive)方法，将手机分享的文件存储于应用沙箱目录下，应用可自行处理预览方式。具体可参考：[分享内容直达应用界面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-sandbox)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JvVcA-D_SleWe03zbXB3BQ/zh-cn_image_0000002628394528.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB19A184393D120332D79D559276101F27AC92247AF61DE42B01860BF959D9C5 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/JvVcA-D_SleWe03zbXB3BQ/zh-cn_image_0000002628394528.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=63604BAAD9040F57AC34272FCAFC2A7D52EFF5EC722C72A5D25294DFA6CF3B54 "点击放大")
 
 碰一碰分享支持[指定应用直达](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-access-one-step#指定应用直达)能力，可实现同开发者账号下应用跨端指定应用直达。
 > 说明
@@ -39,7 +39,7 @@
 
 分享内容为App Linking链接时，将自动打开目标应用，并由应用处理链接传递的参数，实现内容的快速访问，详情参考[分享App Linking直达应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gestures-share-scenes)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/S9emD8FTTzm9keOLsaF6dQ/zh-cn_image_0000002628554420.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFC15969541ECB85C40CC5E87F31C07A2B9196CDFB45B01C1E1C1CE2E3402B47 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/S9emD8FTTzm9keOLsaF6dQ/zh-cn_image_0000002628554420.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=6101F63BBFC9A5938498354E0A9F541A644682FD5358A3B32CA671BFEC2B5074 "点击放大")
 
 [应用自定义数据类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-type-descriptors#应用自定义数据类型)文件分享接收端接收数据时遵循统一规则，文件接收端存储在文件管理"华为分享"目录，有可打开应用直接打开，无可打开应用弹出提示。更多详情请参考[目标设备接收分享数据一步直达体验](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-access-one-step)。
 

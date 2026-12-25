@@ -4,11 +4,11 @@
 
 如何在环形DataPanel组件上显示百分比信息，即DataPanel组件与百分比联动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0zzUItSPRd2tkuzAGeUyFw/zh-cn_image_0000002658801071.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=3873C6FE9BD30818A1088E52B05BAC7ECE166BB5BE1905013A1471BF0173AFDF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/0zzUItSPRd2tkuzAGeUyFw/zh-cn_image_0000002658801071.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=302BB05C7C7370EA378335A2F66B8045C70E0004D14E5D690EBDC0DE8EF70FC6 "点击放大")
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/KI9ECkQ_QFGLQGG-4V660Q/zh-cn_image_0000002628401804.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=29A1B4815860D164726FB098F31DD02F5CEA9DE7BABBE45E32FE30382CACD1E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/KI9ECkQ_QFGLQGG-4V660Q/zh-cn_image_0000002628401804.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FCC7AB3880FE5F78AD9E91FCE98F6322E9A5D49870D55569D999CC4007BA3B "点击放大")
 
 ## 背景知识
 

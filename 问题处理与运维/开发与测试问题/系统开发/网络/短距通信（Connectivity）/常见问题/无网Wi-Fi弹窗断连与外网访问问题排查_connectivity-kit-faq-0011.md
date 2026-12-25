@@ -20,13 +20,9 @@
 
 **Q：是否有类似其他平台ConnectivityManager.requestNetwork的切换网络API？**
 
-**A：** 可以通过register接口来拉起蜂窝网络，[https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#register](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#register)
-
-拉起来后，可以通过：
+**A：** 可以通过[register](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-net-connection#register)接口来拉起蜂窝网络，拉起来后，可以通过：
 
 1、setAppNet，使得整个app都走蜂窝网络
 
 2、bind socket，将具体的socket绑定到蜂窝网卡上
-
-[https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#bindsocket9](https://developer.huawei.com/consumer/cn/doc/harmonyos-references-V13/js-apis-net-connection-V13#bindsocket9)
 

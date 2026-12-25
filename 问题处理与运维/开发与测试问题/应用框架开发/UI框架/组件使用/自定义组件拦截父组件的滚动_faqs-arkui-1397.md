@@ -77,7 +77,7 @@
 
   效果预览：手指按在第一个Text区域内无法滑动Scroll组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eVGGOAIcQReUzXm6tnIWoQ/zh-cn_image_0000002628602674.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BB893BD58B9C7C81A446BE4CB80186560D91CB61DB800D271339FE25300A6E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/eVGGOAIcQReUzXm6tnIWoQ/zh-cn_image_0000002628602674.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=D613608DFA54D2995659C462555BDC58EF8AC59037F3BB507D08268E7634149E "点击放大")
 * **方案二** ：gesture手势事件。
 
   使用gesture给特定区域绑定滑动手势事件[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)，则手指在此区域滑动时，滑动事件不会传递至外层的滚动组件，即实现此区域滑动时，滚动组件不滚动的效果。
@@ -96,5 +96,5 @@
 
   效果预览：手指按在第一个Text区域内无法滑动Scroll组件。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-Mv-kuEbSDGvJkNzpuZF8g/zh-cn_image_0000002658841945.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=348652A06D64662F761E9789CAF0A744BCB6F7BD4A71D84443AE451CEAFD43EC "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/-Mv-kuEbSDGvJkNzpuZF8g/zh-cn_image_0000002658841945.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3039D9075A28834D0C8F5881A8E2569EB566752B2426168E4282C7205A81478 "点击放大")
 

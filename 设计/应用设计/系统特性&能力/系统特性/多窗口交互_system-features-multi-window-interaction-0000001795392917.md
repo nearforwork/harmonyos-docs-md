@@ -78,11 +78,11 @@
 应用全屏显示时有分栏布局的，3:2 的横向悬浮窗也保持分栏布局显示。切换至竖向悬浮窗时，不再分栏显示。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gtE6hxn-QPKHyGqSmxxe2g/zh-cn_image_0000001749276088.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3CA0D1C762E98719038A67CDFB41A501A090BFA286CB72B8BAA3F724AA67825 "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/gtE6hxn-QPKHyGqSmxxe2g/zh-cn_image_0000001749276088.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=3060D80B722146316659D8FFC2E68F63CD38242C6F62B88BC5787CFCC6129E6D "单击放大")|
 |应用全屏显示时是分栏布局的，在 3:2 的横向悬浮窗保持分栏布局的示例|
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SkaqXX3AThWX7xFqt9Ok3w/zh-cn_image_0000001796195965.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEB14D155F79FEDF14F05A511F74860EE17EB65F0141C94FD235652E44F4B61 "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SkaqXX3AThWX7xFqt9Ok3w/zh-cn_image_0000001796195965.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5ABC6DBF772FFCFF3F269E1A41911A7B9CFA5E60DB352A91F0DA40D18A0735 "单击放大")|
 |竖向悬浮窗不再分栏显示的示例|
 
 ### 悬浮窗类型
@@ -93,7 +93,7 @@
 * 任务悬浮窗：悬浮窗承载一个特定的任务，悬浮窗内只能执行本任务相关的功能。 任务悬浮窗一般不带底部页签，无法切换至其他功能。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YC1L2e0MRTO3KDAJ_MpzMg/zh-cn_image_0000001748474148.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4B5C10FEEC90A528332B01950E6A2DDF3145AC9CBF56BE9817C873B516F0306 "单击放大") 应用悬浮窗|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/et6sgwD8TJaHO7ZJ59ruHQ/zh-cn_image_0000001795513885.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B9D73E3CE69F37B0CC3D5C0BD0157207DEDB6F41C57659CDEA78CE0EC3E879 "单击放大") 任务悬浮窗|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/YC1L2e0MRTO3KDAJ_MpzMg/zh-cn_image_0000001748474148.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=304D19CCC0B8BC10570D445410E6721C06FBCDEC6037E75566C541CD812586D1 "单击放大") 应用悬浮窗|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/et6sgwD8TJaHO7ZJ59ruHQ/zh-cn_image_0000001795513885.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31D5758071393DC02DF93E8329A3A85A8831581505598865FD3B8B354D46448 "单击放大") 任务悬浮窗|
 
 ### 悬浮窗的应用
 
@@ -131,7 +131,7 @@
 * 上下分屏适合视频、游戏、会议等横向布局内容的任务并行，例如一边看视频一边 IM 对话等。
 
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iNS9Ee8aStOOTdhN6iDMKA/zh-cn_image_0000001795513889.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB6D8B9E9737F1F27AF6530AD0253E65B00BCB5A0370AC85E22FBF7624BA5F20 "单击放大") 左右分屏|上下分屏|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iNS9Ee8aStOOTdhN6iDMKA/zh-cn_image_0000001795513889.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7AA807B05C692BE94C1082971ED2E73CB520B919204B2B3C819ECB9725B613 "单击放大") 左右分屏|上下分屏|
 
 **上下分屏的布局适配**
 
@@ -139,7 +139,7 @@
 
 支持直板机横屏的应用，需要按照横屏布局进行适配显示。以下为参考示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/k0Kgl8NgSFWBwIIgFbYWUQ/zh-cn_image_0000001795392953.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8A166F405A5A3F32DE1A3B0B3DFC84BBC7A8F43922ACF88DCA35EE9A3BFA5AA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/k0Kgl8NgSFWBwIIgFbYWUQ/zh-cn_image_0000001795392953.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6278A9413C175604E8EC50EC856D4C80CD93B6004285AB1C84A833BBC852EA "单击放大")
 
 图库的上下分屏适配示例
 
@@ -151,7 +151,7 @@
 * 任务分屏：单个应用内的不同任务组成的分屏，两侧屏幕可以同时展示不同的任务或都展示同一个任务。例如当前正在全屏使用备忘录，再在侧边栏长按后拖出备忘录应用图标，将备忘录的两个笔记任务形成分屏。支持多实例的应用，可以实现任务分屏。
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3iBqNbWTRYGs1IBdZX5cKw/zh-cn_image_0000001748474160.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC7B89324B46C00E538689FF02CCC0B46E4CA2E8101403D77C62DED21C6490E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XirNlRDMSdyOnRQIo3Xyfg/zh-cn_image_0000001795513893.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1275D90AC1E02CD40D0555E9C4B9C92CFDFB4D5923B50466F8758EA8BFC871DC "单击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3iBqNbWTRYGs1IBdZX5cKw/zh-cn_image_0000001748474160.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=36E23C2DA04F63D482F6E2A587766DDD58050B1D7A3ECBE8C8283D24446D017C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XirNlRDMSdyOnRQIo3Xyfg/zh-cn_image_0000001795513893.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9396B19B6A1EA8289B93F1875E3B937C6F7F51D109BEB1C2EC2552325C49D90 "单击放大")|
 |应用分屏|任务分屏|
 
 ### 分屏的应用
@@ -163,7 +163,7 @@
 * 一步分屏手势触发
 * 应用内 Dock 触发
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/CM_3baStSkW19P2lfScCiQ/zh-cn_image_0000001748633048.png?HW-CC-KV=V1&HW-CC-Date=20261217T122300Z&HW-CC-Expire=31536000000&HW-CC-Sign=1217D85AF4BCB402AD4C21936CB66A9EC15E3E333F9C138E7DC11D4C1B066E53 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/CM_3baStSkW19P2lfScCiQ/zh-cn_image_0000001748633048.png?HW-CC-KV=V1&HW-CC-Date=20261225T093300Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DCBF40F3D3A661550655D2CED892980AB45B1CA4360BE83F99CB4917DD1F693 "单击放大")
 
 通过分屏进行两个应用任务并行的示例
 

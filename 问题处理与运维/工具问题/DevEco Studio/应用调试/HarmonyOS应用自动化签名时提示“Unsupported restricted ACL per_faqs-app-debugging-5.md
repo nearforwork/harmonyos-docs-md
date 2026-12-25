@@ -4,7 +4,7 @@
 
 在对HarmonyOS应用工程中，勾选"Automatically generate signature"时，提示"Unsupported restricted ACL permission exist in the configuration"报错信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sRGTYWYTSdaT9FtzoGQe7w/zh-cn_image_0000002624478778.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2CEB3B5F02FEAB7562BC1EBD13160284A7BE587D11E15221337F2A36CE6E7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/sRGTYWYTSdaT9FtzoGQe7w/zh-cn_image_0000002624478778.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB82DC3AA506DDC56017690BF0C81E0BB9953451706D015EB9CDBA4B65D0315)
 
 **解决措施**
 

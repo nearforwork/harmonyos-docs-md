@@ -6,17 +6,17 @@
 
   开发者在使用云调试安装APP失败，报"BusinessError 17700101: Bundle manager service is excepted."，如下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zRuTU4wdQXu30cFMG_PGtQ/zh-cn_image_0000002670605047.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA214EF5FE845A0099EE4B8B56310140139B5BE161D27802399534F1009D59C9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/zRuTU4wdQXu30cFMG_PGtQ/zh-cn_image_0000002670605047.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D2227C365415A80A45FE1432B84AD351ABE82F72A437B3C37A35EA9079E30B "点击放大")
 * **问题二：**
 
   应用安装报"应用不匹配当前系统版本，请选择其他系统版本设备"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/D6iadG7rRoa4PATXH_Oq0g/zh-cn_image_0000002640605162.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=92E267918AA314826197D29B45F37E6F3F067DFA1DB0146EEE7F214EA1EF223C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/D6iadG7rRoa4PATXH_Oq0g/zh-cn_image_0000002640605162.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EF9F8963510721DC11ACDB996341BA51804EFC86721528145188DE32594B657)
 * **问题三：**
 
   应用包上传报"请您上传hap/app格式的文件！"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/cYKq3PKOQludVjSQ-iWuUg/zh-cn_image_0000002670445173.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=276D4582115BD346378F21186FD585A020DA52CBAB3DE14A693F4673A19D5C22)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/cYKq3PKOQludVjSQ-iWuUg/zh-cn_image_0000002670445173.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A8A45BC4C70308AA5340D4FA4A2C00E8A74BBF6F2FD7E3B50E7FF2B9E5CFF5)
 * **问题四：**
 
   云调试安装release包提示安装失败，报"error: failed to install bundle. code:9568297 error: install failed due to older sdk version in the device"。
@@ -40,27 +40,27 @@
 * **问题二解决方案：**
 
   此类问题是因为机型的系统和应用不兼容，以该问题为例：
-  1. 查看工程目录build-profile.json5文件的compatibleSdkVersion字段，标识应用/元服务运行所需兼容的最低SDK版本为4.0.0（10）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/uSSHl0lnRK-HHihCDojAhw/zh-cn_image_0000002640605232.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A329FB8A8CCC782F0236AD8D1BC950CD4BC7E5731487C1E7883F8751E57951 "点击放大")
+  1. 查看工程目录build-profile.json5文件的compatibleSdkVersion字段，标识应用/元服务运行所需兼容的最低SDK版本为4.0.0（10）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/uSSHl0lnRK-HHihCDojAhw/zh-cn_image_0000002640605232.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B6DE2AB4182B20DEBE273FD2FDC9549515623FE8E04157C72A0F1CE84690D0 "点击放大")
 
-  2. 开发者在云调试选择的机型API为9，因此该机型的系统和应用不兼容。选择API为10或者10以上的机型即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/3pPf96PFSMaHHcnnw68cxw/zh-cn_image_0000002640605234.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C4FFB87EE97E8DD1DB0123E35D4D9160521A73DF657DF46809837C1336A4F34)
+  2. 开发者在云调试选择的机型API为9，因此该机型的系统和应用不兼容。选择API为10或者10以上的机型即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/3pPf96PFSMaHHcnnw68cxw/zh-cn_image_0000002640605234.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C7AD0F5555098087CAA3DBB3782B42537EB563EF0FA487B38D17AA714FA653E)
 
 * **问题三解决方案：**
 
   HarmonyOS NEXT的设备只能上传HAP和APP包。
-  1. 如果要上传apk，机型选择页面，筛选条件-系统版本选择以下三个类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Kp9QbjsDRl2Yg1SAwboh8A/zh-cn_image_0000002640445282.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=8180E1D75BA3AF0D839795BE49553328DB4D0CBEAD54C600785D2EF8E21E2F63 "点击放大")
+  1. 如果要上传apk，机型选择页面，筛选条件-系统版本选择以下三个类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Kp9QbjsDRl2Yg1SAwboh8A/zh-cn_image_0000002640445282.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EECB8D3202CBADB4FF65B3940CD9106C872780749B41D48908CBE57318CA392 "点击放大")
 
-  2. 选择设备进入，应用上传入口显示支持apk。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/5TVYdvJGT_GcwAMjXUxFzA/zh-cn_image_0000002640445286.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA6D4795AD6241393C7FC096095E7644DBCA82C878C413F933801CE180F9345 "点击放大")
+  2. 选择设备进入，应用上传入口显示支持apk。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/5TVYdvJGT_GcwAMjXUxFzA/zh-cn_image_0000002640445286.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CAE5A1027F79C529F024B67CC2E202C18BEFA64C6C1945ECF24EEE0EC0C06D "点击放大")
 
 * **问题四解决方案：**
-  1. 该问题原因是云调试设备SDK版本较低，可以通过筛选云调试设备的系统版本来获取相匹配的设备。在云调试平台选择筛选条件，选择与安装包匹配的设备调试： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aQYsqVXAR_2d3OxDJAiOjw/zh-cn_image_0000002670445259.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=9ACC2C9EA70E96BB283AA30A0E1B81C7C84E7299B5A7F07347A0232EA1CBDF5C "点击放大")
+  1. 该问题原因是云调试设备SDK版本较低，可以通过筛选云调试设备的系统版本来获取相匹配的设备。在云调试平台选择筛选条件，选择与安装包匹配的设备调试： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aQYsqVXAR_2d3OxDJAiOjw/zh-cn_image_0000002670445259.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E09AD0A8EDB7910C1A68045AFFADCC55446ACB42CC34E5D9A8ACB8C1530255 "点击放大")
 
 * **问题五解决方案：**
-  1. 在云调试-我的信息-应用中，提前上传需要调试的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5d6kyU2WQlCiAedxIiv24A/zh-cn_image_0000002640605244.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4D830ECA0DDCC72B43DFAFAB6EC51AF2AA10A431EE91584699C1C70EA1D3B9 "点击放大")
+  1. 在云调试-我的信息-应用中，提前上传需要调试的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/5d6kyU2WQlCiAedxIiv24A/zh-cn_image_0000002640605244.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=844475BB69D865D6C2EA7824AA5EFB536F06CDB5D06FC55CAF53BBE46B3F3BF8 "点击放大")
 
-  2. 选择调试设备，应用中显示已上传的应用，点击安装即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7V7la4SoQd-yEtdF-zsuYQ/zh-cn_image_0000002670445263.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7400458579A3C95CB00B80C02259EF31B7776893FC15C8B4B0CD0B15D5E85C "点击放大")
+  2. 选择调试设备，应用中显示已上传的应用，点击安装即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7V7la4SoQd-yEtdF-zsuYQ/zh-cn_image_0000002670445263.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB00F74F5B54F18614B896DF008ECB782579E2F97A6203CF922F96125D3DFD5B "点击放大")
 
 * **问题六解决方案：**
-  1. "该应用类型不适用于所选设备"这个报错除了是应用类型错误，也可能是因为应用的版本过高，导致云调试的真机设备不能安装。查看工程目录build-profile.json5文件的compatibleSdkVersion字段，修改该字段版本让其小于或等于云调试真机版本。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/PjYkInB5RTCoCETO7rAlYA/zh-cn_image_0000002670445265.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB455C0F8A86D3D18759BC743658497A5E7E53D8ACF70AE1D35FD76CBED28A9)
+  1. "该应用类型不适用于所选设备"这个报错除了是应用类型错误，也可能是因为应用的版本过高，导致云调试的真机设备不能安装。查看工程目录build-profile.json5文件的compatibleSdkVersion字段，修改该字段版本让其小于或等于云调试真机版本。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/PjYkInB5RTCoCETO7rAlYA/zh-cn_image_0000002670445265.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=6026F74FD2DFB8EDFDB32E42E315C8A81E1DC584F438546B3F686FECAE047C56)
 
 * **问题七解决方案：**
 

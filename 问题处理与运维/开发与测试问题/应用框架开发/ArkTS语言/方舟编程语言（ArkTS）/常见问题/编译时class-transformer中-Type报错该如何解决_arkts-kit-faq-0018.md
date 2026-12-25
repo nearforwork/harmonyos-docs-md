@@ -4,7 +4,7 @@
 
 在ArkTS中使用class-transformer库的@Type注解时，与ArkTS的V2版本状态管理中@Type的注解冲突，导致编译器代码检查不通过。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jVSCWM52SVaZynSwRRQ14Q/zh-cn_image_0000002827768705.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=D49A0733542C883EFA54A770D2361AD7C86FA6CD8C59B2A785069F2BA5F5A888 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/jVSCWM52SVaZynSwRRQ14Q/zh-cn_image_0000002827768705.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=16056F960E07742EE2CAB9C4F719C39E1C1196763071A37C131DA8B5B5AA8D1F "单击放大")
 
 ## 定位过程
 

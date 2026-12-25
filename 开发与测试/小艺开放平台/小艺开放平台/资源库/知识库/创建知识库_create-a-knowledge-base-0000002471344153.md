@@ -4,7 +4,7 @@
 
 PS：若勾选【授权该知识库用于小艺知识问答，授权后该小艺对话可以使用该知识库】，该数据库上架审核周期为1-3个工作日。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/AO0_z-67Q0K1nNQTG5T6cQ/zh-cn_image_0000002795141115.gif?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=811B670CC951F54521BC63A696BFC0B706A44272C31ECEC1FBA739CE516CA63B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/AO0_z-67Q0K1nNQTG5T6cQ/zh-cn_image_0000002795141115.gif?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=89387669E0924C3A4D4221CBDDFA1A6E22A3DA0317496B5A70E9BCF396F7141F "点击放大")
 
 当前平台支持四种导入方式新建知识：
 

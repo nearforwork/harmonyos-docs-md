@@ -206,7 +206,7 @@ API 11：RenderNode的clipToFrame设为false不生效，超出节点大小范围
 
 API 12及以上版本：RenderNode的clipToFrame设为false时，超出节点大小范围的子节点内容不会被剪裁。为保证变更前后clipToFrame的默认行为一致，开发者在未显式设置clipToFrame属性的情况下，clipToFrame默认值变更为true。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ec0hbgseRsiHBBAE0GCI4Q/zh-cn_image_0000001971091670.png?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=F220F9CBFD46B530D937820094DBAA8E7D0E725BBC9395F6AC2236D17B9D6691)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ec0hbgseRsiHBBAE0GCI4Q/zh-cn_image_0000001971091670.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A93D2B593DD3033BA9CFC7BC91AC3D3F0A51634D5ECF246C03ABE30A3F6109)
 
 **起始API Level**
 
@@ -561,13 +561,13 @@ totalCount表示UI显示的数据个数。当0 < totalCount < arr.length时，�
 
 将arr.length设置为10，totalCount设置为5。显示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/90ckIj9cSf6Vacp8FZyIHw/zh-cn_image_0000002007771985.jpeg?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B20CC6720793E6DDFEF63D57953569091F28BBAB3466E78B0A99AC8EC5CDD7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/90ckIj9cSf6Vacp8FZyIHw/zh-cn_image_0000002007771985.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D359F8FD18302030B8051B05A779E3228638F9BFEFEDF56059B337F2ECCAF443)
 
 变更后：Repeat设置totalCount属性时，如果totalCount小于数据长度，显示的数据个数为totalCount值。
 
 将arr.length设置为10，totalCount设置为5。显示效果如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SfPK49hzQ5O5Wr-IDow7Yw/zh-cn_image_0000002007731453.jpeg?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C292CE17BBC2EFCCAF7D37F140977904A72DE6BF9DB4D87A84CF3C001B7131C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SfPK49hzQ5O5Wr-IDow7Yw/zh-cn_image_0000002007731453.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE841282BFFD2CAA99459C61F6A0BAA74AA84CB9B065D129F1B0F8E07E20B29B)
 
 **起始API Level**
 
@@ -640,7 +640,7 @@ Refresh组件通过promptText参数可传入文本字符串显示在刷新区域
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/DPTBUSnTR7aAOcxLBuXukA/zh-cn_image_0000001971251450.png?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD10DCA85F57BED5A2ABEB13B6A3380663B27994001AA3B66352973CD53A894D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NTaz1ybnSiOMoUBALlqecw/zh-cn_image_0000001971091674.png?HW-CC-KV=V1&HW-CC-Date=20261223T083639Z&HW-CC-Expire=31536000000&HW-CC-Sign=789188DD799AAC90955C0F907A398F7099E2CD3F15DB5B339B51E89787A65165)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/DPTBUSnTR7aAOcxLBuXukA/zh-cn_image_0000001971251450.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB5F1EDF517F390BA65CCD96AE2D4F0F3082AB06BBF09DC1DE65CFDF43383129)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/NTaz1ybnSiOMoUBALlqecw/zh-cn_image_0000001971091674.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=084EA61DC7128CCB50C934070583F2C93349E3A5366AA17F17378FB556C6DACD)|
 
 **起始API Level**
 

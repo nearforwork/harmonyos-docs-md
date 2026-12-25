@@ -2,7 +2,7 @@
 
 **Q：在设备中运行HAP时，提示"Hdc server port XXXX已被使用。请配置环境变量'OHOS_HDC_SERVER_PORT'并重启DevEco Studio。"**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SrnfQ54zQ3KZVhgGRl4mcg/zh-cn_image_0000002802394017.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6071A6CDC3E458C8676C82EF297D992141D561D2F29873A0933232F30DEEA5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SrnfQ54zQ3KZVhgGRl4mcg/zh-cn_image_0000002802394017.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BD25B9F7A70C3E60CA8499747359532049896C43CCA5C83E0F1689783B4C229)
 
 **A**：HDC的默认端口8710导致服务无法启动。解决方法如下：
 
@@ -10,8 +10,8 @@
 
 1. 运行CMD命令行工具，输入"netstat -ano | findstr *端口号* "，查询占用端口号的进程PID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hqF3yLHLTruvag9U4KH9-w/zh-cn_image_0000002802394019.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CBEDBD687382C33E773C05BD81F45B526D4F72A8FB3EF62121292696FAA8B57 "单击放大")
-2. 打开任务管理器，选择详细信息页，查看PID对应的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/v8ib_qB-ShOJew3eZbntWQ/zh-cn_image_0000002773154174.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=199DF90D72C4C09C78CAB68154F4E1DF8C8ABF45AB31DBB29BCCDE8EF68DFE9E "单击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/hqF3yLHLTruvag9U4KH9-w/zh-cn_image_0000002802394019.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6F9319CA517E7978879AE736836B13F9F8537C18D350912F83256297B692340 "单击放大")
+2. 打开任务管理器，选择详细信息页，查看PID对应的应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/v8ib_qB-ShOJew3eZbntWQ/zh-cn_image_0000002773154174.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=420F96B0421C60902FC23AB18A7A1C4A9C80D1E42078D929251BBA9E5B929881 "单击放大")
 
 3. 结束掉对应应用后，重启DevEco Studio。
 

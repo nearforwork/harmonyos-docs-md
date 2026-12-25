@@ -13,7 +13,7 @@
 
 ## 解决方案
 
-* 场景一：页面需要统一添加全局水印内容，请参考官方示例[页面上添加水印](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-add-watermark#section12388834480)。
+* 场景一：页面需要统一添加全局水印内容，请参考官方示例[页面上添加水印](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-add-watermark#页面上添加水印)。
 * 场景二：页面需要自定义各个页面的水印内容，可在场景一的方案中稍作改动，在目标页面自定义watermarkBuilder函数并将公共水印方法传入，根据需要传入不同参数可实现不同的显示内容，同时设置其触摸测试类型为None或Transparent，否则正常组件无法响应事件。 在需要添加水印页面的根节点上设置overlay属性，并配置watermarkBuilder可实现添加全局水印效果。设置一个按钮通过[@State装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)声明一个状态变量可动态控制水印的显示与隐藏。详情请参考如下代码：
 
   ```ts
@@ -154,7 +154,7 @@
 
   场景二效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/Uf0oR9YtQH26E5YtBloMZw/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F12D1A81A62421727E014EF13F03FE93ED836C78D8FA841A16D8AC7AB7BDEE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cWi-f5N4T8uVH_86qkhm-g/zh-cn_image_0000002712944509.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97A496C3F65CFCAAAE2804337F36F3AB8DCC732B5BAFE1EB662AE9058C6F5E7 "单击放大")
 * 场景三：页面使用了Navigation布局想实现添加全局水印，可使用透明背景的Canvas画布绘制文字水印，再使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件叠加在Navigation组件上即可。详情请参考如下代码：
 
   ```ts
@@ -333,7 +333,7 @@
 
   场景三效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/uM2zHLJ5S76knekX_9iXRg/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261218T030511Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FD6C6C168C597984F648999520023EA688524513DDE53DC4DC99F9B2CA6998 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/PFzi5XPaQruFHSNWtBc6dQ/zh-cn_image_0000002712945851.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41957128D437B47D2BAA11446829E32461E72E40F0C9F1888025FBE3479EDB1 "单击放大")
 
 ## 常见FAQ
 

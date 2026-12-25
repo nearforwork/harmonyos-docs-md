@@ -8,7 +8,7 @@
 
 可以看到气泡大小会跟随StyledString而变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/-8say-m3QjKpcU9Nm-HjKg/zh-cn_image_0000002628394678.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=22124E6DB254FA4944A706604B80AB3BC00E6BBB4CD9FB3EFAD28C956D8B18AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/-8say-m3QjKpcU9Nm-HjKg/zh-cn_image_0000002628394678.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=79DD8056E64503BB011E43D0CAEFC1039E89036DADAA9BEF482DD0D2F68E2E82 "点击放大")
 
 ## 背景知识
 

@@ -75,7 +75,7 @@
 5. 使用DevEco Studio Profiler的Snapshot模板进行多次对比分析，在Comparison视图对比只增不减的对象。
 6. 在Profiler Memory中开启ArkTS Snapshot + Local/Global Handle采样模式，抓取快照后筛选Distance=1、直接被LocalHandleRoot/GlobalHandleRoot持有的对象。
 7. nolog版本可订阅js_heap快照，参考[nolog版本订阅js_heap快照](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-resourceleak-events-arkts#nolog版本订阅js_heap快照)。
-8. 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-js-leak-watcher#section18970171812512)。
+8. 命令行可启用JsLeakWatcher进行泄漏检测，参考[JsLeakWatcher](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-js-leak-watcher)。
 
 ## 页面反复进出内存累积OOM
 

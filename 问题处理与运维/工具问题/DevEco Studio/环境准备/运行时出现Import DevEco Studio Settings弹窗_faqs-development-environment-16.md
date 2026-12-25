@@ -8,7 +8,7 @@
 
 场景二：本地清理DevEco Studio缓存后再次下载安装运行时，可能出现**Import DevEco Studio Settings**弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/D2Jb8UZQQdKpsj_S6q3SmQ/zh-cn_image_0000002654837727.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C757B58F0318E36C2421FC63F9552626849EB3B19A0E3B77A42E5E73A5333A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/D2Jb8UZQQdKpsj_S6q3SmQ/zh-cn_image_0000002654837727.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA624F9295E7552BEBC6AC0E520E14AD8B37904B348DD65AA328CFA049E75AC)
 
 **解决措施**
 
@@ -18,5 +18,5 @@
 > 说明
 >
 > * 点击**File** > **Manage IDE Settings** > **Export Settings**...将包含Ark插件等配置项导出，再次运行时可以将配置项直接导入。
-> * DevEco Studio版本不同，支持导出的配置项不同。可导出的配置项需以具体版本为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Jw3BSnMyTbWghhU5rgilig/zh-cn_image_0000002624478414.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=7625089DCE387E1142FEAEBF81072215F7DB0C43A1366EE1BDA640E2C91487E0)
+> * DevEco Studio版本不同，支持导出的配置项不同。可导出的配置项需以具体版本为准。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/Jw3BSnMyTbWghhU5rgilig/zh-cn_image_0000002624478414.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CAA95D15ACCCE80FD038E198AEFBEE0F04B7692C7FFCCE8848952EE79C0E9CA)
 

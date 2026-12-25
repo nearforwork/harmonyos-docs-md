@@ -14,7 +14,7 @@
 
 ## 左图单一功能卡
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/M5DaTKomTX2poDGxw9eAbw/zh-cn_image_0000002722961384.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=804CF27FC0AAB6FB055B045138F99137BEDEA15AEF9C645728045F27F9591D55 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/j-YPSRpKR-SL8cCYAI9Lew/zh-cn_image_0000002722961384.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D0BF097F9A0A6C7BE0EB50DA03B911D5597E3C51AA6664AE9F34F0A906CCB01 "单击放大")
 
 |字段|取值范围|
 |:---|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -32,7 +32,7 @@
 
 ## 沉浸式图文卡
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/YV9GTwfcQhmPUpiHcPq2Lw/zh-cn_image_0000002752561159.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EBC71A8E339B1CA92C94B244104CEBD8CDB2F721EE6CBAAFF130156A24CA449 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/fWxH235PQQSM-1yceSjL5A/zh-cn_image_0000002752561159.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F40B6BE92E1D4D9ED570C23A02EB88A492CB7D61A4B87329BEF21AF882C07F15 "单击放大")
 
 |字段|取值范围|
 |:---|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -44,7 +44,7 @@
 
 ## 图文多功能卡
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/cN-jWEWKRv68iid0PxY72A/zh-cn_image_0000002752481261.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=485DD25DA8711E363286BE29F80A3D00D84805448319AE9AA81E662979C8917E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/M1tTFeUQTNqLU6uVO_1uCA/zh-cn_image_0000002752481261.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9184C76EFFF450B7187D34727BA0649494E6CC3130BEE0CEA252ED225E90EDB6 "单击放大")
 
 |字段|取值范围|
 |:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

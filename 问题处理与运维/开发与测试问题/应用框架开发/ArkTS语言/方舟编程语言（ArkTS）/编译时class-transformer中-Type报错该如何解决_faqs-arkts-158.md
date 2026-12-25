@@ -4,7 +4,7 @@
 
 在ArkTS中使用class-transformer库的@Type注解时，与ArkTS的V2版本状态管理中@Type的注解冲突，导致编译器代码检查不通过。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xLSrg4jXRV-qGl9Vn0UgCg/zh-cn_image_0000002629058988.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5468CA3FE4289238960953C998F7EE811E3ED718F55A7559CCC0BD9EEF1A8A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xLSrg4jXRV-qGl9Vn0UgCg/zh-cn_image_0000002629058988.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFF0FC59164001BB62317543FAD16E09D05CCF9A79E58555E001FA4A1400317 "点击放大")
 
 ## 背景知识
 

@@ -13,7 +13,7 @@
 
 以构建har包为例，准备两个入口文件Index.ets和Index123.ets，目前oh-package.json5的入口文件为Index.ets。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kN87CwOvTVO74A7yvFh3Nw/zh-cn_image_0000002628409280.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F48E5DAD1EBF8A875DBAA1BC7C91EDF5E7C374E6E650AA17A4D229B79B549D5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/kN87CwOvTVO74A7yvFh3Nw/zh-cn_image_0000002628409280.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E302CE9CECC798DFAD91895ADEC47E222BC3B844AE17439FC3D1627EF2E1336 "点击放大")
 
 在har模块的hvigorfile.ts文件中添加如下内容：
 
@@ -71,5 +71,5 @@ export function customPluginFunction(): HvigorPlugin  {
 
 构建har包，可以看到入口文件已被替换成Index123.ets。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/IiK9tMPrSOOP4g3a8cEAfA/zh-cn_image_0000002658808551.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA9EB3863B11B8752D24D6FABC67DB9F9594420F179D91E6AA1D878B2F681E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/IiK9tMPrSOOP4g3a8cEAfA/zh-cn_image_0000002658808551.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E43326134D659DF2DB8D544CB2F5E93333603C1F6A9CF46E79F286E585B4080 "点击放大")
 

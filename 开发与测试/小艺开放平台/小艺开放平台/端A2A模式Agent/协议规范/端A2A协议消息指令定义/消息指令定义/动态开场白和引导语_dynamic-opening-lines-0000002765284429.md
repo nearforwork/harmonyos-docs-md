@@ -2,7 +2,7 @@
 
 在小艺开放平台配置过可以动态生成开场白和引导语的Agent，在小艺与Agent建立好连接后，会向Agent请求动态的开场白和引导语。Agent可以针对当前页面或者用户数据生成个性化的内容并返回。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UeXlu33MQs-Y_92PyE_tlA/zh-cn_image_0000002765444407.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=095D42BAFC680AB78EA89B4DBC721332D295921EEDB4147567A889C57968CD3B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UeXlu33MQs-Y_92PyE_tlA/zh-cn_image_0000002765444407.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E04AD102074A3920304F825AC30A187462EC7453F7D3B0B2E4FFB9B1BCFE551 "点击放大")
 
 小艺发起动态开场白和引导语请求（小艺发送至Agent）：
 

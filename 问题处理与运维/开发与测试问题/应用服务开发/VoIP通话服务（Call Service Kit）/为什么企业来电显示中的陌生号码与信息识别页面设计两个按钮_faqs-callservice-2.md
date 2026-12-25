@@ -4,7 +4,7 @@
 
 "陌生号码与信息识别"页面，有一个总开关和每个应用开关，共2个开关，用户只开了陌生号码和信息识别开关，需要引导用户开启对应应用的企业应用号码识别功能开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/F7G-aS7PTGei_apWGtIdTg/zh-cn_image_0000002658793623.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE52593EA666EFD9FE3E30DA4DA7CA602E367F8251BCBDCE30ECBF1F1EE377F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/F7G-aS7PTGei_apWGtIdTg/zh-cn_image_0000002658793623.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=122461BF6C30B0FDF15F3C06FDC89D7FD3655E3164C0D3F88A96F350F268A34A "点击放大")
 
 ## 背景知识
 

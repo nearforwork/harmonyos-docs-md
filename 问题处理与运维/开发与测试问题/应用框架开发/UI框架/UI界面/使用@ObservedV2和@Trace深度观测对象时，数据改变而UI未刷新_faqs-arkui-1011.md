@@ -186,7 +186,7 @@
 
    运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QgkYhaWpSluXA37_yPiJ4g/zh-cn_image_0000002628564680.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA35F5F8CF7395D1F0438EE78CF399BADD3AFB9F968DF8A42C95FF98E4ECF5D9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/QgkYhaWpSluXA37_yPiJ4g/zh-cn_image_0000002628564680.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CBF7FD874FD13C08B5F49D92CDB863C455F45C385F9C96EC4D295031971E70 "点击放大")
 2. **场景二** ：@ObservedV2装饰的对象中使用了三方包中的类，三方包中类的实例数据变化了，对应的UI未刷新。
 
    由于PhoneInfo类是一个三方包中的类，无法被@ObservedV2装饰，即便Person类中phoneInfo属性使用@Trace装饰，也不能进行深度观测。所以可以使用makeObserved接口将不可观察的数据变为可观察。
@@ -251,7 +251,7 @@
 
    运行效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Z7a_1nnoSK-il79fM7t2AA/zh-cn_image_0000002658923995.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAB2004095615438B0AC5BB965BE104A9890C1AFF2B8E649514AC5B5CF9DFCDD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/Z7a_1nnoSK-il79fM7t2AA/zh-cn_image_0000002658923995.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F12BA7C868BB73A3BFE512A0D3981B54305E9636E1BCB949E7A4DFE74C4F3F7 "点击放大")
 3. **场景三** ：@ObservedV2装饰的对象经过序列化和反序列化之后，失去观察能力。
 
    @ObservedV2装饰的对象序列化后会为@Trace装饰的属性添加__ob_前缀，将@ObservedV2装饰的对象通过JSON.stringify序列化后，再通过JSON.parse反序列化，将失去观察能力。涉及到@ObservedV2装饰对象的序列化与反序列化，解决方案可以参考官网指南中的[@ObservedV2装饰对象的序列化与反序列化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace#observedv2装饰对象的序列化与反序列化)。

@@ -132,7 +132,7 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cJRE_p_eR1erynN8n_8s4g/zh-cn_image_0000002628763134.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50BB69A489171CFFBD208FCB5FEF491A1C016C1CFF3E0C6BE39F1AA7A9A8BA2 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/cJRE_p_eR1erynN8n_8s4g/zh-cn_image_0000002628763134.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2E9A2A0CB7C8B7F94894254A83F0A3F946271C75DD1C809EA18191E3077F47 "点击放大")
 * **方案二** ：手动保存与恢复滚动状态。
 
   若必须销毁页面，可通过以下步骤实现状态持久化：
@@ -276,7 +276,7 @@
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dd4Y4YNOSgus6sAIH3tqsg/zh-cn_image_0000002658962449.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=542D418A70703A35CE060A895411D17710065E2C595BAD8F53C947738952B811 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/dd4Y4YNOSgus6sAIH3tqsg/zh-cn_image_0000002658962449.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACED33D490C838E06EBF798B0EFA9B469F6208D2EF2C32D9328B3A80213B4103 "点击放大")
 
 ## 常见FAQ
 

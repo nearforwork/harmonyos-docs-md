@@ -8,7 +8,7 @@
 2. har ArkTS侧A.ets页面中接口调用har Native侧的方法。
 3. har Native侧方法通过napi_load_module_with_info来加载har ArkTS侧B.ets导出的自定义接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/m9wOs0K2TGWtRadehSPNyQ/zh-cn_image_0000002659258289.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=09930C3579E0F3106EF6016FEBF54E7C117AAE6B3AA49FA91BE6B88C5530807A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/m9wOs0K2TGWtRadehSPNyQ/zh-cn_image_0000002659258289.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=98974FDA2B00686555E4BD4C6EA0CBA64D777314176EFBA35323180862A16CE8 "点击放大")
 
 har的ArkTS侧将函数包裹在命名空间中导出，其Native侧用napi_get_named_property加载函数，加载失败。
 

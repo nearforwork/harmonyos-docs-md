@@ -72,9 +72,9 @@ struct CookieGive {
 
 其中关键步骤是：
 
-1. 首先点击configCookieSync1后再通过fetchCookieSync获取Cookie，日志如下则说明Cookie设置成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jF0yTzyfQhetZdJeMIRhPw/zh-cn_image_0000002659138443.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC1FF9228E2C99C554071614363CFEDBB239AD86CC8764D4A152760104759086 "点击放大")
+1. 首先点击configCookieSync1后再通过fetchCookieSync获取Cookie，日志如下则说明Cookie设置成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/jF0yTzyfQhetZdJeMIRhPw/zh-cn_image_0000002659138443.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4D8BC2F20E222273CC6C72F4355B1739371A9F7A7CF255F17E7E95FAD62C37 "点击放大")
 
-2. 然后点击configCookieSync2后再通过fetchCookieSync获取Cookie，日志如下则说明Cookie清除成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/-6PInVITTS-Yered_HWGsQ/zh-cn_image_0000002629059100.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=2610D700CC566C77F5F95A2F68243D9383129D788126172C20D23A95F9B255DC "点击放大")
+2. 然后点击configCookieSync2后再通过fetchCookieSync获取Cookie，日志如下则说明Cookie清除成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/-6PInVITTS-Yered_HWGsQ/zh-cn_image_0000002629059100.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E4348D4AFB245863CE32FC1F87CDA81AF59B7549AFC31C6E5543848AA2E784 "点击放大")
 
 ## 常见FAQ
 

@@ -66,7 +66,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
      效果预览：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4F566CF0BADE6CAD120DE0BF6C1675C4F6B0EAA444D5784FEE37AAE1FC93A9 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wQS6GzAgTgqed9bNJMNzpQ/zh-cn_image_0000002658804045.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E02B57A1F36FC60DA4D3BBA8DB80BF0D92FCE90EAB48BDA218EE9C3DDE7183 "点击放大")
 
 
 * **场景三** ：绘制渐变色字体。
@@ -116,7 +116,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E9DC1DB217C18500AA7422D1383993447F57E58A761117863EFF8152FFD3C54 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ULMhrQ2PSsWQiXVgcgZ8Qw/zh-cn_image_0000002628404776.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57E4C918ECB8E3387443071BCBBAF9BB18650FA80062063EFFDCC752DA3321D "点击放大")
 
 
 * **场景四** ：设置字体阴影。
@@ -153,7 +153,7 @@ Canvas提供了绘制文字的API，开发者在使用fillText绘制文字时会
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3B2A8AA2EDB6EF964E542F06CA9EB1CFDCDBCB50705732808AC855E2FF1F10 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/YCsO47nvQGS3ejQtgbF0wA/zh-cn_image_0000002628564682.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=79ADBAAF8E6221D10C3E5D10DF47BFE2883EC0771CAD3A2D8E5D06CEAB75689C "点击放大")
 
 ## 总结
 

@@ -21,7 +21,7 @@
 
 如上，在native层调用ArkTS API查询当前麦克风的权限状态时，会出现崩溃。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/4P0RTWYNTT2hJns9nzW3hA/zh-cn_image_0000002628388614.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E765590819B9566D4F5097199F7C6CDDE13ACF8CC4D8D4D38EE80CAF98A2C3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/4P0RTWYNTT2hJns9nzW3hA/zh-cn_image_0000002628388614.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFB09D02D3B47DDF7156DE1CA051A1ADF7E4C3D43C3349001FE22BA04137A48F "点击放大")
 
 ## 背景知识
 
@@ -31,7 +31,7 @@ napi_value是一个C的结构体指针，表示一个JavaScript对象的引用�
 
 根据崩溃日志定位分析NULL pointer dereference原因。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/NdLplnSJRaWTMpzVWdL9vA/zh-cn_image_0000002628548514.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F7FBCC238D0D758368F11782D968ED4BE66FF4C5378A3561C324D17D3DCEDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/NdLplnSJRaWTMpzVWdL9vA/zh-cn_image_0000002628548514.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=D65CF9AA9DC28B25A6983A8A84C3FC34ABCAABBF6FAC44195F0237957827B01A "点击放大")
 
 对案例Demo进行debug分析可见abilityAccessCtrlModule获取出来是一个napi_undefined类型，而status = napi_get_named_property(env,abilityAccessCtrlModule,"createAtManager", &createAtManagerMethod)，期望abilityAccessCtrlModule是一个napi_value的object类型。
 

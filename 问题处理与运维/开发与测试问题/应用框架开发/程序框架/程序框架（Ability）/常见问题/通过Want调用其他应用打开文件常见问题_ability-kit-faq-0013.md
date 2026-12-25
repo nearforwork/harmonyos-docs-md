@@ -6,7 +6,7 @@
 
 效果示意如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7jXRsdjWTfaeuI953bJenA/zh-cn_image_0000002800962283.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0B5970C56D93AEC5108E9DE543DA2EBABF2FC063B0915FEA425AD80BC7D0C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/7jXRsdjWTfaeuI953bJenA/zh-cn_image_0000002800962283.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CC2601937E2207ABC1D53B1DC198BA70A63DC25DABF2472B2EBB1EE1748AF0 "点击放大")
 
 调用方
 

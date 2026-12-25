@@ -81,7 +81,7 @@
 
 ### 修改建议
 
-申请句柄后必须进行释放，特别是在异常分支提前return的场景中，示例可见[优化建议1：函数各个异常分支及时增加关闭句柄的操作](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-opt#section0221141523718)。
+申请句柄后必须进行释放，特别是在异常分支提前return的场景中，示例可见[优化建议1：函数各个异常分支及时增加关闭句柄的操作](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-opt#优化建议函数各个异常分支及时增加关闭句柄的操作)。
 
 ## 场景二
 
@@ -153,5 +153,5 @@
 
 ### 修改建议
 
-通过[setMemoryNameSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#setmemorynamesync13)或者[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)自定义PixelMap内存标识符，快速定位泄漏的图片资源，减少加载图片资源的数量，及时释放图片共享内存。详情参考[ashmem泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section2825227501)。
+通过[setMemoryNameSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap#setmemorynamesync13)或者[OH_PixelmapNative_SetMemoryName()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-pixelmap-native-h#oh_pixelmapnative_setmemoryname)自定义PixelMap内存标识符，快速定位泄漏的图片资源，减少加载图片资源的数量，及时释放图片共享内存。详情参考[ashmem泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#ashmem泄漏)。
 

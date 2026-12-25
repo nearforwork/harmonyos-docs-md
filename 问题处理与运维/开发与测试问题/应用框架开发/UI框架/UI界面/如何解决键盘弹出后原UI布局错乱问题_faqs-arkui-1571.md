@@ -6,11 +6,11 @@
 
 左图为初始状态，右图为错乱的场景：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZsoMzaeiT7WhqDIEbF78uA/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F5DFBF256E4447208980B45CCE0AE0E7010E2167D75582B9FB9CE5DB32CBF3C "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/QnYNRgpLRMOS84HTjEdSYw/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF697B9AC8CAD480DE5F51C6CFF23896A06BF80DAA6D47A7F5BB1EBD1718763 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/k5wNadYGSEy3ZO4GGz5cTw/zh-cn_image_0000002658849129.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4421DC6DF23E7B49D1274043A5A0CDCB3EAA1057E3840FF6AE7A929AF66485B "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hXVqWxXGSC6pt2hIQ_MipQ/zh-cn_image_0000002628609864.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B44B234D5F9327BB4FF4617B8D643ABD016F7BE8A7C2B8F3A68A217AB5DDF53 "单击放大")
 
 ## 背景知识
 
-* [软键盘避让机制](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt#section08221814182316)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
+* [软键盘避让机制](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#软键盘避让机制)：默认情况下，系统针对输入框位置，执行安全避让策略，保证输入框不会被软键盘遮挡，包含多种避让模式。
 * [KeyboardAvoidMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-e#keyboardavoidmode11)：配置键盘弹出时页面的避让模式。
 * [layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)：组件在父组件剩余空间的布局权重。
 * [expandSafeArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area#expandsafearea)：控制组件扩展其安全区域。
@@ -23,7 +23,7 @@
 
   效果如下：顶部自定义组件未被顶出屏幕，底部TextArea和其他组件被键盘顶起，List组件高度被压缩。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4fgV8Y0zQOOjF5_UzG_4iw/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=70EB7774CE375BE6D9C815E6343B4AE6E5B7A66E83A7932E93C48B28384D7433 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/e3Kq5WWYQsaz0Qnv9u8bxA/zh-cn_image_0000002628769762.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=6365B1AE2E8A881510CCB62C437E7D06F2F2FCC22F31ED87563DC4136BB9C160 "单击放大")
 * 场景二：键盘弹出时控制组件是否避让。 当不需要被顶起的组件被键盘顶起时，可通过expandSafeArea使该组件不避让键盘。需要注意，在KeyboardAvoidMode.RESIZE模式下，expandSafeArea属性不生效。
 
   expandSafeArea意为扩大安全区域，type为SafeAreaType.KEYBOARD时，扩展TOP、BOTTOM区域，即该组件可以渲染到键盘的上下区域，此时该组件不避让键盘。
@@ -34,10 +34,10 @@
 
   右图中，List设置了键盘避让，此时最下方的TextInput组件输入时，该输入组件被键盘遮挡。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/WSIkk5OYT02uKzUuzMgyow/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE4AE4140E4B5578A7B84694B18EDF1E45BA396F787E402F0911398106EDB58 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/9h_v0gywRu-3NeCCjvg_yA/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA234A9FDE0E9F919880A36017D4F1FBD3194953967563DBFD996758102AF9D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/UhDQVMKdT3G-X31LKkkxqw/zh-cn_image_0000002658969079.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFD177652323163A103DB6D8C5F25FB3124B4610B79EC820F9A1993CAC9CB377 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/c2pR61ANTnWuscrk_06vWQ/zh-cn_image_0000002658849131.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=D869E5F584AB472803AC335EBC960EEC94FA649893141FB7A773AEC23DD75892 "单击放大")
 * 场景三：通过监听键盘高度或安全区域高度变化，自定义处理UI布局。 自定义处理UI布局时，注意容器组件的高度是否为固定高度，推荐使用layoutWeight属性自适应容器或组件高度。当页面释放时，注意关闭键盘事件监听。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/jrOmDXYjSUKocq7-mgPcsA/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B14C29F3A4FBD59EB6C1B9BF7970DDD721F008082E8ED1AB46B90E7B39F340 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/qnAWXteNQJK_z4f6w_8APg/zh-cn_image_0000002628609868.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=A99298780B46D1193878CF895827D5237DC026BD06D7BC1A7BCD7931CE12BF03 "单击放大")
 
 完整示例代码如下：
 

@@ -72,7 +72,7 @@ struct AdjustComponentSizeByAreaChange17 {
 
 显示效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/FHe4qKsZSp-hOqq7pEFVEw/zh-cn_image_0000002658972599.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6CC4A50B31DAEEACFCBDEF7AB0E284DD27973B54B0E7EE50002341C7899C8C0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/FHe4qKsZSp-hOqq7pEFVEw/zh-cn_image_0000002658972599.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC7EFC0CA6119AA7E66712932983C77C4D82CE5BB4DDA72F67508E1E7B1901AC "点击放大")
 
 ## 常见FAQ
 

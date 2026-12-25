@@ -54,3 +54,13 @@
 
 建议开发人员前往开发者中心查看完整的验签规则：[签名与验签规则](https://developer.huawei.com/consumer/cn/doc/HMSCore-References/api-signature-rule-0000001538533912#section395172634813)
 
+## 华为我的权益页面点击按钮"去使用"，提示文案"活动太火爆啦，请稍后重试"，应如何排查？
+
+此种情况一般为跳转链接漏配置或配置错误导致的。请检查券批次信息CouponDisplayInfo中的jumpUrl、nextJumpUrl、hmosNextJumpAction、hmosJumpAction这四个字段的值是不是有填写，jumpUrl和hmosJumpAction适用于配置鸿蒙4.X以及一下的版本中的跳转链接，nextJumpUrl和hmosNextJumpAction适用于鸿蒙5.0及以上版本中的跳转链接。在nextJumpUrl和hmosNextJumpAction都有值的情况下，优先使用hmosNextJumpAction中的配置。jumpUrl和hmosJumpAction都有值时，优先使用hmosJumpAction的配置。请确认是否有正确配置。
+
+## 商家券领取成功后，在华为侧用户权益中心可以查询到对应的券，但在商户侧的优惠券中心没有查询到？
+
+用户在华为负一屏等公域领到优惠券时，如果商家有配置回调地址，华为在第一时间会回调通知商家，商家可以根据回调消息，在商家应用内同步把这张券创建起来，便于显示 。如果商家没有收到回调消息，请首先检查券批次上的notifyUrl或商户级的notifyUrl是否有配置，并配置正确。
+
+当然，商家也可以不用回调消息。在用户打开元服务时，先获取用户的OpenID，并调用"查询用户优惠券列表"接口，查看用户在华为系统中是否有新发的优惠券。如果有，可以第一时间给用户在商家的系统中同步创建即可，特别留意这块逻辑需在元服务冷启和热启中都要处理。
+

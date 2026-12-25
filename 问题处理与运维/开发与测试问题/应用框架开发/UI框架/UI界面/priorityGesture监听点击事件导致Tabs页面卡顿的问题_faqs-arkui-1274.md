@@ -109,7 +109,7 @@ struct TabsExample {
 
 问题示例实现效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Y-atWCD8TbqxB6rrN-8FYQ/zh-cn_image_0000002658955335.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=82618D8642300546071F3E0A8990FD5494B55A3511FB1C27883DB1990DDE5DFD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Y-atWCD8TbqxB6rrN-8FYQ/zh-cn_image_0000002658955335.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEE222607BBC4F8192BCA2E982E27712E6F57FDFA5144604E4645106AADD2EB "点击放大")
 
 ## 背景知识
 
@@ -256,7 +256,7 @@ struct TabsExample {
 
 实现效果如下，当双击的页面不是当前Tab2页面时，不会触发Tab2页面双击事件，优先响应单击跳转事件，跳转到Tab1页面：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HaH_JV6fTeGNUIdntt_JMQ/zh-cn_image_0000002628596118.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A65C104CBE2536E5D58832694AA7EA63E95A40B268BA4AF3E30979C41705678 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/HaH_JV6fTeGNUIdntt_JMQ/zh-cn_image_0000002628596118.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF0321E2E3F8473E71E67631650F38D5D909299F93E070BC5EF3AB87AA2D012 "点击放大")
 
 ## 常见FAQ
 

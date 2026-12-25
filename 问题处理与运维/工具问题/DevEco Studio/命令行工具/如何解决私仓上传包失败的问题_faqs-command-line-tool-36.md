@@ -7,7 +7,7 @@ ohpm-repo私仓上传包报错，具体表现包括但不限于以下几种场�
 * 场景一：通过web管理端上传.tgz文件时提示"tgz文件中找不到.har或者.hsp文件"。
 * 场景二：上传的har包组织名是A，ohpm-repo私仓的组织名是B，无法上传。
 * 场景三：上传包时报错：ohpm ERROR: Publish failed, detail: HttpCode 400, The package "xxx" was once published, but has been unpublished, please change the package version and publish it again.
-* 场景四：上传包时报错：解析失败！请重新上传。报错页面如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bI4dRGtmRsC53gLJtE2MtQ/zh-cn_image_0000002628569634.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C883EAC16F2BDF8C86F30C18BE33A52E21A26CE9797FE107799CBFD83A9F4181)
+* 场景四：上传包时报错：解析失败！请重新上传。报错页面如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bI4dRGtmRsC53gLJtE2MtQ/zh-cn_image_0000002628569634.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF84CF1E63D3C5B926221993F1F36D8FD7CBBFC827801EF898CAB742DB40C14)
 
 ## 背景知识
 

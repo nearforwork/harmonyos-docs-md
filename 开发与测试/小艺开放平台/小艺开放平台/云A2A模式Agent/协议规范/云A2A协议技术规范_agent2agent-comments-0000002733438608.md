@@ -1,6 +1,6 @@
 # 云A2A协议技术规范
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/A_ZoogGYTdiVRWFuR-g5-g/zh-cn_image_0000002757677318.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB3A2F9781F256E11CB5B86A69FEE63777104C3FF1F0E70372440F77B1E1424 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/A_ZoogGYTdiVRWFuR-g5-g/zh-cn_image_0000002757677318.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1F64AE2B12E06E33FA48F22C44A6B766F52D90FB44056CB04E1E309C38A5FB "点击放大")
 
 **HarmonyOS** **Agent** **通信协议使能三方Agent处理任务请求时序图**
 
@@ -16,17 +16,17 @@
 
 5）要求三方Remote Agent基于用户sessionId缓存对话上下文。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/95Yh4J3ZQIWmoCJ1exC-tA/zh-cn_image_0000002762862789.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F880672D9B8EBE525BBBCD20664AC2A85A95A8B76E970ACFC0F7F70EDD738E4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/95Yh4J3ZQIWmoCJ1exC-tA/zh-cn_image_0000002762862789.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=266299D3A50F082FAF73F495B0CEEED56019F8CDB2B7466516E47DAD58F82A26 "点击放大")
 
 **HarmonyOS** **Agent** **通信协议使能三方Agent主动终止当前对话** **&** **主动清除当前对话上下文时序图**
 
 1）使用tasks/cancel RPC方法终止当前任务处理：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/t-jtQgyrQEOaD2WHgNqnDA/zh-cn_image_0000002733303298.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D39D7BD4A875B2A0A25C920A64C5C9DD6F1A086C321649AD4447D8D1F5BAEF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/t-jtQgyrQEOaD2WHgNqnDA/zh-cn_image_0000002733303298.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C7FFBB6352F5F9040B8EE6C9A6F891F95F1C36E48E45447DAAFDA16F6E716B "点击放大")
 
 2）使用clearContextRPC方法清除当前对话上下文：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hZJOX1VGTuGizOjFP-3ELg/zh-cn_image_0000002733463160.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D63DD54D70A2AECD1234F1639D97E5C3A283020673F03873EAED49B57DAC2D9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/hZJOX1VGTuGizOjFP-3ELg/zh-cn_image_0000002733463160.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=555ADD25CF90B6F180DF25B50A8030A1170AD3D527B1A6714D2D4E6BBDAEFD58 "点击放大")
 
 **HarmonyOS** **Agent** **通信协议使能应用Agent基于华为账号一键授权登录方案**
 
@@ -48,7 +48,7 @@
 
 开发者监听华为用户取消授权手机号和用户销户回调信息：[用户信息变更指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/subscribe-process-userinfo-change)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6l-rn0XjSK6aMZWgLuwsCw/zh-cn_image_0000002763022685.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A6ABC9E070EC2128BB4C0BB08DB111ED2E8A75DB19622559CD37C10E328BFC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/6l-rn0XjSK6aMZWgLuwsCw/zh-cn_image_0000002763022685.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D07EC142F1D6CF9D7F8D9EDECBB1921A19F35AD30C4AF9D1166873F467A702 "点击放大")
 
 **HarmonyOS** **Agent** **通信协议操作原语（** **primitive function** **），统一一个** **Endpoint** **，仅** **POST** **方法，采用** **Streamable** **HTTP+JSON RPC** **协议，服务器侧不用维护长链接，支持断线重连**。
 

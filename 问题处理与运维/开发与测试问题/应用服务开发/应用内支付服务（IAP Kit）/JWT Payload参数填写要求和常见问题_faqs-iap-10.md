@@ -16,7 +16,7 @@ JWT的生成和密钥中的私钥相关，因此需要先[下载密钥](https://
 
 1. [创建JWT header](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-jwt-description#创建jwt-header)需要填写三个必填参数alg、typ和kid，前两个参数分别为固定值ES256和JWT，需要关注的是kid参数的填写，该参数对应的是密钥ID，密钥ID的获取可在[创建密钥](https://developer.huawei.com/consumer/cn/doc/app/key-0000001959074877)时获取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/M2WpP7jBSqSvxJMjdyHLpA/zh-cn_image_0000002658913789.png?HW-CC-KV=V1&HW-CC-Date=20261224T062304Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF5266C74AB420BA5954C46B02148289E24A183A8EB34D9AE2F3FA8444956070 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/M2WpP7jBSqSvxJMjdyHLpA/zh-cn_image_0000002658913789.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1564D8C6366886D0CE312DC5430AF354F249F3A333E3BCF6BE838C7101F525 "点击放大")
 
    创建密钥时需注意密钥名称长度不超过50字符，且只允许字母、数字和下划线，否则会提示创建失败。
 2. [创建JWT Payload](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-jwt-description#创建jwt-payload)需注意iss（密钥颁发者ID）、exp（JWT到期时间）、aid（APPID）和digest参数的填写。

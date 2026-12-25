@@ -5,7 +5,7 @@
 **A：**实现方式如下：
 
 1. 半模态在竖屏时可以满足要求，但在横屏时不能从右边弹出，需要和自定义弹窗互相搭配使用。
-2. 使用媒体查询接口监听屏幕旋转。在竖屏时弹窗弹出的是半模态弹窗，横屏后弹出的是自定义弹窗。代码运行前需要将[module.json5的orientation字段](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development#section1188593118171)配置成auto_rotation，让屏幕随传感器旋转。完整示例参考如下：
+2. 使用媒体查询接口监听屏幕旋转。在竖屏时弹窗弹出的是半模态弹窗，横屏后弹出的是自定义弹窗。代码运行前需要将[module.json5的orientation字段](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development#配置modulejson5文件中的orientation字段)配置成auto_rotation，让屏幕随传感器旋转。完整示例参考如下：
 
    ```ts
    import { mediaquery } from '@kit.ArkUI';

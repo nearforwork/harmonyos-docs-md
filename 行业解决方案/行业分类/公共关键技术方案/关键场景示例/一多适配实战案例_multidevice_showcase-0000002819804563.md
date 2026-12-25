@@ -28,7 +28,7 @@
 
 ### 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/aM1iaNSORRmJPTHtNsBpzQ/zh-cn_image_0000002791298824.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=19283264C34B19B05D403B49BD06FD0071E3E73106D933A3842B1B412B091FCA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/aM1iaNSORRmJPTHtNsBpzQ/zh-cn_image_0000002791298824.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA5E3CDFFCB5455BBC46010E14F87C9BC8AEA6C43260DF2F706E7585889A2E9 "点击放大")
 
 各场景的完整效果截图与实现见对应章节。
 
@@ -48,7 +48,7 @@
 
 |外屏竖窗（SM，每屏1张）|内屏宽窗（LG，每屏3张）|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/LFRHE9RzTKasYLWDF6g_0Q/zh-cn_image_0000002820019787.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=74ABA47BFBA1BB70439295C4DBF6A3B92ED0775A0705220B8DBC49DAE73EA739 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4NWngfnjTnqvZm7pDCSLwA/zh-cn_image_0000002820019795.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7345DA149DE2BB046C6014C8BFEB3D22E1DAF06D9138B4E9E6007D7865DCB37A "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/LFRHE9RzTKasYLWDF6g_0Q/zh-cn_image_0000002820019787.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EDECF63468B8E1DD0595CE397DC851CDFC841AA2A70AFAF5643AEC8F26FCAB0 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4NWngfnjTnqvZm7pDCSLwA/zh-cn_image_0000002820019795.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=710B75BAB14CF548F1AD612F77F56ED09C1F7F792A6B93F1667A79FE76C0EF0F "点击放大")|
 
 **实现原理**
 
@@ -94,7 +94,7 @@ Swiper() {
 
 **效果预览**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/XTatdjuQR-SlOXVjRv7DMg/zh-cn_image_0000002791143726.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF8CE6CB8C191309A2CD92BEDE7C3A5A675CAE761C646296D876F0B085C4D64C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/XTatdjuQR-SlOXVjRv7DMg/zh-cn_image_0000002791143726.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B4D0922ACE696D9BD97EAF3CCF54BCB9D8FA1429B3AD94A90FDA53A56732CF "点击放大")
 
 **实现原理**
 
@@ -147,7 +147,7 @@ Swiper() {
 
 |外屏竖窗|内屏宽窗|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4lBt3GUuRECJEsm2I2xClw/zh-cn_image_0000002827085031.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BEE10C335D02D9CC982223E83ADE00D8C34256D96B1EE54D86B3BBA4D1488E3 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Yk9WpYw1SQ2_l9MII37P9w/zh-cn_image_0000002826925265.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A4164C15C5AB5DC195EDD52B0F645DD17399B04203487D218EAEE8E81E250A "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4lBt3GUuRECJEsm2I2xClw/zh-cn_image_0000002827085031.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DB578FC438826B0291E5545A7174BF2FCBF3EFF63770B22DBFC20245CA0050 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Yk9WpYw1SQ2_l9MII37P9w/zh-cn_image_0000002826925265.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9401B725DB1C97B521E3A98B94DED7F815A94193593058A50A02C1C8081FBC "点击放大")|
 
 **实现原理**
 
@@ -197,7 +197,7 @@ Image(this.entry ? this.entry.pm : this.item.image)
 
 |底部弹窗（外屏竖窗）|居中弹窗（内屏宽窗）|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Pe29Ts91RxOQIbVAW71jig/zh-cn_image_0000002819869857.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=7366356E3497126BE94D9AEB5CA058207765A91782BD0ADE02072EAA7DBD322F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KVoNYaSBTDC4wpK2ExNUig/zh-cn_image_0000002819869863.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=608AB346C6EF36379CA7CD68681FF13776303C09FE5E915E337B27DD21A3DB62 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Pe29Ts91RxOQIbVAW71jig/zh-cn_image_0000002819869857.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=2621648D6A618F1DB3EFB40DF8B587AEC0B027E4727E86D4F958E7616A446E49 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/KVoNYaSBTDC4wpK2ExNUig/zh-cn_image_0000002819869863.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=35D2C655C1DE605C88009F7FD327A53A5A663428C16098B6FB0D4704CBD20273 "点击放大")|
 
 ### 实现原理
 
@@ -301,7 +301,7 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible--
 
 |外屏竖窗（上下堆叠）|内屏横窗（左右分栏）|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eaSHZRruQFKh0br3gUQDgg/zh-cn_image_0000002791152042.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=91561E77B9377B368D4D9EFEFD81E9F643DD4778829FE5C7945C6BACA7AFE7C2 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RVsCuKpxRiinxvJJnuaB1w/zh-cn_image_0000002819872019.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE13E89CA1F17940D699ABD9125951C61977BC0664EF181999DFE509BDB39DA "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eaSHZRruQFKh0br3gUQDgg/zh-cn_image_0000002791152042.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=3499B11A83E8C9E5EEA84E18D20BF4E804C6B9F8420AE2D014C13B519858BF68 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/RVsCuKpxRiinxvJJnuaB1w/zh-cn_image_0000002819872019.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B73BCA3E9D86B44FD0D6D79D9F34DFA4830C42FE520FC0CDFB6A785C6A858259 "点击放大")|
 
 ### 实现原理
 
@@ -356,9 +356,9 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible--
 
 |说明|预览|
 |:----------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|内屏横窗：预览画面与真实世界方向一致|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-7U1izC9RxentONAIHDMtA/zh-cn_image_0000002820033891.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF5E386B13C5EA7260A92CAB45EB749263A28BE8F2B924E72508DF7F98E532C5 "点击放大")|
-|内屏竖窗（转屏后）：预览画面方向不变、预览组件几何不变|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/3A8DQj6XQ2yQVp6ZgZI5vQ/zh-cn_image_0000002791154024.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=0532C14A74840A3F3108D49C4036D6E14E34C5B191151325B6DA7049D6F5D289 "点击放大")|
-|悬停分栏（横窗口）：控制区与预览左右分栏，分栏方向随折痕矩形宽高比与窗口方向自适应|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Gzb56qvNSVajhFIspfxJHQ/zh-cn_image_0000002820034037.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E62BBCF5E7D2F1359CB15430E296721B5A4896A9D09CABBC957EB1BBE6D900 "点击放大")|
+|内屏横窗：预览画面与真实世界方向一致|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-7U1izC9RxentONAIHDMtA/zh-cn_image_0000002820033891.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D207106AD4E108F3CD447EA0F9E231CD70FAB7DDE86DEE6FD3894FEEE3888BA "点击放大")|
+|内屏竖窗（转屏后）：预览画面方向不变、预览组件几何不变|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/3A8DQj6XQ2yQVp6ZgZI5vQ/zh-cn_image_0000002791154024.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DC95C2F60D35D45B213C613D554245BAC3F6F421203ECCDA65357A2B909B53 "点击放大")|
+|悬停分栏（横窗口）：控制区与预览左右分栏，分栏方向随折痕矩形宽高比与窗口方向自适应|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Gzb56qvNSVajhFIspfxJHQ/zh-cn_image_0000002820034037.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E25B71531BCA4BE790C145064BC727E525EE80BEAD10297E62131B307ED0EE "点击放大")|
 
 ### 实现原理
 
@@ -367,7 +367,7 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible--
   窗口跟随系统自由旋转（不锁方向），预览内容通过"surface方向锁定 + 相机侧预览旋转角"实现预览窗口旋转锁定；固定正方形预览层让转屏时组件几何不变。预览组件尺寸固定为正方形（边长=窗口长边）：转屏时长边不变→预览组件几何不变，可见区由窗口裁剪；取景方形化但拍照输出不受影响。
 * **模块与调用链** （两步配合使用）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Mgyq8ri_RFSfVHFXQdTPHA/zh-cn_image_0000002791316336.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCD3AC3820ADC8D3E8C615D472B3309A7F59845C76C189C93476725AFC5AB6E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Mgyq8ri_RFSfVHFXQdTPHA/zh-cn_image_0000002791316336.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=095D5F83B7A3342C8071F8B97E7F6C355EE1ACF9BDFE2F24D318FE4DC9B2B62B "点击放大")
 
   isDisplayLocked=true与①的lock: true成对出现：告诉相机服务"应用已锁定surface方向，旋转角由你按设备姿态补偿"。只有①时预览内容方向错误；只有②时窗口重排会带动surface抖动。
 
@@ -376,7 +376,7 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible--
 
   监听display.on('foldStatusChange')，进入悬停态（FOLD_STATUS_HALF_FOLDED，Pura X等竖折机型）自动切换为分栏布局------预览固定在前置摄像头所在半屏、控制区放另一半，中间按官方UX标准留空避让折痕。三折叠的半折态不做悬停分栏：其半折是无稳定上下半屏结构的局部折叠（9种折叠状态组合之一），跟随系统相机行为按常规形态工作。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cKIJ6bbmSDmHH9JvYkaZgQ/zh-cn_image_0000002819876331.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F2DFFAF6F9A15BC7D557C96AD9CABD462E40DD6AF4EF93066697A103EF18A0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/cKIJ6bbmSDmHH9JvYkaZgQ/zh-cn_image_0000002819876331.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=71CA0AA093A48A383559E3187E29B9337C088A63BDB836D918BAE1FDC138524E "点击放大")
 
   分栏方向读getCurrentFoldCreaseRegion().creaseRects[0]的宽高比（宽≥高=横向折线=上下分）；折痕矩形是物理坐标系（不随窗口旋转），横窗口时方向取反。预览所在半区按纯cutout条带判定（cutoutLeftVp / cutoutRightVp / cutoutTopVp / cutoutBottomVp）------挖孔贴哪缘、预览在哪半（前置摄像头与挖孔同侧），无挖孔数据默认左/上半；不用合并系统条带的leftAvoidVp，横窗口状态栏会淹没挖孔信号。折痕避让参考官方[《折叠屏应用UX体验标准》4.1.4](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-guidelines-foldable-screen-0000001807866557)（上半屏避让16vp(3毫米)、下半屏避让40vp(7毫米)），实现按角色分配：预览半区自折痕避让16vp、控制半区避让40vp，预览居上半屏时与官方取值一致。
 
@@ -507,7 +507,7 @@ $$双向绑定让Sheet内下拉/遮罩等手势关闭时回写itemSheetVisible--
 
 |外屏窄窗|内屏宽窗|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/NQRvnja0RpyaO7El-xVSbw/zh-cn_image_0000002798697660.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AF7EA48C7B240A46C835DA72A18E544D932F90F341CDA497B9F69A10B04E5E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/pTMpdSGeSpOrf05BP5AMZg/zh-cn_image_0000002798697696.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A2C3D3EEC5486F223D89601FAC0259A1A1B190B0A4FDC463E4CDDE9CDF7A3C "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/NQRvnja0RpyaO7El-xVSbw/zh-cn_image_0000002798697660.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D58D3397A252CA5CD86AFB284699EA486120AC200046919AFA634FF6D67A1506 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/pTMpdSGeSpOrf05BP5AMZg/zh-cn_image_0000002798697696.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=1265FAFDA01D9A79BF2A7C7293F8AFD88F08698FCB9023A0B80BE64BD88DBA0B "点击放大")|
 
 **实现原理**
 
@@ -605,7 +605,7 @@ for (int i = KAWASE_LEVELS - 1; i >= 1; i--) {
 
 |外屏窄窗|内屏宽窗|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/EHWSLyGXR3edeRKzvoPOrA/zh-cn_image_0000002798701256.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBBA7F735E8A3C717D4988AEB0BC6C0D7C7B6075B415F00CC1E38E2BF455310A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/IsIdmpm5R9S-WKIrSq96BA/zh-cn_image_0000002827141177.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=97EFE33C3628232E92280E69EC5EA6D86B72438821EBE3E1098C4D7372E63165 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/EHWSLyGXR3edeRKzvoPOrA/zh-cn_image_0000002798701256.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C02D930936CA20B04143364A6994726601A573F09AD63EA0B73BA9BCAD76D41 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/IsIdmpm5R9S-WKIrSq96BA/zh-cn_image_0000002827141177.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC19760AAE952654FBDF8CF59FEA868FD7AA2571756DED5401CAEA648FE6E8D "点击放大")|
 
 **实现原理**
 
@@ -641,9 +641,9 @@ Image(GuideResources.stretchImage.image)
 
 |说明|  |
 |:----------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|外屏窄窗：4列×2行分页，末页不满一行时区域自动变矮不留白|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/rUng9_pJRZqaosv0U4smAw/zh-cn_image_0000002826983415.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=12E51257F8CB1970F28EF3E66BC18FBC56D502206E1B320BA6F2565B37113566 "点击放大")|
-|内屏竖窗：列数随断点增加，入口尺寸保持稳定|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yeafGsP4Sfm6Yn_KBijwCA/zh-cn_image_0000002798543512.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=877CA40238E7CDE8F4629AE2D945918110A1EB9D6E5724A4F299A32503998822 "点击放大")|
-|内屏宽窗：列数继续增加，12个入口合并为单页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1zcnGsK8R7uDyTAnarj-mA/zh-cn_image_0000002798703466.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93BAFD744C42E53F542C10C2761756842479E631DF567ADB01A91AB55AE1576 "点击放大")|
+|外屏窄窗：4列×2行分页，末页不满一行时区域自动变矮不留白|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/rUng9_pJRZqaosv0U4smAw/zh-cn_image_0000002826983415.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=448C8DA0794ECFD456B6BEB4738581984EE3B4C98EA681CE31F6EF52FE249BBE "点击放大")|
+|内屏竖窗：列数随断点增加，入口尺寸保持稳定|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/yeafGsP4Sfm6Yn_KBijwCA/zh-cn_image_0000002798543512.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=9369C708A284D1814A01DB427C37E4EA2C9498274E6EA53D6B02F8AD72D33BAF "点击放大")|
+|内屏宽窗：列数继续增加，12个入口合并为单页|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1zcnGsK8R7uDyTAnarj-mA/zh-cn_image_0000002798703466.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9187550928AAF346FFB0544088DFD6476CC5965816F65AF76048306FFF58848 "点击放大")|
 
 ### 实现原理
 
@@ -729,10 +729,10 @@ Image(GuideResources.stretchImage.image)
 
 |说明|  |
 |:-------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|底部页签·外屏窄窗：竖屏页签贴底，列表2列|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3LEXeLMhTzmNy2JEDVycHg/zh-cn_image_0000002827146747.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=E41BC10A21845FEA78E32BC16F31FC311B6026E7E9AAEB5A01A7A7046CD68BE1 "点击放大")|
-|悬浮胶囊·外屏窄窗：页签收窄为浮于内容之上的胶囊，列表全屏铺开|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7HR7tGGbRIG7o6CTTpVVrw/zh-cn_image_0000002826986817.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=947623DF8139346E427842857FB5FD0AAE5D9CE76B41EBADE5B1A03BE154EAC8 "点击放大")|
-|侧边页签栏·内屏宽窗：页签移至侧边，列表获得完整宽度、多列排布|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/dKq05tmuQXmNlTo9Ko7jXQ/zh-cn_image_0000002826986823.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E2E6F15B4C5F7084B9E58143EADC1619C2D836E9EB3EADBD33C15D72BE3B924 "点击放大")|
-|悬浮胶囊·内屏宽窗：沉浸光感材质+自动反色，列表内容从玻璃下穿过|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9S721YJQQjqHrGIw4JZmig/zh-cn_image_0000002798546914.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8684CB861973773E213E54934E53131B22F5D322EBA6E068776CE5D9278ABE1 "点击放大")|
+|底部页签·外屏窄窗：竖屏页签贴底，列表2列|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/3LEXeLMhTzmNy2JEDVycHg/zh-cn_image_0000002827146747.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0FA63A5A2FE8ADC0FCC56991721132485C2327A62708BBED2C010C482B98D3 "点击放大")|
+|悬浮胶囊·外屏窄窗：页签收窄为浮于内容之上的胶囊，列表全屏铺开|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/7HR7tGGbRIG7o6CTTpVVrw/zh-cn_image_0000002826986817.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C2127684B8284F16A616C4D24C9821DDC2DCF8E7C38F04E02ED1157D7EA79B "点击放大")|
+|侧边页签栏·内屏宽窗：页签移至侧边，列表获得完整宽度、多列排布|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/dKq05tmuQXmNlTo9Ko7jXQ/zh-cn_image_0000002826986823.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA730A5CA9054C742B670F2F0D0EDB3393329A29B83EF44E5B104836075FE664 "点击放大")|
+|悬浮胶囊·内屏宽窗：沉浸光感材质+自动反色，列表内容从玻璃下穿过|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/9S721YJQQjqHrGIw4JZmig/zh-cn_image_0000002798546914.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC08F7877786CE9396F14CA3584F4DB1FCF132E4310C9D84405556FF076EBBE0 "点击放大")|
 
 ### 实现原理
 

@@ -12,7 +12,7 @@
 
 可以通过使用UIContext中的[getOverlayManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getoverlaymanager12)方法获取当前UI上下文关联的[OverlayManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-overlaymanager)对象，再通过该对象调用对应方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ymlS6NjMSGGHNnNJ14d9tg/zh-cn_image_0000002658964567.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=F489A0B6BF79BE0470D0E3F4A0185190BDD72CEAF300C50CFEF637D566637FDA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/ymlS6NjMSGGHNnNJ14d9tg/zh-cn_image_0000002658964567.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD24A7B635C268D753998608C4A5E595CE07E759A36E8874B7FAF63662EE081 "点击放大")
 
 ## 解决方案
 

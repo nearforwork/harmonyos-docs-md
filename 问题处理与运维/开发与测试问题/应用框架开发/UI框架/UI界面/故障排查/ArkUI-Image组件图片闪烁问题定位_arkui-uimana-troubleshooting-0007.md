@@ -6,11 +6,11 @@
 
 用户旋转设备时，当前页面指针转动闪烁，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/jFqFxFSiQBqw8pb6qfyWFg/zh-cn_image_0000002795317937.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F51142EAE3FBAF3856B1DA9EB1D57A407960696CC5FE01D982CC05B18E3E526 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/jFqFxFSiQBqw8pb6qfyWFg/zh-cn_image_0000002795317937.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED49364BBCE6796630B683B823384B5E52E40A0D523E36B39D6E0AD9B70898E "点击放大")
 
 ### 定位过程
 
-1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/GIGsGoL6QoaT0srFQitQvw/zh-cn_image_0000002766079180.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE427AE50614504C460B45C5E6F0749AD362CD670A2FF5E3E83FEF738D0A28E6 "点击放大")
+1. 使用DevEco Testing查看问题组件，该组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/GIGsGoL6QoaT0srFQitQvw/zh-cn_image_0000002766079180.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C957DFD412080DF36398896E4721EE3C492C069442FA522373A98AC26DD992 "点击放大")
 
 2. 查看该Image组件的设置，该组件未使用animation属性对图片旋转设置动画效果，导致旋转设备时图片闪烁。
 
@@ -185,7 +185,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/XeDMIQZkRx2GqZlJZC-wpw/zh-cn_image_0000002766079538.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E73CD167920D84B657C6E41B5818D48239DFA3E5EAE2B0D2A3D069EB89187AB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/XeDMIQZkRx2GqZlJZC-wpw/zh-cn_image_0000002766079538.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6B6E6F9F91E17D9D960CBB0602DE18E1F0345500D34A00F109C03B7A374F89 "点击放大")
 
 ## 页面上下滑动时，页面上的图片会闪跳
 

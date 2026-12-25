@@ -439,7 +439,7 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/5lxwW9wgRSKQjFgjfFl_Jg/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7B73A05BA9EBF8417DD0433593C5870BBF9974B1E3AFAB0622052BF5D8C0336 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8ZO1FEbmS7OEF2-YfoVY7g/zh-cn_image_0000002796377070.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=825F8E3BA301F46356A2BD9AD5B99DADB9226DAEF4F2A2DE496AE0D4BC6F44B7 "单击放大")
 
 ### 定位过程
 
@@ -525,9 +525,9 @@ struct Index {
 
 4. 对页面其他元素或组件，采用相应的自适应布局或响应式布局进行相应的改造。 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/N1wwyU1-TMCcM-Y6eDJZsg/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B3607A77A4297DDE726C72788743CA85D413D939CE397573996BAA94834242A "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/68mevmsfQtiQeB_EAqDMzA/zh-cn_image_0000002796378374.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB5C55C1A039D97DCA452247CBC51F56000D0D0FFBE0D19E78578D5CABC22E04 "单击放大")
 
 PC上进行全屏展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-CQOWY5eSh2f4Xmz3IPYhw/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BFED1B4E79B02A0ADB4DD9F7C1E829966A23D71C75F2F71FAD9E3CBB2700394 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/bMjKEuadSQe_12V02CL6IA/zh-cn_image_0000002825018323.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE29FE1B7D174DB425F92EF23D76E6C98E39C84B3E9F3F9AD068207D8A0637EB "单击放大")
 

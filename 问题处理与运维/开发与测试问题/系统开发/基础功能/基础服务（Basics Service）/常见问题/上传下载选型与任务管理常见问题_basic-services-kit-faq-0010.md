@@ -449,7 +449,7 @@ struct ObjectBuild {
 
 **Q：使用request.agent.show接口获取中断的任务信息，应用进程被杀死后重新进入还能获取到吗？还能断点续传吗？**
 
-**A** ：[request.agent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestagent10)创建的任务支持后台模式（mode: request.agent.Mode.BACKGROUND），任务由系统服务托管，而非应用进程本身。即使应用进程被杀死，任务信息仍然保存在系统侧，重新进入应用后可以通过任务ID查询恢复。建议使用pause()而非stop()暂停任务，因为stop()后任务会有被系统清理的风险。
+**A** ：[request.agent](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-request#requestagentmode10)创建的任务支持后台模式（mode: request.agent.Mode.BACKGROUND），任务由系统服务托管，而非应用进程本身。即使应用进程被杀死，任务信息仍然保存在系统侧，重新进入应用后可以通过任务ID查询恢复。建议使用pause()而非stop()暂停任务，因为stop()后任务会有被系统清理的风险。
 
 **Q：request.agent内部是否有并发处理？一次性传入100个任务，下载器会如何处理？**
 

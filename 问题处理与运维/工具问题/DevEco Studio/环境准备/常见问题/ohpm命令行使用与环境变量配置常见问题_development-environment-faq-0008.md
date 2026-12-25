@@ -10,7 +10,7 @@
 > ohpm 默认解压路径为：DevEco Studio 中默认安装位置：<DevEco Studio 安装目录>\tools\ohpm；命令行工具中默认安装位置：<Command Line Tools 安装目录>/command-line-tools/ohpm。
 
 1. 在Windows系统中，右键点击"此电脑"选择"属性"，进入"高级系统设置"，点击"环境变量"，在"系统变量"中找到"Path"，点击"编辑"，添加ohpm工具包解压后的bin目录。
-2. 添加变量后，重开命令行窗口，执行ohpm -v查看ohpm版本号，终端输出版本号信息（如1.0.0）即为成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/26O2lZgvTfC9briurgNE0Q/zh-cn_image_0000002802393747.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D1091F5AFED39F3ACD61FB9AAABDA20BBE2A912C324201417E5748D7119EA6)
+2. 添加变量后，重开命令行窗口，执行ohpm -v查看ohpm版本号，终端输出版本号信息（如1.0.0）即为成功。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/26O2lZgvTfC9briurgNE0Q/zh-cn_image_0000002802393747.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=061615EA2CC9E3E49B8F7C484B54DB66103F9F77B3A4934C015EE46306AC4479)
 
 **Q：在Linux/Mac系统中，安装ohpm后，不能在命令行中使用ohpm，如何解决？**
 
@@ -41,7 +41,7 @@
    ohpm -v
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/REK__WQCS2mvFjMHxxT_eA/zh-cn_image_0000002802353669.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AE1D7A0E6A28BCFF93BF653487997BCDF557C260CDF6F4500D8C171C495B930)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/REK__WQCS2mvFjMHxxT_eA/zh-cn_image_0000002802353669.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAF229807B5EAF165950F979E07412B7C47B40D9226AD438E61C0F37BA5CB9DD)
 
 **Q：oh-package.json5文件中dependencies、devDependencies和dynamicDependencies的区别是什么？**
 

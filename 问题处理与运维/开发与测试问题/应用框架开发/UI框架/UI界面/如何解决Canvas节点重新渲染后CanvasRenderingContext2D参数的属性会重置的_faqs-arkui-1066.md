@@ -6,7 +6,7 @@
 
 问题效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c-YETmZtRMqSKFDZpaxePQ/zh-cn_image_0000002658806483.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEAB6D2D9CDA2710539A5B2BDE684D4E0E99118378FAFE64375B1632D1A41C8B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/c-YETmZtRMqSKFDZpaxePQ/zh-cn_image_0000002658806483.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EBEC9BC70FDAF707CD98C97D73DF5EEB05921F7DAC301BBB45F7B00F8392251 "点击放大")
 
 点击变更时，蓝色的大"测试"闪烁成黑色的小"测试"。疑似CanvasRenderingContext2D发生重置。
 
@@ -71,7 +71,7 @@ struct Index {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/8GesOC_3RaCFYia9w1QVag/zh-cn_image_0000002628567126.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FF2F3EE5A9B25812B112535F040E794F3D4B3CB3B835430A05A7683F6F41781 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/8GesOC_3RaCFYia9w1QVag/zh-cn_image_0000002628567126.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2AB7D5DCE34C8DA368B4F5681F8713538A42DD3F0B1B72C082C713A5FC5B66 "点击放大")
 
 ## 背景知识
 

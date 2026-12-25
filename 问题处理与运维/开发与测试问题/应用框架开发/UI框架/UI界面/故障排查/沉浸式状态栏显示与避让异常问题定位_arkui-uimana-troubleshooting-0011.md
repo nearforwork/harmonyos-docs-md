@@ -6,7 +6,7 @@
 
 平板从自由多窗模式退出后，应用页面内容与状态栏有重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/KnSwrHyuR7yfQpWG18isOg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=EACBEBAAC79994C7B88F0CC1E0DC480CB197C5646AB426E020977BCB8D0912FE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SX_VW5aiSvqcMD58kMbVbg/zh-cn_image_0000002798798440.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D121872B2B941CE3C1F158EB40B97FC4FF72FB1E5D4E85EFC2EDC444778FFED "单击放大")
 
 ### 定位过程
 
@@ -174,7 +174,7 @@ struct TabsExample {
 
 如下图所示（左边是正常模式，右边是深色模式）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HEqtnJ0aTcybbg7_Cq8n8g/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=473C117CF7F61FEEA403FF9FA6C2F5234EF3825BEA6A93A0F71098C075D327BA "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/ysCug4QeQoeRjx7DIftvZg/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E80E2FF07D42E407207133F3661C5D0303798D1A7988F5F008703E81A6C92F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sDSLJ4HoS9e4NU-8BPqvPQ/zh-cn_image_0000002827358421.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED25E6C4F62AE0B6F04A579B9F3EC9F7829FA9DA8C791CE3EC7F1EDEA089093 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GvEN7xEyRuCTFKufXpInIA/zh-cn_image_0000002798638514.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25DBD6F1B91501DE9EF0534BEF9CD745AD4456914793DE169F0B263A6143CEE "单击放大")
 
 沉浸式布局下，若通过setWindowSystemBarProperties接口将状态栏图标颜色（statusBarContentColor）统一设为白色，切换到深色模式时顶部背景变为浅色，白色图标将看不清。
 
@@ -216,7 +216,7 @@ struct TabsExample {
 应用需要屏蔽深色模式，或者适配深色模式。
 
 * 屏蔽深色模式：在应用启动时或者在页面内，固定应用窗口为浅色模式。以启动时为例，在onCreate生命周期回调适配：参考[应用主动设置深浅色模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-dark-light-color-adaptation#应用主动设置深浅色模式)。
-* 适配深色模式，在深色模式下，替换背景图为深色背景，或者设置状态栏为其他对比明显的颜色。参考[状态栏适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-adaptation#section1618831013284)。
+* 适配深色模式，在深色模式下，替换背景图为深色背景，或者设置状态栏为其他对比明显的颜色。参考[状态栏适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation#状态栏适配)。
 * 动态联动状态栏图标颜色：通过颜色资源定义深浅色背景，监听系统深浅色模式切换，在模式切换时手动调用[setWindowSystemBarProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowsystembarproperties9)接口修改statusBarContentColor，使状态栏图标颜色随深浅色模式联动。参考[在深色模式切换下如何适配状态栏颜色](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faqs-arkui-359)的方案思路，将其中修改statusBarColor调整为修改statusBarContentColor。
 
 ## 平板设备上打开应用时，不显示状态栏

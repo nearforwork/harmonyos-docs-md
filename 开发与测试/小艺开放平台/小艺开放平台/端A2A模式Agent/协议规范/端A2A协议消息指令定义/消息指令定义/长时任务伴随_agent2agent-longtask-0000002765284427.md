@@ -6,7 +6,7 @@ Agent进行长时任务时，通过小艺创建任务UI（含对话胶囊、状�
 
 小艺发起query，Agent返回uiSession CREATE。小艺在UI准备完成后发送uiSession READY ，Agent直接进入TASK_STATE_WORKING开始执行任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/QB0R7mKiQ2Gz9Au051TW2g/zh-cn_image_0000002765444403.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D42CB968F0D390414BEB7B1AA22D1F64A3E3858AF0C777E989ECAADB66159EC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/QB0R7mKiQ2Gz9Au051TW2g/zh-cn_image_0000002765444403.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BED369CF6DF4194C149E0368F1889EC1D7DBDE9B40C8B1E4EF7895AF811EE3FB "点击放大")
 
 小艺发起文本query（小艺发送至Agent）：
 

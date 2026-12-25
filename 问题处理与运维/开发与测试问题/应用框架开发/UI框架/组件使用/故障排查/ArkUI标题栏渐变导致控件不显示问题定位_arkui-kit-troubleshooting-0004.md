@@ -4,11 +4,7 @@
 
 实现标题栏颜色渐变，导致标题栏内部的控件不展示。
 
-如下所示，页面上滑过程中，标题栏会逐渐透明，导致标题栏组件中头像图片和扫一扫图片也不显示。
-
-问题效果预览：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/x_92uGjBSh2Xod-JUTwv7g/zh-cn_image_0000002793380211.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8127B23A67DA9DDA98399899D643BEDAACCE4C5B3DCD07005BA730FD47798F3 "点击放大")
+即页面上滑过程中，标题栏会逐渐透明，导致标题栏组件中头像图片和扫一扫图片也不显示。
 
 问题代码示例参考如下：
 
@@ -44,7 +40,7 @@ struct tabTopScrolls {
       .position({ x: 0, y: 0 })
       .zIndex(99);
 
-  // tab内容
+   // tab内容
       Tabs({ barPosition: BarPosition.End, controller: this.tabController }) {
         TabContent() {
           this.listControllerBuilder();
@@ -164,7 +160,7 @@ struct tabTopScroll {
       .position({ x: 0, y: 0 })
       .zIndex(99);
 
-     // tab内容
+      // tab内容
       Tabs({ barPosition: BarPosition.End, controller: this.tabController }) {
         TabContent() {
           this.listControllerBuilder();
@@ -233,8 +229,4 @@ struct tabTopScroll {
   }
 }
 ```
-
-解决后效果如图：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qibzkmbcRZmhu6RWRqLDHQ/zh-cn_image_0000002764141826.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D8BB96FBE71830A31DEC3D76C6BC075B4BB91923CB73C7421535A6501AAD71 "点击放大")
 

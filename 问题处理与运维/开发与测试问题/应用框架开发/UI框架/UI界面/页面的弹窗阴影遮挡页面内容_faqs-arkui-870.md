@@ -4,7 +4,7 @@
 
 页面使用弹窗进行提示时，弹窗阴影过重，遮挡页面内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0C5DB97BEDB953021445C4D25D99C3960A68B6492F7433458CAA7A2CC27576 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/waQluHU7TuyGlZZmVTptJw/zh-cn_image_0000002628558814.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E04E2EBE288CD6A3C43E08979E5C90937B40F205A0F8F220A6E6B0AEF09A83 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=7598282E61F5AF3BE05B3B9AE29750EC86213280B187C308CBC40E035A825F04 "点击放大")
+1. 使用DevEco Testing查看问题页面，该弹窗组件为Popup组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/VbSBAxRZRluRU9ulZ7JJ9g/zh-cn_image_0000002658918133.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=782B943B5B130798C7A431A191606E8359F8C6E067B94E375070ADA75C6213BA "点击放大")
 
 2. 查看该Popup组件的设置，shadow参数设置不合理，阴影半径radius过大，且阴影颜色color为纯黑色。
 
@@ -120,5 +120,5 @@ struct PopupDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB823D94FACDB27ED88B224E99126155D1A7BA4DECF4D46B2A68B499D70E3ED4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/E_iVo4p1R2iSIlsqJ76KlA/zh-cn_image_0000002628398910.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=9735B9A7E0DA7758CCF6FFB08E7782047C654FE563232388AED266E27496C4EB "点击放大")
 

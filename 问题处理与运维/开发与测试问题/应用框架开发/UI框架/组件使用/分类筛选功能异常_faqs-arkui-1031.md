@@ -4,7 +4,7 @@
 
 点击打开筛选界面，有分类和主题两个部分，主题可以多选，若没有选择主题，则分类只能选择一个。但是选择主题后，多选分类，此时再将选择的主题全部取消，分类还是会保存多选状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/KNYat8TqS8qF3ZpXvMvQ-g/zh-cn_image_0000002658924029.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCCA16D35E62317C09C0254794D312DBD7F21B02E11BC21F1FBA5C08837E387 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/KNYat8TqS8qF3ZpXvMvQ-g/zh-cn_image_0000002658924029.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F62F0C5B296435640644E04709472356477CE4A8C1228735731C5659FC8F6D6 "点击放大")
 
 ## 背景知识
 

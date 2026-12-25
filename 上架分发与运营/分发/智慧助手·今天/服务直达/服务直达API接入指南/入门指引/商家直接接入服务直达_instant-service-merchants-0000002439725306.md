@@ -2,7 +2,7 @@
 
 如图为商家直接接入服务直达的流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/496Cp3nbQ3CJlKHVQDVtEw/zh-cn_image_0000002752561183.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=571A189E656CE1BEAC59AFF8DE1457F1B9BF2675FF868A73506A49A65913E908 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/RPX1g0X4S5ySmbY6-SAcDw/zh-cn_image_0000002752561183.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=56F336146B5A769507CD959B9E6127CC03D100FFCF6F209466C781288AE9DA33 "单击放大")
 
 **适用范围**
 

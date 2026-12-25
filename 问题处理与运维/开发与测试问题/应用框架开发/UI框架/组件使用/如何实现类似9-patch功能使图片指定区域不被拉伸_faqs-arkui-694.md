@@ -10,7 +10,7 @@
 
   |水平拉伸（灰色为可拉伸区域）|垂直拉伸（灰色为可拉伸区域）|
   |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8YL-rcxWQaOyuXChCDhTPg/zh-cn_image_0000002628394858.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=3830026243BFF71ABE526BB6A3044F408E0B4EC60AEB54FBFFAC622ADD540AFD "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zGXhy_y_Qd6P7dhfBVif1A/zh-cn_image_0000002658914077.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=7703709FB20FF2542746F00DAC595215AC570038E2EAB9F442C00AB47478A691 "点击放大")|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8YL-rcxWQaOyuXChCDhTPg/zh-cn_image_0000002628394858.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=27279DAB1B7287FBC51B94B524103BDCE578945D21DD6E3BCF1A40C731635D70 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zGXhy_y_Qd6P7dhfBVif1A/zh-cn_image_0000002658914077.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=B992398833A54DB0A90781039599A0FF4446B7CA29C41F8C893D9DD2A79EEE73 "点击放大")|
 
 * Image组件的[resizable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#resizable11)属性，可精准指定图片的可拉伸区域与固定区域，从而确保图片在不同尺寸的容器中都能保持良好的视觉效果。
   * [slice](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-implementing-image-resizable#使用slice拉伸图片)参数可以通过上、下、左、右四个偏移量定义四个角的区域为固定区域。
@@ -21,7 +21,7 @@
 
 * **方案一** 、对于样式简单的气泡图，通过配置ResizableOptions类型的slice参数，设置统一的上下左右拉伸距离，即可实现类似9-patch图的拉伸效果。拉伸示例图如下（灰色为可拉伸区域）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/38kbZYBeQei4JuPh8JAZog/zh-cn_image_0000002658794125.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B08D22FCBAE45EA625290526B1AED7AD2FC4977D4B3EAC115447A1A1CF7F91D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/38kbZYBeQei4JuPh8JAZog/zh-cn_image_0000002658794125.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0ACCEB0128FB7C720AD409BDFB712BAC37E95F1D8308C18551B7A1E23806944 "点击放大")
   1. 通过为slice参数指定上、下、左、右四个方向的像素偏移值，将一张图片划分为九宫格布局。
   2. 此时四个角的区域为固定区域，其余为可拉伸区域。
 
@@ -86,10 +86,10 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7Kxz8U8RQ2GY_Ggf2JKlqA/zh-cn_image_0000002628554754.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3D59196F2C6FDB2C77926BE8476F17201C349D4CE2C2578D9F82FB6197DF4B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/7Kxz8U8RQ2GY_Ggf2JKlqA/zh-cn_image_0000002628554754.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CC111B7ADB65419B54CAA4CF41EDEFCD7FB119837F3EB01DBBE7B7D76665ED0 "点击放大")
 * **方案二** 、针对结构复杂的气泡图，可以通过ResizableOptions类型的lattice参数，将图像划分为一个矩形网格来实现拉伸控制。拉伸示例图如下（灰色为可拉伸区域）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ifvnYbJRTZWAWSi4dbrvUw/zh-cn_image_0000002628394860.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=478C707C8A2F2500DC7AC6816C867CACDAF093B77137298784094814E7F098C0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/ifvnYbJRTZWAWSi4dbrvUw/zh-cn_image_0000002628394860.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE65CB35E1789155F8BC2104E17A82AE288B20C11D9825EEF7425D7356E4C2B5 "点击放大")
   1. 首先将原图划分为矩形网格，使无需发生形变的区域处于矩形网格的偶数行偶数列，并获取相应像素值。如上图所示，气泡图的水平方向包含左、中、右三个固定区域（图中黑色标注部分），因此水平上一共划分为五个区域。垂直方向上，则只有中间部分为可拉伸区域（图中灰色标注部分），因此垂直方向上共划分为三个区域。
   2. 创建DrawingLattice对象，并应用在Stack中作为背景图片的Image上。
 
@@ -159,5 +159,5 @@
 
   效果预览：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VAEGqCRUR3mz6yeTEMDorg/zh-cn_image_0000002658914079.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07CE4528E83CF05EDF3B4F54D0D9E16215CEF1CE2D579224090998C572F7C90 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/VAEGqCRUR3mz6yeTEMDorg/zh-cn_image_0000002658914079.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDC23D4C8BAFD3C7278206D89B9BF4000CBEF266B6C60F1A2310A99C11059DF6 "点击放大")
 

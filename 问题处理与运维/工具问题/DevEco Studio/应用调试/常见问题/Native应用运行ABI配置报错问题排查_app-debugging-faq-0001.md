@@ -49,7 +49,7 @@
      ls
      ```
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7MX439ICTh26TD6BLAv7yw/zh-cn_image_0000002764960212.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6D21FD409FA5BF550B3AFD8D2FB44D914ABBD6ADF645F0155A6E0FE12E77A4 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7MX439ICTh26TD6BLAv7yw/zh-cn_image_0000002764960212.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3D3A6F390895147A6B65E3E4A11BB87B13FB89A2027419CC12995977191132 "点击放大")
      * 存在lib64文件夹：则"abiFilters"参数中需要包含arm64-v8a类型。
 
      * 不存在lib64文件夹：则"abiFilters"参数中需要包含armeabi类型。

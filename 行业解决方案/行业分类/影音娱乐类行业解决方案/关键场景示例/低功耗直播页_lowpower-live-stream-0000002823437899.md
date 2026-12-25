@@ -15,7 +15,7 @@
 * **礼物/入场横幅**：通过ArkUI组件实时绘制，覆盖在公屏之上，不占用额外的硬件图层，也不引入任何三方动效库；
 * **公屏信息流**：通过List + LazyForEach + @ReusableV2实现消息懒加载与组件复用，数据源定长防膨胀。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/W8XgwTYeQ8W1bIw_QKNovg/zh-cn_image_0000002795199736.png?HW-CC-KV=V1&HW-CC-Date=20261201T084701Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EE5F4761851D2F4369BAD2DF7C2D06B00973EF4FD7D90F1C71ED449A7A66166 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/W8XgwTYeQ8W1bIw_QKNovg/zh-cn_image_0000002795199736.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=1383A3CEEBF8FCB93BFBE045E59DE3105145E7842C19C407816A78871DB0F1BB "点击放大")
 
 ### 实现原理
 
@@ -29,7 +29,7 @@ HWC基于专用硬件构建，主要用于多图层叠加送显。接受RS绘制
 
 **图形渲染流程**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kZgpCj00QTykEsy5zmN4dg/zh-cn_image_0000002823440319.png?HW-CC-KV=V1&HW-CC-Date=20261201T084701Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B7E9BDCC5548FF2268067CDDD0136DBB5D494F605B59EF86AAB85D322A20F83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kZgpCj00QTykEsy5zmN4dg/zh-cn_image_0000002823440319.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B7944F8658C0BA627E119ABD4DDB43D104443E85E1C2A2B2D1A9994AC24BF9 "点击放大")
 
 **图形渲染送显策略**：
 
@@ -146,9 +146,9 @@ avPlayer.url =
 
 3. **弹幕渲染流程** ：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/zVcWSXtTQsiQgXGD-UsdTQ/zh-cn_image_0000002823441249.png?HW-CC-KV=V1&HW-CC-Date=20261201T084701Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2549313F2B81F5A8C0B67475F5356D8FE5E8EE8C7D9FBB8DA471D14B4D1D90 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/zVcWSXtTQsiQgXGD-UsdTQ/zh-cn_image_0000002823441249.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D7DF8FC896CEA809811D475C0BF4CAE69A55388BE466801D9CB137AFAE519DE "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YdECaEguR3GcpFDK34pySQ/zh-cn_image_0000002823441251.png?HW-CC-KV=V1&HW-CC-Date=20261201T084701Z&HW-CC-Expire=31536000000&HW-CC-Sign=55BEF576CB66E8731B3C27900AB19D3A8332978FE6620FEC2E08A9D3AF3E6180 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YdECaEguR3GcpFDK34pySQ/zh-cn_image_0000002823441251.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=14EDD7D7C4CFA1007F5B86CBEA514671FA1F6E89626ADE785CD30BEC93E91CFB "点击放大")
 
    弹幕用独立的XComponent(SURFACE)（id: 'danmaku_band'，type: XComponentType.SURFACE，libraryname: 'entry'）承接，整层透明（backgroundColor(Color.Transparent) + EGL的EGL_ALPHA_SIZE=8+glClear(0,0,0,0)），不拦截触摸（hitTestBehavior(HitTestMode.None)），绘制内容只有文字本身。
    1. **Push（入队）** 。弹幕经NAPI进入C++引擎，队列满时淘汰最旧的弹幕：

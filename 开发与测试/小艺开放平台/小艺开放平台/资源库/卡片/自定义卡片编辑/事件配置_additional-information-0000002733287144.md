@@ -10,7 +10,7 @@
 
 执行动作：目前卡片支持11项事件配置：跳转、给小艺对话或Agent发消息、设置变量值、修改组件属性、切换页面、查询应用安装状态、调用插件、复制到剪切板、预览图片、删除列表数据、操作小艺。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ifmos9HbRQy74-K-IG2e5w/zh-cn_image_0000002733447146.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CC3AADF643D96AFE568327734826D26F5092C89EC49EDCF9517E00678E8C17 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ifmos9HbRQy74-K-IG2e5w/zh-cn_image_0000002733447146.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5F4C16DAD4EC472B244DE4BE139F512D921BC02476978136EB5A8350877AC3 "点击放大")
 
 执行条件配置：
 
@@ -20,9 +20,9 @@
 
 右操作数：可以为常量或变量
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e9kMbnOuRcKQRYf15NGylQ/zh-cn_image_0000002733287270.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3323A83F23843945FD73C3634382A5BA42696A813F244932844024C2C27B03A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/e9kMbnOuRcKQRYf15NGylQ/zh-cn_image_0000002733287270.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D65EE88255C1C41529BCA0DD000F4A1562DDB83C54AA92E8BBCE05A6F95CF6E0 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ql8UZGuCROijkR3His6TlA/zh-cn_image_0000002762846787.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=10725E1AEE8B62FF000F34E6FAF77114158AFFE29730B6CECC8B277FC09E3FF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Ql8UZGuCROijkR3His6TlA/zh-cn_image_0000002762846787.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=37EE0E10EAD3C13C926D819B8F091A6284A1F2C06AB2DAC555D820488AE8E434 "点击放大")
 
 * **[跳转](https://developer.huawei.com/consumer/cn/doc/service/multi-jump-0000002762846653)**   
 * **[给小艺对话或Agent发消息](https://developer.huawei.com/consumer/cn/doc/service/send-message-0000002763006541)**   

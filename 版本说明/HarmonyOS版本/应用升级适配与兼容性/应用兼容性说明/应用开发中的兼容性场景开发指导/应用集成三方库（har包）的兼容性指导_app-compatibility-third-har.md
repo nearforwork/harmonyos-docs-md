@@ -28,7 +28,7 @@
 
 （3）因为在应用集成三方库的时候，最终打包到应用中的targetSdkVersion字段值会填写为应用的值，则为了让三方库被应用集成后的行为一致，需要进行一些适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fxeQUofmTV60E8_zuTDZ_Q/zh-cn_image_0000002409845612.png?HW-CC-KV=V1&HW-CC-Date=20261224T024630Z&HW-CC-Expire=31536000000&HW-CC-Sign=68AFB18B151553F0D19DB2A8A766A6EFDE4A1DC675FF082CEA04647DB0E778B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fxeQUofmTV60E8_zuTDZ_Q/zh-cn_image_0000002409845612.png?HW-CC-KV=V1&HW-CC-Date=20261225T082431Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDBC2B4D03A2EB1B1D738BA0A1388F41B83F98CF8BA73CC741E70F62A26447AD "点击放大")
 
 ```screen
 import bundleManager from '@ohos.bundle.bundleManager';

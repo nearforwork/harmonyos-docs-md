@@ -4,9 +4,9 @@
 
 知识库是团队私有的知识合集，暂时不支持公开知识库。知识库节点可以基于用户输入查询指定的知识库，召回最匹配的信息，并将匹配结果以列表形式返回。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KMMyHivhSyatPf0r5ehHRQ/zh-cn_image_0000002733262432.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=F10F5F69FE4299E161249E994565FBE8CE5DE48E74CBDCE3E3C81E614822DB9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/KMMyHivhSyatPf0r5ehHRQ/zh-cn_image_0000002733262432.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E100224614D9A538F1D6A9D632591A8F406B3C11F35CE7FD2E3CC9F5746866A3 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zBih5XIpQnWO3fv-W5_T6A/zh-cn_image_0000002762821931.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CBF6C242A43285F2655DA52CC0640A84E8834516569794EEF9E77799CF4D448 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/zBih5XIpQnWO3fv-W5_T6A/zh-cn_image_0000002762821931.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDCBF266213E57AE7C0AC38FA8E1DD8E2E4A512BFF73D1FCAD3189B37F5C730 "点击放大")
 
 ## 输入与输出
 

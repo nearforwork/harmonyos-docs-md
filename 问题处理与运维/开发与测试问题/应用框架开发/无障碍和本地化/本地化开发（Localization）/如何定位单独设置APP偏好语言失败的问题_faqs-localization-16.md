@@ -55,7 +55,7 @@ struct Index {
 
 1. 在资源文件中添加中/英文的value值。 默认语言（base文件）以及中文语言（zh_CN文件）写的是中文，英文语言（en_US文件）写的是英文。因此在偏好语言为英文时，显示en_US文件的内容；偏好语言为中文时，显示zh_CN文件的内容；偏好语言为其他语言时，显示base文件的内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/sRY8jEdmTtqtPXosEmYBjQ/zh-cn_image_0000002628663108.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44198084108870C1D98FA4DB6018203C4C055D7C3652E281F13EEAC39215B66)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/sRY8jEdmTtqtPXosEmYBjQ/zh-cn_image_0000002628663108.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4351B113DE26E9D380DFE1BAEEEC688426422BB298E2C878FEF2CF75F24700)
    * base目录中的string.json如下：
 
      ```json

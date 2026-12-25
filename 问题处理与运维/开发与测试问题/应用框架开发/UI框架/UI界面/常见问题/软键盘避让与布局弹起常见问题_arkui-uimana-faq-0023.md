@@ -54,7 +54,7 @@
   ```
 
 
-* 场景四：若软键盘弹出导致弹窗过度上抬（如自定义弹窗被键盘顶起），可以参考[页面显示类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-navdestination#页面显示类型)中的弹窗类型，通过设置NavDestination的mode为NavDestinationMode.DIALOG弹窗类型，并且将软键盘避让模式设置为压缩模式，具体实现可参考[自定义弹窗被键盘顶起](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt#section381324419328)。
+* 场景四：若软键盘弹出导致弹窗过度上抬（如自定义弹窗被键盘顶起），可以参考[页面显示类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-navdestination#页面显示类型)中的弹窗类型，通过设置NavDestination的mode为NavDestinationMode.DIALOG弹窗类型，并且将软键盘避让模式设置为压缩模式，具体实现可参考[自定义弹窗被键盘顶起](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#软键盘弹出导致弹窗过度上抬)。
 * 场景五：若使用自定义软键盘，则设置KeyboardOptions属性的supportAvoidance字段为true，设置自定义键盘支持避让功能。
 * 场景六：若唤起软键盘时，系统会自动向上移动页面让输入组件位于键盘避让区的上方，但输入组件下方的组件会被遮挡，可以通过监听键盘高度变化，自行控制页面向上偏移的距离。
   * 关闭页面对键盘的自动避让，避免键盘避让区对计算页面偏移距离的影响。
@@ -139,9 +139,6 @@
     }
     ```
 
-    效果如下：
-
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/L8g0gYGiTSSAWD8LzvWmtw/zh-cn_image_0000002834317301.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=384FBFC414A95AECA7467D95F57D6C257D2A98A5D8A9C8636E8F126A8EBC9AC1 "单击放大")
   * 更多场景案例请参考官网：[软键盘布局适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt)。
 
 **Q：设置软键盘避让模式时报错，报错信息如下所示：**

@@ -75,7 +75,7 @@ struct Index {
 
 问题效果图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VrvkIVUpRWeGkxevNuCS6g/zh-cn_image_0000002633438810.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1733959B12512615345AB5A6D999EEFBE18F3DC91A839CC13277961245C066C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VrvkIVUpRWeGkxevNuCS6g/zh-cn_image_0000002633438810.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=085DB7C593733DA009CB8F1B3F1AB286FAD8DF23831EDECB47B867A797E79500 "点击放大")
 
 场景三：如何为HdsNavigation的标题栏与HdsTabs的底部悬浮页签设置沉浸式光感材质效果（如颜色反射）？
 
@@ -189,7 +189,7 @@ struct Index {
 
   效果图如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KoLq6pXQTqGknQOmurHdLQ/zh-cn_image_0000002633598796.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=87789BE886C3073AF6D0C59A615287135937A44382A6026C978BECB69E9BC278 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KoLq6pXQTqGknQOmurHdLQ/zh-cn_image_0000002633598796.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=C437E5E927746D5528460C147E91F2C3187FD2C46BB0E1D7699E68CEBBF0DBCF "点击放大")
 * **场景二：实现HdsNavigation嵌套HdsTabs滚动模糊效果正常显示。**
   1. 每个Tab单独创建独立的Scroller，互不共用，避免彼此干扰。
   2. bindToScrollable仅动态绑定当前Tab的Scroller。
@@ -304,7 +304,7 @@ struct Index {
 
   效果图如下所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/8DHYAdQ6ROuCmIXW2olHUg/zh-cn_image_0000002633438926.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8441C52666D0F853B868205AB7B04A2BED1791AE0F30E631A5BB69B880BEC4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/8DHYAdQ6ROuCmIXW2olHUg/zh-cn_image_0000002633438926.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=41882E3E5AE8CDB5396178163BF2A7F4548456E0A3A200613D2591D091777C43 "点击放大")
 * **场景三：为HdsNavigation的标题栏与HdsTabs的底部悬浮页签设置沉浸式材质效果。**
 
   1.在aboutToAppear生命周期中，调用hdsMaterial.getSystemMaterialTypes()获取当前设备支持的材质类型。若设备不支持hdsMaterial.MaterialType.IMMERSIVE沉浸式材质，则降级使用hdsMaterial.MaterialLevel.SMOOTH效果以优化性能。

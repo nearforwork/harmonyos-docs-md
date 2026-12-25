@@ -6,7 +6,7 @@ Slider在点击和长按某个位置时，如何让进度直接展示，不显�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/2VkR3MiKTMCxJFNktS3lWg/zh-cn_image_0000002658804037.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=A60A834C13D399D38676FB67E205FA86A07E4859C56E9D0DA8B71394C0726984 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/2VkR3MiKTMCxJFNktS3lWg/zh-cn_image_0000002658804037.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=583C689864A5044A4FC6A3E20A94FEF66D7068CD37B47918437E60405E0BF716 "点击放大")
 
 ## 背景知识
 

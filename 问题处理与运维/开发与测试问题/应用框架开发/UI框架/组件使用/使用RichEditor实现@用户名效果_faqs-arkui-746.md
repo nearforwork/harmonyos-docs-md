@@ -174,7 +174,7 @@ struct RichEditorSpanExample {
 
 运行结果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/C8dlep8bS9S8Wfv71V32qA/zh-cn_image_0000002719009371.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF0DC5A95CC7BDC1F62569C0AC1FD0B5101FFD49ACCA878F67C6D20D2830DB60 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/C8dlep8bS9S8Wfv71V32qA/zh-cn_image_0000002719009371.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2254F1EFA18A2C972377543B43A7151D00B96356CC10F9D76F86EEA4BDC22E0 "点击放大")
 
 ## 常见FAQ
 

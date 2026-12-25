@@ -118,7 +118,7 @@
 
 6. 实现效果，通过上述步骤成功在Entry模块拿到library的数据。如图所示：当点击'加法'时，调用library中定义的加法函数，计算结果为'15'。当点击'减法'时，调用library中定义的减法函数，计算结果为'5'。点击'英文'、'中文'时，分别调用library中定义的SharedLibraryConstants类中的'Hello'、'你好'。 实现效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/kFH29gyLTda0QK4YvpFy-Q/zh-cn_image_0000002658927281.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=607E3ED6B920FBCEA57F129C6398F80F8714116E45FF4F5F489CBC6ABC434D46 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/kFH29gyLTda0QK4YvpFy-Q/zh-cn_image_0000002658927281.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA6D21799CEB149D483446838EBED4815F8C5EB6AF35031E0B93A66CAFC0B1B "点击放大")
 
 ## 总结
 

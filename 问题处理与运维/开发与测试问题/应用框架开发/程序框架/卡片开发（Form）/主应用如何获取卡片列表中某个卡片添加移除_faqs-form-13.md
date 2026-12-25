@@ -23,24 +23,24 @@ onAddForm/onRemoveForm添加至桌面的生命周期触发流程如下：
 
 1. 长按应用图标->服务卡片->打开卡片列表，触发onAddForm（卡片列表中有几张卡片生命周期就会回调onAddForm几次） 例如：打开下面的卡片列表，卡片列表中有3张卡片，可以看到日志中onAddForm回调了3次。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UugrKyzwRNyhDD5_DUMdnw/zh-cn_image_0000002628631646.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5EEC71AC98F2ECBA28BAD206D8AB5800A623A808FB01E3657DDAC8A00D1A1D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UugrKyzwRNyhDD5_DUMdnw/zh-cn_image_0000002628631646.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11B47B36840E7138BF28A42AE01F85A835998401E75EEA4932DBBDA86FAAF96 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/bZeRImzBTFy6JZb3gL68hg/zh-cn_image_0000002658870921.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F2AB1EEC3265A0E935BB34E302C014972EC4B202E9991FDB4908058BF2AFBF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/bZeRImzBTFy6JZb3gL68hg/zh-cn_image_0000002658870921.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B33410AA32376D296BBA97CA04F1F9F8E8EBD400365CE7FF0356B96E1B00F7 "点击放大")
 2. 长按应用图标->服务卡片->打开卡片列表->服务卡片列表取消，触发onRemoveForm（卡片列表中有几张卡片生命周期就会回调触发onRemoveForm几次） 例如：点击x号取消了服务卡片列表，则会触发onRemoveForm回调3次。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/2JwkgociT3a8px9rUBNZEA/zh-cn_image_0000002628791552.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=520723DEE384249D6F6DA73E7D3165E0C18A3E5D118AF73DAA45AC3C375D0FAE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/2JwkgociT3a8px9rUBNZEA/zh-cn_image_0000002628791552.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAA7F2721DFCF0E2DA367F0E3627DA8A5A7E0697C1228714FB846C79D916125 "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_cIxOSHPRZmCriaabA6aHw/zh-cn_image_0000002658990861.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AED457C72627F34F8015249F5E7CBF3F26A47A6AEC297966DC2793A7D544EC8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_cIxOSHPRZmCriaabA6aHw/zh-cn_image_0000002658990861.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=827EC4421E48D45969189228CDFF1202329A9BFAFB9A260D484D4E9EA85D1FAD "点击放大")
 3. 长按应用图标->服务卡片->打开卡片列表->选择一张卡片添加到桌面（选中卡片将回调onUpdateForm，其余卡片回调onRemoveForm） 例如：添加一张卡片至桌面，则会onUpdateForm选中的卡片，onRemoveForm另外两张卡片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CKIUvgsJRMyyYC06b32moQ/zh-cn_image_0000002628631648.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A8A4F268CC181728A0BA0B724D323AFD52A85B21B8076459EC00637E7133EAD "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ddSy0vk_TWS-2N2nWILTEg/zh-cn_image_0000002658870923.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=C26D322C7965D905C71C66A12A898FEC0C5D08F6F834283A9753D60EC46E3CA2 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CKIUvgsJRMyyYC06b32moQ/zh-cn_image_0000002628631648.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A72424A9DF99706AB41E827ABFB9FC9010F71B8525CC28A52F57E005BEE40E7 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ddSy0vk_TWS-2N2nWILTEg/zh-cn_image_0000002658870923.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=795DA5F62A65B516A974977AA9E52D89632D9C319A1154017E35AEEF5F4746BE "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/672lcLP4Tfesij8KQ0f1Eg/zh-cn_image_0000002628791554.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0801A5B631B83FF4730519089DF7C1B97148DDB2BC41A056EA39549A509A9F "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/672lcLP4Tfesij8KQ0f1Eg/zh-cn_image_0000002628791554.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA4842D3E89FD2EB34503EAC0BB5DAEBDE525DEFD82FEA9DD848909A8180300E "点击放大")
 4. 桌面上移除某一张卡片（选中移除卡片将回调onRemoveForm） 例如：在桌面移除一张卡片，会onRemoveForm当前移除的卡片。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/CnGqDGYxQfmhKXsQSnvrhw/zh-cn_image_0000002658990863.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9B0601776EC4F98CBCA97071BC15EBDA3967199A00DA6CF747FD7EEFC19F0E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/CnGqDGYxQfmhKXsQSnvrhw/zh-cn_image_0000002658990863.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A32A0E67B0946661C412B940954F6C47F3785769F0014CA6EED44B73438961B "点击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/9cQJUf-STwWA_YZYiRHzrQ/zh-cn_image_0000002628631652.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=E18486D41286E498235C7F74CB018B7B3549E2E3D31AAF4815F0F3853BE73891 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/9cQJUf-STwWA_YZYiRHzrQ/zh-cn_image_0000002628631652.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76BF59C937B82B4DDAE4AB44B5572C00FC56B6C71853F91BEB25A99272EE0A2 "点击放大")
 
 综上，将卡片添加至桌面的流程中，生命周期回调onAddForm/onRemoveForm会执行多次，但是最终卡片新增还是移除是确定的。
 

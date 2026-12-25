@@ -63,16 +63,16 @@
 
 ### 定位过程
 
-1. 使用DevEco Profiler的Frame模板抓取横竖屏切换旋转过程的Trace。在Frame泳道应用包名子泳道搜索H:WindowSessionImpl::UpdateRectForRotation作为横竖屏切换的起点，可以明显看到在此后有标红Trace点，出现丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/907DHPMkS8qP_SOKq7dY5Q/zh-cn_image_0000002795449901.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=22123DEF344699D463DB73FCF860CFD87751F4C33A059C5ABE091D1C30E26A50 "点击放大")
+1. 使用DevEco Profiler的Frame模板抓取横竖屏切换旋转过程的Trace。在Frame泳道应用包名子泳道搜索H:WindowSessionImpl::UpdateRectForRotation作为横竖屏切换的起点，可以明显看到在此后有标红Trace点，出现丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/3mcKPiZfRK-RzeE6tJQe9g/zh-cn_image_0000002795449901.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A7937BFF4908CFBC6D0A44263CE112AF7D289698DC3A4DA7F0D9354738AEA4F "单击放大")
 
-2. 点击编号为133的Trace点，在下方的Details中点击Corresponding Slice左侧的箭头按钮，可跳转至应用包名主泳道应用包名主线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/v9d2beh7SPSlo1uMUc5NPA/zh-cn_image_0000002766051354.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D590ED59D131BAA410ED6A888738C4E6F65E42C6766C3AF36D9FDA4F210DFC5 "点击放大")
+2. 点击编号为133的Trace点，在下方的Details中点击Corresponding Slice左侧的箭头按钮，可跳转至应用包名主泳道应用包名主线。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/GbeiBE7XQn2auJq6ooJShg/zh-cn_image_0000002766051354.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6A149FA396E2C7358A97168D6B4E07B775C7A1E5569114776241229408C627 "单击放大")
 
-3. 跳转至应用包名主线程查看对应帧绘制的Trace信息，观察到泳道中存在大量Measure和Layout相关的Trace点，这是应用在测量组件宽高并进行布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/N9Ze1AyBS4eaJLihyzI3vw/zh-cn_image_0000002795449907.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=D24AFFFF5E807F5E52BC75BA487EF9D37E311429BB0567EECC9772579DD942F7 "点击放大")
+3. 跳转至应用包名主线程查看对应帧绘制的Trace信息，观察到泳道中存在大量Measure和Layout相关的Trace点，这是应用在测量组件宽高并进行布局。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EvKBcX3WRkClmXMxOPs3HA/zh-cn_image_0000002795449907.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDF395E8AD8E59B31D73989EED6A45F1F002319B8BE554CFF22760B12D0D010 "单击放大")
 
-4. 根据这一帧的起始时间和结束时间框选出分析范围，在下方Slice List中过滤出测量任务（H:Measure）和布局（H:Layout）任务。可以看到这一帧进行了254次测量、布局任务，单帧耗时达到23ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/QltB74EHT9WmGlJlsToYQA/zh-cn_image_0000002795449909.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E6DF6E7EF147FD72A756DBC851876475322B45C5D06E8CD2E2935047AAE7BA "点击放大")
+4. 根据这一帧的起始时间和结束时间框选出分析范围，在下方Slice List中过滤出测量任务（H:Measure）和布局（H:Layout）任务。可以看到这一帧进行了254次测量、布局任务，单帧耗时达到23ms。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Y084P8W1QFCHkd5q1USY9A/zh-cn_image_0000002795449909.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=23E02541AE77288351D526865E95D683D797E777AB71096E455F98D67528D1B2 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/NW8DNlq6RPOXX2OZYdz0wg/zh-cn_image_0000002765891426.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E544035EAFFDACD46E222E3725606321A7F9865B63CC39C50957B576FA42D9 "点击放大")
-5. 重复以上步骤查看后续帧的绘制情况，发现在长达640ms的旋转过程中单帧绘制耗时均在23ms左右，远超过屏幕刷新率120Hz所要求的8.33ms。综上所述是应用页面结构复杂导致在横竖屏切换时大量组件需要重新测量宽高并布局，造成单帧绘制超时，因而出现丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/7SiR2npTQ5OPouoHCOyi5w/zh-cn_image_0000002766051356.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC96419999984B7D2FF0616B8FE7FAF65FEC6D243C130925912FBCCCEFAA447C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/65iBkKavRn-eo5wWVj_HJA/zh-cn_image_0000002765891426.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=127363CFE8A38440F354F5DF09E13C461D334AB1384348989BEF5159694A6A93 "单击放大")
+5. 重复以上步骤查看后续帧的绘制情况，发现在长达640ms的旋转过程中单帧绘制耗时均在23ms左右，远超过屏幕刷新率120Hz所要求的8.33ms。综上所述是应用页面结构复杂导致在横竖屏切换时大量组件需要重新测量宽高并布局，造成单帧绘制超时，因而出现丢帧现象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/FuosewAqTNO1-NUgEPJSMA/zh-cn_image_0000002766051356.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=82A150FD2CCE8CFE6DA403A453FC9A5D21EEE55983FC0AAC54F2C03CAF58F2F6 "单击放大")
 
 ### 分析结论
 
@@ -113,8 +113,8 @@
 
 ### 修改建议
 
-1. 通过on('windowSizeChange')监听窗口尺寸变化实现动态布局调整，参考[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section175001836203617)。
-2. 旋转策略配置可参考[配置module.json5的orientation字段](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development#section1188593118171)。
+1. 通过on('windowSizeChange')监听窗口尺寸变化实现动态布局调整，参考[通过断点刷新UI](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#通过断点刷新ui)。
+2. 旋转策略配置可参考[配置module.json5的orientation字段](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development#配置modulejson5文件中的orientation字段)。
 3. 使用百分比布局替代固定尺寸。以Search组件和List组件结合为例，如果将List组件设置为固定高度，那么在横屏转为竖屏时会出现截断现象。若设置为百分比高度或者设置layoutWeight(1)占用剩余空间则可以避免被截断的现象。
 
    ```ts
@@ -240,7 +240,7 @@
 
 * 方案二：使用独立UIAbility实现页面级横竖屏隔离。 如果希望某个特定页面可以进行横竖屏转换，而完全不影响其他页面，建议将该页面放在独立的UIAbility中（与其他页面分开），在需要打开的时候通过启动该UIAbility实现相关功能。这样可以避免窗口旋转影响其他页面的布局。具体参考[启动UIAbility的指定页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-intra-device-interaction#启动uiability的指定页面)。
 
-* 方案三：使用Navigation页面级旋转特性。 Navigation中也提供了页面级的旋转特性，该功能仅支持ArkTS接口。通过Navigation的页面级旋转，可以实现单个页面的横竖屏切换而不影响其他页面。具体参考[横竖屏开发指导](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-landscape-and-portrait-development#section161651074615)。
+* 方案三：使用Navigation页面级旋转特性。 Navigation中也提供了页面级的旋转特性，该功能仅支持ArkTS接口。通过Navigation的页面级旋转，可以实现单个页面的横竖屏切换而不影响其他页面。具体参考[横竖屏开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-scenario/bpta-landscape-and-portrait-development)。
 
 ## 横竖屏切换布局留白溢出
 

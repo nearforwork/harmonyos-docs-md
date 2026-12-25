@@ -8,7 +8,7 @@ FormExtensionAbility中的metadata字段必须非空且不为数组。
 
 在module.json5文件中，当ExtensionAbility的type为form时，metadata字段可以是空对象或空数组。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/04l_4732RXyXNmWfK868UQ/zh-cn_image_0000002654837959.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=093C49F0B360FE5F2BE2F31D9C89E777E75CADFEBF26E6841004870073BC3F3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/04l_4732RXyXNmWfK868UQ/zh-cn_image_0000002654837959.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA4982B08DBB5629658038EBA9F780E1AC05798A9EBFDA42639B556154235271)
 
 **解决措施**
 

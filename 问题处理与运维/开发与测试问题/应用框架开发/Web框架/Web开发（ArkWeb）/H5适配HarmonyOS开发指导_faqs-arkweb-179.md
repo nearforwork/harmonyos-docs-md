@@ -16,7 +16,7 @@
 
 快速适配流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/rwJXFOryQtG6Hn4XmGr90w/zh-cn_image_0000002629059094.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=904053A6FC2602AC875233C7A6B34E3E30F0229F3D78E81E476F45F7423A936B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/rwJXFOryQtG6Hn4XmGr90w/zh-cn_image_0000002629059094.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDA3C0B10CF72A9FB6923BFDA0105DC49880199296DEF60D1C69287A345FF518 "点击放大")
 
 1. 创建Web组件加载：
    * 页面加载是Web组件的基本功能。根据页面加载数据来源可以分为三种常用场景，包括加载网络页面、加载本地页面、加载HTML格式的富文本数据。详情请参考：[使用Web组件加载页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-page-loading-with-web-components)。

@@ -40,7 +40,7 @@ struct SwiperImageDemo {
 
 查看打印的数据信息：图片加载并解码后的数据。除图片实际宽高外，组件宽高和图片绘制宽高均为0。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/fDn1RiDVR-ay2xG6MOhEEA/zh-cn_image_0000002772679740.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E08C20975895D23748CD28D3E4D836188D6387F45637FA13D8E6D4ACD301B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/fDn1RiDVR-ay2xG6MOhEEA/zh-cn_image_0000002772679740.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=63E0EC7D704AE51E6E7EEAAA799FCE839E238C0149A9A4B7A71BE21F97098FAF)
 
 ## 分析结论
 
@@ -83,5 +83,5 @@ struct SwiperImageDemo {
 
 查看打印的图片尺寸信息：组件宽高和图片实际绘制宽高大于0。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PmLnXXynRQ-hzePrfYVrTQ/zh-cn_image_0000002802119565.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F8AE482DDB59DB46868BCCF3BC9EC2C5F7F0F83287B6169D3D4DD1ECF018ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/PmLnXXynRQ-hzePrfYVrTQ/zh-cn_image_0000002802119565.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7464FA7A738881DF0ADF54627AA67B48BDA83C506C1BF97BAFA25654276488)
 

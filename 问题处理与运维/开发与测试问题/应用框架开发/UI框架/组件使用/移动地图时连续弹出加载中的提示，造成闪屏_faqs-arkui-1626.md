@@ -4,7 +4,7 @@
 
 移动地图过程中一直显示加载中的弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/EnQu2ULNSQWYV2HLjuRR2w/zh-cn_image_0000002628617574.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E570FCA744AE1B9CE3AF626FE31A9CC119C755A941396613B020537C59F907C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/EnQu2ULNSQWYV2HLjuRR2w/zh-cn_image_0000002628617574.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1067BC7A86AB1AB3E1492103B25B2E5D2A9442BBE9A8BD6E998EA71567777F9 "点击放大")
 
 ## 背景知识
 
@@ -161,5 +161,5 @@ struct DragDemo {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/YZs4gyl3S3ejwCLswx0KVg/zh-cn_image_0000002628777470.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3347DE6D6253DE24B76758C465172D0DB6AAAEEE60332922837FFBD8629269B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/YZs4gyl3S3ejwCLswx0KVg/zh-cn_image_0000002628777470.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=9086A78258978283B6570F0CC2A32E98BA69198960626DE47B931EA4F4E6E93C "点击放大")
 

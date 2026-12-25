@@ -4,19 +4,19 @@
 
 在设置>显示和亮度>字体大小和界面缩放中调整显示大小缩放后，出现组件遮挡、截断、错乱等布局异常问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/H9-CO04QR0idfascpJu_RA/zh-cn_image_0000002658918849.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B73B396B1BF11A1EA2A1C668CB95DF3D64A47F60C8E0A27D5252E358302E91F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XiTeSzN7RzW1TI-oRe4O-g/zh-cn_image_0000002658918849.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=6110690BD33371D40AE6B6C5147CE43FE01305E4A2B8E04F1F4E32BC4C764D13 "单击放大")
 
 ## 背景知识
 
 * [densityUpdate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uiobserver#ondensityupdate12)：监听屏幕像素密度变化。当设置中的显示大小缩放变化后，[屏幕实例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)的DPI会随之变化。
 * [onSizeChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-size-change-event#onsizechange)：组件尺寸变化事件。组件区域变化时触发该回调。仅会响应由布局变化所导致的组件尺寸发生变化时的回调。
-* [显示缩放对断点的影响](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout#section677963818362)：系统修改显示大小缩放会影响页面布局。在用户变更缩放比例后DPI会随之变化，从而导致vp会发生变化，需要考虑vp变化后对断点区间的影响。
+* [显示缩放对断点的影响](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-responsive-layout#显示缩放对断点的影响)：系统修改显示大小缩放会影响页面布局。在用户变更缩放比例后DPI会随之变化，从而导致vp会发生变化，需要考虑vp变化后对断点区间的影响。
 * [响应式布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-responsive-layout)：页面可以根据不同屏幕尺寸自动调整布局，提供更舒适的界面和更好的用户体验。
 * [自适应布局](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-adaptive-layout)：可以使组件的尺寸根据容器组件的尺寸自行调整。
 
 ## 问题定位
 
-1. 使用DevEco Testing的UIViewer工具查看布局异常时的UI结构。在显示大小缩放修改后，页面组件尺寸发生变化，页面布局出现异常。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/qEfSNOAOS6umcYICMt3UCg/zh-cn_image_0000002628399634.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=946D4EAA5B5EA23790696A9FE4BD3D77E41AC4AB50D91872195B2BA2F38738D2 "点击放大")
+1. 使用DevEco Testing的UIViewer工具查看布局异常时的UI结构。在显示大小缩放修改后，页面组件尺寸发生变化，页面布局出现异常。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/6EGYkxaOSIWRIH-GWurfsQ/zh-cn_image_0000002628399634.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B01445C85712E3C7A7BCC2DF014243D32B12990136969D8E9B79CEF73A916B5 "单击放大")
 
 2. 排查是否采用响应式布局或自适应布局。排查代码中是否在[on('windowSizeChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onwindowsizechange7)事件中更新断点。排查代码中是否使用flexGrow、justifyContent、layoutWeight等和自适应布局相关的属性。
 3. 排查代码中是否使用densityUpdate、onSizeChange等监听事件，修改组件的大小和位置（如组件width、height、position等属性）。
@@ -65,7 +65,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oF-zlFqtSbm6WD8h0uiz7g/zh-cn_image_0000002658798899.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D020E979328F19AAB213D51FE0FA7EF181CE74B94EA5A4696D73BC5FE81795 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/1hnFuWJ6TIeoKRRlA4I6xg/zh-cn_image_0000002658798899.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=65EFDE5B40B112091A61A2DBFF1DFEEFD33BFC2D657E91F1CA29947BBC2BFA16 "单击放大")
 * 在densityUpdate或onSizeChange监听事件中，调整组件大小和位置。
 
   ```ts
@@ -150,7 +150,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/JTSAW8KATlW7kC1owqaAYw/zh-cn_image_0000002628559540.png?HW-CC-KV=V1&HW-CC-Date=20261218T030510Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DFCDD8E4679C3A54AA44186AF277DBB0263F14372EEBA59CB44F55E751B74C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Y0mB84a9SNi_JU329XEaZg/zh-cn_image_0000002628559540.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF042FD1C555CE921AA89AEF8F413E71AF7C332041C714DF9326CBF05814F3A "单击放大")
 
 ## 常见FAQ
 

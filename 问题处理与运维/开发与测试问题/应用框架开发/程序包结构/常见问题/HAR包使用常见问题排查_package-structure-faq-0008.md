@@ -18,17 +18,17 @@
 
 **A**：推荐将公共资源替换成HSP动态共享包。在多包场景下，如果应用的多个HAP或HSP包使用HAR包实现代码和资源的共享，那么打包后的每个HAP或HSP包中都会存在一份共享HAR包的拷贝，导致APP包中存在冗余代码和资源。如下图示例，应用模块HAP1和HAP2/HSP1都引用了HAR2和HAR3，打包后，APP包中HAR2和HAR3存在多份重复拷贝，体积较大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/yI_Vp5agQgWD_YWT3J61rA/zh-cn_image_0000002802054445.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=6220FCBA38185E6F27E8B5A12FFBCF60C6B22DC5057DB2D9CAA76120FB1F9214 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/yI_Vp5agQgWD_YWT3J61rA/zh-cn_image_0000002802054445.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D783665E6364C5B4376C5017AF3719D9A4BBB37DD4973B598792680B3E437A "点击放大")
 
 这种场景下，推荐开发者使用HSP代替HAR实现代码和资源共享。如下图示例，使用HSP2对原应用进行升级改造，打包后，APP包中HAR2和HAR3只存在一份拷贝，HAR2、HAR3总大小大于HSP时，可以减小应用包大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/E_i-Sz3BTJigQvdSkXSnig/zh-cn_image_0000002772854674.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=583EBD358B27EF52339CEB83E995E81BFBF84BC6DA0E02ECD07323F26D224CD1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/E_i-Sz3BTJigQvdSkXSnig/zh-cn_image_0000002772854674.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=110EAD778DF4BA3F5868C99D62F08A2DFB6AE22784E00CEB355797C9CFBC7A31 "点击放大")
 
 **Q：一个应用有多个模块，多个模块中引用同一个HAR包的不同版本是否有影响，怎么指定统一的版本？**
 
 **A**：没有影响，每个模块都会将各自的HAR包拷贝到自己的模块，不会影响其它模块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/62yTQqceSI-7rOdvLKz0pQ/zh-cn_image_0000002772694692.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=E40551C980B0265198360EDF9BF1D4698B6C4F8593164161D3278E7DE3FDAF72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/62yTQqceSI-7rOdvLKz0pQ/zh-cn_image_0000002772694692.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=023BEDF1E99ED07E1CEE2782EA29133C5839F6AC75CD7E2E5B369AFD84495EB5)
 
 ohpm客户端在1.4.0版本开始支持[Override机制](https://developer.huawei.com/consumer/cn/doc/doccenter-deveco-studio/ide-oh-package-json5#section13977152601510)，可以在项目级别的oh-package.json5（即项目根目录下的oh-package.json5）文件中添加overrides配置，可以将HAR包指定统一的版本。替换的版本既可以是一个具体的版本号，也可以是一个模糊版本，还可以是本地存在的HAR包或源码目录。
 > 注意
@@ -58,16 +58,16 @@ ohpm客户端在1.4.0版本开始支持[Override机制](https://developer.huawei
 
 **A**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/sayhzcUbSv2d45n0FUanig/zh-cn_image_0000002802134805.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DEE83ABE7DF2DA2965267C02020522E8F93C9C5ABA63FB4C48B5F2DFFE7F273 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/sayhzcUbSv2d45n0FUanig/zh-cn_image_0000002802134805.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE8C42A45BC0806154662DCB7EA88FF05124EA9A04325E2AE4687D47FB537C92 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7WOCery8Q2GiOpOWiIjKwA/zh-cn_image_0000002802055095.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB6007405C1DC418249245D1D43C193BC790F654A3240A071FBB5EAD20B2328 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/7WOCery8Q2GiOpOWiIjKwA/zh-cn_image_0000002802055095.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB91FCA3A072273AC80350D248CC26A9A51778F1157F2262A0505E9D374CEB1 "点击放大")
 
 * 由于存在多个HAR模块，这些模块之间又存在重复依赖和引用的关系，由于同一个工程下，不同HAR模块之间存在继承依赖的关系，即对于工程下的模块HARA、模块HARB、模块HARC和模块HARD，先将模块中的方法、类和接口等通过export方式暴露出去，使得工程下其他模块能够访问。
 * 让HARB中依赖HARA，HARC中依赖HARB，HARD中依赖HARC，从而使四个模块构成继承依赖的关系，就可以实现在HARD引用HARC、HARB和HARA，在HARC中引用HARB和HARA，在HARB中引用HARA，这样就避免生成重复HAR包的情况。
 * 将最外层的HAR模块HARD先转化成HSP模块，参考链接进行相关配置[HAR转HSP指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-to-hsp)。由于HSP模块只能供应用内其他HAP模块或HSP模块引用，如果需要共其他应用的模块使用，还需要将HSP模块转化成[集成态HSP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/integrated-hsp)，参考链接进行相关配置集成态HSP。
-* 对集成态HSP模块HARD进行打包，提供给其他应用使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/YTVfGEueSdOEnoxjKnEpjQ/zh-cn_image_0000002772694976.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=222EBE7B95A2D2F079467EA894D1C8C8D6AE65E207C5161732167CA43EEBB1F6 "点击放大")
+* 对集成态HSP模块HARD进行打包，提供给其他应用使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/YTVfGEueSdOEnoxjKnEpjQ/zh-cn_image_0000002772694976.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=948ABDFE0AE6007E5AA70B71D9E3F8E54D9E7C3B38AD683C749F4A91B056AA4C "点击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/eP75kLA_TZizp1I5emj7lQ/zh-cn_image_0000002802134807.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD31F927C8D93B596C755ABE8F273D4C2F8F1F741E1EA04AB796924A349C3EF4 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/eP75kLA_TZizp1I5emj7lQ/zh-cn_image_0000002802134807.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CC3246029CEE677334BD09B4D77AF1503D8EF4176D4E865A0D6D318DBB3E76 "点击放大")
 
 **Q：多模块依赖场景下，如何直接打包最外层HAR包而无需逐层打包子模块HAR包？**
 

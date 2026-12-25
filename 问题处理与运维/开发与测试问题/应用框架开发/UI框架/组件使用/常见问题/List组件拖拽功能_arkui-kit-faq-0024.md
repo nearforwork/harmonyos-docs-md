@@ -302,7 +302,7 @@ struct ListDrag {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/pv7gGMbHT1ed9BpvJbZiUw/zh-cn_image_0000002772839708.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=33EDA66DD558958AD2540000829E91382247DD4126F7B31B3557FEBCF8DD8745 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/pv7gGMbHT1ed9BpvJbZiUw/zh-cn_image_0000002772839708.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=198B400D17A6AD3CFE7E8D60A8621634E1A8C0E0C835067487165A52E9196F26 "点击放大")
 
 **Q：二级嵌套List中使用什么方法触发拖拽回调？**
 

@@ -19,7 +19,7 @@ AgentUIExtensionAbility是HarmonyOS提供的带界面Agent扩展能力，可用�
 
 **实现原理：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/HMk4hvXqSyKXrM5EsEJ32Q/zh-cn_image_0000002803808379.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E824B77EAE29107B4BC61550A8791B0CF533E085B5C5CBC77880411A55742B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/HMk4hvXqSyKXrM5EsEJ32Q/zh-cn_image_0000002803808379.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=721D38D7C2018D95FDA79F78BF107B4A8509A7B8E4BAB37675B6D5CD85BDBA06 "点击放大")
 
 |**模块**|**主要职责**|
 |:----------------------|:----------------------------------|
@@ -79,7 +79,7 @@ AgentUIExtensionAbility是HarmonyOS提供的带界面Agent扩展能力，可用�
 
 在现有HarmonyOS工程中新增Agent UI扩展入口文件。也可在DevEco Studio中通过【New】→【Extension Ability】→【AgentUI】创建。（这里的文件名和目录结构由开发者自行设置）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mtve-b8dTOOfEIhuIb7-dQ/zh-cn_image_0000002803649033.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E30647FDDD7DBAC8BC5C87473E8F609A78BB5B038237904660135AED2C19F104 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/mtve-b8dTOOfEIhuIb7-dQ/zh-cn_image_0000002803649033.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=69ED6A8D178EC435FB546CD39B15AC5421E4656A8C4C0D6FB8D86B04F6776E65 "点击放大")
 
 AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按照对应API实现UI扩展生命周期且通用UI扩展会话提供了loadContent()页面加载方法。
 
@@ -91,7 +91,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 * 任务相关参数接收
 * 异常处理及资源释放
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ilYMv3HJTBiK5F9ng6LRjQ/zh-cn_image_0000002803810437.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=81DB604519603695A233BA5BE99EB17A4D3A12BE772B0544C3E55B6AC723119E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ilYMv3HJTBiK5F9ng6LRjQ/zh-cn_image_0000002803810437.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=324EDE285A0BDF77C7E0572D3881E9D4B87776CE91A9218C46D4ECC6E1DAD2F2 "点击放大")
 
 代码解读：
 
@@ -112,7 +112,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 打开entry/src/main/module.json5，找到extensionAbilities配置数组，在保留现有端Agent注册的基础上，新增Agent UI的注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/wNMusMkySB6UVtzYvSs8dg/zh-cn_image_0000002803810607.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB739EE080AD3DE5532A1CE6C8078B6ED67CB9F619BDA7E6FAE1B77EC585F867 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/wNMusMkySB6UVtzYvSs8dg/zh-cn_image_0000002803810607.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0727376F2CAA14DF50F4A08CB5240C4AF25CC507223AECAFC90C5C5DCFB40A71 "点击放大")
 
 配置时需要核对：
 
@@ -129,7 +129,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 完成Agent UI扩展组件创建后，需要使用ArkUI开发实际展示的业务页面。本案例创建自定义页面：entry/src/main/ets/pages/FridgeAgentUI.ets
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2_oU1p4LTHy86605rIUKwg/zh-cn_image_0000002803650941.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=78084D16486720B9005EA2396A98F67714610B0C8AE9ED54ED70BD1E35F4208D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/2_oU1p4LTHy86605rIUKwg/zh-cn_image_0000002803650941.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=197588765F882E8880047C2C0288AAEE55BBEBE6E3B5D0644498E36151957172 "点击放大")
 
 本案例设计三个业务视图：
 
@@ -145,7 +145,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 整体链路：端Agent通过A2A任务产出物描述需要展示的UI，小艺宿主负责加载UI扩展，UI扩展再将业务参数交给ArkUI页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/umdzWmYOSpKRt_fK8ZAFXw/zh-cn_image_0000002803810891.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CED797CBAC7BA5039690E640EEA78B38B2CBBEC456B28144C4EB499873EC2E6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/umdzWmYOSpKRt_fK8ZAFXw/zh-cn_image_0000002803810891.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35AB1C3063E832B63B91B9BC396F0EE40341200AC4B435EE82D9B1A7BBE28E4 "点击放大")
 
 案例工程文件信息（详见附录）：
 
@@ -160,7 +160,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 * 首先，在端Agent文件中定义需要启动的UI扩展组件信息，作用于建立UI卡片与目标ExtensionAbility的定位关系。
 * 当前工程的代码是：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/v6eUSme_QHupCRgn1KPlgA/zh-cn_image_0000002774491222.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0880968094F30A813A80C723C75DBC68995D82A90987773CBC131B181FF644CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/v6eUSme_QHupCRgn1KPlgA/zh-cn_image_0000002774491222.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA46C44C1DB07DFA5D61ADC59C48A0D1394B1654F5FB420364870E7EAA6FE1FC)
 
 |**常量**|**对应位置**|**要求**|
 |:--------------------|:-------------------------------|:------------|
@@ -175,15 +175,15 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 * 执行任务并确定需要展示的 UI 视图
 * 沿用之前的端A2A Server接收用户任务，收到任务后，端Agent读取用户指令：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/WUTFT98kRGu-NJBFoRSldQ/zh-cn_image_0000002774491242.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=29D3885A0708F251E84FF8DA970F9E58828AE2E72AC9BFEBA42554E14D208C09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/WUTFT98kRGu-NJBFoRSldQ/zh-cn_image_0000002774491242.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=863D490EDC2BD44A05830EB52FE3E328BDFDC67EC766DA2E14EA9124D9807FEB "点击放大")
 
 * 随后调用：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YBt2KNGETHmbRuZR5fV2ZQ/zh-cn_image_0000002774820922.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=13FEF20471290CD464466CEAF0F7294FCAAE99D349D24652BA72C48D779062AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/YBt2KNGETHmbRuZR5fV2ZQ/zh-cn_image_0000002774820922.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6B4E1635759B77197D4724CA90688AF1981EDC33A7EAF8791764BA95229873 "点击放大")
 
 * 业务执行完成后，通过resolveCardVide()确定展示哪个卡片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/RlW2lUFXSMW971U0Tf_P0Q/zh-cn_image_0000002803980887.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=806830F8B60049BDD5782FD07C051D84A5EA9F93A22A3CC0A9247963D6472ACD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/RlW2lUFXSMW971U0Tf_P0Q/zh-cn_image_0000002803980887.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D50CA12BD5BDE3EC40D3D4BBF49FE999C1C4B15265ACFAD4A15FA0D63FAE5162 "点击放大")
 
 * 本案例目前定义了三种UI视图：
 
@@ -196,19 +196,19 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 * 例如：如果Agent的执行日志中包含all工具，则返回全部食材视图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3gI7GPdqQbuioeEBqrgw3w/zh-cn_image_0000002774981552.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=28432D34D07E7C4E61CED0C678A484DDDA7752AAAEC79F9A94BFD9AA9AE7BB53 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/3gI7GPdqQbuioeEBqrgw3w/zh-cn_image_0000002774981552.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED07CFF224576D167BBDD73E90049B29E6883C7DBD0FB53B30C4DF27A69B412 "点击放大")
 
 * 构造传递给Agent UI的业务参数。
 * 确定视图后，通过项目自定义completeWithCard()用于封装并提交卡片产出物。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2nKfmxeoR42EZgD5P_4qPQ/zh-cn_image_0000002803981393.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E0DEC4654DA4C3425D41E943910BF9DE54EDD6C3AE97BE2D31E343FD01A6169 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2nKfmxeoR42EZgD5P_4qPQ/zh-cn_image_0000002803981393.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=35E0F36BE514DBF01DCE61A7BEE17E28479AA59FE8A879DDD40263C6D23F3951 "点击放大")
 
 * 例如用户输入："根据冰箱食材推荐两道菜。"
 
 
 * 此时业务参数可以是：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/3a1eekJATmC4xthAHIeGQA/zh-cn_image_0000002774821800.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C92CE0C06FD825A7D6CB1DC85CFB421FA02D2F0F96CB298F734269C4CAD91FA5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/3a1eekJATmC4xthAHIeGQA/zh-cn_image_0000002774821800.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=868949E32F96E27DEC99C022F8FBD5F067053D6A26C1BBBB00040A3731A0939D "点击放大")
 
 * 上述三个字段的作用：
 
@@ -220,7 +220,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 * 构造UIExtensionCard，指定UI扩展组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/1_Uj-EVpTfOHwRrFEOlYLA/zh-cn_image_0000002804147395.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED85231B6B43FE04EEBF533D67BA003CD4129829998FF731356D2968DB969F81 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/1_Uj-EVpTfOHwRrFEOlYLA/zh-cn_image_0000002804147395.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC87E1B368C3B1109C232DD4BC16472573B114E7961D20235A0D239EF5150564 "点击放大")
 > 注意
 >
 > 这是关联端Agent与Agent UI的核心步骤，定位UI扩展 + 携带业务上下文。
@@ -238,37 +238,37 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 * 这里尤其需要关注：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OPhY-iW-Rs60uoy86aoINg/zh-cn_image_0000002774827924.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=804FB13E43E83D5B910BB94C9DCD9EF88749533A20906B7513A6C9DAA9FE10A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OPhY-iW-Rs60uoy86aoINg/zh-cn_image_0000002774827924.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=41D378DDEAD8B24293F3D7CE7EE6FABD9F30B5F7B99F7D3BDB4B9EDE828E242E "点击放大")
 
 * 第一行告诉小艺卡片关联哪个UI扩展组件。
 * 第二行携带这次应该展示哪种业务视图和用户查询内容。
 * 例如：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DpvERAZPQ2WXWwnUB-8BkQ/zh-cn_image_0000002804147663.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15FF14392520BE2AA3D3A0934FDD80A0F4208B9B5CCA39319AAF94854B559AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/DpvERAZPQ2WXWwnUB-8BkQ/zh-cn_image_0000002804147663.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=319DE9311ECCC1AC4CF71784FA911945C18D19D27F451BBCEF430728E18A931B "点击放大")
 
 * 通过TaskArtifactParam返回卡片信息
 * 构造完UIExtensionCard后，将其封装为端A2A的任务产出物。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/9tkGDOv2S-euQ0g5lR0xWw/zh-cn_image_0000002774988414.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=501BB150077D320BC34EE1C75A5699F163FDBECF8A27B03EAE4D2CA761F2358B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/9tkGDOv2S-euQ0g5lR0xWw/zh-cn_image_0000002774988414.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=71735E59C0AFEBFCF2F7ADE9A5AE255610001BC3810954CB8B4BC2D0DAAAE12E "点击放大")
 
 * [TaskArtifactParam](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/hmaf-a2a-protocol) 来自：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/kGYHdFZ4QvC1r-PYpEB9Ag/zh-cn_image_0000002774988722.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB91C16E6E3B614A9D1537A6AAF4ED3CE0A7125768EE50E9CBA6274C716F15DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/kGYHdFZ4QvC1r-PYpEB9Ag/zh-cn_image_0000002774988722.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0596B3F5F0EC2BECB418D1C0A390BF65FCE372A351BF2CFFBF1924EBD21AE7 "点击放大")
 
 * 在这个Artifact中包含两个Part。
 * Part 1：文字信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/K9U-HKzDRTWwykkQgmFeRg/zh-cn_image_0000002803988587.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DFD41691542F719F39FEE2F483CCAF11D7FCCA36246E1FE5A8A511AC0E5F62 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/K9U-HKzDRTWwykkQgmFeRg/zh-cn_image_0000002803988587.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=607AD3713F671D7AA6FE1AB6FAD50A8CBF96D80D8470E087FBC699CFD556E389 "点击放大")
 
 * 用于向用户说明任务结果，例如"已根据真实库存推荐2道菜，请查看卡片"。
 * Part 2：UI卡片信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/w9GVzUDGQAuJjywtbtsRXA/zh-cn_image_0000002804148493.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBBE27700B701F73E6B825A122F9748622E30E926BBC9E45143969C2179BC4FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/w9GVzUDGQAuJjywtbtsRXA/zh-cn_image_0000002804148493.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B12DCD4C2DD379AE6CDE1170C266589951DF7B085DCD8AC4C4FD8A011C9420)
 
 * 用于携带AgentUIExtension卡片描述，使小艺能够根据卡片信息定位目标UI扩展。
 * 随后调用：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/5Sx-FvYhT7Svl9IxvsczcA/zh-cn_image_0000002774988786.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3747B82292F88C55F00E06FE186A813B00F0138A71FA91A8E1FC959D115AE5EB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/5Sx-FvYhT7Svl9IxvsczcA/zh-cn_image_0000002774988786.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDD014346EACC945ECAC82C6A987275E2BEDCB2CB98F6BB84B8F47C9CDB40615 "点击放大")
 > 注意
 >
 > addArtifact() 添加的是任务产出物，它本身并不负责执行ArkUI的build()，也不直接加载页面。
@@ -276,39 +276,39 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 * 更新A2A Task状态
 * 添加Artifact后，必须在卡片被接收并拉起前保持Task为WORKING，否则终态会取消尚在队列中的CardPart。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/UxG0N38WSS6poRKVcLzLGQ/zh-cn_image_0000002804155229.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=07A67CB9F218D4556A79320D3820B51834889FA6820827C0748FA2A1A0F71BE6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/UxG0N38WSS6poRKVcLzLGQ/zh-cn_image_0000002804155229.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=864F69FC67EC937DDFA26E985056FE279F9420B53AABA0BEEEA9157093547C59 "点击放大")
 
 ## **AgentUIExtensionAbility 接收小艺传入的参数**
 
 * 当对应的UI扩展会话建立时，执行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TP2LrBfxSYaix8n8Qk3Z7g/zh-cn_image_0000002804155445.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=53CBF8076198C88AA54F4A181DBE65B841A4ED96D440CFBBEC93A0CFDB7A2319 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/TP2LrBfxSYaix8n8Qk3Z7g/zh-cn_image_0000002804155445.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA986AA04FD753FCDB11C95C23F83FC0059F3DFCD58DDCECCFCC95448926AFD5 "点击放大")
 
 * 工程内部方法定义：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/YVk501p3R9isuiM2P0gbSg/zh-cn_image_0000002774835766.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1898356DF3C5D48FB0169756334DA18F46B31D8BE36E60B9F818255EC674C2F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/YVk501p3R9isuiM2P0gbSg/zh-cn_image_0000002774835766.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9FFCD107334106F6CE25135A07A24CA5016486BB375DBFAB67052135BFD7BC8 "点击放大")
 
 * 随后执行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/KyleSHlSQYW5EaJyxsb7Pw/zh-cn_image_0000002804155447.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE3E172766F938CFA1A7CC8CB4B8A6178DD80AC0EA281AA451A0A3786F4071D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/KyleSHlSQYW5EaJyxsb7Pw/zh-cn_image_0000002804155447.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD4A965EAEA7707ADC288A85D6B25D5BA4427589BB391387AC8D252EA437484 "点击放大")
 
 * 本案例在onSessionCreate()中通过Want.parameters获取小艺宿主传递的卡片payload。发送端写入uiExtensionCard.payload，接收端则尝试从Want.parameters['ability.want.params.payload']读取。
 * 解析payload并传递给ArkUI页面
 * 接收到payload后，首先提取视图类型和用户查询内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/l_HDtv3qRh689CnduM1Q0Q/zh-cn_image_0000002774835768.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=AECD86705B11C93D938F97CE63B43D05801B97A4D2D35407F7C2A3191F2409F0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/l_HDtv3qRh689CnduM1Q0Q/zh-cn_image_0000002774835768.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=AECD917848E1B4F9C2BF5122A12B562F1C5571F01B3B49F9BCD5C8877736637F "点击放大")
 
 * 例如，传入：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3cMoak-_S4-v9xMOO7Z0Lg/zh-cn_image_0000002803995541.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0147016DCD6BDEEF0E7F096A4F4DB1A8D760258D03C3A370B22AFA60FABAA68 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3cMoak-_S4-v9xMOO7Z0Lg/zh-cn_image_0000002803995541.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E33D04CB4242248D8CE8F6DE76CD3C9060B892CEDF2FF299D9E8F2DBB69511 "点击放大")
 
 * 解析后得到：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/SD-l3fHOTJymRLiMIKEwLQ/zh-cn_image_0000002803995543.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=915B2E2DBD12A8783E31E998764A84596A4A1ADEADDB0DDDCAF9D256E0217266 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/SD-l3fHOTJymRLiMIKEwLQ/zh-cn_image_0000002803995543.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=86F4AFA62D0C24CDD66612402DD1EEBDA8DB9EB8987A13C8D9F3F1FF1F68EA03 "点击放大")
 
 * 随后创建LocalStorage：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/CEb8Ah6-RT2iBTmisb70ow/zh-cn_image_0000002803995545.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AE437200F17A5E1CD214A28719CD729465B981702D6DC13C05D17A700042B94 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/CEb8Ah6-RT2iBTmisb70ow/zh-cn_image_0000002803995545.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=701BB25920707A9F2ECFE3BD6FA14EC7028176D0B4B73030F549E74F1138C7E8 "点击放大")
 
 * 两个状态键分别表示：
 
@@ -319,7 +319,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 * 通过loadContent加载FridgeAgentUI完成参数准备后，执行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/QEDKXxmwSY-_aPStQXKWZg/zh-cn_image_0000002804159133.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FE815D6C7A9D1EDA98CE322F913C7BD3070F62132032B39231FA3AAC4C85BA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/QEDKXxmwSY-_aPStQXKWZg/zh-cn_image_0000002804159133.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF9539836C632CBA9E77740A3223703D3C2F21FED21CCBB4931A657DD4718CD5 "点击放大")
 
 * pages/FridgeAgentUI指定ArkUI页面。
 * storage将视图参数交给页面。
@@ -328,27 +328,27 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 页面入口：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/GUNZratsSUSRr1AbLVQRyQ/zh-cn_image_0000002804159255.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A46D72A6135EC897EBEFDA76174DCD49F151F19504E406EDF3FE5E7BAB56A32 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/GUNZratsSUSRr1AbLVQRyQ/zh-cn_image_0000002804159255.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=191A80526C585FDB0B5A95852D6B927EA087476207B244D5892CB5E480D75390 "点击放大")
 
 * 初始化数据库并加载对应业务视图
 
 页面启动时执行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xNtneuA6TGmMUXeCJTBwWg/zh-cn_image_0000002804159339.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B7A692633A4575BC31889D73180C59D82160A2B8E40428B529550F73894040 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/xNtneuA6TGmMUXeCJTBwWg/zh-cn_image_0000002804159339.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE631957AF1851DDB266A54683A47D7C0259BDBFE17F9CA02485F243F34A4BC "点击放大")
 
 首先通过validView()校验业务视图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NHUaSlhsQ-qqDG7iIqZamg/zh-cn_image_0000002774999666.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A98121DC8E27811AF1FBD6BD93AF6DBEFB188A00FC15BEC6104D9C029BB7B643 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/NHUaSlhsQ-qqDG7iIqZamg/zh-cn_image_0000002774999666.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF747433C57B8AB9CE27A4E1C51238A9E1491721ECFADBE85C5ED53A173283F6 "点击放大")
 
 随后执行initialize()：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Nz3q1H9AT4KduVnGJiFuTw/zh-cn_image_0000002774839718.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3E44B0FBD3E89697D75D84DE98C52010C613118E459117049DA9AA496CBBA5F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Nz3q1H9AT4KduVnGJiFuTw/zh-cn_image_0000002774839718.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D038F234CD6966E566E7801A6358B44BD25676694166EC3644560077841023 "点击放大")
 
 * 初始化数据库并加载对应业务视图
 
 最后，页面通过build()根据view决定显示的业务组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aqCG8_DLTymjYxNlDRSrYA/zh-cn_image_0000002803999561.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=6100572DEDE711A29112B43AF296377EB68C9028C2D896FDA4426CFD1B062ECC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/aqCG8_DLTymjYxNlDRSrYA/zh-cn_image_0000002803999561.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3453D7BD6579F7119D87410DA305B002BE386635FF05716D0F260518A191EDDA "点击放大")
 
 ## **真机测试**
 
@@ -356,7 +356,7 @@ AgentUIExtAbility.ets 需要继承SDK提供的AgentUIExtensionAbility，并按�
 
 最终效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kz99JCL5QlqmxgdkfOQktg/zh-cn_image_0000002804005067.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF02D229DA5FA8CCCEE2E7203BE845728B7116D28E2B9ED838E14F6CAA9C44EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kz99JCL5QlqmxgdkfOQktg/zh-cn_image_0000002804005067.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FE65336E275D77C1D141C02E066205A998A3F20FAC12EB574C2E86E4532DEB "点击放大")
 
 ## **接入完成检查**
 

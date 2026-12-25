@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |--------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/jwTCLoL8THeiSSL5VuiliQ/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E4E2C0C96E3889F04D2F0EF3CB5F74F9FA78C605310EE72422249CB82F4F41 "单击放大")|
+|* 首页底部导航包括"首页"、"点餐"、"订单"、"我的"四个功能入口。 * 首页页面上部是商家海报轮播图，中间是功能入口。 * 平板/PC等大屏设备上，底部页签自动转为侧边导航，内容区限宽显示。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/64KrinuURcm4wH6nUkq87g/zh-cn_image_0000002827364551.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD322CDFA71CD8528EEAF691BF4E3DDDDA5EBEE982B51128B528BD9013183601 "单击放大")|
 
 ## 应用框架设计
 
@@ -44,7 +44,7 @@
 
 **图1 软件视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/MBrQX9SDS-6zosg_ExxnDw/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6939657E5C2E83C5F89C491CC80440F6F41DC965C63F5F840428233386154B4D "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/6iPxl2VjQT-L1K5d8wPtFw/zh-cn_image_0000002827245103.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B6B106A45573BAAEF481D01C9B8F2666D7688EF6B0F24A0CF8D5815554ABFD "单击放大")
 
 ### 逻辑视图设计
 
@@ -52,7 +52,7 @@
 
 **图2 逻辑视图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EcL08XI2S3imkCHaF0lXrA/zh-cn_image_0000002810305126.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E047119810F8768F7D5AE2111F552DC02EF91A717CF5AAB5D5BBAE174C53D7C "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WQY0gCdASp6O_oM0xKpYZA/zh-cn_image_0000002810305126.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32C5E6DCBCE69823A4C0EFDF377BF4A950C25B8B551E3D15C78E3CA1AC4A9AA "单击放大")
 
 ## 公共关键技术方案
 
@@ -69,7 +69,7 @@
 
 **图3 点餐功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/hEHaVGP4S523sy5db2zC2w/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=06405B50B39CF382D386F64A4EBDD520D65791F52B010E925EFE715CA56A249B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lNCyGG6XSn-H_waL_btKVw/zh-cn_image_0000002798645510.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DEBDC67459A26A6D374A2FA6AA12033C042938E5540934B79C30FE542131283 "单击放大")
 
 **方案设计**
 
@@ -89,7 +89,7 @@
 
 **图4 餐饮店地址选择功能设计**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ZM3VDOebSMqqPIDvPACz0g/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6636B29DD383917ECD96A5ECE753D1EB8F185FFBC973B0D485F3A260EFC863C2 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/4O8ad9a8R7yVPHrNF0EsOg/zh-cn_image_0000002827245681.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF6515406ECD9937152AC719B2E115B98F3B1C86F2FABF94B6F1078B8C51F55 "单击放大")
 
 **方案设计**
 
@@ -157,7 +157,7 @@
 
 **图5 features层集成的HAR列表**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JFIz-6RSRDK72cqygqSlDw/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91356EB58B91A8C8B683DBB6DAA5709EF236B37537C013896C599078AFAF7F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/JyuJQAQQQbOBj4iGjUTk3w/zh-cn_image_0000002798646790.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=F662E1B29E9C8ECF67FAAF2569B69B9FD27F40B88166367F9A19A703AF369D97)
 
 ```txt
 ├── common

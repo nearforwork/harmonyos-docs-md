@@ -50,7 +50,7 @@
 
    效果：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7GqreAkeSHSO48ErReN6qg/zh-cn_image_0000002658798193.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BF8EF9E7DEB126899EDA0F764BA1BDC346F391B3EB4DD14EB3B30F4CF08F7D6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/7GqreAkeSHSO48ErReN6qg/zh-cn_image_0000002658798193.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0237E898F4C8430FF0A938A4A217E219E1265552FFEBAF272048F3A7FE82C8A0 "点击放大")
 3. 排查业务代码中是否存在输入值变化时进行stopEditing函数调用。
 4. 排查业务代码中是否存在输入值变化时设置输入框失去焦点。
 

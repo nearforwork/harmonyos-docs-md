@@ -15,7 +15,7 @@
 > 实践应用框架代码运行图，开发者可以基于框架代码替换相关资源文件，以保证应用良好的使用体验。
 
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下面是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/SxK1_qVfSR2GURgEkaQoVA/zh-cn_image_0000002832333961.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B8226D9CE314A4636656133AD146C69456A2CD567A202B8F86459DC38E4DF2F "单击放大")|
+|* 应用首页采用常见页面导航布局。 * 首页底部导航包含新闻、视频、直播、我的四个功能入口，分别对应四个功能模块。 * 新闻页面上部是新闻分类，包括：头条、体育、时政等，用户可以根据自己的喜好进行切换。 * 新闻详情页下面是用户互动区域，用户可以针对新闻进行评论、收藏、点赞、转发等。 * 我的页是用户账号管理，包括：用户账号登录，用户的评论记录、用户的收藏记录等。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/61XyXDEKTK6nlSFIf2NDtw/zh-cn_image_0000002840755457.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E140627E6569C8DA52D31A3F40FCE3577928DAC8CE26FD783CAB625196E99F5 "单击放大")|
 
 ## 应用架构设计
 
@@ -24,11 +24,11 @@
 根据行业应用的功能，按照高内聚、低耦合的原则，常见新闻日报类应用功能以及职责划分模块如下，开发者在实际设计过程中，可以根据模块的复杂程度实际情况再进一步细分：
 
 |模块名称|功能点|
-|:---|:---------------------|
-|新闻|新闻列表、新闻详情、新闻分类等。|
-|视频|视频列表、视频播放等。|
-|直播|直播列表等。|
-|我的|用户登录、账号管理，用户评论、点赞、收藏等。|
+|:---|:--------------------|
+|新闻|新闻列表、新闻详情、新闻分类等|
+|视频|视频列表、视频播放等|
+|直播|直播列表等|
+|我的|用户登录、账号管理，用户评论、点赞、收藏等|
 [**表1**模块划分]
 
 ### 软件视图设计
@@ -43,7 +43,7 @@
 
 **图1**软件视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-Dn3lu_-Sa-R08fj9-CkFw/zh-cn_image_0000002832336433.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C43CE61C27A6160AC3413B068B173523F8ECA5D6BA20696DBAE42DC936D5C886 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/wtB0X9A_RqiUQPIItnEKiQ/zh-cn_image_0000002840635571.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=91FD167F26DCF09F0088264F6547363EA5DAD7790A8CF60CA5A6C7CBBE3FC970 "单击放大")
 
 ### 逻辑视图设计
 
@@ -51,7 +51,7 @@
 
 **图2**逻辑视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSX00Ac7RA-e0qERweuW1Q/zh-cn_image_0000002832256741.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=392D3BBFBC591C0D65B4C47EF8DC33ED3F6F656D9D14A9A7C81A65EDD4364FD4 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ftKMRu5rSj69gps-dbaocQ/zh-cn_image_0000002812755718.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=C398CC50134A3D44E970751E59272EB0C0A1ED12AF08C527AED2D71525620F67 "单击放大")
 
 ## 公共关键技术方案
 
@@ -67,7 +67,7 @@
 
 **图3**上拉加载下拉刷新效果示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/iNFnyNn3SVCunwbL7gYc6Q/zh-cn_image_0000002832259253.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B39D2346E1046EB9D84547DD44F925EDB0066DB63C449B5E9AAA999C74DEAB6 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/-FrQbNbrT1m59RYudmZ1MQ/zh-cn_image_0000002812595740.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC6DC0D8C0C90A456991FCFC22F4E28E74B83ACD86F20E8E1038A2AF916BB82 "单击放大")
 
 **方案设计**
 
@@ -86,7 +86,7 @@
 
 **图4**首页feed流效果示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/e4o9hmuOSa-0JFvfR7TaMQ/zh-cn_image_0000002804101814.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCBD4C333C69431CB51E334C84FFC27A1133FA0436A8ECEB404CE3BFD49B7B0B "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/ZQX_-nO8RwqGlKciXX_40w/zh-cn_image_0000002840755645.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=1233DE8753801BB9C55A4859051E48AD718E736E0843E047D78D34376C18179A "单击放大")
 
 **方案设计**
 
@@ -114,7 +114,7 @@
 
 **图5**新闻资讯语音播报示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/PgZvnMZOT96a4B7k-EU2sQ/zh-cn_image_0000002803943628.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B22E9D049A7A0FD14B4856F118BC83CC10F554314B2BBA32ECB8487BCCE3FEAD "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/NbGubNLFRDaiyd9KBTSCkg/zh-cn_image_0000002812595972.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB779B2046C6109D9FF532A96BB71D60CE05809263E07B9E9A563699671B7D4A "单击放大")
 
 **代码参考**
 
@@ -150,51 +150,51 @@
 
 ```ts
 ├── AppScope/                              // 应用全局配置与资源
-├── common/                                // 公共HAR模块
+├── common/                                //公共HAR模块
 │   ├── Index.ets                          // 模块导出入口
 │   └── src/main/ets/
-│       ├── constants/                     // 常量定义
+│       ├── constants/                     //常量定义
 │       │   ├── BreakpointConstants.ets    // 断点常量
-│       │   ├── CommonConstants.ets        // 公共常量
+│       │   ├── CommonConstants.ets        //公共常量
 │       │   └── StyleConstants.ets         //样式常量
-│       ├── utils/                         //工具类
+│       ├── utils/                         // 工具类
 │       │   ├── BreakpointSystem.ets       // 断点监听
-│       │   ├── BreakpointType.ets         //断点类型
+│       │   ├── BreakpointType.ets         // 断点类型
 │       │   ├── CommonDataSource.ets       // 列表数据源封装
-│       │   ├── Logger.ets                 // 日志封装
-│       │   └── SystemBarUtils.ets         // 状态栏字色设置
+│       │   ├── Logger.ets                 //日志封装
+│       │   └── SystemBarUtils.ets         //状态栏字色设置
 │       └── viewmodel/                     // 公共数据模型
 │           ├── NewsDataSource.ets         // 新闻列表数据源
-│           ├── VideoModel.ets             // 视频数据模型
+│           ├── VideoModel.ets             //视频数据模型
 │           └── ViewData.ets               // 视图数据模型
-├── features/                              //业务HAR模块
-│   ├── live/                              // 直播模块
+├── features/                              // 业务HAR模块
+│   ├── live/                              //直播模块
 │   │   ├── Index.ets                      // 模块导出入口
 │   │   └── src/main/ets/components/
 │   │       └── Live.ets                   // 直播页面
-│   ├── news/                              // 新闻模块
-│   │   ├── Index.ets                      // 模块导出入口
+│   ├── news/                              //新闻模块
+│   │   ├── Index.ets                      //模块导出入口
 │   │   └── src/main/ets/components/
 │   │       ├── AllClass.ets               // 分类编辑页
 │   │       ├── Comment.ets                // 评论页
-│   │       ├── NewsContent.ets            // 新闻详情页
-│   │       └── PullToRefreshNews.ets      //新闻列表页
-│   ├── personal/                          //个人中心模块
+│   │       ├── NewsContent.ets            //新闻详情页
+│   │       └── PullToRefreshNews.ets      // 新闻列表页
+│   ├── personal/                          // 个人中心模块
 │   │   ├── Index.ets                      // 模块导出入口
 │   │   └── src/main/ets/
 │   │       ├── components/
 │   │       │   ├── MyComment.ets          // 我的评论页
 │   │       │   └── Personal.ets           // 个人中心页
 │   │       └── viewmodel/
-│   │           └── QuitLoginDialog.ets    // 退出登录弹窗
-│   ├── service/                           //服务模块（未接入构建）
+│   │           └── QuitLoginDialog.ets    //退出登录弹窗
+│   ├── service/                           // 服务模块（未接入构建）
 │   │   ├── Index.ets                      // 模块导出入口
 │   │   └── src/main/ets/components/
-│   │       └── Service.ets                // 服务页面
+│   │       └── Service.ets                //服务页面
 │   └── video/                             // 视频模块
 │       ├── Index.ets                      // 模块导出入口
 │       └── src/main/ets/components/
-│           ├── VideoPage.ets              // 视频页
+│           ├── VideoPage.ets              //视频页
 │           └── VideoPlayer.ets            // 视频播放器
 └── product/phone/src/main/ets/            // 手机入口模块代码区
     ├── constants/
@@ -203,7 +203,7 @@
     ├── database/
     │   ├── tables/
     │   │   └── AccountTable.ets           // 账号表
-    │   └── Rdb.ets                        // 关系型数据库封装
+    │   └── Rdb.ets                        //关系型数据库封装
     ├── entryability/
     │   └── EntryAbility.ets               // 应用入口
     ├── entrybackupability/
@@ -212,7 +212,7 @@
     │   ├── LoginPage.ets                  // 登录页
     │   ├── MainPage.ets                   // 主页面
     │   ├── SplashPage.ets                 // 启动页
-    │   └── VerifyPage.ets                 // 验证码页
+    │   └── VerifyPage.ets                 //验证码页
     └── viewmodel/
         ├── AccountInfo.ets                // 账号信息
         ├── ConstantsInterface.ets         // 常量接口

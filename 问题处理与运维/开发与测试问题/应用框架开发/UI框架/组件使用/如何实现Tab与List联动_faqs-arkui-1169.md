@@ -4,13 +4,13 @@
 
 如何实现当List的ListItem刚到达Tab底部时Tab页签切换？即如下图所示，当b线到达a线处时，Tab的页签切换至Title3页。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/H2jH5UVMS3eDt26yAxwJyA/zh-cn_image_0000002628569780.png?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4BCA356446C640BA508F9728A91B45D152BAA878B776CDAB5AB740DD68DE465 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/H2jH5UVMS3eDt26yAxwJyA/zh-cn_image_0000002628569780.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=543A5EF8234271DC9D3B68103935E68C949D78AB381F4CE50C87C98F3E71AE88 "点击放大")
 
 因为Tab是堆叠在List上方的，Tab与List组件上方有显示区域重叠部分。如果使用List的onScrollIndex方法，当b到达a时，获取的index是被Tab遮挡的List的ListItem索引，而非b所在的ListItem，所以onScrollIndex无法实现需求。是否有其他方法？
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pcsYZhpKRw6Cb1kXo4dUcg/zh-cn_image_0000002628409876.gif?HW-CC-KV=V1&HW-CC-Date=20261224T071145Z&HW-CC-Expire=31536000000&HW-CC-Sign=23CD4E330B7F01C502D0DFC276D18B6F411548AF3B7B6A05E43AAF00704562ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/pcsYZhpKRw6Cb1kXo4dUcg/zh-cn_image_0000002628409876.gif?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA943F7DE493F2C182D174B5D2F34E903CD2D97DEF5A5C0A0A3AE21EC4EDEDB "点击放大")
 
 ## 背景知识
 

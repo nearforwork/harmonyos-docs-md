@@ -21,7 +21,7 @@
 
 * 在"服务分发增长>品牌专区>专区管理"，点击新建。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/4Xjwtej9R6ygRUFE8tOC4g/zh-cn_image_0000002548857127.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0FD3CF8C4CAFA9A1F48C50F1435166C7AA77E6F315B7D388D32FA7B96CDCA86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EC30Pkh7R3qX4_MOxChCRw/zh-cn_image_0000002548857127.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2555A45E035C0391AD4E612FC4933EF236A11D194BE9FC9E2EF627BDA0C7239)
 
-* 商家可以自主配置banner、运营位的信息同时可以利用运营位去发放商家券（需有对接华为商家券系统），填写完成后，商家可以通过右侧看到效果预览，也可以通过现网测试进行测试，点击"提交审核"，待审核通过后可在现网上线。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/dteMIF47QZ6s9b-Yw-81Gw/zh-cn_image_0000002537642421.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FCB3981ACD971B1B278606C6A2F3027F2715A37EBA4D3E06D2542F8D3DDF3F)
+* 商家可以自主配置banner、运营位的信息同时可以利用运营位去发放商家券（需有对接华为商家券系统），填写完成后，商家可以通过右侧看到效果预览，也可以通过现网测试进行测试，点击"提交审核"，待审核通过后可在现网上线。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/p11kUl0vR36j2Me1ISdv5Q/zh-cn_image_0000002537642421.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=219BE9C3DED810317EEFE68E08C0B38FA88870D3D825D246995FC5C87E6C58C8)
 

@@ -129,7 +129,7 @@ struct RequestFocusDemo {
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/vNj2jxEwR_2z4-EWBJ31xA/zh-cn_image_0000002628560230.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD507EF37BAC1D880BCA68AD525DBBDC1513794038A276BF8AF5C601FBD39A72 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/vNj2jxEwR_2z4-EWBJ31xA/zh-cn_image_0000002628560230.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2E8A8090C74290DDB125BADF362FE7B6F1701C4A87D71FE9BE3CA93B60CDED "点击放大")
 
 ## 总结
 

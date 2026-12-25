@@ -17,8 +17,8 @@
   |Kill Reason:ILLEGAL_AUDIO_CAPTURER_BY_SUSPEND|未申请合理的后台任务，但是在后台时有录音|方法一：申请[长时任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task) 。 方法二：应用退到后台时，停止录音，参考[音频资源合理使用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-reasonable-audio-use)。|
   |Kill Reason:ResourceLeak:Gpu_rs Leak|应用在Render Service进程内的GPU内存占用超标|排查是否使用高分辨率图片，是否[使用autoResize对Image组件进行降采样](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-texture-compression-improve-performance#使用autoresize对image组件进行降采样)减少内存占用，使用[createPixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#createpixelmap7)或[createPixelMapUsingAllocator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#createpixelmapusingallocator15)接口时是否在[DecodingOptions（解码参数）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-i#decodingoptions7)中设置desiredSize进行下采样解码。|
   |Kill Reason:ResourceLeak:Thread Leak|应用进程的总线程数超标|参考[线程泄漏问题定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/faq-stability-18)。|
-  |Kill Reason:ResourceLeak:Fd Leak|应用进程fd句柄总数超标|参考[句柄泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section9594173320417)。|
-  |Kill Reason:ResourceLeak:Ion Leak|应用占用的ION内存超标|参考[ION泄漏](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section5493141412410)。|
+  |Kill Reason:ResourceLeak:Fd Leak|应用进程fd句柄总数超标|参考[句柄泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#句柄泄漏分析方法)。|
+  |Kill Reason:ResourceLeak:Ion Leak|应用占用的ION内存超标|参考[ION泄漏](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-leak-way#dmaion泄漏)。|
 
 * 存在com.hx.example with pid xxx exit with signal:9日志，表示系统向应用发送SIGKILL信号来终止应用进程。 在该情况下可以在hilog_kmsg日志搜索rss_threshold monitor|cpa prepare memory。
 

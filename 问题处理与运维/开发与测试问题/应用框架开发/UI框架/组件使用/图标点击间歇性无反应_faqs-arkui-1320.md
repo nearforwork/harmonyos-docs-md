@@ -12,7 +12,7 @@
 
 复现问题场景发现点击图标左上角无反应，点击图标左下角正常，利用DevEcoTesting的UIViewer定位发现点击事件的触发范围与图标显示范围没有完全重叠。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9wZpTN0aQAWmD0XyUka8_Q/zh-cn_image_0000002658958851.png?HW-CC-KV=V1&HW-CC-Date=20261224T071146Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E192A680DF347A74C8BC85F4DD7257528818D4AAB7BC068FC146FD9AD9E7115 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9wZpTN0aQAWmD0XyUka8_Q/zh-cn_image_0000002658958851.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DEEFA5F5E4F85030AFA131A3551BC152327D5A335C6651BEBE7F1EB0F6CEF5C "单击放大")
 
 ## 分析结论
 

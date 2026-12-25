@@ -4,7 +4,7 @@
 
 应用从后台返回前台时，视频窗口内容闪过其他内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/K2oTY7Q4SOS8SUy9zR1_3Q/zh-cn_image_0000002628398894.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=7460E6E0B43FDA4C78D47AB48219BE2E0B996A1EF9A89E6B862E76D4A3A0C889 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/K2oTY7Q4SOS8SUy9zR1_3Q/zh-cn_image_0000002628398894.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3ADE364A45908C9B0785945EC46D454B1B4ADC94601A1AE537A0D51CC9E013 "点击放大")
 
 ## 背景知识
 
@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，为Stack组件下的Video组件，且同层组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OhIreg0URLag0w0wB8rmSw/zh-cn_image_0000002658798169.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=03651DB14341AB1679DD32F0A4FA0B3B6B4DE620851320EEACB2AEB90469F0CC "点击放大")
+1. 使用DevEco Testing查看问题组件，为Stack组件下的Video组件，且同层组件为Image组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/OhIreg0URLag0w0wB8rmSw/zh-cn_image_0000002658798169.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69E0262F32081DE75EF66EA6FE3BC45D700C4730DCE191DED73C95B7D0A3A56 "点击放大")
 
 2. 查看该页面的相关设置，发现页面使用了onPageShow和onPageHide在应用进入和退出前台时控制图片的显示。应用退出前台暂停播放时显示静态图片，返回前台恢复播放时又从图片切换到视频，造成视频窗口闪屏。
 
@@ -273,5 +273,5 @@ export struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/YBmnEBm5QZS1z64DPpVuNA/zh-cn_image_0000002628558794.png?HW-CC-KV=V1&HW-CC-Date=20261224T071136Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D20EC87189DFCF30C74E8802D0EC25FA29227A06C8E8DB8CD21AF615BB95B9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/YBmnEBm5QZS1z64DPpVuNA/zh-cn_image_0000002628558794.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2E3A8B30D87A44E585E2D1BCA5424176EA6C78D3C4F176770D8965342E202E8 "点击放大")
 

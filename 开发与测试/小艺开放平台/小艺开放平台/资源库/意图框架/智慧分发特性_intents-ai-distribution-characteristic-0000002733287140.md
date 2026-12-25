@@ -26,7 +26,7 @@
 
 应用/元服务将当前用户已听歌曲共享给意图框架，在意图框架学习出规律后，在小艺建议入口展示歌曲推荐。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9bE2YffgQcmT8JwvtOx68A/zh-cn_image_0000002762846749.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A97585DC38FE64D703922E71FAE85FBD2477DC1280019F8F0D4BA424401CA9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/9bE2YffgQcmT8JwvtOx68A/zh-cn_image_0000002762846749.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C891E92E35B3C3C0EBC75953F0B2ED2C5B2D4611796C91CE7BBC0A64CDD49D9 "点击放大")
 
 ## 卡片展示效果
 
@@ -34,7 +34,7 @@
 
 主要展示元素为：应用/元服务名称、应用/元服务图标、主标题、缩略图、副标题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/A8UloqrMS_iZJqLlGoP2uw/zh-cn_image_0000002763006639.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FC92149B5F74E4F69908530DD6E5C9B47996708F2BE9CD528361BF523D57F2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/A8UloqrMS_iZJqLlGoP2uw/zh-cn_image_0000002763006639.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C287441A097A577ABE1E0A2B2670BE783F7F83E1F1AFC5AA62960D19539AAA8 "点击放大")
 
 卡片展示元素对应意图共享（PlayMusic）的参数如下：
 

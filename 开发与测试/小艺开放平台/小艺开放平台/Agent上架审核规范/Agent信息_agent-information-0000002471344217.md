@@ -62,7 +62,7 @@
 
 图片背景：不透明
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/0cuacHz6TOWM1SX4XbovfQ/zh-cn_image_0000002762821853.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=92844A891AE4FD8BE5A85562EFB2377BF9ACEB60D31E9E6F5D02C6F119E50DF5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/0cuacHz6TOWM1SX4XbovfQ/zh-cn_image_0000002762821853.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1D468FC57933A6B7951ED8FAF817434C7071DEA6DE8DDBE8BE522026C03FCFD "点击放大")
 
 其他图标设计规则可参考[图标设计指南](https://developer.huawei.com/consumer/cn/doc/service/icon-guide-0000002724969358)。
 
@@ -116,7 +116,7 @@
 
 示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PrV60N4QTESiFjB9HoAZJw/zh-cn_image_0000002762981745.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D95282AD67D44ABC6DBD2895009636E45954DA80845812C3B418A608012B4325 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/PrV60N4QTESiFjB9HoAZJw/zh-cn_image_0000002762981745.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2FF1A5F62869F867E0853754F4E9BC53BA7DF6CF7806CF9E7259FA5889649D "点击放大")
 
 **Agent气泡生成内容**
 

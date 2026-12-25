@@ -38,5 +38,5 @@ hdc shell bm clean -d -n 应用bundleName
 
 方案二：保存的数据应用版本与新安装的版本不一致可能导致问题。解决方法：进入"Run">"Edit Configurations">"Run/Debug Configuration"，取消选中"Keep Application Data"选项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/F_S66X_gRvaELcBd-xOpuA/zh-cn_image_0000002624478540.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C49B5B63D07BB9973FE4A0E1153443FECAD8F6444B0A66B292D3DB8470BE4D6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/F_S66X_gRvaELcBd-xOpuA/zh-cn_image_0000002624478540.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B218CE2B091E93BC87D0958D9A93F97E5D532112BFC4D8D0ED869D0BD633580)
 

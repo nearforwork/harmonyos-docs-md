@@ -19,5 +19,5 @@
   ArkTS与ArkUI二者定位不同，是语言底座和上层框架的关系，ArkTS为ArkUI提供类型安全保障和高效运行时支持，ArkUI则通过DSL扩展提升UI开发效率，共同构建完整的应用开发解决方案。
 * ArkTS语言和HarmonyOS SDK/API的架构关系： 在HarmonyOS系统架构中，ArkTS作为核心开发语言，其运行时环境与工具链通常归属开发支持层；ArkUI等上层框架属于应用框架层，SDK则通过系统服务层提供的能力封装形成开发接口；ArkTS语言可以通过import语法加载并调用相应系统能力，让开发者更高效地开发HarmonyOS应用。
 
-* HarmonyOS架构的ArkTS、ArkUI及HarmonyOS SDK框架层级： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/KXFtuSqPQCOcPKG08xC72Q/zh-cn_image_0000002802119545.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A0F30628B44D1404FE643947617E26769D03591CE99391A0E0EBE306E24603 "点击放大")
+* HarmonyOS架构的ArkTS、ArkUI及HarmonyOS SDK框架层级： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/KXFtuSqPQCOcPKG08xC72Q/zh-cn_image_0000002802119545.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E0D79AC1EA73A747EEE9C12D6F9BC4BD764F2D3531EC0D63DEBB341AB836E3 "点击放大")
 

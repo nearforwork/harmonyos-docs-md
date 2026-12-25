@@ -4,7 +4,7 @@
 
 弹窗提示"点击图片可放大"，但是箭头并未指向图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/n_j2c8__TDSEdvj-73X4WA/zh-cn_image_0000002658798189.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=4007999E536B367FCD8432CAB0E24A175E7E0054A8894BE181A48A66FFC46B25 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/n_j2c8__TDSEdvj-73X4WA/zh-cn_image_0000002658798189.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=0814786BF9F7C09315265CF9C5060FCA1E72DEDF8D541BB7C34B7AE78A558C1E "点击放大")
 
 ## 背景知识
 
@@ -12,7 +12,7 @@
 
 ## 问题定位
 
-1. 使用DevEco Testing查看问题组件，该弹窗组件为Popup气泡弹窗组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zQREtwktSjClnJYRFXgBQg/zh-cn_image_0000002628558818.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=84742CF647A6A90FCB812AE93F5433207B82781551B5729FB219638BA661A9CA "点击放大")
+1. 使用DevEco Testing查看问题组件，该弹窗组件为Popup气泡弹窗组件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/zQREtwktSjClnJYRFXgBQg/zh-cn_image_0000002628558818.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F2B7A15E0D1C2BFBE8C32F854CAE96DF0803EB35D1C2591681A710E9AEF033 "点击放大")
 
 2. 查看该Popup气泡弹窗组件的设置，该组件并没有绑定在图片组件上，而是绑定在列表组件List上。
 
@@ -125,5 +125,5 @@ struct ScrollExamplePop {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/iTYuNS2nQTWsDOGhlHHrVg/zh-cn_image_0000002658918135.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBED6D82B434609C3327211F2CEE56C5DFCB31F70F8FD196205F0517FEEA4705 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/iTYuNS2nQTWsDOGhlHHrVg/zh-cn_image_0000002658918135.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=723695BB70C839AD14DC65410312D7B3799E30ED2C3AA0E4AEC112EBF612E48C "点击放大")
 

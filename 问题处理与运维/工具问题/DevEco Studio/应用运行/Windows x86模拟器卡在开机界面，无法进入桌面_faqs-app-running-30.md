@@ -4,7 +4,7 @@
 
 Windows x86模拟器卡在开机界面，无法进入桌面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qophjYmeQhWkvZ06G_QQPg/zh-cn_image_0000002635735156.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F16D8A30FAF741ED3520AD57536A3E3AAA6F5D523378B891DCC2B9669CD8AF6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/qophjYmeQhWkvZ06G_QQPg/zh-cn_image_0000002635735156.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3D024AA1E39A5E23AE86F78057CC8B8CEF57AC8395DE549049DC29948C728B "点击放大")
 
 场景一：
 
@@ -14,7 +14,7 @@ Windows x86模拟器卡在开机界面，无法进入桌面。
 
 本机计算机系统CPU、内存资源不足。
 
-可通过任务管理器，查看当前运行模拟器时本机CPU、内存占用，若发现CPU或内存占用过高时，可能导致模拟器无法启动。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/UIEvyPbkTxOppR3bVQ6Jvw/zh-cn_image_0000002666054267.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7ACE21088B07A6D794D06CFFA742EB3C4C3DB4E9E66F8842EE5BCD2925E0465 "点击放大")
+可通过任务管理器，查看当前运行模拟器时本机CPU、内存占用，若发现CPU或内存占用过高时，可能导致模拟器无法启动。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/UIEvyPbkTxOppR3bVQ6Jvw/zh-cn_image_0000002666054267.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF7D0575B15349C6F7AD78D3683B5F04FB66862C8DF4E39719850BFEA9497FD6 "点击放大")
 
 **解决措施：**
 

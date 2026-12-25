@@ -12,7 +12,7 @@ component = driver.touch(BY.xpath("/root/Navigation/NavBar/NavBarContent/NavRout
 
 工程组件结构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L7kAOTtjT529_W4yi9o5Dg/zh-cn_image_0000002658928757.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D42B5B3FFA0B87F407A1BCD8B07AE024D3B36564E9579028F4E30910631E5B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L7kAOTtjT529_W4yi9o5Dg/zh-cn_image_0000002658928757.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=39CC664720E34EC567186F04D944BBCF2CE0894ADD039D658919213D976D3A3B "点击放大")
 
 ## 背景知识
 

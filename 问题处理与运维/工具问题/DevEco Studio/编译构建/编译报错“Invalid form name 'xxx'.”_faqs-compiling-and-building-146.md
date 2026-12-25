@@ -8,7 +8,7 @@
 
 在insight_intent.json中配置意图框架时，formName必须是form_config.json中已配置的forms之一。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/BdEqs4FvTMip6NStxGFNnQ/zh-cn_image_0000002654837943.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D7B7E4CCC92ED05C4694395F59EB37D24D3848BABDB1BD6430F25A64D5BD8A3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/BdEqs4FvTMip6NStxGFNnQ/zh-cn_image_0000002654837943.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=916DC9448D553ECF6DEF8211B8321E30FDB09B728272FCBD12C2CB75CC5C3EFF "点击放大")
 
 **解决措施**
 

@@ -1,8 +1,6 @@
 # 面包屑导航效果实现常见问题
 
-**Q：如何在HarmonyOS中实现面包屑导航的效果，具体演示如下：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/3LfwWFndRwm-GjVrwOK3SA/zh-cn_image_0000002772839722.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F176891977987CF72402450B229A928897E5D804B62B53D4B64CBED856FDE8 "点击放大")
+**Q：如何在HarmonyOS中实现面包屑导航的效果？**
 
 **A**：实现面包屑导航效果的步骤如下：
 
@@ -91,7 +89,7 @@
            }
          }
        } else {
-       // 获取页面当前数据
+      // 获取页面当前数据
          for (let i = 0; i < transformedData.length; i++) {
            const item = transformedData[i];
            if (idType === 'province') {
@@ -115,7 +113,7 @@
        }
        this.contentList = [...contentItems];
 
-      // 获取导航数据
+     // 获取导航数据
        if (!idType) {
          this.titles = [new MyTabBean(name)];
        } else {
@@ -203,7 +201,7 @@ struct BreadcrumbTab {
  // contentItems为页面数据，titles为导航栏数据
   getDataByIdType(name: string, idType: string | null, idContent: string | null, index?: number) {
     let contentItems: ContentItem[] = [];
-    // 获取页面初始数据
+ // 获取页面初始数据
     if (idType == null) {
       const seenProvinces: object = Object();
       for (let i = 0; i < transformedData.length; i++) {
@@ -219,7 +217,7 @@ struct BreadcrumbTab {
         }
       }
     } else {
-     // 获取页面当前数据
+      // 获取页面当前数据
       for (let i = 0; i < transformedData.length; i++) {
         const item = transformedData[i];
         if (idType === 'province') {
@@ -243,7 +241,7 @@ struct BreadcrumbTab {
     }
     this.contentList = [...contentItems];
 
-   // 获取导航数据
+ // 获取导航数据
     if (!idType) {
       this.titles = [new MyTabBean(name)];
     } else {
@@ -299,8 +297,4 @@ struct BreadcrumbTab {
   }
 }
 ```
-
-运行效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nP1w2jYCTUiuCsj5DIOPBA/zh-cn_image_0000002772679748.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=600F77C52BD643F0BCE133BFC4727EEDEDAFD20DAC1E62287A1B18573A8E6EAC "点击放大")
 

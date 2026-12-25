@@ -34,7 +34,7 @@ struct NavigationPage {
 
 异常效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jlq4oc8CSkiWmG6AhQvLrQ/zh-cn_image_0000002658843523.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7240F3637D9FF15D0DC3F243CA1B52582C64469D810F6895DC524BD969BA0C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/jlq4oc8CSkiWmG6AhQvLrQ/zh-cn_image_0000002658843523.png?HW-CC-KV=V1&HW-CC-Date=20261225T062442Z&HW-CC-Expire=31536000000&HW-CC-Sign=C63BA3D244A75C1D5D88AD98B4065F9D2830C64E803508D01B3880543BC13813 "点击放大")
 
 ## 背景知识
 

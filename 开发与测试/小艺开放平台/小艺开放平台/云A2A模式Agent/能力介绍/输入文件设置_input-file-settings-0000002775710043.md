@@ -4,7 +4,7 @@
 
 **照片设置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gG53kHN9SuGZvGsH-PDIQA/zh-cn_image_0000002775790241.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EADF24B98E6339E7699F0A45070E8A24E0017C1B6B3B3CD418DFA7D4BF063BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gG53kHN9SuGZvGsH-PDIQA/zh-cn_image_0000002775790241.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D06D5319DD1498CC689567F820645A30809FCB1AC3E4DBF9CDB2C83BC4A0035F "点击放大")
 
 **支持上传照片**：开启后，用户可发送本地图片。支持格式：JPEG、JPG、PNG、BMP、WEBP。
 
@@ -19,7 +19,7 @@
 
 **文件设置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/50YgvVsuTk2B591JQ6Ux0Q/zh-cn_image_0000002746111092.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=E107A6ABD32966D5C25A3ED55113B440CE42656A2F3AC5ECADA6A8E9725FBF1A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/50YgvVsuTk2B591JQ6Ux0Q/zh-cn_image_0000002746111092.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF53B8EFB4C2187DEF8E5A82D7E4D339B9A2B8195A296FC4AC4034A37D5E1F3 "点击放大")
 
 * **支持上传文件**：开启后，用户可发送本地文档。支持格式：pdf、doc、docx、txt、ppt、pptx、xlsx、xls。
 * **发送方式**：支持"直接发送"或"进待发送区发送"，逻辑与照片设置相同。
@@ -27,7 +27,7 @@
 
 小艺APP内用户使用该Agent时的效果如下，可发送图片和文字。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/6lq4mKUYTJGGJFjTB6Ashw/zh-cn_image_0000002778685675.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE67B600B5BBAD5502D128A52503B351CDF57CFE87E5E8863CA7748486933117 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/6lq4mKUYTJGGJFjTB6Ashw/zh-cn_image_0000002778685675.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=14EADEF096BB758E378561B32C8C17BBC3B4893A13C47F13C24146B82BC92AE7 "点击放大")
 
 小艺发给Agent Server的报文示例如下，详细的报文格式见[发起会话](https://developer.huawei.com/consumer/cn/doc/service/message-stream-0000002763022677)
 

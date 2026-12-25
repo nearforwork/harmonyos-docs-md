@@ -6,13 +6,13 @@
 
 1. 多个页面就会出现多份重复的定义CustomDialogController代码。
 2. 一个页面需要定义多个自定义弹窗时，会出现多份重复的CustomDialogController定义代码。
-3. 相同的自定义弹窗在多个页面使用，每个页面都需要去定义CustomDialogController，造成大量代码的重复。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Clqu_DXeSDiI0IJ7S5auuw/zh-cn_image_0000002628399752.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA06C6268222DFCD97C3C57D4C9FA167D8BFA7678CC607BCF0AB0915E064055)
+3. 相同的自定义弹窗在多个页面使用，每个页面都需要去定义CustomDialogController，造成大量代码的重复。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Clqu_DXeSDiI0IJ7S5auuw/zh-cn_image_0000002628399752.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B719705F7199BA8B04C9166E2C79D72E614E02E7EFC1E8B3E06DD74303B22B)
 
    综上，重复的定义CustomDialogController代码会影响开发者的开发效率以及代码的整洁。
 
    效果预览：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/r8ddnieHTUGgqsjrS8olxw/zh-cn_image_0000002658799019.png?HW-CC-KV=V1&HW-CC-Date=20261224T071138Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF8CDA3C0897A7F9C68DBD477312F4318208A9007667B87F1A1254406C636D6E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/r8ddnieHTUGgqsjrS8olxw/zh-cn_image_0000002658799019.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7FB417D7F388E2654FFAFE902BBFD49C544C9A621AD4E8EEDD1414B95B2DFA "点击放大")
 
 ## 背景知识
 

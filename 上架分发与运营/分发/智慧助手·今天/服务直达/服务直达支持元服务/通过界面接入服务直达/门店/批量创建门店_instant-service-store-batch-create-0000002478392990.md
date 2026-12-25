@@ -2,10 +2,10 @@
 
 1. 在服务直达主界面，选择"门店"页签，点击"批量新建"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QNL6CWMKRbGFn1IsKyTO7w/zh-cn_image_0000002765587228.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4CD0D1A0B9C8027394BCB8C305D2F53597FE5618CDDEE13C9168F11337A3C3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/CJ206v_gQkm84jmzOQkVCQ/zh-cn_image_0000002765587228.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D413CB6FDDC230AEC7F9F70A8B424BADC46DE7183C48D7902ADAEA3F093BED "单击放大")
 2. 点击"下载导入模板"。 开发者需按照导入模板要求填写信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Z4D6yibtRGmgB-eWt7RJ-g/zh-cn_image_0000002722801432.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2F6EDF029A6E56B501E9F1C93BBF9B1A2EAE20E3609B79BCA37B7283F1087A7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/8_ND3fJdSWmSDXyp1jj3og/zh-cn_image_0000002722801432.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3A6E6606AC0E0E84CC66818A2FAA22F2EE75F19EBD710E4BDC54BA4C430731 "单击放大")
 
    |字段|定义|是否必选|
    |:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---|
@@ -27,10 +27,10 @@
 
 3. 点击"选择文件"。 选择保存后的表格文件。点击"上传"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fGbkzqi7Sp6J5pvg8gRvow/zh-cn_image_0000002752561131.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E82D2BDAFB0DAA13371B7B797232B12B4F665296BD488BA4071802F7AA9F02 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/hWMxoGZWQiiWqNrIA0hqiA/zh-cn_image_0000002752561131.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F1C5CCE65BCFBAD5F81A9589E8773DCB0BAF6ACC233D701C8F2630849389BE "单击放大")
 4. 上传完成后，可在导入弹窗中稍等片刻，查看导入结果。 此页面可查看导入成功数、导入失败数，并可点击"下载结果文件"下载以查询导入失败的原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/mBG9TJ_6TfSHenQIdov3Uw/zh-cn_image_0000002722961352.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D8131A8EDB3BDFBE1DCCA3756D5DD429CF43641F7621AE714F019D414A308E2 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/gzmkRUQlQ5GTV9CmNlzTGA/zh-cn_image_0000002722961352.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C4A9D917861FC335F15D6AC636FA143FA397C2E772F62041C719E5500A9BCB "单击放大")
 5. 导入完成后，可在门店列表中查看门店状态。
 
    |门店状态|说明|
@@ -40,5 +40,5 @@
    |待审核|商家提交门店信息后，若平台尚未完成审核，门店状态变更为"待审核"。|
    [**表2**门店状态说明]
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/dOZ3CSLESHWS7BxvTwyRKA/zh-cn_image_0000002752481233.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC1C01740183F1BF4E24F27936FA0DE7E80F11403E73F0C41328027651C1785 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/v9ZZK339SYKBBM533q6D6w/zh-cn_image_0000002752481233.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF1102E28FC3AEF5E03C0EB3299CDD11ED05860F5214041324BC19BCF044751 "单击放大")
 

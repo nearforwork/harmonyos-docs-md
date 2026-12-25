@@ -16,7 +16,7 @@ H5活动页、资讯页与ArkTS详情页阅读后，需把链接、正文、长�
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/LRSLaqGVTaOYDqvOrKOngA/zh-cn_image_0000002792682702.png?HW-CC-KV=V1&HW-CC-Date=20261211T013500Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD69A2052BF764254420C6545BAA504DA2AF95D162B86A8A8E4993DE927E858 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/LRSLaqGVTaOYDqvOrKOngA/zh-cn_image_0000002792682702.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BBCB719FBEF7C84CFE428DCDAA5993B7AE1D5F6FA4BED718F4E3919C92E3F4 "点击放大")
 
 ## 实现思路
 

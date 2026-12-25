@@ -284,7 +284,7 @@ CustomDialog内嵌Web组件软键盘避让方式不符合CustomDialog软键盘�
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/tBsI-ZQ8Sd2VroOTxyy4iQ/zh-cn_image_0000002081928036.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=055F0741CCCBEE40DC1741FA5F214074809EAE78A4B584735D7C6CCA8835F073)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/RmG3Bls1TSuW_plC4visdw/zh-cn_image_0000002081773264.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F6DE3289F6DF25515EF58743B48DCD51A1BF4E0AA46CA0888F43200EDC87FC)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/tBsI-ZQ8Sd2VroOTxyy4iQ/zh-cn_image_0000002081928036.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=53751BF8CE6B341E2CFE5B18CC7F1B6B80048C7D281D54E6E09B305BA7485533)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/RmG3Bls1TSuW_plC4visdw/zh-cn_image_0000002081773264.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60D3833AC8AA34F4FF636D6D045CE133ED0BD68896CF163D029CC481D712552)|
 
 **起始API Level**
 
@@ -472,7 +472,7 @@ SystemCapability.Security.Huks.Core为必选基础能力，SystemCapability.Secu
 
 2. 新增输入法Extension与应用的主入口的共享沙箱，基础访问模式下输入法Extension对共享沙箱只读，完整访问模式下可读可写；应用的主入口对共享沙箱保持可读可写。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/b0YmDD_GSwS4jdqLewEfbg/zh-cn_image_0000002117367217.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E84D39730A831A8BA295B38815DC29FE79CAC1343D287BDF59805B9EAEF4AB2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/b0YmDD_GSwS4jdqLewEfbg/zh-cn_image_0000002117367217.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2A50AD4DB5384F7BF9E8269E7B062DDD559314DFAB798DA63BFF752D99F62A)
 3. 基础访问模式下，输入法应用Extension进程无法拉起其他Extension应用进程以及其他UIAbility。
 
 4. 基础访问模式下，输入法Extension进程会受到系统管控，不能使用涉及访问或泄漏用户个人数据的各种接口，同时无法将数据传递出进程。管控功能包括但不限于：网络、短信、电话、麦克风、定位、相机、蓝牙、壁纸、支付、日历、游戏、扬声器、Wi-Fi、剪切板、多媒体、联系人、公共事件、系统账号、健康数据、地图服务、推送服务、融合搜索、共享内存、分布式特性、广告设备标识等。

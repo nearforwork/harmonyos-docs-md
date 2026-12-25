@@ -4,7 +4,7 @@
 
 在搜索框组件中，当用户输入内容触发搜索建议时，下拉列表需要点击两次才会消失。正常情况下，点击一次即可关闭下拉列表。该问题导致用户体验不一致，且不符合常规交互预期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3JBlLpElQLqM-378jVkoIw/zh-cn_image_0000002658798187.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81B9D02F43A8F1FC0D2B118053C78B3B93595CF6F4C8AFA5656143E76B23F72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/3JBlLpElQLqM-378jVkoIw/zh-cn_image_0000002658798187.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FDBC377CA53937918A3FAFDD09CC3F8FE9C06E5D40ACAD5E19796EB3A862E9 "点击放大")
 
 ## 背景知识
 

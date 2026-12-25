@@ -420,13 +420,13 @@ node scripts/<domain>-query.js [业务参数] --channel <渠道> --surface <界�
 
 2. 录入开发需求，指令示例如下：**基于本次上传的MD规范文档，完整开发同程程心Skill，严格遵循文档内所有接口字段、调用规则、认证流程与输出规范，补全所有领域接口的TS实现文件，完成整套Skill全流程开发落地**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/tOHRNVNPSPyrNABqfK92Kw/zh-cn_image_0000002778813083.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1A1E673E08912A3B4832842D05F0B9853E6EC6800E14E6F920509F0743C6FF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/tOHRNVNPSPyrNABqfK92Kw/zh-cn_image_0000002778813083.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2436167ED5FF25BF7078CBC97693A3EE28C733E3A4A58B550A53B753BD654AD2 "点击放大")
 
 ### 步骤二：开发交互与问题澄清（核心选型）
 
 Vibe Coding会基于开发规范自动生成核心疑问，需结合业务场景与环境现状完成选型确认，明确技术落地标准。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SQ3pzvrtTp6w8coCA1dWgQ/zh-cn_image_0000002749374014.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE66734B145C52E0C5DF213F39612039D267174DFD4E0B60263DE0BC84DEC374 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/SQ3pzvrtTp6w8coCA1dWgQ/zh-cn_image_0000002749374014.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D37F01D84A28B205FDC2562F31DDAEA7366EB62EC2A13595E16374CA3A80F2 "点击放大")
 
 ### 步骤三：生成结果合规校验
 
@@ -437,7 +437,7 @@ Vibe Coding 自动生成全套Skill代码、TS接口实现文件及配置文件�
 * 输出规范：验证卡片渲染、数据返回、预订链接展示、错误处理逻辑完全匹配既定标准；
 * 代码规范：确认所有接口均为TS实现，代码结构清晰、参数类型定义完整，无缺失、错配问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/MffghwCaQSWhBOFT8TBbKA/zh-cn_image_0000002749214132.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C5EDB432424165CA62A400510CB053DFFBAAC5FB8EF001B6A7F5A940AFF1ABF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/MffghwCaQSWhBOFT8TBbKA/zh-cn_image_0000002749214132.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=905D7F6BBBBBBA9499EBC33580B4057DD9E9A604F404FE818E10EEE2EDA30A56 "点击放大")
 
 ### 步骤四：真机测试
 
@@ -447,7 +447,7 @@ Vibe Coding 自动生成全套Skill代码、TS接口实现文件及配置文件�
 * 参数缺失、接口无数据、网络异常、凭证异常等边界场景测试；
 * 页面渲染、预订链接跳转、数据真实性全量验证，确保线上交互效果符合预期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/NcZ8rayqTHuwaixWUVJWeg/zh-cn_image_0000002795451999.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65514DD3CFD1C57A8878FC88B486DBE47D0A0E6FCFFD02C1C8B27405A1F7EBF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/NcZ8rayqTHuwaixWUVJWeg/zh-cn_image_0000002795451999.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C90F7237244C767DEA07EEE104402060244A7691FE0DE56C4B4FEB6C6D6F456 "点击放大")
 
 ### 步骤五：审核上架与发布
 

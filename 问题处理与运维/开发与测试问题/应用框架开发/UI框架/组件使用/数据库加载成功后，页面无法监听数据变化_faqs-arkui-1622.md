@@ -13,7 +13,7 @@
 
 页面刷新逻辑如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/wPUpBk5jQNiPwJh6f2Mw4w/zh-cn_image_0000002628617572.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=E51931A3092A2BFBC58DF49EB366F7C6DCBAE632DD1E2C2B87EA130B4A3E2253 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/wPUpBk5jQNiPwJh6f2Mw4w/zh-cn_image_0000002628617572.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FCEA5D861E6EBD565471CDC683775A6F98C17E04C6F9F6329A25F7E13ABE0D "点击放大")
 
 ## 解决方案
 

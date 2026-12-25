@@ -26,7 +26,7 @@ struct TextIndex1 {
 
 例子中'\n'并未实现换行：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Pw0-HdkcRwaPTXc4tkWRJA/zh-cn_image_0000002628597978.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED8125106E0AB191AADC11CAE911D21AD07FB3EA58F9F35E9B463A2D6C8982C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Pw0-HdkcRwaPTXc4tkWRJA/zh-cn_image_0000002628597978.png?HW-CC-KV=V1&HW-CC-Date=20261225T062441Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC713D52EFC373D5A3B11889B07712D5576ECDC5F04EA073C57E35909F14605 "点击放大")
 
 ## 背景知识
 

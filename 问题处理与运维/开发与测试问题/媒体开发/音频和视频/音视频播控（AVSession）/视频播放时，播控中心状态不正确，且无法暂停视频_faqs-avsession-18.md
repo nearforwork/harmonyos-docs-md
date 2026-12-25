@@ -6,7 +6,7 @@
 
 可以参见如下现象演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/PKDdLNSFR-qqcjK84ObLMQ/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261218T030523Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE46A3A640D15AD33B734205EE6E2AA901D400887BC592107DFC5CE3233F9F81 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/UpWrjGf8Tnmi_vcn7tPkmg/zh-cn_image_0000002658912001.png?HW-CC-KV=V1&HW-CC-Date=20261224T071148Z&HW-CC-Expire=31536000000&HW-CC-Sign=5605A158D6DEF373B2059550DF586888ED0965AAC9BA167F94637E18C1EF01D8 "单击放大")
 
 ## 背景知识
 
@@ -43,7 +43,7 @@
 
 根据视频播放的情况，采集当前视频的播放状态（state）、播放位置（position）、当前媒体播放时长（duration）等信息，并通过setAVPlaybackState同步给播控中心。
 
-参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-vdeocast#section537628143614)：
+参考如下代码示例，相关完整的介绍参见[播控中心控制应用播放](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast#播控中心控制应用播放)：
 
 ```ts
 public setAvSessionPlayState(playbackState: avSession.AVPlaybackState) {

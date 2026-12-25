@@ -12,7 +12,7 @@
 
 ## 问题定位
 
-1. 通过UIViewer工具可以发现应用通过Video组件实现了视频播放，并通过Image组件作为暂停标志进行显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/8Ue6m2boT82wPeBvSb56SQ/zh-cn_image_0000002658790895.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB6397A994DEC5155034BADABE64C1F69984A97C66DE20A4BE5108A4B273AA90 "点击放大")
+1. 通过UIViewer工具可以发现应用通过Video组件实现了视频播放，并通过Image组件作为暂停标志进行显示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/8Ue6m2boT82wPeBvSb56SQ/zh-cn_image_0000002658790895.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=0025B3916F88ED2FBE170ED79D88E378E8064353AFC11927581D5A2DF51F681F "点击放大")
 
 2. 在HiLog日志中通过搜索media_service和pause关键字发现应用多次设置pause状态，即使当前已处于pause。
 

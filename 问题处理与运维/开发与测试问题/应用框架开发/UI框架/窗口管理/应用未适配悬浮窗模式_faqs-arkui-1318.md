@@ -100,5 +100,5 @@
 
 ### 问题三
 
-在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#section16977171113215)。
+在module.json5文件中abilities标签里preferMultiWindowOrientation配置项配置支持横向悬浮窗的设置。（默认为竖向悬浮窗）可参考[官方示例](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-multi-device-window-mode#视频或游戏类应用在横屏模式下开启悬浮窗若应用未适配横屏悬浮窗可能会导致内容显示不全影响用户体验)。
 

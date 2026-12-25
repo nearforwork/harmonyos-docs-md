@@ -5,6 +5,6 @@
    * 没有勾选任何门店时，点击"导出"可导出全部门店。
    * 勾选了门店时，点击"导出"仅导出已勾选门店。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Gw0YZz_mRtSGkkZFf3I_kQ/zh-cn_image_0000002722801450.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E973F21CC582B41282DB1BD07606072465DB4FF1A377A031B19F0B7AE97CE205 "点击放大")
-3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/zyfos-ADRfyun5_A5MOQxg/zh-cn_image_0000002722961378.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F839FD2B0E82CBBE85EBDD1286A9502F812A4DBD8ECA9BA3C626F3C5008B2E0 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8fACKfqyTfaFIzGct6Rbqw/zh-cn_image_0000002722801450.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AFDD2404554ACA2EA3BAB90D4C970D28DB4116D9D7D9C4718A474900A82C80B "单击放大")
+3. 导出完成后，点击"任务管理"，下载导出结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/YzNVTDvNT1G4A7oifLbZgw/zh-cn_image_0000002722961378.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C66E48B3304B79E3CC324961274DBD0C00D2F1B4CBEB0612CDA0B90813D13C1C "单击放大")
 

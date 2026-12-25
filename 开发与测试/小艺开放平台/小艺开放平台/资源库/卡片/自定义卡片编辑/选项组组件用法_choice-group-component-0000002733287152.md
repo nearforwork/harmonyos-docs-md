@@ -8,21 +8,21 @@
 
 新建的选项组默认包含三个选项，可为选项"选中时"、"未选中时"状态分别设置不同样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/lVx8RGabQDqlRnrpWBGShw/zh-cn_image_0000002763006713.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=228C909D7B99064464E91E1F4466D7B26F248BE1A6217D12986C80E1A6F47BB0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/lVx8RGabQDqlRnrpWBGShw/zh-cn_image_0000002763006713.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E32B2C9D54E0232282719338051AD493A835C56260673D0E49198271901237 "点击放大")
 
 选中选项组，可对选项进行拖动排序、新增选项、编辑选项和删除选项，也能点击画布中复制按钮，复制单个选项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/GBqiO1rgTI2oMX0LM6Ymqw/zh-cn_image_0000002733447186.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2BB7F872BC9678692818FCCC94A3E658BFEC98A1C87CCC8CDFE71DF9F6388A0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/GBqiO1rgTI2oMX0LM6Ymqw/zh-cn_image_0000002733447186.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6929616C6C11D2F318FD28135A0A15BC117A7C0AE9428CBB27791A5759246D "点击放大")
 
 点击编辑按钮，对单个选项进行配置。左侧带红色*号的为必填项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/RUmTthxSTw-REBi1ITSa3w/zh-cn_image_0000002733287310.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8713FFD7C8A2AFC33F36ACA64049D2FC5597EE63DC0C3D0AFDDEF8CA064DF2DF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/RUmTthxSTw-REBi1ITSa3w/zh-cn_image_0000002733287310.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48335FF2ED261FE11F38F9F25EEFBDCAF5DBDEC4481B5F3D4D4E353F0957C56 "点击放大")
 
 2、绑定变量
 
 与列表组件相似，可以给选项组绑定数组变量，来遍历生成选项，此时每个选项的选中时、未选中时状态样式是一致的。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/dqXXyUrlRlCAx77ZB4PM_w/zh-cn_image_0000002762846831.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72320E0BD98E935A6F68C4E362E07AC7440C9F35555A9E0A2884BB349C146F3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/dqXXyUrlRlCAx77ZB4PM_w/zh-cn_image_0000002762846831.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9903FE074892DA253EDC2BC643A6EC8E5EE754A6ECDEC43284956607DF851E73 "点击放大")
 
 二、功能介绍
 
@@ -32,7 +32,7 @@
 
 2、提供水平和垂直两张排列方式，根据需求自由设置水平和垂直的对齐方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZsGC5cnCTliIKGGIl1P-tQ/zh-cn_image_0000002763006719.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EB9D2B18C15A2B07A72275113648F2E4F49378ECB11C38CD70C4DA4A9FF27AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/ZsGC5cnCTliIKGGIl1P-tQ/zh-cn_image_0000002763006719.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=50D49F99DACA210733F95E13F36109A6759B9CF699117B61D58DBDA2FD7EBB7E "点击放大")
 
 3、可交互
 
@@ -44,9 +44,9 @@
 
 预期效果：选择大熊猫，默认文本变为对大熊猫的种类（科）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-2WGyP2HScGM0IWmeJVM2g/zh-cn_image_0000002733447192.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=095FD0C1B1AB92AF2EC9A274854EE846B209215985F325E77C4C8D6A83A70509 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/-2WGyP2HScGM0IWmeJVM2g/zh-cn_image_0000002733447192.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F566D3FD4933D738750BC737EBCEB687B27743B1BCB0628434048C634944B357 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2kqOZzoVQl6rntF456kz8w/zh-cn_image_0000002733287314.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=B12EEF61B4EAC003600BFF8AC3936115FB79E9F8ECBC8316D5D1E429F65213D0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2kqOZzoVQl6rntF456kz8w/zh-cn_image_0000002733287314.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4867044B4C369F9B34C69D5AEC9A93264B6DDEBE7895800884C78A6E36EB309 "点击放大")
 
 步骤：
 
@@ -54,17 +54,17 @@
 
 对选项进行配置，选项名称动物名称，选项值设为对动物种类（科）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Ghn_EODTSK2-9sJCCXvLTA/zh-cn_image_0000002762846835.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=558B20EA30E7653BF1CA032A75302EFC89FB899295B566A484329FB2297D5200 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Ghn_EODTSK2-9sJCCXvLTA/zh-cn_image_0000002762846835.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB4592D0F2EEC251735802ADCC9EF0DF8C2E9F9EFF67CA976F7BDDB17E51642 "点击放大")
 
 给文本组件绑定上字符串变量description。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8rIgCNwLQ2mSTpo7Klk4kg/zh-cn_image_0000002763006721.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=D45A2AE68365ABC77099EC846E0B653415520CFF9295452E79ED38AF4EF1A1F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/8rIgCNwLQ2mSTpo7Klk4kg/zh-cn_image_0000002763006721.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=211E3EDEBFFC3456050EC45E40A5F7BE6E1B8592289E76A9BA8ED6C7A7E7BE57 "点击放大")
 
 对选项组进行变化时事件配置，执行动作选择设置变量值，变量选为文本标签绑定的变量description，变量值选择组件变量DualSelect-0。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rlCnZOBnRweoBterWb8MAg/zh-cn_image_0000002733447194.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=50130E7B9301D11244450079C174CDA509D21C941945BB8C88902ABDF8B3CBF3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/rlCnZOBnRweoBterWb8MAg/zh-cn_image_0000002733447194.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0D7BA23ADA8C56DBEC33885F9B8530047C762E509CF80B1F38951FEBFC7C703 "点击放大")
 
 如果此时是多选模式，两个选项都被选中，默认文本就会变成是两个选项值以"，"拼接的情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6AO7w9iSQZGUa4TUxNBeXg/zh-cn_image_0000002733287318.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD73B8EEA76216586648486C4C9D0CEB70E20626B3C50ACF6808BAE0CCE1C980 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6AO7w9iSQZGUa4TUxNBeXg/zh-cn_image_0000002733287318.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=605F1397C66E9E84E70A87CB981B6B14BAE60E26F803401E7E4D92C7376227BB "点击放大")
 

@@ -4,23 +4,23 @@
 
 **A**：问题现象
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sVzR_YSgR3SofdYDXPyJhQ/zh-cn_image_0000002802062937.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=12DBB25141CFB425EB4CA1C140C83D04F9956BFCF39A7A820A108D407F796FEC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/sVzR_YSgR3SofdYDXPyJhQ/zh-cn_image_0000002802062937.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE4BC58C063AB39F96B03A272F23ECE9ED6DEA21484D0D8F6FC42221AA217396 "点击放大")
 
 问题分析
 
 报该错误，可能是build-profile.json5文件中未添加"targets"配置，Module Target下为空，工程同步失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/mPBMP2WMSUGAABz-TW7A0A/zh-cn_image_0000002772863194.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B61B708258967ABA14A92922EB6E8F2C63DA0193C403184687115D78A81C1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/mPBMP2WMSUGAABz-TW7A0A/zh-cn_image_0000002772863194.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=58611CD4C35EBB1E69497209AD50AFE6BB03D5F525297AE19D4BFF1E1A513CD8)
 
 解决措施
 
 需要在模块级build-profile.json5文件中添加"targets"配置，点击"Sync Now"，待完成同步后，即可解决该问题（确保工程同步成功）。具体配置如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b3ho4zpIQGWS--Z7w2EJ4A/zh-cn_image_0000002772703212.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E25FBE5A0B7A8452E9D72C7DA109571C69B6223B4A7B83C8366057C526A81B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/b3ho4zpIQGWS--Z7w2EJ4A/zh-cn_image_0000002772703212.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD8B290A08539342CF04373F5FA09E69CCF0D676FF0DCFC162E59C5B65C27F9 "点击放大")
 
 **Q：在启动调试或运行应用/服务时，安装HAP出现错误，提示"compatibleSdkVersion和releaseType与设备上的apiVersion和releaseType不匹配。"如何解决？**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EqTW-JgATFuRtdU0om2sDQ/zh-cn_image_0000002772703214.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=3742BA61EEA66A6043BB1C734B9BAC3095776C08AAF8AE77231DFFAC6B9E6446 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EqTW-JgATFuRtdU0om2sDQ/zh-cn_image_0000002772703214.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=591D450568B007FA2BCEFC0920BE31FF3FA2B5D6D52777BB39097050E87D5C9E "点击放大")
 
 **A**：出现该问题是因为当前工程配置的最低兼容版本高于设备镜像版本。
 
@@ -28,9 +28,9 @@
 
 方法一：请升级设备镜像版本以匹配当前工程版本。在系统设置界面升级设备系统。
 
-方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GBfqUMQPR8-R6JCocAhDdQ/zh-cn_image_0000002802143057.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=0033E41224ECE154F4009B0533DE1DE8344A1605C34D49CC478348A604D2CB11)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
+方法二：降低工程的API版本，点击DevEco Studio右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GBfqUMQPR8-R6JCocAhDdQ/zh-cn_image_0000002802143057.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=605BCED826416F48C1362D426E1C598A6030C635829D768A478FAECDE1345AF0)，Compatible SDK选择更低的版本号，以兼容设备的API版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/WitEDvKHTrKoVDvUd_3ZlQ/zh-cn_image_0000002802143061.png?HW-CC-KV=V1&HW-CC-Date=20261224T062308Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F962CDE76373678A117FED66A92E114B77E79F7667EB432B009C7061D901A6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/WitEDvKHTrKoVDvUd_3ZlQ/zh-cn_image_0000002802143061.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA38F9348D585C16245119429258CD23C13A86A18D881FEA8433A88C31C9BAD "点击放大")
 > 说明
 >
 > * 如果执行命令后返回"Fail*F* *ai* *l* ExecuteCommand need connect-key? please confirm a device by help info"，可能是连接了多台调试设备，或者模拟器和真机同时使用。

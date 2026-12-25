@@ -4,7 +4,7 @@
 
 应用启动时动效异常，启动图片未铺满屏幕，周边有空白。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/eEkPAfYKSya3JUJvNdPbyQ/zh-cn_image_0000002628789130.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E4D30EE6E58BB7B25A1A786F2973C29CAEEBA49ECEE579CFBDAB278EE45B04C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/eEkPAfYKSya3JUJvNdPbyQ/zh-cn_image_0000002628789130.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B6B948C6E1B515B565C48DD9EC52BC5BD893FD62AB09E72EE1B625678B827E "点击放大")
 
 ## 背景知识
 
@@ -32,8 +32,8 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/OpcoYTVSTMWfO-D333TyIA/zh-cn_image_0000002658988441.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C190AD3CFCA135D85A8C29D5DEB29EEFE4A6B9D2688B2C42E506FB5EA4E4349 "点击放大")
-2. 在系统设置中查看屏幕的尺寸，启动页图片的大小与屏幕尺寸不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hwxCcUeoTQWOzMwWVE-wlw/zh-cn_image_0000002628629220.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=833029576F4BADDB9678F4A1622594025354DA8D7D1FCFBA6F5DC8EEC21E2E6E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/OpcoYTVSTMWfO-D333TyIA/zh-cn_image_0000002658988441.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0BA086B8CA66373396D7E803B1156EF5317D9A8E7BFB811A45693C0282CF213 "点击放大")
+2. 在系统设置中查看屏幕的尺寸，启动页图片的大小与屏幕尺寸不一致。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hwxCcUeoTQWOzMwWVE-wlw/zh-cn_image_0000002628629220.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=14930771016BDC0024B1F168EA1FDA76D62B5183EE57F95D8311D3F1C9BFCA25 "点击放大")
 
 ## 分析结论
 
@@ -165,5 +165,5 @@
 
   效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/El6Q2QwrRYSt5LBNOCiIjg/zh-cn_image_0000002658868495.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6CB1F9EC443A3E565F10742C8D5FA69AA43D1B32421544A9B91FE2528847A43 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/El6Q2QwrRYSt5LBNOCiIjg/zh-cn_image_0000002658868495.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=33800D09FDBAA58B4F287C0E83BAC1C770FDA8B560230FDC02F5821928F29DD6 "点击放大")
 

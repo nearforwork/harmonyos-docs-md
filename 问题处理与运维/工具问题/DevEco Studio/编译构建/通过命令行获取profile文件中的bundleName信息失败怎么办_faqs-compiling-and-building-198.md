@@ -4,7 +4,7 @@
 
 搭建流水线时通过cat命令行查看获取profile文件中的信息为乱码，没办法校验bundleName（包名）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AnNRCzcGRP6GjjERg5ulyg/zh-cn_image_0000002658808545.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=11CAEFC5E998046DBDE5F86F0E22229C0261D291EE6067676E152B297FD02F05 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/AnNRCzcGRP6GjjERg5ulyg/zh-cn_image_0000002658808545.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=2534071DD7BCE980F3F2F926C90A0E0903F4DD67F4337C84DD7F9392A2B641DD "点击放大")
 
 ## 知识背景
 
@@ -12,11 +12,11 @@
 
    签名可能会因为签名所需要的profile文件与工程中的包名不同、当前不在profile有效期内等原因导致签名失败，提前校验可以尽早发现问题，符合测试左移的工程原则。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_ZNBDQeGSTmjADHhsg_4dw/zh-cn_image_0000002628569170.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=478449E49E54B0E40A0F295A37449E17860D6C103ECA9EC71AF830BC7CA2E832 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_ZNBDQeGSTmjADHhsg_4dw/zh-cn_image_0000002628569170.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BA93346B2F9E56F34C0B3A5DE01A271DCE8C83F65EF70174EFA9CE450E3F27 "点击放大")
 
    此校验过程在搭建流水过程中下图的红框部分，构建后签名前的校验脚本中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/raQrUWwuRa2GYRjjh7tJ8w/zh-cn_image_0000002658928495.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=783136C81E3DB818009AA88B98F1E9C66C23EDDB551382EBB6ECB71ECA8A8D0C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/raQrUWwuRa2GYRjjh7tJ8w/zh-cn_image_0000002658928495.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3A6572C65B13FD97AC50CC0931956A6E65DD6D01E0806B38874FBF92C45E88 "点击放大")
 2. **签名的作用** 。
    * 应用身份识别：每个包文件都有一个唯一的签名，系统通过它来识别应用的身份。
    * 保证应用完整性：签名能够确保包文件在传输和安装过程中没有被篡改。如果文件被修改，签名就会失效，系统就不会安装这个应用。
@@ -26,7 +26,7 @@
 
    Profile格式为.p7b，包含HarmonyOS应用/元服务的包名、数字证书信息、HarmonyOS应用/元服务允许申请的证书权限列表，以及允许应用/元服务调试的设备列表（如果应用/元服务类型为Release类型，则设备列表为空）等内容。Profile文件分为调试Profile和发布Profile两种。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TCSSQEH3R82aw1YrWsQvoQ/zh-cn_image_0000002628409276.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F011B1211FACC90402EBEB18AB37415025CF6F9A720DFE63E4D3DA5CE480B95 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TCSSQEH3R82aw1YrWsQvoQ/zh-cn_image_0000002628409276.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78645B4B3E52AA4A3667C1B49C584B5F08D9CCC9F5DF8B115E2363C5DDB7E8A "点击放大")
 4. **[搭建流水线](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-command-line-building-app)**。
 
 ## 问题定位
@@ -54,5 +54,5 @@ echo $value
 
 签名能够确保文件在传输和安装过程中没有被篡改，在搭建流水线时，可以通过官网提供的命令行工具中的签名工具hap-sign-tool.jar校验包名和工程项目中的包名是否一致，提前发现问题。通过该方法，还可以获得type、developer-id、validity，开发者也可使用同样方法，对这些字段进行校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5sbJq6LqQ26yTscOIFDlaw/zh-cn_image_0000002658808547.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB6A54E40B93AD8968BDE0E239D4F78537A3487CA06ADF78C84DEF73865BE6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5sbJq6LqQ26yTscOIFDlaw/zh-cn_image_0000002658808547.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83B09E79E450A2D8C836B8A2EC704DDA6859895765C7E0B1892D11771D9A401 "点击放大")
 

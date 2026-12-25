@@ -5,7 +5,7 @@ Agent发布上架时，您需要提供隐私政策，以便用户了解Agent的�
 >
 > 如果您已有描述隐私政策和用户隐私权利的隐私网址：在Agent【配置】-【隐私协议服务】页面，隐私声明处选择"自定义隐私政策"，在隐私政策网址中直接填写隐私网址，无需参考本章节进行隐私声明托管。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/S2O0BJeJR62-8LfP5ik_1w/zh-cn_image_0000002751442236.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D916F56C90B9EA07F8196956613693EA6EE322D1DB661BD72C212610D07DB7 "点击放大")
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/S2O0BJeJR62-8LfP5ik_1w/zh-cn_image_0000002751442236.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=523D418531E925F1507130F261C123FBC55C5ED3B2E40294DE972F92886B121E "点击放大")
 
 通过平台提供的隐私声明托管服务基于标准化模板生成自己的隐私协议。 注意
 >
@@ -38,31 +38,31 @@ Agent介绍：简单介绍Agent提供的功能。
 
 "个性化推荐说明"（可选）：仅当向用户推送个性化推荐内容时，需要声明；可通过"新增数据信息"添加。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dnLAmU--STi7hZcNSkjKFw/zh-cn_image_0000002751282366.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62BA030A7D1A78E246E687CBD74891EDF1CCE650851EF725573D1D3D9D38616 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/dnLAmU--STi7hZcNSkjKFw/zh-cn_image_0000002751282366.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B83EA60E74530B3082C207B91D80EFA433C2DB6BF62B2AEC7BD179F8F79A68 "点击放大")
 
 **"对未成年人的保护"部分（可选）**
 
 声明对未成年人的保护政策；点击"增加对儿童保护声明"，生成对应声明模板，在模板中填写儿童隐私保护声明链接，以及补充说明（补充说明可选）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/8i_vrdLLTtqR3tUYZEdrPw/zh-cn_image_0000002780921395.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDB23B49CF7B170575DE2314FFFC7247EB5D2F36F95816AAA8F9CF129168402 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/8i_vrdLLTtqR3tUYZEdrPw/zh-cn_image_0000002780921395.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8315788A25322DC273941A261299E1225D54A560D6C6329C002252D8E4F63D59 "点击放大")
 
 **"与第三方共享"部分（可选）**
 
 如果涉及将用户个人信息提供给第三方，则需要对三方共享信息进行声明。点击"增加三方共享信息声明"，生成对应声明模板，填写共享数据的第三方公司的信息；如果将数据共享给多个第三方，点击"增加三方共享信息声明"，继续增加其他第三方共享信息说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5AusaTvAQkOQY11CkIpiMw/zh-cn_image_0000002781001241.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=352E89B7761130B1610FEAE862982F96B9D7C12C287A57E39DCB46C465773872 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/5AusaTvAQkOQY11CkIpiMw/zh-cn_image_0000002781001241.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B89E174CA7360105521F4F691266FF2AEF2EB7ADE30B2A1D4BB6D7D0E1BF6F "点击放大")
 
 **"第三方MCP Server"部分（可选）**
 
 如果涉及将用户个人信息提供给第三方MCP Server，则需要对三方MCP Server共享信息进行声明。点击"新增MCP Server信息"，生成对应声明模板，填写共享数据的第三方MCP Server的信息；如果将数据共享给多个第三方，点击"新增MCP Server信息"，继续增加其他第三方MCP Server共享信息说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/DxHfK8TiTHmYN4yarv6K2A/zh-cn_image_0000002751442250.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDDA2FAC25C5B33160A3EB38789D3D092438FCC2FD380A32FC57AB58A1C49C9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/DxHfK8TiTHmYN4yarv6K2A/zh-cn_image_0000002751442250.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=93014E2F1A6ACD0741CC9FEB912324EB879C82604BA46C8819B9F207C50EF292 "点击放大")
 
 **"管理您的个人信息"部分**
 
 固定内容，不可修改
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Oa2Zuzt2Qtyht5s8soaIjw/zh-cn_image_0000002751282378.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA9766B03BB66369369D3F67B9739FA40942037A25E8B1505E26E181BA64B476 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Oa2Zuzt2Qtyht5s8soaIjw/zh-cn_image_0000002751282378.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=917E4E69FF21DD27BEDD1F581168A623611904A625A18F9F0AD4727399E4AE8F "点击放大")
 
 **"信息存储地点及期限"部分**
 
@@ -75,25 +75,25 @@ Agent介绍：简单介绍Agent提供的功能。
 
 存储位置：固定为中国境内的服务器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/h674jtdrS9W8HuMvkOoOdA/zh-cn_image_0000002780921409.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E1DB0A00E3D1908BA4F459C742C8A4098C70E9A0944C83E5133A207B3B5C9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/h674jtdrS9W8HuMvkOoOdA/zh-cn_image_0000002780921409.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0EE427DE58C0190E3E735B3A1A8A8A6DB3F6E217FA68CB41BF96B4F1F3815A7 "点击放大")
 
 **"开发者自定义章节"部分（可选）**
 
 如果有其他涉及用户利益、需要提示的事项或者免责说明，在本模块进行说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XA_Uz8OFSfqeNE1DPXpeIw/zh-cn_image_0000002781001251.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE2EAA4A014EEBCA302002A00DE51C89683607FB10231ADC13BB29F0710B298 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/XA_Uz8OFSfqeNE1DPXpeIw/zh-cn_image_0000002781001251.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB2FA3162668D5C53F1BA339584C17DAE37D11ECC641FD72683E4A51CC85A63E "点击放大")
 
 **"如何联系我们"部分**
 
 提供用户联系您的方式。点击"增加商业联系方式"添加，可以配置电话、邮箱和公司地址三种联系方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/N-KCZjBZTqCupJ7Bwevnnw/zh-cn_image_0000002751442258.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=2499531F6BB0B5360056ACA67F6C4F3E0609D7DC538B3A2A5DDD47553C477880 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/N-KCZjBZTqCupJ7Bwevnnw/zh-cn_image_0000002751442258.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B785645132293D060D964AFA3C5249A57019B962B205418DE32B5B4E54211600 "点击放大")
 
 **"隐私政策生效日期"部分**
 
 设置当前隐私政策的生效日期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wpeOEV6XS-KCu2datL5Qsg/zh-cn_image_0000002751282384.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=798AA582EE7EE6C81BFA7D0513A521C7A582F2A97E1011F675DD234A00073992 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/wpeOEV6XS-KCu2datL5Qsg/zh-cn_image_0000002751282384.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC2C9068B566654C51F4AC72F2FEED59DC670C5684C67ABB98F1B8515B59E148 "点击放大")
 
 **步骤三：预览隐私协议**
 
@@ -113,15 +113,15 @@ Agent关联托管的隐私协议后，平台会自动检测Agent编排涉及隐�
 
 点击"查看更新后的隐私协议"后，可以通过"编辑原文"在原协议中补充，也可以点击"继续使用"新建一个"修改后（自动生成）"的协议，然后点击"生成协议"更新或生成新协议供Agent上架时关联。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/y6TqVCjoSA6lbF_YbicN8Q/zh-cn_image_0000002746110930.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF622B28D18248364CAAF008AF30A96C94C54F924F333ACED016CEC7A032B32 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/y6TqVCjoSA6lbF_YbicN8Q/zh-cn_image_0000002746110930.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4ADAFDD3172751119FF4E29DE9D4CAD5F92FABB30FF03C9C2AE07DFC3B6AF9 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SSuPbWUdQz2Ow0cqj-n9pA/zh-cn_image_0000002775790081.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=263C8CF41B699D3E7AA51F06D876899644FD717C73766B0C03EBEC5547C81F1B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SSuPbWUdQz2Ow0cqj-n9pA/zh-cn_image_0000002775790081.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=459D86661507B275723D7641B5FC89D4E9CBE0E2E41D691094DDC22D415D24DE "点击放大")
 
 **平台创建的隐私协议已修改并保存，上架后选择的仍是旧版隐私协议？**
 
 协议生成后，若发生编辑，需再次点击"生成协议"完成协议更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UFSMdRhRSUaTJS77xM66vw/zh-cn_image_0000002775709957.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC0D9565EC85C368D25EE37223F3F416BCA22A6BA44C98F3BB0DEF2E7D683D1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/UFSMdRhRSUaTJS77xM66vw/zh-cn_image_0000002775709957.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FEA6EB3C507550FB02C82DFAB7A14FE3F264DC996D570152AD99CDE005B5EA "点击放大")
 
 ### 内容合规
 
@@ -149,5 +149,5 @@ Agent关联托管的隐私协议后，平台会自动检测Agent编排涉及隐�
 
 **大模型备案信息：** 开发者如果在Agent中接入了非小艺开放平台提供的三方大模型，需在此处申报备案，多个备案号使用英文逗号分隔。生成式人工智能服务上线备案号查询：登录[《国家互联网信息办公室关于发布生成式人工智能服务已备案信息的公告》](https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm)查询、算法备案号查询：登录[《互联网信息服务算法备案系统》](https://beian.cac.gov.cn/#/index)查询。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/J5TGrv4bSaea1dMrUCua_A/zh-cn_image_0000002746270812.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDE70871FBF27A2E2CD35FF696B660356FE9254068C415934206E9BDB0C820F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/J5TGrv4bSaea1dMrUCua_A/zh-cn_image_0000002746270812.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C883B614869902430C895E40F84299570975AA657CA0D1C932E50C4F1539F6 "点击放大")
 

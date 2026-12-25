@@ -75,7 +75,7 @@ export default class EntryAbility extends UIAbility {
 
 ## 效果预览
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/su7oVYFvTOitm76xOBJVQw/zh-cn_image_0000002628392532.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD165F8CC5358D2FF2674680E6BBAF4E36856120871335496CC55F3992F33B66 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/su7oVYFvTOitm76xOBJVQw/zh-cn_image_0000002628392532.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8461836AF52AF5FCB84EF84C77B02ECE140A02EF732FEB28D1AE3633909F7704 "点击放大")
 
 ## 背景知识
 
@@ -103,9 +103,9 @@ export default class EntryAbility extends UIAbility {
 
    |初始化页面布局|拉起相机后返回的页面布局|
    |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/cXZMO55nSzaV_wSLPISmzQ/zh-cn_image_0000002658911749.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08CF98DACD34959B16D7083A34E6CC62AA293DA330B2BFF31CF7AA46DD7D27E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/--516vV0S8O4H6BaXAd9NQ/zh-cn_image_0000002658791807.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B22DE7141256F4741A643EA4937222FE1A5062FD3B21ADA2DF4C820B2720532 "点击放大")|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/cXZMO55nSzaV_wSLPISmzQ/zh-cn_image_0000002658911749.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=F009123048258AF33268632EAE3A3FC9EAB8A96D0FBAB13F7E29C72385F8FC12 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/--516vV0S8O4H6BaXAd9NQ/zh-cn_image_0000002658791807.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DCF18B049E5CA3F314AE3EEA4C1504CC6F27974F74CCDB6B10E262142B4BDFE "点击放大")|
 
-4. 通过确认发现padding-bottom=0px是因为getWindowAvoidArea()传入的类型为Type=window.AvoidAreaType.TYPE_SYSTEM，此时获取的不是底部导航条避让区域高度而是顶部状态栏的高度，因此需要传入Type=window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR来获取底部导航条避让区域高度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/eo6wYKOPSXu35NXN4m74Zg/zh-cn_image_0000002628552428.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE2AB6C5253FD0A402C4C2F29378149F77A85A53ABB28F40A9633C4F74ECC4D2 "点击放大")
+4. 通过确认发现padding-bottom=0px是因为getWindowAvoidArea()传入的类型为Type=window.AvoidAreaType.TYPE_SYSTEM，此时获取的不是底部导航条避让区域高度而是顶部状态栏的高度，因此需要传入Type=window.AvoidAreaType.TYPE_NAVIGATION_INDICATOR来获取底部导航条避让区域高度。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/eo6wYKOPSXu35NXN4m74Zg/zh-cn_image_0000002628552428.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA26FE8EE8CEECDCDC614AE47778B86189987A4F7BA6A84AE8CD40D4578AD82E "点击放大")
 
 5. 根据上一步修改后发现页面初始化后最外层Column的padding-bottom=28px，还是存在页面布局上抬的情况，再次排查发现监听避让区域变化后获取的高度单位是px，而初始化时进行了单位转换，使用的是vp，所以需要全局统一单位。
 

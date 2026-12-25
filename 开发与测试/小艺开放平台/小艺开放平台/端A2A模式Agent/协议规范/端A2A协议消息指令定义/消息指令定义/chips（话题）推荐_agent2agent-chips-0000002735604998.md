@@ -2,7 +2,7 @@
 
 Agent chips推荐场景下，小艺感知用户当前所在App，向Agent请求推荐内容，由Agent返回适合当前场景的操作建议。该场景为一次性任务，contextId与会话保持一致，连续请求复用同一contextId。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rs6vAG16TuSpVRqaLCvCQw/zh-cn_image_0000002765284515.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D0D78E0972A5E345798A7EB1DC4AFE5D2F1929E79F70A60930E00BC90D0624 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/rs6vAG16TuSpVRqaLCvCQw/zh-cn_image_0000002765284515.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=181643FDC2B0271C90C691B2B656E6DCFD57D681E15BA85E7111BC184803F291 "点击放大")
 
 小艺发起推荐请求（小艺发送至Agent）：
 

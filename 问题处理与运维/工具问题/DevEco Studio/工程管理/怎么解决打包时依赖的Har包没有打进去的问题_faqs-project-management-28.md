@@ -25,13 +25,13 @@ SDK项目中对功能做模块化拆分，如library、har1、har2，library依�
 1. 确认har1、har2模块module.json5文件中的type字段为har类型。
 2. 编译构建har1、har2，得到编译产物har1.har和har2.har。在library模块中新建文件夹libs（或其他名称），将编译产物har1.har和har2.har拷贝到libs文件夹中，在library模块中添加依赖指向模块内的两个har文件，编译构建library模块，此时har1和har2会被打包进library.har，可以供其他项目使用。
 
-* 开发工程结构： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pXVS5HVeTYa7Eri5LIcPew/zh-cn_image_0000002628567956.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=594B68D3B6CEF99348B76683AB6DC3D5DFA918F6EE95183117F1F7124E0FB269 "点击放大")
+* 开发工程结构： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pXVS5HVeTYa7Eri5LIcPew/zh-cn_image_0000002628567956.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F568A03B57E16E63B38B35B38F07BDB2A577749FBC5C5FEBBD0624473901958 "点击放大")
 
 
-* library模块的oh-package-lock.json5： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/TTDESKn2Qfiqsqz5Jy2YVQ/zh-cn_image_0000002658927279.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F28121537121D45B39F69447EF3DF6E8516A9221209F811D422BBA7925BE4F "点击放大")
+* library模块的oh-package-lock.json5： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/TTDESKn2Qfiqsqz5Jy2YVQ/zh-cn_image_0000002658927279.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4CE06EAA4D1BA9E136842A8D33DD5B74697F02AEC4B07695FD2C78949F7BB3 "点击放大")
 
 
-* 编译工程结构： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jOjI18jcTnGUWwkGrETXYA/zh-cn_image_0000002658807323.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=46977748193ADA68C37656C7283BB36F617AC7EAAA2F8D1D15EE13C9163B9044 "点击放大")
+* 编译工程结构： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/jOjI18jcTnGUWwkGrETXYA/zh-cn_image_0000002658807323.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D21D85D72439B206B73AA626909BEA5CC15037AB9C21EDBEDBEEFE47B5E1EE5 "点击放大")
 
 **方案二**：
 

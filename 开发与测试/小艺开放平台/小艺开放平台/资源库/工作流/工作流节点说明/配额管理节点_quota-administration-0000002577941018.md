@@ -10,5 +10,5 @@
 |限额|配额的上限阈值，若赋值后超过此值，触发限额。|
 |输出|counterVariable: 计数变量在赋值操作后的新值。 errorMessage: 组件执行发生异常时返回的错误信息。 resultStatus: 表示组件执行结果的状态，取值为以下枚举之一： - success: 计数变量赋值成功； - quotas: 超出限额，此时计数变量值不变； - error: 组件执行异常，此时计数变量值不变。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Wz0sWoabTNi1Nujb7-y-zg/zh-cn_image_0000002762821923.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D10E2033464DB2AB50ED0D30629C095422C9F505DD95AB4794ADA90265E4BA3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Wz0sWoabTNi1Nujb7-y-zg/zh-cn_image_0000002762821923.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=379EA594499AB58576955D70CC983D0635FB23A646F7A54815FCB97B7B52FC66 "点击放大")
 

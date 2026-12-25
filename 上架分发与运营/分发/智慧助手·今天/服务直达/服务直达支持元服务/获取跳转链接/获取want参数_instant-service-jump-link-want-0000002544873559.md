@@ -3,7 +3,7 @@
 Want参数是应用组件间通信的核心载体对象，作用为启动目标应用/元服务并传递信息。
 
 **图1**常见Want用法示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/YohrSLKqQ-6vWvinxWDrSA/zh-cn_image_0000002752481263.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A8D53160C5DECE2192CC362177D0CF172B47723CC834D3A5B0310287D7A967 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/K3ojuojjTBm3frHu5SE-Zw/zh-cn_image_0000002752481263.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC756C0194A489B6D90BC67878A2EFD8BCD197212A14108A13F7595B5AC3E7CD "单击放大")
 
 **拉起方代码示例：**
 
@@ -75,7 +75,7 @@ export default class FuncAbilityA extends UIAbility {
 例如可以配置为某个指定栏目的 "channelID"："123"。
 
 **图2**添加子服务示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/AMbqEwKoQyi1mhn1YyWc1A/zh-cn_image_0000002722801460.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA4E45B49278991BDDE8747032A039E79FA7050C34DA3020E2C1433C5096B53 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/SyUCHSVeRKmqwZg5VPRdIQ/zh-cn_image_0000002722801460.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2FD9A64FCAF185A6F8AF2CEB54DF7829E1636A69D58BC652328B2403261EE3 "单击放大")
 
 **被拉起方代码示例：**
 

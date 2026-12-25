@@ -4,11 +4,11 @@
 
 **A**：问题现象：编译时出现错误，提示"ERROR - hap-sign-tool: error: ACCESS_ERROR, code: 109. Details: Init keystore failed: keystore password was incorrect"。请检查密钥库密码是否正确。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AGxLrXA8TvuYG-PlmTRVDQ/zh-cn_image_0000002771935442.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4945398E5A46485B66B4A00AE5F11785DA7D1D26FD7FD7BF2391F7E736D6AA9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/AGxLrXA8TvuYG-PlmTRVDQ/zh-cn_image_0000002771935442.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=925F77D117800B811418AE6B690DB56731C9670D5E87C26F7ABAC33D0730FB39 "点击放大")
 
 报错原因：密钥库(p12)的密码错误。签名文件中的签名密码错误导致该问题出现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/oL-JPmc7TYGJseXhJiMgAQ/zh-cn_image_0000002772095400.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD2564EEA24FE246358AEABA789B162A852B45FB4331A28DA91D80D7C837B119 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/oL-JPmc7TYGJseXhJiMgAQ/zh-cn_image_0000002772095400.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=240535A03D862040118866A43ABB7CA7EA75019F630E01ACA8CB0A19E1F99C5C "点击放大")
 > 注意
 >
 > 密钥库密码和密钥密码在创建p12文件时由开发者输入，请牢记这些密码。build-profile.json5文件中记录了密码的密文，但签名工具需要输入密码明文，不能直接使用build-profile.json5中的值。
@@ -24,5 +24,5 @@
 1. 点击**File > Project Structure > Project > Signing Configs**，打开签名配置页面。
 2. 勾选"Automatically generate signing"（如果是HarmonyOS工程，还需勾选"Support HarmonyOS"），等待重新签名，点击**OK** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kpGnP5d6Q9KZZPFDiz2Yxw/zh-cn_image_0000002801215679.png?HW-CC-KV=V1&HW-CC-Date=20261224T062307Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E2C9A7AAFD3F016F99F08C3C8EE0D2D2911497A1083076CD78A637B2764C3A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/kpGnP5d6Q9KZZPFDiz2Yxw/zh-cn_image_0000002801215679.png?HW-CC-KV=V1&HW-CC-Date=20261225T062447Z&HW-CC-Expire=31536000000&HW-CC-Sign=0972B01C2A6ECF435FE62184693EC3D11CB9DCEA176B63BD52FFA0F689AEC306 "点击放大")
 

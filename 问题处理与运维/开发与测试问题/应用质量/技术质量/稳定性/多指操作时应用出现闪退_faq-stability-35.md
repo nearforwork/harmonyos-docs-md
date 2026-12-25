@@ -13,7 +13,7 @@
 
 ## 问题定位
 
-1. 查看faultlogger目录下的故障日志，应用出现了[JS Crash](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-quality-overview#section19523112309)异常，故障原因是TypeError类型错误，异常信息是Cannot read property localX of undefined，无法从undefined对象中读取localX属性值。
+1. 查看faultlogger目录下的故障日志，应用出现了[JS Crash](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-js-way)异常，故障原因是TypeError类型错误，异常信息是Cannot read property localX of undefined，无法从undefined对象中读取localX属性值。
 
    ```txt
    Reason:TypeError

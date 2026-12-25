@@ -58,7 +58,7 @@
 
 **Q：在折叠屏幕设备上，当屏幕从展开状态转换至收起状态或反之，在Webview中嵌入的H5页面能否捕捉到窗口尺寸变化？**
 
-**A** ：折叠屏状态变化时，Webview内H5可以[监听到resize事件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-web-adaptation#section1596042141816)。
+**A** ：折叠屏状态变化时，Webview内H5可以[监听到resize事件](https://developer.huawei.com/consumer/cn/doc/doccenter-multi-device/bpta-web-adaptation#添加窗口事件)。
 
 **Q：折叠屏展开状态下，如何判断屏幕的横竖屏状态？**
 

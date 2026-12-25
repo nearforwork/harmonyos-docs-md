@@ -1,6 +1,6 @@
 # 故障排查
 
-* **[UIAbility生命周期与启动问题定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-troubleshooting-0001)**   
+* **[UIAbility启动退出问题排查与解决](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-troubleshooting-0001)**   
 * **[应用图标名称显示异常问题排查与解决](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-troubleshooting-0002)**   
 * **[应用退到后台再打开，页面会回到首页](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-troubleshooting-0003)**   
 * **[应用内点击拉起第三方应用失败](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/ability-kit-troubleshooting-0004)**   

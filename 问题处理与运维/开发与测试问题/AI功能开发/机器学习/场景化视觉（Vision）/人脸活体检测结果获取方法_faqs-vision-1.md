@@ -23,7 +23,7 @@ successResult.then(data => {
 
 人脸活体检测相对应的页面生命周期状态可参考下图逻辑：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mMEB0aP5Qq6MeO3rdnbhrQ/zh-cn_image_0000002628394820.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=245B5E779AA9E1DA8566E74C6884700A0B6742EA0A8A0F93AF30A695A470969E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/mMEB0aP5Qq6MeO3rdnbhrQ/zh-cn_image_0000002628394820.png?HW-CC-KV=V1&HW-CC-Date=20261225T062446Z&HW-CC-Expire=31536000000&HW-CC-Sign=84492DE77DD889647C44650A4B2114852036FD2D4613DBAC143E91341651FED4 "点击放大")
 
 **检测开始**：页面A点击开始检测按钮调用https://developer.huawei.com/consumer/cn/doc/harmonyos-references/vision-interactive-liveness#startlivenessdetection()，进入检测页面B，此时页面A进入onPageHide()阶段，页面B进入onPageShow()阶段。
 

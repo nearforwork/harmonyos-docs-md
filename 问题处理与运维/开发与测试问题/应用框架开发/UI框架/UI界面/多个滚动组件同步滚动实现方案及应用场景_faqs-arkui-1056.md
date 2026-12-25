@@ -167,7 +167,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/dBTIASi_RKmsHibNC4suLg/zh-cn_image_0000002628405562.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1132FBAD652B3C5F4E90A4627EF504A585E303DA534FEE391EAAFDCD972391B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/dBTIASi_RKmsHibNC4suLg/zh-cn_image_0000002628405562.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=388EF45DDC3E77E1B6FBEFBB2470513F46EEB5FD0439C05AD79DE33E0B1C5C71 "点击放大")
 
 
 * **场景二：实现不同表格同步滚动。**
@@ -431,7 +431,7 @@
 
   实现效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lcYDoIDqRtWITiCITQBwPw/zh-cn_image_0000002658804835.png?HW-CC-KV=V1&HW-CC-Date=20261224T071144Z&HW-CC-Expire=31536000000&HW-CC-Sign=850B6FF08A103A6C9D747488256F577497627011F09113D1C2FB109C2E76C42C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/lcYDoIDqRtWITiCITQBwPw/zh-cn_image_0000002658804835.png?HW-CC-KV=V1&HW-CC-Date=20261225T062438Z&HW-CC-Expire=31536000000&HW-CC-Sign=0404E01CFDB5DD425A78393D5362D095DB6DFF057A64A659FF29643AECB5632D "点击放大")
 
 ## 常见FAQ
 

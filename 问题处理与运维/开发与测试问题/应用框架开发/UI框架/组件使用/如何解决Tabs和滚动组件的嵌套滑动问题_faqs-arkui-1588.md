@@ -4,7 +4,7 @@
 
 Tabs组件存在横向滑动的控制手势，当其内部嵌套Tabs或横向的List、Scroll、Swiper、Grid等滚动与滑动组件时，会产生横向滚动手势冲突，导致外部的Tabs无法横向切换。以Grid为例问题现象如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/T4fegmJET4KFKlwkKyrjjw/zh-cn_image_0000002628770204.png?HW-CC-KV=V1&HW-CC-Date=20261224T071142Z&HW-CC-Expire=31536000000&HW-CC-Sign=3932FB096FFF40E20329FB8C8E31AF9BD2C4E2F2A760DD7AED6D2F7160300AB0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/T4fegmJET4KFKlwkKyrjjw/zh-cn_image_0000002628770204.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FC65257BEC752527CA9CD696DC5ABD7C7F4325971F5ACFA70E9C98C4A7D4D95 "点击放大")
 
 当Grid组件滑动到右侧底部时，预期触发Tabs从"首页1"切换到"首页2"，实际未触发。
 

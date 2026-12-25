@@ -448,7 +448,7 @@ ArkTS Sendable语法检查从API 12起启用。
 
 |变更前(按住鼠标进行拖移)|变更后(按住鼠标进行拖移)|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FgQzYkQ5R9iCyEAJFhrUbA/zh-cn_image_0000001956262518.gif?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3076DCE5B0C652F117A5A254C2E4659C77CA5BA91168A8C5315BAA685EE21EF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FbK3rVTxQ1OVdMCipwTdhg/zh-cn_image_0000001993301641.gif?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89352860F0120A5C0E440532241B546EE38819808B97659D0F0C2A098476152)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FgQzYkQ5R9iCyEAJFhrUbA/zh-cn_image_0000001956262518.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE838CA76ABDAA736CB417F657461AD5FFB2EA9353294B3F8D4E12E78DD7D2C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FbK3rVTxQ1OVdMCipwTdhg/zh-cn_image_0000001993301641.gif?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=7191DC23E465F468D72F2927EB9950853D45A47D5741868B0585C735FEC4C7D6)|
 
 **该能力起始支持的API Level**
 
@@ -584,7 +584,7 @@ struct SubHeaderExample {
 
 在PC/2in1设备下，全屏状态下的状态栏显示控制由系统布局约束，无需再调用接口去控制状态栏的显示和隐藏。即设置的setWindowSystemBarEnable、setSystemBarEnable在PC/2in1设备上不生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SwIEDYSSTxCn-IDZQKCTlw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261223T083632Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2B1C25747E1E93BF168C4F9168E57655F01F4D2B287A85C1524AEA23E8A6705)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SwIEDYSSTxCn-IDZQKCTlw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261225T082435Z&HW-CC-Expire=31536000000&HW-CC-Sign=82BC1A829CD4C8A9B54C2BEFA32B1209E6EE696A25CBB165E77A48501DF5AEFA)
 
 **变更影响**
 

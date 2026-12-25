@@ -13,7 +13,7 @@ Property 'xxx' of exported class expression may not be private or protected.
 ArkTS提供了private、protected和public访问修饰符。默认情况下，属性的可访问修饰符为public。选取适当的可访问修饰符可以提升代码的安全性和可读性。
 > 说明
 >
-> 如果类中包含private属性，无法通过对象字面量初始化该类，在有需要通过字面量创建、或者直接访问属性时设置为public，具体参考[给类属性添加访问修饰符](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section743155016482)。
+> 如果类中包含private属性，无法通过对象字面量初始化该类，在有需要通过字面量创建、或者直接访问属性时设置为public，具体参考[给类属性添加访问修饰符](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-arkts-high-performance#给类属性添加访问修饰符)。
 
 ## 问题定位
 

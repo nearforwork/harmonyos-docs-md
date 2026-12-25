@@ -5,7 +5,7 @@
 在Web组件中，加载了一个包含输入区域的HTML页面，当点击页面中的任何区域，系统输入法弹出之后会通过listenKeyboard监听到输入法键盘高度，并压缩Web组件的高度，让它缩小到屏幕上半部分。
 
 * 预期效果：系统输入法弹出后，Web组件的渲染区域缩小到屏幕上半部分，并且在Web组件和输入法之间有预留的动态避让区（通过Blank组件实现）。
-* 实际效果：系统输入法弹出后，虽然组件树中感知到动态避让区（Blank组件）高度为413vp，但实际并没有绘制出动态避让区，且Web组件的渲染区域并未缩小到屏幕上半部分，如下图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PKFCB_--TLOKmNeA45iZMA/zh-cn_image_0000002628899134.png?HW-CC-KV=V1&HW-CC-Date=20261224T071141Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87E2B5CA2B2B944140B211686A5AA5A42C7EBA9AB8A58069A90FB46D7774F96 "点击放大")
+* 实际效果：系统输入法弹出后，虽然组件树中感知到动态避让区（Blank组件）高度为413vp，但实际并没有绘制出动态避让区，且Web组件的渲染区域并未缩小到屏幕上半部分，如下图。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/PKFCB_--TLOKmNeA45iZMA/zh-cn_image_0000002628899134.png?HW-CC-KV=V1&HW-CC-Date=20261225T062436Z&HW-CC-Expire=31536000000&HW-CC-Sign=33B98BE73D6569D675FB46B4FB9E1E32A4D4D8D6D2F2BFFAE051119499F5130D "点击放大")
 
   期望通过监听键盘高度来实现Web组件高度动态改变。
 

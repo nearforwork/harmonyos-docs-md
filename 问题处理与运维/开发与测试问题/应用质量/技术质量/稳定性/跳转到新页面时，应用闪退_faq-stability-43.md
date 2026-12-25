@@ -6,7 +6,7 @@
 
 ## 背景知识
 
-1. [JsCrash异常](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-quality-overview#section19523112309)根据不同的异常场景，在Reason字段进行了分类，分为Error、TypeError、SyntaxError、ReferenceError、RangeError等错误类型。
+1. [JsCrash异常](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-crash-js-way)根据不同的异常场景，在Reason字段进行了分类，分为Error、TypeError、SyntaxError、ReferenceError、RangeError等错误类型。
 2. TypeError（类型错误）：运行时最常见的异常，表示变量或参数不是预期类型。
 3. [getParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-router#getparams)：获取发起跳转的页面往当前页传入的参数。
 

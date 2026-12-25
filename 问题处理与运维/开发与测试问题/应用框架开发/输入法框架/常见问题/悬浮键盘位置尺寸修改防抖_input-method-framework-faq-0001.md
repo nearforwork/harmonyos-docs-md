@@ -1,8 +1,6 @@
 # 悬浮键盘位置尺寸修改防抖
 
-**Q：同时调用moveTo()和resize()接口来实现悬浮键盘缩放时，键盘会出现抖动现象，如何解决？问题现象如图：**
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/IoqFMo_iSfSqHwLVVEYALA/zh-cn_image_0000002772679752.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CDB1BEB129339A0161AE691F3DD35F7FBA38C94FF7619C6C7D530E75005906B "点击放大")
+**Q：同时调用moveTo()和resize()接口来实现悬浮键盘缩放时，键盘会出现抖动现象，如何解决？**
 
 **A**：moveTo()方法用于移动输入法面板的位置，而resize()方法用于调整面板的大小。这两种操作都会导致系统的UI层进行重新计算和绘制，特别是在移动和缩放操作快速执行时，可能会导致视觉上的抖动效果。同时修改悬浮面板的位置和尺寸建议用adjustPanelRect()方法。
 
@@ -35,7 +33,7 @@
 
     // 应用生命周期销毁
      public onDestroy(): void {
-       this.unRegisterListener();// 取消事件监听
+       this.unRegisterListener(); // 取消事件监听
        if (this.panel) {
          this.panel.hide(); // 销毁窗口
          inputMethodAbility.destroyPanel(this.panel);
@@ -45,7 +43,7 @@
        }
      }
 
-    // 初始化窗口
+     // 初始化窗口
      private initWindow(): void {
        if (this.mContext === undefined) {
          return;
@@ -69,7 +67,7 @@
        let y = KeyboardController.floatWindowRect.top;
        let w = KeyboardController.floatWindowRect.right - KeyboardController.floatWindowRect.left;
        let h = KeyboardController.floatWindowRect.bottom - KeyboardController.floatWindowRect.top;
-      // 设置输入法应用横竖屏大小
+       // 设置输入法应用横竖屏大小
        this.panel?.adjustPanelRect(inputMethodEngine.PanelFlag.FLG_FLOATING, {
          landscapeRect: {
            left: x,
@@ -95,10 +93,10 @@
 
      private registerListener(): void {
        this.registerInputListener(); // 注册对输入法框架服务的监听
-      // 注册隐藏键盘事件监听等
+       // 注册隐藏键盘事件监听等
      }
 
-    // 注册对输入法框架服务的开启及停止事件监听
+     // 注册对输入法框架服务的开启及停止事件监听
      private registerInputListener(): void {
        emitter.on('onResize', async (data: emitter.EventData) => {
          console.info(`eventData: ${JSON.stringify(data)}`);
@@ -208,13 +206,13 @@
        window.getLastWindow(this.uiContext.getHostContext()).then((data) => {
         // 获取系统默认区域，一般包括状态栏、导航栏
          let avoidArea1 = data.getWindowAvoidArea(type1);
-        // 顶部状态栏高度
+         // 顶部状态栏高度
          let statusBarHeight = avoidArea1.topRect.height;
-        // 底部导航栏高度
+         // 底部导航栏高度
          let bottomNavHeight = avoidArea1.bottomRect.height;
-       // 获取导航条区域
+         // 获取导航条区域
          let avoidArea2 = data.getWindowAvoidArea(type2);
-        // 获取到导航条区域的高度
+       // 获取到导航条区域的高度
          let indicatorHeight = avoidArea2.bottomRect.height;
          console.info(`statusBarHeight is ${statusBarHeight}`);
          console.info(`bottomNavHeight is ${bottomNavHeight}`);
@@ -389,8 +387,4 @@
      }
    }
    ```
-
-示例效果如图所示：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/JChjwRlXTtiKdjhZVym_AA/zh-cn_image_0000002802119581.png?HW-CC-KV=V1&HW-CC-Date=20261218T030508Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6A79A9A05090599089554556772B318E0260BC1E0A4647F3C338CE0B4AEAB55 "点击放大")
 

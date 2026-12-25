@@ -30,9 +30,9 @@ HarmonyOS开发者中心创建HarmonyOS应用请参考：[应用开发准备](ht
 
 在Agent编排页点击关联应用右侧【添加】按钮，将应用列表中目标应用的"是否关联应用"开关打开（仅支持选择此账号在HarmonyOS开发者中心中已创建的应用）；此处配置限制了当前Agent允许在哪些应用APP中被拉起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a7iYrce3Rpu0wTCJE634Eg/zh-cn_image_0000002735939658.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=2245DE51D3C9C669483BFC332842EDF30845398E289148155D67D6A8E4AF7A28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a7iYrce3Rpu0wTCJE634Eg/zh-cn_image_0000002735939658.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=688B57E9CC6F37706839126CD7BDF86FEFFF39E990D5D146A79E575778E449D5 "点击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vRRua0u3TqKT1getwLmWHw/zh-cn_image_0000002735779786.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB36AF068D678FC91470ACD60C1DD662DB755F7268774548E50153C5F5ACECC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vRRua0u3TqKT1getwLmWHw/zh-cn_image_0000002735779786.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6B42832839C59B1F60690DFC24F6B6D7920131BE2046D4683DFE0777F1AD80 "点击放大")
 
 **4. 应用APP集成Agent Framework Kit能力** **：**
 
@@ -58,7 +58,7 @@ Agent Framework Kit能力实现请参考：[通过Function组件拉起智能体�
 
 答：可能原因：1）小艺开放平台未配置目标Agent与目标应用的关联关系，请在平台配置后重新发布Agent调试。2）Agent关联应用中配置的应用名称、应用包名、appid与目标应用实际值不一致，请修改后重试。3）对HAP进行签名时使用了自动签名方式，在此方式下，应用运行时的appid是随机生成的，跟Agent关联应用中配置的appid不一致，导致授权异常；请修改为手动签名方式后重试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/7qdyDyy4R8eRrXJTVcmWCQ/zh-cn_image_0000002776834521.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F230B9B5153051A4EA9D7C0F04730724FC8A6535199C568BA7A311254B0D900 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/7qdyDyy4R8eRrXJTVcmWCQ/zh-cn_image_0000002776834521.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E71A4EF0D5411665712CA7EFA6FF65CE52B66EC1D6BEB59F7FFFFD140FFD0C "点击放大")
 
 **问题2：Agent已发真机测试到调试手机或Agent已上架，但目标应用中无"组件图标"？**
 

@@ -22,9 +22,9 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
 ## 开发步骤
 
-1. 创建服务账号密钥文件。 需在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件。凭证创建入口如下图所示，开发者须拥有该元服务、应用的"管理员"或"开发者"权限，选择"开发者级凭证"，创建"服务账号密钥"凭证。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)。
+1. 创建服务账号密钥文件。 需在 HarmonyOS 开发者中心的上创建并下载服务账号密钥文件。凭证创建入口如下图所示，开发者须拥有该元服务、应用的"管理员"、"开发者"或"运营"权限，选择"开发者级凭证"，创建"服务账号密钥"凭证。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/start/api-0000001062522591#section3554194116341)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/v_IkEc4DQNyYMbu-WtJUHg/zh-cn_image_0000002752481227.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=94EAA5492B7E3342814FED90A2F1AA14570E468AC3BBDCAF9AA110FF19C4A406 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/bjG952KvSJeVN2G0D84Y7w/zh-cn_image_0000002843948301.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=622DB03ACCE44AEA7957ECC6CB8ABAAEED568C60656E84BD16C6FC3FD5B64C6D "单击放大")
 
    申请的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
 

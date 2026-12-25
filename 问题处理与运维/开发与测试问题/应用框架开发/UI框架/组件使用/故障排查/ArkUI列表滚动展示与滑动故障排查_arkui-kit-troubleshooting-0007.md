@@ -40,18 +40,14 @@ struct ListDisplay {
 }
 ```
 
-问题效果如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/MT3QiHomQMmtLfzoLWZHbA/zh-cn_image_0000002797593510.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8CFFB186E5079BCFA068B96A320E2BC75E18FDC84E0176A07DFCBA71DD27DBA "点击放大")
-
 ### 定位过程
 
 1. 首先观察到List组件未设置高度，根据height属性说明：**height缺省时使用元素自身内容需要的高度**。所以List组件高度为子组件之和200vp*7。
 2. 之后根据官网List指南的[约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-list#约束)得知，当子组件主轴方向总尺寸超过List父组件尺寸时，List主轴方向尺寸适应List的父组件尺寸，而200vp*7>父组件高度100%，所以List组件高度为屏幕高度，示意图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/n9IKM2NSTrO4cvqHb2j7zQ/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=843CCE52630AAE24BDD87710A3251B1FD7ED6133CCBF8EDAD72859973EF6717C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/UoNlilzrSQCYJPISzudlpw/zh-cn_image_0000002826113689.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC82C1A12BB6D701519D71B9BCDBB7FE16712A8D0F963497A10A9DCA7D4C13DC "单击放大")
 3. 再然后根据layoutWeight布局说明：**不设置layoutWeight属性或者layoutWeight属性生效值为0的元素优先占位**。所以List组件会在剩余空间内占位，导致List组件被下压，下压后List组件就有部分区域会超过当前屏幕高度，所以造成List展示不全现象。
-4. 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/cS81o_tCRISsAR5k1m7JIg/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB22E560CF90D1AF5D70E1F90D588AD9B1EF00D227688DE16349A8725C9E67C8 "点击放大")
+4. 最后可以利用ArkUI Inspector可以看到List组件超出屏幕范围，超出的距离刚好是上面Text组件占据高度200vp： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Vd4Om3KOS_GTXLSwe-v-mQ/zh-cn_image_0000002797753684.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDAFE4E80D7C02E5F00FFBDDF7FE7826B0804EF96DD19739E2ED0C2677A291DE "单击放大")
 
 ### 分析结论
 
@@ -302,19 +298,17 @@ struct ListDisplay {
 
   以上方案均可修复List展示不全问题，修正效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_QK29EheSz2sThp6TAd0Dw/zh-cn_image_0000002826119135.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=F189E0B26DBB5C2CAAF987C129B0CB58C05C29F835C907F8FB042DB6DD6B8EA7 "点击放大")
-
 ## 滑动组件出现不规则分隔线
 
 ### 问题现象
 
 在滑动组件中，会出现不规则分隔线的情况，例如Grid组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CTIWo6R2QTuOQXP6zEWvhg/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8A1931B9599FE4EE41AC048471B70404FD667C0F98E0A8828BBB8C42ABBB41 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qGrtcyQURmGSv368fFx36Q/zh-cn_image_0000002797599576.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=9871E9A575D23213700680F90F3E326C84451BE2128F86761B85E89A5DACAF3E "单击放大")
 
 或者List组件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5Cr27ihkRmexUZrI68BFtQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D3E53D9B4ADC5F596A9ED1202AAF6D596BFE3C87AD6F5C4A2220F41A1C0CC2C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/e4D4e3iWR6WkTSth1DtWhQ/zh-cn_image_0000002826199473.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=1677C2769643AE5809B99C79F0CB178BDBC2B31F6EBB11264D94A35D7D72BAA1 "单击放大")
 
 以List列表为例，其中ListItem的height属性交替设置成162lpx以及163lpx，滚动时会出现闪烁的分隔线。问题代码如下：
 
@@ -380,7 +374,7 @@ export struct TestList {
 
   修正效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/ilc6myOWRMWn9DSUgCU5TQ/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF685749974225E4D9B8A1FECAB5C23608E1CC05E2667F38334219C0288AF2F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/JuNdDs_6QVmdLZZTgePXNw/zh-cn_image_0000002826200727.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D72A9EC51D049CC32CC84FFCADFF05E10B989EF1642253899A7E8BF386F415 "单击放大")
 
 
 * **方案二：设置相同的背景颜色。**
@@ -432,7 +426,7 @@ export struct TestList {
 
   修复效果如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/TeTizO7ESzSgM5MHXVewrA/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE3691F3EDC4C8BF0F06F6810AEB45D2A55972950F99BD955D8E87C02CB813D8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/C3_RhFziS4GGHuSBOwFIUQ/zh-cn_image_0000002826121187.png?HW-CC-KV=V1&HW-CC-Date=20261225T062443Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB6E349A154974D63B5ECFC1FF05DF1ADEB0B09D5F8768ED9F906B1AFC50A138 "单击放大")
 * **方案三：更换lpx单位。**
 
   在使用lpx单位时，由于单位lpx是逻辑像素单位，主要用来确保界面元素在不同屏幕尺寸的设备上保持一致的视觉比例，会导致lpx单位与屏幕的实际物理像素不完全对应，从而无法将渲染组件精确映射到物理像素上。因此当height属性交替设置为162lpx和163lpx时，由于lpx的精度问题，可能导致某些像素被重复渲染或遗漏，从而在滚动时出现闪烁的分隔线。可以采用vp单位替换lpx单位，px、fp单位也可以起到同样的作用。示例代码如下：
@@ -541,9 +535,7 @@ export struct TestList {
 
 ### 问题现象
 
-滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。问题现象图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/AWN5kp_4SVque-vLaRfguw/zh-cn_image_0000002797762092.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=40BA8C9FE5C012FCAE7F8F77170528E722532D40E7439EB153D45390BC872979 "点击放大")
+滚动条ScrollBar配合List，通过懒加载实现子组件ListItem按需加载。但是滑动ScrollBar时，若持续加载ListItem，ScrollBar组件滑动距离会骤变。
 
 问题代码如下：
 
@@ -1017,10 +1009,6 @@ struct ReusableChildComponent {
   }
 }
 ```
-
-效果图如下：
-
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/hnjxuYAARUCGs-qer0DmQQ/zh-cn_image_0000002797762736.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=33C26E27FEE427C556C2BF897950347DA5232831D662D7733BDDE041A26CBCD7 "点击放大")
 
 ## 列表上拉加载提示常显
 

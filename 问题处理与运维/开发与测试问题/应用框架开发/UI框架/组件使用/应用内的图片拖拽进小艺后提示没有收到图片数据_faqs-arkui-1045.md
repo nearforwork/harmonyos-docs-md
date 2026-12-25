@@ -7,11 +7,11 @@
 ## 背景知识
 
 * [统一拖拽](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-drag-and-drop)：用户通过手势（如用手指、鼠标或触控笔按住并移动）在应用程序之间及其内部进行数据传输。
-* [拖入小艺和中转站](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-drag-and-drop#section1289155519508)：将数据拖入系统的中转站，可以实现跨应用数据拖拽和跨设备数据流转。将数据拖入小艺，可以利用系统的AI能力处理拖拽数据。
+* [拖入小艺和中转站](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-unified-drag-and-drop#拖入小艺和中转站)：将数据拖入系统的中转站，可以实现跨应用数据拖拽和跨设备数据流转。将数据拖入小艺，可以利用系统的AI能力处理拖拽数据。
 
 ## 解决方案
 
-[拖拽到小艺后显示不支持处理此类数据](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-unified-drag-and-drop#section1567625181513)是因为小艺不支持读取资源文件的uri，需要将资源文件的图片转换成PixelMap后，用PixelMap数据初始化图片。代码如下：
+[拖拽到小艺后显示不支持处理此类数据](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-unified-drag-and-drop#拖拽到小艺后显示不支持处理此类数据)是因为小艺不支持读取资源文件的uri，需要将资源文件的图片转换成PixelMap后，用PixelMap数据初始化图片。代码如下：
 
 ```ts
 /*
@@ -87,7 +87,7 @@ struct Index {
 
 需要将下图另存为shineImage.png。并且复制到工程的rawfile目录下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pAY_JriqTWK9YNuOb9yZZw/zh-cn_image_0000002658924757.png?HW-CC-KV=V1&HW-CC-Date=20261218T030518Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2A50E58D35F006754CFE7B046BA1669F5C7A118B3F1ACB979A5B97E89FC873 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Hzzk5WkORFuXWRBfIsHqSA/zh-cn_image_0000002658924757.png?HW-CC-KV=V1&HW-CC-Date=20261225T062439Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F95AA1261672BC0B4868F07A0D28204AC3E7223AFD089E840206609D291C8A "单击放大")
 
 ## 总结
 

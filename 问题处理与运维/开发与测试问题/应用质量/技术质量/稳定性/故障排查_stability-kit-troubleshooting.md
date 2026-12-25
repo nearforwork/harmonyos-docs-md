@@ -8,7 +8,7 @@
 * **[后台音频播放或录音应用闪退问题定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0006)**   
 * **[应用稳定性问题定位与故障排查](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0007)**   
 * **[CppCrash问题定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0008)**   
-* **[应用卡死问题定位](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0009)**   
+* **[应用卡死全场景故障排查与解决](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0009)**   
 * **[使用PersistenceV2.globalConnect获取持久化数据时应用闪退](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0010)**   
 * **[未申请JIT权限导致应用卡死在启动页](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0011)**   
 * **[点击桌面图标跳转到设置界面](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/stability-kit-troubleshooting-0012)**   

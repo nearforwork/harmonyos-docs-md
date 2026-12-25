@@ -2,5 +2,5 @@
 
 在DevEco Studio右下角的Device File Browser中查看设备文件目录，可以在以下目录中查看并导出数据库。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SjucMLS_QbGHPYvJ_uqH_A/zh-cn_image_0000002624475944.png?HW-CC-KV=V1&HW-CC-Date=20261224T071137Z&HW-CC-Expire=31536000000&HW-CC-Sign=C664F68358E2928F3BD1861C8300BA25719EE9C973D13F711966E4AC5168613C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SjucMLS_QbGHPYvJ_uqH_A/zh-cn_image_0000002624475944.png?HW-CC-KV=V1&HW-CC-Date=20261225T062434Z&HW-CC-Expire=31536000000&HW-CC-Sign=8504BB378A75095D5C3C8BF99A4D34AC76FE2C9D15402AF1AD38FACDB054EF3E)
 

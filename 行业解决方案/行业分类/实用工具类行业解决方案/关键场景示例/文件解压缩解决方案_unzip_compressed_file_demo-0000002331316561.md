@@ -17,7 +17,7 @@
 
 将应用沙箱内的目录打包为 zip（如文件导出、数据备份），或将已有的 zip 包解压到沙箱目录后使用（如下载的附件、离线资源包）。页面以文件列表展示两个待解压的 zip 包：点击列表项由 Worker 线程解压，解压期间 UI 不卡顿；点击底部按钮一次性批量解压全部条目并即时刷新完成标记。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9WEcr4kxRpebYwIBvo7Y1Q/zh-cn_image_0000002809788258.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D459C4AF1C188B193B885E7B882EFD5CC0933DBE01CA75F57470160D0CD1467 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/9WEcr4kxRpebYwIBvo7Y1Q/zh-cn_image_0000002809788258.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDAFFD2B5526023742748B2A09CA036ADDF173ACB7C6A597B413CF77CD9C4FCA "单击放大")
 
 ### 实现原理
 
@@ -166,7 +166,7 @@
 * 流式压缩解压：将日志文件分块送入流式压缩器，边读取边压缩，完成后展示输入/输出数据量，支持进度与取消。
 * 缓冲区压缩解压：将文件整块读入内存一次性压缩、解压，接口最简、操作快捷。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MVu6Gs-pSW6QVCEx9vILLQ/zh-cn_image_0000002838029839.png?HW-CC-KV=V1&HW-CC-Date=20261217T083730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A9EFBB9A0D4690175E4F5E75B63DE65333C749D35B716FB820AB8060437A0A5 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/MVu6Gs-pSW6QVCEx9vILLQ/zh-cn_image_0000002838029839.png?HW-CC-KV=V1&HW-CC-Date=20261225T032900Z&HW-CC-Expire=31536000000&HW-CC-Sign=B133C52A73D6B9310B33E8BF25D0813CD9945D768D84BF5D697BCD7625158F82 "单击放大")
 
 ### 实现原理
 

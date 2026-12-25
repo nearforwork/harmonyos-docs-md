@@ -55,6 +55,6 @@
 ## 修改建议
 
 1. 若页面使用的是[自定义键盘避让](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-customize-keyboard#使用系统提供的自定义键盘避让功能)，需要手动设置TextInput组件的customKeyboard属性[supportAvoidance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#keyboardoptions12)为true，开启系统提供的自定义键盘避让功能。
-2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt#section19987195213425)为压缩模式，避免遮挡其他组件。
+2. 若页面使用的是系统默认键盘，建议在拉起软键盘的地方设置[避让模式](https://developer.huawei.com/consumer/cn/doc/doccenter-feature-dev/bpta-keyboard-layout-adapt#软键盘避让模式)为压缩模式，避免遮挡其他组件。
 3. 更多场景、案例参考[软键盘布局适配解决方案](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-keyboard-layout-adapt)。
 

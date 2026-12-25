@@ -165,7 +165,7 @@
 
    现象效果图如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Apg41t2CRZCAdgoiUCb9WQ/zh-cn_image_0000002658916951.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CFEAFAFA207C70A0D2A9533B64E2635BE9B6F6E97EDEBBB1574709492A38D51 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Apg41t2CRZCAdgoiUCb9WQ/zh-cn_image_0000002658916951.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDCC68C7E0DA423777C81C96C7B59122EFC8D964EA780CAAFFE9322E665ACEA1 "点击放大")
 2. 在问题一的场景中，删除任务后，如何实现进度条从0平滑增长到当前进度的动画效果？
 
 ## 背景知识
@@ -349,7 +349,7 @@
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2cg08OleSAyGZwAU_d3mlQ/zh-cn_image_0000002628397742.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=44942620C3A395305DA150B210CD65AB47D147FF128E45F6006EC3AC58610D3F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2cg08OleSAyGZwAU_d3mlQ/zh-cn_image_0000002628397742.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0C75D8BFB024B9B6DC4C21310970A1FE51A8CF7674824340B45E3DE1621A792 "点击放大")
 * **问题二**
 
   可以将style中enableSmoothEffect设置为false取消进度条本身的动效，自定义删除任务时的动画效果实现该场景。在删除任务时首先设置进度值为0，再通过[animateTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#animateto)展示进度从0回到当前进度的动画效果。
@@ -534,7 +534,7 @@
 
   运行效果图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/dk3-sxDIQU-baCPOjkiXRw/zh-cn_image_0000002658797005.png?HW-CC-KV=V1&HW-CC-Date=20261224T071143Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23D0D7A1369BB0B773FAD737D3C4D6F41F850FE2BEFD8CB11E032CCF2651CB0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/dk3-sxDIQU-baCPOjkiXRw/zh-cn_image_0000002658797005.png?HW-CC-KV=V1&HW-CC-Date=20261225T062437Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3C6B3BABB657D1E8742386D3AF247739214F73586350EC841477C8C3C0189C "点击放大")
 
 ## 常见FAQ
 

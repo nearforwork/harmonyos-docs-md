@@ -6,7 +6,7 @@
 
 智慧助手·今天（负一屏）的主要功能如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/V9iDNHPeTM6aqxmh_54Tcw/zh-cn_image_0000002547102735.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=27623325490B8F147D58481434EF0B1A2E7E2BBBB8073F4BAB9C6931AD603FBE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QABye76uScSElmwJlP6x4A/zh-cn_image_0000002547102735.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=432E9442AE6E3E94738C985D986F98CA0E085AECA726EEC96A42787A98428EC3 "单击放大")
 
 服务搜索：元服务搜索支持展示伙伴自主配置元服务的简介、优惠、服务品牌专区等，帮助伙伴提升品牌转化，实现品效合一。
 

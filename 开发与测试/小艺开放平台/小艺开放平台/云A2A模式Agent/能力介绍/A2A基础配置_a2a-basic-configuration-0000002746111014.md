@@ -2,7 +2,7 @@
 
 "A2A基础配置"是云A2A模式的必填项，它用来配置云侧Agent的API URL和鉴权方式，完成小艺Agent与云侧Agent的A2A对接。如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/v4BGLujtR96989ynSQZRoQ/zh-cn_image_0000002747211898.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6DA20FCFEE0C84114E42BACC8BCE0A4527BFB663896F82D4A6D1068E52BA7A4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/v4BGLujtR96989ynSQZRoQ/zh-cn_image_0000002747211898.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=523830EF7F59752DE4004B01E686BC712DE56475325E338A9D587057600947E3 "点击放大")
 
 **API URL** ：云侧Agent与小艺Client Agent对话的接口，根据云侧Agent的信息配置，通信协议参考[协议规范](https://developer.huawei.com/consumer/cn/doc/service/cloud-a2a-protocol-0000002762998141)。
 > 注意

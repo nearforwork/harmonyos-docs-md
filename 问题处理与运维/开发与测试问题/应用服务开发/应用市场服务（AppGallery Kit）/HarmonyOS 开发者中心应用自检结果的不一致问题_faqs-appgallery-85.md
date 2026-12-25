@@ -18,8 +18,8 @@
 4. 两个自检路径：
    1. 邀请测试上架自检[发布测试版本](https://developer.huawei.com/consumer/cn/doc/app/agc-help-appgallery-release-testapp-0000002258174266#section6326193918558)：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GVGFbKaTQVWAEffDsM3cew/zh-cn_image_0000002658913855.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE11EDB96AF1465D1F6EF21D84B2C8AABE2B3F888709C403BEE8E124D62FD64A "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/GVGFbKaTQVWAEffDsM3cew/zh-cn_image_0000002658913855.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=570D341384466664E7A177E9DC24AD18C97BD34EB8611F5B38283944A8868AA8 "点击放大")
    2. 软件包管理启动自检[（推荐）上架自检](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-upload-pkg-0000002277983368#section15203163921310)：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7xwiLe-qRJiy03VWgGt-0Q/zh-cn_image_0000002658793915.png?HW-CC-KV=V1&HW-CC-Date=20261224T062305Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6BB51B2C6B1A814FF83F8757129C2A49580ACE6F2228C46E2481C06AF3C5E0 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7xwiLe-qRJiy03VWgGt-0Q/zh-cn_image_0000002658793915.png?HW-CC-KV=V1&HW-CC-Date=20261225T062445Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31437B23DD3186C7F5FC71DBA37AE99E470B5D8B8EDE37862D93BE393D1C7CA "点击放大")
 

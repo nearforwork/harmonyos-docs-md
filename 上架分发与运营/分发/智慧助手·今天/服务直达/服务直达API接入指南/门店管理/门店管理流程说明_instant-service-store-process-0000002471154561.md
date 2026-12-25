@@ -2,7 +2,7 @@
 
 商家可通过开放接口对门店信息进行全生命周期管理，包括创建、更新和删除操作。所有变更均需经过平台审核。接口调用流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/XS2q7WfhTjW_wquhuxUtRA/zh-cn_image_0000002722801464.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D26BC954E563DDDA54DE67BA76A423F997BA451FAEFBD62370948691BED2F80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/goalf1aPQSeAelh5WWvcyA/zh-cn_image_0000002722801464.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFF6909EBA6EE75311598840C4C3077C355718E8C59608FF70F7B76DC940D003)
 
 ## 场景介绍
 

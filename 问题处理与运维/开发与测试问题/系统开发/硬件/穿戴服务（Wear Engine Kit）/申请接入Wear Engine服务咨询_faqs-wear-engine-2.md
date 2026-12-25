@@ -10,7 +10,7 @@
 
 问题三：对基本信息选项有疑惑。
 
-问题四：运动表引入[Wear Engine SDK (Lite Wearable Devices)](https://developer.huawei.com/consumer/en/doc/connectivity-Library/litewearable-sdk-cn-0000001705004353)后编译报错，报错内容如下：
+问题四：运动表引入[Wear Engine SDK (Lite Wearable Devices)](https://developer.huawei.com/consumer/cn/doc/connectivity-Library/phone-sdk-0000001050820291)后编译报错，报错内容如下：
 
 ```screen
 >hvigor ERROR: Failed :entry:default@LegacyBuildJS...

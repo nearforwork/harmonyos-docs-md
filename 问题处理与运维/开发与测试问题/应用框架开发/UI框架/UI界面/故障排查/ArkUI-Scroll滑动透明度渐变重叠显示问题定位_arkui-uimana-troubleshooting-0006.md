@@ -4,8 +4,6 @@
 
 页面在向上滑动过程中，页面顶部区域透视出应用其他页面的内容，页面重叠显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y5X_snkeS-6W9_flRtDBzw/zh-cn_image_0000002766053810.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E621070FDE8E8D2C08CEA08932E9CE41E35E6D9F8FB65BB45F3452CC821EFE7)
-
 ## 定位过程
 
 1. 检查主页面在向上滑动过程中自定义个人信息栏透明度变化情况。页面在向上缓慢滑动时，自定义个人信息栏逐渐浮现出来，直至彻底显示在页面顶端。自定义个人信息栏固定显示后，页面下滑，自定义个人信息栏又会逐渐透明，直至彻底消失不见。

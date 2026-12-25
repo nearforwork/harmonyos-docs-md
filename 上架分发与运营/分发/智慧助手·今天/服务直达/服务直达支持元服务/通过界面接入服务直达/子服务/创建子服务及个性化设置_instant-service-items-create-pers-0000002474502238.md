@@ -4,25 +4,25 @@
 
 1. 在服务直达主界面，选择"子服务"页签，点击"新建"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/oysPacRtRE6GQFni-S_6_A/zh-cn_image_0000002752481245.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=689E14EC74DAB6A00BCFAF9456FD40E4F5B453B5590F8EDD93DF917A4BA13058 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/vvABZnEcSqumuB5jboM1BQ/zh-cn_image_0000002752481245.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F34B6CC12BF68C9EA123225D7FF0E88455860981AE422C7A1C72A1CC75993E "单击放大")
 
 
 2. 在"新增子服务"页面中录入子服务的相关信息，如图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/FGolL26ATyi7xhuL7mkV-Q/zh-cn_image_0000002722961362.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8795BA9A41FE42F8C3595E6A476063AAFA1D7D317F2AA7BE69B7B616FF50F18B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/msgx2MS5QEGWkl5K_iG5Sw/zh-cn_image_0000002722961362.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=637446E7FB693746E3424A8515BBDCC023B89D80B9B77A52575A104DDA325767 "单击放大")
    > 说明
    > * 子服务的主标题（title）在整个元服务内必须唯一。
    > * 卡片样式默认选用沉浸式单一功能模版，如需切换，可在上传封面图时更换模版。
-3. 负一屏探索流面向开发者提供三种模板：沉浸式单一功能卡、左图单一功能卡、图文多功能卡。创建时会默认选择沉浸式单一功能模版，如需切换，可在上传封面时点击"模版类型"进行更换。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/QKdcInniTaGi8X_IXuspsw/zh-cn_image_0000002752481243.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=13BB702B2978EA9FD1E1526EB94EB0871666ADBC20397BE56767600D3256E1A6 "点击放大")
+3. 负一屏探索流面向开发者提供三种模板：沉浸式单一功能卡、左图单一功能卡、图文多功能卡。创建时会默认选择沉浸式单一功能模版，如需切换，可在上传封面时点击"模版类型"进行更换。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/AH_TKBR0RpqKU9OtR-8rnw/zh-cn_image_0000002752481243.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFE395CD77AA3F8D894DFF59B4DECE3CC9F123D0CCDCBC952780A652BDC62AEA "单击放大")
 
 4. 个性化设置配置（可选）
    * 若模版类型选择"沉浸单一功能"或"左图单一功能"时，在提交子服务时会为您自动生成配套的个性化，无需再单独配置个性化了。
-   * 若模版类型选择"图文多功能"时，在填写完"子服务1"的相关信息后，需继续点击"下一步"按钮，进入个性化配置页面完成"子服务2"的配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/ADAJz1GER86rDcSNgb2Y3A/zh-cn_image_0000002722961366.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65981F7D328DF0B15767E377C4B64FE008AC1A1F4835304545B98F7DC7F3B3C "点击放大")
+   * 若模版类型选择"图文多功能"时，在填写完"子服务1"的相关信息后，需继续点击"下一步"按钮，进入个性化配置页面完成"子服务2"的配置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/W7S-aaR5SaCp-gjDd8-obw/zh-cn_image_0000002722961366.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3C9F9566D4CABFD2177CA3F7595627241A6B424C7C09AA20D2CB50E3257EAA "单击放大")
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/TnHNE_RNSKKM4xvKxd7XVg/zh-cn_image_0000002795280021.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F5D3DBBA36353B468BE2A9AB7B019E970B5D3446CB0D36CAE636B647195B27A "点击放大")
-   * 点击"添加子服务"，输入子服务2的信息后，点击"关联"后即完成子服务的添加和所选模板的关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/BEqpnVWVQwmKIqvuZH7PoQ/zh-cn_image_0000002752481249.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=93CE7E2C8642A041F184525AC5E598114DBB640B98740253161C298B301F6CEF "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BvmC3isAQ3yKWl5Ay2Bj4g/zh-cn_image_0000002795280021.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=266BA1901466282846185DA223BA1AD2E10078DDEA5EB8C417EB94E2634BA017 "单击放大")
+   * 点击"添加子服务"，输入子服务2的信息后，点击"关联"后即完成子服务的添加和所选模板的关联。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mSfUXx6fQ0mwuO-PKf00RA/zh-cn_image_0000002752481249.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=325E890B5AA10C184BFE6CC3D23CE18EADCDE084CEADF9EF51D0C83D6FA896C2 "单击放大")
 
-5. 点击"提交"后，子服务和个性化设置的状态将进入待审核。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/AlOkbxq1TOqnr0H2nrkqqw/zh-cn_image_0000002722961372.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D1032C84D859FE998C82E92A55FE1FED43E1338EC103C1E214A51531CE4097 "点击放大")
+5. 点击"提交"后，子服务和个性化设置的状态将进入待审核。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-rwQR4kPSzexBSFO4FlfQw/zh-cn_image_0000002722961372.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A872F4A523C0B5F0845454C03D0FDBFC6D65790F61092CBE5F487DB30DE5BB1 "单击放大")
 
    * 子服务状态说明：
 
@@ -33,7 +33,7 @@
      |待审核|开发者提交子服务信息后，若平台尚未完成审核，子服务状态变更为"待审核"。|
      |已上架|开发者提交子服务信息后，若平台通过审核，子服务状态变更为"已上架"。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/5cYbZ4hpS5OVsceCWPB6Ew/zh-cn_image_0000002722961364.png?HW-CC-KV=V1&HW-CC-Date=20261030T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=08322A581250D9D01F737940B5F052DB67231479216323F85E123B45F023BA58 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/5yv_u7yNQbyVxWFuw2VHSw/zh-cn_image_0000002722961364.png?HW-CC-KV=V1&HW-CC-Date=20261225T013630Z&HW-CC-Expire=31536000000&HW-CC-Sign=725BE7532FEAE8BC46FA90A7BE1D4E0E73692F337C1CA966250C84957D092A18 "单击放大")
    * 个性化设置状态说明：
 
      |个性化设置状态|说明|

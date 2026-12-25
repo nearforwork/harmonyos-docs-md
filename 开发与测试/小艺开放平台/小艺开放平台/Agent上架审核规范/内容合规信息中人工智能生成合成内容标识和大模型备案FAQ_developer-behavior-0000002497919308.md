@@ -8,7 +8,7 @@
 
 具体内容信息填写示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/j2SQS6RBTGKlic1MzrIYAw/zh-cn_image_0000002733422108.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=56399861B2FDCBFACD96E41F037461A693723F8BC932BA94825792F979081D3A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/j2SQS6RBTGKlic1MzrIYAw/zh-cn_image_0000002733422108.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC069CFC0A91CD6B6015F3414A3AF60676913CDA681890304AF4A7014097EA1 "点击放大")
 
 一、人工智能生成合成内容标识常见问题
 
@@ -34,7 +34,7 @@
 
 （3）查看AI标识的检测结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lm5AP-RRTE2CjEW_QQBjTA/zh-cn_image_0000002762981625.png?HW-CC-KV=V1&HW-CC-Date=20261123T082030Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D0D387B11108BCF8A9FE5966A6B6F055DFEBBE3C157AD17990DB5C207AE1BC3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lm5AP-RRTE2CjEW_QQBjTA/zh-cn_image_0000002762981625.png?HW-CC-KV=V1&HW-CC-Date=20261225T030830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3D53C0CB43F70BB39271B792035AD4450F50438867307FB0BBCE01A4BD1F5E "点击放大")
 
 二、 大模型备案信息常见问题
 

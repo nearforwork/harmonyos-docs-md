@@ -135,7 +135,7 @@ struct Solution1 {
 
 两种方案的实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/FyxUuG97Qaiw32fEKWWPvw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261218T030515Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6849CE80D8D13D1A856693E32C218A3F6615B923255B1DC5929F56C84BEC6A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/CTKsS8OoSUuJRqNT5Peagw/zh-cn_image_0000002802039479.png?HW-CC-KV=V1&HW-CC-Date=20261225T062444Z&HW-CC-Expire=31536000000&HW-CC-Sign=C045D8CA679A7216227919CB79F1EA746A3FE8B5F19B7AF97142103C0FD95FCA "单击放大")
 
 若是想要设置导航栏，则需要在SystemBarProperties中给navigationBarColor、navigationBarContentColor赋值。
 
@@ -178,7 +178,7 @@ struct Solution1 {
 3. 监听深浅色模式的切换。
 4. 监听到颜色切换后，手动使用[setWindowSystemBarProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowsystembarproperties9)设置状态栏字体颜色。
 
-关于深色模式适配，请参考[深色模式适配](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-dark-mode-adaptation#section128661451172714)。
+关于深色模式适配，请参考[深色模式适配](https://developer.huawei.com/consumer/cn/doc/doccenter-ui-dev/bpta-dark-mode-adaptation)。
 
 参考代码如下：
 

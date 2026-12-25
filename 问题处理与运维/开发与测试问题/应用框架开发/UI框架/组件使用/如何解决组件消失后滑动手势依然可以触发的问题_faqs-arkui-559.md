@@ -6,13 +6,13 @@
 
 问题效果预览：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/EqxJx4dKRQiv7yFXh2Kr4w/zh-cn_image_0000002658911337.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=861C2B8CBF5152E42616890A45890056A4687515EA3792FDBA9FE8E39D37F014 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/EqxJx4dKRQiv7yFXh2Kr4w/zh-cn_image_0000002658911337.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=700FED7F6B14D1D3DAB3A7AB386B563A38E266C8F1611A234C9981D42188238B "点击放大")
 
 ## 效果预览
 
 当组件消失后，手指滑动不会继续触发组件的手势事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/hfbFz9ToR16xHa_kVzkF9w/zh-cn_image_0000002628392124.png?HW-CC-KV=V1&HW-CC-Date=20261224T071139Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA96C34E66306FFBE7B637B9E7729C09598BA76B2A8D0DD7C1CBCE74AF509BD0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/hfbFz9ToR16xHa_kVzkF9w/zh-cn_image_0000002628392124.png?HW-CC-KV=V1&HW-CC-Date=20261225T062440Z&HW-CC-Expire=31536000000&HW-CC-Sign=57192935165419BA23063E14F582A12FEBCA406EF0D0067FE5C019FA8F3073DF "点击放大")
 
 ## 背景知识
 

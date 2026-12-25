@@ -212,7 +212,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jrkR7CgBThi1pemnwS7qSw/zh-cn_image_0000002628567252.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACEECA03B23244AD7FA640415F1A84F715E534C17B20193F6FD94B5F590C1D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jrkR7CgBThi1pemnwS7qSw/zh-cn_image_0000002628567252.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBD6F945F8E389DCB1E2C7F14617497B41337021AB36B4C85877B7D1A4CA293 "点击放大")
 
 ### 方案一：沉浸式模式下显示避让区
 
@@ -345,7 +345,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4qqCgUySRcCx9n3Isl52nw/zh-cn_image_0000002658926565.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F47BD4320087EB5805096012859546E243B9B1965FE867AD770335A1B1E1E02 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/4qqCgUySRcCx9n3Isl52nw/zh-cn_image_0000002658926565.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD998E7AA9E2FBDAEE7CEFB630CC6B65DB4735D6915D46E6A408E74545D3EB8D "点击放大")
 
 ### 方案二：页面中设置沉浸式并隐藏避让区
 
@@ -481,7 +481,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_lbTk2WqSGOhuRn2ohBF3A/zh-cn_image_0000002658806621.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BD1499EE4E6CB1F3EBE849641C3802DA9AA4B32D6C34BC349CD296864D317C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_lbTk2WqSGOhuRn2ohBF3A/zh-cn_image_0000002658806621.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=1658D20DF5602E3B50241581BCD98AA8BFC5E03560B420E14FD805AE51701298 "点击放大")
 
 ### 方案三：通过设置窗口背景色实现沉浸式
 
@@ -579,7 +579,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/t2UhInA7RN2wS_gqsD5sLg/zh-cn_image_0000002628407356.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52D499903C96843EB601B34B7878E1E65D663CBC7A032403217D7DA49C5F9BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/t2UhInA7RN2wS_gqsD5sLg/zh-cn_image_0000002628407356.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=82C765178581B824216B93DB29A19C6C2DD5EBCB5498D2629CBBFF67636D2793 "点击放大")
 
 ### 方案四：通过expandSafeArea实现沉浸式
 
@@ -696,7 +696,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uK3YjYXETqCPfUQNOYXxhg/zh-cn_image_0000002628567254.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CE2E7F99CBA617DC28A7B3B971D264D2DEC323A474610726B03CCD7355CBF50 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uK3YjYXETqCPfUQNOYXxhg/zh-cn_image_0000002628567254.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0C32491E69C2BC2CE92E9D43814E2B9C595244E521A5EE84E98C52F4902207 "点击放大")
 
 ### 方案五：滚动类组件实现沉浸式
 
@@ -829,7 +829,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8SDSgeJ4RyO_CTDfT1uFxA/zh-cn_image_0000002658926567.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=40495D7B6E20296CCA44D2F9D65BEA25DDC8477B8A1B0732A4F43DD78619B848 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/8SDSgeJ4RyO_CTDfT1uFxA/zh-cn_image_0000002658926567.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F24F6410C96FB81A4389E2C79B726A425E5FD8536471DC1668CD65FAE5B6AE "点击放大")
 
 ### 方案六：通过background实现页面级沉浸式
 
@@ -908,7 +908,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_Una6K-cTW6oreNk0EKmFw/zh-cn_image_0000002658806623.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=02169175F6A8CD9762F4924C4AADF4857D66A281164CC85CA91B3F00A0AB4A9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_Una6K-cTW6oreNk0EKmFw/zh-cn_image_0000002658806623.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E04A42E2F316A25A73A3537C2DEB47290FFC00300266DB21F5421F710D8C79D "点击放大")
 
 ### 方案七：通过ignoreLayoutSafeArea实现页面级沉浸式
 
@@ -1023,7 +1023,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/81n3qTMdT7OxwBhcFDslxA/zh-cn_image_0000002628407360.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B888DD4685EAD7F275EE816F17973542A03A36D5C501A9AAB6CBD2EB0357230 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/81n3qTMdT7OxwBhcFDslxA/zh-cn_image_0000002628407360.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E841F6697443B8B949D5D2C36E38C2E74CF431F6A8C8842E1F4C5DF9639CCB8 "点击放大")
 
 ### 方案八：通过ignoreLayoutSafeArea实现沉浸式并避让挖孔区
 
@@ -1161,11 +1161,11 @@
 
 实现效果如下：
 
-|正向竖屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lPMB5jpeTemC-EBASsnulw/zh-cn_image_0000002628567256.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=307AAF8FF4ED1595E1F3F1EC21222A50B7B4D110AE1B693CFDC451AAFB39691F "点击放大")|
+|正向竖屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lPMB5jpeTemC-EBASsnulw/zh-cn_image_0000002628567256.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=6841A7AB1BCBA56D64F4C992AF8CAEF44A7EAC4D382309E7F60726FF65490B57 "点击放大")|
 |----|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|横屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-oXt1gPtQR2F2tq0wsEazw/zh-cn_image_0000002658926569.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=70BFE79BF2DE0314F55815EA04AFDFC10E5A512C9928C7EA008E32B7199FC7A0 "点击放大")|
-|反向竖屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4ky0P08pTq-gNhKFs4mUgQ/zh-cn_image_0000002658806627.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA3249C424E1B838B085C56D448FDA36428280FE45B80BF587271A79ECD96D60 "点击放大")|
-|反向横屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/2KPEPiAbQ-2rdCti_xaSxw/zh-cn_image_0000002628407362.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=53B0B762A9164207FDABF1A89DDBED27AE5F15C01F20B94ED6FB54E280DF62C9 "点击放大")|
+|横屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/-oXt1gPtQR2F2tq0wsEazw/zh-cn_image_0000002658926569.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=4183AAC74AB50A8486F959449CA4DAB1F5DF5389CDAB092AF742DEDABCA59C74 "点击放大")|
+|反向竖屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/4ky0P08pTq-gNhKFs4mUgQ/zh-cn_image_0000002658806627.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=07AD200A5CA34E5BB266435D03F24FB5CF4D893F00069206231F3463B82C8D65 "点击放大")|
+|反向横屏|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/2KPEPiAbQ-2rdCti_xaSxw/zh-cn_image_0000002628407362.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4217F1305363E563FE5C1D8CE72CC02A2BF0F8EFF8DE1F2104750F7E8017EF1 "点击放大")|
 
 ### 方案九：自由多窗实现全屏和非全屏模式时的沉浸式
 
@@ -1254,7 +1254,7 @@
 
 |全屏|非全屏|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fvI3AkdeT4Sbekl16tK2bw/zh-cn_image_0000002628567258.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D96FBC8DD03A0653F52372E4ECD14D8E618399246E49D629E6C3879C49AA210 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZsWzbFG8TN-isBQn2nj9EA/zh-cn_image_0000002658926571.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C01267DAB0181BC91C08385490D26B822047B11CDD96307321B22525A51D2C6 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/fvI3AkdeT4Sbekl16tK2bw/zh-cn_image_0000002628567258.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=32260D3A5A648EAB147B4316D7720368B611EF3EC04C962243A39610161FC0B7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ZsWzbFG8TN-isBQn2nj9EA/zh-cn_image_0000002658926571.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD33A11227805D1C64FFC27BF79DDDA18ED1C110F251F7C101A1D6D844F7C950 "点击放大")|
 
 ### 方案十：自由多窗实现仅在全屏模式时的沉浸式
 
@@ -1326,7 +1326,7 @@
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/49TccVFYSye2iVtYAWDZsw/zh-cn_image_0000002658806629.png?HW-CC-KV=V1&HW-CC-Date=20261224T071140Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23AE05BC21C1E8288ADA1F9A49AA384DFFAB16B941D9D63FD36A2A25C293CDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/49TccVFYSye2iVtYAWDZsw/zh-cn_image_0000002658806629.png?HW-CC-KV=V1&HW-CC-Date=20261225T062435Z&HW-CC-Expire=31536000000&HW-CC-Sign=477B84FF448ACEE9F3A0973BAD6C887F864082884C7D2830CCA66694EFE5B403 "点击放大")
 
 ## 总结
 

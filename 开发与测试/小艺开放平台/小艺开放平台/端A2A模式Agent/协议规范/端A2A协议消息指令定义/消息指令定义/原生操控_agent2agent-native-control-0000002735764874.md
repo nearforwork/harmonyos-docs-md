@@ -56,7 +56,7 @@ Agent识别到需要原生操控，且目标应用不在前台时，需要下发
 
 目标应用在前台时，打开小艺以onApp发送query后，小艺会进入收音思考态。此时Agent会接收到小艺发送的query，若识别到是原生操控的意图，则Agent在发送TASK_STATE_SUBMITTED后，接着发送一个displayPanel指令，表示想要小艺呈现的形态，同时发送TASK_STATE_INPUT_REQUIRED帧，表示等待小艺的回复。小艺接收到后进行内部处理，处理结束后向Agent发送readyReceive指令，标识现在准备好接收后续的文本（stepInfo或正文）。Agent接收到后就可以正常发送文本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/E_Y3lcW5TyG71obKVqXl0w/zh-cn_image_0000002735605078.png?HW-CC-KV=V1&HW-CC-Date=20261123T082031Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33C701098DF645CCF40FC9875B5D0619FFC5A21EFAD6A2A28AFE5AC86A5FEC1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/E_Y3lcW5TyG71obKVqXl0w/zh-cn_image_0000002735605078.png?HW-CC-KV=V1&HW-CC-Date=20261225T030831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD5F21F7063AA1BB9AD52FE0217BE11047B7AE377D5EB83A4DA46CAAFDD7367 "点击放大")
 
 **规格**
 

@@ -8,7 +8,7 @@
 
 依赖名称与依赖包中oh-package.json5文件的name字段不一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6aTS5YrnQbKzTXR8SOnxqQ/zh-cn_image_0000002654797987.png?HW-CC-KV=V1&HW-CC-Date=20261224T062306Z&HW-CC-Expire=31536000000&HW-CC-Sign=033FB6BAA4FB721CF3014EDCCB58C78F8AA51D75163C1882756CAE1E3D4CE45D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/6aTS5YrnQbKzTXR8SOnxqQ/zh-cn_image_0000002654797987.png?HW-CC-KV=V1&HW-CC-Date=20261225T062448Z&HW-CC-Expire=31536000000&HW-CC-Sign=D722F984293C5785A7257C86C84786315E385EAB6766F6F22FABE7E5DC4351A3)
 
 **解决措施**
 
