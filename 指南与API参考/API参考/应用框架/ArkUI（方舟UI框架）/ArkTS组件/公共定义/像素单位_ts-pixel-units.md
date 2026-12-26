@@ -286,5 +286,5 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/N92aeBNDR_yB_iGG8nTBDw/zh-cn_image_0000002812587446.png?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=277F257BE8772E76067A8AAA5579295CE11E04EB04A8244A74C1753DF0E5E501)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/n1LOG4MITqa_oTYWeIYeew/zh-cn_image_0000002815580416.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE588D0E97A749FB5B1639819E6FC2B178B4751EA48ED419D49613F90F39D14)
 

@@ -95,18 +95,18 @@ ModuleImportStack:
 
 1. 使用clean删除DevEco Studio缓存，重新构建。
 
-2. 确认crash文件中的versionCode与hap包中module.json的versionCode是否一致。
+2. 确认crash文件中的versionCode与HAP包中module.json的versionCode是否一致。
 
    若不一致，则为应用版本号降级导致更新失败，应用需要更新版本号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/fT5foaLdTjGZeeAidhqFUA/zh-cn_image_0000002812584184.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD03FF22AC852C24F95CB2F82FD30DBFB88C117E33AB2BCE2E386496084FBF3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/8jM6hdNBTK62h4D48wTt3Q/zh-cn_image_0000002815577166.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C50B091B18497FA032B6F166024667168E8D8954B579189F1756994E0F125F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/spTHuydjQmm03WnUOvErAA/zh-cn_image_0000002812744186.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4723FCFB178F8DC070C21DB571C47A49485B0940179E7453B842221F7891848)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/x5iWF3sIRzeifqsxe13KbQ/zh-cn_image_0000002843856909.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C0C6AEE0E4E8426C1D4F93C17A0313D2FA8DE7AB0EFEB58CA111B6A6A746D0)
 3. 检查是否使用了normalized特性但未重启应用。
 
    查看反编译后的abc文件为normalized ohmurl格式。可以在文件内搜索@normalized：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/GUNNvEuPQa2qXH-gc-iW5g/zh-cn_image_0000002840744029.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC3CE771D7460309796300A12C0D1E39B7CFD49D474C192C2470D37988C09D5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RJIyzuCKRp-NJn6BV6nGFw/zh-cn_image_0000002843776927.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A34EE3FC574627B2642330A5E5276D67CD804509EC26050D01CBB59523B0902D)
 4. 重新启动应用，确保normalized特性生效。
 
 **参考链接**
@@ -123,7 +123,7 @@ ModuleImportStack:
 
 1. 该文件使用了动态import加载模块，但未在build-profile.json5的"buildOption"中进行[相关配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-dynamic-import#动态import变量表达式)。
 
-2. 文件路径配置错误，导致无法在hap包中找到对应文件。
+2. 文件路径配置错误，导致无法在HAP包中找到对应文件。
 
 **解决措施**
 
@@ -136,13 +136,13 @@ ModuleImportStack:
 
    情况一：搜索不到完整的文件名，但可以搜索到相似的名字。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/ZAb3OFmWTr6WZIW1bAoehw/zh-cn_image_0000002840624035.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C8526B02B68C6A4BBD3BC156233687BD0511FDFF727989D8C02C529988516C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/tmvdv97jTqy3_jQo5sWC_Q/zh-cn_image_0000002815737138.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B6E101BD52AAF56CDE81418ED1C3B42F7BFBE91B1F532A011CA1E243C9F413)
 
    解决办法：每行的第一个和第二个分号之间会有完整的名字，报错中的文件名和编译产物中的文件名需要修改为一致。
 
    情况二：filesInfo.txt搜索不到这个文件，在编译产物区域也找不到对应产物的文件生成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/HslAFpKCR3yEApLycznOTw/zh-cn_image_0000002812584186.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=68498645403BAE8D9164596F076C9A882B68CB28AA51777942403AAD420FD3B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/R7TG0I7iSNy9twIYhtTYKg/zh-cn_image_0000002815577168.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFE9BE703D65EE11D747E58A90A3A23F8E639A420C72D1B7EEA386DD99DC943C)
 
    解决方法：每个被打入abc的文件都会在编译产物中生成，如entry包、har包。开发者如果在对应路径没有查到该文件，则排查是否为动态加载文件。
 

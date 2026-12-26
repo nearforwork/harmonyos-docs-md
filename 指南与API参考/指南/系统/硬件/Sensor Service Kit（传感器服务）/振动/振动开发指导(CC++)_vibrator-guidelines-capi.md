@@ -30,7 +30,7 @@
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/ux_BzKJWRvGvI236h5j1-g/zh-cn_image_0000002812745514.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC13FB4B1C674EFC1D144BDA42369EA5EA6B580F493321705C2769DA6AAA45AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UEusH1k9R3-koKJ0wYEeHw/zh-cn_image_0000002815738464.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F30D2D2C7049369FB67BE5F57761E13C2D878B64B853DD51D5F38BD29531B6)
 2. 控制设备上的振动器，需要申请权限ohos.permission.VIBRATE。具体配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
    ```JSON5

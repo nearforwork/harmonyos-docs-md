@@ -80,15 +80,15 @@ getAdRequestBody(adParams: AdRequestParams[], adOptions: AdOptions): Promise<str
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------|:-------------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------|
-|adParams|[AdRequestParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-advertising#adrequestparams)[]|是|广告请求参数。 **说明：** 该接口体的adId参数可以为空。|
+|:--------|:-------------------------------------------------------------------------------------------------------------------------|:-|:------------------------------|
+|adParams|[AdRequestParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-advertising#adrequestparams)[]|是|广告请求参数。 **说明：** 该接口的adId参数可以为空。|
 |adOptions|[AdOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-advertising#adoptions)|是|广告配置参数。|
 
 **返回值：**
 
 |类型|说明|
-|:--------------|:---------------------|
-|Promise<string>|Promise对象，返回字符类型的广告数据。|
+|:--------------|:----------------------|
+|Promise<string>|Promise对象，返回字符串类型的广告数据。|
 
 **错误码：**
 
@@ -149,7 +149,7 @@ parseAdResponse(adResponse: string, listener: MultiSlotsAdLoadListener, context:
 
 **示例：**
 
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
 
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -373,7 +373,7 @@ constructor(context: common.Context)
 
 **示例：**
 
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
 
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -418,7 +418,7 @@ loadAd(adParam: AdRequestParams, adOptions: AdOptions, listener: AdLoadListener)
 
 **示例：**
 
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
 
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -480,7 +480,7 @@ loadAdWithMultiSlots(adParams: AdRequestParams[], adOptions: AdOptions, listener
 
 **示例：**
 
-其中context的获取方式参见[各类context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
+其中context的获取方式参见[各类Context的获取方式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#context的获取方式)。
 
 ```typescript
 import { common } from '@kit.AbilityKit';
@@ -818,8 +818,8 @@ const adInteractionListener: advertising.AdInteractionListener = {
 
 |名称|类型|只读|可选|说明|
 |:--------------------|:------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|customData|string|否|是|媒体自定义数据。用于服务端通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。|
-|userId|string|否|是|媒体自定义用户id。用于服务端通知媒体服务器某位用户因为与激励视频广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。|
+|customData|string|否|是|媒体自定义数据。用于服务端通知媒体服务器某位用户因为与激励广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。|
+|userId|string|否|是|媒体自定义用户id。用于服务端通知媒体服务器某位用户因为与激励广告互动而应予以奖励，从而规避欺骗的行为（不填则不会通知）。|
 |useMobileDataReminder|boolean|否|是|使用移动数据播放视频或下载应用时是否弹框通知用户。 - true：弹框通知。 - false：不弹框通知。 - 该参数依赖流量弹窗功能，当前不支持完整功能的使用，暂不确定默认值。|
 |mute|boolean|否|是|广告视频播放是否静音。 - true：静音播放。 - false：非静音播放。 不填以业务逻辑为准。|
 |audioFocusType|number|否|是|视频播放过程中获得音频焦点的场景类型。 - 0：视频播放静音、非静音时都获取焦点。 - 1：视频静音播放时不获取焦点。 - 2：视频播放静音、非静音时都不获取焦点。 - 该接口依赖的相关功能当前不支持使用，暂不确定默认值。|

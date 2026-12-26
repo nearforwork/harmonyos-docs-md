@@ -217,7 +217,7 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rsndyCNXSoioFrRT2sQbuQ/zh-cn_image_0000002812586770.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E7D254D20C4EC403544FAE974E832B9A29865C6DA7B7CBFB4BD3970ECBD05B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/gboNmjQBROuVwNlHZC5zNQ/zh-cn_image_0000002815579748.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101755Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E376793758468242AC1D3A0A832950266F5F30689B123372F2CB26A995F952)
 
 ### 示例2（通过responseRegionList接口设置触摸热区）
 
@@ -277,7 +277,7 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4KV0rmExTQq8j-i6gVxuiA/zh-cn_image_0000002812746774.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE41CE468034723BD26811AF7CCFADAFA8B36C9E8BC4C6F7CAA278252826BB12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/T82zL1JpR1mI9qTBBeC9zQ/zh-cn_image_0000002843859491.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101755Z&HW-CC-Expire=31536000000&HW-CC-Sign=9826614C8942D5F81DD207EFF062A44394C14307F855F209355A93620957C8F0)
 
 ### 示例3（设置鼠标的触摸热区以响应点击事件）
 
@@ -371,5 +371,5 @@ struct MouseResponseRegionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/eo0HTfJtQt64rx5HRWcTgg/zh-cn_image_0000002840746617.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083208Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD371CFB788F6EDCC707BA965719FE140F82C4476DB36F838D50CF9AE73A2CFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/vQBB-IFbT_KhRhxPpj7SpA/zh-cn_image_0000002843779511.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101755Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BD5C1D48E24C08A59E03FA4E9D5E7E0C4DD49EF7BFDDE9C56B9B030888D7AA4)
 

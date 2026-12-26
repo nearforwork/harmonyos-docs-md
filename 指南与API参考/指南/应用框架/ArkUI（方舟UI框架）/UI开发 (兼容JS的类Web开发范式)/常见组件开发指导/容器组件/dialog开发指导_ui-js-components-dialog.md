@@ -61,7 +61,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/uRa2wmywQUO7_CZ4brc_sg/zh-cn_image_0000002812585006.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B1BAFB36E0C8A3EA76EED83AD1773A76FACB79504F0E660FAEF0E3C7143760)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/LxgoO1i2SrmCkg0G9d5UjQ/zh-cn_image_0000002843777749.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD8B6C41832C22011AFF720FE7F3897B782AB7E86D9153348F52764D67FB4D1)
 
 ## 设置弹窗响应
 
@@ -137,7 +137,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Zi8duQuwT7Sf_E_oWQSndg/zh-cn_image_0000002812745008.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8658640A02A36BBD1E21E3AAF5B63C222E5D64040BF7AB79E25AAF29EE7872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pKX5qMFLQGu4YKC3hTdSwQ/zh-cn_image_0000002815737960.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=35935A444F7981F333E2480EFF5823932C5D45CA3CF3EFA98E5827B3ACD741E3)
 > 说明
 >
 > * 仅支持单个子组件。
@@ -301,5 +301,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/x-sqtGsCQ8yhn7oIfkprxQ/zh-cn_image_0000002840744853.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DE684A2E1D3662633A2ADF2EED772617DDB0BCDC66EE9794337EEE30DCF04A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/nRJWawJDSQ22S1OnDReQ-w/zh-cn_image_0000002815577990.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5729EB0820BEBFDCE3D52A54780963DDDABB823358065052779149619D457D1)
 

@@ -232,5 +232,5 @@ struct FilterEffectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/mU1A-KrUQIOg8lysv10PjQ/zh-cn_image_0000002812586748.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABEE3EC6E86412F670917D14C420E54DAACCAB8D3C53CCF7FD49E73A548D6538)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/djMbgOwDRVecAxEkFJVABw/zh-cn_image_0000002815579726.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FD48EF995ABBB39C3E21D0FABD794496A2B2911292C9DF092B5AFD95407C9C3)
 

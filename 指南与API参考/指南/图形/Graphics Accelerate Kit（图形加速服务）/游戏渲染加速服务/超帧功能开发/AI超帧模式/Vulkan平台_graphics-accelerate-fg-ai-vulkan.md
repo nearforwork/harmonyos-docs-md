@@ -6,7 +6,7 @@ AI超帧调用流程上依赖系统送显模式功能，但与基本的系统送
 
 下面是基于Vulkan图形API平台，集成AI超帧的主要业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/UCkYdYvWQSCaYoxg4v3CZQ/zh-cn_image_0000002840745667.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B2E8C1CBBAB44804C0C31F9A3B030C37D2F25958614CADF6CAE7BF89BFDE401)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ihR_7lspSv6z3phfApNmiQ/zh-cn_image_0000002815578804.png?HW-CC-KV=V1&HW-CC-Date=20261225T101703Z&HW-CC-Expire=31536000000&HW-CC-Sign=97EF7C0E3AF89F027C1FBE247939889018E836167D93CF21DE419F303696013E)
 
 1. 用户进入超帧适用的游戏场景。
 

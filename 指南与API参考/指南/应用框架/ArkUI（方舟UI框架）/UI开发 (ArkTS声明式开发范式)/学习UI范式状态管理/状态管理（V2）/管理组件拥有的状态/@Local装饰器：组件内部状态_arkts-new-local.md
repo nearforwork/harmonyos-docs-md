@@ -362,7 +362,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/ewWDi8GDQliBNfJowGNotg/zh-cn_image_0000002812744326.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EA1BCE65CF10E0FEDD17E11A4D8E6F1839A8A74A7C41480A49167C1EE866610)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1NdKHNJiTVexbbQS5myBJw/zh-cn_image_0000002843857049.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=235BABADB4FA9B3BA2C349778ED17C14078C82CD8E95ED0C3BB162767469809F)
 
 ### 装饰Array类型变量
 
@@ -426,7 +426,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/85j0AbWtQFOoIBtDcjeiQA/zh-cn_image_0000002840744169.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F8BE9F4F738B6286666EDC7765AE0942C7E1A619527F2D98CE0556EAB5036A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/6bMjsUP7Q_y45YI8RVsDIw/zh-cn_image_0000002843777067.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4FB1433808DB2282A6124A53FC1F53D6EE6F4AE6D117E6EBE8C07777E2DF251)
 
 ### 装饰Date类型变量
 
@@ -482,7 +482,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/L5h7QVWwQZGeY8lY7ET-dg/zh-cn_image_0000002840624177.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A084F21FBF28931994E43DC25D86BE0D7EA9DC0C9F5F054E8E081C5456E090)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/_h9uOnkaSCqx2eSqzgYHOQ/zh-cn_image_0000002815737278.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AEDF953F22DE082AEB78A70877517CAF595D6670D2F580AC637F6E134877132)
 
 ### 装饰Map类型变量
 
@@ -545,7 +545,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sdoTW-UsQliCXi0tgKyBEw/zh-cn_image_0000002812584326.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F31B8A039CECC9EFBC2ACF65F680AC5BDC7A77A95A651CC0C3FA53C23C99C941)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/LKFWzcSKTeemDS1DztEl9w/zh-cn_image_0000002815577308.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=16495CDB974662112F4D257DD18AF58C1F3CDAA25FFD97485B18FC08F221A76A)
 
 ### 装饰Set类型变量
 
@@ -601,7 +601,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ml2Zx8FgT6GO3UAJdBCMFA/zh-cn_image_0000002812744328.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC69F4DCB8AD77B7BF3FF5E7888BEE9DC238C818F49E6CE1B715422143D9CD2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/6MELN4dxQ6u_YcY-kauRFg/zh-cn_image_0000002843857051.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4958521197BAC7174351B026D5576FFAA4FD106B38C789E36C8EFECBB945F768)
 
 ### 联合类型
 
@@ -639,7 +639,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/auTUr1N8TuGXT7ZOJh8QXg/zh-cn_image_0000002840744171.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F6F6F5297B8D0CFC76893EF8307BEB288D316D46E14A9A09797B6DF1A086C34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/md3fnt5LSzi8ntoakzvThg/zh-cn_image_0000002843777069.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BDD90A22D17FEF00E5F2385BEF13AFE865AE44FEF707EC2E0FC82615B2EAC9E)
 
 ## 常见问题
 
@@ -685,7 +685,7 @@ struct Index {
 
 上述代码中，开发者预期的动画效果是：绿色矩形从长宽100变为200，字符串从Hello World变为Hello ArkUI。但由于当前animateTo与V2的刷新机制不兼容，执行动画前的额外修改未生效，实际显示的动画效果是：绿色矩形从长宽50变为200，字符串从Hello变为Hello ArkUI。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/r17E5AF9QSGGe7MmJwxm-w/zh-cn_image_0000002840624179.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3EF5F360A034ADE3B888908ABD8D6862D061177237007A324361DAD0ED6848)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/oFtE_1nESkeqBADCj7fAmA/zh-cn_image_0000002815737280.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C12F0657EAEE1400E5F9F20FA1D4EA4966A0A56A41629163B3F42156473F4B9)
 
 从API version 22开始，可以使用[applySync接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-applysync-flushupdates-flushuiupdates)实现预期的显示效果。
 
@@ -731,5 +731,5 @@ struct Index {
 
 原理为使用applySync接口同步刷新闭包函数内的状态变量变化，再执行原来的动画达成预期的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/un31hxq0RnCD4fw3Qyvuhw/zh-cn_image_0000002812584328.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E7079F53A0B63B2927CEEBFECE943A33DF1A3749CE331719D7CAC33BD3C20B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/lsYccThdQhOPD95i2cDLZA/zh-cn_image_0000002815577310.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=09B043364439B9CAEDF30F20FDA1DF09DB0724FF82111904B74313F4D034D1BA)
 

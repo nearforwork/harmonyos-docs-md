@@ -18,7 +18,7 @@ UDMF标准化数据定义包括[标准化数据类型](https://developer.huawei.
 
 在设备、应用交互过程中，一次交互会存在多条记录，每条记录可能存在不同的表达形式（即样式），因此提出了多样式数据概念。在交互过程中，数据提供方提供记录的不同数据样式，数据使用方获取到数据后，根据业务需要从记录中获取样式数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/m1ooDJb7QaqFIovsPLWEYA/zh-cn_image_0000002812584152.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA2F9AC9D8F5B2543D18E48C9E1A8B50A233D5928FB93B46B7568EB9AF82D6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/WaGNnJs-QK-ehX6qs1GCcA/zh-cn_image_0000002815577134.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3269BF386DFE5F9D40BB925AF5317660C21A410C776D95C723D0B37CD6A255)
 
 在上图中，不同的UnifiedRecord表示不同的记录，不同记录之间承载的内容是不一致的；在同一个UnifiedRecord中，同一内容以不同的样式存储，丰富了数据的表现形式。
 

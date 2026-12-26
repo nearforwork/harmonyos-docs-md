@@ -71,7 +71,7 @@
 
 ### 实现效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/idlUr_2vROeWDMBawhLMmA/zh-cn_image_0000002812745688.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D970357BFCF9D975AAF093775F724A4AAF1A11EA15D3E607F5D57EB07971B35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/op59efqmQr264OpTUUeeCg/zh-cn_image_0000002815738638.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA9271525416CC22C8EFD69AD733B8AF1282D5F4DF036580E3583EDEDB5B3AB)
 
 ## 选取视频帧作为缩略图
 
@@ -145,7 +145,7 @@ HarmonyOS提供视频缩略图获取类[Interface (AVImageGenerator)](https://de
 
 ### 实现效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CwEc1kr2Suqpk7O9HLbf6Q/zh-cn_image_0000002840745531.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A86FC238D602CAC4F8504DD7EE90176A5C52197C0BECEB8241232FAAAE70846)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/LkZkTqYNSbajjH21_IFVSg/zh-cn_image_0000002815578668.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=057E4CC0B29A327EC9AE3C6BB7817E486DF3A5B10715995BD0EBE0B31DC853D4)
 
 ## 常见问题
 

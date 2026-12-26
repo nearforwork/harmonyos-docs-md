@@ -134,7 +134,7 @@ bin文件被拉起后，如需使用受保护的系统能力，应独立声明�
 
 例如，需要将HAP部署在abi类型为arm64-v8a的PC/2in1设备上时，bin文件EXAMPLE应放置在如下目录：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kiGxUh4uSeSvK3VUQWkQGw/zh-cn_image_0000002812584086.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D1F95DF62E57211100518FDC09365E1690261039CDD7DB43DA0325FC80444E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/nw4gTW6eTTebHurOwrtb7A/zh-cn_image_0000002815577068.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6BB10D289E96314801E957C9E03AD2C0EB0CEF8A34A46072866481A22441193)
 
 在[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置[executablebinarypaths标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#executablebinarypaths标签)，用于声明HAP中包含的可执行bin文件。该标签配置bin文件的路径，为相对路径，必须以libs/{abi}/为前缀，其中{abi}为设备CPU架构类型（如arm64-v8a、x86_64、armeabi-v7a）：
 

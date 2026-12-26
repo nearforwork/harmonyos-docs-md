@@ -114,15 +114,15 @@ let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_
 
 createData(data: Record<string, ValueType>): PasteData
 
-构建一个包含多个类型数据的剪贴板内容对象，支持一次创建多个MIME类型的数据条目。调用此方法后，系统将解析Record中的多个key-value对，创建多个PasteDataRecord条目，首个MIME类型作为默认类型。非默认类型数据需通过[getData](#getdata14)接口读取。应用需要将多种不同类型的数据(如文本、URI、HTML等)同时复制到剪贴板时，可使用此接口一次性构建包含多个MIME类型数据的剪贴板内容对象。
+构建一个包含多个类型数据的剪贴板内容对象，支持一次创建多个MIME类型的数据条目。调用此方法后，系统将解析Record中的多个key-value对，创建多个PasteDataRecord条目，首个MIME类型作为默认类型。非默认类型数据需通过[getData()](#getdata14)接口读取。应用需要将多种不同类型的数据(如文本、URI、HTML等)同时复制到剪贴板时，可使用此接口一次性构建包含多个MIME类型数据的剪贴板内容对象。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|data|[Record](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-language-guide-collection-types#recordk-v-类型)<string, [ValueType](#valuetype9)>|是|Record的key为剪贴板数据对应的MIME类型。可以是[常量](#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。 Record的value为key中指定MIME类型对应的数据。 Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData](#getdata14)接口读取。|
+|:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|data|[Record](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-language-guide-collection-types#recordk-v-类型)<string, [ValueType](#valuetype9)>|是|Record的key为剪贴板数据对应的MIME类型。可以是[常量](#常量)中已定义的类型，包括HTML类型，Want类型，纯文本类型，URI类型，PixelMap类型。也可以是自定义的MIME类型，可自定义此参数值，mimeType长度不能超过1024字节。 Record的value为key中指定MIME类型对应的数据。 Record中的首个key-value指定的MIME类型，会作为剪贴板内容对象中首个PasteDataRecord的默认MIME类型，非默认类型的数据在粘贴时只能使用[getData()](#getdata14)接口读取。|
 
 **返回值：**
 
@@ -169,8 +169,8 @@ createRecord(mimeType: string, value: ValueType): PasteDataRecord
 
 创建一条指定类型的数据内容条目，将数据内容封装为PasteDataRecord对象。 调用此方法后，系统将根据MIME类型封装数据内容，返回可添加到PasteData中的条目对象。参数mimeType长度不能超过1024字节，value类型需与mimeType对应（如mimeType为MIMETYPE_TEXT_PLAIN，则value类型必须是string），参数不能为空。
 
-* 创建的条目通常需要通过[addRecord](#addrecord7)方法添加到[PasteData](#pastedata)对象中才能生效。
-* 典型使用流程：先通过[createData](#pasteboardcreatedata9)创建PasteData对象，再使用createRecord创建条目，最后通过addRecord添加条目。
+* 创建的条目通常需要通过[addRecord()](#addrecord7)方法添加到[PasteData()](#pastedata)对象中才能生效。
+* 典型使用流程：先通过[createData()](#pasteboardcreatedata9)创建PasteData对象，再使用createRecord创建条目，最后通过addRecord添加条目。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -267,7 +267,7 @@ createHtmlData(htmlText: string): PasteData
 构建一个HTML剪贴板内容对象。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -299,7 +299,7 @@ createWantData(want: Want): PasteData
 构建一个Want剪贴板内容对象。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -336,7 +336,7 @@ createPlainTextData(text: string): PasteData
 构建一个纯文本剪贴板内容对象。
 > 说明
 >
-> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
+> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -367,7 +367,7 @@ createUriData(uri: string): PasteData
 构建一个URI剪贴板内容对象。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData](#pasteboardcreatedata9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createData()](#pasteboardcreatedata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -398,7 +398,7 @@ createHtmlTextRecord(htmlText: string): PasteDataRecord
 创建一条HTML内容的条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -430,7 +430,7 @@ createWantRecord(want: Want): PasteDataRecord
 创建一条Want内容条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -467,7 +467,7 @@ createPlainTextRecord(text: string): PasteDataRecord
 创建一条纯文本内容条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -498,7 +498,7 @@ createUriRecord(uri: string): PasteDataRecord
 创建一条URI内容的条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord](#pasteboardcreaterecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.createRecord()](#pasteboardcreaterecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -524,7 +524,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-定义剪贴板中所有内容条目的属性，包含时间戳、数据类型、粘贴范围以及一些附加数据等，该属性必须通过[setProperty](#setproperty9)方法，才能设置到剪贴板中。
+定义剪贴板中所有内容条目的属性，包含时间戳、数据类型、粘贴范围以及一些附加数据等，该属性必须通过[setProperty()](#setproperty9)方法，才能设置到剪贴板中。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -687,7 +687,7 @@ struct PasteboardTest {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-对于剪贴板中内容记录的抽象定义，称之为条目。剪贴板内容部分由一个或者多个条目构成，例如一条文本内容、一份HTML、一个URI或者一个Want。不支持在创建PasteDataRecord之后，修改PasteDataRecord的默认数据类型的值，应在创建PasteDataRecord时指定正确的默认数据类型的值。如需刷新PasteDataRecord的属性值，请使用[addEntry](#addentry14)。
+对于剪贴板中内容记录的抽象定义，称之为条目。剪贴板内容部分由一个或者多个条目构成，例如一条文本内容、一份HTML、一个URI或者一个Want。不支持在创建PasteDataRecord之后，修改PasteDataRecord的默认数据类型的值，应在创建PasteDataRecord时指定正确的默认数据类型的值。如需刷新PasteDataRecord的属性值，请使用[addEntry()](#addentry14)。
 
 ### 属性
 
@@ -698,13 +698,13 @@ struct PasteboardTest {
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
 |名称|类型|只读|可选|说明|
-|:-----------|:------------------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------|
-|htmlText|string|否|否|HTML内容，需符合标准HTML格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry](#addentry14)。|
-|want|[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)|否|否|Want内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](#addentry14)。|
+|:-----------|:------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------|
+|htmlText|string|否|否|HTML内容，需符合标准HTML格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](#addentry14)。|
+|want|[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)|否|否|Want内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](#addentry14)。|
 |mimeType|string|否|否|默认数据类型。对此属性的修改无效。|
-|plainText|string|否|否|纯文本内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](#addentry14)。|
-|uri|string|否|否|URI内容，需符合标准URI格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry](#addentry14)。|
-|pixelMap^9+^|[image.PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)|否|否|PixelMap内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry](#addentry14)。|
+|plainText|string|否|否|纯文本内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](#addentry14)。|
+|uri|string|否|否|URI内容，需符合标准URI格式。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](#addentry14)。|
+|pixelMap^9+^|[image.PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)|否|否|PixelMap内容。对此属性的修改无效，如需刷新属性值，请使用[addEntry()](#addentry14)。|
 |data^9+^|Record<string, ArrayBuffer>|否|否|自定义数据内容。对此属性的修改无效。|
 
 ### toPlainText^9+^
@@ -739,7 +739,7 @@ console.info(`Succeeded in converting to text. Text: ${text}`);
 
 addEntry(type: string, value: ValueType): void
 
-往一个PasteDataRecord中额外添加一种样式的数据。此方式添加的MIME类型都不是Record的默认类型，粘贴时只能使用[getData](#getdata14)接口读取对应数据。
+往一个PasteDataRecord中额外添加一种样式的数据。此方式添加的MIME类型都不是Record的默认类型，粘贴时只能使用[getData()](#getdata14)接口读取对应数据。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -879,7 +879,7 @@ convertToText(callback: AsyncCallback<string>): void
 将一个PasteData中的内容强制转换为文本内容，使用callback异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](#toplaintext9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText()](#toplaintext9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -921,7 +921,7 @@ convertToText(): Promise<string>
 将一个PasteData中的内容强制转换为文本内容，使用Promise异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText](#toplaintext9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[toPlainText()](#toplaintext9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1549,7 +1549,7 @@ pasteStart(): void
 
 读取剪贴板数据前，通知剪贴板服务保留跨设备通道。访问剪贴板数据中的跨端文件数据前，通知剪贴板服务保留跨设备链路。跨设备链路用于连接远端设备并提供传输远端设备文件到本端设备的能力，如未调用此方法则跨设备链路将在30秒后自动断开。适用于跨设备粘贴场景。当需要确保跨设备剪贴板数据通道保持连接，以便后续读取远端设备剪贴板数据时使用。
 
-* 必须与[pasteComplete](#pastecomplete12)方法配对使用。
+* 必须与[pasteComplete()](#pastecomplete12)方法配对使用。
 * 调用顺序：先调用pasteStart()通知保留通道，数据处理完成后必须调用pasteComplete()通知完成。
 * 未调用pasteComplete()会导致跨设备通道未正确关闭，影响后续跨设备剪贴板操作。
 
@@ -1615,7 +1615,7 @@ addHtmlRecord(htmlText: string): void
 向当前剪贴板内容中添加一条HTML内容条目，并将MIMETYPE_TEXT_HTML添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1642,7 +1642,7 @@ addWantRecord(want: Want): void
 向当前剪贴板内容中添加一条Want条目，并将MIMETYPE_TEXT_WANT添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1674,7 +1674,7 @@ addTextRecord(text: string): void
 向当前剪贴板内容中添加一条纯文本条目，并将MIMETYPE_TEXT_PLAIN添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1700,7 +1700,7 @@ addUriRecord(uri: string): void
 向当前剪贴板内容中添加一条URI条目，并将MIMETYPE_TEXT_URI添加到[PasteDataProperty](#pastedataproperty7)的mimeTypes中。入参均不能为空，否则添加失败。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord](#addrecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[addRecord()](#addrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1726,7 +1726,7 @@ getRecordAt(index: number): PasteDataRecord
 获取剪贴板内容中指定下标的条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[getRecord](#getrecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[getRecord()](#getrecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1766,7 +1766,7 @@ hasMimeType(mimeType: string): boolean
 检查剪贴板内容中是否有指定的数据类型。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasType](#hastype9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasType()](#hastype9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1806,7 +1806,7 @@ removeRecordAt(index: number): boolean
 移除剪贴板内容中指定下标的条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[removeRecord](#removerecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[removeRecord()](#removerecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1846,7 +1846,7 @@ replaceRecordAt(index: number, record: PasteDataRecord): boolean
 替换剪贴板内容中指定下标的条目。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[replaceRecord](#replacerecord9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[replaceRecord()](#replacerecord9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -1877,7 +1877,7 @@ let isReplace: boolean = pasteData.replaceRecordAt(0, record);
 
 系统剪贴板对象。
 
-在调用SystemPasteboard的接口前，需要先通过[getSystemPasteboard](#pasteboardgetsystempasteboard)获取系统剪贴板。
+在调用SystemPasteboard的接口前，需要先通过[getSystemPasteboard()](#pasteboardgetsystempasteboard)获取系统剪贴板。
 
 ```ts
 const systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteboard();
@@ -1973,7 +1973,7 @@ systemPasteboard.off('update', listener);
 
 clearData(callback: AsyncCallback<void>): void
 
-清空系统剪贴板内容，使用callback异步回调。调用此方法后，系统将删除剪贴板中的所有数据，触发已注册的'update'监听回调。清空成功后，剪贴板中将没有任何数据，hasData方法将返回false。适用于需要异步清空剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[clearDataSync](#cleardatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中使用。
+清空系统剪贴板内容，使用callback异步回调。调用此方法后，系统将删除剪贴板中的所有数据，触发已注册的'update'监听回调。清空成功后，剪贴板中将没有任何数据，hasData方法将返回false。适用于需要异步清空剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[clearDataSync()](#cleardatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中使用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2045,7 +2045,7 @@ systemPasteboard.clearData().then((data: void) => {
 
 setData(data: PasteData, callback: AsyncCallback<void>): void
 
-将数据写入系统剪贴板，使用callback异步回调。 调用此方法后，系统会将PasteData对象写入到系统剪贴板中。写入成功后，其他应用可以读取该剪贴板数据。写入的数据会替换剪贴板中已有的内容。适用于需要异步写入剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[setDataSync](#setdatasync11)相比，setData不会阻塞UI线程。
+将数据写入系统剪贴板，使用callback异步回调。 调用此方法后，系统会将PasteData对象写入到系统剪贴板中。写入成功后，其他应用可以读取该剪贴板数据。写入的数据会替换剪贴板中已有的内容。适用于需要异步写入剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[setDataSync()](#setdatasync11)相比，setData不会阻塞UI线程。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2091,7 +2091,7 @@ systemPasteboard.setData(pasteData, (err, data) => {
 
 setData(data: PasteData): Promise<void>
 
-将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[setDataSync](#setdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[setDataSync()](#setdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2142,7 +2142,7 @@ systemPasteboard.setData(pasteData).then((data: void) => {
 
 getData(callback: AsyncCallback<PasteData>): void
 
-读取系统剪贴板内容，使用callback异步回调。将剪贴板数据封装为PasteData对象返回。 调用此方法后，系统将从剪贴板服务读取当前内容，通过callback返回PasteData对象。读取成功后，应用可以通过PasteData对象的方法获取具体的数据内容（如文本、HTML、URI等）。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[getDataSync](#getdatasync11)相比，getData不会阻塞UI线程，适合处理大量数据或远端数据。
+读取系统剪贴板内容，使用callback异步回调。将剪贴板数据封装为PasteData对象返回。 调用此方法后，系统将从剪贴板服务读取当前内容，通过callback返回PasteData对象。读取成功后，应用可以通过PasteData对象的方法获取具体的数据内容（如文本、HTML、URI等）。适用于需要异步读取剪贴板内容的场景，如UI响应优先、避免阻塞主线程。与[getDataSync()](#getdatasync11)相比，getData不会阻塞UI线程，适合处理大量数据或远端数据。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-pastedata-permission-guidelines)。应用[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)访问剪贴板内容，无需申请权限。
 
@@ -2266,7 +2266,7 @@ console.info(`Succeeded in checking the remote data. Result: ${result}`);
 
 hasData(callback: AsyncCallback<boolean>): void
 
-判断系统剪贴板中是否有内容，使用callback异步回调。适用于需要异步判断剪贴板是否有内容且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[hasDataSync](#hasdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+判断系统剪贴板中是否有内容，使用callback异步回调。适用于需要异步判断剪贴板是否有内容且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口[hasDataSync()](#hasdatasync11)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2341,7 +2341,7 @@ clear(callback: AsyncCallback<void>): void
 清空系统剪贴板内容，使用callback异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](#cleardata9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData()](#cleardata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2381,7 +2381,7 @@ clear(): Promise<void>
 清空系统剪贴板内容，使用Promise异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData](#cleardata9-1)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[pasteboard.clearData()](#cleardata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2413,7 +2413,7 @@ getPasteData(callback: AsyncCallback<PasteData>): void
 读取系统剪贴板内容，使用callback异步回调。
 > 说明
 >
-> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](#getdata9)替代。
+> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData()](#getdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2458,7 +2458,7 @@ getPasteData(): Promise<PasteData>
 读取系统剪贴板内容，使用Promise异步回调。
 > 说明
 >
-> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData](#getdata9-1)替代。
+> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[getData()](#getdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2493,7 +2493,7 @@ hasPasteData(callback: AsyncCallback<boolean>): void
 判断系统剪贴板中是否有内容，使用callback异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](#hasdata9)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData()](#hasdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2535,7 +2535,7 @@ hasPasteData(): Promise<boolean>
 判断系统剪贴板中是否有内容，使用Promise异步回调。
 > 说明
 >
-> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData](#hasdata9-1)替代。
+> 从 API version 7 开始支持，从 API version 9 开始废弃，建议使用[hasData()](#hasdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2567,7 +2567,7 @@ setPasteData(data: PasteData, callback: AsyncCallback<void>): void
 将数据写入系统剪贴板，使用callback异步回调。
 > 说明
 >
-> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](#setdata9)替代。
+> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData()](#setdata9)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2609,7 +2609,7 @@ setPasteData(data: PasteData): Promise<void>
 将数据写入系统剪贴板，使用Promise异步回调。
 > 说明
 >
-> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData](#setdata9-1)替代。
+> 从 API version 6 开始支持，从 API version 9 开始废弃，建议使用[setData()](#setdata9-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -2798,7 +2798,7 @@ try {
 
 getDataSync(): PasteData
 
-读取系统剪贴板内容，此接口为同步接口。适用于应用需要在关键业务流程中同步获取剪贴板数据，或需要立即处理剪贴板内容的场景。避免在UI线程调用此接口，以免阻塞界面；处理大量数据或远端数据时，建议使用异步接口[getData](#getdata9)。
+读取系统剪贴板内容，此接口为同步接口。适用于应用需要在关键业务流程中同步获取剪贴板数据，或需要立即处理剪贴板内容的场景。避免在UI线程调用此接口，以免阻塞界面；处理大量数据或远端数据时，建议使用异步接口[getData()](#getdata9)。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-pastedata-permission-guidelines)。应用[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)访问剪贴板内容，无需申请权限。
 
@@ -2919,7 +2919,7 @@ try {
 
 getUnifiedData(): Promise<unifiedDataChannel.UnifiedData>
 
-读取系统剪贴板内容，使用Promise异步回调。适用于需要使用标准化数据结构[UnifiedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-unifieddatachannel#unifieddata)进行跨应用数据交换的场景。当应用需要与其他支持UnifiedData的应用进行数据共享，或需要处理复杂的多类型数据时，使用本接口。与[getData](#getdata9)相比，getUnifiedData提供了更标准化的数据格式。
+读取系统剪贴板内容，使用Promise异步回调。适用于需要使用标准化数据结构[UnifiedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-unifieddatachannel#unifieddata)进行跨应用数据交换的场景。当应用需要与其他支持UnifiedData的应用进行数据共享，或需要处理复杂的多类型数据时，使用本接口。与[getData()](#getdata9)相比，getUnifiedData提供了更标准化的数据格式。
 
 应用使用自定义控件访问剪贴板内容需[申请访问剪贴板权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/get-pastedata-permission-guidelines)。应用[使用粘贴控件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pastebutton)访问剪贴板内容，无需申请权限。
 
@@ -3015,7 +3015,7 @@ try {
 
 setUnifiedData(data: unifiedDataChannel.UnifiedData): Promise<void>
 
-将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口 [setUnifiedDataSync](#setunifieddatasync12)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
+将数据写入系统剪贴板，使用Promise异步回调。适用于需要异步写入剪贴板且不阻塞主线程的场景，如UI响应优先的交互流程。与同步接口 [setUnifiedDataSync()](#setunifieddatasync12)不同，此接口不会阻塞UI线程，更适合在UI交互中调用。
 
 **系统能力：** SystemCapability.MiscServices.Pasteboard
 
@@ -3400,7 +3400,7 @@ getChangeCount(): number
 
 执行成功时返回剪贴板内容的变化次数，否则返回0。
 
-当剪贴板内容过期或调用[clearDataSync](#cleardatasync11)等接口导致剪贴板内容为空时，内容变化次数不会因此改变。
+当剪贴板内容过期或调用[clearDataSync()](#cleardatasync11)等接口导致剪贴板内容为空时，内容变化次数不会因此改变。
 
 系统重启或剪贴板服务异常重启时，剪贴板内容变化次数重新从0开始计数。对同一内容连续多次复制会被记录为多次更改，每次复制均会导致内容变化次数增加。
 
@@ -3446,7 +3446,7 @@ onRemoteUpdate(callback: UpdateCallback): void
 
 订阅跨设备剪贴板内容变化事件，当远端设备系统剪贴板中内容变化时触发用户程序的回调。
 
-* 订阅后必须在不再需要监听时调用[offRemoteUpdate](#offremoteupdatecallback-updatecallback22)取消订阅。
+* 订阅后必须在不再需要监听时调用[offRemoteUpdate()](#offremoteupdatecallback-updatecallback22)取消订阅。
 * 未取消订阅会导致回调函数持续监听远端变化，造成内存泄漏。
 * 建议在组件/页面销毁时取消订阅。
 

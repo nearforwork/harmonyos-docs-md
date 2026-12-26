@@ -115,9 +115,9 @@ struct CursorControlExample {
 
 当鼠标悬浮在蓝色区域时，显示：向西箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/nov7S9MeRfWaklO3Il3qWw/zh-cn_image_0000002812586772.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC87694FDF6DF68FE80683A8C7A12933010BE97C9E876935CD36A4751FF8229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jFxL-xtST8KkcFz99VumQA/zh-cn_image_0000002815579750.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA87D4C01E16364A9F3902ADB6687D64E2F38816DA8FD11C5D65F7FA1FB9572)
 
 当鼠标悬浮在绿色区域时，显示：向东箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/H8CQLdX-RRirlsNgcGFalg/zh-cn_image_0000002812746776.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DFC21328AD1A8801316B317F33D76974C403CFEC98D4B109076BF305978874A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Jes2y_O0RryNvjt__mjAIg/zh-cn_image_0000002843859493.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=20FBFE1815B79D94F4AD44B5A426DECC13CB475AC5DBFD04BA4BFE8A6C2D33FA)
 

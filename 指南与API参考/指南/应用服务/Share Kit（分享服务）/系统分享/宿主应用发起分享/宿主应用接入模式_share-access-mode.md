@@ -4,8 +4,8 @@
 
 |接入模式|接入方式&适用应用类型|效果图|
 |:---|:--------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|全接模式|**直接使用系统分享面板** 适用于华为自研应用以及对分享方式区无商业诉求的开发者，可直接使用系统面板，降低开发成本。|直接使用系统分享面板 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1NfLLgjQQXW2ipGNnK2qqQ/zh-cn_image_0000002840746169.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C98EEF2174664B95C8F993652758934FD5044A4EC01EA227D54B6B0A4C39755)|
-|半接模式|**开发者自行开发分享能力面板，并在分享面板中提供系统分享入口** 适用于分享方式区有商业诉求，或有自己独有的业务逻辑的开发者|左侧为自开发分享面板，同时提供系统分享入口，用户点击时调用系统分享面板 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pns21dl-TZmJeYVAxvVrVQ/zh-cn_image_0000002840626179.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=88663662ADEEEAC7967C61A3CBB2EEC425B7977A85FE32349C6689B88DC6C7CD)|
+|全接模式|**直接使用系统分享面板** 适用于华为自研应用以及对分享方式区无商业诉求的开发者，可直接使用系统面板，降低开发成本。|直接使用系统分享面板 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/lfXpdlOrRhacIHgoMTxsSQ/zh-cn_image_0000002843779067.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E80146F488231F8752B5D1EF93FBD44E7499A27D9B86EA5FC679802FD251DE)|
+|半接模式|**开发者自行开发分享能力面板，并在分享面板中提供系统分享入口** 适用于分享方式区有商业诉求，或有自己独有的业务逻辑的开发者|左侧为自开发分享面板，同时提供系统分享入口，用户点击时调用系统分享面板 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/9bf9ArOHShKU9ycp6LKbew/zh-cn_image_0000002815739276.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E00B4B6493DE110FABD842BE4F0EAD3B431311962009A4E7C81EBB10485B46D)|
 
 ## 全接模式示例代码
 

@@ -203,7 +203,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/I9_weJsFTWWyTtHU92ecJg/zh-cn_image_0000002812586796.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=377022EED2D08DFAD27FD839BE29C657CA9FA4EEBEBD3A43842005C325B16ED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/LJmRgtKKTvKfT_mJk4JCbw/zh-cn_image_0000002815579774.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=D014EA78D4968771C7DFFBBC5DCEC4505E593CC36D97779292E1A2FF586DF3DC)
 
 ### 示例2（自定义转场动画）
 
@@ -319,7 +319,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Z4qfOb8BTj6o--Ao46G_FA/zh-cn_image_0000002812746802.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B212504E2104F3D3455F18E35DEBAED8ED385B109191D730FF23CB9318C61DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/PJW90QROTEyPh5lSBAcjqA/zh-cn_image_0000002843859517.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D87BA479BAA1E383F90FD0164B2EE3E35323B1F3188512DBF18293BE8DDC871)
 
 ### 示例3（上下切换转场）
 
@@ -419,7 +419,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/vryFT_w3S_OPL5MNfufbtQ/zh-cn_image_0000002840746643.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34764DD0F73FDAA300D4BD5E67007B95FBC769B2729DC1F5A91FA1BA95A4AFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wHVpU9HdTO6kqmd_1NBvRg/zh-cn_image_0000002843779537.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCCCCE8E5F886F3E35F8C8110EE20E98FEEA7B30E56632FBE6DEBE0CCE5579B)
 
 ### 示例4（透明度渐变转场）
 
@@ -520,7 +520,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3zZTLQdGTDGIJFGQ0-D2sQ/zh-cn_image_0000002840626653.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B860453EE41AE63ECA8821A112D83E5CEABA69FBD11CB76463E40E6062422D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/cAObdt13Tq-biPB30CUAnw/zh-cn_image_0000002815739746.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A819FC9CB7CB3FD933931575853F0B987F5F1BEEF3F93E10C4ED51BF68A3D45E)
 
 ### 示例5（设置不同效果的自定义转场）
 
@@ -640,7 +640,7 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/LPvZjQrCQHe2LZDyg99guQ/zh-cn_image_0000002812586798.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7752F46D83FCBA9915314EF316B09AFC2333A4E741496952BCDA43B51473C00)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/GNr7yAaQT8GKGc5Om8cD-A/zh-cn_image_0000002815579776.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DFD9FEF35EB771075501EA99B3AE8DCA1C23A2B95656AD84A68D0483D8531B)
 
 ### 示例6（设置全屏模态适配安全区）
 
@@ -705,5 +705,5 @@ struct SafeAreaController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/Ui9tCTrsRVOVMLcvDtMQHQ/zh-cn_image_0000002812746804.png?HW-CC-KV=V1&HW-CC-Date=20261221T083216Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DFD619E80D51B845D19B3BB1117A69F1AE78805B6D5C5697BEA8C7D9C41E1AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/INzdAnOwSBKY9emOqeZ4nQ/zh-cn_image_0000002843859519.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8C79A5357E36122C8CD291419DDFAD9071802B042B76F98660CC34FDE782118)
 

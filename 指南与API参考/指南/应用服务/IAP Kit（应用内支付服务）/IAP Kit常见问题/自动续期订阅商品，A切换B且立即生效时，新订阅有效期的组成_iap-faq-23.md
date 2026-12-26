@@ -6,9 +6,9 @@
 
 时间轴（MM/dd）如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/kOI8iR1TTCSMtRsONsHvSw/zh-cn_image_0000002812746076.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=52A648B3B2FCF57280A3ABB421058F5ECC01F49091942CBC0521705BE82CEC8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/JwvOp5qPTFenyxrCiI91SA/zh-cn_image_0000002815739024.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=661D153F1341A2DE6D2ED1955B394A7BA34AD408E86E079A88742A7D8FFAB0D0)
 
 对于沙盒环境，按照生产1天 = 沙盒10s换算，等效时间轴（hh:mm:ss）如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/eGEJJ6jaQo-wMZRe9I2V7Q/zh-cn_image_0000002840745919.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA6C5F9FB697FE0825AFCA19718DCAE7BE3001F0074EFCA749729B248299A4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/1llamd6hRWW1RrQKi8s5Lg/zh-cn_image_0000002815579054.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=9735EDA10BB6A68427F0A3FDDA6DEA0D9A07AD8736A2D2F7F06254B217FE89C4)
 

@@ -8,11 +8,11 @@
 
 接入熄屏导航能力的应用可在设备熄屏后，在设备熄屏界面实时展示行进路线、运动轨迹、里程及耗时等核心信息。应用可自定义显示的数据项，当前支持12种数据选项供灵活配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/6WnzmCsyRXa09YEtb4K5Nw/zh-cn_image_0000002840745371.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC0653E529E7CD4208F102198067A429ED42DEF224F28593B727947989EAEAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/CYP4tpKXSIiLUi3Ybdg6Mw/zh-cn_image_0000002815578508.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=F504F1A898135F40981295236EF3C1C042ACD0759294EA9F5A6E03C66A68D47A)
 
 ### 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/b9kkJK6iSR2hPWbeQjNxjg/zh-cn_image_0000002840625383.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FF7B4D36ABD400AEB56F8B8C00068D2586240E8352FC79F08F7C8DA58995C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/C_lQem78R0mq8fDNC1uj7Q/zh-cn_image_0000002843858251.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7B8EB0C986B67C0059ED1051DA4102DC4C8C46DF4B486ABEE7ABA7CEAF556D)
 
 流程说明：
 
@@ -244,7 +244,7 @@
 
 8. 调用[updateAodViewData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/aodnavigation-aodnavimanager#aodnavimanagerupdateaodviewdata)更新熄屏导航界面视图数据。
 
-   当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD_NAVI_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1秒/次。
+   当应用休眠策略为保活时，在设备从亮屏切换至熄屏且应用收到AOD_NAVI_ENTER回调后，应用需定时调用此方法以更新熄屏导航视图数据。请注意，定时刷新的频率不得高于1次/秒。
 
    ```typescript
    const aodViewData: aodNaviManager.AodViewData = {

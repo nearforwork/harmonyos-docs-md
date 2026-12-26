@@ -14,7 +14,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
 * bias为矩阵乘偏置，形状为[1, N]。对A*B结果矩阵的每一行都采用该bias进行偏置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SyKfWR_uRMqCn01flzOrAA/zh-cn_image_0000002840626277.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E84D65DB569A40905E687CD8C434F8A04262B91129833B234E4F889D14307EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/XfMyO4hFRS-t9cY8V0yffQ/zh-cn_image_0000002815739374.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2EA3B23C2B2EB8F8CB7580887E8A956FCA06C8C4326911C0304FCFB490BBFB1)
 
 ## 矩阵乘法数据流
 
@@ -46,7 +46,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
 * 从CO2到输出位置（输出位置可以是GM或者VECIN）：CO2->GM/CO2->VECIN。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/hfkW5phoS4-gWCTzseqyqg/zh-cn_image_0000002812586422.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=03EC86B1B6B84FBC04A3732600FF8C256C44563D17DD8FC1AA50945075FD5FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TOfqrFheQoOLRGb8txBQjg/zh-cn_image_0000002815579404.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D59100E90F6063A708705FF9E43821232A793CBAC1560520A006AA7F59313FF8)
 
 ## 数据格式
 
@@ -62,7 +62,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
   如下图所示（W，H）大小的矩阵被分为（H1*W1）个分形，按照column major排布，形状如N字形；每个分形内部有（H0*W0）个元素，按照row major排布，形状如z字形。所以这种数据格式称为NZ（大N小Z）格式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ZBIzaCyDQC6o02M8JiyKKA/zh-cn_image_0000002812746428.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC2FDB0B01DFE8C11E6BE2B7F11AF87C35264152D7753285B54D6775A09A9DA5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Hxfg4hb3QXme-uKGGEK9Kw/zh-cn_image_0000002843859147.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=042DE0E3D5E2B8D2F439148899378CB71D75777180B8C3C0910479FA76319157)
 
   下面我们再通过一个具体的例子来深入理解ND和NZ格式的数据排布区别。假设分形格式为2*2，如下图所示4*4的矩阵，ND和NZ格式存储两种情况下，数据在内存中的排布格式分别为：
 
@@ -70,7 +70,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
   NZ：0, 1, 4, 5, 8, 9, 12, 13, 2, 3, 6, 7, 10, 11, 14, 15
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/MJNYX898QNaKT6hLgpuwJQ/zh-cn_image_0000002840746269.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5042EC87790DA2E14D0F85F071260FBBC539F046E7A138CBF733A2874BE9AD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/jmcIj-RzS8aWkXzIRRNcDQ/zh-cn_image_0000002843779167.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4DDBE7BD075A3374D96A86FD9266995D5AFB2D202D91410DC404101151B17E)
 
 ## 数据分块(Tiling)
 
@@ -86,7 +86,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
 比如，下图中共有8个核参与计算，将A矩阵沿着M轴划分为4块，将B矩阵沿着N轴切分为两块，单核上仅处理某一分块（比如图中绿色部分为core3上参与计算的数据）：SingleCoreM * K大小的A矩阵分块和SingleCoreN* K大小的B矩阵分块相乘得到SingleCoreM * SingleCoreN大小的C矩阵分块。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/pEnBsVSUTPO7cqzqg8FJNg/zh-cn_image_0000002840626279.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D21CE0E5B655D63102BEFA4BE05AF4FE9BCCE23D33260E33F13F5E2802FEA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/zftCgRt8SoyypYdEFVJovg/zh-cn_image_0000002815739376.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E330E9B4FEDB7915227219309474B0763939E3A850F2FAA29BE303F50675C47)
 
 ### 核内切分
 
@@ -98,7 +98,7 @@ Matmul的计算公式为：C = A * B + bias，其示意图如下。
 
 * 对于C矩阵，A矩阵中baseM*baseK大小的分块和B矩阵中baseK*baseN大小的分块相乘并累加，得到C矩阵中对应位置baseM*baseN大小的分块。比如，图中结果矩阵中的蓝色矩阵块5是通过如下的累加过程得到的：a*a+b*b+c*c+d*d+e*e+f*f。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Z0u9aA0FRMK7_PBSpiAFSw/zh-cn_image_0000002812586424.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2FA768D1CB30E154DD4EA9AE94821E20C9E2F06300EDF395CD62BE0E0A7878)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BRia3umFRm6HLRUwpsPVCg/zh-cn_image_0000002815579406.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DD560A7B63F00BA1C7EE97A5BD3F1D70E21CE124E34BF0B8FFF5FA7ED60CD8)
 
 除了baseM, baseN, baseK外，还有一些常用的tiling参数，其含义如下。
 

@@ -372,11 +372,11 @@ struct Index {
 
 **图1** 横屏展开
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/KSzsOQDlRYeYpkC_0L0Gbg/zh-cn_image_0000002812587400.png?HW-CC-KV=V1&HW-CC-Date=20261221T083210Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C629F94AA05957757E4C7CB169FBDAE423DCDF9AD14F751F77FD7CE0161AD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/yWMKUVmlSqyTamuh_9gy3g/zh-cn_image_0000002815580368.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7123CD11DD8001F167384736DB8FE016D57A21002DF15B74E91CD8ABF0DE22)
 
 **图2** 横屏半折叠
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/bahOdCc6QVuIaKjZ76TkeA/zh-cn_image_0000002812747404.png?HW-CC-KV=V1&HW-CC-Date=20261221T083210Z&HW-CC-Expire=31536000000&HW-CC-Sign=851A3ED5D62416CBE7D2D4BDF1D8AC7A959AE5CD99B2E1B61DBE8D8C8408664B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/egfOAs6iSLiG-Kysjv52Bg/zh-cn_image_0000002843860111.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=38BD9508E1F98D21E310C7A5BF674D3B05127EAD9CA1CEDECADA3273597E3DF5)
 
 ### 示例2（使用attributeModifier动态设置FolderStack组件的属性及方法）
 
@@ -478,7 +478,7 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/eRbenEu8RN-9VA9LEOomAw/zh-cn_image_0000002840747247.png?HW-CC-KV=V1&HW-CC-Date=20261221T083210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B35CE189B377C2A27DD9320D8AFD26F17D4F05710B4CA713E736F042F3D9CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/HjByh6gURUKUHSICk6-g4Q/zh-cn_image_0000002843780131.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08B4C3B6EF96F3FB6C63E1EAC99B26B7CE356D3EAFE4CDD23B6C8EC08DC8127)
 
 **图2** 横屏半折叠
 
@@ -494,5 +494,5 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/LGcwTswYScKz5KzRYmLDcA/zh-cn_image_0000002840627259.png?HW-CC-KV=V1&HW-CC-Date=20261221T083210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8EE6A1E6E065F7B2D0925A24174A6E6F02E7486501D549F301A225F9EE948FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/vlVC6cV7TyGYpl4_N_W64A/zh-cn_image_0000002815740342.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=13E0BA056D329FD12DBB4409A75E9423701D1596C1C6E3BD7A72F89BFAD83EFC)
 

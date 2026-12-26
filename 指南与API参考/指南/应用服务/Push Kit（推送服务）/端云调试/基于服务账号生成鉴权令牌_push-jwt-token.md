@@ -30,7 +30,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上选择所在项目，创建"服务账号密钥"凭证，并下载推送服务API的服务账号密钥文件。相关创建步骤请参见[API服务操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/app/hdc-credential-0000002723016406#section3554194116341)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/elQgCV9tSJmXxLmOMW93TA/zh-cn_image_0000002812586268.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B588A894D9BEDCBB337AA66F313053CDDD0A8B7A382657EEE5C16CDB8E8E0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jb1ckgYBTHK8L4Fv3RcHvg/zh-cn_image_0000002815579250.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=23C81170B8F1EC051F26C82B1C37E4478D579FD43FA534216CA023028CE8B840)
 
    您申请后的服务账号密钥样例文件形式可参考（文件内容已经经过脱敏处理）：
 
@@ -51,7 +51,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    您的应用所属项目ID查看方法：登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"，在项目列表中选择对应的项目，左侧导航栏选择"项目设置"，在该页面获取。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wdu48fxXSjOCOvKVBZ0iOg/zh-cn_image_0000002812746272.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52CB42B9A479600D19D78A4B3A6CCD93EB678F46E46F14949CE65AFC97538A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lP4NAfSyTKmRXpjMn3qkhQ/zh-cn_image_0000002843858993.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0018A37979ED4037F72F43E20AE24B83134DD0B0B1CF27D3516D92B804B6175D)
 3. 生成JWT Header数据。
 
    根据服务账号密钥文件中的key_id（对应示例中的kid）字段拼接以下JSON体，对JSON体进行BASE64编码。
@@ -130,7 +130,7 @@ push-type:0
 
 1. 完成上述[开发步骤](#开发步骤)中的步骤1创建服务账号密钥文件后，从华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/api/myApi)上创建并下载推送服务API的服务账号密钥文件（.json文件），格式如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/B8r_Ie1MR8qUVTY8u5DeNQ/zh-cn_image_0000002840746115.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7911184B193E1AD18160218EE7687BC167AEAC73956262768A47AC6E47D2E11)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/XCOfE8DuQced-0rMU7oaAA/zh-cn_image_0000002843779013.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=57C180D36C041478828315B335B50F6AA891CAC39629EBE43CC54ADBF5F7B4DC)
 2. 以上json文件复制至工程中，参考如下代码进行解析（以private.json为例，本示例基于io.jsonwebtoken:jjwt 0.11.5版本开发，该库各版本API差异较大，请根据实际依赖版本自行适配）。
 
 Java：

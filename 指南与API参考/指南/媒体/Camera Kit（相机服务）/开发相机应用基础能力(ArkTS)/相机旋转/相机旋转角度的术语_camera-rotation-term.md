@@ -6,13 +6,13 @@
 
 **设备自然方向**指设备默认的使用方向，以手机为例，如图所示，手机的自然方向为竖屏且充电口向下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/HkASEu9MSu-okQx5mvTu0Q/zh-cn_image_0000002840745489.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=17918FB22BBD63BA16F101DAF8D6C2DA9AA3DA184D57F2DAE2D14DC8314AB18D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Wf_0o85xTfKfY4vcxPzNjA/zh-cn_image_0000002815578626.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B57AA048D14CA066E62AAE9871DAF95C389453DDC80989B663332D21427B3F65)
 
 ## 屏幕显示方向
 
 **屏幕显示方向**指当前用户视角下，设备正确的显示方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EZEYvEOtSzGs_8znT3rdYw/zh-cn_image_0000002840625501.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=55786A13470B23F5E4FB1A876349DEA1E3145942E86D8A2BF30DB4B42B617AE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/bQ0BR0gjTlGHMP0AR4jTWw/zh-cn_image_0000002843858369.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F263D7F4AC2124518C412436232FD2AEB44D09F1DBEDA9909F91AEBF5E126CA)
 
 ## 屏幕旋转角度
 
@@ -20,7 +20,7 @@
 
 如图所示，图示夹角即为屏幕旋转角度，可通过[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性)获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/KM5Bt8SDShiRMfnRjgPrFw/zh-cn_image_0000002812585644.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7BD9EBBA4283F8D61B48E04CD6E75A4CDD390248FA7626ECDF631EECCC94D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/9XTQRM-zQla6TLQ2q7rvPw/zh-cn_image_0000002843778389.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=26750E420F4D1E0211FBD9C669A200596CF64F6C89F6512A1A9A146FADFCCE58)
 
 ## 相机镜头安装角度
 
@@ -30,11 +30,11 @@
 
 此时图像需要顺时针旋转90度，才能与设备自然方向保持一致，所以**后置相机的镜头角度为90度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/BL5YQeZZQkmaUgJowrMt8g/zh-cn_image_0000002812745648.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF506E2B12584DE8D5A736C306C22438C741F950CF07AACBFD8D36E413C58F7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/FzScNPttQa2-48ODKiv8gQ/zh-cn_image_0000002815738598.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA24346692B7C27BA94E4EB7ABED929E9ED1F4FCCCA4B2297B54E99999B122A4)
 
 而手机前置镜头，是朝向使用者的，当手机在竖屏方向使用前置相机镜头拍摄时，出图方向与后置出图方向互为镜像，如下图所示，**前置相机的镜头角度为270度**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RPwNfKX4SV6iNy79hm1d4w/zh-cn_image_0000002840745491.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB175C15E56522EC978DA49D4B488C1599AFADA5B80B38169F2E284055228277)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/i3nXPMOtQgSQsp4KXXVqqQ/zh-cn_image_0000002815578628.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=36FDF129EFD2522B17378F1ED1A7066C552E9D1AE85DB79B753984C1D61C90E7)
 
 ## 预览旋转角度
 
@@ -50,14 +50,14 @@
 
 |设备和镜头方向|处理过程示意图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**设备条件：** 手机竖屏、充电口向下。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 90°+0° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GCWBHy9ZSSiDd8E0UWoroQ/zh-cn_image_0000002840625503.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F19007D15FB7FC3BBF002D854BA4782B25850CBD0CB3A7811B19EAEBDF87104)|
-|**设备条件：** 手机横屏、充电口向左。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 90°+90° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/e1Vdi3ukRdSDwGmhGTLaKA/zh-cn_image_0000002812585646.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2F8BA7B39BB884A2FE66B6548506E59C6492EC0E185A39A8368A556CC88F81B)|
-|**设备条件：** 手机竖屏、充电口向上。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 2 - **图像预览旋转角度 = 90°+180° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/D2U3UJFNQMi7pVhHx41H3w/zh-cn_image_0000002812745650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3A52476F910594849761356FEB8BFB9E3D8C9B1E886B1F621636CEDAC6CD8D)|
-|**设备条件：** 手机横屏、充电口向右。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 90°+270° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4v2B4p0jTQaU2ovSYEv4jg/zh-cn_image_0000002840745493.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A66A1A90EB881416397C70369223A2AE7A69F06195011DE92F4543BD16028D8)|
-|**设备条件：** 手机竖屏、充电口向下。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 270°+0° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Bpy19bPvRiWP8e1U93URQA/zh-cn_image_0000002840625505.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=06C939D6472721038952F0C91AD2ED3357CA893651015767F32023ECBDE799DC)|
-|**设备条件：** 手机横屏、充电口向左。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 270°+90° =0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bSz_movyQHOKT7YllHL6Fg/zh-cn_image_0000002812585648.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8706662130AE0B856815FDD484B0785C38034B717C04107680F3C44D5AE5AC4)|
-|**设备条件：** 手机竖屏、充电口向上。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 2 - **图像预览旋转角度 = 270°+180° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/1qFqPiIzQPmbEj-0SjC0AQ/zh-cn_image_0000002812745652.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=46324CD203FA7C5B52F3FBA771717A9507D8CF5E98C7F5AEBBBFD541E97F2439)|
-|**设备条件：** 手机横屏、充电口向右。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 270°+270° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/GaX5YelpQ2yhOF6pxcbaYQ/zh-cn_image_0000002840745495.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F36E5DCD677C256A7981DE7FA31F28136C85AC44FD60849A86878EED2200CD3)|
+|**设备条件：** 手机竖屏、充电口向下。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 90°+0° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/eCPt6VL4STezU8YMFV4KBg/zh-cn_image_0000002843858371.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DC81E238885F8750C26AC8905B85F1B2D70CAD642D4D584EC78FA71D942A8D)|
+|**设备条件：** 手机横屏、充电口向左。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 90°+90° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Y48eSPy3QjGaL1oVLrOKXA/zh-cn_image_0000002843778391.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2578CBEC7208439EC56C565A32D5C5FF3C15733A019E7D5E0D928CD6199897E4)|
+|**设备条件：** 手机竖屏、充电口向上。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 2 - **图像预览旋转角度 = 90°+180° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/SxwxxB1VQKGDIFgJm-gUcg/zh-cn_image_0000002815738600.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6ADBEA8C19D23CC9A6E481AFE657E3A58022F95114EBDF18C6F017D86C790D)|
+|**设备条件：** 手机横屏、充电口向右。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 90°+270° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/9yfbraAkRNu31MYWZMGSMQ/zh-cn_image_0000002815578630.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7A21CCF1905DFAA839F223B62843BE7F6534E9695D5E2C1909CEDA72F7A1ED)|
+|**设备条件：** 手机竖屏、充电口向下。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 270°+0° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/r-82aZH5QZKkZNrOp-y85A/zh-cn_image_0000002843858373.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEA73AC58438972BF9D8C7A55D8CA21394155C08903357867DEDAB876431F512)|
+|**设备条件：** 手机横屏、充电口向左。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 270°+90° =0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/6MhUAaL8T4-yGC2sTFAnNA/zh-cn_image_0000002843778393.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B0D0DEC44A5C6B653C03E617E6E41B9BDEB3C07C9BFF443E5D33229D4A8AD5)|
+|**设备条件：** 手机竖屏、充电口向上。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 180°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 2 - **图像预览旋转角度 = 270°+180° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IOK8fqQXQsWQsEXsOJbnXw/zh-cn_image_0000002815738602.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1F5FFC7F3FE25693BD0EF517A7AEF3CDCC5E708AFF0AF94C1F5B734F06F8D1)|
+|**设备条件：** 手机横屏、充电口向右。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 270°+270° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1_Tmc09ZRheMm4miyH0ZYA/zh-cn_image_0000002815578632.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=C302402C82F189C1E587E25B2FAD8444D72DAE22D4A590A929404744F799EDE8)|
 
 ## 应用自绘制预览角度处理
 
@@ -73,8 +73,8 @@
 
 |设备和镜头方向|处理过程示意图|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**设备条件：** 手机竖屏、充电口向下。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 270°+0° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/xOdTiEJdRmm718OEFV6zDg/zh-cn_image_0000002840625507.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=F767E9C5512139F396D68D0CAE30890F2373BB1BB1BB8836FACE11E1B4631DEC)|
-|**设备条件：** 手机横屏、充电口向左。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 270°+90° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/diJpXWQMSlqqTXFcSci0Sg/zh-cn_image_0000002812585650.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=A137C13C9BDA1743E3C439A00CB58E2F815E8F74DFE84B221A1667D7D8235171)|
+|**设备条件：** 手机竖屏、充电口向下。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度= 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 270°+0° = 270°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3pcKLEAgTVua4lStoGZyJA/zh-cn_image_0000002843858375.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE04E1CDE6CE655A26883AEDA2895E2F1FD6F53088E193244DF7E7FBA50FEC42)|
+|**设备条件：** 手机横屏、充电口向左。 使用前置相机拍摄。 **可得：** - 前置相机镜头角度 = 270° - 前置相机镜像出图 - 屏幕旋转角度 = 90°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 1 - **图像预览旋转角度 = 270°+90° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/WTz0B445Tke16PmzvIXbuA/zh-cn_image_0000002843778395.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6178C5ED64B98AC3995A4B8E786E7A7F9FECCAC527C9B0D6CD9E8D9C7AC31BE)|
 
 ## 拍照/录像角度
 
@@ -86,7 +86,7 @@
 
 |设备和镜头方向|处理过程示意图|
 |:------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**设备条件：** 手机横屏、充电口向左。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 设备旋转角度 = 90° - **图像预览旋转角度 = 90°+90° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wJfP461vRNe3_ZyFrXG6ow/zh-cn_image_0000002812745654.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=97A0C87202F3B3CFBAD42864C4FB0CE5A15EA6B542CACB659C91B90F25A4E700)|
+|**设备条件：** 手机横屏、充电口向左。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 设备旋转角度 = 90° - **图像预览旋转角度 = 90°+90° = 180°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TzqYLhDKTACoFWgKzn7Cnw/zh-cn_image_0000002815738604.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEEB4411C1B692BFD73FF0DDF398EF9D5FBC0E7C52750FDDC065C13D613B3EE2)|
 
 应用需要监听[SensorId.GRAVITY](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-sensor#sensoronsensoridgravity9)事件，获取重力传感器在x、y、z三个方向上的数据，计算得出设备旋转角度，请参考[计算设备旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-angle-adaptation#计算设备旋转角度)。
 

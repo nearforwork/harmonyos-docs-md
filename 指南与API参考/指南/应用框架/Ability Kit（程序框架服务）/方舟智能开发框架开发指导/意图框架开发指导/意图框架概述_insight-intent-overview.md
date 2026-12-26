@@ -26,7 +26,7 @@
 * 意图查询：系统入口可以查询注册到意图框架的意图及其定义。
 * 意图执行：系统入口根据用户请求匹配到相应意图后，触发该意图的执行，并将必要的参数传递给应用。应用执行对应功能并返回执行结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/spuwDejqQF-kXPdvM-PpOg/zh-cn_image_0000002812744146.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B4AB0C869B9C792ECCE0782E85FDF2A5D715A8FB2FF2DE48F3FC0A28E18E3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/qdYQ4-H4RQmAkm3HymRZXA/zh-cn_image_0000002843856869.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC5B9C6240713189DFAA01059A075A85AB13EC1211360E50866CD99B3C81F07)
 
 ## 意图开发方式
 

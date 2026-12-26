@@ -43,8 +43,8 @@
                  formProvider.openFormManager(want);
                } catch (error) {
                  promptAction.openToast({ message: (error as BusinessError).message });
-                 hilog.info(DOMAIN, 'testTag', 'catch error ', 'code:', (error as BusinessError).code, 'message:',
-                   (error as BusinessError).message);
+                 hilog.error(DOMAIN, 'testTag',
+                   `catch error, code: ${(error as BusinessError).code}, message: ${(error as BusinessError).message}`);
                }
              })
              .margin({ top: 10, bottom: 10 })
@@ -72,5 +72,5 @@
 
 3. 用户可在卡片管理页面，点击"添加至桌面"或者"添加至负一屏"，此时在桌面或者负一屏即可看到新添加的卡片。结果示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/5uoYIw1vQg-XMQDy48-bIw/zh-cn_image_0000002840745093.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6CD932FDC11470852F79CF52C6A857334B46E0BC91410782CBB8B0DFC9F813)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/KTfhAN3lRPGyUw_bjcJJBQ/zh-cn_image_0000002815578230.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=31BC55379C450DFDB581FEF7DD2DCB943A1D739A8A3CBD5574436879627B8485)
 

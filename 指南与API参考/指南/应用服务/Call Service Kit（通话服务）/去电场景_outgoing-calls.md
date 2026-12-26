@@ -8,13 +8,13 @@
 
 |**语音去电(正在呼叫)**|**语音去电（通话中）**|**视频去电（正在呼叫）**|**视频去电（通话中）**|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/vmaGYsfhRN23mCJ5jK_Dng/zh-cn_image_0000002840745797.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31BEF4C8A37A64D2B2CF80AD03B15BC69984191108E37C61780CA5E7E844CAB)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/mWwFFRHwRX-Cx3S2HbMvrA/zh-cn_image_0000002840625807.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BF28709CDABA6F111AC6DACE5EA03356944E11B833F5409D6D1A1CB4B9E9812)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/R3R_o4KRQQSgtIptXtIdbg/zh-cn_image_0000002812585950.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4663F8F6F7265399626D45BC996ED061C35C3EB060BFA89B33A3F338F810C4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ol02I55uSCeQcg8bTVj8YA/zh-cn_image_0000002812745954.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA79CE7B2C0272D9A73A964E0ECD562E2488C471E34994C15EDBF7A435458A98)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/l4ghbKBmTUKFb7Mn4pM1Gw/zh-cn_image_0000002815578932.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F6BCA8304CD81FF5E80592958BD65480AD871E05617F5737B85956656DB250E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/CW4D3gM_RU2tezhNAQ2sww/zh-cn_image_0000002843858675.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED2DB5ADFC9E6E93881EB6AA5643EEF2BDA71371DC35E6E529F98CC7088F5E7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ojmiFQdVQNqgiSHI1WyYXg/zh-cn_image_0000002843778695.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=4854D93BBF9CD1E20362815D37C9ADBDA86692BFD27636618D5FBF73ADD91C32)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/f175UFVRQpyXu_qApUsIcw/zh-cn_image_0000002815738904.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=26393B8D0E2939B71F53BD85FC12CF48AA3FE881E3CE26CE5C4EED1D859A43B0)|
 
 去电场景，用户也可以拉起通知中心面板，在实况窗横幅上做静音与解除静音、挂断通话等操作。
 
 |**去电实况窗通知（正在呼叫）**|**去电实况窗通知（通话中）**|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mDRkShGwS6qc8Hwz9wzMOg/zh-cn_image_0000002840745799.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB299CDDBD0224E0881A0244C3FC00587B7F99D94F54A4E33CC9A44954844E6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ZxtF9KVbTDiUBwWUbR4kmg/zh-cn_image_0000002840625809.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB24DFF1261FBBE05C25C4BFAC922AE8768C02B3F3C466EA4CC20662878E11AC)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/QRbGq1fTTCSme8fbss8MgA/zh-cn_image_0000002815578934.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A008A49E393FEDD626DDC93995DC26FE8128A153BFFB1FF4930867DC7464F3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GNR5MGoLSyuwtmN90IYvBw/zh-cn_image_0000002843858677.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DF2E5DAC3BC978D76E5D2AD057CD8713297D7157422B3AB3A6E904B92EBE16A)|
 
 ## 约束与限制
 
@@ -22,7 +22,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/QfSTcXj3TQmG9USc12GtKw/zh-cn_image_0000002812585954.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A47094460032B8453D42BA54DDB10E26967871B0E1BEA268A0E37E21A98463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/2QCV5oOwTl-_bqpgAHUT5w/zh-cn_image_0000002843778697.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=49098683E959F9D36C88A49EE804F971493F2A436D1F6A9DD7CFE05A06EFD95D)
 
 ## 接口说明
 
@@ -85,6 +85,8 @@
      } else {
        hilog.error(0x0000, 'CallDemo', 'Failed to report the outgoing call: %{public}d', errorReason);
      }
+   }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'CallDemo', 'reportOutgoingCall error code: ' + error.code);
    });
    ```
 

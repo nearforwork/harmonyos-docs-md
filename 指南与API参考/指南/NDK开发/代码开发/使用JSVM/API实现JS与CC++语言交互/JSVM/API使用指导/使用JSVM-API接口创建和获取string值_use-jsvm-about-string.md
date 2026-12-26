@@ -28,9 +28,9 @@ string是编程中常用的数据类型。用于存储和操作文本数据，�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)。本文仅展示接口对应的C++相关代码。
 
-### OH_JSVM_GetValueStringUtf8
+### OH_JSVM_GetValueStringUtf8()
 
-OH_JSVM_GetValueStringUtf8接口可以将JavaScript的字符类型的数据转换为utf8编码的字符。
+OH_JSVM_GetValueStringUtf8()接口可以将JavaScript的字符类型的数据转换为utf8编码的字符。
 
 cpp部分代码：
 
@@ -88,7 +88,7 @@ cpp部分代码：
 
 **注意事项**：getValueStringUtf8(arg)入参arg非字符串型数据时接口会调用失败。
 
-### OH_JSVM_CreateStringUtf8
+### OH_JSVM_CreateStringUtf8()
 
 用于创建一个UTF-8编码的JavaScript字符串。
 
@@ -134,9 +134,9 @@ cpp部分代码：
 
     JSVM CreateStringUtf8 success: 你好, World!, succeed in creating UTF-8 string!
 
-### OH_JSVM_GetValueStringUtf16
+### OH_JSVM_GetValueStringUtf16()
 
-OH_JSVM_GetValueStringUtf16，将JavaScript的字符类型的数据转换为utf16编码的字符。
+OH_JSVM_GetValueStringUtf16()接口可以将JavaScript的字符类型的数据转换为utf16编码的字符。
 
 cpp部分代码：
 
@@ -156,7 +156,6 @@ cpp部分代码：
         size_t argc = 1;
         JSVM_Value args[1] = {nullptr};
         OH_JSVM_GetCbInfo(env, info, &argc, args, nullptr, nullptr);
-        JSVM_Value result = nullptr;
         size_t length = 0;
         char16_t buffer[MAX_BUFFER_SIZE] = {0};
         // 字符串的缓冲区大小
@@ -174,7 +173,7 @@ cpp部分代码：
         } else {
             OH_LOG_INFO(LOG_APP, "JSVM GetValueStringUtf16 success: %{public}s", str.c_str());
         }
-        return result;
+        return nullptr;
     }
     // GetValueStringUtf16注册回调
     static JSVM_CallbackStruct param[] = {
@@ -198,7 +197,7 @@ cpp部分代码：
 
 **注意事项**：getValueStringUtf16(arg)的参数arg必须是字符串，否则接口会调用失败。
 
-### OH_JSVM_CreateStringUtf16
+### OH_JSVM_CreateStringUtf16()
 
 用于创建一个UTF-16编码的JavaScript字符串。
 
@@ -250,9 +249,9 @@ cpp部分代码：
 
     JSVM CreateStringUtf16 success: 你好, World!, succeed in creating UTF-16 string!
 
-### OH_JSVM_GetValueStringLatin1
+### OH_JSVM_GetValueStringLatin1()
 
-OH_JSVM_GetValueStringLatin1接口可以将JavaScript的字符类型的数据转换为ISO-8859-1编码的字符。
+OH_JSVM_GetValueStringLatin1()接口可以将JavaScript的字符类型的数据转换为ISO-8859-1编码的字符。
 
 cpp部分代码：
 
@@ -300,11 +299,11 @@ cpp部分代码：
 
 预期输出结果（ISO-8859-1编码不支持中文，传入中文字符会导致乱码）：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/6l-gt9f0Tl2fNcCLobK4-A/zh-cn_image_0000002840746381.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=78051C3114860223B6C6F8E3961449FC22AB5780EEAD44F03B6E922A0C3D336D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/nMJPDBs0S5aq-uudg5a_Rg/zh-cn_image_0000002843779279.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=845E96297A3176B875024E5FD5A5D7BDB0CC48970CCBBAC40B2F30EB466498FC)
 
 **注意事项**：getValueStringLatin1(arg)入参arg必须为字符串类型，否则接口调用会失败。
 
-### OH_JSVM_CreateStringLatin1
+### OH_JSVM_CreateStringLatin1()
 
 用于创建一个Latin1编码的JavaScript字符串。
 

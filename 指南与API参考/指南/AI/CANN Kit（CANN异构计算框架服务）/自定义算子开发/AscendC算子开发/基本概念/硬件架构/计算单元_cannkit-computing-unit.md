@@ -10,7 +10,7 @@ Scalar负责各类型的标量数据运算和程序的流程控制。功能上�
 
 **图1** Scalar对指令和数据的访问
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/GhAzz7-hRpyzu-lChaJbvg/zh-cn_image_0000002812586406.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB02DC02706EF2AA1B9577E07C47BB706E747588E0D1CE1846C25F71E3D25596)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EvdEbTrASsSBuoAr1PAZ1Q/zh-cn_image_0000002815579388.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=68DE15855B40663EF22804E89C792993AC2A415462EB7567F5B9D0E86D1C01E2)
 
 ALU需要的代码段和数据段（栈空间）都来自于GM。ICache用于缓存代码段，缓存大小与硬件规格相关，比如为16K或32K，以2K为单位加载；DCache用于缓存数据段，大小也与硬件规格相关，比如为16K，以cacheline(64Byte)为单位加载。
 
@@ -22,7 +22,7 @@ Vector负责执行向量运算。向量计算单元执行向量指令，类似�
 
 **图2** 向量运算
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/dFcFklU2QReTVTHLprUOdA/zh-cn_image_0000002812746412.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E983EF8205C0812B4B3B7EBF68D2DC25547D0599ED4216ADC391B975F99E999D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/JESQddbPSfyk5Zl0homV1g/zh-cn_image_0000002843859131.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CDC187A6D44E8A6AF94ED7468C586B43F62650DE5A1E90C10D1B4D75B2592C4)
 
 Vector所有计算的源数据以及目标数据都要求存储在Unified Buffer中，Vector指令的首地址和操作长度有对齐要求，通常要求32字节对齐，具体对齐要求参考[API的约束描述](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/memory_vector_compute/data_move/DataCopy_GMAndUB_continuous.md)。
 
@@ -32,5 +32,5 @@ Cube计算单元负责执行矩阵运算。Cube一次执行可以完成A矩阵(M
 
 **图3** 矩阵运算
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/I_l9HfnRR1mLwHzYbSEaMw/zh-cn_image_0000002840746253.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E96144E3C06424210C2BA3DA7FF10A39CF9EB1276DFB9BBC2BA6449EDC29FBF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/e6PkgOuSRPSR7vUij386zw/zh-cn_image_0000002843779151.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=79E8BEC5D173B063ED006B4CF4F510D1B59BAF32735639BEDE9A19F81D8F7709)
 

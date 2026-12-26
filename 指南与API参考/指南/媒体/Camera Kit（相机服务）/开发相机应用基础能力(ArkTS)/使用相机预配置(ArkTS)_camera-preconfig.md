@@ -8,7 +8,7 @@
 
 在开发相机应用时，需要先[申请相关权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preparation)。以拍照（PhotoSession）为例，相机预配置（Preconfig）与[拍照](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-shooting)在参数配置上，存在以下差异：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/bMl4KThWQr-4UpIhYXrWfw/zh-cn_image_0000002812585652.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=A86DE7C845CBA3390D6B57BA502A395DB1DBFC71E13341011A688C6C06A6BFA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/xv8iJ-nKS7KMnKOfogRWjQ/zh-cn_image_0000002843778397.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D80D41EBC8D3B9F64E0AF23BA382D20348CBA65A8501F5F7929A130286118B4C)
 
 **其他相关能力：**
 

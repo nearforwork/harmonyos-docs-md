@@ -27,7 +27,7 @@ XEngine Kit VisibleMask特性提供开箱即用的光线追踪阴影和环境光
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/QL4EzF6eR5-ZywKe-Mbc4g/zh-cn_image_0000002840745697.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=9281C1E96BCA48AA548E4981030064EC71A4215FE5080CC3078E5F0610CF927F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/9vHzftmWSUKaR7T9VsgZfQ/zh-cn_image_0000002815578834.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=A592A9CDE439DCD289695DBB392673632A032F1CC92E382B6AC0A31C6224199F)
 
 1. 当用户进入游戏场景时，调用[HMS_XEG_EnumerateDeviceExtensionProperties](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_enumeratedeviceextensionproperties)接口查询XEngine Kit支持的特性列表。
 2. 检查返回列表中是否包含[XEG_RT_SHADOW_AO_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_rt_shadow_ao_extension_name)。若不包含，则当前设备不支持此特性，流程终止。

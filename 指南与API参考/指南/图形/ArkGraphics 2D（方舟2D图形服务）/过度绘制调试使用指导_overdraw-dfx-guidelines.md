@@ -16,14 +16,14 @@
   param set debug.graphic.overdraw true
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Hl0YZPkeR_G5scqqorFsqQ/zh-cn_image_0000002812745724.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=6142E0A3B32BAFDE202038F51EDA47F8F7B9325ED1DDDFCCBE54D651C1720B53)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oaT7sSJ6QGyjcbKexMynAg/zh-cn_image_0000002815738674.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=337AF82012351E58FAAAAE08C31C98FDFE9DF2DDE4A0250496603F6DEF371839)
 * 关闭过度绘制调试功能：
 
   ```screen
   param set debug.graphic.overdraw false
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8l61E8NfTaKMvalIJ84i7Q/zh-cn_image_0000002840745567.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=1542E7CFD79604E07E75A8E03830002419978C47A17B88985245DE68F4ABC1B0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/z3vMqBZMQnSc1FZm73dI3Q/zh-cn_image_0000002815578704.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAF5839AF58A8AD98E48EEA3C3109A065B72FDA0D0A4BD36089CE94B2C289CE)
 * 查看是否开启了过度绘制调试功能：
 
   true表示开启了过度绘制功能，false则表示未开启。
@@ -32,7 +32,7 @@
   param get debug.graphic.overdraw
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/T5FXU5m0RRCKq7W3I2J8UA/zh-cn_image_0000002840625579.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=B384961FB937E879307E59231BCCE417A483853B960325B08BAB9E7E2050E384)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/p_YgOGaURECvNz_sxLrONQ/zh-cn_image_0000002843858447.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF745FF711402F18BD0C2E041F7A8A317DCA32F1F0C0F70E2E42071DF2EC5F8)
 
 ## 过度绘制组件分析
 
@@ -84,7 +84,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/j5mM24ssTz2D57-wYtM-DQ/zh-cn_image_0000002812585722.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E58325131529153F38A9E649D075EE132AC514E3ECD4D666968840E76CE48A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/3j1nPvpFR7eOjK5KBr0G9w/zh-cn_image_0000002843778467.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA380EACCB35DD432D587CC1246007AE3627E0F1A1E9C9A38CFB49D98883AA6)
 
 编译安装后打开过度绘制调试功能，应用界面如上图所示。
 

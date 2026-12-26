@@ -45,7 +45,7 @@
 
 4. 点击右上角"去注册"，进入"归因注册"信息填写页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/bWopnLqHSC-IpoU8Uo2ohQ/zh-cn_image_0000002812585898.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF1B18514B496D215CADBE0FBAE97ACADD1D7222F353DD34789916101E6CEEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/lIq1P05MRGC6loWsOE6CjA/zh-cn_image_0000002843778643.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F250E25A4F9D76DB7F51518C8B8DAC2160AF95D43E6D57B0268E2712076C875)
 
    参数填写说明如下：
 
@@ -58,7 +58,7 @@
 
 5. 注册信息填写完毕后，点击"提交"，生成一条状态是"新建待审核"的注册信息，后台运营人员进行审核，审核生效后，完成注册。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/wh0-e1HRStyRiTMsnqQMQQ/zh-cn_image_0000002812745902.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F9D02F05C5C9E11D8CA47E2A02314A96454EB5E47F3F90FB8A011BF20FE697)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/Q70KrWXeQmqaYFzAaCha6g/zh-cn_image_0000002815738852.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20C37C85D7361E561B8940CB4F88C443A60B7D2FC7302CD9F038D05EA766D6B)
    > 说明
    >
    > 状态为新建待审核，表示未完成注册。不能编辑、删除该条注册信息。
@@ -68,5 +68,5 @@
    > 状态为驳回，表示未完成注册。编辑该条注册信息，需要重新提交运营人员审核；删除该条注册信息，无需审核。
 6. 注册成功后，平台生成合作伙伴唯一标识（归因角色ID，用于归因过程中，标识相应的归因角色），在注册列表页展示已注册的信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pSYXCbwdTGOqq4skeUJiNQ/zh-cn_image_0000002840745747.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA2CA9A4F8FA3D4628DF17DC9617C3F3F775E3732DD148CC661352593739FC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/bDDCPKGvRZCdPLLEC321iA/zh-cn_image_0000002815578882.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=50921AAABD7A344604A636D8AFED5D68714CCB392FDFF4F4720D81B9C4FA5EDA)
 

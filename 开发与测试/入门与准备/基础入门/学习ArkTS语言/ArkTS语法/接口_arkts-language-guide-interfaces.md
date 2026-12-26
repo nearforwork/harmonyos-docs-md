@@ -11,7 +11,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-12-18 10:52:25"
+updateTime: "2026-12-26 09:35:25"
 ---
 
 # 接口

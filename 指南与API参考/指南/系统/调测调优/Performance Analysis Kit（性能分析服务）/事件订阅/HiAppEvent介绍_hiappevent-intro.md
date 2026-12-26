@@ -30,7 +30,7 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
 
 应用调用HiAppEvent的addWatcher接口订阅系统事件并创建共享目录。当应用进程发生故障时，DFX系统捕获相关信息，生成事件和日志，并写入到共享目录。HiAppEvent监听到事件后，将事件回调给应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/0vG5909xQxC5AC0OvHfWdQ/zh-cn_image_0000002840625393.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=829CB8D33C258C3086B37700461D9AE7E35F230C7421A518DE22A9FE5A433417)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EAmh3AEkSB-HdZAxBQDzgg/zh-cn_image_0000002843858261.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=83261DFFEC65BD18161B8F5A9F94401241AE996BD72678D4471316916AFCD5F7)
 
 ### 应用事件订阅机制
 
@@ -38,7 +38,7 @@ HiAppEvent是系统为应用开发者提供的事件订阅和事件打点机制�
 
 HiAppEvent通过事件领域和事件名称关联应用事件，并通过addWatcher接口设置的回调方式将事件回调给应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/WtdpU6jJQqqZDLREzoWW4A/zh-cn_image_0000002812585536.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D432AE9B0913E18B26DCE4406818126B7078E2A079E53824730E7951124AF232)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KIpiGIPlSOmNUcTL834QPw/zh-cn_image_0000002843778281.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30AA119094CD320A8BD6E7E7B40ADE79603F1580716EC38C0A142ECD8135D42)
 > 说明
 >
 > 若应用已订阅到相关事件，但在触发回调前应用退出，则未回调的事件会在应用下次启动调用addWatcher后进行回调。例如订阅崩溃事件场景，在应用崩溃退出后，下次启动调用addWatcher后执行事件回调。

@@ -39,7 +39,7 @@
 
 **图1** 初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/JPYwtg43TRSBdQ4FNqWcCA/zh-cn_image_0000002812584274.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A868B08A76783B80EDA8DA3F3AF93F84073A65DBB78992B49F7F9E40C1F1892)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/08dgU2NMQR6ywuUdxiw_wA/zh-cn_image_0000002815577256.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECCE285804E67D9DB674307A574A7C027D878FD32EB22F9FC1D6C4CEBED58371)
 
 ## 观察变化和行为表现
 
@@ -204,7 +204,7 @@
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/8yncmX-sSXO9cHC94pmCmQ/zh-cn_image_0000002812744276.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC15DA6F850EB426A75FB66E800F69E37D0702542E61FEEE9C5611587AF6FD68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/_h3Fr8mBTMCpHwLdzr1FdQ/zh-cn_image_0000002843856999.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3025F7E887A88AA98384A77CEA0739CAA792648200F6F1E63A3A62C3002E0C52)
 
 ### 装饰class对象类型的变量
 
@@ -265,7 +265,7 @@
   }
   ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2_1iu8SQT16XgkMu1nMDFA/zh-cn_image_0000002840744119.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=B725A6B50F6FFC85400466027114FC6A453F5159EF296C794734315D51EE9A5C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9_qpA-imTaGcM45wBeJ0TA/zh-cn_image_0000002843777017.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F113B88170DCEF89A48DBDBB585BCE71B867739B6A21DFAA9FBBD361AFAFB40B)
 
 ### 装饰Array类型变量
 
@@ -336,7 +336,7 @@ struct ArraySample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/q4z59Kc0ShG7qT90TXKoNg/zh-cn_image_0000002840624127.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=569864B259C3C236295031C46538263CA1303C1A1EA6CAAF18C61831CE7189BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/90PRR8IBT06TfWHf-IHl1g/zh-cn_image_0000002815737228.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F713D597E499A136F69324453C6D4709B39AC44AD0203823B7F6C21025A1E3E2)
 
 ### 装饰Map类型变量
 
@@ -403,7 +403,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/cLjuy32BTwyipwh8TlEHzA/zh-cn_image_0000002812584276.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2131B64206EA1A215A4A789CA8586BF6BB3256FDC8336E91F26F071E9BBDA2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mZuGv2lYTFaAydkjoZFeCA/zh-cn_image_0000002815577258.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F2CEA29D8C7475A286F8D734A5A4F8A7EABFA88DD260AD92C3524CD68B25F3)
 
 ### 装饰Set类型变量
 
@@ -463,7 +463,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/x_G5Geu6SLq7jKsaJmEZKQ/zh-cn_image_0000002812744278.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A2879348A622B74B2DF01E47EA9F4BEC3A0BF1DCE3ECBAD23AEBDA7622290CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2HeJ1rg9SYmWBFB6S-589g/zh-cn_image_0000002843857001.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=530A2191227680592D87189FE4CD39FBC904ACAE5582B8E203CF35100F12593E)
 
 ### 装饰Date类型变量
 
@@ -519,7 +519,7 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/fk9czl-wTJqmf5199Eas8Q/zh-cn_image_0000002840744121.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B82E804F87040DCA809B25EFB54140E6E08E167BBFE8D43C724C6753AD056A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6Zy8wHmSTnGLgtm0j4yixA/zh-cn_image_0000002843777019.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55E927724FFCDE7B643BBDF6A115019C7FB7246C3FDF68A14E5099CBF66CB80)
 
 ### @State支持联合类型实例
 
@@ -557,5 +557,5 @@ struct UnionTypeSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/-4nf2C-HSu6yV8bvVY_hUg/zh-cn_image_0000002840624129.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1C7E64A8686832D7A13C3D419F6791E7210991BF3D3972D1699425F253A489)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3n_49kxBRbqzratv1lg9gA/zh-cn_image_0000002815737230.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC9A4BFE303FA767FDB483472B14C9BE9B32F746AE3F1A443BCC3B74F4E4A03)
 

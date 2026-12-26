@@ -225,7 +225,7 @@ libnet_connection.so
    >
    > 如图所示，在add_library中的entry是工程自动生成的modname。若要做修改，需和步骤3中.nm_modname保持一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/3nkHqD_uQwi23XUuSBN39g/zh-cn_image_0000002840745285.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA9EA09911A743DABB59BCE06C3D00F42E38D0EE9BFBF0FBDFA331C1687FF33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/dsroEus_QtGHO9BGRFIghA/zh-cn_image_0000002815578422.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA43FF40656E5E1A2D9822BB61A86D71D133DDA21C5ADAED3777C0F251DC0C64)
 
 经过以上步骤，整个工程的搭建已经完成，接下来就可以连接设备运行工程进行日志查看了。
 
@@ -238,11 +238,11 @@ libnet_connection.so
    * 点击GetDefaultNet时获取的是默认网络ID。
    * 点击codeNumber时获取的是接口返回的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/m4UQsc3YRwyfvromxVoAsA/zh-cn_image_0000002840625295.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9D3418E6C542AE07B1EFEC87986C2CCDD71EF6DA1743DF39851287122391F2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ttYxvNZPSIiQ_GBkNynqMQ/zh-cn_image_0000002843858165.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=171226287451663AB4ED443DA57002B9723C1C843F979CF4EEAFDC5224E07A46)
 3. 点击GetDefaultNet按钮，控制台会打印日志。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/a64-q7rZTt-ZmOKEBN65FA/zh-cn_image_0000002812585440.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF0276E08FC5CC26D71F01DC8E89DACAD90264177EBBEE2A3AA8A6BCDB588C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/ENc7SahmQ7SFZedT24UY4w/zh-cn_image_0000002843778185.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EFA067285C47DD740F6B91CD266D642F1ACDB4F41E367F61D686CEAE6F1E8F)
 4. 点击codeNumber按钮，控制台会打印相应的响应状态码。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/1tnp-MSnRqSsz6c9DVPTew/zh-cn_image_0000002812745442.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=F851282D88EFF2FB9C69A15BD878EF94559F650D1541003A479D1CAF66E39770)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zzmrsOLzTfiJGgNOyDX-RQ/zh-cn_image_0000002815738394.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=368179E24E8D0F5D5A7507E69C370D0C09D69E4BC2B0EFC5F7A1E18498157643)
 

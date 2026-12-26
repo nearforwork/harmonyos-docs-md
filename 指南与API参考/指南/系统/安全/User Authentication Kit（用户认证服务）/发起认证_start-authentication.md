@@ -23,7 +23,7 @@
 
 认证控件的样式如图所示，通过[WidgetParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#widgetparam10)配置对应参数。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/MBGSAvaWTzSvJ8LQe2nr_A/zh-cn_image_0000002812745418.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F220892B42DB48A32C2B7E3B3C4FDC488C50EECFB6A1CD40235AC49976DEEC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/g2GgwWeNQouMXfmOTNsXDQ/zh-cn_image_0000002815738370.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EDE4D72359D8ABB93F79F79CAF9A20419C2E288834BB1F01478DB9275CC4AB8)
 
 * 标注1：用户认证界面的标题（WidgetParam.title），不支持传空字符串，最大长度为500字符。应用可在此配置符合场景的字符串，建议传入认证目的，例如用于支付、登录应用等。
 

@@ -6,7 +6,7 @@
 
 本文将介绍解决这一问题的基本逻辑和解决方案，帮助开发者使用系统自带模块，更简洁的解决问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/vTYKb6ieTAqLECS-beaY_w/zh-cn_image_0000002840624549.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BB6C824CE48588B878D5DD042D59D9EA4E5A3C852A2971336CD5499E4FC5ED8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/fsn-vpT1S12U1aGMJDeQ1Q/zh-cn_image_0000002843857423.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=914D4661821942BD255DE665F0B91ED65377455D1C9D03F239C5F0FC5EFC43EA)
 
 ## 纯文本展开折叠
 
@@ -17,13 +17,13 @@
 1. 文本中只有文字。
 2. 超出2行要能显示"...展开"，展开后显示收起。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/vtPT_9OaS_OLns4lWWFABw/zh-cn_image_0000002812584698.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2548AC881E254EBDC55A4BD7F51500A13D64B963478B00E12838866CAE8C9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/UhvohlGPSnCijQQqP612OQ/zh-cn_image_0000002843777441.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1227A05C616F594262678E8FDFAB4932426CF8A31E7E5114133DD6AC66D3BC)
 
 ### 实现原理
 
 需要计算出"..."前最后一个文字的索引和显示行高，以确定"收起""展开"按钮的位置，其原理如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/qCmlKb1ySkGQ12ZjrsDD2Q/zh-cn_image_0000002812744700.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DF09155F100A570251FAAE32A4ADB1AF044080C4214D4897F2604D29FB2188D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_W1phRFoR9Cr71Ouh1IZ3g/zh-cn_image_0000002815737652.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C71B9D8B5862FDD6DF258F98DFEA7D596C5CCF3368BD33C658C564FC52C8BC)
 
 计算文本高度，结合按钮和"..."的宽度，计算收起文本最后一个文字的坐标，换算为对应内容索引，截断显示相应的内容。
 
@@ -139,13 +139,13 @@
 
 当前展示内容需要针对整个文本做截断并最终显示...和"展开"字眼，例如图片中的文本就比较长，需要在"潮声与你"的位置截断。该场景由于文本中有图片和不同字号的限制，使得计算截断文本的位置比较困难。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/_29s8dgMRy6-ZX2zTpoLAA/zh-cn_image_0000002840744545.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F74CE7CF6EBB4D11F6CF1B516D827BD825FA3879F1EC65A0BE221F11B6E949)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/G4mmG0oaT7ylZFDUyXippg/zh-cn_image_0000002815577682.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A9FB7D6640DD9B3B629FB2AE7E30A1434D34C4EE40A6C2EF96CCC15D0C0E0E)
 
 ### 实现原理
 
 需要计算出"..."前最后一个文字的索引和显示行高，以确定"收起""展开"按钮的位置，其原理如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NrY0D2zWRHGidFOkBqjhnA/zh-cn_image_0000002840624551.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45FFFF755019CC8CDE1EABAD80E038EC9AC2A47EA33FA0D6FDE479A48EB5F2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/aDYPi6H0Q3Kv4uPkv5nq3Q/zh-cn_image_0000002843857425.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=22086B0A83F73F78241EE02790A84314D77CBDDDE7DECD3411CDA74B16813EF5)
 
 使用排版，计算实际需要收起内容的高度，结合按钮和"..."的宽度，计算收起文本最后一个文字的坐标，换算为对应内容索引，截断显示相应的内容。
 

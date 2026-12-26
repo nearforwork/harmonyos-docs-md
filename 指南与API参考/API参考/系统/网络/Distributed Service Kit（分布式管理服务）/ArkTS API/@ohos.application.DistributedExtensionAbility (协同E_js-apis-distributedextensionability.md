@@ -14,14 +14,14 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
 
 协同Extension的核心类结构及其与上下文、自定义子类的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Afg6vab7QDKUPc31c1xauA/zh-cn_image_0000002812747844.png?HW-CC-KV=V1&HW-CC-Date=20261221T083220Z&HW-CC-Expire=31536000000&HW-CC-Sign=083BD23208F1888C7DEFA97DBFB1214DA09477A8CA16EC968EEDD2750B449EBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nIgRFbL4SE-uIMbQ_sd8ZQ/zh-cn_image_0000002843860551.png?HW-CC-KV=V1&HW-CC-Date=20261225T101806Z&HW-CC-Expire=31536000000&HW-CC-Sign=32AF0DA1474453FA31FCE355F29351F4AAEF8123E318689B2CB76BFA5996D39D)
 
 如上图所示：
 
 * **继承关系**：DistributedExtensionContext 继承自 ExtensionContext（扩展上下文）；开发者自定义子类继承自 DistributedExtensionAbility。
 * **组合关系**：DistributedExtensionAbility 持有 context 属性，类型为 DistributedExtensionContext，提供连接/断开远端 ServiceExtensionAbility 等协同能力。
 
-开发者通过继承 DistributedExtensionAbility 并实现 onCreate、onCollaborate、onDestroy 生命周期回调，即可获得多设备限定协同场景相应能力。
+开发者通过继承 DistributedExtensionAbility 并实现 onCreate()、onCollaborate()、onDestroy() 生命周期回调，即可获得多设备限定协同场景相应能力。
 > 说明
 >
 > 本模块首批接口从API version 20开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -106,8 +106,8 @@ Extension生命周期回调，在多设备限定协同场景下，协同方应�
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------|:---------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------|
-|wantParam|Record<string, Object>|是|协同回调参数，键值对对象，携带调用方传输的协同相关数据。开发者可通过"ohos.extra.param.key.supportCollaborateIndex"和"CollaborationValues"等key值获取这些数据，以决定是否接受协同请求及处理协同逻辑，影响协同流程是否继续。|
+|:--------|:---------------------|:-|:-------------------------------------------------------------------------------------------|
+|wantParam|Record<string, Object>|是|Want参数，仅支持**"ohos.extra.param.key.supportCollaborateIndex"**这一key。通过该key可获取调用方传递的数据，并进行相应处理。|
 
 **返回值：**
 
@@ -118,18 +118,18 @@ Extension生命周期回调，在多设备限定协同场景下，协同方应�
 **示例**
 
 ```ts
-import { abilityConnectionManager, DistributedExtensionAbility } from '@kit.DistributedServiceKit';
+import { DistributedExtensionAbility } from '@kit.DistributedServiceKit';
 import { AbilityConstant } from '@kit.AbilityKit';
 
 export default class DistributedExtension extends DistributedExtensionAbility {
   onCollaborate(wantParam: Record<string, Object>) {
     console.info(`DistributedExtension onCollabRequest Accept to the result of Ability collaborate`);
-    const collaborationValues = wantParam["CollaborationValues"] as abilityConnectionManager.CollaborationValues;
-    if (!collaborationValues) {
-      console.error('Failed to get collaborationValues.');
+    const supportCollaborateIndex = wantParam["ohos.extra.param.key.supportCollaborateIndex"];
+    if (!supportCollaborateIndex) {
+      console.error('Failed to get supportCollaborateIndex.');
       return AbilityConstant.CollaborateResult.REJECT;
     }
-    console.info(`onCollab, collaborationValues: ${JSON.stringify(collaborationValues)}`);
+    console.info(`onCollab, supportCollaborateIndex: ${JSON.stringify(supportCollaborateIndex)}`);
     return AbilityConstant.CollaborateResult.ACCEPT;
   }
 }

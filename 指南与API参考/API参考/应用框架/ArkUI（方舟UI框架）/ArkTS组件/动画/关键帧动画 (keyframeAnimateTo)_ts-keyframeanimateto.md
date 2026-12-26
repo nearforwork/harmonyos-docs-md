@@ -132,5 +132,5 @@ struct KeyframeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/MFxxyWFmR_2XINTM9R-VpA/zh-cn_image_0000002812587292.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=2917CFB76EABEBCDD7B43449A7F5056BDA71D438EFE48087AAA52A20D17A248A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/pDw9vpEcSE-UaRjqP7n-FA/zh-cn_image_0000002815580260.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=A166F9DB16122B0558FA9BD2560067C97F4A4279ECC1B2016F65605156E177AF)
 

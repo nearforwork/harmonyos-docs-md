@@ -82,7 +82,7 @@
    在UIAbility中监听call事件，根据监听到的method参数中的方法名称调用对应方法，并通过[rpc.MessageSequence](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-rpc#messagesequence9)获取参数。UIAbility中监听的方法与步骤2中调用的方法需保持一致。
 
    ```TypeScript
-   //src/main/ets/WidgetEventCallEntryAbility/WidgetEventCallEntryAbility.ets
+   //src/main/ets/widgeteventcallentryability/WidgetEventCallEntryAbility.ets
    import { AbilityConstant, UIAbility, Want } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { rpc } from '@kit.IPCKit';

@@ -436,5 +436,5 @@ DPI跟随策略，用于设置DPI，使其能够跟随宿主或EmbeddedUIExtensi
 
 * 示例图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/iDXT3oWXRDC31YhCNReFVg/zh-cn_image_0000002840747133.png?HW-CC-KV=V1&HW-CC-Date=20261221T083144Z&HW-CC-Expire=31536000000&HW-CC-Sign=58C21BA111EBE84453A6BA2E946DF2DBE4A82B23BE26AA57F0DA184F0C391092)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/JMAnkj4-QdO7ke_2tcgDFQ/zh-cn_image_0000002843780017.png?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE959F67567966D90FBCBEB20708FF89C8C6B32D027A4C64C656B9E1822F377)
 

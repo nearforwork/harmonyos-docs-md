@@ -6,11 +6,11 @@
 
 **图1** 地点选取页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Gh82bv_eTdW-ZIxCplqz1A/zh-cn_image_0000002812746184.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF37CE0373596048A33616373FD125BEA13C03086F04E104E7BD2564758F10F "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ps1ijU5CSgCpWuxEqEcHBA/zh-cn_image_0000002843858905.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F4B663F6125456AE86AF819C5C5A9C7466FA20CEF58B55D517E1C31D6B45DB4 "单击放大")
 
 **图2** 地点选取
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/cBFlkrfxTheVrLPKS-B5Kw/zh-cn_image_0000002840746027.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A604DD2BCE19BDF320EF16178782E1BEB84ADC817AE07AC1199EB5EBFDE6B0 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qhL0j_NXRsyOPlHRedQzNg/zh-cn_image_0000002843778925.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1ECB2056CDDACA27BF47B79284F254790403CA810AB2D5EEE014CAA25AF47C "单击放大")
 
 ## 约束与限制
 

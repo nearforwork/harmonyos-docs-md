@@ -6,13 +6,13 @@ AR Engine高精几何重建用于识别空间中的立方体物体或者嵌入�
 
 **图1** 稠密点云绘制示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xw85X3zYRWKfgBtpNSUgUQ/zh-cn_image_0000002812585714.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=175A05FFA773E2BBFD16BB16D9C69572EBD6D01C90A5C9DCADE07B593AD4A9ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/0WtB2IZ7RcakUkkwYBGcJw/zh-cn_image_0000002843778459.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2F60D9CA01CFB65E31BEA1EA61F2D3AE0A3BA6222BB9D0071E03B27AE0DF3C)
 
 **图2** 体积测量示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/UwdmjfNkQYuIjqGSjlEQQw/zh-cn_image_0000002812745718.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=2666BFCA291FDA7F907997226580FA17D2FBECF972C0547CE26394FFB7FA9303)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rYnD_FWGR62yNtmjq3iYmg/zh-cn_image_0000002815738668.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B06FD3D59CD92B013D4DEF776B58BC81A5A5537CAF3746F3EBC6362BBBE1907)
 
 **图3** 空间识别示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/BQXQ0EkZR-Cd_r1P9NtkrQ/zh-cn_image_0000002840745561.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=97C09A5B9C315E3DDC54E83AB9FE636136B3CDAD453DE3321C9648B94C8C8D1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/2SgvINZLT86fnGW3rb7uIg/zh-cn_image_0000002815578698.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=738065C307A5AFD978DA908E7460B57527691C11F1262B09BDD846F5615D282A)
 

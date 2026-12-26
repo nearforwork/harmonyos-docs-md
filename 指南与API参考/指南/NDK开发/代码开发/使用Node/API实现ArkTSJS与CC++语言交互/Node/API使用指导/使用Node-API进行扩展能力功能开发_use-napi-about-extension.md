@@ -624,7 +624,7 @@ test01();
 
 对ArkTS对象A调用napi_coerce_to_native_binding_object将开发者实现的detach/attach回调和native对象信息加到A上，再将A跨线程传递。跨线程传递需要对A进行序列化和反序列化。此处的序列化与反序列化是人为控制的，需要调用后文介绍的napi_serialize、napi_deserialize接口。过程如下图所示：在当前线程thread1序列化A得到数据data，序列化阶段执行detach回调。然后将data传给目标线程thread2，在thread2中反序列化data，执行attach回调，最终得到ArkTS对象A。此处的detach/attach是告知开发者序列化与反序列化执行完毕的回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/-NqDmnn7Rz-ITu3wvBszNg/zh-cn_image_0000002840746377.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DE46D4A2C41807E7C44E12F957CBC77D3548E987635A24B33A53D71D8E2E0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/y7A4h1KfRfG3XaY8BfBAAg/zh-cn_image_0000002843779275.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B34B124097EFC89F75C808A47E45884560036702A7884A291B7953AA5B29156)
 
 ## 事件循环
 

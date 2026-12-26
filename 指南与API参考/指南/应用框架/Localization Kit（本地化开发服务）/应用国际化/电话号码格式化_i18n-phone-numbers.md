@@ -8,7 +8,7 @@
 
 ## 开发步骤
 
-电话号码格式化通过[PhoneNumberFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#phonenumberformat8)的[format](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#format8)接口实现。
+电话号码格式化通过[PhoneNumberFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#phonenumberformat8)的[format()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#format8)接口实现。
 
 **电话号码格式化选项**
 

@@ -70,7 +70,7 @@ DRM插件管理功能一般由DRM解决方案集成方实现。
 
 应用集成DRM Kit工作流程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/rFV-d4qHTvKo6pcROPkA8w/zh-cn_image_0000002812585656.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6080466549B0AD6449245E070C852840EE6CE81D7AF3E1A956D8EF78B2A7E0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/znUHuGSwQOWMmleq0vhRhQ/zh-cn_image_0000002843778401.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA2D3BD6D39D4659BEA0629ABBA1CF47DBC1FD2D5AE5442E0DBD457D7F28DC8B)
 
 工作流程主要包括：
 

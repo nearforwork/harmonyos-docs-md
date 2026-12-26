@@ -16,7 +16,7 @@ value用于标识实际的owner tag。
 
 tag构成图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/KV_u66uTTV2CQrlHz3c8hA/zh-cn_image_0000002812586528.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ADCAB91FDB79D506D8560FAF4D2F6F7FA41942599A5190365B6E57665D58991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/imEtYKoITmSmHeqtwkFjOA/zh-cn_image_0000002815579510.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BEBBCE931FF038349A8861AEC9F018B6FE6A1B9148210661DBFC4B13CDE992A)
 
 ## 接口说明
 
@@ -213,7 +213,7 @@ uint64_t fdsan_get_tag_value(uint64_t tag);
 
 上述代码中的good_write函数会打开一个文件并写入一些字符串，而bad_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/d-P4IqRbTBuZDhFdLhcgqA/zh-cn_image_0000002812746534.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9F8F8FEBB63D15E5D29904FEE5B66FB0776AD477C604AB45708AEF277E8C4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/-W4rgGdZRgKFPptrM_WckA/zh-cn_image_0000002843859253.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F6EA201E2F614CF7E7995CB17B0AA25E023A465A8B8849F52D0D059ACC015AB)
 
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good_write函数中，open返回了第一个可用的fd，即43。然而，由于bad_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
 

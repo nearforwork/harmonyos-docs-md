@@ -4,7 +4,7 @@
 
 ## 约束与限制
 
-从5.0.0(12)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-preparations#硬件要求)判断设备是否支持。
+从API版本5.0.0(12)开始，管理AR会话支持部分Phone、部分Tablet设备。并且从API版本6.1.0(23)版本开始，新增支持TV设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-preparations#硬件要求)判断设备是否支持。
 
 ## 引入AR Engine
 

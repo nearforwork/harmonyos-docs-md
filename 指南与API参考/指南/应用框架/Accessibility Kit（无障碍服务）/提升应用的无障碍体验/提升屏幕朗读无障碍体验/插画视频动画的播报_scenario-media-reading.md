@@ -4,7 +4,7 @@
 
 如下图，插画信息有一定提示作用，插画和对应的功能介绍应该组合在一起，当焦点落到插画或者包含插画的符合控件时，需要朗读出对应的功能描述。建议插画和功能介绍作为一个组合使用一个焦点朗读。它可以借助"accessibilityGroup(true)"属性来实现。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/_Fde1lIRSc6Kt_uuLE3Gqg/zh-cn_image_0000002840623997.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=575146AFC25EAF4E7E20A1C6B9BFC367053CAA8B380CB42A1081D62B333D96B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/JBkdj_V0QEKGqh5Lxu1TTw/zh-cn_image_0000002815737100.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=11B06E477E5234331F258CE484A55122EA4861CD091E912EDF2232D782A1675F)
 
 ```TypeScript
 @Entry
@@ -54,7 +54,7 @@ export struct Rule_2_1_6_1 {
 
 * 建议朗读列表每一项的所有嵌套元素的组合信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/xWVJkxyHT9i3HWtbR8-Gjg/zh-cn_image_0000002812584148.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5216778ED2B62649B05DBEBA255A6E4F486181D9E61D3209DA27C2624FAF98D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/H_VWI7s6Qn-tjI9neacyHw/zh-cn_image_0000002815577130.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=918989D8CBB97433C76C88AA3D1D389089CEE8D8BA83EDA4488C3C353640A4DE)
 
   它可以借助"accessibilityGroup(true)"属性来实现：
 

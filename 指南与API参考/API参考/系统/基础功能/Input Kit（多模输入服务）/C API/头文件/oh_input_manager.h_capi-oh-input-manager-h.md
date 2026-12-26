@@ -4585,7 +4585,7 @@ Input_Result OH_Input_GetKeyEventId(const struct Input_KeyEvent* keyEvent, int32
 
 ### OH_Input_AddKeyEventHook()
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+
+> 2in1 21+ | tablet 21+
 
 ```c
 Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)
@@ -5428,7 +5428,7 @@ Input_TouchEventToolType OH_Input_GetTouchEventToolType(const struct Input_Touch
 
 ### OH_Input_BindInputDeviceToDisplay()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
+> 2in1 26.0.0+
 
 ```c
 Input_Result OH_Input_BindInputDeviceToDisplay(int32_t inputDeviceId, int32_t displayId)

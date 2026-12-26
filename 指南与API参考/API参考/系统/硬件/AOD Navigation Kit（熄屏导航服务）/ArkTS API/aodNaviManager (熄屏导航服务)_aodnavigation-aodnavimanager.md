@@ -45,7 +45,6 @@ isAodNaviSupported(): boolean
 **示例：**
 
 ```typescript
-import { abilityAccessCtrl, common } from '@kit.AbilityKit';
 import { aodNaviManager } from '@kit.AODNavigationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -304,7 +303,6 @@ offAodNaviEvent(callback?: Callback<AodNaviEventInfo>): void
 ```typescript
 import { aodNaviManager } from '@kit.AODNavigationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
-import { BusinessError } from '@kit.BasicServicesKit';
 
 try {
   aodNaviManager.offAodNaviEvent();

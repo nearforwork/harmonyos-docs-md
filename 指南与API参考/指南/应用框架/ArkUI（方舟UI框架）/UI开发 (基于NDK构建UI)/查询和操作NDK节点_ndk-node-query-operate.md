@@ -478,7 +478,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/8GOIicOiTEqxkW3MDgyRdg/zh-cn_image_0000002840744837.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FE034A335BCD341FB2F7941BBD89E6C2971AC6A5AD40DCFBB606D8531A3DE9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/d1Qa3r1iQHS8mJH_vmR5gA/zh-cn_image_0000002815577974.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39819E13D75F3CA0451D9A90A9D0B5128007CB7FBAA7165C21BBD8FB90E7D26)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -673,7 +673,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8Yp3vFfxSDK7aqwHwHOVaQ/zh-cn_image_0000002840624845.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B74950E8B230806D8C3A29DAB940EE7E66F3A1A403143C33D63BC9F9BEE5417)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/6XCI4sl3QAi0O1d3yWn8SA/zh-cn_image_0000002843857717.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D23C4B43865B020025AAC7F11A64AE07E1BDC3EBCB7AD038A4F0FC9BCC850C4)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1143,5 +1143,5 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
 
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/5IZ-MsZSRNuJDeEQiOCMcA/zh-cn_image_0000002812584992.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF791D01A8ADC869CB1054E400C1A7162790F9B571154925532BF1A2AB3A42CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/QZ79bew1Rdulc06V9zHejg/zh-cn_image_0000002843777735.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=99FBA5AA4B07CEAA49DAD7CB5098119ABB0A1379D33D88F1C42F12D27F07262B)
 

@@ -41,7 +41,7 @@
 
 1. 新建一个Native C++工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/GPjEJgRPTFaY1GFxGBlONg/zh-cn_image_0000002840745355.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C67DF63E87DE84FB0299356523CD856A46FD3DBD9F51A670EBE07FE5FF4629)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Bc-NjTSARi6VsewxO8VRAg/zh-cn_image_0000002815578492.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=111401E0067F5757AA19F612F7618787C8D4124BA391B3CC68DB55306EB61B5C)
 2. 配置加速度传感器权限，具体配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
    ```JSON5

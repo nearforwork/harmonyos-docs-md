@@ -1584,7 +1584,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/rKykIq3nQMWp0n-f7Yfe0g/zh-cn_image_0000002840747669.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD414AE29B15BF5C4AD3469F3BF6A6F07E4D252103C474738347FD5F3103CE16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/TWBshJc3R6iN_o67N4gvxQ/zh-cn_image_0000002843780553.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=75328728E184F9E006C932A554C4F0F1EA0A5C4EAC91348EAF93B3DD13EE43B2)
 
 ### 设置菜单消息提醒
 
@@ -1650,7 +1650,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/j9xHwCzHT8Gh2mLPA4F0uA/zh-cn_image_0000002840627681.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FBB3AA8FCF467F7CC5D5D2E4D4A84A27B13E5BBED93DF84108C4B1A5F16675B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mSELYplrQs6MpVleAcBHHg/zh-cn_image_0000002815740764.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A106A4ABAF8D86879402F8A2BF4A203159A062857FE624985A6C2B17BC9D0602)
 
 ### 设置自定义区域
 
@@ -1740,7 +1740,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/zsjx_po_R6--LN5hCNwMAQ/zh-cn_image_0000002812587824.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE64459C791840B9EE5BEAE675A40711E2F623E7A8E0225DF87463BED0CB871)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/xPcabAYZRZaP6cviiFnwug/zh-cn_image_0000002815580794.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D97F218D5D2244800F788BCAE40C4F47693CBA19142023F672E72D49CBB8752A)
 
 ### 设置标题栏的动态显隐
 
@@ -1809,7 +1809,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/EnMmbB3_RSKDrjeiPkoxGQ/zh-cn_image_0000002812747828.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=3853FC7807BA7F4E42612CE9B802114195B7CF79DF2071C23FC60CA3EE37C012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RtHgivBsS0erX-_4FLyAZQ/zh-cn_image_0000002843860535.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=711F022828A4C52E1E77E2D2C20945D56C8820484817B72E527FA8423DF5AD68)
 
 ### 设置标题栏图标样式
 
@@ -1887,7 +1887,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y2mvETFXTB2mp5McJf-7xg/zh-cn_image_0000002840747671.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=94005EE1870619B3059DE1BB4791FE2B30325F8419668D7F54E2172B68E1748A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/z2IzEVlKRcae1DWqezLsDw/zh-cn_image_0000002843780555.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0432E0E17829071CF5FAC6ACA27300EA08F4B373D15EFABCAE55DE1478A198A8)
 
 ### 半模态标题栏样式
 
@@ -1982,7 +1982,7 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/UQ-QpGRDSASr7923lJWiJg/zh-cn_image_0000002840627683.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=49BEB581F8C1249A04CDD6C64BA6A8CEA47E69AB91D0797E7F8F0DA2DEDCC4CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/IPSLHR9jSZmnyeFxJU2nUw/zh-cn_image_0000002815740766.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D5DF502B634C4584E865144742728CE6D2521D46FF72466A1F8F8018165B39)
 
 ### 图标上绑定自定义menu
 
@@ -2077,7 +2077,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/t74f33zQSm2V3trsprUOQQ/zh-cn_image_0000002812587826.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=28D8C1D6B9069329D4AC4C6DF989468AE444512C5155C3CEEEDDD4A141E87CFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/FSv1oQGTQx-jbAxX_K1iqQ/zh-cn_image_0000002815580796.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ACB2725DE20D9F2BF70D92B8F8613792BA033802967376914C3C5ED90BABF45)
 
 ### 设置应用内多窗图标
 
@@ -2132,7 +2132,7 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/G_wGZ53yRRyP3H_4JHASJA/zh-cn_image_0000002812747830.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=49A788E594E0FBB45B260E5C5EF8EA0C0E99A5FE9AA0F584009DE5601312D0C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ELjzQM8wQZy56fWfgEKtIQ/zh-cn_image_0000002843860537.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F1C2682676D2C342CEA6A507F23C448AE9201553E253C72D62FEBB021B8748)
 
 ### 设置HdsNavigation双栏模式
 
@@ -2201,7 +2201,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/WaFRA5hJTOGgqmBmxcfx5g/zh-cn_image_0000002840747673.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA43888726F1048BB8B58AB490EEA88233E31680321D3D2C99344556DA08793A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/k3KC0BBMQAeJE8BPqyCIFA/zh-cn_image_0000002843780557.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C7090797EE2528C40FA9391FA6F21650315CE1A6941BA6B53AFF3F9369EE70)
 
 ### 设置标题栏沉浸式样式
 
@@ -2311,7 +2311,7 @@ struct Index {
 
 执行上述代码展示的效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/bZoVS9R4Qg-5ZIrM2xT5JQ/zh-cn_image_0000002840627685.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=35CBFA4AB31A2539E85652636A22E6BBA5B1837829131C30A0CEBA49E5FEBB2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/3asB21mKS1qBEaFV77_WWg/zh-cn_image_0000002815740768.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FCFF62D3EF9E09692DFFB2287430CDE1681E7918CE3EEE9E731D8FFED2F443C)
 
 ### 通过onReady获取栈
 
@@ -2455,5 +2455,5 @@ struct NavigationExample2 {
 
 执行上述代码，效果展示如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/GCislf96Q4aLFchPn9FFDA/zh-cn_image_0000002812587828.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D9794CC78318E929815E30ABC359BBC043F4E5805F585DFEB1A8C0C8BC41942)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/YH1JwjCTT_iOhshxRwGbhA/zh-cn_image_0000002815580798.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAEC2616CFC0198139834160809E18FB5F07947EC0E57F10AED1D185E4258CA3)
 

@@ -197,5 +197,5 @@ struct SettingsItem {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/8Yy4McdkSAi_XuLJVRKq7w/zh-cn_image_0000002840627677.png?HW-CC-KV=V1&HW-CC-Date=20261221T083155Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AD16C0BF1FE4E18E4779F5A7B4D1AF5F7E96DA4708943E14A7BBD2E405CAA99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/m542_rd1TPasu8BVKajMww/zh-cn_image_0000002815740760.png?HW-CC-KV=V1&HW-CC-Date=20261225T101739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E869109CD1213D2070FFC84CDE814B8FDE8008A6C7D3C39A20F7FC6726E27C2)
 

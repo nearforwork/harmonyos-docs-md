@@ -33,7 +33,7 @@ USB串口服务主要包括两个阶段：
 
 **图1** USB串口收发数据流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/dRxe6ARJSBGzP69Anuvc-g/zh-cn_image_0000002812585466.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F30E031A22EA2C1FA8EEF67644F1895C3E6BAAC8ADAF070A4B9414247C2447C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/7nA2sveRTaKwg7SVmW123w/zh-cn_image_0000002843778211.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=647A63CA95D07D1BCF70E049FF0690F5906C097F0416442975FC148AD9519601)
 
 ### 约束和限制
 

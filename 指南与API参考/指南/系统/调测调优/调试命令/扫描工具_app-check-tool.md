@@ -12,7 +12,7 @@
 
 扫描工具app_check_tool.jar需要从SDK路径下的toolchains目录中获取。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/eU5T27rlTb-2KhVBvb24SQ/zh-cn_image_0000002840625409.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D609081141EC4790CA979514B692EE12550E3062113CE59755852AB586796DA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/VBGUpGa9QGauaB-7qRvDyg/zh-cn_image_0000002843858277.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=47C39CE0EC93B6B3D4738BE2571F8EBC6CE90A3F23A353737A8F465F8736B5CA)
 
 ## 约束与限制
 

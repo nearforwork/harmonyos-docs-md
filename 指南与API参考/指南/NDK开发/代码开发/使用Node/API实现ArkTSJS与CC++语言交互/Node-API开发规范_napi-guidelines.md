@@ -361,11 +361,11 @@ extern "C" __attribute__((constructor)) void RegisterModule()
 
 图一
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/oQqejPWsQROUci5_KJyqOQ/zh-cn_image_0000002812586530.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=126A2BF19EA044C135B4C9FB321286B72568179B25761E791C69E8221D68D53B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/TVtpSOs4Q8O6-aJOU7QOdg/zh-cn_image_0000002815579512.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C2A7D7179F46C20DDCE8B6FDCA00369E70B85760D8AEC2CFBA8648346D29D0A)
 
 图二
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/aoGhZXwbQ-CLH9SAF0e4dg/zh-cn_image_0000002812746536.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2515D3C4CC02F998ECDD7FE80E42F1302BA1764942A5243452436FEFA9AA359)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/MZRpWPDJS-Wy0L5QT5L2Lw/zh-cn_image_0000002843859255.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C6D283E2045AA5E63D12942558BA3A74B22A56B96CD8175F23820FC6D808EA)
 
 **正确示例**：
 

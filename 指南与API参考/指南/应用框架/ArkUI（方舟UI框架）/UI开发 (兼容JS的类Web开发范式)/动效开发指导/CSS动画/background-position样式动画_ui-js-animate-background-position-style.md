@@ -80,5 +80,5 @@
 >
 > background-position仅支持背景图片的移动，不支持背景颜色（background-color）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/L9bnyGMITnWJ6GgVayc2xA/zh-cn_image_0000002840624917.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=82ACB06FB2D115B52A985D241651F0489F8C31035D234681B30BE14C0D5EB8DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/OTkuTsvyRWC6CK2_diGkXg/zh-cn_image_0000002843857789.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7670D1A2E56ADF5FFE5081C0E5601CB170D6D16C24BB535F6234FA141B788CB)
 

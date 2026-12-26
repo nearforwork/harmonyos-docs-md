@@ -4,7 +4,7 @@
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/fZvJ0jUAQn6sHGerHMlhOg/zh-cn_image_0000002840745849.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A02A23C85CFEFAFDE3D07B36A9788154ABAAFDCBCFF10BCCA95692740049A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/GPR62IiQTZi_g1Qx8-aDoQ/zh-cn_image_0000002815578984.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=115F65A51F342AAE2E46FBC9363C96CDC4D1444609C93644345811415E07207C)
 
 支持在文件传输场景中，通过设置空间的单通或双通策略，灵活配置应用文件在空间间的外发权限，实现安全可控的跨空间文件共享。当文件外发需纳入审批流程管控时，系统支持配置相关审批信息。同时，通过调用审批状态同步接口，实时获取审批结果，确保外发流程的安全与合规。
 

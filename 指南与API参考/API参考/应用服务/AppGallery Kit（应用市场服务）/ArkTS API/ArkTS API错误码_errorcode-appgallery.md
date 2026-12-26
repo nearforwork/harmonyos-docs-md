@@ -1010,11 +1010,15 @@ The application does not use privacy manager service.
 
 **可能原因**
 
-应用/元服务未接入标准化隐私声明托管服务。
+1. 应用/元服务未接入标准化隐私声明托管服务。
+
+2. 开发者在使用hdc工具安装debug包调试时，因设备网络状况不佳，导致隐私托管信息下发延迟。在应用/元服务调用[getAppPrivacyResult()](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/store-privacymanager#privacymanagergetappprivacyresult)接口查询隐私签署记录时，无法及时获取对应的隐私政策，从而判定为查询失败。
 
 **处理步骤**
 
-请先接入[标准化隐私声明托管服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-policy-0000002316794885)。
+1. 请先接入[标准化隐私声明托管服务](https://developer.huawei.com/consumer/cn/doc/app/agc-help-privacy-policy-0000002316794885)。
+
+2. 若已接入服务但仍报错，请检查设备网络状态，确保在网络良好的环境下，使用hdc工具安装debug包进行调试。
 
 ## 1006620001 系统内部错误
 
@@ -1094,13 +1098,13 @@ System internal error. Possible cause: Read or write param error.
 
 2. 请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题，华为支持人员会及时处理。
 
-### UnKnow error
+### UnKnown error
 
 > phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
-System internal error. Possible cause: UnKnow error.
+System internal error. Possible cause: UnKnown error.
 
 **错误描述**
 

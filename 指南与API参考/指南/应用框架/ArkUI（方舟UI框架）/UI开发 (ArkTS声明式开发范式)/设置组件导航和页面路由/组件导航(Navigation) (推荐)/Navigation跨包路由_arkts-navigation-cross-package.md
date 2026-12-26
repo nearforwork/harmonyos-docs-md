@@ -345,7 +345,7 @@ export struct pageOneTmp {
 
    **图1** HSP、HAR编译产物示意图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/PgUJsOcHQ3Kkvle0BZogxQ/zh-cn_image_0000002812584472.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0F8C258B8409FA5C4F0788E1567ECFDC1907E3367FE7D566EE56B0F80106E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/W6gH3D8tSaO0UfPuPPIIiw/zh-cn_image_0000002843777215.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D222B37C5C68AD72A169850E9857A3B623A1AF60F129949D661448F63669782)
 
    在HAP的oh-package.json5配置文件中配置对HAR与HSP的依赖。
 
@@ -368,5 +368,5 @@ export struct pageOneTmp {
 
    **图2** Navigation跨包跳转示例
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/x5CdC4vhS8KzRC6tpQuJng/zh-cn_image_0000002812744474.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91F1DC7DA4C187F1E6D7FE009384F708130B9E2B877557BB987F478BB5E8FA5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/b76QvKWSRNCBbxJpnd5L0Q/zh-cn_image_0000002815737426.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64B70D9E7933E38A4F0B6CD6E6C7820EC93720FF11BE6473E4AFA51A0C35F7B)
 

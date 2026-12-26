@@ -8,9 +8,9 @@
 
 |**语音来电**|**视频来电**|**视频来电（不支持语音接听**）|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/SU2i59TKQAK6LZxwegBM1w/zh-cn_image_0000002812585944.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=88D3CB979741ABD99FC44EAF865DC47221205F5538ED4260F8B12E559F4F33FD)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/7fhe-WWKQzGFdOvIeNL85A/zh-cn_image_0000002812745948.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=639CD1A1E581E8CDE9D6F7274C4E354174EDD4C0C9F56A842D2B42ADAF796133)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/78ch9TjIRS6lqdXvYDNSRg/zh-cn_image_0000002840745793.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=20734DBD27A0F34DED6CDF7AAFD6A0D6406D763829E0641B9E2A26C5208E55D9)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/DDQ4WSKbTr-UzZQnweS0_w/zh-cn_image_0000002843778689.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8B566A29BE4BAA8223AB75F56928A6D6DCEC47D349F6D99CB83C4C5097D017)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Imo-JluFTAW28kHAyn1lEA/zh-cn_image_0000002815738898.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5233D59D65D1D73059765C2243ABB580BEE10A465B07D66C2EFFD1031ABAC264)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/paqqdhycQTabhpe8LGfFwA/zh-cn_image_0000002815578928.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBCD70D8ED016863E95E337FAABB9F1743463ED4C6FF6B3F71C6FA690B4B4A8)|
 |**通话中**|**锁屏语音来电**|**锁屏视频来电**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QThElz4ZQNa-4Eyef27GrA/zh-cn_image_0000002840625803.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E02B1B6AFF6401252191DEACA02830B68B96785C6F1DD65BBBA360675DBFBC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/xEkIEpuzQCucetaLhxYoFg/zh-cn_image_0000002812585946.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=293E40B2AE24D2ECE04296AD52E56794C8A76A9419A1BF98F4F3C8BE7B0D3878)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CUfPsMBkSuGJCfSclLGpww/zh-cn_image_0000002812745950.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAF71C93D6D08C5D1B1118D34FF77A42312CE5DB4B45BA1EA05AF13C602CF603)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/YXaXtFUtRAGTXB7nzG515Q/zh-cn_image_0000002843858671.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F74A3FC3E7C0B083D4A414FA396BB246AE3895DB75BD5ED5AC24BD2A98C558)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TqumBwqZSuiW5DUQzOmoDg/zh-cn_image_0000002843778691.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B9F22BD8CAC9DF3A54255A147E67D74FDC43D0FD3098C43EEEF64D463B10A4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/n_33iu9iSY-7eQUvezOqGw/zh-cn_image_0000002815738900.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=04573EE0BF64E4B5C8BB6B28DD639AD14A66332B8359CA0B4A22BCD31FA891F2)|
 
 ## 约束与限制
 
@@ -20,11 +20,11 @@
 
 ### 来电场景：接听流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/dXuIQbjFRDa8uwLW2tbu4A/zh-cn_image_0000002840745795.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D60C72CCFC7BA5821CC43831035E3C5818DAB935E264080797399D938C4E88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ySx8XhqqQFipGCz-DRfxNg/zh-cn_image_0000002815578930.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AD2E89946B6F99F9E2469E489C9D30E1D8296F8863FA7BB4242317BDE417F6)
 
 ### 来电场景：拒接流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Kq5Efh7YTKq_l5-b-UKyJg/zh-cn_image_0000002840625805.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E0EB939883B093099F9994223E20E38EB3BEDC659ACD408B5A4C28A92E90735)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/VK3gke9sQLmDf0meArdtPw/zh-cn_image_0000002843858673.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=763AD7942C7937EF92228C5BE6DE23FEF440540D53F68AA2F850B173FF36EC88)
 
 ## 接口说明
 
@@ -85,6 +85,8 @@
      } else {
        hilog.error(0x0000, 'CallDemo', 'Failed to report the incoming call: %{public}d', errorReason);
      }
+   }).catch((error: BusinessError) => {
+      hilog.error(0x0000, 'CallDemo', 'reportIncomingCall video error code: ' + error.code);
    });
    ```
 
@@ -133,7 +135,7 @@
 
      |**正在接通**|**接通后**|
      |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-     |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/iMSZWhMATh-S0rTKWRZuvQ/zh-cn_image_0000002812585948.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F758E6546BC80228CFA97537559A52DD873C20BC35CC121CEFED2DE3749488)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/AksxDGoOQc6uV0t8Nr1n0g/zh-cn_image_0000002840625803.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=964DE7B47C4589F2D4B97B465139F5D6E9C5DBCC463240CD009FBAD44912A2E1)|
+     |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/gJ4amKHwRZ6cyCS2aC5Vrg/zh-cn_image_0000002843778693.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=8736077505C1B6EF8C794FB45DB465141A22248D17E709FFF57233B39038C9CF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/G9tIHg0vTKCb50g3XWLgqQ/zh-cn_image_0000002843858671.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C2D978A86F1BE0D84306E37CDCF80F47665CE5B651692EE627960ECDD765C58)|
 
      > 说明
      >
@@ -202,7 +204,7 @@
 
    |**静音**|**解除静音**|
    |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/sViPSerxRomuD_tb6fgxCA/zh-cn_image_0000002812745952.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A40F569A94310BEE3EC68B6FBA07CCB9CE73A6A75AB208F9B92E615A5242718)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/9Dapt4jSQHma0ep1Ycud7A/zh-cn_image_0000002840625803.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=9888077A57400313627E79559758DCF0820B3BF84F9A9B2B5A8C2208828F7E30)|
+   |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/jh4EiD_ORf-lG9UrIa2FEw/zh-cn_image_0000002815738902.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=13EA582DA89D01799633331C5C380261160922C3417F2A10D76FEDAB91447ECF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/f3FwPovdSJi4PrkR-nMmuw/zh-cn_image_0000002843858671.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=48CAE9F468CA18296DF7E0E82FDE0F5A8C90E99218C1B53F24A93AB19C44AC17)|
 
 6. 用户在横幅点击挂断，Call Service Kit会给应用回调[VOIP_CALL_EVENT_HANGUP](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/call-voipcall#voipcalluievent)事件。
 

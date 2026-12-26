@@ -185,7 +185,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/aiWfVN5OS1WAi1IumvZw7w/zh-cn_image_0000002840627331.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95A8E240CA14A9723AA9E8B124BEE55657BE2FABA6535EE9780A78DE0216945)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/YK3AelnFQVmOu18x4I76VQ/zh-cn_image_0000002815740414.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6BB04948FAAD06D0A96B04680CF6B3905B37E1F2CBEECEB0A86D7D8C39DB2BB)
 
 ## getBoundingClientRect
 

@@ -80,7 +80,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/DsM2bllNS72HWRcu0H6szw/zh-cn_image_0000002840744223.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B119A1BCF272E6DDF284AB8551703A55C42B163F1D37459CDD6B4859F8E50B2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/UVEQ-rHWTjO05sLfUrXWxQ/zh-cn_image_0000002843777119.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0296F6AE272D9E8418B821F8A50F8335BF786E35CD78E85648882D5B356768A0)
 
 ## 使用场景
 
@@ -138,7 +138,7 @@ struct GetTargetNoChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/HdLKZtdbQ9KSvt-MNv53tw/zh-cn_image_0000002840624229.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=720CA92FA8F56F2CDCBE36F94B2A1B61ABFC581381696F0EE699B8BB7A2BDDA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/A6d9kyTzQlG-heBn-kBTxg/zh-cn_image_0000002815737330.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=328F0BA225EBC3E67E11D8373E7E0FD13F204B77961AA8A8C6AB89A847F237D6)
 
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
 
@@ -199,7 +199,7 @@ struct GetTargetAgent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/SrGC1hMrRgugGFlHLlCmwA/zh-cn_image_0000002812584378.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=52B38FD46147DBDB6E245FA29DE40A4EE25D549F2173DBA449AA2230C0D659E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/7GTgavquQziQb8R4LUxVdQ/zh-cn_image_0000002815577360.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C45C716BD7C187FF1F6126AD7011F450CCA1B4CAC7A98712B9E3F48C1A3C9EE)
 
 ### 获取状态管理V2代理前的原始对象
 
@@ -238,7 +238,7 @@ struct GetAgentObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/SaCIQSmuRWONzha0U3pnbQ/zh-cn_image_0000002812744380.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68D3246AF225CB8DB6C4B5C9829810A7E6E06AEF38EBAA77EF1682E1A9F5C82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/r0Uf43apTX-gNZ-GPkw3fw/zh-cn_image_0000002843857103.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0BEA81B6ED84F5AE6462098AA872570ACF9B2D7E191ED6A34FEDF0E58AA4EA)
 
 使用UIUtils.getTarget接口可以获取代理前的原始对象。
 
@@ -290,7 +290,7 @@ struct GetBeforeAgent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/eFDUHdCCRimRPTe6YGbcCg/zh-cn_image_0000002840744225.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B9E7DBD9C1A46A2A4BE4B0C5D1E066D55EBA8A80382A1D552D11606943CE60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/olMjXgT0SQ-o4DJPLtAlBA/zh-cn_image_0000002843777121.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE2FD4AD49EF3DE160D69A5B098E283516068035695B40E38F65F9AFFEB4D5E)
 
 状态管理V2装饰器会为装饰的变量生成getter和setter方法，同时为原有变量名添加"__ob_"的前缀。出于性能考虑，getTarget接口不会对V2装饰器生成的前缀进行处理，因此向getTarget接口传入@ObservedV2装饰的类对象实例时，返回的对象依旧为对象本身，且被@Trace装饰的属性名仍有"__ob_"前缀。
 

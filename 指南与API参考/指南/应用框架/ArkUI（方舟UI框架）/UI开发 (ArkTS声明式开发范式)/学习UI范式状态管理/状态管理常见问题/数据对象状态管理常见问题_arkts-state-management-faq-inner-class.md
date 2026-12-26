@@ -304,7 +304,7 @@ struct Index {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/rOqYVPDQRxS0A54lmJur9g/zh-cn_image_0000002812744416.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E335B32BF9810FA4C32363CF476682C548B327F7C0050A30F35CE2E8569DB420)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/e9B5OuRnTl--lfo0SFE-Sw/zh-cn_image_0000002843857139.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3374D44B3E934E60EE5E689A77FE1FBC06AAE74A162E208F31D1D79F9B81CF2D)
 
 页面内通过ForEach显示了20条信息，当点击某一条信息中age的Text组件时，可以通过日志发现其他的19条信息中age的Text组件也进行了刷新(这体现在日志上，所有的age的Text组件都打出了日志)，但实际上其他19条信息的age的数值并没有改变，也就是说其他19个Text组件并不需要刷新。
 
@@ -425,7 +425,7 @@ struct Page {
 
 上述代码的运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/u-Twn6ADQKWHApW8gRyrPQ/zh-cn_image_0000002840744261.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D482447E122A099FB04FBB7EF76A05100F39210F2F420D4186F45900E662195)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/RZRr3tVJT_W35DxihEALyw/zh-cn_image_0000002843777157.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=08167B08E50B5C79C660E5C46E54741F30658FC0EE71BF27A4FA7B518DF726F8)
 
 修改后的代码使用对象数组代替了原有的多个属性数组，能够避免数组的"冗余刷新"的情况。这是因为对于数组来说，对象内的变化是无法感知的，数组只能观测数组项层级的变化，例如新增数据项，修改数据项（普通数组是直接修改数据项的值，在对象数组的场景下是整个对象被重新赋值，改变某个数据项对象中的属性不会被观测到）、删除数据项等。这意味着当改变对象内的某个属性时，对于数组来说，对象是没有变化的，也就不会去刷新。在当前状态管理的观测能力中，除了数组嵌套对象的场景外，对象嵌套对象的场景也是无法观测到变化的，这一部分内容将在[使用多属性类对象导致冗余刷新](#使用多属性类对象导致冗余刷新)中讲到。同时修改代码时使用了自定义组件与ForEach的结合，这一部分内容将在[ForEach和对象数组结合使用导致UI不刷新](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-faq-inner-component#foreach和对象数组结合使用导致ui不刷新)讲到。
 
@@ -612,11 +612,11 @@ struct Page {
 
 上述代码的运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/rUFWNKstT_agudQlurX7lQ/zh-cn_image_0000002840624267.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=28DD5B85DA27F5F61662066D535B711EE680D9677278D9224287F5900A3ABBB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/6caXK8KsTIa6DagcO2Aomw/zh-cn_image_0000002815737368.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CAFB92FFE36B95DCA4973177D487AD14C630224586CA014A505262367BEDBC0)
 
 优化前点击move按钮的脏节点更新[耗时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#trace调试能力)如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/WGaZghOBTDCWcfP4dySs4w/zh-cn_image_0000002812584416.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB182978C8F4CBCE37E73DB9B0737676A3B41D01C33F45FE2B8914743DA8EA6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/pm_U60FmReiBjC3ap99L4A/zh-cn_image_0000002815577398.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=94028F70162B54E61EE21692BE2D04366BBD3A96C8E7DF274879F5810CF92B55)
 
 在上面的示例中，UiStyle定义了多个属性，并且这些属性分别被多个组件关联。当点击任意一个按钮更改其中的某些属性时，会导致所有这些关联uiStyle的组件进行刷新，虽然它们其实并不需要进行刷新（因为组件的属性都没有改变）。通过定义的一系列isRender函数，可以观察到这些组件的刷新。当点击"move"按钮进行平移动画时，由于translateY的值的多次改变，会导致每一次都存在"冗余刷新"的问题，这对应用的性能有着很大的负面影响。
 
@@ -862,11 +862,11 @@ struct Page {
 }
 ```
 
-上述代码的运行效果如下。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/isMrW_eKRVmtQ-4-VGM9qQ/zh-cn_image_0000002812744418.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5E80C2DD5369E3A7C8555D52A37D2E5417C132BEC9FAAEC6E92F364C000D88)
+上述代码的运行效果如下。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/D8eqtu0TRTWUb64NP472oA/zh-cn_image_0000002843857141.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E178304C4CC48ED90C77D8B69E31DB773B44C7D2C99066B5F3B986FFEFA829B3)
 
 优化后点击move按钮的脏节点更新耗时如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cH0LkNS3TDuPuofz5dzDbQ/zh-cn_image_0000002840744263.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B7659AD3617B4B656E0BA4471C2E252065C20D536C773690CEB5AEA3529E9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Xvc0ICdiQ0CpYyR9Erk5gg/zh-cn_image_0000002843777159.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F848E221EC04B7D138C7A5030990923D52A3A859386E02936F359974719D3202)
 
 修改后的代码将原来的大类中的十五个属性拆成了八个小类，并且在绑定的组件上也做了相应的适配。属性拆分遵循以下几点原则：
 
@@ -1206,7 +1206,7 @@ struct Page {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/1MnEeshvTPiM7sgQ3ZDTUA/zh-cn_image_0000002840624269.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E8962046B3975DABC84DB9B4C37814F864F764E5B2E73637BB306438BF8EA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/zQLhWSs6SAWDyfn9jWpoyg/zh-cn_image_0000002815737370.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04D449EADCC72159C0D07C4E9613E91173A8FC9A3AE15B2706CFEC17AE7B6A2)
 
 上述代码维护了一个ChildList类型的数据源，点击"X"按钮删除一些数据后再点击Recover进行恢复ChildList，发现再次点击"X"按钮进行删除时，UI并没有刷新，同时也没有打印出"CompList ChildList change"的日志。
 
@@ -1387,7 +1387,7 @@ struct Page {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/1N4H2I5XTtCHOAhKuoCxSg/zh-cn_image_0000002812584418.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6CE5D4CF3583BD62E1E4D6C8CACCDB88C8A1779C15680EE097C4795DF77C0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/m239Sf0_RSOMf6UVPIvsVQ/zh-cn_image_0000002815577400.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD544FC34281C763C24604B8F124AA3EBD869CE581FA802051B9B40B3A76E26)
 
 核心的修改点是将原本Child[]类型的tempList修改为具有被观测能力的ChildList类。
 

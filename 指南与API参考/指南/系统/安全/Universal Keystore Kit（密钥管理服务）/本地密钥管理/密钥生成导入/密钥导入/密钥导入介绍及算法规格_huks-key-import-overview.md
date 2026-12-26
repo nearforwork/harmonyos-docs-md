@@ -29,7 +29,7 @@
 
 下图为安全导入密钥开发时序图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/o60lTp4HRoSLL3j7r8SZaw/zh-cn_image_0000002840625265.png?HW-CC-KV=V1&HW-CC-Date=20261221T083119Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB5499B8957060D502DAEE0199D7CCEF807E13DF1C891869C7D4BA9272AA4DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/yyauGsTUT2-dxivy6ko9Fw/zh-cn_image_0000002843858135.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=34AA3ADD89412F9298624A44C86D78A85775EC21392B2CAE8E47B7A9663760DA)
 
 根据开发流程，在安全导入密钥过程中，需要依次调用HUKS的能力包括：
 
@@ -81,7 +81,7 @@
 
 下图为数字信封导入密钥开发时序图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/U4QhI_ULRn6Np-NH82t1Hg/zh-cn_image_0000002812585410.png?HW-CC-KV=V1&HW-CC-Date=20261221T083119Z&HW-CC-Expire=31536000000&HW-CC-Sign=298E7DDDC4E66E208E188AE9A93F2CE1F73446DDA4B7E68077B237617B6EC7C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/--pQw16-Rkuc4tQcH1Rqfw/zh-cn_image_0000002843778155.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5633B440844D44CE79D8AD3ACB57B30B64DD385C13492DA4867039AF1964786)
 
 根据业务流程，导入数字信封时需要调用HUKS的能力。
 

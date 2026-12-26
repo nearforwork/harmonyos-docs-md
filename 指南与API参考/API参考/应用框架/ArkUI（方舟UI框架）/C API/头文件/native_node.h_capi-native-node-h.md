@@ -3440,7 +3440,7 @@ int32_t OH_ArkUI_NativeModule_ConvertPositionToWindow(ArkUI_NodeHandle currentNo
 
 将点的坐标从指定节点的坐标系转换至当前窗口的坐标系。节点的坐标系考虑节点本身的变换，例如，节点A的变换效果为向左平移100，会使得其坐标系中的点的坐标也向左平移100。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3fe_JWA5TU6D5ODkcobByw/zh-cn_image_0000002812747812.png?HW-CC-KV=V1&HW-CC-Date=20261221T083211Z&HW-CC-Expire=31536000000&HW-CC-Sign=6928FB3ED5EF72580F59F10BB941B5B955003D9E68968EB812B56A94C31DC14C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UwQgJyZ4R_CS78OYymaIZA/zh-cn_image_0000002843860519.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=C95617AEB92054AA92094E7226A4F457B19E93D332191B6A1430323A00E9DD69)
 
 如上图所示，将指定节点坐标系中的坐标(x0, y0)转换成窗口坐标系的坐标，结果为(x1, y1)。
 
@@ -3472,7 +3472,7 @@ int32_t OH_ArkUI_NativeModule_ConvertPositionFromWindow(ArkUI_NodeHandle targetN
 
 将点的坐标从当前窗口的坐标系转换至目标节点的坐标系。节点的坐标系考虑节点本身的变换，例如，节点A的变换效果为向左平移100，会使得其坐标系中的点的坐标也向左平移100。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/S_aajwG-Skq16w6C-8_plQ/zh-cn_image_0000002840747655.png?HW-CC-KV=V1&HW-CC-Date=20261221T083211Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A35985C83ADF3F983A815BAD768D3894E2D69CD2B53937525AA7BE0E282CBD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/zlg3tq22Sr2C3ksOX_b6iA/zh-cn_image_0000002843780539.png?HW-CC-KV=V1&HW-CC-Date=20261225T101746Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77BBCD97C338208AEB11D8BB7842677941F572BDF9F1A47693CF76FB1304439)
 
 如上图所示，将窗口坐标系中的坐标(x1, y1)转换成目标节点坐标系的坐标，结果为(x0, y0)。
 

@@ -2,17 +2,17 @@
 
 ## 使用场景
 
-终端设备从HarmonyOS 3.1 Release API 9及之前版本（简称HarmonyOS）升级到HarmonyOS NEXT Developer Preview1及之后版本（简称HarmonyOS NEXT）时，原HarmonyOS中运行的APK应用，升级后需要切换为HarmonyOS NEXT中的HarmonyOS应用。APK应用的部分数据需要转换并迁移到指定位置后，才能被HarmonyOS应用访问。HarmonyOS NEXT提供了"数据迁移框架"和"备份恢复框架"，为开发者提供应用数据的迁移和转换能力。开发者完成适配，APK应用切换为HarmonyOS应用后，可继承原APK应用中适配HarmonyOS应用的数据。
+终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本时，原HarmonyOS 4.X中运行的APK应用，升级后需要切换为HarmonyOS 5.0及以上版本中的HarmonyOS应用。APK应用的部分数据需要转换并迁移到指定位置后，才能被HarmonyOS应用访问。HarmonyOS 5.0及以上版本提供了"数据迁移框架"和"备份恢复框架"，为开发者提供应用数据的迁移和转换能力。开发者完成适配，APK应用切换为HarmonyOS应用后，可继承原APK应用中适配HarmonyOS应用的数据。
 
 如下图所示，应用需要的数据，包含云端服务器中的数据，本地应用沙箱中的数据和本地公共媒体库中的数据。为了应用的数据可以继承，开发者需要保证云端数据定义兼容APK应用和HarmonyOS应用，确保系统升级后同一账号下的数据可识别。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TE-eEy0nRp2_WZIp6i_nSg/zh-cn_image_0000002812745206.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EB0E807CF43F07140AEF9FB0996CE0A0265AE6D90A7B9427CA4F6AD4E97850)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/5KTjyujuQCOoXzD5ueRZxQ/zh-cn_image_0000002815738158.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18D4538A63F12C7687F744DE7A281B608F8435F3CD59CE4FE21A68091DA13CE)
 
 ## 数据迁移机制
 
 ### 应用沙箱数据迁移机制
 
-终端设备从HarmonyOS升级到HarmonyOS NEXT后，APK应用沙箱数据被搬迁到中间目录。针对应用沙箱数据，HarmonyOS NEXT提供"数据迁移框架"统一调度应用数据迁移任务。
+终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，APK应用沙箱数据被搬迁到中间目录。针对应用沙箱数据，HarmonyOS 5.0及以上版本提供"数据迁移框架"统一调度应用数据迁移任务。
 
 应用数据迁移任务需要执行的步骤包括：应用安装，数据迁移和数据恢复。
 
@@ -32,11 +32,11 @@
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/kudiUQFxQoqTqw1A0zNeJw/zh-cn_image_0000002840745051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2682FA575BF474A529474D12FACF24EAAE10D1D7A20E8A862369D9FF1E43D219)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Zq1r0mswR3-JYi-yYositg/zh-cn_image_0000002815578188.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=01477B82E8273A979BC988ED6C53EFC78E22AF7B77167F61FF9AAF69E13BC781)
 
 ### 公共媒体库中数据迁移机制
 
-公共媒体库中的数据，在终端设备从HarmonyOS升级到HarmonyOS NEXT后，会整体搬迁直接继承。应用可以使用HarmonyOS NEXT提供的API，访问公共媒体库中的数据。媒体库的使用指导可以参考：[媒体文件管理服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshelper-overview)。
+公共媒体库中的数据，在终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，会整体搬迁直接继承。应用可以使用HarmonyOS 5.0及以上版本提供的API，访问公共媒体库中的数据。媒体库的使用指导可以参考：[媒体文件管理服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/photoaccesshelper-overview)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/PkYoRSerSqSIa6dX0pW6zQ/zh-cn_image_0000002840625059.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5EC63CD123B7E5260E3290DE0E7BD0B56060914E719F6F6AD7D272ADD4D486)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/eRQG3xusRKaSVrk07vV3WQ/zh-cn_image_0000002843857931.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6ACA6352D19F4D3200F46D41DEB0248FAB399723E4BAF7A65F2866C21042F0)
 

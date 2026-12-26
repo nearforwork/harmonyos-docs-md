@@ -4,7 +4,7 @@
 
 该能力常用于图片编辑中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/y2LlN4BFS5WjgjWD2lAsqg/zh-cn_image_0000002812745666.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CEACA3FD93EE95182EE7DF146A664A035381A040A26F97295CB1A9BF64799F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/iI_AP-AjS7Cc4EVMfUHCwg/zh-cn_image_0000002815738616.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=0785BDE7FED9B4CD73247E48CCD4D35A9F307E0EAAABDEFB31BAB81CD245B001)
 
 ## 规格说明
 

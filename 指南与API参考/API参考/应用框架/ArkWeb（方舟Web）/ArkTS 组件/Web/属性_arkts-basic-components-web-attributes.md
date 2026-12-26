@@ -549,8 +549,7 @@ struct WebComponent {
 <body>
 <h1>视频播放</h1>
 <video id="testVideo" controls autoplay>
-    // 需要在video标签中配置autoplay属性，允许视频自动播放
-    // 在resources的rawfile目录放置任意一个mp4媒体文件，并将其命名为example.mp4
+    <!-- 需要在video标签中配置autoplay属性，允许视频自动播放；在resources的rawfile目录放置任意一个mp4媒体文件，并将其命名为example.mp4 -->
     <source src="example.mp4" type="video/mp4">
 </video>
 </body>
@@ -4860,15 +4859,16 @@ enableFullscreenVideoOverlay(enabled: boolean)
 > 说明
 >
 > * 当前只支持H264、H265解码格式的视频。
+>
 > * 只有视频元素发出的全屏请求才会响应。
+>
+> * 该接口在PC/2in1设备中无效果，在其他设备中可正常调用。
 
 **起始版本：** 26.0.0
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **模型约束：** 此接口仅可在Stage模型下使用。
-
-**设备行为差异：** 该接口在PC/2in1设备中无效果，在其他设备中可正常调用。
 
 **参数：**
 

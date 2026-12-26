@@ -30,7 +30,7 @@
 
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/B0s1R-6CRKmxtKYZBz6riw/zh-cn_image_0000002840746185.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9D36C6167C7E889F28ECF509A0A3270E1A9772EDB0A177B2151FF7626F4650C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Gp9ZQulqQ4uVKGxK0SJ6Eg/zh-cn_image_0000002843779083.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB714BB8F491ABE168DA8F3B1D5C15322F6831841A43866A93FC8511CC942451)
 
 ### Sharing mode area；分享方式区
 

@@ -295,13 +295,13 @@ TensorFlow开发者执行python3 tools_dopt/dopt_tf_py3/dopt_so.py -c scen.yaml�
 
 * loss-模型精度损失loss曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/nm-wWdPcROyB0xcaZSglOQ/zh-cn_image_0000002840626245.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=A94B2BE738165AA92E16FD9E352691291CF78197674BC9C071B1779E4AFB2D18)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/SV9Scz9gS3mETSJbxjxAsQ/zh-cn_image_0000002815739342.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3703551F588A58B97724840ADE2036A35127F120F89F2BFC695E1ACD001C47C0)
 * lr-学习率变化曲线
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/yXS2wb0USFmG_mceDYIo1g/zh-cn_image_0000002812586390.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=7045D7D10833FC6D5C12E96C3DF8CBC9E9EB671F5A17C2C22CDDCE33980FA7C0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/J-QEQkjyRcGE7yhlUcjbeQ/zh-cn_image_0000002815579372.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F94C7D4B53A7FA2D244289ECB5A8BB7339F9EF579620A71217B2A9419D0724E)
 * pareto-帕累托前沿图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/TUZveZIpRtiK7rXHT7yFOw/zh-cn_image_0000002812746396.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F422F5FA5DDB5C8AE55925C7CA21182E69335CD842BCE30918D67BF3E9150ED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/34NjFpf5QDiZevL3wh-4sA/zh-cn_image_0000002843859115.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=40C4C88882CAE2FECCC1E89342782DA409CA52F6B823C284A94FA33146D329A6)
 
 帕累托图横坐标为模型大小或计算量即约束项，纵坐标为结构搜索后的精度。图中的精度为搜索过程的评估结果，如果要获得更好的精度，建议对搜索结构进行充分训练。
 
@@ -311,7 +311,7 @@ TensorFlow开发者执行python3 tools_dopt/dopt_tf_py3/dopt_so.py -c scen.yaml�
 
 搜索结束后，工具会自动将pareto图中模型结构保存在results目录，生成多个model_arch_result_$NUM.py文件。其中$NUM文件编号与pareto图上的编号一致，头部有model_param_size和accuracy，开发者可根据TensorBoard中的pareto图或者这两个参数选择合适的网络结构，例如TensorFlow版本的搜索结果（PyTorch版本的搜索结果只是实现框架不同，不再赘述）如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/xHdpUx-IQ_-gRegvE3KEbQ/zh-cn_image_0000002840746237.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=955C76FE5A3D3B26DA4875F9AAFE8DFEE713F13F42BBD24A615249F1E0FE9DE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/81pJP4dJR5WCAr10OTp5Xw/zh-cn_image_0000002843779135.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=63AA241C4049694CC1886353DA0A77D32AA7963292ED4CEAEDDDDEC5B7980997)
 
 开发者选定合适的模型结构文件，可以拷贝到results的上一级目录，并执行模型结构文件。
 
@@ -321,5 +321,5 @@ python3 model_arch_result_$NUM.py
 
 执行结束后，当前目录下会生成模型的pb文件和TensorBoard日志文件，开发者可通过TensorBoard查看模型的图结构。如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/5UD3ElwITguzUU6BvKuYEg/zh-cn_image_0000002840626247.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C62173052023A6DC8AD9B5F80BF7ED00A2BD0C80B59F40EB070D8EC966D16B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/uStvD66yRMWtDa4lnQB5bA/zh-cn_image_0000002815739344.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C6B82697C425FFA586571C9EBB9DBBBC9011650CE886027C067A5CCD044A9D)
 

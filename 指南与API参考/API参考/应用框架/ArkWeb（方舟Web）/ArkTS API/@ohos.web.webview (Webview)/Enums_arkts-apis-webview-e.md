@@ -315,8 +315,8 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 **系统能力：** SystemCapability.Web.Webview.Core
 
 |名称|值|说明|
-|:-----------------------|:-|:-----------|
-|ENTER_BACK_FORWARD_CACHE|0|页面进入BFCache。|
+|:-----------------------|:-|:---------------------------------------|
+|ENTER_BACK_FORWARD_CACHE|0|页面进入BFCache（Back/Forward Cache，前进/后退缓存）。|
 |ENTER_BACKGROUND|1|页面进入后台。|
 |AUTO_CLEANUP|2|系统自动清理。|
 

@@ -6,11 +6,11 @@
 
 证书管理服务不仅限于存储证书凭据，还可以存储CA证书，用于对其他实体（设备、服务器、个人）的证书凭据进行校验。例如您的应用使用预置的CA证书对应用服务器的HTTPS证书链进行可信校验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/MX1evjTDSDqcdENVSpvfng/zh-cn_image_0000002812745368.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEB586BEC085F217D5F2F57E46116108C411C78CD5F042F1B30CA122A6AB1AAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/MuHuT7huQDesJralt3XMUA/zh-cn_image_0000002815738320.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=961D81A8EEE9E40726E338776C06034150D3DDAE7313183D2C969E123162FB1F)
 
 ## 功能架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/AA3XDyv_QAmJy5B1K4DoVg/zh-cn_image_0000002840745213.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB9BB4B01CE99535E62E61B5DB90C976105A9BFA43A9634D01EF56A9686E255A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/EM_tpcTfQXmoKozR3ZQHUw/zh-cn_image_0000002815578350.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=334E843750F1E980C101D202970AEBAEE7BF0B2458939736B5BC490B111E9071)
 
 证书管理服务提供了如下类型证书的管理功能：
 

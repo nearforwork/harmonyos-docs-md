@@ -52,7 +52,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   视频编解码的逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6jaA27QbQJGRgwoaVPeDPA/zh-cn_image_0000002812745584.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD14F4E8A56469387E8B006DDA22ACAB5EB90E670D42F9887577BC42D3E0107F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/QKf_98ZASZajzQzFzYiFLw/zh-cn_image_0000002815738534.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=840B81C34CBCD14E595CCF2FF08EC90C585A41DFAA798CC042AB910B3C63FC8F)
 
   具体开发指导请参考[视频解码Surface模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-decoding#surface模式)、[视频编码Surface模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/video-encoding#surface模式)。
 * 音频编解码
@@ -63,7 +63,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   音频编解码逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/og-xdWlbR-ebc3SL2llzew/zh-cn_image_0000002840745427.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEBC09F17B7E9E5D361A53B7EDD2638CA8C77EB8E0FEDD4E5DC0343C8E0A769E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/bDNJaLrcQcqRj94Q-oI8fw/zh-cn_image_0000002815578564.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B9C2B4ED8633FAD22ADEEC5C5C5C50DDDC6EA830C12DDBF1E1A12476EEEAF32)
 
   具体开发指导请参考[音频解码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-decoding)、[音频编码](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-encoding)。
 * 文件封装与解封装
@@ -74,7 +74,7 @@ AVCodec Kit（Audio & Video Codec Kit，音视频编解码，封装，解封装�
 
   文件封装、解封装逻辑如图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ELxRCrqFQ8W75zv48RwTdA/zh-cn_image_0000002840625439.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=838454DB28A734086AF4157DBF8DD221D55A857FF419272B61B79E649BB9EF15)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/NCEr0DuBTYy8MTHcegnBfA/zh-cn_image_0000002843858307.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B14683E26B4F8BE0B827A2AEB1600E6936CC82A430EBA6ACCD50C53AA412953)
 
   具体开发指导请参考[媒体数据封装](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-muxer)和[媒体数据解封装](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-demuxer)。
 

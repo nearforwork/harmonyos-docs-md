@@ -293,7 +293,7 @@ struct ColumnExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/QC-SvxsPQHSvNj48_5Z8Xg/zh-cn_image_0000002812586830.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EACEF7F0E54AB894310F7C34C3B277B6E625909B797DAC5B6EEC80D30234308)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/wxfGcS66QhGvlRog-DkdLg/zh-cn_image_0000002815579808.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBF03C79792B1F9F5A6DA7B6731B6AC9D27A8F2F8842F9CEB5C99C32F6EA0810)
 
 ### 示例2（设置反转属性）
 
@@ -325,5 +325,5 @@ struct ColumnReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/y6G_wwj_RVqBgfpW0LjxlQ/zh-cn_image_0000002812746836.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=5387905EB57CCED50716C509CD8EE8AACB71B624E7A92F84AA2A3D28381AA3E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/6QwV3EStSmSrwTnXDqjlmA/zh-cn_image_0000002843859551.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CEC74FFDD84CDA16AA6BCCA8E107559D1BC2A85C21DC2F7364C1065292323F)
 

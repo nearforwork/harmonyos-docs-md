@@ -6,7 +6,7 @@
 
 2. 选择"分发分析 > 资源包后台下载分析"，在页面右侧切换"资源包版本"和"日期"为展示依据查看资源包下载数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/RYv1IjfJQWCMqvZoN_m94g/zh-cn_image_0000002812745838.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=402215337A686EC189AC265E44B9C7992E993B5F3CF1387574E855604237AA4D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/fLjU1LKoSbWfDlkHqZ0big/zh-cn_image_0000002815738788.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D26F7A8433DB61DB2676A175EC15CD56268EBC270F8DB10AE58FD87C4ED9E1)
 
    |参数|单位|说明|
    |:---------|:-|:----------------------------------------------------------------------------------------------------|

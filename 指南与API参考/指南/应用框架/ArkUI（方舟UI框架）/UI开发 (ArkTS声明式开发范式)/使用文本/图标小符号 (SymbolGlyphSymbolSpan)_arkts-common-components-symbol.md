@@ -15,7 +15,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   .fontColor([Color.Black, Color.Green, Color.White])
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Ka6EpkjBS2-a5fvDOYsm0w/zh-cn_image_0000002812744672.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0D6E5042C9872B219E3DBA14B2B866D521C11BC65CD040221FAA51CA361E33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ikrvHq05QwC2odrLOduy1w/zh-cn_image_0000002815737624.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B9128EAF4A6AE267F9F6A5406F1AFC2FBABF04D96DB99462AF5A312D25F098)
 
 ## 添加到文本中
 
@@ -33,7 +33,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/kTOzS-rpS3-0w46ZiSGdNA/zh-cn_image_0000002840744517.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=67FFAB3492C08F7E0369D6D3A29AF7693C38A389E3C56A0FC5E314FFB30DD8BC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/vQnOz7GyStOBaMiswbRdmw/zh-cn_image_0000002815577654.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=471BBF0D1A40E218BA2A17E9CD7CC507B86434380F62ED3E6F7EB4B3BF57A08F)
 * 通过[fontSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan#fontsize)属性设置SymbolSpan的大小。
 
   ```TypeScript
@@ -70,7 +70,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/oAtmCYRoT4m_0-W0ejJMOg/zh-cn_image_0000002840624523.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=12F099BEDB6222A68454DBE60FF53C37F4542CF7323F34AD2D3012F22579A72C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/WneQRjiPRfycpABpx4Q-fg/zh-cn_image_0000002843857397.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB43509CBF64934131439E6A645C28A6715A2FC7EF9C0F5639634AC12EAF136)
 * 通过[fontWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan#fontweight)属性设置SymbolSpan组件的粗细。
 
   ```TypeScript
@@ -104,7 +104,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/RPi5T6tEQkaKYpqWSkDVgw/zh-cn_image_0000002812584672.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E11D220DBB8AEA81805B4A173427B7DA08B0733741F29674357C47B97D0B94A4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/jzt2TZ4OTG-xZmvRNWmrEw/zh-cn_image_0000002843777415.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C34F4D7FB632D490A47325A74623DBEF5CFF5621EBDA08F4287864D37AA777)
 * 通过[fontColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan#fontcolor)属性设置SymbolSpan的颜色。
 
   ```TypeScript
@@ -138,7 +138,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/cBTI_mLmRjKJaGMkphQh8Q/zh-cn_image_0000002812744674.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA2F478089DC1F9E10FE895B7420D5F4045400FB262346F9C87DE1AE1CA6948)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/bAMuOobNQki_Dx3jxvT2eA/zh-cn_image_0000002815737626.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0CF3641CCC0573946D84F8548411542AAF91D887B36E80ECEB44E736579B94)
 * 通过[renderingStrategy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan#renderingstrategy)属性设置SymbolSpan的渲染策略。
 
   ```TypeScript
@@ -178,7 +178,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/CUeEp8DPRFOjpwNts3R4Jw/zh-cn_image_0000002840744519.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7C40C984FE01343A2834CF50D4F876BBFCFB4719948BE6E4FDD735D14AF560)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/TAVIUliWTCelSEpBuYlnWA/zh-cn_image_0000002815577656.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8458FFC703EE0207711DD5F8E3FE3C13389D7EF3EE6776D2B37E36191624877F)
 * 通过[effectStrategy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolspan#effectstrategy)属性设置SymbolSpan的动效策略。
 
   ```TypeScript
@@ -215,7 +215,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/TUYRqculRTKW-XkG6feG2g/zh-cn_image_0000002840624525.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E42296C1E74C6A995A92863B893227E27DC9FBE2E3476465EA1772375C92396)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/eDu3dh7rSNiE35TFEjkWXg/zh-cn_image_0000002843857399.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=260B3EA0F184ED39056BDE786EC30B3EEA60A13212B76EC5B4C95BACD606D76E)
 * SymbolSpan不支持通用事件。
 
 ## 自定义图标动效
@@ -245,7 +245,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/USc7qqCmRUOy_iehJyG6Zg/zh-cn_image_0000002812584674.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=808884CF94D4AA389A03F53EF6C2CE82E7CBFE3B84BCB3E4BEC32EA5118794C2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/mVVMguxFQkSpvXa_DNBiyw/zh-cn_image_0000002843777417.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BC6A0300C270977EB4C2107D23CC76698E805AC3579885553A7CB1215FE6861)
 * 通过设置symbolEffect属性，可以同时指定SymbolGlyph的动画效果策略及其播放触发条件。
 
   ```TypeScript
@@ -267,7 +267,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uRlPylFOS9eypDiFgkFzGg/zh-cn_image_0000002812744676.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=16413322CBADC8EAC3083341B3AB51939D96747669536DB7E7AADB9EC3FCCBCE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/YLJ5rC7mTMGr6OR5SAhxBA/zh-cn_image_0000002815737628.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=97237A407620EFBB0817CC99A7633D0F9C0DEB4000688C903FDCA4B0A4797CA8)
 * 从API version 20开始，支持通过设置symbolEffect属性为[ReplaceSymbolEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph#replacesymboleffect12)，设置[ReplaceEffectType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph#replaceeffecttype20枚举说明)为ReplaceEffectType.SLASH_OVERLAY，可以指定SymbolGlyph的禁用动画效果及其播放触发条件。
 
   ```TypeScript
@@ -292,7 +292,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/o61lvNS9SiaRgy7BjDHFdA/zh-cn_image_0000002840744521.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A81865A158DEB29C6BF5018B75767717F729291F347945C3971A3CFF567BC25F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/3-uP9bOKTIqk020ErJw0Lw/zh-cn_image_0000002815577658.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EDB836B44673213747A9F9A23D9F2F2FAA4454AD3010B954D0EE97C20E63EE)
 * 从API version 20开始，支持通过设置symbolEffect属性为[ReplaceSymbolEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph#replacesymboleffect12)，设置[ReplaceEffectType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph#replaceeffecttype20枚举说明)为ReplaceEffectType.CROSS_FADE，可以指定SymbolGlyph的快速替换动画效果及其播放触发条件。
 
   ```TypeScript
@@ -315,7 +315,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bLFzCo6NRDifHWZvrxJKSA/zh-cn_image_0000002840624527.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B6CDD1EFDC820A3D7FEE1AA836F97DFA73437C4BC5AA526E10D11BD4291F904)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/uaZo5WKiStGF6wMol-Ix_Q/zh-cn_image_0000002843857401.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=552F0427785552B47964AFF6B0FCB35CC106FAB10746318FA03FE9D194766119)
 
 ## 设置阴影和渐变色
 
@@ -348,7 +348,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/NGJLam9RQiSdeDc7sZ0siA/zh-cn_image_0000002812584676.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=333E68ACA88A488BA112B66AA6B8010FD6248202D890B1AA977BF18DB6F18B65)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/TtdAPUIFRCigl_86foDHAA/zh-cn_image_0000002843777419.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=280E28B9A602E73E905B47BD911738A25E7B6DBD3FEEB72DE2E3C1E6F1635821)
 * 从API version 20开始，支持通过[shaderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph#shaderstyle20)接口为SymbolGlyph组件设置渐变色效果。
 
   ```TypeScript
@@ -373,7 +373,7 @@ SymbolGlyph($r('sys.symbol.ohos_folder_badge_plus'))
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/tqTKJp3tR56sUMzN7IA-lA/zh-cn_image_0000002812744678.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=10805AECDE4B00C8FD6A8C6C2B46E8229CC4642DB47EF971796A5C5FCDA340A7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/AaCJeoIoR6CB5kMfvksLxg/zh-cn_image_0000002815737630.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98C78236F0E6458BE705D2D5253771260373744564FC32023E1F6A5CFFF2624)
 
 ## 添加事件
 
@@ -392,7 +392,7 @@ SymbolGlyph($r('sys.symbol.ohos_wifi'))
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/pmtFEEYsSkKVCfOHv7iBQg/zh-cn_image_0000002840744523.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A9C3E6DA568BFCC72106039CCA9B78150871A1FC9C7F21B5A139C100DE7956)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/P3N9b0qySd-XjhdcuFA1pA/zh-cn_image_0000002815577660.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE7306C1C5D93DA8314F51289480D99A87EAF2F0AEFA77966ADBD8881D3A49F)
 
 ## 场景示例
 
@@ -616,5 +616,5 @@ struct SymbolMusicDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/5DN0E90bSfuFRF9T-wlxlw/zh-cn_image_0000002840624529.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D56F86CB4B4F3710EC5E7F673CF3A1371F306296170824478C66C920E7E3A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/vPWAP1mzTIej0VxK7PrT4g/zh-cn_image_0000002843857403.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CFBFFAB5D00783C7B47AB5D610D0B0176A1BECF482044C7A53533CBB008D5B0)
 

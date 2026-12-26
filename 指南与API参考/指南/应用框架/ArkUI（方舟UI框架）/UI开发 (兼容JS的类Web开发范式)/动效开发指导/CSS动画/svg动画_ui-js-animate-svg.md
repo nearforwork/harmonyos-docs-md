@@ -32,7 +32,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/V586NEEjR_ODMjckx8I5Xw/zh-cn_image_0000002812585064.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFE95416220365C1F484D8B550B43436FE8C4803C300BE3BA1B68F96C99D40B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/9-xYTuDYQmq_LVNO2tdbsQ/zh-cn_image_0000002843777807.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3A844111198E80F8419267F956A71C9C878F56595E322602C906C87323EEB7)
 > 说明
 >
 > 在设置动画变化值时，如果已经设置了values属性，则from和to都失效。
@@ -55,7 +55,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Toc9Hf1cQZeuJV5sr8937g/zh-cn_image_0000002812745066.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9C0B0843F14FE05F510F58E8FC9687A5BC1767CC2B699D0C454A4C65D732149)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/tEnDxtzxS9GxMlxjbH-3NQ/zh-cn_image_0000002815738018.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C18872AFBE1DF9913729E4AFDB1DFDC4555CDCE193EE1170DDF18899780013)
 
 ## animateTransform动画
 
@@ -97,5 +97,5 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/26zkMCUbT0239rzj7viJTw/zh-cn_image_0000002840744911.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C81ABD56D2FAF039B023048D03E495E74E266E25017EDD398D46A3D5FD271B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/LEa6wFXARjarLfI68659ow/zh-cn_image_0000002815578048.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF72CDBE02738A9596E0BBC9CDEB5937735DFE59C567955ED5BC70050A0A7AED)
 

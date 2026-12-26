@@ -28,11 +28,12 @@ target_link_libraries(entry PUBLIC libohavsession.so)
        OH_AVSession_Create(SESSION_TYPE_AUDIO, "testsession", "com.example.application", "MainAbility", &avsession);
        OH_AVSession_Activate(avsession);
 
-   AVSession_Type包含如下四种类型：
+   AVSession_Type包含如下五种类型：
    * SESSION_TYPE_AUDIO
    * SESSION_TYPE_VIDEO
    * SESSION_TYPE_VOICE_CALL
    * SESSION_TYPE_VIDEO_CALL
+   * SESSION_TYPE_PHOTO
 2. 应用内播放对应的媒体资源时，同步设置媒体元数据信息。
 
    要设置元数据，需使用OH_AVMetadataBuilder构造具体的数据，生成一个OH_AVMetadata，最后将生成的OH_AVMetadata设置给OH_AVSession。

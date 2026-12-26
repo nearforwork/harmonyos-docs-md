@@ -84,5 +84,5 @@ struct HoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lq1_C1N7S76EAEgXcuygxg/zh-cn_image_0000002840626625.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B3E8F7E1BE958E79919845984061653C0FCAB50C2692A2E0694F39C6A1BB45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/hAiIzHSQQTeg73mMQbe8Jg/zh-cn_image_0000002815739718.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBF919CD76FAF433723B6C1FBDA8ECA1B63165D046FD1692A1A53AADCB99462C)
 

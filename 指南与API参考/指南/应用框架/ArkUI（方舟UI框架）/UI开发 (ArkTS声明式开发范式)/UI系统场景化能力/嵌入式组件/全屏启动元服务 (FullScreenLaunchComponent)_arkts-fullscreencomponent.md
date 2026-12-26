@@ -2,7 +2,7 @@
 
 FullScreenLaunchComponent允许开发者以全屏方式拉起元服务，使得应用能够提供更友好的用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zucpS3eGTiGddzx2Njs7tw/zh-cn_image_0000002812744974.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B246718382A4D7935BEB035CA0DEBB3B778B1BC8F810F91AFFE78E4D21E052E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_sBG_7r3R-6C_EHUOTp2Lg/zh-cn_image_0000002815737926.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=43083997121FB012006038A035E7BAC52D54923872536568128467693A3179AB)
 
 ## 基本概念
 
@@ -19,7 +19,7 @@ FullScreenLaunchComponent提供的一种全屏启动元服务的能力。需要�
 
 跳出式运行元服务是指，非组件化的方式拉起EmbeddableUIAbility，交互体验接近独立窗口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/zd5JrZd-TGGXnIzxM5maZA/zh-cn_image_0000002840744819.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA9584258165E83BEA7EB63FA616E6867265815EF95472FFDD07A687F6387E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/AOagvyHyScOPMU9jYkY5ew/zh-cn_image_0000002815577956.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F7E888710D6E1C191100C310FD025FED170637273AF33E1FC3AF58F5C953DE9)
 
 ## 能力范围
 

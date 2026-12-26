@@ -36,7 +36,7 @@
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dmj7ermwQJ2FudvYkGylNg/zh-cn_image_0000002812745530.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=1475353DD9DFB3874327A0C94139D2715D65DDA9AF600E0F27754169640B02E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/-Ml9oPvkSZyelY7ccwakMg/zh-cn_image_0000002815738480.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0C8CE4DCD1ACE6DF7D02E47885B7C3D5EBD8AA18B37DEA90B5D7D6EE09608A2)
 
 ### APP_INPUT_BLOCK用户输入响应超时
 
@@ -51,7 +51,7 @@
 
 **图2**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/_RhJuTycTnWlxHZMnUK9vQ/zh-cn_image_0000002840745373.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=C426495EB588F3F52A183F978B01AA6B187E71C9815DB83DA0FF0A61B548D4A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/gwKVn514SDKJywf9aouhsQ/zh-cn_image_0000002815578510.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=D488581E82534E33570CC0DF5C62A6943C59FB02DB9A115324EA6A2189B75105)
 
 ### LIFECYCLE_TIMEOUT生命周期切换超时
 
@@ -86,7 +86,7 @@
 
 **图3**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/q-6JnhTXRtK-kWcTZDJWxA/zh-cn_image_0000002840625385.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F270DFCFF9371D5D31C5B9A8FB7FF0E1B59FDEAEB3EF49B7C5FB63591BA21A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/wtPfs-JSQJK5hfZLUsCLKw/zh-cn_image_0000002843858253.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90FC3C84DAD06F6C371269E6CA3C3DF2D9F4CF251DA45E2B6982B5F60317DB8)
 
 ## 日志获取
 
@@ -274,7 +274,7 @@ dump信息包含以下字段：
 >
 > EventHandler信息中，开发者只需重点关注EventHandler dump begin curTime，trigger time和completeTime time时间即可。
 >
-> EventHandler信息详细指导可参考：[查看eventHandler信息](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-app-freeze-way#section190014865618)
+> EventHandler信息详细指导可参考：[查看eventHandler信息](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-app-freeze-way#查看eventhandler信息)
 
 ### 堆栈信息
 

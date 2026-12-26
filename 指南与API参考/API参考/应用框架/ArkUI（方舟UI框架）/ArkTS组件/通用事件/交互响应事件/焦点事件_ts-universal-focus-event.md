@@ -122,5 +122,5 @@ struct FocusEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/SzHsKEr4RyC8F66v7tYmOg/zh-cn_image_0000002840626545.png?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B529AC53F91AA405CA153B166D22BB7E94A866AC1B8C4B62034B4CA71FBFB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YVNHNdzVSmG6yGiZ9oGevw/zh-cn_image_0000002815739640.png?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3E653FFDB915F988305C4E521C33A3B3BA2E2B2926F617EABEC4B4B956E264)
 

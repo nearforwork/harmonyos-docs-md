@@ -6,7 +6,7 @@
 
 流程示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/mc0vRfmKRV6q9NSK7FoHUQ/zh-cn_image_0000002812744132.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4740AAE9E68BDFEDDEEF5E57433595D571856050F7E1753854F8B40687D652)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/oVJpNgteSIKbl8IDoLmYFg/zh-cn_image_0000002843856855.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0346BC72E278F271E361EE523096494E06E3817440093C2195383F711CB76743)
 
 例如：用户在图库App中选择编辑图片时，图库App可以通过startAbilityByType拉起图片编辑类应用扩展面板。用户可以从已实现PhotoEditorExtensionAbility应用中选择一款，并进行图片编辑。
 
@@ -93,6 +93,8 @@
 
        this.readImageByUri(originalImageUri).then(imagePixMap => {
          this.originalImage = imagePixMap;
+       }).catch((error: BusinessError) => {
+         hilog.error(0x0000, TAG, `readImageByUri failed, error code: ${error.code}, message: ${error.message}`);
        })
      }
 
@@ -149,12 +151,19 @@
                    // data.want.uri存有编辑过图片的uri
                    this.readImageByUri(this.newWant?.uri ?? "").then(imagePixMap => {
                      this.editedImage = imagePixMap;
+                   }).catch((error: BusinessError) => {
+                     hilog.error(0x0000, TAG, `readImageByUri failed, error code: ${error.code}, message: ${error.message}`);
                    })
+                 }).catch((error: BusinessError) => {
+                   hilog.error(0x0000, TAG,
+                     `saveEditedContentWithImage failed, error code: ${error.code}, message: ${error.message}`);
                  })
                } catch (e) {
                  hilog.error(0x0000, TAG, `saveContentEditingWithImage failed:${e}`);
                  return;
                }
+             }).catch((error: BusinessError) => {
+               hilog.error(0x0000, TAG, `rotate failed, error code: ${error.code}, message: ${error.message}`);
              })
            }).margin({ top: 10 })
 
@@ -264,7 +273,7 @@
      let abilityStartCallback: common.AbilityStartCallback = {
        onError: (code, name, message) => {
          const tip: string = `code:` + code + ` name:` + name + ` message:` + message;
-         hilog.error(0x0000, TAG, "startAbilityByType:", tip);
+         hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${tip}`);
        },
        onResult: (result) => {
          // 获取到回调结果中编辑后的图片uri并做对应的处理
@@ -272,6 +281,8 @@
          hilog.info(0x0000, TAG, "PhotoEditorCaller result: " + JSON.stringify(result));
          this.readImage(uri).then(imagePixMap => {
            this.editedImage = imagePixMap;
+         }).catch((error: BusinessError) => {
+           hilog.error(0x0000, TAG, `readImage failed, error code: ${error.code}, message: ${error.message}`);
          });
        }
      }
@@ -291,7 +302,7 @@
         hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${JSON.stringify(err)}`);
       } else {
         tip = `Start success`;
-        hilog.info(0x0000, TAG, "startAbilityByType: ", `success`);
+        hilog.info(0x0000, TAG, `startAbilityByType: ${tip}`);
       }
     });
    ```
@@ -403,6 +414,8 @@ struct Index {
                 fileIo.close(file);
               }
             }
+          }).catch((error: BusinessError) => {
+            hilog.error(0x0000, TAG, `photoPickerGetUri failed, error code: ${error.code}, message: ${error.message}`);
           })
 
         }).width('200').margin({ top: 20 })
@@ -412,7 +425,7 @@ struct Index {
           let abilityStartCallback: common.AbilityStartCallback = {
             onError: (code, name, message) => {
               const tip: string = `code:` + code + ` name:` + name + ` message:` + message;
-              hilog.error(0x0000, TAG, "startAbilityByType:", tip);
+              hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${tip}`);
             },
             onResult: (result) => {
               // 获取到回调结果中编辑后的图片uri并做对应的处理
@@ -420,6 +433,8 @@ struct Index {
               hilog.info(0x0000, TAG, "PhotoEditorCaller result: " + JSON.stringify(result));
               this.readImage(uri).then(imagePixMap => {
                 this.editedImage = imagePixMap;
+              }).catch((error: BusinessError) => {
+                hilog.error(0x0000, TAG, `readImage failed, error code: ${error.code}, message: ${error.message}`);
               });
             }
           }
@@ -435,7 +450,7 @@ struct Index {
               hilog.error(0x0000, TAG, `startAbilityByType: fail, err: ${JSON.stringify(err)}`);
             } else {
               tip = `Start success`;
-              hilog.info(0x0000, TAG, "startAbilityByType: ", `success`);
+              hilog.info(0x0000, TAG, `startAbilityByType: ${tip}`);
             }
           });
 

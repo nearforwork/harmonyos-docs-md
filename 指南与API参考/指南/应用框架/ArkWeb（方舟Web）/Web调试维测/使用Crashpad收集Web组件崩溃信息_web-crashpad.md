@@ -4,7 +4,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
 
 使用步骤如下：
 
-1. 在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下
+1. 在应用使用Web组件导致的进程崩溃出现后，Crashpad收到信号，对应Hilog日志（节选部分）如下：
 
    ```c
    pid-30069             I     [crashpad_ohos.cc:254] crashpad SandboxedHandler::HandleCrash, received signo = 6
@@ -19,7 +19,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
    /data/storage/el2/log/crashpad
    ```
 
-2. 参考[Native访问应用沙箱](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/file-native-side)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下
+2. 参考[Native访问应用沙箱](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/file-native-side)实现访问应用沙箱dmp文件；也可将存放dmp文件的沙箱路径的文件复制到可以查看的路径。示例如下：
 
    ```TypeScript
    import { fileIo } from '@kit.CoreFileKit'
@@ -61,7 +61,7 @@ Web组件支持使用Crashpad记录进程崩溃信息。Crashpad是Chromium内�
 
    这个路径可以利用DevEco Studio查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/YwtU_FYNSXC0dDryQULbyw/zh-cn_image_0000002840625045.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B97E34720B54A88BD8B7DF41B34C5BDC3BB76BEED600A76EAB5A0CF3FF40CA4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/w1g_t1xYSTqarDp5BK7Pgw/zh-cn_image_0000002843857917.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=126C227467F8A5BC6CA449BB02A4B48020778011A63EC03C02D4149BE365F422)
 3. 获取dmp文件后进行解析，具体步骤如下：
 
    * 通过minidump_stackwalk工具解析dmp文件，可以得到上述dmp文件对应的进程崩溃信息（崩溃的原因、线程信息、寄存器信息等），示例如下（Linux环境）：

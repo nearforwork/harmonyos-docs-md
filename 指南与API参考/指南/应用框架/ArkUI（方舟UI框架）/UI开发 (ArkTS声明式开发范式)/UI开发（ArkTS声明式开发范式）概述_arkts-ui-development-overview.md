@@ -46,7 +46,7 @@
 
 **图1** 整体架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/SA1MFU26Q-WXdWf-Y1k1-w/zh-cn_image_0000002812744198.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2FFE1F308D3AD0A839002D8FFE18E2737C8A67AE78D46F1F028113A111C0F5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/H4Khvj3HR8CnNSeqwLCnOA/zh-cn_image_0000002843856921.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=967DFFD68737E80F894961294EC43986ED6F5FC5510C0711D8B3D5E940AA231E)
 
 * **声明式UI前端**
 

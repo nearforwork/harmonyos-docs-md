@@ -23,7 +23,7 @@ ArrayBuffer 是 JavaScript 中的一种数据类型，用于表示通用的、�
 
 JSVM-API 接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)，本文仅对接口对应 C++ 相关代码进行展示。
 
-### OH_JSVM_GetArraybufferInfo
+### OH_JSVM_GetArraybufferInfo()
 
 检索 ArrayBuffer 的底层数据缓冲区及其长度。
 
@@ -78,7 +78,7 @@ cpp部分代码：
 JSVM GetArraybufferInfo: success
 ```
 
-### OH_JSVM_IsArraybuffer
+### OH_JSVM_IsArraybuffer()
 
 判断一个 JavaScript 对象是否为 ArrayBuffer 类型对象。
 
@@ -129,13 +129,13 @@ JSVM IsArrayBuffer: success
 JSVM IsArrayBuffer: 1
 ```
 
-### OH_JSVM_DetachArraybuffer
+### OH_JSVM_DetachArraybuffer()
 
 调用 ArrayBuffer 对象的 Detach 操作。
 
-示例代码与OH_JSVM_IsDetachedArraybuffer合并展示，请参考下文[OH_JSVM_IsDetachedArraybuffer](#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
+示例代码与OH_JSVM_IsDetachedArraybuffer()合并展示，请参考下文[OH_JSVM_IsDetachedArraybuffer](#oh_jsvm_isdetachedarraybuffer)中的DetachArraybuffer方法。
 
-### OH_JSVM_IsDetachedArraybuffer
+### OH_JSVM_IsDetachedArraybuffer()
 
 检查给定的 ArrayBuffer 是否已被分离。
 
@@ -206,7 +206,7 @@ JSVM IsDetachedArraybuffer: success
 JSVM IsDetachedArraybuffer: 1
 ```
 
-### OH_JSVM_CreateArraybuffer
+### OH_JSVM_CreateArraybuffer()
 
 创建一个指定大小的 ArrayBuffer 对象。
 

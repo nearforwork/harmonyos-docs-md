@@ -207,7 +207,7 @@ struct DividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/S6TwxiUqQsa1er9Tn3wioA/zh-cn_image_0000002840627067.png?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=6422144BCD75FC65CC3691D6337F1EA2AAC4D01263FB052F911A1E9A389A7CE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gJ-exv9MTEWVtKrjWVoT6Q/zh-cn_image_0000002815740152.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F707CF9212BB4DD8A8CCE7C84F401986FD775EA8EAF17BC7DD230AACB2C1C72)
 
 ### 示例2（定义Divider的lineCap样式）
 
@@ -248,5 +248,5 @@ struct DividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/BuMg3MIhRLGuHoxgxbl31g/zh-cn_image_0000002812587212.png?HW-CC-KV=V1&HW-CC-Date=20261221T083159Z&HW-CC-Expire=31536000000&HW-CC-Sign=829267AC5F346B2856368A33458EEB764D13F822AF2CFA817A98D160B5844174)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/l79K8cLGRnursb7ek31Dwg/zh-cn_image_0000002815580182.png?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=20697D8EAA741BD33D42CCEB16FAE443531F680836DFF648CCA25BE849D79C26)
 

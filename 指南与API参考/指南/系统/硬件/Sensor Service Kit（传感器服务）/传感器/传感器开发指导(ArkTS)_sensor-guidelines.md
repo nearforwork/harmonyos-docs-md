@@ -24,7 +24,7 @@
 
 1. 新建一个工程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/c76c_ne5QfaJrYpZcgTLdQ/zh-cn_image_0000002840745353.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=24462549E1F2020E29D0BBF2CCA1C383B129A74475DC55F6329F3F2B8130F2D1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h5hO1mECQAOoamqPRB3kVA/zh-cn_image_0000002815578490.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE306E3F695AAFFBA18953A214AD36DF68963C09C7FABA63EDF4C9DFC0881E09)
 2. 配置加速度传感器权限，具体配置方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
    ```JSON5
@@ -70,7 +70,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vIvYwDMfQOmnU5c7KOQfRQ/zh-cn_image_0000002840625365.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C758FD49D1F029F152B762FC83FCECA9FECE33C538E983F34E5E3206DB3288)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Zj0QHPCcQj2UsKSxjDUIiw/zh-cn_image_0000002843858233.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE70A0E4914D12746B43B7819A006E43B687736FD10EC78FDF65BCB29F206E5)
 
    该传感器支持的最小采样周期为5000000纳秒，最大采样周期是200000000纳秒。不同传感器支持的采样周期范围也不同，interval应该设置在传感器支持范围内，大于最大值时以最大值上报数据，小于最小值时以最小值上报数据。设置数值越小数据上报越频繁，其功耗越大。
 
@@ -136,7 +136,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/uZPFTvEmTfSTplxztCwD5Q/zh-cn_image_0000002812585508.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB7D515D871BA9E47C40F092B2F4CF47F62D05FD259465655435F8AA166AEDC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/3OyBO_2VQsW9WaKUffvXPw/zh-cn_image_0000002843778253.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=D94D8698A1FB9C888FD80DC4ABCE975326BAE7339AE95AB5A4519503802F91C9)
 
    通过once()接口，实现对传感器的一次监听。
 
@@ -152,7 +152,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/F4PuLGOiTv2_awgJ2_59fQ/zh-cn_image_0000002812745512.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=062E1BA5BE8BE10B47A4F93EABB27573B6A12540C4206D4F49D04C6A38BFE5AB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YCMkT5EDTH6yLspIHqe3VQ/zh-cn_image_0000002815738462.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=592230C555560DE2E165C79595220AB0BB7A59B77623ED9534D35C03A5E1ABC7)
 7. 取消持续监听。
 
    取消持续监听，此场景下未订阅而取消监听为异常行为，需处理异常。

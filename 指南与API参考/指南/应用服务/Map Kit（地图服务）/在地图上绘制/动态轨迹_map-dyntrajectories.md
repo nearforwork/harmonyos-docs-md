@@ -6,7 +6,7 @@
 
 动态轨迹功能可用于实时展示车辆行驶路径、用户运动轨迹等，帮助用户直观了解行程信息，并支持轨迹回放、暂停、删除等操作，广泛应用于物流跟踪、出行导航、运动监测等领域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/UiH2XHKFRqyXuvUGJjd1tg/zh-cn_image_0000002840626031.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE81E42640622592EBBE185DF3BF4264344300E284C23FEA45DE5B74F7DAF137 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fHRNbnsRRJqGneja_YVJUg/zh-cn_image_0000002815739128.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEF2810D92371AC6B9EF2F783984243C07383C6BD1AF73394C6F31030A5805CE "单击放大")
 
 ## 接口说明
 

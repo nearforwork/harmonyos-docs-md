@@ -15,13 +15,13 @@
 
 ### 系统渲染工作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/XjpgpHZCSQSNcSR_qLLvpw/zh-cn_image_0000002840624745.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=900474CE6A138BE1A310CE6FAA87A8C330727E8A1721D4D1523AAC20EEA5863E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/RC2CbbG2Sk20pgC6_Znfxw/zh-cn_image_0000002843857617.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7A9C6D835413EEE3A4BE9B403EF947A8DEEF42BC4C53FF74A8D5A3D84566E56)
 
 **RenderService (RS)** ：系统渲染服务进程，接收来自于其他系统服务进程（如桌面进程）及用户进程（如应用）的自渲染图层及ArkUI控件绘制指令，进行统一的组合以及渲染控制。其渲染动作会调用CPU/GPU等通用计算器件进行。
 
 ### RS模糊缓存工作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/eK1xth6LSq2l3s6wYJy3ZQ/zh-cn_image_0000002812584892.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECBDAF86D6DA30A67F62F1531CA66F2F32A618B9A6721911A16E49F0BD081A21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/yCjSf6N0Qn-pH6mAOgs87g/zh-cn_image_0000002843777635.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D6F68D6800E488F7BF6290273925361C88F73D3E05EEB50BE9D9A76022F5DA)
 
 **RenderThread (RT)** ：渲染线程，RS进程划分为主线程和RT线程，RT线程负责接收各种渲染参数，渲染各种图像效果并上屏。
 
@@ -39,7 +39,7 @@
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vpVPMefjQ_CDXNLzDET5qA/zh-cn_image_0000002812744894.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=128E8335B1625B6333BC15565C36D8FD92E803DE8D3B16CE5E7480C3703588A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wSEfTGeiQ7Spl4Cn5CobRg/zh-cn_image_0000002815737846.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7F53ED6ABED855FC4B460ADBA85209D3F9AB18DA38245D35E7BC38E1E97725)
 
 ### 实现原理
 
@@ -47,11 +47,11 @@
 
 （1）方式1：直接设置AdaptiveColor.AVERAGE取色。此方式需要RS在CPU计算阶段，先用GPU绘制一遍取色区域，然后再计算区域平均颜色值。优点：开发方式简单，适合轻负载应用使用。缺点：性能较低。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7GFVI1SLSiW13VCWZrhVvw/zh-cn_image_0000002840744739.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4DE3834F33CDFCED2C00046674EF24CE64C51E9F9CC8F9B1FB1E2AEE7B476A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/0HcR-VJgSyKWgdEWlmuVAA/zh-cn_image_0000002815577876.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC762F1F43D4C77AC4567B24CA2C7807EDA7AAC8C56477410160E2574E4ECD5)
 
 （2）方式2：创建ColorPicker取色。此方式先使用EffectKit接口创建ColorPicker进行取色，再赋值给模糊参数中的color属性。优点：由于绘制取色区域的过程在应用层进行，所以性能有所提升，适合静态模糊场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iFy_rQtdS5aOLzim5lBHfg/zh-cn_image_0000002840624747.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5426CD588B9D4C22DCAD05B2F8A11957BF105A1E091A058FBCCA837803AEDA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/xrs9j6xdRLGUKjY9yiXA1w/zh-cn_image_0000002843857619.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=749728C644D0BBECF7E03AFC64E24468021E47FDE867E4885938BCE84BEA8552)
 
 ### 开发步骤
 
@@ -165,9 +165,9 @@ export struct ColorPickerMode {
 
 测试使用两种取色方式绘制背景模糊效果的单帧渲染耗时，最终使用DevEco Studio内置的Profiler中的帧率分析工具Frame抓取绘制背景模糊时的性能差异。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/1ccfAXBcSA6SAkWfUlD1Hw/zh-cn_image_0000002812584894.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCDAA9D8D3EA2C74924BAB6FCD2FC03162D8F237196C5D8481376533E50DDFC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/i_CAjEZSR6SMmTZlcBb4eA/zh-cn_image_0000002843777637.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5BD59A93C974AFBDDDC154CEA648692F94D6D89E6ABF65C002B6E985F001F6)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ph5cydizQIqLFxVOE_waIw/zh-cn_image_0000002812744896.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BCD80710F71DBC744DB50161E38B3A3910F76C3DDBA907ED990E18E1CAAB61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/GItrECkmQICeFLZh4dSMmg/zh-cn_image_0000002815737848.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D2348624CABACD6F97BBDA8687110A9B800BA2CEFBC6BF99D068897AC9FDC9)
 
 如上图所示，通过RenderFrame（执行GPU绘制）标签可以看出，使用ColorPicker取色的单帧平均耗时为5.650ms；而直接设置背景模糊的接口参数为AdaptiveColor.Average的单帧平均耗时为9.400ms。
 
@@ -177,7 +177,7 @@ export struct ColorPickerMode {
 
 如果需要在背景模糊场景使用混合模式，需要结合实际场景选择合适的混合模式，才能得到预期的效果。以下是同一场景下使用两种不同的方式实现的效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_F1GI9XNRqimyMvCT2Np5g/zh-cn_image_0000002840744741.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B61462FC50D400A02034D3A93504EC460C0941213FEF64B09CC703981B7A96B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/KaVc5M0oT0KGxu-o18ecag/zh-cn_image_0000002815577878.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9F25F116AE1FDF2047E8A7EEA95DA2657946CA5A210FF2D3E60D10A63DB979)
 
 ### 实现原理
 
@@ -189,7 +189,7 @@ BlendMode的类型有两种：一种是FAST类型，另一种是OFFSCREEN类型�
 
 两种类型的差异见下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-YgEa9SvQs2ZlEeFx8nDdg/zh-cn_image_0000002840624749.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05B46F7F12D0D7E2ABAB1C4EF9087E8A5442189CC7AF6977451AE022EAD8C1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/rf4MigawS4ad2t-c0VzYmg/zh-cn_image_0000002843857621.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D1474021F2E648CD73BFEDA6197CA073BF689341C0D13348935598A97DE9902)
 
 ### 开发步骤
 
@@ -197,7 +197,7 @@ BlendMode的类型有两种：一种是FAST类型，另一种是OFFSCREEN类型�
 
 **预期效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/z9cStTIZTuCjfdXJFi11qg/zh-cn_image_0000002812584896.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F4061EB666865A82B928D8E46AD1AABD0E3F713EE7B556689DA11322EABB64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/7Q69PIYhRo2CbiGWXoJDZg/zh-cn_image_0000002843777639.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46C4AA18C317E5585C9CADEDE099675802F60F974A1EE7FDA82AFE0D7871605)
 
 设置blendMode为FAST类型使各个图层的效果按顺序进行混合，所以可以实现预期的效果。
 
@@ -247,7 +247,7 @@ export struct FastMode {
 
 如果使用OFFSCREEN方式，将得到非预期的效果：背景模糊对背景图片进行模糊，而后与地图的图层进行效果混合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/t6gkqgA4Tk-8fUKncGTWbA/zh-cn_image_0000002812744898.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E6A0982B1D45D6A3A3575C4A05CA97B36E3760552199CD24973C542DA634CDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/9LTYLDQeTz-LiCBoD3qM3g/zh-cn_image_0000002815737850.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F7854D6221F567817409B040B25A25C5FDDBB0C1B769C9820D15AA001DFEEB)
 
 设置blendMode为OFFSCREEN类型会创建离屏画布，而模糊处理过程需要对背景进行截图，当离屏画布未完成绘制回到屏幕上时，模糊流程已经进行了背景的截图并绘制，所以混合后的效果非预期。
 

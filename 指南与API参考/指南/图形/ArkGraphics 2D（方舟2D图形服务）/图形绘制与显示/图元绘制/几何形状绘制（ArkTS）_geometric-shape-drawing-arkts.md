@@ -61,7 +61,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/OhuWXTz8Q025WLter91oZw/zh-cn_image_0000002812585746.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9C33F76E04AAD721C091B7D986586946322DFEF87DCE2CAEC76E7B3070A1A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/72VJWBrZTQ6CIpXhoxlPxw/zh-cn_image_0000002843778491.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0444E4932ACEC6274D538B79E4B09E66099A5A450F92002D9ACE86D8B7AB81F9)
 
 ## 绘制圆弧
 
@@ -100,7 +100,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Kk3hizNtS0eVSb3M8YFLQQ/zh-cn_image_0000002812745750.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AA81962A7E85897BB1A56B00E9E79F3AB536BA7E561BFABA69CDF6B7487578)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/LDQ-0gCjTLilFJmIFTwj1A/zh-cn_image_0000002815738700.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E04CEA8B9372F1EB2B5EB08B42804B964769F25186C91BA990935BF6816179)
 
 ## 绘制圆
 
@@ -132,7 +132,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_mftON3zSTGp2OhRyASHsQ/zh-cn_image_0000002840745593.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=22D7DA8735B8B4BD0578F73DCA4E7D836222088BE0AACF1B18049F7EDBE958EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/2puxB3xeSt-0Mwm0cInYFA/zh-cn_image_0000002815578730.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B216715E2CC57A6000BA4E199FD60B4CB332D42845318D96DAF7F8EF962A465F)
 
 ## 绘制路径
 
@@ -201,7 +201,7 @@ canvas.detachPen();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/HFKaGw0GS-q1bxWqZQJeSg/zh-cn_image_0000002840625605.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=771E809651BFD0758A258D9EE0B64A9F9835CFFAD10BFCA7F11A7F22A9BD0BD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/7XpRjo9dQ6CEJ2XJIPhdVg/zh-cn_image_0000002843858473.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F62935BC775E8BFA9C2B0CD11EBD89104F0F5D9BEBA6FCC9549F74577354AC)
 
 ## 绘制区域
 
@@ -234,7 +234,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/w_oy4Hk0RkCWu8bsDh8VaQ/zh-cn_image_0000002812585748.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECFE79A626D4F71CDFE59CDD30CC623D38E3FA32A96BB143A862EF10DA10124)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/H95erkRhQRG_5A5JklKuXQ/zh-cn_image_0000002843778493.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFDC4772AC34EAD9338D09A8DA11A6DFA5656EA5B35CACF590DDCFF5969577C)
 
 ## 绘制矩形
 
@@ -257,7 +257,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/jOiybTtdSV-NCLmnNcGSEA/zh-cn_image_0000002812745752.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0720F8CF715C743039128ADE358EE56F3E1A7C4F52D8BE71FF8C5189EDEB67C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/OLjUFfMXQLad8C5Sara0sw/zh-cn_image_0000002815738702.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A7C6DAB4E7D75D8CEC779EA749B22EDA60E86B774999D0A8F63B992EA589F64)
 
 ## 绘制圆角矩形
 
@@ -298,7 +298,7 @@ canvas.detachBrush();
 
 效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/A05GDQ1rSQuGuwyLxWQhGw/zh-cn_image_0000002840745595.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEE65C7714909BC70F6526047A0DBB7DE4705913F6C503473895796F0433F27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/H9rjVSVmTpmORx6vemX_4Q/zh-cn_image_0000002815578732.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C3CE2580F597E4568E3E48ECBFB67B3375E22D8DAB7A6117BF237646E4BAA4)
 
 ## 示例代码
 

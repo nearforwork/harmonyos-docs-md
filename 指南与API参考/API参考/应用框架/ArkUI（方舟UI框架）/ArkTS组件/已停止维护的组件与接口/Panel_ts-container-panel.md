@@ -401,5 +401,5 @@ struct PanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/LcNRkd5NSWWaxv4GyeFTkQ/zh-cn_image_0000002840627325.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B87C86D8CE5A0CC88AEA2DD7463085174190DA9468A45957E14E85A1CBB685)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/7aZ1FX1jSgOGunpn8qAXEQ/zh-cn_image_0000002815740408.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D0C61DBDA3D2BF07250A0C5DB24AB2F0F790630DDAF16A2C2EE5CB0F89378A)
 

@@ -12,7 +12,7 @@
 
 2.在左侧导航栏选择"ID、证书和Profile > APPID"，进入"APPID"页面，点击"创建"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/DIl7TJpsThG9k9xeah_c_g/zh-cn_image_0000002840743935.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4A50E088056718F486E8CBA6801473567394663513DF08AC94D2BC8F074DB8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/atI_RNA9RRqHybxCpyIH1Q/zh-cn_image_0000002843776833.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AAF093A28306DDA5B6810E2784E1A1C01C89E6FFB7515FEDB99F245BF8ED2DE)
 
 ### 申请Developer ID证书和Profile
 
@@ -26,7 +26,7 @@
 
 3.在左侧导航栏选择"ID、证书和Profile > 证书"，进入"证书"页面，点击"新增证书"，证书类型必须选择DeveloperID证书：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DSpmJAT2RMu46_7SC5nWvQ/zh-cn_image_0000002840623941.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FBE23843CC3A4CF4E950D3A8E1C9AFA7B9E25900DE3FBE9CAB307D3AB4A401D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rIozIIl5T7OXmNQ_K9pLGQ/zh-cn_image_0000002815737044.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=26072C47EC2F920B48B931D223F68FEDA5A3F71F4CDB7ACA6705ECB50FA46388)
 
 证书申请成功后，"证书"页面展示证书名称等信息。点击"下载"，将生成的证书保存至本地，供后续调试签名使用。
 
@@ -36,7 +36,7 @@
 
 2.在左侧导航栏选择"ID、证书和Profile > Profile"，进入"Profile"页面，点击"添加"，Profile类型必须选择Developer ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/WgPqXdToTmSxGuJRKww7fQ/zh-cn_image_0000002812584092.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E127C6A10EC54F329CBB4138E8E8975035276321A4E9D564A9D6E89A6AB1E63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/puvc8EniSUq6V0gnJE-aEw/zh-cn_image_0000002815577074.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CF72E3D081A6FF01A6697222B3E89CBB6AED136A0918637E31871DE235D095)
 
 Profile创建成功后，"Profile"页面展示Profile名称等信息。点击"下载"，将创建的Profile保存至本地，供后续调试签名使用。
 
@@ -44,7 +44,7 @@ Profile创建成功后，"Profile"页面展示Profile名称等信息。点击"�
 
 本地安装应用需要配置签名后才能安装，打开应用工程的签名配置，将之前步骤中申请的和签名相关的文件在签名配置中按照下图进行配置：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/8z96waqoSDat1VYk5Wi0DQ/zh-cn_image_0000002812744094.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F96530EB5CDA7706AF9C2C8280B83196AA8F45D3F00E1C2CE272138866CE4DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/HIad3rBHTYaDNOoJmva0fw/zh-cn_image_0000002843856817.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D9DE4238D465241409A32E645C694385029D449559E3A2B5A21C3764DD7EA5)
 
 ### 工程配置
 
@@ -74,10 +74,10 @@ Profile创建成功后，"Profile"页面展示Profile名称等信息。点击"�
 
 1. 选择工程目录，通过DevEco Studio菜单栏的构建(Build) > 编译 Hap(s)/App(s) > 编译 APP(s)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/gax-L2lgTvCgrVb_hL73sA/zh-cn_image_0000002840743937.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3C86288E3CB656D575C4319801F1666959241D5EA99B2A390F6AEA6EA0D2E1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/nPJRKSeeSe6UuplFt8qp6Q/zh-cn_image_0000002843776835.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B5C5A9EEBCE9E2F4B4675F879F1F0C34271A12180FD182DCE02C200EA8DFC58)
 2. 编译完成后，会在工程目录中生成对应的APP安装包产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/PPCgElDCSxGoNIlMq9crAQ/zh-cn_image_0000002840623943.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EC5D3A0907EBAACCEC2B1E6A72B82BFB52422996FA654CBD5A878C27928AA1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xzkDXmldRMCxwxdtl3lCrA/zh-cn_image_0000002815737046.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=93488375772E3C5B5D88B31515510A1BB890E2244EF234EDD547115CD56D3F6F)
 
 ## 分发本地安装应用
 
@@ -89,7 +89,7 @@ Profile创建成功后，"Profile"页面展示Profile名称等信息。点击"�
 
 2、**用户需授权安装来源** --- 首次安装非应用市场来源的应用时，用户需在**设置 > 隐私和安全 > 高级** ，打开**允许来自非应用市场的应用**开关。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/x1k06DQ5SCuQqEAbhuGG3A/zh-cn_image_0000002812584094.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=374533A3789EA56DF174C56D74D8DC08DD3B2B950BDDED29225259A3387BF474)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/1Pd5fKV9T_eQ9uy3ykNgSA/zh-cn_image_0000002815577076.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A8F0E8958460C60F3F8CDB2943E5DDF5F0AF341E336D138C09039F7C00C708)
 
 除上述约束外，开发者可自由决定分发方式、分发范围和目标受众。
 

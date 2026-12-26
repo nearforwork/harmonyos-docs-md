@@ -9,7 +9,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/RgeAmSIRQs-aAZqCRsuDWA/zh-cn_image_0000002812745894.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE696B18A2E1AF9C9E3D17540222EA29A29783B2A7CA602BC79DB1B10FAB2CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iMK2oa-MRWSjhuPvuliBWQ/zh-cn_image_0000002815738844.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4DF5837061A15B0ECBCD656526ED4C665A4DFCEC94316C8FFC62141DA86384)
 
 1. 用户使用打开应用详情页功能。
 

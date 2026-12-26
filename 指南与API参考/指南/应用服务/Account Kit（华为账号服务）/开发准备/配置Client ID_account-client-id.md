@@ -4,7 +4,7 @@
 
 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在"基础信息 > 基本信息"下，找到Client ID和APP ID。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/cCMLzZAYTfO-xmKj8_pyEw/zh-cn_image_0000002812585858.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C0EDA26811CA3A8B086BFB5E9A161B2757354E49AAC33356366CC2E24A80FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/FqXKgZOCR-GUFqaSwb96MQ/zh-cn_image_0000002843778603.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A76E3CAA1FED0D9DD13105C226D27CE4527D02A13379827C0DF995C783D7D21)
 
 ## 确认是否需要配置Client ID
 

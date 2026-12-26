@@ -9,7 +9,7 @@
 
 ## 系统架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/YMNFycsPRtGxbeYNMU4y0A/zh-cn_image_0000002812746374.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D839AE5566A0A421D60B15218E8716129E535A625AB2511FB66872E2E0F9BFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/E17bkdEcTe6TAGxdvg2A1g/zh-cn_image_0000002843859093.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B349639DE3EDA92B7B544D4A3F66A86B65B4BB4CB845F58F1A9353BFFD8B76)
 
 |角色|说明|
 |:----------------|:----------------------------|
@@ -27,15 +27,15 @@
 
 ### 酒店房卡开通
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/rmRURSgPQuSYAsGmfhBktg/zh-cn_image_0000002840746215.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=C43AAA1F89A2656BF8642B00B391E77C52AF6D4CE889DE77FE7CF3472C97B6F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_amhIzjBRLOND8sbKDOILw/zh-cn_image_0000002843779113.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACDA3827D5151295F06B8FBB6AB6320784B60BCF49561305B84ABA47DF3C9A4E)
 
 ### 酒店房卡展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ty49yXgETd2EQjNW7WeoLA/zh-cn_image_0000002840626225.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=863CB56290D1C0BFD3CCF1375A76E3AA8A93CE8F6F6033E9B9A21EB096253E82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/mnYo6yC8TfqdrqNeSvapJg/zh-cn_image_0000002815739322.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=44989478AA32EE5E7D69C92BC17A08D5028EC2A950B59D89A23DF09587234811)
 
 ### 酒店房卡更新
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/7Y6HUwiKTeuvZlyI0QX2Eg/zh-cn_image_0000002812586370.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBEC47C17FE3D0697616E87905347E34B83F24755B4B24CEC1937F7940A862B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/OfYIU7VSSRGyaN9fAiKX8w/zh-cn_image_0000002815579352.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=0139E7E507E5B913FCD36B78A30DF5FFA9ABE9C3D383AFC6B823D9794FD4AF78)
 
 ## 接入流程
 

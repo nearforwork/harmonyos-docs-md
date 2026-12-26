@@ -34,26 +34,26 @@
 
    （1）第1轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集，每隔150ms采集1次堆栈，共采集10次堆栈，第11轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hbq-mNjJTCyTJw0Mqpptdg/zh-cn_image_0000002812585530.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C92414E53EF833386433D30DD2969AA361FACCFFFB40D90C923B260A058346)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/1IQb8wANQAmJdp8QNtLZ0w/zh-cn_image_0000002843778275.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D49959AD25DFE5CB28D1FA3FD6D56886A9CDE9B405B3784B95C765C9CBFD84E)
 
    （2）第1轮未检测到主线程处理超时（主线程处理时长 < 150ms），第2轮检测到主线程处理超时（主线程处理时长 > 150ms），开始执行堆栈采集流程，每隔150ms采集1次，共采集10次堆栈，第12轮收集堆栈并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/3RB9tnzjSEm-U7ZI-Gy3LA/zh-cn_image_0000002812745534.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BACE26C5DDAB08AC87B0528713BE01246B9DA04EBDF8E3B4BA51BF78417A0A4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/JOWLFDVgSrmRxbMFWzCRtA/zh-cn_image_0000002815738484.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FE932747F296831D78CB540FF365CB380E5FB85B474F15F416630E3898C11C7)
 
    （3）前2轮均未检测到主线程处理超时（主线程处理时长 < 150ms），结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/8PrJR3PUQ121DGRX3nvqRg/zh-cn_image_0000002840745377.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EBD6F5C49902F4A1980BFA7287B2B6B10164CE293A766D3563C07FED7E6DEFF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/ipwEBx5PTSe-E6v4jcRl1g/zh-cn_image_0000002815578514.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C891FAD9BAB1AFCED122CB5E4ECD987A7C6EB15AF8CFCECB0481CF4450487160)
 2. trace采集流程
 
    当主线程处理超时（主线程处理时长 > 450ms），调用开启trace采集接口，启动周期性检测，每隔150ms检测主线程处理时长超过150ms（检测轮数 = 20）。分两种情况：
 
    （1）20轮均未检测到主线程处理超时（主线程处理时长 < 150ms），无trace文件生成，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/oUNds9neQjOrYR1xU4FIYw/zh-cn_image_0000002840625389.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEDA433B74FAEDAB0CB56BF3581D1C30449D92680009236DA120A33665B6BECD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4Az575lDRDKC2EF4Ciq3NQ/zh-cn_image_0000002843858257.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=236221CFC168620E01A81478B7417DC5C87D6FF960FDDD31BB1B423B12552BB9)
 
    （2）20轮检测至少有一轮检测发生主线程处理超时（主线程处理时长 > 150ms），生成trace文件并上报事件，结束检测。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/9pmhcTERTrmTgdZ4TJ-iFw/zh-cn_image_0000002812585532.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0794EE77179847E692CBE76B210D61F49ADEF68AD156B0FB536009F81E1E26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/h9jBqwhgRIiJD5B7HixxrA/zh-cn_image_0000002843778277.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=B971474650529DA05EAA554E7958AB7A51A7E537EEF49F807AB83F6A23126070)
 
 ### 日志获取
 
@@ -172,7 +172,7 @@ HiAppEvent给开发者提供了故障订阅接口，详见[HiAppEvent介绍](htt
 
 检测原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/nvaFpbI9RkyIJPwbuUdC7Q/zh-cn_image_0000002812745536.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAED5E9D1CC7148005DC3B7FDF52663E24063492356D52E9971B4EF21144E6E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/QsgbUS1cRom4BCavAQASLA/zh-cn_image_0000002815738486.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=033DAFBEC7757E933A4AB785D267609FBA5E55732E14B8E9D211BD7566A149AA)
 
 ### 日志获取
 

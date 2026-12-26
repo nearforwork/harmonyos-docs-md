@@ -38,7 +38,7 @@
 
 初始化规则图示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/UHl6I08aQXSE-6GLa8bwJw/zh-cn_image_0000002812584278.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=7243914A6FEDBFAC234342E297B408874F618C2A94B05876F5A5517AA3E74A59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/O4HkCB0eTtSttlyJOVvh8A/zh-cn_image_0000002815577260.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F09B0422E892CBCA2A6E3CDEA23BC03FD088E5E4FDDA6A023BAC101FF8EAF0D)
 
 ## 观察变化和行为表现
 
@@ -573,7 +573,7 @@ class Book {
 
 @Observed装饰的类的实例会被不透明的代理对象包装，此代理可以检测到包装对象内的所有属性更改。如果发生这种情况，此时，代理通知@Prop，@Prop对象值被更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/4iYsExzYQa2UtAOxUkqbsA/zh-cn_image_0000002812744280.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5A75ACC52404FDAF0265088CA9E16E36A417A2453225597329C23D2AB00E51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UWkkKY64RCiR4i4jmJXdag/zh-cn_image_0000002843857003.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8DDED3DB53E7DDD82467368F1CED9447C7D96FDA859CE3FF82D406037C285C)
 
 ### @Prop本地初始化不和父组件同步
 
@@ -648,7 +648,7 @@ struct MainProgram {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/kx35u2ZJSbWrgwjGTg-pPg/zh-cn_image_0000002840744123.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF46D5447DBB0C82DC855ED22F6A0B3DD603DCE527BFC22323626C6DB68957E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/JI4yp3HwTCetffJhtdon7A/zh-cn_image_0000002843777021.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C029A6AF291C84A0A3FEB6293D29B3471CFD952E22C5F6C71AC863E08F19A538)
 
 ### @Prop嵌套场景
 
@@ -758,7 +758,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/6fQAH5ckTCCB2ONB3uK26g/zh-cn_image_0000002840624131.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F838407C63D1D8E52A8D098A536472D9DFD3D679AFF7512B01AE626DC79CA2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/CIhcFCBqTWyZ9NCJx7AZ1Q/zh-cn_image_0000002815737232.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DC9108BCF143DCF0A9F458F7A80ED608B51A9F1660C16F73934B7FD2448B6B)
 
 ### 装饰Array类型变量
 

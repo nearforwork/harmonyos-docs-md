@@ -10,7 +10,7 @@
 
 实名信息验证授权页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ItSo2NgzTomujDVB_wshCg/zh-cn_image_0000002840746077.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3861D2CF288C92E7F54239F9E17C3E23FED1C0095BF2C8315A7E38069C17308)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/dPJYBQ4rQjeA7_Z8I9PgDQ/zh-cn_image_0000002843778975.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE82349035003CC49179913B06CE02F8A8724A94DED372EA707503C381F44EF)
 
 ## 接入流程
 
@@ -25,7 +25,7 @@
 
 开发者通过接入Payment Kit实名信息验证授权能力，可以简便快捷地实现用户实名信息验证或获取用户授权后的实名信息（可二选一）。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/rrxZC48PS5iFZQVAIxaOWQ/zh-cn_image_0000002840626087.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1D4885070F66DB2BFCA35F0033BBE29A260CB8CCA0E2C413E60E2A4A783AD65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uY07aUlkTmqCa2OG-q40uw/zh-cn_image_0000002815739184.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B8805313E1E50FFB733F03B5210DF326D4D4363DB358693E47A359287B9244)
 
 ### 实名信息验证
 

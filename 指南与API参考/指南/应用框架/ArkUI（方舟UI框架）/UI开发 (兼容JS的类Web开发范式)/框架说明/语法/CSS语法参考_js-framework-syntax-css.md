@@ -111,7 +111,7 @@ div {
 
 以上样式运行效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/XCIQEKwzSVS-KJ-UahdEVg/zh-cn_image_0000002840744843.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7B40F62F3D78C6D5BBDF409538EE66D1433F75774A4BCAB2AEADEF47AA11F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4533dPhYQW-BzVMbT2M2YQ/zh-cn_image_0000002815577980.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=11DB5317695A53263A4C303ACF13ABE269E7F0B061BFE7A3D588A159EB376583)
 
 其中".container text"将"标题"和"内容"设置为蓝色，而".container > text"直接后代选择器将"标题"设置为红色。两者优先级相同，但直接后代选择器声明顺序靠后，将前者样式覆盖（优先级计算见[选择器优先级](#选择器优先级)）。
 

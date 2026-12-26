@@ -160,9 +160,9 @@ urpcStubCreate(config: UrpcInitConfiguration, funcList: string | string[]): Prom
 错误码的详细介绍请参见[API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-remote-communication)。
 
 |错误码ID|错误信息|
-|:----------|:-------------------|
-|201|Permission denied.|
-|401|Parameter error.|
+|:-------------------------------------------------------------------------------------------------------------|:-------------------|
+|[201](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section201-权限校验失败)|Permission denied.|
+|[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)|Parameter error.|
 |10079100998|Function name error.|
 
 **示例：**

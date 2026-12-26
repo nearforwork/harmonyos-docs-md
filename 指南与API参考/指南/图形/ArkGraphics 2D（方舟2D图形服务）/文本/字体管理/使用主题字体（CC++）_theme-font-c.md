@@ -8,7 +8,7 @@
 
 **图1** 主题字体的切换和使用
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/Ey0Bh8ckRgKhAxLXi-irDA/zh-cn_image_0000002840625625.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE8E6ADCD41FDFF6594092DBB1308C6FAF102AFA22BBBCA20CC4E836C3B0292)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zzwB83f9Twyw23Mtzx7hDg/zh-cn_image_0000002843858493.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D553F1BDC71B8D0849883053594CB0297278C07C2950C4B2FB6D7F719C568BE)
 
 针对主题字体的切换使用，应用方应确保订阅主题字体变更事件，当接收字体变更事件后，由应用方主动调用页面刷新才能实现主题字体的切换，否则主题字体只能在重启应用后才生效；主题字体的绘制需要使用OH_Drawing_GetFontCollectionGlobalInstance来获取全局字体集对象，仅该接口返回的对象拥有主题字体信息。
 > 说明
@@ -82,9 +82,9 @@
 
 **图2** 主题字体1的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/s_1NZmCNSPWusPySg-t5rQ/zh-cn_image_0000002840745617.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA710322B881C583434BC1B5BAAB778E830FE694F5B0F611A81ABFF6E203643F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/LUVNrCzzSM-n-qZAh02qsA/zh-cn_image_0000002815578754.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF66AE86AB80D2FB8F9CDDB3F7FC43A17FAE42E494AFAD2D384B0D1FDDCDFD05)
 
 **图3** 主题字体2的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/FpX9dCMSQwC9uFC_UvvnPA/zh-cn_image_0000002840625629.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED6FA3017A5356F1CFB39E4A191BFBAEAFA16011BA18C40D3F47FB4241219B17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/8xz7Dsm_SfaGT2wZQ_a-YQ/zh-cn_image_0000002843858497.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4853447B4C803081389E0A2ACC60D45FB13785BC7C5C7C5734A8CC80B9EDB95)
 

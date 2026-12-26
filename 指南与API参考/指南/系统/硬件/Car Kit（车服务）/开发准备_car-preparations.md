@@ -4,9 +4,9 @@
 
 ## 配置编译模式
 
-在打包应用时，请在DevEco Studio中，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/XCf00F7tQqi-8vbg5TTQkw/zh-cn_image_0000002840625347.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=914097BD3370772FCD597522962B6897C07FA18D15B0B49D2D0C137D903637A2)图标，将编译模式修改为"release"，然后点击右下角的"Apply"即可。
+在打包应用时，请在DevEco Studio中，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ufrP3_-WTDGHjDZI1SgOOA/zh-cn_image_0000002843858215.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E9875523CE0CB7E91D25E443A1F6BD4F643EB42A002A77833A9E01A0D002E6)图标，将编译模式修改为"release"，然后点击右下角的"Apply"即可。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/_CXLsw5VREuaNNuNudwNQw/zh-cn_image_0000002812585490.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CFD130DADA09717CA2F3B5CBE1F6319F93B2423C9DA406B152A0BBD04986464)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/jfjhg90hS22zmVPlY7NGAg/zh-cn_image_0000002843778235.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4691A6BCBD47D523F26B429EAED839BE8A61D2AFA61B215B1661BE903804875)
 
 ## 配置权限
 

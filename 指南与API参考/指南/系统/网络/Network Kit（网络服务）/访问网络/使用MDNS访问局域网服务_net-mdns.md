@@ -24,7 +24,7 @@ MDNS管理的典型场景有：
 
 1. 设备连接Wi-Fi。
 
-2. 从@kit.NetworkKit里导入mdns、错误码、以及[common](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-common)命名空间。
+2. 导入mdns、错误码、以及[common](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-common)命名空间。
 
    ```TypeScript
    // 从@kit.NetworkKit中导入mdns命名空间。

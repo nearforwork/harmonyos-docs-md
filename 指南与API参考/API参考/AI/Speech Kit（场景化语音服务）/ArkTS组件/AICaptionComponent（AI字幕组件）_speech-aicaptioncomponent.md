@@ -91,7 +91,7 @@ struct Index {
 
 组件如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/0m52yHqCSM6e1p-5Bc5kyA/zh-cn_image_0000002840748077.png?HW-CC-KV=V1&HW-CC-Date=20261221T083120Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AC19D04941BF24770C6BDF12FB310E0A2733193D8AB5F82C6F7988671307A42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/UlqGG85xROiOWpdhIKFfgQ/zh-cn_image_0000002843780963.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61F816FF7BA54574C697AEC324F0125DBCC3210ABFA40B7843E12FBABB30C16)
 
 ## AICaptionController
 

@@ -8,7 +8,7 @@
 
 **图 1** 音乐服务卡片场景效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/7Q0_DguSTWSXE2PgDh3cKw/zh-cn_image_0000002840745111.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=6716CF59E542E2A53DCD06BE36CBC7F0DAED35B91D6D15C3F6D32B2B4832EED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/BrWfsz0qSge8Dc7DPsw1kg/zh-cn_image_0000002815578248.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1A43D6CFE069C2B8DA47DAA5879204C4A49E39309F1E485E12384EF03B0EC1)
 
 本文将以音乐服务卡片场景为例，分别介绍音乐播控、歌单推荐、心动歌词、动态歌词四种服务卡片的实现，包括卡片设计和功能开发，以及开发中常见的一些问题。通过本案例，开发者可以更加深入的了解服务卡片与应用的交互和卡片的数据更新机制，快速高效的进行精美的服务卡片开发。
 
@@ -16,7 +16,7 @@
 
 ### 音乐播控
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/IK8Icj2DRYCceDbMMEolvQ/zh-cn_image_0000002840625121.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=87EA02728C8F28F8BAE905D5C00E4AC46F082AEA21729B2B63967B0ECE15DE62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/cSE3lG1RSuS1gdq4SBJzXw/zh-cn_image_0000002843857991.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F70538FDAE57FE3309FA29AF74F4143A2C2D81FB884315A20E6FEA808A1EC6D)
 
 场景定义：
 
@@ -26,7 +26,7 @@
 
 ### 动态歌词
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/_ZAygHssQdCPAxmz927Q5A/zh-cn_image_0000002812585266.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F11170EBA1607D2340A08AB370AF3C1DC87E00239746C4AC0ACDEFD523A6A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/rBSRPzqMRqKuPqElOfUVQA/zh-cn_image_0000002843778009.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E14BBBD9F43EAE8EFB16AAF8C685A477CB7F3F5C5130A75BF54A451BFCA697C)
 
 场景定义：
 
@@ -36,7 +36,7 @@
 
 ### 歌单推荐
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/XKl7g8NNTmCLPHKoqe_Csw/zh-cn_image_0000002812745268.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25A14F12E01AC60AF858EAAECE1553B025DC40A791981C7EDBDC1A8795367F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/3h5kT4DpQMmaqBshAKG6tA/zh-cn_image_0000002815738220.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E790C0F40A2702E3AED96E4BB8300D553A4520778995218051E573BC24E3026)
 
 场景定义：
 
@@ -45,7 +45,7 @@
 
 ### 心动歌词
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/x4Jb4Wg0Sl61tnatDUJ2hA/zh-cn_image_0000002840745113.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4B798F6396D37A0C9FCFE286FFE962D3CF38FBCDC194A645AFF0DD0751D286)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/EaCBtWydTC2aWgyd5NdQtQ/zh-cn_image_0000002815578250.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAAF79BBDC03E80339AC4657ACC25E2A4DC850D1C675CD0A363BB906B9F81A24)
 
 场景定义：
 
@@ -55,7 +55,7 @@
 
 ### 场景互动卡片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/jbuuR4QiSf6tab53aO5AFA/zh-cn_image_0000002840625123.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19642DBE22E32C19359680A868AD17452089ABC92FD7C181D013EF8EB89DB01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/8--NL3O1SP6n3TXGIbNa7g/zh-cn_image_0000002843857993.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F79CC1484D058D8523AC30B88694C7AFA4B0B5CBFC942375E68E4DF67CE06C3)
 
 场景定义：
 
@@ -68,7 +68,7 @@
 
 **图 2** 音乐服务卡片沉浸效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/_7NGPAd3T6SUDAmUW32z4Q/zh-cn_image_0000002812585268.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF0DD99500AE0FBC2CFDADC01FE6D32FCB999D1C588DAE0EC7A826BA2FAC1E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/BgoO7jNTSCumRNfxeJlLPA/zh-cn_image_0000002843778011.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=058260AC17DC73B81E68619301488EFC551AD7FE545BECF2B83A01D2AACADD09)
 
 音乐播控、歌单推荐、心动歌词和动态歌词卡片设计效果如下所示：
 
@@ -76,10 +76,10 @@
 
 |卡片名称|卡片规格|功能简介|卡片效果1|卡片效果2|桌面效果|
 |:---|:----------|:--------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|音乐播控|[2x2] [2x4]|1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。 2. 音乐收藏/取消收藏功能|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/tGW63AgLTYClTY1rA9skRg/zh-cn_image_0000002812745270.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=450E5C4A9A2F95156C20ACBCF53C776FD198A4047845DB4826BD062F91BEF15D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qieHOi-5Qz6IhzhcUQgFDw/zh-cn_image_0000002840745115.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF895529DCC965E7AABCE2D831061BEE366F5EF31C33CFF8CE0DDF00E7EEB36B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/5rBOIJBBT1O9gth7rOz1wQ/zh-cn_image_0000002840625125.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A6E5C415D91C2AC014CB2D266ED6CC5184516243091EB783DB7A7908E4EA84)|
-|歌单推荐|[1x2] [2x4]|1. 点击我的收藏跳转到应用收藏列表。 2. 点击热门歌单，跳转到歌单列表。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/qnlsc-saRtyBN7Z1yK0YYQ/zh-cn_image_0000002812585270.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2DF02FB2617428CF5C53D73863D1A0FDE4740583DA4C805D3477552B96BA8B0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/z7KvIcrrT0yVU2xNSOpmOg/zh-cn_image_0000002812745272.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B3E9C58F0F987F9622E16AA018DF6432FEADAFA46F48D1C9EF1671092A216E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/U3ZQzLRGS16XpIUkEqS7kA/zh-cn_image_0000002840745117.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6D70560D29ABFD1CE31532C31A17F7EB3D0875B40915F81FF5D07DF60504E6)|
-|心动歌词|[2x4] [4x4]|1. 展示心动歌词，以及歌曲信息。 2. 点击卡片拉起对应歌曲播放页面。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/bVt4I8zVQO-2efkGOm2JCw/zh-cn_image_0000002840625127.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=302B94AD9D9428651166C35E7D23AF4F3A5F33D5D5E628DC599FD3128EB152AF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/KYHPTPY5RJaYNzYRvUFwaA/zh-cn_image_0000002812585272.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFCB94CFC3C8A10A885FA1F7EBB7ABC395D85D846608ECC8FB1F57650F53073)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/zS-ag48jTsqZ31wCYZF5PQ/zh-cn_image_0000002812745274.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F7D3D466410A54A83A3096C33FCB7A6C6BC1F0402994A9C5894FB86E86DB31)|
-|动态歌词|[2x4]|1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。 2. 当前音乐歌词会跟随播放进度，显示对应歌词。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/EEAXsmayR1qsYL9Io8X7PA/zh-cn_image_0000002840745119.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66D8BD34848CC0F9D9D67B4644B99098AF018F23758C8274FE3F6FCB0CEA34C)|暂无|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fAgoxq42SB2NTp-qRrQ2gQ/zh-cn_image_0000002840625129.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF27B6C6FF0A73A75FD74C32CE58EC986D5FDC7A36C83793488DFE629DEA9D6C)|
+|音乐播控|[2x2] [2x4]|1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。 2. 音乐收藏/取消收藏功能|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/j20ZJdnBTwOuHebdISAZ8A/zh-cn_image_0000002815738222.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2CE5F2CF91D1ADFA82EE17698E0BD540D8E93BC5958B99D0E709BAFDA9DE3E2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/iIcMm9dVSlOn-KelXXubsA/zh-cn_image_0000002815578252.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED70F800BD18D5559CF2E0F4A87773EAF0A1C95A5FD9218B835829E40E8A81E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/i16rpTt0T_CiXwaMWE2qng/zh-cn_image_0000002843857995.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE25C37D2C72A9B8B6538721981660C001ABAB4DE1BDF7033796358767D7DFAE)|
+|歌单推荐|[1x2] [2x4]|1. 点击我的收藏跳转到应用收藏列表。 2. 点击热门歌单，跳转到歌单列表。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/JQAO1OxtT82IFxPV3jOJoA/zh-cn_image_0000002843778013.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCEE28DD20DF3B00A71E1112C8D90A18FB96DF76A54EE7813E55A8B3B7F8032)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/J-kP45o3TV2gzrDn8m1sHQ/zh-cn_image_0000002815738224.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D13D80C6D3FBE8E24037EFF0DE026943780586D87989F1AE6F9BEB18426F64A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/0dXHrRX5QgCoxpxIVoJw-A/zh-cn_image_0000002815578254.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B091C003EDC5047FBC864951EF9413B0C4AB018B212D36A0B9D4CFF492C763)|
+|心动歌词|[2x4] [4x4]|1. 展示心动歌词，以及歌曲信息。 2. 点击卡片拉起对应歌曲播放页面。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KB4nzSgkQH2A9xsy_0EsIA/zh-cn_image_0000002843857997.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE50270AA77955683173342175255D95F7C24C8C5FA80CA0792B1100E2F46FF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/_u0ZpLklTmCrJX-dleTjMw/zh-cn_image_0000002843778017.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C2245398032AEB2C3E64F7E2327009992ED661DB30FE40F08BDDA90428305F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/qHSbkEH1Q6aLY43Tj0wMzw/zh-cn_image_0000002815738226.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C1C099A036E96E56D10D72C0DEA01090807105AA754EEA0749828557CB309AC)|
+|动态歌词|[2x4]|1. 音乐播放控制，点击上一曲/下一曲，音乐封面会跟随歌曲切换。 2. 当前音乐歌词会跟随播放进度，显示对应歌词。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/pg_eTnBTSOm9BfYDdLp8TA/zh-cn_image_0000002815578256.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8785C990874C0D940005CA0F1BE58BB97D79DC74712B64938E2C593D23DE8EDF)|暂无|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/zYqW0iqrTnirPeFtLXhPCA/zh-cn_image_0000002843857999.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A79A4CCC17EC6A485AAC86D81F662CEF91829852D675673737FA6E67B6C3293)|
 
 ## 实现方案
 
@@ -89,13 +89,13 @@
 
 **图 3** 音乐服务卡片运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ziGmx-VxQ76PEQgt0Kt_pg/zh-cn_image_0000002812585274.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=52ACDD7E6265F7B6B138AD0D5C06D4241621ED444A3274B69584F0F2A57AFC1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ZPAjWnOYQiykLcZDh6tSBw/zh-cn_image_0000002843778019.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B162E9398B0A28ADCA2AD3FFC18CC13D83FFDB78BFC2847DC3E4564E780955)
 
 音乐应用包含[UIAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-ability-uiability#uiability)（主进程）和[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-app-form-formextensionability#formextensionability)（卡片进程）两个进程。其中，主进程包含音乐播控、收藏、热门歌单、以及歌词处理等功能模块；卡片进程是卡片业务逻辑模块，提供卡片创建、刷新、销毁等生命周期回调。如下图所示：
 
 **图 4** 音乐应用进程结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Y_AShf3kS5mHl1ww_uJV9g/zh-cn_image_0000002812745276.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FE89B11D398AC9B6DD0BB06BA102B58AB16B53079DE0E82E728780B8DE6534)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/9R-j_oD5TVOZAW2SACb9kQ/zh-cn_image_0000002815738228.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3604BFCF18898B01B25964237B54B2A7870788EAF8632AEACE08AD71D5EFBC7B)
 
 开发者可以根据FormExtensionAbility生命周期回调，在对应回调方法中处理卡片数据持久化、卡片数据更新等操作，FormExtensionAbility生命周期回调时机和功能实现说明如下表所示：
 
@@ -112,7 +112,7 @@
 
 场景类型互动卡片在定位上是对普通卡片能力的增强，因此开发者需首先完成普通卡片的业务开发。之后在特定业务环节通过接口请求，触发互动卡片特有的动态效果。开发者可参考[互动卡片开发](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-liveform)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/DtmSoJ6uQe28kaX2nORVPA/zh-cn_image_0000002840745121.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A0E6026EB25307F83CA3D53CE7061C075F6F63D7C29CE4D858D86A62AFFE5B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/D48ryM6STn-r93zRIgvuqg/zh-cn_image_0000002815578258.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A79CDA60BAC1D363B85EF921D3904FBDC36A2E9A754C37B4AA356805E11B4A1)
 
 ### 关键技术
 
@@ -168,13 +168,13 @@
 
 **实现步骤**
 
-音乐播控卡片的主要实现步骤如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/V24JoAwURr2XEMsRrGC--g/zh-cn_image_0000002840625131.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0683782D0E4FA70DD9F11A9E04665A34D7C522AC421B5156C54E100B4640990)
+音乐播控卡片的主要实现步骤如下：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/PNkijYcvQCuflD0hgpIEbg/zh-cn_image_0000002843858001.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B63251E653711A9E26B7B208BE62DDB98454867B6DB1A4344620973734C3D96)
 
 其中"实现音乐播控功能"需要通过卡片、数据库、媒体播放等多个模块之间的数据交互来实现，音乐播控功能实现时序图如下：
 
 **图 5** 卡片音乐播控时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/bzSq4jBqQFG_KxF5JBGJww/zh-cn_image_0000002812585276.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72F289E457D90020E74A23F03F6B36D430DFF478782A47C2CD07D056C885E2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ZtGyHIixR3SLwfnBtub8oA/zh-cn_image_0000002843778021.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=09456DEA5071F168D393A5E99D1605CAA46A89AA3F7C88E48148274F5D0AC012)
 
 音乐播控卡片的详细开发流程如下：
 
@@ -182,7 +182,7 @@
 
    **图 6** 音乐播控卡片效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/mcadICP2RBCOjrrqJ_UXXw/zh-cn_image_0000002812745278.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=44579019FAC8029F4AC7819B699FB8D804495E13168B0798E35EA5D17F1B70A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Fh3MfTtZToqxzRVLyOHRLA/zh-cn_image_0000002815738230.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=82321480AAFACD7EED9106ED4A2470783B1B226D080987AAA7F707C13A9A5425)
 
    分别创建2x2和2x4两个规格的动态卡片，动态卡片的创建可以参考[创建ArkTS卡片](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-ui-widget-creation)。对于比较复杂的布局，优先考虑使用[相对布局 (RelativeContainer)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-layout-development-relative-layout)来减少性能开销。由于2x4卡片包含了2x2卡片的功能，下面将以2x4卡片为例介绍音乐播控卡片的实现。
 
@@ -237,7 +237,7 @@
 
    **图 7** 音乐播控卡片预览效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/Yf4bLITAS_mVhJdWH834lA/zh-cn_image_0000002840745123.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58BE7B1039D5042F1226AB3C782289AC42B92646BDB7844AC6D7BF582BC71DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/2_qBxawIThOqL2ll_84HaA/zh-cn_image_0000002815578260.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B036D7057986278356B59EE8C5251D9CB898F17915C24601701CB3013BA3F2)
 
    在音乐应用中，EntryFormAbility继承了FormExtensionAbility类并实现了其生命周期回调方法。当预览卡片时，会触发EntryFormAbility的onAddForm()回调方法，在此方法中可以获取卡片名称、卡片ID等信息。开发者可以根据卡片名称判断是否为音乐播控卡片，如果是，则调用FormUtils.updateMusicControlCard()方法更新卡片数据。FormUtils是卡片管理工具类，封装了卡片添加、删除、更新等相关功能。示例代码如下：
 
@@ -652,7 +652,7 @@
 
       |批量更新卡片|通过卡片切换歌曲，卡片和应用均更新数据|通过应用切换歌曲，卡片和应用均更新数据|
       |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-      |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/bjMqejVbTlinCqeOL3-McQ/zh-cn_image_0000002840625133.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FBCBAF58B7D7FDAB8CE1FB258F74818A492F47A64067880FFD475152E3E8082)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ffCD4s0yQDWBJY8G87_WJw/zh-cn_image_0000002812585278.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=356088FC82DFEA1E42AD8C627EF9CEF0228F14D8101D39C096E9698AFA7C101D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nq0mCs5ZTueKFfXnnVbmbA/zh-cn_image_0000002812745280.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=035808CE1732BBE668911C37E44612EFCED33FFB4356F0DDB6681E238A32A864)|
+      |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/dMuCe4hOS72zd6y50BlvfA/zh-cn_image_0000002843858003.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF29A167A103424AC1240FA7A7EDC5406DBCAA5AC56D9376ED08D0E35B16F06)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/UNUWexTdQiSWVPZUEtzMlA/zh-cn_image_0000002843778023.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=18FA3333792AB298278ADA22010B888497365DB6053758A7BF5CFD1AF0F468B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/lTiDW5LYR1qQPe1bjq9Uyw/zh-cn_image_0000002815738232.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A0CFB8D61056D3F06FD4B825D572C629D417F688967E260E55CD02EC59D110)|
 
    4. 应用进程被销毁前更新播放状态。
 
@@ -986,7 +986,7 @@
 
    **图 8** 卡片沉浸效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/jZbbrPskTDiC8FwL_k8QWA/zh-cn_image_0000002840745125.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3EA432FE86A51FD0D38C8A114BD80B6F04DED93ED72C553EE31B8419EA1CFD8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DizNrVowRXWy_rh1rUStCA/zh-cn_image_0000002815578262.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D92FB7D293760E589176959F8ADC20B62093E440A268448721566AEC5D80626)
    > 说明
    >
    > 智能取色Picker目前支持取出PixelMap图片中的主要颜色、平均颜色、饱和度最高、以及占比靠前的颜色。在沉浸式UI中应避免出现纯白色或者纯黑色的色调背景，防止服务卡片的其他组件及内容受到影响。
@@ -1074,7 +1074,7 @@
            }
          } catch (err) {
            let error = err as BusinessError;
-           Logger.error(TAG, `handleParams err, code: ${error.code}, mesage: ${error.message}`);
+           Logger.error(TAG, `handleParams err, code: ${error.code}, message: ${error.message}`);
          }
        }
      }
@@ -1118,7 +1118,7 @@
 
    **图 9** 点击卡片跳转到播放页面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/gb3mD1-kRFiXNoUeluBrWQ/zh-cn_image_0000002840625135.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB1B20CFD6FB079C9E762CEF33BA51ED9F10D6DDEE101F21E07213349272A542)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/T3o9vBMgQd2XcDAqa0hvQg/zh-cn_image_0000002843858005.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C22F02088FE4C9A1D618F00D6AF5EBDB407379298BC56741ED388EA6583F07B)
 
 ### 动态歌词卡片
 
@@ -1126,13 +1126,13 @@
 
 动态歌词卡片的主要实现步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/QQLmAlGjR0a3Z84LQrVfww/zh-cn_image_0000002812585280.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=00895D2A7206E826C628182DF1FF11667A9B50C3E8C790D6C446E792B60CEE4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/z5zfSf8cRHyxisZvek3vQQ/zh-cn_image_0000002843778025.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F0E55FE0B23C18D57DCF8229072A4BBEE52099FA62C3C9DC12A3FBA41F1C35)
 
 动态歌词目前支持2*4规格的卡片，效果图如下：
 
 **图 10** 动态歌词卡片效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SfOZUxBISsmVEWPxMkrH_g/zh-cn_image_0000002812745282.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE23DC2069CBCCEF399D1242133BB6510EFE016FBCE9D7AED0131117974270FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/EfteOlrfQOSuiXO4QOMblQ/zh-cn_image_0000002815738234.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=540C3989140B4FC4F5975C2702C0646568B2CA7F6EA065D33E6C626CFB1A8F44)
 
 动态歌词卡片的**播控** 相关内容，具体实现请参考[音乐播控卡片](#音乐播控卡片)的详细开发流程。
 
@@ -1194,13 +1194,13 @@
 
    **图 11** 动态歌词最终效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/fWG26kfpTvWk6Uan2EnazQ/zh-cn_image_0000002840745127.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1814E9E57ED1DCA295155C8596001E77DCB0BCA4E778A41733B6A3AC50BEC0E4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/f8Dxu4QXSG2je8exeWseGA/zh-cn_image_0000002815578264.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB04E1AAA78A97AD170C796131A3B1C7AD0A6E85EFD1B6B00E4B2FF23D022D0D)
 
 **应用内添加卡片到桌面场景实现步骤**
 
 应用内**添加卡片到桌面**功能开发流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yVyUaHW_S_GyLzV9uma2Dg/zh-cn_image_0000002840625137.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C63040B098226B4584D8328F73EC506BD7DFD7C5B26D421D8682E89C112E517)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/ameCySDsR3erawt6aDOeMQ/zh-cn_image_0000002843858007.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03EABA2B970627224DE3FA9A9C2845F81DB456B0EC0A138E1205B482985BF81)
 
 1. 配置好添加卡片的相关数据（ cardRealName：卡片名称；cardDimension：卡片类型； displayName：显示名称； description：卡片描述； url：预览图），已完成卡片布局开发。
 
@@ -1319,11 +1319,11 @@
 
    **图 12** 应用内添加到桌面
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/JBsfOt6zQfq7cavJM19S2A/zh-cn_image_0000002812585282.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC3B6022AAD44B9340D7893D95503709E5A94955184012983E8B2F0E4CE0C868)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/liMt6aTqQdS-tuNdO2YNSA/zh-cn_image_0000002843778027.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FEC4F4B6BD2F06622F5E8FAB05D8E8CBB1388E6D510BC2B0EC939A7614061D9)
 
 ### 音乐播控互动卡片
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/4CiIbBq1T6-hSeVEzGIaOw/zh-cn_image_0000002812745284.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B0BA7637BAD81152BB8816D4F868C5E4EFAC18958233619BCA26604BB12C818)/
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/jsViC7yOQhikyawk-FuH6A/zh-cn_image_0000002815738236.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D732F477D7486A579244E1C902183BDA7759D558EDEB94B4B3B3D234C1EF98)/
 
 **实现步骤**
 
@@ -1493,7 +1493,7 @@
 
 **图 13** 歌单推荐卡片效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/39UcESReS_ibZBLseamzdQ/zh-cn_image_0000002840745129.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A4B8133FA68BBDE33439B1CC1D9CFDDDB46DEDB248A4441F8489D7ADB5A4E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/oZdC6ZgqSkmHp5k6sXde9Q/zh-cn_image_0000002815578266.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0656FF459E172E73F81B14BF9D02E366B2ED3221074EA8F285259CE1996B8D04)
 
 **实现步骤**
 
@@ -1726,7 +1726,7 @@
               }
             } catch (err) {
               let error = err as BusinessError;
-              Logger.error(TAG, `handleParams err, code: ${error.code}, mesage: ${error.message}`);
+              Logger.error(TAG, `handleParams err, code: ${error.code}, message: ${error.message}`);
             }
           }
         }
@@ -1831,7 +1831,7 @@
 
    **图 14** 点击卡片跳转效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/JA2o8hSMQiGdhEZlQ_MkQQ/zh-cn_image_0000002840625139.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=520A7639DBC85310699D4BE037FC46ABFD6A9B1996E67A75C1CFDC4F3A9C3BCC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/kHCTPU4vS5OJ0-xfia7Cmg/zh-cn_image_0000002843858009.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=25FE4B7389EECC962367B9CEE16087F776A02478B5737DCD3F655A11393A04DE)
 
 ### 心动歌词卡片
 
@@ -1953,7 +1953,7 @@
 
    **图 15** 心动歌词卡片效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_MtPe6BfRNSHU2tUa_7C-Q/zh-cn_image_0000002812585284.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1772D6CD63B2E7717C2B640A369D236042C750A76930D374503CC46456136AF9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/kIbT1vxdTeqqx7bHefHwGQ/zh-cn_image_0000002843778029.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F22314875DE4BE450CACD8D15A3CC7D225D1D8CDFEBC32E219622AF0A7A7F5)
 
 ## 常见问题
 

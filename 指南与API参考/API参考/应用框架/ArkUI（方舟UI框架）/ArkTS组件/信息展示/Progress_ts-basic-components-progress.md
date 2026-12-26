@@ -481,7 +481,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n295H4DQQHa6ehqfiTIrNQ/zh-cn_image_0000002840747047.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=8973D1BFAA630F1462627931B09538A3CB5A009C2D4132DA3AA2737FE259133C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NakgXXlkTG6v4GAj_hKphw/zh-cn_image_0000002843779931.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0C770133945B903F8936E65B8D720C81491C02A8E56A76810C61FED005C1A9)
 
 ### 示例2（设置环形进度条属性）
 
@@ -513,7 +513,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/5Vy3pb7jQvW5p9Oi7ClszQ/zh-cn_image_0000002840627055.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A6F2F12ED9C16795D8B430723EC8D4A59A2EB42EE6F08FFE077D4FD300A13DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/uNtXlTpERzanoYmQS6Hilw/zh-cn_image_0000002815740140.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC202E47DC0956B5FE8E7AC216DC47885275CBB8664FA65939B7D93AF30EB44)
 
 ### 示例3（设置环形进度条动画）
 
@@ -542,7 +542,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/c8_Cjn8eRwmo7CHeCKc9rA/zh-cn_image_0000002812587200.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCA1128462B22E00B8B3DCF4DAAB110DE95CC124873031E02757EAEB451F3898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/WbjxPF8YQb-NWkt1x3xnIQ/zh-cn_image_0000002815580170.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E89D8CB94824417C686D8382D4250D2580E8761C20BED7F1D860944F3E93A6)
 
 ### 示例4（设置胶囊形进度条属性）
 
@@ -574,7 +574,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-8-OejxlTWW2DVIY1SMXeQ/zh-cn_image_0000002812747204.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=A045242A0C907CD321BFFF2F80610DA767A48DAEB3C770A5C25216C5297B6EED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WnWQnQc7Sz-_lQVbqrExYw/zh-cn_image_0000002843859913.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC41C4A5F7E4E3C4F48067B9AF61635202894C3D276E50CD4D3A67C289557EAD)
 
 ### 示例5（设置进度平滑动效）
 
@@ -618,7 +618,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/dSIyaFSaQHqetnMlUsDcsg/zh-cn_image_0000002840747049.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39C3EA2D55B388A35D3849083EA5F102C4E42E73007439025B4C67A10AA984F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ltO--PEATxeYqZJqn9uBIw/zh-cn_image_0000002843779933.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED603DCE15ADBC05D410AEDC4235DFC06437726FC4BC51D822D778E1D7C1076)
 
 ### 示例6（设置定制内容区）
 
@@ -700,7 +700,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/oZ_DpmVbSviZqVvEmxC6cA/zh-cn_image_0000002840627057.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=130498A4028709107E75E2069B641232D4B398956E8F3BF0FF75640103C2FD17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/jFvd9QmuTzC2EP9QXzvU4w/zh-cn_image_0000002815740142.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3AE528F7D84EF385F280D4D15A4269D9D50A0497603A9CE24C95AFECEE7DFFC)
 
 ### 示例7（设置隐私隐藏）
 
@@ -739,7 +739,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/FP28ROIiSpK5mn4L2V-KgQ/zh-cn_image_0000002812587202.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FA2E3AFF0365A8C2F1222362B2E152F09EAB89E75368C1F7A227B8F68CB2181)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/fr0Ee4NkQ8GXVfrOEM7JhA/zh-cn_image_0000002815580172.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4A3A44B939DB4BEAA3332412E62E4CBCD321F9E1CA6415EE526007749E23397)
 
 ### 示例8（设置Capsule进度条圆角半径）
 
@@ -778,7 +778,7 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/3rqbvQGOSaeXfAXgnQAZvg/zh-cn_image_0000002812747206.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=435BF6A79A0FD73921337E8316B15367B1DDB37F49F1BC1E4F78E8987C2019ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/rZOzxLcSQCSG6gRBdIdH4g/zh-cn_image_0000002843859915.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF3E71DEAFB4C7775262808A20647FDF2F87AF512DEF26C8B401A40882FC262E)
 
 ### 示例9（设置线性进度条和胶囊进度条属性）
 
@@ -812,5 +812,5 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/CNLFdnfnRYW28M9SVS99EQ/zh-cn_image_0000002840747051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083150Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EF23C0278BBEE087A2981740C88C071F6C43C9C055B0CEDCAB46B4D0C1494B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/yxTU1A-PRhGVeNRFKOV0xQ/zh-cn_image_0000002843779935.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=08071E5BDC4F40AE1E324D09D3888FE1FD8D885B785693C8638508B8E07650E3)
 

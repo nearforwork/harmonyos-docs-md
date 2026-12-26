@@ -56,7 +56,7 @@
 
 * 表示JSVM-API执行时的上下文，作为Native函数的参数传递给JSVM-API接口。
 
-* 退出Native侧插件时，JSVM_Env将失效，该事件通过回调传递给OH_JSVM_SetInstanceData接口。
+* 退出Native侧插件时，JSVM_Env将失效，该事件通过回调传递给OH_JSVM_SetInstanceData()接口。
 
 * 禁止缓存JSVM_Env，并禁止在不同Worker中传递JSVM_Env。
 
@@ -118,7 +118,7 @@ JSVM_Value的类型。包含了ECMAScript语言规范中定义的类型，其中
 
 **JSVM_CompileOptions**
 
-配合 OH_JSVM_CompileScriptWithOptions 接口使用，是其参数中 options 数组的元素类型。
+配合 OH_JSVM_CompileScriptWithOptions() 接口使用，是其参数中 options 数组的元素类型。
 
 其中：
 
@@ -242,11 +242,11 @@ JSVM_HandleScope 数据类型用于管理 JavaScript 对象的生命周期。它
 
 **JSVM_EscapableHandleScope**
 
-* 由 OH_JSVM_OpenEscapableHandleScope 接口创建，由 OH_JSVM_CloseEscapableHandleScope 接口关闭。
+* 由 OH_JSVM_OpenEscapableHandleScope() 接口创建，由 OH_JSVM_CloseEscapableHandleScope() 接口关闭。
 
 * 表示一种特殊类型的句柄范围，用于将在JSVM_EscapableHandleScope范围内创建的值返回给父scope。
 
-* 用于 OH_JSVM_EscapeHandle 接口，将 JSVM_EscapableHandleScope 范围内的值提升为 JavaScript 对象，以便在外部作用域使用。
+* 用于 OH_JSVM_EscapeHandle() 接口，将 JSVM_EscapableHandleScope 范围内的值提升为 JavaScript 对象，以便在外部作用域使用。
 
 **JSVM_Ref**
 
@@ -263,9 +263,9 @@ JSVM_HandleScope 数据类型用于管理 JavaScript 对象的生命周期。它
 
 * 存储了两个无符号64位整数的128位值，用它来标识JavaScript对象，确保它们属于某种类型。
 
-* 比OH_JSVM_Instanceof更强的类型检查，如果对象的原型被操纵，OH_JSVM_Instanceof可能会产生误报。
+* 比OH_JSVM_Instanceof()更强的类型检查，如果对象的原型被操纵，OH_JSVM_Instanceof()可能会产生误报。
 
-* JSVM_TypeTag 在与 OH_JSVM_Wrap 结合使用时最有用，因为它确保从包装对象检索的指针可以安全地转换为与先前应用于JavaScript对象的类型标签相对应的Native类型。
+* JSVM_TypeTag 在与 OH_JSVM_Wrap() 结合使用时最有用，因为它确保从包装对象检索的指针可以安全地转换为与先前应用于JavaScript对象的类型标签相对应的Native类型。
 
 ### 回调类型
 
@@ -273,7 +273,7 @@ JSVM-API包含以下回调类型：
 
 **JSVM_CallbackStruct**
 
-用户提供的 Native callback 的回调函数指针和数据，JSVM_CallbackStruct 将通过 JSVM-API 暴露给 JavaScript。例如，可以使用 OH_JSVM_CreateFunction 接口创建绑定到 Native callback 的 JS 函数，其中 Native callback 就是通过 JSVM_CallbackStruct 结构定义。除非在对象生命周期管理中有特殊要求，一般不在此 callback 中创建 handle 或者 callback scope。
+用户提供的 Native callback 的回调函数指针和数据，JSVM_CallbackStruct 将通过 JSVM-API 暴露给 JavaScript。例如，可以使用 OH_JSVM_CreateFunction() 接口创建绑定到 Native callback 的 JS 函数，其中 Native callback 就是通过 JSVM_CallbackStruct 结构定义。除非在对象生命周期管理中有特殊要求，一般不在此 callback 中创建 handle 或者 callback scope。
 
     typedef struct {
       JSVM_Value(*callback)(JSVM_Env env, JSVM_CallbackInfo info);
@@ -290,11 +290,11 @@ JSVM_CallbackStruct 指针类型的别名。
 
 **JSVM_CallbackInfo**
 
-用户定义的 Native callback，第一个参数类型是 JSVM_Env，第二个参数类型是 JSVM_CallbackInfo。JSVM_CallbackInfo 表示从 JS 侧调用到 Native 侧时携带的调用信息，如参数列表。在实现 Native callback 时，一般使用 OH_JSVM_GetCbInfo 接口从 JSVM_CallbackInfo 中获取调用信息。
+用户定义的 Native callback，第一个参数类型是 JSVM_Env，第二个参数类型是 JSVM_CallbackInfo。JSVM_CallbackInfo 表示从 JS 侧调用到 Native 侧时携带的调用信息，如参数列表。在实现 Native callback 时，一般使用 OH_JSVM_GetCbInfo() 接口从 JSVM_CallbackInfo 中获取调用信息。
 
-**JSVM_Finalize**
+**JSVM_Finalize()**
 
-函数指针，用于传入OH_JSVM_SetInstanceData、OH_JSVM_CreateExternal、OH_JSVM_Wrap等接口。JSVM_Finalize在对象被回收后会被调用，可用于在JavaScript对象被垃圾回收时释放Native对象。JSVM 不保证是否执行该回调函数，也不保证执行该回调函数的时机，**开发者不应依赖于该回调的执行时机**。
+函数指针，用于传入OH_JSVM_SetInstanceData()、OH_JSVM_CreateExternal()、OH_JSVM_Wrap()等接口。JSVM_Finalize()在对象被回收后会被调用，可用于在JavaScript对象被垃圾回收时释放Native对象。JSVM 不保证是否执行该回调函数，也不保证执行该回调函数的时机，**开发者不应依赖于该回调的执行时机**。
 
 写法如下：
 
@@ -377,7 +377,7 @@ JSVM_CallbackStruct 指针类型的别名。
 
 **JSVM_InitOptions 的使用描述**
 
-JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵活配置其行为。可以通过 OH_JSVM_GetVMInfo 接口获取当前 JSVM 版本所对应的 V8 引擎版本。JSVM 中可支持的选项范围与对应的 V8 引擎版本可支持的选项范围保持一致。OH_JSVM_GetVMInfo 接口的使用参考[使用JSVM-API接口获取JSVM API的版本号](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-about-version)。
+JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init() 时灵活配置其行为。可以通过 OH_JSVM_GetVMInfo() 接口获取当前 JSVM 版本所对应的 V8 引擎版本。JSVM 中可支持的选项范围与对应的 V8 引擎版本可支持的选项范围保持一致。OH_JSVM_GetVMInfo() 接口的使用参考[使用JSVM-API接口获取JSVM API的版本号](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-about-version)。
 > 注意
 >
 > * 建议开发者在没有特殊需求的情况下，仅使用JSVM内部的默认配置选项。
@@ -388,7 +388,7 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
 
     static void NormalInit(bool &vmInit) {
         if (!vmInit) {
-            // JSVM only need init once
+            // JSVM 仅需初始化一次
             JSVM_InitOptions initOptions;
             memset(&initOptions, 0, sizeof(initOptions));
             JSVM_Status cond = OH_JSVM_Init(&initOptions);
@@ -406,7 +406,7 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
 
     static void LowMemoryInit(bool &vmInit) {
         if (!vmInit) {
-            // JSVM only need init once
+            // JSVM 仅需初始化一次
             JSVM_InitOptions initOptions;
             int argc = 4;
             initOptions.argc = &argc;
@@ -427,7 +427,7 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
 
     static void LowGCFrequencyInit(bool &vmInit) {
         if (!vmInit) {
-            // JSVM only need init once
+            // JSVM 仅需初始化一次
             JSVM_InitOptions initOptions;
             int argc = 4;
             initOptions.argc = &argc;
@@ -491,7 +491,7 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
             // 2. 初始化低内存占用的 VM 平台：调用'LowMemoryInit'接口。
             // 3. 初始化低 GC 触发频次的 VM 平台：调用'LowGCFrequencyInit'接口。
             NormalInit(VM_INIT);
-            // create vm, and open vm scope
+            // 创建虚拟机，并打开虚拟机作用域
             JSVM_VM vm;
             JSVM_CreateVMOptions options;
             memset(&options, 0, sizeof(options));
@@ -508,14 +508,14 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
                 {"consoleinfo", NULL, &param[0], NULL, NULL, NULL, JSVM_DEFAULT},
                 {"add", NULL, &param[1], NULL, NULL, NULL, JSVM_DEFAULT},
             };
-            // create env, register native method, and open env scope
+            // 创建环境，注册native方法，并打开环境作用域
             JSVM_Env env;
             OH_JSVM_CreateEnv(vm, sizeof(descriptor) / sizeof(descriptor[0]), descriptor, &env);
 
             JSVM_EnvScope envScope;
             OH_JSVM_OpenEnvScope(env, &envScope);
 
-            // open handle scope
+            // 打开HandleScope作用域
             JSVM_HandleScope handleScope;
             OH_JSVM_OpenHandleScope(env, &handleScope);
 
@@ -524,19 +524,19 @@ JSVM 提供了多种配置选项，允许开发者在执行 OH_JSVM_Init 时灵�
                 let value = add(4.96, 5.28);\
                 consoleinfo('Result is:' + value);\
             }";
-            // compile js script
+            // 编译js脚本
             JSVM_Value sourceCodeValue;
             OH_JSVM_CreateStringUtf8(env, sourceCodeStr.c_str(), sourceCodeStr.size(), &sourceCodeValue);
             JSVM_Script script;
             OH_JSVM_CompileScript(env, sourceCodeValue, nullptr, 0, true, nullptr, &script);
             JSVM_Value result;
-            // run js script
+            // 执行js脚本
             OH_JSVM_RunScript(env, script, &result);
             JSVM_ValueType type;
             OH_JSVM_Typeof(env, result, &type);
             OH_LOG_INFO(LOG_APP, "JSVM API TEST type: %{public}d", type);
 
-            // exit vm and clean memory
+            // 退出虚拟机并清理内存
             OH_JSVM_CloseHandleScope(env, handleScope);
 
             OH_JSVM_CloseEnvScope(env, envScope);
@@ -727,13 +727,17 @@ cpp部分代码：
         JSVM_VM vm;
         JSVM_CreateVMOptions options;
         memset(&options, 0, sizeof(options));
-        options.isForSnapshotting = true;
+        if (dataPtr && *dataPtr && lengthPtr) {
+            options.snapshotBlobData = *dataPtr;
+            options.snapshotBlobSize = *lengthPtr;
+        }
         OH_JSVM_CreateVM(&options, &vm);
         JSVM_VMScope vmScope;
         OH_JSVM_OpenVMScope(vm, &vmScope);
 
         // 从快照中创建env
         JSVM_Env env;
+        OH_JSVM_CreateEnvFromSnapshot(vm, 0, &env);
         // 将native函数注册成js可调用的方法，hello_cb中记录该native方法的指针和参数等信息
         JSVM_PropertyDescriptor descriptors[] = {
             { "hello", NULL, &hello_cb, NULL, NULL, NULL, JSVM_DEFAULT }
@@ -795,7 +799,7 @@ RunWithOption: success: 1
 RunWithOrigin: success: 1
 ```
 
-OH_JSVM_CreateCodeCache接口用法可参考[使用code cache加速编译](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-about-code-cache)。
+OH_JSVM_CreateCodeCache()接口用法可参考[使用code cache加速编译](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-about-code-cache)。
 
 ### 使用 JSVM-API WebAssembly 接口编译 wasm module
 
@@ -857,7 +861,7 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
     OH_JSVM_IsError(env, error, &isError);
     OH_JSVM_ThrowTypeError(env, nullptr, "type error1");
 
-使用OH_JSVM_GetAndClearLastException后将异常信息以字符串形式打印。
+使用OH_JSVM_GetAndClearLastException()后将异常信息以字符串形式打印。
 
     if (status != JSVM_OK) // 当执行失败出现异常时
     {
@@ -903,10 +907,10 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
 |OH_JSVM_CloseEscapableHandleScope|关闭一个scope，在此scope范围外创建的对象不受父作用域保护。|
 |OH_JSVM_EscapeHandle|将JavaScript对象的句柄提升到外部作用域，确保在外部作用域中可以持续地使用该对象。|
 |OH_JSVM_CreateReference|以指定的引用计数为JavaScript对象创建一个新的引用，该引用将指向传入的对象，引用允许在不同的上下文中使用和共享对象，并且可以有效地监测对象的生命周期。|
-|OH_JSVM_DeleteReference|释放由OH_JSVM_CreateReference创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏。|
-|OH_JSVM_ReferenceRef|增加由OH_JSVM_CreateReference创建的引用的引用计数，以确保对象在有引用时不会被提前释放。|
-|OH_JSVM_ReferenceUnref|减少由OH_JSVM_CreateReference创建的引用的引用计数，以确保没有任何引用指向该对象时能正确地释放和回收。|
-|OH_JSVM_GetReferenceValue|返回由OH_JSVM_CreateReference创建的引用的对象。|
+|OH_JSVM_DeleteReference|释放由OH_JSVM_CreateReference()创建的引用，确保对象在不再被使用时能够被正确地释放和回收，避免内存泄漏。|
+|OH_JSVM_ReferenceRef|增加由OH_JSVM_CreateReference()创建的引用的引用计数，以确保对象在有引用时不会被提前释放。|
+|OH_JSVM_ReferenceUnref|减少由OH_JSVM_CreateReference()创建的引用的引用计数，以确保没有任何引用指向该对象时能正确地释放和回收。|
+|OH_JSVM_GetReferenceValue|返回由OH_JSVM_CreateReference()创建的引用的对象。|
 |OH_JSVM_RetainScript|持久化保存一个JSVM_Script，使其能够跨过当前scope使用。|
 |OH_JSVM_ReleaseScript|释放持久化保存过的JSVM_Script，释放之后JSVM_Script不再可用，应当置为空。|
 
@@ -931,7 +935,7 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
     JSVM_CALL(OH_JSVM_CloseEscapableHandleScope(env, scope));
     return escapee;
 
-通过OH_JSVM_CreateReference创建对象引用，并在使用完毕后释放。
+通过OH_JSVM_CreateReference()创建对象引用，并在使用完毕后释放。
 
     JSVM_Value obj = nullptr;
     OH_JSVM_CreateObject(env, &obj);
@@ -1086,7 +1090,7 @@ JSVM-API WebAssembly 接口提供了 WebAssembly 字节码编译、WebAssembly �
 |OH_JSVM_GetValueBigintInt64|获取给定JavaScript BigInt的Int64_t基础类型值。|
 |OH_JSVM_GetValueBigintUint64|获取给定JavaScript BigInt的Uint64_t基础类型值。|
 |OH_JSVM_GetValueBigintWords|获取给定JavaScript BigInt对象的底层数据，即BigInt数据的字词表示。|
-|OH_JSVM_GetValueExternal|获取先前传递给OH_JSVM_CreateExternal的外部数据指针。|
+|OH_JSVM_GetValueExternal|获取先前传递给OH_JSVM_CreateExternal()的外部数据指针。|
 |OH_JSVM_GetValueInt32|获取给定JavaScript number的Int32基础类型值。|
 |OH_JSVM_GetValueInt64|获取给定JavaScript number的Int64基础类型值。|
 |OH_JSVM_GetValueStringLatin1|获取给定JavaScript string对象的Latin1编码字符串。|
@@ -1260,7 +1264,7 @@ JS值操作和抽象操作。
     param.callback = SayHello;
     OH_JSVM_CreateFunction(env, "func", JSVM_AUTO_LENGTH, &param, &value);
     bool isConstructor = false;
-    OH_JSVM_IsConstructor(env, value, &isConstructor); // 这里isConstructor的值是true
+    OH_JSVM_IsConstructor(env, value, &isConstructor); // 这里isConstructor调用后的值是true
 
 判断传入的JS值是否为Map类型。
 
@@ -1295,7 +1299,7 @@ JS对象属性的增加、删除、获取和判断。
 **接口说明**
 
 |接口|功能说明|
-|:---------------------------|:---------------------------------------------------------------------------------------|
+|:---------------------------|:-----------------------------------------------------------------------------------------|
 |OH_JSVM_GetPropertyNames|获取给定对象的所有可枚举属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。|
 |OH_JSVM_GetAllPropertyNames|获取给定对象的所有可用属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。|
 |OH_JSVM_SetProperty|为给定对象设置一个属性。|
@@ -1303,9 +1307,9 @@ JS对象属性的增加、删除、获取和判断。
 |OH_JSVM_HasProperty|用给定的属性的名称，查询目标对象是否有此属性。|
 |OH_JSVM_DeleteProperty|用给定的属性的名称，删除目标对象属性。|
 |OH_JSVM_HasOwnProperty|检查目标对象是否具有指定的自有属性。|
-|OH_JSVM_SetNamedProperty|用给定的属性的名称为目标对象设置属性，此方法等效于使用从作为 utf8Name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_SetProperty。|
-|OH_JSVM_GetNamedProperty|用给定的属性的名称，检索目标对象的属性，此方法等效于使用从作为 utf8Name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_GetProperty。|
-|OH_JSVM_HasNamedProperty|用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为 utf8Name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_HasProperty。|
+|OH_JSVM_SetNamedProperty|用给定的属性的名称为目标对象设置属性，此方法等效于使用从作为 utf8name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_SetProperty()。|
+|OH_JSVM_GetNamedProperty|用给定的属性的名称，检索目标对象的属性，此方法等效于使用从作为 utf8name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_GetProperty()。|
+|OH_JSVM_HasNamedProperty|用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为 utf8name 传入的字符串创建的 JSVM_Value 调用 OH_JSVM_HasProperty()。|
 |OH_JSVM_SetElement|在给定对象的指定索引处设置元素。|
 |OH_JSVM_GetElement|获取给定对象指定索引处的元素。|
 |OH_JSVM_HasElement|若给定对象的指定索引处拥有属性，获取该元素。|
@@ -1475,7 +1479,7 @@ JS函数操作。
 |OH_JSVM_RemoveWrap|检索先前封装在 JavaScript 对象中的原生实例并移除封装。|
 |OH_JSVM_TypeTagObject|将 type_tag 指针的值与 JavaScript 对象或外部对象相关联。|
 |OH_JSVM_CheckObjectTypeTag|检查给定的类型标签是否与对象上的类型标签匹配。|
-|OH_JSVM_AddFinalizer|为对象添加 JSVM_Finalize 回调，以便在 JavaScript 对象被垃圾回收时调用来释放原生对象。|
+|OH_JSVM_AddFinalizer|为对象添加 JSVM_Finalize() 回调，以便在 JavaScript 对象被垃圾回收时调用来释放原生对象。|
 |OH_JSVM_DefineClassWithPropertyHandler|定义一个具有给定类名、构造函数、属性和回调处理程序的JavaScript类，并作为函数回调进行调用。属性操作包括getter、setter、deleter、enumerator等。|
 |OH_JSVM_DefineClassWithOptions|定义一个具有给定类名、构造函数、属性和回调处理程序、父类的JavaScript类，并根据传入的DefineClassOptions决定是否需要为所定义的Class设置属性代理、预留internal-field槽位、为class作为函数进行调用时设置函数回调。|
 
@@ -1594,7 +1598,7 @@ JS函数操作。
         // 该回调是由对象上的获取请求触发的
         char strValue[100];
         size_t size = 0;
-        OH_JSVM_GetValueStringUtf8(env, name, strValue, 300, &size);
+        OH_JSVM_GetValueStringUtf8(env, name, strValue, 100, &size);
         JSVM_Value newResult = nullptr;
         char newStr[] = "new return value hahaha from name listening";
         OH_JSVM_CreateStringUtf8(env, newStr, strlen(newStr), &newResult);
@@ -1616,7 +1620,7 @@ JS函数操作。
         // 该回调是由对象上的设置请求触发的
         char strValue[100];
         size_t size = 0;
-        OH_JSVM_GetValueStringUtf8(env, name, strValue, 300, &size);
+        OH_JSVM_GetValueStringUtf8(env, name, strValue, 100, &size);
         JSVM_Value newResult = nullptr;
         char newStr[] = "new return value hahaha from name listening";
         OH_JSVM_CreateStringUtf8(env, newStr, strlen(newStr), &newResult);
@@ -1638,7 +1642,7 @@ JS函数操作。
         // 该回调是由对象上的删除请求触发的
         char strValue[100];
         size_t size = 0;
-        OH_JSVM_GetValueStringUtf8(env, name, strValue, 300, &size);
+        OH_JSVM_GetValueStringUtf8(env, name, strValue, 100, &size);
         JSVM_Value newResult = nullptr;
         bool returnValue = false;
         OH_JSVM_GetBoolean(env, returnValue, &newResult);
@@ -2007,7 +2011,7 @@ JS函数操作。
 
     // 分别在调用OH_JSVM_AdjustExternalMemory前后来查看底层虚拟机视角下外部分配的内存大小
     int64_t result = 0;
-    OH_JSVM_AdjustExternalMemory(env, 0, &result); // 假设外部分配内存的变化不变
+    OH_JSVM_AdjustExternalMemory(env, 0, &result); // 假设外部分配内存的大小不变
     OH_LOG_INFO(LOG_APP, "Before AdjustExternalMemory: %{public}lld\n", result); // 得到调整前的数值
     // 调整外部分配的内存大小通知给底层虚拟机（此示例假设内存使用量增加）
     int64_t memoryIncrease = 1024 * 1024; // 增加 1 MB
@@ -2198,7 +2202,7 @@ JSON操作。
 
     static napi_value MyJSVMDemo([[maybe_unused]] napi_env _env, [[maybe_unused]] napi_callback_info _info) {
         std::thread t([]() {
-            // create vm, and open vm scope
+            // 创建虚拟机，并打开虚拟机作用域
             JSVM_VM vm;
             JSVM_CreateVMOptions options;
             memset(&options, 0, sizeof(options));
@@ -2211,12 +2215,12 @@ JSON操作。
             JSVM_PropertyDescriptor descriptor[] = {
                 {"napiIsCallable", NULL, &param[0], NULL, NULL, NULL, JSVM_DEFAULT},
             };
-            // create env, register native method, and open env scope
+            // 创建环境，注册native方法，并打开环境作用域
             JSVM_Env env;
             OH_JSVM_CreateEnv(vm, sizeof(descriptor) / sizeof(descriptor[0]), descriptor, &env);
             JSVM_EnvScope envScope;
             OH_JSVM_OpenEnvScope(env, &envScope);
-            // open handle scope
+            // 打开HandleScope作用域
             JSVM_HandleScope handleScope;
             OH_JSVM_OpenHandleScope(env, &handleScope);
             std::string sourceCodeStr = R"JS(
@@ -2227,18 +2231,18 @@ JSON操作。
             }
             let rst = napiIsCallable(addNumbers);
             )JS";
-            // compile js script
+            // 编译js脚本
             JSVM_Value sourceCodeValue;
             OH_JSVM_CreateStringUtf8(env, sourceCodeStr.c_str(), sourceCodeStr.size(), &sourceCodeValue);
             JSVM_Script script;
             OH_JSVM_CompileScript(env, sourceCodeValue, nullptr, 0, true, nullptr, &script);
             JSVM_Value result;
-            // run js script
+            // 执行js脚本
             OH_JSVM_RunScript(env, script, &result);
             JSVM_ValueType type;
             OH_JSVM_Typeof(env, result, &type);
             OH_LOG_INFO(LOG_APP, "JSVM API TEST type: %{public}d", type);
-            // exit vm and clean memory
+            // 退出虚拟机并清理内存
             OH_JSVM_CloseHandleScope(env, handleScope);
             OH_JSVM_CloseEnvScope(env, envScope);
             OH_JSVM_DestroyEnv(env);
@@ -2309,11 +2313,11 @@ Lock操作。
         if (aa == 0) {
             OH_JSVM_Init(nullptr);
             aa++;
-            // create vm
+            // 创建虚拟机
             JSVM_CreateVMOptions options;
             memset(&options, 0, sizeof(options));
             OH_JSVM_CreateVM(&options, &vm);
-            // create env
+            // 创建环境
             OH_JSVM_CreateEnv(vm, 0, nullptr, &env);
         }
 
@@ -2322,7 +2326,7 @@ Lock操作。
             JSVM_HandleScope handleScope;
             OH_JSVM_OpenHandleScope(env, &handleScope);
             JSVM_Value value;
-            JSVM_Status rst = OH_JSVM_CreateInt32(env, 32, &value); // 32: numerical value
+            JSVM_Status rst = OH_JSVM_CreateInt32(env, 32, &value); // 32: 数值
             if (rst == JSVM_OK) {
                 OH_LOG_INFO(LOG_APP, "JSVM:t1 OH_JSVM_CreateInt32 suc");
             } else {
@@ -2338,7 +2342,7 @@ Lock操作。
             JSVM_HandleScope handleScope;
             OH_JSVM_OpenHandleScope(env, &handleScope);
             JSVM_Value value;
-            JSVM_Status rst = OH_JSVM_CreateInt32(env, 32, &value); // 32: numerical value
+            JSVM_Status rst = OH_JSVM_CreateInt32(env, 32, &value); // 32: 数值
             if (rst == JSVM_OK) {
                 OH_LOG_INFO(LOG_APP, "JSVM:t2 OH_JSVM_CreateInt32 suc");
             } else {
@@ -2358,7 +2362,7 @@ Lock操作。
 
 **场景介绍**
 
-调用OH_JSVM_SetInstanceData接口，设置与当前运行的JSVM环境相关联的数据。
+调用OH_JSVM_SetInstanceData()接口，设置与当前运行的JSVM环境相关联的数据。
 
 **接口说明**
 
@@ -2419,7 +2423,6 @@ Lock操作。
         if (finalizeData) {
             InstanceData *data = reinterpret_cast<InstanceData *>(finalizeData);
             free(data);
-            *(InstanceData **)finalizeData = nullptr;
         }
     }
 
@@ -2475,7 +2478,7 @@ Lock操作。
 **接口说明**
 
 |接口|功能说明|
-|:-------------------------------|:----------------------------------------------------------------------------------------|
-|OH_JSVM_BackgroundDeserialize|在线程池中反序列化 JSVM_CodeCache，通过 OH_JSVM_ReleaseDeserializeResult 接口释放 JSVM_DeserializeResult。|
+|:-------------------------------|:------------------------------------------------------------------------------------------|
+|OH_JSVM_BackgroundDeserialize|在线程池中反序列化 JSVM_CodeCache，通过 OH_JSVM_ReleaseDeserializeResult() 接口释放 JSVM_DeserializeResult。|
 |OH_JSVM_ReleaseDeserializeResult|当 JSVM_DeserializeResult 不再被使用时进行释放。|
 

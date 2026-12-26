@@ -4,7 +4,7 @@
 
 **图1** 卡片进程模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/G91ovvXrQViwyqan0jANpg/zh-cn_image_0000002840745083.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC1B26C4FC7320E78EB5EAF206A1303206C680C750B4E5B3C4C294270C64E36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VIfWGsI7TsiVPqwjLVOf0w/zh-cn_image_0000002815578220.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3807EA17CA66FDF428742028F4E3635FEC0C4DC64F295B4100EDF809072148A)
 
 * 卡片使用方进程：显示卡片的宿主进程，例如桌面进程。
 * 卡片渲染服务进程：系统内统一加载渲染卡片UI的进程，所有卡片渲染在同一个进程内，不同的应用卡片通过虚拟机隔离。

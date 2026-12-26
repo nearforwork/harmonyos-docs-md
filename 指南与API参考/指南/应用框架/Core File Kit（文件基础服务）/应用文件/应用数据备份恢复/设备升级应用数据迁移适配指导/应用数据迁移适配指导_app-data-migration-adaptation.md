@@ -2,13 +2,13 @@
 
 ## 环境准备
 
-开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS NEXT Developer Beta1及之后版本。
+开发者需要通过OTA升级的形式，将终端设备升级到HarmonyOS 5.0及以上版本。
 
 |工具|版本|说明|
 |:-------------|:--------------------------------------|:---------------------------------------------------------------------------------------------------------|
-|"迁移调试"工具|205.0.0.115及之后版本|模拟验证数据迁移|
+|"迁移调试"工具|6.0.0.190及之后版本|模拟验证数据迁移|
 |DevEco Studio|DevEco Studio NEXT Developer Beta3及之后版本|请参考：[DevEco Studio使用指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-tools-overview)。|
-|Compatible SDK|5.0.0(12)|请参考：[版本说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-allversion)。|
+|Compatible SDK|5.0.0(12)及以上版本|请参考：[版本说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-allversion)。|
 
 ## 应用数据迁移适配流程
 
@@ -18,7 +18,7 @@
 
 ### BackupExtensionAbility的实现
 
-开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景中，onRestore回调接口中的参数**bundleVersion.name** 的**前缀** 为"**0.0.0.0**"。
+开发者可以在BackupExtension.ts文件中自定义类继承BackupExtensionAbility，通过重写其中的onBackup和onRestore方法，自定义应用数据的转换和迁移。终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景中，onRestore回调接口中的参数**bundleVersion.name** 的**前缀** 为"**0.0.0.0**"。
 > 注意
 >
 > **onRestore 接口是同步接口，其内部所有的异步操作请进行同步等待。**
@@ -27,13 +27,13 @@
 
 1. 在**entry/src/main/ets/**目录下，点击 **New > Directory** 创建**backupExtension**目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/l32y3sMBRbK0rmHrMuSxaw/zh-cn_image_0000002840745053.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9442D8B0B1545ADAE2EC215E95E35F1CB66698F889E606BDE84A59FA566176CB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/DIXloZzMQMGhRXW_Zrxwjg/zh-cn_image_0000002815578190.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=A37A73F31F91F89989DD60BFCA3181D6B14FAADC1D48716AD33D3DBA6F0271C2)
 2. 点击**entry/src/main/ets/backupExtension/**目录，点击 **New > File** 创建**BackupExtension.ets**文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/snjA-5QJSlyAxs5NZqlOMg/zh-cn_image_0000002840625061.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FE801F3F90BEBF42BC1E1E7D48EC91717AF1B81ED820FDB5E670C2BD23C59D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/fRjq2ZC2Ss6LjCKf_JfB2Q/zh-cn_image_0000002843857933.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AA9A11717C888B7A72CE54C9322A158B55D9C32A92C4FD65AF632CD1A14513C)
 3. 参考示例代码实现BackupExtensionAbility，应用的数据转换和迁移逻辑，请在指定位置填充实现。
 
-   终端设备从HarmonyOS升级到HarmonyOS NEXT中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](#apk应用沙箱目录与备份恢复目录映射关系)。
+   终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本中，会将原有APK应用沙箱目录中文件放置到HarmonyOS备份恢复目录。对应关系详见[APK应用沙箱目录与备份恢复目录映射关系](#apk应用沙箱目录与备份恢复目录映射关系)。
 
    ```ts
    import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
@@ -56,13 +56,13 @@
       */
      async onRestore (bundleVersion : BundleVersion): Promise<void> {
        console.info(TAG, `onRestore ok ${JSON.stringify(bundleVersion)}`);
-       //bundleVersion.name的前缀为"0.0.0.0"时，表示终端设备从HarmonyOS升级到HarmonyOS NEXT数据迁移场景
+       // bundleVersion.name的前缀为"0.0.0.0"时，表示终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本数据迁移场景
        if (bundleVersion.name.startsWith("0.0.0.0")){
-         // 在此处实现终端设备从HarmonyOS 4.x升级到HarmonyOS NEXT后，应用数据的转换和迁移
+         // 在此处实现终端设备从HarmonyOS 4.X升级到HarmonyOS 5.0及以上版本后，应用数据的转换和迁移
          // 涉及异步操作请进行同步等待
-         console.info(TAG, `HarmonyOS to HarmonyOS NEXT scenario`);
+         console.info(TAG, `HarmonyOS 4.X to HarmonyOS 5.0及以上版本 scenario`);
        } else {
-         // 在此处实现从HarmonyOS NEXT设备迁移到HarmonyOS NEXT设备后，应用数据的处理。无特殊要求，可以空实现
+         // 在此处实现从HarmonyOS 5.0及以上版本设备迁移到HarmonyOS 5.0及以上版本设备后，应用数据的处理。无特殊要求，可以空实现
          // 涉及异步操作请进行同步等待
          console.info(TAG, `Other scenario`);
        }

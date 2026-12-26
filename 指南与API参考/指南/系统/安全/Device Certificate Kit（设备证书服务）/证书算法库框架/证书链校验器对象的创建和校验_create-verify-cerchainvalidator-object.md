@@ -4,7 +4,7 @@
 
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/wCH2ZnPdRvSyK8hF10gmPA/zh-cn_image_0000002812585366.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CBEE5968AD4E385E98486EBF5DDBE5C2A7DFA5878414D8FD44DE841882D39F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/GbiKoFHrQ86r68w8QzUGIA/zh-cn_image_0000002843778111.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE2436D7F21E16C0BADA07DEA1FF6CE15B42C12A7679851A70D5DC44B61BBD3)
 
 开发者可以参考示例将已有的多个证书构建出证书链数据。
 

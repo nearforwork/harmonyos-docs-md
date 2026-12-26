@@ -43,11 +43,11 @@ Image Kit还提供了读取和[编辑图片EXIF信息](https://developer.huawei.
 
 **图1** 图片解码流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/7fnZeDRGSlmMv3kVf7StKw/zh-cn_image_0000002812745660.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E870F0E65CB7D551D770D8B29790246E078017928D42F49C0500F4DB8B2760D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/bjislvDLRzSGUFlm1_GwAw/zh-cn_image_0000002815738610.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5BABEAE2756B890ECF16B06227872FF5F2C6088526DED4BAA38FD1E426436BD)
 
 **图2** 图片编码流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/cJWfgsTcQ3akLp4u0Yz4kQ/zh-cn_image_0000002840745503.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=000EE2BC9EF5B71A52F74C6C131370283B6975635957BBBEE4C939A3B91661F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/3LsN7MYdRJe2riA8B6fuBQ/zh-cn_image_0000002815578640.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4808B1AA4CA37EF7E6A961E96EDDA63A880FDE1A40F2ED020E466400E2CF0A2E)
 
 ## 约束与限制
 

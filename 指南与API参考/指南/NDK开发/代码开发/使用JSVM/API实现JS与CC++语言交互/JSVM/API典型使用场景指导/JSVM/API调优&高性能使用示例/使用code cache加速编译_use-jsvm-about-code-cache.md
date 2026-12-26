@@ -5,8 +5,8 @@
 JSVM提供了生成并使用code cache加速编译过程的方法，其获取和使用分为下面几个部分：
 
 * 首先使用compile系列接口编译得到JSVM_Script
-* 使用OH_JSVM_CreateCodeCache接口，传递编译完成后生成的JSVM_Script
-* 将OH_JSVM_CreateCodeCache生成的code cache保存，等待下一次编译时，作为参数传入compile系列接口
+* 使用OH_JSVM_CreateCodeCache()接口，传递编译完成后生成的JSVM_Script
+* 将OH_JSVM_CreateCodeCache()生成的code cache保存，等待下一次编译时，作为参数传入compile系列接口
 
 通过上述流程，将会在使用code cache的那次编译中，极大减少编译时间，其原理为将编译完成的script序列化，然后使用code cache编译时就不再需要重新解析/编译已经被序列化的函数，只需要进行一次反序列化即可，这样编译就简化为了一次数据读取。
 
@@ -95,12 +95,12 @@ JSVM提供了生成并使用code cache加速编译过程的方法，其获取和
         return result;
     }
 
-    // Register a callback.
+    // 注册回调
     static JSVM_CallbackStruct param[] = {
         {.data = nullptr, .callback = UseCodeCache}
     };
     static JSVM_CallbackStruct *method = param;
-    // Register the C++ callback as a JSVM globalThis.UseCodeCache property for the JS to call.
+    // 将C++回调注册为JS可调用的globalThis.UseCodeCache属性
     static JSVM_PropertyDescriptor descriptor[] = {
         {"UseCodeCache", nullptr, method++, nullptr, nullptr, nullptr, JSVM_DEFAULT},
     };

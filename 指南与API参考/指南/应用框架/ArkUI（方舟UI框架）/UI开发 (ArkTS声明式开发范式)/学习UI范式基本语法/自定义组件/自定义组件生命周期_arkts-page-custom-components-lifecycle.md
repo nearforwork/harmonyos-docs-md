@@ -14,7 +14,7 @@
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wFEw0gUXTput2gDepmDTRg/zh-cn_image_0000002840624051.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7BDDD8290876C3688EE30528DBC8667133465C820F08EC7BA4D5F0BE552BB86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/3Hx55kOVRoyMuFAzhmVZlg/zh-cn_image_0000002815737154.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=580A94C5374F55B11FAC2DF194679585758C4ADE8F228A3238A31A25F97279E2)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/gme1q-dVQMK26nSyWxQl6A/zh-cn_image_0000002812584202.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FCF0904B6DBB5F79B4AEC940691ACDE722E4E7208FA3FB2C4424DF0F1DF4D96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/c-QmHlEyTeCXs2kG_xgpPw/zh-cn_image_0000002815577184.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=662EF4F62093A7AC3B932011729118C060FAA97BC14145904BE77AF834DC3425)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -168,5 +168,5 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/b8FvRYBwSVC1fc_7xVav8g/zh-cn_image_0000002812744204.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD40C6B7A906248744E71D1069BD9B1C5665A03CFA97A154EBD6B7876F5CBC3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Evg89-b5S4S_ttzvcKujew/zh-cn_image_0000002843856927.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EC68EE75B8E65E82C93CA31E329FC11747F5A09F1F7775F239AC3F08F93861)
 

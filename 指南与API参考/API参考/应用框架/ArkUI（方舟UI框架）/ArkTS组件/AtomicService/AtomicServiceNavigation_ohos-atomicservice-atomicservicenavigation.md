@@ -348,7 +348,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/QupCbGnaTV60etzGUuzIpg/zh-cn_image_0000002840747199.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=4504BFF49739082A8C8D99DE7F2EDA70E26C2E029ABB10BB7A213E885C844DDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zs0UQ5rGSneFsodC_VxfqA/zh-cn_image_0000002843780083.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101749Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3E1CC6D559613F1598514EED265681A27322922127B47013F520DE04120C97)
 
 ### 示例2（抽屉样式，宽屏场景下插入自定义布局）
 
@@ -489,7 +489,7 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/mR3F_aAOSpSzzRQJHH6Paw/zh-cn_image_0000002840627209.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89759AEA98A01C5AAAEF85266A23314C35A54C54B62F6019485D06B9EA9AEBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/U2Ia3f8wTCOEJF4T4C8PXg/zh-cn_image_0000002815740292.png?HW-CC-KV=V1&HW-CC-Date=20261225T101749Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FDDD79C3A4B83A54A5A5FBDBD4B51FEBE0A0771B993E0624B9DF751EBD568C)
 
 ### 示例3（侧边栏使用场景）
 
@@ -631,5 +631,5 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Os9s4JsBSIG1XDYUIvQ5Zg/zh-cn_image_0000002812587354.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ACAD2000E2F9CA3C26DE3D6856B7CB716D1E68879D98E35F11BA81421A50A9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/UfAHEggMQYe_WLzyWdVZxg/zh-cn_image_0000002815580322.png?HW-CC-KV=V1&HW-CC-Date=20261225T101749Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F4297A45AA6A9770B9467EB915B977C011FDD923BF8DA214B9638B2E2917A8)
 

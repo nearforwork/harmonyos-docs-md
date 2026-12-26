@@ -12,7 +12,7 @@
 
 进程、AbilityStage与UIAbility生命周期的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/a0iJxIV8S0evVAULWgN0dQ/zh-cn_image_0000002840743959.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE5374EF04F7EF0E27471015BD864FC749789A74FF82F52077AC97350626536)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/akfV6JXwS86TdAe0NVdXvw/zh-cn_image_0000002843776857.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E36D38ADECD0402B083A42A0595EDEC6C4C8EEB740A84A8412A23F2DCB17A8D)
 
 |阶段|触发时机|主要职责|
 |:-------------|:-------------------|:------------------------------|

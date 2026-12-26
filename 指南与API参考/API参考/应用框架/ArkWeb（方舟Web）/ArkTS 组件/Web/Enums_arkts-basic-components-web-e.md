@@ -253,7 +253,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 |名称|值|说明|可申请的权限|
 |:-----------------|:-----------------|:---------------------------------------|:--------------------------------------------------------------------------|
-|MidiSysex|TYPE_MIDI_SYSEX|MIDI SYSEX资源。 目前仅支持权限事件上报，MIDI设备的使用还未支持。|暂不支持申请使用MIDI(Musical Instrument Digital Interface)设备相关权限。|
+|MidiSysex|TYPE_MIDI_SYSEX|MIDI SYSEX资源。 目前仅支持权限事件上报，MIDI设备的使用还未支持。|暂不支持申请使用MIDI（Musical Instrument Digital Interface）设备相关权限。|
 |VIDEO_CAPTURE^10+^|TYPE_VIDEO_CAPTURE|视频捕获资源，例如相机。|相机权限：ohos.permission.CAMERA。|
 |AUDIO_CAPTURE^10+^|TYPE_AUDIO_CAPTURE|音频捕获资源，例如麦克风。|麦克风权限：ohos.permission.MICROPHONE。|
 |SENSOR^12+^|TYPE_SENSOR|传感器资源，例如加速度传感器。|加速度传感器权限：ohos.permission.ACCELEROMETER、 陀螺仪传感器权限：ohos.permission.GYROSCOPE。|
@@ -462,8 +462,6 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 应用中Web音频类型，用于控制Web音频的音频流类型和行为，帮助开发者根据应用场景优化音频体验，如支持网页游戏声音与系统音乐同时播放。
 
 **系统能力：** SystemCapability.Web.Webview.Core
-
-**参数：**
 
 |名称|值|说明|
 |:------|:-|:-------------------------------------------------------|

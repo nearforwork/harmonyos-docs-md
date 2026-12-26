@@ -6,7 +6,7 @@
 
 * 目标应用接收时，可便捷地处理视频内容。例如：将一个视频分享给畅连，发送给畅连好友。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/6wgTRgKjQ96X3SAJEHmpXw/zh-cn_image_0000002840746171.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=178BE87AA73B00462BD7C67C6D986F5645C9B1FB7AB0EC3F68372D790B35D955)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/JDbmOSlQQG2B5qPotgtGUw/zh-cn_image_0000002843779069.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=812888FF6AD66D669EE637DC443E8057C19091C0D9A56856F59DB6BEBFFBBDCE)
 
 ## 开发步骤
 

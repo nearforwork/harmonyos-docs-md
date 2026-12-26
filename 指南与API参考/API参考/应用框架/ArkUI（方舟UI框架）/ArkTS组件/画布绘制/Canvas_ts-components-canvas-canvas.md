@@ -225,7 +225,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/RKaTGumCT0W2zLcwoSTDAA/zh-cn_image_0000002812747218.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=73B8C309E862AC1C5E23786C195B462159E51F67F8AEACD094513F1F908F1E14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/M8kVQ2PDTd2MmKwRxO25Zg/zh-cn_image_0000002843859925.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D101E5B18CA0458F4F5D40068CDFB2450764FCDDFB7272C8E704D2D48DAC824)
 
 ### 示例2（使用DrawingRenderingContext中的方法）
 
@@ -257,7 +257,7 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/-zaDBx6JTxumMkrf3D_SLg/zh-cn_image_0000002840747061.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B67E0F1B7CFD0E3101F85B3E03FBFCC10E923D142987919326426646CEAAB59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/AdPu7lKSQ4SINNpOIMWP1Q/zh-cn_image_0000002843779945.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A08D0F4626A9AACAA895912A82E49E12EFCBEB5E5F44015BBC3E65D36C36D4)
 
 ### 示例3（使用attributeModifier动态设置Canvas组件的属性及方法）
 
@@ -346,7 +346,7 @@ struct attributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/fRAuFCZqRNalXyhzkLhivw/zh-cn_image_0000002840627069.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0EC72FE4EC96BEDA1248A7BE8A718E90B57BA42D2E442DB60971C563C1B278)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/APk3rZx9Q7ag1__l-Kq5DQ/zh-cn_image_0000002815740154.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90BDBD08E5DF91883CE4C1AAA9A688953187C46E84CE6466DB89C367C4F650A)
 
 ### 示例4（创建不缓存指令Canvas并进行绘制）
 
@@ -396,5 +396,5 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/gaZvm6VRRd-cjAyfBwJANg/zh-cn_image_0000002812587214.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF3ECDD142A97820E3852E262D276C59DFA3F532AEC61E23CBA3BDB261D6905)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/sDeCfrZxTfOgmZ1nR_LxCg/zh-cn_image_0000002815580184.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF21EE99FD6E1B1BE319142CA5E46564991CB246C203C0E544590DB1C001AAB)
 

@@ -106,7 +106,7 @@ struct toastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KZC2f9JUQPqFki6zusEcTA/zh-cn_image_0000002812746642.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA4A9DBBDDE10768035114C9839FC731220F3CDA9573B17BDB72A84BCE57056C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/8RQFqq-7QxKU2uMCPSNwhA/zh-cn_image_0000002843859361.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACAD64B8B0C066051151520B4C3F65862FA2FF7FE23F4E37CE0172D91857A312)
 
 ## promptAction.closeToast^18+^
 
@@ -158,7 +158,7 @@ Toast的选项。
 |message|string | [Resource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resource)|否|否|显示的文本信息。 **说明：** 默认字体为'Harmony Sans'，不支持设置其他字体。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |duration|number|否|是|设置Toast弹出的持续时间。 **单位：ms** 默认值：1500ms 取值范围：[1500, 10000]。若小于1500ms则取默认值，若大于10000ms则取上限值10000ms。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |bottom|string | number|否|是|设置Toast底部边框距离导航条的高度。软键盘拉起时，若bottom值过小且Toast会被遮挡，则自动避让至距离软键盘80vp处。 默认值：80vp **说明：** 当底部没有导航条时，bottom为设置弹窗底部边框距离窗口底部的高度。 设置对齐方式alignment后，bottom不生效。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
-|alignment^12+^|[Alignment](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#alignment)|否|是|对齐方式。默认值：undefined，当未设置alignment且存在导航条或软键盘时，Toast会自动根据导航条或软键盘位置进行调整，可参考bottom的说明。 **说明：** 不同alignment下，Toast位置对齐效果，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/JLadxH5iQKCCQYoDQqXF7w/zh-cn_image_0000002840746483.png?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=879AA4BE3EA5107E895D77193199C8C0EDB94CDDFE1FCE75F76A490E76FCF8F3) Toast的文本显示默认自左向右，不支持其他对齐方式。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
+|alignment^12+^|[Alignment](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#alignment)|否|是|对齐方式。默认值：undefined，当未设置alignment且存在导航条或软键盘时，Toast会自动根据导航条或软键盘位置进行调整，可参考bottom的说明。 **说明：** 不同alignment下，Toast位置对齐效果，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/1aqXrWfiTyqE2RJv_63nVQ/zh-cn_image_0000002843779381.png?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4DEA437F6F55D1B8BDB7B3494496E1AF0A65A269203632D657204D5FE872A95) Toast的文本显示默认自左向右，不支持其他对齐方式。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |offset^12+^|[Offset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#offset)|否|是|在对齐方式上的偏移。 默认值：{ dx: 0, dy: 0 }，默认没有偏移。 **说明：** 仅支持设置px类型的数值。如需设置其他类型的数值，应将其他类型转换为px类型后传入。例如，若需设置vp，应将其转换为px后传入。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |showMode^11+^|[ToastShowMode](#toastshowmode11)|否|是|设置Toast层级。 默认值：ToastShowMode.DEFAULT，默认显示在应用内。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |backgroundColor^12+^|[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)|否|是|Toast的背板颜色。 默认值：Color.Transparent **说明：** backgroundColor会与模糊属性backgroundBlurStyle叠加产生效果，如果不符合预期，可将backgroundBlurStyle设置为BlurStyle.NONE，即可取消模糊。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
@@ -855,11 +855,11 @@ struct toastExample {
 
 API version 11及之前Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/8oMqR0hRSg2sAdLujytfQQ/zh-cn_image_0000002840626495.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2AEB3634534639693EB374C8ED5FB83D11BD8FF6155935FC44D8F48ED7CB1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/h9p4KGBTShGXzin5sBdvIg/zh-cn_image_0000002815739590.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=83C2816963B2D85312D6996E0AD3900ECBD1A6D6E1BD0DA8AF9EFAF4D831A252)
 
 API version 12及之后Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/1Uy8U_eBQ4247Wrw2XRbTg/zh-cn_image_0000002812586640.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0609A2809F25649014E92CAF321D871FE9AA1B147048DDF6EE6B40CB124D97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/EAAvbPMzTB6s6HO4TMGowA/zh-cn_image_0000002815579620.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAFD199148C0B99DD2358332DDC7AFD2CBF3AFC6D6A59D674B69145043A0562B)
 
 ## promptAction.showDialog^(deprecated)^
 
@@ -926,7 +926,7 @@ promptAction.showDialog({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/xHbmopAMRxuQpkfy6ZEc0Q/zh-cn_image_0000002812746644.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A14357F25F0CA37A6374E0264B029817DAE045733F052A21D2B77D5DDFB5CC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/XFr24KvsQ7iNMV6c5BqBKQ/zh-cn_image_0000002843859363.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39A37BEF4F496914459D01114A70B20C3B8D44B377C8236A50BCE7F98C8672E)
 
 ## promptAction.showDialog^(deprecated)^
 
@@ -995,7 +995,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YrdD4YIcSIGmU2KENbrEwg/zh-cn_image_0000002840746485.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=2174F96E5172D4F50F29E9D5AB106549918691CF18EC5872DABACDF0001DA934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/3WpNeOgeSwugL6bFmdkVhw/zh-cn_image_0000002843779383.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4CC031A79B7F3A733ED64D752FE5BB516F7E031FE9E98D8EB2507DDC3628149)
 
 当弹窗的showInSubWindow属性为true时，弹窗可显示在窗口外。
 
@@ -1033,7 +1033,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LBSekcFhRc6Gxrh7zI0ZOw/zh-cn_image_0000002840626497.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9B2B98A7412F50169C865F262D32119D8F31A3FAAECED0646CB25473BB9567B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/72-LdoxNTw-00NIwLXuqTg/zh-cn_image_0000002815739592.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4375B47F21CB5729EA943D7896D998F3085A91E440BBD3EAEBCD5D2C5B15321)
 
 从API version 19开始，该示例通过调用[ShowDialogOptions](#showdialogoptions)中的onDidAppear、onDidDisappear、onWillAppear和onWillDisappear属性展示了弹窗生命周期的相关接口的使用方法。
 
@@ -1096,7 +1096,7 @@ struct DialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/9jC3E0OdQiip96rVg3G22Q/zh-cn_image_0000002812586642.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=B55AD3892938D0DF89B3D25AC5FC40196C19472CD4072B971CA047E855B71179)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/S2PHXDXtR3mYDa8pWCvr8g/zh-cn_image_0000002815579622.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9745D4E70ACD4668805736462B2B305E15D8E9FE73DE695CC7418A662C790CE7)
 
 ## promptAction.showActionMenu^(deprecated)^
 
@@ -1164,7 +1164,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/9pHQyekNTSO9VnFCGfODbg/zh-cn_image_0000002812746646.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=86C6C31CC4B0010A08492D4FC63D240AC57F73D3C18F5EE5EFE298EE5F21BD8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/scuTk-9BQAWKNTsSUgwzHQ/zh-cn_image_0000002843859365.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB3DBC058EE05997E4700CA3FDFD84258AC1E941720796889B229CE24A15E79)
 
 **示例：2**
 
@@ -1239,7 +1239,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0mxkTEAORvWF6MqalEOo-A/zh-cn_image_0000002840746487.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC4C8E5394556B608E1DB259AAB6C9FB0FDE66C68EEF75281C5D723660DA808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/z_do1hmOQhKFWy50tp8zZA/zh-cn_image_0000002843779385.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=658F6A022B60431374C6F9038EC0A4A4B4B53326E64042FB01F1FA67C1B5384F)
 
 ## promptAction.showActionMenu^(deprecated)^
 
@@ -1305,7 +1305,7 @@ promptAction.showActionMenu({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/f9_zok84SyKhz3H_ucZ-Bw/zh-cn_image_0000002840626499.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=68F4F812A861CC686BEE499C51ADEC8782FFE54F5A47D13DD7B21AB3464B48A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/2ZQ_bPuZRKyV_ceRexfC5w/zh-cn_image_0000002815739594.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9FFA2AFB59324E2546FC2E523DB8306BF2F9EF002584178E80CEAABBD14BE6)
 
 ## promptAction.openCustomDialog^(deprecated)^
 
@@ -1502,7 +1502,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/9VZKtszwTFmnYRt0FKmUXg/zh-cn_image_0000002812586644.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCBC355015E9AE476C468D6C0897DE1B713FFDAEDF1F112637A5F7A14DFFD55C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/BTB0alCjRJu35ErDVsccCg/zh-cn_image_0000002815579624.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A308A3C0DB3F16FA5141CFAF7670C99A46A88BDDB71B06EE9A623BA1AB101AFA)
 
 该示例实现了一个页面内的弹窗。
 > 说明
@@ -1591,7 +1591,7 @@ struct Next {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/e3InPWkqT7elv7no60gWsw/zh-cn_image_0000002812746648.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A8FCF11EC48E9F9DFA20AE8D52B3C5D6ECD2EE07B520FC676FDA62436D7D21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/gA4AC1P2Ts6-yC85xIlbFQ/zh-cn_image_0000002843859367.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6E1292369CDB8B1FEE53A6B4B2BDC113905BCCC9F8C29ED1DCDD8A7742F36DF)
 
 ## promptAction.closeCustomDialog^(deprecated)^
 

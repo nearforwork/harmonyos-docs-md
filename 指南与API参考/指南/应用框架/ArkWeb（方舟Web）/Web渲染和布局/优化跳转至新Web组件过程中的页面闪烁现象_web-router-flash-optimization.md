@@ -6,7 +6,7 @@
 
 使用Navigation等路由策略导航至Web组件页面时，通常根据网页的回调通知判断是否隐藏系统导航栏。若决定隐藏，Web组件布局会进行调整。这一布局调整过程可简化为如下四个阶段：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/UlmBp72rRiyi8o9hAiaHJw/zh-cn_image_0000002812745142.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C4696E641E30165D7EBBDC5C1EF1DCA75A3E940D1C47C1863AF36694D0BC70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/oHDM8rVHQ_CxP4HGzUkJTg/zh-cn_image_0000002815738094.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9CCD81270E43D9B4CE6D5DEA9404C036BEDDD10D7B4142DCD78AE75B3A294F1)
 
 图中四个状态的说明（从左至右）：
 

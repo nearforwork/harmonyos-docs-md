@@ -14,10 +14,10 @@
 
 1. 将Symbol图标资源（TTF文件，设计规范参见[图标设计文档](https://developer.huawei.com/consumer/cn/doc/design-guides/system-icons-0000001929854962#section26702397263)）与动效参数资源（JSON文件）放入entry/src/main/resources/rawfile目录下，可在此目录下新建子目录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/VickY6dMSnSDWQ1N5x29ug/zh-cn_image_0000002840625189.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D7F04E028195E9600F58594D634EA2A50C7649606742AFF0FA1338D23A3879)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/zPMmSqTLS5u1eqXwtT789A/zh-cn_image_0000002843858059.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC6D7815643A456FF618409A61888649F806BAF6247CABF5FAC7107B03FB4FEA)
 2. 多语言场景，在entry/src/main/resources目录中对应语言目录下的string.json文件中配置对应的Symbol图标Unicode值。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/IqDaADwcSiStLfofoQZ9NQ/zh-cn_image_0000002812585334.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A882DB31C2AB9D254940901C7C0760C6D59FFD25BE03DA0CBAC4C7DFD8297150)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mNhi0pVdTJ-AMtZDfKPNeA/zh-cn_image_0000002843778079.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF26703F76DFDDEBF13BCFC5375BC07332F95ABBF9FA277FA3BA5248D329EA50)
 
    ```json
    {
@@ -62,5 +62,5 @@
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/SYUfoWgNQKiKYL6ClKYaJg/zh-cn_image_0000002812745336.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=13D33737497359ABE031881377A92EB077AFA939A178BE16E3C8C3E215B07913)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/YFPh2j5oSDuKJi8-K97pRQ/zh-cn_image_0000002815738288.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=34820D0974A49312B7CE13AB2D3756694ADAF8F2DC2C5E070B81CDA9023BAAEF)
 

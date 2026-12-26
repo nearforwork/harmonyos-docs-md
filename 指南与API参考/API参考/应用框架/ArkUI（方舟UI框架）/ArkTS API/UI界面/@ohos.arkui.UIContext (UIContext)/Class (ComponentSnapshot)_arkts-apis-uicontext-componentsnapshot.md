@@ -91,7 +91,7 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/vVaFjENQRAGOBVqVaosrvQ/zh-cn_image_0000002812586598.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD53CA18B17B28FBBAADA684A94381FFD04AF3B6BE335069636CBF116605F3D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/tNLgOk7mTqyZ36K633k4hQ/zh-cn_image_0000002815579580.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=47CE4221CD5B3149B3F05DC66245DE716FF793F0DD817BC95784D2059E183430)
 
 ## get^12+^
 

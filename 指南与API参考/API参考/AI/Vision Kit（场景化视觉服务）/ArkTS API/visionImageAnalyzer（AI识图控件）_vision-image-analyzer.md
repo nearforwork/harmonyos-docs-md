@@ -276,7 +276,7 @@ struct ImageDemo {
 
 示例图如下，AIButton离底部300vp
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/mRI_750bQk2Qtv2Oqt8U5g/zh-cn_image_0000002840628091.png?HW-CC-KV=V1&HW-CC-Date=20261221T083120Z&HW-CC-Expire=31536000000&HW-CC-Sign=41281DE3DDCFD52E06EB34EBC53BD27F464526E5595124358BA876CBE1DE65E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/a-xA8Wj5TUWIw2k5BMSxxg/zh-cn_image_0000002815741172.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9ECB0623359F76699645246FE1BCF38AAD01E2944116ABA4BCAC5413692CACA)
 
 ### setAIButtonVisibility
 
@@ -329,7 +329,7 @@ struct ImageDemo {
 
 AIButton可见时如下图所示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bgg8TFTmQ46XIynJK49IjA/zh-cn_image_0000002812588232.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083120Z&HW-CC-Expire=31536000000&HW-CC-Sign=5335F4AC746A2D651C133DFC3BA011084E798B523FAB398C106119EF313FFD96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/napL4FaGSOiM98kvDz7Q5w/zh-cn_image_0000002815581202.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8360B231098703FB640030B01010ACC5EB37FD887408E7A32B8727E5038ECF9)
 
 ### setCustomTextMenuItems
 
@@ -390,7 +390,7 @@ struct ImageDemo {
 
 示例如下图所示，菜单右侧增加自定义菜单项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/APLU8mi5QniOVTp9N9OQMQ/zh-cn_image_0000002812748236.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083120Z&HW-CC-Expire=31536000000&HW-CC-Sign=899F41227571CA1DA295740054541D7B95E902CA67C14661C40D19970B96751E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/rdI0NUIGSo-PFYkJGpvgOA/zh-cn_image_0000002843860943.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B15EBBB8916FFBC15C9EA4F0D9A7E9827757A6BF6065FFB66E2C9D54889017)
 
 ### startSubjectAnalyzer
 

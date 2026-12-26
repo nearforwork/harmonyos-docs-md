@@ -196,5 +196,5 @@ struct RotationGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/7RSolJl_TrGFhOQocL0Evw/zh-cn_image_0000002840626677.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=691D99533DF8755697836BEF4652EB423E292B4B4285636178B9369AD15DD704)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/A4HIaKuKTZCrkbjkvnJoZg/zh-cn_image_0000002815739768.png?HW-CC-KV=V1&HW-CC-Date=20261225T101753Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CDC32C95ACC8A78A7A426AF24FA47573540A9E44A9A122275AE677E99AE3F02)
 

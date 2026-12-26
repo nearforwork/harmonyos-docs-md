@@ -262,7 +262,7 @@ struct StepperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/i_AC8ZmZTxir2p83hfF-yg/zh-cn_image_0000002840627329.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083148Z&HW-CC-Expire=31536000000&HW-CC-Sign=481AFCE22C08F9B69DC9B82FD27FBC38678C0511A9F3FAA1E7C1BB1D1E908843)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/6KyvfZXgT_aVk0zwd9mNjA/zh-cn_image_0000002815740412.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101743Z&HW-CC-Expire=31536000000&HW-CC-Sign=265BAA00ECE84308B533A5576A0B89CF6783DBD30639B6D469F39C97D0CF82CC)
 
 ### 示例2（使用Swiper替代Stepper）
 

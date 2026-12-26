@@ -36,13 +36,13 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 
 4. 创建解码输入和输出子线程，启动解码播放流程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/X_6r7vuGSAexqmxvuk5KXQ/zh-cn_image_0000002812745600.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5541E339E9CE1F71C75042B883329B6001D2D048CF0AEBF357C4CAE4853B256)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/yTsiNdtNT9W1f4OkUsJXtA/zh-cn_image_0000002815738550.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=33E0209CD9EBB3BA14DCF18CF4D7A579E28B48147EF2ADB9363DF810F48B3266)
 5. 输入子线程通过[OH_AVCodecCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-codecbase-oh-avcodeccallback)中的OnNeedInputBuffer异步回调函数指针获取可用的AVBuffer后，从解封装器中读取视频数据提交给解码器；实现向解码器输入待解码的视频数据。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/9LFH72QDSHa3Ee7ttvI0hg/zh-cn_image_0000002840745443.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=F50A54AFD43EB5FA31C70F8F82D48217766A3574A17EF4C7193FA2EE1C557208)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/04-jv02tSyOtF3IoDaH6kg/zh-cn_image_0000002815578580.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=24421D6C2F13AE4730D2DE6F8C3A2BCFBE0DCAC7E44F5605317FDB8869C66382)
 6. 解码输出子线程通过OnNeedOutputBuffer拿到解码后的帧数据，进行[音画同步](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-synchronization)处理后，通知解码器在Surface上完成渲染。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/23Xo6LD_RdGfr3aFMjdXMw/zh-cn_image_0000002840625455.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3BFEB75D0C2219152175500CD45996E21CEA212F778A609EC2B78ECC196CDEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/eoKkmo5ESEmnxKeO-wIeYA/zh-cn_image_0000002843858323.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=16ADE6BB2218F71553A149AE76251F93846CA799F9168D569B8A55EF2834051F)
 
 ### 开发步骤
 
@@ -198,7 +198,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
    >
    > 在Native侧可通过[OH_NativeWindow_NativeWindowSetScalingModeV2()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-external-window-h#oh_nativewindow_nativewindowsetscalingmodev2)接口设置XComponent的画面渲染缩放模式，通过设置[OHScalingModeV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-external-window-h#ohscalingmodev2)参数可选择按视频比例缩放画面播放或拉伸缩放以匹配视频窗口大小。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/_RTO63EASlm9tF6qrImgMg/zh-cn_image_0000002812585598.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DDF81AC962C9FC509394004E1E074EA2821FDA6B86E56B3F4F848BB168A26B1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/6hRlCpShQgeA9uewQTycWg/zh-cn_image_0000002843778343.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=465BC302D40405B361C3A3C50E17B3D498E72C4C35BD306E7C1051019CEA784E)
 
 ### 开发步骤
 
@@ -251,7 +251,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 
 暂停播放通过阻塞输入和输出子线程实现。阻塞后输入子线程停止提交数据到解码器，输出子线程停止向Surface提供视频帧数据，达到暂停播放的效果。继续播放则是取消输入和输出子线程的阻塞状态，从而恢复播放状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Srqi8QayTkWgo6Xxk5vbTA/zh-cn_image_0000002812745602.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDB1E5322AAD859D7F5040235A92F2200227C72FA9110518EB06D38D556514AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/12hg5c6PReOYNaaGhiJwDQ/zh-cn_image_0000002815738552.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BBA64853618280D04DD89508E897B389EB78024203EBEA729248330FA872743)
 
 ### 开发步骤
 
@@ -331,7 +331,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 >
 > 除跳转到指定时间的上一个关键帧外，也可以选择其它跳转模式（例如跳转到下一个关键帧），具体可参考[OH_AVSeekMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avcodec-base-h#oh_avseekmode)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/hRMHR7RtRQiqLy6pAC1Ing/zh-cn_image_0000002840745445.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EBF88BC3AB3166FE5EB45CB091EDDC132485574BAC2D6D0E1B4FB6F28314965)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wQkwqib2TaetBolUsnVr1A/zh-cn_image_0000002815578582.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D500EBFF8BE7EDA8A5402E6E71289833C4F67AC8CA5D3E730DCFF2E6C34847)
 
 ### 开发步骤
 
@@ -406,7 +406,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 2. 使用解封装器seek到首帧，即时间点为0的位置。
 3. 从解封装器中拿到首帧数据，实现循环播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/F2tyb27vQAO0ZASLwaVaEQ/zh-cn_image_0000002840625457.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=8951D7313618ACBD9423652C1493002ECF001759D308451C79CAF41A8493CD94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/GB-FXMYaSO2YlDdwMJN4rQ/zh-cn_image_0000002843858325.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=D10DE5AA429B6DEC3F67B907779A4C8445B07DBDB97EA123A91633F132104B20)
 
 ### 开发步骤
 
@@ -461,7 +461,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 
 先设置音频播放速度，音频帧渲染速度变化后，视频帧根据[音画同步](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-video-synchronization)功能，进行同步追帧，实现倍速播放效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/oJjFu3w7SMmKaaxJsqtVCA/zh-cn_image_0000002812585600.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=1801ECFACEC029B24E9A75A08230014D8775A253864A08742B3C3A631CEAE59D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/dsfgmGfwTTmTWV2etYciMw/zh-cn_image_0000002843778345.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87B375BC5C7A2DA46E32211D6ABE9BF880A599ECDD92C8DF518DCA6DD69597B)
 
 ### 开发步骤
 
@@ -518,7 +518,7 @@ Surface模式视频解码播放是通过调用系统AVCodec模块的能力实现
 2. 释放当前视频的解码资源，包括解码器和解封装器。
 3. 使用切换后的视频重新创建解码资源和解码子线程，具体请参考视频播放章节的[实现原理](#视频播放实现原理)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/pTSxIqoyTGuPutoQB4PKBA/zh-cn_image_0000002812745604.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BA39924B84C4037B92B8D8EA6CDD407967FA381E9F47148AF6D1DAF5BED95B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/njqtgIz-QcylTB0-wg02Xg/zh-cn_image_0000002815738554.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D8678DA8C0890140EBF7E7E06F71C4D53DC4AA4A6F264BB9947B0D824224EF)
 
 ### 开发步骤
 

@@ -6,7 +6,7 @@
 
 ## 开发步骤
 
-接口具体说明请参考[getDisplayCountry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#getdisplaycountry9)和[getDisplayLanguage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#getdisplaylanguage9)的API文档。
+接口具体说明请参考[getDisplayCountry()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#getdisplaycountry9)和[getDisplayLanguage()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-i18n#getdisplaylanguage9)的API文档。
 
 1. 导入模块。
 

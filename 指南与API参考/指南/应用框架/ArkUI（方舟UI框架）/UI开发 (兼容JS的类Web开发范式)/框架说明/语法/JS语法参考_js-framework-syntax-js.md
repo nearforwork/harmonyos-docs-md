@@ -222,7 +222,7 @@ JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语�
    };
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-7k8f90cSG6KNjt4pMSnEQ/zh-cn_image_0000002840624851.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8C594005B26E423AC3E74195A9F4D3DCA90B21C1181634BD0C733929AEFFF6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/e7tXD8k_QaSjej4kOx682A/zh-cn_image_0000002843857723.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DC61D8F18BED6FD05C861B78A1906FCBACF9BB6BD5519FC229FCCCE38AC78C)
 
 ## 获取ViewModel
 
@@ -248,7 +248,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/pc3k6JNnTOSx-YqiYdf8eg/zh-cn_image_0000002812584998.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F827E1D7360FBC53BC916A8A28B35F9D3FF607BB504BCD34E67F4507450C20B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/n6z4NTq4T6S5U4WWSIzhbg/zh-cn_image_0000002843777741.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AE117E8AD85047FECDA016066ACC06B8BBFEAAAC4666556A20AACF457325E6)
 
 自定义parent组件：
 
@@ -306,5 +306,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/o9if97OsTYOyRK_vJq9n8g/zh-cn_image_0000002812745000.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=4201E8FF8A46F0E185DE07EC39FA4085FB9381A293FCD93D23CFF4FC6F41D5D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/D4qfsRdnSX-GrspNpNx0EA/zh-cn_image_0000002815737952.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D98C8BBA842ED3C13B90BC42DC27324F5B7EC7B6BA2B146339E06DA28157FBB0)
 

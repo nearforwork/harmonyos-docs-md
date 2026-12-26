@@ -12,7 +12,7 @@
 
 Popup气泡的默认显示区域是绑定组件以外的窗口区域（如下图所示），框架内部会根据可用空间自动调整气泡位置，而非严格按照开发者设置的placement位置显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PEgxa6sVSrmF55R9qWw7qQ/zh-cn_image_0000002812585084.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=51D02555047EA9D8E59DE001079BF3DF90269AECA7AF9B0C61D19B0520E19C3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/wfHY7PnkSKGVtELSXCysCA/zh-cn_image_0000002843777827.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96029ADF22A2009C6471AD5A9716C2167FAF01BA2555F1DD91AEF67C1080C58)
 
 Popup气泡优先在开发者设置的placement位置显示，当空间不足时会按以下策略自动避让：
 

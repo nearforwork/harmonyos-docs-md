@@ -34,7 +34,7 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Bdq2YQQyTD211NL-qQH10w/zh-cn_image_0000002812744880.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F3D53A3F94F7C6D33D75ABD5591A70E78FB6014F624BDC99A5202CE570B300)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/AZDrE-SJRqK5diEpDacMsw/zh-cn_image_0000002815737832.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BDF61BF0B58385629FABBB8DF8828FB20D11538364C7EF183F2699751FFB267)
 
 ## 实现粒子发射器
 
@@ -55,7 +55,7 @@ Particle(...).width(300).height(300).emitter(this.emitterProperties) // 动态�
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Jt1KZlE8RNC-89ZVMxRvYg/zh-cn_image_0000002840744725.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE5E57E9EDA599D2C73D4EECC8CFD2D61586A7C7656945F89DAEFF4266E82E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/DssHHyWeT_GJDeUI69GLQw/zh-cn_image_0000002815577862.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1510937C0B2FF3790E5C00CAE605EDCB05C7854E50B99F167DD4BF5AA4948B6)
 
 ## 设置粒子颜色
 
@@ -70,11 +70,11 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uYF-SNv7SxSgNi67JnsPgw/zh-cn_image_0000002840624733.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F02C7ED60BB25781A5C6CD29BDC4917DF053B5E65D606E521DBEE4C1CBFA850)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/J6fnwe0PQkCmVExOSwIkzQ/zh-cn_image_0000002843857605.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=15B6D0426CC18B064403A4DC3FB7AFC8CE46630A278DDCE411E0F0A378443471)
 
 ## 粒子的生命周期
 
-粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-particle-animation#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
+从API版本18开始，支持设置粒子的生命周期。粒子的生命周期（Lifecycle）是粒子从生成至消亡的整个过程，用于确定粒子的存活时间长度。粒子的生命周期可通过设置[EmitterParticleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-particle-animation#emitterparticleoptions18)的lifetime和lifetimeRange属性来指定。
 
 ```ts
 // ...
@@ -94,7 +94,7 @@ color: {
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/MLFFHGjDRMqkhq3b9T25mQ/zh-cn_image_0000002812584880.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCE7F6846946E5E92313A806F3BBE22E53F7D0A82543DE3D00ED3470EDE369F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Hnju-gMiTb-PF-PSsQ6zxA/zh-cn_image_0000002843777623.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=266D4E6A13689FA456BD0E48FFD923A47872BE6F3C069595A2DD189F715D65AD)
 
 ## 设置粒子扰动场
 
@@ -149,5 +149,5 @@ Particle({ particles: [
 // ...
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BHDb006aSVWkInnZWeGKvw/zh-cn_image_0000002812744882.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB9EC455B718546D714AB1DA64A9FEC6E6FFB05AE471D2376D97C25B5C1E1504)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/WHCcHjH9SoubX4M4yqR-9Q/zh-cn_image_0000002815737834.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9B0D759EB97D5442635C977940B0DD9058AA0B34B85EB0ECF64D2B16FAA962)
 

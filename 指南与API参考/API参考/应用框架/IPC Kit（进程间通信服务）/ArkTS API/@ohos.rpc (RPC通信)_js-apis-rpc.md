@@ -302,7 +302,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 try {
   let data = rpc.MessageSequence.create();
   // 将接口描述符写入MessageSequence对象
-  data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -347,7 +347,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 try {
   let data = rpc.MessageSequence.create();
-  data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
   let interfaceToken = data.readInterfaceToken();
   hilog.info(0x0000, 'testTag', 'RpcServer: interfaceToken is ' + interfaceToken);
 } catch (error) {
@@ -541,8 +541,8 @@ import { BusinessError } from '@kit.BasicServicesKit';
 try {
   let data = rpc.MessageSequence.create();
   data.setCapacity(100);
-  let getWritableBytes = data.getWritableBytes();
-  hilog.info(0x0000, 'testTag', 'RpcServer: getWritableBytes is ' + getWritableBytes);
+  let result = data.getWritableBytes();
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -3043,7 +3043,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -3146,9 +3145,9 @@ try {
   let parcelable = new MyParcelable(1, 'aaa');
   let parcelable2 = new MyParcelable(2, 'bbb');
   let parcelable3 = new MyParcelable(3, 'ccc');
-  let a = [parcelable, parcelable2, parcelable3];
+  let writeArray = [parcelable, parcelable2, parcelable3];
   let data = rpc.MessageSequence.create();
-  data.writeParcelableArray(a);
+  data.writeParcelableArray(writeArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'rpc write parcelable array fail, errorCode ' + e.code);
@@ -3212,11 +3211,11 @@ try {
   let parcelable = new MyParcelable(1, 'aaa');
   let parcelable2 = new MyParcelable(2, 'bbb');
   let parcelable3 = new MyParcelable(3, 'ccc');
-  let a = [parcelable, parcelable2, parcelable3];
+  let writeArray = [parcelable, parcelable2, parcelable3];
   let data = rpc.MessageSequence.create();
-  data.writeParcelableArray(a);
-  let b = [new MyParcelable(0, ''), new MyParcelable(0, ''), new MyParcelable(0, '')];
-  data.readParcelableArray(b);
+  data.writeParcelableArray(writeArray);
+  let readArray = [new MyParcelable(0, ''), new MyParcelable(0, ''), new MyParcelable(0, '')];
+  data.readParcelableArray(readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'rpc write parcelable array fail, errorCode ' + e.code);
@@ -3271,9 +3270,9 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  data.writeRemoteObjectArray(a);
+  data.writeRemoteObjectArray(writeArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -3328,12 +3327,12 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  data.writeRemoteObjectArray(a);
-  let b: Array<rpc.IRemoteObject> = new Array(3);
-  data.readRemoteObjectArray(b);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray: Array<rpc.IRemoteObject> = new Array(3);
+  data.readRemoteObjectArray(readArray);
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -3384,10 +3383,11 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageSequence.create();
-  let b = data.readRemoteObjectArray();
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray = data.readRemoteObjectArray();
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   let e: BusinessError = error as BusinessError;
   hilog.error(0x0000, 'testTag', 'errorCode ' + e.code);
@@ -4358,7 +4358,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let result = data.writeInterfaceToken('aaa');
+  let result = data.writeInterfaceToken('com.example.test.IRemoteObject');
   hilog.info(0x0000, 'testTag', 'RpcServer: writeInterfaceToken is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -4392,7 +4392,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let result = data.writeInterfaceToken('aaa');
+  data.writeInterfaceToken('com.example.test.IRemoteObject');
   let interfaceToken = data.readInterfaceToken();
   hilog.info(0x0000, 'testTag', 'RpcServer: interfaceToken is ' + interfaceToken);
 } catch (error) {
@@ -4502,8 +4502,8 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 try {
   let data = rpc.MessageParcel.create();
-  let setSize = data.setSize(16);
-  hilog.info(0x0000, 'testTag', 'setSize is ' + setSize);
+  let result = data.setSize(16);
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -4577,8 +4577,8 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 try {
   let data = rpc.MessageParcel.create();
   data.writeInt(1);
-  let getWritableBytes = data.getWritableBytes();
-  hilog.info(0x0000, 'testTag', 'RpcServer: getWritableBytes is ' + getWritableBytes);
+  let result = data.getWritableBytes();
+  hilog.info(0x0000, 'testTag', 'result is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -6621,11 +6621,6 @@ writeNoException(): void
 import { rpc } from '@kit.IPCKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-class MyDeathRecipient implements rpc.DeathRecipient {
-  onRemoteDied() {
-    hilog.info(0x0000, 'testTag', 'server died');
-  }
-}
 class TestRemoteObject extends rpc.RemoteObject {
   constructor(descriptor: string) {
     super(descriptor);
@@ -6691,7 +6686,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -6788,9 +6782,9 @@ try {
   let sequenceable = new MySequenceable(1, 'aaa');
   let sequenceable2 = new MySequenceable(2, 'bbb');
   let sequenceable3 = new MySequenceable(3, 'ccc');
-  let a = [sequenceable, sequenceable2, sequenceable3];
+  let writeArray = [sequenceable, sequenceable2, sequenceable3];
   let data = rpc.MessageParcel.create();
-  let result = data.writeSequenceableArray(a);
+  let result = data.writeSequenceableArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeSequenceableArray is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -6845,12 +6839,12 @@ try {
   let sequenceable = new MySequenceable(1, 'aaa');
   let sequenceable2 = new MySequenceable(2, 'bbb');
   let sequenceable3 = new MySequenceable(3, 'ccc');
-  let a = [sequenceable, sequenceable2, sequenceable3];
+  let writeArray = [sequenceable, sequenceable2, sequenceable3];
   let data = rpc.MessageParcel.create();
-  let result = data.writeSequenceableArray(a);
+  let result = data.writeSequenceableArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeSequenceableArray is ' + result);
-  let b = [new MySequenceable(0, ''), new MySequenceable(0, ''), new MySequenceable(0, '')];
-  data.readSequenceableArray(b);
+  let readArray = [new MySequenceable(0, ''), new MySequenceable(0, ''), new MySequenceable(0, '')];
+  data.readSequenceableArray(readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -6899,9 +6893,9 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'), new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  let result = data.writeRemoteObjectArray(a);
+  let result = data.writeRemoteObjectArray(writeArray);
   hilog.info(0x0000, 'testTag', 'writeRemoteObjectArray is ' + result);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
@@ -6945,13 +6939,13 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
     new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  data.writeRemoteObjectArray(a);
-  let b: Array<rpc.IRemoteObject> = new Array(3);
-  data.readRemoteObjectArray(b);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  data.writeRemoteObjectArray(writeArray);
+  let readArray: Array<rpc.IRemoteObject> = new Array(3);
+  data.readRemoteObjectArray(readArray);
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -6994,13 +6988,13 @@ class TestRemoteObject extends rpc.RemoteObject {
 }
 
 try {
-  let a = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
+  let writeArray = [new TestRemoteObject('testObject1'), new TestRemoteObject('testObject2'),
     new TestRemoteObject('testObject3')];
   let data = rpc.MessageParcel.create();
-  let result = data.writeRemoteObjectArray(a);
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + result);
-  let b = data.readRemoteObjectArray();
-  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + b);
+  let result = data.writeRemoteObjectArray(writeArray);
+  hilog.info(0x0000, 'testTag', 'writeRemoteObjectArray is ' + result);
+  let readArray = data.readRemoteObjectArray();
+  hilog.info(0x0000, 'testTag', 'readRemoteObjectArray is ' + readArray);
 } catch (error) {
   hilog.error(0x0000, 'testTag', 'error ' + error);
 }
@@ -7733,7 +7727,6 @@ let want: Want  = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8291,7 +8284,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8394,7 +8386,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8499,7 +8490,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8659,7 +8649,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8743,7 +8732,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8821,7 +8809,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8911,7 +8898,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -8994,7 +8980,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9085,7 +9070,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9168,7 +9152,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9246,7 +9229,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9314,7 +9296,6 @@ let want: Want = {
 // FA模型使用此方法连接服务
 // FA.connectAbility(want,connect);
 
-// 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let context: common.UIAbilityContext = this.getUIContext().getHostContext(); // UIAbilityContext
 // 建立连接后返回的Id需要保存下来，在解绑服务时需要作为参数传入
 let connectionId = context.connectServiceExtensionAbility(want, connect);
@@ -9376,7 +9357,7 @@ MessageOption构造函数。
 ```ts
 import { rpc } from '@kit.IPCKit';
 
-class TestRemoteObject extends rpc.MessageOption {
+class MyMessageOption extends rpc.MessageOption {
   constructor(async: boolean) {
     super(async);
   }
@@ -9407,7 +9388,7 @@ MessageOption构造函数。
 ```ts
 import { rpc } from '@kit.IPCKit';
 
-class TestRemoteObject extends rpc.MessageOption {
+class MyMessageOption extends rpc.MessageOption {
   constructor(syncFlags?: number,waitTime?: number) {
     super(syncFlags,waitTime);
   }

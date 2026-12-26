@@ -142,10 +142,110 @@
   @Local @Env(SystemProperties.BREAK_POINT) breakpoint4: uiObserver.WindowSizeLayoutBreakpointInfo; // 错误写法，编译时报错
   ```
 
-* @Env装饰的变量在@Component和@ComponentV2传递遵循以下规则：
+* 在同一自定义组件中，声明其他成员变量时，不能直接使用@Env装饰的变量或其属性进行初始化，否则会有编译时报错。
 
-  * @Env装饰的变量仅能用于初始化@ComponentV2中@Param装饰的变量，否则会有编译时报错。
-  * @Env装饰的变量仅能用于初始化@Component中常规变量，否则会有编译时报错。需要注意，通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode)切换窗口，会导致@Env依据新的窗口更新环境变量实例。在切换窗口的场景中，不建议开发者使用@Env变量来初始化子组件的常规变量，否则会造成该常规变量无法被@Env通知触发其关联UI组件刷新。具体示例可见[通过BuilderNode切换窗口](#通过buildernode切换窗口)。
+* 不同环境变量的初始化时机不同。组件构造阶段，WritableEnvKey对应的局部环境值还未初始化，此时通过@Env读取会得到undefined。
+
+  以下示例使用WritableEnvKey.FONT_SCALE（从API版本26.0.0开始支持）。父组件通过WithEnv设置局部字体缩放比例。子组件在构造阶段通过方法读取该值，并在build()中分别显示构造阶段保存的值和当前值。
+
+  ```TypeScript
+  import { WithEnv } from '@kit.ArkUI';
+
+  @Entry
+  @ComponentV2
+  struct Index {
+    build() {
+      WithEnv() {
+        FontScaleExample()
+      }
+      .env(WritableEnvKey.FONT_SCALE, 1.5)
+    }
+  }
+
+  @ComponentV2
+  struct FontScaleExample {
+    @Env(WritableEnvKey.FONT_SCALE) fontScale: number;
+    // 构造阶段尚未取得局部字体缩放比例，此时读取结果为 undefined
+    private fontScaleAtConstruction: number | undefined = this.readFontScale();
+
+    private readFontScale(): number | undefined {
+      return this.fontScale;
+    }
+
+    build() {
+      Column() {
+        Text(`构造阶段保存的字体缩放比例：${this.fontScaleAtConstruction}`)
+        Text(`当前局部字体缩放比例：${this.fontScale}`)
+      }
+    }
+  }
+  ```
+
+  构造阶段保存的值为undefined。子组件取得局部环境值后，当前字体缩放比例显示为1.5，fontScaleAtConstruction的值保持不变。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/LjRoTKS9TrmL0RhSOTwffg/zh-cn_image_0000002815737406.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=4155565D734BA9E228893AB3104023364FDD699A0403C7EF809018EC3174C14D)
+* 在aboutToAppear()等非声明阶段将@Env装饰的变量赋给其他成员变量时，接收变量保存当时的值或对象引用。@Env装饰的变量整体赋值时，框架不会自动为接收变量重新赋值。具体行为见下表。
+
+  |@Env装饰的变量类型|可被赋值的变量|环境变化后的表现|
+  |:---------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------|
+  |简单类型，如窗口是否获焦（ReadonlyEnvKey.WINDOW_IS_FOCUSED）|常规变量、[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)等V1状态变量，以及[@Local](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-local)等V2状态变量|接收变量保留赋值时的值。给接收变量重新赋值不会改变环境变量。|
+  |可观察对象，如SystemProperties.BREAK_POINT对应的断点信息对象|常规变量、@Local装饰的变量|接收变量和@Env装饰的变量引用同一个对象时，该对象的@Trace属性变化会触发读取该属性的UI刷新。如果@Env装饰的变量获取了新实例，接收变量仍引用原实例。|
+
+  @Env返回的可观察对象是[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)装饰的类实例。将该对象赋给@State等V1状态变量会导致运行时报错，错误码为[140115](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-statemanagement#section140115-状态管理v1状态变量使用了非法的类型)。
+
+  以下示例在aboutToAppear()中将断点对象分别赋给V1组件的常规变量和V2组件的@Local变量。
+
+  ```TypeScript
+  import { uiObserver } from '@kit.ArkUI';
+
+  @Entry
+  @Component
+  struct Index {
+    @Env(SystemProperties.BREAK_POINT) breakpoint: uiObserver.WindowSizeLayoutBreakpointInfo;
+    @State breakpointCopy: uiObserver.WindowSizeLayoutBreakpointInfo | undefined = undefined;
+    private breakpointCopy2: uiObserver.WindowSizeLayoutBreakpointInfo | undefined = undefined;
+
+    aboutToAppear(): void {
+      // 将断点对象赋给@State变量会导致运行时报错，错误码为140115
+      // this.breakpointCopy = this.breakpoint;
+      // 常规变量可以保存断点对象的引用
+      this.breakpointCopy2 = this.breakpoint;
+    }
+
+    build() {
+      Column() {
+        Text(`当前宽度断点：${this.breakpoint.widthBreakpoint}`)
+        Text(`通过对象引用读取的宽度断点：${this.breakpointCopy2?.widthBreakpoint}`)
+        BreakpointExample()
+      }
+    }
+  }
+
+  @ComponentV2
+  struct BreakpointExample {
+    @Env(SystemProperties.BREAK_POINT) breakpoint: uiObserver.WindowSizeLayoutBreakpointInfo;
+    // 声明成员变量时直接读取@Env装饰的变量会导致编译报错
+    // @Local initialBreakpoint: WidthBreakpoint = this.breakpoint.widthBreakpoint;
+    @Local breakpointRef: uiObserver.WindowSizeLayoutBreakpointInfo | undefined = undefined;
+
+    aboutToAppear(): void {
+      this.breakpointRef = this.breakpoint;
+    }
+
+    build() {
+      Column() {
+        Text(`当前宽度断点：${this.breakpoint.widthBreakpoint}`)
+        Text(`通过对象引用读取的宽度断点：${this.breakpointRef?.widthBreakpoint}`)
+      }
+    }
+  }
+  ```
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/pSX_hxBdQ1aWGB3OoNH4rQ/zh-cn_image_0000002815577436.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11AB96859D2521BB45E8CB959B8474150FDE4BA731422855F46A3C5571105ED)
+* 父组件将@Env装饰的变量直接传给子组件时，需遵循以下规则，否则会有编译时报错。
+
+  * 子组件使用@ComponentV2时，只能传给[@Param](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-param)装饰的变量。
+  * 子组件使用@Component时，只能传给常规变量。通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode)切换窗口后，@Env可能会获取新的环境变量实例，子组件的常规变量仍引用原实例。此时建议通过闭包获取最新的实例，具体示例见[通过BuilderNode切换窗口](#通过buildernode切换窗口)。
 
   ```ts
   import { uiObserver } from '@kit.ArkUI';
@@ -201,7 +301,7 @@
 
 ## @Env初始化流程
 
-@Env变量不允许开发者初始化，其值由框架根据当前窗口的环境变量自动提供，@Env变量在被第一次读值的时候，会触发初始化。@Env变量初始化遵循以下流程：
+@Env装饰的变量由框架在首次读取时初始化。以SystemProperties.BREAK_POINT为例，框架按以下步骤查找或创建环境变量实例。
 
 1. 从父组件中查找已有实例：
    * 向上递归查找父组件。
@@ -216,11 +316,11 @@
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/TOVTG6ZPSVmMW3osJauCfw/zh-cn_image_0000002840624305.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC242D8AAC6DA29A254AA45887C531938F6E9599EA7558E45E2F96169FC5A392)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Ck-EI7cFQFWd_lPBaZcCGQ/zh-cn_image_0000002843857179.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=55265D74AF3A527072D89571D905A82DCF02E53DBD08A365207DE0BB2059F433)
 
 基于上面流程，下面的示例中以@Env使用SystemProperties.BREAK_POINT为例，各个组件中的初始化如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/8fiUDGBTRz-622VKwGT9Sg/zh-cn_image_0000002812584454.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7155E5BB620B2FEAED698BA28F781D11D729E6738D0A84D4F3C3CD4C32F13E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/1dxMMotyS8eAXSTvOBpBXQ/zh-cn_image_0000002843777197.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39A697CFDDA8B3AFB9D6DF25B218765D39292818DDC2CD21BC405D8A96B2B16)
 
 1. Child1初始化@Env(SystemProperties.BREAK_POINT)：
    * 递归查找直到父组件为空：向上查找父组件Index，没有@Env对应的SystemProperties.BREAK_POINT实例。
@@ -730,7 +830,7 @@ struct SubWindow {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/9CTA7f-JS-Svor7nKU8OYQ/zh-cn_image_0000002812744456.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7BB7A4DD1228AF17DC4F9C42E8424765C0FF6747E6E73096ACA83CACBE60DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/QXAURgjGRGiH9IGxuPCFxw/zh-cn_image_0000002815737408.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=F95FDE45A835D149BE250F548F2F5B90E1684ABE500B982443039BDA5CCD6428)
 
 可以使用lambda闭包函数将ComponentUnderBuilderNode中的@Env向下传递。通过这种方式ComponentUnderBuilderNode中的@Env可以收集到子组件Comp内组件的依赖，在切换窗口实例的时候触发Comp内组件的刷新。
 
@@ -770,7 +870,7 @@ struct Comp {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/99yIhGvUTMOGS2AuU8_EnQ/zh-cn_image_0000002840744301.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CA48AF5887298F3F7CD0C3DE5EAD06F31F35E5B14747C38CD45A32FB7F6A40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/4CjvMYA-TUigjxVbl8yY3g/zh-cn_image_0000002815577438.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7C220A271660B629826021EB4CC40CA4A98E0697C8F23CE2D77694F374BC013)
 
 ### @Watch与@Monitor监听@Env装饰的变量
 
@@ -821,7 +921,7 @@ struct ChildV1 {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/p-Sz8CPiTa27iIvHfPDgIQ/zh-cn_image_0000002840624307.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFDE558CE09BAAF06DD177F1521E00BCB128CAEBD249FAFD4BD68385DA8A2FDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Kt9vWcsfSySZebZ5PuwmqQ/zh-cn_image_0000002843857181.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=49ABCEA2CE187477B87CE039B1E7DFE98169DCD30E89A8C2DFB0B22F3B2003A7)
 
 在@ComponentV2中，可通过@Monitor监听@Env装饰变量的变化。需要注意的是，仅当@Env装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
@@ -875,5 +975,5 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZA0IdR3KRVC7L0nFlnAhtw/zh-cn_image_0000002812584456.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=790F25461023DAA738B9DE605D0349FE235AB12FB6CE25ACA7D527106BC2E12F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/auKC34J8QSCYaz_bcScgcQ/zh-cn_image_0000002843777199.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=C087EB095452A0D274511C30B7120550C308BA1687E6E9D6CEF0EDF6E0EE6856)
 

@@ -15,7 +15,7 @@ Grid组件为网格容器，其中容器内各条目对应一个GridItem组件�
 
 **图1** Grid与GridItem组件关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/35bUyhroR6iNgfvcO8GDAg/zh-cn_image_0000002840744441.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F3133FD370E3A4BB70620FA074A3C2ADB6B00A93C8006DC85A4181AD4A250FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/SinDmva8RY6V56bnez4m3w/zh-cn_image_0000002815577578.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1956461B4CE19F021C39F4629C5DAE9A6EE3D6481C5D65D5B3856A987F54DFC9)
 > 说明
 >
 > Grid的子组件必须是GridItem组件。
@@ -24,7 +24,7 @@ Grid组件为网格容器，其中容器内各条目对应一个GridItem组件�
 
 **图2** 网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/JVxxljJRRJ-ZW1yjt5lo2g/zh-cn_image_0000002812584574.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=01685E6883AAA19DD5697A71F4F99A1BF72E0EA99D934BF8CC470D2C0EFCD94C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/OcL_6ASFQnm7m3suWpsxQw/zh-cn_image_0000002843777317.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E5AA4CDD859FCAB0A99E2AF342B86D9C12991EE9FB652B06D16E5F1E87D9A10)
 
 如果Grid组件设置了宽高属性，则其尺寸为设置值。如果没有设置宽高属性，Grid组件的尺寸默认适应其父组件的尺寸。
 
@@ -46,7 +46,7 @@ rowsTemplate和columnsTemplate属性值是一个由多个空格和'数字+fr'间
 
 **图3** 行列数量占比示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/LCEVGYUuQ9Cbx7ibkNQ2Tg/zh-cn_image_0000002840624447.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB084C83DB82477C8692B0AB93BB46B3B65B6B1780CDAF973F8C522300BDB3AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/nAo9RtG4QvCh3idw_LVjSg/zh-cn_image_0000002843857321.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29932DF55BD3112A9767C45C660886EEA8094AE57CE385CAA113E33882035E2)
 
 如上图所示，构建的是一个三行三列的网格布局，其在垂直方向上分为三等份，每行占一份；在水平方向上分为四等份，第一列占一份，第二列占两份，第三列占一份。
 
@@ -70,13 +70,13 @@ Grid() {
 
 **图4** 不均匀网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jS-JwHIRSa6ce0_AbUqrlg/zh-cn_image_0000002812584596.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A08927FD1EDB08C3B679A6A010152D4EBEDAA64C81ECA6C641A958F3F05FE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/4Lz31NnQRvujyX-BGaIxUA/zh-cn_image_0000002843777339.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE40DEAA2DCC14FBE4E08C0A4EE58B403F023CF33B0486FA5CFD459380BAA38)
 
 例如计算器的按键布局就是常见的不均匀网格布局场景。如下图，计算器中的按键"0"和"="，按键"0"横跨第一、二两列，按键"="横跨第六、七两行。使用Grid构建的网格布局，其行列标号从0开始，依次编号。
 
 **图5** 计算器
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/9HRDVKajRfWoqJvKxX57sw/zh-cn_image_0000002812744598.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=661F66260561A69FC3F5239D5BC28D3863BD144397D18C5C81C057DBCD18CB23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HcsYFXTTQ3-ufbKalI7Rrg/zh-cn_image_0000002815737550.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E32A671270286E85878E3021B2157BC2C4EE00EDED832B5B4CCB02CD37E034F4)
 
 在网格中，可以通过onGetRectByIndex返回的[rowStart,columnStart,rowSpan,columnSpan]来实现跨行跨列布局，其中rowStart和columnStart属性表示指定当前元素起始行号和起始列号，rowSpan和columnSpan属性表示指定当前元素的占用行数和占用列数。
 
@@ -110,7 +110,7 @@ Grid(undefined, this.layoutOptions) {
 
 **图6** 主轴方向示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EY_GNleJTSCr3fmpbX5EPw/zh-cn_image_0000002840744443.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ACA9CEE76231B777DE48979C6A8B26C046669D1BA792004AC57B3F429815ED1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/swQkDsiiR2OXEGvE_b37-Q/zh-cn_image_0000002815577580.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CA3544A1759B39DB00B79C2F49E507039DF3A4BB828A075521AF6114DE0DA6)
 
 当前layoutDirection设置为Row时，先从左到右排列，排满一行再排下一行。当前layoutDirection设置为Column时，先从上到下排列，排满一列再排下一列，如上图所示。此时，将maxCount属性设为3，表示主轴方向上最大显示的网格单元数量为3。
 
@@ -134,7 +134,7 @@ Grid() {
 
 **图7** 通用办公服务
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/IG7dOqIiT5WXg-EwW6d8mQ/zh-cn_image_0000002840624449.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F9CBA35FB2C0DA3CD082355ECCA310AED63EFB2A5234E1B43BD436F20C793C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/sNsVZYgbTQWH6lhrDPe5RA/zh-cn_image_0000002843857323.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=29B26C0CE4AC8927AFB46BEC9191CF1BC92B9EDB7C5679D8B8C3690A2BFD8B93)
 
 Grid组件可以通过二维布局的方式显示一组GridItem子组件。
 
@@ -216,7 +216,7 @@ export struct DataInGrid {
 
 **图8** 网格的行列间距
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/2NaBTjtmQ4yslLk-HKvaQQ/zh-cn_image_0000002812584598.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AED447E8BA5A5719F287BE0BE97CF4A6C7CE514F245874B207E9B01323EF10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/NwahrqzqQxaVfj0e7HQ3Gw/zh-cn_image_0000002843777341.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2ED7FC1C1DA97D6F72AFB06F5B5CD25BD2B743EBCCE8F531D15164AF5D529BB)
 
 通过Grid的[rowsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#rowsgap)和[columnsGap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#columnsgap)可以设置网格布局的行列间距。在图5所示的计算器中，行间距为15vp，列间距为10vp。
 
@@ -234,7 +234,7 @@ Grid() {
 
 **图9** 横向可滚动网格布局
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/-AYkIa9MQtW_2Q_RNEJiUw/zh-cn_image_0000002812744600.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36FDAC630433D7F9F1B4081EF90EC18F375614123A5D4D9B8B9E1DCC176847B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/q1rPR4mUQCK-ivApMZJQ0g/zh-cn_image_0000002815737552.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=258A0DBB9C6DADDA05BD1F5C951499CDEAB80AB93DF2AF1482BFE387D86112D5)
 
 如果设置的是columnsTemplate，Grid的滚动方向为垂直方向；如果设置的是rowsTemplate，Grid的滚动方向为水平方向。
 
@@ -283,7 +283,7 @@ export struct ScrollableGrid {
 
 **图10** 日历翻页
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/PeA_hRRpQzKE7jjd1QKMfA/zh-cn_image_0000002840744445.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F6FCD278854BEC465CEC4ADBF9BF1E5F5CFBF80991DC83CD3D068D81C6959F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/llDukpCRRwy55lvCLZBJ1g/zh-cn_image_0000002815577582.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74D94F0A0E8B61250CC2FA39124A50B0F85BC960482F51228F9764E0BE7B392)
 
 Grid组件初始化时，可以绑定一个[Scroller](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scroller)对象，用于进行滚动控制，例如通过Scroller对象的[scrollPage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrollpage9)方法进行翻页。
 
@@ -347,7 +347,7 @@ Column({ space: 5 }){
 
 **图11** 网格的外置滚动条
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/53lK-7kfSGG9aRco_FPDsg/zh-cn_image_0000002840624451.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E9BDE13436A647926BF18F1E75C5FBD8A2D6C30046EED11934B4853F79E5C7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qXr1UvvjTaizSmRQIvoIhA/zh-cn_image_0000002843857325.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=80EA080A0DC311B8FFF9EDDDD2649DF9B8136C888254F5408D6A1292E90F9842)
 > 说明
 >
 > * 滚动条组件[ScrollBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-scrollbar)，还可配合其他可滚动组件使用，如[ArcList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclist)、[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)、[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)。
@@ -359,7 +359,7 @@ Column({ space: 5 }){
 
 **Grid手指滑动多选示例效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/X9Z48yd_TOW5dB6Ps5OYHA/zh-cn_image_0000002812584600.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC7FA2035B8550C9DE93D408FAAB74516B7DB75DFBAF977CE7ACA4DE55E14190)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/OkaRbJ6mRsaVvQcb-GFHog/zh-cn_image_0000002843777343.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB963D8A666131DA623FF04400894C89E3FF5017B91C78DF4F32FC00E7972137)
 
 ### 设置编辑模式
 

@@ -105,7 +105,7 @@ makeObserved可以在@Trace无法标记的情况下使用。在阅读本文档�
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/PIJ8uUu9QbS4xfa1iSekiQ/zh-cn_image_0000002840624231.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B0C679199C106D0AFE341BDD7A69F36F927B51A0778E2FE2CD07C2F13223AE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/zMmGVOaPQVWpcl9TPZZcNA/zh-cn_image_0000002815737332.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=6812A78A9A0B659A53AA7E632974EC437D58577C5B65D694B3A5FF632A009E5B)
 
 ### makeObserved仅对入参对象进行深度观察
 
@@ -153,7 +153,7 @@ struct Page2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/_WLbLnVpSC-2ZHJ511mUTw/zh-cn_image_0000002812584380.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C36D75745EAA09235C77EC5CB727340155CF7600107D8CB38AF58A9FE578A58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/1lmO7SbYSTa6An_c9pUtDw/zh-cn_image_0000002815577362.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5953063B5F32E25B4EF506E39F14518ADBD53706211B524F3854470F4163ED2)
 
 ## 支持类型和观察变化
 
@@ -264,7 +264,7 @@ struct Page3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/u4n1xGCaQ42nwBWv7UenhA/zh-cn_image_0000002812744382.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D664E19071D800C2DE10818E493C51FA26498C6EB3C1B2D8DD62F8A66CD52693)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/6kWSON6yTM-zo_qhv0OAnw/zh-cn_image_0000002843857105.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CC712425B0BDDDF2CCF97827A7A24080FC330098EA3EE7B26F1E16353A4EB9)
 
 需要注意：数据的构建和处理可以在子线程中完成，但有观察能力的数据不能传给子线程，只有在主线程里才可以操作可观察的数据。所以上述例子中只是将this.send的属性name传给子线程操作。
 
@@ -435,7 +435,7 @@ struct Page4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/h8x-fPe3ScW9CbtLQpH46A/zh-cn_image_0000002840744227.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AA7697C44B28812E24721DE3AC03E6883C95A48866490DD01CAB4F37309097C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/sytzjNGpTVC_IlbA4ESbCg/zh-cn_image_0000002843777123.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BD64E8D281A4D51CD07B14C952CEF81CE0AE8A2065886D6E7F9BB5197AA3AD)
 
 **collections.Map**
 
@@ -505,7 +505,7 @@ struct Page5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/PcrQiZI-Sfin5we2BXpd1g/zh-cn_image_0000002840624233.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=253CF1010AEC9D099EA4A3B922DF01DA2E85DC313ECF319A6C91045F70272B62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/5QXAHEldTviPpoQADPtrXQ/zh-cn_image_0000002815737334.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C399683CCEFED10C2C2096CD3BC79BA589321A32BCAB9E0EFDD4F17CC96AD95A)
 
 **collections.Set**
 
@@ -573,7 +573,7 @@ struct Page6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Xa-nhaiMRi-MIN-THB8BTQ/zh-cn_image_0000002812584382.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=247A39EBC0EFAE2A9C2154FE8318C8AE4C8E89E94392A93248FB4F87C0B1A395)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/3JrJDfYrQjyIxXRRxHI6tA/zh-cn_image_0000002815577364.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C4DDDACEE985B2AA2191D7A4A57D28102C953935F96072C39CDEC6F4753AD9)
 
 ### makeObserved的入参为JSON.parse的返回值
 
@@ -626,7 +626,7 @@ struct Page7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/EvKeSJvbRd2z6hhIq04-lQ/zh-cn_image_0000002812744384.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=96DE6B401B5E5549B5E57F96ADABDBD1D75F4F4D9F8398D3CE956065497BFA25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/n7m3pLwjTLeBmeYZebF-oQ/zh-cn_image_0000002843857107.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14C47E79E9BE2E2CDE8C3B8146A04CE8DB26DB97A3C421908D3A60B202193B9)
 
 ### makeObserved和V2装饰器配合使用
 
@@ -714,7 +714,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/sLNCwuUkQXCFWnRyFXZXoA/zh-cn_image_0000002840744229.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=435B4E74B45EC7A94BC4066F8307DC3A611874E8B4D8C30148216E25C76C60F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aAux9S8oRHS5qUDtdTLHug/zh-cn_image_0000002843777125.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=824244590211EF08C3090190F4F46A20CE16E1F9DB320895169DBE5CE2E4FAE6)
 
 ### makeObserved在@Component内使用
 
@@ -753,7 +753,7 @@ struct Page9 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/_Y5Oug6rQCi-_ro7zjvZew/zh-cn_image_0000002840624235.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66C7DD48C429CD06CA918DDB61F03398417B720E51C249CF26C3C9B2EEF153B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/VjuKuj_5T1OwuEZHJZWWHQ/zh-cn_image_0000002815737336.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0BEBEE894C121DBF266D0777422D2D9F2A92BD9A7485C08908CC0D771CF5B02)
 
 ## 常见问题
 
@@ -805,5 +805,5 @@ struct Page10 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/m_-x5wVkQw2MHudzjXrsMA/zh-cn_image_0000002812584384.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=2207953FB9D193ED6B6337ED7C8782ACCA8FB6278069489ED38455598876129C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/hw5mqXieS1iykLNnulf3rw/zh-cn_image_0000002815577366.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A715076CDC4A0860BD22E3D3C54D8AD3B5F3ED303DD0E898AC1A7A615A546B)
 

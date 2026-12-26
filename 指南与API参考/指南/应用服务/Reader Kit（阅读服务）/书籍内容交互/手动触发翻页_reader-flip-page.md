@@ -4,7 +4,7 @@ Reader Kit的交互能力已经集成了手指点击和触摸滑动翻页，如�
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/D6gz6tm5TG-SD8xwCatLwQ/zh-cn_image_0000002840626143.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=885AED25E570195BF6065976C5A4812705362B02D7555CF4C797B5B48C7B98F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/DvW2HeCoRE2EMrbPCQpg8Q/zh-cn_image_0000002815739240.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=958E5DA6352E20EE616A8A75C14C39F12B968B04A525507750441A760D6B84BC)
 
 ## 接口说明
 

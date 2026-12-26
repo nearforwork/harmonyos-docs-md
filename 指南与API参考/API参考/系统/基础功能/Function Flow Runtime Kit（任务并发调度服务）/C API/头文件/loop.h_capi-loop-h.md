@@ -35,11 +35,11 @@
 > phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[FFRT_C_API ffrt_loop_t ffrt_loop_create(ffrt_queue_t queue)](#ffrt_loop_create)|在指定的队列上创建loop，用于运行事件循环。|
 |[FFRT_C_API int ffrt_loop_destroy(ffrt_loop_t loop)](#ffrt_loop_destroy)|销毁loop。调用该接口可释放与loop关联的资源。|
-|[FFRT_C_API int ffrt_loop_run(ffrt_loop_t loop)](#ffrt_loop_run)|启动一次loop循环。该函数会独占调用线程，在当前调用线程中同步运行事件循环，直到调用[ffrt_loop_stop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)后才会返回。|
-|[FFRT_C_API void ffrt_loop_stop(ffrt_loop_t loop)](#ffrt_loop_stop)|停止loop循环。调用后，正在执行[ffrt_loop_run](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)的线程将停止循环并返回。|
+|[FFRT_C_API int ffrt_loop_run(ffrt_loop_t loop)](#ffrt_loop_run)|启动一次loop循环。该函数会独占调用线程，在当前调用线程中同步运行事件循环，直到调用[ffrt_loop_stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)后才会返回。|
+|[FFRT_C_API void ffrt_loop_stop(ffrt_loop_t loop)](#ffrt_loop_stop)|停止loop循环。调用后，正在执行[ffrt_loop_run()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)的线程将停止循环并返回。|
 |[FFRT_C_API int ffrt_loop_epoll_ctl(ffrt_loop_t loop, int op, int fd, uint32_t events, void *data, ffrt_poller_cb cb)](#ffrt_loop_epoll_ctl)|在ffrt loop上控制epoll文件描述符。在目标文件描述符上添加、修改或删除监听的事件。|
 |[FFRT_C_API ffrt_timer_t ffrt_loop_timer_start(ffrt_loop_t loop, uint64_t timeout, void* data, ffrt_timer_cb cb, bool repeat)](#ffrt_loop_timer_start)|在ffrt loop上启动定时器。超时后调用回调函数；若repeat为true，则周期性重复触发。|
 |[FFRT_C_API int ffrt_loop_timer_stop(ffrt_loop_t loop, ffrt_timer_t handle)](#ffrt_loop_timer_stop)|在ffrt loop上停止定时器。调用后，该定时器不再触发。|
@@ -110,7 +110,7 @@ FFRT_C_API int ffrt_loop_run(ffrt_loop_t loop)
 
 **描述**
 
-启动一次loop循环。该函数会独占调用线程，在当前调用线程中同步运行事件循环，直到调用[ffrt_loop_stop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)后才会返回。
+启动一次loop循环。该函数会独占调用线程，在当前调用线程中同步运行事件循环，直到调用[ffrt_loop_stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)后才会返回。
 
 **起始版本：** 12
 
@@ -128,7 +128,7 @@ FFRT_C_API int ffrt_loop_run(ffrt_loop_t loop)
 
 **参考：**
 
-[ffrt_loop_stop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)
+[ffrt_loop_stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_stop)
 
 ### ffrt_loop_stop()
 
@@ -140,7 +140,7 @@ FFRT_C_API void ffrt_loop_stop(ffrt_loop_t loop)
 
 **描述**
 
-停止loop循环。调用后，正在执行[ffrt_loop_run](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)的线程将停止循环并返回。
+停止loop循环。调用后，正在执行[ffrt_loop_run()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)的线程将停止循环并返回。
 
 **起始版本：** 12
 
@@ -152,7 +152,7 @@ FFRT_C_API void ffrt_loop_stop(ffrt_loop_t loop)
 
 **参考：**
 
-[ffrt_loop_run](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)
+[ffrt_loop_run()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_run)
 
 ### ffrt_loop_epoll_ctl()
 
@@ -217,7 +217,7 @@ FFRT_C_API ffrt_timer_t ffrt_loop_timer_start(ffrt_loop_t loop, uint64_t timeout
 
 **参考：**
 
-[ffrt_loop_timer_stop](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_stop)
+[ffrt_loop_timer_stop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_stop)
 
 ### ffrt_loop_timer_stop()
 
@@ -236,9 +236,9 @@ FFRT_C_API int ffrt_loop_timer_stop(ffrt_loop_t loop, ffrt_timer_t handle)
 **参数：**
 
 |参数项|描述|
-|:----------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
+|:----------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------|
 |[ffrt_loop_t](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-ffrt-ffrt-loop-t) loop|loop句柄。|
-|[ffrt_timer_t](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type-def-h#变量) handle|定时器句柄，由[ffrt_loop_timer_start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_start)返回。|
+|[ffrt_timer_t](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-type-def-h#变量) handle|定时器句柄，由[ffrt_loop_timer_start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_start)返回。|
 
 **返回：**
 
@@ -248,5 +248,5 @@ FFRT_C_API int ffrt_loop_timer_stop(ffrt_loop_t loop, ffrt_timer_t handle)
 
 **参考：**
 
-[ffrt_loop_timer_start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_start)
+[ffrt_loop_timer_start()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-loop-h#ffrt_loop_timer_start)
 

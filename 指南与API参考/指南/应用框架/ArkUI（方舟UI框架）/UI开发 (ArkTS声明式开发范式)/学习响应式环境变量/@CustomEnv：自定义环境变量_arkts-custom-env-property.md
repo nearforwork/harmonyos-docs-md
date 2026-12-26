@@ -54,7 +54,7 @@
 
 * @CustomEnv仅支持在@Component和@ComponentV2中使用，否则会有编译报错。
 
-```ts
+```TypeScript
 const custom = CustomEnvKey.create<string>();
 // 错误用法，编译报错
 class CustomEnvKey {
@@ -76,7 +76,7 @@ struct Index {
 
 * @CustomEnv的入参必须是通过[CustomEnvKey<S>](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-env-property#customenvkeys)的[create<T>](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-env-property#createt)方法创建的全局常量，且类型为开发者自定义的CustomEnvKey<S>，否则会编译报错，若开发者绕过编译检查，则会运行时报错。
 
-```ts
+```TypeScript
 const custom = CustomEnvKey.create<string>();
 @Entry
 @Component
@@ -95,7 +95,7 @@ struct Index {
 
 * @CustomEnv装饰的变量为只读特性，不允许开发者进行赋值操作，否则会有编译报错。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 
 const custom = CustomEnvKey.create<string>();
@@ -124,7 +124,7 @@ struct Index {
 
 * @CustomEnv装饰的变量不能通过父组件传参进行初始化；若在组件实例化时以参数形式赋值，编译阶段会进行拦截并报错。
 
-```ts
+```TypeScript
 const custom = CustomEnvKey.create<string>();
 
 @Entry
@@ -153,7 +153,7 @@ struct Child {
 
 * @CustomEnv不会向上查找@Component/@ComponentV2中相同key的@CustomEnv设置的值。
 
-```ts
+```TypeScript
 const custom = CustomEnvKey.create<string>();
 
 @Entry
@@ -193,7 +193,7 @@ struct Child {
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/v8bmoslTSI2NTplXr4Vy1w/zh-cn_image_0000002812744458.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=43CA4FA16FE5CF29192BA09594FBD5D05C6E8FCCC1798B79BDEEAAA64432CBAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/YSjHZBOjRuWJqrtxiUzlOw/zh-cn_image_0000002815737410.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD6DFD159135BEA0CCDAD8D8DD43FACC2C2B57CE3E2B23864EAB3F842839ECD)
 
 ## 使用场景
 
@@ -201,7 +201,7 @@ struct Child {
 
 新增的状态管理装饰器@CustomEnv支持自定义key配置，并且可以指定变量的初始值。语法格式为：@CustomEnv(custom) customVarName: string = 'hello world'。其中custom为开发者自定义的环境变量key，类型为[CustomEnvKey<S>](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-env-property#customenvkeys)，hello world为该变量的初始值。
 
-```ts
+```TypeScript
 const customString = CustomEnvKey.create<string>();
 
 @Entry
@@ -220,13 +220,13 @@ struct CustomValue {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/n66ssvcdRhyZDVEesusQuA/zh-cn_image_0000002840744303.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=755592EAD54E8E5B3F0A431F420636D98E245827799EAC83D8BF5B0574141F30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/ezRO2BELSBCLUwxHW4msaw/zh-cn_image_0000002815577440.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D084BD1001417C02B34D1795FFDD9470D58213485FED55476862F2D311AC6A54)
 
 ### @CustomEnv支持多种数据类型
 
 @CustomEnv支持简单类型和复杂类型的变量声明。简单类型包括string、number、boolean、enum等；复杂类型包括class、Object等对象类型。
 
-```ts
+```TypeScript
 @ObservedV2
 class CustomVal {
   @Trace public id: number = 123;
@@ -259,13 +259,13 @@ struct ClassIndex {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/5oh5_PySSTyx0GXMp3oNsg/zh-cn_image_0000002840624309.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2BC0B5F4F6FDDB6BC3A3DF422A98319F24F5EE8B99818DB00D91180630CE43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/-AWQgajvRK6h9OaRdPZN9w/zh-cn_image_0000002843857183.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=122547D1E56A4E439C9537EAEE91B7722415CDE8762CF4979BB138CE9D4B3C2F)
 
 ### @CustomEnv支持默认初始值
 
 当子组件中使用@CustomEnv装饰的变量向上查找环境变量值但未找到匹配的WithEnv组件时，该变量将使用声明时指定的初始值作为默认值。
 
-```ts
+```TypeScript
 const custom = CustomEnvKey.create<string>();
 
 @Entry
@@ -293,7 +293,7 @@ struct DefaultChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/WpX5sQIZRkWc89u_BNfcIg/zh-cn_image_0000002812584458.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F141364D53E4B0C3D9B4D094F5ECA59C6DEBF241096FBF19896DB77A1C713818)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/QKEJp2BJSKifgwzTbUalKA/zh-cn_image_0000002843777201.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7ED9505482AEF4BCB4CA3D1C7C1767B43F48A91E57A25CB1CF3F9D102C30F29)
 
 ### 环境变量查找遵循就近原则
 
@@ -301,7 +301,7 @@ struct DefaultChild {
 
 以下示例中，Child组件中声明@CustomEnv(custom)将被离它最近的内层WithEnv赋值，最终值为'the nearest WithEnv'。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 
 const custom = CustomEnvKey.create<string>();
@@ -338,13 +338,13 @@ struct NearChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/0CiPWGMmRnq8MVZFiKIefA/zh-cn_image_0000002812744460.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1906C3B922F8ADB880C801CA8AC23E8B76E70191B4E6B46ADA70DDBAFE955E97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/EkunoTalQXiiA7JSvULI2w/zh-cn_image_0000002815737412.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82F438EF30100A64481A70365C359351DB11FBB172DBEF76AD6118D408AE954)
 
 ### 响应式更新能力
 
 当点击更新按钮导致@Local装饰的变量值发生变化时，WithEnv组件中通过.customEnv()方法设置的值也会通知@CustomEnv，此时子组件中@CustomEnv装饰的变量将更新最新值并触发界面重新渲染，实现了完整的响应式更新链路。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 
 const customMsge = CustomEnvKey.create<string>();
@@ -384,13 +384,13 @@ struct UpdateChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/p5Rp-2gaTXWehJLPVQf8uQ/zh-cn_image_0000002840744305.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=5417543BF7B7C1FC157326378BA120A9F0CC8AA349C444D3EE6B513DB30A427C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/xEnN2IVGSluPIHgsD9dt2w/zh-cn_image_0000002815577442.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9E6EA02289D3C3D19B837AEDC97A5DE495F34ADFD8BA188EEA9CEECE57C9476)
 
 ### @Watch与@Monitor监听@CustomEnv装饰的变量
 
 在@Component中，可通过[@Watch](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-watch)监听@CustomEnv装饰变量的变化。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -444,11 +444,11 @@ struct WatchChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/YQgMQOjXSeqUNHW6cnHbpQ/zh-cn_image_0000002840624311.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=61AD5B6C442E436026F9DA209A062C6321AEA354589D428010D0AAA24537A018)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/jx_2coJoRD6YztPV1-iyOw/zh-cn_image_0000002843857185.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=70C6BDE319D467DD2EE9C373FA7CB0F242BB96723E9C3C29535D9AFFC52E394C)
 
 当@CustomEnv装饰的变量内部属性发生变化时，也会触发回调。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -495,11 +495,11 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/-meOG21SR1-Q09Ax-guFOw/zh-cn_image_0000002812584460.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C46EDD8394D7DED8C28E80BF53585232CC095F746C9EF9B305457F100819B10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/WqfI-GguRsWfHsJOnd5gCA/zh-cn_image_0000002843777203.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=76D09AB9E874D62D1A42C4D43A2E4080D589EE909A9BD748D23200B27AEC162F)
 
 在@ComponentV2中，可通过@Monitor监听@CustomEnv装饰变量的变化。需要注意的是，仅当@CustomEnv装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -554,7 +554,7 @@ struct MonitorChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/ph9AN6ChRE-Uvf6Bkf1HVg/zh-cn_image_0000002812744462.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D3CA4F87EB5EAF122C65A69EA8284D2427EE574CD90536B5F1B7653853BA824)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/QPaFNejNRZWvk0XrufvF_g/zh-cn_image_0000002815737414.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E5A68CFE397E487E8F7CA9DF3F6483467D5252F23FAEDB90767BBD3385AC12)
 
 ### @CustomEnv支持组件冻结
 
@@ -562,7 +562,7 @@ struct MonitorChild {
 
 需要注意的是：在首次渲染的时候，Tab只会创建当前正在显示的TabContent，当切换所有TabContent后，TabContent才会被全部创建。
 
-```ts
+```TypeScript
 import { WithEnv } from '@kit.ArkUI';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -629,13 +629,13 @@ struct FreezeChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/AamM_toyQA6xfA3YMVVK2Q/zh-cn_image_0000002840744307.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=80C6F9D745890F8F6A3B81168E23C840E89ECBF91485C6126541F1DF6BF6B383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/aqs8i_VrRR2REGnJMIoGsQ/zh-cn_image_0000002815577444.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=942ACDA69994EC57EBCA420AC0B4BB9F118D494D206D328FACD1E771B2B8D84E)
 
 ### 装饰Array类型变量
 
 当装饰的对象是Array时，可以通过调用Array的接口push，pop，shift，unshift，splice，copyWithin，fill，reverse，sort更新Array中的数据。
 
-```ts
+```TypeScript
 class Fruit {
   public name: string;
 
@@ -690,13 +690,13 @@ struct FruitPage {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oLVaKO2xR5WY9BYWb8qbpA/zh-cn_image_0000002840624313.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1709D2EB1A72AA13898F6B9D181CCA1A2F53C20C2348B77C24AC15F7242A2CE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ECxwdEWBQVKr5Vp-Q8fWFg/zh-cn_image_0000002843857187.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EDB6D58BA1CE4F610EAB0CCDC034E6CCD8B3E8B4DC38B2E4896D6A3AD324C81)
 
 ### 装饰Date类型变量
 
 当装饰的对象是Date时，可通过调用Date的接口setFullYear，setMonth，setDate，setHours，setMinutes，setSeconds，setMilliseconds，setTime，setUTCFullYear，setUTCMonth，setUTCDate，setUTCHours，setUTCMinutes，setUTCSeconds，setUTCMilliseconds更新Date的属性。
 
-```ts
+```TypeScript
 const customDate = CustomEnvKey.create<Date>();
 
 @Entry
@@ -743,13 +743,13 @@ struct DatePickerExample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/c7ghU8tITeiGaClpnDkf-Q/zh-cn_image_0000002812584462.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FA5CACE177E2360D957E37D94B2ECD14DDD2FF0A89DCA317D9715B7787644D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Po8crL2bQbiM8nKVeL7o_g/zh-cn_image_0000002843777205.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=291C70A6A1442B78FC97DFC389E0EEDEFD6801D1F3AAD72B6409B09F3ADF25FC)
 
 ### 装饰Map类型变量
 
 当装饰的对象是Map时，可以通过调用Map的接口set，clear，delete更新Map中的数据。
 
-```ts
+```TypeScript
 const customMap = CustomEnvKey.create<Map<string, number>>();
 
 @Entry
@@ -803,13 +803,13 @@ struct MapSample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/ri_VuepFT32XoEf3jqnVbw/zh-cn_image_0000002812744464.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A45D1C63D2FCCCF2D1DF1DE65098443644BDF0E1EF296D45B46A0536414A14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/5O1OTY1gRR2a0YWn71-9Xg/zh-cn_image_0000002815737416.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E7252DA88C9CED812FB3F0B567A33278767C122D9093AF44242E687C30F7CA)
 
 ### 装饰Set类型变量
 
 当装饰的对象是Set时，可以通过调用Set的接口add，clear，delete更新Set中的数据。
 
-```ts
+```TypeScript
 const customSet = CustomEnvKey.create<Set<string>>();
 
 @Entry
@@ -856,7 +856,7 @@ struct SetSample {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/CUkT_K_bSAOg0OzyJRp3CQ/zh-cn_image_0000002840744309.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3F17CC113CA06DCE99D4553E875F39368103DCE6ABCD1040D7E4FFCE7B30C07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XuiBVFytQNWhkNalBe2WIg/zh-cn_image_0000002815577446.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=37607FBD307D93982FB2C2768950006B14F5F13064D89DE77CB98B57D6D88668)
 
 ### @CustomEnv的V1/V2混用
 
@@ -864,7 +864,7 @@ struct SetSample {
 
 * @CustomEnv装饰的变量传递给V1时，遵循V1状态变量装饰器不能接收@ObservedV2装饰的class的规则。
 
-```ts
+```TypeScript
 @ObservedV2
 class CustomDefaultValue {
   @Trace public defaultVal: string = 'hello';
@@ -907,11 +907,11 @@ struct PageTwoChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/MkkudP94SNqsprwaLkFCdg/zh-cn_image_0000002840624315.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8219554FB09FE59738A9A28BFE0D22E719B960D19391A638FC7B68760CD53E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1J83ZU1CTkCuFg2TTM4uAw/zh-cn_image_0000002843857189.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1115F29CCA1B95ED614F4C591E4D828436AB1B9359BB94A5B1318976C1245AD3)
 
 * @CustomEnv装饰的变量传递给V2时，遵循V2只有@Param可以接收外部变量的规则。
 
-```ts
+```TypeScript
 @ObservedV2
 class CustomStrValue {
   @Trace public defaultVal: string = 'hello';
@@ -954,11 +954,11 @@ struct PageOneChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/w9L85cghR56v4dNK-D3laA/zh-cn_image_0000002812584464.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C4287991534218379049D9F184E4A48DC490D05E42B7D2EBA1F9CBE6B5E1965)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/fiLtPHMRSCKS_qJlXiYdrA/zh-cn_image_0000002843777207.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D8E92BB50BA37E7134C210AC8AF7EFAA9C7502AA7A80CC0443490AD2117A37E)
 
 * @CustomEnv提供状态管理V2的观察能力，当@CustomEnv装饰的变量的类型被@Observed装饰时，需要调用[enableV2Compatibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#enablev2compatibility19)使其具有观察类属性的能力，否则将无法观察类属性的变化。
 
-```ts
+```TypeScript
 import { UIUtils } from '@kit.ArkUI';
 
 @Observed
@@ -1003,5 +1003,5 @@ struct ComponentPageChild {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/2zxRJu9OTiGj2rv2tBItig/zh-cn_image_0000002812744466.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E00005951863615DEC196B9419A0F7DFC93713DED2880C88B35482D2542969E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/wwnWFUC1TuCRzlPMH7wyrQ/zh-cn_image_0000002815737418.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D48F849B0741ABAE1CFF81F9CBB6301B39DC23CBE663E0FC59417ADF1CC131E4)
 

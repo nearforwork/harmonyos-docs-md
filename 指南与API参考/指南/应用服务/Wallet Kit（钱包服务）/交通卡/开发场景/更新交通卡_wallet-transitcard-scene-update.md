@@ -6,7 +6,7 @@
 
 交通卡的更新过程分为：卡片展示、生成更新业务订单和发起更新三个步骤，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/Mrz7BRueRCyUcWP24ORTPg/zh-cn_image_0000002812746358.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF07D16E8D18DFCC2F41386BD6395CD92AEC8FA4C678D993D0C70D8875AC8E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/01v_vyXpQ3Kuo6x5Eb61Bw/zh-cn_image_0000002843859077.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A07E38FCB57FFE7F8B787CDB0449BC999F680403927766AC37D664E8ABAEB95)
 
 ## 开发步骤
 

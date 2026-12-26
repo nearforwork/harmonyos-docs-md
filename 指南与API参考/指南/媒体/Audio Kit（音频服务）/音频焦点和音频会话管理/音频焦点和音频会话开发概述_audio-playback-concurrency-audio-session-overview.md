@@ -115,6 +115,6 @@
 |-|流A|流B|适配方案|打断效果|
 |:------|:----------|:----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|
 |默认场景|播放音乐（MUSIC）|播放视频（MOVIE）|默认为SHARE_MODE模式，不触发焦点策略。|音乐A与视频B并发播放。|
-|方案一（推荐）|播放音乐（MUSIC）|播放视频（MOVIE）|流A和流B均为SHARE_MODE模式，应用自行管控各流的行为。如图：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Yo-fyzR1ShCTk4AgQGC4Kg/zh-cn_image_0000002812585566.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=0530D03B3893126FCEFFD2FA567E2C4B00FAE238E1EE32B5FFAC189793EDB691)|音乐A被视频B打断，视频B暂停，音乐A恢复。|
+|方案一（推荐）|播放音乐（MUSIC）|播放视频（MOVIE）|流A和流B均为SHARE_MODE模式，应用自行管控各流的行为。如图：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/RRPQ0UAzT0iHAkLVahhoMg/zh-cn_image_0000002843778311.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93F9C257C509A1F6BEE8B090D50C9C9CECA893E937507B24AE043E0CF70FABD)|音乐A被视频B打断，视频B暂停，音乐A恢复。|
 |方案二|播放音乐（MUSIC）|播放视频（MOVIE）|流A或流B其中一个或都为INDEPENDENT_MODE模式，两条流由系统进行焦点决策。|音乐A被视频B打断，视频B暂停，音乐A不恢复。|
 

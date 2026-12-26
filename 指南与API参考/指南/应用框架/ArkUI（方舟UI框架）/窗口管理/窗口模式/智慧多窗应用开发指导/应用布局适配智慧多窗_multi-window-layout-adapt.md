@@ -32,7 +32,7 @@
 
 目前支持两种分屏样式："上下分屏"和"左右分屏"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/bZ6dy9A0S5K3WymoYNfwLw/zh-cn_image_0000002840624969.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FAA364A82D00101EF757FDF0A934EDAF489706C4475796F066CD63B09AA5C64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Cn-3kjpRSPWoa-HbckaTeA/zh-cn_image_0000002843857841.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1E10DF2A4B5CDD6248E738C56F644F9B1983A2DB801519C7F201419B31D5E7)
 
 分屏比例指的是分屏下两应用间尺寸的比例，调整分屏比例会调整应用窗口的大小。
 
@@ -119,5 +119,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/JYjVr_20RJqJSZkYUlLDDA/zh-cn_image_0000002812585116.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A603CC3B09492B5F548F38B5E58C1C1B5A288FAB25097F84C7F41A0A236789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/inRp4NwaShKb1vofT6EhgA/zh-cn_image_0000002843777859.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=5449C4121463BE447EA03FDAA2985894D7331CC0ED131AC34C30B9C63C76F464)
 

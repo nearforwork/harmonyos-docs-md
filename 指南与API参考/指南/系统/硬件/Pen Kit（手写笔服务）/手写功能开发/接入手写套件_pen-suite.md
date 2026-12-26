@@ -14,7 +14,7 @@
 
 在应用中创建手写功能界面，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ag97RxB3RXiGkpHRZfqLnw/zh-cn_image_0000002812745508.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC84B2A5D17A95D2AAE0200B45D70D59626262200C2BBE079CB78E4F2C15642)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ogic4NKtQTGvynO27wRmoA/zh-cn_image_0000002815738458.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C427318F62E3DC12579EB7D020C1386A6245ED516C31F915DBAAF878DE13F40)
 
 1. 可以加载和显示手写文件。
 
@@ -24,7 +24,7 @@
 
 ## 开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/EoQvUKeXT5i3uFVH4Dg-9g/zh-cn_image_0000002840745351.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BD0B050A44531809B0A5B9F7644A7A6080A09DA255A2A78EF284D384B0EE5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YkFVknddSQ6PsTBTQZWBTg/zh-cn_image_0000002815578488.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF5A53AD002C0CFD9724116BDEAE50F853387EAEA229C94B4929627C2B494989)
 
 ## 接口说明
 

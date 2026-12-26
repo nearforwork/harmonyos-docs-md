@@ -47,10 +47,10 @@ WebDataBase采用静态类设计：
 import { webview } from '@kit.ArkWeb';
 
 // 保存HTTP身份验证凭据
-webview.WebDataBase.saveHttpAuthCredentials('www.example.com', 'protected', 'username', 'password');
+webview.WebDataBase.saveHttpAuthCredentials('www.example.com', 'login', 'username', 'password');
 
 // 检索凭据
-let credentials = webview.WebDataBase.getHttpAuthCredentials('www.example.com', 'protected');
+let credentials = webview.WebDataBase.getHttpAuthCredentials('www.example.com', 'login');
 
 // 检查是否存在凭据
 let exists = webview.WebDataBase.existHttpAuthCredentials();
@@ -105,8 +105,8 @@ static getHttpAuthCredentials(host: string, realm: string): Array<string>
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -119,8 +119,10 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController();
-  host: string = 'www.spincast.org';
-  realm: string = 'protected example';
+  // 主机地址，不含协议与端口，需与服务器WWW-Authenticate响应头中的值保持一致
+  host: string = 'www.example.com';
+  // 认证域，由服务器WWW-Authenticate响应头返回
+  realm: string = 'login';
   usernamePassword: string[] = [];
 
   build() {
@@ -164,8 +166,8 @@ static saveHttpAuthCredentials(host: string, realm: string, username: string, pa
 以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|:----|:----------------------------------------------------------------------------------------------------------------------------------------------------|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -178,15 +180,17 @@ import { BusinessError } from '@kit.BasicServicesKit';
 @Component
 struct WebComponent {
   controller: webview.WebviewController = new webview.WebviewController();
-  host: string = 'www.spincast.org';
-  realm: string = 'protected example';
+  // 主机地址，不含协议与端口，需与服务器WWW-Authenticate响应头中的值保持一致
+  host: string = 'www.example.com';
+  // 认证域，由服务器WWW-Authenticate响应头返回
+  realm: string = 'login';
 
   build() {
     Column() {
       Button('saveHttpAuthCredentials')
         .onClick(() => {
           try {
-            webview.WebDataBase.saveHttpAuthCredentials(this.host, this.realm, 'Stromgol', 'Laroche');
+            webview.WebDataBase.saveHttpAuthCredentials(this.host, this.realm, 'user', 'password');
           } catch (error) {
             console.error(`ErrorCode: ${(error as BusinessError).code},  Message: ${(error as BusinessError).message}`);
           }

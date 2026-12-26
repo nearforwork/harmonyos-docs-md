@@ -15,7 +15,7 @@
 
 流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_wb_fB3oSdqk-GgjjUafgQ/zh-cn_image_0000002840625509.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAD4A751A4B9CD8049CCA5442FF7333A568CDE7D2CBF96E0B31D6FEA6055B8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/eKeyqLJAT9ikLuG80_C4Uw/zh-cn_image_0000002843858377.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DA89B3B340BABF580457AB0AD46BFE9D7D99702BF0C88054E66F3A70ADACF8)
 
 与普通的[预览](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-preview)流程相比，动态调整预览帧率的注意点如图上标识：
 

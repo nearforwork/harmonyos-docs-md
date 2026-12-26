@@ -45,7 +45,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图1** 重力对齐世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/AGT_jjxtQi-Z4DRrOPOVcQ/zh-cn_image_0000002812585706.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36BCC490571D7FBFEC84C6B885B17CE83C3667DC29D165A2D6FA6CBCE1DB093)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/iQD6sAFXRi2WDnwYNNPdSQ/zh-cn_image_0000002843778451.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=B76B790AE1BAEFF29364EA8B6B0DC14A18D04091D32026E3C75BB1C3BC78963E)
 
 ### AR Engine重力对齐北向坐标系
 
@@ -61,7 +61,7 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图2** 重力对齐北向坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/svZtMythSPWzgpr2zrmxww/zh-cn_image_0000002812745710.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=70805BA035B3CB80AC34857200DB7F270D9CA3CF3999571FDA256A7F6B06DF77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/uciqbdXuRzGFzjMw1xM1hg/zh-cn_image_0000002815738660.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D56DD23484B5ACCDD1CDA9E1CEAF975CC0425C81B236F67C3B9D634B9E1E8DC)
 
 ### AGP世界坐标系
 
@@ -75,13 +75,13 @@ AR Engine主要包含运动跟踪与平面识别特性、平面语义及物体�
 
 **图3** AGP世界坐标系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5W45yQprRxiferXgfhu37Q/zh-cn_image_0000002840745553.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=4659CCE136B709C1F05D49F379AEC125319ABB044471FFBE6F9B9C04F8E623CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/N-wzwJoiT-6jXXaCbSufTg/zh-cn_image_0000002815578690.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C65C490B21AEC187CDAC500344D45F5A4B7ECBDD1F5567873F3BC23C4092EF2)
 
 ## 约束与限制
 
 * 在调用AR Engine能力前，需要先通过[canIUse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/syscap#使用caniuse判断syscap是否可调用)查询您的目标设备是否支持SystemCapability.AREngine.Core系统能力。
 
-* 支持的设备类型：Phone、Tablet。从6.1.0(23)版本开始，新增支持TV。
+* 支持的设备类型：Phone、Tablet。从API版本6.1.0(23)版本开始，新增支持TV。
 
 * 不同设备支持的特性范围有所差异，可以通过以下方式查询设备是否支持对应的特性：
 

@@ -19,7 +19,7 @@ ArcButton({
 
 其中，[label](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮文字，[position](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮位置，[styleMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)设置按钮样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/ZBnkBTvkQKiUo19oooPgvg/zh-cn_image_0000002812584744.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=70559D41AC090A2839C57EB5DBDFB10CD431A03A8CE27518023612468FA15193)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/yk5Qn_luSiuriaShEdKM4A/zh-cn_image_0000002843777487.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=F59B553D75D4556F7F1047247609569994237C570B4656902D1A7B980176A621)
 
 ## 设置按钮类型
 
@@ -41,7 +41,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](htt
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/re7yfUfFSZS-VbY133u99g/zh-cn_image_0000002812744746.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=945BD22115F493A5923F4C5B7CB1DBB7AE09ECBF192D07072CF4CDEDD4B056D8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/vjw396DDRqOAP8jD1-avgQ/zh-cn_image_0000002815737698.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F6D85613CF5B530078221B4925E5CCF27A0A48DD4D223EDB99B6A1CF22F74E)
 * 上弧形按钮。
 
   通过将[position](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)属性设置为ArcButtonPosition.TOP_EDGE，可以将按钮设置为上弧形按钮。
@@ -57,7 +57,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](htt
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/PUai0CntS0WNe8_2kTIVsA/zh-cn_image_0000002840744591.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=623E7E0C2DE6808ACD9B814913B634B9BA4693AED84004FF6E638C6F7F2A8487)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/QYnIpHnCSTa3h-eKAAr7Ew/zh-cn_image_0000002815577728.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F23CC05E94DBB28109D1DA8762F611FA008C1B84F8A7BAE6C6AEA5D467977CD)
 
 ## 自定义样式
 
@@ -75,7 +75,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](htt
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/iAv10IrgR4WvtAbk8pyoPg/zh-cn_image_0000002840624597.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E09146155F75AE0251D96372F92527CCCEB9643D313209C34D3B305CFD6F6C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/pjc1YuLETJigO36wQXCL_g/zh-cn_image_0000002843857471.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=1684B279D8F4279B6144BF492584083FC3B3E31290DE2A769BC91AE56DE512B8)
 * 设置文本颜色。
 
   使用[fontColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)属性设置按钮的文本颜色。
@@ -91,7 +91,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](htt
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/SDcAgq7QSpKp7jFXvBnozA/zh-cn_image_0000002812584746.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7510E5BD0C43DD50CBC5349DCA0F28158F56272A58E84EE325C48B84E6A069)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/E_GUoBFHTyOzvOPrpoMJtg/zh-cn_image_0000002843777489.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B5FF380D5BF02C94B11C862E329D4B8A23064A83F5F980B9F540262E22D8AB)
 * 设置阴影颜色。
 
   使用[shadowEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)属性启用按钮阴影，并通过[shadowColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-arkui-advanced-arcbutton#arcbuttonoptions)属性设置按钮的阴影颜色。
@@ -106,7 +106,7 @@ ArcButton有上弧形按钮和下弧形按钮两种类型。使用[position](htt
   })
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/kzD1a1MBSNqU0Qd9XSOPKA/zh-cn_image_0000002812744748.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=89D461A79200CF85A68A7B50F545F8AC060E141DC57DAF146CD44AC6EBFB4AAA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/1gLjZ7a-T1CtWbMYDbrUxg/zh-cn_image_0000002815737700.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2070B1141E4AFA8B71D3043C602EB17850C7A8C123F5A7EAB879D03EF1468026)
 
 ## 添加事件
 
@@ -232,5 +232,5 @@ struct BrightnessPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/O44lhiajRAWlMGuxZApDAA/zh-cn_image_0000002840744593.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C40E628046C577D89D5137A93D9BB461C0244A8774459FBEFD00935935E65376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/aC7Jm6H7QfaoMAdVXbzZgw/zh-cn_image_0000002815577730.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F315D76FA733C5BDDB3D88F17C281FBD1F60F0E629B405196DB8CE81CFE257)
 

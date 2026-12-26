@@ -441,5 +441,5 @@ export class LazyDataSource<T> implements IDataSource {
 
 执行上述示例中的代码效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bODEBtjWQsmhpaQnNXPN4w/zh-cn_image_0000002812747838.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083155Z&HW-CC-Expire=31536000000&HW-CC-Sign=C054538DD8CF5C318F30B9C735AF5F8978FFD26AB34AA460D9580CC4CC218144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hgPCofRbS9CKFK1aRQ0AVQ/zh-cn_image_0000002843860545.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101739Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7C77D4A393F6F7A2ABDC383353E6CE5DEB17F1F3ACE4FF1829AD4A32D61FE8)
 

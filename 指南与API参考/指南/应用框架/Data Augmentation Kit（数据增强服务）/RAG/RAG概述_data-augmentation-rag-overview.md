@@ -4,5 +4,5 @@ RAG（Retrieval-Augmented Generation，检索增强生成）融合了智能检�
 
 其工作原理为：请求大语言模型解析用户问题，智能检索知识库内容，最终由大模型融合检索结果并生成自然流畅的回复。下文将以流式的知识问答场景为例，详细说明RAG的使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/2Y9_zmUdRFq9RAyCr-XX2g/zh-cn_image_0000002812585228.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C670BA5B86691FAEDC07F91CB964107B5398709348DDC2996EF7269874FEB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/OEFJ-DX0RlG_YEG_r8KNPw/zh-cn_image_0000002843777971.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CB6C63E2C6409D4966455B8CF7BEF969DA4308B82AEE6D315FC57F7E494CBFA)
 

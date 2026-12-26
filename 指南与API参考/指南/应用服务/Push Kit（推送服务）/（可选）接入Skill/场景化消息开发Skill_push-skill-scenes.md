@@ -32,16 +32,16 @@
 
 1. 打开[DevEco Studio](https://developer.huawei.com/consumer/cn/download/)之后，在右侧工具栏点击CodeGenie，详情见[DevEco CodeGenie工具概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-codegenie)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/eiYI7TdiSd-Zs6Gd1EMsxQ/zh-cn_image_0000002812746284.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5D7E9651561A368B5D8793F01C3014953E80EB0322142B387B03A295667B44)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/v-P4oF2nRi2ejWftFZQmeg/zh-cn_image_0000002843859005.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=331A4ADAB8E658E7FB7100A241EF1CE65115F1EDC9F64C2F1B9647235EE4E062)
 2. 参考[操作步骤](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-skills#section20151122814121)导入Skill。如图所示，选择在[下载并配置Skill](#下载并配置skill)中下载的Skill，需要导入名为hmos-push-kit的文件夹，以及4个子文件夹。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/YomTDQouRfeXgBknGs_xkQ/zh-cn_image_0000002840746127.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9E7185AF2308B28D8831667B6CC3A354271D6D7C414F287CA9EE1C440FA339)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/u5N115eoSGKf0HRTLhN2Bw/zh-cn_image_0000002843779025.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=145200FC930CA75564DBB0426B6063040C9F42A4AAB73F0025B6407B8977CF77)
 3. 全部导入成功后，如图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/BvhOfVBhRRmoNbkeZmPRJQ/zh-cn_image_0000002840626137.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1DA1998A49CA8AF0E33390B4305BC73E24ABEEFF1482F65758C615A77E711B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/OKA69YYdR-SiRz3n5q1_qA/zh-cn_image_0000002815739234.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=767BB10CB4F70ADB9F679C5F21FECFA995ACD98D4883FB91A2D5E8880A2601D5)
 4. 回到对话页面，选择**HarmonyOS Act**以及合适的模型，并按需求输入提示词。如图所示，CodeGenie调用对应技能接入Push Kit。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/pCnXrJJeRXyuXOp6mD8Qqg/zh-cn_image_0000002812586282.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B9749000C9AD2F1EC1E8AE0BE58495253BE788E60E53791FF0CF6E5B359DC5F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/wL3Yjj99QXGQ5xx3YJ6DmA/zh-cn_image_0000002815579264.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8B399729B40284500670D463BEFE347947502851D887AD855765745D703BA7)
 5. 接入完成后，CodeGenie会提示需要开通推送服务等注意事项。
 
 ### 触发Skill

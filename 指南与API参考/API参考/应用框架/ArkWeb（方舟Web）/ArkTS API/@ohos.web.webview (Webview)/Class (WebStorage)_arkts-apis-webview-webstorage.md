@@ -99,9 +99,9 @@ static deleteOrigin(origin: string): void
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100011|Invalid origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -245,9 +245,9 @@ static getOrigins(callback: AsyncCallback<Array<WebStorageOrigin>>): void
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100012|Invalid web storage origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -311,9 +311,9 @@ static getOrigins(): Promise<Array<WebStorageOrigin>>
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100012|Invalid web storage origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -383,9 +383,9 @@ static getOriginQuota(origin: string, callback: AsyncCallback<number>): void
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100011|Invalid origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -457,9 +457,9 @@ static getOriginQuota(origin: string): Promise<number>
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100011|Invalid origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -526,9 +526,9 @@ static getOriginUsage(origin: string, callback: AsyncCallback<number>): void
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100011|Invalid origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 
@@ -600,9 +600,9 @@ static getOriginUsage(origin: string): Promise<number>
 以下错误码的详细介绍请参见[Webview错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-webview)、[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
 
 |错误码ID|错误信息|
-|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------|
 |17100011|Invalid origin.|
-|401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
+|401|[Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 
 **示例：**
 

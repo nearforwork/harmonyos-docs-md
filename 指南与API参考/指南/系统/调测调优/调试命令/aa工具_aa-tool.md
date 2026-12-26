@@ -261,21 +261,21 @@ aa dump -a
 aa dump -a
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/oqCb1kCgSsCjbZ-OGFU4Vw/zh-cn_image_0000002812585542.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAF4F061BC873153732590226DB4F6393A65BEE700CEE0ABED11A042C2EF9227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/HFs2PwXyTX2S7BNgnnnEZA/zh-cn_image_0000002843778287.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD21F98BB6EC09F0F6E3CAABC9F76F278BACCC34945E643D47A4E58AD39272A)
 
 ```bash
 # 打印所有任务链
 aa dump -l
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Epwf19NvRwCEcsqOAfDaQg/zh-cn_image_0000002812745546.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A1AA343D5C26FC48E57AF6C1849E1A9DBFBFE19E4FD01FD5DA111163DF0C26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/V4rFAA9wR4OrziUSCOiSnA/zh-cn_image_0000002815738496.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=B67AC10EF053E07E862040F1DCECAFD4E38551B24643D9F9F0D1AE26547D2ACC)
 
 ```bash
 # 打印指定应用组件详细信息
 aa dump -i 105
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/sZCNYthcRLe128QYm2hlrw/zh-cn_image_0000002840745389.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=64FB8ED56246AC52B1D28E3DE932B7C96F4D9FA6AA920E8DD6C22AABAF4F3D66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VID0NDYSQAGcPojyVZcA2w/zh-cn_image_0000002815578526.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDBF7F77ABBCA05BD2336BB1C453215AEB6078A8859C704E6C713D5280D31717)
 
 ## 强制停止进程命令（force-stop）
 
@@ -957,7 +957,7 @@ The target application is under control.
 * 目标应用是系统预装应用，并且使用本地编译的版本进行覆盖安装。
 * 目标应用开发证书过期，拉起时被系统管控拦截，此时会有系统弹框提示"应用已过期"。
 * 目标应用刚完成应用克隆，处于数据恢复中，此时会有系统弹框提示"数据恢复中，请稍后再试"。
-* [创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138#section1443958124819)的5天有效期已过期，导致应用拉起时被系统管控拦截。
+* [创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)的5天有效期已过期，导致应用拉起时被系统管控拦截。
 
 **处理步骤**
 
@@ -965,7 +965,7 @@ The target application is under control.
 * 针对可能原因2，需要先卸载该应用，再使用本地编译的版本进行安装。
 * 针对可能原因3，需要[更换证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-faq-0000002329508280#section11365113515519)。
 * 针对可能原因4，需要等待数据恢复完成后再尝试启动。
-* 针对可能原因5，需要重新[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-apply-acl-0000002394212138#section1443958124819)。
+* 针对可能原因5，需要重新[创建试用调试Profile](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section156614215418)。
 
 ### 10106106 目标应用被EDM管控
 

@@ -8,7 +8,7 @@
 
 **图1** 文档扫描示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/83grriKpRcCK1c0yJ44VrA/zh-cn_image_0000002812746514.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=1242FEC572DDA50F0B3FCA68FEFF18A7203643E76BCC794BE5EEEF7AD063EBD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/8mgv27-bTZqt0TsMBxsHUA/zh-cn_image_0000002843859233.png?HW-CC-KV=V1&HW-CC-Date=20261225T101659Z&HW-CC-Expire=31536000000&HW-CC-Sign=301873A299BE38CE0C839FC16BAE626AC3ADB3B4830731C27FF5B083FBCFFCFD)
 
 ## 约束与限制
 

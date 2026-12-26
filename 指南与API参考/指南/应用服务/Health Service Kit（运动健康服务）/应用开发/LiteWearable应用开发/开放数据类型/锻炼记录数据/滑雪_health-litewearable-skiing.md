@@ -63,9 +63,7 @@
 * 越野滑雪字段定义：[exerciseSequenceHelper.crossCountrySkiing.SummaryFields](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-exercisesequencehelper-lite#summaryfields-10)
 
   |**字段**列表|描述|类型|可选/必选|
-  |:----------------|:--------|:--------------------------------------------------------------------------------------------------------------------------------------------------|:-------|
-  |字段列表|描述|类型|可选/必选|
-  |--------|--------|--------|--------|
+  |:----------------|:--------|:--------------------------------------------------------------------------------------------------------------------------------------------------|:----|
   |exerciseHeartRate|运动心率统计。|[ExerciseHeartRateSummary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields-lite#exerciseheartratesummary)|O|
   |heartRateZone|心率区间统计。|[HeartRateZonesSummary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields-lite#heartratezonessummary)|M|
   |trainingLoad|训练负荷统计。|[TrainingLoadSummary](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/health-api-healthfields-lite#trainingloadsummary)|M|

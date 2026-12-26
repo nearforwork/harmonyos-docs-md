@@ -164,5 +164,5 @@ struct CounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/EFvs8altR0OGxLqz7S8p1g/zh-cn_image_0000002812747192.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083145Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FAF6C4B2EF168E8193802F1E91B0A11F789295E62E083BAA4E063AB43B13458)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/b8xaDX8HQYKy4qQoQA1R_Q/zh-cn_image_0000002843859901.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=57A143E2AA103BC0B534DF2D6CCBB064744574B019EE3F09EC3672413C1F3E67)
 

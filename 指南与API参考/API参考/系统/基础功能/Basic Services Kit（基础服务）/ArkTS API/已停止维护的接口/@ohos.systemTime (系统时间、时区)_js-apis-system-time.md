@@ -25,7 +25,7 @@ getCurrentTime(isNano: boolean, callback: AsyncCallback<number>): void
 获取自Unix纪元以来经过的时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -72,7 +72,7 @@ getCurrentTime(callback: AsyncCallback<number>): void
 获取自Unix纪元以来经过的时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -118,7 +118,7 @@ getCurrentTime(isNano?: boolean): Promise<number>
 获取自Unix纪元以来经过的时间，使用Promise异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -168,7 +168,7 @@ getRealActiveTime(isNano: boolean, callback: AsyncCallback<number>): void
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -215,7 +215,7 @@ getRealActiveTime(callback: AsyncCallback<number>): void
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -261,7 +261,7 @@ getRealActiveTime(isNano?: boolean): Promise<number>
 获取自系统启动以来经过的时间，不包括深度睡眠时间，使用Promise异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -311,7 +311,7 @@ getRealTime(isNano: boolean, callback: AsyncCallback<number>): void
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -358,7 +358,7 @@ getRealTime(callback: AsyncCallback<number>): void
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -404,7 +404,7 @@ getRealTime(isNano?: boolean): Promise<number>
 获取自系统启动以来经过的时间，包括深度睡眠时间，使用Promise异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getUptime()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegetuptime10)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -544,7 +544,7 @@ getTimezone(callback: AsyncCallback<string>): void
 获取系统时区，使用callback异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettimezone)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettimezone)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 
@@ -590,7 +590,7 @@ getTimezone(): Promise<string>
 获取系统时区，使用Promise异步回调。
 > 说明
 >
-> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettimezone-1)替代。
+> 从API version 8开始支持，从API version 9开始废弃。建议使用[systemDateTime.getTimezone()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-date-time#systemdatetimegettimezone-1)替代。
 
 **系统能力：** SystemCapability.MiscServices.Time
 

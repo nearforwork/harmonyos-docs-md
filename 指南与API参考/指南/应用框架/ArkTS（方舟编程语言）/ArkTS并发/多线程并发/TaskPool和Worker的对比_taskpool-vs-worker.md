@@ -42,13 +42,13 @@ Worker拥有独立的运行环境，每个Worker线程和主线程一样拥有�
 
 **图 1** Worker工作原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/CIuyUzn4Scew6ZS6yx9yXQ/zh-cn_image_0000002812584164.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=556DD0F29655AF7C769E29890A62E6D89DED051548CA982197E5CB75B202FCA7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dKtyILbEQge9laWpU4OK5w/zh-cn_image_0000002815577146.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE590D5EE1103E3B49060DA793FD1A2CC1935E67519C6408FDD208357FC5C3D7)
 
 在多核的情况下（下图中的CPU 1和CPU 2能同时工作），多个Worker线程（下图中的Worker thread1和Worker thread2）可以同时执行，因此Worker线程做到了真正的并发，如下图所示：
 
 **图 2** 多核CPU下Worker并发原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GwKZUdcvQ6anXjP2lDyKjQ/zh-cn_image_0000002812744166.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=0031ACD180A8D08408A14A9B2804D4DD3B32717A682FE250B59C31736E318844)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/LiGWdA6TQQmMr97fnEQBpA/zh-cn_image_0000002843856889.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B97E131C979BC6E0A64A3D46F8D2FD3724265CB16EBC044D19BDB88F2BA3D7AB)
 
 ### TaskPool工作原理
 
@@ -56,7 +56,7 @@ TaskPool在Worker之上实现了调度器和Worker线程池，无需管理生命
 
 **图 3** TaskPool工作原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/-LukQfYISeO6t2dO0MSqxg/zh-cn_image_0000002840744009.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A6083B85F22088B175CF25174F95F1014E3889C065D0C88F7419D11642C22BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/p_wn_OAbS2WwxQDb3ZPLBg/zh-cn_image_0000002843776907.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6CD96F6A42C4B92A7AAD34606CC526917D807426987BFF5F8C82C6D546F076B)
 
 ## 适用场景对比
 
@@ -110,7 +110,7 @@ Worker适用于需要长时间占据线程，并由开发者主动管理线程�
 
 **图 4** ArkTS图片编辑效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Tdlw5x2ASSyDH4S5TIxHOA/zh-cn_image_0000002840624015.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=82671C0B0F4B211E36FB512BEDDED010C0FDA44A461AF18C915D7FC8DBF969BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/WJqEg9J5S1uSDXAp2yU3-A/zh-cn_image_0000002815737118.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=B52BF5BACFE0B109BCB1B3167962D454A10B3B3B72DA93DC679233D43BCD7587)
 > 说明
 >
 > * 本文中对TaskPool的实验均是在配置了高优先级（taskpool.Priority.HIGH）模式下进行的。
@@ -270,7 +270,7 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
 
 1. 根据图片编辑类型分别处理。
 
-   ```ts
+   ```TypeScript
    // ImageEditTaskPool/entry/src/main/ets/view/AdjustContentView.ets
    async sliderChange(value: number, mode: SliderChangeMode) {
      // ...
@@ -287,7 +287,7 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
            px.writeBufferToPixelsSync(buffer);
          } catch (err) {
            let error = err as BusinessError;
-           hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+           hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
          }
        }
 
@@ -297,7 +297,7 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
            px.opacitySync(opacity);
          } catch (err) {
            let error = err as BusinessError;
-           hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+           hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
          }
        }
        // ...
@@ -315,7 +315,7 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
        return mergeArrayBuffers(await taskpool.execute(group, taskpool.Priority.HIGH) as ArrayBuffer[]);
      } catch (err) {
        let error = err as BusinessError;
-       hilog.error(0x0000, TAG, `${error.code}, ${error.message}`);
+       hilog.error(0x0000, TAG, '%{public}s', `${error.code}, ${error.message}`);
        return buffer;
      }
    }
@@ -338,7 +338,7 @@ TaskPool提供了比较简洁的API接口，开发者只需把任务方法、参
            type: type
          });
        } catch (err) {
-         hilog.error(0x0000, 'AdjustContentView', 'Failed to add the task: ', JSON.stringify(err) ?? '');
+         hilog.error(0x0000, TAG, 'Failed to add the task: %{public}s', JSON.stringify(err) ?? '');
        }
      }
      return group;
@@ -389,11 +389,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
 
 **图 5** 中载模型下Worker与TaskPool耗时对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JPWV6MumT4Wm1VMRI70Mcg/zh-cn_image_0000002812584166.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6EDF9DC6D04184D9E0D0BB665B5F2819A29E94CA9DEA816E0DC387292DFEE23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/FLktKM8mTvaC_T9b9ttbiw/zh-cn_image_0000002815577148.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=2505C34301CF3CE4F3108E1B1D856EDD157975DADEA4275618034622D648D147)
 
 **图 6** 重载模型下TaskPool与Worker耗时对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/mJ09kQcIRpuQB9mSnRohmA/zh-cn_image_0000002812744168.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B0BC51635884E0024E12767FED814404AE1D8646FE89AE5DE0D3651C0AE3DCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/sp8lYft8R52DknuvvMwJmQ/zh-cn_image_0000002843856891.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=44D671B4A4AD66BB18F702EB1D2FCDFC3B8FD08002C6148DCA72BE5179C6AEA3)
 
 从模型实验数据可以看出：
 
@@ -417,11 +417,11 @@ TaskPool与Worker都具有转移控制权、深拷贝两种方式，Worker不支
 
 **图 7** 中载模型下TaskPool与Worker运行时内存占用对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/U7I4VfJ-RwaVpFVfFTSAng/zh-cn_image_0000002840744011.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=A488B385AD2F3B3C10C0032CB3D4B2A2C58F1867850B38D53C6046D839D2E0AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P5jGZ6YKSiSXTEbDnRS1PA/zh-cn_image_0000002843776909.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F302B27733DFCC7A60F122C8F69A6680F627D4B3792A5ECA8C703739E705714)
 
 **图 8** 重载模型下TaskPool与Worker运行时内存占用对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/dLuvXN2YRQCgXcjjrfDcPA/zh-cn_image_0000002840624017.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D339439DA9C507AADAC2D321A54FF93FC1D6879B1E52A984A540C9D82944074)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/8LTmOy5hSPOgGmIM2Ch_ng/zh-cn_image_0000002815737120.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C70E2D108802A65C0EA90D6C671FA6095AF715AEDF2A43B69BB30236CD9256A)
 
 从以上实验数据可以看出：
 

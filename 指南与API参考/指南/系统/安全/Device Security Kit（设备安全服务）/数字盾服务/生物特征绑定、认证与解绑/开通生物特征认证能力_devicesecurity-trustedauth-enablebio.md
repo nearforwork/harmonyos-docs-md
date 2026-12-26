@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ygVsy9TEQSm43VHZTjyiLg/zh-cn_image_0000002812585388.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F18A7743FB12B9ED2609DFBF9E6955131FDEF5462DF1FC4A58EC6D38F8E23D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/x3b0q5J4SNeMjblPYGAnyg/zh-cn_image_0000002843778133.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA72DDD85CE3831BCD703364A6F43CD1527CFA07E3A750D6F083B56780053346)
 
 ## 接口说明
 
@@ -27,7 +27,7 @@
 
 如图表示开通人脸认证时对应的UI界面示例，当密码认证通过后，则会拉起系统人脸认证界面进行人脸信息绑定。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/PhO-zaP3RWWghRR3Jj68zg/zh-cn_image_0000002812745390.png?HW-CC-KV=V1&HW-CC-Date=20261221T083117Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CC8EB8914932F0B839E22618A7D401EE18B1C8EA1A7800FE0FF6DEF468671E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/hqMClShlTIOFb1GpKeU98g/zh-cn_image_0000002815738342.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CC42314CED17C5C5DD232FAA107E459FBB957EC4D5A980A30BCD5DA6D8CC19)
 
 ## 开发步骤
 

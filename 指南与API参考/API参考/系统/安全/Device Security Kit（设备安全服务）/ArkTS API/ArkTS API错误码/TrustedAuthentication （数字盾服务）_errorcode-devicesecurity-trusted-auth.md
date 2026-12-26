@@ -300,7 +300,7 @@ Get biometric authToken failed.
 
 **可能原因**
 
-输入的tuiAuthToken和bioAuthToken未自同一次会话 或 bioAuthToken的ATL等级不为ATL4。
+输入的tuiAuthToken和bioAuthToken来自同一次会话或bioAuthToken的ATL等级不为ATL4。
 
 **处理步骤**
 

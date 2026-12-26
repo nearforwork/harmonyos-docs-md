@@ -72,7 +72,7 @@ Failed to display the ad.
 
 请检查网络状态。
 
-## 21800005 广告数据解析失败
+## 21800005 广告响应数据解析失败
 
 > phone | 2in1 | tablet | tv
 
@@ -82,7 +82,7 @@ Failed to parse the ad response.
 
 **错误描述**
 
-广告数据解析失败。
+广告响应数据解析失败。
 
 **可能原因**
 

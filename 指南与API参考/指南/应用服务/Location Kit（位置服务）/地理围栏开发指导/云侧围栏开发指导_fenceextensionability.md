@@ -15,16 +15,16 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/TaQmRw_4RiqZ-GRdp5xLRQ/zh-cn_image_0000002812586124.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0DB230C3D86B68465C82F23E5D021B4AEE1BEAF96C3CA2D4FA28D125780ACB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Hkpwn-pwSs-E0S1xryl_nA/zh-cn_image_0000002815579106.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=81C5E0DB9D94F100FDAC1A370BFFF74C3CD7862F2356F9F337440CFE585FA4C5)
 2. 在项目列表中找到您的项目，在项目下的应用列表中选择需要配置定位服务参数的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/b_WV9WciTo2kXyP6Xl2ySA/zh-cn_image_0000002812746128.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD713DD13410CDB2012239007845AA156114EC4128AE077EC496AF5CA4A9C6D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/XSn-znycQbGqZez0ujZqRg/zh-cn_image_0000002843858849.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C9C905A24A2A2ACB9013818426F3D890330D8B6B51707F0A0B0941188BA818)
 3. 在左侧导航栏选择"定位服务"，并点击收藏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/CqCxFyxlTEGQLf64qIvkfA/zh-cn_image_0000002840745971.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=52253F7B0AA4D31E4247538F17D75366C502BC88C38A99DAFA2783636E5F0954)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/G4okazE5TDmoHjFgtGHq-Q/zh-cn_image_0000002843778869.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0A2DF2114BA9D1100A814E8463DC5354154417E6BE03456AB2600BF5913663F)
 4. 在左侧导航栏选择"构建 > 定位服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/w4Q-9Jl7R_KiZE2FSkrIug/zh-cn_image_0000002840625981.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=44DA2F9C90F13225D5D22AA0F8E9C52EE3F77E3DF7063EF091B3D08745A2DCEB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/7dN_kR4YQ7-jimCRjcQ6nQ/zh-cn_image_0000002815739078.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0DC66F2ED5DA3D384F5665EDDCE6ED73E4C39A9FBB11C07B0FDCF39DBA3F6E)
 
 ## 使用场景
 
@@ -32,10 +32,10 @@
 
 2. 开发者首先需要在AGC（AppGallery Connect）平台定位服务选择右侧"添加围栏组触发"开始创建地理围栏。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Oum1BIHLRY6J2ZYCwfTsxw/zh-cn_image_0000002812586126.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=01CFF416AE5A37B40AEFDBFBA86A5F372B2AF93C751BBA1B959F8255529DC756)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/py7Gajy7RHymDstZXRwpRg/zh-cn_image_0000002815579108.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6CFC059BC4BF2312B2D2B85A660261C9A8A1CAB4EAB8FE714685A096D64C8D)
 3. 可以根据商圈、景点等类别，配置围栏组下发围栏策略。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pZmc5N_SS-iHqxDUkDxdzQ/zh-cn_image_0000002812746130.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5F53E42BF2D091346D7D87BC66403A6519AE14E5553BE9F354142E1638E24F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/SXZbCAFaTACM_vetbyVmAw/zh-cn_image_0000002843858851.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE2A75889E6EFD8D66B576EDE0BB55209BFDEF09E9337B2F00C85014FD3C064E)
 4. 定位服务在满足围栏触发条件后，通过FenceExtensionAbility把围栏事件通知给APP，APP接收到围栏事件后完成相关的业务处理。
 
 ## 接口介绍

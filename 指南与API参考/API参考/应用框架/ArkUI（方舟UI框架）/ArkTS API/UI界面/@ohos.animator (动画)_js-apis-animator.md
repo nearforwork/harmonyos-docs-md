@@ -1000,7 +1000,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/zwTcJ-gDTWeahGmq-6K37A/zh-cn_image_0000002840746435.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECCE11C00D7911F8A3583C3BEC99E0B530188D1E331FC03AA7C58EA05ADF5E15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/VrznbpdZTd-7rz-TP6FicQ/zh-cn_image_0000002843779333.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E46F8EFAC835E4FC13471F32119385DE4792237E8342A059CDD091996522054C)
 
 ### 基于ArkTS扩展的声明式开发范式
 
@@ -1173,7 +1173,7 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/-iOFPXNhSaKB1_TLEfdIuw/zh-cn_image_0000002840626447.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FA7AD87F35D89263BBBEB37997406FE342499D362A5E1EB4B67EE47799EDD56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/dVDLPBCXSBax_C9_T3fEjQ/zh-cn_image_0000002815739542.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF3EA8A6FC4273195D9A05D826AB40328DD4518C8CAEE66256B6A9286A5AA1A)
 
 ### 位移动画示例（简易入参）
 
@@ -1276,5 +1276,5 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/db5tBOq3RVCQL2zBD77CAg/zh-cn_image_0000002812586590.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4B76CC4BED48D814CD30B541E5DF96AA9AE5D02620751731BB756AEED9035C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/obKsq_D4SfuolpLZ-9pUsw/zh-cn_image_0000002815579572.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7296B00AF8CD60040AC8A695D5F03AFF5B546405C1F3C6AB82B67FD56BDB0E)
 

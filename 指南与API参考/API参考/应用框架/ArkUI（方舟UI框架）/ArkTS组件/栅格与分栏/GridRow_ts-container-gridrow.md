@@ -193,7 +193,7 @@ columns: {md:4, lg:8} // 等于配置 columns: {xs:4, sm:4, md:4, lg:8, xl:8, xx
 >
 > * 例：Item1: GridCol({ span: 6 })， Item2: GridCol({ span: 8, offset:11 })。
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/cK9kSpcrQzql2VIIuhZh8w/zh-cn_image_0000002812746846.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=C655A2B4C7471DECCC7E897D3A6296CAD7A9A0BCEF9889368592387C5DEE0B33)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/BOmSmzBnQGK2QmuN8g_37w/zh-cn_image_0000002843859561.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=316FE2C5DE4B2356FE692D3E508612813ED9B63BF847BF5616A4E137EDDEEE60)
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -305,7 +305,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/1hKI3eHQRB2HXdTbBwRh1Q/zh-cn_image_0000002840746687.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A83C51C5D2986298A871E41D4D525FEEA1768111C7F33144A1D807FDFCC8F56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/U4cilBRsSLW6VPS53AmfIw/zh-cn_image_0000002843779581.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=755DB4A38B6EC6EE53BA7E0F3FBD6676482026743DB3ADBEBA8A67F4D6508CC3)
 
 ### 示例2（AlignItems的基本用法）
 
@@ -375,5 +375,5 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Xh_mgxQhQk6-t8ITx5d7rg/zh-cn_image_0000002840626699.png?HW-CC-KV=V1&HW-CC-Date=20261221T083157Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DC40183B6031E7EBF118296E8A662CDB44745794B9429A097D9CB35E108A24B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yu-sODFVSdSFLldHKf5UDA/zh-cn_image_0000002815739790.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8F9C0BDE8A29CB25F4851D09EAE0504C3AA86A2E42374003CA0E64C4F07717)
 

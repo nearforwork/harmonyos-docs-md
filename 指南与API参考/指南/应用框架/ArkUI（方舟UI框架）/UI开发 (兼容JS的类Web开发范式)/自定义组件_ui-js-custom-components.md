@@ -96,5 +96,5 @@
 
 **图1** 自定义组件的效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/XohUFyZsTVag_F7XOodhbA/zh-cn_image_0000002840744915.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F76AF8EC0B7FEBE30E9683F2A567F1A4BB1882316020B55890C6840F61B90BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/HqvkDS1rTtOfHyFsC8wF_Q/zh-cn_image_0000002815578052.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAF054BA671FCF1247DA3DC49F1B15D9B8E8C3AE0E7FD44516E96A756C520F2)
 

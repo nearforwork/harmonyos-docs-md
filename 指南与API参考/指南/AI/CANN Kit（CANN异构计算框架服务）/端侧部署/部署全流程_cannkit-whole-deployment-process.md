@@ -1,6 +1,6 @@
 # 部署全流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/moMWw4k9QOm_yb7U2KifKQ/zh-cn_image_0000002840626255.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=935C59543EE5572CA3A7400563263C76EE74299FD15CA61BDFD7CA9E3F485A96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zm-Y_vfSQUuYZ1XJdMS0Bg/zh-cn_image_0000002815739352.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=4826BF4E324BB8E98A2D08160A917748C1A88BDC941DD032A6009C96E5CDC860)
 
 ## 离线模型转换
 

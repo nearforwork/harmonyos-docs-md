@@ -27,6 +27,6 @@ typedef struct {...} ffrt_task_attr_t
 > phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
-|:----------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|uint32_t storage[(ffrt_task_attr_storage_size + sizeof(uint32_t) - 1) / sizeof(uint32_t)]|任务属性的内部存储。请勿直接访问，通过[ffrt_task_attr_init](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-task-h#ffrt_task_attr_init)和ffrt_task_attr_set_*等接口管理内容。|
+|:----------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|uint32_t storage[(ffrt_task_attr_storage_size + sizeof(uint32_t) - 1) / sizeof(uint32_t)]|任务属性的内部存储。请勿直接访问，通过[ffrt_task_attr_init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-task-h#ffrt_task_attr_init)和ffrt_task_attr_set_*等接口管理内容。|
 

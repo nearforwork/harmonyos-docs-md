@@ -57,7 +57,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/8WFC0a53Ssq1B4GssDwy2w/zh-cn_image_0000002840624919.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=23758CA8EDC81C8C773F4ED219D448A87AC783948384B3DEFBA82A7A226D10C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/QN3CDwB4SmyV1J8pCZzxag/zh-cn_image_0000002843857791.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF8D3D3CB9846C67CF5678A7536BCA968B326196451E9F2A12259F63690C8EA)
 > 说明
 >
 > * 使用animate方法时必须传入Keyframes和Options参数。
@@ -135,7 +135,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/GCDd0i_9Q1GWHxIP5d7J4g/zh-cn_image_0000002812585066.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7698B84EBD14024812A4E73533CB4A39AE771F4F32F2A20A0725C15A6A00D90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yRq9okhsQxqjtWfCLt3-HA/zh-cn_image_0000002843777809.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFFAAAB89C02A352C9A428DA462353B266B3AC65D8584960DCCB5CB73F76B1F)
 > 说明
 >
 > * translate、scale和rotate的先后顺序会影响动画效果。
@@ -203,7 +203,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/XS76jO_NRa2-X-jLm4njJA/zh-cn_image_0000002812745068.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB6C3E970370611F392F9944DC768F9D2D7FC8D2A96D2076E4388029510549D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Cmjhv8FoSp2TviAUiqcBZA/zh-cn_image_0000002815738020.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B735C4A55B9322CE4D44FA57BDE467813CDC6FD946833A80AA716604409944)
 > 说明
 >
 > direction：指定动画的播放模式。

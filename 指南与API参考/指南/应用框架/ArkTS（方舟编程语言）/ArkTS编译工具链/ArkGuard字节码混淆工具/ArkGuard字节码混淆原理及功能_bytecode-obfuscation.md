@@ -91,7 +91,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/sBOa02B-St6vrojrEJ4ahA/zh-cn_image_0000002812744194.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F291B0933A24524B6D021B74283E222C041BA9A13C5D47C66E59BF05396C04AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/29J_N-4FTGOogTYVAGcOHA/zh-cn_image_0000002843856917.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1737C214C8E21FCD40DC3915FA691646F249C67661937EE797C00734513AE510)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfuscation-guide)，从而在编译打包的过程中自动对abc进行混淆处理。
 
@@ -408,7 +408,7 @@ if (flag) {
 
 > 注意
 >
-> 每次全量构建工程时都会生成新的namecache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
+> 每次全量构建工程时都会生成新的nameCache.json文件，因此开发者每次发布新版本时都要注意保存一个该文件的副本。
 
 ### -apply-namecache
 

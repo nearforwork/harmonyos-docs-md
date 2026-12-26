@@ -7,8 +7,8 @@
 **表1** 两阶段输入输出说明
 
 |阶段|输入|输出|
-|:--------|:----------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
-|阶段一（权重量化）|- 开发者提供 - JSON数据集（text字段作为prompt） - HuggingFace模型路径（开发者浮点模型） - 量化配置及执行文件 - config.yaml - run.sh|- dopt_config.json：开发者需完成该文件的量化策略配置后，重新执行此阶段 - trained_quant_weight.pth：权重量化参数 **说明：** 开发者需根据阶段一生成的dopt_config.json文件手动进行量化策略配置后，再次执行该阶段。|
+|:--------|:----------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------|
+|阶段一（权重量化）|- 开发者提供 - JSON数据集（text字段作为prompt） - HuggingFace模型路径（开发者浮点模型） - 量化配置及执行文件 - config.yaml - run.sh|- dopt_config.json：开发者需完成该文件的量化策略配置后，重新执行此阶段 - trained_quant_weight.pth：权重量化参数 **说明**：开发者需根据阶段一生成的dopt_config.json文件手动进行量化策略配置后，再次执行该阶段。|
 |阶段二（激活量化）|- 开发者提供 - JSON数据集（text字段作为prompt） - HuggingFace模型路径（开发者浮点模型） - 量化配置及执行文件 - config.yaml - run.sh|trained.pth：用于量化仿真验证|
 
 动态量化则无需阶段二。
@@ -241,7 +241,7 @@ python -u \
 
 量化完成后，开发者可进行量化仿真推理，通过对比量化模型与原始浮点模型的输出结果，来评估量化模型精度是否满足要求。量化仿真推理工程可参考[qwen2模型量化仿真推理demo](#qwen2模型量化仿真推理demo)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/FL9r2HWBTUePodGli0FMkA/zh-cn_image_0000002840626251.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D57DDFD3EE4953DDE780383502BEB8EBA24F5559F3B97A506BE1959CE3D6A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/TEeKHJ3jTMyP6KRzyRAHBA/zh-cn_image_0000002815739348.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=7014EFEE6BB1769C472D034A62715A03F3D8E11F2F98761916FC111688B82E6C)
 
 ### 插件方法
 

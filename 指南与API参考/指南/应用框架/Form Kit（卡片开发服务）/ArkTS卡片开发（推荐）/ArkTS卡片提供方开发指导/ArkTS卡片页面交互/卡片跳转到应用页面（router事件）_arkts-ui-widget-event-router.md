@@ -2,7 +2,7 @@
 
 在动态卡片中使用[postCardAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-postcardaction#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/7iLzZChpTZStt3oSvnkhjw/zh-cn_image_0000002840745089.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DC6581FBE5CC988A7161817E987A1236326F96D4C6EA51655255B59104F0A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/DtCNXq1UQ7OHdK-PdZRKoQ/zh-cn_image_0000002815578226.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB19C2B9FACE0BFDB7BD7132276BD65F71C16D4BF99A13C820CC1DB3100B25A0)
 > 说明
 >
 > 本文主要介绍动态卡片的事件开发。对于静态卡片，请参见[FormLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-formlink)。
@@ -158,7 +158,7 @@
        Column() {
          Row() {
            // $r('app.string.ButtonA_label')需要替换为开发者所需的资源文件
-           Text(($r('app.string.ButtonA_label')))
+           Text($r('app.string.ButtonA_label'))
              .fontSize(24)
              .fontWeight(FontWeight.Bold)
              .textAlign(TextAlign.Start)
@@ -250,7 +250,6 @@
 5. 在resources/base/profile下的main_pages.json文件中配置FunA.ets和FunB.ets页面。
 
    ```json
-   // src/main/resources/base/profile/main_pages.json
    {
        "src": [
          "pages/Index",
@@ -260,10 +259,9 @@
    }
    ```
 
-6. 资源文件如下，请开发者替换为实际使用的资源。
+6. 在src/main/resources/zh_CN/element/下的string.json文件中配置资源，请开发者替换为实际使用的资源。
 
    ```json5
-   // src/main/resources/zh_CN/element/string.json
    {
      "string": [
        // ...
@@ -289,5 +287,5 @@
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jR-qHxT5T4e1cxJ7VlUcZg/zh-cn_image_0000002840625099.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=29069DF09CD8F97130F3F4138836F7F3A0CCFE997B8FF4D98C17AEFDF86B63B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/IHLUKSs5RKy7iIilXA9vow/zh-cn_image_0000002843857969.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=266409AC4EE8DC02105DC573FAE9535122EA458236AFEFBF8E431F9537683BFA)
 

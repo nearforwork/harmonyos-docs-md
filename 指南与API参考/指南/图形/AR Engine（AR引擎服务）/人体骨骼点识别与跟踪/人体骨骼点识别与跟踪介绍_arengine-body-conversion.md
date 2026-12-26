@@ -6,7 +6,7 @@ AR Engine提供骨骼关键点识别的能力，检测场景中是否存在人�
 
 **图1** 人体骨骼点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/6sS4T3faTGWYm1Bn9ofFRA/zh-cn_image_0000002840625573.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=E96713FA0519E3A4827ADFF5B952478047133201BF3B8AFCE80A9A7337B38B4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/y7k5uiE7SEeRzKS8E54PBw/zh-cn_image_0000002843858441.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7FD32ADE506405A16F77DE9A4712728A00034615A87848F8D4974A38FC01BF)
 > 说明
 >
 > 本功能仅提供能力，接入该功能不构成对产品的质量保证或任何承诺，详见[AR Engine人体跟踪与骨骼关键点识别功能技术局限性及免责声明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-appendix#ar-engine人体跟踪与骨骼关键点识别功能技术局限性及免责声明)。

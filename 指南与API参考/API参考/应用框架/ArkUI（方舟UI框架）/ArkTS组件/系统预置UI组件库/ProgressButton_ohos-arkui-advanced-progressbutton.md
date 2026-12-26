@@ -120,7 +120,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/za6zAyVQScO42BLqoY6IXw/zh-cn_image_0000002840747259.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3796255214DEAD07500952989DA4EE9E9743BB6ED0DE73D8ED093719D473BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/1B9YHRlqRZ-Tx3NrzhZl_w/zh-cn_image_0000002843780143.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E76BDECEEB036A4F3B69F0026C12850A6215E164854A72EEDC58380C96E6051)
 
 ### 示例2（自定义颜色按钮）
 
@@ -185,7 +185,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/NdYIDfXVQziZelVjQQJxrA/zh-cn_image_0000002840627271.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=12D7D275026D9E186203E0A6AFE0D895E5258898130764B0461D337BBDCB15CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/GfFzQ22BQBm6OQGaqXC-qg/zh-cn_image_0000002815740354.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=950110E153BC3EEB469F1C1712B68A89205BE90B4A16886EA3B55AA2E78F41A1)
 
 ### 示例3（自定义圆角按钮）
 
@@ -244,5 +244,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rwxwE_SsRzyRRmCuiNvBEg/zh-cn_image_0000002812587414.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083212Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EAFB49A3252ABD178BF077C8089BBF0BBE6D7031445D0AD03635C13C51A2636)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/adcnqQtdRgGFwY8awhphHQ/zh-cn_image_0000002815580384.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E72DA3F2E5156F4E511BC22DFE9E82CE678E82ADCBA194BD6C977C41CA98007)
 

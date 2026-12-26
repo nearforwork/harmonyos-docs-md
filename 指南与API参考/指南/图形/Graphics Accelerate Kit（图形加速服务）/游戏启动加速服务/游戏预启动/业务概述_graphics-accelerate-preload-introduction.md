@@ -14,8 +14,8 @@
 
 * 游戏预启动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/R9PEarS6R4i_zNFSYcQB9Q/zh-cn_image_0000002840745685.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7C0A10C9A7A5B1EE039ADD36F961CA0ABB804457D454BE9E7410C62CFD01040 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/xBtB7Iz3TfmQnDqZCdWWsA/zh-cn_image_0000002815578822.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=950DFAD38E3CFC357A89F8300F93016B05C6A702132E14333693075FB2C454E8 "单击放大")
 * 游戏未预启动
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/FjjrvXyMQtqiG6_-_1Rk_A/zh-cn_image_0000002840625697.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C6D5C2291578A4CDD80E837DA8815DDB95CEE68EB64F137E533526A160CE56 "单击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/H84CF_bPST-Ys_JG1Kp9NA/zh-cn_image_0000002843858565.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=071A90D22A43D66839B667B8B4292A440BE91A13091586960CB3A6B32763F7C2 "单击放大")
 

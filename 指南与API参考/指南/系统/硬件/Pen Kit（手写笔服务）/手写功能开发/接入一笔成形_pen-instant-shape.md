@@ -6,7 +6,7 @@
 
 在应用中实现一笔成形，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/r1-8tPZ5TFWNtuTFEKRVYQ/zh-cn_image_0000002840625361.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A134D341B735A440A7152CF38C6D90DDEE0710296F6D03161E76A2DAC8AB39F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_U3C4reiSHOAIzY2uNmnsg/zh-cn_image_0000002843858229.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B85C57451E0E985D4A83893FBA8BF13828C6BD23D3A9ECFD30EA9A7285F7486)
 
 1. 支持获取识别的图像信息，图像信息支持存储。
 

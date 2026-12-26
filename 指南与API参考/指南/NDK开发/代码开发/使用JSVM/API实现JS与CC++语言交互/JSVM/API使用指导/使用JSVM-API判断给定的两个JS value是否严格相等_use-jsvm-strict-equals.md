@@ -18,7 +18,7 @@ JSVM-API 中的函数用于判断两个 JavaScript 值是否严格相等，类�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)，本文仅对接口对应C++相关代码进行展示。
 
-### OH_JSVM_StrictEquals
+### OH_JSVM_StrictEquals()
 
 判断给定的两个JS value是否严格相等。
 

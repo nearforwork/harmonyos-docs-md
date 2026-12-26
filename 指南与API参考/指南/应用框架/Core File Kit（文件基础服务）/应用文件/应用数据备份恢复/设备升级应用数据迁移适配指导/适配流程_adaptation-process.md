@@ -4,13 +4,13 @@
 
 **图1** 适配流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/JjSrJbhlQAi_pLn5nX8BSQ/zh-cn_image_0000002812585206.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB1D7A942191AC75104F7BA10637C53A70F0A84DF321AED2D7B0C9CB58DD385)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/CDP0oG0VSX6Hri0I-uTVCQ/zh-cn_image_0000002843777949.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF07C95939C7000C3F353B97D20C267F2A7CBB7005B3830B0F55CBB933AAD37)
 
 ## 适配准备阶段
 
-在适配准备阶段，开发者需要分析清楚HarmonyOS中APK应用和HarmonyOS NEXT中HarmonyOS应用的数据范围和差异。
+在适配准备阶段，开发者需要分析清楚HarmonyOS 4.X中APK应用和HarmonyOS 5.0及以上版本中HarmonyOS应用的数据范围和差异。
 
-在开发之前，需要通过OTA升级的形式，将终端设备升级到HarmonyOS NEXT Developer Preview1及之后版本。
+在开发之前，需要通过OTA升级的形式，将终端设备升级到HarmonyOS 5.0及以上版本。
 
 ## 应用适配
 
@@ -21,7 +21,7 @@
 
 后续HarmonyOS应用通过访问HarmonyOS应用沙箱获取应用的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/pTcq-I0vTReiKbVTjPRJVA/zh-cn_image_0000002812745208.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF6C60BB97AC2C2E43A52F84ADE89E11257042DC6AB7058BF0FFE47EF0CA4833)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/4NYvND_MROerW2vXVtzI-g/zh-cn_image_0000002815738160.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E157AE1924303F34B7D6238F810CF244DA9E511053D3ACDEAD0566D79C2ACB0)
 
 备份恢复目录如下表中所示：
 
@@ -40,9 +40,9 @@ HarmonyOS应用沙箱目录请参考[应用沙箱目录](https://developer.huawe
 
 其中自验证所需"迁移调试"工具获取方式如下：
 
-* HarmonyOS NEXT Developer Beta1及之后版本，厂商合作伙伴可通过[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)提交工单，向华为方技术支持人员申请"迁移调试"工具，模拟进行数据迁移验证。公共开发者请通过华为开发者联盟官网->支持，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
+* HarmonyOS 5.0及以上版本，厂商合作伙伴可通过[IssueReporter平台](https://issuereporter.developer.huawei.com/my-created)提交工单，向华为方技术支持人员申请"迁移调试"工具，模拟进行数据迁移验证。公共开发者请通过华为开发者联盟官网->支持，[在线提单](https://developer.huawei.com/consumer/cn/support/)方式获取。
 
-* HarmonyOS NEXT Developer Beta1之前版本，开发者可以通过系统内置"迁移调试"工具，模拟进行数据迁移验证。
+* HarmonyOS 5.0之前版本，开发者可以通过系统内置"迁移调试"工具，模拟进行数据迁移验证。
 
 ## 应用上架
 
@@ -53,5 +53,5 @@ HarmonyOS应用适配成功后，在进行端到端验证之前，需要将Harmo
 
 ## 端到端验证
 
-在HarmonyOS应用上架到华为应用市场之后，华为方技术支持人员会为开发者推送回退版本。如果终端设备为HarmonyOS NEXT，开发者需要将终端设备回退到HarmonyOS，在HarmonyOS中使用APK应用生成数据。应用数据准备完成后，请通过OTA升级形式，将终端设备升级到华为方提供的HarmonyOS NEXT。验证HarmonyOS NEXT中的HarmonyOS应用是否成功继承原APK应用的数据。
+在HarmonyOS应用上架到华为应用市场之后，华为方技术支持人员会为开发者推送回退版本。如果终端设备为HarmonyOS 5.0及以上版本，开发者需要将终端设备回退到HarmonyOS 4.X，在HarmonyOS 4.X中使用APK应用生成数据。应用数据准备完成后，请通过OTA升级形式，将终端设备升级到华为方提供的HarmonyOS 5.0及以上版本。验证HarmonyOS 5.0及以上版本中的HarmonyOS应用是否成功继承原APK应用的数据。
 

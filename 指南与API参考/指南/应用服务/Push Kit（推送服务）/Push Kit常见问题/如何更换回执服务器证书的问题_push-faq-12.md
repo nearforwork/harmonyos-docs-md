@@ -14,7 +14,7 @@
 
   3. 在"选择回执"页面，选择需要更换证书的回执，点击"修改"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/Q4dsyV6AQnWRhYLFUBReEQ/zh-cn_image_0000002840626139.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE90149E7B538B969296222E8BDED48B5DAAF8CC5B4BF669259AE407A1BF5AF9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/j_ypFVwsSFKOb_qfa2ur7g/zh-cn_image_0000002815739236.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=E39C3A80B7877B0BFCC9BB78E2CABEBDAD57C90DFF7526097A32A5D18ED2CD11)
   4. 在"回执配置"页面，回执服务会检测最新的证书信息，您无需做任何修改。
 
   5. 点击"提交"，保存回执信息。
@@ -32,7 +32,7 @@
 
   2. 在"回执配置"页面，点击"设置备用证书"，填入新证书信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/QnVpnScaTDC32DT6L-5EYA/zh-cn_image_0000002812586284.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFCCDE82BD6F3CF132AD3B2F67E1F1BF9600F9218F68EE91AB7C1A76244C6CFD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/mP-ly7_YR4GV8Of6fJrTxA/zh-cn_image_0000002815579266.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEDD3EBE8B03D56A044689F046FAC6B8C2EE53D691FF0198569C8BD2780F44C6)
   3. 点击"提交"，保存回执信息。
 
   4. 点击"确定"，返回"配置"页面。

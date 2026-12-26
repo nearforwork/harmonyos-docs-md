@@ -83,15 +83,15 @@ Push Kit支持您使用HTTPS协议接入云侧，使用场景化V3接口发送�
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，点击"开发与服务"，在项目列表中选择对应的项目，左侧导航栏选择"项目设置"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/0vyt0WYeR2u0EtKL0HaXzg/zh-cn_image_0000002840626125.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=959685B661036472082FBF6520B83725B3035F947CA0ACDB2E9CCFCAA71BB909)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/EhQyRZejSx-WwmOkDM02mw/zh-cn_image_0000002815739222.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64ED4B64A0FFF3BE54F676B5F0DE20F7555712D1FA8F799E730D8F28176DA65)
 2. 在项目列表中找到您的项目，通过"增长 > 推送服务 > 推送通知（V3 Beta）"导航到"推送通知（V3 Beta）"页签。在该页签下点击"添加推送通知"新建推送任务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/mvHT4DChT8C4hD2qJG4J4w/zh-cn_image_0000002812586270.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4735FCC8AF52070FA3E64E0B872A63DBA5A61874EF3284036CEAF7F0F4C840)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/_k9qIUBrTxmufCSiXWEfiw/zh-cn_image_0000002815579252.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0261B97140CFE77910FF6A5D30F5FA158E6B560C5FA96CBD66D7B85C6F53EFC0)
 3. 这里以Alert消息举例，配置参数如下。
 
    * **配置推送任务**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/R4N3JcggS4qDNweKg8l1xQ/zh-cn_image_0000002812746274.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=A108BD9C7E85AB53AFE4F3638888DFBF2300E64399BF3A43CCEC77EC9359F822)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Vwqyi3FXRhejGVuqn4md2A/zh-cn_image_0000002843858995.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0AC0CFF4C9C0428B2367BEFB72F5A2644BB9D2E664B098BFAA3E8E7D66F657C)
 
      |字段值|说明|
      |:----|:-------------------------------|
@@ -101,7 +101,7 @@ Push Kit支持您使用HTTPS协议接入云侧，使用场景化V3接口发送�
 
    * **配置推送内容-通用参数**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hjk9UoMXS1ar63uC9kyN5A/zh-cn_image_0000002840746117.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=28ED2D2BED8DFBDE207B6EFAE0279FC410FC9175D920D0D44D97A21B4E1D9353)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/1_J_i3HaQ6OQJn3_HIbd8w/zh-cn_image_0000002843779015.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4656008BDEF99C75124663FA8F9E0027CADC97BCC477BFF1FB781B4A3443742E)
 
      |字段值|说明|
      |:---------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -113,7 +113,7 @@ Push Kit支持您使用HTTPS协议接入云侧，使用场景化V3接口发送�
 
    * **配置推送内容-发送目标设备**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Zn7BrPfySS26SOgNgGJAbQ/zh-cn_image_0000002840626127.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D05C02D338F35F4B31EF0AC1A8975E994BE038FF10DB52C9F357612A1FED16)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/3PbneN7iR9yNpW8jDz8AGA/zh-cn_image_0000002815739224.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5073AFB12F45C82BFD776A76D0D2A47300EE056ECB56ECE9B12E54B6C98E0C5)
 
      |字段值|说明|
      |:--------------|:---------------------------------------------------------------|
@@ -121,7 +121,7 @@ Push Kit支持您使用HTTPS协议接入云侧，使用场景化V3接口发送�
 
    * **配置推送内容-消息内容**
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0770HEcxTgiix-iNPHnW2A/zh-cn_image_0000002812586272.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=592ED152383BD14ACC17C02D0D37A54A2790B871804E461FA498823293D455A9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DXVgzt7lS2qg3f4tJxesAQ/zh-cn_image_0000002815579254.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3258CB1490F2A544234128923B0EB465DB689BA8CD72E97513A9D71CACCDAF29)
 
      |字段值|说明|
      |:------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -132,7 +132,7 @@ Push Kit支持您使用HTTPS协议接入云侧，使用场景化V3接口发送�
 
 4. 当您完成上述步骤后，点击右上方"提交"按钮即可推送消息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/llv_oVMpQmifuJJcVaUSqw/zh-cn_image_0000002812746276.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9277E591E9B262452222D6047A4A10F03D324F0CB5C1F04E66F105D1F604691F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/qml6y5vhRv-JVtIJRKxtaQ/zh-cn_image_0000002843858997.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8E48C61762D4B905AE721BE9A7E5E24E4DB7C4EF9603AF414CBC659B1329F8)
    > 说明
    >
    > 预览效果仅供参考，请以客户端实际效果为准。

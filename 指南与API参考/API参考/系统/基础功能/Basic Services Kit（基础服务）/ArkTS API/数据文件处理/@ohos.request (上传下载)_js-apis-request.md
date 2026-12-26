@@ -27,11 +27,11 @@ import { request } from '@kit.BasicServicesKit';
 >
 > **网络类型** ：下载支持自定义网络类型，可以在[DownloadConfig](#downloadconfig)中通过networkType配置成以下网络类型。
 >
-> **下载任务错误码** ：下载[on('fail')](#onfail7)事件callback的错误参数、[getTaskInfo](#gettaskinfo9)返回值的failedReason字段取值。
+> **下载任务错误码** ：下载[on('fail')](#onfail7)事件callback的错误参数、[getTaskInfo()](#gettaskinfo9)返回值的failedReason字段取值。
 >
-> **下载任务暂停原因** ：下载相关[getTaskInfo](#gettaskinfo9)返回值的pausedReason字段取值。
+> **下载任务暂停原因** ：下载相关[getTaskInfo()](#gettaskinfo9)返回值的pausedReason字段取值。
 >
-> **下载任务状态码** ：下载相关[getTaskInfo](#gettaskinfo9)返回值的status字段取值。
+> **下载任务状态码** ：下载相关[getTaskInfo()](#gettaskinfo9)返回值的status字段取值。
 
 |名称|类型|值|说明|
 |:---------------------------------|:-----|:---------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -208,7 +208,7 @@ upload(config: UploadConfig): Promise<UploadTask>
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile](#requestuploadfile9)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](#requestuploadfile9)替代。
 
 **参数：**
 
@@ -263,7 +263,7 @@ upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile](#requestuploadfile9)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](#requestuploadfile9)替代。
 
 **参数：**
 
@@ -304,7 +304,7 @@ request.upload(uploadConfig, (err: BusinessError, data: request.UploadTask) => {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-上传任务，使用下列方法前，需要先获取UploadTask对象，Promise形式通过[request.uploadFile](#requestuploadfile9)获取，callback形式通过[request.uploadFile](#requestuploadfile9-1)获取。
+上传任务，使用下列方法前，需要先获取UploadTask对象，Promise形式通过[request.uploadFile()](#requestuploadfile9)获取，callback形式通过[request.uploadFile()](#requestuploadfile9-1)获取。
 
 ### on('progress')
 
@@ -664,7 +664,7 @@ remove(): Promise<boolean>
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9)替代。
 
 **返回值：**
 
@@ -703,7 +703,7 @@ remove(callback: AsyncCallback<boolean>): void
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-1)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-1)替代。
 
 **参数：**
 
@@ -761,9 +761,9 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 **系统能力**：SystemCapability.MiscServices.Upload
 
 |名称|类型|只读|可选|说明|
-|:-----------|:-----|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----------|:-----|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |path|string|否|否|文件路径。|
-|responseCode|number|否|否|上传任务返回码。返回0表示上传任务成功，返回其它值表示上传任务未成功完成（包括失败、暂停或停止等），具体请参见下方的返回码表及message参数中的上传任务结果描述信息。 此处推荐使用[request.agent.create](#requestagentcreate10-1)创建上传任务，并获取标准错误码处理异常分支。|
+|responseCode|number|否|否|上传任务返回码。返回0表示上传任务成功，返回其它值表示上传任务未成功完成（包括失败、暂停或停止等），具体请参见下方的返回码表及message参数中的上传任务结果描述信息。 此处推荐使用[request.agent.create()](#requestagentcreate10-1)创建上传任务，并获取标准错误码处理异常分支。|
 |message|string|否|否|上传任务结果描述信息。|
 
 **错误码：**
@@ -948,7 +948,7 @@ download(config: DownloadConfig): Promise<DownloadTask>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile](#requestdownloadfile9)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile()](#requestdownloadfile9)替代。
 
 **参数：**
 
@@ -997,7 +997,7 @@ download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile](#requestdownloadfile9-1)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[request.downloadFile()](#requestdownloadfile9-1)替代。
 
 **参数：**
 
@@ -1033,7 +1033,7 @@ filePath: 'xxx/xxxxx.hap'}, (err: BusinessError, data: request.DownloadTask) => 
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-下载任务，使用下列方法前，需要先获取DownloadTask对象，Promise形式通过[request.downloadFile](#requestdownloadfile9)获取，callback形式通过[request.downloadFile](#requestdownloadfile9-1)获取。
+下载任务，使用下列方法前，需要先获取DownloadTask对象，Promise形式通过[request.downloadFile()](#requestdownloadfile9)获取，callback形式通过[request.downloadFile()](#requestdownloadfile9-1)获取。
 
 ### on('progress')
 
@@ -1727,7 +1727,7 @@ try {
 
 suspend(): Promise<boolean>
 
-暂停下载正在运行中的任务，已暂停的任务可被[restore](#restore9)恢复，使用Promise异步回调。
+暂停下载正在运行中的任务，已暂停的任务可被[restore()](#restore9)恢复，使用Promise异步回调。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1781,7 +1781,7 @@ try {
 
 suspend(callback: AsyncCallback<boolean>): void
 
-暂停下载正在运行中的任务，已暂停的任务可被[restore](#restore9)恢复，使用callback异步回调。
+暂停下载正在运行中的任务，已暂停的任务可被[restore()](#restore9)恢复，使用callback异步回调。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -1954,7 +1954,7 @@ remove(): Promise<boolean>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-2)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-2)替代。
 
 **返回值：**
 
@@ -1993,7 +1993,7 @@ remove(callback: AsyncCallback<boolean>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete](#delete9-3)替代。
+> 从API version 6开始支持，从API version 9开始废弃。建议使用[delete()](#delete9-3)替代。
 
 **参数：**
 
@@ -2034,7 +2034,7 @@ query(): Promise<DownloadInfo>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo](#gettaskinfo9)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo()](#gettaskinfo9)替代。
 
 **返回值：**
 
@@ -2073,7 +2073,7 @@ query(callback: AsyncCallback<DownloadInfo>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo](#gettaskinfo9-1)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskInfo()](#gettaskinfo9-1)替代。
 
 **参数：**
 
@@ -2114,7 +2114,7 @@ queryMimeType(): Promise<string>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType](#gettaskmimetype9)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType()](#gettaskmimetype9)替代。
 
 **返回值：**
 
@@ -2153,7 +2153,7 @@ queryMimeType(callback: AsyncCallback<string>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType](#gettaskmimetype9-1)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[getTaskMimeType()](#gettaskmimetype9-1)替代。
 
 **参数：**
 
@@ -2194,7 +2194,7 @@ pause(): Promise<void>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[suspend](#suspend9)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[suspend()](#suspend9)替代。
 
 **返回值：**
 
@@ -2233,7 +2233,7 @@ pause(callback: AsyncCallback<void>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[suspend](#suspend9-1)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[suspend()](#suspend9-1)替代。
 
 **参数：**
 
@@ -2274,7 +2274,7 @@ resume(): Promise<void>
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[restore](#restore9)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[restore()](#restore9)替代。
 
 **返回值：**
 
@@ -2313,7 +2313,7 @@ resume(callback: AsyncCallback<void>): void
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
 >
-> 从API version 7开始支持，从API version 9开始废弃。建议使用[restore](#restore9-1)替代。
+> 从API version 7开始支持，从API version 9开始废弃。建议使用[restore()](#restore9-1)替代。
 
 **参数：**
 
@@ -2350,13 +2350,13 @@ downloadTask.resume((err: BusinessError) => {
 **系统能力**：SystemCapability.MiscServices.Download
 
 |名称|类型|只读|可选|说明|
-|:-------------|:------|:-|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------|:------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |url|string|否|否|资源地址。从API 6到API 14，最大长度为2048个字符；从API 15开始，最大长度为8192个字符。超出最大长度时任务创建失败。支持[HTTP拦截](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-file-upload-download#http拦截)功能。|
 |header|Object|否|是|添加要包含在下载请求中的HTTP或HTTPS标头。默认值为空。|
 |enableMetered|boolean|否|是|表示设置是否允许在按流量计费的连接下下载任务的配置信息。true表示允许，false表示不允许。默认值为false。当networkType为NETWORK_MOBILE | NETWORK_WIFI时，此参数不生效。 **说明：** Wi-Fi为非计费网络，数据流量为计费网络。|
 |enableRoaming|boolean|否|是|表示设置是否允许在漫游网络中下载任务的配置信息。true表示允许，false表示不允许。默认值为false。 当networkType为NETWORK_MOBILE | NETWORK_WIFI时，该参数不生效。|
 |description|string|否|是|设置下载会话的描述。默认值为空字符串。|
-|filePath^7+^|string|否|是|设置下载路径。默认为调用方（即传入的context）对应的缓存路径。默认文件名从url的最后一个"/"后截取。 - FA模型下使用[Context.getCacheDir](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-app-context#contextgetcachedir)方法获取应用存储路径。 - Stage模型下使用[Context (Stage模型的上下文基类)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context)中AbilityContext的类获取文件路径。|
+|filePath^7+^|string|否|是|设置下载路径。默认为调用方（即传入的context）对应的缓存路径。默认文件名从url的最后一个"/"后截取。 - FA模型下使用[Context.getCacheDir()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-app-context#contextgetcachedir)方法获取应用存储路径。 - Stage模型下使用[Context (Stage模型的上下文基类)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context)中AbilityContext的类获取文件路径。|
 |networkType|number|否|是|设置允许下载的网络类型，通过[网络类型常量](#常量)的位运算方式决定允许的网络类型，支持如下几种设置方式： - 仅支持蜂窝网络下载，参数为NETWORK_MOBILE或0x00000001 - 仅支持WLAN网络下载，参数为NETWORK_WIFI或0x00010000 - 参数默认值，支持蜂窝/WLAN网络下载，参数为NETWORK_MOBILE | NETWORK_WIFI或0x00010001。 当参数为NETWORK_MOBILE | NETWORK_WIFI时，enableMetered和enableRoaming参数不生效。|
 |title|string|否|是|设置下载任务名称。默认值为download。|
 |background^9+^|boolean|否|是|后台任务通知开关，启用后可在通知中显示下载状态。true表示启用，false表示禁用。默认值为false。|
@@ -2365,7 +2365,7 @@ downloadTask.resume((err: BusinessError) => {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-下载任务信息，[getTaskInfo](#gettaskinfo9)接口的回调参数。
+下载任务信息，[getTaskInfo()](#gettaskinfo9)接口的回调参数。
 
 **系统能力**：SystemCapability.MiscServices.Download
 
@@ -2387,7 +2387,7 @@ downloadTask.resume((err: BusinessError) => {
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-request.agent提供基于任务的后台上传下载代理能力。开发者通过[request.agent.create](#requestagentcreate10)创建任务并排入队列，通过[Task](#requestagenttask10)对象管理任务生命周期（启动、暂停、恢复、停止、移除）。支持前台和后台两种任务模式：前台任务在应用切到后台一段时间后会显示失败或暂停，后台任务不受影响。支持断点续传、网络条件控制、自动重试、超时控制等特性。与基础的[request.uploadFile](#requestuploadfile9)/[request.downloadFile](#requestdownloadfile9)相比，request.agent提供更完善的任务管理和状态查询能力。
+request.agent提供基于任务的后台上传下载代理能力。开发者通过[request.agent.create()](#requestagentcreate10)创建任务并排入队列，通过[Task](#requestagenttask10)对象管理任务生命周期（启动、暂停、恢复、停止、移除）。支持前台和后台两种任务模式：前台任务在应用切到后台一段时间后会显示失败或暂停，后台任务不受影响。支持断点续传、网络条件控制、自动重试、超时控制等特性。与基础的[request.uploadFile()](#requestuploadfile9)/[request.downloadFile()](#requestdownloadfile9)相比，request.agent提供更完善的任务管理和状态查询能力。
 
 ### 常量
 
@@ -2528,7 +2528,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 |ends|number|否|是|文件终点，单位为字节（B），通常情况下用于断点续传。默认值为-1，取值范围为[-1, 文件大小]，表示传输到整个文件末尾结束。超出范围时任务创建失败。 - 下载时，请求读取服务器开始下载文件时的结束位置（HTTP协议中设置"Range"选项）。 - 上传时，读取需上传的文件的结束位置。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |gauge|boolean|否|是|后台任务的进度通知策略，仅应用于后台任务。 - false：仅发送完成或失败的通知。 - true：发送进度、完成和失败的通知。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |precise|boolean|否|是|- 如果设置为true，在上传/下载无法获取文件大小时任务失败。 - 如果设置为false，将文件大小设置为-1时任务继续。 默认值为false。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
-|token|string|否|是|任务令牌。查询带有token的任务需提供token并通过[request.agent.touch](#requestagenttouch10)查询，否则无法查询到指定任务。其最小为8个字节，最大为2048个字节。默认为空。超出范围时任务创建失败并返回错误码。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
+|token|string|否|是|任务令牌。查询带有token的任务需提供token并通过[request.agent.touch()](#requestagenttouch10)查询，否则无法查询到指定任务。其最小为8个字节，最大为2048个字节。默认为空。超出范围时任务创建失败并返回错误码。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |priority^11+^|number|否|是|任务的优先级。前台任务的优先级比后台任务高。任务模式相同的情况下，该配置项的数字越小优先级越高，默认值为0。|
 |extras|object|否|是|配置的附加功能，默认为空。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |multipart^15+^|boolean|否|是|是否使用单个请求进行上传，单个请求上传时必定使用multipart/form-data。 - false：每个文件使用一个请求传输。 - true：使用多文件单请求上传。 默认值为false。|
@@ -2621,15 +2621,15 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-查询结果的任务信息数据结构，提供普通查询（通过request.agent.show、request.agent.touch等接口查询）和系统查询（系统应用级别的查询），两种查询方式下字段的可见范围不同。
+查询结果的任务信息数据结构，提供普通查询（通过request.agent.show()、request.agent.touch等接口查询）和系统查询（系统应用级别的查询），两种查询方式下字段的可见范围不同。
 
 **系统能力**：SystemCapability.Request.FileTransferAgent
 
 |名称|类型|只读|可选|说明|
-|:------------|:--------------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|saveas|string|是|是|保存下载文件的路径。默认值为空。 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。|
-|url|string|是|是|任务的url。 - 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。|
-|data|string | Array<[FormItem](#requestagentformitem10)>|是|是|任务的数据内容。 - 下载时，data为字符串类型，通常情况下使用json格式。 - 上传时，data是表单项数组Array<FormItem>。 - 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。|
+|:------------|:--------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|saveas|string|是|是|保存下载文件的路径。默认值为空。 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。|
+|url|string|是|是|任务的url。 - 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。|
+|data|string | Array<[FormItem](#requestagentformitem10)>|是|是|任务的数据内容。 - 下载时，data为字符串类型，通常情况下使用json格式。 - 上传时，data是表单项数组Array<FormItem>。 - 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。|
 |tid|string|是|否|任务id。|
 |title|string|是|否|任务标题。|
 |description|string|是|否|任务描述。|
@@ -2639,13 +2639,13 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 |mimeType|string|是|否|任务配置中的MimeType。|
 |progress|[Progress](#requestagentprogress10)|是|否|任务的过程进度。|
 |gauge|boolean|是|否|后台任务的进度通知策略，仅应用于后台任务。 - false：仅发送完成或失败的通知。 - true：发送进度、完成和失败的通知。|
-|ctime|number|是|否|创建任务的Unix时间戳（毫秒），由当前设备的系统生成。 说明：使用[request.agent.search](#requestagentsearch10-1)进行查询时，该值需处于[after,before]区间内才可正常查询到任务id，before和after信息详见[Filter](#requestagentfilter10)。|
+|ctime|number|是|否|创建任务的Unix时间戳（毫秒），由当前设备的系统生成。 说明：使用[request.agent.search()](#requestagentsearch10-1)进行查询时，该值需处于[after,before]区间内才可正常查询到任务id，before和after信息详见[Filter](#requestagentfilter10)。|
 |mtime|number|是|否|任务状态改变时的Unix时间戳（毫秒），由当前设备的系统生成。|
 |retry|boolean|是|否|任务的重试开关，仅应用于后台任务。 - true：是 - false：否|
 |tries|number|是|否|任务的尝试次数。|
 |faults|[Faults](#requestagentfaults10)|是|否|任务的失败原因。|
 |reason|string|是|否|等待/失败/停止/暂停任务的原因。|
-|extras|object|是|是|任务的额外部分。默认值为空。 通过[request.agent.show](#requestagentshow10-1)、[request.agent.touch](#requestagenttouch10-1)进行查询。|
+|extras|object|是|是|任务的额外部分。默认值为空。 通过[request.agent.show()](#requestagentshow10-1)、[request.agent.touch()](#requestagenttouch10-1)进行查询。|
 
 ## request.agent.HttpResponse^12+^
 
@@ -2789,7 +2789,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 > phone | 2in1 | tablet | tv | car | wearable
 
-上传或下载任务。使用下列方法前，需要先获取Task对象，Promise形式通过[request.agent.create](#requestagentcreate10-1)获取，callback形式通过[request.agent.create](#requestagentcreate10)获取。
+上传或下载任务。使用下列方法前，需要先获取Task对象，Promise形式通过[request.agent.create()](#requestagentcreate10-1)获取，callback形式通过[request.agent.create()](#requestagentcreate10)获取。
 
 ### 属性
 
@@ -2975,7 +2975,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 on(event: 'failed', callback: (progress: Progress) => void): void
 
-订阅任务失败事件，使用callback异步回调。可通过调用[request.agent.show](#requestagentshow10-1)查看错误原因。
+订阅任务失败事件，使用callback异步回调。可通过调用[request.agent.show()](#requestagentshow10-1)查看错误原因。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -2987,9 +2987,9 @@ on(event: 'failed', callback: (progress: Progress) => void): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:------------------------------------------------------|:-|:----------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:------------------------------------------------------|:-|:------------------------------------------------------------------------------------------------------------------------------------------|
 |event|string|是|订阅的事件类型。 - 取值为'failed'，表示任务失败，任务失败时触发该事件。|
-|callback|(progress: [Progress](#requestagentprogress10)) => void|是|回调函数，当任务失败时触发该回调方法。回调参数为progress，包含任务失败时的进度信息，可通过[request.agent.show](#requestagentshow10-1)查看错误原因，详见[Progress](#requestagentprogress10)。|
+|callback|(progress: [Progress](#requestagentprogress10)) => void|是|回调函数，当任务失败时触发该回调方法。回调参数为progress，包含任务失败时的进度信息，可通过[request.agent.show()](#requestagentshow10-1)查看错误原因，详见[Progress](#requestagentprogress10)。|
 
 **错误码：**
 
@@ -4477,7 +4477,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 pause(callback: AsyncCallback<void>): void
 
-暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume](#resume10)恢复。使用callback异步回调。
+暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume()](#resume10)恢复。使用callback异步回调。
 
 **系统能力**：SystemCapability.Request.FileTransferAgent
 
@@ -4552,7 +4552,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 pause(): Promise<void>
 
-暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume](#resume10)恢复。使用Promise异步回调。
+暂停任务，可以暂停正在等待/正在运行/正在重试的任务，已暂停的任务可被[resume()](#resume10)恢复。使用Promise异步回调。
 
 **系统能力**：SystemCapability.Request.FileTransferAgent
 
@@ -4789,7 +4789,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 stop(callback: AsyncCallback<void>): void
 
-停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start](#start10)恢复。使用callback异步回调。
+停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start()](#start10)恢复。使用callback异步回调。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -4865,7 +4865,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 stop(): Promise<void>
 
-停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start](#start10)恢复。使用Promise异步回调。
+停止任务，可以停止正在运行/正在等待/正在重试的任务，已停止的任务可被[start()](#start10)恢复。使用Promise异步回调。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -4995,7 +4995,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 create(context: BaseContext, config: Config, callback: AsyncCallback<Task>): void
 
-创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用callback异步回调。创建任务后，需要调用[start](#start10)方法启动任务，任务才会开始运行。
+创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用callback异步回调。创建任务后，需要调用[start()](#start10)方法启动任务，任务才会开始运行。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -5082,7 +5082,7 @@ request.agent.create(context, config, async (err: BusinessError, task: request.a
 
 create(context: BaseContext, config: Config): Promise<Task>
 
-创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用Promise异步回调。创建任务后，需要调用[start](#start10)方法启动任务，任务才会开始运行。
+创建需要上传或下载的任务，并将其排入队列。支持HTTP/HTTPS协议，使用Promise异步回调。创建任务后，需要调用[start()](#start10)方法启动任务，任务才会开始运行。
 
 **需要权限**：ohos.permission.INTERNET
 
@@ -5723,8 +5723,8 @@ deleteGroup(gid: string): Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:-----------------------------------------------------------------------------------------------|
-|gid|string|是|目标分组id。与创建的任务分组ID保持一致，即使用[request.agent.createGroup](#requestagentcreategroup15)接口成功创建任务分组时的返回值。|
+|:--|:-----|:-|:-------------------------------------------------------------------------------------------------|
+|gid|string|是|目标分组id。与创建的任务分组ID保持一致，即使用[request.agent.createGroup()](#requestagentcreategroup15)接口成功创建任务分组时的返回值。|
 
 **返回值：**
 

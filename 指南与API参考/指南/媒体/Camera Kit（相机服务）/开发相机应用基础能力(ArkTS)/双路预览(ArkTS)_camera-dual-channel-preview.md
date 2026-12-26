@@ -19,7 +19,7 @@
 
 双路方案调用流程图建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/w0DpaKG7SguVUC_VoG3v1A/zh-cn_image_0000002840625493.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=B068199B26A1E084340E6BBABA59584070C44E9F1BF4843F2016CB1DEC8F48D7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/rCffx86mSr6h0I7EyMDCqg/zh-cn_image_0000002843858361.png?HW-CC-KV=V1&HW-CC-Date=20261225T101703Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBED2D24C1B126EF80F9A243EC4A02429DEB8086C2E1ABEEA6C472BFC5018C55)
 
 ## 开发步骤
 

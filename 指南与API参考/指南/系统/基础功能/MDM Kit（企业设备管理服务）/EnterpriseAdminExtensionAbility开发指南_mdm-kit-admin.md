@@ -21,11 +21,11 @@
 
 新建一个工程后，结构如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/yctYhTo9RI6V2bnb5Ke26Q/zh-cn_image_0000002840625339.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2754AB1A3E81A71E9C930DF13EE56AE56578E1D0B2DDD94B83FCCE41A9A45F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/CEOftpQyTB6JIGQfjUL2tQ/zh-cn_image_0000002843858209.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=414564D53CAE19DAC0A1F0178B3809ADBD6BE5C9B963CB225DFE17A1172F98D4)
 
 首先，创建一个EnterpriseAdmin类型的ExtensionAbility（也就是EnterpriseAdminExtensionAbility）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/rGR5plb9ToSN6qMdYPcp4Q/zh-cn_image_0000002812585484.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D20E176CFAE7C23EB4E4F2F4B7EE6FB6B8A57EC210E08977A3EFA7FA975349F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/cQt5cf7KRgKH3WAHGRF6AQ/zh-cn_image_0000002843778229.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=015F19D0F0E094E7B4F05C79305791A25F0336C925F7D725D0F8FF3B4FCBB4FC)
 
 其次，打开新建的EnterpriseAdminAbility文件，导入EnterpriseAdminExtensionAbility模块，使其继承EnterpriseAdminExtensionAbility并加上需要的应用通知回调方法，如onAdminEnabled()、onAdminDisabled()等回调方法。当设备管理应用激活或者解除激活时，可以在对应回调方法中接收系统发送通知。
 

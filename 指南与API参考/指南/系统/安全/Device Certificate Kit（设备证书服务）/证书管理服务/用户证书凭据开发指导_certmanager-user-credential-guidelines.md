@@ -4,7 +4,7 @@
 
 用户证书凭据功能提供了用户级别的证书凭据（包含证书链和私钥）的安全存储、授权管理和签名能力。用户证书凭据的公私钥对存储在[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-overview)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/d4HbLlJ_RGeQ5hNZTXdpyA/zh-cn_image_0000002840745215.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AD235127EBFA1ED378B27750651A0DB0278DEA8FC6554F165D9270285DD27ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/ehnG68MsQ46jX2UO8heCfg/zh-cn_image_0000002815578352.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=81B4DFB39C858BA6FF52B5A67CF9E560F871697407DAA8339C7BEB795D591DA8)
 
 用户证书凭据归属于设备的用户，可以由设备的用户通过系统设置应用进行安装和管理，应用也可以通过API拉起证书管理服务的对话框，引导用户完成安装。
 
@@ -63,7 +63,7 @@
   调用getPublicCertificate接口，传入openAuthorizeDialog接口返回的KeyUri，从响应中的CMResult.credential.credentialData字段获取证书链（为pem格式的证书文件）。
 * 使用用户证书凭据的私钥对数据进行签名。
 
-  1. 调用init接口初始化签名会话，传入安装接口返回的KeyUri和签名算法参数（如：填充方式和摘要算法），并返回签名会话的句柄handle。
+  1. 调用init接口初始化签名会话，传入openAuthorizeDialog接口返回的KeyUri和签名算法参数（如：填充方式和摘要算法），并返回签名会话的句柄handle。
 
   2. 调用update接口传入签名会话的句柄handle和待签名的数据。如果待签名的数据量比较大，可以调用多次update接口，每次传入部分数据。
 
@@ -90,7 +90,7 @@ function userCredSample(): void {
   let keystoreBase64Str = 'MIIMJgIBAzCCC+AGCSqGSIb3DQEHAaCCC9EEggvNMIILyTCCBW4GCSqGSIb3DQEH' +
     // ...
     'G615kxCjeS6uixCHuij3pgQUhHiChcSeohRPrVkVPSPmYr9tjAYCAgQA';
-  /* 凭据数据转换为Uint8Array，凭据数据为der格式 */
+  /* 凭据数据转换为Uint8Array，凭据数据为P12格式 */
   let keystore: Uint8Array = new util.Base64Helper().decodeSync(keystoreBase64Str);
 
   try {

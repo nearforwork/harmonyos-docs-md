@@ -152,7 +152,7 @@ struct WithEnvExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ET7Ycl8wQGCSalsosvTytg/zh-cn_image_0000002812587444.png?HW-CC-KV=V1&HW-CC-Date=20261221T083143Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E518C2C1F81B7CA4B4A6639265826B51CEA9CB802AFACB7A8B7BDF4EEAA7C3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/S8ASjnTwQ4a6-s28CTEJyw/zh-cn_image_0000002815580414.png?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CE7B74661A034E7BCEB794715021F81956B33966EE4858402193AF3289624D)
 
 ### 示例2（设置局部布局方向）
 
@@ -204,5 +204,5 @@ struct WithEnvExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Jbx6FYipSLuLDDD2Ucnwiw/zh-cn_image_0000002812747448.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083143Z&HW-CC-Expire=31536000000&HW-CC-Sign=80683D00E833AB9B13FCB958D20A3016E8EA7439B69467C17C080D0672B544D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/jp30at5GR3qPGSGR0v8-FA/zh-cn_image_0000002843860155.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B435B8F95CE60C21B6B854160A6192251C7E5456E100A95DA39834F6EC5913AE)
 

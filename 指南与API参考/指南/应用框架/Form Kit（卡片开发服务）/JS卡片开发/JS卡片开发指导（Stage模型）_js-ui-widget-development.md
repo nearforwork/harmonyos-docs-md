@@ -207,7 +207,7 @@ Stage卡片开发，即基于[Stage模型](https://developer.huawei.com/consumer
    |scheduledUpdateTime|表示卡片的定点刷新的时刻，采用24小时制，精确到分钟。 updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。|字符串|可缺省，缺省值为"0:0"，缺省时不进行定点刷新。|
    |updateDuration|表示卡片定时刷新的更新周期，单位为30分钟，取值为自然数。 当取值为0时，表示该参数不生效。 当取值为正整数N时，表示刷新周期为30*N分钟。 updateDuration参数优先级高于scheduledUpdateTime，两者同时配置时，以updateDuration配置的刷新时间为准。|数值|可缺省，缺省值为0。|
    |formConfigAbility|表示卡片的配置跳转链接，采用URI格式。|字符串|可缺省，缺省值为空。|
-   |formVisibleNotify|标识是否允许卡片使用卡片可见性通知。|字符串|可缺省，缺省值为空。|
+   |formVisibleNotify|标识是否允许卡片使用卡片可见性通知。|布尔类型|可缺省，缺省值为false。|
    |metaData|表示卡片的自定义信息，包含customizeData数组标签。|对象|可缺省，缺省值为空。|
 
    配置示例如下：
@@ -373,7 +373,7 @@ export default class JsCardFormAbility extends FormExtensionAbility {
 
 开发者可以使用类Web范式（HML+CSS+JSON）开发JS卡片页面。生成如下卡片页面，可以这样配置卡片页面文件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/UkZuxbi5SRqxd99Iawp2Dg/zh-cn_image_0000002812745296.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C87C69AB833F6D2A612AB1F4A43910DF86B8CFFC2DCD1C452C8347E60E241B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/7SM2SHReRmeg63kIbuitJw/zh-cn_image_0000002815738248.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D95A5D3AA0DC278601505FAAEB792F2EEE88EC9669556D6E91DC2AF8B13661)
 
 * HML：使用类Web范式的组件描述卡片的页面信息。
 

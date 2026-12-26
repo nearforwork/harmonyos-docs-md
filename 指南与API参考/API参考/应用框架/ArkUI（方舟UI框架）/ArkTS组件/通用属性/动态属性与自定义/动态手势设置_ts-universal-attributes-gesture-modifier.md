@@ -132,7 +132,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/50nZpkmYTuWOI4_QWAqkQQ/zh-cn_image_0000002812746816.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A332A7EFA18FB945AE859BDAD4F2C442A5F373EA639EEC61EB00A6A9C715C27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HlaQy5uDSLKKwSY0_5ezxw/zh-cn_image_0000002843859531.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D814376A50633221DF140FCE0C919DD9627A200D79CC7AF82154CB7687B260DE)
 
 ### 示例2（动态绑定手势组）
 
@@ -212,5 +212,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/_H1K0DvaSoCgjSZabxw0XA/zh-cn_image_0000002840746657.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CCF9ECCE97CC6A5D7A5502FBB8342F798BD8AC28E10999E9FB01CB5B8CDB18D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/j8UnkeJ6Qh-dPpk60Hy-Ig/zh-cn_image_0000002843779551.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D6C75BCCB4C82C7A73E4CCBBBFD7D74026C36A9A7158E693EDC1845D628CD3)
 

@@ -122,7 +122,7 @@ struct UIEffectFilterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/j2ujJI39QbiZ6YSgLS9zig/zh-cn_image_0000002840748049.png?HW-CC-KV=V1&HW-CC-Date=20261221T083122Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6A5DA5AC75CBC5989DA25C1FAB60746A47F080BB3F7DACF91D057C50F5D4DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/sFIjlL-fQmy1V6U7fLNpDQ/zh-cn_image_0000002843780935.png?HW-CC-KV=V1&HW-CC-Date=20261225T101724Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB912CCEFCA509A823D1F17F6C1720EF458CF73A374F946418A281CFD607F40)
 
 ### hdrBrightnessRatio^24+^
 

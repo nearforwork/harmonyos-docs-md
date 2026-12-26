@@ -472,7 +472,7 @@ struct TransitionEffectExample1 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/7UiOwuzrRhOiOhLjUSxifg/zh-cn_image_0000002812747298.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083147Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A0B01CEA14C0D3B6F883BCAE1F6D6445C4FCFF63F9D15F561667B5AAF554BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eYi9PjwVQvSvVyLJiynCcA/zh-cn_image_0000002843860005.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DC8BB135E863F1DBD8210F12B13055D74AFFDFACFBCB585CBEFA8E0038CEB9E)
 
 ### 示例2（使用不同接口实现图片出现消失）
 
@@ -537,7 +537,7 @@ struct TransitionEffectExample2 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/jQ_jF8j7SpiKfxObuviaOw/zh-cn_image_0000002840747141.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083147Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1EDDD0066605D8B733E327B520225FAD071D8219FC13CE4FB03F1795831567E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/IEpxet9mQTqAnib-W4E4YA/zh-cn_image_0000002843780025.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8715489196E388B094BE0F0CC355AE8C6F9988F7405543BD2B49AC9A9848604)
 
 ### 示例3（设置父子组件为transition）
 
@@ -600,7 +600,7 @@ struct TransitionEffectExample3 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/HUBXOveSRyC-RpvjFpbEBQ/zh-cn_image_0000002840627151.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083147Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB806E25C5F847250DA5ACEA2DF869F89386AF35E85659751A6A7A245DBA7E3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/6Wood-TUS1expLezfgcy3Q/zh-cn_image_0000002815740234.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DA86DEB4FE8D8049602353044B0CE33E4305256AF9B7E951530A19D2AEC8D5)
 
 ### 示例4（visibility切换时的双动画复合效果）
 
@@ -641,5 +641,5 @@ struct TransitionVisibilityExample {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VXAV7amYReC-tqSq-2FQnQ/zh-cn_image_0000002812587296.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083147Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BDF9D1723B43931E5AA4BE62F4306C81A737FDC14BA327099FE7C715CB5B46C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lXrE3VAeQ6G0JqLQhKZqBw/zh-cn_image_0000002815580264.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72DC135F296ACA828FFB3D6D8D3EE716A1FFF827083F2F8D976F0A2E97B4787)
 

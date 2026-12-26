@@ -4,5 +4,5 @@
 
 AI框架调用时，除了需要提供DDK框架调用时需要的代码实现文件，还需要对插件进行适配开发。下文仅展示通过ONNX框架进行算子适配，TensorFlow框架开发流程与ONNX框架开发流程一致。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pjd-N1CGTpeZum7nd6v4kA/zh-cn_image_0000002812586430.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A6FF86BEB2048B153B4433E479062627935AC9AB8509A7F412073B693E5233)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bw0IVNolRWKgSFUgEBz_zw/zh-cn_image_0000002815579412.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B7FE422C672B263EBC38F9C0D388DA1E10CA0D41CE1496668880CC268575627)
 

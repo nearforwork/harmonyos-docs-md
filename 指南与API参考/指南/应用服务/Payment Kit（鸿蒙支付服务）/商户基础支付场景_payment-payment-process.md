@@ -10,13 +10,13 @@
 
 华为支付收银台展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/pB3bUfWrR_q8p6aGZYVRsg/zh-cn_image_0000002812746226.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAA4EB03F925272FEB70EC9A6D5B50973EEB8EE8230F161631C32BA074D2614)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/RkAHroeOTNCxf4nySk16dw/zh-cn_image_0000002843858947.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F379B8F4C967A5D563FF385CC1CC04DCBCF2FD8A166D1ABE85CDA96B6C54D86)
 
 ## 业务流程
 
 开发者通过接入Payment Kit基础支付，可以简便快捷的实现应用的支付能力。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/5N7y41-PSq6n1AgAiYlLQA/zh-cn_image_0000002840746069.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2019B32D3CF76B03951745D1F3AE58E8798ADE9E0DF9F804BA7558AA2060A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/FqFx-VQoQF-l3NckcZW9Jw/zh-cn_image_0000002843778967.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E91FD07A64B9A6DA47A8EEC50ECD594C6511388946E2925F2205614827A2BA3)
 
 1. 商户客户端请求商户服务器创建商品订单。
 

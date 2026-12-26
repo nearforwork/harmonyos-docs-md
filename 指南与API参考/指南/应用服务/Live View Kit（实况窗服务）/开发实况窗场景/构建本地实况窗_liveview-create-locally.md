@@ -33,13 +33,13 @@ export class LiveViewController {
 
 进度可视化模板适用于打车、外卖等场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/CzwOPFZfTBubWyuOwgSrNA/zh-cn_image_0000002812586106.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=7721C4493E023DFF8BA5D3FF572FC3BF1BA828FCA79906E2B1FC596A244E6356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/3ENquvABQVK50IazugCqGA/zh-cn_image_0000002815579088.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0FDB632055A605573F9DE2883F147357E9DFB21352CC87B2510F3FBF16FCA9)
 
 从6.0.2(22)开始，实况窗卡片进度可视化模板支持显示雨、雪天气动效背景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/w7RwPc9IRbCXunxj4QfICA/zh-cn_image_0000002812746110.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE47FB1DE2C1BB61700B41A3245A10633517BD935CE5FC8D5544074AC9277A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/OfvR7sf5Siu45r53sNTCUQ/zh-cn_image_0000002843858831.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C2ED3528F1B24CBC5311C2412B7ADE5E72084CACEE61110D4278AC8C34D2B2)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BHTpViSuQ7WM9vMMmXjhlA/zh-cn_image_0000002840745953.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4C7F6252DE5EFDB139C95950F9D34ED97E7C46BC74A01730E048D8B2CE2BAD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/PICr9nlMRb2faGghWAWYRA/zh-cn_image_0000002843778851.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=4185C5419C466A4AA92F4B0B767AD96549839F4C6918636A8A212CFF6FD08FDF)
 
 示例代码如下：
 
@@ -172,13 +172,13 @@ export class ContextUtil {
 
 强调文本模板适用于取餐、排队等场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/TGp29hAiRpS5qBt2EQH3Zw/zh-cn_image_0000002840625963.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8EEA092EA64D8B27F5B7713C4FA9473A618A12CCEA2FF3F8C44BEB32AB62759)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/IbhMeRBkT2SEj3a3r7kGvg/zh-cn_image_0000002815739060.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=06BF0097EA6A2D929E7D0D6D03DB793A8E9BD97950D3035B27FD2BA2BE7D2ED1)
 
 从6.0.2(22)开始，实况窗卡片强调文本模板支持显示雨、雪天气动效背景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/g-XofJbqTECdyz5Jmjp8bA/zh-cn_image_0000002812586108.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B2787F73312E848ECFAD45B9A16E114591DEF60A55B1BEDB37047B6EB234B77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9M-Bj0UiTIyxAaoXaQ2RMQ/zh-cn_image_0000002815579090.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E13DB29753611F4F9307B9264BDAEF7B0EC5ADE47E1DF67B1BC21394EC3610)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/D6sL1vwGTm6qtwPjkyuT4A/zh-cn_image_0000002812746112.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC209AA73E7FC3BAD2748259286443832B5BDE4BAAAB7E5906B40AFB50C333A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/H4blQcQeTAihM8sqsXUq8w/zh-cn_image_0000002843858833.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E9159CA378A3E6F5117FB9F43FDFC49CA736CB2E26A4CEB748B8DEE298CF59)
 
 示例代码如下：
 
@@ -306,11 +306,11 @@ export class ContextUtil {
 
 左右文本模板适用于高铁、航班等场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/mVVeslKYQQuRPrcCXlUJ7Q/zh-cn_image_0000002840745955.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEA1CC8E579CF1171A4C7485D4851FD91121D9840D9D38EF9C82771814D0C62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/1Us1n6xVR-aP1-FNi2KNrQ/zh-cn_image_0000002843778853.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3AC9E40BD3CC9E3898A62716368A88173742C5049039A5E74D393C9F5BB4330)
 
 从6.0.0(20)开始，实况窗卡片左右文本模板支持显示雨、雪天气动效背景或夕阳、赏月氛围背景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/zI7wcA2fQO29bLnjxJXWkQ/zh-cn_image_0000002840625965.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9368CF1DB2FA7CEFB8A299F105175C3715C8A0E1C5BE4136AC3AEB99BF6D8488)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2_rgtSLWR2ml5HD4Mt5_7g/zh-cn_image_0000002815739062.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1539BCB26048565AAD51DD6C495B24D80E82748889ABB15930A6F81F5C0E871)
 
 示例代码如下：
 
@@ -454,7 +454,7 @@ export class ContextUtil {
 
 赛事比分模板适用于赛事场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ExBsvVLLTESIodeq39VcZQ/zh-cn_image_0000002812586110.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DAE169F9983CD66BB278F36675426101ABC58E1B5A31B9D45E7416FAADA5099)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/6cDEnluNQP6LJIENnINanQ/zh-cn_image_0000002815579092.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B66B5D72F343A96A054E2A06BF450F7AA4D6970C359069DB080D50747F8D7D9B)
 
 示例代码如下：
 
@@ -588,7 +588,7 @@ export class ContextUtil {
 
 导航模板适用于出行导航场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ifDSQ1jFTSWcjmfkoNpkXQ/zh-cn_image_0000002812746114.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=55A1DEFD4D52D1DD7BDE62B609159881278318729883B546A1FC3CE6B56388FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/XurKc6EIRXi-M5JD3aQu6w/zh-cn_image_0000002843858835.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=D360860FC9AD6E994E34AED695715FFD2A67C3137416AFC4289BB3F2FC0BA15B)
 
 示例代码如下：
 
@@ -1275,7 +1275,7 @@ export class ContextUtil {
 
 ### 实况胶囊
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/xJ3gn5zySmOwcwSjtBgfHw/zh-cn_image_0000002840745957.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD423A1ADCD0DAC9E9C06EC59E659EE0BDBFE6982F2BD35AB6E15F307CAF27B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/PXKBfFRnRJ-MHkUnqfRLuA/zh-cn_image_0000002843778855.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB19D5D913BFA8594AF9359C3AE4B0D5C16DE8C34B5E1874CC1CE42E65910E3)
 > 说明
 >
 > 胶囊形态各模板参数固定，与创建实况窗时的模板类型无关。可创建的胶囊类型有：文本胶囊、计时器胶囊、进度胶囊，详情请参见[CapsuleData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-liveviewmanager#capsuledata)。
@@ -1412,7 +1412,7 @@ export class ContextUtil {
 
 ### 小折叠外屏实况窗
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ODJIDO55S-qhFlqKds0w7A/zh-cn_image_0000002840625967.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=276505246EF8B9D227A96399DB2084C98EE801C200A19DD0037103AC2FA3E20E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/PaNiLNRkRwS_T9dSLqX3lw/zh-cn_image_0000002815739064.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=E051098002FC2000095054E669983D9E16F50F30A16C7734B46AA105716C1246)
 
 外屏实况窗适用于在小折叠屏的外屏显示实况窗的简要信息，方便用户可以在折叠状态便捷查看。
 
@@ -1554,7 +1554,7 @@ export class ContextUtil {
 
 例如：固定区的文本内容中使用占位符，系统将替代占位符为实况窗计时器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/4wHwKrwUSU6KXJC4RduLyA/zh-cn_image_0000002812586112.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=C82BF73CCDEAE0ADC748A88ED81CA60BAE8F268063063EEAC950C0012D45A81A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/O4TdVisASL25v3sySC3FcQ/zh-cn_image_0000002815579094.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F309D7F3BF7153CEFD0DE949626FE49F886A3108A638F50D713CA69572BE826)
 
 示例代码如下：
 

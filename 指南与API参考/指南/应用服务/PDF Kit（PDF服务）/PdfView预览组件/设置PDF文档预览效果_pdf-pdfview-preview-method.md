@@ -10,7 +10,7 @@ pdfViewManager为PDF文档提供了丰富的预览特性。
 
 **图1**：提供了双页预览布局，页面宽度适配和连续滚动的预览方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/SK0GO2oaTemfnkXJ8ZSLOA/zh-cn_image_0000002840626097.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=989BA9CC0DC9D5B59F0E15333A198EB06E710938FEAAA2D608D9D59AD41FEC13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/qhkB7V01Rq6bKbWgmSyCPg/zh-cn_image_0000002815739194.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE886DA0534ECE7F2D6F81C56D7B69689E177022641F9D965B2C848657E230C7)
 
 ## 接口说明
 

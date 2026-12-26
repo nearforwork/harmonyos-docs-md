@@ -79,5 +79,5 @@ struct ObscuredExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/wQ1uhSx6STSLnF_6taaJSg/zh-cn_image_0000002812586708.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1222A25CBC81884CF3A0334458AA084959CC34070BD97289C55776478FCBC25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/nILCcAsMS3K-BSc6qGctBw/zh-cn_image_0000002815579688.png?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9BC6EC7363C015CB78CB2421FE1669CEF6F5A29954A3A8A9CE85119973D29F)
 

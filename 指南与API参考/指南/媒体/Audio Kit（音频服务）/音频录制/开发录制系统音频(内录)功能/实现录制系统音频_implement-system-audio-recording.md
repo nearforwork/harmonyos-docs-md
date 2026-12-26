@@ -1,21 +1,3 @@
----
-description: "使用ArkTS或C/C++配置内录模式，处理异步授权与PCM回调，并设置播放流隐私保护。"
-keywords:
-  - "录制系统音频"
-  - "内录模式"
-  - "媒体音频内录"
-  - "排除应用自身声音"
-  - "内录授权"
-  - "内录启动结果回调"
-  - "播放流内录策略"
-  - "录制其他应用声音"
-kits:
-  - "Audio Kit / 音频服务"
-doctype: "guide"
-status: "active"
-updateTime: "2026-12-15 17:50:26"
----
-
 # 实现录制系统音频
 
 从API版本26.0.0开始，Audio Kit支持应用使用AudioCapturer（ArkTS）或OH_AudioCapturer（C/C++）录制系统音频。本文介绍具体开发方法。
@@ -51,7 +33,7 @@ C/C++开发建议搭配[OH_AudioStreamBuilderStruct](https://developer.huawei.co
 启动接口为非阻塞接口。等待用户操作弹框和系统返回异步回调期间，应用不应通过循环等待、同步锁等待等方式阻塞当前线程。C API启动接口返回AUDIOSTREAM_SUCCESS仅表示启动请求提交成功，不能作为最终授权结果。
 
 **系统弹框示意图：**
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/hHXTnRV3S6qWjIO_2A6nZA/zh-cn_image_0000002840745417.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=39AF219744AEAD37FD66DE7C10348A2D94DEEFBDD88895F05B4C0E4F4A661344 "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/BJf9jjyiSC20Kn4YKFNyyg/zh-cn_image_0000002815578554.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB09473B81475D09728AFBCED00B07322AD92ACBA5778E3C7E42A77991237E93 "单击放大")
 
 ### 开发步骤及注意事项(ArkTS)
 

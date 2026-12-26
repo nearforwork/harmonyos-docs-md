@@ -10,7 +10,7 @@
 
 人脸核身实人验证页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/4PAJjusURs2_3QARYPaSiA/zh-cn_image_0000002812586232.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=649790611445C6A4515150D9548DBF5095506233DE95444F669792723759CC25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/KUSRKza0RdysJr8OjrYGCw/zh-cn_image_0000002815579214.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=803135561800A3E00BAFAB902E7CFA64F0903A918A42D2349C727B0CC7D152FB)
 
 ## 约束与限制
 
@@ -31,7 +31,7 @@
 
 开发者通过接入人脸核身实人验证能力，可以简便快捷的实现用户信息验证及本人操作的验证。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/x7WKRtpjQ262t1aNlwlwQg/zh-cn_image_0000002812746236.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF0D0C349B6E091C95CB3270E8BCF19853ACC768D7E3C130003520F669A5E400)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dyh3atZDQUSeScnlkD4uSw/zh-cn_image_0000002843858957.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=100EDB248C52A02779606B7C99D4D298FF08983BE0632545F0BEDEAF0E37847F)
 
 1. 开发者客户端收集用户实名信息加密后请求开发者服务端发起人脸核身实人预验证。
 

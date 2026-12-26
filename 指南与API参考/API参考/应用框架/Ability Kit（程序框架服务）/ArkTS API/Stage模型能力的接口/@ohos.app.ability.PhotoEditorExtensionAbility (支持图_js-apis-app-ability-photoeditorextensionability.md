@@ -15,7 +15,7 @@ PhotoEditorExtensionAbility继承自[ExtensionAbility](https://developer.huawei.
 
 下图为通过PhotoEditorExtensionAbility实现的图片编辑扩展页面示意图，页面的布局与功能可以根据实际需要开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/YbV3c4zNQnmzVn3PVhN1ug/zh-cn_image_0000002840746429.png?HW-CC-KV=V1&HW-CC-Date=20261221T083214Z&HW-CC-Expire=31536000000&HW-CC-Sign=72DC566F5B673528922BA11D2B1ECF0AD16C313D0FAC3756DB4E69F57F6FF36D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/dsqm_cnxSPq7P9ho75oluQ/zh-cn_image_0000002843779327.png?HW-CC-KV=V1&HW-CC-Date=20261225T101748Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D4E5FEDE6A98C61EA6E851E72B441F3DA709819A70B8A88E408DCECC1A4298)
 
 ## 导入模块
 

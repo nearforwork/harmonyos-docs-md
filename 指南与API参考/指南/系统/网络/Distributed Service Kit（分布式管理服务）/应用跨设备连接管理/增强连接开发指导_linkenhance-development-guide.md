@@ -12,7 +12,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
 
 两个设备的交互实现如下，在使用[linkEnhance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-link-enhance)能力后，当两端同时发起连接时，会自动识别合并底层多余物理链路，减少实际物理链路的个数，减少蓝牙链路资源的消耗，增加可用连接数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gAmXHfXrQt-0cTCSwRAoFA/zh-cn_image_0000002840745273.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2981D6D8F4A5469995D8F578D78FBE259C4C0550297EAB21C1F5A3098BADE3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/VHUAdWNLTZyGoEolxiMN1A/zh-cn_image_0000002815578410.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=511D70D675C0F46110FEC5FF57AA91EAD65B71B8800E8EDCFA76C9BF5D828134)
 
 ### 约束与限制
 
@@ -45,23 +45,23 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
 
 |接口名|功能描述|
 |:---------------------------------------------|:---------------------------------------------------|
-|connect()|Client端发起连接远端设备。|
-|disconnect()|断开与远端设备的连接。|
+|connect()|Client端发起连接对端设备。|
+|disconnect()|断开与对端设备的连接。|
 |close()|销毁Connection对象，注销所有注册的事件，调用该接口后Connection对象将不能再使用。|
-|getPeerDeviceId()|获取远端设备的deviceId。|
-|sendData(data:ArrayBuffer)|向远端设备发送数据。|
+|getPeerDeviceId()|获取对端设备的deviceId。|
+|sendData(data:ArrayBuffer)|向对端设备发送数据。|
 |on(type: 'connectResult')|订阅连接结果通知变化的事件。|
 |on(type: 'disconnected')|订阅连接状态断开的事件。|
 |on(type: 'dataReceived')|订阅接收数据的通知事件。|
-|createConnection(deviceId: string,name:string)|创建一个connection对象。|
+|createConnection(deviceId: string,name:string)|创建一个Connection对象。|
 |start()|服务端开启服务。|
 |stop()|服务端停止服务。|
 |close()|销毁Server对象，注销已注册的服务并取消已订阅的所有事件，调用该接口后Server对象将不能再使用。|
 |on(type: 'connectionAccepted')|Server端订阅收到对端连接的事件。|
-|on(type: 'serverStopped')|Server端订阅服务状态停止的事件。|
-|createServer(name: string)|创建一个server对象。|
+|on(type: 'serverStopped')|Server端订阅服务异常停止的事件。|
+|createServer(name: string)|创建一个Server对象。|
 
-## 增强连接开发指导
+## 开发指导
 
 * 服务端开启蓝牙后，创建Server对象，并调用[start()接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-link-enhance#start)开启服务，让服务端处于可连接状态，通过注册的事件监听，监听事件的变化通知。
 * 客户端开启蓝牙后，创建Connection对象，并调用[connect()接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-link-enhance#connect)发起连接，通过注册的事件监听，监听事件的变化通知。
@@ -97,16 +97,16 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
    }
    ```
 
-3. 创建server对象，并开启服务，注册监听。
+3. 创建Server对象，并开启服务，注册监听。
 
    ```ts
    const TAG = 'TEST';
-   // server端注册服务
+   // Server端注册服务
    linkEnhanceStart(name: string) {
      console.info(TAG + 'start server name = ' + name);
      try {
-     // 使用服务名构造Server
-     let server: linkEnhance.Server = linkEnhance.createServer(name);
+       // 使用服务名构造Server
+       let server: linkEnhance.Server = linkEnhance.createServer(name);
 
        // 订阅服务接收事件和服务停止事件
        server.on('connectionAccepted', (connection: linkEnhance.Connection): void => {
@@ -124,7 +124,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
    }
    ```
 
-4. 当连接被连上时，需要保存connection对象。
+4. 当连接被连上时，需要保存Connection对象。
 
    ```ts
    serverAcceptOnCallback = (connection: linkEnhance.Connection): void => {
@@ -167,7 +167,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
    }
    ```
 
-6. 停止服务并销毁server对象。
+6. 停止服务并销毁Server对象。
 
    ```ts
    // Server端停止服务
@@ -222,7 +222,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
    }
    ```
 
-3. 创建connection对象，订阅连接结果通知变化的事件，连接服务端。
+3. 创建Connection对象，订阅连接结果通知变化的事件，连接服务端。
 
    ```ts
    const TAG = "TEST";
@@ -246,7 +246,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
          console.info(TAG + 'disconnected reason = ' + reason);
        });
        connection.on('dataReceived', (data: ArrayBuffer)=> {
-       console.info(TAG + 'dataReceived, dataLen=' + data.byteLength);
+         console.info(TAG + 'dataReceived, dataLen=' + data.byteLength);
        });
        // 发起连接
        connection.connect();

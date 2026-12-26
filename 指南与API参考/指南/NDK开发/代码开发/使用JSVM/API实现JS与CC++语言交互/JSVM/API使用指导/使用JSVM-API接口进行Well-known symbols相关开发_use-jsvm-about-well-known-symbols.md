@@ -2,7 +2,7 @@
 
 ## 简介
 
-从API版本18开始，支持通过[OH_JSVM_GetSymbolToStringTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
+从API版本18开始，支持通过[OH_JSVM_GetSymbolToStringTag()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_getsymboltostringtag)等接口直接获取对应的11个JavaScript内建符号（Well-known symbols）。
 
 ## 基本概念
 
@@ -28,7 +28,7 @@
 
 参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)中的JSVM-API接口开发流程，本文仅展示接口对应的C++代码。
 
-### 使用接口获取Well-known symbols（以OH_JSVM_GetSymbolToStringTag为例）
+### 使用接口获取Well-known symbols（以OH_JSVM_GetSymbolToStringTag()为例）
 
 cpp部分代码：
 

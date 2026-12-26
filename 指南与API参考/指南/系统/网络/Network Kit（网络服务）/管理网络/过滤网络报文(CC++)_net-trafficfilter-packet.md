@@ -46,6 +46,8 @@ libnet_trafficfilter.so
 
 **头文件**
 
+在C++源文件中引入以下头文件：
+
     #include "napi/native_api.h"
     #include <cstdint>
     #include <cstring>
@@ -56,8 +58,6 @@ libnet_trafficfilter.so
     #include <arpa/inet.h>
     #include "hilog/log.h"
     #include "network/netmanager_ext/net_trafficfilter.h"
-
-在C++源文件中引入以下头文件：
 
 ### 实现报文过滤
 

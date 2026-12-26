@@ -4,11 +4,11 @@
 
 |项目|尺寸规范|示例|
 |:----------|:----------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|卡面logo|128×128px，背景要求透明，底图要求128px直径白色圆形，logo居于中心位置。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/miBQfPpLTFeejFPlPhntWQ/zh-cn_image_0000002840746187.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB695F7E5FB5ECC52DFCF268A7F23F5E549CCE754EBF55D2CF3D9263FAA33FF)|
+|卡面logo|128×128px，背景要求透明，底图要求128px直径白色圆形，logo居于中心位置。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/unb4ROdAQ9uWOCcyi9A3JQ/zh-cn_image_0000002843779085.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8290E3499D780EE561334EE266DC3E51B44CEDC5861303488194D7AF0D0C9A58)|
 |卡面背景|1312×820px，方形直角，请勿切圆角，图片的边框不要有白边。|见卡面logo的示例|
 |卡面（logo+背景）|将卡面logo和卡面背景按照示例进行组合。1312×820px，方形直角，请勿切圆角，图片的边框不要有白边；logo居于背景左上角，与背景左边和上边间距均为96px。|见卡面logo的示例|
-|添加入口|尺寸要求256×256px，背景要求白色，方形直角，请勿切圆角，logo居于中心位置。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/-LWAvB6mTG2smH-Z6RHOsQ/zh-cn_image_0000002840626197.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FB0E2444E612177FFB0887C479BFBA6A51FA981EC1560545045869930F19379)|
-|车主App logo|特殊情况下（比如春节等节日、重大宣传目的等）车主App logo会附加宣传元素，请提供不附带宣传元素的原始的logo图片。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4CYsjSnuTuahtvKztt6C6g/zh-cn_image_0000002812586342.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=C463914A2FDB40DC4F74E05519F8EF003D8B71766D8136BBA7867E770C9F9F62)|
+|添加入口|尺寸要求256×256px，背景要求白色，方形直角，请勿切圆角，logo居于中心位置。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/p-_pNAhuSkaOT9RYN1bIWg/zh-cn_image_0000002815739294.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A054F991FF205D433FF1ABCAC60F794995081137DABEF7DCE251FB2663D20B87)|
+|车主App logo|特殊情况下（比如春节等节日、重大宣传目的等）车主App logo会附加宣传元素，请提供不附带宣传元素的原始的logo图片。|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/WoB6DLJITfa6H_q5hRJAhg/zh-cn_image_0000002815579324.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F0612027A7E94842D2030514CA0B86D9718CE3FD7D0E127F4DA765C9C28DAB0)|
 
 ## 准备配置和联调信息
 
@@ -22,31 +22,31 @@
 
 1. 登录[AGC](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，点击"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/QtbbRPOMQjOhJhcBZjW-dQ/zh-cn_image_0000002812746346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=7953967EB13D69E483ACEACCA395CF9EB02B99EF9695D0D4F019FF26F03694B5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/IcTY6JCGRiu0MVtcSqIZ3w/zh-cn_image_0000002843859067.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=856F623B15EE724EF6CCF2E7D2D4128B93593F06E5560F7EE467D545DAD7B30D)
 2. 选择车主App所在的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AOIX-N_8RUuMi7XjL6hssw/zh-cn_image_0000002840746189.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B8A2AF478CFC31FA82592221D39CC3445AF94CD01762AA107B14C5EE9708523)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/vHKnNctJQB2EkoDz7MOwwg/zh-cn_image_0000002843779087.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD6BE90D2BEBDD7984326446E571C84CBCB64555059E6D1C4F98F646CE5E953)
 3. 选择车主App对应的HarmonyOS应用，将会展示如下应用信息，其中Client ID和Client Secret会用于DK服务器向华为钱包服务器发起https请求时[获取AccessToken](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/wallet-rest-api-public#获取accesstoken)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/m-ACPIHYRKyz4FVLAbhQKA/zh-cn_image_0000002840626199.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD43E2E7CF314DECCDACD049474D0F0C4A31ED7E450D0328D542BC4EB931B73)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/LdxJTaeKTp-JGybrhpb-ew/zh-cn_image_0000002815739296.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=06088161C0D84FE8EFB9532CFD270EA5450948FCF39DFEA923D8B87B21EDA781)
 4. 选择"开放能力管理"，找到"华为钱包"，勾选并保存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Qt4aQewgQxK6zwBSxQi9nw/zh-cn_image_0000002812586344.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E152492591A10239F144B85BE25BA7585EFAC4D4A91DB28CDADAB9BCAB8AEE1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/69RClsQ6RiS4Rph1V6brIg/zh-cn_image_0000002815579326.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA427352311974F5AAC878661B609B2246D4DCAEF1AF479A99286380CAED611)
 5. 在车主App应用界面左侧的功能菜单中选择"钱包服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/oHT1j_8_S3GpqbWL-BRZLg/zh-cn_image_0000002812746348.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3E88AE0401E76BF08F582CC7DAD16A8D2970FA0B8AC7262745B95585B543158)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/tRK8TS3-T36HcR-BvavirA/zh-cn_image_0000002843859069.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCCC381494FE3C75F170CD98D87215EACD1AF0A7F2EE297202D1597501F2E28)
 6. 点击"申请服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/F0Qpxtt0R06Hn1cqiBrWoQ/zh-cn_image_0000002840746191.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C6CE442212F164FA3520DD8549FE79018EE529D4F7D626C64DE1E314D178DD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/FAdDiB5cR06yo7FVnyn19Q/zh-cn_image_0000002843779089.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=7232DD8FA70E9CD29DD126B50F7C8C5E0DEB7B4A85748D5BD9031A1098DAAC64)
 7. 选择"产品接入华为钱包服务"，然后点击"点击申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zRzcAsPHTyGan2Y5HQVyKw/zh-cn_image_0000002840626201.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDA45B34E3B8B2149E0DD8B8E45F65DFBDD4DFEF6BCC70E55E266B50F6CF8AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/f3iV_1hJQU6Npdtc_2LaAA/zh-cn_image_0000002815739298.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9111200C79F329EA197B26150A280AC3F9C88EB7AC3D5F33FF87F04353111F95)
 8. 选择接入版本，点击"老版本"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/vBKfQpSJSp6XI7bUfrPWxw/zh-cn_image_0000002812586346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BDFB60F97FB915D9059768B37E6965F0D87F63E37D9F6B1DA43CD0FA880CCE4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/WkTB2RWWTuyJQZz27rgnOw/zh-cn_image_0000002815579328.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=21B7AD3BD4429CC7CD81C940ADB86B0518BA7B8C6A45B6C443EF07641E119686)
 9. 配置Wallet Kit服务参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3YDj-gHfSFahU8NzHk23fw/zh-cn_image_0000002812746350.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE49E5F74FBF90F1185979F75A0D30B6E3639689C39EC47490CE7AAFA0F4F43D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/F7PiHBF5SLajZ4UR7ymFtQ/zh-cn_image_0000002843859071.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2301409A363A9748932F60A5260F523DEA3CE2A6EE2D9ED1D5D7FCE28CD8176)
 
    |**参数**|**说明**|
    |:-----|:-------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 10. 配置NFC参数后，点击"下一步"，最终完成创建。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/i8nM0QouQLiUDQ5Pa3jQwQ/zh-cn_image_0000002840746193.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE611717472755F8D739B9A4E8E7C50272B0FAEEF57A4CF9A2E61B2B0A91A038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LNLNepCoSRS00rOKSIVMMg/zh-cn_image_0000002843779091.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9354A1A4FD00ABA00CD1F6D3499706F8D37C5B00D2B30D4964004E9BFA343DC7)
 
 |**参数**|**说明**|
 |:----------|:-------|

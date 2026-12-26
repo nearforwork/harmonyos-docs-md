@@ -179,7 +179,7 @@ export struct CustomDialogComponentWithTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/1vCeBEO0RzKhm08p_Sv22Q/zh-cn_image_0000002812584762.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8886C5D9FF08345AFCFE25115A91285CDEE585A33FA38EB2D415185B6540C6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/fi_3kWgTTZ263cib4baqRg/zh-cn_image_0000002843777505.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=24CA8F5D29EE20324125E391E42AE015CE544178F37141D388543645CDF8445F)
 
 ## 设置弹出框避让软键盘的距离
 
@@ -236,7 +236,7 @@ export struct CustomDialogWithKeyboardAvoidDistance {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/a-6sOn1GSBGPRv3lbdlYVg/zh-cn_image_0000002812744764.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E150654088F37058383340523B341DACB684F52D3966A8B9D46AA8B10F0D82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/zGpOeRR0SWO18Uw_M-phbw/zh-cn_image_0000002815737716.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9FD7AB81BA19F524041688A90D7F6E507A1417AC1C631AB64B022C2B02444F5)
 
 ## 完整示例
 
@@ -388,5 +388,5 @@ export struct OpenDialogAndUpdate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/5PHiaLW-SH6csK63mwIuIg/zh-cn_image_0000002840744609.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB927D60DD4B1091730DF1F285F71B532B8E45EA0CF770B2B85E357C080EB6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/wlM8Kbp5Rs6nXr_arjw1nA/zh-cn_image_0000002815577746.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=49894DF432ACD151F0E0735EE684ABAA754BEFD23FB4A25A2B194BE11EB2E757)
 

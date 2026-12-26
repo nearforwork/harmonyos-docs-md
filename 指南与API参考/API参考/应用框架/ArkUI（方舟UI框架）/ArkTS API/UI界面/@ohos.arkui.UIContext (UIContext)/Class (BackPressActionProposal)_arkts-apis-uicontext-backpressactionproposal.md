@@ -89,5 +89,5 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/2ME9KNYBQPC3EEyL_i_MYg/zh-cn_image_0000002812586610.png?HW-CC-KV=V1&HW-CC-Date=20261221T083207Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1A97D44436B7C8D0690CB858CA672DE06B932730C3928F692B5755D3E100C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/o_dTNaMJT3WDji_ghszBIQ/zh-cn_image_0000002815579592.png?HW-CC-KV=V1&HW-CC-Date=20261225T101755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0944E1D9D206E7022CBD83936298AE9288B88FAE6F60D2E14A791F5624904DD9)
 

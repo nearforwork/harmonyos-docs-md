@@ -120,7 +120,9 @@
    ```TypeScript
    connection.getAddressesByName(this.hostName).then((data: connection.NetAddress[]) => {
      hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-   })
+   }).catch((error: BusinessError) => {
+     hilog.error(0x0000, 'testTag', `getAddressesByName error: ${JSON.stringify(error)}`);
+   });
    ```
 
 4. 使用当前默认网络，指定IP类型解析主机名以获取指定IP地址。
@@ -131,6 +133,8 @@
    };
    connection.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
      hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
+   }).catch((error: BusinessError) => {
+     hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
    });
    ```
 
@@ -159,7 +163,9 @@
      // 当指定网络可用时，使用该网络连接解析主机名，并仅获取IPv4类型的地址
      handle.getAddressesByNameWithOptions(this.hostName, options).then((data: connection.NetAddress[]) => {
        hilog.info(0x0000, 'testTag', `Succeeded to get data: ${JSON.stringify(data)}`);
-     })
+     }).catch((error: BusinessError) => {
+       hilog.error(0x0000, 'testTag', `getAddressesByNameWithOptions error: ${JSON.stringify(error)}`);
+     });
    }));
    // 订阅事件，如果当前指定网络不可用，通过on_netUnavailable通知用户。
    conn.on('netUnavailable', ((data: void) => {

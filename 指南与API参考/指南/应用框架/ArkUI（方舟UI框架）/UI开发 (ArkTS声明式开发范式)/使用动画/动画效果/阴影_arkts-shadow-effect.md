@@ -48,5 +48,5 @@ struct ShadowOptionDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/FguLoNhORF65S_wSkGYoJA/zh-cn_image_0000002812744886.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD0DDA2BA97C68149015EA05860DD90CDEB946CFA00F01F57D5AD70E3ECE457)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/zSjfmQ_3TI27ObSD22WTtg/zh-cn_image_0000002815737838.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3884199396D7DB82F315F5B23BC6A4A5334C6B30734BF55D57E0058E9C013694)
 

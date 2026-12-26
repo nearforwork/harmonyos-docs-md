@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9HG1L_bSR_6Unwby4gsFTQ/zh-cn_image_0000002840745235.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C2763C61F011547B69C99DF505C34A06D1A099F6D9C09D4EED0D9F249860C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/bs4ChLb4QmekbCuNdzw5kQ/zh-cn_image_0000002815578372.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=E891B9904EAC2C4970278CA50B167C8264311A60A3F32A5A5E78064F703EF08F)
 
 ## 接口说明
 
@@ -27,7 +27,7 @@
 
 如图表示使用人脸进行交易认证对应的UI界面示例，当用户确认交易信息内容后，则会拉起系统人脸认证界面完成对应生物特征认证交易。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/S2ay5kIURD6dTX1KOajQxg/zh-cn_image_0000002840625245.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CB2938594C266EB7067AF00C4F0BFB9B30C78BC99ED25BC9D41EE30D8F3CA44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/l3Ml8LBkRUCxbM7q3SU1uw/zh-cn_image_0000002843858115.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C353D67252C284279FCDA054F8B817797DF5D12357FCDAD2158686F519D4AC)
 
 ## 开发步骤
 

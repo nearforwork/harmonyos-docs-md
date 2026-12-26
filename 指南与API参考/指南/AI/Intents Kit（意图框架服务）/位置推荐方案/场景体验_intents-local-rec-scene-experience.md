@@ -4,7 +4,7 @@
 
 华为意图框架位置感知推荐能力主要支持室内位置推荐、室外近场位置推荐、跨域位置推荐等高确定性场景，结合华为智慧决策能力，在小艺建议入口推荐更贴心、更及时、更满足用户诉求的场景卡片。场景示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Dt2ArVLcTF-6l3NY5RlwEg/zh-cn_image_0000002812746468.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C3C59A5839E8C27BFDFDB873054D056B31E014BA6071015D8A4A4943DFA50A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/uCC2cYxvR9OsNGvto-31mQ/zh-cn_image_0000002843859187.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5C52921C0DEAE2A41894CECAC8B1DE258CE695CCD11720B3813108174220E8)
 
 |推荐类型|能力概述|适用场景|
 |:-------|:---------------------------------------------------------------------|:---------------------------------------------------|
@@ -20,5 +20,5 @@
 
 **卡片模板参考：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0I2XivEXTRqWL8Bb6jhBNw/zh-cn_image_0000002840746309.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=A269CAB48BE351CFA3615E9C0FDD7510819B7A25C6C9F836A3186CF00FF45EC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RGJ7ON_ZSN6saIOIJKDjTQ/zh-cn_image_0000002843779207.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=B94032F3724261B8C8B12E8ADC4CFB6A9C2867468AE4B7B5444EC84246BF120A)
 

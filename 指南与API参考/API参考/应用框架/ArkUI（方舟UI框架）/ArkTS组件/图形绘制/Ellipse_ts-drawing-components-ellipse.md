@@ -116,7 +116,7 @@ struct EllipseExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/u15kkM_wQMOYHIhOs6TZXw/zh-cn_image_0000002812747240.png?HW-CC-KV=V1&HW-CC-Date=20261221T083143Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70EE736F281235B970F92C2F8139DCEA86910A1BFCB7DF8CDEC5D3745DC433F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/bhvjGUitSWOMaXFuPddcdg/zh-cn_image_0000002843859947.png?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45539FEFD2C3C1E51632BD8C09C757544BAE527B833BDF6E0B1435BF680E804)
 
 ### 示例2（宽和高使用不同参数类型绘制椭圆）
 
@@ -142,7 +142,7 @@ struct EllipseTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/a_uYCGnnTBmvAJLgNibDEg/zh-cn_image_0000002812587274.png?HW-CC-KV=V1&HW-CC-Date=20261221T083143Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC99EAACE82393D50486CEAE5A1007C4196C522CF0068C7D5B9587AF1AB6762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/b9WtvU5eQtaYQVVvTjtwJg/zh-cn_image_0000002815580242.png?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=2021EF02BC137B46CFF6DD5492F25F873538D37C2E0C770221B64455A4353763)
 
 ### 示例3（使用attributeModifier动态设置Ellipse组件的属性）
 
@@ -182,5 +182,5 @@ struct EllipseModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/3YA2RGrXQ4-LYf3Rmn8Rnw/zh-cn_image_0000002812747278.png?HW-CC-KV=V1&HW-CC-Date=20261221T083143Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD98030FBE57485F4E5A463973A9CC3F2C9718880C2F6DCB5BE70CFC702195B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/k1ty90xWS2S1IVrXzWCOEw/zh-cn_image_0000002843859985.png?HW-CC-KV=V1&HW-CC-Date=20261225T101751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC95760CF92C956B7ED07058438A9C108B4AEBB359CA6AF6C016B728C56FB4A)
 

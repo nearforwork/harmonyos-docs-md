@@ -14,7 +14,7 @@
 
 ### 场景描述
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/0tZdTmFSRZSMvGMaLXzudA/zh-cn_image_0000002812745684.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=D91AB558F6E445BD43D7D02F5B1FC0C2FB347D6151AD029DAAE1F936BF0847F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/TRarzwDjSdWLSO5_B3TjIw/zh-cn_image_0000002815738634.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C38306E64FDC79389B900F6D3E17F090446DA3DCA82FEAA95AF6537005F156A)
 
 使用AVPlayer开发播放功能时，需根据应用场景配置URL。AVPlayer主要用于播放网络流媒体资源，包括在线流媒体链接及本地M3U8流媒体文件。在线流媒体支持以下协议：
 
@@ -112,7 +112,7 @@ AVPlayer通过URL形式配置播放源，有以下两种方式：
 
 网络视频缓冲条是影音娱乐类应用中的典型场景之一，如用户播放在线视频时，缓冲条显示当前缓冲的可播放进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/fH9lbmImQVC2ZJs_wpVMPg/zh-cn_image_0000002840745527.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=60271D807193B22C19F83D6EA2DA4157C4375B290388E6BE175D6668E697E025)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/o8MRi61jRUC6nsFv24D48g/zh-cn_image_0000002815578664.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D6BE98DF6FD6AD00CACC6E74289CE05633DD00F3C9D72D036EB9F068F7BAFF)
 
 ### 实现原理
 
@@ -239,13 +239,13 @@ AVPlayer通过URL形式配置播放源，有以下两种方式：
 
 网络视频边缓冲边播放是影音娱乐类应用中的典型场景之一，如用户播放在线视频时，不用等待视频资源完全加载（缓冲）后再进行播放，可以缓冲到一定资源后，就可直接起播。AVPlayer自带边缓冲边播放的特性，本章节介绍AVPlayer缓冲区相关参数配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/oe_d2o1nTHWTeuvUV32DXA/zh-cn_image_0000002840625539.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B5C0DB2D210249BFD7825F2F49C50F07C7F44B65C1BF65E3DCC0ED4A45020F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/tAojjHqaRpyZyLDnAPOy1Q/zh-cn_image_0000002843858407.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B73CC94E45E208E8BA8EB41DE5E874D59E3F018E43498A115C800D7F68F14EB)
 
 ### AVPlayer缓冲区工作过程
 
 对于缓冲区而言，下载线程是生产端，读取线程则是消费端。生产端将数据写入到缓冲区中，消费端则从缓冲区读取数据，下面将介绍缓冲区中的几个水位线概念。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/QLjtPs6LTsuuIvRfbK_B1A/zh-cn_image_0000002812585682.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9B41D6422E6B60ACD99ACFE6816F2626C4F6D88AFE50AAB4B41DD1397206C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/lcx4y2msTH-qMhyttXhQyA/zh-cn_image_0000002843778427.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FECE180292B6A85D050F9D829F00CF295B03E3E6C874AE4A2CD849F03B4934C8)
 
 以上四个水位线取值情况如下，其中起播水位线和下载暂停水位线（缓冲区大小）可通过配置AVPlayer的播放策略来控制，其他两个暂未提供配置接口。
 

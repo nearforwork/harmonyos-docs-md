@@ -47,10 +47,10 @@
 
 5. 使能相机控制器后，可以在状态栏看到新增的视频效果图标。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/2-qzOS4qQnGtOww_ECiXJg/zh-cn_image_0000002812745644.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FCE96D75E83CA6E9A48526E1799D914478BD88F0D7C5782D6C14F11C846286A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/lfKb98MuTh2k3LYbPrftFQ/zh-cn_image_0000002815738594.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D5E988188A3815262DC3F3CEE9A752C2EB151BE53CDDE532F7B5BF7F010A6B)
 6. 点击视频效果图标，在弹出的二级页面中，用户可调节控制器支持的效果，如图所示为美颜和背景虚化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/RiOc4kYnQESPCaXKWkknhQ/zh-cn_image_0000002840745487.png?HW-CC-KV=V1&HW-CC-Date=20261221T083052Z&HW-CC-Expire=31536000000&HW-CC-Sign=6566650372516A0932A40F1E6C28514BA51FF925B54650EA2448B0FB460D8985)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/dSuDCECLQtubeyuWch52bg/zh-cn_image_0000002815578624.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CB6D56B63527497DEDF8A00099E9BFE26B334456B02CF977A3C4A469332BF8)
 
 ## 状态监听
 

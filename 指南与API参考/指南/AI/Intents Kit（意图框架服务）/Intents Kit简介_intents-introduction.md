@@ -6,7 +6,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 系统入口、意图框架、鸿蒙生态的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/FLRBXGWlS3CyYIXX9tVeZw/zh-cn_image_0000002812746458.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65AC25800F6146FFDC16FD7339EF3E127FE832FF1CC0BCA6BE5B3F0E3833E17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6njctCk4SxWESc6oPyymIQ/zh-cn_image_0000002843859177.png?HW-CC-KV=V1&HW-CC-Date=20261225T101659Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED32A64789D405E320D4BD5A0A036A69BF876DE2F0DA8D06A95AD68F84A903AD)
 
 ## Intents Kit优势
 
@@ -30,7 +30,7 @@ Intents Kit（意图框架服务）是HarmonyOS级的意图标准体系 ，意�
 
 HarmonyOS、应用/元服务的交互中，意图运行方式分为意图调用和意图共享：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/h1NtNOd0SPypNBoRovAGFw/zh-cn_image_0000002840746299.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DFBA8B04C1F978C635F1D45D685381F169D9371E68B655DB72674ABC38EB0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/V4IoZwKOTZuJrHWC-imjng/zh-cn_image_0000002843779197.png?HW-CC-KV=V1&HW-CC-Date=20261225T101659Z&HW-CC-Expire=31536000000&HW-CC-Sign=1145DCDABA8EC9404A5F37CEC061BB7978C4569FDE8B57ECEA03244DFF0B2666)
 
 |"**意图"运行方式**|**发起者**|**定义**|
 |:-----------|:--------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

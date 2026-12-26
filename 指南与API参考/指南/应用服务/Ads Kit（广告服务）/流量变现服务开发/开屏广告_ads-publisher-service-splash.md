@@ -6,7 +6,7 @@
 
 开屏广告分为全屏开屏广告、半屏开屏广告，其中全屏开屏广告展示形式为广告铺满整个页面；半屏开屏广告展示形式会根据媒体页面自定义布局渲染广告、icon和版权信息，一般情况下建议将icon和版权信息展示在广告下方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/mXOqlM_BStWVr76aIpQT9g/zh-cn_image_0000002840625741.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAEBA5DB7E694AF98FC895F6E765EBE0E88152AE795762C0E08AF220844C7FEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/F1UXM5wNR_y8GVuYRPCXMA/zh-cn_image_0000002843858609.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=74801FCE1866CBD45796B0ED4B278ABB2A45708C666044F5C84D1B4CA30E34C0)
 
 ## 约束与限制
 

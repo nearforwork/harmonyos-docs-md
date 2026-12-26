@@ -732,7 +732,7 @@ startGuardStrategy(strategyName: string): Promise<void>
 |201|Permission verification failed. The application does not have the permission required to call the API.|
 |401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3.Parameter verification failed.|
 |801|Capability not supported. function startGuardStrategy can not work correctly due to limited device capabilities.|
-|1019000001|Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database.|
+|1019000001|Internal error.|
 |1019000002|The user has not authorized the application to access this interface.|
 |1019000006|Nonexistent strategy.|
 |1019000007|The strategy is already being executed.|
@@ -786,7 +786,7 @@ startGuardStrategy(strategyName: string, startDate: Date): Promise<void>
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
 |201|Permission verification failed. The application does not have the permission required to call the API.|
-|1019000001|Internal error.|
+|1019000001|Internal error. Possible causes: 1. Failed to start the process. 2. Failed to access the database.|
 |1019000002|The user has not authorized the application to access this interface.|
 |1019000006|Nonexistent strategy.|
 |1019000007|The strategy is already being executed.|

@@ -6,5 +6,5 @@
 
 2. HarmonyOS APK应用使用UnionID关联用户数据时，在HarmonyOS NEXT/5.0.x上接入华为账号一键登录获取手机号后，应用需要同时将UnionID和手机号与用户信息进行关联，最终实现应用使用华为账号一键登录和手机号登录数据互通。详细流程可以参考：[用户场景设计](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone-unionid-login#用户场景设计)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Q4Fl5GomSyaRfk3W7OQHyA/zh-cn_image_0000002840745725.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=775DEBC5F6E1D7101503C02A84EC2CD6E29B35BC0C40F602B21E69178FB2B886)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/j_SaHLYZRqymWxuF94EVZQ/zh-cn_image_0000002815578862.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=72F4CD6A28FC0979A0AAC1535DD6CF6529810258CD67104DFCBCA430D0B7B9E4)
 

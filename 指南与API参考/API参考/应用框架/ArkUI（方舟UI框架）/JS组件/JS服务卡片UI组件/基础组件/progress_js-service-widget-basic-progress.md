@@ -125,5 +125,5 @@ type=arc
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fE21tITaROex2cP9qrla1A/zh-cn_image_0000002812747738.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC311769BA0D4E007DC35C018A5C0717967CD87CA6C50B65F10B5B69E6709394)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/H9gVsdssRuiwlCrZHbbwPQ/zh-cn_image_0000002843860445.png?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C422F6C3C398BFDC62D4D33DEDDA299EAF0A7CB5B86A0755A289E313B9B53D)
 

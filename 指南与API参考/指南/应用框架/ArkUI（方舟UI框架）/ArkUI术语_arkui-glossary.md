@@ -24,7 +24,7 @@
 
 以组件左上角为坐标原点的坐标系，其中向右为x正轴，向下为y正轴。如果为三维坐标系，则由屏幕向外为z正轴。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3iqvXZK-Tci-5mo8EPQtww/zh-cn_image_0000002812585134.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A2C8DC4D55A3CCAB5A2C1DDD4A43E8962AB288D10BED9FDD2110E07BDEAA71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/xNxkkzUzRmKvEZIarXAcow/zh-cn_image_0000002843777877.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=026342F1E529E75AFF54021EEE8F36EE2CA8ECFB6239EAD8893FEFFB65C22921)
 
 ### Concurrent Recognition；并发识别
 

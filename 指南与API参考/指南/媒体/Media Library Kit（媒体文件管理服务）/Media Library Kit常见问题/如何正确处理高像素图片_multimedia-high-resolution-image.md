@@ -92,6 +92,7 @@ async function pickerExample(): Promise<void> {
 import { dataSharePredicates } from '@kit.ArkData';
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
 import { fileIo as fs } from '@kit.CoreFileKit';
+import { BusinessError } from '@kit.BasicServicesKit';
 
 async function enableHighResolution(
   phAccessHelper: photoAccessHelper.PhotoAccessHelper
@@ -105,6 +106,7 @@ async function enableHighResolution(
 async function getHighResolutionAsset(
   phAccessHelper: photoAccessHelper.PhotoAccessHelper
 ): Promise<void> {
+  const fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> = null;
   try {
     await enableHighResolution(phAccessHelper);
 
@@ -113,8 +115,7 @@ async function getHighResolutionAsset(
       fetchColumns: [photoAccessHelper.PhotoKeys.URI],
       predicates
     };
-    const fetchResult: photoAccessHelper.FetchResult<photoAccessHelper.PhotoAsset> =
-      await phAccessHelper.getAssets(fetchOptions);
+    fetchResult = await phAccessHelper.getAssets(fetchOptions);
     const asset: photoAccessHelper.PhotoAsset = await fetchResult.getFirstObject();
     const srcFile = fs.openSync(asset.uri, fs.OpenMode.READ_ONLY);
 
@@ -123,6 +124,13 @@ async function getHighResolutionAsset(
   } catch (error) {
     const err = error as BusinessError;
     console.error(`Failed to get high resolution asset: code: ${err.code}, message: ${err.message}`);
+  } finally {
+    if (srcFile) {
+      fs.closeSync(srcFile);
+    }
+    if (fetchResult) {
+      fetchResult.close();
+    }
   }
 }
 ```
@@ -147,17 +155,19 @@ async function getHighResolutionAsset(
 
 ```typescript
 import { image } from '@kit.ImageKit';
-import { BusinessError } from '@kit.BasicServicesKit';
 
 function getImageMimeType(filePath: string): string {
+  const source: image.ImageSource = null;
   try {
-    const source: image.ImageSource = image.createImageSource(filePath);
+    source = image.createImageSource(filePath);
     const info: image.ImageInfo = source.getImageInfoSync();
     const mime: string = info.mimeType;
     source.release();
     return mime;
   } catch (error) {
     return "";
+  } finally {
+    source?.release();
   }
 }
 ```
@@ -350,10 +360,10 @@ target_link_libraries(entry PUBLIC libimage_source.so)
 如果业务不需要透明通道，可根据后续处理链路选择更合适的格式：
 
 |解码像素格式|适用场景|内存估算（受硬件对齐影响，实际内存占用可能更高）|
-|:--------------------------------------------------|:-----------------------------------------|:-----------------------|
+|:--------------------------------------------------|:---------------------------------------|:-----------------------|
 |image.PixelMapFormat.RGBA_8888|通用显示、编辑，或需要透明通道与高色彩精度的场景。|约4字节/像素。|
 |image.PixelMapFormat.RGB_565|无透明通道需求且色彩精度要求较低的预览、缩略图、列表图片等场景。|约2字节/像素。|
-|image.PixelMapFormat.NV21、image.PixelMapFormat.NV12|无透明通道需求，且后续需接入相机、视频、算法或硬件编解码等 YUV 处理链路的场景。|约2字节/像素。|
+|image.PixelMapFormat.NV21、image.PixelMapFormat.NV12|无透明通道需求，且后续需接入相机、视频、算法或硬件编解码等YUV处理链路的场景。|约1.5字节/像素。|
 
 **处理方式**
 

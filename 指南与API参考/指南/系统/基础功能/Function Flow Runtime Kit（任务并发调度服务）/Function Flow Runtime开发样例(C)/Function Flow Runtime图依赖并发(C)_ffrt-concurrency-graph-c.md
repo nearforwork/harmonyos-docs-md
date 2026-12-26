@@ -57,7 +57,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6i9XICDSQiOfuO93hz-6IQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7408E0BDDDF52C100C87772B2C39772C9452D4601475965986909D93352FCA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/CypvO4BCS-WUW9hfWL-NXQ/zh-cn_image_0000002843858203.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=764F74FC4600751B2871F91BC796D5AEB60790BC3A0568C6397A1C790D6D97E3)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -71,7 +71,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/kvobD9yzTACVguLuClBCbA/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=727EE45FB4AC92C372AF2E22080BA0A6BD0D0E49E205CE4035EF2CFEE18C2E31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/1jkIX65pQimVL1jlrwysGw/zh-cn_image_0000002843778223.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4A19CF93192FA46041B6FC6DE0610EED493F52DB5FAF41E76A6F1CB80621BB)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -157,7 +157,7 @@ task5(OUT A);
 
 > 说明
 >
-> ffrt_submit_h_f和ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+> ffrt_submit_h_f()和ffrt_submit_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 ## 示例：斐波那契数列
 
@@ -236,11 +236,11 @@ Fibonacci(5) is 5
 示例中将fibonacci(x-1)和fibonacci(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
 > 说明
 >
-> ffrt_submit_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+> ffrt_submit_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/2gApc_zoQWue7Fa_FVJK0w/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB48300DE8C0FA73D41E17CC8E8B269A769A6F44ED78148D7BD3136A3CA2803)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/czranJABRqS0Ikml_fDH8g/zh-cn_image_0000002815738432.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=85521118C801BCD8A0D70565545707B86D84F16511B3BDD359595981E17309D0)
 
 ## 接口说明
 
@@ -259,7 +259,7 @@ Fibonacci(5) is 5
 
 ## 约束限制
 
-* 使用ffrt_submit_base接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过8个。
-* 使用ffrt_submit_h_base接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过7个。
+* 使用ffrt_submit_base()接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过8个。
+* 使用ffrt_submit_h_base()接口进行任务提交时，每个任务的输入依赖和输出依赖的数量之和不能超过7个。
 * 当参数同时作为输入依赖和输出依赖时，统计依赖数量时只统计一次，如输入依赖是{&x}，输出依赖也是{&x}，实际依赖的数量是1。
 

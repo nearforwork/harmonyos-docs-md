@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/_IVgHfgaRYexilteZVii6w/zh-cn_image_0000002812746024.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=606F97BE3B859DC04A827DEA86419EC4B8C4B9DE34C96C9503BF0B023C117315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/2nAQ6nuyS2CV7e3_XZCPDQ/zh-cn_image_0000002815738972.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F703299A3BF92719C40C04D720ED8C98AC1A478E0B8D08F062A0F2CFCCCB5216)
 
 1. 玩家在小游戏内购买商品。
 

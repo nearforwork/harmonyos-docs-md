@@ -10,7 +10,7 @@
 
 启动耗时事件统计时间起点为用户点击屏幕，默认结束点为启动动效完成，使用者可调用[reportDrawCompleted](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#reportdrawncompleted10)接口根据实际情况传入定制结束时间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/8uPAIy4vQXqKZQt0f8LyoQ/zh-cn_image_0000002812585534.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1965CEF38FD100DC6F983B3218228FB4528F4B52DA3E6780060333E1629894B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/RBnHTJIASzWu6aCaDgTk4Q/zh-cn_image_0000002843778279.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CB04A9F78FF9C5C5DF508EF42AA34ACFF998646AC0948FE5FB9077A649F2CD)
 
 icon_input_time：用户点击屏幕时间点。
 
@@ -45,7 +45,7 @@ extend_time：开发者定制的启动耗时，该时间为手指离开屏幕到
 
    最大单帧耗时超过50ms则为滑动丢帧，具体规则为max_render_frametime或max_app_frametime超过50ms时会触发该事件上报。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/AQBlCpbJT6m1Ln0el8O5Yw/zh-cn_image_0000002812745538.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=146893F1FF99E3BF75951264194F705FBCC1F1510ED1F3F17659343BD5CCD170)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/L3qbEY0aQLGYxahKVJGNOw/zh-cn_image_0000002815738488.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=F22DBDBC5008B2B572FB7F7BFAB17C8B6E2C7511921E5AD9B9B8CEB241800D6A)
 
 ### 约束与限制
 
@@ -78,7 +78,7 @@ extend_time：开发者定制的启动耗时，该时间为手指离开屏幕到
 
 抓栈结果部分示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/5s5dbmCBSt6y_HS-MmhpNA/zh-cn_image_0000002840745381.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9B4274738B482719D6138A394AE80B84CB7856CAFC55BC0D7E3CE4A2134488E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/yzDE_Tk1TTSXoZdip3NN3g/zh-cn_image_0000002815578518.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2AF09EC1C3B1772F66F4F2FCA396BC9C248DB1E235FDEA0B943AD43C71F19E)
 
 此采样栈包含在滑动出现超过50ms卡顿时应用主线程调用信息，由于一般滑动卡顿过程较短，因此在出现问题时采集了一次调用栈。可根据同一场景卡顿上报的采样栈数据进行聚类，以判断该场景下滑动卡顿的具体根因。采样栈具体解析方法详见[主线程超时调用栈日志规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/apptask-timeout-guidelines#日志规格)。
 

@@ -175,7 +175,7 @@
 * origin目录：混淆前的modules.abc文件。
 * 配置信息文件：config.json，该文件记录了混淆的配置项和白名单列表。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/rOCY6riNR3if_YZ4KfGIZA/zh-cn_image_0000002840744037.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=5025C2F1667CE78E7C11B989216789E73FABD12B72DABC30BE24CD8F52295F7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/lmsAYa6EQKmpvsjff3MMag/zh-cn_image_0000002843776935.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=A625AE32822D45DFD61D2E2030195A38E619A180C35A9C1E1189994A928B559A)
 
 ## 报错栈还原
 
@@ -183,5 +183,5 @@
 
 反混淆工具需要使用应用编译过程中生成的sourceMaps.json文件以及混淆名称映射文件nameCache.json文件，因此请本地备份它们；为方便问题定位，建议备份release目录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/tzUV1C_VSQGMnUWe980aSg/zh-cn_image_0000002840624043.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC792F5BF1D8EC6C2BCD9136596E59B8C5789C8A96D40FF9796C6D4485E4763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/BZYXlsLLQEem5cfvwDHvDA/zh-cn_image_0000002815737146.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CD72AF09FEE2EFB03F8F15A623B945388B16F98E330DC4C9D23E1F12084B00)
 

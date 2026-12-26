@@ -27,7 +27,7 @@ BigInt是JavaScript中用于表示任意精度整数的数据类型，能够处�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)。本文仅展示接口对应的C++及ArkTS相关代码。
 
-### OH_JSVM_GetValueBigintWords
+### OH_JSVM_GetValueBigintWords()
 
 获取给定JavaScript BigInt对象的底层数据，即BigInt数据的字词表示。
 
@@ -92,7 +92,7 @@ OH_JSVM_GetValueBigintWords wordCount:1.
 OH_JSVM_GetValueBigintWords signBit: 0.
 ```
 
-### OH_JSVM_CreateBigintWords
+### OH_JSVM_CreateBigintWords()
 
 根据给定的uint64_t数组创建一个JavaScript BigInt对象。
 
@@ -138,7 +138,7 @@ cpp部分代码：
 JSVM OH_JSVM_CreateBigintWords success
 ```
 
-### OH_JSVM_CreateBigintUint64
+### OH_JSVM_CreateBigintUint64()
 
 根据给定的uint64类型对象创建JavaScript BigInt对象。
 
@@ -182,7 +182,7 @@ cpp部分代码：
 JSVM OH_JSVM_CreateBigintUint64 success
 ```
 
-### OH_JSVM_GetValueBigintUint64
+### OH_JSVM_GetValueBigintUint64()
 
 获取给定JavaScript BigInt的uint64_t基础类型值。
 
@@ -232,7 +232,7 @@ cpp部分代码：
 JSVM GetValueBigintUint64 success
 ```
 
-### OH_JSVM_CreateBigintInt64
+### OH_JSVM_CreateBigintInt64()
 
 根据给定的int64_t类型对象创建JavaScript BigInt对象。
 
@@ -275,7 +275,7 @@ cpp部分代码：
 JSVM OH_JSVM_CreateBigintInt64 success
 ```
 
-### OH_JSVM_GetValueBigintInt64
+### OH_JSVM_GetValueBigintInt64()
 
 用于从传入的参数中提取64位整数的BigInt数据，以供后续处理。
 

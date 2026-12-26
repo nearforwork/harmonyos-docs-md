@@ -258,7 +258,7 @@
              }
          }
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/LZrR2AAlTFqec-dqX46Lww/zh-cn_image_0000002812744986.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3BB9192259AA928DC2984CA2CF6FB047F8FE272EC259C16055251B98AEBBEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/XdpHYYdbT96Bh1Ibh4XxpQ/zh-cn_image_0000002815737938.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5946914690E19B061E50B861D466A4F38C1E2A1E0F799D1500A52B48127F8FE)
 
 ## 弹窗的生命周期
 

@@ -108,6 +108,9 @@ type BackupRestoreProgressCallback = (progressInfo: BackupRestoreProgressInfo) =
 backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Promise<void>
 
 备份用户数据。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -120,8 +123,8 @@ backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Pr
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------------|:--------------------------------------------------------------|:-|:------------------------|
-|dest|string|是|目标目录的应用沙箱路径。|
+|:---------------|:--------------------------------------------------------------|:-|:-----------------------------------|
+|dest|string|是|目标目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。|
 |progressCallback|[BackupRestoreProgressCallback](#backuprestoreprogresscallback)|是|备份进度的回调。注意：回调接口中不能处理耗时业务。|
 
 **返回值：**
@@ -148,8 +151,11 @@ backupUserData(dest: string, progressCallback: BackupRestoreProgressCallback):Pr
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 // "/userData"为示例目标目录，根据实际情况进行替换
 let destPath = context.filesDir + "/userData";
 let progressCallback: enterpriseDeployRestore.BackupRestoreProgressCallback =
@@ -171,6 +177,9 @@ enterpriseDeployRestore.backupUserData(destPath, progressCallback).then(() => {
 restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, options?: RestoreUserDataOptions):Promise<void>
 
 还原用户数据。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -183,10 +192,10 @@ restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, op
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------------|:--------------------------------------------------------------|:-|:------------------------|
-|src|string|是|源目录的应用沙箱路径。|
+|:---------------|:--------------------------------------------------------------|:-|:-----------------------------------------------------------------------------------------------------------|
+|src|string|是|源目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。|
 |progressCallback|[BackupRestoreProgressCallback](#backuprestoreprogresscallback)|是|还原进度的回调。注意：回调接口中不能处理耗时业务。|
-|options|[RestoreUserDataOptions](#restoreuserdataoptions)|否|还原用户数据的可选配置项。|
+|options|[RestoreUserDataOptions](#restoreuserdataoptions)|否|还原用户数据的可选配置项。不填该参数则默认所有用户数据都将被还原；如果填充该参数则指定目录下的用户数据将不被还原。可配置目录参考[DirectoryIdentifier](#directoryidentifier)。|
 
 **返回值：**
 
@@ -212,7 +221,11 @@ restoreUserData(src: string, progressCallback: BackupRestoreProgressCallback, op
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // "/userData"为示例源目录，根据实际情况进行替换
 let srcPath = context.filesDir + "/userData";
@@ -243,6 +256,9 @@ enterpriseDeployRestore.restoreUserData(srcPath, progressCallback, options).then
 getUserBackupDataSize():Promise<number>
 
 获取待备份用户的数据量大小。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -289,6 +305,9 @@ enterpriseDeployRestore.getUserBackupDataSize().then((totalSize: number) => {
 getAllowedBackupAndRestoreBundleList():Promise<BundleInfo[]>
 
 获取可备份或还原的应用信息列表。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -334,6 +353,9 @@ enterpriseDeployRestore.getAllowedBackupAndRestoreBundleList().then((result: Arr
 backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestoreProgressCallback):Promise<void>
 
 备份应用沙箱数据。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -346,9 +368,9 @@ backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestor
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------------|:--------------------------------------------------------------|:-|:------------------------|
-|bundleList|string[]|是|待备份的应用包列表。|
-|dest|string|是|目标目录的应用沙箱路径。|
+|:---------------|:--------------------------------------------------------------|:-|:-----------------------------------|
+|bundleList|string[]|是|待备份的应用包列表。待备份应用包数量最少为1个，最大为100个。|
+|dest|string|是|目标目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。|
 |progressCallback|[BackupRestoreProgressCallback](#backuprestoreprogresscallback)|是|备份进度的回调。注意：回调接口中不能处理耗时业务。|
 
 **返回值：**
@@ -375,6 +397,7 @@ backupBundles(bundleList: string[], dest: string, progressCallback: BackupRestor
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 let bundleInfoList: enterpriseDeployRestore.BundleInfo[] =
@@ -383,6 +406,9 @@ let bundleNameList: string[] = [];
 bundleInfoList.forEach((bundleInfo: enterpriseDeployRestore.BundleInfo) => {
   bundleNameList.push(bundleInfo.bundleName);
 })
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // "/appData"为示例目标目录，根据实际情况进行替换
 let destPath = context.filesDir + "/appData";
@@ -405,6 +431,9 @@ enterpriseDeployRestore.backupBundles(bundleNameList, destPath, progressCallback
 restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestoreProgressCallback):Promise<void>
 
 还原应用沙箱数据。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -417,9 +446,9 @@ restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestor
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------------|:--------------------------------------------------------------|:-|:------------------------|
-|bundleList|string[]|是|待还原的应用包列表。|
-|src|string|是|源目录的应用沙箱路径。|
+|:---------------|:--------------------------------------------------------------|:-|:----------------------------------|
+|bundleList|string[]|是|待还原的应用包列表。待还原应用包数量最少为1个，最大为100个。|
+|src|string|是|源目录的应用沙箱路径。目录字符串长度范围：[1,256]，单位：字节。|
 |progressCallback|[BackupRestoreProgressCallback](#backuprestoreprogresscallback)|是|还原进度的回调。注意：回调接口中不能处理耗时业务。|
 
 **返回值：**
@@ -446,6 +475,7 @@ restoreBundles(bundleList: string[], src: string, progressCallback: BackupRestor
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
+import { common } from '@kit.AbilityKit';
 import { enterpriseDeployRestore } from '@kit.EnterpriseFoundationKit';
 
 let bundleInfoList: enterpriseDeployRestore.BundleInfo[] =
@@ -454,6 +484,9 @@ let bundleNameList: string[] = [];
 bundleInfoList.forEach((bundleInfo: enterpriseDeployRestore.BundleInfo) => {
   bundleNameList.push(bundleInfo.bundleName);
 })
+
+// 请在组件内获取context，确保this.getUIContext().getHostContext()返回结果为UIAbilityContext
+let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
 
 // "/appData"为示例源目录，根据实际情况进行替换
 let srcPath = context.filesDir + "/appData";
@@ -476,6 +509,9 @@ enterpriseDeployRestore.restoreBundles(bundleNameList, srcPath, progressCallback
 getBundlesBackupDataSize(bundleList: string[]):Promise<number>
 
 获取待备份的应用沙箱数据量大小。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -488,8 +524,8 @@ getBundlesBackupDataSize(bundleList: string[]):Promise<number>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------|:-------|:-|:---------|
-|bundleList|string[]|是|待备份的应用包列表。|
+|:---------|:-------|:-|:-------------------------------|
+|bundleList|string[]|是|待备份的应用包列表。待备份应用包数量最少为1个，最大为100个。|
 
 **返回值：**
 
@@ -535,6 +571,9 @@ enterpriseDeployRestore.getBundlesBackupDataSize(bundleNameList).then((totalSize
 cancelBackupRestore():Promise<void>
 
 取消备份或还原操作。使用Promise异步回调。
+> 说明
+>
+> 调用该接口前，需要确保企业批量部署还原服务已开启。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

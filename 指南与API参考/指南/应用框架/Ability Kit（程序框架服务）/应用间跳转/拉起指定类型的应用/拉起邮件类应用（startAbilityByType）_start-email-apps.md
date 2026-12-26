@@ -88,7 +88,7 @@ startAbilityByType接口中type字段为mail，对应的wantParam参数：
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/PinMyYouSdiEPVNqjcj6hQ/zh-cn_image_0000002840623977.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB3E413807CC5967156A5A36BE29A94634C0E2E6C7DDD569AE05E2F38C90B65)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5yJDPhOqT7Ovop_7bN88Uw/zh-cn_image_0000002815737080.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A22F0A7FF399E44DB417A20DB455289D6E4F1D76FD1E13C2772086B63EB026A)
 
 ## 目标方开发步骤
 

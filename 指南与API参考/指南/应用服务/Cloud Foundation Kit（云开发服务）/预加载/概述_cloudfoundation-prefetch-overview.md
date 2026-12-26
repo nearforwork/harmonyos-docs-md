@@ -26,7 +26,7 @@
 
 3. 应用使用获取的缓存数据，进行页面渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/TtU7ubOwRtKxH0Mm-a073g/zh-cn_image_0000002840745831.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=21511C1280963922BEA36A84565435B8102CDB0453D4CF7352155A234499B237)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/huMBoHs-SSCtnATglp1HxQ/zh-cn_image_0000002815578966.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20AA528089424DA0B772D0C0379A9CEE942E3345A1D119DB58C82AD6E1F2AAF)
 
 ## 典型应用场景
 
@@ -34,13 +34,13 @@
 
 在应用启动前或初始化阶段，为避免出现首页内容加载慢、白屏等情况，开发者可以使用预加载将一些必要的资源，例如图片、音频、视频或数据文件，提前加载到本地进行缓存。用户首次访问应用时，可直接从缓存中获取数据，这样就减少了从服务器重新下载资源的时间，提升了应用首开速度，从而提高用户留存率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/-gz7iwNERly9Dl4OGTlFAA/zh-cn_image_0000002840625841.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4997ACA6F916495388F44569D203076FEC08315D0F395ED0E8D86509B93407)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/DfXKNmK0TsC2U3hlwiMLbQ/zh-cn_image_0000002843858709.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D2332CB6FED29481ADDA91E95022E6FAB5C3CC9765A0E26CF6A0491406BDD44)
 
 ### 实现节日主题即发即现
 
 很多应用会在节日更换特定主题内容进行活动营销，用户打开应用时需要从服务器上获取相关资源来呈现内容，可能会造成页面加载速度较慢而导致用户体验不佳。开发者可以使用预加载，在节日活动开始前通过周期性的数据拉取提前将主题资源获取到本地，活动开始用户访问时直接从本地获取即可，减少了网络请求的时间和带宽消耗，从而能够更快地展示节日主题，实现即发即现的效果，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/jLMFUsAiSWKIgYGhZrqvYw/zh-cn_image_0000002812585986.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D57E2AA73F78C31356149EBC22450E187EC5475D3410B86920235BAA887C14F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vtRIig1pSpWFjNsfbTRhKQ/zh-cn_image_0000002843778729.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB4BFF4CA2D1A6F3EB306C7966CE0262F832B8BD8D31ED56B6D204B40687926F)
 
 ## 约束与限制
 

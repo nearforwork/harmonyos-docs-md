@@ -6,7 +6,7 @@
 
 界面效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Ac6uu40QQrGoZNdTkG0qbQ/zh-cn_image_0000002840745541.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8EF9B7CD2DBDAA1118D571534297712245521A5A74D6F15E4E80DA7C6D5AFE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/r9H3Bo69QAy9cpBfLpFk2g/zh-cn_image_0000002815578678.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=83997858AD92776D2AB5EDB921B034958D38764303B9B72AFEE524B02C137FDD)
 
 ## 开发步骤
 

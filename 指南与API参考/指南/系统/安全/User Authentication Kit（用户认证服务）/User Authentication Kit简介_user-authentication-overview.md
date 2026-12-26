@@ -12,7 +12,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 ### 单设备场景（口令认证、指纹认证、人脸认证）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/1dYg8hCuQvOMQxvL8ZfbuQ/zh-cn_image_0000002812745416.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E457A1DF90912DAC86D546DEE8D5B29FBF0CC2F6057185C67AA162B006DA782)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/RHEQ2RN_ROWxKI0xmXVENQ/zh-cn_image_0000002815738368.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=025FB63F4BBAA5B26F96A86E1078CAEEF70AA2FBA1B0946F077CFAF31869754A)
 
 ### 伴随设备场景
 
@@ -28,11 +28,11 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 伴随设备无感认证，伴随设备需具有持续跟踪用户能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/4ZqxiCDaQ2qpDShH_Ql0aw/zh-cn_image_0000002840745261.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A1AADD2CFB4A6C55A0CC85C944591CCC0303067466635FB230C6FBD63FB5C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/v7AeefDITpeOsWYfhrNp5g/zh-cn_image_0000002815578398.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=1094F76C3D87E1B4F67700AD90EE45AEA418BFA514058D71D56B843423228FD6)
 
 伴随设备代理认证，伴随设备需具备独立认证用户身份的能力。如在多屏协同场景中，PC/2in1设备作为伴随设备，用户可通过PC/2in1设备完成本地人脸或指纹认证，当前该能力仅开放给系统应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/3JwrMXuRQnCp2u3a2jEbzQ/zh-cn_image_0000002840625271.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F0B8DD5CBEA8FD217139C2DFD99BAC979F6AD4A2D470B54FCD6411C2D41616B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/aW6SrX9iQeu5T_aHc9rr8g/zh-cn_image_0000002843858141.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=4516041D3BFD2A5DF624985A30EDF9F1C4E76CCB49328D7D7D148528410C0FF5)
 
 ## 约束与限制
 
@@ -54,7 +54,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 * **归一化认证接口提供多种身份认证能力**
 
-  提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trust Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
+  提供系统级身份认证能力：锁屏口令认证、人脸认证、指纹认证、伴随设备认证，核心认证逻辑下沉TEE（Trusted Execution Environment，可信执行环境）中。其中伴随设备认证的方式，从API版本26.0.0开始支持。
 
   屏蔽不同认证因子的差异，调用锁屏口令、人脸、指纹、伴随设备认证的接口归一。
 
@@ -87,7 +87,7 @@ User Authentication Kit（用户认证服务）提供了基于用户在设备本
 
 统一用户认证框架架构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/giZ0vIRNR3etzOH7LLCb2A/zh-cn_image_0000002812585416.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F98C6A529A21BBB5C7FBFB8FDDE1D65DEE22CA06DAD66F54CA9310D1CDCF1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3nh6uZPASw-m8URkVtLYXA/zh-cn_image_0000002843778161.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C674BCCFAF0255EC2085EE9BD04A0B1FC1C81115D885F72D092095DE680EC2)
 
 用户认证框架主要包括四个部分：
 
@@ -199,7 +199,7 @@ FAR越低，FRR越高，认证的安全性越高，但合法用户被错误拒�
 
 伴随设备是一种协同认证能力，提供基于用户所持有的伴随设备对用户进行身份认证的功能。
 
-伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调完成可信设备的注册、删除和认证。
+伴随设备认证是系统支持的一种用户认证执行器，按照统一用户认证定义的资源注册接口，将伴随设备认证相关资源信息注册到统一用户认证框架，并根据框架调度完成可信设备的注册、删除和认证。
 
 主设备添加伴随设备过程中，主设备和伴随设备会交换各自的认证相关信息，该凭据主要用于保护认证阶段主设备与伴随设备之间交互信息的安全性。因此，主设备侧和伴随设备侧都需要在可信执行环境内保存和使用该凭据信息。
 

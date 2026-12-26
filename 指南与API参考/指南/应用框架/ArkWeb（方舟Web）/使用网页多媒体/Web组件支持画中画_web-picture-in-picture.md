@@ -95,7 +95,7 @@ videoElement.addEventListener('leavepictureinpicture', function (event) {
 
   播放控制包含暂停，播放，前进/后退（默认显示前进/后退UI控件，若原视频不支持前进后退，单击无响应）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/uJU24LJ8TjOk4HXgKbjYQA/zh-cn_image_0000002840745011.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=249D1437792BA71E466A938F390B9364269147CC2D7EF6B582D0094DAEE89B6D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/RF9Bun_GQuOM8TBHNsilSQ/zh-cn_image_0000002815578148.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F975AB6BC580E366AD853E8131A4D36F9A539F7E9A51F20D8BA3AD8700477C)
 
 ## 完整示例
 

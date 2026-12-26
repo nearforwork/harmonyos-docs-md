@@ -24,7 +24,7 @@ JavaScript Date对象在JavaScript中用于表示和操作日期和时间。它�
 
 JSVM-API接口开发流程参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)，本文仅展示接口对应C++相关代码。
 
-### OH_JSVM_CreateDate
+### OH_JSVM_CreateDate()
 
 创建一个表示给定毫秒数的Date对象。
 
@@ -80,7 +80,7 @@ cpp部分代码：
 JSVM CreateDate success:Mon Jul 7 10:42:34 2025
 ```
 
-### OH_JSVM_GetDateValue
+### OH_JSVM_GetDateValue()
 
 获取给定JavaScript Date的时间值的Double基础类型值。
 
@@ -126,7 +126,7 @@ cpp部分代码：
 JSVM GetDateValue success:Mon Jul 7 10:47:08 2025
 ```
 
-### OH_JSVM_IsDate
+### OH_JSVM_IsDate()
 
 判断一个JavaScript对象是否为Date类型对象。
 

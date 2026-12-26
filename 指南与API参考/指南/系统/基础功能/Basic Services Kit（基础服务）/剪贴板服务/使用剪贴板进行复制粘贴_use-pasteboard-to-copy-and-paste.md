@@ -16,7 +16,7 @@
 
 * 剪贴板数据定义对应PasteData，复制应用通过向剪贴板服务写入PasteData实现数据复制，粘贴应用通过读取剪贴板服务的PasteData实现数据粘贴，PasteData整体结构示意如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/dAIae3qjTFew60ErU3HNgA/zh-cn_image_0000002812745470.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFD9D15FA4D5A84C76A539293BBD1E57DEF115DCFCF233917265E6D16FCB055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/eNCDyQx9RGi8H67HL_SGIg/zh-cn_image_0000002815738420.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA776495509579C86DD75893EAE9B6DA6426B8A18AC02565D002F1AD8C3C88D)
 
 * Record对应复制数据的不同内容片段；
 
@@ -62,7 +62,7 @@ ArkTS数据类型对应剪贴板类型，详见[ohos.pasteboard](https://develop
 
 ### 接口说明
 
-使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs#fileiocopy11)接口获取文件。
+使用剪贴板getData接口获取到uri类型数据之后，请使用文件管理的[fileIo.copy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs#fileiocopy11)接口获取文件。
 
 |名称|说明|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------|

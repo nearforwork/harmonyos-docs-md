@@ -437,7 +437,7 @@ export default class ColdStartAbility extends UIAbility {
 
 图1 目标UIAbility热启动
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/YFIVy5VbScmgn3KFMkfb5g/zh-cn_image_0000002812744106.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=04ACB8E67157461AA9AB4426E6B0FE3E9327D0066E5902546345583AC24806FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/cU5579-HR62T0Xo1bw47qg/zh-cn_image_0000002843856829.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8BFF0B19F6B34D75A5E076E072C2D878E324F50FCBEF44691FB230B3728D00)
 
 开发步骤如下所示。
 

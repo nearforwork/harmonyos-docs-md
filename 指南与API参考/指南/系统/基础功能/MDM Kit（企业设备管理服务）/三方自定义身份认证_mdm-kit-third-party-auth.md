@@ -87,7 +87,7 @@ MDM（Mobile Device Management，移动设备管理）应用支持为账号添�
 4. MDM应用调用closeSession关闭会话，凭据添加完成。
 5. （可选）调用setUnlockPolicy配置设备解锁策略。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rqIOfydVS2iRc_fnwGlkyA/zh-cn_image_0000002812745488.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6FE73E9A709A888CDA0F41A61C4DA4682E2A2907199162EC1E24B601F3B81C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/egal_F_kQ_yi1470XU6Kqg/zh-cn_image_0000002815738438.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6AD69D7A1E696AF10EB03D9F2278A83666D18BDA135D9121C5671FDE36A94AE)
 > 说明
 >
 > * authType仅支持PIN，authTrustLevel仅支持ATL4。
@@ -189,7 +189,7 @@ export async function bindUsbKey(uiContext: UIContext): Promise<string> {
 5. MDM应用调用closeSession关闭会话，凭据删除完成。
 6. （可选）调用setUnlockPolicy将设备解锁策略重置为系统内置认证方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/A6syrBojRza8TWYVeVbodQ/zh-cn_image_0000002840745331.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60396541559DF7ADAEB359084B62A998EBF81AA30911B57EC7FFC891D49E28D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/9XFZxShaSnGyXgvtlpppUA/zh-cn_image_0000002815578468.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C64D8B91073CC2765FCE658EC087381C4CE966CAD487ED769F83731652B3560)
 > 说明
 >
 > * authType仅支持PIN，authTrustLevel仅支持ATL4。

@@ -24,5 +24,5 @@
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/JfpKrrbYSGWmo34jSbGfCQ/zh-cn_image_0000002840746043.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=285E7BB83E85B5C7098102CC692609D0D66C5C294B2262AFBDB6DA1E82D314F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/6Y8zphy6StmuqQoa8E2U_w/zh-cn_image_0000002843778941.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DBC3BC4E4D1C63443119BABFA0B9F73D174AFCA2D084859C4533B99A62BEB3)
 

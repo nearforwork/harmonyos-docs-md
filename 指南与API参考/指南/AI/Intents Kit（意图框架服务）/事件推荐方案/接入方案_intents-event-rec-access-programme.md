@@ -4,7 +4,7 @@
 
 当开发者有事件想要通知到用户时，可通过应用/元服务的云侧服务器向智慧分发平台推送事件内容（意图共享）。系统通过智慧决策判断事件发生的条件，在满足条件时，向用户推荐事件提醒卡片，当用户点击卡片后，可跳转到应用/元服务的详情页查看事件详情（意图调用）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/IKEa8O-YSr6NsVcHhOFnzw/zh-cn_image_0000002840626317.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D5428B36A27FBA8532C4A853F83A26DC49194AAB2273543AA9DA91252299D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/UYJGja7dRyivo-EQquB8vg/zh-cn_image_0000002815739414.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1D17332FCA89A704F1D90E141816A77CB6A5912FC4203283CB7E29DD2A700CD)
 
 ## 流程图
 
@@ -16,7 +16,7 @@
 
 4. 在满足制定规则场景下展示对应用户事件，增加服务曝光率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/kuLjEmPmQnCSBvjqVI936Q/zh-cn_image_0000002812586462.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EBC87F8817403098A83F7001BA664F9875C95ADCC8AC06E3B392E0492AA2B65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IVhQTZ7SSIGt8m-z5vuURQ/zh-cn_image_0000002815579444.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF6595CAF55F3FBF5BA542AC739DCE9CEC5A4D59D05E82CF57288F162FD9DAB)
 
 ## 意图注册
 

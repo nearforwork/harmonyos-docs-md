@@ -29,7 +29,7 @@
 
 **图1** 应用跨设备连接运行机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n9E5efMPSjCmZUoAWoLuZA/zh-cn_image_0000002812745428.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=969A1E37B4C09A7E0473B33C6191F2FACDB9EF33AA36248F4EA17BC5019037EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ti-1xbxrTk-ujmMRPP0dfw/zh-cn_image_0000002815738380.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A71853EC64F926C59B592C844F7917AD069F88E7C69A7E34DDDE6533CF260EB)
 
 ### 约束与限制
 
@@ -119,7 +119,6 @@ import {abilityConnectionManager, distributedDeviceManager } from '@kit.Distribu
 let dmClass: distributedDeviceManager.DeviceManager;
 
 function initDmClass(): void {
-  // 其中createDeviceManager接口为系统API
   try {
     dmClass = distributedDeviceManager.createDeviceManager('com.example.remotephotodemo');
   } catch (err) {
@@ -174,7 +173,7 @@ createSession(): void {
   let context = this.getUIContext().getHostContext();
   try {
     this.sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', context, peerInfo, connectOption);
-    hilog.info(0x0000, 'testTag', 'createSession sessionId is', this.sessionId);
+    hilog.info(0x0000, 'testTag', 'createSession sessionId is %{public}s', `${this.sessionId}`);
     abilityConnectionManager.connect(this.sessionId).then((connectResult) => {
       if (!connectResult.isConnected) {
         hilog.error(0x0000, 'testTag', 'connect failed');
@@ -184,7 +183,7 @@ createSession(): void {
       hilog.error(0x0000, 'testTag', 'connect failed');
     })
   } catch (error) {
-    hilog.error(0x0000, 'testTag', error);
+    hilog.error(0x0000, 'testTag', 'createSession failed: %{public}s', JSON.stringify(error));
   }
 }
 ```
@@ -226,7 +225,7 @@ createSessionFromWant(collabParam: Record<string, Object>): number {
   try {
     sessionId = abilityConnectionManager.createAbilityConnectionSession('collabTest', this.context, peerInfo, options);
   } catch (error) {
-    console.error(error);
+    console.error(TAG + 'createSession failed: ' + JSON.stringify(error));
   }
   return sessionId;
 }

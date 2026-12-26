@@ -38,8 +38,8 @@ requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
 **返回值：**
 
 |类型|说明|
-|:------------------------------------|:--------|
-|[DelaySuspendInfo](#delaysuspendinfo)|返回短时任务信息。|
+|:------------------------------------|:------------------------------------|
+|[DelaySuspendInfo](#delaysuspendinfo)|返回短时任务信息。包含当前短时任务的任务ID和应用实际申请的短时任务时间。|
 
 **错误码：**
 
@@ -2193,7 +2193,7 @@ export default class EntryAbility extends UIAbility {
 
 checkSpecialScenarioAuth(context: Context): Promise<UserAuthResult>
 
-查询用户是否授权能在后台长时间运行。使用Promise异步回调。
+查询用户是否授权能在后台长时间运行。使用Promise异步回调。仅适用于特殊场景类型[MODE_SPECIAL_SCENARIO_PROCESSING](#backgroundtaskmode21)的长时任务。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -2410,7 +2410,7 @@ export default class EntryAbility extends UIAbility {
 |title|string|否|否|通知标题。|
 |fileName|string|否|否|通知内容。|
 |progressValue|number|否|是|通知进度。取值范围：[0,100]。 **说明：** 如果该字段存在，则通知有进度环，通知类型为实况窗通知。如果该字段不存在或值为100，则通知无进度环，通知类型为普通通知。|
-|isMute|boolean|否|是|通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+震动），默认为false。 **说明：** 该字段仅在progressValue字段值为100时生效。|
+|isMute|boolean|否|是|通知进度达到100时是否静音，true表示静音，false表示非静音（响铃+振动），默认为false。 **说明：** 该字段仅在progressValue字段值为100时生效。|
 
 ## DataTransferProgress
 

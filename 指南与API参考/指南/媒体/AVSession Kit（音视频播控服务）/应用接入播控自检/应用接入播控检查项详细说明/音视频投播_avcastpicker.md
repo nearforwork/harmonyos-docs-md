@@ -2,7 +2,7 @@
 
 针对音视频类应用，播控中心提供系统级设备切换、投播能力选择入口，提供音视频发声设备统一投播组件。应用通过接入统一投播组件，可以实现在应用内及系统播控中心，将应用音视频资源通过Cast+协议/DLNA协议投播到远端设备。应用需先按自检要求接入[基础播控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/basic-playback-control)，才可正常接入音视频投播组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/6rAdKgvRTfyBrb-sWYT1yg/zh-cn_image_0000002840625481.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=519ED8E974737C19E24C14B4F45903A300DC2053A2EBDB9ABF72FE8D03D849D1) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YyEEWG3xRMWfVeTpzpCPmw/zh-cn_image_0000002812585624.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=3836CA3AC03E39344AFFB1D1130D5558850E3C346EFBE416E6F4906011892CFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/dLArENSzR-KJ0tOVbAkaWQ/zh-cn_image_0000002843858349.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF235A39EE23020AB2300823CA1EFE323C396E13B784BC6A0C8E0BD5364541E6) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qinJK1OrQWmQH8ND1dxYQg/zh-cn_image_0000002843778369.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7856A58E6ED0E75BF264348F47556B8A9C3474AA9D782BFB086B0889A7B06883)
 
 ## 基础投播能力
 

@@ -10,7 +10,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 
 **图1** 目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/rWBtOToASb-xXFafOXVsig/zh-cn_image_0000002812747636.png?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6890514242212BA9946C13E444A11938D992A97424E23DCCC3F329D34DED762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/LZbTnUiuTJO3KnF3tHhjeA/zh-cn_image_0000002843860343.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8008E6CF372F6F1EF26BFD5257014A4DD72823FF02F53C09597EA2B119E325F)
 
 目录结构中文件分类如下：
 

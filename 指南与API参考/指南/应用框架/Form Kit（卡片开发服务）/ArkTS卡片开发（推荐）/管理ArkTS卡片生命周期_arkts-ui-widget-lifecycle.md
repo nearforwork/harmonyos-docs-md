@@ -2,7 +2,7 @@
 
 创建ArkTS卡片，需实现[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability)生命周期接口。
 
-1. 在EntryFormAbility.ets中，导入相关模块。
+1. 在EntryFormAbility.ts中，导入相关模块。
 
    ```TypeScript
    // entry/src/main/ets/entryformability/EntryFormAbility.ts
@@ -12,7 +12,7 @@
    import { hilog } from '@kit.PerformanceAnalysisKit';
    ```
 
-2. 在EntryFormAbility.ets中，实现[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability)生命周期接口，其中在onAddForm的入参[want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)中可以通过[FormParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-forminfo#formparam)取出卡片的相关信息。
+2. 在EntryFormAbility.ts中，实现[FormExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formextensionability)生命周期接口，其中在onAddForm的入参[want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)中可以通过[FormParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-forminfo#formparam)取出卡片的相关信息。
 
    ```TypeScript
    // entry/src/main/ets/entryformability/EntryFormAbility.ts

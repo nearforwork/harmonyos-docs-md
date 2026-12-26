@@ -1986,7 +1986,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/KnbsgaJSSQCdWMWdIZYRpw/zh-cn_image_0000002840626517.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C2DD47BEE36A8308B2355855C3B7AD3D5B0E9EFAF035B195FF33E243D985121)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/nFCYr0r-TNqsNvq8HiY_oQ/zh-cn_image_0000002815739612.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC08B234528B6C764022792E3F5AF350B442AEAC972E6D79A66C96CBABB4B7C)
 
 ### commonAttribute^12+^
 
@@ -2545,7 +2545,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1pE1dPuYRAiksJStCpXBHA/zh-cn_image_0000002812586662.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F9D268CB24607687B28EAD9AC167969E4CBD77775D8AB5DDA14E25BE23EA94C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/X_EbZDaiRySZrZDKJUjLhA/zh-cn_image_0000002815579642.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0CC34B40D3EC78ADBE8E528F58D939EA38D719E5B7325E0C3B94F2C52FAAC9)
 
 ### setCrossLanguageOptions^15+^
 
@@ -9756,7 +9756,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/nTvMgz_8QmW2Dm56M754qA/zh-cn_image_0000002812746666.png?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=560DFA0146B8C148F0CE6B2CD5CEE501581E6E821AA54D91B8233209C0FF45DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/Tzh-po7xQeyo6PN-Z-G0ig/zh-cn_image_0000002843859385.png?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AAB58D01920D3F02BCC39FB0931DC1BBEE1DBD6DB0753C8920C31F4937FFAA7)
 
 ## 节点操作示例
 
@@ -11636,7 +11636,7 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/CDAUoH6VRriCbxrBwbCMyg/zh-cn_image_0000002840746509.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D5F80BE1BA355D2CD9239532F69C25DE3B8E4268DE90D16DD8694325EEEDA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wC8IOF3ZSHyFQPAf_LOLyA/zh-cn_image_0000002843779405.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC6DEEC5B68FA0D0F566339892AAFE972982F8D91D758C7D7680DC44F0A9AB2)
 
 ## 动画创建与取消示例
 
@@ -11741,7 +11741,7 @@ struct CreateAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/t9ARQv0FQO-igC8tq6E1OA/zh-cn_image_0000002840626519.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A14087E367F37FE41043CB65AB3C6A37F78BAC28B9C22A542840DD40D69B55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/IPkHK0ZxRAOc29XqqnJ_FQ/zh-cn_image_0000002815739614.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BEC80E7628CF81A31E962849D59A7F2C09B6E829165FADDC972EF7CDC1D26B3)
 
 ## 滚动事件示例
 
@@ -11951,7 +11951,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/MLSlZ6enSlKPHKrryYDx-Q/zh-cn_image_0000002812586664.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A038EC4D4DB2B1A9415BB7FB9A626C79ADDAEDFB965EDFA586C692A2722363B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/NVysqeFSSDWCiIjyixiFXA/zh-cn_image_0000002815579644.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F21CFDAD61B596EE045AC7FE516C752389449CD75CC9E8EE14FC17C32B68D72)
 
 ## 检验NodeAdapter是否有效示例
 
@@ -12072,7 +12072,7 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2QJBsEWaQ6KyEtXPxEaaEA/zh-cn_image_0000002812746668.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083202Z&HW-CC-Expire=31536000000&HW-CC-Sign=12DEE787509EC371B48C5C3E50FCA1E27BAC3708DB175AD4437387C05FD97834)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/2ItAkfVkRjCfbRu8E7PCOg/zh-cn_image_0000002843859387.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=83524A74EF78575F9EA1B53CF0424C2D9EA27A4BC9504F72E1FFAC696ECFEE39)
 
 ## 获取根节点示例
 

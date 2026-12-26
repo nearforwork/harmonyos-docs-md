@@ -48,7 +48,7 @@ libdl：dlopen等动态链接器接口，当前在HarmonyOS中是一个链接，
 
 1. 动态加载器支持命名空间隔离能力，应用通过dlopen加载的动态库受系统命名空间限制（比如，无法打开系统侧动态库）。
 2. 支持dlclose真实卸载动态库能力，musl的开源版本不支持。
-3. 支持symbol-versioning功能。
+3. 支持符号版本控制（symbol-versioning）功能。
 4. dlopen支持直接加载zip包中未压缩的文件。
 5. 支持C API兼容性版本保护。
 

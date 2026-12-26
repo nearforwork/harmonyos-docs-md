@@ -4,7 +4,7 @@
 
 上文介绍了Matmul矩阵乘的数据切分方案和数据流。AscendC提供一组Matmul高阶API，封装了这些常用的切分和数据搬运、计算的算法逻辑，方便开发者快速实现Matmul矩阵乘法的运算操作。开发者在host侧通过调用API自动获取Tiling参数，该参数传递到kernel侧后，在初始化操作时传入，通过几个简单的API即可完成矩阵乘操作。以下代码仅包含Matmul的关键步骤，不能直接运行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/RWhUUYVgRN6fsAmsO10D1A/zh-cn_image_0000002812746430.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C864236AA082D0F98E1A01657FD0926182CCF717CF120A9FFF00347F0A06BCA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/WHB8CvIFTMSnRI_1hYNLaw/zh-cn_image_0000002843859149.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=762E11972153962BD7A9F5B33486DEFC881537FE33724A746F99D55D5B84FB20)
 
 **host侧自动获取Tiling参数的关键步骤介绍如下。**
 
@@ -121,7 +121,7 @@ matmul::Matmul<aType, bType, cType, biasType> mm;
 
 ND_ALIGN用于配置输出矩阵时按照一定的补齐规则进行输出。ND-->ND_ALIGN变换过程下图所示，矩阵数据类型为uint32_t，假设输出矩阵输出到UB，原矩阵N方向没有32字节对齐，设置ND_ALIGN则在其后补0，将其对齐到32字节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/odlUd2NnRDCGFzkcL-xQ0A/zh-cn_image_0000002840746271.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A12EDC3169F48B1A38758A2CFF0AD6EA8E3350D4EAEE4527B9C4B8D3F254DE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/H2udkT1oRZSJNryEeHR1SQ/zh-cn_image_0000002843779169.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=58AD064686871EDCCA9B7505D1EE39EAC63B1C7D7DE20A89FF7B73698CBCCE44)
 
 ## 设置Shape信息
 
@@ -137,9 +137,9 @@ Host Tiling时可以设置Shape信息，用于Tiling计算；kernel侧运行时�
 
 通过[数据分块(Tiling)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-basic-knowledge#数据分块tiling)的介绍我们已经了解了orgShape(M、N、K)，singleCoreShape(singleCoreM、singleCoreN、singleCoreK)，baseShape(baseM、baseN、baseK)的概念，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/YtsR7GPETVm9mh70uS8EQg/zh-cn_image_0000002840626281.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CB89EACFFC8DFE0CD9F39C3E3426469FFBC96EA2AB599F7ED7EAFA204750D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/bzHAYl2gTraCOsZJtf5nBQ/zh-cn_image_0000002815739378.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=23948C2C723CD2FD84448B4D38F71B317800FAA8B706D0F8830B939D268DF820)
 
 除此之外，单核的Matmul Tiling时，实际参与Matmul计算的shape可以是原始shape中的一部分，singleM, singleN, singleK用于表达实际参与Matmul计算的shape，如下图所示。在单核的情况下，singleM, singleN, singleK会透传给singleCoreM, singleCoreN, singleCoreK。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/pvAuvd3HSdS3T7KrOuEOWA/zh-cn_image_0000002812586426.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D7A28684C88AB7E7B344CA664A15B0D4813879F58C23589F16F51E4CC07C09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tNKOhf5ERmifoncKoLulkQ/zh-cn_image_0000002815579408.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1E7FE5AFB837D4D049EC0DCB6A52F4390A4F61DD347CDD267600EED94245C4D)
 

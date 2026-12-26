@@ -2,7 +2,7 @@
 
 添加交互可以通过在组件上关联事件实现。本节将介绍如何用div、text、image组件关联click事件，构建一个如下图所示的点赞按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/EymV345YS_2M_JBW9_WE-w/zh-cn_image_0000002840744847.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EBE62FD194C9D5165715E7657ADE0B6E29844A9ED4BC3F879DC9B9DCEFBBAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rrm4JcZNSCKWqZJrsbzApQ/zh-cn_image_0000002815577984.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C1880903256A329B952B5CA066D2ACC798EDC5E2BF681DB3BFA50B97689FF8B)
 
 点赞按钮通过一个div组件关联click事件实现。div组件包含一个image组件和一个text组件：
 

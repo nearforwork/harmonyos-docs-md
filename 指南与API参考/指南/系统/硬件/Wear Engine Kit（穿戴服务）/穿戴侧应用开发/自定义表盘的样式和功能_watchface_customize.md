@@ -16,13 +16,13 @@
 
 下图展示的是元气样式下的萌宠模块表盘。其中，卡片中展示的 "Hello World" 即为该2x2卡片当前所配置的展示信息，开发者可参照此示例理解卡片信息与表盘样式的呈现效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/qWO7aERKRn-JwFmM3Ltzcw/zh-cn_image_0000002812745520.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=D914D6D841C5834825E164767EBFAA02398D913BC5963CDD3D33DA40D0A489A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/eTX0R1pPRUeZEN_5smUETg/zh-cn_image_0000002815738470.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B433F3EE44B43B30817C578851423EA984AABCD4A89450A25C8FF1D19B133FC)
 
 ## 实现原理
 
 应用调用相关接口后，通过跨进程访问穿戴设备的大桌面服务。大桌面服务根据传入的表盘配置完成表盘创建、卡片绑定和预览图渲染，最终将表盘添加到穿戴设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/RYj5LG0pTu29z78sLB2kDg/zh-cn_image_0000002840745363.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=013B431FD0BB4B008E0D9898DFD5F6B1502A8840371096AB5DED8BCB78A094B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/xVNOEl5ZQTew_DIebpio9A/zh-cn_image_0000002815578500.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=629B607835556AD6E81B09EAFC4F218DEE123F7B255FFC3CFF18CAE7F9805D83)
 
 1. 检查当前设备是否支持表盘能力。
 2. 构造表盘配置，按需绑定应用的2x2卡片。

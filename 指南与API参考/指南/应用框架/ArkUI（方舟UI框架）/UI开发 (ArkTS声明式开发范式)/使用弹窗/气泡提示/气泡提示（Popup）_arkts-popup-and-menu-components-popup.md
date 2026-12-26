@@ -39,7 +39,7 @@ export struct TextPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/8eYcDDbGQcyt9ejegGXTag/zh-cn_image_0000002840624635.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=32EB06000C1BBAABB848A3D2CAE18C7D660A8ECFDD9CDD2AD2424D71FFE33B01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P3_crqLFTROI2PuRkKU9eA/zh-cn_image_0000002843857507.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=785A5538C31614B64AA7F92A1080597BC6DD72FEB0E37D4E1B5E221BE85C8561)
 
 ## 添加气泡状态变化的事件
 
@@ -75,7 +75,7 @@ export struct StatePopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/FMscfZV7QMWijzH7MH_F4A/zh-cn_image_0000002812584782.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB9A92AB90326820189D3EE7F27BB47DBC4045E97B2802FB857D751024181A61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sB5qKkRjT8O9abBKzwLY0Q/zh-cn_image_0000002843777525.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D572E9A10E7B302397763CC789A3447EF63633AC0AB41CB590125A37065A7C)
 
 ## 带按钮的提示气泡
 
@@ -125,7 +125,7 @@ export struct ButtonPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/Lp3u3qcvRQKgEHB1gKjT6Q/zh-cn_image_0000002812744784.jpeg?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E199CC6BFA97D9DECD76A4BC0E1AE2AA56EA5C27B2C76A1D0E017E54F87EC76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/XrztXPRQS5uox5fwx7YKaA/zh-cn_image_0000002815737736.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C139EE049744E10CC239782F4C7DBE388617B36ACF0045B84CA91F06153B7C85)
 
 ## 气泡的动画
 
@@ -199,7 +199,7 @@ export struct AnimationPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/PzMyFp54Ta6616YdZpkTXQ/zh-cn_image_0000002840744629.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=626DC216EB3FDAB36BA0B03C3D04BD6C1CCC1A3EAA874C1FAF9F65F26362EA3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aprrvUZaT2yHt5UFo2KiaA/zh-cn_image_0000002815577766.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA64569E5A8E24047ACDAF3B9BE0CDE23762CB1C5B215B10E5F5102B65814791)
 
 ## 自定义气泡
 
@@ -251,7 +251,7 @@ export struct CustomPopupExample {
 
 使用者通过配置placement参数将弹出的气泡放到需要提示的位置。弹窗构造器会触发弹出提示信息，来引导使用者完成操作，也让使用者有更好的UI体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/upJObuoHRGeWSU_0vtGhXg/zh-cn_image_0000002840624637.jpeg?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B0A57F5434FCF6F6DA2699794B0672F23D015CA42B1FFECE3CB49618F89EF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/NoNQyVp2TNeHU7Wbs_rR-Q/zh-cn_image_0000002843857509.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01B4954BB6D92F81B9A53A015B29ACDAE5FE168BCC8E45E89453580695E1400)
 
 ## 气泡样式
 
@@ -300,7 +300,7 @@ export struct StylePopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/z4KthvJfT7Cya8HJ8Z9QtQ/zh-cn_image_0000002812584784.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B9235BAEC0381727D6FF489033B3792D9D490D09406D6E4FD1912A857A3787)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/s9O4v6RSR-GJL-KLfZ01aQ/zh-cn_image_0000002843777527.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B6DC2A57AAB0D29961BF9A248C7A4FE47B118CC7AE4BA9D57270C040D897CD)
 
 ## 气泡避让软键盘
 
@@ -348,7 +348,7 @@ export struct AvoidSoftKeyboardPopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/ESFj9e1dSCeUtKrr21XzOg/zh-cn_image_0000002812744786.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C846BAB46F0E6626C9E4EE87927C96B0D7FF562D92239ADB8F3BB587DC4BCE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RhnaUtbaSZCdCv4_0rJhzg/zh-cn_image_0000002815737738.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94CB541A3931C2A13E446696ECB4B252C4964401059592273303ADC23CB0DD2)
 
 ## 设置气泡内的多态效果
 
@@ -453,7 +453,7 @@ struct PopupItemChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/_8yjcFfcSV2uJ4xw_aa1Vw/zh-cn_image_0000002840744631.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2E9DC4FCB2E7D3A24E3815D852A182FDF33C2449E4F491B165590668516C51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/u0Odtv2tQJ6ZR2PHsZ-nXQ/zh-cn_image_0000002815577768.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD483EDA71FE9D9E2F46B7DF1E7FD2BD12FCCE5D15CF8FD782851B030864CD73)
 
 ## 气泡支持避让中轴
 

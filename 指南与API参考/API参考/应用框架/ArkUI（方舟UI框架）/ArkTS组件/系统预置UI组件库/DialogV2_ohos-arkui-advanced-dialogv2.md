@@ -258,14 +258,14 @@ type AdvancedDialogV2ButtonAction = () => void
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:-------------|:------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------|
+|:-------------|:------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |content|[ResourceStr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcestr)|否|否|按钮的内容。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |action|[AdvancedDialogV2ButtonAction](#advanceddialogv2buttonaction)|否|是|按钮的点击事件。 默认无事件。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |background|[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)|否|是|按钮的背景。当buttonStyle和role为默认值时生效。 默认值跟随buttonStyle。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |fontColor|[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)|否|是|按钮的字体颜色。当buttonStyle和role为默认值时生效。 默认值跟随buttonStyle。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |buttonStyle|[ButtonStyleMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#buttonstylemode11枚举说明)|否|是|按钮的样式。 默认值：2in1设备为ButtonStyleMode.NORMAL，其他设备为ButtonStyleMode.TEXTUAL。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |role|[ButtonRole](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#buttonrole12枚举说明)|否|是|按钮的角色。 默认值：ButtonRole.NORMAL **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
-|defaultFocus|boolean|否|是|是否为默认焦点。 true：按钮是默认焦点。 false：按钮不是默认焦点。 默认值：false **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
+|defaultFocus|boolean|否|是|是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关： - true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。 - false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。 - undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。 缺省时与取值为undefined表现一致。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |enabled|boolean|否|是|是否可用。 true：按钮可用。 false：按钮不可用。 默认值：true **元服务API：** 从API version 18开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 |textAlign^24+^|[TextAlign](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#textalign)|否|是|按钮文本的对齐方式。 默认值：TextAlign.Start **元服务API：** 从API version 24开始，该接口支持在元服务中使用。 装饰器类型：@Trace|
 
@@ -273,7 +273,7 @@ type AdvancedDialogV2ButtonAction = () => void
 >
 > buttonStyle和role优先级高于fontColor和background。当buttonStyle和role为默认值时，fontColor和background可生效。
 >
-> 若同时给多个按钮设置defaultFocus，默认焦点为这些按钮中显示顺序的第一个。
+> 若同时给多个按钮设置defaultFocus为true，默认焦点为这些按钮中显示顺序的第一个按钮。
 
 ### constructor
 
@@ -302,14 +302,14 @@ AdvancedDialogV2Button的构造函数。
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 |名称|类型|只读|可选|说明|
-|:-------------|:------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------------------------------------------|
+|:-------------|:------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |content|[ResourceStr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcestr)|否|否|按钮的内容。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |action|[AdvancedDialogV2ButtonAction](#advanceddialogv2buttonaction)|否|是|按钮的点击事件。 默认无事件。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |background|[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)|否|是|按钮的背景。当buttonStyle和role为默认值时生效。 默认值跟随buttonStyle。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |fontColor|[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)|否|是|按钮的字体颜色。当buttonStyle和role为默认值时生效。 默认值跟随buttonStyle。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |buttonStyle|[ButtonStyleMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#buttonstylemode11枚举说明)|否|是|按钮的样式。 默认值：2in1设备为ButtonStyleMode.NORMAL，其他设备为ButtonStyleMode.TEXTUAL。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |role|[ButtonRole](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#buttonrole12枚举说明)|否|是|按钮的角色。 默认值：ButtonRole.NORMAL **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
-|defaultFocus|boolean|否|是|是否为默认焦点。 true：按钮是默认焦点。 false：按钮不是默认焦点。 默认值：false **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
+|defaultFocus|boolean|否|是|是否为默认焦点。按钮的实际获焦效果与弹窗内所有按钮的defaultFocus设置情况相关： - true：该按钮是默认焦点，弹窗弹出后焦点默认落在该按钮上。 - false：该按钮不是默认焦点。若弹窗内所有按钮的defaultFocus均显式设置为false，则所有按钮均不默认获焦，焦点停留在弹窗根容器上。 - undefined（未设置）：若弹窗内所有按钮均未设置defaultFocus，或仅有部分按钮设置为false且没有任何按钮设置为true，则默认焦点为显示顺序的第一个按钮，此时按钮上显式设置的false不生效。 缺省时与取值为undefined表现一致。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |enabled|boolean|否|是|是否可用。 true：按钮可用。 false：按钮不可用。 默认值：true **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |textAlign^24+^|[TextAlign](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#textalign)|否|是|按钮文本的对齐方式。 默认值：TextAlign.Start **元服务API：** 从API version 24开始，该接口支持在元服务中使用。|
 
@@ -385,7 +385,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/IuWHBB5IR_WSB1N0Wk9sKA/zh-cn_image_0000002812747392.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC9A28308C0CA74EFB29F149E57C106F1B0FC18E2602EDDB7398A79E799C289)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Wvg-kDAOS_KrtQY6qPbClA/zh-cn_image_0000002843860099.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=6366516FDBA94A70B1B1E452064B64F17D354A75E7C3031D951CF78BAE3BA4C8)
 
 ### 示例2（纯列表弹出框）
 
@@ -457,7 +457,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/h4KXBBQbQeWofZWv0FFCNg/zh-cn_image_0000002812747346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=315C159BD7AB3198BDB043473A3F0146DA9A0ED711613EC4F982AE0B8079618D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/8DDr9dQgR9uibcaP9Z_YvA/zh-cn_image_0000002843860053.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5AD8E6E8A1717D30E1500EFDC5077FC2AF24006D72340CC130A913C48BA033)
 
 ### 示例3（文本与勾选弹出框）
 
@@ -527,7 +527,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/r4pCgL5DQV2_KFykWc2xxg/zh-cn_image_0000002840747189.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC76391911D6B912079850993735CD9B4D387095F846C93CAFBFDFD5818822D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/eFX96oxkT1exYG83Ao94wQ/zh-cn_image_0000002843780073.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CE5DE57193D2F3BF68E5157A5C38BFCB933AD1A13DAEB4E2BE921477589E63)
 
 ### 示例4（纯文本弹出框）
 
@@ -589,7 +589,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/AqI546RGRLCikzzHthuJAQ/zh-cn_image_0000002840627199.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=95111C44AFCB63385B57DE924720C2373C44C55B3452E19B863301EBDA866A0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/YjkH6ssSQZus5wY2FSO4eQ/zh-cn_image_0000002815740282.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8A3F6AE234201A6C9C988139742DC6A1B05AD910DE3D111291A0744239D2CA4)
 
 ### 示例5（进度加载类弹出框）
 
@@ -636,7 +636,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/OMnQ19oCTgKa8S6XWuL8aQ/zh-cn_image_0000002812587344.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F50B5C003CA29D350CF26CDD0BFEBE5E9E506A518A7932AEC2B6EDA197729A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/23rBL32NTT-hPU_iKXnRGA/zh-cn_image_0000002815580312.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=045D47B1B0A86F974BDBFE78D80983343318D516FE71FB71B227A50A5A395F39)
 
 ### 示例6（使用WithTheme自定义主题的弹出框）
 
@@ -697,7 +697,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/dm4vExsgTxGgHzS7GozLVA/zh-cn_image_0000002840747235.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=05E8847CB3E19B4B3EA13BC45A0E01154E2298421C21A72C92D3357D6F1AD446)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/YUDvh_wyTviMhoeUEVjAVw/zh-cn_image_0000002843780119.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=D72984E96E461AF8C640E93F928C467C57BDBD4CF83D068AEAE189FE84B2E2CA)
 
 ### 示例7（自定义内容弹出框）
 
@@ -760,7 +760,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1kCE3S1FQX-BDNTitaXMpQ/zh-cn_image_0000002840627247.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CFF0D80644CCF295F8C725D63F966CA324393954C393C3CC7EECC6FAA61B41E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WcFvS6mYRbGus181ezeBmg/zh-cn_image_0000002815740330.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=09EE6352F97436E5167FE72A37B6C325D098105A11838EC4C8F5162352972F01)
 
 ### 示例8（跟手弹出框）
 
@@ -820,5 +820,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/6AT6TVpQTaWPv2njbGwHXA/zh-cn_image_0000002812587390.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE96A892FE845A80F2401E29E34BD48203E6E9D4A73E4E8BBC379FF15D037154)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Q6NaeaZaQxKFa73LzS9yPw/zh-cn_image_0000002815580358.png?HW-CC-KV=V1&HW-CC-Date=20261225T101744Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74516BB7CD6EED776B7AE80DEAF401E89063483C70B43125C26E2176A874B83)
 

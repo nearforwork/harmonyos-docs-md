@@ -6,7 +6,7 @@
 
 **图1** 位图操作示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Fgaaqy18QhmaAYHVSdyi8Q/zh-cn_image_0000002840625519.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F36A4F0CB30BAFA9712FC0DF79D391BFD948177A87BB08A1AB64759112ED371)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/U4hD5PU9S8uLX_lqQK3etg/zh-cn_image_0000002843858387.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0109FBC19BC0A7F659CCE715859981843891C63019EF0AA446F5159F576DB60)
 
 ## 开发步骤
 

@@ -14,17 +14,17 @@ typedef struct OH_NN_QuantParam {...} OH_NN_QuantParam
 
 在量化的场景中，32位浮点型数据根据以下公式量化为定点数据：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/h6Q3eVHTQn27ROOifxqXAw/zh-cn_image_0000002812588228.png?HW-CC-KV=V1&HW-CC-Date=20261221T083121Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4D60679DDBC3773089958B62D1BDDDEFFF8FC6CAB0506768392695AE0C75D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/31HDr50eQRWQOZYVZ352Cg/zh-cn_image_0000002815581198.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBE9B51D36025A5AA69F3ACF4C28695E5FBCFCF8633AE378C25FA2A3EA45493)
 
 其中s和z是量化参数，在OH_NN_QuantParam中通过scale和zeroPoint保存，r是浮点数，q是量化后的结果，q_min是量化后下界，q_max是量化后的上界，计算方式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Iip18FWtQ-C0BgdqjmMQtg/zh-cn_image_0000002812748232.png?HW-CC-KV=V1&HW-CC-Date=20261221T083121Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6381442AA6EDD62729B386B93E429C0A3CAC888D7D5453CC7C4AF96F701F5B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ErUrfK8STFO60-axweW_fg/zh-cn_image_0000002843860939.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA9E25890854BDDE2195A57A50A90FFC34BB6E1AF3E6EB2E19338D232517408)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ufUOtMtwS-iygxdNsmCUgQ/zh-cn_image_0000002840748075.png?HW-CC-KV=V1&HW-CC-Date=20261221T083121Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B00288D88D5344B1EFB427A4F3D9E6D567230D50513A58DA7104B451597CB44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/usbPrXLTQWC9HKqdBSDqrw/zh-cn_image_0000002843780961.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=C86A91B60119B6E45270434F48C261F93A3F78D89A46C28C04EEFC1AF7B24EB4)
 
 clamp函数定义如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/aZGB9h9PRFyappSEoTPhkA/zh-cn_image_0000002840628089.png?HW-CC-KV=V1&HW-CC-Date=20261221T083121Z&HW-CC-Expire=31536000000&HW-CC-Sign=48785C3E4A1AF189EB5E696EADFC86195B2AE7255E4866BAEC27B77FDA5E4E97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Nwx_-s9rRsC50MlT3STTNw/zh-cn_image_0000002815741170.png?HW-CC-KV=V1&HW-CC-Date=20261225T101723Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F784B0212926867D6FA076C9566CE4535BC26ACA7648DAF2020E7EF3A33F57)
 
 **起始版本：** 9
 

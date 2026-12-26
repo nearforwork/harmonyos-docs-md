@@ -366,5 +366,5 @@ RAG关键接口如下表所示，具体API说明详见[API参考](https://develo
 
 ## 流式问答调用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/wSm141fNS3qVWDI4kTbm3w/zh-cn_image_0000002812745230.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=7984FCB5DDBBF7A4053217147665DB3D6376BEB381E5FE70F2B5B12192A94212)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/0kh4phYeRT6gQ_JpMKnipg/zh-cn_image_0000002815738182.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E95D4AD7394FEDD35DB72BCE2CA72C561430F0D07B163C3413FA098C1153DF)
 

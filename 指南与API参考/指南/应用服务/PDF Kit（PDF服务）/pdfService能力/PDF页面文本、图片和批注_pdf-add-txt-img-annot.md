@@ -10,7 +10,7 @@
 
   通过索引指定PDF页面添加批注，并对批注在页面中的位置，字体、批注边框等设置，批注提供了多种风格样式，包括：文本批注[TextAnnotationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfservice#textannotationinfo)、下划线批注[LineAnnotationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfservice#lineannotationinfo)、高亮批注[HighlightAnnotationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfservice#highlightannotationinfo)、删除线批注[StrikethroughAnnotationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfservice#strikethroughannotationinfo)等共13种。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/JyBIUBOJRUaFq9YvwvVjvA/zh-cn_image_0000002840746085.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=1870A5D94FD48C2F2F15BB8F960F431C56DF9C57BA4E9CD0A91882FCC6FBFCEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/lX0BoS8PQB-dngLdUt4Nlw/zh-cn_image_0000002843778983.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C9B2913F685841D5939E0B7D10059B2354E201FACAC83FE9B22F38CB2673ED0)
 
 ## 接口说明
 

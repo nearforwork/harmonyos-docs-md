@@ -96,7 +96,7 @@
 
 **图1** 不同场景下画中画控制层的不同呈现
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/fQ0uPRGbRVKNitFMvtOBCQ/zh-cn_image_0000002840744943.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B46F105E544F5CFA7D5472FC776D16D0E670DE32C6972D57841CC19805EFC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/e4MS2lirTGaTNO11mMePHQ/zh-cn_image_0000002815578080.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=02DD4D6DEA92307429DCD3C67CEF153FF34531D466679BE65164456A9E01DA7B)
 
 ## 配置画中画控制层可选控件
 
@@ -106,26 +106,26 @@
 
   **图2** 视频播放场景配置控制层可选控件
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/r9V3l4QtRvaHvSXXRVD0bQ/zh-cn_image_0000002840624951.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EA68B2CB66A468F8E507C35000B74396C4E8E2E1D7840B819079FDC89C523FF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/lG9CgbKUSG6BlMNzk3EVaQ/zh-cn_image_0000002843857823.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C74EA01CDF4A1D8FD4E7538001D6BBC3512AD6EA730E10A4C09DCFBA82175825)
 * 视频通话场景可通过配置[VideoCallControlGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pipwindow#videocallcontrolgroup12)来显示可选的控制层控件。示意图如下所示。
 
   **图3** 视频通话场景配置控制层可选控件
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WeJBvKS0QeObtgPtBJAHmw/zh-cn_image_0000002812585098.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15D349B489E6E744E4C4783CF2722E41C40AFCA4222F59B075A21871A352C83)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/gbk-qznHS_iVFH45OXG6vw/zh-cn_image_0000002843777841.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=4495EEA1F717E667EA61F96A0ED5CE729FE15FE11EE3DF72F77A44BDA79C434F)
 
   若不配置，视频通话模板默认不存在任何按钮，点击画中画窗口即可启动还原（见下图左，未配置任何控件的操作示意图）。下图右为配置控件的操作示意图。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/-eSrUEfmRJSShGwbVIrnFQ/zh-cn_image_0000002812745100.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01442BE4961849DA64BACC46840A1E6012038D2359DB89C23CE278784D95B54) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/Q-wD5QnWTCWbATK5uCIE4Q/zh-cn_image_0000002840744945.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3263A4C90F4730BDC23D14426738A934D33C4B70FC86609C2C44276A8D722C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7iirWxz_QKKpGYp0KUQHlQ/zh-cn_image_0000002815738052.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D341E27ABCA98FDA58ABD0AC6984A55C854CFCCD8428A4A1FEFA0A577C19690) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/8mfrRM7PRpK9npiFH-eANQ/zh-cn_image_0000002815578082.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C8BE5BA6416D85192FF8CBA34092B54E210E5FFF989A4CC5101792A795FF6FB)
 * 视频会议场景可通过配置[VideoMeetingControlGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pipwindow#videomeetingcontrolgroup12)来显示可选的控制层控件。示意图如下所示。若不配置，视频会议模板默认不存在任何按钮，点击画中画窗口即可启动还原（与视频通话模板操作示意图一致）。
 
   **图4** 视频会议场景配置控制层可选控件
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ZfFwGAtHSUmMKfsHFN7r9w/zh-cn_image_0000002840624953.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3D10C11DEE378BEEBEF2EA354706BD67A17DB7882F6D7BF1DD43ADF5FB70CC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/kyxU6v5HRl6RUNQt_9akiQ/zh-cn_image_0000002843857825.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF5B46029FC13ABA9FE6810851BBA9CC5CD41C47DBF51FF4035B91022751A584)
 * 直播场景可通过配置[VideoLiveControlGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pipwindow#videolivecontrolgroup12)来显示可选的控制层控件。示意图如下所示。
 
   **图5** 直播场景配置控制层可选控件
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dJEqtDM3QEGeYuXcRq9uJg/zh-cn_image_0000002812585100.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AAB0D4F9524AFE877B44D5F5426B9DA585B17222E02CC3316C72F36B71B5C12)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/M0mbeaEMT0ObnSko5VQ7NA/zh-cn_image_0000002843777843.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACBEFCA6C979E0F6D2B08ED8C2C8E82F574922B76360C1083AFE1C98F1B1CE50)
 
 ## 在画中画内容上方展示自定义UI
 
@@ -136,7 +136,7 @@
 
 **图6** 在画中画内容上方显示自定义UI
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/xi74iQPRTHKiNrpW-iuCAQ/zh-cn_image_0000002812745102.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=40AE7E5079C7BAB8078FAAA2F558602E39F67F7D54B5F8B0418DE18AB3DBC9EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/2r7uinEaTHyQ02apTkXbHQ/zh-cn_image_0000002815738054.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F639B2D1F96F3B7E01A168DE0A67AA4A77A48869F1588D866C7733C693DAF8A)
 
 ## 更新画中画控制面板控件状态
 
@@ -146,9 +146,9 @@
 
 **图7** 更新控件功能状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8mz847FtR3u5H-bzyxvL2g/zh-cn_image_0000002840744947.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=671CAC62AA6BAECA16F72A494FDD5D291709B85593344A4E079B3FFD21172C77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/8p9r2sowSSOCnMRRcjSy_A/zh-cn_image_0000002815578084.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A681AFCFC11BA00F0EAE6FF3582667CDEBC9C16C998CE4D98C373BCA4AFD064)
 
 **图8** 设置控件使能状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/-zMAs-8LQHG5wyarDUXZzA/zh-cn_image_0000002840624955.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=B10F2BA95E52D6B9B4BDCBD834ABD5FB36E5FBF000F4F5E4A7AD9C8E8AEE7ECA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/4D006DTpQrWdJbMeFEl3kg/zh-cn_image_0000002843857827.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=32DBA475D175DB68D30AE82DD7DEC4D2C1998A980BF21887A2A0A7CBBDCD4974)
 

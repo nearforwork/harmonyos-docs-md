@@ -75,11 +75,11 @@
 
    路径一：设置 > 隐私和安全 > 权限类型（如键盘输入辅助） > 某个应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/5a07bEeURPiBvH3oK1ChIA/zh-cn_image_0000002812745342.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA185F601FF6AD9B8A64AC2C30F127EB064AFB2CDBBF2FE92AF5D385F3E7E6E9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/6J6RTrCEQyyxJMmtTynrRg/zh-cn_image_0000002815738294.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=803469398E509943A5AB6E5BF5F1F2995EDB6821263D5A1BCD1E9614CEF782D4)
 
    路径二：设置 > 应用和元服务 > 某个应用 > 权限类型（如键盘输入辅助）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/jnm8svHkSl6CBAS2H_MD0Q/zh-cn_image_0000002840745187.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E606FF510FF2EA1ECCE7FFBFC45C1722739AD4E3929096637CB31D88926E393C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Wd0XsNqMT-aGsVn59OIs3A/zh-cn_image_0000002815578324.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=E09902F78A089C666C78938CD8D45503299642BBDAA72CE48521EF39926070D9)
 
    应用在UIAbility的onWindowStageCreate()回调中调用[openPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#openpermissiononsetting22)方法引导用户跳转到"设置"，或根据业务需要在UI中引导用户跳转到"设置"。
 
@@ -87,7 +87,7 @@
 
    效果展示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/N3vHcmKGQ5appyvneRKQ_Q/zh-cn_image_0000002840625197.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=799EDDC41CA490B34EDBE36778FB44C3B93AD03E1FE929413634BAAB6C4937FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/q_pCLW28SXOcYHr8IaXfbg/zh-cn_image_0000002843858067.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7E70FBE26D68A41548DB74AC63709B6940553AD66408BF44041313FFB6BD6FD)
    * 在UIAbility中引导用户跳转到系统应用"设置"中的对应路径。
 
      ```TypeScript

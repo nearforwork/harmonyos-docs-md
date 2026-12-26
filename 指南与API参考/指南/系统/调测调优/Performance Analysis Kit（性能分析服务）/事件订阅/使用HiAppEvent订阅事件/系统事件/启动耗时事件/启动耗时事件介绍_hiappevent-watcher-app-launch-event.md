@@ -31,18 +31,18 @@
 ## 事件params属性描述
 
 |名称|类型|说明|
-|:-----------------------------|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----------------------------|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |time|number|事件生成时间，单位为ms。|
 |bundle_version|string|应用版本。|
 |bundle_name|string|应用名称。|
 |process_name|string|应用进程名称。|
-|start_type|number|启动类型。0：[冷启动](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-cold-start-optimization#section1235404851116)，1：[热启动](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-cold-start-optimization#section1235404851116)，4：温启动（[预加载](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preload-application)后启动应用）。|
+|start_type|number|启动类型。0：[冷启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#概述)，1：[热启动](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#概述)，4：温启动（[预加载](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/preload-application)后启动应用）。|
 |icon_input_time|number|点击桌面应用图标离手时间戳，若无法获取（如语音唤醒）则表示系统开始启动应用的时间戳，单位为ms。|
 |animation_finish_time|number|动效完成耗时，单位为ms。 在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。|
 |extend_time|number|手指离开屏幕到开发者调用[reportDrawnCompleted](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiextensioncontext#reportdrawncompleted12)接口时间，单位为ms。 若用户不调用或手指离开屏幕后5s未调用reportDrawnCompleted接口，该值为0。|
 |response_latency|number|手指离开屏幕到动效开始的耗时，单位为ms。 在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。从API version 22开始提供。|
 |laun_to_start_ability_dur|number|手指离开屏幕到系统开始启动Ability的耗时，单位为ms。 在无法获取点击离手时间戳或依赖的系统内部事件打点次数超限时，该值为 0。从API version 22开始提供。|
-|startability_processstart_dur|number|[冷启动过程](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-cold-start-optimization#section196451814101216)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。 仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。|
+|startability_processstart_dur|number|[冷启动过程](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-application-cold-start-optimization#应用冷启动流程)中系统开始启动Ability到完成应用进程创建的耗时，单位为ms。 仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。|
 |processstart_to_appattach_dur|number|冷启动过程中应用进程初始化的耗时，单位为ms。 仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。|
 |appattach_to_appforeground_dur|number|冷启动过程中完成应用进程初始化到应用切换到前台的耗时，单位为ms。 该阶段包括资源加载、虚拟机创建、Application&Ability 对象的创建与初始化、依赖模块加载等。 仅在冷启动中存在该值，若依赖的系统内部事件打点次数超限或在非冷启动类型中，该值为 0。从API version 22开始提供。|
 |startability_appforeground_dur|number|启动过程中系统开始启动Ability到应用切换到前台状态的耗时，单位为ms。 在冷启动中，该值为startability_processstart_dur、processstart_to_appattach_dur和appattach_to_appforeground_dur三者之和；其余启动类型中，该过程包括系统启动Ability和应用切换到前台。从API version 22开始提供。|

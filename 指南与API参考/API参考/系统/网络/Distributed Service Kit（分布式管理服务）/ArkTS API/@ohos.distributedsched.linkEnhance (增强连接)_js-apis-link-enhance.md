@@ -569,9 +569,9 @@ connect(): void
 以下错误码的详细介绍请参考[增强连接错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-link-enhance)。
 
 |错误码ID|错误信息|
-|:-------|:------------------------------------------|
+|:-------|:-------------------------------------------|
 |201|Permission denied.|
-|32390204|The number of connection exceeds the limit.|
+|32390204|The number of connections exceeds the limit.|
 |32390300|Internal error.|
 
 **示例：**

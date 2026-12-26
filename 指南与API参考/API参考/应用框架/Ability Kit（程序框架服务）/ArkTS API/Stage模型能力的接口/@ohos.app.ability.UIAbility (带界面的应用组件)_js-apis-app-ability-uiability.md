@@ -17,7 +17,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
 
 **图1** UIAbility生命周期状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/t5MXAwhXQG-zW8v3d8cOcQ/zh-cn_image_0000002840626439.png?HW-CC-KV=V1&HW-CC-Date=20261221T083215Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF56C01EBC3DE900FFDA35862E6030DFB4F9C1BC0B7E844A04FE8A3CEBF7A99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Mt35sN5VQoy07JBKCi3DTQ/zh-cn_image_0000002815739536.png?HW-CC-KV=V1&HW-CC-Date=20261225T101748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D18992BB5B8DEE24A19ACF0BA5BC326525F4BB51AE6670472F48FC91BB97169)
 
 * Create：表示UIAbility实例已创建。系统会在该状态下触发其[onCreate](#oncreate)回调函数，开发者可以在[onCreate](#oncreate)中执行初始化操作。
 * Foreground：表示UIAbility被拉到前台。系统会在该状态下触发其[onForeground](#onforeground)回调函数，开发者可以在[onForeground](#onforeground)中申请应用所需的资源。
@@ -32,7 +32,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
 
 **图2** Call调用示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/9wbhp-XcT0GCL0zXQZJ3bA/zh-cn_image_0000002840743949.png?HW-CC-KV=V1&HW-CC-Date=20261221T083215Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA968E379A3FEE641100EBF63F640393DDBAFB485001314D2199384EF3EBD34F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/wV5NhHi1RQeBue1uKq1gcw/zh-cn_image_0000002843776847.png?HW-CC-KV=V1&HW-CC-Date=20261225T101748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD87326860D1D09AA578645FC794BAD094D07297FD2E2E2CF3879B2113DF1FAC)
 
 * Caller UIAbility调用[startAbilityByCall()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startabilitybycall)接口获取[Caller](#caller)对象，并使用Caller对象的[call](#call)方法向Callee UIAbility发送数据。
 

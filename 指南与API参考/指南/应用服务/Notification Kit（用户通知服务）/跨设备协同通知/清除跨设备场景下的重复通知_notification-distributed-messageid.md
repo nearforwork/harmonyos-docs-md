@@ -10,7 +10,7 @@
 
 **图1** 全场景通知去重流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/rolnbpJCR3eNrhIQM6JZxg/zh-cn_image_0000002812746200.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BE2E6DF1CB2F744F52C2FD9BAD72A562E290F2D23A5435EBE9EDF989F03518)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/LvzJFdEOSDWhvD28v5tlRw/zh-cn_image_0000002843858921.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C470BA9B9DBA842BF84F4585B30D7FB71A80F676F2653DE47C03264038F3401A)
 
 ## 约束条件
 

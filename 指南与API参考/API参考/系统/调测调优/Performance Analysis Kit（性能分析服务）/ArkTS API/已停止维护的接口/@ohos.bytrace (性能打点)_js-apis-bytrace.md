@@ -26,7 +26,7 @@ startTrace(name: string, taskId: number, expectedTime?: number): void
 > 说明
 >
 > * 如果有多个相同name的任务需要追踪或者对同一个任务要追踪多次，并且这些跟踪任务会同时被执行，则每次调用startTrace的taskId必须不一致。如果具有相同name的跟踪任务是串行执行的，则taskId可以相同。在下面bytrace.finishTrace的示例中会举例说明。
-> * 从API version 7开始支持，从API version 8开始废弃。建议使用[startTrace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemeterstarttrace)替代。
+> * 从API version 7开始支持，从API version 8开始废弃。建议使用[startTrace()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemeterstarttrace)替代。
 
 **系统能力**： SystemCapability.HiviewDFX.HiTrace
 
@@ -55,7 +55,7 @@ finishTrace(name: string, taskId: number): void
 > 说明
 >
 > * finishTrace的name和taskId必须与流程开始的startTrace对应参数值一致。
-> * 从API version 7开始支持，从API version 8开始废弃。建议使用[finishTrace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemeterfinishtrace)替代。
+> * 从API version 7开始支持，从API version 8开始废弃。建议使用[finishTrace()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemeterfinishtrace)替代。
 
 **系统能力**：SystemCapability.HiviewDFX.HiTrace
 
@@ -103,7 +103,7 @@ traceByValue(name: string, count: number): void
 标记预追踪耗时任务的数值变量，该变量的数值会不断变化。traceByValue可独立使用，用于记录某个数值变量的变化轨迹。
 > 说明
 >
-> 从API version 7开始支持，从API version 8开始废弃。建议使用[traceByValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemetertracebyvalue)替代。
+> 从API version 7开始支持，从API version 8开始废弃。建议使用[traceByValue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter#hitracemetertracebyvalue)替代。
 
 **系统能力**：SystemCapability.HiviewDFX.HiTrace
 

@@ -8,7 +8,7 @@
 
 分布式数据对象即实现了对"变量"的"全局"访问。向应用开发者提供内存对象的创建、查询、删除、修改、订阅等基本数据对象的管理能力，同时具备分布式能力。为开发者在分布式应用场景下提供简单易用的JS接口，轻松实现多设备间同应用的数据协同，同时设备间可以监听对象的状态和数据变更。满足超级终端场景下，相同应用多设备间的数据对象协同需求。与传统方式相比，分布式数据对象大大减少了开发者的工作量。
 
-目前分布式数据对象只能在[跨端迁移](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-data#section1842122135815)和[通过跨设备Call调用实现多端协同](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-cross-device-interaction)的场景中使用。
+目前分布式数据对象只能在[跨端迁移](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data#section1842122135815)和[通过跨设备Call调用实现多端协同](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-cross-device-interaction)的场景中使用。
 
 ## 基本概念
 
@@ -25,7 +25,7 @@
 
 **图1** 分布式数据对象运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/vHMXnqLbTvG5Lb4Fo3_QIw/zh-cn_image_0000002812584158.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED27E81DB145C49FD2581DE1239A6D9E9022603D5CEB3556A1A4704391C8C1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/F1kAAcRwQXC70f3CsrVqwQ/zh-cn_image_0000002815577140.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F6C2D44A29AE33E55B688A973FD43FCD7488A2D3F821A06FEDE1222FEA36D45)
 
 分布式数据对象生长在分布式内存数据库之上，在分布式内存数据库上进行了JS对象型的封装，能像操作本地变量一样操作分布式数据对象，数据的跨设备同步由系统自动完成。
 
@@ -45,7 +45,7 @@
 
 **图2** 对象的同步关系
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/d9kEl5JQQuiW9sKbbG-0yw/zh-cn_image_0000002812744160.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=69C22D4FB3E2A06102A79E621CE9978763ED79712E8EC702008E6EB8FF9A2792)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/8-kJ2fDeSrKochJQntfLWw/zh-cn_image_0000002843856883.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=10EEE26EC614C0C00E52E4FDA8445DBE68C5E87DBC447FCD2031F71BB88CFF85)
 
 一个同步关系中，一个设备只能有一个对象加入。比如上图中，设备A的"分布式数据对象1"已经加入了session1的同步关系，所以设备A的"分布式数据对象2"就加入失败了。
 
@@ -72,7 +72,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 **图3** 数据同步视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/g9jngCvlTbGDCdzUjhtgQw/zh-cn_image_0000002840744003.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3FDBF800FEA44B33DF17D91A88B14556FAB36B6C3872A222B9515CE7B2C1F83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/bqQDhdC2T8-V93t3HqF9Uw/zh-cn_image_0000002843776901.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=106CA20849319B89C93E6BFCC1DDCC58386C7DA2BFDC574E45E058466F701D70)
 
 ### 对象持久化缓存机制
 
@@ -94,7 +94,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 
 ## 约束限制
 
-* 目前分布式数据对象只能在[跨端迁移](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-data#section1842122135815)和[通过跨设备Call调用实现多端协同](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-cross-device-interaction)的场景中使用。跨端迁移场景下，每个分布式数据对象大小不超过150KB；多端协同场景下，每个分布式数据对象大小不超过500KB。
+* 目前分布式数据对象只能在[跨端迁移](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-data#section1842122135815)和[通过跨设备Call调用实现多端协同](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-cross-device-interaction)的场景中使用。跨端迁移场景下，每个分布式数据对象大小不超过150KB；多端协同场景下，每个分布式数据对象大小不超过500KB。
 
 * 分布式数据对象的数据同步发生在同一个应用程序下，且同sessionId之间。
 
@@ -157,7 +157,7 @@ dataObject['parents']['mom'] = "amy"; // 不支持的修改
 >
 > * 在应用迁移启动时，无论是冷启动还是热启动，都会在执行完onCreate()/onNewWant()后，触发[onWindowStageRestore()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onwindowstagerestore)生命周期函数，不执行[onWindowStageCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onwindowstagecreate)生命周期函数。开发者如果在onWindowStageCreate()中进行了一些应用启动时必要的初始化，那么迁移后需要在onWindowStageRestore()中执行同样的初始化操作，避免应用异常。
 >
-> * 跨端迁移需要配置continuable标签，详见[应用接续开发步骤](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-continue-cast#section49581955132610)。
+> * 跨端迁移需要配置continuable标签，详见[应用接续开发步骤](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-continue-cast#section49581955132610)。
 >
 > * wantParam中的"sessionId"字段可能被其他服务占用，建议自定义一个key存取sessionId。
 >

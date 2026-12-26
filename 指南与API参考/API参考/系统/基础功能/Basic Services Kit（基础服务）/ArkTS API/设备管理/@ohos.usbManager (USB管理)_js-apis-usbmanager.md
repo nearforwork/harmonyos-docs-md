@@ -35,7 +35,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/tjkh5S_KTBCU-kb5xjCKQw/zh-cn_image_0000002812587846.png?HW-CC-KV=V1&HW-CC-Date=20261221T083229Z&HW-CC-Expire=31536000000&HW-CC-Sign=723A4260D7323B5D308A339CD7A482DCAACB4A8BFC66BCC0EACDF537730E04EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/9HKWwrIOTMebNtT6tPKiUg/zh-cn_image_0000002815580816.png?HW-CC-KV=V1&HW-CC-Date=20261225T101804Z&HW-CC-Expire=31536000000&HW-CC-Sign=279B5D679E164C24BCB932D70AEBE5B16910E2A9652116534B1E952C3284F0C5)
 
 ## usbManager.getDevices
 
@@ -511,10 +511,11 @@ async function claimInterfaceExclusive() {
     usbManager.claimInterfaceExclusive(devicePipe, interfaces, false, (conflictInfo: usbManager.InterfaceConflictInfo) => {
       console.info(`interface conflict: busNum=${conflictInfo.busNum}, devAddr=${conflictInfo.devAddr}, interfaceId=${conflictInfo.interfaceId}`);
     });
+    console.info(`claimInterfaceExclusive success`);
   } catch (err) {
     console.error(`claimInterfaceExclusive failed, err=${JSON.stringify(err)}`);
+    return;
   }
-  console.info(`claimInterfaceExclusive success`);
   // 释放接口并关闭连接
   try {
     let ret: number = usbManager.releaseInterface(devicePipe, interfaces);
@@ -1761,7 +1762,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/G7igHcQfQqqp0n2Cwq_7WQ/zh-cn_image_0000002812747850.png?HW-CC-KV=V1&HW-CC-Date=20261221T083229Z&HW-CC-Expire=31536000000&HW-CC-Sign=3827522BDF87F7484E7621A2D8F2B415B27E07620220D766D0FD0DCEEA1537BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Q4cGhba6QViHIvev2cVTzw/zh-cn_image_0000002843860557.png?HW-CC-KV=V1&HW-CC-Date=20261225T101804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFBED3BE063D153501EA0730AB6E5255C7ED63C7285C8D03C41AEEBD798D695B)
 
 **系统能力：** SystemCapability.USB.USBManager
 

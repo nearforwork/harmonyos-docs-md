@@ -16,16 +16,16 @@
 
 3. 进入"开放能力管理"页签，点击"开放能力申请"，找到"应用内购买服务"，点击"嵌入式收银台"对应的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/sgQnt8wjROaZXldbe8RBpA/zh-cn_image_0000002812586046.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=7020DA837ADFE76EA2FF829CF095EE094C2C8AB549B67F118BE7ACD8547FB801)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/dHRgtZe1TfyPy1HC7ADjug/zh-cn_image_0000002843778789.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5111625352AD298C36ACB8EE91F8834C17375B2C334EB1A6916A34552ABF6258)
 4. 参考"申请原因"中的模板，提供申请必需的相关信息，包括应用介绍、使用场景，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/UvSEehK1Se2rA3cAmlfRXw/zh-cn_image_0000002812746050.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D06FCC02F56561E593893E7D250C179C1E7475659C840F3E18856180D0186BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/rHbeYuRiSHel8N-GmD_jTw/zh-cn_image_0000002815738998.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD15A4DAFB09C3B6E88F8DB3671831F8905AFA3B6E0AD2EC183B1B761B4E79A)
 
    返回"开放能力管理"页面，原"申请"变为"申请中"，5个工作日内反馈申请结果，请留意互动中心的"服务开通申请"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wJfEO4ZERAS5GcjS2XQv9g/zh-cn_image_0000002840745893.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=15119F1B078D30C3A70982DCD85C52FE72CCE7167F21D2B594061451A45F95AE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/n3ZIjvWoTf2bi5F7dm5PnA/zh-cn_image_0000002815579028.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=79CCDF8D8D44CBC670689B1C4E96EA699712FA818D72AD2C6833AC748A192C5C)
 
    申请通过后，互动中心会发送通知给开发者，同时"申请中"会变为置灰显示的"申请"，至此，应用已成功开启嵌入式收银台开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/wL2Rel55THapDEzFfYGYoQ/zh-cn_image_0000002840625903.png?HW-CC-KV=V1&HW-CC-Date=20261221T083059Z&HW-CC-Expire=31536000000&HW-CC-Sign=6951CE7D922983BBF58846162350C881845397503BB7CF7AF2C425FD01717D9D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/eiFMpOheTamxDDCEKLHg_g/zh-cn_image_0000002843858771.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=446B1977B013E2FA9CC4E7426859EF423D81E818BE70B0C34D742EAE34956F74)
 

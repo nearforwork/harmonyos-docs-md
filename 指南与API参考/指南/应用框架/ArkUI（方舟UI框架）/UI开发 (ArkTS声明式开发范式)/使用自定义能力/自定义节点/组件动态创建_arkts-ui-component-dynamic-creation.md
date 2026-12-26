@@ -12,7 +12,7 @@
 
 **图 1** 组件预创建原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/uLS7r8BASBWmEKY6KuJcyw/zh-cn_image_0000002840624779.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F3873562CEBB94847786E108A19A043DAE3C87B2BACF3C13D1E3C27F2AB5A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/ALIHftRaTPaBLVETBvGfSA/zh-cn_image_0000002843857651.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E37840F4A794527A55365BF5F80CFB34848BF7F535DE65CB8F66A522F7B3947)
 
 ## FrameNode自定义节点在动态布局场景下的优势
 
@@ -28,13 +28,13 @@
 
 在动态布局类框架的更新场景中，通常存在一个由树形数据结构ViewModelA创建的UI组件树TreeA。当需要使用新的数据结构ViewModelB来更新TreeA时，尽管声明式开发范式可以实现数据驱动的自动更新，但这一过程中却伴随着大量的diff操作，如下图所示。对于ArkTS引擎而言，在对一个复杂组件树（深度超过30层，包含100至200个组件）执行diff算法时，几乎无法在120Hz的刷新率下保持满帧运行。然而，使用ArkUI的FrameNode扩展，框架能够自主掌控更新流程，实现高效的按需剪枝。特别是针对那些仅服务于少数特定业务的动态布局框架，利用这一扩展，可以实现快速的更新操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/uzW87S3TQ_SA_Vx9JvTd8Q/zh-cn_image_0000002812584926.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C23C9D59A80EB40F52B3390360FBB3ED04AAEE4AB8D02D4773F0CC3D4F381CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/v8IPCWTARye1dXF4gXF1hg/zh-cn_image_0000002843777669.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=99CE78342E43BFE89D0E5876B501654645BA2959EFBBE3B917B83CCB6EC9E552)
 
 ### 直接操作组件树
 
 使用声明式开发范式还存在组件树结构更新操作困难的痛点，比如将组件树中的一个子树从当前子节点完整移到另一个子节点，使用声明式开发范式无法直接调整组件实例的结构关系，只能通过重新渲染整棵组件树的方式实现上述操作。而使用ArkUI的FrameNode扩展，则可以通过操作FrameNode来很方便的操控该子树，将其移植到另一个节点，这样只会进行局部渲染刷新，性能更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Lg30vb0BSdiqToZBDJ4Icw/zh-cn_image_0000002812744928.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AF9B32D39820ED6E2E287117408852C6794396106A453E36633184699995399)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/NH--GEA4TSqDf1kmaElkDw/zh-cn_image_0000002815737880.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A0502345194B20CEC713CCED0C9144634C783AD83BAC917DF6EA7F87AE72143)
 
 ## 组件动态添加、更新和删除：
 
@@ -295,7 +295,7 @@ App广告有一种场景是列表流广告，即在应用的列表流中穿插�
 
 这种广告的布局和内容在开发阶段不确定（可能是图文、视频等形式中的一种），其通常是在运行阶段，依赖服务器下发的数据进行逻辑映射后，再执行布局的构建、内容的加载显示。所以在实际的开发中，应用需要使用动态创建组件的能力去实现该列表流广告。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/QAn0WfrCRsi5VttLrk5ILA/zh-cn_image_0000002840744773.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D860D293C9965098FB326A6D73531E7DBB04DC8A4BBBCBE23DB525C0139372)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/DJA1S8a8Su6k5HtFc71z2Q/zh-cn_image_0000002815577910.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBE7C4BA64EFFF0CBD3FDDBD203CECFD155F22466F19C48321F3588D5DFB6A6)
 
 ### 实现方案
 
@@ -590,10 +590,10 @@ App广告有一种场景是列表流广告，即在应用的列表流中穿插�
 
 1. 以上示例场景在声明式开发范式下的完成时延为13.7ms（根据设备和场景不同，数据会有差异，本数据仅供参考），如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Fu_BR5ILTq2cb0mIL-xSGQ/zh-cn_image_0000002840624781.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=C48A2218D3DCBC2CC576E4958ADB07E50929B9FB28D7C6A8E8E72677A367B5B9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/woTTUbaySfuUxnjOFg2wCQ/zh-cn_image_0000002843857653.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E0CC75D69B697D7E27BBFCA687C116EBE0B21537EED40FC65A189617612455)
 2. 以上示例场景在FrameNode扩展模式下的完成时延为6.1ms（根据设备和场景不同，数据会有差异，本数据仅供参考），如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/t4wnTSOIRkqxhpePOW_oDQ/zh-cn_image_0000002812584928.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=660639A743B4FA47D13C96DAF27A83B3120995C59A71C3B82AE248EFAD32745F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/LPjnatiNRMqAop2QLqyumg/zh-cn_image_0000002843777671.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A5CB9E590DE5673272064A576E7EA6F6D220ADC02FF3DC045EEC3B8439822AE)
 
 ## 示例代码
 

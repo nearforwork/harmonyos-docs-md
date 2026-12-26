@@ -30,7 +30,7 @@ ArkWeb同层渲染特性主要提供两种能力：同层标签生命周期和�
 
 **图1** 同层渲染整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uzwVpyysR3qZSO6TOlGgyw/zh-cn_image_0000002812585176.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC53ED6B21CDEBEB67373AD9F261607CC255FE8C3AEBF20E45859D235256E441)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/23waPMn7QQC2CC51fgPWtA/zh-cn_image_0000002843777919.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC57928069D8200E98359F64200ACBDB8C0602FD6CDF63910C018AC9262255A)
 
 ## 规格约束
 
@@ -130,11 +130,11 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
   **图2** 未使用Stack包裹，TextInput的位置错位
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/2hNH4aTFT7mXABUGtquevA/zh-cn_image_0000002812745178.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=8117716172C0B28216E56B5DCC911D4E40A1A69BD3891492B21AC192008598B9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/eyDPXbyzToibp8t--lJjEA/zh-cn_image_0000002815738130.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2BC148A168BD87EBA3E0EDAD2D83F225AFBD6C8F736AB670AC6D7443C40EE1)
 
   **图3** 使用Stack包裹，TextInput的位置正常
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/W_mCoy3LSm-zFVh08ruD-Q/zh-cn_image_0000002840745023.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=453EE2AB6AAE9861931D658759E0EE13A56620E11F2BF64E74DE720AE38F4741)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sZhS8CzXQC6I1RW8vk5FuA/zh-cn_image_0000002815578160.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08A2C4C9C1E46EE7905F51C3E23C3EEC923642CEDDCE32DB87903099B136B1A)
 
 ## Web页面中同层渲染输入框
 
@@ -142,7 +142,7 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
 **图4** 同层渲染输入框
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/DmieE2U9TzK7xEwbpkljNQ/zh-cn_image_0000002840625031.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=699BCD44635A0AF2B3691BCB458EDCF83EDDCE313B9E30B5D9A739C178EC97DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-LcTjQgCSzqrGIfYfuRRbA/zh-cn_image_0000002843857903.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=06861CE5BF0E791BE7711E3DED210BCB33938BACAD5ECACDD3E1A0DE5AE2A7C6)
 
 1. 在Web页面中标记需要同层渲染的HTML标签。
 
@@ -1077,7 +1077,7 @@ struct Page{
 
 * 实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/pBRTCOjZRAGt1aXxFTckng/zh-cn_image_0000002812585178.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=01D3B8194FEB3019ABE19C0FAEDC0197F3E4D55403B43214485E5AA5B6D78C98)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/l7dUtltQTbS482-htIEdiQ/zh-cn_image_0000002843777921.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D0804A4E31817A2C3746A53C6FD7C0D11D5B96477F2CBBDE6783788E6A793B)
 
 ## 同层标签设置为最高层级
 
@@ -1375,11 +1375,11 @@ struct Page{
 
   未设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/PBt62NhURTiFGw14LitZ-Q/zh-cn_image_0000002812745180.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB0DC77851F481861E34C8115DA19FAD88231A669F0E3A47E856929B9A476B99)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/M0gFZ0xDRz-farwNBdw6-Q/zh-cn_image_0000002815738132.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD9DDF97D7E4E81D4304B46F916A310BE69E5BCBDA59C7492F8B4FE8BE44715)
 
   设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/qA2QA92MQz2Le2Ngf_Mb4A/zh-cn_image_0000002840745025.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=1849CAF7A844BB773839BD29F831551BFC251B13D087887F90F1A4C1D8974576)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BJseyMYQTgameqOls08IFw/zh-cn_image_0000002815578162.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDDF59A01169F63D5EB41DC6C343BE800F13661D06DA527A8D96FA0259159D98)
 
 ## 同层渲染纹理贴图对齐方式
 

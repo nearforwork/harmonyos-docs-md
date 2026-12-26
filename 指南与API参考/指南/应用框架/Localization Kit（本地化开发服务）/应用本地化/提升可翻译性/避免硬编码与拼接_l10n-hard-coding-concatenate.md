@@ -6,7 +6,7 @@
 
 例如，下图中将"Rain tomorrow"和"Bring an umbrella"两句直接拼接在一起，造成语句大小写问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/lrWzd0eKTfm10E8YWz2eUg/zh-cn_image_0000002840625161.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=C23FFB815F15579BBB7C070294A8CB21C7393FA4210BB4E2F12C7737F66CD7C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/6ar9j0-4QpCkD1DFNUnFRA/zh-cn_image_0000002843858031.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D9E516753D456CA19DAD8B15C2B08412E72D6F078012BFC7C0CE1B27E32849)
 
 ## 约束与限制
 

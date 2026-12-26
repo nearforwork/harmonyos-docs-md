@@ -15,18 +15,18 @@
 
 2. 点击"开发者管理"，左侧导航栏选择"ID、证书和Profile > APP ID"，进入"APP ID列表"页签，点击右上角"创建"。在打开的"新建APP ID"页面，创建应用及项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/zaaqZrJjSGWC_G4sdCH77g/zh-cn_image_0000002812586212.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=C89E5C6DC5A15184C0B90C114D71FF3E235FBD1B6D5E6C11F330C578EE8E1BAD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/DMRrwVZRQSGK6mFvNewhGA/zh-cn_image_0000002815579194.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5155C17A4281FF31C9A754C10A33B6B17CFA607C762663832B524E6240FB6021)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/09uF5-uaS-6qCrPMYqJdQg/zh-cn_image_0000002812746216.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=86179EDCDAD64F2401F8A6C3213C8CAA0626525AB36412ABEB480FE7F3B1D72E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/w7598vz8StaLzLmmmOfT4Q/zh-cn_image_0000002843858937.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5883BF1992928AE4EA7EDED178B2D3A83BAF06D3C4244841DDEF34A55E710A46)
 3. 开通服务，操作路径如下：
 
    * **元服务**："应用管理 > 支付与交易 > 鸿蒙支付 > 支付服务（非虚拟类）> 立即开通"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/p6hkBvJLT32qqmWJwmNcGA/zh-cn_image_0000002840746059.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C37D7DA1948CF66F711F87FBA38BF3A01719DD9A3B3CC7DFFC4583C35BA4312)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/bnNUcaRwS0idu0YdPzop0Q/zh-cn_image_0000002843778957.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ACB2D2CCC102F85F7E29B853D7F101A9857F7ADCCBDB105EC21F9C3548BC273)
    * **HarmonyOS应用**："应用管理 > 盈利 > 鸿蒙支付服务 > 支付服务（非虚拟类）> 立即开通"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/sEiJ6FU8RfK9nSTJlAeEmg/zh-cn_image_0000002840626069.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=C566D2A48344A844CCFDF0DEE867EAF1B3A0D826F2DF410562F317DB56B28A3C)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/_r0Gfh74S3moeVi3OMQPaA/zh-cn_image_0000002815739166.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEE24296A470E73A306B94710663CA794114896C21B35CA88558F1E952ED5B09)
 4. 如涉及商户入网，在服务开通后需要为商户号申请绑定AppID，详细参见[商户号绑定AppID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-binding-appid-to-merc)（如未完成商户入网，可点击"申请支付商户号"先进行商户入网，详细介绍参考[商户入网](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-merc-regist-apply)章节）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/IDnglepFQcOOL3ZCjtTyxQ/zh-cn_image_0000002812586214.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93A8C29409D63D4E8B16A53516E2A31D168EFB58ABD47792B2CC183481D04C5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/V9J830VsTjiPnz0YwAVtHQ/zh-cn_image_0000002815579196.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8B1BF5BC3723295FCB31BDE0306192119CE5AB0B5B220891991F6F2E5C3875B)
 

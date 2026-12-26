@@ -5,7 +5,7 @@
 流转管理入口返回的设备信息。
 > 说明
 >
-> 本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[分布式设备管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager)替代。
+> 本模块首批接口从API version 8开始支持，从API version 22开始废弃，建议使用[设备管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager)替代。
 >
 > 本模块接口仅可在Stage模型下使用。
 
@@ -13,7 +13,7 @@
 
 > phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
-ContinuationManager的[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-continuation-continuationmanager#continuationmanagerondeviceselecteddeprecated)接口返回此对象表示流转管理入口返回的设备信息。
+ContinuationManager的[on()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-continuation-continuationmanager#continuationmanagerondeviceselecteddeprecated)接口返回此对象表示流转管理入口返回的设备信息。
 > 说明
 >
 > 从API version 22开始废弃，建议使用[DeviceBasicInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#devicebasicinfo)代替。

@@ -524,7 +524,7 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/7UuIh-_3RVacwS1fCsYmjQ/zh-cn_image_0000002812588160.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083126Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCC24E87FCFAB63B3D866E2DFBE6725AD0CE23A46C7AFA106EED5E4B691B4C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/cylM7vnvRIeGQGOWcAXv8Q/zh-cn_image_0000002815581130.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101726Z&HW-CC-Expire=31536000000&HW-CC-Sign=553677129E79CE118FB23658F39FFF6C737A5E18CCB85BDE4B4427172C3679E7)
 
 ## 示例2：在元服务中使用动态照片
 
@@ -622,7 +622,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/BYKLdAgHRzW_wp00GZ_YMQ/zh-cn_image_0000002812748164.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083126Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BB148474B062094419C7C0E761603095E1F39802BFECBC3B03E615F49F9BD51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/va7YBctRR-OBgcOWYCEs-A/zh-cn_image_0000002843860871.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101726Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60AA4D35774D21A940C724E4962C8A8713D88E1C7537594AAB057C8B369A49C)
 
 ## 示例3：图像分析功能使用
 
@@ -780,5 +780,5 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/NP_-tkRtQIC3VJo79KOawQ/zh-cn_image_0000002840748007.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083126Z&HW-CC-Expire=31536000000&HW-CC-Sign=451116E496EC1E3154B21C6DB88F9A530204E1518CA3D4467E9EF81BE3FC23A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/WbnceejdQRKjcLNv2epLBA/zh-cn_image_0000002843780893.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101726Z&HW-CC-Expire=31536000000&HW-CC-Sign=19F0F177AFDF37E30C14C7102CA1232FFF4B826B06C001A3B1465A39C520B2D9)
 

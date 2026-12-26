@@ -38,7 +38,7 @@
 
 在夏令时内，本地时间显示建议添加夏令时标识。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/jWMYcHd-QLiD9mz04cqBHw/zh-cn_image_0000002840745151.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D01DB7D335EC37945D8677F5F58732131B592EE755EFA0829C25D09F18DFB0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ubvwB0K_RA-xkO3e1_YKUg/zh-cn_image_0000002815578288.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=9322C4F5994568FC8BB360A520FBFDBD81108C6FFBBBF6E9FFCDDE6A10921CD3)
 
 ### 存储和传输时间数据
 

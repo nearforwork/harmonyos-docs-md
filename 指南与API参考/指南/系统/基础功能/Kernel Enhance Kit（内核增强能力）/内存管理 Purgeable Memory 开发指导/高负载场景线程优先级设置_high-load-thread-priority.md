@@ -22,7 +22,7 @@
 
 下面是一个在高负载情况下，配置了不同QoS等级的两个关键线程完成相同计算任务所花时间的对比图，从界面的运行结果可以看到在高负载情况下，配置了高优先级的线程执行完计算所花的时间更少一些。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/DMPMBr6UTBCLRZTfRJQQqA/zh-cn_image_0000002812745490.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F5075D65BB8FEC40A5EFABA5EDA32104F74C3D704B4FF6B3832099B2A5CA2E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ahohpW7ESxy3iuyaZivgSA/zh-cn_image_0000002815738440.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD1CE117316F5DD2873E7C9B9265AF69B101AB8530D6CE1C8BD94B5375902DA7)
 
 具体实现步骤如下：
 
@@ -158,7 +158,7 @@
 
 计算线程（线程id：39260）设置低QoS等级trace图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/U0f3ySU3SY642_nHvvJZjg/zh-cn_image_0000002840745333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=2059BF9681F3B2F30C578E92C2C0CA8E22A92E123F94540F9E138CA20632E00E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/Fnil1QMKSGmjOvh-pnLKgw/zh-cn_image_0000002815578470.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36CE148EC13640F851846F99D0F4F29047529E665E1D1737DC627DAE5DBCE82)
 
 如上图所示，计算线程执行完计算任务耗时726.8ms。
 
@@ -189,7 +189,7 @@
 
 计算线程（线程id：39204）设置高QoS等级trace图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/QXk9eew0QQu9_ZsAogEEmQ/zh-cn_image_0000002840625345.png?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A18C300700D6D3A567A50A8FC4D6154D47CF986A79B22983D979F7945B2F738)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LJRHQDN0SCyMT9AJPYfmIA/zh-cn_image_0000002843858213.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=D228BFA50DE52307DB02B9EACD3A665833652D2E8706735AB75F75C49D9E33C9)
 
 如上图所示，计算线程执行完计算任务耗时323.9ms。
 > 说明

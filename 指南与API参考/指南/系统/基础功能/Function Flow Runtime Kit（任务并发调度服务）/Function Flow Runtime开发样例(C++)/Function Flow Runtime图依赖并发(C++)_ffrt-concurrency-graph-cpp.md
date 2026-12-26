@@ -57,7 +57,7 @@ task4(OUT A);
 task5(OUT A);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/_VTgjW93Rt6OsjM3x8a5yQ/zh-cn_image_0000002840625333.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F469DE6B1E96EAFFF6AD17BFCEDE87C2546219BCBF9E454F872D4FD53C3B037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/Iz1vfvgsT62KVtcV9bZKXw/zh-cn_image_0000002843858203.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD138276955B940001616AEDBA12DC2E2B2B5C69AAC03A311AF15DE5E100D763)
 
 为表述方便，本文中的数据流图均以圆圈表示Task，方块表示数据。
 
@@ -71,7 +71,7 @@ task5(OUT A);
 
 用户上传视频到流媒体平台，处理步骤包含：视频解析A、视频转码B、视频缩略图生成C、视频水印添加D和视频发布E，其中步骤B和步骤C可以并行执行。任务流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Wf5X5a3LQuuEUGhVJzUYCg/zh-cn_image_0000002812585478.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=425B74A6088575E37BE1F821E24355F118317F2AFDCB49576C1FF69A1D638E16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/MyDgNvrJSLGVW75nad3cLg/zh-cn_image_0000002843778223.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=02ED55563107F39C2383AECB8913F7B2978C91814EA6326D7FE9C2C72216F7FE)
 
 借助FFRT提供的图依赖并发范式，可以描述任务依赖关系，同时并行化上述视频处理流程，代码如下所示：
 
@@ -157,11 +157,11 @@ task5(OUT A);
 Fibonacci(5) is 5
 ```
 
-示例中将fibonacci(x-1)和fibonacci(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
+示例中将Fib(x-1)和Fib(x-2)作为两个任务提交给FFRT，在两个任务完成之后将结果进行累加。虽然单个任务只是拆分成两个子任务，但是子任务又可以继续进行拆分，因此整个计算图的并行度是非常高的。
 
 各个任务在FFRT内部形成了一棵调用树：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FOiklMKoSi2sB-ER3yDZMw/zh-cn_image_0000002812745482.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E713E0983757051E6C1FA83F02EDED0B367F991E211B8ED092F2E551724463)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/uS40g5M3RXqoOU639XE9KA/zh-cn_image_0000002815738432.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=83437D3C7E79C3254E1C9E979F1E46C220D39DA54F652F920180A8324842F669)
 
 ## 接口说明
 

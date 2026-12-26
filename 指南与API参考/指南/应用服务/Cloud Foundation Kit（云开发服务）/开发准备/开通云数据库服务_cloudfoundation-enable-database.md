@@ -6,10 +6,10 @@
 
 2. 点击左上角切换至项目控制台，在项目列表中点击需要开通云数据库的项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/GUntF4KNRZmtaCsbAVMX1Q/zh-cn_image_0000002840625815.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=936F98E33775E5F1419E59E66E694179AAC6412F922971A8C407479AF9877AC6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Qu4kdBpoQKuOQ49ENL34zw/zh-cn_image_0000002843858683.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F37F8591031BD0C427AA5B63A01A1F76715CF47F5B62DF45D16CBF5E41F49011)
 3. 左侧导航栏选择"开放能力配置 > 云数据库"，进入云数据库页面，点击"立即开通"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Pz-2Lut6TlWyNcj43jOVIQ/zh-cn_image_0000002812585960.png?HW-CC-KV=V1&HW-CC-Date=20261221T083056Z&HW-CC-Expire=31536000000&HW-CC-Sign=4056ED12CF01A9E0B868B00C329237E1F5E963B518B8B3753A215CF796133F80)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nMM4eex7SjWH-ELdCNI9YA/zh-cn_image_0000002843778703.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E6C3B869D690C7A56554CC2C97622EFDC7BC6962E1FB110DA98FFF0A6CA890)
    > 说明
    >
    > 如果开发者此时未设置数据处理位置，系统会自动弹出提示框提示开发者进行设置，具体请参见[设置数据处理位置](https://developer.huawei.com/consumer/cn/doc/app/agc-help-data-location-0000002277923065#section154810363471)。

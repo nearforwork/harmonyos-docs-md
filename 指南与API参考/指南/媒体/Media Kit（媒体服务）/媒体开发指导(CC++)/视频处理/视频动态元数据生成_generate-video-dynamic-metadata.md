@@ -4,7 +4,7 @@
 
 该能力常用于视频编辑中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/2B8h_C_eRMK7-cC_N-Jf2Q/zh-cn_image_0000002812585692.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA78717D4A07ACBDB596FEEA123773DD8BBF37208E3262FD2BB2E6995EEDBE1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gFdQDr3_RCCoRA8XqM4MQw/zh-cn_image_0000002843778437.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F3B649942A3730807827D270E66A65E345A1BF8BAB6F509465F2EBADF3F379)
 
 ## 规格说明
 

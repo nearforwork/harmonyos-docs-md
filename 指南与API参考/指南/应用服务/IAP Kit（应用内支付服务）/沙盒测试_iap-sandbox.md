@@ -16,10 +16,10 @@
 
   2. 选择"沙盒测试账号"，点击"新增"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-b_hxepESVW3m1keAI1PeA/zh-cn_image_0000002812586056.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D4EE5C4C3F4DAAF20FA623712C7D935FE95D7D2A4E66FCE7051097B761DFFC9)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/5ljsJjKoS6WPZZWgKZWMpQ/zh-cn_image_0000002843778799.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0068981D0EB75CEFD76D519C0B3DC149D179E4E2872FDE15F81FF55F4078AE1)
   3. 填写测试账号信息后，点击"确认"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/OCuBseo9TnyWlaiPLow4ag/zh-cn_image_0000002812746060.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE1FF347B7F7E15078670219F94D185B2A03655D45FD7990E65300BC0CF9B63)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/9eRgLySRSgCED3N0NrvYsA/zh-cn_image_0000002815739008.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=285BF4A808BAD3FAB4A330D66AF6CD7B3E814EB727686DA875217CEE0A9AD8FD)
 
   > 说明
   >
@@ -57,7 +57,7 @@
 >
 > 如果未显示截图的提示页面，表示本次交易未进入沙盒测试环境，继续测试会实际扣费，请参照[沙盒测试能力未生效自检](#沙盒测试能力未生效自检)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/yPM2Xf_GR1yVmuOS247m3Q/zh-cn_image_0000002840745903.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=45415D65BAD571FBAFD88CF0351D17D2652DC758E1AAA7BEEB6FB6058FF3E889) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/fk9nnJkiSDqhk5bVPYgoPQ/zh-cn_image_0000002840625913.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB8211D2B4BD11446475A819C80D89CCC3C2B08029829F28CE484D5EC227FC10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/K-T_wPlwQjOvWk2OgBBIuQ/zh-cn_image_0000002815579038.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBC1D46730CA9F9CB54EAE2FF13DB2960BEDA489F0A0A437FD0C8EAB48CC5E36) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/0HIFIh9GTK2zl4HizWVzVw/zh-cn_image_0000002843858781.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB7CB2C0502529DBCA018403742023EA1CB19139CDB105779DF748C27EBCED5)
 
 ## 测试自动续期订阅商品
 
@@ -73,7 +73,7 @@
 
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示语，支付结果页也有沙盒环境的提示语，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/BQVJxt4uQDu7l_Bugd3KPg/zh-cn_image_0000002812586058.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3ACBBC49B3418869630BB2ED17C2CD257A3EFD7079FF39AEED17A968109636) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/khI2VVT8S0WaG_TV-CbtNA/zh-cn_image_0000002812746062.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A7F90B624F502FABB84F819D31ED08E53F11C2ED3938A2C57C03355FEAF2AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/e3ovMiuWR1Gpp0Es5AEizQ/zh-cn_image_0000002843778801.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE5A74E131360D9C114D29852E78C49A150B1CEB0FC7810D4B74B88AB05B9B6) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/_HuAKkeRSLenCG85wATq4w/zh-cn_image_0000002815739010.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0C1C13D09F270DA9DF07708AB2DFE0E661E51BA7C07075BE149F7C7C3517AD)
 
 ## 测试非续期订阅商品购买
 
@@ -85,7 +85,7 @@
 
 * 沙盒测试拉起收银台时，会在收银台展示沙盒测试提示，结果页也有沙盒环境的标志，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/d4ct9nJGQv6tZh2fA6Dp0A/zh-cn_image_0000002840745905.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=545DD12CA80935EA9D82F5DF5C5F9A392C25AF229DA8CE8FBAB01F451B9E12A0) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/n3zTLdorS-OZBQ0HPZw39Q/zh-cn_image_0000002840625915.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=0365C49DFF67FAA567DC674051B22F7E088A962902A4FDD82D185C181AE30785)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/gqDxWEw4TDCXFLi14bAURA/zh-cn_image_0000002815579040.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE361AF1AAD44AEB1E6877FE5DF31C0D902F23C6545ED8D8E1B978037033446B) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/nJPR4gp8RSyBm94Imw6oVA/zh-cn_image_0000002843858783.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB48E92E69577790F89CAEA5CA5D6DAE8F5185BDD4BD0BCE52BAF56EA79E2797)
 
 ## 测试退款请求
 
@@ -97,10 +97,10 @@
 
 2. 点击待测试退款请求的沙盒订单，跳转至详情页面，点击"对订单有疑问"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/sVY4_CSTSBykAYr2-cbC6w/zh-cn_image_0000002812586060.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9354F32D6FAA54CC36E244517E6F1BCFC0BD020D7712909275BCF283C5AF5C4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/h-TLYYaEQsuRcJ0GVctl2w/zh-cn_image_0000002843778803.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B026517C70EA7FC62ACE5A6BAFA89956021009487DC7DE4841988EF59C32BE37)
 3. 在"对订单有疑问"页面，点击"申请退款"，选择任意的退款原因和填写任意必填资料后，提交退款申请。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JHFLjHS6R4CNiKcyljI-Mg/zh-cn_image_0000002812746064.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDF597C6A8757BE1DBC37D71AA85A6B8E486CED023B7041454E587C25A4CF6E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/V4oUrGpIQBeSxHggj1cUHA/zh-cn_image_0000002840745907.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB37E1F2EEAADB787C0CB669834D4FBC1704AC4F9E6067B413B2D19A9BFDD960)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/CAKUzCEtRAuix6knD5uA3A/zh-cn_image_0000002815739012.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1180CD607B81EC50BFA3481D1D9EF2910025B63D8D31463544D97443FBC0AA7)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/mxPd6gPyRXCSR7wY47zfqg/zh-cn_image_0000002815579042.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=31FC0E79B7B6B365EB88E444D446F45A592881B933EC81706FB8BDED66CEDBBF)
 4. 退款申请提交后，IAP服务器默认跳过退款审核和款项原路退回流程，自动同意该笔退款申请，同时给开发者服务器发送退款成功事件通知（NotificationSubtype：REFUND_TRANSACTION）。如果开发者配置了沙盒环境服务器地址，则该笔通知发送至沙盒环境服务器，详情请参考"[事件通知配置](https://developer.huawei.com/consumer/cn/doc/app/parameters-0000001931995692)"。
 
 5. 开发者收到退款成功事件通知后，在测试环境中模拟应用内对该沙盒账号进行权益回收等操作，以实现测试目的。
@@ -113,13 +113,13 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站，选择"开发者管理 > 用户与访问"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/e2SP6IBOQ-yk-zz54ST5sw/zh-cn_image_0000002840625917.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F25C60B25DA20D7F8998088F783769FDA52EF3F57CE8A2AC3AB0B052F15E20)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kBR5oluUT22QFakklbUXQQ/zh-cn_image_0000002843858785.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4205DA0149E96AF8F51D42895B166CC4986B8981E6BF54994364ADD536A78A3)
 2. 左侧导航栏选择"沙盒测试账号"，勾选对应的测试账号，点击右上角的"清除购买历史记录"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tX3DLv1XTqyRT6la_3iQKw/zh-cn_image_0000002812586062.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF4D0A5BD6414CA42838046506CA96D6E3BAF328AE753F9A4E71D4092EA7266A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/OszKa3-RTAe2gZ-1_enoXg/zh-cn_image_0000002843778805.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9314762FB696F05B1D8E2C20736DFDC70DCBD56129120D717C2334FCD080425F)
 3. 在出现的提示弹窗中，点击"确认"按钮，随后该账号在沙盒环境中产生的购买历史记录将被清除，此操作无法被撤销。如果该沙盒账号的购买次数较多，则清除其购买历史记录可能需要更长时间。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/8vqtLCnhSLubhDiOF3COlg/zh-cn_image_0000002812746066.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD5596976346B0259AC2EEBE249026802B252F49CA7125BC6E19B1D8C746000)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aaHM9GDXQWapQP6mNdv9_Q/zh-cn_image_0000002815739014.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B342A5E6455102A3C98F1082406FDDAFAD25270C5EBB67794DE42291907A25)
 
 ## 测试商品购买失败场景
 

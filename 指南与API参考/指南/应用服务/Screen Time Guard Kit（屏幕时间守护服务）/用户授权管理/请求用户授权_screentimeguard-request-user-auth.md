@@ -6,11 +6,11 @@ Screen Time Guard Kit支持对用户设备的时间管理和应用限制，因�
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/qMl__QGNSMyI-t8ckV_KMg/zh-cn_image_0000002812586308.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EB3BFF388838F413A4B2BC239AD33D8C8200EC012198DC2FC408F05130F869F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/sdsvHRLwRl6TKAe7bnt9tw/zh-cn_image_0000002815579290.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD16FFDF295A84C6FD0E096ACB052AF5A14468A58417F251213C9958E5C9BCC5)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_UlBaWMyQwmU0OlmnaNzHQ/zh-cn_image_0000002812746312.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=74803F1F66CD2F43EE7F6E88593D5B5D2776C4F72F3EF234512D8495777C4A50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/VP7itv9USse7NcWr0IW-EA/zh-cn_image_0000002843859033.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C53FE0DE37F102ADE916981213BBAF6230880C0855B3E1E1DCF3E118A6ACC7A1)
 
 流程说明：
 

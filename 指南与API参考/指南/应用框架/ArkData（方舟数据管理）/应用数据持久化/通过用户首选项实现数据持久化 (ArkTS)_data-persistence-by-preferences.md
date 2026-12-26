@@ -12,7 +12,7 @@
 
 **图1** 用户首选项运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/DJJ71WwZTe25D4WTabzwPA/zh-cn_image_0000002840624003.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5B7C23DDD8BC818402D12495D9C4F06771126E89D7C8B01BC9C7892ABA629D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/NIFls48DRL-sD0wytT4EAQ/zh-cn_image_0000002815737106.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DC52E78D2FD662087FDCEF4CC95A9F54469C1566DBA6B0B21D025319F9E035)
 
 ## 存储模式说明
 

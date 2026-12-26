@@ -102,7 +102,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/VKNv9h0gRMmB6tOFvHM4kg/zh-cn_image_0000002812744330.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8BB2F5E92C6608001981D6613F30E5566B965E36883B276125DE5949FC8F8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/cHsk9MmgSaSwv1Lzyn2U-g/zh-cn_image_0000002843857053.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3862B1641A0E763FC96B0A4DA3BF4B7622F5E5D4A97A1695E4B67077D03B719C)
 
 在上面的示例中，@State仅能在初始化时接收info的引用，改变info之后无法同步。@Prop虽然能够进行单向同步，但是对于较复杂的类型来说，深拷贝性能较差。@Link能够接受传入的引用进行双向同步，但它必须要求数据源也是状态变量，因此无法接受info中的成员属性region。@ObjectLink能够接受类成员属性，但是要求该属性类型必须为@Observed装饰的类。装饰器的不同限制使得父子组件之间的传值规则复杂、不易使用。因此推出@Param装饰器，表示组件从外部传入的状态。
 
@@ -192,7 +192,7 @@ struct Child {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ljloptVZSFK-ZBXfKZUvcA/zh-cn_image_0000002840744173.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB41A461077BAAA53D2F3463354A76FD78B9E9F69CC3E4327CBE9A6822A176)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/CdYNaAsnSfSfZNoWRs8-1A/zh-cn_image_0000002843777071.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9A6B987316D284173A995E0C9E123E0DE31E0EC67AB57983CE79C0BA5575922)
 * 当装饰的变量类型为类对象时，仅可以观察到对类对象整体赋值的变化，无法直接观察到对类成员属性赋值的变化，对类成员属性的观察依赖[@ObservedV2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)和[@Trace](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-observedv2-and-trace)装饰器，也可以使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)将该对象变为可观察对象。
 
   ```TypeScript
@@ -272,7 +272,7 @@ struct Child {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/pY6yPLVFT0KGaVs5aLqoOQ/zh-cn_image_0000002840624181.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=94C1EAAB63705A524378FF352BBBBCA5811CE6B0B5500731B38665F59689A435)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/_bZMnX_6So-I3ahIzAtpyw/zh-cn_image_0000002815737282.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA7B410EF9EBA2056B4E44D2E8BE30FFD7F95C9237E7D7E40F2403FC0B45951)
 * 装饰的变量为简单类型（string，number和boolean）数组时，可观察数组整体或数组项变化。
 
   ```TypeScript
@@ -354,7 +354,7 @@ struct Child {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/zKMZwjpeR2WoqlbHRq1_mA/zh-cn_image_0000002812584330.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=0532D5D09B60F2E350FC1B0A77A088C34E8105B8E9E777FEC0893DB48BA7F5CA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eh04PZo_Sv2z3qQIkTdctQ/zh-cn_image_0000002815577312.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=188AC7A64CE662FD2685E87C24F05A6FD17F4A547F3F59BA2EB5B3E48B24A4AB)
 * 当装饰的变量是嵌套类或对象数组时，@Param无法观察深层对象属性的变化。对深层对象属性的观测依赖@ObservedV2与@Trace装饰器。
 
   ```TypeScript
@@ -469,7 +469,7 @@ struct Child {
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/c6EKiqVxQgGLQ3_XmTD2OQ/zh-cn_image_0000002812744332.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3CCC0C3CDAA025431BC576B8EEC42A41E222F2A268CB4975F7E38700C42FA4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/fXjHHBH7TsuEGWdZnbCrEg/zh-cn_image_0000002843857055.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=77E3EA17DD500648B1DE8BFF13956B8EAF18677CBDDFF2FF4980FF524DA22DCB)
 * 装饰的变量为内置类型（Array、Map、Set、Date）时，可观察变量整体赋值和API调用的变化。
 
   |类型|可观测变化的API|
@@ -671,7 +671,7 @@ struct SubComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/W3azOIPySISsKV_nrCijWw/zh-cn_image_0000002840744175.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=28CA85107923DFC3182D5D4E2E656B9311C3401D2988CCA38F20644E1A63D5A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/O7FjIgCHSgemPEWQYsLbFg/zh-cn_image_0000002843777073.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=27B544B425B5E0CA3433CD04989E823EC08F3993C553F6E02E37A4E5E7B27BCB)
 
 ### 装饰Array类型变量
 
@@ -742,7 +742,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/DykEzrZlTki86yGtJWxE9Q/zh-cn_image_0000002840624183.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F33D8B31BE5EC40A273D36D6538C0E3EAA00E29436063D075CB264D1AC8A6DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/xdriBGx_Q4G4aTewquHtrA/zh-cn_image_0000002815737284.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B1E9695796F377B5D7CA6CC02C58FB727FD764EFE79E3D421FE48117B48C11)
 
 ### 装饰Date类型变量
 
@@ -809,7 +809,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/8K65UeNcTManEo5pd22fNg/zh-cn_image_0000002812584332.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF41D07A3B1FE15C0F957A0DA33EDD339DB47DDA76027FB2ABEC47DB92AAEA1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/vFz_I_5-S5i0VL-7TVddEg/zh-cn_image_0000002815577314.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=D118A4C84D366702E45703033EFF2A56CD0AFEB4B31F766CE16AD0E09F00AC8C)
 
 ### 装饰Map类型变量
 
@@ -890,7 +890,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/BgUSYrH_SYuAqoTRSae0Tg/zh-cn_image_0000002812744334.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=2900A990A5C3A710B200E011E014DE41E35483D3A6EB84E93543A497C5AB0E4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VwYBtc_4TN2DG2cjf5wR9g/zh-cn_image_0000002843857057.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=72BCCE80C74C1079F5281ECAE136BBA83FC72853C9E9A3D7E3C9C10DA45D06A7)
 
 ### 装饰Set类型变量
 
@@ -961,7 +961,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/EQUX8Io9ROSgQ_yx3gq6lg/zh-cn_image_0000002840744177.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8259A29DB6E46ADD69355B8D5AC4035D10D6122648A2A92E7718C722FC9B900)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LObnw9dOQHSep1Kq0K-4bw/zh-cn_image_0000002843777075.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=7530EA40A88A0AF391E7B6A32D0DE0792BDF7E59CF44D6ABC2FBCD56763F1728)
 
 ### 联合类型
 
@@ -1003,5 +1003,5 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/HBlZ2OpQSYC-MNcOO7Qw-A/zh-cn_image_0000002840624185.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E5210DD35D962F296182E711125443368D53F477647C8C9DE03F653A598F53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/HDt2IjU2QQWg5GkfWY94Yg/zh-cn_image_0000002815737286.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=83727B05F02B54CF0CA4E2ECE7AFD07975328FB85D377E7F8898280EDDBCB1A7)
 

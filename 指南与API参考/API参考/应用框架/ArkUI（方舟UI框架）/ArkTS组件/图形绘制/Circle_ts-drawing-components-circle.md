@@ -156,7 +156,7 @@ struct CircleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Vnr7DN4kTtaUzdfvHSw6aw/zh-cn_image_0000002812747276.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4EC48DF28F48C21DC66F25E87145C4E265C97455B1FF6D085D930360609DAEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/exg-FUmvTHahZ5NeAH0-ww/zh-cn_image_0000002843859983.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=08733DC142CECDA0CB8EEFBF4C4582F09D3BD4A335C5F3B65AA84D89DCFAA25B)
 
 ### 示例2（宽和高使用不同参数类型绘制圆）
 
@@ -182,7 +182,7 @@ struct CircleTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/AKyITNyCT8qb-1QxGkts8Q/zh-cn_image_0000002840747119.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=93399F9D4BB14DD1B695B1118EEC5BB952DE39A4DD3E144E7A6A0EC53C0BF939)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/9c-vqJqNR6yYYQ1exYk9kg/zh-cn_image_0000002843780003.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9D84997BE0B4C2F106ECB1B5CC8A0926FD27EC5969D544BC8A2BC4F4713E72)
 
 ### 示例3（使用attributeModifier动态设置Circle组件的属性）
 
@@ -222,5 +222,5 @@ struct CircleModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/HDCov9bIRDOnxmwUYoH4Ew/zh-cn_image_0000002840627129.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA9D9D952B18F3A158E0B61C67E308B119637157FC772ED6EB4F90A31D508F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/nWOlgjAyQhm__xbF2-tvzg/zh-cn_image_0000002815740212.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB85D34F5F6998D8F5D61146A8E165161A64893D5AA35BC5469B020DCC916E16)
 

@@ -161,6 +161,9 @@ getMainWindowSync(): Window
 获取该WindowStage实例下的主窗口，该接口为同步调用。
 
 调用该接口前，建议先通过[loadContent](#loadcontent9)方法或者[setUIContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setuicontent9-1)方法完成页面加载。
+> 说明
+>
+> 抛出1300002错误码时，表示主窗口未创建或已销毁（窗口状态异常），应停止使用该主窗口。
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -268,7 +271,7 @@ export default class EntryAbility extends UIAbility {
         windowClass = data;
         console.info(`Succeeded in creating the subwindow. Data: ${JSON.stringify(data)}`);
         if (!windowClass) {
-          console.info('Failed to create the subwindow. Cause: windowClass is null');
+          console.error('Failed to create the subwindow. Cause: windowClass is null');
         }
         else {
           windowClass.resize(500, 1000);

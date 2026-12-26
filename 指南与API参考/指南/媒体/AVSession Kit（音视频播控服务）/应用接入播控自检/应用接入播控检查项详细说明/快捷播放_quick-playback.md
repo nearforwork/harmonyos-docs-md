@@ -19,7 +19,7 @@
 
   4. 最近播放过的且已销毁的应用信息（应用已接入冷启动）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/IP5oG9OHShut4_Rlkb-3TQ/zh-cn_image_0000002812745626.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D96DE6A02A097B71C42690A0D0E63E51042351FB5C3AE8C2591CFAA3D8D3598)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ObnSfU1cTqW0NNR6UVsi-Q/zh-cn_image_0000002815738576.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=74B0C6BD2F2E0A495635AB791933C0062B4AD8AAD92D068EB81AF6367FCBF8A9)
 
 ## 历史歌单/歌单推荐
 
@@ -42,5 +42,5 @@
 
   如果用户开启了 "[播控推荐服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-recommendation)"，歌单列表展示 "为你推荐"。最多可展示 8 个基于算法推荐的歌单。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/DKo7JMg0QHG8Bs_N8rmlNg/zh-cn_image_0000002840745469.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=915A5ED74266A30B0FDCC9831B6534E21EE5BB0B4AF2C66DC47F1D73405720B4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/i0u17942T5-RJrcGsOi-Ow/zh-cn_image_0000002815578606.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA9EF253848B50389B3B900697567D7D495486EFB1F6BB57DB0325F29A2E87EE)
 

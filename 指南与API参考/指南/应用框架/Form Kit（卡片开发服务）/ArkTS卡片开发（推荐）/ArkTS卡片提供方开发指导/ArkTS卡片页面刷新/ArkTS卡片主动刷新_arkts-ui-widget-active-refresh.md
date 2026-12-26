@@ -186,7 +186,7 @@
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/UoUjFpvYTeaGsXkFT92iPg/zh-cn_image_0000002812585242.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=570F44BB7EED2A45B9207516274490DE0CF9F198E73D3241F0DF94060AA755B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/GyfXsb3tSYSTjNoVKNyvbA/zh-cn_image_0000002843777985.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9D1B82E8C5D742309E4A964EFC16FF1C3570D6984E46863B662EB9EE519793)
 
 ## 卡片提供方批量请求刷新卡片内容
 
@@ -287,7 +287,7 @@
 4. 在UIAbility的界面中添加两个批量刷新按钮，点击按钮后通过reloadForms或reloadAllForms接口，批量触发FormExtensionAbility中的onUpdateForm回调。
 
    ```TypeScript
-   // entry/src/main/ets/pages/index.ets
+   // entry/src/main/ets/pages/Index.ets
    import { common } from '@kit.AbilityKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { formProvider } from '@kit.FormKit';
@@ -355,5 +355,5 @@
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/_e3Ww6kGStSYANrP8jJR6A/zh-cn_image_0000002812745244.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7828245338018DB982CE434846626630EDCFB0992D5A5E07F53F34C1DBDA03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/vYGQ38dmS3SDjmH_PWSFvg/zh-cn_image_0000002815738196.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16813AA80CF1A3CE26E117EBA97C3BC27919B9C26184AF1649C0AA71E9A1F8C)
 

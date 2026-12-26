@@ -14,7 +14,7 @@
 
 **图1** 自定义手势判定流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WrV6ZnKUSSS5Qw1hMG9dnw/zh-cn_image_0000002840744689.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CEB7503525E054932A9253D5F5EB8675316FF1CE0616518B5A45ECADE658E52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sugNlvgZTpW3u9BlKxWzFw/zh-cn_image_0000002815577826.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A809C5CF9DC789D958E596BECAA4D7F67A22B8C3C9BEFEFE38819F322F185A)
 
 自定义手势判定涉及以下接口。
 
@@ -27,7 +27,7 @@
 
 **图2** 示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/0c9svpJYTA234XPKyIwF6g/zh-cn_image_0000002840624697.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DB525FD7D29E2A193533343070A769F85FED4E9F222A6F66F2CBCBE6A3B69CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fD_6KXPyRgqiT0eK62GxKg/zh-cn_image_0000002843857569.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=C01A156EBADEBE1CD7645BFE9CF1280AE1CC1E6E83B149979C91868CE01C448F)
 
 1. Image组件设置拖拽。
 
@@ -158,7 +158,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Soj_Pd9ORdOpKeQ_MfSnEA/zh-cn_image_0000002812584844.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B012240837018FEA1C6364DC13DDAF7F8CAE9C129BE65EBE6051F063377088)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/xkbYeZh1QReggYwWIrjtVg/zh-cn_image_0000002843777587.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=E143AF8BF88ECA4391E756FD801016485566288770365B7C881CEDBEDA2C03CF)
 
 ## 手势并行动态控制
 
@@ -166,7 +166,7 @@
 
 **图3** 手势并行动态控制流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/w09Rv53IQEaLxbPu3zzHDw/zh-cn_image_0000002812744846.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BE0D3256DDD587904927A4532E192AFA0F6A62CA06547CEA8E4B217DEA2EC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/bCXh-G_kQoOndGMARC_kww/zh-cn_image_0000002815737798.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FDC18A96F5FFE4DBEB7C604105C0831C6D12729EFCD502559C731F3A266C6BD)
 
 手势并行动态控制的前提是手势识别成功，如果手势不成功则不会产生手势回调响应。
 
@@ -964,7 +964,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/z0Od8gsMQLGrOvEjRy1rCQ/zh-cn_image_0000002840744691.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5B7CB0655077182DE3866655D0C4B038D9339117B666E18289C12296171D84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/0bOiKz-hQBuW6nsMAeD7Sg/zh-cn_image_0000002815577828.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=307960DC75F4D21EA5D81CF2BE62559DE13B719B02CA1E3F513145C61ACF5764)
 
 ## 自定义干预事件和手势的收集结果
 
@@ -980,7 +980,7 @@ struct Index {
 
 下面通过示例介绍如何实现自定义干预事件和手势的收集结果。示例中构建了如下组件树。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/dBJbMOAOQlygftKjK3Dqsw/zh-cn_image_0000002840624699.png?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14B79F7E7FE888FFE8D6BABFFEA7E58EB4CD5DADB41B944246BFC6371393D51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/5ih1oJBITfiiTEOhuWgXtQ/zh-cn_image_0000002843857571.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7D33DDA03FD621A869D4E8F9714AEC13DB9BD18B6B757F80B6A8D8D49664F0)
 
 Button1未绑定点击事件，Button2绑定了点击事件。当用户点击Button2时，innerColumn上的onGestureCollectIntercept回调会对触摸识别器进行干预，阻止触摸事件继续向outerColumn透传；点击Button1时则允许正常透传。
 

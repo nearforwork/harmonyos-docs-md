@@ -62,7 +62,7 @@ mailto:someone@example.com?key1=value1&key2=value2
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nzWR3Hr3RDqSIdytTFAtrg/zh-cn_image_0000002812584128.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=156A9CA6241FFDF27E891034817F825C0CDA911F6920BF12D28F78C9B4D77853)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ZS1w8FUTTSKEWqmu28Estw/zh-cn_image_0000002815577110.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBB746FAA8D243B7905BC3E84B6E1597873DF509692E42F561355CB184E2A02)
 
 ### 从应用拉起
 
@@ -91,7 +91,7 @@ struct Index {
 
 实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/a-yfr9aUToCc4EXTR9vgqQ/zh-cn_image_0000002812744130.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB679BF6A00C9E7E34A22E49A8021913A2B12C2477E6D0D0CFC16C16E9EDA1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/2iqay1WCTG-trBjF4xAKhg/zh-cn_image_0000002843856853.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=95872F8E2F37C73F2F58658BC30AF537AF70FCC2C477F39A606CBDE8B8C52D09)
 
 ## 目标方开发步骤
 

@@ -39,7 +39,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）模块提供基于�
 
 > 2in1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/m5ZzyrlrSQChPRXQPnJAWw/zh-cn_image_0000002840747665.png?HW-CC-KV=V1&HW-CC-Date=20261221T083151Z&HW-CC-Expire=31536000000&HW-CC-Sign=4019CA5C4096CD98E67476D4CD00173035AF4A9E9206C0B6A73BC7ACA95407FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/QdtePj-KRAi-gKjNh6dquA/zh-cn_image_0000002843780549.png?HW-CC-KV=V1&HW-CC-Date=20261225T101737Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D00BED6807F5FF63164B1867317156E9B187D25C49EF4465343554A9393091)
 
 ## 导入模块
 

@@ -8,7 +8,7 @@
 
 兼容JS的类Web开发范式的方舟开发框架，包括应用层（Application）、前端框架层（Framework）、引擎层（Engine）和平台适配层（Porting Layer）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Wd5KWBuVSIalLLXlDn5NqQ/zh-cn_image_0000002812744976.png?HW-CC-KV=V1&HW-CC-Date=20261221T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBFF3B3D26DB541CDC3D9F27208AEC0BEB8D4DFF62BF8B6C750E89343F24805C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/mtLHwZdKQxK_jpJky3FL7Q/zh-cn_image_0000002815737928.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=9229CF3B20E996B0AB75EAED25458FEEFD52D9386664B2B70DD18A22005A31C8)
 
 * **Application**
 

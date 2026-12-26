@@ -6,7 +6,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/ACwzjmoyTwyNoUJ-nQA0ng/zh-cn_image_0000002812746008.png?HW-CC-KV=V1&HW-CC-Date=20261221T083100Z&HW-CC-Expire=31536000000&HW-CC-Sign=E455664C78424419BDA2FC2F46BB93BFD73CD55C78E9B589636971D0308EB9F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/BOT55KxYSj-4EG0c2NaXGg/zh-cn_image_0000002815738956.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B78251E461B7F75D610D28D0548FF32995E1281DE5128F90D3CC67374F1E2A)
 
 1. 玩家启动游戏。
 

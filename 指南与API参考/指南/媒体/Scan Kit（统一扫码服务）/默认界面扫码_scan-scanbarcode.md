@@ -11,7 +11,7 @@
 
 默认界面扫码UX：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/p_cEgYlPRPiFnzjI_OAZnw/zh-cn_image_0000002840625559.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE88A890EC8BE6AF85D813E14B75DAB330ED06243E6ECD0A6FABEDE759B6D72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fGCJ0EhpTHOxVS2jO05wqQ/zh-cn_image_0000002843858427.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE9CE6C007588A52118A90DC56CBE2A9A8AC3FE7EB95668FDCA71642D19EBDC)
 > 说明
 >
 > 1. 系统首次使用默认界面扫码功能时，会向用户弹出隐私横幅提醒。
@@ -45,7 +45,7 @@
 
 使用默认界面扫码的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0TtQtNgRTaimA9VbEr8Ybw/zh-cn_image_0000002812585702.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9DC15CBA5B06129D048490706B62C0A528952A1DEA72CAFE76122DE6429A0C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vQNjhD2UT9mCFRy6xz971A/zh-cn_image_0000002843778447.png?HW-CC-KV=V1&HW-CC-Date=20261225T101705Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4EBB35B4A427F88207E7DE4A5989EB0C6C451985B5963DEACD306D9FFED179)
 
 1. 用户向开发者的应用发起扫码请求。
 

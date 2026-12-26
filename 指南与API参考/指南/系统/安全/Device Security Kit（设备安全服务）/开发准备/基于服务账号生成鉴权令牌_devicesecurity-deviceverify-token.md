@@ -34,7 +34,7 @@ BRNss*****7az5oU7-Zp5g9X2WJVXXX
 
    开发者需要在华为开发者联盟的[API Console](https://developer.huawei.com/consumer/cn/console/overview)上创建并下载服务账号的密钥文件，相关创建步骤请参见[API Console操作指南-服务账号密钥](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-credential-0000002723016406)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/z2Sp7PXwR26F-NrWDxU2qw/zh-cn_image_0000002812585376.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E3B7DEFDEACDE58343B9205529DB27720D67AEBD4700B54BA10BA8DF88E51A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/hpcglf-wQ5CkdkGeZYbkYw/zh-cn_image_0000002843778121.png?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4EB6AAFF0A41A0F61ACF5ED2AA46DE4B278C55DA7DAA9BEE81845D63425FE3F)
    > 说明
    >
    > 您在开发者联盟需要申请开发者级的服务账号凭证。

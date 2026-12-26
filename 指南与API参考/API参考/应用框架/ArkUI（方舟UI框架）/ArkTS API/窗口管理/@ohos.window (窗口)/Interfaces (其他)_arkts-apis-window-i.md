@@ -35,11 +35,11 @@
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
 |名称|类型|只读|可选|说明|
-|:--------------------------------|:------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|statusBarColor|string|否|是|状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
+|:--------------------------------|:------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|statusBarColor|string|否|是|状态栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
 |isStatusBarLightIcon^7+^|boolean|否|是|状态栏图标是否为高亮状态。true表示高亮；false表示不高亮。默认值：false。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
 |statusBarContentColor^8+^|string|否|是|状态栏文字颜色。当设置此属性后，isStatusBarLightIcon属性设置无效。默认值：'#E5FFFFFF'。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
-|navigationBarColor|string|否|是|三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为系统配置的颜色。 HarmonyOS各设备不支持此能力。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
+|navigationBarColor|string|否|是|三键导航栏背景颜色。作为入参时格式为十六进制RGB或ARGB颜色，不区分大小写，例如'#00FF00'或'#FF00FF00'；作为返回值时格式固定为ARGB颜色，如'#FF00FF00'，默认值为'#66000000'。 HarmonyOS各设备不支持此能力。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
 |isNavigationBarLightIcon^7+^|boolean|否|是|三键导航栏图标是否为高亮状态。true表示高亮；false表示不高亮。默认值：false。 HarmonyOS各设备不支持此能力。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
 |navigationBarContentColor^8+^|string|否|是|三键导航栏文字颜色。当设置此属性后，isNavigationBarLightIcon属性设置无效。默认值：'#E5FFFFFF'。 HarmonyOS各设备不支持此能力。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core|
 |enableStatusBarAnimation^12+^|boolean|否|是|是否启用状态栏属性变化时的动画效果。true表示启用；false表示不启用。默认值：false。 **系统能力：** SystemCapability.Window.SessionManager|
@@ -151,7 +151,7 @@
 >
 > 示意图展示了leftRect、topRect、rightRect、bottomRect的含义。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/fU9EBkg5R_CM6a64r7_-2Q/zh-cn_image_0000002812746684.png?HW-CC-KV=V1&HW-CC-Date=20261221T083204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F26C73DEB0005CFF66C2C62AD7E802C1E7D7EB9F997EF4BB6A478FF27A3B798)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pX1aHz-5QIq-NArn_R8egg/zh-cn_image_0000002843859401.png?HW-CC-KV=V1&HW-CC-Date=20261225T101753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE8AD8AA71059373938B8780E7E3E37B9ACB0BA0CF63AFE721BB8DC17447F2ED)
 
 ## UIEnvAvoidAreaVP^23+^
 

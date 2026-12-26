@@ -18,7 +18,7 @@ Video组件支持加载本地视频和网络视频。具体的数据源配置请
 
   加载本地视频时，需在工程资源的rawfile目录中放置视频文件，如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/CVXSdec9RVm0OukZM4_INg/zh-cn_image_0000002812744712.png?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0FBC90C26CB5B23798F4BACF41AD98BE8EBFEF64FAA0259A0A8EDCC7C0F154)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/4dLMVTGIQc-wGi-EZy41aQ/zh-cn_image_0000002815737664.png?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B9618E1001F0E0848B9A710EC1C42A71B8BE25E1AECFF8EDE51CDBA4FB16375)
 
   再使用资源访问符$rawfile()引用视频资源。
 

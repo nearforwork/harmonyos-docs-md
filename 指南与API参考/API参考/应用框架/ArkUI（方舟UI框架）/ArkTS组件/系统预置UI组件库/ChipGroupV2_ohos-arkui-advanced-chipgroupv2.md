@@ -671,7 +671,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/tDIUWLPRSvugW3OCqbiZhQ/zh-cn_image_0000002840627235.png?HW-CC-KV=V1&HW-CC-Date=20261221T083146Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1021819777A246281FC238C3CF1BDED0E3034981F87B25D3233C627DDE32F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/n0dnd7SyTQyHX9KCGWoDiA/zh-cn_image_0000002815740320.png?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB96FA54B6D9B2B7A2A821183F70DB1F45098AE2BDDF92C13CC192919B8AEB7)
 
 ### 示例2（ChipGroupV2设置最右侧自定义组件）
 
@@ -771,7 +771,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/hjynvZwmQ1SYFO9NRuy_9Q/zh-cn_image_0000002812587380.png?HW-CC-KV=V1&HW-CC-Date=20261221T083146Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FBEC2110FED712A52C465E5BA8CA7C8CF1D00F1B0278869E537E56CAE039C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/VyKQ5MePSAepMAnfpEIFwQ/zh-cn_image_0000002815580348.png?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=136B695AB31C2528027023EFFC4131F81D3EA4BD27F44DAFB82104A95EEB926B)
 
 ### 示例3（设置Symbol类型图标）
 
@@ -875,7 +875,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_JCemznpR06gbgkp_WbAQQ/zh-cn_image_0000002812747384.png?HW-CC-KV=V1&HW-CC-Date=20261221T083146Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5BDD6394394D47CD616893D32AFFB4563A0494E3BF6CBE8AA088FD595EA8816)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/QF68sTFKQQuiKACMAKFmhg/zh-cn_image_0000002843860091.png?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8D0E8F51E737FE3BC94CADEC3B76B65F1C9BA2EF6FB5E74E81711C78C3CF4D)
 
 ### 示例4（监听ChipGroupV2内对象类型属性的内部属性变化）
 
@@ -954,7 +954,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/t0hhc7OaSMivbrKOgDSSTQ/zh-cn_image_0000002840747227.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083146Z&HW-CC-Expire=31536000000&HW-CC-Sign=95956AC6FF7A34A803A95C05EC82A835635EE49A1DA52FE18C7642A35A74588B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/gD7RGTD4TOq38tCQZq70BQ/zh-cn_image_0000002843780111.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C713DB6631A56C11C2A14D90B617212CA0FD34B31F9DEB731B6AB04D2747BDB0)
 
 ### 示例5（设置系统材质样式）
 
@@ -1047,5 +1047,5 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/pdf-5FzmT0eNmfiySDpOsg/zh-cn_image_0000002840627237.png?HW-CC-KV=V1&HW-CC-Date=20261221T083146Z&HW-CC-Expire=31536000000&HW-CC-Sign=50FF6A18669DA44128705829836FFB8A1EE98D95A76C8DBED48B50B5F8976377)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/7sE0LLofQAeDxqGqqSxtDg/zh-cn_image_0000002815740322.png?HW-CC-KV=V1&HW-CC-Date=20261225T101752Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C1DFCC415F3702C0EA6C932875A231ED7A4CAD50A32DEF79262DD675F4E8E0)
 

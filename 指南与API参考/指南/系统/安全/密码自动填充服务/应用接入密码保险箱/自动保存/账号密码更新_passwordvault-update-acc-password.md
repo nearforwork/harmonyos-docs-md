@@ -2,7 +2,7 @@
 
 应用界面触发账号密码自动保存时，若密码保险箱中已存在同应用下与本次使用账号相同的账号，则弹出密码更新提示框，用户点击更新按钮，即可更新密码保险箱内对应账号的密码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jBSPyAXrSA-Ub04u6jF2hQ/zh-cn_image_0000002812585346.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=985EB1B618577A8F0D38541DAB244708583AF6E6477A5E1B8969EED419BF5DB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/6eB84cCkQbuiHjvsrNnPnQ/zh-cn_image_0000002843778091.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=1187122DE413249CD8879740F399AA5EB4609D6F49149F7E2B4E17F74429CADB)
 
 应用触发修改密码或使用已经保存过的账号手动登录时，均会触发密码更新功能。
 
@@ -12,7 +12,7 @@
 
 ## 修改账号密码
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ixynjc82QjanWHb4E6BLUg/zh-cn_image_0000002812745348.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=188778887D3D247C0B9613EB039206D8A632738E34460346F3EBDDDD5291E75E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/-VdGFd5ASieViomR_48czQ/zh-cn_image_0000002815738300.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2BC65F9C7E36C12A15A7B4B95975B993B52BB549EF384B07BC8DD6A1DD9A957)
 
 示例代码如下：
 

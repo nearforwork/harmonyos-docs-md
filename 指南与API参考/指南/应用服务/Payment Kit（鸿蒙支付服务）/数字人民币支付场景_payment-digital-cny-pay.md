@@ -16,7 +16,7 @@
 
 数字人民币收银台展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GuCj9nVTQimXRZrW-wX_ow/zh-cn_image_0000002812746230.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7F9CA42C6F08F7FE892151944EB9BDF18E33787C662B8BAEA4A62AC507C87F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/CRv2YeEpSjipxFpyYhKMKw/zh-cn_image_0000002843858951.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=631296EC43D48035F70DF37982C9175959EA00C41E6AD3F2125B887FD1A5D870)
 
 ## 接入流程
 
@@ -31,7 +31,7 @@
 
 开发者接入数字人民币支付服务，可以快速实现应用的数字人民币支付能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1WEaYtTISOq8xmZCtg3wYw/zh-cn_image_0000002840746073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00E7493E82459BAED4ACDCC67DCBDA0168DC784F61825A18A1173F22DE4F4F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/GNOWJgAYTcujWt6wOUSzow/zh-cn_image_0000002843778971.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF2F13D9B3C4EC858795EAD9B02B0A6A8DF39EC519BC1A193A58229F43A0558)
 
 1. 商户客户端请求商户服务器创建商品订单。
 

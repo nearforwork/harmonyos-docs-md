@@ -27,7 +27,7 @@ MindSpore Lite提供面向不同硬件设备的AI模型推理能力，使用Mind
 
 **图 1** 使用MindSpore Lite进行模型推理的开发流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QGFBubtiTjKSbvWxQTIPNQ/zh-cn_image_0000002812586500.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B36A63DE6690A1E6A6879BF6485786AF3E473515186038DB5BBA6E10A16DF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/Jssj4hRIQWmQuriwiXEmMA/zh-cn_image_0000002815579482.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0311DE52796EE9A68810ED03F536DDD6DA8420A1BC6AC384421658D09329624)
 
 MindSpore Lite开发流程分为两个阶段：
 

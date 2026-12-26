@@ -8,7 +8,7 @@
 
 保存控件效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/aVZ0mTZNQ1yVHJsp9JmJPg/zh-cn_image_0000002840625199.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=941F10D44E9C590455EA78E447C6136C24F15CD4B25E529262C55B3E8A10094A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/CG5Lzz2iTwCejsm-ddMLow/zh-cn_image_0000002843858069.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C8197317F1E6FF23921B2D930731F6561D0E22ACF5F26BD9D099BC7B23A8F6)
 
 ## 约束与限制
 

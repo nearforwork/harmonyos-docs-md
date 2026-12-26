@@ -4,7 +4,7 @@
 
 比如网络连接错误，或者其他警告信息，不能仅仅以颜色区分，需要实时告诉用户错误提示和改进方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/6ko7EZo0QlSycW5wfL0QCQ/zh-cn_image_0000002840743995.png?HW-CC-KV=V1&HW-CC-Date=20261221T083111Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB17942193925932E69810B3B9C84416B3A273357C876EF18B07BEE884FF043)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/ayOSALY0SkGU35ikrL6Xaw/zh-cn_image_0000002843776893.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=9238911250BF50AE76F7F61C3EC95C3B525A99717F02B67A3DACF4F20F32C52B)
 
 ## 开发流程
 

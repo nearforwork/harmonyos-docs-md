@@ -12,7 +12,7 @@
 
 |镜像前|镜像后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/1K7BMdwuSem4yB0aAL5JFA/zh-cn_image_0000002812584942.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=82D8C3EBF344190BEB32B904ED8D66E7B4BEC53BB0969322E3A59694FB127869)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/dCUyWSzKRqe4PNz5aR5Y8w/zh-cn_image_0000002812744944.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F1852B88D1F413439C9C425C674D7E9A6F77DFBAAD6AFF25C88E9829785B219)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tCMgCQkLRbWN2DJiubJubA/zh-cn_image_0000002843777685.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=9071AEAF6019CDAC2541B44D0D27D327D30E751BC99B4F41B051B3F1B146272D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/xxEs-noxT-KMxRb-fKWF_g/zh-cn_image_0000002815737896.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=58329F2406EC92E5F6FF0E6A6A3542C57A5D979FEBAF71A14ECC875EE77CC0B0)|
 
 当组件满足以下任意条件时，镜像能力生效：
 
@@ -155,7 +155,7 @@ struct CustomizeCanvasComponentDrawing {
 
 |镜像前|镜像后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/9a1Bl7WYROmxAuYPo1mGNQ/zh-cn_image_0000002840744789.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5162CF6F083460493759463589AD8723E709D665C34B769AF89FA7E849277154)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ZmYOhLW_TmKe5KbElCLjGw/zh-cn_image_0000002840624797.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=8297865EF6826B1F7C61ACE800056723A23E1664D09EB6275108E9A2EF448CF9)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/lrNWL6yiQjKQJSp3TXU0pg/zh-cn_image_0000002815577926.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7089C78A13BA4D6B8224BFAF9DDF1E6E0F179FE21B869A195789E2DF6A345B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/f8tR8RsNRsyYvxyMty1pMA/zh-cn_image_0000002843857669.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A490C9B761E4ACA11320F95F72D405A39D060F0E1C13189BE7A1A830B51180E3)|
 
 ### 镜像状态字符对齐
 
@@ -165,7 +165,7 @@ struct CustomizeCanvasComponentDrawing {
 
 在LTR与RTL文本混排时，如一个英文句子中包含阿拉伯语的单词或短语，显示顺序将变得复杂。下图为数字和维吾尔语混合时对应的字符逻辑顺序。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/dwLtJ4FMRsSj9IcBhcS8UA/zh-cn_image_0000002812584944.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=975590F6D947BFA618316D446CCEC6CC14802E450FFEE838F8EB6D792A8810C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/eyBJBavUSM6RtKsXd4PEvw/zh-cn_image_0000002843777687.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57DE178D52ADFF2BB6F8B3902584599409BBF750651A01BB7E1E4B7CCAC2C52)
 
 此时，文本渲染引擎会采用名为"双向算法"或"Unicode双向算法"（Unicode Bidirectional Algorithm）的方法来确定字符的显示顺序。下图展示了LTR与RTL文本混合时对应的字符显示顺序，确定字符方向的基本原则如下：
 
@@ -175,5 +175,5 @@ struct CustomizeCanvasComponentDrawing {
 
 3. 中性字符的方向性：中性字符无固定方向性，它们会继承其最近的强字符的方向；若附近无强字符，则采用全局方向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/SdEldffSRuORW1g5XEffWg/zh-cn_image_0000002812744946.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E5D28CF9E1E9CDA0D8F1B648521F1E3B9B29D8CC2638BF4FEE4EF61D520FE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/p2jXobegTKGpQVqyu7RJQA/zh-cn_image_0000002815737898.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E48612B3B2234B7B3B0907A1F403ECFB3213EE9D997603E8F81864911D6130)
 

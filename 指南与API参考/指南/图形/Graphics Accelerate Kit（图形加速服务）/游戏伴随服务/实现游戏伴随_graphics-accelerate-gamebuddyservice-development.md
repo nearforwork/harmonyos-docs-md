@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/OUckz9vzT8aG_4RnHh0Wpw/zh-cn_image_0000002812745844.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DFE4249EE86D320F9EBA364593453EDF9DE8FB6172395238864944C5E325032)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/foJOeEyeQ3ajpuZ94HtNFQ/zh-cn_image_0000002815738794.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=050B361C90A5D86214B73CD270D82D2160AD67E828CFC1DA0942603257F65F86)
 
 1. 用户启动游戏陪玩类应用。
 

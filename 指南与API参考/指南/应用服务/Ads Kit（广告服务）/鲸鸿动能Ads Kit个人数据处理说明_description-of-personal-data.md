@@ -20,6 +20,8 @@
 
 在您接入、使用鲸鸿动能Ads Kit服务前，**我们要求您在隐私政策中向用户告知我们是如何处理其个人数据的，并获取用户同意或取得其他合法性基础** 。您可以在隐私声明中显示链接，方便用户查阅当您使用鲸鸿动能广告平台的服务时，[鲸鸿动能广告平台如何使用相关数据](https://legal.cloud.huawei.com.cn/terms/scope/huawei/ads-hmos/privacy-statement.htm?&code=CN&language=zh-CN&branchid=0&contenttag=default)。
 
+若鲸鸿动能Ads Kit服务的个人数据处理目的、方式或范围发生重大变更，我们将通过接入指南、版本更新说明、鲸鸿动能媒体服务平台公告、开发者邮箱电子邮件等方式通知您。请您及时关注并根据相关法律及我们的要求履行个人信息保护义务，如更新隐私声明、重新取得用户同意等。
+
 用户可参考[关于鲸鸿动能广告与隐私的声明](https://legal.cloud.huawei.com.cn/terms/scope/huawei/ads-hmos/privacy-statement.htm?&code=CN&language=zh-CN&branchid=0&contenttag=default)中的说明行使数据主体权利。如果用户对自己的数据主体权利有进一步要求或存在任何疑问、意见或建议，可通过鲸鸿动能广告隐私声明中的"如何联系我们"章节中所描述的方式与我们取得联系，我们会尽快答复并支持用户行使其相关权利。
 
 ### **个性化广告推荐功能的配置说明**

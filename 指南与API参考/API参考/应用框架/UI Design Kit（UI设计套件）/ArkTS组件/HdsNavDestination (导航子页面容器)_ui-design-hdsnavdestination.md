@@ -799,7 +799,7 @@ struct PageOne {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/3CnwUWNJR06y2SkSHrWFZg/zh-cn_image_0000002812747832.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083152Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF66F2F329757A474DB6CAF306DFD3C5A147978EB286F14A0F92AC16A28094D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/_0GtM29cRjyyUAjIwCozDA/zh-cn_image_0000002843860539.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101738Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8F477642D1A47C33BA08A44BF6D392E1F9E3807A01969D11E49FB959D2AC88)
 
 HdsNavDestination更多示例可以参考HdsNavigation[示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#示例)。
 

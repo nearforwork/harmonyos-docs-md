@@ -16,16 +16,16 @@
 ## 接口说明
 
 |接口|功能说明|
-|:--------------------------|:----------------------------------------------------------------------------------|
+|:--------------------------|:------------------------------------------------------------------------------------|
 |OH_JSVM_GetPropertyNames|获取给定对象的所有可枚举属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。|
 |OH_JSVM_SetProperty|为给定对象设置一个属性。|
 |OH_JSVM_GetProperty|用给定的属性的名称，检索目标对象的属性。|
 |OH_JSVM_HasProperty|用给定的属性的名称，查询目标对象是否有此属性。|
 |OH_JSVM_DeleteProperty|用给定的属性的名称，删除目标对象属性。|
 |OH_JSVM_HasOwnProperty|判断给定Object中是否有指定名称的own property。|
-|OH_JSVM_SetNamedProperty|用给定的属性的名称为目标对象设置属性，此方法等效于调用OH_JSVM_SetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM_Value。|
-|OH_JSVM_GetNamedProperty|用给定的属性的名称，检索目标对象的属性，此方法等效于调用OH_JSVM_GetProperty， 其中，通过utf8Name传入的字符串用于创建JSVM_Value。|
-|OH_JSVM_HasNamedProperty|用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为utf8Name传入的字符串创建的JSVM_Value调用OH_JSVM_HasProperty。|
+|OH_JSVM_SetNamedProperty|用给定的属性的名称为目标对象设置属性，此方法等效于调用OH_JSVM_SetProperty()， 其中，通过utf8name传入的字符串用于创建JSVM_Value。|
+|OH_JSVM_GetNamedProperty|用给定的属性的名称，检索目标对象的属性，此方法等效于调用OH_JSVM_GetProperty()， 其中，通过utf8name传入的字符串用于创建JSVM_Value。|
+|OH_JSVM_HasNamedProperty|用给定的属性的名称，查询目标对象是否有此属性，此方法等效于使用从作为utf8name传入的字符串创建的JSVM_Value调用OH_JSVM_HasProperty()。|
 |OH_JSVM_DefineProperties|批量地向给定对象中定义属性。|
 |OH_JSVM_GetAllPropertyNames|获取给定对象的所有可用属性名称，结果变量将存储一个包含所有可枚举属性名称的JavaScript数组。|
 
@@ -33,7 +33,7 @@
 
 参考[使用JSVM-API实现JS与C/C++语言交互开发流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/use-jsvm-process)，本文仅展示接口对应的C++代码。
 
-### OH_JSVM_GetPropertyNames
+### OH_JSVM_GetPropertyNames()
 
 以字符串数组的形式获取对象的可枚举属性的名称，如果接口调用成功则返回JSVM_OK。
 
@@ -79,7 +79,7 @@ cpp部分代码：
 JSVM OH_JSVM_GetPropertyNames success
 ```
 
-### OH_JSVM_SetProperty
+### OH_JSVM_SetProperty()
 
 将给定的属性与值设置入给定的Object。
 
@@ -132,7 +132,7 @@ cpp部分代码：
 JSVM OH_JSVM_SetProperty success
 ```
 
-### OH_JSVM_GetProperty
+### OH_JSVM_GetProperty()
 
 获取给定Object的给定属性对应的值。
 
@@ -178,7 +178,7 @@ cpp部分代码：
 JSVM OH_JSVM_GetProperty success
 ```
 
-### OH_JSVM_HasProperty
+### OH_JSVM_HasProperty()
 
 检查对象中是否存在指定的属性，可以避免访问不存在属性导致的异常或错误。
 
@@ -231,7 +231,7 @@ JSVM OH_JSVM_HasProperty success:1
 JSVM OH_JSVM_HasProperty success:0
 ```
 
-### OH_JSVM_DeleteProperty
+### OH_JSVM_DeleteProperty()
 
 尝试从给定的Object中删除由key指定的属性，并返回操作的结果。
 
@@ -288,7 +288,7 @@ cpp部分代码：
 JSVM OH_JSVM_DeleteProperty success:1
 ```
 
-### OH_JSVM_HasOwnProperty
+### OH_JSVM_HasOwnProperty()
 
 用于检查传入的Object是否具有自己的命名属性，不包括从原型链上继承的属性。
 
@@ -356,7 +356,7 @@ JSVM OH_JSVM_HasOwnProperty success:1
 JSVM OH_JSVM_HasOwnProperty success:0
 ```
 
-### OH_JSVM_SetNamedProperty
+### OH_JSVM_SetNamedProperty()
 
 用于在传入的JavaScript对象上设置一个命名属性。
 
@@ -413,7 +413,7 @@ cpp部分代码：
 JSVM OH_JSVM_SetNamedProperty success
 ```
 
-### OH_JSVM_GetNamedProperty
+### OH_JSVM_GetNamedProperty()
 
 用于从JavaScript对象中获取命名属性的值。
 
@@ -464,7 +464,7 @@ cpp部分代码：
 JSVM OH_JSVM_GetNamedProperty success
 ```
 
-### OH_JSVM_HasNamedProperty
+### OH_JSVM_HasNamedProperty()
 
 用于检查JavaScript对象中是否包含指定的命名属性。
 
@@ -518,7 +518,7 @@ cpp部分代码：
 JSVM OH_JSVM_HasNamedProperty success:1
 ```
 
-### OH_JSVM_DefineProperties
+### OH_JSVM_DefineProperties()
 
 用于定义对象的自定义属性，可一次性为对象设置若干个属性。
 
@@ -654,10 +654,10 @@ cpp部分代码：
 ```ts
 JSVM DefineMethodPropertiesExample success:26
 JSVM defineStringPropertiesExample success:Hello!
-JSVM getterCallback success:Hello world!
+JSVM getterCallback success:Hello
 ```
 
-### OH_JSVM_GetAllPropertyNames
+### OH_JSVM_GetAllPropertyNames()
 
 获取给定对象的所有可枚举属性名称，结果变量将存储一个包含这些属性名称的JavaScript数组。
 

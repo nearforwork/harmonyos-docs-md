@@ -18,7 +18,7 @@ external_log是应用沙箱内的故障日志文件路径，当应用通过HiApp
 
 应用通过订阅系统事件来获取对应系统事件发生时的external_log故障日志文件内容，其实现原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/xUNm0OT7SjK8cP1v7WLiyQ/zh-cn_image_0000002840625391.png?HW-CC-KV=V1&HW-CC-Date=20261221T083119Z&HW-CC-Expire=31536000000&HW-CC-Sign=A171FB48F7BF5519936F472504A5FE2A1FB8A12C6FCBD1989352E54B3D0F59AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/As9BUE78QQeNQqWOHlsmYQ/zh-cn_image_0000002843858259.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=897753501417158EC96412682448E662CD83F490964EEB2C4E7E014D4AF27599)
 
 详细步骤如下：
 

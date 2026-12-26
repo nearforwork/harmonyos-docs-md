@@ -218,13 +218,13 @@ DevEco Studio的Profiler工具可抓取状态变量的变化打点。在Profiler
 
 **图1** 录制ArkUI State泳道流程示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/yzlwPl2hRyywbzhH358ZGw/zh-cn_image_0000002840744925.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=9350B75B041681579F18FE0A7F0BC76F560E3A078079D7269239F6CA06D0D254)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/sd88D2ZfQBSmsUNNSC9fww/zh-cn_image_0000002815578062.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7FA5BB92C69D97A7ECDD71D0A69827745B2015BC2715B2B9EDE2849E83E885F)
 
 步骤3：选中状态变量变化的打点，将显示当前状态变量更新触发了哪些组件的刷新，以及对应组件的创建、测量和布局的耗时。
 
 **图2** ArkUI State泳道图示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/9WVZqzM4TJOJw7ZxA800JA/zh-cn_image_0000002840624933.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F57DFD8DA3ED6F06F15D59F48094E88CC368960D581D9CB3EFEE06172F40CE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/yseuDJHET8y40BXKsq8ZXg/zh-cn_image_0000002843857805.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=232E0BFE649F37BEC2F13DEAB2A360331018BAE5FA960E9079822452C16C55FD)
 > 说明
 >
 > 由于隐私安全政策，已上架应用市场的应用不支持录制ArkUI State泳道。
@@ -246,7 +246,7 @@ DevEco Studio的ArkUI Inspector可以显示当前页面自定义组件内的状�
 
 **图3** ArkUI Inspector显示状态变量相关信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/CbnnUDIPSdG3bp92072Pbg/zh-cn_image_0000002812585080.png?HW-CC-KV=V1&HW-CC-Date=20261221T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABC1E6F3CE7DDE9B589E21230A0B3C8A86FEDCA0C32AB570EFB2A6DD13DB87B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/TjV_fSzZQFe19Hc-akcM-g/zh-cn_image_0000002843777823.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=57FE4A2E24742E9147BB0D6B66EE2EF70DB1A1218DF9EFC4877D19C36168E56A)
 > 说明
 >
 > 由于隐私安全政策，已上架应用市场的应用不支持使用ArkUI Inspector。

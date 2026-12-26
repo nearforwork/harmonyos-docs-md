@@ -565,7 +565,7 @@ export class GetLicense {
 
 系统投播功能支持用户将手机上的音视频无缝流转到其他设备（如PC/2in1设备、TV设备）上继续播放，实现跨终端自由切换。为简化开发流程，系统提供了标准化的音视频投播解决方案，开发者仅需配置资源信息、监听投播状态并实现播放控制（如播放、暂停等），即可快速集成该功能。
 
-具体可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast#section122641843162812) 与[视频投播](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-audio-cast#section122641843162812)。
+具体可参考[音频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-audio-cast) 与[视频投播](https://developer.huawei.com/consumer/cn/doc/doccenter-advanced-features/bpta-vdeocast)。
 
 ### 示例代码
 

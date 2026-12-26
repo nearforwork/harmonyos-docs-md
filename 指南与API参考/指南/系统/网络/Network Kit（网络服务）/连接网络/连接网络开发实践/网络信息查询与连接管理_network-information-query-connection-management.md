@@ -18,13 +18,13 @@
 
 **图 1** 连接到指定网络效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/P9jkif4mSd--JSJQcQxu3w/zh-cn_image_0000002840745287.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=97822B9B099EF0ED04D35431B9452434BE61A5E40CA1C28A93DFA88D70F97376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/eUOYOTFOQZCvJJtTjUbstg/zh-cn_image_0000002815578424.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=5768E0AFAD06D3473A50B76B08D2EB39007334BAA5E72F48FE5C6FEAF37F44FD)
 
 ### 实现方案
 
 连接到指定Wi-Fi场景主要通过[@ohos.wifiManager (WLAN)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-wifimanager)模块结合[@ohos.net.connection (网络连接管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection)模块相关API来实现。通过@ohos.wifiManager模块检查Wi-Fi是否启用，获取系统扫描的Wi-Fi列表，选中指定Wi-Fi后发起连接请求；通过@ohos.net.connection模块检测网络连通性，判断是否需要进行登录认证（如 Portal 认证）才能正常访问网络。流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/SXIyXYtkQ6eRrDMZFwZYaw/zh-cn_image_0000002840625297.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67C145234B631B389B76B60818929979D23ACEAB526DD85D087F7C5280507A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/UtkYRwW3TiaiZ19VT1ddcg/zh-cn_image_0000002843858167.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42C2457BE6C3B4455A42CDCA070233DBA9ECC12E27FA8AB5B900AE6EA628137)
 
 ### 开发步骤
 
@@ -223,11 +223,12 @@
    });
    ```
 
-   ```ts
+   ```TypeScript
    public static isNetworkAvailable(): boolean {
      try {
        let netHandle = connection.getDefaultNetSync();
        if (netHandle.netId === 0) {
+         // If there is no network connected, the netid of the obtained netHandler is 0
          return false;
        }
        let netCapability = connection.getNetCapabilitiesSync(netHandle);
@@ -235,7 +236,7 @@
        return networkCaps.includes(connection.NetCap.NET_CAPABILITY_VALIDATED);
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
      return false;
    }
@@ -275,7 +276,7 @@
 
    从Wi-Fi切换为蜂窝网络后视频播放场景效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Dz02werTRvWY9JaTm2QISQ/zh-cn_image_0000002812585442.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE62FF26426EDA59E10C2BC9CC6CF9C23E7D3BDC095FFAC3AB7B85985D24C6E6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KuIjnyRoSgeYZPY1nmBYfg/zh-cn_image_0000002843778187.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB15C71F7929E964E59CCC628D6F2C8A486345DC640138B76DE719E82119BF4)
 3. 订阅网络丢失事件。
 
    通过[on('netLost')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#onnetlost)方法可以订阅网络丢失的事件通知，使用Toast提示用户网络已断开。
@@ -291,7 +292,7 @@
 
    网络断开时效果图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/VZKYWhJLTfu714Z-uNAXLA/zh-cn_image_0000002812745444.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=404BB9F13643167558015BD125D8970E37DE9657842BB3904AC32D7627663AD8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oU3B0w3lR86-kXSIkqNoOQ/zh-cn_image_0000002815738396.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3E2343372222D53B3D1115646AC00C3D9EAD0AD533FB27EB95A4BF45CBCECB8)
 
    当网络断开时，将继续播放视频缓存；缓存播放完毕后，将触发Video组件的onError方法。若此时网络仍未连接，需提示用户检查网络。
 
@@ -310,7 +311,7 @@
 
    播放错误时效果图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gkECpnRmTGyZAjaqM35ZeQ/zh-cn_image_0000002840745289.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=1414660AB71703F68983E90100C9A952746C831A468DE020C124712D40D11208)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/3ctV2QHtQG2W5mFGcJWCjw/zh-cn_image_0000002815578426.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCE4E81CA4B15CEFA78BD58D05461368117D2061650C0469DB3E66D59BE77245)
 4. 订阅网络状态变化通知。
 
    接下来需要调用[register()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-net-connection#register)接口，用来订阅指定的网络状态变化通知，该接口需在on()方法调用之后使用。例如，若指定的网络可用，将触发on('netAvailable')、on('netCapabilitiesChange')回调；若超时时间内网络不可用，将触发on('netUnavailable')回调。若断网，将触发on('netLost')回调。
@@ -374,7 +375,7 @@
 
 **图 2** 获取Wi-Fi MAC地址效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fOHiBiq9QT2S2Y87wtkyDQ/zh-cn_image_0000002840625299.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7821EE5459D4F5D5F40A1D3E0B3370A2CE26F61296E6596B381A5C7035478A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/B-Px1gBuSICFQJl-q5jjEQ/zh-cn_image_0000002843858169.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2320CCA58AA03796B3D4E38C441FB47E6BB80A695A1834695D98941D99B7937F)
 
 ### 实现方案
 
@@ -389,8 +390,9 @@
 
    通过[wifiManager.isWifiActive()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-wifimanager#wifimanageriswifiactive)和[wifiManager.isConnected()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-wifimanager#wifimanagerisconnected)分别获取WLAN开关的状态和连接状态，确保已经连接了Wi-Fi网络。
 
-   ```ts
+   ```TypeScript
    import { wifiManager } from '@kit.ConnectivityKit';
+   // ...
      isWiFiConnected(): boolean {
        try {
          if (!wifiManager.isWifiActive()) {
@@ -406,7 +408,7 @@
          }
        } catch (err) {
          let error = err as BusinessError;
-         Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error mesage: ${error.message}`);
+         Logger.error(TAG, `checkWifiStatus err, errCode: ${error.code}, error message: ${error.message}`);
        }
        return false;
      }
@@ -437,8 +439,9 @@
 
    动态申请位置权限。
 
-   ```ts
+   ```TypeScript
    import { abilityAccessCtrl, bundleManager, Permissions } from '@kit.AbilityKit';
+   // ...
      async requestPermissions(): Promise<number> {
 
        return new Promise((resolve, reject) => {
@@ -463,13 +466,14 @@
                showToast(this.getUIContext(), $r('app.string.no_location_permission_tips'));
                resolve(-1);
              }
-           }).catch((error: BusinessError) => {
-             Logger.error(TAG, `request permissions exception, Catch error:${JSON.stringify(error)}`);
+           }).catch((err: BusinessError) => {
+             let error = err as BusinessError;
+             Logger.error(TAG, `request permissions exception, errCode: ${error.code}, error message: ${error.message}`);
              reject(error);
            })
          } catch (err) {
            let error = err as BusinessError;
-           Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error mesage: ${error.message}`);
+           Logger.error(TAG, `requestPermissions err, errCode: ${error.code}, error message: ${error.message}`);
          }
        });
      }
@@ -494,12 +498,12 @@
              } catch (err) {
                let error = err as BusinessError;
                Logger.error(TAG,
-                 `getCurrentWifiBssidForLocating error, error code: ${error.code}, error mesage: ${error.message}`);
+                 `getCurrentWifiBssidForLocating error, error code: ${error.code}, error message: ${error.message}`);
              }
            }
          }).catch((err: BusinessError) => {
            let error = err as BusinessError;
-           Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error mesage: ${error.message}`);
+           Logger.error(TAG, `requestPermissions failed, error code: ${error.code}, error message: ${error.message}`);
          });
        }
      }
@@ -527,7 +531,7 @@
 * 蜂窝网络信号强度
 * 网络时延
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/uGV2BSI8RwiN9TKMy_eryw/zh-cn_image_0000002812585444.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF1E01DCB985C03D33B7280ED26A011067382F8E79AC103C0BE00CDBB4BD159)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TrRwrW_GTYGf8MSpUQ3_yQ/zh-cn_image_0000002843778189.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E7EA6FABAA24E4E092359599B4AE1BC1BA8FB32D7FF2463B33030116F2952EF)
 
 ### 实现方案
 
@@ -577,7 +581,7 @@
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```
@@ -601,7 +605,7 @@
          Logger.info(TAG, `getDefaultHttpProxy success, data: ${JSON.stringify(data)}`);
          this.proxyInfo = JSON.stringify(data);
        }).catch((error: BusinessError) => {
-         Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, mesage: ${error.message}`);
+         Logger.error(TAG, `getDefaultHttpProxy err, code: ${error.code}, message: ${error.message}`);
        });
      } catch (err) {
        let error = err as BusinessError;
@@ -656,7 +660,7 @@
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getCellularInfo err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```
@@ -688,7 +692,7 @@
        }
      } catch (err) {
        let error = err as BusinessError;
-       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error mesage: ${error.message}`);
+       Logger.error(TAG, `getNetworkType err, errCode: ${error.code}, error message: ${error.message}`);
      }
    }
    ```

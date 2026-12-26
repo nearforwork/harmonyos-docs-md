@@ -6,11 +6,11 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/-_ddbCPyRqKxfAB2LfHIsw/zh-cn_image_0000002840746157.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=F08DAC44BA4467F1D2B311F14B9D0DED8FF4944DB27397190F3FBA53113F17C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/meGYfom_QwCmJMml23PhAw/zh-cn_image_0000002843779055.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=88B004FD4B81C4C9BAB61A20A5F01FA07A6606840757E6D40003FA2450529FB7)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yTrQswfvSlq8wQOdoeopSQ/zh-cn_image_0000002840626167.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE92DE8E357F2DA99DD2D6611A3F32D43BC17D8C19A74800F95140B4B50FBF84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/c7j5PNR5SKy3Dg6oumiDbw/zh-cn_image_0000002815739264.png?HW-CC-KV=V1&HW-CC-Date=20261225T101707Z&HW-CC-Expire=31536000000&HW-CC-Sign=088A25A153085F0FFDB0D938B7523639B670CD0F2269F29CE31F670989A4E918)
 
 流程说明：
 

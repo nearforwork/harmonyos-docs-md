@@ -167,7 +167,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/zwcP2pc-Sx6aoH5zsv0XWw/zh-cn_image_0000002840744215.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=A186E363844974536BAE026A3B32CBC47FD02F552862F828FA73E425569DE08B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/NxFTSAwgQqKAmFBxxC2zRg/zh-cn_image_0000002843777111.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD22BA2C3676BD8A42B7471A6669549F9FDE79155554E2C10BBC14973D86471D)
 
 ### 在两个页面之间存储数据
 
@@ -320,5 +320,5 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EAO9XIBJQZCPelNHHU-lHw/zh-cn_image_0000002840624221.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=38D36DFC6E36D12F4428C8BD0377D56BFD9A26D62B1E9174970CA222975AFDCB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ZPAQVayQR3G4ByDGJNPlEg/zh-cn_image_0000002815737322.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A537B50B9864DAF6FFBE4FD04837E730491514F10D8076E44BC3F7F8A4F27D8)
 

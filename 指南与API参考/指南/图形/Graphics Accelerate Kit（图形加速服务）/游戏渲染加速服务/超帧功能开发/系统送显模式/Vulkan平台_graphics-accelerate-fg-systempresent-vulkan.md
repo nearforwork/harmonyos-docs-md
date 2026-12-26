@@ -4,7 +4,7 @@
 
 基于Vulkan图形API平台，系统送显模式的主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/FmkDx6EhSviMj-4tcveusQ/zh-cn_image_0000002812585820.png?HW-CC-KV=V1&HW-CC-Date=20261221T083050Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CEB43905DD4BC1A17B9C13222C7A0BF6E67AFB567D2E33149790C2E22EAA63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hamltuK1QJGWCl2kWGc6Xg/zh-cn_image_0000002843778565.png?HW-CC-KV=V1&HW-CC-Date=20261225T101703Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CCD6FB81AA0BD7BDA9E5AC8F943A5A25E0757A6A16F0BC5511FE33C9DEE0F6F)
 
 1. 用户进入超帧适用的游戏场景。
 

@@ -195,7 +195,7 @@ struct GestureSettingsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/ioEg2CNBRq6jTNFpfQnsqg/zh-cn_image_0000002840746661.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1C728253C5143BB9FEAE8923FA8E3D6EFAD0B71A6322D14F884D3DE109AD9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/pa-FuPD1SL-SDToRRh7qsg/zh-cn_image_0000002843779555.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EC18476FE3FFFFC129106A3BD434A30BA92376DBE113B10B16A05353F1410B)
 
 ### 示例2（实时监测参与滑动手势的有效触点数量）
 
@@ -268,5 +268,5 @@ struct PanGestureWithFingerCount {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wIjK3n4KR0ixef49RYbt6A/zh-cn_image_0000002840626671.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083200Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C1594CDD02AE862B2F10772242773245E1A62D98CDC5270974A5D229595C519)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/oyn9YM27S9W6FWh3Ak5PYA/zh-cn_image_0000002815739764.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD2203C44D95BD0725CC37179289C80C54E78280F57D742BD869B22D71EC2B29)
 

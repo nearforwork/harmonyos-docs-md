@@ -12,7 +12,7 @@
 
 从6.1.1(24)开始，支持高层级复用低层级瓦片的规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/9-GRn9XkTS69tso503ybgg/zh-cn_image_0000002812746180.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE7960551C3413010C5D256D0A30FC2D20B1EEA88DFED38C721F433C725F57EA "单击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/54Jb4DlYTXG_J5TpPysg3Q/zh-cn_image_0000002843858901.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4BA0F50ED87F3BDD2E2740891FAF0A2FC6236F552566F6CA775AF752B228CA1 "单击放大")
 
 ## 接口说明
 

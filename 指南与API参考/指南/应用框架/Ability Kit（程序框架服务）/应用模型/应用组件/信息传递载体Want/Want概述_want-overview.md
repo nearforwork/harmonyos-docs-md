@@ -8,7 +8,7 @@
 
 **图1** Want用法示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/SVHICNGcQjm7MiYJgCRyLA/zh-cn_image_0000002840623957.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F019194BD6FFBEA657558CCBF75D3D425FD6F10AD77CB5C2F8CCE55770902DE4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/xfEu68MbRCur1d6EaV8SmQ/zh-cn_image_0000002815737060.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7261C2AFECF002628B8191397D58F9DC44A946930FC202E0861D970BC06C6B)
 
 ## Want的类型
 

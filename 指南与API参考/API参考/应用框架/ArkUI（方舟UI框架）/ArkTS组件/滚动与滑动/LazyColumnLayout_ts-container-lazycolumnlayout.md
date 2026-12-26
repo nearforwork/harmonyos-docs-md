@@ -354,7 +354,7 @@ struct LazyColumnLayoutSample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/_xTH_Fz-Twme0tB06LUisQ/zh-cn_image_0000002812746902.png?HW-CC-KV=V1&HW-CC-Date=20261221T083209Z&HW-CC-Expire=31536000000&HW-CC-Sign=73455EDFF1AECE2B3452D6DDB3E701D4D7F21B381AC7B60BF9544D9B8CF9E356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/YR7ofxtiRl-8eyhn_X_YLg/zh-cn_image_0000002843859617.png?HW-CC-KV=V1&HW-CC-Date=20261225T101745Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E5BADD1E1105D3F5671ACA39035AF62DE1664ED0E509804015956516D972704)
 
 ### 示例2（设置头部组件或尾部组件及吸附效果）
 
@@ -527,5 +527,5 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/fuVgYmjjSpSulDgVmkb4Wg/zh-cn_image_0000002840746747.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083209Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF5E012CCA8338A322267FD583A1F50EAF293E6B678E7CED67C6A5368C1C24E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/DoE9aTLcSWeUOqyWLx6DVw/zh-cn_image_0000002843779637.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101745Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E7E65D4194FEDE7EFE0E24C2FAFD1D9CFFDD28A879142CAF9CC423E1F18E752)
 

@@ -452,8 +452,10 @@ console.info(`isSupported: ${isSupported}`);
 **系统能力**：SystemCapability.Mechanic.Core
 
 |名称|值|说明|
-|:------------|:-|:-------|
+|:--------------------|:-|:-------|
 |GIMBAL_DEVICE|0|便携式云台设备。|
+|DESKTOP_GIMBAL_DEVICE|1|桌面云台。|
+|WHEELED_BASE_DEVICE|2|轮式底座。|
 
 ## AttachState
 

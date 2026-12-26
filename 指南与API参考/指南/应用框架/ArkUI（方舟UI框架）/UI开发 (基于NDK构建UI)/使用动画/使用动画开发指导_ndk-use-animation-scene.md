@@ -114,7 +114,7 @@
    animateApi->animateTo(context, option, update, completeCallback);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/s-AcqucfR2ybI6llYDZ40Q/zh-cn_image_0000002840744831.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A011B7B32D6D20BD22E495B6C98DFA8BD8D89F5953B6F4612C0FB812B97F92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/i2c6os_OR7Wqgp6WqfUvWQ/zh-cn_image_0000002815577968.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=659E1F600295A1436F84BBF5A0E760DE9DF9D389F261B13A4F6A04CE12026485)
 
 ## 组件出现/消失转场
 
@@ -254,7 +254,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/PJRhDl8_Tlu3sbMMu-jHQg/zh-cn_image_0000002840624839.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE6A6FCBBDE5B27C843ACE21A06DF5C997A5C37DD7D094D36A5480768B20CB75)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/FnEIZ3BKRyO1zp7tn1ey_g/zh-cn_image_0000002843857711.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=7313F9D0E54D83918AA3486C420C7BEF3C794B9B96554484F173EF5839E33921)
 
 ## 一镜到底转场
 
@@ -404,7 +404,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/FgAljrzjQbSg0qMll1RSnQ/zh-cn_image_0000002812584986.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=83A299401EBE4A7982F5562CA52125EE8C79ABB8AFEB49E44910671AD926636A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/3fkWj2JyTFOEsm-wjBvclw/zh-cn_image_0000002843777729.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2538A156B9369CE020D74FD2248D36FBF5E939A9B3A81A3583D9313A9755CA)
 
 ## 使用关键帧动画
 
@@ -519,7 +519,7 @@ column->AddChild(textNode);
 column->AddChild(button);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lQsPipLxTPm7L0CoK5Mp7A/zh-cn_image_0000002812744988.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=F361797B90351819FAEB010843E0171BDFB22DFDA1161531C94D32F268B2DB90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wfu8Q38KSFGylnjk107mDw/zh-cn_image_0000002815737940.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD82E306266FFDC949D76F26A93BFF533BC5A9E4A40B4CF19763DF2E1F79EF6)
 
 ## 使用帧动画
 
@@ -737,5 +737,5 @@ std::shared_ptr<ArkUIBaseNode> CreateAnimator()
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/89CJspWqTrqwSnjPz-1aYQ/zh-cn_image_0000002840744833.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083105Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C4B33EFD048D8D6C61766FA8C4DC36FA28F25E4DF3BF080BD027475ED506FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/DjOu-fVbR7u8XDyCLrHdJg/zh-cn_image_0000002815577970.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101712Z&HW-CC-Expire=31536000000&HW-CC-Sign=B904846395CE8CAE70725D171B24018A2522D8F4AB088A45B9C89F9CCC3A4563)
 

@@ -76,5 +76,5 @@ hdc rport tcp:18090 tcp:18090
 
 3. 打开entry的"Run/Debug Configurations"窗口，勾选"Allow multiple instances"。若未勾选，启动entry调试任务时，系统会终止云函数调试进程。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/bqGL8bYyQgy73pJbR49rkg/zh-cn_image_0000002840745827.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=948570E4440C74E86D50E1F2526E0D2D7FB2B126D9B9FA6C9B2ED915017E171D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/zHswst03S6WUVdN7RLvzIA/zh-cn_image_0000002815578962.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF54412598FE243B1744179DEBF69862B6CDCCEE685952452D82D179BFD89A5B)
 

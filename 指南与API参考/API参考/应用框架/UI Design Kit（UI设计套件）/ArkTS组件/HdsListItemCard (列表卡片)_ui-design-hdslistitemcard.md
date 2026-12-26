@@ -1940,5 +1940,5 @@ struct HdsListItemCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ZhGcX9TgT7in5zp2U2qsqA/zh-cn_image_0000002840747681.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083155Z&HW-CC-Expire=31536000000&HW-CC-Sign=C791FA6F0376D1DDE5F02C1243B65262C635700C9379CF2F7F5D507DFE1625F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/fZmMfkW1So2I_SOVyVu-gg/zh-cn_image_0000002843780565.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F133E1F91AE3397A30A3B711351EC212E472870B992CF73F1EF8F3CC4DEF3EDC)
 

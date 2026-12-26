@@ -85,7 +85,7 @@ struct sequenceIdentification {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/4bDWdvGvStaA5IiNgjmq1g/zh-cn_image_0000002840744687.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4DF80B8B4D61E543234A87838268568075910600291346981452A072C8F005D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/PSsb-lJ9QkCkwzaG91s9AQ/zh-cn_image_0000002815577824.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A9C6EF2C354B450DA638FC6A7CB4FD31BDBA2BB0E10EA5062ECFE623751590)
 > 说明
 >
 > 拖拽事件是一种典型的顺序识别组合手势事件，由长按手势事件和滑动手势事件组合而成。只有先长按达到长按手势事件预设置的时间后进行滑动才会触发拖拽事件。如果长按事件未达到或者长按后未进行滑动，拖拽事件均识别失败。
@@ -129,7 +129,7 @@ struct parallelRecognition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/AfGxa0CyQDK25vukm0Spag/zh-cn_image_0000002840624695.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=64DCD10CF8DE8E71C9C5E4380C31EEA7B2F8755DE52B7FE2C8BE4ABAA4F7D072)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/vUly0MwKTkKp0HP7b36Ifw/zh-cn_image_0000002843857567.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5CDE1779BAA051C5CD6DE140A2456ADDA4E3B82B2B4F15B681405FEFC9D716A)
 > 说明
 >
 > * 当由单击手势和双击手势组成一个并行识别组合手势后，在区域内进行点击时，单击手势和双击手势将同时进行识别。
@@ -179,7 +179,7 @@ struct MutualExclusion {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/qe9sFBENRuihvgPYEV7V-w/zh-cn_image_0000002812584842.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEBA9E9633619C763BDA35FCF89B7765B752AF82AD04D390C9DD810B15322219)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/gQdoNMJbRYmyX92QdRcsmQ/zh-cn_image_0000002843777585.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=79FAEB4A9CAFBEABB5590B19C2282A5CF681E23E7C849C394D6CA436C0ADDB64)
 > 说明
 >
 > * 当由单击手势和双击手势组成一个互斥识别组合手势后，在区域内进行点击时，单击手势和双击手势将同时进行识别。
@@ -253,5 +253,5 @@ struct CombinedGestureDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/kWIm-7WjQUCLVcdMsITE1Q/zh-cn_image_0000002812744844.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B105975F7B6E7BF37149FBF8665332A390138425B6CB59FAD1129130C91B03C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/7KjyJnaERVKrUJu2j9PrRA/zh-cn_image_0000002815737796.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=21D46D744DEB2007B241B3245815FC7AC75D2C56313729094DB96903417F88C9)
 

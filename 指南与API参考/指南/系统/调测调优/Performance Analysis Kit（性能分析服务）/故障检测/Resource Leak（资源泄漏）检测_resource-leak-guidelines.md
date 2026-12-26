@@ -29,7 +29,7 @@
 >    heapUsed：当前虚拟机使用的堆大小，单位：KB。可通过[hidebug.getAppVMMemoryInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebuggetappvmmemoryinfo12)接口获取。
 >
 >    totalHeap：当前虚拟机的堆总大小，单位：KB。可通过[hidebug.getAppVMMemoryInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hidebug#hidebuggetappvmmemoryinfo12)接口获取。
-> 3. 当应用上报JS_ERROR/CPP_CRASH故障，Error message包含"OutOfMemory"时，可参考[内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section728319329442)辅助定位。
+> 3. 当应用上报JS_ERROR/CPP_CRASH故障，Error message包含"OutOfMemory"时，可参考[ArkTS内存泄漏故障模式说明](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-memleak-arkts-fault-mode)辅助定位。
 >
 > 4. 管控是指当系统判定应用发生泄漏后，主动终止泄漏应用的行为。
 >
@@ -89,7 +89,7 @@
 
   DevEco Studio的profiler模块提供[Allocation](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations-memory)（获取native调用栈profiler）和 **[Snapshot](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkts-memory-leak-analysis)** （获取JS层heapdump）两种采集方式：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/_fMx0BmMQW-94kIO9iBh3w/zh-cn_image_0000002812585528.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2D9D8E722405E0032D807AB9E40F913D70F3D4EC4863FD7DCBA3B886FFE4A3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/su9fDoy_R2mt1mJwCYfU3A/zh-cn_image_0000002843778273.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=25064635F5400A23EB0A2355F5773E34E4DC5F7EC9BA6C7F787DE4ED8165EE43)
 * 方式三：通过HiAppEvent接口订阅。
 
   HiAppEvent对外提供故障订阅接口，可以订阅各类故障打点，详见[HiAppEvent介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-intro)，其中资源泄漏的订阅方式详见[资源泄漏事件介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-resourceleak-events)。资源泄漏故障日志存于/data/storage/el2/log/resourcelimit/路径，日志名统一为RESOURCE_OVERLIMIT_[TIMESTAMP]_[PID].log，可根据日志内容区分文件类型。
@@ -491,7 +491,7 @@ summary: 879
 |RSS|进程实际驻留在物理内存中的内存总量（包含共享库占用的全部内存），单位：KB。|
 |SwapPSS|进程实际交换出去（即写入swap空间）的内存总量，单位：KB。|
 |TotalPSS|进程PSS使用量的总和，单位：KB。|
-|AvcMem|进程通过Avcodec_service创建编解码实例创建的内存，由Avcodec_service上报给hiview进行统计，单位：KB。|
+|AvcMem|进程通过Avcodec_service创建编解码实例申请的内存，由Avcodec_service上报给hiview进行统计，单位：KB。|
 |MediaMem|进程通过Media_service接口创建的内存，由Media_service上报给hiview进行统计，单位：KB。|
 |GPU|进程使用GPU内存，单位：KB。|
 |ION|进程使用ION内存，单位：KB。|
@@ -637,7 +637,7 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
 * 检测到泄漏后抓取**15min内的进程内存trace**，可将日志如下图通过Open File加载到DevEco Studio进行解析。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/q3qNLZpeRb-vCF6CH2U__A/zh-cn_image_0000002812745532.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F0E6CDBC8ECACB3B8FEDDBF706C7C6C3EF5E1A632C52191CFB723317F48A7F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/dLKdzJfrRza54q6n0SYMLA/zh-cn_image_0000002815738482.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE356D5551E0D4C6BE74EE862C256EEC00E97F049E10CBB520EB3B59B9AEA98F)
   > 注意
   >
   > 系统自动抓的调用栈（memleak-native-[process_name]-[pid]-[timestamp].txt）**无法直接在DevEco Studio打开，需要修改后缀名为.nas**。
@@ -645,14 +645,14 @@ bins:           size ind    allocated      nmalloc (#/sec)      ndalloc (#/sec) 
 
   点击Call Trees可以查看抓取进程的调用栈，筛选"Created & Existing"，根据没有释放的内存占比排序，展开可查看详细进程调用信息，优先排查内存占用较高的堆栈。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/BG1168TYSZiQK4JjLrIq7g/zh-cn_image_0000002840745375.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=933DF59C362AE1BF9ACDACAF965516FB64AAF2F384FF2B4A985F145278A792AB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/TxWTjzEkQq-qkmM2PN3l0g/zh-cn_image_0000002815578512.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=947E3F8200CA652F581F28C8623C2FB1BEA08F2C8AB25F307B583007F9A7D071)
   > 说明
   > 1. 部分栈单看Existing可能感觉泄漏不大或者和检测到的内存峰值相差很多，但是栈里只是抓取的是15分钟内的堆栈信息和内存申请，很多进程泄漏是以几十甚至几百小时为单位的，长时间的泄漏达到上报时的泄漏大小。
 * **All Anonymous VM：** 选择后记录了当前hook mmap系统调用的堆栈信息。
 
   同样选择"Created & Existing"，表示在hook抓取内存申请未释放的。长度越长代表在剩余内存中占用越多，优先排查。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/gXF8H4h8T9uJwbZ_O7E4Sw/zh-cn_image_0000002840625387.png?HW-CC-KV=V1&HW-CC-Date=20261221T083116Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A812BA3276347E3634F963D673080B22EBC031D898A9651E10C5D1E7F1A257)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/GE9RbEY4SrCtPnMnNRbfOA/zh-cn_image_0000002843858255.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8710ADB6DB718A742A0E473FBA718BA0954403F06DF1949C3BA604599E206A)
 
 ### native泄漏聚类规则
 
@@ -859,7 +859,7 @@ Buffers:               0 kB
 |buf_type|DMA（ION）内存的buffer类型。|
 |leak_type|DMA（ION）内存泄漏维测的buffer类型。|
 
-开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#section170311436201)初步定位DMA内存泄漏问题。
+开发者可以参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#dma内存基础日志分析方法)初步定位DMA内存泄漏问题。
 
 * GPU/GPU_RS内存泄漏：
 
@@ -955,7 +955,7 @@ Buffers:               0 kB
    ************ endl ************
    ```
 
-2. 根据"leak_type"和"buf_name"对buffer进行分类，提取出"size_bytes"之和占比最高buffer的"buf_name"作为本次故障的故障特征。分析细节可参考[DMA泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-leak-way#section5493141412410)。
+2. 根据"leak_type"和"buf_name"对buffer进行分类，提取出"size_bytes"之和占比最高buffer的"buf_name"作为本次故障的故障特征。分析细节可参考[DMA内存基础日志分析方法](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-dmaleak-fault-mode-overreview#dma内存基础日志分析方法)。
 
    > 说明
    >
@@ -1036,11 +1036,11 @@ LOGGER_MEMCHECK_GERNAL_INFO
 RSS内核管控日志内容如下：
 
 |字段|说明|
-|:----------------------------------|:---------------------------------|
+|:----------------------------------|:--------------------------------|
 |LOGGER_MEMCHECK_SAMPLIFY_SMAPS_INFO|记录了该进程的smaps汇总信息。|
 |Size|应用申请内存块的虚拟内存大小，单位：KB。|
 |Rss|应用申请内存块的物理内存大小，单位：KB。|
-|Swap|应用申请后暂不使用，被换到SWAP分区的的物理内存大小，单位：KB。|
+|Swap|应用申请后暂不使用，被换到SWAP分区的物理内存大小，单位：KB。|
 |Name|应用申请的内存标签。|
 
 ```text

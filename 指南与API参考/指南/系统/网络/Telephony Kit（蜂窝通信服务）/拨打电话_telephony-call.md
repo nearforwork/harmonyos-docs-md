@@ -33,13 +33,13 @@
 |接口名|描述|
 |:------------------------------------------------------------------|:---------------------------|
 |hasVoiceCapability(): boolean;|判断是否具有语音功能。 -true：是 -false：否|
-|makeCall(phoneNumber: string, callback: AsyncCallback<void>): void;|转到拨号屏幕，显示被叫号码。|
+|makeCall(phoneNumber: string, callback: AsyncCallback<void>): void;|跳转到拨号界面，并显示待拨出的号码。|
 
 observer模块为开发者提供订阅和取消订阅通话业务状态的功能。具体API说明详见[@ohos.telephony.observer (电话服务状态监听)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-observer)。
 
 |接口名|描述|
-|:------------------------------------------------------------------------------------------------------------------------|:--------|
-|on(type: 'callStateChange', options: { slotId: number }, callback: Callback<{ state: CallState, number: string }>): void;|监听通话状态变化。|
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|
+|on(type: 'callStateChange', options: [ObserverOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-observer#observeroptions11), callback: Callback<[CallStateInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-observer#callstateinfo11)>): void;|监听通话状态变化。|
 
 ## 开发步骤
 

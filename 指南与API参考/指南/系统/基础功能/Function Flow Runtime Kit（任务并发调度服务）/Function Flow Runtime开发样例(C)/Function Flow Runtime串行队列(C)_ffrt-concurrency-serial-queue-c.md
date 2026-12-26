@@ -48,7 +48,7 @@ FFRT串行队列基于协程调度模型实现，提供高效的消息队列功�
             return nullptr;
         }
 
-        // 打开日志文件
+        // 日志输出到标准输出（示例未实际写文件，filename仅用于日志打印）
         logger->logFile = stdout;
         if (!logger->logFile) {
             OH_LOG_ERROR(LOG_APP, "Failed to open log file");
@@ -141,7 +141,7 @@ FFRT串行队列基于协程调度模型实现，提供高效的消息队列功�
 
 > 说明
 >
-> ffrt_queue_submit_h_f接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)函数查看如何构造任务结构体。
+> ffrt_queue_submit_f()接口可以接收裸函数指针任务作为参数，如果任务存在前后处理可以参见[ffrt_alloc_auto_managed_function_storage_base()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ffrt-api-guideline-c#ffrt_alloc_auto_managed_function_storage_base)查看如何构造任务结构体。
 
 ## 接口说明
 

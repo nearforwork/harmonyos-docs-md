@@ -8,7 +8,7 @@
 
 **图1** 项目工程结构示意图（以实际为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/R3MHxSWZQnO_ouNnKRw5iw/zh-cn_image_0000002840623929.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3C805824CF53C55996E6AD16AA86DBF88BFCD6A1D95B2A26658BCBE75FE673)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eBTnhvC7QY2POCKGQ3sVKQ/zh-cn_image_0000002815737032.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2930553F43A8EAF8DDACC1B25537507A10A9AE2C819D8B8B801055653734EDE8)
 > 说明
 >
 > * AppScope目录由DevEco Studio自动生成，该目录名称更改会导致当前目录下配置文件和资源加载失败，导致编译报错问题，因此该目录名称请勿修改。
@@ -29,7 +29,7 @@
 
 **图2** 开发态与编译态的工程结构视图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/KciqZCPgSp-hLFaNtpA_gg/zh-cn_image_0000002812584080.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=34556C7E5B1FB21B956E5F55A626590AA7B4CE64BF01A47C1877EA5D9482ABED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ja5ky1bvTaiQog4JaX3z0A/zh-cn_image_0000002815577062.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=342824B27B427706C36C20EC93E61161A84798342C9FC9E05D23D767BBD1D565)
 
 从开发态到编译态，Module文件变更如下：
 
@@ -46,8 +46,9 @@
 >
 > * App Pack是发布上架到应用市场的基本单元。
 > * 在[应用签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)时，是以HAP/HSP/APP为单位进行签名的；在云端分发、端侧安装时，是以HAP/HSP为单位进行分发和安装的。
+> * 本地安装：在PC/2in1设备上，点击应用包文件即可直接安装到设备，无需上架应用市场。详见[本地安装应用开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/local-app-install)。
 
 **图3** 编译发布与上架部署流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/a-zZ6KhcSlCRlH_6mWLUiA/zh-cn_image_0000002812744082.png?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3002C73587A6CD85FDC7CEE766EF324EDB2595D814B8B4E5FFB3AA3C8A346E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/j67-w1gzRM6B3X5tDgHjNg/zh-cn_image_0000002843856803.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF418CD21D0A5764D71A069DCAC3EE883C4FC1920BFAA2986B0A7B3585ACAD63)
 

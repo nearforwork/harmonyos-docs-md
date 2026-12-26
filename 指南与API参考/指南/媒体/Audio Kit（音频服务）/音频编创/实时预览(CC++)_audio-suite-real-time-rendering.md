@@ -32,7 +32,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图1**：实时预览示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/HbHqjJ5uR0WjV_aKnAux6Q/zh-cn_image_0000002812745582.png?HW-CC-KV=V1&HW-CC-Date=20261221T083051Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C40278E159207252BE241DF87FE2E2C35D00FA709ACFDDA8348CCB11365B39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EVSMATCdRxSSbw9tODhSkA/zh-cn_image_0000002815738532.png?HW-CC-KV=V1&HW-CC-Date=20261225T101703Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D034AC16DF314751C2A5056D7B910B1845CD413D685642BF975FCEC04D9751)
 
 开发者可以通过以下步骤来实现一个简单的均衡器效果节点实时预览功能。此处以均衡器效果为例演示实时预览流程，其他效果节点的详细说明请参考[音频效果(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-suite-effects)。
 

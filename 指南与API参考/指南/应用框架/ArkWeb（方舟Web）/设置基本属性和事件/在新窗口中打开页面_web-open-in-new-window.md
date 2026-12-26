@@ -109,5 +109,5 @@ struct WebComponent {
 
 **图1** 新窗口中打开页面效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/RNhLGUcxQjOs88BgU9UHYg/zh-cn_image_0000002840744983.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CE52F2D0AFD1AC6D2663F5C152501A980D40157C0DA4518E5DE95B06F50941)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/tEodP4rmT_yk5lwyEb0sNg/zh-cn_image_0000002815578120.png?HW-CC-KV=V1&HW-CC-Date=20261225T101717Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F1F9856CA45C5D790A078BF8B16EA85AB13F9350EEB98291ED70BAEA90251B)
 

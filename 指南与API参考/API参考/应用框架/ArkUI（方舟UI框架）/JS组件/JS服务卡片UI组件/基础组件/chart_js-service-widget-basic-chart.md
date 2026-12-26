@@ -256,7 +256,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/4FbIxR_xSNm9Lh9BbYBEZg/zh-cn_image_0000002812747734.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB9A78F9DD8F3AFD6D7AA2335163581FD92C424BEB6E3FA669306EE17D7C7DB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/i4UOPnmeQMKFy_9IE4KRNg/zh-cn_image_0000002843860441.png?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=5138B180BC7B409104F7DFACC3BA00BE13705AD43334402FF3761CE2968091E5)
 2. 柱状图
 
    ```html
@@ -323,7 +323,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/cAIW1enFQhaXtZimlpZGCQ/zh-cn_image_0000002840747577.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8A89D8926A29C392F77CBFE66D31B5C60706BC971EC9A770EAD209311F27C6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/A2TegiCLTSOFrCM-pGZUjw/zh-cn_image_0000002843780461.png?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF21F445D0D6ECBE01DA7DA3F4DCD46F44E7CDBE0F15AA03FCE6C09B37A41548)
 3. 量规图
 
    ```html
@@ -352,5 +352,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DJaYqYSyQMKezv-gEXVLGg/zh-cn_image_0000002840627589.png?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C526F818C72322D429CCF90F50B856D82439E62ED4431B97B235200FF7B86FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/WwVcIp5VTsC9AgZOMwLi2g/zh-cn_image_0000002815740672.png?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4058A5974B5AE1679036764F96B793096482E8807E4DC016C68FE20759CC6510)
 

@@ -8,9 +8,9 @@ DevTools为Chrome浏览器自带工具，[下载](https://www.google.com.hk/intl
 
 在内存界面下选择堆快照，点击获取快照即可对当前页面进行一次内存快照。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/YkgHBtB3QEqjd5-FxQCymQ/zh-cn_image_0000002840626395.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=F18CB9A76E0824B72FA37D5C75560C84F1892756EDBE4399FAAEAD8E36D9F0D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/LWGIorjWSw2U52TwRPf5wA/zh-cn_image_0000002815739492.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3A5202EF83C4CF46C2E28F1D3923A0797734099941F546E968E775CFDD2E97)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Uy9WepuJS5KCiKonJQYuGg/zh-cn_image_0000002812586540.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=137742C6697B5B885FC01A56CAF7ADF81B88BE5C24532A8A0878006BDBDE22B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/VQeQTbJ1RYq1vsSQ-z3viw/zh-cn_image_0000002815579522.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=38658D5AA901F0EB81C46B3DE799B2EFC2ECD24713FB37CF97F572FCEC8A496F)
 
 ## 堆快照分析
 
@@ -24,11 +24,11 @@ DevTools为Chrome浏览器自带工具，[下载](https://www.google.com.hk/intl
 * 浅层大小(Shallow Size)：对象自身占用的内存大小。
 * 保留大小(Retained Size)：当一个对象被释放后，系统虚拟机可以释放的总内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XBBE31FXQdW6xyuESGHX5g/zh-cn_image_0000002812746546.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD9AEC0E661E84F7A6297891F0492F943FD37D4201F54C2A9D4CFEA7DDCF976)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Y_9zQHpoSdGAm-rw4x-mgA/zh-cn_image_0000002843859265.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AACEBC7607913AE191E4A8E1DF732335950C68C78D4222C921C0DDBD3443C6C)
 
 在摘要界面的右侧有一个选择栏，用户可以选择查看特定的对象，例如下图中选择"在快照2和快照3之间分配的对象"，这样生成的摘要可以用于定位内存问题发生的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/qbzm2SNyRmSfU90Ozt99JA/zh-cn_image_0000002840746387.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD7E3FE862B84D865A0ABA37B618DBBFE591EBBA3C816A9EAF77AE6B1CB08B79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1xSNiF9NQnWcQgYPESTlwg/zh-cn_image_0000002843779285.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDDBA3B44DF2B34C87E90A9AAB2C0E76B8D4FEC06B87CF56897DB373F2AB0CF2)
 
 ### 比较(Comparison)
 
@@ -44,41 +44,41 @@ DevTools为Chrome浏览器自带工具，[下载](https://www.google.com.hk/intl
 
 可以根据比较界面不同快照间的差异分析内存问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2kzjlXSXSN-endpDGlKv9g/zh-cn_image_0000002840626397.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=51240F256C453160FC4DBB51B3FA88666ED2256C15C52B6A78CBD2AAE3F5686E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/4cNL_j2aT9-MWZGRbem6nA/zh-cn_image_0000002815739494.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9AFA2F7A2E2F27EA578710A549B485E9817D8EB59EF3E7527FFFF2AD99C120B)
 
 ### 控制(Containment)
 
 控制(Containment)提供了一个自上而下的树形界面，该界面允许浏览和探索堆内存中的内容。我们可以用它来分析任意变量的引用情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/0gS5XgQWRV2_UZ7uRaoB6w/zh-cn_image_0000002812586542.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=2314F25471CD72A17A3314104580E8D96D715F161A6FC0D212E35157EC44F0DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Ne5mYBKFQv-wFj2zA6Clmg/zh-cn_image_0000002815579524.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC5627072EDB415AA5D16ED5011DF9C9714C74818EB21CB22E0A4423AB5845B)
 
 ### 统计信息(Statistics)
 
 统计信息(Statistics)用一个饼图展示各个类型对象的内存占用比例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/wolPmJrwRGuOgZPyQb3aYw/zh-cn_image_0000002812746548.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E91593C9CDFD1F6577DCA890642B84BFE15D0839A91A7B213C3599D3CA53DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/tUWOk1jjQSuXoZWi97QGLg/zh-cn_image_0000002843859267.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0854C3CA48F4E14C606681C4A26360E3DDC368C445EA45675D449852A4D7043)
 
 ## 内存泄漏分析流程
 
 1. 打开一个可能存在内存泄漏问题的页面并启用DevTools。下图展示的页面来自GitHub上的[memory-leak-simulation](https://github.com/Buchatech/JavaScript-Memory-Leak-Simulation)项目，该网页通过设置全局数组并不断向其推入'memory leak'字符串来模拟内存泄漏场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/eFwPKXU9RzK9vF_6v6H4zw/zh-cn_image_0000002840746389.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A3B6038207C126F58455316BED6EC4E5D0537712C45EBBC054725F08F920637)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/imMDqswAQIGcslRTc7455g/zh-cn_image_0000002843779287.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=24EE0282AA722E3EEA2459DD7B1C1CDAA42624E4CE5FFA1B73048E4F3C7CBF82)
 2. 在性能界面录制可能导致内存泄漏的用户操作，以识别引起内存泄漏的用户操作或组件。下图显示，网页已加载完毕，但内存仍在持续上升，表明可能存在内存泄漏问题。对于包含大量动态组件和频繁DOM操作的网页，内存曲线可能呈起伏状态。持续观察内存起伏的最低值变化，若最低值逐渐上升，怀疑网页存在内存泄漏问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Vy2AeZniQZOE5fSqjK73LQ/zh-cn_image_0000002840626399.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC923A475B2B61CF15E6EFCF225ADEC569D750093EE5734B63A83245508EBE0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/BNxqOoSmT-OjYAZukgHgkQ/zh-cn_image_0000002815739496.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D75B3AA4657F2C74366353EDC2E8762C1033C644C5BDC8347A29B4DC18FA618)
 3. 我们对这个网页进行第一次堆快照，发现Array占用了28M内存，基于该对象的内存占用显著高于正常值(通常在几MB范围内)，可以判断该对象可能存在内存泄漏问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/DTY_j1ErQ06oFuetFnVKCg/zh-cn_image_0000002812586544.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=14B1A36053F87BB97F8BA87903A0F3D48A2AA6725960676D7F150D5BC112C95F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/DpKccTARRJ2A6j41B_IGNw/zh-cn_image_0000002815579526.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BB51F2A0F1D922583CB1D8482CC0EF045BE6C50B26E17EC1DA38C16A9C9340)
 4. 对网页进行可能会造成内存泄漏的操作，操作完成后进行第二次堆快照，然后选择两个快照间分配的对象，观察到Array构造器新产生约16MB内存占用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/VgL_N3jEQDSrkEKBHyhOXw/zh-cn_image_0000002812746550.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9F8406A288CF911FA10DD07120DAE8649CB992E8C6CB8BC591E428E92C29479)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bUkHEoxZRjyrLkl2u3QQfw/zh-cn_image_0000002843859269.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F32D99D589637BE9F40A847AEB453362ED52269D86F4E97530137E09FFACBAF)
 5. 查看**比较(comparison)**，选择快照3并使用快照2作为比较对象，观察到Array构造器新产生了4030个对象，占用了16.1MB空间，但只释放了184B空间，根据此结果，确定内存泄漏发生在Array中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/49J612r7TUmTRCpsHVDMQw/zh-cn_image_0000002840746391.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECBFE0881F24F538B93EE1337F7FA29D766F80A5BAD1C07F74A73DBFCC57D321)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/Jsqdfb_3SbadXjBlheyqGQ/zh-cn_image_0000002843779289.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADEA8ACCCE06100DA1E23187F060D99D848A1F69B2024BC53075475D151E6EE)
 6. 录制1-2分钟的堆快照来获得包含时间轴的摘要视图，这与性能界面中的视图类似。使用此视图可以分析是哪个动作造成了内存占用的变化。录制快照时选择"时间轴上的分配情况"选项，点击录制。完成想要测试的动作后，停止录制即可生成内存堆时间轴视图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ZodCV-2bT9eK04LLHkt4ig/zh-cn_image_0000002840626401.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2DBB7D74B3AB8108B3D600CD2308D4D34553065C425E837856B8AD00C92C78)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7XjEh3AwQ9mm8cOIB87KoA/zh-cn_image_0000002815739498.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03534C6AD33BFF9DF975653F4B898395CF83C194FFDF77BD478F54E6D0151D9)
 7. 在结果的时间轴上，使用左键滑动选择想要查看的区域，即可查看选定时间段内的内存分配情况。从下图中框选部分可以看到，在选定时间内，Array构造器产生了两千个新对象。利用该功能，可以明确不同操作对内存的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/j2bY0KspTZW9G28OkZNZ9Q/zh-cn_image_0000002812586546.png?HW-CC-KV=V1&HW-CC-Date=20261221T083047Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E3EF7E711D8F22B48CB9ACA4DD67187DE2FE295A3D35860EE38C4AB7AFC5B9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/0c8qm-ocS0e2EtyqCvVSUg/zh-cn_image_0000002815579528.png?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD9FBB0A5CBF529169B91C60A5AB640CE40F6DE073D6532F22B1CD06D1E651FD)
 

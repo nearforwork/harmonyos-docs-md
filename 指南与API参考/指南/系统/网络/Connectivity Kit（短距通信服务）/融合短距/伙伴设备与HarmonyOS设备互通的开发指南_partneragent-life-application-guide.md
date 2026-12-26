@@ -187,7 +187,7 @@ if (isBound == true) {
 
    EntryAbility中加载ets/pages/Index.ets绘制的页面，请求用户授予访问蓝牙权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/bDkfTyrFSnuI0KF6svQrJw/zh-cn_image_0000002840625281.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=0180A0437710AC5F540112F9D453B6B69A1462A756A950EEA6D05E3140B2CD2B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/FLkQ8LCxRKa36Nl4JStvPg/zh-cn_image_0000002843858151.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=4952CDA2BC9AF664F496F7A86A4A362CFEC78714DAF8FFEE7F53A6285613138C)
 
    ```TypeScript
    import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
@@ -244,7 +244,7 @@ if (isBound == true) {
 
    调用注册设备等功能接口。Index.ets中输入要注册的设备蓝牙地址，注册输入的蓝牙设备，去注册输入的蓝牙设备、查询设备的绑定状态，获取本机绑定的设备列表等。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/EFbv_wzoSqSqgnvwnbFxqg/zh-cn_image_0000002812585426.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083115Z&HW-CC-Expire=31536000000&HW-CC-Sign=66414B9BC9B8B29AB36240639A64291569F79D8DA797B2CD248DD44DB037C6EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/zLX7zb7pSUeHRajzdjHfYw/zh-cn_image_0000002843778171.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101720Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C8BD6129D8ACD9306D258242FA3AFEF9F90BF22B8BA23639A165243541032DE)
 
    ```TypeScript
    import { BusinessError } from '@kit.BasicServicesKit';

@@ -66,7 +66,7 @@
   }
   ```
 
-* 在EntryFormAbility.ets中，导入相关模块
+* 在EntryFormAbility.ts中，导入相关模块
 
   ```TypeScript
   // entry/src/main/ets/entryformability/EntryFormAbility.ts
@@ -112,5 +112,5 @@
 
   |初始状态|点击刷新|
   |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pJxE7LhOQr-cSWohFCe9Fg/zh-cn_image_0000002812585244.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=23E3B6DDE1F0BEEF3BF853623695A9BA43C26091B5496F16639DB9EE4B198D56)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/oa_YYsrDQuGP4SVC1B-2qQ/zh-cn_image_0000002812745246.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=C44554197A72B32B3710C777090B08EDC6308CC614774DCA2F98070E2B36132D)|
+  |![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/2MFD9HOCQvWpm--W4T8X0A/zh-cn_image_0000002843777987.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D520BE794AEAC3557287391084EDCEDAF14B3238447A138A7E6799A363458D2)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3C4BoFMTRYi9hTpnAAhVIQ/zh-cn_image_0000002815738198.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44805810F4FE365BAEE359C9306997CDDF1756FD5D6D6896682C6B7F47AEA32)|
 

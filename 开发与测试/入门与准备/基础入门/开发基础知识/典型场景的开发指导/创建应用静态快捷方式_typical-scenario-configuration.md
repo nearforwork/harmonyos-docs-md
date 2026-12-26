@@ -96,7 +96,7 @@
    ```
 
 安装应用后，长按桌面上的应用图标，图标上方会显示开发者配置的快捷方式："添加收藏"和"分享好友"。点击相应标签，可启动对应的组件。应用配置的静态快捷方式在桌面上的展示效果如下图所示。
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/TeuLNoYESKe89GqQ7O9g9w/zh-cn_image_0000002812584082.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083048Z&HW-CC-Expire=31536000000&HW-CC-Sign=4607A0321A8E0D1B70852DC604E8E990C10C4860BAB5A38E02369DE199E234C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/GViSmcYxRLyRgoum-eIgkQ/zh-cn_image_0000002815577064.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101701Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCA646291580FB3EBA482899012A85A9C39A740AEBE0D28BA3DD367ECA9E0C28)
 
 ## 隐藏快捷方式
 

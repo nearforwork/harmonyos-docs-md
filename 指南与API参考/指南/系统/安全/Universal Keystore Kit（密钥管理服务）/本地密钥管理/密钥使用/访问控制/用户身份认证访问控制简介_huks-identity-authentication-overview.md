@@ -64,7 +64,7 @@ HUKS提供了完备的密钥访问控制能力，以保证存储在HUKS中的密
 
 * **根据AuthToken进行访问控制**
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/dX6txzTGQiapmHe6PE2Bjg/zh-cn_image_0000002812745412.png?HW-CC-KV=V1&HW-CC-Date=20261221T083119Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BDD6592DEF0EB39AA841CB70A80C6504A9CFC07DFEAC29B34CDAA23B8FE860E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/g7JB_2QBRzqNOpRjko3c4w/zh-cn_image_0000002815738364.png?HW-CC-KV=V1&HW-CC-Date=20261225T101722Z&HW-CC-Expire=31536000000&HW-CC-Sign=989FA7383A59E97934E867AD51EF55800EE4D93C5331ABCF4990BCBA3DC2E052)
 
   用户身份认证访问控制流程如上图所示。
 

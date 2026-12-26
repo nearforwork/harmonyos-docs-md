@@ -8,9 +8,9 @@
 
 PTQ和QAT是两种量化参数优化策略，PTQ使用推理工程即可完成量化校准，QAT需要结合训练工程来进行量化感知训练。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/rWDjfus8RemabATalvac1g/zh-cn_image_0000002812586396.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=996F9A61CC90B8463BF573815C1D16C04030E75BFFCB03F85FC720526718458E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/oYDp7gZvSEe3JkVvTGXIbQ/zh-cn_image_0000002815579378.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4F688BD7BAE5EB8D9617185B569516882D62FF456453E05FB465F3173646E83)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8oTh6hTgRdqD9EggKuyopQ/zh-cn_image_0000002812746402.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6A02872A69CFC3E68E6E34631957AD488F4EC107753E476FBE9962CC7F61A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cKzUjdanQASEItLs3ei9hA/zh-cn_image_0000002843859121.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=49516CAC221EE9608A1A7C32E8726DAD1FBD30FC4603E8DCE1B198BEFE86F51A)
 
 ## 接口使用说明
 

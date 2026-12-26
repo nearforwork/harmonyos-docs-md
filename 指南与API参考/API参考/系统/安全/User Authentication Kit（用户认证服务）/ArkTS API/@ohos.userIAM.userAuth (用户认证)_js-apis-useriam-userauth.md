@@ -51,7 +51,7 @@
 * **[UserAuthInstance](#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/bIv-KdMqT3iCZKVQ6_48CA/zh-cn_image_0000002812587838.png?HW-CC-KV=V1&HW-CC-Date=20261221T083230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A94AFC0DFEEDC0D7332D96CDD5AD074A2C4ACB861CD980AC91EF92F30291DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/qFdq_d6qRzaU5npE4tDpsQ/zh-cn_image_0000002815580808.png?HW-CC-KV=V1&HW-CC-Date=20261225T101758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D69FD224E227F45E6495D56556D490D7EF467EB2F0D1C501D76548E9CA8DF514)
 
 ## API组合使用关系说明
 
@@ -65,19 +65,17 @@
 userAuth.getAvailableStatus(userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL3);
 
 // 2. 获取认证实例。
-let authInstance = userAuth.getUserAuthInstance({
-  challenge: new Uint8Array([]), // challenge用于防止重放攻击，必须使用安全随机数生成器获取。
-  authType: [userAuth.UserAuthType.FACE, userAuth.UserAuthType.PIN],
-  authTrustLevel: userAuth.AuthTrustLevel.ATL3
-});
+let authInstance = userAuth.getUserAuthInstance(authParam, widgetParam);
 
 // 3. 订阅认证结果事件。
-authInstance.on('result', (result: userAuth.UserAuthResult) => {
-  // 处理认证结果。
+authInstance.on('result', {
+  onResult: (result: userAuth.UserAuthResult) => {
+    // 处理认证结果。
+  }
 });
 
 // 4. 订阅认证提示事件（可选）。
-authInstance.on('authTip', (tipCode: userAuth.UserAuthTipCode) => {
+authInstance.on('authTip', (authTipInfo: userAuth.AuthTipInfo) => {
   // 处理认证提示信息
 });
 
@@ -617,7 +615,7 @@ try {
 
   const userAuthInstance = userAuth.getUserAuthInstance(authParam, widgetParam);
   console.info('get userAuth instance successfully.');
-  // 需要调用UserAuthInstance的start()接口，启动认证后，才能通过onAuthTip获取到认证中间状态。
+  // 需要调用UserAuthInstance的start()接口，启动认证后，才能通过on('authTip')获取到认证中间状态。
   userAuthInstance.on('authTip', (authTipInfo: userAuth.AuthTipInfo) => {
     console.info('userAuthInstance callback');
   });
@@ -963,6 +961,8 @@ cancel(): void
 
 **错误码：**
 
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[用户认证错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-useriam)。
+
 |错误码ID|错误信息|
 |:-------|:-------------------------------------------------------------|
 |201|Permission denied.|
@@ -1279,7 +1279,7 @@ try {
 |status|[UserRecognitionStatus](#userrecognitionstatus)|否|否|识别状态。|
 |userId|number|否|否|识别的系统用户ID，为非负整数。|
 |userInfo|string|否|否|识别用户的信息。|
-|authTrustLevel|[AuthTrustLevel](#authtrustlevel8)|否|是|认证信任等级。仅在status为MATCH时有效。|
+|authTrustLevel|[AuthTrustLevel](#authtrustlevel8)|否|是|认证可信等级。仅在status为MATCH时有效。|
 
 ## UserRecognitionResultCallback
 
@@ -1312,7 +1312,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr()](#userauthgetuserrecognitionmgr)获取实例。
 > 说明
 >
-> 每次调用getUserRecognitionMgr返回新的UserRecognitionMgr实例。on和off需使用同一实例。
+> 每次调用[getUserRecognitionMgr()](#userauthgetuserrecognitionmgr)返回新的UserRecognitionMgr实例。[onUserRecognitionChange()](#onuserrecognitionchange)和[offUserRecognitionChange()](#offuserrecognitionchange)需使用同一实例。
 
 **起始版本：** 26.0.1
 
@@ -1360,7 +1360,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   mgr.getUserRecognitionResult()
     .then((result: userAuth.UserRecognitionResult) => {
@@ -1411,7 +1411,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   let callback: userAuth.UserRecognitionResultCallback = (result: userAuth.UserRecognitionResult) => {
     console.info(`status: ${result.status}, userId: ${result.userId}`);
@@ -1459,7 +1459,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   let callback: userAuth.UserRecognitionResultCallback = (result: userAuth.UserRecognitionResult) => {
     console.info(`status: ${result.status}, userId: ${result.userId}`);
@@ -1513,7 +1513,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 let mgr = userAuth.getUserRecognitionMgr();
 if (mgr == null) {
-  console.error('device does not support user recognition');
+  console.error(`device does not support user recognition`);
 } else {
   console.info(`get user recognition mgr: ${mgr}`);
 }
@@ -1988,7 +1988,7 @@ getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 >
 > **注意：**
 >
-> 若用户注册的锁屏口令是4位PIN时，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
+> 若用户注册的锁屏口令是4位PIN，其认证可信等级为ATL3，调用该接口查询是否支持ATL4级别的密码认证时，需返回12500010。
 
 **错误码：**
 

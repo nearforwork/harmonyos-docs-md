@@ -80,9 +80,8 @@ FFRT串行队列基于协程调度模型实现，提供高效的消息队列功�
 上述样例中涉及到主要的FFRT的接口包括：
 
 |名称|描述|
-|:----------------------------------------------------------------------------------------------------------------------|:------|
+|:--------------------------------------------------------------------------------------------------------------------|:---|
 |class [queue](https://gitcode.com/openharmony/resourceschedule_ffrt/blob/master/docs/ffrt-api-guideline-cpp.md#queue)|队列类。|
-|[sleep_for](https://gitcode.com/openharmony/resourceschedule_ffrt/blob/master/docs/ffrt-api-guideline-cpp.md#sleep_for)|延迟一定时间。|
 
 > 说明
 >

@@ -45,7 +45,7 @@
     OH_Drawing_BrushDestroy(brush);
     OH_Drawing_PointDestroy(point);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/236r_U0UQ9-NDo41zuejzg/zh-cn_image_0000002812585740.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F73F5DC6760D25D6664EFB3D3580D33E99EC9CB8B1564B4E3D91C9FF213BD7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/XZTrV-dISo26HP4a5px5Iw/zh-cn_image_0000002843778485.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8C5D7FB876D49862A7870262C6B24ED33C939622B3E069CEDCA0F3D9E5ECF68)
 
 ## 路径效果
 
@@ -87,7 +87,7 @@
 
 |不设置虚线路径效果的示意图|设置虚线路径效果的示意图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/U1fpMi-FQruN44XDdxQntA/zh-cn_image_0000002812745744.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C47A8DF06FF1D22AB22591E47C66F010A137C6A60C69E47AB8401507476E777)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/BL_aXRsORz6lvs3XMmZGhA/zh-cn_image_0000002840745587.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=565072A346AF93D8AF681DE938970D51853FEC0ACC70256C917F779EE1CD46BF)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IhAtHZ5oQ92_IPHHl2zNlQ/zh-cn_image_0000002815738694.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=8730AE48A9F627AB4B81F963271D5547F509642CF734003204BF1304DABF8CC1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/6hF6a6xFRLSh-QAw16qarg/zh-cn_image_0000002815578724.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA2278F590384364CFC41A41CE5D717598773002F81245A7A609836D15C37EE)|
 
 ## 着色器效果
 
@@ -145,7 +145,7 @@
 
 此例绘制的具有线性渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/g3efrW4lSfKhge3nFRGLKA/zh-cn_image_0000002840625599.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=07B1288D924B546EC6D2F9F57DDED144E855671B46492B9CF16C6F76F2EECB79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/UiYjPeqKRuOmfiULpzrKww/zh-cn_image_0000002843858467.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9944008EA5FE67A435894C279AB5F1C94DC1CBBDD467B0EF7D08C16C1DCEF3)
 
 ### 径向渐变着色器效果
 
@@ -185,7 +185,7 @@
 
 此例绘制的具有径向渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/f1KwWUrpTseaQ_L0jT5dhg/zh-cn_image_0000002812585742.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADA63337815271ED72540BD80A98D6E6468FFC5FF1CBB155C30B4F1D4D92F8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/S8F6fDBbSjKD1uxXvy1WUg/zh-cn_image_0000002843778487.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=84041426AE09D96479BFE0F926DA81A7CAB2A3B8DD26366383265B8F953B1D79)
 
 ### 扇形渐变着色器效果
 
@@ -223,7 +223,7 @@
 
 此例绘制的具有扇形渐变着色器效果的矩形如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fBJGZ8tHTNWLthLFE6JNSQ/zh-cn_image_0000002812745746.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E8BC9111BB2B385C733C2DE8D773A51F37E06F5277A159714492FD02D13ACA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/UauJoU7wScGjnwU7KGji-w/zh-cn_image_0000002815738696.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0CB922D78ADF6C9BC7C6093DA4D8C47C99E9C3910DFA32AA6193B2799BE6AF0)
 
 ## 滤波器效果
 
@@ -311,7 +311,7 @@ A' = d0*R + d1*G + d2*B + d3*A + d4
 
 |不设置颜色滤波器效果的示意图|设置5x4颜色矩阵的颜色滤波器效果的示意图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/I4VUw80CSUGAOjNd_mqckQ/zh-cn_image_0000002840745589.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=59415B76B8F052B1D9A084CB44E1E695D376A9617BEB8C2AB128A6EBED651D2A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/vR9swYt8SyCZnkkn_7MjPg/zh-cn_image_0000002840625601.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB81B91A08CBF8B62C3131D536A9F1F1892B0AC5AE9A5291CE250E181842536)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/yRto0W7qRnmyKFy7au5lgg/zh-cn_image_0000002815578726.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB4BC0801A21C2E7056D6875D4C79F36464C248D517B5585ECE0F194D715A32)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/qih1RnHHSqyX1kPsu3Mhfg/zh-cn_image_0000002843858469.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DD114682E88F5DAEB824193BE446A5457353171681FBEE91C79751D9C26709)|
 
 ### 图像滤波器效果
 
@@ -362,8 +362,8 @@ A' = d0*R + d1*G + d2*B + d3*A + d4
     OH_Drawing_FilterDestroy(filter);
 
 |不设置图像滤波器效果的示意图|设置图像滤波器效果的示意图|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/fJW-RP0KRneCld-L_rULTQ/zh-cn_image_0000002812585744.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=9822CA122DAEF417F9B2C061057868C8E90EE28C04081E5FF279EFD394DCC31B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/FsAlYuNeSlK8N0kwDjqPAQ/zh-cn_image_0000002812745748.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E56BEFC853B3B32751F26BE15B440A1FDE107369B7DA7DE0E9155ED97359A8)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/y2YwM_FeTbi7neyo1DbvEg/zh-cn_image_0000002843778489.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E6EC23EE6FB2544E5E6A5DACDE1E06025C8912BE892D857BFBEF4BAC6425A3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/oYaSAA40Tnar-alvKpJamQ/zh-cn_image_0000002815738698.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D3DB910A09D6B90B99A2B9233580EDD6DC4E976DB6D114868EACB6BCD6C186)|
 
 ### 蒙版滤波器效果
 
@@ -413,7 +413,7 @@ A' = d0*R + d1*G + d2*B + d3*A + d4
 
 |不设置蒙版滤波器效果的示意图|设置蒙版滤波器效果的示意图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/e0mBLb-HQcqsX9GxGZbkng/zh-cn_image_0000002840745591.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA009E5870D873959D9750988119B84E60A558F3687B8DCCAE4DAC55558D0FD7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/RQ3Al90GQvm9AW21JfeXOg/zh-cn_image_0000002840625603.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=010E5271815A02F8DDA346AE60B8500818A5A730AC389412737087F25E67C009)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/45GuRChSTiS7EZBH1W0xdg/zh-cn_image_0000002815578728.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=C320E87C6FA938EB5CA96BF31FA1C1A4409665461EBB30E097A39B34F6FEF246)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/tMU-N_NJRRmFhk2Db4Mi0w/zh-cn_image_0000002843858471.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=0717A54A9049C150591D2E8912497F9143AA1D85C284F3165AB100C45EF58C1A)|
 
 ## 示例代码
 

@@ -77,7 +77,7 @@ struct MagnifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/4Ja27KzDQmmRJlb74AVLIw/zh-cn_image_0000002812746610.png?HW-CC-KV=V1&HW-CC-Date=20261221T083206Z&HW-CC-Expire=31536000000&HW-CC-Sign=648B52A1EAB58068842F8E70D7084E245E13EE764F5F753CDAE443C0925C9979)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/NrYFSkr3Q7y0tCgCoK_SAw/zh-cn_image_0000002843859329.png?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1968D244FDD84F1B1A38F99E7B5A14AB60B88C821C0D5C3787D4E7B68999C3B)
 
 ## show
 

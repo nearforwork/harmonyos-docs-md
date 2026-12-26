@@ -480,7 +480,7 @@ struct FatherControlChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/4gg9ZcaASwiDicsq3GD1HA/zh-cn_image_0000002840746669.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2DAA52AD5C129702AF04F968703BEF82029A37AA342CADEB159040746FA6E60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/FLH8QNYiRjauWUIUzpsmkw/zh-cn_image_0000002843779563.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=004C3CB15E29ACF6AB45A8E23B477DDDEC91B46EE6D34994C816C90714460C48)
 
 ### 示例2（嵌套场景下拦截内部容器手势）
 
@@ -574,7 +574,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/QFp2OyjmQ-mZFRVw4aMt0w/zh-cn_image_0000002840626681.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=24BD87BE276FBD209FB925BD4814F7055919590292C5ABA301551FDB4A6ACAC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/h5_Hy3ZHQVa9XALp3LOQQQ/zh-cn_image_0000002815739772.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=25486F0E0247ECBE6C9648292A504B971E9C160CD9EF373654529A19180B3293)
 
 ### 示例3（拦截手势获取属性）
 
@@ -660,7 +660,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/UZCYyDBoTN6RfY29ZFmq6g/zh-cn_image_0000002812586824.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74EC13F1D6083D8BED7365C8ABBD3FC1EF78D0A1CA187759A2EAED4E5E08708)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/qD4vKfe2ToS7Rl8vp8T0XQ/zh-cn_image_0000002815579802.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=54E288CD8887CFA175168E60389DA7384ACDAA35889EDEECCBAA98AECE494FF2)
 
 ### 示例4（手势触发成功时取消子组件上的Touch事件）
 
@@ -861,7 +861,7 @@ struct FatherControlChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/6KKxp9AIRIu5OEzFr4Fziw/zh-cn_image_0000002812746830.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=73F2FEB45078825DB9AC5ADE0B28BC0AC26F25AA6E70BC5BDBB5DC8D0AAD0A4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/2_soZJaZQkasqJCd4YMh-A/zh-cn_image_0000002843859545.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AECDEE7498C6C9C82D5EC05C53A81F32601106DCFA8B228E5CD0823A97B2463)
 
 ### 示例5（自定义手势识别器是否参与手势处理）
 
@@ -952,7 +952,7 @@ struct TouchTestDoneExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/24OSVVfWTwCnPMyj5ijG1g/zh-cn_image_0000002840746671.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8FBFB1719C57317C81A506FEA753A2F95C7BE0960ADC3A69DC7286B22412A1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/syIV2vOKQPGvw2iOidU-qg/zh-cn_image_0000002843779565.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=8962F48B71283052DFA19A587B31B0AC78925038C3AB69DB1F9ABB98E43E5E0F)
 
 ### 示例6（自定义干预事件和手势的收集结果）
 
@@ -1037,11 +1037,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/zwDcRmeqSCiv4eGCovcqOQ/zh-cn_image_0000002840626683.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E2C3A393BD8850795F91BFA93415BF3AF347D59821B1F43A8E553A22256EA11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/fyHAoDEFSke774H3apH9Ig/zh-cn_image_0000002815739774.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A45A6828D1E569E28EF7DD3E853C113F2882EF08BFC6724EF61CC75058FC8C5)
 
 示例对应的组件树如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/g8u7ZlwlRgmLkqpTZCMmIg/zh-cn_image_0000002812586826.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB3356A6656CF922BB93889660305E0C35CC2C2012E21F70004BD9197269AF66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/RxF-A-3nTSuIY9fhLcEc7A/zh-cn_image_0000002815579804.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D513753E177B2774B2B157EF7C666559679CDE79244CCE0F379AAC2D8D8A9C5B)
 
 ### 示例7（非内置手势嵌套滚动）
 
@@ -1182,5 +1182,5 @@ struct FatherControlChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gg8QNKc0R_6O_EhyUiVXLQ/zh-cn_image_0000002840746669.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=269B31EDB60CB580E2B7861290BDC8F1DEED0A6D7E3DC2932CCC5E9B52DFE0A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L_acsEs3SBiPu8cm0wmItQ/zh-cn_image_0000002843779563.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E7D90D597DD33779FA97CD4E6C35397ADC533368BD84DCB17156AD36ACC2E5)
 

@@ -50,9 +50,9 @@ Failed to connect to the Map Kit server.
 
 2. 清除旧证书配置后，重新自动签名，并配置client_id和证书指纹；从HarmonyOS 5.0.2(14)版本开始，可参考[开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/map-config-agc)进行配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/Cq56MA4yTN-IGaC2Ss8VSw/zh-cn_image_0000002840748057.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=12724AAA23BC3DE687659AF75E0C3A75E00B04C9DFF5BB18CB3F97F3311876DE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/BqUh4WKvTkW-6xyAYQaDKQ/zh-cn_image_0000002843780943.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D0885B291D11DB3889E779323A313404DDF6DD8AA03D695CFA56A8C6D38336F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2IKWORdgSQu53p-lk7Javw/zh-cn_image_0000002840628071.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=955493E3E3FC2CA4F3BC4741DC26612D7EA101A53A29DA658551A3DE0AAA9157)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/L-Lg7MWtS8KvOHBNRVviqg/zh-cn_image_0000002815741152.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DB56062468FD7D1FCE5D78430D9A29B108A2914079DDF4C21EE7A3788407E0)
 3. 如未解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
 
 ## 1002600003 应用身份校验失败
@@ -85,9 +85,9 @@ App authentication failed.
 
 1. 检查module.json5文件中配置的client_id与AGC上是否一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/q-4wlwbvQ6SpvXACUU9NBg/zh-cn_image_0000002812588212.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA4576317C15BEF94A81DA6D29ECA6110B7ABC3460066367B06D52E4524ABD5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/vXsFFg1AQvip7i7tyAc2iA/zh-cn_image_0000002815581182.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70104A4F5D6886B6F7D087FE3C255BD6BA3C0DCE180754636E8BAAA20FFE4E4)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/wiIBXG-oSb-YpDfE7D8yug/zh-cn_image_0000002812748216.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=F235B87CCF6AAED8928D886C6B363C71B7233AA76C8CDBB983B8F7D81E683767)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6wGmJOILRY6dWyJD3jyH8g/zh-cn_image_0000002843860923.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD10862DD31B5543AA1CD159BE0F99CDD68F63DEC74A97F06774FECB6E4BA709)
 2. 重新生成公钥指纹（[自动生成签名证书指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-signature-info-0000001628566748#section958212134217)/[手动生成签名证书指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-signature-info-0000001628566748#section2049119231438)），然后在AGC上[配置公钥指纹](https://developer.huawei.com/consumer/cn/doc/app/agc-help-cert-fingerprint-0000002278002933)。
 
 3. 检查设备网络状态后重新尝试。
@@ -102,33 +102,33 @@ App authentication failed.
 
    自动签名默认已生成的csr签名在如下图路径下，马赛克部分为用户名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/OGwMHwAVQNyTpwvXKo0gNg/zh-cn_image_0000002840748059.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=65BA08710A8761E0EC531C645DA1D38AFFE69FB9E05D6374A149F2E6DDFC8A58)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/xN_NqPNMQo-NnD5GKpep3A/zh-cn_image_0000002843780945.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AA19BC65315DABF675732539588123ECA72BADE8E307DF5674F2543EA17DD3F)
 
    在AGC上新增证书，将上述所选csr文件选中并生成新的调试证书。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/r8qz1JnlRWiF7BlqeXcPdA/zh-cn_image_0000002840628073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D59C662DAA76F9890142E05C5257859EE4904544D074656B0DA64018C83A0C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/xh-jPp0xRLu6hlIjNPJVnQ/zh-cn_image_0000002815741154.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8C91B03ED0146CD0C198B9D769473ACF6FBC969787C7D002C9745DA580F2386)
 
    然后添加公钥指纹，选中刚才自己生成调试证书即可。（需注意，配置完成后由于鉴权缓存，可能还是无法马上显示地图，须清除缓存或者将设备的系统时间往后调整1天，才能立刻显示地图。）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/yerq5xczRj6m8p-Wj6lYGg/zh-cn_image_0000002812588214.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BA76DF5E88544042CD886AD7A72B884C39AB037AA3701B00320D774FCDFFCEF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/REcdE44ORo2Qyr_3DEXStA/zh-cn_image_0000002815581184.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D308F0E54212C6A6F0F5CAF71431F7F8D34AC5923FB1B7EAA4D03D01D0BF6625)
 
    方案二：将本地配置自动签名证书和AGC上调试证书全部删除，重新生成新的自动签名，调试证书会自动生成，并用新的调试证书生成公钥指纹。
 
    将build-profile.json5文件下signingConfigs参数删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/01PcwOMaTMqonWA37RY8VQ/zh-cn_image_0000002812748218.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CACF599C3225E69C6E7377E6405B8399EF1C82C1139C56F2BD39C78D1B00FAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/weo3QEYOTICjAK2cGZJ-TQ/zh-cn_image_0000002843860925.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E217F8C0780DC3D60414AB3E18813EE0B084A56E859EADB3C9D0BAACA7E326)
 
    将config文件夹下所有内容删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/597K9nj2T-SaPYkm9I2d4w/zh-cn_image_0000002840748061.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B37E3532E07EE5B481695F9AF14A47B01227B60067486DCED5B3A4266A2B86E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/cFIwQoMnQSeVKyrvhQVTog/zh-cn_image_0000002843780947.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C26D9F103033742F850379577CB04F568D7350F6A780B5A664206E230013FB2)
 
    将AGC上自动签名生成的调试证书删除。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/y5pakw8SQ5qst6KyrW3How/zh-cn_image_0000002840628075.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3379CF773BF89FCE0C4FB75EFE31DB0238DED1EE9FAC1AE6F5939F5EA628D28)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/bn5wQzylRauCcotbIdse4A/zh-cn_image_0000002815741156.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB5456D17FD1ADDFBBEA4401C802993F08CDB449D4C87CA7F07DDA1A10E715E)
 
    将旧证书删除后生成新的自动签名，调试证书会被同步创建，然后用新生成的调试证书生成新的指纹即可。（需注意，配置完成后由于鉴权缓存，可能还是无法马上显示地图，须清除缓存或者将设备的系统时间往后调整1天，才能立刻显示地图。）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/xFOtyly1TFy_PoIxU7NtcQ/zh-cn_image_0000002812588216.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=1379E16BD270E5D5CE237D6F6B06CB5FD63593669F7382266B7E995CA6A10D93)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/C8-40Yt7RHuaWK4yd6a1zQ/zh-cn_image_0000002815581186.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D854DBA716C154F110FDC868F640A6EC93294D5FE31D5053B467CDB032E55501)
 7. 如未解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
 
 ## 1002600004 应用没有开通地图服务权限
@@ -155,7 +155,7 @@ The Map permission is not enabled.
 
 2. 配置client_id。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/1zB-9L2OSE-gZIbBRemW_Q/zh-cn_image_0000002812748220.png?HW-CC-KV=V1&HW-CC-Date=20261221T083137Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53BFBB44EE1D6AFF2DC998D0F9209F9B1348999053F013B0CADC5ECE7DBEA33)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Hl3oo9nNTlyhXS4Z3LRNjA/zh-cn_image_0000002843860927.png?HW-CC-KV=V1&HW-CC-Date=20261225T101734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FB7A790D45E26B2C255701E156449FBF1E1EBB51A78C01E410B16BF584A3BA)
 3. 如未解决，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/)提交问题。
 
 ## 1002600005 网络不可用

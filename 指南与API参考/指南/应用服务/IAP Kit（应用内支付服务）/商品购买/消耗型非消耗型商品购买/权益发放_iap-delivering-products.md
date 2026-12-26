@@ -20,7 +20,7 @@
 
 ### 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/CsvCte_sSwap50KfZeiCdw/zh-cn_image_0000002840625905.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=7613D60BF91CE6E781CA925E784AA17947CA0F25C147037E9D73913C585BEA32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ke-YrXxZRoOeMlEvVkSJ1g/zh-cn_image_0000002843858773.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF56A513011293DFF73E3C341CA2647870E9702EA7734ABEDDE4A6E39A8FBD82)
 
 1. 应用客户端向IAP Kit发起[queryPurchases](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/iap-iap#iapquerypurchases)请求，查询用户已购买但未确认发货的订单信息。
 

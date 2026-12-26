@@ -289,5 +289,5 @@ struct TestActionBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/YV2GdROWQ2aOpoNaEeeZaQ/zh-cn_image_0000002812747834.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083154Z&HW-CC-Expire=31536000000&HW-CC-Sign=935C40A5300F6C1A2D4DC1373D10AB37EDADDB443D03C585BE4D87E4E0241273)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/jlmz577CSYKwfcsvKXf-QQ/zh-cn_image_0000002843860541.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101739Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C65CC75B3CF402324CDF7BF70A62565B91D26E646BE2427C322989915DD2AF)
 

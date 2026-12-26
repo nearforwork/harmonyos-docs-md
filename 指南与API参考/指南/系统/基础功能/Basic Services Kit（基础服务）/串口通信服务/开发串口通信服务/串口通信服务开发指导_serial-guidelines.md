@@ -2,7 +2,7 @@
 
 ## 场景介绍
 
-串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，从 API version 19开始支持，支持获取设备可用串口列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
+串口通信模块（@ohos.busManager.serial）提供面向对象的串口管理能力，从 API版本26开始支持，支持获取设备可用串口设备列表、打开/关闭串口、数据读写、硬件信号控制（RTS/CTS、DTR/DSR）、断开事件监听以及流控配置等功能。该模块适用于工业自动化、物联网设备互联、嵌入式设备调试、GPS模块通信等需要通过串口进行数据交换的场景。
 
 ## 基本概念
 
@@ -31,9 +31,9 @@
 
 串口通信服务的核心流程如下：
 
-1. **获取串口列表**：系统枚举当前可用的串口设备，返回串口对象列表。
+1. **获取串口设备列表**：系统枚举当前可用的串口设备，返回串口对象列表。
 2. **打开串口**：选择目标串口，配置波特率、数据位、校验位、停止位等通信参数并打开。首次打开时系统会弹窗请求用户授权，用户同意后方可访问串口设备；用户拒绝则接口抛出35700007错误码。
-3. **数据收发**：通过写入接口发送数据，通过注册数据回调监听接收数据。
+3. **数据收发**：通过写入接口发送数据，通过注册数据接收回调监听接收数据。
 4. **硬件信号控制**：通过RTS/CTS、DTR/DSR等信号线进行硬件流控和状态检测。
 5. **断开事件监听**：通过注册断开事件回调，监听USB虚拟串口的拔出等断开事件。
 6. **关闭串口**：通信结束后关闭串口，释放资源。
@@ -117,7 +117,8 @@
 1. 导入模块。
 
    ```TypeScript
-   import { serial, BusinessError } from '@kit.BasicServicesKit';
+   import serial from '@ohos.busManager.serial'
+   import { BusinessError } from '@ohos.base'
    ```
 
 2. 获取串口设备列表。
@@ -196,7 +197,7 @@
    }
    ```
 
-6. 刷新缓冲区与等待发送完成。
+6. 刷新缓冲区。
 
    ```TypeScript
    try {
@@ -212,7 +213,23 @@
    }
    ```
 
-7. 硬件信号控制。
+7. 等待发送完成。
+
+   ```TypeScript
+   try {
+     if (!this.port) {
+       console.error(`${TAG} No serial port found, please call getSerialPortList first`);
+       return;
+     }
+     await this.port.drain();
+     console.info(`${TAG} drain success`);
+   } catch (err) {
+     const e = err as BusinessError;
+     console.error(`${TAG} drain failed, code: ${e.code}, message: ${e.message}`);
+   }
+   ```
+
+8. 硬件信号控制。
 
    * 设置RTS信号为高电平。
 
@@ -246,7 +263,7 @@
      }
      ```
 
-   * 发送break信号。
+   * 发送BRK（中断）信号。
 
      ```TypeScript
      try {
@@ -294,7 +311,7 @@
      }
      ```
 
-8. 监听串口断开事件。
+9. 监听串口断开事件。
 
    ```TypeScript
    try {
@@ -313,22 +330,43 @@
    }
    ```
 
-9. 关闭串口设备。
+10. 注销数据接收回调。
 
-   ```TypeScript
-   try {
-     if (!this.port) {
-       console.error(`${TAG} No serial port found, please call getSerialPortList first`);
-       return;
-     }
-     await this.port.close();
-     console.info(`${TAG} close success`);
-     this.port = null;
-   } catch (err) {
-     const e = err as BusinessError;
-     console.error(`${TAG} close failed, code: ${e.code}, message: ${e.message}`);
-   }
-   ```
+    ```TypeScript
+    try {
+      if (!this.port) {
+        console.error(`${TAG} No serial port found, please call getSerialPortList first`);
+        return;
+      }
+      if (!this.dataCallback) {
+        console.error(`${TAG} No data callback registered, please call onDataRead first`);
+        return;
+      }
+      this.port.offDataRead(this.dataCallback);
+      this.dataCallback = null;
+      console.info(`${TAG} offDataRead success`);
+    } catch (err) {
+      const e = err as BusinessError;
+      console.error(`${TAG} offDataRead failed, code: ${e.code}, message: ${e.message}`);
+    }
+    ```
+
+11. 关闭串口设备。
+
+```TypeScript
+try {
+  if (!this.port) {
+    console.error(`${TAG} No serial port found, please call getSerialPortList first`);
+    return;
+  }
+  await this.port.close();
+  console.info(`${TAG} close success`);
+  this.port = null;
+} catch (err) {
+  const e = err as BusinessError;
+  console.error(`${TAG} close failed, code: ${e.code}, message: ${e.message}`);
+}
+```
 
 ### 调测验证
 

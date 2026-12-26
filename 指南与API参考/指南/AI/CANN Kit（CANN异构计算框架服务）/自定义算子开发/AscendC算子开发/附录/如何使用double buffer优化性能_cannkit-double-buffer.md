@@ -8,7 +8,7 @@
 
 **图1** 数据搬运与Vector计算过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fRP_cHE7QUaSJvDs4revyA/zh-cn_image_0000002812746438.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B310D994CDB6424299EAC4C0FA3E5E668606DA18F2D4E16B87B1615904E61C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/J9cvE1kVQZKuewjFXUD0tA/zh-cn_image_0000002843859157.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7866C5630C699538F43BEB7FFEA4A955F5D7AB1AC01383223FDFB11374B69A9)
 
 在此过程中，数据搬运与Vector计算串行执行，Vector计算单元无可避免存在资源闲置问题。举例而言，若CopyIn、Compute、CopyOut三阶段分别耗时_t_，则Vector的时间利用率仅为1/3，等待时间过长，资源利用率严重不足。
 
@@ -22,7 +22,7 @@ pipe.InitBuffer(inQueueX, 2, 256);
 
 **图2** double buffer机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/i3aNlHINQ8exXHtNSmmI6g/zh-cn_image_0000002840746279.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B10EF6A1CFA2851F54F76285BF03DDB302E2A64CC1D581A5DD40911295A886)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/OAhnAsNjQfavTaKHYkaTbg/zh-cn_image_0000002843779177.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD38FE83DA8687B79619E8D147E20FD2F140C70B392F147E875C804CB900B6C)
 
 多数情况下，采用double buffer能有效提升Vector的时间利用率，缩减算子执行时间。然而，double buffer机制缓解Vector闲置问题并不代表它总能带来整体的性能提升。例如：
 

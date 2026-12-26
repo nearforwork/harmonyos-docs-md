@@ -107,7 +107,7 @@
 |[int32_t OH_ArkUI_AccessibilityElementInfoSetBackgroundColor(ArkUI_AccessibilityElementInfo* elementInfo, const char* backgroundColor)](#oh_arkui_accessibilityelementinfosetbackgroundcolor)|为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置背景色。|
 |[int32_t OH_ArkUI_AccessibilityElementInfoSetBackgroundImage(ArkUI_AccessibilityElementInfo* elementInfo, const char* backgroundImage)](#oh_arkui_accessibilityelementinfosetbackgroundimage)|为ArkUI_AccessibilityElementInfo设置背景图片。|
 |[int32_t OH_ArkUI_AccessibilityElementInfoSetBlur(ArkUI_AccessibilityElementInfo* elementInfo, const char* blur)](#oh_arkui_accessibilityelementinfosetblur)|为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置模糊效果。|
-|[int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityElementInfo* elementInfo, const char* hitTestBehavior)](#oh_arkui_accessibilityelementinfosethittestbehavior)|为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置触摸测试的响应逻辑及节点阻塞规则。取值为"Default"（默认不阻断）、"Block"（阻断自身及子组件）、"Transparent"（自身不响应但子组件可响应）、"None"（自身和子组件都不响应），不能为空指针。|
+|[int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityElementInfo* elementInfo, const char* hitTestBehavior)](#oh_arkui_accessibilityelementinfosethittestbehavior)|为[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置触摸测试的响应逻辑及节点阻塞规则。取值为"Default"（默认行为，不阻塞触摸测试）、"Block"（阻断自身及子组件）、"Transparent"（自身不响应但子组件可响应）、"None"（自身和子组件都不响应），不能为空指针。|
 |[int32_t OH_ArkUI_AccessibilityElementInfoSetComponentIdentifier(ArkUI_AccessibilityElementInfo* elementInfo, const char* identifier)](#oh_arkui_accessibilityelementinfosetcomponentidentifier)|为无障碍节点信息[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)设置组件标识，可用于自动化测试识别特定组件。|
 |[ArkUI_AccessibilityElementInfo* OH_ArkUI_CreateAccessibilityElementInfo(void)](#oh_arkui_createaccessibilityelementinfo)|创建一个[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)对象，创建后需要调用[OH_ArkUI_DestoryAccessibilityElementInfo](#oh_arkui_destoryaccessibilityelementinfo)释放。|
 |[void OH_ArkUI_DestoryAccessibilityElementInfo(ArkUI_AccessibilityElementInfo* elementInfo)](#oh_arkui_destoryaccessibilityelementinfo)|销毁一个[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)对象。|
@@ -1744,7 +1744,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
 >
 > * hitTestBehavior用于控制组件在触摸测试过程中的响应行为，决定触摸事件是否可以穿透该组件。
 > * 此属性主要供UiTest自动化测试框架使用。取值范围参考HitTestMode，包括：
-> * "Default"：默认行为，不阻断触摸事件。
+> * "Default"：默认行为，不阻塞触摸测试。
 > * "Block"：阻断自身及子组件的触摸事件。
 > * "Transparent"：自身不响应触摸事件，但子组件可以响应。
 > * "None"：自身和子组件都不响应触摸事件。
@@ -1757,7 +1757,7 @@ int32_t OH_ArkUI_AccessibilityElementInfoSetHitTestBehavior(ArkUI_AccessibilityE
 |参数项|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)* elementInfo|表示指向[ArkUI_AccessibilityElementInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-accessibility-arkui-accessibilityelementinfo)的指针。|
-|const char* hitTestBehavior|表示触摸测试响应模式，取值为"Default"（默认行为，不阻断触摸事件）、"Block"（阻断自身及子组件的触摸事件）、"Transparent"（自身不响应但子组件可响应）、"None"（自身和子组件都不响应），不能为空指针。|
+|const char* hitTestBehavior|表示触摸测试响应模式，取值为"Default"（默认行为，不阻塞触摸测试）、"Block"（阻断自身及子组件的触摸事件）、"Transparent"（自身不响应但子组件可响应）、"None"（自身和子组件都不响应），不能为空指针。|
 
 **返回：**
 

@@ -14,7 +14,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-12-18 10:52:25"
+updateTime: "2026-12-26 09:35:25"
 ---
 
 # 并发编程
@@ -222,7 +222,7 @@ Worker的运作机制、创建方式等详情，可参见[Worker简介](https://
 
 TaskPool为应用程序提供由系统统一管理的多线程环境，无需开发者管理线程生命周期。工作线程数量由系统根据任务负载动态扩缩容，调度和资源利用率更优。
 
-使用TaskPool的基本流程：任务函数需要使用@Concurrent装饰器标注，通过taskpool.execute传入任务函数和参数后，任务被调度到后台线程执行，结果以Promise形式返回。相比Worker，TaskPool接口更易用、资源开销更低，是大多数耗时任务（如[耗时任务并发场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/time-consuming-task-overview)）的推荐选择。
+使用TaskPool的基本流程：任务函数需要使用@Concurrent装饰器标注，通过taskpool.execute()传入任务函数和参数后，任务被调度到后台线程执行，结果以Promise形式返回。相比Worker，TaskPool接口更易用、资源开销更低，是大多数耗时任务（如[耗时任务并发场景](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/time-consuming-task-overview)）的推荐选择。
 
 ```TypeScript
 import { taskpool } from '@kit.ArkTS';

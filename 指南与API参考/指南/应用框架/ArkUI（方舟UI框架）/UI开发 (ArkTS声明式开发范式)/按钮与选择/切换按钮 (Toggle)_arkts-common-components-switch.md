@@ -25,14 +25,14 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
   Toggle({ type: ToggleType.Checkbox, isOn: true }).id('toggle2') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_mo8ZttKT2iia_lcmPq25Q/zh-cn_image_0000002840744595.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C4F188A3CEF487DFF9758EBFCAA75E56A2DEF70DD552A52C78081FB50D4E705)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/200BPshcS_eEeY4lAb8Qpg/zh-cn_image_0000002815577732.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=A827532F748AC4C3A058020D500A4252ECEF92FA67E5E28FF1511FCCA60F909A)
 
   ```TypeScript
   Toggle({ type: ToggleType.Switch, isOn: false }).id('toggle3') // 请开发者替换为实际的id
   Toggle({ type: ToggleType.Switch, isOn: true }).id('toggle4') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/FKr111ouQgCVQD-Qu2bwYw/zh-cn_image_0000002840624601.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A3B81D7754F28ACB2C3FB03855E546C9341FA62D39C939B495CF10908D45BC1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/F0g-iyJ8ToWSTCazgvMdWA/zh-cn_image_0000002843857475.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16F9F05A5D52E76E615F4DF97580307609EF373C17BF2F49799A17EFACA4963)
 * 创建包含子组件的Toggle。
 
   当ToggleType为Button时，只能包含一个子组件，如果子组件有文本设置，则相应的文本内容会显示在按钮上。
@@ -51,7 +51,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
   }.width(100).id('toggle6') // 请开发者替换为实际的id
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/BtNq_ybyRb6IwPG45AxiAw/zh-cn_image_0000002812584750.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=780A5730E4D9834F9C422397DEA58AEE552C334DA833782BF7C1A8122CADA3A4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/SCjtysedQZCvQhfWrTLmxg/zh-cn_image_0000002843777493.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=D21EEE909D05C747C80F9FC51E6FC08ACCF0F52DCA649F41998FB5F99DD56025)
 
 ## 自定义样式
 
@@ -74,7 +74,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
       // ···
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/KLZmaIJkRS6C3hjayEQiRg/zh-cn_image_0000002812744752.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C07D456DE700281A8DE5176A24D7D18AC3AE281912BEBFEB095B8DD79535769)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/XU45TtNRTCSdhXJOmAAYqA/zh-cn_image_0000002815737704.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=942EB8EFB1AE5F604800F00CDC0BE602DC444E73E3C98FA88D7C8BC4137C9D83)
 * 通过switchPointColor属性设置Switch类型的圆形滑块颜色，仅对type为ToggleType.Switch生效。
 
   ```TypeScript
@@ -86,7 +86,7 @@ Toggle(options: { type: ToggleType, isOn?: boolean })
     // ···
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/IB1sKSCiRA2L29yFn5Rs7g/zh-cn_image_0000002840744597.png?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=93874F5479E016C113C338D8177ED99CD384A491B14AB5B31F968FA32DECDA36)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/RO6GYehmToGnJUA7GrHkaQ/zh-cn_image_0000002815577734.png?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF00F90DDD8B14847EE2A972D96B6157F50FF100D600F59A79F8C0A8778A0F34)
 
 ## 添加事件
 
@@ -155,5 +155,5 @@ export struct ToggleSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/OZ4zewCMTEihUVztW1eZyQ/zh-cn_image_0000002840624603.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=597F878CE290BBFD6E8181DC768EE5466924EE9E718BA8C0550EA9C7B8483702)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_NAy-Sn8S4utF-pzTvaV7g/zh-cn_image_0000002843857477.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101713Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA06705C407989354458510F4B5BD32513990274521E3BC8BE01E82ED5EA5A91)
 

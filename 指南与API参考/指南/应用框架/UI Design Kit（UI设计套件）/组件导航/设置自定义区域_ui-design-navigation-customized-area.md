@@ -6,9 +6,9 @@
 
 当应用开发者需要在标题栏区域增加自定义节点时，例如在标题栏上方区域增加分段按钮，标题下方区域增加搜索框、页签时，可以使用标题栏自定义区域设置能力。由于标题栏高度通常由系统或框架统一控制，开发者在添加自定义节点时需注意不要超出标题栏的可用空间，否则可能导致布局溢出或视觉混乱。自定义区域可能会覆盖或影响默认标题栏组件（如返回按钮、标题文字），需谨慎布局，避免交互冲突或遮挡关键元素。如果在标题栏中添加大量交互复杂、渲染频率高的组件，可能会对性能产生影响。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/TbnIo6HZQZ-t3Ts2qKbjgQ/zh-cn_image_0000002812745320.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C49058454DD431D25932A5C649C2034F9518B13D9FAFC0CA3E3DFAFFF96CC34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ZUznL9MQRW2GDTyT1o29hg/zh-cn_image_0000002815738272.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CB40445EA7D46FF87CFDCEB921FB420DFA952EF1EFA9FED1D40B6FAF832D794)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/irpxEUqvQm-7Gaw2sYRNyA/zh-cn_image_0000002840745165.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D9F1E752BAB69CEC62F8D9E5F10C3228FA29CA2AEDCA7382974F429D5986C6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7Jp_FyeIRo2iiQuqdW-9oQ/zh-cn_image_0000002815578302.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B44042BBB809ACC9EB14D1DDFE50C4C010D5EE252A3B17BE9CB0A2F5B20444FC)
 
 ## 开发步骤
 

@@ -2,7 +2,7 @@
 
 UI（用户界面）是用户与设备进行交互的界面，包含各种可视化组件（如按钮、列表等）。属性作为接口，用于控制组件的行为，属性值的变化会引起UI的变化。动画可在UI发生改变时，添加流畅的过渡效果，使属性值从起始状态逐渐变化到终点状态，避免因瞬间变化造成的突兀感，保持用户的视觉焦点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BG3Wg6QxRC-iz8DCwc1LJA/zh-cn_image_0000002840624715.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1AE4A26BD354703A31FCAD71406CF22255774C9C2B768630F4E5711DFD0DCFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/dargYV1AT2i9t7xmSaH9Kg/zh-cn_image_0000002843857587.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=069AC62EFA962100FB06B70D82579654E2757FD0159B850F71F941F09ECC2A45)
 
 动画的目的包括：
 

@@ -22,29 +22,29 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
 
 当您首次使用该功能时，可根据 **[开启开发者选项](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-developer-mode#section530763213432)** 指引先开启设备的开发者模式，然后点击**设置** -> **系统** -> **开发者选项** -> **网络领航员**即可进入网络领航员页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/dMJ5TXJUT8a7ax2DsDid1g/zh-cn_image_0000002812745458.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DEBEE4A1A61611CE662F69537F05CE09BED51AF28A84909D2EC98848D04E003)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/iMrQHoccSoKOcAoVFwWYsA/zh-cn_image_0000002815738410.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=B067F0ADC38782842F7B0DD62B62A41C7E3A3169AA2D44097A785A9757A921D3)
 
 网络领航员已预置如下常用网络模拟场景，您可以直接使用预置的网络模拟场景快速进行App使用体验测试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/6TKAumeiRgeTigsmRuOcdg/zh-cn_image_0000002840745303.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=58FAD8656E5F76D7D8B073FFAEEC424F68F6672BBDB6AB2C2AECEB8B907F46EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/bmhGqF9EROGnykkIglu39Q/zh-cn_image_0000002815578440.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB8A087E0C7ADD2F6C112D4053313C463FFAA9BB7063ACBDD6CCB1A42105CB7B)
 
 **如何启用一个网络模拟场景**
 
 在**可用的网络模拟场景** 中点击任意一个您需要模拟的场景即可启用网络模拟。例如，点击**进出电梯** 后，即可启用该模拟场景，并可查看**已生效的网络模拟场景。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/n2vWzFlVQkWCj44EwVMJKQ/zh-cn_image_0000002840625313.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C98A10440DCFCE629FBE76BD249D60530100FD2E18883D957950C8A7F43C32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/S8rLGvYCTkKgLPsTh2mh9A/zh-cn_image_0000002843858183.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F43D8973BE68AD1129A1BD35AFE72516DD10F855F900FF3666464F49E68EFF)
 
 同时您可在设备实况窗中查看到网络模拟内容（以进出电梯为例）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/TnILOp-_RJ-lOp5WM5rnuQ/zh-cn_image_0000002812585458.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E1E46C8E4D125E51D0E403382927FCE1100CDD5705F3D10FF625ACC7D51FCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/zIb27xSETsKtDI7H3ZKMqQ/zh-cn_image_0000002843778203.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB44A34A33188860B5DE92678026EC7E2ED50024B92B5FB21956BE0A45090E5)
 
 **如何停止一个网络模拟场景**
 
-如果您需要停止网络模拟场景，可点击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/jVpU-uX1QBqZGeXboEaGFg/zh-cn_image_0000002812745460.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B65DBFF51DFB668D5BECF5351814D2451DD79A8C1B2E25DDF2737F01167533)，然后点击退出该网络模拟场景即可退出模拟。
+如果您需要停止网络模拟场景，可点击右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/1Lvy8TUcT2CAi9DSIoQOYg/zh-cn_image_0000002815738412.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=45317069EC1DCCE27590517348EC7F83F479FCAB420F02473E35E37235C4867C)，然后点击退出该网络模拟场景即可退出模拟。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/GYlBXUrzS_yXxYlDAGJDgQ/zh-cn_image_0000002840745305.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=62615FBC9C460FE941B56961CA58F86370414C2D3254C3E07283161ACE259D35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/iFNqeZ5NRVGpu7jIraSv6Q/zh-cn_image_0000002815578442.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=4394C8A705094F7812DC14E18A7775CFE81F231E90B10911B1AEFD5027D0F09A)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/skQGL4dsQP6nEy3vyD-b3g/zh-cn_image_0000002840625315.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=13752903CD0754B5B5133195FE564C0C10FCD8C133F93FE0F60A1668DEBE2BC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/tmGePcd7QvuSTvL1SCxkwQ/zh-cn_image_0000002843858185.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9234364F7D3F0AD95E406C3B124D27E14BA8205887AEBF0E92DB2B1EA062583)
 
 预置的网络模拟场景使用前置条件及模拟场景阶段说明如下：
 
@@ -65,7 +65,7 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
 
 当上述预置网络模拟场景无法满足您的开发需要时，您也可以在网络领航员页面通过点击底部的 **添加自定义网络场景** 来新增所需网络配置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/U1b_lkIqRTOfqGaT5t8aEA/zh-cn_image_0000002812585460.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD883FAB854CDC28021153B72E56EFA8FA0900AE6A5BEE132FC9C9F309D536B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/veNFPYh4RwS359M7v8UG5Q/zh-cn_image_0000002843778205.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1EFA4D7E33BF5116ED92CC6591D7E59D7DE164FE113F2AB5EDEBF95368643FD)
 
 参数的取值范围参考如下，输入参数取值后会自动添加单位。自定义场景的参数配置将应用于启动时的默认网络，建议在网络环境稳定时使用。
 
@@ -84,9 +84,9 @@ App上线之前需要优化和验证App在各种网络场景的体验，例如�
 
 当您使用网络领航员能力时，可以通过实况窗实时了解网络变化，同时您也可以点击实况窗查看该场景的详细介绍，点击蓝色字体可**查看详细的网络参数** 和**网络开发代码开发最佳实践**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/wij-GSU8SVKUhLirrypeJw/zh-cn_image_0000002812745464.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B4F730F0B5647EC9320854CF3E4168CC9D71945892AC1DD3B4B7D159D111262)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Gilj477CRnGfj9oQN6SIUg/zh-cn_image_0000002815738414.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C10347CC4AAACDA371628A7D71F0180E40DA47037779D0FBA66E3BF17D2C7B5E)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/J-bNtzrbSICZTT__FpTI5g/zh-cn_image_0000002840745307.png?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB03D72B19198BCEC63EEA9FC280260FAA55259472EBCA52D0334DCB8BC3A3C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/xnmAUiEeS0CTpNLGGhv0iw/zh-cn_image_0000002815578444.png?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=C84FF32CE59303250D4AF2E0DCE169DF9FEBD2DA0C077EC626ACF41E5399B366)
 
 ## 网络领航员代码优化建议
 

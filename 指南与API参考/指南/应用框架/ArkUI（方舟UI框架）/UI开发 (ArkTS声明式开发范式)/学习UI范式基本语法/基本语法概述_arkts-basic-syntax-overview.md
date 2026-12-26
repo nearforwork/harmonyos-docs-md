@@ -6,13 +6,13 @@
 
 **图1** 示例效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/X3YhQ2tuTMmotoctU4YMZg/zh-cn_image_0000002840744041.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E0DDEAE632C85C62667153A3FBAA27B0D7106BE4DEFEF85A6EA1DC22871AFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/uFNRuSJESg-VSwY0kBWL0A/zh-cn_image_0000002843776939.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45407CBDDFD03246610295B7D1CAA4A27A3880A563C292701FC333954A0B4B0)
 
 本示例中，ArkTS的基本组成如下所示。
 
 **图2** ArkTS的基本组成
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/QMgIxA-6S4mjggRe0QNagg/zh-cn_image_0000002840624047.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BF3F70D15AD089F929AD516820396B184AABA4ABD490B110D0B7460AEF73E19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/tnDIiwvIR5m63KlJCSoL0w/zh-cn_image_0000002815737150.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=9874541205ADD359A482B8EBDF9B391A0FA3B9836A98050C1FD522D44A588024)
 > 说明
 >
 > 自定义变量不能与基础通用属性/事件名重复。

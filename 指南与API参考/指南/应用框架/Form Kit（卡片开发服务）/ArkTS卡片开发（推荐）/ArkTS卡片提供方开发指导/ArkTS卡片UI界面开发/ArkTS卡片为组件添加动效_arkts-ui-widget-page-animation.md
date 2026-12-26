@@ -19,7 +19,7 @@ ArkTS卡片开放了使用动画效果的能力，支持[显式动画](https://d
 
 以下示例代码使用[animation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animatorproperty)接口实现了按钮旋转的动画效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/uh-JpwNdRiWsAnDlNnLIow/zh-cn_image_0000002812745240.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=241B5A4D66C7F0AFE8AAF913D961A407886E09C18A606E2D29C74E400C95D70A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/uBLDxOObSvy9mXLN0ETx4g/zh-cn_image_0000002815738192.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7699529733C4D7873C6BC8930E1695277F0759C318E2BFD4E8D3606C954560)
 
 ```TypeScript
 @Entry
@@ -51,7 +51,7 @@ struct AnimationCard {
 
 以下示例代码使用[transition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transition-animation-component)接口实现了在卡片内图片出现与消失的动画效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/RXrPFvyRT020y4_6hpVhaA/zh-cn_image_0000002840745085.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE43F1F7D760D1354E48F85EF53576A3571D4F4695AE671BC521C858AA9FB04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/fGHOWBCNSTmRrwKp5PtVFw/zh-cn_image_0000002815578222.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D16A57FD42E9A0A82D36B7758654E71D0E2A9F22C39E640082F20D16BF1BB0)
 
 ```TypeScript
 // entry/src/main/ets/widget/pages/TransitionEffectExample1.ets

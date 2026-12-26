@@ -190,5 +190,5 @@ struct ForegroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/HoycbapUTgOD7QYOpAvzTw/zh-cn_image_0000002812746752.png?HW-CC-KV=V1&HW-CC-Date=20261221T083205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7927B5F540FEF18C0D6C8BFF0329221CCF822F742A78F13BC1707DA6E2D1FC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Si2C3emFT6O_FQPpE8sssw/zh-cn_image_0000002843859469.png?HW-CC-KV=V1&HW-CC-Date=20261225T101754Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F3FC2E60B3222D67DB4AD1BFB6F3AD555DCBEBBCD834899CBE74D0C95C7C68)
 

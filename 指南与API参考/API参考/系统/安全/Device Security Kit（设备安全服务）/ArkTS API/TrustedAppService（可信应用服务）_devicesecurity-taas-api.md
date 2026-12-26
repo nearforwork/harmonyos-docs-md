@@ -44,7 +44,7 @@ createAttestKey(options: AttestOptions): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -226,7 +226,7 @@ destroyAttestKey(): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:-----------------------------------------------------------------------------------------------------|
@@ -291,7 +291,7 @@ initializeAttestContext(userData: string, options: AttestOptions): Promise<Attes
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -478,7 +478,7 @@ finalizeAttestContext(options: AttestOptions): Promise<void>
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -549,7 +549,7 @@ getCurrentSecureLocation(timeout : number, priority: LocatingPriority): Promise<
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -688,7 +688,7 @@ procSecImageTransform(srcSecImage: ArrayBuffer, procParams: SecImageProcParamsAr
 
 **错误码：**
 
-以下错误码的详细介绍请参见[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[ArkTS API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-devicesecurity-taas) **。**
 
 |错误码ID|错误信息|
 |:---------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -945,7 +945,7 @@ async function compressAndCropSecImage(): Promise<void> {
 |width|number|否|否|裁剪区域的宽度，即横向的长度，取值范围在 0 到 640 之间的偶数，且需满足 x 与 width 的和不大于 640。单位：像素（pixel）。|
 |height|number|否|否|裁剪区域的高度，即纵向的长度，取值范围在 0 到 480 之间的偶数，且需满足 y 与 height 的和不大于 480。单位：像素（pixel）。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/iOIP82ESTBWa50lpJdaZjw/zh-cn_image_0000002840627697.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083220Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F20E71CDBEFD1220A8DC039DC2766EA6A06588F22A5A855EBCC0395C47F320A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/EikCIBXlSMWWeaJVb7Em9Q/zh-cn_image_0000002815740778.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101806Z&HW-CC-Expire=31536000000&HW-CC-Sign=4939C047A756C438A1BDB66FE175298561F0619BCFE10BACD203EDB5A920B490)
 
 ## SecImageBuffer
 

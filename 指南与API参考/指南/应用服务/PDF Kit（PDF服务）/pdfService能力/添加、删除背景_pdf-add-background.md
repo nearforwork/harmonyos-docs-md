@@ -2,7 +2,7 @@
 
 对指定页面添加背景图片或背景颜色，并设置大小、旋转、透明度和位置等属性，支持图片格式：PNG、BMP、JPEG。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/oM73XGFKRnSAGyfJ1LYiRA/zh-cn_image_0000002840746087.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF5E4E9EFEC7438B8B2A8E3F69EBDED67D3407B5FFFC1F79C0FAEDF321115C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/Jvc02RN_SWOKTUfNX_oFXQ/zh-cn_image_0000002843778985.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCD77B57E3BB3E2CF74CE3DA1AE7912E43F74BFADA333673290809D91D0EA080)
 
 ## 接口说明
 

@@ -12,7 +12,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-12-18 10:52:25"
+updateTime: "2026-12-26 09:35:25"
 ---
 
 # 基本运算符
@@ -236,7 +236,7 @@ console.info(`${nan1 === nan2}`);        // false
 console.info(`${Number.isNaN(nan1)}`);   // true
 ```
 
-NaN不等于任何值（包括自身），NaN === NaN恒为false，因此不能用===判断浮点计算结果是否为NaN，应使用Number.isNaN判断。
+NaN不等于任何值（包括自身），NaN === NaN恒为false，因此不能用===判断浮点计算结果是否为NaN，应使用Number.isNaN()判断。
 
 ArkTS还支持松散相等（==）。由于静态类型检查限制了不同类型值之间的比较，==与===的差异主要体现在对null与undefined的处理上：==将两者视为相等，===则严格区分。若无特殊需要，建议使用更严谨的===：
 

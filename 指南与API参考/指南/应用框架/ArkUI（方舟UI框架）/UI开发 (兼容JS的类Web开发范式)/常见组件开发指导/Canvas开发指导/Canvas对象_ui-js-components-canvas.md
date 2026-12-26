@@ -29,7 +29,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/Mfz4NAJqSlylf9Sgdr_GSw/zh-cn_image_0000002812745050.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=23879C98A334DA5872D1863ECD19191F5DF25D3E4154679F3FD2E13F665B9A56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oP95R_N8SgOqOt4REabj1Q/zh-cn_image_0000002815738002.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC81D25DB52149410A9FED377FDE99988784485304C125257930B5DE08CE811)
 > 说明
 >
 > * Canvas组件默认背景色与父组件的背景色一致。
@@ -66,7 +66,7 @@ canvas {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/mdMY-qFDRD6xbARt6JAG-Q/zh-cn_image_0000002840744895.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF22EE9C46FFE620C7C67B2AE7C20B1678C9A0F99D991C15B4E7EC29C5022034)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/AXyaYvFjQEarilhqX_PSbA/zh-cn_image_0000002815578032.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61F5ACE47F68E0839E1E269A0DE4D0238604688DC9763C7D7CF29985F57EE93)
 
 ## 添加事件
 
@@ -134,7 +134,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/XIOEq-JHQ-G6bj4sorWtOA/zh-cn_image_0000002840624903.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C5F5D62F9547D6A3B007F050D219C08760F3BB80E983639141B2188FD643C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/9jhHqX_8R2C6_P7HQF2MBA/zh-cn_image_0000002843857775.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1573A660415032E6824EE05E92DCE76E9996C5975C9599E647587278D8D8C78)
 > 说明
 >
 > 画布不支持在onInit和onReady中进行创建。

@@ -8,5 +8,5 @@ Caffe网络中具有相同类型名但计算功能不同的层。比如Detection
 
   **图1** 输出算子类型修改前（左）和修改后（右）
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/VjJRzHQ0SjGRdYioWIV3rw/zh-cn_image_0000002840626291.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC6BCF31E0399EC69DE5937D6589E25C22672A3FE9CBD70B8AE586D3C4E825D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/KA_M35RZRtOhmbzUb61c3A/zh-cn_image_0000002815739388.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D34D220D52DA6FDB2A7F81607350E64DEECEA471AD4EB989FFB2F7362B0EAB8)
 

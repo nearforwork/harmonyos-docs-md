@@ -47,11 +47,11 @@ struct loadFontSyncCard {
 
 > 说明
 >
-> * 本地字体集可加载多个自定义字体，所有字体合计最大内存限制加载20MB。
+> * 本地字体集可加载多个自定义字体，所有字体合计最大内存为20MB。
 >
 > * 同一应用的所有卡片共用一个本地字体集实例。加载或卸载自定义字体后，所有卡片的字体显示会同步更新。
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/K1YHSOCsTvi_xKBXvFCLgQ/zh-cn_image_0000002812585240.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF5424A89B729D5F59A78B2E867850364B321940A2CF404BDB54758AB46B9B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nIZBMT5oTX6_icDXAScwOQ/zh-cn_image_0000002843777983.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF69E8C36F09C3DCD4D1DAEBA491CD8A95BD1E385DA68A00D1D7B3520D23792A)
 

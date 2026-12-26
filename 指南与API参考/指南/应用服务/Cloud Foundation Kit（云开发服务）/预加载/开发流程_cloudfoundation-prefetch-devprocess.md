@@ -2,7 +2,7 @@
 
 开发预加载，总体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/wluB8_XuT326fevUp3Aatw/zh-cn_image_0000002812745990.png?HW-CC-KV=V1&HW-CC-Date=20261221T083055Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5FB07E3FC419AEB28C88B7BB41DC28FE14A2A3898357A891AE15000B49AE716)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MqlJADRZTBCvEMtNA-oOBw/zh-cn_image_0000002815738938.png?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC092ADD516C878D6E5F9C86005D0D34DF3D1A5E43D3C52E6CBBCD184E251FD8)
 
 1. [配置预加载](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cloudfoundation-prefetch-config)：在HarmonyOS 开发者中心云端预加载界面选择数据来源类型，并进行相关配置。
 

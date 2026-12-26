@@ -6,7 +6,7 @@
 
 > phone | 2in1 | tablet
 
-定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Rr4RI97iSr6OtV1MDwn9yA/zh-cn_image_0000002812587850.png?HW-CC-KV=V1&HW-CC-Date=20261221T083231Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CA546E0C46D86A85653D2C07761982E242B7CE019CB6C53CE21E2D0E6A051A6)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/E4a8M1h4R4KuZ34Ft3q1Ow/zh-cn_image_0000002815580820.png?HW-CC-KV=V1&HW-CC-Date=20261225T101805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E68281E51FDD20647E1EDFB3A631ADD2F4D1B3C2C22023A2D0F6438C08287DB)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
 
 **系统能力：** SystemCapability.FAST.Core
 

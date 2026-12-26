@@ -22,16 +22,16 @@
 
 4. 点击"游戏启动加速服务"对应的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/2-gVocYkRGWfMiOXYNGahQ/zh-cn_image_0000002840745681.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=777F52DA2AAC221E33E5B3C0B1ED7E50ACF556A3E6BFBE202C5A964EACEE212C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/C5NWTBekThuIXjmcvIY1jA/zh-cn_image_0000002815578818.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDCCC77BDA18CDC959031148D1BAA44A74CE427C5049A44D6430598D48AC79A0)
 5. 参考"申请原因"中的模板，提供申请必需的相关信息，包括应用介绍、使用场景、申请用途，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/EUA3ipqOSlyW2ax0rC4dcg/zh-cn_image_0000002840625693.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=E68B7638B24A52857AC9BF6A2FAB5EB0516540A80646F940631666512D945982)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/L-ZmwV4aREOm_UZj228Ncg/zh-cn_image_0000002843858561.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=E27702A705C38947ACA52E5BC5A976679FB0457CE802F2CAE444CBA5FE649A8D)
 
    返回"开放能力管理"页面，申请状态显示"审核中"，1~3个工作日内反馈申请结果，请留意互动中心的"服务开通申请"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/FmKQ1gLbTyqDOOJf-fo1qg/zh-cn_image_0000002812585836.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A276F9EB18343C6F8B86430320291A5633617B0989BCE2639236DE23FEC131)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/iwdPk8i1S8Wqg1S1RGWwyw/zh-cn_image_0000002843778581.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB457C7345124B17B1D56CE89822EA32C5B25BA4564681652545B361EC1C538)
 
    申请通过后，互动中心会发送通知给您，同时申请状态显示"已通过"，至此，应用已成功开启游戏启动加速服务开放能力。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hbvBCv3TR2qkxSatyA5Mpw/zh-cn_image_0000002812745840.png?HW-CC-KV=V1&HW-CC-Date=20261221T083049Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CA1050281E9E1BF12B3DEED9BBE345D1F563B840282ECA4A6F56A5AA29EE94)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/e4TlKCCCSf29sOgGD-7G6g/zh-cn_image_0000002815738790.png?HW-CC-KV=V1&HW-CC-Date=20261225T101702Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D36B08D38F77EE1BDC9F6B1C982C6A69FF89ECFED6BBEEF5BA270B5BEA6EA1)
 

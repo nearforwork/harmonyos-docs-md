@@ -227,3 +227,16 @@ rawheap文件的大小和生成耗时与当前ArkTS堆内存大小及存活对�
 
 使用[DevEco Studio 6.1.1 Release](https://developer.huawei.com/consumer/cn/download/deveco-studio)及以上版本的工具。
 
+### 解析时内存不足
+
+**问题现象**：工具解析过程中异常退出，未生成.heapsnapshot文件，且没有[ERROR]日志。终端输出如下：
+
+```text
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+```
+
+**原因与处理**：工具解析时会将rawheap文件中的对象数据读入内存，并为每个对象及其引用关系构建节点和边。因此，解析时占用的内存通常是rawheap文件大小的数倍。当主机可用内存不足时，内存分配失败，工具异常退出。可采取以下处理措施：
+
+* 关闭其他占用内存的程序后重试。
+* 若主机内存仍不满足要求，更换到内存更大的主机上执行解析。
+

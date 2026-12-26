@@ -28,7 +28,7 @@ upload(options: UploadRequestOptions): void
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
 >
-> 从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestuploadfile9)替代。
+> 从API version 3开始支持，从API version 9开始废弃。建议使用[request.uploadFile()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request#requestuploadfile9)替代。
 
 **参数：**
 

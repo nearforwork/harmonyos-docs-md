@@ -41,7 +41,7 @@ Makefile是Make工具的配置文件，用于描述项目的构建规则和依�
 
    通过分析源库的Makefile文件可知，以下几个内容需要进行重新配置：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/V-z7MJlOTJSrdZULNUEdAg/zh-cn_image_0000002840626419.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=24A0B4B13A1A5C4D476717FCBCA8C11217D2718A8FC0B9F6965EF4D0E11F7368)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4qA0uS4XS06VO9W-ukqQdg/zh-cn_image_0000002815739516.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66D73553ECAA6090EF36516A18B674F674C9ED456F81638AE1DF6957CE8F6B2)
 
    **a. 编译命令配置。**
 

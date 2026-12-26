@@ -8,7 +8,7 @@ AVRecorder支持开发音频或视频单独录制，集成了音频捕获、音�
 
 **图1** 录制状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/irxQRDQjRl-zKVE7yRbkeA/zh-cn_image_0000002812585668.png?HW-CC-KV=V1&HW-CC-Date=20261221T083053Z&HW-CC-Expire=31536000000&HW-CC-Sign=636D17F49B0EA992A77F9664145B140CA9AC6521FE9CFEBDF610607D20466D72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/LBKrhZLZTMm1X2VWtdbSrg/zh-cn_image_0000002843778413.png?HW-CC-KV=V1&HW-CC-Date=20261225T101704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5649A671535A7FE99CB96C9E5FCCE6C34775845A74BF9D302FD3F652B5188E9)
 
 状态的详细说明请参考[OH_AVRecorder_State](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-avrecorder-base-h#oh_avrecorder_state)。
 

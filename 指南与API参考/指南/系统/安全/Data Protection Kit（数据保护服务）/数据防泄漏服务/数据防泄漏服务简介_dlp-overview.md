@@ -18,7 +18,7 @@ DLP整体解决方案由3个主要部件构成。
 
 ## 运作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/KQbxGM06RRCTgD19pfKhOQ/zh-cn_image_0000002840745209.png?HW-CC-KV=V1&HW-CC-Date=20261221T083114Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FF47F56835CDCD27A83BEE9AEB4F220BE9D6FA0B01CA58B9195F216FC34DC80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/vyCp18NCQX2kcmiQ7dvz4g/zh-cn_image_0000002815578346.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A7D7976CFE237B42D0E57D144446A3DEFF6571F60399839D77493EC8F9941F)
 
 **DLP文件生成**
 

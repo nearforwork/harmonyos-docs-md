@@ -71,7 +71,7 @@ NavDestination提供了两种类型。
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/PKvAvLbNQwST6zxgLUrh7A/zh-cn_image_0000002812744472.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE4942ECE0DD915B3C2BEDEAE99FFECFC91AF5E51C0010A9CEFB92598D6AC9F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/mQo7ZUvpQwK7YyllPiDZvw/zh-cn_image_0000002815737424.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=0317EAD0ADBDA80151E0C6F9E22BC849F4137C55E4F04C87F0F6B94D434E7133)
 
 ## 页面生命周期
 
@@ -79,7 +79,7 @@ NavDestination提供了两种类型。
 
 生命周期时序如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Ql16iwcoRQmrnOXr8IUkTg/zh-cn_image_0000002840744317.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D245A49F1E6FDE28EDD37CD6569482AB6C3032ED17AAEBB4406ED5572D0445)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/VkIapLcGQpOaa8srzFWq-w/zh-cn_image_0000002815577454.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=463C6DCEBE061509D609B620B89FEB158E26D79F57FEF52A2824F3126B19FC46)
 
 * **[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#abouttoappear)**：在创建自定义组件后，执行其build()函数之前执行（NavDestination创建之前），允许在该方法中改变状态变量，更改将在后续执行build()函数中生效。
 * **[onWillAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onwillappear12)**：NavDestination创建后，挂载到组件树之前执行，在该方法中更改状态变量会在当前帧显示生效。

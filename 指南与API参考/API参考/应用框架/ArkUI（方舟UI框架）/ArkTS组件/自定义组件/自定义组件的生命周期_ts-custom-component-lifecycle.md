@@ -152,7 +152,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/KH1202YLTW28oWIFdS482g/zh-cn_image_0000002812587364.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3CB51120F4D4B3F8BA3ED68079E98AD998B36DA91FF09BA5671A217C1A6100)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/KM6JpILXSEKVsl5pOmcaMg/zh-cn_image_0000002815580332.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA110CFA399296B9C85108D7C233E52B800A44C890B9DBAD30E1C154D132C2F)
 
 ## onNewParam^19+^
 
@@ -572,7 +572,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/FYhSnMtnRAiFbozSUgz4iw/zh-cn_image_0000002812747368.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B4F27CB919C70C35263333230D660715F381265BC73AFF157727BA2CF78E8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/wRCmLCYBSoq3Q5R7eFqFzw/zh-cn_image_0000002843860075.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=0622821021E2C6FC02595ED4EEFEEEE79934E2F7340AD4CD2663DD20EEEBCFE8)
 
 V2：
 
@@ -645,7 +645,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/G_rvwSwyQwewm9hpzaNKuQ/zh-cn_image_0000002840747211.png?HW-CC-KV=V1&HW-CC-Date=20261221T083158Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAAFD4FEC63206746F64171D77CA76DE73463B36237C77B7ED0225BEB89A9D09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/nitpKMn1TCWgxctsrrKjXg/zh-cn_image_0000002843780095.png?HW-CC-KV=V1&HW-CC-Date=20261225T101741Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8304E1069BB344F22FE6C376039E1DDF635A615BBD93BE764552A31127CC508)
 
 ## pageTransition^9+^
 

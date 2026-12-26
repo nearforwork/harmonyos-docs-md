@@ -46,7 +46,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 
 业务关联如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/E5gwcUjmQ1CqMvceNvq8xA/zh-cn_image_0000002812585370.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083112Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07EFB8507DB18C7293ED45E53D3C0513EB802C40873074ED2E218022A5F2950)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/JzyHCu6rSqGnoc1PPo5ZnA/zh-cn_image_0000002843778115.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101718Z&HW-CC-Expire=31536000000&HW-CC-Sign=22444E9FAC92874EC5E5B3A2450E64ACF34242F5D34C344037DE4CE29E2F360D)
 
 ## 约束与限制
 
@@ -85,7 +85,7 @@ Device Security Kit（设备安全服务）提供应用设备状态检测（Devi
 |业务风险检测|Phone、Tablet|
 |星盾机密风控引擎|Phone、Tablet、PC/2in1|
 |反诈选择器|Phone、Tablet|
-|侧载安全管控|Phone、Tablet、PC/2in1、Wearable、TV|
+|侧载安全管控|Phone、Tablet、PC/2in1、Wearable、TV、Car|
 |防窥保护|Phone|
 |病毒防护服务管理|PC/2in1|
 |超级隐私模式|Phone、Tablet、PC/2in1|

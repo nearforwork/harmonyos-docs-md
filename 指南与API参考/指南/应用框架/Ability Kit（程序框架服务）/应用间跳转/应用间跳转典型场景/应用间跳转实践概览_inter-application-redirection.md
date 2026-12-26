@@ -29,7 +29,7 @@
 
 **图 1** 用户B点击链接跳转到详情页的效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/1BEW3RyORmWztfbJMoXD1Q/zh-cn_image_0000002840623981.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC7ABC66DF4DDBC9DAAEA81FBC9D8AF98347F9939A5516A845358786FBAF595)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/G87oxKasQre7sfkIr7PvhQ/zh-cn_image_0000002815737084.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9F8A20B28F1997298DFAEFE7AF40B53A4E52566992863A3574C99519B936A3)
 
 通过系统分享面板，将包含App Linking的链接分享给好友，实现一键直达原内容。详细请参见[社交分享跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/social-sharing-redirection)。
 
@@ -42,7 +42,7 @@
 
 **图 2** 点击视频应用广告跳转汽车商城应用详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/imCggrrwTTyFsAmLFpcKvA/zh-cn_image_0000002812584132.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B6D647D523F53C20ACBCA495CFF79690D5868C428F987A71AFCC91AC1FBF178)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rP-lLb7lQj21aj3pIs0l2w/zh-cn_image_0000002815577114.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=45B011257879650EF21AC395E8DDFE26BF9ABD95391D9808997FB4D0FCA55A87)
 
 通过App Linking实现从广告链接到应用特定页面的精准跳转，提高营销转化率。详细请参见[广告跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ad-redirection)。
 
@@ -56,7 +56,7 @@
 
 **图 3** 点击聊天界面电话号码拉起系统拨号界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/lNWGKpQFQrGo07-2anJ7uA/zh-cn_image_0000002812744134.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=24BE9C8FD56F8F8B1D90ABA1C84F931C55541502647DEEC1F924EB3BD3605241)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/TNO54pRWTCCZXrIbmYzj3w/zh-cn_image_0000002843856857.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C5E410676333A40CDFA71ECCD803731511FA4490022C257CF42DACD45F73BA)
 
 通过系统的文本识别能力，识别其中的特殊文本，从而实现从文本到功能的直接跳转。详细请参见[特殊文本识别跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/special-text-recognition-redirection)。
 
@@ -78,7 +78,7 @@
 * [直达应用市场](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-direct-to-ag)：未安装应用时可跳转至应用市场应用详情页。
 * [延迟链接](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)：支持应用安装后恢复之前的跳转意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/zdtX8lbQQHWtFWd6j-QqGA/zh-cn_image_0000002840743977.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD9D62BE44EEB0E98A4AF1AED3F2866C7BD6458FC1D24281065DED30D7A47F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_A5r33xLTPWuFNh0HUVsiw/zh-cn_image_0000002843776875.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C9A47977CF5C6B75509A8138EB2BB819CFE98BC334B5FE27BE079D93EDD1279)
 
 基于安全性和用户体验的全面考量，建议优先采用App Linking技术。与Deep Linking相比，App Linking提供了更高的安全性，避免了仿冒风险，并提升了用户在应用间跳转时的整体使用体验。
 

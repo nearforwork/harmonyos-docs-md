@@ -776,7 +776,7 @@ struct CrossLanguage {
 
 8. 运行程序，在示例主页面点击CrossLanguage按钮进入跨语言属性设置页面，在ArkTS侧点击setCrossLanguageOptions按钮，设置当前attributeSetting为true，在Native侧点击按钮，设置ArkTS侧Scroll组件滚动条的颜色和粗细属性。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Gd22ISLeRryOG5BeOk399g/zh-cn_image_0000002840744771.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083109Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D2ABCDA91BB33A5A5C8804C8FD6569097FE2F714F55C88E9FCA8EE1352A40DA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/o2iQ74UHRre_tXPYmmvtuQ/zh-cn_image_0000002815577908.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7927C837A0472A59F78BD572F3F683D6CF54007FC7F5DB21CF28CA30F8F773A)
 
 ## 支持跨语言设置属性的节点类型
 

@@ -32,11 +32,11 @@ UTD中定义的标准化数据类型在设计原则上按物理和逻辑分为�
 
 **图1** 物理标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/GrYqswp6RB-2EL0Q3JTuEw/zh-cn_image_0000002812744154.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E7910B86584DCE1EBCCC8AD26C2612554963A7F8F525EAB4E43E30FE2E64CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/c-W0htLuQeu5vqFipNEFzg/zh-cn_image_0000002843856877.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=173066A66B82F14E578B8C4789FE25990DDAA0947DC6FA157CF248BAC2A796B8)
 
 **图2** 逻辑标准化数据类型示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/1Xhi_DqXQ7i6xH3Du6KylQ/zh-cn_image_0000002840743997.png?HW-CC-KV=V1&HW-CC-Date=20261221T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=907B2E920838C193843052757D02170F09EFD9067888152605D32135146A6E74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/MJJcTqUbTSuK4eFXVKUucw/zh-cn_image_0000002843776895.png?HW-CC-KV=V1&HW-CC-Date=20261225T101710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C0DE7D46A5F74C826BE4B27C06CC5762B44D6FE6B5DE6DA962A49D8B7AE6586)
 
 ## 标准化数据类型的定义
 

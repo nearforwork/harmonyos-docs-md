@@ -199,5 +199,5 @@ calendardata示例：
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/O_A9WhCgTs2-oNyZwdnVog/zh-cn_image_0000002812587730.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA2B43CFF8A10DDE8932C33D413DE8F9ACA91C1E8541AA485D15478EFE8F5A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/1G5tIvA1Swyb8DvFvwwv9A/zh-cn_image_0000002815580700.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE49FF139064792BD31EFD2886E0EC3A07275F6CE5674D85A385B6E8508A864D)
 

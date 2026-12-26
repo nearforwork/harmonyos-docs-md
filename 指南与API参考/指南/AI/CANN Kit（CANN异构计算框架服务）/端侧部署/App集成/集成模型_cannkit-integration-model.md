@@ -6,7 +6,7 @@
 
 本节阐述同步模式下单模型的使用，从流程上分别阐述每个步骤在应用层和native层的实现和调用。接口请参见[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit)，示例请参见[SampleCode](https://gitcode.com/HarmonyOS_Samples/cannkit-samplecode-clientdemo-cpp)，本示例支持加载离线模型对图片中的物体进行分类，App运行效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/2r822YJ_S0uoUr1QyMWhQw/zh-cn_image_0000002812746408.png?HW-CC-KV=V1&HW-CC-Date=20261221T083046Z&HW-CC-Expire=31536000000&HW-CC-Sign=558D886E478A7A2DD91B26ECF0AD296364AFA5DFFE2031858678A42E71BE8D93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hhxp3GrmRYejqvt8RiQoUQ/zh-cn_image_0000002843859127.png?HW-CC-KV=V1&HW-CC-Date=20261225T101700Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F64B6622EBC562C163C26D7E2835F57DF91FFC823EE926FA4DB4BD41EDFC0C8)
 
 ## 预置模型
 

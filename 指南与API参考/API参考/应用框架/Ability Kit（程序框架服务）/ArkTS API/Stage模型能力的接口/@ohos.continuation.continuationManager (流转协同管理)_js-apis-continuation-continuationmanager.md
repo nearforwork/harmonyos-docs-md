@@ -682,7 +682,7 @@ startDeviceManager(token: number, callback: AsyncCallback<void>): void
 拉起设备选择模块，可显示组网内可选择设备列表信息，无过滤条件，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -719,7 +719,7 @@ startDeviceManager(token: number, options: ContinuationExtraParams, callback: As
 拉起设备选择模块，可显示组网内可选择设备列表信息，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -762,7 +762,7 @@ startDeviceManager(token: number, options?: ContinuationExtraParams): Promise<vo
 拉起设备选择模块，可显示组网内可选择设备列表信息，使用Promise方式作为异步方法。
 > 说明
 >
-> 从API version 9开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -808,7 +808,7 @@ startContinuationDeviceManager(token: number, callback: AsyncCallback<void>): vo
 拉起设备选择模块，可显示组网内可选择设备列表信息，无过滤条件，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -864,7 +864,7 @@ startContinuationDeviceManager(token: number, options: ContinuationExtraParams, 
 拉起设备选择模块，可显示组网内可选择设备列表信息，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -926,7 +926,7 @@ startContinuationDeviceManager(token: number, options?: ContinuationExtraParams)
 拉起设备选择模块，可显示组网内可选择设备列表信息，使用Promise方式作为异步方法。
 > 说明
 >
-> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
+> 从API version 9开始支持，从API version 22开始废弃，建议使用[startDiscovering()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#startdiscovering)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -991,7 +991,7 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState,
 通知设备选择模块，更新当前的连接状态，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始废弃，建议使用[getAvailableDeviceListSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
+> 从API version 9开始废弃，建议使用[getAvailableDeviceListSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -1015,7 +1015,7 @@ updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState)
 通知设备选择模块，更新当前的连接状态，使用Promise方式作为异步方法。
 > 说明
 >
-> 从API version 9开始废弃，建议使用[getAvailableDeviceListSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
+> 从API version 9开始废弃，建议使用[getAvailableDeviceListSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -1044,7 +1044,7 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 通知设备选择模块，更新当前的连接状态，使用AsyncCallback方式作为异步方法。
 > 说明
 >
-> 从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
+> 从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1083,7 +1083,7 @@ updateContinuationState(token: number, deviceId: string, status: DeviceConnectSt
 通知设备选择模块，更新当前的连接状态，使用Promise方式作为异步方法。
 > 说明
 >
-> 从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
+> 从API version 9开始支持，从API version 22开始废弃，建议使用[getAvailableDeviceListSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-distributeddevicemanager#getavailabledevicelistsync)替代。
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 

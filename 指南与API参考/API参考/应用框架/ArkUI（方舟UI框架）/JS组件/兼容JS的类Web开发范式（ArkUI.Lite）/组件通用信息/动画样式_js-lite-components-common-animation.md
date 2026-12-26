@@ -51,7 +51,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/Bvc0KOvhSTSFpC90pvEjUg/zh-cn_image_0000002812747710.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083203Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D96F36DDB97176D471C8C05B7F477C08C8CF883CD598077639EB24848E821A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Tk_S5LzCQZugBs8lKpb2sA/zh-cn_image_0000002843860417.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101757Z&HW-CC-Expire=31536000000&HW-CC-Sign=A078D9BE9825139D68C75A129291B0AF588AD347BB8FF5A52C29A0930D219570)
 > 说明
 >
 > @keyframes的from/to不支持动态绑定。

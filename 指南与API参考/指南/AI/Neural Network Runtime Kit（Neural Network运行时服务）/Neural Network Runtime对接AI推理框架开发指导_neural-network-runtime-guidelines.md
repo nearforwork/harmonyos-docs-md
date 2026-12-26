@@ -8,7 +8,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
 
 **图1** Add单算子网络示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Dx779EnYTpKAmd_g2Oc7Cg/zh-cn_image_0000002812586506.png?HW-CC-KV=V1&HW-CC-Date=20261221T083045Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D8507B47D90782A4CECE4B337FF238CB113D546B4DFACCEBC83E5F161E2889A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7TMPgGyXSiWt-8DzUxmnUQ/zh-cn_image_0000002815579488.png?HW-CC-KV=V1&HW-CC-Date=20261225T101659Z&HW-CC-Expire=31536000000&HW-CC-Sign=E998AA28A48AF6BCA8826156188F6DB92F0EFBCF7DAE39DBDE8A6FB4DF13895F)
 
 ## 环境准备
 
@@ -103,6 +103,7 @@ Neural Network Runtime部件的环境要求如下：
 |OH_NN_ReturnCode OH_NNTensor_GetSize(const NN_Tensor *tensor, size_t *size)|获取张量数据所在共享内存的大小。|
 |OH_NN_ReturnCode OH_NNTensor_GetOffset(const NN_Tensor *tensor, size_t *offset)|获取张量数据所在共享内存上的偏移量，张量数据可使用的大小为所在共享内存的大小减去偏移量。|
 |OH_NN_ReturnCode OH_NNTensor_Destroy(NN_Tensor **tensor)|销毁张量实例。|
+|OH_NN_ReturnCode OH_NNModel_SetTensorType(OH_NNModel *model, uint32_t index, OH_NN_TensorType tensorType)|设置张量类型。|
 
 ### 执行推理接口
 
@@ -316,7 +317,7 @@ Neural Network Runtime的开发流程主要包含**模型构造** 、**模型编
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
        returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add second TensorDesc to model failed.");
+       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add third TensorDesc to model failed.");
 
        returnCode = OH_NNModel_SetTensorType(model, 2, OH_NN_ADD_ACTIVATIONTYPE);
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -340,7 +341,7 @@ Neural Network Runtime的开发流程主要包含**模型构造** 、**模型编
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set TensorDesc format failed.");
 
        returnCode = OH_NNModel_AddTensorToModel(model, tensorDesc);
-       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add forth TensorDesc to model failed.");
+       CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Add fourth TensorDesc to model failed.");
 
        returnCode = OH_NNModel_SetTensorType(model, 3, OH_NN_TENSOR);
        CHECKNEQ(returnCode, OH_NN_SUCCESS, OH_NN_FAILED, "Set model tensor type failed.");
@@ -405,7 +406,7 @@ Neural Network Runtime的开发流程主要包含**模型构造** 、**模型编
    {
        // 创建编译实例compilation，将构图的模型实例或MSLite传下来的模型实例传入
        OH_NNCompilation* compilation = OH_NNCompilation_Construct(model);
-       CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCore_ConstructCompilationWithNNModel failed.");
+       CHECKEQ(compilation, nullptr, OH_NN_FAILED, "OH_NNCompilation_Construct failed.");
 
        // 设置编译的硬件、缓存路径、性能模式、计算优先级、是否开启float16低精度计算等选项
        // 选择在第一个设备上编译模型

@@ -6,7 +6,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/TQMJgS46TnelR2lOag8k1Q/zh-cn_image_0000002840625755.jpg?HW-CC-KV=V1&HW-CC-Date=20261221T083054Z&HW-CC-Expire=31536000000&HW-CC-Sign=268A9875A0BF0A5FABD21304A5919A3B7FF479DD09FE7328A5F6A1A4F3AAD25E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/RxA0oN4TS5yM_PHaxmB_Gg/zh-cn_image_0000002843858623.jpg?HW-CC-KV=V1&HW-CC-Date=20261225T101706Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84C63A3165C271B8D7E50FF8CA9F1DAE917D4165740BF26442ED46F97553BBB)
 
 业务流程中各任务描述如下：
 

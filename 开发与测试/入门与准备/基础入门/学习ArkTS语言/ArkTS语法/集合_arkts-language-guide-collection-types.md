@@ -14,7 +14,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-12-18 10:52:25"
+updateTime: "2026-12-26 09:35:25"
 ---
 
 # 集合
@@ -89,7 +89,7 @@ if (index >= 0 && index < arr.length) {
 
 ### 数组的遍历
 
-数组遍历常用于数据处理、查找、统计和转换。选择方式时：只需值用for...of，需要索引用for循环，函数式处理用forEach，遍历中不要修改数组长度。
+数组遍历常用于数据处理、查找、统计和转换。选择方式时：只需值用for...of，需要索引用for循环，函数式处理用forEach()，遍历中不要修改数组长度。
 
 ```TypeScript
 let iterArr: number[] = [1, 2, 3, 4, 5];
@@ -104,7 +104,7 @@ for (let i = 0; i < iterArr.length; i++) {
 }
 ```
 
-forEach方法以函数式风格遍历数组，对每个元素执行回调：
+forEach()方法以函数式风格遍历数组，对每个元素执行回调：
 
 ```TypeScript
 let forEachArr: number[] = [1, 2, 3];
@@ -114,7 +114,7 @@ forEachArr.forEach((value: number, index: number): void => {
 });
 ```
 
-forEach不支持break，需要提前退出遍历时使用for...of或for循环。
+forEach()不支持break，需要提前退出遍历时使用for...of或for循环。
 
 ```TypeScript
 let iterArr2: number[] = [1, 2, 3];
@@ -455,7 +455,7 @@ let opsHas10: boolean = opsSet.has(10); // false
 console.info(`${opsSet.size}`);  // 4（元素为1、3、4、5）
 ```
 
-遍历Set用for...of或forEach，也可通过values()、keys()获取迭代器：
+遍历Set用for...of或forEach()，也可通过values()、keys()获取迭代器：
 
 ```TypeScript
 let iterSet: Set<number> = new Set([1, 2, 3]);
@@ -597,7 +597,7 @@ console.info(`${opsMap.size}`);  // 0
 
 ### Map的遍历
 
-Map遍历使用forEach或for...of循环，可以遍历键、值或键值对。
+Map遍历使用forEach()或for...of循环，可以遍历键、值或键值对。
 
 ```TypeScript
 let iterMap: Map<string, number> = new Map([

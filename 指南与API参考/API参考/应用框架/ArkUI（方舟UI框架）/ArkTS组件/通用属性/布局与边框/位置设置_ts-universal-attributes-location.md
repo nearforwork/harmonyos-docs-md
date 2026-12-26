@@ -508,7 +508,7 @@ struct PositionExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/xWnztEXmSCutdEHKa8CZ5Q/zh-cn_image_0000002840746559.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=E82354BDE975D5FB4655A29127903A28224F4584C66ADF5D812345099AD74FA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/21hS57LZQROASds3UB1O7Q/zh-cn_image_0000002843779455.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA057BB8B174F3624D3C6844EBD1891D20237A38387F01167E87D0464A575E6)
 
 ### 示例2（位置偏移）
 
@@ -599,7 +599,7 @@ struct PositionExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/dtKEwOQPSp6D810-zkk4NA/zh-cn_image_0000002840626571.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93409FFEC730AA199D97D8E5DFCA046B7B0D8B8183C8F76174735FB06A8ED70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/fcQslAMDSreLXk7ZlmdExw/zh-cn_image_0000002815739664.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5780BD606A05E1F5189DB4DA981CB0543D5AD699349E3A8A69F6D14D3031458)
 
 ### 示例3（绝对定位和相对偏移）
 
@@ -681,7 +681,7 @@ struct Example3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kz3ekWRSQ02SeDBhzQWOaw/zh-cn_image_0000002812586714.jpeg?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=D671A7E9D597CD1941ECECB882AD14B6238E0DBB76B28C665D7F94BA9976F9B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/QVpY6MoMSbe0r3OPiYmgCg/zh-cn_image_0000002815579694.jpeg?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2268B61DA3E1266B2731569FC30D216095C9912C720147DB35DAC7EC995C97)
 
 ### 示例4（镜像效果）
 
@@ -785,11 +785,11 @@ struct Example4 {
 
 镜像前效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/zv0_nPGyRVmfMy999d-gMA/zh-cn_image_0000002812746720.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C9B11F91C20943F845B5CE4E298ED7A53701E3E0B023AF12968D2622E8C307E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/gVk3zYq8TDOHWbulSutlfg/zh-cn_image_0000002843859437.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A85393ED82D149016815D3FFCE69DA9740CC6315C9A4C2A678F93A209D70A1)
 
 镜像后效果如下，镜像生效条件请参考[使用镜像能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-internationalization#使用镜像能力)：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/-iSZnAz-RSeF95onRBrmJQ/zh-cn_image_0000002840746561.png?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F585EDFC4688F2F073C4C7BA8E2C86967AC6AE350662D1DC88A3CC6391098BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/3kkbiAIARgOXa0bCXuqk8A/zh-cn_image_0000002843779457.png?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AFDA9E7AC69C8CAB3E3D1BF5B894133141B55D867AF29B0FD9533C55F1A8598)
 
 ### 示例5（align属性适配镜像特性）
 
@@ -860,7 +860,7 @@ struct buttonTestDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/RCwTKO-7TiySKayNTZjiDQ/zh-cn_image_0000002840626573.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E638889C4437F71ABC9469A30E1D4830873705EE3A170ED7038D4C74DE1EAFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/NRVv3BpaQIKQxoc7UucGig/zh-cn_image_0000002815739666.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D30A795AF2EDC594A0FE51271C1A6DCD70F9E590154C8E71E9C25520926C5B)
 
 ### 示例6（layoutGravity属性单独设置Stack组件中子组件的对齐规则）
 
@@ -924,5 +924,5 @@ struct Index5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/slSm5AyaQlOAVlf8WtXVVw/zh-cn_image_0000002812586716.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083201Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B891746CFC8C9D86EA33E88EDCC08D138FDD0860DA1D9FDC9ABF89B0E853CA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/7VeFYoiCSMK3Yhu0f9EKog/zh-cn_image_0000002815579696.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101756Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D07871B59DCFB5AD03C12AA1478FC8D48CCBB3E75497CA57FFFB7CE7C50705F)
 

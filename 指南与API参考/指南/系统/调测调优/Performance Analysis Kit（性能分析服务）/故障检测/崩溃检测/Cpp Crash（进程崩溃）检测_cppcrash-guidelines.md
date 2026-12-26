@@ -578,7 +578,7 @@ pstate:0000000060001000 esr:0000000000000000
 
 原理示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/bKQCxmYXTXiflbGL41ITnQ/zh-cn_image_0000002812585526.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=067266D999EEE3DB4E677ECB8C4741BFEB8DB1945073613F27DA5F50D5FCDC4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/iO4amnkSRamZ7gn1FbKvQw/zh-cn_image_0000002843778271.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F07F53F23CB242F8C3618F1977EF1687EFF38AA23D1981BACF1CA17DC32AD1)
 
 1. 提交线程搜集自身的调用栈信息，保存至进程特定区域内存的异步栈表中。
 

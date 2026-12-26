@@ -1,18 +1,18 @@
 # 申请接入Wear Engine服务
 
-申请Wear Engine服务前，请先参考[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)（开发者需实名认证为个人开发者或者企业开发者，认证前，请先了解二者的[权益区别](https://developer.huawei.com/consumer/cn/doc/start/dbiae-0000001336403980)），确认开发环境并完成创建项目、创建HarmonyOS应用等基本准备工作，再继续进行以下开发活动。
+申请Wear Engine服务前，请先参考[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)（开发者需实名认证为个人开发者或者企业开发者，认证前，请先了解二者的[权益区别](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/hdc-verification-introduction-0000002752607793)），确认开发环境并完成创建项目、创建HarmonyOS应用等基本准备工作，再继续进行以下开发活动。
 
-1. 登录[HarmonyOS开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入"开发者管理 > ID、证书和Profile > APP ID > 开放能力管理"页面，在应用列表下选择需要申请的应用。
+1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console#/)，进入开发者管理 > ID、证书和Profile > APP ID > 开放能力管理"页面，在应用列表下选择需要申请的应用。
 
-2. 点击"Wear Engine"对应的"管理"。
+2. 点击"开放能力申请"，搜索Wear Engine并点击"管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/eYYjhlOgSdmD9LLqACGhfA/zh-cn_image_0000002840625371.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C0ACD74AE2033E8B1B1B98FFD881B72CF85D5E453E760C6FCA772B8CE327533)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/IzL-u_2BQ46cztSfkzOEtQ/zh-cn_image_0000002843858239.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=768395E82CD60F3830B83B5D561DE52B966AB19B6DB76DE2B44A8D4D3CFCC3D6)
 3. 点击"申请Wear Engine服务"，同意协议后，进入权限申请页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/l1JK_uvpRt2ZxmPptn4bwg/zh-cn_image_0000002812585514.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=766B20FA462BE4D03E0792D41D25B34E3AA14DE56B759B857F8D7E885DA38D02)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tmOalYBGQci68KsIuS9HQw/zh-cn_image_0000002843778259.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCBC85F455B2928560F692792201544740A9EA06C7E0CFAF6002DA78ED5008C4)
 4. 点击"HarmonyOS应用"并选择产品后，勾选必需申请的权限（个人开发者当前只可申请设备基础信息、消息通知两个基本的权限）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/jMHVl7_QTru_E8famJuxQw/zh-cn_image_0000002812745518.png?HW-CC-KV=V1&HW-CC-Date=20261221T083118Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A80772E5732D2E4C5955E5047C0BF9ED4517270182D02ECA84A21E85E6DD1F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/qIt4PwArSxOf3jc2yHu2kw/zh-cn_image_0000002815738468.png?HW-CC-KV=V1&HW-CC-Date=20261225T101721Z&HW-CC-Expire=31536000000&HW-CC-Sign=780C25E0D95BA4757C9D5B4BECC65392F86020BBA38F8FC2272850F341A74AF3)
    > 说明
    > * 如选中兼容按钮，通信会将本地包名和指纹转换为兼容应用在云端存储的包名和指纹。
    >

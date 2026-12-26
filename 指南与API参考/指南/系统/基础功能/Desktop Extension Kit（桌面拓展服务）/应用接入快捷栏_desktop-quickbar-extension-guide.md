@@ -12,11 +12,11 @@
 
 快捷栏指的是PC/2in1设备的屏幕底部的图标区域，具体如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/27PSNyqoT7ivsf8LuUKu6w/zh-cn_image_0000002812585468.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=2800E88AF525BD2C1908FE0657E988AA2EB4EC8C4326DDABB068F758A9831E76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/Ae6XLnNITAKCUAiUdEVQIA/zh-cn_image_0000002843778213.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFFC10406DFDAE25AE9B15358DF2F364D24CFFEEF737D38AC736F98AA47F06E4)
 
 应用接入快捷栏之后，快捷栏的应用图标菜单会显示应用自定义的菜单项，应用可以添加、删除、更新、查询菜单项，具体效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/hFVCSwAeT7O3TxyK_7OvTQ/zh-cn_image_0000002812745472.png?HW-CC-KV=V1&HW-CC-Date=20261221T083113Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC57FFAB90AF35273AD16F49441B0F81A4F94795A00743829FC49CE77A261ADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/bpWPQispQv-Syc1CZwY-pQ/zh-cn_image_0000002815738422.png?HW-CC-KV=V1&HW-CC-Date=20261225T101719Z&HW-CC-Expire=31536000000&HW-CC-Sign=8903BE7385DB874968A6A0E10FCEEAFB5A94B91960A289200BE5448DCE4A7C8D)
 
 ## 接口说明
 

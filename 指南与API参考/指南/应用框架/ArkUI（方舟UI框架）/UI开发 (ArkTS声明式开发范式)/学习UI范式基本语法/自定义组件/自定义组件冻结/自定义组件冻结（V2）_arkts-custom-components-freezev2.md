@@ -25,7 +25,7 @@
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/uD9YBuWRSPibM4oinxKtYw/zh-cn_image_0000002840744073.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=89378FDE81B07258B56681D6A27605633488376C26C574A280FB9873095F79B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ynDrjocxTguTvLY12SDPig/zh-cn_image_0000002843776971.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=311505738E34B5B3BE7D47772B819B1238DE31D50018BFC75A6750683335B3DE)
 
 页面1：
 
@@ -101,10 +101,10 @@ struct Page2 {
 
    Trace如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/TGwobOT8TPWidOxi0yTPNA/zh-cn_image_0000002812744240.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=95AD4C417998A475EE1E823375C5EE058BC815B868C13BC941B2D8FDD8F49096)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OgQubWyiT1-sGVSwBLfosw/zh-cn_image_0000002843856963.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D3711E4B5C1429D1F0467086A6EFC80A07381B01B1D7688F4218337707613CB)
 3. 点击Back，页面2被销毁，页面1的状态由inactive变为active。状态变量bookTest的更新被观察到，@Monitor中注册的方法onMessageChange被调用，对应的Text显示内容改变。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/0ug8nSW8RFuftLGM2w8Fog/zh-cn_image_0000002840744083.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=895AFA9953FB868A4D1DBA9B5C34B81502B3F085CD05304F5617D546C245C399)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/05r7kndWTimDMxaGAtNrWw/zh-cn_image_0000002843776981.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=43DACE1541346AB42A840C622F89909DD43033B9F2B2233A7D579F63E8CD1C83)
 
 ### TabContent
 
@@ -114,7 +114,7 @@ struct Page2 {
 
 图示如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/cToFIEp9S1ibV6X3IYJAzQ/zh-cn_image_0000002840624081.png?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=086742B613C0DBDB3AAEA5CB2BA722E548571C3DBA04201F9452382AC7C79C0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jA-vLjflQpywLEJnss1LWQ/zh-cn_image_0000002815737182.png?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B9BDA903F3A3C67201AC5E2475FE229E557AA18BFBC4CB56A96ED1BA95C384)
 
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -175,7 +175,7 @@ struct FreezeChild {
 
 3. 再次点击change message更改message的值，仅当前显示的TabContent子组件中@Monitor注册的方法onMessageUpdated被触发。其他inactive的TabContent组件不会触发@Monitor。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/9wo8m_IQQk6CwuGrPFQu7g/zh-cn_image_0000002812584230.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9D1AC0286357C276C074ACA3A4C2C73E7A02839814DA68F4D7A91CAB83E6AD1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/nFNpcsyUSuSp97JBWoUaiQ/zh-cn_image_0000002815577212.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FFCBF38D263120CE98C8DDD0FFD992A00BF6473E374E2908B0DB2B58CD32A08)
 
 ### Navigation
 
@@ -364,7 +364,7 @@ struct NavigationContentMsgStack {
 
 10. 再次点击Back Page回到初始页，此时，无任何触发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/STXozyQWTvmtJHoWgpXKNA/zh-cn_image_0000002840744075.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA53C5ED7DB6DE7B05DAB97CEAD2225D6123BC5B5BF5B867FB4106FDC8EADDD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/UFxhrSq9TsegTCs_UxWIlQ/zh-cn_image_0000002843776973.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF1CDB2A482BEEA62C4B2D50BED51B81D762F4F96859CD586CD740F7272C329)
 
 ### Repeat
 
@@ -451,7 +451,7 @@ struct ChildComponent {
 
 开启组件冻结（freezeWhenInactive: true），只有剩余节点中@Monitor装饰的方法onBgColorChange被触发，如示例中屏上的5个节点会刷新并打印5条日志，缓存池中的节点则不会。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/jmcZ1L5wQOi6gmhOi0-igw/zh-cn_image_0000002840624091.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CF75AAC683223225F839F6BE7FFEF7EF4071BC0E32D5FB6766A357D520F78F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/8YSZk9w1RRKgdebnslCVDA/zh-cn_image_0000002815737192.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC10CAED83498BC93DF628C33269895D0511396F32D0A9060AFF2C569D028EC)
 
 ```TypeScript
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -480,7 +480,7 @@ struct ChildComponent1 {
 
 不开启组件冻结（freezeWhenInactive: false，当未指定freezeWhenInactive参数时默认不开启组件冻结），剩余节点和缓存池节点中@Monitor装饰的方法onBgColorChange都会被触发，即会有7个节点会刷新并打印7条日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/5Q-O0c46TZOp3eLIF_ReRw/zh-cn_image_0000002812584240.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=015FC1A5FC4654443F1905AA9BDA7A0E78AF38B3BF8FC77B30BE048C63384B1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/QsjRaJ2UT9aCoPMjV4O2cQ/zh-cn_image_0000002815577222.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2B9A451400665EA26C86E467FA1E890B4BAC997BE4ABE83A951818CDC42CBF)
 
 ### 仅子组件开启组件冻结
 
@@ -934,5 +934,5 @@ struct FreezeBuildNode {
 
 点击change，改变message的值，当前正在显示的TabContent组件中@Monitor注册的方法onMessageChange被触发。未显示的TabContent中的BuilderNode节点下组件的@Monitor方法onMessageChange也被触发，并没有被冻结。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/H5fbAeVfRgubqVXWfClA4Q/zh-cn_image_0000002812584238.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083110Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A3A58E75FE27D60C96935F1DA4F3E8ED60CF7AC49568D1AE86FAA24CC1EC7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/I5F1DYX4SV602xXYDLG4iw/zh-cn_image_0000002815577220.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101716Z&HW-CC-Expire=31536000000&HW-CC-Sign=2309FE08A02EC4948AC38D8648FCFD90161FC6A52BB70541A97AA82D12934AEA)
 

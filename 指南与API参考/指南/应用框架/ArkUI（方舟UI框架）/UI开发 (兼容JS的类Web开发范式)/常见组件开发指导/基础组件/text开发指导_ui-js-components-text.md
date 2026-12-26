@@ -25,7 +25,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nXmd36rZTMeEtUlStr2SwQ/zh-cn_image_0000002812745018.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A25FB812264C4721BB4F899E3874823B700F73453D30DBA040C936B8F236243)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/9q-jtH6KSLS_UoqMTvK4Hg/zh-cn_image_0000002815737970.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45D4ED171C8A23CE847C9E07F5DD20C37CC9FCDF5C206A08B7A1401C8D9E953)
 
 ## 设置text组件样式和属性
 
@@ -58,7 +58,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/BEnfHFQ5Qpmog1L4Fx0NIw/zh-cn_image_0000002840744863.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=87527BD5D61EAD5D56222B5A089EF711EDCBB42B7C7A26CA9B7FE1B65C376D76)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/R8iqzatQROSbTvfm29_z5w/zh-cn_image_0000002815578000.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3723D823AA2FF82E9CE81E04EB44DB84242B92ADCD3E656A7AF546E1AAFF13)
 * 添加划线
 
   设置text-decoration和text-decoration-color属性为文本添加划线和划线颜色，text-decoration枚举值请参考text自有样式。
@@ -89,7 +89,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iwBaIBWWQ8i4Nc-UH-HDEA/zh-cn_image_0000002840624871.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E347CECD21FE7996F5896980E0220B849432F6E9B5D25A8DBC6796DB387E4119)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MAuRM576S2-uNOrP7Kx3ww/zh-cn_image_0000002843857743.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA93A750470DE93978128F134233C072A6F2E47D9BFA8011ACF39125425B0A51)
 * 隐藏文本内容
 
   当文本内容过多而显示不全时，添加text-overflow属性将隐藏内容以省略号的形式展现。
@@ -124,7 +124,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   > * text-overflow样式需配合max-lines样式使用，在设置了最大行数的情况下才会生效。
   > * max-lines属性设置文本最多可以展示的行数。
 
-  ​ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/lLeMr96ESnypnuPT3R2FWg/zh-cn_image_0000002812585018.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EAB2B69955E01FF896A708C83BE488F5021816F2E48F79C3FE4D49F941C0D6)
+  ​ ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/K9oZr9vBThKJmryY0CW1og/zh-cn_image_0000002843777761.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3938118A11A79136523F1CCB9A33E43546D78CE53C42B59832B9BF2E09AC00)
 * text组件支持[span](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-basic-span)子组件
 
   ```html
@@ -142,7 +142,7 @@ text是文本组件，用于呈现一段文本信息。具体用法请参考[tex
   </div>
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/bXx9XOmtQC276O8QFNk52g/zh-cn_image_0000002812745020.png?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD21B4CC155913257A3B4253D99464B81A54B98110B12B59CF852F37D108E8BB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/gs2-CoYPSUG2OMjjIVBWlA/zh-cn_image_0000002815737972.png?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C61D8F9A871492C93CEC195640E323FC0A29383CDF593E5F8078FF6C154EAE1)
   > 说明
   > * 当使用span子组件组成文本段落时，如果span属性样式异常（例如：font-weight设置为1000），将导致文本段落显示异常。
   >
@@ -203,5 +203,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/K0jVRXt_ReetjzAbP7g_Vw/zh-cn_image_0000002840744865.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=17DE7B2F5EA43DA0BF2A4545B58CD4E6E481F396E76C1630602E056546A37158)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/LqUN0ig4Q16qZhZACOHRag/zh-cn_image_0000002815578002.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101714Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFA248A1E3118C8B1C42CA4D4780434351263D7D1F995284149E43042FF41098)
 

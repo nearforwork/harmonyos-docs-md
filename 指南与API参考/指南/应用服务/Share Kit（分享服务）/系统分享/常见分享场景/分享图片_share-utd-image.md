@@ -6,7 +6,7 @@
 
 * 目标应用接收时，可便捷的处理图片内容。例如：将一张图片分享给畅连，发送给畅连好友。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/I98oSMsVTlaXe4swSWfK5Q/zh-cn_image_0000002812746328.png?HW-CC-KV=V1&HW-CC-Date=20261221T083058Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DE45BAC568FADC0F3C0BD32212C8417DB892AA235765D4D5187CA4EA39D10B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/UNci8Vo3QTW51LxDNXrr-A/zh-cn_image_0000002843859049.png?HW-CC-KV=V1&HW-CC-Date=20261225T101708Z&HW-CC-Expire=31536000000&HW-CC-Sign=399B6F0BA1E07F9CA7E62D6C544ECFE995E2CDF9C06D49C6FE7914F46FAF387B)
 
 ## 开发步骤
 

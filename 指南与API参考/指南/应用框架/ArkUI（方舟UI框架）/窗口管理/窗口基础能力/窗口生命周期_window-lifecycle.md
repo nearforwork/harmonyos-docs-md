@@ -6,7 +6,7 @@
 
 Stage模型下，一个UIAbility对应一个WindowStage，一个WindowStage对应一个应用主窗（MainWindow），UIAbility、WindowStage和应用主窗三者之间的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/yLxCp8xtQIqhekFuQWf3gA/zh-cn_image_0000002812585122.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1866000E347354FCB70DDC6EEA762954872543F2E98504F22174501BFF4F116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/p7lXfNefS9-NkMAcUU7AAw/zh-cn_image_0000002843777865.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=611CFDE70A7E8355D489069945A0E3F203399C1DB26A2FD15661C9586D316A12)
 
 每个UIAbility实例都会与一个WindowStage实例绑定。WindowStage是应用进程内的窗口管理器，负责管理主窗口的生命周期和显示逻辑。主窗口是ArkUI的绘制区域，可以加载不同的ArkUI页面，为用户提供交互界面。
 
@@ -45,7 +45,7 @@ Stage模型下主窗口的生命周期状态包括前台状态（SHOWN）、前�
 
 应用主窗口生命周期事件流转关系如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/69bYv1j3R_-BFmo_GtC05g/zh-cn_image_0000002812745124.png?HW-CC-KV=V1&HW-CC-Date=20261221T083104Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4A9C0CC79DCA02278E7542BE328F009D5C941BA31420F857E551A60FA93F5A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/4L5UzDWGT_CLsZskZYA4uA/zh-cn_image_0000002815738076.png?HW-CC-KV=V1&HW-CC-Date=20261225T101711Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2E5F27C2AC2D5E90FDF9F5BFF93B3F47F3FC4316B298CBD22CA7EEB1F10E07)
 
 ### 监听应用主窗的生命周期状态变化
 

@@ -1,10 +1,10 @@
 # 顶部窗口控制条避让适配智慧多窗
 
-顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/8eL2SSkqTUiT-4EFOvNMkQ/zh-cn_image_0000002812745118.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=586D9F2534875514A33002D137646EADE1A57706F8AB2F491D63A05D76CE9280) 。
+顶部窗口控制条是应用窗口处于智慧多窗模式下，应用顶部的操作横条 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Gw5JCb9LS_WLGAb__UFVkA/zh-cn_image_0000002815738070.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=068B5DA835D4788732AA01315D79013F346330A567743AEF60493BC13EFA025C) 。
 
 顶部窗口控制条示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/7o9PgmVrSOKifPLUssSdYQ/zh-cn_image_0000002840744963.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=959C08BDFAE5F073CA7423C0B6527320CD24EF817000A0EF6DCB0569D227FCF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/S23J2seoTX2EeqGN-F6eqw/zh-cn_image_0000002815578100.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C5FCC62973A8D949D8E634CF7330C65B032D2B024E6B92A84C7BC0AF0A7B81D)
 
 顶部横条的避让可通过以下两种方式适配：
 
@@ -12,7 +12,7 @@
 
   沉浸式布局是指应用布局不避让状态栏、导航栏以及智慧多窗顶部横条，这可能发生组件与顶部横条的重叠，导致文字遮挡、点击事件冲突等情况。非沉浸式布局是指布局避让状态栏、导航栏以及智慧多窗顶部横条，组件不会与其重叠。因此可设置isLayoutFullScreen值为false使窗口的布局为非沉浸式布局。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/vkgzb1RqRo-HjY4tU4HrPQ/zh-cn_image_0000002840624971.png?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=087D4393B8B3B7B14F757B59DE5988C161B8A68365898FC3B9B2D9F1A568D511)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/BHtq1M8dQ6WisQlKU_vh1A/zh-cn_image_0000002843857843.png?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD844A5F757970D6B789F927C6898F2726474BF40559500636CA9189E8332E4A)
 
   示例：
 
@@ -127,7 +127,7 @@
 
   图1 设置窗口是否为沉浸式布局
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/9nAr3Ox8S3e8ShkKVKdNog/zh-cn_image_0000002812585118.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C679E7C370C80D2875FB4AAD7DE2F044BA70B773CA67D54B153A8C212942313)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/RCnyHYAVSKSjdyDSb9wEAw/zh-cn_image_0000002843777861.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=54074CFE35ED1DB3546F9C636B814B41CAB3B3E85F20D7EE6E720EE7AB819B3C)
 * 应用主动避让：应用不使用窗口避让能力（即设置窗口为沉浸式布局）。首次通过[getWindowAvoidArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#getwindowavoidarea9)接口可获取屏幕顶部需要规避的矩阵区域topRect，获取到该值后应用可对应做布局避让，并且注册[on('avoidAreaChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#onavoidareachange9)监听系统避让区域变化以进行布局的动态调整。
 
   ```ts
@@ -185,5 +185,5 @@
 
   图2 应用主动做布局避让
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/O8wf0lHYSmKnmDHaWFdJ9w/zh-cn_image_0000002812745120.gif?HW-CC-KV=V1&HW-CC-Date=20261221T083108Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E9502693883A27FEC085858A6CD2F09A0D289290487ADD06DF4903ACE2593C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ot8RfVv4S722QqeeZ9S9BQ/zh-cn_image_0000002815738072.gif?HW-CC-KV=V1&HW-CC-Date=20261225T101715Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D5F3CC86B815FDBC6D514D36C7C893E50054CF9BCB269CAC9D2084A0FFDC11)
 

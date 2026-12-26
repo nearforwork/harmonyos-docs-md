@@ -4,7 +4,7 @@ PDF Kit支持添加和删除PDF文档书签。
 
 添加书签时，可设置标题、颜色，是否粗体、斜体、跳转信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/b7WVOf4JTySVwaKz5KOkag/zh-cn_image_0000002840626095.png?HW-CC-KV=V1&HW-CC-Date=20261221T083057Z&HW-CC-Expire=31536000000&HW-CC-Sign=B49ECF7629831C497CBC1C0556B7ADE948BD009D0B8CD66C9790B2AE513B62B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/0jWWKKTVQ9GoMDGpj7uB-Q/zh-cn_image_0000002815739192.png?HW-CC-KV=V1&HW-CC-Date=20261225T101709Z&HW-CC-Expire=31536000000&HW-CC-Sign=84AB6670AB5250B1E2F112CAE61A3684FD47A7733BB6549720A30767133D2145)
 
 ## 接口说明
 

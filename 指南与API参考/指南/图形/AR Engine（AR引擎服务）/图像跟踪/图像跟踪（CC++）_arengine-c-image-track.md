@@ -4,7 +4,7 @@
 
 ## 约束与限制
 
-从5.1.0(18)开始，图像跟踪能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-preparations#硬件要求)判断设备是否支持图像跟踪特性（[ARENGINE_FEATURE_TYPE_IMAGE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#arengine_featuretype)）。
+从API版本5.1.0(18)开始，图像跟踪能力支持部分Phone、部分Tablet设备。请参考[硬件要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arengine-preparations#硬件要求)判断设备是否支持图像跟踪特性（[ARENGINE_FEATURE_TYPE_IMAGE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#arengine_featuretype)）。
 
 ## 接口说明
 
@@ -517,17 +517,17 @@ struct ARImageByDatabase {
 
 ### 创建跟踪图像数据库并添加图像
 
-1.调用[HMS_AREngine_ARAugmentedImageDatabase_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#hms_arengine_araugmentedimagedatabase_create)函数，创建跟踪图像数据库。
+1. 调用[HMS_AREngine_ARAugmentedImageDatabase_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#hms_arengine_araugmentedimagedatabase_create)函数，创建跟踪图像数据库。
 
-    CHECK(HMS_AREngine_ARAugmentedImageDatabase_Create(&mDataBase));
+       CHECK(HMS_AREngine_ARAugmentedImageDatabase_Create(&mDataBase));
 
-2.调用[HMS_AREngine_ARAugmentedImageDatabase_AddImage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#hms_arengine_araugmentedimagedatabase_addimage)函数，添加图像到数据库，将添加失败的结果保存在reason中。
+2. 调用[HMS_AREngine_ARAugmentedImageDatabase_AddImage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arengine-capi-arengine#hms_arengine_araugmentedimagedatabase_addimage)函数，添加图像到数据库，将添加失败的结果保存在reason中。
 
-    AREngine_ARAugmentedImageSource image;
-     // ...
-    uint32_t outputIndex = 0;
-    AREngine_ARAddAugmentedImageReason reason = ARENGINE_ADD_AUGMENTED_IMAGE_REASON_NONE;
-    auto addRet = HMS_AREngine_ARAugmentedImageDatabase_AddImage(dataBase, &image, &outputIndex, &reason);
+       AREngine_ARAugmentedImageSource image;
+       // ...
+       uint32_t outputIndex = 0;
+       AREngine_ARAddAugmentedImageReason reason = ARENGINE_ADD_AUGMENTED_IMAGE_REASON_NONE;
+       auto addRet = HMS_AREngine_ARAugmentedImageDatabase_AddImage(dataBase, &image, &outputIndex, &reason);
 
 ### 识别环境中的可跟踪图像
 
